@@ -1,7 +1,7 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import config from '../config/recitation.json'
 import meta from '../v2/reading/quran-meta.json'
-import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfTimingUrl, rememberQfReciter, rememberedQfReciters } from './downloads'
+import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfGone, qfTimingUrl, rememberQfReciter, rememberedQfReciters } from './downloads'
 import { deviceStorage } from '../storage/device'
 import { api } from '../api/base'
 import { getQfExtras } from './qf-extras'
@@ -75,6 +75,16 @@ export function loadQfReciters(): Promise<void> {
   return qfLoad
 }
 if (savedQf) void loadQfReciters()
+// A reciter whose copy the re-sync removed (no longer offered) leaves the lists at once (round 2 #1).
+qfGone.add((read) => {
+  qfReciters = qfReciters.filter((x) => x.read !== read)
+  all = [...RECITERS, ...qfReciters]
+  if (reciter.read === read) {
+    if (state.status !== 'idle') stop()
+    reciter = RECITERS[0]
+  }
+  for (const f of reciterListeners) f()
+})
 /** Every reciter offered: mp3quran's, then Quran Foundation's once listed. */
 export const allReciters = () => all
 export function useAllReciters(ask = true): Reciter[] {

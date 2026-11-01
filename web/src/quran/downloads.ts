@@ -266,7 +266,20 @@ async function keepTiming(read: number, sura: number, timing: SyncAnswer['timing
  *  gone or changed is removed (it streams again, or is downloaded again by a press); its timing is replaced. With no
  *  connection the copy stays («the Application may continue using its previously synced Content Sync copy»). Asks
  *  nothing when no such reciter is downloaded. */
-export async function resyncQf(now = Date.now()): Promise<void> {
+// One Quran Foundation sync at a time: a re-sync on «online» never runs beside a download's own sync (round 2 #2).
+let qfChain: Promise<unknown> = Promise.resolve()
+function oneAtATime<T>(f: () => Promise<T>): Promise<T> {
+  const run = qfChain.then(f, f)
+  qfChain = run.catch(() => undefined)
+  return run
+}
+/** Listeners told when a reciter's copy is removed as no longer offered (recitation.ts drops him from the lists). */
+export const qfGone = new Set<(read: number) => void>()
+
+export function resyncQf(now = Date.now()): Promise<void> {
+  return oneAtATime(() => resyncQfNow(now))
+}
+async function resyncQfNow(now: number): Promise<void> {
   if (typeof navigator !== 'undefined' && !navigator.onLine) return
   for (const read of downloadedReciters().filter(isQfRead)) {
     const was = sync[String(read)]
@@ -278,6 +291,7 @@ export async function resyncQf(now = Date.now()): Promise<void> {
       await deleteReciter(read)
       const { [String(read)]: _gone, ...rest } = sync
       saveSync(rest)
+      for (const f of qfGone) f(read)
       continue
     }
     await applySync(read, was, ans, suras)
@@ -309,10 +323,13 @@ export async function downloadSura(read: number, sura: number): Promise<void> {
     if (isQfRead(read)) {
       // The reciter's whole copy synced now: the suras already here are compared and re-timed too, so a download
       // never moves the clock of a copy it did not check (the Opus review of add-on 0072-add71 #2).
-      const was = sync[String(read)]
-      const here = downloadedSuras(read)
-      const ans = await fetchSync(read, [...here, sura])
-      if (typeof ans === 'object') await applySync(read, was, ans, here)
+      const ans = await oneAtATime(async () => {
+        const was = sync[String(read)]
+        const here = downloadedSuras(read)
+        const a = await fetchSync(read, [...here, sura])
+        if (typeof a === 'object') await applySync(read, was, a, here)
+        return a
+      })
       qfTiming = typeof ans === 'object' ? ans.timings[String(sura)] : undefined
       if (!qfTiming || !qfFile(read, sura)) throw new Error('sync')
       job = { read, sura, bytes: 0, total: suraBytes(read, sura) }
