@@ -25,6 +25,8 @@ const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'ا�
 /** Entry n's day (the rotation's epoch 2026-10-22), at a Riyadh time: 10:00 is the morning, 21:30 the night. */
 const at = (n: number, hhmm = '10:00') => new Date(Date.parse(`2026-10-22T${hhmm}:00+03:00`) + (n - 1) * 86_400_000)
 const ORDER = ['evidence', 'meaning', 'salaf', 'heart', 'dua', 'tafsir']
+// الحفيظ (entry 2) has no dua that names it (add-on 0072-add79 §2): its card has no «ادعُ الله به».
+const ORDER_2 = ORDER.filter((k) => k !== 'dua')
 /** The shots on «الوكيل» (25 October's batch, 26 October's name) when the reviewed batch is given, else «الحفيظ». */
 const SHOT_N = ENRICHED?.['5'] ? 5 : 2
 const DEVICES = { promax: { width: 440, height: 956 }, se: { width: 375, height: 667 } } as const
@@ -209,11 +211,11 @@ test.describe('the home: the card opens in place', () => {
     await expect(more).toHaveAttribute('aria-expanded', 'false')
     await expect(more).toBeEnabled()
     await shoot(page, card, 'check-home-closed-ar-390.png')
-    // Open: in place, the URL unchanged, all six in order, the focus on the first new head.
+    // Open: in place, the URL unchanged, all its sections in order, the focus on the first new head.
     await more.click()
     await expect(page).toHaveURL(/\/\?lang=ar/)
     await expect(card).toHaveAttribute('data-open', 'true')
-    expect(await sections(card)).toEqual(ORDER)
+    expect(await sections(card)).toEqual(ORDER_2)
     await expect(card.locator('[data-sec="meaning"] .nc-quote')).toHaveCount(2)
     await expect(card.locator('[data-sec="salaf"] .nc-sayer').nth(1)).toHaveText(`يُروى عن ${PLACEHOLDER_SALAF[1].by}`)
     await expect(page.locator(':focus')).toHaveText(/أثره في قلبك/)
@@ -225,7 +227,7 @@ test.describe('the home: the card opens in place', () => {
     await expect(folds.nth(0)).toHaveAttribute('data-key', 'saadi')
     await expect(folds.nth(1)).toHaveAttribute('data-key', 'katheer')
     for (const f of await folds.all()) expect(await f.evaluate((d: HTMLDetailsElement) => d.open)).toBe(false)
-    await expect(card.locator('[data-sec="dua"] [data-part="ayah"]')).toHaveAttribute('data-id', 'quran:3:8')
+    await expect(card.locator('[data-sec="dua"]')).toHaveCount(0)
     // The footer.
     await expect(card.getByTestId('name-share')).toHaveAttribute('href', '/today/name/2/share')
     await expect(card.getByTestId('name-prev')).toContainText('الصمد')
@@ -239,7 +241,7 @@ test.describe('the home: the card opens in place', () => {
     const card = await home(page, 'ar', { n: 2, enriched: false })
     expect(await sections(card)).toEqual(['evidence'])
     await card.getByTestId('name-more').click()
-    expect(await sections(card)).toEqual(['evidence', 'heart', 'dua', 'tafsir'])
+    expect(await sections(card)).toEqual(['evidence', 'heart', 'tafsir'])
     await expect(card.locator('.nc-quote')).toHaveCount(0)
   })
 
@@ -253,10 +255,11 @@ test.describe('the home: the card opens in place', () => {
     await expect(card.locator('[data-listen-slot="evidence"]')).toHaveAttribute('data-id', `hadith:${id}`)
   })
 
-  test('an entry whose only Quranic text is a dua leads with it (الحكم)', async ({ page }) => {
+  test('الحكم, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): its readings alone, behind «أكمل القراءة»', async ({ page }) => {
     const card = await home(page, 'ar', { n: 84, enriched: false })
-    expect(await sections(card)).toEqual(['dua'])
-    await expect(card.locator('[data-sec="dua"] [data-part="ayah"]')).toHaveAttribute('data-id', 'quran:7:89')
+    expect(await sections(card)).toEqual([])
+    await card.getByTestId('name-more').click()
+    expect(await sections(card)).toEqual(['heart'])
   })
 
   test('the «أثره في قلبك» rewrite takes the readings’ place under the same heading when the server sends it', async ({ page }) => {
@@ -295,9 +298,9 @@ test('the content branch’s reviewed batch (الوكيل): three meanings, the 
 })
 
 test.describe('the name’s page: the same card, open whole', () => {
-  test('ar: the six sections in order, the footer, and another name without a date', async ({ page }) => {
+  test('ar: the sections in order, the footer, and another name without a date', async ({ page }) => {
     const card = await namePage(page, 'ar', { n: 2 })
-    expect(await sections(card)).toEqual(ORDER)
+    expect(await sections(card)).toEqual(ORDER_2)
     await expect(card.getByTestId('name-more')).toHaveCount(0)
     await expect(card.getByTestId('name-line')).toContainText('اسم الله لليوم، ٢ من ٩٦، ')
     await card.getByTestId('name-book').click()

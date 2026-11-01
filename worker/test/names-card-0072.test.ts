@@ -3,12 +3,24 @@
 // «أكمل القراءة»; the quotes' attribution and source lines by the rules of «من أقوال السلف» (add-on 0072-add4); a quote
 // short of what the rules ask is left out, never mended; «أثره في قلبك» takes the readings' place only when sent. And the
 // card's strings in the ten languages, with no exclamation mark, and the shamsa the widgets' file byte for byte.
+//
+// Add-ons 0072-add79 §2 and 0072-add80 §2–3 (CLAUDE.md §8: a text under a title names its subject, else the place
+// is hidden). The name card's «ادعُ الله به» shows only a dua that contains the name (both names for the two pairs):
+// a prophetic dua of HadeethEnc first, then a Quranic dua or praise, else nothing (scripts/names/add79-duas.mjs); its
+// «تفسير الآية» only for an ayah that contains the name. And every reminder (data/reminders.json) and calendar day
+// (data/calendar-events.json) whose evidence names its topic, but for the exceptions listed here. One matcher for all:
+// worker/test/name-match.ts. The checks against data/processed skip without it.
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { authorBy, cardPlan, contextRequired, heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteOrigin, quoteRef, quoteSite, quoteSource, riyadhNoon, SECTIONS, shownCount, shownQuotes, toArabicDigits, contextText, toLatinDigits } from '../../web/src/v2/daily/names/name-card-model'
 import { NAME_CARD } from '../../web/src/v2/daily/names/strings-name-card'
+import data from '../../data/names-daily.json'
+import reminders from '../../data/reminders.json'
+import calendar from '../../data/calendar-events.json'
+import { DUAS, NO_QUOTE, TAFSIR_HIDDEN } from '../../scripts/names/add79-duas.mjs'
+import { namesIt, unify, wordsNaming } from './name-match'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
@@ -237,5 +249,210 @@ describe('add-on 0072-add33 §3: the context line’s ayah number', () => {
       expect(contextText(c, false)).not.toMatch(/[٠-٩]/)
       expect(toLatinDigits(contextText(c, true))).toBe(toLatinDigits(c))
     }
+  })
+})
+
+const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
+const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
+
+type Dua = { kind: 'ayah' | 'hadith'; id: string; praise?: boolean }
+type Decision = { duas: Dua[]; words?: Record<string, string>; flag?: string }
+const D = DUAS as Record<number, Decision>
+const entries = data.entries as unknown as { n: number; name: string; ayah: string | null; hadith: string | null; meaningAyah: string | null; duas: Dua[]; tafsirOf: string | null }[]
+
+/** The Arabic rows of HadeethEnc by id (the ones asked for), as /api/adhkar/hadith serves them. */
+function hadithRows(ids: Set<string>) {
+  const rows = new Map<string, { hadeeth: string; tier: string; grade: string; mawquf?: boolean }>()
+  for (const l of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    if (!l.startsWith('{"lang":"ar"')) continue
+    const r = JSON.parse(l)
+    if (ids.has(r.id)) rows.set(r.id, r)
+  }
+  return rows
+}
+const ayat = () => new Map(fs.readFileSync(QURAN, 'utf8').trim().split('\n').map((l) => JSON.parse(l)).map((r: { id: string; text: string }) => [r.id, r.text] as const))
+
+describe('the matcher (worker/test/name-match.ts)', () => {
+  it('unifies the script: tashkeel and Mushaf marks, alef forms, hamza seats, the dagger alef', () => {
+    expect(namesIt('رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ', 'الرؤوف')).toBe(true)
+    expect(namesIt('إِنَّكَ رَؤُوفٌ', 'الرءوف')).toBe(true)
+    expect(namesIt('عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡكَبِيرُ ٱلۡمُتَعَالِ', 'المتعال')).toBe(true)
+    expect(namesIt('عَٰلِمُ ٱلۡغَيۡبِ', 'العالم')).toBe(true)
+    expect(namesIt('اللهم فاطِرَ السماوات والأرض عالم الغيبِ والشهادة', 'العالم')).toBe(true)
+  })
+
+  it('reads a word with its conjunction, article, pronoun or plural: يا حي، وليّي، مولانا، الوارثين', () => {
+    expect(namesIt('أَنتَ مَوْلَانَا فَانصُرْنَا', 'المولى')).toBe(true)
+    expect(namesIt('أَنتَ وَلِيِّي فِي الدُّنْيَا', 'الولي')).toBe(true)
+    expect(namesIt('وَأَنتَ خَيْرُ الْوَارِثِينَ', 'الوارث')).toBe(true)
+    expect(namesIt('ربَّ كُلِّ شَيءٍ ومَلِيكَه', 'المليك')).toBe(true)
+    expect(wordsNaming('اللهم إني أسألك بأنك أنت الله', 'الله')).toEqual(['اللهم', 'الله'])
+    expect(wordsNaming('أَنتَ إلهي لا إله إلا أنت', 'الإله')).toEqual(['الهي', 'اله'])
+  })
+
+  it('does not take a near word for the name', () => {
+    // The old card: «الأحد» under آل عمران 8, a dua by «الوهاب».
+    expect(namesIt('رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ', 'الأحد')).toBe(false)
+    // «وسلم» of the salutation is not «السلام»; «له» is not «الله».
+    expect(namesIt('أن رسولَ اللهِ صلى الله عليه وسلم كانَ يقول: «سبُّوحٌ قُدُّوسٌ»', 'السلام')).toBe(false)
+    expect(unify('صلى الله عليه وسلم')).toBe('')
+    expect(wordsNaming('لا شريك له', 'الله')).toEqual([])
+  })
+
+  it('a name of two parts needs both', () => {
+    expect(namesIt('أَنْتَ المُقَدِّمُ وَأَنْتَ المُؤَخِّرُ', 'المقدم المؤخر')).toBe(true)
+    expect(namesIt('أَنْتَ المُقَدِّمُ', 'المقدم المؤخر')).toBe(false)
+    expect(namesIt('إن الله هو المسعر القابض', 'القابض الباسط')).toBe(false)
+  })
+})
+
+describe('«ادعُ الله به»: a dua that contains the name, else no slide (add-on 0072-add79 §2)', () => {
+  it('the data is the decision of scripts/names/add79-duas.mjs, entry by entry', () => {
+    expect(Object.keys(D).map(Number)).toEqual(entries.map((e) => e.n))
+    for (const e of entries) expect(e.duas, e.name).toEqual(D[e.n].duas)
+  })
+
+  it('every hadith dua carries its words, and they name the name (both names for a pair)', () => {
+    for (const e of entries)
+      for (const d of e.duas.filter((x) => x.kind === 'hadith')) {
+        const w = D[e.n].words?.[d.id]
+        expect(w, `${e.name} ${d.id}`).toBeTruthy()
+        expect(namesIt(w!, e.name), `${e.name}: «${w}»`).toBe(true)
+      }
+    for (const name of ['القابض الباسط', 'المقدم المؤخر']) expect(entries.find((e) => e.name === name), name).toBeTruthy()
+  })
+
+  it('no al-Fatiha 2 «praise» left for a name it does not contain, and a praise is a Quranic one', () => {
+    for (const e of entries) for (const d of e.duas) if (d.praise) expect(d.kind, e.name).toBe('ayah')
+    expect(entries.filter((e) => e.duas.some((d) => d.id === 'quran:1:2')).map((e) => e.name)).toEqual([])
+  })
+
+  it('the three left with nothing quoted, and no other', () => {
+    const bare = entries.filter((e) => !e.ayah && !e.hadith && !e.meaningAyah && !e.duas.length).map((e) => e.n)
+    expect(bare).toEqual(NO_QUOTE)
+  })
+
+  it.skipIf(!fs.existsSync(HADITH))('every hadith dua: an accepted Arabic row (sahih or hasan, not mawquf), its words verbatim in it', () => {
+    const want = new Set(entries.flatMap((e) => e.duas.filter((d) => d.kind === 'hadith').map((d) => d.id)))
+    const rows = hadithRows(want)
+    for (const e of entries)
+      for (const d of e.duas.filter((x) => x.kind === 'hadith')) {
+        const r = rows.get(d.id)
+        expect(r, `${e.name} ${d.id}`).toBeTruthy()
+        expect(['1', '2', '3'], `${e.name} ${d.id}`).toContain(r!.tier)
+        expect(r!.grade, `${e.name} ${d.id}`).toMatch(/صحيح|حسن/)
+        expect(r!.mawquf ?? false, `${e.name} ${d.id}`).toBe(false)
+        expect(r!.hadeeth.includes(D[e.n].words![d.id]), `${e.name} ${d.id}: «${D[e.n].words![d.id]}»`).toBe(true)
+        expect(namesIt(r!.hadeeth, e.name), `${e.name} ${d.id}`).toBe(true)
+      }
+  })
+
+  it.skipIf(!fs.existsSync(QURAN))('every Quranic dua or praise contains the name, after the script is unified', () => {
+    const q = ayat()
+    for (const e of entries)
+      for (const d of e.duas.filter((x) => x.kind === 'ayah')) {
+        expect(q.has(d.id), `${e.name} ${d.id}`).toBe(true)
+        expect(namesIt(q.get(d.id)!, e.name), `${e.name} ${d.id}`).toBe(true)
+      }
+  })
+})
+
+describe('«تفسير الآية» only for an ayah that contains the name (add-on 0072-add80 §2)', () => {
+  it('الجواد، الحكم، المعطي، المنان: no tafsir slide', () => {
+    expect(TAFSIR_HIDDEN.map((n) => entries.find((e) => e.n === n)!.name)).toEqual(['الجواد', 'الحكم', 'المعطي', 'المنان'])
+    for (const n of TAFSIR_HIDDEN) expect(entries.find((e) => e.n === n)!.tafsirOf).toBeNull()
+  })
+
+  it.skipIf(!fs.existsSync(QURAN))('every tafsir ayah shown contains the name', () => {
+    const q = ayat()
+    for (const e of entries) if (e.tafsirOf) expect(namesIt(q.get(e.tafsirOf)!, e.name), `${e.name} ${e.tafsirOf}`).toBe(true)
+  })
+})
+
+describe('the evidence names its subject (add-on 0072-add80 §3)', () => {
+  // Exception, by its label: `meaningAyah` is shown as «شاهد للمعنى من القرآن، لا للفظ الاسم» (الجواد، الرب), so
+  // its wording is not checked.
+  it.skipIf(!fs.existsSync(QURAN))('the names: every evidence ayah contains the name', () => {
+    const q = ayat()
+    for (const e of entries) if (e.ayah) expect(namesIt(q.get(e.ayah)!, e.name), `${e.name} ${e.ayah}`).toBe(true)
+  })
+
+  it.skipIf(!fs.existsSync(HADITH))('the names: every evidence hadith contains the name', () => {
+    const rows = hadithRows(new Set(entries.map((e) => e.hadith).filter(Boolean) as string[]))
+    for (const e of entries) if (e.hadith) expect(namesIt(rows.get(e.hadith)!.hadeeth, e.name), `${e.name} ${e.hadith}`).toBe(true)
+  })
+
+  // The topic word(s) each reminder's quote must name; all of them.
+  const REMINDER_TOPIC: Record<string, string[]> = {
+    fastBid: ['ثلاث', 'عشرة'],
+    fastMonThu: ['الاثنين', 'الخميس'],
+  }
+  // Approved exceptions: what the quote is, and why it stands.
+  const REMINDER_EXCEPTIONS: Record<string, { id: string; why: string }> = {
+    // The hadith of the Names, general to the subject (add80: «عام في الباب، فلا مشكلة»).
+    nameDay: { id: '64673', why: 'the general hadith of the 99 Names under «اسم الله لليوم»' },
+  }
+  // Known failures, to be fixed: the test fails once they are fixed, so the line is removed with the fix.
+  const REMINDER_KNOWN: Record<string, { id: string; topic: string[]; pending: string }> = {
+    // add80 §1: Friday's 65928 «مَنْ صَلَّى عَلَيَّ وَاحِدَةً…» is not about Friday, and al-Kahf has no evidence;
+    // pending Abu Dawud 1047 and the Kahf hadith of add80 §1.
+    friday: { id: '65928', topic: ['الجمعة'], pending: 'add-on 0072-add80 §1' },
+  }
+
+  it('every reminder is listed once: by its topic, as an approved exception, or as a known failure', () => {
+    const keys = Object.keys(reminders.hadiths).sort()
+    expect([...Object.keys(REMINDER_TOPIC), ...Object.keys(REMINDER_EXCEPTIONS), ...Object.keys(REMINDER_KNOWN)].sort()).toEqual(keys)
+  })
+
+  it('each reminder’s quote names its topic; the exceptions and the known failure as listed', () => {
+    const H = reminders.hadiths as Record<string, { id: string; quote: { ar: string } }>
+    for (const [k, words] of Object.entries(REMINDER_TOPIC)) for (const w of words) expect(wordsNaming(H[k].quote.ar, w).length, `${k} «${w}»`).toBeGreaterThan(0)
+    for (const [k, x] of Object.entries(REMINDER_EXCEPTIONS)) expect(H[k].id, `${k}: ${x.why}`).toBe(x.id)
+    for (const [k, x] of Object.entries(REMINDER_KNOWN)) {
+      expect(H[k].id, `${k} (${x.pending})`).toBe(x.id)
+      expect(x.topic.every((w) => wordsNaming(H[k].quote.ar, w).length > 0), `${k} is fixed: remove it from REMINDER_KNOWN (${x.pending})`).toBe(false)
+    }
+  })
+
+  // The word(s) of each calendar day that its evidence must name; all of them.
+  const DAY_TOPIC: Record<string, string[]> = {
+    ramadan: ['رمضان'],
+    last_ten: ['العشر', 'الأواخر'],
+    odd_nights: ['الوتر', 'العشر'],
+    eid_fitr: ['فطر'],
+    six_shawwal: ['شوال'],
+    arafah: ['عرفة'],
+    tashreeq: ['التشريق'],
+    muharram: ['المحرم'],
+    tasua: ['التاسع'],
+    ashura: ['عاشوراء'],
+    shaban: ['شعبان'],
+    mon_thu: ['الاثنين', 'الخميس'],
+    white_days: ['البيض'],
+  }
+  // Approved exceptions: the quoted words name the day another way, or the whole hadith (shown from D1) names it.
+  const DAY_EXCEPTIONS: Record<string, { words: string[]; inHadith?: string; why: string }> = {
+    // «من هذه الأيام»: the quote stops before «يعني أيامَ العشر», which the hadith (6255) has.
+    dhul_hijjah_ten: { words: ['الأيام'], inHadith: 'العشر', why: 'the hadith names «أيام العشر» after the quoted words' },
+    // The day of the sacrifices: «واليوم الآخر تأكلون فيه من نسككم» names it by its «نسك», not by «الأضحى».
+    eid_adha: { words: ['نسك'], why: 'named by its sacrifices («نسككم»), not by the word «الأضحى»' },
+  }
+  const events = calendar.events as { key: string; hadith_id: string; evidence: string }[]
+
+  it('every calendar day is listed once: by its topic or as an approved exception', () => {
+    expect([...Object.keys(DAY_TOPIC), ...Object.keys(DAY_EXCEPTIONS)].sort()).toEqual(events.map((e) => e.key).sort())
+  })
+
+  it('each calendar day’s evidence names its topic; the exceptions by their own words', () => {
+    for (const e of events) {
+      const words = DAY_TOPIC[e.key] ?? DAY_EXCEPTIONS[e.key].words
+      for (const w of words) expect(wordsNaming(e.evidence, w).length, `${e.key} «${w}»`).toBeGreaterThan(0)
+    }
+  })
+
+  it.skipIf(!fs.existsSync(HADITH))('an exception that leans on the whole hadith: the word is in its HadeethEnc row', () => {
+    const lean = Object.entries(DAY_EXCEPTIONS).filter(([, x]) => x.inHadith)
+    const rows = hadithRows(new Set(lean.map(([k]) => events.find((e) => e.key === k)!.hadith_id)))
+    for (const [k, x] of lean) expect(wordsNaming(rows.get(events.find((e) => e.key === k)!.hadith_id)!.hadeeth, x.inHadith!).length, k).toBeGreaterThan(0)
   })
 })

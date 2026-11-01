@@ -1,5 +1,5 @@
 {
- "_about": "The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. A dua with `praise` is one the file lists as a praise («ثناء قرآني»). `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.",
+ "_about": "The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. Add-ons 0072-add79 §2 and 0072-add80 §2 (scripts/names/add79-duas.mjs): every dua contains the name itself, a prophetic dua of HadeethEnc first, then a Quranic dua or praise (`praise`), else none and the card hides the slide; the tafsir only of an ayah that contains the name. `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.",
  "rule": "One entry a day for everyone, by the Riyadh date: (days from 2026-10-22 to that date) mod 96, never negative. Entry 1 on 2026-10-22; after the last entry the list starts again (reply 0068 question (b) is open: the card repeats until Talal decides).",
  "epoch": "2026-10-22",
  "count": 96,
@@ -12,8 +12,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:28:24"
+     "kind": "hadith",
+     "id": "5486"
     }
    ],
    "quranOnly": false,
@@ -33,12 +33,7 @@
    "ayah": "quran:11:57",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:11:57",
    "readings": {
@@ -56,12 +51,7 @@
    "ayah": "quran:42:19",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:18:10"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:42:19",
    "readings": {
@@ -79,7 +69,12 @@
    "ayah": null,
    "hadith": "5541",
    "meaningAyah": null,
-   "duas": [],
+   "duas": [
+    {
+     "kind": "hadith",
+     "id": "5542"
+    }
+   ],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -99,8 +94,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:60:4"
+     "kind": "hadith",
+     "id": "4949"
     }
    ],
    "quranOnly": false,
@@ -123,7 +118,8 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:2:127"
+     "id": "quran:35:34",
+     "praise": true
     }
    ],
    "quranOnly": false,
@@ -143,12 +139,7 @@
    "ayah": "quran:59:23",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:59:23",
    "readings": {
@@ -168,8 +159,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:7:23"
+     "kind": "hadith",
+     "id": "65461"
     }
    ],
    "quranOnly": false,
@@ -189,12 +180,7 @@
    "ayah": "quran:11:61",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:23:118"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:11:61",
    "readings": {
@@ -214,8 +200,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:2:201"
+     "kind": "hadith",
+     "id": "5486"
     }
    ],
    "quranOnly": false,
@@ -237,8 +223,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:3:8"
+     "kind": "hadith",
+     "id": "5486"
     }
    ],
    "quranOnly": false,
@@ -260,8 +246,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:23:118"
+     "kind": "hadith",
+     "id": "3727"
     }
    ],
    "quranOnly": false,
@@ -281,12 +267,7 @@
    "ayah": "quran:96:3",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:20:114"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:96:3",
    "readings": {
@@ -306,8 +287,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:2:201"
+     "kind": "hadith",
+     "id": "65726"
     }
    ],
    "quranOnly": false,
@@ -419,12 +400,7 @@
    "ayah": "quran:59:24",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:127"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:59:24",
    "readings": {
@@ -442,12 +418,7 @@
    "ayah": "quran:52:28",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:23:118"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:52:28",
    "readings": {
@@ -468,7 +439,7 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:2:127"
+     "id": "quran:20:35"
     }
    ],
    "quranOnly": false,
@@ -490,8 +461,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:7:23"
+     "kind": "hadith",
+     "id": "65925"
     }
    ],
    "quranOnly": false,
@@ -511,12 +482,7 @@
    "ayah": "quran:12:64",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:12:64",
    "readings": {
@@ -534,12 +500,7 @@
    "ayah": "quran:4:86",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:4:86",
    "readings": {
@@ -559,8 +520,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:3:8"
+     "kind": "hadith",
+     "id": "8285"
     }
    ],
    "quranOnly": false,
@@ -580,12 +541,7 @@
    "ayah": "quran:24:25",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:20:114"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:24:25",
    "readings": {
@@ -606,7 +562,7 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:3:191"
+     "id": "quran:60:5"
     }
    ],
    "quranOnly": false,
@@ -628,8 +584,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:7:23"
+     "kind": "hadith",
+     "id": "5141"
     }
    ],
    "quranOnly": false,
@@ -651,9 +607,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
+     "kind": "hadith",
+     "id": "5377"
     }
    ],
    "quranOnly": false,
@@ -675,8 +630,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:60:4"
+     "kind": "hadith",
+     "id": "3056"
     }
    ],
    "quranOnly": false,
@@ -698,8 +653,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:60:4"
+     "kind": "hadith",
+     "id": "10576"
     }
    ],
    "quranOnly": false,
@@ -719,12 +674,7 @@
    "ayah": "quran:67:14",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:67:14",
    "readings": {
@@ -744,9 +694,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
+     "kind": "hadith",
+     "id": "8280"
     }
    ],
    "quranOnly": false,
@@ -766,13 +715,7 @@
    "ayah": "quran:15:86",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:15:86",
    "readings": {
@@ -816,7 +759,7 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:18:10"
+     "id": "quran:21:112"
     }
    ],
    "quranOnly": false,
@@ -838,8 +781,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:23:118"
+     "kind": "hadith",
+     "id": "65461"
     }
    ],
    "quranOnly": false,
@@ -859,12 +802,7 @@
    "ayah": "quran:51:58",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:51:58",
    "readings": {
@@ -885,7 +823,8 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:7:23"
+     "id": "quran:5:117",
+     "praise": true
     }
    ],
    "quranOnly": false,
@@ -908,7 +847,7 @@
    "duas": [
     {
      "kind": "hadith",
-     "id": "6015"
+     "id": "10947"
     }
    ],
    "quranOnly": false,
@@ -930,8 +869,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:2:127"
+     "kind": "hadith",
+     "id": "10905"
     }
    ],
    "quranOnly": false,
@@ -951,12 +890,7 @@
    "ayah": "quran:2:158",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:127"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:2:158",
    "readings": {
@@ -977,7 +911,8 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:7:23"
+     "id": "quran:5:117",
+     "praise": true
     }
    ],
    "quranOnly": false,
@@ -999,8 +934,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:20:114"
+     "kind": "hadith",
+     "id": "3006"
     }
    ],
    "quranOnly": false,
@@ -1023,7 +958,7 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:3:26"
+     "id": "quran:60:5"
     }
    ],
    "quranOnly": false,
@@ -1045,8 +980,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:3:191"
+     "kind": "hadith",
+     "id": "5141"
     }
    ],
    "quranOnly": false,
@@ -1066,12 +1001,7 @@
    "ayah": "quran:4:99",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:4:99",
    "readings": {
@@ -1091,8 +1021,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:2:127"
+     "kind": "hadith",
+     "id": "10905"
     }
    ],
    "quranOnly": false,
@@ -1112,13 +1042,7 @@
    "ayah": "quran:2:255",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:2:255",
    "readings": {
@@ -1136,12 +1060,7 @@
    "ayah": "quran:20:82",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:20:82",
    "readings": {
@@ -1159,12 +1078,7 @@
    "ayah": "quran:35:15",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:35:15",
    "readings": {
@@ -1182,12 +1096,7 @@
    "ayah": "quran:34:26",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:89"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:34:26",
    "readings": {
@@ -1205,12 +1114,7 @@
    "ayah": "quran:6:65",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:201"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:6:65",
    "readings": {
@@ -1228,12 +1132,7 @@
    "ayah": "quran:6:18",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:60:4"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:6:18",
    "readings": {
@@ -1276,8 +1175,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:2:201"
+     "kind": "hadith",
+     "id": "5483"
     }
    ],
    "quranOnly": false,
@@ -1297,12 +1196,7 @@
    "ayah": "quran:42:19",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:42:19",
    "readings": {
@@ -1320,12 +1214,7 @@
    "ayah": "quran:12:39",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:6"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:12:39",
    "readings": {
@@ -1343,13 +1232,7 @@
    "ayah": "quran:13:9",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:13:9",
    "readings": {
@@ -1367,12 +1250,7 @@
    "ayah": "quran:82:6",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:82:6",
    "readings": {
@@ -1390,12 +1268,7 @@
    "ayah": "quran:59:23",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:127"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:59:23",
    "readings": {
@@ -1413,13 +1286,7 @@
    "ayah": "quran:13:9",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:13:9",
    "readings": {
@@ -1437,12 +1304,7 @@
    "ayah": "quran:59:23",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:59:23",
    "readings": {
@@ -1460,12 +1322,7 @@
    "ayah": "quran:51:58",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:60:4"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:51:58",
    "readings": {
@@ -1483,12 +1340,7 @@
    "ayah": "quran:11:61",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:6"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:11:61",
    "readings": {
@@ -1508,9 +1360,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
+     "kind": "hadith",
+     "id": "5377"
     }
    ],
    "quranOnly": false,
@@ -1530,12 +1381,7 @@
    "ayah": "quran:4:126",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:4:126",
    "readings": {
@@ -1553,13 +1399,7 @@
    "ayah": "quran:59:24",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:2",
-     "praise": true
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:59:24",
    "readings": {
@@ -1577,12 +1417,7 @@
    "ayah": "quran:54:55",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:201"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:54:55",
    "readings": {
@@ -1600,12 +1435,7 @@
    "ayah": "quran:4:85",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:127"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:4:85",
    "readings": {
@@ -1625,8 +1455,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:3:26"
+     "kind": "hadith",
+     "id": "8280"
     }
    ],
    "quranOnly": false,
@@ -1648,8 +1478,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:2:201"
+     "kind": "hadith",
+     "id": "3006"
     }
    ],
    "quranOnly": false,
@@ -1671,8 +1501,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:60:4"
+     "kind": "hadith",
+     "id": "5878"
     }
    ],
    "quranOnly": false,
@@ -1692,12 +1522,7 @@
    "ayah": "quran:59:23",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:59:23",
    "readings": {
@@ -1717,8 +1542,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:3:147"
+     "kind": "hadith",
+     "id": "5024"
     }
    ],
    "quranOnly": false,
@@ -1738,12 +1563,7 @@
    "ayah": "quran:12:39",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:6"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:12:39",
    "readings": {
@@ -1784,12 +1604,7 @@
    "ayah": "quran:2:115",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:2:115",
    "readings": {
@@ -1807,12 +1622,7 @@
    "ayah": "quran:85:14",
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": "quran:85:14",
    "readings": {
@@ -1832,8 +1642,8 @@
    "meaningAyah": null,
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:60:4"
+     "kind": "hadith",
+     "id": "5878"
     }
    ],
    "quranOnly": false,
@@ -1856,7 +1666,7 @@
    "duas": [
     {
      "kind": "ayah",
-     "id": "quran:3:8"
+     "id": "quran:38:35"
     }
    ],
    "quranOnly": false,
@@ -1876,12 +1686,7 @@
    "ayah": null,
    "hadith": "6209",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -1899,14 +1704,9 @@
    "ayah": null,
    "hadith": null,
    "meaningAyah": "quran:3:8",
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": true,
-   "tafsirOf": "quran:3:8",
+   "tafsirOf": null,
    "readings": {
     "meaning": "ينقل مرجع الدرر السنية إثبات علماء لاسم الجواد؛ أما سعة عطاء الله فثابتة بنصوص الوهاب والكرم.",
     "easy": "عطاء الله واسع، وهذا معنى ثابت. لذلك نقرأ هنا عن الجود والإحسان على أساس النصوص الصحيحة.",
@@ -1922,14 +1722,9 @@
    "ayah": null,
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:89"
-    }
-   ],
+   "duas": [],
    "quranOnly": true,
-   "tafsirOf": "quran:7:89",
+   "tafsirOf": null,
    "readings": {
     "meaning": "يشرح ابن كثير الفتح في سبأ بالحكم العادل المبني على العلم بحقائق الأمور.",
     "easy": "الحكم لله، وهو يعلم الحقائق ويقضي بالعدل. أما الإنسان فيحكم بما ظهر له ويلزمه الإنصاف. معرفة الحكم تجعلك تطلب الحق، وتقبل الرجوع عن خطئك، ولا تمنح رأيك حصانة من المراجعة.",
@@ -1945,12 +1740,7 @@
    "ayah": null,
    "hadith": "8292",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -1970,8 +1760,8 @@
    "meaningAyah": "quran:1:2",
    "duas": [
     {
-     "kind": "ayah",
-     "id": "quran:3:8"
+     "kind": "hadith",
+     "id": "5503"
     }
    ],
    "quranOnly": false,
@@ -1991,12 +1781,7 @@
    "ayah": null,
    "hadith": "5797",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:59:10"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -2037,12 +1822,7 @@
    "ayah": null,
    "hadith": "3389",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -2060,12 +1840,7 @@
    "ayah": null,
    "hadith": "4316",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:2:127"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -2083,12 +1858,7 @@
    "ayah": null,
    "hadith": "8290",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -2109,7 +1879,7 @@
    "duas": [
     {
      "kind": "hadith",
-     "id": "5471"
+     "id": "5483"
     }
    ],
    "quranOnly": false,
@@ -2129,14 +1899,9 @@
    "ayah": null,
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:28:24"
-    }
-   ],
+   "duas": [],
    "quranOnly": true,
-   "tafsirOf": "quran:28:24",
+   "tafsirOf": null,
    "readings": {
     "meaning": "العطاء من الله، وتوزيع البشر سبب لا يستقل بإيجاد النعمة؛ ويبين تفسير الوهاب سعة عطاياه.",
     "easy": "وراء ما يصل إليك من خير فضل المعطي. اشكر من أحسن إليك، وأد حقوق الأسباب، مع معرفة أن الناس لا يستقلون بعطاء خارج مشيئة الله. واسأله الخير الذي يصلح دينك ودنياك.",
@@ -2151,14 +1916,9 @@
    "ayah": null,
    "hadith": null,
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:3:8"
-    }
-   ],
+   "duas": [],
    "quranOnly": true,
-   "tafsirOf": "quran:3:8",
+   "tafsirOf": null,
    "readings": {
     "meaning": "تنقل الموسوعة العقدية في الدرر السنية أن المنان «كثير العطاء»، وأن معناه «المعطي ابتداءً»؛ ويؤيده معنى الوهاب في تفسير آل عمران.",
     "easy": "المنان كثير الإحسان، وعطاياه فضل منه. حين تسأل، ابدأ بحمده واعترف بنعمه، واجعل الهداية والرحمة في مقدمة حاجاتك. والمنّ من الله كمال وفضل يبتدئ به عباده، أما منّ العبد بعطيته على الناس فمذموم: «لا تبطلوا صدقاتكم بالمن والأذى» ({{البقرة: 264|quran:2:264}}).",
@@ -2173,12 +1933,7 @@
    "ayah": null,
    "hadith": "10416",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:1:6"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {
@@ -2196,12 +1951,7 @@
    "ayah": null,
    "hadith": "8292",
    "meaningAyah": null,
-   "duas": [
-    {
-     "kind": "ayah",
-     "id": "quran:7:23"
-    }
-   ],
+   "duas": [],
    "quranOnly": false,
    "tafsirOf": null,
    "readings": {

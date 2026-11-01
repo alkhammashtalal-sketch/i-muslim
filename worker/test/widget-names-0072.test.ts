@@ -158,7 +158,9 @@ describe('the name of the day in the widgets’ file (0072-add10 §1)', () => {
           expect(p.url).toBe(`imuslim://quran/${s}/${a}`)
           expect(p.meaning).toBeNull()
         }
-      } else expect(kinds[0]).toBe('hadith')
+      } else if (e.hadith) expect(kinds[0]).toBe('hadith')
+      // Add-on 0072-add79 §2: the three with no evidence and no dua that names them show their reading alone.
+      else expect(kinds).toEqual(['reading'])
       // No dua comes before the evidence, and the tafsir is of the ayah shown.
       if (e.hadith && !e.ayah && !e.meaningAyah) expect(kinds).not.toContain('ayah')
       if (kinds.includes('meaning')) expect(e.tafsirOf).toBe(firstAyah)
