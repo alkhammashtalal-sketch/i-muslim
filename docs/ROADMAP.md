@@ -83,6 +83,7 @@ Talal, 31 October 23:09: «خلاص أجّلها للإصدار القادم». 
   - the prayer lesson redesigned «الهدف أولًا، والتفاصيل بزر»: each step shows its name, the model, what is said in Arabic with its pronunciation and translation, progress dots, play and speed; all the evidence and details stay under an «ℹ︎» button, nothing removed; the model unchanged, cap included;
   - locking apps until the prayer (Screen Time API, FamilyControls), which needs Apple's «Family Controls (Distribution)» entitlement, requested by Talal (relay/w1/0072-store/family-controls-request.md).
   - Not done: reminding friends (it needs accounts, against «no sign-in»), and preaching in alerts.
+- **Ayat al-Kursi in the morning and evening adhkar** under a «في المسألة خلاف» box, after Ubayy ibn Ka'b's hadith is fetched with its takhrij and al-Bukhari's hadith on reciting it at sleep (add-on 0072-add77 §2). Off in 1.1: dorar.net and sunnah.com answered 403, and Ibn Baz's pages give it after each prayer and at sleep only. The UI is built on branch `kursi-0072` (`4c3e8c8`, data `pending`). The encyclopedia has no «إذا أويت إلى فراشك فاقرأ آية الكرسي» (searched 1 November); it has 10950 (after each prayer, al-Nasa'i al-Kubra, sahih) and 5879 (the mu'awwidhat at sleep, al-Bukhari).
 - **Urdu AM/PM** in Latin letters inside the Urdu screen (add-on 0072-add58 §3).
 
 ## After 1.1
