@@ -1,3 +1,5 @@
+import { resyncQf } from './quran/downloads'
+import { prefetchQcf } from './quran/qcf'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { AnswerResponse, AskResponse, Quote } from '../../shared/api'
 import { ask, awaitAnswer, NetworkError, pendingAsks, USE_MOCK, type DemoKind } from './api/client'
@@ -100,6 +102,22 @@ export default function App() {
     langRef.current = lang
   }, [lang])
   useEffect(() => installMediaSession(() => langRef.current), [])
+  // Quran Foundation's downloaded recitations synced again within their week, at start (a few seconds after, never
+  // waited for) and when the connection returns (add-on 0072-add71 §1; downloads.ts resyncQf). Nothing is asked when
+  // none is downloaded, which is always so with the flag off.
+  useEffect(() => {
+    const run = () => void resyncQf().catch(() => undefined)
+    const t = window.setTimeout(() => {
+      run()
+      // And whether «صفحة» may draw the QCF pages (only when their fonts are in this build; never waited for).
+      prefetchQcf()
+    }, 3000)
+    window.addEventListener('online', run)
+    return () => {
+      window.clearTimeout(t)
+      window.removeEventListener('online', run)
+    }
+  }, [])
   // «حسب إعداد الجوال» reads the phone's Text Size (reply 0047 §3).
   useEffect(followPhoneTextSize, [])
   const t = STRINGS[lang]

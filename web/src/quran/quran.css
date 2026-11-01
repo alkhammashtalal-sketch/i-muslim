@@ -477,6 +477,41 @@
   text-align: center;
 }
 
+/* «صفحة» in Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2; SuraView QcfLines): the Madinah page's own
+   lines, each full line justified edge to edge, the opening pages centred. The size follows the column so a line fits
+   its width; the gap between lines leaves the marks of one line clear of the next (CLAUDE.md §8). */
+.qcf-page {
+  container-type: inline-size;
+  direction: rtl;
+  margin-block: 8px 4px;
+}
+.qcf-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  white-space: nowrap;
+  font-size: min(6.1cqi, 34px);
+  line-height: 2.05;
+}
+.qcf-page.is-opening .qcf-line {
+  justify-content: center;
+  gap: 0.25em;
+}
+.qcf-word {
+  cursor: pointer;
+}
+.qcf-word.is-selected,
+.qcf-word.is-reciting {
+  background: var(--ayah-highlight, rgba(214, 178, 94, 0.28));
+  border-radius: 4px;
+}
+.qcf-end {
+  font-family: var(--font-ui, inherit);
+  font-size: 0.62em;
+  display: inline-flex;
+  align-items: center;
+}
+
 /* ---------- The two levels of touch and the tajweed (add-ons 0072-add65 §3, 0072-add66) ----------
    The reading: a long press opens a word's sheet, so the browser's own long press (text selection, the callout) is
    off on the ayat; a tap is as before. The colours are colour only: no size, weight, padding or line height changes,

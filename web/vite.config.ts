@@ -42,6 +42,10 @@ export default defineConfig(({ mode }) => {
     closeBundle() {
       const dir = path.resolve(here, 'dist/sounds')
       for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (serverOnly(`sounds/${f}`)) fs.rmSync(path.join(dir, f))
+      // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2; 604 files, about 94 MB): in the phone apps only with
+      // QCF_IN_APP=1, a size Talal decides (relay/w1/0072-review-queue/qf-report.md). Without them «صفحة» on the phone
+      // stays the Complex's text (web/src/quran/qcf.ts finds no qcf/index.json).
+      if (process.env.QCF_IN_APP !== '1') fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })
     },
   }
 
@@ -51,6 +55,9 @@ export default defineConfig(({ mode }) => {
       __ASK_MOCK__: JSON.stringify(process.env.VITE_ASK_MODE === 'mock'),
       // '' on the web; the Worker's origin in the native build (web/src/api/base.ts).
       __API_BASE__: JSON.stringify(apiBase),
+      // Quran Foundation's QCF page fonts are in this build (add-on 0072-add71 §2): web/public/qcf fetched, and on the
+      // phones only with QCF_IN_APP=1. Without them the app never asks about the pages.
+      __QCF_FONTS__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/qcf/index.json')) && (!native || process.env.QCF_IN_APP === '1')),
       // «الإصدار 1.0.0» in «عن التطبيق» and the settings (reply 0042), read from the build.
       __APP_VERSION__: JSON.stringify(pkg.version),
     },
@@ -82,7 +89,8 @@ export default defineConfig(({ mode }) => {
               // The large icons are fetched by the browser when installing; precaching them would add ~650 KB to the first visit.
               // The shamsa of the share images (620 KB, add-on 0072-add10 §3) is fetched when a sheet opens.
               // The app icons' thumbnails (add-on 0072-add31 §2) are the iPhone app's settings only; the web never shows them.
-              globIgnores: ['**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png'],
+              // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
+              globIgnores: ['**/qcf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png'],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -105,6 +113,12 @@ export default defineConfig(({ mode }) => {
                       },
                     ],
                   },
+                },
+                {
+                  // A QCF page font once shown stays for offline (add-on 0072-add71 §2; their guide allows caching them).
+                  urlPattern: ({ url }) => /^\/qcf\/v2\/p\d{1,3}\.woff2$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: { cacheName: 'qcf-fonts', expiration: { maxEntries: 700 }, cacheableResponse: { statuses: [200] } },
                 },
                 {
                   // The tajweed spans and the word-by-word meanings (add-ons 0072-add65, 0072-add66; a few KB per sura):

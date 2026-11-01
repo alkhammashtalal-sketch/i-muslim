@@ -7,11 +7,13 @@ const CSP = [
   "style-src 'self'",
   "img-src 'self' data:",
   "font-src 'self'",
-  // Human recitation (command 17): the chosen reciter's audio host only, played on the user's press.
+  // Human recitation (command 17): the chosen reciter's audio host only, played on the user's press. The second host is
+  // where Quran Foundation's chapter audio_url points (add-on 0072-add71; src/qf-extras.ts audioOrigins), asked only
+  // while QF_EXTRAS is on; it is here already because the app's CSP travels inside the iOS and Android builds.
   // blob: the downloaded sura in the browser, played from its Cache Storage copy (reply 0056 أ).
-  "media-src 'self' blob: https://cdn.mp3quran.net",
+  "media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com",
   // And downloaded on the user's press, to play with no connection (reply 0056 أ; web/src/quran/downloads.ts).
-  "connect-src 'self' https://cdn.mp3quran.net",
+  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com",
   "manifest-src 'self'",
   "worker-src 'self'",
   "object-src 'none'",

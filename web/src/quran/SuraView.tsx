@@ -10,7 +10,7 @@ import { AyahEnd } from './AyahEnd'
 import { loadPrefs, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
 import { ListenBar } from './Listen'
-import { useRecitationHighlight } from './recitation'
+import { useRecitation, useRecitationHighlight } from './recitation'
 import { MushafLinesNote } from '../v2/daily/MushafLinesNote'
 import { isSajda } from '../v2/reading/meta'
 import { SajdaBadge } from '../v2/reading/SajdaBadge'
@@ -18,6 +18,9 @@ import { ayahDigits, useReaderDisplay } from './reader-display'
 import { IcTextSize, ReaderDisplaySheet } from '../v2/reading/ReaderDisplay'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { ayahText, mushafFamily, mushafInfo, READER_MUSHAF, useMushafKey, useUthmaniSura, type UthmaniSura } from './uthmani'
+import { qcfFamily, useQcfPages, type QcfPage } from './qcf'
+import { linesOf } from './qcf-match'
+import { QF_PAGES_CREDIT } from './qf-strings'
 import { useLongPress, wordAtPoint } from './longpress'
 import type { WordStart } from './AyahSheet'
 import { AyahWords } from './AyahWords'
@@ -53,6 +56,53 @@ function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
 function uthmaniText(u: UthmaniSura | null | undefined, aya: number): string | null {
   const a = u?.ayat[aya - 1]
   return a && a.aya === aya ? ayahText(a) : null
+}
+
+/** A Madinah page in Quran Foundation's QCF V2 font (add-on 0072-add71 §2): its own lines, only this sura's words, each
+ *  word a span of its ayah (its tap, its selection, its recitation light; the ayah's first word carries its id), its
+ *  end the app's own marker. Drawn only for a page whose words matched the Complex's letter for letter (qcf.ts). */
+type Press = Omit<ReturnType<typeof useLongPress>, 'swallow'> & { swallow: () => boolean }
+function QcfLines({ sura, page, selected, onOpen, press }: { sura: number; page: QcfPage; selected?: number; onOpen: (aya: number) => void; press: Press }) {
+  // The tap and the long press as on the Complex's text (add66 §3): a word's long press opens its word sheet.
+  const handlers = {
+    onPointerDown: press.onPointerDown,
+    onPointerMove: press.onPointerMove,
+    onPointerUp: press.onPointerUp,
+    onPointerCancel: press.onPointerCancel,
+    onPointerLeave: press.onPointerLeave,
+    onContextMenu: press.onContextMenu,
+  }
+  const tap = (aya: number) => () => {
+    if (press.swallow()) return
+    onOpen(aya)
+  }
+  const rec = useRecitation()
+  const reciting = (rec.status === 'playing' || rec.status === 'paused') && rec.sura === sura ? rec.aya : 0
+  // The ayah's id on its first word (p = 1), wherever that is: a tail on the next page carries none.
+  const starts = new Set(page.words.filter((w) => w.s === sura && w.t === 'word' && w.p === 1).map((w) => w.a))
+  const seen = new Set<number>()
+  return (
+    <div className={`qcf-page${page.page <= 2 ? ' is-opening' : ''}`} style={{ fontFamily: `'${qcfFamily(page.page)}'` }} data-qcf-page={page.page}>
+      {linesOf(page.words, sura).map((line) => (
+        <div key={line.line} className="qcf-line" data-line={line.line}>
+          {line.words.map((w) => {
+            const first = starts.has(w.a) && !seen.has(w.a)
+            if (first) seen.add(w.a)
+            const cls = `ayah${selected === w.a ? ' is-selected' : ''}${reciting === w.a ? ' is-reciting' : ''}`
+            return w.t === 'end' ? (
+              <span key={`${w.a}-e`} className={`qcf-end ${cls}`} data-aya={w.a} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)}>
+                <AyahNumber aya={w.a} />
+              </span>
+            ) : (
+              <span key={`${w.a}-${w.p}`} className={`qcf-word ${cls}`} data-aya={w.a} data-qcf-word={w.p - 1} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)} {...handlers}>
+                {w.c}
+              </span>
+            )
+          })}
+        </div>
+      ))}
+    </div>
+  )
 }
 
 /** Split into runs of ayat that share a mushaf page. */
@@ -105,18 +155,28 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   // Another riwaya than Hafs: its own text and count, not tied to the reader's ayat, its tap or Hafs's recitation.
   const ownCount = mushaf !== READER_MUSHAF
   const otherRiwaya = mode === 'mushaf' && !!uth && ownCount
-  // The ayat are on the page once the sura and, in «صفحة», the mushaf's file have come (or failed).
-  const shown = !!s && (mode !== 'mushaf' || uth !== undefined)
-  const fontVar = { '--mushaf-font': `'${mushafFamily(mushaf)}'` } as CSSProperties
-  useRecitationHighlight(sura, shown && !otherRiwaya)
   // «التجويد الملوّن» (add66 §5): off by default; on, the page view in the Complex's Hafs text is coloured by its tajweed
   // (only ayat whose letters agree with QUL's; the others stay plain). Colour only: no line height or size changes.
   const colors = useTajweedColors()
+  // Hafs in «صفحة» with the Complex's file here: the pages that Quran Foundation's QCF V2 fonts draw (add-on
+  // 0072-add71 §2), only while the server has them on and each page matches; an empty map keeps every page as it was.
+  // Not with «التجويد الملوّن» on: the QCF glyphs cannot carry the colours, so the coloured Complex text stays.
+  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], sura, s?.ayat.length ?? 0, mode === 'mushaf' && !!uth && !ownCount && !!s && !colors)
+  // The ayat are on the page once the sura and, in «صفحة», the mushaf's file (and the QCF answer) have come (or failed).
+  const shown = !!s && (mode !== 'mushaf' || (uth !== undefined && qcf !== undefined))
+  const fontVar = { '--mushaf-font': `'${mushafFamily(mushaf)}'` } as CSSProperties
+  useRecitationHighlight(sura, shown && !otherRiwaya)
   const uthHafs = mode === 'mushaf' && !!uth && !ownCount
   const tajweed = useSuraTajweed(sura, colors && uthHafs)
   // The long press (add66 §3): the word under the finger, of the text that is on the page.
   const long = useLongPress((el, x, y) => {
     const aya = Number((el as HTMLElement).dataset.aya)
+    // A word of a QCF page (add-on 0072-add71): its place in the ayah, which matched the Complex's word there.
+    const qw = (el as HTMLElement).dataset.qcfWord
+    if (qw !== undefined && aya && onWordLong) {
+      onWordLong(aya, { kind: 'complex', i: Number(qw) })
+      return true
+    }
     const w = aya ? wordAtPoint(x, y, el) : null
     if (w === null || !onWordLong) return false
     onWordLong(aya, { kind: uthHafs && uthmaniText(uth, aya) ? 'complex' : 'reading', i: w })
@@ -228,7 +288,7 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
         </button>
       </div>
       <ReaderDisplaySheet open={displayOpen} onClose={() => setDisplayOpen(false)} sura={sura} aya={selected ?? scrollTo ?? 1} />
-      <MushafLinesNote pageMode={mode === 'mushaf'} />
+      <MushafLinesNote pageMode={mode === 'mushaf' && !qcf?.size} />
 
       {!s || !shown ? (
         // «صفحة» waits for the Complex's text (a local file), so the page never shows one text and then another.
@@ -260,6 +320,15 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
               {ownCount && ` ${DISPLAY[lang].mushafOwnCount}`}
             </p>
           )}
+          {mode === 'mushaf' && uth && !!qcf?.size && (
+            // The page fonts' credit, visible where they are drawn (add-on 0072-add71 §2; the Developer Terms §3.1).
+            <p className="small mushaf-source" data-testid="qcf-credit">
+              {QF_PAGES_CREDIT[lang]}{' '}
+              <a className="text-link" href="https://quran.foundation" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
+                Quran Foundation
+              </a>
+            </p>
+          )}
 
           {otherRiwaya && uth ? (
             // Another riwaya (Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, Shu‘ba): its ayat by its own numbers, as one
@@ -279,6 +348,9 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
             <div className={`mushaf${uth ? ' mushaf-uthmani' : ''}`} lang="ar" dir="rtl" style={uth ? fontVar : undefined} data-mushaf={uth ? mushaf : undefined}>
               {byPage(s.ayat).map((g) => (
                 <section key={g.page} aria-label={fmt(t.pageMark, { n: num(g.page) })}>
+                  {qcf?.get(g.page) ? (
+                    <QcfLines sura={sura} page={qcf.get(g.page)!} selected={selected} onOpen={onOpen} press={long} />
+                  ) : (
                   <p className="mushaf-text">
                     {g.ayat.map((a) => (
                       <span key={a.aya} {...ayahProps(a)}>
@@ -286,6 +358,7 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
                       </span>
                     ))}
                   </p>
+                  )}
                   {/* Under a page whose text carries ۩: the place, with no ruling (reply 0032 C-8). */}
                   {g.ayat
                     .filter((a) => isSajda(sura, a.aya))

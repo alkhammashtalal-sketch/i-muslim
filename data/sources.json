@@ -77,6 +77,41 @@
    "site": "https://fonts.qurancomplex.gov.sa/ten-readings"
   },
   {
+   "id": "qf",
+   "group": "quran",
+   "flag": "qf",
+   "name": "Quran Foundation",
+   "take": {
+    "ar": "خطوط صفحات المصحف المدني بسطوره، وتلاوات قرّاء لم تجتز توقيتاتهم في المصدر الأول الفحص، بتوقيت آياتها",
+    "en": "The Madinah Mushaf's page fonts with its lines, and recitations by reciters whose timings failed the check at our first source, with their ayah timings",
+    "ur": "مدنی مصحف کے صفحات کے خطوط اس کی سطروں سمیت، اور ان قاریوں کی تلاوتیں جن کے اوقات پہلے ماخذ میں جانچ میں پورے نہیں اترے، آیات کے اوقات کے ساتھ",
+    "id": "Fon halaman Mushaf Madinah beserta barisnya, dan tilawah para qari yang waktu ayatnya tidak lolos pemeriksaan di sumber pertama kami, beserta waktu ayatnya",
+    "ms": "Fon halaman Mushaf Madinah bersama barisnya, dan bacaan para qari yang masa ayatnya tidak lulus semakan di sumber pertama kami, bersama masa ayatnya",
+    "tr": "Medine Mushafı'nın satırlarıyla sayfa yazı tipleri ve ayet zamanlamaları ilk kaynağımızda denetimi geçemeyen kârilerin tilavetleri, ayet zamanlamalarıyla",
+    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitants dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets",
+    "es": "Las fuentes de las páginas del Mushaf de Medina con sus líneas, y las recitaciones de recitadores cuyos tiempos no superaron la verificación en nuestra primera fuente, con los tiempos de las aleyas",
+    "bn": "মদীনা মুসহাফের পৃষ্ঠার ফন্ট তার লাইনসহ, এবং যে ক্বারীদের সময়সূচি আমাদের প্রথম উৎসে যাচাইয়ে উত্তীর্ণ হয়নি তাদের তিলাওয়াত, আয়াতের সময়সূচিসহ",
+    "hi": "मदीना मुसहफ़ के पृष्ठों के फ़ॉन्ट उसकी पंक्तियों सहित, और उन क़ारियों की तिलावतें जिनकी समय-सारणी हमारे पहले स्रोत में जाँच में खरी नहीं उतरी, आयतों की समय-सारणी सहित"
+   },
+   "terms": {
+    "ar": "من واجهتهم البرمجية عبر خادمنا وحده؛ الصوت والتوقيت لا يُحفظان عندنا فوق أسبوع، والتنزيل عبر مزامنتهم وحدها، والخطوط محزومة في التطبيق بذكرهم.",
+    "en": "From their API through our server only; audio and timings are never kept over a week, downloads go through their Content Sync only, and the fonts are bundled with the app with their credit.",
+    "ur": "ان کے نظام سے صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، ڈاؤن لوڈ صرف ان کی ہم آہنگی سے، اور خطوط ان کے ذکر کے ساتھ ایپ میں شامل ہیں۔",
+    "id": "Dari API mereka melalui server kami saja; audio dan waktu ayat tidak disimpan lebih dari seminggu, unduhan hanya melalui Content Sync mereka, dan fon disertakan dalam aplikasi dengan menyebut mereka.",
+    "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, muat turun hanya melalui Content Sync mereka, dan fon disertakan dalam aplikasi dengan menyebut mereka.",
+    "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır, yazı tipleri onlar anılarak uygulamaya dahildir.",
+    "fr": "Depuis leur API, par notre serveur seulement ; l’audio et le minutage ne sont jamais gardés plus d’une semaine, les téléchargements passent par leur Content Sync seulement, et les polices sont intégrées à l’application avec leur mention.",
+    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, las descargas pasan solo por su Content Sync, y las fuentes van integradas en la aplicación con su mención.",
+    "bn": "তাদের সিস্টেম থেকে শুধু আমাদের সার্ভারের মাধ্যমে; অডিও ও সময়সূচি এক সপ্তাহের বেশি রাখা হয় না, ডাউনলোড শুধু তাদের সিঙ্ক দিয়ে, আর ফন্টগুলো তাদের উল্লেখসহ অ্যাপে যুক্ত।",
+    "hi": "उनके सिस्टम से केवल हमारे सर्वर के ज़रिए; आवाज़ और समय-सारणी एक सप्ताह से अधिक नहीं रखी जाती, डाउनलोड केवल उनके सिंक से, और फ़ॉन्ट उनके उल्लेख के साथ ऐप में शामिल हैं।"
+   },
+   "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms",
+   "fetched": [
+    "2026-11-01"
+   ],
+   "site": "https://quran.foundation"
+  },
+  {
    "id": "qul",
    "group": "quran",
    "name": "QUL (Quranic Universal Library)",

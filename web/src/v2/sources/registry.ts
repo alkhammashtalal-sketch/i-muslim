@@ -37,6 +37,8 @@ export type Source = {
   /** The credit a licence asks for, word for word (the reciters' photos, reply 0047 §1): on the row and in its sheet. */
   credit?: Text
   site?: string
+  /** 'qf': a row shown only while our server has Quran Foundation's extras on (add-on 0072-add71; qf-extras.ts). */
+  flag?: 'qf'
 }
 
 export const GROUPS = data.groups as Group[]

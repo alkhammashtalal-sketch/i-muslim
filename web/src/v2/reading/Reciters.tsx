@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { useI18n } from '../../i18n'
 import { foldArabic, fmt } from '../../quran/format'
 import { navigate } from '../../quran/route'
-import { RECITERS, reciterLabel, setReciter, useReciter, type Reciter } from '../../quran/recitation'
+import { reciterLabel, setReciter, useAllReciters, useReciter, type Reciter } from '../../quran/recitation'
+import { QF_RECITERS_NOTE } from '../../quran/qf-strings'
 import { IcSearch, IcStar } from './icons'
 import { RIWAYA } from './meta'
 import { ReciterAvatar } from './ReciterAvatar'
@@ -19,6 +20,8 @@ export function Reciters() {
   const r = useReadingStrings()
   const chosen = useReciter()
   const { favReciters } = useReading()
+  // mp3quran's reciters, then Quran Foundation's while our server lists them (add-on 0072-add71 §1).
+  const RECITERS = useAllReciters()
   const [q, setQ] = useState('')
   const [filter, setFilter] = useState<string>('all')
   const riwayat = [...new Set(RECITERS.map((x) => RIWAYA[x.read]).filter((x): x is string => !!x))]
@@ -108,6 +111,15 @@ export function Reciters() {
       )}
       {shown.length === 0 && <p className="rd-empty">{r.noReciters}</p>}
       <p className="rd-note">{r.recitersNote}</p>
+      {RECITERS.some((x) => x.qf) && (
+        // The source of the Quran Foundation reciters, in the reciters' sheet (add-on 0072-add71 §1).
+        <p className="rd-note" data-testid="qf-reciters-credit">
+          {QF_RECITERS_NOTE[lang]}{' '}
+          <a className="text-link" href="https://quran.foundation" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
+            Quran Foundation
+          </a>
+        </p>
+      )}
     </div>
   )
 }

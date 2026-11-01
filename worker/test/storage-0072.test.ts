@@ -19,11 +19,13 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as co
 /** The inventory (README): the keys of web/src that hold the person's data (muslim.review.v1 since bb8ddc2;
  *  muslim.extraReminders.v1, the optional reminders of add-on 0072-add30 §5, native/alert-prefs.ts; muslim.fajrAlarm.v1,
  *  the Fajr alarm's switch and sound, native/fajr-alarm.ts, add-on 0072-add34 §ب6; muslim.prayer.minutes.v1, each
- *  prayer's own minutes, v2/daily/store.ts, add-on 0072-add69 §3). */
+ *  prayer's own minutes, v2/daily/store.ts, add-on 0072-add69 §3; imuslim.qf.sync.v1, the Content Sync copy's file list and
+ *  time of the Quran Foundation recitations downloaded, quran/downloads.ts, add-on 0072-add71 §1). */
 const INVENTORY = [
   'ask.pending',
   'imuslim.downloads.queue.v1',
   'imuslim.downloads.v1',
+  'imuslim.qf.sync.v1',
   'imuslim.reader.v1',
   'imuslim.recitation.options.v1',
   'imuslim.reciter.v1',
@@ -163,12 +165,12 @@ describe('1. the inventory: one storage for every file', () => {
     expect(all.filter((f) => /\bindexedDB\b/.test(code(f)))).toEqual([])
   })
 
-  it('every key literal of web/src is in the inventory and is a user key (29); the session tab is not', () => {
+  it('every key literal of web/src is in the inventory and is a user key (30); the session tab is not', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(29)
+    expect(INVENTORY).toHaveLength(30)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
@@ -658,7 +660,7 @@ describe('5. «نسخة احتياطية من بياناتي» and «استعا�
     expect(b.v).toBe(1)
     expect(Object.keys(b.data)).not.toContain('imuslim.downloads.v1')
     expect(Object.keys(b.data)).not.toContain('ask.pending')
-    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'muslim.review.v1'])
+    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.review.v1'])
     expect(Object.keys(b.data)).not.toContain('workbox-something')
     expect(Object.keys(b.data)).toHaveLength(15)
     const back = parseBackup(JSON.stringify(b, null, 1))

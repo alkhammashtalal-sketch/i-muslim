@@ -40,9 +40,12 @@ describe('§5 the font and sizes', () => {
     expect(read('docs/COMPONENTS.csv')).toMatch(/^font,Amiri Quran \(@fontsource\/amiri-quran 5\.3\.0\),.*SIL Open Font License 1\.1$/m)
     const css = read('web/src/quran/quran.css')
     expect(css).toContain("url('../../node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff2')")
-    // The Complex's font is the one other face (reader-hafs-font.test.ts); no page fonts (QCF) and no other Quran font.
+    // The Complex's font is the one other face (reader-hafs-font.test.ts); no other Quran font in the CSS. Quran
+    // Foundation's QCF page fonts (add-on 0072-add71 §2) are loaded per page at run time (web/src/quran/qcf.ts), never
+    // declared here.
     expect(css.match(/@font-face \{\n  font-family: '[^']+'/g)).toEqual(["@font-face {\n  font-family: 'Amiri Quran Text'", "@font-face {\n  font-family: 'KFGQPC Hafs'"])
-    expect(css).not.toMatch(/me_quran|QCF/i)
+    expect(css).not.toMatch(/me_quran/i)
+    expect(css).not.toMatch(/@font-face \{[^}]*QCF/i)
   })
   it('a stored value is made safe: unknown steps, digits or fonts fall back to the defaults', () => {
     expect(disp.cleanDisplay({ quran: 9, translation: 1.15, tafsir: '1.3', digits: 'roman', font: 'kfgqpc' })).toEqual({ quran: 1, translation: 1.15, tafsir: 1, digits: 'arab', font: 'amiri' })

@@ -22,7 +22,8 @@ import {
   useDownloads,
 } from '../../quran/downloads'
 import { DOWNLOADS } from '../../quran/download-strings'
-import { RECITERS, reciterLabel, useOnline, useReciter } from '../../quran/recitation'
+import { allReciters, reciterLabel, useOnline, useReciter } from '../../quran/recitation'
+import { QF_NO_OFFLINE } from '../../quran/qf-strings'
 import { navigate } from '../../quran/route'
 import { ReciterAvatar } from './ReciterAvatar'
 import { PageHead } from './ui'
@@ -44,6 +45,13 @@ export function SuraDownload({ sura }: { sura: number }) {
   const here = isDownloaded(reciter.read, sura)
   const mine = d.job && d.job.read === reciter.read && d.job.sura === sura ? d.job : null
   const failed = d.failed?.read === reciter.read && d.failed.sura === sura
+  // A Quran Foundation reciter while Content Sync is not open to us: said plainly, and no button (add-on 0072-add71 §1).
+  if (reciter.qf && !reciter.offline && !here)
+    return (
+      <p className="small listen-note" data-testid="qf-no-offline">
+        {QF_NO_OFFLINE[lang]}
+      </p>
+    )
   if (here)
     return (
       <p className="dl-done small" data-testid="sura-downloaded">
@@ -105,6 +113,14 @@ export function MushafDownload() {
   const rangeHave = q?.all ? q.all.filter((x) => isDownloaded(reciter.read, x)).length : 0
   const suraName = (n: number) => suras?.find((x) => x.n === n)?.name ?? num(n)
   const busy = !online || !!d.job
+  if (reciter.qf && !reciter.offline && !have)
+    return (
+      <section className="rd-card dl-card" data-testid="mushaf-download">
+        <p className="small listen-note" data-testid="qf-no-offline">
+          {QF_NO_OFFLINE[lang]}
+        </p>
+      </section>
+    )
   if (have === 114)
     return (
       <section className="rd-card dl-card" data-testid="mushaf-download">
@@ -255,7 +271,7 @@ export function DownloadsPage() {
             {fmt(t.total, { size: formatBytes(downloadedBytes(), lang) })}
           </p>
           {reads.map((read) => {
-            const r = RECITERS.find((x) => x.read === read)
+            const r = allReciters().find((x) => x.read === read)
             if (!r) return null
             const name = reciterLabel(r, lang)
             const list = downloadedSuras(read)

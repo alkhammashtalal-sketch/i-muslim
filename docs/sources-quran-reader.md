@@ -234,6 +234,57 @@
 ### بلا صورة مرخّصة: يبقى الرمز الحالي (76 قارئًا)
 إبراهيم العسيري، شيخ أبو بكر الشاطري، أحمد الحواشي، أحمد صابر، أكرم العلاقمي، إدريس أبكر، الزين محمد أحمد، توفيق الصايغ، خالد الجليل، خالد القحطاني، خالد عبدالكافي، خليفة الطنيجي، داود حمزة، سعد الغامدي، سهل ياسين، زكي داغستاني، صالح الصاهود، صالح الهبدان، صلاح البدير، صلاح الهاشم، صلاح بو خاطر، عادل ريان، عبدالبارئ الثبيتي، عبدالبارئ محمد، عبدالعزيز الزهراني، عبدالله البعيجان، عبدالله المطرود، عبدالله خياط، عبدالمحسن الحارثي، عبدالمحسن العبيكان، عبدالهادي أحمد كناكري، عبدالودود حنيف، عبدالولي الأركاني، علي جابر، عماد زهير حافظ، فارس عباد، نعمة الحسان، هاني الرفاعي، محمد الطبلاوي، محمد أيوب، محمد صالح عالم شاه، محمد عبدالكريم، ماجد الزامل، خالد المهنا، جمعان العصيمي، يوسف بن نوح أحمد، محمد رشاد الشريف، أحمد الطرابلسي، أحمد عامر، بندر بليله، وديع اليمني، رعد محمد الكردي، عبدالرحمن العوسي، محمد خليل القارئ، إبراهيم الدوسري، عبدالرحمن الماجد، عبدالله الموسى، عبدالله الخلف، منصور السالمي، محمد البخيت، أحمد خليل شاهين، عبدالرشيد صوفي، أحمد النفيس، أحمد ديبان، بيشه وا قادر الكردي، هيثم الدخين، عبدالعزيز التركي، أحمد عيسى المعصراوي، سيد أحمد هاشمي، خالد كريم محمدي، حسن صالح، صالح الشمراني، عيسى عمر سناكو، أنس العمادي، محمد برهجي، حسن الدغريري.
 
+## الملحق 0072-add71: Quran Foundation (ك) للقرّاء العشرة وصفحات المصحف (1 نوفمبر)
+
+**المرجع:** https://api-docs.quran.foundation، قُرئ يوم 1 نوفمبر 2026. النصوص بحروفها:
+
+- **شروط المطوّرين** (https://api-docs.quran.foundation/legal/developer-terms، «Last updated: 2026-10-11»):
+  > §1 «QF Content: Quran text, translations, metadata, audio, reflections, and any other content returned by the APIs.»
+  >
+  > §2.2 «Developer may display QF Content to end users within the Application, provided that: The text of the Quran is not modified in any way. QF Content is not sold, sublicensed, or redistributed, except as expressly permitted below.»
+  >
+  > §2.2 «Private backend versus redistribution. Serving QF Content from a Developer-controlled backend within the Application's end-user experience is not, by itself, redistribution.»
+  >
+  > §3.1 «Cache or store QF Content longer than 1 week unless it is obtained and maintained through the Content Sync APIs listed under Content Available for Offline Sync, or consists of font files or Mushaf images cached or bundled as described below. If a content resource is available through Content Sync, Content Sync is the only permitted path for obtaining and maintaining an offline copy of that resource; do not build an offline copy from regular API responses. When using Content Sync, you must perform a next sync at least every 7 days when connectivity to QF permits and apply all available changes. This ongoing obligation applies to copies kept on a backend or an offline device. If connectivity to QF is unavailable for longer than seven days, the Application may continue using its previously synced Content Sync copy; perform a next sync promptly when connectivity returns and apply the available changes.»
+  >
+  > §3.1 «Prepackaged content. The Content Sync storage exception does not itself authorize distributing a prepackaged database or build-time bundle of QF Content. Section 2.2's redistribution terms apply, except for caching and bundling font files and Mushaf images as described below.»
+  >
+  > §3.1 «A Developer may cache or bundle font files and Mushaf images obtained through QF APIs or documented CDN URLs for use in an Application if the Developer maintains an active account in the Developer Console and credits Quran Foundation in a reasonably accessible place in the Application or its associated credits. The files may be distributed only as an integrated part of the Application. They may not be offered separately to others—for example, through the Developer's own API, asset package, or standalone download.»
+  >
+  > §7 «Any non-public information disclosed by QF (including access tokens, rate-limit values, or unpublished documentation) is QF Confidential Information.»
+- **Content Sync** (https://api-docs.quran.foundation/docs/tutorials/content-sync/getting-started/):
+  > «Content Sync supports these resource groups: quran_core, mushafs, translations, word_by_word_translations, word_by_word_transliterations, tafsirs, recitations, chapter_recitations, and articles.»
+  >
+  > «chapter_recitations | Chapter audio file rows and associated verse and word timing segment rows.»
+  >
+  > «Prelive is for testing and development, and its Quran content dataset contains only Al-Fatihah (surah 1) and Al-Baqarah (surah 2)»
+  >
+  > «mushafs | Mushaf metadata, page mappings, and positioned words. Font files and images are not included.»
+  - وفي «Full Copies and Recovery»: «All timestamp_* values and segment boundaries are milliseconds from the start of the chapter audio file. Each segments entry is [word_index, start_ms, end_ms]»، و«snapshot_not_found | The resource full copy is not public or no longer exists. | Treat the resource as unavailable locally».
+- **التلاوة** (Content APIs 4.0.0: «List of Chapter Reciters»، و«Get chapter's audio file of a reciter»):
+  > «Get list of available chapter reciters. Use these IDs with /chapter_recitations/{reciter_id}, /chapter_recitations/{reciter_id}/{chapter_number}, /audio/reciters/{reciter_id}/timestamp …»
+  >
+  > «Supports segments (boolean query param; default false). When segments=true, verse-level timestamp entries include segments ([word_index, start_ms, end_ms]). All time values are milliseconds.»
+  - وأمثلتهم لـ`audio_url` كلها على `https://download.quranicaudio.com/…`.
+- **الخطوط** (https://api-docs.quran.foundation/docs/tutorials/fonts/font-rendering/):
+  > «Pixel-perfect Mushaf | QCF V2 | code_v2 + page_number»
+  >
+  > «QCF V2 (604 page files) https://verses.quran.foundation/fonts/quran/hafs/v2/woff2/p{PAGE}.woff2»
+  >
+  > «Local font caching and bundling font files with your application are also allowed if both of these conditions are met: You maintain an active account in the Developer Console. You credit Quran Foundation somewhere reasonably accessible in your application or its associated credits, for example: "Quran fonts provided by Quran Foundation."»
+  >
+  > «This permission applies to font files served from the documented Quran Foundation font URLs for use in your application. The files may be distributed only as an integrated part of your application; they may not be offered separately through your own API, asset package, standalone download, or similar offering. … Other API data remains subject to those storage rules and, where applicable, the Content Sync documentation.»
+  >
+  > «Mushaf word data contains only Quran words and ayah-end markers. Neither the verse endpoints nor the Content Sync Mushaf snapshot include rows for surah headings or the bismillah»
+
+**ما بُني** (`worker/src/qf-extras.ts`، و`web/src/quran/qf-extras.ts` و`qcf.ts` و`qcf-match.ts`؛ خلف `QF_EXTRAS`، مطفأ افتراضيًا):
+- **القرّاء العشرة:** من العامل وحده: القائمة (العشرة فقط، وما اجتاز الفحص فقط)، وملف السورة وتوقيت آياتها وكلماتها، كاش ثلاثة أيام عند الحافة وثلاثة في المتصفح، فلا يتجاوز المجموع ستة أيام. والصوت يُشغَّل من `audio_url` الذي يعطيه QF، والمضيف المسموح `download.quranicaudio.com` وحده (أُضيف إلى CSP).
+- **بلا إنترنت:** عبر Content Sync وحده (`/api/qf/sync/:qf`، لقطة `chapter_recitations` كاملة)، ويُزامَن الجهاز كل 6 أيام عند الاتصال، ويُحذف ما تغيّر ملفه أو اختفى. وخلف `QF_SYNC`؛ وما دام مطفأً تقول الواجهة: «تلاوة هذا القارئ للاستماع بالاتصال فقط، ولا تُنزَّل للاستماع بلا إنترنت.»
+- **الصفحات:** خطوط QCF V2 (604 ملفات، 94 م.ب) تُجلب وقت البناء بـ`scripts/qf/qcf-fonts.mjs` من روابطهم الموثقة بلا مفتاح، خارج git (المستودع عام فيكون «standalone download»). وكلمات الصفحة ورموزها (`code_v2`) من العامل، لا تُحزم. ولا تُرسم الصفحة إلا إن طابقت كل كلمة فيها كلمة المجمع حرفًا بحرف.
+- **حدود الفحص:** المطابقة على نصّي QF للكلمة (`text_qpc_hafs` و`text_uthmani`) لا على الرسم المرسوم نفسه (`code_v2`)، فهي تعتمد على صحة ربط QF بين الرمز ونصه. وتُرسم السورة كلها بالصفحات أو لا شيء منها، فلا تتكرر آية مقسومة بين صفحتين ولا تسقط.
+- **لم يُختبر حيًا (بلا مفاتيح):** أن يسمح `download.quranicaudio.com` بالتنزيل من المتصفح (CORS)، وأن تكون الوقفات في بيانات QF ملتصقة بالكلمة كما في ملف المجمع؛ وإن كانت صفًّا مستقلًا فشلت الصفحة ورجعت إلى نص المجمع.
+- **ذكر المصدر:** صف «Quran Foundation» في «المصادر والشكر»، وسطر في «القرّاء» وتحت مشغّل التلاوة، وسطر «خطوط صفحات المصحف من Quran Foundation» تحت سطر مصدر «صفحة».
+
 ## التجويد والكلمة بكلمة (الملحقات 0072-add64 §2 و0072-add65 §3–§4 و0072-add66، وكيل التجويد)
 
 **الرخصة:** إذن الأسئلة الشائعة في QUL (https://qul.tarteel.ai/faq: «Yes, you can use QUL data in commercial projects») يكفي بقرار طلال (add64 §2)، ويُذكر المصدر لكل مورد في «المصادر والشكر» (`data/sources.json`، الصف `qul`) وتحت المعنى في ورقة الكلمة.
