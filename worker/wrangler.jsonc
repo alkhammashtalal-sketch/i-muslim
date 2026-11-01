@@ -42,7 +42,10 @@
       // The hadiths' vectors (reply 0048): their own index, asked only when HADITH_RETRIEVAL is "on".
       "vectorize": [
         { "binding": "VECTORIZE", "index_name": "imuslim-next-passages" },
-        { "binding": "VECTORIZE_HADITH", "index_name": "imuslim-next-hadiths" }
+        { "binding": "VECTORIZE_HADITH", "index_name": "imuslim-next-hadiths" },
+        // The fatwas' questions (add-on 0072-add72 §5; src/fatwa.ts), behind the guard of add-on 0072-add69 §2. The index
+        // must exist before this is deployed (scripts/night/fatwa-next.sh step d), or the deploy fails.
+        { "binding": "VECTORIZE_FATWA", "index_name": "imuslim-next-fatwas" }
       ],
       // Combination B (add-on 0071-add3 §2, Talal 22 October 12:23): the hadiths in the answers and the fixes measured on
       // v11 (relay/w1/0071-ask-report.md); grade-near and evidence stay off. NAMES_READINGS (add-on 0072-add12, Talal

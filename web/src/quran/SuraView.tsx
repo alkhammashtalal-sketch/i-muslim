@@ -21,6 +21,11 @@ import { ayahText, mushafFamily, mushafInfo, READER_MUSHAF, useMushafKey, useUth
 import { qcfFamily, useQcfPages, type QcfPage } from './qcf'
 import { linesOf } from './qcf-match'
 import { QF_PAGES_CREDIT } from './qf-strings'
+import { useLongPress, wordAtPoint } from './longpress'
+import type { WordStart } from './AyahSheet'
+import { AyahWords } from './AyahWords'
+import { useSuraTajweed, useTajweedColors } from './tajweed'
+import { WORD } from './word-strings'
 
 type Props = {
   sura: number
@@ -28,14 +33,19 @@ type Props = {
   scrollTo?: number
   onOpen: (aya: number) => void
   onLoaded?: (s: SuraResponse) => void
+  /** A long press on a word: its word sheet at once (add-on 0072-add66 §3). */
+  onWordLong?: (aya: number, start: WordStart) => void
 }
 
-/** The ayah's marker, in the digits and at the size the reader chose (add-on 0072-add60 §5; reader-display.ts). */
-function AyahNumber({ aya }: { aya: number }) {
+/** The ayah's marker, in the digits and at the size the reader chose (add-on 0072-add60 §5; reader-display.ts). With
+ *  VoiceOver it is the ayah: «آية ٥ من سورة …، اضغط مرتين للتفسير» (add-on 0072-add66), and the ayah's words are not
+ *  read by the machine voice (AyahEnd `hidden`). */
+function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
   const { t, lang } = useI18n()
   const d = useReaderDisplay()
+  const label = sura ? fmt(WORD[lang].ayahLabel, { n: numFmt(lang)(aya), name: sura }) : fmt(t.ayahButton, { n: numFmt(lang)(aya) })
   return (
-    <button type="button" className="ayah-num" aria-label={fmt(t.ayahButton, { n: numFmt(lang)(aya) })} aria-haspopup="dialog">
+    <button type="button" className="ayah-num" aria-label={label} aria-haspopup="dialog">
       <Mkp n={ayahDigits(aya, d.digits)} size={Math.round(28 * d.quran)} />
     </button>
   )
@@ -51,7 +61,21 @@ function uthmaniText(u: UthmaniSura | null | undefined, aya: number): string | n
 /** A Madinah page in Quran Foundation's QCF V2 font (add-on 0072-add71 §2): its own lines, only this sura's words, each
  *  word a span of its ayah (its tap, its selection, its recitation light; the ayah's first word carries its id), its
  *  end the app's own marker. Drawn only for a page whose words matched the Complex's letter for letter (qcf.ts). */
-function QcfLines({ sura, page, selected, onOpen }: { sura: number; page: QcfPage; selected?: number; onOpen: (aya: number) => void }) {
+type Press = Omit<ReturnType<typeof useLongPress>, 'swallow'> & { swallow: () => boolean }
+function QcfLines({ sura, page, selected, onOpen, press }: { sura: number; page: QcfPage; selected?: number; onOpen: (aya: number) => void; press: Press }) {
+  // The tap and the long press as on the Complex's text (add66 §3): a word's long press opens its word sheet.
+  const handlers = {
+    onPointerDown: press.onPointerDown,
+    onPointerMove: press.onPointerMove,
+    onPointerUp: press.onPointerUp,
+    onPointerCancel: press.onPointerCancel,
+    onPointerLeave: press.onPointerLeave,
+    onContextMenu: press.onContextMenu,
+  }
+  const tap = (aya: number) => () => {
+    if (press.swallow()) return
+    onOpen(aya)
+  }
   const rec = useRecitation()
   const reciting = (rec.status === 'playing' || rec.status === 'paused') && rec.sura === sura ? rec.aya : 0
   // The ayah's id on its first word (p = 1), wherever that is: a tail on the next page carries none.
@@ -66,11 +90,11 @@ function QcfLines({ sura, page, selected, onOpen }: { sura: number; page: QcfPag
             if (first) seen.add(w.a)
             const cls = `ayah${selected === w.a ? ' is-selected' : ''}${reciting === w.a ? ' is-reciting' : ''}`
             return w.t === 'end' ? (
-              <span key={`${w.a}-e`} className={`qcf-end ${cls}`} data-aya={w.a} id={first ? `a-${w.a}` : undefined} onClick={() => onOpen(w.a)}>
+              <span key={`${w.a}-e`} className={`qcf-end ${cls}`} data-aya={w.a} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)}>
                 <AyahNumber aya={w.a} />
               </span>
             ) : (
-              <span key={`${w.a}-${w.p}`} className={`qcf-word ${cls}`} data-aya={w.a} id={first ? `a-${w.a}` : undefined} onClick={() => onOpen(w.a)}>
+              <span key={`${w.a}-${w.p}`} className={`qcf-word ${cls}`} data-aya={w.a} data-qcf-word={w.p - 1} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)} {...handlers}>
                 {w.c}
               </span>
             )
@@ -92,7 +116,7 @@ function byPage(ayat: SuraAyah[]) {
   return groups
 }
 
-export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded }: Props) {
+export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLong }: Props) {
   const { t, lang, content } = useI18n()
   const num = numFmt(lang)
   const [mode, setMode] = useState<ReadMode>(() => loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah'))
@@ -131,13 +155,35 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded }: Props) 
   // Another riwaya than Hafs: its own text and count, not tied to the reader's ayat, its tap or Hafs's recitation.
   const ownCount = mushaf !== READER_MUSHAF
   const otherRiwaya = mode === 'mushaf' && !!uth && ownCount
+  // «التجويد الملوّن» (add66 §5): off by default; on, the page view in the Complex's Hafs text is coloured by its tajweed
+  // (only ayat whose letters agree with QUL's; the others stay plain). Colour only: no line height or size changes.
+  const colors = useTajweedColors()
   // Hafs in «صفحة» with the Complex's file here: the pages that Quran Foundation's QCF V2 fonts draw (add-on
   // 0072-add71 §2), only while the server has them on and each page matches; an empty map keeps every page as it was.
-  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], sura, s?.ayat.length ?? 0, mode === 'mushaf' && !!uth && !ownCount && !!s)
+  // Not with «التجويد الملوّن» on: the QCF glyphs cannot carry the colours, so the coloured Complex text stays.
+  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], sura, s?.ayat.length ?? 0, mode === 'mushaf' && !!uth && !ownCount && !!s && !colors)
   // The ayat are on the page once the sura and, in «صفحة», the mushaf's file (and the QCF answer) have come (or failed).
   const shown = !!s && (mode !== 'mushaf' || (uth !== undefined && qcf !== undefined))
   const fontVar = { '--mushaf-font': `'${mushafFamily(mushaf)}'` } as CSSProperties
   useRecitationHighlight(sura, shown && !otherRiwaya)
+  const uthHafs = mode === 'mushaf' && !!uth && !ownCount
+  const tajweed = useSuraTajweed(sura, colors && uthHafs)
+  // The long press (add66 §3): the word under the finger, of the text that is on the page.
+  const long = useLongPress((el, x, y) => {
+    const aya = Number((el as HTMLElement).dataset.aya)
+    // A word of a QCF page (add-on 0072-add71): its place in the ayah, which matched the Complex's word there.
+    const qw = (el as HTMLElement).dataset.qcfWord
+    if (qw !== undefined && aya && onWordLong) {
+      onWordLong(aya, { kind: 'complex', i: Number(qw) })
+      return true
+    }
+    const w = aya ? wordAtPoint(x, y, el) : null
+    if (w === null || !onWordLong) return false
+    onWordLong(aya, { kind: uthHafs && uthmaniText(uth, aya) ? 'complex' : 'reading', i: w })
+    return true
+  })
+  // The ayah's name for VoiceOver: «سورة البقرة» in Arabic, «Surah 2» elsewhere.
+  const suraLabel = s ? (lang === 'ar' ? s.name : fmt(t.suraNum, { n: num(sura) })) : undefined
 
   useEffect(() => {
     if (!shown || !scrollTo) return
@@ -174,8 +220,34 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded }: Props) 
   const ayahProps = (a: SuraAyah) => ({
     id: `a-${a.aya}`,
     className: `ayah${selected === a.aya ? ' is-selected' : ''}`,
-    onClick: () => onOpen(a.aya),
+    'data-aya': a.aya,
+    onClick: () => {
+      if (long.swallow()) return
+      onOpen(a.aya)
+    },
+    onPointerDown: long.onPointerDown,
+    onPointerMove: long.onPointerMove,
+    onPointerUp: long.onPointerUp,
+    onPointerCancel: long.onPointerCancel,
+    onPointerLeave: long.onPointerLeave,
+    onContextMenu: long.onContextMenu,
   })
+  // A page-view ayah in the Complex's Hafs text, coloured when «التجويد الملوّن» is on and the ayah has its spans.
+  const pageAyah = (a: SuraAyah) => {
+    const u = uthHafs ? uth?.ayat[a.aya - 1] : undefined
+    const spans = colors && u && u.aya === a.aya ? tajweed?.[String(a.aya)] : undefined
+    if (u && spans)
+      return (
+        <AyahWords words={u.words} spans={spans} hizb={u.hizb}>
+          <AyahNumber aya={a.aya} sura={suraLabel} />
+        </AyahWords>
+      )
+    return (
+      <AyahEnd text={uthmaniText(uth, a.aya) ?? a.text} hidden>
+        <AyahNumber aya={a.aya} sura={suraLabel} />
+      </AyahEnd>
+    )
+  }
 
   return (
     <article className="sura" aria-busy={!s}>
@@ -277,14 +349,12 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded }: Props) 
               {byPage(s.ayat).map((g) => (
                 <section key={g.page} aria-label={fmt(t.pageMark, { n: num(g.page) })}>
                   {qcf?.get(g.page) ? (
-                    <QcfLines sura={sura} page={qcf.get(g.page)!} selected={selected} onOpen={onOpen} />
+                    <QcfLines sura={sura} page={qcf.get(g.page)!} selected={selected} onOpen={onOpen} press={long} />
                   ) : (
                   <p className="mushaf-text">
                     {g.ayat.map((a) => (
                       <span key={a.aya} {...ayahProps(a)}>
-                        <AyahEnd text={uthmaniText(uth, a.aya) ?? a.text}>
-                          <AyahNumber aya={a.aya} />
-                        </AyahEnd>{' '}
+                        {pageAyah(a)}{' '}
                       </span>
                     ))}
                   </p>
@@ -329,8 +399,8 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded }: Props) 
                     <li key={a.aya} className="ayah-item">
                       <p className="ayah-line" lang="ar" dir="rtl">
                         <span {...ayahProps(a)}>
-                          <AyahEnd text={a.text}>
-                            <AyahNumber aya={a.aya} />
+                          <AyahEnd text={a.text} hidden>
+                            <AyahNumber aya={a.aya} sura={suraLabel} />
                           </AyahEnd>
                         </span>
                       </p>

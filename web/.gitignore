@@ -30,3 +30,6 @@ public/uthmani/*.json
 # Quran Foundation QCF V2 page fonts (add-on 0072-add71 §2; scripts/qf/qcf-fonts.mjs): bundled with the app only,
 # never offered apart from it, so not in this public repository.
 public/qcf/
+# built from data/sources/qul by scripts/ingest/qul-tajweed.mjs before a build. The index stays.
+public/qul/*
+!public/qul/index.json

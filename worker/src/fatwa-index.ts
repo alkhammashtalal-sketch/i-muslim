@@ -21,7 +21,7 @@ const sum = (rs: Meta[]) =>
   rs.reduce((m, r) => ({ rows_read: m.rows_read + (r.meta.rows_read ?? 0), rows_written: m.rows_written + (r.meta.rows_written ?? 0) }), { rows_read: 0, rows_written: 0 })
 
 export async function handleFatwaIndex(request: Request, env: Env): Promise<Response> {
-  if (!env.VECTORIZE_FATWA) return json({ ok: false, error: 'no VECTORIZE_FATWA binding (env v11 only)' }, 400)
+  if (!env.VECTORIZE_FATWA) return json({ ok: false, error: 'no VECTORIZE_FATWA binding (env v11, or the next preview)' }, 400)
   const body = (await request.json().catch(() => null)) as { ids?: unknown } | null
   const ids = Array.isArray(body?.ids) ? [...new Set(body.ids.map(String))] : []
   if (!ids.length || ids.length > MAX_IDS || ids.some((i) => !ID.test(i))) return json({ ok: false, error: `ids must be 1..${MAX_IDS} fatwa ids` }, 400)

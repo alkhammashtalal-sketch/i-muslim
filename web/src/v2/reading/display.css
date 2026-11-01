@@ -197,3 +197,62 @@
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
+/* «التجويد الملوّن» (add-on 0072-add66 §5): a switch, its hint and the colour key. */
+.rdd-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rdd-switch {
+  position: relative;
+  flex: none;
+  width: 52px;
+  height: 32px;
+  margin: 6px 0;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--track);
+  cursor: pointer;
+  padding: 0;
+}
+.rdd-switch::before {
+  /* 44 px to touch around the 32 px track */
+  content: '';
+  position: absolute;
+  inset: -6px -2px;
+}
+.rdd-switch-knob {
+  position: absolute;
+  top: 3px;
+  inset-inline-start: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: 0 1px 2px var(--sh2);
+  transition: inset-inline-start 0.18s ease;
+}
+.rdd-switch[aria-checked='true'] {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.rdd-switch[aria-checked='true'] .rdd-switch-knob {
+  inset-inline-start: 23px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rdd-switch-knob {
+    transition: none;
+  }
+}
+.rdd-tajweed-key {
+  margin-top: 8px;
+}
+/* each colour beside its names, the names wrapping beside it, never under it */
+.rdd-tajweed-key li {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+.rdd-tajweed-key li .tj-swatch {
+  margin-top: 0.45em;
+}
