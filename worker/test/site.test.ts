@@ -138,7 +138,8 @@ describe('the pages', () => {
       for (const ref of refs) {
         const local = ref.startsWith(SITE_ORIGIN) ? ref.slice(SITE_ORIGIN.length) || '/' : ref.startsWith('/') ? ref : null
         if (local) {
-          const r = resolve(local)
+          // A query (/get?lang=ar, the download page's language link) does not change the file.
+          const r = resolve(local.split('?')[0])
           expect(r.file, `${file}: ${ref}`).toBeTruthy()
         } else if (ref.startsWith('mailto:')) {
           expect(ref, file).toBe(`mailto:${MAIL}`) // the one address, nothing appended (no subject or body)

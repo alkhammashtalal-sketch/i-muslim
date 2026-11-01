@@ -11,6 +11,10 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium } from '@playwright/test'
 
+// Add-on 0072-add88: the web icons are now the approved app icon «المورّقة» scaled down (scripts/icons/web-icons-0072.mjs,
+// worker/test/icons-0072.test.ts). This script draws the old icon; it refuses to run, so it cannot put that icon back.
+if (process.env.OLD_ICONS_AGAIN !== '1') throw new Error('make-icons.mjs draws the old icon (add-on 0072-add88): run scripts/icons/web-icons-0072.mjs instead')
+
 const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const model = fs.readFileSync(path.join(WEB, '../design/illumination/Main.dc.html'), 'utf8')
 const cut = (start) => model.slice(start, model.indexOf('</svg>', start) + 6)
