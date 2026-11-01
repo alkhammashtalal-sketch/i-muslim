@@ -510,6 +510,7 @@
   font-size: 0.62em;
   display: inline-flex;
   align-items: center;
+}
 
 /* ---------- The two levels of touch and the tajweed (add-ons 0072-add65 §3, 0072-add66) ----------
    The reading: a long press opens a word's sheet, so the browser's own long press (text selection, the callout) is
