@@ -107,6 +107,8 @@ export function atoms(w) {
     if (e.map || e.mapAny) a = a.map((x) => ({ ...x, c: (e.map ?? e.mapAny)[x.c] ?? x.c }))
     if (e.drop) a = a.filter((x) => !e.drop.includes(x.c))
   }
+  // the rules that look at their neighbours, in the list's order: the seat before the fatha (a ya with a fatha and a
+  // dagger alef, «يَٰٓ», is a read ya, not a seat; the test «ـَٰٓأَيُّهَا» guards this order)
   for (const e of EQUIVALENCES) {
     if (!on(e.id)) continue
     if (e.finalMap) {
@@ -122,7 +124,9 @@ export function atoms(w) {
     if (e.moveBeforeFinalAlef) {
       let last = a.length - 1
       while (last >= 0 && isMark(a[last].c)) last--
-      if (last > 0 && a[last].c === '\u0627' && last < a.length - 1) a = [...a.slice(0, last), ...a.slice(last + 1), a[last]]
+      // only the tanween and what QUL writes with it on that alef (shadda, fatha, the small meem of iqlab)
+      if (last > 0 && a[last].c === '\u0627' && last < a.length - 1 && a.slice(last + 1).every((x) => '\u064B\u08F0\u064E\u0651\u06E2'.includes(x.c)))
+        a = [...a.slice(0, last), ...a.slice(last + 1), a[last]]
     }
   }
   if (on('unicode-canonical')) {
@@ -213,6 +217,13 @@ export function spansOn(qul, complex) {
   for (const [s, e] of units(complex)) {
     let r = at.get(s)?.r ?? null
     if (!r) for (let i = s; i < e && !r; i++) r = at.get(i)?.r ?? null
+    // a silent letter carrying a read dagger alef or madda («ٱلصَّلَوٰةَ»): the madd is what is read, so it is the colour
+    if (r === 'slnt')
+      for (let i = s; i < e; i++)
+        if (/[\u0670\u0653]/.test(complex[i]) && at.get(i)?.r && at.get(i).r !== 'slnt' && RULES[ruleIndex.get(at.get(i).r)]?.show !== false) {
+          r = at.get(i).r
+          break
+        }
     const idx = r ? ruleIndex.get(r) : undefined
     if (idx === undefined || RULES[idx].show === false) continue
     const last = out[out.length - 1]

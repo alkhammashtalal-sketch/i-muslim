@@ -110,6 +110,21 @@ describe('the letter test (add65 §4)', () => {
     // a seat with a vowel of its own is a letter, not a seat
     expect(difference('وَلِيَ', 'وَلِـَ')).toBe('letters')
   })
+  it('applies the seat before the fatha rule (the order the list gives them)', () => {
+    const ids = entries.map((e) => e.id)
+    expect(ids.indexOf('dagger-alef-seat')).toBeLessThan(ids.indexOf('fatha-before-dagger-alef'))
+  })
+  it('lays a madd on a tatweel seat on the Complex\'s «ىٰ» («وَمِيكَـٰلَ» / «وَمِيكَىٰلَ»)', () => {
+    const q = [...'وَمِيكَـٰلَ'].map((c) => [c, c === '\u0640' || c === '\u0670' ? 'madda_normal' : null])
+    const complex = 'وَمِيكَىٰلَ'
+    expect(spansOn(q, complex).map(([s, e]: number[]) => complex.slice(s, e))).toEqual(['ىٰ'])
+  })
+  it('colours the read dagger alef on a silent waw by its madd, not as silent («ٱلصَّلَوٰةَ»)', () => {
+    const q = [...'ٱلصَّلَوٰةَ'].map((c) => [c, c === 'و' ? 'slnt' : c === '\u0670' ? 'madda_normal' : null])
+    const complex = 'ٱلصَّلَوٰةَ'
+    const sp = spansOn(q, complex)
+    expect(sp.map(([s, e, r]: number[]) => [complex.slice(s, e), RULES[r].key])).toEqual([['وٰ', 'madda_normal']])
+  })
   it('lays the tanween written on the final alef on the Complex\'s letter before it, and the alef', () => {
     const q = [...'مَثَلاً'].map((c) => [c, c === 'ا' || c === '\u064B' ? 'idgham_ghunnah' : null])
     const complex = 'مَثَلࣰا'
@@ -200,10 +215,23 @@ describe.skipIf(!hasData)('the tajweed and the meanings on all 6,236 ayat (data/
       expect(qul.some((w: string, i: number) => /[\u06D6-\u06DC]/.test(w) && w.replace(/\u200C/g, '') !== words[i])).toBe(true)
       const spans = tajweed[2][aya] as Span[]
       expect(spans, `2:${aya} coloured`).toBeTruthy()
-      // what is drawn: the pieces of each of the Complex's words, joined, are the Complex's ayah exactly, marks included
-      const shown = words.map((w, i) => pieces(w, spans, i).map((x) => x.text).join('')).join(' ')
-      expect(shown).toBe(words.join(' '))
-      expect(shown).not.toMatch(/\u200C/)
+      // the spans are whole letters of the Complex's words (offsets only, never QUL's text); the page itself is checked
+      // to draw the Complex's ayah exactly, marks included, in web/e2e/tajweed-0072.spec.ts
+      for (const [w, st, en] of spans) {
+        const u = units(words[w]) as [number, number][]
+        expect(u.some(([a]) => a === st) && u.some(([, b]) => b === en), `2:${aya} word ${w + 1}`).toBe(true)
+      }
+    }
+  })
+  it('never equates the Complex\'s pronounced sukun with a silent zero: QUL writes no U+0652, and U+06E0 only in an ayah left plain', () => {
+    const { tajweed } = built!
+    for (let s = 1; s <= 114; s++) {
+      const raw = JSON.parse(fs.readFileSync(path.join(RAW, 'verses', `${s}.json`), 'utf8')) as { verses: { verse_key: string; [k: string]: unknown }[] }
+      for (const v of raw.verses) {
+        const text = String(v[TAJWEED_FIELD])
+        expect(text, v.verse_key).not.toMatch(/\u0652/)
+        if (/\u06E0/.test(text)) expect(tajweed[s][Number(v.verse_key.split(':')[1])], v.verse_key).toBeUndefined()
+      }
     }
   })
   it('keeps no QUL text in the output: offsets and rule numbers only; the meanings only for ayat that passed', () => {
