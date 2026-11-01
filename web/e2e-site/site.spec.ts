@@ -81,6 +81,21 @@ for (const p of PAGES) {
   })
 }
 
+/** The store buttons of a home or download page: App Store first, a link; Google Play after it, disabled «in testing». */
+async function expectStores(page: Page, lang: string) {
+  const stores = page.locator('[data-store]')
+  await expect(stores).toHaveCount(2)
+  await expect(stores.nth(0)).toHaveAttribute('data-store', 'app-store')
+  await expect(stores.nth(0)).toBeVisible()
+  await expect(stores.nth(0)).toHaveAttribute('href', 'https://apps.apple.com/app/id6822315551')
+  await expect(stores.nth(1)).toHaveAttribute('data-store', 'google-play')
+  await expect(stores.nth(1)).toBeVisible()
+  await expect(stores.nth(1)).toHaveAttribute('aria-disabled', 'true')
+  expect(await stores.nth(1).getAttribute('href')).toBeNull()
+  await expect(stores.nth(1)).toHaveText(lang === 'ar' ? 'جوجل بلاي: قيد الاختبار' : 'Google Play: in testing')
+  await expect(page.locator('[data-web]')).toBeVisible()
+}
+
 type Run = { text: string; color: string; large: boolean; rects: { x: number; y: number; w: number; h: number }[] }
 
 /** Every text on the page whose contrast with the pixels behind it is below WCAG AA (CLAUDE.md §8): 4.5:1, or 3:1 for
@@ -158,7 +173,7 @@ for (const scheme of ['light', 'dark'] as const) {
   test(`every text is at least WCAG AA against what lies behind it, ${scheme} emulation`, async ({ page }) => {
     await page.emulateMedia({ colorScheme: scheme })
     const bad: string[] = []
-    for (const p of [...PAGES.map((x) => x.path), '/nope', '/en/nope']) {
+    for (const p of [...PAGES.map((x) => x.path), '/get', '/en/get', '/nope', '/en/nope']) {
       await page.goto(p)
       for (const b of await lowContrast(page)) bad.push(`${p} ${b}`)
     }
@@ -166,7 +181,7 @@ for (const scheme of ['light', 'dark'] as const) {
   })
 }
 
-test('every link inside the site leads to a page, and only the App Store link shows (Google Play once it exists)', async ({ page, request, baseURL }) => {
+test('every link inside the site leads to a page; App Store a link, Google Play disabled «in testing» until it exists', async ({ page, request, baseURL }) => {
   const origin = new URL(baseURL!).origin
   for (const p of PAGES) {
     await page.goto(p.path)
@@ -180,17 +195,41 @@ test('every link inside the site leads to a page, and only the App Store link sh
       const href = (await a.getAttribute('href'))!
       if (!href.startsWith(origin)) expect(await a.getAttribute('rel'), href).toContain('noreferrer')
     }
-    // Add-on 0072-add61 §3: on the two home pages the App Store button shows, with «افتح على الويب»; Google Play stays
-    // hidden until Android is published. The other pages carry no store link.
-    if (p.path === '/' || p.path === '/en/') {
-      await expect(page.locator('[data-store="app-store"]')).toBeVisible()
-      await expect(page.locator('[data-store="app-store"]')).toHaveAttribute('href', 'https://apps.apple.com/app/id6822315551')
-      await expect(page.locator('[data-web]')).toBeVisible()
-      await expect(page.locator('[data-store="google-play"]')).toBeHidden()
-    } else for (const a of await page.locator('[data-store]').all()) await expect(a).toBeHidden()
+    // Add-on 0072-add61 §3 and add-on 0072-add81 §2.2: on the two home pages the App Store button shows, with
+    // «افتح على الويب», and Google Play shows disabled, with no link, «قيد الاختبار», until Android is published. The
+    // other pages carry no store button.
+    if (p.path === '/' || p.path === '/en/') await expectStores(page, p.lang)
+    else await expect(page.locator('[data-store]')).toHaveCount(0)
   }
   expect((await request.get('/nope')).status()).toBe(404)
   expect((await request.get('/_headers')).status()).toBe(404)
+})
+
+test('/get, the link of every QR code (add-on 0072-add81 §2): iPhone to the App Store, the download page elsewhere', async ({ browser, request, baseURL }) => {
+  const iphone = await request.get('/get', { headers: { 'user-agent': 'iPhone' }, maxRedirects: 0 })
+  expect([iphone.status(), iphone.headers().location]).toEqual([302, 'https://apps.apple.com/app/id6822315551'])
+  const android = await request.get('/get', { headers: { 'user-agent': 'Android' }, maxRedirects: 0 })
+  expect(android.status()).toBe(200)
+  expect(await android.text()).toContain('قيد الاختبار')
+  const origin = new URL(baseURL!).origin
+  for (const [ua, lang, other] of [
+    ['Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36', 'ar-SA', '/en/get'],
+    ['Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36', 'en-US', '/get?lang=ar'],
+  ] as const) {
+    const ctx = await browser.newContext({ userAgent: ua, locale: lang, baseURL })
+    const page = await ctx.newPage()
+    const { requests, problems } = await watch(page)
+    expect((await page.goto('/get'))?.status()).toBe(200)
+    expect(await page.locator('html').getAttribute('lang')).toBe(lang.slice(0, 2))
+    await expectStores(page, lang.slice(0, 2))
+    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:'))).toEqual([])
+    expect(problems).toEqual([])
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    await page.locator('a.lang').click()
+    await expect(page).toHaveURL(`${origin}${other}`)
+    expect(await page.locator('html').getAttribute('lang')).toBe(lang.startsWith('ar') ? 'en' : 'ar')
+    await ctx.close()
+  }
 })
 
 test('support: the form sends {kind: "support", note} to the app server and thanks', async ({ page }) => {

@@ -167,7 +167,7 @@ describe('scripts/wr.sh', () => {
     expect(open.decide(['vectorize', 'delete', 'imuslim-next-hadiths', '--env', 'next'])).toBe(2)
     open.done()
   })
-  it('the site Worker: only a static-assets config named i-muslim-site', () => {
+  it('the site Worker: only a static-assets config named i-muslim-site, with at most the /get code', () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'wr-site-'))
     const cfg = (o: object) => fs.writeFileSync(path.join(dir, 'wrangler.jsonc'), JSON.stringify(o, null, 1))
     cfg({ name: 'i-muslim-site', compatibility_date: '2026-10-01', assets: { directory: './public' } })
@@ -175,8 +175,31 @@ describe('scripts/wr.sh', () => {
     allowed(['deploy', '--dry-run'], dir)
     refused(['deploy', '--name', 'i-muslim'], dir)
     refused(['deploy', '--env', 'production'], dir)
-    // Any Worker code, D1, Vectorize, route or trigger makes it something else.
+    // The one Worker code it may carry: src/get.js, the stable link /get (add-ons 0072-add40 §2, 0072-add81 §2).
+    const get = { name: 'i-muslim-site', main: 'src/get.js', assets: { directory: './public', binding: 'ASSETS', run_worker_first: ['/get'] } }
+    cfg(get)
+    allowed(['deploy'], dir)
+    // Any other Worker code, or that code with any binding beyond the assets, makes it something else.
     cfg({ name: 'i-muslim-site', main: 'src/index.ts', assets: { directory: './public' } })
+    refused(['deploy'], dir)
+    cfg({ name: 'i-muslim-site', main: 'src/get.js.bak', assets: { directory: './public' } })
+    refused(['deploy'], dir)
+    for (const extra of [
+      { d1_databases: [{ binding: 'DB', database_name: 'imuslim' }] },
+      { vectorize: [{ binding: 'V', index_name: 'imuslim-passages' }] },
+      { kv_namespaces: [{ binding: 'KV', id: 'x' }] },
+      { r2_buckets: [{ binding: 'R2', bucket_name: 'x' }] },
+      { services: [{ binding: 'API', service: 'i-muslim' }] },
+      { ai: { binding: 'AI' } },
+      { vars: { A: '1' } },
+      { triggers: { crons: ['* * * * *'] } },
+      { routes: [{ pattern: 'example.com/*' }] },
+      { env: { next: {} } },
+    ]) {
+      cfg({ ...get, ...extra })
+      refused(['deploy'], dir)
+    }
+    fs.writeFileSync(path.join(dir, 'wrangler.jsonc'), '{\n "name": "i-muslim-site",\n "main": "src/get.js",\n // "main": "src/index.ts",\n "assets": { "directory": "./public" }\n}\n')
     refused(['deploy'], dir)
     cfg({ name: 'i-muslim-site', assets: { directory: './public' }, d1_databases: [{ binding: 'DB', database_name: 'imuslim' }] })
     refused(['deploy'], dir)

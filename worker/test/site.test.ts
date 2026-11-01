@@ -15,9 +15,10 @@ import { COPIES } from '../../site/scripts/copy-assets.mjs'
 // @ts-expect-error a plain ES module without types
 import { parseHeaders, resolve } from '../../site/scripts/serve.mjs'
 // @ts-expect-error a plain ES module without types
-import { QR_FILE, QR_URL, qrSvg } from '../../site/scripts/make-qr.mjs'
-import { APP_STORE_URL, PLAY_STORE_URL } from '../../web/src/native/share-text'
-import { QR_TARGET } from '../../web/src/v2/reading/store-mark'
+import { FILES as QR_FILES, QR_URL } from '../../scripts/qr/make-site-qr.mjs'
+// @ts-expect-error a plain ES module without types
+import { APP_STORE_URL as SITE_APP_STORE_URL, PLAY_STORE_URL as SITE_PLAY_STORE_URL, playButton } from '../../site/src/stores.js'
+import { APP_STORE_URL } from '../../web/src/native/share-text'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SITE = path.join(ROOT, 'site')
@@ -73,17 +74,25 @@ describe('site/wrangler.jsonc', () => {
   const raw = fs.readFileSync(path.join(SITE, 'wrangler.jsonc'), 'utf8')
   const cfg = parseJsonc(raw)
 
-  it('is the Worker i-muslim-site, static files only', () => {
+  it('is the Worker i-muslim-site: static files, and Worker code on /get alone (add-ons 0072-add40 §2, 0072-add81 §2)', () => {
     expect(cfg.name).toBe('i-muslim-site')
-    // Only these keys: no main (Worker code), no D1, no Vectorize, no AI, no vars, no triggers, no routes, no env.
-    expect(Object.keys(cfg).sort()).toEqual(['$schema', 'assets', 'compatibility_date', 'name'])
+    // Only these keys: main is the /get code; no D1, no Vectorize, no AI, no vars, no triggers, no routes, no env.
+    expect(Object.keys(cfg).sort()).toEqual(['$schema', 'assets', 'compatibility_date', 'main', 'name'])
+    expect(cfg.main).toBe('src/get.js')
+    expect(fs.existsSync(path.join(SITE, 'src/get.js'))).toBe(true)
     const assets = cfg.assets as Record<string, unknown>
-    expect(Object.keys(assets).sort()).toEqual(['directory', 'html_handling', 'not_found_handling'])
+    expect(Object.keys(assets).sort()).toEqual(['binding', 'directory', 'html_handling', 'not_found_handling', 'run_worker_first'])
     expect(path.resolve(SITE, assets.directory as string)).toBe(PUBLIC)
+    expect(assets.binding).toBe('ASSETS')
+    // The code runs for /get only: every other path is the static files, never the code.
+    expect(assets.run_worker_first).toEqual(['/get'])
     expect(assets.html_handling).toBe('auto-trailing-slash')
     expect(assets.not_found_handling).toBe('404-page')
-    // scripts/wr.sh reads the same file with grep: none of the words it refuses appears, even in a comment.
-    expect(raw).not.toMatch(/"(main|d1_databases|vectorize|triggers|routes)"/)
+    // scripts/wr.sh reads the same file with grep: none of the words it refuses appears, even in a comment, and main
+    // is written once, as the one value it lets through.
+    expect(raw).not.toMatch(/"(d1_databases|vectorize|triggers|routes|kv_namespaces|r2_buckets|durable_objects|services|ai|queues|env|vars)"/)
+    expect(raw.match(/"main"/g)).toHaveLength(1)
+    expect(raw).toMatch(/^ {2}"main": "src\/get\.js",$/m)
   })
 
   it('passes scripts/wr.sh only as itself (dry decision, wrangler never runs)', () => {
@@ -100,8 +109,11 @@ describe('site/wrangler.jsonc', () => {
 })
 
 describe('the pages', () => {
-  it('are the six pages and two not-found pages, at the URLs the static assets give them', () => {
-    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/index.html', 'en/privacy.html', 'en/support.html', 'index.html', 'privacy.html', 'support.html'])
+  it('are the six pages, the two download pages and two not-found pages, at the URLs the static assets give them', () => {
+    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/index.html', 'en/privacy.html', 'en/support.html', 'get.html', 'index.html', 'privacy.html', 'support.html'])
+    // The download pages, as site/src/get.js fetches them from env.ASSETS.
+    expect(resolve('/get')).toEqual({ file: path.join(PUBLIC, 'get.html') })
+    expect(resolve('/en/get')).toEqual({ file: path.join(PUBLIC, 'en/get.html') })
     for (const p of PAGES) expect(resolve(p.url), p.url).toEqual({ file: path.join(PUBLIC, p.file) })
     expect(resolve('/privacy.html')).toEqual({ redirect: '/privacy' })
     expect(resolve('/en')).toEqual({ redirect: '/en/' })
@@ -138,7 +150,8 @@ describe('the pages', () => {
       for (const ref of refs) {
         const local = ref.startsWith(SITE_ORIGIN) ? ref.slice(SITE_ORIGIN.length) || '/' : ref.startsWith('/') ? ref : null
         if (local) {
-          const r = resolve(local)
+          // A query (/get?lang=ar, the download page's language link) does not change the file.
+          const r = resolve(local.split('?')[0])
           expect(r.file, `${file}: ${ref}`).toBeTruthy()
         } else if (ref.startsWith('mailto:')) {
           expect(ref, file).toBe(`mailto:${MAIL}`) // the one address, nothing appended (no subject or body)
@@ -162,32 +175,42 @@ describe('the pages', () => {
     }
   })
 
-  it('the store links stay hidden until they exist, and a shown one points to its store', () => {
-    for (const file of ['index.html', 'en/index.html']) {
+  it('the store buttons: App Store first with its link, then Google Play from site/src/stores.js (add-on 0072-add81 §2.2)', () => {
+    expect(SITE_APP_STORE_URL).toBe(APP_STORE_URL)
+    for (const file of ['index.html', 'en/index.html', 'get.html', 'en/get.html']) {
       const html = read(file)
-      for (const tag of html.match(/<a\b[^>]*data-store="[^"]+"[^>]*>/g) ?? []) {
-        if (/\shidden\b/.test(tag)) expect(tag).not.toMatch(/\shref=/)
-        else expect(tag).toMatch(/href="https:\/\/(apps\.apple\.com|play\.google\.com)\//)
-      }
-      // Add-on 0072-add61 §3: the App Store button shown, with the app's own link; Google Play only once Android is
-      // published (PLAY_STORE_URL in web/src/native/share-text.ts is null until then).
+      const lang = file.startsWith('en/') ? 'en' : 'ar'
       expect(html).toMatch(/<div class="stores">/)
-      expect(html).toContain(`<a class="btn btn-primary" data-store="app-store" href="${APP_STORE_URL}" rel="noopener noreferrer">`)
-      if (PLAY_STORE_URL === null) expect(html).toMatch(/<a class="btn" data-store="google-play" hidden>/)
+      const tags = html.match(/<(a|span)\b[^>]*data-store="[^"]+"[^>]*>/g) ?? []
+      expect(tags.map((t) => t.match(/data-store="([^"]+)"/)![1]), file).toEqual(['app-store', 'google-play'])
+      expect(tags[0]).toBe(`<a class="btn btn-primary" data-store="app-store" href="${APP_STORE_URL}" rel="noopener noreferrer">`)
+      // Google Play: until PLAY_STORE_URL is set, a pill with no link, «قيد الاختبار»; then a link to the store.
+      expect(html, file).toContain(playButton(lang))
+      if (SITE_PLAY_STORE_URL === null) {
+        expect(tags[1]).not.toMatch(/\shref=/)
+        expect(visibleText(html)).toContain(lang === 'ar' ? 'جوجل بلاي: قيد الاختبار' : 'Google Play: in testing')
+      } else expect(tags[1]).toMatch(/href="https:\/\/play\.google\.com\//)
+      // No hidden store button is left on any page.
+      expect(html).not.toMatch(/data-store="[^"]+"[^>]*\shidden\b/)
     }
+    for (const f of ['privacy.html', 'support.html', 'en/privacy.html', 'en/support.html']) expect(read(f), f).not.toMatch(/data-store=/)
   })
 
   it('«افتح على الويب» opens the web version on next, the app’s server (docs/ENVIRONMENTS.md), never the live link', () => {
     const next = 'https://i-muslim-next.alkhammashtalal.workers.dev/'
-    expect(read('index.html')).toContain(`<a class="btn" data-web href="${next}" rel="noopener noreferrer">افتح على الويب</a>`)
-    expect(read('en/index.html')).toContain(`<a class="btn" data-web href="${next}?lang=en" rel="noopener noreferrer">Open on the web</a>`)
+    for (const f of ['index.html', 'get.html']) expect(read(f), f).toContain(`<a class="btn" data-web href="${next}" rel="noopener noreferrer">افتح على الويب</a>`)
+    for (const f of ['en/index.html', 'en/get.html']) expect(read(f), f).toContain(`<a class="btn" data-web href="${next}?lang=en" rel="noopener noreferrer">Open on the web</a>`)
     for (const f of HTML) expect(read(f), f).not.toMatch(/https:\/\/i-muslim\.alkhammashtalal/)
   })
 
-  it('the QR code is the App Store link every QR code of the app carries (store-mark.ts), drawn by make-qr.mjs', () => {
-    expect(QR_URL).toBe(QR_TARGET ?? APP_STORE_URL)
-    expect(read(QR_FILE)).toBe(qrSvg())
-    for (const f of ['index.html', 'en/index.html']) expect(read(f), f).toContain(`<img src="/${QR_FILE}" width="132" height="132" alt="`)
+  it('the home pages’ QR code is the stable link /get (add-on 0072-add81 §2.3), the master in design/qr byte for byte', () => {
+    expect(QR_URL).toBe(`${SITE_ORIGIN}/get`)
+    expect(QR_FILES.site).toBe('site/public/assets/qr-get.svg')
+    expect(read('assets/qr-get.svg')).toBe(fs.readFileSync(path.join(ROOT, QR_FILES.svg), 'utf8'))
+    for (const f of ['index.html', 'en/index.html']) expect(read(f), f).toContain('<img src="/assets/qr-get.svg" width="132" height="132" alt="')
+    // The old App Store code is gone from the site.
+    expect(fs.existsSync(path.join(PUBLIC, 'assets/qr-app-store.svg'))).toBe(false)
+    for (const f of HTML) expect(read(f), f).not.toContain('qr-app-store')
   })
 
   it('the date card of «يومك» is the approved B4 painting itself, byte for byte (CLAUDE.md §8; add-on 0072-add64 §1)', () => {
@@ -267,10 +290,9 @@ describe('the pages', () => {
   })
 })
 
-describe('public/_redirects (add-on 0072-add40)', () => {
-  it('one stable link, /get, to the App Store for every device; nothing else redirected', () => {
-    const rules = read('_redirects').split('\n').filter((l) => l.trim() && !l.startsWith('#'))
-    expect(rules).toEqual(['/get https://apps.apple.com/app/id6822315551 302'])
+describe('public/_redirects', () => {
+  it('none: /get is the Worker code’s (site/src/get.js); a /get rule there would answer in place of the download page', () => {
+    expect(fs.existsSync(path.join(PUBLIC, '_redirects'))).toBe(false)
   })
 })
 
