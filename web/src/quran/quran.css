@@ -476,3 +476,122 @@
   margin: 4px 0 8px;
   text-align: center;
 }
+
+/* ---------- The two levels of touch and the tajweed (add-ons 0072-add65 §3, 0072-add66) ----------
+   The reading: a long press opens a word's sheet, so the browser's own long press (text selection, the callout) is
+   off on the ayat; a tap is as before. The colours are colour only: no size, weight, padding or line height changes,
+   so a coloured page has exactly the lines of a plain one. */
+.ayah {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.tj {
+  font: inherit;
+}
+/* The ayah sheet's words: each its own element, drawn exactly as the text around it. */
+.ayw {
+  cursor: pointer;
+  border-radius: 4px;
+  -webkit-tap-highlight-color: transparent;
+}
+.ayw:focus-visible {
+  outline: 2px solid var(--azure);
+  outline-offset: 1px;
+}
+@media (hover: hover) {
+  .ayw:hover {
+    background: color-mix(in srgb, var(--gold) 12%, transparent);
+  }
+}
+.ayah-sheet .sacred-reader.ayah-uthmani,
+:root[data-quran-font] .ayah-sheet .sacred-reader.ayah-uthmani {
+  font-family: var(--mushaf-font), var(--font-text);
+}
+.word-hint {
+  margin: 6px 0 0;
+  text-align: center;
+  color: var(--muted);
+}
+.word-note {
+  margin: 6px 0 0;
+  text-align: center;
+  color: var(--muted);
+}
+/* The word sheet. */
+.word-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.word-big {
+  margin: 4px 0 0;
+  text-align: center;
+  font-family: var(--mushaf-font), var(--font-text);
+  font-size: calc(2.75rem * var(--rd-quran-scale, 1));
+  line-height: 2;
+}
+.word-rules ul,
+.rdd-tajweed-key ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.word-rules li,
+.rdd-tajweed-key li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.word-rule-latn {
+  color: var(--muted);
+}
+.tj-swatch {
+  display: inline-block;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+.word-meaning .translation {
+  margin: 0;
+  font-size: calc(1.0625rem * var(--rd-trans-scale, 1));
+  line-height: 1.7;
+}
+.word-credit,
+.word-source,
+.word-same {
+  margin: 0;
+  color: var(--muted);
+}
+.word-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+.word-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.word-nav .btn {
+  min-width: 44px;
+  min-height: 44px;
+}
+.word-nav .btn[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
+}
+.word-back {
+  align-self: center;
+}
+.word-listen {
+  align-self: center;
+}

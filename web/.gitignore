@@ -27,3 +27,6 @@ dist-ssr
 # built from data/raw/qurancomplex by scripts/ingest/qurancomplex-uthmani.mjs before a build. The index and fonts stay.
 public/uthmani/*.json
 !public/uthmani/index.json
+# built from data/sources/qul by scripts/ingest/qul-tajweed.mjs before a build. The index stays.
+public/qul/*
+!public/qul/index.json

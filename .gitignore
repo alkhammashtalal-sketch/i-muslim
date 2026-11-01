@@ -6,6 +6,8 @@ dist
 .env.*
 data/raw
 data/processed
+# QUL's files as downloaded (scripts/ingest/qul-fetch.mjs, manifest.json): full source texts stay out of git (CLAUDE.md §7)
+data/sources
 .DS_Store
 *.log
 test-results

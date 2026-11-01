@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import type { PassageResponse, Quote, TafsirText } from '../../../shared/api'
 import { Sheet } from '../components/Sheet'
 import { Mkp } from '../components/Ornaments'
@@ -30,6 +30,18 @@ import { shareLink } from '../native/share'
 import { saadiOffline } from '../native/offline-data'
 import { ListenText } from '../listen/Listen'
 import { LISTEN } from '../listen/strings'
+import { AyahWords } from './AyahWords'
+import { WordSheet } from './WordSheet'
+import { alignWords } from './align'
+import { useAyahWbw, useSuraTajweed, useTajweedColors } from './tajweed'
+import { addMushafFont, mushafFamily, READER_MUSHAF, uthmaniAyah, type UthmaniAyah } from './uthmani'
+import { loadPrefs, savePrefs } from './prefs'
+import { WORD } from './word-strings'
+import { WORD_AUDIO } from './word-audio'
+
+/** A word to open on the ayah sheet's word sheet at once (a long press in the reading, add66 §3): a token of the
+ *  reading text (أ), or a word of the Complex's text (the page view in its Uthmanic script). */
+export type WordStart = { kind: 'reading' | 'complex'; i: number }
 
 type Props = {
   open: boolean
@@ -41,6 +53,9 @@ type Props = {
   onNav: (aya: number) => void
   onAsk: (draft: string) => void
   onReport: (q: Quote) => void
+  /** A long press in the reading opens this word's sheet over the ayah sheet (add66 §3); then `onWordStartUsed`. */
+  wordStart?: WordStart | null
+  onWordStartUsed?: () => void
 }
 
 // Ibn Kathir (reply 0071 §5) is asked for when chosen, or with «all»: its entries are long.
@@ -108,7 +123,7 @@ function QfTafsirBody({ tafsir, id }: { tafsir: QfTafsir; id: string }) {
  *  Makki/Madani · page) and source line, «listen to the ayah», then the tafsir with [al-Muyassar] [al-Saʿdi] [all]
  *  (no «most fitting» star: there is no question here). No English part in the Arabic interface; elsewhere the
  *  meaning in the reader's language right under the ayah. */
-export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav, onAsk, onReport }: Props) {
+export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav, onAsk, onReport, wordStart, onWordStartUsed }: Props) {
   // The meaning in the content language (reply 0033 §أ1): the interface's, or another served one with English buttons.
   const { t, lang, content } = useI18n()
   const r = useReadingStrings()
@@ -128,6 +143,29 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   const bodyRef = useRef<HTMLDivElement>(null)
   const touch = useRef<{ x: number; y: number } | null>(null)
   const id = `quran:${sura}:${aya}`
+  // The two levels (add-on 0072-add66): the ayah's words, each its own element, open the word sheet over this one. The
+  // word sheet shows the King Fahd Complex's Uthmanic word (uthmani.ts), so the words open it once that is here.
+  const ws = WORD[lang]
+  const colors = useTajweedColors()
+  const [uth, setUth] = useState<{ id: string; a: UthmaniAyah | null } | null>(null)
+  const [word, setWord] = useState<number | null>(null)
+  const [hint] = useState(() => !loadPrefs().wordHintSeen)
+  const tajweed = useSuraTajweed(sura, open)
+  const meanings = useAyahWbw(sura, aya, content)
+  useEffect(() => {
+    if (!open) return
+    let alive = true
+    addMushafFont(READER_MUSHAF)
+    uthmaniAyah(sura, aya, READER_MUSHAF).then(
+      (a) => alive && setUth({ id, a: a && a.aya === aya ? a : null }),
+      () => alive && setUth({ id, a: null }),
+    )
+    return () => {
+      alive = false
+    }
+  }, [open, sura, aya, id])
+  useEffect(() => setWord(null), [id])
+  const complex = uth?.id === id ? uth.a : null
 
   // Ibn Kathir when chosen (or with «all»), once per ayah.
   useEffect(() => {
@@ -206,6 +244,28 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
     }
   }
 
+  const readingTokens = useMemo(() => (p ? p.text.trimEnd().split(/ +/) : []), [p])
+  const wordMap = useMemo(() => (complex && readingTokens.length ? alignWords(readingTokens, complex.words) : null), [complex, readingTokens])
+  const spans = tajweed === undefined ? undefined : (tajweed?.[String(aya)] ?? null)
+  const uthmaniOn = colors && !!complex
+  // The faint line «المس أي كلمة لمعناها ونطقها», the first time the words can be touched (add66 §1).
+  const showHint = hint && !!complex && !!p
+  useEffect(() => {
+    if (showHint) savePrefs({ wordHintSeen: true })
+  }, [showHint])
+  // A long press in the reading: its word's sheet at once, when the Complex's ayah is here.
+  useEffect(() => {
+    if (!wordStart || !complex || !p) return
+    // the reading's index counts words only («۞» standing first is not one, longpress.ts); its tokens count it
+    const w = wordStart.kind === 'complex' ? wordStart.i : (wordMap?.[wordStart.i + (readingTokens[0] === '۞' ? 1 : 0)] ?? null)
+    if (w !== null && w >= 0 && w < complex.words.length) setWord(w)
+    onWordStartUsed?.()
+  }, [wordStart, complex, p, wordMap, readingTokens, onWordStartUsed])
+  // No Complex ayah here (its file did not come): the long press is spent, never carried to a later tap.
+  useEffect(() => {
+    if (wordStart && uth?.id === id && uth.a === null) onWordStartUsed?.()
+  }, [wordStart, uth, id, onWordStartUsed])
+  const fontVar = { '--mushaf-font': `'${mushafFamily(READER_MUSHAF)}'` } as CSSProperties
   const muyassar = p?.tafsir?.find((x) => x.key === 'muyassar')
   const saadi = p?.tafsir?.find((x) => x.key === 'saadi')
   const k = katheer?.id === id ? katheer.t : null
@@ -323,20 +383,48 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   {r.ayahHeading}
                 </h3>
                 <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}`}>
-                  <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id}>
-                    <AyahEnd text={p.text}>
-                      <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
-                    </AyahEnd>
-                  </p>
+                  {uthmaniOn && complex ? (
+                    <p className="sacred sacred-reader ayah-uthmani" lang="ar" dir="rtl" data-ayah={p.id} style={fontVar} data-testid="ayah-words">
+                      <AyahWords words={complex.words} spans={spans} hizb={complex.hizb} onWord={setWord}>
+                        <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
+                      </AyahWords>
+                    </p>
+                  ) : complex && wordMap ? (
+                    <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} data-testid="ayah-words">
+                      <AyahWords text={p.text} map={wordMap} total={complex.words.length} onWord={setWord}>
+                        <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
+                      </AyahWords>
+                    </p>
+                  ) : (
+                    <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id}>
+                      <AyahEnd text={p.text}>
+                        <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
+                      </AyahEnd>
+                    </p>
+                  )}
                   <div className="rd-ayah-ref">{refLine}</div>
+                  {uthmaniOn && spans === null && <p className="small word-note">{ws.noColors}</p>}
+                  {showHint && (
+                    <p className="small word-hint" data-testid="word-hint">
+                      {WORD_AUDIO ? ws.hint : ws.hintNoAudio}
+                    </p>
+                  )}
                   {isSajda(sura, aya) && <SajdaBadge />}
-                  {p.verified && (
+                  {/* «مطابق للمصدر» is (أ)'s text matched against D1 (rule 6): not over the Complex's text. */}
+                  {p.verified && !uthmaniOn && (
                     <div className="quote-meta">
                       <span className="badge badge-verified">✓ {t.badgeVerified}</span>
                     </div>
                   )}
                 </div>
-                <SourceLine k="mushaf" name={r.srcMushaf} via={r.srcKsu} url={p.url} loc={loc} />
+                {uthmaniOn ? (
+                  // The ayah drawn here is the Complex's Uthmanic text (add66 §1), so its source is the Complex's.
+                  <p className="small word-source" data-testid="ayah-uthmani-source">
+                    {ws.source}
+                  </p>
+                ) : (
+                  <SourceLine k="mushaf" name={r.srcMushaf} via={r.srcKsu} url={p.url} loc={loc} />
+                )}
                 {lang !== 'ar' && meaning}
                 {/* Under the meaning, its device voice (add-on 0072-add14 §4). The ayah's own listen control on this
                     sheet stays «استمع للآية» below (ListenSection: the reciter, his riwaya and the one credit line), so
@@ -502,6 +590,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
           <CardsSheet open={sub === 'cards'} onClose={() => setSub(null)} deck={cardsDeck} />
         </>
       )}
+      {complex && <WordSheet open={open && word !== null} sura={sura} aya={aya} words={complex.words} index={word ?? 0} spans={spans} meanings={meanings} onIndex={setWord} onClose={() => setWord(null)} />}
     </>
   )
 }

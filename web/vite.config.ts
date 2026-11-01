@@ -107,6 +107,22 @@ export default defineConfig(({ mode }) => {
                   },
                 },
                 {
+                  // The tajweed spans and the word-by-word meanings (add-ons 0072-add65, 0072-add66; a few KB per sura):
+                  // a sura's file when its word sheet or the colours first need it, then kept for offline. JSON only.
+                  urlPattern: ({ url }) => /^\/qul\/(tajweed\/\d+|wbw\/[a-z]{2}\/\d+)\.json$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: {
+                    cacheName: 'qul',
+                    expiration: { maxEntries: 400 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) => (response && /json/.test(response.headers.get('content-type') ?? '') ? response : null),
+                      },
+                    ],
+                  },
+                },
+                {
                   // «حفص العثماني» (add-on 0072-add62 §4, 230 KB): not precached; once chosen, it stays for offline.
                   urlPattern: ({ url }) => /^\/assets\/UthmanicHafs1-Ver13-[^/]+\.ttf$/.test(url.pathname),
                   handler: 'CacheFirst',
