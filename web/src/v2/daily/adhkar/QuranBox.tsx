@@ -35,14 +35,15 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
     setSheet({ s, aya, word: { kind: 'reading', i: w } })
     return true
   })
+  // By the ranges, not the object: «أذكار المواقف» passes a new one on each render.
+  const ranges = JSON.stringify(h.quranLinks ? [] : (h.quran ?? []))
   useEffect(() => {
-    if (h.quranLinks) return
     let alive = true
-    for (const r of h.quran ?? []) void getSura(r.s, false).then((x) => alive && setSuras((m) => ({ ...m, [r.s]: x })))
+    for (const r of JSON.parse(ranges) as QuranRange[]) void getSura(r.s, false).then((x) => alive && setSuras((m) => ({ ...m, [r.s]: x })))
     return () => {
       alive = false
     }
-  }, [h])
+  }, [ranges])
   const open = (n: number, aya?: number) => (e: MouseEvent) => {
     e.preventDefault()
     openToday(`/quran/${n}${aya ? `/${aya}` : ''}`)
@@ -82,8 +83,8 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
                       className={`ayah${sheet?.s === r.s && sheet.aya === a.aya ? ' is-selected' : ''}`}
                       data-sura={r.s}
                       data-aya={a.aya}
-                      onClick={() => {
-                        if (long.swallow()) return
+                      onClick={(e) => {
+                        if (long.swallow(e)) return
                         setSheet({ s: r.s, aya: a.aya, word: null })
                       }}
                       onPointerDown={long.onPointerDown}
@@ -110,19 +111,23 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
       {sheet &&
         suras[sheet.s] &&
         createPortal(
-          <AyahSheet
-            open
-            sura={sheet.s}
-            aya={sheet.aya}
-            suraName={suras[sheet.s]!.name}
-            suraAyat={suras[sheet.s]!.ayat.length}
-            onClose={() => setSheet(null)}
-            onNav={(aya) => setSheet({ s: sheet.s, aya, word: null })}
-            onAsk={askDraft}
-            onReport={report}
-            wordStart={sheet.word}
-            onWordStartUsed={clearWord}
-          />,
+          // React passes the sheet's events up its own tree, portal or not: its swipes stop here, so they never reach a
+          // page that turns on a swipe (the steps of «أذكار المواقف»).
+          <div style={{ display: 'contents' }} onTouchStart={stop} onTouchEnd={stop}>
+            <AyahSheet
+              open
+              sura={sheet.s}
+              aya={sheet.aya}
+              suraName={suras[sheet.s]!.name}
+              suraAyat={suras[sheet.s]!.ayat.length}
+              onClose={() => setSheet(null)}
+              onNav={(aya) => setSheet({ s: sheet.s, aya, word: null })}
+              onAsk={askDraft}
+              onReport={report}
+              wordStart={sheet.word}
+              onWordStartUsed={clearWord}
+            />
+          </div>,
           document.body,
         )}
     </div>
@@ -130,6 +135,7 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
 }
 
 /** «اسأل عن هذه الآية» and «أبلغ عن خطأ» from the ayah sheet: the app's own question box and report sheet (App.tsx). */
+const stop = (e: { stopPropagation: () => void }) => e.stopPropagation()
 const askDraft = (text: string) => window.dispatchEvent(new CustomEvent('muslim:ask-draft', { detail: { text } }))
 const report = (q: Quote) => window.dispatchEvent(new CustomEvent('muslim:report', { detail: { quote: q } }))
 

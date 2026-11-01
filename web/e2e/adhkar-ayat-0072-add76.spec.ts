@@ -193,9 +193,56 @@ test('the end of al-Baqara in the evening: the long press on a word opens its sh
   await wordSheet(page).getByTestId('word-back').click()
   await expect(ayahSheet(page).locator('[data-ayah="quran:2:286"]')).toBeVisible()
   await page.keyboard.press('Escape')
-  await expect(page.locator('dialog.sheet[open]')).toHaveCount(0)
-  await page.mouse.click(p.x, p.y)
+  // closed and gone: the dialog's «close» event (a task after Esc) has reached the box, so the next tap is a new one
+  await expect(page.locator('.ayah-sheet')).toHaveCount(0)
+  // the focus coming back to the list may scroll it: the word's point again
+  const q = (await wordPoint(page, '6274', 2, 286, 2))!
+  await page.mouse.click(q.x, q.y)
   await expect(ayahSheet(page)).toBeVisible()
   await expect(wordSheet(page)).toHaveCount(0)
   await expect(ayahSheet(page).locator('[data-ayah="quran:2:286"]')).toBeVisible()
+})
+
+test('«أذكار المواقف»: the same box; a swipe in its sheet turns the ayah, never the step under it', async ({ page }) => {
+  await api(page)
+  await page.goto('/mawaqif/sleep?lang=ar')
+  const card = page.locator('.mq-card')
+  for (let i = 0; i < 15 && (await card.getAttribute('data-hadith')) !== '6274'; i++) await page.getByTestId('mq-next').click()
+  await expect(card).toHaveAttribute('data-hadith', '6274')
+  const step = await card.getAttribute('data-step')
+  const url = page.url()
+  // the card is named by its line, not by the ayat's markers
+  await expect(card).toHaveAttribute('aria-label', /.+/)
+  const a = page.locator('.mq-card .ayah[data-sura="2"][data-aya="285"]')
+  await a.click()
+  await expect(ayahSheet(page).locator('[data-ayah="quran:2:285"]')).toBeVisible()
+  // a swipe toward the next ayah (the finger moving right in Arabic) inside the sheet
+  const box = (await ayahSheet(page).locator('.ayah-sheet').boundingBox())!
+  const y = box.y + 80
+  await ayahSheet(page).locator('.ayah-sheet').dispatchEvent('touchstart', { touches: [{ identifier: 1, clientX: box.x + 60, clientY: y }], changedTouches: [{ identifier: 1, clientX: box.x + 60, clientY: y }] })
+  await ayahSheet(page).locator('.ayah-sheet').dispatchEvent('touchend', { touches: [], changedTouches: [{ identifier: 1, clientX: box.x + 260, clientY: y }] })
+  await expect(ayahSheet(page).locator('[data-ayah="quran:2:286"]')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(card).toHaveAttribute('data-step', step!)
+  await expect(card).toHaveAttribute('data-hadith', '6274')
+  expect(page.url()).toBe(url)
+})
+
+test('the keyboard: Enter on an ayah\'s marker opens its sheet, after a long press as before it', async ({ page }) => {
+  await open(page, 'evening')
+  const a = ayahIn(page, '6274', 2, 286)
+  await a.evaluate((el) => el.scrollIntoView({ block: 'center' }))
+  const p = (await wordPoint(page, '6274', 2, 286, 1))!
+  await page.mouse.move(p.x, p.y)
+  await page.mouse.down()
+  await page.waitForTimeout(700)
+  await expect(wordSheet(page)).toBeVisible()
+  await page.mouse.up()
+  await page.keyboard.press('Escape')
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.ayah-sheet')).toHaveCount(0)
+  await ayahIn(page, '6274', 2, 285).getByRole('button').focus()
+  await page.keyboard.press('Enter')
+  await expect(ayahSheet(page).locator('[data-ayah="quran:2:285"]')).toBeVisible()
+  await expect(wordSheet(page)).toHaveCount(0)
 })
