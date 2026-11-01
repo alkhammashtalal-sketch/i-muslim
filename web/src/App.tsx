@@ -1,4 +1,5 @@
 import { resyncQf } from './quran/downloads'
+import { prefetchQcf } from './quran/qcf'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { AnswerResponse, AskResponse, Quote } from '../../shared/api'
 import { ask, awaitAnswer, NetworkError, pendingAsks, USE_MOCK, type DemoKind } from './api/client'
@@ -106,7 +107,11 @@ export default function App() {
   // none is downloaded, which is always so with the flag off.
   useEffect(() => {
     const run = () => void resyncQf().catch(() => undefined)
-    const t = window.setTimeout(run, 5000)
+    const t = window.setTimeout(() => {
+      run()
+      // And whether «صفحة» may draw the QCF pages (only when their fonts are in this build; never waited for).
+      prefetchQcf()
+    }, 3000)
     window.addEventListener('online', run)
     return () => {
       window.clearTimeout(t)

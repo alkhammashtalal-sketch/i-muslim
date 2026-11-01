@@ -55,6 +55,9 @@ export default defineConfig(({ mode }) => {
       __ASK_MOCK__: JSON.stringify(process.env.VITE_ASK_MODE === 'mock'),
       // '' on the web; the Worker's origin in the native build (web/src/api/base.ts).
       __API_BASE__: JSON.stringify(apiBase),
+      // Quran Foundation's QCF page fonts are in this build (add-on 0072-add71 §2): web/public/qcf fetched, and on the
+      // phones only with QCF_IN_APP=1. Without them the app never asks about the pages.
+      __QCF_FONTS__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/qcf/index.json')) && (!native || process.env.QCF_IN_APP === '1')),
       // «الإصدار 1.0.0» in «عن التطبيق» and the settings (reply 0042), read from the build.
       __APP_VERSION__: JSON.stringify(pkg.version),
     },

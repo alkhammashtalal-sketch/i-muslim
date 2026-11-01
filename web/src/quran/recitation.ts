@@ -1,7 +1,7 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import config from '../config/recitation.json'
 import meta from '../v2/reading/quran-meta.json'
-import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfTimingUrl } from './downloads'
+import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfTimingUrl, rememberQfReciter, rememberedQfReciters } from './downloads'
 import { deviceStorage } from '../storage/device'
 import { api } from '../api/base'
 import { getQfExtras } from './qf-extras'
@@ -32,11 +32,14 @@ export type Reciter = { read: number; name: { ar: string; en: string | null }; s
 export const RECITERS = config.reciters as Reciter[]
 const KEY = 'imuslim.reciter.v1'
 let savedQf = 0 // a Quran Foundation reciter chosen before: chosen again once the list says he is there
+// A Quran Foundation reciter with suras on this device is offered from the start, offline too, so his downloads play
+// and can be deleted (the Opus review of add-on 0072-add71 #1): his name and id as kept with his Content Sync copy.
+const remembered: Reciter[] = rememberedQfReciters().map((w) => ({ read: w.read, qf: w.qf, name: w.name, server: '', suras: w.suras, offline: true }))
 let reciter: Reciter = (() => {
   try {
     const saved = Number(deviceStorage.getItem(KEY))
     if (isQfRead(saved)) savedQf = saved
-    return RECITERS.find((r) => r.read === saved) ?? RECITERS[0]
+    return RECITERS.find((r) => r.read === saved) ?? remembered.find((r) => r.read === saved) ?? RECITERS[0]
   } catch {
     return RECITERS[0]
   }
@@ -44,8 +47,8 @@ let reciter: Reciter = (() => {
 const reciterListeners = new Set<() => void>()
 
 // Quran Foundation's reciters after mp3quran's, only while the server lists them; none with the flag off.
-let qfReciters: Reciter[] = []
-let all: Reciter[] = RECITERS
+let qfReciters: Reciter[] = remembered
+let all: Reciter[] = [...RECITERS, ...remembered]
 let qfLoad: Promise<void> | null = null
 /** Asks our server for the Quran Foundation reciters once (lazily: the lists, the picker, a saved QF reciter). */
 export function loadQfReciters(): Promise<void> {
@@ -56,7 +59,9 @@ export function loadQfReciters(): Promise<void> {
       const j = (r.ok ? await r.json() : null) as { reciters?: (Reciter & { qf: number })[] } | null
       qfReciters = (j?.reciters ?? [])
         .filter((x) => isQfRead(x.read) && Number.isInteger(x.qf) && Array.isArray(x.suras))
-        .map((x) => ({ read: x.read, qf: x.qf, name: { ar: x.name.ar, en: x.name.en ?? null }, server: '', suras: x.suras, offline: x.offline === true }))
+        .map((x) => ({ read: x.read, qf: x.qf, name: { ar: x.name.ar, en: x.name.en ?? null }, server: '', suras: x.suras, offline: ex.sync }))
+      // Those with suras on the device and no longer listed stay (their files play until the next sync removes them).
+      qfReciters = [...qfReciters, ...remembered.filter((x) => !qfReciters.some((y) => y.read === x.read))]
       all = [...RECITERS, ...qfReciters]
       if (savedQf) {
         const back = qfReciters.find((x) => x.read === savedQf)
@@ -406,6 +411,7 @@ export function setReciter(read: number) {
   const was = state
   reciter = next
   savedQf = isQfRead(read) ? read : 0
+  if (next.qf) rememberQfReciter({ read: next.read, qf: next.qf, name: next.name, suras: next.suras })
   try {
     deviceStorage.setItem(KEY, String(read))
   } catch {

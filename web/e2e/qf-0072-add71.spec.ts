@@ -81,6 +81,20 @@ async function api(page: Page, flag: 'on' | 'off', o: { sync?: boolean; mismatch
   })
   return asked
 }
+/** Opens a sura from the Quran index inside the app, once the app has asked (in the background, a few seconds after
+ *  start) whether the QCF pages are on: «صفحة» never waits for that answer, so a first visit straight to a sura keeps
+ *  the Complex's text (the Opus review of add71 #5). */
+async function openSuraInApp(page: Page, n: number, flag: 'on' | 'off') {
+  const asked = page.waitForRequest((r) => r.url().endsWith('/api/qf/extras'))
+  const index = page.waitForResponse((r) => r.url().endsWith('/qcf/index.json'))
+  await page.goto('/quran?lang=ar')
+  await asked
+  if (flag === 'on') await index
+  await page.evaluate((to) => {
+    history.pushState(null, '', to)
+    window.dispatchEvent(new PopStateEvent('popstate'))
+  }, `/quran/${n}`)
+}
 const pageMode = (page: Page) => page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
 
 test.describe('flag off (the default): nothing changes', () => {
@@ -96,7 +110,7 @@ test.describe('flag off (the default): nothing changes', () => {
   test('«صفحة»: the Complex\'s text as before, no QCF page, no credit, and no page asked', async ({ page }) => {
     const asked = await api(page, 'off')
     await pageMode(page)
-    await page.goto('/quran/1?lang=ar')
+    await openSuraInApp(page, 1, 'off')
     await expect(page.locator('.mushaf[data-mushaf=hafs] .mushaf-text')).toBeVisible()
     await expect(page.locator('.qcf-page')).toHaveCount(0)
     await expect(page.getByTestId('qcf-credit')).toHaveCount(0)
@@ -149,7 +163,7 @@ test.describe('flag on: they appear', () => {
     test.skip(!fs.existsSync(QCF), 'needs web/public/qcf (scripts/qf/qcf-fonts.mjs)')
     await api(page, 'on')
     await pageMode(page)
-    await page.goto('/quran/1?lang=ar')
+    await openSuraInApp(page, 1, 'on')
     await expect(page.locator('.qcf-page[data-qcf-page="1"]')).toBeVisible()
     await expect(page.locator('.qcf-page .qcf-word')).toHaveCount(29)
     await expect(page.locator('.qcf-page .qcf-end')).toHaveCount(7)
@@ -162,8 +176,11 @@ test.describe('flag on: they appear', () => {
     await page.locator('#a-3').click()
     await expect(page.locator('dialog.sheet[open]')).toBeVisible()
     await page.keyboard.press('Escape')
-    // Al-Baqara: no QCF answer for its pages in this test, so every page keeps the Complex's text.
-    await page.goto('/quran/2?lang=ar')
+    // Al-Baqara: no QCF answer for its pages in this test, so the whole sura keeps the Complex's text.
+    await page.evaluate(() => {
+      history.pushState(null, '', '/quran/2')
+      window.dispatchEvent(new PopStateEvent('popstate'))
+    })
     await expect(page.locator('.mushaf[data-mushaf=hafs] .mushaf-text').first()).toBeVisible()
     await expect(page.locator('.qcf-page')).toHaveCount(0)
   })
@@ -171,7 +188,7 @@ test.describe('flag on: they appear', () => {
     test.skip(!fs.existsSync(QCF), 'needs web/public/qcf (scripts/qf/qcf-fonts.mjs)')
     await api(page, 'on', { mismatch: true })
     await pageMode(page)
-    await page.goto('/quran/1?lang=ar')
+    await openSuraInApp(page, 1, 'on')
     await expect(page.locator('.mushaf[data-mushaf=hafs] .mushaf-text')).toBeVisible()
     await expect(page.locator('.qcf-page')).toHaveCount(0)
     await expect(page.getByTestId('qcf-credit')).toHaveCount(0)

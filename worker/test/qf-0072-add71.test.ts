@@ -9,7 +9,7 @@ import type { Env } from '../src/index'
 import { resetToken } from '../src/qf'
 import { checkSura, handleQfExtras, QF_READ_BASE, resolveTen, toTiming, type ExtrasConfig } from '../src/qf-extras'
 import config from '../src/config/qf-extras.json'
-import { linesOf, matchPage, type QcfWord } from '../../web/src/quran/qcf-match'
+import { linesOf, matchPage, matchSura, type QcfWord } from '../../web/src/quran/qcf-match'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -77,7 +77,6 @@ describe('the flag, off by default: nothing changes', () => {
   for (const [label, env] of [
     ['unset (the default, and every environment today)', { ...KEYS }],
     ['"off"', { ...KEYS, QF_EXTRAS: 'off' }],
-    ['on but without the keys', { QF_EXTRAS: 'on' }],
   ] as const)
     it(`${label}: every route answers 404 "off" and asks Quran Foundation nothing`, async () => {
       const q = fakeQf()
@@ -89,6 +88,12 @@ describe('the flag, off by default: nothing changes', () => {
       }
       expect(q.calls).toEqual([])
     })
+
+  it('on but without the keys: 503 not_configured (a fault: the app keeps its downloads), nothing asked', async () => {
+    const q = fakeQf()
+    for (const p of ROUTES) expect((await get(p, { QF_EXTRAS: 'on' } as Env, q.fetcher))!.status, p).toBe(503)
+    expect(q.calls).toEqual([])
+  })
 
   it('the worker leaves other paths to the existing QF routes (transliteration, Ibn Kathir)', async () => {
     expect(await get('/api/qf/translit/1', ON, fakeQf().fetcher)).toBeNull()
@@ -109,14 +114,15 @@ describe('the flag on: they appear', () => {
   it('the reciters: only the ten, matched once each (Hafs murattal), and only those whose timings passed', async () => {
     const r = (await get('/api/qf/reciters', ON, fakeQf().fetcher))!
     expect(r.status).toBe(200)
-    expect(r.headers.get('cache-control')).toBe(`public, max-age=${6 * 86400}`)
-    const j = (await r.json()) as { reciters: { read: number; qf: number; mp3quran: number; name: { ar: string; en: string }; suras: number[]; offline: boolean }[]; candidates: { qf: number }[]; source: { name: string } }
+    expect(r.headers.get('cache-control')).toBe(`public, max-age=${3 * 86400}`)
+    const j = (await r.json()) as { reciters: { read: number; qf: number; mp3quran: number; name: { ar: string; en: string }; suras: number[]; offline?: boolean }[]; candidates: { qf: number }[]; source: { name: string } }
     expect(j.reciters.map((x) => [x.qf, x.read, x.mp3quran, x.name.ar])).toEqual([
       [10, QF_READ_BASE + 10, 31, 'سعود الشريم'],
       [20, QF_READ_BASE + 20, 118, 'محمود خليل الحصري'],
     ])
     expect(j.reciters[0].suras).toHaveLength(114)
-    expect(j.reciters[0].offline).toBe(false)
+    // Whether they download is not in this cached answer (it would lag QF_SYNC by the cache): /api/qf/extras says it.
+    expect(j.reciters[0].offline).toBeUndefined()
     // al-Minshawi matches twice: left out; al-Afasy is not one of the ten.
     expect(j.candidates.map((x) => x.qf)).toEqual([10, 20])
     expect(j.source.name).toBe('Quran Foundation')
@@ -249,6 +255,21 @@ describe('the QCF page check: letter for letter with the Complex', () => {
     expect(matchPage([{ ...page[0], q: 'x', u: 'الٓمٓ' }, page[1]], complex).ok).toBe(true)
     expect(matchPage([{ ...page[0], a: 9 }], complex).ok).toBe(false)
     expect(matchPage([], complex).ok).toBe(false)
+  })
+  it('a pause or other row of its own fails the page (it would be drawn unchecked)', () => {
+    expect(matchPage([...page, { ...page[0], p: 9, t: 'pause' }], complex).ok).toBe(false)
+  })
+  it('the whole sura over its pages: every ayah, every word once, one end each, or nothing is drawn', () => {
+    const two = [W(1, 1, 'الٓمٓ'), W(1, 2, '١', 'end'), W(2, 1, 'ذَٰلِكَ')]
+    const next = [W(2, 2, 'ٱلۡكِتَٰبُ', 'word', 1), W(2, 3, 'لَا', 'word', 1), W(2, 4, '٢', 'end', 1)]
+    expect(matchSura([...two, ...next], 2, 2, complex)).toEqual({ ok: true, problems: [] })
+    // An ayah split over two pages, its second page missing: not drawn (nothing twice, nothing lost).
+    expect(matchSura(two, 2, 2, complex).ok).toBe(false)
+    // A whole ayah missing, or its first word missing, or a word twice.
+    expect(matchSura(next, 2, 2, complex).ok).toBe(false)
+    expect(matchSura([...two.filter((w) => !(w.a === 2 && w.p === 1)), ...next], 2, 2, complex).ok).toBe(false)
+    expect(matchSura([...two, ...next, W(2, 3, 'لَا', 'word', 1)], 2, 2, complex).ok).toBe(false)
+    expect(matchSura([...two, ...next, W(3, 1, 'x')], 2, 2, complex).ok).toBe(false)
   })
   it('lines: one sura\'s words by line, in order', () => {
     expect(linesOf(page, 2).map((l) => [l.line, l.words.length])).toEqual([[2, 2], [3, 4]])

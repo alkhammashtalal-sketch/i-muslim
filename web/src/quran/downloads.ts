@@ -33,7 +33,8 @@ const SYNC_KEY = 'imuslim.qf.sync.v1'
 /** Re-synced before the week of their terms is out. */
 export const RESYNC_MS = 6 * 86_400_000
 type QfFile = { id: number; url: string; bytes: number }
-type SyncState = Record<string, { at: number; files: Record<string, QfFile> }> // read → when, sura → file
+type QfWho = { read: number; qf: number; name: { ar: string; en: string | null }; suras: number[] }
+type SyncState = Record<string, { at: number; files: Record<string, QfFile>; who?: QfWho }> // read → when, sura → file, whose
 let sync: SyncState = (() => {
   try {
     const v = JSON.parse(deviceStorage.getItem(SYNC_KEY) ?? '{}') as SyncState
@@ -51,6 +52,17 @@ function saveSync(next: SyncState) {
   }
 }
 const qfFile = (read: number, sura: number): QfFile | undefined => sync[String(read)]?.files[String(sura)]
+/** The chosen Quran Foundation reciter's name and id, kept with his copy so his downloads show with no connection. */
+export function rememberQfReciter(who: QfWho) {
+  const was = sync[String(who.read)]
+  saveSync({ ...sync, [String(who.read)]: { at: was?.at ?? 0, files: was?.files ?? {}, who } })
+}
+/** The Quran Foundation reciters with suras on this device, as remembered. */
+export const rememberedQfReciters = (): QfWho[] =>
+  downloadedReciters()
+    .filter(isQfRead)
+    .map((r) => sync[String(r)]?.who)
+    .filter((w): w is QfWho => !!w)
 export const qfTimingUrl = (read: number, sura: number) => api(`/api/qf/recitation/${qfId(read)}/${sura}`)
 const SIZES = sizes as Record<string, number[]>
 const KEY = 'imuslim.downloads.v1'
@@ -239,7 +251,7 @@ async function fetchSync(read: number, suras: number[]): Promise<SyncAnswer | 'g
   if (!j || !Array.isArray(j.files) || !j.timings) return 'failed'
   const files: Record<string, QfFile> = {}
   for (const f of j.files) if (isSura(f.sura) && typeof f.url === 'string') files[String(f.sura)] = { id: f.id, url: f.url, bytes: f.bytes || 0 }
-  saveSync({ ...sync, [String(read)]: { at: Date.now(), files } })
+  saveSync({ ...sync, [String(read)]: { at: Date.now(), files, who: sync[String(read)]?.who } })
   return j
 }
 /** A sura's timing kept beside its file, so the ayah is followed with no connection (never bundled: QF Content). */
@@ -268,13 +280,19 @@ export async function resyncQf(now = Date.now()): Promise<void> {
       saveSync(rest)
       continue
     }
-    for (const s of suras) {
-      const f = qfFile(read, s)
-      const old = was?.files[String(s)]
-      const t = ans.timings[String(s)]
-      if (!f || !t || (old && (old.id !== f.id || old.url !== f.url))) await deleteSura(read, s, old?.url)
-      else await keepTiming(read, s, t).catch(() => undefined)
-    }
+    await applySync(read, was, ans, suras)
+  }
+}
+
+/** The new copy applied to the suras on the device: a file gone or changed is removed (it streams, or downloads again
+ *  by a press), a timing replaced. */
+async function applySync(read: number, was: SyncState[string] | undefined, ans: SyncAnswer, suras: number[]) {
+  for (const s of suras) {
+    const f = qfFile(read, s)
+    const old = was?.files[String(s)]
+    const t = ans.timings[String(s)]
+    if (!f || !t || (old && (old.id !== f.id || old.url !== f.url))) await deleteSura(read, s, old?.url)
+    else await keepTiming(read, s, t).catch(() => undefined)
   }
 }
 
@@ -289,7 +307,12 @@ export async function downloadSura(read: number, sura: number): Promise<void> {
     // A Quran Foundation sura: through Content Sync only, its file and timing from the resource's current copy.
     let qfTiming: SyncAnswer['timings'][string] | undefined
     if (isQfRead(read)) {
-      const ans = await fetchSync(read, [sura])
+      // The reciter's whole copy synced now: the suras already here are compared and re-timed too, so a download
+      // never moves the clock of a copy it did not check (the Opus review of add-on 0072-add71 #2).
+      const was = sync[String(read)]
+      const here = downloadedSuras(read)
+      const ans = await fetchSync(read, [...here, sura])
+      if (typeof ans === 'object') await applySync(read, was, ans, here)
       qfTiming = typeof ans === 'object' ? ans.timings[String(sura)] : undefined
       if (!qfTiming || !qfFile(read, sura)) throw new Error('sync')
       job = { read, sura, bytes: 0, total: suraBytes(read, sura) }

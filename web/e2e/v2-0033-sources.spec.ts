@@ -86,7 +86,8 @@ test.describe('the page', () => {
     for (const [i, g] of registry.groups.entries()) {
       await expect(groups.nth(i).locator('h2')).toHaveText(g.name.ar)
       const ids = await groups.nth(i).locator('.sr-row').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.source))
-      expect(ids).toEqual(SOURCES.filter((s) => s.group === g.id).map((s) => s.id))
+      // Quran Foundation's row shows only while the server's QF_EXTRAS is on (add-on 0072-add71); off here.
+      expect(ids).toEqual(SOURCES.filter((s) => s.group === g.id && (s as { flag?: string }).flag !== 'qf').map((s) => s.id))
     }
     // Counts come from the data: QuranEnc's languages (27), not a number written by hand.
     const qe = SOURCES.find((s) => s.id === 'quranenc')!.langs!.length

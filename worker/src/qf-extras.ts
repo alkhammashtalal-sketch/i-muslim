@@ -20,7 +20,8 @@
 // `scripts/wr.sh secret put … --env next` and they take effect with no deploy and no app update (relay/w1/0072-qf-keys.md).
 //
 //   GET /api/qf/extras                 → { reciters: true, pages: true, sync: bool }
-//   GET /api/qf/reciters               → { reciters: [{ read, qf, mp3quran, name: { ar, en }, suras, offline }], candidates, source }
+//   GET /api/qf/reciters               → { reciters: [{ read, qf, mp3quran, name: { ar, en }, suras }], candidates, source }
+//                                        (whether they download is /api/qf/extras's `sync`, never cached)
 //   GET /api/qf/recitation/:qf/:sura   → { sura, read, qf, audio, bytes, ayat: [[aya, from, to]], words: { aya: [[w, s, e]] } }
 //                                        (422 when the sura fails the timing checks; its problems listed)
 //   GET /api/qf/sync/:qf?suras=1,2     → { qf, read, resource, sync_sequence, files: [{ sura, id, url, bytes }], timings }
@@ -114,7 +115,9 @@ const off = () => json({ ok: false, error: 'off' }, 404, false)
 export async function handleQfExtras(request: Request, env: Env, url: URL, fetcher: typeof fetch = fetch, cfg: ExtrasConfig = CONFIG): Promise<Response | null> {
   const p = url.pathname
   if (request.method !== 'GET' || !/^\/api\/qf\/(extras|reciters|recitation|sync|page)(\/|$)/.test(p)) return null
-  // The flag first, before the edge cache: off is off at once, whatever was cached while it was on.
+  // The flag first, before the edge cache: off is off at once, whatever was cached while it was on. On but without
+  // the keys is a fault, not «off» (503): the app keeps what it has downloaded (the Opus review of add71 #9).
+  if (env.QF_EXTRAS === 'on' && !extrasOn(env)) return json({ ok: false, error: 'not_configured' }, 503, false)
   if (!extrasOn(env)) return off()
   if (p === '/api/qf/extras') return json({ reciters: true, pages: true, sync: syncOn(env) }, 200, false)
 
@@ -125,7 +128,7 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
       const ten = resolveTen(list, cfg)
       const reciters = ten
         .filter((r) => cfg.passed.includes(r.qf))
-        .map((r) => ({ read: QF_READ_BASE + r.qf, qf: r.qf, mp3quran: r.mp3quran, name: { ar: r.ar, en: r.qfName }, suras: Array.from({ length: 114 }, (_, i) => i + 1), offline: syncOn(env) }))
+        .map((r) => ({ read: QF_READ_BASE + r.qf, qf: r.qf, mp3quran: r.mp3quran, name: { ar: r.ar, en: r.qfName }, suras: Array.from({ length: 114 }, (_, i) => i + 1) }))
       // `candidates`: the ten as matched in QF's list, ids and names only, for scripts/qf/qf-timing-check.mjs; the app
       // lists `reciters` alone (those whose 114 suras passed).
       return json({ reciters, candidates: ten.map((r) => ({ mp3quran: r.mp3quran, qf: r.qf, name: r.qfName })), source: QF_CREDIT })

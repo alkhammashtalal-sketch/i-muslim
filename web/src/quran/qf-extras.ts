@@ -16,19 +16,16 @@ const listeners = new Set<() => void>()
 export function getQfExtras(): Promise<QfExtras> {
   status ??= fetch(api('/api/qf/extras'))
     .then(async (r) => {
-      if (!r.ok) return NONE
-      const j = (await r.json().catch(() => null)) as Partial<QfExtras> | null
-      return { reciters: j?.reciters === true, pages: j?.pages === true, sync: j?.sync === true }
-    })
-    .catch(() => {
-      // No connection: asked again next time.
-      status = null
-      return NONE
-    })
-    .then((v) => {
+      // Any answer of the server (a 404 with the flag off): known. No connection: unknown, asked again next time.
+      const j = r.ok ? ((await r.json().catch(() => null)) as Partial<QfExtras> | null) : null
+      const v: QfExtras = { reciters: j?.reciters === true, pages: j?.pages === true, sync: j?.sync === true }
       known = v
       for (const f of listeners) f()
       return v
+    })
+    .catch(() => {
+      status = null
+      return NONE
     })
   return status
 }

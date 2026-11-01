@@ -10,15 +10,16 @@
 //     §2.2: «credits Quran Foundation in a reasonably accessible place»; §2.3: no exceeding published rate limits (no
 //     number is published; on a 429, back off).
 // So: the token lives in the isolate until a minute before it expires; the secret never leaves the server; each answer
-// is kept at the edge and in the client for CACHE_S (six days, under their week); a 429 is answered 503 to the app,
+// is kept at the edge and in the client for CACHE_S each (three days, six together, under their week); a 429 is answered 503 to the app,
 // which shows nothing from QF then. Nothing is stored in D1.
 import type { Env } from './index'
 
 export const QF_TRANSLIT = 57
 export const QF_KATHEER_EN = 169
 export const QF_CREDIT = { name: 'Quran Foundation', url: 'https://quran.foundation' }
-/** Six days: under the week of their terms (§2.1). */
-export const CACHE_S = 6 * 86_400
+/** Three days: an answer may sit at the edge this long and then in the browser as long again, so the two together stay
+ *  under the week of their terms (§3.1; the Opus review of add-on 0072-add71 #6). */
+export const CACHE_S = 3 * 86_400
 
 const HOSTS = {
   prelive: { oauth: 'https://prelive-oauth2.quran.foundation/oauth2/token', api: 'https://apis-prelive.quran.foundation/content/api/v4' },

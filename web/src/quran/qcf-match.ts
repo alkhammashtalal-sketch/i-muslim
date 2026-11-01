@@ -18,7 +18,9 @@ export function matchPage(words: QcfWord[], complex: ComplexWords): PageMatch {
   const ayat = new Set<string>()
   let n = 0
   let matched = 0
-  // Only Quran words are compared and drawn from QF; the ayah-end marker is the app's own (its number and tap).
+  // Only Quran words are compared and drawn from QF; the ayah-end marker is the app's own (its number and tap). Any
+  // other kind of row (a pause, sajdah or quarter mark of its own) would be drawn unchecked: the page fails.
+  for (const w of words) if (w.t !== 'word' && w.t !== 'end') mismatches.push({ key: `${w.s}:${w.a}`, p: w.p, qf: w.t, complex: null })
   const own = words.filter((w) => w.t === 'word')
   for (const w of own) {
     n++
@@ -41,6 +43,34 @@ export function matchPage(words: QcfWord[], complex: ComplexWords): PageMatch {
     if (all && hasEnd && sorted.at(-1) !== all.length) mismatches.push({ key, p: sorted.at(-1)!, qf: null, complex: `ends at ${all.length}` })
   }
   return { ok: n > 0 && mismatches.length === 0, words: n, matched, ayat: [...ayat], mismatches }
+}
+
+/** The whole sura, over all its pages (what «صفحة» draws: all of a sura's pages in QCF, or none): every ayah from 1
+ *  to `count` present, each of its words exactly once at its position with the Complex's text, one end each, nothing
+ *  of another kind, and nothing outside the sura's ayat. A page split, a missing ayah or a missing first word fails. */
+export function matchSura(words: QcfWord[], sura: number, count: number, complex: ComplexWords): { ok: boolean; problems: string[] } {
+  const problems: string[] = []
+  const mine = words.filter((w) => w.s === sura)
+  const byAyah = new Map<number, QcfWord[]>()
+  for (const w of mine) {
+    if (w.t !== 'word' && w.t !== 'end') problems.push(`${sura}:${w.a} kind ${w.t}`)
+    if (!(w.a >= 1 && w.a <= count)) problems.push(`${sura}:${w.a} outside the sura`)
+    byAyah.set(w.a, [...(byAyah.get(w.a) ?? []), w])
+  }
+  for (let a = 1; a <= count; a++) {
+    const cw = complex(sura, a)
+    const ws = byAyah.get(a) ?? []
+    const ps = ws.filter((w) => w.t === 'word').sort((x, y) => x.p - y.p)
+    if (!cw) {
+      problems.push(`${sura}:${a} not in the Complex's file`)
+      continue
+    }
+    if (ps.length !== cw.length || ps.some((w, i) => w.p !== i + 1)) problems.push(`${sura}:${a} ${ps.length} words at ${ps.map((w) => w.p).join(',')}, the Complex has ${cw.length}`)
+    for (const w of ps) if (cw[w.p - 1] !== w.q && cw[w.p - 1] !== w.u) problems.push(`${sura}:${a}:${w.p} «${w.q ?? w.u}» ≠ «${cw[w.p - 1]}»`)
+    if (ws.filter((w) => w.t === 'end').length !== 1) problems.push(`${sura}:${a} without one end`)
+    if (problems.length > 5) break
+  }
+  return { ok: mine.length > 0 && problems.length === 0, problems }
 }
 
 /** The lines of a page for one sura: line number → that sura's words on it, in order. */

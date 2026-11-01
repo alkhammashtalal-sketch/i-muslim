@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { api } from '../api/base'
 import { getQfExtras, knownQfExtras } from './qf-extras'
-import { matchPage, type QcfWord } from './qcf-match'
+import { matchSura, type QcfWord } from './qcf-match'
 import { loadMushaf } from './uthmani'
 
 // «صفحة» in Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2): the Madinah Mushaf's own lines, each page in
@@ -12,6 +12,15 @@ import { loadMushaf } from './uthmani'
 // page is exactly as before (the Complex's text in its font).
 
 type Index = { font: string; pages: number; bytes: number }
+/** The fonts are in this build (vite.config.ts); `typeof` keeps the module loadable where the define has not run. */
+export const QCF_IN_BUILD: boolean = typeof __QCF_FONTS__ === 'boolean' ? __QCF_FONTS__ : false
+/** Asked once a few seconds after start, never waited for (App.tsx), so «صفحة» knows before it opens: nothing is
+ *  asked when the fonts are not in this build. */
+export function prefetchQcf() {
+  if (!QCF_IN_BUILD) return
+  void getQfExtras()
+  void qcfFontsHere()
+}
 let index: Promise<Index | null> | null = null
 let indexKnown: Index | null | undefined
 /** The fonts are in this build (web/public/qcf/index.json answers as JSON). */
@@ -47,43 +56,47 @@ export function loadQcfFont(page: number): Promise<boolean> {
 
 export type QcfPage = { page: number; words: QcfWord[] }
 const pages = new Map<number, Promise<QcfPage | null>>()
-/** A page's words when they match the Complex fully and its font has loaded; null otherwise (and on any failure). */
+/** A page's words from our server with its font loaded; null when it cannot be had. A failed request is asked again
+ *  on a later visit; an answer is kept for this visit (the server's copy is under their week). */
 export function qcfPage(page: number): Promise<QcfPage | null> {
   let p = pages.get(page)
   if (!p) {
     p = (async () => {
-      const [ex, fonts] = await Promise.all([getQfExtras(), qcfFontsHere()])
-      if (!ex.pages || !fonts) return null
       const r = await fetch(api(`/api/qf/page/${page}`)).catch(() => null)
-      if (!r?.ok) return null
+      if (!r?.ok) {
+        pages.delete(page)
+        return null
+      }
       const j = (await r.json().catch(() => null)) as { page?: number; words?: QcfWord[] } | null
       if (j?.page !== page || !Array.isArray(j.words)) return null
-      const hafs = await loadMushaf('hafs').catch(() => null)
-      if (!hafs) return null
-      const m = matchPage(j.words, (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null)
-      if (!m.ok) return null
       if (!(await loadQcfFont(page))) return null
       return { page, words: j.words }
     })().catch(() => null)
-    // A failure is not kept: the next visit asks again.
-    p.then((v) => v || pages.delete(page))
     pages.set(page, p)
   }
   return p
 }
 
-/** How long «صفحة» waits for the QCF answer before it shows the Complex's text and keeps it for this visit. */
+/** How long «صفحة» waits for the QCF answer, once the server is known to have the pages on, before it shows the
+ *  Complex's text and keeps it for this visit. */
 const WAIT_MS = 1500
 
-/** The QCF pages of a sura's page view: page → its words (matching and loaded); a page absent keeps the Complex's
- *  text. Undefined only while waiting (at most WAIT_MS), so a page never switches from one text to another. With the
- *  fonts not in the build, or the server's answer known to be off, the empty map at once and nothing asked. */
-export function useQcfPages(list: number[], on: boolean): Map<number, QcfPage> | undefined {
-  const k = on ? list.join(',') : ''
-  const settledOff = indexKnown === null || knownQfExtras()?.pages === false
+/** The QCF pages of a sura's page view: all of the sura's pages, or none (the Complex's text, as before). All of them
+ *  only when the whole sura matches the Complex letter for letter over its pages (matchSura): an ayah split across two
+ *  pages is drawn once, and nothing is mixed. Nothing waits unless the server is already known to have the pages on
+ *  (an earlier answer this visit) and the fonts are in the build; otherwise the map is empty at once, and the answer
+ *  is asked in the background for the next sura opened. Undefined only while waiting, at most WAIT_MS. */
+export function useQcfPages(list: number[], sura: number, count: number, on: boolean): Map<number, QcfPage> | undefined {
+  const k = on ? `${sura}|${list.join(',')}` : ''
+  const ready = on && QCF_IN_BUILD && knownQfExtras()?.pages === true && !!indexKnown
   const [v, setV] = useState<{ k: string; m: Map<number, QcfPage> } | null>(null)
   useEffect(() => {
-    if (!k || settledOff) return
+    if (!on) return
+    if (!ready) {
+      // Asked once, in the background (fonts in the build only): nothing on the screen waits for it.
+      prefetchQcf()
+      return
+    }
     let alive = true
     let done = false
     const finish = (m: Map<number, QcfPage>) => {
@@ -92,21 +105,19 @@ export function useQcfPages(list: number[], on: boolean): Map<number, QcfPage> |
       setV({ k, m })
     }
     const late = setTimeout(() => finish(new Map()), WAIT_MS)
-    const ns = k.split(',').map(Number)
-    Promise.all([getQfExtras(), qcfFontsHere()]).then(([ex, fonts]) => {
-      if (!ex.pages || !fonts) return finish(new Map())
-      Promise.all(ns.map((n) => qcfPage(n))).then((rs) => {
-        const m = new Map<number, QcfPage>()
-        rs.forEach((r) => r && m.set(r.page, r))
-        finish(m)
-      })
+    const ns = k.split('|')[1].split(',').map(Number)
+    Promise.all([Promise.all(ns.map((n) => qcfPage(n))), loadMushaf('hafs').catch(() => null)]).then(([rs, hafs]) => {
+      if (!hafs || rs.some((r) => !r)) return finish(new Map())
+      const all = rs.flatMap((r) => r!.words)
+      const m = matchSura(all, sura, count, (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null)
+      finish(m.ok ? new Map(rs.map((r) => [r!.page, r!])) : new Map())
     })
     return () => {
       alive = false
       clearTimeout(late)
     }
-  }, [k, settledOff])
-  if (!on || settledOff) return EMPTY
+  }, [k, on, ready, sura, count])
+  if (!ready) return EMPTY
   return v && v.k === k ? v.m : undefined
 }
 const EMPTY = new Map<number, QcfPage>()

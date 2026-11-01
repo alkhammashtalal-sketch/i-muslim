@@ -54,14 +54,16 @@ function uthmaniText(u: UthmaniSura | null | undefined, aya: number): string | n
 function QcfLines({ sura, page, selected, onOpen }: { sura: number; page: QcfPage; selected?: number; onOpen: (aya: number) => void }) {
   const rec = useRecitation()
   const reciting = (rec.status === 'playing' || rec.status === 'paused') && rec.sura === sura ? rec.aya : 0
+  // The ayah's id on its first word (p = 1), wherever that is: a tail on the next page carries none.
+  const starts = new Set(page.words.filter((w) => w.s === sura && w.t === 'word' && w.p === 1).map((w) => w.a))
   const seen = new Set<number>()
   return (
     <div className={`qcf-page${page.page <= 2 ? ' is-opening' : ''}`} style={{ fontFamily: `'${qcfFamily(page.page)}'` }} data-qcf-page={page.page}>
       {linesOf(page.words, sura).map((line) => (
         <div key={line.line} className="qcf-line" data-line={line.line}>
           {line.words.map((w) => {
-            const first = !seen.has(w.a)
-            seen.add(w.a)
+            const first = starts.has(w.a) && !seen.has(w.a)
+            if (first) seen.add(w.a)
             const cls = `ayah${selected === w.a ? ' is-selected' : ''}${reciting === w.a ? ' is-reciting' : ''}`
             return w.t === 'end' ? (
               <span key={`${w.a}-e`} className={`qcf-end ${cls}`} data-aya={w.a} id={first ? `a-${w.a}` : undefined} onClick={() => onOpen(w.a)}>
@@ -131,7 +133,7 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded }: Props) 
   const otherRiwaya = mode === 'mushaf' && !!uth && ownCount
   // Hafs in «صفحة» with the Complex's file here: the pages that Quran Foundation's QCF V2 fonts draw (add-on
   // 0072-add71 §2), only while the server has them on and each page matches; an empty map keeps every page as it was.
-  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], mode === 'mushaf' && !!uth && !ownCount && !!s)
+  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], sura, s?.ayat.length ?? 0, mode === 'mushaf' && !!uth && !ownCount && !!s)
   // The ayat are on the page once the sura and, in «صفحة», the mushaf's file (and the QCF answer) have come (or failed).
   const shown = !!s && (mode !== 'mushaf' || (uth !== undefined && qcf !== undefined))
   const fontVar = { '--mushaf-font': `'${mushafFamily(mushaf)}'` } as CSSProperties
