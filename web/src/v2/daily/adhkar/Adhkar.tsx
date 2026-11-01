@@ -326,7 +326,7 @@ export function Adhkar() {
             </Fragment>
           ))
         )}
-        {state.items && !section && kursiAt === state.items.length && kursi}
+        {state.items && state.items.length > 0 && !section && kursiAt === state.items.length && kursi}
         <p className="tool-note">{s.adhkarNote}</p>
       </main>
     </>

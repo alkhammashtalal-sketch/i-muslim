@@ -8,6 +8,7 @@
   background: var(--card);
 }
 .kursi-badge {
+  font-family: inherit;
   margin: 0 0 4px;
   font-size: 0.875rem;
   font-weight: 600;

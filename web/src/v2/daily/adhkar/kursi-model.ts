@@ -32,9 +32,11 @@ export function evidenceComplete(e: KursiEvidence): boolean {
   return !!(e.text && e.narrator && e.takhrij && e.grade && e.link && /^https:\/\/sunnah\.com\//.test(e.link))
 }
 
-/** Shown in a list only when reviewed, with at least two texts (a disputed matter shows both sides), all complete. */
+/** Shown in a list only when reviewed, every row complete, and at least two texts shown with their grades (a disputed
+ *  matter shows both sides, rules 10 and 11): a Dorar row is a link only, so it never counts as one of the two (Opus
+ *  review, finding 1; its place in the box waits on Talal, CLAUDE.md §2). */
 export function kursiShown(d: KursiData = KURSI): boolean {
-  return d.status === 'reviewed' && d.evidence.length >= 2 && d.evidence.every((e) => !e.pending && evidenceComplete(e))
+  return d.status === 'reviewed' && d.evidence.every((e) => !e.pending && evidenceComplete(e)) && d.evidence.filter((e) => e.src !== 'dorar').length >= 2
 }
 
 /** The design check only (a build made with VITE_KURSI_PREVIEW=stub): the card with its texts' places, values «—». */

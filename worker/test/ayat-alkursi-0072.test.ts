@@ -49,14 +49,18 @@ describe('the data as committed', () => {
 })
 
 describe('when it is shown (rule 11 and CLAUDE.md §2)', () => {
-  it('only reviewed, with at least two texts, each complete', () => {
-    expect(kursiShown(reviewed([ENC, DORAR]))).toBe(true)
+  it('only reviewed, with at least two texts shown with their grades, every row complete', () => {
     expect(kursiShown(reviewed([ENC, SUNNAH]))).toBe(true)
-    expect(kursiShown({ ...reviewed([ENC, DORAR]), status: 'pending' })).toBe(false)
+    expect(kursiShown(reviewed([ENC, SUNNAH, DORAR]))).toBe(true)
+    expect(kursiShown({ ...reviewed([ENC, SUNNAH]), status: 'pending' })).toBe(false)
     expect(kursiShown(reviewed([ENC]))).toBe(false)
-    expect(kursiShown(reviewed([ENC, { ...DORAR, link: null }]))).toBe(false)
-    expect(kursiShown(reviewed([{ ...ENC, id: null }, DORAR]))).toBe(false)
-    expect(kursiShown(reviewed([ENC, { ...DORAR, pending: 'x' }]))).toBe(false)
+    expect(kursiShown(reviewed([ENC, SUNNAH, { ...DORAR, link: null }]))).toBe(false)
+    expect(kursiShown(reviewed([{ ...ENC, id: null }, SUNNAH]))).toBe(false)
+    expect(kursiShown(reviewed([ENC, { ...SUNNAH, pending: 'x' }]))).toBe(false)
+  })
+  it('a Dorar link never counts as one of the two sides: it shows no text and no grade (rules 10, 11; review finding 1)', () => {
+    expect(kursiShown(reviewed([ENC, DORAR]))).toBe(false)
+    expect(kursiShown(reviewed([SUNNAH, DORAR]))).toBe(false)
   })
   it('a Dorar row is its link only: a grade or a text copied from its pages makes it incomplete', () => {
     expect(evidenceComplete(DORAR)).toBe(true)
@@ -80,6 +84,9 @@ describe('its place in the list', () => {
     expect(kursiIndex(['3008', '6274', '65260'], 'evening', night)).toBe(1)
     expect(kursiIndex(['3008', '5490'], 'morning', night)).toBe(2)
     expect(kursiIndex(ids, null, night)).toBe(-1)
+    // An empty list gives 0, its end; Adhkar.tsx shows the card at the end only when the list has items.
+    expect(kursiIndex([], 'morning', night)).toBe(0)
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/Adhkar.tsx'), 'utf8')).toContain('state.items.length > 0 && !section && kursiAt === state.items.length')
     expect(kursiIndex(ids, 'evening', night, { ...KURSI, parts: ['morning'] })).toBe(-1)
   })
 })

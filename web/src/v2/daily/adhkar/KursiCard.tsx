@@ -3,7 +3,7 @@
 // and source as its source has them, no choice of ours between them, the scholar's words only once approved as a named
 // fatwa, and the referral. The hadith in Arabic always, with the encyclopedia's translation where it has one; nothing is
 // machine-translated.
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { HADITH } from '../../hadith/strings'
 import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
@@ -21,12 +21,16 @@ export function KursiCard({ part, data = KURSI, preview = false }: { part: Adhka
   const { s, lang, t } = useTools()
   const k = KURSI_S[lang]
   const r = data.ayah
+  // One object for the box, so the reader's sura is not fetched again on each render (QuranBox's effect is on it).
+  const qh = useMemo(() => ({ id: `kursi-${r.s}-${r.from ?? 1}`, quran: [r] }), [r])
   return (
     <section className="tool-card kursi" data-testid="kursi-card" aria-label={k.name}>
       <p className="dhikr-intro">{s.readIn[part]}</p>
-      <QuranBox h={{ id: `kursi-${r.s}-${r.from ?? 1}`, quran: [r] }} />
-      <div className="kursi-khilaf" role="note" data-testid="kursi-khilaf">
-        <p className="kursi-badge">{k.badge}</p>
+      <QuranBox h={qh} />
+      <div className="kursi-khilaf" role="note" aria-labelledby="kursi-khilaf-h" data-testid="kursi-khilaf">
+        <h3 className="kursi-badge" id="kursi-khilaf-h">
+          {k.badge}
+        </h3>
         <p className="kursi-fixed">{t.disputedText}</p>
         {data.evidence.map((e) => (
           <Evidence key={e.key} e={e} preview={preview} />
@@ -56,9 +60,22 @@ export function KursiCard({ part, data = KURSI, preview = false }: { part: Adhka
 }
 
 function Evidence({ e, preview }: { e: KursiEvidence; preview: boolean }) {
+  // The design check shows the places only, never a text not yet reviewed (Opus review, finding 5).
+  if (preview) return <Placeholder e={e} />
   if (e.src === 'hadeethenc') return <EncHadith id={e.id} keyName={e.key} preview={preview} />
   if (e.src === 'dorar') return <DorarLink link={e.link} keyName={e.key} preview={preview} />
   return <SunnahItem e={e} preview={preview} />
+}
+
+function Placeholder({ e }: { e: KursiEvidence }) {
+  const { s, lang } = useTools()
+  const name = e.src === 'hadeethenc' ? s.hadithSource : e.src === 'dorar' ? HADITH[lang].dorarName : 'sunnah.com'
+  return (
+    <div className="kursi-item" data-testid={`kursi-ev-${e.key}`}>
+      <p className="kursi-src-name">{name}</p>
+      <p className="kursi-text">{KURSI_S[lang].pendingValue}</p>
+    </div>
+  )
 }
 
 /** The encyclopedia's hadith (ب): its text, its grade and attribution as they are, the translation in the content
@@ -117,7 +134,7 @@ function EncHadith({ id, keyName, preview }: { id: string | null; keyName: strin
 
 /** Dorar (CLAUDE.md §2; add-on 0071-add10 §1): the name «الدرر السنية» and the page's link, nothing copied from it. */
 function DorarLink({ link, keyName, preview }: { link: string | null; keyName: string; preview: boolean }) {
-  const { lang } = useTools()
+  const { s, lang } = useTools()
   const name = HADITH[lang].dorarName
   if (!link)
     return preview ? (
@@ -130,8 +147,8 @@ function DorarLink({ link, keyName, preview }: { link: string | null; keyName: s
     <div className="kursi-item" data-testid={`kursi-ev-${keyName}`}>
       <p className="kursi-src-name">{name}</p>
       <p className="kursi-src">
-        <a className="text-link" href={link} dir="ltr" target="_blank" rel="noopener noreferrer">
-          {link}
+        <a className="text-link" href={link} target="_blank" rel="noopener noreferrer">
+          {s.openSource} ↗
         </a>
       </p>
     </div>
@@ -140,7 +157,7 @@ function DorarLink({ link, keyName, preview }: { link: string | null; keyName: s
 
 /** sunnah.com (row ي): each field verbatim as its page has it, with who graded and the link. */
 function SunnahItem({ e, preview }: { e: Extract<KursiEvidence, { src: 'sunnah' }>; preview: boolean }) {
-  const { lang } = useTools()
+  const { s, lang } = useTools()
   const k = KURSI_S[lang]
   const v = (x: string | null) => x ?? (preview ? k.pendingValue : null)
   if (!preview && !(e.text && e.link)) return null
@@ -164,8 +181,8 @@ function SunnahItem({ e, preview }: { e: Extract<KursiEvidence, { src: 'sunnah' 
       {row(k.grade, e.grade)}
       {e.link && (
         <p className="kursi-src">
-          <a className="text-link" href={e.link} dir="ltr" target="_blank" rel="noopener noreferrer">
-            {e.link}
+          <a className="text-link" href={e.link} target="_blank" rel="noopener noreferrer">
+            {s.openSource} ↗
           </a>
         </p>
       )}
