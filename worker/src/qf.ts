@@ -49,11 +49,12 @@ export async function accessToken(env: Env, fetcher: typeof fetch = fetch, now =
 /** For tests: forget the token. */
 export const resetToken = () => void (token = null)
 
-/** GET a Content API path; one retry with a new token on 401; null on any failure (a 429 included). */
-async function qfGet(env: Env, path: string, fetcher: typeof fetch = fetch): Promise<unknown | null> {
+/** GET a Content API path with its status: one retry with a new token on 401; status 0 when nothing could be asked
+ *  (no token, no connection). Used by src/qf-extras.ts too, which tells a 404 (gone) from a failure. */
+export async function qfRequest(env: Env, path: string, fetcher: typeof fetch = fetch): Promise<{ status: number; body: unknown | null }> {
   for (let attempt = 0; attempt < 2; attempt++) {
     const t = await accessToken(env, fetcher)
-    if (!t) return null
+    if (!t) return { status: 0, body: null }
     const res = await fetcher(`${hosts(env).api}${path}`, { headers: { 'x-auth-token': t, 'x-client-id': env.QF_CLIENT_ID! } }).catch(() => null)
     if (res?.status === 401 && attempt === 0) {
       resetToken()
@@ -61,11 +62,16 @@ async function qfGet(env: Env, path: string, fetcher: typeof fetch = fetch): Pro
     }
     if (!res?.ok) {
       if (res?.status === 429) console.log(JSON.stringify({ evt: 'qf_rate_limited' }))
-      return null
+      return { status: res?.status ?? 0, body: null }
     }
-    return res.json().catch(() => null)
+    return { status: res.status, body: await res.json().catch(() => null) }
   }
-  return null
+  return { status: 401, body: null }
+}
+
+/** GET a Content API path; null on any failure (a 429 included). */
+async function qfGet(env: Env, path: string, fetcher: typeof fetch = fetch): Promise<unknown | null> {
+  return (await qfRequest(env, path, fetcher)).body
 }
 
 /** The tafsir's HTML as headings and paragraphs of plain text, in order; every other tag dropped, entities decoded. */
@@ -94,14 +100,14 @@ export function blocksOf(html: string): { type: 'h' | 'p'; text: string }[] {
   return out
 }
 
-const json = (data: unknown, status = 200, cache = true) =>
+export const json = (data: unknown, status = 200, cache = true) =>
   new Response(JSON.stringify(data), {
     status,
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': cache && status === 200 ? `public, max-age=${CACHE_S}` : 'no-store' },
   })
 
 /** Kept at the edge for CACHE_S, by the request's URL. */
-async function edge(request: Request, make: () => Promise<Response>): Promise<Response> {
+export async function edge(request: Request, make: () => Promise<Response>): Promise<Response> {
   const cache = (globalThis as { caches?: { default?: Cache } }).caches?.default
   const key = new Request(new URL(request.url).toString(), { method: 'GET' })
   const hit = cache ? await cache.match(key).catch(() => undefined) : undefined
