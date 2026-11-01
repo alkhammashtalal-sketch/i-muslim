@@ -39,8 +39,8 @@ type Props = {
 
 /** The ayah's marker, in the digits and at the size the reader chose (add-on 0072-add60 §5; reader-display.ts). With
  *  VoiceOver it is the ayah: «آية ٥ من سورة …، اضغط مرتين للتفسير» (add-on 0072-add66), and the ayah's words are not
- *  read by the machine voice (AyahEnd `hidden`). */
-function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
+ *  read by the machine voice (AyahEnd `hidden`). The adhkar's ayat use it too (add-on 0072-add76 §4, QuranBox). */
+export function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
   const { t, lang } = useI18n()
   const d = useReaderDisplay()
   const label = sura ? fmt(WORD[lang].ayahLabel, { n: numFmt(lang)(aya), name: sura }) : fmt(t.ayahButton, { n: numFmt(lang)(aya) })
@@ -61,7 +61,7 @@ function uthmaniText(u: UthmaniSura | null | undefined, aya: number): string | n
 /** A Madinah page in Quran Foundation's QCF V2 font (add-on 0072-add71 §2): its own lines, only this sura's words, each
  *  word a span of its ayah (its tap, its selection, its recitation light; the ayah's first word carries its id), its
  *  end the app's own marker. Drawn only for a page whose words matched the Complex's letter for letter (qcf.ts). */
-type Press = Omit<ReturnType<typeof useLongPress>, 'swallow'> & { swallow: () => boolean }
+type Press = Omit<ReturnType<typeof useLongPress>, 'swallow'> & { swallow: (e?: { detail: number }) => boolean }
 function QcfLines({ sura, page, selected, onOpen, press }: { sura: number; page: QcfPage; selected?: number; onOpen: (aya: number) => void; press: Press }) {
   // The tap and the long press as on the Complex's text (add66 §3): a word's long press opens its word sheet.
   const handlers = {
@@ -72,8 +72,8 @@ function QcfLines({ sura, page, selected, onOpen, press }: { sura: number; page:
     onPointerLeave: press.onPointerLeave,
     onContextMenu: press.onContextMenu,
   }
-  const tap = (aya: number) => () => {
-    if (press.swallow()) return
+  const tap = (aya: number) => (e: { detail: number }) => {
+    if (press.swallow(e)) return
     onOpen(aya)
   }
   const rec = useRecitation()
@@ -221,8 +221,8 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
     id: `a-${a.aya}`,
     className: `ayah${selected === a.aya ? ' is-selected' : ''}`,
     'data-aya': a.aya,
-    onClick: () => {
-      if (long.swallow()) return
+    onClick: (e: { detail: number }) => {
+      if (long.swallow(e)) return
       onOpen(a.aya)
     },
     onPointerDown: long.onPointerDown,

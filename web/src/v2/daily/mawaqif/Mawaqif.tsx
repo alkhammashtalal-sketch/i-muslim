@@ -160,7 +160,7 @@ function SituationPage({ sit, step }: { sit: Situation; step: string | null }) {
             ))}
           </div>
         )}
-        <section className="mq-card" aria-labelledby="mq-box" data-hadith={item.hadith} data-step={cur.index}>
+        <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
           <p className="mq-intro">{item.intro[lang]}</p>
           <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" textClass="mq-words" />
           {item.note && (

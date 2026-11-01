@@ -84,11 +84,13 @@ export function useLongPress(onLong: (target: Element, x: number, y: number) => 
     onContextMenu: (e: MouseEvent<Element>) => {
       if (st.current?.fired) e.preventDefault()
     },
-    /** True (and forgotten) when the click ends a long press that opened a word: the tap must not act again. */
-    swallow: () => {
+    /** True (and forgotten) when the click ends a long press that opened a word: the tap must not act again. A click
+     *  with no pointer (Enter or Space on the ayah's marker, VoiceOver's double tap: `detail` 0) never ends a press, so it
+     *  acts, and forgets a press whose own click went elsewhere (the sheet covering the finger at its release). */
+    swallow: (e?: { detail: number }) => {
       const fired = !!st.current?.fired
       if (fired) st.current = null
-      return fired
+      return fired && e?.detail !== 0
     },
   }
 }
