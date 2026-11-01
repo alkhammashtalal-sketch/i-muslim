@@ -122,7 +122,8 @@ test.describe('flag off (the default): nothing changes', () => {
     await page.goto('/sources?lang=ar')
     await expect(page.locator('.sr-list').first()).toBeVisible()
     await page.waitForTimeout(500)
-    await expect(page.getByText('Quran Foundation')).toHaveCount(0)
+    // Its own row (QUL's row names Quran Foundation in its own text, and stays).
+    await expect(page.locator('[data-source=qf]')).toHaveCount(0)
   })
 })
 
@@ -196,9 +197,9 @@ test.describe('flag on: they appear', () => {
   test('«المصادر والشكر»: the Quran Foundation row', async ({ page }) => {
     await api(page, 'on')
     await page.goto('/sources?lang=ar')
-    await expect(page.getByText('Quran Foundation').first()).toBeVisible()
+    await expect(page.locator('[data-source=qf]')).toBeVisible()
     if (SHOTS) {
-      await page.getByText('Quran Foundation').first().scrollIntoViewIfNeeded()
+      await page.locator('[data-source=qf]').scrollIntoViewIfNeeded()
       await page.screenshot({ path: path.join(SHOTS, 'd-sources-qf-ar.png') })
     }
   })
