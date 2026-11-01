@@ -7,7 +7,7 @@ import { arabicDigits, fmt, foldArabic, numFmt } from '../../quran/format'
 import { RecitationCredit } from '../../quran/Listen'
 import {
   RATES,
-  RECITERS,
+  useAllReciters,
   SLEEP_MINUTES,
   pause,
   play,
@@ -76,6 +76,7 @@ const IcTimer = () => (
  *  from the same ayah in the new voice (setReciter). */
 export function ReciterPicker({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { lang } = useI18n()
+  const RECITERS = useAllReciters(open)
   const p = PLAYER[lang]
   const r = useReadingStrings()
   const chosen = useReciter()

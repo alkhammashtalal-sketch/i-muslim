@@ -1,8 +1,10 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import config from '../config/recitation.json'
 import meta from '../v2/reading/quran-meta.json'
-import { cachedTiming, isDownloaded, localUrl, prepareLocal } from './downloads'
+import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfTimingUrl } from './downloads'
 import { deviceStorage } from '../storage/device'
+import { api } from '../api/base'
+import { getQfExtras } from './qf-extras'
 
 // Human recitation (command 17): a reciter's recording from mp3quran.net, played from their servers, with the ayah
 // timings fetched once into web/public/recitation/ (scripts/ingest/recitation-timing.mjs). Nothing is requested from
@@ -10,7 +12,7 @@ import { deviceStorage } from '../storage/device'
 // no machine voice ever reads an ayah stays as it is. Since command 19 (Talal, 6 October) voice conversation, which
 // the user chose, may play an ayah of its reply here (reciteRange); typing never does.
 
-type Timing = { sura: number; read: number; audio: string; ayat: [number, number, number][] }
+type Timing = { sura: number; read: number; audio: string; ayat: [number, number, number][]; words?: Record<string, [number, number, number][]> }
 export type Range = { sura: number; from: number; to: number }
 export type RecitationState =
   | { status: 'idle' }
@@ -23,24 +25,73 @@ export const SHOW_RECITER_NAME = true
 export const recitationSite = config.site
 
 // Several reciters (command 20), each with checked timings for all 114 suras; the choice stays on this device.
-export type Reciter = { read: number; name: { ar: string; en: string | null }; server: string; suras: number[] }
+// `qf`: a reciter from Quran Foundation (add-on 0072-add71 §1), listed only while our server has them on
+// (GET /api/qf/reciters, worker/src/qf-extras.ts), his audio and timings through our server, credited to QF;
+// `offline`: whether he can be downloaded (through QF's Content Sync only).
+export type Reciter = { read: number; name: { ar: string; en: string | null }; server: string; suras: number[]; qf?: number; offline?: boolean }
 export const RECITERS = config.reciters as Reciter[]
 const KEY = 'imuslim.reciter.v1'
+let savedQf = 0 // a Quran Foundation reciter chosen before: chosen again once the list says he is there
 let reciter: Reciter = (() => {
   try {
     const saved = Number(deviceStorage.getItem(KEY))
+    if (isQfRead(saved)) savedQf = saved
     return RECITERS.find((r) => r.read === saved) ?? RECITERS[0]
   } catch {
     return RECITERS[0]
   }
 })()
 const reciterListeners = new Set<() => void>()
+
+// Quran Foundation's reciters after mp3quran's, only while the server lists them; none with the flag off.
+let qfReciters: Reciter[] = []
+let all: Reciter[] = RECITERS
+let qfLoad: Promise<void> | null = null
+/** Asks our server for the Quran Foundation reciters once (lazily: the lists, the picker, a saved QF reciter). */
+export function loadQfReciters(): Promise<void> {
+  qfLoad ??= getQfExtras()
+    .then(async (ex) => {
+      if (!ex.reciters) return
+      const r = await fetch(api('/api/qf/reciters'))
+      const j = (r.ok ? await r.json() : null) as { reciters?: (Reciter & { qf: number })[] } | null
+      qfReciters = (j?.reciters ?? [])
+        .filter((x) => isQfRead(x.read) && Number.isInteger(x.qf) && Array.isArray(x.suras))
+        .map((x) => ({ read: x.read, qf: x.qf, name: { ar: x.name.ar, en: x.name.en ?? null }, server: '', suras: x.suras, offline: x.offline === true }))
+      all = [...RECITERS, ...qfReciters]
+      if (savedQf) {
+        const back = qfReciters.find((x) => x.read === savedQf)
+        if (back && reciter.read !== back.read) reciter = back
+      }
+      for (const f of reciterListeners) f()
+    })
+    .catch(() => {
+      qfLoad = null
+    })
+  return qfLoad
+}
+if (savedQf) void loadQfReciters()
+/** Every reciter offered: mp3quran's, then Quran Foundation's once listed. */
+export const allReciters = () => all
+export function useAllReciters(ask = true): Reciter[] {
+  useEffect(() => {
+    if (ask) void loadQfReciters()
+  }, [ask])
+  return useSyncExternalStore(
+    (f) => {
+      reciterListeners.add(f)
+      return () => void reciterListeners.delete(f)
+    },
+    () => all,
+    () => all,
+  )
+}
 export const getReciter = () => reciter
 /** The reciter's name as mp3quran gives it: Arabic in Arabic, English elsewhere. */
 export const reciterLabel = (r: Reciter, lang: string) => (lang === 'ar' ? r.name.ar : (r.name.en ?? r.name.ar))
 export const hasRecitation = (sura: number) => reciter.suras.includes(sura)
 // A downloaded sura plays from the device (reply 0056 أ; downloads.ts), else from mp3quran's server.
-const audioUrl = (sura: number) => localUrl(reciter.read, sura) ?? `${reciter.server}${String(sura).padStart(3, '0')}.mp3`
+// A Quran Foundation reciter's file is the audio_url his timing came with (through our server).
+const audioUrl = (sura: number, t?: Timing) => localUrl(reciter.read, sura) ?? (reciter.qf ? (t?.audio ?? '') : `${reciter.server}${String(sura).padStart(3, '0')}.mp3`)
 /** The chosen reciter's sura is on this device: it plays with no connection. */
 export const playableOffline = (sura: number) => isDownloaded(reciter.read, sura)
 
@@ -111,7 +162,7 @@ export function prime(sura: number): Promise<Timing> {
     const read = reciter.read
     // A downloaded sura: its local URL made ready too, and its timing from the browser's cache when offline.
     const local = prepareLocal(read, sura).catch(() => null)
-    p = fetch(`/recitation/${read}/${sura}.json`)
+    p = fetch(isQfRead(read) ? qfTimingUrl(read, sura) : `/recitation/${read}/${sura}.json`)
       .catch(async (e) => (await cachedTiming(read, sura)) ?? Promise.reject(e))
       .then((r) => {
         if (!r.ok) throw new Error(`timing ${key}: ${r.status}`)
@@ -196,7 +247,7 @@ function start(t: Timing, r: Range, quiet = false, at = r.from) {
   if (!first || !last) return set({ ...r, status: 'error' })
   range = { start: first[1] / 1000, end: last[2], ayat: t.ayat }
   const a = element()
-  const url = audioUrl(r.sura)
+  const url = audioUrl(r.sura, t)
   // Same recording with its length known: seek. Otherwise a media fragment starts the download at the ayah, and the
   // seek is made again once the length is known (not every browser or server honours the fragment).
   const sec = range.start
@@ -350,10 +401,11 @@ export function onRecitation(f: () => void): () => void {
 /** Choosing another reciter. A recitation the user started goes on from the same ayah in the new voice; one a
  *  reading started ends, and the reading goes on. */
 export function setReciter(read: number) {
-  const next = RECITERS.find((r) => r.read === read)
+  const next = all.find((r) => r.read === read)
   if (!next || next.read === reciter.read) return
   const was = state
   reciter = next
+  savedQf = isQfRead(read) ? read : 0
   try {
     deviceStorage.setItem(KEY, String(read))
   } catch {

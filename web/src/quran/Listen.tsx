@@ -1,3 +1,4 @@
+import { QF_RECITATION_CREDIT } from './qf-strings'
 import { useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
 import { fmt, numFmt } from './format'
@@ -103,6 +104,16 @@ export function RecitationCredit({ className = 'text-link' }: { className?: stri
   const { lang } = useI18n()
   const t = RECITATION[lang]
   const r = useReciter()
+  // A Quran Foundation reciter (add-on 0072-add71 §1): his name, then «Quran Foundation» as its own link.
+  if (r.qf)
+    return (
+      <span className="small" data-testid="qf-recitation-credit">
+        {fmt(QF_RECITATION_CREDIT[lang], { name: reciterLabel(r, lang) })}{' '}
+        <a className={className} href="https://quran.foundation" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
+          Quran Foundation
+        </a>
+      </span>
+    )
   return (
     <a className={className} href={recitationSite} target="_blank" rel="noopener noreferrer">
       {SHOW_RECITER_NAME ? fmt(t.creditNamed, { name: reciterLabel(r, lang) }) : t.credit}

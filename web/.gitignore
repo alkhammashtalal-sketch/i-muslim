@@ -27,3 +27,6 @@ dist-ssr
 # built from data/raw/qurancomplex by scripts/ingest/qurancomplex-uthmani.mjs before a build. The index and fonts stay.
 public/uthmani/*.json
 !public/uthmani/index.json
+# Quran Foundation QCF V2 page fonts (add-on 0072-add71 §2; scripts/qf/qcf-fonts.mjs): bundled with the app only,
+# never offered apart from it, so not in this public repository.
+public/qcf/

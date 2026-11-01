@@ -2,6 +2,7 @@
 // registry data/sources.json, grouped as on the board; a row opens its sheet; «نتابع إصداراتهم» with the date of the
 // last monthly check (from the Worker, never written by hand); «وجدت خطأ؟» opens «أبلغ عن خطأ» without a place; the
 // du'a at the foot as on the board. Opened from the settings and from every «عن المصدر» sheet.
+import { useQfExtras } from '../../quran/qf-extras'
 import { useEffect, useState } from 'react'
 import type { Lang, SourcesStatus } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
@@ -78,6 +79,9 @@ export function Sources() {
   const [open, setOpen] = useState<Source | null>(null)
   const [report, setReport] = useState(false)
   const live = status?.lang === content ? status.value : null
+  // Quran Foundation's row (add-on 0072-add71) only while its reciters and pages are on; the page is otherwise as it was.
+  const qf = useQfExtras()
+  const shownSource = (x: Source) => x.flag !== 'qf' || qf.reciters || qf.pages
 
   useEffect(() => {
     let alive = true
@@ -102,7 +106,7 @@ export function Sources() {
             <h2 id={`sr-g-${g.id}`}>{text(g.name, lang)}</h2>
           </div>
           <div className="sr-card sr-list">
-            {SOURCES.filter((x) => x.group === g.id).map((src) => (
+            {SOURCES.filter((x) => x.group === g.id && shownSource(x)).map((src) => (
               <Row key={src.id} src={src} onOpen={setOpen} status={live} />
             ))}
           </div>
