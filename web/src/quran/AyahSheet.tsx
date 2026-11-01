@@ -255,10 +255,15 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   // A long press in the reading: its word's sheet at once, when the Complex's ayah is here.
   useEffect(() => {
     if (!wordStart || !complex || !p) return
-    const w = wordStart.kind === 'complex' ? wordStart.i : (wordMap?.[wordStart.i] ?? null)
+    // the reading's index counts words only («۞» standing first is not one, longpress.ts); its tokens count it
+    const w = wordStart.kind === 'complex' ? wordStart.i : (wordMap?.[wordStart.i + (readingTokens[0] === '۞' ? 1 : 0)] ?? null)
     if (w !== null && w >= 0 && w < complex.words.length) setWord(w)
     onWordStartUsed?.()
-  }, [wordStart, complex, p, wordMap, onWordStartUsed])
+  }, [wordStart, complex, p, wordMap, readingTokens, onWordStartUsed])
+  // No Complex ayah here (its file did not come): the long press is spent, never carried to a later tap.
+  useEffect(() => {
+    if (wordStart && uth?.id === id && uth.a === null) onWordStartUsed?.()
+  }, [wordStart, uth, id, onWordStartUsed])
   const fontVar = { '--mushaf-font': `'${mushafFamily(READER_MUSHAF)}'` } as CSSProperties
   const muyassar = p?.tafsir?.find((x) => x.key === 'muyassar')
   const saadi = p?.tafsir?.find((x) => x.key === 'saadi')
@@ -385,7 +390,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                     </p>
                   ) : complex && wordMap ? (
                     <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} data-testid="ayah-words">
-                      <AyahWords text={p.text} map={wordMap} onWord={setWord}>
+                      <AyahWords text={p.text} map={wordMap} total={complex.words.length} onWord={setWord}>
                         <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
                       </AyahWords>
                     </p>

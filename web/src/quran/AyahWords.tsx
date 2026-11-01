@@ -25,6 +25,7 @@ export function AyahWords({
   words,
   spans,
   hizb,
+  total: count,
   onWord,
   children,
 }: {
@@ -33,13 +34,15 @@ export function AyahWords({
   words?: string[]
   spans?: Span[] | null
   hizb?: boolean
+  /** The Complex's words in the ayah, for «الكلمة ٣ من ٧» (the reading's words may tie to fewer). */
+  total?: number
   onWord?: (w: number) => void
   children: ReactNode
 }) {
   const { lang } = useI18n()
   const s = WORD[lang]
   const num = numFmt(lang)
-  const total = words?.length ?? (map ? new Set(map.filter((x) => x !== null)).size : 0)
+  const total = words?.length ?? count ?? (map ? Math.max(-1, ...map.map((x) => x ?? -1)) + 1 : 0)
   const tokens: (Token | string)[] = words ? words.flatMap((w, i) => (i ? [' ', { text: w, w: i }] : [{ text: w, w: i }])) : split((text ?? '').trimEnd(), (k) => map?.[k] ?? null)
   const word = (t: Token, key: number) => {
     const body = words ? <TajweedWord word={t.text} spans={spans} w={t.w!} /> : t.text

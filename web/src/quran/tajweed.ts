@@ -14,7 +14,7 @@ export const RULES = rulesFile.rules as TajweedRule[]
 export type Span = [word: number, start: number, end: number, rule: number]
 type SuraTajweed = { s: number; a: Record<string, Span[]> }
 type SuraWbw = { s: number; a: Record<string, (string | null)[]> }
-type Index = { v?: string; tajweed?: { ayat: number; name?: string; url?: string; resource?: number | null }; wbw?: { by?: string; langs?: Record<string, { resource: number; url: string; bytes: number }> } }
+type Index = { v?: string; tajweed?: { ayat: number; name?: string; url?: string; resource?: number | null; rules?: number[] }; wbw?: { by?: string; langs?: Record<string, { resource: number; url: string; bytes: number }> } }
 export const QUL_INDEX = index as Index
 export const WBW_LANGS = Object.keys(QUL_INDEX.wbw?.langs ?? {})
 
@@ -124,7 +124,10 @@ export function useTajweedServed(): boolean {
           () => false,
         )
       : Promise.resolve(false)
-    present.then((v) => alive && setOn(v))
+    present.then((v) => {
+      if (!v) present = null // offline at first: asked again next time, not hidden for the whole visit
+      if (alive) setOn(v)
+    })
     return () => {
       alive = false
     }

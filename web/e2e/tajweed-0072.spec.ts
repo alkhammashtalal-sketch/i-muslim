@@ -28,6 +28,11 @@ const hafs = fs.existsSync(path.join(PUB, 'uthmani/hafs.json')) ? (JSON.parse(fs
 const cw = (s: number, a: number) => hafs!.suras[s - 1].ayat[a - 1].words
 const tj2 = fs.existsSync(path.join(PUB, 'qul/tajweed/2.json')) ? (JSON.parse(fs.readFileSync(path.join(PUB, 'qul/tajweed/2.json'), 'utf8')) as { a: Record<string, number[][]> }) : null
 const ar = (n: number) => n.toLocaleString('ar-u-nu-arab')
+/** A screenshot for the review page, once a sheet's rise (0.22 s) has ended. */
+const shot = async (page: Page, name: string) => {
+  await page.waitForTimeout(400)
+  await page.screenshot({ path: path.join(SHOTS!, name) })
+}
 
 async function readerApi(page: Page) {
   await page.route(/\/api\/suras$/, (r) =>
@@ -95,7 +100,7 @@ test('the two levels: a tap opens the ayah sheet as before; a word there opens i
   await expect(words).toHaveCount(n)
   await expect(ayahSheet(page).getByTestId('word-hint')).toHaveText(WORD.ar.hint)
   await expect(words.nth(2)).toHaveAttribute('aria-label', `الكلمة ${ar(3)} من ${ar(n)}، اضغط مرتين لمعناها`)
-  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'a-ayah-sheet-words.png') })
+  if (SHOTS) await shot(page, 'a-ayah-sheet-words.png')
   // Level 2: a word: its sheet over the ayah sheet, the Complex's word, the source lines.
   await words.nth(2).click()
   await expect(wordSheet(page)).toBeVisible()
@@ -106,7 +111,7 @@ test('the two levels: a tap opens the ayah sheet as before; a word there opens i
   // No machine voice and no «استمع» for a word (no word timings fit our recitations): the word is hidden from VoiceOver.
   await expect(wordSheet(page).getByTestId('word-text')).toHaveAttribute('aria-hidden', 'true')
   await expect(wordSheet(page).getByRole('button', { name: /استمع/ })).toHaveCount(0)
-  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'a-word-sheet.png') })
+  if (SHOTS) await shot(page, 'a-word-sheet.png')
   // Back, three ways: each returns to the ayah sheet, not to the reading.
   await wordSheet(page).getByTestId('word-back').click()
   await expect(wordSheet(page)).toHaveCount(0)
@@ -199,6 +204,29 @@ test('the long press in «آية» (the reading text): the word tied to its Comp
   await expect(wordSheet(page).getByTestId('word-text')).toHaveText(cw(2, 21)[1])
 })
 
+test('the long press on an ayah that opens with «۞» (2:26, the reading text): the word held, not its neighbour', async ({ page }) => {
+  await readerApi(page)
+  await start(page, { mode: 'ayah' })
+  await page.goto('/quran/2?lang=ar')
+  await page.locator('#a-26').evaluate((el) => el.scrollIntoView({ block: 'center' }))
+  // the reading's second word «اللَّهَ» (after «إِنَّ»; «۞» is not a word) is the Complex's second, «ٱللَّهَ»
+  for (const k of [0, 1]) {
+    const p = (await wordPoint(page, 26, k))!
+    await page.mouse.move(p.x, p.y)
+    await page.mouse.down()
+    await page.waitForTimeout(700)
+    await page.mouse.up()
+    await expect(wordSheet(page).getByTestId('word-text')).toHaveText(cw(2, 26)[k])
+    await page.keyboard.press('Escape')
+    await page.keyboard.press('Escape')
+    await expect(page.locator('dialog.sheet[open]')).toHaveCount(0)
+  }
+  // and the next ordinary tap is a tap: no word sheet carried over
+  await page.locator('#a-27').click()
+  await expect(ayahSheet(page)).toBeVisible()
+  await expect(wordSheet(page)).toHaveCount(0)
+})
+
 test('VoiceOver: each ayah of the reading is «آية ٥ من سورة …، اضغط مرتين للتفسير», its words not read', async ({ page }) => {
   await readerApi(page)
   await start(page, { mode: 'mushaf' })
@@ -247,14 +275,17 @@ test('«التجويد الملوّن»: off by default; on, the page and the ay
     return (c.textContent ?? '').replace(/ /g, ' ').trim()
   })
   expect(t5).toBe(cw(2, 5).join(' '))
-  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'a-page-tajweed.png') })
+  if (SHOTS) {
+    await page.locator('#a-5').evaluate((el) => el.scrollIntoView({ block: 'center' }))
+    await shot(page, 'a-page-tajweed.png')
+  }
   // The ayah sheet: the Uthmanic script, coloured.
   await page.locator('#a-5').click()
   await expect(ayahSheet(page).locator('.ayah-uthmani .tj').first()).toBeVisible()
   // its source is the Complex's, and «مطابق للمصدر» (which is (أ)'s text against D1) is not over it
   await expect(ayahSheet(page).getByTestId('ayah-uthmani-source')).toHaveText(WORD.ar.source)
   await expect(ayahSheet(page).locator('.badge-verified')).toHaveCount(0)
-  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'a-ayah-sheet-tajweed.png') })
+  if (SHOTS) await shot(page, 'a-ayah-sheet-tajweed.png')
 })
 
 test('the meaning word by word in the reader\'s language (English), from QUL, never a machine translation', async ({ page }) => {
@@ -266,7 +297,7 @@ test('the meaning word by word in the reader\'s language (English), from QUL, ne
   const wbw = JSON.parse(fs.readFileSync(path.join(PUB, 'qul/wbw/en/2.json'), 'utf8')) as { a: Record<string, (string | null)[]> }
   await expect(wordSheet(page).getByTestId('word-meaning')).toHaveText(wbw.a['2'][1]!)
   await expect(wordSheet(page)).toContainText(WORD.en.meaningBy)
-  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'a-word-sheet-en.png') })
+  if (SHOTS) await shot(page, 'a-word-sheet-en.png')
 })
 
 test('«آية», then «الخط والحجم» (which loads the Hafs file), closed, then «صفحة»: the page view, not the loading line', async ({ page }) => {

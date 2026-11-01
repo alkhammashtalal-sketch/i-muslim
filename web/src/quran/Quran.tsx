@@ -53,6 +53,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const clearWordStart = useCallback(() => setWordStart(null), [])
   const select = (a: number | null) => {
     if (!sura) return
+    setWordStart(null) // a tap is a tap: no word from an earlier long press
     setOpenAya(a)
     const path = quranPath(sura, a ?? undefined)
     if (isCurrentPath(path)) return
@@ -83,8 +84,8 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         onOpen={(a) => select(a)}
         onLoaded={loaded}
         onWordLong={(a, w) => {
-          setWordStart(w)
           select(a)
+          setWordStart(w)
         }}
       />
       {m && openAya !== null && (

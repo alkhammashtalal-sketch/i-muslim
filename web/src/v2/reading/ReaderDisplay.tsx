@@ -24,7 +24,7 @@ import { contentDir } from '../lang/served'
 import { formatBytes } from '../../quran/downloads'
 import { MUSHAFS, setMushaf, useLayerPresent, useMushafKey } from '../../quran/uthmani'
 import { DISPLAY } from './display-strings'
-import { RULES, setTajweedColors, useTajweedColors, useTajweedServed } from '../../quran/tajweed'
+import { QUL_INDEX, RULES, setTajweedColors, useTajweedColors, useTajweedServed } from '../../quran/tajweed'
 import { WORD } from '../../quran/word-strings'
 import { Chips, PageHead } from './ui'
 import './display.css'
@@ -125,7 +125,8 @@ function TajweedSwitch() {
   if (!served) return null
   // one swatch per colour, with the names that share it (the silent letters, the 4–5 madd, the ghunnah idghams)
   const key: { color: string; names: string[] }[] = []
-  for (const r of RULES.filter((x) => x.show !== false)) {
+  const used = QUL_INDEX.tajweed?.rules
+  for (const r of RULES.filter((x, i) => x.show !== false && (!used || used.includes(i)))) {
     const name = lang === 'ar' ? r.ar : `${r.ar} · ${r.latn}`
     const k = key.find((x) => x.color === r.color)
     if (k) k.names.push(name)

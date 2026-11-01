@@ -248,3 +248,11 @@
 .rdd-tajweed-key {
   margin-top: 8px;
 }
+/* each colour beside its names, the names wrapping beside it, never under it */
+.rdd-tajweed-key li {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+.rdd-tajweed-key li .tj-swatch {
+  margin-top: 0.45em;
+}
