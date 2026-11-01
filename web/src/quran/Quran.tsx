@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Quote, SuraResponse } from '../../../shared/api'
-import { AyahSheet } from './AyahSheet'
+import { AyahSheet, type WordStart } from './AyahSheet'
 import { loadPrefs, savePrefs } from './prefs'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
@@ -23,6 +23,8 @@ type Props = {
 export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const [meta, setMeta] = useState<{ n: number; name: string; ayat: number } | null>(null)
   const [openAya, setOpenAya] = useState<number | null>(null)
+  // A long press on a word in the reading (add-on 0072-add66 §3): its ayah sheet with the word's sheet over it.
+  const [wordStart, setWordStart] = useState<WordStart | null>(null)
   const [scrollTo, setScrollTo] = useState<number | undefined>(aya)
   const internal = useRef(false)
   const route = useRoute()
@@ -48,6 +50,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     savePrefs({ last: { sura, aya: aya ?? (prev?.sura === sura ? prev.aya : 1) } })
   }, [sura, aya, meta])
 
+  const clearWordStart = useCallback(() => setWordStart(null), [])
   const select = (a: number | null) => {
     if (!sura) return
     setOpenAya(a)
@@ -72,7 +75,18 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
 
   return (
     <>
-      <SuraView key={sura} sura={sura} selected={openAya ?? undefined} scrollTo={scrollTo} onOpen={(a) => select(a)} onLoaded={loaded} />
+      <SuraView
+        key={sura}
+        sura={sura}
+        selected={openAya ?? undefined}
+        scrollTo={scrollTo}
+        onOpen={(a) => select(a)}
+        onLoaded={loaded}
+        onWordLong={(a, w) => {
+          setWordStart(w)
+          select(a)
+        }}
+      />
       {m && openAya !== null && (
         <AyahSheet
           open
@@ -87,6 +101,8 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
           }}
           onAsk={onAsk}
           onReport={onReport}
+          wordStart={wordStart}
+          onWordStartUsed={clearWordStart}
         />
       )}
     </>

@@ -24,6 +24,8 @@ import { contentDir } from '../lang/served'
 import { formatBytes } from '../../quran/downloads'
 import { MUSHAFS, setMushaf, useLayerPresent, useMushafKey } from '../../quran/uthmani'
 import { DISPLAY } from './display-strings'
+import { RULES, setTajweedColors, useTajweedColors, useTajweedServed } from '../../quran/tajweed'
+import { WORD } from '../../quran/word-strings'
 import { Chips, PageHead } from './ui'
 import './display.css'
 
@@ -113,6 +115,52 @@ function MushafChoice() {
   )
 }
 
+/** «التجويد الملوّن» (add-on 0072-add66 §5): off by default; on, «صفحة» in the Hafs mushaf and the ayah in its sheet are
+ *  coloured by tajweed, with the colour key below it. Shown only where the colours are served. */
+function TajweedSwitch() {
+  const { lang } = useI18n()
+  const s = WORD[lang]
+  const on = useTajweedColors()
+  const served = useTajweedServed()
+  if (!served) return null
+  // one swatch per colour, with the names that share it (the silent letters, the 4–5 madd, the ghunnah idghams)
+  const key: { color: string; names: string[] }[] = []
+  for (const r of RULES.filter((x) => x.show !== false)) {
+    const name = lang === 'ar' ? r.ar : `${r.ar} · ${r.latn}`
+    const k = key.find((x) => x.color === r.color)
+    if (k) k.names.push(name)
+    else key.push({ color: r.color, names: [name] })
+  }
+  return (
+    <section className="rd-section" aria-labelledby="rdd-tajweed-h">
+      <div className="rdd-switch-row">
+        <h3 className="rd-section-title" id="rdd-tajweed-h">
+          {s.switchLabel}
+        </h3>
+        <button type="button" role="switch" aria-checked={on} aria-labelledby="rdd-tajweed-h" className="rdd-switch" onClick={() => setTajweedColors(!on)} data-testid="tajweed-switch">
+          <span className="rdd-switch-knob" aria-hidden="true" />
+        </button>
+      </div>
+      <p className="small rdd-hint">{s.switchHint}</p>
+      {on && (
+        <div className="rdd-tajweed-key" data-testid="tajweed-key">
+          <h4 className="rd-section-title">{s.keyTitle}</h4>
+          <ul>
+            {key.map((k) => (
+              <li key={k.color}>
+                <span className="tj-swatch" style={{ background: k.color }} aria-hidden="true" />
+                <span style={{ color: k.color }} lang={lang === 'ar' ? 'ar' : undefined} dir="auto">
+                  {k.names.join('، ')}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  )
+}
+
 /** The preview: an ayah, its meaning in the reader's language and its al-Muyassar, all from the data (never typed), in
  *  the sizes and the font chosen. Nothing shows while it loads or without a connection. */
 function Preview({ sura, aya, d }: { sura: number; aya: number; d: ReaderDisplay }) {
@@ -184,6 +232,7 @@ export function ReaderDisplayPanel({ sura = 1, aya = 2 }: { sura?: number; aya?:
         />
       </section>
       <MushafChoice />
+      <TajweedSwitch />
       <section className="rd-section" aria-label={s.title}>
         <SizeRow id="rdd-quran" label={s.quranSize} steps={QURAN_STEPS} value={d.quran} onChange={(quran) => setDisplay({ quran })} />
         <SizeRow id="rdd-trans" label={s.translationSize} steps={TEXT_STEPS} value={d.translation} onChange={(translation) => setDisplay({ translation })} />
