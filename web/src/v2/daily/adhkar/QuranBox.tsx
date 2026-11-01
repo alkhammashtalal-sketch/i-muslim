@@ -1,11 +1,17 @@
 // A dhikr that is reading the Quran (0049-add1 ب, ج): its box from the app's own Mushaf data, in the adhkar lists and
-// in «أذكار المواقف».
-import { useEffect, useState, type MouseEvent } from 'react'
-import type { SuraResponse } from '../../../../../shared/api'
-import { Mkp } from '../../../components/Ornaments'
+// in «أذكار المواقف». Each ayah works as in the reader (add-on 0072-add76 §4, with 0072-add66's two levels): a tap opens
+// the reader's own ayah sheet (the ayah, its recitation and tafsir), a word there its word sheet; a long press on a word
+// opens the word sheet at once. The reader's components themselves (AyahSheet, AyahNumber, useLongPress), no copy.
+import { useCallback, useEffect, useState, type MouseEvent } from 'react'
+import { createPortal } from 'react-dom'
+import type { Quote, SuraResponse } from '../../../../../shared/api'
+import { useI18n } from '../../../i18n'
 import { AyahEnd } from '../../../quran/AyahEnd'
+import { AyahSheet, type WordStart } from '../../../quran/AyahSheet'
 import { getSura } from '../../../quran/api'
-import { arabicDigits } from '../../../quran/format'
+import { arabicDigits, fmt, numFmt } from '../../../quran/format'
+import { useLongPress, wordAtPoint } from '../../../quran/longpress'
+import { AyahNumber } from '../../../quran/SuraView'
 import { useSuras } from '../../reading/useSuraNames'
 import { openToday } from '../Screen'
 import type { QuranRange } from './adhkar-model'
@@ -14,7 +20,21 @@ import type { QuranRange } from './adhkar-model'
  *  basmala before a whole sura, each ayah with its marker), the sura's name opening it in the reader; a long sura is a
  *  button to the reader instead. */
 export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLinks?: boolean } }) {
+  const { t, lang } = useI18n()
   const [suras, setSuras] = useState<Record<number, SuraResponse | null>>({})
+  // The ayah whose sheet is open (add76 §4), and the word a long press asked for.
+  const [sheet, setSheet] = useState<{ s: number; aya: number; word: WordStart | null } | null>(null)
+  const clearWord = useCallback(() => setSheet((x) => (x?.word ? { ...x, word: null } : x)), [])
+  // The long press, as in the reading: the word under the finger, of the ayah's text (add66 §3).
+  const long = useLongPress((el, x, y) => {
+    const e = el as HTMLElement
+    const s = Number(e.dataset.sura)
+    const aya = Number(e.dataset.aya)
+    const w = s && aya ? wordAtPoint(x, y, el) : null
+    if (w === null) return false
+    setSheet({ s, aya, word: { kind: 'reading', i: w } })
+    return true
+  })
   useEffect(() => {
     if (h.quranLinks) return
     let alive = true
@@ -57,9 +77,25 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
                 {from === 1 && x.basmala && <p className="dhikr-basmala">{x.basmala}</p>}
                 <p className="dhikr-ayat" data-testid={`ayat-${r.s}`}>
                   {ayat.map((a) => (
-                    <span key={a.aya} data-aya={a.aya}>
-                      <AyahEnd text={a.text}>
-                        <Mkp n={arabicDigits(a.aya)} size={32} />
+                    <span
+                      key={a.aya}
+                      className={`ayah${sheet?.s === r.s && sheet.aya === a.aya ? ' is-selected' : ''}`}
+                      data-sura={r.s}
+                      data-aya={a.aya}
+                      onClick={() => {
+                        if (long.swallow()) return
+                        setSheet({ s: r.s, aya: a.aya, word: null })
+                      }}
+                      onPointerDown={long.onPointerDown}
+                      onPointerMove={long.onPointerMove}
+                      onPointerUp={long.onPointerUp}
+                      onPointerCancel={long.onPointerCancel}
+                      onPointerLeave={long.onPointerLeave}
+                      onContextMenu={long.onContextMenu}
+                    >
+                      {/* As in the reading: the marker is the ayah for VoiceOver, the words not read by a machine voice. */}
+                      <AyahEnd text={a.text} hidden>
+                        <AyahNumber aya={a.aya} sura={lang === 'ar' ? x.name : fmt(t.suraNum, { n: numFmt(lang)(r.s) })} />
                       </AyahEnd>{' '}
                     </span>
                   ))}
@@ -69,13 +105,36 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
           </section>
         )
       })}
+      {/* The sheet in the page's body, as in the reader: none of the card's or the box's styles (its h2, its Amiri, its
+          direction) reach it. */}
+      {sheet &&
+        suras[sheet.s] &&
+        createPortal(
+          <AyahSheet
+            open
+            sura={sheet.s}
+            aya={sheet.aya}
+            suraName={suras[sheet.s]!.name}
+            suraAyat={suras[sheet.s]!.ayat.length}
+            onClose={() => setSheet(null)}
+            onNav={(aya) => setSheet({ s: sheet.s, aya, word: null })}
+            onAsk={askDraft}
+            onReport={report}
+            wordStart={sheet.word}
+            onWordStartUsed={clearWord}
+          />,
+          document.body,
+        )}
     </div>
   )
 }
+
+/** «اسأل عن هذه الآية» and «أبلغ عن خطأ» from the ayah sheet: the app's own question box and report sheet (App.tsx). */
+const askDraft = (text: string) => window.dispatchEvent(new CustomEvent('muslim:ask-draft', { detail: { text } }))
+const report = (q: Quote) => window.dispatchEvent(new CustomEvent('muslim:report', { detail: { quote: q } }))
 
 function SuraName({ n }: { n: number }) {
   const suras = useSuras()
   const name = suras?.find((x) => x.n === n)?.name
   return <>{name ? `سورة ${name}` : arabicDigits(n)}</>
 }
-

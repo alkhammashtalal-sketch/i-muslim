@@ -39,8 +39,8 @@ type Props = {
 
 /** The ayah's marker, in the digits and at the size the reader chose (add-on 0072-add60 §5; reader-display.ts). With
  *  VoiceOver it is the ayah: «آية ٥ من سورة …، اضغط مرتين للتفسير» (add-on 0072-add66), and the ayah's words are not
- *  read by the machine voice (AyahEnd `hidden`). */
-function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
+ *  read by the machine voice (AyahEnd `hidden`). The adhkar's ayat use it too (add-on 0072-add76 §4, QuranBox). */
+export function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
   const { t, lang } = useI18n()
   const d = useReaderDisplay()
   const label = sura ? fmt(WORD[lang].ayahLabel, { n: numFmt(lang)(aya), name: sura }) : fmt(t.ayahButton, { n: numFmt(lang)(aya) })
