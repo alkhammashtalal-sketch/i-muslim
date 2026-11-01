@@ -62,24 +62,25 @@ export const WBW_RESOURCES = { en: 92, ur: 93, bn: 94, fr: 95, id: 96, tr: 99, h
 
 /** The encoding differences allowed in the match: each a named entry, applied to both texts alike, each a known way of
  *  writing the same letter or sign with nothing different in what is read (add-ons 0072-add72 §1 and 0072-add75 §2).
- *  `approved`: Talal's two (add72 §1); `proposed`: from the table of every differing pair in the ayat left plain
- *  (relay/w1/0072-review-queue/tajweed-diff-pairs.md), for the coordinator's review. A difference no entry covers leaves
+ *  All approved: the first two by add72 §1, the other eleven by add-on 0072-add77 §1 (the coordinator, 1 November), from
+ *  the table of every differing pair in the ayat left plain (relay/w1/0072-review-queue/tajweed-diff-pairs.md); 5,940 of
+ *  6,236 ayat coloured, and the 296 with a read mark, a letter or a word split of their own stay plain. A difference no entry covers leaves
  *  the ayah in the Complex's letters without colours. The text shown is always the Complex's; these only decide whether
  *  QUL's colour positions can be laid on it. */
 export const EQUIVALENCES = [
   { id: 'open-tanween-forms', status: 'approved', what: 'open tanween: QUL U+065E/0657/0656, the Complex U+08F1/08F0/08F2', map: { '\u065E': '\u08F1', '\u0657': '\u08F0', '\u0656': '\u08F2' } },
   { id: 'final-ya', status: 'approved', what: 'the final ya: ى (U+0649) and ي (U+064A), drawn by the Complex without dots', finalMap: { '\u0649': '\u064A' } },
-  { id: 'unicode-canonical', status: 'proposed', what: 'canonically equivalent sequences (ئ and ي + U+0654; the order of stacked marks, e.g. kasra and shadda)', canonical: true },
-  { id: 'regular-tanween-as-open', status: 'proposed', what: "QUL's regular tanween U+064B/064C/064D where the Complex writes the open one U+08F0/08F1/08F2 (QUL's rules agree: §2 of the table)", map: { '\u064B': '\u08F0', '\u064C': '\u08F1', '\u064D': '\u08F2' } },
-  { id: 'tanween-before-final-alef', status: 'proposed', what: 'the tanween (and its marks) written on the final alef or on the letter before it («مَثَلاً» / «مَثَلࣰا»)', moveBeforeFinalAlef: true },
-  { id: 'ya-inside-word', status: 'proposed', what: 'ى and ي inside the word as well as at its end («شَىۡءٍ» / «شَيۡءࣲ»)', mapAny: { '\u0649': '\u064A' } },
-  { id: 'dagger-alef-seat', status: 'proposed', what: 'the seat of a dagger alef: ى, a dotless ٮ (U+066E) or a tatweel, unread («وَمِيكَـٰلَ» / «وَمِيكَىٰلَ»)', seat: true },
-  { id: 'fatha-before-dagger-alef', status: 'proposed', what: 'a fatha written or left implicit before a dagger alef («ٱلصِّرٰطَ» / «ٱلصِّرَٰطَ»)', dropFathaBeforeDagger: true },
-  { id: 'zero-signs', status: 'proposed', what: "the signs of a letter not read: QUL's U+06E1 (tagged silent) for the Complex's round zero U+0652 or upright zero U+06E0", map: { '\u06E1': '\u0652', '\u06E0': '\u0652' } },
-  { id: 'tatweel', status: 'proposed', what: 'the tatweel (U+0640), a stretch of the line', drop: '\u0640' },
-  { id: 'format-characters', status: 'proposed', what: 'format characters (ZWNJ U+200C) before a pause sign', drop: '\u200C\u200D' },
-  { id: 'pause-and-hizb-signs', status: 'proposed', what: 'pause signs (U+06D6–U+06DC) and «۞» (U+06DE): present, absent, of another kind or on either side of a small letter; no colour is ever taken from them', drop: '\u06D6\u06D7\u06D8\u06D9\u06DA\u06DB\u06DC\u06DE' },
-  { id: 'imala-ishmam-signs', status: 'proposed', what: 'the imala sign (QUL U+06EA, the Complex U+065C) and the ishmam sign (QUL U+06EB, the Complex U+06EC)', map: { '\u06EA': '\u065C', '\u06EB': '\u06EC' } },
+  { id: 'unicode-canonical', status: 'approved', what: 'canonically equivalent sequences (ئ and ي + U+0654; the order of stacked marks, e.g. kasra and shadda)', canonical: true },
+  { id: 'regular-tanween-as-open', status: 'approved', what: "QUL's regular tanween U+064B/064C/064D where the Complex writes the open one U+08F0/08F1/08F2 (QUL's rules agree: §2 of the table)", map: { '\u064B': '\u08F0', '\u064C': '\u08F1', '\u064D': '\u08F2' } },
+  { id: 'tanween-before-final-alef', status: 'approved', what: 'the tanween (and its marks) written on the final alef or on the letter before it («مَثَلاً» / «مَثَلࣰا»)', moveBeforeFinalAlef: true },
+  { id: 'ya-inside-word', status: 'approved', what: 'ى and ي inside the word as well as at its end («شَىۡءٍ» / «شَيۡءࣲ»)', mapAny: { '\u0649': '\u064A' } },
+  { id: 'dagger-alef-seat', status: 'approved', what: 'the seat of a dagger alef: ى, a dotless ٮ (U+066E) or a tatweel, unread («وَمِيكَـٰلَ» / «وَمِيكَىٰلَ»)', seat: true },
+  { id: 'fatha-before-dagger-alef', status: 'approved', what: 'a fatha written or left implicit before a dagger alef («ٱلصِّرٰطَ» / «ٱلصِّرَٰطَ»)', dropFathaBeforeDagger: true },
+  { id: 'zero-signs', status: 'approved', what: "the signs of a letter not read: QUL's U+06E1 (tagged silent) for the Complex's round zero U+0652 or upright zero U+06E0", map: { '\u06E1': '\u0652', '\u06E0': '\u0652' } },
+  { id: 'tatweel', status: 'approved', what: 'the tatweel (U+0640), a stretch of the line', drop: '\u0640' },
+  { id: 'format-characters', status: 'approved', what: 'format characters (ZWNJ U+200C) before a pause sign', drop: '\u200C\u200D' },
+  { id: 'pause-and-hizb-signs', status: 'approved', what: 'pause signs (U+06D6–U+06DC) and «۞» (U+06DE): present, absent, of another kind or on either side of a small letter; no colour is ever taken from them', drop: '\u06D6\u06D7\u06D8\u06D9\u06DA\u06DB\u06DC\u06DE' },
+  { id: 'imala-ishmam-signs', status: 'approved', what: 'the imala sign (QUL U+06EA, the Complex U+065C) and the ishmam sign (QUL U+06EB, the Complex U+06EC)', map: { '\u06EA': '\u065C', '\u06EB': '\u06EC' } },
 ]
 /** The entries in use (all on this branch; a set of ids to try others). */
 export let ACTIVE = new Set(EQUIVALENCES.map((e) => e.id))

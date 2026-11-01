@@ -295,6 +295,17 @@ test('«التجويد الملوّن»: off by default; on, the page and the ay
     return (c.textContent ?? '').replace(/ /g, ' ').trim()
   })
   expect(t77).toBe(cw(2, 77).join(' '))
+  // 2:57 and 2:61, where QUL's pause marks differ from the Complex's: the page draws the Complex's, marks included (add77 §1)
+  for (const aya of [57, 61]) {
+    await page.locator(`#a-${aya}`).evaluate((el) => el.scrollIntoView({ block: 'center' }))
+    await expect(page.locator(`#a-${aya} .tj`).first()).toBeVisible()
+    const shown = await page.locator(`#a-${aya}`).evaluate((el) => {
+      const c = el.cloneNode(true) as HTMLElement
+      c.querySelectorAll('.ayah-num').forEach((n) => n.remove())
+      return (c.textContent ?? '').replace(/\u00A0/g, ' ').trim()
+    })
+    expect(shown).toBe(cw(2, aya).join(' '))
+  }
   if (SHOTS) {
     await page.locator('#a-77').evaluate((el) => el.scrollIntoView({ block: 'center' }))
     await shot(page, 'a-page-tajweed.png')

@@ -70,12 +70,13 @@ describe('the letter test (add65 §4)', () => {
     expect(byId('open-tanween-forms').map).toEqual({ '\u065E': '\u08F1', '\u0657': '\u08F0', '\u0656': '\u08F2' })
     expect(byId('final-ya').status).toBe('approved')
     expect(byId('final-ya').finalMap).toEqual({ '\u0649': '\u064A' })
-    expect(entries.filter((e) => e.status === 'approved').map((e) => e.id)).toEqual(['open-tanween-forms', 'final-ya'])
+    // every entry approved: add72 §1 the first two, add-on 0072-add77 §1 the rest
+    expect(entries.every((e) => e.status === 'approved')).toBe(true)
     expect(new Set(entries.map((e) => e.id)).size).toBe(entries.length)
     expect(difference('هُدٗى'.replace('\u06D7', '\u0657'), 'هُدࣰى')).toBe('listed')
     expect(difference('فِى', 'فِي')).toBe('listed')
   })
-  // Add-on 0072-add75 §2: each proposed entry with the table's example (relay/w1/0072-review-queue/tajweed-diff-pairs.md)
+  // Add-on 0072-add75 §2, approved by add77 §1: each entry with the table's example (relay/w1/0072-review-queue/tajweed-diff-pairs.md)
   const proposed: [string, string, string][] = [
     ['unicode-canonical', 'ٱلسَّيِّ\u0626ُ', 'ٱلسَّيِّ\u064A\u0654ُ'],
     ['regular-tanween-as-open', 'هُدًى', 'هُدࣰى'],
@@ -92,7 +93,7 @@ describe('the letter test (add65 §4)', () => {
   it.each(proposed)('%s: makes its example one word, and the word differs without it', (id, q, c) => {
     const all = entries.map((e) => e.id)
     try {
-      expect(entries.find((e) => e.id === id)?.status).toBe('proposed')
+      expect(entries.find((e) => e.id === id)?.status).toBe('approved')
       setActive(all)
       expect(difference(q, c)).not.toBe('letters')
       expect(['identical', 'listed']).toContain(difference(q, c))
@@ -187,6 +188,23 @@ describe.skipIf(!hasData)('the tajweed and the meanings on all 6,236 ayat (data/
     // what this build ships (relay/w1/0072-review-queue/tajweed-report.md gives the rates per ayah)
     console.log(`tajweed (${TAJWEED_FIELD}): ${stats.shipped}/${stats.ayat} ayat ${JSON.stringify(stats.byKind)}; words exact ${stats.exact}/${stats.words}, letters agree ${stats.agree}/${stats.words}; word by word ${stats.wbwAyat} ayat`)
     expect(stats.ayat).toBe(6236)
+  })
+  it('displays the Complex\'s letters and pause marks, never QUL\'s: 2:57 and 2:61, where their pause marks differ (add77 §1)', () => {
+    const { tajweed } = built!
+    for (const aya of [57, 61]) {
+      const words = hafs.suras[1].ayat[aya - 1].words
+      const raw = JSON.parse(fs.readFileSync(path.join(RAW, 'verses', '2.json'), 'utf8')) as { verses: { verse_key: string; [k: string]: unknown }[] }
+      const qul = parseTagged(String(raw.verses.find((x) => x.verse_key === `2:${aya}`)![TAJWEED_FIELD])).map((w: [string, string | null][]) => w.map(([c]) => c).join(''))
+      // the two texts differ in a pause mark: QUL «ۗ» or «ۖ» where the Complex has «ۚ»
+      expect(qul.join(' ')).not.toBe(words.join(' '))
+      expect(qul.some((w: string, i: number) => /[\u06D6-\u06DC]/.test(w) && w.replace(/\u200C/g, '') !== words[i])).toBe(true)
+      const spans = tajweed[2][aya] as Span[]
+      expect(spans, `2:${aya} coloured`).toBeTruthy()
+      // what is drawn: the pieces of each of the Complex's words, joined, are the Complex's ayah exactly, marks included
+      const shown = words.map((w, i) => pieces(w, spans, i).map((x) => x.text).join('')).join(' ')
+      expect(shown).toBe(words.join(' '))
+      expect(shown).not.toMatch(/\u200C/)
+    }
   })
   it('keeps no QUL text in the output: offsets and rule numbers only; the meanings only for ayat that passed', () => {
     if (!fs.existsSync(path.join(OUT, 'tajweed', '1.json'))) return
