@@ -286,19 +286,21 @@ test('«التجويد الملوّن»: off by default; on, the page and the ay
   await page.evaluate(() => document.fonts.ready)
   const after = await box()
   expect(after.h).toBe(before.h)
-  // Each coloured piece is the Complex's own text: the page's words are unchanged.
-  const t5 = await page.locator('#a-5').evaluate((el) => {
+  // Each coloured piece is the Complex's own text: the page's words are unchanged (2:77, one of al-Baqara's coloured
+  // ayat since only exact matches are coloured, window 1's choice on add72 §1).
+  await page.locator('#a-77').scrollIntoViewIfNeeded()
+  const t77 = await page.locator('#a-77').evaluate((el) => {
     const c = el.cloneNode(true) as HTMLElement
     c.querySelectorAll('.ayah-num').forEach((n) => n.remove())
     return (c.textContent ?? '').replace(/ /g, ' ').trim()
   })
-  expect(t5).toBe(cw(2, 5).join(' '))
+  expect(t77).toBe(cw(2, 77).join(' '))
   if (SHOTS) {
-    await page.locator('#a-5').evaluate((el) => el.scrollIntoView({ block: 'center' }))
+    await page.locator('#a-77').evaluate((el) => el.scrollIntoView({ block: 'center' }))
     await shot(page, 'a-page-tajweed.png')
   }
   // The ayah sheet: the Uthmanic script, coloured.
-  await page.locator('#a-5').click()
+  await page.locator('#a-77').click()
   await expect(ayahSheet(page).locator('.ayah-uthmani .tj').first()).toBeVisible()
   // its source is the Complex's, and «مطابق للمصدر» (which is (أ)'s text against D1) is not over it
   await expect(ayahSheet(page).getByTestId('ayah-uthmani-source')).toHaveText(WORD.ar.source)
