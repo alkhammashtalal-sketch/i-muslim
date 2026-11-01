@@ -60,26 +60,86 @@ export const TAJWEED_SOURCES = {
 }
 export const WBW_RESOURCES = { en: 92, ur: 93, bn: 94, fr: 95, id: 96, tr: 99, hi: 44 }
 
-const MARK = /[\p{M}\p{Cf}ـ۞]/u
-/** The letters of a word: its code points without the marks, the tatweel, format characters and «۞». */
-/** The encoding differences allowed in the match (add-on 0072-add72 §1, Talal 1 November), and these alone: known
- *  encodings of one written letter or mark, with nothing different in what is read. QUL's code point → the Complex's.
- *  The final ya only at the end of the word (the Complex draws it without dots). */
+/** The encoding differences allowed in the match: each a named entry, applied to both texts alike, each a known way of
+ *  writing the same letter or sign with nothing different in what is read (add-ons 0072-add72 §1 and 0072-add75 §2).
+ *  All approved: the first two by add72 §1, the other eleven by add-on 0072-add77 §1 (the coordinator, 1 November), from
+ *  the table of every differing pair in the ayat left plain (relay/w1/0072-review-queue/tajweed-diff-pairs.md); 5,940 of
+ *  6,236 ayat coloured, and the 296 with a read mark, a letter or a word split of their own stay plain. A difference no entry covers leaves
+ *  the ayah in the Complex's letters without colours. The text shown is always the Complex's; these only decide whether
+ *  QUL's colour positions can be laid on it. */
 export const EQUIVALENCES = [
-  ['\u065E', '\u08F1', 'open dammatan (tanween)'],
-  ['\u0657', '\u08F0', 'open fathatan (tanween)'],
-  ['\u0656', '\u08F2', 'open kasratan (tanween)'],
-  ['\u0649', '\u064A', 'final ya, ى for ي'],
+  { id: 'open-tanween-forms', status: 'approved', what: 'open tanween: QUL U+065E/0657/0656, the Complex U+08F1/08F0/08F2', map: { '\u065E': '\u08F1', '\u0657': '\u08F0', '\u0656': '\u08F2' } },
+  { id: 'final-ya', status: 'approved', what: 'the final ya: ى (U+0649) and ي (U+064A), drawn by the Complex without dots', finalMap: { '\u0649': '\u064A' } },
+  { id: 'unicode-canonical', status: 'approved', what: 'canonically equivalent sequences (ئ and ي + U+0654; the order of stacked marks, e.g. kasra and shadda)', canonical: true },
+  { id: 'regular-tanween-as-open', status: 'approved', what: "QUL's regular tanween U+064B/064C/064D where the Complex writes the open one U+08F0/08F1/08F2 (QUL's rules agree: §2 of the table)", map: { '\u064B': '\u08F0', '\u064C': '\u08F1', '\u064D': '\u08F2' } },
+  { id: 'tanween-before-final-alef', status: 'approved', what: 'the tanween (and its marks) written on the final alef or on the letter before it («مَثَلاً» / «مَثَلࣰا»)', moveBeforeFinalAlef: true },
+  { id: 'ya-inside-word', status: 'approved', what: 'ى and ي inside the word as well as at its end («شَىۡءٍ» / «شَيۡءࣲ»)', mapAny: { '\u0649': '\u064A' } },
+  { id: 'dagger-alef-seat', status: 'approved', what: 'the seat of a dagger alef: ى, a dotless ٮ (U+066E) or a tatweel, unread («وَمِيكَـٰلَ» / «وَمِيكَىٰلَ»)', seat: true },
+  { id: 'fatha-before-dagger-alef', status: 'approved', what: 'a fatha written or left implicit before a dagger alef («ٱلصِّرٰطَ» / «ٱلصِّرَٰطَ»)', dropFathaBeforeDagger: true },
+  { id: 'zero-signs', status: 'approved', what: "the signs of a letter not read: QUL's U+06E1 (tagged silent) for the Complex's round zero U+0652 or upright zero U+06E0", map: { '\u06E1': '\u0652', '\u06E0': '\u0652' } },
+  { id: 'tatweel', status: 'approved', what: 'the tatweel (U+0640), a stretch of the line', drop: '\u0640' },
+  { id: 'format-characters', status: 'approved', what: 'format characters (ZWNJ U+200C) before a pause sign', drop: '\u200C\u200D' },
+  { id: 'pause-and-hizb-signs', status: 'approved', what: 'pause signs (U+06D6–U+06DC) and «۞» (U+06DE): present, absent, of another kind or on either side of a small letter; no colour is ever taken from them', drop: '\u06D6\u06D7\u06D8\u06D9\u06DA\u06DB\u06DC\u06DE' },
+  { id: 'imala-ishmam-signs', status: 'approved', what: 'the imala sign (QUL U+06EA, the Complex U+065C) and the ishmam sign (QUL U+06EB, the Complex U+06EC)', map: { '\u06EA': '\u065C', '\u06EB': '\u06EC' } },
 ]
-// Built from EQUIVALENCES alone: a mark is the same anywhere in the word; a letter only as the word's last letter.
-const ANY = new Map(EQUIVALENCES.filter(([a]) => /\p{M}/u.test(a)).map(([a, b]) => [a, b]))
-const FINAL = EQUIVALENCES.filter(([a]) => !/\p{M}/u.test(a)).map(([a, b]) => [new RegExp(`${a}(?=[\\p{M}\\p{Cf}\\u0640]*$)`, 'u'), b])
-/** A word with the allowed encodings made one (applied to both texts). */
-export const canon = (w) => FINAL.reduce((x, [re, b]) => x.replace(re, b), [...w].map((c) => ANY.get(c) ?? c).join(''))
-export const letters = (w) => [...canon(w)].filter((c) => !MARK.test(c)).join('')
-/** How a QUL word differs from the Complex's (add72 §1): not at all, only by the allowed encodings, only in marks or
- *  format characters with the same letters (the colours sit on the Complex's letters, and its marks are the ones
- *  shown), or in a letter: a real difference, which leaves the ayah plain. */
+/** The entries in use (all on this branch; a set of ids to try others). */
+export let ACTIVE = new Set(EQUIVALENCES.map((e) => e.id))
+export const setActive = (ids) => (ACTIVE = new Set(ids))
+
+const MARK = /[\p{M}\p{Cf}\u0640\u06DE]/u
+const isMark = (c) => MARK.test(c)
+/** The order of two marks under Unicode's canonical ordering (as NFD puts them after one letter). */
+const before = (a, b) => ('\u0628' + a + b).normalize('NFD') === '\u0628' + a + b
+/** A word as atoms {c, i}: its code points after the active entries, each with its offset in the word (or the offset of
+ *  the code point it came from). Applied to both texts; equal atoms mean the same written word. */
+export function atoms(w) {
+  const on = (id) => ACTIVE.has(id)
+  let a = []
+  for (let i = 0; i < w.length; ) {
+    const ch = String.fromCodePoint(w.codePointAt(i))
+    const parts = on('unicode-canonical') ? [...ch.normalize('NFD')] : [ch]
+    for (const c of parts) a.push({ c, i })
+    i += ch.length
+  }
+  // first the code points mapped or dropped wherever they are, then the rules that look at their neighbours
+  for (const e of EQUIVALENCES) {
+    if (!on(e.id)) continue
+    if (e.map || e.mapAny) a = a.map((x) => ({ ...x, c: (e.map ?? e.mapAny)[x.c] ?? x.c }))
+    if (e.drop) a = a.filter((x) => !e.drop.includes(x.c))
+  }
+  // the rules that look at their neighbours, in the list's order: the seat before the fatha (a ya with a fatha and a
+  // dagger alef, «يَٰٓ», is a read ya, not a seat; the test «ـَٰٓأَيُّهَا» guards this order)
+  for (const e of EQUIVALENCES) {
+    if (!on(e.id)) continue
+    if (e.finalMap) {
+      let last = a.length - 1
+      while (last >= 0 && isMark(a[last].c)) last--
+      if (last >= 0 && e.finalMap[a[last].c]) a[last] = { ...a[last], c: e.finalMap[a[last].c] }
+    }
+    if (e.seat) {
+      // a ى/ي/ٮ/tatweel whose marks are the dagger alef alone: the seat, unread
+      a = a.filter((x, k) => !(/[\u0649\u064A\u066E\u0640]/.test(x.c) && a[k + 1]?.c === '\u0670' && (k + 2 >= a.length || !isMark(a[k + 2].c) || a[k + 2].c === '\u0653')))
+    }
+    if (e.dropFathaBeforeDagger) a = a.filter((x, k) => !(x.c === '\u064E' && a.slice(k + 1).find((y) => !['\u0651'].includes(y.c))?.c === '\u0670'))
+    if (e.moveBeforeFinalAlef) {
+      let last = a.length - 1
+      while (last >= 0 && isMark(a[last].c)) last--
+      // only the tanween and what QUL writes with it on that alef (shadda, fatha, the small meem of iqlab)
+      if (last > 0 && a[last].c === '\u0627' && last < a.length - 1 && a.slice(last + 1).every((x) => '\u064B\u08F0\u064E\u0651\u06E2'.includes(x.c)))
+        a = [...a.slice(0, last), ...a.slice(last + 1), a[last]]
+    }
+  }
+  if (on('unicode-canonical')) {
+    // stacked marks in canonical order, run by run
+    for (let k = 1; k < a.length; k++) for (let j = k; j > 0 && isMark(a[j].c) && isMark(a[j - 1].c) && !before(a[j - 1].c, a[j].c); j--) [a[j - 1], a[j]] = [a[j], a[j - 1]]
+  }
+  return a
+}
+/** A word with the active encodings made one. */
+export const canon = (w) => atoms(w).map((x) => x.c).join('')
+export const letters = (w) => [...canon(w)].filter((c) => !isMark(c)).join('')
+/** How a QUL word differs from the Complex's: not at all, only by the active encodings, only in marks (same letters), or
+ *  in a letter. Only the first two are coloured (COLOR_MARK_DIFFERENCES false). */
 export function difference(q, c) {
   if (q === c) return 'identical'
   if (canon(q) === canon(c)) return 'listed'
@@ -92,8 +152,9 @@ const ORDER = ['identical', 'listed', 'marks', 'letters']
  *  shown (add72 §1: «الحروف المعروضة دائمًا حروف المجمع … تُطبَّق على حروف المجمع بالموضع»). False colours only the
  *  ayat with no difference beyond EQUIVALENCES (830 of 6,236 on 1 November). False (window 1, 1 November): add72 §1
  *  allows the two listed differences alone, and most mark-only ayat are QUL's regular tanween where the Complex writes
- *  the open one, which itself marks a tajweed reading (izhar against ikhfa or idgham), so QUL's rule there can contradict
- *  the Complex's script. */
+ *  the open one, which itself marks a tajweed reading (izhar against ikhfa or idgham). Measured on 1 November
+ *  (add-on 0072-add75 §2): QUL's rule agrees with the Complex's sign everywhere, and the encodings are now named entries
+ *  in EQUIVALENCES (the entry regular-tanween-as-open), so this stays false. */
 export const COLOR_MARK_DIFFERENCES = false
 /** A word's units: each letter with the marks after it (marks before the first letter go with it), as [start, end). */
 export function units(w) {
@@ -134,32 +195,41 @@ export function parseTagged(t) {
 }
 
 const ruleIndex = new Map(RULES.map((r, i) => [r.key, i]))
-/** The spans of one QUL word laid on the Complex's word: [start, end, rule] offsets in the Complex's word. */
+/** The spans of one QUL word laid on the Complex's word: [start, end, rule] offsets in the Complex's word. The two words'
+ *  atoms are the same (the ayah passed), so QUL's k-th atom is the Complex's k-th: each Complex unit (a letter with its
+ *  marks) takes the rule of its letter's atom, else of a mark's atom in it. An atom dropped by an entry (a tatweel, a
+ *  pause sign, a seat) gives no rule, so no colour comes from a pause sign or lands on a letter QUL did not tag. */
 export function spansOn(qul, complex) {
   const q = qul.map(([c]) => c).join('')
-  const qu = units(q)
-  const cu = units(complex)
-  if (qu.length !== cu.length) throw new Error(`units ${q} / ${complex}`)
-  // each QUL char's rule, by its offset
   const ruleAt = []
   for (const [c, r] of qul) for (let k = 0; k < c.length; k++) ruleAt.push(r)
-  const unitRule = qu.map(([s, e]) => {
-    const base = ruleAt[s]
-    if (base) return base
-    // not from a pause sign or other Quranic annotation: QUL and the Complex put some on either side of a small letter
-    // (QUL «بَعۡدِهِۚۦ», the Complex «بَعۡدِهِۦۚ»), so its rule would paint the wrong letter
-    for (let i = s; i < e; i++) if (ruleAt[i] && !/[\u06D6-\u06DC\u06DE\u06E9]/.test(q[i])) return ruleAt[i]
-    return null
+  const qa = atoms(q)
+  const ca = atoms(complex)
+  if (qa.map((x) => x.c).join('') !== ca.map((x) => x.c).join('')) throw new Error(`atoms ${q} / ${complex}`)
+  // the rule on each of the Complex's offsets, from QUL's atom at the same place
+  const at = new Map()
+  ca.forEach((x, k) => {
+    const r = ruleAt[qa[k].i] ?? null
+    if (r && !at.has(x.i)) at.set(x.i, { r, letter: !isMark(x.c) })
+    else if (r && !isMark(x.c)) at.set(x.i, { r, letter: true })
   })
   const out = []
-  unitRule.forEach((r, i) => {
+  for (const [s, e] of units(complex)) {
+    let r = at.get(s)?.r ?? null
+    if (!r) for (let i = s; i < e && !r; i++) r = at.get(i)?.r ?? null
+    // a silent letter carrying a read dagger alef or madda («ٱلصَّلَوٰةَ»): the madd is what is read, so it is the colour
+    if (r === 'slnt')
+      for (let i = s; i < e; i++)
+        if (/[\u0670\u0653]/.test(complex[i]) && at.get(i)?.r && at.get(i).r !== 'slnt' && RULES[ruleIndex.get(at.get(i).r)]?.show !== false) {
+          r = at.get(i).r
+          break
+        }
     const idx = r ? ruleIndex.get(r) : undefined
-    if (idx === undefined || RULES[idx].show === false) return
-    const [s, e] = cu[i]
+    if (idx === undefined || RULES[idx].show === false) continue
     const last = out[out.length - 1]
     if (last && last[2] === idx && last[1] === s) last[1] = e
     else out.push([s, e, idx])
-  })
+  }
   return out
 }
 
