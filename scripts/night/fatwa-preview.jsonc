@@ -1,0 +1,26 @@
+{
+  // The preview of scripts/night/fatwa-next.sh step (e) alone (add-on 0072-add72 §5): `scripts/wr.sh dev --remote --env next
+  // -c ../scripts/night/fatwa-preview.jsonc`, run from worker/. Never deployed. The Worker's own code (worker/src), with
+  // only what POST /api/admin/fatwa-index needs, bound as in worker/wrangler.jsonc env.next: AI, D1 imuslim-next and
+  // Vectorize imuslim-next-fatwas. No Durable Object, rate limit, crons or assets: remote dev sends no Durable Object
+  // migration (wrangler 4.147), so next's full config is not previewed (worker/test/fatwa-next-0072-add72.test.ts checks
+  // these bindings against env.next).
+  "name": "i-muslim-next-fatwa-index",
+  "main": "../../worker/src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "env": {
+    "next": {
+      "name": "i-muslim-next-fatwa-index",
+      "ai": { "binding": "AI" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "imuslim-next",
+          "database_id": "22bc931b-3fcc-4b52-9cd8-1547525d4144"
+        }
+      ],
+      "vectorize": [{ "binding": "VECTORIZE_FATWA", "index_name": "imuslim-next-fatwas" }],
+      "vars": { "ADMIN_ENABLED": "false" }
+    }
+  }
+}
