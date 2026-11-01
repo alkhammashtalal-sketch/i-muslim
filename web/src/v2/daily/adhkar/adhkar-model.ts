@@ -23,12 +23,16 @@ type SplitItem = {
   box?: Partial<Record<AdhkarPart, number[]>>
   compose?: Partial<Record<AdhkarPart, Compose>>
   composeLine?: AdhkarPart
+  wording?: Partial<Record<AdhkarPart, Wording>>
   quran?: QuranRange[]
   quranLinks?: boolean
   read?: 'time' | 'night' | 'sleep'
 }
 /** 0049-add1 أ: a box built from reviewed segments by the replacements the hadith or its explanation names. */
 type Compose = { segment: number; replace: { from: string; to?: string; toSegment?: number; count: number }[] }[]
+/** 0072-add79 §1: the call («اللَّهُمَّ ») an established narration has before the box's first saying, and that
+ *  narration (its book, number and page), named under the box. */
+export type Wording = { prefix: string; book: 'tirmidhi'; n: number; url: string }
 /** 0049-add1 ب: a dhikr that is reading the Quran: its sura, whole or from one ayah to another. */
 export type QuranRange = { s: number; from?: number; to?: number }
 const SPLIT = split as { status: string; items: SplitItem[] }
@@ -43,7 +47,7 @@ export const isNightDhikr = (id: string) => SPLIT.items.some((x) => x.id === id 
 
 /** A dhikr of the two lists (0049 د): `box` the words to say, the list's segments verbatim and in order (none when the
  *  hadith has no highlight), and `note` a line quoted from HadeethEnc's explanation under it. */
-export type AdhkarItem = ToolHadith & { box: string[]; composed?: boolean; quran?: QuranRange[]; quranLinks?: boolean; read?: 'time' | 'night' | 'sleep' }
+export type AdhkarItem = ToolHadith & { box: string[]; composed?: boolean; wording?: Wording; quran?: QuranRange[]; quranLinks?: boolean; read?: 'time' | 'night' | 'sleep' }
 
 /** The composed box: each part's segment with its replacements, each found exactly `count` times (else nothing is built). */
 export function composeBox(rules: Compose, segs: string[]): string[] | null {
@@ -74,11 +78,15 @@ export function partItems(items: ToolHadith[], part: AdhkarPart): AdhkarItem[] {
     const pick = x.segments[part] ?? []
     const rules = x.compose?.[part]
     const composed = rules && all.length ? composeBox(rules, all) : null
+    const box = composed ?? (rules ? [] : at(x.box?.[part] ?? pick))
+    // 0072-add79 §1: the narration's call before the first saying, only over a box the server's segments built.
+    const wording = box.length ? x.wording?.[part] : undefined
     return [
       {
         ...h,
         highlights: at(pick),
-        box: composed ?? (rules ? [] : at(x.box?.[part] ?? pick)),
+        box: wording ? [`${wording.prefix}${box[0]}`, ...box.slice(1)] : box,
+        ...(wording ? { wording } : {}),
         ...(composed && x.composeLine === part ? { composed: true } : {}),
         ...(x.quran ? { quran: x.quran, quranLinks: x.quranLinks, read: x.read } : {}),
       },

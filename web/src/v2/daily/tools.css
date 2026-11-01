@@ -121,6 +121,20 @@
   color: var(--muted, var(--text));
   opacity: 0.85;
 }
+/* Under 5490's evening box (0072-add79 §1): the narration whose wording it is, the source line's size. */
+.dhikr-wording {
+  margin: -6px 4px 2px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.dhikr-wording a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gold-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 /* A dhikr that is reading the Quran (0049-add1 ب): the ayat as in the reader, each sura under its name. */
 .dhikr-quran {
   font-size: inherit;

@@ -73,6 +73,14 @@ function SayBox({ h, part }: { h: AdhkarItem; part: AdhkarPart }) {
           ({boxText(h.box)})
         </p>
       )}
+      {/* 0072-add79 §1: the narration whose wording the box takes, with its page. */}
+      {h.wording && (
+        <p className="dhikr-wording" data-testid={`wording-${h.id}`}>
+          <a href={h.wording.url} target="_blank" rel="noopener noreferrer">
+            {fill(s.wordingOf[h.wording.book], { n: num(h.wording.n) })}
+          </a>
+        </p>
+      )}
     </>
   )
 }

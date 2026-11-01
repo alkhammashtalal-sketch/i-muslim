@@ -62,6 +62,7 @@ async function boxesAreTheMarks(page: Page) {
       box: e.querySelector('.dhikr-box')?.textContent ?? null,
       quran: !!e.querySelector('.dhikr-quran, .dhikr-suras'),
       composed: !!e.querySelector('.dhikr-composed'),
+      wording: !!e.querySelector('.dhikr-wording'),
       marks: Array.from(e.querySelectorAll('.tool-text mark')).map((m) => m.textContent ?? ''),
       text: e.querySelector('.tool-text')?.textContent ?? '',
       title: !!e.querySelector('.tool-title'),
@@ -76,7 +77,8 @@ async function boxesAreTheMarks(page: Page) {
     }
     if (c.quran || c.composed) continue // from the Mushaf, or built from the marks (checked on their own)
     expect(c.box.startsWith('(') && c.box.endsWith(')'), c.id).toBe(true)
-    const inner = c.box.slice(1, -1)
+    // 0072-add79 §1: a box in an established narration's wording has its call before the highlighted words.
+    const inner = c.wording ? c.box.slice(1, -1).replace(/^اللَّهُمَّ /, '') : c.box.slice(1, -1)
     const fits = c.marks.some((_, i) => strip(join(c.marks.slice(0, i + 1))) === strip(inner))
     expect(fits, `${c.id}: the box is its highlighted words`).toBe(true)
     // And the words are the hadith's: each part found in its text, diacritics set aside to compare only.
@@ -122,6 +124,12 @@ test('the evening list in Arabic: 3008\'s two segments joined, 5490\'s first say
   await expect(page.getByTestId('composed-3008')).toHaveCount(0)
   const b5490 = (await page.getByTestId('box-5490').textContent())!
   expect(b5490).not.toContain('الْمَصِيرُ')
+  // 0072-add79 §1: at-Tirmidhi 3391's wording, the call before the first saying, named under the box with its page.
+  expect(b5490.normalize('NFC')).toBe('(اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ)'.normalize('NFC'))
+  const w5490 = page.getByTestId('wording-5490').getByRole('link')
+  await expect(w5490).toHaveText('بلفظ الترمذي (٣٣٩١)')
+  await expect(w5490).toHaveAttribute('href', 'https://sunnah.com/tirmidhi:3391')
+  await expect(page.locator('.dhikr-wording')).toHaveCount(1)
   await expect(page.locator('[data-hadith="5490"] .tool-text mark')).toHaveCount(2)
   // The night's: 6274 the last two ayat of al-Baqarah from the Mushaf; 65260 two buttons to the reader.
   await expect(page.locator('[data-hadith="6274"] .dhikr-intro')).toHaveText('تقرأ في الليل:')
@@ -147,5 +155,7 @@ test('in English: our line in English, the words in Arabic as the hadith has the
   await shoot(page, 'morning-en.png')
   await open(page, 'en', 'evening')
   await expect(page.locator('[data-hadith="66086"] .dhikr-intro')).toHaveText('In the evening, say three times:')
+  await expect(page.getByTestId('wording-5490')).toHaveText('In the wording of at-Tirmidhi (3391)')
+  expect((await page.getByTestId('box-5490').textContent())!.startsWith('(اللَّهُمَّ ')).toBe(true)
   await shoot(page, 'evening-en.png')
 })

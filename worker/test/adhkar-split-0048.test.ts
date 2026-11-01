@@ -118,8 +118,14 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
     expect(t).toBe(boxText(box(morning, '3008').box))
     // A replacement that does not find its count builds nothing.
     expect(composeBox([{ segment: 0, replace: [{ from: 'غير موجود', to: 'x', count: 1 }] }], ['نص'])).toBeNull()
-    expect(box(evening, '5490').box).toEqual([entries.get('5490')![1]])
-    expect(box(evening, '5490').highlights).toHaveLength(2)
+    // 0072-add79 §1: the evening box is at-Tirmidhi 3391's wording, «اللَّهُمَّ » before its first saying and nothing
+    // else changed; the morning's box and the highlights stay HadeethEnc's.
+    expect(box(evening, '5490').box).toEqual([`اللَّهُمَّ ${entries.get('5490')![1]}`])
+    expect(nfc(boxText(box(evening, '5490').box))).toBe(nfc('اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ'))
+    expect(box(evening, '5490').wording).toEqual({ prefix: 'اللَّهُمَّ ', book: 'tirmidhi', n: 3391, url: 'https://sunnah.com/tirmidhi:3391' })
+    expect(box(evening, '5490').highlights).toEqual([entries.get('5490')![1], entries.get('5490')![2]])
+    expect(box(morning, '5490').box).toEqual([entries.get('5490')![0]])
+    expect(box(morning, '5490').wording).toBeUndefined()
     // The recitations: their suras and ayat named, no words of ours.
     expect(box(morning, '6082').quran).toEqual([{ s: 112 }, { s: 113 }, { s: 114 }])
     expect(box(evening, '6274').quran).toEqual([{ s: 2, from: 285, to: 286 }])
@@ -138,8 +144,11 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
         const r = hadiths.find((x) => x.id === h.id)!
         const text = strip(r.hadeeth)
         if (h.composed) continue // built by the five replacements, checked above
+        // 0072-add79 §1: the narration's call before the first saying (5490's evening, checked above) is not the text's.
+        const segs = h.wording ? [h.box[0].slice(h.wording.prefix.length), ...h.box.slice(1)] : h.box
+        if (h.wording) expect(h.box[0].startsWith(h.wording.prefix), h.id).toBe(true)
         let from = 0
-        for (const seg of h.box) {
+        for (const seg of segs) {
           const at = text.indexOf(strip(seg), from)
           expect(at, `${h.id} ${part}: ${seg}`).toBeGreaterThanOrEqual(from)
           from = at + strip(seg).length
