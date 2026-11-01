@@ -81,6 +81,18 @@
    "group": "quran",
    "name": "QUL (Quranic Universal Library)",
    "by": "Tarteel",
+   "credit": {
+    "ar": "ألوان التجويد: QUL، Tarteel / Quran Foundation",
+    "en": "Tajweed colours: QUL, Tarteel / Quran Foundation",
+    "ur": "تجوید کے رنگ: QUL، Tarteel / Quran Foundation",
+    "id": "Warna tajwid: QUL, Tarteel / Quran Foundation",
+    "ms": "Warna tajwid: QUL, Tarteel / Quran Foundation",
+    "tr": "Tecvid renkleri: QUL, Tarteel / Quran Foundation",
+    "fr": "Couleurs du tajwid : QUL, Tarteel / Quran Foundation",
+    "es": "Colores del tajwid: QUL, Tarteel / Quran Foundation",
+    "bn": "তাজবীদের রং: QUL, Tarteel / Quran Foundation",
+    "hi": "तजवीद के रंग: QUL, Tarteel / Quran Foundation"
+   },
    "take": {
     "ar": "ألوان التجويد وأسماء أحكامه على كلمات مصحف المجمع، فيما طابقت حروفه حرفًا بحرف؛ ومعنى الكلمة كلمة كلمة لسبع لغات، من QuranWBW.com",
     "en": "The tajweed colours and the names of its rules on the words of the Complex's mushaf, where its letters agree letter for letter; and the meaning word by word in seven languages, from QuranWBW.com",

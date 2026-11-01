@@ -4,12 +4,15 @@ import { useI18n } from '../i18n'
 import { contentDir } from '../v2/lang/served'
 import { useSwipe } from '../paging/useSwipe'
 import { fmt, numFmt } from './format'
-import { pieces, RULES, wordRules, type Span } from './tajweed'
+import { pieces, RULES, useSplitAgrees, wordRules, type Span } from './tajweed'
+import { useWordAudio } from './word-audio'
 import { addMushafFont, mushafFamily, READER_MUSHAF } from './uthmani'
 import { WORD } from './word-strings'
 
 type Props = {
   open: boolean
+  sura: number
+  aya: number
   /** The Complex's Uthmanic words of the ayah, and the one shown. */
   words: string[]
   index: number
@@ -41,10 +44,11 @@ export function TajweedWord({ word, spans, w, className }: { word: string; spans
 /** The word sheet (add-on 0072-add66 §2), over the ayah sheet: the word in the Complex's Uthmanic script coloured by its
  *  tajweed with each rule's name, its meaning word by word in the reader's language where a source has it (never a
  *  machine translation), «السابق» and «التالي» between the ayah's words (add54), the source line and the line on the two
- *  scripts. Closing it returns to the ayah sheet. No «استمع» for the word: no word timings fit our recitations' files
- *  (relay/w1/0072-qul-downloads.md), and the Quran is never read by a machine voice. The word itself is not read by
+ *  scripts. Closing it returns to the ayah sheet. «استمع» for the word is Quran Foundation's recording of it through our
+ *  Worker (word-audio.ts), and is not there at all until that is served (add-on 0072-add72 §3); the Quran is never read
+ *  by a machine voice. The word itself is not read by
  *  VoiceOver (add66: no machine reading of the ayat); its place, rules and meaning are. */
-export function WordSheet({ open, words, index, spans, meanings, onIndex, onClose }: Props) {
+export function WordSheet({ open, sura, aya, words, index, spans, meanings, onIndex, onClose }: Props) {
   const { lang } = useI18n()
   const s = WORD[lang]
   const num = numFmt(lang)
@@ -61,6 +65,7 @@ export function WordSheet({ open, words, index, spans, meanings, onIndex, onClos
     if (j >= 0 && j < m) onIndex(j)
   }
   useSwipe(body, go, open)
+  const listen = useWordAudio(sura, aya, i, open, useSplitAgrees(sura, aya, open))
   useEffect(() => {
     if (open) addMushafFont(READER_MUSHAF)
   }, [open])
@@ -94,6 +99,11 @@ export function WordSheet({ open, words, index, spans, meanings, onIndex, onClos
           </section>
         )}
         {spans === null && <p className="small word-note">{s.noColors}</p>}
+        {listen.available && (
+          <button type="button" className="btn word-listen" onClick={listen.play} data-testid="word-listen">
+            {s.listen}
+          </button>
+        )}
         {meaning && (
           <section className="word-meaning" aria-labelledby="word-meaning-h">
             <h3 className="rd-section-title" id="word-meaning-h">

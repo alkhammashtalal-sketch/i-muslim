@@ -5,7 +5,7 @@
     { "key": "laam_shamsiyah", "ar": "لام شمسية", "latn": "Lām shamsiyyah", "color": "#5c5852" },
     { "key": "slnt", "ar": "حرف لا يُنطق", "latn": "Silent letter", "color": "#5c5852" },
     { "key": "madda_normal", "ar": "مدّ طبيعي حركتان", "latn": "Madd ṭabīʿī (2)", "color": "#86560f" },
-    { "key": "madda_permissible", "ar": "مدّ جائز ٢ أو ٤ أو ٦", "latn": "Madd jāʾiz (2, 4, 6)", "color": "#a84400" },
+    { "key": "madda_permissible", "ar": "مدّ ٢ أو ٤ أو ٦ جوازًا", "latn": "Madd (2, 4 or 6, by choice)", "color": "#a84400" },
     { "key": "madda_necessary", "ar": "مدّ لازم ٦ حركات", "latn": "Madd lāzim (6)", "color": "#8a0a0a" },
     { "key": "madda_obligatory_mottasel", "ar": "مدّ واجب متصل ٤ أو ٥", "latn": "Madd wājib muttaṣil (4, 5)", "color": "#ad1128" },
     { "key": "madda_obligatory_monfasel", "ar": "مدّ جائز منفصل ٤ أو ٥", "latn": "Madd jāʾiz munfaṣil (4, 5)", "color": "#ad1128" },

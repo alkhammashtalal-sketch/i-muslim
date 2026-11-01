@@ -37,6 +37,7 @@ import { useAyahWbw, useSuraTajweed, useTajweedColors } from './tajweed'
 import { addMushafFont, mushafFamily, READER_MUSHAF, uthmaniAyah, type UthmaniAyah } from './uthmani'
 import { loadPrefs, savePrefs } from './prefs'
 import { WORD } from './word-strings'
+import { WORD_AUDIO } from './word-audio'
 
 /** A word to open on the ayah sheet's word sheet at once (a long press in the reading, add66 §3): a token of the
  *  reading text (أ), or a word of the Complex's text (the page view in its Uthmanic script). */
@@ -405,7 +406,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   {uthmaniOn && spans === null && <p className="small word-note">{ws.noColors}</p>}
                   {showHint && (
                     <p className="small word-hint" data-testid="word-hint">
-                      {ws.hint}
+                      {WORD_AUDIO ? ws.hint : ws.hintNoAudio}
                     </p>
                   )}
                   {isSajda(sura, aya) && <SajdaBadge />}
@@ -589,7 +590,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
           <CardsSheet open={sub === 'cards'} onClose={() => setSub(null)} deck={cardsDeck} />
         </>
       )}
-      {complex && <WordSheet open={open && word !== null} words={complex.words} index={word ?? 0} spans={spans} meanings={meanings} onIndex={setWord} onClose={() => setWord(null)} />}
+      {complex && <WordSheet open={open && word !== null} sura={sura} aya={aya} words={complex.words} index={word ?? 0} spans={spans} meanings={meanings} onIndex={setWord} onClose={() => setWord(null)} />}
     </>
   )
 }

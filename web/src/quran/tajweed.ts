@@ -12,7 +12,7 @@ export type TajweedRule = { key: string; ar: string; latn: string; color: string
 export const RULES = rulesFile.rules as TajweedRule[]
 /** One span of a rule in an ayah: the word's index, its start and end in the word (UTF-16), and the rule's index. */
 export type Span = [word: number, start: number, end: number, rule: number]
-type SuraTajweed = { s: number; a: Record<string, Span[]> }
+type SuraTajweed = { s: number; a: Record<string, Span[]>; split?: number[] }
 type SuraWbw = { s: number; a: Record<string, (string | null)[]> }
 type Index = { v?: string; tajweed?: { ayat: number; name?: string; url?: string; resource?: number | null; rules?: number[] }; wbw?: { by?: string; langs?: Record<string, { resource: number; url: string; bytes: number }> } }
 export const QUL_INDEX = index as Index
@@ -67,6 +67,12 @@ export function useSuraTajweed(sura: number, on = true): Record<string, Span[]> 
   if (!on || !served) return null
   if (d === undefined) return undefined
   return d?.a ?? null
+}
+/** Whether QUL's (and QF's) word split of an ayah is the Complex's, so a word's position is the same in both. */
+export function useSplitAgrees(sura: number, aya: number, on = true): boolean {
+  const served = !!QUL_INDEX.tajweed?.ayat
+  const d = useLoaded<SuraTajweed>(on && served ? tajweedUrl(sura) : null)
+  return !!d?.split?.includes(aya)
 }
 /** An ayah's word meanings in a language that has them (null: none). */
 export function useAyahWbw(sura: number, aya: number, lang: string): (string | null)[] | null | undefined {

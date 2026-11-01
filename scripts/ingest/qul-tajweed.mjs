@@ -62,7 +62,34 @@ export const WBW_RESOURCES = { en: 92, ur: 93, bn: 94, fr: 95, id: 96, tr: 99, h
 
 const MARK = /[\p{M}\p{Cf}ـ۞]/u
 /** The letters of a word: its code points without the marks, the tatweel, format characters and «۞». */
-export const letters = (w) => [...w].filter((c) => !MARK.test(c)).join('')
+/** The encoding differences allowed in the match (add-on 0072-add72 §1, Talal 1 November), and these alone: known
+ *  encodings of one written letter or mark, with nothing different in what is read. QUL's code point → the Complex's.
+ *  The final ya only at the end of the word (the Complex draws it without dots). */
+export const EQUIVALENCES = [
+  ['\u065E', '\u08F1', 'open dammatan (tanween)'],
+  ['\u0657', '\u08F0', 'open fathatan (tanween)'],
+  ['\u0656', '\u08F2', 'open kasratan (tanween)'],
+  ['\u0649', '\u064A', 'final ya, ى for ي'],
+]
+const OPEN = new Map(EQUIVALENCES.slice(0, 3).map(([a, b]) => [a, b]))
+/** A word with the allowed encodings made one (applied to both texts). */
+export const canon = (w) => w.replace(/[\u065E\u0657\u0656]/g, (c) => OPEN.get(c)).replace(/\u0649(?=[\p{M}\p{Cf}\u0640]*$)/u, '\u064A')
+export const letters = (w) => [...canon(w)].filter((c) => !MARK.test(c)).join('')
+/** How a QUL word differs from the Complex's (add72 §1): not at all, only by the allowed encodings, only in marks or
+ *  format characters with the same letters (the colours sit on the Complex's letters, and its marks are the ones
+ *  shown), or in a letter: a real difference, which leaves the ayah plain. */
+export function difference(q, c) {
+  if (q === c) return 'identical'
+  if (canon(q) === canon(c)) return 'listed'
+  if (letters(q) === letters(c)) return 'marks'
+  return 'letters'
+}
+const ORDER = ['identical', 'listed', 'marks', 'letters']
+/** Whether an ayah whose words differ from the Complex's only in marks or format characters (same letters) is coloured.
+ *  The colours sit on the Complex's letters by position and the marks shown are the Complex's, so nothing QUL writes is
+ *  shown (add72 §1: «الحروف المعروضة دائمًا حروف المجمع … تُطبَّق على حروف المجمع بالموضع»). False colours only the
+ *  ayat with no difference beyond EQUIVALENCES (830 of 6,236 on 1 November). */
+export const COLOR_MARK_DIFFERENCES = true
 /** A word's units: each letter with the marks after it (marks before the first letter go with it), as [start, end). */
 export function units(w) {
   const out = []
@@ -145,10 +172,12 @@ const isNumberWord = (t) => /^[٠-٩]+$/.test(t ?? '')
 export function buildAll({ report } = {}) {
   const hafs = JSON.parse(fs.readFileSync(HAFS, 'utf8'))
   const unknown = new Set()
-  const stats = { ayat: 0, shipped: 0, words: 0, exact: 0, agree: 0, wbwAyat: 0, spans: 0 }
+  const stats = { ayat: 0, shipped: 0, words: 0, exact: 0, agree: 0, wbwAyat: 0, spans: 0, byKind: { identical: 0, listed: 0, marks: 0, letters: 0, count: 0 } }
   const perAyah = []
   const tajweed = {}
   const wbw = Object.fromEntries(WBW_LANGS.map((l) => [l, {}]))
+  /** By sura, the ayat whose QUL word split is the Complex's (the word's position is QF's: the word audio, add72 §3). */
+  const split_ = {}
   for (const s of hafs.suras) {
     const raw = JSON.parse(fs.readFileSync(path.join(RAW, 'verses', `${s.sura}.json`), 'utf8'))
     const byAya = new Map(raw.verses.map((v) => [Number(v.verse_key.split(':')[1]), v]))
@@ -165,7 +194,7 @@ export function buildAll({ report } = {}) {
       stats.ayat++
       const v = byAya.get(a.aya)
       const cw = a.words
-      const rec = { s: s.sura, a: a.aya, words: cw.length, exact: 0, agree: 0, shipped: false, wbw: false }
+      const rec = { s: s.sura, a: a.aya, words: cw.length, exact: 0, agree: 0, kind: 'count', shipped: false, wbw: false }
       if (v) {
         // tajweed
         const qw = parseTagged(v[TAJWEED_FIELD] ?? '')
@@ -174,7 +203,9 @@ export function buildAll({ report } = {}) {
           const texts = qw.map((w) => w.map(([c]) => c).join(''))
           rec.exact = texts.filter((t, i) => t === cw[i]).length
           rec.agree = texts.filter((t, i) => letters(t) === letters(cw[i])).length
-          if (rec.agree === cw.length) {
+          // the ayah's kind: its worst word
+          rec.kind = texts.map((t, i) => difference(t, cw[i])).reduce((k, d) => (ORDER.indexOf(d) > ORDER.indexOf(k) ? d : k), 'identical')
+          if (rec.kind !== 'letters' && (COLOR_MARK_DIFFERENCES || rec.kind !== 'marks')) {
             rec.shipped = true
             const spans = []
             qw.forEach((w, i) => {
@@ -190,6 +221,7 @@ export function buildAll({ report } = {}) {
         if (split.length === cw.length && split.every((t, i) => letters(t) === letters(cw[i]))) {
           rec.wbw = true
           stats.wbwAyat++
+          ;(split_[s.sura] ??= []).push(a.aya)
           wbw.en[s.sura][a.aya] = words.map((w) => (w.translation?.text ? stripHtml(w.translation.text) : null))
           for (const l of WBW_LANGS.filter((x) => x !== 'en'))
             wbw[l][s.sura][a.aya] = words.map((w) => {
@@ -199,6 +231,7 @@ export function buildAll({ report } = {}) {
         }
       }
       stats.words += cw.length
+      stats.byKind[rec.kind]++
       stats.exact += rec.exact
       stats.agree += rec.agree
       if (rec.shipped) stats.shipped++
@@ -207,10 +240,10 @@ export function buildAll({ report } = {}) {
   }
   if (unknown.size) throw new Error(`QUL rule classes not in tajweed-rules.json: ${[...unknown].join(', ')}`)
   if (report) fs.writeFileSync(report, JSON.stringify({ field: TAJWEED_FIELD, stats, perAyah }))
-  return { stats, tajweed, wbw }
+  return { stats, tajweed, wbw, split: split_ }
 }
 
-function writeAll({ tajweed, wbw, stats }) {
+function writeAll({ tajweed, wbw, stats, split }) {
   fs.rmSync(path.join(OUT, 'tajweed'), { recursive: true, force: true })
   fs.rmSync(path.join(OUT, 'wbw'), { recursive: true, force: true })
   const hash = createHash('sha256')
@@ -223,7 +256,7 @@ function writeAll({ tajweed, wbw, stats }) {
     hash.update(rel).update(body)
     bytes += Buffer.byteLength(body)
   }
-  for (const [s, a] of Object.entries(tajweed)) put(`tajweed/${s}.json`, { s: Number(s), a })
+  for (const [s, a] of Object.entries(tajweed)) put(`tajweed/${s}.json`, { s: Number(s), a, split: split[s] ?? [] })
   // the rules that occur, for the colour key (a rule that never shows has no line in it)
   const used = [...new Set(Object.values(tajweed).flatMap((a) => Object.values(a).flatMap((sp) => sp.map((x) => x[3]))))].sort((x, y) => x - y)
   const tajweedBytes = bytes

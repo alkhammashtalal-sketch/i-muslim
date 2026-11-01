@@ -146,6 +146,9 @@ function TajweedSwitch() {
       {on && (
         <div className="rdd-tajweed-key" data-testid="tajweed-key">
           <h4 className="rd-section-title">{s.keyTitle}</h4>
+          <p className="small rdd-hint" data-testid="tajweed-riwaya">
+            {s.keyRiwaya}
+          </p>
           <ul>
             {key.map((k) => (
               <li key={k.color}>

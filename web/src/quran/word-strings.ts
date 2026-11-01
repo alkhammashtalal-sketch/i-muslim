@@ -8,8 +8,14 @@ export type WordStrings = {
   /** The word sheet's title, and what a screen reader says for a word of the ayah sheet ({n} of {m}). */
   title: string
   wordLabel: string
-  /** The faint line under the ayah, the first time only (add66 §1). */
+  /** The faint line under the ayah, the first time only (add66 §1): with the word's audio, and without it (add-on
+   *  0072-add72 §3: no promise of a pronunciation while the word's «استمع» is hidden). */
   hint: string
+  hintNoAudio: string
+  /** The word's «استمع» (add72 §3), shown only once the word audio is served. */
+  listen: string
+  /** Under the colour key (add72 §2). */
+  keyRiwaya: string
   meaning: string
   rules: string
   /** The ayah's letters did not agree with QUL's, so it has no colours (add65 §4). */
@@ -34,6 +40,9 @@ const ar: WordStrings = {
   title: 'الكلمة {n} من {m}',
   wordLabel: 'الكلمة {n} من {m}، اضغط مرتين لمعناها',
   hint: 'المس أي كلمة لمعناها ونطقها',
+  hintNoAudio: 'المس أي كلمة لمعناها',
+  listen: 'استمع',
+  keyRiwaya: 'على رواية حفص عن عاصم من طريق الشاطبية',
   meaning: 'المعنى',
   rules: 'التجويد',
   noColors: 'ألوان التجويد غير متاحة لهذه الآية.',
@@ -56,6 +65,9 @@ const en: WordStrings = {
   title: 'Word {n} of {m}',
   wordLabel: 'Word {n} of {m}, double-tap for its meaning',
   hint: 'Touch any word for its meaning and pronunciation',
+  hintNoAudio: 'Touch any word for its meaning',
+  listen: 'Listen',
+  keyRiwaya: 'By the narration of Hafs from ʿAsim, by way of al-Shatibiyyah',
   meaning: 'Meaning',
   rules: 'Tajweed',
   noColors: 'Tajweed colours are not available for this ayah.',
@@ -78,6 +90,9 @@ const ur: WordStrings = {
   title: 'لفظ {n} از {m}',
   wordLabel: 'لفظ {n} از {m}، معنی کے لیے دو بار تھپتھپائیں',
   hint: 'کسی بھی لفظ کو اس کے معنی اور تلفظ کے لیے چھوئیں',
+  hintNoAudio: 'کسی بھی لفظ کو اس کے معنی کے لیے چھوئیں',
+  listen: 'سنیں',
+  keyRiwaya: 'روایتِ حفص عن عاصم، بطریقِ شاطبیہ',
   meaning: 'معنی',
   rules: 'تجوید',
   noColors: 'اس آیت کے لیے تجوید کے رنگ دستیاب نہیں۔',
@@ -100,6 +115,9 @@ const id: WordStrings = {
   title: 'Kata {n} dari {m}',
   wordLabel: 'Kata {n} dari {m}, ketuk dua kali untuk artinya',
   hint: 'Sentuh kata mana pun untuk arti dan pelafalannya',
+  hintNoAudio: 'Sentuh kata mana pun untuk artinya',
+  listen: 'Dengarkan',
+  keyRiwaya: 'Menurut riwayat Hafs dari ʿAshim, jalur asy-Syathibiyyah',
   meaning: 'Arti',
   rules: 'Tajwid',
   noColors: 'Warna tajwid tidak tersedia untuk ayat ini.',
@@ -122,6 +140,9 @@ const ms: WordStrings = {
   title: 'Perkataan {n} daripada {m}',
   wordLabel: 'Perkataan {n} daripada {m}, ketik dua kali untuk maknanya',
   hint: 'Sentuh mana-mana perkataan untuk makna dan sebutannya',
+  hintNoAudio: 'Sentuh mana-mana perkataan untuk maknanya',
+  listen: 'Dengar',
+  keyRiwaya: 'Mengikut riwayat Hafs daripada ʿAsim, melalui jalur al-Syatibiyyah',
   meaning: 'Makna',
   rules: 'Tajwid',
   noColors: 'Warna tajwid tidak tersedia untuk ayat ini.',
@@ -144,6 +165,9 @@ const tr: WordStrings = {
   title: 'Kelime {n} / {m}',
   wordLabel: 'Kelime {n} / {m}, anlamı için iki kez dokunun',
   hint: 'Anlamı ve telaffuzu için herhangi bir kelimeye dokunun',
+  hintNoAudio: 'Anlamı için herhangi bir kelimeye dokunun',
+  listen: 'Dinle',
+  keyRiwaya: 'Hafs’ın Âsım’dan rivayeti, Şâtıbiyye tarikiyle',
   meaning: 'Anlam',
   rules: 'Tecvid',
   noColors: 'Bu ayet için tecvid renkleri mevcut değil.',
@@ -166,6 +190,9 @@ const fr: WordStrings = {
   title: 'Mot {n} sur {m}',
   wordLabel: 'Mot {n} sur {m}, touchez deux fois pour son sens',
   hint: 'Touchez un mot pour son sens et sa prononciation',
+  hintNoAudio: 'Touchez un mot pour son sens',
+  listen: 'Écouter',
+  keyRiwaya: 'Selon la lecture de Hafs d’après ʿAsim, par la voie de la Shatibiyya',
   meaning: 'Sens',
   rules: 'Tajwid',
   noColors: 'Les couleurs du tajwid ne sont pas disponibles pour ce verset.',
@@ -188,6 +215,9 @@ const es: WordStrings = {
   title: 'Palabra {n} de {m}',
   wordLabel: 'Palabra {n} de {m}, toca dos veces para su significado',
   hint: 'Toca cualquier palabra para su significado y pronunciación',
+  hintNoAudio: 'Toca cualquier palabra para su significado',
+  listen: 'Escuchar',
+  keyRiwaya: 'Según la narración de Hafs de ʿAsim, por la vía de la Shatibiyya',
   meaning: 'Significado',
   rules: 'Tajwid',
   noColors: 'Los colores del tajwid no están disponibles para esta aleya.',
@@ -210,6 +240,9 @@ const bn: WordStrings = {
   title: 'শব্দ {n} / {m}',
   wordLabel: 'শব্দ {n} / {m}, অর্থের জন্য দুবার ট্যাপ করুন',
   hint: 'অর্থ ও উচ্চারণের জন্য যেকোনো শব্দ স্পর্শ করুন',
+  hintNoAudio: 'অর্থের জন্য যেকোনো শব্দ স্পর্শ করুন',
+  listen: 'শুনুন',
+  keyRiwaya: 'হাফস আন আসিম রেওয়ায়েত অনুযায়ী, শাতিবিয়্যার পথে',
   meaning: 'অর্থ',
   rules: 'তাজবীদ',
   noColors: 'এই আয়াতের জন্য তাজবীদের রং পাওয়া যায়নি।',
@@ -232,6 +265,9 @@ const hi: WordStrings = {
   title: 'शब्द {n} / {m}',
   wordLabel: 'शब्द {n} / {m}, अर्थ के लिए दो बार टैप करें',
   hint: 'अर्थ और उच्चारण के लिए किसी भी शब्द को छुएँ',
+  hintNoAudio: 'अर्थ के लिए किसी भी शब्द को छुएँ',
+  listen: 'सुनें',
+  keyRiwaya: 'हफ़्स अन आसिम की रिवायत के अनुसार, शातिबिय्या के तरीक़ से',
   meaning: 'अर्थ',
   rules: 'तजवीद',
   noColors: 'इस आयत के लिए तजवीद के रंग उपलब्ध नहीं हैं।',

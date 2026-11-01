@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error: a plain .mjs script, used here for its letter test and parser
-import { buildAll, letters, parseTagged, RAW, spansOn, TAJWEED_FIELD, units } from '../../scripts/ingest/qul-tajweed.mjs'
+import { buildAll, canon, COLOR_MARK_DIFFERENCES, difference, EQUIVALENCES, letters, parseTagged, RAW, spansOn, TAJWEED_FIELD, units } from '../../scripts/ingest/qul-tajweed.mjs'
 import rulesFile from '../../web/src/quran/tajweed-rules.json'
 import { pieces, wordRules, type Span } from '../../web/src/quran/tajweed'
 import { alignWords, skeleton } from '../../web/src/quran/align'
@@ -49,6 +49,8 @@ describe('the tajweed rules and colours', () => {
     }
     expect(RULES.find((r) => r.key === 'madda_necessary')!.ar).toBe('مدّ لازم ٦ حركات')
     expect(RULES.find((r) => r.key === 'ikhafa')!.ar).toBe('إخفاء')
+    // add-on 0072-add72 §2: «الجائز» alone is also said of the munfasil, so this one names its lengths
+    expect(RULES.find((r) => r.key === 'madda_permissible')!.ar).toBe('مدّ ٢ أو ٤ أو ٦ جوازًا')
   })
 })
 
@@ -60,10 +62,29 @@ describe('the letter test (add65 §4)', () => {
     // «۞» standing as a word of its own goes (the Complex keeps it apart)
     expect(parseTagged('۞ إِنَّ ٱللَّهَ ٢٦').length).toBe(2)
   })
+  it('allows these encoding differences and no others (add-on 0072-add72 §1)', () => {
+    expect((EQUIVALENCES as string[][]).map(([a, b]) => [a, b])).toEqual([
+      ['\u065E', '\u08F1'],
+      ['\u0657', '\u08F0'],
+      ['\u0656', '\u08F2'],
+      ['\u0649', '\u064A'],
+    ])
+    // the open tanween in either encoding, and the final ya, are the same word
+    expect(difference('هُدٗى'.replace('\u06D7', '\u0657'), 'هُدࣰى')).toBe('listed')
+    expect(difference('فِى', 'فِي')).toBe('listed')
+    // a ya inside the word is not the final ya: a real difference
+    expect(difference('شَىۡءٍ', 'شَيۡءٍ')).toBe('letters')
+    // a letter written another way (dotless beh for ya, a tatweel for a ya) is a real difference
+    expect(difference('فَسَوَّٮٰهُنَّ', 'فَسَوَّىٰهُنَّ')).toBe('letters')
+    expect(difference('وَلَّـٰهُمۡ', 'وَلَّىٰهُمۡ')).toBe('letters')
+    // the same letters with other marks: the colours sit on the Complex's letters and its marks are those shown
+    expect(difference('ٱلۡحَمۡدُ', 'ٱلْحَمْدُ'.replace(/\u0671/, '\u0671'))).toBe('marks')
+    expect(canon('عَلَىٰ')).toBe('عَلَيٰ')
+  })
   it('compares letters without the marks, so a mark encoded otherwise is no difference, and a letter is', () => {
     // QUL's open tanween U+065E against the Complex's U+08F1: the same letters
     expect(letters('هُدٗى'.replace('ۗ', 'ٞ'))).toBe(letters('هُدࣰى'))
-    expect(letters('فِى')).not.toBe(letters('فِي'))
+    expect(letters('شَىۡءٍ')).not.toBe(letters('شَيۡءٍ'))
     expect(units('ٱلۡقُرۡءَانَ').length).toBe(letters('ٱلۡقُرۡءَانَ').length)
   })
   it('lays a rule on the Complex\'s word by letters, never by QUL\'s code points', () => {
@@ -102,6 +123,7 @@ describe.skipIf(!hasData)('the tajweed and the meanings on all 6,236 ayat (data/
         const v = raw.verses.find((x) => x.verse_key === `${s.sura}:${a.aya}`)!
         const qw = parseTagged(String(v[TAJWEED_FIELD])) as [string, string | null][][]
         expect(qw.length).toBe(a.words.length)
+        qw.forEach((w, i) => expect(difference(w.map(([c]) => c).join(''), a.words[i]), `${s.sura}:${a.aya} word ${i + 1}`).not.toBe('letters'))
         qw.forEach((w, i) => expect(letters(w.map(([c]) => c).join('')), `${s.sura}:${a.aya} word ${i + 1}`).toBe(letters(a.words[i])))
         for (const [w, st, en, r] of spans) {
           const word = a.words[w]
@@ -115,8 +137,11 @@ describe.skipIf(!hasData)('the tajweed and the meanings on all 6,236 ayat (data/
       }
     }
     expect(checked).toBe(stats.shipped)
+    const k = stats.byKind as Record<string, number>
+    expect(k.identical + k.listed + k.marks + k.letters + k.count).toBe(6236)
+    expect(stats.shipped).toBe(k.identical + k.listed + (COLOR_MARK_DIFFERENCES ? k.marks : 0))
     // what this build ships (relay/w1/0072-review-queue/tajweed-report.md gives the rates per ayah)
-    console.log(`tajweed (${TAJWEED_FIELD}): ${stats.shipped}/${stats.ayat} ayat; words exact ${stats.exact}/${stats.words}, letters agree ${stats.agree}/${stats.words}; word by word ${stats.wbwAyat} ayat`)
+    console.log(`tajweed (${TAJWEED_FIELD}): ${stats.shipped}/${stats.ayat} ayat ${JSON.stringify(stats.byKind)}; words exact ${stats.exact}/${stats.words}, letters agree ${stats.agree}/${stats.words}; word by word ${stats.wbwAyat} ayat`)
     expect(stats.ayat).toBe(6236)
   })
   it('keeps no QUL text in the output: offsets and rule numbers only; the meanings only for ayat that passed', () => {
@@ -156,6 +181,9 @@ describe('the reading words laid on the Complex\'s words (align.ts)', () => {
 describe('the word sheet\'s strings (add66)', () => {
   it('say Talal\'s lines in Arabic as he wrote them, in the ten languages', () => {
     expect(WORD.ar.hint).toBe('المس أي كلمة لمعناها ونطقها')
+    // while the word's audio is hidden the line promises no pronunciation (add72 §3)
+    expect(WORD.ar.hintNoAudio).toBe('المس أي كلمة لمعناها')
+    expect(WORD.ar.keyRiwaya).toBe('على رواية حفص عن عاصم من طريق الشاطبية')
     expect(WORD.ar.sameReading).toBe('الفرق بين الرسمين في الكتابة فقط، والقراءة واحدة')
     expect(WORD.ar.source).toBe('من مصحف المدينة النبوية، رواية حفص، مجمع الملك فهد')
     expect(WORD.ar.ayahLabel).toBe('آية {n} من سورة {name}، اضغط مرتين للتفسير')

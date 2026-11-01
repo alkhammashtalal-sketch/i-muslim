@@ -98,7 +98,8 @@ test('the two levels: a tap opens the ayah sheet as before; a word there opens i
   const words = ayahSheet(page).getByTestId('ayah-words').getByRole('button')
   const n = cw(2, 5).length
   await expect(words).toHaveCount(n)
-  await expect(ayahSheet(page).getByTestId('word-hint')).toHaveText(WORD.ar.hint)
+  // no promise of a pronunciation while the word's «استمع» is hidden (add-on 0072-add72 §3)
+  await expect(ayahSheet(page).getByTestId('word-hint')).toHaveText(WORD.ar.hintNoAudio)
   await expect(words.nth(2)).toHaveAttribute('aria-label', `الكلمة ${ar(3)} من ${ar(n)}، اضغط مرتين لمعناها`)
   if (SHOTS) await shot(page, 'a-ayah-sheet-words.png')
   // Level 2: a word: its sheet over the ayah sheet, the Complex's word, the source lines.
@@ -111,6 +112,7 @@ test('the two levels: a tap opens the ayah sheet as before; a word there opens i
   // No machine voice and no «استمع» for a word (no word timings fit our recitations): the word is hidden from VoiceOver.
   await expect(wordSheet(page).getByTestId('word-text')).toHaveAttribute('aria-hidden', 'true')
   await expect(wordSheet(page).getByRole('button', { name: /استمع/ })).toHaveCount(0)
+  await expect(wordSheet(page).getByTestId('word-listen')).toHaveCount(0)
   if (SHOTS) await shot(page, 'a-word-sheet.png')
   // Back, three ways: each returns to the ayah sheet, not to the reading.
   await wordSheet(page).getByTestId('word-back').click()
@@ -227,6 +229,20 @@ test('the long press on an ayah that opens with «۞» (2:26, the reading text):
   await expect(wordSheet(page)).toHaveCount(0)
 })
 
+test('copying is in the ayah sheet («نسخ مع المرجع»), now that the reading\'s text is not selected by a drag (add72 §4)', async ({ page, context, browserName }) => {
+  test.skip(browserName !== 'chromium', 'clipboard permissions')
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await readerApi(page)
+  await start(page, { mode: 'mushaf' })
+  await page.goto('/quran/2/5?lang=ar')
+  await expect(ayahSheet(page)).toBeVisible()
+  expect(await page.locator('#a-5').evaluate((el) => getComputedStyle(el).userSelect)).toBe('none')
+  await ayahSheet(page).getByRole('button', { name: 'نسخ مع المرجع' }).click()
+  const copied = await page.evaluate(() => navigator.clipboard.readText())
+  expect(copied).toContain(rows.find((r) => r.sura === 2 && r.aya === 5)!.text.split(' ')[0])
+  expect(copied).toMatch(/البقرة/)
+})
+
 test('VoiceOver: each ayah of the reading is «آية ٥ من سورة …، اضغط مرتين للتفسير», its words not read', async ({ page }) => {
   await readerApi(page)
   await start(page, { mode: 'mushaf' })
@@ -262,6 +278,8 @@ test('«التجويد الملوّن»: off by default; on, the page and the ay
   await sw.click()
   await expect(sw).toHaveAttribute('aria-checked', 'true')
   await expect(page.getByTestId('tajweed-key')).toBeVisible()
+  await expect(page.getByTestId('tajweed-riwaya')).toHaveText(WORD.ar.keyRiwaya)
+  await expect(page.getByTestId('tajweed-key')).toContainText('مدّ ٢ أو ٤ أو ٦ جوازًا')
   if (SHOTS) await page.getByTestId('tajweed-key').screenshot({ path: path.join(SHOTS, 'a-tajweed-key.png') })
   await page.keyboard.press('Escape')
   await expect(page.locator('.mushaf .tj').first()).toBeVisible()
