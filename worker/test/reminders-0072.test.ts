@@ -55,18 +55,20 @@ describe('the hadiths on, as approved (add-on 0072-add48)', () => {
   // The approved rows, letter for letter: the quotes are data/reminders.json's (checked against HadeethEnc's own rows
   // below), the grade and takhrij exactly as the field writes them (al-ayyam al-bid keeps «حديث أبي ذر…»).
   const q = (k: keyof typeof data.hadiths) => `«${data.hadiths[k].quote.ar}»`
+  // Friday: its line alone, no hadith (add-on 0072-add87: 65928 is general, not about Friday; add-on 0072-add80 §3).
   const APPROVED = {
-    friday: { id: '65928', lines: ['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', q('friday'), 'صحيح · رواه مسلم'] },
+    friday: { id: null, lines: ['سورة الكهف، والإكثار من الصلاة على النبي ﷺ'] },
     fastBid: { id: '10108', lines: ['غدًا الثالث عشر من الشهر الهجري', q('fastBid'), 'حديث أبي ذر حسن · حديث أبي ذر رواه الترمذي والنسائي وأحمد'] },
     fastMonThu: { id: '5908', lines: ['غدًا الاثنين', q('fastMonThu'), 'صحيح · حديث أبي هريرة الأول رواه الترمذي'] },
     nameDay: { id: '64673', lines: [null, q('nameDay'), 'صحيح · متفق عليه'] },
   } as const
 
-  it('on: the app’s own hadiths are the four approved, nothing else of the data', () => {
+  it('on: the app’s own hadiths are the three approved, nothing else of the data; none for Friday (add-on 0072-add87)', () => {
     expect(REMINDER_VIRTUE).toBe(true)
     expect(REMINDER_HADITHS).toEqual(data.hadiths)
-    expect(Object.fromEntries(Object.entries(REMINDER_HADITHS).map(([k, h]) => [k, h!.id]))).toEqual({ friday: '65928', fastBid: '10108', fastMonThu: '5908', nameDay: '64673' })
-    expect(reminderHadithIds()).toEqual(['65928', '10108', '5908', '64673'])
+    expect(Object.fromEntries(Object.entries(REMINDER_HADITHS).map(([k, h]) => [k, h!.id]))).toEqual({ fastBid: '10108', fastMonThu: '5908', nameDay: '64673' })
+    expect(reminderHadithIds()).toEqual(['10108', '5908', '64673'])
+    expect(JSON.stringify(data)).not.toContain('"65928"')
     // The evidence for the days not reminded is not shown, nor carried: 10603 (the two Eids) and 65519 (Tashreeq).
     const all = JSON.stringify(data)
     for (const id of ['10603', '65519']) {
@@ -87,17 +89,12 @@ describe('the hadiths on, as approved (add-on 0072-add48)', () => {
     for (const k of REMINDER_KINDS) expect(hadithLines(k, 'ar')).toEqual(APPROVED[k].lines.slice(1))
   })
 
-  it('Friday: the virtue is the general one of salawat, never tied to Friday; al-Kahf has no virtue text', () => {
-    const lines = hadithLines('friday', 'ar')
-    for (const l of lines) {
-      expect(l).not.toMatch(/الجمعة|الجمعه|الكهف/)
-      expect(l).not.toMatch(/فضل/)
-    }
+  it('Friday: its line alone, no hadith under it (add-on 0072-add87); al-Kahf has no virtue text', () => {
+    expect(hadithLines('friday', 'ar')).toEqual([])
+    expect(hadithLines('friday', 'en')).toEqual([])
     // Our own words: the day and the two deeds, no virtue and no promise.
     for (const l of LANGS) for (const t of [REMINDER_TEXT[l].fridayLine, REMINDER_TEXT[l].fridayTitle, REMINDER_TEXT[l].fridayWhen]) expect(t, l).not.toMatch(/فضل|virtue|reward|ثواب|أجر/i)
-    // The only hadith in the Friday reminder is 65928; nothing about al-Kahf is quoted.
-    expect(data.hadiths.friday.id).toBe('65928')
-    expect(JSON.stringify(data.hadiths.friday.quote)).not.toMatch(/كهف|Kahf|Kehf|কাহফ|कहफ़/)
+    expect((data.hadiths as Record<string, unknown>).friday).toBeUndefined()
   })
 
   it('the Name of the day: the name alone, never saying that reading one name is «إحصاء»', () => {
@@ -108,7 +105,7 @@ describe('the hadiths on, as approved (add-on 0072-add48)', () => {
   })
 
   it('the page reads the approved hadith by its id', () => {
-    for (const k of REMINDER_KINDS) expect(REMINDER_HADITHS[k]!.id).toBe(APPROVED[k].id)
+    for (const k of REMINDER_KINDS) expect(REMINDER_HADITHS[k]?.id ?? null).toBe(APPROVED[k].id)
   })
 })
 
@@ -155,13 +152,12 @@ describe('Friday', () => {
     expect(q[0].at).toBe(times(ymd('2026-10-30')).sunrise.getTime() + 15 * 60_000)
   })
 
-  it('its text: our line, then the hadith (Arabic), its grade and takhrij as HadeethEnc writes them, and its page', () => {
+  it('its text: our line alone, no hadith under it (add-on 0072-add87), and its page', () => {
     const a = plan({ now, extra: on({ friday: true }) })[0]
     expect(a).toMatchObject({ title: 'يوم الجمعة', url: '/today/reminder/friday' })
-    expect(a.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', `«${data.hadiths.friday.quote.ar}»`, 'صحيح · رواه مسلم'])
-    // English: HadeethEnc has no English row of 65928, so the Arabic alone, never a translation of ours.
+    expect(a.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ'])
     const en = plan({ now, lang: 'en', extra: on({ friday: true }) })[0]
-    expect(en.body.split('\n')).toEqual(['Surat al-Kahf, and sending much salawat on the Prophet ﷺ', `«${data.hadiths.friday.quote.ar}»`, 'صحيح · رواه مسلم'])
+    expect(en.body.split('\n')).toEqual(['Surat al-Kahf, and sending much salawat on the Prophet ﷺ'])
   })
 })
 
@@ -360,6 +356,10 @@ describe('the words: ten languages, our tone', () => {
     for (const l of LANGS)
       for (const k of REMINDER_KINDS) {
         const lines = hadithLines(k, l, H)
+        if (!H[k]) {
+          expect(lines, `${k} has no hadith (add-on 0072-add87)`).toEqual([])
+          continue
+        }
         expect(lines[0]).toBe(`«${H[k]!.quote.ar}»`)
         expect(lines.at(-1)).toBe(`${H[k]!.gradeAr} · ${H[k]!.attributionAr}`)
         expect(lines).toHaveLength(l !== 'ar' && H[k]!.quote[l] ? 3 : 2)
@@ -367,9 +367,9 @@ describe('the words: ten languages, our tone', () => {
     for (const k of REMINDER_KINDS) expect(parseRoute(reminderPath(k))).toEqual({ view: 'today', tool: 'reminder' })
   })
 
-  it('the page’s hadiths go into the app’s offline copy, the four approved and only they', () => {
+  it('the page’s hadiths go into the app’s offline copy, the three approved and only they', () => {
     const ids = toolHadithIds()
-    expect(reminderHadithIds()).toEqual(['65928', '10108', '5908', '64673'])
+    expect(reminderHadithIds()).toEqual(['10108', '5908', '64673'])
     for (const id of reminderHadithIds()) expect(ids).toContain(id)
     for (const id of ['10603', '65519']) expect(ids).not.toContain(id)
     // Off, none (the source given empty).

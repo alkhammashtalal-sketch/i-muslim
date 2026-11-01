@@ -41,10 +41,10 @@ export function readExtra(v: Partial<ExtraReminders> | null | undefined): ExtraR
 export type ReminderHadith = { id: string; version: string; gradeAr: string; attributionAr: string; quote: Record<string, string>; translated: string[] }
 /**
  * The reminders' hadiths (their «فضل»): on since the coordinator approved their texts (add-on 0072-add48, the review
- * relay/w1/0072-review-queue/reminders.html; before it they were off, add-on 0072-add34 §أ3): 65928, 10108, 5908 and
- * 64673, with the quotes, grades and takhrij of data/reminders.json. Off, each reminder would be its own line only and
+ * relay/w1/0072-review-queue/reminders.html; before it they were off, add-on 0072-add34 §أ3): 10108, 5908 and
+ * 64673 (Friday's 65928 left out by add-on 0072-add87: general, not about Friday, add-on 0072-add80 §3), with the quotes, grades and takhrij of data/reminders.json. Off, each reminder would be its own line only and
  * its page would have no hadith (the bundle then carries none of them). web/scripts/reminders-dist-check.mjs checks
- * after each build that what ships is the approved four and nothing else.
+ * after each build that what ships is the approved three and nothing else.
  */
 export const REMINDER_VIRTUE: boolean = true
 export type ReminderHadiths = Partial<Record<ReminderKind, ReminderHadith>>

@@ -118,7 +118,8 @@ test.describe('0072-add30 §5: the optional reminders in the settings', () => {
     expect(fr).toMatchObject({ title: 'يوم الجمعة', extra: { url: '/today/reminder/friday' }, sound: 'default' })
     // The quote as data/reminders.json holds it (a verbatim part of HadeethEnc's text, worker/test/reminders-0072.test.ts).
     const data = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/reminders.json'), 'utf8'))
-    expect(fr.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', ...(VIRTUE ? [`«${data.hadiths.friday.quote.ar}»`, 'صحيح · رواه مسلم'] : [])])
+    // Friday's line alone: no hadith under it (add-on 0072-add87).
+    expect(fr.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ'])
     // The evening before the 13th (Sunday 22 November): the White Days alone, not also Monday.
     const sunday = ns.filter((n) => new Date(n.schedule.at).toISOString().startsWith('2026-11-22') && n.extra.kind.startsWith('fast'))
     expect(sunday.map((n) => n.extra.kind)).toEqual(['fastBid'])
@@ -145,8 +146,16 @@ test.describe('0072-add30 §5: the optional reminders in the settings', () => {
 })
 
 test.describe('0072-add30 §5: the page each reminder opens', () => {
+  test('friday (ar): its line and the way on, no hadith (add-on 0072-add87)', async ({ page }) => {
+    await asIosApp(page, 'ar')
+    await page.goto('/today/reminder/friday?lang=ar')
+    const card = page.getByTestId('reminder-page')
+    await expect(card.locator('.tool-btn')).toBeVisible()
+    await expect(card.locator('.reminder-line')).toHaveText('سورة الكهف، والإكثار من الصلاة على النبي ﷺ')
+    await expect(card.getByTestId('reminder-hadith')).toHaveCount(0)
+    await shot(page, 'page-friday-ar')
+  })
   for (const [kind, lang, grade] of [
-    ['friday', 'ar', 'صحيح'],
     ['fastBid', 'ar', 'حديث أبي ذر حسن.'],
     ['fastMonThu', 'ar', 'صحيح'],
     ['nameDay', 'ar', 'صحيح'],
@@ -174,7 +183,7 @@ test.describe('0072-add30 §5: the page each reminder opens', () => {
       if (kind === 'nameDay') await expect(card.getByTestId('reminder-name')).toHaveText('الحميد')
       await shot(page, `page-${kind}-${lang}`)
       await card.locator('.tool-source').click()
-      await expect(page.locator(`a[href="https://hadeethenc.com/${lang}/browse/hadith/${{ friday: '65928', fastBid: '10108', fastMonThu: '5908', nameDay: '64673' }[kind]}"]`)).toBeVisible()
+      await expect(page.locator(`a[href="https://hadeethenc.com/${lang}/browse/hadith/${{ fastBid: '10108', fastMonThu: '5908', nameDay: '64673' }[kind]}"]`)).toBeVisible()
     })
 })
 

@@ -1,10 +1,10 @@
 // The reminders' hadiths in the build, by the approved rule (add-on 0072-add48, which approved
 // relay/w1/0072-review-queue/reminders.html; add-on 0072-add30 §5). Run after `vite build` (npm run build, build:native).
 //   node scripts/reminders-dist-check.mjs [dist]
-// 1. data/reminders.json holds exactly the four approved entries, each unchanged since the approval (its id, version,
+// 1. data/reminders.json holds exactly the three approved entries (Friday's left out, add-on 0072-add87), each unchanged since the approval (its id, version,
 //    quotes, grade and takhrij lines, hashed below): a new or edited text fails here until it is reviewed again.
 // 2. They ship: each approved Arabic quote is in the build's code (REMINDER_VIRTUE is on), and in the app's offline copy
-//    each of the four ids has its files (dist/offline/hadith/, the native build).
+//    each of the three ids has its files (dist/offline/hadith/, the native build).
 // 3. Nothing else ships by the reminders: none of the hadiths behind the days not reminded, 10603 (the two Eids) and
 //    65519 (Tashreeq), which the review saw as evidence and which are not shown. What the reminders put in the build is
 //    data/reminders.json and their own words (web/src/native/reminder-strings.ts): neither names another hadith nor
@@ -18,9 +18,9 @@ import { fileURLToPath } from 'node:url'
 
 const web = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const dist = path.resolve(web, process.argv[2] ?? 'dist')
-/** The approved entries (add-on 0072-add48): kind → id and the SHA-256 of the entry as data/reminders.json holds it. */
+/** The approved entries (add-on 0072-add48): kind → id and the SHA-256 of the entry as data/reminders.json holds it.
+ *  Friday has none since add-on 0072-add87: 65928 is general, not about Friday (add-on 0072-add80 §3). */
 const APPROVED = {
-  friday: ['65928', 'a40fd59879691adc27d652fa4087e96efadf20cf6f406769b5eaec3dc10426b3'],
   fastBid: ['10108', 'c6a7180713af4092678c97241c46837f8f7aba40b4303a42a09188f023b164ff'],
   fastMonThu: ['5908', '93008c5e213ca7957f34c45b5610c3c8f7ea06b208a5799a6d27259fa296d846'],
   nameDay: ['64673', '662c21a41afd6d2a21ffcd3a5dc43a408c7cb30ffb0df879623fa5dd896a5c00'],
@@ -79,4 +79,4 @@ if (fail.length) {
   console.error(`reminders-dist-check: the build does not carry the approved reminders and only them:\n  ${[...new Set(fail)].join('\n  ')}`)
   process.exit(1)
 }
-console.log(`reminders-dist-check: the 4 approved hadiths (${Object.values(APPROVED).map((a) => a[0]).join(', ')}) ship as approved, and 10603 and 65519 do not, in ${files.length} files of ${path.relative(web, dist)}`)
+console.log(`reminders-dist-check: the ${Object.keys(APPROVED).length} approved hadiths (${Object.values(APPROVED).map((a) => a[0]).join(', ')}) ship as approved, and 10603 and 65519 do not, in ${files.length} files of ${path.relative(web, dist)}`)

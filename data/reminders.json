@@ -1,16 +1,6 @@
 {
- "_about": "Add-on 0072-add30 §5: the optional reminders (Friday, al-ayyam al-bid, Monday and Thursday, the Name of the day). Each reminder's hadith from HadeethEnc by its id, with a quote that is a verbatim part of its text in each language HadeethEnc has it in, and the grade and takhrij as the Arabic row gives them (a verbatim part, the line of the quoted narration when the row holds several). The page the reminder opens shows the whole hadith from D1 by its id. Built and checked by a script against data/processed (hadith.jsonl and the D1 load); worker/test/reminders-0072.test.ts checks it again when data/processed is there. `names` is the rotation of data/names-daily.json (epoch and the names in order), so the app knows the name of a day ahead with no request; the test keeps the two equal.",
+ "_about": "Add-on 0072-add30 §5: the optional reminders (Friday, al-ayyam al-bid, Monday and Thursday, the Name of the day). Each reminder's hadith from HadeethEnc by its id, with a quote that is a verbatim part of its text in each language HadeethEnc has it in, and the grade and takhrij as the Arabic row gives them (a verbatim part, the line of the quoted narration when the row holds several). The page the reminder opens shows the whole hadith from D1 by its id. Built and checked by a script against data/processed (hadith.jsonl and the D1 load); worker/test/reminders-0072.test.ts checks it again when data/processed is there. `names` is the rotation of data/names-daily.json (epoch and the names in order), so the app knows the name of a day ahead with no request; the test keeps the two equal. Friday has no hadith (add-on 0072-add87, 2 November): 65928 is general, not about Friday (the rule of add-on 0072-add80 §3), so its line stands alone until 1.2 brings evidence that names Friday.",
  "hadiths": {
-  "friday": {
-   "id": "65928",
-   "version": "v1.7.0",
-   "gradeAr": "صحيح",
-   "attributionAr": "رواه مسلم",
-   "quote": {
-    "ar": "مَنْ صَلَّى عَلَيَّ وَاحِدَةً صَلَّى الله عَلَيْهِ عَشْرًا"
-   },
-   "translated": []
-  },
   "fastBid": {
    "id": "10108",
    "version": "v1.7.0",
