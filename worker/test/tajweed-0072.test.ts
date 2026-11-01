@@ -120,7 +120,9 @@ describe('the letter test (add65 §4)', () => {
 })
 
 describe.skipIf(!hasData)('the tajweed and the meanings on all 6,236 ayat (data/sources/qul)', () => {
-  const hafs = JSON.parse(fs.readFileSync(HAFS, 'utf8')) as Hafs
+  // Read only when the data is here: vitest runs a skipped describe's body to collect it, and a deploy's clean worktree
+  // runs the worker's tests before the web build writes web/public/uthmani.
+  const hafs = (hasData ? JSON.parse(fs.readFileSync(HAFS, 'utf8')) : { suras: [] }) as Hafs
   const built = hasData ? buildAll() : null
   it('ships an ayah only when its letters agree word by word, and every span is a piece of the Complex\'s own word', () => {
     const { stats, tajweed } = built!
