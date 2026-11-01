@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error: a plain .mjs script, used here for its letter test and parser
-import { buildAll, canon, COLOR_MARK_DIFFERENCES, difference, EQUIVALENCES, letters, parseTagged, RAW, spansOn, TAJWEED_FIELD, units } from '../../scripts/ingest/qul-tajweed.mjs'
+import { buildAll, canon, COLOR_MARK_DIFFERENCES, difference, EQUIVALENCES, letters, parseTagged, RAW, setActive, spansOn, TAJWEED_FIELD, units } from '../../scripts/ingest/qul-tajweed.mjs'
 import rulesFile from '../../web/src/quran/tajweed-rules.json'
 import { pieces, wordRules, type Span } from '../../web/src/quran/tajweed'
 import { alignWords, skeleton } from '../../web/src/quran/align'
@@ -62,27 +62,58 @@ describe('the letter test (add65 §4)', () => {
     // «۞» standing as a word of its own goes (the Complex keeps it apart)
     expect(parseTagged('۞ إِنَّ ٱللَّهَ ٢٦').length).toBe(2)
   })
-  it('allows these encoding differences and no others (add-on 0072-add72 §1)', () => {
-    expect((EQUIVALENCES as string[][]).map(([a, b]) => [a, b])).toEqual([
-      ['\u065E', '\u08F1'],
-      ['\u0657', '\u08F0'],
-      ['\u0656', '\u08F2'],
-      ['\u0649', '\u064A'],
-    ])
-    // the open tanween in either encoding, and the final ya, are the same word
+  type Entry = { id: string; status: string; map?: Record<string, string>; finalMap?: Record<string, string> }
+  const entries = EQUIVALENCES as Entry[]
+  it('keeps the two encodings Talal approved (add-on 0072-add72 §1), each a named entry', () => {
+    const byId = (id: string) => entries.find((e) => e.id === id)!
+    expect(byId('open-tanween-forms').status).toBe('approved')
+    expect(byId('open-tanween-forms').map).toEqual({ '\u065E': '\u08F1', '\u0657': '\u08F0', '\u0656': '\u08F2' })
+    expect(byId('final-ya').status).toBe('approved')
+    expect(byId('final-ya').finalMap).toEqual({ '\u0649': '\u064A' })
+    expect(entries.filter((e) => e.status === 'approved').map((e) => e.id)).toEqual(['open-tanween-forms', 'final-ya'])
+    expect(new Set(entries.map((e) => e.id)).size).toBe(entries.length)
     expect(difference('هُدٗى'.replace('\u06D7', '\u0657'), 'هُدࣰى')).toBe('listed')
     expect(difference('فِى', 'فِي')).toBe('listed')
-    // a ya inside the word is not the final ya: a real difference
-    expect(difference('شَىۡءٍ', 'شَيۡءٍ')).toBe('letters')
-    // a letter written another way (dotless beh for ya, a tatweel for a ya) is a real difference
-    expect(difference('فَسَوَّٮٰهُنَّ', 'فَسَوَّىٰهُنَّ')).toBe('letters')
-    expect(difference('وَلَّـٰهُمۡ', 'وَلَّىٰهُمۡ')).toBe('letters')
-    // the same letters with other marks: the colours sit on the Complex's letters and its marks are those shown
-    expect(difference('ٱلۡحَمۡدُ', 'ٱلْحَمْدُ'.replace(/\u0671/, '\u0671'))).toBe('marks')
-    expect(canon('عَلَىٰ')).toBe('عَلَيٰ')
-    // the list is what canon does: each pair the same at the word's end, and a pair outside it not
-    for (const [q, c] of EQUIVALENCES as string[][]) expect(canon(`بَ${q}`), q).toBe(canon(`بَ${c}`))
-    expect(canon('بَ\u064B')).not.toBe(canon('بَ\u08F0'))
+  })
+  // Add-on 0072-add75 §2: each proposed entry with the table's example (relay/w1/0072-review-queue/tajweed-diff-pairs.md)
+  const proposed: [string, string, string][] = [
+    ['unicode-canonical', 'ٱلسَّيِّ\u0626ُ', 'ٱلسَّيِّ\u064A\u0654ُ'],
+    ['regular-tanween-as-open', 'هُدًى', 'هُدࣰى'],
+    ['tanween-before-final-alef', 'قَوۡلاً', 'قَوۡلًا'],
+    ['ya-inside-word', 'شَىۡءٍ', 'شَيۡءٍ'],
+    ['dagger-alef-seat', 'فَسَوَّٮٰهُنَّ', 'فَسَوَّىٰهُنَّ'],
+    ['fatha-before-dagger-alef', 'ٱلصِّرٰطَ', 'ٱلصِّرَٰطَ'],
+    ['zero-signs', 'قَالُواۡ', 'قَالُواْ'],
+    ['tatweel', 'لِّجِبۡرِيلَ', 'لِّـجِبۡرِيلَ'],
+    ['format-characters', 'رَيۡبَ\u200Cۛ', 'رَيۡبَۛ'],
+    ['pause-and-hizb-signs', 'رَبِّهِۖۦ', 'رَبِّهِۦۖ'],
+    ['imala-ishmam-signs', 'تَأۡمَ۫نَّا', 'تَأۡمَ۬نَّا'],
+  ]
+  it.each(proposed)('%s: makes its example one word, and the word differs without it', (id, q, c) => {
+    const all = entries.map((e) => e.id)
+    try {
+      expect(entries.find((e) => e.id === id)?.status).toBe('proposed')
+      setActive(all)
+      expect(difference(q, c)).not.toBe('letters')
+      expect(['identical', 'listed']).toContain(difference(q, c))
+      setActive(all.filter((x) => x !== id))
+      expect(['identical', 'listed']).not.toContain(difference(q, c))
+    } finally {
+      setActive(all)
+    }
+  })
+  it('keeps real differences plain: a madda sign QUL lacks, a letter, a sukun that marks izhar', () => {
+    expect(difference('وَبِٱلۡأَخِرَةِ', 'وَبِٱلۡأٓخِرَةِ')).toBe('marks')
+    expect(difference('أَنۡسَـٰنِيهُ', 'أَنسَىٰنِيهُ')).toBe('marks')
+    expect(difference('ـَٰٓأَيُّهَا', 'يَٰٓأَيُّهَا')).toBe('letters')
+    // a seat with a vowel of its own is a letter, not a seat
+    expect(difference('وَلِيَ', 'وَلِـَ')).toBe('letters')
+  })
+  it('lays the tanween written on the final alef on the Complex\'s letter before it, and the alef', () => {
+    const q = [...'مَثَلاً'].map((c) => [c, c === 'ا' || c === '\u064B' ? 'idgham_ghunnah' : null])
+    const complex = 'مَثَلࣰا'
+    const sp = spansOn(q, complex)
+    expect(sp.map(([s, e]: number[]) => complex.slice(s, e))).toEqual(['لࣰا'])
   })
   it('takes no rule from a pause sign that sits on another letter in QUL (34:12 «بَعۡدِهِۚۦ», the Complex «بَعۡدِهِۦۚ»)', () => {
     const q = [...'بَعۡدِهِۚۦ'].map((c) => [c, c === '\u06DA' || c === '\u06E6' ? 'madda_normal' : null])
@@ -94,7 +125,8 @@ describe('the letter test (add65 §4)', () => {
   it('compares letters without the marks, so a mark encoded otherwise is no difference, and a letter is', () => {
     // QUL's open tanween U+065E against the Complex's U+08F1: the same letters
     expect(letters('هُدٗى'.replace('ۗ', 'ٞ'))).toBe(letters('هُدࣰى'))
-    expect(letters('شَىۡءٍ')).not.toBe(letters('شَيۡءٍ'))
+    expect(letters('شَىۡءٍ')).toBe(letters('شَيۡءٍ'))
+    expect(letters('فِي')).not.toBe(letters('فِن'))
     expect(units('ٱلۡقُرۡءَانَ').length).toBe(letters('ٱلۡقُرۡءَانَ').length)
   })
   it('lays a rule on the Complex\'s word by letters, never by QUL\'s code points', () => {
