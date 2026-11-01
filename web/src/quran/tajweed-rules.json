@@ -1,0 +1,28 @@
+{
+  "about": "The tajweed rules of QUL's tajweed text (add-on 0072-add65 §3-§4; scripts/ingest/qul-tajweed.mjs writes each rule as its index here). The name is the rule in a word or two, as add66 asks; latn its Latin pronunciation for the other interfaces (CLAUDE.md §4). Colours: AA (4.5:1) on the paper, the ayah box and the selected and recited tints (web/src/quran/tajweed.test.ts); silent letters grey as in the Madinah tajweed mushafs, the madd in reds and browns, the ghunnah in greens. `show: false`: a class QUL tags that is not a colour of its own (izhar: the letter read plainly).",
+  "rules": [
+    { "key": "ham_wasl", "ar": "همزة وصل", "latn": "Hamzat waṣl", "color": "#5c5852" },
+    { "key": "laam_shamsiyah", "ar": "لام شمسية", "latn": "Lām shamsiyyah", "color": "#5c5852" },
+    { "key": "slnt", "ar": "حرف لا يُنطق", "latn": "Silent letter", "color": "#5c5852" },
+    { "key": "madda_normal", "ar": "مدّ طبيعي حركتان", "latn": "Madd ṭabīʿī (2)", "color": "#86560f" },
+    { "key": "madda_permissible", "ar": "مدّ جائز ٢ أو ٤ أو ٦", "latn": "Madd jāʾiz (2, 4, 6)", "color": "#a84400" },
+    { "key": "madda_necessary", "ar": "مدّ لازم ٦ حركات", "latn": "Madd lāzim (6)", "color": "#8a0a0a" },
+    { "key": "madda_obligatory_mottasel", "ar": "مدّ واجب متصل ٤ أو ٥", "latn": "Madd wājib muttaṣil (4, 5)", "color": "#ad1128" },
+    { "key": "madda_obligatory_monfasel", "ar": "مدّ جائز منفصل ٤ أو ٥", "latn": "Madd jāʾiz munfaṣil (4, 5)", "color": "#ad1128" },
+    { "key": "madda_obligatory", "ar": "مدّ ٤ أو ٥ حركات", "latn": "Madd (4, 5)", "color": "#ad1128" },
+    { "key": "ghunnah", "ar": "غنّة حركتان", "latn": "Ghunnah (2)", "color": "#1d6a22" },
+    { "key": "qalaqah", "ar": "قلقلة", "latn": "Qalqalah", "color": "#0b58a6" },
+    { "key": "ikhafa", "ar": "إخفاء", "latn": "Ikhfāʾ", "color": "#76209c" },
+    { "key": "ikhafa_shafawi", "ar": "إخفاء شفوي", "latn": "Ikhfāʾ shafawī", "color": "#9c156c" },
+    { "key": "idgham_ghunnah", "ar": "إدغام بغنّة", "latn": "Idghām bi-ghunnah", "color": "#226b2a" },
+    { "key": "idgham_wo_ghunnah", "ar": "إدغام بلا غنّة", "latn": "Idghām bilā ghunnah", "color": "#4f5a66" },
+    { "key": "idgham_shafawi", "ar": "إدغام شفوي", "latn": "Idghām shafawī", "color": "#00665a" },
+    { "key": "idgham_mutajanisayn", "ar": "إدغام متجانسين", "latn": "Idghām mutajānisayn", "color": "#4f5a66" },
+    { "key": "idgham_mutaqaribayn", "ar": "إدغام متقاربين", "latn": "Idghām mutaqāribayn", "color": "#4f5a66" },
+    { "key": "iqlab", "ar": "إقلاب", "latn": "Iqlāb", "color": "#005f87" },
+    { "key": "izhar", "ar": "إظهار", "latn": "Iẓhār", "color": "#1d1914", "show": false },
+    { "key": "izhar_shafawi", "ar": "إظهار شفوي", "latn": "Iẓhār shafawī", "color": "#1d1914", "show": false },
+    { "key": "tafkheem", "ar": "تفخيم", "latn": "Tafkhīm", "color": "#1e3a6b" },
+    { "key": "tarqeeq", "ar": "ترقيق", "latn": "Tarqīq", "color": "#1d1914", "show": false }
+  ]
+}
