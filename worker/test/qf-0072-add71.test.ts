@@ -15,7 +15,8 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
 const KEYS = { QF_CLIENT_ID: 'id-test', QF_CLIENT_SECRET: 'secret-test' }
 const ON = { ...KEYS, QF_EXTRAS: 'on' } as Env
-const CFG = { ...(config as ExtrasConfig), passed: [10, 20] } as ExtrasConfig
+// The fake QF list's ids, by name: the repository's own `qf` (al-Husary 6 since add-on 0072-add86) is cleared here.
+const CFG = { ...(config as ExtrasConfig), reciters: (config as ExtrasConfig).reciters.map((r) => ({ ...r, qf: null })), passed: [10, 20] } as ExtrasConfig
 
 const RECITERS = [
   { id: 10, name: 'Saud Al-Shuraim', style: { name: 'Murattal' }, qirat: { name: 'Hafs' } },
@@ -128,10 +129,12 @@ describe('the flag on: they appear', () => {
     expect(j.source.name).toBe('Quran Foundation')
   })
 
-  it('none listed until the timing check has written `passed` (the repository has none today)', async () => {
-    expect((config as ExtrasConfig).passed).toEqual([])
-    const j = (await (await get('/api/qf/reciters', ON, fakeQf().fetcher, config as ExtrasConfig))!.json()) as { reciters: unknown[] }
-    expect(j.reciters).toEqual([])
+  it('only what the timing check wrote is listed: al-Husary (QF 6) on production, 114/114 (add-on 0072-add86, 2 November)', async () => {
+    const cfg = config as ExtrasConfig
+    expect(cfg.passed).toEqual([6])
+    expect(cfg.reciters.filter((r) => r.qf !== null).map((r) => [r.mp3quran, r.qf])).toEqual([[118, 6]])
+    const none = (await (await get('/api/qf/reciters', ON, fakeQf().fetcher, { ...cfg, passed: [] }))!.json()) as { reciters: unknown[] }
+    expect(none.reciters).toEqual([])
   })
 
   it('a set `qf` wins over the name', () => {

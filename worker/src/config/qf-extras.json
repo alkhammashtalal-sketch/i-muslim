@@ -2,7 +2,7 @@
   "about": "Add-on 0072-add71 (Talal, 1 November 15:23): the ten reciters that mp3quran's timings dropped (docs/sources-quran-reader.md, add60 §6 and add62 §3), from Quran Foundation (source ك) through the worker only, and the QCF V2 Mushaf pages. Hidden unless QF_EXTRAS is 'on' (src/qf-extras.ts). `mp3quran`: the read id whose timings failed; `ar`: mp3quran's Arabic name for him; `match`: lower-case pieces of his English name in QF's /resources/chapter_reciters, used only while `qf` is null and only when exactly one Hafs murattal reciter matches; `qf`: QF's chapter-reciter id once window 1 confirms it (scripts/qf/qf-timing-check.mjs prints the matches). `passed`: the QF ids whose 114 suras all pass the timing checks of scripts/ingest/recitation-timing.mjs, written by scripts/qf/qf-timing-check.mjs; only these are listed. `audioOrigins`: the hosts a QF audio_url may have (the CSP's media-src and connect-src in web/public/_headers and src/security.ts); a reciter on any other host is left out.",
   "reciters": [
     { "mp3quran": 31, "ar": "سعود الشريم", "en": "Saud Al-Shuraim", "match": ["shuraim", "shuraym"], "qf": null },
-    { "mp3quran": 118, "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil Al-Hussary", "match": ["husary", "hussary", "husari"], "qf": null },
+    { "mp3quran": 118, "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil Al-Hussary", "match": ["husary", "hussary", "husari"], "qf": 6 },
     { "mp3quran": 112, "ar": "محمد صديق المنشاوي", "en": "Mohammed Siddiq Al-Minshawi", "match": ["minshawi", "minshawy"], "qf": null },
     { "mp3quran": 1, "ar": "إبراهيم الأخضر", "en": "Ibrahim Al-Akhdar", "match": ["akhdar", "akdar"], "qf": null },
     { "mp3quran": 60, "ar": "عبدالله بصفر", "en": "Abdullah Basfar", "match": ["basfar", "basfer"], "qf": null },
@@ -12,7 +12,7 @@
     { "mp3quran": 87, "ar": "نبيل الرفاعي", "en": "Nabil Al-Rifai", "match": ["nabil"], "qf": null },
     { "mp3quran": 74, "ar": "علي بن عبدالرحمن الحذيفي", "en": "Ali Al-Hudhaifi", "match": ["hudhaifi", "huthaifi", "hudhaify", "huthaify", "alhuthaifi"], "qf": null }
   ],
-  "passed": [],
+  "passed": [6],
   "audioOrigins": ["https://download.quranicaudio.com"],
   "pages": { "mushaf": 1, "font": "v2", "fontBase": "https://verses.quran.foundation/fonts/quran/hafs/v2/woff2" }
 }
