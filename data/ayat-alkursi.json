@@ -1,0 +1,22 @@
+{
+  "_doc": "Add-on 0072-add76 §3: ayat al-kursi (2:255) in «أذكار الصباح» and «أذكار المساء», under a «في المسألة خلاف» box (CLAUDE.md §3 rule 11). Its text is the reader's (source أ, letter-checked by worker/test/quran-text-6236.test.ts). Shown only when status is «reviewed» and every evidence row is complete (web/src/v2/daily/adhkar/kursi-model.ts). Evidence rows: «hadeethenc» by its id (text, grade, attribution and translation from the encyclopedia, as the adhkar fetch them); «sunnah» with each field verbatim from sunnah.com (row ي); «dorar» the link only, never a grade copied from its pages (CLAUDE.md §2; add-on 0071-add10 §1). The scholar's words only once Talal approves them as a named fatwa (§2 row د). Evidence gathered 1 November 2026: relay/w1/0072-review-queue/kursi-report.md.",
+  "status": "pending",
+  "ayah": { "s": 2, "from": 255, "to": 255 },
+  "parts": ["morning", "evening"],
+  "before": "6082",
+  "evidence": [
+    {
+      "key": "evening-jinn",
+      "src": "dorar",
+      "link": null,
+      "pending": "dorar.net answered 403 (Cloudflare block) to every request on 1 November 2026, its search and its home page alike; HadeethEnc (ب) has no such hadith (local v1.7.0 and its live search)."
+    },
+    {
+      "key": "sleep-bukhari",
+      "src": "hadeethenc",
+      "id": null,
+      "pending": "Not in HadeethEnc (ب): neither the local data v1.7.0 (3,573 Arabic hadiths) nor the encyclopedia's live search on 1 November 2026; sunnah.com (ي) answered 403."
+    }
+  ],
+  "scholar": null
+}

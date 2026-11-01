@@ -13,6 +13,8 @@ import { ADHKAR_SECTIONS, isSection, sectionItems, sectionsShown, situation, typ
 import { fill } from '../strings-tools'
 import { buzz } from '../../../native/haptics'
 import { QuranBox } from './QuranBox'
+import { KursiCard } from './KursiCard'
+import { KURSI_PREVIEW, kursiIndex, kursiShown } from './kursi-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isNightDhikr, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 
 export { CATS }
@@ -260,6 +262,9 @@ export function Adhkar() {
   const sections = sectionsShown()
   const allChips: (AdhkarChip | AdhkarSection)[] = ADHKAR_SPLIT ? [...chips.slice(0, 2), ...sections, ...chips.slice(2)] : [...chips, ...sections]
   const opened = new URLSearchParams(location.search).get('hadith')
+  // Ayat al-kursi in the two lists, under its «في المسألة خلاف» box (0072-add76 §3), once its texts are reviewed.
+  const kursiAt = part && state.items && (kursiShown() || KURSI_PREVIEW) ? kursiIndex(state.items.map((h) => h.id), part, isNightDhikr) : -1
+  const kursi = part && <KursiCard key={`kursi:${part}`} part={part} preview={KURSI_PREVIEW} />
   const chipName = (c: AdhkarChip | AdhkarSection) =>
     isSection(c) ? (c === 'sleep' ? s.sleepWaking : (situation(ADHKAR_SECTIONS[c][0])?.name[lang] ?? c)) : s.cat[c]
 
@@ -285,6 +290,7 @@ export function Adhkar() {
         ) : (
           state.items.map((h, i, all) => (
             <Fragment key={`${cat}:${h.id}`}>
+              {i === kursiAt && kursi}
               {/* «من أذكار الليل» (0048-add4 أ): once, over the night's adhkar at the end of the evening list. */}
               {part === 'evening' && isNightDhikr(h.id) && !isNightDhikr(all[i - 1]?.id ?? '') && (
                 <h2 className="tool-subhead" data-testid="night-adhkar">
@@ -320,6 +326,7 @@ export function Adhkar() {
             </Fragment>
           ))
         )}
+        {state.items && !section && kursiAt === state.items.length && kursi}
         <p className="tool-note">{s.adhkarNote}</p>
       </main>
     </>

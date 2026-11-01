@@ -1,0 +1,51 @@
+/* Add-on 0072-add76 §3: the «في المسألة خلاف» box under ayat al-kursi (rule 11). Quiet: a hairline frame, the title in
+ * the gold of the app's small headings, each text in its own block, sizes in rem so they follow the text size. */
+.kursi-khilaf {
+  margin: 4px 0 14px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  border: 1px solid var(--hairline);
+  background: var(--card);
+}
+.kursi-badge {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.kursi-fixed {
+  margin: 0 0 10px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.kursi-item {
+  margin: 0 0 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hairline);
+}
+.kursi-src-name {
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.kursi-text {
+  margin: 0 0 6px;
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+  line-height: 2.1;
+  color: var(--text);
+}
+.kursi-src {
+  margin: 0 0 6px;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.kursi-ref {
+  margin: 4px 0 6px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--text);
+}
