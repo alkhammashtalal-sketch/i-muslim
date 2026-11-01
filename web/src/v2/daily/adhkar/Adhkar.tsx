@@ -199,8 +199,8 @@ function SectionCards({ k }: { k: AdhkarSection }) {
             {stageHead && <h2 className="tool-subhead">{step.stage.name ? step.stage.name[lang] : sit.name[lang]}</h2>}
             <DhikrCard
               id={id}
-              labelled
-              label=""
+              labelled={it.kind !== 'quran'}
+              label={it.intro[lang]}
               open={opened === it.hadith}
               grade={it.grade}
               tier={/حسن/.test(it.grade) && !/صحيح/.test(it.grade) ? '3' : '1'}
@@ -295,7 +295,9 @@ export function Adhkar() {
                 // In the two lists, the words to say first and the hadith folded under them (0049 د, 0049-add2).
                 <DhikrCard
                   id={h.id}
-                  labelled={!!((h as AdhkarItem).box.length || (h as AdhkarItem).quran)}
+                  // A Quran box is not the card's name: its words are hidden from VoiceOver and its markers are buttons
+                  // (add76 §4), so the card is named by its hadith's number, as a card with no box.
+                  labelled={!!(h as AdhkarItem).box.length && !(h as AdhkarItem).quran}
                   label={fill(s.hadithNo, { n: num(Number(h.id)) })}
                   open={opened === h.id}
                   head={<SayBox h={h as AdhkarItem} part={part} />}

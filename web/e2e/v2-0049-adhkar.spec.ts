@@ -44,7 +44,8 @@ async function quranIsTheMushaf(page: Page, id: string, ranges: { s: number; fro
     const got = await sec.locator('[data-aya]').evaluateAll((els) =>
       els.map((e) => {
         const c = e.cloneNode(true) as HTMLElement
-        c.querySelectorAll('svg, .mkp, [aria-hidden]').forEach((x) => x.remove())
+        // the marker (its button, add76 §4); the ayah's own words stay, though hidden from VoiceOver
+        c.querySelectorAll('svg, .mkp, .ayah-num').forEach((x) => x.remove())
         return (c.textContent ?? '').replace(/\u00A0/g, ' ').replace(/[٠-٩]+/g, '').trim()
       }),
     )

@@ -278,6 +278,29 @@ export default function App() {
     return () => window.removeEventListener('muslim:about-source', on)
   }, [])
 
+  // The ayah sheet outside the reader (the adhkar's ayat, add-on 0072-add76 §4): «اسأل عن هذه الآية» puts its draft in
+  // the question box, as the reader does, and «أبلغ عن خطأ» opens the report sheet.
+  useEffect(() => {
+    const ask = (e: Event) => {
+      const text = (e as CustomEvent<{ text?: string }>).detail?.text
+      if (!text) return
+      navigate('/')
+      setDraft({ text, n: Date.now() })
+    }
+    const report = (e: Event) => {
+      const q = (e as CustomEvent<{ quote?: Quote }>).detail?.quote
+      if (!q) return
+      setReportQuotes([q])
+      setSheet('report')
+    }
+    window.addEventListener('muslim:ask-draft', ask)
+    window.addEventListener('muslim:report', report)
+    return () => {
+      window.removeEventListener('muslim:ask-draft', ask)
+      window.removeEventListener('muslim:report', report)
+    }
+  }, [])
+
   // A question in review does not hold the box: another may be asked meanwhile, and waits its own turn.
   const busy = turns.some((x) => x.status === 'loading' && x.stage !== 'review')
 
