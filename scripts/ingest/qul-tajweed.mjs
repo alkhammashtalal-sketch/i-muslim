@@ -90,8 +90,11 @@ const ORDER = ['identical', 'listed', 'marks', 'letters']
 /** Whether an ayah whose words differ from the Complex's only in marks or format characters (same letters) is coloured.
  *  The colours sit on the Complex's letters by position and the marks shown are the Complex's, so nothing QUL writes is
  *  shown (add72 §1: «الحروف المعروضة دائمًا حروف المجمع … تُطبَّق على حروف المجمع بالموضع»). False colours only the
- *  ayat with no difference beyond EQUIVALENCES (830 of 6,236 on 1 November). */
-export const COLOR_MARK_DIFFERENCES = true
+ *  ayat with no difference beyond EQUIVALENCES (830 of 6,236 on 1 November). False (window 1, 1 November): add72 §1
+ *  allows the two listed differences alone, and most mark-only ayat are QUL's regular tanween where the Complex writes
+ *  the open one, which itself marks a tajweed reading (izhar against ikhfa or idgham), so QUL's rule there can contradict
+ *  the Complex's script. */
+export const COLOR_MARK_DIFFERENCES = false
 /** A word's units: each letter with the marks after it (marks before the first letter go with it), as [start, end). */
 export function units(w) {
   const out = []
