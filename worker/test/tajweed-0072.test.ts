@@ -80,6 +80,16 @@ describe('the letter test (add65 §4)', () => {
     // the same letters with other marks: the colours sit on the Complex's letters and its marks are those shown
     expect(difference('ٱلۡحَمۡدُ', 'ٱلْحَمْدُ'.replace(/\u0671/, '\u0671'))).toBe('marks')
     expect(canon('عَلَىٰ')).toBe('عَلَيٰ')
+    // the list is what canon does: each pair the same at the word's end, and a pair outside it not
+    for (const [q, c] of EQUIVALENCES as string[][]) expect(canon(`بَ${q}`), q).toBe(canon(`بَ${c}`))
+    expect(canon('بَ\u064B')).not.toBe(canon('بَ\u08F0'))
+  })
+  it('takes no rule from a pause sign that sits on another letter in QUL (34:12 «بَعۡدِهِۚۦ», the Complex «بَعۡدِهِۦۚ»)', () => {
+    const q = [...'بَعۡدِهِۚۦ'].map((c) => [c, c === '\u06DA' || c === '\u06E6' ? 'madda_normal' : null])
+    const complex = 'بَعۡدِهِۦۚ'
+    const sp = spansOn(q, complex)
+    expect(sp).toHaveLength(1)
+    expect(complex.slice(sp[0][0], sp[0][1])).toBe('ۦۚ')
   })
   it('compares letters without the marks, so a mark encoded otherwise is no difference, and a letter is', () => {
     // QUL's open tanween U+065E against the Complex's U+08F1: the same letters

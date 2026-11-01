@@ -71,9 +71,11 @@ export const EQUIVALENCES = [
   ['\u0656', '\u08F2', 'open kasratan (tanween)'],
   ['\u0649', '\u064A', 'final ya, ى for ي'],
 ]
-const OPEN = new Map(EQUIVALENCES.slice(0, 3).map(([a, b]) => [a, b]))
+// Built from EQUIVALENCES alone: a mark is the same anywhere in the word; a letter only as the word's last letter.
+const ANY = new Map(EQUIVALENCES.filter(([a]) => /\p{M}/u.test(a)).map(([a, b]) => [a, b]))
+const FINAL = EQUIVALENCES.filter(([a]) => !/\p{M}/u.test(a)).map(([a, b]) => [new RegExp(`${a}(?=[\\p{M}\\p{Cf}\\u0640]*$)`, 'u'), b])
 /** A word with the allowed encodings made one (applied to both texts). */
-export const canon = (w) => w.replace(/[\u065E\u0657\u0656]/g, (c) => OPEN.get(c)).replace(/\u0649(?=[\p{M}\p{Cf}\u0640]*$)/u, '\u064A')
+export const canon = (w) => FINAL.reduce((x, [re, b]) => x.replace(re, b), [...w].map((c) => ANY.get(c) ?? c).join(''))
 export const letters = (w) => [...canon(w)].filter((c) => !MARK.test(c)).join('')
 /** How a QUL word differs from the Complex's (add72 §1): not at all, only by the allowed encodings, only in marks or
  *  format characters with the same letters (the colours sit on the Complex's letters, and its marks are the ones
@@ -141,7 +143,9 @@ export function spansOn(qul, complex) {
   const unitRule = qu.map(([s, e]) => {
     const base = ruleAt[s]
     if (base) return base
-    for (let i = s; i < e; i++) if (ruleAt[i]) return ruleAt[i]
+    // not from a pause sign or other Quranic annotation: QUL and the Complex put some on either side of a small letter
+    // (QUL «بَعۡدِهِۚۦ», the Complex «بَعۡدِهِۦۚ»), so its rule would paint the wrong letter
+    for (let i = s; i < e; i++) if (ruleAt[i] && !/[\u06D6-\u06DC\u06DE\u06E9]/.test(q[i])) return ruleAt[i]
     return null
   })
   const out = []
