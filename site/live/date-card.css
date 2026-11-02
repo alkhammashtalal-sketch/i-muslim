@@ -6,6 +6,7 @@
  *     is the app's, declaration for declaration.
  *   - The page's sky follows the card's state as on the app's home (sky.css :root[data-sky], on the site's .sky). */
 @import '../../web/src/v2/home/sky.css';
+@import '../../web/src/v2/daily/names/name-card.css';
 
 /* The day on the shamsa in Amiri Bold, as in the app (web/src/styles/amiri-text.css: Arabic code points only, so a
  * Latin digit falls back to IBM Plex Sans Arabic there and here). */
@@ -15,6 +16,15 @@
   font-weight: 700;
   font-display: swap;
   src: url('/fonts/amiri-arabic-700-normal.woff2') format('woff2');
+  unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+25CC;
+}
+/* The name card's ayah and quotes in Amiri Regular (the same file the app self-hosts), loaded only when the card is built. */
+@font-face {
+  font-family: 'Amiri Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/amiri-arabic-400-normal.woff2') format('woff2');
   unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+25CC;
 }
 :root {
@@ -43,6 +53,74 @@
 }
 .dc-occasion > svg {
   flex: none;
+}
+
+/* The name card's place, and its source line under the ayah (the app's is a button that opens «عن المصدر»; here the
+ * source's name and its link). */
+.live-name {
+  max-width: 400px;
+  margin: 8px auto 18px;
+}
+.nc-srcline {
+  margin: 4px 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nc-srcline .nc-link {
+  min-height: 44px;
+}
+.nc-more-wrap .nc-more {
+  text-decoration: none;
+}
+
+/* ── From web/src/v2/daily/names/name-day.css and web/src/styles/app.css ── */
+.nd-part {
+  margin-top: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+.nd-ayah {
+  margin: 6px 0 2px;
+  font-family: var(--font-text);
+  font-size: 1.5rem;
+  line-height: 2.15;
+  color: var(--text);
+}
+.nd-ref {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nd-meaning {
+  margin-top: 6px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.translation {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.65;
 }
 
 /* ── From web/src/v2/home/home.css ── */

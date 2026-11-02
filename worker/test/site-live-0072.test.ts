@@ -8,6 +8,11 @@ import { numberLocale } from '../../web/src/i18n'
 import { numberLocale as stubLocale } from '../../site/live/stubs/i18n'
 import { placeOfZone, skyAt } from '../../site/live/date-card'
 import zones from '../../site/live/zones.json'
+import { READING, riyadhDate } from '../../site/live/name-card'
+import { riyadhDate as appRiyadhDate } from '../../web/src/v2/daily/names/name-day-api'
+import { READING as READING_STRINGS } from '../../web/src/v2/reading/strings'
+import ar from '../../web/src/i18n/ar'
+import en from '../../web/src/i18n/en'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const PUBLIC = path.join(ROOT, 'site/public')
@@ -39,23 +44,33 @@ describe('the live date card on the site', () => {
       const want = sel === '.day-date' ? [...(app.get('.day-date, .dc-card') ?? []), ...(app.get('.day-date') ?? [])] : app.get(sel)
       expect(decls, sel).toEqual(want)
     }
-    // The sky's layers: the app's sky.css itself, imported, not copied.
+    // The name card's: from name-day.css and app.css, the same way.
+    const nd = rules(read('web/src/v2/daily/names/name-day.css'))
+    const appCss = rules(read('web/src/styles/app.css'))
+    const block = site.slice(site.indexOf('/* ── From web/src/v2/daily/names/name-day.css'), site.indexOf('/* ── From web/src/v2/home/home.css ── */'))
+    const named = rules(block)
+    expect([...named.keys()].sort()).toEqual(['.badge', '.nd-ayah', '.nd-meaning', '.nd-part', '.nd-ref', '.section-label', '.translation'])
+    for (const [sel, decls] of named) expect(decls, sel).toEqual((sel.startsWith('.nd-') ? nd : appCss).get(sel))
+    // The sky's layers and the name card: the app's sky.css and name-card.css themselves, imported, not copied.
     expect(site).toMatch(/^@import '\.\.\/\.\.\/web\/src\/v2\/home\/sky\.css';$/m)
+    expect(site).toMatch(/^@import '\.\.\/\.\.\/web\/src\/v2\/daily\/names\/name-card\.css';$/m)
   })
 
   it('the built files are there, small, and load only this site’s files', () => {
     const js = fs.readFileSync(path.join(PUBLIC, 'assets/live.js'), 'utf8')
     const css = fs.readFileSync(path.join(PUBLIC, 'assets/live.css'), 'utf8')
-    expect(js.length).toBeLessThan(80_000)
-    expect(css.length).toBeLessThan(20_000)
+    expect(js.length).toBeLessThan(100_000)
+    expect(css.length).toBeLessThan(30_000)
     // No React and no interface languages in the bundle (stubs/).
     expect(js).not.toMatch(/react\.production|__SECRET_INTERNALS|useSyncExternalStore\(/)
     for (const [, u] of css.matchAll(/url\(([^)]+)\)/g)) expect(fs.existsSync(path.join(PUBLIC, u.replace(/['"]/g, ''))), u).toBe(true)
     expect(css).not.toMatch(/https?:/)
     // The one request it makes: next's /api/config/hijri, the global Hijri offset the app reads (CSP connect-src). (Other
     // addresses in the bundle are data: data/calendar-events.json's fatwa links, never fetched.)
-    expect([...js.matchAll(/fetch\(/g)].length).toBe(1)
-    expect(js).toMatch(/fetch\(`\$\{\w+\}\/api\/config\/hijri`/)
+    // The requests: next's /api/config/hijri (the date card), and /api/names/day, /api/config/hijri and /api/passage (the
+    // name card), through one helper.
+    expect([...js.matchAll(/\bfetch\(/g)].length).toBe(2)
+    for (const p of ['/api/config/hijri', '/api/names/day?day=', '/api/passage/']) expect(js).toContain(p)
     expect(js).toContain('`https://i-muslim-next.alkhammashtalal.workers.dev`')
     expect(fs.existsSync(path.join(PUBLIC, 'assets/live.js.map'))).toBe(false)
   })
@@ -98,5 +113,13 @@ describe('the live date card on the site', () => {
     expect(s.next).toBeGreaterThan(Date.parse('2026-11-02T16:00:00+03:00'))
     expect(s.next).toBeLessThan(Date.parse('2026-11-02T18:00:00+03:00'))
     expect(s.light).toMatchObject({ k: 1, q: 0 })
+  })
+
+  it('the name card’s own lines are the app’s strings, and its day is the app’s Riyadh day', () => {
+    for (const [lang, t] of [['ar', ar], ['en', en]] as const) {
+      const r = READING_STRINGS[lang]
+      expect(READING[lang]).toEqual({ makki: r.makki, madani: r.madani, srcMushaf: r.srcMushaf, srcKsu: r.srcKsu, englishMeaning: t.englishMeaning })
+    }
+    for (const t of [0, Date.parse('2026-11-01T20:59:00Z'), Date.parse('2026-11-01T21:00:00Z')]) expect(riyadhDate(t)).toBe(appRiyadhDate(t))
   })
 })

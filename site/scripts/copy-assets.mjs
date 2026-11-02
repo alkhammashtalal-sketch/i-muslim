@@ -30,6 +30,12 @@ export const COPIES = [
   ['web/public/art/sky-gold-mask.png', 'art/sky-gold-mask.png'],
   ['web/node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2', 'fonts/amiri-arabic-700-normal.woff2'],
   ['web/node_modules/@fontsource/amiri/LICENSE', 'fonts/LICENSE-amiri.txt'],
+  // The live «اسم الله لليوم» (add-on 0072-add89 §2): the name card's paper, sky and shamsa at the app's /art/ paths,
+  // and Amiri Regular for its ayah and quotes; loaded only when the card is built near the screen.
+  ['web/public/art/paper.png', 'art/paper.png'],
+  ['web/public/art/sky-lapis.png', 'art/sky-lapis.png'],
+  ['web/public/art/medallion.png', 'art/medallion.png'],
+  ['web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2', 'fonts/amiri-arabic-400-normal.woff2'],
 ]
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

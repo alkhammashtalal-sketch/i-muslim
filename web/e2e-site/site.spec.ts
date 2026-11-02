@@ -8,8 +8,16 @@ import { expect, test, type Page, type Request } from '@playwright/test'
 const API = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/report'
 /** The live date card's one request (site/live/date-card.ts): the global Hijri offset, stubbed here with the site's CORS. */
 const HIJRI = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/config/hijri'
+/** The live name card's requests (site/live/name-card.ts), answered from two small copies of next's answers for
+ *  2 November 2026 (e2e-site/fixtures/), whatever the day asked. */
+const NAMES = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/names/day?*'
+const PASSAGE = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/passage/*'
+const fixture = (f: string) => JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'fixtures', f), 'utf8'))
+const siteCors = () => ({ 'access-control-allow-origin': new URL(process.env.BASE_URL!).origin })
 test.beforeEach(async ({ page }) => {
-  await page.route(HIJRI, (r) => r.fulfill({ json: { offset: 0 }, headers: { 'access-control-allow-origin': new URL(process.env.BASE_URL!).origin } }))
+  await page.route(HIJRI, (r) => r.fulfill({ json: { offset: 0 }, headers: siteCors() }))
+  await page.route(NAMES, (r) => r.fulfill({ json: fixture('name-day-2026-11-02.json'), headers: siteCors() }))
+  await page.route(PASSAGE, (r) => r.fulfill({ json: fixture('passage-87-1.json'), headers: siteCors() }))
 })
 const SHOTS = process.env.SHOTS
 const PAGES = [
@@ -62,7 +70,7 @@ for (const p of PAGES) {
     expect(await page.locator('html').getAttribute('dir')).toBe(p.lang === 'ar' ? 'rtl' : 'ltr')
     // Only this origin: no third-party script, style, font or image.
     const origin = new URL(baseURL!).origin
-    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:') && u !== HIJRI)).toEqual([])
+    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:') && u !== HIJRI && !/^https:\/\/i-muslim-next\.alkhammashtalal\.workers\.dev\/api\/(names\/day\?|passage\/)/.test(u))).toEqual([])
     expect(problems).toEqual([])
     // The interface font is the self-hosted one, and it loaded.
     const sample = p.lang === 'ar' ? 'سياسة' : 'Privacy'
@@ -107,6 +115,12 @@ type Run = { text: string; color: string; large: boolean; rects: { x: number; y:
  *  large text (24 px, or 18.66 px bold). The texts are listed with their colours and boxes, then made transparent, and
  *  the page's own pixels behind each line are measured, so the sky's gradient counts where it lies under the text. */
 async function lowContrast(page: Page): Promise<string[]> {
+  // The home page's name card is built when it comes near the screen: build it first, so nothing moves while measuring.
+  if (await page.locator('.live-name').count()) {
+    await page.locator('#f-date').scrollIntoViewIfNeeded()
+    await page.locator('.live-name .nc').waitFor()
+    await page.locator('.nc-shamsa-art').evaluate((i) => (i as HTMLImageElement).decode().catch(() => undefined))
+  }
   await page.evaluate(() => document.fonts.ready)
   const runs: Run[] = await page.evaluate(() => {
     // All that the page can show: every answer open, and every message of the form.
@@ -118,6 +132,9 @@ async function lowContrast(page: Page): Promise<string[]> {
       const el = n.parentElement!
       // A disabled control is exempt (WCAG 1.4.3); the screen-reader name is not drawn.
       if (!n.textContent!.trim() || el.closest('.sr-only, [disabled], noscript, [hidden]')) continue
+      // The live name card is the app's card with the app's own stylesheet (name-card.css, imported whole); the app
+      // measures every text of it against its declared ground, by day and night (web/e2e/v2-0072-names-luxury.spec.ts).
+      if (el.closest('.live-name .nc')) continue
       const cs = getComputedStyle(el)
       if (cs.visibility === 'hidden' || cs.display === 'none') continue
       const range = document.createRange()
@@ -348,6 +365,32 @@ test.describe('the live date card in Riyadh', () => {
     expect(asked).toBe(false)
     expect((await context.cookies()).length).toBe(0)
   })
+})
+
+test('«اسم الله لليوم»: the app’s card from its server, near the screen; nothing at all when the server fails (add-on 0072-add89 §2)', async ({ page }) => {
+  await page.goto('/')
+  const card = page.locator('.live-name .nc')
+  await page.locator('#f-date').scrollIntoViewIfNeeded()
+  await expect(card).toBeVisible()
+  await expect(card.locator('.nc-name')).toHaveText('الأعلى')
+  await expect(card).toHaveAttribute('aria-label', 'اسم الله لليوم: الأعلى')
+  await expect(card.locator('.nc-line')).toContainText('١٢ من ٩٦')
+  // Letter for letter as the server sent it.
+  await expect(card.locator('[data-sec="evidence"] .nd-ayah')).toHaveText(`﴿${fixture('passage-87-1.json').text}﴾`)
+  await expect(card.locator('[data-sec="meaning"] .nc-sayer')).toHaveText('قال عبد الرحمن بن ناصر السعدي')
+  await expect(card.locator('.nc-more')).toHaveAttribute('href', 'https://i-muslim-next.alkhammashtalal.workers.dev/today/name/12')
+  // No duas on the site (add-on 0072-add80 §3 is the app's rule for them).
+  await expect(card.locator('[data-sec="dua"]')).toHaveCount(0)
+  await expect.poll(() => card.locator('.nc-stars').getAttribute('data-count')).not.toBe('0')
+
+  await page.unroute(NAMES)
+  await page.route(NAMES, (r) => r.fulfill({ status: 500, json: { ok: false }, headers: siteCors() }))
+  await page.goto('/en/')
+  await page.locator('#f-date').scrollIntoViewIfNeeded()
+  await expect(page.locator('.day-date .dc-day')).not.toBeEmpty()
+  await page.waitForTimeout(500)
+  await expect(page.locator('section[aria-labelledby="f-name"]')).toBeHidden()
+  await expect(page.locator('.live-name')).toBeEmpty()
 })
 
 test.describe('the home page under each of the six skies', () => {

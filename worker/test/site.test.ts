@@ -274,8 +274,9 @@ describe('the pages', () => {
   it('the mark is the app icon alone, and the name is set in IBM Plex Sans Arabic (reply 0037 §4.3); Amiri only for the live card’s day, as in the app (add-on 0072-add89 §1)', () => {
     const css = read('assets/site.css')
     expect(css).not.toMatch(/amiri/i)
-    // The one Amiri file: the Arabic Bold the app draws the shamsa's day with, in the live card's stylesheet alone.
-    expect(fs.readdirSync(path.join(PUBLIC, 'fonts')).filter((f) => /amiri/i.test(f)).sort()).toEqual(['LICENSE-amiri.txt', 'amiri-arabic-700-normal.woff2'])
+    // Amiri only in the live cards' stylesheet: the Arabic Bold of the shamsa's day and the name, and the Regular of the name
+    // card's ayah and quotes, the files the app self-hosts.
+    expect(fs.readdirSync(path.join(PUBLIC, 'fonts')).filter((f) => /amiri/i.test(f)).sort()).toEqual(['LICENSE-amiri.txt', 'amiri-arabic-400-normal.woff2', 'amiri-arabic-700-normal.woff2'])
     expect(read('assets/live.css')).toMatch(/\.dc-day\{[^}]*font-family:var\(--font-text\)/)
     const rule = (sel: string) => css.match(new RegExp(`(?:^|\\n)${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))![1]
     for (const sel of ['.wordmark', '.hero .name']) {
