@@ -398,11 +398,9 @@ describe('the evidence names its subject (add-on 0072-add80 §3)', () => {
     nameDay: { id: '64673', why: 'the general hadith of the 99 Names under «اسم الله لليوم»' },
   }
   // Known failures, to be fixed: the test fails once they are fixed, so the line is removed with the fix.
-  const REMINDER_KNOWN: Record<string, { id: string; topic: string[]; pending: string }> = {
-    // add80 §1: Friday's 65928 «مَنْ صَلَّى عَلَيَّ وَاحِدَةً…» is not about Friday, and al-Kahf has no evidence;
-    // pending Abu Dawud 1047 and the Kahf hadith of add80 §1.
-    friday: { id: '65928', topic: ['الجمعة'], pending: 'add-on 0072-add80 §1' },
-  }
+  // Friday's 65928 was the one, until add-on 0072-add87 took it out (cfa6f30): Friday's line stands alone, with no
+  // hadith, until Abu Dawud 1047 of add-on 0072-add80 §1 comes.
+  const REMINDER_KNOWN: Record<string, { id: string; topic: string[]; pending: string }> = {}
 
   it('every reminder is listed once: by its topic, as an approved exception, or as a known failure', () => {
     const keys = Object.keys(reminders.hadiths).sort()
