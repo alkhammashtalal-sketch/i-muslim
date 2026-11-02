@@ -56,17 +56,19 @@ test('ar: the quoted texts first, letter for letter, then the readings under the
   expect(body.entry.name).toBe('الصمد')
   await expect(card.locator('.nd-name')).toHaveText('الصمد')
   await expect(page.locator('.dt-head h1')).toHaveText('اسم من أسماء الله')
-  // The evidence (al-Ikhlas 2), the dua (al-Qasas 24), and the tafsir by al-Saʿdi and Ibn Kathir (since add-on 0072-add11
-  // §1 in that order, the tafsir last and folded).
+  // The evidence (al-Ikhlas 2), the dua that names the name (HadeethEnc 5486, «…الأحد الصمد», add-on 0072-add79 §2),
+  // and the tafsir by al-Saʿdi and Ibn Kathir (since add-on 0072-add11 §1 in that order, the tafsir last and folded).
   const parts = card.locator('[data-testid="name-day-quoted"] .nd-part')
   await expect(parts.first()).toHaveAttribute('data-id', 'quran:112:2')
   await expect(card.locator('[data-part="tafsir"][data-key="saadi"]')).toBeVisible()
   await expect(card.locator('[data-part="tafsir"][data-key="katheer"]')).toBeVisible()
-  await expect(card.locator('.nd-part[data-part="ayah"]').last()).toHaveAttribute('data-id', 'quran:28:24')
-  for (const id of ['quran:112:2', 'quran:28:24']) {
-    const p = (await (await request.get(`/api/passage/${id}`)).json()) as { text: string }
-    expect(ayahText((await card.locator(`.nd-part[data-id="${id}"] .nd-ayah`).textContent()) ?? '')).toBe(p.text.trimEnd())
-  }
+  await expect(card.locator('.nd-part[data-part="ayah"]')).toHaveCount(1)
+  const p = (await (await request.get('/api/passage/quran:112:2')).json()) as { text: string }
+  expect(ayahText((await card.locator('.nd-part[data-id="quran:112:2"] .nd-ayah').textContent()) ?? '')).toBe(p.text.trimEnd())
+  const dua = card.locator('[data-sec="dua"] .nd-part[data-part="hadith"]')
+  await expect(dua).toHaveAttribute('data-id', '5486')
+  const h = (await (await request.get('/api/adhkar/hadith/5486?lang=ar')).json()) as { text: string }
+  await expect(dua.locator('.tool-text p')).toHaveText(h.text)
   const katheer = (await (await request.get('/api/passage/quran:112:2?with=katheer')).json()) as { tafsir: { key: string; paragraphs: string[] }[] }
   await expect(card.locator('[data-part="tafsir"][data-key="katheer"] .nd-tafsir').first()).toHaveText(katheer.tafsir.find((t) => t.key === 'katheer')!.paragraphs[0])
   // Ibn Kathir folded whole under his name (twelve paragraphs on al-Ikhlas 2), as al-Saʿdi.
@@ -100,14 +102,13 @@ test('ar: the route sends no readings (the switch off): the quoted texts alone',
   await expect(card).not.toContainText(HEADING)
 })
 
-test('ar: an entry with no HadeethEnc hadith as evidence shows its Quranic evidence alone (الحكم)', async ({ page }) => {
+test('ar: الحكم, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): no quoted text, no tafsir', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 84)
-  expect(body.entry).toMatchObject({ name: 'الحكم', quranOnly: true })
-  await expect(card.locator('.nd-part[data-part="hadith"]')).toHaveCount(0)
-  await expect(card.locator('.nd-part[data-part="ayah"]')).toHaveCount(1)
-  await expect(card.locator('.nd-part[data-part="ayah"]')).toHaveAttribute('data-id', 'quran:7:89')
-  await expect(card.locator('.nd-part[data-part="ayah"] .nd-label')).toHaveText('دعاء من القرآن')
-  await expect(card.locator('[data-part="tafsir"][data-key="saadi"]')).toBeVisible()
+  expect(body.entry).toMatchObject({ name: 'الحكم', quranOnly: true, duas: [], tafsirOf: null })
+  // al-Aʿraf 89 was a dua by another name: hidden with its tafsir; the readings stay.
+  await expect(card.locator('.nd-part')).toHaveCount(0)
+  await expect(card.locator('[data-part="tafsir"]')).toHaveCount(0)
+  await expect(card.getByTestId('name-day-readings')).toBeVisible()
   await shoot(page, card, 'app-ar-390-quran-only.png')
 })
 

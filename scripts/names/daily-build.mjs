@@ -36,6 +36,7 @@ import path from 'node:path'
 import readline from 'node:readline'
 import { EDITS } from './add5-edits.mjs'
 import { DISPUTE_LINE, EDITS as EDITS7, EVIDENCE } from './add7-edits.mjs'
+import { apply79, NO_QUOTE } from './add79-duas.mjs'
 import { findForbidden } from './forbidden.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -380,8 +381,8 @@ const entries = main.map((b) => {
   }
   if (b.n === 83 && (ed.easy + ed.meaning + ed.deep.join(' ')).split('خلاف').length !== 2) fail('add7 §1: the dispute over الجواد is one line, Talal’s words')
   if (b.n === 83 && !ed.deep.join(' ').includes(DISPUTE_LINE)) fail('add7 §1: the line on الجواد is not in its readings')
-  if (!c.ayah && !c.hadith && !c.meaningAyah && !duas.length) fail(`entry ${b.n} «${b.name}» has nothing matched to show`)
-  return {
+  // Add-ons 0072-add79 §2 and 0072-add80 §2: the duas and the tafsir by the rule that a text names its subject.
+  const e79 = apply79({
     n: b.n,
     name: b.name,
     ayah: c.ayah ?? null,
@@ -391,7 +392,11 @@ const entries = main.map((b) => {
     quranOnly,
     tafsirOf,
     readings,
-  }
+  })
+  for (const d of e79.duas) (d.kind === 'ayah' ? ayahIds : hadithIds).add(d.id)
+  if (e79.ayah) ayahIds.add(e79.ayah)
+  if (!e79.ayah && !c.hadith && !c.meaningAyah && !e79.duas.length && !NO_QUOTE.includes(b.n)) fail(`entry ${b.n} «${b.name}» has nothing matched to show`)
+  return e79
 })
 // Add-on 0072-add1: the appendix («أسماء مضافة أو مختلف في عدّها»), not in the daily rotation: each entry's name and
 // its «تنبيه الملحق», by the same rules as the readings (the edits, the links of what is cited by number, the
@@ -435,7 +440,7 @@ for (const id of hadithIds) if (!['1', '2', '3'].includes(tierOf.get(id))) fail(
 
 const out = {
   _about:
-    'The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. A dua with `praise` is one the file lists as a praise («ثناء قرآني»). `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.',
+    'The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. Add-ons 0072-add79 §2 and 0072-add80 §2 (scripts/names/add79-duas.mjs): every dua contains the name itself, a prophetic dua of HadeethEnc first, then a Quranic dua or praise (`praise`), else none and the card hides the slide; the tafsir only of an ayah that contains the name. `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.',
   rule: `One entry a day for everyone, by the Riyadh date: (days from ${EPOCH} to that date) mod ${entries.length}, never negative. Entry 1 on ${EPOCH}; after the last entry the list starts again (reply 0068 question (b) is open: the card repeats until Talal decides).`,
   epoch: EPOCH,
   count: entries.length,

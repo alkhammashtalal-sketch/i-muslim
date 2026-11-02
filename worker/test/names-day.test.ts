@@ -10,6 +10,7 @@ import { EDITS } from '../../scripts/names/add5-edits.mjs'
 import { DISPUTE_LINE, EDITS as EDITS7, EVIDENCE, SENSE_WORDS } from '../../scripts/names/add7-edits.mjs'
 import KEPT from '../../scripts/names/add7-names.json'
 import { findForbidden } from '../../scripts/names/forbidden.mjs'
+import { NO_QUOTE } from '../../scripts/names/add79-duas.mjs'
 import data from '../../data/names-daily.json'
 import { quoteMatch } from '../src/hadith-grade'
 import type { Env } from '../src/index'
@@ -48,7 +49,7 @@ describe('GET /api/names/day', () => {
     expect(r.body.day).toBe('2026-10-22')
     expect(r.body.index).toBe(0)
     expect(r.body.count).toBe(96)
-    expect(r.body.entry).toEqual({ n: 1, name: 'الصمد', ayah: 'quran:112:2', hadith: null, meaningAyah: null, duas: [{ kind: 'ayah', id: 'quran:28:24' }], quranOnly: false, tafsirOf: 'quran:112:2' })
+    expect(r.body.entry).toEqual({ n: 1, name: 'الصمد', ayah: 'quran:112:2', hadith: null, meaningAyah: null, duas: [{ kind: 'hadith', id: '5486' }], quranOnly: false, tafsirOf: 'quran:112:2' })
   })
 
   it('switch off (absent, or anything but "on"): no readings', async () => {
@@ -231,11 +232,14 @@ describe('data/names-daily.json', () => {
     expect(four.map((e) => e.name)).toEqual(FOUR)
     for (const e of four) {
       expect(e.hadith, e.name).toBeNull()
-      expect(e.duas.every((d) => d.kind === 'ayah'), e.name).toBe(true)
-      expect(e.tafsirOf, e.name).not.toBeNull()
+      // Add-ons 0072-add79 §2 and 0072-add80 §2: their dua and its tafsir named another name (آل عمران 8، الأعراف 89،
+      // القصص 24), so both are hidden (worker/test/names-card-0072.test.ts). Add-on 0072-add96 §3: الحكم alone has an
+      // evidence since, al-Anʿam 114, with its tafsir.
+      expect(e.duas, e.name).toEqual([])
+      if (e.name === 'الحكم') expect(e).toMatchObject({ ayah: 'quran:6:114', tafsirOf: 'quran:6:114' })
+      else expect(e.tafsirOf, e.name).toBeNull()
     }
-    // al-Jawad's ayah is the one the file gives for the meaning; the others' is their Quranic dua.
-    expect(four.map((e) => e.tafsirOf)).toEqual(['quran:3:8', 'quran:7:89', 'quran:28:24', 'quran:3:8'])
+    // al-Jawad keeps the ayah the file gives for the meaning, shown as such.
     expect(entries.find((e) => e.name === 'الجواد')!.meaningAyah).toBe('quran:3:8')
   })
 
@@ -280,19 +284,20 @@ describe('data/names-daily.json', () => {
     expect(all).not.toMatch(/القولين|لا تثبت|أهل الحديث|مختلف في صحته/)
   })
 
-  it('the praises and the meaning ayah the reviewed file lists (since f28e841): al-Fatiha 2, called a praise', () => {
-    const PRAISE = ['الحميد', 'الخالق', 'الخلاق', 'العلي', 'الكبير', 'المتعال', 'المجيد', 'المصور']
+  it('the praises (add-on 0072-add79 §2: a Quranic praise that contains the name), and the meaning ayah of الرب', () => {
+    // al-Fatiha 2, the file's praise for eight names, contains none of them: it is gone (0072-add79 §2).
+    const PRAISE: Record<string, string> = { الشكور: 'quran:35:34', الرقيب: 'quran:5:117', الشهيد: 'quran:5:117' }
     for (const e of entries) {
       const p = e.duas.filter((d) => 'praise' in d && d.praise)
-      if (PRAISE.includes(e.name)) expect(p, e.name).toEqual([{ kind: 'ayah', id: 'quran:1:2', praise: true }])
+      if (PRAISE[e.name]) expect(p, e.name).toEqual([{ kind: 'ayah', id: PRAISE[e.name], praise: true }])
       else expect(p, e.name).toEqual([])
     }
     const rabb = entries.find((e) => e.name === 'الرب')!
     expect(rabb).toMatchObject({ hadith: '10922', meaningAyah: 'quran:1:2', tafsirOf: 'quran:1:2' })
   })
 
-  it('every entry shows a quoted text: an ayah or a hadith', () => {
-    for (const e of entries) expect(!!(e.ayah || e.hadith || e.meaningAyah || e.duas.length), e.name).toBe(true)
+  it('every entry shows a quoted text: an ayah or a hadith, but the three of add-on 0072-add79 §2 (readings alone)', () => {
+    for (const e of entries) expect(!!(e.ayah || e.hadith || e.meaningAyah || e.duas.length), e.name).toBe(!NO_QUOTE.includes(e.n))
   })
 
   it.skipIf(!fs.existsSync(QURAN))('every ayah id is in quran.jsonl', () => {

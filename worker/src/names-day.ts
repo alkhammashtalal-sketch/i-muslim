@@ -27,7 +27,8 @@ import type { Env } from './index'
 import { json } from './reader'
 import { riyadhDay } from './lib/keys'
 
-/** `praise`: a dua the names file lists as a praise («ثناء قرآني», al-Fatiha 2). */
+/** A dua that contains the name itself (add-ons 0072-add79 §2: a HadeethEnc dua first, else a Quranic one, else none,
+ *  scripts/names/add79-duas.mjs); `praise`: a Quranic praise of it, not a dua. */
 export type NameDua = { kind: 'ayah' | 'hadith'; id: string; praise?: boolean }
 /** Arabic text; a citation by number in it is {{its words|quran:s:a}} or {{its words|hadith:id}} (add-on 0071-add5 §2). */
 export type NameReadings = { meaning: string; easy: string; deep: string[] }
@@ -40,7 +41,7 @@ export type NameEntry = {
   duas: NameDua[]
   /** No HadeethEnc hadith as evidence (add-on 0071-add2 §2): the Quranic evidence alone. */
   quranOnly: boolean
-  /** The one ayah whose tafsir the card shows. */
+  /** The one ayah whose tafsir the card shows, only one that contains the name (add-on 0072-add80 §2). */
   tafsirOf: string | null
 }
 type Stored = NameEntry & { readings: NameReadings }
