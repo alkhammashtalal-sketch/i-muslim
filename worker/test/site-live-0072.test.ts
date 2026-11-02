@@ -64,7 +64,7 @@ describe('the live date card on the site', () => {
     // What a phone loads before scrolling: the page, its two stylesheets and script (sent compressed, as Cloudflare
     // sends text), the icon, the QR code, the painting, the two masks, the interface fonts it uses (Arabic: 400, 600,
     // 700) and the shamsa's Amiri (already compressed formats, counted whole). 1.5 MB = 1,500,000 bytes here.
-    const files = ['index.html', 'assets/site.css', 'assets/live.css', 'assets/live.js', 'assets/icon-192.png', 'assets/qr-app-store.svg', 'art/card-date-B4.webp', 'art/sky-lapis-mask.png', 'art/sky-gold-mask.png', 'fonts/amiri-arabic-700-normal.woff2', ...['400', '600', '700'].map((w) => `fonts/ibm-plex-sans-arabic-arabic-${w}-normal.woff2`)]
+    const files = ['index.html', 'assets/site.css', 'assets/live.css', 'assets/live.js', 'assets/icon-192.png', 'assets/qr-get.svg', 'art/card-date-B4.webp', 'art/sky-lapis-mask.png', 'art/sky-gold-mask.png', 'fonts/amiri-arabic-700-normal.woff2', ...['400', '600', '700'].map((w) => `fonts/ibm-plex-sans-arabic-arabic-${w}-normal.woff2`)]
     const wire = (f: string) => (/\.(html|css|js|svg)$/.test(f) ? zlib.gzipSync(fs.readFileSync(path.join(PUBLIC, f)), { level: 6 }).length : fs.statSync(path.join(PUBLIC, f)).size)
     const total = files.reduce((n, f) => n + wire(f), 0)
     expect(total).toBeLessThan(1_500_000)
