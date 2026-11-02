@@ -16,6 +16,9 @@ export type AlertText = {
   /** «بعد الشروق بـ{n} دقيقة» */
   morningWhen: string
   eveningWhen: string
+  /** The alert before the five prayers (add-on 0072-add68 §3): the switch, and «قبل كل صلاة من الخمس بـ{n} دقيقة». */
+  pre: string
+  preWhen: string
   minutes: string
   denied: string
   noPlace: string
@@ -66,6 +69,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'تذكير أذكار المساء',
     morningWhen: 'بعد الشروق بـ{n} دقيقة',
     eveningWhen: 'بعد العصر بـ{n} دقيقة',
+    pre: 'تنبيه قبل الصلاة',
+    preWhen: 'قبل كل صلاة من الخمس بـ{n} دقيقة',
     minutes: '{n} د',
     denied: 'التنبيهات موقوفة لهذا التطبيق في إعدادات الجهاز',
     noPlace: 'اختر مدينتك أولًا من مواقيت الصلاة',
@@ -105,6 +110,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'Evening adhkar reminder',
     morningWhen: '{n} minutes after sunrise',
     eveningWhen: '{n} minutes after Asr',
+    pre: 'Alert before prayer',
+    preWhen: '{n} minutes before each of the five prayers',
     minutes: '{n} min',
     denied: 'Notifications are off for this app in the device settings',
     noPlace: 'Choose your city first in the prayer times',
@@ -144,6 +151,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'شام کے اذکار کی یاد دہانی',
     morningWhen: 'طلوعِ آفتاب کے {n} منٹ بعد',
     eveningWhen: 'عصر کے {n} منٹ بعد',
+    pre: 'نماز سے پہلے اطلاع',
+    preWhen: 'پانچوں نمازوں میں سے ہر ایک سے {n} منٹ پہلے',
     minutes: '{n} منٹ',
     denied: 'آلے کی ترتیبات میں اس ایپ کی اطلاعات بند ہیں',
     noPlace: 'پہلے اوقاتِ نماز میں اپنا شہر منتخب کریں',
@@ -183,6 +192,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'Pengingat zikir petang',
     morningWhen: '{n} menit setelah matahari terbit',
     eveningWhen: '{n} menit setelah Asar',
+    pre: 'Pengingat sebelum salat',
+    preWhen: '{n} menit sebelum setiap salat lima waktu',
     minutes: '{n} mnt',
     denied: 'Pemberitahuan aplikasi ini mati di pengaturan perangkat',
     noPlace: 'Pilih kotamu dulu di waktu salat',
@@ -222,6 +233,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'Peringatan zikir petang',
     morningWhen: '{n} minit selepas matahari terbit',
     eveningWhen: '{n} minit selepas Asar',
+    pre: 'Peringatan sebelum solat',
+    preWhen: '{n} minit sebelum setiap solat lima waktu',
     minutes: '{n} min',
     denied: 'Pemberitahuan aplikasi ini dimatikan dalam tetapan peranti',
     noPlace: 'Pilih bandar anda dahulu dalam waktu solat',
@@ -261,6 +274,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'Akşam zikirleri hatırlatıcısı',
     morningWhen: 'Güneş doğduktan {n} dakika sonra',
     eveningWhen: 'İkindiden {n} dakika sonra',
+    pre: 'Namazdan önce bildirim',
+    preWhen: 'Beş vakit namazın her birinden {n} dakika önce',
     minutes: '{n} dk',
     denied: 'Bu uygulamanın bildirimleri cihaz ayarlarında kapalı',
     noPlace: 'Önce namaz vakitlerinden şehrini seç',
@@ -300,6 +315,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'Rappel des adhkar du soir',
     morningWhen: '{n} minutes après le lever du soleil',
     eveningWhen: '{n} minutes après Asr',
+    pre: 'Alerte avant la prière',
+    preWhen: '{n} minutes avant chacune des cinq prières',
     minutes: '{n} min',
     denied: 'Les notifications de cette app sont désactivées dans les réglages de l’appareil',
     noPlace: 'Choisis d’abord ta ville dans les heures de prière',
@@ -339,6 +356,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'Recordatorio de los adhkar de la tarde',
     morningWhen: '{n} minutos después de la salida del sol',
     eveningWhen: '{n} minutos después de Asr',
+    pre: 'Aviso antes de la oración',
+    preWhen: '{n} minutos antes de cada una de las cinco oraciones',
     minutes: '{n} min',
     denied: 'Las notificaciones de esta app están desactivadas en los ajustes del dispositivo',
     noPlace: 'Elige primero tu ciudad en los horarios de oración',
@@ -378,6 +397,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'সন্ধ্যার জিকিরের অনুস্মারক',
     morningWhen: 'সূর্যোদয়ের {n} মিনিট পরে',
     eveningWhen: 'আসরের {n} মিনিট পরে',
+    pre: 'নামাজের আগে সতর্কতা',
+    preWhen: 'পাঁচ ওয়াক্ত নামাজের প্রতিটির {n} মিনিট আগে',
     minutes: '{n} মিনিট',
     denied: 'ডিভাইসের সেটিংসে এই অ্যাপের বিজ্ঞপ্তি বন্ধ আছে',
     noPlace: 'আগে নামাজের সময়সূচিতে আপনার শহর বেছে নিন',
@@ -417,6 +438,8 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     evening: 'शाम के अज़कार का रिमाइंडर',
     morningWhen: 'सूर्योदय के {n} मिनट बाद',
     eveningWhen: 'अस्र के {n} मिनट बाद',
+    pre: 'नमाज़ से पहले सूचना',
+    preWhen: 'पाँचों नमाज़ों में से हर एक से {n} मिनट पहले',
     minutes: '{n} मिनट',
     denied: 'डिवाइस की सेटिंग्स में इस ऐप की सूचनाएँ बंद हैं',
     noPlace: 'पहले नमाज़ के समय में अपना शहर चुनें',

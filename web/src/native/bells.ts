@@ -10,18 +10,23 @@
 // The app plans again at every launch and every return to the foreground (web/src/native/NativeDevice.tsx), so the
 // window keeps moving while the app is used. This file is pure (no Capacitor): worker/test/native-device.test.ts.
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
-import { pushMessage } from '../daily/notify-text'
+import { preMessage, pushMessage } from '../daily/notify-text'
+import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
 import { anyExtraOn, REMINDER_KINDS, remindersOfDay, type ExtraReminders, type ReminderHadiths, type ReminderKind } from './reminders'
 
 export type BellKind = 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'
 export type AdhkarKind = 'adhkarMorning' | 'adhkarEvening'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening
  *  adhkar reminders (add-on 0072-add18 §2), then the optional reminders of add-on 0072-add30 §5 (reminders.ts: Friday,
- *  al-ayyam al-bid, Monday and Thursday, the Name of the day). 13 kinds, within the id's 16 slots a day. */
-export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS]
+ *  al-ayyam al-bid, Monday and Thursday, the Name of the day), then the alerts before the five prayers (add-on
+ *  0072-add68 §3, pre-prayer.ts). 18 kinds, within the id's DAY_SLOTS a day. */
+export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS]
+/** The id's slots a day: 32 since 1.2 (16 before, when there were 13 kinds). Every plan replaces the whole pending set
+ *  (notify.ts reschedule), so the ids of an older plan never meet these. */
+export const DAY_SLOTS = 32
 /** The adhkar reminders: off by default, a quarter of an hour after sunrise and after Asr, the minutes adjustable. */
 export type AdhkarReminders = { morning: boolean; evening: boolean; morningMin: number; eveningMin: number }
 export const ADHKAR_DEFAULTS: AdhkarReminders = { morning: false, evening: false, morningMin: 15, eveningMin: 15 }
@@ -47,6 +52,8 @@ export type PlanInput = {
   adhkarTexts?: AdhkarTexts
   /** The optional reminders (add-on 0072-add30 §5, reminders.ts); none when absent. */
   extra?: ExtraReminders
+  /** The alert before each of the five prayers (add-on 0072-add68 §3, pre-prayer.ts); none when absent or off. */
+  pre?: PreAlert
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid. */
   hijriOffset?: number
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
@@ -74,7 +81,7 @@ export const addDays = (d: Ymd, k: number): Ymd => {
   return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
 }
 /** A stable id for one alert of one civil day: the same alert keeps its id from one plan to the next (fits in 32 bits). */
-export const alertId = (day: Ymd, kind: AlertKind) => dayNumber(day) * 16 + ALL_KINDS.indexOf(kind) + 1
+export const alertId = (day: Ymd, kind: AlertKind) => dayNumber(day) * DAY_SLOTS + ALL_KINDS.indexOf(kind) + 1
 
 /** The next alerts after `now`, at most `limit` (64), in time order. */
 export function planAlerts(input: PlanInput): PlannedAlert[] {
@@ -85,6 +92,8 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   const ad = input.adhkar
   if (ad?.morning && input.adhkarTexts) on.add('adhkarMorning')
   if (ad?.evening && input.adhkarTexts) on.add('adhkarEvening')
+  const pre = input.pre?.on ? preMinutes(input.pre.min) : 0
+  if (pre) for (const k of PRE_KINDS) on.add(k)
   const ex = anyExtraOn(input.extra) ? input.extra : undefined
   if ((!on.size && !ex) || !limit) return []
   const now = input.now.getTime()
@@ -96,6 +105,13 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
     const t = dayTimes(input.place, day, { method: input.method, asr: input.asr, adjust: input.adjust })
     for (const kind of ALL_KINDS) {
       if (!on.has(kind)) continue
+      if ((PRE_KINDS as readonly AlertKind[]).includes(kind)) {
+        const prayer = PRE_PRAYER[kind as PreKind]
+        const at = t[prayer].getTime() - pre * 60_000
+        if (!Number.isFinite(at) || at <= now) continue
+        out.push({ id: alertId(day, kind), at, kind, ...preMessage(input.lang, prayer, pre) })
+        continue
+      }
       const at =
         kind === 'ward'
           ? t.isha.getTime() + AFTER_ISHA_MS

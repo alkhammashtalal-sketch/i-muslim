@@ -12,12 +12,13 @@ import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
 import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
 import { ADHKAR_SPLIT } from '../v2/daily/adhkar/adhkar-model'
-import { loadAdhkarReminders, loadExtraReminders, saveAdhkarReminders, saveExtraReminders } from './alert-prefs'
+import { loadAdhkarReminders, loadExtraReminders, loadPreAlert, saveAdhkarReminders, saveExtraReminders, savePreAlert } from './alert-prefs'
 import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type SoundChoice } from './alert-sounds'
 import { prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
 import type { AdhkarReminders, AdhkarTexts } from './bells'
 import { alertQueue, applyLocal, reschedule, type AlertPrefs, type ApplyResult } from './notify'
 import type { ExtraReminders } from './reminders'
+import type { PreAlert } from './pre-prayer'
 import { platform } from './platform'
 import { WIDGET_STRINGS } from './widget-strings'
 
@@ -36,7 +37,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const timeSensitive = { on: loadTimeSensitive(), setting: await timeSensitiveSetting().catch(() => null) }
   return { place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready }, timeSensitive }
 }
-const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders()): AlertPrefs => ({ bells: push.bells, ward: push.ward, adhkar, extra })
+const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert()): AlertPrefs => ({ bells: push.bells, ward: push.ward, adhkar, extra, pre })
 
 // Taps and reschedules go through one queue (notify.ts alertQueue), so they never interleave.
 const queue = alertQueue()
@@ -56,6 +57,12 @@ export function applyAdhkarReminders(next: AdhkarReminders, lang: string): Promi
  *  when one is being turned on, as the bells do. */
 export function applyExtraReminders(next: ExtraReminders, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), next), await ctxOf(savedPlace(), lang), (p) => saveExtraReminders(p.extra ?? next)))
+}
+
+/** A tap on the alert before the prayers (add-on 0072-add68 §3): its switch or its minutes; the permission is asked
+ *  only when it is being turned on, as the bells do. */
+export function applyPreAlert(next: PreAlert, lang: string): Promise<ApplyResult> {
+  return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), next), await ctxOf(savedPlace(), lang), (p) => savePreAlert(p.pre ?? next)))
 }
 
 /** A new prayer alert sound: saved, its file made ready (the adhan from our server), and the alerts planned again. The

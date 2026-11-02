@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { num } from '../v2/daily/format'
-import { loadAdhkarReminders, loadExtraReminders } from './alert-prefs'
+import { loadAdhkarReminders, loadExtraReminders, loadPreAlert } from './alert-prefs'
 import { loadSoundPrefs, loadTimeSensitive, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { ALERT_TEXT, withN } from './alert-strings'
 import { ADHKAR_MINUTES, type AdhkarReminders } from './bells'
@@ -14,6 +14,7 @@ import { ENTRY_TEXT } from './android/alert-channels'
 import { isAndroid } from './platform'
 import { REMINDER_TEXT } from './reminder-strings'
 import { EXTRA_MINUTES, minKey, type ExtraReminders, type ReminderKind } from './reminders'
+import { PRE_MINUTES, type PreAlert } from './pre-prayer'
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -22,6 +23,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
   const [offered, setOffered] = useState<SoundChoice[]>(['system', 'calm'])
   const [ad, setAd] = useState<AdhkarReminders>(loadAdhkarReminders)
   const [ex, setEx] = useState<ExtraReminders>(loadExtraReminders)
+  const [pre, setPre] = useState<PreAlert>(loadPreAlert)
   const rt = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
   const [msg, setMsg] = useState<string | null>(null)
   // «حساس للوقت» (add-on 0072-add34 §ب5): on the iPhone once the system reports the app able to (the entitlement); on
@@ -78,6 +80,15 @@ export function AlertSettings({ lang }: { lang: Lang }) {
     const r = await d.applyExtraReminders(next, lang).catch(() => 'error' as const)
     if (r === 'ok') {
       setEx(next)
+      setMsg(null)
+    } else setMsg(r === 'denied' ? t.denied : r === 'no_place' ? t.noPlace : t.error)
+  }
+
+  const applyPre = async (next: PreAlert) => {
+    const d = await import('./device')
+    const r = await d.applyPreAlert(next, lang).catch(() => 'error' as const)
+    if (r === 'ok') {
+      setPre(next)
       setMsg(null)
     } else setMsg(r === 'denied' ? t.denied : r === 'no_place' ? t.noPlace : t.error)
   }
@@ -180,6 +191,28 @@ export function AlertSettings({ lang }: { lang: Lang }) {
           {tsOn && tsSetting === 'disabled' && <p className="v2-set-hint">{t.tsOff}</p>}
         </div>
       )}
+      <div className="v2-set-group" data-testid="alert-pre-group">
+        <div className="row">
+          <span className="row-label" id="alert-pre">
+            {t.pre}
+          </span>
+          <span className="switch-wrap">
+            <button type="button" role="switch" className="switch" aria-checked={pre.on} aria-labelledby="alert-pre" data-testid="alert-pre" onClick={() => applyPre({ ...pre, on: !pre.on })} />
+          </span>
+        </div>
+        <p className="v2-set-hint">{withN(t.preWhen, num(pre.min, lang))}</p>
+        {pre.on && (
+          <div className="row row-seg-only">
+            <div className="segmented" role="radiogroup" aria-labelledby="alert-pre">
+              {PRE_MINUTES.map((m) => (
+                <button key={m} type="button" role="radio" aria-checked={pre.min === m} data-testid={`alert-pre-${m}`} onClick={() => applyPre({ ...pre, min: m })}>
+                  {withN(t.minutes, num(m, lang))}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
       {reminder('morning')}
       {reminder('evening')}
       {extra('friday')}

@@ -10,7 +10,8 @@ import data from '../../data/reminders.json'
 import namesDaily from '../../data/names-daily.json'
 import { hijriParts } from '../../web/src/daily/hijri'
 import { dayTimes, ymdIn, type Ymd } from '../../web/src/daily/prayer'
-import { ADHKAR_DEFAULTS, alertId, ALL_KINDS, IOS_PENDING_LIMIT, KINDS, PLAN_DAYS, planAlerts, type AdhkarTexts, type PlanInput } from '../../web/src/native/bells'
+import { PRE_KINDS } from '../../web/src/native/pre-prayer'
+import { ADHKAR_DEFAULTS, alertId, ALL_KINDS, DAY_SLOTS, IOS_PENDING_LIMIT, KINDS, PLAN_DAYS, planAlerts, type AdhkarTexts, type PlanInput } from '../../web/src/native/bells'
 import { applyLocal, reschedule, toNotification, type AlertContext, type NotifyApi } from '../../web/src/native/notify'
 import { REMINDER_TEXT } from '../../web/src/native/reminder-strings'
 import {
@@ -125,10 +126,10 @@ describe('settings: off by default, minutes among the offered ones', () => {
   })
 })
 
-describe('ids: thirteen kinds within the sixteen slots a day', () => {
+describe('ids: eighteen kinds within the 32 slots a day (16 before the alerts before the prayers, add-on 0072-add68 §3)', () => {
   it('unique across kinds and days, under 2^31', () => {
-    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS])
-    expect(ALL_KINDS.length).toBeLessThanOrEqual(15)
+    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS])
+    expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS - 1)
     const ids = new Set<number>()
     for (let k = 0; k < 400; k++) for (const kind of ALL_KINDS) ids.add(alertId({ y: 2026, m: 10, d: 13 + k }, kind))
     expect(ids.size).toBe(400 * ALL_KINDS.length)

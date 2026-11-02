@@ -4,6 +4,7 @@
 import { ADHKAR_DEFAULTS, adhkarMinutes, type AdhkarReminders } from './bells'
 import { deviceStorage } from '../storage/device'
 import { readExtra, type ExtraReminders } from './reminders'
+import { readPre, type PreAlert } from './pre-prayer'
 
 const KEY = 'muslim.adhkarReminders.v1'
 
@@ -36,5 +37,22 @@ export function loadExtraReminders(): ExtraReminders {
 export function saveExtraReminders(p: ExtraReminders) {
   try {
     deviceStorage.setItem(EXTRA_KEY, JSON.stringify(p))
+  } catch {}
+}
+
+// The alert before the five prayers (add-on 0072-add68 §3, pre-prayer.ts), on the device only, off by default.
+const PRE_KEY = 'muslim.preAlert.v1'
+
+export function loadPreAlert(): PreAlert {
+  try {
+    return readPre(JSON.parse(deviceStorage.getItem(PRE_KEY) ?? '{}') as Partial<PreAlert>)
+  } catch {
+    return readPre(null)
+  }
+}
+
+export function savePreAlert(p: PreAlert) {
+  try {
+    deviceStorage.setItem(PRE_KEY, JSON.stringify(p))
   } catch {}
 }
