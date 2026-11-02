@@ -355,7 +355,7 @@ describe('what the readings cite (add-on 0071-add5 §2)', () => {
     const sitteer = entries.find((e) => e.name === 'الستير')!.readings.meaning
     expect(sitteer).not.toMatch(/2590|2441|لا يستر الله على عبد|سترتها عليك/)
     // (and, by add-on 0071-add7 §3, without Ibn Baz: the page of his grading does not open from here)
-    expect(sitteer).toBe('الستير هو الذي يستر على عباده كثيرًا من ذنوبهم وعيوبهم فلا يفضحهم، ويحب الستر. وليس الستير في قائمة ابن عثيمين، وأثبت هنا لتصحيح حديثه.')
+    expect(sitteer).toBe('الستير هو الذي يستر على عباده كثيرًا من ذنوبهم وعيوبهم فلا يفضحهم، ويحب الستر. وليس الستير في قائمة ابن عثيمين، وأُثبِت هنا لتصحيح حديثه.')
   })
 
   it('the four with no HadeethEnc hadith mention none in their readings', () => {

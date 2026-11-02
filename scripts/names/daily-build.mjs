@@ -37,6 +37,7 @@ import readline from 'node:readline'
 import { EDITS } from './add5-edits.mjs'
 import { DISPUTE_LINE, EDITS as EDITS7, EVIDENCE } from './add7-edits.mjs'
 import { apply79, NO_QUOTE } from './add79-duas.mjs'
+import { EDITS as EDITS102 } from './add102-edits.mjs'
 import { findForbidden } from './forbidden.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -286,7 +287,12 @@ const praisesOf = (b) => new Set(b.block.flatMap((l) => (l.match(/^ثناء[^:]*
 // The edits of add-ons 0071-add5 §2 (scripts/names/add5-edits.mjs, but those withdrawn by add7 §2) and 0071-add7
 // (scripts/names/add7-edits.mjs), each applied once, in that order, by the reviewed file's own paragraphs.
 const AT = { meaning: 'المعنى', easy: 'قراءة ميسرة', 'deep:0': 'قراءة أعمق [1]', 'deep:1': 'قراءة أعمق [2]', note: 'تنبيه الملحق' }
-const ALL_EDITS = [...EDITS.map((e, k) => ({ ...e, id: `add5:${k}` })), ...EDITS7.map((e, k) => ({ ...e, id: `add7:${k}` }))]
+// Add-on 0072-add102 §1: the unclear Arabic of our own readings, corrected last (scripts/names/add102-edits.mjs).
+const ALL_EDITS = [
+  ...EDITS.map((e, k) => ({ ...e, id: `add5:${k}` })),
+  ...EDITS7.map((e, k) => ({ ...e, id: `add7:${k}` })),
+  ...EDITS102.map((e, k) => ({ ...e, id: `add102:${k}` })),
+]
 const used = new Set()
 function edited(n, r) {
   const x = { meaning: r.meaning, easy: r.easy, deep: [...r.deep] }
