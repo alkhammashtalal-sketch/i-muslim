@@ -73,6 +73,8 @@ export type CardsStrings = {
   wholeLesson: string
   /** The lessons' second button. */
   makeWhole: string
+  /** A hadith's set (add-on 0072-add104 §2): the heading of HadeethEnc's explanation, «المعنى الإجمالي». */
+  hadithMeaning: string
 }
 
 export const CARDS: Record<Lang, CardsStrings> = {
@@ -122,6 +124,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'حواشي الترجمة',
     wholeLesson: 'الدرس كله',
     makeWhole: 'اصنع كروت للدرس كله',
+    hadithMeaning: 'المعنى الإجمالي',
   },
   en: {
     make: 'Make cards',
@@ -169,6 +172,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'The translation\'s footnotes',
     wholeLesson: 'The whole lesson',
     makeWhole: 'Make cards of the whole lesson',
+    hadithMeaning: 'Overall meaning',
   },
   ur: {
     make: 'کارڈ بنائیں',
@@ -216,6 +220,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'ترجمے کے حواشی',
     wholeLesson: 'پورا سبق',
     makeWhole: 'پورے سبق کے کارڈ بنائیں',
+    hadithMeaning: 'اجمالی مفہوم',
   },
   id: {
     make: 'Buat kartu',
@@ -263,6 +268,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'Catatan kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',
     makeWhole: 'Buat kartu seluruh pelajaran',
+    hadithMeaning: 'Makna umum',
   },
   ms: {
     make: 'Buat kad',
@@ -310,6 +316,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'Nota kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',
     makeWhole: 'Buat kad seluruh pelajaran',
+    hadithMeaning: 'Makna keseluruhan',
   },
   tr: {
     make: 'Kart yap',
@@ -357,6 +364,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'Çevirinin dipnotları',
     wholeLesson: 'Dersin tamamı',
     makeWhole: 'Dersin tamamından kart yap',
+    hadithMeaning: 'Genel anlam',
   },
   fr: {
     make: 'Créer des cartes',
@@ -404,6 +412,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'Notes de la traduction',
     wholeLesson: 'La leçon entière',
     makeWhole: 'Créer des cartes de toute la leçon',
+    hadithMeaning: 'Sens général',
   },
   es: {
     make: 'Crear tarjetas',
@@ -451,6 +460,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'Notas de la traducción',
     wholeLesson: 'La lección completa',
     makeWhole: 'Crear tarjetas de toda la lección',
+    hadithMeaning: 'Significado general',
   },
   bn: {
     make: 'কার্ড তৈরি করুন',
@@ -498,6 +508,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'অনুবাদের পাদটীকা',
     wholeLesson: 'পুরো পাঠ',
     makeWhole: 'পুরো পাঠের কার্ড তৈরি করুন',
+    hadithMeaning: 'সামগ্রিক অর্থ',
   },
   hi: {
     make: 'कार्ड बनाएँ',
@@ -545,6 +556,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     footnotes: 'अनुवाद के फ़ुटनोट',
     wholeLesson: 'पूरा पाठ',
     makeWhole: 'पूरे पाठ के कार्ड बनाएँ',
+    hadithMeaning: 'समग्र अर्थ',
   },
 }
 
