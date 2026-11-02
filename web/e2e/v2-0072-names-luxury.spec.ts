@@ -255,8 +255,8 @@ test.describe('the home: the card opens in place', () => {
     await expect(card.locator('[data-listen-slot="evidence"]')).toHaveAttribute('data-id', `hadith:${id}`)
   })
 
-  test('الحكم, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): its readings alone, behind «أكمل القراءة»', async ({ page }) => {
-    const card = await home(page, 'ar', { n: 84, enriched: false })
+  test('المعطي, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): its readings alone, behind «أكمل القراءة»', async ({ page }) => {
+    const card = await home(page, 'ar', { n: 93, enriched: false })
     expect(await sections(card)).toEqual([])
     await card.getByTestId('name-more').click()
     expect(await sections(card)).toEqual(['heart'])

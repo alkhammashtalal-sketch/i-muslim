@@ -102,10 +102,18 @@ test('ar: the route sends no readings (the switch off): the quoted texts alone',
   await expect(card).not.toContainText(HEADING)
 })
 
-test('ar: الحكم, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): no quoted text, no tafsir', async ({ page }) => {
+test('ar: الحكم, al-Anʿam 114 its evidence and the ayah of its tafsir (add-on 0072-add96 §3)', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 84)
-  expect(body.entry).toMatchObject({ name: 'الحكم', quranOnly: true, duas: [], tafsirOf: null })
-  // al-Aʿraf 89 was a dua by another name: hidden with its tafsir; the readings stay.
+  expect(body.entry).toMatchObject({ name: 'الحكم', quranOnly: true, ayah: 'quran:6:114', duas: [], tafsirOf: 'quran:6:114' })
+  const part = card.locator('.nd-part[data-part="ayah"]').first()
+  await expect(part).toHaveAttribute('data-id', 'quran:6:114')
+  await expect(card.getByTestId('name-day-readings')).toBeVisible()
+})
+
+test('ar: المعطي, no evidence and no dua that names it (add-ons 0072-add79 §2, 0072-add80 §2): no quoted text, no tafsir', async ({ page }) => {
+  const { card, body } = await open(page, 'ar', 93)
+  expect(body.entry).toMatchObject({ name: 'المعطي', quranOnly: true, duas: [], tafsirOf: null })
+  // al-Qasas 24 was a dua that does not name it: hidden with its tafsir; the readings stay.
   await expect(card.locator('.nd-part')).toHaveCount(0)
   await expect(card.locator('[data-part="tafsir"]')).toHaveCount(0)
   await expect(card.getByTestId('name-day-readings')).toBeVisible()
