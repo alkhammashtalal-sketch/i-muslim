@@ -29,20 +29,21 @@
       <img src="/assets/icon-192.png" width="112" height="112" alt="">
       <h1><span class="name" lang="ar" aria-hidden="true">مسلم</span><span class="sr-only">Muslim</span></h1>
       <p class="lead">Answers questions about Islam from fixed, trusted texts, and shows the original text letter for letter, with its reference and a link to it in its source.</p>
-      <!-- The Google Play button stays hidden, with no link, until the Android app is published (add-on 0072-add61 §3). -->
+      <!-- The Google Play button shows disabled, with no link, «in testing», until the Android app is published (add-on
+           0072-add81 §2.2); site/scripts/stores.mjs writes it from site/src/stores.js. -->
       <div class="stores">
         <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">Download on the App Store</a>
-        <a class="btn" data-store="google-play" hidden>Get it on Google Play</a>
+        <span class="btn" data-store="google-play" role="link" aria-disabled="true">Google Play: in testing</span>
         <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/?lang=en" rel="noopener noreferrer">Open on the web</a>
       </div>
       <p class="platforms">An app for iPhone, and a web version you open in any browser.</p>
     </section>
 
     <div class="card get">
-      <img src="/assets/qr-app-store.svg" width="132" height="132" alt="A code to scan for the app’s page on the App Store">
+      <img src="/assets/qr-get.svg" width="132" height="132" alt="A code to scan for the page to download Muslim">
       <div>
         <h2>From another screen</h2>
-        <p>Scan the code with your iPhone’s camera to open the app’s page on the App Store.</p>
+        <p>Scan the code with your phone’s camera: on an iPhone it opens the app’s page on the App Store, on other phones the download page.</p>
       </div>
     </div>
 

@@ -3,11 +3,13 @@
 //   node site/scripts/serve.mjs [port]          (default 8852; 127.0.0.1 only)
 // html_handling "auto-trailing-slash": /privacy serves privacy.html, /en/ serves en/index.html, /privacy.html and
 // /privacy/ redirect to /privacy, /en redirects to /en/. not_found_handling "404-page": the nearest 404.html, status
-// 404. The rules of public/_headers are applied (path patterns with *).
+// 404. The rules of public/_headers are applied (path patterns with *). /get runs the site's Worker code
+// (site/src/get.js, as assets.run_worker_first), with the files here as its env.ASSETS.
 import fs from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { GET_PATH, handle } from '../src/get.js'
 
 const PUBLIC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../public')
 const TYPES = {
@@ -68,6 +70,14 @@ function notFoundPage(pathname) {
   }
 }
 
+/** A file of public/ as the assets binding gives it to the Worker code (a page at its path, or the nearest 404 page). */
+function assetResponse(pathname) {
+  const r = resolve(pathname)
+  const file = r.file ?? notFoundPage(pathname)
+  if (!file) return new Response(null, { status: 404 })
+  return new Response(fs.readFileSync(file), { status: r.file ? 200 : 404, headers: { 'content-type': TYPES[path.extname(file)] ?? 'application/octet-stream' } })
+}
+
 export function createServer() {
   const rules = parseHeaders(fs.readFileSync(path.join(PUBLIC, '_headers'), 'utf8'))
   return http.createServer((req, res) => {
@@ -76,6 +86,16 @@ export function createServer() {
     for (const [re, hs] of rules) if (re.test(url.pathname)) for (const [k, v] of hs) headers[k.toLowerCase()] = v
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       res.writeHead(405, headers).end()
+      return
+    }
+    if (url.pathname === GET_PATH) {
+      const hs = Object.entries(req.headers).filter(([, v]) => typeof v === 'string')
+      const request = new Request(new URL(req.url ?? '/', 'http://localhost'), { method: req.method, headers: hs })
+      handle(request, { ASSETS: { fetch: async (r) => assetResponse(new URL(r.url).pathname) } }).then(async (answer) => {
+        const body = Buffer.from(await answer.arrayBuffer())
+        res.writeHead(answer.status, Object.fromEntries(answer.headers))
+        res.end(req.method === 'HEAD' ? undefined : body)
+      })
       return
     }
     const r = resolve(url.pathname)

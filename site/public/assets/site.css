@@ -336,8 +336,8 @@ dl.facts dd {
   font-size: 0.9375rem;
 }
 
-/* The QR code of the App Store page (add-on 0072-add61 §3): dark on its own white square, as every camera reads it,
- * on any screen. */
+/* The QR code of the stable link /get (add-on 0072-add81 §2.3; design/qr/muslim-qr-site.svg): lapis on its own ivory
+ * square with its quiet zone, as every camera reads it, on any screen. */
 .card.get {
   display: flex;
   align-items: center;
@@ -438,6 +438,15 @@ ul.shots img {
 .btn[disabled] {
   opacity: 0.45;
   cursor: not-allowed;
+}
+/* Google Play until the app is on the store (add-on 0072-add81 §2.2): the same pill with no link, a dashed border, and
+ * a light ground of its own, so its label «قيد الاختبار» stays AA wherever it lies on the sky (no opacity). */
+.btn[aria-disabled='true'] {
+  border-style: dashed;
+  border-color: var(--muted);
+  background: var(--card);
+  color: var(--muted-strong);
+  cursor: default;
 }
 .links {
   display: grid;

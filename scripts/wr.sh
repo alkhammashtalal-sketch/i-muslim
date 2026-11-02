@@ -3,7 +3,7 @@
 #   scripts/wr.sh <wrangler arguments…>        e.g. scripts/wr.sh deploy --env next
 # Reads run as they are. A command that writes is refused unless it targets env next (Worker i-muslim-next, D1
 # imuslim-next), env v11 (Worker i-muslim-v11, D1 imuslim-v11, Vectorize imuslim-v11-*; reply 0071) or the static site
-# Worker i-muslim-site (site/wrangler.jsonc). While the file FREEZE_NEXT exists at the root, every write to next is refused
+# Worker i-muslim-site (site/wrangler.jsonc: static files and the /get code alone). While the file FREEZE_NEXT exists at the root, every write to next is refused
 # too (reply 0070: next is the app's server in the store; nothing reaches it but a promotion from v11 on Talal's order). Written after 13 October, when
 # `wrangler pages project create i-muslim`, run by an agent from worker/, became a Workers deploy of worker/wrangler.jsonc's
 # top-level (frozen production) configuration under the name i-muslim (docs/incidents/2026-10-13-live-deploy.md).
@@ -89,8 +89,13 @@ CFG_NAME=""
 [ -n "$CFG_FILE" ] && CFG_NAME="$(config_name "$CFG_FILE")"
 is_site=0
 if [ "$CFG_NAME" = "$SITE_NAME" ] && [ -z "$ENV_NAME" ] && { [ -z "$NAME" ] || [ "$NAME" = "$SITE_NAME" ]; }; then
-  # The site config must be static assets only: no Worker code, no D1, no Vectorize, no triggers.
-  if ! grep -qE '"(main|d1_databases|vectorize|triggers|routes)"' "$CFG_FILE"; then is_site=1; fi
+  # The site config: static assets, plus at most the one-path Worker code of /get (add-on 0072-add40 §2, add-on 0072-add81
+  # §2), so "main" may only be "src/get.js", once. No D1, Vectorize, KV, R2, service, AI, queue, trigger, route, env,
+  # variable or other binding.
+  if ! grep -qE '"(d1_databases|vectorize|triggers|routes|kv_namespaces|r2_buckets|durable_objects|services|ai|queues|workflows|hyperdrive|analytics_engine_datasets|dispatch_namespaces|browser|env|vars|secrets_store_secrets|unsafe)"' "$CFG_FILE"; then
+    main_lines="$(grep -cE '"main"' "$CFG_FILE" || true)"
+    if [ "$main_lines" = 0 ] || { [ "$main_lines" = 1 ] && grep -qE '^[[:space:]]*"main"[[:space:]]*:[[:space:]]*"src/get\.js"[[:space:]]*,?[[:space:]]*$' "$CFG_FILE"; }; then is_site=1; fi
+  fi
 fi
 is_next=0
 if [ "$ENV_NAME" = "next" ] && { [ -z "$NAME" ] || [ "$NAME" = "$NEXT_NAME" ]; }; then is_next=1; fi

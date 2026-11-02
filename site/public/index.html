@@ -29,20 +29,21 @@
       <img src="/assets/icon-192.png" width="112" height="112" alt="">
       <h1 class="name">مسلم</h1>
       <p class="lead">يجيب عن أسئلة التعريف بالإسلام من نصوص ثابتة معتمدة، ويعرض النص الأصلي بحروفه ومرجعه ورابطه في مصدره.</p>
-      <!-- زر جوجل بلاي يبقى مخفيًا بلا رابط حتى يُنشر تطبيق أندرويد (الملحق 0072-add61 §3). -->
+      <!-- زر جوجل بلاي ظاهر معطّلًا بلا رابط، «قيد الاختبار»، حتى يُنشر تطبيق أندرويد (الملحق 0072-add81 §2.2)؛ يكتبه
+           site/scripts/stores.mjs من site/src/stores.js. -->
       <div class="stores">
         <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">حمّله من آب ستور</a>
-        <a class="btn" data-store="google-play" hidden>حمّله من جوجل بلاي</a>
+        <span class="btn" data-store="google-play" role="link" aria-disabled="true">جوجل بلاي: قيد الاختبار</span>
         <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/" rel="noopener noreferrer">افتح على الويب</a>
       </div>
       <p class="platforms">تطبيق للآيفون، ونسخة على الويب تفتحها من أي متصفح.</p>
     </section>
 
     <div class="card get">
-      <img src="/assets/qr-app-store.svg" width="132" height="132" alt="رمز يُمسح لفتح صفحة «مسلم» في آب ستور">
+      <img src="/assets/qr-get.svg" width="132" height="132" alt="رمز يُمسح لفتح صفحة تحميل «مسلم»">
       <div>
         <h2>من شاشة أخرى</h2>
-        <p>امسح الرمز بكاميرا الآيفون، فتفتح صفحة التطبيق في آب ستور.</p>
+        <p>امسح الرمز بكاميرا جوالك: في الآيفون تفتح صفحة التطبيق في آب ستور، وفي غيره صفحة التحميل.</p>
       </div>
     </div>
 

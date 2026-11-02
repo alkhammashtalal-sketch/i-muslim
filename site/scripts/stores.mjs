@@ -1,0 +1,29 @@
+// Writes the Google Play button of the four pages that carry it from site/src/stores.js (add-on 0072-add81 §2.2):
+//   node site/scripts/stores.mjs
+// Run it once after setting PLAY_STORE_URL there, the one line that flips Google Play on: the disabled
+// «جوجل بلاي: قيد الاختبار» becomes a link to the store. worker/test/site-get-0072.test.ts fails until it has run.
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { playButton } from '../src/stores.js'
+
+const PUBLIC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../public')
+export const STORE_PAGES = [
+  ['index.html', 'ar'],
+  ['en/index.html', 'en'],
+  ['get.html', 'ar'],
+  ['en/get.html', 'en'],
+]
+/** The Google Play button as any of its two shapes writes it: a link, or the disabled pill. */
+export const PLAY_TAG = /<(a|span) class="btn" data-store="google-play"[^>]*>[^<]*<\/\1>/g
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  for (const [file, lang] of STORE_PAGES) {
+    const p = path.join(PUBLIC, file)
+    const html = fs.readFileSync(p, 'utf8')
+    const n = html.match(PLAY_TAG)?.length ?? 0
+    if (n !== 1) throw new Error(`${file}: ${n} Google Play buttons, expected 1`)
+    fs.writeFileSync(p, html.replace(PLAY_TAG, playButton(lang)))
+    console.log(`${file}: ${playButton(lang)}`)
+  }
+}
