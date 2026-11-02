@@ -238,10 +238,10 @@ describe('the pages', () => {
     }
   })
 
-  it('the screens from the app: three WebP files per language, light, each with its title as alt text', () => {
+  it('the screens from the app: the five feature sections’ (add-ons 0072-add89 §3, 0072-add93) then the three of «الجديد», WebP per language, light, each with its alt text', () => {
     for (const [f, prefix] of [['index.html', ''], ['en/index.html', 'en-']] as const) {
       const imgs = read(f).match(/<img src="\/assets\/shots\/[^"]+"[^>]*>/g) ?? []
-      expect(imgs.map((t) => t.match(/src="\/assets\/shots\/([^"]+)"/)![1]), f).toEqual(['05-times', '03-ramadan', '04-cards'].map((n) => `${prefix}${n}.webp`))
+      expect(imgs.map((t) => t.match(/src="\/assets\/shots\/([^"]+)"/)![1]), f).toEqual(['06-lesson', '07-mushaf', '08-adhkar', '09-ask', '10-times', '05-times', '03-ramadan', '04-cards'].map((n) => `${prefix}${n}.webp`))
       for (const t of imgs) {
         expect(t).toMatch(/ width="600" height="1304" alt="[^"]{10,}" loading="lazy" decoding="async">$/)
         const file = fs.readFileSync(path.join(PUBLIC, t.match(/src="\/([^"]+)"/)![1]))

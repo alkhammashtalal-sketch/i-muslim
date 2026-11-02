@@ -333,7 +333,11 @@ test('the home pages: the QR code, the live B4 date card and the three screens f
     await expect(page.locator('.dc-occasion')).toHaveAttribute('href', /^https:\/\/i-muslim-next\.alkhammashtalal\.workers\.dev\/hadith\/\d+$/)
     const shots = page.locator('ul.shots img')
     await expect(shots).toHaveCount(3)
-    for (const img of await shots.all()) {
+    // The five feature sections, in add-on 0072-add93's order, each a real screen of the app.
+    await expect(page.locator('section.feature h2')).toHaveCount(7)
+    expect(await page.locator('section.feature h2').evaluateAll((hs) => hs.map((h) => h.id))).toEqual(['f-date', 'f-name', 'f-lesson', 'f-mushaf', 'f-adhkar', 'f-ask', 'f-times'])
+    await expect(page.locator('figure.feature-shot img')).toHaveCount(5)
+    for (const img of [...(await page.locator('figure.feature-shot img').all()), ...(await shots.all())]) {
       await img.scrollIntoViewIfNeeded()
       await expect.poll(() => img.evaluate((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth)).toBe(600)
     }

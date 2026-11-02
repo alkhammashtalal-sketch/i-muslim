@@ -613,3 +613,20 @@ details > div {
 .foot p {
   margin: 0 10px;
 }
+
+/* The feature sections (add-on 0072-add89 §3): one real screen of the app each, whole, at a phone's size. */
+section.feature {
+  margin: 0 0 8px;
+}
+figure.feature-shot {
+  margin: 0 auto 18px;
+  max-width: 300px;
+}
+figure.feature-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2);
+}
