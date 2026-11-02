@@ -248,3 +248,35 @@
 .cd-row[data-fits='false'] label {
   cursor: default;
 }
+
+/* The making's progress (add-on 0072-add90 §2): a thin gold bar that fills from the reading side, its percent, and
+   «إلغاء». The bar grows by transform only (no layout), within the motion limit of CLAUDE.md §11. */
+.cd-making {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+.cd-bar {
+  flex: 1 1 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line, #e6dcc6);
+  overflow: hidden;
+}
+.cd-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--gold, #c9a24a);
+  transform-origin: right;
+  transition: transform 180ms linear;
+}
+[dir='ltr'] .cd-bar-fill {
+  transform-origin: left;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cd-bar-fill {
+    transition: none;
+  }
+}

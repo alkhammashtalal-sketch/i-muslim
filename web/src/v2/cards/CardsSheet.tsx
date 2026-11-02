@@ -12,7 +12,7 @@ import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
 import { defaultChoice, MAX_CARDS, sectionFits, STYLES, type Deck, type Shape, type Style } from './model'
-import { drawCards, drawCover, layoutFor, loadFonts, measureFor, toPng } from './draw'
+import { drawCards, drawCover, layoutFor, loadFonts, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import './cards.css'
 
@@ -84,6 +84,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const [covers, setCovers] = useState<{ deck: Deck; shape: Shape; urls: Record<Style, string> } | null>(null)
   const [preview, setPreview] = useState<{ key: string; urls: string[]; scale: string[]; single: string[]; fits: string[] } | null>(null)
   const [busy, setBusy] = useState(false)
+  // The making's progress (add-on 0072-add90 §2): the share done, and the way to stop it.
+  const [made, setMade] = useState(0)
+  const stop = useRef<AbortController | null>(null)
   // No measure before the faces are loaded: a measure in a fallback face lays the cards out wrong.
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
@@ -156,21 +159,30 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     }
   }, [open, deck, fontsFor, shape, pages, s.of, s.scanHint, lang])
 
-  const files = async () => {
-    const cs = await drawCards(opts!, 1)
-    const blobs = await Promise.all(cs.map(toPng))
+  const files = async (signal: AbortSignal) => {
+    const blobs = await makeFiles(opts!, { signal, progress: (p) => {
+        setMade(p.fraction)
+        // The development server only: each stage's time, for the weights' measurement (cards-progress.md).
+        if (import.meta.env.DEV) (globalThis as { __cardsMakeMs?: unknown }).__cardsMakeMs = p.ms
+      } })
     // Two digits (20 cards at most): the files sort in the set's order.
     return blobs.map((blob, i) => ({ blob, name: `${deck!.fileBase}-${shape}-${style}-${String(i + 1).padStart(2, '0')}.png` }))
   }
   const run = async (what: 'save' | 'share') => {
     if (!opts || over || busy) return
     setBusy(true)
+    setMade(0)
+    const ctl = new AbortController()
+    stop.current = ctl
     try {
-      const f = await files()
+      const f = await files(ctl.signal)
       const r = what === 'save' ? await saveImages(f, deck!.title) : await shareImages(f, deck!.title)
       if (r === 'saved') say(s.saved)
       else if (r === 'none' && what === 'share') await saveImages(f, deck!.title)
+    } catch (e) {
+      if ((e as Error)?.name !== 'AbortError') throw e
     } finally {
+      stop.current = null
       setBusy(false)
     }
   }
@@ -204,6 +216,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const total = shown ? shown.length : pages.length
   const cur = Math.max(0, Math.min(at, total - 1))
   const nf = new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang)
+  const pct = new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang, { style: 'percent' })
   const onStripScroll = () => {
     const el = strip.current
     if (!el) return
@@ -338,6 +351,19 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {s.share}
           </button>
         </div>
+        {busy && (
+          <div className="cd-making" data-testid="cards-making">
+            <div className="cd-bar" role="progressbar" aria-label={fill(s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
+              <span className="cd-bar-fill" style={{ transform: `scaleX(${made})` }} />
+            </div>
+            <span className="rd-status" aria-hidden="true">
+              {fill(s.makingFiles, { p: pct.format(made) })}
+            </span>
+            <button type="button" className="rd-secondary" onClick={() => stop.current?.abort()} data-testid="cards-cancel">
+              {s.cancel}
+            </button>
+          </div>
+        )}
         {isNative() && <p className="rd-status">{s.instagram}</p>}
       </>
     )

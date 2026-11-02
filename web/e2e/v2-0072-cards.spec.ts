@@ -363,3 +363,52 @@ test.describe('the longest texts, in the real faces', () => {
     }
   })
 })
+
+test.describe('making the files (add-on 0072-add90 §2)', () => {
+  const open = async (page: Page) => {
+    const c = salaf.cards[0]
+    await page.goto(`/today/salaf/${c.n}/share?lang=ar&theme=light`)
+    await expect(page.getByTestId('salaf-share-image')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await page.getByTestId('salaf-cards').click()
+    return builder(page)
+  }
+
+  test('a real bar while the files are made: it only grows, ends at 100 %, and the sheet still takes a touch', async ({ page }) => {
+    await open(page)
+    // Every value the bar takes, read from the page itself as it changes.
+    await page.evaluate(() => {
+      const w = window as unknown as { __made: number[] }
+      w.__made = []
+      new MutationObserver(() => {
+        const b = document.querySelector('[data-testid="cards-making"] [role="progressbar"]')
+        if (b) w.__made.push(Number(b.getAttribute('aria-valuenow')))
+      }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-valuenow'] })
+    })
+    const got: Download[] = []
+    page.on('download', (d) => void got.push(d))
+    await page.getByTestId('cards-save').click()
+    await expect(page.getByTestId('cards-making')).toBeVisible()
+    await expect(page.getByTestId('cards-making').getByRole('progressbar')).toHaveAttribute('aria-label', /^تُصنع الملفات: /)
+    // The sheet stays alive: a touch on a section's row is taken while the bar runs.
+    await page.locator('.cd-row').first().hover()
+    await expect.poll(() => got.length, { timeout: 30_000 }).toBe(3)
+    await expect(page.getByTestId('cards-making')).toHaveCount(0)
+    const made = await page.evaluate(() => (window as unknown as { __made: number[] }).__made)
+    expect(made.length).toBeGreaterThan(3)
+    for (let i = 1; i < made.length; i++) expect(made[i]).toBeGreaterThanOrEqual(made[i - 1])
+    expect(made.at(-1)).toBe(100)
+  })
+
+  test('«إلغاء» stops it: no file, and the buttons come back', async ({ page }) => {
+    await open(page)
+    const got: Download[] = []
+    page.on('download', (d) => void got.push(d))
+    await page.getByTestId('cards-save').click()
+    await page.getByTestId('cards-cancel').click()
+    await expect(page.getByTestId('cards-making')).toHaveCount(0)
+    await expect(page.getByTestId('cards-save')).toBeEnabled()
+    await page.waitForTimeout(1500)
+    expect(got.length).toBe(0)
+  })
+})

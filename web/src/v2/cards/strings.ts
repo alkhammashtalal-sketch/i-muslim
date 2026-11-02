@@ -41,6 +41,9 @@ export type CardsStrings = {
   /** Under the buttons, on iOS and Android: how to post them all together. */
   instagram: string
   making: string
+  /** While the files are made (add-on 0072-add90 §2): the bar's name, «{p}» the percent, and the cancel button. */
+  makingFiles: string
+  cancel: string
   /** The cover's small line for an answer of «اسأل». */
   fromSources: string
   /** A section's title in the list when the screen gives none. */
@@ -82,6 +85,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}، {card}',
     instagram: 'لنشرها معًا في إنستغرام: «احفظ الكل»، ثم اخترها من الصور في منشور واحد.',
     making: 'تُصنع الكروت…',
+    makingFiles: 'تُصنع الملفات: {p}',
+    cancel: 'إلغاء',
     fromSources: 'من المصادر المعتمدة',
     explanation: 'الشرح',
     tooLong: 'أطول من أن يسعه كرت بهذا المقاس، فلا يدخل الكروت. وهو كاملًا في التطبيق.',
@@ -116,6 +121,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'To post them together on Instagram: «Save all», then pick them from Photos in one post.',
     making: 'Making the cards…',
+    makingFiles: 'Making the files: {p}',
+    cancel: 'Cancel',
     fromSources: 'From the approved sources',
     explanation: 'Explanation',
     tooLong: 'Too long for a card at this size, so it is left out of the cards. It is all in the app.',
@@ -150,6 +157,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}، {card}',
     instagram: 'انسٹاگرام پر ایک ساتھ شائع کرنے کے لیے: «سب محفوظ کریں»، پھر تصاویر سے انہیں ایک پوسٹ میں چنیں۔',
     making: 'کارڈ بن رہے ہیں…',
+    makingFiles: 'فائلیں بن رہی ہیں: {p}',
+    cancel: 'منسوخ کریں',
     fromSources: 'معتمد مصادر سے',
     explanation: 'وضاحت',
     tooLong: 'اس سائز کے کارڈ کے لیے بہت طویل ہے، اس لیے کارڈز میں شامل نہیں۔ یہ پورا ایپ میں موجود ہے۔',
@@ -184,6 +193,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'Untuk memposting bersama di Instagram: «Simpan semua», lalu pilih dari Foto dalam satu postingan.',
     making: 'Membuat kartu…',
+    makingFiles: 'Membuat berkas: {p}',
+    cancel: 'Batal',
     fromSources: 'Dari sumber yang diakui',
     explanation: 'Penjelasan',
     tooLong: 'Terlalu panjang untuk kartu ukuran ini, jadi tidak dimasukkan. Selengkapnya ada di aplikasi.',
@@ -218,6 +229,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'Untuk menghantar bersama di Instagram: «Simpan semua», kemudian pilih daripada Foto dalam satu hantaran.',
     making: 'Membuat kad…',
+    makingFiles: 'Membuat fail: {p}',
+    cancel: 'Batal',
     fromSources: 'Daripada sumber yang diiktiraf',
     explanation: 'Penjelasan',
     tooLong: 'Terlalu panjang untuk kad saiz ini, jadi tidak dimasukkan. Selengkapnya ada dalam aplikasi.',
@@ -252,6 +265,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'Instagram’da birlikte paylaşmak için: «Tümünü kaydet», sonra Fotoğraflar’dan tek gönderide seçin.',
     making: 'Kartlar hazırlanıyor…',
+    makingFiles: 'Dosyalar hazırlanıyor: {p}',
+    cancel: 'İptal',
     fromSources: 'Onaylı kaynaklardan',
     explanation: 'Açıklama',
     tooLong: 'Bu boyuttaki bir karta sığmayacak kadar uzun, bu yüzden kartlara alınmadı. Tamamı uygulamada.',
@@ -286,6 +301,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'Pour les publier ensemble sur Instagram : « Tout enregistrer », puis choisissez-les dans Photos en une publication.',
     making: 'Création des cartes…',
+    makingFiles: 'Création des fichiers : {p}',
+    cancel: 'Annuler',
     fromSources: 'Des sources reconnues',
     explanation: 'Explication',
     tooLong: 'Trop long pour une carte de ce format : il n’entre pas dans les cartes. Il est en entier dans l’application.',
@@ -320,6 +337,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'Para publicarlas juntas en Instagram: «Guardar todo» y luego elígelas en Fotos en una sola publicación.',
     making: 'Creando las tarjetas…',
+    makingFiles: 'Creando los archivos: {p}',
+    cancel: 'Cancelar',
     fromSources: 'De las fuentes reconocidas',
     explanation: 'Explicación',
     tooLong: 'Demasiado largo para una tarjeta de este tamaño, así que no entra en las tarjetas. Está completo en la app.',
@@ -354,6 +373,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'ইনস্টাগ্রামে একসাথে পোস্ট করতে: «সব সংরক্ষণ করুন», তারপর ফটো থেকে এক পোস্টে বেছে নিন।',
     making: 'কার্ড তৈরি হচ্ছে…',
+    makingFiles: 'ফাইল তৈরি হচ্ছে: {p}',
+    cancel: 'বাতিল',
     fromSources: 'স্বীকৃত উৎস থেকে',
     explanation: 'ব্যাখ্যা',
     tooLong: 'এই আকারের কার্ডের জন্য খুব দীর্ঘ, তাই কার্ডে রাখা হয়নি। পুরোটা অ্যাপে আছে।',
@@ -388,6 +409,8 @@ export const CARDS: Record<Lang, CardsStrings> = {
     navCard: '{b}, {card}',
     instagram: 'इंस्टाग्राम पर एक साथ पोस्ट करने के लिए: «सब सहेजें», फिर फ़ोटो से एक पोस्ट में चुनें।',
     making: 'कार्ड बन रहे हैं…',
+    makingFiles: 'फ़ाइलें बन रही हैं: {p}',
+    cancel: 'रद्द करें',
     fromSources: 'मान्य स्रोतों से',
     explanation: 'व्याख्या',
     tooLong: 'इस आकार के कार्ड के लिए बहुत लंबा है, इसलिए कार्डों में नहीं लिया गया। पूरा ऐप में है।',

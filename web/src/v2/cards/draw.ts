@@ -925,3 +925,59 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
 
 export const toPng = (canvas: HTMLCanvasElement) =>
   new Promise<Blob>((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('no image'))), 'image/png'))
+
+/** The four stages of making the files (add-on 0072-add90 §2), in order. */
+export const MAKE_STAGES = ['fonts', 'pictures', 'drawing', 'export'] as const
+export type MakeStage = (typeof MAKE_STAGES)[number]
+/** Each stage's share of the bar: from timings measured on a phone (relay/w1/0072-review-queue/cards-progress.md),
+ *  never a guess. Until that measurement lands they are equal, and the bar moves by the stages' real steps. */
+export const MAKE_WEIGHTS: Record<MakeStage, number> = { fonts: 0.25, pictures: 0.25, drawing: 0.25, export: 0.25 }
+export type MakeProgress = { stage: MakeStage; done: number; of: number; fraction: number; ms: Record<MakeStage, number> }
+
+/** One frame for the page: the interface paints and takes touches between the steps. */
+const nextFrame = () => new Promise<void>((r) => (typeof requestAnimationFrame === 'function' ? requestAnimationFrame(() => setTimeout(r, 0)) : setTimeout(r, 0)))
+const abortError = () => new DOMException('The making of the cards was cancelled', 'AbortError')
+
+/**
+ * The files of the set, step by step: the fonts, the pictures, each card drawn, each card exported, with a frame for
+ * the interface between steps, the progress after each, and `signal` checked before each (a cancel throws AbortError).
+ * `ms` carries each stage's measured time, for the weights' measurement.
+ */
+export async function makeFiles(o: DrawOpts, on: { progress?: (p: MakeProgress) => void; signal?: AbortSignal } = {}): Promise<Blob[]> {
+  const ms: Record<MakeStage, number> = { fonts: 0, pictures: 0, drawing: 0, export: 0 }
+  const before = (k: number) => MAKE_STAGES.slice(0, k).reduce((a, st) => a + MAKE_WEIGHTS[st], 0)
+  const tell = (stage: MakeStage, done: number, of: number) => {
+    const k = MAKE_STAGES.indexOf(stage)
+    on.progress?.({ stage, done, of, fraction: Math.min(1, before(k) + MAKE_WEIGHTS[stage] * (of ? done / of : 1)), ms: { ...ms } })
+  }
+  const check = () => {
+    if (on.signal?.aborted) throw abortError()
+  }
+  const timed = async <T>(stage: MakeStage, f: () => Promise<T> | T): Promise<T> => {
+    check()
+    const t0 = performance.now()
+    const r = await f()
+    ms[stage] += performance.now() - t0
+    return r
+  }
+  tell('fonts', 0, 1)
+  await timed('fonts', () => loadFonts(o.deck, [o.corner, o.appName, o.storeLine, o.scanHint].join(' ')))
+  tell('fonts', 1, 1)
+  await nextFrame()
+  const pics = await timed('pictures', loadPics)
+  tell('pictures', 1, 1)
+  const n = o.pages.length
+  const canvases: HTMLCanvasElement[] = []
+  for (let i = 0; i < n; i++) {
+    await nextFrame()
+    canvases.push(await timed('drawing', () => drawPage(o, o.pages[i], i, 1, pics)))
+    tell('drawing', i + 1, n)
+  }
+  const blobs: Blob[] = []
+  for (let i = 0; i < n; i++) {
+    await nextFrame()
+    blobs.push(await timed('export', () => toPng(canvases[i])))
+    tell('export', i + 1, n)
+  }
+  return blobs
+}
