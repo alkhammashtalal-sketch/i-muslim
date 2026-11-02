@@ -1,0 +1,280 @@
+/* The site's live date card (add-on 0072-add89 §1): the app's own rules, so the card is B4 as approved, letter for letter.
+ *   - The sky's layers: web/src/v2/home/sky.css, imported whole below (the masks and the painting are served at the
+ *     same /art/ paths as in the app, byte-identical copies: site/scripts/copy-assets.mjs).
+ *   - The card, the shamsa's dates, the corners and the occasion line: copied from web/src/v2/home/home.css (the block
+ *     «The day's three cards», the date card's rules only); worker/test/site-live-0072.test.ts checks each rule here
+ *     is the app's, declaration for declaration.
+ *   - The page's sky follows the card's state as on the app's home (sky.css :root[data-sky], on the site's .sky). */
+@import '../../web/src/v2/home/sky.css';
+@import '../../web/src/v2/daily/names/name-card.css';
+
+/* The day on the shamsa in Amiri Bold, as in the app (web/src/styles/amiri-text.css: Arabic code points only, so a
+ * Latin digit falls back to IBM Plex Sans Arabic there and here). */
+@font-face {
+  font-family: 'Amiri Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/amiri-arabic-700-normal.woff2') format('woff2');
+  unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+25CC;
+}
+/* The name card's ayah and quotes in Amiri Regular (the same file the app self-hosts), loaded only when the card is built. */
+@font-face {
+  font-family: 'Amiri Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/amiri-arabic-400-normal.woff2') format('woff2');
+  unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+25CC;
+}
+:root {
+  --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif;
+}
+
+:root[data-sky] .sky {
+  background: linear-gradient(180deg, var(--page-sky-top) 0%, var(--page-sky-mid) 41.7%, rgba(246, 244, 239, 0) 100%);
+}
+@media (prefers-contrast: more), (inverted-colors: inverted) {
+  :root[data-sky] .sky {
+    background: var(--sky);
+  }
+}
+
+/* The live card's place on the page: the app's column (400 px), and the occasion line under it. */
+.live-day {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  margin: 8px 0 18px;
+}
+.live-day [hidden] {
+  display: none !important;
+}
+.dc-occasion > svg {
+  flex: none;
+}
+
+/* The name card's place, and its source line under the ayah (the app's is a button that opens «عن المصدر»; here the
+ * source's name and its link). */
+.live-name {
+  max-width: 400px;
+  margin: 8px auto 18px;
+}
+.nc-srcline {
+  margin: 4px 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nc-srcline .nc-link {
+  min-height: 44px;
+}
+.nc-more-wrap .nc-more {
+  text-decoration: none;
+}
+
+/* ── From web/src/v2/daily/names/name-day.css and web/src/styles/app.css ── */
+.nd-part {
+  margin-top: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+.nd-ayah {
+  margin: 6px 0 2px;
+  font-family: var(--font-text);
+  font-size: 1.5rem;
+  line-height: 2.15;
+  color: var(--text);
+}
+.nd-ref {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nd-meaning {
+  margin-top: 6px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.translation {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+/* ── From web/src/v2/home/home.css ── */
+.day-date {
+  --dc-ink: #1b3466;
+  --dc-gold: #94712c;
+  --dc-muted: #7d6d55;
+  --dc-text: #3b2c17;
+  /* The paper's tone in B4 (its mean colour), and the gold and muted text darkened to AA on it (4.9:1 and 4.8:1; the
+   * board's #94712c and #7d6d55 give 3.6:1 and 4.0:1, under 4.5:1 for text of this size). */
+  --dc-paper: #eee5cf;
+  --dc-gold-text: #7a5c22;
+  --dc-muted-text: #6f604a;
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin-inline: auto;
+  border-radius: 20px;
+  color: var(--dc-text);
+  box-shadow:
+    0 1px 2px var(--sh1),
+    0 12px 32px var(--sh2);
+}
+
+/* 1. The date. B4's own sky, shamsa and frame (reply 0043 أ, approved 13 October), cut at the painting's own gold
+ * separator and closed with B4's own bottom frame: public/art/card-date-B4.webp, lossless 1200 × 865, made by
+ * out/design-v2/assets/card-date-B4.py from card-art-B4.webp, its pixels unchanged (but a cross-fade in the side gold
+ * at the join). Shown at its own aspect ratio, so nothing is stretched. Places are in the image's pixels. */
+.day-date {
+  aspect-ratio: 1200 / 865;
+  overflow: hidden;
+  background: #13306b url('/art/card-date-B4.webp') center / 100% 100% no-repeat;
+}
+/* The disc: B3's geometry (card-art-B3.json: 92 pt across, centred at (178.7, 128.4) of 358 pt), in B4's pixels: 308.4
+ * across, centred at (599, 430.2). */
+.dc-disc {
+  position: absolute;
+  left: calc(444.8 / 1200 * 100%);
+  top: calc(276 / 865 * 100%);
+  width: calc(308.4 / 1200 * 100%);
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* The disc is part of the drawing (reply 0045 ج): its texts follow the phone's text size up to what the disc holds
+   * (the board's proportions: the day 41% of the disc, the month and year 14%), and a long month wraps inside it. */
+  container-type: inline-size;
+}
+.dc-day {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: min(2.375rem, 44cqi);
+  line-height: 1;
+  color: var(--dc-ink);
+}
+.dc-month {
+  font-size: min(0.8125rem, 15cqi);
+  max-width: 86%;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+  line-height: 1;
+  margin-top: 4px;
+  color: var(--dc-disc-ink);
+}
+.dc-year {
+  font-size: min(0.8125rem, 15cqi);
+  font-weight: 500;
+  line-height: 1;
+  margin-top: 4px;
+  color: var(--dc-disc-ink);
+}
+/* The month's and the year's ink on the disc's paper (add-on 0071-add16 §5): a darker ink of the same golden brown, so
+ * that even the darkest fleck of paper behind them reads 4.5:1 (the WORST pixel, not the mean). #5d4a2c gave 3.96 and
+ * 3.30; #463720 4.37 for the year at 135% and 3x; #43351f only just 4.52; #423420 4.58 or more for both, at 390 and
+ * 320 px, 100% and 135%, 2x and 3x (e2e/v2-0071-sky.spec.ts measures it). */
+.day-date {
+  --dc-disc-ink: #423420;
+}
+/* The weekday and the Gregorian date: in the sky's two lower corners, each on one line inside a box of the sky that no
+ * ray or star crosses (Team B's M1 and M2, corner-fit.ts), the weekday at the start and the date at the end, their foot
+ * 7.3% of the sky above its own (y 735 of the image). When the year's longest weekday or date would not fit there (a
+ * narrow phone, a large text size, a long month name), both go on one line under the card instead (.dd-under), so no
+ * text ever crosses the painting's gold (add-on 0071-add16 §5). Paper-coloured text with a halo of the sky's blue. */
+.dd-corner {
+  position: absolute;
+  /* On the boxes' own anchors: 7.3% of the sky (51.9 of its 711 px) above its foot at y 786, and 1.7% of its width
+   * (17.6 of 1034 px) in from its side at x 83 and 1117. */
+  bottom: calc(130.9 / 865 * 100%);
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #f4ecd8;
+  text-shadow:
+    0 0 2px #0f2457,
+    0 0 6px #0f2457;
+}
+.dd-start {
+  inset-inline-start: calc(100.6 / 1200 * 100%);
+  text-align: start;
+}
+.dd-end {
+  inset-inline-end: calc(100.6 / 1200 * 100%);
+  text-align: end;
+}
+/* corner-fit.ts's hidden probes, in the body: the corner dates' own type. */
+.dd-probe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  visibility: hidden;
+  pointer-events: none;
+}
+/* The weekday and the date under the card, when they do not fit its corners: the page's text on the page. */
+.dd-under {
+  margin: -6px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text);
+}
+/* The next occasion (add-on 0071-add13 §3): one calm line just under the date card, outside the painting (the sky has
+ * no free place for it), closer to the date card than to the ayah's; a link to its evidence, 44 px tall. */
+.dc-occasion {
+  align-self: center;
+  max-width: 400px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  margin-top: -8px;
+  padding: 2px 14px;
+  border-radius: 999px;
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+.dc-occasion > svg {
+  flex: none;
+  color: var(--faint);
+}
+/* «بعد ١٠ أيام» stays whole: a narrow phone at a large text size breaks the line after «·». */
+.dc-occ-when {
+  white-space: nowrap;
+}
+

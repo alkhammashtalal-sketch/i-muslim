@@ -361,23 +361,6 @@ dl.facts dd {
   }
 }
 
-/* The date card of «يومك»: the approved painting B4 itself (CLAUDE.md §8), whole, never redrawn, cropped or recompressed
- * (add-on 0072-add64 §1); only its displayed size follows the column. */
-figure.card-art {
-  margin: 0 0 14px;
-}
-figure.card-art img {
-  display: block;
-  width: 100%;
-  height: auto;
-  box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2);
-}
-figure.card-art figcaption {
-  margin: 8px 4px 0;
-  color: var(--muted-strong);
-  font-size: 0.9375rem;
-}
-
 /* Screens from the app (the store's own screenshots, WebP): a row that scrolls sideways on a phone, three across, wider
  * than the text column, from 760 px. */
 ul.shots {
@@ -629,4 +612,21 @@ details > div {
 }
 .foot p {
   margin: 0 10px;
+}
+
+/* The feature sections (add-on 0072-add89 §3): one real screen of the app each, whole, at a phone's size. */
+section.feature {
+  margin: 0 0 8px;
+}
+figure.feature-shot {
+  margin: 0 auto 18px;
+  max-width: 300px;
+}
+figure.feature-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2);
 }

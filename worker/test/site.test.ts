@@ -213,16 +213,18 @@ describe('the pages', () => {
     for (const f of HTML) expect(read(f), f).not.toContain('qr-app-store')
   })
 
-  it('the date card of «يومك» is the approved B4 painting itself, byte for byte (CLAUDE.md §8; add-on 0072-add64 §1)', () => {
-    // The same hash as worker/test/sky-0071.test.ts pins for web/public/art/card-date-B4.webp (lossless WebP).
-    const sha = crypto.createHash('sha256').update(fs.readFileSync(path.join(PUBLIC, 'assets/card-date-B4.webp'))).digest('hex')
+  it('the date card of «يومك» is the approved B4 painting itself, byte for byte, now live (CLAUDE.md §8; add-ons 0072-add64 §1, 0072-add89 §1)', () => {
+    // The same hash as worker/test/sky-0071.test.ts pins for web/public/art/card-date-B4.webp (lossless WebP), at the
+    // app's own path, under the live card's sky (site/live/, worker/test/site-live-0072.test.ts).
+    const sha = crypto.createHash('sha256').update(fs.readFileSync(path.join(PUBLIC, 'art/card-date-B4.webp'))).digest('hex')
     expect(sha).toBe(crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'web/public/art/card-date-B4.webp'))).digest('hex'))
     expect(sha).toBe('397a7b42d4c610a4add19a357e033104b13a6cc8e1f271055a89a185389e929b')
-    expect(read('assets/card-date-B4.webp').slice(12, 16)).toBe('VP8L')
+    expect(read('art/card-date-B4.webp').slice(12, 16)).toBe('VP8L')
+    expect(fs.existsSync(path.join(PUBLIC, 'assets/card-date-B4.webp'))).toBe(false)
     for (const f of ['index.html', 'en/index.html']) {
-      expect(read(f), f).toMatch(/<figure class="card-art">\s*<img src="\/assets\/card-date-B4\.webp" width="1200" height="865" alt="[^"]{10,}"/)
+      expect(read(f), f).toMatch(/<article class="day-date" aria-label="[^"]{8,}">/)
       // No screenshot of «يومك»: its date card would be a lossy copy of B4.
-      expect(read(f), f).not.toMatch(/02-today/)
+      expect(read(f), f).not.toMatch(/02-today|card-art/)
     }
   })
 
@@ -236,10 +238,10 @@ describe('the pages', () => {
     }
   })
 
-  it('the screens from the app: three WebP files per language, light, each with its title as alt text', () => {
+  it('the screens from the app: the five feature sections’ (add-ons 0072-add89 §3, 0072-add93) then the three of «الجديد», WebP per language, light, each with its alt text', () => {
     for (const [f, prefix] of [['index.html', ''], ['en/index.html', 'en-']] as const) {
       const imgs = read(f).match(/<img src="\/assets\/shots\/[^"]+"[^>]*>/g) ?? []
-      expect(imgs.map((t) => t.match(/src="\/assets\/shots\/([^"]+)"/)![1]), f).toEqual(['05-times', '03-ramadan', '04-cards'].map((n) => `${prefix}${n}.webp`))
+      expect(imgs.map((t) => t.match(/src="\/assets\/shots\/([^"]+)"/)![1]), f).toEqual(['06-lesson', '07-mushaf', '08-adhkar', '09-ask', '10-times', '05-times', '03-ramadan', '04-cards'].map((n) => `${prefix}${n}.webp`))
       for (const t of imgs) {
         expect(t).toMatch(/ width="600" height="1304" alt="[^"]{10,}" loading="lazy" decoding="async">$/)
         const file = fs.readFileSync(path.join(PUBLIC, t.match(/src="\/([^"]+)"/)![1]))
@@ -269,11 +271,13 @@ describe('the pages', () => {
     expect(read('fonts/LICENSE-ibm-plex-sans-arabic.txt')).toMatch(/SIL Open Font License, Version 1\.1/)
   })
 
-  it('the mark is the app icon alone, and the name is set in IBM Plex Sans Arabic: no Amiri on the site (reply 0037 §4.3)', () => {
+  it('the mark is the app icon alone, and the name is set in IBM Plex Sans Arabic (reply 0037 §4.3); Amiri only for the live card’s day, as in the app (add-on 0072-add89 §1)', () => {
     const css = read('assets/site.css')
     expect(css).not.toMatch(/amiri/i)
-    expect(fs.readdirSync(path.join(PUBLIC, 'fonts')).filter((f) => /amiri/i.test(f))).toEqual([])
-    expect((COPIES as [string, string][]).filter(([from, to]) => /amiri/i.test(`${from} ${to}`))).toEqual([])
+    // Amiri only in the live cards' stylesheet: the Arabic Bold of the shamsa's day and the name, and the Regular of the name
+    // card's ayah and quotes, the files the app self-hosts.
+    expect(fs.readdirSync(path.join(PUBLIC, 'fonts')).filter((f) => /amiri/i.test(f)).sort()).toEqual(['LICENSE-amiri.txt', 'amiri-arabic-400-normal.woff2', 'amiri-arabic-700-normal.woff2'])
+    expect(read('assets/live.css')).toMatch(/\.dc-day\{[^}]*font-family:var\(--font-text\)/)
     const rule = (sel: string) => css.match(new RegExp(`(?:^|\\n)${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))![1]
     for (const sel of ['.wordmark', '.hero .name']) {
       expect(rule(sel), sel).toMatch(/font-family: var\(--font-ui\);/)

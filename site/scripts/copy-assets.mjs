@@ -22,9 +22,20 @@ export const COPIES = [
   ['web/node_modules/@fontsource/ibm-plex-sans-arabic/LICENSE', 'fonts/LICENSE-ibm-plex-sans-arabic.txt'],
   ['web/public/icons/icon-192.png', 'assets/icon-192.png'],
   ['web/public/icons/apple-touch-icon.png', 'assets/apple-touch-icon.png'],
-  // The approved date card (CLAUDE.md §8: B4, lossless WebP), whole and unchanged, for «يومك» on the welcome page
-  // (add-on 0072-add64 §1): never the screenshot's compressed copy of it.
-  ['web/public/art/card-date-B4.webp', 'assets/card-date-B4.webp'],
+  // The live date card (add-on 0072-add89 §1, site/live/): the painting and the sky's two masks at the app's own /art/
+  // paths, so the app's sky.css and home.css rules work unchanged, and the shamsa's day in Amiri Bold (OFL, its
+  // licence beside it), the Arabic subset the app self-hosts.
+  ['web/public/art/card-date-B4.webp', 'art/card-date-B4.webp'],
+  ['web/public/art/sky-lapis-mask.png', 'art/sky-lapis-mask.png'],
+  ['web/public/art/sky-gold-mask.png', 'art/sky-gold-mask.png'],
+  ['web/node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2', 'fonts/amiri-arabic-700-normal.woff2'],
+  ['web/node_modules/@fontsource/amiri/LICENSE', 'fonts/LICENSE-amiri.txt'],
+  // The live «اسم الله لليوم» (add-on 0072-add89 §2): the name card's paper, sky and shamsa at the app's /art/ paths,
+  // and Amiri Regular for its ayah and quotes; loaded only when the card is built near the screen.
+  ['web/public/art/paper.png', 'art/paper.png'],
+  ['web/public/art/sky-lapis.png', 'art/sky-lapis.png'],
+  ['web/public/art/medallion.png', 'art/medallion.png'],
+  ['web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2', 'fonts/amiri-arabic-400-normal.woff2'],
 ]
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
