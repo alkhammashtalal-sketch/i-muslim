@@ -5,7 +5,7 @@ import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../../quran/format'
 import { hadithPath, navigate } from '../../quran/route'
 import { webOrigin } from '../../api/base'
-import { getHadith, getQuiz, getSameTopic, hadithShareText, isWeak, NotFound, quizLang, splitIntro, type Hadith, type HadithBrief, type HadithPair, type QuizQuestion } from './api'
+import { getHadith, getQuiz, getSameTopic, hadithShareText, isWeak, knownToday, NotFound, quizLang, splitIntro, type Hadith, type HadithBrief, type HadithPair, type QuizQuestion } from './api'
 import { DorarGrade } from './DorarGrade'
 import { GradeBadge } from './GradeBadge'
 import { splitReferences } from './references'
@@ -16,6 +16,9 @@ import { UNDERSTAND } from './strings-understand'
 import { Understand } from './Understand'
 import './hadith.css'
 import { shareLink } from '../../native/share'
+import { CardsSheet, MakeCardsButton } from '../cards/CardsSheet'
+import { hadithDeck } from '../cards/decks'
+import type { Deck } from '../cards/model'
 
 // A row's direction from the served languages' data, so Persian, Pashto, Uyghur and Kurdish read right to left too
 // (reply 0033-add2 §2: their HadeethEnc rows).
@@ -104,6 +107,8 @@ export function HadithPage({ id }: { id: string }) {
   const [refsOpenFor, setRefsOpenFor] = useState<string | null>(null)
   const allRefs = refsOpenFor === id
   const [copied, setCopied] = useState(false)
+  // «اصنع كروت» (add-on 0072-add104 §2): the set made when the button is pressed, for the hadith shown.
+  const [cards, setCards] = useState<Promise<Deck | null> | null>(null)
   const [n, setN] = useState(0)
   // Results are kept with the request they answer, so a new id, language or retry reads as loading by itself.
   const key = `${id}|${content}|${n}`
@@ -311,6 +316,23 @@ export function HadithPage({ id }: { id: string }) {
               <IconChevronOpen open={allRefs} />
             </button>
           )}
+          {/* «اصنع كروت» (add-on 0072-add104 §2): the hadith, «المعنى الإجمالي» and «من فوائد الحديث» as HadeethEnc
+              stores them, in the content language's row the page shows. None for a weak hadith (rule 10). The day's
+              hadith (opened from «حديث اليوم») says so on its cover. */}
+          {!weak && (
+            <div className="cd-make-row">
+              <MakeCardsButton
+                testId="hadith-cards"
+                onClick={() => {
+                  const shown: HadithPair = showTr && tr ? pair : { ar }
+                  const day = knownToday(content)
+                  setCards(
+                    (day ? day.catch(() => null) : Promise.resolve(null)).then((d) => hadithDeck(shown, lang, { today: !!d?.hadith && d.hadith.ar.id === ar.id })),
+                  )
+                }}
+              />
+            </div>
+          )}
         </Part>
 
         {weak && same && same.length > 0 && (
@@ -408,6 +430,8 @@ export function HadithPage({ id }: { id: string }) {
           />
         )}
       </div>
+
+      <CardsSheet open={!!cards} onClose={() => setCards(null)} deck={cards} />
 
       <Sheet open={sheet} onClose={() => setSheet(false)} title={s.sourceSheetTitle}>
         <div className="hd-sheet">
