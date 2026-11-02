@@ -38,8 +38,10 @@
   - **التطبيقات المنشورة قبله** (iOS 1.0.0) لا ترسل `canWait`، فتأخذ الجواب في الرد كما كانت، واستدعاءاتها تأخذ مكانها في النافذة.
 
 ## الموقع `i-muslim-site` (الملحق 0033-add1 §5)
-- **العامل:** أصول ثابتة فقط (`site/wrangler.jsonc`)، على https://i-muslim-site.alkhammashtalal.workers.dev.
+- **العامل:** أصول ثابتة (`site/wrangler.jsonc`)، على https://i-muslim-site.alkhammashtalal.workers.dev.
   - أول نشر: النسخة `dc9eb216`، 13 أكتوبر.
+  - **وكود عامل على مسار واحد، `/get`** (`site/src/get.js`، الملحقان 0072-add40 §2 و0072-add81 §2)، وهو رابط كل رمز QR: الآيفون والآيباد 302 إلى آب ستور، وأندرويد والحاسوب صفحة التحميل 200 (`get.html` أو `en/get.html` بلغة المتصفح). لا ربط غير الأصول، ولا يحفظ شيئًا عن الزائر.
+  - **تفعيل جوجل بلاي:** سطر `PLAY_STORE_URL` في `site/src/stores.js`، ثم `node site/scripts/stores.mjs` مرة، ثم النشر. فيحوّل `/get` أندرويد إلى المتجر، ويصير الزر رابطًا في الصفحات الأربع.
 - **النشر:** من `worker/`، حيث wrangler 4.147 مثبّت: `bash ../scripts/wr.sh deploy -c ../site/wrangler.jsonc`.
 
 ## مفتاح «المختصر» (الملحق 0031-add9)
