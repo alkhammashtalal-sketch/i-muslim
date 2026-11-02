@@ -6,6 +6,11 @@ import { expect, test, type Page, type Request } from '@playwright/test'
 // with its real headers (so the page's CSP is enforced); the app's /api/report is stubbed, nothing is sent anywhere.
 //   cd web && BASE_URL=http://localhost:8852 npx playwright test -c playwright.site.config.ts
 const API = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/report'
+/** The live date card's one request (site/live/date-card.ts): the global Hijri offset, stubbed here with the site's CORS. */
+const HIJRI = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/config/hijri'
+test.beforeEach(async ({ page }) => {
+  await page.route(HIJRI, (r) => r.fulfill({ json: { offset: 0 }, headers: { 'access-control-allow-origin': new URL(process.env.BASE_URL!).origin } }))
+})
 const SHOTS = process.env.SHOTS
 const PAGES = [
   { path: '/', lang: 'ar', other: '/en/' },
@@ -57,7 +62,7 @@ for (const p of PAGES) {
     expect(await page.locator('html').getAttribute('dir')).toBe(p.lang === 'ar' ? 'rtl' : 'ltr')
     // Only this origin: no third-party script, style, font or image.
     const origin = new URL(baseURL!).origin
-    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:'))).toEqual([])
+    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:') && u !== HIJRI)).toEqual([])
     expect(problems).toEqual([])
     // The interface font is the self-hosted one, and it loaded.
     const sample = p.lang === 'ar' ? 'سياسة' : 'Privacy'
@@ -102,7 +107,11 @@ async function lowContrast(page: Page): Promise<string[]> {
       if (cs.visibility === 'hidden' || cs.display === 'none') continue
       const range = document.createRange()
       range.selectNodeContents(n)
-      const rects = [...range.getClientRects()].filter((r) => r.width > 1 && r.height > 1).map((r) => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }))
+      // The shamsa's day (the live date card): its glyph box in Amiri is taller than its line, so it reaches the
+      // disc's lapis ring, whose blue is the day's own ink; measured on its line box, as the app measures it
+      // (web/e2e/v2-0071-sky.spec.ts T6, the element's box).
+      const boxes = el.matches('.day-date .dc-day') ? [el.getBoundingClientRect()] : [...range.getClientRects()]
+      const rects = boxes.filter((r) => r.width > 1 && r.height > 1).map((r) => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }))
       if (!rects.length) continue
       const size = parseFloat(cs.fontSize)
       const weight = parseInt(cs.fontWeight, 10)
@@ -252,13 +261,20 @@ test('support in English sends the same shape', async ({ page }) => {
   expect(bodies).toEqual([{ kind: 'support', note: 'Thank you for the app.' }])
 })
 
-test('the home pages: the QR code, the B4 date card and the three screens from the app load from this site, nothing scrolls sideways', async ({ page }) => {
+test('the home pages: the QR code, the live B4 date card and the three screens from the app load from this site, nothing scrolls sideways', async ({ page }) => {
   for (const p of ['/', '/en/']) {
     await page.goto(p)
     await expect(page.locator('.get img')).toBeVisible()
-    const card = page.locator('figure.card-art img')
+    // The live card (add-on 0072-add89 §1): the approved painting at its own ratio, the Umm al-Qura date on the shamsa,
+    // the sky's four layers, and the occasion line under it.
+    const card = page.locator('.day-date')
     await card.scrollIntoViewIfNeeded()
-    await expect.poll(() => card.evaluate((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth)).toBe(1200)
+    await expect(card.locator('.dc-day')).not.toBeEmpty()
+    await expect(card.locator('.dc-disc')).toBeVisible()
+    expect(await card.evaluate((el) => getComputedStyle(el).backgroundImage)).toMatch(/\/art\/card-date-B4\.webp/)
+    const box = (await card.boundingBox())!
+    expect(Math.abs(box.width / box.height - 1200 / 865)).toBeLessThan(0.01)
+    await expect(page.locator('.dc-occasion')).toHaveAttribute('href', /^https:\/\/i-muslim-next\.alkhammashtalal\.workers\.dev\/hadith\/\d+$/)
     const shots = page.locator('ul.shots img')
     await expect(shots).toHaveCount(3)
     for (const img of await shots.all()) {
@@ -266,6 +282,49 @@ test('the home pages: the QR code, the B4 date card and the three screens from t
       await expect.poll(() => img.evaluate((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth)).toBe(600)
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), p).toBe(true)
+  }
+})
+
+test.describe('the live date card in Riyadh', () => {
+  test.use({ timezoneId: 'Asia/Riyadh' })
+  test('its sky turns from Asr to Maghrib at the bound, with no location asked for (add-on 0072-add89 §1)', async ({ page, context }) => {
+    let asked = false
+    await page.exposeFunction('__asked', () => (asked = true))
+    await page.addInitScript(() => {
+      const geo = navigator.geolocation
+      if (geo) geo.getCurrentPosition = geo.watchPosition = (() => (window as unknown as { __asked: () => void }).__asked()) as never
+    })
+    // 2 November 2026: Maghrib in Riyadh at 17:13 by Umm al-Qura (worker/test/site-live-0072.test.ts).
+    await page.clock.install({ time: new Date('2026-11-02T17:12:00+03:00') })
+    await page.goto('/')
+    const card = page.locator('.day-date')
+    await expect(card).toHaveAttribute('data-sky', 'asr')
+    await expect(card.locator('.sky-l')).toHaveCount(4)
+    expect(await page.evaluate(() => document.documentElement.dataset.sky)).toBe('asr')
+    await expect(card.locator('.dc-day')).toHaveText('٢٢')
+    await expect(card).toHaveAttribute('aria-label', 'بطاقة التاريخ: الاثنين · ٢٢ جمادى الأولى ١٤٤٨ هـ · ٢ نوفمبر ٢٠٢٦')
+    await page.clock.fastForward(90_000)
+    await expect(card).toHaveAttribute('data-sky', 'maghrib')
+    await expect(card.locator('.sky-l:not(.is-leaving)')).toHaveCount(4)
+    expect(asked).toBe(false)
+    expect((await context.cookies()).length).toBe(0)
+  })
+})
+
+test.describe('the home page under each of the six skies', () => {
+  test.use({ timezoneId: 'Asia/Riyadh' })
+  // The page's own sky follows the card's state (sky.css :root[data-sky]); every text over it stays AA in each.
+  for (const [state, t] of [['night', '03:30'], ['fajr', '05:00'], ['morning', '09:00'], ['dhuhr', '12:30'], ['asr', '16:00'], ['maghrib', '17:45']] as const) {
+    test(`${state}: every text is at least WCAG AA`, async ({ page }) => {
+      await page.clock.install({ time: new Date(`2026-11-02T${t}:00+03:00`) })
+      const bad: string[] = []
+      for (const p of ['/', '/en/']) {
+        await page.goto(p)
+        await expect(page.locator('.day-date')).toHaveAttribute('data-sky', state)
+        for (const b of await lowContrast(page)) bad.push(`${p} ${b}`)
+      }
+      expect(bad).toEqual([])
+    })
   }
 })
 
