@@ -9,6 +9,7 @@
 // Named imports, so that with REMINDER_VIRTUE off the build leaves the hadiths out of the app altogether (Vite keeps a
 // JSON file's unused named exports out of the bundle): only the names' rotation ships.
 import { hadiths, names } from '../../../data/reminders.json'
+import fridayData from '../../../data/reminder-friday.json'
 import { hijriParts } from '../daily/hijri'
 import type { DayTimes, Ymd } from '../daily/prayer'
 import { REMINDER_TEXT } from './reminder-strings'
@@ -50,6 +51,15 @@ export const REMINDER_VIRTUE: boolean = true
 export type ReminderHadiths = Partial<Record<ReminderKind, ReminderHadith>>
 /** The hadiths while REMINDER_VIRTUE is on (it is): off, the build would carry none of their texts (Opus review of c9b80f1). */
 export const REMINDER_HADITHS: ReminderHadiths = REMINDER_VIRTUE ? (hadiths as ReminderHadiths) : {}
+/** Friday's evidence (add-on 0072-add99 §3, batch 1.2): Abu Dawud 1047 from sunnah.com (source ي, not in HadeethEnc, so
+ *  not read from D1): its text as the page writes it, the quote shown under the reminder, the grade and who graded it,
+ *  and the link; and for Surat al-Kahf the Dorar's link alone, with no grade and no text stored (CLAUDE.md §2). Off
+ *  with REMINDER_VIRTUE, as the others. */
+export type FridayEvidence = { friday: { source: string; ref: string; url: string; bookAr: string; number: number; text: string; quote: string; gradeAr: string }; kahf: { source: string; url: string; labelAr: string } }
+export const FRIDAY_EVIDENCE: FridayEvidence | null = REMINDER_VIRTUE ? (fridayData as FridayEvidence) : null
+/** «سنن أبي داود ١٠٤٧»: the book's Arabic name and its number in Arabic-Indic digits, as an Arabic line. */
+export const fridaySource = (f: FridayEvidence['friday']) => `${f.bookAr} ${new Intl.NumberFormat('ar-u-nu-arab', { useGrouping: false }).format(f.number)}`
+
 /** The hadiths the reminders' pages read by id: they go into the app's offline copy (web/scripts/native-offline-gen.ts),
  *  only while they are shown. */
 export const reminderHadithIds = (h: ReminderHadiths = REMINDER_HADITHS) => REMINDER_KINDS.map((k) => h[k]?.id).filter((x): x is string => !!x)
@@ -106,7 +116,10 @@ const mark = (lang: string, q: string) => (lang === 'ar' || lang === 'ur' ? `«$
 
 /** A reminder's body after its own line: the Arabic quote; the reader's language from HadeethEnc when it has it; then
  *  the grade and the takhrij as the Arabic row gives them. */
-export function hadithLines(k: ReminderKind, lang: string, source: ReminderHadiths = REMINDER_HADITHS): string[] {
+export function hadithLines(k: ReminderKind, lang: string, source: ReminderHadiths = REMINDER_HADITHS, friday: FridayEvidence | null = FRIDAY_EVIDENCE): string[] {
+  // Friday: the quote in Arabic in every language (sunnah.com's Arabic only; no machine translation, CLAUDE.md §4), then
+  // the grade with who graded it and the book with its number.
+  if (k === 'friday') return friday ? [mark('ar', friday.friday.quote), `${friday.friday.gradeAr} · ${fridaySource(friday.friday)}`] : []
   const h = source[k]
   if (!h?.quote.ar) return []
   const out = [mark('ar', h.quote.ar)]

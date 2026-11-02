@@ -118,8 +118,8 @@ test.describe('0072-add30 §5: the optional reminders in the settings', () => {
     expect(fr).toMatchObject({ title: 'يوم الجمعة', extra: { url: '/today/reminder/friday' }, sound: 'default' })
     // The quote as data/reminders.json holds it (a verbatim part of HadeethEnc's text, worker/test/reminders-0072.test.ts).
     const data = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/reminders.json'), 'utf8'))
-    // Friday's line alone: no hadith under it (add-on 0072-add87).
-    expect(fr.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ'])
+    // Friday's line, then Abu Dawud 1047 from sunnah.com in Arabic (add-on 0072-add99 §3; HadeethEnc's 65928 left out by add87).
+    expect(fr.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', '«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'])
     // The evening before the 13th (Sunday 22 November): the White Days alone, not also Monday.
     const sunday = ns.filter((n) => new Date(n.schedule.at).toISOString().startsWith('2026-11-22') && n.extra.kind.startsWith('fast'))
     expect(sunday.map((n) => n.extra.kind)).toEqual(['fastBid'])
@@ -146,13 +146,25 @@ test.describe('0072-add30 §5: the optional reminders in the settings', () => {
 })
 
 test.describe('0072-add30 §5: the page each reminder opens', () => {
-  test('friday (ar): its line and the way on, no hadith (add-on 0072-add87)', async ({ page }) => {
+  test('friday (ar): its line, Abu Dawud 1047 with its grade and link, the whole hadith on a tap, al-Kahf with the Dorar’s link (add-on 0072-add99 §3)', async ({ page }) => {
     await asIosApp(page, 'ar')
     await page.goto('/today/reminder/friday?lang=ar')
     const card = page.getByTestId('reminder-page')
     await expect(card.locator('.tool-btn')).toBeVisible()
     await expect(card.locator('.reminder-line')).toHaveText('سورة الكهف، والإكثار من الصلاة على النبي ﷺ')
+    // No HadeethEnc hadith (add-on 0072-add87); the sunnah.com evidence instead.
     await expect(card.getByTestId('reminder-hadith')).toHaveCount(0)
+    const f = card.getByTestId('reminder-friday')
+    await expect(f.locator('.tool-text p').first()).toHaveText('«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»')
+    await expect(f.locator('.tool-badge')).toHaveText('صحيح (الألباني)')
+    await expect(f.locator('.tool-muted')).toHaveText('سنن أبي داود ١٠٤٧')
+    await expect(card.getByTestId('reminder-friday-link')).toHaveAttribute('href', 'https://sunnah.com/abudawud:1047')
+    const whole = card.getByTestId('reminder-friday-whole')
+    await expect(whole.locator('.tool-text')).toBeHidden()
+    await whole.locator('summary').click()
+    await expect(whole.locator('.tool-text')).toContainText('إِنَّ مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمَ الْجُمُعَةِ')
+    await expect(card.getByTestId('reminder-kahf-dorar')).toHaveAttribute('href', 'https://dorar.net/hadith/sharh/146478')
+    await expect(card.getByTestId('reminder-kahf-dorar')).toHaveText('الدرر السنية')
     await shot(page, 'page-friday-ar')
   })
   for (const [kind, lang, grade] of [

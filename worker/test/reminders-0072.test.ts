@@ -56,9 +56,10 @@ describe('the hadiths on, as approved (add-on 0072-add48)', () => {
   // The approved rows, letter for letter: the quotes are data/reminders.json's (checked against HadeethEnc's own rows
   // below), the grade and takhrij exactly as the field writes them (al-ayyam al-bid keeps «حديث أبي ذر…»).
   const q = (k: keyof typeof data.hadiths) => `«${data.hadiths[k].quote.ar}»`
-  // Friday: its line alone, no hadith (add-on 0072-add87: 65928 is general, not about Friday; add-on 0072-add80 §3).
+  // Friday: no HadeethEnc hadith (add-on 0072-add87: 65928 is general, not about Friday; add-on 0072-add80 §3); since
+  // add-on 0072-add99 §3, Abu Dawud 1047 from sunnah.com under its line (data/reminder-friday.json, friday-0072.test.ts).
   const APPROVED = {
-    friday: { id: null, lines: ['سورة الكهف، والإكثار من الصلاة على النبي ﷺ'] },
+    friday: { id: null, lines: ['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', '«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'] },
     fastBid: { id: '10108', lines: ['غدًا الثالث عشر من الشهر الهجري', q('fastBid'), 'حديث أبي ذر حسن · حديث أبي ذر رواه الترمذي والنسائي وأحمد'] },
     fastMonThu: { id: '5908', lines: ['غدًا الاثنين', q('fastMonThu'), 'صحيح · حديث أبي هريرة الأول رواه الترمذي'] },
     nameDay: { id: '64673', lines: [null, q('nameDay'), 'صحيح · متفق عليه'] },
@@ -90,9 +91,9 @@ describe('the hadiths on, as approved (add-on 0072-add48)', () => {
     for (const k of REMINDER_KINDS) expect(hadithLines(k, 'ar')).toEqual(APPROVED[k].lines.slice(1))
   })
 
-  it('Friday: its line alone, no hadith under it (add-on 0072-add87); al-Kahf has no virtue text', () => {
-    expect(hadithLines('friday', 'ar')).toEqual([])
-    expect(hadithLines('friday', 'en')).toEqual([])
+  it('Friday: no HadeethEnc hadith (add-on 0072-add87); Abu Dawud 1047 under its line (add-on 0072-add99 §3); al-Kahf has no virtue text', () => {
+    expect(hadithLines('friday', 'ar')).toEqual(['«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'])
+    expect(hadithLines('friday', 'en')).toEqual(['«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'])
     // Our own words: the day and the two deeds, no virtue and no promise.
     for (const l of LANGS) for (const t of [REMINDER_TEXT[l].fridayLine, REMINDER_TEXT[l].fridayTitle, REMINDER_TEXT[l].fridayWhen]) expect(t, l).not.toMatch(/فضل|virtue|reward|ثواب|أجر/i)
     expect((data.hadiths as Record<string, unknown>).friday).toBeUndefined()
@@ -153,12 +154,12 @@ describe('Friday', () => {
     expect(q[0].at).toBe(times(ymd('2026-10-30')).sunrise.getTime() + 15 * 60_000)
   })
 
-  it('its text: our line alone, no hadith under it (add-on 0072-add87), and its page', () => {
+  it('its text: our line, then Abu Dawud 1047 in Arabic (add-on 0072-add99 §3), and its page', () => {
     const a = plan({ now, extra: on({ friday: true }) })[0]
     expect(a).toMatchObject({ title: 'يوم الجمعة', url: '/today/reminder/friday' })
-    expect(a.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ'])
+    expect(a.body.split('\n')).toEqual(['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', '«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'])
     const en = plan({ now, lang: 'en', extra: on({ friday: true }) })[0]
-    expect(en.body.split('\n')).toEqual(['Surat al-Kahf, and sending much salawat on the Prophet ﷺ'])
+    expect(en.body.split('\n')).toEqual(['Surat al-Kahf, and sending much salawat on the Prophet ﷺ', '«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'])
   })
 })
 
@@ -358,7 +359,8 @@ describe('the words: ten languages, our tone', () => {
       for (const k of REMINDER_KINDS) {
         const lines = hadithLines(k, l, H)
         if (!H[k]) {
-          expect(lines, `${k} has no hadith (add-on 0072-add87)`).toEqual([])
+          // Friday: no HadeethEnc hadith (add-on 0072-add87); its sunnah.com evidence in Arabic (add-on 0072-add99 §3).
+          expect(lines, k).toEqual(k === 'friday' ? ['«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'] : [])
           continue
         }
         expect(lines[0]).toBe(`«${H[k]!.quote.ar}»`)

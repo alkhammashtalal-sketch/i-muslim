@@ -29,6 +29,8 @@ export type ReminderText = {
   monThuDays: string
   monThuTitle: string
   openKahf: string
+  /** Under Friday's quote (add-on 0072-add99 §3): the whole hadith on a tap. */
+  wholeHadith: string
   openName: string
   openCalendar: string
 }
@@ -57,6 +59,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'كل يوم اثنين وكل يوم خميس',
     monThuTitle: 'صيام الاثنين والخميس',
     openKahf: 'سورة الكهف',
+    wholeHadith: 'الحديث كاملًا',
     openName: 'صفحة الاسم',
     openCalendar: 'التقويم',
   },
@@ -83,6 +86,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'Every Monday and every Thursday',
     monThuTitle: 'Fasting Monday and Thursday',
     openKahf: 'Surat al-Kahf',
+    wholeHadith: 'The whole hadith',
     openName: 'The name’s page',
     openCalendar: 'Calendar',
   },
@@ -109,6 +113,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'ہر پیر اور ہر جمعرات',
     monThuTitle: 'پیر اور جمعرات کے روزے',
     openKahf: 'سورۂ کہف',
+    wholeHadith: 'پوری حدیث',
     openName: 'اسم کا صفحہ',
     openCalendar: 'کیلنڈر',
   },
@@ -135,6 +140,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'Setiap hari Senin dan setiap hari Kamis',
     monThuTitle: 'Puasa Senin dan Kamis',
     openKahf: 'Surah al-Kahfi',
+    wholeHadith: 'Hadis selengkapnya',
     openName: 'Halaman nama',
     openCalendar: 'Kalender',
   },
@@ -161,6 +167,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'Setiap hari Isnin dan setiap hari Khamis',
     monThuTitle: 'Puasa Isnin dan Khamis',
     openKahf: 'Surah al-Kahfi',
+    wholeHadith: 'Hadis penuh',
     openName: 'Halaman nama',
     openCalendar: 'Kalendar',
   },
@@ -187,6 +194,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'Her pazartesi ve her perşembe',
     monThuTitle: 'Pazartesi ve perşembe orucu',
     openKahf: 'Kehf Suresi',
+    wholeHadith: 'Hadisin tamamı',
     openName: 'İsmin sayfası',
     openCalendar: 'Takvim',
   },
@@ -213,6 +221,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'Chaque lundi et chaque jeudi',
     monThuTitle: 'Jeûne du lundi et du jeudi',
     openKahf: 'Sourate al-Kahf',
+    wholeHadith: 'Le hadith en entier',
     openName: 'La page du nom',
     openCalendar: 'Calendrier',
   },
@@ -239,6 +248,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'Cada lunes y cada jueves',
     monThuTitle: 'Ayuno del lunes y el jueves',
     openKahf: 'Sura al-Kahf',
+    wholeHadith: 'El hadiz completo',
     openName: 'La página del nombre',
     openCalendar: 'Calendario',
   },
@@ -265,6 +275,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'প্রতি সোমবার ও প্রতি বৃহস্পতিবার',
     monThuTitle: 'সোম ও বৃহস্পতিবারের রোজা',
     openKahf: 'সূরা আল-কাহফ',
+    wholeHadith: 'পুরো হাদিস',
     openName: 'নামের পাতা',
     openCalendar: 'ক্যালেন্ডার',
   },
@@ -291,6 +302,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     monThuDays: 'हर सोमवार और हर गुरुवार',
     monThuTitle: 'सोमवार और गुरुवार के रोज़े',
     openKahf: 'सूरह अल-कहफ़',
+    wholeHadith: 'पूरी हदीस',
     openName: 'नाम का पन्ना',
     openCalendar: 'कैलेंडर',
   },

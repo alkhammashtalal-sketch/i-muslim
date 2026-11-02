@@ -7,7 +7,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { quranPath } from '../../../quran/route'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
-import { isReminderKind, nameOfRiyadhDay, REMINDER_HADITHS, riyadhDay, type ReminderKind } from '../../../native/reminders'
+import { FRIDAY_EVIDENCE, fridaySource, isReminderKind, nameOfRiyadhDay, REMINDER_HADITHS, riyadhDay, type ReminderKind } from '../../../native/reminders'
 import { getToolHadith, type ToolHadith } from '../api'
 import { namePath } from '../names/name-day-api'
 import { openToday, Screen } from '../Screen'
@@ -59,6 +59,38 @@ export function ReminderPage() {
             {name}
           </p>
         )}
+        {kind === 'friday' && FRIDAY_EVIDENCE && (
+          // Abu Dawud 1047 (add-on 0072-add99 §3): the quote, its grade with who graded it and the book with its number as
+          // sunnah.com writes them, the link, and the whole hadith on a tap; Arabic in every language (CLAUDE.md §4).
+          <div data-testid="reminder-friday">
+            <div className="tool-text">
+              <p lang="ar" dir="rtl">
+                «{FRIDAY_EVIDENCE.friday.quote}»
+              </p>
+            </div>
+            <div className="tool-meta">
+              <span className="tool-badge" lang="ar" dir="rtl">
+                {FRIDAY_EVIDENCE.friday.gradeAr}
+              </span>
+              <span className="tool-muted" lang="ar" dir="rtl">
+                {fridaySource(FRIDAY_EVIDENCE.friday)}
+              </span>
+            </div>
+            <p className="small">
+              <a className="text-link" href={FRIDAY_EVIDENCE.friday.url} target="_blank" rel="noopener noreferrer" data-testid="reminder-friday-link">
+                {FRIDAY_EVIDENCE.friday.source}
+              </a>
+            </p>
+            <details className="reminder-whole" data-testid="reminder-friday-whole">
+              <summary>{rt.wholeHadith}</summary>
+              <div className="tool-text">
+                <p lang="ar" dir="rtl">
+                  {FRIDAY_EVIDENCE.friday.text}
+                </p>
+              </div>
+            </details>
+          </div>
+        )}
         {id &&
           (h === 'loading' ? (
             <Loading />
@@ -72,9 +104,17 @@ export function ReminderPage() {
           ))}
         <p className="reminder-go">
           {kind === 'friday' && (
-            <button type="button" className="tool-btn" onClick={() => openToday(quranPath(18))}>
-              {rt.openKahf}
-            </button>
+            <>
+              <button type="button" className="tool-btn" onClick={() => openToday(quranPath(18))}>
+                {rt.openKahf}
+              </button>
+              {/* Surat al-Kahf on Friday: the Dorar's page alone, no grade and no text kept here (add-on 0072-add99 §3). */}
+              {FRIDAY_EVIDENCE && (
+                <a className="text-link reminder-dorar" href={FRIDAY_EVIDENCE.kahf.url} target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" data-testid="reminder-kahf-dorar">
+                  {FRIDAY_EVIDENCE.kahf.labelAr}
+                </a>
+              )}
+            </>
           )}
           {kind === 'nameDay' && (
             <button type="button" className="tool-btn" onClick={() => openToday(namePath())}>

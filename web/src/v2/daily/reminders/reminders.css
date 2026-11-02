@@ -18,3 +18,17 @@
   gap: 10px;
   margin: 16px 0 0;
 }
+
+/* Friday's whole hadith on a tap, and the Dorar's link beside «سورة الكهف» (add-on 0072-add99 §3). */
+.reminder-whole {
+  margin-top: 8px;
+}
+.reminder-whole > summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.reminder-dorar {
+  margin-inline-start: 12px;
+}

@@ -1,7 +1,8 @@
 // The reminders' hadiths in the build, by the approved rule (add-on 0072-add48, which approved
 // relay/w1/0072-review-queue/reminders.html; add-on 0072-add30 §5). Run after `vite build` (npm run build, build:native).
 //   node scripts/reminders-dist-check.mjs [dist]
-// 1. data/reminders.json holds exactly the three approved entries (Friday's left out, add-on 0072-add87), each unchanged since the approval (its id, version,
+// 1. data/reminders.json holds exactly the three approved entries (Friday's HadeethEnc 65928 left out, add-on 0072-add87;
+//    Friday's evidence since add-on 0072-add99 §3 is data/reminder-friday.json, checked by its own hash), each unchanged since the approval (its id, version,
 //    quotes, grade and takhrij lines, hashed below): a new or edited text fails here until it is reviewed again.
 // 2. They ship: each approved Arabic quote is in the build's code (REMINDER_VIRTUE is on), and in the app's offline copy
 //    each of the three ids has its files (dist/offline/hadith/, the native build).
@@ -25,6 +26,9 @@ const APPROVED = {
   fastMonThu: ['5908', '93008c5e213ca7957f34c45b5610c3c8f7ea06b208a5799a6d27259fa296d846'],
   nameDay: ['64673', '662c21a41afd6d2a21ffcd3a5dc43a408c7cb30ffb0df879623fa5dd896a5c00'],
 }
+/** Friday's evidence since add-on 0072-add99 §3: Abu Dawud 1047 from sunnah.com and the Dorar's link for al-Kahf
+ *  (data/reminder-friday.json), approved as the coordinator gave them: the SHA-256 of its two entries. */
+const FRIDAY_SHA = '81d615b7cbd84cb336cca4960c41799683757322862e875865c484ad9ef115d9'
 /** Not shown, not shipped by the reminders: the evidence for the days with no reminder, and words of each. */
 const NOT_SHIPPED = { 10603: 'ولا صوم في يومين', 65519: 'أيام التشريق أيام أكل وشرب' }
 
@@ -39,6 +43,11 @@ for (const [k, [id, sha]] of Object.entries(APPROVED)) {
   const got = crypto.createHash('sha256').update(JSON.stringify(h)).digest('hex')
   if (got !== sha) fail.push(`data/reminders.json: ${k} (${h.id}) changed since its approval (sha256 ${got.slice(0, 12)}…)`)
 }
+
+const fridayData = JSON.parse(fs.readFileSync(path.join(web, '../data/reminder-friday.json'), 'utf8'))
+const fridayGot = crypto.createHash('sha256').update(JSON.stringify({ friday: fridayData.friday, kahf: fridayData.kahf })).digest('hex')
+if (fridayGot !== FRIDAY_SHA) fail.push(`data/reminder-friday.json changed since its approval (sha256 ${fridayGot.slice(0, 12)}…)`)
+if (!fridayData.friday.text.includes(fridayData.friday.quote)) fail.push('data/reminder-friday.json: the quote is not a verbatim part of the text')
 
 if (!fs.existsSync(dist)) {
   console.error(`reminders-dist-check: ${dist} is missing (build first)`)
@@ -62,7 +71,8 @@ for (const [k, [id]] of Object.entries(APPROVED)) {
   const at = code.findIndex((s) => q && s.includes(q))
   if (at < 0) fail.push(`${k} (${id}): its approved quote is not in the build's code (REMINDER_VIRTUE off?)`)
 }
-const own = { 'data/reminders.json': JSON.stringify(data.hadiths), 'web/src/native/reminder-strings.ts': fs.readFileSync(path.join(web, 'src/native/reminder-strings.ts'), 'utf8') }
+if (!code.some((c) => c.includes(fridayData.friday.quote))) fail.push("Friday's quote (Abu Dawud 1047) is not in the build's code (REMINDER_VIRTUE off?)")
+const own = { 'data/reminders.json': JSON.stringify(data.hadiths), 'data/reminder-friday.json': JSON.stringify(fridayData), 'web/src/native/reminder-strings.ts': fs.readFileSync(path.join(web, 'src/native/reminder-strings.ts'), 'utf8') }
 for (const [f, s] of Object.entries(own))
   for (const [id, w] of Object.entries(NOT_SHIPPED)) {
     if (strip(s).includes(w)) fail.push(`${f}: words of ${id} («${w}»)`)
@@ -79,4 +89,4 @@ if (fail.length) {
   console.error(`reminders-dist-check: the build does not carry the approved reminders and only them:\n  ${[...new Set(fail)].join('\n  ')}`)
   process.exit(1)
 }
-console.log(`reminders-dist-check: the ${Object.keys(APPROVED).length} approved hadiths (${Object.values(APPROVED).map((a) => a[0]).join(', ')}) ship as approved, and 10603 and 65519 do not, in ${files.length} files of ${path.relative(web, dist)}`)
+console.log(`reminders-dist-check: the ${Object.keys(APPROVED).length} approved hadiths (${Object.values(APPROVED).map((a) => a[0]).join(', ')}) ship as approved with Friday's Abu Dawud 1047, and 10603 and 65519 do not, in ${files.length} files of ${path.relative(web, dist)}`)

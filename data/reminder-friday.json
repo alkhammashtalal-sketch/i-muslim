@@ -1,0 +1,18 @@
+{
+ "_about": "Add-on 0072-add99 §3 (the coordinator, 2 November 10:55): the Friday reminder's evidence in batch 1.2. Abu Dawud 1047 from sunnah.com (source ي of CLAUDE.md §2: one hadith, its number, its grade as the page writes it and who graded it, and its link; it is not in HadeethEnc), its text copied letter for letter from the page by the coordinator at 10:50. Shown under the reminder: the quote alone, then the source line with the link, and the whole hadith on a tap. Surat al-Kahf: the Dorar's link alone, labelled «الدرر السنية», with no grade stored and no text of the hadith in the app (CLAUDE.md §2, the Dorar row).",
+ "friday": {
+  "source": "sunnah.com",
+  "ref": "abudawud:1047",
+  "url": "https://sunnah.com/abudawud:1047",
+  "bookAr": "سنن أبي داود",
+  "number": 1047,
+  "text": "عَنْ أَوْسِ بْنِ أَوْسٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: «إِنَّ مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمَ الْجُمُعَةِ فِيهِ خُلِقَ آدَمُ وَفِيهِ قُبِضَ وَفِيهِ النَّفْخَةُ وَفِيهِ الصَّعْقَةُ فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ فَإِنَّ صَلاَتَكُمْ مَعْرُوضَةٌ عَلَىَّ».",
+  "quote": "فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ",
+  "gradeAr": "صحيح (الألباني)"
+ },
+ "kahf": {
+  "source": "dorar.net",
+  "url": "https://dorar.net/hadith/sharh/146478",
+  "labelAr": "الدرر السنية"
+ }
+}
