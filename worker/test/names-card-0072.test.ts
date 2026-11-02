@@ -19,7 +19,7 @@ import { NAME_CARD } from '../../web/src/v2/daily/names/strings-name-card'
 import data from '../../data/names-daily.json'
 import reminders from '../../data/reminders.json'
 import calendar from '../../data/calendar-events.json'
-import { DUAS, NO_QUOTE, TAFSIR_HIDDEN } from '../../scripts/names/add79-duas.mjs'
+import { DUAS, EVIDENCE_AYAH, NO_QUOTE, TAFSIR_HIDDEN } from '../../scripts/names/add79-duas.mjs'
 import { namesIt, unify, wordsNaming } from './name-match'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -327,7 +327,7 @@ describe('«ادعُ الله به»: a dua that contains the name, else no slid
     expect(entries.filter((e) => e.duas.some((d) => d.id === 'quran:1:2')).map((e) => e.name)).toEqual([])
   })
 
-  it('the three left with nothing quoted, and no other', () => {
+  it('the two left with nothing quoted, and no other (الحكم has its evidence since add-on 0072-add96 §3)', () => {
     const bare = entries.filter((e) => !e.ayah && !e.hadith && !e.meaningAyah && !e.duas.length).map((e) => e.n)
     expect(bare).toEqual(NO_QUOTE)
   })
@@ -358,9 +358,14 @@ describe('«ادعُ الله به»: a dua that contains the name, else no slid
 })
 
 describe('«تفسير الآية» only for an ayah that contains the name (add-on 0072-add80 §2)', () => {
-  it('الجواد، الحكم، المعطي، المنان: no tafsir slide', () => {
-    expect(TAFSIR_HIDDEN.map((n) => entries.find((e) => e.n === n)!.name)).toEqual(['الجواد', 'الحكم', 'المعطي', 'المنان'])
+  it('الجواد، المعطي، المنان: no tafsir slide', () => {
+    expect(TAFSIR_HIDDEN.map((n) => entries.find((e) => e.n === n)!.name)).toEqual(['الجواد', 'المعطي', 'المنان'])
     for (const n of TAFSIR_HIDDEN) expect(entries.find((e) => e.n === n)!.tafsirOf).toBeNull()
+  })
+
+  it('الحكم: al-Anʿam 114 its evidence and the ayah of its tafsir (add-on 0072-add96 §3)', () => {
+    expect(EVIDENCE_AYAH).toEqual({ 84: 'quran:6:114' })
+    expect(entries.find((e) => e.n === 84)).toMatchObject({ name: 'الحكم', ayah: 'quran:6:114', tafsirOf: 'quran:6:114', hadith: null, duas: [] })
   })
 
   it.skipIf(!fs.existsSync(QURAN))('every tafsir ayah shown contains the name', () => {

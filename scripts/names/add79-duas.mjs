@@ -129,18 +129,26 @@ export const DUAS = {
   96: none,
 }
 
-/** add80 §2: الجواد، الحكم، المعطي، المنان: their tafsir was of an ayah without the name (آل عمران 8، الأعراف 89، القصص 24). */
-export const TAFSIR_HIDDEN = [83, 84, 93, 94]
+/** add80 §2: الجواد، المعطي، المنان: their tafsir was of an ayah without the name (آل عمران 8، القصص 24). */
+export const TAFSIR_HIDDEN = [83, 93, 94]
 
-/** The three entries left with no quoted text on the card (no evidence ayah or hadith, no dua with the name): the
- *  readings alone, until the coordinator decides on the proposals of the review list. */
-export const NO_QUOTE = [84, 93, 94]
+/** add96 §3 (the coordinator, 2 November 09:10): الحكم's evidence, and the ayah of its tafsir slide, is al-Anʿam 114
+ *  {أَفَغَيْرَ اللَّهِ أَبْتَغِي حَكَمًا}, an ayah the scholars cite for the name. Its old tafsir (al-Aʿraf 89) was of a dua by
+ *  «خير الفاتحين», so it was hidden by add80 §2. The tafsir is shown under an ayah the card shows (partsOf), hence the
+ *  evidence. */
+export const EVIDENCE_AYAH = { 84: 'quran:6:114' }
+
+/** The two entries left with no quoted text on the card (no evidence ayah or hadith, no dua with the name): the
+ *  readings alone. */
+export const NO_QUOTE = [93, 94]
 
 /** The entry's duas and tafsir as add79 §2 and add80 §2 set them. */
 export function apply79(e) {
   const d = DUAS[e.n]
   if (!d) throw new Error(`add79: no decision for entry ${e.n}`)
-  return { ...e, duas: d.duas.map((x) => ({ ...x })), tafsirOf: TAFSIR_HIDDEN.includes(e.n) ? null : e.tafsirOf }
+  const ev = EVIDENCE_AYAH[e.n]
+  if (ev && e.ayah && e.ayah !== ev) throw new Error(`add96: entry ${e.n} already has the evidence ${e.ayah}`)
+  return { ...e, ...(ev ? { ayah: ev } : {}), duas: d.duas.map((x) => ({ ...x })), tafsirOf: ev ?? (TAFSIR_HIDDEN.includes(e.n) ? null : e.tafsirOf) }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
@@ -148,5 +156,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const data = JSON.parse(fs.readFileSync(file, 'utf8'))
   data.entries = data.entries.map(apply79)
   fs.writeFileSync(file, `${JSON.stringify(data, null, 1)}\n`)
-  console.log(`add79: ${data.entries.filter((e) => e.duas.length).length} entries with a dua, ${data.entries.filter((e) => !e.duas.length).length} without; tafsir hidden for ${TAFSIR_HIDDEN.length}`)
+  console.log(`add79/add96: ${data.entries.filter((e) => e.duas.length).length} entries with a dua, ${data.entries.filter((e) => !e.duas.length).length} without; tafsir hidden for ${TAFSIR_HIDDEN.length}`)
 }

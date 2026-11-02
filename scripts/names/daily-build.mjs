@@ -394,7 +394,8 @@ const entries = main.map((b) => {
     readings,
   })
   for (const d of e79.duas) (d.kind === 'ayah' ? ayahIds : hadithIds).add(d.id)
-  if (!c.ayah && !c.hadith && !c.meaningAyah && !e79.duas.length && !NO_QUOTE.includes(b.n)) fail(`entry ${b.n} «${b.name}» has nothing matched to show`)
+  if (e79.ayah) ayahIds.add(e79.ayah)
+  if (!e79.ayah && !c.hadith && !c.meaningAyah && !e79.duas.length && !NO_QUOTE.includes(b.n)) fail(`entry ${b.n} «${b.name}» has nothing matched to show`)
   return e79
 })
 // Add-on 0072-add1: the appendix («أسماء مضافة أو مختلف في عدّها»), not in the daily rotation: each entry's name and

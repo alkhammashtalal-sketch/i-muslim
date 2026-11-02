@@ -233,9 +233,11 @@ describe('data/names-daily.json', () => {
     for (const e of four) {
       expect(e.hadith, e.name).toBeNull()
       // Add-ons 0072-add79 §2 and 0072-add80 §2: their dua and its tafsir named another name (آل عمران 8، الأعراف 89،
-      // القصص 24), so both are hidden (worker/test/names-card-0072.test.ts).
+      // القصص 24), so both are hidden (worker/test/names-card-0072.test.ts). Add-on 0072-add96 §3: الحكم alone has an
+      // evidence since, al-Anʿam 114, with its tafsir.
       expect(e.duas, e.name).toEqual([])
-      expect(e.tafsirOf, e.name).toBeNull()
+      if (e.name === 'الحكم') expect(e).toMatchObject({ ayah: 'quran:6:114', tafsirOf: 'quran:6:114' })
+      else expect(e.tafsirOf, e.name).toBeNull()
     }
     // al-Jawad keeps the ayah the file gives for the meaning, shown as such.
     expect(entries.find((e) => e.name === 'الجواد')!.meaningAyah).toBe('quran:3:8')
