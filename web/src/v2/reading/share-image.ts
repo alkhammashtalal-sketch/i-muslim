@@ -59,6 +59,24 @@ function wrapAyah(ctx: CanvasRenderingContext2D, text: string, width: number): s
   return wrap(ctx, words, width)
 }
 
+/** The ayah's face registered and loaded, then (up to two seconds) until the canvas draws `text` in it: added by script,
+ *  a face is drawn by a canvas only a moment after it has loaded, and a measure taken before lays the ayah out in the
+ *  face after it (its letters then measured the same before a serif and a monospace face, as the test checks). */
+async function hafsReady(text: string) {
+  await loadHafs()
+  // a face after it that fails (a network error) does not stop the wait
+  await document.fonts.load(`400 64px ${HAFS}`, text).catch(() => undefined)
+  const c = document.createElement('canvas').getContext('2d')
+  if (!c) return
+  const own = () => {
+    c.font = '40px "Cards Hafs", serif'
+    const a = c.measureText(text).width
+    c.font = '40px "Cards Hafs", monospace'
+    return a === c.measureText(text).width
+  }
+  for (let i = 0; i < 120 && !own(); i++) await new Promise((r) => setTimeout(r, 16))
+}
+
 /** The ayah laid out in the Complex's face (add-on 0072-add117, as the cards, add-on 0072-add114): source (أ)'s text as it
  *  is with its number after it, which the face draws in its end-of-ayah ornament; broken between words only, a waqf mark
  *  or the number never at a line's head; its lines never nearer than LINE_GAP of ink (measured column by column, as the
@@ -96,7 +114,7 @@ export async function drawAyahImage(input: ImageInput): Promise<HTMLCanvasElemen
   const H = input.shape === 'story' ? 1920 : 1080
   const c = COLORS[input.look]
   try {
-    await Promise.all([loadHafs().then(() => document.fonts.load(`400 64px ${HAFS}`, `${input.text} ${input.ayaLabel}`)), document.fonts.load(`700 44px ${NASKH}`, input.suraName), document.fonts.load(`32px ${UI_FONT}`, input.sourceLine), document.fonts.load(`500 34px ${UI_FONT}`, input.refLine)])
+    await Promise.all([hafsReady(`${input.text} ${input.ayaLabel}`), document.fonts.load(`700 44px ${NASKH}`, input.suraName), document.fonts.load(`32px ${UI_FONT}`, input.sourceLine), document.fonts.load(`500 34px ${UI_FONT}`, input.refLine)])
   } catch {
     // fonts unavailable: the canvas falls back to the system's
   }
@@ -294,7 +312,7 @@ export async function drawNameImage(input: NameImageInput): Promise<HTMLCanvasEl
   const ev = input.evidence
   try {
     await Promise.all([
-      ev.kind === 'ayah' ? loadHafs().then(() => document.fonts.load(`400 64px ${HAFS}`, `${ev.text} ${ev.ayaLabel}`)) : document.fonts.load(`64px ${NASKH}`, ev.text),
+      ev.kind === 'ayah' ? hafsReady(`${ev.text} ${ev.ayaLabel}`) : document.fonts.load(`64px ${NASKH}`, ev.text),
       document.fonts.load(`700 64px ${NASKH}`, input.name),
       document.fonts.load(`32px ${UI_FONT}`, input.sourceLine),
       document.fonts.load(`600 32px ${UI_FONT}`, input.title),
