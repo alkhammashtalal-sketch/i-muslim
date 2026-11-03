@@ -351,3 +351,288 @@
 - مخفي، لا معطّل (`WORD_AUDIO = false` في `web/src/quran/word-audio.ts`).
 - الموصل جاهز لعامل QF: `GET /api/qf/word-audio/<sura>/<aya>/<word>`، ويعيد `{ audio_url }`. يُطلب للآيات التي تطابق قسمتها قسمة QUL وحدها (`split` في ملف كل سورة).
 - السطر الخفيف «المس أي كلمة لمعناها» ما دام الصوت مخفيًا.
+
+
+## الملحقات 0072-add118 و0072-add119 و0072-add120: مصادر القارئ الموسَّع ورخصها (3 نوفمبر 2026)
+
+قُرئ كل ما يلي يوم 3 نوفمبر 2026، ولم يُبنَ شيء ولم يتغير كود. كل نص منقول بحروفه من صفحته. والأسرار لم تُقرأ: ما احتاج مفاتيح Quran Foundation أُخذ من العامل `i-muslim-next` (طلبات GET مفتوحة)، أو كُتب ما يلزم للوصول إليه.
+الخلاصة للمنسّق في `relay/w1/0072-review-queue/reader-qf/sources-summary.md`.
+
+### 1. Quran Foundation (ك): الشروط بنصها
+
+- **الرابط:** https://api-docs.quran.foundation/legal/developer-terms/ («Last updated: 2026-10-11»، لم تتغير منذ قراءة 1 نوفمبر). والعنوان https://api-docs.quran.foundation/legal نفسه يرد 404؛ وتحته صفحتان فقط: شروط المطوّرين، و`/legal/developer-privacy/`.
+- **العرض والتعديل (§2.2):**
+  > Developer may display QF Content to end users within the Application, provided that: The text of the Quran is not modified in any way. QF Content is not sold, sublicensed, or redistributed, except as expressly permitted below.
+  >
+  > Any snippets of QF Content must be presented in a manner that preserves their original context and meaning, and you may not arrange or display snippets in a way that alters or misrepresents the intended message of the source material.
+  >
+  > Private backend versus redistribution. Serving QF Content from a Developer-controlled backend within the Application's end-user experience is not, by itself, redistribution.
+- **الجمع والحدود (§3.1):**
+  > Attempt to extract, scrape, or index QF Content or User Data outside the API responses.
+  >
+  > Exceed published rate limits or quotas or attempt to circumvent technical restrictions.
+- **التخزين (§3.1):**
+  > Cache or store QF Content longer than 1 week unless it is obtained and maintained through the Content Sync APIs listed under Content Available for Offline Sync, or consists of font files or Mushaf images cached or bundled as described below. If a content resource is available through Content Sync, Content Sync is the only permitted path for obtaining and maintaining an offline copy of that resource; do not build an offline copy from regular API responses. When using Content Sync, you must perform a next sync at least every 7 days when connectivity to QF permits and apply all available changes.
+  >
+  > Prepackaged content. The Content Sync storage exception does not itself authorize distributing a prepackaged database or build-time bundle of QF Content.
+- **الخطوط وصور المصحف داخل التطبيق (§3.1):**
+  > A Developer may cache or bundle font files and Mushaf images obtained through QF APIs or documented CDN URLs for use in an Application if the Developer maintains an active account in the Developer Console and credits Quran Foundation in a reasonably accessible place in the Application or its associated credits. The files may be distributed only as an integrated part of the Application. They may not be offered separately to others—for example, through the Developer's own API, asset package, or standalone download.
+- **الحدود الرقمية (§7):** لا رقم منشور، والرقم سرّ عندهم:
+  > Any non-public information disclosed by QF (including access tokens, rate-limit values, or unpublished documentation) is QF Confidential Information.
+  - وفي البدء السريع: «429 — Respect rate limits; retry later with bounded exponential backoff and jitter.»
+- **ذكر المصدر** (https://api-docs.quran.foundation/docs/tutorials/faq/):
+  > What attribution or copyright information should I show? The Developer Terms reserve all rights not expressly granted. For Connected Apps, display attribution wherever Quranic content is surfaced: "Quran data provided by Quran.Foundation." Also credit translations, tafsir editions, and recitations by their named source or edition.
+  - وفي دليل الخطوط مثال السطر: «Quran fonts provided by Quran Foundation.»
+- **الصوت بلا إنترنت** (الأسئلة الشائعة نفسها):
+  > The Content Sync exception covers the rows returned by that API; recitation rows contain audio URLs, not the underlying recording files.
+- **ما يجوز لنا:**
+  - عرض نصوصهم وتوقيتهم من العامل، وكاش أقل من أسبوع.
+  - حزم ملفات الخطوط في التطبيق، بحساب نشط في Developer Console وسطر «Quran Foundation» في «المصادر والشكر».
+  - نسخة بلا إنترنت عبر Content Sync وحده، ومزامنة كل 7 أيام.
+- **ما لا يجوز:**
+  - قاعدة بيانات أو ملف بناء فيه محتواهم (النص، والكلمة بكلمة، والتوقيت، وتخطيط الصفحات `code_v2`).
+  - عرض الخطوط للتنزيل منفصلة، ومستودعنا عام، فلا تدخل git (كما فعل `scripts/qf/qcf-fonts.mjs`).
+  - تعديل نص القرآن، أو عرض مقطع يغيّر معناه.
+- **سؤال للمنسّق:** ملفات الصوت نفسها ليست من صفوف Content Sync، فتنزيل تلاوة QF للاستماع بلا إنترنت غير منصوص عليه.
+
+### 2. Quran Foundation: الموارد المطلوبة وما وُثّق منها
+
+| المورد | أين | الوصول | المتاح كما في وثائقهم |
+| --- | --- | --- | --- |
+| خطوط QCF V1 (604) | `https://verses.quran.foundation/fonts/quran/hafs/v1/woff2/p{PAGE}.woff2` (وwoff وttf) | علني، رد 200 اليوم | «Traditional Madani Mushaf look»، المصحف 2. وفي QUL اسمه «Mushaf Al Madinah V1 ( 1405H print )» |
+| خطوط QCF V2 (604) | `…/hafs/v2/woff2/p{PAGE}.woff2` | علني | «Modern Madani Mushaf (recommended)»، المصحف 1. وفي QUL «( 1421H print )» |
+| خطوط QCF V4 تجويد (604) | `…/hafs/v4/colrv1/woff2/p{PAGE}.woff2`، و`…/v4/ot-svg/{light,dark,sepia}/woff2/p{PAGE}.woff2` | علني | «Colored Tajweed rules»، المصحف 19 |
+| خط QPC Hafs | `…/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2` | علني | لحقل `text_qpc_hafs`، المصحف 5 |
+| خط IndoPak Nastaleeq | `…/hafs/nastaleeq/indopak/indopak-nastaleeq-waqf-lazim-v4.2.1.woff2` | علني | لحقل `text_indopak_nastaleeq` وحده، المصحفان 6 و7 |
+| رموز الصفحات `code_v1`/`code_v2` ومواضع الأسطر | `/verses/by_page/{n}?words=true&word_fields=code_v2,…&mushaf=1` | بالمفتاح؛ ويمر اليوم من `/api/qf/page/:n` في العامل | محتوى QF: أسبوع، أو Content Sync `mushafs:{id}` («Font files and images are not included») |
+| صور صفحات المصحف | — | — | الشروط تذكر «Mushaf images»، ولم أجد في الوثائق رابطًا موثقًا لها. وفي مخطط الآية حقلا `image_url` و`image_width` بلا شرح |
+| `text_uthmani_tajweed` | https://api-docs.quran.foundation/docs/content_apis_versioned/4.0.0/quran-verses-uthmani-tajweed/ ، وصفوف `word` في `quran_core:1` | بالمفتاح؛ لا مسار له في العامل | «Uthmani color coded tajweed text of ayah». وفحص نسخة QUL منه في `relay/w1/0072-review-queue/tajweed-report.md` |
+| الكلمة بكلمة | `words=true&language={iso}`، وContent Sync `word_by_word_translations` | بالمفتاح؛ لا مسار له في العامل | «Language to fetch word-by-word translations». ولا قائمة باللغات في الوثائق |
+| النطق اللاتيني للكلمة | `transliteration` في الكلمة، وContent Sync `word_by_word_transliterations` (المورد 60) | بالمفتاح | `language_name: english` وحدها في أمثلتهم |
+| التلاوة بتوقيت الكلمات | `/chapter_recitations/{reciter_id}/{chapter}?segments=true`، وContent Sync `chapter_recitations` | بالمفتاح؛ ويمر من `/api/qf/recitation/:qf/:sura` | «segments ([word_index, start_ms, end_ms])». والقائمة `/resources/chapter_reciters` فيها `style` و`qirat` لكل قارئ |
+| القراءات (القرّاء، والرواة، والمواضع) | `…/list-qiraat-readers/` و`…/get-qiraat-matrix-by-verse/` و`…/get-qiraat-juncture/` | **الإنتاج وحده، وبصلاحية `qiraat.read`**، وليست في طلب الصلاحيات (`relay/w1/0072-qf-keys.md` §0) | «the reciters whose readings are compared»، وسيرة لكل قارئ وراوٍ (`bio`)، ولكل قراءة `explanations` فيها `source` |
+
+**الكلمة بكلمة للغات العشر:**
+- وثائق QF لا تذكر اللغات. والمعروف من موارد QUL (qul.tarteel.ai، منسوبة إلى QuranWBW.com)، ولم تُقابل بواجهة QF، هو:
+
+| اللغة | الترجمة | النطق اللاتيني |
+| --- | --- | --- |
+| en | 92 | الإنجليزية (60) |
+| ur | 93 | لا يوجد بلغته |
+| id | 96 | لا يوجد بلغته |
+| tr | 99 | لا يوجد بلغته |
+| fr | 95 | لا يوجد بلغته |
+| bn | 94 | لا يوجد بلغته |
+| hi | 44 | لا يوجد بلغته |
+| ms | لا يوجد | لا يوجد بلغته |
+| es | لا يوجد | لا يوجد بلغته |
+| ar | لا يُحتاج | لا يوجد بلغته |
+
+- الملايوية والإسبانية بالإنجليزية أو تُخفى (add118 §3)، ولا ترجمة آلية.
+- **للتأكيد من QF:** مسار في العامل يطلب `/verses/by_key/1:1?words=true&language={iso}` لكل لغة من العشر، ويرد اللغة التي رجعت.
+
+**القرّاء العشرة على QF** (من العامل `i-muslim-next` على الإنتاج، 3 نوفمبر):
+- `/api/qf/reciters` يرد `candidates: [{ mp3quran: 118, qf: 6, name: "Mahmoud Khaleel Al-Husary" }]` و`passed: [6]`.
+  - فالحصري وحده يتعيّن، وتوقيته يجتاز الفحص.
+  - وفيه توقيت الكلمات: `/api/qf/recitation/6/1` يرد 7 آيات، وأربع كلمات موقوتة في 1:1، والصوت من `download.quranicaudio.com/qdc/khalil_al_husary/murattal/`.
+- **التسعة الآخرون** (الشريم، والمنشاوي، والأخضر، وبصفر، والسويسي، والجهني، والقاسم، والرفاعي، والحذيفي): لم يتعيّنوا بأسمائهم في قائمة QF.
+  - المطابقة في `worker/src/config/qf-extras.json` تقبل قارئًا «Hafs murattal» واحدًا لكل اسم. فإما ليسوا فيها، وإما تكرروا (كالمنشاوي مرتلًا ومجودًا).
+  - وتأكيد ذلك يحتاج القائمة كاملة من العامل.
+  - **وإلى أن يتعيّنوا:** «لا مصدر معتمد بعد» لتوقيتهم، فتوقيت mp3quran لهم فشل في الفحص («البند 6: القرّاء» أعلاه).
+
+### 3. خطوط مجمع الملك فهد (أ٢): الرخصة والروايات
+
+- **الموقع:** https://fonts.qurancomplex.gov.sa/ ، وفيه «الخطوط» و«القراءات العشر» https://fonts.qurancomplex.gov.sa/ten-readings ، ولا صفحة شروط.
+- **الرخصة:** داخل كل خط (جدول `name`، المعرّف 13)، وهي نفسها المنقولة في «البند 1: خطوط المجمع» أعلاه. وقرأتها اليوم في خط النستعليق الجديد أدناه حرفًا بحرف: «Permission is hereby granted, Free of Cost, to any person obtaining a copy of this Font accompanying this license, the rights to Use, Copy, Distribute, subject to the following conditions: 1. The Font Software cannot be Sold, Modified, Altered, Translated, Reverse Engineered, Decompiled, Disassembled, Reproduced or Attempted to discover the Source Code of this Font in no means.» و`fsType` = 0.
+  - **يجوز:** الاستعمال والنسخ والتوزيع مجانًا، بالملف كما هو.
+  - **لا يجوز:** البيع، ولا التعديل، فلا تقطيع ولا تحويل إلى woff2.
+- **حفص V1 وV2:** خطوط صفحات QCF (1405هـ و1421هـ) **ليست في موقع المجمع**؛ قرأت قائمة روابطه كلها اليوم.
+  - ولحفص فيه الخط الحاسوبي بإصداراته 3.0 و2.2 و0.13، وليست خطوط صفحات.
+  - فصفحات V1 وV2 لا تأتي إلا من QF (القسمان 1 و2 هنا)، ونصها يُقابل بنص المجمع.
+
+| الرواية | ملف المجمع | النص | الخط | الآيات في الملف | الصفحات | الحال |
+| --- | --- | --- | --- | --- | --- | --- |
+| حفص عن عاصم | `fonts/KFGQPC-Hafs-V30.zip` (3.0)، و2.2، و0.13 | Word بالمصحف كاملًا | نعم | 6,236 | لا تقسيم صفحات في الملف | في التطبيق |
+| ورش عن نافع | `fonts/KFGQPC-Warsh-V30.zip` (وفي «القراءات العشر» 2.1) | Word | نعم | 6,214 | لا | في التطبيق |
+| قالون عن نافع | `fonts/KFGQPC-Qalun-V30.zip` (و2.1) | Word | نعم | 6,214 | لا | في التطبيق |
+| الدوري عن أبي عمرو | `wp-content/uploads/2022/11/UthmanicDouri_V20.zip` (2.0) | Word | نعم | 6,217 | لا | في التطبيق؛ وسؤال العدّ قائم |
+| شعبة عن عاصم | `fonts/KFGQPC-Shubah-V30.zip` (و2.0) | Word | نعم | 6,236 | لا | في التطبيق |
+| السوسي عن أبي عمرو | `fonts/KFGQPC-Susi-V30.zip` (3.0)، و`fonts/legacy/UthmanicSousi_V20.zip` (2.0) | Word | نعم | 3.0: الملك 1–8 ثم 10–31. **2.0: 6,217، والملك 1–30** | لا | **2.0 يجتاز الفحص كله: مرشح، يحتاج قرارًا** |
+| البزي عن ابن كثير | `fonts/KFGQPC-Bazzi-V30.zip` (و2.0) | Word | نعم | 6,220 | لا | في التطبيق |
+| قنبل عن ابن كثير | `wp-content/uploads/2022/11/UthmanicQunbul_V20.zip` (2.0) | Word | نعم | 6,220 | لا | في التطبيق |
+| حفص، خط نستعليق | `wp-content/uploads/2022/11/HafsNastaleeq-Ver10.zip` (0.10) | `.doc` بالمصحف كاملًا | KFGQPC Nastaleeq | 114 سورة، و6,236 رقم آية | 610 فاصل صفحة في الملف | **جديد: القسم 6 أدناه** |
+
+- **فحص السوسي 2.0:** بمستخرج المستودع نفسه (`parseDocx` و`problems` من `scripts/ingest/qurancomplex-uthmani.mjs`)، بلا تغيير فيه، من نسخة في مجلد مؤقت.
+  - النتيجة: 114 سورة، و6,217 آية (عدد الدوري نفسه، وهما راويا أبي عمرو)، و0 مشكلة في البنية.
+  - **سؤال للمنسّق:** يدخل السوسي من الإصدار 2.0، وهو ملف المجمع نفسه في صفحة الرواية؟
+- **لا رواية غير هذه الثمان في موقع المجمع.** فلا نص لخلف، ولا للكسائي، ولا لابن عامر، ولا لأبي جعفر، ولا ليعقوب.
+  - وmp3quran فيه تلاوات بها (القسم 5)، ولا تُعرض بلا نص روايتها من المجمع.
+
+### 4. فحص النص (بيانات فقط، والسكربتات في مجلد مؤقت)
+
+**ملف المجمع المرجع:**
+- لا ملف `ayat.json` في المستودع. «`ayat.json`» في لوحات الكروت (r3–r6) مقتطف ست آيات من ملف المجمع.
+- والملف الكامل هو حفص 3.0 `data/raw/qurancomplex/KFGQPC-Hafs-V30.zip`، ويخرجه المستخرج إلى `web/public/uthmani/hafs.json` (خارج git، وغير مبني في هذه النسخة).
+- بنيتُه بدالة `build()` من المستخرج نفسه إلى المجلد المؤقت: 6,236 آية في 114 سورة.
+
+**نص QF (`text_qpc_hafs`) مقابل ملف المجمع، حرفًا بحرف، في 6,236 آية:**
+- **من أين:** من العامل `i-muslim-next` على إنتاج QF، بالمسار القائم `/api/qf/page/:n` (الصفحات 604 كلها، طلب كل ثانية إلى ثانيتين، 3 نوفمبر). يرد لكل كلمة `q` (`text_qpc_hafs`) و`u` (`text_uthmani`) من `/verses/by_page/{n}?mushaf=1`.
+- **الحفظ:** في مجلد مؤقت، وحُذفت الصفحات بعد العدّ (شرط الأسبوع).
+- **المقابلة:** كلمات كل آية بترتيبها بكلمات المجمع، و«۞» في أول الكلمة عند QF يقابل علامة الربع في ملف المجمع (0 خلاف في مواضعها).
+- **الكلمات:** 77,429 عند QF و77,432 في ملف المجمع.
+
+| النتيجة (`text_qpc_hafs`) | الآيات |
+| --- | --- |
+| مطابقة حرفًا بحرف | 2,686 |
+| لا فرق إلا رمز التنوين المفتوح (QF: U+065E/0657/0656، والمجمع: U+08F1/08F0/08F2) | 3,500 |
+| الحروف واحدة والقسمة إلى كلمات مختلفة (2:181 و8:6 و13:37 و37:130: كلمتا المجمع «بَعۡدَ» «مَا» كلمة واحدة عند QF) | 4 |
+| تطويل عند QF في «كـَلَّا» (33 موضعًا، مثل مريم 79 و82) | 33 |
+| مسافة عند QF قبل علامة السجدة «۩» (9 آيات)، و«لَّوۡ مَا» عند QF و«لَّوۡمَا» عند المجمع (الحجر 7) | 10 |
+| علامة مختلفة: هود 41 «مَجۡر۪ىٰهَا» (U+06EA) و«مَجۡرٜىٰهَا» (U+065C)؛ فاطر 43 «ٱلسَّيِّئُ» ئ مركّبة (U+0626) ومفكوكة (U+064A U+0654)؛ الطور 37 «ٱلۡمُصَۜيۡطِرُونَ» سين صغيرة فوق (U+06DC) وتحت (U+06E3) | 3 |
+| **المختلفة حرفًا بحرف** | **3,550 من 6,236** |
+
+- **فشرط add118 «0 اختلاف» لا يتحقق كما هو.**
+  - ولو عُدّ رمز التنوين المفتوح فرق ترميز (كما في add72 للتجويد)، بقيت **50 آية**: 46 بحرف أو علامة، و4 بالقسمة.
+  - وفرق الطور 37 علامة ضبط تمس الأداء، فيُعرض على المراجع الشرعي، ولا يُحكم فيه آليًا.
+- **`text_uthmani` من QF:** رسم آخر (سكون U+0652، وتطويل، وى). يطابق المجمع في 63 آية فقط، فلا يصلح للصفحات.
+- **حد الفحص:** المقابلة على نص QF للكلمة، لا على رموز الخط `code_v2` المرسومة. فهي تعتمد على صحة ربط QF بين الرمز ونصه (كما في قسم add71 على فرع `qf-0072`).
+- **للمقارنة، نسخة QUL المحلية** (`data/sources/qul/verses`، الحقل `text_qpc_hafs` للآية): 2,630 مطابقة، والفروق من الأصناف نفسها.
+
+**حقيقة add118 §0: الكلمات واحدة والرسم مختلف.** نص (أ) من `data/processed/quran.jsonl`، ونص المجمع من ملفه:
+
+| الآية | (أ) quran.ksu.edu.sa | ملف المجمع (حفص 3.0) | الفرق |
+| --- | --- | --- | --- |
+| المزمل 4 | أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا | أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا | ألف الوصل U+0671، والسكون U+06E1، و«ءا» مكان «آ» |
+| الفاتحة 4 | مَالِكِ يَوْمِ الدِّينِ | مَٰلِكِ يَوۡمِ ٱلدِّينِ | الألف الخنجرية U+0670 في رسم المصحف مكان الألف |
+| البقرة 21 | يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ … | يَٰٓأَيُّهَا ٱلنَّاسُ ٱعۡبُدُواْ رَبَّكُمُ … | النداء كلمتان في (أ) وكلمة في رسم المصحف، و«واْ» بألف فارقة |
+
+- **في الآيات كلها:** النصان متطابقان حرفًا بحرف في 21 آية من 6,236 فقط.
+- **وعدد الكلمات:** يختلف في 369 آية حتى بعد إسقاط علامات الوقف المنفصلة في (أ)، مثل «يَا أَيُّهَا».
+- **فربط الكلمة** (التجويد، والكلمة بكلمة، وتوقيت الكلمات) يكون بكلمات المجمع، لا بكلمات (أ).
+
+### 5. تلاوات الروايات في mp3quran.net (و)
+
+**الرخصة:** https://www.mp3quran.net/ar/privacy ، قُرئت اليوم ولم تتغير: «الحقوق: جميع الحقوق متاحة للجميع و يحق لأي زائر أو مطور استخدام اي مادة أو رابط من الموقع».
+
+**الحقول:**
+- **`/api/v3/reciters?language=ar`:** 244 قارئًا. لكل قارئ `moshaf[]` بحقوله `id` و`name` و`rewaya_id` و`moshaf_type` و`surah_total` و`server` و`surah_list`.
+- **`/api/v3/riwayat`:** 20 رواية بأرقامها، منها: 1 حفص عن عاصم، و2 ورش عن نافع، و5 قالون عن نافع، و13 الدوري عن أبي عمرو، و15 «شعبة  عن عاصم» (بمسافتين في المصدر)، و7 السوسي عن أبي عمرو، و4 البزي عن ابن كثير، و6 قنبل عن ابن كثير. وفيها أيضًا 21 «المصحف المعلم» و22 «المصحف المجود».
+- **`/api/v3/ayat_timing/reads`:** 115 تلاوة موقوتة، ولكل واحدة حقل `rewaya`.
+
+**أمثلة بحقولها:**
+- `{"reciter":118,"name":"محمود خليل الحصري","moshaf":{"id":120,"name":"ورش عن نافع - مرتل","rewaya_id":2,"moshaf_type":21,"surah_total":114,"server":"https://cdn.mp3quran.net/audio/mahmoud-husary/r3/"}}`
+- والحصري أيضًا: 270 «قالون عن نافع - مرتل» (`rewaya_id` 5)، و269 «الدوري عن أبي عمرو - مرتل» (13).
+- `{"reciter":272,"name":"عكاشة كميني","moshaf":{"id":296,"name":"البزي عن ابن كثير - مرتل","rewaya_id":4,"moshaf_type":41,"surah_total":114}}`
+- `{"reciter":39,"name":"صابر عبدالحكم","moshaf":{"id":327,"name":"شعبة عن عاصم - المصحف المجود","rewaya_id":15,"moshaf_type":152,"surah_total":114}}`
+
+**التلاوات بغير حفص، بالمصاحف** (`moshaf_type`):
+- **ورش:** 14، ومن طريق الأزرق 2، ومن طريق الأصبهاني 1.
+- **قالون:** 12، ومجوّدان، ومن طريق أبي نشيط 1.
+- **الدوري عن أبي عمرو:** 6، ومجوّد 1.
+- **شعبة:** 3، ومجوّد 1.
+- **السوسي:** 2، و**البزي:** 2، و**قنبل:** 1، و«البزي وقنبل»: 1.
+- **وبروايات لا نص لها من المجمع:** خلف، والدوري عن الكسائي، وابن ذكوان، وهشام، وابن جماز، ويعقوب.
+
+**الموقوتة منها (12)، والرواية من حقل `rewaya` نفسه:**
+
+| الرواية | التلاوات (رقم القراءة) |
+| --- | --- |
+| ورش عن نافع | القارئ ياسين (14)، والعيون الكوشي (16)، وعمر القزابري (80)، والحصري (120)، ومحمد سايد (134) |
+| قالون عن نافع | الحذيفي (75)، والدوكالي محمد العالم (208)، والحصري (270) |
+| السوسي عن أبي عمرو | عبدالرشيد صوفي (65) |
+| الدوري عن أبي عمرو | الحصري (269) |
+| البزي عن ابن كثير | عكاشة كميني (296) |
+| شعبة عن عاصم | الحذيفي (305) |
+
+- تمر على فحوص التوقيت نفسها (`scripts/ingest/recitation-timing.mjs`) قبل أي عرض.
+- وسطر «القارئ ← الرواية» يُبنى من `rewaya` كما هو.
+
+**المصحف المعلّم (`moshaf_type` 13):**
+- **المنشاوي:** المصحف 114، «حفص عن عاصم - المصحف المعلم»، 114 سورة، `https://cdn.mp3quran.net/audio/muhammad-minshawi/r3/`. **بلا توقيت آيات** في `ayat_timing/reads`.
+- **الحصري: لا مصحف معلّم له في mp3quran.** مصاحفه: حفص مرتل، وحفص مجوّد، وورش، وقالون، والدوري.
+- **وفيه معلّمون غيرهما:** أيمن رشدي سويد (10925، 114 سورة)، وصابر عبدالحكم (326، 114، «القصر»)، وعبدالبارئ محمد (91 سورة)، والحسيني العزازي (57)، وماهر المعيقلي (38)، وعبدالله الموسى (38). كلهم بلا توقيت.
+- **على QF:** الأسلوب «muallim» موجود في `/resources/recitation_styles` («Muallim is teaching style recitation of Holy Quran»).
+  - ولم أتحقق من قارئ معلّم بعينه: لا مسار في العامل لقائمة التلاوات آية آية `/resources/recitations`.
+- **فالحصري المعلّم: «لا مصدر معتمد بعد»** حتى يُتحقق منه في QF.
+- **وتكرار الآية في المعلّم** يحتاج توقيت آيات، ولا توقيت لمعلّم المنشاوي في mp3quran. سؤال للمنسّق.
+
+### 6. المصحف الهندي/الباكستاني (نستعليق، 15 و16 سطرًا)
+
+- **للمجمع طبعة حاسوبية بهذا الرسم:** «رواية حفص نستعليق»، https://fonts.qurancomplex.gov.sa/nastaleeq-reading ، «خط رواية حفص نستعليق – الإصدار: 0.10 – الحجم: 464 كيلوبايت».
+  - **الملف:** `HafsNastaleeq-Ver10.zip` (SHA-256 `56543ae7…`)، وفيه `HafsNastaleeq Ver10.otf` و`HafsNastaleeq Ver10.doc`.
+  - **في جدول الخط:**
+    - الاسم «KFGQPC Nastaleeq»، والإصدار «Version 0.10».
+    - الحقوق: «copyrighted, (2010), King Fahd Glorious Quran Printing Complex. ISBN: 978-603-8187-36-4, Accession No. 1438/1338».
+    - المصمم: «Alif Lam Mim Tech. (Ashfaq A. Niazi)».
+    - الرخصة: نص المجمع نفسه.
+  - **ملف Word:** المصحف كاملًا (114 عنوان سورة، و6,236 رقم آية، و610 فواصل صفحات)، وتذييله «خط النسخ الحاسوبي ـ حفص نستعليق ـ مجمع الملك فهد لطباعة المصحف الشريف ـ النسخة رقم ١٠».
+  - **الرسم هندي** («بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ»)، والكلمات حفص.
+  - **لم يُفحص بعد:** عدد الأسطر في الصفحة، ومقابلة كلماته بحفص المجمع كلمة كلمة.
+- **في QF:**
+  - المصحف 6 «IndoPak 15-line» (610 صفحات)، والمصحف 7 «IndoPak 16-line» (548 صفحة).
+  - بالحقل `text_indopak_nastaleeq` وخط `indopak-nastaleeq-waqf-lazim-v4.2.1`.
+  - ولا تذكر وثائقهم ناشر الطبعة ولا مصمم الخط.
+- **الناشرون الأصليون كما يسميهم QUL** (https://qul.tarteel.ai/mushaf_layouts ، قُرئ اليوم):
+  - «Indopak 15 lines - Qudratullah» (610).
+  - و«Indopak 16 lines - Taj company» (548).
+  - و«Indopak 14 lines Pak company» (731).
+  - وفيه أيضًا «QPC Hafs Nastaleeq 15 lines» (610) و«16 lines» (548)، أي خط المجمع على التخطيطين.
+- **الرخصة:** لم أقرأ رخصة من تاج كمبني ولا من قدرت الله كمبني، ولم أقابل نص طبعتهما. **يحتاج المنسّق.**
+- **أقترح للقرار، ويحتاج موافقة:** نص المجمع النستعليق وخطه، فهو يحقق «النص من مجمع الملك فهد». والتخطيط (15 أو 16 سطرًا) من QF بشروطها.
+
+### 7. صور القرّاء
+
+- **mp3quran:** بلا صور («الملحق 0072-add62 §3: صور القرّاء» أعلاه). و**QF:** لا حقل صورة في `/resources/chapter_reciters` ولا في `/resources/recitations`.
+- **ويكي بيانات (P18) للعشرة، والرخصة من صفحة كل ملف:**
+
+| القارئ | الملف | الرخصة كما في كومنز | الرافع | المقاس |
+| --- | --- | --- | --- | --- |
+| الشريم | `File:Saud Shuraim doing the Khutbah.png` | CC BY-SA 4.0 | User:Sobi2203 | 350×470 |
+| الحصري | `File:Hussary.jpg` | Public domain | User:Zubairkhan1 | 329×600 |
+| المنشاوي | `File:Elminshwey.jpg` | Public domain | «Unknown author» | 369×407 |
+| الجهني | `File:Abdullah Al Juhany (Cropped).png` | CC BY-SA 4.0 | حساب باسم عربي | 1024×1228 |
+
+- **بلا صورة في ويكي بيانات:** الأخضر، وبصفر، والسويسي.
+- **لم يُفحصوا:** القاسم، والرفاعي، والحذيفي؛ ويكي بيانات ردت 429.
+- **ولا يُستعمل شيء منها** قبل مراجعة الملكية والجودة كمراجعة add62 §3 (الأساس القانوني لـ«Public domain»، ومصوّر لقطة الخطبة، والدقة). **يحتاج المنسّق.** ولا صور مولّدة.
+
+### 8. «عن هذه القراءة»، ومقارنة القراءات، ودروس التجويد
+
+- **ملفات المجمع السبعة بلا تعريف:** لا «التعريف» ولا «طريق» ولا «الشاطبية» في نصها؛ تنتهي بآخر الناس. فلا نص من المجمع لبطاقة «عن هذه القراءة» في ملفاته الحاسوبية.
+- **مرشحان للمنسّق، كلاهما يحتاج قرارًا:**
+  1. **قراءات QF:** القرّاء والرواة بسيرهم، ومواضع الخلاف بقراءاتها وشروحها ومصدر كل شرح (`source`).
+     - في الإنتاج وحده، وبصلاحية `qiraat.read`، فتُطلب الصلاحية أولًا.
+     - ثم يُقرأ مصدر كل شرح قبل العرض.
+  2. **«التعريف بهذا المصحف» في مصاحف المجمع المطبوعة بالروايات:** لم أجده رقميًا في مواقع المجمع اليوم.
+- **المقارنة (مالك/ملك):** إما مواضع QF (`get-qiraat-matrix-by-verse`)، وإما مقابلة ملفات المجمع بعضها ببعض.
+  - والمقابلة تُظهر فروق الضبط والرسم مع فروق القراءة، فلا تُعرض بلا مراجعة.
+  - **وإلا فلا تُبنى.**
+- **السطر الثابت** «القراءات كلها من عند الله، والاختلاف بينها في الأداء لا في المعنى المناقض» نصه من الملحق، ولا مصدر منشور له بعد. سؤال للمنسّق.
+- **دروس التجويد (المرحلة ج): «لا مصدر معتمد بعد».**
+  - متن «تحفة الأطفال» أو «الجزرية» من shamela.ws (ج) يحتاج إضافة كتاب بقرار طلال.
+  - ولم أجد في الثوابت شرحًا منشورًا برخصة.
+  - وأسماء أحكام الألوان اليوم من QUL (`lib/tajweed_rules.rb`)، لا من متن.
+
+### 9. جدول القرار
+
+| البند | المصدر | الحال |
+| --- | --- | --- |
+| add118 §2.1 صفحات المدينة 604 | الشكل: QF (V2 أو V1) بشروطها. والنص: ملف المجمع | يحتاج قرارًا: نص QF يخالف المجمع في 3,550 آية، منها 3,500 ترميز التنوين وحده، و50 بعده |
+| add118 §2.2 التجويد الملوّن | QUL `text_uthmani_tajweed` على حروف المجمع: 5,940 آية ملوّنة (add77 §1، المنشور على next في 1 نوفمبر). أو QF V4 | جاهز بالقائم؛ وV4 يحتاج قرارًا (نص رموزه غير مقابل) |
+| add118 §2.3 تظليل الكلمة ونطقها | QF `segments`. الحصري (6) وحده اليوم | جاهز للحصري بشروط QF؛ وصوت الكلمة (`wbw/…mp3`) يحتاج قرارًا |
+| add118 §2.4 الكلمة بكلمة | QUL/QF للغات السبع؛ ولا ms ولا es | جاهز للسبع بالقائم؛ وms وes «لا مصدر معتمد بعد» |
+| add118 §2.5 القرّاء العشرة | QF: الحصري وحده. والتسعة | الحصري جاهز؛ والتسعة «لا مصدر معتمد بعد» |
+| add119 (أ) المصحف المعلّم | mp3quran: المنشاوي بلا توقيت. والحصري المعلّم لم يُوجد | يحتاج قرارًا؛ والحصري «لا مصدر معتمد بعد» |
+| add119 (أ) سطر الرواية تحت القارئ | `rewaya` في mp3quran، و`qirat` في QF | جاهز |
+| add119 (ب)1 مصاحف الروايات | المجمع: سبع في التطبيق | جاهز للسبع؛ والسوسي 2.0 يحتاج قرارًا |
+| add119 (ب)2 التلاوات بالروايات | mp3quran: 12 موقوتة | جاهز بعد فحص التوقيت |
+| add119 (ب)3 «عن هذه القراءة» | QF Qiraat، أو تعريف المصحف المطبوع | يحتاج قرارًا |
+| add119 (ب)4 مقارنة القراءات | QF Qiraat | يحتاج قرارًا، وإلا لا تُبنى |
+| add119 (ج) دروس التجويد | — | «لا مصدر معتمد بعد» |
+| add120 1 المدينة V2 | QF V2 | كالبند الأول |
+| add120 2 المدينة V1 | QF V1 (المصحف 2، 1405هـ) | يحتاج قرارًا: كالبند الأول، ولم يُقابل نص V1 (`code_v1`) بعد |
+| add120 3 التجويد V4 | QF V4 (المصحف 19) | يحتاج قرارًا؛ ومقابلته كالبند الأول |
+| add120 4 الهندي/الباكستاني | المجمع «حفص نستعليق» 0.10، والتخطيط من QF (6 أو 7) | يحتاج قرارًا: الناشر الأصلي بلا رخصة مقروءة |
+| add120 5 وضع النص بخط المجمع | المجمع حفص 3.0 أو 0.13 | جاهز |
+| add120 6 مصاحف الروايات | المجمع | كالبند (ب)1 |
+| صور القرّاء | كومنز لأربعة | يحتاج قرارًا |
