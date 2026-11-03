@@ -4,7 +4,8 @@
 // builder sheet is ./CardsSheet.tsx. Tested in worker/test/cards-0072.test.ts.
 //
 // The rules (§1 «التقسيم»):
-//   - an ayah is never cut: it is one unit, drawn smaller when it is long, on a card of its own when it must be;
+//   - an ayah is never cut inside a word: it is one unit on a card of its own when it must be; an ayah longer than a
+//     card holds at its size is cut after a waqf mark only, a part still too long drawn smaller (add-on 0072-add114);
 //   - a hadith, a quoted saying, a tafsir and the app's own explanation are cut after a complete sentence; a sentence
 //     longer than a card after a joined clause («، و…»), then after a pause («،» «؛» «:»); never inside «…», {…}, ﴿…﴾,
 //     (…), […], “…” or "…"; a text that a card cannot hold even drawn smaller leaves its section out of the set, never off a card;
@@ -156,12 +157,26 @@ export function sentences(text: string): string[] {
 /** One unit of a text in the layout: its span in the text. */
 type Span = [number, number]
 
-/** The units of a block, from the largest cut to the smallest, only as small as a card needs: an ayah whole; any other
- *  text by its sentences; a sentence longer than a card by its joined clauses; one still longer by its pauses («،» «؛»
- *  «:»). Never inside «…», {…}, ﴿…﴾, (…) or […], which are guarded over the whole text. */
-export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean): Span[] {
+// Where an ayah may be cut (add-on 0072-add114, as the approved r3 of add-on 0072-add104 §1): after a waqf mark, never
+// inside a word. First the marks where stopping is good or required: ۗ (qalā), ۘ (the meem) and ۚ (jeem); then, only if
+// a part is still longer than a card, ۖ (ṣalā). Never at ۙ («لا»: do not stop) nor ۛ (the paired marks, a stop at one of
+// the two only). The mark stays with the words before it.
+const WAQF_STOP = /[\u06D7\u06D8\u06DA](?=\s)/g
+const WAQF_SALA = /\u06D6(?=\s)/g
+
+/** The units of a block, from the largest cut to the smallest, only as small as a card needs: an ayah whole (or, when
+ *  `splitAyah` and it is longer than a card, by its waqf marks); any other text by its sentences; a sentence longer than
+ *  a card by its joined clauses; one still longer by its pauses («،» «؛» «:»). Never inside «…», {…}, ﴿…﴾, (…) or […],
+ *  which are guarded over the whole text. */
+export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false): Span[] {
   const t = block.text
-  if (block.kind === 'ayah') return [[0, t.length]]
+  if (block.kind === 'ayah') {
+    if (!splitAyah || fits(t, true)) return [[0, t.length]]
+    const none = new Uint8Array(t.length + 1)
+    let spans: Span[] = [[0, t.length]]
+    for (const re of [WAQF_STOP, WAQF_SALA]) spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, cutsOf(t, none, re, a, b))))
+    return spans.filter(([a, b]) => b > a)
+  }
   const inside = guarded(t)
   let spans = splitAt(0, t.length, cutsOf(t, inside, END))
   for (const re of [CLAUSE, PAUSE])
@@ -194,6 +209,8 @@ export type Measure = {
   room: number
   /** The space between two pieces on one card. */
   gap: number
+  /** An ayah longer than a card holds at its size is cut after a waqf mark (add-on 0072-add114); else kept whole. */
+  splitAyah?: boolean
 }
 
 /** The smallest a card's text is drawn (of its base size), when one text has the card alone. */
@@ -224,7 +241,7 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
       : [b],
   )
   for (const block of blocks) {
-    const units = spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room).map(([a, b]) => block.text.slice(a, b))
+    const units = spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah).map(([a, b]) => block.text.slice(a, b))
     // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card).
     units.forEach((u, k) => {
       if (m.piece(block, u, k === 0, section) > m.room && !m.fits(block, u, k === 0, section)) fits = false
@@ -267,6 +284,9 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
           }
         }
       }
+      // An ayah cut at its waqf marks: the fewest cards, the parts as even as the marks allow, not full cards and a
+      // short last one.
+      if (block.kind === 'ayah' && m.splitAyah && fill.length > 1) best = evenRuns(i, fill.length, h, (from, n) => units.slice(from, from + n).join('').length, units.length, m.room) ?? best
       runs.push(...best)
     }
     runs.forEach(([from, n], k) => {
@@ -279,6 +299,34 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
   }
   close()
   return { cards, fits }
+}
+
+/** Units from..total in exactly k runs, each at most `room` high: the highest run as low as can be, then the longest
+ *  run's letters as few as can be (heights come in whole lines); null if none. */
+function evenRuns(from: number, k: number, h: (from: number, n: number) => number, len: (from: number, n: number) => number, total: number, room: number): [number, number][] | null {
+  type Best = { worst: number; most: number; runs: [number, number][] }
+  const memo = new Map<string, Best | null>()
+  const better = (a: Best, b: Best | null) => !b || a.worst < b.worst || (a.worst === b.worst && a.most < b.most)
+  const best = (i: number, r: number): Best | null => {
+    const key = `${i}:${r}`
+    if (memo.has(key)) return memo.get(key)!
+    let out: Best | null = null
+    if (r === 1) {
+      const x = h(i, total - i)
+      out = x <= room ? { worst: x, most: len(i, total - i), runs: [[i, total - i]] } : null
+    } else
+      for (let n = 1; i + n <= total - (r - 1); n++) {
+        const x = h(i, n)
+        if (x > room) break
+        const rest = best(i + n, r - 1)
+        if (!rest) continue
+        const cand: Best = { worst: Math.max(x, rest.worst), most: Math.max(len(i, n), rest.most), runs: [[i, n], ...rest.runs] }
+        if (better(cand, out)) out = cand
+      }
+    memo.set(key, out)
+    return out
+  }
+  return best(from, k)?.runs ?? null
 }
 
 /** The section's pieces, laid out on as few cards as fit (see layoutSectionX). */
