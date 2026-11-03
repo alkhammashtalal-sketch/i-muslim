@@ -15,3 +15,6 @@ out/
 
 # Reference translations for the gate measurement (45 ayat each: over the 20-item sample rule; reply 0031-add11)
 eval/aligned-gate/refs-en-hi.jsonl
+
+# Downloaded source files (manifests in docs/sources-quran-reader.md): outside git, the repo is public (CLAUDE.md §7; add-on 0072-add127 §8)
+data/sources/
