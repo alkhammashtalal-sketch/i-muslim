@@ -1,9 +1,11 @@
+import legacy from '@vitejs/plugin-legacy'
 import react from '@vitejs/plugin-react'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, loadEnv, type Plugin } from 'vite'
 import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
+import { css74, UA74 } from './android-css74.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
 import manifest from './pwa-manifest.json' with { type: 'json' }
@@ -11,6 +13,9 @@ import pkg from './package.json' with { type: 'json' }
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 // The modules only a lesson page loads (web/src/lessons/registry.ts): each lesson's folder, the page host, and three.js.
+/** The oldest web view the Android app runs on (minSdk 29: Android 10 ships WebView 74). */
+const ANDROID_WEBVIEW = 'chrome>=74'
+const ANDROID_BUILD_MARK = 'android-chrome74'
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 
 // https://vite.dev/config/
@@ -19,6 +24,11 @@ export default defineConfig(({ mode }) => {
   // inside the app, /api/* goes to the absolute VITE_API_BASE, the CSP travels in index.html, and there is no service
   // worker and no web manifest. Every other mode is the web build, unchanged: relative /api/*, vite-plugin-pwa.
   const native = mode === 'native'
+  // The Android app's copy of the native build (add-on 0072-add122 §5; `npm run build:native:android`): the same mode and
+  // the same files, with the code lowered to Chrome 74 (Android 10's built-in WebView, which cannot be updated without a
+  // Google account) and the core-js polyfills that its code calls for. The iPhone app's build (`npm run build:native`) and
+  // the web build do not change.
+  const androidLegacy = native && process.env.MUSLIM_NATIVE_PLATFORM === 'android'
   const env = loadEnv(mode, here, 'VITE_')
   const frozen = fs.existsSync(path.resolve(here, '../FREEZE'))
   const apiBase = native ? checkApiBase(env.VITE_API_BASE || process.env.VITE_API_BASE || NATIVE_API_DEFAULT, frozen) : ''
@@ -29,6 +39,36 @@ export default defineConfig(({ mode }) => {
     transformIndexHtml: {
       order: 'pre',
       handler: (html) => nativeEntryHtml(html),
+    },
+  }
+
+  // The Android build's index.html: plugin-legacy puts its polyfills' script first in <head>, above <meta charset> and the
+  // CSP; it goes back just before the app's own script (both are modules, run in document order, the polyfills first).
+  // And the build's mark: web/scripts/android-build.sh refuses an app copied from the iPhone's build.
+  const androidHtml: Plugin = {
+    name: 'muslim-android-html',
+    transformIndexHtml: {
+      order: 'post',
+      handler: (html) => {
+        const tag = html.match(/\s*<script type="module" crossorigin src="\/assets\/polyfills-[\w-]+\.js"><\/script>\s*?\n/)
+        if (tag) html = html.replace(tag[0], '').replace(/(\n\s*)(<script type="module" crossorigin src="\/assets\/index-)/, `$1${tag[0].trim()}$1$2`)
+        return html.replace('</head>', `  <meta name="muslim-build" content="${ANDROID_BUILD_MARK}" />\n  </head>`)
+      },
+    },
+  }
+
+  // The Android build's CSS for WebView 74 (android-css74.ts), once Vite has minified it.
+  const androidCss: Plugin = {
+    name: 'muslim-android-css74',
+    enforce: 'post',
+    apply: 'build',
+    generateBundle(_options, bundle) {
+      for (const file of Object.values(bundle)) {
+        if (file.type !== 'asset' || !file.fileName.endsWith('.css')) continue
+        const css = css74(typeof file.source === 'string' ? file.source : new TextDecoder().decode(file.source))
+        // A style sheet that styles dialogs begins with what Chrome 74's built-in one lacks for them (UA74).
+        file.source = /(^|[^\w-])dialog\b/.test(css) ? UA74 + css : css
+      }
     },
   }
 
@@ -78,6 +118,18 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       native && nativeEntry,
+      // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The
+      // polyfills are those core-js finds the code calling (modernPolyfills: true), in their own chunk run first.
+      androidLegacy &&
+        legacy({
+          modernTargets: ANDROID_WEBVIEW,
+          modernPolyfills: true,
+          renderLegacyChunks: false,
+          // What WebView 74 lacks and core-js has no polyfill for (AbortSignal.timeout, replaceChildren, unit numbers).
+          additionalModernPolyfills: [path.resolve(here, 'src/native/android/webview74-polyfills.js')],
+        }),
+      androidLegacy && androidHtml,
+      androidLegacy && androidCss,
       native
         ? nativeShell
         : VitePWA({

@@ -3,7 +3,9 @@
 #   bash web/scripts/android-build.sh [debug|release]
 #     debug (default)  app-debug.apk, debuggable: the emulator checks (its web view can be inspected)
 #     release          app-release.aab for Google Play and app-release.apk to try, both signed with the upload key
-# The web side must be built and copied first: npm run build:native && npm run cap:sync:android (in web/).
+# The web side must be built and copied first: npm run build:native:android && npm run cap:sync:android (in web/). That is
+# the native build lowered to Chrome 74 with its polyfills, for Android 10's built-in web view (add-on 0072-add122 §5); the
+# iPhone's `npm run build:native` is refused here, as its code does not run there.
 # Tools: JDK 21 (Capacitor 8; Gradle 8.14 does not run on Android Studio's own JDK 25) and the Android SDK in
 # ~/Library/Android/sdk, or JAVA_HOME and ANDROID_HOME when set.
 # The upload key: ~/keys/i-muslim-upload.jks (IMUSLIM_UPLOAD_STORE to use another), its password read from the login
@@ -12,7 +14,9 @@ set -euo pipefail
 MODE="${1:-debug}"
 WEB="$(cd "$(dirname "$0")/.." && pwd)"
 ANDROID="$WEB/android"
-[ -f "$ANDROID/app/src/main/assets/public/index.html" ] || { echo "android-build: the web app is not in the project; run npm run build:native && npm run cap:sync:android first" >&2; exit 1; }
+INDEX="$ANDROID/app/src/main/assets/public/index.html"
+[ -f "$INDEX" ] || { echo "android-build: the web app is not in the project; run npm run build:native:android && npm run cap:sync:android first" >&2; exit 1; }
+grep -q '<meta name="muslim-build" content="android-chrome74" />' "$INDEX" || { echo "android-build: the web app in the project is not the Android build (Chrome 74); run npm run build:native:android && npm run cap:sync:android first" >&2; exit 1; }
 
 export JAVA_HOME="${JAVA_HOME:-$(/usr/libexec/java_home -v 21)}"
 export ANDROID_HOME="${ANDROID_HOME:-$HOME/Library/Android/sdk}"
