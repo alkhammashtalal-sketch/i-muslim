@@ -2,6 +2,10 @@
 // 1080×1080 (square), day or night. The ayah's text is the one from D1, drawn as it is; the source line is always
 // printed on the image. Flat fills and lines only (CLAUDE.md §8). At the foot of every image, the app's line and the
 // QR code of its store page (add-on 0072-add26 §3, drawStoreMark).
+// The ayah in the Complex's «KFGQPC HAFS Uthmanic Script» (Ver13), as the cards draw it since add-on 0072-add114
+// (add-on 0072-add117): Amiri, which drew it before, attached each waqf mark to the space before it, displaced the
+// harakat and dotted the final yeh. Every other text (the sura's title, the name, a hadith, a saying) stays in Amiri.
+import { HAFS, inkSpacing, LINE_GAP, loadHafs } from '../cards/draw'
 import type { StoreMark } from './store-mark'
 import { drawQr, qrModules } from './store-qr'
 
@@ -13,7 +17,8 @@ const COLORS = {
   day: { top: '#f6efdd', bottom: '#efe4c8', ink: '#1b3466', gold: '#94712c', muted: '#7d6d55', line: 'rgba(148,113,44,0.75)', inner: 'rgba(148,113,44,0.35)' },
   night: { top: '#0f1f45', bottom: '#0a1330', ink: '#efe7d4', gold: '#d9b866', muted: '#a39a86', line: 'rgba(217,184,102,0.75)', inner: 'rgba(217,184,102,0.35)' },
 }
-const AYAH_FONT = '"Amiri Arabic", "Amiri", serif'
+/** The naskh of the titles, the name, a hadith and a saying; never the ayah (HAFS). */
+const NASKH = '"Amiri Arabic", "Amiri", serif'
 // The two Noto faces first, limited to their scripts (styles/fonts-bnhi.css): a Bengali or Hindi line is not drawn
 // as boxes by system-ui on iOS 26 (add-on 0072-add58 §2); Arabic and Latin are drawn by IBM Plex Sans Arabic as before.
 const UI_FONT = '"Noto Sans Bengali", "Noto Sans Devanagari", "IBM Plex Sans Arabic", system-ui, sans-serif'
@@ -29,8 +34,8 @@ function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
 }
 
 /** Lines that fit `width`, breaking between words only (the text itself is never altered). */
-function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
-  const words = text.split(/\s+/).filter(Boolean)
+function wrap(ctx: CanvasRenderingContext2D, text: string | string[], width: number): string[] {
+  const words = typeof text === 'string' ? text.split(/\s+/).filter(Boolean) : text
   const lines: string[] = []
   let line = ''
   for (const w of words) {
@@ -44,12 +49,54 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): strin
   return lines
 }
 
+/** A waqf mark, the sajda mark or the ayah's number, written apart in source (أ)'s text: kept on the line of the word
+ *  before it (the cards' rule, ../cards/draw.ts wrapText, with ۩ too: al-Alaq 19 would open a line with it). */
+const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
+
+/** The ayah's lines that fit `width`, breaking between words only, a mark or the number never at a line's head. */
+function wrapAyah(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
+  const words = text.split(/\s+/).filter(Boolean).reduce<string[]>((ws, w) => (ws.length && CLINGS.test(w) ? (ws[ws.length - 1] += ` ${w}`, ws) : (ws.push(w), ws)), [])
+  return wrap(ctx, words, width)
+}
+
+/** The ayah laid out in the Complex's face (add-on 0072-add117, as the cards, add-on 0072-add114): source (أ)'s text as it
+ *  is with its number after it, which the face draws in its end-of-ayah ornament; broken between words only, a waqf mark
+ *  or the number never at a line's head; its lines never nearer than LINE_GAP of ink (measured column by column, as the
+ *  cards), and never nearer than `lh` × the size. The largest size from `from` down to `min` whose ink fits `maxH`
+ *  (`fits` false: the smallest, which does not). `up` and `down`: its ink over the first line's middle and under the
+ *  last's. The context's baseline is the middle, its direction right to left. */
+export function fitAyah(ctx: CanvasRenderingContext2D, text: string, num: string, from: number, min: number, maxW: number, maxH: number, lh: number) {
+  const full = `${text.trim()} ${num}`
+  let out = { size: from, font: '', lines: [] as string[], lh: 0, up: 0, down: 0, height: Infinity, fits: false }
+  for (let size = from; size >= min; size -= 2) {
+    const font = `400 ${size}px ${HAFS}`
+    ctx.font = font
+    const lines = wrapAyah(ctx, full, maxW)
+    let step = size * lh
+    for (let i = 0; i + 1 < lines.length; i++) step = Math.max(step, inkSpacing(font, lines[i], lines[i + 1], 'center') + LINE_GAP + 2)
+    ctx.font = font
+    const up = ctx.measureText(lines[0]).actualBoundingBoxAscent
+    const down = ctx.measureText(lines[lines.length - 1]).actualBoundingBoxDescent
+    const height = up + (lines.length - 1) * step + down
+    out = { size, font, lines, lh: step, up, down, height, fits: height <= maxH }
+    if (out.fits) break
+  }
+  return out
+}
+
+/** The ayah's lines from `y` (its ink's top), centred at `cx`; the bottom of its ink. */
+function drawAyahLines(ctx: CanvasRenderingContext2D, fit: ReturnType<typeof fitAyah>, cx: number, y: number) {
+  ctx.font = fit.font
+  fit.lines.forEach((l, i) => ctx.fillText(l, cx, y + fit.up + fit.lh * i))
+  return y + fit.height
+}
+
 export async function drawAyahImage(input: ImageInput): Promise<HTMLCanvasElement> {
   const W = 1080
   const H = input.shape === 'story' ? 1920 : 1080
   const c = COLORS[input.look]
   try {
-    await Promise.all([document.fonts.load(`64px ${AYAH_FONT}`, input.text), document.fonts.load(`700 44px ${AYAH_FONT}`, input.suraName), document.fonts.load(`32px ${UI_FONT}`, input.sourceLine), document.fonts.load(`600 28px ${UI_FONT}`, input.ayaLabel)])
+    await Promise.all([loadHafs().then(() => document.fonts.load(`400 64px ${HAFS}`, `${input.text} ${input.ayaLabel}`)), document.fonts.load(`700 44px ${NASKH}`, input.suraName), document.fonts.load(`32px ${UI_FONT}`, input.sourceLine), document.fonts.load(`500 34px ${UI_FONT}`, input.refLine)])
   } catch {
     // fonts unavailable: the canvas falls back to the system's
   }
@@ -80,37 +127,20 @@ export async function drawAyahImage(input: ImageInput): Promise<HTMLCanvasElemen
   const top = input.shape === 'story' ? 260 : 170
   // The sura's title.
   ctx.fillStyle = c.gold
-  ctx.font = `700 46px ${AYAH_FONT}`
+  ctx.font = `700 46px ${NASKH}`
   ctx.fillText(input.suraName, cx, top - 70)
 
-  // The ayah: the largest size whose lines fit between the title and the reference.
+  // The ayah with its number in the face's ornament: the largest size whose ink fits between the title and the reference.
   const maxW = W - 220
   const avail = footer - 120 - top
-  let size = input.shape === 'story' ? 96 : 80
-  let lines: string[] = []
-  for (; size >= 28; size -= 2) {
-    ctx.font = `${size}px ${AYAH_FONT}`
-    lines = wrap(ctx, input.text, maxW)
-    if (lines.length * size * 1.9 <= avail) break
-  }
-  const lh = size * 1.9
-  const blockTop = top + (avail - lines.length * lh) / 2
+  const fit = fitAyah(ctx, input.text, input.ayaLabel, input.shape === 'story' ? 96 : 80, 28, maxW, avail, 1.9)
   ctx.fillStyle = c.ink
-  ctx.font = `${size}px ${AYAH_FONT}`
-  lines.forEach((l, i) => ctx.fillText(l, cx, blockTop + lh * (i + 0.5)))
+  const inkBottom = drawAyahLines(ctx, fit, cx, top + (avail - fit.height) / 2)
 
-  // The ayah's number in a small medallion, then the reference.
-  const my = blockTop + lines.length * lh + 34
-  ctx.beginPath()
-  ctx.arc(cx, my, 30, 0, Math.PI * 2)
-  ctx.strokeStyle = c.gold
-  ctx.lineWidth = 3
-  ctx.stroke()
+  // The reference under it (its number now in the ayah's ornament, not in a medallion of its own).
   ctx.fillStyle = c.gold
-  ctx.font = `600 28px ${UI_FONT}`
-  ctx.fillText(input.ayaLabel, cx, my + 2)
   ctx.font = `500 34px ${UI_FONT}`
-  ctx.fillText(input.refLine, cx, my + 76)
+  ctx.fillText(input.refLine, cx, inkBottom + 46)
 
   // The source line, always.
   ctx.fillStyle = c.muted
@@ -247,11 +277,11 @@ function nameInDisc(ctx: CanvasRenderingContext2D, name: string, cx: number, cy:
   const maxW = r * (lines.length > 1 ? 1.5 : 1.62)
   let size = Math.round(r * (lines.length > 1 ? 0.62 : 0.78))
   for (; size > 20; size -= 2) {
-    ctx.font = `700 ${size}px ${AYAH_FONT}`
+    ctx.font = `700 ${size}px ${NASKH}`
     if (lines.every((l) => ctx.measureText(l).width <= maxW)) break
   }
   ctx.fillStyle = '#1b3466'
-  ctx.font = `700 ${size}px ${AYAH_FONT}`
+  ctx.font = `700 ${size}px ${NASKH}`
   const lh = size * 1.25
   lines.forEach((l, i) => ctx.fillText(l, cx, cy + (i - (lines.length - 1) / 2) * lh + size * 0.08))
 }
@@ -261,10 +291,11 @@ export async function drawNameImage(input: NameImageInput): Promise<HTMLCanvasEl
   const story = input.shape === 'story'
   const H = story ? 1920 : 1080
   const c = COLORS[input.look]
+  const ev = input.evidence
   try {
     await Promise.all([
-      document.fonts.load(`64px ${AYAH_FONT}`, input.evidence.text),
-      document.fonts.load(`700 64px ${AYAH_FONT}`, input.name),
+      ev.kind === 'ayah' ? loadHafs().then(() => document.fonts.load(`400 64px ${HAFS}`, `${ev.text} ${ev.ayaLabel}`)) : document.fonts.load(`64px ${NASKH}`, ev.text),
+      document.fonts.load(`700 64px ${NASKH}`, input.name),
       document.fonts.load(`32px ${UI_FONT}`, input.sourceLine),
       document.fonts.load(`600 32px ${UI_FONT}`, input.title),
     ])
@@ -311,28 +342,26 @@ export async function drawNameImage(input: NameImageInput): Promise<HTMLCanvasEl
   const areaTop = top + size + (story ? 60 : 22) + noteH
   const areaH = hijriY - (story ? 60 : 36) - refH - areaTop
   const maxW = W - 220
-  const fit = fitLines(ctx, e.text, (s) => `${s}px ${AYAH_FONT}`, story ? 72 : 52, story ? 40 : 28, maxW, areaH, 1.85)
-  let y: number
-  if (fit) {
-    const lh = fit.size * 1.85
-    y = areaTop + (areaH - fit.lines.length * lh) / 2
-    ctx.fillStyle = c.ink
-    ctx.font = `${fit.size}px ${AYAH_FONT}`
-    fit.lines.forEach((l, i) => ctx.fillText(l, cx, y + lh * (i + 0.5)))
-    y += fit.lines.length * lh + 8
-  } else y = areaTop + areaH / 2
   if (e.kind === 'ayah') {
-    ctx.beginPath()
-    ctx.arc(cx, y + 28, 26, 0, Math.PI * 2)
-    ctx.strokeStyle = c.gold
-    ctx.lineWidth = 3
-    ctx.stroke()
+    // The ayah in the Complex's face with its number in its ornament (add-on 0072-add117), then its place; with no
+    // room, its place alone, where it stood.
+    const fit = fitAyah(ctx, e.text, e.ayaLabel, story ? 72 : 52, story ? 40 : 28, maxW, areaH, 1.85)
+    ctx.fillStyle = c.ink
+    const refY = fit.fits ? drawAyahLines(ctx, fit, cx, areaTop + (areaH - fit.height) / 2) + (story ? 46 : 40) : areaTop + areaH / 2 + (story ? 92 : 80)
     ctx.fillStyle = c.gold
-    ctx.font = `600 24px ${UI_FONT}`
-    ctx.fillText(e.ayaLabel, cx, y + 30)
     ctx.font = `500 ${story ? 34 : 28}px ${UI_FONT}`
-    ctx.fillText(e.refLine, cx, y + (story ? 92 : 80))
+    ctx.fillText(e.refLine, cx, refY)
   } else {
+    const fit = fitLines(ctx, e.text, (s) => `${s}px ${NASKH}`, story ? 72 : 52, story ? 40 : 28, maxW, areaH, 1.85)
+    let y: number
+    if (fit) {
+      const lh = fit.size * 1.85
+      y = areaTop + (areaH - fit.lines.length * lh) / 2
+      ctx.fillStyle = c.ink
+      ctx.font = `${fit.size}px ${NASKH}`
+      fit.lines.forEach((l, i) => ctx.fillText(l, cx, y + lh * (i + 0.5)))
+      y += fit.lines.length * lh + 8
+    } else y = areaTop + areaH / 2
     ctx.fillStyle = c.gold
     ctx.font = `600 ${story ? 32 : 26}px ${UI_FONT}`
     // «✦» between them: the image is Arabic, and a «·» beside Arabic-Indic digits reads as a zero (add-on 0072-add23 §4.4).
@@ -376,7 +405,7 @@ export async function drawSalafImage(input: SalafImageInput): Promise<HTMLCanvas
   const c = COLORS[input.look]
   const text = input.parts.map((p) => p.text).join('')
   try {
-    await Promise.all([document.fonts.load(`64px ${AYAH_FONT}`, text), document.fonts.load(`700 44px ${AYAH_FONT}`, input.title), document.fonts.load(`32px ${UI_FONT}`, input.sourceLine), document.fonts.load(`600 32px ${UI_FONT}`, input.attribution)])
+    await Promise.all([document.fonts.load(`64px ${NASKH}`, text), document.fonts.load(`700 44px ${NASKH}`, input.title), document.fonts.load(`32px ${UI_FONT}`, input.sourceLine), document.fonts.load(`600 32px ${UI_FONT}`, input.attribution)])
   } catch {
     // fonts unavailable: the canvas falls back to the system's
   }
@@ -393,7 +422,7 @@ export async function drawSalafImage(input: SalafImageInput): Promise<HTMLCanvas
   // The title, and an eight-pointed star between two rules under it (flat lines, CLAUDE.md §8).
   const titleY = story ? 230 : 130
   ctx.fillStyle = c.gold
-  ctx.font = `700 ${story ? 58 : 48}px ${AYAH_FONT}`
+  ctx.font = `700 ${story ? 58 : 48}px ${NASKH}`
   ctx.fillText(input.title, cx, titleY)
   const starY = titleY + (story ? 82 : 62)
   ctx.strokeStyle = c.gold
@@ -433,13 +462,13 @@ export async function drawSalafImage(input: SalafImageInput): Promise<HTMLCanvas
   let size = story ? 78 : 60
   let laid = wrapRuns(ctx, input.parts, maxW)
   for (; size >= 30; size -= 2) {
-    ctx.font = `${size}px ${AYAH_FONT}`
+    ctx.font = `${size}px ${NASKH}`
     laid = wrapRuns(ctx, input.parts, maxW)
     if (laid.lines.length * size * 1.85 <= areaH) break
   }
   const lh = size * 1.85
   let y = areaTop + Math.max(0, (areaH - laid.lines.length * lh) / 2)
-  ctx.font = `${size}px ${AYAH_FONT}`
+  ctx.font = `${size}px ${NASKH}`
   ctx.textAlign = 'right'
   for (const line of laid.lines) {
     let x = cx + line.width / 2

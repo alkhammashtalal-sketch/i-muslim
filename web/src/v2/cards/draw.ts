@@ -22,7 +22,7 @@ import hafsUrl from '../../quran/fonts/UthmanicHafs1-Ver13.ttf?url'
 
 const NASKH = '"Amiri Arabic", "Amiri", serif'
 /** The ayah's face, registered by loadFonts under a name of its own. */
-const HAFS = '"Cards Hafs", "Amiri Arabic", "Amiri", serif'
+export const HAFS = '"Cards Hafs", "Amiri Arabic", "Amiri", serif'
 // The two Noto faces first, limited to their scripts (styles/fonts-bnhi.css): a Bengali or Hindi line is not drawn
 // as boxes by system-ui on iOS 26 (add-on 0072-add58 §2); Arabic and Latin are drawn by IBM Plex Sans Arabic as before.
 const UI = '"Noto Sans Bengali", "Noto Sans Devanagari", "IBM Plex Sans Arabic", system-ui, sans-serif'
@@ -210,7 +210,7 @@ function inkProfile(font: string, text: string): InkProfile {
 /** The least distance between the middles of two lines, one over the other, at which their ink just meets (each
  *  column against its neighbours 8 px either way: the measures' 3 px each side, and 2 more for where a letter's edge falls
  *  on the card's pixels), as they are aligned on the card. */
-function inkSpacing(font: string, upper: string, lower: string, align: 'center' | 'right'): number {
+export function inkSpacing(font: string, upper: string, lower: string, align: 'center' | 'right'): number {
   const a = inkProfile(font, upper)
   const b = inkProfile(font, lower)
   // a column of the upper line in the lower's columns: both drawn a size (the same) into their canvases
@@ -307,7 +307,7 @@ const rowsHeight = (rows: Row[]) => rows.reduce((h, r) => h + r.before + r.lines
 /** The ink over the first row's box and under the last row's (the ayah's; 0 for the other texts). */
 const inkOver = (rows: Row[][]) => [rows[0]?.[0]?.inkTop ?? 0, rows.at(-1)?.at(-1)?.inkBot ?? 0] as const
 /** The least space between the ink of two lines of the ayah, and between it and the line under it (add-on 0072-add114). */
-const LINE_GAP = 10
+export const LINE_GAP = 10
 /** The space between two pieces on a card: the design's gap, and the ink the one lets fall and the next lets rise. */
 const pieceGap = (d: Spec, s: number, prev: Row[], next: Row[]) => d.gap * s + (prev.at(-1)?.inkBot ?? 0) + (next[0]?.inkTop ?? 0)
 const headHeight = (d: Spec) => (d.headInFlow ? d.label * 1.4 + 34 : 0)
@@ -783,9 +783,10 @@ function between(ctx: CanvasRenderingContext2D, d: Spec, y: number, s: number, d
   }
 }
 
-/** The ayah's face, registered once from the app's own file (fonts from this origin only). */
+/** The ayah's face, registered once from the app's own file (fonts from this origin only); the share images draw
+ *  their ayah in it too (../reading/share-image.ts, add-on 0072-add117). */
 let hafsFace: Promise<void> | null = null
-function loadHafs(): Promise<void> {
+export function loadHafs(): Promise<void> {
   hafsFace ??= (async () => {
     if (typeof FontFace === 'undefined') return
     try {
