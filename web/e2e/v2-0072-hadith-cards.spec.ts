@@ -173,7 +173,7 @@ test.describe('home', () => {
 })
 
 test.describe('§2 in the real faces', () => {
-  test('the longest explanation in the sample (HadeethEnc 4182) and 4560 in English: every card fits at every size and design, each text whole', async ({ page }) => {
+  test('the longest explanation in the sample (HadeethEnc 4182) and 4560 in English: every card fits at every size and design, each text whole, the hadith on its cards', async ({ page }) => {
     await page.goto('/?lang=ar&theme=light')
     await expect(page.locator('#q:visible')).toBeVisible()
     const pairs = [
@@ -186,7 +186,7 @@ test.describe('§2 in the real faces', () => {
       const draw = await load('/src/v2/cards/draw.ts')
       const model = await load('/src/v2/cards/model.ts')
       const decks = await load('/src/v2/cards/decks.ts')
-      const out: { form: string; cards: number; kept: number; bad: string[] }[] = []
+      const out: { form: string; cards: number; kept: number; bad: string[]; left: boolean }[] = []
       for (const [name, pair, lang] of pairs) {
         const deck = decks.hadithDeck(pair, lang)
         await draw.loadFonts(deck)
@@ -204,14 +204,29 @@ test.describe('§2 in the real faces', () => {
                 if (pcs.length && pcs.join('') !== b.text) bad.push(`join ${sec.id}`)
               }
             if (pages.length > model.MAX_CARDS) bad.push(`over ${pages.length}`)
-            if (!chosen.has('hadith')) bad.push('no hadith')
-            out.push({ form: `${name}-${shape}-${style}`, cards: pages.length, kept: chosen.size, bad })
+            // Add-on 0072-add115 §1: a section over one post is not chosen by default (it stays in the sheet with its
+            // count). So the hadith may be left unchosen when it alone takes more cards than one post holds; or when no
+            // card of this design and size holds its first piece even drawn smaller (`left`, below).
+            let left = false
+            if (!chosen.has('hadith')) {
+              const sec = deck.sections.find((s: { id: string }) => s.id === 'hadith')
+              const x = model.layoutSectionX(sec, m)
+              if (!x.fits) left = true
+              else if (x.cards.length + 2 <= model.MAX_CARDS) bad.push(`no hadith (${x.cards.length} cards alone)`)
+            }
+            out.push({ form: `${name}-${shape}-${style}`, cards: pages.length, kept: chosen.size, bad, left })
           }
       }
       return out
     }, pairs as unknown as [string, unknown, string][])
     expect(r.length).toBeGreaterThanOrEqual(18)
     for (const x of r) expect(x.bad, x.form).toEqual([])
+    // Add-on 0072-add134: 4182's isnad ends at its narrator's «قال:» (it was left off «تشجير» at the three sizes, and
+    // «زليج» and «إزنيق» square), and 4560's English translation is cut inside its quoted speech when no card holds a
+    // sentence of it (it was left off «تذهيب» and «تشجير» at the three sizes, «زليج» and «إزنيق» square). One form is
+    // left: in «زليج» square, «Text in Arabic» over the isnad («… قال: قال رسول الله ﷺ:») and the matn's first word
+    // is taller than the frame at the smallest size, and the isnad is never alone on a card (add-on 0072-add111 §1).
+    expect(r.filter((x) => x.left).map((x) => x.form)).toEqual(['4560-en-square-zellige'])
     test.info().annotations.push({ type: 'cards', description: r.map((x) => `${x.form}: ${x.cards} cards, ${x.kept} sections`).join('; ') })
   })
 })
