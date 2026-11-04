@@ -38,8 +38,10 @@ function classicMeasure(style: 'manuscript' | 'paper' | 'geometry', splitAyah = 
 const cutOk = (text: string, at: number) => text[at - 1] === ' ' && /[ۖۗۘۚ]/.test(text[at - 2]) && text[at] !== ' '
 
 describe('an ayah longer than a card in the three designs: cut after a waqf mark only (add-on 0072-add114)', () => {
-  it('the three designs are the three of 1.1, no other', () => {
-    expect(STYLES).toEqual(['manuscript', 'paper', 'geometry'])
+  // 1.1.2 (add-on 0072-add134 §1): the three of 1.1 first, then the seven of cards-styles-0072, no other; the seven's
+  // cut is tested in worker/test/cards-illuminated-0072.test.ts.
+  it('the three designs of 1.1, then the seven of 1.1.2, no other', () => {
+    expect(STYLES).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'])
   })
   it('an ayah a card holds stays whole; without splitAyah a long one stays whole too', () => {
     expect(spansOf(ayah(BAQARA_2), () => true, true)).toEqual([[0, BAQARA_2.length]])
