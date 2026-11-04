@@ -1,0 +1,235 @@
+// «سماء» options (relay/w1/0072-talal-sky-options.md): the working astrolabe's calibration (its pointers on today's
+// stars), the sidereal rotation, the Moon's tap (phase and Hijri night), the time of the sky from the app's own prayer
+// times, the star colours, and «مظهر يومك»'s default «الأصلي». The page tests are web/e2e/v2-0072-sky-options.spec.ts.
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { almucantar, astrolabeXY, bodies, equatorial, horizontal, lstDeg, nightOf, phaseName, precessor, reqOf, retePlacement, reteStarPixel, skyTimeOf, zenithInverse, zenithXY, D2R, type ReteCal } from '../../web/src/v2/home/sky/engine/astro'
+import { blackbodyRgb, starRgb, teffOf } from '../../web/src/v2/home/sky/engine/colors'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, homeLookOf } from '../../web/src/v2/home/sky/look'
+import { moonFacts } from '../../web/src/v2/home/sky/info'
+import { settle, zoomAbout } from '../../web/src/v2/home/sky/gestures'
+import { hijriParts } from '../../web/src/daily/hijri'
+import { dayObject, ymdIn } from '../../web/src/daily/prayer'
+import { skyStateOf } from '../../web/src/v2/home/sky-state'
+
+const WEB = path.resolve(import.meta.dirname, '../../web')
+const SKY = path.join(WEB, 'public/sky')
+const read = (f: string) => JSON.parse(fs.readFileSync(path.join(SKY, f), 'utf8'))
+const CAL = read('rete-calibration.json') as Record<'maghribi' | 'khalil', ReteCal & { rimOuter: number; pointers: { star: string; hip: number; tip: [number, number] }[] }>
+const STARS = read('stars.json') as { hip: number[]; ra: number[]; de: number[]; mag: number[] }
+const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
+const AT = new Date('2026-11-03T01:00:00Z') // Riyadh, Tuesday 3 November 2026, 04:00, the r3 mockups' moment
+const sep = (a1: number, d1: number, a2: number, d2: number) =>
+  Math.acos(Math.min(1, Math.sin(d1 * D2R) * Math.sin(d2 * D2R) + Math.cos(d1 * D2R) * Math.cos(d2 * D2R) * Math.cos((a1 - a2) * D2R))) / D2R
+const starOf = (hip: number) => {
+  const i = STARS.hip.indexOf(hip)
+  expect(i, `HIP ${hip} in stars.json`).toBeGreaterThanOrEqual(0)
+  return [STARS.ra[i], STARS.de[i]] as [number, number]
+}
+/** A rete image pixel → the sky's (ra, dec) under the calibration (the inverse of reteStarPixel). */
+const pixelSky = (cal: ReteCal, x: number, y: number): [number, number] => {
+  const r = Math.hypot(x - cal.cx, y - cal.cy)
+  return [(((cal.th - Math.atan2(y - cal.cy, x - cal.cx) / D2R) % 360) + 360) % 360, 90 - (2 * Math.atan(r / reqOf(cal.rcap))) / D2R]
+}
+
+describe('the working astrolabe (improvement 1)', () => {
+  const cal = CAL.maghribi
+  const prec = precessor(AT)
+  it('the Moroccan rete is calibrated; the Persian one is decorative and says so', () => {
+    expect(cal.working).toBe(true)
+    expect(CAL.khalil.working).toBe(false)
+    expect(cal.pointers.length).toBeGreaterThanOrEqual(8)
+  })
+  it('each identified pointer lands within 5° of its star on today’s sky (median under 3.5°)', () => {
+    const errs = cal.pointers.map((p) => {
+      const [ra, de] = prec(...starOf(p.hip))
+      const [pra, pde] = pixelSky(cal, p.tip[0], p.tip[1])
+      return sep(ra, de, pra, pde)
+    })
+    for (const [k, e] of errs.entries()) expect(e, cal.pointers[k].star).toBeLessThan(5)
+    const sorted = [...errs].sort((a, b) => a - b)
+    expect(sorted[Math.floor(sorted.length / 2)]).toBeLessThan(3.5)
+  })
+  it('Altair, Vega and Rigel: the pointer tip within 30 px of the star in the 836 px image', () => {
+    for (const s of ['Altair', 'Vega', 'Rigel']) {
+      const p = cal.pointers.find((q) => q.star === s)!
+      const [x, y] = reteStarPixel(cal, ...prec(...starOf(p.hip)))
+      expect(Math.hypot(x - p.tip[0], y - p.tip[1]), s).toBeLessThan(30)
+    }
+  })
+  it('the rete placed on the screen puts each pointer where the plate draws its star (rete and stars agree)', () => {
+    const rcap = 120 // a plate of any size
+    const lst = lstDeg(AT, RIYADH.lng)
+    const { scale, rot } = retePlacement(cal, lst, rcap)
+    for (const p of cal.pointers) {
+      const [ra, de] = prec(...starOf(p.hip))
+      const [ix, iy] = reteStarPixel(cal, ra, de)
+      const dx = (ix - cal.cx) * scale, dy = (iy - cal.cy) * scale
+      const c = Math.cos(rot * D2R), s = Math.sin(rot * D2R)
+      const [sx, sy] = [dx * c - dy * s, dx * s + dy * c]
+      const [ax, ay] = astrolabeXY(ra, de, lst, reqOf(rcap))
+      expect(Math.hypot(sx - ax, sy - ay)).toBeLessThan(1e-6)
+    }
+  })
+})
+
+describe('the sidereal rotation', () => {
+  it('the rete turns 15.04° an hour of clock time and comes back after a sidereal day (23 h 56 min 4.1 s)', () => {
+    const cal = CAL.maghribi
+    const r0 = retePlacement(cal, lstDeg(AT, RIYADH.lng), 100).rot
+    const r1 = retePlacement(cal, lstDeg(new Date(AT.getTime() + 3600_000), RIYADH.lng), 100).rot
+    expect(((r1 - r0 + 360) % 360) - 15.041).toBeCloseTo(0, 2)
+    const rs = retePlacement(cal, lstDeg(new Date(AT.getTime() + 86164_091), RIYADH.lng), 100).rot
+    expect(Math.abs(((rs - r0 + 540) % 360) - 180)).toBeLessThan(0.01)
+  })
+  it('in a minute (the redraw) it turns a quarter of a degree: imperceptible', () => {
+    const a = lstDeg(AT, RIYADH.lng), b = lstDeg(new Date(AT.getTime() + 60_000), RIYADH.lng)
+    expect(b - a).toBeCloseTo(0.2507, 3)
+  })
+  it('the plate: north up and east right; the horizon passes through the east and west points on the equator', () => {
+    const lst = lstDeg(AT, RIYADH.lng)
+    const east = equatorial(0, 90, RIYADH.lat), west = equatorial(0, 270, RIYADH.lat)
+    const [ex, ey] = astrolabeXY(lst - east.ha, east.dec, lst, 100)
+    const [wx, wy] = astrolabeXY(lst - west.ha, west.dec, lst, 100)
+    expect(ex).toBeCloseTo(100, 6); expect(ey).toBeCloseTo(0, 6)
+    expect(wx).toBeCloseTo(-100, 6); expect(wy).toBeCloseTo(0, 6)
+    const north = equatorial(0, 0, RIYADH.lat)
+    const [, ny] = astrolabeXY(lst - north.ha, north.dec, lst, 100)
+    expect(ny).toBeLessThan(0) // up
+    for (const [x, y] of almucantar(RIYADH.lat, lst, 100, 0, 36)) expect(Number.isFinite(x) && Number.isFinite(y)).toBe(true)
+  })
+  it('the zenith view inverts itself (option 2 and the whole sky)', () => {
+    for (const [alt, az] of [[10, 20], [45, 200], [80, 300]]) {
+      const [x, y] = zenithXY(alt, az, 130)
+      const r = zenithInverse(x, y, 130)
+      expect(r.alt).toBeCloseTo(alt, 6); expect(r.az).toBeCloseTo(az, 6)
+    }
+    const e = zenithXY(0, 90, 100)
+    expect(e[0]).toBeCloseTo(-100, 6) // looking up: east on the left
+  })
+})
+
+describe('the Moon (improvement 4)', () => {
+  it('agrees with astropy for the r3 morning (Riyadh 3 Nov 08:30): altitude, azimuth and lit fraction', () => {
+    // astropy 6 (builtin ERFA ephemerides, topocentric, no refraction), the r3 mockups' own numbers:
+    // relay/w1/0072-review-queue/sky-0072/directions-night/r3/src/bodies-morning.json (tools/bodies-m.py)
+    const ref = { moon: { alt: 65.802, az: 241.379, k: 0.3525 }, sun: { alt: 29.521, az: 126.12 } }
+    const b = bodies(new Date('2026-11-03T05:30:00Z'), RIYADH)
+    expect(Math.abs(b.moon.alt - ref.moon.alt)).toBeLessThan(0.3)
+    expect(Math.abs(b.moon.az - ref.moon.az)).toBeLessThan(0.3)
+    expect(Math.abs(b.fraction - ref.moon.k)).toBeLessThan(0.01)
+    expect(Math.abs(b.sun.alt - ref.sun.alt)).toBeLessThan(0.3)
+  })
+  it('the tap at 04:00 says a waning crescent of the night of 23 Jumada al-Ula 1448 (the r3 mockups’ line)', () => {
+    const f = moonFacts(AT, RIYADH)
+    expect(f.phase).toBe('waningCrescent')
+    expect(f.litPercent).toBeGreaterThan(30); expect(f.litPercent).toBeLessThan(42)
+    expect(f.evening).toBe(false)
+    expect(hijriParts(f.hijriAt, 0, RIYADH.timeZone)).toEqual({ day: 23, month: 5, year: 1448 })
+  })
+  it('after sunset the night is the next Hijri day: the evening before gives the same night', () => {
+    const eve = new Date('2026-11-02T17:00:00Z') // 20:00 in Riyadh, after Maghrib
+    const f = moonFacts(eve, RIYADH)
+    expect(f.evening).toBe(true)
+    expect(hijriParts(f.hijriAt, 0, RIYADH.timeZone)).toEqual({ day: 23, month: 5, year: 1448 })
+    expect(nightOf(new Date('2026-11-03T09:00:00Z'), RIYADH).sunUp).toBe(true)
+  })
+  it('phase names by the elongation', () => {
+    expect(phaseName(2)).toBe('new'); expect(phaseName(45)).toBe('waxingCrescent'); expect(phaseName(92)).toBe('firstQuarter')
+    expect(phaseName(130)).toBe('waxingGibbous'); expect(phaseName(178)).toBe('full'); expect(phaseName(220)).toBe('waningGibbous')
+    expect(phaseName(271)).toBe('lastQuarter'); expect(phaseName(300)).toBe('waningCrescent'); expect(phaseName(358)).toBe('new')
+  })
+})
+
+describe('the time of the sky (improvement 3): night, Fajr, day, Maghrib by the app’s own prayer times', () => {
+  const place = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh' }
+  const state = (iso: string) => {
+    const now = new Date(iso)
+    return skyTimeOf(skyStateOf(dayObject(place, ymdIn(now, place.timeZone)).pt, now), 0)
+  }
+  it('Riyadh, 3 November 2026', () => {
+    expect(state('2026-11-03T04:00:00+03:00')).toBe('night')
+    expect(state('2026-11-03T05:10:00+03:00')).toBe('fajr')
+    expect(state('2026-11-03T08:30:00+03:00')).toBe('day')
+    expect(state('2026-11-03T12:30:00+03:00')).toBe('day')
+    expect(state('2026-11-03T15:30:00+03:00')).toBe('day')
+    expect(state('2026-11-03T17:35:00+03:00')).toBe('maghrib')
+    expect(state('2026-11-03T21:00:00+03:00')).toBe('night')
+  })
+  it('without a city: by the Sun over the stand-in place', () => {
+    expect(skyTimeOf(null, 20)).toBe('day')
+    expect(skyTimeOf(null, -10, false)).toBe('fajr')
+    expect(skyTimeOf(null, -10, true)).toBe('maghrib')
+    expect(skyTimeOf(null, -30)).toBe('night')
+  })
+})
+
+describe('the stars’ colours (improvement 10)', () => {
+  it('B−V → temperature (Ballesteros) → the black body’s colour', () => {
+    expect(teffOf(0.65)).toBeGreaterThan(5600); expect(teffOf(0.65)).toBeLessThan(5900) // the Sun
+    const blue = starRgb(-0.25), red = starRgb(1.6), sun = blackbodyRgb(5772)
+    expect(blue[2]).toBeGreaterThan(blue[0])
+    expect(red[0]).toBeGreaterThan(red[2])
+    expect(Math.min(...sun)).toBeGreaterThan(200) // nearly white
+  })
+  it('each star’s horizontal place from the precessed catalogue is finite', () => {
+    const prec = precessor(AT), lst = lstDeg(AT, RIYADH.lng)
+    for (let i = 0; i < 50; i++) {
+      const [ra, de] = prec(STARS.ra[i], STARS.de[i])
+      const h = horizontal(lst - ra, de, RIYADH.lat)
+      expect(Number.isFinite(h.alt) && Number.isFinite(h.az)).toBe(true)
+    }
+  })
+})
+
+describe('the map’s gestures (improvement 9)', () => {
+  it('the point under the fingers stays put; under 1 goes back to the compass; the pan stays within the sky', () => {
+    const z = zoomAbout({ k: 1, ox: 0, oy: 0 }, 2, 150, 100, 100, 100)
+    expect(z.k * ((150 - 100 - 0) / 1) + 100 + z.ox).toBeCloseTo(150, 6)
+    expect(settle({ k: 0.95, ox: 30, oy: 0 }, 130)).toEqual({ k: 1, ox: 0, oy: 0 })
+    expect(settle({ k: 2, ox: 900, oy: -900 }, 130)).toEqual({ k: 2, ox: 130, oy: -130 })
+  })
+})
+
+describe('«مظهر يومك» (improvement 6): «الأصلي» by default, nothing of the sky in its path', () => {
+  it('the default and the stored values', () => {
+    expect(HOME_LOOK_DEFAULT).toBe('original')
+    expect(HOME_LOOKS).toEqual(['original', 'khalil', 'zaman', 'maghribi'])
+    expect(homeLookOf(undefined)).toBe('original')
+    expect(homeLookOf('')).toBe('original')
+    expect(homeLookOf('sky')).toBe('original')
+    expect(homeLookOf('zaman')).toBe('zaman')
+  })
+  it('settings.ts: «الأصلي» in the defaults, read through homeLookOf, and not written when it is the default', () => {
+    const src = fs.readFileSync(path.join(WEB, 'src/settings.ts'), 'utf8')
+    expect(src).toMatch(/const DEFAULTS: Settings = \{[^}]*look: HOME_LOOK_DEFAULT/)
+    expect(src).toMatch(/s\.look = homeLookOf\(stored\.look\)/)
+    expect(src).toMatch(/look === HOME_LOOK_DEFAULT \? rest : settings/)
+  })
+  it('App.tsx imports the sky lazily and draws it only for a chosen option', () => {
+    const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
+    expect(app).toMatch(/const SkyTop = lazy\(\(\) => import\('\.\/v2\/home\/sky\/SkyTop'\)\)/)
+    expect(app).toMatch(/settings\.look !== 'original' && \(/)
+    expect(app).not.toMatch(/from '\.\/v2\/home\/sky\/(SkyTop|engine)/)
+  })
+  it('no default-path file imports the engine, the loader or the sky’s CSS', () => {
+    for (const f of ['src/settings.ts', 'src/v2/home/sky/look.ts', 'src/v2/home/sky/LookSettings.tsx', 'src/v2/home/sky/strings.ts', 'src/components/Sheets.tsx']) {
+      const s = fs.readFileSync(path.join(WEB, f), 'utf8')
+      expect(s, f).not.toMatch(/^import (?!type )[^\n]*from '[^']*engine\//m)
+      expect(s, f).not.toMatch(/sky-top\.css|SkyTop|astronomy-engine/)
+    }
+  })
+})
+
+describe('the sources (improvement 8)', () => {
+  it('every data file names its source and licence', () => {
+    expect(read('stars.json').source).toMatch(/HYG database v4\.1.*CC BY-SA 4\.0/)
+    expect(read('names.json').source.ar).toMatch(/d3-celestial 0\.7\.35.*BSD-3-Clause/)
+    expect(read('constellations.json').source).toMatch(/d3-celestial.*BSD-3-Clause/)
+  })
+  it('docs/COMPONENTS.csv lists the images, the data and the library', () => {
+    const csv = fs.readFileSync(path.resolve(WEB, '../docs/COMPONENTS.csv'), 'utf8')
+    for (const s of ['NMAH-77-12008', 'NMAH-78-1427', 'astronomy-engine', 'HYG', 'd3-celestial', 'svs.gsfc.nasa.gov/4851', 'svs.gsfc.nasa.gov/4720', 'polyhaven', '63.166']) expect(csv, s).toContain(s)
+  })
+})

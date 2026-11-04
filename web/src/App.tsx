@@ -52,6 +52,9 @@ import { installMediaSession } from './quran/media-session'
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
 // The judges' page (command 17) stays on the web build only: the store app (vite --mode native) does not carry it or
 // its data (reply 0042: no challenge leftovers in the app; its report links point to the repository).
+// «سماء» at the top of «يومك» (sky options): its code and files are loaded only when the reader chose one; «الأصلي»,
+// the default, loads none of it.
+const SkyTop = lazy(() => import('./v2/home/sky/SkyTop'))
 const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./verify/Verify').then((m) => ({ default: m.Verify })))
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */
@@ -509,6 +512,11 @@ export default function App() {
                 {/* The second version's home page (reply 0032 B, c01): «اسأل» first, the day card, the sections. The
                     question box keeps its place in both states (the slots stay put), so a voice session started on the
                     home page goes on in the conversation: it stays mounted, hidden, while that session is open. */}
+                {turns.length === 0 && settings.look !== 'original' && (
+                  <Suspense fallback={<div style={{ height: settings.look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
+                    <SkyTop instrument={settings.look} />
+                  </Suspense>
+                )}
                 {turns.length === 0 && <NextPrayerLine />}
                 {turns.length === 0 && <ShortcutsSlot at="times" />}
                 {(turns.length === 0 || homeVoice) && (

@@ -1,0 +1,47 @@
+/* «مظهر يومك» (sky options, improvement 6): four previews side by side, as «أيقونة التطبيق». */
+.v2-looks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding: 14px 8px 12px;
+}
+.v2-look {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.v2-look img {
+  width: 100%;
+  max-width: 72px;
+  height: auto;
+  aspect-ratio: 72 / 104;
+  border-radius: 10px;
+  outline: 1px solid var(--border);
+  background: var(--surface-2, #e9e6df);
+}
+.v2-look[aria-checked='true'] img {
+  outline: 2.5px solid var(--primary);
+  outline-offset: 3px;
+}
+.v2-look-name {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.v2-look[aria-checked='true'] .v2-look-name {
+  font-weight: 600;
+}
+.v2-look-default {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--muted);
+}

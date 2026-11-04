@@ -142,7 +142,7 @@ export default defineConfig(({ mode }) => {
               // The shamsa of the share images (620 KB, add-on 0072-add10 §3) is fetched when a sheet opens.
               // The app icons' thumbnails (add-on 0072-add31 §2) are the iPhone app's settings only; the web never shows them.
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
-              globIgnores: ['**/qcf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png'],
+              globIgnores: ['**/qcf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*'],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -193,6 +193,13 @@ export default defineConfig(({ mode }) => {
                   urlPattern: ({ url }) => /^\/assets\/UthmanicHafs1-Ver13-[^/]+\.ttf$/.test(url.pathname),
                   handler: 'CacheFirst',
                   options: { cacheName: 'quran-fonts', expiration: { maxEntries: 2 }, cacheableResponse: { statuses: [200] } },
+                },
+                {
+                  // «سماء» (the sky options of «مظهر يومك»): its code only once chosen, then kept for offline; its files
+                  // (/sky/*) are kept by the sky itself in Cache Storage (web/src/v2/home/sky/engine/load.ts).
+                  urlPattern: ({ url }) => /^\/assets\/Sky(Top|Viewer)-[^/]+\.(js|css)$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: { cacheName: 'sky-options', expiration: { maxEntries: 8 }, cacheableResponse: { statuses: [200] } },
                 },
                 {
                   // A lesson opened once (its chunks, named lesson-* above) opens again offline.

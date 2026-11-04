@@ -11,7 +11,7 @@ import { starRgb } from './colors'
 
 export type Catalog = { n: number; hip: Int32Array; ra: Float32Array; de: Float32Array; mag: Float32Array; bv: (number | null)[]; con: Uint8Array; dist: Float32Array; cons: string[] }
 export type Pixels = { w: number; h: number; data: Uint8ClampedArray }
-export type Cons = { names: Record<string, { la: string; en: string; ar: string; rank: number; at: [number, number] }>; lines: { id: string; rank: number; lines: [number, number][][] }[] }
+export type Cons = { source?: string; names: Record<string, { la: string; en: string; ar: string; fr?: string; es?: string; tr?: string; hi?: string; rank: number; at: [number, number] }>; lines: { id: string; rank: number; lines: [number, number][][] }[] }
 
 /** The view: a projection about the screen point (cx, cy), zoomed by k and shifted by (ox, oy); `clip` is the
  *  instrument's window (a circle of radius r, or an ellipse). `prec` puts J2000 coordinates on the date's equator. */

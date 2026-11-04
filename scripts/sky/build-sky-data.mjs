@@ -109,7 +109,7 @@ const lines = JSON.parse(fs.readFileSync(path.join(d3cDir, 'constellations.lines
 const C = {}
 for (const f of cons.features) {
   const p = f.properties
-  C[f.id] = { la: p.name, en: p.en, ar: strip(p.ar), rank: Number(p.rank), at: f.geometry.coordinates.map(r3) }
+  C[f.id] = { la: p.name, en: p.en, ar: strip(p.ar), fr: p.fr, es: p.es, tr: p.tr, hi: p.hi, rank: Number(p.rank), at: f.geometry.coordinates.map(r3) }
 }
 const L = lines.features.map((f) => ({ id: f.id, rank: Number(f.properties.rank), lines: f.geometry.coordinates.map((ln) => ln.map(([a, d]) => [r3(a), r3(d)])) }))
 fs.writeFileSync(

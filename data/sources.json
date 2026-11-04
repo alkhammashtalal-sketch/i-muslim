@@ -903,6 +903,169 @@
     "bn": "আপনার ব্রাউজারে হিসাব হয়, কোনো ফাইল বা সার্ভার ছাড়া",
     "hi": "आपके ब्राउज़र में गणना होती है, बिना फ़ाइल और सर्वर के"
    }
+  },
+  {
+   "id": "sky-smithsonian",
+   "group": "tools",
+   "name": "Smithsonian Open Access",
+   "take": {
+    "ar": "صورتا العنكبوتين في «مظهر يومك»: المغربي (1504) وعنكبوت خليل (1656)",
+    "en": "The two retes of «Your day’s look»: the Moroccan (1504) and Khalil’s (1656)",
+    "ur": "«آپ کے دن کی شکل» کی دو عنکبوتیں: مغربی (1504) اور خلیل کی (1656)",
+    "id": "Dua rete «Tampilan hari Anda»: Maroko (1504) dan Khalil (1656)",
+    "ms": "Dua rete «Rupa hari anda»: Maghribi (1504) dan Khalil (1656)",
+    "tr": "«Gününüzün görünümü»nün iki örümceği: Mağrip (1504) ve Halil’in (1656)",
+    "fr": "Les deux araignées de «L’aspect de votre journée» : la marocaine (1504) et celle de Khalil (1656)",
+    "es": "Las dos arañas de «El aspecto de tu día»: la marroquí (1504) y la de Khalil (1656)",
+    "bn": "«আপনার দিনের রূপ»-এর দুটি রিটি: মরক্কোর (১৫০৪) ও খলিলের (১৬৫৬)",
+    "hi": "«आपके दिन का रूप» के दो रीटी: मोरक्को का (1504) और ख़लील का (1656)"
+   },
+   "tail": "NMAH-77-12008, NMAH-78-1427 · CC0",
+   "licence": {
+    "name": "CC0",
+    "url": "https://www.si.edu/openaccess"
+   },
+   "site": "https://collections.si.edu/search/detail/edanmdm:nmah_997137"
+  },
+  {
+   "id": "sky-met",
+   "group": "tools",
+   "name": "The Met Open Access",
+   "take": {
+    "ar": "حلقة أسطرلاب محمد زمان (1065هـ) في «مظهر يومك»",
+    "en": "Muhammad Zaman’s astrolabe ring (1065 AH) in «Your day’s look»",
+    "ur": "«آپ کے دن کی شکل» میں محمد زمان کے اسطرلاب کا حلقہ (1065ھ)",
+    "id": "Cincin astrolab Muhammad Zaman (1065 H) dalam «Tampilan hari Anda»",
+    "ms": "Gelang astrolab Muhammad Zaman (1065H) dalam «Rupa hari anda»",
+    "tr": "«Gününüzün görünümü»nde Muhammed Zaman’ın usturlap halkası (1065 h.)",
+    "fr": "L’anneau de l’astrolabe de Muhammad Zaman (1065 H) dans «L’aspect de votre journée»",
+    "es": "El anillo del astrolabio de Muhammad Zaman (1065 H) en «El aspecto de tu día»",
+    "bn": "«আপনার দিনের রূপ»-এ মুহাম্মদ জামানের অ্যাস্ট্রোলেবের বলয় (১০৬৫ হি.)",
+    "hi": "«आपके दिन का रूप» में मुहम्मद ज़मान के एस्ट्रोलैब का वलय (1065 हि.)"
+   },
+   "tail": "63.166 · CC0",
+   "licence": {
+    "name": "CC0",
+    "url": "https://www.metmuseum.org/policies/image-resources"
+   },
+   "site": "https://www.metmuseum.org/art/collection/search/451699"
+  },
+  {
+   "id": "sky-nasa-svs",
+   "group": "tools",
+   "name": "NASA Scientific Visualization Studio",
+   "take": {
+    "ar": "صورة درب التبانة («Deep Star Maps 2020») ونسيج القمر («CGI Moon Kit») في «مظهر يومك»",
+    "en": "The Milky Way («Deep Star Maps 2020») and the Moon’s map («CGI Moon Kit») in «Your day’s look»",
+    "ur": "«آپ کے دن کی شکل» میں کہکشاں کی تصویر اور چاند کا نقشہ",
+    "id": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Tampilan hari Anda»",
+    "ms": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Rupa hari anda»",
+    "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay haritası («CGI Moon Kit»)",
+    "fr": "La Voie lactée («Deep Star Maps 2020») et la carte de la Lune («CGI Moon Kit») dans «L’aspect de votre journée»",
+    "es": "La Vía Láctea («Deep Star Maps 2020») y el mapa de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
+    "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ ও চাঁদের মানচিত্র",
+    "hi": "«आपके दिन का रूप» में आकाशगंगा और चाँद का मानचित्र"
+   },
+   "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC; LRO/LROC",
+   "licence": {
+    "name": "Public domain (NASA)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+   },
+   "site": "https://svs.gsfc.nasa.gov/4851"
+  },
+  {
+   "id": "sky-polyhaven",
+   "group": "tools",
+   "name": "Poly Haven",
+   "take": {
+    "ar": "الغيم الطبيعي حول الأداة في «مظهر يومك»",
+    "en": "The natural clouds around the instrument in «Your day’s look»",
+    "ur": "«آپ کے دن کی شکل» میں آلے کے گرد قدرتی بادل",
+    "id": "Awan alami di sekitar instrumen dalam «Tampilan hari Anda»",
+    "ms": "Awan semula jadi di sekeliling alat dalam «Rupa hari anda»",
+    "tr": "«Gününüzün görünümü»nde aletin çevresindeki doğal bulutlar",
+    "fr": "Les nuages naturels autour de l’instrument dans «L’aspect de votre journée»",
+    "es": "Las nubes naturales alrededor del instrumento en «El aspecto de tu día»",
+    "bn": "«আপনার দিনের রূপ»-এ যন্ত্রের চারপাশের প্রাকৃতিক মেঘ",
+    "hi": "«आपके दिन का रूप» में यंत्र के आसपास के प्राकृतिक बादल"
+   },
+   "tail": "Rogland Moonlit Night, Kloppenheim 07 · CC0",
+   "licence": {
+    "name": "CC0",
+    "url": "https://polyhaven.com/license"
+   },
+   "site": "https://polyhaven.com/hdris"
+  },
+  {
+   "id": "sky-hyg",
+   "group": "tools",
+   "name": "HYG Database",
+   "take": {
+    "ar": "النجوم: مواضعها وأقدارها وألوانها وأبعادها وأسماؤها الدولية",
+    "en": "The stars: their places, magnitudes, colours, distances and IAU names",
+    "ur": "ستارے: ان کے مقام، قدر، رنگ، فاصلے اور بین الاقوامی نام",
+    "id": "Bintang: letak, magnitudo, warna, jarak, dan nama IAU",
+    "ms": "Bintang: kedudukan, magnitud, warna, jarak dan nama IAU",
+    "tr": "Yıldızlar: yerleri, parlaklıkları, renkleri, uzaklıkları ve IAU adları",
+    "fr": "Les étoiles : positions, magnitudes, couleurs, distances et noms UAI",
+    "es": "Las estrellas: posiciones, magnitudes, colores, distancias y nombres de la UAI",
+    "bn": "তারা: অবস্থান, উজ্জ্বলতা, রং, দূরত্ব ও আইএইউ নাম",
+    "hi": "तारे: उनकी स्थिति, कांतिमान, रंग, दूरी और आईएयू नाम"
+   },
+   "version": "4.1",
+   "tail": "CC BY-SA 4.0",
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "site": "https://github.com/astronexus/HYG-Database"
+  },
+  {
+   "id": "sky-d3celestial",
+   "group": "tools",
+   "name": "d3-celestial",
+   "take": {
+    "ar": "الأسماء العربية للنجوم كما هي في مصدرها، وأسماء الكوكبات وخطوطها",
+    "en": "The stars’ Arabic names as the source gives them, and the constellations’ names and lines",
+    "ur": "ستاروں کے عربی نام جیسے ماخذ میں ہیں، اور برجوں کے نام اور خطوط",
+    "id": "Nama Arab bintang sebagaimana dalam sumbernya, serta nama dan garis rasi",
+    "ms": "Nama Arab bintang seperti dalam sumbernya, serta nama dan garis buruj",
+    "tr": "Yıldızların kaynaktaki Arapça adları, takımyıldızların adları ve çizgileri",
+    "fr": "Les noms arabes des étoiles tels que la source les donne, les noms et lignes des constellations",
+    "es": "Los nombres árabes de las estrellas tal como los da la fuente, y los nombres y líneas de las constelaciones",
+    "bn": "উৎসে যেমন আছে তেমন তারাদের আরবি নাম, এবং নক্ষত্রমণ্ডলের নাম ও রেখা",
+    "hi": "स्रोत में जैसे हैं वैसे तारों के अरबी नाम, और तारामंडलों के नाम और रेखाएँ"
+   },
+   "version": "0.7.35",
+   "tail": "BSD-3-Clause",
+   "licence": {
+    "name": "BSD-3-Clause",
+    "url": "https://github.com/ofrohn/d3-celestial/blob/master/LICENSE"
+   },
+   "site": "https://github.com/ofrohn/d3-celestial"
+  },
+  {
+   "id": "sky-astronomy-engine",
+   "group": "tools",
+   "name": "Astronomy Engine",
+   "take": {
+    "ar": "مواضع الشمس والقمر وطوره والوقت النجمي لسماء مدينتك",
+    "en": "The Sun’s and the Moon’s places, the Moon’s phase and the sidereal time for your city’s sky",
+    "ur": "آپ کے شہر کے آسمان کے لیے سورج اور چاند کے مقام، چاند کی منزل اور نجمی وقت",
+    "id": "Letak Matahari dan Bulan, fase Bulan, dan waktu sideris untuk langit kota Anda",
+    "ms": "Kedudukan Matahari dan Bulan, fasa Bulan dan masa sidereal untuk langit bandar anda",
+    "tr": "Şehrinizin gökyüzü için Güneş’in ve Ay’ın yerleri, Ay’ın evresi ve yıldız zamanı",
+    "fr": "Les positions du Soleil et de la Lune, la phase de la Lune et le temps sidéral pour le ciel de votre ville",
+    "es": "Las posiciones del Sol y de la Luna, la fase de la Luna y el tiempo sidéreo para el cielo de tu ciudad",
+    "bn": "আপনার শহরের আকাশের জন্য সূর্য ও চাঁদের অবস্থান, চাঁদের কলা ও নাক্ষত্র সময়",
+    "hi": "आपके शहर के आकाश के लिए सूर्य और चाँद की स्थिति, चाँद की कला और नाक्षत्र समय"
+   },
+   "version": "2.1.19",
+   "licence": {
+    "name": "MIT",
+    "url": "https://github.com/cosinekitty/astronomy/blob/master/LICENSE"
+   },
+   "site": "https://github.com/cosinekitty/astronomy"
   }
  ]
 }

@@ -87,7 +87,8 @@ function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: num
     g.beginPath(); g.moveTo(CX - Math.sin(t) * r0, CY - Math.cos(t) * r0); g.lineTo(CX - Math.sin(t) * R, CY - Math.cos(t) * R); g.stroke()
   }
   for (let a = 45; a < 360; a += 90) { const t = a * D2R; g.fillStyle = L.ring.stroke; g.beginPath(); g.arc(CX - Math.sin(t) * (R + 9), CY - Math.cos(t) * (R + 9), 1.6, 0, 7); g.fill() }
-  // the qibla from the user's city: map view (east right) or the looking-up view (east left)
+  // the qibla from the user's city: map view (east right) or the looking-up view (east left); none without a city
+  if (!Number.isFinite(qibla)) { g.restore(); return [NaN, NaN] as [number, number] }
   const q = qibla * D2R, ux = (mirror ? -1 : 1) * Math.sin(q), uy = -Math.cos(q)
   g.strokeStyle = L.ring.qibla; g.fillStyle = L.ring.qibla; g.lineWidth = 1.3
   g.beginPath(); g.moveTo(CX + ux * (R + 4), CY + uy * (R + 4)); g.lineTo(CX + ux * (R + 20), CY + uy * (R + 20)); g.stroke()
@@ -121,62 +122,89 @@ export function pageSky(g: CanvasRenderingContext2D, W: number, H: number, L: Sc
   g.fillStyle = gr; g.fillRect(0, 0, W, H)
 }
 
-export function drawScene(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput): SceneOut {
-  const L = LOOKS[s.direction][s.time]
-  const { CX, CY } = s
+/** The instrument's geometry and the view inside its window, for this moment. */
+export function geometry(d: SkyData, s: SceneInput): { view: View; R: number; Rin: number; working: boolean; b: Bodies } {
   const at = s.at, b = bodies(at, s.place), lst = lstDeg(at, s.place.lng), prec = precessor(at)
   const k = s.k ?? 1, ox = s.ox ?? 0, oy = s.oy ?? 0
-  const cl = s.clouds ?? 'all'
-  let view: View, R: number, Rin: number, hits: Hit[] = [], moon: SceneOut['moon'] = null, labels: SceneOut['labels'] = null
   if (s.instrument === 'zaman') {
     const m = d.ring, sc = ZAMAN_RO / ((m.outer1 + m.outer2) / 2)
     const a1 = m.a1 * sc, a2 = m.a2 * sc
-    R = ZAMAN_RO; Rin = (a1 + a2) / 2
-    const gl = g.createRadialGradient(CX, CY, R * 0.5, CX, CY, R * 2.1)
-    gl.addColorStop(0, L.glow); gl.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gl; g.fillRect(0, 0, s.W, s.H)
-    if (cl === 'all' || cl === 'behind') clouds(g, d, s, L, 'behind', R)
-    view = { kind: 'zenith', cx: CX, cy: CY, scale: Rin, lst, lat: s.place.lat, k, ox, oy, clip: { a: a1, b: a2, th: m.th }, prec }
-    windowSky(g, view, L)
-    drawMilkyWay(g, view, d.mw, L.look, L.mwRes)
-    sunLight(g, view, b, L)
-    drawLines(g, view, d.cons, L.look, k > 1.6 ? 3 : 1)
-    hits = drawStars(g, view, d.stars, L.look, { sizeK: 0.85 })
-    if (d.deep && k > 1.6) hits = hits.concat(drawStars(g, view, d.deep, L.look, { maglim: Math.min(7, L.look.star.maglim + Math.log2(k) * 1.2), sizeK: 0.85 }))
-    moon = drawMoon(g, view, d.moonTex, b, 20, s.dpr, L.look)
-    g.save(); g.globalAlpha = 1; g.drawImage(d.img['zaman-ring'], CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc); g.restore()
-    if (cl === 'all' || cl === 'front') clouds(g, d, s, L, 'front', R)
-  } else {
-    R = COMPASS.R; Rin = COMPASS.RIN
-    const gl = g.createRadialGradient(CX, CY, R * 0.7, CX, CY, R * 1.9); gl.addColorStop(0, L.glow); gl.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gl; g.fillRect(0, 0, s.W, s.H)
-    if (cl === 'all' || cl === 'behind') clouds(g, d, s, L, 'behind', R)
-    const cal = d.cal[s.instrument]
-    const working = s.instrument === 'maghribi' && cal.working
-    const reteScale = (0.97 * Rin) / cal.rimOuter
-    if (working) {
-      view = { kind: 'astrolabe', cx: CX, cy: CY, scale: reqOf(cal.rcap * reteScale), lst, lat: s.place.lat, k, ox, oy, clip: { r: Rin }, prec }
-    } else {
-      view = { kind: 'zenith', cx: CX, cy: CY, scale: Rin, lst, lat: s.place.lat, k, ox, oy, clip: { r: Rin }, prec }
-    }
-    windowSky(g, view, L)
-    drawMilkyWay(g, view, d.mw, L.look, L.mwRes)
-    sunLight(g, view, b, L)
-    drawLines(g, view, d.cons, L.look, k > 1.6 ? 3 : 2)
-    hits = drawStars(g, view, d.stars, L.look)
-    if (d.deep && k > 1.6) hits = hits.concat(drawStars(g, view, d.deep, L.look, { maglim: Math.min(7, L.look.star.maglim + Math.log2(k) * 1.2) }))
+    return { view: { kind: 'zenith', cx: s.CX, cy: s.CY, scale: (a1 + a2) / 2, lst, lat: s.place.lat, k, ox, oy, clip: { a: a1, b: a2, th: m.th }, prec }, R: ZAMAN_RO, Rin: (a1 + a2) / 2, working: false, b }
+  }
+  const cal = d.cal[s.instrument]
+  const working = s.instrument === 'maghribi' && cal.working
+  const Rin = COMPASS.RIN
+  const scale = working ? reqOf(cal.rcap * ((0.97 * Rin) / cal.rimOuter)) : Rin
+  return { view: { kind: working ? 'astrolabe' : 'zenith', cx: s.CX, cy: s.CY, scale, lst, lat: s.place.lat, k, ox, oy, clip: { r: Rin }, prec }, R: COMPASS.R, Rin, working, b }
+}
+
+/** The light behind the instrument (drawn on the clouds' far layer in the app). */
+export function drawGlow(g: CanvasRenderingContext2D, s: SceneInput) {
+  const L = LOOKS[s.direction][s.time]
+  const R = s.instrument === 'zaman' ? ZAMAN_RO : COMPASS.R
+  const gl = g.createRadialGradient(s.CX, s.CY, R * (s.instrument === 'zaman' ? 0.5 : 0.7), s.CX, s.CY, R * (s.instrument === 'zaman' ? 2.1 : 1.9))
+  gl.addColorStop(0, L.glow); gl.addColorStop(1, 'rgba(0,0,0,0)')
+  g.fillStyle = gl; g.fillRect(0, 0, s.W, s.H)
+}
+export function drawClouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, which: 'behind' | 'front') {
+  clouds(g, d, s, LOOKS[s.direction][s.time], which, s.instrument === 'zaman' ? ZAMAN_RO : COMPASS.R)
+}
+
+/** Everything inside the instrument's window: the sky, the Milky Way, the Sun's light, the figures, the stars, the
+ *  plate's horizon, the rete (turned with the sidereal time when calibrated), the brightest stars and the Moon. */
+export function drawWindow(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, deep?: Catalog): { view: View; hits: Hit[]; moon: SceneOut['moon']; b: Bodies } {
+  const L = LOOKS[s.direction][s.time]
+  const { view, Rin, working, b } = geometry(d, s)
+  const k = view.k
+  windowSky(g, view, L)
+  drawMilkyWay(g, view, d.mw, L.look, L.mwRes)
+  sunLight(g, view, b, L)
+  drawLines(g, view, d.cons, L.look, k > 1.6 ? 3 : s.instrument === 'zaman' ? 1 : 2)
+  const sizeK = s.instrument === 'zaman' ? 0.85 : 1
+  let hits = drawStars(g, view, d.stars, L.look, { sizeK })
+  if (deep && k > 1.6 && L.look.star.alpha > 0) hits = hits.concat(drawStars(g, view, deep, L.look, { maglim: Math.min(7, L.look.star.maglim + Math.log2(k) * 1.2), sizeK }))
+  let moon: SceneOut['moon'] = null
+  if (s.instrument === 'zaman') moon = drawMoon(g, view, d.moonTex, b, 20, s.dpr, L.look)
+  else {
     drawPlate(g, view, L.look)
-    // the rete: turned with the sidereal time when calibrated (option 3); Khalil's stays as photographed
+    const cal = d.cal[s.instrument]
+    const reteScale = (0.97 * Rin) / cal.rimOuter
     g.save(); clipPath(g, { ...view, clip: { r: Rin + 2 } }); g.clip()
-    const pl = working ? retePlacement(cal, lst, cal.rcap * reteScale * k) : { scale: reteScale * k, rot: 0 }
-    drawRete(g, d.img[`rete-${s.instrument}`], cal, CX + ox, CY + oy, pl.scale, pl.rot, { ...L.rete, tint: L.look.reteTint })
+    const pl = working ? retePlacement(cal, view.lst, cal.rcap * reteScale * k) : { scale: reteScale * k, rot: 0 }
+    drawRete(g, d.img[`rete-${s.instrument}`], cal, s.CX + view.ox, s.CY + view.oy, pl.scale, pl.rot, { ...L.rete, tint: L.look.reteTint })
     g.restore()
     // the brightest stars and the Moon over the rete, so the brass never hides them (as v3)
-    drawStars(g, view, d.stars, L.look, { brighter: 1.6 })
+    if (L.look.star.alpha > 0) drawStars(g, view, d.stars, L.look, { brighter: 1.6 })
     moon = drawMoon(g, view, d.moonTex, b, 26, s.dpr, L.look)
-    const q = compassRing(g, CX, CY, R, Rin, s.qibla, !working, L)
-    if (cl === 'all' || cl === 'front') clouds(g, d, s, L, 'front', R)
-    const b13 = R - 13
-    // cardinal points of the ring: the map view has east on the right, the looking-up view on the left
-    labels = { n: [CX, CY - b13], s: [CX, CY + b13], e: [working ? CX + b13 : CX - b13, CY], w: [working ? CX - b13 : CX + b13, CY], q }
   }
-  return { view, hits, moon, b, R, Rin, labels }
+  return { view, hits, moon, b }
+}
+
+/** The frame over the window: the compass ring with its ticks and the qibla (options 1 and 3), or Muhammad Zaman's
+ *  ring as photographed (option 2). Returns where the cardinal points' names go. */
+export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, opts: { qibla: boolean } = { qibla: true }): SceneOut['labels'] {
+  const L = LOOKS[s.direction][s.time]
+  const { CX, CY } = s
+  if (s.instrument === 'zaman') {
+    const m = d.ring, sc = ZAMAN_RO / ((m.outer1 + m.outer2) / 2)
+    g.drawImage(d.img['zaman-ring'], CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc)
+    return null
+  }
+  const { R, Rin, working } = geometry(d, s)
+  const q = compassRing(g, CX, CY, R, Rin, opts.qibla ? s.qibla : NaN, !working, L)
+  const b13 = R - 13
+  // the map view (option 3) has east on the right; the looking-up view (option 1) on the left
+  return { n: [CX, CY - b13], s: [CX, CY + b13], e: [working ? CX + b13 : CX - b13, CY], w: [working ? CX - b13 : CX + b13, CY], q }
+}
+
+/** The whole scene on one canvas (the review images); the app draws the same layers on separate canvases. */
+export function drawScene(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput): SceneOut {
+  const cl = s.clouds ?? 'all'
+  drawGlow(g, s)
+  if (cl === 'all' || cl === 'behind') drawClouds(g, d, s, 'behind')
+  const w = drawWindow(g, d, s, d.deep)
+  const labels = drawFrame(g, d, s)
+  if (cl === 'all' || cl === 'front') drawClouds(g, d, s, 'front')
+  const { R, Rin } = geometry(d, s)
+  return { ...w, R, Rin, labels }
 }

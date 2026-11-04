@@ -4,14 +4,15 @@ import { isLang } from './i18n'
 import { contentFor } from './v2/lang/served'
 import { firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
+import { HOME_LOOK_DEFAULT, homeLookOf, type HomeLook } from './v2/home/sky/look'
 
 export type FontSize = 'sm' | 'md' | 'lg'
 /** `lang` is the interface (one of the ten); `content` the language of the sources' translations (reply 0033 §أ1):
  *  the same as `lang`, or any other served language with the English interface. */
-export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string }
+export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look: HomeLook }
 
 const KEY = 'imuslim.settings.v1'
-const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }
+const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar', look: HOME_LOOK_DEFAULT }
 
 function load(): Settings {
   let stored: Partial<Settings> = {}
@@ -34,6 +35,8 @@ function load(): Settings {
   if (isLang(lang)) s.lang = lang
   if (!isLang(s.lang)) s.lang = 'ar'
   s.content = contentFor(stored.content, s.lang)
+  // «مظهر يومك»: «الأصلي» unless a known option was chosen (improvement 6 of the sky options)
+  s.look = homeLookOf(stored.look)
   return s
 }
 
@@ -42,7 +45,9 @@ export function useSettings() {
 
   useEffect(() => {
     try {
-      deviceStorage.setItem(KEY, JSON.stringify(settings))
+      // «الأصلي» is not written: for a user who never chose a look, the stored settings stay exactly as before
+      const { look, ...rest } = settings
+      deviceStorage.setItem(KEY, JSON.stringify(look === HOME_LOOK_DEFAULT ? rest : settings))
     } catch {
       // storage unavailable (private mode): settings live for this session only
     }

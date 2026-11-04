@@ -1,0 +1,336 @@
+// «سماء» at the top of «يومك» (relay/w1/0072-talal-sky-options.md): one of the three instruments over the city's sky
+// now, chosen in «مظهر يومك». Loaded only when chosen (App.tsx imports this file lazily; its files are fetched then):
+// «الأصلي» loads nothing of it.
+// - The layers (canvas): the far clouds with the light behind the instrument, the window (its sky, the stars, the
+//   rete), the frame (the compass ring or Zaman's ring), the near clouds; the cardinal points as text.
+// - The time: the sky's state from the app's own prayer times (day-clock.ts, the date card's), drawn again every minute
+//   (every five with reduced motion), so the rete turns with the sidereal time and the stars and the Moon move.
+// - Motion (add-on 0072-add138 §9): the clouds drift by CSS transform, at most 6 px a second; the brightest stars
+//   twinkle faintly (opacity); nothing else moves. With reduced motion, a still scene.
+// - The map (improvement 9): pinch, move, double tap, a tap for the star's or the Moon's card, the whole sky.
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useI18n } from '../../../i18n'
+import { qiblaBearing } from '../../../daily/qibla'
+import { useHijriOffset } from '../../daily/hijri-offset'
+import { useDayLine, useDaySky } from '../../daily/day-clock'
+import { bodies, skyTimeOf, type SkyTime } from './engine/astro'
+import { drawClouds, drawFrame, drawGlow, drawWindow, geometry, type Instrument, type SceneInput } from './engine/scene'
+import { loadDeep, loadSky, type SkyBundle } from './engine/load'
+import { LOOKS, SKY_DIRECTION } from './engine/looks'
+import type { Catalog, Hit } from './engine/draw'
+import { attachGestures, type Zoom } from './gestures'
+import { moonCard, starCard, starLabel, type Card } from './info'
+import { SKY_TEXT, fill } from './strings'
+import { SkyCard } from './SkyCard'
+import './sky-top.css'
+
+const SkyViewer = lazy(() => import('./SkyViewer'))
+
+/** No city yet: the sky is Makkah's (the qibla is not drawn). */
+export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
+const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
+
+export function useSkyPlace() {
+  const { place } = useDayLine()
+  return place ?? null
+}
+
+export default function SkyTop({ instrument }: { instrument: Instrument }) {
+  const { lang } = useI18n()
+  const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
+  const sky = useDaySky()
+  const place = useSkyPlace()
+  const where = place ?? STAND_IN
+  const offset = useHijriOffset()
+  const [data, setData] = useState<SkyBundle | null>(null)
+  const [failed, setFailed] = useState(false)
+  const [deep, setDeep] = useState<Catalog | null>(null)
+  const [zoom, setZoom] = useState<Zoom>({ k: 1, ox: 0, oy: 0 })
+  const [card, setCard] = useState<Card | null>(null)
+  const [wide, setWide] = useState(false)
+  const [tick, setTick] = useState(0)
+  const [W, setW] = useState(390)
+  const box = useRef<HTMLDivElement>(null)
+  const far = useRef<HTMLCanvasElement>(null)
+  const win = useRef<HTMLCanvasElement>(null)
+  const twk = useRef<HTMLCanvasElement[]>([])
+  const lab = useRef<HTMLCanvasElement>(null)
+  const frame = useRef<HTMLCanvasElement>(null)
+  const near = useRef<HTMLCanvasElement>(null)
+  const inner = useRef<HTMLDivElement>(null)
+  const pad = useRef<HTMLDivElement>(null)
+  const hits = useRef<{ hits: Hit[]; moon: { x: number; y: number; r: number } | null }>({ hits: [], moon: null })
+  const zref = useRef(zoom)
+  zref.current = zoom
+  const [labels, setLabels] = useState<ReturnType<typeof drawFrame>>(null)
+
+  const blk = instrument === 'zaman' ? BLOCK.zaman : BLOCK.compass
+  const H = blk.h
+  const CX = W / 2, CY = blk.cy
+  const time: SkyTime = useMemo(() => {
+    // the app's six states → the four looks; without a city, the Sun's altitude over the stand-in place
+    if (sky.state) return skyTimeOf(sky.state, 0)
+    void tick
+    const now = new Date()
+    const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: where.timeZone }).format(now))
+    return skyTimeOf(null, bodies(now, where).sun.alt, hour >= 12)
+  }, [sky.state, tick, where])
+  const L = LOOKS[SKY_DIRECTION][time]
+
+  // the files, once chosen
+  useEffect(() => {
+    let alive = true
+    loadSky().then((d) => alive && setData(d), (e) => {
+      console.warn('[sky]', e)
+      if (alive) setFailed(true)
+    })
+    return () => {
+      alive = false
+    }
+  }, [])
+  // the width of the column
+  useEffect(() => {
+    const el = box.current
+    if (!el) return
+    const set = () => setW(Math.max(320, Math.round(el.clientWidth)))
+    set()
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(set) : null
+    ro?.observe(el)
+    return () => ro?.disconnect()
+  }, [])
+  // the clock: every minute (five with reduced motion), and when the app comes back
+  useEffect(() => {
+    const id = setInterval(() => document.visibilityState === 'visible' && setTick((n) => n + 1), reduced() ? 300_000 : 60_000)
+    const vis = () => document.visibilityState === 'visible' && setTick((n) => n + 1)
+    document.addEventListener('visibilitychange', vis)
+    return () => {
+      clearInterval(id)
+      document.removeEventListener('visibilitychange', vis)
+    }
+  }, [])
+  // the page's sky behind everything, and the header's ink, while the home shows this look
+  useEffect(() => {
+    const root = document.documentElement
+    root.dataset.look = instrument
+    root.dataset.lookTime = time
+    root.dataset.lookInk = L.ink
+    root.style.setProperty('--look-page', `linear-gradient(180deg, ${L.page.map(([a, c]) => `${c} ${Math.round(a * 100)}%`).join(', ')})`)
+    return () => {
+      delete root.dataset.look
+      delete root.dataset.lookTime
+      delete root.dataset.lookInk
+      root.style.removeProperty('--look-page')
+    }
+  }, [instrument, time, L])
+  // the fainter stars on the first zoom
+  useEffect(() => {
+    if (zoom.k > 1.6 && !deep) loadDeep().then(setDeep, () => {})
+  }, [zoom.k, deep])
+
+  const input = useCallback(
+    (z: Zoom): SceneInput => ({
+      instrument,
+      time,
+      direction: SKY_DIRECTION,
+      at: new Date(),
+      place: where,
+      qibla: place ? qiblaBearing(place) : NaN,
+      W,
+      H,
+      dpr: Math.min(3, window.devicePixelRatio || 1),
+      CX,
+      CY,
+      k: z.k,
+      ox: z.ox,
+      oy: z.oy,
+      cardsTop: H,
+    }),
+    [instrument, time, where, place, W, H, CX, CY],
+  )
+
+  // the clouds and the frame: once per look, size and time of the sky
+  useEffect(() => {
+    if (!data) return
+    const s = input({ k: 1, ox: 0, oy: 0 })
+    const prep = (c: HTMLCanvasElement | null, w: number, x0: number) => {
+      if (!c) return null
+      c.width = Math.round(w * s.dpr); c.height = Math.round(H * s.dpr)
+      c.style.width = `${w}px`; c.style.height = `${H}px`; c.style.left = `${x0}px`
+      const g = c.getContext('2d')!
+      g.setTransform(s.dpr, 0, 0, s.dpr, -x0 * s.dpr, 0)
+      return g
+    }
+    const M = 40 // the drift's room on each side
+    const gf = prep(far.current, W + 2 * M, -M)
+    if (gf) {
+      drawGlow(gf, s)
+      drawClouds(gf, data, { ...s, W: W + 2 * M }, 'behind')
+    }
+    const gn = prep(near.current, W + 2 * M, -M)
+    if (gn) drawClouds(gn, data, { ...s, W: W + 2 * M }, 'front')
+    const gr = prep(frame.current, W, 0)
+    if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place }))
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data, W, H, time, instrument, place?.lat, place?.lng])
+
+  // the window: every minute and after each zoom
+  useEffect(() => {
+    if (!data) return
+    const s = input(zoom)
+    const { view, Rin } = geometry(data, s)
+    const R = ('r' in view.clip ? view.clip.r : Math.max(view.clip.a, view.clip.b)) + 4
+    const x0 = CX - R, y0 = CY - R, n = 2 * R
+    const setup = (c: HTMLCanvasElement | null | undefined) => {
+      if (!c) return null
+      c.width = Math.round(n * s.dpr); c.height = Math.round(n * s.dpr)
+      c.style.width = `${n}px`; c.style.height = `${n}px`; c.style.left = `${x0}px`; c.style.top = `${y0}px`
+      const g = c.getContext('2d')!
+      g.setTransform(s.dpr, 0, 0, s.dpr, -x0 * s.dpr, -y0 * s.dpr)
+      g.clearRect(x0, y0, n, n)
+      return g
+    }
+    const g = setup(win.current)
+    if (!g) return
+    const out = drawWindow(g, data, s, deep ?? undefined)
+    hits.current = { hits: out.hits, moon: out.moon }
+    // the faint twinkle: the brightest stars' light again, in three groups that breathe out of step
+    twk.current.forEach((c, j) => {
+      const tg = setup(c)
+      if (!tg || L.look.star.alpha <= 0) return
+      tg.globalCompositeOperation = 'lighter'
+      for (const h of out.hits) {
+        if (h.mag > 2.2 || h.i % 3 !== j) continue
+        const r = 2.2 + 2.4 * Math.max(0, 2.2 - h.mag)
+        const gr = tg.createRadialGradient(h.x, h.y, 0, h.x, h.y, r)
+        gr.addColorStop(0, 'rgba(255,250,235,0.55)'); gr.addColorStop(1, 'rgba(255,250,235,0)')
+        tg.fillStyle = gr; tg.beginPath(); tg.arc(h.x, h.y, r, 0, Math.PI * 2); tg.fill()
+      }
+    })
+    // the names: more of them the closer in (none at the compass's own size)
+    const lg = setup(lab.current)
+    if (lg && zoom.k > 1.5 && L.look.star.alpha > 0) {
+      const lim = 0.6 + 1.6 * Math.log2(zoom.k)
+      lg.font = `500 11px 'IBM Plex Sans Arabic', sans-serif`
+      lg.textBaseline = 'middle'
+      lg.lineJoin = 'round'
+      const placed: [number, number, number, number][] = []
+      for (const h of out.hits) {
+        if (h.mag > lim) continue
+        const name = starLabel(h.cat, h.i, data.names, lang)
+        if (!name) continue
+        const w = lg.measureText(name).width
+        const x = h.x + 6, y = h.y - 1
+        if (placed.some(([a, b, c, d]) => x < c && x + w > a && y - 8 < d && y + 8 > b)) continue
+        placed.push([x, y - 8, x + w, y + 8])
+        lg.strokeStyle = 'rgba(4,8,24,0.92)'; lg.lineWidth = 3.2; lg.strokeText(name, x, y)
+        lg.fillStyle = '#f3e3b8'; lg.fillText(name, x, y)
+      }
+    }
+    void Rin
+    if (inner.current) inner.current.style.transform = ''
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data, zoom, deep, tick, W, H, time, instrument, where.lat, where.lng, lang])
+
+  // the gestures
+  useEffect(() => {
+    const el = pad.current
+    if (!el || !data) return
+    const centre = () => {
+      const { Rin } = geometry(data, input(zref.current))
+      return { cx: el.clientWidth / 2, cy: el.clientHeight / 2, r: Rin }
+    }
+    return attachGestures({
+      el,
+      centre,
+      get: () => zref.current,
+      live: (z) => {
+        // move what is drawn by a transform (no drawing during the gesture)
+        const z0 = zref.current, S = z.k / z0.k
+        if (inner.current) inner.current.style.transform = `translate(${z.ox - S * z0.ox}px, ${z.oy - S * z0.oy}px) scale(${S})`
+      },
+      commit: (z) => {
+        setCard(null)
+        if (z.k === zref.current.k && z.ox === zref.current.ox && z.oy === zref.current.oy && inner.current) inner.current.style.transform = ''
+        setZoom(z)
+      },
+      tap: (x, y) => {
+        // the pad's coordinates → the block's
+        const R = el.clientWidth / 2
+        const bx = CX - R + x, by = CY - R + y
+        const m = hits.current.moon
+        if (m && Math.hypot(bx - m.x, by - m.y) <= m.r + 12) return setCard(moonCard(new Date(), where, lang, offset))
+        let best: Hit | null = null, bs = Infinity
+        for (const h of hits.current.hits) {
+          const d = Math.hypot(bx - h.x, by - h.y)
+          if (d > 18) continue
+          const sc = d + 3 * h.mag
+          if (sc < bs) (bs = sc), (best = h)
+        }
+        if (best) setCard(starCard(best.cat, best.i, data.names, data.consInfo, { stars: data.srcStars, names: data.names.source, cons: data.consInfo.source ?? '' }, lang))
+        else setCard(null)
+      },
+      wide: () => setWide(true),
+    })
+  }, [data, input, CX, CY, where, lang, offset])
+
+  if (failed) return null
+  const geo = data ? geometry(data, input(zoom)) : null
+  const Rw = geo ? ('r' in geo.view.clip ? geo.view.clip.r : Math.max(geo.view.clip.a, geo.view.clip.b)) + 4 : 136
+  const clip = (() => {
+    // the window's outline as a polygon in the inner box's coordinates (a circle or Zaman's tilted ellipse)
+    if (!geo) return undefined
+    const c = geo.view.clip, pts: string[] = []
+    for (let k = 0; k < 64; k++) {
+      const a = (k / 64) * Math.PI * 2
+      const [x, y] = 'r' in c ? [c.r * Math.cos(a), c.r * Math.sin(a)] : [c.a * Math.cos(a) * Math.cos(c.th) - c.b * Math.sin(a) * Math.sin(c.th), c.a * Math.cos(a) * Math.sin(c.th) + c.b * Math.sin(a) * Math.cos(c.th)]
+      pts.push(`${(x + CX).toFixed(1)}px ${(y + CY).toFixed(1)}px`)
+    }
+    return `polygon(${pts.join(', ')})`
+  })()
+  const zoomed = zoom.k > 1
+  const placeName = place?.name ?? (place ? '' : STAND_IN.name)
+  return (
+    <section ref={box} className={`sky-top is-${instrument} t-${time} ink-${L.ink}${reduced() ? ' is-still' : ''}`} style={{ height: H }} aria-label={fill(t.scene, { place: placeName })} data-testid="sky-top" data-time={time}>
+      <canvas ref={far} className="sky-far" aria-hidden="true" />
+      <div className="sky-clip" style={{ clipPath: clip, WebkitClipPath: clip }} aria-hidden="true">
+        <div ref={inner} className="sky-inner" style={{ transformOrigin: `${CX}px ${CY}px` }}>
+          <canvas ref={win} className="sky-win" />
+          {[0, 1, 2].map((j) => (
+            <canvas key={j} ref={(c) => void (c && (twk.current[j] = c))} className={`sky-twinkle tw-${j}`} />
+          ))}
+          <canvas ref={lab} className="sky-labels" />
+        </div>
+      </div>
+      <canvas ref={frame} className="sky-frame" aria-hidden="true" />
+      <canvas ref={near} className="sky-near" aria-hidden="true" />
+      {labels && (
+        <div className="sky-cardinals" aria-hidden="true" style={{ ['--lc' as string]: L.ring.label, ['--ls' as string]: L.ring.labelShadow }}>
+          <span style={{ left: labels.n[0], top: labels.n[1] }}>{t.points.n}</span>
+          <span style={{ left: labels.s[0], top: labels.s[1] }}>{t.points.s}</span>
+          <span className={labels.e[0] < CX ? 'is-l' : 'is-r'} style={{ left: labels.e[0], top: labels.e[1] }}>{t.points.e}</span>
+          <span className={labels.w[0] < CX ? 'is-l' : 'is-r'} style={{ left: labels.w[0], top: labels.w[1] }}>{t.points.w}</span>
+          {Number.isFinite(labels.q[0]) && <span className="is-q" style={{ left: labels.q[0] + 6, top: labels.q[1] + 14 }}>{t.points.q}</span>}
+        </div>
+      )}
+      <div ref={pad} className="sky-pad" style={{ left: CX - Rw, top: CY - Rw, width: 2 * Rw, height: 2 * Rw }} tabIndex={0} role="application" aria-label={fill(t.scene, { place: placeName })} data-testid="sky-pad" />
+      {zoomed && (
+        <div className="sky-tools">
+          <button type="button" className="sky-btn" onClick={() => setZoom({ k: 1, ox: 0, oy: 0 })} data-testid="sky-reset">
+            {t.reset}
+          </button>
+          <button type="button" className="sky-btn" onClick={() => setWide(true)} data-testid="sky-wide">
+            {t.wholeSky}
+          </button>
+        </div>
+      )}
+      {card && <SkyCard card={card} close={t.close} source={t.source} onClose={() => setCard(null)} />}
+      {!place && data && <p className="sky-standin">{t.standIn}</p>}
+      {wide && data && (
+        <Suspense fallback={null}>
+          <SkyViewer data={data} deep={deep} time={time} place={where} lang={lang} offset={offset} onClose={() => setWide(false)} />
+        </Suspense>
+      )}
+    </section>
+  )
+}

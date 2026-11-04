@@ -11,6 +11,9 @@ import type { SkyTime } from './astro'
 import type { Look } from './draw'
 
 export type Direction = 1 | 2 | 3
+/** The look the app draws until Talal chooses one of the three (relay/w1/0072-review-queue/sky-0072/pro-directions/):
+ *  «لازورد», the nearest to the approved r3 mockups. */
+export const SKY_DIRECTION: Direction = 2
 export type SceneLook = {
   look: Look
   page: [number, string][]

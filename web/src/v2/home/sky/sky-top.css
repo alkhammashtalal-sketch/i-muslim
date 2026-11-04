@@ -1,0 +1,308 @@
+/* «سماء» at the top of «يومك» (sky options). In the lazy chunk only: «الأصلي» never loads these rules, and every rule
+ * here is under :root[data-look] or a .sky-* class, so nothing applies to the default home.
+ * Motion (add-on 0072-add138 §9): transform and opacity only; clouds at most 6 px a second; the twinkle faint; with
+ * reduced motion, a still scene. */
+
+/* the page's sky: the whole page behind the cards, the look's own gradient (no frame, no edge) */
+:root[data-look] .column {
+  background: var(--look-page, var(--bg));
+  background-attachment: fixed;
+}
+:root[data-look] .column > .v2-sky {
+  display: none;
+}
+/* the header and the foot on a night sky: the light ink (contrast measured in web/e2e/v2-0072-sky-options.spec.ts) */
+:root[data-look-ink='light'] .v2-brand,
+:root[data-look-ink='light'] .v2-brand .wordmark {
+  color: #f1e2bd;
+  text-shadow: 0 1px 8px rgba(5, 10, 30, 0.6);
+}
+:root[data-look-ink='light'] .v2-home .footer-line.home-footer,
+:root[data-look-ink='light'] .v2-home .footer-marks {
+  color: #e9dfc8;
+}
+/* the next-prayer line: ivory and opaque over the sky (add-on 0072-add138 §8: no sky through the cards) */
+:root[data-look] .dt-nextline {
+  background: #f8f2e4;
+  border-color: rgba(176, 138, 62, 0.75);
+}
+
+.sky-top {
+  position: relative;
+  flex: none;
+  width: calc(100% + 20px);
+  margin: -8px -10px -6px;
+  overflow: hidden;
+  contain: layout paint;
+}
+.sky-top canvas {
+  position: absolute;
+  top: 0;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+/* the light and the clouds fade out at the block's top and foot, so the page's sky has no edge */
+.sky-far,
+.sky-near {
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 70px, #000 calc(100% - 60px), transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0, #000 70px, #000 calc(100% - 60px), transparent 100%);
+}
+.sky-clip {
+  position: absolute;
+  inset: 0;
+}
+.sky-inner {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+
+/* the clouds' drift: 20 px each way, slowly (sinusoidal: the near layer 2.5 px/s at its fastest, the far 1.3) */
+.sky-far {
+  animation: sky-drift-far 50s ease-in-out infinite alternate;
+}
+.sky-near {
+  animation: sky-drift-near 25s ease-in-out infinite alternate;
+}
+@keyframes sky-drift-far {
+  from {
+    transform: translateX(-20px);
+  }
+  to {
+    transform: translateX(20px);
+  }
+}
+@keyframes sky-drift-near {
+  from {
+    transform: translateX(-20px);
+  }
+  to {
+    transform: translateX(20px);
+  }
+}
+/* the twinkle: three groups of the brightest stars, out of step, a faint breath of their light */
+.sky-twinkle {
+  opacity: 0.35;
+  animation: sky-twinkle 5.3s ease-in-out infinite alternate;
+}
+.sky-twinkle.tw-1 {
+  animation-duration: 6.7s;
+  animation-delay: -2.1s;
+}
+.sky-twinkle.tw-2 {
+  animation-duration: 7.9s;
+  animation-delay: -4.4s;
+}
+@keyframes sky-twinkle {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    opacity: 0.6;
+  }
+}
+.sky-top.is-still .sky-far,
+.sky-top.is-still .sky-near,
+.sky-top.is-still .sky-twinkle {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sky-far,
+  .sky-near,
+  .sky-twinkle {
+    animation: none !important;
+  }
+}
+
+/* the compass's points and the qibla, in the approved mockups' face (Amiri, gold on night, bronze by day) */
+.sky-cardinals span {
+  position: absolute;
+  width: 80px;
+  margin: -12px 0 0 -40px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--lc);
+  text-shadow:
+    0 0 6px var(--ls),
+    0 0 2px var(--ls);
+  pointer-events: none;
+  white-space: nowrap;
+}
+.sky-cardinals span.is-l {
+  transform: rotate(-90deg);
+}
+.sky-cardinals span.is-r {
+  transform: rotate(90deg);
+}
+.sky-pad {
+  position: absolute;
+  border-radius: 50%;
+  touch-action: pan-y;
+  outline-offset: 4px;
+  z-index: 3;
+}
+.sky-pad:focus-visible {
+  outline: 2px solid #f0cf82;
+}
+.sky-tools {
+  position: absolute;
+  inset: auto 12px 6px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 4;
+}
+.sky-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid rgba(176, 138, 62, 0.75);
+  border-radius: 999px;
+  background: #f8f2e4;
+  color: #1b3466;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sky-standin {
+  position: absolute;
+  inset: auto 16px 4px;
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(248, 242, 228, 0.94);
+  color: #3b2c17;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: center;
+  z-index: 2;
+}
+
+/* the card of a tap: ivory, opaque, a thin gold edge */
+.sky-card {
+  position: absolute;
+  inset: auto 12px 8px;
+  max-height: calc(100% - 16px);
+  overflow: auto;
+  z-index: 5;
+  padding: 12px 16px 14px;
+  border-radius: 20px;
+  background: #f8f2e4;
+  border: 1px solid rgba(176, 138, 62, 0.75);
+  box-shadow: 0 10px 30px rgba(2, 6, 22, 0.45);
+  color: #3b2c17;
+}
+.sky-viewer .sky-card {
+  position: fixed;
+  inset: auto 12px calc(12px + env(safe-area-inset-bottom));
+  max-height: 55vh;
+}
+.sky-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sky-card h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #1b3466;
+}
+.sky-card-close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 999px;
+  background: #e9e3d3;
+  color: #3b2c17;
+  cursor: pointer;
+}
+.sky-card-lead {
+  margin: 4px 0 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 600;
+}
+.sky-card-line {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+.sky-card-rows {
+  margin: 6px 0 0;
+}
+.sky-card-row {
+  display: grid;
+  grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr);
+  gap: 2px 10px;
+  padding: 5px 0;
+  border-top: 1px solid rgba(176, 138, 62, 0.25);
+}
+.sky-card-row dt {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #5d4f3a;
+}
+.sky-card-row dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.sky-card-src {
+  display: block;
+  margin: 2px 0 0;
+  font-size: 0.6875rem;
+  line-height: 1.55;
+  color: #5d4f3a;
+}
+
+/* the whole sky */
+.sky-viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow: hidden;
+  color: #f1e2bd;
+}
+.sky-viewer-head {
+  position: absolute;
+  inset: calc(10px + env(safe-area-inset-top)) 16px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 3;
+}
+.sky-viewer-head h2 {
+  margin: 0;
+  font-family: 'Amiri', serif;
+  font-size: 1.375rem;
+  line-height: 1.5;
+  color: #f1e2bd;
+  text-shadow: 0 1px 8px rgba(4, 8, 26, 0.85);
+}
+.sky-viewer.t-day .sky-viewer-head h2 {
+  color: #1b3466;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.7);
+}
+.sky-viewer-inner {
+  position: absolute;
+  inset: 0;
+}
+.sky-viewer-inner canvas {
+  position: absolute;
+  inset: 0;
+}
+.sky-tools.is-viewer {
+  inset: auto 16px auto;
+  justify-content: center;
+}
