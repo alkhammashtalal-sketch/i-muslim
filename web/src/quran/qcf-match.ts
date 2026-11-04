@@ -73,6 +73,14 @@ export function matchSura(words: QcfWord[], sura: number, count: number, complex
   return { ok: mine.length > 0 && problems.length === 0, problems }
 }
 
+/** The open tanween as Quran Foundation encodes it (U+065E, U+0657, U+0656) in the King Fahd Complex's own code points
+ *  (U+08F1, U+08F0, U+08F2): the same mark encoded twice, unified before the comparison by the coordinator's decision
+ *  (add-on 0072-add123 §1; the mapping of scripts/ingest/qul-tajweed.mjs «open-tanween-forms»). Nothing else is
+ *  unified: any other difference still fails the page. Used for the comparison only; what is drawn is the glyph code. */
+const OPEN_TANWEEN: Record<string, string> = { '\u065E': '\u08F1', '\u0657': '\u08F0', '\u0656': '\u08F2' }
+export const unifyTanween = (t: string | null) => (t === null ? null : t.replace(/[\u065E\u0657\u0656]/g, (c) => OPEN_TANWEEN[c]))
+export const unifyWords = (ws: QcfWord[]): QcfWord[] => ws.map((w) => ({ ...w, q: unifyTanween(w.q), u: unifyTanween(w.u) }))
+
 /** The lines of a page for one sura: line number → that sura's words on it, in order. */
 export function linesOf(words: QcfWord[], sura: number): { line: number; words: QcfWord[] }[] {
   const lines = new Map<number, QcfWord[]>()

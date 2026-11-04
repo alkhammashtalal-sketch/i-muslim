@@ -1,0 +1,316 @@
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as RPointerEvent, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
+import type { Quote } from '../../../../shared/api'
+import { useI18n } from '../../i18n'
+import { fmt, numFmt } from '../format'
+import { AyahSheet, type WordStart } from '../AyahSheet'
+import { navigate, mushafPagePath, quranPath } from '../route'
+import { loadPrefs, savePrefs } from '../prefs'
+import { useSuras } from '../../v2/reading/useSuraNames'
+import { juzOf, PAGES, pageOf, SURA_AYAT, firstWords } from '../../v2/reading/meta'
+import { useReadingStrings } from '../../v2/reading/ui'
+import { isBookmarked, toggleBookmark, useReading } from '../../v2/reading/store'
+import { IcBookmark, IcPause, IcPlay, IcRepeat, IcSearch, IcStop } from '../../v2/reading/icons'
+import { IconChevronBack } from '../../components/Icons'
+import { IcAyat, IcDrop, IcHide, IcMushaf, IcNext, IcPaper, IcPrev } from './icons'
+import { RepeatSheet } from '../../v2/reading/RepeatSheet'
+import { pause, play, resume, stop, useRecitation, useRecitedWord } from '../recitation'
+import { edition, type Edition } from './editions'
+import { useMushafPrefs } from './editions'
+import { MushafPage, type Mark } from './MushafPage'
+import { spreadOf } from './layout'
+import { MUSHAF } from './strings'
+import { MasahifSheet, TajweedSheet, AboutSheet, PaperSheet } from './MushafSheets'
+import { HifzBar, DueLine } from './HifzViews'
+import type { HideLevel } from './hifz-store'
+import { drawPage } from './pages'
+import { useLit } from './search'
+import './mushaf.css'
+
+// The mushaf reader (add-on 0072-add129 §6–§7, add132 §3): the page alone on clean paper, with its thin head line and
+// number; a tap on the paper shows the two bars («مسلم»'s own, in its colours) and hides the head line; a tap on a word
+// opens its ayah's panel (CLAUDE.md §11); a swipe or the arrow keys turn the page as a printed mushaf turns (from the
+// right). On a wide screen in landscape the two facing pages show together (add130 §1.5).
+
+type Props = {
+  page: number
+  /** An ayah to show selected when the reader opens (a link to /quran/2/255). */
+  focus?: Mark | null
+  onAsk: (draft: string) => void
+  onReport: (q: Quote) => void
+}
+
+const SWIPE_PX = 50
+
+export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
+  const { lang, t } = useI18n()
+  const s = MUSHAF[lang]
+  const r = useReadingStrings()
+  const num = numFmt(lang)
+  const prefs = useMushafPrefs()
+  const e: Edition = edition(prefs.edition === 'text' ? 'v4' : prefs.edition)
+  const [page, setPage] = useState(start)
+  const [bars, setBars] = useState(false)
+  const [sheet, setSheet] = useState<null | 'masahif' | 'tajweed' | 'about' | 'paper' | 'repeat'>(null)
+  const [open, setOpen] = useState<Mark | null>(null)
+  const [selected, setSelected] = useState<Mark | null>(focus ?? null)
+  const [wordStart, setWordStart] = useState<WordStart | null>(null)
+  const [aboutKey, setAboutKey] = useState('hafs')
+  const [hifz, setHifz] = useState<{ level: HideLevel; revealed: Set<string> } | null>(null)
+  const suras = useSuras()
+  useReading()
+  const lit = useLit(page)
+
+  // The page box, measured: one page, or two facing pages on a wide landscape screen.
+  const box = useRef<HTMLDivElement>(null)
+  const [size, setSize] = useState({ w: 390, h: 760 })
+  useLayoutEffect(() => {
+    const el = box.current
+    if (!el) return
+    const f = () => setSize({ w: el.clientWidth, h: el.clientHeight })
+    f()
+    const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(f)
+    ro?.observe(el)
+    return () => ro?.disconnect()
+  }, [])
+  const spread = size.w >= 900 && size.w > size.h
+  const pageW = spread ? Math.min(Math.floor(size.w / 2), Math.floor(size.h * 0.68)) : size.w
+  const pages = spread ? spreadOf(page).filter((x): x is number => x !== null) : [page]
+
+  useEffect(() => setPage(start), [start])
+  // The route and the last page follow the page (replace: the back button leaves the reader, not each page).
+  useEffect(() => {
+    savePrefs({ lastPage: page })
+    const path = mushafPagePath(page)
+    if (location.pathname !== path && /^\/quran\/(page\/\d+|\d+(\/\d+)?)\/?$/.test(location.pathname)) navigate(path, { replace: true })
+    // The next and previous pages are asked for ahead, so the turn shows them at once.
+    if (page < 604) void drawPage(e, page + 1)
+    if (page > 1) void drawPage(e, page - 1)
+  }, [page, e])
+
+  const step = spread ? 2 : 1
+  const go = useCallback((n: number) => setPage(Math.max(1, Math.min(604, n))), [])
+  const next = () => go(spread ? spreadOf(page)[0] + 2 : page + 1)
+  const prev = () => go(spread ? spreadOf(page)[0] - 2 : page - 1)
+
+  // The recitation follows its ayah onto the next page.
+  const rec = useRecitation()
+  const word = useRecitedWord()
+  const reciting = rec.status === 'playing' || rec.status === 'paused' ? { sura: rec.sura, aya: rec.aya, word: word.sura === rec.sura && word.aya === rec.aya ? word.word : 0 } : undefined
+  useEffect(() => {
+    if (!reciting) return
+    const p = pageOf(reciting.sura, reciting.aya)
+    if (!pages.includes(p)) go(p)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [reciting?.sura, reciting?.aya])
+
+  useEffect(() => {
+    const k = (ev: KeyboardEvent) => {
+      if (sheet || open || (ev.target as HTMLElement)?.closest?.('input, textarea, dialog')) return
+      // The mushaf opens from the right: the left arrow is the next page, in either interface direction.
+      if (ev.key === 'ArrowLeft') next()
+      else if (ev.key === 'ArrowRight') prev()
+    }
+    window.addEventListener('keydown', k)
+    return () => window.removeEventListener('keydown', k)
+  })
+
+  // A horizontal swipe turns the page: the finger to the right brings the next page (it lies to the left).
+  const swipe = useRef<{ x: number; y: number; id: number } | null>(null)
+  const onDown = (ev: RPointerEvent) => {
+    swipe.current = { x: ev.clientX, y: ev.clientY, id: ev.pointerId }
+  }
+  const onUp = (ev: RPointerEvent) => {
+    const sw = swipe.current
+    swipe.current = null
+    if (!sw || sw.id !== ev.pointerId) return
+    const dx = ev.clientX - sw.x
+    const dy = ev.clientY - sw.y
+    if (Math.abs(dx) < SWIPE_PX || Math.abs(dx) < Math.abs(dy) * 1.5) return
+    if (dx > 0) next()
+    else prev()
+  }
+
+  const suraName = useCallback(
+    (n: number) => {
+      const name = suras?.find((x) => x.n === n)?.name
+      if (lang === 'ar') return name ? `سورة ${name.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(n) })
+      return fmt(t.suraNum, { n: num(n) })
+    },
+    [suras, lang, t, num],
+  )
+  const juzName = useCallback((p: number) => fmt(r.juzN, { n: num(juzOf(...(PAGES[p - 1] ?? [1, 1]))) }), [r, num])
+
+  const first = PAGES[page - 1] ?? [1, 1]
+  const marked = isBookmarked(first[0], first[1])
+  const openAyah = (sura: number, aya: number) => {
+    setWordStart(null)
+    setSelected({ sura, aya })
+    setOpen({ sura, aya })
+  }
+  const listen = () => {
+    if (rec.status === 'playing' && pages.includes(pageOf(rec.sura, rec.aya))) return pause()
+    if (rec.status === 'paused' && pages.includes(pageOf(rec.sura, rec.aya))) return resume()
+    const [ss, aa] = first
+    play(ss, aa, SURA_AYAT[ss] ?? aa)
+  }
+  const hiddenOf = (p: number) => (hifz ? hiddenKeys(p) : undefined)
+  const [hiddenMap, setHiddenMap] = useState<Map<number, Set<string>>>(new Map())
+  function hiddenKeys(p: number) {
+    return hiddenMap.get(p)
+  }
+  useEffect(() => {
+    if (!hifz) return
+    let alive = true
+    Promise.all(pages.map((p) => drawPage(e, p))).then((ds) => {
+      if (!alive) return
+      const m = new Map<number, Set<string>>()
+      for (const d of ds) if (d.ok) m.set(d.page, new Set(d.words.filter((w) => w.t === 'word').map((w) => `${w.s}:${w.a}:${w.p}`)))
+      setHiddenMap(m)
+    })
+    return () => {
+      alive = false
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hifz?.level, page, e, spread])
+
+  const pageTitle = suraName(first[0])
+  const reveal = (keys: string[]) => setHifz((h) => (h ? { ...h, revealed: new Set([...h.revealed, ...keys]) } : h))
+
+  // On the body, over the app's own chrome (its column is a stacking context of its own).
+  return createPortal(
+    <div className={`mr paper-${prefs.paper}${bars ? ' has-bars' : ''}`} data-testid="mushaf-reader" data-edition={e.key}>
+      {bars && (
+        <header className="mr-top">
+          <button type="button" className="icon-btn" aria-label={s.back} onClick={() => navigate('/quran')}>
+            <IconChevronBack />
+          </button>
+          <div className="mr-title">
+            <b>{pageTitle}</b>
+            <span>
+              {fmt(s.pageN, { n: num(page) })}، {juzName(page)}
+            </span>
+          </div>
+          <div className="mr-top-acts">
+            <button type="button" className="icon-btn plain" aria-label={s.search} onClick={() => navigate('/quran/search')}>
+              <IcSearch size={20} />
+            </button>
+            <button type="button" className="icon-btn plain" aria-label={s.modeAyah} onClick={() => {
+              savePrefs({ mode: 'ayah' })
+              navigate(quranPath(first[0], first[1]))
+            }}>
+              <IcAyat size={20} />
+            </button>
+            <button type="button" className="icon-btn plain" aria-label={s.paper} onClick={() => setSheet('paper')}>
+              <IcPaper size={20} />
+            </button>
+            <button type="button" className="icon-btn plain" aria-pressed={marked} aria-label={fmt(marked ? s.unbookmarkPage : s.bookmarkPage, { n: num(page) })} onClick={() => toggleBookmark(first[0], first[1], firstWords('', 4))}>
+              <IcBookmark filled={marked} />
+            </button>
+          </div>
+        </header>
+      )}
+      {!bars && <DueLine onOpen={(p) => go(p)} />}
+      <div className="mr-pages" ref={box} onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => (swipe.current = null)} data-spread={spread || undefined}>
+        {(spread ? [...pages].reverse() : pages).map((p) => (
+          <MushafPage
+            key={`${e.key}-${p}`}
+            e={e}
+            page={p}
+            width={pageW}
+            height={size.h}
+            head={!bars}
+            suraName={suraName}
+            juzName={juzName}
+            tajweed={e.tajweed ? prefs.tajweed : 'off'}
+            paper={prefs.paper}
+            selected={selected}
+            reciting={reciting}
+            hidden={hiddenOf(p)}
+            revealed={hifz?.revealed}
+            hideLevel={hifz?.level}
+            onReveal={reveal}
+            lit={lit}
+            onAyah={openAyah}
+            onPaper={() => setBars((b) => !b)}
+            onWordLong={(ss, aa, w) => {
+              openAyah(ss, aa)
+              setWordStart({ kind: 'complex', i: w })
+            }}
+          />
+        ))}
+      </div>
+      {hifz && <HifzBar page={page} level={hifz.level} onLevel={(level) => setHifz({ level, revealed: new Set() })} onShowAll={() => setHifz((h) => (h ? { ...h, revealed: new Set([...(hiddenMap.get(page) ?? [])]) } : h))} onDone={() => setHifz(null)} />}
+      {bars && !hifz && (
+        <footer className="mr-bottom">
+          <div className="mr-slider">
+            <button type="button" className="icon-btn plain" aria-label={s.prevPage} onClick={prev} disabled={page - step < 1}>
+              <IcPrev />
+            </button>
+            <input type="range" min={1} max={604} value={page} aria-label={s.goToPage} aria-valuetext={fmt(s.pageN, { n: num(page) })} onChange={(ev) => go(Number(ev.target.value))} />
+            <button type="button" className="icon-btn plain" aria-label={s.nextPage} onClick={next} disabled={page + step > 604}>
+              <IcNext />
+            </button>
+          </div>
+          <div className="mr-tools">
+            <Tool label={rec.status === 'playing' ? s.pause : s.listen} icon={rec.status === 'playing' ? <IcPause size={22} /> : <IcPlay size={22} />} onClick={listen} pressed={rec.status === 'playing'} />
+            {rec.status !== 'idle' && <Tool label={s.stopListen} icon={<IcStop size={22} />} onClick={() => stop()} />}
+            <Tool label={s.masahif} icon={<IcMushaf />} onClick={() => setSheet('masahif')} />
+            {e.tajweed && <Tool label={s.tajweed} icon={<IcDrop />} onClick={() => setSheet('tajweed')} />}
+            <Tool label={s.memorize} icon={<IcHide />} onClick={() => setHifz({ level: 'word', revealed: new Set() })} />
+            <Tool label={s.teaching} icon={<IcRepeat size={22} />} onClick={() => setSheet('repeat')} />
+          </div>
+        </footer>
+      )}
+      <MasahifSheet open={sheet === 'masahif'} onClose={() => setSheet(null)} onAbout={(k) => {
+          setAboutKey(k)
+          setSheet('about')
+        }} onTajweed={() => setSheet('tajweed')} page={page} />
+      <TajweedSheet open={sheet === 'tajweed'} onClose={() => setSheet(null)} />
+      <AboutSheet open={sheet === 'about'} onClose={() => setSheet(null)} about={aboutKey} />
+      <PaperSheet open={sheet === 'paper'} onClose={() => setSheet(null)} />
+      {sheet === 'repeat' && (
+        <RepeatSheet open onClose={() => setSheet(null)} sura={first[0]} aya={first[1]} suraName={suraName(first[0])} suraAyat={SURA_AYAT[first[0]] ?? 1} />
+      )}
+      {open && (
+        <AyahSheet
+          open
+          sura={open.sura}
+          aya={open.aya}
+          suraName={suraName(open.sura).replace(/^سورة /, '')}
+          suraAyat={SURA_AYAT[open.sura] ?? 1}
+          onClose={() => {
+            setOpen(null)
+            setSelected(null)
+          }}
+          onNav={(a) => {
+            setOpen({ sura: open.sura, aya: a })
+            setSelected({ sura: open.sura, aya: a })
+            const p = pageOf(open.sura, a)
+            if (!pages.includes(p)) go(p)
+          }}
+          onAsk={onAsk}
+          onReport={onReport}
+          wordStart={wordStart}
+          onWordStartUsed={() => setWordStart(null)}
+        />
+      )}
+    </div>,
+    document.body,
+  )
+}
+
+function Tool({ label, icon, onClick, pressed }: { label: string; icon: ReactNode; onClick: () => void; pressed?: boolean }) {
+  return (
+    <button type="button" className="mr-tool" onClick={onClick} aria-pressed={pressed}>
+      <span aria-hidden="true" className="mr-tool-ic">
+        {icon}
+      </span>
+      <span>{label}</span>
+    </button>
+  )
+}
+
+/** The page to open for a link: the ayah's page, or the last page read, or 1. */
+export const startPage = (sura?: number, aya?: number) => (sura ? pageOf(sura, aya ?? 1) : (loadPrefs().lastPage ?? 1))
+export const useStartPage = (sura?: number, aya?: number) => useMemo(() => startPage(sura, aya), [sura, aya])

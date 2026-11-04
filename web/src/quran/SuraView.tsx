@@ -26,6 +26,12 @@ import type { WordStart } from './AyahSheet'
 import { AyahWords } from './AyahWords'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { WORD } from './word-strings'
+import { getMushafPrefs } from './mushaf/editions'
+import { knownReady } from './mushaf/pages'
+import { mushafPagePath, navigate } from './route'
+import { pageOf } from '../v2/reading/meta'
+import { useTranslit } from './mushaf/translit'
+import { MORE } from './mushaf/strings'
 
 type Props = {
   sura: number
@@ -194,7 +200,14 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   const chooseMode = (m: ReadMode) => {
     setMode(m)
     savePrefs({ mode: m })
+    // «صفحة» with a print chosen that can be drawn here: the new reader's page (add-on 0072-add129), at this ayah.
+    const ed = getMushafPrefs().edition
+    if (m === 'mushaf' && ed !== 'text' && knownReady(ed)) navigate(mushafPagePath(pageOf(sura, selected ?? scrollTo ?? 1)))
   }
+  // Transliteration under each ayah in «آية» (add-on 0072-add130 §1.2): Quran Foundation's line through our server,
+  // shown as it comes, off by default.
+  const [translit, setTranslit] = useState<boolean>(() => loadPrefs().translit === true)
+  const tr = useTranslit(sura, mode === 'ayah' && translit)
 
   if (data === 'error')
     return (
@@ -287,6 +300,18 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
           {DISPLAY[lang].open}
         </button>
       </div>
+      {mode === 'ayah' && (
+        <div className="row reader-translit-row">
+          <label className="switch-row">
+            <input type="checkbox" checked={translit} onChange={(e) => {
+              setTranslit(e.target.checked)
+              savePrefs({ translit: e.target.checked })
+            }} data-testid="translit-toggle" />
+            <span>{MORE[lang].translit}</span>
+          </label>
+          {translit && tr && <p className="small">{MORE[lang].translitSource}</p>}
+        </div>
+      )}
       <ReaderDisplaySheet open={displayOpen} onClose={() => setDisplayOpen(false)} sura={sura} aya={selected ?? scrollTo ?? 1} />
       <MushafLinesNote pageMode={mode === 'mushaf' && !qcf?.size} />
 
@@ -404,6 +429,11 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
                           </AyahEnd>
                         </span>
                       </p>
+                      {translit && tr?.[a.aya] && (
+                        <p className="translit" lang="en-Latn" dir="ltr" data-testid="translit">
+                          {tr[a.aya]}
+                        </p>
+                      )}
                       {isSajda(sura, a.aya) && <SajdaBadge />}
                       {a.meaning ? (
                         <p className="translation" lang={s.meaning_lang ?? content} dir={contentDir(s.meaning_lang ?? content)}>

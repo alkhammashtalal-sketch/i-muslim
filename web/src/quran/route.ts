@@ -4,10 +4,10 @@ import { useEffect, useState } from 'react'
 // /verify is the judges' page (command 17). Everything else is the chat.
 // The reader's own pages (reply 0032 C): saved bookmarks and notes, the daily portion, the reciters.
 // 'display': the font and sizes (add-on 0072-add60 §5).
-export type ReaderPage = 'saved' | 'ward' | 'reciters' | 'downloads' | 'display'
+export type ReaderPage = 'saved' | 'ward' | 'reciters' | 'downloads' | 'display' | 'search' | 'hifz'
 export type Route =
   | { view: 'chat' }
-  | { view: 'quran'; sura?: number; aya?: number; page?: ReaderPage }
+  | { view: 'quran'; sura?: number; aya?: number; page?: ReaderPage; mushafPage?: number }
   | { view: 'books'; book?: string; seg?: string }
   | { view: 'verify' }
   | { view: 'tools'; tool: 'adhkar' | 'tasbih' | 'names' | 'words' } // reply 0032 D-5, D-6, D-8, D-11
@@ -55,7 +55,14 @@ export function parseRoute(rawPath: string): Route {
   // Any segment part opens the book; an unknown id then shows «not found» in its sheet instead of the chat.
   const b = pathname.match(/^\/book\/([a-z]{1,20})(?:\/([^/]{1,64}))?\/?$/)
   if (b) return { view: 'books', book: b[1], seg: b[2] }
-  const rp = pathname.match(/^\/quran\/(saved|ward|reciters|downloads|display)\/?$/)
+  // A page of the mushaf (add-on 0072-add129 §7): /quran/page/50.
+  const mp = pathname.match(/^\/quran\/page\/(\d{1,3})\/?$/)
+  if (mp) {
+    const n = Number(mp[1])
+    return n >= 1 && n <= 604 ? { view: 'quran', mushafPage: n } : { view: 'quran' }
+  }
+  // 'search': by word and root (add130 §1.6); 'hifz': the memorisation plan (add130 §1.1).
+  const rp = pathname.match(/^\/quran\/(saved|ward|reciters|downloads|display|search|hifz)\/?$/)
   if (rp) return { view: 'quran', page: rp[1] as ReaderPage }
   const m = pathname.match(/^\/quran(?:\/(\d{1,3})(?:\/(\d{1,3}))?)?\/?$/)
   if (!m) return { view: 'chat' }
@@ -64,6 +71,8 @@ export function parseRoute(rawPath: string): Route {
   if (sura !== undefined && (sura < 1 || sura > 114)) return { view: 'quran' }
   return { view: 'quran', sura, aya }
 }
+
+export const mushafPagePath = (page: number) => `/quran/page/${page}`
 
 export const bookPath = (book?: string, seg?: string) => (!book ? '/books' : seg ? `/book/${book}/${seg}` : `/book/${book}`)
 

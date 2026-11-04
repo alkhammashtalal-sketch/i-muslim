@@ -163,7 +163,7 @@ const set = (s: RecitationState) => {
 const loaded = new Map<string, Timing>() // by read:sura
 const pending = new Map<string, Promise<Timing>>()
 let audio: HTMLAudioElement | null = null
-let range: { start: number; end: number; ayat: [number, number, number][] } | null = null
+let range: { start: number; end: number; ayat: [number, number, number][]; words?: Timing['words'] } | null = null
 let frame = 0
 
 /** Our own small timing file (same origin, never mp3quran). Fetched when a listen button shows, so a press can start
@@ -207,6 +207,32 @@ function follow() {
     if (a >= state.from) aya = a
   }
   if (aya !== state.aya) set({ ...state, aya })
+  // The word being recited, where the source times its words (Quran Foundation's segments, add-on 0072-add118 §2.3):
+  // [word_index, start_ms, end_ms], word_index from 1. Kept apart from the state so nothing else re-renders per word.
+  const segs = range.words?.[String(aya)]
+  let w = 0
+  if (segs) for (const [i, s0, e0] of segs) if (now >= s0 && now < e0) w = i
+  setWord(state.sura, aya, w)
+}
+
+type WordNow = { sura: number; aya: number; word: number }
+let wordNow: WordNow = { sura: 0, aya: 0, word: 0 }
+const wordListeners = new Set<() => void>()
+function setWord(sura: number, aya: number, word: number) {
+  if (wordNow.sura === sura && wordNow.aya === aya && wordNow.word === word) return
+  wordNow = { sura, aya, word }
+  for (const f of wordListeners) f()
+}
+/** The word being recited now (1-based in its ayah), or word 0 when the source has no word timing. */
+export function useRecitedWord(): WordNow {
+  return useSyncExternalStore(
+    (f) => {
+      wordListeners.add(f)
+      return () => void wordListeners.delete(f)
+    },
+    () => wordNow,
+    () => wordNow,
+  )
 }
 function loop() {
   follow()
@@ -260,7 +286,7 @@ function start(t: Timing, r: Range, quiet = false, at = r.from) {
   const first = t.ayat[at - 1]
   const last = t.ayat[Math.min(r.to, t.ayat.length) - 1]
   if (!first || !last) return set({ ...r, status: 'error' })
-  range = { start: first[1] / 1000, end: last[2], ayat: t.ayat }
+  range = { start: first[1] / 1000, end: last[2], ayat: t.ayat, words: t.words }
   const a = element()
   const url = audioUrl(r.sura, t)
   // Same recording with its length known: seek. Otherwise a media fragment starts the download at the ayah, and the
@@ -365,6 +391,7 @@ export function stop() {
   cancelAnimationFrame(frame)
   audio?.pause()
   range = null
+  setWord(0, 0, 0)
   if (state.status !== 'idle') set({ status: 'idle' })
 }
 

@@ -142,7 +142,7 @@ export default defineConfig(({ mode }) => {
               // The shamsa of the share images (620 KB, add-on 0072-add10 §3) is fetched when a sheet opens.
               // The app icons' thumbnails (add-on 0072-add31 §2) are the iPhone app's settings only; the web never shows them.
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
-              globIgnores: ['**/qcf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png'],
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png'],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -168,9 +168,30 @@ export default defineConfig(({ mode }) => {
                 },
                 {
                   // A QCF page font once shown stays for offline (add-on 0072-add71 §2; their guide allows caching them).
-                  urlPattern: ({ url }) => /^\/qcf\/v2\/p\d{1,3}\.woff2$/.test(url.pathname),
+                  // The new reader's three prints (add-on 0072-add129 §1: V1, V2, V4) and QF's surah-name font, the same
+                  // cache the «بلا إنترنت» download fills (web/src/quran/mushaf/offline.ts); no expiry by count, so a
+                  // downloaded print stays whole (three prints: 1,812 files).
+                  urlPattern: ({ url }) => /^\/qcf\/((v1|v2|v4)\/p\d{1,3}\.woff2|surah-names-v1\.woff2)$/.test(url.pathname),
                   handler: 'CacheFirst',
-                  options: { cacheName: 'qcf-fonts', expiration: { maxEntries: 700 }, cacheableResponse: { statuses: [200] } },
+                  options: { cacheName: 'qcf-fonts', cacheableResponse: { statuses: [200] } },
+                },
+                {
+                  // The prints' font indexes and sizes, and the Complex's header frame, surah-name font and «عن المصحف»
+                  // pages (scripts/qf/mushaf-assets.mjs): asked again when online, the kept copy offline. JSON, fonts and
+                  // images only (a missing file is answered with the app's page, which must not stay).
+                  urlPattern: ({ url }) => /^\/(qcf\/((v1|v2|v4)\/index|editions)\.json|mushaf\/(nashr\/[\w.-]+|about\/[\w.-]+))$/.test(url.pathname),
+                  handler: 'StaleWhileRevalidate',
+                  options: {
+                    cacheName: 'mushaf-assets',
+                    expiration: { maxEntries: 80 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) =>
+                          response && /json|font|octet-stream|image/.test(response.headers.get('content-type') ?? '') ? response : null,
+                      },
+                    ],
+                  },
                 },
                 {
                   // The tajweed spans and the word-by-word meanings (add-ons 0072-add65, 0072-add66; a few KB per sura):
