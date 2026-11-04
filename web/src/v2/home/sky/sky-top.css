@@ -38,6 +38,15 @@
   overflow: hidden;
   contain: layout paint;
 }
+.sky-fit {
+  /* the whole scene; on a small phone drawn wider by 1/fit and scaled by fit from its top corner (SkyTop.tsx) */
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 0;
+}
 .sky-top canvas {
   position: absolute;
   top: 0;
@@ -408,11 +417,13 @@
   line-height: 1.6;
   color: #5d4f3a;
 }
-/* the temperature now: one small quiet number at the top of the sky, on its own soft band (4.5:1, measured) */
+/* the temperature now: one small quiet number at the top of the sky, on its own soft band (4.5:1, measured). At the
+ * reading side's start, 18 px in: by physical sides, as Android 10's web view (Chrome 74) has no inset-inline-start and
+ * left the number at the screen's very edge, cut (add-on 0072-add141 §1). */
 .sky-temp {
   position: absolute;
   top: 12px;
-  inset-inline-start: 18px;
+  right: 18px;
   height: 22px;
   padding: 0 7px;
   font-size: 0.875rem;
@@ -424,4 +435,8 @@
   outline: 2px solid var(--lb);
   box-shadow: 0 0 7px 5px var(--lb);
   pointer-events: none;
+}
+[dir='ltr'] .sky-temp {
+  right: auto;
+  left: 18px;
 }

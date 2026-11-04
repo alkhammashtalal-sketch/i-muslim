@@ -676,6 +676,97 @@ test('offline: the weather kept on the device is drawn, its temperature too, and
   await context.setOffline(false)
 })
 
+// ---- add-on 0072-add141 §1: the temperature whole on the screen, 16 px or more from each edge (Android 10 cut it)
+for (const [width, height] of [[360, 640], [390, 844], [412, 915]] as const)
+  for (const lang of ['ar', 'en'] as const)
+    test(`the temperature at ${width} px (${lang}): its whole box on the screen, 16 px or more inside`, async ({ page }) => {
+      await page.setViewportSize({ width, height })
+      const at = '2026-11-03T04:00:00+03:00'
+      await setup(page, 'maghribi', at, RIYADH, { lang, content: lang })
+      await weather(page, WX.clear, at)
+      await page.goto(`/?lang=${lang}`)
+      const tp = page.locator('[data-testid=sky-temp]')
+      await expect(tp).toBeVisible({ timeout: 30_000 })
+      const b = (await tp.boundingBox())!
+      expect(b.x, 'start edge').toBeGreaterThanOrEqual(16)
+      expect(b.x + b.width, 'end edge').toBeLessThanOrEqual(width - 16)
+      expect(b.y).toBeGreaterThanOrEqual(0)
+      expect(b.y + b.height).toBeLessThanOrEqual(height)
+      // at the reading side's start: the right in Arabic, the left in English
+      if (lang === 'ar') expect(b.x).toBeGreaterThan(width / 2)
+      else expect(b.x + b.width).toBeLessThan(width / 2)
+    })
+
+// ---- add-on 0072-add141 §2: on a small phone the next prayer is whole on the first screen, above the tab bar. 360×640
+// and 375×667, and 360×568 (Android 10's web view on a 360×640 phone, under its status and navigation bars).
+async function firstScreen(page: Page) {
+  return page.evaluate(() => {
+    const r = (s: string) => {
+      const b = document.querySelector(s)!.getBoundingClientRect()
+      return { top: b.top, bottom: b.bottom, left: b.left, right: b.right }
+    }
+    const next = r('.dt-nextline'), nav = r('.v2-nav')
+    // the topmost element at the card's four inner corners and centre is the card itself
+    const pts = [[next.left + 24, next.top + 6], [next.right - 24, next.top + 6], [next.left + 24, next.bottom - 6], [next.right - 24, next.bottom - 6], [(next.left + next.right) / 2, (next.top + next.bottom) / 2]]
+    const own = pts.every(([x, y]) => !!document.elementFromPoint(x, y)?.closest('.dt-nextline'))
+    const fit = Number(document.querySelector<HTMLElement>('.sky-fit')?.dataset.fit ?? 'NaN')
+    return { next, nav, own, fit, scroll: document.querySelector('.scroll')!.scrollTop, vh: innerHeight }
+  })
+}
+for (const [width, height] of [[360, 640], [375, 667], [360, 568]] as const)
+  for (const look of LOOKS)
+    for (const rain of [false, true])
+      test(`first screen ${width}×${height}, ${look}${rain ? ', rain' : ''}: the next prayer whole, above the tab bar, without a scroll`, async ({ page }) => {
+        await page.setViewportSize({ width, height })
+        const at = '2026-11-03T17:35:00+03:00'
+        await setup(page, look, at)
+        await weather(page, rain ? WX.rain : WX.clear, at)
+        await openSky(page)
+        await expect(page.locator('[data-testid=sky-temp]')).toBeVisible({ timeout: 15_000 })
+        if (rain) await expect(page.locator('[data-testid=sky-rain-line]')).toBeVisible()
+        await page.waitForTimeout(400)
+        const g = await firstScreen(page)
+        expect(g.scroll).toBe(0)
+        expect(g.next.top, 'below the top').toBeGreaterThanOrEqual(0)
+        expect(g.next.bottom, 'above the tab bar').toBeLessThanOrEqual(g.nav.top)
+        expect(g.own, 'nothing over the card').toBe(true)
+        expect(g.fit).toBeGreaterThanOrEqual(0.6)
+        expect(g.fit).toBeLessThanOrEqual(1)
+        if (rain) {
+          const rb = (await page.locator('[data-testid=sky-rain-line]').boundingBox())!
+          expect(rb.y + rb.height).toBeLessThanOrEqual(g.next.top + 0.5)
+        }
+        if (SHOTS && look === 'maghribi') await page.screenshot({ path: path.join(SHOTS, `first-screen-${width}x${height}${rain ? '-rain' : ''}.png`), animations: 'disabled' })
+      })
+test('a phone where it already fits (390×844, 412×915): the sky at its full size, as approved', async ({ page }) => {
+  for (const [width, height] of [[390, 844], [412, 915]] as const) {
+    await page.setViewportSize({ width, height })
+    await setup(page, 'maghribi', '2026-11-03T17:35:00+03:00')
+    await openSky(page)
+    const g = await firstScreen(page)
+    expect(g.fit).toBe(1)
+    await expect(page.locator('[data-testid=sky-top]')).toHaveCSS('height', '386px')
+    expect(g.next.bottom).toBeLessThanOrEqual(g.nav.top)
+  }
+})
+test('a smaller sky still answers a tap where it is drawn: the Moon’s card at its drawn place (360×540)', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 540 })
+  await setup(page, 'zaman', '2026-11-03T04:00:00+03:00')
+  await openSky(page)
+  const g = await firstScreen(page)
+  expect(g.fit).toBeLessThan(1)
+  const pad = page.locator('[data-testid=sky-pad]')
+  const moon = await pad.getAttribute('data-moon')
+  expect(moon, 'the Moon is drawn in the window').toBeTruthy()
+  const [mx, my] = moon!.split(',').map(Number)
+  const b = (await pad.boundingBox())!
+  // the pad's own pixels to the screen: by its drawn scale
+  const k = b.width / (await pad.evaluate((e) => (e as HTMLElement).offsetWidth))
+  expect(k).toBeLessThan(1)
+  await page.mouse.click(b.x + mx * k, b.y + my * k)
+  await expect(page.locator('[data-testid=sky-card-moon]')).toBeVisible({ timeout: 5_000 })
+})
+
 // the review's pictures of the qibla (SKY_SHOTS only): B and A on the Moroccan rete at night, and B on the light sky
 test('v9 pictures: the qibla B and A at night, B at Fajr and by day', async ({ page }) => {
   test.skip(!SHOTS, 'pictures only')

@@ -36,8 +36,10 @@ export function attachGestures(o: Opts): () => void {
   let lastTap = { t: 0, x: 0, y: 0 }
   let tapTimer: ReturnType<typeof setTimeout> | null = null
   const local = (e: PointerEvent | WheelEvent | MouseEvent) => {
+    // in the element's own pixels: the sky may be drawn smaller on a small phone (or receding), by a scale
     const b = o.el.getBoundingClientRect()
-    return { x: e.clientX - b.left, y: e.clientY - b.top }
+    const k = o.el.offsetWidth > 0 ? b.width / o.el.offsetWidth : 1
+    return { x: (e.clientX - b.left) / k, y: (e.clientY - b.top) / k }
   }
   const setTouch = () => (o.el.style.touchAction = o.get().k > 1 ? 'none' : 'pan-y')
   const begin = () => {

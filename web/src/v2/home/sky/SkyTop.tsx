@@ -8,7 +8,7 @@
 // - Motion (add-on 0072-add138 §9): the clouds drift by CSS transform, at most 6 px a second; the brightest stars
 //   twinkle faintly (opacity); nothing else moves. With reduced motion, a still scene.
 // - The map (improvement 9): pinch, move, double tap, a tap for the star's or the Moon's card, the whole sky.
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { qiblaBearing } from '../../../daily/qibla'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -54,6 +54,10 @@ const measure = (name: string, start: number) => {
 }
 const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
+/** The first screen on a small phone (add-on 0072-add141 §2): the next prayer whole above the tab bar, with this room
+ *  between them; the sky is drawn smaller to make that room, never under FIT_MIN of its size. */
+const FIT_GAP = 8
+const FIT_MIN = 0.6
 
 export function useSkyPlace() {
   const { place } = useDayLine()
@@ -81,6 +85,10 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   const [wide, setWide] = useState(false)
   const [tick, setTick] = useState(0)
   const [W, setW] = useState(390)
+  // the scene's scale on the first screen (1 wherever the next prayer already fits under it)
+  const [fit, setFit] = useState(1)
+  const fitRef = useRef(1)
+  fitRef.current = fit
   const box = useRef<HTMLDivElement>(null)
   const far = useRef<HTMLCanvasElement>(null)
   const win = useRef<HTMLCanvasElement>(null)
@@ -98,7 +106,10 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
 
   const blk = instrument === 'zaman' ? BLOCK.zaman : BLOCK.compass
   const H = blk.h
-  const CX = W / 2, CY = blk.cy
+  // drawn wider by 1/fit, then scaled by fit: the same scene, edge to edge, only smaller
+  const Wd = fit < 1 ? Math.round(W / fit) : W
+  const Hs = Math.round(H * fit)
+  const CX = Wd / 2, CY = blk.cy
   const time: SkyTime = useMemo(() => {
     // the app's six states → the four looks; without a city, the Sun's altitude over the stand-in place
     if (sky.state) return skyTimeOf(sky.state, 0)
@@ -166,6 +177,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   // clouds part and fade; the page's sky stays. With reduced motion, a plain fade.
   const instr = useRef<HTMLDivElement>(null)
   const instrLabels = useRef<HTMLDivElement>(null)
+  const tempBox = useRef<HTMLDivElement>(null)
   const cloudsBox = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = box.current?.closest('.scroll') as HTMLElement | null
@@ -175,7 +187,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       raf = 0
       const p = Math.max(0, Math.min(1, el.scrollTop / (H * 0.85)))
       const still = reduced()
-      for (const e of [instr.current, instrLabels.current]) {
+      for (const e of [instr.current, instrLabels.current, tempBox.current]) {
         if (!e) continue
         e.style.opacity = String(1 - p)
         e.style.transform = still || p === 0 ? '' : `translateY(${(-p * 48).toFixed(1)}px) scale(${(1 - 0.32 * p).toFixed(3)})`
@@ -193,6 +205,45 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       if (raf) cancelAnimationFrame(raf)
     }
   }, [H])
+  // the first screen (add-on 0072-add141 §2): where the next prayer would end with the sky at its full size, against the
+  // tab bar's top; the sky gives up what is needed. The tallest window seen counts (a keyboard that shortens it does
+  // not shrink the sky), and only the page's own sizes change it, not the scroll.
+  useLayoutEffect(() => {
+    const el = box.current
+    const sc = el?.closest('.scroll') as HTMLElement | null
+    if (!el || !sc) return
+    let tall = 0, raf = 0
+    const run = () => {
+      raf = 0
+      const next = sc.querySelector<HTMLElement>('.dt-nextline')
+      if (!next) return
+      tall = Math.max(tall, window.innerHeight)
+      const nav = document.querySelector<HTMLElement>('.v2-nav')
+      const fromFoot = nav ? window.innerHeight - nav.getBoundingClientRect().top : 0
+      const limit = tall - fromFoot - FIT_GAP
+      const end = next.getBoundingClientRect().bottom + sc.scrollTop + (H - Math.round(H * fitRef.current))
+      const f = end > limit ? Math.max(FIT_MIN, Math.floor((1 - (end - limit) / H) * 1000) / 1000) : 1
+      if (f !== fitRef.current) setFit(f)
+    }
+    const soon = () => (raf ||= requestAnimationFrame(run))
+    run()
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(soon) : null
+    const watch = () => {
+      ro?.disconnect()
+      const next = sc.querySelector('.dt-nextline'), rain = sc.querySelector('.sky-rain-line')
+      if (next) ro?.observe(next)
+      if (rain) ro?.observe(rain)
+    }
+    watch()
+    window.addEventListener('resize', soon)
+    const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
+    if (fonts && fonts.ready) fonts.ready.then(soon, () => {})
+    return () => {
+      ro?.disconnect()
+      window.removeEventListener('resize', soon)
+      if (raf) cancelAnimationFrame(raf)
+    }
+  }, [H, wx?.state, W])
   // the fainter stars on the first zoom
   useEffect(() => {
     if (zoom.k > 1.6 && !deep) loadDeep().then(setDeep, () => {})
@@ -206,7 +257,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       at: new Date(),
       place: where,
       qibla: place ? qiblaBearing(place) : NaN,
-      W,
+      W: Wd,
       H,
       dpr: Math.min(3, window.devicePixelRatio || 1),
       CX,
@@ -217,7 +268,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       cardsTop: H,
       weather: wx?.state,
     }),
-    [instrument, time, where, place, W, H, CX, CY, wx?.state],
+    [instrument, time, where, place, Wd, H, CX, CY, wx?.state],
   )
 
   // the clouds and the frame: once per look, size and time of the sky
@@ -236,29 +287,29 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     const cd = Math.min(2, s.dpr)
     const t0 = performance.now()
     const M = 40 // the drift's room on each side
-    const gf = prep(far.current, W + 2 * M, -M, cd)
+    const gf = prep(far.current, Wd + 2 * M, -M, cd)
     if (gf) {
-      drawGlow(gf, { ...s, W: W + 2 * M })
-      drawClouds(gf, data, { ...s, W: W + 2 * M }, 'behind')
+      drawGlow(gf, { ...s, W: Wd + 2 * M })
+      drawClouds(gf, data, { ...s, W: Wd + 2 * M }, 'behind')
     }
-    const gn = prep(near.current, W + 2 * M, -M, cd)
-    if (gn) drawClouds(gn, data, { ...s, W: W + 2 * M }, 'front')
-    const gr = prep(frame.current, W, 0)
+    const gn = prep(near.current, Wd + 2 * M, -M, cd)
+    if (gn) drawClouds(gn, data, { ...s, W: Wd + 2 * M }, 'front')
+    const gr = prep(frame.current, Wd, 0)
     if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place, style: qibla }))
     // the rain: a few fine streaks on a 48 px tile that falls by its own height (light and sparse, add-on 0072-add140 §5)
     const rc = rainRef.current
     if (rc) {
       if (s.weather === 'rain') {
-        rc.width = Math.round(W * cd); rc.height = Math.round((H + 48) * cd)
-        rc.style.width = `${W}px`; rc.style.height = `${H + 48}px`
+        rc.width = Math.round(Wd * cd); rc.height = Math.round((H + 48) * cd)
+        rc.style.width = `${Wd}px`; rc.style.height = `${H + 48}px`
         const g = rc.getContext('2d')!
         g.setTransform(cd, 0, 0, cd, 0, 0)
         const night = s.time === 'night' || s.time === 'maghrib' || s.time === 'fajr'
         g.strokeStyle = night ? 'rgba(210,220,240,0.32)' : 'rgba(90,110,140,0.32)'
         g.lineWidth = 0.8; g.lineCap = 'round'
         for (let ty = 0; ty < H + 48; ty += 48)
-          for (let i = 0; i < Math.round(W / 26); i++) {
-            const x = ((i * 53.7 + 11) % W), y = ty + ((i * 29.3) % 48)
+          for (let i = 0; i < Math.round(Wd / 26); i++) {
+            const x = ((i * 53.7 + 11) % Wd), y = ty + ((i * 29.3) % 48)
             if (y > H - 30) continue
             g.beginPath(); g.moveTo(x, y); g.lineTo(x - 2, y + 9); g.stroke()
           }
@@ -266,7 +317,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     }
     measure('sky-layers', t0)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, W, H, time, instrument, place?.lat, place?.lng, wx?.state, qibla])
+  }, [data, Wd, H, time, instrument, place?.lat, place?.lng, wx?.state, qibla])
 
   // the window: every minute and after each zoom
   useEffect(() => {
@@ -334,7 +385,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     void Rin
     if (inner.current) inner.current.style.transform = ''
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, zoom, deep, tick, W, H, time, instrument, where.lat, where.lng, lang])
+  }, [data, zoom, deep, tick, Wd, H, time, instrument, where.lat, where.lng, lang])
 
   // the gestures
   useEffect(() => {
@@ -396,40 +447,45 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   const placeName = place?.name ?? (place ? '' : STAND_IN.name)
   return (
     <>
-      <section ref={box} className={`sky-top is-${instrument} t-${time} ink-${L.ink}${reduced() ? ' is-still' : ''}${wx ? ` wx-${wx.state}` : ''}`} style={{ height: H }} aria-label={fill(t.scene, { place: placeName })} data-testid="sky-top" data-time={time} data-weather={wx?.state ?? ''}>
-        <div ref={cloudsBox} className="sky-clouds sky-clouds-far" aria-hidden="true">
-          <canvas ref={far} className="sky-far" />
-        </div>
-        <div ref={instr} className="sky-instr" style={{ transformOrigin: `${CX}px ${CY}px` }}>
-          <div className="sky-clip" style={{ clipPath: clip, WebkitClipPath: clip }} aria-hidden="true">
-            <div ref={inner} className="sky-inner" style={{ transformOrigin: `${CX}px ${CY}px` }}>
-              <canvas ref={win} className="sky-win" />
-              {[0, 1, 2].map((j) => (
-                <canvas key={j} ref={(c) => void (c && (twk.current[j] = c))} className={`sky-twinkle tw-${j}`} />
-              ))}
-              <canvas ref={lab} className="sky-labels" />
-            </div>
+      <section ref={box} className={`sky-top is-${instrument} t-${time} ink-${L.ink}${reduced() ? ' is-still' : ''}${wx ? ` wx-${wx.state}` : ''}`} style={{ height: Hs }} aria-label={fill(t.scene, { place: placeName })} data-testid="sky-top" data-time={time} data-weather={wx?.state ?? ''}>
+        <div className="sky-fit" style={fit < 1 ? { width: Wd, height: H, transform: `scale(${fit})` } : undefined} data-fit={fit}>
+          <div ref={cloudsBox} className="sky-clouds sky-clouds-far" aria-hidden="true">
+            <canvas ref={far} className="sky-far" />
           </div>
-          <canvas ref={frame} className="sky-frame" aria-hidden="true" />
-          <div ref={pad} className="sky-pad" style={{ left: CX - Rw, top: CY - Rw, width: 2 * Rw, height: 2 * Rw }} tabIndex={0} role="application" aria-label={fill(t.scene, { place: placeName })} data-testid="sky-pad" />
-        </div>
-        <div className="sky-clouds sky-clouds-near" aria-hidden="true">
-          <canvas ref={near} className="sky-near" />
-          <canvas ref={rainRef} className="sky-rain" />
-        </div>
-        {/* the direction marks above the near clouds (their bands must not be veiled), receding with the instrument */}
-        <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }}>
+          <div ref={instr} className="sky-instr" style={{ transformOrigin: `${CX}px ${CY}px` }}>
+            <div className="sky-clip" style={{ clipPath: clip, WebkitClipPath: clip }} aria-hidden="true">
+              <div ref={inner} className="sky-inner" style={{ transformOrigin: `${CX}px ${CY}px` }}>
+                <canvas ref={win} className="sky-win" />
+                {[0, 1, 2].map((j) => (
+                  <canvas key={j} ref={(c) => void (c && (twk.current[j] = c))} className={`sky-twinkle tw-${j}`} />
+                ))}
+                <canvas ref={lab} className="sky-labels" />
+              </div>
+            </div>
+            <canvas ref={frame} className="sky-frame" aria-hidden="true" />
+            <div ref={pad} className="sky-pad" style={{ left: CX - Rw, top: CY - Rw, width: 2 * Rw, height: 2 * Rw }} tabIndex={0} role="application" aria-label={fill(t.scene, { place: placeName })} data-testid="sky-pad" />
+          </div>
+          <div className="sky-clouds sky-clouds-near" aria-hidden="true">
+            <canvas ref={near} className="sky-near" />
+            <canvas ref={rainRef} className="sky-rain" />
+          </div>
+          {/* the direction marks above the near clouds (their bands must not be veiled), receding with the instrument */}
+          <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }}>
             {labels && (
-            <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} style={qibla} />
-          )}
-          {wx?.temp != null && (
-            // the temperature now (Talal's correction of v7): one small quiet number at the top of the sky by the
-            // instrument, °C, on its own soft band; nothing at all without a weather answer
+              <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} style={qibla} />
+            )}
+          </div>
+        </div>
+        {wx?.temp != null && (
+          // the temperature now (Talal's correction of v7): one small quiet number at the top of the sky by the
+          // instrument, °C, on its own soft band; nothing at all without a weather answer. Outside the scaled scene (it
+          // keeps its size on a small phone), receding with the instrument.
+          <div ref={tempBox} className="sky-instr sky-instr-temp" style={{ transformOrigin: `${W / 2}px ${Math.round(CY * fit)}px` }}>
             <span className="sky-temp" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} role="img" aria-label={fill(t.tempNow, { n: tempText(lang, wx.temp) })} data-testid="sky-temp">
               <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
             </span>
-          )}
-        </div>
+          </div>
+        )}
         {zoomed && (
           <div className="sky-tools">
             <button type="button" className="sky-btn" onClick={() => setZoom({ k: 1, ox: 0, oy: 0 })} data-testid="sky-reset">
