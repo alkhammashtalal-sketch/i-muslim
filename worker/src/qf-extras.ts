@@ -20,7 +20,8 @@
 // `scripts/wr.sh secret put … --env next` and they take effect with no deploy and no app update (relay/w1/0072-qf-keys.md).
 //
 //   GET /api/qf/extras                 → { reciters: true, pages: true, sync: bool }
-//   GET /api/qf/reciters               → { reciters: [{ read, qf, mp3quran, name: { ar, en }, suras }], candidates, source }
+//   GET /api/qf/reciters               → { reciters: [{ read, qf, mp3quran, name: { ar, en }, suras }], muallim, candidates,
+//                                        muallimCandidate, source } (muallim: «المعلّم»'s reciter once passed, else null)
 //                                        (whether they download is /api/qf/extras's `sync`, never cached)
 //   GET /api/qf/recitation/:qf/:sura   → { sura, read, qf, audio, bytes, ayat: [[aya, from, to]], words: { aya: [[w, s, e]] } }
 //                                        (422 when the sura fails the timing checks; its problems listed)
@@ -31,7 +32,8 @@ import config from './config/qf-extras.json'
 import meta from '../../web/src/v2/reading/quran-meta.json'
 import { edge, json, QF_CREDIT, qfRequest } from './qf'
 
-export type ExtrasConfig = Omit<typeof config, 'pages'> & { pages: typeof config.pages & { v1Mushaf?: number } } & { passed: number[]; reciters: { mp3quran: number; ar: string; en: string; match: string[]; qf: number | null }[] }
+type Muallim = { qf: number; style: string; ar: string; en: string }
+export type ExtrasConfig = Omit<typeof config, 'pages' | 'muallim'> & { pages: typeof config.pages & { v1Mushaf?: number } } & { passed: number[]; reciters: { mp3quran: number; ar: string; en: string; match: string[]; qf: number | null }[]; muallim?: Muallim | null }
 const CONFIG = config as ExtrasConfig
 /** A QF reciter's id in the app's list: apart from mp3quran's read ids (all under 1000). */
 export const QF_READ_BASE = 100_000
@@ -76,6 +78,16 @@ export function resolveTen(list: QfReciter[], cfg: ExtrasConfig = CONFIG) {
     if (hit) out.push({ mp3quran: c.mp3quran, ar: c.ar, en: c.en, qf: hit.id, qfName: hit.name })
   }
   return out
+}
+
+/** Al-Husary's teaching recitation (config `muallim`), when QF's list has that id with that style still: an id that
+ *  came to mean another recitation is left out. */
+export function resolveMuallim(list: QfReciter[], cfg: ExtrasConfig = CONFIG): { qf: number; ar: string; en: string; qfName: string } | null {
+  const m = cfg.muallim
+  if (!m) return null
+  const hit = list.find((r) => r.id === m.qf)
+  if (!hit || (hit.style?.name ?? '').toLowerCase() !== m.style.toLowerCase()) return null
+  return { qf: m.qf, ar: m.ar, en: m.en, qfName: hit.name }
 }
 
 async function chapterReciters(env: Env, fetcher: typeof fetch): Promise<QfReciter[] | null> {
@@ -129,9 +141,12 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
       const reciters = ten
         .filter((r) => cfg.passed.includes(r.qf))
         .map((r) => ({ read: QF_READ_BASE + r.qf, qf: r.qf, mp3quran: r.mp3quran, name: { ar: r.ar, en: r.qfName }, suras: Array.from({ length: 114 }, (_, i) => i + 1) }))
-      // `candidates`: the ten as matched in QF's list, ids and names only, for scripts/qf/qf-timing-check.mjs; the app
-      // lists `reciters` alone (those whose 114 suras passed).
-      return json({ reciters, candidates: ten.map((r) => ({ mp3quran: r.mp3quran, qf: r.qf, name: r.qfName })), source: QF_CREDIT })
+      // «المعلّم»'s recitation: only once his 114 suras passed too; else null, and «المعلّم» keeps the ayah repetition.
+      const m = resolveMuallim(list, cfg)
+      const muallim = m && cfg.passed.includes(m.qf) ? { read: QF_READ_BASE + m.qf, qf: m.qf, name: { ar: m.ar, en: m.en }, suras: Array.from({ length: 114 }, (_, i) => i + 1) } : null
+      // `candidates`: the ten as matched in QF's list, ids and names only, for scripts/qf/qf-timing-check.mjs (and
+      // `muallimCandidate` for «المعلّم»); the app lists `reciters` alone (those whose 114 suras passed).
+      return json({ reciters, muallim, candidates: ten.map((r) => ({ mp3quran: r.mp3quran, qf: r.qf, name: r.qfName })), muallimCandidate: m ? { qf: m.qf, name: m.qfName } : null, source: QF_CREDIT })
     })
 
   const rec = p.match(/^\/api\/qf\/recitation\/(\d{1,6})\/(\d{1,3})$/)
@@ -142,7 +157,7 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
     return edge(request, async () => {
       const list = await chapterReciters(env, fetcher)
       if (!list) return json({ ok: false, error: 'unavailable' }, 503, false)
-      if (!resolveTen(list, cfg).some((r) => r.qf === qf)) return json({ ok: false, error: 'not_found' }, 404, false)
+      if (!resolveTen(list, cfg).some((r) => r.qf === qf) && resolveMuallim(list, cfg)?.qf !== qf) return json({ ok: false, error: 'not_found' }, 404, false)
       const r = await qfRequest(env, `/chapter_recitations/${qf}/${sura}?segments=true`, fetcher)
       const f = (r.body as { audio_file?: { audio_url?: string; file_size?: number; timestamps?: unknown[] } } | null)?.audio_file
       if (!f || !Array.isArray(f.timestamps)) return json({ ok: false, error: 'unavailable' }, 503, false)

@@ -48,6 +48,7 @@ const reciterListeners = new Set<() => void>()
 
 // Quran Foundation's reciters after mp3quran's, only while the server lists them; none with the flag off.
 let qfReciters: Reciter[] = remembered
+let muallim: Reciter | null = null
 let all: Reciter[] = [...RECITERS, ...remembered]
 let qfLoad: Promise<void> | null = null
 /** Asks our server for the Quran Foundation reciters once (lazily: the lists, the picker, a saved QF reciter). */
@@ -56,10 +57,13 @@ export function loadQfReciters(): Promise<void> {
     .then(async (ex) => {
       if (!ex.reciters) return
       const r = await fetch(api('/api/qf/reciters'))
-      const j = (r.ok ? await r.json() : null) as { reciters?: (Reciter & { qf: number })[] } | null
-      qfReciters = (j?.reciters ?? [])
-        .filter((x) => isQfRead(x.read) && Number.isInteger(x.qf) && Array.isArray(x.suras))
-        .map((x) => ({ read: x.read, qf: x.qf, name: { ar: x.name.ar, en: x.name.en ?? null }, server: '', suras: x.suras, offline: ex.sync }))
+      const j = (r.ok ? await r.json() : null) as { reciters?: (Reciter & { qf: number })[]; muallim?: (Reciter & { qf: number }) | null } | null
+      const good = (x: (Reciter & { qf: number }) | null | undefined): x is Reciter & { qf: number } => !!x && isQfRead(x.read) && Number.isInteger(x.qf) && Array.isArray(x.suras) && typeof x.name?.ar === 'string'
+      const toReciter = (x: Reciter & { qf: number }): Reciter => ({ read: x.read, qf: x.qf, name: { ar: x.name.ar, en: x.name.en ?? null }, server: '', suras: x.suras, offline: ex.sync })
+      // «المعلّم»'s reciter (al-Husary's Muallim): only when the server lists him, that is once his 114 suras passed
+      // the timing checks (worker/src/config/qf-extras.json `passed`); he joins the list so the player can take him.
+      muallim = good(j?.muallim) ? toReciter(j.muallim) : null
+      qfReciters = [...(j?.reciters ?? []).filter(good).map(toReciter), ...(muallim ? [muallim] : [])]
       // Those with suras on the device and no longer listed stay (their files play until the next sync removes them).
       qfReciters = [...qfReciters, ...remembered.filter((x) => !qfReciters.some((y) => y.read === x.read))]
       all = [...RECITERS, ...qfReciters]
@@ -85,6 +89,13 @@ qfGone.add((read) => {
   }
   for (const f of reciterListeners) f()
 })
+/** «المعلّم»'s reciter, al-Husary's Muallim, once our server lists him (his timings passed); else null, and
+ *  «المعلّم» opens the ayah repetition. */
+export const muallimReciter = () => muallim
+export function useMuallim(ask = true): Reciter | null {
+  useAllReciters(ask)
+  return muallim
+}
 /** Every reciter offered: mp3quran's, then Quran Foundation's once listed. */
 export const allReciters = () => all
 export function useAllReciters(ask = true): Reciter[] {

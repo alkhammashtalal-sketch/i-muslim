@@ -14,7 +14,7 @@ import { IcBookmark, IcPause, IcPlay, IcRepeat, IcSearch, IcStop } from '../../v
 import { IconChevronBack } from '../../components/Icons'
 import { IcAyat, IcDrop, IcHide, IcMushaf, IcNext, IcPaper, IcPrev } from './icons'
 import { RepeatSheet } from '../../v2/reading/RepeatSheet'
-import { pause, play, resume, stop, useRecitation, useRecitedWord } from '../recitation'
+import { pause, play, resume, setReciter, stop, useMuallim, useRecitation, useRecitedWord } from '../recitation'
 import { edition, type Edition } from './editions'
 import { useMushafPrefs } from './editions'
 import { MushafPage, type Mark } from './MushafPage'
@@ -156,6 +156,15 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     const [ss, aa] = first
     play(ss, aa, SURA_AYAT[ss] ?? aa)
   }
+  // «المعلّم»: al-Husary's Muallim from the page's first ayah, once our server lists him (his timings checked: the
+  // worker's qf-extras `passed`); until then the ayah repetition, as before.
+  const muallim = useMuallim(bars)
+  const teach = () => {
+    if (!muallim) return setSheet('repeat')
+    setReciter(muallim.read)
+    const [ss, aa] = first
+    play(ss, aa, SURA_AYAT[ss] ?? aa)
+  }
   const hiddenOf = (p: number) => (hifz ? hiddenKeys(p) : undefined)
   const [hiddenMap, setHiddenMap] = useState<Map<number, Set<string>>>(new Map())
   function hiddenKeys(p: number) {
@@ -262,7 +271,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
             <Tool label={s.masahif} icon={<IcMushaf />} onClick={() => setSheet('masahif')} />
             {e.tajweed && <Tool label={s.tajweed} icon={<IcDrop />} onClick={() => setSheet('tajweed')} />}
             <Tool label={s.memorize} icon={<IcHide />} onClick={() => setHifz({ level: 'word', revealed: new Set() })} />
-            <Tool label={s.teaching} icon={<IcRepeat size={22} />} onClick={() => setSheet('repeat')} />
+            <Tool label={s.teaching} icon={<IcRepeat size={22} />} onClick={teach} />
           </div>
         </footer>
       )}
