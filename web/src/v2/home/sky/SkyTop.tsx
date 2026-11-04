@@ -52,6 +52,42 @@ const measure = (name: string, start: number) => {
     // not measurable in this web view: nothing to draw depends on it
   }
 }
+/** The window's outline as a polygon in the block's coordinates (a circle, or Zaman's tilted ellipse), rounded to 0.1 px:
+ *  the same points for the CSS clip and for the canvases. */
+function windowOutline(c: { r: number } | { a: number; b: number; th: number }, CX: number, CY: number): [number, number][] {
+  const pts: [number, number][] = []
+  for (let k = 0; k < 64; k++) {
+    const a = (k / 64) * Math.PI * 2
+    const [x, y] = 'r' in c ? [c.r * Math.cos(a), c.r * Math.sin(a)] : [c.a * Math.cos(a) * Math.cos(c.th) - c.b * Math.sin(a) * Math.sin(c.th), c.a * Math.cos(a) * Math.sin(c.th) + c.b * Math.sin(a) * Math.cos(c.th)]
+    pts.push([Math.round((x + CX) * 10) / 10, Math.round((y + CY) * 10) / 10])
+  }
+  return pts
+}
+/** What a drawn layer keeps of itself: only the inside of the window (as the CSS clip did), or only its fade at the top
+ *  and the foot (as the CSS mask did). Kept in the canvas, so the scroll moves still pictures: on Android 10 the CSS
+ *  clip and masks were drawn again at each frame of the receding scale (add-on 0072-add141 §4, measured in v10). */
+function keepInside(g: CanvasRenderingContext2D, pts: [number, number][]) {
+  g.save()
+  g.globalCompositeOperation = 'destination-in'
+  g.fillStyle = '#000'
+  g.beginPath()
+  pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y)))
+  g.closePath()
+  g.fill()
+  g.restore()
+}
+function fadeEnds(g: CanvasRenderingContext2D, x0: number, w: number, h: number, top: number, foot: number) {
+  g.save()
+  g.globalCompositeOperation = 'destination-in'
+  const gr = g.createLinearGradient(0, 0, 0, h)
+  gr.addColorStop(0, 'rgba(0,0,0,0)')
+  gr.addColorStop(top / h, '#000')
+  gr.addColorStop(1 - foot / h, '#000')
+  gr.addColorStop(1, 'rgba(0,0,0,0)')
+  g.fillStyle = gr
+  g.fillRect(x0, 0, w, h)
+  g.restore()
+}
 const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
 /** The first screen on a small phone (add-on 0072-add141 §2): the next prayer whole above the tab bar, with this room
@@ -98,6 +134,15 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   const near = useRef<HTMLCanvasElement>(null)
   const rainRef = useRef<HTMLCanvasElement>(null)
   const inner = useRef<HTMLDivElement>(null)
+  const clipEl = useRef<HTMLDivElement>(null)
+  const clipRef = useRef('')
+  /** The CSS clip on the window while its drawing is moved (set at once, outside React, during a gesture). */
+  const cssClip = (on: boolean) => {
+    const el = clipEl.current
+    if (!el) return
+    el.style.clipPath = on ? clipRef.current : ''
+    el.style.setProperty('-webkit-clip-path', on ? clipRef.current : '')
+  }
   const pad = useRef<HTMLDivElement>(null)
   const hits = useRef<{ hits: Hit[]; moon: { x: number; y: number; r: number } | null }>({ hits: [], moon: null })
   const zref = useRef(zoom)
@@ -288,12 +333,17 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     const t0 = performance.now()
     const M = 40 // the drift's room on each side
     const gf = prep(far.current, Wd + 2 * M, -M, cd)
+    // the light and the clouds fade out at the block's top (70 px) and foot (60 px), so the page's sky has no edge
     if (gf) {
       drawGlow(gf, { ...s, W: Wd + 2 * M })
       drawClouds(gf, data, { ...s, W: Wd + 2 * M }, 'behind')
+      fadeEnds(gf, -M, Wd + 2 * M, H, 70, 60)
     }
     const gn = prep(near.current, Wd + 2 * M, -M, cd)
-    if (gn) drawClouds(gn, data, { ...s, W: Wd + 2 * M }, 'front')
+    if (gn) {
+      drawClouds(gn, data, { ...s, W: Wd + 2 * M }, 'front')
+      fadeEnds(gn, -M, Wd + 2 * M, H, 70, 60)
+    }
     const gr = prep(frame.current, Wd, 0)
     if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place, style: qibla }))
     // the rain: a few fine streaks on a 48 px tile that falls by its own height (light and sparse, add-on 0072-add140 §5)
@@ -313,6 +363,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
             if (y > H - 30) continue
             g.beginPath(); g.moveTo(x, y); g.lineTo(x - 2, y + 9); g.stroke()
           }
+        fadeEnds(g, 0, Wd, H + 48, 90, 70)
       } else rc.width = rc.height = 0
     }
     measure('sky-layers', t0)
@@ -339,6 +390,8 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     if (!g) return
     const t0 = performance.now()
     const out = drawWindow(g, data, s, deep ?? undefined)
+    const outline = windowOutline(view.clip, CX, CY)
+    keepInside(g, outline)
     // measurable on a device (Web Inspector or a test): each redraw of the window
     measure('sky-window', t0)
     hits.current = { hits: out.hits, moon: out.moon }
@@ -361,10 +414,14 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
         gr.addColorStop(0, 'rgba(255,250,235,0.55)'); gr.addColorStop(1, 'rgba(255,250,235,0)')
         tg.fillStyle = gr; tg.beginPath(); tg.arc(h.x, h.y, r, 0, Math.PI * 2); tg.fill()
       }
+      keepInside(tg, outline)
     })
-    // the names: more of them the closer in (none at the compass's own size)
-    const lg = setup(lab.current)
-    if (lg && zoom.k > 1.5 && L.look.star.alpha > 0) {
+    // the names: more of them the closer in (none at the compass's own size, where the canvas is not even kept: one layer
+    // fewer for the scroll to carry)
+    const named = zoom.k > 1.5 && L.look.star.alpha > 0
+    if (!named && lab.current) lab.current.width = lab.current.height = 0
+    const lg = named ? setup(lab.current) : null
+    if (lg) {
       const lim = 0.6 + 1.6 * Math.log2(zoom.k)
       lg.font = `500 11px 'IBM Plex Sans Arabic', sans-serif`
       lg.textBaseline = 'middle'
@@ -381,6 +438,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
         lg.strokeStyle = 'rgba(4,8,24,0.92)'; lg.lineWidth = 3.2; lg.strokeText(name, x, y)
         lg.fillStyle = '#f3e3b8'; lg.fillText(name, x, y)
       }
+      keepInside(lg, outline)
     }
     void Rin
     if (inner.current) inner.current.style.transform = ''
@@ -402,11 +460,13 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       live: (z) => {
         // move what is drawn by a transform (no drawing during the gesture)
         const z0 = zref.current, S = z.k / z0.k
+        cssClip(true)
         if (inner.current) inner.current.style.transform = `translate(${z.ox - S * z0.ox}px, ${z.oy - S * z0.oy}px) scale(${S})`
       },
       commit: (z) => {
         setCard(null)
         if (z.k === zref.current.k && z.ox === zref.current.ox && z.oy === zref.current.oy && inner.current) inner.current.style.transform = ''
+        cssClip(z.k > 1)
         setZoom(z)
       },
       tap: (x, y) => {
@@ -432,17 +492,10 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   if (failed) return null
   const geo = data ? geometry(data, input(zoom)) : null
   const Rw = geo ? ('r' in geo.view.clip ? geo.view.clip.r : Math.max(geo.view.clip.a, geo.view.clip.b)) + 4 : 136
-  const clip = (() => {
-    // the window's outline as a polygon in the inner box's coordinates (a circle or Zaman's tilted ellipse)
-    if (!geo) return undefined
-    const c = geo.view.clip, pts: string[] = []
-    for (let k = 0; k < 64; k++) {
-      const a = (k / 64) * Math.PI * 2
-      const [x, y] = 'r' in c ? [c.r * Math.cos(a), c.r * Math.sin(a)] : [c.a * Math.cos(a) * Math.cos(c.th) - c.b * Math.sin(a) * Math.sin(c.th), c.a * Math.cos(a) * Math.sin(c.th) + c.b * Math.sin(a) * Math.cos(c.th)]
-      pts.push(`${(x + CX).toFixed(1)}px ${(y + CY).toFixed(1)}px`)
-    }
-    return `polygon(${pts.join(', ')})`
-  })()
+  // the window's outline as a CSS clip, only while the drawing is moved by a transform (a gesture, or zoomed in): at rest
+  // the canvases hold their own clip (keepInside)
+  const clip = geo ? `polygon(${windowOutline(geo.view.clip, CX, CY).map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(', ')})` : undefined
+  clipRef.current = clip ?? ''
   const zoomed = zoom.k > 1
   const placeName = place?.name ?? (place ? '' : STAND_IN.name)
   return (
@@ -453,7 +506,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
             <canvas ref={far} className="sky-far" />
           </div>
           <div ref={instr} className="sky-instr" style={{ transformOrigin: `${CX}px ${CY}px` }}>
-            <div className="sky-clip" style={{ clipPath: clip, WebkitClipPath: clip }} aria-hidden="true">
+            <div ref={clipEl} className="sky-clip" style={zoomed ? { clipPath: clip, WebkitClipPath: clip } : undefined} aria-hidden="true">
               <div ref={inner} className="sky-inner" style={{ transformOrigin: `${CX}px ${CY}px` }}>
                 <canvas ref={win} className="sky-win" />
                 {[0, 1, 2].map((j) => (

@@ -491,3 +491,38 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
     expect(glyphs).not.toMatch(/^import /m)
   })
 })
+
+// add-on 0072-add141 §1: on Android 10 the temperature sat at the screen's edge with no band, because the Android build
+// cut a calc() inside an inset shorthand at its spaces: the open bracket took every rule after it away (the temperature's,
+// the rain's, the layers' groups). The sky's style sheets as that build writes them: every declaration closes its brackets.
+describe('the sky’s style sheets in the Android build (WebView 74): nothing left open', () => {
+  it('css74 of sky-top.css and look-settings.css: each declaration has balanced brackets, and the sky’s rules all stay', async () => {
+    const { css74 } = await import('../../web/android-css74')
+    for (const f of ['src/v2/home/sky/sky-top.css', 'src/v2/home/sky/look-settings.css']) {
+      const src = fs.readFileSync(path.join(WEB, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
+      const out = css74(src)
+      for (const decl of out.split(/[;{}]/)) {
+        let depth = 0
+        for (const c of decl) {
+          depth += c === '(' ? 1 : c === ')' ? -1 : 0
+          expect(depth, `${f}: «${decl.trim().slice(0, 80)}»`).toBeGreaterThanOrEqual(0)
+        }
+        expect(depth, `${f}: «${decl.trim().slice(0, 80)}»`).toBe(0)
+      }
+      // the temperature's rule and the last rule of the file come through
+      if (f.endsWith('sky-top.css')) {
+        expect(out).toMatch(/\.sky-temp\s*\{[^}]*right:\s*18px/)
+        expect(out).toMatch(/\[dir=['"]?ltr['"]?\]\s*\.sky-temp\s*\{[^}]*left:\s*18px/)
+      }
+    }
+  })
+  it('the temperature is placed by physical sides (Chrome 74 has no inset-inline-start), the window and clouds with no CSS clip or mask at rest', () => {
+    const css = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/sky-top.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
+    expect(css).not.toMatch(/inset-inline|inset-block|margin-inline|padding-inline/)
+    expect(css).not.toMatch(/mask-image/)
+    const top = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/SkyTop.tsx'), 'utf8')
+    expect(top).toMatch(/style=\{zoomed \? \{ clipPath: clip, WebkitClipPath: clip \} : undefined\}/)
+    expect(top).toMatch(/keepInside\(g, outline\)/)
+    expect(top).toMatch(/fadeEnds\(gf, /)
+  })
+})

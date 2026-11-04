@@ -54,12 +54,8 @@
   max-width: none;
   pointer-events: none;
 }
-/* the light and the clouds fade out at the block's top and foot, so the page's sky has no edge */
-.sky-far,
-.sky-near {
-  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 70px, #000 calc(100% - 60px), transparent 100%);
-  mask-image: linear-gradient(180deg, transparent 0, #000 70px, #000 calc(100% - 60px), transparent 100%);
-}
+/* the light and the clouds fade out at the block's top and foot (drawn into their canvases: SkyTop.tsx fadeEnds, not a
+ * CSS mask, which Android 10 drew again at every frame of the scroll) */
 .sky-clip {
   position: absolute;
   inset: 0;
@@ -223,8 +219,13 @@
   color: #3b2c17;
 }
 .sky-viewer .sky-card {
+  /* by its four sides: the Android build's lowering of an inset shorthand cut a calc() at its spaces, an open bracket
+   * that took every rule after it away on Android 10 (the temperature's among them; add-on 0072-add141 §1) */
   position: fixed;
-  inset: auto 12px calc(12px + env(safe-area-inset-bottom));
+  top: auto;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  left: 12px;
   max-height: 55vh;
 }
 .sky-card-head {
@@ -320,7 +321,10 @@
 }
 .sky-viewer-head {
   position: absolute;
-  inset: calc(10px + env(safe-area-inset-top)) 16px auto;
+  top: calc(10px + env(safe-area-inset-top));
+  right: 16px;
+  bottom: auto;
+  left: 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -372,8 +376,7 @@
   top: -48px !important;
   left: 0;
   animation: sky-rain 2.6s linear infinite;
-  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 90px, #000 calc(100% - 70px), transparent 100%);
-  mask-image: linear-gradient(180deg, transparent 0, #000 90px, #000 calc(100% - 70px), transparent 100%);
+  /* its fade at the top (90 px) and the foot (70 px) is in the canvas (SkyTop.tsx) */
 }
 @keyframes sky-rain {
   from {

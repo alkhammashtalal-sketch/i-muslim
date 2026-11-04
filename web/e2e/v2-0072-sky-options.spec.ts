@@ -767,6 +767,45 @@ test('a smaller sky still answers a tap where it is drawn: the Moon’s card at 
   await expect(page.locator('[data-testid=sky-card-moon]')).toBeVisible({ timeout: 5_000 })
 })
 
+// ---- add-on 0072-add141 §4: the scroll moves still pictures. At rest no CSS clip and no CSS mask (Android 10 drew them
+// again at every frame of the receding scale); the window's canvases hold its outline and the clouds their fade; the CSS
+// clip comes back only while the drawing is moved (zoomed in)
+for (const look of LOOKS)
+  test(`${look}: at rest no CSS clip or mask; the window clipped in its canvas, the clouds faded in theirs; zoomed, the CSS clip`, async ({ page }) => {
+    await setup(page, look, '2026-11-03T04:00:00+03:00')
+    await weather(page, WX.rain, '2026-11-03T04:00:00+03:00')
+    await openSky(page)
+    await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', 'rain', { timeout: 15_000 })
+    const css = await page.evaluate(() => {
+      const st = (s: string) => getComputedStyle(document.querySelector(s)!)
+      const m = (s: string) => st(s).getPropertyValue('mask-image') || st(s).getPropertyValue('-webkit-mask-image')
+      return { clip: st('.sky-clip').clipPath, far: m('.sky-far'), near: m('.sky-near'), rain: m('.sky-rain') }
+    })
+    expect(css).toEqual({ clip: 'none', far: 'none', near: 'none', rain: 'none' })
+    const alpha = await page.evaluate(() => {
+      const a = (sel: string, fx: number, fy: number) => {
+        const c = document.querySelector<HTMLCanvasElement>(sel)!
+        return c.getContext('2d')!.getImageData(Math.floor(fx * (c.width - 1)), Math.floor(fy * (c.height - 1)), 1, 1).data[3]
+      }
+      // the window's square canvas: its corners are outside the outline, its centre inside; the clouds: their top row
+      // and foot row are fully faded, their middle is not
+      return { corner: a('.sky-win', 0.02, 0.02), centre: a('.sky-win', 0.5, 0.5), farTop: a('.sky-far', 0.5, 0), farFoot: a('.sky-far', 0.5, 1), rainTop: a('.sky-rain', 0.5, 0) }
+    })
+    expect(alpha.corner).toBe(0)
+    expect(alpha.centre).toBeGreaterThan(200)
+    expect(alpha.farTop).toBe(0)
+    expect(alpha.farFoot).toBe(0)
+    expect(alpha.rainTop).toBe(0)
+    const pad = page.locator('[data-testid=sky-pad]')
+    const pb = (await pad.boundingBox())!
+    await pad.dblclick({ position: { x: pb.width / 2, y: pb.height / 2 } })
+    await expect(page.locator('[data-testid=sky-reset]')).toBeVisible()
+    expect(await page.evaluate(() => getComputedStyle(document.querySelector('.sky-clip')!).clipPath)).toMatch(/^polygon\(/)
+    await page.locator('[data-testid=sky-reset]').click()
+    await expect(page.locator('[data-testid=sky-reset]')).toHaveCount(0)
+    expect(await page.evaluate(() => getComputedStyle(document.querySelector('.sky-clip')!).clipPath)).toBe('none')
+  })
+
 // the review's pictures of the qibla (SKY_SHOTS only): B and A on the Moroccan rete at night, and B on the light sky
 test('v9 pictures: the qibla B and A at night, B at Fajr and by day', async ({ page }) => {
   test.skip(!SHOTS, 'pictures only')
