@@ -374,3 +374,69 @@ describe('a hadith: its isnad never alone on a card, the matn from the same card
     expect(out / n).toBeLessThan(0.02)
   })
 })
+
+// Add-on 0072-add134: the isnad of a narrative hadith ended at the Prophet's first quoted words, so all before them
+// (133 characters in HadeethEnc 4182) could not be cut, and the hadith was left off «تشجير» at every size.
+describe('a narrative hadith: its isnad ends at its narrator’s «قال:» (add-on 0072-add134)', () => {
+  // HadeethEnc 4182 and 10108 (Arabic), their texts as stored.
+  const H4182 =
+    'عن أبي هريرة رضي الله عنه قال: جاء رجل إلى رسول الله صلى الله عليه وسلم فقال: يا رسول الله، مَنْ أحقُّ الناس بِحُسن صَحَابَتِي؟ قال: «أمك» قال: ثم مَنْ ؟ قال: «أمك»، قال: ثم مَنْ؟ قال: «أمك»، قال: ثم مَنْ؟ قال: «أبوك». متفق عليه. وفي رواية: يا رسول الله، مَنْ أحقُّ بحُسْنِ الصُّحْبَةِ؟ قال: «أمك، ثم أمك، ثم أمك، ثم أباك، ثم أدْنَاك أدْنَاك».'
+  const H10108 =
+    'عن أبي ذر رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم : «إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلاَثاً، فَصُمْ ثَلاَثَ عَشْرَةَ، وَأرْبَعَ عَشْرَةَ، وَخَمْسَ عَشْرَةَ». \nعن قتادة بن ملحان رضي الله عنه قال: كانَ رسولُ اللهِ صلى الله عليه وسلم يَأمُرُنَا بِصِيَامِ أيَّامِ البِيضِ: ثَلاثَ عَشْرَةَ، وَأرْبَعَ عَشْرَةَ، وَخَمْسَ عَشْرَةَ. \nعن ابن عباس رضي الله عنهما قال: كانَ رسولُ اللهِ صلى الله عليه وسلم لاَ يُفْطِرُ أيَّامَ البِيضِ في حَضَرٍ وَلاَ سَفَرٍ.'
+  const hadith = (text: string): Block => ({ kind: 'quote', text, lang: 'ar', dir: 'rtl', by: 'صحيح ✦ متفق عليه', source: 'موسوعة الأحاديث النبوية', big: true })
+  /** A card that holds `n` letters, at any size (a text over it fits no card). */
+  const byLetters = (n: number): Measure => ({ room: n, gap: 0, piece: (_b, text) => text.length, fits: (_b, text) => text.length <= n })
+
+  it('4182: the isnad is «عن أبي هريرة رضي الله عنه قال:», the narrative after it is the matn', () => {
+    const end = isnadEnd(H4182)
+    expect(H4182.slice(0, end)).toBe('عن أبي هريرة رضي الله عنه قال: ')
+    expect(H4182.slice(end).startsWith('جاء رجل')).toBe(true)
+  })
+  it('4182: a card of 100 letters holds it, cut after the narrator’s words, the matn from the first card, joined back letter for letter', () => {
+    // before: the first 133 letters (to the first «) could not be cut, and no card of under 139 letters held them
+    const x = layoutSectionX(sec([hadith(H4182)], 'الحديث'), byLetters(100))
+    expect(x.fits).toBe(true)
+    const pieces = x.cards.flat()
+    expect(pieces.map((p) => p.text).join('')).toBe(H4182)
+    expect(pieces[0].text.length).toBeGreaterThan(isnadEnd(H4182))
+    for (const p of pieces) expect(p.text.length).toBeLessThanOrEqual(100)
+  })
+  it('10108: «قال: قال رسول الله ﷺ :» goes on with the chain, so the isnad still ends at the matn’s «', () => {
+    const end = isnadEnd(H10108)
+    expect(H10108.slice(0, end).trim().endsWith('وسلم :')).toBe(true)
+    expect(H10108[end]).toBe('«')
+    // its three narrations go on cards of 120 letters, none cut before its first narration's matn
+    const x = layoutSectionX(sec([hadith(H10108)], 'الحديث'), byLetters(120))
+    expect(x.fits).toBe(true)
+    const pieces = x.cards.flat()
+    expect(pieces.map((p) => p.text).join('')).toBe(H10108)
+    expect(pieces[0].text.length).toBeGreaterThan(end)
+  })
+  it('the chain still runs to the matn’s «: ARKAN at «وسلم:», «قالت:» before a quoted matn, «سمعت … يقول:»', () => {
+    const arkan = 'عَنْ عَبْدِ اللهِ بنِ عُمَر رضي الله عنهما قال: قال رسولُ الله صلى الله عليه وسلم: «بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ».'
+    expect(arkan.slice(0, isnadEnd(arkan)).trim().endsWith('وسلم:')).toBe(true)
+    const said = 'عن عائشة رضي الله عنها قالت: «كان النبي صلى الله عليه وسلم يذكر الله على كل أحيانه».'
+    expect(said.slice(0, isnadEnd(said)).trim().endsWith('قالت:')).toBe(true)
+    expect(said[isnadEnd(said)]).toBe('«')
+    const heard = 'عن النعمان بن بشير رضي الله عنهما قال: سمعت رسول الله صلى الله عليه وسلم يقول: «إن الحلال بين».'
+    expect(heard.slice(0, isnadEnd(heard)).trim().endsWith('يقول:')).toBe(true)
+  })
+  it.skipIf(!fs.existsSync(HADITH))('every Arabic hadith of HadeethEnc: the isnad never past the matn’s «, and a few hundred narrative ones end before it', () => {
+    let n = 0
+    let shorter = 0
+    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+      if (!line.trim()) continue
+      const h = JSON.parse(line) as { lang: string; hadeeth?: string }
+      if (h.lang !== 'ar' || !h.hadeeth) continue
+      n++
+      const t = h.hadeeth
+      const q = t.indexOf('«')
+      const end = isnadEnd(t)
+      if (q > 0 && q < 300) expect(end, t.slice(0, 80)).toBeLessThanOrEqual(q)
+      if (q > 0 && q < 300 && end < q) shorter++
+    }
+    expect(n).toBeGreaterThan(1000)
+    // the narrative hadiths: a few hundred of HadeethEnc's Arabic rows
+    expect(shorter).toBeGreaterThan(300)
+  })
+})

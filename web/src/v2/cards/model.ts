@@ -207,24 +207,27 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   return spans.filter(([a, b]) => b > a)
 }
 
-/** Where a hadith's isnad ends: at its matn's « (within its first 300 characters); else after the first «:» of its
- *  first 400 not followed by the chain going on (أخبرني، حدثنا، سمعت، عن، أن، قال: «عن معمر قال: أخبرني الزهري قال:
- *  أخبرني عروة … قالا: خرج»), the spaces after it with it, so no card ends at the isnad's last colon; 0 if neither. */
+/** Where a hadith's isnad ends: after the first «:» of its first 400 characters not followed by the chain going on
+ *  (أخبرني، حدثنا، سمعت، عن، أن، قال: «عن معمر قال: أخبرني الزهري قال: أخبرني عروة … قالا: خرج»), the spaces after it
+ *  with it, so no card ends at the isnad's last colon; at its matn's « (within its first 300) when every colon before it
+ *  goes on with the chain («قال: قال رسول الله ﷺ: «…»); 0 if neither. A narrative hadith's isnad ends at its narrator's
+ *  «قال:» («عن أبي هريرة قال: جاء رجل … فقال: يا رسول الله … قال: «أمك»»), not at the Prophet's words further on
+ *  (add-on 0072-add134: HadeethEnc 4182, 133 characters that could not be cut, left the hadith off «تشجير»). */
 export function isnadEnd(text: string): number {
   const q = text.indexOf('«')
-  if (q > 0 && q < 300) return q
+  const matn = q > 0 && q < 300 ? q : -1
   const past = (c: number) => {
     let p = c + 1
     while (p < text.length && /\s/.test(text[p])) p++
     return p
   }
   let last = 0
-  for (let c = text.indexOf(':'); c > 0 && c < 400; c = text.indexOf(':', c + 1)) {
+  for (let c = text.indexOf(':'); c > 0 && c < (matn >= 0 ? matn : 400); c = text.indexOf(':', c + 1)) {
     last = past(c)
     const next = text.slice(last, last + 24).replace(/[\u064B-\u065F\u0670\u0640]/g, '')
-    if (!CHAIN.test(next)) return last
+    if (!CHAIN.test(next)) return Math.min(last, matn >= 0 ? matn : last)
   }
-  return last
+  return matn >= 0 ? matn : last
 }
 /** The chain going on after a colon of the isnad (its words without their marks). */
 const CHAIN = /^(?:و?(?:أخبر|حدث|سمع|قال|يقول|عن\s|أن\s|أنه\s|أنها\s))/
