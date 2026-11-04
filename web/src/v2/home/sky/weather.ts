@@ -12,13 +12,14 @@
 //   as it is.
 // - The four states: clear (cloud cover under 20%), partly cloudy (under 65%), cloudy, rain (0.1 mm or more in the
 //   hour, or a rain, drizzle, shower or thunderstorm code).
-import { deviceStorage } from '../../../storage/device'
+import { cacheStorage } from '../../../storage/device'
 
 export type Weather = 'clear' | 'partly' | 'cloudy' | 'rain'
 export type WeatherNow = { state: Weather; cloud: number; precip: number; temp: number | null; at: string }
 type Stored = { lat: number; lng: number; fetched: number; time: string[]; cloud: number[]; precip: number[]; code: number[]; temp?: number[] }
 
-// a cache, not the person's data: outside the muslim.* keys (not copied to iCloud or the backup file)
+// a cache, not the person's data: outside the muslim.* keys (not copied to iCloud or the backup file), kept in
+// cacheStorage so that in the apps it survives a restart and serves offline
 export const WEATHER_KEY = 'sky-weather-cache.v1'
 export const OPEN_METEO = 'https://api.open-meteo.com/v1/forecast'
 export const HOURLY = 'cloud_cover,precipitation,weather_code,temperature_2m'
@@ -43,7 +44,7 @@ export function weatherUrl(lat: number, lng: number) {
 
 function read(): Stored | null {
   try {
-    const s = JSON.parse(deviceStorage.getItem(WEATHER_KEY) ?? 'null') as Stored | null
+    const s = JSON.parse(cacheStorage.getItem(WEATHER_KEY) ?? 'null') as Stored | null
     return s && Array.isArray(s.time) ? s : null
   } catch {
     return null
@@ -90,7 +91,7 @@ export function weatherNow(lat: number, lng: number, now = new Date(), onFresh?:
         const h = j.hourly
         if (!h?.time?.length) throw new Error('empty')
         const keep: Stored = { lat: round1(lat), lng: round1(lng), fetched: Date.now(), time: h.time, cloud: h.cloud_cover, precip: h.precipitation, code: h.weather_code, temp: h.temperature_2m }
-        deviceStorage.setItem(WEATHER_KEY, JSON.stringify(keep))
+        cacheStorage.setItem(WEATHER_KEY, JSON.stringify(keep))
         failedAt = null
         onFresh?.()
       } catch {

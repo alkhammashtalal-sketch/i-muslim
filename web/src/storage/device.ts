@@ -384,3 +384,31 @@ export const flushStorage = device.flush
 export const storageStatus = device.status
 export const storageEntries = device.entries
 export const onStorageWrite = device.onWrite
+/** For a cache, not the person's data (the sky's weather, web/src/v2/home/sky/weather.ts): the web view's own
+ *  localStorage on every platform, never Preferences. In the apps only the person's keys are loaded from Preferences at
+ *  launch, so a cache written through `deviceStorage` was lost at each restart (the weather asked for again, and none
+ *  offline); here it survives a restart, is not loaded before the first paint, and is never copied to iCloud or the
+ *  backup file. If the system reclaims the web view's storage, the cache is simply fetched again. */
+export const cacheStorage: KeyValue = {
+  getItem(k) {
+    try {
+      return globalThis.localStorage?.getItem(k) ?? null
+    } catch {
+      return null
+    }
+  },
+  setItem(k, v) {
+    try {
+      globalThis.localStorage?.setItem(k, String(v))
+    } catch {
+      // full or unavailable: the cache is skipped
+    }
+  },
+  removeItem(k) {
+    try {
+      globalThis.localStorage?.removeItem(k)
+    } catch {
+      // unavailable
+    }
+  },
+}

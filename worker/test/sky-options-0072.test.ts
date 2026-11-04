@@ -373,6 +373,36 @@ describe('the direction marks (Talal, 4 November): symbols at their true directi
   })
 })
 
+describe('the weather kept across a restart of the app (v9 device check): a cache in the web view, not Preferences', () => {
+  it('weather.ts keeps its copy in cacheStorage only', () => {
+    const src = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/weather.ts'), 'utf8')
+    expect(src).toMatch(/import \{ cacheStorage \} from '\.\.\/\.\.\/\.\.\/storage\/device'/)
+    expect(src).not.toMatch(/deviceStorage/)
+    expect(src.match(/cacheStorage\.(get|set)Item\(WEATHER_KEY/g)).toHaveLength(2)
+  })
+  it('cacheStorage reads and writes the web view’s localStorage, and a failing storage is skipped, not thrown', async () => {
+    const { cacheStorage } = await import('../../web/src/storage/device')
+    const g = globalThis as { localStorage?: unknown }
+    const was = g.localStorage
+    try {
+      const m = new Map<string, string>()
+      g.localStorage = { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k) }
+      cacheStorage.setItem('sky-weather-cache.v1', '{"a":1}')
+      expect(m.get('sky-weather-cache.v1')).toBe('{"a":1}')
+      expect(cacheStorage.getItem('sky-weather-cache.v1')).toBe('{"a":1}')
+      cacheStorage.removeItem('sky-weather-cache.v1')
+      expect(cacheStorage.getItem('sky-weather-cache.v1')).toBeNull()
+      g.localStorage = { getItem: () => { throw new Error('x') }, setItem: () => { throw new Error('full') }, removeItem: () => { throw new Error('x') } }
+      expect(() => cacheStorage.setItem('k', 'v')).not.toThrow()
+      expect(cacheStorage.getItem('k')).toBeNull()
+      g.localStorage = undefined
+      expect(cacheStorage.getItem('k')).toBeNull()
+    } finally {
+      g.localStorage = was
+    }
+  })
+})
+
 describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by default for everyone, A the person’s choice, kept on the device', () => {
   const marks = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/Marks.tsx'), 'utf8')
   const glyphs = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/QiblaGlyph.tsx'), 'utf8')
