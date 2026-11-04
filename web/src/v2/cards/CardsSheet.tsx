@@ -67,6 +67,14 @@ type Props = {
 
 const PREVIEW = 0.3
 
+/** A drawn card as a picture for the sheet: its PNG made off the main thread (toBlob), not in it (toDataURL froze the
+ *  sheet at each design, add-on 0072-add134); the files saved and shared are made apart (draw.ts makeFiles). */
+const pictureOf = (c: HTMLCanvasElement) => new Promise<string>((ok) => c.toBlob((b) => ok(b ? URL.createObjectURL(b) : c.toDataURL('image/png')), 'image/png'))
+/** The pictures no longer shown, let go. */
+const letGo = (urls: Iterable<string> | null | undefined) => {
+  for (const u of urls ?? []) if (u.startsWith('blob:')) URL.revokeObjectURL(u)
+}
+
 export function CardsSheet({ open, onClose, deck: given }: Props) {
   const { lang } = useI18n()
   const s = cardsStrings(lang)
@@ -90,12 +98,22 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // No measure before the faces are loaded: a measure in a fallback face lays the cards out wrong.
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
+  // The pictures let go when the sheet goes.
+  const pictures = useRef<{ preview?: string[]; covers?: string[] }>({})
+  pictures.current = { preview: preview?.urls, covers: covers ? Object.values(covers.urls) : undefined }
+  useEffect(
+    () => () => {
+      letGo(pictures.current.preview)
+      letGo(pictures.current.covers)
+    },
+    [],
+  )
 
   // The set: when it comes, every section in its order, kept while the set stays within 20 cards.
   useEffect(() => {
     if (!open) return
     let alive = true
-    setPreview(null)
+    setPreview((was) => (letGo(was?.urls), null))
     void Promise.resolve(given).then(async (d) => {
       if (!alive) return
       setDeck(d ?? null)
@@ -124,7 +142,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   useEffect(() => {
     if (!deck || fontsFor !== deck || touched) return
     const m = measureFor(deck, shape, style)
-    setKept(new Set(defaultChoice(order.map((id) => deck.sections.find((x) => x.id === id)!).filter(Boolean), m)))
+    const next = defaultChoice(order.map((id) => deck.sections.find((x) => x.id === id)!).filter(Boolean), m)
+    // the same sections as before: the same set, so the cards are not laid out and drawn a second time
+    setKept((k) => (k.size === next.length && next.every((id) => k.has(id)) ? k : new Set(next)))
   }, [deck, fontsFor, touched, shape, style, order])
 
   // The sections no card holds at this size and design (a text too long even drawn smaller): left out, with a line.
@@ -154,7 +174,15 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   useEffect(() => {
     if (!open || !opts || !pages.length) return
     let alive = true
-    void drawCards(opts, PREVIEW).then((cs) => alive && setPreview({ key, urls: cs.map((c) => c.toDataURL('image/png')), scale: cs.map((c) => c.dataset.scale ?? '1'), single: cs.map((c) => c.dataset.single ?? 'false'), fits: cs.map((c) => c.dataset.fits ?? 'false') }))
+    void drawCards(opts, PREVIEW).then(async (cs) => {
+      if (!alive) return
+      const urls = await Promise.all(cs.map(pictureOf))
+      if (!alive) return letGo(urls)
+      setPreview((was) => {
+        letGo(was?.urls)
+        return { key, urls, scale: cs.map((c) => c.dataset.scale ?? '1'), single: cs.map((c) => c.dataset.single ?? 'false'), fits: cs.map((c) => c.dataset.fits ?? 'false') }
+      })
+    })
     return () => {
       alive = false
     }
@@ -165,8 +193,14 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (!open || !deck || fontsFor !== deck) return
     let alive = true
     const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint }
-    void Promise.all(STYLES.map((st) => drawCover({ ...base, style: st, pages: pages.length ? pages : undefined }, 0.16))).then((cs) => {
-      if (alive) setCovers({ deck, shape, urls: Object.fromEntries(STYLES.map((st, k) => [st, cs[k].toDataURL('image/png')])) as Record<Style, string> })
+    void Promise.all(STYLES.map((st) => drawCover({ ...base, style: st, pages: pages.length ? pages : undefined }, 0.16))).then(async (cs) => {
+      if (!alive) return
+      const urls = await Promise.all(cs.map(pictureOf))
+      if (!alive) return letGo(urls)
+      setCovers((was) => {
+        letGo(was && Object.values(was.urls))
+        return { deck, shape, urls: Object.fromEntries(STYLES.map((st, k) => [st, urls[k]])) as Record<Style, string> }
+      })
     })
     return () => {
       alive = false

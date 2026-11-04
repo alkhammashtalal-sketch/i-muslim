@@ -278,8 +278,21 @@ export const MIN_SCALE = 0.6
 /** The units of a block that may stand on a card apart (an ayah whole, any other text by its sentences). */
 export const unitsOf = (b: Block): string[] => (b.kind === 'ayah' ? [b.text] : sentences(b.text))
 
+/** Each section's layout for a measure, laid out once: the default choice, the sections left out and the set all ask
+ *  for it (add-on 0072-add134: the builder laid every section out four times at each design). A Measure is a pure
+ *  function of its design, size and set (./draw.ts measureFor keeps one for each). */
+const layouts = new WeakMap<Measure, WeakMap<Section, { cards: Piece[][]; fits: boolean }>>()
+
 /** A section's cards, and whether every unit of it fits a card (else it is left out of the set). */
 export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]; fits: boolean } {
+  let bySection = layouts.get(m)
+  if (!bySection) layouts.set(m, (bySection = new WeakMap()))
+  let got = bySection.get(section)
+  if (!got) bySection.set(section, (got = layoutOf(section, m)))
+  return got
+}
+
+function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boolean } {
   const cards: Piece[][] = []
   let cur: Piece[] = []
   let used = 0
@@ -302,8 +315,9 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
   for (const block of blocks) {
     const units = spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah).map(([a, b]) => block.text.slice(a, b))
     // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card).
+    // Once one is found, the others are not tried at every smaller size (add-on 0072-add134).
     units.forEach((u, k) => {
-      if (m.piece(block, u, k === 0, section) > m.room && !m.fits(block, u, k === 0, section)) fits = false
+      if (fits && m.piece(block, u, k === 0, section) > m.room && !m.fits(block, u, k === 0, section)) fits = false
     })
     const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)
     /** Runs of units from `from`, each as many as `cap` holds (one at least). */

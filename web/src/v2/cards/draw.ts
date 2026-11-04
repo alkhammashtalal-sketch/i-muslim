@@ -15,7 +15,7 @@
 // The two illuminated designs (add-on 0072-add104 §1, ./illuminated.ts) draw the approved r3: the crop of the museum's
 // frontispiece over the whole card, every text inside its gold cartouche in the work's dark ink, the ayah in the King
 // Fahd Complex's Hafs face, the source lines, the headings and «١ من ٢» in Katibeh.
-import { cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Shape, type Style, type Tone } from './model'
+import { cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
 // The Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the reader's own copy (CLAUDE.md §8, add-on 0072-add62 §4): it draws
@@ -148,6 +148,34 @@ function spec(style: Style, shape: Shape): Spec {
   }
 }
 
+// MARK: - What the measures keep (add-on 0072-add134: the builder froze for a minute on a phone at each design)
+// Laying out a long hadith measures the same lines, the same pairs of lines and the same pieces again and again (the
+// greedy fill, the even spread, the default choice, the sections left out and the set, each over every unit). Each
+// measure is kept here as the canvas gave it, so every card comes out exactly as before, only measured once. A face
+// that finishes loading changes the measures: every one kept is dropped then (document.fonts «loadingdone»).
+
+/** Changes whenever a face finishes loading: what was measured before it is measured again. */
+let fontGen = 0
+const widths = new Map<string, number>()
+const spacings = new Map<string, number>()
+if (typeof document !== 'undefined' && document.fonts && 'addEventListener' in document.fonts)
+  document.fonts.addEventListener('loadingdone', () => {
+    fontGen++
+    widths.clear()
+    spacings.clear()
+  })
+
+/** ctx.measureText(t).width in the context's present face and direction, measured once. */
+function widthOf(ctx: CanvasRenderingContext2D, t: string): number {
+  const key = `${ctx.font}|${ctx.direction}|${t}`
+  let w = widths.get(key)
+  if (w === undefined) {
+    if (widths.size >= 50_000) widths.clear()
+    widths.set(key, (w = ctx.measureText(t).width))
+  }
+  return w
+}
+
 /** A waqf mark or an ayah's number, written apart in source (أ)'s text: kept on the line of the word before it. */
 const CLINGS = /^[\u06D6-\u06DD\u0660-\u0669]+$/
 
@@ -160,7 +188,7 @@ export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: num
     let line = ''
     for (const w of words) {
       const next = line ? `${line} ${w}` : w
-      if (line && ctx.measureText(next).width > width) {
+      if (line && widthOf(ctx, next) > width) {
         out.push(line)
         line = w
       } else line = next
@@ -177,7 +205,7 @@ export function balancedWrap(ctx: CanvasRenderingContext2D, text: string, width:
   if (lines.length < 2 || /\n/.test(text)) return lines
   for (let t = 0.55; t < 1; t += 0.03) {
     const out = wrapText(ctx, text, width * t, cling)
-    if (out.length === lines.length && out.every((l) => ctx.measureText(l).width <= width)) return out
+    if (out.length === lines.length && out.every((l) => widthOf(ctx, l) <= width)) return out
   }
   return lines
 }
@@ -243,14 +271,20 @@ function inkProfile(font: string, text: string): InkProfile {
   const bot = new Float32Array(c.width).fill(-Infinity)
   if (y1 > y0) {
     const d = x.getImageData(0, y0, c.width, y1 - y0).data
-    for (let yy = y0; yy < y1; yy++) {
-      const row = (yy - y0) * c.width * 4
-      const v = yy - mid
-      for (let xx = 0; xx < c.width; xx++)
-        if (d[row + xx * 4 + 3] > 24) {
-          if (v < top[xx]) top[xx] = v
-          if (v > bot[xx]) bot[xx] = v
-        }
+    // column by column: its first inked row from the top, then its last from the bottom (the same rows as a scan of
+    // every pixel, add-on 0072-add134: a seventh of the time)
+    const W = c.width
+    const n = y1 - y0
+    const stride = W * 4
+    for (let xx = 0; xx < W; xx++) {
+      let k = xx * 4 + 3
+      let yy = 0
+      for (; yy < n; yy++, k += stride) if (d[k] > 24) break
+      if (yy === n) continue
+      top[xx] = yy + y0 - mid
+      let zz = n - 1
+      for (k = zz * stride + xx * 4 + 3; zz > yy; zz--, k -= stride) if (d[k] > 24) break
+      bot[xx] = zz + y0 - mid
     }
   }
   const out = { w, top, bot }
@@ -263,6 +297,15 @@ function inkProfile(font: string, text: string): InkProfile {
  *  column against its neighbours 8 px either way: the measures' 3 px each side, and 2 more for where a letter's edge falls
  *  on the card's pixels), as they are aligned on the card. */
 export function inkSpacing(font: string, upper: string, lower: string, align: 'center' | 'right'): number {
+  const key = `${align}|${font}|${upper}|${lower}`
+  const got = spacings.get(key)
+  if (got !== undefined) return got
+  if (spacings.size >= 20_000) spacings.clear()
+  const need = inkSpacingOf(font, upper, lower, align)
+  spacings.set(key, need)
+  return need
+}
+function inkSpacingOf(font: string, upper: string, lower: string, align: 'center' | 'right'): number {
   const a = inkProfile(font, upper)
   const b = inkProfile(font, lower)
   // a column of the upper line in the lower's columns: both drawn a size (the same) into their canvases
@@ -463,23 +506,56 @@ const toneOf = (deck: Deck, sectionTone: Tone | undefined) => sectionTone ?? dec
 let scratch: CanvasRenderingContext2D | null = null
 const measureCtx = () => (scratch ??= document.createElement('canvas').getContext('2d')!)
 
-/** The room and the pieces' heights for a design and a size, for ./model.ts layoutDeck. */
+/** The measures of each set, by design and size, while no face has loaded since (see fontGen): one Measure for the
+ *  default choice, the sections left out and the set, so a piece measured for one is not measured again for another. */
+const measures = new WeakMap<Deck, { gen: number; byForm: Map<string, Measure> }>()
+
+/** The room and the pieces' heights for a design and a size, for ./model.ts layoutDeck. Each piece measured once (by
+ *  its block, its text, whether it is the block's first, and its section's heading and tone). */
 export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'): Measure {
+  let kept = measures.get(deck)
+  if (!kept || kept.gen !== fontGen) measures.set(deck, (kept = { gen: fontGen, byForm: new Map() }))
+  const form = `${style}|${shape}`
+  const got = kept.byForm.get(form)
+  if (got) return got
   const d = spec(style, shape)
   const ctx = measureCtx()
-  return {
+  const heights = new WeakMap<Block, Map<string, number>>()
+  const fitting = new WeakMap<Block, Map<string, boolean>>()
+  const once = <T,>(memo: WeakMap<Block, Map<string, T>>, block: Block, key: string, f: () => T): T => {
+    let byText = memo.get(block)
+    if (!byText) memo.set(block, (byText = new Map()))
+    if (byText.has(key)) return byText.get(key)!
+    const v = f()
+    byText.set(key, v)
+    return v
+  }
+  const keyOf = (text: string, first: boolean, section: Section) => `${first ? 1 : 0}|${section.tone ?? ''}|${section.heading}|${text}`
+  const m: Measure = {
     room: d.box.bottom - d.box.top - headHeight(d),
     gap: d.gap,
     // every design cuts a long ayah after its waqf marks only (add-on 0072-add114: the three first too)
     splitAyah: true,
-    piece: (block, text, first, section) => {
-      const rows = rowsOf(ctx, deck, { block, text, part: 1, parts: 1, first, last: true, units: 1 }, d, 1, section.heading, toneOf(deck, section.tone))
-      const [top, bot] = inkOver([rows])
-      return rowsHeight(rows) + top + bot
-    },
-    // Drawn smaller, as drawPage would, down to MIN_SCALE.
-    fits: (block, text, first, section) => scaleFor(ctx, deck, [{ block, text, part: 1, parts: 1, first, last: true, units: 1 }], d, section.heading, toneOf(deck, section.tone)).fits,
+    piece: (block, text, first, section) =>
+      once(heights, block, keyOf(text, first, section), () => {
+        const rows = rowsOf(ctx, deck, { block, text, part: 1, parts: 1, first, last: true, units: 1 }, d, 1, section.heading, toneOf(deck, section.tone))
+        const [top, bot] = inkOver([rows])
+        return rowsHeight(rows) + top + bot
+      }),
+    // Drawn smaller, as drawPage would, down to MIN_SCALE: it fits when it fits at the smallest size scaleFor tries
+    // (scaleFor takes that size whatever the leaf's specks), else as scaleFor finds (add-on 0072-add134: one measure, not
+    // twenty, for a text that fits drawn smaller).
+    fits: (block, text, first, section) =>
+      once(fitting, block, keyOf(text, first, section), () => {
+        const piece: Piece = { block, text, part: 1, parts: 1, first, last: true, units: 1 }
+        const tone = toneOf(deck, section.tone)
+        const rows = [rowsOf(ctx, deck, piece, d, SMALLEST, section.heading, tone, true)]
+        if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
+        return scaleFor(ctx, deck, [piece], d, section.heading, tone).fits
+      }),
   }
+  kept.byForm.set(form, m)
+  return m
 }
 
 /** The largest scale from 1 down to MIN_SCALE at which the pieces fit the card's room, with their rows; `fits` false
@@ -505,6 +581,14 @@ function clearOfSpecks(ctx: CanvasRenderingContext2D, d: Spec, rows: Row[][], s:
   return null
 }
 
+/** The scales scaleFor tries, from `top` down to MIN_SCALE by 0.02; the smallest of them from 1, as it reaches it. */
+const SCALE_STEP = 0.02
+const SMALLEST = (() => {
+  let last = 1
+  for (let s = 1; s >= MIN_SCALE - 1e-9; s -= SCALE_STEP) last = s
+  return last
+})()
+
 /** `top`: the largest scale tried (a section's one size, sectionFit); `grow`: whether a text alone on its card may be
  *  drawn larger (a section of one card only). */
 function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d: Spec, heading: string, tone: Tone, opt: { top?: number; grow?: boolean } = {}) {
@@ -512,7 +596,7 @@ function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d:
   let rows: Row[][] = []
   let total = 0
   const height = (rs: Row[][], s: number) => rs.reduce((h, r, k) => h + rowsHeight(r) + (k ? pieceGap(d, s, rs[k - 1], r) : 0), 0) + inkOver(rs)[0] + inkOver(rs)[1]
-  for (let s = opt.top ?? 1; s >= MIN_SCALE - 1e-9; s -= 0.02) {
+  for (let s = opt.top ?? 1; s >= MIN_SCALE - 1e-9; s -= SCALE_STEP) {
     rows = pieces.map((x, k) => rowsOf(ctx, deck, x, d, s, heading, tone, k === 0))
     total = height(rows, s)
     // on the leaf, a size at which the block has a place clear of its dark specks (else a smaller one)
