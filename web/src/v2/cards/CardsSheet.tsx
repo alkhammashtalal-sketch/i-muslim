@@ -68,12 +68,19 @@ type Props = {
 const PREVIEW = 0.3
 
 /** A drawn card as a picture for the sheet: its PNG made off the main thread (toBlob), not in it (toDataURL froze the
- *  sheet at each design, add-on 0072-add134); the files saved and shared are made apart (draw.ts makeFiles). */
-const pictureOf = (c: HTMLCanvasElement) => new Promise<string>((ok) => c.toBlob((b) => ok(b ? URL.createObjectURL(b) : c.toDataURL('image/png')), 'image/png'))
-/** The pictures no longer shown, let go. */
-const letGo = (urls: Iterable<string> | null | undefined) => {
-  for (const u of urls ?? []) if (u.startsWith('blob:')) URL.revokeObjectURL(u)
-}
+ *  sheet at each design, add-on 0072-add134), then read as a data: URL. Not a blob: URL: the app's CSP (img-src 'self'
+ *  data:, worker/src/security.ts, carried into the iOS and Android builds) refuses those, and every preview came out
+ *  blank (sim-r2). The files saved and shared are made apart (draw.ts makeFiles). */
+const pictureOf = (c: HTMLCanvasElement) =>
+  new Promise<string>((ok) =>
+    c.toBlob((b) => {
+      if (!b) return ok(c.toDataURL('image/png'))
+      const r = new FileReader()
+      r.onload = () => ok(String(r.result))
+      r.onerror = () => ok(c.toDataURL('image/png'))
+      r.readAsDataURL(b)
+    }, 'image/png'),
+  )
 
 export function CardsSheet({ open, onClose, deck: given }: Props) {
   const { lang } = useI18n()
@@ -98,22 +105,12 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // No measure before the faces are loaded: a measure in a fallback face lays the cards out wrong.
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
-  // The pictures let go when the sheet goes.
-  const pictures = useRef<{ preview?: string[]; covers?: string[] }>({})
-  pictures.current = { preview: preview?.urls, covers: covers ? Object.values(covers.urls) : undefined }
-  useEffect(
-    () => () => {
-      letGo(pictures.current.preview)
-      letGo(pictures.current.covers)
-    },
-    [],
-  )
 
   // The set: when it comes, every section in its order, kept while the set stays within 20 cards.
   useEffect(() => {
     if (!open) return
     let alive = true
-    setPreview((was) => (letGo(was?.urls), null))
+    setPreview(null)
     void Promise.resolve(given).then(async (d) => {
       if (!alive) return
       setDeck(d ?? null)
@@ -177,11 +174,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     void drawCards(opts, PREVIEW).then(async (cs) => {
       if (!alive) return
       const urls = await Promise.all(cs.map(pictureOf))
-      if (!alive) return letGo(urls)
-      setPreview((was) => {
-        letGo(was?.urls)
-        return { key, urls, scale: cs.map((c) => c.dataset.scale ?? '1'), single: cs.map((c) => c.dataset.single ?? 'false'), fits: cs.map((c) => c.dataset.fits ?? 'false') }
-      })
+      if (alive) setPreview({ key, urls, scale: cs.map((c) => c.dataset.scale ?? '1'), single: cs.map((c) => c.dataset.single ?? 'false'), fits: cs.map((c) => c.dataset.fits ?? 'false') })
     })
     return () => {
       alive = false
@@ -196,11 +189,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     void Promise.all(STYLES.map((st) => drawCover({ ...base, style: st, pages: pages.length ? pages : undefined }, 0.16))).then(async (cs) => {
       if (!alive) return
       const urls = await Promise.all(cs.map(pictureOf))
-      if (!alive) return letGo(urls)
-      setCovers((was) => {
-        letGo(was && Object.values(was.urls))
-        return { deck, shape, urls: Object.fromEntries(STYLES.map((st, k) => [st, urls[k]])) as Record<Style, string> }
-      })
+      if (alive) setCovers({ deck, shape, urls: Object.fromEntries(STYLES.map((st, k) => [st, urls[k]])) as Record<Style, string> })
     })
     return () => {
       alive = false
