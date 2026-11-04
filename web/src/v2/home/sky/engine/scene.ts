@@ -4,7 +4,7 @@
 // behind and in front, nothing over the cards.
 import { bodies, D2R, lstDeg, precessor, reqOf, retePlacement, type Bodies, type LatLng, type ReteCal, type SkyTime } from './astro'
 import { clipPath, drawLines, drawMilkyWay, drawMoon, drawPlate, drawRete, drawStars, projectDate, veil, type Catalog, type Cons, type Hit, type Pixels, type View } from './draw'
-import { LOOKS, type Direction, type SceneLook } from './looks'
+import { LOOKS, weatherTone, type Direction, type SceneLook } from './looks'
 
 export type Instrument = 'khalil' | 'zaman' | 'maghribi'
 export type SkyData = {
@@ -48,11 +48,11 @@ export type SceneOut = { view: View; hits: Hit[]; moon: { x: number; y: number; 
 export const COMPASS = { R: 156, RIN: 132 }
 export const ZAMAN_RO = 109
 
-function windowSky(g: CanvasRenderingContext2D, v: View, L: SceneLook) {
+function windowSky(g: CanvasRenderingContext2D, v: View, L: SceneLook, w?: SceneInput['weather']) {
   const r = 'r' in v.clip ? v.clip.r : Math.max(v.clip.a, v.clip.b)
   g.save(); clipPath(g, v); g.clip()
   const sk = g.createRadialGradient(v.cx, v.cy, 0, v.cx, v.cy, r)
-  sk.addColorStop(0, L.look.sky[0]); sk.addColorStop(1, L.look.sky[1])
+  sk.addColorStop(0, weatherTone(L.look.sky[0], w)); sk.addColorStop(1, weatherTone(L.look.sky[1], w))
   g.fillStyle = sk; g.fillRect(v.cx - r - 4, v.cy - r - 4, 2 * r + 8, 2 * r + 8)
   g.restore()
 }
@@ -120,7 +120,7 @@ function photo(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: SceneL
   const H = s.cardsTop, W = s.W
   const sc = Math.max(W / im.width, H / im.height), w = im.width * sc, h = im.height * sc
   const cloudy = s.weather === 'cloudy' || s.weather === 'rain'
-  const a = cloudy ? 0.92 : (L.photo?.alpha ?? 0) * (s.weather === 'clear' ? 0.55 : 1)
+  const a = cloudy ? 0.6 : (L.photo?.alpha ?? 0) * (s.weather === 'clear' ? 0.3 : 1)
   scratchPhoto ??= document.createElement('canvas')
   const c = scratchPhoto, k = Math.min(2, s.dpr)
   c.width = Math.ceil(W * k); c.height = Math.ceil(H * k)
@@ -140,7 +140,7 @@ let scratchPhoto: HTMLCanvasElement | null = null
  *  (add-on 0072-add140 §2). Drawn under the clouds, so they show in the gaps; nothing below the cards' top. */
 function rays(g: CanvasRenderingContext2D, s: SceneInput, L: SceneLook, R: number) {
   if (!L.rays) return
-  const [r, gg, b] = L.rays.rgb, A = L.rays.alpha * (s.weather === 'cloudy' || s.weather === 'rain' ? 0.5 : 1)
+  const [r, gg, b] = L.rays.rgb, A = L.rays.alpha * (s.weather === 'clear' ? 1.3 : s.weather === 'cloudy' ? 0.55 : s.weather === 'rain' ? 0.3 : 1)
   g.save()
   g.beginPath(); g.rect(-60, 0, s.W + 120, s.cardsTop - 30); g.clip()
   g.globalCompositeOperation = 'lighter'
@@ -157,13 +157,6 @@ function rays(g: CanvasRenderingContext2D, s: SceneInput, L: SceneLook, R: numbe
   g.restore()
 }
 
-/** The approved v5 chain's links (page.js `chain`), for option 2's hanger only. */
-function chain(g: CanvasRenderingContext2D, x: number, y0: number, y1: number, L: SceneLook) {
-  g.save(); g.strokeStyle = L.ring.stroke; g.lineWidth = 1.1
-  for (let y = y0, k = 0; y < y1; y += 7, k++) { g.beginPath(); g.ellipse(x, y + 3.5, k % 2 ? 0.9 : 2.2, 3.8, 0, 0, 7); g.stroke() }
-  g.restore()
-}
-
 function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: number, Rin: number, qibla: number, mirror: boolean, L: SceneLook) {
   g.save(); g.strokeStyle = L.ring.stroke; g.lineWidth = 1.4; g.beginPath(); g.arc(CX, CY, R, 0, 7); g.stroke()
   g.lineWidth = 0.8; g.strokeStyle = L.ring.thin; g.beginPath(); g.arc(CX, CY, Rin + 1, 0, 7); g.stroke(); g.beginPath(); g.arc(CX, CY, R - 3, 0, 7); g.stroke()
@@ -176,12 +169,16 @@ function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: num
   // the qibla from the user's city: map view (east right) or the looking-up view (east left); none without a city
   if (!Number.isFinite(qibla)) { g.restore(); return [NaN, NaN] as [number, number] }
   const q = qibla * D2R, ux = (mirror ? -1 : 1) * Math.sin(q), uy = -Math.cos(q)
-  g.strokeStyle = L.ring.qibla; g.fillStyle = L.ring.qibla; g.lineWidth = 1.3
-  g.beginPath(); g.moveTo(CX + ux * (R + 4), CY + uy * (R + 4)); g.lineTo(CX + ux * (R + 20), CY + uy * (R + 20)); g.stroke()
-  const tx = CX + ux * (R + 24), ty = CY + uy * (R + 24), px = -uy, py = ux
-  g.beginPath(); g.moveTo(tx, ty); g.lineTo(tx - ux * 8 + px * 4, ty - uy * 8 + py * 4); g.lineTo(tx - ux * 8 - px * 4, ty - uy * 8 - py * 4); g.closePath(); g.fill()
+  // the qibla's shaft, on a halo of the band's colour so it stands 3:1 against whatever is under it; its head, the small
+  // cube, is a mark of the page (web/src/v2/home/sky/Marks.tsx) with its accessible name «القبلة»
+  const shaft = (w: number, c: string) => {
+    g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'
+    g.beginPath(); g.moveTo(CX + ux * (R + 4), CY + uy * (R + 4)); g.lineTo(CX + ux * (R + 22), CY + uy * (R + 22)); g.stroke()
+  }
+  shaft(5, L.band ?? 'rgba(9,22,64,0.9)')
+  shaft(1.8, L.ring.qibla)
   g.restore()
-  return [CX + ux * (R + 30), CY + uy * (R + 30)] as [number, number]
+  return [CX + ux * (R + 28), CY + uy * (R + 28)] as [number, number]
 }
 
 function clouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: SceneLook, which: 'behind' | 'front', R: number) {
@@ -190,10 +187,30 @@ function clouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: Scene
   const kl = d.img[day ? 'cloud-kl-day' : 'cloud-kl-night'], rg = d.img[day ? 'cloud-rg-day' : 'cloud-rg-night']
   if (!kl || !rg) return
   const { W, H, dpr, CX, CY } = s
-  // the weather: fewer clouds when clear, more and greyer when cloudy or raining
-  const wk = s.weather === 'clear' ? 0.45 : s.weather === 'cloudy' ? 1.25 : s.weather === 'rain' ? 1.3 : 1
-  const grey: [number, number, number, number] | undefined = s.weather === 'cloudy' || s.weather === 'rain' ? (s.time === 'night' ? [40, 48, 72, 0.4] : [150, 158, 170, 0.35]) : undefined
-  const dx = s.drift ?? 0, a = L.clouds.alpha * Math.min(1.2, wk), t = grey ?? L.clouds.tint, cut = s.cardsTop - 52
+  // the weather (Talal, 4 November): clear, a few thin veils at the sides; partly cloudy, the approved layers; cloudy,
+  // more and denser real clouds (and a less saturated sky, weatherTone), no grey wash; rain, the same a little darker
+  const w = s.weather
+  const heavy = w === 'cloudy' || w === 'rain'
+  const soft: [number, number, number, number] | undefined = heavy ? (s.time === 'night' ? [96, 108, 140, 0.2] : [226, 230, 238, 0.14]) : undefined
+  const dx = s.drift ?? 0, a = L.clouds.alpha * (heavy ? 1.15 : 1), t = soft ?? L.clouds.tint, cut = s.cardsTop - 52
+  if (w === 'clear') {
+    // clear: only the far depth's two side veils, thin
+    if (which === 'behind') {
+      veil(g, kl, W, H, dpr, -260, CY - 120, 520, 0.38 * a * L.clouds.far, { blur: 1.6, cx: CX - R - 40, cy: CY + 20, rx: 130, ry: 120, cutTop: cut, tint: t })
+      veil(g, kl, W, H, dpr, CX + 20, CY - 140, 520, 0.38 * a * L.clouds.far, { flip: true, blur: 1.6, cx: CX + R + 40, cy: CY, rx: 130, ry: 120, cutTop: cut, tint: t })
+    } else veil(g, rg, W, H, dpr, -330, CY - 30, 640, 0.35 * a * L.clouds.near, { cx: CX - R - 10, cy: CY + R * 0.3, rx: 110, ry: 55, cutTop: cut, tint: t })
+    return
+  }
+  if (heavy) {
+    // the extra decks of cloud: broad and soft above and around the instrument, two more in front at its foot
+    if (which === 'behind') {
+      veil(g, kl, W, H, dpr, -260, -70, 900, 0.85 * a, { blur: 1.2, cx: CX, cy: CY - R * 0.9, rx: 360, ry: 170, cutTop: cut, tint: t })
+      veil(g, rg, W, H, dpr, -360, CY - 40, 980, 0.8 * a, { blur: 0.8, cx: CX, cy: CY + R * 0.35, rx: 380, ry: 150, cutTop: cut, tint: t })
+    } else {
+      veil(g, kl, W, H, dpr, -200, CY - 10, 760, 0.55 * a, { blur: 0.8, cx: CX - R * 0.5, cy: CY + R * 0.75, rx: 220, ry: 80, cutTop: cut, tint: t })
+      veil(g, kl, W, H, dpr, CX - 120, CY - 40, 720, 0.55 * a, { flip: true, blur: 0.8, cx: CX + R * 0.6, cy: CY + R * 0.65, rx: 210, ry: 80, cutTop: cut, tint: t })
+    }
+  }
   if (which === 'behind') {
     veil(g, kl, W, H, dpr, -150 + dx * 0.5, CY - 250, 700, 0.75 * a * L.clouds.far, { cx: CX, cy: CY - 10, rx: 330, ry: 230, cutTop: cut, tint: t })
     veil(g, rg, W, H, dpr, -220 + dx * 0.7, CY - 190, 700, 0.6 * a * L.clouds.far, { cx: CX - 60, cy: CY + 40, rx: 300, ry: 170, cutTop: cut, tint: t })
@@ -256,7 +273,7 @@ export function drawWindow(g: CanvasRenderingContext2D, d: SkyData, s: SceneInpu
   const L = LOOKS[s.direction][s.time]
   const { view, Rin, working, b } = geometry(d, s)
   const k = view.k
-  windowSky(g, view, L)
+  windowSky(g, view, L, s.weather)
   drawMilkyWay(g, view, d.mw, L.look, L.mwRes)
   sunLight(g, view, b, L)
   marks(g, view, L)
@@ -288,10 +305,10 @@ export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput
   const { CX, CY } = s
   if (s.instrument === 'zaman') {
     const m = d.ring, sc = ZAMAN_RO / ((m.outer1 + m.outer2) / 2)
-    // the chain (add-on 0072-add140 §1) from the top of the block to the ring's own hanger: off until Talal decides
-    if (L.chain) chain(g, CX + (230 - m.cx) * sc, -40, CY - m.cy * sc + 22 * sc, L)
     g.drawImage(d.img['zaman-ring'], CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc)
-    return null
+    // the four directions inside the window's rim, overhead (north up, east left)
+    const r = Math.min(m.a1, m.a2) * sc - 11
+    return { n: [CX, CY - r], s: [CX, CY + r], e: [CX - r, CY], w: [CX + r, CY], q: [NaN, NaN] }
   }
   const { R, Rin, working } = geometry(d, s)
   const q = compassRing(g, CX, CY, R, Rin, opts.qibla ? s.qibla : NaN, !working, L)

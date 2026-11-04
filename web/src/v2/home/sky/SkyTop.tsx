@@ -16,12 +16,13 @@ import { useDayLine, useDaySky } from '../../daily/day-clock'
 import { bodies, skyTimeOf, type SkyTime } from './engine/astro'
 import { drawClouds, drawFrame, drawGlow, drawWindow, geometry, type Instrument, type SceneInput } from './engine/scene'
 import { loadDeep, loadSky, type SkyBundle } from './engine/load'
-import { LOOKS, SKY_DIRECTION } from './engine/looks'
+import { LOOKS, SKY_DIRECTION, weatherTone } from './engine/looks'
 import type { Catalog, Hit } from './engine/draw'
 import { attachGestures, type Zoom } from './gestures'
 import { moonCard, starCard, starLabel, type Card } from './info'
 import { SKY_TEXT, fill } from './strings'
-import { tempVariant, weatherNow, type WeatherNow } from './weather'
+import { weatherNow, type WeatherNow } from './weather'
+import { Marks, qiblaVariant } from './Marks'
 import { navigate } from '../../../quran/route'
 import RAIN from '../../../../../data/sky-rain.json'
 import { SkyCard } from './SkyCard'
@@ -130,17 +131,18 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     root.dataset.look = instrument
     root.dataset.lookTime = time
     root.dataset.lookInk = L.ink
-    root.style.setProperty('--look-page', `linear-gradient(180deg, ${L.page.map(([a, c]) => `${c} ${Math.round(a * 100)}%`).join(', ')})`)
+    root.style.setProperty('--look-page', `linear-gradient(180deg, ${L.page.map(([a, c]) => `${weatherTone(c, wx?.state)} ${Math.round(a * 100)}%`).join(', ')})`)
     return () => {
       delete root.dataset.look
       delete root.dataset.lookTime
       delete root.dataset.lookInk
       root.style.removeProperty('--look-page')
     }
-  }, [instrument, time, L])
+  }, [instrument, time, L, wx?.state])
   // the weather: read now and at each tick; a fresh answer from Open-Meteo is drawn when it comes
   useEffect(() => {
-    if (!place) return setWx(null)
+    // only a city chosen from the list, never the GPS position (Talal's condition, 4 November)
+    if (!place || place.source !== 'city') return setWx(null)
     const read = () => setWx(weatherNow(place.lat, place.lng, new Date(), () => setWx(weatherNow(place.lat, place.lng))))
     read()
   }, [place, tick])
@@ -376,7 +378,6 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
   })()
   const zoomed = zoom.k > 1
   const placeName = place?.name ?? (place ? '' : STAND_IN.name)
-  const showTemp = tempVariant() === 'line' && wx?.temp != null
   return (
     <>
       <section ref={box} className={`sky-top is-${instrument} t-${time} ink-${L.ink}${reduced() ? ' is-still' : ''}${wx ? ` wx-${wx.state}` : ''}`} style={{ height: H }} aria-label={fill(t.scene, { place: placeName })} data-testid="sky-top" data-time={time} data-weather={wx?.state ?? ''}>
@@ -400,16 +401,10 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
           <canvas ref={near} className="sky-near" />
           <canvas ref={rainRef} className="sky-rain" />
         </div>
-        {/* the compass's names above the near clouds (their bands must not be veiled), receding with the instrument */}
-        <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }} aria-hidden="true">
+        {/* the direction marks above the near clouds (their bands must not be veiled), receding with the instrument */}
+        <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }}>
             {labels && (
-            <div className="sky-cardinals" aria-hidden="true" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }}>
-              <span style={{ left: labels.n[0], top: labels.n[1] }}>{t.points.n}</span>
-              <span style={{ left: labels.s[0], top: labels.s[1] }}>{t.points.s}</span>
-              <span className={labels.e[0] < CX ? 'is-l' : 'is-r'} style={{ left: labels.e[0], top: labels.e[1] }}>{t.points.e}</span>
-              <span className={labels.w[0] < CX ? 'is-l' : 'is-r'} style={{ left: labels.w[0], top: labels.w[1] }}>{t.points.w}</span>
-              {Number.isFinite(labels.q[0]) && <span className="is-q" style={{ left: labels.q[0], top: labels.q[1] + 14 }}>{t.points.q}</span>}
-            </div>
+            <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} variant={qiblaVariant()} />
           )}
         </div>
         {zoomed && (
@@ -430,11 +425,6 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
           </Suspense>
         )}
       </section>
-      {showTemp && (
-        <p className="sky-temp" data-testid="sky-temp">
-          <bdi dir="ltr">{fill(t.temperature, { n: new Intl.NumberFormat(lang === 'ar' ? 'ar-SA' : lang, { maximumFractionDigits: 0 }).format(Math.round(wx!.temp!)) })}</bdi>
-        </p>
-      )}
       {wx?.state === 'rain' && (
         // the rain's supplication: HadeethEnc 65527 as our data holds it (data/sky-rain.json), its grade and takhrij; the
         // hadith's own page on a tap

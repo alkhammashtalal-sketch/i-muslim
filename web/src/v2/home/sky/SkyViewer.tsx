@@ -12,6 +12,7 @@ import { attachGestures, type Zoom } from './gestures'
 import { moonCard, starCard, starLabel, type Card } from './info'
 import { SKY_TEXT } from './strings'
 import { SkyCard } from './SkyCard'
+import { Marks } from './Marks'
 import { openToday } from '../../daily/Screen'
 import { SOURCES_PATH } from '../../sources/place'
 
@@ -130,12 +131,6 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
     })
   }, [CX, CY, R, data, place, lang, offset])
 
-  const pts = [
-    [t.points.n, CX, CY - R - 16],
-    [t.points.s, CX, CY + R + 16],
-    [t.points.e, CX - R - 16, CY],
-    [t.points.w, CX + R + 16, CY],
-  ] as const
   // on the page itself (a portal): the home's sky block contains its paint, which would hold a fixed overlay inside it
   return createPortal(
     <div className={`sky-viewer t-${time}`} role="dialog" aria-modal="true" aria-label={t.wholeSky} data-testid="sky-viewer" style={{ background: L.page.length ? `linear-gradient(180deg, ${L.page.map(([a, c]) => `${c} ${Math.round(a * 100)}%`).join(', ')})` : undefined }}>
@@ -148,13 +143,7 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
       <div ref={inner} className="sky-viewer-inner" style={{ transformOrigin: `${CX}px ${CY}px`, clipPath: `circle(${R}px at ${CX}px ${CY}px)`, WebkitClipPath: `circle(${R}px at ${CX}px ${CY}px)` }} aria-hidden="true">
         <canvas ref={cv} />
       </div>
-      <div className="sky-cardinals is-viewer" aria-hidden="true" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }}>
-        {pts.map(([s, x, y]) => (
-          <span key={s} style={{ left: x, top: y }}>
-            {s}
-          </span>
-        ))}
-      </div>
+      <Marks className="is-viewer" pts={{ n: [CX, CY - R - 16], s: [CX, CY + R + 16], e: [CX - R - 16, CY], w: [CX + R + 16, CY], q: [NaN, NaN] }} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} variant="word" />
       <div ref={pad} className="sky-pad" style={{ left: CX - R, top: CY - R, width: 2 * R, height: 2 * R, borderRadius: '50%' }} tabIndex={0} role="application" aria-label={t.wholeSky} data-testid="sky-viewer-pad" />
       {zoom.k > 1 && (
         <div className="sky-tools is-viewer" style={{ top: CY + R + 34 }}>

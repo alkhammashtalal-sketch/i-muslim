@@ -41,8 +41,6 @@ export type SkyText = {
   points: { n: string; s: string; e: string; w: string; q: string }
   /** when no city is chosen: the sky drawn for Makkah */
   standIn: string
-  /** the temperature beside the time line (one of Talal's two versions): {n} degrees */
-  temperature: string
   failed: string
 }
 
@@ -74,7 +72,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'إغلاق',
     points: { n: 'شمال', s: 'جنوب', e: 'شرق', w: 'غرب', q: 'القبلة' },
     standIn: 'السماء محسوبة لمكة المكرمة حتى تختار مدينتك.',
-    temperature: '{n}°',
     failed: 'تعذّر عرض السماء الآن، فعُرض الأصلي.',
   },
   en: {
@@ -104,7 +101,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Close',
     points: { n: 'North', s: 'South', e: 'East', w: 'West', q: 'Qibla' },
     standIn: 'The sky is computed for Makkah until you choose your city.',
-    temperature: '{n}°',
     failed: 'The sky could not be shown right now, so the original is shown.',
   },
   ur: {
@@ -134,7 +130,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'بند کریں',
     points: { n: 'شمال', s: 'جنوب', e: 'مشرق', w: 'مغرب', q: 'قبلہ' },
     standIn: 'جب تک آپ اپنا شہر نہ چنیں، آسمان مکہ مکرمہ کے لیے ہے۔',
-    temperature: '{n}°',
     failed: 'آسمان ابھی نہیں دکھایا جا سکا، اس لیے اصل دکھایا گیا۔',
   },
   id: {
@@ -164,7 +159,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Tutup',
     points: { n: 'Utara', s: 'Selatan', e: 'Timur', w: 'Barat', q: 'Kiblat' },
     standIn: 'Langit dihitung untuk Makkah sampai Anda memilih kota.',
-    temperature: '{n}°',
     failed: 'Langit tidak dapat ditampilkan sekarang, jadi tampilan asli yang ditampilkan.',
   },
   ms: {
@@ -194,7 +188,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Tutup',
     points: { n: 'Utara', s: 'Selatan', e: 'Timur', w: 'Barat', q: 'Kiblat' },
     standIn: 'Langit dikira untuk Makkah sehingga anda memilih bandar.',
-    temperature: '{n}°',
     failed: 'Langit tidak dapat dipaparkan sekarang, jadi rupa asal dipaparkan.',
   },
   tr: {
@@ -224,7 +217,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Kapat',
     points: { n: 'Kuzey', s: 'Güney', e: 'Doğu', w: 'Batı', q: 'Kıble' },
     standIn: 'Şehrinizi seçene kadar gökyüzü Mekke için hesaplanır.',
-    temperature: '{n}°',
     failed: 'Gökyüzü şu anda gösterilemedi, bu yüzden orijinal gösterildi.',
   },
   fr: {
@@ -254,7 +246,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Fermer',
     points: { n: 'Nord', s: 'Sud', e: 'Est', w: 'Ouest', q: 'Qibla' },
     standIn: 'Le ciel est calculé pour La Mecque jusqu’au choix de votre ville.',
-    temperature: '{n} °',
     failed: 'Le ciel n’a pas pu être affiché, l’original est donc affiché.',
   },
   es: {
@@ -284,7 +275,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Cerrar',
     points: { n: 'Norte', s: 'Sur', e: 'Este', w: 'Oeste', q: 'Alquibla' },
     standIn: 'El cielo se calcula para La Meca hasta que elijas tu ciudad.',
-    temperature: '{n} °',
     failed: 'El cielo no se pudo mostrar ahora, así que se muestra el original.',
   },
   bn: {
@@ -314,7 +304,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'বন্ধ',
     points: { n: 'উত্তর', s: 'দক্ষিণ', e: 'পূর্ব', w: 'পশ্চিম', q: 'কিবলা' },
     standIn: 'আপনি শহর বাছাই না করা পর্যন্ত আকাশ মক্কার জন্য হিসাব করা।',
-    temperature: '{n}°',
     failed: 'এখন আকাশ দেখানো গেল না, তাই মূল রূপ দেখানো হলো।',
   },
   hi: {
@@ -344,7 +333,6 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'बंद करें',
     points: { n: 'उत्तर', s: 'दक्षिण', e: 'पूर्व', w: 'पश्चिम', q: 'क़िबला' },
     standIn: 'जब तक आप शहर न चुनें, आकाश मक्का के लिए गणना किया गया है।',
-    temperature: '{n}°',
     failed: 'आकाश अभी नहीं दिखाया जा सका, इसलिए मूल दिखाया गया।',
   },
 }

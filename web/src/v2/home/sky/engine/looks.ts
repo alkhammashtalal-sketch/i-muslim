@@ -31,10 +31,19 @@ export type SceneLook = {
   photo?: { name: 'fajr' | 'day' | 'maghrib' | 'cloudy'; alpha: number; tint?: [number, number, number, number] }
   /** fine astronomical marks on the window by day (the plate's tropics and ecliptic, or the altitude circles) */
   marks?: string | null
-  /** the band behind the compass's names, so each reads at 4.5:1 against every pixel of its box */
+  /** the band behind the direction marks, so each reads at 3:1 or more against every pixel of its box */
   band?: string
-  /** the hanging chain (add-on 0072-add140 §1), for option 2 only, off until Talal decides */
-  chain?: boolean
+}
+
+/** The weather's tone on a colour (Talal, 4 November: cloudy by lower saturation, not a grey wash; rain a little darker
+ *  and softer). */
+export function weatherTone(hex: string, w: 'clear' | 'partly' | 'cloudy' | 'rain' | undefined): string {
+  if (!w || w === 'partly' || w === 'clear' || !/^#[0-9a-f]{6}$/i.test(hex)) return hex
+  const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255
+  const L = 0.3 * r + 0.59 * g + 0.11 * b
+  const desat = w === 'cloudy' ? 0.42 : 0.55, dark = w === 'rain' ? 0.88 : 1
+  const f = (c: number) => Math.round(Math.max(0, Math.min(255, (c + (L - c) * desat) * dark)))
+  return '#' + [f(r), f(g), f(b)].map((x) => x.toString(16).padStart(2, '0')).join('')
 }
 
 const night1: SceneLook = {

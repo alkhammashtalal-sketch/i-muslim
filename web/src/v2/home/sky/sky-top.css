@@ -119,31 +119,39 @@
 }
 
 /* the compass's points and the qibla, in the approved mockups' face (Amiri, gold on night, bronze by day) */
-.sky-cardinals span {
-  /* each name on a soft band of its own (add-on 0072-add140 E4): every pixel of its box is the band, so the name reads
-   * at 4.5:1 or more against all of it, whatever is under the ring (measured in the page tests) */
+.sky-mark {
+  /* each mark on a soft band of its own: every pixel of its box is the band, so the mark stands 3:1 or more against
+   * all of it (WCAG 1.4.11; measured in the page tests) */
   position: absolute;
   transform: translate(-50%, -50%);
-  padding: 0 7px;
-  height: 22px;
-  line-height: 22px;
-  /* square corners: a rounded one would leave the ring's gold in the box's corners; the soft edge is the shadow's */
-  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 2px;
   background: var(--lb);
-  box-shadow: 0 0 7px 4px var(--lb);
-  text-align: center;
-  font-family: 'Amiri', serif;
-  font-weight: 700;
-  font-size: 15px;
+  /* the outline closes the box's own edge (a transformed box is antialiased there); the shadow softens beyond it */
+  outline: 2px solid var(--lb);
+  box-shadow: 0 0 7px 5px var(--lb);
   color: var(--lc);
   pointer-events: none;
+}
+.sky-mark.is-n {
+  min-width: 22px;
+  height: 22px;
+}
+.sky-mark.is-q {
+  height: 20px;
+  padding: 0 4px;
+}
+.sky-q-word {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 20px;
   white-space: nowrap;
-}
-.sky-cardinals span.is-l {
-  transform: translate(-50%, -50%) rotate(-90deg);
-}
-.sky-cardinals span.is-r {
-  transform: translate(-50%, -50%) rotate(90deg);
+  color: var(--lc);
 }
 .sky-pad {
   position: absolute;
@@ -371,19 +379,6 @@
   .sky-rain {
     animation: none !important;
   }
-}
-/* the temperature in the time line (one of the two versions, off by default) */
-.sky-temp {
-  flex: none;
-  margin: -6px 8px -8px;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  font-weight: 600;
-  text-align: start;
-  color: #f1e2bd;
-}
-:root[data-look-ink='dark'] .sky-temp {
-  color: #1b3466;
 }
 /* the rain's supplication: ivory and opaque like the cards, the hadith in the Naskh face */
 .sky-rain-line {

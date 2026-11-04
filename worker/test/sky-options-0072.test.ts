@@ -238,10 +238,11 @@ describe('the sources (improvement 8)', () => {
 })
 
 // ---- add-on 0072-add140 (Talal chose «لازورد») and its fixes
-import { weatherOf, weatherUrl, hourOf, SKY_TEMPERATURE, WEATHER_KEY } from '../../web/src/v2/home/sky/weather'
+import { weatherOf, weatherUrl, hourOf, due, WEATHER_KEY, HOURLY } from '../../web/src/v2/home/sky/weather'
 import { magnitudeText, starCard, SOURCES_AR } from '../../web/src/v2/home/sky/info'
 import { catalog } from '../../web/src/v2/home/sky/engine/load'
-import { LOOKS, SKY_DIRECTION } from '../../web/src/v2/home/sky/engine/looks'
+import { LOOKS, SKY_DIRECTION, weatherTone } from '../../web/src/v2/home/sky/engine/looks'
+import { SKY_TEXT } from '../../web/src/v2/home/sky/strings'
 
 describe('the weather (add140 §5)', () => {
   it('four states from cloud cover, precipitation and the weather code', () => {
@@ -252,19 +253,35 @@ describe('the weather (add140 §5)', () => {
     expect(weatherOf(70, 0, 61)).toBe('rain')
     expect(weatherOf(70, 0, 3)).toBe('cloudy')
   })
-  it('Open-Meteo with the city rounded to 0.1° (nothing else sent), and the hour nearest now', () => {
+  it('Open-Meteo with the city rounded to 0.1°, asking only cloud cover, precipitation and the weather code', () => {
     const u = new URL(weatherUrl(24.6877, 46.7219))
     expect(u.origin + u.pathname).toBe('https://api.open-meteo.com/v1/forecast')
     expect(u.searchParams.get('latitude')).toBe('24.7')
     expect(u.searchParams.get('longitude')).toBe('46.7')
-    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,rain,weather_code,temperature_2m')
-    const s = { lat: 24.7, lng: 46.7, fetched: 0, time: ['2026-11-03T00:00', '2026-11-03T01:00'], cloud: [10, 80], precip: [0, 0.6], rain: [0, 0.6], code: [0, 61], temp: [21, 20.4] }
-    expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T01:10:00Z'))).toMatchObject({ state: 'rain', temp: 20.4 })
+    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,weather_code')
+    expect(HOURLY).not.toMatch(/temperature/)
+    expect([...u.searchParams.keys()].sort()).toEqual(['forecast_days', 'hourly', 'latitude', 'longitude', 'past_days', 'timezone'])
+    const s = { lat: 24.7, lng: 46.7, fetched: 0, time: ['2026-11-03T00:00', '2026-11-03T01:00'], cloud: [10, 80], precip: [0, 0.6], code: [0, 61] }
+    expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T01:10:00Z'))).toMatchObject({ state: 'rain' })
     expect(hourOf(s, 21.4, 39.8, new Date('2026-11-03T01:10:00Z'))).toBeNull() // another city
     expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T09:00:00Z'))).toBeNull() // too far from the forecast
     expect(WEATHER_KEY).toBe('sky-weather-cache.v1')
   })
-  it('the temperature is off by default (one of two versions for Talal)', () => expect(SKY_TEMPERATURE).toBe('off'))
+  it('at most once an hour per city, the copy used for its whole hour, one try after a 15-minute backoff', () => {
+    const t = Date.parse('2026-11-03T05:10:00Z')
+    const s = { lat: 24.7, lng: 46.7, fetched: Date.parse('2026-11-03T05:01:00Z'), time: [], cloud: [], precip: [], code: [] }
+    expect(due(null, 24.7, 46.7, t, null)).toBe(true) // nothing kept
+    expect(due(s, 24.69, 46.72, t, null)).toBe(false) // this hour's copy
+    expect(due(s, 24.69, 46.72, Date.parse('2026-11-03T06:00:30Z'), null)).toBe(true) // the next hour
+    expect(due(s, 21.42, 39.83, t, null)).toBe(true) // another city
+    expect(due(null, 24.7, 46.7, t, t - 5 * 60_000)).toBe(false) // a failure 5 minutes ago
+    expect(due(null, 24.7, 46.7, t, t - 16 * 60_000)).toBe(true) // the one next try
+  })
+  it('only for a city chosen from the list (never the GPS position); no temperature anywhere in the sky', () => {
+    const top = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/SkyTop.tsx'), 'utf8')
+    expect(top).toMatch(/if \(!place \|\| place\.source !== 'city'\) return setWx\(null\)/)
+    for (const f of ['SkyTop.tsx', 'weather.ts', 'strings.ts', 'sky-top.css']) expect(fs.readFileSync(path.join(WEB, 'src/v2/home/sky', f), 'utf8'), f).not.toMatch(/temperature|sky-temp/i)
+  })
   it('the app may reach Open-Meteo (CSP connect-src), and nothing else new', () => {
     const h = fs.readFileSync(path.join(WEB, 'public/_headers'), 'utf8')
     expect(h).toMatch(/connect-src 'self' https:\/\/cdn\.mp3quran\.net https:\/\/download\.quranicaudio\.com https:\/\/api\.open-meteo\.com;/)
@@ -313,18 +330,37 @@ describe('the star card in Arabic (add140 E1, E2)', () => {
 })
 
 describe('«لازورد» is the look (add140)', () => {
-  it('direction 2, with its golden rays, the hours’ photographed skies, the day’s marks, the names’ bands; no chain', () => {
+  it('direction 2, with its golden rays, the hours’ photographed skies, the day’s marks, the marks’ bands; no chain anywhere', () => {
     expect(SKY_DIRECTION).toBe(2)
     const L = LOOKS[2]
     for (const t of ['night', 'fajr', 'day', 'maghrib'] as const) {
       expect(L[t].rays, t).toBeTruthy()
       expect(L[t].band, t).toBeTruthy()
-      expect(L[t].chain ?? false, t).toBe(false)
+      expect(L[t]).not.toHaveProperty('chain')
     }
     expect(L.fajr.photo?.name).toBe('fajr')
     expect(L.day.photo?.name).toBe('day')
     expect(L.maghrib.photo?.name).toBe('maghrib')
     expect(L.day.marks).toBeTruthy()
     for (const f of ['sky-fajr.webp', 'sky-day.webp', 'sky-maghrib.webp', 'sky-cloudy.webp']) expect(fs.existsSync(path.join(SKY, f)), f).toBe(true)
+    for (const f of ['engine/looks.ts', 'engine/scene.ts', 'SkyTop.tsx']) expect(fs.readFileSync(path.join(WEB, 'src/v2/home/sky', f), 'utf8'), f).not.toMatch(/chain/i)
+  })
+  it('the weather’s tone: cloudy lowers the saturation, rain a little darker too; clear and partly cloudy as they are', () => {
+    expect(weatherTone('#1d4296', 'partly')).toBe('#1d4296')
+    expect(weatherTone('#1d4296', 'clear')).toBe('#1d4296')
+    const sat = (h: string) => { const n = parseInt(h.slice(1), 16); const c = [n >> 16, (n >> 8) & 255, n & 255]; return Math.max(...c) - Math.min(...c) }
+    const lum = (h: string) => { const n = parseInt(h.slice(1), 16); return 0.3 * (n >> 16) + 0.59 * ((n >> 8) & 255) + 0.11 * (n & 255) }
+    expect(sat(weatherTone('#1d4296', 'cloudy'))).toBeLessThan(sat('#1d4296') * 0.65)
+    expect(lum(weatherTone('#1d4296', 'rain'))).toBeLessThan(lum('#1d4296'))
+  })
+})
+
+describe('the direction marks (Talal, 4 November): symbols at their true directions, the qibla distinct, all named', () => {
+  it('north a star, the other three one diamond, the qibla a cube; each with its accessible name', () => {
+    const m = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/Marks.tsx'), 'utf8')
+    expect(m).toMatch(/className="sky-mark is-n" role="img" aria-label=\{t\.points\.n\}/)
+    expect(m).toMatch(/\(\['e', 's', 'w'\] as const\)\.map/)
+    expect(m).toMatch(/className=\{`sky-mark is-q q-\$\{variant\}`\} role="img" aria-label=\{t\.points\.q\}/)
+    expect(SKY_TEXT.ar.points.q).toBe('القبلة')
   })
 })

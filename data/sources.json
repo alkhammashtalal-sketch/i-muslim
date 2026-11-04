@@ -1072,16 +1072,16 @@
    "group": "tools",
    "name": "Open-Meteo",
    "take": {
-    "ar": "طقس مدينتك في «مظهر يومك»: الغيم والمطر والحرارة",
-    "en": "Your city’s weather in «Your day’s look»: clouds, rain and temperature",
-    "ur": "«آپ کے دن کی شکل» میں آپ کے شہر کا موسم: بادل، بارش اور درجہ حرارت",
-    "id": "Cuaca kota Anda dalam «Tampilan hari Anda»: awan, hujan, dan suhu",
-    "ms": "Cuaca bandar anda dalam «Rupa hari anda»: awan, hujan dan suhu",
-    "tr": "«Gününüzün görünümü»nde şehrinizin havası: bulut, yağmur ve sıcaklık",
-    "fr": "La météo de votre ville dans «L’aspect de votre journée» : nuages, pluie et température",
-    "es": "El tiempo de tu ciudad en «El aspecto de tu día»: nubes, lluvia y temperatura",
-    "bn": "«আপনার দিনের রূপ»-এ আপনার শহরের আবহাওয়া: মেঘ, বৃষ্টি ও তাপমাত্রা",
-    "hi": "«आपके दिन का रूप» में आपके शहर का मौसम: बादल, बारिश और तापमान"
+    "ar": "بيانات الطقس لمدينتك المختارة في «مظهر يومك»: الغيم والمطر",
+    "en": "Weather data for your chosen city in «Your day’s look»: clouds and rain",
+    "ur": "«آپ کے دن کی شکل» میں آپ کے منتخب شہر کے موسم کا ڈیٹا: بادل اور بارش",
+    "id": "Data cuaca kota pilihan Anda dalam «Tampilan hari Anda»: awan dan hujan",
+    "ms": "Data cuaca bandar pilihan anda dalam «Rupa hari anda»: awan dan hujan",
+    "tr": "«Gününüzün görünümü»nde seçtiğiniz şehrin hava verisi: bulut ve yağmur",
+    "fr": "Les données météo de la ville choisie dans «L’aspect de votre journée» : nuages et pluie",
+    "es": "Los datos del tiempo de la ciudad elegida en «El aspecto de tu día»: nubes y lluvia",
+    "bn": "«আপনার দিনের রূপ»-এ আপনার বাছাই করা শহরের আবহাওয়ার তথ্য: মেঘ ও বৃষ্টি",
+    "hi": "«आपके दिन का रूप» में आपके चुने शहर का मौसम डेटा: बादल और बारिश"
    },
    "tail": "CC BY 4.0",
    "licence": {
