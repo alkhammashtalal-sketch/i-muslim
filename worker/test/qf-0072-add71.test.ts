@@ -57,9 +57,13 @@ function fakeQf(o: { audioUrl?: string; gap?: number; snapshot?: number } = {}) 
       )
     }
     if (url.includes('/verses/by_page/1?')) {
+      const v1 = url.includes('mushaf=2') && url.includes('code_v1')
+      const code = v1 ? 'code_v1' : 'code_v2'
+      const base = v1 ? 0xfb51 : 0xfc41
       const words = (v: number, n: number) => [
-        ...Array.from({ length: n }, (_, i) => ({ position: i + 1, char_type_name: 'word', code_v2: String.fromCodePoint(0xfc41 + v * 10 + i), line_number: v + 1, page_number: 1, text_uthmani: `w${v}${i}`, text_qpc_hafs: `q${v}${i}` })),
-        { position: n + 1, char_type_name: 'end', code_v2: String.fromCodePoint(0xfc41 + v * 10 + n), line_number: v + 1, page_number: 1, text_uthmani: '١', text_qpc_hafs: '١' },
+        // V1 (mushaf=2) answers code_v1 only, V2 code_v2 only: what the route reads is what it asked for.
+        ...Array.from({ length: n }, (_, i) => ({ position: i + 1, char_type_name: 'word', [code]: String.fromCodePoint(base + v * 10 + i), line_number: v + 1, page_number: 1, text_uthmani: `w${v}${i}`, text_qpc_hafs: `q${v}${i}` })),
+        { position: n + 1, char_type_name: 'end', [code]: String.fromCodePoint(base + v * 10 + n), line_number: v + 1, page_number: 1, text_uthmani: '١', text_qpc_hafs: '١' },
       ]
       return new Response(JSON.stringify({ verses: [{ verse_key: '1:1', words: words(1, 4) }, { verse_key: '1:2', words: words(2, 4) }], pagination: { next_page: null } }))
     }
@@ -178,6 +182,19 @@ describe('the flag on: they appear', () => {
     expect(j.words).toHaveLength(10)
     expect(j.words[0]).toEqual({ s: 1, a: 1, p: 1, t: 'word', c: 'ﱋ', l: 2, u: 'w10', q: 'q10' })
     expect((await get('/api/qf/page/605', ON, fakeQf().fetcher))!.status).toBe(404)
+  })
+
+  it('the 1405 print (add129 §1): ?v=1 asks QF for code_v1 on Mushaf 2 and answers font v1; any other v is V2', async () => {
+    const q = fakeQf()
+    const r = (await get('/api/qf/page/1?v=1', ON, q.fetcher))!
+    expect(r.status).toBe(200)
+    const j = (await r.json()) as { words: QcfWord[]; font: string }
+    expect(j.font).toBe('v1')
+    expect(j.words[0]).toEqual({ s: 1, a: 1, p: 1, t: 'word', c: String.fromCodePoint(0xfb51 + 10), l: 2, u: 'w10', q: 'q10' })
+    expect(q.calls.some((u) => u.includes('/verses/by_page/1?') && u.includes('word_fields=code_v1,') && u.includes('mushaf=2'))).toBe(true)
+    const v2 = (await (await get('/api/qf/page/1?v=9', ON, fakeQf().fetcher))!.json()) as { words: QcfWord[]; font: string }
+    expect(v2.font).toBe('v2')
+    expect(v2.words[0].c).toBe('ﱋ')
   })
 })
 

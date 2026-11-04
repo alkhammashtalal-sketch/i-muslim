@@ -25,13 +25,13 @@
 //   GET /api/qf/recitation/:qf/:sura   → { sura, read, qf, audio, bytes, ayat: [[aya, from, to]], words: { aya: [[w, s, e]] } }
 //                                        (422 when the sura fails the timing checks; its problems listed)
 //   GET /api/qf/sync/:qf?suras=1,2     → { qf, read, resource, sync_sequence, files: [{ sura, id, url, bytes }], timings }
-//   GET /api/qf/page/:n                → { page, words: [{ s, a, p, t, c, l, u, q }], font, source }
+//   GET /api/qf/page/:n[?v=1]          → { page, words: [{ s, a, p, t, c, l, u, q }], font: v2 | v1, source }
 import type { Env } from './index'
 import config from './config/qf-extras.json'
 import meta from '../../web/src/v2/reading/quran-meta.json'
 import { edge, json, QF_CREDIT, qfRequest } from './qf'
 
-export type ExtrasConfig = typeof config & { passed: number[]; reciters: { mp3quran: number; ar: string; en: string; match: string[]; qf: number | null }[] }
+export type ExtrasConfig = Omit<typeof config, 'pages'> & { pages: typeof config.pages & { v1Mushaf?: number } } & { passed: number[]; reciters: { mp3quran: number; ar: string; en: string; match: string[]; qf: number | null }[] }
 const CONFIG = config as ExtrasConfig
 /** A QF reciter's id in the app's list: apart from mp3quran's read ids (all under 1000). */
 export const QF_READ_BASE = 100_000
@@ -197,24 +197,30 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
   if (pg) {
     const page = Number(pg[1])
     if (page < 1 || page > 604) return json({ ok: false, error: 'not_found' }, 404, false)
-    return edge(request, async () => {
-      type W = { position?: number; char_type_name?: string; code_v2?: string; line_number?: number; text_uthmani?: string; text_qpc_hafs?: string; page_number?: number }
+    // ?v=1: the 1405 AH print (add-on 0072-add129 §1), QF's code_v1 on their Mushaf 2 (QCF V1), for the reader's
+    // «المصاحف». Any other value, or none, is V2 as before (and V4, whose colour fonts take V2's codes).
+    const v1 = url.searchParams.get('v') === '1'
+    const field = v1 ? 'code_v1' : 'code_v2'
+    const mushaf = v1 ? (cfg.pages.v1Mushaf ?? 2) : cfg.pages.mushaf
+    return edge(v1 ? request : new Request(`${url.origin}${p}`), async () => {
+      type W = { position?: number; char_type_name?: string; code_v1?: string; code_v2?: string; line_number?: number; text_uthmani?: string; text_qpc_hafs?: string; page_number?: number }
       const words: { s: number; a: number; p: number; t: string; c: string; l: number; u: string | null; q: string | null }[] = []
       for (let n = 1; n <= 3; n++) {
-        const r = await qfRequest(env, `/verses/by_page/${page}?words=true&word_fields=code_v2,text_uthmani,text_qpc_hafs,line_number,page_number&mushaf=${cfg.pages.mushaf}&per_page=50&page=${n}`, fetcher)
+        const r = await qfRequest(env, `/verses/by_page/${page}?words=true&word_fields=${field},text_uthmani,text_qpc_hafs,line_number,page_number&mushaf=${mushaf}&per_page=50&page=${n}`, fetcher)
         const b = r.body as { verses?: { verse_key?: string; words?: W[] }[]; pagination?: { next_page?: number | null } } | null
         if (!b || !Array.isArray(b.verses)) return json({ ok: false, error: 'unavailable' }, 503, false)
         for (const v of b.verses) {
           const [s, a] = String(v.verse_key ?? '').split(':').map(Number)
           for (const w of v.words ?? []) {
-            if (typeof w.code_v2 !== 'string' || !Number.isInteger(w.line_number) || (w.page_number != null && w.page_number !== page)) continue
-            words.push({ s, a, p: Number(w.position), t: String(w.char_type_name ?? 'word'), c: w.code_v2, l: w.line_number!, u: w.text_uthmani ?? null, q: w.text_qpc_hafs ?? null })
+            const c = w[field]
+            if (typeof c !== 'string' || !Number.isInteger(w.line_number) || (w.page_number != null && w.page_number !== page)) continue
+            words.push({ s, a, p: Number(w.position), t: String(w.char_type_name ?? 'word'), c, l: w.line_number!, u: w.text_uthmani ?? null, q: w.text_qpc_hafs ?? null })
           }
         }
         if (!b.pagination?.next_page) break
       }
       if (!words.length) return json({ ok: false, error: 'unavailable' }, 503, false)
-      return json({ page, words, font: cfg.pages.font, source: QF_CREDIT })
+      return json({ page, words, font: v1 ? 'v1' : cfg.pages.font, source: QF_CREDIT })
     })
   }
   return json({ ok: false, error: 'not_found' }, 404, false)
