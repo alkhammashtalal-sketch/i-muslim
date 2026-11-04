@@ -264,7 +264,8 @@
   //    (saved and restored with its state), and for each text call the canvas gets that direction as its dir attribute
   //    and, when it is outside the page, is put for the call into a hidden box in the page and taken out after.
   //  - TextMetrics' actualBoundingBox* (Chrome 77): measured from the ink, the text drawn once more on a canvas of its
-  //    own in the same face, direction, alignment and baseline, its inked pixels found row by row and column by column.
+  //    own in the same face, direction, alignment and baseline, its inked pixels found row by row and column by column;
+  //    each text's measure kept (the cards' layout asks for the same lines again and again) until a face loads.
   var C2D = typeof CanvasRenderingContext2D !== 'undefined' && CanvasRenderingContext2D.prototype
   if (C2D && typeof C2D.roundRect !== 'function') {
     var radius = function (r) {
@@ -410,6 +411,11 @@
   if (C2D && typeof TextMetrics !== 'undefined' && !('actualBoundingBoxAscent' in TextMetrics.prototype) && typeof document !== 'undefined') {
     var measure = C2D.measureText
     var inkCtx = null
+    var inks = new Map()
+    if (document.fonts && typeof document.fonts.addEventListener === 'function')
+      document.fonts.addEventListener('loadingdone', function () {
+        inks.clear()
+      })
     var inkOf = function (font, dir, align, baseline, text, width) {
       var px = parseFloat((/(\d+(?:\.\d+)?)px/.exec(font) || [0, 40])[1])
       var pad = Math.ceil(px) + 4
@@ -456,7 +462,14 @@
       var ink = null
       var get = function (k) {
         return function () {
-          if (!ink) ink = inkOf(font, dir, align, baseline, String(text), m.width)
+          if (!ink) {
+            var key = font + '|' + dir + '|' + align + '|' + baseline + '|' + text
+            ink = inks.get(key)
+            if (!ink) {
+              if (inks.size >= 5000) inks.clear()
+              inks.set(key, (ink = inkOf(font, dir, align, baseline, String(text), m.width)))
+            }
+          }
           return ink[k]
         }
       }

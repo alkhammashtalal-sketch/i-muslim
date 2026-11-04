@@ -221,9 +221,11 @@ describe('webview74-polyfills.js: the canvas of the cards', () => {
       el.ctx = ctx
       return el
     }
+    const fontsDone: (() => void)[] = []
     const document = {
       body,
       documentElement: root,
+      fonts: { addEventListener: (type: string, f: () => void) => type === 'loadingdone' && fontsDone.push(f) },
       // createElement('canvas').getContext('2d'): the canvas's own context
       createElement: (tag: string) => {
         if (tag !== 'canvas') return new El(tag)
@@ -233,7 +235,7 @@ describe('webview74-polyfills.js: the canvas of the cards', () => {
     }
     const getComputedStyle = (el: El) => ({ direction: el.getAttribute('dir') === 'rtl' ? 'rtl' : 'ltr' })
     vm.runInNewContext(POLYFILLS, { Intl, CanvasRenderingContext2D: C, TextMetrics, document, getComputedStyle })
-    return { C, calls, canvas, body }
+    return { C, calls, canvas, body, fontsLoaded: () => fontsDone.forEach((f) => f()) }
   }
 
   it('roundRect: the path of the spec for one radius, two, a negative width and height, and radii too long', () => {
@@ -293,7 +295,7 @@ describe('webview74-polyfills.js: the canvas of the cards', () => {
   })
 
   it('actualBoundingBox*: the ink of the text drawn again in the same face, direction, alignment and baseline', () => {
-    const { C, calls, canvas } = chrome74({ up: 12, down: 5, before: 30, after: 0 })
+    const { C, calls, canvas, fontsLoaded } = chrome74({ up: 12, down: 5, before: 30, after: 0 })
     const ctx = canvas().ctx as InstanceType<typeof C> & { direction: string }
     ctx.font = '400 20px X'
     ctx.direction = 'rtl'
@@ -307,6 +309,17 @@ describe('webview74-polyfills.js: the canvas of the cards', () => {
     expect([m.actualBoundingBoxAscent, m.actualBoundingBoxDescent, m.actualBoundingBoxLeft, m.actualBoundingBoxRight]).toEqual([12, 5, 30, 0])
     const drawn = calls.slice(before).filter((c) => c[0] === 'fillText')
     expect(drawn).toEqual([['fillText', 'نص', 'rtl', true]])
+    // the same text in the same face measured once, again after a face loads
+    const inks = () => calls.filter((c) => c[0] === 'fillText').length
+    const n = inks()
+    expect((ctx.measureText('نص') as unknown as Record<string, number>).actualBoundingBoxAscent).toBe(12)
+    expect(inks()).toBe(n)
+    ctx.textBaseline = 'alphabetic'
+    expect((ctx.measureText('نص') as unknown as Record<string, number>).actualBoundingBoxDescent).toBe(5)
+    expect(inks()).toBe(n + 1)
+    fontsLoaded()
+    expect((ctx.measureText('نص') as unknown as Record<string, number>).actualBoundingBoxDescent).toBe(5)
+    expect(inks()).toBe(n + 2)
     const none = chrome74({ up: 0, down: 0, before: 0, after: 0 })
     expect((none.canvas().ctx as InstanceType<typeof C>).measureText(' ')).toMatchObject({ actualBoundingBoxAscent: 0, actualBoundingBoxDescent: 0 })
   })
