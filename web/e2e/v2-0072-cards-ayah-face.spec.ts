@@ -2,10 +2,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test } from '@playwright/test'
 
-// Add-on 0072-add114, ported to 1.1.1 (24) by add-on 0072-add116 (the three designs of 1.1 alone): the ayah in
-// «الورق» «المخطوطة» «الهندسة» in the Complex's «KFGQPC HAFS Uthmanic Script» (Ver13, the reader's own copy,
-// registered as «Cards Hafs») with source (أ)'s text as it is. 1.1.0 (23) drew it in Amiri Bold, which displaced its
-// marks (a waqf mark floating between words, a damma over the wrong letter) and dotted its final yeh.
+// Add-on 0072-add114: the ayah in every one of the ten designs in the Complex's «KFGQPC HAFS Uthmanic Script» (Ver13,
+// the reader's own copy, registered as «Cards Hafs») with source (أ)'s text as it is. «الورق» «المخطوطة» «الهندسة»
+// drew it in Amiri Bold, which displaced its marks (a waqf mark floating between words, a damma over the wrong letter)
+// and dotted its final yeh.
 //   1. The marks over the Mushaf: each of the 6,236 ayat (data/processed/quran.jsonl, source (أ)) laid out in each
 //      design on the post as the builder lays it out, and every ayah line it gives compared:
 //      - its face: «Cards Hafs» at weight 400, nothing else;
@@ -15,19 +15,16 @@ import { expect, test } from '@playwright/test'
 //        same advance and the same ink box to the hundredth of a pixel, so every letter and mark is drawn by Ver13
 //        and placed by Ver13's own mark positioning, none by a face after it.
 //      A control first: the same measure tells Amiri's line from Ver13's, and finds a glyph Ver13 lacks.
-//   2. Ayat al-Kursi drawn as it is drawn (the size each card is drawn at) in the three designs at the three sizes: the
-//      same three checks, and no two of its lines nearer than 10 px of ink (LINE_GAP), nor its last line and its place.
-//      Every line drawn is read from the canvas's own fillText, wrapped in the page (no hook in the app).
-//   3. Against a return: Ayat al-Kursi's first card in each design, inside the page's margins (the writing frame of
-//      the three: «المخطوطة» its inner gold rule, «الورق» 40 px, «الهندسة» 30 px), compared with the reference image
-//      kept with this test (v2-0072-cards-ayah-face.spec.ts-snapshots/, made by the same code on cards-styles-0072
-//      e9e071d8).
+//   2. Ayat al-Kursi drawn as it is drawn (the size each card is drawn at) in the ten designs at the three sizes: the
+//      same three checks; in the three first designs, no two of its lines nearer than 10 px of ink (LINE_GAP).
+//   3. Against a return: Ayat al-Kursi's first card in each design, its writing frame, compared with the reference
+//      image kept with this test (v2-0072-cards-ayah-face.spec.ts-snapshots/).
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-ayah-face --project=mobile
 test.use({ serviceWorkers: 'block' })
 test.skip(({ isMobile }) => !isMobile, 'drawn on the phone project like the builder')
 test.describe.configure({ timeout: 1_800_000 })
 
-const STYLES = ['manuscript', 'paper', 'geometry'] as const
+const STYLES = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'] as const
 const QURAN = path.resolve(import.meta.dirname, '../../data/processed/quran.jsonl')
 // Ayat al-Kursi in source (أ) (worker/test/cards-illuminated-0072.test.ts).
 const KURSI =
@@ -90,7 +87,7 @@ async function marks(arg: { ayat: Ayah[]; styles: readonly string[]; shapes: str
   return { control, bad: bad.slice(0, 40), nbad: bad.length, left, lines, cards }
 }
 
-test('the marks over the Mushaf: the 6,236 ayat in the three designs, every line in Ver13, word for word (add-on 0072-add114 §3)', async ({ page }) => {
+test('the marks over the Mushaf: the 6,236 ayat in the ten designs, every line in Ver13, word for word (add-on 0072-add114 §3)', async ({ page }) => {
   test.skip(!fs.existsSync(QURAN), 'data/processed/quran.jsonl (source (أ)) is not in this tree')
   const ayat: Ayah[] = fs
     .readFileSync(QURAN, 'utf8')
@@ -118,29 +115,18 @@ test('the marks over the Mushaf: the 6,236 ayat in the three designs, every line
   expect(left.length).toBeLessThan(10)
 })
 
-test('Ayat al-Kursi as drawn, the three designs at the three sizes: Ver13, word for word, its lines 10 px apart (add-on 0072-add114 §3)', async ({ page }) => {
+test('Ayat al-Kursi as drawn, the ten designs at the three sizes: Ver13, word for word, its lines 10 px apart (add-on 0072-add114 §3)', async ({ page }) => {
   await page.goto('/?lang=ar&theme=light')
   const r = await page.evaluate(marks, { ayat: [{ s: 2, a: 255, text: KURSI }], styles: STYLES, shapes: ['post', 'story', 'square'], drawn: true, sample: KURSI.slice(0, 60) })
   expect(r.control).toEqual({ amiriApart: true, lackFound: true })
   expect(r.bad).toEqual([])
-  // No line of the ayah nearer than 10 px of ink to the line under it.
+  // The three first designs: no line of the ayah nearer than 10 px of ink to the line under it (the seven are measured
+  // so in v2-0072-cards-illuminated.spec.ts).
   const gaps = await page.evaluate(async (KURSI) => {
     const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
     const draw = await load('/src/v2/cards/draw.ts')
     type Log = { text: string; font: string; px: number; x: number; y: number; align: CanvasTextAlign; dir: 'rtl' | 'ltr'; baseline: CanvasTextBaseline }
-    // every line the cards write, card by card (a card is a canvas of its own), read from fillText itself
-    const g = { __cardsLog: undefined as Log[][] | undefined }
-    const raw = CanvasRenderingContext2D.prototype.fillText
-    const cards = new WeakMap<HTMLCanvasElement, Log[]>()
-    CanvasRenderingContext2D.prototype.fillText = function (this: CanvasRenderingContext2D, t: string, x: number, y: number, mw?: number) {
-      if (g.__cardsLog && this.canvas.width === 1080 && this.canvas.height >= 1080) {
-        let log = cards.get(this.canvas)
-        if (!log) cards.set(this.canvas, (log = [])), g.__cardsLog.push(log)
-        const px = parseFloat(/(\d+(?:\.\d+)?)px/.exec(this.font)?.[1] ?? '30')
-        log.push({ text: t, font: this.font, px, x, y, align: this.textAlign, dir: this.direction === 'ltr' ? 'ltr' : 'rtl', baseline: this.textBaseline })
-      }
-      return mw === undefined ? raw.call(this, t, x, y) : raw.call(this, t, x, y, mw)
-    }
+    const g = globalThis as unknown as { __cardsLog?: Log[][] }
     const deck = { title: 'الآية', lang: 'ar', dir: 'rtl', quoteNote: null, tone: 'ayah', fileBase: 'x', sections: [{ id: 'ayah', label: 'الآية', heading: 'الآية', blocks: [{ kind: 'ayah', text: KURSI, num: '٢٥٥', ref: 'سورة البقرة ✦ ٢٥٥', source: 'نص المصحف ✦ المصحف الإلكتروني' }] }] }
     await draw.loadFonts(deck)
     const ink = (e: Log) => {
@@ -192,7 +178,6 @@ test('Ayat al-Kursi as drawn, the three designs at the three sizes: Ver13, word 
         out.push({ form: `${style} ${shape}`, min })
         g.__cardsLog = undefined
       }
-    CanvasRenderingContext2D.prototype.fillText = raw
     return out
   }, KURSI)
   test.info().annotations.push({ type: 'gaps', description: JSON.stringify(gaps) })
@@ -212,9 +197,8 @@ test('against a return: Ayat al-Kursi’s first card in each design, its writing
         const at = pages.findIndex((p: { kind: string }) => p.kind === 'body')
         // the whole set drawn (a section's cards share one size), its first ayah card kept
         const card = (await draw.drawCards({ deck, shape: 'post', style, pages, corner: '{i} من {n}', appName: '«مسلم»', storeLine: '«مسلم» ✦ App Store', storeUrl: 'https://apps.apple.com/app/id6822315551', scanHint: '' }, 1))[at]
-        // the writing frame's box (cards-styles-0072's writingFrame for the three: inside the page's margins), at half size
-        const m = style === 'manuscript' ? 50.75 : style === 'paper' ? 40 : 30
-        const rs = [{ x0: m, x1: card.width - m, top: m, bottom: card.height - m }]
+        // the writing frame's box, at half size
+        const rs = draw.writingFrame(style, 'post').rects as { x0: number; x1: number; top: number; bottom: number }[]
         const x0 = Math.max(0, Math.min(...rs.map((r) => r.x0)))
         const x1 = Math.min(card.width, Math.max(...rs.map((r) => r.x1)))
         const y0 = Math.max(0, Math.min(...rs.map((r) => r.top)))

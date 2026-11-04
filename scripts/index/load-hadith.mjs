@@ -74,6 +74,12 @@ const kinds = { accepted: [], excluded: [], neither: [] }
 for (const r of base) kinds[kind(r)].push(r)
 const day = kinds.accepted.sort((a, b) => Number(a.id) - Number(b.id))
 const seq = new Map(day.map((r, i) => [r.id, i]))
+// Add-on 0072-add115 §1: the day never shows a hadith longer than one post of cards holds at the default size. Every
+// day hadith up to DAY_MAX_CHARS letters (with their marks) goes on 18 cards or fewer, with its cover and closing card,
+// in the builder's first design «المخطوطة» on the post (3:4), as web/e2e/v2-0072-cards-final.spec.ts measures; the
+// shortest over it measured 5,393. The worker gives such a seq's day to another (worker/src/hadith.ts daySeq).
+const DAY_MAX_CHARS = 5392
+const longSeq = day.filter((r) => String(r.hadeeth ?? '').length > DAY_MAX_CHARS).map((r) => seq.get(r.id))
 // «تأكد من فهمك» (reply 0033 §أ2): every row's questions, by the same roots.
 const { quizzes, stats: quizStats } = buildQuizzes(rows, rootOf)
 const quizOf = (r) => quizzes.get(`${r.id}|${r.lang}`) ?? null
@@ -155,6 +161,8 @@ fs.writeFileSync(
       roots: { accepted: ACCEPT, excluded: EXCLUDE },
       counts: { base: base.length, accepted: day.length, excluded: kinds.excluded.length, neither: kinds.neither.length },
       categories: acceptedCats,
+      max_chars: DAY_MAX_CHARS,
+      long_seq: longSeq,
     },
     null,
     1,

@@ -123,6 +123,25 @@
   color: var(--warn);
   font-size: 0.875rem;
 }
+.cd-warn p {
+  margin: 0;
+}
+/* Back to the sections one post holds (add-on 0072-add115 §1). */
+.cd-fit {
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--primary);
+  font: inherit;
+  font-weight: 600;
+}
+.cd-fit:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
 .cd-sections {
   margin: 12px 0 0;
   padding: 0;
@@ -189,11 +208,12 @@
   gap: 10px;
   margin-top: 14px;
 }
-/* The three designs, each with its cover small (add-on 0072-add39). */
+/* The designs, each with its cover small (add-on 0072-add39; the two illuminated ones, add-on 0072-add104 §1): three a row. */
 .cd-styles {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
+  /* the ten designs in two rows of five (add-on 0072-add107 §1) */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
 }
 .cd-style {
   display: flex;
@@ -201,14 +221,56 @@
   align-items: center;
   gap: 6px;
   min-height: 44px;
-  padding: 8px 6px 10px;
-  border-radius: 16px;
+  padding: 6px 4px 8px;
+  border-radius: 14px;
   border: 1px solid var(--border);
   background: var(--card);
   color: var(--text);
   font: inherit;
   font-size: 0.875rem;
   cursor: pointer;
+}
+/* The name under its cover: as many lines as it needs, never cut. */
+.cd-style-name {
+  font-size: 0.75rem;
+  line-height: 1.35;
+  text-align: center;
+  /* a long name in a Latin script broken where the language hyphenates it («Manu-script»), not at any letter */
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+/* The chosen design larger, under the choices. */
+.cd-chosen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 0;
+}
+.cd-chosen img,
+.cd-chosen-wait {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px;
+  background: var(--track);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+.cd-chosen img[data-shape='story'],
+.cd-chosen-wait[data-shape='story'] {
+  aspect-ratio: 9 / 16;
+  max-width: 160px;
+}
+.cd-chosen img[data-shape='square'],
+.cd-chosen-wait[data-shape='square'] {
+  aspect-ratio: 1 / 1;
+}
+.cd-chosen figcaption {
+  font-size: 0.875rem;
+  color: var(--text);
 }
 .cd-style[aria-checked='true'] {
   border: 2px solid var(--primary);
@@ -247,4 +309,36 @@
 }
 .cd-row[data-fits='false'] label {
   cursor: default;
+}
+
+/* The making's progress (add-on 0072-add90 §2): a thin gold bar that fills from the reading side, its percent, and
+   «إلغاء». The bar grows by transform only (no layout), within the motion limit of CLAUDE.md §11. */
+.cd-making {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+.cd-bar {
+  flex: 1 1 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line, #e6dcc6);
+  overflow: hidden;
+}
+.cd-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--gold, #c9a24a);
+  transform-origin: right;
+  transition: transform 180ms linear;
+}
+[dir='ltr'] .cd-bar-fill {
+  transform-origin: left;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cd-bar-fill {
+    transition: none;
+  }
 }

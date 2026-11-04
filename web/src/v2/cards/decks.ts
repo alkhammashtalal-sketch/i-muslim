@@ -34,9 +34,43 @@ function base(lang: string, title: string, fileBase: string, sections: Section[]
  *  Sahih International; none in Arabic. */
 export function meaningOf(p: Pick<Quote, 'meaning' | 'text_en'>, lang: string): Meaning | null {
   if (lang === 'ar') return null
-  if (p.meaning?.text) return { text: p.meaning.text, lang: p.meaning.lang, dir: dirOf(p.meaning.lang), by: p.meaning.translator }
+  if (p.meaning?.text) {
+    // Its footnote marks («[1]»): kept with the footnotes on a card after the ayah when the source gives them with the
+    // translation; else taken off the card, the footnotes staying in the reader (add-on 0072-add115 §3).
+    const notes = p.meaning.footnotes?.trim()
+    const marked = FOOTNOTE_MARK.test(p.meaning.text)
+    const text = marked && !notes ? p.meaning.text.replace(FOOTNOTE_BEFORE_STOP, '').replace(FOOTNOTE_MARKS, '') : p.meaning.text
+    return { text, lang: p.meaning.lang, dir: dirOf(p.meaning.lang), by: p.meaning.translator, ...(marked && notes ? { footnotes: notes } : {}) }
+  }
   if (p.text_en) return { text: p.text_en, lang: 'en', dir: 'ltr', by: 'Sahih International' }
   return null
+}
+
+/** A translation's footnote mark, «[1]», and every one of them with the space before it. */
+const FOOTNOTE_MARK = /\[\d+\]/
+const FOOTNOTE_MARKS = /\s*\[\d+\]/g
+/** A mark before a comma or a stop, with the spaces about it: «چاہے[1] ،» becomes «چاہے،». */
+const FOOTNOTE_BEFORE_STOP = /\s*\[\d+\]\s*(?=[،,.۔])/g
+
+/** The footnotes of an ayah's meaning, when it has them: their text as the source gives it, under «حواشي الترجمة», by
+ *  its translator (add-on 0072-add115 §3). */
+function footnotesOf(ayah: Block, lang: string): Block | null {
+  const m = ayah.kind === 'ayah' ? ayah.meaning : null
+  return m?.footnotes ? { kind: 'quote', text: m.footnotes, lang: m.lang, dir: m.dir, label: cardsStrings(lang).footnotes, source: m.by } : null
+}
+
+/** The ayah, and after it the footnotes of its meaning on their own card(s) (a quoted ayah among other texts). */
+function withFootnotes(ayah: Block, lang: string): Block[] {
+  const n = footnotesOf(ayah, lang)
+  return n ? [ayah, n] : [ayah]
+}
+
+/** The footnotes as a section of their own, right after the ayah's (the ayah's panel, «اسأل»): the ayah and its meaning
+ *  keep one post when the footnotes are long, and the person keeps or leaves the footnotes as any section. */
+function footnotesSection(ayah: Block, lang: string, id: string, tone: Section['tone']): Section[] {
+  const n = footnotesOf(ayah, lang)
+  const label = cardsStrings(lang).footnotes
+  return n ? [{ id, label, heading: label, blocks: [n], tone }] : []
 }
 
 /** The ayah's place in Arabic, as on its image: «سورة البقرة ✦ ٢٥٥». */
@@ -74,7 +108,7 @@ export function ayahDeck(p: PassageResponse, lang: string, extra: { katheer?: Ta
   if (!a || !ayah) return null
   const r = L(READING, lang)
   const ref = ayahRef(a.suraName, a.aya)
-  const sections: Section[] = [{ id: 'ayah', label: r.ayahHeading, heading: r.ayahHeading, blocks: [ayah], tone: 'ayah' }]
+  const sections: Section[] = [{ id: 'ayah', label: r.ayahHeading, heading: r.ayahHeading, blocks: [ayah], tone: 'ayah' }, ...footnotesSection(ayah, lang, 'footnotes', 'ayah')]
   const taf: [TafsirText | undefined | null, string, string][] = [
     [p.tafsir?.find((x) => x.key === 'muyassar'), 'muyassar', r.srcMuyassar],
     [p.tafsir?.find((x) => x.key === 'saadi'), 'saadi', r.srcSaadi],
@@ -116,6 +150,7 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
       blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${a.viaShamela}` : a.srcHadith })
     }
     sections.push({ id: `q${i}`, label, heading: label, blocks, tone: q.kind === 'ayah' ? 'ayah' : 'hadith' })
+    if (q.kind === 'ayah') sections.push(...footnotesSection(blocks[0], lang, `n${i}`, 'ayah'))
     if (q.kind === 'ayah' && q.tafsirExcerpt?.trim()) {
       const name = r.srcMuyassar
       sections.push({ id: `t${i}`, label: `${name}${sepOf(lang)}${label}`, heading: name, blocks: [{ kind: 'quote', text: q.tafsirExcerpt, lang: 'ar', dir: 'rtl', by: label, source: `${name}${sepOf(lang)}${r.srcKsu}` }], tone: 'ayah' })
@@ -141,7 +176,7 @@ export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: 
   const nd = L(NAME_DAY, lang)
   const e = d.entry
   const isEvidence = (x: Loaded) => (x.kind === 'ayah' ? x.id === e.ayah || x.id === e.meaningAyah : x.id === e.hadith)
-  const quoted = (x: Loaded, label?: string): Block[] => (x.kind === 'ayah' ? [ayahBlock(x.p, lang, label)].filter((b): b is Block => !!b) : hadithBlocks(x.h, lang, label))
+  const quoted = (x: Loaded, label?: string): Block[] => (x.kind === 'ayah' ? [ayahBlock(x.p, lang, label)].filter((b): b is Block => !!b).flatMap((b) => withFootnotes(b, lang)) : hadithBlocks(x.h, lang, label))
   const evLabel = (x: Loaded) => (x.kind === 'ayah' && x.id === e.meaningAyah && x.id !== e.ayah ? nd.meaningAyah : undefined)
   const quoteBlock = (q: ReturnType<typeof shownQuotes>[number]): Block => {
     const site = quoteSite(q.url)

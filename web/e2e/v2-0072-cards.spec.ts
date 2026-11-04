@@ -18,13 +18,15 @@ const SHOTS = process.env.CARDS_SHOTS ?? ''
 // its comparison shots in compare-b4/ beside the default's (CLAUDE.md §8: parts of an approved picture await Talal).
 const B4 = process.env.CARDS_B4 === '1'
 if (B4) test.beforeEach(async ({ page }) => page.addInitScript(() => ((window as { __cardsB4?: boolean }).__cardsB4 = true)))
-// Every size × design (nine) of a set, each drawn at full size, and with SHOTS saved: longer than the default minute.
-test.describe.configure({ timeout: SHOTS ? 600_000 : 180_000 })
+// Every size × design (thirty) of a set, each drawn at full size, and with SHOTS saved: longer than the default minute.
+test.describe.configure({ timeout: SHOTS ? 900_000 : 480_000 })
 const SIZE = { post: [1080, 1440], story: [1080, 1920], square: [1080, 1080] } as const
 const SHAPE_AR = { post: 'منشور ٣:٤', story: 'قصة', square: 'مربع' } as const
-const STYLE_AR = { manuscript: 'المخطوطة', paper: 'الورق', geometry: 'الهندسة' } as const
+const STYLE_AR = { manuscript: 'المخطوطة', paper: 'الورق', geometry: 'الهندسة', tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق', kufic: 'كوفي' } as const
 const SHAPE_EN = { post: 'Post 3:4', story: 'Story', square: 'Square' } as const
-const STYLE_EN = { manuscript: 'Manuscript', paper: 'Paper', geometry: 'Geometry' } as const
+const STYLE_EN = { manuscript: 'Manuscript', paper: 'Paper', geometry: 'Geometry', tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik', kufic: 'Kufic' } as const
+/** The ten designs (add-on 0072-add39, the two of add-on 0072-add104 §1, the five of add-ons 0072-add107 and 0072-add110). */
+const STYLES = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'] as const
 
 async function builder(page: Page) {
   const sheet = page.getByTestId('cards-sheet')
@@ -58,11 +60,11 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
   const styles = lang === 'ar' ? STYLE_AR : STYLE_EN
   for (const shape of B4 ? (['post'] as const) : (['post', 'story', 'square'] as const)) {
     await sheet.getByRole('tab', { name: shapes[shape], exact: true }).click()
-    for (const style of B4 ? (['manuscript'] as const) : (['manuscript', 'paper', 'geometry'] as const)) {
+    for (const style of B4 ? (['manuscript'] as const) : STYLES) {
       await sheet.getByRole('radio', { name: styles[style], exact: true }).click()
       await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveAttribute('aria-checked', 'true')
       // Each design's choice shows its cover.
-      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(3)
+      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(STYLES.length)
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)
       await expect(strip).toHaveAttribute('data-style', style)
@@ -77,9 +79,13 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       }
       await expect(page.getByTestId('cards-over')).toHaveCount(0)
       await expect(strip.locator('img')).toHaveCount(n)
-      // Drawn at the base size, except a card one text has alone (an ayah, one sentence or clause): never squeezed to fit more.
+      // Drawn at the base size, except where a card one text has alone (an ayah, one sentence or clause) needs it smaller:
+      // never squeezed to fit more; and the other cards of its section at that one size (add-on 0072-add115 §2). On the
+      // gold leaf a section may be drawn a step smaller still, so its block has a place clear of the leaf's dark specks.
       const scaled = await strip.locator('img').evaluateAll((xs) => xs.map((x) => [Number(x.getAttribute('data-scale')), x.getAttribute('data-single')] as const))
-      for (const [k, one] of scaled) if (k < 1) expect(one, `a card drawn at ${k} carries more than one text`).toBe('true')
+      if (style !== 'goldleaf')
+        for (const [k] of scaled) if (k < 1) expect(scaled.some(([k2, one]) => one === 'true' && k2 === k), `${style} ${shape}: a card drawn at ${k} with no card one text has alone at that size`).toBe(true)
+      for (const [k] of scaled) expect(k, `${style} ${shape}`).toBeGreaterThanOrEqual(0.6)
       if (!SHOTS) continue
       const { files } = await saveAll(page, shape)
       const dir = path.join(SHOTS, B4 ? `${base}-b4` : base)
@@ -158,7 +164,7 @@ test.describe('the ayah and its tafsir', () => {
       await sheet.locator('.cd-row[data-section="saadi"] input').uncheck()
       await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
       const { n, names } = await saveAll(page, 'square')
-      expect(names[0]).toMatch(/^muslim-cards-2-255-square-geometry-01\.png$/)
+      expect(names[0]).toMatch(/^muslim-cards-2-255-square-kufic-01\.png$/)
       expect(names).toHaveLength(n)
     })
   }
@@ -317,7 +323,7 @@ test.describe('the longest texts, in the real faces', () => {
       await draw.loadFonts(deck as never)
       const out: { form: string; cards: number; left: string[]; bad: string[] }[] = []
       for (const shape of ['post', 'story', 'square'] as const)
-        for (const style of ['manuscript', 'paper', 'geometry'] as const) {
+        for (const style of ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'] as const) {
           const m = draw.measureFor(deck as never, shape, style)
           const pages = model.layoutDeck(sections as never, m)
           const cs = await draw.drawCards({ deck: deck as never, shape, style, pages, corner: '{i} من {n}', appName: '«مسلم»', storeLine: '«مسلم» ✦ App Store', storeUrl: 'https://apps.apple.com/app/id6822315551', scanHint: '' }, 0.2)
@@ -361,5 +367,54 @@ test.describe('the longest texts, in the real faces', () => {
       const fits = await page.getByTestId('cards-preview').locator('img').evaluateAll((xs) => xs.map((x) => x.getAttribute('data-fits')))
       expect(fits.every((f) => f === 'true')).toBe(true)
     }
+  })
+})
+
+test.describe('making the files (add-on 0072-add90 §2)', () => {
+  const open = async (page: Page) => {
+    const c = salaf.cards[0]
+    await page.goto(`/today/salaf/${c.n}/share?lang=ar&theme=light`)
+    await expect(page.getByTestId('salaf-share-image')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await page.getByTestId('salaf-cards').click()
+    return builder(page)
+  }
+
+  test('a real bar while the files are made: it only grows, ends at 100 %, and the sheet still takes a touch', async ({ page }) => {
+    await open(page)
+    // Every value the bar takes, read from the page itself as it changes.
+    await page.evaluate(() => {
+      const w = window as unknown as { __made: number[] }
+      w.__made = []
+      new MutationObserver(() => {
+        const b = document.querySelector('[data-testid="cards-making"] [role="progressbar"]')
+        if (b) w.__made.push(Number(b.getAttribute('aria-valuenow')))
+      }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-valuenow'] })
+    })
+    const got: Download[] = []
+    page.on('download', (d) => void got.push(d))
+    await page.getByTestId('cards-save').click()
+    await expect(page.getByTestId('cards-making')).toBeVisible()
+    await expect(page.getByTestId('cards-making').getByRole('progressbar')).toHaveAttribute('aria-label', /^تُصنع الملفات: /)
+    // The sheet stays alive: a touch on a section's row is taken while the bar runs.
+    await page.locator('.cd-row').first().hover()
+    await expect.poll(() => got.length, { timeout: 30_000 }).toBe(3)
+    await expect(page.getByTestId('cards-making')).toHaveCount(0)
+    const made = await page.evaluate(() => (window as unknown as { __made: number[] }).__made)
+    expect(made.length).toBeGreaterThan(3)
+    for (let i = 1; i < made.length; i++) expect(made[i]).toBeGreaterThanOrEqual(made[i - 1])
+    expect(made.at(-1)).toBe(100)
+  })
+
+  test('«إلغاء» stops it: no file, and the buttons come back', async ({ page }) => {
+    await open(page)
+    const got: Download[] = []
+    page.on('download', (d) => void got.push(d))
+    await page.getByTestId('cards-save').click()
+    await page.getByTestId('cards-cancel').click()
+    await expect(page.getByTestId('cards-making')).toHaveCount(0)
+    await expect(page.getByTestId('cards-save')).toBeEnabled()
+    await page.waitForTimeout(1500)
+    expect(got.length).toBe(0)
   })
 })

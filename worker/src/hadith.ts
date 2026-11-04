@@ -131,12 +131,28 @@ export async function getHadith(env: Env, id: string, lang: string): Promise<{ a
 /** The day's index from the Riyadh date (days since 1970-01-01), so everyone sees the same hadith on the same day. */
 export const dayIndex = (now = Date.now()) => Math.floor(Date.parse(`${riyadhDay(now)}T00:00:00Z`) / 86_400_000)
 
+/** The seqs of the day's hadiths longer than one post of cards holds at the default size (add-on 0072-add115 §1: more
+ *  than `max_chars` letters; every day hadith up to it goes on 18 cards with its cover and closing card in the builder's
+ *  first design «المخطوطة» on the post; scripts/index/load-hadith.mjs lists them, web/e2e/v2-0072-cards-final.spec.ts
+ *  measures). */
+const LONG_SEQ = new Set<number>((dayConfig as { long_seq?: number[] }).long_seq ?? [])
+
+/** The day's seq: the Riyadh day index modulo N; a hadith too long for one post of cards gives its day to another,
+ *  half the cycle on (the next that fits), so no two days running show the same one and every other day keeps its own. */
+export function daySeq(now = Date.now(), n = Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)): number {
+  let seq = dayIndex(now) % n
+  if (!LONG_SEQ.has(seq)) return seq
+  seq = (seq + Math.floor(n / 2)) % n
+  for (let k = 0; k < n && LONG_SEQ.has(seq); k++) seq = (seq + 1) % n
+  return seq
+}
+
 /** The hadith of the day: tier 1 (agreed upon, or narrated by al-Bukhari or Muslim, and sahih) from the chapters of
- *  creed or virtues and manners (reply 0031-add16 §1), by seq. */
+ *  creed or virtues and manners (reply 0031-add16 §1), by seq; never one longer than one post of cards (daySeq). */
 export async function hadithOfDay(env: Env, lang: string, now = Date.now()): Promise<{ ar: Hadith; tr?: Hadith } | null> {
   const n = Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)
   if (!n) return null
-  const seq = dayIndex(now) % n
+  const seq = daySeq(now, n)
   const row = await env.DB.prepare(`SELECT * FROM hadiths WHERE lang = 'ar' AND tier = '1' AND seq = ?`).bind(seq).first<Row>()
   // The card takes a grade of exactly «صحيح» (no partial or multiple grade), never a mawquf report (reply 0031-add14
   // §2), and only a hadith under root 3 or 5 (reply 0031-add16 §1). The loader numbers only such rows; this check holds
