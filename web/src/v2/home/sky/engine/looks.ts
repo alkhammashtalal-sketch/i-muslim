@@ -13,7 +13,7 @@ import type { Look } from './draw'
 export type Direction = 1 | 2 | 3
 /** The look the app draws until Talal chooses one of the three (relay/w1/0072-review-queue/sky-0072/pro-directions/):
  *  «لازورد», the nearest to the approved r3 mockups. */
-export const SKY_DIRECTION: Direction = 2
+export const SKY_DIRECTION: Direction = 2 // Talal's choice, 4 November 14:50 (add-on 0072-add140)
 export type SceneLook = {
   look: Look
   page: [number, string][]
@@ -25,6 +25,16 @@ export type SceneLook = {
   ring: { stroke: string; thin: string; qibla: string; label: string; labelShadow: string }
   /** the header's brand and the status bar over the scene */
   ink: 'light' | 'dark'
+  /** soft golden light between the clouds around the instrument, as faint rays (add-on 0072-add140 §2) */
+  rays?: { alpha: number; rgb: [number, number, number] }
+  /** the hour's sky photographed (Poly Haven, web/public/sky/sky-<name>.webp) behind the clouds, and its strength */
+  photo?: { name: 'fajr' | 'day' | 'maghrib' | 'cloudy'; alpha: number; tint?: [number, number, number, number] }
+  /** fine astronomical marks on the window by day (the plate's tropics and ecliptic, or the altitude circles) */
+  marks?: string | null
+  /** the band behind the compass's names, so each reads at 4.5:1 against every pixel of its box */
+  band?: string
+  /** the hanging chain (add-on 0072-add140 §1), for option 2 only, off until Talal decides */
+  chain?: boolean
 }
 
 const night1: SceneLook = {
@@ -87,7 +97,8 @@ const night3: SceneLook = {
   ink: 'light',
 }
 
-/** The other times from a direction's night: the same character, the light of the hour. */
+/** The other times from a direction's night: the same character, the light of the hour (directions 1 and 3, kept as
+ *  the review drew them). */
 function times(n: SceneLook): Record<SkyTime, SceneLook> {
   const fajr: SceneLook = {
     ...n,
@@ -100,7 +111,6 @@ function times(n: SceneLook): Record<SkyTime, SceneLook> {
   const day: SceneLook = {
     ...n,
     look: { ...n.look, sky: ['#3f78c0', '#a9c8ea'], mw: { ...n.look.mw, alpha: 0 }, star: { ...n.look.star, maglim: -2, alpha: 0 }, lines: null, horizon: 'rgba(120,92,40,0.45)', below: 0.75, moon: { ...n.look.moon, halo: 0.2, alpha: 0.6, earthshine: 0 } },
-    // lighter at the top than the r3 morning (#4f86c8), so the dark «مسلم» reads at 4.5:1 or more
     page: [[0, '#a3c4ea'], [0.32, '#b6d0ee'], [0.56, '#cfe0f2'], [1, '#eef1f2']],
     glow: 'rgba(255,255,255,0.12)',
     mwRes: 1,
@@ -119,4 +129,51 @@ function times(n: SceneLook): Record<SkyTime, SceneLook> {
   }
   return { night: n, fajr, day, maghrib }
 }
-export const LOOKS: Record<Direction, Record<SkyTime, SceneLook>> = { 1: times(night1), 2: times(night2), 3: times(night3) }
+
+// ---- «لازورد», Talal's choice (add-on 0072-add140): the night of direction-2.png, and its three other hours
+const NIGHT_BAND = 'rgba(9,22,64,0.9)'
+const L2 = {
+  night: { ...night2, rays: { alpha: 0.1, rgb: [236, 196, 112] }, band: NIGHT_BAND } as SceneLook,
+  // Fajr: rose and a little gold (§4); the stars fading, the dawn's glow toward the Sun under the horizon
+  fajr: {
+    ...night2,
+    look: { ...night2.look, sky: ['#41558f', '#202d66'], mw: { ...night2.look.mw, alpha: 0.12 }, star: { ...night2.look.star, maglim: 3.0, alpha: 0.85 }, lines: 'rgba(236,200,120,0.16)', moon: { ...night2.look.moon, halo: 0.8 } },
+    page: [[0, '#1d2a66'], [0.3, '#3b4380'], [0.5, '#7c6a98'], [0.62, '#c08f9c'], [0.72, '#2c3770'], [1, '#1f2a5c']],
+    glow: 'rgba(240,190,170,0.22)',
+    sun: { disc: 1, glow: 1, glowRgb: [246, 186, 150] },
+    clouds: { alpha: 0.9, far: 0.85, near: 0.8, tint: [246, 200, 196, 0.34] },
+    rays: { alpha: 0.12, rgb: [246, 206, 150] },
+    photo: { name: 'fajr', alpha: 0.72 },
+    band: 'rgba(22,32,84,0.9)',
+  } as SceneLook,
+  // Day: a clear blue, the Sun a soft disc with faint rays, the Moon pale white when it is up, fine marks (§4)
+  day: {
+    ...night2,
+    look: { ...night2.look, sky: ['#3f7fcf', '#a8cbef'], mw: { ...night2.look.mw, alpha: 0 }, star: { ...night2.look.star, maglim: -2, alpha: 0 }, lines: null, horizon: 'rgba(120,92,40,0.5)', below: 0.8, moon: { ...night2.look.moon, halo: 0.15, haloRgb: [255, 255, 255], tint: [1.12, 1.12, 1.16], alpha: 0.62, earthshine: 0 }, reteTint: [255, 226, 160, 0.08] },
+    page: [[0, '#a3c4ea'], [0.32, '#b4cfee'], [0.56, '#cfe0f2'], [1, '#e9eff5']],
+    glow: 'rgba(255,248,226,0.2)',
+    mwRes: 1,
+    sun: { disc: 1, glow: 0.7, glowRgb: [255, 244, 210] },
+    clouds: { alpha: 0.95, far: 0.9, near: 0.85, tint: undefined },
+    rete: { ...night2.rete, shadow: 0.32 },
+    ring: { stroke: 'rgba(140,106,40,0.95)', thin: 'rgba(140,106,40,0.7)', qibla: '#7c5d1e', label: '#5e4514', labelShadow: 'rgba(238,244,250,0.95)' },
+    ink: 'dark',
+    rays: { alpha: 0.1, rgb: [255, 236, 180] },
+    photo: { name: 'day', alpha: 0.62 },
+    marks: 'rgba(150,112,40,0.38)',
+    band: 'rgba(246,248,252,0.92)',
+  } as SceneLook,
+  // Maghrib: red and amber (§4); the band of the sunset toward the west, the first bright stars
+  maghrib: {
+    ...night2,
+    look: { ...night2.look, sky: ['#43407e', '#22205a'], mw: { ...night2.look.mw, alpha: 0.08 }, star: { ...night2.look.star, maglim: 2.4, alpha: 0.85 }, lines: 'rgba(236,200,120,0.14)', moon: { ...night2.look.moon, halo: 0.8 } },
+    page: [[0, '#1e1c52'], [0.3, '#3e2f6a'], [0.5, '#874a62'], [0.62, '#c8664c'], [0.72, '#3a2c60'], [1, '#221f52']],
+    glow: 'rgba(240,150,96,0.24)',
+    sun: { disc: 1, glow: 1, glowRgb: [246, 128, 80] },
+    clouds: { alpha: 0.9, far: 0.85, near: 0.8, tint: [246, 156, 110, 0.36] },
+    rays: { alpha: 0.13, rgb: [248, 176, 104] },
+    photo: { name: 'maghrib', alpha: 0.7, tint: [232, 120, 80, 0.22] },
+    band: 'rgba(40,26,76,0.9)',
+  } as SceneLook,
+}
+export const LOOKS: Record<Direction, Record<SkyTime, SceneLook>> = { 1: times(night1), 2: L2, 3: times(night3) }

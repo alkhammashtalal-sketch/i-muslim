@@ -294,7 +294,7 @@ describe('the app side', () => {
     }
   })
   it('the CSP lets the QF audio host play and download, the same on the static files and the API', () => {
-    expect(read('web/public/_headers')).toContain("media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com; connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com;")
+    expect(read('web/public/_headers')).toContain("media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com; connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://api.open-meteo.com;")
     for (const o of (config as ExtrasConfig).audioOrigins) expect(read('worker/src/security.ts')).toContain(o)
   })
   it('the QCF fonts are out of git, out of the precache, and in the phone apps only with QCF_IN_APP=1', () => {

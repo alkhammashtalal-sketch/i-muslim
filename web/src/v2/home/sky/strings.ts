@@ -21,6 +21,10 @@ export type SkyText = {
   /** {n}: the lit share in percent */
   lit: string
   star: string
+  /** a star with no name of its own in the reader's language: {c} its constellation */
+  starIn: string
+  /** the link under a card to the full credits */
+  allSources: string
   iauName: string
   arName: string
   magnitude: string
@@ -37,6 +41,8 @@ export type SkyText = {
   points: { n: string; s: string; e: string; w: string; q: string }
   /** when no city is chosen: the sky drawn for Makkah */
   standIn: string
+  /** the temperature beside the time line (one of Talal's two versions): {n} degrees */
+  temperature: string
   failed: string
 }
 
@@ -53,6 +59,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'محاق', waxingCrescent: 'هلال أول الشهر', firstQuarter: 'التربيع الأول', waxingGibbous: 'أحدب متزايد', full: 'بدر', waningGibbous: 'أحدب متناقص', lastQuarter: 'التربيع الأخير', waningCrescent: 'هلال آخر الشهر' },
     lit: 'مضيء {n}٪',
     star: 'نجم',
+    starIn: 'نجم في كوكبة {c}',
+    allSources: 'المصادر والشكر',
     iauName: 'الاسم الدولي',
     arName: 'الاسم العربي',
     magnitude: 'القدر الظاهري',
@@ -66,6 +74,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'إغلاق',
     points: { n: 'شمال', s: 'جنوب', e: 'شرق', w: 'غرب', q: 'القبلة' },
     standIn: 'السماء محسوبة لمكة المكرمة حتى تختار مدينتك.',
+    temperature: '{n}°',
     failed: 'تعذّر عرض السماء الآن، فعُرض الأصلي.',
   },
   en: {
@@ -80,6 +89,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'New moon', waxingCrescent: 'Waxing crescent', firstQuarter: 'First quarter', waxingGibbous: 'Waxing gibbous', full: 'Full moon', waningGibbous: 'Waning gibbous', lastQuarter: 'Last quarter', waningCrescent: 'Waning crescent' },
     lit: '{n}% lit',
     star: 'Star',
+    starIn: 'A star in {c}',
+    allSources: 'Sources and thanks',
     iauName: 'IAU name',
     arName: 'Arabic name',
     magnitude: 'Apparent magnitude',
@@ -93,6 +104,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Close',
     points: { n: 'North', s: 'South', e: 'East', w: 'West', q: 'Qibla' },
     standIn: 'The sky is computed for Makkah until you choose your city.',
+    temperature: '{n}°',
     failed: 'The sky could not be shown right now, so the original is shown.',
   },
   ur: {
@@ -107,6 +119,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'نیا چاند', waxingCrescent: 'بڑھتا ہلال', firstQuarter: 'پہلی چوتھائی', waxingGibbous: 'بڑھتا محدب', full: 'پورا چاند', waningGibbous: 'گھٹتا محدب', lastQuarter: 'آخری چوتھائی', waningCrescent: 'گھٹتا ہلال' },
     lit: '{n}٪ روشن',
     star: 'ستارہ',
+    starIn: '{c} میں ایک ستارہ',
+    allSources: 'ماخذ اور شکریہ',
     iauName: 'بین الاقوامی نام',
     arName: 'عربی نام',
     magnitude: 'ظاہری قدر',
@@ -120,6 +134,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'بند کریں',
     points: { n: 'شمال', s: 'جنوب', e: 'مشرق', w: 'مغرب', q: 'قبلہ' },
     standIn: 'جب تک آپ اپنا شہر نہ چنیں، آسمان مکہ مکرمہ کے لیے ہے۔',
+    temperature: '{n}°',
     failed: 'آسمان ابھی نہیں دکھایا جا سکا، اس لیے اصل دکھایا گیا۔',
   },
   id: {
@@ -134,6 +149,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'Bulan baru', waxingCrescent: 'Sabit awal', firstQuarter: 'Kuartal pertama', waxingGibbous: 'Cembung awal', full: 'Purnama', waningGibbous: 'Cembung akhir', lastQuarter: 'Kuartal akhir', waningCrescent: 'Sabit akhir' },
     lit: '{n}% bercahaya',
     star: 'Bintang',
+    starIn: 'Sebuah bintang di {c}',
+    allSources: 'Sumber dan terima kasih',
     iauName: 'Nama IAU',
     arName: 'Nama Arab',
     magnitude: 'Magnitudo tampak',
@@ -147,6 +164,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Tutup',
     points: { n: 'Utara', s: 'Selatan', e: 'Timur', w: 'Barat', q: 'Kiblat' },
     standIn: 'Langit dihitung untuk Makkah sampai Anda memilih kota.',
+    temperature: '{n}°',
     failed: 'Langit tidak dapat ditampilkan sekarang, jadi tampilan asli yang ditampilkan.',
   },
   ms: {
@@ -161,6 +179,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'Anak bulan', waxingCrescent: 'Sabit awal', firstQuarter: 'Suku pertama', waxingGibbous: 'Hampir purnama', full: 'Purnama', waningGibbous: 'Selepas purnama', lastQuarter: 'Suku akhir', waningCrescent: 'Sabit akhir' },
     lit: '{n}% bercahaya',
     star: 'Bintang',
+    starIn: 'Sebutir bintang dalam {c}',
+    allSources: 'Sumber dan penghargaan',
     iauName: 'Nama IAU',
     arName: 'Nama Arab',
     magnitude: 'Magnitud ketara',
@@ -174,6 +194,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Tutup',
     points: { n: 'Utara', s: 'Selatan', e: 'Timur', w: 'Barat', q: 'Kiblat' },
     standIn: 'Langit dikira untuk Makkah sehingga anda memilih bandar.',
+    temperature: '{n}°',
     failed: 'Langit tidak dapat dipaparkan sekarang, jadi rupa asal dipaparkan.',
   },
   tr: {
@@ -188,6 +209,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'Yeni ay', waxingCrescent: 'Büyüyen hilal', firstQuarter: 'İlk dördün', waxingGibbous: 'Büyüyen şişkin ay', full: 'Dolunay', waningGibbous: 'Küçülen şişkin ay', lastQuarter: 'Son dördün', waningCrescent: 'Küçülen hilal' },
     lit: '%{n} aydınlık',
     star: 'Yıldız',
+    starIn: '{c} takımyıldızında bir yıldız',
+    allSources: 'Kaynaklar ve teşekkür',
     iauName: 'IAU adı',
     arName: 'Arapça adı',
     magnitude: 'Görünür parlaklık',
@@ -201,6 +224,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Kapat',
     points: { n: 'Kuzey', s: 'Güney', e: 'Doğu', w: 'Batı', q: 'Kıble' },
     standIn: 'Şehrinizi seçene kadar gökyüzü Mekke için hesaplanır.',
+    temperature: '{n}°',
     failed: 'Gökyüzü şu anda gösterilemedi, bu yüzden orijinal gösterildi.',
   },
   fr: {
@@ -215,6 +239,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'Nouvelle lune', waxingCrescent: 'Premier croissant', firstQuarter: 'Premier quartier', waxingGibbous: 'Lune gibbeuse croissante', full: 'Pleine lune', waningGibbous: 'Lune gibbeuse décroissante', lastQuarter: 'Dernier quartier', waningCrescent: 'Dernier croissant' },
     lit: 'éclairée à {n} %',
     star: 'Étoile',
+    starIn: 'Une étoile de {c}',
+    allSources: 'Sources et remerciements',
     iauName: 'Nom UAI',
     arName: 'Nom arabe',
     magnitude: 'Magnitude apparente',
@@ -228,6 +254,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Fermer',
     points: { n: 'Nord', s: 'Sud', e: 'Est', w: 'Ouest', q: 'Qibla' },
     standIn: 'Le ciel est calculé pour La Mecque jusqu’au choix de votre ville.',
+    temperature: '{n} °',
     failed: 'Le ciel n’a pas pu être affiché, l’original est donc affiché.',
   },
   es: {
@@ -242,6 +269,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'Luna nueva', waxingCrescent: 'Creciente', firstQuarter: 'Cuarto creciente', waxingGibbous: 'Gibosa creciente', full: 'Luna llena', waningGibbous: 'Gibosa menguante', lastQuarter: 'Cuarto menguante', waningCrescent: 'Menguante' },
     lit: '{n} % iluminada',
     star: 'Estrella',
+    starIn: 'Una estrella de {c}',
+    allSources: 'Fuentes y agradecimientos',
     iauName: 'Nombre de la UAI',
     arName: 'Nombre árabe',
     magnitude: 'Magnitud aparente',
@@ -255,6 +284,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'Cerrar',
     points: { n: 'Norte', s: 'Sur', e: 'Este', w: 'Oeste', q: 'Alquibla' },
     standIn: 'El cielo se calcula para La Meca hasta que elijas tu ciudad.',
+    temperature: '{n} °',
     failed: 'El cielo no se pudo mostrar ahora, así que se muestra el original.',
   },
   bn: {
@@ -269,6 +299,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'অমাবস্যা', waxingCrescent: 'বর্ধমান বাঁকা চাঁদ', firstQuarter: 'প্রথম চতুর্থাংশ', waxingGibbous: 'বর্ধমান কুঁজো চাঁদ', full: 'পূর্ণিমা', waningGibbous: 'ক্ষীয়মাণ কুঁজো চাঁদ', lastQuarter: 'শেষ চতুর্থাংশ', waningCrescent: 'ক্ষীয়মাণ বাঁকা চাঁদ' },
     lit: '{n}% আলোকিত',
     star: 'তারা',
+    starIn: '{c}-এর একটি তারা',
+    allSources: 'উৎস ও কৃতজ্ঞতা',
     iauName: 'আইএইউ নাম',
     arName: 'আরবি নাম',
     magnitude: 'আপাত উজ্জ্বলতা',
@@ -282,6 +314,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'বন্ধ',
     points: { n: 'উত্তর', s: 'দক্ষিণ', e: 'পূর্ব', w: 'পশ্চিম', q: 'কিবলা' },
     standIn: 'আপনি শহর বাছাই না করা পর্যন্ত আকাশ মক্কার জন্য হিসাব করা।',
+    temperature: '{n}°',
     failed: 'এখন আকাশ দেখানো গেল না, তাই মূল রূপ দেখানো হলো।',
   },
   hi: {
@@ -296,6 +329,8 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     phases: { new: 'अमावस्या', waxingCrescent: 'बढ़ता अर्धचंद्र', firstQuarter: 'प्रथम चतुर्थांश', waxingGibbous: 'बढ़ता उत्तल चाँद', full: 'पूर्णिमा', waningGibbous: 'घटता उत्तल चाँद', lastQuarter: 'अंतिम चतुर्थांश', waningCrescent: 'घटता अर्धचंद्र' },
     lit: '{n}% प्रकाशित',
     star: 'तारा',
+    starIn: '{c} का एक तारा',
+    allSources: 'स्रोत और आभार',
     iauName: 'आईएयू नाम',
     arName: 'अरबी नाम',
     magnitude: 'आभासी कांतिमान',
@@ -309,6 +344,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     close: 'बंद करें',
     points: { n: 'उत्तर', s: 'दक्षिण', e: 'पूर्व', w: 'पश्चिम', q: 'क़िबला' },
     standIn: 'जब तक आप शहर न चुनें, आकाश मक्का के लिए गणना किया गया है।',
+    temperature: '{n}°',
     failed: 'आकाश अभी नहीं दिखाया जा सका, इसलिए मूल दिखाया गया।',
   },
 }

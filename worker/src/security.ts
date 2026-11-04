@@ -13,7 +13,7 @@ const CSP = [
   // blob: the downloaded sura in the browser, played from its Cache Storage copy (reply 0056 أ).
   "media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com",
   // And downloaded on the user's press, to play with no connection (reply 0056 أ; web/src/quran/downloads.ts).
-  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com",
+  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://api.open-meteo.com",
   "manifest-src 'self'",
   "worker-src 'self'",
   "object-src 'none'",

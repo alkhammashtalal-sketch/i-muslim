@@ -12,6 +12,11 @@ import { attachGestures, type Zoom } from './gestures'
 import { moonCard, starCard, starLabel, type Card } from './info'
 import { SKY_TEXT } from './strings'
 import { SkyCard } from './SkyCard'
+import { openToday } from '../../daily/Screen'
+import { SOURCES_PATH } from '../../sources/place'
+
+/** «المصادر والشكر», where the full credits live (with their Latin names and licences). */
+const toSources = () => openToday(SOURCES_PATH)
 
 type Props = { data: SkyBundle; deep: Catalog | null; time: SkyTime; place: LatLng & { timeZone: string }; lang: Lang; offset: number; onClose: () => void }
 
@@ -143,7 +148,7 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
       <div ref={inner} className="sky-viewer-inner" style={{ transformOrigin: `${CX}px ${CY}px`, clipPath: `circle(${R}px at ${CX}px ${CY}px)`, WebkitClipPath: `circle(${R}px at ${CX}px ${CY}px)` }} aria-hidden="true">
         <canvas ref={cv} />
       </div>
-      <div className="sky-cardinals is-viewer" aria-hidden="true" style={{ ['--lc' as string]: L.ring.label, ['--ls' as string]: L.ring.labelShadow }}>
+      <div className="sky-cardinals is-viewer" aria-hidden="true" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }}>
         {pts.map(([s, x, y]) => (
           <span key={s} style={{ left: x, top: y }}>
             {s}
@@ -158,7 +163,7 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
           </button>
         </div>
       )}
-      {card && <SkyCard card={card} close={t.close} source={t.source} onClose={() => setCard(null)} />}
+      {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
     </div>,
     document.body,
   )

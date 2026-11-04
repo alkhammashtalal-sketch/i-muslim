@@ -30,26 +30,31 @@ const json = async <T,>(p: string): Promise<T> => {
   if (!r.ok) throw new Error(`sky ${p}: ${r.status}`)
   return (await r.json()) as T
 }
-async function image(p: string): Promise<HTMLImageElement> {
+/** An image decoded straight from its bytes (createImageBitmap): no blob: URL, which the app's CSP (img-src 'self'
+ *  data:) would refuse in the native apps. */
+type Bitmap = CanvasImageSource & { width: number; height: number }
+async function image(p: string): Promise<Bitmap> {
   const r = await get(p)
   if (!r.ok) throw new Error(`sky ${p}: ${r.status}`)
-  const url = URL.createObjectURL(await r.blob())
+  const blob = await r.blob()
+  if (typeof createImageBitmap === 'function') return createImageBitmap(blob)
+  // no createImageBitmap: the file by its own same-origin URL (allowed by img-src 'self')
   const im = new Image()
-  im.decoding = 'async'
   await new Promise<void>((ok, no) => {
     im.onload = () => ok()
     im.onerror = () => no(new Error(`sky ${p}: decode`))
-    im.src = url
+    im.src = SKY_BASE + p
   })
   return im
 }
-function pixels(im: HTMLImageElement): Pixels {
+function pixels(im: Bitmap): Pixels {
   const c = document.createElement('canvas')
-  c.width = im.naturalWidth; c.height = im.naturalHeight
+  c.width = im.width; c.height = im.height
   const g = c.getContext('2d', { willReadFrequently: true })!
   g.drawImage(im, 0, 0)
   const d = g.getImageData(0, 0, c.width, c.height)
   c.width = c.height = 0 // release the canvas's own buffer
+  ;(im as ImageBitmap).close?.()
   return { w: d.width, h: d.height, data: d.data }
 }
 type Columns = { cons: string[]; hip: number[]; ra: number[]; de: number[]; mag: number[]; bv: (number | null)[]; con: number[]; dist: number[] }
@@ -71,9 +76,9 @@ export function loadSky(): Promise<SkyBundle> {
       json<Names>('names.json'),
       json<Record<'khalil' | 'maghribi', ReteCal & { rimOuter: number }>>('rete-calibration.json'),
       json<SkyData['ring']>('zaman-ring.json'),
-      ...['milkyway', 'moon-lroc', 'zaman-ring', 'rete-khalil', 'rete-maghribi', 'cloud-kl-night', 'cloud-rg-night', 'cloud-kl-day', 'cloud-rg-day'].map((n) => image(`${n}.webp`)),
+      ...['milkyway', 'moon-lroc', 'zaman-ring', 'rete-khalil', 'rete-maghribi', 'cloud-kl-night', 'cloud-rg-night', 'cloud-kl-day', 'cloud-rg-day', 'sky-fajr', 'sky-day', 'sky-maghrib', 'sky-cloudy'].map((n) => image(`${n}.webp`)),
     ])
-    const [mw, moon, zr, rk, rm, kln, rgn, kld, rgd] = ims
+    const [mw, moon, zr, rk, rm, kln, rgn, kld, rgd, sf, sd, sm, sc] = ims
     const khalil = cal.khalil, maghribi = cal.maghribi
     if (!khalil.rimOuter) khalil.rimOuter = khalil.rcap
     return {
@@ -84,7 +89,7 @@ export function loadSky(): Promise<SkyBundle> {
       srcStars: stars.source,
       mw: pixels(mw),
       moonTex: pixels(moon),
-      img: { 'zaman-ring': zr, 'rete-khalil': rk, 'rete-maghribi': rm, 'cloud-kl-night': kln, 'cloud-rg-night': rgn, 'cloud-kl-day': kld, 'cloud-rg-day': rgd },
+      img: { 'zaman-ring': zr, 'rete-khalil': rk, 'rete-maghribi': rm, 'cloud-kl-night': kln, 'cloud-rg-night': rgn, 'cloud-kl-day': kld, 'cloud-rg-day': rgd, 'sky-fajr': sf, 'sky-day': sd, 'sky-maghrib': sm, 'sky-cloudy': sc },
       cal: { khalil, maghribi },
       ring,
     }

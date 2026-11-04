@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react'
 import type { Card } from './info'
 
-export function SkyCard({ card, close, source, onClose }: { card: Card; close: string; source: string; onClose: () => void }) {
+export function SkyCard({ card, close, source, allSources, onSources, onClose }: { card: Card; close: string; source: string; allSources: string; onSources: () => void; onClose: () => void }) {
   const btn = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     btn.current?.focus({ preventScroll: true })
@@ -30,7 +30,7 @@ export function SkyCard({ card, close, source, onClose }: { card: Card; close: s
       ))}
       {card.foot && (
         <p className="sky-card-src">
-          {source}: <bdi dir="ltr">{card.foot}</bdi>
+          {source}: <bdi>{card.foot}</bdi>
         </p>
       )}
       {card.rows.length > 0 && (
@@ -39,15 +39,24 @@ export function SkyCard({ card, close, source, onClose }: { card: Card; close: s
             <div key={k} className="sky-card-row">
               <dt>{r.label}</dt>
               <dd>
-                <bdi>{r.value}</bdi>
+                {r.ltr ? (
+                  <bdi dir="ltr" className="sky-card-num">
+                    {r.value}
+                  </bdi>
+                ) : (
+                  <bdi>{r.value}</bdi>
+                )}
                 <span className="sky-card-src">
-                  {source}: <bdi dir="ltr">{r.source}</bdi>
+                  {source}: <bdi>{r.source}</bdi>
                 </span>
               </dd>
             </div>
           ))}
         </dl>
       )}
+      <button type="button" className="sky-card-more" onClick={onSources} data-testid="sky-card-sources">
+        {allSources}
+      </button>
     </div>
   )
 }

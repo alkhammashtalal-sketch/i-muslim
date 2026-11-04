@@ -1,0 +1,10 @@
+{
+ "_about": "Add-on 0072-add140 §5: the line under the sky when it rains in the user’s city. HadeethEnc 65527 as our data holds it (data/processed/hadith.jsonl, lang ar): text, grade, attribution and reference copied, not typed (scripts/sky/build-rain-hadith.mjs). The line opens the hadith’s own page (/hadith/65527).",
+ "id": "65527",
+ "version": "v1.7.0",
+ "hadeeth": "عن عائشة أن رسول الله صلى الله عليه وسلم كان إذا رأى المطر قال: «اللهم صَيِّبًا نافعًا».",
+ "grade": "صحيح",
+ "attribution": "رواه البخاري",
+ "reference": "صحيح البخاري (2/ 32) (1032)، النهاية في غريب الحديث والأثر (531)، إرشاد الساري لشرح صحيح البخاري (2/ 252).",
+ "class": "sahih"
+}

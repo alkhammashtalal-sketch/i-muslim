@@ -357,22 +357,40 @@ export function drawRete(g: CanvasRenderingContext2D, img: CanvasImageSource, ca
 }
 
 // ---- Clouds: a photograph's cloud faded by its own soft shape (page.js `veil`), the cards' area kept clear
+/** One reusable scratch canvas for the veils (no new canvas per cloud). */
+let scratch: HTMLCanvasElement | null = null
 export function veil(g: CanvasRenderingContext2D, im: CanvasImageSource & { width: number; height: number }, W: number, H: number, dpr: number, x: number, y: number, w: number, alpha: number, o: { flip?: boolean; blur?: number; cx: number; cy: number; rx: number; ry: number; cutTop?: number; tint?: [number, number, number, number] }) {
   const h = (w * im.height) / im.width
-  const off = document.createElement('canvas'); off.width = Math.round(W * dpr); off.height = Math.round(H * dpr)
-  const c = off.getContext('2d')!; c.scale(dpr, dpr)
+  const top = o.cutTop ?? 430
+  // only the box the cloud can show in: its image ∩ its soft shape ∩ above the cards (add-on 0072-add140 E3: the
+  // clouds were drawn on full-size canvases five times over)
+  const bx0 = Math.max(0, x, o.cx - o.rx), by0 = Math.max(0, y, o.cy - o.ry)
+  const bx1 = Math.min(W, x + w, o.cx + o.rx), by1 = Math.min(H, y + h, o.cy + o.ry, top + 50)
+  if (bx1 <= bx0 || by1 <= by0) return
+  const bw = bx1 - bx0, bh = by1 - by0
+  // soft photographs: two device pixels per CSS pixel are enough, whatever the screen
+  const d = Math.min(dpr, 2)
+  scratch ??= document.createElement('canvas')
+  const off = scratch
+  off.width = Math.ceil(bw * d); off.height = Math.ceil(bh * d)
+  const c = off.getContext('2d')!
+  c.setTransform(d, 0, 0, d, -bx0 * d, -by0 * d)
+  c.globalCompositeOperation = 'source-over'
+  c.clearRect(bx0, by0, bw, bh)
   if (o.blur) c.filter = `blur(${o.blur}px)`
   if (o.flip) { c.save(); c.translate(x + w, y); c.scale(-1, 1); c.drawImage(im, 0, 0, w, h); c.restore() } else c.drawImage(im, x, y, w, h)
   c.filter = 'none'
-  if (o.tint) { c.globalCompositeOperation = 'source-atop'; c.fillStyle = `rgba(${o.tint[0]},${o.tint[1]},${o.tint[2]},${o.tint[3]})`; c.fillRect(0, 0, W, H) }
+  if (o.tint) { c.globalCompositeOperation = 'source-atop'; c.fillStyle = `rgba(${o.tint[0]},${o.tint[1]},${o.tint[2]},${o.tint[3]})`; c.fillRect(bx0, by0, bw, bh) }
   c.globalCompositeOperation = 'destination-in'
   c.save(); c.translate(o.cx, o.cy); c.scale(1, o.ry / o.rx)
   const f = c.createRadialGradient(0, 0, o.rx * 0.15, 0, 0, o.rx)
   f.addColorStop(0, 'rgba(0,0,0,1)'); f.addColorStop(0.55, 'rgba(0,0,0,0.8)'); f.addColorStop(1, 'rgba(0,0,0,0)')
   c.fillStyle = f; c.fillRect(-o.rx, -o.rx, o.rx * 2, o.rx * 2); c.restore()
-  const top = o.cutTop ?? 430
-  c.globalCompositeOperation = 'destination-out'
-  const cut = c.createLinearGradient(0, top, 0, top + 50); cut.addColorStop(0, 'rgba(0,0,0,0)'); cut.addColorStop(1, 'rgba(0,0,0,1)')
-  c.fillStyle = cut; c.fillRect(0, top, W, H)
-  g.save(); g.globalAlpha = alpha; g.drawImage(off, 0, 0, W, H); g.restore()
+  if (by1 > top) {
+    c.globalCompositeOperation = 'destination-out'
+    const cut = c.createLinearGradient(0, top, 0, top + 50); cut.addColorStop(0, 'rgba(0,0,0,0)'); cut.addColorStop(1, 'rgba(0,0,0,1)')
+    c.fillStyle = cut; c.fillRect(bx0, top, bw, by1 - top)
+  }
+  c.globalCompositeOperation = 'source-over'
+  g.save(); g.globalAlpha = alpha; g.drawImage(off, 0, 0, off.width, off.height, bx0, by0, bw, bh); g.restore()
 }

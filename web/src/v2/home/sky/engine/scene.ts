@@ -13,7 +13,7 @@ export type SkyData = {
   cons: Cons
   mw: Pixels
   moonTex: Pixels
-  img: Record<string, HTMLImageElement>
+  img: Record<string, CanvasImageSource & { width: number; height: number }>
   cal: Record<'khalil' | 'maghribi', ReteCal & { rimOuter: number }>
   ring: { w: number; h: number; cx: number; cy: number; a1: number; a2: number; th: number; outer1: number; outer2: number }
 }
@@ -40,6 +40,8 @@ export type SceneInput = {
   /** the clouds' drift in CSS px (the app moves the cloud canvases by CSS instead and passes 0) */
   drift?: number
   clouds?: 'all' | 'none' | 'behind' | 'front'
+  /** the city's weather now (add-on 0072-add140 §5); absent: the approved look («غائم جزئيًا») */
+  weather?: 'clear' | 'partly' | 'cloudy' | 'rain'
 }
 export type SceneOut = { view: View; hits: Hit[]; moon: { x: number; y: number; r: number } | null; b: Bodies; R: number; Rin: number; labels: { n: [number, number]; s: [number, number]; e: [number, number]; w: [number, number]; q: [number, number] } | null }
 
@@ -62,11 +64,23 @@ function sunLight(g: CanvasRenderingContext2D, v: View, b: Bodies, L: SceneLook)
   const [x, y, alt] = p
   g.save(); clipPath(g, v); g.clip()
   if (alt > -0.8 && L.sun.disc > 0) {
-    const d = 15
-    const gl = g.createRadialGradient(x, y, 0, x, y, d * 6)
-    gl.addColorStop(0, `rgba(255,252,236,${0.95 * L.sun.disc})`); gl.addColorStop(0.12, `rgba(255,246,214,${0.7 * L.sun.disc})`); gl.addColorStop(0.35, `rgba(255,240,200,${0.2 * L.sun.disc})`); gl.addColorStop(1, 'rgba(255,240,200,0)')
-    g.fillStyle = gl; g.beginPath(); g.arc(x, y, d * 6, 0, Math.PI * 2); g.fill()
-    g.fillStyle = `rgba(255,253,243,${L.sun.disc})`; g.beginPath(); g.arc(x, y, d / 2, 0, Math.PI * 2); g.fill()
+    // the Sun by day (add-on 0072-add140 §4): a soft disc darker at its limb, a wide soft glow, and faint long rays
+    const d = 15, k = L.sun.disc
+    const gl = g.createRadialGradient(x, y, 0, x, y, d * 7)
+    gl.addColorStop(0, `rgba(255,252,236,${0.9 * k})`); gl.addColorStop(0.1, `rgba(255,246,214,${0.6 * k})`); gl.addColorStop(0.3, `rgba(255,240,200,${0.18 * k})`); gl.addColorStop(1, 'rgba(255,240,200,0)')
+    g.fillStyle = gl; g.beginPath(); g.arc(x, y, d * 7, 0, Math.PI * 2); g.fill()
+    g.globalCompositeOperation = 'lighter'
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2 + 0.26, len = d * (i % 2 ? 4.2 : 6.5)
+      const ray = g.createLinearGradient(x, y, x + Math.cos(a) * len, y + Math.sin(a) * len)
+      ray.addColorStop(0, `rgba(255,246,220,${0.16 * k})`); ray.addColorStop(1, 'rgba(255,246,220,0)')
+      g.strokeStyle = ray; g.lineWidth = i % 2 ? 1.2 : 1.8; g.lineCap = 'round'
+      g.beginPath(); g.moveTo(x + Math.cos(a) * d * 0.7, y + Math.sin(a) * d * 0.7); g.lineTo(x + Math.cos(a) * len, y + Math.sin(a) * len); g.stroke()
+    }
+    g.globalCompositeOperation = 'source-over'
+    const disc = g.createRadialGradient(x, y, 0, x, y, d / 2)
+    disc.addColorStop(0, `rgba(255,255,248,${k})`); disc.addColorStop(0.7, `rgba(255,250,232,${k})`); disc.addColorStop(1, `rgba(255,236,196,${0.92 * k})`)
+    g.fillStyle = disc; g.beginPath(); g.arc(x, y, d / 2, 0, Math.PI * 2); g.fill()
   } else if (L.sun.glow > 0) {
     // the twilight's glow toward the Sun under the horizon
     const [r, gg, bb] = L.sun.glowRgb
@@ -75,6 +89,77 @@ function sunLight(g: CanvasRenderingContext2D, v: View, b: Bodies, L: SceneLook)
     gl.addColorStop(0, `rgba(${r},${gg},${bb},${0.55 * L.sun.glow})`); gl.addColorStop(0.5, `rgba(${r},${gg},${bb},${0.18 * L.sun.glow})`); gl.addColorStop(1, `rgba(${r},${gg},${bb},0)`)
     g.fillStyle = gl; g.fillRect(v.cx - 200, v.cy - 200, 400, 400)
   }
+  g.restore()
+}
+
+/** Fine astronomical marks by day (add-on 0072-add140 §4): on the plate the equator, the two tropics and the ecliptic
+ *  (turning with the sidereal time); in the overhead views the altitude circles of 30° and 60°. */
+function marks(g: CanvasRenderingContext2D, v: View, L: SceneLook) {
+  if (!L.marks) return
+  g.save(); clipPath(g, v); g.clip()
+  g.strokeStyle = L.marks; g.lineWidth = 0.7; g.setLineDash([1.5, 3.5])
+  const C = [v.cx + v.ox, v.cy + v.oy]
+  if (v.kind === 'astrolabe') {
+    const req = v.scale * v.k, t = Math.tan(((90 + 23.44) / 2) * D2R), tc = Math.tan(((90 - 23.44) / 2) * D2R)
+    for (const r of [req, req * t, req * tc]) { g.beginPath(); g.arc(C[0], C[1], r, 0, Math.PI * 2); g.stroke() }
+    // the ecliptic: tangent to Capricorn at RA 18h and to Cancer at RA 6h; its centre toward RA 18h
+    const er = (req * (t + tc)) / 2, off = (req * (t - tc)) / 2, phi = (v.lst - 270 + 90) * D2R
+    g.setLineDash([]); g.beginPath(); g.arc(C[0] + off * Math.cos(phi), C[1] + off * Math.sin(phi), er, 0, Math.PI * 2); g.stroke()
+  } else {
+    for (const alt of [30, 60]) { const r = v.scale * v.k * Math.tan(((90 - alt) / 2) * D2R); g.beginPath(); g.arc(C[0], C[1], r, 0, Math.PI * 2); g.stroke() }
+  }
+  g.restore()
+}
+
+/** The hour's photographed sky behind the clouds (fajr, day, maghrib; and a cloudy sky for cloud and rain), cover-fit
+ *  to the block above the cards, faded at its top and foot so the page's sky has no edge. */
+function photo(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: SceneLook) {
+  const name = s.weather === 'cloudy' || s.weather === 'rain' ? (s.time === 'night' ? null : 'cloudy') : L.photo?.name
+  const im = name ? d.img[`sky-${name}`] : null
+  if (!im || !L.photo) return
+  const H = s.cardsTop, W = s.W
+  const sc = Math.max(W / im.width, H / im.height), w = im.width * sc, h = im.height * sc
+  const a = L.photo.alpha * (s.weather === 'clear' ? 0.55 : 1)
+  scratchPhoto ??= document.createElement('canvas')
+  const c = scratchPhoto, k = Math.min(2, s.dpr)
+  c.width = Math.ceil(W * k); c.height = Math.ceil(H * k)
+  const o = c.getContext('2d')!
+  o.setTransform(k, 0, 0, k, 0, 0); o.globalCompositeOperation = 'source-over'; o.clearRect(0, 0, W, H)
+  o.drawImage(im, (W - w) / 2, H - h, w, h)
+  if (L.photo.tint) { o.globalCompositeOperation = 'source-atop'; const t = L.photo.tint; o.fillStyle = `rgba(${t[0]},${t[1]},${t[2]},${t[3]})`; o.fillRect(0, 0, W, H) }
+  o.globalCompositeOperation = 'destination-in'
+  const f = o.createLinearGradient(0, 0, 0, H)
+  f.addColorStop(0, 'rgba(0,0,0,0)'); f.addColorStop(0.25, 'rgba(0,0,0,1)'); f.addColorStop(0.75, 'rgba(0,0,0,1)'); f.addColorStop(1, 'rgba(0,0,0,0)')
+  o.fillStyle = f; o.fillRect(0, 0, W, H)
+  g.save(); g.globalAlpha = a; g.drawImage(c, 0, 0, c.width, c.height, 0, 0, W, H); g.restore()
+}
+let scratchPhoto: HTMLCanvasElement | null = null
+
+/** Soft golden light between the clouds around the instrument: faint rays from behind it, not a round halo
+ *  (add-on 0072-add140 §2). Drawn under the clouds, so they show in the gaps; nothing below the cards' top. */
+function rays(g: CanvasRenderingContext2D, s: SceneInput, L: SceneLook, R: number) {
+  if (!L.rays) return
+  const [r, gg, b] = L.rays.rgb, A = L.rays.alpha * (s.weather === 'cloudy' || s.weather === 'rain' ? 0.5 : 1)
+  g.save()
+  g.beginPath(); g.rect(0, 0, s.W, s.cardsTop - 30); g.clip()
+  g.globalCompositeOperation = 'lighter'
+  const N = 9
+  for (let i = 0; i < N; i++) {
+    const a = (i / N) * Math.PI * 2 - Math.PI / 2 + (i % 2 ? 0.11 : -0.07)
+    const half = 0.05 + 0.03 * ((i * 7) % 3)
+    const len = R * (2.0 + 0.35 * ((i * 5) % 3))
+    const gr = g.createRadialGradient(s.CX, s.CY, R * 0.85, s.CX, s.CY, len)
+    gr.addColorStop(0, `rgba(${r},${gg},${b},${A})`); gr.addColorStop(0.45, `rgba(${r},${gg},${b},${A * 0.45})`); gr.addColorStop(1, `rgba(${r},${gg},${b},0)`)
+    g.fillStyle = gr
+    g.beginPath(); g.moveTo(s.CX, s.CY); g.arc(s.CX, s.CY, len, a - half, a + half); g.closePath(); g.fill()
+  }
+  g.restore()
+}
+
+/** The approved v5 chain's links (page.js `chain`), for option 2's hanger only. */
+function chain(g: CanvasRenderingContext2D, x: number, y0: number, y1: number, L: SceneLook) {
+  g.save(); g.strokeStyle = L.ring.stroke; g.lineWidth = 1.1
+  for (let y = y0, k = 0; y < y1; y += 7, k++) { g.beginPath(); g.ellipse(x, y + 3.5, k % 2 ? 0.9 : 2.2, 3.8, 0, 0, 7); g.stroke() }
   g.restore()
 }
 
@@ -100,18 +185,27 @@ function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: num
 
 function clouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: SceneLook, which: 'behind' | 'front', R: number) {
   if (L.clouds.alpha <= 0) return
-  const day = s.time === 'day'
+  const day = s.time === 'day' || s.time === 'fajr'
   const kl = d.img[day ? 'cloud-kl-day' : 'cloud-kl-night'], rg = d.img[day ? 'cloud-rg-day' : 'cloud-rg-night']
   if (!kl || !rg) return
   const { W, H, dpr, CX, CY } = s
-  const dx = s.drift ?? 0, a = L.clouds.alpha, t = L.clouds.tint, cut = s.cardsTop - 52
+  // the weather: fewer clouds when clear, more and greyer when cloudy or raining
+  const wk = s.weather === 'clear' ? 0.45 : s.weather === 'cloudy' ? 1.25 : s.weather === 'rain' ? 1.3 : 1
+  const grey: [number, number, number, number] | undefined = s.weather === 'cloudy' || s.weather === 'rain' ? (s.time === 'night' ? [40, 48, 72, 0.4] : [150, 158, 170, 0.35]) : undefined
+  const dx = s.drift ?? 0, a = L.clouds.alpha * Math.min(1.2, wk), t = grey ?? L.clouds.tint, cut = s.cardsTop - 52
   if (which === 'behind') {
     veil(g, kl, W, H, dpr, -150 + dx * 0.5, CY - 250, 700, 0.75 * a * L.clouds.far, { cx: CX, cy: CY - 10, rx: 330, ry: 230, cutTop: cut, tint: t })
     veil(g, rg, W, H, dpr, -220 + dx * 0.7, CY - 190, 700, 0.6 * a * L.clouds.far, { cx: CX - 60, cy: CY + 40, rx: 300, ry: 170, cutTop: cut, tint: t })
+    // the far depth on both sides of the instrument, a little clearer (add-on 0072-add140 §2)
+    veil(g, kl, W, H, dpr, -260, CY - 120, 520, 0.7 * a * L.clouds.far, { blur: 1.6, cx: CX - R - 30, cy: CY + 10, rx: 150, ry: 150, cutTop: cut, tint: t })
+    veil(g, kl, W, H, dpr, CX + 20, CY - 140, 520, 0.7 * a * L.clouds.far, { flip: true, blur: 1.6, cx: CX + R + 30, cy: CY - 10, rx: 150, ry: 150, cutTop: cut, tint: t })
   } else {
     veil(g, rg, W, H, dpr, CX - 420 + dx, CY - 70, 760, 0.78 * a * L.clouds.near, { blur: 0.6, cx: CX - 30, cy: CY + R * 0.55, rx: 260, ry: 95, cutTop: cut, tint: t })
     veil(g, rg, W, H, dpr, CX - 200 + dx * 0.8, CY - R - 95, 560, 0.55 * a * L.clouds.near, { flip: true, blur: 0.4, cx: CX + 90, cy: CY - R * 0.55, rx: 200, ry: 70, cutTop: cut, tint: t })
     veil(g, kl, W, H, dpr, CX - 120 + dx * 0.6, CY - 40, 480, 0.3 * a * L.clouds.near, { blur: 1.2, cx: CX + 120, cy: CY + R * 0.35, rx: 170, ry: 110, cutTop: cut, tint: t })
+    // the near depth at the sides, sharper and clearer
+    veil(g, rg, W, H, dpr, -330, CY - 30, 640, 0.8 * a * L.clouds.near, { cx: CX - R - 10, cy: CY + R * 0.25, rx: 120, ry: 70, cutTop: cut, tint: t })
+    veil(g, rg, W, H, dpr, CX - 40, CY - 60, 640, 0.8 * a * L.clouds.near, { flip: true, cx: CX + R + 10, cy: CY - R * 0.15, rx: 120, ry: 70, cutTop: cut, tint: t })
   }
 }
 
@@ -147,7 +241,12 @@ export function drawGlow(g: CanvasRenderingContext2D, s: SceneInput) {
   g.fillStyle = gl; g.fillRect(0, 0, s.W, s.H)
 }
 export function drawClouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, which: 'behind' | 'front') {
-  clouds(g, d, s, LOOKS[s.direction][s.time], which, s.instrument === 'zaman' ? ZAMAN_RO : COMPASS.R)
+  const L = LOOKS[s.direction][s.time], R = s.instrument === 'zaman' ? ZAMAN_RO : COMPASS.R
+  if (which === 'behind') {
+    photo(g, d, s, L)
+    rays(g, s, L, R)
+  }
+  clouds(g, d, s, L, which, R)
 }
 
 /** Everything inside the instrument's window: the sky, the Milky Way, the Sun's light, the figures, the stars, the
@@ -159,6 +258,7 @@ export function drawWindow(g: CanvasRenderingContext2D, d: SkyData, s: SceneInpu
   windowSky(g, view, L)
   drawMilkyWay(g, view, d.mw, L.look, L.mwRes)
   sunLight(g, view, b, L)
+  marks(g, view, L)
   drawLines(g, view, d.cons, L.look, k > 1.6 ? 3 : s.instrument === 'zaman' ? 1 : 2)
   const sizeK = s.instrument === 'zaman' ? 0.85 : 1
   let hits = drawStars(g, view, d.stars, L.look, { sizeK })
@@ -187,6 +287,8 @@ export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput
   const { CX, CY } = s
   if (s.instrument === 'zaman') {
     const m = d.ring, sc = ZAMAN_RO / ((m.outer1 + m.outer2) / 2)
+    // the chain (add-on 0072-add140 §1) from the top of the block to the ring's own hanger: off until Talal decides
+    if (L.chain) chain(g, CX + (230 - m.cx) * sc, -40, CY - m.cy * sc + 22 * sc, L)
     g.drawImage(d.img['zaman-ring'], CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc)
     return null
   }

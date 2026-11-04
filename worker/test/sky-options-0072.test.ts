@@ -236,3 +236,95 @@ describe('the sources (improvement 8)', () => {
     for (const s of ['NMAH-77-12008', 'NMAH-78-1427', 'astronomy-engine', 'HYG', 'd3-celestial', 'svs.gsfc.nasa.gov/4851', 'svs.gsfc.nasa.gov/4720', 'polyhaven', '63.166']) expect(csv, s).toContain(s)
   })
 })
+
+// ---- add-on 0072-add140 (Talal chose «لازورد») and its fixes
+import { weatherOf, weatherUrl, hourOf, SKY_TEMPERATURE, WEATHER_KEY } from '../../web/src/v2/home/sky/weather'
+import { magnitudeText, starCard, SOURCES_AR } from '../../web/src/v2/home/sky/info'
+import { catalog } from '../../web/src/v2/home/sky/engine/load'
+import { LOOKS, SKY_DIRECTION } from '../../web/src/v2/home/sky/engine/looks'
+
+describe('the weather (add140 §5)', () => {
+  it('four states from cloud cover, precipitation and the weather code', () => {
+    expect(weatherOf(5, 0)).toBe('clear')
+    expect(weatherOf(40, 0)).toBe('partly')
+    expect(weatherOf(90, 0)).toBe('cloudy')
+    expect(weatherOf(90, 0.4)).toBe('rain')
+    expect(weatherOf(70, 0, 61)).toBe('rain')
+    expect(weatherOf(70, 0, 3)).toBe('cloudy')
+  })
+  it('Open-Meteo with the city rounded to 0.1° (nothing else sent), and the hour nearest now', () => {
+    const u = new URL(weatherUrl(24.6877, 46.7219))
+    expect(u.origin + u.pathname).toBe('https://api.open-meteo.com/v1/forecast')
+    expect(u.searchParams.get('latitude')).toBe('24.7')
+    expect(u.searchParams.get('longitude')).toBe('46.7')
+    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,rain,weather_code,temperature_2m')
+    const s = { lat: 24.7, lng: 46.7, fetched: 0, time: ['2026-11-03T00:00', '2026-11-03T01:00'], cloud: [10, 80], precip: [0, 0.6], rain: [0, 0.6], code: [0, 61], temp: [21, 20.4] }
+    expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T01:10:00Z'))).toMatchObject({ state: 'rain', temp: 20.4 })
+    expect(hourOf(s, 21.4, 39.8, new Date('2026-11-03T01:10:00Z'))).toBeNull() // another city
+    expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T09:00:00Z'))).toBeNull() // too far from the forecast
+    expect(WEATHER_KEY).toBe('sky-weather-cache.v1')
+  })
+  it('the temperature is off by default (one of two versions for Talal)', () => expect(SKY_TEMPERATURE).toBe('off'))
+  it('the app may reach Open-Meteo (CSP connect-src), and nothing else new', () => {
+    const h = fs.readFileSync(path.join(WEB, 'public/_headers'), 'utf8')
+    expect(h).toMatch(/connect-src 'self' https:\/\/cdn\.mp3quran\.net https:\/\/download\.quranicaudio\.com https:\/\/api\.open-meteo\.com;/)
+  })
+})
+
+describe('the rain’s supplication: HadeethEnc 65527 as our data holds it (add140 §5)', () => {
+  const rain = JSON.parse(fs.readFileSync(path.resolve(WEB, '../data/sky-rain.json'), 'utf8'))
+  it('its id, grade and takhrij', () => {
+    expect(rain.id).toBe('65527')
+    expect(rain.grade).toBe('صحيح')
+    expect(rain.attribution).toBe('رواه البخاري')
+    expect(rain.reference).toContain('(1032)')
+    expect(rain.hadeeth.replace(/[\u064B-\u0652]/g, '')).toContain('اللهم صيبا نافعا')
+  })
+  const src = process.env.HADITH_JSONL ?? path.resolve(WEB, '../data/processed/hadith.jsonl')
+  it.runIf(fs.existsSync(src))('copied, not typed: the same text, grade, attribution and reference as data/processed', () => {
+    const line = fs.readFileSync(src, 'utf8').split('\n').find((l) => /"id":\s*"65527"/.test(l) && /"lang":\s*"ar"/.test(l))!
+    const row = JSON.parse(line)
+    for (const k of ['hadeeth', 'grade', 'attribution', 'reference', 'version']) expect(rain[k], k).toBe(row[k])
+  })
+})
+
+describe('the star card in Arabic (add140 E1, E2)', () => {
+  const stars = catalog(JSON.parse(fs.readFileSync(path.join(SKY, 'stars.json'), 'utf8')))
+  const names = JSON.parse(fs.readFileSync(path.join(SKY, 'names.json'), 'utf8'))
+  const cons = JSON.parse(fs.readFileSync(path.join(SKY, 'constellations.json'), 'utf8'))
+  const sirius = stars.hip.indexOf(32349)
+  it('no Latin letter in the Arabic card (sources in Arabic words, no international name)', () => {
+    const c = starCard(stars, sirius, names, cons, { stars: '', names: names.source, cons: '' }, 'ar')
+    const all = [c.title, ...c.rows.flatMap((r) => [r.label, r.value, r.source])].join(' ')
+    expect(all).not.toMatch(/[A-Za-z]/)
+    expect(c.title).toBe('الشعرى اليمانية')
+    expect(c.rows.map((r) => r.source)).toContain(SOURCES_AR.stars)
+    // in English the IAU name is there
+    expect(starCard(stars, sirius, names, cons, { stars: '', names: names.source, cons: '' }, 'en').rows.some((r) => r.value === 'Sirius')).toBe(true)
+  })
+  it('a negative magnitude: a true minus sign before the digits, in its own left-to-right isolate', () => {
+    expect(magnitudeText('ar', -1.44)).toBe('−١٫٤٤')
+    expect(magnitudeText('en', -1.44)).toBe('−1.44')
+    expect(magnitudeText('ar', 0.03)).toBe('٠٫٠٣')
+    const c = starCard(stars, sirius, names, cons, { stars: '', names: names.source, cons: '' }, 'ar')
+    const m = c.rows.find((r) => r.value.startsWith('−'))!
+    expect(m.ltr).toBe(true)
+  })
+})
+
+describe('«لازورد» is the look (add140)', () => {
+  it('direction 2, with its golden rays, the hours’ photographed skies, the day’s marks, the names’ bands; no chain', () => {
+    expect(SKY_DIRECTION).toBe(2)
+    const L = LOOKS[2]
+    for (const t of ['night', 'fajr', 'day', 'maghrib'] as const) {
+      expect(L[t].rays, t).toBeTruthy()
+      expect(L[t].band, t).toBeTruthy()
+      expect(L[t].chain ?? false, t).toBe(false)
+    }
+    expect(L.fajr.photo?.name).toBe('fajr')
+    expect(L.day.photo?.name).toBe('day')
+    expect(L.maghrib.photo?.name).toBe('maghrib')
+    expect(L.day.marks).toBeTruthy()
+    for (const f of ['sky-fajr.webp', 'sky-day.webp', 'sky-maghrib.webp', 'sky-cloudy.webp']) expect(fs.existsSync(path.join(SKY, f)), f).toBe(true)
+  })
+})

@@ -989,7 +989,7 @@
     "bn": "«আপনার দিনের রূপ»-এ যন্ত্রের চারপাশের প্রাকৃতিক মেঘ",
     "hi": "«आपके दिन का रूप» में यंत्र के आसपास के प्राकृतिक बादल"
    },
-   "tail": "Rogland Moonlit Night, Kloppenheim 07 · CC0",
+   "tail": "Rogland Moonlit Night, Kloppenheim 07, Belfast Sunset, Drackenstein Quarry, Citrus Orchard, Aristea Wreck · CC0",
    "licence": {
     "name": "CC0",
     "url": "https://polyhaven.com/license"
@@ -1066,6 +1066,41 @@
     "url": "https://github.com/cosinekitty/astronomy/blob/master/LICENSE"
    },
    "site": "https://github.com/cosinekitty/astronomy"
+  },
+  {
+   "id": "sky-open-meteo",
+   "group": "tools",
+   "name": "Open-Meteo",
+   "take": {
+    "ar": "طقس مدينتك في «مظهر يومك»: الغيم والمطر والحرارة",
+    "en": "Your city’s weather in «Your day’s look»: clouds, rain and temperature",
+    "ur": "«آپ کے دن کی شکل» میں آپ کے شہر کا موسم: بادل، بارش اور درجہ حرارت",
+    "id": "Cuaca kota Anda dalam «Tampilan hari Anda»: awan, hujan, dan suhu",
+    "ms": "Cuaca bandar anda dalam «Rupa hari anda»: awan, hujan dan suhu",
+    "tr": "«Gününüzün görünümü»nde şehrinizin havası: bulut, yağmur ve sıcaklık",
+    "fr": "La météo de votre ville dans «L’aspect de votre journée» : nuages, pluie et température",
+    "es": "El tiempo de tu ciudad en «El aspecto de tu día»: nubes, lluvia y temperatura",
+    "bn": "«আপনার দিনের রূপ»-এ আপনার শহরের আবহাওয়া: মেঘ, বৃষ্টি ও তাপমাত্রা",
+    "hi": "«आपके दिन का रूप» में आपके शहर का मौसम: बादल, बारिश और तापमान"
+   },
+   "tail": "CC BY 4.0",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://open-meteo.com/en/license"
+   },
+   "site": "https://open-meteo.com/",
+   "fetchedNote": {
+    "ar": "كل ساعة على الأكثر، بموضع المدينة مقرّبًا، ويُحفظ على جهازك",
+    "en": "At most once an hour, with the city’s rounded position; kept on your device",
+    "ur": "زیادہ سے زیادہ ہر گھنٹے، شہر کے تقریبی مقام کے ساتھ؛ آپ کے آلے پر محفوظ",
+    "id": "Paling sering sejam sekali, dengan posisi kota yang dibulatkan; disimpan di perangkat Anda",
+    "ms": "Paling kerap sejam sekali, dengan kedudukan bandar yang dibundarkan; disimpan pada peranti anda",
+    "tr": "En fazla saatte bir, şehrin yuvarlanmış konumuyla; cihazınızda saklanır",
+    "fr": "Au plus une fois par heure, avec la position arrondie de la ville ; conservé sur votre appareil",
+    "es": "Como mucho una vez por hora, con la posición redondeada de la ciudad; se guarda en tu dispositivo",
+    "bn": "সর্বোচ্চ ঘণ্টায় একবার, শহরের আনুমানিক অবস্থান দিয়ে; আপনার ডিভাইসে রাখা হয়",
+    "hi": "अधिकतम हर घंटे एक बार, शहर की अनुमानित स्थिति के साथ; आपके डिवाइस पर रखा जाता है"
+   }
   }
  ]
 }
