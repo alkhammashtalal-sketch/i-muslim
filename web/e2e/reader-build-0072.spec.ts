@@ -180,18 +180,49 @@ test('the paper colours: night darkens the page and takes the font\'s night pale
   expect(await page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; \}/)
 })
 
-test('the 1405 print is listed; without its codes from the server it cannot be chosen, and nothing else is shown in its place', async ({ page }) => {
+test('the 1405 print: listed, chosen, and page 50 drawn in its own QCF V1 font from the server\'s V1 codes', async ({ page }) => {
   await open(page, '/quran/page/50')
   await tapPaper(page)
   await page.locator('.mr-tool', { hasText: 'المصاحف' }).click()
   const v1 = page.getByTestId('print-v1')
   await expect(v1).toBeVisible()
-  // Today's next worker answers ?v=1 with V2's codes (font v2): the print is not drawn from them.
-  const codes = await page.evaluate(async () => (await (await fetch('/api/qf/page/1?v=1')).json()).font)
-  if (codes !== 'v1') {
-    await expect(v1.locator('.ms-pick')).toBeDisabled()
-    await expect(v1).toContainText('لا تصل الآن')
-  } else await expect(v1.locator('.mp')).toBeVisible()
+  // next answers ?v=1 with the 1405 print's own codes since 4 Nov (531c25fa); before that, see the next test.
+  const codes = await page.evaluate(async () => (await (await fetch('/api/qf/page/50?v=1')).json()).font)
+  test.skip(codes !== 'v1', 'this server has no 1405 codes')
+  await expect(v1.locator('.mp')).toBeVisible({ timeout: 30_000 })
+  await expect(v1.locator('.ms-pick')).toBeEnabled()
+  if (SHOTS) await v1.scrollIntoViewIfNeeded()
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/masahif-1405-ar-${page.viewportSize()!.width}.png` })
+  await v1.locator('.ms-pick').click()
+  await expect(reader(page)).toHaveAttribute('data-edition', 'v1')
+  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.reader.v1')))!).edition).toBe('v1')
+  await page.keyboard.press('Escape')
+  await page.goto('/quran/page/50')
+  await expect(reader(page)).toHaveAttribute('data-edition', 'v1')
+  const word = page.locator('.mp .mw').first()
+  await expect(word).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('.mp-fallback')).toHaveCount(0)
+  expect(await word.evaluate((el) => getComputedStyle(el).fontFamily)).toContain('QCF v1 p50')
+  await expect.poll(() => page.evaluate(() => [...document.fonts].some((f) => f.family.replace(/"/g, '') === 'QCF v1 p50' && f.status === 'loaded'))).toBe(true)
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/page-v1-p50-ar-${page.viewportSize()!.width}.png` })
+  await page.evaluate(() => {
+    const p = JSON.parse(localStorage.getItem('imuslim.reader.v1') ?? '{}')
+    localStorage.setItem('imuslim.reader.v1', JSON.stringify({ ...p, edition: 'v4' }))
+  })
+})
+
+test('the 1405 print from a server without its codes (V2\'s answer to ?v=1): listed, cannot be chosen, nothing else in its place', async ({ page }) => {
+  await page.route(/\/api\/qf\/page\/\d+\?v=1$/, async (r) => {
+    const res = await r.fetch({ url: r.request().url().replace('?v=1', '') })
+    await r.fulfill({ response: res })
+  })
+  await open(page, '/quran/page/50')
+  await tapPaper(page)
+  await page.locator('.mr-tool', { hasText: 'المصاحف' }).click()
+  const v1 = page.getByTestId('print-v1')
+  await expect(v1).toBeVisible()
+  await expect(v1.locator('.ms-pick')).toBeDisabled()
+  await expect(v1).toContainText('لا تصل الآن')
 })
 
 test('memorisation: words hidden in place, a tap reveals one, a line or an ayah; the answer schedules the page (ts-fsrs)', async ({ page }) => {
