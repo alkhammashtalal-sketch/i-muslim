@@ -245,6 +245,39 @@ test('a page whose words do not come: the Complex\'s text of its ayat, with the 
   await expect(page.locator('.mp-fallback-text .ayah').first()).toBeVisible()
 })
 
+test('a page font whose bytes are not that page\'s (another page\'s font): the Complex\'s text, never the glyphs', async ({ page }) => {
+  // The font served for page 77 is page 78's real font: a valid woff2, but not the manifest's (font-verify.ts).
+  const other = fs.readFileSync(path.join(PUB, 'qcf/v4/p78.woff2'))
+  await page.route(/\/qcf\/v4\/p77\.woff2$/, (r) => r.fulfill({ status: 200, body: other, contentType: 'font/woff2' }))
+  await page.goto('/quran/page/77')
+  await expect(page.locator('.mp-fallback')).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('.mp .mw')).toHaveCount(0)
+  // The next page, its own font: drawn.
+  await page.goto('/quran/page/78')
+  await expect(page.locator('.mp .mw').first()).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('.mp-fallback')).toHaveCount(0)
+})
+
+test('an ayah-end row whose number is not its ayah\'s: the page falls back to the Complex\'s text', async ({ page }) => {
+  await page.route(/\/api\/qf\/page\/76(\?|$)/, async (r) => {
+    const res = await r.fetch()
+    const j = (await res.json()) as { words: { t: string; a: number; u: string | null; q: string | null }[] }
+    const end = j.words.find((w) => w.t === 'end')!
+    end.u = end.q = end.q === '٧' ? '٨' : '٧'
+    await r.fulfill({ response: res, json: j })
+  })
+  await page.goto('/quran/page/76')
+  await expect(page.locator('.mp-fallback')).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('.mp .mw')).toHaveCount(0)
+})
+
+test('«المعلّم» while al-Husary\'s Muallim is not listed (his timings not yet passed): the ayah repetition, as before', async ({ page }) => {
+  await open(page, '/quran/page/50')
+  await tapPaper(page)
+  await page.getByRole('button', { name: 'المعلّم' }).click()
+  await expect(page.getByRole('dialog', { name: 'تكرار للحفظ' })).toBeVisible()
+})
+
 test('transliteration under the ayah in «آية آية», from Quran Foundation as it comes, off by default', async ({ page }) => {
   await prefs(page, { mode: 'ayah' })
   await page.goto('/quran/1')

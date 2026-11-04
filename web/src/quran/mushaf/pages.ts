@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
 import { api, API_BASE } from '../../api/base'
 import { QCF_IN_BUILD } from '../qcf'
-import { matchPage, unifyWords, type QcfWord } from '../qcf-match'
+import { checkPrintPage, type QcfWord } from '../qcf-match'
 import { getQfExtras } from '../qf-extras'
 import { loadMushaf } from '../uthmani'
+import { verifiedFontBytes } from './font-verify'
 import { type Edition, type EditionKey } from './editions'
 
 // A print's page (add-on 0072-add129 §1, §7): its words and glyph codes from our server (GET /api/qf/page/:n, and ?v=1
@@ -73,30 +74,35 @@ export function useEditionReady(e: Edition | null): boolean | undefined {
 }
 
 const faces = new Map<string, Promise<boolean>>()
-function addFace(family: string, url: string, format: string): Promise<boolean> {
+/** Adds a font to the document once; true when it has loaded. `src` is a URL, or the font's bytes (a page font,
+ *  after its check); null bytes: not added, false. */
+function addFace(family: string, src: () => Promise<string | ArrayBuffer | null>): Promise<boolean> {
   let p = faces.get(family)
   if (!p) {
     p =
       typeof document === 'undefined' || typeof FontFace === 'undefined'
         ? Promise.resolve(false)
-        : (() => {
-            const face = new FontFace(family, `url(${url}) format('${format}')`, { display: 'block' })
-            document.fonts.add(face)
-            return face.load().then(
-              () => true,
-              () => {
-                faces.delete(family)
-                return false
-              },
-            )
-          })()
+        : src()
+            .then((s) => {
+              if (s === null) return false
+              const face = new FontFace(family, s, { display: 'block' })
+              document.fonts.add(face)
+              return face.load().then(() => true)
+            })
+            .catch(() => false)
+            .then((ok) => {
+              if (!ok) faces.delete(family)
+              return ok
+            })
     faces.set(family, p)
   }
   return p
 }
-export const loadPageFont = (font: EditionKey, page: number) => addFace(familyOf(font, page), fontUrl(font, page), 'woff2')
-export const loadNamesFont = () => addFace(NAMES_FAMILY, `${fontOrigin()}/qcf/surah-names-v1.woff2`, 'woff2')
-export const loadQbsml = () => addFace(QBSML_FAMILY, '/mushaf/nashr/QCF4_QBSML.ttf', 'truetype')
+/** A page font, only from bytes whose SHA-256 is the app's own manifest entry for that page (font-verify.ts); a
+ *  mismatch or a missing entry: false, and the page shows the Complex's text. */
+export const loadPageFont = (font: EditionKey, page: number) => addFace(familyOf(font, page), () => verifiedFontBytes(font, page, fontUrl(font, page)))
+export const loadNamesFont = () => addFace(NAMES_FAMILY, async () => `url(${fontOrigin()}/qcf/surah-names-v1.woff2) format('woff2')`)
+export const loadQbsml = () => addFace(QBSML_FAMILY, async () => "url(/mushaf/nashr/QCF4_QBSML.ttf) format('truetype')")
 
 /** Six days, under Quran Foundation's week (§3.1 of their terms; the same six days as the rest of «ك»). */
 export const PAGE_KEEP_MS = 6 * 86_400_000
@@ -166,14 +172,8 @@ export function drawPage(e: Edition, page: number): Promise<DrawnPage> {
       if (!words) return { page, edition: e.key, ok: false, reason: 'words' }
       if (!hafs) return { page, edition: e.key, ok: false, reason: 'complex' }
       if (!font) return { page, edition: e.key, ok: false, reason: 'font' }
-      // «۞» written in QF's first word of an ayah is the Complex's quarter mark, which its file keeps beside the ayah
-      // (hizb: true): the same mark at the same place (docs/sources-quran-reader.md, add118–120 §4: 0 differences in
-      // their places). Taken off QF's text for the comparison only where the Complex marks that ayah; drawn as the glyph.
-      const marked = words.map((w) => {
-        const strip = (t: string | null) => (t && t.startsWith('۞ ') && w.p === 1 && hafs.suras[w.s - 1]?.ayat[w.a - 1]?.hizb ? t.slice(2) : t)
-        return { ...w, q: strip(w.q), u: strip(w.u) }
-      })
-      const m = matchPage(unifyWords(marked), (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null)
+      // The Complex's quarter mark «۞», the open tanween, and every word and end number (qcf-match.ts checkPrintPage).
+      const m = checkPrintPage(words, (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null, (s, a) => !!hafs.suras[s - 1]?.ayat[a - 1]?.hizb)
       if (!m.ok) return { page, edition: e.key, ok: false, reason: `match ${m.mismatches.slice(0, 2).map((x) => `${x.key}:${x.p}`).join(' ')}` }
       return { page, edition: e.key, words, ok: true }
     })().catch(() => ({ page, edition: e.key, ok: false, reason: 'error' }) as DrawnPage)

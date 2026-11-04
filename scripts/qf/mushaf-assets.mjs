@@ -7,8 +7,12 @@
 // 1. fonts: Quran Foundation's documented page fonts, byte for byte, one request at a time (their Font Rendering guide,
 //    «Font Files & CDN»): QCF V1 (1405 AH print) and QCF V4 colour (1439/1441 AH print, COLRv1, with the tajweed
 //    palettes), beside the V2 fonts of scripts/qf/qcf-fonts.mjs; and QF's surah-name font (surah-names/v1). Each edition
-//    gets web/public/qcf/<v>/index.json { font, pages, bytes, sha256 } and web/public/qcf/editions.json sums them, so
-//    «بلا إنترنت» shows each edition's size before it downloads (add130 §1.7).
+//    gets web/public/qcf/<v>/index.json { font, pages, bytes, sha256: { page: full hex }, sizes: { page: bytes } } and
+//    web/public/qcf/editions.json sums them, so «بلا إنترنت» shows each edition's size before it downloads (add130 §1.7).
+//    And the app's own copy of the hashes, which the server cannot change: web/src/quran/mushaf/font-sha256/<v>.json,
+//    the 604 SHA-256 digests as raw bytes in base64 (page p at bytes 32·(p−1)…32·p), in git and in the app's code; a
+//    page font is used only when its bytes hash to it (web/src/quran/mushaf/font-verify.ts). A changed font at QF shows
+//    here as a diff of that file, for review before a build carries it.
 // 2. nashr: from the King Fahd Complex's program «مصحف المدينة النبوية للنشر الحاسوبي» 3.16
 //    (https://nashr.qurancomplex.gov.sa/, downloaded and opened read-only into data/sources/qurancomplex-nashr/ by the
 //    design agent, never run): the Hafs header frame image and the QCF4_QBSML surah-name font, found by their SHA-256
@@ -60,12 +64,25 @@ async function get(url) {
     await sleep(2000 * attempt)
   }
 }
+/** The app's own manifest of an edition's 604 page fonts (web/src/quran/mushaf/font-verify.ts reads it). */
+export const MANIFEST_DIR = 'web/src/quran/mushaf/font-sha256'
+export function manifestJson(v, digests) {
+  if (digests.length !== 604 * 32) throw new Error(`${v}: ${digests.length} bytes of digests, not 604 × 32`)
+  return JSON.stringify({ about: `SHA-256 of QF's ${v} page fonts p1–p604, raw digests in base64, page p at bytes 32·(p−1)…32·p (scripts/qf/mushaf-assets.mjs).`, font: v, pages: 604, sha256: digests.toString('base64') }) + '\n'
+}
+function writeManifest(v, digests) {
+  const dir = path.join(ROOT, MANIFEST_DIR)
+  fs.mkdirSync(dir, { recursive: true })
+  fs.writeFileSync(path.join(dir, `${v}.json`), manifestJson(v, digests))
+}
 async function fonts() {
   const sums = {}
   for (const [v, f] of Object.entries(EDITION_FONTS)) {
     const out = path.join(ROOT, 'web/public/qcf', v)
     fs.mkdirSync(out, { recursive: true })
     const sha = {}
+    const sizes = {}
+    const digests = []
     let bytes = 0
     for (let p = 1; p <= 604; p++) {
       const file = path.join(out, `p${p}.woff2`)
@@ -77,10 +94,13 @@ async function fonts() {
       }
       const b = fs.readFileSync(file)
       bytes += b.length
-      sha[p] = sha256(b).slice(0, 16)
+      sha[p] = sha256(b)
+      sizes[p] = b.length
+      digests.push(crypto.createHash('sha256').update(b).digest())
     }
-    const idx = { about: `${f.about} from Quran Foundation (verses.quran.foundation), byte for byte; scripts/qf/mushaf-assets.mjs.`, font: v, fetched: new Date().toISOString().slice(0, 10), pages: 604, bytes, sha256: sha }
+    const idx = { about: `${f.about} from Quran Foundation (verses.quran.foundation), byte for byte; scripts/qf/mushaf-assets.mjs.`, font: v, fetched: new Date().toISOString().slice(0, 10), pages: 604, bytes, sha256: sha, sizes }
     fs.writeFileSync(path.join(out, 'index.json'), JSON.stringify(idx) + '\n')
+    writeManifest(v, Buffer.concat(digests))
     // The V2 index stays where web/src/quran/qcf.ts has always read it.
     if (v === 'v2') fs.writeFileSync(path.join(ROOT, 'web/public/qcf/index.json'), JSON.stringify(idx) + '\n')
     sums[v] = bytes
@@ -162,6 +182,10 @@ function about() {
   console.log(`about: ${Object.entries(index).map(([k, v]) => `${k} ${v.pages.length}`).join(', ')}`)
 }
 
-if (!only || only === 'nashr') nashr()
-if (!only || only === 'about') about()
-if (!only || only === 'fonts') await fonts()
+// Run as a script only: the unit tests import its tables (worker/test/reader-build-0072.test.ts), and an import must not
+// copy, render, fetch or write anything.
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  if (!only || only === 'nashr') nashr()
+  if (!only || only === 'about') about()
+  if (!only || only === 'fonts') await fonts()
+}

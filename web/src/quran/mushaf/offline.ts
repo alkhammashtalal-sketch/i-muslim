@@ -1,13 +1,16 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { fontOrigin, fontUrl, fetchPageWords, PAGE_KEEP_MS } from './pages'
 import type { Edition, EditionKey } from './editions'
+import { checkFontBytes, FONT_CACHE } from './font-verify'
 
 // The whole mushaf offline (add-on 0072-add130 §1.7): one button per print, its size written before it downloads.
 // What is kept: the print's 604 page fonts (Quran Foundation allows caching and bundling them for the app: Developer
 // Terms §3.1) in the service worker's own cache «qcf-fonts», and each page's words from our server, renewed every six
-// days while online (their content is never kept a week: pages.ts). Nothing is downloaded without the press.
+// days while online (their content is never kept a week: pages.ts). Nothing is downloaded without the press. Each font
+// is kept only when its SHA-256 is the app's own entry for its page, and checked again each time it is used
+// (font-verify.ts).
 
-const FONTS = 'qcf-fonts'
+const FONTS = FONT_CACHE
 type Sizes = { bytes: Record<EditionKey, number>; names: number }
 let sizes: Promise<Sizes | null> | null = null
 /** Each print's bytes (its 604 page fonts), as the build measured them (web/public/qcf/editions.json). */
@@ -69,10 +72,19 @@ export async function downloadEdition(e: Edition): Promise<void> {
     for (let p = 1; p <= 604; p++) {
       if (stopFlag) break
       const url = fontUrl(e.font, p)
-      if (!(await c.match(url))) {
+      // A copy kept before (an earlier or stopped download) is checked too; one that fails is fetched again.
+      const kept = await c.match(url)
+      if (!kept || !(await checkFontBytes(e.font, p, await kept.arrayBuffer().catch(() => null)))) {
         const r = await fetch(url)
         if (!r.ok) throw new Error(`font ${p}: ${r.status}`)
-        await c.put(url, r)
+        // Kept only when its SHA-256 is the app's own entry for the page (font-verify.ts); else the download stops
+        // as failed, and nothing unchecked is kept.
+        const bytes = await checkFontBytes(e.font, p, await r.arrayBuffer())
+        if (!bytes) {
+          await c.delete(url)
+          throw new Error(`font ${p}: not the expected file`)
+        }
+        await c.put(url, new Response(bytes, { headers: { 'content-type': 'font/woff2' } }))
       }
       await fetchPageWords(e.codes, p)
       set({ ...state, job: { edition: e.key, done: p } })

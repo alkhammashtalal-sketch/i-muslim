@@ -18,9 +18,15 @@ export function matchPage(words: QcfWord[], complex: ComplexWords): PageMatch {
   const ayat = new Set<string>()
   let n = 0
   let matched = 0
-  // Only Quran words are compared and drawn from QF; the ayah-end marker is the app's own (its number and tap). Any
-  // other kind of row (a pause, sajdah or quarter mark of its own) would be drawn unchecked: the page fails.
-  for (const w of words) if (w.t !== 'word' && w.t !== 'end') mismatches.push({ key: `${w.s}:${w.a}`, p: w.p, qf: w.t, complex: null })
+  // Quran words are compared with the Complex's. The ayah-end mark is drawn from QF's glyph code too (MushafPage's
+  // `{w.c}`: the font's own medallion with its number), so its row's number, as QF writes it in Arabic-Indic digits in
+  // `u` and `q` («٢» for ayah 2), must be the ayah's own: a wrong or missing number fails the page. Any other kind of
+  // row (a pause, sajdah or quarter mark of its own) would be drawn unchecked: the page fails.
+  for (const w of words) {
+    if (w.t === 'end') {
+      if (!endNumberOk(w)) mismatches.push({ key: `${w.s}:${w.a}`, p: w.p, qf: w.q ?? w.u, complex: `end ${arabicIndic(w.a)}` })
+    } else if (w.t !== 'word') mismatches.push({ key: `${w.s}:${w.a}`, p: w.p, qf: w.t, complex: null })
+  }
   const own = words.filter((w) => w.t === 'word')
   for (const w of own) {
     n++
@@ -43,6 +49,27 @@ export function matchPage(words: QcfWord[], complex: ComplexWords): PageMatch {
     if (all && hasEnd && sorted.at(-1) !== all.length) mismatches.push({ key, p: sorted.at(-1)!, qf: null, complex: `ends at ${all.length}` })
   }
   return { ok: n > 0 && mismatches.length === 0, words: n, matched, ayat: [...ayat], mismatches }
+}
+
+/** An ayah number in Arabic-Indic digits (U+0660–U+0669), as QF writes the end mark's text. */
+export const arabicIndic = (n: number) => String(n).replace(/\d/g, (d) => String.fromCharCode(0x0660 + Number(d)))
+/** The end row's number is its ayah's: at least one of QF's two texts, and every one given, equals it. */
+export function endNumberOk(w: QcfWord): boolean {
+  const want = arabicIndic(w.a)
+  const texts = [w.u, w.q].filter((t): t is string => t !== null && t !== undefined)
+  return Number.isInteger(w.a) && w.a > 0 && texts.length > 0 && texts.every((t) => t === want)
+}
+
+/** A print's page as the reader checks it (pages.ts drawPage, and scripts/qf/qcf-match-report.mjs): «۞» written in
+ *  QF's first word of an ayah is the Complex's quarter mark, which its file keeps beside the ayah (hizb: true), taken
+ *  off QF's text for the comparison only where the Complex marks that ayah (drawn as the glyph); then the open tanween
+ *  unified (add123 §1); then matchPage. */
+export function checkPrintPage(words: QcfWord[], complex: ComplexWords, hizb: (sura: number, aya: number) => boolean): PageMatch {
+  const marked = words.map((w) => {
+    const strip = (t: string | null) => (t && t.startsWith('۞ ') && w.p === 1 && w.t === 'word' && hizb(w.s, w.a) ? t.slice(2) : t)
+    return { ...w, q: strip(w.q), u: strip(w.u) }
+  })
+  return matchPage(unifyWords(marked), complex)
 }
 
 /** The whole sura, over all its pages (what «صفحة» draws: all of a sura's pages in QCF, or none): every ayah from 1

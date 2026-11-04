@@ -3,6 +3,7 @@ import { api } from '../api/base'
 import { getQfExtras, knownQfExtras } from './qf-extras'
 import { matchSura, type QcfWord } from './qcf-match'
 import { loadMushaf } from './uthmani'
+import { verifiedFontBytes } from './mushaf/font-verify'
 
 // «صفحة» in Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2): the Madinah Mushaf's own lines, each page in
 // its own font (bundled in the app from web/public/qcf/v2, scripts/qf/qcf-fonts.mjs, credited «من Quran Foundation»).
@@ -34,21 +35,22 @@ export function qcfFontsHere(): Promise<Index | null> {
 
 export const qcfFamily = (page: number) => `QCF2 p${page}`
 const faces = new Map<number, Promise<boolean>>()
-/** Adds a page's font to the document once; true when it has loaded. */
+/** Adds a page's font to the document once, from bytes whose SHA-256 is the app's own manifest entry for that page
+ *  (mushaf/font-verify.ts); true when it has loaded. A mismatch or a missing entry: false, the Complex's text. */
 export function loadQcfFont(page: number): Promise<boolean> {
   let p = faces.get(page)
   if (!p) {
     p =
       typeof document === 'undefined' || typeof FontFace === 'undefined'
         ? Promise.resolve(false)
-        : (() => {
-            const face = new FontFace(qcfFamily(page), `url(/qcf/v2/p${page}.woff2) format('woff2')`, { display: 'block' })
-            document.fonts.add(face)
-            return face.load().then(
-              () => true,
-              () => false,
-            )
-          })()
+        : verifiedFontBytes('v2', page, `/qcf/v2/p${page}.woff2`)
+            .then((bytes) => {
+              if (!bytes) return false
+              const face = new FontFace(qcfFamily(page), bytes, { display: 'block' })
+              document.fonts.add(face)
+              return face.load().then(() => true)
+            })
+            .catch(() => false)
     faces.set(page, p)
   }
   return p
