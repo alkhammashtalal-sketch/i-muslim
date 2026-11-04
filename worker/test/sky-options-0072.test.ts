@@ -373,6 +373,17 @@ describe('the direction marks (Talal, 4 November): symbols at their true directi
   })
 })
 
+describe('Android 10’s web view (Chrome 74, v9 device check): the sky’s timing never takes the page down', () => {
+  it('performance.measure with options is only called inside a try (Chrome 74 throws on that form)', () => {
+    const top = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/SkyTop.tsx'), 'utf8')
+    expect(top).not.toMatch(/performance\.measure\?\.\(/)
+    expect(top.match(/performance\.measure\(/g)).toHaveLength(1)
+    expect(top).toMatch(/try \{\n    performance\.measure\(name, \{ start, end: performance\.now\(\) \}\)\n  \} catch/)
+    expect(top).toContain("measure('sky-layers', t0)")
+    expect(top).toContain("measure('sky-window', t0)")
+  })
+})
+
 describe('the weather kept across a restart of the app (v9 device check): a cache in the web view, not Preferences', () => {
   it('weather.ts keeps its copy in cacheStorage only', () => {
     const src = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/weather.ts'), 'utf8')

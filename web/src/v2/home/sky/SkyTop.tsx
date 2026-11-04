@@ -43,6 +43,15 @@ const tempText = (lang: string, c: number) => {
 
 /** No city yet: the sky is Makkah's (the qibla is not drawn). */
 export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
+/** A named span for Web Inspector and the tests. The options form is User Timing 3 (Chrome 78, Safari 14.1); Android 10's
+ *  web view (Chrome 74) throws on it, which took the whole page down, so it is tried and dropped quietly there. */
+const measure = (name: string, start: number) => {
+  try {
+    performance.measure(name, { start, end: performance.now() })
+  } catch {
+    // not measurable in this web view: nothing to draw depends on it
+  }
+}
 const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
 
@@ -255,7 +264,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
           }
       } else rc.width = rc.height = 0
     }
-    performance.measure?.('sky-layers', { start: t0, end: performance.now() })
+    measure('sky-layers', t0)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, W, H, time, instrument, place?.lat, place?.lng, wx?.state, qibla])
 
@@ -280,7 +289,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     const t0 = performance.now()
     const out = drawWindow(g, data, s, deep ?? undefined)
     // measurable on a device (Web Inspector or a test): each redraw of the window
-    performance.measure?.('sky-window', { start: t0, end: performance.now() })
+    measure('sky-window', t0)
     hits.current = { hits: out.hits, moon: out.moon }
     // where the Moon and the brightest stars are, on the pad (for automation and the page tests; no text is shown)
     const pd = pad.current
