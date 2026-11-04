@@ -251,8 +251,9 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     }
   }, [H])
   // the first screen (add-on 0072-add141 §2): where the next prayer would end with the sky at its full size, against the
-  // tab bar's top; the sky gives up what is needed. The tallest window seen counts (a keyboard that shortens it does
-  // not shrink the sky), and only the page's own sizes change it, not the scroll.
+  // tab bar's top; the sky gives up what is needed. A keyboard that shortens the window does not shrink the sky, and
+  // only the page's own sizes change it, not the scroll. (Android's web view starts taller, before its system bars
+  // are taken away: the window's height now counts, not the tallest seen.)
   useLayoutEffect(() => {
     const el = box.current
     const sc = el?.closest('.scroll') as HTMLElement | null
@@ -262,7 +263,10 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       raf = 0
       const next = sc.querySelector<HTMLElement>('.dt-nextline')
       if (!next) return
-      tall = Math.max(tall, window.innerHeight)
+      // the window's height, but not a keyboard's shortening of it (while a field is being typed in, the tallest seen)
+      const a = document.activeElement as HTMLElement | null
+      const typing = !!a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable)
+      tall = typing ? Math.max(tall, window.innerHeight) : window.innerHeight
       const nav = document.querySelector<HTMLElement>('.v2-nav')
       const fromFoot = nav ? window.innerHeight - nav.getBoundingClientRect().top : 0
       const limit = tall - fromFoot - FIT_GAP
@@ -270,21 +274,28 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       const f = end > limit ? Math.max(FIT_MIN, Math.floor((1 - (end - limit) / H) * 1000) / 1000) : 1
       if (f !== fitRef.current) setFit(f)
     }
-    const soon = () => (raf ||= requestAnimationFrame(run))
-    run()
-    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(soon) : null
+    // what is measured: the next prayer's line, the rain's line and the tab bar, each watched for its size; and the
+    // page above the line, for what comes or goes there (in the apps the line itself comes after the sky, once the
+    // saved place is read from the device)
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => soon()) : null
+    const seen: Element[] = []
     const watch = () => {
-      ro?.disconnect()
-      const next = sc.querySelector('.dt-nextline'), rain = sc.querySelector('.sky-rain-line')
-      if (next) ro?.observe(next)
-      if (rain) ro?.observe(rain)
+      for (const e of [sc.querySelector('.dt-nextline'), sc.querySelector('.sky-rain-line'), document.querySelector('.v2-nav')])
+        if (e && !seen.includes(e)) (seen.push(e), ro?.observe(e))
     }
-    watch()
+    const soon = () => {
+      watch()
+      raf ||= requestAnimationFrame(run)
+    }
+    soon()
+    const mo = typeof MutationObserver !== 'undefined' ? new MutationObserver(soon) : null
+    mo?.observe(sc, { childList: true, subtree: true })
     window.addEventListener('resize', soon)
     const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
     if (fonts && fonts.ready) fonts.ready.then(soon, () => {})
     return () => {
       ro?.disconnect()
+      mo?.disconnect()
       window.removeEventListener('resize', soon)
       if (raf) cancelAnimationFrame(raf)
     }

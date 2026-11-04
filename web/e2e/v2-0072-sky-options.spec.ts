@@ -738,6 +738,44 @@ for (const [width, height] of [[360, 640], [375, 667], [360, 568]] as const)
         }
         if (SHOTS && look === 'maghribi') await page.screenshot({ path: path.join(SHOTS, `first-screen-${width}x${height}${rain ? '-rain' : ''}.png`), animations: 'disabled' })
       })
+test('the first screen follows the page: something new above the next prayer\'s line, the sky gives up that much, and back', async ({ page }) => {
+  // in the apps the line itself comes after the sky (the saved place is read from the device after the first paint):
+  // a node added to the column, which the line's own size does not show
+  await page.setViewportSize({ width: 360, height: 568 })
+  await setup(page, 'maghribi', '2026-11-03T17:35:00+03:00')
+  await openSky(page)
+  let g = await firstScreen(page)
+  expect(g.fit).toBeLessThan(1)
+  expect(g.next.bottom).toBeLessThanOrEqual(g.nav.top)
+  const f0 = g.fit
+  // something more above the line: the sky gives up that much again
+  await page.evaluate(() => {
+    const d = document.createElement('div')
+    d.id = 'more'
+    d.style.cssText = 'height: 30px; flex: none'
+    document.querySelector('.dt-nextline')!.before(d)
+  })
+  await expect.poll(async () => (await firstScreen(page)).fit).toBeLessThan(f0)
+  g = await firstScreen(page)
+  expect(g.next.bottom).toBeLessThanOrEqual(g.nav.top)
+  await page.evaluate(() => document.getElementById('more')!.remove())
+  await expect.poll(async () => (await firstScreen(page)).fit).toBe(f0)
+})
+test('a window that shortens after the launch (Android\'s system bars) shrinks the sky; a keyboard does not', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 })
+  await setup(page, 'khalil', '2026-11-03T17:35:00+03:00')
+  await openSky(page)
+  expect((await firstScreen(page)).fit).toBe(1)
+  await page.setViewportSize({ width: 360, height: 568 })
+  await expect.poll(async () => (await firstScreen(page)).fit).toBeLessThan(1)
+  const g = await firstScreen(page)
+  expect(g.next.bottom).toBeLessThanOrEqual(g.nav.top)
+  // typing in «اسأل»: a keyboard takes 250 px of the window, the sky stays as it is
+  await page.locator('.ask-card textarea, .ask-card input').first().focus()
+  await page.setViewportSize({ width: 360, height: 318 })
+  await page.waitForTimeout(400)
+  expect((await firstScreen(page)).fit).toBe(g.fit)
+})
 test('a phone where it already fits (390×844, 412×915): the sky at its full size, as approved', async ({ page }) => {
   for (const [width, height] of [[390, 844], [412, 915]] as const) {
     await page.setViewportSize({ width, height })
