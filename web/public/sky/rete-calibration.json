@@ -1,0 +1,144 @@
+{
+ "about": "scripts/sky/calibrate-rete.py; image angle of a star = th - RA (degrees from +x, y down), r = rcap/tan((90+23.44)/2) * tan((90-dec)/2)",
+ "maghribi": {
+  "file": "rete-maghribi.webp",
+  "w": 836,
+  "h": 836,
+  "cx": 417.51,
+  "cy": 417.78,
+  "rcap": 394.75,
+  "th": 190.495,
+  "working": true,
+  "rimOuter": 405.03,
+  "epoch": 2026,
+  "fit1504": {
+   "rcap": 398.5,
+   "th": 184.245,
+   "th_ecliptic": 185.845,
+   "rms_px": 10.42,
+   "err_deg": {
+    "Altair": 1.73,
+    "Vega": 1.29,
+    "Rigel": 2.34,
+    "Deneb": 3.16,
+    "Aldebaran": 4.43,
+    "Alphecca": 1.25,
+    "Spica": 2.25,
+    "Arcturus": 3.87
+   },
+   "err_deg_ecliptic_only": {
+    "Altair": 0.16,
+    "Vega": 0.23,
+    "Rigel": 0.63,
+    "Deneb": 2.2,
+    "Aldebaran": 5.3,
+    "Alphecca": 2.82,
+    "Spica": 3.83,
+    "Arcturus": 5.52
+   }
+  },
+  "fit2026": {
+   "rcap": 394.75,
+   "th": 190.495,
+   "th_ecliptic": 185.845,
+   "rms_px": 12.01,
+   "err_deg": {
+    "Altair": 2.99,
+    "Vega": 1.35,
+    "Rigel": 3.29,
+    "Deneb": 2.63,
+    "Aldebaran": 3.24,
+    "Alphecca": 2.47,
+    "Spica": 2.42,
+    "Arcturus": 4.88
+   },
+   "err_deg_ecliptic_only": {
+    "Altair": 6.28,
+    "Vega": 3.34,
+    "Rigel": 6.52,
+    "Deneb": 5.16,
+    "Aldebaran": 7.45,
+    "Alphecca": 3.62,
+    "Spica": 4.39,
+    "Arcturus": 4.31
+   }
+  },
+  "pointers": [
+   {
+    "star": "Altair",
+    "hip": 97649,
+    "tip": [
+     354,
+     195
+    ]
+   },
+   {
+    "star": "Vega",
+    "hip": 91262,
+    "tip": [
+     419,
+     290
+    ]
+   },
+   {
+    "star": "Rigel",
+    "hip": 24436,
+    "tip": [
+     293,
+     706
+    ]
+   },
+   {
+    "star": "Deneb",
+    "hip": 102098,
+    "tip": [
+     366,
+     319
+    ]
+   },
+   {
+    "star": "Aldebaran",
+    "hip": 21421,
+    "tip": [
+     317,
+     572
+    ]
+   },
+   {
+    "star": "Alphecca",
+    "hip": 76267,
+    "tip": [
+     526,
+     307
+    ]
+   },
+   {
+    "star": "Spica",
+    "hip": 65474,
+    "tip": [
+     716,
+     350
+    ]
+   },
+   {
+    "star": "Arcturus",
+    "hip": 69673,
+    "tip": [
+     572,
+     336
+    ]
+   }
+  ]
+ },
+ "khalil": {
+  "file": "rete-khalil.webp",
+  "w": 806,
+  "h": 806,
+  "cx": 402.7,
+  "cy": 403.03,
+  "rcap": 390.78,
+  "th": 172.333,
+  "working": false,
+  "note": "its pointers match no better than chance under its ecliptic ring's orientation: decorative, it does not turn"
+ }
+}
