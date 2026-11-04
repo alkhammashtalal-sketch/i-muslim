@@ -18,8 +18,8 @@ const SHOTS = process.env.SKY_SHOTS ?? ''
 const LOOKS = ['khalil', 'zaman', 'maghribi'] as const
 const T = SKY_TEXT.ar
 
-type Wx = { cloud: number; precip: number; code: number }
-const WX: Record<string, Wx> = { clear: { cloud: 5, precip: 0, code: 0 }, partly: { cloud: 40, precip: 0, code: 2 }, cloudy: { cloud: 92, precip: 0, code: 3 }, rain: { cloud: 96, precip: 0.8, code: 61 } }
+type Wx = { cloud: number; precip: number; code: number; temp: number }
+const WX: Record<string, Wx> = { clear: { cloud: 5, precip: 0, code: 0, temp: 24 }, partly: { cloud: 40, precip: 0, code: 2, temp: 23 }, cloudy: { cloud: 92, precip: 0, code: 3, temp: 21 }, rain: { cloud: 96, precip: 0.8, code: 61, temp: 19 } }
 /** Open-Meteo answered with one state for every hour around the test's moment (the app's own request, unchanged). */
 const meteo: string[] = []
 async function weather(page: Page, w: Wx, at: string) {
@@ -28,7 +28,7 @@ async function weather(page: Page, w: Wx, at: string) {
   const n = (v: number) => time.map(() => v)
   await page.route('https://api.open-meteo.com/**', (r) => {
     meteo.push(r.request().url())
-    return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ hourly: { time, cloud_cover: n(w.cloud), precipitation: n(w.precip), weather_code: n(w.code) } }) })
+    return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ hourly: { time, cloud_cover: n(w.cloud), precipitation: n(w.precip), weather_code: n(w.code), temperature_2m: n(w.temp) } }) })
   })
 }
 async function setup(page: Page, look: string | null, at: string, place: object | null = RIYADH) {
@@ -127,6 +127,22 @@ async function textContrast(page: Page, sel: string, halo: boolean) {
   return out
 }
 
+/** Non-text contrast (WCAG 1.4.11) of a mark drawn in two inks (`data-ink`: its body and its edge): for each pixel of its
+ *  box with the mark hidden, the better of the two against it; the worst over the box. */
+async function markContrast(page: Page, sel: string) {
+  const el = page.locator(sel)
+  const b = (await el.boundingBox())!
+  const dpr = await page.evaluate(() => devicePixelRatio)
+  const x0 = Math.ceil(b.x * dpr) / dpr, y0 = Math.ceil(b.y * dpr) / dpr, x1 = Math.floor(Math.min(390, b.x + b.width) * dpr) / dpr, y1 = Math.floor((b.y + b.height) * dpr) / dpr
+  const inks = (await el.getAttribute('data-ink'))!.split(' ').map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)))
+  await el.evaluate((e) => ((e as HTMLElement).style.visibility = 'hidden'))
+  const bg = await pixels(page, await page.screenshot({ clip: { x: x0, y: y0, width: x1 - x0, height: y1 - y0 } }))
+  await el.evaluate((e) => ((e as HTMLElement).style.visibility = ''))
+  let worst = Infinity
+  for (let i = 0; i < bg.length; i += 4) worst = Math.min(worst, Math.max(...inks.map((k) => ratio(k, [bg[i], bg[i + 1], bg[i + 2]]))))
+  return Math.round(worst * 100) / 100
+}
+
 test('«مظهر يومك»: «الأصلي» first and chosen by default; a choice shows the sky and is kept; «الأصلي» takes it away', async ({ page }) => {
   await setup(page, null, '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=ar')
@@ -205,12 +221,14 @@ for (const look of LOOKS)
       for (const x of marks) expect(x.strict, `${look} ${time} direction mark (every pixel of its box)`).toBeGreaterThanOrEqual(3)
       if (look !== 'zaman') {
         await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', 'القبلة')
-        const q = await textContrast(page, '.sky-mark.is-q', false)
+        const q = await markContrast(page, '[data-dir=q]')
         report.qibla = q
-        for (const x of q) expect(x.strict, `${look} ${time} qibla mark and its word`).toBeGreaterThanOrEqual(4.5)
+        expect(q, `${look} ${time} qibla mark: its brass or its dark edge against every pixel of its box`).toBeGreaterThanOrEqual(3)
       }
-      // no word for the four directions any more
-      await expect(page.locator('.sky-top')).not.toContainText('شمال')
+      // no time with a weather answer here: no temperature, and no placeholder
+      await expect(page.locator('[data-testid=sky-temp]')).toHaveCount(0)
+      // no word for the four directions, nor «القبلة», on the screen any more
+      expect(await page.locator('[data-testid=sky-top]').innerText()).not.toMatch(/شمال|جنوب|شرق|غرب|القبلة/)
       if (SHOTS) fs.writeFileSync(path.join(SHOTS, `contrast-${look}-${time}.json`), JSON.stringify(report, null, 1))
       test.info().attach('contrast.json', { body: JSON.stringify(report, null, 1), contentType: 'application/json' })
     })
@@ -326,8 +344,13 @@ for (const [state, w] of Object.entries(WX))
     } else await expect(line).toHaveCount(0)
     // only what the sky needs, the city rounded to 0.1°
     const u = new URL(meteo.at(-1)!)
-    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,weather_code')
+    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,weather_code,temperature_2m')
     expect(u.searchParams.get('latitude')).toBe('24.7')
+    // the temperature now, one small number, readable in every state
+    const tp = page.locator('[data-testid=sky-temp]')
+    await expect(tp).toHaveText(new Intl.NumberFormat('ar-SA').format(w.temp) + '°')
+    await expect(tp).toHaveAttribute('aria-label', `الحرارة الآن ${new Intl.NumberFormat('ar-SA').format(w.temp)}°`)
+    for (const x of await textContrast(page, '[data-testid=sky-temp]', false)) expect(x.strict, `temperature (${state})`).toBeGreaterThanOrEqual(4.5)
     if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `weather-${state}.png`), animations: 'disabled' })
   })
 
@@ -356,28 +379,85 @@ for (const motion of ['full', 'reduce'] as const)
     test.info().attach('scroll.json', { body: frames.join('\n'), contentType: 'application/json' })
   })
 
-test('no weather request for a position from the GPS (only a city chosen from the list)', async ({ page }) => {
-  await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00', { ...RIYADH, source: 'gps' })
-  const asked: string[] = []
-  await page.route('https://api.open-meteo.com/**', (r) => (asked.push(r.request().url()), r.abort()))
+const PLACE_BTN = 'مكانك'
+async function openPlaceSheet(page: Page) {
+  await page.goto('/today/times?lang=ar')
+  await page.getByRole('button', { name: PLACE_BTN }).first().click()
+  await expect(page.getByRole('button', { name: 'استخدم موقعي' })).toBeVisible()
+}
+
+test('automatic place (GPS, the app’s own flow, granted): the sky and its weather follow it, rounded to 0.1°', async ({ page, context }) => {
+  await context.grantPermissions(['geolocation'])
+  await context.setGeolocation({ latitude: 24.71361, longitude: 46.67532 })
+  await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00', null)
+  await weather(page, WX.partly, '2026-11-03T08:30:00+03:00')
+  await openPlaceSheet(page)
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-sheet.png'), animations: 'disabled' })
+  await page.getByRole('button', { name: 'استخدم موقعي' }).click()
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.place.v1') ?? 'null')?.source)).toBe('gps')
+  await page.goto('/?lang=ar')
+  await page.locator('[data-testid=sky-top]').waitFor()
+  await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', 'partly', { timeout: 15_000 })
+  const u = new URL(meteo.at(-1)!)
+  expect([u.searchParams.get('latitude'), u.searchParams.get('longitude')]).toEqual(['24.7', '46.7'])
+  await expect(page.locator('[data-testid=sky-temp]')).toBeVisible()
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-automatic.png'), animations: 'disabled' })
+})
+
+test('automatic place refused: the message, and the manual city list still there and working', async ({ page }) => {
+  await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00', null)
+  await weather(page, WX.clear, '2026-11-03T08:30:00+03:00')
+  await openPlaceSheet(page)
+  await page.getByRole('button', { name: 'استخدم موقعي' }).click()
+  await expect(page.getByText('لم يُسمح بالموقع. اختر مدينة من القائمة.')).toBeVisible()
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-denied.png'), animations: 'disabled' })
+  await page.getByPlaceholder('ابحث عن مدينة').fill('الرياض')
+  const city = page.locator('.dt-city-list button').first()
+  await expect(city).toBeVisible({ timeout: 20_000 })
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-manual.png'), animations: 'disabled' })
+  await city.click()
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.place.v1') ?? 'null')?.source)).toBe('city')
+  await page.goto('/?lang=ar')
+  await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', 'clear', { timeout: 15_000 })
+})
+
+test('no weather answer: no temperature and no placeholder; the approved sky as it is', async ({ page }) => {
+  await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00')
+  await page.route('https://api.open-meteo.com/**', (r) => r.abort())
   await openSky(page)
   await page.waitForTimeout(1500)
-  expect(asked).toEqual([])
+  await expect(page.locator('[data-testid=sky-temp]')).toHaveCount(0)
   await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', '')
 })
 
-test('the qibla mark: the cube with its word, or the cube alone (two versions for Talal)', async ({ page }) => {
-  for (const v of ['word', 'symbol'] as const) {
+test('the qibla mark, two styles (A the cube at the end of its line, B the seal on the rim): named «القبلة», no word on screen', async ({ page }) => {
+  for (const v of ['A', 'B'] as const) {
     await page.addInitScript((v) => localStorage.setItem('sky-qibla-variant.v1', v), v)
     await setup(page, 'maghribi', '2026-11-03T04:00:00+03:00')
     await openSky(page)
     const q = page.locator('[data-dir=q]')
     await expect(q).toHaveAttribute('aria-label', 'القبلة')
-    await expect(q.locator('.sky-q-word')).toHaveCount(v === 'word' ? 1 : 0)
+    await expect(q).toHaveClass(new RegExp(`q-${v}`))
+    expect(await q.innerText()).toBe('')
+    expect(await markContrast(page, '[data-dir=q]')).toBeGreaterThanOrEqual(3)
     if (SHOTS) {
-      const top = (await page.locator('[data-testid=sky-top]').boundingBox())!
-      await page.screenshot({ path: path.join(SHOTS, `marks-qibla-${v}.png`), clip: { x: 0, y: top.y, width: 390, height: top.height }, animations: 'disabled' })
+      await page.screenshot({ path: path.join(SHOTS, `qibla-${v}.png`), animations: 'disabled' })
+      const b = (await q.boundingBox())!
+      await page.screenshot({ path: path.join(SHOTS, `qibla-${v}-closeup.png`), clip: { x: Math.max(0, b.x - 50), y: b.y - 40, width: Math.min(140, 390 - Math.max(0, b.x - 50)), height: 110 }, scale: 'device', animations: 'disabled' })
     }
     await page.evaluate(() => sessionStorage.clear())
   }
 })
+
+for (const look of LOOKS)
+  for (const [time, at] of [['night', '2026-11-03T04:00:00+03:00'], ['0830', '2026-11-03T08:30:00+03:00']] as const)
+    test(`${look} at ${time} with the weather's answer: the temperature beside the instrument, readable`, async ({ page }) => {
+      await setup(page, look, at)
+      await weather(page, WX.partly, at)
+      await openSky(page)
+      const tp = page.locator('[data-testid=sky-temp]')
+      await expect(tp).toBeVisible({ timeout: 15_000 })
+      for (const x of await textContrast(page, '[data-testid=sky-temp]', false)) expect(x.strict, `${look} ${time} temperature`).toBeGreaterThanOrEqual(4.5)
+      await page.waitForTimeout(300)
+      if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `${look}-${time}-temp.png`), animations: 'disabled' })
+    })

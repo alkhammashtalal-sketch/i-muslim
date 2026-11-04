@@ -1,8 +1,10 @@
 // «سماء» (add-on 0072-add140 §5, with Talal's conditions of 4 November): the weather of the user's SELECTED city in the
 // sky, from Open-Meteo (open-meteo.com: free for non-commercial apps without subscriptions or advertising, no key;
 // data CC BY 4.0, credited on «المصادر والشكر»).
-// - Only a city chosen from the app's list (Place.source 'city'), never the GPS position, and no permission asked.
-// - Only what the sky needs: hourly cloud cover, precipitation and weather code. Its position rounded to 0.1° (about
+// - The saved place: a city chosen from the list, or the position the GPS gave on the user's own tap in the app's place
+//   sheet (web/src/daily/location.ts, the permission the app already has); no new permission is asked.
+// - Only what the sky needs: hourly cloud cover, precipitation, weather code and the temperature (2 m, °C), in one
+//   request. Its position rounded to 0.1° (about
 //   11 km); nothing else is sent. From the device directly (Open-Meteo limits each IP address, so our Worker would be
 //   the wrong place).
 // - At most once an hour per city, kept on the device and used for its whole hour, offline too. A short timeout (6 s);
@@ -13,13 +15,13 @@
 import { deviceStorage } from '../../../storage/device'
 
 export type Weather = 'clear' | 'partly' | 'cloudy' | 'rain'
-export type WeatherNow = { state: Weather; cloud: number; precip: number; at: string }
-type Stored = { lat: number; lng: number; fetched: number; time: string[]; cloud: number[]; precip: number[]; code: number[] }
+export type WeatherNow = { state: Weather; cloud: number; precip: number; temp: number | null; at: string }
+type Stored = { lat: number; lng: number; fetched: number; time: string[]; cloud: number[]; precip: number[]; code: number[]; temp?: number[] }
 
 // a cache, not the person's data: outside the muslim.* keys (not copied to iCloud or the backup file)
 export const WEATHER_KEY = 'sky-weather-cache.v1'
 export const OPEN_METEO = 'https://api.open-meteo.com/v1/forecast'
-export const HOURLY = 'cloud_cover,precipitation,weather_code'
+export const HOURLY = 'cloud_cover,precipitation,weather_code,temperature_2m'
 const HOUR = 3_600_000
 const BACKOFF = 15 * 60_000
 const TIMEOUT = 6_000
@@ -59,7 +61,8 @@ export function hourOf(s: Stored | null, lat: number, lng: number, now: Date): W
     if (d < bd) (bd = d), (best = i)
   }
   if (best < 0 || bd > 3 * HOUR) return null
-  return { state: weatherOf(s.cloud[best], s.precip[best], s.code[best]), cloud: s.cloud[best], precip: s.precip[best], at: s.time[best] }
+  const temp = s.temp?.[best]
+  return { state: weatherOf(s.cloud[best], s.precip[best], s.code[best]), cloud: s.cloud[best], precip: s.precip[best], temp: typeof temp === 'number' && Number.isFinite(temp) ? temp : null, at: s.time[best] }
 }
 
 /** Whether a fetch is due: no copy for this city, or a copy fetched in an earlier clock hour; and no failure in the
@@ -83,10 +86,10 @@ export function weatherNow(lat: number, lng: number, now = new Date(), onFresh?:
         const r = await fetch(weatherUrl(lat, lng), { signal: ctrl?.signal, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' })
         clearTimeout(t)
         if (!r.ok) throw new Error(String(r.status))
-        const j = (await r.json()) as { hourly?: { time: string[]; cloud_cover: number[]; precipitation: number[]; weather_code: number[] } }
+        const j = (await r.json()) as { hourly?: { time: string[]; cloud_cover: number[]; precipitation: number[]; weather_code: number[]; temperature_2m?: number[] } }
         const h = j.hourly
         if (!h?.time?.length) throw new Error('empty')
-        const keep: Stored = { lat: round1(lat), lng: round1(lng), fetched: Date.now(), time: h.time, cloud: h.cloud_cover, precip: h.precipitation, code: h.weather_code }
+        const keep: Stored = { lat: round1(lat), lng: round1(lng), fetched: Date.now(), time: h.time, cloud: h.cloud_cover, precip: h.precipitation, code: h.weather_code, temp: h.temperature_2m }
         deviceStorage.setItem(WEATHER_KEY, JSON.stringify(keep))
         failedAt = null
         onFresh?.()

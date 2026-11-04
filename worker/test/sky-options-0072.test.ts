@@ -253,16 +253,17 @@ describe('the weather (add140 §5)', () => {
     expect(weatherOf(70, 0, 61)).toBe('rain')
     expect(weatherOf(70, 0, 3)).toBe('cloudy')
   })
-  it('Open-Meteo with the city rounded to 0.1°, asking only cloud cover, precipitation and the weather code', () => {
+  it('Open-Meteo with the place rounded to 0.1°, one request for cloud cover, precipitation, weather code and temperature', () => {
     const u = new URL(weatherUrl(24.6877, 46.7219))
     expect(u.origin + u.pathname).toBe('https://api.open-meteo.com/v1/forecast')
     expect(u.searchParams.get('latitude')).toBe('24.7')
     expect(u.searchParams.get('longitude')).toBe('46.7')
-    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,weather_code')
-    expect(HOURLY).not.toMatch(/temperature/)
+    expect(u.searchParams.get('hourly')).toBe('cloud_cover,precipitation,weather_code,temperature_2m')
+    expect(HOURLY).toBe('cloud_cover,precipitation,weather_code,temperature_2m')
     expect([...u.searchParams.keys()].sort()).toEqual(['forecast_days', 'hourly', 'latitude', 'longitude', 'past_days', 'timezone'])
-    const s = { lat: 24.7, lng: 46.7, fetched: 0, time: ['2026-11-03T00:00', '2026-11-03T01:00'], cloud: [10, 80], precip: [0, 0.6], code: [0, 61] }
-    expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T01:10:00Z'))).toMatchObject({ state: 'rain' })
+    const s = { lat: 24.7, lng: 46.7, fetched: 0, time: ['2026-11-03T00:00', '2026-11-03T01:00'], cloud: [10, 80], precip: [0, 0.6], code: [0, 61], temp: [21, 19.6] }
+    expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T01:10:00Z'))).toMatchObject({ state: 'rain', temp: 19.6 })
+    expect(hourOf({ ...s, temp: undefined }, 24.69, 46.72, new Date('2026-11-03T01:10:00Z'))).toMatchObject({ temp: null })
     expect(hourOf(s, 21.4, 39.8, new Date('2026-11-03T01:10:00Z'))).toBeNull() // another city
     expect(hourOf(s, 24.69, 46.72, new Date('2026-11-03T09:00:00Z'))).toBeNull() // too far from the forecast
     expect(WEATHER_KEY).toBe('sky-weather-cache.v1')
@@ -277,10 +278,12 @@ describe('the weather (add140 §5)', () => {
     expect(due(null, 24.7, 46.7, t, t - 5 * 60_000)).toBe(false) // a failure 5 minutes ago
     expect(due(null, 24.7, 46.7, t, t - 16 * 60_000)).toBe(true) // the one next try
   })
-  it('only for a city chosen from the list (never the GPS position); no temperature anywhere in the sky', () => {
+  it('for the saved place, a city from the list or the GPS position of the app’s own place sheet; the temperature shown only with an answer', () => {
     const top = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/SkyTop.tsx'), 'utf8')
-    expect(top).toMatch(/if \(!place \|\| place\.source !== 'city'\) return setWx\(null\)/)
-    for (const f of ['SkyTop.tsx', 'weather.ts', 'strings.ts', 'sky-top.css']) expect(fs.readFileSync(path.join(WEB, 'src/v2/home/sky', f), 'utf8'), f).not.toMatch(/temperature|sky-temp/i)
+    expect(top).toMatch(/if \(!place\) return setWx\(null\)/)
+    expect(top).toMatch(/\{wx\?\.temp != null && \(/)
+    // no new plugin, permission or native file: the place comes from web/src/daily/location.ts as for the prayer times
+    expect(top).not.toMatch(/@capacitor\/geolocation|navigator\.geolocation/)
   })
   it('the app may reach Open-Meteo (CSP connect-src), and nothing else new', () => {
     const h = fs.readFileSync(path.join(WEB, 'public/_headers'), 'utf8')
@@ -360,7 +363,8 @@ describe('the direction marks (Talal, 4 November): symbols at their true directi
     const m = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/Marks.tsx'), 'utf8')
     expect(m).toMatch(/className="sky-mark is-n" role="img" aria-label=\{t\.points\.n\}/)
     expect(m).toMatch(/\(\['e', 's', 'w'\] as const\)\.map/)
-    expect(m).toMatch(/className=\{`sky-mark is-q q-\$\{variant\}`\} role="img" aria-label=\{t\.points\.q\}/)
+    expect(m).toMatch(/className=\{`sky-qibla q-\$\{style\}`\} role="img" aria-label=\{t\.points\.q\}/)
+    expect(m).not.toMatch(/sky-q-word/) // no word «القبلة» on the screen, only its accessible name
     expect(SKY_TEXT.ar.points.q).toBe('القبلة')
   })
 })

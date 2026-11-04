@@ -142,16 +142,18 @@
   min-width: 22px;
   height: 22px;
 }
-.sky-mark.is-q {
-  height: 20px;
-  padding: 0 4px;
+.sky-qibla {
+  /* the qibla's brass mark: no band (a crafted detail of the instrument), its dark edge holds it 3:1 on light skies */
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: block;
+  line-height: 0;
+  filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.45));
+  pointer-events: none;
 }
-.sky-q-word {
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 20px;
-  white-space: nowrap;
-  color: var(--lc);
+.sky-qibla svg {
+  display: block;
+  transform-origin: 50% 50%;
 }
 .sky-pad {
   position: absolute;
@@ -405,4 +407,21 @@
   font-size: 0.8125rem;
   line-height: 1.6;
   color: #5d4f3a;
+}
+/* the temperature now: one small quiet number at the top of the sky, on its own soft band (4.5:1, measured) */
+.sky-temp {
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 18px;
+  height: 22px;
+  padding: 0 7px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 0.01em;
+  color: var(--lc);
+  background: var(--lb);
+  outline: 2px solid var(--lb);
+  box-shadow: 0 0 7px 5px var(--lb);
+  pointer-events: none;
 }

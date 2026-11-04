@@ -143,7 +143,7 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
       <div ref={inner} className="sky-viewer-inner" style={{ transformOrigin: `${CX}px ${CY}px`, clipPath: `circle(${R}px at ${CX}px ${CY}px)`, WebkitClipPath: `circle(${R}px at ${CX}px ${CY}px)` }} aria-hidden="true">
         <canvas ref={cv} />
       </div>
-      <Marks className="is-viewer" pts={{ n: [CX, CY - R - 16], s: [CX, CY + R + 16], e: [CX - R - 16, CY], w: [CX + R + 16, CY], q: [NaN, NaN] }} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} variant="word" />
+      <Marks className="is-viewer" pts={{ n: [CX, CY - R - 16], s: [CX, CY + R + 16], e: [CX - R - 16, CY], w: [CX + R + 16, CY], q: [NaN, NaN] }} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} />
       <div ref={pad} className="sky-pad" style={{ left: CX - R, top: CY - R, width: 2 * R, height: 2 * R, borderRadius: '50%' }} tabIndex={0} role="application" aria-label={t.wholeSky} data-testid="sky-viewer-pad" />
       {zoom.k > 1 && (
         <div className="sky-tools is-viewer" style={{ top: CY + R + 34 }}>

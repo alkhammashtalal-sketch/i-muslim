@@ -22,7 +22,7 @@ import { attachGestures, type Zoom } from './gestures'
 import { moonCard, starCard, starLabel, type Card } from './info'
 import { SKY_TEXT, fill } from './strings'
 import { weatherNow, type WeatherNow } from './weather'
-import { Marks, qiblaVariant } from './Marks'
+import { Marks, qiblaStyle } from './Marks'
 import { navigate } from '../../../quran/route'
 import RAIN from '../../../../../data/sky-rain.json'
 import { SkyCard } from './SkyCard'
@@ -34,6 +34,11 @@ const toSources = () => openToday(SOURCES_PATH)
 import './sky-top.css'
 
 const SkyViewer = lazy(() => import('./SkyViewer'))
+/** The temperature in the reader's digits, rounded, °C (a true minus sign below zero). */
+const tempText = (lang: string, c: number) => {
+  const n = Math.round(c)
+  return (n < 0 ? '\u2212' : '') + new Intl.NumberFormat(lang === 'ar' ? 'ar-SA' : lang, { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
+}
 
 /** No city yet: the sky is Makkah's (the qibla is not drawn). */
 export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
@@ -141,8 +146,9 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
   }, [instrument, time, L, wx?.state])
   // the weather: read now and at each tick; a fresh answer from Open-Meteo is drawn when it comes
   useEffect(() => {
-    // only a city chosen from the list, never the GPS position (Talal's condition, 4 November)
-    if (!place || place.source !== 'city') return setWx(null)
+    // the saved place, chosen from the list or located by the GPS on the user's own tap (the app's place sheet); only
+    // its position rounded to 0.1° leaves the device (weather.ts)
+    if (!place) return setWx(null)
     const read = () => setWx(weatherNow(place.lat, place.lng, new Date(), () => setWx(weatherNow(place.lat, place.lng))))
     read()
   }, [place, tick])
@@ -228,7 +234,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     const gn = prep(near.current, W + 2 * M, -M, cd)
     if (gn) drawClouds(gn, data, { ...s, W: W + 2 * M }, 'front')
     const gr = prep(frame.current, W, 0)
-    if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place }))
+    if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place, style: qiblaStyle() }))
     // the rain: a few fine streaks on a 48 px tile that falls by its own height (light and sparse, add-on 0072-add140 §5)
     const rc = rainRef.current
     if (rc) {
@@ -404,7 +410,14 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
         {/* the direction marks above the near clouds (their bands must not be veiled), receding with the instrument */}
         <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }}>
             {labels && (
-            <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} variant={qiblaVariant()} />
+            <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} style={qiblaStyle()} />
+          )}
+          {wx?.temp != null && (
+            // the temperature now (Talal's correction of v7): one small quiet number at the top of the sky by the
+            // instrument, °C, on its own soft band; nothing at all without a weather answer
+            <span className="sky-temp" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} role="img" aria-label={fill(t.tempNow, { n: tempText(lang, wx.temp) })} data-testid="sky-temp">
+              <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
+            </span>
           )}
         </div>
         {zoomed && (

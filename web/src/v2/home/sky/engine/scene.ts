@@ -43,7 +43,7 @@ export type SceneInput = {
   /** the city's weather now (add-on 0072-add140 §5); absent: the approved look («غائم جزئيًا») */
   weather?: 'clear' | 'partly' | 'cloudy' | 'rain'
 }
-export type SceneOut = { view: View; hits: Hit[]; moon: { x: number; y: number; r: number } | null; b: Bodies; R: number; Rin: number; labels: { n: [number, number]; s: [number, number]; e: [number, number]; w: [number, number]; q: [number, number] } | null }
+export type SceneOut = { view: View; hits: Hit[]; moon: { x: number; y: number; r: number } | null; b: Bodies; R: number; Rin: number; labels: { n: [number, number]; s: [number, number]; e: [number, number]; w: [number, number]; q: [number, number] | [number, number, number] } | null }
 
 export const COMPASS = { R: 156, RIN: 132 }
 export const ZAMAN_RO = 109
@@ -157,7 +157,7 @@ function rays(g: CanvasRenderingContext2D, s: SceneInput, L: SceneLook, R: numbe
   g.restore()
 }
 
-function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: number, Rin: number, qibla: number, mirror: boolean, L: SceneLook) {
+function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: number, Rin: number, qibla: number, mirror: boolean, L: SceneLook, style: 'A' | 'B' = 'A') {
   g.save(); g.strokeStyle = L.ring.stroke; g.lineWidth = 1.4; g.beginPath(); g.arc(CX, CY, R, 0, 7); g.stroke()
   g.lineWidth = 0.8; g.strokeStyle = L.ring.thin; g.beginPath(); g.arc(CX, CY, Rin + 1, 0, 7); g.stroke(); g.beginPath(); g.arc(CX, CY, R - 3, 0, 7); g.stroke()
   for (let a = 5; a < 360; a += 10) {
@@ -167,18 +167,22 @@ function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: num
   }
   for (let a = 45; a < 360; a += 90) { const t = a * D2R; g.fillStyle = L.ring.stroke; g.beginPath(); g.arc(CX - Math.sin(t) * (R + 9), CY - Math.cos(t) * (R + 9), 1.6, 0, 7); g.fill() }
   // the qibla from the user's city: map view (east right) or the looking-up view (east left); none without a city
-  if (!Number.isFinite(qibla)) { g.restore(); return [NaN, NaN] as [number, number] }
+  if (!Number.isFinite(qibla)) { g.restore(); return [NaN, NaN, 0] as [number, number, number] }
   const q = qibla * D2R, ux = (mirror ? -1 : 1) * Math.sin(q), uy = -Math.cos(q)
-  // the qibla's shaft, on a halo of the band's colour so it stands 3:1 against whatever is under it; its head, the small
-  // cube, is a mark of the page (web/src/v2/home/sky/Marks.tsx) with its accessible name «القبلة»
-  const shaft = (w: number, c: string) => {
-    g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'
-    g.beginPath(); g.moveTo(CX + ux * (R + 4), CY + uy * (R + 4)); g.lineTo(CX + ux * (R + 22), CY + uy * (R + 22)); g.stroke()
+  // the qibla (Talal, 4 November): a crafted mark of the page (web/src/v2/home/sky/Marks.tsx) with its accessible name
+  // «القبلة». Style A sits at the end of a fine engraved index line drawn here along the exact bearing; style B is a
+  // seal fitted on the rim, with no line.
+  if (style === 'A') {
+    const engrave = (w: number, c: string, off: number) => {
+      g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'
+      g.beginPath(); g.moveTo(CX + ux * (R - 22) + uy * off, CY + uy * (R - 22) - ux * off); g.lineTo(CX + ux * (R + 17) + uy * off, CY + uy * (R + 17) - ux * off); g.stroke()
+    }
+    engrave(2.4, 'rgba(30,18,4,0.55)', 0.6) // the cut's shadow
+    engrave(1.1, L.ring.qibla, 0) // the brass edge of the cut
   }
-  shaft(5, L.band ?? 'rgba(9,22,64,0.9)')
-  shaft(1.8, L.ring.qibla)
   g.restore()
-  return [CX + ux * (R + 28), CY + uy * (R + 28)] as [number, number]
+  const at = style === 'A' ? R + 27 : R - 1
+  return [CX + ux * at, CY + uy * at, (Math.atan2(ux, -uy) * 180) / Math.PI] as [number, number, number]
 }
 
 function clouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: SceneLook, which: 'behind' | 'front', R: number) {
@@ -300,7 +304,7 @@ export function drawWindow(g: CanvasRenderingContext2D, d: SkyData, s: SceneInpu
 
 /** The frame over the window: the compass ring with its ticks and the qibla (options 1 and 3), or Muhammad Zaman's
  *  ring as photographed (option 2). Returns where the cardinal points' names go. */
-export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, opts: { qibla: boolean } = { qibla: true }): SceneOut['labels'] {
+export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, opts: { qibla: boolean; style?: 'A' | 'B' } = { qibla: true }): SceneOut['labels'] {
   const L = LOOKS[s.direction][s.time]
   const { CX, CY } = s
   if (s.instrument === 'zaman') {
@@ -308,10 +312,10 @@ export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput
     g.drawImage(d.img['zaman-ring'], CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc)
     // the four directions inside the window's rim, overhead (north up, east left)
     const r = Math.min(m.a1, m.a2) * sc - 11
-    return { n: [CX, CY - r], s: [CX, CY + r], e: [CX - r, CY], w: [CX + r, CY], q: [NaN, NaN] }
+    return { n: [CX, CY - r], s: [CX, CY + r], e: [CX - r, CY], w: [CX + r, CY], q: [NaN, NaN, 0] }
   }
   const { R, Rin, working } = geometry(d, s)
-  const q = compassRing(g, CX, CY, R, Rin, opts.qibla ? s.qibla : NaN, !working, L)
+  const q = compassRing(g, CX, CY, R, Rin, opts.qibla ? s.qibla : NaN, !working, L, opts.style ?? 'A')
   const b13 = R - 13
   // the map view (option 3) has east on the right; the looking-up view (option 1) on the left
   return { n: [CX, CY - b13], s: [CX, CY + b13], e: [working ? CX + b13 : CX - b13, CY], w: [working ? CX - b13 : CX + b13, CY], q }
