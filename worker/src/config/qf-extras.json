@@ -13,7 +13,7 @@
     { "mp3quran": 74, "ar": "علي بن عبدالرحمن الحذيفي", "en": "Ali Al-Hudhaifi", "match": ["hudhaifi", "huthaifi", "hudhaify", "huthaify", "alhuthaifi"], "qf": null }
   ],
   "muallim": { "qf": 12, "style": "Muallim", "ar": "محمود خليل الحصري (المعلّم)", "en": "Mahmoud Khalil Al-Husary (Muallim)", "idSource": "https://api.quran.com/api/v4/resources/recitations?language=en (read 4 Nov 2026: id 12, «Mahmoud Khalil Al-Husary», style «Muallim»; the same routes and shapes as QF's Content API by https://api-docs.quran.foundation/docs/quickstart/migration/)" },
-  "passed": [],
+  "passed": [12],
   "audioOrigins": ["https://download.quranicaudio.com"],
   "pages": { "mushaf": 1, "font": "v2", "fontBase": "https://verses.quran.foundation/fonts/quran/hafs/v2/woff2" }
 }

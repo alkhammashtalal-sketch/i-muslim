@@ -132,8 +132,8 @@ describe('the flag on: they appear', () => {
     expect(j.source.name).toBe('Quran Foundation')
   })
 
-  it('none listed until the timing check has written `passed` (the repository has none today)', async () => {
-    expect((config as ExtrasConfig).passed).toEqual([])
+  it('none of the ten listed until the timing check has written `passed` (the repository has only «المعلّم»\'s 12, 4 Nov)', async () => {
+    expect((config as ExtrasConfig).passed).toEqual([12])
     const j = (await (await get('/api/qf/reciters', ON, fakeQf().fetcher, config as ExtrasConfig))!.json()) as { reciters: unknown[] }
     expect(j.reciters).toEqual([])
   })
