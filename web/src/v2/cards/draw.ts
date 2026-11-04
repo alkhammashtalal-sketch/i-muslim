@@ -953,13 +953,59 @@ function lattice(ctx: CanvasRenderingContext2D, W: number, H: number, color: str
   ctx.restore()
 }
 
+/** The grounds of the designs drawn by code (r7), each drawn once for its size and scale and copied onto every card of
+ *  it: «زليج» redrew its lattices, arches and bands for each card, and a phone's web view rasterised them all again
+ *  when the pictures were made (on Android 14, 14 of the 17 s of a switch to it, add-on 0072-add134). The card's canvas
+ *  is new and clear when its ground is drawn, of the same size and scale as the copy's, so it gets the same pixels as
+ *  drawing the ground on it, and its context the same state after them. The latest kept, up to the pixels of three
+ *  stories (the five covers and the preview are small; a file's ground is full size). */
+const codeGrounds = new Map<string, { canvas: HTMLCanvasElement; ctx: CanvasRenderingContext2D }>()
+const GROUND_PIXELS = 3 * 1080 * 1920
+const GROUND_STATE = ['fillStyle', 'strokeStyle', 'lineWidth', 'lineCap', 'lineJoin', 'miterLimit', 'lineDashOffset', 'globalAlpha', 'globalCompositeOperation', 'shadowBlur', 'shadowColor', 'shadowOffsetX', 'shadowOffsetY', 'font', 'textAlign', 'textBaseline', 'direction', 'imageSmoothingEnabled', 'imageSmoothingQuality', 'filter'] as const
+
+function codeGround(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, scale: number) {
+  const { W, H } = d
+  const art = pics.art ?? null
+  const art2 = pics.art2 ?? null
+  const key = `${d.style}|${W}x${H}|${scale}|${art?.src ?? ''}|${art2?.src ?? ''}`
+  let g = codeGrounds.get(key)
+  if (g) codeGrounds.delete(key)
+  else {
+    const canvas = document.createElement('canvas')
+    canvas.width = ctx.canvas.width
+    canvas.height = ctx.canvas.height
+    const gx = canvas.getContext('2d')!
+    // as drawPage sets up the card's context before its ground
+    gx.scale(scale, scale)
+    gx.textBaseline = 'middle'
+    d.ill!.draw!(gx, W, H, art, art2)
+    g = { canvas, ctx: gx }
+  }
+  codeGrounds.set(key, g)
+  let px = 0
+  for (const x of codeGrounds.values()) px += x.canvas.width * x.canvas.height
+  for (const [k, x] of codeGrounds) {
+    if (px <= GROUND_PIXELS || x === g) break
+    px -= x.canvas.width * x.canvas.height
+    codeGrounds.delete(k)
+  }
+  ctx.save()
+  ctx.setTransform(1, 0, 0, 1, 0, 0)
+  ctx.drawImage(g.canvas, 0, 0)
+  ctx.restore()
+  const to = ctx as unknown as Record<string, unknown>
+  const from = g.ctx as unknown as Record<string, unknown>
+  for (const k of GROUND_STATE) if (k in from && to[k] !== from[k]) to[k] = from[k]
+  ctx.setLineDash(g.ctx.getLineDash())
+}
+
 /** The ground and frame of a card of the design (A: lapis, frame and corners; B: paper; C: the tone, the lattice, the
- *  large star and the band). `rtl`: the reading side is the right. */
-function ground(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, tone: Tone, rtl: boolean, body: boolean) {
+ *  large star and the band). `rtl`: the reading side is the right. `scale`: the card's, for a design drawn by code. */
+function ground(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, tone: Tone, rtl: boolean, body: boolean, scale: number) {
   const { W, H } = d
   if (d.ill?.draw) {
     // A design drawn by code (r7), over its pieces of art where it has them.
-    d.ill.draw(ctx, W, H, pics.art ?? null, pics.art2 ?? null)
+    codeGround(ctx, d, pics, scale)
     return
   }
   if (d.ill) {
@@ -1642,7 +1688,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
     }
   }
   if (p.kind === 'cover') {
-    ground(ctx, d, pics, o.deck.tone, rtl, false)
+    ground(ctx, d, pics, o.deck.tone, rtl, false, scale)
     if (d.ill) drawCoverIll(ctx, o, d)
     else drawCover2(ctx, o, d, pics)
     canvas.dataset.scale = '1.00'
@@ -1651,7 +1697,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
     return canvas
   }
   if (p.kind === 'closing' && d.ill) {
-    ground(ctx, d, pics, o.deck.tone, rtl, false)
+    ground(ctx, d, pics, o.deck.tone, rtl, false, scale)
     drawClosingIll(ctx, o, d, pics, i)
     canvas.dataset.scale = '1.00'
     canvas.dataset.fits = 'true'
@@ -1663,7 +1709,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
       ctx.fillStyle = SAND
       ctx.fillRect(0, 0, W, H)
       lattice(ctx, W, H, '#a8462f', 0.1)
-    } else ground(ctx, d, pics, o.deck.tone, rtl, false)
+    } else ground(ctx, d, pics, o.deck.tone, rtl, false, scale)
     drawClosing(ctx, o, d, pics, i)
     canvas.dataset.scale = '1.00'
     canvas.dataset.fits = 'true'
@@ -1671,7 +1717,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
     return canvas
   }
   const tone = toneOf(o.deck, p.section.tone)
-  ground(ctx, d, pics, tone, rtl, true)
+  ground(ctx, d, pics, tone, rtl, true, scale)
   if (d.ill) chromeIll(ctx, o, d, i)
   else chrome(ctx, o, d, i, p.section.heading)
   // The pieces at the base sizes, or smaller (to MIN_SCALE) when one long text has the card to itself: never cut, and
