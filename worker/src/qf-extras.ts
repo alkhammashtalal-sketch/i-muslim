@@ -217,7 +217,9 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
     const v1 = url.searchParams.get('v') === '1'
     const field = v1 ? 'code_v1' : 'code_v2'
     const mushaf = v1 ? (cfg.pages.v1Mushaf ?? 2) : cfg.pages.mushaf
-    return edge(v1 ? request : new Request(`${url.origin}${p}`), async () => {
+    // The cache key: the path alone for V2, and the path with «?font=v1» for 1405. Not the request's own URL: before
+    // 065aff38 the route ignored ?v=1 and cached V2 answers under it for three days (seen on next, 4 November).
+    return edge(new Request(`${url.origin}${p}${v1 ? '?font=v1' : ''}`), async () => {
       type W = { position?: number; char_type_name?: string; code_v1?: string; code_v2?: string; line_number?: number; text_uthmani?: string; text_qpc_hafs?: string; page_number?: number }
       const words: { s: number; a: number; p: number; t: string; c: string; l: number; u: string | null; q: string | null }[] = []
       for (let n = 1; n <= 3; n++) {

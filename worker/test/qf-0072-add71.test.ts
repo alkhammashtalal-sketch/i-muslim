@@ -196,6 +196,25 @@ describe('the flag on: they appear', () => {
     expect(v2.font).toBe('v2')
     expect(v2.words[0].c).toBe('ﱋ')
   })
+
+  it('the page cache keys (4 Nov): the path alone for V2, «?font=v1» for 1405, never the old ?v=1 entries', async () => {
+    const keys: string[] = []
+    const store = new Map<string, Response>()
+    const g = globalThis as { caches?: unknown }
+    const before = g.caches
+    g.caches = { default: { match: async (k: Request) => store.get(k.url)?.clone(), put: async (k: Request, r: Response) => { keys.push(k.url); store.set(k.url, r) } } }
+    try {
+      // an old V2 answer cached under ?v=1 by the route before 065aff38 is not read
+      store.set('https://x/api/qf/page/1?v=1', new Response(JSON.stringify({ font: 'v2' })))
+      const j = (await (await get('/api/qf/page/1?v=1', ON, fakeQf().fetcher))!.json()) as { font: string }
+      expect(j.font).toBe('v1')
+      await get('/api/qf/page/1?v=1&x=2', ON, fakeQf().fetcher)
+      await get('/api/qf/page/1?v=9', ON, fakeQf().fetcher)
+      expect(keys.map((k) => new URL(k).pathname + new URL(k).search)).toEqual(['/api/qf/page/1?font=v1', '/api/qf/page/1'])
+    } finally {
+      g.caches = before
+    }
+  })
 })
 
 describe('Content Sync (QF_SYNC), the only way to keep their audio offline', () => {
