@@ -45,7 +45,7 @@ export type Block =
   | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
-  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean }
+  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean }
   /** The app's own words (a lesson's «ماذا تفعل», the name's «أثره في قلبك», the answer's generated explanation): under
    *  their `title` on every card (the section's heading when it is the same, else a line of its own over the text), with
    *  `note` («شرح أعدّه التطبيق») where the screen shows one. */
@@ -175,7 +175,7 @@ const WAQF_SALA = /\u06D6(?=\s)/g
  *  `splitAyah` and it is longer than a card, by its waqf marks); any other text by its sentences; a sentence longer than
  *  a card by its joined clauses; one still longer by its pauses («،» «؛» «:»). Never inside «…», {…}, ﴿…﴾, (…) or […],
  *  which are guarded over the whole text. */
-export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false): Span[] {
+export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false, speech = false): Span[] {
   const t = block.text
   if (block.kind === 'ayah') {
     if (!splitAyah || fits(t, true)) return [[0, t.length]]
@@ -203,6 +203,14 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
     // and an isnad so long that it and the matn's first clause fill more than a card (al-Hudaybiya in «تشجير»): its
     // first piece cut between the matn's words, the isnad still with the matn's first word on its card
     spans = spans.flatMap(([a, b]) => (a > 0 || fits(t.slice(a, b), true) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, loose, /\s+/g, a, b)))))
+  }
+  // A hadith's translation that a card cannot hold even drawn smaller (layoutSectionX asks): its quoted speech ("…",
+  // “…”, «…») cut at its sentences, then its clauses, then its pauses, as the hadith's own; an ayah quoted in it ({…},
+  // ﴿…﴾) still never.
+  if (speech && block.kind === 'quote' && block.speech) {
+    const loose = guarded(t.replace(/[«»"“”]/g, ' '))
+    for (const re of [END, CLAUSE, PAUSE])
+      spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, cutsOf(t, loose, re, a, b))))
   }
   return spans.filter(([a, b]) => b > a)
 }
@@ -316,12 +324,17 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
       : [b],
   )
   for (const block of blocks) {
-    const units = spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah).map(([a, b]) => block.text.slice(a, b))
-    // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card).
-    // Once one is found, the others are not tried at every smaller size (add-on 0072-add134).
-    units.forEach((u, k) => {
-      if (fits && m.piece(block, u, k === 0, section) > m.room && !m.fits(block, u, k === 0, section)) fits = false
-    })
+    const cut = (speech: boolean) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah, speech).map(([a, b]) => block.text.slice(a, b))
+    /** Whether a card holds each unit, drawn smaller if it must. Once one is found that none does, the others are not
+     *  tried at every smaller size (add-on 0072-add134). */
+    const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
+    let units = cut(false)
+    // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card);
+    // a hadith's translation is cut inside its quoted speech first (Block speech).
+    if (fits && !held(units)) {
+      if (block.kind === 'quote' && block.speech) units = cut(true)
+      if (!held(units)) fits = false
+    }
     const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)
     /** Runs of units from `from`, each as many as `cap` holds (one at least). */
     const greedy = (from: number, cap: number) => {

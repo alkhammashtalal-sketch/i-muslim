@@ -100,7 +100,7 @@ function hadithBlocks(h: ToolHadith, lang: string, label?: string): Block[] {
   const by = [h.grade, h.attribution].filter(Boolean).join(AR_SEP)
   const out: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: by || undefined, source: t.hadithSource, label, big: true }]
   const tr = lang !== 'ar' ? h.translation : undefined
-  if (tr?.text) out.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: t.hadithSource, label: t.translationLabel })
+  if (tr?.text) out.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: t.hadithSource, label: t.translationLabel, speech: true })
   return out
 }
 
@@ -147,7 +147,7 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
       const by = [q.grade, q.hadith.attribution && q.hadith.attribution.trim() !== q.ref.trim() ? q.hadith.attribution : q.ref].filter(Boolean).join(AR_SEP)
       blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by, source: a.srcHadith, big: true })
       const tr = lang !== 'ar' ? translations[q.hadith.id] : undefined
-      if (tr?.text) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: a.srcHadith, label: L(TOOLS, lang).translationLabel })
+      if (tr?.text) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: a.srcHadith, label: L(TOOLS, lang).translationLabel, speech: true })
     } else {
       const src = sourceOfQuote(q)
       const book = src === 'book239' || src === 'tawhid' ? bookTitle(q.ref) : ''
@@ -255,7 +255,8 @@ export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boole
   const trDir = tr ? contentDir(tr.lang) : 'ltr'
   const by = [ar.grade, ar.attribution].filter(Boolean).join(AR_SEP)
   const hadith: Block[] = [{ kind: 'quote', text: ar.text, lang: 'ar', dir: 'rtl', by: by || undefined, source: hadeethEncSource(ar, lang), big: true }]
-  if (tr?.text?.trim()) hadith.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: trDir, source: hadeethEncSource(tr, lang), label: trLabel })
+  // HadeethEnc's translation: its quoted speech cut only when a card could not hold it otherwise (model.ts Block speech)
+  if (tr?.text?.trim()) hadith.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: trDir, source: hadeethEncSource(tr, lang), label: trLabel, speech: true })
   const sections: Section[] = [{ id: 'hadith', label: h.hadith, heading: h.hadith, blocks: hadith, tone: 'hadith' }]
   const meaning = (row: Hadith, translated: boolean): Block[] =>
     row.explanation?.trim() ? [{ kind: 'quote', text: row.explanation, lang: row.lang, dir: translated ? trDir : 'rtl', source: hadeethEncSource(row, lang), label: translated ? trLabel : undefined }] : []

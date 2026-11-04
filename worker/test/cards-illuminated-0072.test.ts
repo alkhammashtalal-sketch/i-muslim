@@ -440,3 +440,34 @@ describe('a narrative hadith: its isnad ends at its narrator’s «قال:» (ad
     expect(shorter).toBeGreaterThan(300)
   })
 })
+
+// Add-on 0072-add134: HadeethEnc's English translation of 4560 quotes the Prophet's words in "…", 382 letters with no
+// cut outside them, and left the hadith off «تذهيب» and «تشجير». A hadith's translation (Block speech) is cut inside its
+// quoted speech then, as the hadith's own (add-on 0072-add112 §3); only when no card holds it otherwise.
+describe('a hadith’s translation: its quoted speech cut only when no card holds it (add-on 0072-add134)', () => {
+  // its English row in data/samples (HadeethEnc's text as stored)
+  const EN = (
+    fs
+      .readFileSync(path.join(ROOT, 'data/samples/hadith.sample.jsonl'), 'utf8')
+      .split('\n')
+      .filter((l) => l.trim())
+      .map((l) => JSON.parse(l) as { id: string; lang: string; hadeeth: string })
+      .find((r) => r.id === '4560' && r.lang === 'en') as { hadeeth: string }
+  ).hadeeth
+  const tr = (speech: boolean): Block => ({ kind: 'quote', text: EN, lang: 'en', dir: 'ltr', source: 'HadeethEnc', label: 'Translation', speech })
+  const byLetters = (n: number): Measure => ({ room: n, gap: 0, piece: (_b, text) => text.length, fits: (_b, text) => text.length <= n })
+  it('a card of 300 letters (the speech is 382): the speech cut at its sentences, joined back letter for letter', () => {
+    const x = layoutSectionX(sec([tr(true)], 'Hadith'), byLetters(300))
+    expect(x.fits).toBe(true)
+    const pieces = x.cards.flat()
+    expect(pieces.map((p) => p.text).join('')).toBe(EN)
+    expect(pieces.length).toBeGreaterThan(2)
+    for (const p of pieces) expect(p.text.length).toBeLessThanOrEqual(300)
+  })
+  it('another quoted text is never cut inside its quotes: the section is left out', () => {
+    expect(layoutSectionX(sec([tr(false)], 'Hadith'), byLetters(300)).fits).toBe(false)
+  })
+  it('a card that holds it as it is: the same cards with or without the mark', () => {
+    for (const n of [700, 400]) expect(layoutSectionX(sec([tr(true)], 'Hadith'), byLetters(n)).cards.map((c) => c.map((p) => p.text))).toEqual(layoutSectionX(sec([tr(false)], 'Hadith'), byLetters(n)).cards.map((c) => c.map((p) => p.text)))
+  })
+})
