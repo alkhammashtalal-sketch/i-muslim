@@ -40,7 +40,11 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
   const { lang } = useI18n()
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const sky = useDaySky()
-  const place = useSkyPlace()
+  const placeNow = useSkyPlace()
+  // the same place object while the place is the same (the clock's pulse reads it anew every 30 s), so the gestures
+  // and their pending tap are not set up again
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const place = useMemo(() => placeNow, [placeNow?.lat, placeNow?.lng, placeNow?.timeZone, placeNow?.name])
   const where = place ?? STAND_IN
   const offset = useHijriOffset()
   const [data, setData] = useState<SkyBundle | null>(null)
@@ -161,6 +165,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
       g.setTransform(s.dpr, 0, 0, s.dpr, -x0 * s.dpr, 0)
       return g
     }
+    const t0 = performance.now()
     const M = 40 // the drift's room on each side
     const gf = prep(far.current, W + 2 * M, -M)
     if (gf) {
@@ -171,6 +176,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     if (gn) drawClouds(gn, data, { ...s, W: W + 2 * M }, 'front')
     const gr = prep(frame.current, W, 0)
     if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place }))
+    performance.measure?.('sky-layers', { start: t0, end: performance.now() })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, W, H, time, instrument, place?.lat, place?.lng])
 
@@ -192,8 +198,18 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     }
     const g = setup(win.current)
     if (!g) return
+    const t0 = performance.now()
     const out = drawWindow(g, data, s, deep ?? undefined)
+    // measurable on a device (Web Inspector or a test): each redraw of the window
+    performance.measure?.('sky-window', { start: t0, end: performance.now() })
     hits.current = { hits: out.hits, moon: out.moon }
+    // where the Moon and the brightest stars are, on the pad (for automation and the page tests; no text is shown)
+    const pd = pad.current
+    if (pd) {
+      const px = CX - R, py = CY - R
+      pd.dataset.moon = out.moon ? `${(out.moon.x - px).toFixed(1)},${(out.moon.y - py).toFixed(1)}` : ''
+      pd.dataset.stars = out.hits.slice(0, 6).map((h) => `${(h.x - px).toFixed(1)},${(h.y - py).toFixed(1)}`).join(' ')
+    }
     // the faint twinkle: the brightest stars' light again, in three groups that breathe out of step
     twk.current.forEach((c, j) => {
       const tg = setup(c)

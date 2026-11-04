@@ -7,6 +7,7 @@ import { isNative } from '../native/platform'
 import { AlertSettings } from '../native/AlertSettings'
 import { AppIconSettings } from '../native/AppIconSettings'
 import { LookSettings } from '../v2/home/sky/LookSettings'
+import { homeLookOf } from '../v2/home/sky/look'
 import { BackupSettings } from '../storage/BackupSettings'
 import { FajrAlarmSettings } from '../native/FajrAlarmSettings'
 import type { FontSize, Settings } from '../settings'
@@ -135,7 +136,7 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
         </div>
       </section>
       {/* «مظهر يومك» (sky options, improvement 6): «الأصلي» or one of the three «سماء» instruments. */}
-      <LookSettings lang={lang} value={settings.look} onChange={(look) => update({ look })} />
+      <LookSettings lang={lang} value={homeLookOf(settings.look)} onChange={(look) => update({ look })} />
       {/* V2 (c13, SettingsAfter): where the explanation comes from first, one choice per type, kept on the device. */}
       <section className="v2-set-section" aria-labelledby="set-sources">
         <h3 id="set-sources">{a.setSources}</h3>

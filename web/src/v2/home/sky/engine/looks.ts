@@ -100,7 +100,8 @@ function times(n: SceneLook): Record<SkyTime, SceneLook> {
   const day: SceneLook = {
     ...n,
     look: { ...n.look, sky: ['#3f78c0', '#a9c8ea'], mw: { ...n.look.mw, alpha: 0 }, star: { ...n.look.star, maglim: -2, alpha: 0 }, lines: null, horizon: 'rgba(120,92,40,0.45)', below: 0.75, moon: { ...n.look.moon, halo: 0.2, alpha: 0.6, earthshine: 0 } },
-    page: [[0, '#4f86c8'], [0.32, '#7fabdf'], [0.56, '#bcd5ee'], [1, '#eef1f2']],
+    // lighter at the top than the r3 morning (#4f86c8), so the dark «مسلم» reads at 4.5:1 or more
+    page: [[0, '#a3c4ea'], [0.32, '#b6d0ee'], [0.56, '#cfe0f2'], [1, '#eef1f2']],
     glow: 'rgba(255,255,255,0.12)',
     mwRes: 1,
     sun: { disc: 1, glow: 0.6, glowRgb: [255, 240, 200] },

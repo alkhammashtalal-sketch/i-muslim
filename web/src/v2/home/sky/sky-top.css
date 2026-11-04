@@ -26,6 +26,9 @@
   background: #f8f2e4;
   border-color: rgba(176, 138, 62, 0.75);
 }
+:root[data-look] .dt-nextline-sub {
+  color: #5d4f3a;
+}
 
 .sky-top {
   position: relative;

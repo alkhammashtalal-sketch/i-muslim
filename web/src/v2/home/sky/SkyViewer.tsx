@@ -2,6 +2,7 @@
 // with the same map: pinch, move, double tap, more names as it comes closer, a tap for a card. Opened by zooming out
 // of the compass or by its button; closed by «إغلاق» or Esc. No instrument here: only the sky.
 import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import type { Lang } from '../../../../../shared/api'
 import { bodies, lstDeg, precessor, type LatLng, type SkyTime } from './engine/astro'
 import { clipPath, drawLines, drawMilkyWay, drawMoon, drawStars, type Catalog, type Hit, type View } from './engine/draw'
@@ -67,6 +68,11 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
     if (deep && zoom.k > 1.6) hs = hs.concat(drawStars(g, v, deep, L.look, { maglim: Math.min(7, 5.5 + Math.log2(zoom.k) * 1.2) }))
     const moon = drawMoon(g, v, data.moonTex, b, 22, dpr, L.look)
     hits.current = { hits: hs, moon }
+    const pd = pad.current
+    if (pd) {
+      pd.dataset.moon = moon ? `${(moon.x - CX + R).toFixed(1)},${(moon.y - CY + R).toFixed(1)}` : ''
+      pd.dataset.stars = hs.slice(0, 6).map((h) => `${(h.x - CX + R).toFixed(1)},${(h.y - CY + R).toFixed(1)}`).join(' ')
+    }
     // the horizon ring and its four points
     g.strokeStyle = L.ring.stroke; g.lineWidth = 1.2; g.beginPath(); g.arc(CX, CY, R, 0, Math.PI * 2); g.stroke()
     // names: the brightest at once, more as it comes closer
@@ -125,7 +131,8 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
     [t.points.e, CX - R - 16, CY],
     [t.points.w, CX + R + 16, CY],
   ] as const
-  return (
+  // on the page itself (a portal): the home's sky block contains its paint, which would hold a fixed overlay inside it
+  return createPortal(
     <div className={`sky-viewer t-${time}`} role="dialog" aria-modal="true" aria-label={t.wholeSky} data-testid="sky-viewer" style={{ background: L.page.length ? `linear-gradient(180deg, ${L.page.map(([a, c]) => `${c} ${Math.round(a * 100)}%`).join(', ')})` : undefined }}>
       <div className="sky-viewer-head">
         <h2>{t.wholeSky}</h2>
@@ -152,6 +159,7 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
         </div>
       )}
       {card && <SkyCard card={card} close={t.close} source={t.source} onClose={() => setCard(null)} />}
-    </div>
+    </div>,
+    document.body,
   )
 }

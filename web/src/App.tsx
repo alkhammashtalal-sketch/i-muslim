@@ -17,6 +17,7 @@ import { Books } from './library/Books'
 import { Quran } from './quran/Quran'
 import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
+import { homeLookOf } from './v2/home/sky/look'
 import { HowFoundSheet } from './trust/HowFound'
 import { announceReply, announceStage } from './voice/bus'
 import { StarterSheet } from './starter/StarterSheet'
@@ -98,6 +99,7 @@ function useHashView() {
 
 export default function App() {
   const [settings, update] = useSettings()
+  const look = homeLookOf(settings.look)
   const { lang, content } = settings
   // The recitation's lock-screen controls (Media Session), reading the interface language at each change.
   const langRef = useRef(lang)
@@ -512,9 +514,9 @@ export default function App() {
                 {/* The second version's home page (reply 0032 B, c01): «اسأل» first, the day card, the sections. The
                     question box keeps its place in both states (the slots stay put), so a voice session started on the
                     home page goes on in the conversation: it stays mounted, hidden, while that session is open. */}
-                {turns.length === 0 && settings.look !== 'original' && (
-                  <Suspense fallback={<div style={{ height: settings.look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
-                    <SkyTop instrument={settings.look} />
+                {turns.length === 0 && look !== 'original' && (
+                  <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
+                    <SkyTop instrument={look} />
                   </Suspense>
                 )}
                 {turns.length === 0 && <NextPrayerLine />}

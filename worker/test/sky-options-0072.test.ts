@@ -201,16 +201,19 @@ describe('«مظهر يومك» (improvement 6): «الأصلي» by default, no
     expect(homeLookOf('sky')).toBe('original')
     expect(homeLookOf('zaman')).toBe('zaman')
   })
-  it('settings.ts: «الأصلي» in the defaults, read through homeLookOf, and not written when it is the default', () => {
+  it('settings.ts: «الأصلي» when absent, read through homeLookOf, and not written when it is the default', () => {
     const src = fs.readFileSync(path.join(WEB, 'src/settings.ts'), 'utf8')
-    expect(src).toMatch(/const DEFAULTS: Settings = \{[^}]*look: HOME_LOOK_DEFAULT/)
+    // the defaults' line stays as day-only-0043 holds it; `look` absent is «الأصلي»
+    expect(src).toContain("const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }")
+    expect(src).toMatch(/look\?: HomeLook/)
     expect(src).toMatch(/s\.look = homeLookOf\(stored\.look\)/)
-    expect(src).toMatch(/look === HOME_LOOK_DEFAULT \? rest : settings/)
+    expect(src).toMatch(/homeLookOf\(look\) === HOME_LOOK_DEFAULT \? rest : settings/)
   })
   it('App.tsx imports the sky lazily and draws it only for a chosen option', () => {
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
     expect(app).toMatch(/const SkyTop = lazy\(\(\) => import\('\.\/v2\/home\/sky\/SkyTop'\)\)/)
-    expect(app).toMatch(/settings\.look !== 'original' && \(/)
+    expect(app).toMatch(/const look = homeLookOf\(settings\.look\)/)
+    expect(app).toMatch(/look !== 'original' && \(/)
     expect(app).not.toMatch(/from '\.\/v2\/home\/sky\/(SkyTop|engine)/)
   })
   it('no default-path file imports the engine, the loader or the sky’s CSS', () => {

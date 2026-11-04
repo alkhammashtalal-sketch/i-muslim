@@ -5,14 +5,15 @@ import { contentFor } from './v2/lang/served'
 import { firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
 import { HOME_LOOK_DEFAULT, homeLookOf, type HomeLook } from './v2/home/sky/look'
+// «مظهر يومك» (`look`): absent means «الأصلي», the default (homeLookOf)
 
 export type FontSize = 'sm' | 'md' | 'lg'
 /** `lang` is the interface (one of the ten); `content` the language of the sources' translations (reply 0033 §أ1):
  *  the same as `lang`, or any other served language with the English interface. */
-export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look: HomeLook }
+export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook }
 
 const KEY = 'imuslim.settings.v1'
-const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar', look: HOME_LOOK_DEFAULT }
+const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }
 
 function load(): Settings {
   let stored: Partial<Settings> = {}
@@ -47,7 +48,7 @@ export function useSettings() {
     try {
       // «الأصلي» is not written: for a user who never chose a look, the stored settings stay exactly as before
       const { look, ...rest } = settings
-      deviceStorage.setItem(KEY, JSON.stringify(look === HOME_LOOK_DEFAULT ? rest : settings))
+      deviceStorage.setItem(KEY, JSON.stringify(homeLookOf(look) === HOME_LOOK_DEFAULT ? rest : settings))
     } catch {
       // storage unavailable (private mode): settings live for this session only
     }

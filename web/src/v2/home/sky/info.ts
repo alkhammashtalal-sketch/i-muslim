@@ -34,7 +34,9 @@ export function moonCard(at: Date, place: LatLng & { timeZone: string }, lang: L
 }
 
 export type StarSources = { stars: string; names: Names['source']; cons: string }
-export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, src: StarSources, lang: Lang): Card {
+/** The sources as the card names them, short (the data files carry them in full: web/public/sky/*.json). */
+export const SHORT = { stars: 'HYG v4.1 (Hipparcos), CC BY-SA 4.0', iau: 'IAU WGSN, HYG v4.1, CC BY-SA 4.0', ar: 'd3-celestial 0.7.35, BSD-3-Clause', cons: 'd3-celestial 0.7.35, BSD-3-Clause' }
+export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src: StarSources, lang: Lang): Card {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const hip = cat.hip[i]
   const nm = names.names[String(hip)]
@@ -42,13 +44,13 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, src:
   const c = cons.names[abbr]
   const conName = c ? (lang === 'ar' ? c.ar : (c[lang as 'fr'] ?? (lang === 'en' ? c.en : c.la))) || c.la : abbr
   const rows: Row[] = []
-  if (nm?.ar) rows.push({ label: t.arName, value: nm.ar, source: names.source.ar })
-  if (nm?.iau) rows.push({ label: t.iauName, value: nm.iau, source: names.source.iau })
-  rows.push({ label: t.magnitude, value: num(lang, cat.mag[i], 2), source: src.stars })
-  if (conName) rows.push({ label: t.constellation, value: conName, source: src.cons })
+  if (nm?.ar) rows.push({ label: t.arName, value: nm.ar, source: SHORT.ar })
+  if (nm?.iau) rows.push({ label: t.iauName, value: nm.iau, source: SHORT.iau })
+  rows.push({ label: t.magnitude, value: num(lang, cat.mag[i], 2), source: SHORT.stars })
+  if (conName) rows.push({ label: t.constellation, value: conName, source: SHORT.cons })
   const pc = cat.dist[i]
   const ly = pc > 0 ? pc * 3.26156 : NaN
-  rows.push({ label: t.distance, value: Number.isFinite(ly) ? fill(t.lightYears, { n: num(lang, ly < 100 ? Math.round(ly * 10) / 10 : Math.round(ly), ly < 100 ? 1 : 0) }) : t.unknown, source: src.stars })
+  rows.push({ label: t.distance, value: Number.isFinite(ly) ? fill(t.lightYears, { n: num(lang, ly < 100 ? Math.round(ly * 10) / 10 : Math.round(ly), ly < 100 ? 1 : 0) }) : t.unknown, source: SHORT.stars })
   // the title: the name in the reader's language where the source has one, else the IAU name, else its catalogue number
   const title = (lang === 'ar' && nm?.ar) || nm?.iau || (nm?.bayer ? `${nm.bayer} ${c?.la ?? abbr}` : `HIP ${hip}`)
   return { kind: 'star', title, lines: [], rows }
