@@ -116,17 +116,18 @@ function marks(g: CanvasRenderingContext2D, v: View, L: SceneLook) {
 function photo(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: SceneLook) {
   const name = s.weather === 'cloudy' || s.weather === 'rain' ? (s.time === 'night' ? null : 'cloudy') : L.photo?.name
   const im = name ? d.img[`sky-${name}`] : null
-  if (!im || !L.photo) return
+  if (!im || (!L.photo && !(s.weather === 'cloudy' || s.weather === 'rain'))) return
   const H = s.cardsTop, W = s.W
   const sc = Math.max(W / im.width, H / im.height), w = im.width * sc, h = im.height * sc
-  const a = L.photo.alpha * (s.weather === 'clear' ? 0.55 : 1)
+  const cloudy = s.weather === 'cloudy' || s.weather === 'rain'
+  const a = cloudy ? 0.92 : (L.photo?.alpha ?? 0) * (s.weather === 'clear' ? 0.55 : 1)
   scratchPhoto ??= document.createElement('canvas')
   const c = scratchPhoto, k = Math.min(2, s.dpr)
   c.width = Math.ceil(W * k); c.height = Math.ceil(H * k)
   const o = c.getContext('2d')!
   o.setTransform(k, 0, 0, k, 0, 0); o.globalCompositeOperation = 'source-over'; o.clearRect(0, 0, W, H)
   o.drawImage(im, (W - w) / 2, H - h, w, h)
-  if (L.photo.tint) { o.globalCompositeOperation = 'source-atop'; const t = L.photo.tint; o.fillStyle = `rgba(${t[0]},${t[1]},${t[2]},${t[3]})`; o.fillRect(0, 0, W, H) }
+  if (L.photo?.tint && !cloudy) { o.globalCompositeOperation = 'source-atop'; const t = L.photo!.tint!; o.fillStyle = `rgba(${t[0]},${t[1]},${t[2]},${t[3]})`; o.fillRect(0, 0, W, H) }
   o.globalCompositeOperation = 'destination-in'
   const f = o.createLinearGradient(0, 0, 0, H)
   f.addColorStop(0, 'rgba(0,0,0,0)'); f.addColorStop(0.25, 'rgba(0,0,0,1)'); f.addColorStop(0.75, 'rgba(0,0,0,1)'); f.addColorStop(1, 'rgba(0,0,0,0)')
@@ -141,7 +142,7 @@ function rays(g: CanvasRenderingContext2D, s: SceneInput, L: SceneLook, R: numbe
   if (!L.rays) return
   const [r, gg, b] = L.rays.rgb, A = L.rays.alpha * (s.weather === 'cloudy' || s.weather === 'rain' ? 0.5 : 1)
   g.save()
-  g.beginPath(); g.rect(0, 0, s.W, s.cardsTop - 30); g.clip()
+  g.beginPath(); g.rect(-60, 0, s.W + 120, s.cardsTop - 30); g.clip()
   g.globalCompositeOperation = 'lighter'
   const N = 9
   for (let i = 0; i < N; i++) {
@@ -238,7 +239,7 @@ export function drawGlow(g: CanvasRenderingContext2D, s: SceneInput) {
   const R = s.instrument === 'zaman' ? ZAMAN_RO : COMPASS.R
   const gl = g.createRadialGradient(s.CX, s.CY, R * (s.instrument === 'zaman' ? 0.5 : 0.7), s.CX, s.CY, R * (s.instrument === 'zaman' ? 2.1 : 1.9))
   gl.addColorStop(0, L.glow); gl.addColorStop(1, 'rgba(0,0,0,0)')
-  g.fillStyle = gl; g.fillRect(0, 0, s.W, s.H)
+  g.fillStyle = gl; g.fillRect(-60, 0, s.W + 120, s.H)
 }
 export function drawClouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, which: 'behind' | 'front') {
   const L = LOOKS[s.direction][s.time], R = s.instrument === 'zaman' ? ZAMAN_RO : COMPASS.R

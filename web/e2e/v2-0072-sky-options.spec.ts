@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { SKY_TEXT } from '../src/v2/home/sky/strings'
+import RAIN from '../../data/sky-rain.json' with { type: 'json' }
 
 // «سماء» options of «مظهر يومك» (relay/w1/0072-talal-sky-options.md): the picker in the settings and its keeping; the
 // default «الأصلي» loading nothing of the sky; each instrument at night and at 08:30 on a fixed clock; the still scene
@@ -17,6 +18,18 @@ const SHOTS = process.env.SKY_SHOTS ?? ''
 const LOOKS = ['khalil', 'zaman', 'maghribi'] as const
 const T = SKY_TEXT.ar
 
+type Wx = { cloud: number; precip: number; code: number; temp: number }
+const WX: Record<string, Wx> = { clear: { cloud: 5, precip: 0, code: 0, temp: 24 }, partly: { cloud: 40, precip: 0, code: 2, temp: 23 }, cloudy: { cloud: 92, precip: 0, code: 3, temp: 21 }, rain: { cloud: 96, precip: 0.8, code: 61, temp: 19 } }
+/** Open-Meteo answered with one state for every hour around the test's moment (the app's own request, unchanged). */
+async function weather(page: Page, w: Wx, at: string, temp: 'off' | 'line' = 'off') {
+  const t0 = Date.parse(at) - 24 * 3600_000
+  const time = Array.from({ length: 72 }, (_, i) => new Date(t0 + i * 3600_000).toISOString().slice(0, 13) + ':00')
+  const n = (v: number) => time.map(() => v)
+  await page.route('https://api.open-meteo.com/**', (r) =>
+    r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ hourly: { time, cloud_cover: n(w.cloud), precipitation: n(w.precip), rain: n(w.precip), weather_code: n(w.code), temperature_2m: n(w.temp) } }) }),
+  )
+  if (temp === 'line') await page.addInitScript(() => localStorage.setItem('sky-temperature.v1', 'line'))
+}
 async function setup(page: Page, look: string | null, at: string, place: object | null = RIYADH) {
   await page.clock.setFixedTime(new Date(at))
   await page.addInitScript(
@@ -140,12 +153,14 @@ test('«مظهر يومك»: «الأصلي» first and chosen by default; a cho
 
 test('the default path loads nothing of the sky: no /sky/ file, no sky chunk, no data-look', async ({ page }) => {
   const asked: string[] = []
-  page.on('request', (r) => asked.push(new URL(r.url()).pathname))
+  const hosts: string[] = []
+  page.on('request', (r) => (asked.push(new URL(r.url()).pathname), hosts.push(new URL(r.url()).host)))
   await setup(page, null, '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=ar')
   await page.locator('.day-date').waitFor()
   await page.waitForTimeout(1500)
   expect(asked.filter((p) => p.startsWith('/sky/') || /\/sky\/(SkyTop|SkyViewer|engine\/)/.test(p) || /astronomy-engine/.test(p))).toEqual([])
+  expect(hosts.filter((h) => h.includes('open-meteo'))).toEqual([])
   expect(await page.evaluate(() => document.documentElement.dataset.look ?? null)).toBeNull()
 })
 
@@ -172,7 +187,12 @@ for (const look of LOOKS)
       }
       await gate('brand', '.v2-brand .wordmark', false)
       await gate('nextline', '.dt-nextline-main, .dt-nextline-sub', false)
-      if (look !== 'zaman') await gate('cardinals', '.sky-cardinals span', true)
+      if (look !== 'zaman') {
+        // the compass's names on their bands (add140 E4): 4.5:1 against every pixel of each name's box
+        const r = await textContrast(page, '.sky-cardinals span', false)
+        report.cardinals = r
+        for (const x of r) expect(x.strict, `${look} ${time} cardinal «${x.text}» (every pixel of its box)`).toBeGreaterThanOrEqual(4.5)
+      }
       if (SHOTS) fs.writeFileSync(path.join(SHOTS, `contrast-${look}-${time}.json`), JSON.stringify(report, null, 1))
       test.info().attach('contrast.json', { body: JSON.stringify(report, null, 1), contentType: 'application/json' })
     })
@@ -233,7 +253,13 @@ test('the map: a double tap zooms, more names, «رجوع إلى البوصلة�
   const sc = page.locator('[data-testid=sky-card-star]')
   await expect(sc).toBeVisible()
   await expect(sc).toContainText(T.magnitude)
-  await expect(sc).toContainText('HYG v4.1')
+  // Arabic words only (CLAUDE.md §8), the sources' Latin names on «المصادر والشكر» (the card's link)
+  expect(await sc.innerText()).not.toMatch(/[A-Za-z]/)
+  await expect(sc.locator('[data-testid=sky-card-sources]')).toHaveText(T.allSources)
+  // Sirius's −1.44: a true minus before the digits, left to right in its own isolate
+  const num = sc.locator('.sky-card-num').first()
+  expect(await num.textContent()).toBe('\u2212١٫٤٤')
+  expect(await num.evaluate((e) => getComputedStyle(e).direction)).toBe('ltr')
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'whole-sky-star-card.png'), animations: 'disabled' })
   const r = await textContrast(page, '[data-testid=sky-card-star] h3, [data-testid=sky-card-star] dt, [data-testid=sky-card-star] dd', false)
   for (const t of r) expect(t.strict, `star card «${t.text}»`).toBeGreaterThanOrEqual(4.5)
@@ -256,10 +282,66 @@ test('a tap on the Moon opens its card: the Hijri night and the phase; on a star
   await expect(card).toContainText('٢٣')
   await expect(card).toContainText('جمادى الأولى')
   await expect(card).toContainText(T.phases.waningCrescent)
-  await expect(card).toContainText('astronomy-engine')
+  expect(await card.innerText()).not.toMatch(/[A-Za-z]/)
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'zaman-night-moon-card.png'), animations: 'disabled' })
   const r = await textContrast(page, '[data-testid=sky-card-moon] h3, [data-testid=sky-card-moon] p', false)
   for (const t of r) expect(t.strict, `moon card «${t.text}»`).toBeGreaterThanOrEqual(4.5)
   await card.getByRole('button', { name: T.close }).click()
   await expect(card).toHaveCount(0)
 })
+
+for (const [state, w] of Object.entries(WX))
+  test(`the weather «${state}» (Open-Meteo for the city): its sky; the rain alone brings the supplication as stored`, async ({ page }) => {
+    await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00')
+    await weather(page, w, '2026-11-03T08:30:00+03:00')
+    await openSky(page)
+    await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', state, { timeout: 15_000 })
+    await page.waitForTimeout(400)
+    const line = page.locator('[data-testid=sky-rain-line]')
+    if (state === 'rain') {
+      await expect(line).toBeVisible()
+      await expect(line.locator('.sky-rain-text')).toHaveText(RAIN.hadeeth)
+      await expect(line.locator('.sky-rain-ref')).toHaveText(`${RAIN.grade} · ${RAIN.attribution}`)
+      await expect(line).toHaveAttribute('href', '/hadith/65527')
+      for (const t of await textContrast(page, '.sky-rain-text, .sky-rain-ref', false)) expect(t.strict, `rain line «${t.text}»`).toBeGreaterThanOrEqual(4.5)
+      expect(await drawn(page, '.sky-rain')).toBeGreaterThan(10)
+    } else await expect(line).toHaveCount(0)
+    await expect(page.locator('[data-testid=sky-temp]')).toHaveCount(0) // off by default
+    if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `weather-${state}.png`), animations: 'disabled' })
+  })
+
+test('the temperature: off by default; the second version a small number in the time line', async ({ page }) => {
+  await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00')
+  await weather(page, WX.clear, '2026-11-03T08:30:00+03:00', 'line')
+  await openSky(page)
+  const t = page.locator('[data-testid=sky-temp]')
+  await expect(t).toBeVisible({ timeout: 15_000 })
+  await expect(t).toHaveText('٢٤°')
+  for (const x of await textContrast(page, '[data-testid=sky-temp]', false)) expect(x.strict, 'temperature').toBeGreaterThanOrEqual(4.5)
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'temperature-line.png'), animations: 'disabled' })
+})
+
+for (const motion of ['full', 'reduce'] as const)
+  test(`the scroll (${motion}): the instrument recedes and fades, the clouds part; the page's sky stays`, async ({ page }) => {
+    if (motion === 'reduce') await page.emulateMedia({ reducedMotion: 'reduce' })
+    await setup(page, 'maghribi', '2026-11-03T04:00:00+03:00')
+    await openSky(page)
+    const sc = page.locator('main.scroll')
+    const frames: string[] = []
+    for (const [k, y] of [0, 110, 220, 330].entries()) {
+      await sc.evaluate((e, y) => e.scrollTo(0, y), y)
+      await page.waitForTimeout(150)
+      const st = await page.locator('.sky-instr').first().evaluate((e) => ({ o: Number(getComputedStyle(e).opacity), t: (e as HTMLElement).style.transform }))
+      frames.push(JSON.stringify(st))
+      if (k === 0) expect(st.o).toBe(1)
+      if (k === 3) expect(st.o).toBeLessThan(0.05)
+      if (k === 2) {
+        if (motion === 'full') expect(st.t).toMatch(/scale\(0\.[6-9]/)
+        else expect(st.t).toBe('')
+      }
+      if (SHOTS && motion === 'full') await page.screenshot({ path: path.join(SHOTS, `scroll-${k + 1}.png`), animations: 'disabled' })
+    }
+    // the page's own sky stays behind everything
+    expect(await page.evaluate(() => getComputedStyle(document.querySelector('.column')!).backgroundImage)).toMatch(/gradient/)
+    test.info().attach('scroll.json', { body: frames.join('\n'), contentType: 'application/json' })
+  })

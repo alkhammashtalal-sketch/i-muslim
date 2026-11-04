@@ -127,9 +127,10 @@
   padding: 0 7px;
   height: 22px;
   line-height: 22px;
-  border-radius: 11px;
+  /* square corners: a rounded one would leave the ring's gold in the box's corners; the soft edge is the shadow's */
+  border-radius: 0;
   background: var(--lb);
-  box-shadow: 0 0 6px 3px var(--lb);
+  box-shadow: 0 0 7px 4px var(--lb);
   text-align: center;
   font-family: 'Amiri', serif;
   font-weight: 700;

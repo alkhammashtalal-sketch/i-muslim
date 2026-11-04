@@ -147,6 +147,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
   // the scroll (add-on 0072-add140 §3): the instrument recedes (smaller, fainter, a little higher) until it is gone, the
   // clouds part and fade; the page's sky stays. With reduced motion, a plain fade.
   const instr = useRef<HTMLDivElement>(null)
+  const instrLabels = useRef<HTMLDivElement>(null)
   const cloudsBox = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = box.current?.closest('.scroll') as HTMLElement | null
@@ -156,9 +157,10 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
       raf = 0
       const p = Math.max(0, Math.min(1, el.scrollTop / (H * 0.85)))
       const still = reduced()
-      if (instr.current) {
-        instr.current.style.opacity = String(1 - p)
-        instr.current.style.transform = still || p === 0 ? '' : `translateY(${(-p * 48).toFixed(1)}px) scale(${(1 - 0.32 * p).toFixed(3)})`
+      for (const e of [instr.current, instrLabels.current]) {
+        if (!e) continue
+        e.style.opacity = String(1 - p)
+        e.style.transform = still || p === 0 ? '' : `translateY(${(-p * 48).toFixed(1)}px) scale(${(1 - 0.32 * p).toFixed(3)})`
       }
       if (cloudsBox.current) {
         cloudsBox.current.style.opacity = String(1 - 0.9 * p)
@@ -218,7 +220,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     const M = 40 // the drift's room on each side
     const gf = prep(far.current, W + 2 * M, -M, cd)
     if (gf) {
-      drawGlow(gf, s)
+      drawGlow(gf, { ...s, W: W + 2 * M })
       drawClouds(gf, data, { ...s, W: W + 2 * M }, 'behind')
     }
     const gn = prep(near.current, W + 2 * M, -M, cd)
@@ -392,7 +394,15 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
             </div>
           </div>
           <canvas ref={frame} className="sky-frame" aria-hidden="true" />
-          {labels && (
+          <div ref={pad} className="sky-pad" style={{ left: CX - Rw, top: CY - Rw, width: 2 * Rw, height: 2 * Rw }} tabIndex={0} role="application" aria-label={fill(t.scene, { place: placeName })} data-testid="sky-pad" />
+        </div>
+        <div className="sky-clouds sky-clouds-near" aria-hidden="true">
+          <canvas ref={near} className="sky-near" />
+          <canvas ref={rainRef} className="sky-rain" />
+        </div>
+        {/* the compass's names above the near clouds (their bands must not be veiled), receding with the instrument */}
+        <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }} aria-hidden="true">
+            {labels && (
             <div className="sky-cardinals" aria-hidden="true" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }}>
               <span style={{ left: labels.n[0], top: labels.n[1] }}>{t.points.n}</span>
               <span style={{ left: labels.s[0], top: labels.s[1] }}>{t.points.s}</span>
@@ -401,11 +411,6 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
               {Number.isFinite(labels.q[0]) && <span className="is-q" style={{ left: labels.q[0], top: labels.q[1] + 14 }}>{t.points.q}</span>}
             </div>
           )}
-          <div ref={pad} className="sky-pad" style={{ left: CX - Rw, top: CY - Rw, width: 2 * Rw, height: 2 * Rw }} tabIndex={0} role="application" aria-label={fill(t.scene, { place: placeName })} data-testid="sky-pad" />
-        </div>
-        <div className="sky-clouds sky-clouds-near" aria-hidden="true">
-          <canvas ref={near} className="sky-near" />
-          <canvas ref={rainRef} className="sky-rain" />
         </div>
         {zoomed && (
           <div className="sky-tools">
