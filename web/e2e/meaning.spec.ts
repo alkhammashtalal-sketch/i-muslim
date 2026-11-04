@@ -2,6 +2,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import ar from '../src/i18n/ar'
+import { textView } from './helpers/text-view'
 import en from '../src/i18n/en'
 import hi from '../src/i18n/hi'
 import id from '../src/i18n/id'
@@ -110,6 +111,8 @@ test('ar: the answer card, its other sources and «the full text» show no Engli
 })
 
 test('ar: the surah read ayah by ayah has no English meaning', async ({ page }) => {
+  // The sura view's own mode switch (the new reader's «آية آية» leads to the same view).
+  await textView(page)
   await page.goto('/quran/112?lang=ar')
   await page.getByRole('radio', { name: ar.modeAyah }).click()
   await expect(page.locator('.ayah-list li').first()).toBeVisible()

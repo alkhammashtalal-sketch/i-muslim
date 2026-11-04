@@ -99,14 +99,15 @@ export function v4Palette(mode: TajweedMode, paper: Paper): { base: number; over
   const g = paper === 'night' ? SIMPLE_NIGHT : SIMPLE_KEY.map((k) => k.color)
   return { base: shade, override: `1 ${g[3]}, 2 ${g[3]}, 15 ${g[3]}, 3 ${g[0]}, 4 ${g[0]}, 5 ${g[0]}, 9 ${g[0]}, 6 ${g[1]}, 7 ${g[2]}, 8 ${g[2]}` }
 }
-/** The four groups of the simplified key, each with its colour (contrast on #ffffff: 7.3, 7.4, 6.5, 6.9). */
+/** The four groups of the simplified key, each with its colour (contrast on the cream paper 6.6, 6.1, 6.5, 6.4; ≥ 4.5 on
+ *  white and ivory too: worker/test/reader-build-0072.test.ts). */
 export const SIMPLE_KEY = [
   { color: '#ad1128', ar: 'المدود كلها', en: 'All the madd (prolongations)' },
   { color: '#1d6a22', ar: 'الغنّة والإخفاء', en: 'Ghunnah and ikhfa’' },
   { color: '#0b58a6', ar: 'القلقلة والتفخيم', en: 'Qalqalah and tafkhim' },
   { color: '#5c5852', ar: 'ما لا يُلفظ', en: 'Letters not pronounced' },
 ] as const
-/** The same four groups on the night paper (#16130f): 8.0, 9.6, 9.1, 6.3. */
+/** The same four groups on the night paper (#16130f): 9.2, 10.6, 10.3, 8.2. */
 export const SIMPLE_NIGHT = ['#ff9b9b', '#86d690', '#93c5ff', '#b3aca2'] as const
 /** The Dar al-Maarifa key's rule names are not drawn: which colour entry of the font is which rule is not written in
  *  any file we have (the font has colours, not names), and a guessed name would teach a wrong rule. The colours show as

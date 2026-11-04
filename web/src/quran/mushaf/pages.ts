@@ -101,7 +101,7 @@ export const loadQbsml = () => addFace(QBSML_FAMILY, '/mushaf/nashr/QCF4_QBSML.t
 /** Six days, under Quran Foundation's week (§3.1 of their terms; the same six days as the rest of «ك»). */
 export const PAGE_KEEP_MS = 6 * 86_400_000
 const CACHE = 'mushaf-pages'
-const pageApi = (codes: 'v1' | 'v2', page: number) => api(`/api/qf/page/${page}${codes === 'v1' ? '?v=1' : ''}` as `/api/${string}`)
+const pageApi = (codes: 'v1' | 'v2', page: number) => (codes === 'v1' ? api(`/api/qf/page/${page}?v=1`) : api(`/api/qf/page/${page}`))
 
 type Answer = { page: number; words: QcfWord[]; font: string }
 /** The page's words: from the server (kept in the device's cache with the day it came), or, offline, the cached copy
@@ -166,7 +166,14 @@ export function drawPage(e: Edition, page: number): Promise<DrawnPage> {
       if (!words) return { page, edition: e.key, ok: false, reason: 'words' }
       if (!hafs) return { page, edition: e.key, ok: false, reason: 'complex' }
       if (!font) return { page, edition: e.key, ok: false, reason: 'font' }
-      const m = matchPage(unifyWords(words), (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null)
+      // «۞» written in QF's first word of an ayah is the Complex's quarter mark, which its file keeps beside the ayah
+      // (hizb: true): the same mark at the same place (docs/sources-quran-reader.md, add118–120 §4: 0 differences in
+      // their places). Taken off QF's text for the comparison only where the Complex marks that ayah; drawn as the glyph.
+      const marked = words.map((w) => {
+        const strip = (t: string | null) => (t && t.startsWith('۞ ') && w.p === 1 && hafs.suras[w.s - 1]?.ayat[w.a - 1]?.hizb ? t.slice(2) : t)
+        return { ...w, q: strip(w.q), u: strip(w.u) }
+      })
+      const m = matchPage(unifyWords(marked), (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null)
       if (!m.ok) return { page, edition: e.key, ok: false, reason: `match ${m.mismatches.slice(0, 2).map((x) => `${x.key}:${x.p}`).join(' ')}` }
       return { page, edition: e.key, words, ok: true }
     })().catch(() => ({ page, edition: e.key, ok: false, reason: 'error' }) as DrawnPage)

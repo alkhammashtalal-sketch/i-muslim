@@ -52,7 +52,8 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   const [page, setPage] = useState(start)
   const [bars, setBars] = useState(false)
   const [sheet, setSheet] = useState<null | 'masahif' | 'tajweed' | 'about' | 'paper' | 'repeat'>(null)
-  const [open, setOpen] = useState<Mark | null>(null)
+  // A link to an ayah (/quran/2/255) opens its panel, as the reader always did (CLAUDE.md §11).
+  const [open, setOpen] = useState<Mark | null>(focus ?? null)
   const [selected, setSelected] = useState<Mark | null>(focus ?? null)
   const [wordStart, setWordStart] = useState<WordStart | null>(null)
   const [aboutKey, setAboutKey] = useState('hafs')
@@ -81,12 +82,13 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   // The route and the last page follow the page (replace: the back button leaves the reader, not each page).
   useEffect(() => {
     savePrefs({ lastPage: page })
+    // The link it opened from stays until the page is turned.
     const path = mushafPagePath(page)
-    if (location.pathname !== path && /^\/quran\/(page\/\d+|\d+(\/\d+)?)\/?$/.test(location.pathname)) navigate(path, { replace: true })
+    if (page !== start && location.pathname !== path && /^\/quran\/(page\/\d+|\d+(\/\d+)?)\/?$/.test(location.pathname)) navigate(path, { replace: true })
     // The next and previous pages are asked for ahead, so the turn shows them at once.
     if (page < 604) void drawPage(e, page + 1)
     if (page > 1) void drawPage(e, page - 1)
-  }, [page, e])
+  }, [page, e, start])
 
   const step = spread ? 2 : 1
   const go = useCallback((n: number) => setPage(Math.max(1, Math.min(604, n))), [])
@@ -188,7 +190,9 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
           <div className="mr-title">
             <b>{pageTitle}</b>
             <span>
-              {fmt(s.pageN, { n: num(page) })}، {juzName(page)}
+              {fmt(s.pageN, { n: num(page) })}
+              {lang === 'ar' || lang === 'ur' ? '، ' : ', '}
+              {juzName(page)}
             </span>
           </div>
           <div className="mr-top-acts">
@@ -212,7 +216,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
       )}
       {!bars && <DueLine onOpen={(p) => go(p)} />}
       <div className="mr-pages" ref={box} onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => (swipe.current = null)} data-spread={spread || undefined}>
-        {(spread ? [...pages].reverse() : pages).map((p) => (
+        {pages.map((p) => (
           <MushafPage
             key={`${e.key}-${p}`}
             e={e}

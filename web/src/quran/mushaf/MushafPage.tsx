@@ -214,7 +214,7 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
   const bsmPal = e.tajweed ? paletteName(bsmFamily, tajweed, paper) : undefined
   const bsmWords = bsm?.ok ? bsm.words.filter((w) => w.s === 1 && w.a === 1 && w.t === 'word') : []
   const wordStyle: CSSProperties = { fontFamily: `'${family}'`, fontPalette: pal }
-  const ayahLabel = (sura: number, aya: number) => fmt(WORD[lang].ayahLabel, { n: num(aya), name: props.suraName(sura) })
+  const ayahLabel = (sura: number, aya: number) => fmt(WORD[lang].ayahLabel, { n: num(aya), name: props.suraName(sura).replace(/^سورة /, '') })
   const body: CSSProperties = { top: head ? HEAD : 0, bottom: FOOT, fontSize: `${fit.size}px`, lineHeight: `${fit.pitch}px` }
   const press = pressFor(props, words)
   return (
@@ -226,13 +226,13 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
           return (
             <div key={slot.line} className="mp-line mp-hdr" style={{ height: fit.opening ? fit.hh + fit.gap : fit.pitch }} data-line={slot.line}>
               {e.header === 'nashr' ? (
-                <div className="mp-frame" role="img" aria-label={fmt(s.headerLabel, { name: props.suraName(slot.sura).replace(/^سورة /, '') })} style={{ width: fit.hw, height: h, backgroundImage: `url(${NASHR_FRAME})` }}>
+                <div className="mp-frame" role="img" aria-label={props.suraName(slot.sura)} style={{ width: fit.hw, height: h, backgroundImage: `url(${NASHR_FRAME})` }}>
                   <span aria-hidden="true" style={{ fontFamily: `'${QBSML_FAMILY}'`, fontSize: Math.round(h * 0.62), opacity: extraReady ? 1 : 0 }}>
                     {qbsmlName(slot.sura)}
                   </span>
                 </div>
               ) : (
-                <span className="mp-sn" role="img" aria-label={fmt(s.headerLabel, { name: props.suraName(slot.sura).replace(/^سورة /, '') })} dir="ltr" style={{ fontFamily: `'${NAMES_FAMILY}'`, fontSize: Math.round((fit.opening ? fit.hh : fit.pitch) * 0.7), opacity: extraReady ? 1 : 0 }}>
+                <span className="mp-sn" role="img" aria-label={props.suraName(slot.sura)} dir="ltr" style={{ fontFamily: `'${NAMES_FAMILY}'`, fontSize: Math.round((fit.opening ? fit.hh : fit.pitch) * 0.7), opacity: extraReady ? 1 : 0 }}>
                   {`${String(slot.sura).padStart(3, '0')} surah`}
                 </span>
               )}
@@ -341,7 +341,7 @@ function FallbackBody(props: Props) {
         {s.fallback}
       </p>
       {suras.map((x) => (
-        <FallbackSura key={x} sura={x} from={x === fs ? fa : 1} to={x === ns ? na - 1 : SURA_AYAT[x] ?? 0} onAyah={props.onAyah} label={(a) => fmt(WORD[lang].ayahLabel, { n: num(a), name: props.suraName(x) })} />
+        <FallbackSura key={x} sura={x} from={x === fs ? fa : 1} to={x === ns ? na - 1 : SURA_AYAT[x] ?? 0} onAyah={props.onAyah} label={(a) => fmt(WORD[lang].ayahLabel, { n: num(a), name: props.suraName(x).replace(/^سورة /, '') })} />
       ))}
     </div>
   )

@@ -28,7 +28,7 @@
   --mp-word: rgba(201, 162, 74, 0.5); --mp-cover: #3a332a; --mp-lit: rgba(201, 162, 74, 0.38); --mp-bar: rgba(34, 30, 25, 0.96); --mp-line: #3a332a;
 }
 
-.mr-pages { position: relative; flex: 1; min-height: 0; display: flex; justify-content: center; touch-action: pan-y; overflow: hidden; }
+.mr-pages { position: relative; flex: 1; min-height: 0; display: flex; direction: rtl; justify-content: center; touch-action: pan-y; overflow: hidden; }
 .mr-pages[data-spread] .mp + .mp { box-shadow: inset 1px 0 0 var(--mp-line); }
 
 .mp { position: relative; flex: none; background: var(--mp-paper); color: var(--mp-ink); overflow: hidden; }
@@ -45,6 +45,8 @@
 .mp-body.is-opening .mp-hdr { align-items: flex-start; }
 .mp-frame { position: relative; display: grid; place-items: center; background-size: 100% 100%; background-repeat: no-repeat; }
 .mp-frame span, .mp-sn { line-height: 1; color: var(--mp-ink); transition: opacity 150ms ease; }
+/* The 1439 frame is a light image on every paper: its name keeps the print's dark ink. */
+.mp-frame span { color: #1d1914; }
 .mw, .mw-end, .mg { line-height: inherit; color: var(--mp-ink); border-radius: 4px; }
 .mw, .mw-end { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .mw-end:focus-visible, .mw[role='button']:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }

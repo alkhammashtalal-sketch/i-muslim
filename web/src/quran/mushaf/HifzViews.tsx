@@ -34,6 +34,9 @@ export function HifzBar({ page, level, onLevel, onShowAll, onDone }: { page: num
             ))}
           </div>
           <div className="mr-hifz-acts">
+            <button type="button" className="btn btn-quiet" onClick={() => navigate('/quran/hifz')}>
+              {m.plan}
+            </button>
             <button type="button" className="btn btn-quiet" onClick={onShowAll}>
               {m.showAll}
             </button>
