@@ -137,3 +137,191 @@ describe('webview74-polyfills.js', () => {
     expect(POLYFILLS).not.toMatch(/\?\.|\?\?|=>/)
   })
 })
+
+// The cards (src/v2/cards) on Chrome 74: roundRect (Chrome 99), the context's direction and TextMetrics'
+// actualBoundingBox* (Chrome 77), checked against a stand-in canvas that records what it is asked. On the emulator
+// (Android 10, WebView 74) the text drawn with them matched Android 14's WebView 113 to 5 of 255 in every pixel.
+describe('webview74-polyfills.js: the canvas of the cards', () => {
+  type Call = [string, ...unknown[]]
+  class El {
+    attrs = new Map<string, string>()
+    parent: El | null = null
+    kids: El[] = []
+    style = { cssText: '' }
+    width = 0
+    height = 0
+    ctx: unknown = null
+    constructor(readonly tag: string) {}
+    get isConnected(): boolean {
+      for (let p: El | null = this; p; p = p.parent) if (p.tag === '#root') return true
+      return false
+    }
+    setAttribute(k: string, v: string) {
+      this.attrs.set(k, v)
+    }
+    getAttribute(k: string) {
+      return this.attrs.get(k) ?? null
+    }
+    removeAttribute(k: string) {
+      this.attrs.delete(k)
+    }
+    appendChild(c: El) {
+      if (c.parent) c.parent.removeChild(c)
+      c.parent = this
+      this.kids.push(c)
+      return c
+    }
+    removeChild(c: El) {
+      this.kids = this.kids.filter((k) => k !== c)
+      c.parent = null
+      return c
+    }
+  }
+  /** Chrome 74's context, as far as the polyfills see it; `ink`: the box the stand-in "draws" about a fillText's point. */
+  function chrome74(ink = { up: 12, down: 5, before: 30, after: 0 }) {
+    const calls: Call[] = []
+    const root = new El('#root')
+    const body = root.appendChild(new El('body'))
+    class TextMetrics {}
+    class C {
+      canvas!: El
+      font = '10px sans-serif'
+      textAlign = 'start'
+      textBaseline = 'alphabetic'
+      last = { x: 0, y: 0 }
+      save() {
+        calls.push(['save'])
+      }
+      restore() {
+        calls.push(['restore'])
+      }
+      measureText(t: string) {
+        calls.push(['measureText', t, this.canvas.getAttribute('dir'), this.canvas.isConnected])
+        return Object.assign(new TextMetrics(), { width: 40 })
+      }
+      fillText(t: string, x: number, y: number) {
+        this.last = { x, y }
+        calls.push(['fillText', t, this.canvas.getAttribute('dir'), this.canvas.isConnected])
+      }
+      strokeText(t: string) {
+        calls.push(['strokeText', t, this.canvas.getAttribute('dir'), this.canvas.isConnected])
+      }
+      getImageData(_x: number, _y: number, w: number, h: number) {
+        const data = new Uint8ClampedArray(w * h * 4)
+        const { x, y } = this.last
+        for (let r = y - ink.up; r < y + ink.down; r++) for (let c = x - ink.before; c < x + ink.after; c++) data[(r * w + c) * 4 + 3] = 255
+        return { data }
+      }
+    }
+    for (const m of ['moveTo', 'lineTo', 'ellipse', 'closePath']) (C.prototype as unknown as Record<string, unknown>)[m] = (...a: number[]) => calls.push([m, ...a.map((v) => Math.round(v * 100) / 100)])
+    const canvas = () => {
+      const el = new El('canvas')
+      const ctx = new C()
+      ctx.canvas = el
+      el.ctx = ctx
+      return el
+    }
+    const document = {
+      body,
+      documentElement: root,
+      // createElement('canvas').getContext('2d'): the canvas's own context
+      createElement: (tag: string) => {
+        if (tag !== 'canvas') return new El(tag)
+        const el = canvas()
+        return Object.assign(el, { getContext: () => el.ctx })
+      },
+    }
+    const getComputedStyle = (el: El) => ({ direction: el.getAttribute('dir') === 'rtl' ? 'rtl' : 'ltr' })
+    vm.runInNewContext(POLYFILLS, { Intl, CanvasRenderingContext2D: C, TextMetrics, document, getComputedStyle })
+    return { C, calls, canvas, body }
+  }
+
+  it('roundRect: the path of the spec for one radius, two, a negative width and height, and radii too long', () => {
+    const { C, calls, canvas } = chrome74()
+    const ctx = canvas().ctx as InstanceType<typeof C> & { roundRect: (...a: unknown[]) => void }
+    ctx.roundRect(10, 20, 100, 60, 30)
+    expect(calls.splice(0)).toEqual([
+      ['moveTo', 40, 20], ['lineTo', 80, 20], ['ellipse', 80, 50, 30, 30, 0, -1.57, 0], ['lineTo', 110, 50], ['ellipse', 80, 50, 30, 30, 0, 0, 1.57],
+      ['lineTo', 40, 80], ['ellipse', 40, 50, 30, 30, 0, 1.57, 3.14], ['lineTo', 10, 50], ['ellipse', 40, 50, 30, 30, 0, 3.14, 4.71], ['closePath'], ['moveTo', 10, 20],
+    ])
+    // [10, 40] drawn from the far corner: the same corners as from the near one (upper left 10, upper right 40)
+    ctx.roundRect(290, 110, -120, -60, [10, 40])
+    expect(calls.splice(0).filter((c) => c[0] === 'ellipse').map((c) => [c[1], c[2], c[3]])).toEqual([[250, 90, 40], [280, 100, 10], [210, 70, 40], [180, 60, 10]])
+    // two radii of 80 on a side of 100: every radius scaled by 100/160
+    ctx.roundRect(0, 0, 100, 100, [80])
+    expect(calls.splice(0).find((c) => c[0] === 'ellipse')?.slice(3, 5)).toEqual([50, 50])
+    ctx.roundRect(0, 0, 10, 10, 0)
+    expect(calls.splice(0).filter((c) => c[0] === 'ellipse')).toEqual([])
+    expect(() => ctx.roundRect(0, 0, 10, 10, [1, 2, 3, 4, 5])).toThrow(/5 radii are not 1 to 4/)
+    expect(() => ctx.roundRect(0, 0, 10, 10, -1)).toThrow(/a radius is negative/)
+  })
+
+  it('direction: kept per context with save and restore, «inherit» read as left to right outside the page', () => {
+    const { C, canvas } = chrome74()
+    const ctx = canvas().ctx as InstanceType<typeof C> & { direction: string }
+    expect(ctx.direction).toBe('ltr')
+    ctx.direction = 'rtl'
+    ctx.save()
+    ctx.direction = 'ltr'
+    ctx.direction = 'sideways' as never
+    expect(ctx.direction).toBe('ltr')
+    ctx.restore()
+    expect(ctx.direction).toBe('rtl')
+    expect((canvas().ctx as { direction: string }).direction).toBe('ltr')
+  })
+
+  it('direction: each text call made with the canvas in that direction, in the page for the call, then as it was', () => {
+    const { C, calls, canvas, body } = chrome74()
+    const el = canvas()
+    const ctx = el.ctx as InstanceType<typeof C> & { direction: string }
+    ctx.fillText('a', 0, 0)
+    ctx.direction = 'rtl'
+    ctx.fillText('b', 0, 0)
+    ctx.strokeText('c', 0, 0)
+    ctx.measureText('d')
+    expect(calls.filter((c) => /Text$/.test(c[0]))).toEqual([['fillText', 'a', null, false], ['fillText', 'b', 'rtl', true], ['strokeText', 'c', 'rtl', true], ['measureText', 'd', 'rtl', true]])
+    expect(el.isConnected).toBe(false)
+    expect(el.getAttribute('dir')).toBe(null)
+    // the hidden box stays, empty
+    expect(body.kids.map((k) => [k.tag, k.style.cssText, k.kids.length])).toEqual([['div', 'display:none', 0]])
+    // a canvas in the page stays where it is, and keeps its own dir
+    body.appendChild(el)
+    el.setAttribute('dir', 'ltr')
+    ctx.fillText('e', 0, 0)
+    expect(calls.at(-1)).toEqual(['fillText', 'e', 'rtl', true])
+    expect([el.parent === body, el.getAttribute('dir')]).toEqual([true, 'ltr'])
+  })
+
+  it('actualBoundingBox*: the ink of the text drawn again in the same face, direction, alignment and baseline', () => {
+    const { C, calls, canvas } = chrome74({ up: 12, down: 5, before: 30, after: 0 })
+    const ctx = canvas().ctx as InstanceType<typeof C> & { direction: string }
+    ctx.font = '400 20px X'
+    ctx.direction = 'rtl'
+    ctx.textAlign = 'right'
+    ctx.textBaseline = 'middle'
+    const m = ctx.measureText('نص') as unknown as Record<string, number>
+    const before = calls.length
+    expect(m.width).toBe(40)
+    expect(calls.length).toBe(before)
+    // measured only when asked
+    expect([m.actualBoundingBoxAscent, m.actualBoundingBoxDescent, m.actualBoundingBoxLeft, m.actualBoundingBoxRight]).toEqual([12, 5, 30, 0])
+    const drawn = calls.slice(before).filter((c) => c[0] === 'fillText')
+    expect(drawn).toEqual([['fillText', 'نص', 'rtl', true]])
+    const none = chrome74({ up: 0, down: 0, before: 0, after: 0 })
+    expect((none.canvas().ctx as InstanceType<typeof C>).measureText(' ')).toMatchObject({ actualBoundingBoxAscent: 0, actualBoundingBoxDescent: 0 })
+  })
+
+  it('a current web view keeps its own canvas', () => {
+    const native = { roundRect() {}, direction: 'ltr', measureText() {} }
+    class TextMetrics {
+      get actualBoundingBoxAscent() {
+        return 1
+      }
+    }
+    function C() {}
+    C.prototype = native
+    const keep = { ...Object.getOwnPropertyDescriptors(native) }
+    vm.runInNewContext(POLYFILLS, { Intl, CanvasRenderingContext2D: C, TextMetrics, document: {} })
+    expect(Object.getOwnPropertyDescriptors(native)).toEqual(keep)
+  })
+})
