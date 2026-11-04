@@ -4,13 +4,13 @@ import { isLang } from './i18n'
 import { contentFor } from './v2/lang/served'
 import { firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
-import { HOME_LOOK_DEFAULT, homeLookOf, type HomeLook } from './v2/home/sky/look'
-// «مظهر يومك» (`look`): absent means «الأصلي», the default (homeLookOf)
+import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, homeLookOf, qiblaOf, type HomeLook, type QiblaStyle } from './v2/home/sky/look'
+// «مظهر يومك» (`look`): absent means «الأصلي», the default (homeLookOf); its qibla mark (`qibla`): absent means B
 
 export type FontSize = 'sm' | 'md' | 'lg'
 /** `lang` is the interface (one of the ten); `content` the language of the sources' translations (reply 0033 §أ1):
  *  the same as `lang`, or any other served language with the English interface. */
-export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook }
+export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook; qibla?: QiblaStyle }
 
 const KEY = 'imuslim.settings.v1'
 const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }
@@ -38,7 +38,19 @@ function load(): Settings {
   s.content = contentFor(stored.content, s.lang)
   // «مظهر يومك»: «الأصلي» unless a known option was chosen (improvement 6 of the sky options)
   s.look = homeLookOf(stored.look)
+  // the qibla's mark on the compass looks: B unless A was chosen (Talal's consolidated decision 1.2)
+  s.qibla = qiblaOf(stored.qibla)
   return s
+}
+
+/** What is written to the device: «الأصلي» and the qibla's default B are left out, so for a user who never chose, the
+ *  stored settings stay exactly as before. */
+export function toStored(settings: Settings): Partial<Settings> {
+  const { look, qibla, ...rest } = settings
+  const kept: Partial<Settings> = { ...rest }
+  if (homeLookOf(look) !== HOME_LOOK_DEFAULT) kept.look = look
+  if (qiblaOf(qibla) !== QIBLA_DEFAULT) kept.qibla = qibla
+  return kept
 }
 
 export function useSettings() {
@@ -46,9 +58,7 @@ export function useSettings() {
 
   useEffect(() => {
     try {
-      // «الأصلي» is not written: for a user who never chose a look, the stored settings stay exactly as before
-      const { look, ...rest } = settings
-      deviceStorage.setItem(KEY, JSON.stringify(homeLookOf(look) === HOME_LOOK_DEFAULT ? rest : settings))
+      deviceStorage.setItem(KEY, JSON.stringify(toStored(settings)))
     } catch {
       // storage unavailable (private mode): settings live for this session only
     }

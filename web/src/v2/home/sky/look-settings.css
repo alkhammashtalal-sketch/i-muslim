@@ -45,3 +45,80 @@
   line-height: 1.4;
   color: var(--muted);
 }
+
+/* «رمز القبلة» (Talal's consolidated decision 1.2): two choices on the compass looks, each over a small lapis tile with
+ * the glyph the sky draws, ringed in brass; the chosen one framed like the looks above. */
+.v2-qibla-pick h4 {
+  margin: 14px 4px 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gold-dark, #77581c);
+}
+.v2-qiblas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 14px 8px 12px;
+}
+.v2-qibla {
+  position: relative;
+  min-width: 0;
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 2px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+/* the radio itself, kept for the keyboard and the screen reader, under the tile */
+.v2-qibla input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.v2-qibla-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  /* the night's lapis of «سماء», inside a thin ring of the instrument's brass */
+  background: radial-gradient(circle at 50% 38%, #1d3f8c 0%, #122c6c 55%, #0b1a46 100%);
+  box-shadow: inset 0 0 0 1.5px #c9a24a, inset 0 0 0 3px rgba(9, 22, 64, 0.9), inset 0 0 0 3.8px rgba(220, 191, 128, 0.55);
+  outline: 1px solid var(--border);
+  outline-offset: 0;
+  transition: outline-color 150ms ease-out, outline-offset 150ms ease-out;
+}
+.v2-qibla-tile svg {
+  width: 40px;
+  height: 40px;
+  filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.45));
+}
+.v2-qibla input:checked ~ .v2-qibla-tile {
+  outline: 2.5px solid var(--primary);
+  outline-offset: 3px;
+}
+.v2-qibla input:focus-visible ~ .v2-qibla-tile {
+  box-shadow: inset 0 0 0 1.5px #c9a24a, inset 0 0 0 3px rgba(9, 22, 64, 0.9), inset 0 0 0 3.8px rgba(220, 191, 128, 0.55), 0 0 0 7px var(--card, #fff), 0 0 0 9px var(--gold-dark, #77581c);
+}
+.v2-qibla-name {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.v2-qibla input:checked ~ .v2-qibla-name {
+  font-weight: 600;
+}
+@media (prefers-reduced-motion: reduce) {
+  .v2-qibla-tile {
+    transition: none;
+  }
+}

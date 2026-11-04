@@ -17,7 +17,7 @@ import { Books } from './library/Books'
 import { Quran } from './quran/Quran'
 import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
-import { homeLookOf } from './v2/home/sky/look'
+import { homeLookOf, qiblaOf } from './v2/home/sky/look'
 import { HowFoundSheet } from './trust/HowFound'
 import { announceReply, announceStage } from './voice/bus'
 import { StarterSheet } from './starter/StarterSheet'
@@ -516,7 +516,7 @@ export default function App() {
                     home page goes on in the conversation: it stays mounted, hidden, while that session is open. */}
                 {turns.length === 0 && look !== 'original' && (
                   <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
-                    <SkyTop instrument={look} />
+                    <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
                   </Suspense>
                 )}
                 {turns.length === 0 && <NextPrayerLine />}

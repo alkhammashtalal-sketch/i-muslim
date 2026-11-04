@@ -157,7 +157,7 @@ function rays(g: CanvasRenderingContext2D, s: SceneInput, L: SceneLook, R: numbe
   g.restore()
 }
 
-function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: number, Rin: number, qibla: number, mirror: boolean, L: SceneLook, style: 'A' | 'B' = 'A') {
+function compassRing(g: CanvasRenderingContext2D, CX: number, CY: number, R: number, Rin: number, qibla: number, mirror: boolean, L: SceneLook, style: 'A' | 'B' = 'B') {
   g.save(); g.strokeStyle = L.ring.stroke; g.lineWidth = 1.4; g.beginPath(); g.arc(CX, CY, R, 0, 7); g.stroke()
   g.lineWidth = 0.8; g.strokeStyle = L.ring.thin; g.beginPath(); g.arc(CX, CY, Rin + 1, 0, 7); g.stroke(); g.beginPath(); g.arc(CX, CY, R - 3, 0, 7); g.stroke()
   for (let a = 5; a < 360; a += 10) {
@@ -315,7 +315,7 @@ export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput
     return { n: [CX, CY - r], s: [CX, CY + r], e: [CX - r, CY], w: [CX + r, CY], q: [NaN, NaN, 0] }
   }
   const { R, Rin, working } = geometry(d, s)
-  const q = compassRing(g, CX, CY, R, Rin, opts.qibla ? s.qibla : NaN, !working, L, opts.style ?? 'A')
+  const q = compassRing(g, CX, CY, R, Rin, opts.qibla ? s.qibla : NaN, !working, L, opts.style ?? 'B')
   const b13 = R - 13
   // the map view (option 3) has east on the right; the looking-up view (option 1) on the left
   return { n: [CX, CY - b13], s: [CX, CY + b13], e: [working ? CX + b13 : CX - b13, CY], w: [working ? CX - b13 : CX + b13, CY], q }

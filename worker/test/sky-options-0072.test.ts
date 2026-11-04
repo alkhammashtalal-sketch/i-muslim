@@ -6,7 +6,8 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { almucantar, astrolabeXY, bodies, equatorial, horizontal, lstDeg, nightOf, phaseName, precessor, reqOf, retePlacement, reteStarPixel, skyTimeOf, zenithInverse, zenithXY, D2R, type ReteCal } from '../../web/src/v2/home/sky/engine/astro'
 import { blackbodyRgb, starRgb, teffOf } from '../../web/src/v2/home/sky/engine/colors'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, homeLookOf } from '../../web/src/v2/home/sky/look'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, QIBLA_DEFAULT, QIBLA_STYLES, drawsQibla, homeLookOf, qiblaOf } from '../../web/src/v2/home/sky/look'
+import { toStored } from '../../web/src/settings'
 import { moonFacts } from '../../web/src/v2/home/sky/info'
 import { settle, zoomAbout } from '../../web/src/v2/home/sky/gestures'
 import { hijriParts } from '../../web/src/daily/hijri'
@@ -207,7 +208,8 @@ describe('«مظهر يومك» (improvement 6): «الأصلي» by default, no
     expect(src).toContain("const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }")
     expect(src).toMatch(/look\?: HomeLook/)
     expect(src).toMatch(/s\.look = homeLookOf\(stored\.look\)/)
-    expect(src).toMatch(/homeLookOf\(look\) === HOME_LOOK_DEFAULT \? rest : settings/)
+    expect(src).toMatch(/if \(homeLookOf\(look\) !== HOME_LOOK_DEFAULT\) kept\.look = look/)
+    expect(src).toMatch(/deviceStorage\.setItem\(KEY, JSON\.stringify\(toStored\(settings\)\)\)/)
   })
   it('App.tsx imports the sky lazily and draws it only for a chosen option', () => {
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
@@ -359,12 +361,92 @@ describe('«لازورد» is the look (add140)', () => {
 })
 
 describe('the direction marks (Talal, 4 November): symbols at their true directions, the qibla distinct, all named', () => {
-  it('north a star, the other three one diamond, the qibla a cube; each with its accessible name', () => {
+  it('north a star, the other three one diamond, the qibla a brass mark; each with its accessible name', () => {
     const m = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/Marks.tsx'), 'utf8')
     expect(m).toMatch(/className="sky-mark is-n" role="img" aria-label=\{t\.points\.n\}/)
     expect(m).toMatch(/\(\['e', 's', 'w'\] as const\)\.map/)
     expect(m).toMatch(/className=\{`sky-qibla q-\$\{style\}`\} role="img" aria-label=\{t\.points\.q\}/)
     expect(m).not.toMatch(/sky-q-word/) // no word «القبلة» on the screen, only its accessible name
-    expect(SKY_TEXT.ar.points.q).toBe('القبلة')
+    // the qibla's name says what it shows: its direction
+    expect(SKY_TEXT.ar.points.q).toBe('اتجاه القبلة')
+    expect(SKY_TEXT.en.points.q).toBe('Qibla direction')
+  })
+})
+
+describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by default for everyone, A the person’s choice, kept on the device', () => {
+  const marks = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/Marks.tsx'), 'utf8')
+  const glyphs = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/QiblaGlyph.tsx'), 'utf8')
+  const lookSrc = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/LookSettings.tsx'), 'utf8')
+  it('the default is B; anything unknown or absent is B; A and B are read as they are', () => {
+    expect(QIBLA_DEFAULT).toBe('B')
+    expect(QIBLA_STYLES).toEqual(['B', 'A'])
+    for (const x of [undefined, null, '', 'a', 'b', 'C', 1, {}]) expect(qiblaOf(x)).toBe('B')
+    expect(qiblaOf('A')).toBe('A')
+    expect(qiblaOf('B')).toBe('B')
+  })
+  it('kept with the settings: A is written, B (the default) is not; both directions survive a write and a read', () => {
+    const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
+    // a user who never chose: exactly the settings as before (no `qibla`, no `look`)
+    expect(toStored({ ...base, look: 'original', qibla: 'B' })).toEqual(base)
+    expect(toStored({ ...base, look: 'maghribi', qibla: 'B' })).toEqual({ ...base, look: 'maghribi' })
+    expect(toStored({ ...base, look: 'maghribi', qibla: 'A' })).toEqual({ ...base, look: 'maghribi', qibla: 'A' })
+    // B → A → B, through the stored JSON as the app reads it back after a restart
+    let stored = JSON.parse(JSON.stringify(toStored({ ...base, look: 'khalil', qibla: 'A' })))
+    expect(qiblaOf(stored.qibla)).toBe('A')
+    stored = JSON.parse(JSON.stringify(toStored({ ...base, look: 'khalil', qibla: qiblaOf(stored.qibla) === 'A' ? 'B' : 'A' })))
+    expect(stored).not.toHaveProperty('qibla')
+    expect(qiblaOf(stored.qibla)).toBe('B')
+    // the choice survives a change to «الأصلي» and back
+    expect(toStored({ ...base, look: 'original', qibla: 'A' })).toEqual({ ...base, qibla: 'A' })
+  })
+  it('settings.ts reads it through qiblaOf; App passes it to the sky; the sky draws what is chosen, not a device switch', () => {
+    const src = fs.readFileSync(path.join(WEB, 'src/settings.ts'), 'utf8')
+    expect(src).toMatch(/s\.qibla = qiblaOf\(stored\.qibla\)/)
+    const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
+    expect(app).toMatch(/<SkyTop instrument=\{look\} qibla=\{qiblaOf\(settings\.qibla\)\} \/>/)
+    const top = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/SkyTop.tsx'), 'utf8')
+    expect(top).toMatch(/drawFrame\(gr, data, s, \{ qibla: !!place, style: qibla \}\)/)
+    expect(top).toMatch(/style=\{qibla\} \/>/)
+    for (const f of [marks, top]) expect(f).not.toMatch(/sky-qibla-variant|QIBLA_STYLE\b|qiblaStyle\(/)
+    expect(marks).toMatch(/style = QIBLA_DEFAULT/)
+  })
+  it('the two glyphs are as drawn in f753ada4 (moved, not redrawn), and the settings preview uses the same ones', () => {
+    // the drawings' own lines, as v8 approved them
+    for (const line of [
+      'export const BRASS = { light: \'#f6dc96\', body: \'#c89a45\', shade: \'#7a5520\', edge: \'#2e1c06\' }',
+      '<path d="M-6.5-2.5-3-5.5H7V4.5L3.5 7.5H-6.5Z" fill="none" stroke={BRASS.light} strokeWidth="2.6" strokeLinejoin="round" />',
+      '<path d="M-6.6-6.6H-2.2L0-10 2.2-6.6H6.6V6.6H-6.6Z" fill="none" stroke={BRASS.light} strokeWidth="2.8" strokeLinejoin="round" />',
+      '<rect x="-6.6" y="-6.6" width="13.2" height="13.2" rx="1.2" fill={`url(#${id}-p)`} stroke={BRASS.edge} strokeWidth="1" />',
+    ])
+      expect(glyphs).toContain(line)
+    expect(marks).toMatch(/import \{ BRASS, CubeA, SealB \} from '\.\/QiblaGlyph'/)
+    expect(lookSrc).toMatch(/import \{ CubeA, SealB \} from '\.\/QiblaGlyph'/)
+    // its own gradient ids, so the sheet over the sky never borrows the sky's
+    expect(lookSrc).toContain('<CubeA id="qa-pick" />')
+    expect(lookSrc).toContain('<SealB id="qb-pick" angle={0} />')
+  })
+  it('the picker: only on the looks that draw the qibla, a named radio group with a line on its purpose', () => {
+    expect(drawsQibla('khalil')).toBe(true)
+    expect(drawsQibla('maghribi')).toBe(true)
+    expect(drawsQibla('zaman')).toBe(false)
+    expect(drawsQibla('original')).toBe(false)
+    expect(lookSrc).toMatch(/onQibla && drawsQibla\(value\) && \(/)
+    expect(lookSrc).toMatch(/role="radiogroup" aria-labelledby="set-qibla-mark" aria-describedby="set-qibla-hint"/)
+    expect(lookSrc).toMatch(/<input type="radio" name="qibla-mark"/)
+  })
+  it('its words in the ten languages: short, the Arabic and Urdu with no Latin letter, the mark named for the direction', () => {
+    const langs = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
+    for (const l of langs) {
+      const t = SKY_TEXT[l]
+      for (const w of [t.qiblaMark, t.qiblaStyles.A, t.qiblaStyles.B]) expect(w.length, `${l} «${w}»`).toBeLessThanOrEqual(24)
+      expect(t.qiblaStyles.A, l).not.toBe(t.qiblaStyles.B)
+      expect(t.qiblaHint.length, l).toBeLessThanOrEqual(60)
+      expect(t.points.q.length, l).toBeGreaterThan(3)
+    }
+    for (const l of ['ar', 'ur'] as const) for (const w of [SKY_TEXT[l].qiblaMark, SKY_TEXT[l].qiblaHint, SKY_TEXT[l].qiblaStyles.A, SKY_TEXT[l].qiblaStyles.B, SKY_TEXT[l].points.q]) expect(w).not.toMatch(/[A-Za-z]/)
+    expect(SKY_TEXT.ar.qiblaStyles).toEqual({ A: 'المكعّب', B: 'اللوح' })
+  })
+  it('no default-path file loads the sky for it: the glyphs are plain SVG with no import', () => {
+    expect(glyphs).not.toMatch(/^import /m)
   })
 })

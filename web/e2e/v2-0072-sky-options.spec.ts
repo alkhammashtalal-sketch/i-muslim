@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { SKY_TEXT } from '../src/v2/home/sky/strings'
 import RAIN from '../../data/sky-rain.json' with { type: 'json' }
+import { qiblaBearing } from '../src/daily/qibla'
 
 // «سماء» options of «مظهر يومك» (relay/w1/0072-talal-sky-options.md): the picker in the settings and its keeping; the
 // default «الأصلي» loading nothing of the sky; each instrument at night and at 08:30 on a fixed clock; the still scene
@@ -31,10 +32,10 @@ async function weather(page: Page, w: Wx, at: string) {
     return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ hourly: { time, cloud_cover: n(w.cloud), precipitation: n(w.precip), weather_code: n(w.code), temperature_2m: n(w.temp) } }) })
   })
 }
-async function setup(page: Page, look: string | null, at: string, place: object | null = RIYADH) {
+async function setup(page: Page, look: string | null, at: string, place: object | null = RIYADH, extra: Record<string, unknown> = {}) {
   await page.clock.setFixedTime(new Date(at))
   await page.addInitScript(
-    ([look, place]) => {
+    ([look, place, extra]) => {
       // once per test: a reload keeps what the page itself saved
       if (sessionStorage.getItem('sky-seeded')) return
       sessionStorage.setItem('sky-seeded', '1')
@@ -43,9 +44,9 @@ async function setup(page: Page, look: string | null, at: string, place: object 
       else localStorage.removeItem('muslim.place.v1')
       const s: Record<string, unknown> = { lang: 'ar', content: 'ar', fontSize: 'md', simple: false }
       if (look) s.look = look
-      localStorage.setItem('imuslim.settings.v1', JSON.stringify(s))
+      localStorage.setItem('imuslim.settings.v1', JSON.stringify({ ...s, ...extra }))
     },
-    [look, place] as const,
+    [look, place, extra] as const,
   )
   // nothing leaves the page but the dev server itself
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
@@ -220,7 +221,7 @@ for (const look of LOOKS)
       report.marks = marks
       for (const x of marks) expect(x.strict, `${look} ${time} direction mark (every pixel of its box)`).toBeGreaterThanOrEqual(3)
       if (look !== 'zaman') {
-        await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', 'القبلة')
+        await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', T.points.q)
         const q = await markContrast(page, '[data-dir=q]')
         report.qibla = q
         expect(q, `${look} ${time} qibla mark: its brass or its dark edge against every pixel of its box`).toBeGreaterThanOrEqual(3)
@@ -430,25 +431,6 @@ test('no weather answer: no temperature and no placeholder; the approved sky as 
   await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', '')
 })
 
-test('the qibla mark, two styles (A the cube at the end of its line, B the seal on the rim): named «القبلة», no word on screen', async ({ page }) => {
-  for (const v of ['A', 'B'] as const) {
-    await page.addInitScript((v) => localStorage.setItem('sky-qibla-variant.v1', v), v)
-    await setup(page, 'maghribi', '2026-11-03T04:00:00+03:00')
-    await openSky(page)
-    const q = page.locator('[data-dir=q]')
-    await expect(q).toHaveAttribute('aria-label', 'القبلة')
-    await expect(q).toHaveClass(new RegExp(`q-${v}`))
-    expect(await q.innerText()).toBe('')
-    expect(await markContrast(page, '[data-dir=q]')).toBeGreaterThanOrEqual(3)
-    if (SHOTS) {
-      await page.screenshot({ path: path.join(SHOTS, `qibla-${v}.png`), animations: 'disabled' })
-      const b = (await q.boundingBox())!
-      await page.screenshot({ path: path.join(SHOTS, `qibla-${v}-closeup.png`), clip: { x: Math.max(0, b.x - 50), y: b.y - 40, width: Math.min(140, 390 - Math.max(0, b.x - 50)), height: 110 }, scale: 'device', animations: 'disabled' })
-    }
-    await page.evaluate(() => sessionStorage.clear())
-  }
-})
-
 for (const look of LOOKS)
   for (const [time, at] of [['night', '2026-11-03T04:00:00+03:00'], ['0830', '2026-11-03T08:30:00+03:00']] as const)
     test(`${look} at ${time} with the weather's answer: the temperature beside the instrument, readable`, async ({ page }) => {
@@ -461,3 +443,252 @@ for (const look of LOOKS)
       await page.waitForTimeout(300)
       if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `${look}-${time}-temp.png`), animations: 'disabled' })
     })
+
+// ---- «رمز القبلة» (Talal's consolidated decision 1.2): B for everyone by default, A the person's choice, kept
+const LONDON = { lat: 51.5074, lng: -0.1278, timeZone: 'Europe/London', name: 'لندن', source: 'city' }
+const QNAME = T.points.q
+/** The qibla mark's place and turn in the block: its bearing from the ring's centre (degrees from the top, clockwise)
+ *  and the seal's own rotation. */
+async function qiblaGeometry(page: Page) {
+  return page.evaluate(() => {
+    const top = document.querySelector<HTMLElement>('[data-testid=sky-top]')!
+    const q = document.querySelector<HTMLElement>('[data-dir=q]')!
+    const CX = Math.max(320, Math.round(top.clientWidth)) / 2, CY = 200
+    const x = parseFloat(q.style.left) - CX, y = parseFloat(q.style.top) - CY
+    const svg = q.querySelector('svg')!
+    const m = /rotate\((-?[\d.]+)deg\)/.exec(svg.style.transform)
+    return { at: (((Math.atan2(x, -y) * 180) / Math.PI) + 360) % 360, rot: m ? Number(m[1]) : null, r: Math.hypot(x, y) }
+  })
+}
+/** The stored settings changed as the picker would, then the app opened again (a restart). */
+async function restartWith(page: Page, patch: Record<string, unknown>) {
+  await page.evaluate((patch) => {
+    const s = JSON.parse(localStorage.getItem('imuslim.settings.v1') ?? '{}')
+    for (const [k, v] of Object.entries(patch)) if (v == null) delete s[k]; else s[k] = v
+    localStorage.setItem('imuslim.settings.v1', JSON.stringify(s))
+  }, patch)
+  await page.reload()
+  await page.locator('[data-testid=sky-top]').waitFor({ timeout: 30_000 })
+  await page.waitForFunction(() => (document.querySelector<HTMLCanvasElement>('.sky-win')?.width ?? 0) > 300, null, { timeout: 30_000 })
+  await page.waitForTimeout(300)
+}
+const angleDiff = (a: number, b: number) => Math.abs((((a - b) % 360) + 540) % 360 - 180)
+async function openSettings(page: Page, name = 'الإعدادات') {
+  await page.getByRole('button', { name }).click()
+  await expect(page.locator('[data-testid=home-look-settings]')).toBeVisible()
+}
+
+test('the qibla mark: B (the seal) by default, named «اتجاه القبلة», no word on the screen, 3:1 on its sky', async ({ page }) => {
+  await setup(page, 'maghribi', '2026-11-03T04:00:00+03:00')
+  await openSky(page)
+  const q = page.locator('[data-dir=q]')
+  await expect(q).toHaveClass(/q-B/)
+  await expect(q).toHaveAttribute('role', 'img')
+  await expect(q).toHaveAttribute('aria-label', QNAME)
+  await expect(page.getByRole('img', { name: QNAME })).toHaveCount(1)
+  expect(await q.innerText()).toBe('')
+  expect(await page.locator('[data-testid=sky-top]').innerText()).not.toMatch(/القبلة/)
+  expect(await markContrast(page, '[data-dir=q]')).toBeGreaterThanOrEqual(3)
+  // nothing written for the default
+  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!)).not.toHaveProperty('qibla')
+})
+
+for (const [label, city] of [['Riyadh', RIYADH], ['London', LONDON]] as const)
+  for (const look of ['maghribi', 'khalil'] as const)
+    test(`the qibla's two marks at the same computed bearing (${label}, ${look})`, async ({ page }) => {
+      const want = qiblaBearing(city)
+      // the map view (option 3) has east on the right; the looking-up view (option 1) mirrors it
+      const shown = look === 'maghribi' ? want : (360 - want) % 360
+      const got: Record<string, Awaited<ReturnType<typeof qiblaGeometry>>> = {}
+      await setup(page, look, '2026-11-03T04:00:00+03:00', city)
+      await openSky(page)
+      for (const v of ['B', 'A'] as const) {
+        if (v === 'A') await restartWith(page, { qibla: 'A' })
+        await expect(page.locator('[data-dir=q]')).toHaveClass(new RegExp(`q-${v}`))
+        got[v] = await qiblaGeometry(page)
+        expect(angleDiff(got[v].at, shown), `${v} at ${got[v].at.toFixed(2)}°, the qibla ${shown.toFixed(2)}°`).toBeLessThan(0.25)
+      }
+      // the seal turns its notch along the same bearing; the cube stands upright at the end of its line
+      expect(angleDiff(got.B.rot!, shown)).toBeLessThan(0.25)
+      expect(got.A.rot).toBeNull()
+      expect(angleDiff(got.A.at, got.B.at)).toBeLessThan(0.25)
+      test.info().attach('qibla.json', { body: JSON.stringify({ want, shown, got }, null, 1), contentType: 'application/json' })
+    })
+
+test('«رمز القبلة» in Arabic (RTL): a named radio group, B chosen; A and back by tap and by arrows; kept after a reload', async ({ page }) => {
+  await setup(page, 'maghribi', '2026-11-03T04:00:00+03:00')
+  await openSky(page)
+  await openSettings(page)
+  const pick = page.locator('[data-testid=qibla-mark-settings]')
+  await expect(pick).toBeVisible()
+  const group = page.getByRole('radiogroup', { name: T.qiblaMark })
+  await expect(group).toBeVisible()
+  await expect(group).toHaveAccessibleDescription(T.qiblaHint)
+  const B = group.getByRole('radio', { name: new RegExp(`^${T.qiblaStyles.B}`) })
+  const A = group.getByRole('radio', { name: new RegExp(`^${T.qiblaStyles.A}`) })
+  await expect(B).toBeChecked()
+  await expect(A).not.toBeChecked()
+  // the default named as such, and no Latin letter in the Arabic picker
+  await expect(pick.locator('[data-testid=qibla-mark-B]')).toContainText(T.isDefault)
+  expect(await pick.innerText()).not.toMatch(/[A-Za-z]/)
+  // right to left: B (first) on the right
+  expect(await pick.evaluate((e) => getComputedStyle(e).direction)).toBe('rtl')
+  const bb = (await pick.locator('[data-testid=qibla-mark-B]').boundingBox())!, ab = (await pick.locator('[data-testid=qibla-mark-A]').boundingBox())!
+  expect(bb.x).toBeGreaterThan(ab.x)
+  // touch targets of 44 px or more; the names at 4.5:1
+  for (const b of [bb, ab]) expect(Math.min(b.width, b.height)).toBeGreaterThanOrEqual(44)
+  for (const t of await textContrast(page, '.v2-qibla-name, [data-testid=qibla-mark-settings] .v2-look-default, [data-testid=qibla-mark-settings] h4, #set-qibla-hint', false)) expect(t.strict, `«${t.text}»`).toBeGreaterThanOrEqual(4.5)
+  // the preview is the sky's own glyph
+  await expect(pick.locator('[data-testid=qibla-mark-B] svg rect[width="13.2"]')).toHaveCount(1)
+  await expect(pick.locator('[data-testid=qibla-mark-A] svg path[d="M3.5-2.5 7-5.5V4.5L3.5 7.5Z"]')).toHaveCount(1)
+  if (SHOTS) await page.locator('[data-testid=home-look-settings]').screenshot({ path: path.join(SHOTS, 'selector-ar.png') })
+  // a tap on A: chosen and kept, the sky shows the cube
+  await A.check()
+  await expect(A).toBeChecked()
+  await expect(B).not.toBeChecked()
+  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!).qibla).toBe('A')
+  if (SHOTS) await page.locator('[data-testid=home-look-settings]').screenshot({ path: path.join(SHOTS, 'selector-ar-A.png') })
+  await page.keyboard.press('Escape')
+  await expect(page.locator('[data-dir=q]')).toHaveClass(/q-A/)
+  await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', QNAME)
+  // a restart keeps it
+  await page.reload()
+  await page.locator('[data-testid=sky-top]').waitFor({ timeout: 30_000 })
+  await expect(page.locator('[data-dir=q]')).toHaveClass(/q-A/, { timeout: 30_000 })
+  // the keyboard: an arrow moves the choice back to B
+  await openSettings(page)
+  await expect(A).toBeChecked()
+  await A.focus()
+  await page.keyboard.press('ArrowRight')
+  await expect(B).toBeChecked()
+  await expect(B).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(page.locator('[data-dir=q]')).toHaveClass(/q-B/)
+  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!)).not.toHaveProperty('qibla')
+  await page.reload()
+  await page.locator('[data-testid=sky-top]').waitFor({ timeout: 30_000 })
+  await expect(page.locator('[data-dir=q]')).toHaveClass(/q-B/, { timeout: 30_000 })
+})
+
+test('«رمز القبلة» in English (LTR): B first on the left, its words in English; hidden on «الأصلي» and on Zaman’s ring', async ({ page }) => {
+  const E = SKY_TEXT.en
+  await setup(page, 'khalil', '2026-11-03T04:00:00+03:00')
+  await page.goto('/?lang=en')
+  await page.locator('[data-testid=sky-top]').waitFor({ timeout: 30_000 })
+  await openSettings(page, 'Settings')
+  const pick = page.locator('[data-testid=qibla-mark-settings]')
+  const group = page.getByRole('radiogroup', { name: E.qiblaMark })
+  await expect(group.getByRole('radio', { name: new RegExp(`^${E.qiblaStyles.B}`) })).toBeChecked()
+  await expect(group.getByRole('radio', { name: new RegExp(`^${E.qiblaStyles.A}`) })).not.toBeChecked()
+  expect(await pick.evaluate((e) => getComputedStyle(e).direction)).toBe('ltr')
+  const bb = (await pick.locator('[data-testid=qibla-mark-B]').boundingBox())!, ab = (await pick.locator('[data-testid=qibla-mark-A]').boundingBox())!
+  expect(bb.x).toBeLessThan(ab.x)
+  await expect(pick).toContainText(E.qiblaHint)
+  if (SHOTS) await page.locator('[data-testid=home-look-settings]').screenshot({ path: path.join(SHOTS, 'selector-en.png') })
+  // the arrows in LTR too
+  await group.getByRole('radio', { name: new RegExp(`^${E.qiblaStyles.B}`) }).focus()
+  await page.keyboard.press('ArrowRight')
+  await expect(group.getByRole('radio', { name: new RegExp(`^${E.qiblaStyles.A}`) })).toBeChecked()
+  // the qibla mark's name in English
+  await page.keyboard.press('Escape')
+  await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', E.points.q)
+  // Zaman's ring draws no qibla: no picker; «الأصلي»: no picker
+  await openSettings(page, 'Settings')
+  await page.locator('[data-testid=home-look-zaman]').click()
+  await expect(pick).toHaveCount(0)
+  await page.locator('[data-testid=home-look-original]').click()
+  await expect(pick).toHaveCount(0)
+  // and the choice is still kept for when a compass look comes back
+  await page.locator('[data-testid=home-look-maghribi]').click()
+  await expect(page.getByRole('radiogroup', { name: E.qiblaMark }).getByRole('radio', { name: new RegExp(`^${E.qiblaStyles.A}`) })).toBeChecked()
+})
+
+for (const width of [390, 412])
+  test(`rain at ${width} px: the supplication and the next prayer both shown, apart, neither hiding the other`, async ({ page }) => {
+    await page.setViewportSize({ width, height: width === 390 ? 844 : 915 })
+    await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00')
+    await weather(page, WX.rain, '2026-11-03T08:30:00+03:00')
+    await openSky(page)
+    await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', 'rain', { timeout: 15_000 })
+    const rain = page.locator('[data-testid=sky-rain-line]')
+    const next = page.locator('.dt-nextline').first()
+    await expect(rain).toBeVisible()
+    await expect(next).toBeVisible()
+    await expect(next.locator('.dt-nextline-main')).toBeVisible()
+    await expect(next.locator('.dt-nextline-main')).not.toHaveText('')
+    const rb = (await rain.boundingBox())!, nb = (await next.boundingBox())!
+    // in the page's order: the sky, the supplication, then the next prayer, with no overlap
+    expect(rb.y + rb.height).toBeLessThanOrEqual(nb.y + 0.5)
+    expect(nb.y + nb.height).toBeLessThanOrEqual(width === 390 ? 844 : 915)
+    // the topmost element at the next prayer's centre is the line itself
+    const hit = await page.evaluate(([x, y]) => !!document.elementFromPoint(x, y)?.closest('.dt-nextline'), [nb.x + nb.width / 2, nb.y + nb.height / 2])
+    expect(hit).toBe(true)
+    expect(await page.evaluate(() => document.querySelectorAll('.dt-nextline').length)).toBe(1)
+    if (SHOTS && width === 390) await page.screenshot({ path: path.join(SHOTS, 'weather-rain-next-prayer.png'), animations: 'disabled' })
+    if (SHOTS && width === 412) await page.screenshot({ path: path.join(SHOTS, 'weather-rain-next-prayer-412.png'), animations: 'disabled' })
+  })
+
+test('no weather request without a saved place; and no GPS prompt on any load', async ({ page }) => {
+  const hosts: string[] = []
+  page.on('request', (r) => hosts.push(new URL(r.url()).host))
+  await page.addInitScript(() => {
+    ;(window as unknown as { __geo: number }).__geo = 0
+    const g = navigator.geolocation
+    if (g) {
+      const count = () => void ((window as unknown as { __geo: number }).__geo += 1)
+      g.getCurrentPosition = ((..._a: unknown[]) => count()) as Geolocation['getCurrentPosition']
+      g.watchPosition = ((..._a: unknown[]) => (count(), 0)) as Geolocation['watchPosition']
+    }
+  })
+  await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00', null)
+  await openSky(page)
+  await page.waitForTimeout(1500)
+  expect(hosts.filter((h) => h.includes('open-meteo'))).toEqual([])
+  await expect(page.locator('[data-dir=q]')).toHaveCount(0) // no city: the sky is Makkah's, no qibla
+  await page.reload()
+  await page.locator('[data-testid=sky-top]').waitFor({ timeout: 30_000 })
+  await page.waitForTimeout(800)
+  expect(await page.evaluate(() => (window as unknown as { __geo: number }).__geo)).toBe(0)
+  expect(hosts.filter((h) => h.includes('open-meteo'))).toEqual([])
+})
+
+test('offline: the weather kept on the device is drawn, its temperature too, and nothing breaks', async ({ page, context }) => {
+  const errors: string[] = []
+  page.on('pageerror', (e) => errors.push(String(e)))
+  const at = '2026-11-03T08:30:00+03:00'
+  const t0 = Date.parse(at) - 24 * 3600_000
+  const time = Array.from({ length: 72 }, (_, i) => new Date(t0 + i * 3600_000).toISOString().slice(0, 13) + ':00')
+  // kept from an earlier hour (so a fetch is due), and the network then fails
+  const kept = { lat: 24.7, lng: 46.7, fetched: Date.parse(at) - 2 * 3600_000, time, cloud: time.map(() => 92), precip: time.map(() => 0), code: time.map(() => 3), temp: time.map(() => 17) }
+  await page.addInitScript((k) => localStorage.setItem('sky-weather-cache.v1', k), JSON.stringify(kept))
+  await setup(page, 'maghribi', at)
+  await page.route('https://api.open-meteo.com/**', (r) => r.abort('internetdisconnected'))
+  await openSky(page)
+  await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', 'cloudy')
+  await expect(page.locator('[data-testid=sky-temp]')).toHaveText('١٧°')
+  await context.setOffline(true)
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
+  await page.waitForTimeout(800)
+  await expect(page.locator('[data-testid=sky-top]')).toHaveAttribute('data-weather', 'cloudy')
+  await expect(page.locator('[data-dir=q]')).toBeVisible()
+  await expect(page.locator('.dt-nextline-main')).toBeVisible()
+  expect(errors).toEqual([])
+  await context.setOffline(false)
+})
+
+// the review's pictures of the qibla (SKY_SHOTS only): B and A on the Moroccan rete at night, and B on the light sky
+test('v9 pictures: the qibla B and A at night, B at Fajr and by day', async ({ page }) => {
+  test.skip(!SHOTS, 'pictures only')
+  await setup(page, 'maghribi', '2026-11-03T04:00:00+03:00')
+  await openSky(page)
+  for (const [v, at, name] of [['B', '2026-11-03T04:00:00+03:00', 'night'], ['A', '2026-11-03T04:00:00+03:00', 'night'], ['B', '2026-11-03T05:10:00+03:00', 'fajr'], ['B', '2026-11-03T08:30:00+03:00', 'day']] as const) {
+    await page.clock.setFixedTime(new Date(at))
+    await restartWith(page, { qibla: v === 'A' ? 'A' : null })
+    const q = page.locator('[data-dir=q]')
+    await expect(q).toHaveClass(new RegExp(`q-${v}`))
+    await page.screenshot({ path: path.join(SHOTS, `qibla-${v}-${name}.png`), animations: 'disabled' })
+    const b = (await q.boundingBox())!
+    const x = Math.max(0, b.x + b.width / 2 - 60), y = Math.max(0, b.y + b.height / 2 - 50)
+    await page.screenshot({ path: path.join(SHOTS, `qibla-${v}-${name}-crop.png`), clip: { x, y, width: Math.min(120, 390 - x), height: 100 }, scale: 'device', animations: 'disabled' })
+  }
+})

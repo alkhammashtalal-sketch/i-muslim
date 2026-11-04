@@ -22,7 +22,8 @@ import { attachGestures, type Zoom } from './gestures'
 import { moonCard, starCard, starLabel, type Card } from './info'
 import { SKY_TEXT, fill } from './strings'
 import { weatherNow, type WeatherNow } from './weather'
-import { Marks, qiblaStyle } from './Marks'
+import { Marks } from './Marks'
+import { QIBLA_DEFAULT, type QiblaStyle } from './look'
 import { navigate } from '../../../quran/route'
 import RAIN from '../../../../../data/sky-rain.json'
 import { SkyCard } from './SkyCard'
@@ -50,7 +51,7 @@ export function useSkyPlace() {
   return place ?? null
 }
 
-export default function SkyTop({ instrument }: { instrument: Instrument }) {
+export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrument: Instrument; qibla?: QiblaStyle }) {
   const { lang } = useI18n()
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const sky = useDaySky()
@@ -234,7 +235,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     const gn = prep(near.current, W + 2 * M, -M, cd)
     if (gn) drawClouds(gn, data, { ...s, W: W + 2 * M }, 'front')
     const gr = prep(frame.current, W, 0)
-    if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place, style: qiblaStyle() }))
+    if (gr) setLabels(drawFrame(gr, data, s, { qibla: !!place, style: qibla }))
     // the rain: a few fine streaks on a 48 px tile that falls by its own height (light and sparse, add-on 0072-add140 §5)
     const rc = rainRef.current
     if (rc) {
@@ -256,7 +257,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
     }
     performance.measure?.('sky-layers', { start: t0, end: performance.now() })
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, W, H, time, instrument, place?.lat, place?.lng, wx?.state])
+  }, [data, W, H, time, instrument, place?.lat, place?.lng, wx?.state, qibla])
 
   // the window: every minute and after each zoom
   useEffect(() => {
@@ -410,7 +411,7 @@ export default function SkyTop({ instrument }: { instrument: Instrument }) {
         {/* the direction marks above the near clouds (their bands must not be veiled), receding with the instrument */}
         <div ref={instrLabels} className="sky-instr sky-instr-labels" style={{ transformOrigin: `${CX}px ${CY}px` }}>
             {labels && (
-            <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} style={qiblaStyle()} />
+            <Marks pts={labels} t={t} lc={L.ring.label} lb={L.band ?? 'rgba(9,22,64,0.9)'} style={qibla} />
           )}
           {wx?.temp != null && (
             // the temperature now (Talal's correction of v7): one small quiet number at the top of the sky by the

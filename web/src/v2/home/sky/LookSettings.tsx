@@ -1,12 +1,17 @@
 // «مظهر يومك» in the settings (relay/w1/0072-talal-sky-options.md, improvement 6): «الأصلي» first and marked as the
 // default, then the three «سماء» instruments, each with a small preview (web/public/sky/thumb-*.webp, loaded only
 // while the settings are open). A choice is kept at once with the other settings.
+// «رمز القبلة» (Talal's consolidated decision 1.2, 4 November 17:50): on the looks that draw the qibla (the compass ring
+// of options 1 and 3), B the seal (the default) or A the cube, each previewed by the very glyph the sky draws
+// (QiblaGlyph.tsx). Native radios: arrows move the choice (in either direction of writing), and the group is named for
+// what the mark shows.
 import type { Lang } from '../../../../../shared/api'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, type HomeLook } from './look'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, QIBLA_DEFAULT, QIBLA_STYLES, drawsQibla, type HomeLook, type QiblaStyle } from './look'
+import { CubeA, SealB } from './QiblaGlyph'
 import { SKY_TEXT } from './strings'
 import './look-settings.css'
 
-export function LookSettings({ lang, value, onChange }: { lang: Lang; value: HomeLook; onChange: (look: HomeLook) => void }) {
+export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQibla }: { lang: Lang; value: HomeLook; onChange: (look: HomeLook) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void }) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   return (
     <section className="v2-set-section" aria-labelledby="set-home-look" data-testid="home-look-settings">
@@ -23,6 +28,26 @@ export function LookSettings({ lang, value, onChange }: { lang: Lang; value: Hom
         </div>
       </div>
       <p className="v2-set-hint">{t.hint}</p>
+      {onQibla && drawsQibla(value) && (
+        <div className="v2-qibla-pick" data-testid="qibla-mark-settings">
+          <h4 id="set-qibla-mark">{t.qiblaMark}</h4>
+          <div className="v2-set-group">
+            <div className="v2-qiblas" role="radiogroup" aria-labelledby="set-qibla-mark" aria-describedby="set-qibla-hint">
+              {QIBLA_STYLES.map((id) => (
+                <label key={id} className="v2-qibla" data-testid={`qibla-mark-${id}`}>
+                  <input type="radio" name="qibla-mark" value={id} checked={qibla === id} onChange={() => onQibla(id)} />
+                  <span className="v2-qibla-tile" aria-hidden="true">
+                    {id === 'A' ? <CubeA id="qa-pick" /> : <SealB id="qb-pick" angle={0} />}
+                  </span>
+                  <span className="v2-qibla-name">{t.qiblaStyles[id]}</span>
+                  {id === QIBLA_DEFAULT && <span className="v2-look-default">{t.isDefault}</span>}
+                </label>
+              ))}
+            </div>
+          </div>
+          <p className="v2-set-hint" id="set-qibla-hint">{t.qiblaHint}</p>
+        </div>
+      )}
     </section>
   )
 }
