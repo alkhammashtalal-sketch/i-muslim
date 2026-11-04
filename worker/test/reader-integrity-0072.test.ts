@@ -194,9 +194,9 @@ describe('al-Husary\'s Muallim (QF 12) for «المعلّم»', () => {
   const CFG = config as ExtrasConfig
   const get = (p: string, cfg: ExtrasConfig, f = fake()) => handleQfExtras(new Request(`https://x${p}`), KEYS, new URL(`https://x${p}`), f, cfg)
 
-  it('the entry: QF 12, style Muallim, and off (not in `passed`) until the timing check passes', () => {
+  it('the entry: QF 12, style Muallim, on since the timing check passed on next (114/114, add143): `passed` is [12] alone', () => {
     expect(CFG.muallim).toMatchObject({ qf: 12, style: 'Muallim' })
-    expect(CFG.passed).not.toContain(12)
+    expect(CFG.passed).toEqual([12])
     // No other reciter or source: still the ten, and the same audio host.
     expect(CFG.reciters).toHaveLength(10)
     expect(CFG.audioOrigins).toEqual(['https://download.quranicaudio.com'])
@@ -208,7 +208,7 @@ describe('al-Husary\'s Muallim (QF 12) for «المعلّم»', () => {
     expect(resolveTen(LIST, CFG).map((r) => r.qf)).toEqual([6])
   })
   it('not passed: /api/qf/reciters gives muallim null (the ayah repetition stays), his candidate for the check', async () => {
-    const j = (await (await get('/api/qf/reciters', CFG))!.json()) as { reciters: unknown[]; muallim: unknown; muallimCandidate: { qf: number } | null }
+    const j = (await (await get('/api/qf/reciters', { ...CFG, passed: [] } as ExtrasConfig))!.json()) as { reciters: unknown[]; muallim: unknown; muallimCandidate: { qf: number } | null }
     expect(j.muallim).toBeNull()
     expect(j.muallimCandidate).toEqual({ qf: 12, name: 'Mahmoud Khalil Al-Husary' })
     expect(j.reciters.map((x) => (x as { qf: number }).qf)).not.toContain(12)
