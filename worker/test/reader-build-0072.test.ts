@@ -272,7 +272,7 @@ describe('what the build carries', () => {
     const src = read('web/src/quran/mushaf/MushafPage.tsx')
     expect(src).not.toMatch(/SuraHead|Ornaments'.*SuraHead|<svg/)
     // The 1439 header is the Complex's own frame, now read from the 1439 package (Talal, 5 Nov 2026).
-    expect(src).toContain('useFrameUrl(e.header === \'nashr\')')
+    expect(src).toContain("useFrameUrl(e.header === 'nashr' && hasHeader)")
     expect(read('web/src/quran/mushaf/pages.ts')).toContain("extraBytes('v4', FRAME_PATH)")
   })
 })
