@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/recitation.json' with { type: 'json' }
 import { fakeRecitation } from './helpers/fake-recitation'
+import { routeCdn } from './helpers/packages'
 
 // Add-on 0072-add71: Quran Foundation's ten reciters and QCF V2 pages behind the server's flag QF_EXTRAS. Runs on a
 // plain web build (vite build + preview) with /api mocked: «off» answers 404 as the worker does by default; «on»
@@ -14,7 +15,7 @@ import { fakeRecitation } from './helpers/fake-recitation'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
 const UTH = path.join(ROOT, 'web/public/uthmani/hafs.json')
-const QCF = path.join(ROOT, 'web/public/qcf/index.json')
+const QCF = path.join(ROOT, 'web/public/qcf/v2/p1.woff2')
 test.skip(!fs.existsSync(QURAN) || !fs.existsSync(UTH), 'needs data/processed/quran.jsonl and the Uthmanic layer (outside git)')
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS
@@ -81,21 +82,20 @@ async function api(page: Page, flag: 'on' | 'off', o: { sync?: boolean; mismatch
   })
   return asked
 }
-/** Opens a sura from the Quran index inside the app, once the app has asked (in the background, a few seconds after
- *  start) whether the QCF pages are on: «صفحة» never waits for that answer, so a first visit straight to a sura keeps
- *  the Complex's text (the Opus review of add71 #5). */
+/** Opens a sura from the Quran index inside the app. Since Talal's decision of 5 Nov 2026 the QCF glyphs in «صفحة» are
+ *  an added choice («بخط صفحات طبعة ١٤٢٢هـ» in «المصاحف», off by default; pageMode turns it on here) whose fonts come
+ *  from QF's CDN (answered from web/public/qcf, helpers/packages.ts): the app asks whether the pages are on when the
+ *  sura opens with the choice on, shows the Complex's text meanwhile, and draws the glyphs once the answer is in. */
 async function openSuraInApp(page: Page, n: number, flag: 'on' | 'off') {
-  const asked = page.waitForRequest((r) => r.url().endsWith('/api/qf/extras'))
-  const index = page.waitForResponse((r) => r.url().endsWith('/qcf/index.json'))
+  void flag
+  await routeCdn(page)
   await page.goto('/quran?lang=ar')
-  await asked
-  if (flag === 'on') await index
   await page.evaluate((to) => {
     history.pushState(null, '', to)
     window.dispatchEvent(new PopStateEvent('popstate'))
   }, `/quran/${n}`)
 }
-const pageMode = (page: Page) => page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
+const pageMode = (page: Page) => page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf', qcfText: true })))
 
 test.describe('flag off (the default): nothing changes', () => {
   test('«القرّاء»: mp3quran\'s list alone, no Quran Foundation line', async ({ page }) => {
@@ -161,15 +161,15 @@ test.describe('flag on: they appear', () => {
     await page.locator('.listen-bar .listen-stop').click()
   })
   test('«صفحة»: matching pages in the QCF V2 page font, by the Madinah lines, with «من Quran Foundation»; the tap as before', async ({ page }) => {
-    test.skip(!fs.existsSync(QCF), 'needs web/public/qcf (scripts/qf/qcf-fonts.mjs)')
+    test.skip(!fs.existsSync(QCF), 'needs web/public/qcf (scripts/qf/mushaf-assets.mjs)')
     await api(page, 'on')
     await pageMode(page)
     await openSuraInApp(page, 1, 'on')
     await expect(page.locator('.qcf-page[data-qcf-page="1"]')).toBeVisible()
     await expect(page.locator('.qcf-page .qcf-word')).toHaveCount(29)
     await expect(page.locator('.qcf-page .qcf-end')).toHaveCount(7)
-    expect(await page.locator('.qcf-page').evaluate((el) => getComputedStyle(el).fontFamily)).toContain('QCF2 p1')
-    await expect.poll(() => page.evaluate(() => document.fonts.check('30px "QCF2 p1"', 'ﱁ'))).toBe(true)
+    expect(await page.locator('.qcf-page').evaluate((el) => getComputedStyle(el).fontFamily)).toContain('QCF v2 p1')
+    await expect.poll(() => page.evaluate(() => document.fonts.check('30px "QCF v2 p1"', 'ﱁ'))).toBe(true)
     await expect(page.getByTestId('qcf-credit')).toContainText('خطوط صفحات المصحف من')
     await expect(page.getByTestId('qcf-credit').locator('a')).toHaveText('Quran Foundation')
     await expect(page.getByTestId('lines-pending')).toHaveCount(0)
@@ -186,7 +186,7 @@ test.describe('flag on: they appear', () => {
     await expect(page.locator('.qcf-page')).toHaveCount(0)
   })
   test('a page with one word off keeps the Complex\'s text (the fallback), and says nothing of QF', async ({ page }) => {
-    test.skip(!fs.existsSync(QCF), 'needs web/public/qcf (scripts/qf/qcf-fonts.mjs)')
+    test.skip(!fs.existsSync(QCF), 'needs web/public/qcf (scripts/qf/mushaf-assets.mjs)')
     await api(page, 'on', { mismatch: true })
     await pageMode(page)
     await openSuraInApp(page, 1, 'on')

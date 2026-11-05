@@ -1,19 +1,37 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { installPrints, routeCdn, routeSync } from './helpers/packages'
 
 // The new reader (add-ons 0072-add129, 0072-add130 §1, 0072-add132). Runs on the vite dev server with the API proxied
 // to next (its QF pages on), with the page fonts and the Complex's materials fetched by scripts/qf/mushaf-assets.mjs
 // (outside git), file names before --project mobile:
 //   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5231 --strictPort
 //   BASE_URL=http://localhost:5231 npx playwright test e2e/reader-build-0072.spec.ts --project mobile
+// Since Talal's decision of 5 Nov 2026 the prints are downloads: each test starts with the 1439 print downloaded
+// through the app's own package manager (QF's CDN answered from web/public/qcf, helpers/packages.ts) and chosen; the
+// tests of the 1422 and 1405 prints download those too. The page words come from next as today (its Content Sync is
+// not on): reader-packages-0072.spec.ts has the packages' own tests.
 const PUB = path.resolve(import.meta.dirname, '../public')
-const here = ['qcf/v4/index.json', 'qcf/v2/index.json', 'qcf/editions.json', 'mushaf/nashr/QCF4_QBSML.ttf', 'uthmani/hafs.json'].every((f) => fs.existsSync(path.join(PUB, f)))
+const here = ['qcf/v4/p604.woff2', 'qcf/v2/p604.woff2', 'qcf/v1/p604.woff2', 'qcf/surah-names-v1.woff2', 'mushaf/nashr/QCF4_QBSML.ttf', 'uthmani/hafs.json'].every((f) => fs.existsSync(path.join(PUB, f)))
 test.skip(!here, 'needs the page fonts and the Complex materials (node scripts/qf/mushaf-assets.mjs) and the Uthmanic layer')
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS
 
-const prefs = (page: Page, p: Record<string, unknown>) => page.addInitScript((v) => localStorage.setItem('imuslim.reader.v1', JSON.stringify(v)), p)
+const prefs = (page: Page, p: Record<string, unknown>) => page.addInitScript((v) => localStorage.setItem('imuslim.reader.v1', JSON.stringify(v)), { edition: 'v4', ...p })
+test.beforeEach(async ({ page }, info) => {
+  test.setTimeout(180_000)
+  await routeCdn(page)
+  await routeSync(page, 'off')
+  await page.goto('/quran?lang=ar')
+  const keys: ('v4' | 'v2' | 'v1')[] = info.title.includes('1405') ? ['v4', 'v1'] : info.title.startsWith('«المصاحف»') ? ['v4', 'v2'] : ['v4']
+  const views = await installPrints(page, keys)
+  expect(views.map((v) => v.status)).toEqual(keys.map(() => 'ready'))
+  await page.evaluate(() => {
+    const p = JSON.parse(localStorage.getItem('imuslim.reader.v1') ?? '{}')
+    localStorage.setItem('imuslim.reader.v1', JSON.stringify({ edition: 'v4', ...p }))
+  })
+})
 const reader = (page: Page) => page.getByTestId('mushaf-reader')
 async function open(page: Page, url: string) {
   await page.goto(url)
@@ -29,7 +47,8 @@ test('page 50 of the 1439 print: the Complex\'s header and its name, the bismill
   const frame = page.locator('.mp-frame')
   await expect(frame).toHaveAttribute('role', 'img')
   await expect(frame).toHaveAttribute('aria-label', 'سورة آل عمران')
-  expect(await frame.evaluate((el) => getComputedStyle(el).backgroundImage)).toContain('/mushaf/nashr/hafs-souraframe.png')
+  // The Complex's frame, from the 1439 package on this device (a data: URL of its bytes, checked).
+  expect(await frame.evaluate((el) => getComputedStyle(el).backgroundImage)).toMatch(/^url\("data:image\/png;base64,/)
   await expect(page.locator('.mp-bsm .mg')).toHaveCount(4)
   await expect(page.locator('.mp-line')).toHaveCount(15)
   await expect(page.locator('.mw-end')).toHaveCount(9)
@@ -133,7 +152,8 @@ test('«المصاحف»: three prints with a real preview; 1422 has the surah n
   await sheet.getByTestId('print-v4').locator('.ms-pick').click()
   await sheet.getByRole('button', { name: 'عن المصحف' }).first().click()
   const img = page.locator('.ms-about img').first()
-  await expect(img).toHaveAttribute('src', '/mushaf/about/hafs-608.jpg')
+  // From the 1439 package (Talal, 5 Nov 2026), its bytes checked.
+  await expect(img).toHaveAttribute('src', /^data:image\/jpeg;base64,/)
   expect(await img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 500)).toBe(true)
   await expect(page.locator('dialog[open]').last()).toContainText('مجمع الملك فهد')
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/about-ar-${page.viewportSize()!.width}.png` })
@@ -277,16 +297,29 @@ test('a page whose words do not come: the Complex\'s text of its ayat, with the 
 })
 
 test('a page font whose bytes are not that page\'s (another page\'s font): the Complex\'s text, never the glyphs', async ({ page }) => {
-  // The font served for page 77 is page 78's real font: a valid woff2, but not the manifest's (font-verify.ts).
+  // Page 77's kept file becomes page 78's real font (a valid woff2, but not the manifest's: font-verify.ts), and QF's
+  // CDN answers the same: the copy on the device is checked again when used, and so is the CDN's.
   const other = fs.readFileSync(path.join(PUB, 'qcf/v4/p78.woff2'))
-  await page.route(/\/qcf\/v4\/p77\.woff2$/, (r) => r.fulfill({ status: 200, body: other, contentType: 'font/woff2' }))
+  await page.route(/\/v4\/colrv1\/woff2\/p77\.woff2$/, (r) => r.fulfill({ status: 200, body: other, contentType: 'font/woff2' }))
+  await page.evaluate(async (b64) => {
+    const bin = atob(b64)
+    const u = new Uint8Array(bin.length)
+    for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i)
+    await (await caches.open('mushaf-packages')).put(`${location.origin}/__mushaf-packages__/v4/p77.woff2`, new Response(u))
+  }, other.toString('base64'))
   await page.goto('/quran/page/77')
   await expect(page.locator('.mp-fallback')).toBeVisible({ timeout: 30_000 })
   await expect(page.locator('.mp .mw')).toHaveCount(0)
-  // The next page, its own font: drawn.
-  await page.goto('/quran/page/78')
-  await expect(page.locator('.mp .mw').first()).toBeVisible({ timeout: 30_000 })
+  // The next page, its own font: drawn (the print stays open for this visit).
+  await page.keyboard.press('ArrowLeft')
+  await expect(page.locator('.mp[data-page="78"] .mw').first()).toBeVisible({ timeout: 30_000 })
   await expect(page.locator('.mp-fallback')).toHaveCount(0)
+  // The next opening finds the print incomplete: the text view, and «المصاحف» offers to finish it.
+  await page.goto('/quran/page/78')
+  await expect(page.getByTestId('mushaf-reader')).toHaveCount(0)
+  await page.getByTestId('open-masahif').click()
+  await expect(page.getByTestId('pkg-v4')).toHaveAttribute('data-status', 'partial')
+  await expect(page.getByTestId('resume-v4')).toBeVisible()
 })
 
 test('an ayah-end row whose number is not its ayah\'s: the page falls back to the Complex\'s text', async ({ page }) => {
