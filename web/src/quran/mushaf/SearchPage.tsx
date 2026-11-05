@@ -16,6 +16,8 @@ import { MORE, MUSHAF } from './strings'
 // here it says it waits for it, as before, and the search by word is unchanged.
 
 const CORPUS_SITE = 'https://corpus.quran.com'
+/** Arabic set inside another language's sentence, isolated so its letters and the numbers beside it keep their order. */
+const iso = (t: string) => `\u2068${t}\u2069`
 
 export function SearchPage() {
   const { lang } = useI18n()
@@ -66,7 +68,7 @@ export function SearchPage() {
                   const [ra, rb] = roots.two![`${h.sura}:${h.aya}:${w}`]
                   return (
                     <span key={w} className="small ms-root-two" data-testid="root-two">
-                      {fmt(r.rootTwo, { word: a.words[w - 1], a: ra ?? r.rootNoRoot, b: rb ?? r.rootNoRoot })}
+                      {fmt(r.rootTwo, { word: iso(a.words[w - 1]), a: iso(ra ?? r.rootNoRoot), b: iso(rb ?? r.rootNoRoot) })}
                     </span>
                   )
                 })}
@@ -106,7 +108,7 @@ export function SearchPage() {
           rootRes && (
             <>
               <p className="small" role="status" data-testid="search-count">
-                {rootRes.root ? fmt(r.rootResults, { root: rootLabel(rootRes.root), n: num(rootRes.total), m: num(rootRes.ayat) }) : q.trim().length >= 2 && !rootRes.suggest.length ? r.rootNone : ''}
+                {rootRes.root ? fmt(r.rootResults, { root: iso(rootLabel(rootRes.root)), n: num(rootRes.total), m: num(rootRes.ayat) }) : q.trim().length >= 2 && !rootRes.suggest.length ? r.rootNone : ''}
               </p>
               {rootRes.suggest.length > 0 && (
                 <div className="ms-root-suggest" data-testid="root-suggest">

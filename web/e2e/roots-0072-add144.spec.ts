@@ -46,7 +46,7 @@ test('«الجذر»: the ayat with words of that root, in the Complex\'s text, 
   const field = page.getByTestId('quran-search')
   await expect(field).toHaveAttribute('placeholder', 'اكتب جذرًا، مثل: ر ح م')
   await field.fill('ر ح م')
-  await expect(page.getByTestId('search-count')).toContainText('الجذر ر ح م')
+  await expect(page.getByTestId('search-count')).toContainText(/الجذر \u2068ر ح م\u2069: /)
   const first = page.locator('.ms-result').first()
   await expect(first).toContainText('سورة')
   await expect(first.locator('mark').first()).toBeVisible()
@@ -72,7 +72,7 @@ test('«الجذر»: a word typed whole offers its root; a chip searches it', a
   await shot(page, 'root-suggest-ar')
   await chip.click()
   await expect(page.getByTestId('quran-search')).toHaveValue('ر ح م')
-  await expect(page.getByTestId('search-count')).toContainText('الجذر ر ح م')
+  await expect(page.getByTestId('search-count')).toContainText(/الجذر \u2068ر ح م\u2069: /)
 })
 
 test('«الجذر» in English: the strings of its language, the ayah in Arabic', async ({ page }) => {
@@ -80,7 +80,7 @@ test('«الجذر» in English: the strings of its language, the ayah in Arabic
   await page.goto('/quran/search?lang=en')
   await page.getByRole('radio', { name: 'Root' }).click()
   await page.getByTestId('quran-search').fill('كتب')
-  await expect(page.getByTestId('search-count')).toContainText('Root ك ت ب')
+  await expect(page.getByTestId('search-count')).toContainText(/Root \u2068ك ت ب\u2069: /)
   await expect(page.locator('.ms-result .ms-ayah').first()).toHaveAttribute('lang', 'ar')
   await shot(page, 'root-ktb-en')
 })
