@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DATA, namesRoute, shown, type Day } from './names-stub'
+import { letters } from '../src/quran/mushaf/letters'
 
 // «اسم من أسماء الله» (reply 0071 §4.2; add-ons 0071-add1 §2–4, 0071-add2 §2, 0071-add5 §2, 0071-add7): the entry in
 // the approved look, on the name's own page since add-on 0072-add1 (/today/name/<n>; the home card is its short form,
@@ -241,7 +242,10 @@ test('ar: an ayah the readings cite by number is a link to its page in the reade
   await expect(page).toHaveURL(/\/quran\/11\/57(\?|$)/)
   const p = (await (await request.get('/api/passage/quran:11:57')).json()) as { text: string }
   await expect(page.locator('#a-57')).toBeVisible()
-  await expect(page.locator('#a-57')).toContainText(p.text.trim().split(' ').slice(0, 3).join(' '))
+  // The reader shows the Complex's Uthmani text (CLAUDE.md §2 أ٢) and the passage is the everyday spelling (أ): the same
+  // words, compared by their letters.
+  const shownAyah = (await page.locator('#a-57').textContent()) ?? ''
+  expect(letters(shownAyah)).toContain(letters(p.text.trim().split(' ').slice(0, 3).join(' ')))
 })
 
 test('en: the same links in the Arabic readings, under the line in English (الحفيظ)', async ({ page }) => {
