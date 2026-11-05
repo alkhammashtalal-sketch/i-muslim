@@ -62,6 +62,22 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   const total = ip ? IP_PAGES : 604
   const firstOf = useCallback((p: number): [number, number] => (ipx ? (ipx.first[p - 1] ?? [1, 1]) : ((PAGES[p - 1] as [number, number] | undefined) ?? [1, 1])), [ipx])
   const pageOfAyah = useCallback((ss: number, aa: number) => (ipx ? ipx.pageOf(ss, aa) : pageOf(ss, aa)), [ipx])
+  // The Madinah page written for an Indo-Pak page: the first Madinah page whose opening ayah lies on it, so the route
+  // opens this same page again (a reload, the app's next start, a shared link). The page of its top ayah alone did
+  // not: that ayah's Madinah page often begins on the Indo-Pak page before, so each reload went one page back
+  // (SE 2 and im29, add148: /quran/page/300 → 299 → 298). Where no Madinah page begins on it, the top ayah's page.
+  const routeOf = useCallback(
+    (p: number) => {
+      const top = pageOf(...firstOf(p))
+      if (!ipx) return top
+      for (let m = top; m <= Math.min(604, top + 3); m++) {
+        const f = PAGES[m - 1] as [number, number] | undefined
+        if (f && ipx.pageOf(f[0], f[1]) === p) return m
+      }
+      return top
+    },
+    [ipx, firstOf],
+  )
   const [page, setPage] = useState(start)
   const [bars, setBars] = useState(false)
   const [sheet, setSheet] = useState<null | 'masahif' | 'tajweed' | 'about' | 'paper' | 'repeat' | 'muallim-note'>(null)
@@ -127,7 +143,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     if (ip) {
       if (!ipx) return
       // The route and the last page in the Madinah numbering: the page of the ayah at the top.
-      const mp = pageOf(...firstOf(page))
+      const mp = routeOf(page)
       if (moved && followed.current !== start && mp !== start) return
       savePrefs({ lastPage: mp })
       const to = mushafPagePath(mp)
@@ -146,7 +162,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     if (page < 604) void drawPage(e, page + 1)
     if (page > 1) void drawPage(e, page - 1)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [page, e, start, ip, ipx])
+  }, [page, e, start, ip, ipx, routeOf])
 
   const step = spread ? 2 : 1
   const go = useCallback((n: number) => setPage(Math.max(1, Math.min(total, n))), [total])

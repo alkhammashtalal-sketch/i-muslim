@@ -120,6 +120,13 @@
 .sky-top.is-still .sky-twinkle {
   animation: none;
 }
+/* off screen (SkyTop.tsx: data-off while no part of the sky is in view): paused where they are, not stopped */
+.sky-top[data-off] .sky-far,
+.sky-top[data-off] .sky-near,
+.sky-top[data-off] .sky-twinkle,
+.sky-top[data-off] .sky-rain {
+  animation-play-state: paused;
+}
 @media (prefers-reduced-motion: reduce) {
   .sky-far,
   .sky-near,
