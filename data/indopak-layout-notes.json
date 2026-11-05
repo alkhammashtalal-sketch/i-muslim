@@ -1,0 +1,203 @@
+{
+ "about": "Lines of QUL's «KFGQPC Nastaleeq 15 lines layout» whose items are not the Complex's words character for character, and what the build did (scripts/ingest/indopak-lib.mjs layPage). The file's words are never changed or reordered. No text here (CLAUDE.md §7): the build prints the words.",
+ "notes": [
+  {
+   "page": 91,
+   "line": 10,
+   "kind": "split-word"
+  },
+  {
+   "page": 91,
+   "line": 11,
+   "kind": "qul-text"
+  },
+  {
+   "page": 103,
+   "line": 7,
+   "kind": "mark-order"
+  },
+  {
+   "page": 117,
+   "line": 1,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 117,
+   "line": 2,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 117,
+   "line": 3,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 137,
+   "line": 1,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 137,
+   "line": 2,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 251,
+   "line": 10,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 251,
+   "line": 11,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 251,
+   "line": 12,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 251,
+   "line": 13,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 251,
+   "line": 14,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 251,
+   "line": 15,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 261,
+   "line": 1,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 261,
+   "line": 2,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 261,
+   "line": 3,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 262,
+   "line": 5,
+   "kind": "split-word"
+  },
+  {
+   "page": 262,
+   "line": 6,
+   "kind": "qul-text"
+  },
+  {
+   "page": 310,
+   "line": 13,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 589,
+   "line": 13,
+   "kind": "mark-order"
+  },
+  {
+   "page": 598,
+   "line": 1,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 2,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 3,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 4,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 5,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 6,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 7,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 8,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 9,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 12,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 13,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 14,
+   "kind": "qul-script",
+   "samePlaces": true
+  },
+  {
+   "page": 598,
+   "line": 15,
+   "kind": "qul-script",
+   "samePlaces": true
+  }
+ ]
+}

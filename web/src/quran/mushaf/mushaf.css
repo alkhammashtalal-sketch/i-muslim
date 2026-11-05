@@ -43,6 +43,11 @@
 .mp-line.is-center { justify-content: center; gap: 0.18em; }
 .mp-hdr { justify-content: center; align-items: center; }
 .mp-body.is-opening .mp-hdr { align-items: flex-start; }
+/* The Indo-Pak mushaf (add147 §4): the Complex's sura title (and, where QUL's line holds both, its basmala) in the
+   Complex's Nastaleeq font, in the page's ink; no frame of ours. */
+.mp-ip .mp-hdr { gap: 0.8em; }
+.mp-ip-t, .mp-ip-b { color: var(--mp-ink); }
+.mr-ip-masahif { position: absolute; inset: auto 16px 96px 16px; margin: 0 auto; max-width: 320px; }
 .mp-frame { position: relative; display: grid; place-items: center; background-size: 100% 100%; background-repeat: no-repeat; }
 .mp-frame span, .mp-sn { line-height: 1; color: var(--mp-ink); transition: opacity 150ms ease; }
 /* The 1439 frame is a light image on every paper: its name keeps the print's dark ink. */

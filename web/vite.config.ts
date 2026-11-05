@@ -99,6 +99,9 @@ export default defineConfig(({ mode }) => {
       fs.rmSync(path.resolve(here, 'dist/mushaf/nashr'), { recursive: true, force: true })
       const about = path.resolve(here, 'dist/mushaf/about')
       for (const f of fs.existsSync(about) ? fs.readdirSync(about) : []) if (/^hafs-\d+\.jpg$/.test(f)) fs.rmSync(path.join(about, f))
+      // The Indo-Pak mushaf's package (add-on 0072-add147 §4, src/quran/mushaf/indopak.ts): downloaded from the server
+      // on request, never in the app's own copy.
+      fs.rmSync(path.resolve(here, 'dist/mushaf/indopak'), { recursive: true, force: true })
     },
   }
 

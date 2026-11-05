@@ -14,6 +14,7 @@ import { SuraView } from './SuraView'
 import { MushafReader, startPage } from './mushaf/MushafReader'
 import { edition, useMushafPrefs } from './mushaf/editions'
 import { useEditionReady } from './mushaf/pages'
+import { indopak, useIndopakPackage } from './mushaf/indopak'
 import { SearchPage } from './mushaf/SearchPage'
 import { HifzPlan } from './mushaf/HifzViews'
 import { useI18n } from '../i18n'
@@ -40,8 +41,12 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   // The new reader (add-on 0072-add129): a print's pages when «صفحة» is chosen, the print is not «نص المصحف بلا
   // صفحات», and it can be drawn here (its fonts, the server's pages, and for 1439 the palettes); else SuraView as before.
   const prefs = useMushafPrefs()
-  const ed = prefs.edition === 'text' ? null : edition(prefs.edition)
-  const ready = useEditionReady(ed)
+  // The Indo-Pak mushaf (add-on 0072-add147 §4): readable once its package is on this device whole.
+  const ip = prefs.edition === 'indopak'
+  const ed = prefs.edition === 'text' || prefs.edition === 'indopak' ? null : edition(prefs.edition)
+  const edReady = useEditionReady(ed)
+  const ipView = useIndopakPackage()
+  const ready = ip ? (indopak().loaded() ? ipView.status === 'ready' : undefined) : edReady
   const { lang } = useI18n()
   const pageMode = (loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah')) === 'mushaf'
 
@@ -80,7 +85,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     if (ready === undefined) return <p className="small reader-state" role="status">…</p>
     return <MushafReader key="mushaf" page={mushafPage} onAsk={onAsk} onReport={onReport} />
   }
-  if (sura && pageMode && ed && ready) return <MushafReader key="mushaf" page={startPage(sura, aya)} focus={aya ? { sura, aya } : null} onAsk={onAsk} onReport={onReport} />
+  if (sura && pageMode && (ed || ip) && ready) return <MushafReader key="mushaf" page={startPage(sura, aya)} focus={aya ? { sura, aya } : null} onAsk={onAsk} onReport={onReport} />
   if (sura && pageMode && ed && ready === undefined) return <p className="small reader-state" role="status">…</p>
   if (!sura) {
     if (mushafPage) {
