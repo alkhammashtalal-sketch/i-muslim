@@ -136,8 +136,8 @@ describe('the prints and their palettes (add129 §1, §5)', () => {
     expect(getMushafPrefs()).toEqual({ edition: 'text', tajweed: 'off', paper: 'cream', qcfText: false })
   })
   it('the palettes are the font\'s own: 3/4/5 plain and 0/1/2 coloured by paper; the simplified overrides only', () => {
-    expect(v4Palette('off', 'cream')).toEqual({ base: 3 })
-    expect(v4Palette('off', 'night')).toEqual({ base: 4 })
+    expect(v4Palette('off', 'cream')).toEqual({ base: 3, override: '14 transparent' })
+    expect(v4Palette('off', 'night')).toEqual({ base: 4, override: '14 transparent' })
     expect(v4Palette('marifa', 'sepia')).toEqual({ base: 2 })
     const s = v4Palette('simple', 'white')
     expect(s.base).toBe(0)

@@ -105,7 +105,10 @@ export function useMushafPrefs(): Store {
  */
 export function v4Palette(mode: TajweedMode, paper: Paper): { base: number; override?: string } {
   const shade = paper === 'night' ? 1 : paper === 'sepia' ? 2 : 0
-  if (mode === 'off') return { base: 3 + shade }
+  // Entry 14 draws only frames around a word's last vowel where a pause mark stands (3,076 layers on 574 pages, every
+  // one a rectangle or an outline around the vowel; fontTools, 5 Nov). The plain print has none (standard39-2.pdf p.10,
+  // «ٱلنَّارِۖ» 2:39), so in the plain palette they are not drawn (add145). The tajweed palettes keep the font's own colours.
+  if (mode === 'off') return { base: 3 + shade, override: '14 transparent' }
   if (mode === 'marifa') return { base: shade }
   const g = paper === 'night' ? SIMPLE_NIGHT : SIMPLE_KEY.map((k) => k.color)
   return { base: shade, override: `1 ${g[3]}, 2 ${g[3]}, 15 ${g[3]}, 3 ${g[0]}, 4 ${g[0]}, 5 ${g[0]}, 9 ${g[0]}, 6 ${g[1]}, 7 ${g[2]}, 8 ${g[2]}` }
