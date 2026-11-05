@@ -275,8 +275,10 @@ export function createPackages(d: Deps) {
         const r = await d.fetch(api(`/api/qf/mushaf/${codes}?from=${from}&to=${to}`))
         if (!r.ok) {
           const j = (await r.json().catch(() => null)) as { error?: string } | null
-          // No Content Sync on this server (QF_SYNC off, or the extras off): the print keeps its words online.
-          if (r.status === 404 && (j?.error === 'sync_off' || j?.error === 'off')) {
+          // No Content Sync on this server (QF_SYNC off, or the extras off; or a server without the route at all,
+          // whose 404 is the worker's generic «not_found», as next today: found on the devices, add146): the print
+          // keeps its words online.
+          if (r.status === 404 && (j?.error === 'sync_off' || j?.error === 'off' || j?.error === 'not_found')) {
             mark(words[codes] ? 'synced' : 'unavailable', words[codes]?.synced ?? null)
             return views[key].words
           }

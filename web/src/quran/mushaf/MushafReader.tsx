@@ -82,7 +82,16 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
 
   useEffect(() => setPage(start), [start])
   // The route and the last page follow the page (replace: the back button leaves the reader, not each page).
+  // When the route itself moves while the reader stays open (a link, a widget's deep link, back or forward to
+  // another page), the page follows the route: the render that still holds the old page must not write it back,
+  // or the two chase each other until WebKit refuses replaceState and the app goes blank (found on the SE 2
+  // simulator, add146: /quran/page/50 → 60, 100 replaceState calls in under a second).
+  const routeStart = useRef(start)
   useEffect(() => {
+    if (routeStart.current !== start) {
+      routeStart.current = start
+      if (page !== start) return
+    }
     savePrefs({ lastPage: page })
     // The link it opened from stays until the page is turned.
     const path = mushafPagePath(page)
