@@ -528,4 +528,13 @@ describe('the sky’s style sheets in the Android build (WebView 74): nothing le
     expect(top).toMatch(/keepInside\(g, outline\)/)
     expect(top).toMatch(/fadeEnds\(gf, /)
   })
+  it('the rain falls only while it rains (no endless animation of an empty canvas), and stops when still or reduced', () => {
+    const css = fs.readFileSync(path.join(WEB, 'src/v2/home/sky/sky-top.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
+    const withAnim = [...css.matchAll(/([^{}]+)\{[^}]*animation:\s*sky-rain\b[^}]*\}/g)].map((m) => m[1].trim())
+    expect(withAnim).toEqual(['.sky-top.wx-rain .sky-rain'])
+    expect(css).toMatch(/\.sky-top\.is-still \.sky-rain\s*\{\s*animation:\s*none/)
+    expect(css).toMatch(/prefers-reduced-motion: reduce\)\s*\{\s*\.sky-rain\s*\{\s*animation:\s*none !important/)
+    // is-still comes after the rain's rule, so it wins at the same specificity
+    expect(css.indexOf('.sky-top.is-still .sky-rain')).toBeGreaterThan(css.indexOf('.sky-top.wx-rain .sky-rain'))
+  })
 })

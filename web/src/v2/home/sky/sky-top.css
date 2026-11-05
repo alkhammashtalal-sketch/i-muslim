@@ -372,8 +372,12 @@
 .sky-rain {
   top: -48px !important;
   left: 0;
-  animation: sky-rain 2.6s linear infinite;
   /* its fade at the top (90 px) and the foot (70 px) is in the canvas (SkyTop.tsx) */
+}
+/* it falls only while it rains: under any other weather its canvas is empty, and an endless animation of it kept the
+ * page drawing every frame for nothing (battery) */
+.sky-top.wx-rain .sky-rain {
+  animation: sky-rain 2.6s linear infinite;
 }
 @keyframes sky-rain {
   from {
