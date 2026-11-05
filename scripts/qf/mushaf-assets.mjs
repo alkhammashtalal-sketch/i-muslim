@@ -2,7 +2,9 @@
 // web/public/mushaf/, both outside git (web/.gitignore): the repository is public, and these files may travel only as
 // an integrated part of the app (Quran Foundation's Developer Terms §3.1; the Complex's program warning).
 //
-//   node scripts/qf/mushaf-assets.mjs [--force] [--only=fonts|nashr|about]
+//   node scripts/qf/mushaf-assets.mjs [--force] [--only=fonts|nashr|about|manifests]
+//   (--only=manifests: no network, no copying: hashes what is already in web/public/qcf and web/public/mushaf and writes
+//   the app's manifests, below, again)
 //
 // 1. fonts: Quran Foundation's documented page fonts, byte for byte, one request at a time (their Font Rendering guide,
 //    «Font Files & CDN»): QCF V1 (1405 AH print) and QCF V4 colour (1439/1441 AH print, COLRv1, with the tajweed
@@ -66,14 +68,52 @@ async function get(url) {
 }
 /** The app's own manifest of an edition's 604 page fonts (web/src/quran/mushaf/font-verify.ts reads it). */
 export const MANIFEST_DIR = 'web/src/quran/mushaf/font-sha256'
-export function manifestJson(v, digests) {
+export function manifestJson(v, digests, bytes) {
   if (digests.length !== 604 * 32) throw new Error(`${v}: ${digests.length} bytes of digests, not 604 × 32`)
-  return JSON.stringify({ about: `SHA-256 of QF's ${v} page fonts p1–p604, raw digests in base64, page p at bytes 32·(p−1)…32·p (scripts/qf/mushaf-assets.mjs).`, font: v, pages: 604, sha256: digests.toString('base64') }) + '\n'
+  if (!(bytes > 0)) throw new Error(`${v}: no byte total`)
+  // `bytes`: the 604 files' total, the size the «المصاحف» sheet shows before a download (Talal, 5 Nov 2026).
+  return JSON.stringify({ about: `SHA-256 of QF's ${v} page fonts p1–p604, raw digests in base64, page p at bytes 32·(p−1)…32·p (scripts/qf/mushaf-assets.mjs).`, font: v, pages: 604, bytes, sha256: digests.toString('base64') }) + '\n'
 }
-function writeManifest(v, digests) {
+function writeManifest(v, digests, bytes) {
   const dir = path.join(ROOT, MANIFEST_DIR)
   fs.mkdirSync(dir, { recursive: true })
-  fs.writeFileSync(path.join(dir, `${v}.json`), manifestJson(v, digests))
+  fs.writeFileSync(path.join(dir, `${v}.json`), manifestJson(v, digests, bytes))
+}
+/** The other files of the three packages (Talal, 5 Nov 2026: the 1439 header and «عن المصحف» inside the 1439 package),
+ *  by name, bytes and full SHA-256, in the app (web/src/quran/mushaf/font-sha256/extras.json): QF's surah-name font
+ *  (1422 and 1405), and for 1439 the Complex's header frame and QCF4_QBSML (from its program) and the «هذا المصحف
+ *  الكريم» pages of standard39-2.pdf. Read from web/public as the other steps left them. */
+function writeExtras() {
+  const file = (rel) => {
+    const b = fs.readFileSync(path.join(ROOT, 'web/public', rel))
+    return { path: rel, bytes: b.length, sha256: sha256(b) }
+  }
+  const aboutIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/public/mushaf/about/index.json'), 'utf8'))
+  const hafs = aboutIdx.hafs
+  if (!hafs?.pages?.length) throw new Error('extras: no hafs pages in web/public/mushaf/about/index.json')
+  const out = {
+    about: 'The packages\' other files, by path under the app\'s server (or QF\'s CDN for the names font), bytes and full SHA-256 (scripts/qf/mushaf-assets.mjs --only=manifests).',
+    names: file('qcf/surah-names-v1.woff2'),
+    nashr: Object.keys(NASHR).map((n) => file(`mushaf/nashr/${n}`)),
+    aboutHafs: { pdf: hafs.pdf, pages: hafs.pages.map((p) => ({ ...file(`mushaf/about/${p.file}`), pdfPage: p.pdfPage })) },
+  }
+  fs.writeFileSync(path.join(ROOT, MANIFEST_DIR, 'extras.json'), JSON.stringify(out, null, 1) + '\n')
+  console.log(`extras: names, ${out.nashr.length} nashr, ${out.aboutHafs.pages.length} about pages`)
+}
+/** The app's manifests from the files already here (no network). */
+function manifests() {
+  for (const v of Object.keys(EDITION_FONTS)) {
+    const digests = []
+    let bytes = 0
+    for (let p = 1; p <= 604; p++) {
+      const b = fs.readFileSync(path.join(ROOT, 'web/public/qcf', v, `p${p}.woff2`))
+      bytes += b.length
+      digests.push(crypto.createHash('sha256').update(b).digest())
+    }
+    writeManifest(v, Buffer.concat(digests), bytes)
+    console.log(`manifest ${v}: 604 pages, ${bytes} bytes`)
+  }
+  writeExtras()
 }
 async function fonts() {
   const sums = {}
@@ -100,7 +140,7 @@ async function fonts() {
     }
     const idx = { about: `${f.about} from Quran Foundation (verses.quran.foundation), byte for byte; scripts/qf/mushaf-assets.mjs.`, font: v, fetched: new Date().toISOString().slice(0, 10), pages: 604, bytes, sha256: sha, sizes }
     fs.writeFileSync(path.join(out, 'index.json'), JSON.stringify(idx) + '\n')
-    writeManifest(v, Buffer.concat(digests))
+    writeManifest(v, Buffer.concat(digests), bytes)
     // The V2 index stays where web/src/quran/qcf.ts has always read it.
     if (v === 'v2') fs.writeFileSync(path.join(ROOT, 'web/public/qcf/index.json'), JSON.stringify(idx) + '\n')
     sums[v] = bytes
@@ -188,4 +228,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (!only || only === 'nashr') nashr()
   if (!only || only === 'about') about()
   if (!only || only === 'fonts') await fonts()
+  if (only === 'manifests') manifests()
+  else if (!only) writeExtras()
 }

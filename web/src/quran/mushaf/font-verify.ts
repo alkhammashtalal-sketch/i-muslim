@@ -10,7 +10,7 @@ export type FontKey = 'v1' | 'v2' | 'v4'
 export const PAGES = 604
 const DIGEST = 32
 
-type ManifestFile = { font: string; pages: number; sha256: string }
+type ManifestFile = { font: string; pages: number; sha256: string; bytes?: number }
 const loaders: Record<FontKey, () => Promise<{ default: ManifestFile }>> = {
   v1: () => import('./font-sha256/v1.json'),
   v2: () => import('./font-sha256/v2.json'),
@@ -44,6 +44,26 @@ export function fontManifest(font: FontKey): Promise<Uint8Array | null> {
     manifests.set(font, p)
   }
   return p
+}
+
+const totals = new Map<FontKey, Promise<number | null>>()
+/** The print's 604 files' total bytes, from the same manifest (the size shown before a download), or null. */
+export function fontManifestBytes(font: FontKey): Promise<number | null> {
+  let p = totals.get(font)
+  if (!p) {
+    const load = loaders[font]
+    p = load ? load().then((m) => (parseManifest(m.default, font) && Number.isInteger(m.default.bytes) && m.default.bytes! > 0 ? m.default.bytes! : null), () => null) : Promise.resolve(null)
+    totals.set(font, p)
+  }
+  return p
+}
+
+/** Hex SHA-256 → bytes (the extras' manifest), or null. */
+export function fromHex(h: string): Uint8Array | null {
+  if (!/^[0-9a-f]{64}$/.test(h)) return null
+  const out = new Uint8Array(DIGEST)
+  for (let i = 0; i < DIGEST; i++) out[i] = parseInt(h.slice(2 * i, 2 * i + 2), 16)
+  return out
 }
 
 /** Page `page`'s expected digest, or null when the manifest has no entry for it. */
@@ -99,4 +119,7 @@ async function dropKept(url: string) {
 }
 
 /** For tests. */
-export const resetFontManifests = () => manifests.clear()
+export const resetFontManifests = () => {
+  manifests.clear()
+  totals.clear()
+}

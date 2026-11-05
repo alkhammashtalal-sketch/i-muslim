@@ -41,9 +41,15 @@ export type TajweedMode = 'off' | 'marifa' | 'simple'
 export type Paper = 'white' | 'cream' | 'sepia' | 'night'
 export const PAPERS: Paper[] = ['white', 'cream', 'sepia', 'night']
 
-type Store = { edition: ReaderEdition; tajweed: TajweedMode; paper: Paper }
+/** `qcfText`: «نص المصحف بلا صفحات» drawn in the 1422 print's QCF V2 glyphs where they match the Complex letter for
+ *  letter (add71's view, approved by Talal 5 Nov 2026 as an additional choice, off by default: the Complex's own text
+ *  in its font stays the default). */
+type Store = { edition: ReaderEdition; tajweed: TajweedMode; paper: Paper; qcfText: boolean }
 const clean = (p: Record<string, unknown>): Store => ({
-  edition: isEditionKey(p.edition) || p.edition === 'text' ? (p.edition as ReaderEdition) : 'v4',
+  qcfText: p.qcfText === true,
+  // «نص المصحف بلا صفحات» until a print is downloaded and chosen (Talal, 5 Nov 2026: the prints are optional downloads
+  // and the basic reader is there at once).
+  edition: isEditionKey(p.edition) || p.edition === 'text' ? (p.edition as ReaderEdition) : 'text',
   tajweed: p.tajweedMode === 'marifa' || p.tajweedMode === 'simple' ? p.tajweedMode : 'off',
   paper: PAPERS.includes(p.paper as Paper) ? (p.paper as Paper) : 'cream',
 })
@@ -61,6 +67,11 @@ export function setEdition(e: ReaderEdition) {
 export function setTajweedMode(m: TajweedMode) {
   store = { ...store, tajweed: m }
   savePrefs({ tajweedMode: m })
+  emit()
+}
+export function setQcfText(on: boolean) {
+  store = { ...store, qcfText: on }
+  savePrefs({ qcfText: on })
   emit()
 }
 export function setPaper(p: Paper) {

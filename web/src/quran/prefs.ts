@@ -15,6 +15,8 @@ type Prefs = {
   paper?: string
   lastPage?: number
   translit?: boolean
+  /** «نص المصحف بلا صفحات» in the 1422 print's glyphs (Talal, 5 Nov 2026: an additional choice). */
+  qcfText?: boolean
 }
 
 const KEY = 'imuslim.reader.v1'
