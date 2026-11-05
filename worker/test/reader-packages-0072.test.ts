@@ -304,6 +304,12 @@ describe.skipIf(!HAVE)('the app\'s package manager (packages.ts), on the 1405 pr
     await off.p.resyncIfDue('v1')
     expect((await off.p.pageWords('v1', 50))?.[0].c).toBe('c50')
   }, 60_000)
+  it('a server without the Content Sync route at all (its generic 404 «not_found», as next today): «unavailable», not «failed» (add146)', async () => {
+    const net: Net = { calls: [], broken: (u) => (u.includes('/api/qf/mushaf/') ? new Response(JSON.stringify({ ok: false, error: 'not_found' }), { status: 404 }) : null) }
+    const { p } = manager({ net })
+    await p.download('v1')
+    expect(p.view('v1')).toMatchObject({ status: 'ready', words: 'unavailable' })
+  }, 60_000)
 })
 
 describe('the packages\' files and their sources', () => {

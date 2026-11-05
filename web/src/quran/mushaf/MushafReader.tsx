@@ -105,11 +105,30 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ipx, start])
   // The route and the last page follow the page (replace: the back button leaves the reader, not each page).
+  // When the route itself moves while the reader stays open (a link, a widget's deep link, back or forward to
+  // another page), the page follows the route: the render that still holds the old page must not write it back,
+  // or the two chase each other until WebKit refuses replaceState and the app goes blank (found on the SE 2
+  // simulator, add146: /quran/page/50 → 60, 100 replaceState calls in under a second).
+  // The reader covers the app's page (a portal on the body), so a screen reader must not walk the page under it: its
+  // header and tab bar were read after the mushaf's own bars, at the same places on the screen (TalkBack on Android
+  // 10, add146). The app's sheets (#root's dialogs) stay reachable.
   useEffect(() => {
+    const shell = document.querySelector<HTMLElement>('#root > .shell')
+    if (!shell || shell.hasAttribute('aria-hidden')) return
+    shell.setAttribute('aria-hidden', 'true')
+    return () => shell.removeAttribute('aria-hidden')
+  }, [])
+  const routeStart = useRef(start)
+  useEffect(() => {
+    // The route moved on its own: the render still holding the old page writes nothing back (in the Indo-Pak mushaf,
+    // compared in the Madinah numbering), unless the route moved because this reader followed its own page.
+    const moved = routeStart.current !== start
+    if (moved) routeStart.current = start
     if (ip) {
       if (!ipx) return
       // The route and the last page in the Madinah numbering: the page of the ayah at the top.
       const mp = pageOf(...firstOf(page))
+      if (moved && followed.current !== start && mp !== start) return
       savePrefs({ lastPage: mp })
       const to = mushafPagePath(mp)
       if (mp !== start && location.pathname !== to && /^\/quran\/(page\/\d+|\d+(\/\d+)?)\/?$/.test(location.pathname)) {
@@ -118,6 +137,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
       }
       return
     }
+    if (moved && page !== start) return
     savePrefs({ lastPage: page })
     // The link it opened from stays until the page is turned.
     const path = mushafPagePath(page)
