@@ -14,9 +14,10 @@
 //   'as-is'  QF's glyphs as QF gives them (one word for two of the Complex's, or two for one);
 //   'join'   two QF words drawn as one word, their glyphs touching (15:7 «لوما» in 1439: one word in the print);
 //   'split'  one QF word drawn as two, one glyph each, QF's space between them dropped (1439: two words in the print).
-// Left out, so their pages keep the Complex's text: 1439 13:37 (page 254: the print ends line 6 with «بعد» and starts
-// line 7 with «ما», QF has one glyph at the end of line 6; the line work of add144 §1 owns it), and 1422 89:17, 89:21
-// (page 593: the Complex's QCF2593.ttf in that archive does not open, so there is nothing to check against).
+// 1439 13:37 (page 254): the print ends line 6 with «بعد» and starts line 7 with «ما»; QF's one word holds the two
+// glyphs at the end of line 6. Split here, and the print's lines (add144 §1, mushaf/lines-1439.ts) put «ما» on line 7.
+// Left out, so their page keeps the Complex's text: 1422 89:17, 89:21 (page 593: the Complex's QCF2593.ttf in that
+// archive does not open, so there is nothing to check against).
 export type PrintKey = 'v4' | 'v2' | 'v1'
 export type Draw = 'as-is' | 'join' | 'split'
 export type AcceptedDiff = { print: PrintKey; row: number; page: number; key: string; at: number; qf: string[]; complex: string[]; draw: Draw }
@@ -61,9 +62,10 @@ const ROWS: [number, number, string, number, string[], string[]][] = [
   [36, 601, '104:4', 1, ['\u0643\u0640\u064E\u0644\u0651\u064E\u0627\u06D6'], ['\u0643\u064E\u0644\u0651\u064E\u0627\u06D6']],
 ]
 
-/** 1439: verdict (أ) for every row but 4; how the glyphs are set where QF's words and the print's differ in number. */
-const V4: Record<number, Draw> = { 1: 'split', 2: 'split', 5: 'join', 19: 'split' }
-const V4_OUT = new Set([4])
+/** 1439: verdict (أ) for every row; how the glyphs are set where QF's words and the print's differ in number (row 4,
+ *  13:37, with the print's lines of add144 §1: «بعد» ends line 6, «ما» starts line 7). */
+const V4: Record<number, Draw> = { 1: 'split', 2: 'split', 4: 'split', 5: 'join', 19: 'split' }
+const V4_OUT = new Set<number>()
 const V2_OUT = new Set([34, 35])
 
 export const ACCEPTED: AcceptedDiff[] = (['v4', 'v2', 'v1'] as const).flatMap((print) =>

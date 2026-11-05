@@ -1,7 +1,8 @@
 // The slots of a Madinah page (add-on 0072-add129 §7, add132 §4), pure: which line of the page holds which words, and
 // which empty line is a sura's header or its bismillah. Nothing here types or changes a word: each word is the glyph
-// code Quran Foundation gives it, on the line it gives it, in its order; a page is drawn only after qcf-match.ts has
-// matched its words against the King Fahd Complex's own text (pages.ts).
+// code Quran Foundation gives it, in its order, on the line it gives it (for the 1439 print, the printed line of
+// lines-1439.ts, add144 §1); a page is drawn only after qcf-match.ts has matched its words against the King Fahd
+// Complex's own text (pages.ts).
 import type { QcfWord } from '../qcf-match'
 
 /** One line slot of a page: its ayah words (in order, ayah-end glyphs included), a sura's header, or its bismillah. */

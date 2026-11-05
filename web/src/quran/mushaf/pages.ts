@@ -9,6 +9,7 @@ import { cdnFontUrl, CDN_NAMES } from './cdn'
 import { colourFontsHere, knownColourFonts } from './colour-fonts'
 import { FRAME_PATH, NAMES_PATH, packages, QBSML_PATH, extrasOf, type PrintKey } from './packages'
 import { toBase64 } from './blob-store'
+import { relayout } from './lines-1439'
 
 // A print's page (add-on 0072-add129 §1, §7): its words and glyph codes from our server (GET /api/qf/page/:n, and ?v=1
 // for the 1405 print; Quran Foundation's content, never bundled, kept no longer than six days: CLAUDE.md §2 «ك»), or
@@ -236,7 +237,12 @@ export function drawPage(e: Edition, page: number): Promise<DrawnPage> {
       // glyphs numbered as the Complex numbers its words.
       const m = checkPrintPage(words, (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null, (s, a) => !!hafs.suras[s - 1]?.ayat[a - 1]?.hizb, acceptedFor(e.key, page))
       if (!m.ok) return { page, edition: e.key, ok: false, reason: `match ${m.mismatches.slice(0, 2).map((x) => `${x.key}:${x.p}`).join(' ')}` }
-      return { page, edition: e.key, words: m.draw, ok: true }
+      // The 1439 print on its printed lines (add144 §1, lines-1439.ts): the drawn words as checked, each on the line
+      // of the print (QUL's 1441 table, checked against standard39-2.pdf); a page whose words do not fit it shows the
+      // Complex's text. The other prints keep QF's lines.
+      const laid = e.key === 'v4' ? relayout(page, words, m.draw) : m.draw
+      if (!laid) return { page, edition: e.key, ok: false, reason: 'lines' }
+      return { page, edition: e.key, words: laid, ok: true }
     })().catch(() => ({ page, edition: e.key, ok: false, reason: 'error' }) as DrawnPage)
     p.then((d) => {
       if (!d.ok) drawn.delete(k)

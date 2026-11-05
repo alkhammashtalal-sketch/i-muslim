@@ -14,18 +14,18 @@ const PAGES = [27, 177, 226, 254, 262, 293, 309, 311, 334, 341, 348, 365, 367, 3
 const row = (print: 'v4' | 'v2' | 'v1', n: number) => ACCEPTED.find((x) => x.print === print && x.row === n)!
 
 describe('the list (accepted-diffs.ts)', () => {
-  it('36 rows on the 28 pages; 1439 without row 4 (13:37), 1422 without rows 34 and 35 (page 593), 1405 all', () => {
+  it('36 rows on the 28 pages; 1439 all (row 4, 13:37, with the print\'s lines of add144 §1), 1422 without rows 34 and 35 (page 593), 1405 all', () => {
     const rows = (p: string) => ACCEPTED.filter((x) => x.print === p).map((x) => x.row)
     expect(rows('v1')).toEqual(Array.from({ length: 36 }, (_, i) => i + 1))
-    expect(rows('v4')).toEqual(rows('v1').filter((r) => r !== 4))
+    expect(rows('v4')).toEqual(rows('v1'))
     expect(rows('v2')).toEqual(rows('v1').filter((r) => r !== 34 && r !== 35))
     expect(new Set(ACCEPTED.map((x) => x.page))).toEqual(new Set(PAGES))
-    expect(acceptedFor('v4', 254)).toEqual([])
+    expect(acceptedFor('v4', 254).map((x) => [x.row, x.key, x.draw])).toEqual([[4, '13:37', 'split']])
     expect(acceptedFor('v2', 593)).toEqual([])
   })
-  it('glyphs are joined or split in 1439 alone, where its print shows it: 15:7 joined, 2:181, 8:6, 37:130 split', () => {
+  it('glyphs are joined or split in 1439 alone, where its print shows it: 15:7 joined, 2:181, 8:6, 13:37, 37:130 split', () => {
     const moved = ACCEPTED.filter((x) => x.draw !== 'as-is').map((x) => `${x.print} ${x.key} ${x.draw}`)
-    expect(moved).toEqual(['v4 2:181 split', 'v4 8:6 split', 'v4 15:7 join', 'v4 37:130 split'])
+    expect(moved).toEqual(['v4 2:181 split', 'v4 8:6 split', 'v4 13:37 split', 'v4 15:7 join', 'v4 37:130 split'])
   })
   it('15:7: QF «لَّوۡ» «مَا», the Complex «لَّوۡمَا»; 52:37: QF U+06DC, the Complex U+06E3', () => {
     expect(row('v4', 5)).toMatchObject({ page: 262, key: '15:7', at: 1, qf: ['لَّوۡ', 'مَا'], complex: ['لَّوۡمَا'] })
@@ -124,7 +124,9 @@ describe('the check with the list (qcf-match.ts)', () => {
   it('the reader passes its print\'s rows and draws `draw`; the recited word by QF\'s own positions', () => {
     const pages = read('web/src/quran/mushaf/pages.ts')
     expect(pages).toContain('acceptedFor(e.key, page))')
-    expect(pages).toContain('words: m.draw, ok: true')
+    // The drawn words, on the 1439 print's own lines (add144 §1, lines-1439.ts) or QF's for the other prints.
+    expect(pages).toContain("const laid = e.key === 'v4' ? relayout(page, words, m.draw) : m.draw")
+    expect(pages).toContain('words: laid, ok: true')
     expect(read('web/src/quran/mushaf/MushafPage.tsx')).toContain('w.o ? w.o.includes(reciting!.word) : reciting!.word === w.p')
     expect(read('scripts/qf/qcf-match-report.mjs')).toContain('acc.acceptedFor(PRINT, p)')
   })
