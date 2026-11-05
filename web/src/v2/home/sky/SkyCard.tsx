@@ -54,6 +54,11 @@ export function SkyCard({ card, close, source, allSources, onSources, onClose }:
           ))}
         </dl>
       )}
+      {card.link && (
+        <a className="sky-card-link" href={card.link.href} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-testid="sky-card-link">
+          {card.link.text}
+        </a>
+      )}
       <button type="button" className="sky-card-more" onClick={onSources} data-testid="sky-card-sources">
         {allSources}
       </button>
