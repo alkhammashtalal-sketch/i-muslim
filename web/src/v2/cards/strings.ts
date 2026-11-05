@@ -15,10 +15,23 @@ export type CardsStrings = {
   story: string
   square: string
   style: string
-  /** The three designs (add-on 0072-add39). */
+  /** The three designs (add-on 0072-add39), and the two illuminated ones (add-ons 0072-add103 §1, 0072-add104 §1):
+   *  «تذهيب» "Illumination" and «ورق الذهب» "Gold leaf" as Talal named them; the other eight machine translation. */
   manuscript: string
   paper: string
   geometry: string
+  tadhhib: string
+  goldleaf: string
+  /** The five of r7 (add-on 0072-add107 §1): «تشجير», «النجمة المملوكية» (Talal may rename it), «زليج», «إزنيق»,
+   *  «كوفي»; Arabic as named, and in every language a translation of the meaning, not the Arabic word spelt out
+   *  (add-on 0072-add112 §2: «تشجير» "Floral Gilding"); the eight besides Arabic and English machine translation. */
+  tashjir: string
+  mamluk: string
+  zellige: string
+  iznik: string
+  kufic: string
+  /** Over the larger picture of the chosen design, beside the buttons: «المعاينة: {name}». */
+  stylePreview: string
   /** Under «مسلم ✦ App Store» on the closing card. */
   scanHint: string
   /** «{n} كروت» */
@@ -50,10 +63,18 @@ export type CardsStrings = {
   explanation: string
   /** Under a section a card cannot hold at this size and design. */
   tooLong: string
+  /** A section that alone takes more than one post (add-on 0072-add115 §1); {n} its cards. */
+  overPost: string
+  /** The button under «tooMany»: back to the sections one post holds. */
+  fitPost: string
+  /** The heading of the translation's footnotes on their card (add-on 0072-add115 §3). */
+  footnotes: string
   /** «الدرس كله»: the cover's line of the whole lesson's set. */
   wholeLesson: string
   /** The lessons' second button. */
   makeWhole: string
+  /** A hadith's set (add-on 0072-add104 §2): the heading of HadeethEnc's explanation, «المعنى الإجمالي». */
+  hadithMeaning: string
 }
 
 export const CARDS: Record<Lang, CardsStrings> = {
@@ -71,6 +92,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'المخطوطة',
     paper: 'الورق',
     geometry: 'الهندسة',
+    tadhhib: 'تذهيب',
+    goldleaf: 'ورق الذهب',
+    tashjir: 'تشجير',
+    mamluk: 'النجمة المملوكية',
+    zellige: 'زليج',
+    iznik: 'إزنيق',
+    kufic: 'كوفي',
+    stylePreview: 'المعاينة: {name}',
     scanHint: 'امسح الرمز لتنزيل التطبيق',
     count: '{n} كروت',
     tooMany: 'المنشور الواحد يحمل ٢٠ كرتًا على الأكثر: اترك قسمًا أو أكثر.',
@@ -90,8 +119,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'من المصادر المعتمدة',
     explanation: 'الشرح',
     tooLong: 'أطول من أن يسعه كرت بهذا المقاس، فلا يدخل الكروت. وهو كاملًا في التطبيق.',
+    overPost: 'وحده {n} كرتًا بهذا المقاس، أكثر مما يحمله منشور واحد، فلا يُختار. اختر من الأقسام الأخرى ما تشاء، والنص كاملًا في التطبيق.',
+    fitPost: 'اكتفِ بما يحمله منشور واحد',
+    footnotes: 'حواشي الترجمة',
     wholeLesson: 'الدرس كله',
     makeWhole: 'اصنع كروت للدرس كله',
+    hadithMeaning: 'المعنى الإجمالي',
   },
   en: {
     make: 'Make cards',
@@ -107,6 +140,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'Manuscript',
     paper: 'Paper',
     geometry: 'Geometry',
+    tadhhib: 'Illumination',
+    goldleaf: 'Gold leaf',
+    tashjir: 'Floral Gilding',
+    mamluk: 'Mamluk Star',
+    zellige: 'Zellige',
+    iznik: 'Iznik',
+    kufic: 'Kufic',
+    stylePreview: 'Preview: {name}',
     scanHint: 'Scan the code to get the app',
     count: '{n} cards',
     tooMany: 'One post holds 20 cards at most: leave out a section or more.',
@@ -126,8 +167,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'From the approved sources',
     explanation: 'Explanation',
     tooLong: 'Too long for a card at this size, so it is left out of the cards. It is all in the app.',
+    overPost: 'On its own it takes {n} cards at this size, more than one post holds, so it is not chosen. Choose from the other sections; the full text is in the app.',
+    fitPost: 'Keep what one post holds',
+    footnotes: 'The translation\'s footnotes',
     wholeLesson: 'The whole lesson',
     makeWhole: 'Make cards of the whole lesson',
+    hadithMeaning: 'Overall meaning',
   },
   ur: {
     make: 'کارڈ بنائیں',
@@ -143,6 +188,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'مخطوطہ',
     paper: 'کاغذ',
     geometry: 'جیومیٹری',
+    tadhhib: 'تذہیب',
+    goldleaf: 'سونے کا ورق',
+    tashjir: 'تشجیر',
+    mamluk: 'مملوک ستارہ',
+    zellige: 'کاشی کاری',
+    iznik: 'ازنیق کاشی',
+    kufic: 'کوفی خط',
+    stylePreview: 'پیش نظارہ: {name}',
     scanHint: 'ایپ حاصل کرنے کے لیے کوڈ اسکین کریں',
     count: '{n} کارڈ',
     tooMany: 'ایک پوسٹ میں زیادہ سے زیادہ 20 کارڈ: ایک یا زیادہ حصے چھوڑ دیں۔',
@@ -162,8 +215,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'معتمد مصادر سے',
     explanation: 'وضاحت',
     tooLong: 'اس سائز کے کارڈ کے لیے بہت طویل ہے، اس لیے کارڈز میں شامل نہیں۔ یہ پورا ایپ میں موجود ہے۔',
+    overPost: 'یہ اکیلا اس سائز میں {n} کارڈ لیتا ہے، ایک پوسٹ کی حد سے زیادہ، اس لیے منتخب نہیں۔ باقی حصوں میں سے جو چاہیں چنیں؛ پورا متن ایپ میں ہے۔',
+    fitPost: 'ایک پوسٹ جتنا رکھیں',
+    footnotes: 'ترجمے کے حواشی',
     wholeLesson: 'پورا سبق',
     makeWhole: 'پورے سبق کے کارڈ بنائیں',
+    hadithMeaning: 'اجمالی مفہوم',
   },
   id: {
     make: 'Buat kartu',
@@ -179,6 +236,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'Manuskrip',
     paper: 'Kertas',
     geometry: 'Geometri',
+    tadhhib: 'Iluminasi',
+    goldleaf: 'Daun emas',
+    tashjir: 'Iluminasi Bunga',
+    mamluk: 'Bintang Mamluk',
+    zellige: 'Mozaik Zellige',
+    iznik: 'Iznik',
+    kufic: 'Kufi',
+    stylePreview: 'Pratinjau: {name}',
     scanHint: 'Pindai kode untuk mengunduh aplikasi',
     count: '{n} kartu',
     tooMany: 'Satu postingan memuat paling banyak 20 kartu: tinggalkan satu bagian atau lebih.',
@@ -198,8 +263,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'Dari sumber yang diakui',
     explanation: 'Penjelasan',
     tooLong: 'Terlalu panjang untuk kartu ukuran ini, jadi tidak dimasukkan. Selengkapnya ada di aplikasi.',
+    overPost: 'Sendiri bagian ini memakan {n} kartu pada ukuran ini, lebih dari satu postingan, jadi tidak dipilih. Pilih dari bagian lain; teks lengkapnya ada di aplikasi.',
+    fitPost: 'Ambil yang muat dalam satu postingan',
+    footnotes: 'Catatan kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',
     makeWhole: 'Buat kartu seluruh pelajaran',
+    hadithMeaning: 'Makna umum',
   },
   ms: {
     make: 'Buat kad',
@@ -215,6 +284,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'Manuskrip',
     paper: 'Kertas',
     geometry: 'Geometri',
+    tadhhib: 'Iluminasi',
+    goldleaf: 'Daun emas',
+    tashjir: 'Iluminasi Bunga',
+    mamluk: 'Bintang Mamluk',
+    zellige: 'Mozek Zellige',
+    iznik: 'Iznik',
+    kufic: 'Kufi',
+    stylePreview: 'Pratonton: {name}',
     scanHint: 'Imbas kod untuk memuat turun aplikasi',
     count: '{n} kad',
     tooMany: 'Satu hantaran memuatkan paling banyak 20 kad: tinggalkan satu bahagian atau lebih.',
@@ -234,8 +311,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'Daripada sumber yang diiktiraf',
     explanation: 'Penjelasan',
     tooLong: 'Terlalu panjang untuk kad saiz ini, jadi tidak dimasukkan. Selengkapnya ada dalam aplikasi.',
+    overPost: 'Bahagian ini sahaja memerlukan {n} kad pada saiz ini, lebih daripada satu hantaran, jadi tidak dipilih. Pilih daripada bahagian lain; teks penuh ada dalam aplikasi.',
+    fitPost: 'Ambil yang muat dalam satu hantaran',
+    footnotes: 'Nota kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',
     makeWhole: 'Buat kad seluruh pelajaran',
+    hadithMeaning: 'Makna keseluruhan',
   },
   tr: {
     make: 'Kart yap',
@@ -251,6 +332,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'Yazma',
     paper: 'Kâğıt',
     geometry: 'Geometri',
+    tadhhib: 'Tezhip',
+    goldleaf: 'Altın varak',
+    tashjir: 'Çiçekli Tezhip',
+    mamluk: 'Memlük Yıldızı',
+    zellige: 'Fas Çini Mozaiği',
+    iznik: 'İznik',
+    kufic: 'Kûfî',
+    stylePreview: 'Önizleme: {name}',
     scanHint: 'Uygulamayı indirmek için kodu tarayın',
     count: '{n} kart',
     tooMany: 'Bir gönderi en fazla 20 kart taşır: bir veya daha fazla bölümü çıkarın.',
@@ -270,8 +359,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'Onaylı kaynaklardan',
     explanation: 'Açıklama',
     tooLong: 'Bu boyuttaki bir karta sığmayacak kadar uzun, bu yüzden kartlara alınmadı. Tamamı uygulamada.',
+    overPost: 'Bu bölüm tek başına bu boyutta {n} kart tutuyor, bir gönderiden fazla; bu yüzden seçilmedi. Diğer bölümlerden seçin; metnin tamamı uygulamada.',
+    fitPost: 'Bir gönderiye sığanı tut',
+    footnotes: 'Çevirinin dipnotları',
     wholeLesson: 'Dersin tamamı',
     makeWhole: 'Dersin tamamından kart yap',
+    hadithMeaning: 'Genel anlam',
   },
   fr: {
     make: 'Créer des cartes',
@@ -287,6 +380,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'Manuscrit',
     paper: 'Papier',
     geometry: 'Géométrie',
+    tadhhib: 'Enluminure',
+    goldleaf: 'Feuille d’or',
+    tashjir: 'Enluminure florale',
+    mamluk: 'Étoile mamelouke',
+    zellige: 'Zellige',
+    iznik: 'Iznik',
+    kufic: 'Coufique',
+    stylePreview: 'Aperçu : {name}',
     scanHint: 'Scannez le code pour obtenir l’application',
     count: '{n} cartes',
     tooMany: 'Une publication contient 20 cartes au plus : retirez une section ou plus.',
@@ -306,8 +407,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'Des sources reconnues',
     explanation: 'Explication',
     tooLong: 'Trop long pour une carte de ce format : il n’entre pas dans les cartes. Il est en entier dans l’application.',
+    overPost: 'À elle seule, cette section prend {n} cartes à ce format, plus qu’une publication n’en contient : elle n’est pas choisie. Choisissez parmi les autres ; le texte entier est dans l’application.',
+    fitPost: 'Garder ce que contient une publication',
+    footnotes: 'Notes de la traduction',
     wholeLesson: 'La leçon entière',
     makeWhole: 'Créer des cartes de toute la leçon',
+    hadithMeaning: 'Sens général',
   },
   es: {
     make: 'Crear tarjetas',
@@ -323,6 +428,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'Manuscrito',
     paper: 'Papel',
     geometry: 'Geometría',
+    tadhhib: 'Iluminación',
+    goldleaf: 'Pan de oro',
+    tashjir: 'Iluminación floral',
+    mamluk: 'Estrella mameluca',
+    zellige: 'Mosaico zellige',
+    iznik: 'Iznik',
+    kufic: 'Cúfico',
+    stylePreview: 'Vista previa: {name}',
     scanHint: 'Escanea el código para descargar la app',
     count: '{n} tarjetas',
     tooMany: 'Una publicación lleva 20 tarjetas como máximo: deja fuera una sección o más.',
@@ -342,8 +455,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'De las fuentes reconocidas',
     explanation: 'Explicación',
     tooLong: 'Demasiado largo para una tarjeta de este tamaño, así que no entra en las tarjetas. Está completo en la app.',
+    overPost: 'Por sí sola ocupa {n} tarjetas en este tamaño, más de lo que lleva una publicación, así que no se elige. Elige entre las otras secciones; el texto completo está en la app.',
+    fitPost: 'Quedarse con lo que cabe en una publicación',
+    footnotes: 'Notas de la traducción',
     wholeLesson: 'La lección completa',
     makeWhole: 'Crear tarjetas de toda la lección',
+    hadithMeaning: 'Significado general',
   },
   bn: {
     make: 'কার্ড তৈরি করুন',
@@ -359,6 +476,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'পাণ্ডুলিপি',
     paper: 'কাগজ',
     geometry: 'জ্যামিতি',
+    tadhhib: 'অলংকরণ',
+    goldleaf: 'সোনার পাত',
+    tashjir: 'ফুলেল অলংকরণ',
+    mamluk: 'মামলুক তারা',
+    zellige: 'টালি মোজাইক',
+    iznik: 'ইজনিক টালি',
+    kufic: 'কুফি লিপি',
+    stylePreview: 'প্রিভিউ: {name}',
     scanHint: 'অ্যাপ পেতে কোডটি স্ক্যান করুন',
     count: '{n}টি কার্ড',
     tooMany: 'একটি পোস্টে সর্বোচ্চ ২০টি কার্ড: এক বা একাধিক অংশ বাদ দিন।',
@@ -378,8 +503,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'স্বীকৃত উৎস থেকে',
     explanation: 'ব্যাখ্যা',
     tooLong: 'এই আকারের কার্ডের জন্য খুব দীর্ঘ, তাই কার্ডে রাখা হয়নি। পুরোটা অ্যাপে আছে।',
+    overPost: 'এই অংশ একাই এই আকারে {n}টি কার্ড নেয়, এক পোস্টের সীমার বেশি, তাই বাছাই করা হয়নি। অন্য অংশ থেকে বেছে নিন; পুরো লেখা অ্যাপে আছে।',
+    fitPost: 'এক পোস্টে যতটা ধরে ততটা রাখুন',
+    footnotes: 'অনুবাদের পাদটীকা',
     wholeLesson: 'পুরো পাঠ',
     makeWhole: 'পুরো পাঠের কার্ড তৈরি করুন',
+    hadithMeaning: 'সামগ্রিক অর্থ',
   },
   hi: {
     make: 'कार्ड बनाएँ',
@@ -395,6 +524,14 @@ export const CARDS: Record<Lang, CardsStrings> = {
     manuscript: 'पांडुलिपि',
     paper: 'कागज़',
     geometry: 'ज्यामिति',
+    tadhhib: 'अलंकरण',
+    goldleaf: 'सोने का वर्क',
+    tashjir: 'पुष्प अलंकरण',
+    mamluk: 'मामलूक सितारा',
+    zellige: 'टाइल मोज़ेक',
+    iznik: 'इज़निक टाइल',
+    kufic: 'कूफ़ी लिपि',
+    stylePreview: 'पूर्वावलोकन: {name}',
     scanHint: 'ऐप पाने के लिए कोड स्कैन करें',
     count: '{n} कार्ड',
     tooMany: 'एक पोस्ट में अधिकतम 20 कार्ड: एक या अधिक भाग छोड़ दें।',
@@ -414,8 +551,12 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'मान्य स्रोतों से',
     explanation: 'व्याख्या',
     tooLong: 'इस आकार के कार्ड के लिए बहुत लंबा है, इसलिए कार्डों में नहीं लिया गया। पूरा ऐप में है।',
+    overPost: 'यह भाग अकेले इस आकार में {n} कार्ड लेता है, एक पोस्ट की सीमा से अधिक, इसलिए चुना नहीं गया। बाकी भागों में से चुनें; पूरा पाठ ऐप में है।',
+    fitPost: 'एक पोस्ट जितना रखें',
+    footnotes: 'अनुवाद के फ़ुटनोट',
     wholeLesson: 'पूरा पाठ',
     makeWhole: 'पूरे पाठ के कार्ड बनाएँ',
+    hadithMeaning: 'समग्र अर्थ',
   },
 }
 

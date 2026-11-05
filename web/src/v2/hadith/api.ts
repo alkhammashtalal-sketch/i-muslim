@@ -59,6 +59,8 @@ export const quizLang = (contentLang: string) => contentLang
 export const getQuiz = (id: string, lang: string) =>
   once(`q:${id}:${lang}`, () => getJson<HadithQuiz>(api(`/api/hadith/${encodeURIComponent(id)}/quiz?lang=${lang}`)).then((r) => r.questions ?? []))
 export const getToday = (lang: string) => once(`t:${lang}`, () => getJson<{ day: string; hadith: HadithPair | null }>(api(`/api/today?lang=${lang}`)))
+/** The day's hadith when this visit already asked for it (the home page's «حديث اليوم»), with no request of its own. */
+export const knownToday = (lang: string) => memo.get(`t:${lang}`) as ReturnType<typeof getToday> | undefined
 /** «سبب النزول» under an ayah (reply 0036 §أ; worker/src/asbab.ts): the hadiths in their order, read by key. */
 export const getAsbab = (sura: number, aya: number, lang: string) =>
   once(`a:${sura}:${aya}:${lang}`, () => getJson<{ ayah: string; items: HadithPair[] }>(api(`/api/asbab/${sura}/${aya}?lang=${lang}`)).then((r) => r.items ?? []))

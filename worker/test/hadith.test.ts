@@ -4,7 +4,7 @@ import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { describe, expect, it } from 'vitest'
 import dayConfig from '../src/config/hadith-day.json'
-import { dayEligible, dayIndex, handleHadith, hadithUrl } from '../src/hadith'
+import { dayEligible, dayIndex, daySeq, handleHadith, hadithUrl } from '../src/hadith'
 import type { Env } from '../src/index'
 import { SqliteD1 } from './d1-sqlite'
 
@@ -43,7 +43,7 @@ const get = async (env: Env, p: string) => {
 }
 
 const ROWS: R[] = [
-  { id: '100', lang: 'ar', text: 'نص عربي', grade: 'صحيح', attribution: 'متفق عليه', cls: 'sahih', tier: '1', seq: dayIndex() % N, cats: ['301'], hints: ['فائدة'] },
+  { id: '100', lang: 'ar', text: 'نص عربي', grade: 'صحيح', attribution: 'متفق عليه', cls: 'sahih', tier: '1', seq: daySeq(), cats: ['301'], hints: ['فائدة'] },
   { id: '100', lang: 'en', text: 'English text', grade: 'Authentic', attribution: 'Agreed upon', cls: 'sahih', tier: '1', cats: ['301'] },
   { id: '200', lang: 'ar', text: 'نص ثان', grade: 'صحيح', attribution: 'رواه أبو داود', cls: 'sahih', tier: '2', cats: ['301'] },
   { id: '300', lang: 'ar', text: 'نص ضعيف', grade: 'ضعيف', attribution: 'رواه الترمذي', cls: 'weak', tier: 'X', cats: ['301'] },
@@ -190,7 +190,7 @@ describe('the hadith of the day: chapters that suit every reader (reply 0031-add
 describe('GET /api/today/days (reply 0046: the widgets)', () => {
   it('the same hadith of the day for each day, Arabic only, at most 60 days', async () => {
     const D = 86_400_000
-    const rows: R[] = [0, 1, 2].map((k) => ({ id: String(500 + k), lang: 'ar', text: `نص ${k}`, grade: 'صحيح', attribution: 'متفق عليه', cls: 'sahih', tier: '1', seq: dayIndex(Date.now() + k * D) % N, cats: [ROOT3] }))
+    const rows: R[] = [0, 1, 2].map((k) => ({ id: String(500 + k), lang: 'ar', text: `نص ${k}`, grade: 'صحيح', attribution: 'متفق عليه', cls: 'sahih', tier: '1', seq: daySeq(Date.now() + k * D), cats: [ROOT3] }))
     const r = await get(envWith(rows), '/api/today/days?n=3')
     expect(r.status).toBe(200)
     expect(r.body.days.map((d: { hadith: { id: string } | null }) => d.hadith?.id)).toEqual(['500', '501', '502'])
@@ -201,5 +201,39 @@ describe('GET /api/today/days (reply 0046: the widgets)', () => {
     // A day without an eligible row is null, and n is capped.
     expect((await get(envWith(rows), '/api/today/days?n=4')).body.days[3].hadith).toBeNull()
     expect((await get(envWith(rows), '/api/today/days?n=500')).body.days).toHaveLength(60)
+  })
+})
+
+describe('the day never a hadith longer than one post of cards (add-on 0072-add115 §1)', () => {
+  const cfg = dayConfig as { tier1_ar: number; max_chars: number; long_seq: number[] }
+  const at = (index: number) => index * 86_400_000 + 6 * 3_600_000 // that day's index, morning in Riyadh
+  it('a day keeps its own seq; a long hadith’s day goes to the next that fits half the cycle on', () => {
+    const free = [...Array(N).keys()].find((k) => !cfg.long_seq.includes(k))!
+    expect(dayIndex(at(free + 20 * N))).toBe(free + 20 * N)
+    expect(daySeq(at(free + 20 * N))).toBe(free)
+    for (const l of cfg.long_seq) {
+      let want = (l + Math.floor(N / 2)) % N
+      while (cfg.long_seq.includes(want)) want = (want + 1) % N
+      expect(daySeq(at(l + 20 * N))).toBe(want)
+    }
+  })
+  it('over a whole cycle: no long seq, and never the same hadith two days running', () => {
+    const seqs = [...Array(N).keys()].map((k) => daySeq(at(20 * N + k)))
+    expect(seqs.filter((x) => cfg.long_seq.includes(x))).toEqual([])
+    for (let k = 1; k < seqs.length; k++) expect(seqs[k]).not.toBe(seqs[k - 1])
+    expect(new Set(seqs).size).toBe(N - cfg.long_seq.length)
+  })
+  it.skipIf(!fs.existsSync(HADITH))('the long seqs are the day hadiths over max_chars, numbered as the loader numbers them', () => {
+    const cats = new Set((dayConfig as { categories: string[] }).categories.map(String))
+    const day: { id: string; hadeeth: string }[] = []
+    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+      if (!line.trim()) continue
+      const r = JSON.parse(line) as { id: string; lang: string; tier: string; grade?: string; mawquf?: boolean; categories?: (string | number)[]; hadeeth: string }
+      if (r.lang !== 'ar' || String(r.tier) !== '1' || (r.grade ?? '').trim() !== 'صحيح' || r.mawquf || !(r.categories ?? []).some((c) => cats.has(String(c)))) continue
+      day.push(r)
+    }
+    day.sort((a, b) => Number(a.id) - Number(b.id))
+    expect(day).toHaveLength(N)
+    expect(day.flatMap((r, i) => (r.hadeeth.length > cfg.max_chars ? [i] : []))).toEqual(cfg.long_seq)
   })
 })

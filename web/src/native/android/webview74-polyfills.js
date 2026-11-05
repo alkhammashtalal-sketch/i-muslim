@@ -256,6 +256,231 @@
     later()
   }
 
+  // Canvas 2D, for the cards (src/v2/cards): three features Chrome 74 lacks.
+  //  - roundRect (Chrome 99): the path of the spec (a radius, or a list of 1 to 4, each a number or {x, y}), its radii
+  //    scaled down together where two of them would overlap on a side.
+  //  - direction (Chrome 77): Chrome 74 draws and measures a canvas's text in the direction of the canvas element's own
+  //    computed style, and a canvas outside the page has none (left to right). So the property is kept per context
+  //    (saved and restored with its state), and for each text call the canvas gets that direction as its dir attribute
+  //    and, when it is outside the page, is put for the call into a hidden box in the page and taken out after.
+  //  - TextMetrics' actualBoundingBox* (Chrome 77): measured from the ink, the text drawn once more on a canvas of its
+  //    own in the same face, direction, alignment and baseline, its inked pixels found row by row and column by column;
+  //    each text's measure kept (the cards' layout asks for the same lines again and again) until a face loads.
+  var C2D = typeof CanvasRenderingContext2D !== 'undefined' && CanvasRenderingContext2D.prototype
+  if (C2D && typeof C2D.roundRect !== 'function') {
+    var radius = function (r) {
+      if (typeof r === 'number') return { x: r, y: r }
+      if (r && typeof r === 'object') return { x: +r.x || 0, y: +r.y || 0 }
+      return { x: +r || 0, y: +r || 0 }
+    }
+    Object.defineProperty(C2D, 'roundRect', {
+      configurable: true,
+      writable: true,
+      value: function roundRect(x, y, w, h, radii) {
+        if (![x, y, w, h].every(isFinite)) return
+        var list = radii === undefined ? [0] : Array.isArray(radii) ? radii : [radii]
+        if (list.length < 1 || list.length > 4) throw new RangeError('roundRect: ' + list.length + ' radii are not 1 to 4')
+        var r = list.map(radius)
+        for (var i = 0; i < r.length; i++) if (r[i].x < 0 || r[i].y < 0) throw new RangeError('roundRect: a radius is negative')
+        // upper left, upper right, lower right, lower left, from 1 to 4 radii as the spec reads them
+        var at = [[0, 0, 0, 0], [0, 1, 0, 1], [0, 1, 2, 1], [0, 1, 2, 3]][r.length - 1]
+        var ul = r[at[0]]
+        var ur = r[at[1]]
+        var lr = r[at[2]]
+        var ll = r[at[3]]
+        // a negative width or height: the corners mirrored
+        if (w < 0) {
+          x += w
+          w = -w
+          var t = ul
+          ul = ur
+          ur = t
+          t = ll
+          ll = lr
+          lr = t
+        }
+        if (h < 0) {
+          y += h
+          h = -h
+          var u = ul
+          ul = ll
+          ll = u
+          u = ur
+          ur = lr
+          lr = u
+        }
+        // two radii longer together than their side: all of them scaled down by the same factor
+        var top = ul.x + ur.x
+        var right = ur.y + lr.y
+        var bottom = lr.x + ll.x
+        var left = ul.y + ll.y
+        var scale = Math.min(1, top > w ? w / top : 1, bottom > w ? w / bottom : 1, left > h ? h / left : 1, right > h ? h / right : 1)
+        var s = function (c) {
+          return { x: c.x * scale, y: c.y * scale }
+        }
+        ul = s(ul)
+        ur = s(ur)
+        lr = s(lr)
+        ll = s(ll)
+        this.moveTo(x + ul.x, y)
+        this.lineTo(x + w - ur.x, y)
+        if (ur.x || ur.y) this.ellipse(x + w - ur.x, y + ur.y, ur.x, ur.y, 0, -Math.PI / 2, 0)
+        this.lineTo(x + w, y + h - lr.y)
+        if (lr.x || lr.y) this.ellipse(x + w - lr.x, y + h - lr.y, lr.x, lr.y, 0, 0, Math.PI / 2)
+        this.lineTo(x + ll.x, y + h)
+        if (ll.x || ll.y) this.ellipse(x + ll.x, y + h - ll.y, ll.x, ll.y, 0, Math.PI / 2, Math.PI)
+        this.lineTo(x, y + ul.y)
+        if (ul.x || ul.y) this.ellipse(x + ul.x, y + ul.y, ul.x, ul.y, 0, Math.PI, (3 * Math.PI) / 2)
+        this.closePath()
+        this.moveTo(x, y)
+      },
+    })
+  }
+  if (C2D && !('direction' in C2D) && typeof document !== 'undefined') {
+    var states = new WeakMap()
+    var stateOf = function (ctx) {
+      var s = states.get(ctx)
+      if (!s) states.set(ctx, (s = { dir: 'inherit', stack: [] }))
+      return s
+    }
+    var save = C2D.save
+    var restore = C2D.restore
+    C2D.save = function () {
+      var s = stateOf(this)
+      s.stack.push(s.dir)
+      return save.apply(this, arguments)
+    }
+    C2D.restore = function () {
+      var s = stateOf(this)
+      if (s.stack.length) s.dir = s.stack.pop()
+      return restore.apply(this, arguments)
+    }
+    Object.defineProperty(C2D, 'direction', {
+      configurable: true,
+      enumerable: true,
+      // as Chrome gives it: «inherit» read as the canvas's own direction (left to right outside the page)
+      get: function () {
+        var dir = stateOf(this).dir
+        if (dir !== 'inherit') return dir
+        var c = this.canvas
+        return c && c.isConnected && getComputedStyle(c).direction === 'rtl' ? 'rtl' : 'ltr'
+      },
+      set: function (v) {
+        if (v === 'ltr' || v === 'rtl' || v === 'inherit') stateOf(this).dir = v
+      },
+    })
+    var box = null
+    // fn called with the canvas in the context's direction
+    var inDirection = function (ctx, fn) {
+      var dir = stateOf(ctx).dir
+      var c = ctx.canvas
+      if (dir === 'inherit' || !c || typeof c.setAttribute !== 'function') return fn()
+      var had = c.getAttribute('dir')
+      if (had !== dir) c.setAttribute('dir', dir)
+      var out = !c.isConnected
+      if (out) {
+        if (!box || !box.isConnected) {
+          box = document.createElement('div')
+          box.setAttribute('aria-hidden', 'true')
+          box.style.cssText = 'display:none'
+          ;(document.body || document.documentElement).appendChild(box)
+        }
+        box.appendChild(c)
+      }
+      try {
+        return fn()
+      } finally {
+        if (out) box.removeChild(c)
+        if (had !== dir) {
+          if (had === null) c.removeAttribute('dir')
+          else c.setAttribute('dir', had)
+        }
+      }
+    }
+    ;['fillText', 'strokeText', 'measureText'].forEach(function (name) {
+      var f = C2D[name]
+      C2D[name] = function () {
+        var ctx = this
+        var args = arguments
+        return inDirection(ctx, function () {
+          return f.apply(ctx, args)
+        })
+      }
+    })
+  }
+  if (C2D && typeof TextMetrics !== 'undefined' && !('actualBoundingBoxAscent' in TextMetrics.prototype) && typeof document !== 'undefined') {
+    var measure = C2D.measureText
+    var inkCtx = null
+    var inks = new Map()
+    if (document.fonts && typeof document.fonts.addEventListener === 'function')
+      document.fonts.addEventListener('loadingdone', function () {
+        inks.clear()
+      })
+    var inkOf = function (font, dir, align, baseline, text, width) {
+      var px = parseFloat((/(\d+(?:\.\d+)?)px/.exec(font) || [0, 40])[1])
+      var pad = Math.ceil(px) + 4
+      if (!inkCtx) inkCtx = document.createElement('canvas').getContext('2d')
+      var x = inkCtx
+      var c = x.canvas
+      c.width = Math.ceil(width) + 2 * pad
+      c.height = Math.ceil(px * 4)
+      x.font = font
+      x.direction = dir
+      x.textAlign = align
+      x.textBaseline = baseline
+      var ox = align === 'right' || (align === 'end' && dir !== 'rtl') || (align === 'start' && dir === 'rtl') ? c.width - pad : align === 'center' ? c.width / 2 : pad
+      var oy = Math.round(c.height / 2)
+      x.fillText(text, ox, oy)
+      var W = c.width
+      var H = c.height
+      var d = new Uint32Array(x.getImageData(0, 0, W, H).data.buffer)
+      var top = -1
+      var bot = -1
+      var l = W
+      var r = -1
+      var inked = function (y) {
+        for (var i = y * W, e = i + W; i < e; i++) if (d[i]) return true
+        return false
+      }
+      for (var yy = 0; yy < H && top < 0; yy++) if (inked(yy)) top = yy
+      if (top < 0) return { a: 0, d: 0, l: 0, r: 0 }
+      for (var zz = H - 1; zz >= top && bot < 0; zz--) if (inked(zz)) bot = zz
+      for (var k = top; k <= bot; k++)
+        for (var xx = 0, row = k * W; xx < W; xx++)
+          if (d[row + xx]) {
+            if (xx < l) l = xx
+            if (xx > r) r = xx
+          }
+      return { a: oy - top, d: bot + 1 - oy, l: ox - l, r: r + 1 - ox }
+    }
+    C2D.measureText = function (text) {
+      var m = measure.apply(this, arguments)
+      var font = this.font
+      var dir = this.direction === 'rtl' ? 'rtl' : 'ltr'
+      var align = this.textAlign
+      var baseline = this.textBaseline
+      var ink = null
+      var get = function (k) {
+        return function () {
+          if (!ink) {
+            var key = font + '|' + dir + '|' + align + '|' + baseline + '|' + text
+            ink = inks.get(key)
+            if (!ink) {
+              if (inks.size >= 5000) inks.clear()
+              inks.set(key, (ink = inkOf(font, dir, align, baseline, String(text), m.width)))
+            }
+          }
+          return ink[k]
+        }
+      }
+      Object.defineProperty(m, 'actualBoundingBoxAscent', { configurable: true, get: get('a') })
+      Object.defineProperty(m, 'actualBoundingBoxDescent', { configurable: true, get: get('d') })
+      Object.defineProperty(m, 'actualBoundingBoxLeft', { configurable: true, get: get('l') })
+      Object.defineProperty(m, 'actualBoundingBoxRight', { configurable: true, get: get('r') })
+      return m
+    }
+  }
+
   // Intl.NumberFormat with style 'unit' (Chrome 77): distances (src/v2/daily/format.ts) and sizes (src/native/offline-data.ts,
   // src/quran/downloads.ts). Chrome 74 throws a RangeError for it. Here the number is formatted by Chrome's own
   // NumberFormat with the same options, and the unit is placed by the pattern CLDR gives for that language, unit and

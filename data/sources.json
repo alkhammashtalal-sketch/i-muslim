@@ -1156,7 +1156,173 @@
     "es": "Como mucho una vez por hora, con la posición redondeada de tu lugar; se guarda en tu dispositivo; sus datos se adaptan para dibujar el cielo",
     "bn": "সর্বোচ্চ ঘণ্টায় একবার, আপনার স্থানের আনুমানিক অবস্থান দিয়ে; আপনার ডিভাইসে রাখা হয়; এর তথ্য আকাশের ছবিতে রূপান্তর করা হয়",
     "hi": "अधिकतम हर घंटे एक बार, आपकी जगह की अनुमानित स्थिति के साथ; आपके डिवाइस पर रखा जाता है; इसके डेटा को आकाश के चित्र में ढाला जाता है"
-   }
+   },
+   "id": "art-cma-1924-746-1-b",
+   "group": "tools",
+   "name": "Cleveland Museum of Art 1924.746.1.b",
+   "take": {
+    "ar": "خلفية تصميمي الكروت «تذهيب» و«ورق الذهب»",
+    "en": "The art behind the card designs “Illumination” and “Gold leaf”",
+    "ur": "کارڈ کے ڈیزائن «تذہیب» اور «سونے کا ورق» کا پس منظر",
+    "id": "Latar desain kartu “Iluminasi” dan “Daun emas”",
+    "ms": "Latar reka bentuk kad “Iluminasi” dan “Daun emas”",
+    "tr": "“Tezhip” ve “Altın varak” kart tasarımlarının arka planı",
+    "fr": "Le fond des modèles de cartes « Enluminure » et « Feuille d’or »",
+    "es": "El fondo de los diseños de tarjetas «Iluminación» y «Pan de oro»",
+    "bn": "কার্ড নকশা “অলংকরণ” ও “সোনার পাত”-এর পটভূমি",
+    "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” की पृष्ठभूमि"
+   },
+   "tail": "CC0",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "site": "https://www.clevelandart.org/art/1924.746.1.b"
+  },
+  {
+   "id": "art-cma-1924-746-1-a",
+   "group": "tools",
+   "name": "Cleveland Museum of Art 1924.746.1.a",
+   "take": {
+    "ar": "خلفية تصميمي الكروت «تشجير»",
+    "en": "The art behind the card designs “Floral Gilding”",
+    "ur": "کارڈ کے ڈیزائن «تشجیر» کا پس منظر",
+    "id": "Latar desain kartu “Iluminasi Bunga”",
+    "ms": "Latar reka bentuk kad “Iluminasi Bunga”",
+    "tr": "“Çiçekli Tezhip” kart tasarımlarının arka planı",
+    "fr": "Le fond des modèles de cartes « Enluminure florale »",
+    "es": "El fondo de los diseños de tarjetas «Iluminación floral»",
+    "bn": "কার্ড নকশা “ফুলেল অলংকরণ”-এর পটভূমি",
+    "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” की पृष्ठभूमि"
+   },
+   "tail": "CC0",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "site": "https://www.clevelandart.org/art/1924.746.1.a"
+  },
+  {
+   "id": "art-alhambra-xlix",
+   "group": "tools",
+   "name": "Owen Jones & Jules Goury, The Alhambra, plate XLIX",
+   "take": {
+    "ar": "خلفية تصميمي الكروت «زليج»",
+    "en": "The art behind the card designs “Zellige”",
+    "ur": "کارڈ کے ڈیزائن «کاشی کاری» کا پس منظر",
+    "id": "Latar desain kartu “Mozaik Zellige”",
+    "ms": "Latar reka bentuk kad “Mozek Zellige”",
+    "tr": "“Fas Çini Mozaiği” kart tasarımlarının arka planı",
+    "fr": "Le fond des modèles de cartes « Zellige »",
+    "es": "El fondo de los diseños de tarjetas «Mosaico zellige»",
+    "bn": "কার্ড নকশা “টালি মোজাইক”-এর পটভূমি",
+    "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” की पृष्ठभूमि"
+   },
+   "tail": "Public domain",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Alhambra_(Page_207).jpeg"
+   },
+   "site": "https://commons.wikimedia.org/wiki/File:Alhambra_(Page_207).jpeg"
+  },
+  {
+   "id": "font-katibeh",
+   "group": "tools",
+   "name": "Katibeh",
+   "take": {
+    "ar": "خط الأسطر القصيرة في تصميمي الكروت «تذهيب» و«ورق الذهب»",
+    "en": "The short lines’ face in the card designs “Illumination” and “Gold leaf”",
+    "ur": "کارڈ کے ڈیزائن «تذہیب» اور «سونے کا ورق» میں مختصر سطروں کا خط",
+    "id": "Huruf baris pendek pada desain kartu “Iluminasi” dan “Daun emas”",
+    "ms": "Fon baris pendek dalam reka bentuk kad “Iluminasi” dan “Daun emas”",
+    "tr": "“Tezhip” ve “Altın varak” kart tasarımlarında kısa satırların yazı tipi",
+    "fr": "La police des lignes courtes des modèles de cartes « Enluminure » et « Feuille d’or »",
+    "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación» y «Pan de oro»",
+    "bn": "কার্ড নকশা “অলংকরণ” ও “সোনার পাত”-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” में छोटी पंक्तियों का फ़ॉन्ट"
+   },
+   "tail": "SIL OFL 1.1",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "SIL OFL 1.1",
+    "url": "https://openfontlicense.org/"
+   },
+   "site": "https://github.com/google/fonts/tree/main/ofl/katibeh"
+  },
+  {
+   "id": "font-scheherazade",
+   "group": "tools",
+   "name": "Scheherazade New",
+   "take": {
+    "ar": "خط الأسطر القصيرة في تصميمي الكروت «تشجير» و«إزنيق»",
+    "en": "The short lines’ face in the card designs “Floral Gilding” and “Iznik”",
+    "ur": "کارڈ کے ڈیزائن «تشجیر» اور «ازنیق کاشی» میں مختصر سطروں کا خط",
+    "id": "Huruf baris pendek pada desain kartu “Iluminasi Bunga” dan “Iznik”",
+    "ms": "Fon baris pendek dalam reka bentuk kad “Iluminasi Bunga” dan “Iznik”",
+    "tr": "“Çiçekli Tezhip” ve “İznik” kart tasarımlarında kısa satırların yazı tipi",
+    "fr": "La police des lignes courtes des modèles de cartes « Enluminure florale » et « Iznik »",
+    "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación floral» y «Iznik»",
+    "bn": "কার্ড নকশা “ফুলেল অলংকরণ” ও “ইজনিক টালি”-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” और “इज़निक टाइल” में छोटी पंक्तियों का फ़ॉन्ट"
+   },
+   "tail": "SIL OFL 1.1",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "SIL OFL 1.1",
+    "url": "https://openfontlicense.org/"
+   },
+   "site": "https://github.com/google/fonts/tree/main/ofl/scheherazadenew"
+  },
+  {
+   "id": "font-reemkufi",
+   "group": "tools",
+   "name": "Reem Kufi",
+   "take": {
+    "ar": "خط الأسطر القصيرة في تصميمي الكروت «النجمة المملوكية» و«كوفي»",
+    "en": "The short lines’ face in the card designs “Mamluk Star” and “Kufic”",
+    "ur": "کارڈ کے ڈیزائن «مملوک ستارہ» اور «کوفی خط» میں مختصر سطروں کا خط",
+    "id": "Huruf baris pendek pada desain kartu “Bintang Mamluk” dan “Kufi”",
+    "ms": "Fon baris pendek dalam reka bentuk kad “Bintang Mamluk” dan “Kufi”",
+    "tr": "“Memlük Yıldızı” ve “Kûfî” kart tasarımlarında kısa satırların yazı tipi",
+    "fr": "La police des lignes courtes des modèles de cartes « Étoile mamelouke » et « Coufique »",
+    "es": "La fuente de las líneas cortas en los diseños de tarjetas «Estrella mameluca» y «Cúfico»",
+    "bn": "কার্ড নকশা “মামলুক তারা” ও “কুফি লিপি”-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन “मामलूक सितारा” और “कूफ़ी लिपि” में छोटी पंक्तियों का फ़ॉन्ट"
+   },
+   "tail": "SIL OFL 1.1",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "SIL OFL 1.1",
+    "url": "https://openfontlicense.org/"
+   },
+   "site": "https://github.com/google/fonts/tree/main/ofl/reemkufi"
+  },
+  {
+   "id": "font-bouazzi",
+   "group": "tools",
+   "name": "Bouazzi Maghribi",
+   "take": {
+    "ar": "خط الأسطر القصيرة في تصميمي الكروت «زليج»",
+    "en": "The short lines’ face in the card designs “Zellige”",
+    "ur": "کارڈ کے ڈیزائن «کاشی کاری» میں مختصر سطروں کا خط",
+    "id": "Huruf baris pendek pada desain kartu “Mozaik Zellige”",
+    "ms": "Fon baris pendek dalam reka bentuk kad “Mozek Zellige”",
+    "tr": "“Fas Çini Mozaiği” kart tasarımlarında kısa satırların yazı tipi",
+    "fr": "La police des lignes courtes des modèles de cartes « Zellige »",
+    "es": "La fuente de las líneas cortas en los diseños de tarjetas «Mosaico zellige»",
+    "bn": "কার্ড নকশা “টালি মোজাইক”-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” में छोटी पंक्तियों का फ़ॉन्ट"
+   },
+   "tail": "SIL OFL 1.1",
+   "tailLabel": "licence",
+   "licence": {
+    "name": "SIL OFL 1.1",
+    "url": "https://openfontlicense.org/"
+   },
+   "site": "https://github.com/aleftypefoundry/bouazzi-maghribi"
   }
  ]
 }
