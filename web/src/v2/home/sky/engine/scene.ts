@@ -293,7 +293,8 @@ export function drawWindow(g: CanvasRenderingContext2D, d: SkyData, s: SceneInpu
     const reteScale = (0.97 * Rin) / cal.rimOuter
     g.save(); clipPath(g, { ...view, clip: { r: Rin + 2 } }); g.clip()
     const pl = working ? retePlacement(cal, view.lst, cal.rcap * reteScale * k) : { scale: reteScale * k, rot: 0 }
-    drawRete(g, d.img[`rete-${s.instrument}`], cal, s.CX + view.ox, s.CY + view.oy, pl.scale, pl.rot, { ...L.rete, tint: L.look.reteTint })
+    const rete = d.img[`rete-${s.instrument}`]
+    if (rete) drawRete(g, rete, cal, s.CX + view.ox, s.CY + view.oy, pl.scale, pl.rot, { ...L.rete, tint: L.look.reteTint })
     g.restore()
     // the brightest stars and the Moon over the rete, so the brass never hides them (as v3)
     if (L.look.star.alpha > 0) drawStars(g, view, d.stars, L.look, { brighter: 1.6 })
@@ -309,7 +310,8 @@ export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput
   const { CX, CY } = s
   if (s.instrument === 'zaman') {
     const m = d.ring, sc = ZAMAN_RO / ((m.outer1 + m.outer2) / 2)
-    g.drawImage(d.img['zaman-ring'], CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc)
+    const zr = d.img['zaman-ring']
+    if (zr) g.drawImage(zr, CX - m.cx * sc, CY - m.cy * sc, m.w * sc, m.h * sc)
     // the four directions inside the window's rim, overhead (north up, east left)
     const r = Math.min(m.a1, m.a2) * sc - 11
     return { n: [CX, CY - r], s: [CX, CY + r], e: [CX - r, CY], w: [CX + r, CY], q: [NaN, NaN, 0] }

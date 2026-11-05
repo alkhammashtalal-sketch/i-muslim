@@ -538,3 +538,45 @@ describe('the sky’s style sheets in the Android build (WebView 74): nothing le
     expect(css.indexOf('.sky-top.is-still .sky-rain')).toBeGreaterThan(css.indexOf('.sky-top.wx-rain .sky-rain'))
   })
 })
+
+// ---- the pictures kept decoded (Android 10 memory, v11): only what the look on screen draws
+import { SKY_IMAGES, skyImages, skyImagesFor, type SkyBundle } from '../../web/src/v2/home/sky/engine/load'
+
+describe('the sky decodes only the pictures its look draws', () => {
+  it('the frame or rete, the hour’s clouds, and the hour’s sky or the cloudy one', () => {
+    expect(skyImagesFor('khalil', 'night', 'clear', undefined)).toEqual(['rete-khalil', 'cloud-kl-night', 'cloud-rg-night'])
+    expect(skyImagesFor('maghribi', 'day', 'partly', 'day')).toEqual(['rete-maghribi', 'cloud-kl-day', 'cloud-rg-day', 'sky-day'])
+    expect(skyImagesFor('zaman', 'fajr', undefined, 'fajr')).toEqual(['zaman-ring', 'cloud-kl-day', 'cloud-rg-day', 'sky-fajr'])
+    expect(skyImagesFor('khalil', 'maghrib', 'rain', 'maghrib')).toEqual(['rete-khalil', 'cloud-kl-night', 'cloud-rg-night', 'sky-cloudy'])
+    expect(skyImagesFor('khalil', 'night', 'cloudy', undefined)).toEqual(['rete-khalil', 'cloud-kl-night', 'cloud-rg-night'])
+  })
+  it('every look’s photo is one of the files, and at most four of the eleven are decoded', () => {
+    for (const time of ['night', 'fajr', 'day', 'maghrib'] as const)
+      for (const ins of ['khalil', 'maghribi', 'zaman'] as const)
+        for (const w of [undefined, 'clear', 'partly', 'cloudy', 'rain']) {
+          const want = skyImagesFor(ins, time, w, LOOKS[SKY_DIRECTION][time].photo?.name)
+          expect(want.every((n) => (SKY_IMAGES as readonly string[]).includes(n))).toBe(true)
+          expect(want.length).toBeLessThanOrEqual(4)
+        }
+  })
+  it('decodes what is missing and closes the rest, one call after another', async () => {
+    const closed: string[] = []
+    const g = globalThis as { createImageBitmap?: unknown }
+    const had = g.createImageBitmap
+    g.createImageBitmap = async (b: Blob) => ({ width: 1, height: 1, name: await b.text(), close() { closed.push(this.name) } })
+    try {
+      const d = { img: {}, files: Object.fromEntries(SKY_IMAGES.map((n) => [n, new Blob([n])])) } as unknown as SkyBundle
+      const a = skyImages(d, ['rete-khalil', 'cloud-kl-night', 'cloud-rg-night'])
+      const b = skyImages(d, ['rete-khalil', 'cloud-kl-day', 'cloud-rg-day', 'sky-day'])
+      await a
+      expect(Object.keys(d.img).sort()).toEqual(['cloud-kl-night', 'cloud-rg-night', 'rete-khalil'])
+      const kept = d.img['rete-khalil']
+      await b
+      expect(Object.keys(d.img).sort()).toEqual(['cloud-kl-day', 'cloud-rg-day', 'rete-khalil', 'sky-day'])
+      expect(d.img['rete-khalil']).toBe(kept)
+      expect(closed.sort()).toEqual(['cloud-kl-night', 'cloud-rg-night'])
+    } finally {
+      g.createImageBitmap = had
+    }
+  })
+})

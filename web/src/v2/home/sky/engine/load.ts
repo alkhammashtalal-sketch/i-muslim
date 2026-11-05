@@ -1,9 +1,9 @@
 // «سماء» options: the sky's files (web/public/sky/), fetched only when an option is chosen (improvement 7). In the
 // native apps they are inside the app; on the web each file, once fetched, is kept in the browser's Cache Storage
 // («muslim-sky-v1») and read from there first, so the chosen sky works offline.
-import type { ReteCal } from './astro'
+import type { ReteCal, SkyTime } from './astro'
 import type { Catalog, Cons, Pixels } from './draw'
-import type { SkyData } from './scene'
+import type { Instrument, SkyData } from './scene'
 
 export const SKY_BASE = '/sky/'
 const CACHE = 'muslim-sky-v1'
@@ -33,10 +33,12 @@ const json = async <T,>(p: string): Promise<T> => {
 /** An image decoded straight from its bytes (createImageBitmap): no blob: URL, which the app's CSP (img-src 'self'
  *  data:) would refuse in the native apps. */
 type Bitmap = CanvasImageSource & { width: number; height: number }
-async function image(p: string): Promise<Bitmap> {
+async function file(p: string): Promise<Blob> {
   const r = await get(p)
   if (!r.ok) throw new Error(`sky ${p}: ${r.status}`)
-  const blob = await r.blob()
+  return r.blob()
+}
+async function decode(p: string, blob: Blob): Promise<Bitmap> {
   if (typeof createImageBitmap === 'function') return createImageBitmap(blob)
   // no createImageBitmap: the file by its own same-origin URL (allowed by img-src 'self')
   const im = new Image()
@@ -47,6 +49,7 @@ async function image(p: string): Promise<Bitmap> {
   })
   return im
 }
+const image = async (p: string): Promise<Bitmap> => decode(p, await file(p))
 function pixels(im: Bitmap): Pixels {
   const c = document.createElement('canvas')
   c.width = im.width; c.height = im.height
@@ -63,7 +66,42 @@ export function catalog(j: Columns): Catalog {
 }
 
 export type Names = { source: { iau: string; ar: string }; names: Record<string, { iau: string; ar: string; bayer: string }> }
-export type SkyBundle = SkyData & { names: Names; consInfo: Cons; srcStars: string }
+export type SkyBundle = SkyData & { names: Names; consInfo: Cons; srcStars: string; files: Record<SkyImage, Blob> }
+
+/** The pictures drawn as they are (the rings, the clouds, the hour's sky). Only those the look on screen needs are kept
+ *  decoded (skyImages): decoded, all eleven take about 68 MB, which an old phone's web view feels (Android 10, v11). */
+export const SKY_IMAGES = ['zaman-ring', 'rete-khalil', 'rete-maghribi', 'cloud-kl-night', 'cloud-rg-night', 'cloud-kl-day', 'cloud-rg-day', 'sky-fajr', 'sky-day', 'sky-maghrib', 'sky-cloudy'] as const
+export type SkyImage = (typeof SKY_IMAGES)[number]
+
+/** What the scene draws for this look, hour and weather (as scene.ts reads them: the frame or rete, the clouds of the
+ *  day or the night, and the hour's photographed sky or the cloudy one). */
+export function skyImagesFor(instrument: Instrument, time: SkyTime, weather: string | undefined, photo: string | undefined): SkyImage[] {
+  const day = time === 'day' || time === 'fajr'
+  const out: SkyImage[] = [instrument === 'zaman' ? 'zaman-ring' : `rete-${instrument}`, day ? 'cloud-kl-day' : 'cloud-kl-night', day ? 'cloud-rg-day' : 'cloud-rg-night']
+  const wet = weather === 'cloudy' || weather === 'rain'
+  const ph = wet ? (time === 'night' ? null : 'cloudy') : photo
+  if (ph) out.push(`sky-${ph}` as SkyImage)
+  return out
+}
+
+const queue = new WeakMap<SkyBundle, Promise<void>>()
+/** Decodes the pictures in `want` that are not decoded yet, then lets go of the others. One at a time per bundle, so a
+ *  quick change of look or hour never closes a picture another call is about to draw. */
+export function skyImages(d: SkyBundle, want: readonly SkyImage[]): Promise<void> {
+  const next = (queue.get(d) ?? Promise.resolve()).catch(() => {}).then(async () => {
+    const need = want.filter((n) => !d.img[n])
+    const got = await Promise.all(need.map((n) => decode(`${n}.webp`, d.files[n])))
+    need.forEach((n, i) => (d.img[n] = got[i]))
+    for (const n of Object.keys(d.img)) {
+      if (want.includes(n as SkyImage)) continue
+      const im = d.img[n]
+      delete d.img[n]
+      ;(im as ImageBitmap).close?.()
+    }
+  })
+  queue.set(d, next)
+  return next
+}
 
 let loading: Promise<SkyBundle> | null = null
 /** Everything the three options draw at zoom 1 (the deep catalogue comes later, on zoom: loadDeep). */
@@ -76,9 +114,11 @@ export function loadSky(): Promise<SkyBundle> {
       json<Names>('names.json'),
       json<Record<'khalil' | 'maghribi', ReteCal & { rimOuter: number }>>('rete-calibration.json'),
       json<SkyData['ring']>('zaman-ring.json'),
-      ...['milkyway', 'moon-lroc', 'zaman-ring', 'rete-khalil', 'rete-maghribi', 'cloud-kl-night', 'cloud-rg-night', 'cloud-kl-day', 'cloud-rg-day', 'sky-fajr', 'sky-day', 'sky-maghrib', 'sky-cloudy'].map((n) => image(`${n}.webp`)),
+      image('milkyway.webp'),
+      image('moon-lroc.webp'),
+      ...SKY_IMAGES.map((n) => file(`${n}.webp`)),
     ])
-    const [mw, moon, zr, rk, rm, kln, rgn, kld, rgd, sf, sd, sm, sc] = ims
+    const [mw, moon, ...blobs] = ims as [Bitmap, Bitmap, ...Blob[]]
     const khalil = cal.khalil, maghribi = cal.maghribi
     if (!khalil.rimOuter) khalil.rimOuter = khalil.rcap
     return {
@@ -89,7 +129,8 @@ export function loadSky(): Promise<SkyBundle> {
       srcStars: stars.source,
       mw: pixels(mw),
       moonTex: pixels(moon),
-      img: { 'zaman-ring': zr, 'rete-khalil': rk, 'rete-maghribi': rm, 'cloud-kl-night': kln, 'cloud-rg-night': rgn, 'cloud-kl-day': kld, 'cloud-rg-day': rgd, 'sky-fajr': sf, 'sky-day': sd, 'sky-maghrib': sm, 'sky-cloudy': sc },
+      img: {},
+      files: Object.fromEntries(SKY_IMAGES.map((n, i) => [n, blobs[i]])) as Record<SkyImage, Blob>,
       cal: { khalil, maghribi },
       ring,
     }

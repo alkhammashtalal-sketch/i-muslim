@@ -15,7 +15,7 @@ import { useHijriOffset } from '../../daily/hijri-offset'
 import { useDayLine, useDaySky } from '../../daily/day-clock'
 import { bodies, skyTimeOf, type SkyTime } from './engine/astro'
 import { drawClouds, drawFrame, drawGlow, drawWindow, geometry, type Instrument, type SceneInput } from './engine/scene'
-import { loadDeep, loadSky, type SkyBundle } from './engine/load'
+import { loadDeep, loadSky, skyImages, skyImagesFor, type SkyBundle } from './engine/load'
 import { LOOKS, SKY_DIRECTION, weatherTone } from './engine/looks'
 import type { Catalog, Hit } from './engine/draw'
 import { attachGestures, type Zoom } from './gestures'
@@ -164,6 +164,20 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     return skyTimeOf(null, bodies(now, where).sun.alt, hour >= 12)
   }, [sky.state, tick, where])
   const L = LOOKS[SKY_DIRECTION][time]
+  // the pictures this look, hour and weather draw, decoded; the layers wait for them (and keep their last picture meanwhile)
+  const want = skyImagesFor(instrument, time, wx?.state, L.photo?.name)
+  const wantKey = want.join(' ')
+  const [ready, setReady] = useState('')
+  useEffect(() => {
+    if (!data) return
+    let alive = true
+    skyImages(data, wantKey.split(' ') as typeof want).then(() => alive && setReady(wantKey), (e) => console.warn('[sky]', e))
+    return () => {
+      alive = false
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data, wantKey])
+  const drawable = !!data && ready === wantKey
 
   // the files, once chosen
   useEffect(() => {
@@ -329,7 +343,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
 
   // the clouds and the frame: once per look, size and time of the sky
   useEffect(() => {
-    if (!data) return
+    if (!data || !drawable) return
     const s = input({ k: 1, ox: 0, oy: 0 })
     const prep = (c: HTMLCanvasElement | null, w: number, x0: number, dpr = s.dpr) => {
       if (!c) return null
@@ -379,11 +393,11 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     }
     measure('sky-layers', t0)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, Wd, H, time, instrument, place?.lat, place?.lng, wx?.state, qibla])
+  }, [data, drawable, Wd, H, time, instrument, place?.lat, place?.lng, wx?.state, qibla])
 
   // the window: every minute and after each zoom
   useEffect(() => {
-    if (!data) return
+    if (!data || !drawable) return
     const s = input(zoom)
     const { view, Rin } = geometry(data, s)
     const R = ('r' in view.clip ? view.clip.r : Math.max(view.clip.a, view.clip.b)) + 4
@@ -454,7 +468,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     void Rin
     if (inner.current) inner.current.style.transform = ''
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, zoom, deep, tick, Wd, H, time, instrument, where.lat, where.lng, lang])
+  }, [data, drawable, zoom, deep, tick, Wd, H, time, instrument, where.lat, where.lng, lang])
 
   // the gestures
   useEffect(() => {
