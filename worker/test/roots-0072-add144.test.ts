@@ -1,7 +1,10 @@
 // Search by root (add-on 0072-add144 §2): the root key, the places' encoding, matching a source's words to the
 // Complex's Hafs words (never forced), the corpus's file read, the two sources compared (agree, differ shown with both
 // roots, a written decision, one source only, a count that differs), the search itself, its strings, the registry row
-// and what the build carries. Pure modules and small made-up inputs only; the page in web/e2e/roots-0072-add144.spec.ts.
+// and what the build carries. Since add-on 0072-add147 §2 the data is built from QUL alone while the corpus's file is
+// not here: QUL's row, its line under the results, and the ayat whose words are split differently (`gaps`). Pure modules
+// and small made-up inputs only; the page in web/e2e/roots-0072-add144.spec.ts.
+import os from 'node:os'
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -147,8 +150,43 @@ describe('the two sources compared (add144 §2)', () => {
     expect(roots.has('روب')).toBe(false)
     expect(report.decided.map((d: { loc: string }) => d.loc)).toEqual(['2:2:4'])
   })
+  it('the ayat with a word no source could be matched to are the data\'s gaps (add147 §2); one source filling it is no gap', () => {
+    // Both sources: 2:3's second word is matched by QUL (other) though not by the corpus (base): no gap.
+    expect(build.gapsOf(build.buildRoots(MUSHAF.suras, base, other).report)).toEqual([])
+    // QUL alone, as today: it splits 2:3 into three words, so our second word has no root, and 2:3 is named.
+    const qulAlone = new Map([...other, ['2:3', [w('وَرَحۡمَةٞ', 'ر ح م'), w('يَبۡنَؤُ', 'ب ن ي'), w('مَّ', 'ا م م')]]])
+    const one = build.buildRoots(MUSHAF.suras, qulAlone, null)
+    expect(one.report.unmatched).toEqual([{ loc: '2:3:2', word: 'يَبۡنَؤُمَّ' }])
+    expect(build.gapsOf(one.report)).toEqual(['2:3:2'])
+    // One source: its roots as it gives them, nothing marked as two.
+    expect(one.two).toEqual({})
+    expect(one.roots.get('روب')).toEqual([placeOf(2, 4)])
+    expect(one.roots.get('رحم')).toEqual([placeOf(0, 3), placeOf(0, 4), placeOf(3, 1)])
+    expect(one.roots.has('بني')).toBe(false)
+  })
+  it('a word in `exclude` (a conflict found against the dictionary, or a licence) is published under no root (add148 §1)', () => {
+    const { roots, report } = build.buildRoots(MUSHAF.suras, base, other, [], [{ loc: '1:1:3', why: 'test', by: 'المعجم المفهرس' }])
+    expect(roots.get('رحم')).toEqual([placeOf(0, 4), placeOf(3, 1)])
+    expect(report.excluded).toEqual([{ loc: '1:1:3', word: 'ٱلرَّحۡمَٰنِ', base: 'ر ح م', other: 'ر ح م', why: 'test' }])
+    expect(report.agree).toBe(5)
+  })
   it('the decisions file is there, and empty until a dictionary is read in the book itself', () => {
-    expect(JSON.parse(read('scripts/ingest/roots-decisions.json')).decisions).toEqual([])
+    const file = JSON.parse(read('scripts/ingest/roots-decisions.json'))
+    expect(file.decisions).toEqual([])
+    expect(file.exclude).toEqual([])
+  })
+})
+
+describe('the check sheet against «المعجم المفهرس» (add148 §1)', () => {
+  it('a stratified sample across the mushaf (the middle word of each equal run), then every disputed word', async () => {
+    const { sampleRoots } = await import('../../scripts/ingest/roots-sample.mjs')
+    const one = build.buildRoots(MUSHAF.suras, new Map([...[['1:1', [w('بِسۡمِ', 'سمو'), w('ٱللَّهِ', 'اله'), w('ٱلرَّحۡمَٰنِ', 'رحم'), w('ٱلرَّحِيمِ', 'رحم')]], ['2:1', [w('الٓمٓ')]], ['2:2', [w('ذَٰلِكَ'), w('ٱلۡكِتَٰبُ', 'كتب'), w('لَا'), w('رَيۡبَۛ', 'ريب'), w('فِيهِۛ')]], ['2:3', [w('وَرَحۡمَةٞ', 'رحم'), w('يَبۡنَؤُ', 'بني'), w('مَّ', 'امم')]]] as [string, { form: string; root: string | null }[]][]]), null)
+    const data = { roots: Object.fromEntries([...one.roots].map(([r, ps]) => [r, encodePlaces(ps)])), gaps: build.gapsOf(one.report) }
+    const rows = sampleRoots(MUSHAF, data, 3)
+    // 7 rooted words in the mushaf's order: runs of 7/3, their middles are the 2nd, 4th and 6th.
+    expect(rows.map((r: { sura: number; aya: number; w: number; kind: string }) => `${r.kind} ${r.sura}:${r.aya}:${r.w}`)).toEqual(['stratified 1:1:2', 'stratified 1:1:4', 'stratified 2:2:4', 'gap 2:3:2'])
+    expect(rows[3]).toMatchObject({ word: 'يَبۡنَؤُمَّ', root: '' })
+    expect(rows[0]).toMatchObject({ word: 'ٱللَّهِ', root: 'ا ل ه' })
   })
 })
 
@@ -212,28 +250,68 @@ describe('the strings: ten languages, nothing Latin inside the Arabic', () => {
 })
 
 describe('the source in «المصادر والشكر» and what the build carries', () => {
-  type Src = { id: string; flag?: string; termsUrl?: string; site?: string; name: Record<string, string>; terms: Record<string, string>; take: Record<string, string> }
-  const qac = (registry.sources as unknown as Src[]).find((s) => s.id === 'qac')!
-  it('the corpus is named with its terms and its link, Arabic without Latin, shown only in a build that carries the data', () => {
-    expect(qac.flag).toBe('roots')
+  type Src = { id: string; group: string; flag?: string; termsUrl?: string; site?: string; fetched?: string[]; name: Record<string, string>; by: Record<string, string>; terms: Record<string, string>; take: Record<string, string> }
+  const rows = registry.sources as unknown as Src[]
+  const qac = rows.find((s) => s.id === 'qac')!
+  const qul = rows.find((s) => s.id === 'qul-roots')!
+  it('QUL is named with its terms and its resource, Arabic without Latin, and the two ayat left without a root (add147 §2)', () => {
+    expect(qul.flag).toBe('roots')
+    expect(qul.group).toBe('quran')
+    expect(qul.termsUrl).toBe('https://qul.tarteel.ai/faq')
+    expect(qul.site).toBe('https://qul.tarteel.ai/resources/morphology/76')
+    expect(qul.fetched).toEqual(['2026-11-05'])
+    for (const f of [qul.name, qul.by, qul.take, qul.terms]) expect(/[A-Za-z]/.test(f.ar), JSON.stringify(f.ar)).toBe(false)
+    expect(qul.name.ar).toContain('المكتبة القرآنية الشاملة')
+    expect(qul.name.en).toContain('QUL (Quranic Universal Library)')
+    expect(qul.take.ar).toContain('الحجر ٧، والصافات ١٣٠')
+    for (const l of LANGS) {
+      expect(qul.take[l], l).toMatch(/(7|٧|۷).*(130|١٣٠|۱۳۰|১৩০)|(৭).*(১৩০)/)
+      // No person's name anywhere in the row (CLAUDE.md §14).
+      for (const f of [qul.name, qul.by, qul.take, qul.terms]) expect(f[l], l).not.toMatch(/Dukes|Kais|Leeds/)
+    }
+  })
+  it('the corpus\'s row stays for the day its file arrives, shown only in a build whose data has the corpus', () => {
+    expect(qac.flag).toBe('roots-qac')
     expect(qac.termsUrl).toBe('https://corpus.quran.com/download/')
     expect(qac.site).toBe('https://corpus.quran.com/')
     for (const f of [qac.name, qac.take, qac.terms]) expect(/[A-Za-z]/.test(f.ar)).toBe(false)
-    expect(read('web/src/v2/sources/Sources.tsx')).toContain("x.flag === 'roots' ? typeof __ROOTS_DATA__ !== 'undefined' && __ROOTS_DATA__")
-    expect(read('web/vite.config.ts')).toContain("__ROOTS_DATA__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/roots/roots.json')))")
+    const page = read('web/src/v2/sources/Sources.tsx')
+    expect(page).toContain("x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4')")
+    expect(page).toContain('Array.isArray(__ROOTS_DATA__) && __ROOTS_DATA__.includes(source)')
+    expect(read('web/vite.config.ts')).toContain("__ROOTS_DATA__: JSON.stringify(rootsSources(path.resolve(here, 'public/roots/roots.json')))")
   })
-  it('the data stays out of git and is kept for offline; the build makes it before tsc, and never from QUL alone', () => {
+  it('the data stays out of git and is kept for offline; the build makes it before tsc, from QUL when the corpus is not here', () => {
     expect(read('web/.gitignore')).toMatch(/^public\/roots\/$/m)
     expect(read('web/vite.config.ts')).toContain("url.pathname === '/roots/roots.json'")
     const pkg = JSON.parse(read('web/package.json')).scripts as Record<string, string>
     for (const k of ['build', 'build:native', 'build:native:android']) expect(pkg[k]).toContain('node ../scripts/ingest/roots-build.mjs --if-raw && tsc -b')
-    const run = (args: string[]) => execFileSync('node', [path.join(ROOT, 'scripts/ingest/roots-build.mjs'), ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
-    expect(() => run(['--qul-only', '--out', path.join(ROOT, 'web/public/roots/roots.json')])).toThrow(/never goes into web\/public/)
-    if (!fs.existsSync(build.CORPUS_FILE)) expect(run(['--if-raw'])).toMatch(/^roots: not built; missing .*quranic-corpus-morphology-0\.4\.txt/)
-  })
+    // Into a temporary file, so the test leaves web/public as it was.
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'roots-'))
+    const out = path.join(dir, 'roots.json')
+    const said = execFileSync('node', [path.join(ROOT, 'scripts/ingest/roots-build.mjs'), '--if-raw', '--qul-only', '--out', out], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
+    const here = fs.existsSync(path.join(ROOT, 'web/public/uthmani/hafs.json')) && fs.existsSync(path.join(path.dirname(build.CORPUS_FILE), '../qul-roots/114.json'))
+    if (!here) {
+      expect(said).toMatch(/^roots: not built; missing /)
+      expect(fs.existsSync(out)).toBe(false)
+      return
+    }
+    // The real data (main checkout): QUL alone, credited without a person's name, 1,642 roots, the two ayat named.
+    const data = JSON.parse(fs.readFileSync(out, 'utf8'))
+    expect(data.sources).toEqual(['qul'])
+    expect(data.notice).toMatch(/^Word roots: QUL \(Quranic Universal Library\), Tarteel, https:\/\/qul\.tarteel\.ai\/resources\/morphology\/76/)
+    expect(data.notice).not.toMatch(/Copyright|Dukes/)
+    expect(Object.keys(data.roots)).toHaveLength(1642)
+    // The words QUL splits differently: «لَّوۡمَا» (al-Hijr 7) and «إِلۡ» «يَاسِينَ» (as-Saffat 130).
+    expect(data.gaps).toEqual(['15:7:1', '37:130:3', '37:130:4'])
+    expect(data.two).toBeUndefined()
+    expect(JSON.parse(fs.readFileSync(out.replace(/\.json$/, '.report.json'), 'utf8'))).toMatchObject({ roots: 1642, placed: 50298, words: 77432 })
+  }, 60_000)
   it('the result shows the Complex\'s word, never a source\'s text; the corpus is linked under the results', () => {
     const page = read('web/src/quran/mushaf/SearchPage.tsx')
     expect(page).toContain("const CORPUS_SITE = 'https://corpus.quran.com'")
+    expect(page).toContain("const QUL_SITE = 'https://qul.tarteel.ai/resources/morphology/76'")
+    expect(page).toContain("const withCorpus = rootsHere && roots.sources.includes('qac-0.4')")
+    expect(page).toContain('data-testid="root-gaps"')
     expect(page).toContain('data!.suras[h.sura - 1].ayat[h.aya - 1]')
   })
 })

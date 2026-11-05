@@ -9,7 +9,11 @@ import type { Lang } from '../../../../../shared/api'
 import { HOME_LOOKS, HOME_LOOK_DEFAULT, QIBLA_DEFAULT, QIBLA_STYLES, drawsQibla, type HomeLook, type QiblaStyle } from './look'
 import { CubeA, SealB } from './QiblaGlyph'
 import { SKY_TEXT } from './strings'
+import { creditSwitches, creditText, OPEN_METEO_SITE } from './weather-credit'
 import './look-settings.css'
+
+/** D7 (weather-credit.ts): the weather's source under the looks, only when the build turns it on. */
+const LOOK_CREDIT = creditSwitches().look
 
 export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQibla }: { lang: Lang; value: HomeLook; onChange: (look: HomeLook) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void }) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
@@ -28,6 +32,7 @@ export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQ
         </div>
       </div>
       <p className="v2-set-hint">{t.hint}</p>
+      {LOOK_CREDIT && value !== HOME_LOOK_DEFAULT && <WeatherSource lang={lang} />}
       {onQibla && drawsQibla(value) && (
         <div className="v2-qibla-pick" data-testid="qibla-mark-settings">
           <h4 id="set-qibla-mark">{t.qiblaMark}</h4>
@@ -49,5 +54,20 @@ export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQ
         </div>
       )}
     </section>
+  )
+}
+
+/** «طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي.»: the service's name is the link to its site. */
+function WeatherSource({ lang }: { lang: Lang }) {
+  const c = creditText(lang)
+  const [before, after = ''] = c.look.split('{name}')
+  return (
+    <p className="v2-set-hint" data-testid="look-weather-source">
+      {before}
+      <a href={OPEN_METEO_SITE} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
+        {c.name}
+      </a>
+      {after}
+    </p>
   )
 }

@@ -282,7 +282,10 @@ test('search by word in the Complex\'s text: everyday spelling finds the Uthmani
   await expect(page.locator('.ms-result mark').first()).toBeVisible()
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/search-word-ar-${page.viewportSize()!.width}.png` })
   await page.getByRole('radio', { name: 'الجذر' }).click()
-  await expect(page.getByRole('status')).toContainText('بيانات الجذور')
+  // «الجذر» (add-ons 0072-add144 §2, 0072-add147 §2): its hint where the build carries the roots (from QUL), else the
+  // line saying it waits for them, as before; e2e/roots-0072-add144.spec.ts has its own tests.
+  if (fs.existsSync(path.join(PUB, 'roots/roots.json'))) await expect(page.getByTestId('quran-search')).toHaveAttribute('placeholder', 'اكتب جذرًا، مثل: ر ح م')
+  else await expect(page.getByRole('status')).toContainText('بيانات الجذور')
   await page.getByRole('radio', { name: 'الكلمة' }).click()
   await page.locator('.ms-result').first().click()
   await expect(reader(page)).toBeVisible()

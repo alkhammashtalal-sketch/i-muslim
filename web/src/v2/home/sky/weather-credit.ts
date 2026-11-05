@@ -1,0 +1,138 @@
+// Open-Meteo's credit where its data shows (D6 and D7 of relay/w1/0072-review-queue/release-1.2-docs/stores-final-ar.md;
+// the proposal in open-meteo-attribution-ar.md; add-ons 0072-add147 §3 and 0072-add148). Their licence page: «You must
+// include a link next to any location Open-Meteo data are displayed». Talal: no name and no button on the home screen,
+// and the condition is not to be ignored. Three build switches, each OFF unless the build sets it (Talal decides):
+//   VITE_OM_CREDIT_CARD=on   D6, option A: the temperature itself becomes a button, drawn exactly as today, and a tap
+//                            opens a small card in the sky (as a star's): the temperature, the weather, «بيانات الطقس
+//                            من أوبن ميتيو» linked to open-meteo.com, and «المصادر والشكر».
+//   VITE_OM_CREDIT_LINK=on   the quieter second option (add148): the temperature itself is the link to open-meteo.com,
+//                            drawn exactly as today, with no card; its spoken name carries the credit. Ignored when
+//                            the card is on.
+//   VITE_OM_CREDIT_LOOK=on   D7: under the looks in «مظهر يومك», one quiet line naming the weather's source, linked.
+// All off (the default): SkyTop and LookSettings render exactly what they rendered before this file.
+import type { Lang } from '../../../../../shared/api'
+import type { Card } from './info'
+import { SKY_TEXT, fill } from './strings'
+import type { WeatherNow, Weather } from './weather'
+
+export const OPEN_METEO_SITE = 'https://open-meteo.com/'
+
+type Env = Record<string, string | boolean | undefined>
+const on = (env: Env | undefined, key: string) => env?.[key] === 'on'
+/** The switches, read from the build (vite's import.meta.env); the env is a parameter for the tests. */
+export function creditSwitches(env: Env | undefined = (import.meta as { env?: Env }).env) {
+  const card = on(env, 'VITE_OM_CREDIT_CARD')
+  return { temp: card ? ('card' as const) : on(env, 'VITE_OM_CREDIT_LINK') ? ('link' as const) : null, look: on(env, 'VITE_OM_CREDIT_LOOK') }
+}
+
+export type CreditText = {
+  /** The service's name: in Arabic letters in Arabic and Urdu (CLAUDE.md §8: no Latin inside Arabic text). */
+  name: string
+  /** The temperature's spoken name with the credit: {n} the number with its unit, {name}. */
+  tempFrom: string
+  /** The card's title. */
+  title: string
+  /** The card's source line, the link's text: {name}. */
+  by: string
+  states: Record<Weather, string>
+  /** D7: the line under the looks; {name} becomes the link. */
+  look: string
+}
+
+export const CREDIT_TEXT: Record<Lang, CreditText> = {
+  ar: {
+    name: 'أوبن ميتيو',
+    tempFrom: 'الحرارة الآن {n}، بيانات الطقس من {name}',
+    title: 'الطقس الآن',
+    by: 'بيانات الطقس من {name}',
+    states: { clear: 'صحو', partly: 'غائم جزئيًا', cloudy: 'غائم', rain: 'مطر' },
+    look: 'طقس مكانك من خدمة {name}، بموضع تقريبي.',
+  },
+  en: {
+    name: 'Open-Meteo',
+    tempFrom: 'Temperature now {n}, weather data by {name}',
+    title: 'Weather now',
+    by: 'Weather data by {name}',
+    states: { clear: 'Clear', partly: 'Partly cloudy', cloudy: 'Cloudy', rain: 'Rain' },
+    look: 'Your place’s weather comes from {name}, by an approximate area.',
+  },
+  ur: {
+    name: 'اوپن میٹیو',
+    tempFrom: 'اس وقت درجۂ حرارت {n}، موسم کا ڈیٹا {name} سے',
+    title: 'اس وقت موسم',
+    by: 'موسم کا ڈیٹا {name} سے',
+    states: { clear: 'صاف', partly: 'جزوی ابر آلود', cloudy: 'ابر آلود', rain: 'بارش' },
+    look: 'آپ کی جگہ کا موسم {name} سے، تخمینی علاقے کے ساتھ۔',
+  },
+  id: {
+    name: 'Open-Meteo',
+    tempFrom: 'Suhu sekarang {n}, data cuaca dari {name}',
+    title: 'Cuaca sekarang',
+    by: 'Data cuaca dari {name}',
+    states: { clear: 'Cerah', partly: 'Berawan sebagian', cloudy: 'Berawan', rain: 'Hujan' },
+    look: 'Cuaca tempat Anda dari {name}, dengan area perkiraan.',
+  },
+  ms: {
+    name: 'Open-Meteo',
+    tempFrom: 'Suhu sekarang {n}, data cuaca daripada {name}',
+    title: 'Cuaca sekarang',
+    by: 'Data cuaca daripada {name}',
+    states: { clear: 'Cerah', partly: 'Separa mendung', cloudy: 'Mendung', rain: 'Hujan' },
+    look: 'Cuaca tempat anda daripada {name}, dengan kawasan anggaran.',
+  },
+  tr: {
+    name: 'Open-Meteo',
+    tempFrom: 'Şu anki sıcaklık {n}, hava durumu verisi {name}',
+    title: 'Şu anki hava',
+    by: 'Hava durumu verisi: {name}',
+    states: { clear: 'Açık', partly: 'Parçalı bulutlu', cloudy: 'Bulutlu', rain: 'Yağmurlu' },
+    look: 'Bulunduğunuz yerin havası {name} hizmetinden, yaklaşık bir bölgeyle.',
+  },
+  fr: {
+    name: 'Open-Meteo',
+    tempFrom: 'Température actuelle {n}, données météo de {name}',
+    title: 'La météo maintenant',
+    by: 'Données météo de {name}',
+    states: { clear: 'Dégagé', partly: 'Partiellement nuageux', cloudy: 'Nuageux', rain: 'Pluie' },
+    look: 'La météo de votre lieu vient de {name}, pour une zone approximative.',
+  },
+  es: {
+    name: 'Open-Meteo',
+    tempFrom: 'Temperatura ahora {n}, datos del tiempo de {name}',
+    title: 'El tiempo ahora',
+    by: 'Datos del tiempo de {name}',
+    states: { clear: 'Despejado', partly: 'Parcialmente nublado', cloudy: 'Nublado', rain: 'Lluvia' },
+    look: 'El tiempo de tu lugar viene de {name}, para una zona aproximada.',
+  },
+  bn: {
+    name: 'Open-Meteo',
+    tempFrom: 'এখন তাপমাত্রা {n}, আবহাওয়ার তথ্য {name} থেকে',
+    title: 'এখন আবহাওয়া',
+    by: 'আবহাওয়ার তথ্য {name} থেকে',
+    states: { clear: 'পরিষ্কার', partly: 'আংশিক মেঘলা', cloudy: 'মেঘলা', rain: 'বৃষ্টি' },
+    look: 'আপনার জায়গার আবহাওয়া {name} থেকে, আনুমানিক এলাকা দিয়ে।',
+  },
+  hi: {
+    name: 'Open-Meteo',
+    tempFrom: 'अभी तापमान {n}, मौसम का डेटा {name} से',
+    title: 'अभी मौसम',
+    by: 'मौसम का डेटा {name} से',
+    states: { clear: 'साफ़', partly: 'आंशिक बादल', cloudy: 'बादल', rain: 'बारिश' },
+    look: 'आपकी जगह का मौसम {name} से, अनुमानित इलाक़े के साथ।',
+  },
+}
+
+export const creditText = (lang: Lang) => CREDIT_TEXT[lang] ?? CREDIT_TEXT.ar
+
+/** D6's card: the temperature and the weather now, and the source linked where the data shows. */
+export function weatherCard(wx: WeatherNow, temp: string, lang: Lang): Card {
+  const c = creditText(lang)
+  const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
+  return {
+    kind: 'weather',
+    title: c.title,
+    lines: [fill(t.tempNow, { n: temp }), c.states[wx.state]],
+    rows: [],
+    link: { href: OPEN_METEO_SITE, text: fill(c.by, { name: c.name }) },
+  }
+}

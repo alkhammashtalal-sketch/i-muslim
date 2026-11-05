@@ -8,7 +8,7 @@
 // - Motion (add-on 0072-add138 §9): the clouds drift by CSS transform, at most 6 px a second; the brightest stars
 //   twinkle faintly (opacity); nothing else moves. With reduced motion, a still scene.
 // - The map (improvement 9): pinch, move, double tap, a tap for the star's or the Moon's card, the whole sky.
-import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { useI18n } from '../../../i18n'
 import { qiblaBearing } from '../../../daily/qibla'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -29,12 +29,15 @@ import RAIN from '../../../../../data/sky-rain.json'
 import { SkyCard } from './SkyCard'
 import { openToday } from '../../daily/Screen'
 import { SOURCES_PATH } from '../../sources/place'
+import { creditSwitches, creditText, OPEN_METEO_SITE, weatherCard } from './weather-credit'
 
 /** «المصادر والشكر», where the full credits live (with their Latin names and licences). */
 const toSources = () => openToday(SOURCES_PATH)
 import './sky-top.css'
 
 const SkyViewer = lazy(() => import('./SkyViewer'))
+/** Open-Meteo's credit on the temperature (weather-credit.ts): null, today's quiet number, unless the build turns it on. */
+const CREDIT = creditSwitches().temp
 /** The temperature in the reader's digits, rounded, °C (a true minus sign below zero). */
 const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
@@ -94,6 +97,19 @@ const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
  *  between them; the sky is drawn smaller to make that room, never under FIT_MIN of its size. */
 const FIT_GAP = 8
 const FIT_MIN = 0.6
+
+/** The temperature as a control (weather-credit.ts): a button that opens the weather's card, or the link to the source. */
+function TempCredit({ kind, style, label, onCard, children }: { kind: 'card' | 'link'; style: CSSProperties; label: string; onCard: () => void; children: ReactNode }) {
+  return kind === 'card' ? (
+    <button type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">
+      {children}
+    </button>
+  ) : (
+    <a className="sky-temp is-credit" style={style} aria-label={label} href={OPEN_METEO_SITE} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-testid="sky-temp">
+      {children}
+    </a>
+  )
+}
 
 export function useSkyPlace() {
   const { place } = useDayLine()
@@ -559,9 +575,17 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
           // instrument, °C, on its own soft band; nothing at all without a weather answer. Outside the scaled scene (it
           // keeps its size on a small phone), receding with the instrument.
           <div ref={tempBox} className="sky-instr sky-instr-temp" style={{ transformOrigin: `${W / 2}px ${Math.round(CY * fit)}px` }}>
-            <span className="sky-temp" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} role="img" aria-label={fill(t.tempNow, { n: tempText(lang, wx.temp) })} data-testid="sky-temp">
-              <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
-            </span>
+            {CREDIT === null ? (
+              <span className="sky-temp" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} role="img" aria-label={fill(t.tempNow, { n: tempText(lang, wx.temp) })} data-testid="sky-temp">
+                <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
+              </span>
+            ) : (
+              // Open-Meteo's credit (D6, behind its switch): the same number on the same band, now a control; its name
+              // says the source, and a tap opens the weather's card (or, the quieter option, their site)
+              <TempCredit kind={CREDIT} style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} label={fill(creditText(lang).tempFrom, { n: tempText(lang, wx.temp), name: creditText(lang).name })} onCard={() => wx.temp != null && setCard(weatherCard(wx, tempText(lang, wx.temp), lang))}>
+                <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
+              </TempCredit>
+            )}
           </div>
         )}
         {zoomed && (

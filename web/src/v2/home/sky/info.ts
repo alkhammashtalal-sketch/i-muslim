@@ -12,7 +12,8 @@ import { SKY_TEXT, fill } from './strings'
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
 export type Row = { label: string; value: string; source: string; ltr?: boolean }
-export type Card = { kind: 'moon' | 'star'; title: string; lines: string[]; rows: Row[]; foot?: string }
+/** 'weather': Open-Meteo's credit card (weather-credit.ts; only behind its build switch), with its `link`. */
+export type Card = { kind: 'moon' | 'star' | 'weather'; title: string; lines: string[]; rows: Row[]; foot?: string; link?: { href: string; text: string } }
 export const MOON_SOURCE = 'astronomy-engine 2.1.19 (MIT), Umm al-Qura (Intl)'
 /** In Arabic, the sources in Arabic words (CLAUDE.md §8: no Latin inside Arabic text); the full credits, with their
  *  Latin names and licences, are on «المصادر والشكر», which the card links to. */

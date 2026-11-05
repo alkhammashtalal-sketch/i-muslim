@@ -444,3 +444,42 @@
   right: auto;
   left: 18px;
 }
+
+/* Open-Meteo's credit on the temperature (weather-credit.ts, behind its build switch; off by default): the same number on
+ * the same band, drawn exactly as .sky-temp, now a control. Only what a button or a link adds by default is taken away,
+ * and an invisible frame around it makes the target 44 px high. */
+.sky-temp.is-credit {
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  font-family: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.sky-temp.is-credit::before {
+  content: '';
+  position: absolute;
+  inset: -11px -8px;
+}
+.sky-temp.is-credit:focus-visible {
+  outline: 2px solid #f1e2bd;
+  outline-offset: 3px;
+}
+/* the card's link to the weather's source */
+.sky-card-link {
+  display: inline-block;
+  margin: 6px 0 0;
+  min-height: 44px;
+  line-height: 44px;
+  color: #1b3466;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
