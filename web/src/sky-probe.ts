@@ -121,12 +121,20 @@ export async function skyProbe(say: (mark: string, data: unknown) => void, o: Pr
   await sleep(1200)
   const b = canvasPrint()
   const running = (document.getAnimations?.() ?? []).filter((x) => x.playState === 'running')
+  // the same by the computed style, for a web view with no getAnimations (Chrome 74): the elements shown with a CSS
+  // animation that is not paused
+  const animated = Array.from(document.querySelectorAll('.shell *')).filter((e) => {
+    const st = getComputedStyle(e)
+    return st.animationName && st.animationName !== 'none' && st.animationPlayState !== 'paused' && st.display !== 'none' && shown(e)
+  })
   const mem = (performance as Performance & { memory?: { usedJSHeapSize: number; totalJSHeapSize: number } }).memory
   say('motion', {
     reduce,
     canvasesChanged: a !== b,
     canvases: a.split(',').filter(Boolean).length,
-    runningAnimations: running.length,
+    runningAnimations: 'getAnimations' in document ? running.length : null,
+    animatedElements: animated.length,
+    animatedNames: animated.slice(0, 12).map((e) => getComputedStyle(e).animationName),
     runningNames: running.slice(0, 12).map((x) => (x as CSSAnimation).animationName ?? x.constructor.name),
     stillClass: !!document.querySelector('.sky-top.is-still'),
     shown: { temp: shown(temp), next: shown(next), qibla: shown(document.querySelector('[data-dir=q]')), sky: shown(sky), nav: shown(nav) },
