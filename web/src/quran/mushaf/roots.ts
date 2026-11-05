@@ -12,14 +12,18 @@ export type RootsData = {
   v: 1
   /** The Hafs text's hash (public/uthmani/index.json `v`) the places were mapped on. */
   text: string
-  /** The sources compared: ['qac-0.4', 'qul'] (a build with QUL alone, ['qul'], is a local preview, never shipped). */
+  /** The sources: ['qul'] from QUL alone (add-on 0072-add147 §2), or ['qac-0.4', 'qul'], the corpus compared with QUL. */
   sources: string[]
   /** Root (its letters, no spaces, hamza as alif: rootKey) → the places of its words, encoded (encodePlaces). */
   roots: Record<string, string>
   /** A word the two sources root differently: "s:a:w" → [the corpus's root, QUL's root] (null where one gives none). */
   two?: Record<string, [string | null, string | null]>
-  /** The corpus file's copyright notice and terms, word for word (its terms ask for it in any derived work). */
+  /** The sources' credit (QUL's; with the corpus, its file's copyright notice and terms word for word, which its terms
+   *  ask for in any derived work). In the data only. */
   notice?: string
+  /** The ayat ("s:a") with a word no source's word could be matched to (the words split differently), so it has no
+   *  root here; the root tab names them. */
+  gaps?: string[]
 }
 
 /** A root's letters as the search compares them: no marks or spaces; every hamza and its seat as alif, the way both

@@ -160,9 +160,67 @@
    "site": "https://qul.tarteel.ai/"
   },
   {
-   "id": "qac",
+   "id": "qul-roots",
    "group": "quran",
    "flag": "roots",
+   "name": {
+    "ar": "جذور الكلمات: المكتبة القرآنية الشاملة",
+    "en": "Word roots: QUL (Quranic Universal Library)",
+    "ur": "الفاظ کے مادے: جامع قرآنی کتب خانہ",
+    "id": "Akar kata: QUL (Quranic Universal Library)",
+    "ms": "Akar perkataan: QUL (Quranic Universal Library)",
+    "tr": "Kelime kökleri: QUL (Quranic Universal Library)",
+    "fr": "Racines des mots : QUL (Quranic Universal Library)",
+    "es": "Raíces de las palabras: QUL (Quranic Universal Library)",
+    "bn": "শব্দের মূল: QUL (Quranic Universal Library)",
+    "hi": "शब्दों के मूल: QUL (Quranic Universal Library)"
+   },
+   "by": {
+    "ar": "ترتيل",
+    "en": "Tarteel",
+    "ur": "ترتیل",
+    "id": "Tarteel",
+    "ms": "Tarteel",
+    "tr": "Tarteel",
+    "fr": "Tarteel",
+    "es": "Tarteel",
+    "bn": "Tarteel",
+    "hi": "Tarteel"
+   },
+   "take": {
+    "ar": "جذر كل كلمة من كلمات القرآن للبحث بالجذر (مورد «جذر الكلمة» من صرفها القرآني)، موضوعًا على كلمات نص المجمع في مواضعها. ولا يُعرض من نصها شيء: الآية من نص المجمع. وفي آيتين يختلف تقسيم الكلمات، فبقيت تلك الكلمات بلا جذر هنا: الحجر ٧، والصافات ١٣٠",
+    "en": "The root of every word of the Quran, for search by root (the «Word root» resource of its Quranic morphology), laid on the words of the Complex's text by place. None of its text is shown: the ayah is the Complex's text. In two ayahs the words are split differently, so those words have no root here: al-Hijr 7 and as-Saffat 130",
+    "ur": "تلاش بہ مادہ کے لیے قرآن کے ہر لفظ کا مادہ (اس کی قرآنی صرف کا مورد «لفظ کا مادہ»)، مجمع کے متن کے الفاظ پر ان کی جگہ کے مطابق۔ اس کا متن نہیں دکھایا جاتا: آیت مجمع کے متن سے ہے۔ دو آیات میں الفاظ کی تقسیم مختلف ہے، اس لیے وہ الفاظ یہاں بغیر مادے کے ہیں: الحجر ۷ اور الصافات ۱۳۰",
+    "id": "Akar setiap kata Al-Qur'an untuk pencarian akar (sumber daya «Word root» dari morfologi Qur'aninya), dipasang pada kata-kata teks Kompleks menurut tempatnya. Teksnya tidak ditampilkan: ayat dari teks Kompleks. Pada dua ayat pembagian katanya berbeda, sehingga kata-kata itu tanpa akar di sini: al-Hijr 7 dan ash-Shaffat 130",
+    "ms": "Akar setiap perkataan Al-Quran untuk carian akar (sumber «Word root» daripada morfologi Qurannya), diletakkan pada perkataan teks Kompleks mengikut tempatnya. Teksnya tidak ditunjukkan: ayat daripada teks Kompleks. Dalam dua ayat pembahagian perkataannya berbeza, maka perkataan itu tanpa akar di sini: al-Hijr 7 dan as-Saffat 130",
+    "tr": "Kökle arama için Kur'an'ın her kelimesinin kökü (Kur'an morfolojisinin «Word root» kaynağı), Kompleksin metnindeki kelimelere yerlerine göre yerleştirilmiş. Metninden bir şey gösterilmez: ayet Kompleksin metnidir. İki ayette kelimeler farklı bölündüğü için o kelimelerin burada kökü yok: Hicr 7 ve Saffât 130",
+    "fr": "La racine de chaque mot du Coran, pour la recherche par racine (la ressource «Word root» de sa morphologie coranique), posée sur les mots du texte du Complexe selon leur place. Rien de son texte n'est montré : le verset est le texte du Complexe. Dans deux versets les mots sont découpés autrement, ces mots n'ont donc pas de racine ici : al-Hijr 7 et as-Saffat 130",
+    "es": "La raíz de cada palabra del Corán, para la búsqueda por raíz (el recurso «Word root» de su morfología coránica), colocada sobre las palabras del texto del Complejo según su lugar. No se muestra nada de su texto: la aleya es el texto del Complejo. En dos aleyas las palabras se dividen de otro modo, así que esas palabras no tienen raíz aquí: al-Hiyr 7 y as-Saffat 130",
+    "bn": "মূল দিয়ে খোঁজার জন্য কুরআনের প্রতিটি শব্দের মূল (এর কুরআনি রূপতত্ত্বের «Word root» উৎস), কমপ্লেক্সের পাঠের শব্দে তাদের স্থান অনুযায়ী বসানো। এর পাঠ দেখানো হয় না: আয়াত কমপ্লেক্সের পাঠ। দুটি আয়াতে শব্দ ভিন্নভাবে ভাগ করা, তাই সেই শব্দগুলোর এখানে মূল নেই: আল-হিজর ৭ ও আস-সাফফাত ১৩০",
+    "hi": "मूल से खोज के लिए क़ुरआन के हर शब्द का मूल (इसके क़ुरआनी रूपविज्ञान का «Word root» स्रोत), कॉम्प्लेक्स के पाठ के शब्दों पर उनकी जगह के अनुसार। इसका पाठ नहीं दिखाया जाता: आयत कॉम्प्लेक्स के पाठ से है। दो आयतों में शब्दों का बँटवारा अलग है, इसलिए वे शब्द यहाँ बिना मूल के हैं: अल-हिज्र 7 और अस-साफ़्फ़ात 130"
+   },
+   "terms": {
+    "ar": "إذن الأسئلة الشائعة في المكتبة بالاستعمال، ومنه التجاري، مع ذكر المصدر لكل مورد. وفي تبويب رخصة المورد أنه لا معلومات حقوق لديهم عنه. ونص المجمع لا يتغير منه حرف",
+    "en": "QUL's FAQ permits use, commercial use included, with each resource credited. The resource's licence tab says they have no copyright information for it. Not a letter of the Complex's text changes",
+    "ur": "کتب خانے کے عام سوالات میں استعمال کی اجازت، تجارتی سمیت، ہر مورد کے حوالے کے ساتھ۔ مورد کے لائسنس کے صفحے پر لکھا ہے کہ ان کے پاس اس کے حقوق کی معلومات نہیں۔ مجمع کے متن کا کوئی حرف نہیں بدلتا",
+    "id": "FAQ QUL mengizinkan penggunaan, termasuk komersial, dengan menyebut sumber tiap sumber daya. Tab lisensi sumber daya ini menyatakan mereka tidak punya informasi hak cipta untuknya. Tidak satu huruf pun teks Kompleks berubah",
+    "ms": "Soalan lazim QUL membenarkan penggunaan, termasuk komersial, dengan menyebut sumber setiap sumber. Tab lesen sumber ini menyatakan mereka tiada maklumat hak cipta untuknya. Tiada satu huruf pun teks Kompleks berubah",
+    "tr": "QUL'ün SSS sayfası, her kaynak belirtilmek kaydıyla, ticari dahil kullanıma izin verir. Kaynağın lisans sekmesi, onun için telif bilgileri olmadığını söyler. Kompleksin metninden tek harf değişmez",
+    "fr": "La FAQ de QUL permet l'usage, commercial compris, chaque ressource étant citée. L'onglet licence de la ressource indique qu'ils n'ont pas d'information de droits pour elle. Pas une lettre du texte du Complexe ne change",
+    "es": "Las preguntas frecuentes de QUL permiten el uso, también comercial, citando cada recurso. La pestaña de licencia del recurso dice que no tienen información de derechos sobre él. No cambia ni una letra del texto del Complejo",
+    "bn": "QUL-এর প্রশ্নোত্তরে ব্যবহারের অনুমতি, বাণিজ্যিকসহ, প্রতিটি উৎসের উল্লেখসহ। উৎসটির লাইসেন্স ট্যাবে বলা আছে, এর স্বত্বের তথ্য তাদের কাছে নেই। কমপ্লেক্সের পাঠের একটি অক্ষরও বদলায় না",
+    "hi": "QUL के सामान्य प्रश्नों में उपयोग की अनुमति, व्यावसायिक सहित, हर स्रोत के उल्लेख के साथ। स्रोत के लाइसेंस टैब में लिखा है कि उनके पास इसकी कॉपीराइट जानकारी नहीं। कॉम्प्लेक्स के पाठ का एक भी अक्षर नहीं बदलता"
+   },
+   "termsUrl": "https://qul.tarteel.ai/faq",
+   "fetched": [
+    "2026-11-05"
+   ],
+   "site": "https://qul.tarteel.ai/resources/morphology/76"
+  },
+  {
+   "id": "qac",
+   "group": "quran",
+   "flag": "roots-qac",
    "name": {
     "ar": "المدوّنة القرآنية العربية",
     "en": "Quranic Arabic Corpus",

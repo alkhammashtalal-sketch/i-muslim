@@ -16,6 +16,12 @@ const here = path.dirname(fileURLToPath(import.meta.url))
 /** The oldest web view the Android app runs on (minSdk 29: Android 10 ships WebView 74). */
 const ANDROID_WEBVIEW = 'chrome>=74'
 const ANDROID_BUILD_MARK = 'android-chrome74'
+/** The sources named in search by root's data (scripts/ingest/roots-build.mjs), or [] when the build has none. */
+function rootsSources(file: string): string[] {
+  if (!fs.existsSync(file)) return []
+  const sources = (JSON.parse(fs.readFileSync(file, 'utf8')) as { sources?: unknown }).sources
+  return Array.isArray(sources) ? sources.filter((x): x is string => typeof x === 'string') : []
+}
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 
 // https://vite.dev/config/
@@ -110,8 +116,9 @@ export default defineConfig(({ mode }) => {
       __API_BASE__: JSON.stringify(apiBase),
       // «الإصدار 1.0.0» in «عن التطبيق» and the settings (reply 0042), read from the build.
       __APP_VERSION__: JSON.stringify(pkg.version),
-      // Whether this build carries search by root's data (add-on 0072-add144 §2): its row in «المصادر والشكر» shows only then.
-      __ROOTS_DATA__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/roots/roots.json'))),
+      // The sources of the search by root's data this build carries (add-on 0072-add144 §2; [] without it): the rows of
+      // «المصادر والشكر» for those sources show only then (QUL alone today, add-on 0072-add147 §2).
+      __ROOTS_DATA__: JSON.stringify(rootsSources(path.resolve(here, 'public/roots/roots.json'))),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {

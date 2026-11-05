@@ -16,9 +16,15 @@ export type RootStrings = {
   rootTwo: string
   /** In rootTwo, where one source gives no root. */
   rootNoRoot: string
-  /** Under the results: where the roots and the text come from; the link (rootSite) follows it. */
+  /** Under the results, with the corpus (add-on 0072-add144 §2): where the roots and the text come from; the link
+   *  (rootSite) follows it. */
   rootFrom: string
   rootSite: string
+  /** Under the results, from QUL alone (add-on 0072-add147 §2): the same, and its link (rootSiteQul). */
+  rootFromQul: string
+  rootSiteQul: string
+  /** The ayat whose words are split differently in the source, so some words have no root here: {list} («الحجر ٧ …»). */
+  rootGaps: string
 }
 
 export const ROOTS: Record<Lang, RootStrings> = {
@@ -32,6 +38,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'لا جذر',
     rootFrom: 'الجذور من «المدوّنة القرآنية العربية» بجامعة ليدز، وقوبلت كلمةً كلمةً بالمكتبة القرآنية الشاملة. والنص من ملف مجمع الملك فهد، رواية حفص.',
     rootSite: 'موقع المدوّنة',
+    rootFromQul: 'الجذور من «المكتبة القرآنية الشاملة»، والنص من ملف مجمع الملك فهد، رواية حفص.',
+    rootSiteQul: 'موقع المكتبة',
+    rootGaps: 'ويختلف تقسيم بعض الكلمات بين المصدر ونص المجمع، فبقيت بلا جذر هنا في: {list}.',
   },
   en: {
     rootHint: 'Type a root in Arabic letters, e.g. ر ح م',
@@ -43,6 +52,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'no root',
     rootFrom: 'Roots from the Quranic Arabic Corpus (University of Leeds), compared word by word with QUL (Quranic Universal Library). The text is from the King Fahd Complex’s file, Hafs.',
     rootSite: 'The Corpus’s site',
+    rootFromQul: 'Roots from QUL (Quranic Universal Library). The text is from the King Fahd Complex’s file, Hafs.',
+    rootSiteQul: 'QUL’s site',
+    rootGaps: 'A few words are split differently in the source and in the Complex’s text, so they have no root here, in: {list}.',
   },
   ur: {
     rootHint: 'عربی حروف میں مادہ لکھیں، جیسے: ر ح م',
@@ -54,6 +66,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'کوئی مادہ نہیں',
     rootFrom: 'مادے «قرآنی عربی کارپس» (جامعہ لیڈز) سے، جامع قرآنی کتب خانے سے لفظ بہ لفظ موازنے کے ساتھ۔ متن شاہ فہد کمپلیکس کی فائل سے، روایت حفص۔',
     rootSite: 'کارپس کی ویب سائٹ',
+    rootFromQul: 'مادے «جامع قرآنی کتب خانے» سے۔ متن شاہ فہد کمپلیکس کی فائل سے، روایت حفص۔',
+    rootSiteQul: 'کتب خانے کی ویب سائٹ',
+    rootGaps: 'کچھ الفاظ کی تقسیم مصدر اور مجمع کے متن میں مختلف ہے، اس لیے یہاں وہ بغیر مادے کے ہیں: {list}۔',
   },
   id: {
     rootHint: 'Tulis akar dengan huruf Arab, mis. ر ح م',
@@ -65,6 +80,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'tanpa akar',
     rootFrom: 'Akar dari Quranic Arabic Corpus (Universitas Leeds), dibandingkan kata demi kata dengan QUL. Teks dari berkas Kompleks Raja Fahd, Hafs.',
     rootSite: 'Situs Corpus',
+    rootFromQul: 'Akar dari QUL (Quranic Universal Library). Teks dari berkas Kompleks Raja Fahd, Hafs.',
+    rootSiteQul: 'Situs QUL',
+    rootGaps: 'Beberapa kata dibagi berbeda dalam sumber dan dalam teks Kompleks, sehingga di sini tanpa akar, pada: {list}.',
   },
   ms: {
     rootHint: 'Tulis akar dengan huruf Arab, cth. ر ح م',
@@ -76,6 +94,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'tiada akar',
     rootFrom: 'Akar daripada Quranic Arabic Corpus (Universiti Leeds), dibandingkan perkataan demi perkataan dengan QUL. Teks daripada fail Kompleks Raja Fahd, Hafs.',
     rootSite: 'Laman Corpus',
+    rootFromQul: 'Akar daripada QUL (Quranic Universal Library). Teks daripada fail Kompleks Raja Fahd, Hafs.',
+    rootSiteQul: 'Laman QUL',
+    rootGaps: 'Beberapa perkataan dibahagi berbeza dalam sumber dan dalam teks Kompleks, maka di sini tanpa akar, pada: {list}.',
   },
   tr: {
     rootHint: 'Arap harfleriyle bir kök yazın, ör. ر ح م',
@@ -87,6 +108,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'kök yok',
     rootFrom: 'Kökler Quranic Arabic Corpus’tan (Leeds Üniversitesi), QUL ile kelime kelime karşılaştırıldı. Metin Kral Fahd Kompleksi’nin dosyasından, Hafs.',
     rootSite: 'Corpus’un sitesi',
+    rootFromQul: 'Kökler QUL’dan (Quranic Universal Library). Metin Kral Fahd Kompleksi’nin dosyasından, Hafs.',
+    rootSiteQul: 'QUL’un sitesi',
+    rootGaps: 'Bazı kelimeler kaynakta ve Kompleksin metninde farklı bölündüğü için burada kökü yok: {list}.',
   },
   fr: {
     rootHint: 'Écrivez une racine en lettres arabes, p. ex. ر ح م',
@@ -98,6 +122,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'sans racine',
     rootFrom: 'Racines du Quranic Arabic Corpus (Université de Leeds), comparées mot à mot avec QUL. Le texte vient du fichier du Complexe du roi Fahd, Hafs.',
     rootSite: 'Le site du Corpus',
+    rootFromQul: 'Racines de QUL (Quranic Universal Library). Le texte vient du fichier du Complexe du roi Fahd, Hafs.',
+    rootSiteQul: 'Le site de QUL',
+    rootGaps: 'Quelques mots sont découpés autrement dans la source et dans le texte du Complexe ; ils n’ont donc pas de racine ici, dans : {list}.',
   },
   es: {
     rootHint: 'Escriba una raíz en letras árabes, p. ej. ر ح م',
@@ -109,6 +136,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'sin raíz',
     rootFrom: 'Raíces del Quranic Arabic Corpus (Universidad de Leeds), comparadas palabra por palabra con QUL. El texto es del archivo del Complejo Rey Fahd, Hafs.',
     rootSite: 'El sitio del Corpus',
+    rootFromQul: 'Raíces de QUL (Quranic Universal Library). El texto es del archivo del Complejo Rey Fahd, Hafs.',
+    rootSiteQul: 'El sitio de QUL',
+    rootGaps: 'Algunas palabras se dividen de otro modo en la fuente y en el texto del Complejo, así que aquí no tienen raíz, en: {list}.',
   },
   bn: {
     rootHint: 'আরবি অক্ষরে একটি মূল লিখুন, যেমন ر ح م',
@@ -120,6 +150,9 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'মূল নেই',
     rootFrom: 'মূল কুরআনিক অ্যারাবিক কর্পাস (লিডস বিশ্ববিদ্যালয়) থেকে, QUL-এর সঙ্গে শব্দে শব্দে মিলিয়ে। পাঠ বাদশাহ ফাহাদ কমপ্লেক্সের ফাইল থেকে, হাফস।',
     rootSite: 'কর্পাসের সাইট',
+    rootFromQul: 'মূল QUL (Quranic Universal Library) থেকে। পাঠ বাদশাহ ফাহাদ কমপ্লেক্সের ফাইল থেকে, হাফস।',
+    rootSiteQul: 'QUL-এর সাইট',
+    rootGaps: 'কিছু শব্দ উৎসে ও কমপ্লেক্সের পাঠে ভিন্নভাবে ভাগ করা, তাই এখানে সেগুলোর মূল নেই: {list}।',
   },
   hi: {
     rootHint: 'अरबी अक्षरों में मूल लिखें, जैसे ر ح م',
@@ -131,5 +164,8 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootNoRoot: 'कोई मूल नहीं',
     rootFrom: 'मूल क़ुरआनिक अरबिक कॉर्पस (लीड्स विश्वविद्यालय) से, QUL से शब्दशः मिलाकर। पाठ शाह फ़हद परिसर की फ़ाइल से, हफ़्स।',
     rootSite: 'कॉर्पस की साइट',
+    rootFromQul: 'मूल QUL (Quranic Universal Library) से। पाठ शाह फ़हद परिसर की फ़ाइल से, हफ़्स।',
+    rootSiteQul: 'QUL की साइट',
+    rootGaps: 'कुछ शब्द स्रोत में और कॉम्प्लेक्स के पाठ में अलग बँटे हैं, इसलिए यहाँ उनका मूल नहीं: {list}।',
   },
 }

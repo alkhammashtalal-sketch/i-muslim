@@ -71,6 +71,9 @@ function Row({ src, onOpen, status }: { src: Source; onOpen: (s: Source) => void
   )
 }
 
+/** Whether this build's search by root data comes from that source (vite.config.ts `__ROOTS_DATA__`). */
+const rootsFrom = (source: string) => typeof __ROOTS_DATA__ !== 'undefined' && Array.isArray(__ROOTS_DATA__) && __ROOTS_DATA__.includes(source)
+
 export function Sources() {
   // The status carries the meaning translation of the reader's content language (reply 0033 §أ1, §أ3).
   const { lang, content } = useI18n()
@@ -81,8 +84,8 @@ export function Sources() {
   const live = status?.lang === content ? status.value : null
   // Quran Foundation's row (add-on 0072-add71) only while its reciters and pages are on; the page is otherwise as it was.
   const qf = useQfExtras()
-  // Search by root's sources (add-on 0072-add144 §2) only in a build that carries its data.
-  const shownSource = (x: Source) => (x.flag === 'roots' ? typeof __ROOTS_DATA__ !== 'undefined' && __ROOTS_DATA__ : x.flag !== 'qf' || qf.reciters || qf.pages)
+  // Search by root's sources (add-on 0072-add144 §2, add-on 0072-add147 §2) only in a build whose data comes from them.
+  const shownSource = (x: Source) => (x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4') : x.flag !== 'qf' || qf.reciters || qf.pages)
 
   useEffect(() => {
     let alive = true

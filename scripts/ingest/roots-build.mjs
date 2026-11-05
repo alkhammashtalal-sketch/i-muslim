@@ -1,21 +1,28 @@
-// Search by root's data (add-on 0072-add144 §2, Talal 5 November): each word of the King Fahd Complex's Hafs text
-// (web/public/uthmani/hafs.json, scripts/ingest/qurancomplex-uthmani.mjs) with its root, from the Quranic Arabic Corpus
-// (University of Leeds, version 0.4; the base) compared word by word with QUL's word roots (the comparison;
-// scripts/ingest/qul-roots-fetch.mjs). Nothing of either source's text is shipped: only the roots and our words' places.
+// Search by root's data (add-on 0072-add144 §2, Talal 5 November; add-on 0072-add147 §2): each word of the King Fahd
+// Complex's Hafs text (web/public/uthmani/hafs.json, scripts/ingest/qurancomplex-uthmani.mjs) with its root.
+//   - Today, from QUL's word roots alone (Quranic Universal Library, Tarteel; scripts/ingest/qul-roots-fetch.mjs):
+//     Talal left the choice of source to us (add147 §2), and the Quranic Arabic Corpus's file is not here (its download
+//     form asks for an e-mail address).
+//   - When the corpus's own file arrives (University of Leeds, version 0.4), it becomes the base and QUL the comparison,
+//     word by word, as add144 §2 asked; that path is kept as it was.
+// Nothing of either source's text is shipped: only the roots and our words' places.
 //
-//   node scripts/ingest/roots-build.mjs            # both sources; writes web/public/roots/roots.json and the report
-//   node scripts/ingest/roots-build.mjs --if-raw   # run by web's build scripts: nothing when a source is not here
-//   node scripts/ingest/roots-build.mjs --qul-only --out <file>   # a local preview from QUL alone (never into web/public)
+//   node scripts/ingest/roots-build.mjs            # the corpus and QUL when the corpus's file is here, else QUL alone;
+//                                                  # writes web/public/roots/roots.json and the report
+//   node scripts/ingest/roots-build.mjs --if-raw   # run by web's build scripts: nothing when QUL or the text is not here
+//   node scripts/ingest/roots-build.mjs --qul-only [--out <file>]   # QUL alone even if the corpus's file is here
 //
 // Inputs (outside git, CLAUDE.md §7), in data/sources of the main checkout:
-//   quranic-corpus/quranic-corpus-morphology-0.4.txt   the corpus's own download (https://corpus.quran.com/download/),
-//                                                      as it came (its terms: no change to the file)
 //   qul-roots/<sura>.json                              QUL's preview, word by word
+//   quranic-corpus/quranic-corpus-morphology-0.4.txt   (optional) the corpus's own download
+//                                                      (https://corpus.quran.com/download/), as it came (its terms: no
+//                                                      change to the file)
 // and scripts/ingest/roots-decisions.json (in git): a difference settled by a printed dictionary, with its page.
 // Rules (add144 §2): a word goes under the root both sources give. Where they differ, the dictionaries' decision, if
 // one is written, else under both roots, marked (`two`), and listed in the report. Words are matched to ours by place,
 // and only when the ayah has the same number of words; otherwise only runs of the same letters are matched and the rest
-// is reported, never forced (roots.ts matchWords). No root of our own.
+// is reported, never forced (roots.ts matchWords). An ayah where the base source splits words differently is listed in
+// the data (`gaps`), and the root tab names it. No root of our own.
 // Output: web/public/roots/roots.json (outside git) and data/sources/roots-build/report.json (counts and every case).
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -42,6 +49,8 @@ const INDEX = path.join(ROOT, 'web/public/uthmani/index.json')
 const OUT = path.join(ROOT, 'web/public/roots/roots.json')
 const REPORT = path.join(SOURCES, 'roots-build/report.json')
 const DECISIONS = path.join(ROOT, 'scripts/ingest/roots-decisions.json')
+/** The data's credit when QUL is a source: the library and its resource, no person's name (CLAUDE.md §14). */
+export const QUL_NOTICE = 'Word roots: QUL (Quranic Universal Library), Tarteel, https://qul.tarteel.ai/resources/morphology/76 (Quranic morphology, «Word root»). Used under QUL\'s FAQ (https://qul.tarteel.ai/faq), the source credited. Only the roots are used; the text is the King Fahd Complex\'s Hafs file.'
 
 // Buckwalter, as the corpus writes its forms and roots (https://corpus.quran.com/java/buckwalter.jsp): the letters and
 // hamza seats; the marks are dropped (the comparison is by letters alone, letters.ts).
@@ -97,7 +106,7 @@ export function buildRoots(suras, base, other, decisions = []) {
   const decided = new Map(decisions.map((d) => [d.loc, rootKey(d.root)]))
   const roots = new Map()
   const two = {}
-  const report = { agree: 0, bothNone: 0, differ: [], onlyBase: [], onlyOther: [], decided: [], count: { base: [], other: [] }, letters: { base: [], other: [] }, words: 0 }
+  const report = { agree: 0, bothNone: 0, differ: [], onlyBase: [], onlyOther: [], decided: [], count: { base: [], other: [] }, letters: { base: [], other: [] }, unmatched: [], words: 0 }
   const put = (root, place) => {
     if (!roots.has(root)) roots.set(root, [])
     roots.get(root).push(place)
@@ -136,9 +145,13 @@ export function buildRoots(suras, base, other, decisions = []) {
           // One source in this build (a preview): its root, as it gives it.
           const r = B ? rb : ro
           if (r) put(r, place)
+          else if (r === undefined) report.unmatched.push({ loc, word })
           return
         }
-        if (rb === undefined && ro === undefined) return // matched in neither: in the report's counts
+        if (rb === undefined && ro === undefined) {
+          report.unmatched.push({ loc, word }) // matched in neither (also in the report's counts)
+          return
+        }
         if (rb === undefined || ro === undefined) {
           const r = rb ?? ro
           if (r) put(r, place)
@@ -167,14 +180,19 @@ export function buildRoots(suras, base, other, decisions = []) {
   return { roots, two, report }
 }
 
+/** The ayat with a word of ours no source's word could be matched to (the sources split the words differently from the
+ *  Complex's text; never forced), so it has no root here: "s:a", once each, in the mushaf's order. */
+export const gapsOf = (report) => [...new Set(report.unmatched.map((u) => u.loc.split(':').slice(0, 2).join(':')))]
+
 function main() {
   const args = process.argv.slice(2)
   const ifRaw = args.includes('--if-raw')
-  const qulOnly = args.includes('--qul-only')
-  const out = qulOnly ? args[args.indexOf('--out') + 1] : OUT
-  if (qulOnly && (!out || args.indexOf('--out') < 0)) throw new Error('--qul-only needs --out <file>')
-  if (qulOnly && path.resolve(out).startsWith(path.join(ROOT, 'web/public'))) throw new Error('a preview from QUL alone never goes into web/public')
-  const missing = [!fs.existsSync(HAFS) && HAFS, !qulOnly && !fs.existsSync(CORPUS_FILE) && CORPUS_FILE, !fs.existsSync(path.join(QUL_DIR, '114.json')) && QUL_DIR].filter(Boolean)
+  const at = args.indexOf('--out')
+  const out = at >= 0 ? args[at + 1] : OUT
+  if (at >= 0 && !out) throw new Error('--out needs a file')
+  // The corpus is the base when its file is here (add144 §2); else QUL alone (add147 §2).
+  const withCorpus = !args.includes('--qul-only') && fs.existsSync(CORPUS_FILE)
+  const missing = [!fs.existsSync(HAFS) && HAFS, !fs.existsSync(path.join(QUL_DIR, '114.json')) && QUL_DIR].filter(Boolean)
   if (missing.length) {
     const msg = `roots: not built; missing ${missing.join(', ')}`
     if (ifRaw) {
@@ -186,7 +204,7 @@ function main() {
   const hafs = JSON.parse(fs.readFileSync(HAFS, 'utf8'))
   const text = JSON.parse(fs.readFileSync(INDEX, 'utf8')).mushafs.find((m) => m.key === 'hafs').v
   const qul = readQul(QUL_DIR)
-  const corpusText = qulOnly ? null : fs.readFileSync(CORPUS_FILE, 'utf8')
+  const corpusText = withCorpus ? fs.readFileSync(CORPUS_FILE, 'utf8') : null
   const corpus = corpusText && parseCorpus(corpusText)
   const decisions = JSON.parse(fs.readFileSync(DECISIONS, 'utf8')).decisions
   const { roots, two, report } = buildRoots(hafs.suras, corpus ?? qul, corpus ? qul : null, decisions)
@@ -194,10 +212,12 @@ function main() {
     v: 1,
     text,
     sources: corpus ? ['qac-0.4', 'qul'] : ['qul'],
-    // The corpus's terms: its copyright notice «reproduced appropriately in all works derived from» its file, word for word.
-    ...(corpusText ? { notice: corpusNotice(corpusText) } : {}),
+    // QUL credited; and, with the corpus, its terms: its copyright notice «reproduced appropriately in all works derived
+    // from» its file, word for word (in the data only; the app shows no person's name, CLAUDE.md §14).
+    notice: corpusText ? `${corpusNotice(corpusText)}\n${QUL_NOTICE}` : QUL_NOTICE,
     roots: Object.fromEntries([...roots.entries()].sort(([x], [y]) => (x < y ? -1 : 1)).map(([r, ps]) => [r, encodePlaces(ps)])),
     ...(Object.keys(two).length ? { two } : {}),
+    ...(gapsOf(report).length ? { gaps: gapsOf(report) } : {}),
   }
   const json = JSON.stringify(data)
   fs.mkdirSync(path.dirname(out), { recursive: true })
@@ -221,8 +241,9 @@ function main() {
     onlyOther: report.onlyOther.length,
     countMismatch: { base: report.count.base.length, other: report.count.other.length },
     letterMismatch: { base: report.letters.base.length, other: report.letters.other.length },
+    gaps: gapsOf(report),
   }
-  const reportFile = qulOnly ? out.replace(/\.json$/, '') + '.report.json' : REPORT
+  const reportFile = out === OUT ? REPORT : out.replace(/\.json$/, '') + '.report.json'
   fs.mkdirSync(path.dirname(reportFile), { recursive: true })
   fs.writeFileSync(reportFile, JSON.stringify({ ...sum, report }, null, 1))
   console.log(JSON.stringify(sum))

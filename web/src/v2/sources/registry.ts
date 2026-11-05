@@ -38,8 +38,9 @@ export type Source = {
   credit?: Text
   site?: string
   /** 'qf': a row shown only while our server has Quran Foundation's extras on (add-on 0072-add71; qf-extras.ts).
-   *  'roots': only in a build that carries search by root's data (add-on 0072-add144 §2; __ROOTS_DATA__). */
-  flag?: 'qf' | 'roots'
+   *  'roots': only in a build whose search by root data comes from QUL (add-on 0072-add147 §2; __ROOTS_DATA__);
+   *  'roots-qac': only in one whose data comes from the Quranic Arabic Corpus too (add-on 0072-add144 §2). */
+  flag?: 'qf' | 'roots' | 'roots-qac'
 }
 
 export const GROUPS = data.groups as Group[]

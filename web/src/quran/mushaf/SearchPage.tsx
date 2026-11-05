@@ -13,11 +13,22 @@ import { MORE, MUSHAF } from './strings'
 // «البحث في القرآن» (add-on 0072-add130 §1.6, the v130 design): by word, in the Complex's Hafs text, each result the
 // ayah as the Complex writes it with the found words marked; a result opens its page with those words lit. «الجذر»
 // (add-on 0072-add144 §2) is an extra choice with the same results, on the roots of roots.ts; while their data is not
-// here it says it waits for it, as before, and the search by word is unchanged.
+// here it says it waits for it, as before, and the search by word is unchanged. Its data comes from QUL alone today
+// (add-on 0072-add147 §2), so the line under the results names QUL and its link, and the ayat whose words QUL splits
+// differently (some words with no root here); a build with the corpus's file names the corpus, as add144 §2 built it.
 
 const CORPUS_SITE = 'https://corpus.quran.com'
+const QUL_SITE = 'https://qul.tarteel.ai/resources/morphology/76'
 /** Arabic set inside another language's sentence, isolated so its letters and the numbers beside it keep their order. */
 const iso = (t: string) => `\u2068${t}\u2069`
+/** «الحجر ٧ والصافات ١٣٠»: a list in the interface language's way (a plain comma where Intl.ListFormat is missing). */
+function listText(items: string[], lang: string) {
+  try {
+    return new Intl.ListFormat(lang, { type: 'conjunction' }).format(items)
+  } catch {
+    return items.join(lang === 'ar' || lang === 'ur' ? '، ' : ', ')
+  }
+}
 
 export function SearchPage() {
   const { lang } = useI18n()
@@ -45,6 +56,8 @@ export function SearchPage() {
     navigate(mushafPagePath(h.page))
   }
   const rootsHere = roots !== null && roots !== 'missing'
+  // The corpus is in the data only when its file was there at build time (scripts/ingest/roots-build.mjs).
+  const withCorpus = rootsHere && roots.sources.includes('qac-0.4')
   const results = (hits: Hit[], two: string[] = []) => (
     <ol className="ms-results">
       {hits.map((h) => {
@@ -123,10 +136,24 @@ export function SearchPage() {
                 </div>
               )}
               {results(rootRes.hits, rootRes.two)}
+              {rootsHere && roots.gaps && roots.gaps.length > 0 && (
+                <p className="small" data-testid="root-gaps">
+                  {fmt(r.rootGaps, {
+                    list: listText(
+                      roots.gaps.map((g) => {
+                        const [sura, aya] = g.split(':').map(Number)
+                        const t = `${name(sura)} ${num(aya)}`
+                        return lang === 'ar' ? t : iso(t)
+                      }),
+                      lang,
+                    ),
+                  })}
+                </p>
+              )}
               <p className="small" data-testid="root-source">
-                {r.rootFrom}{' '}
-                <a href={CORPUS_SITE} target="_blank" rel="noreferrer">
-                  {r.rootSite}
+                {withCorpus ? r.rootFrom : r.rootFromQul}{' '}
+                <a href={withCorpus ? CORPUS_SITE : QUL_SITE} target="_blank" rel="noreferrer">
+                  {withCorpus ? r.rootSite : r.rootSiteQul}
                 </a>
               </p>
             </>
