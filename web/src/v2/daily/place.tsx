@@ -4,12 +4,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
-import { locate, savedPlace, savePlace, searchCities, type CityRow, type Place } from '../../daily/location'
+import { locate, PLACE_EVENT, savedPlace, savePlace, searchCities, type CityRow, type Place } from '../../daily/location'
 import { distanceM } from '../../daily/mosques'
 import { useI18n } from '../../i18n'
 import { TODAY } from './strings-today'
 
-const EVENT = 'muslim:place'
+const EVENT = PLACE_EVENT
 
 /** The saved place, kept in sync across the screens that use it. */
 export function usePlace(): [Place | null, (p: Place) => void] {

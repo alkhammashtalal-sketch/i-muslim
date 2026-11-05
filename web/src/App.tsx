@@ -1,4 +1,5 @@
 import { resyncQf } from './quran/downloads'
+import { startGpsRefresh } from './daily/location'
 import { prefetchQcf } from './quran/qcf'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { AnswerResponse, AskResponse, Quote } from '../../shared/api'
@@ -125,6 +126,9 @@ export default function App() {
   }, [])
   // «حسب إعداد الجوال» reads the phone's Text Size (reply 0047 §3).
   useEffect(followPhoneTextSize, [])
+  // A located place read again on open, when the permission is already granted (web/src/daily/location.ts; a moment
+  // after the first screen, never waited for, never a prompt).
+  useEffect(() => startGpsRefresh(), [])
   const t = STRINGS[lang]
   const dir = langMeta(lang).dir
   const i18n = useMemo(() => ({ lang, t, content }), [lang, t, content])

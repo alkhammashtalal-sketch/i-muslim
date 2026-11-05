@@ -3,7 +3,13 @@
 // «© GeoNames», geonames.org), which carries its own time zone. In the iOS/Android app the position comes from
 // @capacitor/geolocation (reply 0033 §ب3), still only from the tap on «استعمل موقعي»: the system asks once, with the
 // app's own permission text (ios/App/App/*.lproj/InfoPlist.strings), and the web view's second prompt never shows.
+//
+// A located place is read again when the app opens (Talal's decision of 5 November, «مع GPS يُحدَّث عند الفتح عند الحاجة
+// مع حفظ السابق»; refreshGpsPlace below): only when the permission is already granted, never with a prompt, at most once
+// every GPS_REFRESH_EVERY_MS, one position and no watch, nothing in the background. The saved place changes only when the
+// new one is more than GPS_MOVE_M away, and the one it replaces is kept. A city picked from the list never changes.
 import { isNative } from '../native/platform'
+import { distanceM } from './mosques'
 import type { LatLng } from './prayer'
 import { deviceStorage } from '../storage/device'
 
@@ -14,6 +20,16 @@ export type Place = LatLng & { timeZone: string; name?: string; source: 'gps' | 
 export type CityRow = [string, string | null, number, number, string, string, number]
 
 const KEY = 'muslim.place.v1'
+/** When a located place was last read (the tap on «استعمل موقعي», or the last refresh tried), in ms since 1970. */
+const GPS_AT_KEY = 'muslim.place.gpsAt.v1'
+/** The located place a refresh replaced, kept as it was. */
+const PREVIOUS_KEY = 'muslim.place.previous.v1'
+/** What usePlace (web/src/v2/daily/place.tsx) and the app's device part listen to for a new place. */
+export const PLACE_EVENT = 'muslim:place'
+/** A located place is read again on open at most this often. */
+export const GPS_REFRESH_EVERY_MS = 3 * 3600_000
+/** And replaced only when the new position is farther than this from it. */
+export const GPS_MOVE_M = 10_000
 
 export function savedPlace(storage: Pick<Storage, 'getItem'> | undefined = deviceStorage): Place | null {
   try {
@@ -24,9 +40,11 @@ export function savedPlace(storage: Pick<Storage, 'getItem'> | undefined = devic
   }
 }
 
-export function savePlace(p: Place, storage: Pick<Storage, 'setItem'> | undefined = deviceStorage) {
+export function savePlace(p: Place, storage: Pick<Storage, 'setItem'> | undefined = deviceStorage, now = Date.now()) {
   try {
     storage?.setItem(KEY, JSON.stringify(p))
+    // a position just read: the next refresh is GPS_REFRESH_EVERY_MS from now
+    if (p.source === 'gps') storage?.setItem(GPS_AT_KEY, String(now))
   } catch {}
 }
 
@@ -52,6 +70,113 @@ async function locateNative(timeoutMs: number): Promise<Place> {
     // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages.
     const st = await Geolocation.checkPermissions().catch(() => null)
     throw new Error(st?.location === 'denied' ? 'denied' : 'unavailable')
+  }
+}
+
+/** The located place a refresh replaced, or null. */
+export function previousPlace(storage: Pick<Storage, 'getItem'> | undefined = deviceStorage): Place | null {
+  try {
+    const p = JSON.parse(storage?.getItem(PREVIOUS_KEY) ?? 'null') as Place | null
+    return p && Number.isFinite(p.lat) && Number.isFinite(p.lng) ? p : null
+  } catch {
+    return null
+  }
+}
+
+/** A refresh is due: the place was located (a city never is), and it was last read GPS_REFRESH_EVERY_MS ago or more,
+ *  never, or at a time after now (the clock moved back). */
+export function gpsRefreshDue(place: Place | null, lastAt: number | null, now: number): boolean {
+  if (place?.source !== 'gps') return false
+  if (lastAt === null || !Number.isFinite(lastAt)) return true
+  return now - lastAt >= GPS_REFRESH_EVERY_MS || lastAt > now + 60_000
+}
+
+/** The new position is far enough from the saved one to replace it. */
+export const movedFar = (from: LatLng, to: LatLng): boolean => distanceM(from, to) > GPS_MOVE_M
+
+/** Whether the position may be read with no prompt: the permission is already granted. Asks nothing: on the web the
+ *  Permissions API's state (no API, no refresh), in the app Capacitor's checkPermissions (either precise or approximate
+ *  location granted). Any error is a no. */
+export async function locationGranted(): Promise<boolean> {
+  try {
+    if (isNative()) {
+      const { Geolocation } = await import('@capacitor/geolocation')
+      const st = await Geolocation.checkPermissions()
+      return st.location === 'granted' || st.coarseLocation === 'granted'
+    }
+    const perms = globalThis.navigator?.permissions
+    if (!perms?.query || !globalThis.navigator?.geolocation) return false
+    return (await perms.query({ name: 'geolocation' as PermissionName })).state === 'granted'
+  } catch {
+    return false
+  }
+}
+
+export type GpsRefresh = 'not-gps' | 'not-due' | 'not-granted' | 'failed' | 'same' | 'moved'
+type RefreshDeps = {
+  storage?: Pick<Storage, 'getItem' | 'setItem'>
+  now?: () => number
+  granted?: () => Promise<boolean>
+  read?: (timeoutMs: number) => Promise<Place>
+}
+
+/** The app's open: read a located place again when it is due and the permission is granted, and keep the new one only
+ *  if it moved more than GPS_MOVE_M (the one replaced goes to previousPlace). Never prompts, never waits for anything
+ *  the caller needs: call it after the first screen, without awaiting it. `place` is the saved place afterwards. */
+export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result: GpsRefresh; place: Place | null }> {
+  const storage = deps.storage ?? deviceStorage
+  const now = deps.now ?? Date.now
+  const before = savedPlace(storage)
+  if (before?.source !== 'gps') return { result: 'not-gps', place: before }
+  let lastAt: number | null = null
+  try {
+    const raw = storage?.getItem(GPS_AT_KEY)
+    lastAt = raw == null ? null : Number(raw)
+  } catch {}
+  if (!gpsRefreshDue(before, lastAt, now())) return { result: 'not-due', place: before }
+  if (!(await (deps.granted ?? locationGranted)())) return { result: 'not-granted', place: before }
+  // the attempt counts, so a phone with no fix does not try at every open
+  try {
+    storage?.setItem(GPS_AT_KEY, String(now()))
+  } catch {}
+  let next: Place
+  try {
+    next = await (deps.read ?? locate)(10_000)
+  } catch {
+    return { result: 'failed', place: before }
+  }
+  // the person may have picked a place while the position was read: theirs stays
+  const current = savedPlace(storage)
+  if (current?.source !== 'gps' || current.lat !== before.lat || current.lng !== before.lng) return { result: 'not-gps', place: current }
+  if (!Number.isFinite(next.lat) || !Number.isFinite(next.lng) || !movedFar(before, next)) return { result: 'same', place: before }
+  const place: Place = { lat: next.lat, lng: next.lng, timeZone: next.timeZone, source: 'gps' }
+  try {
+    storage?.setItem(PREVIOUS_KEY, JSON.stringify(before))
+  } catch {}
+  savePlace(place, storage, now())
+  return { result: 'moved', place }
+}
+
+/** refreshGpsPlace a moment after the app opens and each time it comes back to the screen (the throttle decides), and
+ *  PLACE_EVENT when the place moved. Returns the cleanup (for a React effect). */
+export function startGpsRefresh(delayMs = 2000): () => void {
+  let busy = false
+  const run = () => {
+    if (busy || globalThis.document?.visibilityState === 'hidden') return
+    busy = true
+    void refreshGpsPlace()
+      .then(({ result }) => {
+        if (result === 'moved') window.dispatchEvent(new Event(PLACE_EVENT))
+      })
+      .catch(() => undefined)
+      .finally(() => (busy = false))
+  }
+  const t = setTimeout(run, delayMs)
+  const visible = () => document.visibilityState === 'visible' && run()
+  document.addEventListener('visibilitychange', visible)
+  return () => {
+    clearTimeout(t)
+    document.removeEventListener('visibilitychange', visible)
   }
 }
 
