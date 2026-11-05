@@ -24,22 +24,24 @@ const KINDS: { kind: Exclude<SourceReportKind, 'support'>; key: 'typeText' | 'ty
   { kind: 'other', key: 'typeOther' },
 ]
 
-export function ReportErrorSheet({ open, onClose, loc }: { open: boolean; onClose: () => void; loc?: ReportLoc | null }) {
+/** `kind`: the type chosen at the start (the reader's «ملاحظة على تلاوة المعلّم» opens on «غير ذلك»); the person can
+ *  change it. */
+export function ReportErrorSheet({ open, onClose, loc, kind }: { open: boolean; onClose: () => void; loc?: ReportLoc | null; kind?: Exclude<SourceReportKind, 'support'> }) {
   const { lang } = useI18n()
   return (
     <V2Sheet open={open} onClose={onClose} title={SOURCES_UI[lang].reportTitle}>
       {/* Mounted afresh each time the sheet opens, so the form starts clean. */}
-      {open && <ReportForm loc={loc ?? null} />}
+      {open && <ReportForm loc={loc ?? null} start={kind ?? null} />}
     </V2Sheet>
   )
 }
 
-function ReportForm({ loc }: { loc: ReportLoc | null }) {
+function ReportForm({ loc, start }: { loc: ReportLoc | null; start: SourceReportKind | null }) {
   const { lang } = useI18n()
   const s = SOURCES_UI[lang]
   const num = numFmt(lang)
   const id = useId()
-  const [kind, setKind] = useState<SourceReportKind | null>(null)
+  const [kind, setKind] = useState<SourceReportKind | null>(start)
   const [note, setNote] = useState('')
   const [busy, setBusy] = useState(false)
   const [outcome, setOutcome] = useState<SendOutcome | null>(null)

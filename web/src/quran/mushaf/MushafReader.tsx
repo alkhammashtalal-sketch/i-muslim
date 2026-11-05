@@ -14,7 +14,7 @@ import { IcBookmark, IcPause, IcPlay, IcRepeat, IcSearch, IcStop } from '../../v
 import { IconChevronBack } from '../../components/Icons'
 import { IcAyat, IcDrop, IcHide, IcMushaf, IcNext, IcPaper, IcPrev } from './icons'
 import { RepeatSheet } from '../../v2/reading/RepeatSheet'
-import { pause, play, resume, setReciter, stop, useMuallim, useRecitation, useRecitedWord } from '../recitation'
+import { pause, play, resume, setReciter, stop, useMuallim, useRecitation, useRecitedWord, useReciter } from '../recitation'
 import { edition, type Edition } from './editions'
 import { useMushafPrefs } from './editions'
 import { MushafPage, type Mark } from './MushafPage'
@@ -25,6 +25,8 @@ import { HifzBar, DueLine } from './HifzViews'
 import type { HideLevel } from './hifz-store'
 import { drawPage } from './pages'
 import { useLit } from './search'
+import { ReportErrorSheet } from '../../v2/sources/ReportError'
+import { PKG } from './package-strings'
 import './mushaf.css'
 
 // The mushaf reader (add-on 0072-add129 §6–§7, add132 §3): the page alone on clean paper, with its thin head line and
@@ -51,7 +53,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   const e: Edition = edition(prefs.edition === 'text' ? 'v4' : prefs.edition)
   const [page, setPage] = useState(start)
   const [bars, setBars] = useState(false)
-  const [sheet, setSheet] = useState<null | 'masahif' | 'tajweed' | 'about' | 'paper' | 'repeat'>(null)
+  const [sheet, setSheet] = useState<null | 'masahif' | 'tajweed' | 'about' | 'paper' | 'repeat' | 'muallim-note'>(null)
   // A link to an ayah (/quran/2/255) opens its panel, as the reader always did (CLAUDE.md §11).
   const [open, setOpen] = useState<Mark | null>(focus ?? null)
   const [selected, setSelected] = useState<Mark | null>(focus ?? null)
@@ -165,6 +167,12 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     const [ss, aa] = first
     play(ss, aa, SURA_AYAT[ss] ?? aa)
   }
+  // A note on «المعلّم» (Talal, 5 Nov 2026: «a clear way for users to send feedback»): while he is heard, a quiet line
+  // under the tools opens the app's own «أبلغ عن خطأ» form (POST /api/report: the kind, the ayah heard, the source
+  // «qf», an optional note; no identifier, nothing else), with the ayah being recited as its place.
+  const current = useReciter()
+  const teaching = !!muallim && current.read === muallim.read && rec.status !== 'idle'
+  const heard = teaching && 'aya' in rec ? { sura: rec.sura, aya: rec.aya } : null
   const hiddenOf = (p: number) => (hifz ? hiddenKeys(p) : undefined)
   const [hiddenMap, setHiddenMap] = useState<Map<number, Set<string>>>(new Map())
   function hiddenKeys(p: number) {
@@ -273,6 +281,11 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
             <Tool label={s.memorize} icon={<IcHide />} onClick={() => setHifz({ level: 'word', revealed: new Set() })} />
             <Tool label={s.teaching} icon={<IcRepeat size={22} />} onClick={teach} />
           </div>
+          {heard && (
+            <button type="button" className="btn btn-quiet mr-note" onClick={() => setSheet('muallim-note')} data-testid="muallim-note">
+              {PKG[lang].muallimNote}
+            </button>
+          )}
         </footer>
       )}
       <MasahifSheet open={sheet === 'masahif'} onClose={() => setSheet(null)} onAbout={(k) => {
@@ -282,6 +295,12 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
       <TajweedSheet open={sheet === 'tajweed'} onClose={() => setSheet(null)} />
       <AboutSheet open={sheet === 'about'} onClose={() => setSheet(null)} about={aboutKey} />
       <PaperSheet open={sheet === 'paper'} onClose={() => setSheet(null)} />
+      <ReportErrorSheet
+        open={sheet === 'muallim-note'}
+        onClose={() => setSheet(null)}
+        loc={heard ? { type: 'ayah', id: `${heard.sura}:${heard.aya}`, lang, source: 'qf', label: fmt(PKG[lang].muallimLabel, { aya: num(heard.aya), sura: suraName(heard.sura) }) } : null}
+        kind="other"
+      />
       {sheet === 'repeat' && (
         <RepeatSheet open onClose={() => setSheet(null)} sura={first[0]} aya={first[1]} suraName={suraName(first[0])} suraAyat={SURA_AYAT[first[0]] ?? 1} />
       )}
