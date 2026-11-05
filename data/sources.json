@@ -1200,7 +1200,7 @@
    "tail": "CC BY 4.0",
    "licence": {
     "name": "CC BY 4.0",
-    "url": "https://open-meteo.com/en/license"
+    "url": "https://open-meteo.com/en/licence"
    },
    "site": "https://open-meteo.com/",
    "fetchedNote": {
@@ -1214,7 +1214,9 @@
     "es": "Como mucho una vez por hora, con la posición redondeada de tu lugar; se guarda en tu dispositivo; sus datos se adaptan para dibujar el cielo",
     "bn": "সর্বোচ্চ ঘণ্টায় একবার, আপনার স্থানের আনুমানিক অবস্থান দিয়ে; আপনার ডিভাইসে রাখা হয়; এর তথ্য আকাশের ছবিতে রূপান্তর করা হয়",
     "hi": "अधिकतम हर घंटे एक बार, आपकी जगह की अनुमानित स्थिति के साथ; आपके डिवाइस पर रखा जाता है; इसके डेटा को आकाश के चित्र में ढाला जाता है"
-   },
+   }
+  },
+  {
    "id": "art-cma-1924-746-1-b",
    "group": "tools",
    "name": "Cleveland Museum of Art 1924.746.1.b",
