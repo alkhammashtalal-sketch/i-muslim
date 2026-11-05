@@ -351,3 +351,33 @@
 - مخفي، لا معطّل (`WORD_AUDIO = false` في `web/src/quran/word-audio.ts`).
 - الموصل جاهز لعامل QF: `GET /api/qf/word-audio/<sura>/<aya>/<word>`، ويعيد `{ audio_url }`. يُطلب للآيات التي تطابق قسمتها قسمة QUL وحدها (`split` في ملف كل سورة).
 - السطر الخفيف «المس أي كلمة لمعناها» ما دام الصوت مخفيًا.
+
+## الطبعات تنزيلًا اختياريًا: مصادر الحزم (قرار طلال 5 نوفمبر 2026)
+**القرار في `docs/DECISIONS.md`** («طبعات المصحف تنزيلًا اختياريًا»). وما بُني:
+
+| ما في الحزمة | من أين | البصمة |
+| --- | --- | --- |
+| خطوط الصفحات الـ604 (1439: QCF V4، 1422: QCF V2، 1405: QCF V1) | روابط QF الموثقة في «Font Rendering» (`https://verses.quran.foundation/fonts/quran/hafs/{v1,v2}/woff2/p{N}.woff2`، `…/hafs/v4/colrv1/woff2/p{N}.woff2`) من الجهاز مباشرة، بلا مفتاح | `web/src/quran/mushaf/font-sha256/{v1,v2,v4}.json`، ومعها المجموع |
+| خط أسماء السور (1422 و1405) | `https://verses.quran.foundation/fonts/quran/surah-names/v1/sura_names.woff2` | `font-sha256/extras.json` |
+| ترويسة 1439 (الإطار وQCF4_QBSML) و«عن المصحف» لحفص | خادم التطبيق (`/mushaf/nashr/…`، `/mushaf/about/hafs-*.jpg`)، كما يقدّمها تطبيق الويب | `font-sha256/extras.json` |
+| كلمات الصفحات ورموزها | خادمنا وحده بـ Content Sync: `GET /api/qf/mushaf/:codes?from=&to=`، من لقطة `mushafs` (1 لـ V2، و2 لـ V1)، خلف `QF_SYNC` | يطابقها التطبيق بنص المجمع كلمة كلمة قبل الرسم (`qcf-match.ts`) |
+
+- **الاستثناء التقني من «من الخادم وحده» في (ك):** للخطوط وحدها، بنص §3.1 المقتبس في `docs/DECISIONS.md`.
+  - لا تمر الخطوط بخادمنا، ولا تُحفظ إلا داخل التطبيق.
+  - ويُذكر المصدر حيث تُرسم: «خطوط صفحات المصحف من Quran Foundation».
+- **تصحيحات الخطوط:** دليلهم يوصي بـ«a refresh or invalidation strategy for cached files». والبصمة في التطبيق ثابتة:
+  - الخط الذي يصحَّح عندهم بعد البناء لا يطابق بصمته، فلا يُرسم، ويُعرض نص المجمع.
+  - وتحمل البصمةَ الجديدةَ نسخةُ التطبيق التالية بعد مراجعة الفرق (`node scripts/qf/mushaf-assets.mjs --only=manifests`).
+- **بيانات Content Sync:**
+  - تُزامَن عند الاتصال إذا مضت ستة أيام.
+  - وتبقى مستعملة بلا اتصال كما تسمح شروطهم.
+  - وإن قال QF إن المورد لم يعد عامًا (`snapshot_not_found`) حُذفت النسخة.
+- **ما لم يُتحقق منه حيًا:** حقول صف `mushaf_word` غير موثقة بمثال في دليلهم.
+  - يقرؤها العامل بالأسماء الموثقة في «Font Rendering» (`page_number`، `line_number`، `position`، `char_type_name`، `code_v1`/`code_v2`، و`text`).
+  - وإن لم يقرأ صفًا أجاب بأسماء الحقول وحدها (`error: 'shape'`) لتُصلَح المطابقة.
+  - وحتى يُنشر المسار ويُفتح `QF_SYNC` على next، تقرأ الطبعة المنزَّلة كلماتها من الخادم مع الاتصال كما كانت، وتقول ذلك.
+- **أين تُحفظ:**
+  - في الجوالين: `@capacitor/filesystem` في `Library/NoCloud/muslim-offline/mushaf/` على iOS، لا يُنسخ إلى iCloud ولا يحذفه النظام. وفي مجلد ملفات التطبيق على أندرويد، وقاعدتا النسخ الاحتياطي تستثنيان `muslim-offline/`. بلا إضافة أصلية جديدة.
+  - في المتصفح: Cache Storage «mushaf-packages» مع `navigator.storage.persist()`.
+  - وحصة WebKit لا تسري على ملفات الجوال، لأنها ليست في تخزين الويب. نص WebKit (Safari 17 وiOS 17): «For other apps, the origin quota is up to 15% of the total disk space».
+
