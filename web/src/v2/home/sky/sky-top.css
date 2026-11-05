@@ -224,13 +224,8 @@
   color: #3b2c17;
 }
 .sky-viewer .sky-card {
-  /* by its four sides: the Android build's lowering of an inset shorthand cut a calc() at its spaces, an open bracket
-   * that took every rule after it away on Android 10 (the temperature's among them; add-on 0072-add141 §1) */
   position: fixed;
-  top: auto;
-  right: 12px;
-  bottom: calc(12px + env(safe-area-inset-bottom));
-  left: 12px;
+  inset: auto 12px calc(12px + env(safe-area-inset-bottom));
   max-height: 55vh;
 }
 .sky-card-head {
@@ -326,10 +321,7 @@
 }
 .sky-viewer-head {
   position: absolute;
-  top: calc(10px + env(safe-area-inset-top));
-  right: 16px;
-  bottom: auto;
-  left: 16px;
+  inset: calc(10px + env(safe-area-inset-top)) 16px auto;
   display: flex;
   align-items: center;
   justify-content: space-between;

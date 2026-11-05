@@ -254,9 +254,32 @@ export function plainValue(value: string): string {
   return v.replace(/(\d)[dsl]v(h|w)\b/g, '$1v$2')
 }
 
-/** inset: as top/right/bottom/left. */
-function insetLonghands(value: string): Decl[] {
-  const p = value.split(/\s+(?![^(]*\))/)
+/** `s` split at its whitespace outside quotes and brackets, empty parts dropped: the words of a value, with a
+ *  calc(12px + env(…)) kept whole however deep its brackets go. */
+export function splitWords(s: string): string[] {
+  const out: string[] = []
+  let depth = 0
+  let from = 0
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i]
+    if (c === '"' || c === "'") i = endOfString(s, i)
+    else if (c === '\\') i++
+    else if (c === '(' || c === '[' || c === '{') depth++
+    else if (c === ')' || c === ']' || c === '}') depth--
+    else if (depth === 0 && /\s/.test(c)) {
+      if (i > from) out.push(s.slice(from, i))
+      from = i + 1
+    }
+  }
+  if (s.length > from) out.push(s.slice(from))
+  return out
+}
+
+/** inset: as top/right/bottom/left (one to four words, each kept whole: add-on 0072-add141 §1, where a split at the
+ *  spaces inside calc(12px + env(…)) left a bracket open and Chrome 74 dropped every rule after it). */
+export function insetLonghands(value: string): Decl[] {
+  const p = splitWords(value.trim())
+  if (p.length < 1 || p.length > 4) return []
   const [t, r = t, b = t, l = r] = p
   return [
     { prop: 'top', value: t, important: false },

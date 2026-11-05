@@ -6,7 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
 import { describe, expect, it } from 'vitest'
-import { css74, GATE, parse, plainValue, print, reads74, rewriteSelector, UA74 } from '../../web/android-css74'
+import { css74, GATE, insetLonghands, parse, plainValue, print, reads74, rewriteSelector, splitWords, UA74 } from '../../web/android-css74'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const WEB = path.join(ROOT, 'web')
@@ -75,6 +75,68 @@ describe('android-css74.ts', () => {
     expect(css74('@media (width>=1px){.f{display:flex;gap:4px}}')).toBe('@media (width>=1px){.f{--gap74:1;display:flex;gap:4px}}')
     expect(css74('.a{color:red;gap:normal}')).toBe('.a{color:red;gap:normal}')
     expect(UA74.startsWith(GATE)).toBe(true)
+  })
+  // add-on 0072-add141 §1: an inset of calc(… env(…)) was cut at the spaces inside its brackets, which left one open in
+  // the Android build: Chrome 74 then dropped every rule after it.
+  it('splits a value into words at its top-level spaces only, whatever the depth of its brackets', () => {
+    expect(splitWords('auto 12px calc(12px + env(safe-area-inset-bottom))')).toEqual(['auto', '12px', 'calc(12px + env(safe-area-inset-bottom))'])
+    expect(splitWords('  0   calc(1px + max(2px, env(a, 3px)))  ')).toEqual(['0', 'calc(1px + max(2px, env(a, 3px)))'])
+    expect(splitWords('calc(var(--a) * (1 + 2)) 4px')).toEqual(['calc(var(--a) * (1 + 2))', '4px'])
+    expect(splitWords('url("a b.png") 0')).toEqual(['url("a b.png")', '0'])
+    expect(splitWords('0')).toEqual(['0'])
+    expect(splitWords('')).toEqual([])
+  })
+  it('writes inset by its four sides for one to four words, and nothing for a value that is not an inset', () => {
+    const sides = (v: string) => insetLonghands(v).map((d) => `${d.prop}:${d.value}`).join(';')
+    expect(sides('0')).toBe('top:0;right:0;bottom:0;left:0')
+    expect(sides('1px 2px')).toBe('top:1px;right:2px;bottom:1px;left:2px')
+    expect(sides('auto 12px calc(12px + env(safe-area-inset-bottom))')).toBe(
+      'top:auto;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));left:12px',
+    )
+    expect(sides('1px 2px 3px 4px')).toBe('top:1px;right:2px;bottom:3px;left:4px')
+    expect(sides('calc(1px + (2px * 3)) auto auto calc(var(--x) - env(a))')).toBe(
+      'top:calc(1px + (2px * 3));right:auto;bottom:auto;left:calc(var(--x) - env(a))',
+    )
+    expect(insetLonghands('1px 2px 3px 4px 5px')).toEqual([])
+    expect(insetLonghands('')).toEqual([])
+  })
+  it('an inset with nested brackets leaves every bracket closed, and the rules after it whole', () => {
+    const css = '.a{inset:auto 12px calc(12px + env(safe-area-inset-bottom))}.b{color:red}@media (width>=1px){.c{inset:max(0px,env(a)) 0 0}}.d{top:0}'
+    const out = css74(css)
+    expect(out).toBe(
+      '.a{top:auto;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));left:12px;inset:auto 12px calc(12px + env(safe-area-inset-bottom))}' +
+        '.b{color:red}@media (width>=1px){.c{top:0px;right:0;bottom:0;left:0;inset:max(0px,env(a)) 0 0}}.d{top:0}',
+    )
+    // the same rules come back out, with no bracket left open in any declaration
+    const rules = (nodes: ReturnType<typeof parse>): string[] => nodes.flatMap((n) => (n.kind === 'rule' ? [n.prelude] : n.kind === 'group' ? rules(n.children) : []))
+    expect(rules(parse(out))).toEqual(rules(parse(css)))
+    for (const decl of out.split(/[;{}]/)) expect((decl.match(/\(/g) ?? []).length, decl).toBe((decl.match(/\)/g) ?? []).length)
+    expect(css74('.a{inset:0!important}')).toBe('.a{top:0!important;right:0!important;bottom:0!important;left:0!important;inset:0!important}')
+  })
+  it('every style sheet of the app comes through the lowering with all its rules, and no declaration left open', () => {
+    const files: string[] = []
+    const walk = (d: string) => {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        if (e.isDirectory()) walk(path.join(d, e.name))
+        else if (e.name.endsWith('.css')) files.push(path.join(d, e.name))
+      }
+    }
+    walk(path.join(WEB, 'src'))
+    expect(files.length).toBeGreaterThan(10)
+    const rules = (nodes: ReturnType<typeof parse>): string[] =>
+      nodes.flatMap((n) => (n.kind === 'rule' ? [n.prelude.trim()] : n.kind === 'group' && n.prelude !== GATE ? rules(n.children) : []))
+    for (const f of files) {
+      const src = fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
+      const out = css74(src)
+      expect(rules(parse(out)), f).toEqual(rules(parse(src)))
+      for (const n of parse(out).flatMap(function flat(x): ReturnType<typeof parse> { return x.kind === 'group' ? x.children.flatMap(flat) : [x] })) {
+        if (n.kind !== 'rule') continue
+        for (const decl of n.body.split(';')) {
+          const v = decl.replace(/"[^"]*"|'[^']*'/g, '')
+          expect((v.match(/\(/g) ?? []).length, `${path.relative(WEB, f)}: «${decl.trim().slice(0, 80)}»`).toBe((v.match(/\)/g) ?? []).length)
+        }
+      }
+    }
   })
 })
 

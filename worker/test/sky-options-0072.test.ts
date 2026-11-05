@@ -513,6 +513,9 @@ describe('the sky’s style sheets in the Android build (WebView 74): nothing le
       if (f.endsWith('sky-top.css')) {
         expect(out).toMatch(/\.sky-temp\s*\{[^}]*right:\s*18px/)
         expect(out).toMatch(/\[dir=['"]?ltr['"]?\]\s*\.sky-temp\s*\{[^}]*left:\s*18px/)
+        // the card's inset shorthand, with its calc(… env(…)), comes out by its four sides whole (the shared lowering)
+        expect(out).toMatch(/\.sky-viewer \.sky-card\s*\{[^}]*top:auto;right:12px;bottom:calc\(12px \+ env\(safe-area-inset-bottom\)\);left:12px;inset:/)
+        expect(out).toMatch(/\.sky-viewer-head\s*\{[^}]*top:calc\(10px \+ env\(safe-area-inset-top\)\);right:16px;bottom:auto;left:16px;inset:/)
       }
     }
   })
