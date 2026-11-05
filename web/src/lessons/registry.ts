@@ -4,6 +4,10 @@
 // A lesson is in the app when its folder is: the prayer and wudu lessons are merged each on its own approval, and
 // the links between them appear only when both are here (hasLesson).
 import type { Lang } from '../../../shared/api'
+import { TAJWEED_META } from './tajweed/info'
+import { TAJWEED_LESSONS } from './tajweed-flag'
+
+declare const __TAJWEED_LESSONS__: boolean | undefined
 
 export type LessonMeta = {
   id: string
@@ -18,9 +22,16 @@ export type LessonPage = {
 }
 
 const metas = import.meta.glob<LessonMeta>('./*/meta.ts', { eager: true, import: 'META' })
-const pages = import.meta.glob<LessonPage>('./*/lesson-*.tsx')
+const pages: Record<string, () => Promise<LessonPage>> = {
+  ...import.meta.glob<LessonPage>('./*/lesson-*.tsx'),
+  // the tajweed lessons, unless their switch is off (add-ons 0072-add147 §4, 0072-add148; tajweed-flag.ts)
+  // (the build's literal written here, in the module of the import, so a build with them off has no chunk for them)
+  ...((typeof __TAJWEED_LESSONS__ === 'undefined' ? TAJWEED_LESSONS : __TAJWEED_LESSONS__) ? { './tajweed/lesson-tajweed.tsx': () => import('./tajweed/page-tajweed') } : {}),
+}
 
-export const LESSONS: Record<string, LessonMeta> = Object.fromEntries(Object.values(metas).map((m) => [m.id, m]))
+export const LESSONS: Record<string, LessonMeta> = Object.fromEntries(
+  [...Object.values(metas), ...(TAJWEED_LESSONS ? [TAJWEED_META] : [])].map((m) => [m.id, m]),
+)
 
 export const lessonPath = (id: string) => `/today/lesson/${id}`
 

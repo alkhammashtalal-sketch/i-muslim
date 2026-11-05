@@ -39,3 +39,6 @@ public/qul/*
 public/mushaf/
 # Search by root's data (add-on 0072-add144 §2): built from data/sources by scripts/ingest/roots-build.mjs before a build.
 public/roots/
+# The tajweed lessons' texts (add-on 0072-add147 §4): «تحفة الأطفال» from shamela.ws and the IslamHouse book list, built
+# from data/raw/tajweed by scripts/ingest/tajweed-build.mjs; full source texts stay out of the public repository (§7).
+public/tajweed/
