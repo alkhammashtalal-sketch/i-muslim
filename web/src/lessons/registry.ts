@@ -7,6 +7,8 @@ import type { Lang } from '../../../shared/api'
 import { TAJWEED_META } from './tajweed/info'
 import { TAJWEED_LESSONS } from './tajweed-flag'
 
+declare const __TAJWEED_LESSONS__: boolean | undefined
+
 export type LessonMeta = {
   id: string
   /** The starter path's step whose page offers this lesson (web/src/config/starter-path.json). */
@@ -23,7 +25,8 @@ const metas = import.meta.glob<LessonMeta>('./*/meta.ts', { eager: true, import:
 const pages: Record<string, () => Promise<LessonPage>> = {
   ...import.meta.glob<LessonPage>('./*/lesson-*.tsx'),
   // the tajweed lessons, unless their switch is off (add-ons 0072-add147 §4, 0072-add148; tajweed-flag.ts)
-  ...(TAJWEED_LESSONS ? { './tajweed/lesson-tajweed.tsx': () => import('./tajweed/page-tajweed') } : {}),
+  // (the build's literal written here, in the module of the import, so a build with them off has no chunk for them)
+  ...((typeof __TAJWEED_LESSONS__ === 'undefined' ? TAJWEED_LESSONS : __TAJWEED_LESSONS__) ? { './tajweed/lesson-tajweed.tsx': () => import('./tajweed/page-tajweed') } : {}),
 }
 
 export const LESSONS: Record<string, LessonMeta> = Object.fromEntries(

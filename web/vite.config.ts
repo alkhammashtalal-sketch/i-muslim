@@ -112,8 +112,9 @@ export default defineConfig(({ mode }) => {
       __APP_VERSION__: JSON.stringify(pkg.version),
       // Whether this build carries search by root's data (add-on 0072-add144 §2): its row in «المصادر والشكر» shows only then.
       __ROOTS_DATA__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/roots/roots.json'))),
-      // Whether the build carries the tajweed lessons' data (add-ons 0072-add147 §4, 0072-add148; src/lessons/tajweed-flag.ts).
-      __TAJWEED_DATA__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/tajweed/tuhfa.json'))),
+      // The tajweed lessons' switch (add-ons 0072-add147 §4, 0072-add148; src/lessons/tajweed-flag.ts): on unless
+      // VITE_TAJWEED_LESSONS=0, and only with their data in the build.
+      __TAJWEED_LESSONS__: JSON.stringify((env.VITE_TAJWEED_LESSONS ?? process.env.VITE_TAJWEED_LESSONS) !== '0' && fs.existsSync(path.resolve(here, 'public/tajweed/tuhfa.json'))),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {

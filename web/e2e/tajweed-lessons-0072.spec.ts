@@ -252,8 +252,8 @@ test('a 320 px phone: the lesson opens fast, each section fast, and the page sta
   }
   const after = await heap()
   const dom = await page.evaluate(() => document.querySelectorAll('*').length)
-  Object.assign(METRICS, { width: 320, server: 'vite dev (unbundled)', toLessonMs: toLesson, sectionMs: steps, sectionMsMax: Math.max(...steps), heapBeforeMB: before, heapAfterMB: after, heapGrowthMB: Math.round((after - before) * 10) / 10, domElements: dom })
-  // the budgets: on the unbundled dev server, the lesson within 5 s (its chunk and data on first open), a section
+  Object.assign(METRICS, { width: 320, server: process.env.BASE_URL, build: process.env.METRICS_BUILD ?? '', toLessonMs: toLesson, sectionMs: steps, sectionMsMax: Math.max(...steps), heapBeforeMB: before, heapAfterMB: after, heapGrowthMB: Math.round((after - before) * 10) / 10, domElements: dom })
+  // the budgets (loose enough for the unbundled dev server): the lesson within 5 s (its chunk and data on first open), a section
   // within 1 s, the heap's growth for the whole lesson under 15 MB, and a page of fewer than 3,000 elements
   expect(toLesson).toBeLessThan(5000)
   expect(Math.max(...steps)).toBeLessThan(1000)

@@ -8,5 +8,3 @@ declare const __API_BASE__: string
 declare const __APP_VERSION__: string
 // Whether the build carries public/roots/roots.json, search by root's data (add-on 0072-add144 §2; vite.config.ts).
 declare const __ROOTS_DATA__: boolean
-// Whether the build carries public/tajweed/tuhfa.json, the tajweed lessons' data (add-on 0072-add148; vite.config.ts).
-declare const __TAJWEED_DATA__: boolean
