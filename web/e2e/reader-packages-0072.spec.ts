@@ -9,7 +9,12 @@ import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/package
 test.skip(!fontsHere, 'needs web/public/qcf and the Complex materials (node scripts/qf/mushaf-assets.mjs)')
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS
-const shot = (page: Page, name: string) => (SHOTS ? page.screenshot({ path: `${SHOTS}/${name}-${page.viewportSize()!.width}.png` }) : Promise.resolve())
+// After the sheet's opening motion (≤ 200 ms), so the picture is the sheet at rest.
+const shot = async (page: Page, name: string) => {
+  if (!SHOTS) return
+  await page.waitForTimeout(400)
+  await page.screenshot({ path: `${SHOTS}/${name}-${page.viewportSize()!.width}.png` })
+}
 const sheet = (page: Page) => page.locator('dialog.sheet[open]')
 
 async function openSheet(page: Page, lang = 'ar') {
