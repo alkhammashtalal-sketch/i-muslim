@@ -9,8 +9,9 @@ import type { MushafStrings } from './strings'
 // The riwayat stay the Complex's own Unicode text and fonts (uthmani.ts), with no pages: «نص المصحف بلا صفحات».
 
 export type EditionKey = 'v4' | 'v2' | 'v1'
-/** What the reader shows in «صفحة»: a print's pages, or the Complex's text without pages (SuraView, as before). */
-export type ReaderEdition = EditionKey | 'text'
+/** What the reader shows in «صفحة»: a print's pages, the Indo-Pak mushaf's pages (indopak.ts, add147 §4), or the
+ *  Complex's text without pages (SuraView, as before). */
+export type ReaderEdition = EditionKey | 'indopak' | 'text'
 export type Edition = {
   key: EditionKey
   /** The folder of its page fonts under /qcf/. */
@@ -49,7 +50,7 @@ const clean = (p: Record<string, unknown>): Store => ({
   qcfText: p.qcfText === true,
   // «نص المصحف بلا صفحات» until a print is downloaded and chosen (Talal, 5 Nov 2026: the prints are optional downloads
   // and the basic reader is there at once).
-  edition: isEditionKey(p.edition) || p.edition === 'text' ? (p.edition as ReaderEdition) : 'text',
+  edition: isEditionKey(p.edition) || p.edition === 'text' || p.edition === 'indopak' ? (p.edition as ReaderEdition) : 'text',
   tajweed: p.tajweedMode === 'marifa' || p.tajweedMode === 'simple' ? p.tajweedMode : 'off',
   paper: PAPERS.includes(p.paper as Paper) ? (p.paper as Paper) : 'cream',
 })

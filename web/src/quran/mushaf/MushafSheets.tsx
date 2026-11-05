@@ -12,6 +12,9 @@ import { MUSHAF } from './strings'
 import { PKG } from './package-strings'
 import { ABOUT_HAFS, deletePrint, mb, packages, useBusyPackage, usePackage, type PkgError, type PkgView } from './packages'
 import { toBase64 } from './blob-store'
+import { deleteIndopak, indopak, INDOPAK, IP_BYTES, useIndopakBusy, useIndopakPackage, useIpPages } from './indopak'
+import { IP_STRINGS } from './indopak-strings'
+import { IndopakPage } from './IndopakPage'
 
 // The reader's sheets (add-on 0072-add129 §4–§6): «المصاحف» with each print as an optional package (Talal, 5 Nov
 // 2026: its size before it downloads, an online preview first, progress and stop, resume, delete, and a print chosen
@@ -59,20 +62,26 @@ const ERR: Record<PkgError, 'errIntegrity' | 'errNetwork' | 'errOffline' | 'errQ
   manifest: 'errManifest',
 }
 
+/** What a package row does: the three prints' (packages.ts), or the Indo-Pak mushaf's (indopak.ts). */
+type RowOps = { id: string; name: string; start: () => void; cancel: () => void; remove: () => Promise<void> }
+
 /** The package's state and its buttons: download (its size), progress and stop, resume, retry, delete. */
-function PackageRow({ e, v }: { e: Edition; v: PkgView }) {
+function PackageRow({ e, v, ops }: { e?: Edition; v: PkgView; ops?: RowOps }) {
   const { lang } = useI18n()
   const p = PKG[lang]
   const s = MUSHAF[lang]
-  const busy = useBusyPackage()
+  const busyKey = useBusyPackage()
+  const ipBusy = useIndopakBusy()
+  const busy = !!busyKey || ipBusy
+  const o: RowOps = ops ?? { id: e!.key, name: e!.name(s), start: () => void packages().download(e!.key), cancel: () => packages().cancel(), remove: () => deletePrint(e!.key) }
   const [asking, setAsking] = useState(false)
   const size = v.totalBytes ? mb(v.totalBytes, lang) : null
   const got = mb(v.bytes, lang)
   const del = asking ? (
     <span className="ms-confirm" role="group">
-      <span className="small">{fmt(p.deleteConfirm, { name: e.name(s) })}</span>
+      <span className="small">{fmt(p.deleteConfirm, { name: o.name })}</span>
       <span className="ms-acts">
-        <button type="button" className="btn btn-quiet" onClick={() => void deletePrint(e.key).then(() => setAsking(false))} data-testid={`delete-yes-${e.key}`}>
+        <button type="button" className="btn btn-quiet" onClick={() => void o.remove().then(() => setAsking(false))} data-testid={`delete-yes-${o.id}`}>
           {p.deleteIt}
         </button>
         <button type="button" className="btn btn-quiet" onClick={() => setAsking(false)}>
@@ -81,32 +90,32 @@ function PackageRow({ e, v }: { e: Edition; v: PkgView }) {
       </span>
     </span>
   ) : (
-    <button type="button" className="btn btn-quiet" onClick={() => setAsking(true)} data-testid={`delete-${e.key}`}>
+    <button type="button" className="btn btn-quiet" onClick={() => setAsking(true)} data-testid={`delete-${o.id}`}>
       {p.deleteIt}
     </button>
   )
   if (v.status === 'downloading')
     return (
-      <div className="ms-offline" data-testid={`pkg-${e.key}`} data-status="downloading">
-        <progress className="ms-progress" max={v.totalBytes ?? 1} value={v.bytes} aria-label={fmt(p.progressLabel, { name: e.name(s) })} />
+      <div className="ms-offline" data-testid={`pkg-${o.id}`} data-status="downloading">
+        <progress className="ms-progress" max={v.totalBytes ?? 1} value={v.bytes} aria-label={fmt(p.progressLabel, { name: o.name })} />
         <span className="small" role="status">
           {fmt(p.progress, { got, size: size ?? '' })}
         </span>
-        <button type="button" className="btn btn-quiet" onClick={() => packages().cancel()} data-testid={`cancel-${e.key}`}>
+        <button type="button" className="btn btn-quiet" onClick={o.cancel} data-testid={`cancel-${o.id}`}>
           {p.cancel}
         </button>
       </div>
     )
   if (v.status === 'ready')
     return (
-      <div className="ms-offline" data-testid={`pkg-${e.key}`} data-status="ready" data-words={v.words}>
+      <div className="ms-offline" data-testid={`pkg-${o.id}`} data-status="ready" data-words={v.words}>
         <span className="small">{v.words === 'synced' ? p.ready : v.words === 'syncing' ? p.syncing : v.words === 'failed' ? p.wordsFailed : p.readyOnline}</span>
         {del}
       </div>
     )
-  const start = () => void packages().download(e.key)
+  const start = o.start
   return (
-    <div className="ms-offline" data-testid={`pkg-${e.key}`} data-status={v.status} data-error={v.error ?? undefined}>
+    <div className="ms-offline" data-testid={`pkg-${o.id}`} data-status={v.status} data-error={v.error ?? undefined}>
       {v.error && (
         <span className="small ms-err" role="alert">
           {p[ERR[v.error]]}
@@ -114,12 +123,12 @@ function PackageRow({ e, v }: { e: Edition; v: PkgView }) {
       )}
       {v.status === 'partial' && !v.error && <span className="small">{fmt(p.partial, { got, size: size ?? '' })}</span>}
       {v.status === 'none' && !v.error ? (
-        <button type="button" className="btn" onClick={start} disabled={!!busy || !size} data-testid={`download-${e.key}`}>
+        <button type="button" className="btn" onClick={start} disabled={!!busy || !size} data-testid={`download-${o.id}`}>
           {fmt(p.download, { size: size ?? '' })}
         </button>
       ) : (
         <span className="ms-acts">
-          <button type="button" className="btn" onClick={start} disabled={!!busy} data-testid={`resume-${e.key}`}>
+          <button type="button" className="btn" onClick={start} disabled={!!busy} data-testid={`resume-${o.id}`}>
             {v.status === 'partial' && !v.error ? p.resume : p.retry}
           </button>
           {v.files > 0 && del}
@@ -184,6 +193,71 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
   )
 }
 
+/** The Indo-Pak mushaf's preview: its page 3 (no header), from the package or, online, from the app's server. */
+function IpPreview({ online: fromServer }: { online: boolean }) {
+  const [w, setW] = useState(320)
+  const prefs = useMushafPrefs()
+  const pg = useIpPages(true, fromServer)
+  return (
+    <div className="ms-preview" aria-hidden="true" data-testid="preview-indopak" data-state={pg === undefined ? 'loading' : pg ? 'ready' : 'none'} ref={(el) => {
+        if (el && el.clientWidth && el.clientWidth !== w) setW(el.clientWidth)
+      }} style={{ height: PREVIEW_H }}>
+      {pg && (
+        <IndopakPage page={IP_PREVIEW_PAGE} lines={pg.data.pages[IP_PREVIEW_PAGE - 1]} index={pg.index} width={w} height={Math.round(w * 1.55)} head={false} suraName={() => ''} juzName={() => ''} paper={prefs.paper === 'night' ? 'night' : 'white'} onAyah={() => undefined} onPaper={() => undefined} />
+      )}
+    </div>
+  )
+}
+const IP_PREVIEW_PAGE = 3
+
+/** The Indo-Pak mushaf (add-on 0072-add147 §4): the Complex's «حفص نستعليق» on QUL's 15-line pages, an optional
+ *  package like the prints, with Talal's line under its name (add122 §1). */
+function IndopakCard({ chosen, onChoose }: { chosen: boolean; onChoose: () => void }) {
+  const { lang } = useI18n()
+  const s = MUSHAF[lang]
+  const p = PKG[lang]
+  const ip = IP_STRINGS[lang]
+  const v = useIndopakPackage()
+  const [preview, setPreview] = useState(false)
+  const downloaded = v.status === 'ready'
+  const ops = { id: INDOPAK, name: ip.name, start: () => void indopak().download(), cancel: () => indopak().cancel(), remove: () => deleteIndopak() }
+  return (
+    <div className="ms-print" aria-current={chosen} data-testid="print-indopak">
+      <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded} aria-pressed={chosen} aria-label={fmt(s.choose, { name: ip.name })}>
+        <span className="ms-t">{ip.name}</span>
+        <span className="ms-s" data-testid="indopak-line">
+          {ip.line}
+          {` · ${fmt(p.size, { size: mb(IP_BYTES, lang) })}`}
+        </span>
+        <span className="ms-radio" aria-hidden="true">
+          <i />
+        </span>
+      </button>
+      {downloaded ? (
+        <IpPreview online={false} />
+      ) : preview ? (
+        online() ? (
+          <>
+            <IpPreview online />
+            <p className="small ms-note">{p.previewNote}</p>
+          </>
+        ) : (
+          <p className="small">{p.previewOffline}</p>
+        )
+      ) : null}
+      <p className="small ms-note">{ip.layout}</p>
+      {!downloaded && (
+        <div className="ms-acts">
+          <button type="button" className="btn btn-quiet" aria-expanded={preview} onClick={() => setPreview((x) => !x)} data-testid="preview-btn-indopak">
+            {preview ? p.previewHide : p.preview}
+          </button>
+        </div>
+      )}
+      <PackageRow v={v} ops={ops} />
+    </div>
+  )
+}
+
 /** A print this device can draw (the 1439 print only with colour fonts: colour-fonts.ts); else nothing at all. */
 function OfferedPrint(props: Parameters<typeof PrintCard>[0]) {
   return useEditionOffered(props.e) ? <PrintCard {...props} /> : null
@@ -215,6 +289,10 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen
               onChosen?.()
             }} />
         ))}
+        <IndopakCard chosen={prefs.edition === INDOPAK} onChoose={() => {
+            setEdition(INDOPAK)
+            onChosen?.()
+          }} />
         <button type="button" className="ms-row" aria-pressed={textHafs} onClick={() => toText('hafs')} data-testid="text-mode">
           <span className="ms-t">{s.textMode}</span>
           <span className="ms-s">{s.textModeNote}</span>

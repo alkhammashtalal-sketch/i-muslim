@@ -1,0 +1,15 @@
+{
+ "about": "The Indo-Pak mushaf package's files, by path under the app's server, bytes and full SHA-256 (scripts/ingest/indopak-build.mjs). Checked before a file is kept and again when it is used.",
+ "pages": 610,
+ "ayat": 6236,
+ "font": {
+  "path": "mushaf/indopak/HafsNastaleeq-Ver10.otf",
+  "bytes": 254020,
+  "sha256": "166b6dd86d76832ccef684a42ec6b0645ad6cc9b78f6041772ea3412138d2a69"
+ },
+ "data": {
+  "path": "mushaf/indopak/pages.json",
+  "bytes": 2392437,
+  "sha256": "c8bc6d8f6c78af1c7361f64d5810be893f1288a86cf42296af1e6fcb2203c95e"
+ }
+}

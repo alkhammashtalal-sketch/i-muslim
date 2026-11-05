@@ -28,6 +28,7 @@ import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { WORD } from './word-strings'
 import { getMushafPrefs, useMushafPrefs } from './mushaf/editions'
 import { knownReady } from './mushaf/pages'
+import { indopak } from './mushaf/indopak'
 import { mushafPagePath, navigate } from './route'
 import { pageOf } from '../v2/reading/meta'
 import { useTranslit } from './mushaf/translit'
@@ -211,7 +212,7 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
     savePrefs({ mode: m })
     // «صفحة» with a print chosen that can be drawn here: the new reader's page (add-on 0072-add129), at this ayah.
     const ed = getMushafPrefs().edition
-    if (m === 'mushaf' && ed !== 'text' && knownReady(ed)) navigate(mushafPagePath(pageOf(sura, selected ?? scrollTo ?? 1)))
+    if (m === 'mushaf' && ed !== 'text' && (ed === 'indopak' ? indopak().view().status === 'ready' : knownReady(ed))) navigate(mushafPagePath(pageOf(sura, selected ?? scrollTo ?? 1)))
   }
   // Transliteration under each ayah in «آية» (add-on 0072-add130 §1.2): Quran Foundation's line through our server,
   // shown as it comes, off by default.
