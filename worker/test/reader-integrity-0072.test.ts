@@ -123,17 +123,19 @@ describe('a page font is used only when its bytes match (font-verify.ts)', () =>
     expect(src).toContain("import('./font-sha256/v4.json')")
     expect(src).not.toMatch(/fetch\([^)]*font-sha256/)
   })
-  it('the reader, the old page view and «بلا إنترنت» all go through the check; no page font by URL', () => {
+  it('the reader, the text view\'s 1422 glyphs and the packages all go through the check; no page font by URL', () => {
     const pages = read('web/src/quran/mushaf/pages.ts')
-    expect(pages).toContain('verifiedFontBytes(font, page, fontUrl(font, page))')
-    expect(pages).not.toMatch(/fontUrl\(font, page\)\), 'woff2'/)
+    // A package's copy is checked again when read (packages.ts fontBytes), the CDN's when fetched.
+    expect(pages).toContain('verifiedFontBytes(font, page, cdnFontUrl(font, page))')
+    expect(pages).toContain('p.fontBytes(font as PrintKey, page)')
+    expect(pages).not.toMatch(/url\(\$\{|format\('woff2'\)|format\('truetype'\)/)
     const qcf = read('web/src/quran/qcf.ts')
-    expect(qcf).toContain("verifiedFontBytes('v2', page, `/qcf/v2/p${page}.woff2`)")
+    expect(qcf).toContain("loadPageFont('v2', page)")
     expect(qcf).not.toContain('url(/qcf/v2/p')
-    const off = read('web/src/quran/mushaf/offline.ts')
-    expect(off).toContain('checkFontBytes(e.font, p, await r.arrayBuffer())')
-    expect(off).toContain('checkFontBytes(e.font, p, await kept.arrayBuffer()')
-    expect(off).not.toContain('await c.put(url, r)')
+    const pkg = read('web/src/quran/mushaf/packages.ts')
+    expect(pkg).toContain('checkFontBytes(key, it.page, b)')
+    expect(pkg).toContain('const ok = await checkFontBytes(key, page, b)')
+    expect(fs.existsSync(path.join(ROOT, 'web/src/quran/mushaf/offline.ts'))).toBe(false)
   })
 })
 

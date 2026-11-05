@@ -1,33 +1,41 @@
 import { useEffect, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
-import { fmt, numFmt } from '../format'
+import { fmt } from '../format'
 import { navigate, quranPath } from '../route'
 import { MUSHAFS, setMushaf, useMushafKey, type MushafKey } from '../uthmani'
 import { PAGES } from '../../v2/reading/meta'
-import { EDITIONS, PAPERS, SIMPLE_KEY, SIMPLE_NIGHT, setEdition, setPaper, setTajweedMode, useMushafPrefs, type Edition, type Paper, type TajweedMode } from './editions'
+import { EDITIONS, PAPERS, SIMPLE_KEY, SIMPLE_NIGHT, setEdition, setPaper, setQcfText, setTajweedMode, useMushafPrefs, type Edition, type Paper, type TajweedMode } from './editions'
 import { MushafPage } from './MushafPage'
-import { useEditionReady } from './pages'
-import { MORE, MUSHAF } from './strings'
-import { countKept, deleteEdition, downloadEdition, mb, stopDownload, useEditionBytes, useOffline } from './offline'
+import { useEditionOffered, useEditionReady } from './pages'
+import { MUSHAF } from './strings'
+import { PKG } from './package-strings'
+import { ABOUT_HAFS, deletePrint, mb, packages, useBusyPackage, usePackage, type PkgError, type PkgView } from './packages'
+import { toBase64 } from './blob-store'
 
-// The reader's sheets (add-on 0072-add129 §4–§6): «المصاحف» with a real preview of each print, «عن المصحف» (the
-// Complex's own pages as images, add127 §2), «التجويد» with its two colourings and key, and the paper colour. Their
-// layout follows «وحي»'s order; the colours and type are «مسلم»'s («سماء» tokens).
+// The reader's sheets (add-on 0072-add129 §4–§6): «المصاحف» with each print as an optional package (Talal, 5 Nov
+// 2026: its size before it downloads, an online preview first, progress and stop, resume, delete, and a print chosen
+// only once it is on the device whole), «عن المصحف» (the Complex's own pages as images, add127 §2; the 1439 print's in
+// its package), «التجويد» with its two colourings and key, and the paper colour. Their layout follows «وحي»'s order;
+// the colours and type are «مسلم»'s («سماء» tokens).
 
+/** A downloaded print's card shows page 50 (with its header); the online preview page 51 (no header, so nothing of
+ *  the 1439 package is needed before it is downloaded: two page fonts and two pages' words, about 0.1 MB). */
 const PREVIEW_PAGE = 50
+const ONLINE_PREVIEW_PAGE = 51
 const PREVIEW_H = 150
+const online = () => typeof navigator === 'undefined' || navigator.onLine !== false
 
-function Preview({ e }: { e: Edition }) {
+function Preview({ e, page }: { e: Edition; page: number }) {
   const [w, setW] = useState(320)
   const prefs = useMushafPrefs()
   return (
-    <div className="ms-preview" aria-hidden="true" ref={(el) => {
+    <div className="ms-preview" aria-hidden="true" data-testid={`preview-${e.key}`} ref={(el) => {
         if (el && el.clientWidth && el.clientWidth !== w) setW(el.clientWidth)
       }} style={{ height: PREVIEW_H }}>
       <MushafPage
         e={e}
-        page={PREVIEW_PAGE}
+        page={page}
         width={w}
         height={Math.round(w * 1.55)}
         head={false}
@@ -42,51 +50,80 @@ function Preview({ e }: { e: Edition }) {
   )
 }
 
-function OfflineRow({ e }: { e: Edition }) {
+const ERR: Record<PkgError, 'errIntegrity' | 'errNetwork' | 'errOffline' | 'errQuota' | 'errStorage' | 'errManifest'> = {
+  integrity: 'errIntegrity',
+  network: 'errNetwork',
+  offline: 'errOffline',
+  quota: 'errQuota',
+  storage: 'errStorage',
+  manifest: 'errManifest',
+}
+
+/** The package's state and its buttons: download (its size), progress and stop, resume, retry, delete. */
+function PackageRow({ e, v }: { e: Edition; v: PkgView }) {
   const { lang } = useI18n()
-  const m = MORE[lang]
+  const p = PKG[lang]
   const s = MUSHAF[lang]
-  const bytes = useEditionBytes(e.key)
-  const off = useOffline()
+  const busy = useBusyPackage()
   const [asking, setAsking] = useState(false)
-  useEffect(() => {
-    void countKept(e)
-  }, [e])
-  const have = off.have[e.key] ?? 0
-  const job = off.job?.edition === e.key ? off.job : null
-  const num = numFmt(lang)
-  if (bytes === null) return null
-  return (
-    <div className="ms-offline">
-      {job ? (
-        <>
-          <span className="small" role="status">
-            {fmt(m.downloading, { n: num(job.done) })}
-          </span>
-          <button type="button" className="btn btn-quiet" onClick={stopDownload}>
-            {s.pause}
-          </button>
-        </>
-      ) : have >= 604 ? (
-        <>
-          <span className="small">{m.onDevice}</span>
-          {asking ? (
-            <span className="ms-confirm">
-              <span className="small">{fmt(m.deleteConfirm, { name: e.name(s) })}</span>
-              <button type="button" className="btn btn-quiet" onClick={() => void deleteEdition(e).then(() => setAsking(false))}>
-                {m.deleteIt}
-              </button>
-            </span>
-          ) : (
-            <button type="button" className="btn btn-quiet" onClick={() => setAsking(true)}>
-              {m.deleteIt}
-            </button>
-          )}
-        </>
-      ) : (
-        <button type="button" className="btn btn-quiet" onClick={() => void downloadEdition(e)} disabled={!!off.job} data-testid={`download-${e.key}`}>
-          {m.offline} · {fmt(m.download, { size: mb(bytes, lang) })}
+  const size = v.totalBytes ? mb(v.totalBytes, lang) : null
+  const got = mb(v.bytes, lang)
+  const del = asking ? (
+    <span className="ms-confirm" role="group">
+      <span className="small">{fmt(p.deleteConfirm, { name: e.name(s) })}</span>
+      <span className="ms-acts">
+        <button type="button" className="btn btn-quiet" onClick={() => void deletePrint(e.key).then(() => setAsking(false))} data-testid={`delete-yes-${e.key}`}>
+          {p.deleteIt}
         </button>
+        <button type="button" className="btn btn-quiet" onClick={() => setAsking(false)}>
+          {p.keep}
+        </button>
+      </span>
+    </span>
+  ) : (
+    <button type="button" className="btn btn-quiet" onClick={() => setAsking(true)} data-testid={`delete-${e.key}`}>
+      {p.deleteIt}
+    </button>
+  )
+  if (v.status === 'downloading')
+    return (
+      <div className="ms-offline" data-testid={`pkg-${e.key}`} data-status="downloading">
+        <progress className="ms-progress" max={v.totalBytes ?? 1} value={v.bytes} aria-label={fmt(p.progressLabel, { name: e.name(s) })} />
+        <span className="small" role="status">
+          {fmt(p.progress, { got, size: size ?? '' })}
+        </span>
+        <button type="button" className="btn btn-quiet" onClick={() => packages().cancel()} data-testid={`cancel-${e.key}`}>
+          {p.cancel}
+        </button>
+      </div>
+    )
+  if (v.status === 'ready')
+    return (
+      <div className="ms-offline" data-testid={`pkg-${e.key}`} data-status="ready" data-words={v.words}>
+        <span className="small">{v.words === 'synced' ? p.ready : v.words === 'syncing' ? p.syncing : v.words === 'failed' ? p.wordsFailed : p.readyOnline}</span>
+        {del}
+      </div>
+    )
+  const start = () => void packages().download(e.key)
+  return (
+    <div className="ms-offline" data-testid={`pkg-${e.key}`} data-status={v.status} data-error={v.error ?? undefined}>
+      {v.error && (
+        <span className="small ms-err" role="alert">
+          {p[ERR[v.error]]}
+        </span>
+      )}
+      {v.status === 'partial' && !v.error && <span className="small">{fmt(p.partial, { got, size: size ?? '' })}</span>}
+      {v.status === 'none' && !v.error ? (
+        <button type="button" className="btn" onClick={start} disabled={!!busy || !size} data-testid={`download-${e.key}`}>
+          {fmt(p.download, { size: size ?? '' })}
+        </button>
+      ) : (
+        <span className="ms-acts">
+          <button type="button" className="btn" onClick={start} disabled={!!busy} data-testid={`resume-${e.key}`}>
+            {v.status === 'partial' && !v.error ? p.resume : p.retry}
+          </button>
+          {v.files > 0 && del}
+        </span>
       )}
     </div>
   )
@@ -95,38 +132,68 @@ function OfflineRow({ e }: { e: Edition }) {
 function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; chosen: boolean; onAbout: () => void; onTajweed: () => void; onChoose: () => void }) {
   const { lang } = useI18n()
   const s = MUSHAF[lang]
+  const p = PKG[lang]
+  const v = usePackage(e.key)
   const ready = useEditionReady(e)
+  const [preview, setPreview] = useState(false)
+  const downloaded = v.status === 'ready'
   return (
     <div className="ms-print" aria-current={chosen} data-testid={`print-${e.key}`}>
-      <button type="button" className="ms-pick" onClick={onChoose} disabled={ready === false} aria-pressed={chosen} aria-label={fmt(s.choose, { name: e.name(s) })}>
+      <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded || ready === false} aria-pressed={chosen} aria-label={fmt(s.choose, { name: e.name(s) })}>
         <span className="ms-t">{e.name(s)}</span>
-        <span className="ms-s">{s.riwayaHafs}</span>
+        <span className="ms-s">
+          {s.riwayaHafs}
+          {v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}
+        </span>
         <span className="ms-radio" aria-hidden="true">
           <i />
         </span>
       </button>
-      {ready ? <Preview e={e} /> : ready === false ? <p className="small">{s.noPages}</p> : null}
-      {e.header === 'name' && ready && <p className="small ms-note">{s.headerNote}</p>}
+      {downloaded ? (
+        ready ? <Preview e={e} page={PREVIEW_PAGE} /> : ready === false ? <p className="small">{s.noPages}</p> : null
+      ) : preview ? (
+        online() ? (
+          <>
+            <Preview e={e} page={ONLINE_PREVIEW_PAGE} />
+            <p className="small ms-note">{p.previewNote}</p>
+          </>
+        ) : (
+          <p className="small">{p.previewOffline}</p>
+        )
+      ) : null}
+      {e.header === 'name' && (downloaded || preview) && <p className="small ms-note">{s.headerNote}</p>}
       <div className="ms-acts">
-        {e.about && (
+        {!downloaded && (
+          <button type="button" className="btn btn-quiet" aria-expanded={preview} onClick={() => setPreview((x) => !x)} data-testid={`preview-btn-${e.key}`}>
+            {preview ? p.previewHide : p.preview}
+          </button>
+        )}
+        {e.about && downloaded && (
           <button type="button" className="btn btn-quiet" onClick={onAbout}>
             {s.aboutMushaf}
           </button>
         )}
-        {e.tajweed && (
+        {e.tajweed && downloaded && (
           <button type="button" className="btn btn-quiet" onClick={onTajweed}>
             {s.tajweed}
           </button>
         )}
       </div>
-      {ready && <OfflineRow e={e} />}
+      <PackageRow e={e} v={v} />
     </div>
   )
 }
 
-export function MasahifSheet({ open, onClose, onAbout, onTajweed, page }: { open: boolean; onClose: () => void; onAbout: (key: string) => void; onTajweed: () => void; page: number }) {
+/** A print this device can draw (the 1439 print only with colour fonts: colour-fonts.ts); else nothing at all. */
+function OfferedPrint(props: Parameters<typeof PrintCard>[0]) {
+  return useEditionOffered(props.e) ? <PrintCard {...props} /> : null
+}
+
+/** `onChosen`: after a downloaded print is chosen (the text view opens its page). */
+export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen }: { open: boolean; onClose: () => void; onAbout: (key: string) => void; onTajweed: () => void; page: number; onChosen?: () => void }) {
   const { lang } = useI18n()
   const s = MUSHAF[lang]
+  const p = PKG[lang]
   const prefs = useMushafPrefs()
   const riwaya = useMushafKey()
   const ar = lang === 'ar' || lang === 'ur'
@@ -137,16 +204,29 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page }: { open
     const [sura, aya] = PAGES[page - 1] ?? [1, 1]
     navigate(quranPath(sura, key === 'hafs' ? aya : undefined))
   }
+  const textHafs = prefs.edition === 'text' && riwaya === 'hafs'
   return (
     <Sheet open={open} onClose={onClose} title={s.masahif}>
       <div className="ms-list">
+        <p className="small ms-note">{p.sizeNote}</p>
         {EDITIONS.map((e) => (
-          <PrintCard key={e.key} e={e} chosen={prefs.edition === e.key} onAbout={() => onAbout(e.about ?? 'hafs')} onTajweed={onTajweed} onChoose={() => setEdition(e.key)} />
+          <OfferedPrint key={e.key} e={e} chosen={prefs.edition === e.key} onAbout={() => onAbout(e.about ?? 'hafs')} onTajweed={onTajweed} onChoose={() => {
+              setEdition(e.key)
+              onChosen?.()
+            }} />
         ))}
-        <button type="button" className="ms-row" aria-pressed={prefs.edition === 'text' && riwaya === 'hafs'} onClick={() => toText('hafs')}>
+        <button type="button" className="ms-row" aria-pressed={textHafs} onClick={() => toText('hafs')} data-testid="text-mode">
           <span className="ms-t">{s.textMode}</span>
           <span className="ms-s">{s.textModeNote}</span>
         </button>
+        {/* An additional choice for the text view (Talal, 5 Nov 2026): the same text, in the 1422 print's glyphs. */}
+        <label className="switch-row ms-qcf">
+          <input type="checkbox" checked={prefs.qcfText} onChange={(ev) => setQcfText(ev.target.checked)} data-testid="qcf-text" />
+          <span>
+            <span className="ms-t">{p.qcfText}</span>
+            <span className="ms-s">{p.qcfTextNote}</span>
+          </span>
+        </label>
         <h3 className="ms-h">{s.otherRiwayat}</h3>
         {MUSHAFS.filter((m) => m.key !== 'hafs').map((m) => (
           <div key={m.key} className="ms-row-wrap">
@@ -174,6 +254,22 @@ const getAbout = () =>
     () => null,
   ))
 
+/** The 1439 print's «هذا المصحف الكريم» pages from its package: undefined while reading, [] when not here. */
+function useHafsAbout(on: boolean): { src: string; pdfPage: number }[] | undefined {
+  const [v, setV] = useState<{ src: string; pdfPage: number }[] | undefined>(undefined)
+  useEffect(() => {
+    if (!on) return
+    let alive = true
+    void Promise.all(ABOUT_HAFS.pages.map((x) => packages().extraBytes('v4', x.path).then((b) => (b ? { src: `data:image/jpeg;base64,${toBase64(b)}`, pdfPage: x.pdfPage } : null)))).then(
+      (r) => alive && setV(r.every(Boolean) ? (r as { src: string; pdfPage: number }[]) : []),
+    )
+    return () => {
+      alive = false
+    }
+  }, [on])
+  return v
+}
+
 /** «عن المصحف»: the Complex's «هذا المصحف الكريم» pages of the print, as images, unchanged (add127 §2). */
 export function AboutSheet({ open, onClose, about = 'hafs', title }: { open: boolean; onClose: () => void; about?: string; title?: string }) {
   const { lang } = useI18n()
@@ -182,20 +278,23 @@ export function AboutSheet({ open, onClose, about = 'hafs', title }: { open: boo
   useEffect(() => {
     if (open) void getAbout().then(setIdx)
   }, [open])
-  const pages = idx?.[about]?.pages ?? []
+  // The 1439 print's pages travel in its package (Talal, 5 Nov 2026), read from this device as data: URLs.
+  const hafs = useHafsAbout(open && about === 'hafs')
+  const pages = about === 'hafs' ? (hafs ?? []).map((h) => ({ file: h.src, pdfPage: h.pdfPage })) : (idx?.[about]?.pages ?? [])
+  const pdf = about === 'hafs' ? ABOUT_HAFS.pdf : idx?.[about]?.pdf
   const name = title ?? (about === 'hafs' ? s.print1439 : (MUSHAFS.find((m) => m.key === about)?.riwaya[lang === 'ar' || lang === 'ur' ? 'ar' : 'latn'] ?? ''))
   return (
     <Sheet open={open} onClose={onClose} title={s.aboutMushaf}>
       <p className="ms-t">{name}</p>
-      {idx === undefined ? null : pages.length ? (
+      {(about === 'hafs' ? hafs === undefined : idx === undefined) ? null : pages.length ? (
         <>
           {pages.map((p, i) => (
-            <figure key={p.file} className="ms-about">
-              <img src={`/mushaf/about/${p.file}`} alt={i === 0 ? `${s.aboutMushaf}، ${name}` : ''} loading="lazy" />
+            <figure key={p.pdfPage} className="ms-about">
+              <img src={about === 'hafs' ? p.file : `/mushaf/about/${p.file}`} alt={i === 0 ? `${s.aboutMushaf}، ${name}` : ''} loading="lazy" />
             </figure>
           ))}
           <p className="small">
-            {s.aboutSource} ({idx![about].pdf}، {pages.map((p) => p.pdfPage).join('–').replace(/–.*–/, '–')})
+            {s.aboutSource} ({pdf}، {pages.map((p) => p.pdfPage).join('–').replace(/–.*–/, '–')})
           </p>
         </>
       ) : (

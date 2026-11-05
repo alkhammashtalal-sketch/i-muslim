@@ -314,7 +314,7 @@ describe('the QCF page check: letter for letter with the Complex', () => {
 })
 
 describe('the app side', () => {
-  it('the app never calls Quran Foundation, and no key in web/src', () => {
+  it('the app never calls Quran Foundation\'s API, no key in web/src, and their font CDN only from mushaf/cdn.ts (Talal, 5 Nov 2026)', () => {
     const files: string[] = []
     const walk = (d: string) => {
       for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
@@ -326,18 +326,21 @@ describe('the app side', () => {
     walk('web/src')
     for (const f of files) {
       const s = read(f)
-      expect(s, f).not.toMatch(/apis(-prelive)?\.quran\.foundation|oauth2\.quran\.foundation|verses\.quran\.foundation|QF_CLIENT/)
+      expect(s, f).not.toMatch(/apis(-prelive)?\.quran\.foundation|oauth2\.quran\.foundation|QF_CLIENT/)
+      if (f !== 'web/src/quran/mushaf/cdn.ts') expect(s, f).not.toMatch(/verses\.quran\.foundation/)
     }
   })
   it('the CSP lets the QF audio host play and download, the same on the static files and the API', () => {
-    expect(read('web/public/_headers')).toContain("media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com; connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com;")
+    expect(read('web/public/_headers')).toContain("media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com; connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation;")
     for (const o of (config as ExtrasConfig).audioOrigins) expect(read('worker/src/security.ts')).toContain(o)
   })
-  it('the QCF fonts are out of git, out of the precache, and in the phone apps only with QCF_IN_APP=1', () => {
+  it('the QCF fonts are out of git, out of the precache, and out of every build (Talal, 5 Nov 2026: optional downloads)', () => {
     expect(read('web/.gitignore')).toMatch(/^public\/qcf\/$/m)
     const vite = read('web/vite.config.ts')
     expect(vite).toContain("globIgnores: ['**/qcf/**'")
-    expect(vite).toContain("if (process.env.QCF_IN_APP !== '1') fs.rmSync(path.resolve(here, 'dist/qcf')")
+    expect(vite).toContain("fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })")
+    expect(vite).toContain('noPageFonts,')
+    expect(vite).not.toContain('QCF_IN_APP')
   })
   it('the sources page shows Quran Foundation\'s row only while the extras are on', () => {
     const src = JSON.parse(read('data/sources.json')) as { sources: { id: string; flag?: string; site?: string }[] }

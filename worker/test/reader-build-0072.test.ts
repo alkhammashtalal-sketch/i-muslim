@@ -127,13 +127,13 @@ describe('the letter-for-letter match, after the one approved unification (add12
 })
 
 describe('the prints and their palettes (add129 §1, §5)', () => {
-  it('three prints, 1439 first (the default), only 1439 coloured; V4 takes V2\'s codes', () => {
+  it('three prints, 1439 first, only 1439 coloured; V4 takes V2\'s codes; the text view until a print is downloaded and chosen', () => {
     expect(EDITIONS.map((e) => [e.key, e.codes, e.tajweed, e.header])).toEqual([
       ['v4', 'v2', true, 'nashr'],
       ['v2', 'v2', false, 'name'],
       ['v1', 'v1', false, 'name'],
     ])
-    expect(getMushafPrefs()).toEqual({ edition: 'v4', tajweed: 'off', paper: 'cream' })
+    expect(getMushafPrefs()).toEqual({ edition: 'text', tajweed: 'off', paper: 'cream', qcfText: false })
   })
   it('the palettes are the font\'s own: 3/4/5 plain and 0/1/2 coloured by paper; the simplified overrides only', () => {
     expect(v4Palette('off', 'cream')).toEqual({ base: 3 })
@@ -165,7 +165,7 @@ describe('the prints and their palettes (add129 §1, §5)', () => {
     const saved = JSON.parse(localStorage.getItem('imuslim.reader.v1')!)
     expect(saved).toMatchObject({ edition: 'v1', tajweedMode: 'simple', paper: 'night' })
     reloadMushafPrefs()
-    expect(getMushafPrefs()).toEqual({ edition: 'v1', tajweed: 'simple', paper: 'night' })
+    expect(getMushafPrefs()).toEqual({ edition: 'v1', tajweed: 'simple', paper: 'night', qcfText: false })
     setEdition('v4')
     setTajweedMode('off')
     setPaper('cream')
@@ -271,6 +271,8 @@ describe('what the build carries', () => {
   it('nothing of ours is drawn on the page: no frame, ornament or header of our own', () => {
     const src = read('web/src/quran/mushaf/MushafPage.tsx')
     expect(src).not.toMatch(/SuraHead|Ornaments'.*SuraHead|<svg/)
-    expect(src).toContain('NASHR_FRAME')
+    // The 1439 header is the Complex's own frame, now read from the 1439 package (Talal, 5 Nov 2026).
+    expect(src).toContain('useFrameUrl(e.header === \'nashr\')')
+    expect(read('web/src/quran/mushaf/pages.ts')).toContain("extraBytes('v4', FRAME_PATH)")
   })
 })

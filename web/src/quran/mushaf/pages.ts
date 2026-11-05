@@ -1,91 +1,100 @@
 import { useEffect, useState } from 'react'
-import { api, API_BASE } from '../../api/base'
-import { QCF_IN_BUILD } from '../qcf'
+import { api } from '../../api/base'
 import { checkPrintPage, type QcfWord } from '../qcf-match'
-import { getQfExtras } from '../qf-extras'
 import { loadMushaf } from '../uthmani'
-import { verifiedFontBytes } from './font-verify'
+import { verifiedFontBytes, fromHex, sameDigest, sha256 } from './font-verify'
 import { type Edition, type EditionKey } from './editions'
+import { cdnFontUrl, CDN_NAMES } from './cdn'
+import { colourFontsHere, knownColourFonts } from './colour-fonts'
+import { FRAME_PATH, NAMES_PATH, packages, QBSML_PATH, extrasOf, type PrintKey } from './packages'
+import { toBase64 } from './blob-store'
 
 // A print's page (add-on 0072-add129 §1, §7): its words and glyph codes from our server (GET /api/qf/page/:n, and ?v=1
-// for the 1405 print; Quran Foundation's content, never bundled, kept no longer than six days: CLAUDE.md §2 «ك»), in
-// the print's own page font. A page is drawn only when every word on it matches the King Fahd Complex's own Uthmanic
-// word at the same place, letter for letter (qcf-match.ts, add65 §4); otherwise the page shows the Complex's text of
-// its ayat in the Complex's font (MushafPage's fallback). Nothing here writes or changes a word.
+// for the 1405 print; Quran Foundation's content, never bundled, kept no longer than six days: CLAUDE.md §2 «ك»), or
+// from the downloaded package's Content Sync copy (packages.ts), in the print's own page font. A page is drawn only
+// when every word on it matches the King Fahd Complex's own Uthmanic word at the same place, letter for letter
+// (qcf-match.ts, add65 §4); otherwise the page shows the Complex's text of its ayat in the Complex's font (MushafPage's
+// fallback). Nothing here writes or changes a word.
+//
+// The page fonts (Talal, 5 Nov 2026): none in the app. A downloaded print's fonts come from its package on this device;
+// the online preview (and «نص المصحف بلا صفحات» in the 1422 glyphs) loads a page's font from Quran Foundation's
+// documented CDN (cdn.ts), checked by its SHA-256 like every other.
 
-/** Where the page fonts are: inside this build (the web app), or on our server for a build without them (the phone
- *  apps, whose bundle leaves them out unless QCF_IN_APP=1: vite.config.ts). */
-export const fontOrigin = () => (QCF_IN_BUILD ? '' : API_BASE)
-export const fontUrl = (font: EditionKey, page: number) => `${fontOrigin()}/qcf/${font}/p${page}.woff2`
 export const familyOf = (font: EditionKey, page: number) => `QCF ${font} p${page}`
 /** QF's surah-name font (documented with the page fonts): «001 surah» draws al-Fatiha's name as one glyph. */
 export const NAMES_FAMILY = 'QCF surah names'
-/** The Complex's program's surah-name font and the 1439 header frame (scripts/qf/mushaf-assets.mjs). */
+/** The Complex's program's surah-name font and the 1439 header frame (in the 1439 package). */
 export const QBSML_FAMILY = 'QCF4 QBSML'
-export const NASHR_FRAME = '/mushaf/nashr/hafs-souraframe.png'
 /** QCF4_QBSML: U+F100 + (sura − 1) is the Hafs head name (read by the design from the font, v-wahy README). */
 export const qbsmlName = (sura: number) => String.fromCodePoint(0xf100 + sura - 1)
 
-type FontIndex = { pages: number; bytes: number }
-const indexes = new Map<EditionKey, Promise<FontIndex | null>>()
-/** The print's font index (its 604 files and their bytes), or null when its fonts are not here. */
-export function fontIndex(font: EditionKey): Promise<FontIndex | null> {
-  let p = indexes.get(font)
-  if (!p) {
-    p = fetch(`${fontOrigin()}/qcf/${font}/index.json`).then(
-      async (r) => (r.ok && /json/.test(r.headers.get('content-type') ?? '') ? ((await r.json()) as FontIndex) : null),
-      () => null,
-    )
-    indexes.set(font, p)
-  }
-  return p
+const online = () => typeof navigator === 'undefined' || navigator.onLine !== false
+
+/** The print can be offered on this device: the 1439 print only where colour fonts and their palettes are drawn
+ *  (colour-fonts.ts); the others everywhere. */
+export const editionOffered = (e: Edition): Promise<boolean> => (e.key === 'v4' ? colourFontsHere() : Promise.resolve(true))
+export function useEditionOffered(e: Edition): boolean | undefined {
+  const [v, setV] = useState<boolean | undefined>(e.key === 'v4' ? knownColourFonts() : true)
+  useEffect(() => {
+    let alive = true
+    void editionOffered(e).then((ok) => alive && setV(ok))
+    return () => {
+      alive = false
+    }
+  }, [e])
+  return v
 }
 
-/** The colour font's palettes (`font-palette`) are drawn by this browser: without them the 1439 print's glyphs would
- *  show neither its plain nor its tajweed palette as chosen (older WebViews, such as Android 10's 74). */
-export const palettesHere = () => typeof CSS !== 'undefined' && typeof CSS.supports === 'function' && CSS.supports('font-palette', 'dark')
-
 const known = new Map<EditionKey, boolean>()
-/** The print can be drawn here: its fonts are here, the server has the pages on, and (1439) palettes are drawn. */
+/** The print can be read here: offered on this device, its package downloaded whole (604 of 604 and its other files,
+ *  each checked), and its first page draws (its words from the package or the server, matched to the Complex's). */
 export async function editionReady(e: Edition): Promise<boolean> {
-  if (e.key === 'v4' && !palettesHere()) return false
-  const [idx, extras] = await Promise.all([fontIndex(e.font), getQfExtras()])
-  // Offline (no answer from the server), a print downloaded on this device still opens (its words kept six days).
-  // And its first page draws (the server answers this print's codes: an older server has no 1405 codes).
-  const ok = !!idx && (extras.pages || (await pageKept(e.codes, 1))) && (await drawPage(e, 1)).ok
+  if (!(await editionOffered(e))) return false
+  const p = packages()
+  await p.load()
+  const ok = p.view(e.key).status === 'ready' && (await drawPage(e, 1)).ok
   known.set(e.key, ok)
+  if (ok) void p.resyncIfDue(e.key)
   return ok
 }
 /** As last known (undefined before the first answer). */
 export const knownReady = (k: EditionKey) => known.get(k)
 export function useEditionReady(e: Edition | null): boolean | undefined {
-  const [v, setV] = useState<{ k: string; ok: boolean } | null>(null)
+  const [v, setV] = useState<{ k: string; ok: boolean; n: number } | null>(null)
+  const [n, setN] = useState(0)
+  // Asked again when a package is downloaded or deleted. Not when an open print loses one page's file to a failed check
+  // («partial»): that page shows the Complex's text (or its checked file again, online), and the print stays open for
+  // this visit; the next opening finds it incomplete, and «المصاحف» offers to finish it.
+  useEffect(() => packages().subscribe(() => setN((x) => x + 1)), [])
+  const raw = e ? packages().view(e.key).status : null
+  const status = raw === 'partial' && known.get(e!.key) ? 'ready' : raw
   useEffect(() => {
     if (!e) return
     let alive = true
-    editionReady(e).then((ok) => alive && setV({ k: e.key, ok }))
+    editionReady(e).then((ok) => alive && setV({ k: e.key, ok, n }))
     return () => {
       alive = false
     }
-  }, [e])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [e, status])
   if (!e) return false
   if (v && v.k === e.key) return v.ok
   return known.get(e.key)
 }
 
 const faces = new Map<string, Promise<boolean>>()
-/** Adds a font to the document once; true when it has loaded. `src` is a URL, or the font's bytes (a page font,
- *  after its check); null bytes: not added, false. */
-function addFace(family: string, src: () => Promise<string | ArrayBuffer | null>): Promise<boolean> {
+/** Adds a font to the document once, from its checked bytes; true when it has loaded. Null bytes: not added, false
+ *  (asked again on a later visit). */
+function addFace(family: string, src: () => Promise<ArrayBuffer | null>): Promise<boolean> {
   let p = faces.get(family)
   if (!p) {
     p =
       typeof document === 'undefined' || typeof FontFace === 'undefined'
         ? Promise.resolve(false)
         : src()
-            .then((s) => {
-              if (s === null) return false
-              const face = new FontFace(family, s, { display: 'block' })
+            .then((b) => {
+              if (b === null) return false
+              const face = new FontFace(family, b, { display: 'block' })
               document.fonts.add(face)
               return face.load().then(() => true)
             })
@@ -98,11 +107,57 @@ function addFace(family: string, src: () => Promise<string | ArrayBuffer | null>
   }
   return p
 }
+/** A page font's checked bytes: from its package on this device, else (online) from QF's CDN. */
+export async function pageFontBytes(font: EditionKey, page: number): Promise<ArrayBuffer | null> {
+  const p = packages()
+  const kept = await p.fontBytes(font as PrintKey, page)
+  if (kept) return kept
+  if (!online()) return null
+  const b = await verifiedFontBytes(font, page, cdnFontUrl(font, page))
+  // A downloaded print whose copy of this page failed its check (and was marked missing): the checked file goes back.
+  if (b && p.view(font as PrintKey).status === 'partial') void p.repair(font as PrintKey, page, b)
+  return b
+}
 /** A page font, only from bytes whose SHA-256 is the app's own manifest entry for that page (font-verify.ts); a
  *  mismatch or a missing entry: false, and the page shows the Complex's text. */
-export const loadPageFont = (font: EditionKey, page: number) => addFace(familyOf(font, page), () => verifiedFontBytes(font, page, fontUrl(font, page)))
-export const loadNamesFont = () => addFace(NAMES_FAMILY, async () => `url(${fontOrigin()}/qcf/surah-names-v1.woff2) format('woff2')`)
-export const loadQbsml = () => addFace(QBSML_FAMILY, async () => "url(/mushaf/nashr/QCF4_QBSML.ttf) format('truetype')")
+export const loadPageFont = (font: EditionKey, page: number) => addFace(familyOf(font, page), () => pageFontBytes(font, page))
+const NAMES_SHA = extrasOf('v2').find((x) => x.path === NAMES_PATH)!.sha256
+/** QF's surah-name font: from the 1422 or 1405 package, else (online) from QF's CDN; checked. */
+export const loadNamesFont = () =>
+  addFace(NAMES_FAMILY, async () => {
+    const kept = (await packages().extraBytes('v2', NAMES_PATH)) ?? (await packages().extraBytes('v1', NAMES_PATH))
+    if (kept || !online()) return kept
+    const r = await fetch(CDN_NAMES).catch(() => null)
+    const b = r?.ok ? await r.arrayBuffer().catch(() => null) : null
+    const want = fromHex(NAMES_SHA)
+    return b && want && sameDigest(await sha256(b), want) ? b : null
+  })
+/** The 1439 header's surah-name font, from the 1439 package only. */
+export const loadQbsml = () => addFace(QBSML_FAMILY, () => packages().extraBytes('v4', QBSML_PATH))
+let frame: Promise<string | null> | null = null
+/** The 1439 header's frame image, from the 1439 package (a data: URL: the CSP's img-src allows data:). */
+export function frameUrl(): Promise<string | null> {
+  frame ??= packages()
+    .extraBytes('v4', FRAME_PATH)
+    .then((b) => (b ? `data:image/png;base64,${toBase64(b)}` : null))
+    .then((u) => {
+      if (!u) frame = null
+      return u
+    })
+  return frame
+}
+export function useFrameUrl(on: boolean): string | null {
+  const [u, setU] = useState<string | null>(null)
+  useEffect(() => {
+    if (!on) return
+    let alive = true
+    void frameUrl().then((x) => alive && setU(x))
+    return () => {
+      alive = false
+    }
+  }, [on])
+  return u
+}
 
 /** Six days, under Quran Foundation's week (§3.1 of their terms; the same six days as the rest of «ك»). */
 export const PAGE_KEEP_MS = 6 * 86_400_000
@@ -113,6 +168,9 @@ type Answer = { page: number; words: QcfWord[]; font: string }
 /** The page's words: from the server (kept in the device's cache with the day it came), or, offline, the cached copy
  *  while it is under six days old. */
 export async function fetchPageWords(codes: 'v1' | 'v2', page: number, now = Date.now()): Promise<QcfWord[] | null> {
+  // A downloaded print's synced copy first (Content Sync, packages.ts): with or without a connection.
+  const synced = await packages().pageWords(codes, page).catch(() => null)
+  if (synced) return synced
   const url = pageApi(codes, page)
   const want = codes === 'v1' ? 'v1' : 'v2'
   const good = (j: Answer | null) => (j && j.page === page && j.font === want && Array.isArray(j.words) && j.words.length ? j.words : null)
@@ -200,6 +258,7 @@ export function useDrawnPage(e: Edition | null, page: number): DrawnPage | undef
 /** For tests. */
 export const resetPages = () => {
   drawn.clear()
-  indexes.clear()
   known.clear()
+  faces.clear()
+  frame = null
 }

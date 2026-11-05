@@ -7,7 +7,7 @@ import { mushafFamily, addMushafFont, useUthmaniSura, ayahText } from '../uthman
 import { PAGES, SURA_AYAT } from '../../v2/reading/meta'
 import type { QcfWord } from '../qcf-match'
 import { v4Palette, type Edition, type Paper, type TajweedMode } from './editions'
-import { familyOf, loadNamesFont, loadQbsml, NAMES_FAMILY, NASHR_FRAME, QBSML_FAMILY, qbsmlName, useDrawnPage, type DrawnPage } from './pages'
+import { familyOf, loadNamesFont, loadQbsml, NAMES_FAMILY, QBSML_FAMILY, qbsmlName, useDrawnPage, useFrameUrl, type DrawnPage } from './pages'
 import { isOpening, OPENING, pageSlots, slotCount, type Slot } from './layout'
 import { MUSHAF } from './strings'
 import type { HideLevel } from './hifz-store'
@@ -191,19 +191,24 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
   const family = familyOf(e.font, page)
   const bsm = useBismillah(e)
   const [extraReady, setExtraReady] = useState(false)
-  useEffect(() => {
-    let alive = true
-    void Promise.all([e.header === 'nashr' ? loadQbsml() : loadNamesFont()]).then(() => alive && setExtraReady(true))
-    return () => {
-      alive = false
-    }
-  }, [e.header])
   const m = useMemo(() => measure(family, words), [family, words])
   const slots = useMemo(() => {
     const widths = new Map<number, number>()
     for (const w of words) widths.set(w.l, (widths.get(w.l) ?? 0) + (m.get(w)?.w ?? 0))
     return pageSlots(page, words, widths, (sura) => SURA_AYAT[sura] ?? 0)
   }, [page, words, m])
+  // The header's font (and the 1439 frame, from its package) only on a page that has a sura header: the online
+  // preview's page asks for nothing more than its own fonts.
+  const hasHeader = slots.some((x) => x.kind === 'header')
+  useEffect(() => {
+    if (!hasHeader) return
+    let alive = true
+    void Promise.all([e.header === 'nashr' ? loadQbsml() : loadNamesFont()]).then(() => alive && setExtraReady(true))
+    return () => {
+      alive = false
+    }
+  }, [e.header, hasHeader])
+  const frameSrc = useFrameUrl(e.header === 'nashr' && hasHeader)
   const [fit, setFit] = useState<Fit | null>(null)
   useLayoutEffect(() => {
     setFit(fitPage(page, slots, m, width, height, head))
@@ -226,7 +231,7 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
           return (
             <div key={slot.line} className="mp-line mp-hdr" style={{ height: fit.opening ? fit.hh + fit.gap : fit.pitch }} data-line={slot.line}>
               {e.header === 'nashr' ? (
-                <div className="mp-frame" role="img" aria-label={props.suraName(slot.sura)} style={{ width: fit.hw, height: h, backgroundImage: `url(${NASHR_FRAME})` }}>
+                <div className="mp-frame" role="img" aria-label={props.suraName(slot.sura)} style={{ width: fit.hw, height: h, backgroundImage: frameSrc ? `url(${frameSrc})` : undefined }}>
                   <span aria-hidden="true" style={{ fontFamily: `'${QBSML_FAMILY}'`, fontSize: Math.round(h * 0.62), opacity: extraReady ? 1 : 0 }}>
                     {qbsmlName(slot.sura)}
                   </span>
