@@ -161,6 +161,12 @@ describe('refreshGpsPlace', () => {
     expect((await refreshGpsPlace({ storage, now: () => T0 + 60_000, granted: granted(true), read: r })).result).toBe('not-due')
     expect(r).toHaveBeenCalledTimes(1)
   })
+  it('a reading that never answers: given up after the limit, the saved place kept, counted as an attempt', async () => {
+    const storage = setup(RIYADH)
+    const r = vi.fn(() => new Promise<Place>(() => {}))
+    expect(await refreshGpsPlace({ storage, now: () => T0, granted: granted(true), read: r, limitMs: 20 })).toEqual({ result: 'failed', place: RIYADH })
+    expect(storage.getItem('muslim.place.gpsAt.v1')).toBe(String(T0))
+  })
   it('a reading that is not a number changes nothing', async () => {
     const storage = setup(RIYADH)
     const out = await refreshGpsPlace({ storage, now: () => T0, granted: granted(true), read: read({ ...RIYADH, lat: Number.NaN }) })

@@ -118,6 +118,7 @@ type RefreshDeps = {
   now?: () => number
   granted?: () => Promise<boolean>
   read?: (timeoutMs: number) => Promise<Place>
+  limitMs?: number
 }
 
 /** The app's open: read a located place again when it is due and the permission is granted, and keep the new one only
@@ -140,10 +141,19 @@ export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result:
     storage?.setItem(GPS_AT_KEY, String(now()))
   } catch {}
   let next: Place
+  // the reading's own timeout, and ours beside it: a location service that never answers (seen on the Android 10
+  // emulator) leaves the saved place as it is
+  const limit = deps.limitMs ?? 15_000
+  let timer: ReturnType<typeof setTimeout> | undefined
   try {
-    next = await (deps.read ?? locate)(10_000)
+    next = await Promise.race([
+      (deps.read ?? locate)(10_000),
+      new Promise<never>((_, reject) => (timer = setTimeout(() => reject(new Error('timeout')), limit))),
+    ])
   } catch {
     return { result: 'failed', place: before }
+  } finally {
+    clearTimeout(timer)
   }
   // the person may have picked a place while the position was read: theirs stays
   const current = savedPlace(storage)
