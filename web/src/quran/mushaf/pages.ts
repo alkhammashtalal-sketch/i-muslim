@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { api } from '../../api/base'
 import { checkPrintPage, type QcfWord } from '../qcf-match'
+import { acceptedFor } from '../accepted-diffs'
 import { loadMushaf } from '../uthmani'
 import { verifiedFontBytes, fromHex, sameDigest, sha256 } from './font-verify'
 import { type Edition, type EditionKey } from './editions'
@@ -230,10 +231,12 @@ export function drawPage(e: Edition, page: number): Promise<DrawnPage> {
       if (!words) return { page, edition: e.key, ok: false, reason: 'words' }
       if (!hafs) return { page, edition: e.key, ok: false, reason: 'complex' }
       if (!font) return { page, edition: e.key, ok: false, reason: 'font' }
-      // The Complex's quarter mark «۞», the open tanween, and every word and end number (qcf-match.ts checkPrintPage).
-      const m = checkPrintPage(words, (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null, (s, a) => !!hafs.suras[s - 1]?.ayat[a - 1]?.hizb)
+      // The Complex's quarter mark «۞», the open tanween, the print's accepted differences on this page (add144 §3,
+      // accepted-diffs.ts), and every word and end number (qcf-match.ts checkPrintPage). Drawn: its `draw` words, QF's
+      // glyphs numbered as the Complex numbers its words.
+      const m = checkPrintPage(words, (s, a) => hafs.suras[s - 1]?.ayat[a - 1]?.words ?? null, (s, a) => !!hafs.suras[s - 1]?.ayat[a - 1]?.hizb, acceptedFor(e.key, page))
       if (!m.ok) return { page, edition: e.key, ok: false, reason: `match ${m.mismatches.slice(0, 2).map((x) => `${x.key}:${x.p}`).join(' ')}` }
-      return { page, edition: e.key, words, ok: true }
+      return { page, edition: e.key, words: m.draw, ok: true }
     })().catch(() => ({ page, edition: e.key, ok: false, reason: 'error' }) as DrawnPage)
     p.then((d) => {
       if (!d.ok) drawn.delete(k)

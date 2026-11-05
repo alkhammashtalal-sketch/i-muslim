@@ -257,14 +257,16 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
         if (slot.kind === 'empty') return fit.opening ? null : <div key={slot.line} className="mp-line" style={{ height: fit.pitch }} aria-hidden="true" />
         return (
           <div key={slot.line} className={`mp-line${fit.opening || slot.short ? ' is-center' : ''}`} style={{ height: fit.pitch }} data-line={slot.line}>
-            {slot.words.map((w) => {
+            {slot.words.map((w, i) => {
               const k = `${w.s}:${w.a}:${w.p}`
+              // Two of QF's glyphs can stand for one word of the Complex's (accepted-diffs.ts): the same k, its own key.
+              const key = `${k}:${i}`
               const sel = selected && selected.sura === w.s && selected.aya === w.a
               const rec = reciting && reciting.sura === w.s && reciting.aya === w.a
-              const cls = `${sel ? ' is-selected' : ''}${rec ? ' is-reciting' : ''}${rec && w.t === 'word' && reciting!.word === w.p ? ' is-word' : ''}${hidden?.has(k) && !revealed?.has(k) ? ' is-hidden' : ''}${revealed?.has(k) ? ' is-revealed' : ''}${lit?.has(k) ? ' is-lit' : ''}`
+              const cls = `${sel ? ' is-selected' : ''}${rec ? ' is-reciting' : ''}${rec && w.t === 'word' && (w.o ? w.o.includes(reciting!.word) : reciting!.word === w.p) ? ' is-word' : ''}${hidden?.has(k) && !revealed?.has(k) ? ' is-hidden' : ''}${revealed?.has(k) ? ' is-revealed' : ''}${lit?.has(k) ? ' is-lit' : ''}`
               if (w.t === 'end')
                 return (
-                  <span key={k} role="button" tabIndex={0} className={`mw-end${cls}`} style={wordStyle} data-s={w.s} data-a={w.a} aria-label={ayahLabel(w.s, w.a)} aria-haspopup="dialog" onClick={() => props.onAyah(w.s, w.a)} onKeyDown={(ev) => {
+                  <span key={key} role="button" tabIndex={0} className={`mw-end${cls}`} style={wordStyle} data-s={w.s} data-a={w.a} aria-label={ayahLabel(w.s, w.a)} aria-haspopup="dialog" onClick={() => props.onAyah(w.s, w.a)} onKeyDown={(ev) => {
                     if (ev.key === 'Enter' || ev.key === ' ') {
                       ev.preventDefault()
                       props.onAyah(w.s, w.a)
@@ -274,7 +276,7 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
                   </span>
                 )
               return (
-                <span key={k} className={`mw${cls}`} style={cls.includes('is-hidden') && e.tajweed ? { ...wordStyle, fontPalette: hiddenPalette(family) } : wordStyle} data-s={w.s} data-a={w.a} data-p={w.p} {...(cls.includes('is-hidden') ? { role: 'button', tabIndex: 0, 'aria-label': s.hiddenWord } : { 'aria-hidden': true })} {...press(w)}>
+                <span key={key} className={`mw${cls}`} style={cls.includes('is-hidden') && e.tajweed ? { ...wordStyle, fontPalette: hiddenPalette(family) } : wordStyle} data-s={w.s} data-a={w.a} data-p={w.p} {...(cls.includes('is-hidden') ? { role: 'button', tabIndex: 0, 'aria-label': s.hiddenWord } : { 'aria-hidden': true })} {...press(w)}>
                   {w.c}
                 </span>
               )
