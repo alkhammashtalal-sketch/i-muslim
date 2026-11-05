@@ -407,3 +407,29 @@
 - **1422 و1405:** لم يتغير عرضهما.
   - أسطر QF لرموز V2 هي جدول QUL لطبعة 1421 (المورد 10)، إلا رمزًا واحدًا في الصفحة 254. وأسطر V1 هي جدول QUL لطبعة 1405 (المورد 15) بالكلمة.
   - وفي الجدولين 573 و566 سطرًا تبدأ بعلامة آية، ولا مطبوع لهما عندنا لنعرف.
+
+## البحث بالجذر: مصدراه (الملحق 0072-add144 §2، قرار طلال 5 نوفمبر 2026)
+**المصدران خارج جدول القسم 2 في CLAUDE.md، ولا يُستعملان إلا بقرار هذا الملحق.** وهما للربط «كلمة ← جذر» وحده؛ والآية المعروضة نص المجمع لرواية حفص كما هو (`web/public/uthmani/hafs.json`)، ولا يُعرض من نص المصدرين حرف. والتقرير بأرقامه في `relay/w1/0072-review-queue/reader-build/root-search/README.md`.
+
+### الأساس: المدوّنة القرآنية العربية (Quranic Arabic Corpus، جامعة ليدز، الإصدار 0.4)
+- **صفحة التنزيل الرسمية** `https://corpus.quran.com/download/` (قُرئت 5 نوفمبر 2026، `data/sources/quranic-corpus/manifest.jsonl` بالبصمة): «To download version 0.4 of the Quranic Arabic Corpus morphological data, please enter a contact e-mail address. This is for verification purposes only, and will not be made public or given to any third parties». **فلم يُنزَّل الملف** (أمر المنسّق: يتوقف ما يحتاج بريدًا). ولم يُؤخذ من نسخة أخرى ولا من GitHub.
+- **رخصته بنصها** (في الصفحة نفسها، وهي رأس الملف): «Permission is granted to copy and distribute verbatim copies of this file, but CHANGING IT IS NOT ALLOWED. — This annotation can be used in any website or application, provided its source (the Quranic Arabic Corpus) is clearly indicated, and a link is made to http://corpus.quran.com to enable users to keep track of changes. — This copyright notice shall be included in all verbatim copies of the text, and shall be reproduced appropriately in all works derived from or containing substantial portion of this file.» و«License: GNU General Public License»، ونصها الكامل (الإصدار 3) في `https://corpus.quran.com/license.jsp`.
+- **ما يلزمنا منها كما بُني:** الملف يُحفظ كما جاء في `data/sources/quranic-corpus/` (خارج git) ولا يُغيَّر. يُذكر المصدر بوضوح مع رابط `corpus.quran.com` تحت نتائج البحث بالجذر وفي «المصادر والشكر». ويحمل ملف البيانات المشتق (`roots.json`) رأس الملف بحروفه في الحقل `notice`.
+- **أسئلة لطلال:**
+  - رخصة GPL على بيانات مشتقة داخل تطبيق iOS في المتجر.
+  - شرط إشعار الحقوق وفيه اسم شخص، والقسم 14 في CLAUDE.md. ولم يُكتب الاسم في الواجهة.
+
+### المقارنة: جذور QUL (Word root)
+- **التنزيل** (`Download sqlite`) يطلب حسابًا. وتبويب «Preview» عام بلا حساب: آية واحدة في كل صفحة، كل كلمة بنص `text_qpc_hafs` وجذرها تحتها: `https://qul.tarteel.ai/resources/morphology/76?ayah=S:A`.
+- **الجلب:** `scripts/ingest/qul-roots-fetch.mjs` يقرأ الصفحات بالترتيب، طلبًا واحدًا كل ثانية على الأقل. ويتوقف عند أول خطأ أو 429، وعند أي صفحة لا تحمل رقم الآية المطلوبة.
+- **الحفظ:** في `data/sources/qul-roots/<sura>.json`، ومع كل آية بصمة صفحتها ورابطها ووقتها، و`manifest.jsonl`.
+- **رخصته:** تبويب الرخصة للمورد: «We don’t have copyright information for this resource.»؛ والأساس إذن الأسئلة الشائعة في QUL الذي قبله طلال (0072-add64 §2).
+
+### القواعد كما بُنيت (`scripts/ingest/roots-build.mjs`، `web/src/quran/mushaf/roots.ts`)
+- **مطابقة الكلمات:** تُربط كلمات كل مصدر بكلماتنا بموضعها إذا تساوى عدد كلمات الآية. وإلا فلا يُربط إلا ما اتفقت حروفه بالترتيب، ويُذكر الباقي في التقرير. ولا يُفرض ربط.
+- **الحسم:**
+  - ما اتفق عليه المصدران يُوضع تحت جذره.
+  - وما اختلفا فيه يُحسم بمعجم مطبوع قُرئ في الكتاب نفسه، ويُكتب الحكم في `scripts/ingest/roots-decisions.json` بالصفحة.
+  - وإن لم يُحسم وُضعت الكلمة تحت الجذرين، مع سطر تحت الآية يذكر الخلاف. **ولا جذر من عندنا.**
+- **البناء:** لا تُبنى البيانات للتطبيق إلا من المصدرين معًا. والبناء من QUL وحده (`--qul-only`) معاينة محلية لا تدخل `web/public`.
+- **حين لا تكون البيانات:** يبقى خيار «الجذر» على رسالته السابقة، ويُخفى سطر المدوّنة في «المصادر والشكر» (`__ROOTS_DATA__`).

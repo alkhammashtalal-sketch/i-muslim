@@ -149,6 +149,9 @@
 .ms-result { display: grid; gap: 4px; width: 100%; text-align: start; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 8px 12px; }
 .ms-ayah { font-size: calc(22px * var(--rd-quran-scale, 1)); line-height: 2.2; color: var(--text); }
 .ms-ayah mark { background: var(--tint-gold); color: inherit; border-radius: 4px; }
+/* Search by root (add144 §2): a word the two sources root differently says so under its ayah; the near roots as chips. */
+.ms-root-two { color: var(--text); }
+.ms-root-suggest .rd-chip { font-size: 18px; }
 .hp-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .hp-row { display: flex; gap: 8px; align-items: center; }
 .hp-open { flex: 1; display: grid; text-align: start; min-height: 56px; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 6px 12px; }

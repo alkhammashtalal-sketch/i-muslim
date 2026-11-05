@@ -37,3 +37,5 @@ public/qul/*
 # its program's 1439 header frame and surah-name font, and its «هذا المصحف الكريم» page images. Built into the app only;
 # the repository is public.
 public/mushaf/
+# Search by root's data (add-on 0072-add144 §2): built from data/sources by scripts/ingest/roots-build.mjs before a build.
+public/roots/

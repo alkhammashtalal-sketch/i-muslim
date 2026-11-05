@@ -2,35 +2,80 @@ import { useEffect, useMemo, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
 import { navigate, mushafPagePath } from '../route'
-import { addMushafFont, loadMushaf, mushafFamily, type MushafData } from '../uthmani'
+import { addMushafFont, loadMushaf, mushafFamily, mushafInfo, type MushafData } from '../uthmani'
 import { PageHead } from '../../v2/reading/ui'
 import { useSuras } from '../../v2/reading/useSuraNames'
-import { searchWords, setLit, type Hit } from './search'
+import { ROOTS } from './root-strings'
+import { loadRoots, rootLabel, type RootsData } from './roots'
+import { searchRoot, searchWords, setLit, type Hit } from './search'
 import { MORE, MUSHAF } from './strings'
 
 // «البحث في القرآن» (add-on 0072-add130 §1.6, the v130 design): by word, in the Complex's Hafs text, each result the
 // ayah as the Complex writes it with the found words marked; a result opens its page with those words lit. «الجذر»
-// waits for a roots dataset from the fixed sources (an open question): its tab says so, and finds nothing of its own.
+// (add-on 0072-add144 §2) is an extra choice with the same results, on the roots of roots.ts; while their data is not
+// here it says it waits for it, as before, and the search by word is unchanged.
+
+const CORPUS_SITE = 'https://corpus.quran.com'
 
 export function SearchPage() {
   const { lang } = useI18n()
   const m = MORE[lang]
   const s = MUSHAF[lang]
+  const r = ROOTS[lang]
   const num = numFmt(lang)
   const [tab, setTab] = useState<'word' | 'root'>('word')
   const [q, setQ] = useState('')
   const [data, setData] = useState<MushafData | null>(null)
+  const [roots, setRoots] = useState<RootsData | 'missing' | null>(null)
   const suras = useSuras()
   useEffect(() => {
     addMushafFont('hafs')
     loadMushaf('hafs').then(setData, () => setData(null))
   }, [])
+  useEffect(() => {
+    if (tab === 'root' && roots === null) loadRoots(mushafInfo('hafs').v).then(setRoots, () => setRoots('missing'))
+  }, [tab, roots])
   const res = useMemo(() => (data && tab === 'word' ? searchWords(data, q, { limit: 200 }) : null), [data, q, tab])
+  const rootRes = useMemo(() => (data && tab === 'root' && roots && roots !== 'missing' ? searchRoot(data, roots, q, { limit: 200 }) : null), [data, roots, q, tab])
   const name = (n: number) => suras?.find((x) => x.n === n)?.name ?? num(n)
   const open = (h: Hit) => {
     setLit(h.page, [h])
     navigate(mushafPagePath(h.page))
   }
+  const rootsHere = roots !== null && roots !== 'missing'
+  const results = (hits: Hit[], two: string[] = []) => (
+    <ol className="ms-results">
+      {hits.map((h) => {
+        const a = data!.suras[h.sura - 1].ayat[h.aya - 1]
+        const notes = h.words.filter((w) => two.includes(`${h.sura}:${h.aya}:${w}`))
+        return (
+          <li key={`${h.sura}:${h.aya}`}>
+            <button type="button" className="ms-result" onClick={() => open(h)}>
+              <span className="small">
+                {lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) })} · {num(h.aya)} · {fmt(s.pageN, { n: num(h.page) })}
+              </span>
+              <span className="ms-ayah" lang="ar" dir="rtl" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} aria-hidden="true">
+                {a.words.map((w, i) => (
+                  <span key={i}>
+                    {h.words.includes(i + 1) ? <mark>{w}</mark> : w}{' '}
+                  </span>
+                ))}
+              </span>
+              {rootsHere &&
+                notes.map((w) => {
+                  const [ra, rb] = roots.two![`${h.sura}:${h.aya}:${w}`]
+                  return (
+                    <span key={w} className="small ms-root-two" data-testid="root-two">
+                      {fmt(r.rootTwo, { word: a.words[w - 1], a: ra ?? r.rootNoRoot, b: rb ?? r.rootNoRoot })}
+                    </span>
+                  )
+                })}
+            </button>
+          </li>
+        )
+      })}
+    </ol>
+  )
   return (
     <div className="rd-page mushaf-search">
       <PageHead title={m.searchTitle} onBack={() => navigate('/quran')} />
@@ -41,38 +86,57 @@ export function SearchPage() {
           </button>
         ))}
       </div>
-      <input className="field" type="search" dir="rtl" lang="ar" value={q} onChange={(e) => setQ(e.target.value)} placeholder={m.searchHint} aria-label={m.searchHint} data-testid="quran-search" />
+      <input
+        className="field"
+        type="search"
+        dir="rtl"
+        lang="ar"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+        placeholder={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
+        aria-label={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
+        data-testid="quran-search"
+      />
       {tab === 'root' ? (
-        <p className="small" role="status">
-          {m.rootMissing}
-        </p>
+        roots === 'missing' ? (
+          <p className="small" role="status">
+            {m.rootMissing}
+          </p>
+        ) : (
+          rootRes && (
+            <>
+              <p className="small" role="status" data-testid="search-count">
+                {rootRes.root ? fmt(r.rootResults, { root: rootLabel(rootRes.root), n: num(rootRes.total), m: num(rootRes.ayat) }) : q.trim().length >= 2 && !rootRes.suggest.length ? r.rootNone : ''}
+              </p>
+              {rootRes.suggest.length > 0 && (
+                <div className="ms-root-suggest" data-testid="root-suggest">
+                  <p className="small">{r.rootSuggest}</p>
+                  <div className="rd-chips">
+                    {rootRes.suggest.map((k) => (
+                      <button key={k} type="button" className="rd-chip" lang="ar" dir="rtl" aria-label={fmt(r.rootChip, { root: rootLabel(k) })} onClick={() => setQ(rootLabel(k))}>
+                        {rootLabel(k)}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {results(rootRes.hits, rootRes.two)}
+              <p className="small" data-testid="root-source">
+                {r.rootFrom}{' '}
+                <a href={CORPUS_SITE} target="_blank" rel="noreferrer">
+                  {r.rootSite}
+                </a>
+              </p>
+            </>
+          )
+        )
       ) : (
         res && (
           <>
             <p className="small" role="status" data-testid="search-count">
               {q.trim().length >= 2 ? (res.total ? fmt(m.results, { n: num(res.total) }) : m.noResults) : ''}
             </p>
-            <ol className="ms-results">
-              {res.hits.map((h) => {
-                const a = data!.suras[h.sura - 1].ayat[h.aya - 1]
-                return (
-                  <li key={`${h.sura}:${h.aya}`}>
-                    <button type="button" className="ms-result" onClick={() => open(h)}>
-                      <span className="small">
-                        {lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) })} · {num(h.aya)} · {fmt(s.pageN, { n: num(h.page) })}
-                      </span>
-                      <span className="ms-ayah" lang="ar" dir="rtl" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} aria-hidden="true">
-                        {a.words.map((w, i) => (
-                          <span key={i}>
-                            {h.words.includes(i + 1) ? <mark>{w}</mark> : w}{' '}
-                          </span>
-                        ))}
-                      </span>
-                    </button>
-                  </li>
-                )
-              })}
-            </ol>
+            {results(res.hits)}
             <p className="small">{m.textFrom}</p>
           </>
         )

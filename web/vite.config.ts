@@ -110,6 +110,8 @@ export default defineConfig(({ mode }) => {
       __API_BASE__: JSON.stringify(apiBase),
       // «الإصدار 1.0.0» in «عن التطبيق» and the settings (reply 0042), read from the build.
       __APP_VERSION__: JSON.stringify(pkg.version),
+      // Whether this build carries search by root's data (add-on 0072-add144 §2): its row in «المصادر والشكر» shows only then.
+      __ROOTS_DATA__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/roots/roots.json'))),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {
@@ -205,6 +207,23 @@ export default defineConfig(({ mode }) => {
                   options: {
                     cacheName: 'qul',
                     expiration: { maxEntries: 400 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) => (response && /json/.test(response.headers.get('content-type') ?? '') ? response : null),
+                      },
+                    ],
+                  },
+                },
+                {
+                  // Search by root's data (add-on 0072-add144 §2; scripts/ingest/roots-build.mjs): fetched when «الجذر» is
+                  // first chosen, kept for offline, renewed when online. JSON only (a missing file is answered with the
+                  // app's page, which must not stay).
+                  urlPattern: ({ url }) => url.pathname === '/roots/roots.json',
+                  handler: 'StaleWhileRevalidate',
+                  options: {
+                    cacheName: 'roots',
+                    expiration: { maxEntries: 2 },
                     cacheableResponse: { statuses: [200] },
                     plugins: [
                       {

@@ -160,6 +160,61 @@
    "site": "https://qul.tarteel.ai/"
   },
   {
+   "id": "qac",
+   "group": "quran",
+   "flag": "roots",
+   "name": {
+    "ar": "المدوّنة القرآنية العربية",
+    "en": "Quranic Arabic Corpus",
+    "ur": "قرآنی عربی کارپس",
+    "id": "Quranic Arabic Corpus",
+    "ms": "Quranic Arabic Corpus",
+    "tr": "Quranic Arabic Corpus",
+    "fr": "Quranic Arabic Corpus",
+    "es": "Quranic Arabic Corpus",
+    "bn": "কুরআনিক অ্যারাবিক কর্পাস",
+    "hi": "क़ुरआनिक अरबिक कॉर्पस"
+   },
+   "by": {
+    "ar": "جامعة ليدز",
+    "en": "University of Leeds",
+    "ur": "جامعہ لیڈز",
+    "id": "Universitas Leeds",
+    "ms": "Universiti Leeds",
+    "tr": "Leeds Üniversitesi",
+    "fr": "Université de Leeds",
+    "es": "Universidad de Leeds",
+    "bn": "লিডস বিশ্ববিদ্যালয়",
+    "hi": "लीड्स विश्वविद्यालय"
+   },
+   "take": {
+    "ar": "جذر كل كلمة من كلمات القرآن للبحث بالجذر (الإصدار ٠٫٤)، مقابَلًا كلمةً كلمةً بجذور المكتبة القرآنية الشاملة؛ وما اختلفا فيه يُعرض بالجذرين. ولا يُعرض من نصها شيء: الآية من نص المجمع",
+    "en": "The root of every word of the Quran, for search by root (version 0.4), compared word by word with QUL's roots; where the two differ, both roots are shown. None of its text is shown: the ayah is the Complex's text",
+    "ur": "تلاش بہ مادہ کے لیے قرآن کے ہر لفظ کا مادہ (ورژن ۰٫۴)، جامع قرآنی کتب خانے کے مادوں سے لفظ بہ لفظ موازنے کے ساتھ؛ جہاں دونوں مختلف ہوں وہاں دونوں مادے دکھائے جاتے ہیں۔ اس کا متن نہیں دکھایا جاتا: آیت مجمع کے متن سے ہے",
+    "id": "Akar setiap kata Al-Qur'an untuk pencarian akar (versi 0.4), dibandingkan kata demi kata dengan akar QUL; bila keduanya berbeda, kedua akar ditampilkan. Teksnya tidak ditampilkan: ayat dari teks Kompleks",
+    "ms": "Akar setiap perkataan Al-Quran untuk carian akar (versi 0.4), dibandingkan perkataan demi perkataan dengan akar QUL; apabila kedua-duanya berbeza, kedua-dua akar ditunjukkan. Teksnya tidak ditunjukkan: ayat daripada teks Kompleks",
+    "tr": "Kökle arama için Kur'an'ın her kelimesinin kökü (sürüm 0.4), QUL'ün kökleriyle kelime kelime karşılaştırılmış; ikisi ayrıldığında iki kök de gösterilir. Metninden bir şey gösterilmez: ayet Kompleksin metnidir",
+    "fr": "La racine de chaque mot du Coran, pour la recherche par racine (version 0.4), comparée mot à mot avec les racines de QUL ; là où les deux diffèrent, les deux racines sont montrées. Rien de son texte n'est montré : le verset est le texte du Complexe",
+    "es": "La raíz de cada palabra del Corán, para la búsqueda por raíz (versión 0.4), comparada palabra por palabra con las raíces de QUL; donde las dos difieren, se muestran ambas raíces. No se muestra nada de su texto: la aleya es el texto del Complejo",
+    "bn": "মূল দিয়ে খোঁজার জন্য কুরআনের প্রতিটি শব্দের মূল (সংস্করণ ০.৪), QUL-এর মূলের সঙ্গে শব্দে শব্দে মিলিয়ে; যেখানে দুটি ভিন্ন, সেখানে দুই মূলই দেখানো হয়। এর পাঠ দেখানো হয় না: আয়াত কমপ্লেক্সের পাঠ",
+    "hi": "मूल से खोज के लिए क़ुरआन के हर शब्द का मूल (संस्करण 0.4), QUL के मूलों से शब्दशः मिलाकर; जहाँ दोनों अलग हों, वहाँ दोनों मूल दिखाए जाते हैं। इसका पाठ नहीं दिखाया जाता: आयत कॉम्प्लेक्स के पाठ से है"
+   },
+   "terms": {
+    "ar": "رخصة جنو العمومية مع شروط استعمال المدوّنة: تُستعمل في أي موقع أو تطبيق مع ذكر مصدرها بوضوح ورابط إلى موقعها، ولا يُغيَّر ملفها، ويُذكر إشعار حقوقها في كل عمل مشتق منه",
+    "en": "The GNU General Public License with the Corpus's terms of use: it may be used in any website or application with its source clearly indicated and a link to its site; its file is not changed; its copyright notice is reproduced in any work derived from it",
+    "ur": "گنو جنرل پبلک لائسنس، کارپس کی شرائطِ استعمال کے ساتھ: کسی بھی ویب سائٹ یا ایپ میں استعمال، مصدر کے واضح ذکر اور اس کی ویب سائٹ کے لنک کے ساتھ؛ اس کی فائل نہیں بدلی جاتی؛ اس سے ماخوذ ہر کام میں اس کا حقوق کا نوٹس شامل ہوتا ہے",
+    "id": "GNU General Public License dengan syarat penggunaan Corpus: boleh dipakai di situs atau aplikasi apa pun dengan sumbernya disebut jelas dan tautan ke situsnya; berkasnya tidak diubah; pemberitahuan hak ciptanya dicantumkan dalam setiap karya turunannya",
+    "ms": "GNU General Public License dengan syarat penggunaan Corpus: boleh digunakan di mana-mana laman atau aplikasi dengan sumbernya disebut dengan jelas dan pautan ke lamannya; failnya tidak diubah; notis hak ciptanya disertakan dalam setiap karya terbitan daripadanya",
+    "tr": "GNU Genel Kamu Lisansı ve Corpus'un kullanım şartları: kaynağı açıkça belirtilip sitesine bağlantı verilerek her site veya uygulamada kullanılabilir; dosyası değiştirilmez; telif bildirimi ondan türetilen her çalışmada yer alır",
+    "fr": "La licence publique générale GNU avec les conditions d'utilisation du Corpus : utilisable dans tout site ou application, sa source clairement indiquée avec un lien vers son site ; son fichier n'est pas modifié ; sa notice de copyright figure dans toute œuvre qui en dérive",
+    "es": "La Licencia Pública General de GNU con las condiciones de uso del Corpus: puede usarse en cualquier sitio o aplicación indicando claramente su fuente con un enlace a su sitio; su archivo no se modifica; su aviso de derechos figura en toda obra derivada de él",
+    "bn": "জিএনইউ জেনারেল পাবলিক লাইসেন্স, কর্পাসের ব্যবহারের শর্তসহ: উৎস স্পষ্টভাবে উল্লেখ করে ও তার সাইটের লিংক দিয়ে যেকোনো সাইট বা অ্যাপে ব্যবহার করা যায়; তার ফাইল বদলানো হয় না; তা থেকে উদ্ভূত প্রতিটি কাজে তার স্বত্বের বিজ্ঞপ্তি থাকে",
+    "hi": "जीएनयू जनरल पब्लिक लाइसेंस, कॉर्पस की उपयोग की शर्तों के साथ: स्रोत साफ़ बताकर और उसकी साइट का लिंक देकर किसी भी साइट या ऐप में उपयोग; उसकी फ़ाइल नहीं बदली जाती; उससे बने हर काम में उसकी कॉपीराइट सूचना रहती है"
+   },
+   "termsUrl": "https://corpus.quran.com/download/",
+   "site": "https://corpus.quran.com/"
+  },
+  {
    "id": "quranenc",
    "group": "quran",
    "name": { "ar": "موسوعة القرآن الكريم", "en": "The Noble Quran Encyclopedia", "ur": "قرآن کریم انسائیکلوپیڈیا", "id": "Ensiklopedia Al-Qur'an Al-Karim", "ms": "Ensiklopedia Al-Quran Al-Karim", "tr": "Kur'ân-ı Kerîm Ansiklopedisi", "fr": "Encyclopédie du Noble Coran", "es": "Enciclopedia del Noble Corán", "bn": "আল-কুরআনুল কারীম বিশ্বকোষ", "hi": "क़ुरआन करीम विश्वकोश" },

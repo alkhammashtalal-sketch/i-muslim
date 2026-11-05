@@ -6,3 +6,5 @@ declare const __ASK_MOCK__: boolean
 declare const __API_BASE__: string
 // The app's version (web/package.json, equal to MARKETING_VERSION in the iOS project; reply 0042).
 declare const __APP_VERSION__: string
+// Whether the build carries public/roots/roots.json, search by root's data (add-on 0072-add144 §2; vite.config.ts).
+declare const __ROOTS_DATA__: boolean
