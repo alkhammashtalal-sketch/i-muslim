@@ -1277,3 +1277,34 @@
 - **وكل دفعة:** `check.mjs`، ثم مراجعة مستقلة قبل الدمج.
 - **السبب:** نظام حماية حقوق المؤلف السعودي يحمي حياة المؤلف و50 سنة بعدها، والمؤلفون الخمسة خارجها بقرون. وعمل المحقق في الطبعة قد يكون محميًا، فلا يُؤخذ منه شيء.
 - **تنبيه المراجعة:** هذا رأي مراجع لا رأي قانوني. وتأكيده من مستشار قانوني أو من الهيئة السعودية للملكية الفكرية قبل الإطلاق العام، إن رأى طلال.
+
+### إطار ترويسة 1439 وخطها من برنامج المجمع (0072-add142، القرار ٦، 4 نوفمبر 2026)
+- **القرار (الخيار 1):** إطار ترويسة طبعة 1439 (`Hafs-souraframe.png`) وخط اسم السورة (`QCF4_QBSML.ttf`) من برنامج «مصحف المدينة النبوية للنشر الحاسوبي» 3.16 يبقيان في القارئ كما هما، يُعرفان ببصمتهما SHA-256 ويُنسخان بلا تعديل (`scripts/qf/mushaf-assets.mjs`).
+- الإطار والخط مستعملان بإذن حصل عليه طلال (4 نوفمبر 2026).
+- **توجيه طلال بصفته مالك التطبيق (5 نوفمبر 2026):** أبلغه المجمع بوجود الإذن، وهو يعتمد هذا الإبلاغ. فالترويسة الأصلية تبقى كما هي تمامًا بلا تعديل.
+  - **أساس الإذن:** إفادة طلال وحدها. ولم يطّلع المنفّذ على وثيقة إذن، ولا توجد في المشروع.
+  - لا يُبحث عن الوثيقة، ولا يُراسل المجمع لطلب إذن جديد، ولا يُعاد طرح القرار.
+  - وهذا يحل محل «يُبحث عن وثيقة الإذن، وإن تعذّر فتُرفع للمراجعة» في `relay/w1/0072-talal-final-1.2.md` (القرار ٦).
+- نسبتهما إلى المجمع مصدرًا، وصفحات «عن المصحف»، كما هي. والتفصيل في `docs/sources-quran-reader.md` (البند 1، الفقرة 2).
+
+### طبعات المصحف تنزيلًا اختياريًا، والاستثناء التقني لخطوط (ك) (قرار طلال 5 نوفمبر 2026، `relay/w1/0072-talal-final-1.2.md` «القارئ ١ الحجم» و«٨ التوافق» و«QCF في بلا صفحات»)
+- **القرار:** كل طبعة (1439، 1422، 1405) تنزيل اختياري بطلب المستخدم وحده. التطبيق الأساسي بلا أي خط صفحات، و«نص المصحف بلا صفحات» متاح فورًا.
+  - تُعرض الطبعة معاينةً من الإنترنت قبل التنزيل، ويُكتب حجمها قبله.
+  - بعد تنزيل الحزمة وبياناتها تعمل بلا إنترنت. ويُبدَّل بين المنزَّل منها، وتُحذف الحزمة فتعود القراءة إلى «بلا صفحات».
+  - كل ملف يُطابَق ببصمته SHA-256 المحفوظة داخل التطبيق (`web/src/quran/mushaf/font-sha256/`) قبل حفظه وقبل عرضه، ولا تُعدّ الطبعة جاهزة إلا بـ604 من 604 وملفاتها الأخرى.
+- **المصدر الرسمي بشروطه:**
+  - **الخطوط:** من روابط CDN الموثقة لمؤسسة القرآن (QF) بلا مفتاح، من الجهاز مباشرة (`web/src/quran/mushaf/cdn.ts`).
+  - **وهذا استثناء تقني موثَّق من «من الخادم وحده» في (ك)، لملفات الخطوط وحدها:**
+    - القاعدة كُتبت للواجهة ذات المفتاح، والخطوط بلا مفتاح.
+    - وشروطهم تمنع عرضها من خادم المطوّر منفصلة.
+  - **بيانات الكلمات والصفحات:** عبر خادمنا وحده بـ Content Sync، كالتلاوات (`GET /api/qf/mushaf/:codes`).
+- **نصوص شروطهم** (Developer Terms §3.1، https://api-docs.quran.foundation/legal/developer-terms، «Last updated: 2026-10-11»، قُرئت 4 و5 نوفمبر):
+  > «A Developer may cache or bundle font files and Mushaf images obtained through QF APIs or documented CDN URLs for use in an Application if the Developer maintains an active account in the Developer Console and credits Quran Foundation in a reasonably accessible place in the Application or its associated credits. The files may be distributed only as an integrated part of the Application. They may not be offered separately to others—for example, through the Developer's own API, asset package, or standalone download.»
+  >
+  > «If a content resource is available through Content Sync, Content Sync is the only permitted path for obtaining and maintaining an offline copy of that resource; do not build an offline copy from regular API responses. When using Content Sync, you must perform a next sync at least every 7 days when connectivity to QF permits and apply all available changes. … If connectivity to QF is unavailable for longer than seven days, the Application may continue using its previously synced Content Sync copy …»
+- **ترويسة 1439 و«عن المصحف»:** داخل حزمة 1439، لا في حجم التطبيق الأساسي. تُنزَّل من خادم التطبيق، وتُطابَق ببصمتها (`font-sha256/extras.json`). والترويسة بلا تعديل.
+- **1405 و1422:** اسم السورة وحده بخط أسماء السور من QF، بلا إطار مستعار.
+- **التوافق:** لا تُعرض طبعة 1439 إلا حيث يرسم الجهاز ألوان خطها (طبقات COLR) ويختار لوحها (`font-palette`).
+  - الفحص بالقدرة لا برقم النظام: خط اختبار صغير من صنعنا يُرسم على لوحة (`web/src/quran/mushaf/colour-fonts.ts`).
+  - أندرويد 10 (WebView 74) بلا `font-palette`، فتُخفى فيه.
+- **QCF في «بلا صفحات»:** خيار إضافي «بخط صفحات طبعة ١٤٢٢هـ»، مطفأ افتراضيًا. وتبقى كل خيارات القراءة الحالية، ونص المجمع بخطه هو الافتراضي.

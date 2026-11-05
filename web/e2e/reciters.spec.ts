@@ -3,6 +3,7 @@ import create from './fixtures/answer-create.json' with { type: 'json' }
 import config from '../src/config/recitation.json' with { type: 'json' }
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
+import { textView } from './helpers/text-view'
 
 // Several reciters by name (command 20). Nothing real is fetched from mp3quran: fake-recitation.ts answers every
 // request with a local silent file, so the reciter's server in each request shows whose recording was asked for.
@@ -10,7 +11,11 @@ import { noTip } from './helpers/no-tip'
 
 test.use({ serviceWorkers: 'block' })
 // The answer's first-time tip (V2 c20) is not what these tests are about.
-test.beforeEach(({ page }) => noTip(page))
+// The sura view's own listen bar (the new reader's pages: reader-build-0072.spec.ts).
+test.beforeEach(async ({ page }) => {
+  await noTip(page)
+  await textView(page)
+})
 const [first, second] = config.reciters
 const folder = (server: string) => new URL(server).pathname
 

@@ -289,7 +289,7 @@ describe('the weather (add140 §5)', () => {
   })
   it('the app may reach Open-Meteo (CSP connect-src), and nothing else new', () => {
     const h = fs.readFileSync(path.join(WEB, 'public/_headers'), 'utf8')
-    expect(h).toMatch(/connect-src 'self' https:\/\/cdn\.mp3quran\.net https:\/\/download\.quranicaudio\.com https:\/\/api\.open-meteo\.com;/)
+    expect(h).toMatch(/connect-src 'self' https:\/\/cdn\.mp3quran\.net https:\/\/download\.quranicaudio\.com https:\/\/verses\.quran\.foundation https:\/\/api\.open-meteo\.com;/)
   })
 })
 

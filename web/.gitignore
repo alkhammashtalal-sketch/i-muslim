@@ -33,3 +33,9 @@ public/qcf/
 # built from data/sources/qul by scripts/ingest/qul-tajweed.mjs before a build. The index stays.
 public/qul/*
 !public/qul/index.json
+# The new reader's ready-made materials from the King Fahd Complex (add-on 0072-add129; scripts/qf/mushaf-assets.mjs):
+# its program's 1439 header frame and surah-name font, and its «هذا المصحف الكريم» page images. Built into the app only;
+# the repository is public.
+public/mushaf/
+# Search by root's data (add-on 0072-add144 §2): built from data/sources by scripts/ingest/roots-build.mjs before a build.
+public/roots/

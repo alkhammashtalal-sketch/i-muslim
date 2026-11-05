@@ -81,7 +81,8 @@ export function Sources() {
   const live = status?.lang === content ? status.value : null
   // Quran Foundation's row (add-on 0072-add71) only while its reciters and pages are on; the page is otherwise as it was.
   const qf = useQfExtras()
-  const shownSource = (x: Source) => x.flag !== 'qf' || qf.reciters || qf.pages
+  // Search by root's sources (add-on 0072-add144 §2) only in a build that carries its data.
+  const shownSource = (x: Source) => (x.flag === 'roots' ? typeof __ROOTS_DATA__ !== 'undefined' && __ROOTS_DATA__ : x.flag !== 'qf' || qf.reciters || qf.pages)
 
   useEffect(() => {
     let alive = true

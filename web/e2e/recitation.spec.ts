@@ -1,7 +1,12 @@
 import { expect, test, type Page } from '@playwright/test'
 import { noTip } from './helpers/no-tip'
+import { textView } from './helpers/text-view'
 // The answer's first-time tip (V2 c20) is not what these tests are about.
-test.beforeEach(({ page }) => noTip(page))
+// The sura view's own listen bar (the new reader's pages: reader-build-0072.spec.ts).
+test.beforeEach(async ({ page }) => {
+  await noTip(page)
+  await textView(page)
+})
 
 // Human recitation (command 17): nothing goes to mp3quran before the press, the page and ayah buttons play with the
 // ayah lit, pause/resume/stop work, the single ayah stops at its end, no CSP error, offline disables the button.

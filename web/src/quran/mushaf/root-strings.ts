@@ -1,0 +1,135 @@
+import type { Lang } from '../../../../shared/api'
+
+// Search by root (add-on 0072-add144 §2): its strings in the ten languages, Arabic first (Arabic and English reviewed,
+// the other eight machine-translated like the rest of the interface). No Latin inside the Arabic (CLAUDE.md §8): the
+// sources are named in Arabic, and the corpus's address is the link's target, not its text.
+export type RootStrings = {
+  /** The field's hint on «الجذر». */
+  rootHint: string
+  /** {root} the root's letters apart, {n} its words, {m} their ayat. */
+  rootResults: string
+  rootNone: string
+  rootSuggest: string
+  /** A chip's label for a screen reader: {root}. */
+  rootChip: string
+  /** A word the two sources root differently: {word} (the Complex's word), {a} the corpus's root, {b} QUL's. */
+  rootTwo: string
+  /** In rootTwo, where one source gives no root. */
+  rootNoRoot: string
+  /** Under the results: where the roots and the text come from; the link (rootSite) follows it. */
+  rootFrom: string
+  rootSite: string
+}
+
+export const ROOTS: Record<Lang, RootStrings> = {
+  ar: {
+    rootHint: 'اكتب جذرًا، مثل: ر ح م',
+    rootResults: 'الجذر {root}: {n} موضعًا في {m} آية',
+    rootNone: 'لا جذر بهذه الحروف في بيانات الجذور.',
+    rootSuggest: 'جذور قريبة مما كتبت:',
+    rootChip: 'ابحث بالجذر {root}',
+    rootTwo: 'يختلف المصدران في جذر «{word}»: {a} في المدوّنة، و{b} في المكتبة القرآنية الشاملة',
+    rootNoRoot: 'لا جذر',
+    rootFrom: 'الجذور من «المدوّنة القرآنية العربية» بجامعة ليدز، وقوبلت كلمةً كلمةً بالمكتبة القرآنية الشاملة. والنص من ملف مجمع الملك فهد، رواية حفص.',
+    rootSite: 'موقع المدوّنة',
+  },
+  en: {
+    rootHint: 'Type a root in Arabic letters, e.g. ر ح م',
+    rootResults: 'Root {root}: {n} places in {m} ayahs',
+    rootNone: 'No root with these letters in the roots data.',
+    rootSuggest: 'Roots close to what you typed:',
+    rootChip: 'Search by the root {root}',
+    rootTwo: 'The two sources differ on the root of «{word}»: {a} in the Corpus, {b} in QUL',
+    rootNoRoot: 'no root',
+    rootFrom: 'Roots from the Quranic Arabic Corpus (University of Leeds), compared word by word with QUL (Quranic Universal Library). The text is from the King Fahd Complex’s file, Hafs.',
+    rootSite: 'The Corpus’s site',
+  },
+  ur: {
+    rootHint: 'عربی حروف میں مادہ لکھیں، جیسے: ر ح م',
+    rootResults: 'مادہ {root}: {m} آیات میں {n} مقامات',
+    rootNone: 'مادوں کے ڈیٹا میں ان حروف کا کوئی مادہ نہیں۔',
+    rootSuggest: 'آپ کے لکھے کے قریب مادے:',
+    rootChip: 'مادہ {root} سے تلاش کریں',
+    rootTwo: '«{word}» کے مادے میں دونوں مصادر مختلف ہیں: کارپس میں {a}، اور جامع قرآنی کتب خانے میں {b}',
+    rootNoRoot: 'کوئی مادہ نہیں',
+    rootFrom: 'مادے «قرآنی عربی کارپس» (جامعہ لیڈز) سے، جامع قرآنی کتب خانے سے لفظ بہ لفظ موازنے کے ساتھ۔ متن شاہ فہد کمپلیکس کی فائل سے، روایت حفص۔',
+    rootSite: 'کارپس کی ویب سائٹ',
+  },
+  id: {
+    rootHint: 'Tulis akar dengan huruf Arab, mis. ر ح م',
+    rootResults: 'Akar {root}: {n} tempat dalam {m} ayat',
+    rootNone: 'Tidak ada akar dengan huruf ini dalam data akar.',
+    rootSuggest: 'Akar yang dekat dengan tulisan Anda:',
+    rootChip: 'Cari dengan akar {root}',
+    rootTwo: 'Kedua sumber berbeda tentang akar «{word}»: {a} dalam Corpus, {b} dalam QUL',
+    rootNoRoot: 'tanpa akar',
+    rootFrom: 'Akar dari Quranic Arabic Corpus (Universitas Leeds), dibandingkan kata demi kata dengan QUL. Teks dari berkas Kompleks Raja Fahd, Hafs.',
+    rootSite: 'Situs Corpus',
+  },
+  ms: {
+    rootHint: 'Tulis akar dengan huruf Arab, cth. ر ح م',
+    rootResults: 'Akar {root}: {n} tempat dalam {m} ayat',
+    rootNone: 'Tiada akar dengan huruf ini dalam data akar.',
+    rootSuggest: 'Akar yang hampir dengan tulisan anda:',
+    rootChip: 'Cari dengan akar {root}',
+    rootTwo: 'Kedua-dua sumber berbeza tentang akar «{word}»: {a} dalam Corpus, {b} dalam QUL',
+    rootNoRoot: 'tiada akar',
+    rootFrom: 'Akar daripada Quranic Arabic Corpus (Universiti Leeds), dibandingkan perkataan demi perkataan dengan QUL. Teks daripada fail Kompleks Raja Fahd, Hafs.',
+    rootSite: 'Laman Corpus',
+  },
+  tr: {
+    rootHint: 'Arap harfleriyle bir kök yazın, ör. ر ح م',
+    rootResults: '{root} kökü: {m} ayette {n} yer',
+    rootNone: 'Kök verisinde bu harflerle bir kök yok.',
+    rootSuggest: 'Yazdığınıza yakın kökler:',
+    rootChip: '{root} köküyle ara',
+    rootTwo: 'İki kaynak «{word}» kelimesinin kökünde ayrılıyor: Corpus’ta {a}, QUL’da {b}',
+    rootNoRoot: 'kök yok',
+    rootFrom: 'Kökler Quranic Arabic Corpus’tan (Leeds Üniversitesi), QUL ile kelime kelime karşılaştırıldı. Metin Kral Fahd Kompleksi’nin dosyasından, Hafs.',
+    rootSite: 'Corpus’un sitesi',
+  },
+  fr: {
+    rootHint: 'Écrivez une racine en lettres arabes, p. ex. ر ح م',
+    rootResults: 'Racine {root} : {n} occurrences dans {m} versets',
+    rootNone: 'Aucune racine avec ces lettres dans les données des racines.',
+    rootSuggest: 'Racines proches de ce que vous avez écrit :',
+    rootChip: 'Rechercher la racine {root}',
+    rootTwo: 'Les deux sources diffèrent sur la racine de «{word}» : {a} dans le Corpus, {b} dans QUL',
+    rootNoRoot: 'sans racine',
+    rootFrom: 'Racines du Quranic Arabic Corpus (Université de Leeds), comparées mot à mot avec QUL. Le texte vient du fichier du Complexe du roi Fahd, Hafs.',
+    rootSite: 'Le site du Corpus',
+  },
+  es: {
+    rootHint: 'Escriba una raíz en letras árabes, p. ej. ر ح م',
+    rootResults: 'Raíz {root}: {n} lugares en {m} aleyas',
+    rootNone: 'Ninguna raíz con estas letras en los datos de raíces.',
+    rootSuggest: 'Raíces cercanas a lo que escribió:',
+    rootChip: 'Buscar por la raíz {root}',
+    rootTwo: 'Las dos fuentes difieren en la raíz de «{word}»: {a} en el Corpus, {b} en QUL',
+    rootNoRoot: 'sin raíz',
+    rootFrom: 'Raíces del Quranic Arabic Corpus (Universidad de Leeds), comparadas palabra por palabra con QUL. El texto es del archivo del Complejo Rey Fahd, Hafs.',
+    rootSite: 'El sitio del Corpus',
+  },
+  bn: {
+    rootHint: 'আরবি অক্ষরে একটি মূল লিখুন, যেমন ر ح م',
+    rootResults: 'মূল {root}: {m}টি আয়াতে {n}টি স্থান',
+    rootNone: 'মূলের তথ্যে এই অক্ষরের কোনো মূল নেই।',
+    rootSuggest: 'আপনার লেখার কাছাকাছি মূল:',
+    rootChip: '{root} মূল দিয়ে খুঁজুন',
+    rootTwo: '«{word}»-এর মূলে দুই উৎস ভিন্ন: কর্পাসে {a}, QUL-এ {b}',
+    rootNoRoot: 'মূল নেই',
+    rootFrom: 'মূল কুরআনিক অ্যারাবিক কর্পাস (লিডস বিশ্ববিদ্যালয়) থেকে, QUL-এর সঙ্গে শব্দে শব্দে মিলিয়ে। পাঠ বাদশাহ ফাহাদ কমপ্লেক্সের ফাইল থেকে, হাফস।',
+    rootSite: 'কর্পাসের সাইট',
+  },
+  hi: {
+    rootHint: 'अरबी अक्षरों में मूल लिखें, जैसे ر ح م',
+    rootResults: 'मूल {root}: {m} आयतों में {n} स्थान',
+    rootNone: 'मूलों के डेटा में इन अक्षरों का कोई मूल नहीं।',
+    rootSuggest: 'आपके लिखे के क़रीब मूल:',
+    rootChip: 'मूल {root} से खोजें',
+    rootTwo: '«{word}» के मूल में दोनों स्रोत अलग हैं: कॉर्पस में {a}, QUL में {b}',
+    rootNoRoot: 'कोई मूल नहीं',
+    rootFrom: 'मूल क़ुरआनिक अरबिक कॉर्पस (लीड्स विश्वविद्यालय) से, QUL से शब्दशः मिलाकर। पाठ शाह फ़हद परिसर की फ़ाइल से, हफ़्स।',
+    rootSite: 'कॉर्पस की साइट',
+  },
+}

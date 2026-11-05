@@ -1,76 +1,48 @@
 import { useEffect, useState } from 'react'
-import { api } from '../api/base'
 import { getQfExtras, knownQfExtras } from './qf-extras'
 import { matchSura, type QcfWord } from './qcf-match'
 import { loadMushaf } from './uthmani'
+import { familyOf, fetchPageWords, loadPageFont } from './mushaf/pages'
+import { isReady } from './mushaf/packages'
+import { getMushafPrefs } from './mushaf/editions'
 
-// «صفحة» in Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2): the Madinah Mushaf's own lines, each page in
-// its own font (bundled in the app from web/public/qcf/v2, scripts/qf/qcf-fonts.mjs, credited «من Quran Foundation»).
-// The words of a page and their glyph codes are QF Content, not bundled: our server gives them (GET /api/qf/page/:n,
-// six days of cache) while QF_EXTRAS is on. A page is drawn in QCF only when every word on it matches the King Fahd
-// Complex's Uthmanic word letter for letter (qcf-match.ts, add65 §4); otherwise, offline, or with the flag off, the
-// page is exactly as before (the Complex's text in its font).
+// «نص المصحف بلا صفحات» in Quran Foundation's QCF V2 glyphs (add-on 0072-add71 §2; Talal, 5 Nov 2026: an additional
+// choice, «بخط صفحات طبعة ١٤٢٢هـ» in «المصاحف», off by default, the Complex's own text in its font staying the
+// default). The page fonts are not in the app: from the 1422 package when it is on this device, else from QF's
+// documented CDN while online (mushaf/pages.ts), each checked by its SHA-256. The words of a page and their glyph
+// codes are QF Content, not bundled: our server gives them (GET /api/qf/page/:n, six days of cache) while QF_EXTRAS is
+// on, or the package's Content Sync copy. A page is drawn in QCF only when every word on it matches the King Fahd
+// Complex's Uthmanic word letter for letter (qcf-match.ts, add65 §4); otherwise, offline without the package, or with
+// the flag off, the page is exactly as before (the Complex's text in its font).
 
-type Index = { font: string; pages: number; bytes: number }
-/** The fonts are in this build (vite.config.ts); `typeof` keeps the module loadable where the define has not run. */
-export const QCF_IN_BUILD: boolean = typeof __QCF_FONTS__ === 'boolean' ? __QCF_FONTS__ : false
+const online = () => typeof navigator === 'undefined' || navigator.onLine !== false
+/** The choice is on and its fonts can come (the 1422 package here, or a connection). */
+export const qcfTextOn = () => getMushafPrefs().qcfText && (isReady('v2') || online())
 /** Asked once a few seconds after start, never waited for (App.tsx), so «صفحة» knows before it opens: nothing is
- *  asked when the fonts are not in this build. */
+ *  asked unless the choice is on. */
 export function prefetchQcf() {
-  if (!QCF_IN_BUILD) return
+  if (!qcfTextOn()) return
   void getQfExtras()
-  void qcfFontsHere()
-}
-let index: Promise<Index | null> | null = null
-let indexKnown: Index | null | undefined
-/** The fonts are in this build (web/public/qcf/index.json answers as JSON). */
-export function qcfFontsHere(): Promise<Index | null> {
-  index ??= fetch('/qcf/index.json').then(
-    async (r) => (indexKnown = r.ok && /json/.test(r.headers.get('content-type') ?? '') ? ((await r.json()) as Index) : null),
-    () => (indexKnown = null),
-  )
-  return index
 }
 
-export const qcfFamily = (page: number) => `QCF2 p${page}`
-const faces = new Map<number, Promise<boolean>>()
-/** Adds a page's font to the document once; true when it has loaded. */
-export function loadQcfFont(page: number): Promise<boolean> {
-  let p = faces.get(page)
-  if (!p) {
-    p =
-      typeof document === 'undefined' || typeof FontFace === 'undefined'
-        ? Promise.resolve(false)
-        : (() => {
-            const face = new FontFace(qcfFamily(page), `url(/qcf/v2/p${page}.woff2) format('woff2')`, { display: 'block' })
-            document.fonts.add(face)
-            return face.load().then(
-              () => true,
-              () => false,
-            )
-          })()
-    faces.set(page, p)
-  }
-  return p
-}
+export const qcfFamily = (page: number) => familyOf('v2', page)
+/** A page's 1422 font, checked (mushaf/pages.ts); true when it has loaded. */
+export const loadQcfFont = (page: number): Promise<boolean> => loadPageFont('v2', page)
 
 export type QcfPage = { page: number; words: QcfWord[] }
 const pages = new Map<number, Promise<QcfPage | null>>()
-/** A page's words from our server with its font loaded; null when it cannot be had. A failed request is asked again
- *  on a later visit; an answer is kept for this visit (the server's copy is under their week). */
+/** A page's words (the 1422 package's synced copy, else our server) with its font loaded; null when it cannot be
+ *  had. A failed page is asked again on a later visit; an answer is kept for this visit. */
 export function qcfPage(page: number): Promise<QcfPage | null> {
   let p = pages.get(page)
   if (!p) {
     p = (async () => {
-      const r = await fetch(api(`/api/qf/page/${page}`)).catch(() => null)
-      if (!r?.ok) {
+      const words = await fetchPageWords('v2', page)
+      if (!words || !(await loadQcfFont(page))) {
         pages.delete(page)
         return null
       }
-      const j = (await r.json().catch(() => null)) as { page?: number; words?: QcfWord[] } | null
-      if (j?.page !== page || !Array.isArray(j.words)) return null
-      if (!(await loadQcfFont(page))) return null
-      return { page, words: j.words }
+      return { page, words }
     })().catch(() => null)
     pages.set(page, p)
   }
@@ -88,13 +60,21 @@ const WAIT_MS = 1500
  *  is asked in the background for the next sura opened. Undefined only while waiting, at most WAIT_MS. */
 export function useQcfPages(list: number[], sura: number, count: number, on: boolean): Map<number, QcfPage> | undefined {
   const k = on ? `${sura}|${list.join(',')}` : ''
-  const ready = on && QCF_IN_BUILD && knownQfExtras()?.pages === true && !!indexKnown
+  const ready = on && qcfTextOn() && knownQfExtras()?.pages === true
   const [v, setV] = useState<{ k: string; m: Map<number, QcfPage> } | null>(null)
+  const [, setAsked] = useState(0)
   useEffect(() => {
     if (!on) return
     if (!ready) {
-      // Asked once, in the background (fonts in the build only): nothing on the screen waits for it.
-      prefetchQcf()
+      // Asked in the background (the choice on only): nothing on the screen waits for it; the Complex's text shows,
+      // and the glyphs follow once the server says it has the pages.
+      if (qcfTextOn() && knownQfExtras() === null) {
+        let alive = true
+        void getQfExtras().then((x) => alive && x.pages && setAsked((n) => n + 1))
+        return () => {
+          alive = false
+        }
+      }
       return
     }
     let alive = true

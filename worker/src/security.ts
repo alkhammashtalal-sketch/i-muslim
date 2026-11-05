@@ -12,8 +12,12 @@ const CSP = [
   // while QF_EXTRAS is on; it is here already because the app's CSP travels inside the iOS and Android builds.
   // blob: the downloaded sura in the browser, played from its Cache Storage copy (reply 0056 أ).
   "media-src 'self' blob: https://cdn.mp3quran.net https://download.quranicaudio.com",
-  // And downloaded on the user's press, to play with no connection (reply 0056 أ; web/src/quran/downloads.ts).
-  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://api.open-meteo.com",
+  // And downloaded on the user's press, to play with no connection (reply 0056 أ; web/src/quran/downloads.ts). The third:
+  // Quran Foundation's documented font CDN, for the mushaf prints downloaded at the person's request and the online
+  // preview (Talal, 5 Nov 2026; web/src/quran/mushaf/cdn.ts). Fetched as bytes and loaded as FontFace from them, so
+  // font-src stays 'self'.
+  // The fourth: Open-Meteo, the sky's weather and temperature from the place's rounded position (sky-options-0072).
+  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com",
   "manifest-src 'self'",
   "worker-src 'self'",
   "object-src 'none'",

@@ -72,6 +72,17 @@ export default defineConfig(({ mode }) => {
     },
   }
 
+  // No QCF page fonts in any build (Talal, 5 Nov 2026, relay/w1/0072-talal-final-1.2.md): the base app ships none, and
+  // each print is a download from Quran Foundation's documented CDN at the person's request (src/quran/mushaf/
+  // packages.ts). web/public/qcf (outside git) stays for scripts/qf/mushaf-assets.mjs's manifests and the tests.
+  const noPageFonts: Plugin = {
+    name: 'muslim-no-page-fonts',
+    apply: 'build',
+    closeBundle() {
+      fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })
+    },
+  }
+
   const nativeShell: Plugin = {
     name: 'muslim-native-shell',
     transformIndexHtml: {
@@ -82,10 +93,12 @@ export default defineConfig(({ mode }) => {
     closeBundle() {
       const dir = path.resolve(here, 'dist/sounds')
       for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (serverOnly(`sounds/${f}`)) fs.rmSync(path.join(dir, f))
-      // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2; 604 files, about 94 MB): in the phone apps only with
-      // QCF_IN_APP=1, a size Talal decides (relay/w1/0072-review-queue/qf-report.md). Without them «صفحة» on the phone
-      // stays the Complex's text (web/src/quran/qcf.ts finds no qcf/index.json).
-      if (process.env.QCF_IN_APP !== '1') fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })
+      // The 1439 print's package files (Talal, 5 Nov 2026: its header and «عن المصحف» inside the 1439 package, not in
+      // the base app): the phones download them from the server on request (web/src/quran/mushaf/packages.ts), so
+      // they leave the app's copy of public/. The web build keeps them: it is that server.
+      fs.rmSync(path.resolve(here, 'dist/mushaf/nashr'), { recursive: true, force: true })
+      const about = path.resolve(here, 'dist/mushaf/about')
+      for (const f of fs.existsSync(about) ? fs.readdirSync(about) : []) if (/^hafs-\d+\.jpg$/.test(f)) fs.rmSync(path.join(about, f))
     },
   }
 
@@ -95,11 +108,10 @@ export default defineConfig(({ mode }) => {
       __ASK_MOCK__: JSON.stringify(process.env.VITE_ASK_MODE === 'mock'),
       // '' on the web; the Worker's origin in the native build (web/src/api/base.ts).
       __API_BASE__: JSON.stringify(apiBase),
-      // Quran Foundation's QCF page fonts are in this build (add-on 0072-add71 §2): web/public/qcf fetched, and on the
-      // phones only with QCF_IN_APP=1. Without them the app never asks about the pages.
-      __QCF_FONTS__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/qcf/index.json')) && (!native || process.env.QCF_IN_APP === '1')),
       // «الإصدار 1.0.0» in «عن التطبيق» and the settings (reply 0042), read from the build.
       __APP_VERSION__: JSON.stringify(pkg.version),
+      // Whether this build carries search by root's data (add-on 0072-add144 §2): its row in «المصادر والشكر» shows only then.
+      __ROOTS_DATA__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/roots/roots.json'))),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {
@@ -117,6 +129,7 @@ export default defineConfig(({ mode }) => {
     server: process.env.VITE_API_PROXY ? { proxy: { '/api': { target: process.env.VITE_API_PROXY, changeOrigin: true } } } : undefined,
     plugins: [
       react(),
+      noPageFonts,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The
       // polyfills are those core-js finds the code calling (modernPolyfills: true), in their own chunk run first.
@@ -142,7 +155,7 @@ export default defineConfig(({ mode }) => {
               // The shamsa of the share images (620 KB, add-on 0072-add10 §3) is fetched when a sheet opens.
               // The app icons' thumbnails (add-on 0072-add31 §2) are the iPhone app's settings only; the web never shows them.
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
-              globIgnores: ['**/qcf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*'],
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*'],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -167,10 +180,24 @@ export default defineConfig(({ mode }) => {
                   },
                 },
                 {
-                  // A QCF page font once shown stays for offline (add-on 0072-add71 §2; their guide allows caching them).
-                  urlPattern: ({ url }) => /^\/qcf\/v2\/p\d{1,3}\.woff2$/.test(url.pathname),
-                  handler: 'CacheFirst',
-                  options: { cacheName: 'qcf-fonts', expiration: { maxEntries: 700 }, cacheableResponse: { statuses: [200] } },
+                  // «عن المصحف» of the riwayat (scripts/qf/mushaf-assets.mjs): asked again when online, the kept copy
+                  // offline. JSON and images only (a missing file is answered with the app's page, which must not stay).
+                  // Not the 1439 print's header and pages: they are kept in its package (src/quran/mushaf/packages.ts),
+                  // and the page fonts are no longer on this server (Talal, 5 Nov 2026: from QF's CDN, at the person's
+                  // request).
+                  urlPattern: ({ url }) => /^\/mushaf\/about\/(index\.json|(?!hafs-)[\w.-]+)$/.test(url.pathname),
+                  handler: 'StaleWhileRevalidate',
+                  options: {
+                    cacheName: 'mushaf-assets',
+                    expiration: { maxEntries: 80 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) =>
+                          response && /json|font|octet-stream|image/.test(response.headers.get('content-type') ?? '') ? response : null,
+                      },
+                    ],
+                  },
                 },
                 {
                   // The tajweed spans and the word-by-word meanings (add-ons 0072-add65, 0072-add66; a few KB per sura):
@@ -180,6 +207,23 @@ export default defineConfig(({ mode }) => {
                   options: {
                     cacheName: 'qul',
                     expiration: { maxEntries: 400 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) => (response && /json/.test(response.headers.get('content-type') ?? '') ? response : null),
+                      },
+                    ],
+                  },
+                },
+                {
+                  // Search by root's data (add-on 0072-add144 §2; scripts/ingest/roots-build.mjs): fetched when «الجذر» is
+                  // first chosen, kept for offline, renewed when online. JSON only (a missing file is answered with the
+                  // app's page, which must not stay).
+                  urlPattern: ({ url }) => url.pathname === '/roots/roots.json',
+                  handler: 'StaleWhileRevalidate',
+                  options: {
+                    cacheName: 'roots',
+                    expiration: { maxEntries: 2 },
                     cacheableResponse: { statuses: [200] },
                     plugins: [
                       {

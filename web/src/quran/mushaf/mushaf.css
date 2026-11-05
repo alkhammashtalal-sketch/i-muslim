@@ -1,0 +1,160 @@
+/* The mushaf reader (add-on 0072-add129 §6–§7): the page on clean paper, the Complex's materials only; the chrome is
+   «مسلم»'s («سماء» tokens). Contrast of every text here ≥ 4.5 on its paper (relay …/reader-build/README). */
+
+.mr {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  display: flex;
+  flex-direction: column;
+  background: var(--mp-paper);
+  color: var(--mp-ink);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  --mp-paper: #f6f4ef;
+  --mp-ink: #1d1914;
+  --mp-muted: #5e564a;
+  --mp-select: rgba(30, 58, 107, 0.11);
+  --mp-recite: rgba(201, 162, 74, 0.24);
+  --mp-word: rgba(201, 162, 74, 0.55);
+  --mp-cover: #e6dece;
+  --mp-lit: rgba(201, 162, 74, 0.42);
+  --mp-bar: rgba(255, 255, 255, 0.94);
+  --mp-line: var(--border);
+}
+.mr.paper-white, .mp.paper-white { --mp-paper: #ffffff; --mp-cover: #e9e2d3; }
+.mr.paper-sepia, .mp.paper-sepia { --mp-paper: #f4ecd8; --mp-ink: #2a1e14; --mp-muted: #5a4c37; --mp-cover: #e3d6b8; }
+.mr.paper-night, .mp.paper-night {
+  --mp-paper: #16130f; --mp-ink: #efe8dc; --mp-muted: #b9ae9c; --mp-select: rgba(147, 197, 255, 0.16); --mp-recite: rgba(201, 162, 74, 0.26);
+  --mp-word: rgba(201, 162, 74, 0.5); --mp-cover: #3a332a; --mp-lit: rgba(201, 162, 74, 0.38); --mp-bar: rgba(34, 30, 25, 0.96); --mp-line: #3a332a;
+}
+
+.mr-pages { position: relative; flex: 1; min-height: 0; display: flex; direction: rtl; justify-content: center; touch-action: pan-y; overflow: hidden; }
+.mr-pages[data-spread] .mp + .mp { box-shadow: inset 1px 0 0 var(--mp-line); }
+
+.mp { position: relative; flex: none; background: var(--mp-paper); color: var(--mp-ink); overflow: hidden; }
+.mp-head {
+  position: absolute; inset: 0 12px auto 12px; height: 24px; display: flex; justify-content: space-between; align-items: center;
+  font: 500 13px/1.5 var(--font-ui); color: var(--mp-muted);
+}
+.mp-foot { position: absolute; inset: auto 0 0 0; height: 24px; display: grid; place-items: center; font: 600 13px/1 var(--font-ui); color: var(--mp-muted); }
+.mp-loading { position: absolute; inset: 40% 0 auto; text-align: center; color: var(--mp-muted); }
+.mp-body { position: absolute; left: 12px; right: 12px; display: flex; flex-direction: column; }
+.mp-line { display: flex; flex: none; flex-direction: row; direction: rtl; justify-content: space-between; align-items: center; white-space: nowrap; }
+.mp-line.is-center { justify-content: center; gap: 0.18em; }
+.mp-hdr { justify-content: center; align-items: center; }
+.mp-body.is-opening .mp-hdr { align-items: flex-start; }
+.mp-frame { position: relative; display: grid; place-items: center; background-size: 100% 100%; background-repeat: no-repeat; }
+.mp-frame span, .mp-sn { line-height: 1; color: var(--mp-ink); transition: opacity 150ms ease; }
+/* The 1439 frame is a light image on every paper: its name keeps the print's dark ink. */
+.mp-frame span { color: #1d1914; }
+.mw, .mw-end, .mg { line-height: inherit; color: var(--mp-ink); border-radius: 4px; }
+.mw, .mw-end { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.mw-end:focus-visible, .mw[role='button']:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.mw.is-selected, .mw-end.is-selected { background: var(--mp-select); }
+.mw.is-reciting, .mw-end.is-reciting { background: var(--mp-recite); }
+.mw.is-word { background: var(--mp-word); box-shadow: inset 0 -2px 0 var(--gold-dark); }
+.mw.is-lit { background: var(--mp-lit); }
+.mw.is-hidden { color: transparent; background: linear-gradient(var(--mp-cover), var(--mp-cover)) center / 100% 46% no-repeat; }
+.mw.is-revealed { background: var(--mp-select); }
+.mp-fallback { overflow: auto; padding-top: 8px; }
+.mp-fallback-note { color: var(--mp-muted); margin: 0 0 8px; }
+.mp-fallback-text { font-size: calc(22px * var(--rd-quran-scale, 1)); line-height: 2.2; text-align: justify; margin: 0; }
+.mp-fallback-num { background: none; border: 0; padding: 0; color: inherit; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mw, .mw-end { transition: background-color 150ms ease; }
+}
+
+/* Bars: «مسلم»'s own, over the page box edges, never over its lines (the page box shrinks between them). */
+.mr-top, .mr-bottom { flex: none; background: var(--mp-bar); color: var(--mp-ink); }
+.mr-top { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 8px; padding: 4px 8px; border-bottom: 1px solid var(--mp-line); }
+.mr-top .icon-btn { width: 44px; height: 44px; color: var(--mp-ink); }
+.mr-title { display: grid; text-align: center; line-height: 1.5; }
+.mr-title b { font: 600 16px/1.5 var(--font-ui); }
+.mr-title span { font: 400 13px/1.5 var(--font-ui); color: var(--mp-muted); }
+.mr-bottom { border-top: 1px solid var(--mp-line); padding: 4px 8px 6px; }
+.mr-slider { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; direction: rtl; }
+.mr-top-acts { display: flex; gap: 0; }
+.mr-top-acts .icon-btn { width: 44px; height: 44px; color: var(--mp-ink); }
+.mr-slider .icon-btn { width: 44px; height: 44px; color: var(--mp-ink); }
+.mr-slider input { width: 100%; accent-color: var(--primary); }
+.mr-tools { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; justify-content: space-between; }
+.mr-tool {
+  flex: 1 0 64px; min-height: 52px; display: grid; justify-items: center; align-content: center; gap: 2px; background: none; border: 0; border-radius: 12px;
+  color: var(--mp-ink); font: 500 12px/1.4 var(--font-ui); padding: 4px 2px;
+}
+.mr-tool[aria-pressed='true'] { background: var(--mp-select); }
+.mr-tool-ic { color: var(--gold-dark); display: grid; place-items: center; height: 24px; }
+.mr.paper-night .mr-tool-ic { color: #d8b86c; }
+.mr-due { display: flex; justify-content: space-between; gap: 8px; padding: 4px 12px; font: 13px/1.5 var(--font-ui); }
+.mr-due .text-link { min-height: 32px; }
+.mr-hifz { display: grid; gap: 8px; padding: 8px 12px 10px; }
+.mr-hint { margin: 0; color: var(--mp-muted); }
+.mr-hifz-acts { display: flex; gap: 8px; justify-content: flex-end; }
+.mr-q { margin: 0; font: 600 16px/1.5 var(--font-ui); }
+.mr-grades { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.mr-grade { min-height: 56px; display: grid; gap: 2px; text-align: center; border-radius: 14px; border: 1px solid var(--mp-line); background: var(--card); color: var(--text); padding: 6px; }
+.mr.paper-night .mr-grade { background: #221e19; color: var(--mp-ink); }
+.mr-grade .small { color: var(--muted); }
+.mr.paper-night .mr-grade .small { color: var(--mp-muted); }
+
+/* «المصاحف» and the other sheets */
+.ms-list { display: grid; gap: 12px; }
+.ms-print { border-radius: 18px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); padding: 8px 12px; display: grid; gap: 6px; }
+.ms-print[aria-current='true'] { box-shadow: inset 0 0 0 1.5px var(--primary); background: var(--tint-blue); }
+.ms-pick { display: grid; grid-template-columns: 1fr 44px; grid-template-rows: auto auto; align-items: center; text-align: start; min-height: 44px; background: none; border: 0; padding: 0; color: inherit; }
+.ms-pick .ms-radio { grid-row: 1 / 3; grid-column: 2; }
+.ms-t { display: block; font: 600 15px/1.5 var(--font-ui); color: var(--text); }
+.ms-s { display: block; font: 400 13px/1.5 var(--font-ui); color: var(--muted); }
+.ms-print[aria-current='true'] .ms-t, .ms-print[aria-current='true'] .ms-s { color: var(--primary); }
+.ms-radio { width: 44px; height: 44px; display: grid; place-items: center; }
+.ms-radio i { width: 22px; height: 22px; border-radius: 11px; box-shadow: inset 0 0 0 1.5px var(--muted); }
+[aria-current='true'] > .ms-pick .ms-radio i, [aria-checked='true'] > .ms-radio i { box-shadow: inset 0 0 0 7px var(--primary); }
+.ms-preview { position: relative; overflow: hidden; border-radius: 10px; }
+.ms-preview .mp { position: absolute; inset: 0 0 auto 0; pointer-events: none; }
+.ms-note { margin: 0; color: var(--muted); }
+.ms-acts, .ms-offline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ms-confirm { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+/* A print's package (Talal, 5 Nov 2026): its progress, its message, the text view's 1422 choice, the «المعلّم» note. */
+.ms-progress { inline-size: 100%; block-size: 6px; accent-color: var(--primary); }
+.ms-err { color: var(--text); }
+.ms-qcf { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; min-height: 44px; padding: 6px 12px; }
+.ms-qcf > span { display: grid; gap: 2px; }
+.mr-note { display: block; margin: 4px auto 0; min-height: 44px; font-size: 13px; }
+.ms-row-wrap { display: flex; gap: 8px; align-items: center; }
+.ms-row { flex: 1; text-align: start; min-height: 56px; border-radius: 16px; border: 0; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); padding: 6px 12px; color: inherit; }
+.ms-row[aria-pressed='true'] { box-shadow: inset 0 0 0 1.5px var(--primary); background: var(--tint-blue); }
+.ms-h { font: 600 14px/1.5 var(--font-ui); color: var(--muted); margin: 8px 0 0; }
+.ms-opts { display: grid; gap: 8px; }
+.ms-opt { display: grid; grid-template-columns: 44px 1fr; align-items: center; min-height: 56px; text-align: start; border-radius: 16px; border: 0; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 4px 12px 4px 0; }
+[dir='rtl'] .ms-opt { padding: 4px 0 4px 12px; }
+.ms-opt[aria-checked='true'] { box-shadow: inset 0 0 0 1.5px var(--primary); background: var(--tint-blue); }
+.ms-key { list-style: none; padding: 0; margin: 4px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+.ms-key li { display: grid; grid-template-columns: 16px 1fr; align-items: center; gap: 8px; min-height: 32px; font: 14px/1.5 var(--font-ui); }
+.ms-key i { width: 14px; height: 14px; border-radius: 7px; }
+.ms-about { margin: 8px 0 0; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--border); background: #fff; }
+.ms-about img { display: block; width: 100%; height: auto; }
+.ms-papers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.ms-paper { min-height: 56px; display: flex; align-items: center; gap: 10px; border-radius: 16px; border: 0; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: var(--text); padding: 6px 12px; font: 500 15px/1.5 var(--font-ui); }
+.ms-paper[aria-checked='true'] { box-shadow: inset 0 0 0 1.5px var(--primary); }
+.ms-swatch { width: 28px; height: 28px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.18); background: var(--mp-paper, #f6f4ef); }
+.ms-paper.paper-white .ms-swatch { background: #ffffff; }
+.ms-paper.paper-cream .ms-swatch { background: #f6f4ef; }
+.ms-paper.paper-sepia .ms-swatch { background: #f4ecd8; }
+.ms-paper.paper-night .ms-swatch { background: #16130f; }
+
+/* Search and «خطتي» */
+.mushaf-search .field { width: 100%; min-height: 48px; margin: 12px 0 4px; font-size: 18px; }
+.ms-results { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
+.ms-result { display: grid; gap: 4px; width: 100%; text-align: start; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 8px 12px; }
+.ms-ayah { font-size: calc(22px * var(--rd-quran-scale, 1)); line-height: 2.2; color: var(--text); }
+.ms-ayah mark { background: var(--tint-gold); color: inherit; border-radius: 4px; }
+/* Search by root (add144 §2): a word the two sources root differently says so under its ayah; the near roots as chips. */
+.ms-root-two { color: var(--text); }
+.ms-root-suggest .rd-chip { font-size: 18px; }
+.hp-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.hp-row { display: flex; gap: 8px; align-items: center; }
+.hp-open { flex: 1; display: grid; text-align: start; min-height: 56px; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 6px 12px; }
+
+/* Transliteration under an ayah (add130 §1.2): Quran Foundation's line, as it comes, apart from the Arabic. */
+.translit { direction: ltr; text-align: left; font: italic 15px/1.6 var(--font-ui); color: var(--muted); margin: 2px 0 0; }

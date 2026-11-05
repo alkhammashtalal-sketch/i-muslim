@@ -120,7 +120,7 @@
 
 ### 2. صفحات المصحف بخطوط QCF V2: لا رخصة في مواقع المجمع، فلم تُبنَ
 - لا تنشر مواقع المجمع خطوط QCF V2 (خط لكل صفحة من 604)، ولا رخصة لها: ليست في موقع الخطوط، ولا في صفحة التطبيقات https://qurancomplex.gov.sa/apps/، ولا في «خدمة تضمين المحتوى» https://qurancomplex.gov.sa/embed-isdarat/ (إطارات iframe لكتب مصورة على موقعهم، لا ملفات).
-- أقرب ما في المجمع: برنامج «مصحف المدينة النبوية للنشر الحاسوبي» لويندوز https://nashr.qurancomplex.gov.sa/ (الإصدار 3.16، 134 ميغابايت)، «يتضمن خط الرسم العثماني الموافق لمصحف المدينة النبوية بروايتي حفص وورش»، وليس في صفحته نص رخصة لإعادة توزيع خطوطه. فلم يُنزَّل.
+- أقرب ما في المجمع: برنامج «مصحف المدينة النبوية للنشر الحاسوبي» لويندوز https://nashr.qurancomplex.gov.sa/ (الإصدار 3.16، 134 ميغابايت)، «يتضمن خط الرسم العثماني الموافق لمصحف المدينة النبوية بروايتي حفص وورش»، وليس في صفحته نص رخصة لإعادة توزيع خطوطه. **ثم (الملحق 0072-add129 §2):** نُزّل الإصدار 3.16 وفُتح للقراءة وحدها في `data/sources/qurancomplex-nashr/` (خارج git) دون أن يُشغَّل، وأُخذ منه ملفان وحدهما لترويسة طبعة 1439: إطار السورة `Hafs-souraframe.png` وخط اسمها `QCF4_QBSML.ttf`، يُعرف كل منهما ببصمته SHA-256 ويُنسخ كما هو بالسكربت `scripts/qf/mushaf-assets.mjs` إلى `web/public/mushaf/nashr/` (خارج git). الإطار والخط مستعملان بإذن حصل عليه طلال (4 نوفمبر 2026). وأساس الإذن إفادة طلال بأن المجمع أبلغه به، وقد اعتمدها بصفته مالك التطبيق (توجيهه 5 نوفمبر 2026). ولم يطّلع المنفّذ على وثيقة الإذن، والقرار في `docs/DECISIONS.md`.
 - النسخ المعروفة من QCF V2 (Quran.com وQUL) عند غير المجمع، فلا تُعدّ رخصة بشرط طلال.
 - **ولو وُجدت الرخصة:** خطوط QCF ترمّز كل كلمة برمز خاص (منطقة الاستعمال الخاص) لا بحروفها، فالنص المرسوم طبقة رموز غير `quran.jsonl`، ويحتاج جدول تحويل من خارج المجمع.
 - **طريق مرخّص من غير المجمع (سؤال لطلال):** شروط Quran Foundation (المصدر «ك») §3.1، بنصها: «except for caching and bundling font files and Mushaf images as described below. A Developer may cache or bundle font files and Mushaf images obtained through QF APIs or documented CDN URLs for use in an Application if the Developer maintains an active account in the Developer Console and credits Quran Foundation in a reasonably accessible place in the Application or its associated credits. The files may be distributed only as an integrated part of the Application.» هذا لا يحقق شرط «من موقع المجمع» حرفيًا، ويبقى فيه قيد رموز الكلمات أعلاه.
@@ -351,3 +351,85 @@
 - مخفي، لا معطّل (`WORD_AUDIO = false` في `web/src/quran/word-audio.ts`).
 - الموصل جاهز لعامل QF: `GET /api/qf/word-audio/<sura>/<aya>/<word>`، ويعيد `{ audio_url }`. يُطلب للآيات التي تطابق قسمتها قسمة QUL وحدها (`split` في ملف كل سورة).
 - السطر الخفيف «المس أي كلمة لمعناها» ما دام الصوت مخفيًا.
+
+## الطبعات تنزيلًا اختياريًا: مصادر الحزم (قرار طلال 5 نوفمبر 2026)
+**القرار في `docs/DECISIONS.md`** («طبعات المصحف تنزيلًا اختياريًا»). وما بُني:
+
+| ما في الحزمة | من أين | البصمة |
+| --- | --- | --- |
+| خطوط الصفحات الـ604 (1439: QCF V4، 1422: QCF V2، 1405: QCF V1) | روابط QF الموثقة في «Font Rendering» (`https://verses.quran.foundation/fonts/quran/hafs/{v1,v2}/woff2/p{N}.woff2`، `…/hafs/v4/colrv1/woff2/p{N}.woff2`) من الجهاز مباشرة، بلا مفتاح | `web/src/quran/mushaf/font-sha256/{v1,v2,v4}.json`، ومعها المجموع |
+| خط أسماء السور (1422 و1405) | `https://verses.quran.foundation/fonts/quran/surah-names/v1/sura_names.woff2` | `font-sha256/extras.json` |
+| ترويسة 1439 (الإطار وQCF4_QBSML) و«عن المصحف» لحفص | خادم التطبيق (`/mushaf/nashr/…`، `/mushaf/about/hafs-*.jpg`)، كما يقدّمها تطبيق الويب | `font-sha256/extras.json` |
+| كلمات الصفحات ورموزها | خادمنا وحده بـ Content Sync: `GET /api/qf/mushaf/:codes?from=&to=`، من لقطة `mushafs` (1 لـ V2، و2 لـ V1)، خلف `QF_SYNC` | يطابقها التطبيق بنص المجمع كلمة كلمة قبل الرسم (`qcf-match.ts`) |
+
+- **الاستثناء التقني من «من الخادم وحده» في (ك):** للخطوط وحدها، بنص §3.1 المقتبس في `docs/DECISIONS.md`.
+  - لا تمر الخطوط بخادمنا، ولا تُحفظ إلا داخل التطبيق.
+  - ويُذكر المصدر حيث تُرسم: «خطوط صفحات المصحف من Quran Foundation».
+- **تصحيحات الخطوط:** دليلهم يوصي بـ«a refresh or invalidation strategy for cached files». والبصمة في التطبيق ثابتة:
+  - الخط الذي يصحَّح عندهم بعد البناء لا يطابق بصمته، فلا يُرسم، ويُعرض نص المجمع.
+  - وتحمل البصمةَ الجديدةَ نسخةُ التطبيق التالية بعد مراجعة الفرق (`node scripts/qf/mushaf-assets.mjs --only=manifests`).
+- **بيانات Content Sync:**
+  - تُزامَن عند الاتصال إذا مضت ستة أيام.
+  - وتبقى مستعملة بلا اتصال كما تسمح شروطهم.
+  - وإن قال QF إن المورد لم يعد عامًا (`snapshot_not_found`) حُذفت النسخة.
+- **ما لم يُتحقق منه حيًا:** حقول صف `mushaf_word` غير موثقة بمثال في دليلهم.
+  - يقرؤها العامل بالأسماء الموثقة في «Font Rendering» (`page_number`، `line_number`، `position`، `char_type_name`، `code_v1`/`code_v2`، و`text`).
+  - وإن لم يقرأ صفًا أجاب بأسماء الحقول وحدها (`error: 'shape'`) لتُصلَح المطابقة.
+  - وحتى يُنشر المسار ويُفتح `QF_SYNC` على next، تقرأ الطبعة المنزَّلة كلماتها من الخادم مع الاتصال كما كانت، وتقول ذلك.
+- **أين تُحفظ:**
+  - في الجوالين: `@capacitor/filesystem` في `Library/NoCloud/muslim-offline/mushaf/` على iOS، لا يُنسخ إلى iCloud ولا يحذفه النظام. وفي مجلد ملفات التطبيق على أندرويد، وقاعدتا النسخ الاحتياطي تستثنيان `muslim-offline/`. بلا إضافة أصلية جديدة.
+  - في المتصفح: Cache Storage «mushaf-packages» مع `navigator.storage.persist()`.
+  - وحصة WebKit لا تسري على ملفات الجوال، لأنها ليست في تخزين الويب. نص WebKit (Safari 17 وiOS 17): «For other apps, the origin quota is up to 15% of the total disk space».
+
+
+## أسطر طبعة 1439 (الملحق 0072-add144 §1، قرار طلال 5 نوفمبر 2026)
+- **المشكلة:** `line_number` عند QF لرموز V2 يضع علامة نهاية الآية أول السطر التالي في 573 سطرًا من 362 صفحة، والمطبوع 1439 (`standard39-2.pdf`) لا يفعل ذلك.
+- **المصدر:** جدول QUL «KFGQPC V4 layout (1441H print)»، المورد 19، من معاينته العامة صفحة صفحة: `https://qul.tarteel.ai/resources/mushaf-layout/19?page=N` (لا حساب ولا تنزيل). ومعه للمقارنة المورد 10 «KFGQPC V2 layout (1421H print)» والمورد 15 «KFGQPC V1 layout (1405H print)».
+  - جُلبت الصفحات 1812 يوم 5 نوفمبر 2026 من 13:06:16 إلى 14:11:46 بتوقيت غرينتش، طلبًا بعد طلب، بفاصل ثانية على الأقل بعد كل جواب.
+  - المحفوظ في `data/sources/qul-layouts/{v4,v2,v1}-pages/pN.html` (خارج git)، ولكل ملف رابطه وبصمته ووقته في `manifest.jsonl`.
+- **الرخصة:**
+  - لسان «Licence» للموارد 19 و10 و15 بنصه: «We don’t have copyright information for this resource.»
+  - والأسئلة الشائعة لـQUL (https://qul.tarteel.ai/faq، قُرئت 5 نوفمبر 14:13 غرينتش): «Yes, you can use QUL data in commercial projects. However, please review the licensing terms for each resource. Some data may have restrictions or require attribution, while others are freely available for commercial use.»
+  - ولا شروط للمورد 19 غير سطر اللسان أعلاه. والمعتمد إذن الأسئلة الشائعة الذي قبله طلال لبيانات QUL (add64 §2)، ويُذكر المصدر في «المصادر والشكر» (`data/sources.json`، الصف `qul`).
+  - والجدول أرقام أسطر ومواضع كلمات، لا نص ولا رسم. والكلمات ورموزها تبقى من QF عبر خادمنا كما كانت.
+- **ما في التطبيق:** `web/src/quran/mushaf/lines-1439.json`، يبنيه `scripts/qf/lines-1439.mjs`: لكل صفحة ولكل سطر أول رمز فيه (كلمة QF وموضع الرمز فيها) وعدد رموزه.
+  - يطبّقه `lines-1439.ts` على طبعة 1439 وحدها، بعد مطابقة الحروف (`checkPrintPage`).
+  - والصفحة التي لا توافق كلماتُها الجدولَ رمزًا رمزًا تُعرض بنص المجمع.
+  - لا يتغير رمز ولا خط ولا كلمة. وتبقى بصمة الخط ومطابقة رقم الآية كما هما.
+- **المطابقة بالمطبوع:** الـPDF صور بلا طبقة نص (640 صفحة، صورة واحدة في كل صفحة، لا خط ولا نص). فقُورن بالصورة:
+  - ألوان علامات الآيات في كل سطر.
+  - وأول كلمة وآخر كلمة في كل سطر، بمطابقة صورة رمز V4 بصورة السطر.
+  - ثم بالعين في 32 صفحة.
+  - طابق جدول QUL المطبوع إلا في سطرين، أُخذ حدّهما من المطبوع نفسه:
+    - 92:13: المطبوع ينهي السطر 12 بـ«كُلَّ مَا».
+    - 254:7: المطبوع ينهي السطر 6 بـ«بَعۡدَ» ويبدأ السطر 7 بـ«مَا».
+  - التفاصيل والصور في `relay/w1/0072-review-queue/reader-build/lines-1439/README.md`.
+- **1422 و1405:** لم يتغير عرضهما.
+  - أسطر QF لرموز V2 هي جدول QUL لطبعة 1421 (المورد 10)، إلا رمزًا واحدًا في الصفحة 254. وأسطر V1 هي جدول QUL لطبعة 1405 (المورد 15) بالكلمة.
+  - وفي الجدولين 573 و566 سطرًا تبدأ بعلامة آية، ولا مطبوع لهما عندنا لنعرف.
+
+## البحث بالجذر: مصدراه (الملحق 0072-add144 §2، قرار طلال 5 نوفمبر 2026)
+**المصدران خارج جدول القسم 2 في CLAUDE.md، ولا يُستعملان إلا بقرار هذا الملحق.** وهما للربط «كلمة ← جذر» وحده؛ والآية المعروضة نص المجمع لرواية حفص كما هو (`web/public/uthmani/hafs.json`)، ولا يُعرض من نص المصدرين حرف. والتقرير بأرقامه في `relay/w1/0072-review-queue/reader-build/root-search/README.md`.
+
+### الأساس: المدوّنة القرآنية العربية (Quranic Arabic Corpus، جامعة ليدز، الإصدار 0.4)
+- **صفحة التنزيل الرسمية** `https://corpus.quran.com/download/` (قُرئت 5 نوفمبر 2026، `data/sources/quranic-corpus/manifest.jsonl` بالبصمة): «To download version 0.4 of the Quranic Arabic Corpus morphological data, please enter a contact e-mail address. This is for verification purposes only, and will not be made public or given to any third parties». **فلم يُنزَّل الملف** (أمر المنسّق: يتوقف ما يحتاج بريدًا). ولم يُؤخذ من نسخة أخرى ولا من GitHub.
+- **رخصته بنصها** (في الصفحة نفسها، وهي رأس الملف): «Permission is granted to copy and distribute verbatim copies of this file, but CHANGING IT IS NOT ALLOWED. — This annotation can be used in any website or application, provided its source (the Quranic Arabic Corpus) is clearly indicated, and a link is made to http://corpus.quran.com to enable users to keep track of changes. — This copyright notice shall be included in all verbatim copies of the text, and shall be reproduced appropriately in all works derived from or containing substantial portion of this file.» و«License: GNU General Public License»، ونصها الكامل (الإصدار 3) في `https://corpus.quran.com/license.jsp`.
+- **ما يلزمنا منها كما بُني:** الملف يُحفظ كما جاء في `data/sources/quranic-corpus/` (خارج git) ولا يُغيَّر. يُذكر المصدر بوضوح مع رابط `corpus.quran.com` تحت نتائج البحث بالجذر وفي «المصادر والشكر». ويحمل ملف البيانات المشتق (`roots.json`) رأس الملف بحروفه في الحقل `notice`.
+- **أسئلة لطلال:**
+  - رخصة GPL على بيانات مشتقة داخل تطبيق iOS في المتجر.
+  - شرط إشعار الحقوق وفيه اسم شخص، والقسم 14 في CLAUDE.md. ولم يُكتب الاسم في الواجهة.
+
+### المقارنة: جذور QUL (Word root)
+- **التنزيل** (`Download sqlite`) يطلب حسابًا. وتبويب «Preview» عام بلا حساب: آية واحدة في كل صفحة، كل كلمة بنص `text_qpc_hafs` وجذرها تحتها: `https://qul.tarteel.ai/resources/morphology/76?ayah=S:A`.
+- **الجلب:** `scripts/ingest/qul-roots-fetch.mjs` يقرأ الصفحات بالترتيب، طلبًا واحدًا كل ثانية على الأقل. ويتوقف عند أول خطأ أو 429، وعند أي صفحة لا تحمل رقم الآية المطلوبة.
+- **الحفظ:** في `data/sources/qul-roots/<sura>.json`، ومع كل آية بصمة صفحتها ورابطها ووقتها، و`manifest.jsonl`.
+- **رخصته:** تبويب الرخصة للمورد: «We don’t have copyright information for this resource.»؛ والأساس إذن الأسئلة الشائعة في QUL الذي قبله طلال (0072-add64 §2).
+
+### القواعد كما بُنيت (`scripts/ingest/roots-build.mjs`، `web/src/quran/mushaf/roots.ts`)
+- **مطابقة الكلمات:** تُربط كلمات كل مصدر بكلماتنا بموضعها إذا تساوى عدد كلمات الآية. وإلا فلا يُربط إلا ما اتفقت حروفه بالترتيب، ويُذكر الباقي في التقرير. ولا يُفرض ربط.
+- **الحسم:**
+  - ما اتفق عليه المصدران يُوضع تحت جذره.
+  - وما اختلفا فيه يُحسم بمعجم مطبوع قُرئ في الكتاب نفسه، ويُكتب الحكم في `scripts/ingest/roots-decisions.json` بالصفحة.
+  - وإن لم يُحسم وُضعت الكلمة تحت الجذرين، مع سطر تحت الآية يذكر الخلاف. **ولا جذر من عندنا.**
+- **البناء:** لا تُبنى البيانات للتطبيق إلا من المصدرين معًا. والبناء من QUL وحده (`--qul-only`) معاينة محلية لا تدخل `web/public`.
+- **حين لا تكون البيانات:** يبقى خيار «الجذر» على رسالته السابقة، ويُخفى سطر المدوّنة في «المصادر والشكر» (`__ROOTS_DATA__`).

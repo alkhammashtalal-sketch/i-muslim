@@ -3,7 +3,8 @@
 // worker only (it holds the keys; worker/src/qf-extras.ts runs the same four checks on each sura): BASE is a worker
 // with QF_EXTRAS on, a local `npm run dev` in worker/ with the keys in its secrets, or next once the flag is on.
 //   BASE=https://i-muslim-next.alkhammashtalal.workers.dev node scripts/qf/qf-timing-check.mjs [--write]
-// Prints, for each of the ten: QF's matching reciter (id and name) or why none, then 114/114 or the failing suras.
+// Prints, for each of the ten and for «المعلّم» (config `muallim`): QF's matching reciter (id and name) or why none,
+// then 114/114 or the failing suras. QF_IDS=12 checks only those ids (here al-Husary's Muallim).
 // --write puts the ids that pass all 114 in worker/src/config/qf-extras.json `passed` (and each matched id in `qf`),
 // for window 1 to review and commit; nothing else is written, and nothing of QF's content is kept.
 import fs from 'node:fs'
@@ -42,7 +43,11 @@ for (const c of cfg.reciters) {
   const hit = candidates.find((x) => x.mp3quran === c.mp3quran)
   console.log(`${c.ar} (mp3quran ${c.mp3quran}): ${hit ? `QF ${hit.qf} «${hit.name}»` : 'no single Hafs murattal match in QF\'s chapter reciters'}`)
 }
-const ids = process.env.QF_IDS ? process.env.QF_IDS.split(',').map(Number) : candidates.map((x) => x.qf)
+// Al-Husary's teaching recitation for «المعلّم» (config `muallim`), as the worker found it in QF's list (its id with
+// the style Muallim), checked the same way.
+const muallim = list.body?.muallimCandidate ?? null
+console.log(`المعلّم (config muallim, QF ${cfg.muallim?.qf ?? '—'}): ${muallim ? `QF ${muallim.qf} «${muallim.name}»` : 'not in QF\'s chapter reciters with the style Muallim'}`)
+const ids = process.env.QF_IDS ? process.env.QF_IDS.split(',').map(Number) : [...candidates.map((x) => x.qf), ...(muallim ? [muallim.qf] : [])]
 if (!ids.length) {
   console.error('None of the ten matched in QF\'s list')
   process.exit(1)
@@ -58,13 +63,14 @@ for (const id of ids) {
     if (r.status === 404 && s === 1) break
     await sleep(500) // two requests a second at most
   }
-  const name = cfg.reciters.find((x) => x.mp3quran === candidates.find((c) => c.qf === id)?.mp3quran)?.ar ?? `QF ${id}`
+  const name = id === muallim?.qf ? cfg.muallim.ar : (cfg.reciters.find((x) => x.mp3quran === candidates.find((c) => c.qf === id)?.mp3quran)?.ar ?? `QF ${id}`)
   console.log(`${name} (QF ${id}): ${failed.length ? `out, ${failed.length} sura(s) fail: ${failed.slice(0, 3).join('; ')}` : 'passes 114/114'}`)
   if (!failed.length) passed.push(id)
 }
 console.log(`passed: ${passed.join(', ') || 'none'}; audio origins: ${[...origins].join(', ')}`)
 if (process.argv.includes('--write')) {
-  cfg.passed = passed
+  // With QF_IDS, only those ids were checked: the others keep what an earlier run wrote.
+  cfg.passed = process.env.QF_IDS ? [...new Set([...cfg.passed.filter((x) => !ids.includes(x)), ...passed])].sort((a, b) => a - b) : passed
   for (const c of cfg.reciters) c.qf = candidates.find((x) => x.mp3quran === c.mp3quran)?.qf ?? c.qf
   fs.writeFileSync(CFG, JSON.stringify(cfg, null, 2) + '\n')
   console.log('written to worker/src/config/qf-extras.json')

@@ -4,12 +4,19 @@ import { AyahSheet, type WordStart } from './AyahSheet'
 import { loadPrefs, savePrefs } from './prefs'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
+import { PAGES } from '../v2/reading/meta'
 import { Reciters } from '../v2/reading/Reciters'
 import { DownloadsPage } from '../v2/reading/Downloads'
 import { ReaderDisplayPage } from '../v2/reading/ReaderDisplay'
 import { Saved } from '../v2/reading/Saved'
 import { Ward } from '../v2/reading/Ward'
 import { SuraView } from './SuraView'
+import { MushafReader, startPage } from './mushaf/MushafReader'
+import { edition, useMushafPrefs } from './mushaf/editions'
+import { useEditionReady } from './mushaf/pages'
+import { SearchPage } from './mushaf/SearchPage'
+import { HifzPlan } from './mushaf/HifzViews'
+import { useI18n } from '../i18n'
 import './quran.css'
 
 type Props = {
@@ -29,6 +36,14 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const internal = useRef(false)
   const route = useRoute()
   const page = route.view === 'quran' ? route.page : undefined
+  const mushafPage = route.view === 'quran' ? route.mushafPage : undefined
+  // The new reader (add-on 0072-add129): a print's pages when «صفحة» is chosen, the print is not «نص المصحف بلا
+  // صفحات», and it can be drawn here (its fonts, the server's pages, and for 1439 the palettes); else SuraView as before.
+  const prefs = useMushafPrefs()
+  const ed = prefs.edition === 'text' ? null : edition(prefs.edition)
+  const ready = useEditionReady(ed)
+  const { lang } = useI18n()
+  const pageMode = (loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah')) === 'mushaf'
 
   // A route change we did not cause (deep link, back/forward, index search) scrolls to and opens the ayah.
   useEffect(() => {
@@ -61,7 +76,19 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     navigate(path, { replace: true })
   }
 
+  if (mushafPage && ready !== false) {
+    if (ready === undefined) return <p className="small reader-state" role="status">…</p>
+    return <MushafReader key="mushaf" page={mushafPage} onAsk={onAsk} onReport={onReport} />
+  }
+  if (sura && pageMode && ed && ready) return <MushafReader key="mushaf" page={startPage(sura, aya)} focus={aya ? { sura, aya } : null} onAsk={onAsk} onReport={onReport} />
+  if (sura && pageMode && ed && ready === undefined) return <p className="small reader-state" role="status">…</p>
   if (!sura) {
+    if (mushafPage) {
+      // The print cannot be drawn here: the page's sura in the reader as before.
+      return <SuraFromPage page={mushafPage} />
+    }
+    if (page === 'search') return <SearchPage />
+    if (page === 'hifz') return <HifzPlan />
     // The reader's own pages (reply 0032 C): saved, my portion, reciters.
     if (page === 'saved') return <Saved />
     if (page === 'ward') return <Ward />
@@ -108,4 +135,13 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
       )}
     </>
   )
+}
+
+/** /quran/page/N where no print can be drawn: the sura of that page, at its first ayah, in SuraView. */
+function SuraFromPage({ page }: { page: number }) {
+  useEffect(() => {
+    const [s, a] = PAGES[page - 1] ?? [1, 1]
+    navigate(quranPath(s, a), { replace: true })
+  }, [page])
+  return null
 }

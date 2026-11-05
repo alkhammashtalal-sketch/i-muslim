@@ -1,0 +1,55 @@
+{
+ "about": "The packages' other files, by path under the app's server (or QF's CDN for the names font), bytes and full SHA-256 (scripts/qf/mushaf-assets.mjs --only=manifests).",
+ "names": {
+  "path": "qcf/surah-names-v1.woff2",
+  "bytes": 88560,
+  "sha256": "0d8576e3f343a2a01f56cf12af27acad16e01ab023251d6fd368f5165843878b"
+ },
+ "nashr": [
+  {
+   "path": "mushaf/nashr/hafs-souraframe.png",
+   "bytes": 50387,
+   "sha256": "31c4a848ae0a9838f030c8723a7d47f8437a123c90f3bbc7dfa35b9e46a240be"
+  },
+  {
+   "path": "mushaf/nashr/QCF4_QBSML.ttf",
+   "bytes": 1602176,
+   "sha256": "5ecd75d72ad54df78f3d3bb402c82cd294e769f7a8b3110b2548685327726345"
+  }
+ ],
+ "aboutHafs": {
+  "pdf": "standard39-2.pdf",
+  "pages": [
+   {
+    "path": "mushaf/about/hafs-608.jpg",
+    "bytes": 191878,
+    "sha256": "3d7ebf70e8347aba0cbf151f37ff4321cbbfc0573dd7a03f8e2c16a6abf4406d",
+    "pdfPage": 608
+   },
+   {
+    "path": "mushaf/about/hafs-609.jpg",
+    "bytes": 199997,
+    "sha256": "71b607d2204f4594721788962065d7cc476d030aad614e0266a5ac81a02697bb",
+    "pdfPage": 609
+   },
+   {
+    "path": "mushaf/about/hafs-610.jpg",
+    "bytes": 197750,
+    "sha256": "5189a341f13e74b1620dca46df4291f15bc87c729e8a67873e31fd97427757e6",
+    "pdfPage": 610
+   },
+   {
+    "path": "mushaf/about/hafs-611.jpg",
+    "bytes": 218915,
+    "sha256": "069008006394630201ae68676bcb893f4b483cf0ede91294d3d6186f59e18bf8",
+    "pdfPage": 611
+   },
+   {
+    "path": "mushaf/about/hafs-612.jpg",
+    "bytes": 222239,
+    "sha256": "6f8333e657ed14926fefb216fe7d76ee7ca5d6a416b960a447b796edcbe23768",
+    "pdfPage": 612
+   }
+  ]
+ }
+}

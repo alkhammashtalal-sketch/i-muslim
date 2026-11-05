@@ -26,6 +26,14 @@ import type { WordStart } from './AyahSheet'
 import { AyahWords } from './AyahWords'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { WORD } from './word-strings'
+import { getMushafPrefs, useMushafPrefs } from './mushaf/editions'
+import { knownReady } from './mushaf/pages'
+import { mushafPagePath, navigate } from './route'
+import { pageOf } from '../v2/reading/meta'
+import { useTranslit } from './mushaf/translit'
+import { MORE, MUSHAF } from './mushaf/strings'
+import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
+import { IcMushaf } from './mushaf/icons'
 
 type Props = {
   sura: number
@@ -123,6 +131,10 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   const [data, setData] = useState<{ key: string; s: SuraResponse | null } | 'error' | null>(null)
   const [attempt, setAttempt] = useState(0)
   const [displayOpen, setDisplayOpen] = useState(false)
+  // «المصاحف» from the text view too (Talal, 5 Nov 2026): the prints are downloads, so the sheet that downloads them
+  // must open where the reader starts, before any print is on the device.
+  const [masahif, setMasahif] = useState<null | 'list' | 'about' | 'tajweed'>(null)
+  const [aboutKey, setAboutKey] = useState('hafs')
   const display = useReaderDisplay()
   // No English meaning in the Arabic interface (Talal, 6 October 19:00); the seven languages read their own.
   const withEn = mode === 'ayah' && lang !== 'ar'
@@ -161,7 +173,10 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   // Hafs in «صفحة» with the Complex's file here: the pages that Quran Foundation's QCF V2 fonts draw (add-on
   // 0072-add71 §2), only while the server has them on and each page matches; an empty map keeps every page as it was.
   // Not with «التجويد الملوّن» on: the QCF glyphs cannot carry the colours, so the coloured Complex text stays.
-  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], sura, s?.ayat.length ?? 0, mode === 'mushaf' && !!uth && !ownCount && !!s && !colors)
+  // Only when «بخط صفحات طبعة ١٤٢٢هـ» is chosen in «المصاحف» (Talal, 5 Nov 2026: an additional choice; the Complex's
+  // text in its font is the default).
+  const qcfChosen = useMushafPrefs().qcfText
+  const qcf = useQcfPages(s ? [...new Set(s.ayat.map((a) => a.page))] : [], sura, s?.ayat.length ?? 0, mode === 'mushaf' && !!uth && !ownCount && !!s && !colors && qcfChosen)
   // The ayat are on the page once the sura and, in «صفحة», the mushaf's file (and the QCF answer) have come (or failed).
   const shown = !!s && (mode !== 'mushaf' || (uth !== undefined && qcf !== undefined))
   const fontVar = { '--mushaf-font': `'${mushafFamily(mushaf)}'` } as CSSProperties
@@ -194,7 +209,14 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   const chooseMode = (m: ReadMode) => {
     setMode(m)
     savePrefs({ mode: m })
+    // «صفحة» with a print chosen that can be drawn here: the new reader's page (add-on 0072-add129), at this ayah.
+    const ed = getMushafPrefs().edition
+    if (m === 'mushaf' && ed !== 'text' && knownReady(ed)) navigate(mushafPagePath(pageOf(sura, selected ?? scrollTo ?? 1)))
   }
+  // Transliteration under each ayah in «آية» (add-on 0072-add130 §1.2): Quran Foundation's line through our server,
+  // shown as it comes, off by default.
+  const [translit, setTranslit] = useState<boolean>(() => loadPrefs().translit === true)
+  const tr = useTranslit(sura, mode === 'ayah' && translit)
 
   if (data === 'error')
     return (
@@ -286,7 +308,39 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
           <IcTextSize size={20} />
           {DISPLAY[lang].open}
         </button>
+        <button type="button" className="rdd-open" aria-haspopup="dialog" onClick={() => setMasahif('list')} data-testid="open-masahif">
+          <IcMushaf size={20} />
+          {MUSHAF[lang].masahif}
+        </button>
       </div>
+      <MasahifSheet
+        open={masahif === 'list'}
+        onClose={() => setMasahif(null)}
+        onAbout={(k) => {
+          setAboutKey(k)
+          setMasahif('about')
+        }}
+        onTajweed={() => setMasahif('tajweed')}
+        page={pageOf(sura, selected ?? scrollTo ?? 1)}
+        onChosen={() => {
+          setMasahif(null)
+          chooseMode('mushaf')
+        }}
+      />
+      <AboutSheet open={masahif === 'about'} onClose={() => setMasahif(null)} about={aboutKey} />
+      <TajweedSheet open={masahif === 'tajweed'} onClose={() => setMasahif(null)} />
+      {mode === 'ayah' && (
+        <div className="row reader-translit-row">
+          <label className="switch-row">
+            <input type="checkbox" checked={translit} onChange={(e) => {
+              setTranslit(e.target.checked)
+              savePrefs({ translit: e.target.checked })
+            }} data-testid="translit-toggle" />
+            <span>{MORE[lang].translit}</span>
+          </label>
+          {translit && tr && <p className="small">{MORE[lang].translitSource}</p>}
+        </div>
+      )}
       <ReaderDisplaySheet open={displayOpen} onClose={() => setDisplayOpen(false)} sura={sura} aya={selected ?? scrollTo ?? 1} />
       <MushafLinesNote pageMode={mode === 'mushaf' && !qcf?.size} />
 
@@ -404,6 +458,11 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
                           </AyahEnd>
                         </span>
                       </p>
+                      {translit && tr?.[a.aya] && (
+                        <p className="translit" lang="en-Latn" dir="ltr" data-testid="translit">
+                          {tr[a.aya]}
+                        </p>
+                      )}
                       {isSajda(sura, a.aya) && <SajdaBadge />}
                       {a.meaning ? (
                         <p className="translation" lang={s.meaning_lang ?? content} dir={contentDir(s.meaning_lang ?? content)}>

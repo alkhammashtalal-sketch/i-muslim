@@ -94,16 +94,16 @@
     "hi": "मदीना मुसहफ़ के पृष्ठों के फ़ॉन्ट उसकी पंक्तियों सहित, और उन क़ारियों की तिलावतें जिनकी समय-सारणी हमारे पहले स्रोत में जाँच में खरी नहीं उतरी, आयतों की समय-सारणी सहित"
    },
    "terms": {
-    "ar": "من واجهتهم البرمجية عبر خادمنا وحده؛ الصوت والتوقيت لا يُحفظان عندنا فوق أسبوع، والتنزيل عبر مزامنتهم وحدها، والخطوط محزومة في التطبيق بذكرهم.",
-    "en": "From their API through our server only; audio and timings are never kept over a week, downloads go through their Content Sync only, and the fonts are bundled with the app with their credit.",
-    "ur": "ان کے نظام سے صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، ڈاؤن لوڈ صرف ان کی ہم آہنگی سے، اور خطوط ان کے ذکر کے ساتھ ایپ میں شامل ہیں۔",
-    "id": "Dari API mereka melalui server kami saja; audio dan waktu ayat tidak disimpan lebih dari seminggu, unduhan hanya melalui Content Sync mereka, dan fon disertakan dalam aplikasi dengan menyebut mereka.",
-    "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, muat turun hanya melalui Content Sync mereka, dan fon disertakan dalam aplikasi dengan menyebut mereka.",
-    "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır, yazı tipleri onlar anılarak uygulamaya dahildir.",
-    "fr": "Depuis leur API, par notre serveur seulement ; l’audio et le minutage ne sont jamais gardés plus d’une semaine, les téléchargements passent par leur Content Sync seulement, et les polices sont intégrées à l’application avec leur mention.",
-    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, las descargas pasan solo por su Content Sync, y las fuentes van integradas en la aplicación con su mención.",
-    "bn": "তাদের সিস্টেম থেকে শুধু আমাদের সার্ভারের মাধ্যমে; অডিও ও সময়সূচি এক সপ্তাহের বেশি রাখা হয় না, ডাউনলোড শুধু তাদের সিঙ্ক দিয়ে, আর ফন্টগুলো তাদের উল্লেখসহ অ্যাপে যুক্ত।",
-    "hi": "उनके सिस्टम से केवल हमारे सर्वर के ज़रिए; आवाज़ और समय-सारणी एक सप्ताह से अधिक नहीं रखी जाती, डाउनलोड केवल उनके सिंक से, और फ़ॉन्ट उनके उल्लेख के साथ ऐप में शामिल हैं।"
+    "ar": "من واجهتهم البرمجية عبر خادمنا وحده؛ الصوت والتوقيت لا يُحفظان عندنا فوق أسبوع، والتنزيل عبر مزامنتهم وحدها. وخطوط صفحات المصحف تُنزَّل من روابطهم الموثقة بطلبك، وتُحفظ داخل التطبيق وحده بذكرهم.",
+    "en": "From their API through our server only; audio and timings are never kept over a week, and downloads go through their Content Sync only. The mushaf page fonts download from their documented links at your request, and are kept only inside the app, with their credit.",
+    "ur": "ان کے نظام سے صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، اور ڈاؤن لوڈ صرف ان کی ہم آہنگی سے۔ مصحف کے صفحات کے خطوط آپ کی درخواست پر ان کے دستاویزی روابط سے ڈاؤن لوڈ ہوتے ہیں، اور صرف ایپ کے اندر ان کے ذکر کے ساتھ رہتے ہیں۔",
+    "id": "Dari API mereka melalui server kami saja; audio dan waktu ayat tidak disimpan lebih dari seminggu, dan unduhan hanya melalui Content Sync mereka. Fon halaman mushaf diunduh dari tautan resmi mereka atas permintaan Anda, dan disimpan hanya di dalam aplikasi dengan menyebut mereka.",
+    "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, dan muat turun hanya melalui Content Sync mereka. Fon halaman mushaf dimuat turun daripada pautan rasmi mereka atas permintaan anda, dan disimpan hanya dalam aplikasi dengan menyebut mereka.",
+    "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır. Mushaf sayfa yazı tipleri isteğiniz üzerine belgelenmiş bağlantılarından indirilir ve onlar anılarak yalnızca uygulamanın içinde tutulur.",
+    "fr": "Depuis leur API, par notre serveur seulement ; l’audio et le minutage ne sont jamais gardés plus d’une semaine, et les téléchargements passent par leur Content Sync seulement. Les polices des pages du mushaf se téléchargent depuis leurs liens documentés à votre demande, et ne sont gardées que dans l’application, avec leur mention.",
+    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, y las descargas pasan solo por su Content Sync. Las fuentes de las páginas del mushaf se descargan de sus enlaces documentados cuando usted lo pide, y se guardan solo dentro de la aplicación, con su mención.",
+    "bn": "তাদের সিস্টেম থেকে শুধু আমাদের সার্ভারের মাধ্যমে; অডিও ও সময়সূচি এক সপ্তাহের বেশি রাখা হয় না, আর ডাউনলোড শুধু তাদের সিঙ্ক দিয়ে। মুসহাফের পৃষ্ঠার ফন্ট আপনার অনুরোধে তাদের নথিভুক্ত লিংক থেকে নামে, আর তাদের উল্লেখসহ শুধু অ্যাপের ভেতরে থাকে।",
+    "hi": "उनके सिस्टम से केवल हमारे सर्वर के ज़रिए; आवाज़ और समय-सारणी एक सप्ताह से अधिक नहीं रखी जाती, और डाउनलोड केवल उनके सिंक से। मुसहफ़ के पृष्ठों के फ़ॉन्ट आपके कहने पर उनके प्रलेखित लिंक से डाउनलोड होते हैं, और उनके उल्लेख के साथ केवल ऐप के अंदर रहते हैं।"
    },
    "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms",
    "fetched": [
@@ -129,34 +129,90 @@
     "hi": "तजवीद के रंग: QUL, Tarteel / Quran Foundation"
    },
    "take": {
-    "ar": "ألوان التجويد وأسماء أحكامه على كلمات مصحف المجمع، فيما طابقت حروفه حرفًا بحرف؛ ومعنى الكلمة كلمة كلمة لسبع لغات، من QuranWBW.com",
-    "en": "The tajweed colours and the names of its rules on the words of the Complex's mushaf, where its letters agree letter for letter; and the meaning word by word in seven languages, from QuranWBW.com",
-    "ur": "مجمع کے مصحف کے الفاظ پر تجوید کے رنگ اور احکام کے نام، جہاں حروف حرف بہ حرف ملیں؛ اور سات زبانوں میں لفظ بہ لفظ معنی، QuranWBW.com سے",
-    "id": "Warna tajwid dan nama hukumnya pada kata-kata mushaf Kompleks, bila hurufnya sama huruf demi huruf; dan arti kata per kata dalam tujuh bahasa, dari QuranWBW.com",
-    "ms": "Warna tajwid dan nama hukumnya pada perkataan mushaf Kompleks, apabila hurufnya sama huruf demi huruf; dan makna perkataan demi perkataan dalam tujuh bahasa, daripada QuranWBW.com",
-    "tr": "Kompleksin mushafındaki kelimeler üzerinde tecvid renkleri ve kurallarının adları, harfleri harfi harfine uyduğu yerde; ve yedi dilde kelime kelime anlam, QuranWBW.com'dan",
-    "fr": "Les couleurs du tajwid et le nom de ses règles sur les mots du mushaf du Complexe, là où ses lettres concordent lettre pour lettre ; et le sens mot à mot en sept langues, de QuranWBW.com",
-    "es": "Los colores del tajwid y el nombre de sus reglas sobre las palabras del mushaf del Complejo, donde sus letras coinciden letra por letra; y el significado palabra por palabra en siete idiomas, de QuranWBW.com",
-    "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষর অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে",
-    "hi": "कॉम्प्लेक्स के मुसहफ़ के शब्दों पर तजवीद के रंग और उसके नियमों के नाम, जहाँ अक्षर अक्षरशः मिलें; और सात भाषाओं में शब्दशः अर्थ, QuranWBW.com से"
+    "ar": "ألوان التجويد وأسماء أحكامه على كلمات مصحف المجمع، فيما طابقت حروفه حرفًا بحرف؛ ومعنى الكلمة كلمة كلمة لسبع لغات، من QuranWBW.com؛ وأسطر طبعة ١٤٣٩ (جدول «KFGQPC V4 layout»، المورد 19)، بعد مقابلتها بالمطبوع",
+    "en": "The tajweed colours and the names of its rules on the words of the Complex's mushaf, where its letters agree letter for letter; and the meaning word by word in seven languages, from QuranWBW.com; and the lines of the 1439 print (the «KFGQPC V4 layout» table, resource 19), checked against the print",
+    "ur": "مجمع کے مصحف کے الفاظ پر تجوید کے رنگ اور احکام کے نام، جہاں حروف حرف بہ حرف ملیں؛ اور سات زبانوں میں لفظ بہ لفظ معنی، QuranWBW.com سے؛ اور ۱۴۳۹ کے نسخے کی سطریں (جدول «KFGQPC V4 layout»، مورد 19)، مطبوعہ سے ملا کر",
+    "id": "Warna tajwid dan nama hukumnya pada kata-kata mushaf Kompleks, bila hurufnya sama huruf demi huruf; dan arti kata per kata dalam tujuh bahasa, dari QuranWBW.com; dan baris-baris cetakan 1439 (tabel «KFGQPC V4 layout», sumber daya 19), dicocokkan dengan cetakannya",
+    "ms": "Warna tajwid dan nama hukumnya pada perkataan mushaf Kompleks, apabila hurufnya sama huruf demi huruf; dan makna perkataan demi perkataan dalam tujuh bahasa, daripada QuranWBW.com; dan baris-baris cetakan 1439 (jadual «KFGQPC V4 layout», sumber 19), disemak dengan cetakannya",
+    "tr": "Kompleksin mushafındaki kelimeler üzerinde tecvid renkleri ve kurallarının adları, harfleri harfi harfine uyduğu yerde; ve yedi dilde kelime kelime anlam, QuranWBW.com'dan; ve 1439 baskısının satırları («KFGQPC V4 layout» tablosu, kaynak 19), baskıyla karşılaştırılarak",
+    "fr": "Les couleurs du tajwid et le nom de ses règles sur les mots du mushaf du Complexe, là où ses lettres concordent lettre pour lettre ; et le sens mot à mot en sept langues, de QuranWBW.com ; et les lignes de l'édition 1439 (la table «KFGQPC V4 layout», ressource 19), vérifiées sur l'imprimé",
+    "es": "Los colores del tajwid y el nombre de sus reglas sobre las palabras del mushaf del Complejo, donde sus letras coinciden letra por letra; y el significado palabra por palabra en siete idiomas, de QuranWBW.com; y las líneas de la edición de 1439 (la tabla «KFGQPC V4 layout», recurso 19), cotejadas con el impreso",
+    "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষর অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে; এবং ১৪৩৯ সংস্করণের লাইন («KFGQPC V4 layout» সারণি, উৎস 19), মুদ্রিত কপির সঙ্গে মিলিয়ে",
+    "hi": "कॉम्प्लेक्स के मुसहफ़ के शब्दों पर तजवीद के रंग और उसके नियमों के नाम, जहाँ अक्षर अक्षरशः मिलें; और सात भाषाओं में शब्दशः अर्थ, QuranWBW.com से; और 1439 संस्करण की पंक्तियाँ («KFGQPC V4 layout» तालिका, स्रोत 19), छपी प्रति से मिलाकर"
    },
    "terms": {
-    "ar": "إذن الأسئلة الشائعة في QUL بالاستعمال، ومنه التجاري، ويُذكر المصدر لكل مورد: نص التجويد Uthmani Tajweed، والكلمة بكلمة (92 و93 و94 و95 و96 و99 و44). ونص المجمع لا يتغير منه حرف.",
-    "en": "QUL's FAQ permits use, commercial use included, with each resource credited: the tajweed text Uthmani Tajweed and the word by word (92, 93, 94, 95, 96, 99, 44). Not a letter of the Complex's text changes.",
-    "ur": "QUL کے عام سوالات میں استعمال کی اجازت، تجارتی سمیت، ہر مورد کے حوالے کے ساتھ: تجوید کا متن Uthmani Tajweed اور لفظ بہ لفظ (92، 93، 94، 95، 96، 99، 44)۔ مجمع کے متن کا کوئی حرف نہیں بدلتا۔",
-    "id": "FAQ QUL mengizinkan penggunaan, termasuk komersial, dengan menyebut sumber tiap sumber daya: teks tajwid Uthmani Tajweed dan kata per kata (92, 93, 94, 95, 96, 99, 44). Tidak satu huruf pun teks Kompleks berubah.",
-    "ms": "Soalan lazim QUL membenarkan penggunaan, termasuk komersial, dengan menyebut sumber setiap sumber: teks tajwid Uthmani Tajweed dan perkataan demi perkataan (92, 93, 94, 95, 96, 99, 44). Tiada satu huruf pun teks Kompleks berubah.",
-    "tr": "QUL'ün SSS sayfası, her kaynak belirtilmek kaydıyla, ticari dahil kullanıma izin verir: tecvid metni Uthmani Tajweed ve kelime kelime (92, 93, 94, 95, 96, 99, 44). Kompleksin metninden tek harf değişmez.",
-    "fr": "La FAQ de QUL permet l'usage, commercial compris, chaque ressource étant citée : le texte de tajwid Uthmani Tajweed et le mot à mot (92, 93, 94, 95, 96, 99, 44). Pas une lettre du texte du Complexe ne change.",
-    "es": "Las preguntas frecuentes de QUL permiten el uso, también comercial, citando cada recurso: el texto de tajwid Uthmani Tajweed y el palabra por palabra (92, 93, 94, 95, 96, 99, 44). No cambia ni una letra del texto del Complejo.",
-    "bn": "QUL-এর প্রশ্নোত্তরে ব্যবহারের অনুমতি, বাণিজ্যিকসহ, প্রতিটি উৎসের উল্লেখসহ: তাজবীদের পাঠ Uthmani Tajweed ও শব্দে শব্দে (92, 93, 94, 95, 96, 99, 44)। কমপ্লেক্সের পাঠের একটি অক্ষরও বদলায় না।",
-    "hi": "QUL के सामान्य प्रश्नों में उपयोग की अनुमति, व्यावसायिक सहित, हर स्रोत के उल्लेख के साथ: तजवीद का पाठ Uthmani Tajweed और शब्दशः (92, 93, 94, 95, 96, 99, 44)। कॉम्प्लेक्स के पाठ का एक भी अक्षर नहीं बदलता।"
+    "ar": "إذن الأسئلة الشائعة في QUL بالاستعمال، ومنه التجاري، ويُذكر المصدر لكل مورد: نص التجويد Uthmani Tajweed، والكلمة بكلمة (92 و93 و94 و95 و96 و99 و44). ونص المجمع لا يتغير منه حرف. والجدول 19 أرقام أسطر لا نص.",
+    "en": "QUL's FAQ permits use, commercial use included, with each resource credited: the tajweed text Uthmani Tajweed and the word by word (92, 93, 94, 95, 96, 99, 44). Not a letter of the Complex's text changes. Table 19 is line numbers, not text.",
+    "ur": "QUL کے عام سوالات میں استعمال کی اجازت، تجارتی سمیت، ہر مورد کے حوالے کے ساتھ: تجوید کا متن Uthmani Tajweed اور لفظ بہ لفظ (92، 93، 94، 95، 96، 99، 44)۔ مجمع کے متن کا کوئی حرف نہیں بدلتا۔ جدول 19 سطروں کے نمبر ہیں، متن نہیں۔",
+    "id": "FAQ QUL mengizinkan penggunaan, termasuk komersial, dengan menyebut sumber tiap sumber daya: teks tajwid Uthmani Tajweed dan kata per kata (92, 93, 94, 95, 96, 99, 44). Tidak satu huruf pun teks Kompleks berubah. Tabel 19 berisi nomor baris, bukan teks.",
+    "ms": "Soalan lazim QUL membenarkan penggunaan, termasuk komersial, dengan menyebut sumber setiap sumber: teks tajwid Uthmani Tajweed dan perkataan demi perkataan (92, 93, 94, 95, 96, 99, 44). Tiada satu huruf pun teks Kompleks berubah. Jadual 19 ialah nombor baris, bukan teks.",
+    "tr": "QUL'ün SSS sayfası, her kaynak belirtilmek kaydıyla, ticari dahil kullanıma izin verir: tecvid metni Uthmani Tajweed ve kelime kelime (92, 93, 94, 95, 96, 99, 44). Kompleksin metninden tek harf değişmez. Tablo 19 satır numaralarıdır, metin değil.",
+    "fr": "La FAQ de QUL permet l'usage, commercial compris, chaque ressource étant citée : le texte de tajwid Uthmani Tajweed et le mot à mot (92, 93, 94, 95, 96, 99, 44). Pas une lettre du texte du Complexe ne change. La table 19 donne des numéros de ligne, pas de texte.",
+    "es": "Las preguntas frecuentes de QUL permiten el uso, también comercial, citando cada recurso: el texto de tajwid Uthmani Tajweed y el palabra por palabra (92, 93, 94, 95, 96, 99, 44). No cambia ni una letra del texto del Complejo. La tabla 19 son números de línea, no texto.",
+    "bn": "QUL-এর প্রশ্নোত্তরে ব্যবহারের অনুমতি, বাণিজ্যিকসহ, প্রতিটি উৎসের উল্লেখসহ: তাজবীদের পাঠ Uthmani Tajweed ও শব্দে শব্দে (92, 93, 94, 95, 96, 99, 44)। কমপ্লেক্সের পাঠের একটি অক্ষরও বদলায় না। সারণি 19 লাইনের নম্বর, পাঠ নয়।",
+    "hi": "QUL के सामान्य प्रश्नों में उपयोग की अनुमति, व्यावसायिक सहित, हर स्रोत के उल्लेख के साथ: तजवीद का पाठ Uthmani Tajweed और शब्दशः (92, 93, 94, 95, 96, 99, 44)। कॉम्प्लेक्स के पाठ का एक भी अक्षर नहीं बदलता। तालिका 19 पंक्तियों की संख्याएँ है, पाठ नहीं।"
    },
    "termsUrl": "https://qul.tarteel.ai/faq",
    "fetched": [
-    "2026-11-01"
+    "2026-11-01",
+    "2026-11-05"
    ],
    "site": "https://qul.tarteel.ai/"
+  },
+  {
+   "id": "qac",
+   "group": "quran",
+   "flag": "roots",
+   "name": {
+    "ar": "المدوّنة القرآنية العربية",
+    "en": "Quranic Arabic Corpus",
+    "ur": "قرآنی عربی کارپس",
+    "id": "Quranic Arabic Corpus",
+    "ms": "Quranic Arabic Corpus",
+    "tr": "Quranic Arabic Corpus",
+    "fr": "Quranic Arabic Corpus",
+    "es": "Quranic Arabic Corpus",
+    "bn": "কুরআনিক অ্যারাবিক কর্পাস",
+    "hi": "क़ुरआनिक अरबिक कॉर्पस"
+   },
+   "by": {
+    "ar": "جامعة ليدز",
+    "en": "University of Leeds",
+    "ur": "جامعہ لیڈز",
+    "id": "Universitas Leeds",
+    "ms": "Universiti Leeds",
+    "tr": "Leeds Üniversitesi",
+    "fr": "Université de Leeds",
+    "es": "Universidad de Leeds",
+    "bn": "লিডস বিশ্ববিদ্যালয়",
+    "hi": "लीड्स विश्वविद्यालय"
+   },
+   "take": {
+    "ar": "جذر كل كلمة من كلمات القرآن للبحث بالجذر (الإصدار ٠٫٤)، مقابَلًا كلمةً كلمةً بجذور المكتبة القرآنية الشاملة؛ وما اختلفا فيه يُعرض بالجذرين. ولا يُعرض من نصها شيء: الآية من نص المجمع",
+    "en": "The root of every word of the Quran, for search by root (version 0.4), compared word by word with QUL's roots; where the two differ, both roots are shown. None of its text is shown: the ayah is the Complex's text",
+    "ur": "تلاش بہ مادہ کے لیے قرآن کے ہر لفظ کا مادہ (ورژن ۰٫۴)، جامع قرآنی کتب خانے کے مادوں سے لفظ بہ لفظ موازنے کے ساتھ؛ جہاں دونوں مختلف ہوں وہاں دونوں مادے دکھائے جاتے ہیں۔ اس کا متن نہیں دکھایا جاتا: آیت مجمع کے متن سے ہے",
+    "id": "Akar setiap kata Al-Qur'an untuk pencarian akar (versi 0.4), dibandingkan kata demi kata dengan akar QUL; bila keduanya berbeda, kedua akar ditampilkan. Teksnya tidak ditampilkan: ayat dari teks Kompleks",
+    "ms": "Akar setiap perkataan Al-Quran untuk carian akar (versi 0.4), dibandingkan perkataan demi perkataan dengan akar QUL; apabila kedua-duanya berbeza, kedua-dua akar ditunjukkan. Teksnya tidak ditunjukkan: ayat daripada teks Kompleks",
+    "tr": "Kökle arama için Kur'an'ın her kelimesinin kökü (sürüm 0.4), QUL'ün kökleriyle kelime kelime karşılaştırılmış; ikisi ayrıldığında iki kök de gösterilir. Metninden bir şey gösterilmez: ayet Kompleksin metnidir",
+    "fr": "La racine de chaque mot du Coran, pour la recherche par racine (version 0.4), comparée mot à mot avec les racines de QUL ; là où les deux diffèrent, les deux racines sont montrées. Rien de son texte n'est montré : le verset est le texte du Complexe",
+    "es": "La raíz de cada palabra del Corán, para la búsqueda por raíz (versión 0.4), comparada palabra por palabra con las raíces de QUL; donde las dos difieren, se muestran ambas raíces. No se muestra nada de su texto: la aleya es el texto del Complejo",
+    "bn": "মূল দিয়ে খোঁজার জন্য কুরআনের প্রতিটি শব্দের মূল (সংস্করণ ০.৪), QUL-এর মূলের সঙ্গে শব্দে শব্দে মিলিয়ে; যেখানে দুটি ভিন্ন, সেখানে দুই মূলই দেখানো হয়। এর পাঠ দেখানো হয় না: আয়াত কমপ্লেক্সের পাঠ",
+    "hi": "मूल से खोज के लिए क़ुरआन के हर शब्द का मूल (संस्करण 0.4), QUL के मूलों से शब्दशः मिलाकर; जहाँ दोनों अलग हों, वहाँ दोनों मूल दिखाए जाते हैं। इसका पाठ नहीं दिखाया जाता: आयत कॉम्प्लेक्स के पाठ से है"
+   },
+   "terms": {
+    "ar": "رخصة جنو العمومية مع شروط استعمال المدوّنة: تُستعمل في أي موقع أو تطبيق مع ذكر مصدرها بوضوح ورابط إلى موقعها، ولا يُغيَّر ملفها، ويُذكر إشعار حقوقها في كل عمل مشتق منه",
+    "en": "The GNU General Public License with the Corpus's terms of use: it may be used in any website or application with its source clearly indicated and a link to its site; its file is not changed; its copyright notice is reproduced in any work derived from it",
+    "ur": "گنو جنرل پبلک لائسنس، کارپس کی شرائطِ استعمال کے ساتھ: کسی بھی ویب سائٹ یا ایپ میں استعمال، مصدر کے واضح ذکر اور اس کی ویب سائٹ کے لنک کے ساتھ؛ اس کی فائل نہیں بدلی جاتی؛ اس سے ماخوذ ہر کام میں اس کا حقوق کا نوٹس شامل ہوتا ہے",
+    "id": "GNU General Public License dengan syarat penggunaan Corpus: boleh dipakai di situs atau aplikasi apa pun dengan sumbernya disebut jelas dan tautan ke situsnya; berkasnya tidak diubah; pemberitahuan hak ciptanya dicantumkan dalam setiap karya turunannya",
+    "ms": "GNU General Public License dengan syarat penggunaan Corpus: boleh digunakan di mana-mana laman atau aplikasi dengan sumbernya disebut dengan jelas dan pautan ke lamannya; failnya tidak diubah; notis hak ciptanya disertakan dalam setiap karya terbitan daripadanya",
+    "tr": "GNU Genel Kamu Lisansı ve Corpus'un kullanım şartları: kaynağı açıkça belirtilip sitesine bağlantı verilerek her site veya uygulamada kullanılabilir; dosyası değiştirilmez; telif bildirimi ondan türetilen her çalışmada yer alır",
+    "fr": "La licence publique générale GNU avec les conditions d'utilisation du Corpus : utilisable dans tout site ou application, sa source clairement indiquée avec un lien vers son site ; son fichier n'est pas modifié ; sa notice de copyright figure dans toute œuvre qui en dérive",
+    "es": "La Licencia Pública General de GNU con las condiciones de uso del Corpus: puede usarse en cualquier sitio o aplicación indicando claramente su fuente con un enlace a su sitio; su archivo no se modifica; su aviso de derechos figura en toda obra derivada de él",
+    "bn": "জিএনইউ জেনারেল পাবলিক লাইসেন্স, কর্পাসের ব্যবহারের শর্তসহ: উৎস স্পষ্টভাবে উল্লেখ করে ও তার সাইটের লিংক দিয়ে যেকোনো সাইট বা অ্যাপে ব্যবহার করা যায়; তার ফাইল বদলানো হয় না; তা থেকে উদ্ভূত প্রতিটি কাজে তার স্বত্বের বিজ্ঞপ্তি থাকে",
+    "hi": "जीएनयू जनरल पब्लिक लाइसेंस, कॉर्पस की उपयोग की शर्तों के साथ: स्रोत साफ़ बताकर और उसकी साइट का लिंक देकर किसी भी साइट या ऐप में उपयोग; उसकी फ़ाइल नहीं बदली जाती; उससे बने हर काम में उसकी कॉपीराइट सूचना रहती है"
+   },
+   "termsUrl": "https://corpus.quran.com/download/",
+   "site": "https://corpus.quran.com/"
   },
   {
    "id": "quranenc",
