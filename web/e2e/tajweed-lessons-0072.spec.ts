@@ -143,8 +143,19 @@ test('Arabic: every section, every verse, heading and note byte for byte, each p
 test('a verse is laid as two halves, one under the other at 390, the « ... » kept in its text but not shown', async ({ page }) => {
   await open(page, 'ar', 1)
   const v = page.locator('#lsn-tajweed .tj-bait').first()
-  const [a, b] = await v.locator('.tj-sh').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().toJSON() as DOMRect))
+  // the text's own boxes (a range), not the halves' blocks: the first half to the right, the second to the left
+  const [a, b, box] = await v.evaluate((p) => {
+    const r = (e: Element) => {
+      const g = document.createRange()
+      g.selectNodeContents(e)
+      return g.getBoundingClientRect().toJSON() as DOMRect
+    }
+    const [x, y] = [...p.querySelectorAll('.tj-sh')]
+    return [r(x), r(y), p.getBoundingClientRect().toJSON() as DOMRect]
+  })
   expect(b.top).toBeGreaterThanOrEqual(a.bottom - 1)
+  expect(Math.abs(a.right - box.right)).toBeLessThan(2)
+  expect(Math.abs(b.left - box.left)).toBeLessThan(2)
   await expect(v.locator('.tj-sep')).toBeHidden()
   // the halves' lines do not touch: the line box is at least twice the font size
   const lh = await v.evaluate((e) => parseFloat(getComputedStyle(e).lineHeight) / parseFloat(getComputedStyle(e).fontSize))
