@@ -86,6 +86,15 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   // another page), the page follows the route: the render that still holds the old page must not write it back,
   // or the two chase each other until WebKit refuses replaceState and the app goes blank (found on the SE 2
   // simulator, add146: /quran/page/50 → 60, 100 replaceState calls in under a second).
+  // The reader covers the app's page (a portal on the body), so a screen reader must not walk the page under it: its
+  // header and tab bar were read after the mushaf's own bars, at the same places on the screen (TalkBack on Android
+  // 10, add146). The app's sheets (#root's dialogs) stay reachable.
+  useEffect(() => {
+    const shell = document.querySelector<HTMLElement>('#root > .shell')
+    if (!shell || shell.hasAttribute('aria-hidden')) return
+    shell.setAttribute('aria-hidden', 'true')
+    return () => shell.removeAttribute('aria-hidden')
+  }, [])
   const routeStart = useRef(start)
   useEffect(() => {
     if (routeStart.current !== start) {

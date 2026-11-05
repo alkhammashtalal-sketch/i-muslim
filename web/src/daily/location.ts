@@ -63,13 +63,22 @@ export function locate(timeoutMs = 15_000): Promise<Place> {
 
 async function locateNative(timeoutMs: number): Promise<Place> {
   const { Geolocation } = await import('@capacitor/geolocation')
+  let timer: ReturnType<typeof setTimeout> | undefined
   try {
-    const pos = await Geolocation.getCurrentPosition({ enableHighAccuracy: false, maximumAge: 10 * 60_000, timeout: timeoutMs })
+    // Our own limit as well as the plugin's: on Android 10 (im29) a coarse reading never answers and the plugin's
+    // timeout never fires, so «نحدّد موقعك…» stayed for good (add146; the refresh on open has had the same guard
+    // since f58354cd). Past the limit it is «unavailable», as for no fix.
+    const pos = await Promise.race([
+      Geolocation.getCurrentPosition({ enableHighAccuracy: false, maximumAge: 10 * 60_000, timeout: timeoutMs }),
+      new Promise<never>((_, reject) => (timer = setTimeout(() => reject(new Error('timeout')), timeoutMs + 1000))),
+    ])
     return { lat: pos.coords.latitude, lng: pos.coords.longitude, timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, source: 'gps' }
   } catch {
     // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages.
     const st = await Geolocation.checkPermissions().catch(() => null)
     throw new Error(st?.location === 'denied' ? 'denied' : 'unavailable')
+  } finally {
+    clearTimeout(timer)
   }
 }
 
