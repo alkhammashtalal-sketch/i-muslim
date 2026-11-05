@@ -50,7 +50,11 @@ function measure(lines: IpLine[]): Ink[] {
     if (!cv || !text) return { w: 0, a: 0, d: 0 }
     cv.font = `100px '${IP_FAMILY}'`
     const m = cv.measureText(text)
-    return { w: m.width, a: m.actualBoundingBoxAscent, d: m.actualBoundingBoxDescent }
+    // Where the canvas gives no ink box (Android 10's WebView 74), the font's own ascent and descent (hhea 2400 and
+    // 1200 of 2048 units), its tallest marks included: smaller lines, never touching ones.
+    const a = Number.isFinite(m.actualBoundingBoxAscent) ? m.actualBoundingBoxAscent : 117.2
+    const d = Number.isFinite(m.actualBoundingBoxDescent) ? m.actualBoundingBoxDescent : 58.6
+    return { w: m.width, a, d }
   })
 }
 
@@ -82,6 +86,10 @@ export function IndopakPage(props: Props) {
   const style = { width, height } as CSSProperties
   const font: CSSProperties = { fontFamily: `'${IP_FAMILY}'` }
   const press = usePress(props)
+  // The two opening pages (al-Fatiha, al-Baqara's start) hold fewer lines: centred on the page, as the Madinah prints'
+  // opening pages (MushafPage). Their empty lines at the end, by QUL's layout, are split above and below.
+  const tail = lines.length - 1 - [...lines].reverse().findIndex((L) => L.k !== '-')
+  const open = page <= 2 ? Math.floor((lines.length - 1 - tail) / 2) : 0
   return (
     <section className={`mp mp-ip paper-${props.paper}`} style={style} aria-label={label} data-page={page} data-edition="indopak" onClick={(ev) => {
       if (!(ev.target as HTMLElement).closest('.mw, .mw-end, button, a')) props.onPaper()
@@ -94,7 +102,8 @@ export function IndopakPage(props: Props) {
       )}
       {fit && (
         <div className="mp-body" lang="ar" dir="rtl" style={{ top: head ? HEAD : 0, bottom: FOOT, fontSize: `${fit.size}px`, lineHeight: `${fit.pitch}px` }} data-size={fit.size} data-pitch={fit.pitch}>
-          {lines.map((L, i) => {
+          {open > 0 && <div className="mp-spacer" style={{ height: open * fit.pitch }} aria-hidden="true" />}
+          {lines.slice(0, lines.length - 2 * open).map((L, i) => {
             const h = { height: fit.pitch }
             // QUL's one line with both the title and the basmala (al-Baqara, page 2) is followed by an empty line: the
             // basmala is drawn there, under the title, as every other sura's.

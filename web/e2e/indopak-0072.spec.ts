@@ -63,7 +63,7 @@ test('a file that is not its fingerprint is not kept, and the download says so',
   await card.getByTestId('download-indopak').click()
   await expect(card.getByTestId('pkg-indopak')).toHaveAttribute('data-error', 'integrity')
   await expect(card).toContainText('لا يطابق بصمته')
-  expect(await kept(page)).toEqual(['/__mushaf-packages__/indopak/mushaf/indopak/HafsNastaleeq-Ver10.otf'])
+  expect((await kept(page)).sort()).toEqual(['/__mushaf-packages__/indopak/mushaf/indopak/HafsNastaleeq-Ver10.otf', '/__mushaf-packages__/indopak/state.json'])
 })
 
 test('download, choose, read: al-Fatiha, al-Baqara, a page mid-mushaf, a tap opens the ayah; then delete', async ({ page }) => {
@@ -91,27 +91,39 @@ test('download, choose, read: al-Fatiha, al-Baqara, a page mid-mushaf, a tap ope
       const over = lines.filter((l) => l.scrollWidth > l.clientWidth + 1 || l.getBoundingClientRect().right > body.right + 1).length
       return { lines: lines.length, over }
     })
-  expect(await fit()).toEqual({ lines: 15, over: 0 })
+  expect((await fit()).over).toBe(0)
   await shot(page, 'indopak-p1-fatiha-ar')
 
   // Al-Baqara's start: page 2, its title and basmala, then 2:1.
   await page.goto('/quran/page/2')
   await expect(reader.locator('section.mp-ip')).toHaveAttribute('data-page', '2')
   await expect(reader.locator('.mp-ip .mw-end[data-s="2"][data-a="1"]')).toBeVisible()
-  expect(await fit()).toEqual({ lines: 15, over: 0 })
+  expect((await fit()).over).toBe(0)
   await shot(page, 'indopak-p2-baqara-ar')
 
-  // Mid-mushaf: al-Kahf's start (the Madinah page 293's first ayah, 18:1).
-  await page.goto('/quran/page/293')
-  await expect(reader.locator('.mp-ip .mw[data-s="18"][data-a="1"]').first()).toBeVisible()
+  // Mid-mushaf: al-Kahf (the Madinah page 294's first ayah, 18:5).
+  await page.goto('/quran/page/294')
+  await expect(reader.locator('.mp-ip .mw[data-s="18"][data-a="5"]').first()).toBeVisible()
   const mid = Number(await reader.locator('section.mp-ip').getAttribute('data-page'))
   expect(mid).toBeGreaterThan(280)
   expect(mid).toBeLessThan(320)
   expect(await fit()).toEqual({ lines: 15, over: 0 })
   await shot(page, `indopak-p${mid}-kahf-ar`)
+  // Two lines never touch: each line's ink inside its own line box (the font's marks included).
+  const touching = await reader.locator('.mp-ip').evaluate((sec) => {
+    const ls = [...sec.querySelectorAll<HTMLElement>('.mp-line')]
+    let n = 0
+    for (let i = 1; i < ls.length; i++) {
+      const a = ls[i - 1].getBoundingClientRect()
+      const b = ls[i].getBoundingClientRect()
+      if (b.top < a.bottom - 0.5) n++
+    }
+    return n
+  })
+  expect(touching).toBe(0)
 
   // A tap on an ayah's number opens its panel.
-  await reader.locator('.mp-ip .mw-end[data-s="18"][data-a="1"]').click()
+  await reader.locator('.mp-ip .mw-end[data-s="18"][data-a="5"]').click()
   await expect(page.locator('dialog.sheet[open]')).toBeVisible()
   await page.keyboard.press('Escape')
 
@@ -121,21 +133,34 @@ test('download, choose, read: al-Fatiha, al-Baqara, a page mid-mushaf, a tap ope
   await page.keyboard.press('ArrowLeft')
   await expect(reader.locator('section.mp-ip')).toHaveAttribute('data-page', '2')
 
-  // Offline, the downloaded mushaf still opens.
+  // No connection at all: every request fails; the reader's own slider to page 300 still draws it from the device.
   await page.context().setOffline(true)
-  await page.reload()
-  await expect(reader.locator('section.mp-ip .mw').first()).toBeVisible({ timeout: 20_000 })
+  const asked: string[] = []
+  await page.route('**/*', (r) => {
+    asked.push(r.request().url())
+    return r.abort('internetdisconnected')
+  })
+  await reader.locator('.mp-head, .mp-foot').first().click()
+  await reader.locator('.mr-slider input[type=range]').fill('300')
+  await expect(reader.locator('section.mp-ip')).toHaveAttribute('data-page', '300')
+  await expect(reader.locator('section.mp-ip .mw').first()).toBeVisible()
+  expect(asked.filter((u) => u.includes('/mushaf/indopak/'))).toEqual([])
+  await shot(page, 'indopak-p300-offline-bars-ar')
+  await page.unroute('**/*')
   await page.context().setOffline(false)
 
   // Delete: back to «نص المصحف بلا صفحات», nothing of it kept.
-  await page.goto('/quran/2?lang=ar')
-  await page.getByTestId('open-masahif').click()
+  // (From the reader's own tools: with this mushaf chosen, «صفحة» opens it.)
+  await reader.locator('.mr-tool', { hasText: 'المصاحف' }).click()
   const c2 = sheet(page).getByTestId('print-indopak')
   await c2.getByTestId('delete-indopak').click()
   await c2.getByTestId('delete-yes-indopak').click()
-  await expect(c2.getByTestId('pkg-indopak')).toHaveAttribute('data-status', 'none')
-  expect(await kept(page)).toEqual([])
-  await expect(sheet(page).getByTestId('text-mode')).toHaveAttribute('aria-pressed', 'true')
+  // The reader closes to «نص المصحف بلا صفحات» at the page being read (the Madinah page of its first ayah).
+  await expect(reader).toHaveCount(0)
+  await expect.poll(() => kept(page)).toEqual([])
+  // The sura being read (al-Kahf or after, from the Indo-Pak page 300), not al-Fatiha.
+  await expect(page).toHaveURL(/\/quran\/(1[89]|2[0-9])\//)
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.reader.v1') ?? '{}').edition)).toBe('text')
 })
 
 test('performance: the download\'s size, the page turn\'s time, the memory, on the mobile viewport', async ({ page }) => {

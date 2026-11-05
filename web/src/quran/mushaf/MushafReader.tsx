@@ -95,9 +95,11 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     if (!ip) setPage(start)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [start, ip])
-  // The Indo-Pak page of the ayah the reader opens at (its link's ayah, or the Madinah page's first).
+  // The Indo-Pak page of the ayah the reader opens at (its link's ayah, or the Madinah page's first); not when the
+  // route changed because this reader followed its own page (one Madinah page can lie on two Indo-Pak pages).
+  const followed = useRef<number | null>(null)
   useEffect(() => {
-    if (!ipx) return
+    if (!ipx || followed.current === start) return
     const [fs, fa] = focus ? [focus.sura, focus.aya] : ((PAGES[start - 1] as [number, number] | undefined) ?? [1, 1])
     setPage(ipx.pageOf(fs, fa))
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -105,7 +107,15 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   // The route and the last page follow the page (replace: the back button leaves the reader, not each page).
   useEffect(() => {
     if (ip) {
-      if (ipx) savePrefs({ lastPage: pageOf(...firstOf(page)) })
+      if (!ipx) return
+      // The route and the last page in the Madinah numbering: the page of the ayah at the top.
+      const mp = pageOf(...firstOf(page))
+      savePrefs({ lastPage: mp })
+      const to = mushafPagePath(mp)
+      if (mp !== start && location.pathname !== to && /^\/quran\/(page\/\d+|\d+(\/\d+)?)\/?$/.test(location.pathname)) {
+        followed.current = mp
+        navigate(to, { replace: true })
+      }
       return
     }
     savePrefs({ lastPage: page })
