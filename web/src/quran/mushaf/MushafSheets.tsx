@@ -124,7 +124,8 @@ function PackageRow({ e, v, ops }: { e?: Edition; v: PkgView; ops?: RowOps }) {
       {v.status === 'partial' && !v.error && <span className="small">{fmt(p.partial, { got, size: size ?? '' })}</span>}
       {v.status === 'none' && !v.error ? (
         <button type="button" className="btn" onClick={start} disabled={!!busy || !size} data-testid={`download-${o.id}`}>
-          {fmt(p.download, { size: size ?? '' })}
+          {/* until the size is read (about 3 s on Android 10): the word alone, not «نزّل ()» (add148) */}
+          {size ? fmt(p.download, { size }) : fmt(p.download, { size: '' }).replace(/\s*\(\s*\)/, '')}
         </button>
       ) : (
         <span className="ms-acts">
@@ -149,6 +150,7 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
   return (
     <div className="ms-print" aria-current={chosen} data-testid={`print-${e.key}`}>
       <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded || ready === false} aria-pressed={chosen} aria-label={fmt(s.choose, { name: e.name(s) })}>
+        <span className="ms-pick-in">
         <span className="ms-t">{e.name(s)}</span>
         <span className="ms-s">
           {s.riwayaHafs}
@@ -156,6 +158,7 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
         </span>
         <span className="ms-radio" aria-hidden="true">
           <i />
+        </span>
         </span>
       </button>
       {downloaded ? (
@@ -224,6 +227,7 @@ function IndopakCard({ chosen, onChoose }: { chosen: boolean; onChoose: () => vo
   return (
     <div className="ms-print" aria-current={chosen} data-testid="print-indopak">
       <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded} aria-pressed={chosen} aria-label={fmt(s.choose, { name: ip.name })}>
+        <span className="ms-pick-in">
         <span className="ms-t">{ip.name}</span>
         <span className="ms-s" data-testid="indopak-line">
           {ip.line}
@@ -231,6 +235,7 @@ function IndopakCard({ chosen, onChoose }: { chosen: boolean; onChoose: () => vo
         </span>
         <span className="ms-radio" aria-hidden="true">
           <i />
+        </span>
         </span>
       </button>
       {downloaded ? (
