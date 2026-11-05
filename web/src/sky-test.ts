@@ -5,9 +5,12 @@
 //   - saves the place, the interface language and «welcomed», as a user who chose them would have;
 //   - moves the page's clock to the shot's moment (Date and Date.now shifted by a fixed offset, so time still runs,
 //     as Playwright's clock does in the browser tests), so the next-prayer line, the date and the sky agree;
-//   - with `before`, draws no sky (the card's layers and the page's time sky off): the board's «before».
+//   - with `before`, draws no sky (the card's layers and the page's time sky off): the board's «before»;
+//   - with `settings`, those settings too (the look and the qibla mark, sky-0072 v11), and with `probe`, the device
+//     measurements of sky-probe.ts once the app has started, each step logged as «SKYPROBE <mark> <json>».
+import type { ProbeOpts } from './sky-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -21,9 +24,18 @@ export async function applySkyTest() {
   try {
     deviceStorage.setItem('muslim.welcome.v1', '1')
     if (t.place) deviceStorage.setItem('muslim.place.v1', JSON.stringify(t.place))
-    if (t.lang) deviceStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: t.lang, content: t.lang, fontSize: 'md', simple: false }))
+    if (t.lang || t.settings) {
+      const lang = t.lang ?? 'ar'
+      deviceStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false, ...t.settings }))
+    }
   } catch {
     // no storage: the shot shows the first run
+  }
+  if (t.probe) {
+    const probe = t.probe
+    setTimeout(() => {
+      void import('./sky-probe').then((m) => m.skyProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), probe))
+    }, 0)
   }
   if (t.textScale) document.documentElement.style.setProperty('font-size', t.textScale)
   if (t.before) {
