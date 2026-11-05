@@ -180,7 +180,7 @@ test('«التجويد»: the font\'s own palettes, plain, Dar al-Maarifa, simpl
   const rules = () => page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')
   const used = () => page.locator('.mw').first().evaluate((el) => getComputedStyle(el).fontPalette)
   expect(await used()).toMatch(/--mp-QCFv4p50-off-cream/)
-  expect(await rules()).toMatch(/--mp-QCFv4p50-off-cream \{ font-family: 'QCF v4 p50'; base-palette: 3; \}/)
+  expect(await rules()).toMatch(/--mp-QCFv4p50-off-cream \{ font-family: 'QCF v4 p50'; base-palette: 3; override-colors: 14 transparent; \}/)
   await tapPaper(page)
   await page.locator('.mr-tool', { hasText: 'التجويد' }).click()
   await page.getByTestId('tajweed-marifa').click()
@@ -197,7 +197,7 @@ test('the paper colours: night darkens the page and takes the font\'s night pale
   await open(page, '/quran/page/50')
   expect(await page.locator('section.mp').evaluate((el) => getComputedStyle(el).backgroundColor)).toBe('rgb(22, 19, 15)')
   expect(await page.locator('.mw').first().evaluate((el) => getComputedStyle(el).fontPalette)).toMatch(/-off-night/)
-  expect(await page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; \}/)
+  expect(await page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; override-colors: 14 transparent; \}/)
 })
 
 test('the 1405 print: listed, chosen, and page 50 drawn in its own QCF V1 font from the server\'s V1 codes', async ({ page }) => {
