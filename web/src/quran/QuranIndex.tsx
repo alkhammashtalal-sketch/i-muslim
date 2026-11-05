@@ -15,6 +15,7 @@ import { WardReminderLine } from '../v2/reading/Ward'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { IcTextSize } from '../v2/reading/ReaderDisplay'
 import '../v2/reading/display.css'
+import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -146,6 +147,7 @@ export function QuranIndex() {
           {DISPLAY[lang].open}
         </ReaderLink>
       </nav>
+      <TajweedLessonsLink lang={lang} />
 
       <form
         className="reader-search"

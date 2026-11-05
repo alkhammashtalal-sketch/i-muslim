@@ -1,0 +1,116 @@
+/* «دروس التجويد» (add-on 0072-add147 §4): the look of the prayer and wudu lessons («سماء», day «ضحى»; their
+   lesson.css), scoped to #lsn-tajweed. The poem, its headings and the book's title page in Amiri; the commentary and
+   the labels in IBM Plex Sans Arabic. Every text colour is AA (4.5:1) or more on its background
+   (worker/test/tajweed-lessons-0072.test.ts reads the tokens below). Gold is ornament only, never text. */
+#lsn-tajweed {
+  --bg: #f6f4ef; --card: #ffffff; --text: #1d1914; --muted: #6f6556; --primary: #1e3a6b; --on-primary: #ffffff;
+  --azure: #1e3a6b; --gold: #c9a24a; --border: #ebe5d9; --soft-box: #faf7f0; --track: #ebe6db;
+  --sh1: rgba(40, 30, 15, 0.04); --sh2: rgba(40, 30, 15, 0.07);
+  --font-ui: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif;
+  --radius: 22px; --radius-sm: 16px;
+  color-scheme: light;
+  margin: 0;
+  padding-bottom: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+#lsn-tajweed, #lsn-tajweed * { box-sizing: border-box; }
+#lsn-tajweed a { color: var(--azure); text-underline-offset: 3px; overflow-wrap: anywhere; }
+#lsn-tajweed :focus-visible { outline: 2px solid var(--azure); outline-offset: 2px; border-radius: 8px; }
+#lsn-tajweed .ar { font-family: var(--font-text); direction: rtl; text-align: right; }
+#lsn-tajweed p { margin: 0; }
+
+#lsn-tajweed .tj-wait { margin: 24px 16px; color: var(--muted); }
+#lsn-tajweed .tj-mt,
+#lsn-tajweed .tj-lead { margin: 4px 16px 10px; font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
+
+/* cards, as the lessons' step card */
+#lsn-tajweed .tj-card {
+  margin: 12px 16px 0;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 18px 16px 16px;
+  box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2);
+}
+#lsn-tajweed .tj-h { font-size: 0.875rem; font-weight: 600; color: var(--muted); margin: 0 0 10px; }
+
+/* the title page: centred lines, the title larger */
+#lsn-tajweed .tj-title .ar { text-align: center; }
+#lsn-tajweed .tj-title-1 { font-weight: 700; font-size: 1.6rem; line-height: 1.7; color: var(--azure); }
+#lsn-tajweed .tj-title-l { font-size: 1.1rem; line-height: 1.9; }
+
+/* the list of sections */
+#lsn-tajweed .tj-map { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+#lsn-tajweed .tj-map li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: center; }
+#lsn-tajweed .tj-n {
+  width: 26px; height: 26px; border-radius: 99px; background: var(--soft-box); border: 1px solid var(--border);
+  display: grid; place-items: center; font-size: 0.8125rem; font-weight: 600; color: var(--text);
+}
+#lsn-tajweed .tj-map button {
+  min-height: 44px; padding: 4px 8px; border: 0; border-radius: 12px; background: transparent; cursor: pointer;
+  font-family: var(--font-text); font-size: 1.15rem; line-height: 1.8; font-weight: 700; color: var(--azure);
+  text-align: right; width: 100%;
+}
+#lsn-tajweed .tj-map button:hover { background: var(--soft-box); }
+
+/* the stepper, as the lessons' */
+/* the count on its own line above the two buttons, so they keep their room at 320 px and 200% text */
+#lsn-tajweed .tj-stepper { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px; margin: 12px 16px 0; }
+#lsn-tajweed .tj-count { order: -1; flex: 1 0 100%; text-align: center; font-size: 0.8125rem; font-weight: 500; color: var(--muted); }
+#lsn-tajweed .tj-btn {
+  min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+  color: var(--text); font: inherit; font-weight: 600; font-size: 0.9375rem; cursor: pointer; max-width: 100%;
+}
+#lsn-tajweed .tj-btn.tj-primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+#lsn-tajweed .tj-btn:disabled { opacity: 0.45; cursor: default; }
+#lsn-tajweed .tj-back { margin: 12px 16px 0; text-align: center; }
+
+/* a section: the heading as printed, the verses, the commentary under its verse */
+#lsn-tajweed .tj-head { font-weight: 700; font-size: 1.5rem; line-height: 1.8; margin: 0 0 10px; color: var(--azure); text-align: center; }
+#lsn-tajweed .tj-run + .tj-run { margin-top: 6px; }
+/* a verse: its two halves one under the other, the first to the start and the second to the end, as a poem is
+   written on a narrow page; side by side where there is room. Lines never touch (CLAUDE.md §8): line-height 2.1. */
+#lsn-tajweed .tj-bait { display: flex; flex-direction: column; gap: 0; margin: 0 0 10px; font-size: 1.3rem; line-height: 2.1; }
+#lsn-tajweed .tj-bait .tj-sh:first-child { align-self: flex-start; }
+#lsn-tajweed .tj-bait .tj-sh:last-child { align-self: flex-end; }
+#lsn-tajweed .tj-sep { display: none; }
+@media (min-width: 600px) {
+  #lsn-tajweed .tj-bait { flex-direction: row; justify-content: space-between; gap: 24px; }
+  #lsn-tajweed .tj-bait .tj-sh { flex: 1 1 0; }
+  #lsn-tajweed .tj-bait .tj-sh:last-child { text-align: left; }
+}
+#lsn-tajweed .tj-key { color: var(--azure); }
+#lsn-tajweed .tj-mk { font-family: var(--font-ui); font-size: 0.8em; color: var(--muted); }
+
+#lsn-tajweed .tj-note {
+  margin: 2px 0 14px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--soft-box);
+  border-inline-start: 3px solid var(--gold);
+}
+#lsn-tajweed .tj-note-h { font-size: 0.8125rem; font-weight: 600; color: var(--muted); margin: 0 0 2px; }
+#lsn-tajweed .tj-note-t { font-family: var(--font-ui); font-size: 1rem; line-height: 2; color: var(--text); }
+#lsn-tajweed .tj-note-t .tj-mk { font-size: 0.9em; }
+
+/* references */
+#lsn-tajweed .tj-src { margin: 4px 0 0; font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
+#lsn-tajweed .tj-src a { color: var(--azure); }
+#lsn-tajweed .tj-read { margin-top: 4px; font-size: 0.8125rem; color: var(--muted); }
+
+/* the footer: the source's card and the IslamHouse books */
+#lsn-tajweed footer { margin: 0 0 24px; }
+#lsn-tajweed .tj-card-lines p { font-size: 0.9375rem; line-height: 1.9; }
+#lsn-tajweed .tj-note-line { font-size: 0.875rem; line-height: 1.7; color: var(--muted); margin: 0 0 8px; }
+#lsn-tajweed .tj-books { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+#lsn-tajweed .tj-books li { padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--soft-box); }
+#lsn-tajweed .tj-book-title { font-weight: 700; font-size: 1rem; line-height: 1.6; }
+#lsn-tajweed .tj-kind { font-size: 0.8125rem; color: var(--muted); }
+#lsn-tajweed .tj-contrib { font-size: 0.875rem; line-height: 1.7; }
+#lsn-tajweed .tj-name + .tj-name::before { content: ' · '; color: var(--muted); }
+
+@media (prefers-reduced-motion: no-preference) {
+  #lsn-tajweed .tj-btn, #lsn-tajweed .tj-map button { transition: background-color 180ms ease, color 180ms ease; }
+}
