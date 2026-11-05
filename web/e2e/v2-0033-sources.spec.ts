@@ -74,6 +74,12 @@ async function compare(page: Page, board: string, ours: string) {
   await p2.close()
 }
 
+// The sources of the search by root's data the server here was built with: what vite.config.ts reads for __ROOTS_DATA__.
+const ROOTS_FILE = path.resolve(import.meta.dirname, '../public/roots/roots.json')
+const ROOTS_FROM: string[] = fs.existsSync(ROOTS_FILE) ? ((JSON.parse(fs.readFileSync(ROOTS_FILE, 'utf8')) as { sources?: string[] }).sources ?? []) : []
+const shownHere = (flag?: string) =>
+  flag === 'roots' ? ROOTS_FROM.includes('qul') : flag === 'roots-qac' ? ROOTS_FROM.includes('qac-0.4') : flag !== 'qf'
+
 test.describe('the page', () => {
   test('ar, day: every registry source in its group, counts from the data, the last check from the Worker, the du\'a', async ({ page }) => {
     await stubStatus(page)
@@ -87,7 +93,8 @@ test.describe('the page', () => {
       await expect(groups.nth(i).locator('h2')).toHaveText(g.name.ar)
       const ids = await groups.nth(i).locator('.sr-row').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.source))
       // Quran Foundation's row shows only while the server's QF_EXTRAS is on (add-on 0072-add71); off here.
-      expect(ids).toEqual(SOURCES.filter((s) => s.group === g.id && (s as { flag?: string }).flag !== 'qf').map((s) => s.id))
+      // The root search's rows show only for the source its data in this build comes from (vite.config.ts __ROOTS_DATA__).
+      expect(ids).toEqual(SOURCES.filter((s) => s.group === g.id && shownHere((s as { flag?: string }).flag)).map((s) => s.id))
     }
     // Counts come from the data: QuranEnc's languages (27), not a number written by hand.
     const qe = SOURCES.find((s) => s.id === 'quranenc')!.langs!.length
