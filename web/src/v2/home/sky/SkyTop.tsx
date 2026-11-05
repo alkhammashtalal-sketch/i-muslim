@@ -290,11 +290,13 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     }
     // what is measured: the next prayer's line, the rain's line and the tab bar, each watched for its size; and the
     // page above the line, for what comes or goes there (in the apps the line itself comes after the sky, once the
-    // saved place is read from the device)
+    // saved place is read from the device). And the scrolling page itself: when the welcome page leaves, the page
+    // starts 20 px lower and is 20 px shorter, with no change inside it (SE 2 simulator, add146: in rain the next
+    // prayer then ended 12 px under the tab bar until something else made the sky fit again).
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => soon()) : null
     const seen: Element[] = []
     const watch = () => {
-      for (const e of [sc.querySelector('.dt-nextline'), sc.querySelector('.sky-rain-line'), document.querySelector('.v2-nav')])
+      for (const e of [sc, sc.querySelector('.dt-nextline'), sc.querySelector('.sky-rain-line'), document.querySelector('.v2-nav')])
         if (e && !seen.includes(e)) (seen.push(e), ro?.observe(e))
     }
     const soon = () => {
