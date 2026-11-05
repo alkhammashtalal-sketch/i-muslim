@@ -21,8 +21,8 @@ export type RootsData = {
   /** The sources' credit (QUL's; with the corpus, its file's copyright notice and terms word for word, which its terms
    *  ask for in any derived work). In the data only. */
   notice?: string
-  /** The ayat ("s:a") with a word no source's word could be matched to (the words split differently), so it has no
-   *  root here; the root tab names them. */
+  /** The words ("s:a:w") no source's word could be matched to (the words split differently), so they have no root
+   *  here; the root tab names their ayat. */
   gaps?: string[]
 }
 

@@ -157,15 +157,36 @@ describe('the two sources compared (add144 §2)', () => {
     const qulAlone = new Map([...other, ['2:3', [w('وَرَحۡمَةٞ', 'ر ح م'), w('يَبۡنَؤُ', 'ب ن ي'), w('مَّ', 'ا م م')]]])
     const one = build.buildRoots(MUSHAF.suras, qulAlone, null)
     expect(one.report.unmatched).toEqual([{ loc: '2:3:2', word: 'يَبۡنَؤُمَّ' }])
-    expect(build.gapsOf(one.report)).toEqual(['2:3'])
+    expect(build.gapsOf(one.report)).toEqual(['2:3:2'])
     // One source: its roots as it gives them, nothing marked as two.
     expect(one.two).toEqual({})
     expect(one.roots.get('روب')).toEqual([placeOf(2, 4)])
     expect(one.roots.get('رحم')).toEqual([placeOf(0, 3), placeOf(0, 4), placeOf(3, 1)])
     expect(one.roots.has('بني')).toBe(false)
   })
+  it('a word in `exclude` (a conflict found against the dictionary, or a licence) is published under no root (add148 §1)', () => {
+    const { roots, report } = build.buildRoots(MUSHAF.suras, base, other, [], [{ loc: '1:1:3', why: 'test', by: 'المعجم المفهرس' }])
+    expect(roots.get('رحم')).toEqual([placeOf(0, 4), placeOf(3, 1)])
+    expect(report.excluded).toEqual([{ loc: '1:1:3', word: 'ٱلرَّحۡمَٰنِ', base: 'ر ح م', other: 'ر ح م', why: 'test' }])
+    expect(report.agree).toBe(5)
+  })
   it('the decisions file is there, and empty until a dictionary is read in the book itself', () => {
-    expect(JSON.parse(read('scripts/ingest/roots-decisions.json')).decisions).toEqual([])
+    const file = JSON.parse(read('scripts/ingest/roots-decisions.json'))
+    expect(file.decisions).toEqual([])
+    expect(file.exclude).toEqual([])
+  })
+})
+
+describe('the check sheet against «المعجم المفهرس» (add148 §1)', () => {
+  it('a stratified sample across the mushaf (the middle word of each equal run), then every disputed word', async () => {
+    const { sampleRoots } = await import('../../scripts/ingest/roots-sample.mjs')
+    const one = build.buildRoots(MUSHAF.suras, new Map([...[['1:1', [w('بِسۡمِ', 'سمو'), w('ٱللَّهِ', 'اله'), w('ٱلرَّحۡمَٰنِ', 'رحم'), w('ٱلرَّحِيمِ', 'رحم')]], ['2:1', [w('الٓمٓ')]], ['2:2', [w('ذَٰلِكَ'), w('ٱلۡكِتَٰبُ', 'كتب'), w('لَا'), w('رَيۡبَۛ', 'ريب'), w('فِيهِۛ')]], ['2:3', [w('وَرَحۡمَةٞ', 'رحم'), w('يَبۡنَؤُ', 'بني'), w('مَّ', 'امم')]]] as [string, { form: string; root: string | null }[]][]]), null)
+    const data = { roots: Object.fromEntries([...one.roots].map(([r, ps]) => [r, encodePlaces(ps)])), gaps: build.gapsOf(one.report) }
+    const rows = sampleRoots(MUSHAF, data, 3)
+    // 7 rooted words in the mushaf's order: runs of 7/3, their middles are the 2nd, 4th and 6th.
+    expect(rows.map((r: { sura: number; aya: number; w: number; kind: string }) => `${r.kind} ${r.sura}:${r.aya}:${r.w}`)).toEqual(['stratified 1:1:2', 'stratified 1:1:4', 'stratified 2:2:4', 'gap 2:3:2'])
+    expect(rows[3]).toMatchObject({ word: 'يَبۡنَؤُمَّ', root: '' })
+    expect(rows[0]).toMatchObject({ word: 'ٱللَّهِ', root: 'ا ل ه' })
   })
 })
 
@@ -280,7 +301,8 @@ describe('the source in «المصادر والشكر» and what the build carri
     expect(data.notice).toMatch(/^Word roots: QUL \(Quranic Universal Library\), Tarteel, https:\/\/qul\.tarteel\.ai\/resources\/morphology\/76/)
     expect(data.notice).not.toMatch(/Copyright|Dukes/)
     expect(Object.keys(data.roots)).toHaveLength(1642)
-    expect(data.gaps).toEqual(['15:7', '37:130'])
+    // The words QUL splits differently: «لَّوۡمَا» (al-Hijr 7) and «إِلۡ» «يَاسِينَ» (as-Saffat 130).
+    expect(data.gaps).toEqual(['15:7:1', '37:130:3', '37:130:4'])
     expect(data.two).toBeUndefined()
     expect(JSON.parse(fs.readFileSync(out.replace(/\.json$/, '.report.json'), 'utf8'))).toMatchObject({ roots: 1642, placed: 50298, words: 77432 })
   }, 60_000)

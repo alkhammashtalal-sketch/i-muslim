@@ -140,7 +140,7 @@ export function SearchPage() {
                 <p className="small" data-testid="root-gaps">
                   {fmt(r.rootGaps, {
                     list: listText(
-                      roots.gaps.map((g) => {
+                      [...new Set(roots.gaps.map((g) => g.split(':').slice(0, 2).join(':')))].map((g) => {
                         const [sura, aya] = g.split(':').map(Number)
                         const t = `${name(sura)} ${num(aya)}`
                         return lang === 'ar' ? t : iso(t)

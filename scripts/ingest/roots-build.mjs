@@ -17,12 +17,14 @@
 //   quranic-corpus/quranic-corpus-morphology-0.4.txt   (optional) the corpus's own download
 //                                                      (https://corpus.quran.com/download/), as it came (its terms: no
 //                                                      change to the file)
-// and scripts/ingest/roots-decisions.json (in git): a difference settled by a printed dictionary, with its page.
+// and scripts/ingest/roots-decisions.json (in git): a difference settled by a printed dictionary, with its page; and
+// `exclude`: a word a check against the dictionary found in conflict (scripts/ingest/roots-sample.mjs), or that a licence
+// keeps out, left out of roots.json altogether (add-on 0072-add148 §1).
 // Rules (add144 §2): a word goes under the root both sources give. Where they differ, the dictionaries' decision, if
 // one is written, else under both roots, marked (`two`), and listed in the report. Words are matched to ours by place,
 // and only when the ayah has the same number of words; otherwise only runs of the same letters are matched and the rest
-// is reported, never forced (roots.ts matchWords). An ayah where the base source splits words differently is listed in
-// the data (`gaps`), and the root tab names it. No root of our own.
+// is reported, never forced (roots.ts matchWords). A word no source could be matched to is listed in the data (`gaps`),
+// and the root tab names its ayah. No root of our own.
 // Output: web/public/roots/roots.json (outside git) and data/sources/roots-build/report.json (counts and every case).
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -102,11 +104,13 @@ export function readQul(dir) {
  * The mapping, pure (tested in worker/test/roots-0072-add144.test.ts): our ayat, the base source's words and the
  * comparison's (either may be null), and the written decisions → { roots: rootKey → places, two, report }.
  */
-export function buildRoots(suras, base, other, decisions = []) {
+export function buildRoots(suras, base, other, decisions = [], exclude = []) {
   const decided = new Map(decisions.map((d) => [d.loc, rootKey(d.root)]))
+  // A word whose root a check found in conflict, or that a licence keeps out (add-on 0072-add148 §1): never published.
+  const excluded = new Map(exclude.map((x) => [x.loc, x]))
   const roots = new Map()
   const two = {}
-  const report = { agree: 0, bothNone: 0, differ: [], onlyBase: [], onlyOther: [], decided: [], count: { base: [], other: [] }, letters: { base: [], other: [] }, unmatched: [], words: 0 }
+  const report = { agree: 0, bothNone: 0, differ: [], onlyBase: [], onlyOther: [], decided: [], count: { base: [], other: [] }, letters: { base: [], other: [] }, unmatched: [], excluded: [], words: 0 }
   const put = (root, place) => {
     if (!roots.has(root)) roots.set(root, [])
     roots.get(root).push(place)
@@ -141,6 +145,10 @@ export function buildRoots(suras, base, other, decisions = []) {
         const ro = rootOf(O)
         const loc = `${key}:${w}`
         const place = placeOf(ayah, w)
+        if (excluded.has(loc)) {
+          report.excluded.push({ loc, word, base: rb ? rootLabel(rb) : (rb ?? null), other: ro ? rootLabel(ro) : (ro ?? null), why: excluded.get(loc).why })
+          return
+        }
         if (!B || !O) {
           // One source in this build (a preview): its root, as it gives it.
           const r = B ? rb : ro
@@ -180,9 +188,9 @@ export function buildRoots(suras, base, other, decisions = []) {
   return { roots, two, report }
 }
 
-/** The ayat with a word of ours no source's word could be matched to (the sources split the words differently from the
- *  Complex's text; never forced), so it has no root here: "s:a", once each, in the mushaf's order. */
-export const gapsOf = (report) => [...new Set(report.unmatched.map((u) => u.loc.split(':').slice(0, 2).join(':')))]
+/** The words of ours no source's word could be matched to (the sources split the words differently from the Complex's
+ *  text; never forced), so they have no root here: "s:a:w", in the mushaf's order. */
+export const gapsOf = (report) => report.unmatched.map((u) => u.loc)
 
 function main() {
   const args = process.argv.slice(2)
@@ -206,8 +214,8 @@ function main() {
   const qul = readQul(QUL_DIR)
   const corpusText = withCorpus ? fs.readFileSync(CORPUS_FILE, 'utf8') : null
   const corpus = corpusText && parseCorpus(corpusText)
-  const decisions = JSON.parse(fs.readFileSync(DECISIONS, 'utf8')).decisions
-  const { roots, two, report } = buildRoots(hafs.suras, corpus ?? qul, corpus ? qul : null, decisions)
+  const { decisions, exclude = [] } = JSON.parse(fs.readFileSync(DECISIONS, 'utf8'))
+  const { roots, two, report } = buildRoots(hafs.suras, corpus ?? qul, corpus ? qul : null, decisions, exclude)
   const data = {
     v: 1,
     text,
@@ -237,6 +245,7 @@ function main() {
     bothNone: report.bothNone,
     differ: report.differ.length,
     decided: report.decided.length,
+    excluded: report.excluded.length,
     onlyBase: report.onlyBase.length,
     onlyOther: report.onlyOther.length,
     countMismatch: { base: report.count.base.length, other: report.count.other.length },

@@ -26,7 +26,7 @@ const FIXTURE = {
   two: { '1:3:1': ['ر ح م', null] },
 }
 // As roots-build.mjs writes it today (add147 §2): QUL alone, the two ayat whose words QUL splits differently.
-const QUL_FIXTURE = { ...FIXTURE, sources: ['qul'], two: undefined, gaps: ['15:7', '37:130'] }
+const QUL_FIXTURE = { ...FIXTURE, sources: ['qul'], two: undefined, gaps: ['15:7:1', '37:130:3', '37:130:4'] }
 const ROOTS_BUILT = path.join(PUB, 'roots/roots.json')
 async function routeRoots(page: Page, body: 'missing' | object = process.env.ROOTS_FILE ? JSON.parse(fs.readFileSync(process.env.ROOTS_FILE, 'utf8')) : FIXTURE) {
   await page.route(/\/roots\/roots\.json$/, (r) =>
