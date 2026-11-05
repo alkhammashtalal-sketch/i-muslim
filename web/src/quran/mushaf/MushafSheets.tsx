@@ -12,7 +12,7 @@ import { MUSHAF } from './strings'
 import { PKG } from './package-strings'
 import { ABOUT_HAFS, deletePrint, mb, packages, useBusyPackage, usePackage, type PkgError, type PkgView } from './packages'
 import { toBase64 } from './blob-store'
-import { deleteIndopak, indopak, INDOPAK, IP_BYTES, useIndopakBusy, useIndopakPackage, useIpPages } from './indopak'
+import { deleteIndopak, indopak, INDOPAK, IP_BYTES, ipNumbersDrawn, useIndopakBusy, useIndopakPackage, useIpPages } from './indopak'
 import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 
@@ -294,10 +294,13 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen
               onChosen?.()
             }} />
         ))}
-        <IndopakCard chosen={prefs.edition === INDOPAK} onChoose={() => {
-            setEdition(INDOPAK)
-            onChosen?.()
-          }} />
+        {/* Only where its ayah numbers are drawn in order (indopak.ts ipNumbersDrawn), as 1439 only with colour fonts. */}
+        {ipNumbersDrawn() && (
+          <IndopakCard chosen={prefs.edition === INDOPAK} onChoose={() => {
+              setEdition(INDOPAK)
+              onChosen?.()
+            }} />
+        )}
         <button type="button" className="ms-row" aria-pressed={textHafs} onClick={() => toText('hafs')} data-testid="text-mode">
           <span className="ms-t">{s.textMode}</span>
           <span className="ms-s">{s.textModeNote}</span>

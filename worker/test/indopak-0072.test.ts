@@ -14,7 +14,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { memoryStore } from '../../web/src/quran/mushaf/blob-store'
-import { createIndopak, deleteIndopak, indexOf, IP_PAGES, parseIpData, type IpData } from '../../web/src/quran/mushaf/indopak'
+import { createIndopak, deleteIndopak, indexOf, IP_PAGES, ipNumbersDrawn, parseIpData, type IpData } from '../../web/src/quran/mushaf/indopak'
 import { IP_STRINGS } from '../../web/src/quran/mushaf/indopak-strings'
 import { fitIpPage } from '../../web/src/quran/mushaf/IndopakPage'
 import { getMushafPrefs, setEdition } from '../../web/src/quran/mushaf/editions'
@@ -311,5 +311,33 @@ describe('the card, the page and the index', () => {
     expect(idx.pageOf(1, 2)).toBe(1)
     expect(idx.pageOf(2, 1)).toBe(2)
     expect(parseIpData({ v: 1, pages: pages.slice(1) })).toBeNull()
+  })
+})
+
+describe('where the ayah numbers are drawn reversed, the Indo-Pak mushaf is not offered (add148, decision 8)', () => {
+  const g = globalThis as { CSS?: unknown }
+  const keep = g.CSS
+  const withCss = (v: unknown, f: () => void) => {
+    g.CSS = v
+    try {
+      f()
+    } finally {
+      g.CSS = keep
+    }
+  }
+  it('offered where the engine has font-palette (iOS 18.1 WebKit, a current Chrome)', () => {
+    withCss({ supports: (p: string, v?: string) => p === 'font-palette' && v === 'dark' }, () => expect(ipNumbersDrawn()).toBe(true))
+  })
+  it('not offered on Android 10\'s WebView 74, which has no font-palette', () => {
+    withCss({ supports: () => false }, () => expect(ipNumbersDrawn()).toBe(false))
+  })
+  it('not offered where CSS.supports is missing', () => {
+    withCss(undefined, () => expect(ipNumbersDrawn()).toBe(false))
+    withCss({}, () => expect(ipNumbersDrawn()).toBe(false))
+  })
+  it('the sheet mounts the card only behind the check', () => {
+    const src = fs.readFileSync(path.join(ROOT, 'web/src/quran/mushaf/MushafSheets.tsx'), 'utf8')
+    expect(src).toMatch(/\{ipNumbersDrawn\(\) && \(\s*<IndopakCard /)
+    expect(src.match(/<IndopakCard /g)?.length).toBe(1)
   })
 })

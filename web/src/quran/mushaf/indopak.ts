@@ -21,6 +21,20 @@ import manifest from './indopak-manifest.json'
 // Nothing about the person is sent: the requests are the files' own URLs.
 
 export const INDOPAK = 'indopak' as const
+
+/** Can this device draw the Indo-Pak mushaf's ayah numbers in their order? (Talal's rule «إخفاء ما لا يُظهره الجهاز»,
+ *  decision 8 of relay/w1/0072-talal-final-1.2.md, ledger row 251: the rule that hides 1439 on Android 10.) On Android
+ *  10's WebView 74 (im29) the Complex's Nastaleeq font composes each ayah's medallion with its digits reversed (48 drawn
+ *  «٨٤», 51 «١٥»), whatever the CSS direction; iOS 18.1's WebKit draws them in order (add-on 0072-add148).
+ *  The check: CSS `font-palette` (Chrome 101, Safari 15.4), the same feature 1439's check starts with (colour-fonts.ts).
+ *  It is a marker of the engine's generation, not of the bug itself, chosen because a real probe needs the font, and
+ *  the font is in the package only: nothing is downloaded unless the person asks (Talal, 5 Nov 2026), and the app
+ *  carries no subset of it. Such a probe was run on both devices with the package's font (ink of «٤٨» against «٨٤»,
+ *  left half against right): reversed on im29, in order on the SE 2, so the marker agrees with the drawing on both.
+ *  Where it fails, the card is not offered at all, as with 1439. */
+export function ipNumbersDrawn(): boolean {
+  return typeof CSS !== 'undefined' && typeof CSS.supports === 'function' && CSS.supports('font-palette', 'dark')
+}
 export const IP_PAGES = manifest.pages
 export const IP_FAMILY = 'KFGQPC Nastaleeq'
 type Entry = { path: string; bytes: number; sha256: string }
