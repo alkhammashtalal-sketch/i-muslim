@@ -16,6 +16,8 @@
 // HadeethEnc English translation writes none for these texts.
 import { createCompanion } from './companion.js'
 import { createTexts } from '../texts.js'
+import { photoBlock } from '../photos.js'
+import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
 // The companion (add-on 0071-add6, Talal 22 October 15:10): the first design drawn in code (companion.js), with feet,
 // fingers, the tawarruk and the feet close-up added in its own style. The Quaternius and VRM characters are no longer
@@ -73,6 +75,8 @@ const T = {
     canvasAria: (t) => `رفيق الدرس في هيئة: ${t}`,
     noGL: 'تعذّر عرض الرفيق على هذا الجهاز.',
     feetH: 'العقب عن قرب', earH: 'الأذن عن قرب', earLine: 'السبابة داخل الأذن، والإبهام على ظاهرها', earAria: 'اليد اليمنى عند الأذن: السبابة في الأذن، والإبهام خلفها',
+    // add-on 0072-add156 §3: the arm's close-up, our words of what it shows (its texts under «الدليل»)
+    elbowH: 'المرفق عن قرب', elbowLine: 'الكمّ مشمّر فوق المرفق، والمرفق داخل في الغسل', elbowAria: 'الذراع اليمنى عن قرب: الكمّ مشمّر فوق المرفق، واليد اليسرى تغسل الذراع حتى تتجاوز المرفق',
     noticeH: 'تنبيه', fromBinbaz: 'من كلام ابن باز، لا من حديث', openTafsir: 'افتح التفسير الميسر في موقعه',
     see: (t) => `البدء باليمنى في الرجلين أيضًا: صندوق «فيها أكثر من قول» في خطوة «${t}».`,
     feetAria: (t) => `العقب عن قرب في خطوة: ${t}`,
@@ -131,6 +135,7 @@ const T = {
     canvasAria: (t) => `The lesson companion in the posture: ${t}`,
     noGL: 'The companion could not be shown on this device.',
     feetH: 'The heel, close up', earH: 'The ear, close up', earLine: 'The index inside the ear, the thumb on its back.', earAria: 'The right hand at the ear: the index in the ear, the thumb behind it',
+    elbowH: 'The elbow, close up', elbowLine: 'The sleeve rolled up above the elbow, and the elbow washed with the arm.', elbowAria: 'The right arm, close up: the sleeve rolled up above the elbow, the left hand washing the arm up over the elbow',
     noticeH: 'Note', fromBinbaz: 'Ibn Baz’s words, not a hadith', openTafsir: 'Open al-Muyassar at its source',
     see: (t) => `Beginning with the right applies to the feet too: see «More than one view» in the step «${t}».`,
     feetAria: (t) => `The heel, close up, in the step: ${t}`,
@@ -374,6 +379,12 @@ function earBlock() {
   VIEW.hand.canvas.setAttribute('aria-label', t.earAria)
   return h('figure', { class: 'feet hand' }, h('figcaption', { class: 'feet-h', text: t.earH }), offscreen ? null : VIEW.hand.host, h('p', { class: 'feet-line ui', text: t.earLine }))
 }
+// the arm's close-up (add-on 0072-add156 §3): the same camera as the ear's, at the right elbow
+function elbowBlock() {
+  const t = T[state.lang]
+  VIEW.hand.canvas.setAttribute('aria-label', t.elbowAria)
+  return h('figure', { class: 'feet hand elbow' }, h('figcaption', { class: 'feet-h', text: t.elbowH }), offscreen ? null : VIEW.hand.host, h('p', { class: 'feet-line ui', text: t.elbowLine }))
+}
 function handBlock() {
   const t = T[state.lang]
   const F = DATA.feet.hand
@@ -575,6 +586,8 @@ const unswipe = attachSwipe(app, (k) => {
   go(state.step + k)
 }, () => T[state.lang].dir === 'rtl')
 root.replaceChildren(app)
+// the step bar's layout on a narrow screen or a large text size (../stepper-fit.js)
+const stepper = watchStepper(app)
 function kickerOf(i) { return STEPS[i].kicker }
 
 // one step's card: its title, its four fields and its links (render below; and, away from the page, «اصنع كروت للدرس كله»)
@@ -592,12 +605,14 @@ function stepCard(st) {
     // «ماذا تفعل» heard in the device's voice, in the lesson's language (add-on 0072-add14 §2)
     listen({ kind: 'speak', text: st.do[state.lang], lang: state.lang, role: 'step' }),
     st.drawnote ? h('p', { class: 'draw-note', text: st.drawnote[state.lang] }) : null,
-    st.hand ? earBlock() : null,
+    st.hand === 'elbow' ? elbowBlock() : st.hand ? earBlock() : null,
     st.legs ? excerptBlock(st.legs, 'how-item legs') : null,
     st.nofatiha ? h('div', { class: 'repeat' }, h('button', { type: 'button', onclick: () => go(STEPS.find((x) => x.key === 'nofatiha').n), text: t.nofatiha })) : null,
     st.feet ? feetBlock(st) : null,
     st.seven ? sevenBlock() : null,
     ...st.sunnah.filter((p) => p.place === 'seven').map(evItem),
+    // a real photo of the step, where one met the conditions (add-on 0072-add156 §3)
+    photoBlock(h, 'wudu', st.key, state.lang),
     tableBlock(st),
     ...sayBlock(st),
     h('h2', { text: t.howH }),
@@ -651,6 +666,7 @@ function render() {
   const note = opts.chrome ? h('p', { class: 'content-note', text: opts.chrome.contentNote }) : null
   const main = h('div', { class: 'lesson' }, note, stage, nav, card)
   app.replaceChildren(main, footer())
+  stepper.fit()
 
   if (!companion) {
     if (!gl) {
@@ -721,11 +737,12 @@ function footer() {
   const srcs = sec('sources', L === 'ar' ? 'المصادر' : 'Sources', h('ul', {},
     h('li', { text: L === 'ar' ? 'القرآن الكريم والتفسير الميسر وترجمة Sahih International: المصحف الإلكتروني بجامعة الملك سعود (quran.ksu.edu.sa)، كما في بياناتنا.' : 'The Quran, al-Muyassar and the Sahih International translation: quran.ksu.edu.sa, as in our data.' }),
     h('li', { text: L === 'ar' ? 'الأحاديث ودرجاتها ومخرّجوها وشرحها: موسوعة الأحاديث النبوية المترجمة (hadeethenc.com)، العربية v1.7.0 والإنجليزية v1.25.0، بلا تعديل.' : 'The hadith, their grades, attributions and explanation: HadeethEnc (hadeethenc.com), Arabic v1.7.0 and English v1.25.0, unmodified.' }),
-    h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. ولا يُعرض منها إلا ما قال بلفظه: فرض أو واجب أو سنة أو مستحب. وما لم نجد له نصًّا صريحًا تبقى خانته فارغة.' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Only what says in so many words obligatory (fard or wajib), sunna or recommended is shown; where we found no explicit text, the field stays empty.' })))
+    h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. ولا يُعرض منها إلا ما قال بلفظه: فرض أو واجب أو سنة أو مستحب. وما لم نجد له نصًّا صريحًا تبقى خانته فارغة.' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Only what says in so many words obligatory (fard or wajib), sunna or recommended is shown; where we found no explicit text, the field stays empty.' }),
+    h('li', { text: L === 'ar' ? 'الصور الحقيقية تحت بعض الخطوات: من ويكيميديا كومنز برخص حرة، مقصوصة إلى الخطوة، وتحت كل صورة مصوّرها ورخصتها ورابطها. وما لم نجد له صورة بشروطها بقي بالرفيق وحده، ولا صورة مولّدة.' : 'The real photos under some steps: from Wikimedia Commons under free licences, cut to the step, each with its photographer, licence and link under it. A step with no photo that met the conditions keeps the companion alone; no photo is generated.' })))
   // the tools whose code or files are in this page in the app, each licence copied from the file that came with it
   // (the review page's list, without esbuild and Playwright, which built and photographed the review page only)
   const tools = sec('tools', L === 'ar' ? 'الأدوات ورخصها' : 'Tools and their licences',
-    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه بيضة ملساء بلا ملامح. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no features. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
+    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه أملس بلا ملامح وجه، وأذناه شكل أملس بلا تفاصيل. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
     ...(DATA.licenses || []).map((l) => h('details', { class: 'full' }, h('summary', { text: `${l.name} ${l.version} · ${l.license} · ${L === 'ar' ? l.use.ar : l.use.en}` }),
       h('p', { class: 'src' }, h('a', { href: l.repo, target: '_blank', rel: 'noopener', text: l.repo })),
       h('pre', { text: l.text }))))
@@ -762,6 +779,7 @@ return {
   destroy() {
     destroyed = true
     unswipe()
+    stepper.stop()
     stopAudio()
     reducedMQ.removeEventListener?.('change', onReduced)
     if (companion) companion.dispose()

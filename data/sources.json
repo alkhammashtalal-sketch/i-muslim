@@ -1385,6 +1385,366 @@
     "url": "https://openfontlicense.org/"
    },
    "site": "https://github.com/aleftypefoundry/bouazzi-maghribi"
+  },
+  {
+   "id": "photo-lesson-wudu-hands",
+   "group": "tools",
+   "name": {
+    "ar": "صورة: غسل الكفين في الوضوء",
+    "en": "Photo: washing the hands in ablution",
+    "ur": "تصویر: وضو میں ہاتھ دھونا",
+    "id": "Foto: membasuh kedua telapak tangan dalam wudu",
+    "ms": "Foto: membasuh kedua-dua tapak tangan dalam wuduk",
+    "tr": "Fotoğraf: abdestte elleri yıkamak",
+    "fr": "Photo : le lavage des mains dans les ablutions",
+    "es": "Foto: lavarse las manos en la ablución",
+    "bn": "ছবি: ওযুতে দুই হাতের কব্জি পর্যন্ত ধোয়া",
+    "hi": "तस्वीर: वुज़ू में हाथ धोना"
+   },
+   "take": {
+    "ar": "صورة حقيقية تحت خطوة «غسل الكفين» في درس الوضوء، مقصوصة إلى اليدين",
+    "en": "A real photo under the step «Washing the hands» in the ablution lesson, cut to the hands",
+    "ur": "وضو کے سبق میں «ہاتھ دھونا» کے قدم کے نیچے ایک اصل تصویر، ہاتھوں تک کاٹی ہوئی",
+    "id": "Foto asli di bawah langkah «Membasuh kedua telapak tangan» dalam pelajaran wudu, dipotong sampai kedua tangan",
+    "ms": "Foto sebenar di bawah langkah «Membasuh kedua-dua tapak tangan» dalam pelajaran wuduk, dipotong hingga kedua-dua tangan",
+    "tr": "Abdest dersinde «Elleri yıkamak» adımının altında gerçek bir fotoğraf, ellere kırpılmış",
+    "fr": "Une vraie photo sous l’étape «Le lavage des mains» de la leçon des ablutions, recadrée sur les mains",
+    "es": "Una foto real bajo el paso «Lavarse las manos» de la lección de la ablución, recortada a las manos",
+    "bn": "ওযুর পাঠে «হাত ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, হাত পর্যন্ত কাটা",
+    "hi": "वुज़ू के पाठ में «हाथ धोना» क़दम के नीचे एक असली तस्वीर, हाथों तक काटी हुई"
+   },
+   "prepared": {
+    "ar": "Pharouqenr",
+    "en": "Pharouqenr",
+    "ur": "Pharouqenr",
+    "id": "Pharouqenr",
+    "ms": "Pharouqenr",
+    "tr": "Pharouqenr",
+    "fr": "Pharouqenr",
+    "es": "Pharouqenr",
+    "bn": "Pharouqenr",
+    "hi": "Pharouqenr"
+   },
+   "published": {
+    "ar": "ويكيميديا كومنز",
+    "en": "Wikimedia Commons",
+    "ur": "ویکیمیڈیا کامنز",
+    "id": "Wikimedia Commons",
+    "ms": "Wikimedia Commons",
+    "tr": "Wikimedia Commons",
+    "fr": "Wikimedia Commons",
+    "es": "Wikimedia Commons",
+    "bn": "উইকিমিডিয়া কমন্স",
+    "hi": "विकिमीडिया कॉमन्स"
+   },
+   "fetched": [
+    "2026-11-06"
+   ],
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "credit": {
+    "ar": "Pharouqenr، CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "en": "Pharouqenr, CC BY-SA 4.0, via Wikimedia Commons",
+    "ur": "Pharouqenr، CC BY-SA 4.0، بذریعہ ویکیمیڈیا کامنز",
+    "id": "Pharouqenr, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "ms": "Pharouqenr, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "tr": "Pharouqenr, CC BY-SA 4.0, Wikimedia Commons aracılığıyla",
+    "fr": "Pharouqenr, CC BY-SA 4.0, via Wikimedia Commons",
+    "es": "Pharouqenr, CC BY-SA 4.0, vía Wikimedia Commons",
+    "bn": "Pharouqenr, CC BY-SA 4.0, উইকিমিডিয়া কমন্সের মাধ্যমে",
+    "hi": "Pharouqenr, CC BY-SA 4.0, विकिमीडिया कॉमन्स के माध्यम से"
+   },
+   "site": "https://commons.wikimedia.org/wiki/File:Performing_Ablution_(Wudu)_During_Ramadan.jpg"
+  },
+  {
+   "id": "photo-lesson-wudu-face",
+   "group": "tools",
+   "name": {
+    "ar": "صورة: غسل الوجه في الوضوء",
+    "en": "Photo: washing the face in ablution",
+    "ur": "تصویر: وضو میں چہرہ دھونا",
+    "id": "Foto: membasuh wajah dalam wudu",
+    "ms": "Foto: membasuh muka dalam wuduk",
+    "tr": "Fotoğraf: abdestte yüzü yıkamak",
+    "fr": "Photo : le lavage du visage dans les ablutions",
+    "es": "Foto: lavarse la cara en la ablución",
+    "bn": "ছবি: ওযুতে মুখ ধোয়া",
+    "hi": "तस्वीर: वुज़ू में चेहरा धोना"
+   },
+   "take": {
+    "ar": "صورة حقيقية تحت خطوة «غسل الوجه» في درس الوضوء، مقصوصة إلى المتوضئ",
+    "en": "A real photo under the step «Washing the face» in the ablution lesson, cut to the man washing",
+    "ur": "وضو کے سبق میں «چہرہ دھونا» کے قدم کے نیچے ایک اصل تصویر، وضو کرنے والے تک کاٹی ہوئی",
+    "id": "Foto asli di bawah langkah «Membasuh wajah» dalam pelajaran wudu, dipotong sampai orang yang berwudu",
+    "ms": "Foto sebenar di bawah langkah «Membasuh muka» dalam pelajaran wuduk, dipotong hingga orang yang berwuduk",
+    "tr": "Abdest dersinde «Yüzü yıkamak» adımının altında gerçek bir fotoğraf, abdest alan kişiye kırpılmış",
+    "fr": "Une vraie photo sous l’étape «Le lavage du visage» de la leçon des ablutions, recadrée sur l’homme qui se lave",
+    "es": "Una foto real bajo el paso «Lavarse la cara» de la lección de la ablución, recortada al hombre que se lava",
+    "bn": "ওযুর পাঠে «মুখ ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, ওযুকারী পর্যন্ত কাটা",
+    "hi": "वुज़ू के पाठ में «चेहरा धोना» क़दम के नीचे एक असली तस्वीर, वुज़ू करने वाले तक काटी हुई"
+   },
+   "prepared": {
+    "ar": "Nahedismaeil2",
+    "en": "Nahedismaeil2",
+    "ur": "Nahedismaeil2",
+    "id": "Nahedismaeil2",
+    "ms": "Nahedismaeil2",
+    "tr": "Nahedismaeil2",
+    "fr": "Nahedismaeil2",
+    "es": "Nahedismaeil2",
+    "bn": "Nahedismaeil2",
+    "hi": "Nahedismaeil2"
+   },
+   "published": {
+    "ar": "ويكيميديا كومنز",
+    "en": "Wikimedia Commons",
+    "ur": "ویکیمیڈیا کامنز",
+    "id": "Wikimedia Commons",
+    "ms": "Wikimedia Commons",
+    "tr": "Wikimedia Commons",
+    "fr": "Wikimedia Commons",
+    "es": "Wikimedia Commons",
+    "bn": "উইকিমিডিয়া কমন্স",
+    "hi": "विकिमीडिया कॉमन्स"
+   },
+   "fetched": [
+    "2026-11-06"
+   ],
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "credit": {
+    "ar": "Nahedismaeil2، CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "en": "Nahedismaeil2, CC BY-SA 4.0, via Wikimedia Commons",
+    "ur": "Nahedismaeil2، CC BY-SA 4.0، بذریعہ ویکیمیڈیا کامنز",
+    "id": "Nahedismaeil2, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "ms": "Nahedismaeil2, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "tr": "Nahedismaeil2, CC BY-SA 4.0, Wikimedia Commons aracılığıyla",
+    "fr": "Nahedismaeil2, CC BY-SA 4.0, via Wikimedia Commons",
+    "es": "Nahedismaeil2, CC BY-SA 4.0, vía Wikimedia Commons",
+    "bn": "Nahedismaeil2, CC BY-SA 4.0, উইকিমিডিয়া কমন্সের মাধ্যমে",
+    "hi": "Nahedismaeil2, CC BY-SA 4.0, विकिमीडिया कॉमन्स के माध्यम से"
+   },
+   "site": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1_%D9%84%D9%84%D8%B5%D9%84%D8%A7%D8%A9_%D8%A8%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85_%D8%A8%D8%A7%D9%85%D8%B1_%D8%A7%D9%84%D9%84%D9%87.jpg"
+  },
+  {
+   "id": "photo-lesson-wudu-feet",
+   "group": "tools",
+   "name": {
+    "ar": "صورة: غسل الرجلين في الوضوء",
+    "en": "Photo: washing the feet in ablution",
+    "ur": "تصویر: وضو میں پاؤں دھونا",
+    "id": "Foto: membasuh kaki dalam wudu",
+    "ms": "Foto: membasuh kaki dalam wuduk",
+    "tr": "Fotoğraf: abdestte ayakları yıkamak",
+    "fr": "Photo : le lavage des pieds dans les ablutions",
+    "es": "Foto: lavarse los pies en la ablución",
+    "bn": "ছবি: ওযুতে পা ধোয়া",
+    "hi": "तस्वीर: वुज़ू में पैर धोना"
+   },
+   "take": {
+    "ar": "صورة حقيقية تحت خطوة «غسل الرجلين إلى الكعبين» في درس الوضوء، مقصوصة إلى اليدين والقدمين",
+    "en": "A real photo under the step «Washing the feet to the ankles» in the ablution lesson, cut to the hands and feet",
+    "ur": "وضو کے سبق میں «ٹخنوں تک پاؤں دھونا» کے قدم کے نیچے ایک اصل تصویر، ہاتھوں اور پاؤں تک کاٹی ہوئی",
+    "id": "Foto asli di bawah langkah «Membasuh kaki sampai mata kaki» dalam pelajaran wudu, dipotong sampai tangan dan kaki",
+    "ms": "Foto sebenar di bawah langkah «Membasuh kaki hingga buku lali» dalam pelajaran wuduk, dipotong hingga tangan dan kaki",
+    "tr": "Abdest dersinde «Ayakları topuklarla birlikte yıkamak» adımının altında gerçek bir fotoğraf, ellere ve ayaklara kırpılmış",
+    "fr": "Une vraie photo sous l’étape «Le lavage des pieds jusqu’aux chevilles» de la leçon des ablutions, recadrée sur les mains et les pieds",
+    "es": "Una foto real bajo el paso «Lavarse los pies hasta los tobillos» de la lección de la ablución, recortada a las manos y los pies",
+    "bn": "ওযুর পাঠে «টাখনু পর্যন্ত পা ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, হাত ও পা পর্যন্ত কাটা",
+    "hi": "वुज़ू के पाठ में «टख़नों तक पैर धोना» क़दम के नीचे एक असली तस्वीर, हाथों और पैरों तक काटी हुई"
+   },
+   "prepared": {
+    "ar": "Wolfgang Sauber",
+    "en": "Wolfgang Sauber",
+    "ur": "Wolfgang Sauber",
+    "id": "Wolfgang Sauber",
+    "ms": "Wolfgang Sauber",
+    "tr": "Wolfgang Sauber",
+    "fr": "Wolfgang Sauber",
+    "es": "Wolfgang Sauber",
+    "bn": "Wolfgang Sauber",
+    "hi": "Wolfgang Sauber"
+   },
+   "published": {
+    "ar": "ويكيميديا كومنز",
+    "en": "Wikimedia Commons",
+    "ur": "ویکیمیڈیا کامنز",
+    "id": "Wikimedia Commons",
+    "ms": "Wikimedia Commons",
+    "tr": "Wikimedia Commons",
+    "fr": "Wikimedia Commons",
+    "es": "Wikimedia Commons",
+    "bn": "উইকিমিডিয়া কমন্স",
+    "hi": "विकिमीडिया कॉमन्स"
+   },
+   "fetched": [
+    "2026-11-06"
+   ],
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "credit": {
+    "ar": "Wolfgang Sauber، CC BY 4.0، عبر ويكيميديا كومنز",
+    "en": "Wolfgang Sauber, CC BY 4.0, via Wikimedia Commons",
+    "ur": "Wolfgang Sauber، CC BY 4.0، بذریعہ ویکیمیڈیا کامنز",
+    "id": "Wolfgang Sauber, CC BY 4.0, melalui Wikimedia Commons",
+    "ms": "Wolfgang Sauber, CC BY 4.0, melalui Wikimedia Commons",
+    "tr": "Wolfgang Sauber, CC BY 4.0, Wikimedia Commons aracılığıyla",
+    "fr": "Wolfgang Sauber, CC BY 4.0, via Wikimedia Commons",
+    "es": "Wolfgang Sauber, CC BY 4.0, vía Wikimedia Commons",
+    "bn": "Wolfgang Sauber, CC BY 4.0, উইকিমিডিয়া কমন্সের মাধ্যমে",
+    "hi": "Wolfgang Sauber, CC BY 4.0, विकिमीडिया कॉमन्स के माध्यम से"
+   },
+   "site": "https://commons.wikimedia.org/wiki/File:Delhi_Freitagsmoschee_-_Waschung_1.jpg"
+  },
+  {
+   "id": "photo-lesson-prayer-sujud",
+   "group": "tools",
+   "name": {
+    "ar": "صورة: السجود على الأعضاء السبعة",
+    "en": "Photo: prostration on the seven parts",
+    "ur": "تصویر: سات اعضاء پر سجدہ",
+    "id": "Foto: sujud di atas tujuh anggota",
+    "ms": "Foto: sujud di atas tujuh anggota",
+    "tr": "Fotoğraf: yedi uzuv üzerine secde",
+    "fr": "Photo : la prosternation sur les sept membres",
+    "es": "Foto: la postración sobre los siete miembros",
+    "bn": "ছবি: সাত অঙ্গের উপর সিজদা",
+    "hi": "तस्वीर: सात अंगों पर सज्दा"
+   },
+   "take": {
+    "ar": "صورة حقيقية تحت خطوتي «السجود» في درس الصلاة، مقصوصة إلى الساجد",
+    "en": "A real photo under the steps «Prostration» in the prayer lesson, cut to the man prostrating",
+    "ur": "نماز کے سبق میں «سجدہ» کے قدموں کے نیچے ایک اصل تصویر، سجدہ کرنے والے تک کاٹی ہوئی",
+    "id": "Foto asli di bawah langkah «Sujud» dalam pelajaran salat, dipotong sampai orang yang sujud",
+    "ms": "Foto sebenar di bawah langkah «Sujud» dalam pelajaran solat, dipotong hingga orang yang sujud",
+    "tr": "Namaz dersinde «Secde» adımlarının altında gerçek bir fotoğraf, secde edene kırpılmış",
+    "fr": "Une vraie photo sous les étapes «La prosternation» de la leçon de la prière, recadrée sur l’homme prosterné",
+    "es": "Una foto real bajo los pasos «La postración» de la lección de la oración, recortada al hombre postrado",
+    "bn": "নামাযের পাঠে «সিজদা» ধাপের নিচে একটি বাস্তব ছবি, সিজদাকারী পর্যন্ত কাটা",
+    "hi": "नमाज़ के पाठ में «सज्दा» क़दमों के नीचे एक असली तस्वीर, सज्दा करने वाले तक काटी हुई"
+   },
+   "prepared": {
+    "ar": "Muhamad Izzul Fiqih",
+    "en": "Muhamad Izzul Fiqih",
+    "ur": "Muhamad Izzul Fiqih",
+    "id": "Muhamad Izzul Fiqih",
+    "ms": "Muhamad Izzul Fiqih",
+    "tr": "Muhamad Izzul Fiqih",
+    "fr": "Muhamad Izzul Fiqih",
+    "es": "Muhamad Izzul Fiqih",
+    "bn": "Muhamad Izzul Fiqih",
+    "hi": "Muhamad Izzul Fiqih"
+   },
+   "published": {
+    "ar": "ويكيميديا كومنز",
+    "en": "Wikimedia Commons",
+    "ur": "ویکیمیڈیا کامنز",
+    "id": "Wikimedia Commons",
+    "ms": "Wikimedia Commons",
+    "tr": "Wikimedia Commons",
+    "fr": "Wikimedia Commons",
+    "es": "Wikimedia Commons",
+    "bn": "উইকিমিডিয়া কমন্স",
+    "hi": "विकिमीडिया कॉमन्स"
+   },
+   "fetched": [
+    "2026-11-06"
+   ],
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "credit": {
+    "ar": "Muhamad Izzul Fiqih، CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "en": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
+    "ur": "Muhamad Izzul Fiqih، CC BY-SA 4.0، بذریعہ ویکیمیڈیا کامنز",
+    "id": "Muhamad Izzul Fiqih, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "ms": "Muhamad Izzul Fiqih, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "tr": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons aracılığıyla",
+    "fr": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
+    "es": "Muhamad Izzul Fiqih, CC BY-SA 4.0, vía Wikimedia Commons",
+    "bn": "Muhamad Izzul Fiqih, CC BY-SA 4.0, উইকিমিডিয়া কমন্সের মাধ্যমে",
+    "hi": "Muhamad Izzul Fiqih, CC BY-SA 4.0, विकिमीडिया कॉमन्स के माध्यम से"
+   },
+   "site": "https://commons.wikimedia.org/wiki/File:Sujud_Salah_Satu_Gerakan_Salat.jpg"
+  },
+  {
+   "id": "photo-lesson-prayer-tashahhud",
+   "group": "tools",
+   "name": {
+    "ar": "صورة: الجلوس للتشهد والإشارة بالسبابة",
+    "en": "Photo: sitting for the tashahhud and pointing the index finger",
+    "ur": "تصویر: تشہد کے لیے بیٹھنا اور شہادت کی انگلی سے اشارہ",
+    "id": "Foto: duduk tasyahud dan berisyarat dengan jari telunjuk",
+    "ms": "Foto: duduk tasyahhud dan berisyarat dengan jari telunjuk",
+    "tr": "Fotoğraf: teşehhüd oturuşu ve şehadet parmağıyla işaret",
+    "fr": "Photo : la position assise du tashahhud et le geste de l’index",
+    "es": "Foto: sentarse para el tashahhud y señalar con el índice",
+    "bn": "ছবি: তাশাহহুদে বসা ও শাহাদাত আঙুলে ইশারা",
+    "hi": "तस्वीर: तशह्हुद के लिए बैठना और शहादत की उंगली से इशारा"
+   },
+   "take": {
+    "ar": "صورة حقيقية تحت خطوة «التشهد» في درس الصلاة، مقصوصة إلى الجالس ويده",
+    "en": "A real photo under the step «The tashahhud» in the prayer lesson, cut to the man sitting and his hand",
+    "ur": "نماز کے سبق میں «تشہد» کے قدم کے نیچے ایک اصل تصویر، بیٹھنے والے اور اس کے ہاتھ تک کاٹی ہوئی",
+    "id": "Foto asli di bawah langkah «Tasyahud» dalam pelajaran salat, dipotong sampai orang yang duduk dan tangannya",
+    "ms": "Foto sebenar di bawah langkah «Tasyahhud» dalam pelajaran solat, dipotong hingga orang yang duduk dan tangannya",
+    "tr": "Namaz dersinde «Teşehhüd» adımının altında gerçek bir fotoğraf, oturan kişiye ve eline kırpılmış",
+    "fr": "Une vraie photo sous l’étape «Le tashahhud» de la leçon de la prière, recadrée sur l’homme assis et sa main",
+    "es": "Una foto real bajo el paso «El tashahhud» de la lección de la oración, recortada al hombre sentado y su mano",
+    "bn": "নামাযের পাঠে «তাশাহহুদ» ধাপের নিচে একটি বাস্তব ছবি, বসা ব্যক্তি ও তার হাত পর্যন্ত কাটা",
+    "hi": "नमाज़ के पाठ में «तशह्हुद» क़दम के नीचे एक असली तस्वीर, बैठे व्यक्ति और उसके हाथ तक काटी हुई"
+   },
+   "prepared": {
+    "ar": "Pharouqenr",
+    "en": "Pharouqenr",
+    "ur": "Pharouqenr",
+    "id": "Pharouqenr",
+    "ms": "Pharouqenr",
+    "tr": "Pharouqenr",
+    "fr": "Pharouqenr",
+    "es": "Pharouqenr",
+    "bn": "Pharouqenr",
+    "hi": "Pharouqenr"
+   },
+   "published": {
+    "ar": "ويكيميديا كومنز",
+    "en": "Wikimedia Commons",
+    "ur": "ویکیمیڈیا کامنز",
+    "id": "Wikimedia Commons",
+    "ms": "Wikimedia Commons",
+    "tr": "Wikimedia Commons",
+    "fr": "Wikimedia Commons",
+    "es": "Wikimedia Commons",
+    "bn": "উইকিমিডিয়া কমন্স",
+    "hi": "विकिमीडिया कॉमन्स"
+   },
+   "fetched": [
+    "2026-11-06"
+   ],
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "credit": {
+    "ar": "Pharouqenr، CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "en": "Pharouqenr, CC BY-SA 4.0, via Wikimedia Commons",
+    "ur": "Pharouqenr، CC BY-SA 4.0، بذریعہ ویکیمیڈیا کامنز",
+    "id": "Pharouqenr, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "ms": "Pharouqenr, CC BY-SA 4.0, melalui Wikimedia Commons",
+    "tr": "Pharouqenr, CC BY-SA 4.0, Wikimedia Commons aracılığıyla",
+    "fr": "Pharouqenr, CC BY-SA 4.0, via Wikimedia Commons",
+    "es": "Pharouqenr, CC BY-SA 4.0, vía Wikimedia Commons",
+    "bn": "Pharouqenr, CC BY-SA 4.0, উইকিমিডিয়া কমন্সের মাধ্যমে",
+    "hi": "Pharouqenr, CC BY-SA 4.0, विकिमीडिया कॉमन्स के माध्यम से"
+   },
+   "site": "https://commons.wikimedia.org/wiki/File:Final_Sitting_(Tashahhud)_in_Prayer_with_Finger_Raised.jpg"
   }
  ]
 }

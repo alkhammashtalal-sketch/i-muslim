@@ -16,6 +16,8 @@
 // writes it; otherwise none.
 import { createCompanion } from './companion.js'
 import { createTexts } from '../texts.js'
+import { photoBlock } from '../photos.js'
+import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
 import { buildSteps, isBinbaz, practiceBeats } from './prayers.js'
 // Add-on 0072-add13 §1 (each prayer, step by step): the lesson opens with «أي صلاة تريد أن تتعلم؟», a card for each
@@ -670,6 +672,8 @@ const unswipe = attachSwipe(app, (k) => {
   go(state.step + k)
 }, () => T[state.lang].dir === 'rtl')
 root.replaceChildren(app)
+// the step bar's layout on a narrow screen or a large text size (../stepper-fit.js)
+const stepper = watchStepper(app)
 const fillWords = (x, v) => x.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m))
 const num = (n) => (state.lang === 'ar' ? ar(n) : String(n))
 
@@ -833,6 +837,8 @@ function stepCard(st) {
     st.seven ? sevenBlock() : null,
     ...st.sunnah.filter((p) => p.place === 'seven').map(evItem),
     st.hand ? handBlock() : null,
+    // a real photo of the step, where one met the conditions (add-on 0072-add156 §3)
+    photoBlock(h, 'prayer', st.key, state.lang),
     tableBlock(st),
     ...sayBlock(st),
     ...notesAt(st, 'say'),
@@ -890,6 +896,7 @@ function render() {
   const note = opts.chrome ? h('p', { class: 'content-note', text: opts.chrome.contentNote }) : null
   const main = h('div', { class: 'lesson' }, note, PRAYER ? prayerBar() : null, PRAYER ? prayerMap(st, go) : null, stage, nav, card)
   app.replaceChildren(main, footer())
+  stepper.fit()
   drive(st)
 }
 
@@ -1087,11 +1094,12 @@ function footer() {
     h('li', { text: L === 'ar' ? 'تلاوة الفاتحة: mp3quran.net، تُشغَّل من خوادمهم عند الضغط فقط. والأذكار بلا صوت.' : 'The recitation of al-Fatiha: mp3quran.net, played from their servers only when pressed. The adhkar have no audio.' }),
     h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. وما لم نجد له صفحة تبقى خانته فارغة. وكلامه في «ماذا تقول» و«الدليل» عليه «من كلام ابن باز، لا من حديث».' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Where we found no page, the field stays empty. His words under «What to say» and «The evidence» are marked as his words, not a hadith.' }),
     h('li', { text: L === 'ar' ? 'ما ليس في موسوعة الأحاديث: من sunnah.com بعد نصوص الموسوعة، بمرجعه ودرجته ومن حكم ورابطه كما في جدول الأدلة، وعليه اسم sunnah.com، بلا نص.' : 'What HadeethEnc does not have: from sunnah.com, after the HadeethEnc texts, by its reference, grading, who graded and link as the evidence table records them, marked sunnah.com, with no text.' }),
-    h('li', { text: L === 'ar' ? 'الدرر السنية (dorar.net): اسمها ورابط الصفحة فقط، بلا نقل حكم منها.' : 'Al-Durar Al-Saniyyah (dorar.net): its name and the page link only, no grading copied from it.' })))
+    h('li', { text: L === 'ar' ? 'الدرر السنية (dorar.net): اسمها ورابط الصفحة فقط، بلا نقل حكم منها.' : 'Al-Durar Al-Saniyyah (dorar.net): its name and the page link only, no grading copied from it.' }),
+    h('li', { text: L === 'ar' ? 'الصور الحقيقية تحت بعض الخطوات: من ويكيميديا كومنز برخص حرة، مقصوصة إلى الخطوة، وتحت كل صورة مصوّرها ورخصتها ورابطها. وما لم نجد له صورة بشروطها بقي بالرفيق وحده، ولا صورة مولّدة.' : 'The real photos under some steps: from Wikimedia Commons under free licences, cut to the step, each with its photographer, licence and link under it. A step with no photo that met the conditions keeps the companion alone; no photo is generated.' })))
   // the tools whose code or files are in this page in the app, each licence copied from the file that came with it
   // (the review page's list, without esbuild and Playwright, which built and photographed the review page only)
   const tools = sec('tools', L === 'ar' ? 'الأدوات ورخصها' : 'Tools and their licences',
-    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه بيضة ملساء بلا ملامح. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no features. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
+    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه أملس بلا ملامح وجه، وأذناه شكل أملس بلا تفاصيل. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
     ...(DATA.licenses || []).map((l) => h('details', { class: 'full' }, h('summary', { text: `${l.name} ${l.version} · ${l.license} · ${L === 'ar' ? l.use.ar : l.use.en}` }),
       h('p', { class: 'src' }, h('a', { href: l.repo, target: '_blank', rel: 'noopener', text: l.repo })),
       h('pre', { text: l.text }))))
@@ -1149,6 +1157,7 @@ return {
   destroy() {
     destroyed = true
     unswipe()
+    stepper.stop()
     clearTimeout(beatTimer)
     stopAudio()
     reducedMQ.removeEventListener?.('change', onReduced)

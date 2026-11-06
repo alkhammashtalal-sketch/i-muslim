@@ -92,6 +92,7 @@ export async function openLesson(
     query,
     place,
     prayers,
+    font,
   }: {
     lang?: string
     width?: number
@@ -111,11 +112,15 @@ export async function openLesson(
     place?: { lat: number; lng: number; timeZone: string; source: 'city' }
     /** our server's answer to GET /api/lessons/prayers (the prayers' definitions); none by default */
     prayers?: unknown
+    /** the app's text size (its settings, as e2e/helpers/audit-screens.ts sets them): 'lg' is its largest step */
+    font?: 'md' | 'lg'
   } = {},
 ): Promise<Watch> {
   const w: Watch = { errors: [], outside: [], qf: [], texts: [] }
   if (data) loadRows(data)
   if (place) await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), place)
+  if (font)
+    await page.addInitScript(([l, f]) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: f, simple: false })), [lang, font] as const)
   await page.route('**/api/lessons/prayers', (r) => (prayers ? r.fulfill({ json: prayers }) : r.fulfill({ status: 404, json: { ok: false } })))
   // our server's hadith and ayah routes, as the Worker answers them; 'none': it does not answer; 'slow': it answers late
   const answer = (body: () => unknown) => async (r: import('@playwright/test').Route) => {
@@ -231,4 +236,21 @@ export async function shotWhole(page: Page, file: string) {
   await page.waitForTimeout(600)
   await page.screenshot({ path: file })
   await page.setViewportSize(vp)
+}
+
+/** The step bar («السابق», the count, «التالي») inside the screen, its two buttons whole and 44 px tall at least
+ *  (web/src/lessons/stepper-fit.js); returns its layout: 'row' as approved, 'stack' or 'column' on a narrow screen. */
+export async function stepperFits(page: Page, id: string) {
+  const r = await page.locator(`#lsn-${id} nav.stepper`).evaluate((nav) => {
+    const box = (el: Element) => { const q = el.getBoundingClientRect(); return { l: q.left, r: q.right, h: q.height } }
+    return { fit: (nav as HTMLElement).dataset.fit ?? '', over: nav.scrollWidth - nav.clientWidth, w: window.innerWidth, btns: [...nav.querySelectorAll(':scope > .btn')].map(box) }
+  })
+  expect(r.over, 'nothing wider than the bar').toBeLessThanOrEqual(0)
+  expect(r.btns).toHaveLength(2)
+  for (const b of r.btns) {
+    expect(b.l).toBeGreaterThanOrEqual(0)
+    expect(b.r).toBeLessThanOrEqual(r.w)
+    expect(b.h).toBeGreaterThanOrEqual(44)
+  }
+  return r.fit
 }

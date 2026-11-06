@@ -1,8 +1,8 @@
 {
  "_generated": {
   "by": "scripts/lessons/build.mjs",
-  "from": "relay/w1/0072-wudu/data/lesson-data.js",
-  "sha256": "613d45505ecb8550f3c0e1b269e8cc632595a8a213602d361aafd5f0648809a9"
+  "from": "relay/w1/0072-wudu-v2/data/lesson-data.js",
+  "sha256": "827f1dcb19e11a34962d423ff40128ab239dddf62d042c57a93f9fae410fc25d"
  },
  "steps": [
   {
@@ -658,8 +658,8 @@
    },
    "kicker": 2,
    "do": {
-    "ar": "تغسل يدك اليمنى من أطراف الأصابع حتى تُدخل المرفق في الغسل، ثلاثًا، ثم اليسرى مثلها.",
-    "en": "You wash your right arm from the fingertips up to and including the elbow, three times, then the left in the same way."
+    "ar": "تشمّر كمّك فوق المرفق، ثم تغسل يدك اليمنى من أطراف الأصابع حتى تُدخل المرفق في الغسل، ثلاثًا، ثم اليسرى مثلها.",
+    "en": "You roll your sleeve up above the elbow, then wash your right arm from the fingertips up to and including the elbow, three times, then the left in the same way."
    },
    "how": [
     {
@@ -735,11 +735,85 @@
      "label": null,
      "nofull": false,
      "speaker": null
+    },
+    {
+     "id": "8383",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 40,
+      "end": 105,
+      "field": "hadeeth",
+      "sha": "56112e3074d9f381"
+     },
+     "en": {
+      "start": 62,
+      "end": 186,
+      "field": "hadeeth",
+      "sha": "a379d750f590961a"
+     },
+     "topic": {
+      "ar": "المرفق داخل في الغسل",
+      "en": "The elbow is washed with the arm"
+     },
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "8383",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 57,
+      "end": 111,
+      "field": "explanation",
+      "sha": "14c3614b68a20ae0"
+     },
+     "en": {
+      "start": 100,
+      "end": 214,
+      "field": "explanation",
+      "sha": "3ec8c5f4b050643c"
+     },
+     "topic": {
+      "ar": "المرفق داخل في الغسل",
+      "en": "The elbow is washed with the arm"
+     },
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65732",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 276,
+      "end": 398,
+      "field": "hadeeth",
+      "sha": "01da79d0b8c7d5e7"
+     },
+     "en": null,
+     "topic": {
+      "ar": "إخراج الذراعين للغسل",
+      "en": "Bringing the forearms out to wash them"
+     },
+     "label": null,
+     "nofull": false,
+     "speaker": null
     }
    ],
    "say": null,
    "notice": [],
    "notes": [],
+   "hand": "elbow",
    "rulings": [
     {
      "src": "binbaz",
@@ -935,8 +1009,8 @@
    },
    "kicker": 2,
    "do": {
-    "ar": "تُدخل سبابتيك في أذنيك وتمسح بإبهاميك ظاهرهما، مع رأسك.",
-    "en": "You put your index fingers into your ears and wipe their backs with your thumbs, together with your head."
+    "ar": "تمسح أذنيك مع رأسك، مسحًا لا غسلًا: تُدخل سبابتيك في أذنيك وتمسح بإبهاميك ظاهرهما.",
+    "en": "You wipe your ears together with your head, a wiping, not a washing: you put your index fingers into your ears and wipe their backs with your thumbs."
    },
    "how": [
     {
@@ -960,6 +1034,28 @@
       "sha": "6268b3dd39448b19"
      },
      "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "8380",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": 2,
+     "ar": {
+      "start": 61,
+      "end": 165,
+      "field": "hints",
+      "idx": 2,
+      "sha": "c1d56265d32b9ae6"
+     },
+     "en": null,
+     "topic": {
+      "ar": "المسح غير الغسل",
+      "en": "Wiping is not washing"
+     },
      "label": null,
      "nofull": false,
      "speaker": null
@@ -993,6 +1089,24 @@
      "topic": null
     }
    ],
+   "khilaf": {
+    "topic": {
+     "ar": "ماء الأذنين",
+     "en": "The water for the ears"
+    },
+    "texts": [
+     {
+      "src": "binbaz",
+      "id": "25815",
+      "url": "https://binbaz.org.sa/fatwas/25815/%D8%AD%D9%83%D9%85-%D9%88%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D8%B3%D8%AD-%D8%B8%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%A7%D8%B0%D9%86%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D8%BA%D9%8A%D9%86",
+      "title": "حكم وكيفية مسح ظاهر الأذنين والصّدغين",
+      "start": 97,
+      "end": 380,
+      "text": "السنة ألا يأخذ، السنة أن يكون الأذنان تابعتين للرأس، هذا هو الأفضل، فلا يحتاج إلى ماءٍ جديدٍ، المحفوظ أنه أخذ لرأسه ماءً جديدًا غير فضل يديه، وإن كان ابنُ عمر يأخذ للأذنين ماءً جديدًا، ولكن الأفضل عدم ذلك، إلا إذا يبست يداه، كان الماء قليلًا يبست يداه، يأخذ لأذنيه ماءً جديدًا لا بأس",
+      "topic": null
+     }
+    ]
+   },
    "links": [],
    "sunnah": [],
    "pron": []
@@ -1941,6 +2055,28 @@
     }
    }
   },
+  "8380": {
+   "id": "8380",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/8380",
+    "sha": {
+     "hadeeth": "3910965427dfea68",
+     "grade": "01172d06786b3778",
+     "attribution": "b510b48053eb167b"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/8380",
+    "sha": {
+     "hadeeth": "905fa5a466294da3",
+     "grade": "9f23ada610dca62e",
+     "attribution": "9ba1abb5c529d2a3"
+    }
+   }
+  },
   "8381": {
    "id": "8381",
    "class": "sahih",
@@ -1960,6 +2096,28 @@
      "hadeeth": "e09930839b6a1202",
      "grade": "9f23ada610dca62e",
      "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "8383": {
+   "id": "8383",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+    "sha": {
+     "hadeeth": "690c9b77c85bd64c",
+     "grade": "01172d06786b3778",
+     "attribution": "da7f721376b93b13"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/8383",
+    "sha": {
+     "hadeeth": "83bfd68fcc69833b",
+     "grade": "9f23ada610dca62e",
+     "attribution": "30651f52b5b7b919"
     }
    }
   },
@@ -2073,6 +2231,20 @@
      "attribution": "8050059e00784222"
     }
    }
+  },
+  "65732": {
+   "id": "65732",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65732",
+    "sha": {
+     "hadeeth": "cc981e694528599e",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": null
   }
  },
  "quran": {

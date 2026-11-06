@@ -32,7 +32,7 @@ const TOE_R = 0.0105 // a toe lying on the rug: its centre
 // at the ball ('ground' = laid on the rug, toward the qibla); pr: pelvis roll; trunk1/trunk2: lower and upper back;
 // head: from straight up; yaw: head turn (negative is to the right); split: the robe's lower part around each shin
 // (tawarruk only); hemAt: where the robe's lower part ends, from the knees (0) to the ankles (1). arms: where the hands rest.
-const ZERO = { yfR: 0, ysR: 0, ytR: 0, ytL: 0, ysL: 0, yfL: 0, pr: 0, split: 0, hemAt: 1, stool: 0 }
+const ZERO = { yfR: 0, ysR: 0, ytR: 0, ytL: 0, ysL: 0, yfL: 0, pr: 0, split: 0, hemAt: 1, stool: 0, roll: 0 }
 // kneeling: the robe's lower part ends a little before the ankles (hemAt), so the upright foot shows behind it
 const KNEEL_HEM = 0.82
 const STANDING = { ...ZERO, fR: 24, sR: 0, tR: 0, tL: 0, sL: 0, fL: 24, tbR: 'ground', tbL: 'ground', trunk1: 0, trunk2: 0, head: 10, yaw: 0 }
@@ -61,16 +61,21 @@ POSES.tawarruk = tawarrukPose()
 // ---- wudu (reply 0072 item 12), in the same figure: standing, the hands at each part as the texts name it; for the
 // feet, seated on a low stool, the left hand at the right heel (3535 «ويل للأعقاب من النار»). The order and the counts
 // are in the texts; the gestures are a calm sign of the part, not a count of the washings.
-POSES.wHands = { ...STANDING, head: 22, arms: 'wash' }
-POSES.wMouth = { ...STANDING, head: 6, arms: 'mouth' }
-POSES.wFace = { ...STANDING, head: 8, arms: 'face' }
-POSES.wArm = { ...STANDING, head: 26, arms: 'armR' }
-POSES.wHead = { ...STANDING, head: 14, arms: 'head' }
-POSES.wEars = { ...STANDING, head: 10, arms: 'ears' }
-POSES.wFeet = { ...ZERO, fR: 24, sR: 20, tR: 90, tL: 90, sL: -4, fL: 24, tbR: 'ground', tbL: 'ground', trunk1: 58, trunk2: 78, head: 92, yaw: 0, arms: 'heel', stool: 1 }
+// Add-on 0072-add156 §3 (Talal: «بيّن إنه شمّر الثوب وأظهر يده إلين الكوع»): from the hands to the feet the sleeves are
+// rolled up above the elbows (roll 1), the forearms bare to the elbow and the elbow itself in sight, as the Prophet ﷺ
+// brought his forearms out of his sleeves to wash them to the elbows (65732, Muslim 274); they come down again once the
+// ablution is done. For the feet the thobe's hem is lifted above the ankles (hemAt), so the ankles washed with the feet
+// (3444 «إلى الكعبين») show.
+POSES.wHands = { ...STANDING, head: 22, arms: 'wash', roll: 1 }
+POSES.wMouth = { ...STANDING, head: 6, arms: 'mouth', roll: 1 }
+POSES.wFace = { ...STANDING, head: 8, arms: 'face', roll: 1 }
+POSES.wArm = { ...STANDING, head: 24, yaw: -8, arms: 'armR', roll: 1 }
+POSES.wHead = { ...STANDING, head: 14, arms: 'head', roll: 1 }
+POSES.wEars = { ...STANDING, head: 10, arms: 'ears', roll: 1 }
+POSES.wFeet = { ...ZERO, fR: 24, sR: 20, tR: 90, tL: 90, sL: -4, fL: 24, tbR: 'ground', tbL: 'ground', trunk1: 58, trunk2: 78, head: 92, yaw: 0, arms: 'heel', stool: 1, roll: 1, hemAt: 0.55 }
 POSES.wAfter = { ...STANDING, head: 4, arms: 'side' }
 
-const NUM_KEYS = ['fR', 'sR', 'tR', 'tL', 'sL', 'fL', 'yfR', 'ysR', 'ytR', 'ytL', 'ysL', 'yfL', 'tbR', 'tbL', 'pr', 'split', 'hemAt', 'trunk1', 'trunk2', 'head', 'yaw', 'stool']
+const NUM_KEYS = ['fR', 'sR', 'tR', 'tL', 'sL', 'fL', 'yfR', 'ysR', 'ytR', 'ytL', 'ysL', 'yfL', 'tbR', 'tbL', 'pr', 'split', 'hemAt', 'trunk1', 'trunk2', 'head', 'yaw', 'stool', 'roll']
 
 // the shin angle that rests the knee on the rug, the ankle above the ball of an upright foot
 function kneeShin(fDeg) {
@@ -228,7 +233,7 @@ const HAND = {
 
 // where each hand goes, for each arm placement: the wrist w, the hand's direction d (wrist to knuckles), the palm's
 // normal n (the way the palm faces), the elbow's pole, and the fingers
-function handTargets(kind, j, side, robe) {
+function handTargets(kind, j, side, robe, ctx = REST) {
   const s = side // -1 right, +1 left
   const sh = s === RIGHT ? j.shoulderR : j.shoulderL
   const medial = V(-s, 0, 0)
@@ -280,37 +285,73 @@ function handTargets(kind, j, side, robe) {
       return { w: palmC.clone().addScaledVector(d, -0.046), d, n: nrm.clone().negate(), pole: V(s * 0.3, -1, -0.6), f: point ? F.point : F.laid }
     }
   }
-  const wudu = wuduTargets(kind, j, s, medial)
+  const wudu = wuduTargets(kind, j, s, medial, ctx)
   if (wudu) return wudu
   return { w: sh.clone().add(V(0, -0.5, 0)), d: V(0, -1, 0), n: medial, pole: V(0, 0, -1), f: F.relaxed }
 }
 // wudu placements (reply 0072 item 12): each from the palm's centre P, the hand's direction d and the palm's normal n;
 // the wrist is P less 4.6 cm along d (buildHand puts the palm's centre there)
 export const EAR = { x: 0.1442, y: -0.0565, z: -0.0073, dz: 0.612 }
+// the ear's shape (metres, on the head's side): half its thickness t, height h and width w; how far out of the head
+// its centre is, and where, behind and a little above the opening; its flare away from the head and its tilt back
+export const EAR_SHAPE = { t: 0.0055, h: 0.029, w: 0.0125, out: 0.0075, y: 0.003, z: -0.0125, flare: 24, tilt: -10 }
 // the ear's opening on the faceless head: on its side (the head is a sphere of radius headR scaled 0.93 across), at its
 // centre's height and a little behind it
 export function earPoint(j, s) { return j.head.clone().add(V(s * L.headR * 0.93, -0.005, -0.004).applyQuaternion(j.headQ)) }
-function wuduTargets(kind, j, s, medial) {
+// The wudu gestures' own slow motion (add-on 0072-add156 §3): each placement has a cycle k in [0, 1] (or [-1, 1] for a
+// rub), read from the time since the posture settled; with reduced motion, and in the still shots, k is the placement's
+// own still value, the one that shows the act best (the hand over the elbow, the hands on the top of the head).
+export const CYCLE = {
+  wash: { period: 1500, still: 0, swing: true }, // the hands rub each other
+  face: { period: 2600, still: 0, swing: true }, // the hands pass down the face and up
+  armR: { period: 3600, still: 1 }, // the left hand from the wrist up over the elbow, and back
+  head: { period: 3800, still: 0.5 }, // both hands from the front of the head to the nape, and back (3444)
+  ears: { period: 1900, still: 0, swing: true }, // the thumbs pass along the backs of the ears
+  heel: { period: 3400, still: 1 }, // the right hand from the toes to the ankle and the heel
+}
+const REST = { k: (kind) => CYCLE[kind]?.still ?? 0, R: null }
+// how far over the elbow the washing hand reaches, as a fraction of the forearm from the wrist (1 is the elbow joint)
+export const ELBOW_OVER = 1.2
+function wuduTargets(kind, j, s, medial, ctx) {
   const at = (P, d, n, pole, f) => { const dd = d.clone().normalize(); return { w: P.clone().addScaledVector(dd, -0.046), d: dd, n: n.clone().normalize(), pole: pole.clone().normalize(), f } }
   const H = j.head, z0 = j.pelvis.z
+  const k = ctx.k(kind)
   switch (kind) {
-    case 'wash': // the two hands washing each other in front of the body, the palms facing each other
-      return at(V(s * 0.028, j.pelvis.y + 0.1, z0 + 0.32), V(-s * 0.12, -0.28, 1), V(-s, 0.15, 0), V(s, -0.6, -0.4), F.flat)
+    case 'wash': // the two hands washing each other in front of the body, the palms facing each other, rubbing
+      return at(V(s * 0.028, j.pelvis.y + 0.1 + s * k * 0.012, z0 + 0.32 - s * k * 0.014), V(-s * 0.12, -0.28, 1), V(-s, 0.15, 0), V(s, -0.6, -0.4), F.flat)
     case 'mouth': // the right hand cupped at the mouth and nose; the left at the side
       if (s === RIGHT) return at(H.clone().add(V(0.01, -0.075, 0.15)), V(1, 0.3, 0.15), V(0, 0.55, -1), V(-1, -0.7, 0), F.cup)
       return handTargets('side', j, s, null)
-    case 'face': // both hands on the face, the fingers up
-      return at(H.clone().add(V(s * 0.05, -0.015, 0.125)), V(-s * 0.12, 1, 0.05), V(-s * 0.25, 0, -1), V(s, -1, 0.1), F.flat)
-    case 'armR': // the right forearm across the front, the left hand washing it
-      if (s === RIGHT) return at(V(0.07, j.sh.y - 0.27, z0 + 0.36), V(1, 0.05, 0.3), V(0, -1, 0), V(-1, -0.8, -0.3), F.relaxed)
-      return at(V(-0.06, j.sh.y - 0.235, z0 + 0.3), V(-0.25, -0.1, 1), V(0, -1, -0.1), V(1, -0.8, -0.2), F.grip)
-    case 'head': // both hands on the head, from its front toward the nape (3444 «فأقبل بهما وأدبر»)
-      return at(H.clone().add(V(s * 0.05, 0.1, 0.035)), V(-s * 0.3, 0.05, -1), V(0, -1, 0), V(s, 0.3, 0.2), F.flat)
-    case 'ears': // the index fingers at the ears, the thumbs behind them (Ibn Baz 8680)
-      return at(H.clone().add(V(s * EAR.x, EAR.y, EAR.z)), V(0, 1, EAR.dz), V(-s, 0, 0), V(s, -1, -0.1), F.ear)
-    case 'heel': { // seated: the right hand at the outer side of the right ankle, the heel's back left in sight (3535), the left hand on the left knee
+    case 'face': // both hands on the face, the fingers up, passing down and up it
+      return at(H.clone().add(V(s * 0.05, -0.015 - 0.022 * (k + 1) / 2, 0.125)), V(-s * 0.12, 1, 0.05), V(-s * 0.25, 0, -1), V(s, -1, 0.1), F.flat)
+    case 'armR': { // the right forearm held out in front, bare to above the elbow; the left hand washing it to the elbow
+      if (s === RIGHT) return at(V(0.035, j.sh.y - 0.285, z0 + 0.42), V(0.62, 0.04, 0.78), V(0.12, -1, 0.05), V(-1, -0.9, -0.45), F.relaxed)
+      const R = ctx.R
+      if (!R) return at(V(-0.06, j.sh.y - 0.235, z0 + 0.3), V(-0.25, -0.1, 1), V(0, -1, -0.1), V(1, -0.8, -0.2), F.grip)
+      // along the right forearm from the wrist (0.12) to just over the elbow (ELBOW_OVER), on its top
+      const f = R.E.clone().sub(R.W).normalize() // wrist to elbow
+      const upv = V(0, 1, 0).addScaledVector(f, -f.y).normalize()
+      const across = f.clone().cross(upv).normalize() // across the forearm
+      if (across.x > 0) across.negate() // the left hand's fingers reach over to the arm's outer (right) side
+      const along = lerp(0.12, ELBOW_OVER, k)
+      const P = R.W.clone().lerp(R.E, along).addScaledVector(upv, 0.036 + 0.017).addScaledVector(across, -0.012)
+      return at(P, across.clone().addScaledVector(upv, -0.35), upv.clone().negate(), V(1, -0.6, -0.3), F.grip)
+    }
+    case 'head': { // both hands on the head, from its front to the nape and back to where they began (3444 «فأقبل بهما وأدبر»)
+      const th = lerp(0.62, -0.95, k) // the hands' angle over the head, from the hairline (+) to the nape (-)
+      const R = L.headR * 1.04 + 0.018
+      const P = H.clone().add(V(s * 0.045, R * Math.cos(th), R * Math.sin(th)))
+      return at(P, V(-s * 0.3, Math.sin(th), -Math.cos(th)), V(0, -Math.cos(th), -Math.sin(th)), V(s, 0.3, 0.2), F.flat)
+    }
+    case 'ears': // the index fingers in the ears, the thumbs passing along their backs (Ibn Baz 8680)
+      return at(H.clone().add(V(s * EAR.x, EAR.y + k * 0.004, EAR.z)), V(0, 1, EAR.dz), V(-s, 0, 0), V(s, -1, -0.1), F.ear)
+    case 'heel': { // seated: the right hand from the toes to the outer side of the right ankle, the heel's back left in sight (3535); the left hand on the left knee
       const R = j.feet.R
-      if (s === RIGHT) return at(R.A.clone().addScaledVector(R.f, 0.03).addScaledVector(R.u, 0.025).add(V(-0.06, 0, 0)), V(-0.05, -0.55, 0.83), V(1, 0, 0), V(-1, 0.3, -0.4), F.flat)
+      if (s === RIGHT) {
+        const atAnkle = R.A.clone().addScaledVector(R.f, 0.03).addScaledVector(R.u, 0.025).add(V(-0.06, 0, 0))
+        const atToes = R.B.clone().addScaledVector(R.f, -0.02).addScaledVector(R.u, 0.03).add(V(-0.05, 0, 0))
+        return at(atToes.lerp(atAnkle, k), V(-0.05, -0.55, 0.83), V(1, 0, 0), V(-1, 0.3, -0.4), F.flat)
+      }
       return at(j.kneeL.clone().add(V(0, 0.07, -0.02)), V(0, -0.35, 1), V(0, -1, 0), V(1, -0.4, -0.3), F.laid)
     }
   }
@@ -411,8 +452,8 @@ const ROBE = { upW: [0.166, 0.19], upD: [0.122, 0.112], lowW: [0.19, 0.205], low
 
 // ---- the scene --------------------------------------------------------------------------------------------------
 const THEMES = {
-  day: { robe: 0xf2ede3, skin: 0xc79e7c, hair: 0x3a2e28, cap: 0xfbfaf6, hemiSky: 0xe4eef9, hemiGround: 0xcbb795, hemi: 1.55, key: 0xfff0db, keyI: 2.3, fill: 0xd6e4ff, fillI: 0.55, floor: [236, 228, 210], shadow: 0.2, exposure: 1.0, dot: 0x2f8f86, arrow: 0xffffff },
-  night: { robe: 0xf3ecdc, skin: 0xc29a78, hair: 0x3a2e28, cap: 0xfbf7ee, hemiSky: 0xc3c8de, hemiGround: 0x54442c, hemi: 1.6, key: 0xfff4e4, keyI: 2.2, fill: 0xffd59a, fillI: 0.8, floor: [58, 80, 140], shadow: 0.34, exposure: 1.05, dot: 0x5fd0c4, arrow: 0xfff6dc },
+  day: { robe: 0xf2ede3, skin: 0xc79e7c, ear: 0xb98468, hair: 0x3a2e28, cap: 0xfbfaf6, hemiSky: 0xe4eef9, hemiGround: 0xcbb795, hemi: 1.45, key: 0xfff0db, keyI: 2.3, fill: 0xd6e4ff, fillI: 0.5, rim: 0xeaf2ff, rimI: 0.75, floor: [236, 228, 210], shadow: 0.22, exposure: 1.0, dot: 0x2f8f86, arrow: 0xffffff },
+  night: { robe: 0xf3ecdc, skin: 0xc29a78, ear: 0xb48064, hair: 0x3a2e28, cap: 0xfbf7ee, hemiSky: 0xc3c8de, hemiGround: 0x54442c, hemi: 1.6, key: 0xfff4e4, keyI: 2.2, fill: 0xffd59a, fillI: 0.8, rim: 0xffe9c4, rimI: 0.5, floor: [58, 80, 140], shadow: 0.34, exposure: 1.05, dot: 0x5fd0c4, arrow: 0xfff6dc },
 }
 
 function rugTexture() {
@@ -511,9 +552,16 @@ export function createCompanion(canvas, opts = {}) {
   const fill = new THREE.DirectionalLight(0xffffff, 0.5)
   fill.position.set(2.5, 2, -2)
   scene.add(fill)
+  // add-on 0072-add156 §3: a soft light from behind and above, so the figure's outline, the hands and the bare forearms
+  // stand clear of the sky behind them (no shadow of its own: one shadow-casting light, as before)
+  const rim = new THREE.DirectionalLight(0xffffff, 0.6)
+  rim.position.set(1.4, 3.2, -3.4)
+  scene.add(rim)
 
   const mat = (c, rough = 0.86) => new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 })
-  const robeM = mat(0xffffff), skinM = mat(0xffffff, 0.7), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
+  const robeM = mat(0xffffff, 0.9), skinM = mat(0xffffff, 0.62), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
+  // the ears a shade warmer than the skin around them, as ears are, so the hand at the ear reads against them
+  const earM = mat(0xffffff, 0.6)
 
   // floor glow, rug, and a shadow catcher
   const floorMat = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false })
@@ -574,7 +622,13 @@ export function createCompanion(canvas, opts = {}) {
     fingers: HAND.fingers.map((fg) => fg.r.map((r, k) => limb(r, fg.r[k + 1] ?? r * 0.9, skinM, 12))),
     thumb: HAND.thumb.r.map((r, k) => limb(r, HAND.thumb.r[k + 1] ?? r * 0.9, skinM, 12)),
   })
-  const arms = [RIGHT, -RIGHT].map((side) => ({ side, upper: limb(0.058, 0.05, robeM), fore: limb(0.05, 0.058, robeM), hand: makeHand() }))
+  // the sleeves (upper, fore) over the arm itself (skinUp: the upper arm's lower part, skinFore: the forearm), which shows
+  // where the sleeve is rolled up (add-on 0072-add156 §3); the cuff is the rolled cloth at the sleeve's end
+  const cuffGeo = new THREE.TorusGeometry(1, 0.24, 12, 28)
+  const arms = [RIGHT, -RIGHT].map((side) => ({ side, upper: limb(0.058, 0.05, robeM), fore: limb(0.05, 0.058, robeM), hand: makeHand(),
+    skinUp: limb(0.041, 0.037, skinM, 20), skinFore: limb(0.036, 0.027, skinM, 20), cuff: mk(cuffGeo, robeM) }))
+  // the shins, bare below the lifted hem when the feet are washed (wFeet)
+  const shins = ['R', 'L'].map(() => limb(0.046, 0.034, skinM, 20))
   // feet: a heel-to-ball body, five toes, and the ankle under the robe
   const makeFoot = () => ({ body: new Tube(skinM, 16, 20), ankle: limb(0.034, 0.032, skinM, 16), toes: TOES.map(([, , , r]) => limb(r, r * 0.86, skinM, 12)) })
   const feet = { R: makeFoot(), L: makeFoot() }
@@ -600,6 +654,14 @@ export function createCompanion(canvas, opts = {}) {
   cap.scale.set(0.93, 1.04, 1)
   cap.position.y = 0.004
   cap.rotation.x = -0.12
+  // the ears (add-on 0072-add156 §3, so the wiping of the ears reads): a plain smooth shape on each side of the head,
+  // behind its opening (earPoint), the back edge a little away from the head; no feature of the face is drawn
+  for (const s of [RIGHT, -RIGHT]) {
+    const ear = hm(sph(1, 20, 14), earM)
+    ear.scale.set(EAR_SHAPE.t, EAR_SHAPE.h, EAR_SHAPE.w)
+    ear.position.set(s * (L.headR * 0.93 + EAR_SHAPE.out), EAR_SHAPE.y, EAR_SHAPE.z)
+    ear.rotation.set(EAR_SHAPE.tilt * D, -s * EAR_SHAPE.flare * D, 0, 'YXZ')
+  }
 
   // ---- the feet close-up: markers seen only by the second camera (layer 1) ----
   const markers = new THREE.Group()
@@ -660,10 +722,11 @@ export function createCompanion(canvas, opts = {}) {
   function setTheme(name) {
     theme = name
     const T = THEMES[name]
-    robeM.color.setHex(T.robe); skinM.color.setHex(T.skin); hairM.color.setHex(T.hair); capM.color.setHex(T.cap)
+    robeM.color.setHex(T.robe); skinM.color.setHex(T.skin); hairM.color.setHex(T.hair); capM.color.setHex(T.cap); earM.color.setHex(T.ear)
     hemi.color.setHex(T.hemiSky); hemi.groundColor.setHex(T.hemiGround); hemi.intensity = T.hemi
     key.color.setHex(T.key); key.intensity = T.keyI
     fill.color.setHex(T.fill); fill.intensity = T.fillI
+    rim.color.setHex(T.rim); rim.intensity = T.rimI
     if (floorMat.map) floorMat.map.dispose()
     floorMat.map = floorTexture(T.floor); floorMat.needsUpdate = true
     shadowCatch.material.opacity = T.shadow
@@ -702,6 +765,58 @@ export function createCompanion(canvas, opts = {}) {
     }
   }
 
+  // an arm: the sleeve from the shoulder to where it ends, the arm bare below it. Roll 0: the sleeve to the wrist, as the
+  // approved figure; roll 1: rolled up to a third of the upper arm above the elbow, the cloth gathered in a cuff there
+  const SLEEVE_UP = L.upper * 0.62 // where the rolled sleeve ends, from the shoulder
+  function placeArm(arm, S, E, W, roll) {
+    const full = L.upper + L.fore
+    const end = lerp(full, SLEEVE_UP, Math.min(1, Math.max(0, roll)))
+    const rolled = roll > 0.001
+    const up = E.clone().sub(S).normalize(), fo = W.clone().sub(E).normalize()
+    let tip, dir, rad
+    if (end >= L.upper) {
+      place(arm.upper, S, E)
+      const along = end - L.upper
+      arm.fore.cyl.visible = arm.fore.a.visible = arm.fore.b.visible = along > 0.004
+      tip = E.clone().addScaledVector(fo, along)
+      if (arm.fore.cyl.visible) place(arm.fore, E, tip)
+      arm.upper.b.visible = true
+      dir = fo
+      rad = lerp(0.05, 0.058, along / L.fore)
+    } else {
+      tip = S.clone().addScaledVector(up, end)
+      place(arm.upper, S, tip)
+      arm.fore.cyl.visible = arm.fore.a.visible = arm.fore.b.visible = false
+      arm.upper.b.visible = !rolled
+      dir = up
+      rad = lerp(0.058, 0.05, end / L.upper)
+    }
+    if (arm.fore.cyl.visible) arm.fore.b.visible = !rolled
+    // the bare arm: the upper arm's lower part and the forearm, inside the sleeve where it covers them
+    place(arm.skinUp, S.clone().lerp(E, 0.5), E)
+    place(arm.skinFore, E, W)
+    arm.cuff.visible = rolled
+    if (rolled) {
+      arm.cuff.position.copy(tip)
+      arm.cuff.quaternion.setFromUnitVectors(V(0, 0, 1), dir)
+      const r = rad * 0.9
+      arm.cuff.scale.set(r, r, r * 1.3)
+    }
+  }
+  // the gestures' cycles (CYCLE): from the time the posture settled; their still values with reduced motion or still
+  function cycleK(time) {
+    const moving = !(reduced() || opts.still)
+    const since = animating ? -1 : time - (t0 + dur)
+    return (kind) => {
+      const c = CYCLE[kind]
+      if (!c) return 0
+      if (!moving) return c.still
+      if (since < 0) return 0
+      const ph = (since / c.period) * Math.PI * 2
+      return c.swing ? Math.sin(ph) : 0.5 - 0.5 * Math.cos(ph)
+    }
+  }
+
   let last = null // the last built posture, for the close-up and the measurements
   function build(p, time) {
     const breathe = reduced() || opts.still ? 0 : Math.sin(time / 760) * 0.006
@@ -734,21 +849,26 @@ export function createCompanion(canvas, opts = {}) {
     place(neck, j.neck, j.head.clone().addScaledVector(up(p.head), -0.04))
     headG.position.copy(j.head)
     headG.quaternion.copy(j.headQ)
-    // arms: blend the two placements' targets, then solve the elbow, then the hand and its fingers
+    // arms: blend the two placements' targets, then solve the elbow, then the hand and its fingers; the right arm first,
+    // so a placement of the left hand can follow it (the left hand washing the right forearm)
     const robe = robeInfo(j)
     const handPts = {}
+    const ctx = { k: cycleK(time), R: null }
     for (const arm of arms) {
-      const A = handTargets(p.armsFrom, j, arm.side, robe), B = handTargets(p.armsTo, j, arm.side, robe)
+      const A = handTargets(p.armsFrom, j, arm.side, robe, ctx), B = handTargets(p.armsTo, j, arm.side, robe, ctx)
       const w = A.w.clone().lerp(B.w, p.e)
       const d = A.d.clone().lerp(B.d, p.e).normalize()
       const n = A.n.clone().normalize().lerp(B.n.clone().normalize(), p.e)
       const pole = A.pole.clone().lerp(B.pole, p.e).normalize()
       const S = arm.side === RIGHT ? j.shoulderR : j.shoulderL
       const { E, W } = ik(S, w, L.upper, L.fore, pole)
-      place(arm.upper, S, E)
-      place(arm.fore, E, W)
+      placeArm(arm, S, E, W, p.roll)
+      if (arm.side === RIGHT) ctx.R = { S, E, W }
       handPts[arm.side === RIGHT ? 'R' : 'L'] = { S, E, W, ...buildHand(arm.hand, arm.side, W, d, n, lerpF(A.f, B.f, p.e)) }
     }
+    // the shins under the robe (seen only below a lifted hem)
+    place(shins[0], j.kneeR, j.ankleR.clone().addScaledVector(j.feet.R.shin, 0.1))
+    place(shins[1], j.kneeL, j.ankleL.clone().addScaledVector(j.feet.L.shin, 0.1))
     // the stool under the seat (wudu, the feet): its top 7 cm under the pelvis joint
     stool.visible = p.stool > 0.5
     if (stool.visible) {
@@ -994,14 +1114,27 @@ export function createCompanion(canvas, opts = {}) {
   function placeHandCam() {
     earRing.visible = false
     if (views.hand.mode === 'ear') {
-      // wudu: the right ear from the right side, a little behind: the index at the ear, the thumb behind it (Ibn Baz 8680)
+      // wudu: the right ear from the right side, a little behind: the index at the ear, the thumb behind it (Ibn Baz 8680);
+      // the ear itself now drawn (add-on 0072-add156 §3), so no ring is needed where its opening is
       const h = last.hands.R
-      const target = h.fingers[0][3].clone().lerp(h.thumb.at(-1), 0.4)
-      handCam.position.copy(target).add(V(-1, 0.08, 0.12).setLength(0.3))
+      const target = h.fingers[0][3].clone().lerp(h.thumb.at(-1), 0.45)
+      // from the right and a little behind the ear: the thumb on the ear's back, the index at its opening in front
+      handCam.position.copy(target).add(V(-0.85, 0.1, -0.5).setLength(0.3))
       handCam.lookAt(target)
       handCam.updateMatrixWorld()
-      earRing.position.copy(earPoint(last.j, RIGHT))
+      return
+    }
+    if (views.hand.mode === 'elbow') {
+      // wudu, the arms (add-on 0072-add156 §3): the right forearm from its outer side and above, the sleeve rolled above
+      // the elbow, the left hand over the elbow; a thin ring marks the elbow (layer 3, this camera only)
+      const R = last.hands.R
+      const target = R.E.clone().lerp(R.W, 0.38).add(V(0, 0.02, 0))
+      handCam.position.copy(target).add(V(-0.78, 0.62, 0.42).setLength(0.62))
+      handCam.lookAt(target)
+      handCam.updateMatrixWorld()
+      earRing.position.copy(R.E)
       earRing.quaternion.copy(handCam.quaternion)
+      earRing.scale.setScalar(3.4)
       earRing.visible = true
       return
     }

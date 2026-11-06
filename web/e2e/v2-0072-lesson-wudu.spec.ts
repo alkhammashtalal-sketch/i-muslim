@@ -1,7 +1,8 @@
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import data from '../src/lessons/wudu-data.json' with { type: 'json' }
-import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, textsAreTheRows } from './lesson-helpers'
+import photos from '../src/lessons/photos.json' with { type: 'json' }
+import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows } from './lesson-helpers'
 
 // «علّمني الوضوء» in the app (add-on 0072; review page relay/w1/0072-wudu) at /today/lesson/wudu: at 390 and 320, in
 // Arabic and English, by day: the steps forward and back, the close-ups (the ear, the heel) drawn, the disputed box
@@ -149,3 +150,73 @@ test('our server does not answer: the step keeps its references and links, and s
   expect(pageErrors(w)).toEqual([])
   expect(w.outside).toEqual([])
 })
+
+// Add-on 0072-add156 §3: the arm's close-up (the sleeve rolled above the elbow, the elbow in the washing), the ears
+// wiped and their water a matter of more than one view, and the real photos under the steps with their credits.
+test('the arms: the elbow close-up drawn, the sleeve rolled above the elbow, the elbow inside the washing, with its texts', async ({ page }) => {
+  const w = await openLesson(page, 'wudu', { step: step('arms') })
+  await expect(page.locator('#lsn-wudu .do-text')).toContainText('تشمّر كمّك فوق المرفق')
+  await expect(page.locator('#lsn-wudu .do-text')).toContainText('حتى تُدخل المرفق في الغسل')
+  const fig = page.locator('#lsn-wudu figure.feet.hand.elbow')
+  await expect(fig.locator('.feet-h')).toHaveText('المرفق عن قرب')
+  await expect(fig.locator('.feet-line')).toHaveText('الكمّ مشمّر فوق المرفق، والمرفق داخل في الغسل')
+  await page.waitForTimeout(400)
+  expect(await canvasDrawn(page, '#lsn-wudu .view-hand canvas')).toBe(true)
+  // Jabir's «أدار الماء على مرفقيه» (8383) and al-Mughira's forearms out of the sleeves (65732), from our data
+  await expect(page.locator('#lsn-wudu [data-ref="hadith:8383"][data-field="hadeeth"]').first()).toBeVisible()
+  await expect(page.locator('#lsn-wudu [data-ref="hadith:65732"][data-field="hadeeth"]').first()).toBeVisible()
+  expect(await textsAreTheRows(page, 'wudu')).toBeGreaterThan(5)
+  if (SHOTS) await shotWhole(page, path.join(SHOTS, 'wudu-07-arms-ar.png'))
+  expect(pageErrors(w)).toEqual([])
+  expect(w.outside).toEqual([])
+})
+
+test('the ears: wiped, not washed; the ears’ water a matter of more than one view, in Ibn Baz’s words, no choice made', async ({ page }) => {
+  const w = await openLesson(page, 'wudu', { step: step('ears') })
+  await expect(page.locator('#lsn-wudu .do-text')).toContainText('مسحًا لا غسلًا')
+  const box = page.locator('#lsn-wudu .khilaf')
+  await expect(box).toContainText('ماء الأذنين')
+  await expect(box.locator('.fixed')).toHaveText('هذه المسألة فيها أكثر من قول عند أهل العلم')
+  await expect(box.locator('[data-ref="binbaz:25815"]')).toContainText('يأخذ لأذنيه ماءً جديدًا')
+  await expect(box.locator('a.referral')).toHaveAttribute('href', 'https://www.alifta.gov.sa')
+  await expect(page.locator('#lsn-wudu figure.lsn-photo')).toHaveCount(0)
+  expect(pageErrors(w)).toEqual([])
+})
+
+for (const ph of photos.photos.filter((p) => p.lesson === 'wudu')) {
+  test(`a real photo under «${ph.steps[0]}»: shown whole, its caption, its photographer, licence and page`, async ({ page }) => {
+    const w = await openLesson(page, 'wudu', { step: step(ph.steps[0]) })
+    const fig = page.locator(`#lsn-wudu figure.lsn-photo[data-photo="${ph.id}"]`)
+    await fig.scrollIntoViewIfNeeded()
+    const img = fig.locator('img')
+    await expect(img).toHaveAttribute('src', ph.src)
+    await expect(img).toHaveAttribute('alt', ph.caption.ar)
+    await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth)).toBe(ph.width)
+    await expect(fig.locator('.photo-line')).toHaveText(ph.caption.ar)
+    await expect(fig.locator('.photo-credit')).toContainText(ph.author)
+    await expect(fig.locator(`a[href="${ph.licence.url}"]`)).toHaveText(ph.licence.name)
+    await expect(fig.locator(`a[href="${ph.page}"]`)).toHaveText('ويكيميديا كومنز')
+    await expect(fig.locator('.photo-credit')).toContainText('مقصوصة من الأصل')
+    await noSideScroll(page)
+    expect(pageErrors(w)).toEqual([])
+    expect(w.outside).toEqual([])
+  })
+}
+
+// The language review of add-on 0072-add156: the step bar at 320 in the languages with long labels, and at the largest
+// text size; Arabic and English keep the approved one-row bar at the normal size.
+for (const [lang, width, font, want] of [
+  ['ar', 390, 'md', 'row'], ['ar', 320, 'md', 'row'], ['en', 320, 'md', 'row'],
+  ['id', 320, 'md', null], ['ms', 320, 'md', null], ['fr', 320, 'md', null], ['es', 320, 'md', null],
+  ['id', 390, 'lg', null], ['ar', 390, 'lg', null], ['ms', 320, 'lg', null],
+] as const) {
+  test(`the step bar fits: ${lang} at ${width}, text ${font}`, async ({ page }) => {
+    const w = await openLesson(page, 'wudu', { lang, width, font, step: 2 })
+    const fit = await stepperFits(page, 'wudu')
+    if (want) expect(fit).toBe(want)
+    await noSideScroll(page)
+    await page.locator('#lsn-wudu .stepper .btn.primary').click()
+    await expect(page).toHaveURL(/step=3/)
+    expect(pageErrors(w)).toEqual([])
+  })
+}
