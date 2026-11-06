@@ -60,8 +60,9 @@ describe('the hadiths on, as approved (add-on 0072-add48)', () => {
   // add-on 0072-add99 §3, Abu Dawud 1047 from sunnah.com under its line (data/reminder-friday.json, friday-0072.test.ts).
   const APPROVED = {
     friday: { id: null, lines: ['سورة الكهف، والإكثار من الصلاة على النبي ﷺ', '«فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ»', 'صحيح (الألباني) · سنن أبي داود ١٠٤٧'] },
-    fastBid: { id: '10108', lines: ['غدًا الثالث عشر من الشهر الهجري', q('fastBid'), 'حديث أبي ذر حسن · حديث أبي ذر رواه الترمذي والنسائي وأحمد'] },
-    fastMonThu: { id: '5908', lines: ['غدًا الاثنين', q('fastMonThu'), 'صحيح · حديث أبي هريرة الأول رواه الترمذي'] },
+    // The day's line with what the fasting calendar says of it (add-on 0072-add156 §2), then the approved hadith lines.
+    fastBid: { id: '10108', lines: ['غدًا الثالث عشر من الشهر الهجري: يُستحب صيامه', q('fastBid'), 'حديث أبي ذر حسن · حديث أبي ذر رواه الترمذي والنسائي وأحمد'] },
+    fastMonThu: { id: '5908', lines: ['غدًا الاثنين: يُستحب صيامه', q('fastMonThu'), 'صحيح · حديث أبي هريرة الأول رواه الترمذي'] },
     nameDay: { id: '64673', lines: [null, q('nameDay'), 'صحيح · متفق عليه'] },
   } as const
 
@@ -177,9 +178,9 @@ describe('al-ayyam al-bid (Umm al-Qura, with the offset)', () => {
 
   it('offset 0: the evenings before the 13th, 14th and 15th, after Maghrib by the chosen minutes', () => {
     expect(evenings(0)).toEqual([
-      ['2026-11-22', 'غدًا الثالث عشر من الشهر الهجري'],
-      ['2026-11-23', 'غدًا الرابع عشر من الشهر الهجري'],
-      ['2026-11-24', 'غدًا الخامس عشر من الشهر الهجري'],
+      ['2026-11-22', 'غدًا الثالث عشر من الشهر الهجري: يُستحب صيامه'],
+      ['2026-11-23', 'غدًا الرابع عشر من الشهر الهجري: يُستحب صيامه'],
+      ['2026-11-24', 'غدًا الخامس عشر من الشهر الهجري: يُستحب صيامه'],
     ])
     const a = plan({ now, extra: on({ fastBid: true }) })[0]
     expect(a.at).toBe(times(ymd('2026-11-22')).maghrib.getTime() + 30 * 60_000)
@@ -191,16 +192,20 @@ describe('al-ayyam al-bid (Umm al-Qura, with the offset)', () => {
     expect(evenings(-1).map((x) => x[0])).toEqual(['2026-11-23', '2026-11-24', '2026-11-25'])
   })
 
-  it('none in Ramadan; in Dhu al-Hijjah not the 13th (a day of Tashreeq), only the 14th and 15th', () => {
+  it('none in Ramadan; in Dhu al-Hijjah no reminder to fast the 13th (a day of Tashreeq), only the 14th and 15th', () => {
     // Ramadan 1448: 1 Ramadan is 8 February 2027.
     const r = plan({ now: new Date('2027-02-09T09:00:00Z'), extra: on({ fastBid: true }) }).filter((a) => a.at < Date.UTC(2027, 2, 8))
     expect(r).toEqual([])
-    // 13 Dhu al-Hijjah 1448 is 19 May 2027.
+    // 13 Dhu al-Hijjah 1448 is 19 May 2027. Its eve, and the eve of the Eid, have the fasting calendar's notice
+    // instead (add-on 0072-add156 §2): «لا يُصام», no hadith, the calendar on a tap.
     const d = plan({ now: new Date('2027-05-10T09:00:00Z'), extra: on({ fastBid: true }) }).filter((a) => a.at < Date.UTC(2027, 4, 31))
-    expect(d.map((a) => [dayOf(a.at), a.body.split('\n')[0]])).toEqual([
-      ['2027-05-19', 'غدًا الرابع عشر من الشهر الهجري'],
-      ['2027-05-20', 'غدًا الخامس عشر من الشهر الهجري'],
+    expect(d.map((a) => [dayOf(a.at), a.title, a.body, a.url])).toEqual([
+      ['2027-05-15', 'تقويم الصيام', 'غدًا عيد الأضحى: لا يُصام\nبحسب التقويم، والعبرة بإعلان الرؤية', '/today/calendar'],
+      ['2027-05-18', 'تقويم الصيام', 'غدًا من أيام التشريق: لا يُصام', '/today/calendar'],
+      ['2027-05-19', 'صيام الأيام البيض', d[2].body, reminderPath('fastBid')],
+      ['2027-05-20', 'صيام الأيام البيض', d[3].body, reminderPath('fastBid')],
     ])
+    expect(d.slice(2).map((a) => a.body.split('\n')[0])).toEqual(['غدًا الرابع عشر من الشهر الهجري: يُستحب صيامه', 'غدًا الخامس عشر من الشهر الهجري: يُستحب صيامه'])
   })
 
   it('its hadith: Abu Dharr’s words, the grade and takhrij of that narration as the row writes them', () => {
@@ -218,10 +223,10 @@ describe('Monday and Thursday', () => {
     const now = new Date('2026-11-18T09:00:00Z') // Wednesday
     const p = plan({ now, extra: on({ fastMonThu: true }) }).filter((a) => a.at < Date.UTC(2026, 11, 1))
     expect(p.map((a) => [dayOf(a.at), a.title, a.body.split('\n')[0]])).toEqual([
-      ['2026-11-18', 'صيام الخميس', 'غدًا الخميس'],
-      ['2026-11-22', 'صيام الاثنين', 'غدًا الاثنين'],
-      ['2026-11-25', 'صيام الخميس', 'غدًا الخميس'],
-      ['2026-11-29', 'صيام الاثنين', 'غدًا الاثنين'],
+      ['2026-11-18', 'صيام الخميس', 'غدًا الخميس: يُستحب صيامه'],
+      ['2026-11-22', 'صيام الاثنين', 'غدًا الاثنين: يُستحب صيامه'],
+      ['2026-11-25', 'صيام الخميس', 'غدًا الخميس: يُستحب صيامه'],
+      ['2026-11-29', 'صيام الاثنين', 'غدًا الاثنين: يُستحب صيامه'],
     ])
     // Monday 23 November is 13 Jumada al-Ula: with both on, that Sunday evening has the White Days' reminder alone.
     const both = plan({ now, extra: on({ fastMonThu: true, fastBid: true }) }).filter((a) => dayOf(a.at) === '2026-11-22')
@@ -416,7 +421,7 @@ describe('the planner’s day: what remindersOfDay gives for one day', () => {
     const d = ymd('2027-06-18')
     const r = remindersOfDay(d, times(d), on({ friday: true, fastBid: true }), 'ar', 0, H)
     expect(r.map((x) => x.kind)).toEqual(['friday', 'fastBid'])
-    expect(r[1].body.split('\n')[0]).toBe('غدًا الرابع عشر من الشهر الهجري')
+    expect(r[1].body.split('\n')[0]).toBe('غدًا الرابع عشر من الشهر الهجري: يُستحب صيامه')
   })
 })
 
