@@ -356,3 +356,20 @@ describe('the app side', () => {
     expect(read('web/src/App.tsx')).toContain("window.addEventListener('online', run)")
   })
 })
+
+describe('Content Sync «mushaf_word» rows as next sends them (add-on 0072-add150 §1, 6 Nov 2026)', () => {
+  it('the verse id gives the ayah; the glyph code is `text` only when it is glyphs; an Uthmani `text` is no code', async () => {
+    const { ayahOfVerseId, syncWord } = await import('../src/qf-extras')
+    expect(ayahOfVerseId(1)).toEqual([1, 1])
+    expect(ayahOfVerseId(7)).toEqual([1, 7])
+    expect(ayahOfVerseId(8)).toEqual([2, 1])
+    expect(ayahOfVerseId(262)).toEqual([2, 255])
+    expect(ayahOfVerseId(6236)).toEqual([114, 6])
+    expect(ayahOfVerseId(0)).toBeNull()
+    expect(ayahOfVerseId(6237)).toBeNull()
+    const row = { id: 1, mushaf_id: 1, word_id: 1, verse_id: 8, text: 'ﱁ', char_type_id: 1, char_type_name: 'word', page_number: 2, line_number: 2, position_in_verse: 1, position_in_line: 1, position_in_page: 1, record_type: 'mushaf_word' }
+    expect(syncWord(row, 'v2')).toEqual({ page: 2, s: 2, a: 1, p: 1, t: 'word', c: 'ﱁ', l: 2, u: null, q: null })
+    expect(syncWord({ ...row, text: 'الٓمٓ' }, 'v2')).toBeNull()
+    expect(syncWord({ ...row, verse_id: 9999 }, 'v2')).toBeNull()
+  })
+})

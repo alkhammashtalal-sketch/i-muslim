@@ -269,20 +269,39 @@ type SyncWord = { s: number; a: number; p: number; t: string; c: string; l: numb
 const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'string' && /^\d+$/.test(v) ? Number(v) : NaN)
 const str = (v: unknown) => (typeof v === 'string' ? v : null)
 
-/** One snapshot row as the app's word, or null when it is not a positioned word with this print's glyph code. */
+/** The ayah of QF's verse id (1–6236, in mushaf order); AYAT is indexed by sura (AYAT[0] is 0). */
+export function ayahOfVerseId(id: number): [number, number] | null {
+  if (!(Number.isInteger(id) && id >= 1 && id <= 6236)) return null
+  let s = 1
+  let before = 0
+  while (s < 114 && before + AYAT[s] < id) before += AYAT[s++]
+  return [s, id - before]
+}
+/** A print's glyph code: the page font's own characters, never a letter of the Arabic block (U+0600–U+06FF), which
+ *  every Uthmani word has. */
+const GLYPHS = /^[^\s\u0600-\u06FF]+$/u
+
+/** One snapshot row as the app's word, or null when it is not a positioned word with this print's glyph code.
+ *  QF's «mushaf_word» rows (next, 6 Nov 2026: id, mushaf_id, word_id, verse_id, text, char_type_id, char_type_name,
+ *  page_number, line_number, position_in_verse, position_in_line, position_in_page, css_class, css_style) carry the
+ *  print's glyph code in `text` (the snapshot is of the print's own mushaf, QCF V2 = 1, V1 = 2); it is taken only when
+ *  it is glyphs (GLYPHS), and the route is checked word for word against /api/qf/page before any app uses it. */
 export function syncWord(x: Record<string, unknown>, codes: 'v1' | 'v2'): (SyncWord & { page: number }) | null {
   if (x.record_type !== undefined && x.record_type !== 'mushaf_word') return null
   const page = num(x.page_number ?? x.page)
   const l = num(x.line_number ?? x.line)
-  const p = num(x.position ?? x.word_position)
-  const c = str(x[`code_${codes}`]) ?? str(x.code) ?? str(x.glyph_code)
+  const p = num(x.position ?? x.word_position ?? x.position_in_verse)
+  const text = str(x.text)
+  const fromText = !str(x[`code_${codes}`]) && !str(x.code) && !str(x.glyph_code) && !!text && GLYPHS.test(text)
+  const c = str(x[`code_${codes}`]) ?? str(x.code) ?? str(x.glyph_code) ?? (fromText ? text : null)
   let s = num(x.chapter_id ?? x.surah_number)
   let a = num(x.verse_number ?? x.ayah_number)
   const key = str(x.verse_key)
   if (key && /^\d{1,3}:\d{1,3}$/.test(key)) [s, a] = key.split(':').map(Number)
+  if (!(s >= 1) && x.verse_id !== undefined) [s, a] = ayahOfVerseId(num(x.verse_id)) ?? [NaN, NaN]
   if (!(page >= 1 && page <= 604) || !(l >= 1 && l <= 16) || !(p >= 1) || !c || !(s >= 1 && s <= 114) || !(a >= 1 && a <= 286)) return null
   const t = str(x.char_type_name) ?? str(x.char_type) ?? 'word'
-  return { page, s, a, p, t, c, l, u: str(x.text_uthmani) ?? str(x.text), q: str(x.text_qpc_hafs) }
+  return { page, s, a, p, t, c, l, u: str(x.text_uthmani) ?? (fromText ? null : text), q: str(x.text_qpc_hafs) }
 }
 
 /** The snapshot's rows grouped by page, each page's words in reading order. */
