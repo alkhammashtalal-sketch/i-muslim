@@ -2,9 +2,9 @@
    Store lists them), the meaning of the reviewed English and Arabic texts (reply 0033 §B3, §B5), machine-translated like
    the rest of the interface. */
 
-"NSLocationWhenInUseUsageDescription" = "Su ubicación se usa en su dispositivo para calcular los horarios de oración y la dirección de la alquibla. Su ubicación exacta nunca se envía a ningún servidor.";
+"NSLocationWhenInUseUsageDescription" = "Su ubicación se usa en su dispositivo para los horarios de oración, la alquibla y el cielo. Solo se envía una zona aproximada, para el tiempo y las mezquitas cercanas; su ubicación exacta nunca se envía a ningún servidor.";
 
-"NSLocationAlwaysAndWhenInUseUsageDescription" = "Su ubicación se usa en su dispositivo para calcular los horarios de oración y la dirección de la alquibla. Su ubicación exacta nunca se envía a ningún servidor.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Su ubicación se usa en su dispositivo para los horarios de oración, la alquibla y el cielo. Solo se envía una zona aproximada, para el tiempo y las mezquitas cercanas; su ubicación exacta nunca se envía a ningún servidor.";
 
 "NSMicrophoneUsageDescription" = "El micrófono solo se usa cuando pulsa su botón para preguntar por voz. La grabación se envía para convertirla en texto, que aparece en el cuadro de pregunta para que lo revise y lo envíe. El audio no se guarda.";
 
