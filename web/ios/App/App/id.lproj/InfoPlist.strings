@@ -2,9 +2,9 @@
    Store lists them), the meaning of the reviewed English and Arabic texts (reply 0033 §B3, §B5), machine-translated like
    the rest of the interface. */
 
-"NSLocationWhenInUseUsageDescription" = "Lokasi Anda digunakan di perangkat Anda untuk menghitung waktu salat dan arah kiblat. Lokasi persis Anda tidak pernah dikirim ke server mana pun.";
+"NSLocationWhenInUseUsageDescription" = "Lokasi Anda digunakan di perangkat Anda untuk waktu salat, kiblat, dan langit. Hanya area perkiraan yang dikirim, untuk cuaca dan masjid terdekat; lokasi persis Anda tidak pernah dikirim ke server mana pun.";
 
-"NSLocationAlwaysAndWhenInUseUsageDescription" = "Lokasi Anda digunakan di perangkat Anda untuk menghitung waktu salat dan arah kiblat. Lokasi persis Anda tidak pernah dikirim ke server mana pun.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Lokasi Anda digunakan di perangkat Anda untuk waktu salat, kiblat, dan langit. Hanya area perkiraan yang dikirim, untuk cuaca dan masjid terdekat; lokasi persis Anda tidak pernah dikirim ke server mana pun.";
 
 "NSMicrophoneUsageDescription" = "Mikrofon hanya digunakan saat Anda menekan tombolnya untuk bertanya dengan suara. Rekaman dikirim untuk diubah menjadi teks, yang muncul di kotak pertanyaan agar Anda periksa dan kirim. Suara tidak disimpan.";
 

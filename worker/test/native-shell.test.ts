@@ -265,7 +265,9 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
   const plistString = (xml: string, key: string) => xml.match(new RegExp(`<key>${key}</key>\\s*<string>([^<]*)</string>`))?.[1]
   const stringsValue = (text: string, key: string) => text.match(new RegExp(`"${key}"\\s*=\\s*"([^"]*)";`))?.[1]
   const APP_ID = 'com.alkhammashtalal.imuslim'
-  const LOCATION_AR = 'يُستعمل موقعك على جهازك لحساب مواقيت الصلاة واتجاه القبلة، ولا يُرسل موقعك الدقيق إلى أي خادم.'
+  // D4, approved by Talal (add-on 0072-add150 §5): the sky, and the approximate area that leaves for the weather and the
+  // nearby mosques, are named; the ten languages in their lproj files, Spanish with «Su»
+  const LOCATION_AR = 'يُستعمل موقعك على جهازك لمواقيت الصلاة والقبلة والسماء. ولا يخرج منه إلا موضع تقريبي لطقس مكانك وللمساجد القريبة، ولا يُرسل موقعك الدقيق إلى أي خادم.'
   const USAGE = [
     'NSLocationWhenInUseUsageDescription',
     'NSLocationAlwaysAndWhenInUseUsageDescription',
@@ -344,8 +346,15 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const en = read('ios/App/App/en.lproj/InfoPlist.strings')
     expect(stringsValue(ar, 'NSLocationWhenInUseUsageDescription')).toBe(LOCATION_AR)
     expect(stringsValue(en, 'NSLocationWhenInUseUsageDescription')).toBe(
-      'Your location is used on your device to calculate prayer times and the qibla direction. Your exact location is never sent to any server.',
+      'Your location is used on your device for prayer times, the qibla and the sky. Only an approximate area is sent out, for the weather and nearby mosques; your exact location is never sent to any server.',
     )
+    expect(stringsValue(read('ios/App/App/es.lproj/InfoPlist.strings'), 'NSLocationWhenInUseUsageDescription')).toMatch(/^Su ubicación se usa en su dispositivo /)
+    // every language: the same text in both keys, and the new one (it names the sky's weather)
+    for (const l of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']) {
+      const x = read(`ios/App/App/${l}.lproj/InfoPlist.strings`)
+      expect(stringsValue(x, 'NSLocationAlwaysAndWhenInUseUsageDescription'), l).toBe(stringsValue(x, 'NSLocationWhenInUseUsageDescription'))
+      expect(stringsValue(x, 'NSLocationWhenInUseUsageDescription'), l).not.toMatch(/calcul|حساب|hesapla|menghitung|mengira|হিসাব|निकालने|معلوم کرنے/)
+    }
     // The «Always» key (required by Apple, never shown) says exactly the same in both languages.
     expect(stringsValue(ar, 'NSLocationAlwaysAndWhenInUseUsageDescription')).toBe(LOCATION_AR)
     expect(stringsValue(en, 'NSLocationAlwaysAndWhenInUseUsageDescription')).toBe(stringsValue(en, 'NSLocationWhenInUseUsageDescription'))
