@@ -171,14 +171,18 @@ test('the arms: the elbow close-up drawn, the sleeve rolled above the elbow, the
   expect(w.outside).toEqual([])
 })
 
-test('the ears: wiped, not washed; the ears’ water a matter of more than one view, in Ibn Baz’s words, no choice made', async ({ page }) => {
+test('the ears: wiped, not washed; the ears’ water a matter of more than one view: the fixed sentence and the referral, no choice made', async ({ page }) => {
   const w = await openLesson(page, 'wudu', { step: step('ears') })
   await expect(page.locator('#lsn-wudu .do-text')).toContainText('مسحًا لا غسلًا')
   const box = page.locator('#lsn-wudu .khilaf')
-  await expect(box).toContainText('ماء الأذنين')
+  await expect(box.locator('.badge')).toHaveText('فيها أكثر من قول')
+  await expect(box.locator('.topic')).toHaveText('ماء الأذنين')
   await expect(box.locator('.fixed')).toHaveText('هذه المسألة فيها أكثر من قول عند أهل العلم')
-  await expect(box.locator('[data-ref="binbaz:25815"]')).toContainText('يأخذ لأذنيه ماءً جديدًا')
   await expect(box.locator('a.referral')).toHaveAttribute('href', 'https://www.alifta.gov.sa')
+  await expect(box.locator('a.referral')).toHaveText('الرئاسة العامة للبحوث العلمية والإفتاء')
+  // no fatwa outside the named ones of CLAUDE.md §2: no quote and no link of Ibn Baz's 25815
+  await expect(box.locator('[data-ref^="binbaz:"]')).toHaveCount(0)
+  await expect(page.locator('#lsn-wudu a[href*="binbaz.org.sa/fatwas/25815"]')).toHaveCount(0)
   await expect(page.locator('#lsn-wudu figure.lsn-photo')).toHaveCount(0)
   expect(pageErrors(w)).toEqual([])
 })

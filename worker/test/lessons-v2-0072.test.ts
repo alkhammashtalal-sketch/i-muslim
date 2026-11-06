@@ -3,7 +3,8 @@
 //   - the wudu steps in the order of Uthman's and Abdullah ibn Zayd's descriptions (3313, 3444), with their counts;
 //   - the arms washed to and including the elbows, the sleeve rolled above the elbow first, with Jabir's hadith (8383)
 //     and al-Mughira's (65732) under them; the feet to and including the ankles; the head wiped once, front to back and
-//     back; the ears wiped, not washed, nothing poured into them, and the ears' water a matter of more than one view;
+//     back; the ears wiped, not washed, nothing poured into them, and the ears' water a matter of more than one view
+//     (the fixed sentence and the referral only: no fatwa outside the named ones of CLAUDE.md §2);
 //   - the companion: the sleeves rolled from the hands to the feet and down after, the hem lifted for the feet, the
 //     washing hand reaching over the elbow when still, one ear shape in both lessons;
 //   - each real photo: a WebP of its own size in web/public, a free licence, its row in data/sources.json and in
@@ -80,7 +81,10 @@ describe('the wudu steps, as the hadith describe them (add-on 0072-add156 §3)',
     expect(s.do.en).toContain('a wiping, not a washing')
     expect(s.hand).toBe('ear')
     expect(s.khilaf!.topic.ar).toBe('ماء الأذنين')
-    expect(s.khilaf!.texts.map((t) => `${t.src}:${t.id}`)).toContain('binbaz:25815')
+    // the box is the fixed sentence and the referral (lesson.js); Ibn Baz's 25815 is not a named fatwa of CLAUDE.md §2,
+    // so neither it nor any quote of it is in the data the app ships (the coordinator, 6 November)
+    expect(s.khilaf!.texts).toEqual([])
+    expect(JSON.stringify(wudu)).not.toContain('25815')
     // nowhere does a step pour water into the ears or wash them
     for (const st of steps) {
       for (const l of ['ar', 'en'] as const) expect(st.do[l], `${st.key} ${l}`).not.toMatch(/(تصب|يصب|صبّ|صب الماء)[^.]*أذن|غسل الأذن|pour[^.]*ear|wash(es|ing)? (the|your) ears/)
