@@ -173,7 +173,7 @@ describe('the two sources compared (add144 §2)', () => {
   it('the decisions file is there: no decision yet; `exclude` holds only what add149 §2 found in conflict (roots-0072-add149.test.ts)', () => {
     const file = JSON.parse(read('scripts/ingest/roots-decisions.json'))
     expect(file.decisions).toEqual([])
-    expect(file.exclude).toHaveLength(12)
+    expect(file.exclude).toHaveLength(55)
   })
 })
 
@@ -296,7 +296,7 @@ describe('the source in «المصادر والشكر» and what the build carri
       return
     }
     // The real data (main checkout): QUL alone, credited without a person's name, 1,642 roots, the two ayat named;
-    // «أولات» (2 places) and «مدين» (10) left out by add149 §2, so 50,286 places of 50,298.
+    // «أولات» (2 places), «مدين» (10) and «أولو / أولي» (43) left out by add149 §2, so 50,243 places of 50,298.
     const data = JSON.parse(fs.readFileSync(out, 'utf8'))
     expect(data.sources).toEqual(['qul'])
     expect(data.notice).toMatch(/^Word roots: QUL \(Quranic Universal Library\), Tarteel, https:\/\/qul\.tarteel\.ai\/resources\/morphology\/76/)
@@ -305,7 +305,7 @@ describe('the source in «المصادر والشكر» and what the build carri
     // The words QUL splits differently: «لَّوۡمَا» (al-Hijr 7) and «إِلۡ» «يَاسِينَ» (as-Saffat 130).
     expect(data.gaps).toEqual(['15:7:1', '37:130:3', '37:130:4'])
     expect(data.two).toBeUndefined()
-    expect(JSON.parse(fs.readFileSync(out.replace(/\.json$/, '.report.json'), 'utf8'))).toMatchObject({ roots: 1642, placed: 50286, excluded: 12, words: 77432 })
+    expect(JSON.parse(fs.readFileSync(out.replace(/\.json$/, '.report.json'), 'utf8'))).toMatchObject({ roots: 1642, placed: 50243, excluded: 55, words: 77432 })
   }, 60_000)
   it('the result shows the Complex\'s word, never a source\'s text; the corpus is linked under the results', () => {
     const page = read('web/src/quran/mushaf/SearchPage.tsx')

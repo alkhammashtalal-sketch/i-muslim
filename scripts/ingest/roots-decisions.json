@@ -1,7 +1,139 @@
 {
- "about": "Search by root (add-on 0072-add144 §2): a word whose root the Quranic Arabic Corpus and QUL give differently, settled by a printed dictionary read in the actual book: first «المعجم المفهرس لألفاظ القرآن الكريم» (محمد فؤاد عبد الباقي), then «مفردات ألفاظ القرآن» (الراغب الأصفهاني). Each entry: loc (sura:ayah:word in the Complex's Hafs text), root (as the book gives it), by (the book), edition and page, and where the copy read is. A difference not here is shown under both roots. Empty: no dictionary has been read yet (5 Nov 2026). `exclude` (add-on 0072-add148 §1, add-on 0072-add149 §2): a word whose root a check against a printed dictionary found in conflict, or that a licence keeps out; it is left out of roots.json (no root, not searchable by root). Each entry: loc, word (the Complex's word), qulRoot (QUL's root), refEntry (the entry the reference puts the word under, head word only: nothing of the book's text is copied), by (the book, its edition and its shamela.ws id), refPage (volume and printed page as shamela.ws shows it), refUrl, raghib (what «المفردات» has), why. Since «المعجم المفهرس» is not on shamela.ws, add149 §2 checks against «المفردات في غريب القرآن» (al-Raghib, shamela.ws 23636) and, where it does not settle a word, «لسان العرب» (shamela.ws 1687): the 300-word sample (relay prep-147 roots/sample-300-verified.csv, 6 Nov 2026) found two words in conflict, «أولات» and «مدين», excluded in all their places (2 and 10).",
+ "about": "Search by root (add-on 0072-add144 §2): a word whose root the Quranic Arabic Corpus and QUL give differently, settled by a printed dictionary read in the actual book: first «المعجم المفهرس لألفاظ القرآن الكريم» (محمد فؤاد عبد الباقي), then «مفردات ألفاظ القرآن» (الراغب الأصفهاني). Each entry: loc (sura:ayah:word in the Complex's Hafs text), root (as the book gives it), by (the book), edition and page, and where the copy read is. A difference not here is shown under both roots. Empty: no dictionary has been read yet (5 Nov 2026). `exclude` (add-on 0072-add148 §1, add-on 0072-add149 §2): a word whose root a check against a printed dictionary found in conflict, or that a licence keeps out; it is left out of roots.json (no root, not searchable by root). Each entry: loc, word (the Complex's word), qulRoot (QUL's root), refEntry (the entry the reference puts the word under, head word only: nothing of the book's text is copied), by (the book, its edition and its shamela.ws id), refPage (volume and printed page as shamela.ws shows it), refUrl, raghib (what «المفردات» has), why. Since «المعجم المفهرس» is not on shamela.ws, add149 §2 checks against «المفردات في غريب القرآن» (al-Raghib, shamela.ws 23636) and, where it does not settle a word, «لسان العرب» (shamela.ws 1687): the 300-word sample (relay prep-147 roots/sample-300-verified.csv, 6 Nov 2026) found two words in conflict, «أولات» and «مدين», excluded in all their places (2 and 10); and «أولو / أولي», which «لسان العرب» covers in the same sentence as «أولات», is excluded too in all its 43 places (the coordinator's follow-up, 6 Nov 2026). 55 places in all.",
  "decisions": [],
  "exclude": [
+  {
+   "loc": "2:179:5",
+   "word": "يَٰٓأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "2:197:28",
+   "word": "يَٰٓأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "2:269:15",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "3:7:45",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "3:13:28",
+   "word": "لِّأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "3:18:9",
+   "word": "وَأُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "3:190:10",
+   "word": "لِّأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "4:8:4",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "4:59:8",
+   "word": "وَأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "4:83:15",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "4:95:7",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "5:100:12",
+   "word": "يَٰٓأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
   {
    "loc": "7:85:2",
    "word": "مَدۡيَنَ",
@@ -14,6 +146,17 @@
    "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
   },
   {
+   "loc": "8:75:10",
+   "word": "وَأُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
    "loc": "9:70:14",
    "word": "مَدۡيَنَ",
    "qulRoot": "م د ن",
@@ -23,6 +166,28 @@
    "refUrl": "https://shamela.ws/book/1687/6964",
    "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
    "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "9:86:11",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "9:113:11",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
   },
   {
    "loc": "11:84:2",
@@ -47,6 +212,61 @@
    "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
   },
   {
+   "loc": "11:116:7",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "12:111:6",
+   "word": "لِّأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "13:19:14",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "14:52:12",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "17:5:9",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
    "loc": "20:40:29",
    "word": "مَدۡيَنَ",
    "qulRoot": "م د ن",
@@ -58,6 +278,28 @@
    "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
   },
   {
+   "loc": "20:54:8",
+   "word": "لِّأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "20:128:16",
+   "word": "لِّأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
    "loc": "22:44:2",
    "word": "مَدۡيَنَۖ",
    "qulRoot": "م د ن",
@@ -67,6 +309,72 @@
    "refUrl": "https://shamela.ws/book/1687/6964",
    "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
    "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "24:22:3",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "24:22:9",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "24:31:51",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "24:44:9",
+   "word": "لِّأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "27:33:3",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "27:33:5",
+   "word": "وَأُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
   },
   {
    "loc": "28:22:4",
@@ -102,6 +410,17 @@
    "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
   },
   {
+   "loc": "28:76:17",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
    "loc": "29:36:2",
    "word": "مَدۡيَنَ",
    "qulRoot": "م د ن",
@@ -111,6 +430,138 @@
    "refUrl": "https://shamela.ws/book/1687/6964",
    "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
    "why": "Sample word 199 (add149 §2): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "33:6:8",
+   "word": "وَأُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "35:1:9",
+   "word": "أُوْلِيٓ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "38:29:8",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "38:43:9",
+   "word": "لِأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "38:45:6",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "39:9:23",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "39:18:12",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "39:21:30",
+   "word": "لِأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "40:54:3",
+   "word": "لِأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "46:35:4",
+   "word": "أُوْلُواْ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "48:16:8",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "59:2:39",
+   "word": "يَٰٓأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
   },
   {
    "loc": "65:4:15",
@@ -133,6 +584,28 @@
    "refUrl": "https://shamela.ws/book/1687/8043",
    "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
    "why": "Sample word 279 (add149 §2): «لسان العرب» treats «أولات» as a plural with no singular of its own letters (its singular «ذات»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل (the Quranic Arabic Corpus's page gives أ و ل). A conflict: not published (add148)."
+  },
+  {
+   "loc": "65:10:8",
+   "word": "يَٰٓأُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "73:11:3",
+   "word": "أُوْلِي",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "«أولو / أولي» (the coordinator's follow-up to add149 §2): «لسان العرب», in the same sentence as «أولات», treats «أولو» as a plural with no singular of its own letters (its singular «ذو»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
   }
  ]
 }
