@@ -200,7 +200,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
   },
   fr: {
     friday: 'Rappel du vendredi',
-    fridayWhen: 'Le vendredi, {n} minutes après le lever du soleil : sourate al-Kahf, et prier abondamment sur le Prophète ﷺ',
+    fridayWhen: 'Le vendredi, {n} minutes après le lever du soleil : sourate al-Kahf, et bénir abondamment le Prophète ﷺ',
     fastBid: 'Rappel du jeûne des jours blancs',
     fastBidWhen: 'La veille au soir de chacun d’eux, {n} minutes après le Maghrib, selon la date hégirienne de l’application',
     fastMonThu: 'Rappel du jeûne du lundi et du jeudi',
@@ -209,7 +209,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     nameDay: 'Rappel du Nom d’Allah du jour',
     nameDayWhen: 'Chaque jour, {n} minutes après le lever du soleil',
     fridayTitle: 'Vendredi',
-    fridayLine: 'Sourate al-Kahf, et prier abondamment sur le Prophète ﷺ',
+    fridayLine: 'Sourate al-Kahf, et bénir abondamment le Prophète ﷺ',
     bidTitle: 'Jeûne des jours blancs',
     bidLine: { 13: 'Demain, le 13 du mois hégirien', 14: 'Demain, le 14 du mois hégirien', 15: 'Demain, le 15 du mois hégirien' },
     monTitle: 'Jeûne du lundi',

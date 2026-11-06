@@ -267,7 +267,7 @@ const fr: MawaqifStrings = {
   openShortcuts: 'Ouvrir Raccourcis',
   ourPart: 'Nous expliquons la marche à suivre ; c’est vous qui réglez l’automatisation dans Raccourcis.',
   iosOnly: 'Ces façons sont dans l’application Muslim sur iPhone.',
-  phrases: ['Prière du voyage dans Muslim', 'Adhkar du sommeil dans Muslim', 'Adhkar du réveil dans Muslim', 'Entrer chez soi dans Muslim', 'Sortir de chez soi dans Muslim', 'Adhkar de la mosquée dans Muslim', 'Adhkar du repas dans Muslim'],
+  phrases: ['Invocation du voyage dans Muslim', 'Adhkar du sommeil dans Muslim', 'Adhkar du réveil dans Muslim', 'Entrer chez soi dans Muslim', 'Sortir de chez soi dans Muslim', 'Adhkar de la mosquée dans Muslim', 'Adhkar du repas dans Muslim'],
   stages: 'Étapes',
   full: 'Le hadith entier',
   next: 'Suivant',
