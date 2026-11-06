@@ -12,7 +12,7 @@ import { SKY_TEXT } from './strings'
 import { creditSwitches, creditText, OPEN_METEO_SITE } from './weather-credit'
 import './look-settings.css'
 
-/** D7 (weather-credit.ts): the weather's source under the looks, only when the build turns it on. */
+/** D7 (weather-credit.ts, approved: on in every build): the weather's source under the looks, unless the build turns it off. */
 const LOOK_CREDIT = creditSwitches().look
 
 export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQibla }: { lang: Lang; value: HomeLook; onChange: (look: HomeLook) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void }) {
@@ -57,7 +57,7 @@ export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQ
   )
 }
 
-/** «طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي.»: the service's name is the link to its site. */
+/** «طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي» (Talal's words, add-on 0072-add150 §5): the service's name is the link to its site. */
 function WeatherSource({ lang }: { lang: Lang }) {
   const c = creditText(lang)
   const [before, after = ''] = c.look.split('{name}')

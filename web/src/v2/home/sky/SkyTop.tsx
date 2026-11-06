@@ -8,7 +8,7 @@
 // - Motion (add-on 0072-add138 §9): the clouds drift by CSS transform, at most 6 px a second; the brightest stars
 //   twinkle faintly (opacity); nothing else moves. With reduced motion, a still scene.
 // - The map (improvement 9): pinch, move, double tap, a tap for the star's or the Moon's card, the whole sky.
-import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type RefObject } from 'react'
 import { useI18n } from '../../../i18n'
 import { qiblaBearing } from '../../../daily/qibla'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -37,7 +37,7 @@ const toSources = () => openToday(SOURCES_PATH)
 import './sky-top.css'
 
 const SkyViewer = lazy(() => import('./SkyViewer'))
-/** Open-Meteo's credit on the temperature (weather-credit.ts): null, today's quiet number, unless the build turns it on. */
+/** Open-Meteo's credit on the temperature (weather-credit.ts): the card (D6) in every build; null, the quiet number of before, only when the build turns it off. */
 const CREDIT = creditSwitches().temp
 /** The temperature in the reader's digits, rounded, °C (a true minus sign below zero). */
 const tempText = (lang: string, c: number) => {
@@ -100,9 +100,9 @@ const FIT_GAP = 8
 const FIT_MIN = 0.6
 
 /** The temperature as a control (weather-credit.ts): a button that opens the weather's card, or the link to the source. */
-function TempCredit({ kind, style, label, onCard, children }: { kind: 'card' | 'link'; style: CSSProperties; label: string; onCard: () => void; children: ReactNode }) {
+function TempCredit({ kind, style, label, onCard, children, el }: { kind: 'card' | 'link'; style: CSSProperties; label: string; onCard: () => void; children: ReactNode; el?: RefObject<HTMLButtonElement | null> }) {
   return kind === 'card' ? (
-    <button type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">
+    <button ref={el} type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">
       {children}
     </button>
   ) : (
@@ -286,6 +286,8 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   const instr = useRef<HTMLDivElement>(null)
   const instrLabels = useRef<HTMLDivElement>(null)
   const tempBox = useRef<HTMLDivElement>(null)
+  // the temperature's button (D6): the keyboard's focus comes back to it when its card closes
+  const tempBtn = useRef<HTMLButtonElement>(null)
   const cloudsBox = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = box.current?.closest('.scroll') as HTMLElement | null
@@ -615,9 +617,9 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
                 <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
               </span>
             ) : (
-              // Open-Meteo's credit (D6, behind its switch): the same number on the same band, now a control; its name
+              // Open-Meteo's credit (D6, approved: on in every build): the same number on the same band, now a control; its name
               // says the source, and a tap opens the weather's card (or, the quieter option, their site)
-              <TempCredit kind={CREDIT} style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} label={fill(creditText(lang).tempFrom, { n: tempText(lang, wx.temp), name: creditText(lang).name })} onCard={() => wx.temp != null && setCard(weatherCard(wx, tempText(lang, wx.temp), lang))}>
+              <TempCredit kind={CREDIT} style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} label={fill(creditText(lang).tempFrom, { n: tempText(lang, wx.temp), name: creditText(lang).name })} onCard={() => wx.temp != null && setCard(weatherCard(wx, tempText(lang, wx.temp), lang))} el={tempBtn}>
                 <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
               </TempCredit>
             )}
@@ -633,7 +635,10 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
             </button>
           </div>
         )}
-        {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
+        {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => {
+          setCard(null)
+          if (card.kind === 'weather') tempBtn.current?.focus({ preventScroll: true })
+        }} />}
         {!place && data && <p className="sky-standin">{t.standIn}</p>}
         {wide && data && (
           <Suspense fallback={null}>

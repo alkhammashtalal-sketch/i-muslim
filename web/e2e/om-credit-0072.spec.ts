@@ -3,21 +3,23 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { CREDIT_TEXT } from '../src/v2/home/sky/weather-credit'
 
-// Open-Meteo's credit (D6 and D7; web/src/v2/home/sky/weather-credit.ts), behind build switches that are off by default.
-//   - BASE_URL: a vite dev server with no switch (the default build): the temperature, the sky and «مظهر يومك» exactly
-//     as before (a quiet number, no control, no link, no line).
-//   - CREDIT_URL: one with VITE_OM_CREDIT_CARD=on VITE_OM_CREDIT_LOOK=on: the same number, drawn the same to the pixel,
-//     is a button that opens the weather's card with its source linked; the line under the looks.
-//   - LINK_URL: one with VITE_OM_CREDIT_LINK=on only: the same number is the link to open-meteo.com.
+// Open-Meteo's credit (D6 and D7; web/src/v2/home/sky/weather-credit.ts), approved by Talal and ON in every build (add-on
+// 0072-add150 §5); build switches turn them off.
+//   - BASE_URL: a vite dev server with no switch (the default build): the same number, drawn the same to the pixel, is a
+//     button named with its source (keyboard and screen reader), 44 px or more each way, that opens the weather's card
+//     with its source linked; the line under the looks in «مظهر يومك».
+//   - OFF_URL: one with VITE_OM_CREDIT_CARD=off VITE_OM_CREDIT_LOOK=off: the temperature and «مظهر يومك» exactly as
+//     before (a quiet number, no control, no link, no line); the reference for the pixels.
+//   - LINK_URL: one with VITE_OM_CREDIT_CARD=off VITE_OM_CREDIT_LINK=on: the same number is the link to open-meteo.com.
 //   VITE_API_PROXY=…next… npx vite --port 5241 --strictPort
-//   VITE_OM_CREDIT_CARD=on VITE_OM_CREDIT_LOOK=on VITE_API_PROXY=…next… npx vite --port 5242 --strictPort
-//   VITE_OM_CREDIT_LINK=on VITE_API_PROXY=…next… npx vite --port 5243 --strictPort
-//   BASE_URL=http://localhost:5241 CREDIT_URL=http://localhost:5242 LINK_URL=http://localhost:5243 \
+//   VITE_OM_CREDIT_CARD=off VITE_OM_CREDIT_LOOK=off VITE_API_PROXY=…next… npx vite --port 5242 --strictPort
+//   VITE_OM_CREDIT_CARD=off VITE_OM_CREDIT_LINK=on VITE_API_PROXY=…next… npx vite --port 5243 --strictPort
+//   BASE_URL=http://localhost:5241 OFF_URL=http://localhost:5242 LINK_URL=http://localhost:5243 \
 //     npx playwright test e2e/om-credit-0072.spec.ts --project mobile
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 
-const CREDIT_URL = process.env.CREDIT_URL ?? ''
+const OFF_URL = process.env.OFF_URL ?? ''
 const LINK_URL = process.env.LINK_URL ?? ''
 const SHOTS = process.env.SHOTS ?? ''
 const AT = '2026-11-03T08:30:00+03:00'
@@ -65,9 +67,10 @@ async function tempLook(page: Page) {
   return { box, style, png }
 }
 
-test('switches off (the default build): the temperature is the quiet number it was; no control, no link, no line', async ({ page }) => {
+test('switches off: the temperature is the quiet number it was; no control, no link, no line', async ({ page }) => {
+  test.skip(!OFF_URL, 'needs OFF_URL (a server with VITE_OM_CREDIT_CARD=off VITE_OM_CREDIT_LOOK=off)')
   await setup(page)
-  await openSky(page)
+  await openSky(page, OFF_URL)
   const tp = page.locator('[data-testid=sky-temp]')
   expect(await tp.evaluate((e) => e.tagName)).toBe('SPAN')
   await expect(tp).toHaveAttribute('role', 'img')
@@ -82,27 +85,38 @@ test('switches off (the default build): the temperature is the quiet number it w
   await expect(page.locator('[data-testid=look-weather-source]')).toHaveCount(0)
 })
 
-test('D6 on: the same number to the pixel, now a button named with its source; a tap opens the weather\'s card with the link', async ({ page }) => {
-  test.skip(!CREDIT_URL, 'needs CREDIT_URL (a server with VITE_OM_CREDIT_CARD=on)')
+test('D6 by default: the same number to the pixel, now a button named with its source; a tap opens the weather\'s card with the link', async ({ page }) => {
   await setup(page)
+  let off: Awaited<ReturnType<typeof tempLook>> | null = null
+  if (OFF_URL) {
+    await openSky(page, OFF_URL)
+    off = await tempLook(page)
+  }
   await openSky(page)
-  const off = await tempLook(page)
-  await openSky(page, CREDIT_URL)
   const on = await tempLook(page)
   // no visible change: the same box, the same computed look, the same pixels
-  expect(on.box).toEqual(off.box)
-  expect(on.style).toBe(off.style)
-  expect(on.png.equals(off.png), 'the temperature looks the same with the switch on').toBe(true)
+  if (off) {
+    expect(on.box).toEqual(off.box)
+    expect(on.style).toBe(off.style)
+    expect(on.png.equals(off.png), 'the temperature looks the same as before').toBe(true)
+  }
   const tp = page.locator('[data-testid=sky-temp]')
   expect(await tp.evaluate((e) => e.tagName)).toBe('BUTTON')
   await expect(tp).toHaveAccessibleName(`الحرارة الآن ${TEMP}، بيانات الطقس من ${C.name}`)
-  // a 44 px target around the small number
+  await expect(tp).toHaveAttribute('aria-haspopup', 'dialog')
+  // a 44 × 44 px target or more around the small number, centred on it, nothing drawn
   const hit = await tp.evaluate((e) => {
     const r = e.getBoundingClientRect()
     const b = getComputedStyle(e, '::before')
-    return { h: r.height - parseFloat(b.top) - parseFloat(b.bottom) }
+    return { w: parseFloat(b.width), h: parseFloat(b.height), bw: r.width, bg: b.backgroundColor, content: b.content }
   })
   expect(hit.h).toBeGreaterThanOrEqual(44)
+  expect(hit.w).toBeGreaterThanOrEqual(44)
+  expect(hit.w).toBeGreaterThanOrEqual(hit.bw)
+  expect(hit.bg).toBe('rgba(0, 0, 0, 0)')
+  // the touch area answers a tap at its edge, 21 px above the number's middle
+  const box = (await tp.boundingBox())!
+  expect(await page.evaluate(([x, y]) => !!document.elementFromPoint(x, y)?.closest('[data-testid=sky-temp]'), [box.x + box.width / 2, box.y + box.height / 2 - 21])).toBe(true)
   await tp.click()
   const card = page.locator('[data-testid=sky-card-weather]')
   await expect(card).toBeVisible()
@@ -121,23 +135,43 @@ test('D6 on: the same number to the pixel, now a button named with its source; a
   await expect(card).toHaveCount(0)
 })
 
-test('D7 on: one quiet line under the looks, the service\'s name linked; not on «الأصلي»', async ({ page }) => {
-  test.skip(!CREDIT_URL, 'needs CREDIT_URL (a server with VITE_OM_CREDIT_LOOK=on)')
+test('D6 with the keyboard: the number takes the focus, Enter opens the card on its close button, Escape closes it and gives the focus back', async ({ page }) => {
   await setup(page)
-  await openSky(page, CREDIT_URL)
+  await openSky(page)
+  const tp = page.locator('[data-testid=sky-temp]')
+  await tp.focus()
+  await expect(tp).toBeFocused()
+  await page.keyboard.press('Enter')
+  const card = page.locator('[data-testid=sky-card-weather]')
+  await expect(card).toBeVisible()
+  await expect(card).toHaveAttribute('role', 'dialog')
+  await expect(card.locator('.sky-card-close')).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(card).toHaveCount(0)
+  await expect(tp).toBeFocused()
+  await page.keyboard.press(' ')
+  await expect(card).toBeVisible()
+  await card.locator('.sky-card-close').click()
+  await expect(card).toHaveCount(0)
+  await expect(tp).toBeFocused()
+})
+
+test('D7 by default: one quiet line under the looks, Talal\'s words, the service\'s name linked; not on «الأصلي»', async ({ page }) => {
+  await setup(page)
+  await openSky(page)
   await page.getByRole('button', { name: 'الإعدادات' }).click()
   const line = page.locator('[data-testid=look-weather-source]')
-  await expect(line).toHaveText('طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي.')
+  await expect(line).toHaveText('طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي')
   await expect(line.getByRole('link', { name: C.name })).toHaveAttribute('href', 'https://open-meteo.com/')
   if (SHOTS) await page.locator('[data-testid=home-look-settings]').screenshot({ path: path.join(SHOTS, 'd7-look-line-ar-390.png') })
   await page.locator('[data-testid=home-look-original]').click()
   await expect(line).toHaveCount(0)
 })
 
-test('the quieter option on: the same number to the pixel is the link to the source, named with it', async ({ page }) => {
-  test.skip(!LINK_URL, 'needs LINK_URL (a server with VITE_OM_CREDIT_LINK=on)')
+test('the quieter option (card off, link on): the same number to the pixel is the link to the source, named with it', async ({ page }) => {
+  test.skip(!LINK_URL || !OFF_URL, 'needs LINK_URL (VITE_OM_CREDIT_CARD=off VITE_OM_CREDIT_LINK=on) and OFF_URL')
   await setup(page)
-  await openSky(page)
+  await openSky(page, OFF_URL)
   const off = await tempLook(page)
   await openSky(page, LINK_URL)
   const on = await tempLook(page)
@@ -148,6 +182,5 @@ test('the quieter option on: the same number to the pixel is the link to the sou
   expect(await tp.evaluate((e) => e.tagName)).toBe('A')
   await expect(tp).toHaveAttribute('href', 'https://open-meteo.com/')
   await expect(tp).toHaveAccessibleName(`الحرارة الآن ${TEMP}، بيانات الطقس من ${C.name}`)
-  await expect(page.locator('[data-testid=look-weather-source]')).toHaveCount(0)
   if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'link-temp-ar-390.png'), on.png)
 })
