@@ -924,8 +924,8 @@
     "id": "Mengoreksi kompas dari utara magnetik ke utara sejati di layar kiblat",
     "ms": "Membetulkan kompas dari utara magnet ke utara sebenar di skrin kiblat",
     "tr": "Kıble ekranında pusulayı manyetik kuzeyden gerçek kuzeye düzeltir",
-    "fr": "Corrige la boussole du nord magnétique au nord vrai sur l'écran de la qibla",
-    "es": "Corrige la brújula del norte magnético al norte verdadero en la pantalla de la qibla",
+    "fr": "Correction de la boussole, du nord magnétique au nord vrai, sur l’écran de la qibla",
+    "es": "Corrección de la brújula del norte magnético al norte verdadero en la pantalla de la qibla",
     "bn": "কিবলা পর্দায় কম্পাসকে চৌম্বক উত্তর থেকে প্রকৃত উত্তরে সংশোধন",
     "hi": "क़िबला स्क्रीन पर कंपास को चुंबकीय उत्तर से वास्तविक उत्तर में सुधारना"
    },
@@ -1398,7 +1398,7 @@
     "tr": "Fotoğraf: abdestte elleri yıkamak",
     "fr": "Photo : le lavage des mains dans les ablutions",
     "es": "Foto: lavarse las manos en la ablución",
-    "bn": "ছবি: ওযুতে দুই হাতের কব্জি পর্যন্ত ধোয়া",
+    "bn": "ছবি: অজুতে দুই হাতের কব্জি পর্যন্ত ধোয়া",
     "hi": "तस्वीर: वुज़ू में हाथ धोना"
    },
    "take": {
@@ -1410,7 +1410,7 @@
     "tr": "Abdest dersinde «Elleri yıkamak» adımının altında gerçek bir fotoğraf, ellere kırpılmış",
     "fr": "Une vraie photo sous l’étape «Le lavage des mains» de la leçon des ablutions, recadrée sur les mains",
     "es": "Una foto real bajo el paso «Lavarse las manos» de la lección de la ablución, recortada a las manos",
-    "bn": "ওযুর পাঠে «হাত ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, হাত পর্যন্ত কাটা",
+    "bn": "অজুর পাঠে «হাত ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, হাত পর্যন্ত কাটা",
     "hi": "वुज़ू के पाठ में «हाथ धोना» क़दम के नीचे एक असली तस्वीर, हाथों तक काटी हुई"
    },
    "prepared": {
@@ -1470,7 +1470,7 @@
     "tr": "Fotoğraf: abdestte yüzü yıkamak",
     "fr": "Photo : le lavage du visage dans les ablutions",
     "es": "Foto: lavarse la cara en la ablución",
-    "bn": "ছবি: ওযুতে মুখ ধোয়া",
+    "bn": "ছবি: অজুতে মুখ ধোয়া",
     "hi": "तस्वीर: वुज़ू में चेहरा धोना"
    },
    "take": {
@@ -1482,7 +1482,7 @@
     "tr": "Abdest dersinde «Yüzü yıkamak» adımının altında gerçek bir fotoğraf, abdest alan kişiye kırpılmış",
     "fr": "Une vraie photo sous l’étape «Le lavage du visage» de la leçon des ablutions, recadrée sur l’homme qui se lave",
     "es": "Una foto real bajo el paso «Lavarse la cara» de la lección de la ablución, recortada al hombre que se lava",
-    "bn": "ওযুর পাঠে «মুখ ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, ওযুকারী পর্যন্ত কাটা",
+    "bn": "অজুর পাঠে «মুখ ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, অজুকারী পর্যন্ত কাটা",
     "hi": "वुज़ू के पाठ में «चेहरा धोना» क़दम के नीचे एक असली तस्वीर, वुज़ू करने वाले तक काटी हुई"
    },
    "prepared": {
@@ -1542,7 +1542,7 @@
     "tr": "Fotoğraf: abdestte ayakları yıkamak",
     "fr": "Photo : le lavage des pieds dans les ablutions",
     "es": "Foto: lavarse los pies en la ablución",
-    "bn": "ছবি: ওযুতে পা ধোয়া",
+    "bn": "ছবি: অজুতে পা ধোয়া",
     "hi": "तस्वीर: वुज़ू में पैर धोना"
    },
    "take": {
@@ -1554,7 +1554,7 @@
     "tr": "Abdest dersinde «Ayakları topuklarla birlikte yıkamak» adımının altında gerçek bir fotoğraf, ellere ve ayaklara kırpılmış",
     "fr": "Une vraie photo sous l’étape «Le lavage des pieds jusqu’aux chevilles» de la leçon des ablutions, recadrée sur les mains et les pieds",
     "es": "Una foto real bajo el paso «Lavarse los pies hasta los tobillos» de la lección de la ablución, recortada a las manos y los pies",
-    "bn": "ওযুর পাঠে «টাখনু পর্যন্ত পা ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, হাত ও পা পর্যন্ত কাটা",
+    "bn": "অজুর পাঠে «টাখনু পর্যন্ত পা ধোয়া» ধাপের নিচে একটি বাস্তব ছবি, হাত ও পা পর্যন্ত কাটা",
     "hi": "वुज़ू के पाठ में «टख़नों तक पैर धोना» क़दम के नीचे एक असली तस्वीर, हाथों और पैरों तक काटी हुई"
    },
    "prepared": {
@@ -1626,7 +1626,7 @@
     "tr": "Namaz dersinde «Secde» adımlarının altında gerçek bir fotoğraf, secde edene kırpılmış",
     "fr": "Une vraie photo sous les étapes «La prosternation» de la leçon de la prière, recadrée sur l’homme prosterné",
     "es": "Una foto real bajo los pasos «La postración» de la lección de la oración, recortada al hombre postrado",
-    "bn": "নামাযের পাঠে «সিজদা» ধাপের নিচে একটি বাস্তব ছবি, সিজদাকারী পর্যন্ত কাটা",
+    "bn": "নামাজের পাঠে «সিজদা» ধাপের নিচে একটি বাস্তব ছবি, সিজদাকারী পর্যন্ত কাটা",
     "hi": "नमाज़ के पाठ में «सज्दा» क़दमों के नीचे एक असली तस्वीर, सज्दा करने वाले तक काटी हुई"
    },
    "prepared": {

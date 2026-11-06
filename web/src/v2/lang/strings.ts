@@ -290,7 +290,7 @@ const fr: LangStrings = {
   requestSent: 'Votre demande est arrivée, merci',
   requestLimited: 'Les demandes du jour ont atteint leur limite. Vous pourrez la demander demain.',
   requestFailed: 'La demande n’est pas arrivée. Veuillez réessayer.',
-  requestLetters: 'Écrivez le nom de la langue en lettres seulement, de 2 à 40.',
+  requestLetters: 'Écrivez le nom de la langue en lettres seulement, de 2 à 40 lettres.',
   untilThen: 'En attendant',
 }
 
@@ -326,7 +326,7 @@ const es: LangStrings = {
   requestSent: 'Tu solicitud ha llegado, gracias',
   requestLimited: 'Las solicitudes de hoy llegaron a su límite. Puedes solicitarlo mañana.',
   requestFailed: 'La solicitud no llegó. Inténtalo de nuevo.',
-  requestLetters: 'Escribe el nombre del idioma solo con letras, de 2 a 40.',
+  requestLetters: 'Escribe el nombre del idioma solo con letras, de 2 a 40 letras.',
   untilThen: 'Mientras tanto',
 }
 
@@ -356,7 +356,7 @@ const bn: LangStrings = {
   searchHint: 'আপনার ভাষার নাম যেভাবে জানেন লিখুন: {en}, «عربي» বা {code}। বানান ভুল হলেও চলবে: «ইংরেজী» ইংরেজি খুঁজে দেবে, আর «{farsi}» ফারসি।',
   notFoundTitle: '«{q}» এখনও আমাদের ভাষাগুলোর মধ্যে নেই',
   notAmong: '«{q}» এগুলোর মধ্যে না থাকলে অনুরোধ করুন।',
-  notFoundBody: 'কোনো ভাষায় কুরআনের অর্থ ও হাদিসের অনুমোদিত অনুবাদ পাওয়া গেলে আমরা সেই ভাষা যোগ করি। অনুরোধ করুন, যাতে আমরা জানি কতজনের এটি দরকার।',
+  notFoundBody: 'কোনো ভাষায় কুরআনের অর্থ ও হাদীসের অনুমোদিত অনুবাদ পাওয়া গেলে আমরা সেই ভাষা যোগ করি। অনুরোধ করুন, যাতে আমরা জানি কতজনের এটি দরকার।',
   request: 'এই ভাষার অনুরোধ করুন',
   requestPrivacy: 'অনুরোধ শুধু গোনা হয়: কোনো নাম, ইমেইল বা আপনার সম্পর্কে কোনো তথ্য নেই।',
   requestSent: 'আপনার অনুরোধ পৌঁছেছে, ধন্যবাদ',

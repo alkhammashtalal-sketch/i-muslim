@@ -408,7 +408,7 @@ const fr: SourcesStrings = {
 
 const es: SourcesStrings = {
   title: 'Fuentes y agradecimientos',
-  intro: 'Cada texto religioso de «Muslim» se toma de su fuente tal cual, sin cambios. Estas son nuestras fuentes, lo que tomamos de cada una y su versión. Toque cualquier fuente para saber quién la preparó y la publicó, y abrirla en su sitio.',
+  intro: 'Cada texto religioso de «Muslim» se toma de su fuente tal cual, sin cambios. Estas son nuestras fuentes, lo que tomamos de cada una y su versión. Toca cualquier fuente para saber quién la preparó y la publicó, y abrirla en su sitio.',
   aboutOf: 'Sobre la fuente: {name}',
   followTitle: 'Seguimos sus versiones',
   followBody: 'Cada mes comprobamos si ha salido una versión nueva; la revisamos y luego la incorporamos.',

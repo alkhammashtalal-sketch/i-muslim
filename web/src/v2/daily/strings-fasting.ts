@@ -292,12 +292,12 @@ const tr: FastStrings = {
 const fr: FastStrings = {
   legend: { recommended: 'Recommandé', not: 'Pas de jeûne', single: 'Pas seul' },
   status: {
-    rec: 'le jeûner est recommandé',
+    rec: 'jeûner ce jour est recommandé',
     recSix: 'jeûner six de ses jours est recommandé',
     recMore: 'jeûner beaucoup en ce mois est recommandé',
     not: 'ce n’est pas un jour de jeûne',
     notHabit: 'ce n’est pas un jour de jeûne, sauf pour qui y rencontre son jeûne habituel',
-    single: 'le jeûner seul est déconseillé, sauf avec un jour avant ou après',
+    single: 'jeûner ce jour seul est déconseillé, sauf avec un jour avant ou après',
   },
   names: {
     mon: 'lundi',
@@ -403,7 +403,7 @@ const bn: FastStrings = {
   heads: { before_ramadan: 'রমজানের এক বা দুই দিন আগে', doubt: 'সন্দেহের দিন', friday: 'জুমার দিন', sighting: 'চাঁদ দেখা' },
   tomorrow: 'আগামীকাল {day}: {status}',
   sighting: 'ক্যালেন্ডার অনুযায়ী; চাঁদ দেখার ঘোষণাই গ্রহণযোগ্য',
-  readWhole: 'পুরো হাদিস পড়ুন',
+  readWhole: 'পুরো হাদীস পড়ুন',
   opens: 'এর দলিল খোলে',
   noticeTitle: 'রোজার ক্যালেন্ডার',
   join: '{line}: {status}',
