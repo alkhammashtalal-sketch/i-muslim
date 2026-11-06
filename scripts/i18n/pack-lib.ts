@@ -102,6 +102,11 @@ const NAMES_KEPT = [
   'NeinaaQari',
   'Sherzaad1',
   'Hudhayfah Ammar',
+  // the lessons' photos (add-on 0072-add156 §3), credited as their pages give them
+  'Pharouqenr',
+  'Nahedismaeil2',
+  'Wolfgang Sauber',
+  'Muhamad Izzul Fiqih',
   'Copyrighted free use',
   'CC BY-SA 3.0',
   'CC BY-SA 2.0',
