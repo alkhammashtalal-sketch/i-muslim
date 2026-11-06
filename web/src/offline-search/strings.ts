@@ -61,7 +61,7 @@ export const OFFLINE_SEARCH: Record<Lang, OfflineSearchStrings> = {
     open: 'Buka',
   },
   tr: {
-    line: 'Bağlantı yok: bunlar Mushaf’ta ve zikirlerde kelime aramasının sonuçlarıdır, bir cevap değildir. Bağlantı gelince yeniden sorun.',
+    line: 'Bağlantı yok: bunlar Mushaf’ta ve zikirlerde kelime aramasının sonuçlarıdır, bir cevap değildir. Bağlantı geri gelince yeniden sorun.',
     retry: 'Yeniden sor',
     places: 'Sorunuzda geçenler',
     results: 'Kelime araması sonuçları',

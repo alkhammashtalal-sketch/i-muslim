@@ -79,7 +79,7 @@ const TERMS: Record<string, string> = {
   en: 'Keep Islamic terms in their usual English transliteration with a short meaning the first time (salah, zakah, tawhid, wudu, tayammum, hajj).',
   fr: 'Keep Islamic terms in their usual French transliteration with a short meaning the first time (salat, zakat, tawhid, ablutions (wudu), tayammum, hajj).',
   es: 'Keep Islamic terms in their usual Spanish transliteration with a short meaning the first time (salat, zakat, tawhid, ablución (wudu), tayammum, hajj).',
-  id: 'Use the usual Indonesian Islamic terms: shalat, zakat, tauhid, wudhu, tayamum, puasa, haji.',
+  id: 'Use the usual Indonesian Islamic terms: salat, zakat, tauhid, wudu, tayamum, puasa, haji.',
   ms: 'Use the usual Malay Islamic terms: solat, zakat, tauhid, wuduk, tayamum, puasa, haji.',
   tr: 'Use the usual Turkish Islamic terms: namaz, abdest, gusül, teyemmüm, oruç, zekât, hac, tevhid.',
   ur: 'Write in Urdu script only, never in Latin letters; use the usual Urdu terms: نماز، زکوٰۃ، توحید، وضو، تیمم، روزہ، حج.',

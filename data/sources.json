@@ -17,7 +17,7 @@
    "take": {
     "ar": "نص المصحف، والتفسير الميسر، وتفسير السعدي، وترجمة Sahih International، ومعاني القرآن بالبنغالية والملايوية",
     "en": "The Mushaf text, al-Tafsir al-Muyassar, Tafsir al-Saadi, the Sahih International translation, and the meanings in Bengali and Malay",
-    "ur": "مصحف کا متن، التفسیر المیسر، تفسیر السعدی، Sahih International کا ترجمہ، اور بنگالی اور مالے میں قرآن کے معانی",
+    "ur": "مصحف کا متن، التفسیر المیسر، تفسیر السعدی، Sahih International کا ترجمہ، اور بنگالی اور ملائی میں قرآن کے معانی",
     "id": "Teks mushaf, al-Tafsir al-Muyassar, Tafsir as-Sa'di, terjemahan Sahih International, serta makna Al-Qur'an dalam bahasa Bengali dan Melayu",
     "ms": "Teks mushaf, al-Tafsir al-Muyassar, Tafsir as-Sa'di, terjemahan Sahih International, serta makna al-Quran dalam bahasa Bengali dan Melayu",
     "tr": "Mushaf metni, et-Tefsîru'l-Muyesser, Sa'dî tefsiri, Sahih International tercümesi ve Bengalce ile Malayca meâller",
@@ -26,7 +26,7 @@
     "bn": "মুসহাফের পাঠ, আত-তাফসীর আল-মুয়াসসার, তাফসীর আস-সা'দী, Sahih International অনুবাদ, এবং বাংলা ও মালয় ভাষায় কুরআনের অর্থ",
     "hi": "मुसहफ़ का पाठ, अत-तफ़सीर अल-मुयस्सर, तफ़सीर अस-सादी, Sahih International अनुवाद, और बंगाली व मलय में क़ुरआन के अर्थ"
    },
-   "published": { "ar": "جامعة الملك سعود، مشروع آيات", "en": "King Saud University, the Ayat project", "ur": "کنگ سعود یونیورسٹی، آیات پروجیکٹ", "id": "Universitas King Saud, proyek Ayat", "ms": "Universiti King Saud, projek Ayat", "tr": "Kral Suud Üniversitesi, Ayat projesi", "fr": "Université du Roi Saoud, projet Ayat", "es": "Universidad Rey Saúd, proyecto Ayat", "bn": "কিং সৌদ বিশ্ববিদ্যালয়, আয়াত প্রকল্প", "hi": "किंग सऊद विश्वविद्यालय, आयात परियोजना" },
+   "published": { "ar": "جامعة الملك سعود، مشروع آيات", "en": "King Saud University, the Ayat project", "ur": "کنگ سعود یونیورسٹی، آیات منصوبہ", "id": "Universitas King Saud, proyek Ayat", "ms": "Universiti King Saud, projek Ayat", "tr": "Kral Suud Üniversitesi, Ayat projesi", "fr": "Université du Roi Saoud, projet Ayat", "es": "Universidad Rey Saúd, proyecto Ayat", "bn": "কিং সৌদ বিশ্ববিদ্যালয়, আয়াত প্রকল্প", "hi": "किंग सऊद विश्वविद्यालय, आयात परियोजना" },
    "terms": {
     "ar": "لم نجد في الموقع نص ترخيص، فنعرض كل نص برقمه ورابطه، ولا ننشره كاملًا.",
     "en": "We found no licence text on the site, so we show each text with its number and link, and never republish it in full.",
@@ -96,7 +96,7 @@
    "terms": {
     "ar": "من واجهتهم البرمجية عبر خادمنا وحده؛ الصوت والتوقيت لا يُحفظان عندنا فوق أسبوع، والتنزيل عبر مزامنتهم وحدها. وخطوط صفحات المصحف تُنزَّل من روابطهم الموثقة بطلبك، وتُحفظ داخل التطبيق وحده بذكرهم.",
     "en": "From their API through our server only; audio and timings are never kept over a week, and downloads go through their Content Sync only. The mushaf page fonts download from their documented links at your request, and are kept only inside the app, with their credit.",
-    "ur": "ان کے نظام سے صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، اور ڈاؤن لوڈ صرف ان کی ہم آہنگی سے۔ مصحف کے صفحات کے خطوط آپ کی درخواست پر ان کے دستاویزی روابط سے ڈاؤن لوڈ ہوتے ہیں، اور صرف ایپ کے اندر ان کے ذکر کے ساتھ رہتے ہیں۔",
+    "ur": "ان کے اے پی آئی سے، صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، اور ڈاؤن لوڈ صرف ان کی ہم آہنگی کے ذریعے۔ مصحف کے صفحات کے خطوط آپ کی درخواست پر ان کے دستاویزی روابط سے ڈاؤن لوڈ ہوتے ہیں، اور ان کے ذکر کے ساتھ صرف ایپ کے اندر محفوظ رہتے ہیں۔",
     "id": "Dari API mereka melalui server kami saja; audio dan waktu ayat tidak disimpan lebih dari seminggu, dan unduhan hanya melalui Content Sync mereka. Fon halaman mushaf diunduh dari tautan resmi mereka atas permintaan Anda, dan disimpan hanya di dalam aplikasi dengan menyebut mereka.",
     "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, dan muat turun hanya melalui Content Sync mereka. Fon halaman mushaf dimuat turun daripada pautan rasmi mereka atas permintaan anda, dan disimpan hanya dalam aplikasi dengan menyebut mereka.",
     "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır. Mushaf sayfa yazı tipleri isteğiniz üzerine belgelenmiş bağlantılarından indirilir ve onlar anılarak yalnızca uygulamanın içinde tutulur.",
@@ -202,7 +202,7 @@
    "terms": {
     "ar": "إذن الأسئلة الشائعة في المكتبة بالاستعمال، ومنه التجاري، مع ذكر المصدر لكل مورد. وفي تبويب رخصة المورد أنه لا معلومات حقوق لديهم عنه. وفي صفحة الشكر عندهم أن بيانات الصرف القرآني الأصلية من إعداد صاحب «المدوّنة القرآنية العربية»، فشروط المدوّنة تسري أيضًا: رخصة جنو العمومية، الإصدار الثالث، ونصها في موقع المدوّنة؛ ويُذكر مصدرها بوضوح مع رابط إلى موقعها؛ ولا يُغيَّر ملفها؛ ويُذكر إشعار حقوقها في كل عمل مشتق منه. ونص المجمع لا يتغير منه حرف",
     "en": "QUL's FAQ permits use, commercial use included, with each resource credited. The resource's licence tab says they have no copyright information for it. QUL's credits page says the original digitized Quran morphology data was prepared by the author of the Quranic Arabic Corpus, so the Corpus's terms apply too: the GNU General Public License, version 3, its text on the Corpus's site; its source clearly indicated, with a link to its site; its file not changed; its copyright notice reproduced in any work derived from it. Not a letter of the Complex's text changes",
-    "ur": "کتب خانے کے عام سوالات میں استعمال کی اجازت، تجارتی سمیت، ہر مورد کے حوالے کے ساتھ۔ مورد کے لائسنس کے صفحے پر لکھا ہے کہ ان کے پاس اس کے حقوق کی معلومات نہیں۔ ان کے اعتراف کے صفحے کے مطابق اصل قرآنی صرفی ڈیٹا «قرآنی عربی کارپس» کے مرتب نے تیار کیا، اس لیے کارپس کی شرائط بھی لاگو ہیں: گنو جنرل پبلک لائسنس، تیسرا ورژن، جس کا متن کارپس کی ویب سائٹ پر ہے؛ مصدر کا واضح ذکر اور اس کی ویب سائٹ کا لنک؛ اس کی فائل نہیں بدلی جاتی؛ اس سے ماخوذ ہر کام میں اس کا حقوق کا نوٹس۔ مجمع کے متن کا کوئی حرف نہیں بدلتا",
+    "ur": "کتب خانے کے عام سوالات میں استعمال کی اجازت، تجارتی سمیت، ہر مورد کے حوالے کے ساتھ۔ مورد کے لائسنس کے صفحے پر لکھا ہے کہ ان کے پاس اس کے حقوق کی معلومات نہیں۔ ان کے اعتراف کے صفحے کے مطابق اصل قرآنی صرفی ڈیٹا «قرآنی عربی کارپس» کے مرتب نے تیار کیا، اس لیے کارپس کی شرائط بھی لاگو ہیں: گنو جنرل پبلک لائسنس، تیسرا ورژن، جس کا متن کارپس کی ویب سائٹ پر ہے؛ ماخذ کا واضح ذکر اور اس کی ویب سائٹ کا لنک؛ اس کی فائل نہیں بدلی جاتی؛ اس سے ماخوذ ہر کام میں اس کا حقوق کا نوٹس۔ مجمع کے متن کا کوئی حرف نہیں بدلتا",
     "id": "FAQ QUL mengizinkan penggunaan, termasuk komersial, dengan menyebut sumber tiap sumber daya. Tab lisensi sumber daya ini menyatakan mereka tidak punya informasi hak cipta untuknya. Halaman kredit QUL menyebut data morfologi Al-Qur'an digital aslinya disiapkan oleh penyusun Quranic Arabic Corpus, maka syarat Corpus juga berlaku: GNU General Public License versi 3, teksnya di situs Corpus; sumbernya disebut jelas dengan tautan ke situsnya; berkasnya tidak diubah; pemberitahuan hak ciptanya dicantumkan dalam setiap karya turunannya. Tidak satu huruf pun teks Kompleks berubah",
     "ms": "Soalan lazim QUL membenarkan penggunaan, termasuk komersial, dengan menyebut sumber setiap sumber. Tab lesen sumber ini menyatakan mereka tiada maklumat hak cipta untuknya. Halaman penghargaan QUL menyatakan data morfologi al-Quran digital asal disediakan oleh penyusun Quranic Arabic Corpus, maka syarat Corpus turut terpakai: GNU General Public License versi 3, teksnya di laman Corpus; sumbernya disebut dengan jelas berserta pautan ke lamannya; failnya tidak diubah; notis hak ciptanya disertakan dalam setiap karya terbitan daripadanya. Tiada satu huruf pun teks Kompleks berubah",
     "tr": "QUL'ün SSS sayfası, her kaynak belirtilmek kaydıyla, ticari dahil kullanıma izin verir. Kaynağın lisans sekmesi, onun için telif bilgileri olmadığını söyler. QUL'ün teşekkür sayfasına göre özgün dijital Kur'an morfoloji verisini Quranic Arabic Corpus'un hazırlayıcısı hazırlamıştır; bu yüzden Corpus'un şartları da geçerlidir: GNU Genel Kamu Lisansı, 3. sürüm, metni Corpus'un sitesinde; kaynağı açıkça belirtilir ve sitesine bağlantı verilir; dosyası değiştirilmez; telif bildirimi ondan türetilen her çalışmada yer alır. Kompleksin metninden tek harf değişmez",
@@ -238,7 +238,7 @@
    "by": {
     "ar": "جامعة ليدز",
     "en": "University of Leeds",
-    "ur": "جامعہ لیڈز",
+    "ur": "لیڈز یونیورسٹی",
     "id": "Universitas Leeds",
     "ms": "Universiti Leeds",
     "tr": "Leeds Üniversitesi",
@@ -262,7 +262,7 @@
    "terms": {
     "ar": "رخصة جنو العمومية مع شروط استعمال المدوّنة: تُستعمل في أي موقع أو تطبيق مع ذكر مصدرها بوضوح ورابط إلى موقعها، ولا يُغيَّر ملفها، ويُذكر إشعار حقوقها في كل عمل مشتق منه",
     "en": "The GNU General Public License with the Corpus's terms of use: it may be used in any website or application with its source clearly indicated and a link to its site; its file is not changed; its copyright notice is reproduced in any work derived from it",
-    "ur": "گنو جنرل پبلک لائسنس، کارپس کی شرائطِ استعمال کے ساتھ: کسی بھی ویب سائٹ یا ایپ میں استعمال، مصدر کے واضح ذکر اور اس کی ویب سائٹ کے لنک کے ساتھ؛ اس کی فائل نہیں بدلی جاتی؛ اس سے ماخوذ ہر کام میں اس کا حقوق کا نوٹس شامل ہوتا ہے",
+    "ur": "گنو جنرل پبلک لائسنس، کارپس کی شرائطِ استعمال کے ساتھ: کسی بھی ویب سائٹ یا ایپ میں استعمال، ماخذ کے واضح ذکر اور اس کی ویب سائٹ کے لنک کے ساتھ؛ اس کی فائل نہیں بدلی جاتی؛ اس سے ماخوذ ہر کام میں اس کا حقوق کا نوٹس شامل ہوتا ہے",
     "id": "GNU General Public License dengan syarat penggunaan Corpus: boleh dipakai di situs atau aplikasi apa pun dengan sumbernya disebut jelas dan tautan ke situsnya; berkasnya tidak diubah; pemberitahuan hak ciptanya dicantumkan dalam setiap karya turunannya",
     "ms": "GNU General Public License dengan syarat penggunaan Corpus: boleh digunakan di mana-mana laman atau aplikasi dengan sumbernya disebut dengan jelas dan pautan ke lamannya; failnya tidak diubah; notis hak ciptanya disertakan dalam setiap karya terbitan daripadanya",
     "tr": "GNU Genel Kamu Lisansı ve Corpus'un kullanım şartları: kaynağı açıkça belirtilip sitesine bağlantı verilerek her site veya uygulamada kullanılabilir; dosyası değiştirilmez; telif bildirimi ondan türetilen her çalışmada yer alır",
@@ -365,9 +365,9 @@
     "ar": "نص الحديث ودرجته ومخرّجه، وشرحه وفوائده، وترجماتها",
     "en": "The hadith text, its grade and who recorded it, its explanation and benefits, and their translations",
     "ur": "حدیث کا متن، اس کا درجہ اور تخریج، اس کی شرح اور فوائد، اور ان کے تراجم",
-    "id": "Teks hadis, derajat dan perawinya, penjelasan dan faedahnya, serta terjemahannya",
-    "ms": "Teks hadis, darjat dan perawinya, huraian dan faedahnya, serta terjemahannya",
-    "tr": "Hadis metni, derecesi ve kaynağı, şerhi ve faydaları ile bunların tercümeleri",
+    "id": "Teks hadis, derajat dan takhrijnya, penjelasan dan faedahnya, serta terjemahannya",
+    "ms": "Teks hadis, darjat dan takhrijnya, huraian dan faedahnya, serta terjemahannya",
+    "tr": "Hadis metni, derecesi ve tahrici, şerhi ve faydaları ile bunların tercümeleri",
     "fr": "Le texte du hadith, son degré et qui l'a rapporté, son explication et ses enseignements, et leurs traductions",
     "es": "El texto del hadiz, su grado y quién lo recogió, su explicación y beneficios, y sus traducciones",
     "bn": "হাদীসের মূল পাঠ, এর মান ও বর্ণনাসূত্র, ব্যাখ্যা ও শিক্ষা, এবং সেগুলোর অনুবাদ",
@@ -1073,10 +1073,10 @@
    "take": {
     "ar": "صورة درب التبانة («Deep Star Maps 2020») ونسيج القمر («CGI Moon Kit») في «مظهر يومك»",
     "en": "The Milky Way («Deep Star Maps 2020») and the Moon’s map («CGI Moon Kit») in «Your day’s look»",
-    "ur": "«آپ کے دن کی شکل» میں کہکشاں کی تصویر اور چاند کا نقشہ",
-    "id": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Tampilan hari Anda»",
-    "ms": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Rupa hari anda»",
-    "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay haritası («CGI Moon Kit»)",
+    "ur": "«آپ کے دن کی شکل» میں کہکشاں کی تصویر («Deep Star Maps 2020») اور چاند کی سطح («CGI Moon Kit»)",
+    "id": "Bima Sakti («Deep Star Maps 2020») dan tekstur Bulan («CGI Moon Kit») dalam «Tampilan hari Anda»",
+    "ms": "Bima Sakti («Deep Star Maps 2020») dan tekstur Bulan («CGI Moon Kit») dalam «Rupa hari anda»",
+    "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay dokusu («CGI Moon Kit»)",
     "fr": "La Voie lactée («Deep Star Maps 2020») et la carte de la Lune («CGI Moon Kit») dans «L’aspect de votre journée»",
     "es": "La Vía Láctea («Deep Star Maps 2020») y el mapa de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
     "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ ও চাঁদের মানচিত্র",

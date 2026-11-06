@@ -10,7 +10,7 @@
     <string name="widget_ayah_name">Günün ayeti</string>
     <string name="widget_ayah_desc">Günün ayeti ve kaynağı</string>
     <string name="widget_hadith_name">Günün hadisi</string>
-    <string name="widget_hadith_desc">Günün hadisi, derecesi ve kaynağıyla</string>
+    <string name="widget_hadith_desc">Günün hadisi, derecesi ve tahriciyle</string>
     <string name="widget_tasbih_name">Tesbih</string>
     <string name="widget_tasbih_desc">Widget üzerinden say</string>
     <string name="widget_adhkar_name">Vaktin zikirleri</string>

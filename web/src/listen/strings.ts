@@ -48,7 +48,7 @@ export const LISTEN: Record<Lang, S> = {
     listenName: 'سنیں',
     ariaRecite: 'قاری کی آواز میں آیت سنیں',
     ariaSpeak: 'یہ متن آلے کی آواز میں سنیں',
-    installVoice: 'سیٹنگز سے {lang} کی آواز انسٹال کریں',
+    installVoice: 'ترتیبات سے {lang} کی آواز انسٹال کریں',
   },
   id: {
     listen: 'Dengarkan',
