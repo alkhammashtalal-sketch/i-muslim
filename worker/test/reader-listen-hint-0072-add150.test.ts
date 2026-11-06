@@ -1,0 +1,67 @@
+// The screen reader in the reader (add-on 0072-add150 §3): the guidance toward «استمع» in the ten languages, its wiring
+// in the three places a reader opens, and every view's ayah end saying its number and sura while the Quran's words stay
+// hidden from the machine voice (CLAUDE.md §11). The pages themselves: web/e2e/reader-listen-hint-0072-add150.spec.ts.
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+
+const ROOT = path.resolve(__dirname, '../..')
+const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
+const { WORD } = await import('../../web/src/quran/word-strings')
+const { RECITATION } = await import('../../web/src/quran/recitation-strings')
+const { MUSHAF } = await import('../../web/src/quran/mushaf/strings')
+const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? `{${k}}`)
+
+describe('the strings', () => {
+  it('Arabic and English as written for the app (the Arabic is Talal\'s proposal)', () => {
+    expect(fill(WORD.ar.listenHint, { listen: RECITATION.ar.listen })).toBe('لسماع التلاوة بصوت قارئ، استعمل زر «استمع».')
+    expect(fill(WORD.en.listenHint, { listen: RECITATION.en.listen })).toBe('To hear the recitation in a reciter’s voice, use the «Listen» button.')
+    expect(fill(WORD.ar.ayahName, { n: '٣', name: 'الفاتحة' })).toBe('آية ٣ من سورة الفاتحة')
+  })
+  it('ten languages: each names the button by its own label, with the number and sura in the ayah\'s name; calm, no «!»', () => {
+    for (const l of LANGS) {
+      expect(WORD[l].listenHint.match(/\{\w+\}/g), l).toEqual(['{listen}'])
+      expect(WORD[l].ayahName.match(/\{\w+\}/g)?.sort(), l).toEqual(['{name}', '{n}'])
+      expect(WORD[l].listenHint, l).not.toMatch(/!/)
+      // the label it names is the one on the button in both places a reader listens
+      expect(RECITATION[l].listen, l).toBeTruthy()
+      expect(MUSHAF[l].listen, l).toBe(RECITATION[l].listen)
+    }
+  })
+  it('no Latin letter inside the Arabic or the Urdu (CLAUDE.md §8)', () => {
+    for (const l of ['ar', 'ur'] as const) for (const k of ['listenHint', 'ayahName'] as const) expect(/[A-Za-z]/.test(WORD[l][k].replace(/\{\w+\}/g, '')), `${l}.${k}`).toBe(false)
+  })
+})
+
+describe('the wiring', () => {
+  it('«بلا صفحات»: the hint inside the listening bar, first, screen readers only, naming its own button', () => {
+    const src = read('web/src/quran/Listen.tsx')
+    expect(src).toMatch(/<div className="listen listen-bar">[\s\S]*?<p className="sr-only" data-testid="listen-hint">\n\s+\{fmt\(WORD\[lang\]\.listenHint, \{ listen: t\.listen \}\)\}\n\s+<\/p>\n\s+<Buttons r=\{r\} label=\{t\.listen\} \/>/)
+  })
+  it('the pages of a print: the hint first in the reader, and «أظهر أدوات المصحف» while the tools are hidden', () => {
+    const src = read('web/src/quran/mushaf/MushafReader.tsx')
+    expect(src).toContain('<p className="sr-only" data-testid="listen-hint">\n        {fmt(WORD[lang].listenHint, { listen: s.listen })}')
+    expect(src).toMatch(/\{!bars && \(\n\s+<button type="button" className="sr-only mr-sr-tools"[\s\S]*?setBars\(true\)[\s\S]*?\{s\.showTools\}/)
+    // the Listen tool is the first of the tools, so the focus lands on it
+    expect(src).toMatch(/<div className="mr-tools">\n\s+<Tool label=\{rec\.status === 'playing' \? s\.pause : s\.listen\}/)
+  })
+  it('every view: the words hidden from the machine voice, the ayah end named with its number and sura', () => {
+    const sv = read('web/src/quran/SuraView.tsx')
+    // QCF glyphs in «بلا صفحات»: the words aria-hidden, the end with the sura
+    expect(sv).toMatch(/className=\{`qcf-word \$\{cls\}`\}[^>]*aria-hidden="true"/)
+    expect(sv).toContain('<AyahNumber aya={w.a} sura={suraLabel} />')
+    expect(sv).toContain('<QcfLines sura={sura} suraLabel={suraLabel}')
+    // another riwaya: hidden words, a named marker with nothing to open
+    expect(sv).toMatch(/<AyahEnd text=\{ayahText\(a\)\} hidden>\n\s+<span role="img" aria-label=\{fmt\(WORD\[lang\]\.ayahName, \{ n: num\(a\.aya\), name: suraLabel \?\? '' \}\)\}/)
+    // no AyahNumber left without its sura, and no AyahEnd of the reader's views that reads the words
+    expect(sv).not.toMatch(/<AyahNumber aya=\{[^}]+\} \/>/)
+    expect(sv.match(/<AyahEnd text=\{[^}]+\}>/g) ?? []).toEqual([])
+    // the prints and the Indo-Pak pages: the ends with the sura's name, the words hidden (unchanged)
+    for (const f of ['web/src/quran/mushaf/MushafPage.tsx', 'web/src/quran/mushaf/IndopakPage.tsx']) {
+      const s = read(f)
+      expect(s, f).toContain("fmt(WORD[lang].ayahLabel, { n: num(aya), name: props.suraName(sura).replace(/^سورة /, '') })")
+      expect(s, f).toContain('aria-label={ayahLabel(')
+    }
+  })
+})

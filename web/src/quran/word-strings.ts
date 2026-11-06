@@ -34,6 +34,12 @@ export type WordStrings = {
   switchLabel: string
   switchHint: string
   keyTitle: string
+  /** An ayah's end where a tap opens nothing (another riwaya's text, add-on 0072-add150 §3): its number and its sura. */
+  ayahName: string
+  /** A line only screen readers read, at the start of the reader (add-on 0072-add150 §3): the Quran's words are not
+   *  read by the machine voice (CLAUDE.md §11), and the human recitation is under «استمع»: {listen} is that button's
+   *  own name in the view. */
+  listenHint: string
 }
 
 const ar: WordStrings = {
@@ -59,6 +65,8 @@ const ar: WordStrings = {
   switchLabel: 'التجويد الملوّن',
   switchHint: 'يلوّن «صفحة» بمصحف حفص، والآية في ورقتها، بأحكام التجويد. والقراءة بلا ألوان ما دام مطفأً.',
   keyTitle: 'مفتاح الألوان',
+  ayahName: 'آية {n} من سورة {name}',
+  listenHint: 'لسماع التلاوة بصوت قارئ، استعمل زر «{listen}».',
 }
 
 const en: WordStrings = {
@@ -84,6 +92,8 @@ const en: WordStrings = {
   switchLabel: 'Coloured tajweed',
   switchHint: 'Colours «Page» in the Hafs mushaf, and the ayah in its sheet, by the rules of tajweed. Reading has no colours while it is off.',
   keyTitle: 'Colour key',
+  ayahName: 'Ayah {n} of {name}',
+  listenHint: 'To hear the recitation in a reciter’s voice, use the «{listen}» button.',
 }
 
 const ur: WordStrings = {
@@ -109,6 +119,8 @@ const ur: WordStrings = {
   switchLabel: 'رنگین تجوید',
   switchHint: 'مصحفِ حفص میں «صفحہ» اور شیٹ میں آیت کو تجوید کے احکام سے رنگتا ہے۔ بند ہو تو تلاوت بغیر رنگوں کے ہے۔',
   keyTitle: 'رنگوں کی کلید',
+  ayahName: '{name} کی آیت {n}',
+  listenHint: 'قاری کی آواز میں تلاوت سننے کے لیے «{listen}» کا بٹن استعمال کریں۔',
 }
 
 const id: WordStrings = {
@@ -134,6 +146,8 @@ const id: WordStrings = {
   switchLabel: 'Tajwid berwarna',
   switchHint: 'Mewarnai «Halaman» pada mushaf Hafs, dan ayat di lembarnya, menurut hukum tajwid. Bacaan tanpa warna selama dimatikan.',
   keyTitle: 'Keterangan warna',
+  ayahName: 'Ayat {n} dari {name}',
+  listenHint: 'Untuk mendengar tilawah dengan suara qari, gunakan tombol «{listen}».',
 }
 
 const ms: WordStrings = {
@@ -159,6 +173,8 @@ const ms: WordStrings = {
   switchLabel: 'Tajwid berwarna',
   switchHint: 'Mewarnakan «Halaman» dalam mushaf Hafs, dan ayat dalam helaiannya, mengikut hukum tajwid. Bacaan tanpa warna selagi ia dimatikan.',
   keyTitle: 'Petunjuk warna',
+  ayahName: 'Ayat {n} daripada {name}',
+  listenHint: 'Untuk mendengar bacaan dengan suara qari, gunakan butang «{listen}».',
 }
 
 const tr: WordStrings = {
@@ -184,6 +200,8 @@ const tr: WordStrings = {
   switchLabel: 'Renkli tecvid',
   switchHint: 'Hafs mushafında «Sayfa» görünümünü ve sayfasındaki ayeti tecvid kurallarına göre renklendirir. Kapalıyken okuma renksizdir.',
   keyTitle: 'Renk anahtarı',
+  ayahName: '{name}, {n}. ayet',
+  listenHint: 'Tilaveti bir kârinin sesinden dinlemek için «{listen}» düğmesini kullanın.',
 }
 
 const fr: WordStrings = {
@@ -209,6 +227,8 @@ const fr: WordStrings = {
   switchLabel: 'Tajwid en couleurs',
   switchHint: 'Colore « Page » dans le mushaf de Hafs, et le verset dans sa fiche, selon les règles du tajwid. La lecture reste sans couleurs tant qu’il est désactivé.',
   keyTitle: 'Légende des couleurs',
+  ayahName: 'Verset {n} de {name}',
+  listenHint: 'Pour écouter la récitation par la voix d’un récitant, utilisez le bouton «{listen}».',
 }
 
 const es: WordStrings = {
@@ -234,6 +254,8 @@ const es: WordStrings = {
   switchLabel: 'Tajwid en colores',
   switchHint: 'Colorea «Página» en el mushaf de Hafs, y la aleya en su hoja, según las reglas del tajwid. La lectura queda sin colores mientras esté apagado.',
   keyTitle: 'Clave de colores',
+  ayahName: 'Aleya {n} de {name}',
+  listenHint: 'Para escuchar la recitación con la voz de un recitador, usa el botón «{listen}».',
 }
 
 const bn: WordStrings = {
@@ -259,6 +281,8 @@ const bn: WordStrings = {
   switchLabel: 'রঙিন তাজবীদ',
   switchHint: 'হাফস মুসহাফে «পৃষ্ঠা» এবং শিটে আয়াতকে তাজবীদের নিয়মে রাঙায়। বন্ধ থাকলে পাঠ রংহীন।',
   keyTitle: 'রঙের সূচি',
+  ayahName: '{name}-এর আয়াত {n}',
+  listenHint: 'ক্বারীর কণ্ঠে তিলাওয়াত শুনতে «{listen}» বোতামটি ব্যবহার করুন।',
 }
 
 const hi: WordStrings = {
@@ -284,6 +308,8 @@ const hi: WordStrings = {
   switchLabel: 'रंगीन तजवीद',
   switchHint: 'हफ़्स मुसहफ़ में «पृष्ठ» और शीट में आयत को तजवीद के नियमों से रंगता है। बंद रहने पर पढ़ना बिना रंगों के है।',
   keyTitle: 'रंगों की कुंजी',
+  ayahName: '{name} की आयत {n}',
+  listenHint: 'क़ारी की आवाज़ में तिलावत सुनने के लिए «{listen}» बटन का इस्तेमाल करें।',
 }
 
 export const WORD: Record<Lang, WordStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }

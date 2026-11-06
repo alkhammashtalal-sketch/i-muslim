@@ -30,6 +30,7 @@ import { PKG } from './package-strings'
 import { IP_PAGES, ipWordKeys, useIpPages } from './indopak'
 import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
+import { WORD } from '../word-strings'
 import './mushaf.css'
 
 // The mushaf reader (add-on 0072-add129 §6–§7, add132 §3): the page alone on clean paper, with its thin head line and
@@ -275,6 +276,21 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   // On the body, over the app's own chrome (its column is a stacking context of its own).
   return createPortal(
     <div className={`mr paper-${prefs.paper}${bars ? ' has-bars' : ''}`} data-testid="mushaf-reader" data-edition={ip ? 'indopak' : e.key}>
+      {/* For screen readers only (add-on 0072-add150 §3): the Quran's words are not read by the machine voice (CLAUDE.md
+          §11), so the human recitation's «استمع» is named first; and while the tools are hidden (the page alone, as it
+          opens), a way to them that needs no tap on the paper. Nothing changes on the screen (seen only with the
+          keyboard's focus on it). */}
+      <p className="sr-only" data-testid="listen-hint">
+        {fmt(WORD[lang].listenHint, { listen: s.listen })}
+      </p>
+      {!bars && (
+        <button type="button" className="sr-only mr-sr-tools" onClick={() => {
+          setBars(true)
+          requestAnimationFrame(() => document.querySelector<HTMLElement>('.mr-tools .mr-tool')?.focus())
+        }} data-testid="mr-show-tools">
+          {s.showTools}
+        </button>
+      )}
       {bars && (
         <header className="mr-top">
           <button type="button" className="icon-btn" aria-label={s.back} onClick={() => navigate('/quran')}>

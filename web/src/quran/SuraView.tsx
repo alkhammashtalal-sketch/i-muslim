@@ -72,7 +72,7 @@ function uthmaniText(u: UthmaniSura | null | undefined, aya: number): string | n
  *  word a span of its ayah (its tap, its selection, its recitation light; the ayah's first word carries its id), its
  *  end the app's own marker. Drawn only for a page whose words matched the Complex's letter for letter (qcf.ts). */
 type Press = Omit<ReturnType<typeof useLongPress>, 'swallow'> & { swallow: (e?: { detail: number }) => boolean }
-function QcfLines({ sura, page, selected, onOpen, press }: { sura: number; page: QcfPage; selected?: number; onOpen: (aya: number) => void; press: Press }) {
+function QcfLines({ sura, suraLabel, page, selected, onOpen, press }: { sura: number; suraLabel?: string; page: QcfPage; selected?: number; onOpen: (aya: number) => void; press: Press }) {
   // The tap and the long press as on the Complex's text (add66 §3): a word's long press opens its word sheet.
   const handlers = {
     onPointerDown: press.onPointerDown,
@@ -101,10 +101,11 @@ function QcfLines({ sura, page, selected, onOpen, press }: { sura: number; page:
             const cls = `ayah${selected === w.a ? ' is-selected' : ''}${reciting === w.a ? ' is-reciting' : ''}`
             return w.t === 'end' ? (
               <span key={`${w.a}-e`} className={`qcf-end ${cls}`} data-aya={w.a} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)}>
-                <AyahNumber aya={w.a} />
+                <AyahNumber aya={w.a} sura={suraLabel} />
               </span>
             ) : (
-              <span key={`${w.a}-${w.p}`} className={`qcf-word ${cls}`} data-aya={w.a} data-qcf-word={w.p - 1} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)} {...handlers}>
+              // the page font's glyphs, not read by the machine voice (CLAUDE.md §11): the ayah is its marker's label
+              <span key={`${w.a}-${w.p}`} className={`qcf-word ${cls}`} data-aya={w.a} data-qcf-word={w.p - 1} id={first ? `a-${w.a}` : undefined} onClick={tap(w.a)} aria-hidden="true" {...handlers}>
                 {w.c}
               </span>
             )
@@ -393,8 +394,12 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
               <p className="mushaf-text">
                 {uth.ayat.map((a) => (
                   <span key={a.aya} className="ayah-own">
-                    <AyahEnd text={ayahText(a)}>
-                      <Mkp n={ayahDigits(a.aya, display.digits)} size={Math.round(28 * display.quran)} />
+                    {/* the words not read by the machine voice (CLAUDE.md §11); the marker says the ayah and its sura
+                        (add-on 0072-add150 §3), with nothing to open */}
+                    <AyahEnd text={ayahText(a)} hidden>
+                      <span role="img" aria-label={fmt(WORD[lang].ayahName, { n: num(a.aya), name: suraLabel ?? '' })} data-testid="ayah-own-num">
+                        <Mkp n={ayahDigits(a.aya, display.digits)} size={Math.round(28 * display.quran)} />
+                      </span>
                     </AyahEnd>{' '}
                   </span>
                 ))}
@@ -405,7 +410,7 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
               {byPage(s.ayat).map((g) => (
                 <section key={g.page} aria-label={fmt(t.pageMark, { n: num(g.page) })}>
                   {qcf?.get(g.page) ? (
-                    <QcfLines sura={sura} page={qcf.get(g.page)!} selected={selected} onOpen={onOpen} press={long} />
+                    <QcfLines sura={sura} suraLabel={suraLabel} page={qcf.get(g.page)!} selected={selected} onOpen={onOpen} press={long} />
                   ) : (
                   <p className="mushaf-text">
                     {g.ayat.map((a) => (

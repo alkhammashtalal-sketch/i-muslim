@@ -90,6 +90,13 @@
   color: var(--mp-ink); font: 500 12px/1.4 var(--font-ui); padding: 4px 2px;
 }
 .mr-tool[aria-pressed='true'] { background: var(--mp-select); }
+/* «أظهر أدوات المصحف» for screen readers (MushafReader.tsx, add-on 0072-add150 §3): hidden like .sr-only, and shown in
+   place only while the keyboard's focus is on it */
+.mr-sr-tools:focus-visible {
+  position: fixed; top: calc(env(safe-area-inset-top) + 8px); inset-inline-start: 8px; z-index: 2;
+  width: auto; height: auto; min-height: 44px; margin: 0; padding: 0 14px; overflow: visible; clip: auto; white-space: nowrap;
+  border: 1px solid var(--mp-line); border-radius: 12px; background: var(--mp-paper); color: var(--mp-ink); font: 500 14px/44px var(--font-ui);
+}
 .mr-tool-ic { color: var(--gold-dark); display: grid; place-items: center; height: 24px; }
 .mr.paper-night .mr-tool-ic { color: #d8b86c; }
 .mr-due { display: flex; justify-content: space-between; gap: 8px; padding: 4px 12px; font: 13px/1.5 var(--font-ui); }
