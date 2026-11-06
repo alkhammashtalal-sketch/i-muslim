@@ -4,6 +4,8 @@
 // Classic, Framed, Ivory).
 import type { Lang } from '../../../shared/api'
 import type { AppIconId } from './app-icon'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 export type AppIconText = {
   section: string
@@ -15,7 +17,7 @@ export type AppIconText = {
   error: string
 }
 
-export const APP_ICON_TEXT: Record<Lang, AppIconText> = {
+const APP_ICON_TEXT_BASE: Record<BaseLang, AppIconText> = {
   ar: {
     section: 'أيقونة التطبيق',
     hint: 'يُظهر جهازك تنبيهًا عند تغييرها.',
@@ -87,3 +89,4 @@ export const APP_ICON_TEXT: Record<Lang, AppIconText> = {
     error: 'आइकन अभी नहीं बदला जा सका।',
   },
 }
+export const APP_ICON_TEXT: Record<Lang, AppIconText> = withPacks<AppIconText>('web/src/native/app-icon-strings.ts#APP_ICON_TEXT', APP_ICON_TEXT_BASE)

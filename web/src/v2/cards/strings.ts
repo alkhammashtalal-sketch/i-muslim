@@ -2,6 +2,8 @@
 // Arabic and English reviewed; the other eight machine translation, as the rest of the interface (CLAUDE.md §4). None
 // of these is a religious text: the quoted texts and their meanings come from the screen that opens the builder.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 export type CardsStrings = {
   /** The button under every text that opens the builder. */
@@ -77,7 +79,7 @@ export type CardsStrings = {
   hadithMeaning: string
 }
 
-export const CARDS: Record<Lang, CardsStrings> = {
+const CARDS_BASE: Record<BaseLang, CardsStrings> = {
   ar: {
     make: 'اصنع كروت',
     sheetTitle: 'اصنع كروت',
@@ -559,6 +561,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     hadithMeaning: 'समग्र अर्थ',
   },
 }
+export const CARDS: Record<Lang, CardsStrings> = withPacks<CardsStrings>('web/src/v2/cards/strings.ts#CARDS', CARDS_BASE)
 
 export const cardsStrings = (lang: string): CardsStrings => CARDS[lang as Lang] ?? CARDS.ar
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? `{${k}}`))

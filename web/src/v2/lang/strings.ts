@@ -3,6 +3,7 @@
 // in the app (CLAUDE.md §4). Interface texts only. Placeholders filled at run time: {latin} «English», {en} «Arabic»,
 // {code} «ar», {farsi} «Farsi» (names people type, kept out of the texts so no Latin sits in the Arabic-script ones).
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 export type LangStrings = {
   title: string
@@ -401,7 +402,7 @@ const hi: LangStrings = {
   untilThen: 'तब तक',
 }
 
-export const LANG_PICKER: Record<Lang, LangStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const LANG_PICKER: Record<Lang, LangStrings> = withPacks<LangStrings>('web/src/v2/lang/strings.ts#LANG_PICKER', { ar, en, ur, id, ms, tr, fr, es, bn, hi })
 
 /** The count in the header, in the interface language's plural form («٣١ لغة»). */
 export function countText(s: LangStrings, n: number, lang: Lang, num: (n: number) => string): string {

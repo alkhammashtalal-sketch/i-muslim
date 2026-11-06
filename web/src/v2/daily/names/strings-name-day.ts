@@ -5,6 +5,7 @@
 // says so in the reader's language (`inArabic`) and gives `madeHeading` in it; the three reading labels stay with the
 // Arabic text, in Arabic. Add-on 0072-add1: the name's page and «كل الأسماء» (more … notInList).
 import type { Lang } from '../../../../../shared/api'
+import { withPacks } from '../../../i18n/pack-core'
 
 export type NameDayStrings = {
   title: string
@@ -323,4 +324,4 @@ const hi: NameDayStrings = {
   shareAlt: '«{name}» की तस्वीर, उसके प्रमाण और स्रोत के साथ',
 }
 
-export const NAME_DAY: Record<Lang, NameDayStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const NAME_DAY: Record<Lang, NameDayStrings> = withPacks<NameDayStrings>('web/src/v2/daily/names/strings-name-day.ts#NAME_DAY', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

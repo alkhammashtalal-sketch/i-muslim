@@ -1,6 +1,7 @@
 // The languages the app serves content in (reply 0033 §أ1): data/served-langs.json, computed from the data by
-// scripts/daily/served-langs-build.mjs, with each one's badges and the direction of its script. The interface stays in
-// the ten languages of web/src/i18n (CLAUDE.md §4); the content language may be any of these.
+// scripts/daily/served-langs-build.mjs, with each one's badges and the direction of its script. The interface is in the
+// built languages of shared/langs.ts (the ten of CLAUDE.md §4 and the later ones with their packs, add-on 0072-add130
+// §2); the content language may be any of these.
 import type { Lang } from '../../../../shared/api'
 import data from '../../../../data/served-langs.json'
 import { isLang } from '../../i18n'
@@ -56,8 +57,10 @@ export const uiLangFor = (content: string): Lang => (isLang(content) ? content :
 /** The content language kept with the settings: a served language that agrees with the interface language (one of the
  *  ten is both; any other goes with English), else the interface language itself. */
 export function contentFor(stored: unknown, lang: Lang): string {
-  if (!isServed(stored)) return lang
-  return uiLangFor(stored) === lang ? stored : lang
+  // an interface language with no content of its own yet (a later language waiting for its meanings) reads English's
+  const own = isServed(lang) ? lang : 'en'
+  if (!isServed(stored)) return own
+  return uiLangFor(stored) === lang ? stored : own
 }
 
 // ---------- Names ----------

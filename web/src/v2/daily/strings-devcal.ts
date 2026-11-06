@@ -5,6 +5,7 @@
 // from iOS 18 the Calendar's settings are under Apps. iPhone only: Android's calendar apps differ, so nothing is said there.
 import type { Lang } from '../../../../shared/api'
 import type { Plural } from './strings-today'
+import { withPacks } from '../../i18n/pack-core'
 
 const en = {
   addDay: 'Add to the phone’s calendar',
@@ -290,4 +291,4 @@ const hi: DevCalStrings = {
   hint: 'कैलेंडर ऐप में हिजरी तारीख़ दिखाने के लिए: सेटिंग → ऐप्स → कैलेंडर → वैकल्पिक कैलेंडर → हिजरी (उम्म अल-क़ुरा)',
 }
 
-export const DEVCAL: Record<Lang, DevCalStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const DEVCAL: Record<Lang, DevCalStrings> = withPacks<DevCalStrings>('web/src/v2/daily/strings-devcal.ts#DEVCAL', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

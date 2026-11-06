@@ -13,6 +13,7 @@
 // (/api/names/day, /api/passage, /api/adhkar/hadith), none of which carries a place.
 // The widget's «+١» writes the tasbih back into the same file; the app reads it when it opens (syncWidgets).
 import mawaqifData from '../../../data/mawaqif.json'
+import { localizeData } from '../i18n/pack-core'
 import { registerPlugin } from '@capacitor/core'
 import type { Lang } from '../../../shared/api'
 import { getAyah } from '../quran/api'
@@ -100,7 +101,8 @@ export function mawaqifButtons(lang: Lang): MawaqifButton[] {
     { id: 'all', name: WIDGET_STRINGS[lang].allAdhkar, url: 'imuslim://today/adhkar' },
   ]
 }
-const mawaqifName = (id: string, lang: Lang) => (mawaqifData as { situations: { id: string; name: Record<Lang, string> }[] }).situations.find((x) => x.id === id)!.name[lang]
+const mawaqifName = (id: string, lang: Lang) =>
+  (localizeData('data/mawaqif.json', mawaqifData) as unknown as { situations: { id: string; name: Record<Lang, string> }[] }).situations.find((x) => x.id === id)!.name[lang]
 
 /** The instant of 00:00 on a civil date in a time zone (offsets read from Intl; two passes cover a change that day). */
 export function zonedMidnight(day: Ymd, timeZone: string): number {

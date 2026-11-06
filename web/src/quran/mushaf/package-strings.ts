@@ -1,4 +1,6 @@
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 // The «المصاحف» sheet's packages (Talal, 5 Nov 2026, «القارئ ١ الحجم»), «نص المصحف بلا صفحات» in the 1422 glyphs,
 // and the «المعلّم» note. «errNetwork» names no cause: a refused answer (CORS) and a dropped connection look the same to
@@ -109,7 +111,7 @@ const en: PkgStrings = {
 
 const machine = (o: Partial<PkgStrings>): PkgStrings => ({ ...en, ...o })
 
-export const PKG: Record<Lang, PkgStrings> = {
+const PKG_BASE: Record<BaseLang, PkgStrings> = {
   ar,
   en,
   ur: machine({
@@ -185,3 +187,4 @@ export const PKG: Record<Lang, PkgStrings> = {
     muallimNote: 'शिक्षण तिलावत पर एक टिप्पणी', muallimLabel: 'शिक्षण तिलावत, आयत {aya}, {sura}',
   }),
 }
+export const PKG: Record<Lang, PkgStrings> = withPacks<PkgStrings>('web/src/quran/mushaf/package-strings.ts#PKG', PKG_BASE)

@@ -53,4 +53,15 @@ export const FROM_SUNNAH: Record<Lang, string> = {
   es: 'De la Sunna',
   bn: 'সুন্নাহ থেকে',
   hi: 'सुन्नत से',
+  // wave 1 (shared/langs.ts): machine translations like the eight, marked as the interface marks them
+  fa: 'از سنت',
+  ru: 'Из Сунны',
+  zh: '来自圣行',
+  sw: 'Kutoka kwenye Sunna',
+  ha: 'Daga Sunnah',
+  de: 'Aus der Sunna',
+  ps: 'له سنتو څخه',
+  uz: 'Суннатдан',
+  bs: 'Iz sunneta',
+  so: 'Ka mid ah Sunnada',
 }

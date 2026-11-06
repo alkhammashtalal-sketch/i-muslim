@@ -3,6 +3,8 @@
 import type { Lang } from '../../../../shared/api'
 import type { Plural } from '../daily/strings-today'
 import type { OccasionKey } from './occasions'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 /** The next occasion's line under the date card (add-on 0071-add13 §3; the sacred months' names as Talal worded them
  *  in add-on 0071-add15 §3, and no deed named for Rajab): the occasion's name, then how far it is
@@ -37,7 +39,7 @@ export type HomeStrings = {
   aqeedah: string
 }
 
-export const HOME: Record<Lang, HomeStrings> = {
+const HOME_BASE: Record<BaseLang, HomeStrings> = {
   ar: {
     askLabel: 'اسأل «مسلم»',
     askNote: 'يجيب من النص، ولا يفتي',
@@ -399,3 +401,4 @@ export const HOME: Record<Lang, HomeStrings> = {
     },
   },
 }
+export const HOME: Record<Lang, HomeStrings> = withPacks<HomeStrings>('web/src/v2/home/strings.ts#HOME', HOME_BASE)

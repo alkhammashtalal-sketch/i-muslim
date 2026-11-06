@@ -1,4 +1,6 @@
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 // The Indo-Pak mushaf's card and page (add-on 0072-add147 §4). The line under its name is Talal's, as he wrote it
 // (add122 §1): «الرسم الهندي/الباكستاني — رواية حفص عن عاصم». The name is the Complex's own for this text («حفص
@@ -8,7 +10,7 @@ import type { Lang } from '../../../../shared/api'
 
 export type IpStrings = { name: string; line: string; layout: string; failed: string }
 
-export const IP_STRINGS: Record<Lang, IpStrings> = {
+const IP_STRINGS_BASE: Record<BaseLang, IpStrings> = {
   ar: {
     name: 'مصحف «حفص نستعليق» من مجمع الملك فهد',
     line: 'الرسم الهندي/الباكستاني — رواية حفص عن عاصم',
@@ -70,3 +72,4 @@ export const IP_STRINGS: Record<Lang, IpStrings> = {
     failed: 'यह मुसहफ़ आपके डिवाइस पर नहीं खुल सका। «मुसहफ़» से इसे फिर डाउनलोड करें।',
   },
 }
+export const IP_STRINGS: Record<Lang, IpStrings> = withPacks<IpStrings>('web/src/quran/mushaf/indopak-strings.ts#IP_STRINGS', IP_STRINGS_BASE)

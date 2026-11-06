@@ -1,10 +1,12 @@
 import { useSyncExternalStore } from 'react'
 import type { Lang } from '../../../shared/api'
 import path from '../config/starter-path.json'
+import { localizeData } from '../i18n/pack-core'
 import { deviceStorage } from '../storage/device'
 
 export type Step = { id: string; title: Record<Lang, string>; q: Record<Lang, string>; topic: Record<Lang, string> }
-export const STEPS = (path as { steps: Step[] }).steps
+// The steps' texts in the later languages from their packs (web/src/i18n/pack-core.ts).
+export const STEPS = (localizeData('web/src/config/starter-path.json', path) as unknown as { steps: Step[] }).steps
 
 // The steps read (their question asked) and finished («أنهيت هذه الخطوة»), on this device only: no tracking on the
 // server. One key, shared by the list and the step's page, so both show the same state.

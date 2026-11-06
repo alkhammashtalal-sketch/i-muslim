@@ -10,6 +10,8 @@
 import type { Lang } from '../../../../shared/api'
 import { ALERT_TEXT } from '../alert-strings'
 import { CALM, TIME_SENSITIVE_KINDS, type Ready } from '../alert-sounds'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 export type ChannelSpec = { key: string; name: string; file?: string; raw?: string }
 
@@ -36,7 +38,7 @@ export function entryChannel(kind: string, base: { sound?: string; channelId?: s
 }
 
 /** The switch in the settings on Android, and the entry channels' name, in the ten languages. */
-export const ENTRY_TEXT: Record<Lang, { title: string; hint: string; channel: string }> = {
+const ENTRY_TEXT_BASE: Record<BaseLang, { title: string; hint: string; channel: string }> = {
   ar: {
     title: 'قناة خاصة لتنبيه دخول الوقت',
     hint: 'يصل تنبيه دخول وقت الصلوات الخمس في قناة خاصة بأهمية عالية، فتستطيع أن تسمح لها وحدها بتجاوز «عدم الإزعاج» من إعدادات الجهاز لتطبيق مسلم، في قناة «دخول وقت الصلاة». ولا يشمل الشروق ولا الورد ولا الأذكار.',
@@ -88,3 +90,4 @@ export const ENTRY_TEXT: Record<Lang, { title: string; hint: string; channel: st
     channel: 'नमाज़ का वक़्त शुरू',
   },
 }
+export const ENTRY_TEXT: Record<Lang, { title: string; hint: string; channel: string }> = withPacks<{ title: string; hint: string; channel: string }>('web/src/native/android/alert-channels.ts#ENTRY_TEXT', ENTRY_TEXT_BASE)

@@ -11,6 +11,7 @@
 // The English Ibn Kathir (Quran Foundation) is named in English only, where the ayah's panel asks for it, and «where our
 // server provides it», since it shows only where the server holds the Quran Foundation keys (web/src/quran/api.ts).
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
 
 export const ABOUT_FEATURES = ['ask', 'quran', 'listen', 'hadith', 'day', 'prayer', 'adhkar', 'calendar', 'goals', 'names', 'salaf', 'books', 'starter', 'lessons', 'app'] as const
 export type AboutFeature = (typeof ABOUT_FEATURES)[number]
@@ -380,4 +381,4 @@ const hi: AboutStrings = {
   mukhtasarNotHere: '«अल-मुख़्तसर» {name} में उपलब्ध नहीं है।',
 }
 
-export const ABOUT: Record<Lang, AboutStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const ABOUT: Record<Lang, AboutStrings> = withPacks<AboutStrings>('web/src/components/about-strings.ts#ABOUT', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

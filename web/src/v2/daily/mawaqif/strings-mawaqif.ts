@@ -1,6 +1,7 @@
 // Interface strings of «أذكار» (reply 0050, named as its widget since reply 0059; board out/design-v2/mawaqif). Arabic and English reviewed; the other
 // eight machine translations (CLAUDE.md §4). No sacred text here: every dhikr comes from data/mawaqif.json.
 import type { Lang } from '../../../../../shared/api'
+import { withPacks } from '../../../i18n/pack-core'
 
 export type MawaqifStrings = {
   title: string
@@ -390,4 +391,4 @@ const hi: MawaqifStrings = {
   empty: 'इस मौक़े का ज़िक्र अभी नहीं।',
 }
 
-export const MAWAQIF: Record<Lang, MawaqifStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const MAWAQIF: Record<Lang, MawaqifStrings> = withPacks<MawaqifStrings>('web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

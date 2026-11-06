@@ -103,8 +103,10 @@ describe('the words', () => {
     }
     expect(preMessage('ar', 'asr', 15).body).toBe('صلاة العصر بعد ١٥ دقيقة')
     expect(preMessage('en', 'isha', 30).body).toBe('Isha prayer in 30 minutes')
-    // A language outside the ten falls back to Arabic, as the bells do.
-    expect(preMessage('de', 'fajr', 15).body).toBe('صلاة الفجر بعد ١٥ دقيقة')
+    // A language outside the registry (shared/langs.ts) falls back to Arabic, as the bells do; German is one of the
+    // later languages now (add-on 0072-add130 §2), with its own line.
+    expect(preMessage('ko', 'fajr', 15).body).toBe('صلاة الفجر بعد ١٥ دقيقة')
+    expect(preMessage('de', 'fajr', 15).body).toBe('Fadschr-Gebet in 15 Minuten')
   })
 
   it('the settings row: a switch and its minutes, under the time-sensitive switch, before the adhkar reminders', () => {

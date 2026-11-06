@@ -3,6 +3,7 @@
 // labelled so; «ونراجعه ثم نحدّث إليه» since a new version waits for Talal's decision); English reviewed; the other
 // eight follow the project's machine-translated interface strings. The sources' own texts are in data/sources.json.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 const ar = {
   title: 'المصادر والشكر',
@@ -559,4 +560,4 @@ const hi: SourcesStrings = {
   privacy: 'हम केवल प्रकार, स्थान, आपकी टिप्पणी और आज की तारीख़ रखते हैं, आपके डिवाइस का पता कभी नहीं।',
 }
 
-export const SOURCES_UI: Record<Lang, SourcesStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const SOURCES_UI: Record<Lang, SourcesStrings> = withPacks<SourcesStrings>('web/src/v2/sources/strings.ts#SOURCES_UI', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

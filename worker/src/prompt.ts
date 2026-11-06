@@ -1,6 +1,7 @@
 // The one model call per new answer (CLAUDE.md §3 rule 5). The model receives passages by id and the user's
 // question inside a tag, treated as data. It returns ids and short explanation sentences only.
 import type { ExplainMode, Lang } from '../../shared/api'
+import { LANG_REGISTRY } from '../../shared/langs'
 
 export type PromptPassage = {
   id: string
@@ -12,18 +13,9 @@ export type PromptPassage = {
   saadi?: string
 }
 
-const LANG_NAME: Record<Lang, string> = {
-  ar: 'Arabic',
-  en: 'English',
-  ur: 'Urdu',
-  id: 'Indonesian',
-  ms: 'Malay',
-  tr: 'Turkish',
-  fr: 'French',
-  es: 'Spanish',
-  bn: 'Bengali',
-  hi: 'Hindi',
-}
+// The answer language's English name for the model: the registry's (shared/langs.ts; «Chinese (Simplified)», «Uzbek
+// (Cyrillic)» name the script the answer is written in).
+const LANG_NAME = Object.fromEntries(LANG_REGISTRY.map((l) => [l.code, l.english])) as Record<Lang, string>
 
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n)}…` : s)
 // Angle brackets in user or source text cannot open or close our tags.

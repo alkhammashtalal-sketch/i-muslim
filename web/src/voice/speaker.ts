@@ -18,6 +18,17 @@ const PREFERRED: Record<Lang, string[]> = {
   es: ['es-ES', 'es'],
   bn: ['bn-BD', 'bn-IN', 'bn'],
   hi: ['hi-IN', 'hi'],
+  // wave 1 (shared/langs.ts)
+  fa: ['fa-IR', 'fa'],
+  ru: ['ru-RU', 'ru'],
+  zh: ['zh-CN', 'zh-Hans', 'zh'],
+  sw: ['sw-KE', 'sw-TZ', 'sw'],
+  ha: ['ha-NG', 'ha'],
+  de: ['de-DE', 'de'],
+  ps: ['ps-AF', 'ps'],
+  uz: ['uz-Cyrl-UZ', 'uz-UZ', 'uz'],
+  bs: ['bs-BA', 'bs'],
+  so: ['so-SO', 'so'],
 }
 
 export const speechSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window

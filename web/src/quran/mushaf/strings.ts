@@ -1,4 +1,6 @@
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 // The new reader's strings (add-ons 0072-add129, add130 §1). Arabic and English reviewed with the design
 // (relay …/v-wahy/README «النصوص الجديدة», …/v130/README); the eight others machine-translated like the rest of the
@@ -177,7 +179,7 @@ const en: MushafStrings = {
 
 const machine = (base: MushafStrings, o: Partial<MushafStrings>): MushafStrings => ({ ...base, ...o })
 
-export const MUSHAF: Record<Lang, MushafStrings> = {
+const MUSHAF_BASE: Record<BaseLang, MushafStrings> = {
   ar,
   en,
   ur: machine(en, {
@@ -247,6 +249,7 @@ export const MUSHAF: Record<Lang, MushafStrings> = {
     paper: 'काग़ज़ का रंग', paperWhite: 'सफ़ेद', paperCream: 'क्रीम', paperSepia: 'हाथीदाँत', paperNight: 'रात', fallback: 'यह पृष्ठ अपने फ़ॉन्ट में नहीं बन सका, इसलिए यह इसकी आयतों का परिसर वाला पाठ है।', loading: 'पृष्ठ खुल रहा है…',
   }),
 }
+export const MUSHAF: Record<Lang, MushafStrings> = withPacks<MushafStrings>('web/src/quran/mushaf/strings.ts#MUSHAF', MUSHAF_BASE)
 
 // Memorisation, search, offline and transliteration (add-on 0072-add130 §1: 1, 2, 6, 7), as designed in v130.
 export type MoreStrings = {
@@ -318,7 +321,7 @@ const moreEn: MoreStrings = {
   sizeNote: 'The size of the print’s 604 page fonts as on their source’s server. The pages’ words are renewed every six days when online.',
   translit: 'Transliteration under the ayah', translitSource: 'From Quran Foundation, shown as it comes. The Arabic is always above it.',
 }
-export const MORE: Record<Lang, MoreStrings> = {
+const MORE_BASE: Record<BaseLang, MoreStrings> = {
   ar: moreAr,
   en: moreEn,
   ur: { ...moreEn, levelWord: 'لفظ', levelLine: 'سطر', levelAyah: 'آیت', hideBy: 'ظاہر کریں', showAll: 'سب دکھائیں', done: 'مکمل', reciteHint: 'یاد سے سنائیں، اور لفظ کو چھو کر ظاہر کریں', howWas: 'آپ کا سنانا کیسا رہا؟', howNote: 'آپ کا انتخاب اگلی دہرائی کا وقت طے کرتا ہے', again: 'دوبارہ چاہیے', hard: 'مشکل سے', good: 'یاد ہے', easy: 'آسانی سے', nextOn: 'دہرائی {date}', fsrsNote: 'اوقات وقفے وقفے سے دہرائی کے طریقے سے، اوپن سورس لائبریری سے', plan: 'میرا منصوبہ', planIntro: 'جو آپ نے یاد کیا وہ بھولنے سے پہلے وقت پر لوٹتا ہے۔', dueToday: 'آج دہرائی کے لیے', upcoming: 'آنے والا', planEmpty: 'ابھی منصوبے میں کچھ نہیں۔ کوئی صفحہ کھولیں، پھر «حفظ»۔', planNote: 'آپ کا منصوبہ صرف اسی آلے پر ہے، بغیر اطلاعات کے۔', pageItem: 'صفحہ {n}، {sura}', dueLine: 'صفحہ {n} کی دہرائی کا وقت ہے', review: 'دہرائیں', hideLine: 'یہ سطر چھپائیں', remove: 'منصوبے سے ہٹائیں', searchTitle: 'قرآن میں تلاش', byWord: 'لفظ', byRoot: 'مادہ', searchHint: 'قرآن کا کوئی لفظ لکھیں', results: '{n} مقامات', noResults: 'اس لفظ کا کوئی مقام نہیں۔', rootMissing: 'مادے سے تلاش مادوں کے ڈیٹا کی منتظر ہے، جو ابھی نہیں پہنچا۔', textFrom: 'متن شاہ فہد کمپلیکس کی فائل سے، روایت حفص', offline: 'بغیر انٹرنیٹ', download: 'ڈاؤن لوڈ ({size})', downloading: 'ڈاؤن لوڈ… صفحہ {n} از ۶۰۴', onDevice: 'آپ کے آلے پر', deleteIt: 'حذف کریں', deleteConfirm: '{name} اس آلے سے حذف کریں؟ انٹرنیٹ کے ساتھ پڑھ سکیں گے۔', sizeNote: 'طباعت کے ۶۰۴ صفحات کے خطوط کا حجم۔ صفحات کے الفاظ ہر چھ دن بعد تازہ ہوتے ہیں۔', translit: 'آیت کے نیچے لاطینی تلفظ', translitSource: 'Quran Foundation سے، جیسا آیا۔ عربی متن ہمیشہ اوپر۔' },
@@ -330,3 +333,4 @@ export const MORE: Record<Lang, MoreStrings> = {
   bn: { ...moreEn, levelWord: 'শব্দ', levelLine: 'লাইন', levelAyah: 'আয়াত', hideBy: 'প্রকাশ', showAll: 'সব দেখান', done: 'শেষ', reciteHint: 'মুখস্থ থেকে পড়ুন, শব্দ ছুঁয়ে প্রকাশ করুন', howWas: 'আপনার তিলাওয়াত কেমন হলো?', howNote: 'আপনার পছন্দ পরের পুনরাবৃত্তি ঠিক করে', again: 'আবার দরকার', hard: 'কষ্টে', good: 'মুখস্থ', easy: 'সহজে', nextOn: 'পুনরাবৃত্তি {date}', fsrsNote: 'ব্যবধানে পুনরাবৃত্তি পদ্ধতিতে, ওপেন সোর্স লাইব্রেরি থেকে', plan: 'আমার পরিকল্পনা', planIntro: 'যা মুখস্থ করেছেন তা ভোলার আগে সময়মতো ফিরে আসে।', dueToday: 'আজ পুনরাবৃত্তি', upcoming: 'আসছে', planEmpty: 'পরিকল্পনায় এখনো কিছু নেই। একটি পৃষ্ঠা খুলুন, তারপর «হিফজ»।', planNote: 'আপনার পরিকল্পনা শুধু এই ডিভাইসে, বিজ্ঞপ্তি ছাড়া।', pageItem: 'পৃষ্ঠা {n}, {sura}', dueLine: 'পৃষ্ঠা {n} পুনরাবৃত্তির সময়', review: 'পুনরাবৃত্তি', hideLine: 'এই লাইন লুকান', remove: 'পরিকল্পনা থেকে সরান', searchTitle: 'কুরআনে খুঁজুন', byWord: 'শব্দ', byRoot: 'মূল', searchHint: 'কুরআনের একটি শব্দ লিখুন (আরবি)', results: '{n}টি স্থান', noResults: 'এই শব্দের কোনো স্থান নেই।', rootMissing: 'মূল দিয়ে খোঁজা উৎস থেকে মূলের তথ্যের অপেক্ষায়।', textFrom: 'পাঠ বাদশাহ ফাহাদ কমপ্লেক্সের ফাইল থেকে, হাফস', offline: 'অফলাইন', download: 'ডাউনলোড ({size})', downloading: 'ডাউনলোড হচ্ছে… পৃষ্ঠা {n} / ৬০৪', onDevice: 'এই ডিভাইসে', deleteIt: 'মুছুন', deleteConfirm: '{name} এই ডিভাইস থেকে মুছবেন? অনলাইনে পড়তে পারবেন।', sizeNote: 'সংস্করণের ৬০৪ পৃষ্ঠার ফন্টের আকার। পৃষ্ঠার শব্দ অনলাইনে প্রতি ছয় দিনে নবায়ন হয়।', translit: 'আয়াতের নিচে লাতিন উচ্চারণ', translitSource: 'Quran Foundation থেকে, যেমন এসেছে। আরবি সবসময় উপরে।' },
   hi: { ...moreEn, levelWord: 'शब्द', levelLine: 'पंक्ति', levelAyah: 'आयत', hideBy: 'खोलें', showAll: 'सब दिखाएँ', done: 'पूरा', reciteHint: 'याद से सुनाएँ, शब्द छूकर खोलें', howWas: 'आपका सुनाना कैसा रहा?', howNote: 'आपका चुनाव अगली दोहराई तय करता है', again: 'दोबारा चाहिए', hard: 'मुश्किल से', good: 'याद है', easy: 'आसानी से', nextOn: 'दोहराई {date}', fsrsNote: 'समय अंतराल दोहराई की विधि से, ओपन सोर्स लाइब्रेरी से', plan: 'मेरी योजना', planIntro: 'जो आपने याद किया वह भूलने से पहले समय पर लौटता है।', dueToday: 'आज दोहराने को', upcoming: 'आगे', planEmpty: 'योजना में अभी कुछ नहीं। कोई पृष्ठ खोलें, फिर «हिफ़्ज़»।', planNote: 'आपकी योजना केवल इसी डिवाइस पर, बिना सूचनाओं के।', pageItem: 'पृष्ठ {n}, {sura}', dueLine: 'पृष्ठ {n} दोहराने का समय', review: 'दोहराएँ', hideLine: 'यह पंक्ति छिपाएँ', remove: 'योजना से हटाएँ', searchTitle: 'क़ुरआन में खोजें', byWord: 'शब्द', byRoot: 'मूल', searchHint: 'क़ुरआन का कोई शब्द लिखें (अरबी)', results: '{n} स्थान', noResults: 'इस शब्द का कोई स्थान नहीं।', rootMissing: 'मूल से खोज स्रोत से मूल के डेटा की प्रतीक्षा में।', textFrom: 'पाठ शाह फ़हद परिसर की फ़ाइल से, हफ़्स', offline: 'ऑफ़लाइन', download: 'डाउनलोड ({size})', downloading: 'डाउनलोड… पृष्ठ {n} / 604', onDevice: 'इस डिवाइस पर', deleteIt: 'हटाएँ', deleteConfirm: '{name} इस डिवाइस से हटाएँ? इंटरनेट से पढ़ सकेंगे।', sizeNote: 'संस्करण के 604 पृष्ठों के फ़ॉन्ट का आकार। पृष्ठों के शब्द ऑनलाइन हर छह दिन में नए होते हैं।', translit: 'आयत के नीचे लैटिन उच्चारण', translitSource: 'Quran Foundation से, जैसा आया। अरबी हमेशा ऊपर।' },
 }
+export const MORE: Record<Lang, MoreStrings> = withPacks<MoreStrings>('web/src/quran/mushaf/strings.ts#MORE', MORE_BASE)

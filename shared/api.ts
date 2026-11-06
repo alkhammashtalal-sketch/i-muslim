@@ -1,4 +1,6 @@
-export type Lang = 'ar' | 'en' | 'ur' | 'id' | 'ms' | 'tr' | 'fr' | 'es' | 'bn' | 'hi'
+// The interface languages: one registry, shared/langs.ts (the ten, and the later languages with their packs).
+import type { Lang } from './langs'
+export type { Lang }
 /** `ml`: the content language of the ayat's meanings when it differs from the interface language (reply 0033 §أ1). */
 /** canWait: the client understands «in review» (PendingResponse) and asks by the id. Without it (the apps released before
  *  the queue: iOS 1.0.0) the answer comes in the reply as before, never «pending» (worker/src/queue.ts). */

@@ -4,6 +4,8 @@
 // naming the app, then the App Store link. No URL is handed to the sheet. The web build keeps its own sharing (the
 // text and the link to the page), unchanged; the ayah's image is shared as it is (web/src/native/share.ts shareImage).
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 /** The app's page on the App Store (reply 0037 §3.3). Android is paused (reply 0034): when it resumes, its own store
  *  link is decided then; until that, the app shares this one on both. */
@@ -25,7 +27,7 @@ export const storeLink = (android: boolean, play: string | null = PLAY_STORE_URL
  * («نص المشاركة») and allows it only in the logo at the foot of the welcome page; the App Store link takes the reader
  * to the app.
  */
-export const SHARE_STRINGS: Record<Lang, { fromApp: string }> = {
+const SHARE_STRINGS_BASE: Record<BaseLang, { fromApp: string }> = {
   ar: { fromApp: 'من تطبيق مسلم' },
   en: { fromApp: 'From the Muslim app' },
   ur: { fromApp: 'مسلم ایپ سے' },
@@ -37,6 +39,7 @@ export const SHARE_STRINGS: Record<Lang, { fromApp: string }> = {
   bn: { fromApp: 'মুসলিম অ্যাপ থেকে' },
   hi: { fromApp: 'मुस्लिम ऐप से' },
 }
+export const SHARE_STRINGS: Record<Lang, { fromApp: string }> = withPacks<{ fromApp: string }>('web/src/native/share-text.ts#SHARE_STRINGS', SHARE_STRINGS_BASE)
 
 export type ShareData = { title?: string; text?: string; url?: string }
 /** What the app shares instead of the web's text and link: the text with its reference, in the interface language. */

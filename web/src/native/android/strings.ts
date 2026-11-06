@@ -3,6 +3,7 @@
 // the iPhone's: the mosques tile's line, the three ways to open a dhikr by itself (instead of Siri and Shortcuts), the
 // two buttons on a dhikr's page, and how to install a voice for reading replies aloud. No sacred text here.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 export type AndroidStrings = {
   /** Under «المساجد القريبة» on «يومك» (add-on 0067-add1): the tile opens Google Maps. */
@@ -228,4 +229,4 @@ const hi: AndroidStrings = {
   installVoice: 'आवाज़ इंस्टॉल करें',
 }
 
-export const ANDROID: Record<Lang, AndroidStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const ANDROID: Record<Lang, AndroidStrings> = withPacks<AndroidStrings>('web/src/native/android/strings.ts#ANDROID', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

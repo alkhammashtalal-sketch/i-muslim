@@ -1,4 +1,6 @@
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 // The listen button's words (add-on 0072-add14). Arabic and English reviewed; the eight others machine-translated, as
 // the rest of the interface. `{lang}` is the language's name in the interface language (Intl.DisplayNames).
@@ -19,7 +21,7 @@ type S = {
   installVoice: string
 }
 
-export const LISTEN: Record<Lang, S> = {
+const LISTEN_BASE: Record<BaseLang, S> = {
   ar: {
     listen: 'استمع',
     stop: 'إيقاف',
@@ -121,3 +123,4 @@ export const LISTEN: Record<Lang, S> = {
     installVoice: 'सेटिंग्स से {lang} आवाज़ इंस्टॉल करें',
   },
 }
+export const LISTEN: Record<Lang, S> = withPacks<S>('web/src/listen/strings.ts#LISTEN', LISTEN_BASE)

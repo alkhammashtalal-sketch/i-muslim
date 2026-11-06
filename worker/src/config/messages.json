@@ -1,5 +1,5 @@
 {
- "_about": "Fixed reply text for rule 11 (disputed matter). Arabic is fixed by CLAUDE.md; English reviewed wording; the other eight are machine translations (the UI labels them). gradeLine (reply 0048, Talal 14 October 09:25): the line over a hadith's grade as HadeethEnc writes it, {grade} verbatim; Arabic as Talal wrote it. gradeNotFound (0048-add9 أ): the grade path's referral, when the quoted hadith is not found in these words in HadeethEnc; our interface line, no word that it is weak or fabricated.",
+ "_about": "Fixed reply text for rule 11 (disputed matter). Arabic is fixed by CLAUDE.md; English reviewed wording; the other eight, and the later languages of shared/langs.ts, are machine translations (the UI labels them). gradeLine (reply 0048, Talal 14 October 09:25): the line over a hadith's grade as HadeethEnc writes it, {grade} verbatim; Arabic as Talal wrote it. gradeNotFound (0048-add9 أ): the grade path's referral, when the quoted hadith is not found in these words in HadeethEnc; our interface line, no word that it is weak or fabricated.",
  "disputed": {
   "ar": "هذه المسألة فيها أكثر من قول عند أهل العلم",
   "en": "Scholars hold more than one view on this matter",
@@ -10,7 +10,17 @@
   "fr": "Les savants ont plus d’un avis sur cette question",
   "es": "Los sabios tienen más de una opinión sobre esta cuestión",
   "bn": "এই বিষয়ে আলেমদের একাধিক মত রয়েছে",
-  "hi": "इस विषय में विद्वानों के एक से अधिक मत हैं"
+  "hi": "इस विषय में विद्वानों के एक से अधिक मत हैं",
+  "fa": "در این مسئله نزد اهل علم بیش از یک قول وجود دارد",
+  "ru": "У учёных по этому вопросу больше одного мнения",
+  "zh": "学者们对此问题有不止一种主张",
+  "sw": "Wanazuoni wana zaidi ya rai moja katika suala hili",
+  "ha": "Malamai suna da ra'ayi fiye da ɗaya a kan wannan mas'ala",
+  "de": "Die Gelehrten vertreten zu dieser Frage mehr als eine Ansicht",
+  "ps": "په دې مسئله کې د علماوو له یوې زیاتې وینا شته",
+  "uz": "Бу масалада уламоларнинг биттадан ортиқ қавли бор",
+  "bs": "Učenjaci o ovom pitanju imaju više od jednog mišljenja",
+  "so": "Culimadu arrintan waxay ka qabaan wax ka badan hal aragti"
  },
  "gradeLine": {
   "ar": "درجته في موسوعة الأحاديث النبوية: {grade}",
@@ -22,7 +32,17 @@
   "fr": "Son degré dans l’Encyclopédie des hadiths prophétiques (HadeethEnc) : {grade}",
   "es": "Su grado en la Enciclopedia de hadices proféticos (HadeethEnc): {grade}",
   "bn": "নববী হাদীস বিশ্বকোষে (HadeethEnc) এর মান: {grade}",
-  "hi": "नबवी हदीसों के विश्वकोश (HadeethEnc) में इसका दर्जा: {grade}"
+  "hi": "नबवी हदीसों के विश्वकोश (HadeethEnc) में इसका दर्जा: {grade}",
+  "fa": "درجهٔ آن در دانشنامهٔ احادیث نبوی (HadeethEnc): {grade}",
+  "ru": "Его степень в Энциклопедии пророческих хадисов (HadeethEnc): {grade}",
+  "zh": "它在《先知圣训百科》（HadeethEnc）中的等级：{grade}",
+  "sw": "Daraja yake katika Ensaiklopidia ya Hadithi za Mtume (HadeethEnc): {grade}",
+  "ha": "Darajarsa a Kundin Hadisan Annabi (HadeethEnc): {grade}",
+  "de": "Seine Einstufung in der Enzyklopädie der prophetischen Hadithe (HadeethEnc): {grade}",
+  "ps": "د نبوي احادیثو په پوهنغونډ (HadeethEnc) کې یې درجه: {grade}",
+  "uz": "Унинг Набавий ҳадислар энциклопедиясидаги (HadeethEnc) даражаси: {grade}",
+  "bs": "Njegov stepen u Enciklopediji poslaničkih hadisa (HadeethEnc): {grade}",
+  "so": "Darajadiisa ku jirta Insaykloobiidiyada Axaadiista Nabiga (HadeethEnc): {grade}"
  },
  "gradeNotFound": {
   "ar": "لم نجد هذا الحديث بهذا اللفظ في موسوعة الأحاديث النبوية، فلا نحكم على درجته. اسأل أهل العلم بالحديث.",
@@ -34,6 +54,16 @@
   "fr": "Nous n'avons pas trouvé ce hadith dans ces termes dans l'Encyclopédie des hadiths prophétiques ; nous ne nous prononçons donc pas sur son degré. Demandez aux savants du hadith.",
   "es": "No encontramos este hadiz con estas palabras en la Enciclopedia de Hadices Proféticos, así que no juzgamos su grado. Pregunte a los sabios del hadiz.",
   "bn": "আমরা এই হাদীসটি এই শব্দে নববী হাদীসের বিশ্বকোষে পাইনি, তাই এর মান সম্পর্কে আমরা কোনো রায় দিই না। হাদীস বিশারদদের জিজ্ঞাসা করুন।",
-  "hi": "हमें यह हदीस इन शब्दों में नबवी हदीसों के विश्वकोश में नहीं मिली, इसलिए हम इसके दर्जे पर कोई हुक्म नहीं देते। हदीस के विद्वानों से पूछें।"
+  "hi": "हमें यह हदीस इन शब्दों में नबवी हदीसों के विश्वकोश में नहीं मिली, इसलिए हम इसके दर्जे पर कोई हुक्म नहीं देते। हदीस के विद्वानों से पूछें।",
+  "fa": "این حدیث را با این الفاظ در دانشنامهٔ احادیث نبوی نیافتیم، پس دربارهٔ درجهٔ آن حکمی نمی‌دهیم. از عالمان حدیث بپرسید.",
+  "ru": "Мы не нашли этот хадис в такой формулировке в Энциклопедии пророческих хадисов, поэтому не выносим суждения о его степени. Спросите знатоков хадисов.",
+  "zh": "我们在《先知圣训百科》中没有找到这段措辞的圣训，因此不对其等级作出判断。请向圣训学者请教。",
+  "sw": "Hatukuipata hadithi hii kwa maneno haya katika Ensaiklopidia ya Hadithi za Mtume, kwa hiyo hatutoi hukumu juu ya daraja yake. Waulize wanazuoni wa hadithi.",
+  "ha": "Ba mu sami wannan hadisi da waɗannan kalmomi a Kundin Hadisan Annabi ba, don haka ba mu yanke hukunci a kan darajarsa ba. Ka tambayi malaman hadisi.",
+  "de": "Wir haben diesen Hadith in diesem Wortlaut nicht in der Enzyklopädie der prophetischen Hadithe gefunden und urteilen daher nicht über seine Einstufung. Frage die Gelehrten des Hadith.",
+  "ps": "دا حدیث مو په دې الفاظو د نبوي احادیثو په پوهنغونډ کې ونه موند، نو د هغه د درجې په اړه حکم نه کوو. له حدیث پوهانو وپوښتئ.",
+  "uz": "Бу ҳадисни бу лафзлар билан Набавий ҳадислар энциклопедиясидан топмадик, шунинг учун унинг даражаси ҳақида ҳукм чиқармаймиз. Ҳадис уламоларидан сўранг.",
+  "bs": "Ovaj hadis s ovim riječima nismo pronašli u Enciklopediji poslaničkih hadisa, pa ne donosimo sud o njegovom stepenu. Upitaj učenjake hadisa.",
+  "so": "Xadiiskan erayadan kuma aanaan helin Insaykloobiidiyada Axaadiista Nabiga, sidaas darteed ma xukumayno darajadiisa. Weydii culimada xadiiska."
  }
 }

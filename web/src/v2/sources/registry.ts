@@ -4,6 +4,7 @@
 import type { Lang } from '../../../../shared/api'
 import data from '../../../../data/sources.json'
 import { numberLocale } from '../../i18n'
+import { localizeData } from '../../i18n/pack-core'
 import { gregorianText } from '../daily/format'
 
 /** Per-language text, or a proper name that is the same in every language (written as is, left to right). */
@@ -45,6 +46,8 @@ export type Source = {
   flag?: 'qf' | 'roots' | 'roots-qac'
 }
 
+// The texts in the later languages from their packs (web/src/i18n/pack-core.ts); `versions` is a release per language, not text.
+localizeData('data/sources.json', data, ['versions'])
 export const GROUPS = data.groups as Group[]
 export const SOURCES = data.sources as unknown as Source[]
 export const sourceById = (id: string) => SOURCES.find((s) => s.id === id)

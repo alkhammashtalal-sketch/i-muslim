@@ -5,6 +5,7 @@
 // «الفتوى {n}» and the Supreme Court line come from strings-today.ts.
 import type { Lang } from '../../../../../shared/api'
 import type { Plural } from '../strings-today'
+import { withPacks } from '../../../i18n/pack-core'
 
 const en = {
   adhkar: 'Adhkar of fasting',
@@ -307,4 +308,4 @@ const hi: RamadanStrings = {
   noCalendar: 'यह डिवाइस उम्मुल-क़ुरा कैलेंडर नहीं देता, इसलिए महीने के दिन नहीं दिखाए जा सकते।',
 }
 
-export const RAMADAN: Record<Lang, RamadanStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const RAMADAN: Record<Lang, RamadanStrings> = withPacks<RamadanStrings>('web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

@@ -5,6 +5,8 @@
 import type { Lang } from '../../../../../shared/api'
 import type { PhaseName } from './engine/astro'
 import type { HomeLook } from './look'
+import { withPacks } from '../../../i18n/pack-core'
+import type { BaseLang } from '../../../../../shared/langs'
 
 export type SkyText = {
   section: string
@@ -50,7 +52,7 @@ export type SkyText = {
   failed: string
 }
 
-export const SKY_TEXT: Record<Lang, SkyText> = {
+const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   ar: {
     section: 'مظهر يومك',
     hint: 'السماء محسوبة لمدينتك ووقتك.',
@@ -382,4 +384,5 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     failed: 'आकाश अभी नहीं दिखाया जा सका, इसलिए मूल दिखाया गया।',
   },
 }
+export const SKY_TEXT: Record<Lang, SkyText> = withPacks<SkyText>('web/src/v2/home/sky/strings.ts#SKY_TEXT', SKY_TEXT_BASE)
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))

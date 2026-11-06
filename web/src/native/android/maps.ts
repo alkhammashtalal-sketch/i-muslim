@@ -8,11 +8,13 @@
 // The manifest lists Google Maps' package and the geo: scheme in <queries>, so Android lets the app see them.
 import { AppLauncher } from '@capacitor/app-launcher'
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 export const GOOGLE_MAPS = 'com.google.android.apps.maps'
 
 /** The word searched, in the interface language; «مسجد» for any other. */
-export const MOSQUE_WORD: Record<Lang, string> = {
+const MOSQUE_WORD_BASE: Record<BaseLang, string> = {
   ar: 'مسجد',
   en: 'mosque',
   ur: 'مسجد',
@@ -24,6 +26,7 @@ export const MOSQUE_WORD: Record<Lang, string> = {
   bn: 'মসজিদ',
   hi: 'मस्जिद',
 }
+export const MOSQUE_WORD: Record<Lang, string> = withPacks<string>('web/src/native/android/maps.ts#MOSQUE_WORD', MOSQUE_WORD_BASE)
 const word = (lang: string) => MOSQUE_WORD[lang as Lang] ?? 'مسجد'
 
 export const googleMapsSearch = (lang: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(word(lang))}`
