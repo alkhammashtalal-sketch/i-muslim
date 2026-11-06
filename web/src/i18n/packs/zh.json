@@ -4,7 +4,15 @@
   "language": "Chinese (Simplified)",
   "status": "machine translation (add-on 0072-add152 §3 أ3): every string translated from the English beside the Arabic by Claude Opus 5.5 with the language's glossary (relay/w1/0072-review-queue/langs/zh/glossary.json: the Islamic terms as QuranEnc's and HadeethEnc's translators write them); not reviewed by people. Marked «ترجمة آلية» in the app as the eight are.",
   "no_sacred_text": "Interface strings only: no ayah, hadith, word meaning or tafsir is translated here (those come from QuranEnc and HadeethEnc alone).",
-  "generated": "2026-11-06"
+  "generated": "2026-11-06",
+  "same_as_english": [
+   "data/sources.json/sources.photo-aldosari.published",
+   "data/sources.json/sources.qul-roots.by",
+   "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
+   "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
+   "web/src/v2/reading/display-strings.ts#DISPLAY/amiri",
+   "web/src/v2/reading/display-strings.ts#DISPLAY/amiriQuran"
+  ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
   "lead": "“穆斯林”应用为您展示《古兰经》和先知圣行中来自权威来源的经文，逐字呈现，并附出处和链接，同时提供帮助您度过每一天的内容。",
@@ -85,7 +93,7 @@
   "generatedTag": "根据以上文本生成的解释",
   "explanationRefs": "参考资料",
   "tafsirFrom": "所依据的经注",
-  "fullText": "全文",
+  "fullText": "查看全文",
   "copyWithRef": "连同出处复制",
   "copied": "已复制",
   "share": "分享",

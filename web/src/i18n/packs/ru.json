@@ -4,7 +4,28 @@
   "language": "Russian",
   "status": "machine translation (add-on 0072-add152 §3 أ3): every string translated from the English beside the Arabic by Claude Opus 5.5 with the language's glossary (relay/w1/0072-review-queue/langs/ru/glossary.json: the Islamic terms as QuranEnc's and HadeethEnc's translators write them); not reviewed by people. Marked «ترجمة آلية» in the app as the eight are.",
   "no_sacred_text": "Interface strings only: no ayah, hadith, word meaning or tafsir is translated here (those come from QuranEnc and HadeethEnc alone).",
-  "generated": "2026-11-06"
+  "generated": "2026-11-06",
+  "same_as_english": [
+   "data/sources.json/sources.photo-abdulhakam.published",
+   "data/sources.json/sources.photo-alafasy.published",
+   "data/sources.json/sources.photo-alahmad.published",
+   "data/sources.json/sources.photo-alajmi.published",
+   "data/sources.json/sources.photo-aldosari.published",
+   "data/sources.json/sources.photo-alqatami.published",
+   "data/sources.json/sources.photo-alsudais.published",
+   "data/sources.json/sources.photo-nauina.published",
+   "data/sources.json/sources.photo-taher.published",
+   "data/sources.json/sources.qul-roots.by",
+   "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
+   "web/src/native/widget-strings.ts#WIDGET_STRINGS/sunan.comma",
+   "web/src/v2/cards/strings.ts#CARDS/navCard",
+   "web/src/v2/daily/strings-today.ts#TODAY/dayLabel",
+   "web/src/v2/hadith/strings-understand.ts#UNDERSTAND/prevLabel",
+   "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
+   "web/src/v2/home/strings.ts#HOME/cardLabel",
+   "web/src/v2/reading/display-strings.ts#DISPLAY/sizeNow",
+   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue"
+  ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
   "lead": "Приложение «Муслим» показывает вам тексты Благородного Корана и Сунны Пророка из одобренных источников, буква в букву, со ссылкой на источник, а также то, что поможет вам в течение дня.",
@@ -144,7 +165,7 @@
   "simpleMode": "Более простое объяснение для тех, кто недавно пришёл в ислам",
   "simpleModeHint": "Вы выбираете это сами; мы никогда не угадываем ваше происхождение.",
   "clearChat": "Очистить разговор",
-  "about": "О приложении",
+  "about": "Инфо",
   "install": "Установить приложение",
   "versionLine": "Версия {v}",
   "demoTitle": "Демонстрационные вопросы",
