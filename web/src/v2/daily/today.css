@@ -370,9 +370,10 @@
 }
 .dt-next-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 8px;
+  gap: 0 8px;
   margin-top: 2px;
 }
 .dt-next-name {
@@ -380,9 +381,12 @@
   font-weight: 600;
   line-height: 1.25;
 }
+/* At large text, a two-digit hour («11:37 AM» at 200 %, 375 wide) passed the card's edge: the time now goes under the
+ * prayer's name when the row has no room for both, whole, never broken inside (e2e v2-0072-a11y A5). */
 .dt-next-at {
   font-size: 1.625rem;
   font-weight: 500;
+  white-space: nowrap;
 }
 .dt-next-in {
   font-size: 1rem;
