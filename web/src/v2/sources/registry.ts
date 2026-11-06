@@ -32,6 +32,8 @@ export type Source = {
   termsLabel?: 'licence'
   termsUrl?: string
   licence?: { name: string; url: string }
+  /** Show `terms` as well as `licence` (QUL's roots: QUL's terms and the corpus's licence, add-on 0072-add149 §2). */
+  termsWithLicence?: boolean
   tail?: string
   tailLabel?: 'licence'
   /** The credit a licence asks for, word for word (the reciters' photos, reply 0047 §1): on the row and in its sheet. */

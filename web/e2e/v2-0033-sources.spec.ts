@@ -191,6 +191,28 @@ test.describe('the sheets', () => {
     if (SHOTS) await sheet.screenshot({ path: path.join(SHOTS, 'Sources-sheet-quranenc-fr.png'), animations: 'disabled' })
   })
 
+  test('QUL\'s roots (add-on 0072-add149 §2): the corpus\'s licence linked, and QUL\'s terms with the corpus\'s conditions, both', async ({ page }) => {
+    test.skip(!shownHere('roots'), 'the root search\'s data of this server is not QUL\'s')
+    await stubStatus(page)
+    for (const lang of ['ar', 'en'] as const) {
+      await page.goto(`/sources?lang=${lang}&theme=light`)
+      await page.locator('[data-source=qul-roots]').click()
+      const sheet = page.locator('dialog.v2-sheet[open]')
+      const s = SOURCES_UI[lang]
+      const dd = (l: string) => sheet.locator('.v2-src-row', { has: page.locator('dt', { hasText: new RegExp(`^${l}$`) }) }).locator('dd')
+      await expect(dd(s.rowLicence)).toContainText('GNU GPL v3')
+      await expect(dd(s.rowLicence).getByRole('link', { name: s.licenceLink })).toHaveAttribute('href', 'https://corpus.quran.com/license.jsp')
+      await expect(dd(s.rowTerms)).toContainText(lang === 'ar' ? 'رخصة جنو العمومية، الإصدار الثالث' : 'the GNU General Public License, version 3')
+      await expect(dd(s.rowTerms).getByRole('link', { name: s.termsLink })).toHaveAttribute('href', 'https://qul.tarteel.ai/faq')
+      // No person's name in the sheet (CLAUDE.md §14); no Latin letter inside the Arabic terms (CLAUDE.md §8).
+      await expect(sheet).not.toContainText(/Dukes|Kais/)
+      if (lang === 'ar') expect(/[A-Za-z]/.test(await dd(s.rowTerms).evaluate((e) => e.firstChild?.textContent ?? ''))).toBe(false)
+      if (SHOTS) await sheet.screenshot({ path: path.join(SHOTS, `Sources-sheet-qul-roots-${lang}.png`), animations: 'disabled' })
+      await page.keyboard.press('Escape')
+      await expect(sheet).toHaveCount(0)
+    }
+  })
+
   test('Arabic reader: QuranEnc says each translation has its version (no Arabic translation of the meanings)', async ({ page }) => {
     await stubStatus(page)
     await page.goto('/sources?lang=ar&theme=light')
