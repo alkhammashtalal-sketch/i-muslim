@@ -10,7 +10,7 @@ import path from 'node:path'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import type { Env } from '../src/index'
 import { resetToken } from '../src/qf'
-import { handleQfExtras, MUSHAF_SYNC_SPAN, pagesOfSnapshot, syncWord, type ExtrasConfig } from '../src/qf-extras'
+import { handleQfExtras, MUSHAF_SYNC_SPAN, pagesOfSnapshot, SYNC_PARSE, syncWord, type ExtrasConfig } from '../src/qf-extras'
 import config from '../src/config/qf-extras.json'
 import { memoryStore } from '../../web/src/quran/mushaf/blob-store'
 import { createPackages, deletePrint, extrasOf, isQuotaError, RESYNC_MS, type Deps } from '../../web/src/quran/mushaf/packages'
@@ -116,7 +116,7 @@ describe('the worker: a print\'s page words by Content Sync (GET /api/qf/mushaf/
     const q = fakeQf(snapshot('v2'))
     for (let from = 1; from <= 604; from += 50) expect((await get(`/api/qf/mushaf/v2?from=${from}&to=${Math.min(604, from + 49)}`, SYNC, q.fetcher))!.status).toBe(200)
     expect(q.calls.filter((c) => c.includes('/snapshots/')).length).toBe(1)
-    expect([...store.keys()]).toEqual(['https://w.test/api/qf/mushaf/v2/whole'])
+    expect([...store.keys()]).toEqual([`https://w.test/api/qf/mushaf/v2/whole?parse=${SYNC_PARSE}`])
   })
   it('the reading of a row: other record types and rows without a page, line or code are left out', () => {
     expect(syncWord({ record_type: 'mushaf', id: 1, page_number: 1 }, 'v2')).toBeNull()

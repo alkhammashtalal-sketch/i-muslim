@@ -14,14 +14,14 @@ const PAGES = [27, 177, 226, 254, 262, 293, 309, 311, 334, 341, 348, 365, 367, 3
 const row = (print: 'v4' | 'v2' | 'v1', n: number) => ACCEPTED.find((x) => x.print === print && x.row === n)!
 
 describe('the list (accepted-diffs.ts)', () => {
-  it('36 rows on the 28 pages; 1439 all (row 4, 13:37, with the print\'s lines of add144 §1), 1422 without rows 34 and 35 (page 593), 1405 all', () => {
+  it('36 rows on the 28 pages; 1439 all (row 4, 13:37, with the print\'s lines of add144 §1), 1422 all (rows 34 and 35, page 593, after the Complex\'s QCF2593.ttf was read: add150 §6), 1405 all', () => {
     const rows = (p: string) => ACCEPTED.filter((x) => x.print === p).map((x) => x.row)
     expect(rows('v1')).toEqual(Array.from({ length: 36 }, (_, i) => i + 1))
     expect(rows('v4')).toEqual(rows('v1'))
-    expect(rows('v2')).toEqual(rows('v1').filter((r) => r !== 34 && r !== 35))
+    expect(rows('v2')).toEqual(rows('v1'))
     expect(new Set(ACCEPTED.map((x) => x.page))).toEqual(new Set(PAGES))
     expect(acceptedFor('v4', 254).map((x) => [x.row, x.key, x.draw])).toEqual([[4, '13:37', 'split']])
-    expect(acceptedFor('v2', 593)).toEqual([])
+    expect(acceptedFor('v2', 593).map((x) => [x.row, x.key])).toEqual([[34, '89:17'], [35, '89:21']])
   })
   it('glyphs are joined or split in 1439 alone, where its print shows it: 15:7 joined, 2:181, 8:6, 13:37, 37:130 split', () => {
     const moved = ACCEPTED.filter((x) => x.draw !== 'as-is').map((x) => `${x.print} ${x.key} ${x.draw}`)

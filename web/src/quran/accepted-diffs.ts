@@ -16,8 +16,9 @@
 //   'split'  one QF word drawn as two, one glyph each, QF's space between them dropped (1439: two words in the print).
 // 1439 13:37 (page 254): the print ends line 6 with «بعد» and starts line 7 with «ما»; QF's one word holds the two
 // glyphs at the end of line 6. Split here, and the print's lines (add144 §1, mushaf/lines-1439.ts) put «ما» on line 7.
-// Left out, so their page keeps the Complex's text: 1422 89:17, 89:21 (page 593: the Complex's QCF2593.ttf in that
-// archive does not open, so there is nothing to check against).
+// 1422 89:17, 89:21 (page 593): the Complex's QCF2593.ttf in that archive did not open with libarchive; read with the
+// official 7-Zip 23.01 (Talal, add-on 0072-add150 §6; sha256 601c7e86…dcf0d, 364,108 bytes), its 145 glyphs of the page
+// are pixel for pixel QF's, at the same widths (relay/w1/0072-review-queue/verify-1.2/p593/), so the two rows are (أ).
 export type PrintKey = 'v4' | 'v2' | 'v1'
 export type Draw = 'as-is' | 'join' | 'split'
 export type AcceptedDiff = { print: PrintKey; row: number; page: number; key: string; at: number; qf: string[]; complex: string[]; draw: Draw }
@@ -66,7 +67,7 @@ const ROWS: [number, number, string, number, string[], string[]][] = [
  *  13:37, with the print's lines of add144 §1: «بعد» ends line 6, «ما» starts line 7). */
 const V4: Record<number, Draw> = { 1: 'split', 2: 'split', 4: 'split', 5: 'join', 19: 'split' }
 const V4_OUT = new Set<number>()
-const V2_OUT = new Set([34, 35])
+const V2_OUT = new Set<number>()
 
 export const ACCEPTED: AcceptedDiff[] = (['v4', 'v2', 'v1'] as const).flatMap((print) =>
   ROWS.filter(([row]) => !(print === 'v4' ? V4_OUT : print === 'v2' ? V2_OUT : new Set<number>()).has(row)).map(([row, page, key, at, qf, complex]) => ({
