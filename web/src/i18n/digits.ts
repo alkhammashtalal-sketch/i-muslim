@@ -17,6 +17,30 @@ const NAMED: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext'
 // Arabic script; tl is fil to CLDR.
 const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans', ku: 'ckb', tl: 'fil' }
 
+// Where this engine carries no dates for a language, Intl falls to the device's own language (an Arabic phone wrote
+// a Yoruba date as «الجمعة، 6 نوفمبر 2026»): Chrome and Android's WebView have no Central Kurdish or Yoruba, and only
+// a stub of Azerbaijani («M11», «Fri»); Safari and Node have all three. There the nearest locale that does write them
+// stands in, its digits still the language's own: Central Kurdish takes Iraqi Arabic (تشرين الثاني, as Sorani says
+// تشرینی دووەم), Yoruba and Azerbaijani English, as the app does for any interface it lacks (add-on 0072-add152 §3).
+const NEAREST: Record<string, string> = { ckb: 'ar-IQ', yo: 'en', az: 'en' }
+// CLDR has no Umm al-Qura month names for Central Kurdish (it writes «Jumada I» in Latin letters inside the Kurdish
+// date, Safari and Node alike): there its Hijri dates take Iraqi Arabic's (جمادى الأولى) on every engine.
+const HIJRI_NEAREST: Record<string, string> = { ckb: 'ar-IQ' }
+const engineHas = new Map<string, boolean>()
+function hasDates(tag: string): boolean {
+  let ok = engineHas.get(tag)
+  if (ok === undefined) {
+    try {
+      const f = new Intl.DateTimeFormat(tag, { month: 'long' })
+      ok = f.resolvedOptions().locale.split('-')[0] === tag.split('-')[0] && !/^M\d/.test(f.format(new Date(2026, 10, 6)))
+    } catch {
+      ok = false
+    }
+    engineHas.set(tag, ok)
+  }
+  return ok
+}
+
 /** The numbering system named in the tag for a language, or null where its CLDR default is taken as it is. */
 export const namedNumbering = (lang: string): string | null => NAMED[lang.split('-')[0].toLowerCase()] ?? null
 
@@ -33,7 +57,8 @@ export const numberingSystem = (lang: string): string => {
  *  'en'. `ca` adds a calendar (the extension keys in BCP 47 order: ca before nu), `region` a region subtag (ar-SA). */
 export function numberLocale(lang: string, opts: { ca?: string; region?: string } = {}): string {
   const base = SCRIPT_TAG[lang] ?? lang.split('-u-')[0]
-  const tag = opts.region ? `${base.split('-')[0]}-${opts.region}` : base
+  const own = (opts.ca?.startsWith('islamic') && HIJRI_NEAREST[base]) || (NEAREST[base] && !hasDates(base) ? NEAREST[base] : base)
+  const tag = opts.region ? `${own.split('-')[0]}-${opts.region}` : own
   const keys = [opts.ca ? `ca-${opts.ca}` : '', namedNumbering(base) ? `nu-${namedNumbering(base)}` : ''].filter(Boolean)
   return keys.length ? `${tag}-u-${keys.join('-')}` : tag
 }

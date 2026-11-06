@@ -876,7 +876,7 @@
   "tools.goals": "என் இலக்குகள்",
   "setCity": "தொழுகை நேரங்களுக்கு உங்கள் நகரத்தை அமையுங்கள்",
   "nextLineLabel": "தொழுகை நேரங்கள்: {prayer} {when}",
-  "inDuration": "{d} இல்",
+  "inDuration": "இன்னும் {d}",
   "hours.one": "{n} மணி நேரம்",
   "hours.other": "{n} மணி நேரம்",
   "minutes.one": "{n} நிமிடம்",
@@ -1070,7 +1070,7 @@
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "அடுத்த தொழுகை",
   "remaining": "மீதம்",
-  "after": "{t} இல்",
+  "after": "இன்னும் {t}",
   "ayahOfDay": "இன்றைய வசனம்",
   "hadithOfDay": "இன்றைய ஹதீஸ்",
   "tasbih": "தஸ்பீஹ்",

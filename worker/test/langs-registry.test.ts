@@ -39,6 +39,10 @@ describe('the registry', () => {
     expect(langTag('ku')).toBe('ckb')
     expect(Intl.getCanonicalLocales('tl')[0]).toBe('fil')
     expect(new Intl.DateTimeFormat(numberLocale('ku' as never), { month: 'long' }).format(new Date(2026, 10, 6))).toMatch(/^[\u0600-\u06FF ]+$/)
+    // CLDR has no Hijri month names for Central Kurdish («Jumada I» in Latin letters): Iraqi Arabic's stand in, Arabic-Indic digits kept
+    const hijri = new Intl.DateTimeFormat(numberLocale('ku' as never, { ca: 'islamic-umalqura' }), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 10, 6, 12)))
+    expect(hijri).toMatch(/جمادى/)
+    expect(hijri).not.toMatch(/[A-Za-z0-9]/)
     expect(langTag('xx')).toBe('xx')
   })
 
