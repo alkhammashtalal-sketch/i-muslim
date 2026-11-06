@@ -325,7 +325,7 @@ export const CHROME: Partial<Record<Lang, Chrome>> = {
     readH: 'Ne okunur',
     howH: 'Delil',
     rulingH: 'Hükmü',
-    mapH: 'Ders ve metinleri',
+    mapH: 'Dersin haritası ve metinleri',
     contentNote: 'Bu dersin içeriği, incelendiği şekliyle İngilizcedir ve Arapça metin her zaman gösterilir. Bu sayfadaki başlıklar makine çevirisidir.',
   },
   fr: {

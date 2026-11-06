@@ -85,7 +85,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
   },
   tr: {
     name: 'Open-Meteo',
-    tempFrom: 'Şu anki sıcaklık {n}, hava durumu verisi {name}',
+    tempFrom: 'Şu anki sıcaklık {n}, hava durumu verisi {name} kaynağından',
     title: 'Şu anki hava',
     by: 'Hava durumu verisi: {name}',
     states: { clear: 'Açık', partly: 'Parçalı bulutlu', cloudy: 'Bulutlu', rain: 'Yağmurlu' },

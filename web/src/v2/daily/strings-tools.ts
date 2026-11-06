@@ -457,8 +457,8 @@ const tr: ToolStrings = {
   readInTimes: { morning: 'Sabah {times} okuyun:', evening: 'Akşam {times} okuyun:' },
   readNight: 'Gece okuyun:',
   readSleep: 'Uyumadan önce okuyun:',
-  cat: { '301': 'Sabah ve akşam', '465': 'Namaz', '313': 'Dualar', '302': 'Genel zikirler', '303': 'Ev', '306': 'Mescit', '307': 'Sıkıntı', '308': 'Çeşitli durumlar', morning: 'Sabah zikirleri', evening: 'Akşam zikirleri' },
-  hadithSource: 'Tercümeli Hadis Ansiklopedisi',
+  cat: { '301': 'Sabah ve akşam', '465': 'Namaz', '313': 'Me’sur dualar', '302': 'Genel zikirler', '303': 'Ev', '306': 'Mescit', '307': 'Sıkıntı', '308': 'Çeşitli durumlar', morning: 'Sabah zikirleri', evening: 'Akşam zikirleri' },
+  hadithSource: 'Tercümeli Nebevî Hadisler Ansiklopedisi',
   hadithNo: 'Hadis {n}',
   sourceAbout: 'Kaynak hakkında: {name}',
   openSource: 'Hadisi sitesinde aç',
@@ -470,7 +470,7 @@ const tr: ToolStrings = {
   adhkarNote: 'Hadisi ansiklopedideki gibi tam gösteriyor, açık olduğunda söylediğiniz zikri vurguluyoruz. Sayaç, hadis sayıyı belirttiğinde görünür.',
   loading: 'Yükleniyor…',
   failed: 'Metin henüz gelmedi.',
-  retry: 'Tekrar dene',
+  retry: 'Tekrar deneyin',
   empty: 'Bu bölümde bir şey yok.',
   translationLabel: 'Ansiklopedi tercümesi',
   tapHint: 'Daireye ya da ekranın herhangi bir yerine dokunun',
@@ -487,7 +487,7 @@ const tr: ToolStrings = {
   wordsGroup: 'Zikir',
   namesIntro: 'Şeyh İbn Useymîn’in Kur’an ve Sünnet’ten topladığı doksan dokuz isim: Kur’an’dan {q}, Sünnet’ten {s}. Kaynaklarımızda bulduğumuz yerde delili de verilir.',
   whyNotFamous: 'Neden meşhur liste değil?',
-  bookBy: 'Şeyh İbn Useymîn',
+  bookBy: 'Şeyh İbn Useymîn’in eseri',
   searchName: 'İsim ara',
   nameSheet: 'Allah’ın isimlerinden biri',
   evidence: 'Delil: {ref}',
@@ -504,6 +504,8 @@ const tr: ToolStrings = {
   wordsPending: 'Kaynak bekleniyor',
   wordsNote: 'Her kelimenin altında sizin dilinizde anlamı, ardından onaylı tercümeden ayetin tamamının anlamı.',
   close: 'Kapat',
+  tasbihUnit: '{n} tesbih',
+  bookName: 'el-Kavâidü\'l-Müslâ',
 }
 
 const fr: ToolStrings = {

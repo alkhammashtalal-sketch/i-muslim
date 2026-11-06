@@ -224,7 +224,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     qiblaMark: 'Kıble işareti',
     qiblaHint: 'Bulunduğunuz yerden kıble yönünü gösterir.',
     qiblaStyles: { A: 'Küp', B: 'Levha' },
-    scene: '{place} gökyüzü şimdi',
+    scene: 'Şu an {place} gökyüzü',
     moon: 'Ay',
     night: '{date} gecesi',
     today: 'Bugün, {date}',

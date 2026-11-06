@@ -196,7 +196,7 @@ const tr: AboutStrings = {
     listen: { name: 'Tilavet', text: 'Sureyi veya ayeti mp3quran.net’teki kârilerin sesinden dinleyin; bir sureyi ya da Kur’an’ın tamamını indirip internetsiz dinleyin.' },
     hadith: {
       name: 'Hadis',
-      text: 'Her hadisin Çevrilmiş Nebevî Hadisler Ansiklopedisi’nden kendi sayfası vardır: metni, derecesi ve tahrici, şerhi ve faydaları; ansiklopedi çevirdiyse bunların sizin dilinizdeki çevirisi.',
+      text: 'Her hadisin Tercümeli Nebevî Hadisler Ansiklopedisi’nden kendi sayfası vardır: metni, derecesi ve tahrici, şerhi ve faydaları; ansiklopedi çevirdiyse bunların sizin dilinizdeki çevirisi.',
     },
     day: { name: 'Günün kartları', text: "Ana sayfada: hicrî ve miladî tarih ile altında hadisiyle birlikte sıradaki özel gün, günün ayeti ve Sahîh-i Buhârî ya da Sahîh-i Müslim’den günün hadisi. Tarih kartının ve sayfanın üstündeki gökyüzü günün vakitlerine göre değişir; yalnızca süsleme içindir." },
     prayer: {
@@ -205,15 +205,15 @@ const tr: AboutStrings = {
     },
     adhkar: {
       name: 'Zikirler ve tesbih',
-      text: 'Sabah, akşam, namaz ve diğer zikirler, Kur’ân-ı Kerîm’deki ve Çevrilmiş Nebevî Hadisler Ansiklopedisi’ndeki metinleriyle; her durumun zikirleri; ve tesbih sayacı.',
+      text: 'Sabah, akşam, namaz ve diğer zikirler, Kur’ân-ı Kerîm’deki ve Tercümeli Nebevî Hadisler Ansiklopedisi’ndeki metinleriyle; her durumun zikirleri; ve tesbih sayacı.',
     },
     calendar: { name: 'Takvim', text: 'Ümmü’l-Kurâ takvimine göre hicrî ay; oruç tutulması müstehap olan günler ve hadisleriyle birlikte özel günler.' },
     goals: { name: 'Hedeflerim', text: "Kendi seçtiğiniz hedefler ve günlerinin sayısı; ayrıca «Beş vakit namaz»: her namaz için bir işaret ve beş vakti tamamladığınız günlerin sayısı. Hepsi yalnızca cihazınızda." },
     names: { name: 'Esmâ-i Hüsnâ', text: "Ana sayfada her gün Allah’ın bir ismi; kartı, Kur’ân-ı Kerîm’den veya sünnetten deliliyle ismin sayfasını açar, oradan da bütün Esmâ-i Hüsnâ listesine ulaşılır." },
     salaf: { name: "Selefin sözleri", text: "Yalnızca Arapça arayüzde, ana sayfada: her gün Selefin kısa bir sözü; el-Mektebetü’ş-Şâmile’deki klasik kitaplardan kendi lafzıyla, söyleyeni, kitabı, cildi ve sayfası ve sayfanın bağlantısıyla. Tercüme edilmez, bu yüzden diğer dillerde görünmez." },
     books: { name: 'Akaid kitapları', text: 'el-Usûlü’s-Selâse, Şurûtu’s-Salât, el-Kavâidü’l-Erba ve Kitâbü’t-Tevhîd; el-Mektebetü’ş-Şâmile’deki metinleriyle ve her sayfanın bağlantısıyla.' },
-    starter: { name: 'Buradan başlayın', text: 'İslam’ı yeni tanıyanlar için: on kısa adım; her adımda, cevabı onaylı kaynaklardan gösterilen bir soru.' },
-    lessons: { name: "Abdest ve namaz dersleri", text: "«Buradan başlayın» içinde: «Bana abdesti öğret» ve «Bana namazı öğret»; yüz hatları olmayan bir figürle adım adım, her adım Kur’ân-ı Kerîm’den veya sünnetten metni, kaynağı ve bağlantısıyla. Arapça ve İngilizce." },
+    starter: { name: 'Başlangıç yolu', text: 'İslam’ı yeni tanıyanlar için: on kısa adım; her adımda, cevabı onaylı kaynaklardan gösterilen bir soru.' },
+    lessons: { name: "Abdest ve namaz dersleri", text: "«Başlangıç yolu» içinde: «Bana abdesti öğret» ve «Bana namazı öğret»; yüz hatları olmayan bir figürle adım adım, her adım Kur’ân-ı Kerîm’den veya sünnetten metni, kaynağı ve bağlantısıyla. Arapça ve İngilizce." },
     app: {
       name: 'Telefon uygulamasında',
       text: 'Ana ekran widget’ları: sıradaki namaz, bugünün vakitleri, tarih, günün ayeti, günün hadisi, tesbih ve zikirler. Seçtiğiniz her namazın vaktinde bildirim. Kur’ân-ı Kerîm metni, et-Tefsîru’l-Müyesser ve zikirler uygulamanın içinde; internetsiz okunur.',

@@ -64,8 +64,8 @@ export const ENTRY_TEXT: Record<Lang, { title: string; hint: string; channel: st
   },
   tr: {
     title: 'Vakit girişi bildirimi için ayrı kanal',
-    hint: 'Beş vakit namazın girişindeki bildirim, yüksek önemli ayrı bir kanaldan gelir; böylece cihaz ayarlarında Muslim için «Namaz vakti girdi» kanalının tek başına Rahatsız Etmeyin’i aşmasına izin verebilirsin. Güneş doğuşu, vird ve zikirler dahil değildir.',
-    channel: 'Namaz vakti girdi',
+    hint: 'Beş vakit namazın girişindeki bildirim, yüksek önemli ayrı bir kanaldan gelir; böylece cihaz ayarlarında Muslim için «Namaz vakti girişi» kanalının tek başına Rahatsız Etmeyin’i aşmasına izin verebilirsiniz. Güneş doğuşu, vird ve zikirler dahil değildir.',
+    channel: 'Namaz vakti girişi',
   },
   fr: {
     title: 'Un canal à part pour l’alerte de l’heure de prière',

@@ -140,13 +140,13 @@ export const PKG: Record<Lang, PkgStrings> = {
     muallimNote: 'Catatan tentang bacaan guru', muallimLabel: 'Bacaan guru, ayat {aya}, {sura}',
   }),
   tr: machine({
-    size: 'Boyut {size}', preview: 'Önizleme', previewHide: 'Önizlemeyi gizle', previewNote: 'Bu baskıdan internetten bir sayfa; hiçbir şeyi cihazınızda tutulmaz.', previewOffline: 'Önizleme için internet bağlantısı gerekir.',
+    size: 'Boyut {size}', preview: 'Önizleme', previewHide: 'Önizlemeyi gizle', previewNote: 'Bu baskıdan internetten bir sayfa; hiçbir şey cihazınızda saklanmaz.', previewOffline: 'Önizleme için internet bağlantısı gerekir.',
     download: 'İndir ({size})', progress: 'İndiriliyor… {got} / {size}', progressLabel: '{name} indiriliyor', cancel: 'İndirmeyi durdur', resume: 'İndirmeye devam et', partial: '{size} içinden {got} indirildi ve saklandı.', retry: 'Yeniden dene',
     errIntegrity: 'Uygulamada saklanan parmak izine uymayan bir dosya geldi; saklanmadı ve indirme durdu.', errNetwork: 'İndirme şu an sürdürülemedi. Gelenler saklandı; dilediğinizde devam edin.', errOffline: 'Şu an bağlantı yok ve indirme internet gerektirir.', errQuota: 'Cihazınızda şu an bu baskıya yer yok.', errStorage: 'Cihazınıza kaydedilemedi.', errManifest: 'Bu baskının parmak izleri uygulamada yok, bu yüzden indirilmez.', errUnavailable: 'Bu baskının dosyaları şu an sunucumuzda yok. Gelenler saklandı; daha sonra yeniden deneyin.',
     ready: 'Cihazınızda ve internetsiz çalışır.', readyOnline: 'Cihazınızda. Sayfalarının kelimeleri çevrimiçiyken sunucumuzdan gelir.', syncing: 'Sayfa kelimeleri hazırlanıyor…', wordsFailed: 'Sayfa kelimeleri şu an hazırlanamadı; çevrimiçiyken yeniden denenir.',
     deleteIt: 'Cihazımdan sil', deleteConfirm: '{name} cihazınızdan silinsin mi? Okuma «Sayfasız mushaf metni»ne döner.', keep: 'Kalsın', sizeNote: 'Her baskı sizin seçtiğiniz bir indirmedir, boyutu önce yazılır. Her dosya saklanmadan ve gösterilmeden önce parmak iziyle eşleştirilir.',
     qcfText: '1422 H baskısının sayfa yazısıyla', qcfTextNote: 'Kompleksin kendi kelimeleri, harfi harfine uyduğunda mushafın sayfa yazısıyla, yoksa Kompleksin yazı tipiyle. Baskı cihazınızda değilse bağlantı gerekir.',
-    muallimNote: 'Öğretici kıraat hakkında bir not', muallimLabel: 'Öğretici kıraat, ayet {aya}, {sura}',
+    muallimNote: 'Muallim kıraati hakkında bir not', muallimLabel: 'Muallim kıraati, ayet {aya}, {sura}',
   }),
   fr: machine({
     size: 'Taille {size}', preview: 'Aperçu', previewHide: 'Masquer l’aperçu', previewNote: 'Une page de cette édition depuis internet ; rien n’est gardé sur votre appareil.', previewOffline: 'L’aperçu demande une connexion internet.',
