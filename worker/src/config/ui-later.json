@@ -59,6 +59,16 @@
   "referralTitle": "Этот вопрос требует фетвы от компетентной инстанции",
   "abstainBody": "Я не нашёл в одобренных источниках текста, соответствующего вашему вопросу, и не создаю текстов от себя."
  },
+ "so": {
+  "errRateLimited": "Waxaad gaartay xadka su'aalaha maanta. Waan ku faraxsanaan lahayn su'aashaada berri.",
+  "errAnswersLimited": "Jawaabaha cusub ee maanta way dhammaadeen; waan ku faraxsanaan lahayn su'aashaada berri. Inta kale ee barnaamijka way diyaar tahay, oo ay ku jiraan su'aalaha inta badan la weydiiyo iyo jawaabihii hore.",
+  "errBurst": "Su'aalo badan ayaa yimid waqti gaaban gudihiis. Fadlan mar kale weydii daqiiqad kadib.",
+  "errMonthlyCap": "Jawaabaha cusub waa la joojiyay ilaa bilowga bisha soo socota. Inta kale ee barnaamijka way diyaar tahay, oo ay ku jiraan su'aalaha inta badan la weydiiyo iyo jawaabihii hore.",
+  "errBadInput": "Su'aashu waxay noqon kartaa ilaa 500 xaraf; waad yara soo gaabin kartaa.",
+  "errServer": "Wax ayaa ka khaldamay dhinacayaga. Fadlan mar kale isku day.",
+  "referralTitle": "Su'aashan waxay u baahan tahay fatwo ka timaadda hay'ad ku takhasustay",
+  "abstainBody": "Kama aanan helin ilaha la isku halleyn karo qoraal ku habboon su'aashaada, mana abuuro qoraallo aniga iga yimid."
+ },
  "sw": {
   "errRateLimited": "Umefikia kikomo cha maswali ya leo. Tutafurahi kupokea swali lako kesho.",
   "errAnswersLimited": "Majibu mapya ya leo yamekwisha; tutafurahi kupokea swali lako kesho. Sehemu nyingine ya programu inapatikana, pamoja na maswali yanayoulizwa mara kwa mara na majibu ya awali.",

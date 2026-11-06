@@ -78,7 +78,7 @@ export const LANG_REGISTRY = [
   { code: 'ps', native: 'پښتو', english: 'Pashto', dir: 'rtl', tag: 'ps', numbering: 'arabext', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'pashto_rwwad', mokhtasar: 'pashto_mokhtasar', hadeethenc: 'ps', wbw: null, store: NONE },
   { code: 'uz', native: 'Ўзбекча', english: 'Uzbek (Cyrillic)', dir: 'ltr', tag: 'uz-Cyrl', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'uzbek_rwwad', mokhtasar: 'uzbek_mokhtasar', hadeethenc: 'uz', wbw: null, store: NONE },
   { code: 'bs', native: 'Bosanski', english: 'Bosnian', dir: 'ltr', tag: 'bs', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'bosnian_rwwad', mokhtasar: 'bosnian_mokhtasar', hadeethenc: 'bs', wbw: null, store: NONE },
-  { code: 'so', native: 'Soomaali', english: 'Somali', dir: 'ltr', tag: 'so', numbering: 'latn', status: 'waiting', waiting: 'strings', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'somali_yacob', mokhtasar: null, hadeethenc: 'so', wbw: null, store: NONE },
+  { code: 'so', native: 'Soomaali', english: 'Somali', dir: 'ltr', tag: 'so', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'somali_yacob', mokhtasar: null, hadeethenc: 'so', wbw: null, store: NONE },
 ] as const satisfies readonly LangEntry[]
 
 /** Every language of the registry, built or waiting. */
