@@ -39,6 +39,16 @@
   "referralTitle": "Этот вопрос требует фетвы от компетентной инстанции",
   "abstainBody": "Я не нашёл в одобренных источниках текста, соответствующего вашему вопросу, и не создаю текстов от себя."
  },
+ "sw": {
+  "errRateLimited": "Umefikia kikomo cha maswali ya leo. Tutafurahi kupokea swali lako kesho.",
+  "errAnswersLimited": "Majibu mapya ya leo yamekwisha; tutafurahi kupokea swali lako kesho. Sehemu nyingine ya programu inapatikana, pamoja na maswali yanayoulizwa mara kwa mara na majibu ya awali.",
+  "errBurst": "Maswali mengi yamefika kwa muda mfupi. Tafadhali uliza tena baada ya dakika moja.",
+  "errMonthlyCap": "Majibu mapya yamesitishwa hadi mwanzo wa mwezi ujao. Sehemu nyingine ya programu inapatikana, pamoja na maswali yanayoulizwa mara kwa mara na majibu ya awali.",
+  "errBadInput": "Swali linaweza kuwa na herufi hadi 500; unaweza kulifupisha kidogo.",
+  "errServer": "Kuna hitilafu upande wetu. Tafadhali jaribu tena.",
+  "referralTitle": "Swali hili linahitaji fatwa kutoka mamlaka husika",
+  "abstainBody": "Sikupata andiko katika vyanzo vilivyoidhinishwa linalolingana na swali lako, na mimi siundi maandiko yangu mwenyewe."
+ },
  "zh": {
   "errRateLimited": "您已达到今天的提问上限。欢迎您明天再来提问。",
   "errAnswersLimited": "今天的新回答已用完；欢迎您明天再来提问。应用的其余部分仍可使用，包括常见问题和以往的回答。",
