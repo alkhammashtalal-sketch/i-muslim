@@ -403,7 +403,7 @@ const bn: FastStrings = {
   heads: { before_ramadan: 'রমজানের এক বা দুই দিন আগে', doubt: 'সন্দেহের দিন', friday: 'জুমার দিন', sighting: 'চাঁদ দেখা' },
   tomorrow: 'আগামীকাল {day}: {status}',
   sighting: 'ক্যালেন্ডার অনুযায়ী; চাঁদ দেখার ঘোষণাই গ্রহণযোগ্য',
-  readWhole: 'পুরো হাদিস পড়ুন',
+  readWhole: 'পুরো হাদীস পড়ুন',
   opens: 'এর দলিল খোলে',
   noticeTitle: 'রোজার ক্যালেন্ডার',
   join: '{line}: {status}',
