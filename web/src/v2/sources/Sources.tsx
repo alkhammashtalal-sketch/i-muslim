@@ -38,6 +38,8 @@ function Row({ src, onOpen, status }: { src: Source; onOpen: (s: Source) => void
   const meta = rowMeta(src, lang, s, status)
   return (
     <button type="button" className="sr-row" aria-haspopup="dialog" onClick={() => onOpen(src)} data-source={src.id}>
+      {/* The row's grid is on this span, not the button: WebView 74 (Android 10) lays no grid inside a <button>. */}
+      <span className="sr-row-in">
       <span className="sr-row-text">
         <span className="sr-row-name">{isProper(src.name) ? <bdi dir="ltr">{text(src.name, lang)}</bdi> : text(src.name, lang)}</span>
         {/* A photo's row carries its credit word for word (reply 0047 §1); what it is used for is in its sheet. */}
@@ -66,6 +68,7 @@ function Row({ src, onOpen, status }: { src: Source; onOpen: (s: Source) => void
       {meta && <span className="sr-row-meta">{meta}</span>}
       <span className="sr-row-chev">
         <IconChevronEnd />
+      </span>
       </span>
     </button>
   )

@@ -37,10 +37,8 @@
   padding: 2px 16px;
 }
 .sr-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
+  display: flex;
   align-items: center;
-  column-gap: 10px;
   width: 100%;
   min-height: 64px;
   padding: 10px 0;
@@ -58,6 +56,16 @@
   outline: 2px solid var(--primary);
   outline-offset: -2px;
   border-radius: 12px;
+}
+/* The row's columns: on a span inside the button, since WebView 74 (Android 10) lays no grid inside a <button> (its
+ * date and chevron went under the text; the add150 device check). */
+.sr-row-in {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: 10px;
 }
 .sr-row-text {
   min-width: 0;
@@ -105,7 +113,7 @@
 }
 /* Narrow phones: the version or date goes under the line, the chevron stays at the end. */
 @media (max-width: 359px) {
-  .sr-row {
+  .sr-row-in {
     grid-template-columns: minmax(0, 1fr) auto;
   }
   .sr-row-meta {

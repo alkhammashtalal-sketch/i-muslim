@@ -57,7 +57,7 @@
 
 /* The sources' rows: the name keeps at least 7rem (112 px at the usual size, where it has more anyway; 224 px at
  * 200%), and the count wraps under itself in what is left. */
-:root .sr-row {
+:root .sr-row-in {
   grid-template-columns: minmax(min(7rem, 100%), 1fr) minmax(0, max-content) auto;
 }
 :root .sr-row-meta {

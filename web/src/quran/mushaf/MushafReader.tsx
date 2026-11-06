@@ -14,7 +14,7 @@ import { IcBookmark, IcPause, IcPlay, IcRepeat, IcSearch, IcStop } from '../../v
 import { IconChevronBack } from '../../components/Icons'
 import { IcAyat, IcDrop, IcHide, IcMushaf, IcNext, IcPaper, IcPrev } from './icons'
 import { RepeatSheet } from '../../v2/reading/RepeatSheet'
-import { pause, play, resume, setReciter, stop, useMuallim, useRecitation, useRecitedWord, useReciter } from '../recitation'
+import { loadQfReciters, muallimReciter, pause, play, resume, setReciter, stop, useMuallim, useRecitation, useRecitedWord, useReciter } from '../recitation'
 import { edition, type Edition } from './editions'
 import { useMushafPrefs } from './editions'
 import { MushafPage, type Mark } from './MushafPage'
@@ -234,9 +234,11 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   // «المعلّم»: al-Husary's Muallim from the page's first ayah, once our server lists him (his timings checked: the
   // worker's qf-extras `passed`); until then the ayah repetition, as before.
   const muallim = useMuallim(bars)
-  const teach = () => {
-    if (!muallim) return setSheet('repeat')
-    setReciter(muallim.read)
+  const teach = async () => {
+    // A press before the list arrived waits for it (on im29 the first press opened the repetition: add150's check).
+    const m = muallim ?? (await loadQfReciters().then(muallimReciter))
+    if (!m) return setSheet('repeat')
+    setReciter(m.read)
     const [ss, aa] = first
     play(ss, aa, SURA_AYAT[ss] ?? aa)
   }

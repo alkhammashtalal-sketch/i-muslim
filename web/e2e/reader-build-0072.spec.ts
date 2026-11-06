@@ -342,6 +342,11 @@ test('an ayah-end row whose number is not its ayah\'s: the page falls back to th
 })
 
 test('«المعلّم» while al-Husary\'s Muallim is not listed (his timings not yet passed): the ayah repetition, as before', async ({ page }) => {
+  // next lists him since add150 §4 (6 Nov 2026), so «not listed» is answered here.
+  await page.route('**/api/qf/reciters', async (r) => {
+    const res = await r.fetch()
+    await r.fulfill({ response: res, json: { ...(await res.json()), muallim: null } })
+  })
   await open(page, '/quran/page/50')
   await tapPaper(page)
   await page.getByRole('button', { name: 'المعلّم' }).click()
