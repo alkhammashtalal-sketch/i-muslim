@@ -30,3 +30,10 @@
   border-radius: 8px;
   background: var(--soft-box);
 }
+/* A source's link under a text (its line is 21 px): touched over 44 px, its line as it was (V2 rule 4; add-on
+   0072-add151, the audit's touch area). */
+:is(#lsn-prayer, #lsn-wudu) .src a {
+  display: inline-block;
+  padding-block: 11.5px;
+  margin-block: -11.5px;
+}

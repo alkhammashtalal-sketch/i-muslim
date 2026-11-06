@@ -187,9 +187,20 @@ function buildCss(file, id) {
 /* The app's own class names (.card, .btn, .dots, .ayah, .badge…) are not the page's: inside the lesson every element
    starts from the browser's defaults, as on its review page (an id outweighs the app's classes; SVG keeps its
    presentation attributes). The page's rules below, all under ${root}, then apply as they did there. */
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- WebView 74 reads neither :where() nor revert:
+   there the lesson keeps the app's base styles under its own rules (seen on im29, add-on 0072-add151) */
 ${root} :where(*:not(svg, svg *)) { all: revert; }
 `
-  return head + scopeBlock(css, root).replace(/\n{3,}/g, '\n\n')
+  return head + withFallbacks(scopeBlock(css, root)).replace(/\n{3,}/g, '\n\n')
+}
+
+// A colour of the «سماء» tokens over transparent, as WebView 74 and Safari 15 read it (they drop color-mix(): web/
+// stylelint-fallback-first.mjs, add-on 0072-add151 §2): each such declaration gets a plain one before it.
+const TOKEN_RGB = { gold: '201, 162, 74', green: '47, 107, 87', 'gold-dark': '121, 93, 36', warn: '164, 71, 45' }
+function withFallbacks(css) {
+  return css.replace(/([\w-]+): ([^;{}]*?)color-mix\(in srgb, var\(--([\w-]+)\) (\d+)%, transparent\)([^;{}]*);/g, (all, prop, pre, tok, pct, post) =>
+    TOKEN_RGB[tok] ? `${prop}: ${pre}rgba(${TOKEN_RGB[tok]}, ${Number(pct) / 100})${post}; ${all}` : all,
+  )
 }
 
 const wanted = args.length ? args : Object.keys(LESSONS)

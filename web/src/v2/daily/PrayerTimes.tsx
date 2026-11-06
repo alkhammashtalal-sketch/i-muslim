@@ -196,7 +196,7 @@ export function PrayerTimes() {
           {isNative() && <LockCountdown lang={lang} />}
           <section className="dt-card dt-rows" aria-label={s.timesTitle}>
             {SIX.map((n) => (
-              <div key={n} className={`dt-time${state.next.name === n && state.next.at.getTime() === state.today[n].getTime() ? ' is-next' : ''}`}>
+              <div key={n} className={`dt-time${state.next.name === n && state.next.at.getTime() === state.today[n].getTime() ? ' is-next' : ''}${sunanLine(n, lang, friday) ? ' has-sunan' : ''}`}>
                 <span className="dt-time-name" data-row-name={n}>
                   {sunanRowName(n, s.prayers[n], lang, friday)}
                   <SunanLineView prayer={n} friday={friday} />

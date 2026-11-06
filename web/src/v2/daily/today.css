@@ -892,6 +892,7 @@
   min-height: 28px;
   padding: 0 10px 0 9px;
   border-radius: 999px;
+  border: 1px solid rgba(47, 107, 87, 0.4);
   border: 1px solid color-mix(in srgb, var(--green) 40%, transparent);
   background: var(--green-bg);
   color: var(--green);
@@ -1010,6 +1011,8 @@
   gap: 2px;
   margin: 6px -6px 0;
 }
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read the five stay in one row:
+   5 × 44 px fit the card from 320 px up */
 @container (max-width: 17rem) {
   .dt-prayed-five {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1175,8 +1178,9 @@
   border: 0;
   background: transparent;
   color: var(--muted); /* the off state is a control's look: 3:1 at least, --faint is 2.6:1 (add-on 0072-add34 §ب3) */
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 .dt-adhan {
@@ -1186,8 +1190,9 @@
   border: 0;
   background: transparent;
   color: var(--faint);
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 .dt-adhan.is-on {
@@ -1248,7 +1253,8 @@
 .dt-sunan-side {
   color: var(--gold-dark);
 }
-.dt-time:has(.dt-sunan) {
+/* A class, not :has(.dt-sunan), which Android 10's WebView and Safari 15.0–15.3 do not read (add-on 0072-add151 §2). */
+.dt-time.has-sunan {
   padding-top: 6px;
   padding-bottom: 6px;
 }

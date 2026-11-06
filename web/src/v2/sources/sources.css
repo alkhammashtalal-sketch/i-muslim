@@ -313,10 +313,14 @@
   cursor: pointer;
 }
 /* The chosen one is light (V2 rule 4): --tint-blue and a 1.5 border in --primary. */
-.sr-chip:has(input:checked) {
+/* A class, not :has(input:checked): Android 10's WebView and Safari 15.0–15.3 do not read :has(), and the choice did
+ * not show there (add-on 0072-add151 §2). */
+.sr-chip.is-checked {
   background: var(--tint-blue);
   border: 1.5px solid var(--primary);
 }
+/* Only a keyboard's focus ring: without :has() (the engines above) the chip has none. */
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- a focus ring alone, see above */
 .sr-chip:has(input:focus-visible) {
   outline: 2px solid var(--primary);
   outline-offset: 2px;

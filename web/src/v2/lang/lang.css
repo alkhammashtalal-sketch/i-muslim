@@ -7,6 +7,7 @@
 /* The picker is a locked first screen (the welcome's «اللغة», 0072-add28 §4) and was AA already: its rows' muted on
  * white is 4.8:1 and its notes are mixed as above. It keeps the muted it was approved with (add-on 0072-add34 §ب3
  * darkened the token elsewhere). */
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- without :has() the global, darker tokens stay */
 .dt-screen:has(.lp-search) {
   --muted: #7c7162;
   --gold-dark: #94712c;
@@ -83,8 +84,9 @@
   background: transparent;
   color: var(--text);
   border-radius: 999px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 
@@ -213,6 +215,8 @@
 /* A narrow card (320 px, or large text): a badge that does not fit beside the name goes under it (with the check)
  * instead of squeezing the name. 17em of the card's own text size: the longest name with the widest badge needs
  * about 16. */
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read (WebView 74, Safari 15) the
+   badge stays beside the name and the name wraps: narrower, never cut */
 @container lpcard (max-width: 17em) {
   .lp-row {
     flex-wrap: wrap;

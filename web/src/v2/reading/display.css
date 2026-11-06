@@ -111,6 +111,7 @@
 .reader-index .rd-shortcuts {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- two by two above where it is not read */
 @container (min-width: 21em) {
   .reader-index .rd-shortcuts {
     grid-template-columns: repeat(4, minmax(0, 1fr));

@@ -580,8 +580,9 @@
   background: transparent;
   color: var(--muted);
   border-radius: 999px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 .v2-act[aria-pressed='true'] {
@@ -598,6 +599,7 @@ dialog.v2-sheet {
   border: 0;
   width: 100%;
   max-width: var(--col);
+  max-height: calc(100vh - 120px);
   max-height: calc(100dvh - 120px);
   border-radius: 28px 28px 0 0;
   background: var(--card);

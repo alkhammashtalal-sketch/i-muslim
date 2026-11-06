@@ -487,12 +487,14 @@ export async function connection(): Promise<'wifi' | 'cellular' | 'none' | 'unkn
   return c?.type === 'cellular' ? 'cellular' : c?.type === 'wifi' ? 'wifi' : 'unknown'
 }
 
-/** Bytes for people, in their language: «١٫٢ غيغابايت», "120 MB". */
+/** Bytes for people, in their language: «١٫٢ غ.ب», "120 MB". `lang` is the interface language or a number locale; Arabic
+ *  always takes Eastern Arabic digits, as every other number of the interface (numberLocale in src/i18n): a plain 'ar' gave
+ *  «تنزيل (90 م.ب)» beside «آياتها ٢٨٦» (add-on 0072-add151 §1.3). */
 export function formatBytes(bytes: number, lang: string): string {
   const gb = bytes >= 1e9
   const v = gb ? bytes / 1e9 : bytes / 1e6
   try {
-    return new Intl.NumberFormat(lang, { style: 'unit', unit: gb ? 'gigabyte' : 'megabyte', unitDisplay: 'short', maximumFractionDigits: v < 10 ? 1 : 0 }).format(v)
+    return new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang, { style: 'unit', unit: gb ? 'gigabyte' : 'megabyte', unitDisplay: 'short', maximumFractionDigits: v < 10 ? 1 : 0 }).format(v)
   } catch {
     return `${v.toFixed(v < 10 ? 1 : 0)} ${gb ? 'GB' : 'MB'}`
   }

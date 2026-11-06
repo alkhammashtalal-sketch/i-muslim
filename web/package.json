@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "node ../scripts/ingest/qurancomplex-uthmani.mjs --if-raw && node ../scripts/ingest/indopak-build.mjs --if-sources && node ../scripts/ingest/qul-tajweed.mjs --if-raw && node ../scripts/ingest/tajweed-build.mjs --if-raw && node ../scripts/ingest/roots-build.mjs --if-raw && tsc -b && vite build && node scripts/reminders-dist-check.mjs",
     "lint": "oxlint",
+    "lint:css": "stylelint \"src/**/*.css\"",
     "preview": "vite preview",
     "build:native": "node ../scripts/ingest/qurancomplex-uthmani.mjs --if-raw && node ../scripts/ingest/indopak-build.mjs --if-sources && node ../scripts/ingest/qul-tajweed.mjs --if-raw && node ../scripts/ingest/tajweed-build.mjs --if-raw && node ../scripts/ingest/roots-build.mjs --if-raw && tsc -b && vite build --mode native && node scripts/native-offline.mjs && node scripts/reminders-dist-check.mjs",
     "build:native:android": "node ../scripts/ingest/qurancomplex-uthmani.mjs --if-raw && node ../scripts/ingest/indopak-build.mjs --if-sources && node ../scripts/ingest/qul-tajweed.mjs --if-raw && node ../scripts/ingest/tajweed-build.mjs --if-raw && node ../scripts/ingest/roots-build.mjs --if-raw && tsc -b && MUSLIM_NATIVE_PLATFORM=android vite build --mode native && node scripts/native-offline.mjs && node scripts/reminders-dist-check.mjs",
@@ -58,6 +59,8 @@
     "@vitejs/plugin-legacy": "8.2.3",
     "@vitejs/plugin-react": "^6.1.1",
     "oxlint": "^1.81.0",
+    "stylelint": "17.16.0",
+    "stylelint-no-unsupported-browser-features": "8.1.2",
     "typescript": "~6.0.2",
     "vite": "^8.3.0",
     "vite-plugin-pwa": "^2.0.0"

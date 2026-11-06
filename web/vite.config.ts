@@ -128,6 +128,11 @@ export default defineConfig(({ mode }) => {
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {
+      // The CSS is minified for the oldest engines the web and the iPhone app run on (add-on 0072-add151 §2): Safari 15
+      // (the app's iOS 15.0 deployment target). Vite's default (baseline-widely-available, Safari 16.4) made lightningcss
+      // drop each fallback line the source keeps for Safari 15 (height: 100vh before 100dvh, a plain size before a cqi
+      // one), as overridden. Android's build sets its own (chrome74, by plugin-legacy below).
+      ...(androidLegacy ? {} : { cssTarget: ['chrome107', 'edge107', 'firefox104', 'safari15', 'ios15'] }),
       assetsInlineLimit: (file: string) => (/\.(woff2?|ttf|otf)$/.test(file) ? false : undefined),
       // The «علّمني» lessons' chunks (web/src/lessons: three.js, the companion and each lesson's texts) are named
       // lesson-*, so the service worker leaves them out of the first visit's precache and keeps them once opened.
