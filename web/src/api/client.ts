@@ -13,6 +13,16 @@ export type DemoKind = 'answer' | 'referral' | 'abstain' | 'rate' | 'cap' | 'ser
 
 export class NetworkError extends Error {}
 
+/** A signal that aborts after `ms`: AbortSignal.timeout where the engine has it (Safari 16, Chrome 103), else the same
+ *  by a controller and a timer. The app's iOS target is 15.0, where AbortSignal.timeout is missing and every question
+ *  failed («اسأل»; add-on 0072-add152 §4). The Android build's polyfill (webview74-polyfills.js) stays as it is. */
+export function timeoutSignal(ms: number): AbortSignal {
+  if (typeof AbortSignal.timeout === 'function') return AbortSignal.timeout(ms)
+  const c = new AbortController()
+  setTimeout(() => c.abort(new DOMException('The operation timed out.', 'TimeoutError')), ms)
+  return c.signal
+}
+
 const ASK_TIMEOUT_MS = 45_000
 
 // Questions in review (add-ons 0071-add3 §1 and 0071-add4 §3; worker/src/queue.ts): the server keeps each with an id until
@@ -52,7 +62,7 @@ export async function awaitAnswer(id: string): Promise<AskResponse> {
     try {
       const res = await fetch(api(`/api/ask/job/${encodeURIComponent(id)}?wait=${POLL_WAIT_MS}`), {
         cache: 'no-store',
-        signal: AbortSignal.timeout(POLL_WAIT_MS + 15_000),
+        signal: timeoutSignal(POLL_WAIT_MS + 15_000),
       })
       if (res.status === 404) {
         dropPending(id)
@@ -111,7 +121,7 @@ async function askOnce(req: AskRequest, demo?: DemoKind, onStage?: (stage: 'revi
       headers: { 'content-type': 'application/json' },
       // canWait: this app knows «in review» and asks by the id.
       body: JSON.stringify({ ...req, canWait: true }),
-      signal: AbortSignal.timeout(ASK_TIMEOUT_MS),
+      signal: timeoutSignal(ASK_TIMEOUT_MS),
     })
   } catch {
     throw new NetworkError('fetch failed')

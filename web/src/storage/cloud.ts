@@ -62,7 +62,8 @@ export const CLOUD_KEYS = {
   'muslim.hijri.offset.v1': 'newest',
 } as const satisfies Record<string, Kind>
 export type CloudKey = keyof typeof CLOUD_KEYS
-export const isCloudKey = (k: string): k is CloudKey => Object.hasOwn(CLOUD_KEYS, k)
+// Object.prototype.hasOwnProperty, not Object.hasOwn (Safari 15.4): the iOS target is 15.0 (add-on 0072-add152 §4).
+export const isCloudKey = (k: string): k is CloudKey => Object.prototype.hasOwnProperty.call(CLOUD_KEYS, k)
 const isList = (k: CloudKey) => CLOUD_KEYS[k] === 'reading' || CLOUD_KEYS[k] === 'goals'
 
 /** A value larger than this stays on the device (Apple's quota is 1 MB for all values together). */
