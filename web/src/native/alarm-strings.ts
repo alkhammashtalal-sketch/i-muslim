@@ -164,7 +164,7 @@ export const ALARM_TEXT: Record<string, AlarmText> = {
   fr: {
     section: 'Alarme',
     alarm: 'Alarme du Fajr',
-    alarmHint: 'Sonne à l’heure du Fajr chaque jour, même en mode silencieux ou avec une concentration.',
+    alarmHint: 'Sonne à l’heure du Fajr chaque jour, même si le téléphone est en mode silencieux ou en mode Concentration.',
     scheduled: 'Réglée pour les {n} prochains jours, et se renouvelle d’elle-même.',
     sound: 'Son de l’alarme',
     soundDefault: 'Le son d’alarme habituel',

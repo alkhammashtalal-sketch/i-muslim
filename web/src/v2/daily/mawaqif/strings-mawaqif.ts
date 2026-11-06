@@ -258,7 +258,7 @@ const fr: MawaqifStrings = {
   voiceBody: 'Dites l’une de ces phrases à Siri et l’application s’ouvre sur le dhikr.',
   voiceSteps: ['Dites « Dis Siri », puis l’une des phrases ci-dessous.', 'La première fois, Siri peut demander s’il doit ouvrir Muslim. Acceptez une fois.'],
   carTitle: 'En montant en voiture',
-  carBody: 'Quand le téléphone se connecte à la voiture (Bluetooth ou CarPlay), la prière du voyage s’ouvre d’elle-même. Vous le réglez dans Raccourcis.',
+  carBody: 'Quand le téléphone se connecte à la voiture (Bluetooth ou CarPlay), l’invocation du voyage s’ouvre d’elle-même. Vous le réglez dans Raccourcis.',
   carSteps: ['Ouvrez Raccourcis, puis Automatisation, puis Nouvelle automatisation.', 'Choisissez CarPlay ou Bluetooth et votre voiture, puis À la connexion.', 'Choisissez Exécuter immédiatement.', 'Ajoutez l’action « Ouvrir le dhikr d’une situation » de Muslim et choisissez Le voyage.'],
   nfcTitle: 'Avec une étiquette NFC',
   nfcBody: 'Collez-la dans la voiture ou près du lit, approchez le téléphone et le dhikr choisi s’ouvre. N’importe quelle étiquette NFC convient.',

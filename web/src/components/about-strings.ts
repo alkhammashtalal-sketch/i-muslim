@@ -239,7 +239,7 @@ const fr: AboutStrings = {
     day: { name: 'Cartes du jour', text: "Sur la page d’accueil : la date hégirienne et grégorienne, avec en dessous la prochaine occasion et son hadith, le verset du jour et le hadith du jour tiré du Sahih d’al-Boukhari ou du Sahih de Muslim. Le ciel de la carte de la date et du haut de la page suit les moments de la journée, à titre de décor seulement." },
     prayer: {
       name: 'Prière',
-      text: "Les horaires de prière pour votre lieu, selon la méthode de calcul par défaut de votre pays, que vous pouvez changer, avec le moment où la prière surérogatoire n’est pas faite signalé lorsque vous y êtes ; la direction de la qibla avec la boussole de votre téléphone ; et les mosquées proches de vous.",
+      text: "Les horaires de prière pour votre lieu, selon la méthode de calcul par défaut de votre pays, que vous pouvez changer ; le moment où la prière surérogatoire est interdite y est signalé lorsque vous y êtes. La direction de la qibla avec la boussole de votre téléphone, et les mosquées proches de vous.",
     },
     adhkar: {
       name: 'Adhkar et tasbih',
@@ -247,11 +247,11 @@ const fr: AboutStrings = {
     },
     calendar: { name: 'Calendrier', text: 'Le mois hégirien selon le calendrier Umm al-Qura, avec les jours où le jeûne est recommandé et les occasions avec leurs hadiths.' },
     goals: { name: 'Mes objectifs', text: "Des objectifs que vous choisissez vous-même, avec le compte de leurs jours, et « Les cinq prières » : une marque pour chaque prière et le compte des jours où vous les avez toutes accomplies. Le tout sur votre appareil uniquement." },
-    names: { name: 'Noms d’Allah', text: "Un nom d’Allah chaque jour sur la page d’accueil ; sa carte ouvre sa page avec sa preuve tirée du Noble Coran ou de la Sunna, et de là la liste de tous les plus beaux noms." },
-    salaf: { name: "Paroles des Salaf", text: "Sur la page d’accueil, dans l’interface arabe seulement : chaque jour une courte parole des Salaf, dans ses termes tirés de livres classiques d’al-Maktaba al-Shamila, avec son auteur, le livre, le volume et la page, et un lien vers la page. Elle n’est pas traduite et n’apparaît donc pas dans les autres langues." },
+    names: { name: 'Les plus beaux noms d’Allah', text: "Un nom d’Allah chaque jour sur la page d’accueil ; sa carte ouvre sa page avec sa preuve tirée du Noble Coran ou de la Sunna, et de là la liste de tous les plus beaux noms." },
+    salaf: { name: "Paroles des Salaf", text: "Sur la page d’accueil, dans l’interface arabe seulement : chaque jour une courte parole des Salaf, dans ses termes tirés de livres classiques d’al-Maktaba ash-Shamila, avec son auteur, le livre, le volume et la page, et un lien vers la page. Elle n’est pas traduite et n’apparaît donc pas dans les autres langues." },
     books: {
       name: 'Livres de croyance',
-      text: 'Al-Usul ath-Thalatha, Shurut as-Salat, al-Qawaʿid al-Arbaʿ et Kitab at-Tawhid, tels qu’ils figurent dans al-Maktaba al-Shamila, avec un lien vers chaque page.',
+      text: 'Les Trois Fondements, les Conditions de la prière, les Quatre Règles et Kitab at-Tawhid, tels qu’ils figurent dans al-Maktaba ash-Shamila, avec un lien vers chaque page.',
     },
     starter: { name: 'Commencer ici', text: 'Pour qui découvre l’islam : dix courtes étapes, chacune avec une question dont la réponse est tirée des sources reconnues.' },
     lessons: { name: "Les leçons des ablutions et de la prière", text: "Dans « Commencer ici » : « Apprenez-moi les ablutions » et « Apprenez-moi la prière », pas à pas avec une silhouette sans visage, chaque étape avec son texte du Noble Coran ou de la Sunna, sa référence et son lien. En arabe et en anglais." },

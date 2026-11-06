@@ -12,7 +12,7 @@
     <string name="widget_hadith_name">Hadith du jour</string>
     <string name="widget_hadith_desc">Le hadith du jour avec son degré et sa source</string>
     <string name="widget_tasbih_name">Tasbih</string>
-    <string name="widget_tasbih_desc">Compte depuis le widget lui-même</string>
+    <string name="widget_tasbih_desc">Comptez depuis le widget lui-même</string>
     <string name="widget_adhkar_name">Adhkar du moment</string>
     <string name="widget_adhkar_desc">Ceux du matin après Fajr, ceux du soir après Asr</string>
     <string name="widget_mawaqif_name">Invocations</string>

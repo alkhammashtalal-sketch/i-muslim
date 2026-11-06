@@ -825,8 +825,8 @@ const fr: ReadingStrings = {
   khatmaAgain: 'Commencer une nouvelle khatma',
   wardReminder: 'Rappel de la portion',
   wardReminderSub: 'Dans l’application, en attendant les notifications',
-  wardReminderPush: "Chaque jour, une demi-heure après Icha", // reply 0032 part E: the reminder as a notification; Isha + 30 minutes, said in words (reply 0031-add16 §7)
-  wardReminderNoPlace: "Choisissez d’abord votre ville dans les horaires de prière ; le rappel vient une demi-heure après son Icha.",
+  wardReminderPush: "Chaque jour, une demi-heure après Isha", // reply 0032 part E: the reminder as a notification; Isha + 30 minutes, said in words (reply 0031-add16 §7)
+  wardReminderNoPlace: "Choisissez d’abord votre ville dans les horaires de prière ; le rappel vient une demi-heure après son Isha.",
   wardReminderLine: 'La portion du jour vous attend : {portion}',
   wardDuration: 'Durée de la khatma',
   daysN: '{n} jours',

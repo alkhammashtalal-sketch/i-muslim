@@ -156,7 +156,7 @@
       "id": "Doa safar",
       "ms": "Doa musafir",
       "tr": "Yolculuk duası",
-      "fr": "La prière du voyage",
+      "fr": "L'invocation du voyage",
       "es": "La súplica del viaje",
       "bn": "সফরের দোয়া",
       "hi": "सफ़र की दुआ"
@@ -177,7 +177,7 @@
         "id": "Saat berangkat safar, setelah bertakbir tiga kali, ucapkan:",
         "ms": "Ketika bertolak bermusafir, selepas bertakbir tiga kali, ucapkan:",
         "tr": "Yolculuğa çıkarken üç kez tekbir getirdikten sonra şöyle deyin:",
-        "fr": "En partant en voyage, après trois takbir, dites :",
+        "fr": "Une fois monté pour partir en voyage, après avoir dit trois fois « Allahu akbar », dites :",
         "es": "Al partir de viaje, tras decir tres veces el takbir, diga:",
         "bn": "সফরে বের হয়ে তিনবার তাকবীর বলার পর বলুন:",
         "hi": "सफ़र पर निकलते समय तीन बार तकबीर के बाद कहें:"
@@ -312,7 +312,7 @@
         "id": "Dan doakan dia:",
         "ms": "Dan doakan dia:",
         "tr": "Ve ona dua edin:",
-        "fr": "Et priez pour lui :",
+        "fr": "Et invoquez Allah en sa faveur :",
         "es": "Y ruegue por él:",
         "bn": "আর তার জন্য দোয়া করুন:",
         "hi": "और उसके लिए दुआ करें:"
@@ -350,7 +350,7 @@
         "id": "Saat pulang, ucapkan doa safar dan tambahkan:",
         "ms": "Ketika pulang, ucapkan doa musafir dan tambahkan:",
         "tr": "Dönüşte yolculuk duasını okuyup şunu ekleyin:",
-        "fr": "Au retour, dites la prière du voyage et ajoutez :",
+        "fr": "Au retour, dites l'invocation du voyage et ajoutez :",
         "es": "Al regresar, diga la súplica del viaje y añada:",
         "bn": "ফেরার সময় সফরের দোয়া পড়ে এটুকু যোগ করুন:",
         "hi": "वापसी पर सफ़र की दुआ पढ़ें और यह जोड़ें:"
@@ -371,7 +371,7 @@
         "id": "Saat pulang dari haji atau umrah, di setiap tanjakan bertakbir tiga kali, lalu:",
         "ms": "Ketika pulang dari haji atau umrah, pada setiap tempat tinggi bertakbir tiga kali, kemudian:",
         "tr": "Hac veya umreden dönerken her yükseltide üç kez tekbir getirip şöyle deyin:",
-        "fr": "Au retour du hajj ou de la 'umra, à chaque hauteur, trois takbir, puis :",
+        "fr": "Au retour du pèlerinage (Ḥajj) ou de la Umrah, chaque fois que vous montez sur une hauteur, dites trois fois « Allahu akbar », puis dites :",
         "es": "Al volver del hach o la umra, en cada subida diga tres veces el takbir y luego:",
         "bn": "হজ বা উমরা থেকে ফেরার পথে প্রতিটি উঁচু জায়গায় তিনবার তাকবীর বলে বলুন:",
         "hi": "हज या उमरा से लौटते हुए हर ऊँचाई पर तीन बार तकबीर कहकर कहें:"
@@ -1295,7 +1295,7 @@
         "id": "Doakan orang yang memberimu makan:",
         "ms": "Doakan orang yang memberi makan:",
         "tr": "Size yemek yedirenlere dua edin:",
-        "fr": "Priez pour ceux qui vous ont nourri :",
+        "fr": "Invoquez Allah en faveur de ceux qui vous ont nourri :",
         "es": "Ruegue por quienes le dieron de comer:",
         "bn": "যিনি খাওয়ালেন তাঁর জন্য দোয়া করুন:",
         "hi": "खिलाने वालों के लिए दुआ करें:"
@@ -1553,7 +1553,7 @@
       "id": "Doa tamu untuk tuan rumah",
       "ms": "Doa tetamu untuk tuan rumah",
       "tr": "Misafirin ev sahiplerine duası",
-      "fr": "La prière de l’invité pour ses hôtes",
+      "fr": "L'invocation de l'invité pour ses hôtes",
       "es": "La súplica del invitado por sus anfitriones",
       "bn": "অতিথির দোয়া আপ্যায়নকারীদের জন্য",
       "hi": "मेहमान की दुआ मेज़बानों के लिए"
@@ -1872,7 +1872,7 @@
         "id": "Saat melihat hilal, ucapkan:",
         "ms": "Apabila melihat anak bulan, ucapkan:",
         "tr": "Hilali görünce şöyle deyin:",
-        "fr": "En voyant la nouvelle lune, dites :",
+        "fr": "En voyant le croissant de lune, dites :",
         "es": "Al ver la luna nueva, diga:",
         "bn": "নতুন চাঁদ দেখলে বলুন:",
         "hi": "नया चाँद देखें तो कहें:"
@@ -1950,7 +1950,7 @@
         "id": "Lalu jawab orang yang mendoakanmu:",
         "ms": "Kemudian jawab orang yang mendoakan:",
         "tr": "Sonra size dua edene şöyle karşılık verin:",
-        "fr": "Puis répondez à celui qui a prié pour vous :",
+        "fr": "Puis répondez à celui qui a invoqué Allah pour vous :",
         "es": "Luego responda a quien rogó por usted:",
         "bn": "তারপর যিনি দোয়া করলেন তাকে জবাব দিন:",
         "hi": "फिर दुआ देने वाले को जवाब दें:"
@@ -2097,7 +2097,7 @@
         "id": "Dan berdoalah:",
         "ms": "Dan berdoalah:",
         "tr": "Ve şöyle dua edin:",
-        "fr": "Et priez :",
+        "fr": "Et invoquez :",
         "es": "Y ruegue:",
         "bn": "আর দোয়া করুন:",
         "hi": "और दुआ करें:"
@@ -2234,7 +2234,7 @@
         "id": "Saat berniat suatu urusan, shalatlah dua rakaat selain yang wajib, lalu ucapkan:",
         "ms": "Apabila berniat sesuatu urusan, solatlah dua rakaat selain yang fardu, kemudian ucapkan:",
         "tr": "Bir işe niyetlendiğinizde farz dışında iki rekât kılın, sonra şöyle deyin:",
-        "fr": "Quand vous projetez une affaire, priez deux rak'as hors de l'obligatoire, puis dites :",
+        "fr": "Quand vous projetez une affaire, accomplissez deux unités de prière en dehors des prières obligatoires, puis dites :",
         "es": "Cuando se proponga un asunto, rece dos rak‘as aparte de la obligatoria y luego diga:",
         "bn": "কোনো কাজের ইচ্ছা করলে ফরজ ছাড়া দুই রাকাত পড়ে বলুন:",
         "hi": "जब किसी काम का इरादा हो तो फ़र्ज़ के अलावा दो रकअत पढ़ें, फिर कहें:"
@@ -2331,7 +2331,7 @@
         "id": "Kepada orang yang Anda hibur, ucapkan:",
         "ms": "Kepada orang yang anda takziahkan, ucapkan:",
         "tr": "Taziye ettiğiniz kişiye şöyle deyin:",
-        "fr": "À celui que vous consolez, dites :",
+        "fr": "À la personne à qui vous présentez vos condoléances, dites :",
         "es": "A quien da el pésame, diga:",
         "bn": "যাকে সান্ত্বনা দেন তাকে বলুন:",
         "hi": "जिसकी ताज़ियत करें उससे कहें:"

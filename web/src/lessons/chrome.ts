@@ -159,7 +159,7 @@ const PRAYERS: Partial<Record<Lang, PrayerChrome>> = {
   },
   fr: {
     choose: 'Quelle prière voulez-vous apprendre ?',
-    chooseLead: 'Choisissez une prière : la leçon vous accompagne rakah par rakah, chaque rakah avec toutes ses étapes.',
+    chooseLead: 'Choisissez une prière : la leçon vous accompagne unité par unité (rak‘a), chaque unité avec toutes ses étapes.',
     today: 'Aujourd’hui',
     timesNote: 'Les horaires viennent de l’écran des heures de prière, pour votre lieu.',
     noPlace: 'Indiquez votre lieu sur l’écran des heures de prière, et l’heure de chaque prière s’affichera ici.',
@@ -342,7 +342,7 @@ export const CHROME: Partial<Record<Lang, Chrome>> = {
     readH: 'Ce que vous récitez',
     howH: 'La preuve',
     rulingH: 'Son statut',
-    mapH: 'La leçon et ses textes',
+    mapH: 'Le plan de la leçon et ses textes',
     contentNote: 'Le contenu de cette leçon est en anglais, tel qu’il a été relu, et le texte arabe est toujours affiché. Les titres de cette page sont une traduction automatique.',
   },
   es: {

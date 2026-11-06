@@ -521,7 +521,7 @@ const fr: ToolStrings = {
   vibrate: 'Vibrer à chaque toucher',
   vibrateSub: 'Une vibration plus longue quand le nombre est atteint',
   vibrateNone: 'Votre appareil ne permet pas la vibration depuis le navigateur.',
-  customDhikr: 'Le mien',
+  customDhikr: 'Un dhikr que j’écris',
   customPlaceholder: 'Écrivez les mots',
   wordsGroup: 'Mots',
   namesIntro: 'Quatre-vingt-dix-neuf noms que le cheikh Ibn Uthaymin a réunis du Coran et de la Sunna : {q} du Coran et {s} de la Sunna. La preuve accompagne le nom quand nous l’avons trouvée dans nos sources.',
@@ -543,6 +543,8 @@ const fr: ToolStrings = {
   wordsPending: 'En attente de la source',
   wordsNote: 'Sous chaque mot son sens dans votre langue, puis le sens du verset entier dans la traduction approuvée.',
   close: 'Fermer',
+  tasbihUnit: '{n} tasbih',
+  bookName: 'al-Qawaʿid al-Muthla',
 }
 
 const es: ToolStrings = {

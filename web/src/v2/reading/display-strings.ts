@@ -257,7 +257,7 @@ const fr: DisplayStrings = {
   fontHeading: 'Police du Mushaf',
   amiri: 'Amiri',
   amiriQuran: 'Amiri Quran',
-  hafs: 'Hafs ottoman',
+  hafs: 'Hafs uthmani',
   mushafHeading: 'Le mushaf en «Page»',
   mushafHint: 'Le texte du mushaf en graphie uthmanie du Complexe du Roi Fahd, dans sa propre police.',
   mushafSize: 'Taille {size}',

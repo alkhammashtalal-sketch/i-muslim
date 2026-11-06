@@ -69,7 +69,7 @@ export const ENTRY_TEXT: Record<Lang, { title: string; hint: string; channel: st
   },
   fr: {
     title: 'Un canal à part pour l’alerte de l’heure de prière',
-    hint: 'L’alerte à l’entrée de chacune des cinq prières arrive sur un canal à part, d’importance élevée : tu peux laisser ce canal seul passer outre Ne pas déranger dans les réglages de l’appareil pour Muslim, sous « Entrée de l’heure de prière ». Le lever du soleil, la lecture du jour et les adhkar n’en font pas partie.',
+    hint: 'L’alerte à l’entrée de chacune des cinq prières arrive sur un canal à part, d’importance élevée : vous pouvez autoriser ce seul canal à passer outre « Ne pas déranger » dans les réglages de l’appareil pour Muslim, sous « Entrée de l’heure de prière ». Le lever du soleil, la lecture du jour et les adhkar n’en font pas partie.',
     channel: 'Entrée de l’heure de prière',
   },
   es: {

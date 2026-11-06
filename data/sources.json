@@ -54,7 +54,7 @@
     "id": "Teks mushaf rasm Utsmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri, dan Syu'bah, dengan fon Kompleks, untuk tampilan «Halaman»; dan fon «Hafs Utsmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
     "ms": "Teks mushaf rasm Uthmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri dan Syu'bah, dengan fon Kompleks, untuk paparan «Halaman»; dan fon «Hafs Uthmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
     "tr": "Hafs, Verş, Kâlûn, Bezzî, Kunbül, Dûrî ve Şu'be rivayetlerinde Osmanî hatlı mushaf metni, Kompleksin yazı tipleriyle, «Sayfa» görünümü için; ve okuma metni için «Osmanî Hafs» yazı tipi; ve Hint/Pakistan mushafı için «Hafs Nesta‘lik» (sürüm 0.10) metni ve yazı tipi",
-    "fr": "Le texte du mushaf en graphie uthmanie selon les riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri et Shu‘ba, dans les polices du Complexe, pour la vue «Page» ; et la police «Hafs ottoman» pour le texte de lecture; et «Hafs Nastaliq» (version 0.10), texte et police, pour le Mushaf indo-pakistanais",
+    "fr": "Le texte du mushaf en graphie uthmanie selon les riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri et Shu‘ba, dans les polices du Complexe, pour la vue « Page » ; la police « Hafs uthmani » pour le texte de lecture ; et « Hafs Nastaliq » (version 0.10), texte et police, pour le Mushaf indo-pakistanais",
     "es": "El texto del mushaf en grafía uthmani según las riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri y Shu‘ba, con las fuentes del Complejo, para la vista «Página»; y la fuente «Hafs uthmani» para el texto de lectura; y «Hafs Nastaliq» (versión 0.10), texto y fuente, para el Mushaf indopakistaní",
     "bn": "হাফস, ওয়ারশ, কালুন, বাযযি, কুনবুল, দুরি ও শু‘বা রিওয়ায়াতে উসমানি লিপির মুসহাফ-পাঠ, কমপ্লেক্সের ফন্টে, «পৃষ্ঠা» দেখার জন্য; এবং পাঠের লেখার জন্য «উসমানি হাফস» ফন্ট; এবং ভারতীয়/পাকিস্তানি মুসহাফের জন্য «হাফস নাস্তালিক» (সংস্করণ ০.১০) পাঠ ও ফন্ট",
     "hi": "हफ़्स, वर्श, क़ालून, बज़्ज़ी, क़ुंबुल, दूरी और शुअबा रिवायतों में उस्मानी लिपि का मुसहफ़-पाठ, कॉम्प्लेक्स के फ़ॉन्टों में, «पृष्ठ» दृश्य के लिए; और पढ़ने के पाठ के लिए «उस्मानी हफ़्स» फ़ॉन्ट; और भारतीय/पाकिस्तानी मुसहफ़ के लिए «हफ़्स नस्तालीक़» (संस्करण 0.10) पाठ और फ़ॉन्ट"
@@ -88,7 +88,7 @@
     "id": "Fon halaman Mushaf Madinah beserta barisnya, dan tilawah para qari yang waktu ayatnya tidak lolos pemeriksaan di sumber pertama kami, beserta waktu ayatnya",
     "ms": "Fon halaman Mushaf Madinah bersama barisnya, dan bacaan para qari yang masa ayatnya tidak lulus semakan di sumber pertama kami, bersama masa ayatnya",
     "tr": "Medine Mushafı'nın satırlarıyla sayfa yazı tipleri ve ayet zamanlamaları ilk kaynağımızda denetimi geçemeyen kârilerin tilavetleri, ayet zamanlamalarıyla",
-    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitants dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets",
+    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitateurs dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets",
     "es": "Las fuentes de las páginas del Mushaf de Medina con sus líneas, y las recitaciones de recitadores cuyos tiempos no superaron la verificación en nuestra primera fuente, con los tiempos de las aleyas",
     "bn": "মদীনা মুসহাফের পৃষ্ঠার ফন্ট তার লাইনসহ, এবং যে ক্বারীদের সময়সূচি আমাদের প্রথম উৎসে যাচাইয়ে উত্তীর্ণ হয়নি তাদের তিলাওয়াত, আয়াতের সময়সূচিসহ",
     "hi": "मदीना मुसहफ़ के पृष्ठों के फ़ॉन्ट उसकी पंक्तियों सहित, और उन क़ारियों की तिलावतें जिनकी समय-सारणी हमारे पहले स्रोत में जाँच में खरी नहीं उतरी, आयतों की समय-सारणी सहित"
@@ -963,7 +963,7 @@
     "id": "Saat Anda membuka layar; disimpan seminggu per sel",
     "ms": "Apabila anda membuka skrin; disimpan seminggu bagi setiap petak",
     "tr": "Ekranı açtığınızda; her hücre için bir hafta saklanır",
-    "fr": "À l'ouverture de l'écran ; conservé une semaine par case",
+    "fr": "À l'ouverture de l'écran ; conservé une semaine pour chaque zone de la carte",
     "es": "Al abrir la pantalla; se guarda una semana por celda",
     "bn": "আপনি পর্দা খুললে; প্রতি ঘরের জন্য এক সপ্তাহ রাখা হয়",
     "hi": "जब आप स्क्रीन खोलें; हर खाने के लिए एक हफ़्ता रखा जाता है"
@@ -1002,7 +1002,7 @@
     "id": "Tanggal Hijriah, dari peramban itu sendiri",
     "ms": "Tarikh Hijrah, daripada pelayar itu sendiri",
     "tr": "Hicri tarih, doğrudan tarayıcıdan",
-    "fr": "La date de l'Hégire, depuis le navigateur lui-même",
+    "fr": "La date hégirienne, depuis le navigateur lui-même",
     "es": "La fecha de la Hégira, desde el propio navegador",
     "bn": "হিজরি তারিখ, সরাসরি ব্রাউজার থেকে",
     "hi": "हिजरी तारीख़, सीधे ब्राउज़र से"
@@ -1077,7 +1077,7 @@
     "id": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Tampilan hari Anda»",
     "ms": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Rupa hari anda»",
     "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay haritası («CGI Moon Kit»)",
-    "fr": "La Voie lactée («Deep Star Maps 2020») et la carte de la Lune («CGI Moon Kit») dans «L’aspect de votre journée»",
+    "fr": "La Voie lactée (« Deep Star Maps 2020 ») et la texture de la Lune (« CGI Moon Kit ») dans « L’aspect de votre journée »",
     "es": "La Vía Láctea («Deep Star Maps 2020») y el mapa de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
     "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ ও চাঁদের মানচিত্র",
     "hi": "«आपके दिन का रूप» में आकाशगंगा और चाँद का मानचित्र"
