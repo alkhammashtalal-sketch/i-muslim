@@ -10,9 +10,13 @@
 //   hadith-answer: the hadiths the block kept answer alone when the ayat and creed passages do not (0071 §2.1, measured)
 //   fatwa-ref:  a personal case stays referred, with one published fatwa on a general question of the same matter,
 //               chosen by the model among those found and shown verbatim (reply 0072 item 13, 0069-add6 §2 ب; src/fatwa.ts)
+//   same-matter: the model keeps a passage only when its own text is about the very act or matter asked (the Sharia
+//               review, add-on 0072-add155 §6: «كيف يصلي المريض؟» was answered with al-Baqarah 184, the sick person's
+//               fast; eval/sharia-155.v1.jsonl s155-02); and a report of one place's or one person's practice is not the
+//               answer for everyone on its own (s155-05). In the prompt only (src/prompt.ts); off until measured on v11.
 import type { Env } from './index'
 
-export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref'] as const
+export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'same-matter'] as const
 export type Fix = (typeof FIXES)[number]
 export type Fixes = ReadonlySet<Fix>
 
