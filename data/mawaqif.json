@@ -54,7 +54,7 @@
         "ms": "Ketika meletakkan kaki di pijakan, ucapkan:",
         "tr": "Ayağınızı üzengiye koyarken şöyle deyin:",
         "fr": "En posant le pied à l'étrier, dites :",
-        "es": "Al poner el pie en el estribo, diga:",
+        "es": "Al poner el pie en el estribo, di:",
         "bn": "রেকাবে পা রাখার সময় বলুন:",
         "hi": "रकाब में पाँव रखते समय कहें:"
        }
@@ -75,7 +75,7 @@
         "ms": "Setelah duduk, ucapkan:",
         "tr": "Yerleşince şöyle deyin:",
         "fr": "Une fois installé, dites :",
-        "es": "Ya sentado, diga:",
+        "es": "Ya sentado, di:",
         "bn": "বসে গেলে বলুন:",
         "hi": "बैठ जाने पर कहें:"
        }
@@ -97,7 +97,7 @@
         "ms": "Kemudian ucapkan tiga kali:",
         "tr": "Sonra üç kez şöyle deyin:",
         "fr": "Puis dites trois fois :",
-        "es": "Luego diga tres veces:",
+        "es": "Luego di tres veces:",
         "bn": "তারপর তিনবার বলুন:",
         "hi": "फिर तीन बार कहें:"
        }
@@ -140,7 +140,7 @@
         "ms": "Kemudian ucapkan:",
         "tr": "Sonra şöyle deyin:",
         "fr": "Puis dites :",
-        "es": "Luego diga:",
+        "es": "Luego di:",
         "bn": "তারপর বলুন:",
         "hi": "फिर कहें:"
        }
@@ -178,7 +178,7 @@
         "ms": "Ketika bertolak bermusafir, selepas bertakbir tiga kali, ucapkan:",
         "tr": "Yolculuğa çıkarken üç kez tekbir getirdikten sonra şöyle deyin:",
         "fr": "Une fois monté pour partir en voyage, après avoir dit trois fois « Allahu akbar », dites :",
-        "es": "Al partir de viaje, tras decir tres veces el takbir, diga:",
+        "es": "Al montar para salir de viaje, tras decir tres veces «Al-lahu akbar», di:",
         "bn": "সফরে বের হয়ে তিনবার তাকবীর বলার পর বলুন:",
         "hi": "सफ़र पर निकलते समय तीन बार तकबीर के बाद कहें:"
        }
@@ -254,7 +254,7 @@
         "ms": "Apabila singgah di sesuatu tempat, ucapkan:",
         "tr": "Bir yerde konakladığınızda şöyle deyin:",
         "fr": "Quand vous faites halte quelque part, dites :",
-        "es": "Cuando haga parada en un lugar, diga:",
+        "es": "Cuando hagas parada en un lugar, di:",
         "bn": "কোথাও নামলে বলুন:",
         "hi": "कहीं ठहरें तो कहें:"
        }
@@ -292,7 +292,7 @@
         "ms": "Kepada yang hendak bermusafir, ucapkan ketika melepaskannya:",
         "tr": "Yolcuyu uğurlarken şöyle deyin:",
         "fr": "À celui qui part, dites en lui faisant vos adieux :",
-        "es": "A quien se va de viaje, diga al despedirlo:",
+        "es": "A quien se va de viaje, di al despedirlo:",
         "bn": "সফরকারীকে বিদায় দেওয়ার সময় বলুন:",
         "hi": "सफ़र पर जाने वाले को विदा करते समय कहें:"
        }
@@ -313,7 +313,7 @@
         "ms": "Dan doakan dia:",
         "tr": "Ve ona dua edin:",
         "fr": "Et invoquez Allah en sa faveur :",
-        "es": "Y ruegue por él:",
+        "es": "Y ruega por él:",
         "bn": "আর তার জন্য দোয়া করুন:",
         "hi": "और उसके लिए दुआ करें:"
        }
@@ -351,7 +351,7 @@
         "ms": "Ketika pulang, ucapkan doa musafir dan tambahkan:",
         "tr": "Dönüşte yolculuk duasını okuyup şunu ekleyin:",
         "fr": "Au retour, dites l'invocation du voyage et ajoutez :",
-        "es": "Al regresar, diga la súplica del viaje y añada:",
+        "es": "Al regresar, di la súplica del viaje y añade:",
         "bn": "ফেরার সময় সফরের দোয়া পড়ে এটুকু যোগ করুন:",
         "hi": "वापसी पर सफ़र की दुआ पढ़ें और यह जोड़ें:"
        }
@@ -372,7 +372,7 @@
         "ms": "Ketika pulang dari haji atau umrah, pada setiap tempat tinggi bertakbir tiga kali, kemudian:",
         "tr": "Hac veya umreden dönerken her yükseltide üç kez tekbir getirip şöyle deyin:",
         "fr": "Au retour du pèlerinage (Ḥajj) ou de la Umrah, chaque fois que vous montez sur une hauteur, dites trois fois « Allahu akbar », puis dites :",
-        "es": "Al volver del hach o la umra, en cada subida diga tres veces el takbir y luego:",
+        "es": "Al volver de la peregrinación (Hayy) o de la umrah, cada vez que subas a un lugar alto di tres veces «Al-lahu akbar» y luego di:",
         "bn": "হজ বা উমরা থেকে ফেরার পথে প্রতিটি উঁচু জায়গায় তিনবার তাকবীর বলে বলুন:",
         "hi": "हज या उमरा से लौटते हुए हर ऊँचाई पर तीन बार तकबीर कहकर कहें:"
        }
@@ -416,7 +416,7 @@
         "ms": "Apabila hendak tidur, ucapkan:",
         "tr": "Uyumak istediğinizde şöyle deyin:",
         "fr": "Au moment de dormir, dites :",
-        "es": "Al ir a dormir, diga:",
+        "es": "Al ir a dormir, di:",
         "bn": "ঘুমানোর সময় বলুন:",
         "hi": "सोने लगें तो कहें:"
        }
@@ -437,7 +437,7 @@
         "ms": "Kibaskan tempat tidur, kemudian ucapkan:",
         "tr": "Yatağınızı silkeleyin, sonra şöyle deyin:",
         "fr": "Secouez votre lit, puis dites :",
-        "es": "Sacuda su cama y luego diga:",
+        "es": "Sacude tu cama y luego di:",
         "bn": "বিছানা ঝেড়ে নিয়ে বলুন:",
         "hi": "अपना बिस्तर झाड़ें, फिर कहें:"
        }
@@ -458,7 +458,7 @@
         "ms": "Berwuduk seperti untuk solat, berbaring di sisi kanan, kemudian ucapkan:",
         "tr": "Namaz abdesti alın, sağ yanınıza uzanın, sonra şöyle deyin:",
         "fr": "Faites vos ablutions comme pour la prière, couchez-vous sur le côté droit, puis dites :",
-        "es": "Haga la ablución como para la oración, recuéstese sobre el lado derecho y diga:",
+        "es": "Haz la ablución como para la oración, recuéstate sobre el lado derecho y di:",
         "bn": "নামাজের মতো অজু করে ডান কাতে শুয়ে বলুন:",
         "hi": "नमाज़ जैसा वुज़ू करें, दाईं करवट लेटें, फिर कहें:"
        }
@@ -479,7 +479,7 @@
         "ms": "Letakkan tangan di bawah kepala, kemudian ucapkan:",
         "tr": "Elinizi başınızın altına koyup şöyle deyin:",
         "fr": "Placez votre main sous votre tête et dites :",
-        "es": "Ponga la mano bajo la cabeza y diga:",
+        "es": "Pon la mano bajo la cabeza y di:",
         "bn": "মাথার নিচে হাত রেখে বলুন:",
         "hi": "सिर के नीचे हाथ रखकर कहें:"
        }
@@ -500,7 +500,7 @@
         "ms": "Dan ketika berbaring, ucapkan:",
         "tr": "Yatağa uzandığınızda da şöyle deyin:",
         "fr": "Et en vous couchant, dites :",
-        "es": "Y al acostarse, diga:",
+        "es": "Y al acostarte, di:",
         "bn": "আর শোয়ার সময় বলুন:",
         "hi": "और लेटते समय कहें:"
        }
@@ -521,7 +521,7 @@
         "ms": "Ketika berbaring, ucapkan:",
         "tr": "Yatağa uzandığınızda şöyle deyin:",
         "fr": "En vous couchant, dites :",
-        "es": "Al acostarse, diga:",
+        "es": "Al acostarte, di:",
         "bn": "শোয়ার সময় বলুন:",
         "hi": "लेटते समय कहें:"
        }
@@ -542,7 +542,7 @@
         "ms": "Apabila ke tempat tidur, ucapkan:",
         "tr": "Yatağınıza girdiğinizde şöyle deyin:",
         "fr": "Quand vous allez au lit, dites :",
-        "es": "Al ir a la cama, diga:",
+        "es": "Al ir a la cama, di:",
         "bn": "বিছানায় গেলে বলুন:",
         "hi": "बिस्तर पर जाएँ तो कहें:"
        }
@@ -563,7 +563,7 @@
         "ms": "Ketika berbaring:",
         "tr": "Yatağa uzandığınızda:",
         "fr": "En vous couchant :",
-        "es": "Al acostarse:",
+        "es": "Al acostarte:",
         "bn": "শোয়ার সময়:",
         "hi": "लेटते समय:"
        }
@@ -614,7 +614,7 @@
         "ms": "Pada waktu malam, bacalah:",
         "tr": "Gece okuyun:",
         "fr": "La nuit, récitez :",
-        "es": "Por la noche, recite:",
+        "es": "Por la noche, recita:",
         "bn": "রাতে পড়ুন:",
         "hi": "रात को पढ़ें:"
        },
@@ -640,7 +640,7 @@
         "ms": "Sebelum tidur, bacalah:",
         "tr": "Uyumadan önce okuyun:",
         "fr": "Avant de dormir, récitez :",
-        "es": "Antes de dormir, recite:",
+        "es": "Antes de dormir, recita:",
         "bn": "ঘুমানোর আগে পড়ুন:",
         "hi": "सोने से पहले पढ़ें:"
        },
@@ -693,7 +693,7 @@
         "ms": "Apabila bangun tidur, ucapkan:",
         "tr": "Uyandığınızda şöyle deyin:",
         "fr": "Au réveil, dites :",
-        "es": "Al despertar, diga:",
+        "es": "Al despertar, di:",
         "bn": "জেগে উঠলে বলুন:",
         "hi": "जागें तो कहें:"
        }
@@ -714,7 +714,7 @@
         "ms": "Jika terjaga pada waktu malam, ucapkan:",
         "tr": "Gece uyandığınızda şöyle deyin:",
         "fr": "Si vous vous réveillez la nuit, dites :",
-        "es": "Si despierta de noche, diga:",
+        "es": "Si despiertas de noche, di:",
         "bn": "রাতে ঘুম ভাঙলে বলুন:",
         "hi": "रात को आँख खुले तो कहें:"
        }
@@ -735,7 +735,7 @@
         "ms": "Kemudian ucapkan:",
         "tr": "Sonra şöyle deyin:",
         "fr": "Puis dites :",
-        "es": "Luego diga:",
+        "es": "Luego di:",
         "bn": "তারপর বলুন:",
         "hi": "फिर कहें:"
        }
@@ -791,7 +791,7 @@
         "ms": "Apabila masuk rumah:",
         "tr": "Evinize girdiğinizde:",
         "fr": "En entrant chez vous :",
-        "es": "Al entrar en su casa:",
+        "es": "Al entrar en tu casa:",
         "bn": "ঘরে প্রবেশ করলে:",
         "hi": "घर में दाख़िल हों तो:"
        }
@@ -829,7 +829,7 @@
         "ms": "Apabila keluar rumah, ucapkan:",
         "tr": "Evinizden çıkarken şöyle deyin:",
         "fr": "En sortant de chez vous, dites :",
-        "es": "Al salir de casa, diga:",
+        "es": "Al salir de casa, di:",
         "bn": "ঘর থেকে বের হলে বলুন:",
         "hi": "घर से निकलें तो कहें:"
        }
@@ -885,7 +885,7 @@
         "ms": "Apabila masuk masjid, ucapkan:",
         "tr": "Mescide girerken şöyle deyin:",
         "fr": "En entrant à la mosquée, dites :",
-        "es": "Al entrar en la mezquita, diga:",
+        "es": "Al entrar en la mezquita, di:",
         "bn": "মসজিদে প্রবেশের সময় বলুন:",
         "hi": "मस्जिद में दाख़िल हों तो कहें:"
        }
@@ -906,7 +906,7 @@
         "ms": "Dan ketika masuk, ucapkan:",
         "tr": "Girerken şunu da deyin:",
         "fr": "Et en entrant, dites :",
-        "es": "Y al entrar, diga:",
+        "es": "Y al entrar, di:",
         "bn": "আর প্রবেশের সময় বলুন:",
         "hi": "और दाख़िल होते समय कहें:"
        }
@@ -944,7 +944,7 @@
         "ms": "Apabila keluar masjid, ucapkan:",
         "tr": "Mescitten çıkarken şöyle deyin:",
         "fr": "En sortant de la mosquée, dites :",
-        "es": "Al salir de la mezquita, diga:",
+        "es": "Al salir de la mezquita, di:",
         "bn": "মসজিদ থেকে বের হওয়ার সময় বলুন:",
         "hi": "मस्जिद से निकलें तो कहें:"
        }
@@ -1000,7 +1000,7 @@
         "ms": "Apabila masuk tandas, ucapkan:",
         "tr": "Tuvalete girerken şöyle deyin:",
         "fr": "En entrant aux toilettes, dites :",
-        "es": "Al entrar en el baño, diga:",
+        "es": "Al entrar en el baño, di:",
         "bn": "শৌচাগারে প্রবেশের সময় বলুন:",
         "hi": "शौचालय में जाएँ तो कहें:"
        }
@@ -1021,7 +1021,7 @@
         "ms": "Atau ucapkan:",
         "tr": "Ya da şöyle deyin:",
         "fr": "Ou dites :",
-        "es": "O diga:",
+        "es": "O di:",
         "bn": "অথবা বলুন:",
         "hi": "या कहें:"
        }
@@ -1059,7 +1059,7 @@
         "ms": "Apabila keluar, ucapkan:",
         "tr": "Çıkarken şöyle deyin:",
         "fr": "En sortant, dites :",
-        "es": "Al salir, diga:",
+        "es": "Al salir, di:",
         "bn": "বের হলে বলুন:",
         "hi": "निकलें तो कहें:"
        }
@@ -1115,7 +1115,7 @@
         "ms": "Apabila makan:",
         "tr": "Yemek yerken:",
         "fr": "Quand vous mangez :",
-        "es": "Cuando coma:",
+        "es": "Cuando comas:",
         "bn": "খাওয়ার সময়:",
         "hi": "खाना खाएँ तो:"
        }
@@ -1136,7 +1136,7 @@
         "ms": "Jika terlupa pada awalnya, ucapkan:",
         "tr": "Başta unuttuysanız şöyle deyin:",
         "fr": "Si vous l'avez oublié au début, dites :",
-        "es": "Si lo olvidó al principio, diga:",
+        "es": "Si lo olvidaste al principio, di:",
         "bn": "শুরুতে ভুলে গেলে বলুন:",
         "hi": "अगर शुरू में भूल जाएँ तो कहें:"
        }
@@ -1174,7 +1174,7 @@
         "ms": "Selepas makan, ucapkan:",
         "tr": "Yemeği bitirince şöyle deyin:",
         "fr": "Après avoir mangé, dites :",
-        "es": "Al terminar de comer, diga:",
+        "es": "Al terminar de comer, di:",
         "bn": "খাওয়া শেষে বলুন:",
         "hi": "खाना खत्म करके कहें:"
        }
@@ -1195,7 +1195,7 @@
         "ms": "Dan apabila hidangan diangkat, ucapkan:",
         "tr": "Sofra kaldırılınca şöyle deyin:",
         "fr": "Et quand on lève la table, dites :",
-        "es": "Y al recoger la mesa, diga:",
+        "es": "Y al recoger la mesa, di:",
         "bn": "আর দস্তরখান উঠানোর সময় বলুন:",
         "hi": "और दस्तरख़्वान उठाया जाए तो कहें:"
        }
@@ -1216,7 +1216,7 @@
         "ms": "Dan selepas makan atau minum, ucapkan:",
         "tr": "Yiyip içtikten sonra şöyle deyin:",
         "fr": "Et après avoir mangé ou bu, dites :",
-        "es": "Y tras comer o beber, diga:",
+        "es": "Y tras comer o beber, di:",
         "bn": "আর খাওয়া বা পান করার পর বলুন:",
         "hi": "और खा-पी लें तो कहें:"
        }
@@ -1237,7 +1237,7 @@
         "ms": "Apabila Allah memberi makanan, ucapkan:",
         "tr": "Allah size bir yemek yedirdiğinde şöyle deyin:",
         "fr": "Quand Allah vous a nourri, dites :",
-        "es": "Cuando Allah le dé de comer, diga:",
+        "es": "Cuando Al-lah te dé de comer, di:",
         "bn": "আল্লাহ খাবার দিলে বলুন:",
         "hi": "जब अल्लाह खाना दे तो कहें:"
        }
@@ -1258,7 +1258,7 @@
         "ms": "Apabila Dia memberi susu, ucapkan:",
         "tr": "Süt içirdiğinde şöyle deyin:",
         "fr": "Quand Il vous a donné du lait, dites :",
-        "es": "Cuando le dé leche, diga:",
+        "es": "Cuando te dé leche, di:",
         "bn": "দুধ পান করালে বলুন:",
         "hi": "जब दूध पिलाए तो कहें:"
        }
@@ -1296,7 +1296,7 @@
         "ms": "Doakan orang yang memberi makan:",
         "tr": "Size yemek yedirenlere dua edin:",
         "fr": "Invoquez Allah en faveur de ceux qui vous ont nourri :",
-        "es": "Ruegue por quienes le dieron de comer:",
+        "es": "Ruega por quienes te dieron de comer:",
         "bn": "যিনি খাওয়ালেন তাঁর জন্য দোয়া করুন:",
         "hi": "खिलाने वालों के लिए दुआ करें:"
        }
@@ -1340,7 +1340,7 @@
         "ms": "Apabila mendengar muazin, ucapkan:",
         "tr": "Müezzini duyunca şöyle deyin:",
         "fr": "En entendant le muezzin, dites :",
-        "es": "Al oír al almuédano, diga:",
+        "es": "Al oír al almuédano, di:",
         "bn": "মুয়াজ্জিনকে শুনলে বলুন:",
         "hi": "मुअज़्ज़िन को सुनें तो कहें:"
        }
@@ -1361,7 +1361,7 @@
         "ms": "Dan apabila mendengar azan, ucapkan:",
         "tr": "Ezanı duyunca da şöyle deyin:",
         "fr": "Et en entendant l'appel, dites :",
-        "es": "Y al oír la llamada, diga:",
+        "es": "Y al oír la llamada, di:",
         "bn": "আর আযান শুনে বলুন:",
         "hi": "और अज़ान सुनकर कहें:"
        }
@@ -1405,7 +1405,7 @@
         "ms": "Apabila berbuka, ucapkan:",
         "tr": "İftar ettiğinizde şöyle deyin:",
         "fr": "En rompant le jeûne, dites :",
-        "es": "Al romper el ayuno, diga:",
+        "es": "Al romper el ayuno, di:",
         "bn": "ইফতারের সময় বলুন:",
         "hi": "इफ़्तार करें तो कहें:"
        }
@@ -1440,7 +1440,7 @@
       "ms": "Apabila dijemput makan",
       "tr": "Yemeğe davet edilince",
       "fr": "Invité à un repas",
-      "es": "Si le invitan a comer",
+      "es": "Si te invitan a comer",
       "bn": "খাবারের দাওয়াত পেলে",
       "hi": "खाने की दावत हो"
      },
@@ -1461,7 +1461,7 @@
         "ms": "Apabila dijemput makan ketika berpuasa, ucapkan:",
         "tr": "Oruçluyken yemeğe davet edilince şöyle deyin:",
         "fr": "Invité à un repas alors que vous jeûnez, dites :",
-        "es": "Si le invitan a comer estando en ayunas, diga:",
+        "es": "Si te invitan a comer estando en ayunas, di:",
         "bn": "রোজা অবস্থায় খাবারের দাওয়াত পেলে বলুন:",
         "hi": "रोज़े में खाने की दावत हो तो कहें:"
        }
@@ -1478,7 +1478,7 @@
       "ms": "Jika dicela",
       "tr": "Biri sövünce",
       "fr": "Si l’on vous insulte",
-      "es": "Si alguien le insulta",
+      "es": "Si alguien te insulta",
       "bn": "কেউ গালি দিলে",
       "hi": "कोई बुरा भला कहे"
      },
@@ -1499,7 +1499,7 @@
         "ms": "Jika ada yang mencela atau memerangimu ketika berpuasa, ucapkan:",
         "tr": "Oruçluyken biri size söver ya da sizinle kavga ederse şöyle deyin:",
         "fr": "Si quelqu’un vous insulte ou vous combat pendant le jeûne, dites :",
-        "es": "Si alguien le insulta o le ataca estando en ayunas, diga:",
+        "es": "Si alguien te insulta o te ataca estando en ayunas, di:",
         "bn": "রোজা অবস্থায় কেউ গালি দিলে বা ঝগড়া করলে বলুন:",
         "hi": "रोज़े में कोई गाली दे या झगड़े तो कहें:"
        }
@@ -1537,7 +1537,7 @@
         "ms": "Apabila berbuka, ucapkan:",
         "tr": "İftar ettiğinizde şöyle deyin:",
         "fr": "En rompant le jeûne, dites :",
-        "es": "Al romper el ayuno, diga:",
+        "es": "Al romper el ayuno, di:",
         "bn": "ইফতারের সময় বলুন:",
         "hi": "इफ़्तार करें तो कहें:"
        }
@@ -1678,7 +1678,7 @@
         "ms": "Apabila memakai pakaian baharu, ucapkan:",
         "tr": "Yeni bir elbise giydiğinizde şöyle deyin:",
         "fr": "En portant un vêtement neuf, dites :",
-        "es": "Al ponerse ropa nueva, diga:",
+        "es": "Al ponerte ropa nueva, di:",
         "bn": "নতুন কাপড় পরলে বলুন:",
         "hi": "नए कपड़े पहनें तो कहें:"
        }
@@ -1722,7 +1722,7 @@
         "ms": "Apabila melihat hujan, ucapkan:",
         "tr": "Yağmuru görünce şöyle deyin:",
         "fr": "En voyant la pluie, dites :",
-        "es": "Al ver la lluvia, diga:",
+        "es": "Al ver la lluvia, di:",
         "bn": "বৃষ্টি দেখলে বলুন:",
         "hi": "बारिश देखें तो कहें:"
        }
@@ -1743,7 +1743,7 @@
         "ms": "Dan selepas hujan, ucapkan:",
         "tr": "Yağmurdan sonra şöyle deyin:",
         "fr": "Et après la pluie, dites :",
-        "es": "Y después de la lluvia, diga:",
+        "es": "Y después de la lluvia, di:",
         "bn": "আর বৃষ্টির পরে বলুন:",
         "hi": "और बारिश के बाद कहें:"
        }
@@ -1787,7 +1787,7 @@
         "ms": "Apabila angin bertiup kencang, ucapkan:",
         "tr": "Rüzgâr şiddetle estiğinde şöyle deyin:",
         "fr": "Quand le vent souffle fort, dites :",
-        "es": "Cuando el viento sople fuerte, diga:",
+        "es": "Cuando el viento sople fuerte, di:",
         "bn": "জোরে বাতাস বইলে বলুন:",
         "hi": "तेज़ हवा चले तो कहें:"
        }
@@ -1808,7 +1808,7 @@
         "ms": "Dan jika melihat angin yang tidak disukai, ucapkan:",
         "tr": "Hoşlanmadığınız bir rüzgâr görünce şöyle deyin:",
         "fr": "Et si vous y voyez ce qui vous déplaît, dites :",
-        "es": "Y si ve en él lo que le desagrada, diga:",
+        "es": "Y si ves en él lo que te desagrada, di:",
         "bn": "আর অপছন্দনীয় বাতাস দেখলে বলুন:",
         "hi": "और नापसंद हवा देखें तो कहें:"
        }
@@ -1829,7 +1829,7 @@
         "ms": "Dan apabila angin semakin kencang, ucapkan:",
         "tr": "Rüzgâr sertleşince şöyle deyin:",
         "fr": "Et quand il redouble, dites :",
-        "es": "Y cuando arrecie, diga:",
+        "es": "Y cuando arrecie, di:",
         "bn": "আর বাতাস প্রবল হলে বলুন:",
         "hi": "और जब हवा तेज़ हो जाए तो कहें:"
        }
@@ -1873,7 +1873,7 @@
         "ms": "Apabila melihat anak bulan, ucapkan:",
         "tr": "Hilali görünce şöyle deyin:",
         "fr": "En voyant le croissant de lune, dites :",
-        "es": "Al ver la luna nueva, diga:",
+        "es": "Al ver la luna nueva, di:",
         "bn": "নতুন চাঁদ দেখলে বলুন:",
         "hi": "नया चाँद देखें तो कहें:"
        },
@@ -1930,7 +1930,7 @@
         "ms": "Apabila bersin, ucapkan:",
         "tr": "Hapşırınca şöyle deyin:",
         "fr": "Quand vous éternuez, dites :",
-        "es": "Al estornudar, diga:",
+        "es": "Al estornudar, di:",
         "bn": "হাঁচি দিলে বলুন:",
         "hi": "छींक आए तो कहें:"
        }
@@ -1951,7 +1951,7 @@
         "ms": "Kemudian jawab orang yang mendoakan:",
         "tr": "Sonra size dua edene şöyle karşılık verin:",
         "fr": "Puis répondez à celui qui a invoqué Allah pour vous :",
-        "es": "Luego responda a quien rogó por usted:",
+        "es": "Luego responde a quien rogó por ti:",
         "bn": "তারপর যিনি দোয়া করলেন তাকে জবাব দিন:",
         "hi": "फिर दुआ देने वाले को जवाब दें:"
        }
@@ -1989,7 +1989,7 @@
         "ms": "Kepada orang yang bersin lalu memuji Allah, ucapkan:",
         "tr": "Hapşırıp Allah’a hamdedene şöyle deyin:",
         "fr": "À celui qui éternue et loue Allah, dites :",
-        "es": "A quien estornuda y alaba a Allah, diga:",
+        "es": "A quien estornuda y alaba a Al-lah, di:",
         "bn": "যে হাঁচি দিয়ে আলহামদুলিল্লাহ বলে তাকে বলুন:",
         "hi": "जो छींककर अल्लाह की तारीफ़ करे उसे कहें:"
        }
@@ -2033,7 +2033,7 @@
         "ms": "Apabila marah, ucapkan:",
         "tr": "Öfkelendiğinizde şöyle deyin:",
         "fr": "Quand vous êtes en colère, dites :",
-        "es": "Cuando se enoje, diga:",
+        "es": "Cuando te enojes, di:",
         "bn": "রাগ হলে বলুন:",
         "hi": "ग़ुस्सा आए तो कहें:"
        }
@@ -2077,7 +2077,7 @@
         "ms": "Ketika dalam kesusahan, ucapkan:",
         "tr": "Sıkıntı anında şöyle deyin:",
         "fr": "Dans l'angoisse, dites :",
-        "es": "En la angustia, diga:",
+        "es": "En la angustia, di:",
         "bn": "বিপদের সময় বলুন:",
         "hi": "परेशानी में कहें:"
        }
@@ -2098,7 +2098,7 @@
         "ms": "Dan berdoalah:",
         "tr": "Ve şöyle dua edin:",
         "fr": "Et invoquez :",
-        "es": "Y ruegue:",
+        "es": "Y ruega:",
         "bn": "আর দোয়া করুন:",
         "hi": "और दुआ करें:"
        }
@@ -2142,7 +2142,7 @@
         "ms": "Apabila takut kepada sesuatu kaum, ucapkan:",
         "tr": "Bir topluluktan korkunca şöyle deyin:",
         "fr": "Quand vous craignez des gens, dites :",
-        "es": "Cuando tema a un grupo, diga:",
+        "es": "Cuando temas a un grupo, di:",
         "bn": "কোনো দল থেকে ভয় পেলে বলুন:",
         "hi": "जब किसी क़ौम से डर हो तो कहें:"
        }
@@ -2186,7 +2186,7 @@
         "ms": "Apabila hutang memberatkan, ucapkan:",
         "tr": "Borç size ağır gelince şöyle deyin:",
         "fr": "Quand la dette vous pèse, dites :",
-        "es": "Cuando la deuda le pese, diga:",
+        "es": "Cuando la deuda te pese, di:",
         "bn": "ঋণ ভারী হলে বলুন:",
         "hi": "जब क़र्ज़ बोझ बने तो कहें:"
        }
@@ -2235,7 +2235,7 @@
         "ms": "Apabila berniat sesuatu urusan, solatlah dua rakaat selain yang fardu, kemudian ucapkan:",
         "tr": "Bir işe niyetlendiğinizde farz dışında iki rekât kılın, sonra şöyle deyin:",
         "fr": "Quand vous projetez une affaire, accomplissez deux unités de prière en dehors des prières obligatoires, puis dites :",
-        "es": "Cuando se proponga un asunto, rece dos rak‘as aparte de la obligatoria y luego diga:",
+        "es": "Cuando te propongas un asunto, reza dos rakaat aparte de la oración obligatoria y luego di:",
         "bn": "কোনো কাজের ইচ্ছা করলে ফরজ ছাড়া দুই রাকাত পড়ে বলুন:",
         "hi": "जब किसी काम का इरादा हो तो फ़र्ज़ के अलावा दो रकअत पढ़ें, फिर कहें:"
        },
@@ -2288,7 +2288,7 @@
         "ms": "Apabila ditimpa musibah, ucapkan:",
         "tr": "Başınıza bir musibet gelince şöyle deyin:",
         "fr": "Quand un malheur vous frappe, dites :",
-        "es": "Cuando le alcance una desgracia, diga:",
+        "es": "Cuando te alcance una desgracia, di:",
         "bn": "বিপদে পড়লে বলুন:",
         "hi": "मुसीबत आए तो कहें:"
        }
@@ -2332,7 +2332,7 @@
         "ms": "Kepada orang yang anda takziahkan, ucapkan:",
         "tr": "Taziye ettiğiniz kişiye şöyle deyin:",
         "fr": "À la personne à qui vous présentez vos condoléances, dites :",
-        "es": "A quien da el pésame, diga:",
+        "es": "A quien le das el pésame, di:",
         "bn": "যাকে সান্ত্বনা দেন তাকে বলুন:",
         "hi": "जिसकी ताज़ियत करें उससे कहें:"
        }
@@ -2377,7 +2377,7 @@
         "ms": "Di sisi orang sakit, ucapkan tujuh kali:",
         "tr": "Hastanın yanında yedi kez şöyle deyin:",
         "fr": "Auprès du malade, dites sept fois :",
-        "es": "Junto al enfermo, diga siete veces:",
+        "es": "Junto al enfermo, di siete veces:",
         "bn": "রোগীর কাছে সাতবার বলুন:",
         "hi": "बीमार के पास सात बार कहें:"
        }
@@ -2398,7 +2398,7 @@
         "ms": "Dan di sisi orang sakit, ucapkan:",
         "tr": "Hastanın yanında şunu da deyin:",
         "fr": "Et auprès du malade, dites :",
-        "es": "Y junto al enfermo, diga:",
+        "es": "Y junto al enfermo, di:",
         "bn": "আর রোগীর কাছে বলুন:",
         "hi": "और बीमार के पास कहें:"
        }
@@ -2443,7 +2443,7 @@
         "ms": "Letakkan tangan pada bahagian yang sakit dan ucapkan tiga kali:",
         "tr": "Elinizi ağrıyan yere koyup üç kez şöyle deyin:",
         "fr": "Posez la main là où vous avez mal et dites trois fois :",
-        "es": "Ponga la mano donde le duele y diga tres veces:",
+        "es": "Pon la mano donde te duele y di tres veces:",
         "bn": "ব্যথার জায়গায় হাত রেখে তিনবার বলুন:",
         "hi": "दर्द की जगह हाथ रखकर तीन बार कहें:"
        }
@@ -2465,7 +2465,7 @@
         "ms": "Kemudian ucapkan tujuh kali:",
         "tr": "Sonra yedi kez şöyle deyin:",
         "fr": "Puis dites sept fois :",
-        "es": "Luego diga siete veces:",
+        "es": "Luego di siete veces:",
         "bn": "তারপর সাতবার বলুন:",
         "hi": "फिर सात बार कहें:"
        }
@@ -2509,7 +2509,7 @@
         "ms": "Sebelum bangun dari majlis, ucapkan:",
         "tr": "Meclisten kalkmadan önce şöyle deyin:",
         "fr": "Avant de quitter une assemblée, dites :",
-        "es": "Antes de levantarse de una reunión, diga:",
+        "es": "Antes de levantarte de una reunión, di:",
         "bn": "মজলিস থেকে ওঠার আগে বলুন:",
         "hi": "मजलिस से उठने से पहले कहें:"
        }
@@ -2553,7 +2553,7 @@
         "ms": "Jika bermimpi sesuatu yang disukai:",
         "tr": "Hoşlandığınız bir rüya görürseniz:",
         "fr": "Si vous faites un rêve qui vous plaît :",
-        "es": "Si tiene un sueño que le agrada:",
+        "es": "Si tienes un sueño que te agrada:",
         "bn": "পছন্দনীয় স্বপ্ন দেখলে:",
         "hi": "पसंदीदा सपना देखें तो:"
        }
@@ -2574,7 +2574,7 @@
         "ms": "Jika bermimpi sesuatu yang tidak disukai:",
         "tr": "Hoşlanmadığınız bir rüya görürseniz:",
         "fr": "Si vous faites un rêve qui vous déplaît :",
-        "es": "Si tiene un sueño que le desagrada:",
+        "es": "Si tienes un sueño que te desagrada:",
         "bn": "অপছন্দনীয় স্বপ্ন দেখলে:",
         "hi": "नापसंद सपना देखें तो:"
        }
@@ -2618,7 +2618,7 @@
         "ms": "Apabila menziarahi kubur, ucapkan:",
         "tr": "Kabirleri ziyaret ettiğinizde şöyle deyin:",
         "fr": "En visitant les tombes, dites :",
-        "es": "Al visitar las tumbas, diga:",
+        "es": "Al visitar las tumbas, di:",
         "bn": "কবর যিয়ারতে বলুন:",
         "hi": "क़ब्रों की ज़ियारत करें तो कहें:"
        }
@@ -2662,7 +2662,7 @@
         "ms": "Kepada orang yang berkahwin, ucapkan:",
         "tr": "Evlenen birine şöyle deyin:",
         "fr": "À celui qui s'est marié, dites :",
-        "es": "A quien se ha casado, diga:",
+        "es": "A quien se ha casado, di:",
         "bn": "যিনি বিয়ে করলেন তাকে বলুন:",
         "hi": "शादी करने वाले से कहें:"
        }

@@ -167,22 +167,22 @@ const fr: NameCardStrings = {
 }
 
 const es: NameCardStrings = {
-  today: 'El Nombre de Allah de hoy',
-  other: 'Uno de los nombres de Allah',
+  today: 'El Nombre de Al-lah de hoy',
+  other: 'Uno de los nombres de Al-lah',
   ofCount: '{n} de {count}',
-  cardLabel: 'El Nombre de Allah de hoy: {name}',
+  cardLabel: 'El Nombre de Al-lah de hoy: {name}',
   evidence: 'La prueba',
   meaning: 'El significado del nombre según los sabios',
   salaf: 'De los dichos de los Salaf sobre el nombre',
   heart: 'Su efecto en tu corazón',
-  dua: 'Invoca a Allah con él',
+  dua: 'Invoca a Al-lah con él',
   tafsir: 'Tafsir de la aleya',
   readMore: 'Seguir leyendo',
   quoteInArabic: 'El texto está en árabe, como en su fuente',
   meaningSunnah: 'De la Sunna sobre el significado del nombre',
   share: 'Compartir',
   shareLabel: 'Compartir «{name}»',
-  navLabel: 'Los nombres de Allah',
+  navLabel: 'Los nombres de Al-lah',
 }
 
 const bn: NameCardStrings = {

@@ -549,7 +549,7 @@ const es: AnswerStrings = {
   viaShamela: 'al-Maktaba ash-Shamila',
   viaHadeethenc: 'La API de la enciclopedia',
   factScholars: 'Un grupo de sabios',
-  factKingFahd: 'Complejo Rey Fahd para la Impresión del Noble Corán, Medina',
+  factKingFahd: 'Complejo del Rey Fahd para la Impresión del Noble Corán, Medina',
   factMinistry: 'Ministerio de Asuntos Islámicos, Awqaf, Dawa y Orientación, primera edición 1421 H',
   factImamUniv: 'Universidad Islámica Imam Muhammad ibn Saúd',
   factAsIs: 'Tal como en la fuente, sin cambios',

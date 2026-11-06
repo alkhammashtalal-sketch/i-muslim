@@ -74,8 +74,8 @@ export const ENTRY_TEXT: Record<Lang, { title: string; hint: string; channel: st
   },
   es: {
     title: 'Un canal propio para el aviso de la hora de oración',
-    hint: 'El aviso al entrar cada una de las cinco oraciones llega por un canal propio de importancia alta, así que puedes dejar que solo ese canal pase No molestar en los ajustes del dispositivo para Muslim, en «Entra la hora de oración». No incluye la salida del sol, la lectura del día ni los adhkar.',
-    channel: 'Entra la hora de oración',
+    hint: 'El aviso al entrar cada una de las cinco oraciones llega por un canal propio de importancia alta, así que puedes dejar que solo ese canal pase «No molestar» en los ajustes del dispositivo para Muslim, en «Inicio de la hora de oración». No incluye la salida del sol, la lectura del día ni los adhkar.',
+    channel: 'Inicio de la hora de oración',
   },
   bn: {
     title: 'ওয়াক্ত শুরুর বিজ্ঞপ্তির জন্য আলাদা চ্যানেল',

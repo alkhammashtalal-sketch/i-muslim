@@ -52,10 +52,10 @@ export const IP_STRINGS: Record<Lang, IpStrings> = {
     failed: 'Ce Mushaf n’a pas pu s’ouvrir sur votre appareil. Téléchargez-le de nouveau depuis «Mushafs».',
   },
   es: {
-    name: 'Mushaf «Hafs Nastaliq» del Complejo Rey Fahd',
+    name: 'Mushaf «Hafs Nastaliq» del Complejo del Rey Fahd',
     line: 'Grafía indopakistaní — Hafs ‘an ‘Asim',
     layout: '610 páginas de 15 líneas, según las páginas del archivo del Complejo.',
-    failed: 'Este Mushaf no se pudo abrir en su dispositivo. Descárguelo de nuevo desde «Mushafs».',
+    failed: 'Este Mushaf no se pudo abrir en tu dispositivo. Descárgalo de nuevo desde «Mushafs».',
   },
   bn: {
     name: 'বাদশাহ ফাহাদ কমপ্লেক্সের «হাফস নাস্তালিক» মুসহাফ',

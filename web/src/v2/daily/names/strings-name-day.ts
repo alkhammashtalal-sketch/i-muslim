@@ -240,8 +240,8 @@ const fr: NameDayStrings = {
 }
 
 const es: NameDayStrings = {
-  title: 'Uno de los nombres de Allah',
-  cardLabel: 'Uno de los nombres de Allah: {name}',
+  title: 'Uno de los nombres de Al-lah',
+  cardLabel: 'Uno de los nombres de Al-lah: {name}',
   evidence: 'Evidencia',
   meaningAyah: 'Evidencia coránica del significado, no de la forma del nombre',
   duaQuran: 'Una súplica del Corán',
@@ -254,7 +254,7 @@ const es: NameDayStrings = {
   prev: 'Nombre anterior',
   next: 'Nombre siguiente',
   allNames: 'Todos los nombres',
-  orderIntro: 'Aquí siguen el orden de la tarjeta diaria «Uno de los nombres de Allah», en {n} entradas, cada una abre su página; al final, un apéndice que no entra en la tarjeta.',
+  orderIntro: 'Aquí siguen el orden de la tarjeta diaria «Uno de los nombres de Al-lah», en {n} entradas, cada una abre su página; al final, un apéndice que no entra en la tarjeta.',
   appendixTitle: 'Nombres en construcción posesiva, o cuya inclusión se discute',
   appendixNote: 'Nota del apéndice',
   inBook: 'Este nombre en {book}',

@@ -200,7 +200,7 @@ export const ALARM_TEXT: Record<string, AlarmText> = {
     showCountdown: 'Mostrar la cuenta atrás en la pantalla bloqueada',
     hideCountdown: 'Ocultar la cuenta atrás',
     countdownOn: 'La cuenta atrás hasta {p} está en la pantalla bloqueada.',
-    countdownOff: 'Las Actividades en vivo están desactivadas para esta app en Ajustes.',
+    countdownOff: 'Las Actividades en directo están desactivadas para esta app en Ajustes.',
     countdownTooFar: 'La próxima oración es en más de doce horas; muestra la cuenta atrás más tarde.',
     countdownError: 'La cuenta atrás no pudo empezar ahora.',
     replacesRamadan: 'La cuenta atrás de Ramadán está en la pantalla bloqueada; la de la oración ocupa su lugar si la muestras.',

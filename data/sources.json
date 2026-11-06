@@ -101,7 +101,7 @@
     "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, dan muat turun hanya melalui Content Sync mereka. Fon halaman mushaf dimuat turun daripada pautan rasmi mereka atas permintaan anda, dan disimpan hanya dalam aplikasi dengan menyebut mereka.",
     "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır. Mushaf sayfa yazı tipleri isteğiniz üzerine belgelenmiş bağlantılarından indirilir ve onlar anılarak yalnızca uygulamanın içinde tutulur.",
     "fr": "Depuis leur API, par notre serveur seulement ; l’audio et le minutage ne sont jamais gardés plus d’une semaine, et les téléchargements passent par leur Content Sync seulement. Les polices des pages du mushaf se téléchargent depuis leurs liens documentés à votre demande, et ne sont gardées que dans l’application, avec leur mention.",
-    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, y las descargas pasan solo por su Content Sync. Las fuentes de las páginas del mushaf se descargan de sus enlaces documentados cuando usted lo pide, y se guardan solo dentro de la aplicación, con su mención.",
+    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, y las descargas pasan solo por su Content Sync. Las fuentes de las páginas del mushaf se descargan de sus enlaces documentados cuando lo pides, y se guardan solo dentro de la aplicación, con su mención.",
     "bn": "তাদের সিস্টেম থেকে শুধু আমাদের সার্ভারের মাধ্যমে; অডিও ও সময়সূচি এক সপ্তাহের বেশি রাখা হয় না, আর ডাউনলোড শুধু তাদের সিঙ্ক দিয়ে। মুসহাফের পৃষ্ঠার ফন্ট আপনার অনুরোধে তাদের নথিভুক্ত লিংক থেকে নামে, আর তাদের উল্লেখসহ শুধু অ্যাপের ভেতরে থাকে।",
     "hi": "उनके सिस्टम से केवल हमारे सर्वर के ज़रिए; आवाज़ और समय-सारणी एक सप्ताह से अधिक नहीं रखी जाती, और डाउनलोड केवल उनके सिंक से। मुसहफ़ के पृष्ठों के फ़ॉन्ट आपके कहने पर उनके प्रलेखित लिंक से डाउनलोड होते हैं, और उनके उल्लेख के साथ केवल ऐप के अंदर रहते हैं।"
    },
@@ -333,7 +333,7 @@
     "ms": "Daripada Pusat Tafsir untuk Kajian al-Quran, diterjemahkan ke {n} bahasa; dipaparkan dalam «Terangkan dalam bahasa saya» jika bahasa anda termasuk",
     "tr": "Tefsir Kur'ânî Araştırmalar Merkezi'nden, {n} dile çevrilmiş; diliniz aralarındaysa «Benim dilimde açıkla» içinde görünür",
     "fr": "Du Centre Tafsir d'études coraniques, traduit en {n} langues ; affiché dans « Expliquer dans ma langue » si la vôtre en fait partie",
-    "es": "Del Centro Tafsir de Estudios Coránicos, traducido a {n} idiomas; aparece en «Explícamelo en mi idioma» si el suyo está entre ellos",
+    "es": "Del Centro Tafsir de Estudios Coránicos, traducido a {n} idiomas; aparece en «Explícamelo en mi idioma» si el tuyo está entre ellos",
     "bn": "তাফসীর সেন্টার ফর কুরআনিক স্টাডিজ থেকে, {n}টি ভাষায় অনূদিত; আপনার ভাষা তার মধ্যে থাকলে «আমার ভাষায় বুঝিয়ে দিন»-এ দেখানো হয়",
     "hi": "तफ़सीर सेंटर फ़ॉर क़ुरआनिक स्टडीज़ से, {n} भाषाओं में अनूदित; आपकी भाषा इनमें हो तो «मेरी भाषा में समझाएँ» में दिखता है"
    },
@@ -554,7 +554,7 @@
     "ms": "Daripada API awam mereka; audio dimainkan dari pelayan mereka apabila anda menekan, dan tidak kami simpan.",
     "tr": "Herkese açık API'lerinden; ses, siz bastığınızda kendi sunucularından çalınır, biz barındırmayız.",
     "fr": "Depuis leur API publique ; l'audio est lu depuis leurs serveurs quand vous appuyez, nous ne l'hébergeons pas.",
-    "es": "De su API pública; el audio se reproduce desde sus servidores cuando usted pulsa, y no lo alojamos.",
+    "es": "De su API pública; el audio se reproduce desde sus servidores cuando pulsas, y no lo alojamos.",
     "bn": "তাদের উন্মুক্ত এপিআই থেকে; আপনি চাপলে অডিও তাদের সার্ভার থেকে বাজে, আমরা তা রাখি না।",
     "hi": "उनके सार्वजनिक एपीआई से; आपके दबाने पर आवाज़ उनके सर्वर से चलती है, हम उसे नहीं रखते।"
    },
@@ -902,7 +902,7 @@
     "ms": "Waktu solat dengan kaedah Umm al-Qura, dan arah kiblat",
     "tr": "Ümmü'l-Kurâ yöntemiyle namaz vakitleri ve kıble yönü",
     "fr": "Les horaires de prière selon la méthode d'Umm al-Qura, et la direction de la qibla",
-    "es": "Los horarios de oración con el método de Umm al-Qura y la dirección de la alquibla",
+    "es": "Los horarios de oración con el método de Umm al-Qura y la dirección de la qibla",
     "bn": "উম্মুল কুরা পদ্ধতিতে নামাজের সময়, এবং কিবলার দিক",
     "hi": "उम्मुल क़ुरा पद्धति से नमाज़ के समय, और क़िबला की दिशा"
    },
@@ -925,7 +925,7 @@
     "ms": "Membetulkan kompas dari utara magnet ke utara sebenar di skrin kiblat",
     "tr": "Kıble ekranında pusulayı manyetik kuzeyden gerçek kuzeye düzeltir",
     "fr": "Corrige la boussole du nord magnétique au nord vrai sur l'écran de la qibla",
-    "es": "Corrige la brújula del norte magnético al norte verdadero en la pantalla de la alquibla",
+    "es": "Corrige la brújula del norte magnético al norte verdadero en la pantalla de la qibla",
     "bn": "কিবলা পর্দায় কম্পাসকে চৌম্বক উত্তর থেকে প্রকৃত উত্তরে সংশোধন",
     "hi": "क़िबला स्क्रीन पर कंपास को चुंबकीय उत्तर से वास्तविक उत्तर में सुधारना"
    },
@@ -1015,7 +1015,7 @@
     "ms": "Dikira dalam pelayar anda, tanpa fail dan tanpa pelayan",
     "tr": "Tarayıcınızda hesaplanır; dosya ve sunucu yok",
     "fr": "Calculé dans votre navigateur, sans fichier ni serveur",
-    "es": "Se calcula en su navegador, sin archivo ni servidor",
+    "es": "Se calcula en tu navegador, sin archivo ni servidor",
     "bn": "আপনার ব্রাউজারে হিসাব হয়, কোনো ফাইল বা সার্ভার ছাড়া",
     "hi": "आपके ब्राउज़र में गणना होती है, बिना फ़ाइल और सर्वर के"
    }
@@ -1078,7 +1078,7 @@
     "ms": "Bima Sakti («Deep Star Maps 2020») dan peta Bulan («CGI Moon Kit») dalam «Rupa hari anda»",
     "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay haritası («CGI Moon Kit»)",
     "fr": "La Voie lactée (« Deep Star Maps 2020 ») et la texture de la Lune (« CGI Moon Kit ») dans « L’aspect de votre journée »",
-    "es": "La Vía Láctea («Deep Star Maps 2020») y el mapa de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
+    "es": "La Vía Láctea («Deep Star Maps 2020») y la textura de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
     "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ ও চাঁদের মানচিত্র",
     "hi": "«आपके दिन का रूप» में आकाशगंगा और चाँद का मानचित्र"
    },

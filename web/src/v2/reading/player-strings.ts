@@ -237,7 +237,7 @@ const es: PlayerStrings = {
   pickReciter: 'Elegir recitador',
   ayahOf: 'Aleya {n} de {m}',
   litWith: 'La aleya se ilumina con la recitación',
-  tapForTafsir: 'Toque la aleya para leer su tafsir',
+  tapForTafsir: 'Toca la aleya para leer su tafsir',
   prevAyah: 'Aleya anterior',
   nextAyah: 'Aleya siguiente',
   repeat: 'Repetir la aleya',
@@ -253,7 +253,7 @@ const es: PlayerStrings = {
   sleep: 'Temporizador',
   sleepOff: 'Desactivado',
   sleepMin: '{n} min',
-  tapToChange: 'Toque para cambiar',
+  tapToChange: 'Toca para cambiar',
 }
 
 const bn: PlayerStrings = {

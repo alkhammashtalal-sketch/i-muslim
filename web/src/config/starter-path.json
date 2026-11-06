@@ -50,7 +50,7 @@
         "ms": "Allah",
         "tr": "Allah",
         "fr": "Allah",
-        "es": "Allah",
+        "es": "Al-lah",
         "bn": "আল্লাহ",
         "hi": "अल्लाह"
       },
@@ -62,7 +62,7 @@
         "ms": "Siapakah Allah?",
         "tr": "Allah kimdir?",
         "fr": "Qui est Allah ?",
-        "es": "¿Quién es Allah?",
+        "es": "¿Quién es Al-lah?",
         "bn": "আল্লাহ কে?",
         "hi": "अल्लाह कौन है?"
       },
@@ -74,7 +74,7 @@
         "ms": "tentang mengenal Allah",
         "tr": "Allah’ı tanımakla ilgili",
         "fr": "sur la connaissance d’Allah",
-        "es": "sobre el conocimiento de Allah",
+        "es": "sobre el conocimiento de Al-lah",
         "bn": "আল্লাহকে জানা বিষয়ে",
         "hi": "अल्लाह को जानने के बारे में"
       }
@@ -362,7 +362,7 @@
         "ms": "Haji",
         "tr": "Hac",
         "fr": "Le hajj",
-        "es": "El hach",
+        "es": "La peregrinación (Hayy)",
         "bn": "হজ",
         "hi": "हज"
       },
@@ -374,7 +374,7 @@
         "ms": "Apakah itu haji dan siapa yang wajib menunaikannya?",
         "tr": "Hac nedir ve kimlere farzdır?",
         "fr": "Qu'est-ce que le hajj et qui doit l'accomplir ?",
-        "es": "¿Qué es el hach (la peregrinación a La Meca)?",
+        "es": "¿Qué es la peregrinación (Hayy) y quién debe hacerla?",
         "bn": "হজ কী এবং কার উপর ফরজ?",
         "hi": "हज क्या है और किस पर फ़र्ज़ है?"
       },
@@ -386,7 +386,7 @@
         "ms": "tentang haji",
         "tr": "hacla ilgili",
         "fr": "sur le hajj",
-        "es": "sobre el hach",
+        "es": "sobre la peregrinación",
         "bn": "হজ বিষয়ে",
         "hi": "हज के बारे में"
       }

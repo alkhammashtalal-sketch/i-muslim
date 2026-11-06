@@ -959,7 +959,7 @@ const es: ReadingStrings = {
   wardMissed: 'Si se te pasa un día, seguimos donde lo dejaste.',
   khatmaIn: 'Jatma en {n} días',
   wardProgress: 'Leídas {n} de {total}',
-  khatmaComplete: 'Completaste la jatma. Que Allah te la acepte.',
+  khatmaComplete: 'Completaste la jatma. Que Al-lah te la acepte.',
   khatmaAgain: 'Empezar una nueva jatma',
   wardReminder: 'Recordatorio de la porción',
   wardReminderSub: 'Dentro de la aplicación, hasta que lleguen las notificaciones',
