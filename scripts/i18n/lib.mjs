@@ -35,7 +35,15 @@ export const NOT_TEXT = new Set([
 // Files keyed by language codes that are not the interface's text: the language picker's names and aliases (each
 // language's own name, its Arabic and English names), and Android's app name and identifiers («مسلم» in every
 // language by CLAUDE.md §8).
-export const NOT_TEXT_FILES = new Set(['data/lang-aliases.json', 'data/served-langs.json', 'android:strings.xml'])
+// And the copies of CLDR's own names and units that stand in for what an old Android web view lacks
+// (worker/test/android-0067.test.ts and android-webview74.test.ts hold them equal to Node's ICU): CLDR's, not ours.
+export const NOT_TEXT_FILES = new Set([
+  'data/lang-aliases.json',
+  'data/served-langs.json',
+  'android:strings.xml',
+  'web/src/native/android/hijri-names.ts',
+  'web/src/native/android/webview74-polyfills.js',
+])
 
 // Maps that hold the eight languages only, their Arabic and English being another map's (by its id): the lessons'
 // frame words (web/src/lessons/chrome.ts says so). The other map's keys absent here are the lesson's content, which
@@ -104,11 +112,15 @@ function langKeys(obj) {
   const ls = keys.filter((k) => LANGSET.has(k))
   if (ls.length !== keys.length || ls.length < 2) return null
   if (!ls.includes('ar') && !ls.includes('en') && ls.length < 3) return null
-  // `{ id: …, ar: …, en: … }` alone is ambiguous (an id field beside two texts): a map needs a third code beyond id.
-  if (ls.includes('id') && ls.length === 3 && !ls.some((k) => !['id', 'ar', 'en'].includes(k))) {
+  // `{ id: '301', ar: … }`: an `id` holding a code (digits, no spaces) is a record's id, not Indonesian
+  if (ls.includes('id')) {
     const idp = obj.properties.find((p) => propName(p.name) === 'id')
     const v = idp && ts.isPropertyAssignment(idp) ? unwrap(idp.initializer) : null
-    if (v && (ts.isStringLiteral(v) || ts.isNumericLiteral(v)) && !/\s/.test(v.text) && /\d/.test(v.text)) return null
+    if (v && (ts.isNumericLiteral(v) || (ts.isStringLiteral(v) && !/\s/.test(v.text) && /\d/.test(v.text)))) {
+      const rest = ls.filter((k) => k !== 'id')
+      if (rest.length < 2 || (!rest.includes('ar') && !rest.includes('en') && rest.length < 3)) return null
+      return null
+    }
   }
   return ls
 }
@@ -322,6 +334,7 @@ export function mapsOfFile(file, text) {
     }
     return { sf, maps, files }
   }
+  if (NOT_TEXT_FILES.has(file)) return { sf, maps: [], files }
   const visit = (n) => {
     const codes = langKeys(n)
     if (codes) {
