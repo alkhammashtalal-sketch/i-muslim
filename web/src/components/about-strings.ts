@@ -166,7 +166,7 @@ const ms: AboutStrings = {
       name: 'Hadis',
       text: 'Setiap hadis mempunyai halamannya daripada Ensiklopedia Hadis Nabi Terjemahan: teks, darjat dan takhrijnya, syarah dan faedahnya, serta terjemahannya dalam bahasa anda jika ensiklopedia telah menterjemahkannya.',
     },
-    day: { name: 'Kad hari ini', text: "Di halaman utama: tarikh Hijrah dan Masihi berserta peristiwa seterusnya dan hadisnya di bawahnya, ayat hari ini, dan hadis hari ini daripada Sahih al-Bukhari atau Sahih Muslim. Langit kad tarikh dan bahagian atas halaman mengikut waktu-waktu hari, sebagai hiasan sahaja." },
+    day: { name: 'Kad hari ini', text: "Di halaman utama: tarikh Hijrah dan Masihi beserta peristiwa seterusnya dan hadisnya di bawahnya, ayat hari ini, dan hadis hari ini daripada Sahih al-Bukhari atau Sahih Muslim. Langit kad tarikh dan bahagian atas halaman mengikut waktu-waktu hari, sebagai hiasan sahaja." },
     prayer: { name: 'Solat', text: "Waktu solat bagi tempat anda dengan kaedah pengiraan lalai negara anda, yang boleh anda ubah, dengan tanda pada waktu dilarang solat sunat ketika anda berada di dalamnya; arah kiblat dengan kompas telefon anda; dan masjid berhampiran anda." },
     adhkar: {
       name: 'Zikir dan tasbih',

@@ -279,7 +279,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     shape: 'Saiz',
     post: 'Hantaran 3:4',
     story: 'Story',
-    square: 'Segi empat',
+    square: 'Segi empat sama',
     style: 'Gaya',
     manuscript: 'Manuskrip',
     paper: 'Kertas',

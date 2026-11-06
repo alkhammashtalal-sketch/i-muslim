@@ -7,7 +7,7 @@ const ms: Strings = {
   logoPalm: 'Logo pokok kurma',
   welcomeTitle: 'Tanya tentang Islam, rukun dan ibadahnya',
   welcomeSub: 'Saya paparkan teks daripada sumber muktabarnya, bersama rujukan dan pautannya.',
-  tagline: "Pembantu pengetahuan yang sahih", // under the «مسلم» wordmark in the shamsa (command 14)
+  tagline: "Pembantu pengetahuan bersumber", // under the «مسلم» wordmark in the shamsa (command 14)
   suggestionsTitle: 'Soalan dicadangkan',
   inputLabel: 'Soalan anda',
   placeholder: 'Tulis soalan anda…',

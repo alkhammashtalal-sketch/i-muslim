@@ -122,7 +122,7 @@ const PRAYERS: Partial<Record<Lang, PrayerChrome>> = {
     start: 'Mula',
     pausePr: 'Jeda',
     resumePr: 'Teruskan',
-    backPr: 'Sebelum',
+    backPr: 'Sebelumnya',
     fwdPr: 'Seterusnya',
     endPr: 'Tamatkan latihan',
     donePr: 'Latihan selesai.',
@@ -296,7 +296,7 @@ export const CHROME: Partial<Record<Lang, Chrome>> = {
   },
   ms: {
     dir: 'ltr',
-    prev: 'Sebelum',
+    prev: 'Sebelumnya',
     next: 'Seterusnya',
     count: 'Langkah {n} daripada {total}',
     replay: 'Main semula pergerakan',

@@ -122,7 +122,7 @@ export const TAJWEED_STRINGS: Record<Lang, TajweedStrings> = {
     dir: 'ltr',
     sectionsH: 'Bab-bab',
     count: 'Bab {n} daripada {total}',
-    prev: 'Sebelum',
+    prev: 'Sebelumnya',
     next: 'Seterusnya',
     toList: 'Semua bab',
     noteH: 'Huraian',
