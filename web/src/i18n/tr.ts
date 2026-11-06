@@ -7,7 +7,7 @@ const tr: Strings = {
   logoPalm: 'Hurma ağacı logosu',
   welcomeTitle: 'İslam’ı, şartlarını ve ibadetlerini sorun',
   welcomeSub: 'Metni onaylı kaynağından, referansı ve bağlantısıyla gösteririm.',
-  tagline: "Kaynaklı bilgi", // under the «مسلم» wordmark in the shamsa (command 14)
+  tagline: "Güvenilir bilgi asistanı", // under the «مسلم» wordmark in the shamsa (command 14)
   suggestionsTitle: 'Önerilen sorular',
   inputLabel: 'Sorunuz',
   placeholder: 'Sorunuzu yazın…',
@@ -34,13 +34,13 @@ const tr: Strings = {
   plainExplanation: 'Sade açıklama',
   generatedTag: 'Yukarıdaki metinlerden üretilmiş açıklama',
   explanationRefs: 'Referanslar',
-  tafsirFrom: 'Kullanılan tefsir',
+  tafsirFrom: 'Esas alınan tefsir',
   fullText: 'Tam metin',
   copyWithRef: 'Kaynakla kopyala',
   copied: 'Kopyalandı',
   share: 'Paylaş',
   report: 'Hata bildir',
-  askScholar: 'Bir âlime sor',
+  askScholar: 'Yetkili kuruma sor',
   disclaimer: 'Bu cevap onaylı bir kaynaktan alınmıştır ve fetva değildir.',
 
   referralTitle: 'Bu soru yetkili bir kurumdan fetva gerektirir',
@@ -77,7 +77,7 @@ const tr: Strings = {
   errServer: 'Bizim tarafımızda bir hata oluştu. Tekrar deneyin.',
 
   sourcesTitle: 'Cevaplar nereden geliyor?',
-  sourcesIntro: 'Muslim uygulaması kaynağa bağlı bir bilgi asistanıdır, müftü değildir. Yalnızca onaylı bir metinden cevap verir; metin yoksa cevap vermez ve sizi yetkili kuruma yönlendirir. Yapay zekâ metinleri aramak ve sıralamak, sorunun seviyesini belirlemek ve sesi metne çevirmek için kullanılır; asla dinî bir metin yazmaz veya değiştirmez. Ayetlerin yedi dildeki anlamı Kral Suud Üniversitesi\'nin Ayat projesindeki meallerdendir: Urduca (Jalandhry), Endonezce, Malayca (Basmeih), Türkçe (Diyanet Isleri), Fransızca (Hamidullah), İspanyolca (Navio) ve Bengalce (Muhiuddin Khan); İngilizcede Sahih International; Hintçede İngilizcesi gösterilir. Arapça dışındaki dillerde seçili ayetler için et-Tefsîru\'l-Müyesser\'in bağımsız incelemeden geçmiş bir makine çevirisi vardır; üretilmiş açıklama yoktur.',
+  sourcesIntro: 'Muslim uygulaması kaynağa bağlı bir bilgi asistanıdır, müftü değildir. Yalnızca onaylı bir metinden cevap verir; metin yoksa cevap vermez ve sizi yetkili kuruma yönlendirir. Yapay zekâ metinleri aramak ve sıralamak, sorunun seviyesini belirlemek ve sesi metne çevirmek için kullanılır; asla dinî bir metin yazmaz veya değiştirmez. Ayetlerin yedi dildeki anlamı Kral Suud Üniversitesi\'nin Ayat projesindeki meallerdendir: Urduca (Jalandhry), Endonezce, Malayca (Basmeih), Türkçe (Diyanet İşleri), Fransızca (Hamidullah), İspanyolca (Navio) ve Bengalce (Muhiuddin Khan); İngilizcede Sahih International; Hintçede İngilizcesi gösterilir. Arapça dışındaki dillerde seçili ayetler için et-Tefsîru\'l-Müyesser\'in bağımsız incelemeden geçmiş bir makine çevirisi vardır; üretilmiş açıklama yoktur.',
   approvedSources: 'Onaylı kaynaklar',
   srcQuran: 'Kur’an-ı Kerim ve tefsiri',
   srcQuranBy: 'Ayat projesi, Kral Suud Üniversitesi',
@@ -108,14 +108,14 @@ const tr: Strings = {
   demoTag: 'Deneme',
   demoAnswer: 'Kaynaklı cevap',
   demoReferral: 'Fetva sorusu (yönlendirme)',
-  demoAbstain: 'Metin yok (cevap verilmez)',
+  demoAbstain: 'Eşleşen metin yok (özür)',
   demoRate: 'Günlük sınıra ulaşıldı',
   demoCap: 'Hizmet durduruldu (aylık sınır)',
   demoServer: 'Bağlantı hatası',
 
   fullTextTitle: 'Tam metin',
   arabicText: 'Arapça metin',
-  englishText: 'İngilizce',
+  englishText: 'İngilizce olarak',
   before: 'Öncesi',
   after: 'Sonrası',
   openSource: 'Orijinal kaynağı aç ↗',
@@ -132,7 +132,7 @@ const tr: Strings = {
   reportPrivacy: 'Yalnızca pasaj numarasını ve nedeni göndeririz — sorunuzu veya kişisel verinizi değil.',
 
   installTitle: 'Uygulamayı yükle',
-  iosStep1: 'Tarayıcının altındaki Paylaş düğmesine dokunun',
+  iosStep1: 'Safari’nin altındaki Paylaş düğmesine dokunun',
   iosStep2: '“Ana Ekrana Ekle”yi seçin',
   iosStep3: '“Ekle”ye dokunun',
   androidButton: 'Yükle',
@@ -215,7 +215,7 @@ const tr: Strings = {
   bookNotFound: "Bu kitap veya pasaj bulunamadı.",
   starterCardTitle: "İslam'ı yeni mi tanıyorsunuz? Buradan başlayın",
   starterCardSub: "On kısa adım. Her adım, cevabı onaylı kaynaklardan gösterilen bir sorudur.",
-  starterTitle: "Buradan başlayın",
+  starterTitle: "Başlangıç yolu",
   starterIntro: "İstediğiniz adımı seçin, sırayla ya da dilediğiniz gibi. Her adımın bir sorusu var; dilediğinizde sorun.",
   starterRead: "Okundu",
   starterSimpleHint: "Ayarlar'dan “{name}” seçeneğini açabilirsiniz.",
@@ -251,7 +251,7 @@ const tr: Strings = {
   reviewedTag: 'Bağımsız incelemeden geçti',
   mukhtasarTitle: "Kur'ân-ı Kerîm Tefsirinde el-Muhtasar", // reply 0031-add9: behind MUKHTASAR_PUBLIC
   mukhtasarSource: "Kaynak: el-Muhtasar sitesi ↗",
-  mukhtasarPublisher: "Tefsir Kur'an Araştırmaları Merkezi", // reply 0031-add14: the publisher of al-Mukhtasar on QuranEnc
+  mukhtasarPublisher: "Tefsir Kur'ânî Araştırmalar Merkezi", // reply 0031-add14: the publisher of al-Mukhtasar on QuranEnc
   meaningMine: 'Ayetin Türkçe meali', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Kur'ân-ı Kerîm Ansiklopedisi, sürüm {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Dipnotlar",
@@ -264,7 +264,7 @@ const tr: Strings = {
   explainSource: "Kaynak: et-Tefsîru'l-Müyesser ↗",
   explainUnavailable: "Açıklama şu anda hazırlanamadı. Yukarıdaki et-Tefsîru'l-Müyesser esas kaynaktır.",
   badgeMTUntested: "Makine çevirisi — test edilmemiş dil",
-  aboutLanguages: "Arayüz on dilde: Arapça ve İngilizce gözden geçirilmiştir, diğer sekizi makine çevirisidir. Ayetlerin mealleri Arapça dışında {m} dilde; Kur'an-ı Kerim Ansiklopedisi'nden ve Kral Suud Üniversitesi'nin Ayat projesinden. El-Muhtasar tefsiri {x} dile çevrilmiştir. Hadisler şerhleriyle birlikte {h} dilde, Çevrilmiş Nebevî Hadisler Ansiklopedisi'nin çevirdiği kadarıyla. Hepsi yayımlanmış çevirilerdir; hiçbir ayeti veya hadisi makineyle çevirmeyiz. Bazı ayetlerde et-Tefsîru'l-Müyesser'in gözden geçirilmiş makine çevirisi vardır, açıkça işaretlenmiştir.",
+  aboutLanguages: "Arayüz on dilde: Arapça ve İngilizce gözden geçirilmiştir, diğer sekizi makine çevirisidir. Ayetlerin mealleri Arapça dışında {m} dilde; Kur'an-ı Kerim Ansiklopedisi'nden ve Kral Suud Üniversitesi'nin Ayat projesinden. El-Muhtasar tefsiri {x} dile çevrilmiştir. Hadisler şerhleriyle birlikte {h} dilde, Tercümeli Nebevî Hadisler Ansiklopedisi'nin çevirdiği kadarıyla. Hepsi yayımlanmış çevirilerdir; hiçbir ayeti veya hadisi makineyle çevirmeyiz. Bazı ayetlerde et-Tefsîru'l-Müyesser'in gözden geçirilmiş makine çevirisi vardır, açıkça işaretlenmiştir.",
   langCount: {"other": "{n}"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage
@@ -272,7 +272,7 @@ const tr: Strings = {
 
   // Explain on request for any passage (CLAUDE.md §3 rule 12)
   simplify: "Benim için sadeleştir",
-  explainFrom: "{source} için basit makine açıklaması",
+  explainFrom: "{source} kaynağından basit makine açıklaması",
   explainSourceLink: "Kaynak: {source} ↗",
   machineExplanation: "Makine açıklaması",
 

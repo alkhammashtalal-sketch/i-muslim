@@ -19,8 +19,15 @@ import { SkyLayers } from './SkyLayers'
 import { totalOffset } from '../../daily/hijri'
 import { IcChevron } from '../daily/icons'
 import { loadGlobalOffset, loadHijriOffset } from '../daily/store'
-import { cardHijri, occasionWhen } from './occasions'
+import { cardHijri, occasionWhen, SIGHTED } from './occasions'
+import { TODAY } from '../daily/strings-today'
 import { HOME } from './strings'
+import { FAST_TOMORROW_CARD } from './fast-tomorrow-flag'
+import { fastDayLocal, type FastDay } from '../daily/fasting-model'
+import { tomorrowLine } from '../daily/fasting-line'
+import { FastingSheet, FastMark } from '../daily/FastingSheet'
+import { FAST } from '../daily/strings-fasting'
+import { hijriWritten } from '../daily/format'
 import './home.css'
 
 // The ayah of the day (reply 0031-add16 §1): data/daily-ayat.json, a list made by a fixed rule (the Beautiful Names'
@@ -53,6 +60,14 @@ function useHijriOffset() {
   return totalOffset(user, global)
 }
 
+/** Whether the occasion line and the «غدًا» line name the same day: the Eids, Arafah, Ashura, the white days, the ten
+ *  days of Dhul-Hijjah, the first of Ramadan. */
+function sameDay(key: string, fast: FastDay | null) {
+  if (!fast) return false
+  if (key === 'ramadan') return fast.ramadan === 'first'
+  return fast.reasons[0] === key
+}
+
 function IconBook() {
   return (
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -82,6 +97,14 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   const dateCard = useRef<HTMLElement>(null)
   // The sky with the time of day (add-on 0071-add16): the same clock and adhan object as the next-prayer line.
   const sky = useDaySky()
+  // «غدًا الاثنين: يُستحب صيامه» under the card (add-on 0072-add156 §2), behind FAST_TOMORROW_CARD (fast-tomorrow-flag.ts)
+  // until the coordinator approves the first screen with it; tomorrow by the same offset as the disc.
+  const tomorrow = useMemo(() => new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 12), [now])
+  const fast = useMemo(() => (FAST_TOMORROW_CARD ? fastDayLocal(tomorrow, offset) : null), [tomorrow, offset])
+  const fastLine = fast ? tomorrowLine(fast, tomorrow.getDay(), lang) : null
+  const [fastOpen, setFastOpen] = useState(false)
+  // The occasion line says no more than the «غدًا» line when both name tomorrow's same day: then the «غدًا» line alone.
+  const occSaid = !!fastLine && !!occ && occ.days === 1 && sameDay(occ.occasion.key, fast)
 
   useEffect(() => {
     let alive = true
@@ -156,7 +179,7 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
           which the weekday and the date hold, and a line across it would cross the shamsa's rays and its lower
           finial. So it sits under the card, outside the painting, and opens its evidence (the hadith page: the text,
           its grade and takhrij as received, and HadeethEnc's link). */}
-      {occ && (
+      {occ && !occSaid && (
         <a
           className="dc-occasion"
           href={hadithPath(occ.occasion.hadithId)}
@@ -171,6 +194,32 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
           <span className="sr-only">. {s.occ.opens}</span>
           <IcChevron size={16} />
         </a>
+      )}
+      {/* The Sharia review (add-on 0072-add155 §3.4): a countdown to Ramadan, an Eid or Arafah is the calendar's; the
+          sighting's announcement decides, in the calendar page's own words (courtLine). */}
+      {occ && SIGHTED.has(occ.occasion.key) && (
+        <p className="dc-occ-note" data-testid="occasion-sighting">
+          {TODAY[lang].courtLine}
+        </p>
+      )}
+      {fast && fastLine && (
+        <>
+          <button type="button" className="dc-fast" data-fast={fast.kind ?? 'ramadan'} onClick={() => setFastOpen(true)}>
+            <FastMark kind={fast.kind} />
+            <span className="dc-fast-text">
+              <span className="dc-fast-line">{fastLine.text}</span>
+              {fastLine.sighting && <span className="dc-fast-sighting">{fastLine.sighting}</span>}
+            </span>
+            <span className="sr-only">. {FAST[lang].opens}</span>
+            <IcChevron size={16} />
+          </button>
+          <FastingSheet
+            open={fastOpen}
+            onClose={() => setFastOpen(false)}
+            title={hijriWritten(new Date(tomorrow.getTime() + offset * 86_400_000), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+            day={fast}
+          />
+        </>
       )}
       {afterDate}
       {a && ayah && (

@@ -569,7 +569,7 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
     ? await deps.callLlm(
         env,
         [
-          { role: 'system', content: systemPrompt(lang, simple, explainMode, fixes.has('level')) },
+          { role: 'system', content: systemPrompt(lang, simple, explainMode, fixes.has('level'), fixes.has('same-matter')) },
           { role: 'user', content: userPrompt(q, passages) },
         ],
         sent,

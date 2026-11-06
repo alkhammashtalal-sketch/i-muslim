@@ -40,12 +40,12 @@
 /* Siri and Spotlight (add-on 0072-add30 §4; MuslimShortcuts.swift): the titles are the widgets' and controls' words. */
 "shortcut.next.title" = "Sıradaki namaz";
 "shortcut.next.short" = "Sıradaki namaz";
-"shortcut.next.description" = "Telefonunda kayıtlı vakitlerden sıradaki namazı ve vaktini söyler, uygulamayı açmadan.";
-"shortcut.next.none" = "Vakitleri güncellemek için uygulamayı aç";
+"shortcut.next.description" = "Telefonunuzda kayıtlı vakitlerden sıradaki namazı ve vaktini söyler, uygulamayı açmadan.";
+"shortcut.next.none" = "Vakitleri güncellemek için uygulamayı açın";
 "shortcut.tasbih.title" = "Tesbihi aç";
 "shortcut.tasbih.short" = "Tesbih";
 "shortcut.tasbih.description" = "Uygulamada tesbihi açar.";
 "shortcut.name.title" = "Günün Esması";
 "shortcut.name.short" = "Günün Esması";
 "shortcut.name.description" = "Günün Esmasını uygulamadaki gibi söyler, uygulamayı açmadan.";
-"shortcut.name.none" = "Günün Esmasını görmek için uygulamayı aç";
+"shortcut.name.none" = "Günün Esmasını görmek için uygulamayı açın";

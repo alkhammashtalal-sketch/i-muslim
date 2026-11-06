@@ -151,7 +151,7 @@ describe('«من أقوال السلف»: the card', () => {
 
   it('«قال فلان» or «يُروى عن فلان», «الكتاب» with its volume and page, and the link opening outside', () => {
     const by = (n: number) => SALAF_CARDS.find((c) => c.n === n)!
-    expect(salafAttribution(by(1))).toBe('يُروى عن عمر بن الخطاب')
+    expect(salafAttribution(by(1))).toBe('يُروى عن عمر بن الخطاب، ولا يثبت')
     expect(salafAttribution(by(8))).toBe('قال طلق بن حبيب')
     expect(salafVolPage(by(8))).toBe('ج3، ص65')
     expect(salafVolPage(by(1))).toBe('ص99')

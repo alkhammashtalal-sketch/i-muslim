@@ -47,6 +47,8 @@ export function RamadanCard() {
       <span className="dt-mawaqif-text">
         <b>{fill(R.yearTitle, { y: num(state.ramadan.year, lang) })}</b>
         <span>{line}</span>
+        {/* The Sharia review (add-on 0072-add155 §3.4): the days left are the calendar's; the sighting decides. */}
+        {state.phase === 'shaban' && <small className="rm-card-note">{s.courtLine}</small>}
       </span>
       <IcChevron />
     </a>

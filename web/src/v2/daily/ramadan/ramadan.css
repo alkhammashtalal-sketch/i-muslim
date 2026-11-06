@@ -87,3 +87,10 @@
 .rm-card .dt-mawaqif-text span {
   font-variant-numeric: tabular-nums;
 }
+/* Under the days left to Ramadan (add-on 0072-add155 §3.4): the calendar's line on the sighting, as small and quiet as
+ * the card's own line. */
+.rm-card .rm-card-note {
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--muted, var(--text));
+}

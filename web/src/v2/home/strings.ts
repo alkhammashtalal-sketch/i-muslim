@@ -112,7 +112,7 @@ export const HOME: Record<Lang, HomeStrings> = {
   },
   ur: {
     askLabel: '«مسلم» سے پوچھیں',
-    askNote: 'نص سے جواب دیتا ہے، فتویٰ نہیں دیتا',
+    askNote: 'متن سے جواب دیتا ہے، فتویٰ نہیں دیتا',
     askNow: 'ابھی پوچھیں',
     dayTitle: 'آج کی آیت اور حدیث',
     hadithDayTitle: 'آج کی حدیث',
@@ -148,7 +148,7 @@ export const HOME: Record<Lang, HomeStrings> = {
   },
   id: {
     askLabel: 'Tanya «Muslim»',
-    askNote: 'Menjawab dari teks, bukan mufti',
+    askNote: 'Menjawab dari teks, tidak berfatwa',
     askNow: 'Tanya sekarang',
     dayTitle: 'Ayat dan hadis hari ini',
     hadithDayTitle: 'Hadis hari ini',
@@ -184,7 +184,7 @@ export const HOME: Record<Lang, HomeStrings> = {
   },
   ms: {
     askLabel: 'Tanya «Muslim»',
-    askNote: 'Menjawab daripada teks, bukan mufti',
+    askNote: 'Menjawab daripada teks, tidak memberi fatwa',
     askNow: 'Tanya sekarang',
     dayTitle: 'Ayat dan hadis hari ini',
     hadithDayTitle: 'Hadis hari ini',

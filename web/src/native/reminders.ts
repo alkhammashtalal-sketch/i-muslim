@@ -12,6 +12,9 @@ import { hadiths, names } from '../../../data/reminders.json'
 import fridayData from '../../../data/reminder-friday.json'
 import { hijriParts } from '../daily/hijri'
 import type { DayTimes, Ymd } from '../daily/prayer'
+import { fastDayYmd } from '../v2/daily/fasting-model'
+import { tomorrowLine } from '../v2/daily/fasting-line'
+import { FAST } from '../v2/daily/strings-fasting'
 import { REMINDER_TEXT } from './reminder-strings'
 
 export type ReminderKind = 'friday' | 'fastBid' | 'fastMonThu' | 'nameDay'
@@ -130,6 +133,28 @@ export function hadithLines(k: ReminderKind, lang: string, source: ReminderHadit
 
 export type ReminderAlert = { kind: ReminderKind; at: number; title: string; body: string; url: string }
 
+/** The fasting calendar's evening notice (add-on 0072-add156 §2): with a fasting reminder on, the evening before a day
+ *  not fasted that the reminder would have named (a Monday or Thursday, the 13th to the 15th) or before either Eid, a
+ *  line in place of the reminder: «غدًا عيد الفطر: لا يُصام», «غدًا من أيام التشريق: لا يُصام», «غدًا قبل رمضان بيوم:
+ *  لا يُصام إلا لمن وافق صومًا اعتاده», with «بحسب التقويم، والعبرة بإعلان الرؤية» under the Eids and the days before
+ *  Ramadan. Its evidence is the calendar's (a tap opens it); no hadith in the notice (the reminders carry the three
+ *  approved alone, web/scripts/reminders-dist-check.mjs). Null when tomorrow is not such a day. */
+export function fastNotice(day: Ymd, offset: number, on: Pick<ExtraReminders, 'fastBid' | 'fastMonThu'>, lang: string): { kind: ReminderKind; lines: string[] } | null {
+  if (!on.fastBid && !on.fastMonThu) return null
+  const tomorrow = nextDay(day)
+  const fd = fastDayYmd(tomorrow, offset)
+  if (fd?.kind !== 'not') return null
+  const h = hijriOf(tomorrow, offset)
+  const w = weekday(tomorrow)
+  const eid = fd.reasons.includes('eid_fitr') || fd.reasons.includes('eid_adha')
+  const named = (on.fastMonThu && (w === 1 || w === 4)) || (on.fastBid && !!h && h.day >= 13 && h.day <= 15)
+  if (!eid && !named) return null
+  const line = tomorrowLine(fd, w, (FAST as Record<string, unknown>)[lang] ? (lang as keyof typeof FAST) : 'ar')
+  if (!line) return null
+  const kind: ReminderKind = on.fastMonThu && (w === 1 || w === 4 || !on.fastBid) ? 'fastMonThu' : 'fastBid'
+  return { kind, lines: line.sighting ? [line.text, line.sighting] : [line.text] }
+}
+
 /** The reminders of one civil day of the place, after `now` (the planner keeps the 64). */
 export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'>, r: ExtraReminders, lang: string, hijriOffset: number, source: ReminderHadiths = REMINDER_HADITHS): ReminderAlert[] {
   const s = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
@@ -142,9 +167,18 @@ export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'
   }
   if (r.friday && weekday(day) === 5) push('friday', s.fridayTitle, s.fridayLine)
   if (r.fastBid || r.fastMonThu) {
-    const f = fastingFor(day, hijriOffset, r)
-    if (f.bid) push('fastBid', s.bidTitle, s.bidLine[f.bid])
-    if (f.monThu) push('fastMonThu', f.monThu === 'mon' ? s.monTitle : s.thuTitle, f.monThu === 'mon' ? s.monLine : s.thuLine)
+    // The day's line, then what the fasting calendar says of it (add-on 0072-add156 §2): «غدًا الاثنين: يُستحب صيامه».
+    const fs = FAST[L as keyof typeof FAST] ?? FAST.ar
+    const said = (line: string) => fs.join.replace('{line}', line).replace('{status}', fs.status.rec)
+    const notice = fastNotice(day, hijriOffset, r, L)
+    if (notice) {
+      const when = at(notice.kind)
+      if (Number.isFinite(when)) out.push({ kind: notice.kind, at: when, title: fs.noticeTitle, body: notice.lines.join('\n'), url: '/today/calendar' })
+    } else {
+      const f = fastingFor(day, hijriOffset, r)
+      if (f.bid) push('fastBid', s.bidTitle, said(s.bidLine[f.bid]))
+      if (f.monThu) push('fastMonThu', f.monThu === 'mon' ? s.monTitle : s.thuTitle, said(f.monThu === 'mon' ? s.monLine : s.thuLine))
+    }
   }
   if (r.nameDay) {
     const when = at('nameDay')

@@ -1,0 +1,14 @@
+{
+ "_about": "Add-on 0072-add155 §4.1 and CLAUDE.md rule 10 («بطاقة اليوم من المتفق عليه وما رواه البخاري أو مسلم فقط»): tier-1 «صحيح» hadiths whose shown wording is not that of the two Sahihs, or that carry a narration from another book, by HadeethEnc's own attribution line. They stay in HadeethEnc's pages and in search; they are never the hadith of the day. scripts/index/load-hadith.mjs writes their seqs to hadith-day.json (exclude_seq) and worker/src/hadith.ts skips them as it skips the long ones; worker/test/hadith-day-exclude-0072.test.ts checks every attribution of the day's pool again when data/processed is there.",
+ "ids": [
+  { "id": "8302", "why": "رواه البخاري في خلق أفعال العباد وابن أبي عاصم في السنة وابن منده في كتاب التوحيد: ليس في الصحيحين" },
+  { "id": "10573", "why": "رواه البخاري في خلق أفعال العباد والطبراني: ليس في الصحيحين" },
+  { "id": "5374", "why": "لفظ «من تسمّع» المعروض رواه الخرائطي، ولفظ البخاري «من استمع» (ملحوظة الموسوعة)" },
+  { "id": "5949", "why": "أول الحديث المعروض يخالف لفظ صحيح البخاري، و«الخميلة» ليست في مصادر التخريج (ملحوظة الموسوعة)" },
+  { "id": "66540", "why": "الحديث الثاني فيه رواه أحمد والدارمي" },
+  { "id": "6334", "why": "متفق عليه بمعناه، واللفظ المعروض لفظ الترمذي" },
+  { "id": "6107", "why": "اللفظ المعروض لفظ البخاري في الأدب المفرد، ولفظ مسلم فيه اختلاف" },
+  { "id": "8878", "why": "ذُكر بالمعنى، ولفظ مسلم غيره (ملحوظة الموسوعة)" },
+  { "id": "11207", "why": "رواه البخاري مختصرًا والنسائي: اللفظ المعروض أتم من لفظ البخاري" }
+ ]
+}

@@ -31,6 +31,11 @@ export const OCCASIONS: Occasion[] = (data.occasions as Row[]).map((o) => {
 
 type HDay = { day: number; month: number }
 
+/** The occasions whose day the moon's sighting decides (the Sharia review, add-on 0072-add155 §3.4: «صوموا لرؤيته
+ *  وأفطروا لرؤيته», HadeethEnc 65492, agreed upon): Ramadan, the two Eids and Arafah (the ninth of Dhul-Hijjah). Their
+ *  line under the date card, a countdown by the calendar, carries the calendar's line «… والعبرة … بإعلان …» under it. */
+export const SIGHTED: ReadonlySet<OccasionKey> = new Set<OccasionKey>(['ramadan', 'eid_fitr', 'arafah', 'eid_adha'])
+
 /** The days the calendar never marks (12 Rabi' I, 27 Rajab, 15 Sha'ban, 1 Muharram; the coordinator's decision, even
  *  when a range covers them, as the white days cover the 15th of Sha'ban): never named by the line either. */
 const NOT_MARKED = new Set((calendar.not_marked.days as HDay[]).map((d) => `${d.month}-${d.day}`))

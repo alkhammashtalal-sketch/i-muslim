@@ -68,7 +68,7 @@ test('the box still grows with what is written, and comes back to the examples\'
     const probe = el.cloneNode() as HTMLTextAreaElement
     probe.style.cssText = `position:absolute;visibility:hidden;height:auto;min-height:0;max-height:none;width:${el.clientWidth}px`
     el.parentElement!.appendChild(probe)
-    probe.value = 'Why did God create human beings?'
+    probe.value = 'Why did Allah create human beings?'
     const need = probe.scrollHeight
     probe.remove()
     return { height: el.clientHeight, need }

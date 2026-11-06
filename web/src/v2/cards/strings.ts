@@ -263,7 +263,7 @@ export const CARDS: Record<Lang, CardsStrings> = {
     fromSources: 'Dari sumber yang diakui',
     explanation: 'Penjelasan',
     tooLong: 'Terlalu panjang untuk kartu ukuran ini, jadi tidak dimasukkan. Selengkapnya ada di aplikasi.',
-    overPost: 'Sendiri bagian ini memakan {n} kartu pada ukuran ini, lebih dari satu postingan, jadi tidak dipilih. Pilih dari bagian lain; teks lengkapnya ada di aplikasi.',
+    overPost: 'Bagian ini sendiri memerlukan {n} kartu pada ukuran ini, melebihi satu postingan, jadi tidak dipilih. Pilih dari bagian lain sesuka Anda; teks lengkapnya ada di aplikasi.',
     fitPost: 'Ambil yang muat dalam satu postingan',
     footnotes: 'Catatan kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',

@@ -12,7 +12,10 @@ export const SECTIONS = ['evidence', 'meaning', 'salaf', 'heart', 'dua', 'tafsir
 export type SectionKey = (typeof SECTIONS)[number]
 
 /** «قال فلان» or «يُروى عن فلان» (add-on 0072-add4: «قال» for a connected chain, «يُروى عن» for any other). */
-export const quoteAttribution = (q: Pick<NameQuote, 'attribution' | 'by'>): string => (q.attribution === 'yurwa' ? `يُروى عن ${q.by}` : `قال ${q.by}`)
+/** After «يُروى عن فلان» (the Sharia review, add-on 0072-add155 §4.2, Talal's words «يُروى عن… ولا يثبت»), as on the salaf
+ *  card (salaf-model.ts NOT_ESTABLISHED). */
+const NOT_ESTABLISHED = '، ولا يثبت'
+export const quoteAttribution = (q: Pick<NameQuote, 'attribution' | 'by'>): string => (q.attribution === 'yurwa' ? `يُروى عن ${q.by}${NOT_ESTABLISHED}` : `قال ${q.by}`)
 
 /** Western digits as Arabic-Indic ones («ج10، ص29» → «ج١٠، ص٢٩»): the volume and page in the Arabic interface (add-on
  *  0072-add23 §4.5). Only the digits change. */

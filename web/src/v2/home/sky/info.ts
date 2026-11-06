@@ -53,10 +53,21 @@ export function moonCard(at: Date, place: LatLng & { timeZone: string }, lang: L
 export type StarSources = { stars: string; names: Names['source']; cons: string }
 /** The sources as the card names them, short (the data files carry them in full: web/public/sky/*.json). */
 export const SHORT = { stars: 'HYG v4.1 (Hipparcos), CC BY-SA 4.0', iau: 'IAU WGSN, HYG v4.1, CC BY-SA 4.0', ar: 'd3-celestial 0.7.35, BSD-3-Clause', cons: 'd3-celestial 0.7.35, BSD-3-Clause' }
+/** The Sharia review (add-on 0072-add155 §2.3, Talal's decision in 0072-add156 §1.4): nothing in the sky ties a star to
+ *  rain, luck or a day («من قال مُطرنا بنوء كذا وكذا فذلك كافر بي»، HadeethEnc 65010, agreed upon). A star whose
+ *  traditional Arabic name is one of the «سعود» (luck) or names rain or a naw' («سعد السعود»، «سعد مطر»…) shows neither
+ *  that name nor the international name made from it («Sadalsuud», «Matar»): it is «a star in …» like any unnamed one. */
+export const OMEN_NAME = /سعد|مطر|نوء|أنواء|نحس/
+/** The names a star shows: none when its Arabic name is an omen's (OMEN_NAME). */
+export function shownNames(nm: Names['names'][string] | undefined): Names['names'][string] | undefined {
+  if (!nm || !OMEN_NAME.test(nm.ar ?? '')) return nm
+  return { ...nm, ar: '', iau: '' }
+}
+
 export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src: StarSources, lang: Lang): Card {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const hip = cat.hip[i]
-  const nm = names.names[String(hip)]
+  const nm = shownNames(names.names[String(hip)])
   const abbr = cat.cons[cat.con[i]] ?? ''
   const c = cons.names[abbr]
   const conName = c ? (lang === 'ar' ? c.ar : (c[lang as 'fr'] ?? (lang === 'en' ? c.en : c.la))) || c.la : abbr
@@ -76,7 +87,7 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src
 }
 /** The name written beside a star on the zoomed map (the same rule as the card's title, without the catalogue number). */
 export function starLabel(cat: Catalog, i: number, names: Names, lang: Lang): string | null {
-  const nm = names.names[String(cat.hip[i])]
+  const nm = shownNames(names.names[String(cat.hip[i])])
   if (!nm) return null
   // in Arabic only the Arabic names (no Latin among them); elsewhere the IAU name
   return lang === 'ar' ? nm.ar || null : nm.iau || null

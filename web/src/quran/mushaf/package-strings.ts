@@ -117,8 +117,8 @@ export const PKG: Record<Lang, PkgStrings> = {
     download: 'ڈاؤن لوڈ ({size})', progress: 'ڈاؤن لوڈ… {got} از {size}', progressLabel: '{name} کا ڈاؤن لوڈ', cancel: 'ڈاؤن لوڈ روکیں', resume: 'ڈاؤن لوڈ جاری رکھیں', partial: '{size} میں سے {got} ڈاؤن لوڈ ہو کر محفوظ ہے۔', retry: 'دوبارہ کوشش کریں',
     errIntegrity: 'ایک فائل ایپ میں محفوظ نشان سے مطابقت نہیں رکھتی تھی، اس لیے محفوظ نہیں ہوئی اور ڈاؤن لوڈ رک گیا۔', errNetwork: 'ڈاؤن لوڈ ابھی جاری نہ رہ سکا۔ جو آیا وہ محفوظ ہے، جب چاہیں جاری رکھیں۔', errOffline: 'ابھی رابطہ نہیں، اور ڈاؤن لوڈ کے لیے انٹرنیٹ چاہیے۔', errQuota: 'آپ کے آلے میں ابھی اس طباعت کی جگہ نہیں۔', errStorage: 'آپ کے آلے پر محفوظ نہ ہو سکا۔', errManifest: 'اس طباعت کے نشان ایپ میں نہیں، اس لیے ڈاؤن لوڈ نہیں ہوتی۔', errUnavailable: 'اس طباعت کی فائلیں ابھی ہمارے سرور پر دستیاب نہیں۔ جو آیا وہ محفوظ ہے؛ بعد میں دوبارہ کوشش کریں۔',
     ready: 'آپ کے آلے پر، اور بغیر انٹرنیٹ چلتی ہے۔', readyOnline: 'آپ کے آلے پر۔ اس کے صفحات کے الفاظ رابطے کے ساتھ ہمارے سرور سے آتے ہیں۔', syncing: 'صفحات کے الفاظ تیار ہو رہے ہیں…', wordsFailed: 'صفحات کے الفاظ ابھی تیار نہ ہو سکے؛ رابطے پر دوبارہ کوشش ہوگی۔',
-    deleteIt: 'میرے آلے سے حذف کریں', deleteConfirm: '{name} آپ کے آلے سے حذف کریں؟ پڑھائی «صفحات کے بغیر مصحف کا متن» پر لوٹ آئے گی۔', keep: 'رہنے دیں', sizeNote: 'ہر طباعت آپ کا چنا ہوا ڈاؤن لوڈ ہے، اس کا حجم پہلے لکھا ہے۔ ہر فائل محفوظ کرنے اور دکھانے سے پہلے اپنے نشان سے ملائی جاتی ہے۔',
-    qcfText: '۱۴۲۲ھ کی طباعت کے صفحات کے خط میں', qcfTextNote: 'کمپلیکس کے اپنے الفاظ مصحف کے صفحات کے خط میں جہاں حرف بحرف مطابق ہوں، ورنہ کمپلیکس کے خط میں۔ رابطہ چاہیے جب تک طباعت آپ کے آلے پر نہ ہو۔',
+    deleteIt: 'میرے آلے سے حذف کریں', deleteConfirm: '{name} آپ کے آلے سے حذف کریں؟ پڑھنا «صفحات کے بغیر مصحف کا متن» پر لوٹ آئے گا۔', keep: 'رہنے دیں', sizeNote: 'ہر طباعت آپ کا چنا ہوا ڈاؤن لوڈ ہے، اس کا حجم پہلے لکھا ہے۔ ہر فائل محفوظ کرنے اور دکھانے سے پہلے اپنے نشان سے ملائی جاتی ہے۔',
+    qcfText: '۱۴۲۲ھ کی طباعت کے صفحات کے خط میں', qcfTextNote: 'مجمع کے اپنے الفاظ مصحف کے صفحات کے خط میں جہاں حرف بحرف مطابق ہوں، ورنہ مجمع کے خط میں۔ رابطہ چاہیے جب تک طباعت آپ کے آلے پر نہ ہو۔',
     muallimNote: 'معلّم کی تلاوت پر ایک نوٹ', muallimLabel: 'معلّم کی تلاوت، آیت {aya}، {sura}',
   }),
   id: machine({
@@ -140,13 +140,13 @@ export const PKG: Record<Lang, PkgStrings> = {
     muallimNote: 'Catatan tentang bacaan guru', muallimLabel: 'Bacaan guru, ayat {aya}, {sura}',
   }),
   tr: machine({
-    size: 'Boyut {size}', preview: 'Önizleme', previewHide: 'Önizlemeyi gizle', previewNote: 'Bu baskıdan internetten bir sayfa; hiçbir şeyi cihazınızda tutulmaz.', previewOffline: 'Önizleme için internet bağlantısı gerekir.',
+    size: 'Boyut {size}', preview: 'Önizleme', previewHide: 'Önizlemeyi gizle', previewNote: 'Bu baskıdan internetten bir sayfa; hiçbir şey cihazınızda saklanmaz.', previewOffline: 'Önizleme için internet bağlantısı gerekir.',
     download: 'İndir ({size})', progress: 'İndiriliyor… {got} / {size}', progressLabel: '{name} indiriliyor', cancel: 'İndirmeyi durdur', resume: 'İndirmeye devam et', partial: '{size} içinden {got} indirildi ve saklandı.', retry: 'Yeniden dene',
     errIntegrity: 'Uygulamada saklanan parmak izine uymayan bir dosya geldi; saklanmadı ve indirme durdu.', errNetwork: 'İndirme şu an sürdürülemedi. Gelenler saklandı; dilediğinizde devam edin.', errOffline: 'Şu an bağlantı yok ve indirme internet gerektirir.', errQuota: 'Cihazınızda şu an bu baskıya yer yok.', errStorage: 'Cihazınıza kaydedilemedi.', errManifest: 'Bu baskının parmak izleri uygulamada yok, bu yüzden indirilmez.', errUnavailable: 'Bu baskının dosyaları şu an sunucumuzda yok. Gelenler saklandı; daha sonra yeniden deneyin.',
     ready: 'Cihazınızda ve internetsiz çalışır.', readyOnline: 'Cihazınızda. Sayfalarının kelimeleri çevrimiçiyken sunucumuzdan gelir.', syncing: 'Sayfa kelimeleri hazırlanıyor…', wordsFailed: 'Sayfa kelimeleri şu an hazırlanamadı; çevrimiçiyken yeniden denenir.',
     deleteIt: 'Cihazımdan sil', deleteConfirm: '{name} cihazınızdan silinsin mi? Okuma «Sayfasız mushaf metni»ne döner.', keep: 'Kalsın', sizeNote: 'Her baskı sizin seçtiğiniz bir indirmedir, boyutu önce yazılır. Her dosya saklanmadan ve gösterilmeden önce parmak iziyle eşleştirilir.',
     qcfText: '1422 H baskısının sayfa yazısıyla', qcfTextNote: 'Kompleksin kendi kelimeleri, harfi harfine uyduğunda mushafın sayfa yazısıyla, yoksa Kompleksin yazı tipiyle. Baskı cihazınızda değilse bağlantı gerekir.',
-    muallimNote: 'Öğretici kıraat hakkında bir not', muallimLabel: 'Öğretici kıraat, ayet {aya}, {sura}',
+    muallimNote: 'Muallim kıraati hakkında bir not', muallimLabel: 'Muallim kıraati, ayet {aya}, {sura}',
   }),
   fr: machine({
     size: 'Taille {size}', preview: 'Aperçu', previewHide: 'Masquer l’aperçu', previewNote: 'Une page de cette édition depuis internet ; rien n’est gardé sur votre appareil.', previewOffline: 'L’aperçu demande une connexion internet.',

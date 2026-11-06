@@ -205,23 +205,26 @@ describe('GET /api/today/days (reply 0046: the widgets)', () => {
 })
 
 describe('the day never a hadith longer than one post of cards (add-on 0072-add115 §1)', () => {
-  const cfg = dayConfig as { tier1_ar: number; max_chars: number; long_seq: number[] }
+  const cfg = dayConfig as { tier1_ar: number; max_chars: number; long_seq: number[]; exclude_seq?: number[] }
+  // The seqs that never take a day: the long ones, and those not of the two Sahihs' wording (add-on 0072-add155 §4.1,
+  // test/hadith-day-exclude-0072.test.ts).
+  const skip = [...cfg.long_seq, ...(cfg.exclude_seq ?? [])]
   const at = (index: number) => index * 86_400_000 + 6 * 3_600_000 // that day's index, morning in Riyadh
   it('a day keeps its own seq; a long hadith’s day goes to the next that fits half the cycle on', () => {
-    const free = [...Array(N).keys()].find((k) => !cfg.long_seq.includes(k))!
+    const free = [...Array(N).keys()].find((k) => !skip.includes(k))!
     expect(dayIndex(at(free + 20 * N))).toBe(free + 20 * N)
     expect(daySeq(at(free + 20 * N))).toBe(free)
-    for (const l of cfg.long_seq) {
+    for (const l of skip) {
       let want = (l + Math.floor(N / 2)) % N
-      while (cfg.long_seq.includes(want)) want = (want + 1) % N
+      while (skip.includes(want)) want = (want + 1) % N
       expect(daySeq(at(l + 20 * N))).toBe(want)
     }
   })
-  it('over a whole cycle: no long seq, and never the same hadith two days running', () => {
+  it('over a whole cycle: no long or excluded seq, and never the same hadith two days running', () => {
     const seqs = [...Array(N).keys()].map((k) => daySeq(at(20 * N + k)))
-    expect(seqs.filter((x) => cfg.long_seq.includes(x))).toEqual([])
+    expect(seqs.filter((x) => skip.includes(x))).toEqual([])
     for (let k = 1; k < seqs.length; k++) expect(seqs[k]).not.toBe(seqs[k - 1])
-    expect(new Set(seqs).size).toBe(N - cfg.long_seq.length)
+    expect(new Set(seqs).size).toBe(N - skip.length)
   })
   it.skipIf(!fs.existsSync(HADITH))('the long seqs are the day hadiths over max_chars, numbered as the loader numbers them', () => {
     const cats = new Set((dayConfig as { categories: string[] }).categories.map(String))

@@ -781,24 +781,131 @@
 .dt-cal-day.is-selected .dt-cal-h {
   font-weight: 600;
 }
-.dt-cal-dot {
+/* The fasting marks (add-on 0072-add156 §2), under the day's numbers: the gold dot «يُستحب», a short grey bar «لا يُصام»,
+ * a grey ring «يُكره إفراده». Three shapes, so the colour is never the only difference; the words are in each day's
+ * name and in the legend. */
+.dt-cal-marks {
   position: absolute;
   bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.dt-cal-dot {
+  display: block;
+  flex: none;
   width: 5px;
   height: 5px;
   border-radius: 5px;
   background: var(--gold);
 }
+.dt-cal-mark {
+  display: block;
+  flex: none;
+}
+.dt-cal-mark.is-not {
+  width: 9px;
+  height: 2.5px;
+  border-radius: 2px;
+  background: var(--muted);
+}
+.dt-cal-mark.is-single {
+  width: 6px;
+  height: 6px;
+  border-radius: 6px;
+  border: 1.4px solid var(--muted);
+}
+.dt-cal-day.is-today .dt-cal-mark.is-not {
+  background: var(--on-primary);
+}
+.dt-cal-day.is-today .dt-cal-mark.is-single {
+  border-color: var(--on-primary);
+}
 .dt-cal-dot.is-legend {
-  position: static;
   width: 6px;
   height: 6px;
 }
+.dt-cal-mark.is-not.is-legend {
+  width: 11px;
+  height: 3px;
+}
+.dt-cal-mark.is-single.is-legend {
+  width: 7px;
+  height: 7px;
+}
 .dt-cal-legend {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  margin: 10px 2px 2px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.dt-cal-legend-item {
+  display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin: 10px 2px 2px;
+}
+/* The evidence sheet (FastingSheet.tsx): the day's status, then each hadith in two lines and «اقرأ الحديث كاملًا». */
+.dt-fast-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text);
+}
+.dt-fast-sighting {
+  margin: 0 0 10px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.dt-fast-hadith {
+  margin: 12px 0 0;
+  padding: 12px 14px 4px;
+  border-radius: 18px;
+  border: 1px solid var(--gold);
+  background: var(--soft-box);
+}
+.dt-fast-head {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.dt-fast-quote {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  line-height: 1.9;
+}
+.dt-fast-tr {
+  margin: 6px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.dt-fast-meta {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.dt-fast-read {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+}
+.dt-fast-source {
+  margin: 12px 0 0;
   font-size: 0.8125rem;
   color: var(--muted);
 }

@@ -26,6 +26,7 @@ import { Marks } from './Marks'
 import { QIBLA_DEFAULT, type QiblaStyle } from './look'
 import { navigate } from '../../../quran/route'
 import RAIN from '../../../../../data/sky-rain.json'
+import AFTER_RAIN from '../../../../../data/sky-after-rain.json'
 import { SkyCard } from './SkyCard'
 import { openToday } from '../../daily/Screen'
 import { SOURCES_PATH } from '../../sources/place'
@@ -656,6 +657,17 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
           <span className="sky-rain-text">{RAIN.hadeeth}</span>
           <span className="sky-rain-ref">
             {RAIN.grade} · {RAIN.attribution}
+          </span>
+        </a>
+      )}
+      {wx && wx.state !== 'rain' && wx.afterRain && (
+        // after the rain (the Sharia review, add-on 0072-add155 §2.3; Talal, 0072-add156 §1.4): the believer's words in
+        // HadeethEnc 65010 as our data holds them (data/sky-after-rain.json), its grade and takhrij; the whole hadith,
+        // «من قال مُطرنا بنوء كذا…» with them, on a tap
+        <a className="sky-rain-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
+          <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
+          <span className="sky-rain-ref">
+            {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
           </span>
         </a>
       )}

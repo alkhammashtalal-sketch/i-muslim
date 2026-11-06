@@ -4,7 +4,7 @@
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
     <string name="widget_name_name">آج کا اسمِ الٰہی</string>
-    <string name="widget_name_small_desc">شمسہ میں نام، اور ٩٦ میں اس کا نمبر</string>
+    <string name="widget_name_small_desc">شمسہ میں نام، اور ۹۶ میں اس کا نمبر</string>
     <string name="widget_name_medium_desc">شمسہ میں نام، ساتھ اس کی دلیل</string>
     <string name="widget_name_large_desc">نام، اس کی دلیل اور صفحات، «اگلا» سے پلٹیں</string>
     <string name="widget_salaf_name">اقوالِ سلف</string>

@@ -128,6 +128,9 @@ export default defineConfig(({ mode }) => {
       // The Indo-Pak mushaf's switch (add-on 0072-add149 §1; src/quran/mushaf/indopak-flag.ts): off unless
       // VITE_INDOPAK=1, until its 42 ayat are checked against a printed Indo-Pak mushaf.
       __INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) === '1'),
+      // The «غدًا» line under the date card (add-on 0072-add156 §2; src/v2/home/fast-tomorrow-flag.ts): off unless
+      // VITE_FAST_TOMORROW_CARD=1, until the coordinator approves the first screen with it (CLAUDE.md §8).
+      __FAST_TOMORROW_CARD__: JSON.stringify((env.VITE_FAST_TOMORROW_CARD ?? process.env.VITE_FAST_TOMORROW_CARD) === '1'),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {

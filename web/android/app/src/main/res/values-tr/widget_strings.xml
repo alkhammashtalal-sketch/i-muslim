@@ -10,14 +10,14 @@
     <string name="widget_ayah_name">Günün ayeti</string>
     <string name="widget_ayah_desc">Günün ayeti ve kaynağı</string>
     <string name="widget_hadith_name">Günün hadisi</string>
-    <string name="widget_hadith_desc">Günün hadisi, derecesi ve kaynağıyla</string>
+    <string name="widget_hadith_desc">Günün hadisi, derecesi ve tahriciyle</string>
     <string name="widget_tasbih_name">Tesbih</string>
     <string name="widget_tasbih_desc">Widget üzerinden say</string>
     <string name="widget_adhkar_name">Vaktin zikirleri</string>
     <string name="widget_adhkar_desc">Sabah namazından sonra sabah, ikindiden sonra akşam zikirleri</string>
     <string name="widget_mawaqif_name">Zikirler</string>
     <string name="widget_mawaqif_desc">Yolculuk, uyku ve diğer zikirleri tek dokunuşla açın</string>
-    <string name="widget_open_app">Vakitleri güncellemek için uygulamayı aç</string>
+    <string name="widget_open_app">Vakitleri güncellemek için uygulamayı açın</string>
     <string name="widget_mq_travel">Yolculuk</string>
     <string name="widget_mq_sleep">Uyku</string>
     <string name="widget_mq_waking">Uyanma</string>
