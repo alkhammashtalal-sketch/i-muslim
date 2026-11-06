@@ -1,6 +1,8 @@
 // The second version's hadith page (reply 0032 B; boards HadithAfter, HadithAfterN, StatesAfter; V2 §3 and §11).
 // Interface texts only: the hadith, its grade, attribution, explanation and benefits come from HadeethEnc as stored.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 export type HadithStrings = {
   title: string
@@ -46,7 +48,7 @@ export type HadithStrings = {
   networkError: string
 }
 
-export const HADITH: Record<Lang, HadithStrings> = {
+const HADITH_BASE: Record<BaseLang, HadithStrings> = {
   ar: {
     title: 'الحديث',
     back: 'رجوع',
@@ -478,3 +480,4 @@ export const HADITH: Record<Lang, HadithStrings> = {
     networkError: 'जुड़ नहीं सके। फिर कोशिश करें।',
   },
 }
+export const HADITH: Record<Lang, HadithStrings> = withPacks<HadithStrings>('web/src/v2/hadith/strings.ts#HADITH', HADITH_BASE)

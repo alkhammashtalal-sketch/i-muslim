@@ -2,6 +2,7 @@
 // the page view and word meanings. Arabic and English reviewed; the other eight are machine translations of the
 // interface (CLAUDE.md §4). No sacred text here: every dhikr, ayah, hadith and name comes from the data.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 export type ToolStrings = {
   adhkarTitle: string
@@ -786,6 +787,6 @@ const hi: ToolStrings = {
   close: 'बंद करें',
 }
 
-export const TOOLS: Record<Lang, ToolStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const TOOLS: Record<Lang, ToolStrings> = withPacks<ToolStrings>('web/src/v2/daily/strings-tools.ts#TOOLS', { ar, en, ur, id, ms, tr, fr, es, bn, hi })
 
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''))

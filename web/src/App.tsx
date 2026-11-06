@@ -12,6 +12,9 @@ import { Loading, type AskStage } from './components/Loading'
 import { OrnamentDefs, Rose } from './components/Ornaments'
 import { FullTextSheet, InstallSheet, ReportSheet, SettingsSheet } from './components/Sheets'
 import { I18nContext, langMeta, STRINGS } from './i18n'
+import { hasPack, packGeneration } from './i18n/pack-core'
+import { loadPack } from './i18n/pack-load'
+import { langTag } from '../../shared/langs'
 import { useInstall } from './install'
 import { SUGGESTIONS } from './config/suggestions'
 import { Books } from './library/Books'
@@ -130,9 +133,21 @@ export default function App() {
   // A located place read again on open, when the permission is already granted (web/src/daily/location.ts; a moment
   // after the first screen, never waited for, never a prompt).
   useEffect(() => startGpsRefresh(), [])
+  // A later language's strings (web/src/i18n/pack-load.ts): loaded before the first screen (main.tsx) and before a
+  // choice from the picker; should a language come any other way (iCloud's settings), they are loaded here and the
+  // page drawn again, English standing in for the moment.
+  const [packGen, setPackGen] = useState(packGeneration)
+  useEffect(() => {
+    if (hasPack(lang)) return
+    let live = true
+    void loadPack(lang).then(() => live && setPackGen(packGeneration()))
+    return () => {
+      live = false
+    }
+  }, [lang])
   const t = STRINGS[lang]
   const dir = langMeta(lang).dir
-  const i18n = useMemo(() => ({ lang, t, content }), [lang, t, content])
+  const i18n = useMemo(() => ({ lang, t, content, packGen }), [lang, t, content, packGen])
 
   const [turns, setTurns] = useState<Turn[]>([])
   const [sheet, setSheet] = useState<SheetName>(null)
@@ -195,7 +210,8 @@ export default function App() {
 
   useEffect(() => {
     const root = document.documentElement
-    root.lang = lang
+    // the tag that names the script where the code alone does not (zh-Hans, uz-Cyrl: shared/langs.ts)
+    root.lang = langTag(lang)
     root.dir = dir
     root.dataset.font = settings.fontSize
     document.title = t.appName
@@ -335,8 +351,11 @@ export default function App() {
     (code: string) => {
       markWelcomeSeen()
       rememberChoice(content, code)
-      update({ lang: uiLangFor(code), content: code })
-      goBack()
+      // a later language's strings first (a file of the app, at once), so the page comes back whole in it
+      void loadPack(uiLangFor(code)).then(() => {
+        update({ lang: uiLangFor(code), content: code })
+        goBack()
+      })
     },
     [content, update],
   )

@@ -6,6 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { firstRunLanguage } from '../../web/src/v2/lang/first-run'
+import { isInterfaceLang } from '../../shared/langs'
 import { ART_RATIO, artBox } from '../../web/src/v2/welcome/Welcome'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -65,14 +66,16 @@ describe('the first run\'s languages (the phone\'s)', () => {
     expect(firstRunLanguage(['en-GB'])).toEqual({ lang: 'en', content: 'en' })
     expect(firstRunLanguage(['in-ID'])).toEqual({ lang: 'id', content: 'id' }) // the old tag for Indonesian
   })
-  it('another served content language: the content in it, the English interface', () => {
-    expect(firstRunLanguage(['fa-IR'])).toEqual({ lang: 'en', content: 'fa' })
-    expect(firstRunLanguage(['zh-Hans-CN'])).toEqual({ lang: 'en', content: 'zh' })
+  it('another served content language: the content in it, the English interface; a built later language opens in itself', () => {
+    // a later language of shared/langs.ts once built is an interface language (Persian); the waiting ones go with English
+    const own = (code: string) => (isInterfaceLang(code) ? { lang: code, content: code } : { lang: 'en', content: code })
+    expect(firstRunLanguage(['fa-IR'])).toEqual({ lang: 'fa', content: 'fa' })
+    expect(firstRunLanguage(['zh-Hans-CN'])).toEqual(own('zh'))
     expect(firstRunLanguage(['fil-PH'])).toEqual({ lang: 'en', content: 'tl' })
-    expect(firstRunLanguage(['bs'])).toEqual({ lang: 'en', content: 'bs' })
+    expect(firstRunLanguage(['bs'])).toEqual(own('bs'))
     // The 28 with the meanings alone (add-on 0072-add60 §7) too, by Talal's decision (add-on 0072-add62 §2).
-    expect(firstRunLanguage(['de-DE', 'ar'])).toEqual({ lang: 'en', content: 'de' })
-    expect(firstRunLanguage(['sw-KE'])).toEqual({ lang: 'en', content: 'sw' })
+    expect(firstRunLanguage(['de-DE', 'ar'])).toEqual(own('de'))
+    expect(firstRunLanguage(['sw-KE'])).toEqual(own('sw'))
     expect(firstRunLanguage(['am-ET'])).toEqual({ lang: 'en', content: 'am' })
   })
   it('anything else, or nothing: English', () => {

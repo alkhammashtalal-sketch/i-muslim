@@ -2,6 +2,8 @@
 // (add-ons 0072-add18, 0072-add19), in the app's ten languages: Arabic and English reviewed, the other eight machine
 // translation like the rest of the interface. No sacred text here: the dhikr's words in the session come from the
 // hadith's own text (data/tasbih-after-prayer.json), never from this file.
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 export type AlertText = {
   section: string
   prayerSound: string
@@ -56,7 +58,7 @@ export type AlertText = {
 /** The adhan recordings' source as shown on its page (relay/w1/0072-alerts/adhan/README.md §1, licenses/adhan-doha.md). */
 export const ADHAN_CREDIT = { name: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', mark: 'Public Domain Mark 1.0' } as const
 
-export const ALERT_TEXT: Record<string, AlertText> = {
+const ALERT_TEXT_BASE: Record<BaseLang, AlertText> = {
   ar: {
     section: 'التنبيهات',
     prayerSound: 'صوت تنبيه الصلاة',
@@ -468,6 +470,7 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     tsOff: 'डिवाइस की सेटिंग्स में इस ऐप की समय-संवेदनशील सूचनाएँ बंद हैं, इसलिए सूचनाएँ सामान्य तरीक़े से आती हैं',
   },
 }
+export const ALERT_TEXT: Record<string, AlertText> = withPacks<AlertText>('web/src/native/alert-strings.ts#ALERT_TEXT', ALERT_TEXT_BASE)
 
 /** «{n}» filled with the number as the interface writes it. */
 export const withN = (s: string, n: string) => s.replace('{n}', n)

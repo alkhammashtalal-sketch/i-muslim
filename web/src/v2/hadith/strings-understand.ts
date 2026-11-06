@@ -3,6 +3,8 @@
 // Arabic and English are reviewed; the eight others are machine translations of these sentences, like the rest of the
 // interface. «{title}» in fromOther is the other hadith's title, shown as a link.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 export type UnderstandStrings = {
   title: string
@@ -26,7 +28,7 @@ export type UnderstandStrings = {
   sourceDetail: string
 }
 
-export const UNDERSTAND: Record<Lang, UnderstandStrings> = {
+const UNDERSTAND_BASE: Record<BaseLang, UnderstandStrings> = {
   ar: {
     title: 'تأكد من فهمك',
     counter: 'السؤال {n} من {total}',
@@ -218,3 +220,4 @@ export const UNDERSTAND: Record<Lang, UnderstandStrings> = {
     sourceDetail: 'हदीस की सीख',
   },
 }
+export const UNDERSTAND: Record<Lang, UnderstandStrings> = withPacks<UnderstandStrings>('web/src/v2/hadith/strings-understand.ts#UNDERSTAND', UNDERSTAND_BASE)

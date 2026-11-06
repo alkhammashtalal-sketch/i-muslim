@@ -1,6 +1,7 @@
 // The reader's additions (reply 0032 C) and the ayah page (c16, c17), in the ten interface languages. Arabic and English
 // are reviewed; the other eight are machine translations of the interface, as elsewhere in the app (CLAUDE.md §4).
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 const ar = {
   tabSuras: 'السور',
@@ -1383,4 +1384,4 @@ const hi: ReadingStrings = {
   asbabMore: 'इसके अवतरण के बारे में अन्य हदीसें ({n})',
 }
 
-export const READING: Record<Lang, ReadingStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const READING: Record<Lang, ReadingStrings> = withPacks<ReadingStrings>('web/src/v2/reading/strings.ts#READING', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

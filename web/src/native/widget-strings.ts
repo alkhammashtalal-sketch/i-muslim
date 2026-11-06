@@ -2,6 +2,8 @@
 // translation like the rest of the interface. The app writes them with the data (web/src/native/widget-data.ts), so the
 // widgets and their gallery speak the app's language. The arrow follows the reading direction.
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 export type WidgetKind = 'next' | 'times' | 'date' | 'ayah' | 'hadith' | 'tasbih' | 'adhkar' | 'mawaqif' | 'name' | 'salaf' | ControlKind
 /** The iOS 18 controls (add-ons 0072-add18 §3.2, 0072-add19 §2) and Android's Quick Settings tile «سبّح» (ctlCount). */
@@ -57,7 +59,7 @@ export type SunanStrings = {
   fatwa: string
 }
 
-export const WIDGET_STRINGS: Record<Lang, WidgetStrings> = {
+const WIDGET_STRINGS_BASE: Record<BaseLang, WidgetStrings> = {
   ar: {
     nextPrayer: 'الصلاة القادمة',
     remaining: 'المتبقي',
@@ -579,3 +581,4 @@ export const WIDGET_STRINGS: Record<Lang, WidgetStrings> = {
     },
   },
 }
+export const WIDGET_STRINGS: Record<Lang, WidgetStrings> = withPacks<WidgetStrings>('web/src/native/widget-strings.ts#WIDGET_STRINGS', WIDGET_STRINGS_BASE)

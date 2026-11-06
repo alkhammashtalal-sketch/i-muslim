@@ -6,6 +6,8 @@
 //   - Latin digits inside an Arabic reference line («ج10، ص29») as Arabic-Indic («ج١٠، ص٢٩»);
 //   - «النص بالعربية» in the interface's language, above a quoted text shown in Arabic outside the Arabic interface
 //     (no machine translation). Arabic and English reviewed, the others machine translation like the interface.
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 import type { Lang } from '../../../../shared/api'
 import { digitsIn, numberingSystem } from '../../i18n/digits'
 
@@ -24,7 +26,7 @@ export const sepOf = (lang: string) => {
 export const arabicIndicIn = (s: string) => digitsIn(s, 'ar')
 
 /** «النص بالعربية», in each interface language (shown only outside Arabic). */
-export const QUOTE_IN_ARABIC: Record<Lang, string> = {
+const QUOTE_IN_ARABIC_BASE: Record<BaseLang, string> = {
   ar: 'النص بالعربية',
   en: 'Text in Arabic',
   ur: 'متن عربی میں',
@@ -36,6 +38,7 @@ export const QUOTE_IN_ARABIC: Record<Lang, string> = {
   bn: 'পাঠ আরবিতে',
   hi: 'पाठ अरबी में',
 }
+export const QUOTE_IN_ARABIC: Record<Lang, string> = withPacks<string>('web/src/v2/daily/arabic-marks.ts#QUOTE_IN_ARABIC', QUOTE_IN_ARABIC_BASE)
 
 /** The note above a quoted Arabic text: none in the Arabic interface. */
 export const quoteNote = (lang: string): string | null => (lang === 'ar' ? null : (QUOTE_IN_ARABIC[lang as Lang] ?? QUOTE_IN_ARABIC.en))

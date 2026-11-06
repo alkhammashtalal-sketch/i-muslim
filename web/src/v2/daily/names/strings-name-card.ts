@@ -4,6 +4,7 @@
 // words in Arabic. Outside Arabic (add-on 0071-add5 §2.3) the quotes and the readings stay Arabic under a line in the
 // reader's language that says so.
 import type { Lang } from '../../../../../shared/api'
+import { withPacks } from '../../../i18n/pack-core'
 
 export type NameCardStrings = {
   /** The header's first words on the name of the Riyadh day. */
@@ -223,4 +224,4 @@ const hi: NameCardStrings = {
   navLabel: 'अल्लाह के नाम',
 }
 
-export const NAME_CARD: Record<Lang, NameCardStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const NAME_CARD: Record<Lang, NameCardStrings> = withPacks<NameCardStrings>('web/src/v2/daily/names/strings-name-card.ts#NAME_CARD', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

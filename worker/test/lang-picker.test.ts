@@ -135,10 +135,14 @@ describe('names and order', () => {
 })
 
 describe('content language', () => {
-  it('one of the ten sets both; any other served language goes with English', () => {
+  it('an interface language sets both (the ten, and the built later ones: Persian); any other served language goes with English', () => {
     expect(uiLangFor('ur')).toBe('ur')
-    expect(uiLangFor('fa')).toBe('en')
+    expect(uiLangFor('fa')).toBe('fa')
+    expect(uiLangFor('ug')).toBe('en')
+    expect(contentFor('ug', 'en')).toBe('ug')
+    // the English interface keeps a served language chosen with it before (Persian chosen when it had no interface)
     expect(contentFor('fa', 'en')).toBe('fa')
+    expect(contentFor('fa', 'fa')).toBe('fa')
     expect(contentFor('fa', 'ar')).toBe('ar') // the interface was changed elsewhere (?lang=ar): content follows
     expect(contentFor('fr', 'en')).toBe('en')
     expect(contentFor('xx', 'tr')).toBe('tr')

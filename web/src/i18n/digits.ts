@@ -11,6 +11,8 @@
 // No imports: the Worker reads web/src/daily/notify-text.ts, which takes its digits from here.
 
 const NAMED: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', bn: 'beng' }
+// The script a later language is written in, where its plain code would give another (uz: Latin; the app's Uzbek is Cyrillic).
+const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans' }
 
 /** The numbering system named in the tag for a language, or null where its CLDR default is taken as it is. */
 export const namedNumbering = (lang: string): string | null => NAMED[lang.split('-')[0].toLowerCase()] ?? null
@@ -27,7 +29,7 @@ export const numberingSystem = (lang: string): string => {
 /** The locale for a number or a date in the interface language: 'ar-u-nu-arab', 'ur-u-nu-arabext', 'bn-u-nu-beng',
  *  'en'. `ca` adds a calendar (the extension keys in BCP 47 order: ca before nu), `region` a region subtag (ar-SA). */
 export function numberLocale(lang: string, opts: { ca?: string; region?: string } = {}): string {
-  const base = lang.split('-u-')[0]
+  const base = SCRIPT_TAG[lang] ?? lang.split('-u-')[0]
   const tag = opts.region ? `${base.split('-')[0]}-${opts.region}` : base
   const keys = [opts.ca ? `ca-${opts.ca}` : '', namedNumbering(base) ? `nu-${namedNumbering(base)}` : ''].filter(Boolean)
   return keys.length ? `${tag}-u-${keys.join('-')}` : tag

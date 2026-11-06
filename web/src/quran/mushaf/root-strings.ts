@@ -1,4 +1,6 @@
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 // Search by root (add-on 0072-add144 §2): its strings in the ten languages, Arabic first (Arabic and English reviewed,
 // the other eight machine-translated like the rest of the interface). No Latin inside the Arabic (CLAUDE.md §8): the
@@ -27,7 +29,7 @@ export type RootStrings = {
   rootGaps: string
 }
 
-export const ROOTS: Record<Lang, RootStrings> = {
+const ROOTS_BASE: Record<BaseLang, RootStrings> = {
   ar: {
     rootHint: 'اكتب جذرًا، مثل: ر ح م',
     rootResults: 'الجذر {root}: {n} موضعًا في {m} آية',
@@ -169,3 +171,4 @@ export const ROOTS: Record<Lang, RootStrings> = {
     rootGaps: 'कुछ शब्द स्रोत में और कॉम्प्लेक्स के पाठ में अलग बँटे हैं, इसलिए यहाँ उनका मूल नहीं: {list}।',
   },
 }
+export const ROOTS: Record<Lang, RootStrings> = withPacks<RootStrings>('web/src/quran/mushaf/root-strings.ts#ROOTS', ROOTS_BASE)

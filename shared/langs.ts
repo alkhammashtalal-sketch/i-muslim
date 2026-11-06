@@ -1,0 +1,108 @@
+// The one registry of the app's interface languages (add-on 0072-add130 §2, add-on 0072-add152 §3): every language the
+// interface can be shown in, with what it needs to be shown right and what its readers get from the fixed sources.
+// Adding a language is one entry here and its strings (web/src/i18n/packs/<code>.json, scripts/i18n/pack-check.mjs);
+// `Lang` and every list the app and the Worker keep are derived from this table.
+//
+// Fields:
+//   code        the app's code (the `lang` sent to the Worker, the key of the strings).
+//   native      the language's name in its own script, as the language picker writes it.
+//   english     its English name (the model's prompt, the review pages).
+//   dir         the direction of its script.
+//   tag         the BCP 47 tag for `lang` attributes and Intl: the script named where the code alone is ambiguous
+//               (zh-Hans: the simplified characters of QuranEnc's and HadeethEnc's Chinese; uz-Cyrl: their Uzbek is
+//               in Cyrillic, coverage.md, a decision for Talal).
+//   numbering   the digits of the interface (add-on 0072-add152 §1): CLDR's default for the tag, except Urdu (arabext,
+//               Talal's decision; CLDR's own default is latn). Checked against Intl in worker/test/langs-registry.test.ts.
+//   status      'built': the interface is complete in this language (its pack passes pack-check) and it can be chosen;
+//               'waiting': not chosen as an interface yet (its readers get the English interface); `waiting` says why.
+//   strings     'inline': the ten whose strings live in each module beside Arabic; 'pack': the later languages, whose
+//               strings are one file each, loaded when chosen (web/src/i18n/packs/).
+//   reviewed    the interface was reviewed by people (Arabic and English only; CLAUDE.md §4). Every other language is
+//               marked «ترجمة آلية».
+//   meanings    where the translation of the meanings comes from: 'original' (Arabic), 'ksu' (source أ: Sahih
+//               International for English, Basmeih for Malay, Muhiuddin Khan for Bengali), 'quranenc' (source ط, the key
+//               in `quranenc`), or null: none that the sources' rules let us show yet (English is shown, labelled).
+//   quranenc    the QuranEnc key shown, only a key on https://quranenc.com/api/v1/translations/list (CLAUDE.md §2 ط,
+//               add-on 0072-add60 §7); a key outside the list is in `quranencUnlisted`, waiting for Talal's word.
+//   mokhtasar   QuranEnc's al-Mukhtasar key in the language, or null.
+//   hadeethenc  HadeethEnc's language code (source ب), or null.
+//   wbw         a human word-by-word translation the app can show: 'qul' (QUL, add-on 0072-add64), or null: the English
+//               words with the ayah's meaning in the language beside them (add-on 0072-add130 §1.3). Never a machine one.
+//   store       whether App Store Connect and Google Play have a store page in the language (coverage.md).
+export type LangStatus = 'built' | 'waiting'
+
+export type LangEntry = {
+  readonly code: string
+  readonly native: string
+  readonly english: string
+  readonly dir: 'rtl' | 'ltr'
+  readonly tag: string
+  readonly numbering: 'arab' | 'arabext' | 'beng' | 'latn'
+  readonly status: LangStatus
+  readonly waiting?: string
+  readonly strings: 'inline' | 'pack'
+  readonly reviewed: boolean
+  readonly wave: 0 | 1
+  readonly meanings: 'original' | 'ksu' | 'quranenc' | null
+  readonly quranenc: string | null
+  readonly quranencUnlisted?: readonly string[]
+  readonly mokhtasar: string | null
+  readonly hadeethenc: string | null
+  readonly wbw: 'qul' | null
+  readonly store: { readonly appStore: boolean; readonly googlePlay: boolean }
+}
+
+const BOTH = { appStore: true, googlePlay: true } as const
+const PLAY = { appStore: false, googlePlay: true } as const
+const NONE = { appStore: false, googlePlay: false } as const
+
+export const LANG_REGISTRY = [
+  // The ten (CLAUDE.md §4).
+  { code: 'ar', native: 'العربية', english: 'Arabic', dir: 'rtl', tag: 'ar', numbering: 'arab', status: 'built', strings: 'inline', reviewed: true, wave: 0, meanings: 'original', quranenc: null, mokhtasar: null, hadeethenc: 'ar', wbw: null, store: BOTH },
+  { code: 'en', native: 'English', english: 'English', dir: 'ltr', tag: 'en', numbering: 'latn', status: 'built', strings: 'inline', reviewed: true, wave: 0, meanings: 'ksu', quranenc: null, mokhtasar: null, hadeethenc: 'en', wbw: 'qul', store: BOTH },
+  { code: 'ur', native: 'اردو', english: 'Urdu', dir: 'rtl', tag: 'ur', numbering: 'arabext', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'urdu_junagarhi', mokhtasar: null, hadeethenc: 'ur', wbw: 'qul', store: BOTH },
+  { code: 'id', native: 'Indonesia', english: 'Indonesian', dir: 'ltr', tag: 'id', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'indonesian_affairs', mokhtasar: 'indonesian_mokhtasar', hadeethenc: 'id', wbw: 'qul', store: BOTH },
+  { code: 'ms', native: 'Melayu', english: 'Malay', dir: 'ltr', tag: 'ms', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'ksu', quranenc: null, quranencUnlisted: ['malay_basumayyah'], mokhtasar: null, hadeethenc: 'ms', wbw: null, store: BOTH },
+  { code: 'tr', native: 'Türkçe', english: 'Turkish', dir: 'ltr', tag: 'tr', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'turkish_rwwad', mokhtasar: 'turkish_mokhtasar', hadeethenc: 'tr', wbw: 'qul', store: BOTH },
+  { code: 'fr', native: 'Français', english: 'French', dir: 'ltr', tag: 'fr', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'french_rashid', mokhtasar: 'french_mokhtasar', hadeethenc: 'fr', wbw: 'qul', store: BOTH },
+  { code: 'es', native: 'Español', english: 'Spanish', dir: 'ltr', tag: 'es', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'spanish_garcia', mokhtasar: 'spanish_mokhtasar', hadeethenc: 'es', wbw: null, store: BOTH },
+  { code: 'bn', native: 'বাংলা', english: 'Bengali', dir: 'ltr', tag: 'bn', numbering: 'beng', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'ksu', quranenc: null, quranencUnlisted: ['bengali_rwwad', 'bengali_zakaria'], mokhtasar: 'bengali_mokhtasar', hadeethenc: 'bn', wbw: 'qul', store: BOTH },
+  { code: 'hi', native: 'हिन्दी', english: 'Hindi', dir: 'ltr', tag: 'hi', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'hindi_omari', mokhtasar: 'hindi_mokhtasar', hadeethenc: 'hi', wbw: 'qul', store: BOTH },
+  // Wave 1 (add-on 0072-add130 §2, add-on 0072-add152 §3 ب2), in the order Talal named them.
+  { code: 'fa', native: 'فارسی', english: 'Persian', dir: 'rtl', tag: 'fa', numbering: 'arabext', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'persian_ih', mokhtasar: 'persian_mokhtasar', hadeethenc: 'fa', wbw: null, store: PLAY },
+  { code: 'ru', native: 'Русский', english: 'Russian', dir: 'ltr', tag: 'ru', numbering: 'latn', status: 'waiting', waiting: "Talal's word: QuranEnc's Russian keys (russian_rwwad, russian_aboadel) are not on /translations/list; the strings are complete", strings: 'pack', reviewed: false, wave: 1, meanings: null, quranenc: null, quranencUnlisted: ['russian_rwwad', 'russian_aboadel'], mokhtasar: null, hadeethenc: 'ru', wbw: null, store: BOTH },
+  { code: 'zh', native: '中文', english: 'Chinese (Simplified)', dir: 'ltr', tag: 'zh-Hans', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'chinese_makin', mokhtasar: 'chinese_mokhtasar', hadeethenc: 'zh', wbw: null, store: BOTH },
+  { code: 'sw', native: 'Kiswahili', english: 'Swahili', dir: 'ltr', tag: 'sw', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'swahili_rwwad', mokhtasar: null, hadeethenc: 'sw', wbw: null, store: PLAY },
+  { code: 'ha', native: 'Hausa', english: 'Hausa', dir: 'ltr', tag: 'ha', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'hausa_gummi', mokhtasar: null, hadeethenc: 'ha', wbw: null, store: NONE },
+  { code: 'de', native: 'Deutsch', english: 'German', dir: 'ltr', tag: 'de', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'german_rwwad', mokhtasar: null, hadeethenc: 'de', wbw: null, store: BOTH },
+  { code: 'ps', native: 'پښتو', english: 'Pashto', dir: 'rtl', tag: 'ps', numbering: 'arabext', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'pashto_rwwad', mokhtasar: 'pashto_mokhtasar', hadeethenc: 'ps', wbw: null, store: NONE },
+  { code: 'uz', native: 'Ўзбекча', english: 'Uzbek (Cyrillic)', dir: 'ltr', tag: 'uz-Cyrl', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'uzbek_rwwad', mokhtasar: 'uzbek_mokhtasar', hadeethenc: 'uz', wbw: null, store: NONE },
+  { code: 'bs', native: 'Bosanski', english: 'Bosnian', dir: 'ltr', tag: 'bs', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'bosnian_rwwad', mokhtasar: 'bosnian_mokhtasar', hadeethenc: 'bs', wbw: null, store: NONE },
+  { code: 'so', native: 'Soomaali', english: 'Somali', dir: 'ltr', tag: 'so', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'somali_yacob', mokhtasar: null, hadeethenc: 'so', wbw: null, store: NONE },
+] as const satisfies readonly LangEntry[]
+
+/** Every language of the registry, built or waiting. */
+export type Lang = (typeof LANG_REGISTRY)[number]['code']
+/** The ten whose strings live in each module beside Arabic (CLAUDE.md §4). */
+export type BaseLang = Extract<(typeof LANG_REGISTRY)[number], { strings: 'inline' }>['code']
+/** The later languages, whose strings are a pack each (web/src/i18n/packs/<code>.json). */
+export type PackLang = Exclude<Lang, BaseLang>
+
+const ENTRIES: readonly LangEntry[] = LANG_REGISTRY
+const BY_CODE = new Map<string, LangEntry>(ENTRIES.map((l) => [l.code, l]))
+
+export const ALL_LANGS = LANG_REGISTRY.map((l) => l.code) as readonly Lang[]
+export const BASE_LANGS = ENTRIES.filter((l) => l.strings === 'inline').map((l) => l.code) as readonly BaseLang[]
+export const PACK_LANGS = ENTRIES.filter((l) => l.strings === 'pack').map((l) => l.code) as readonly PackLang[]
+/** The languages the interface can be shown in today: the built ones. */
+export const INTERFACE_LANGS = ENTRIES.filter((l) => l.status === 'built').map((l) => l.code) as readonly Lang[]
+
+export const langEntry = (code: string): LangEntry | undefined => BY_CODE.get(code)
+/** A code of the registry (built or waiting). */
+export const isRegistered = (v: unknown): v is Lang => typeof v === 'string' && BY_CODE.has(v)
+/** A language the interface can be shown in today. */
+export const isInterfaceLang = (v: unknown): v is Lang => typeof v === 'string' && BY_CODE.get(v)?.status === 'built'
+export const isPackLang = (v: unknown): v is PackLang => typeof v === 'string' && BY_CODE.get(v)?.strings === 'pack'
+/** The BCP 47 tag for `lang` attributes (zh-Hans, uz-Cyrl); the code itself for an unknown one. */
+export const langTag = (code: string): string => BY_CODE.get(code)?.tag ?? code
+export const langDir = (code: string): 'rtl' | 'ltr' => BY_CODE.get(code)?.dir ?? 'ltr'

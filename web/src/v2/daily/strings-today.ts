@@ -3,6 +3,7 @@
 // rest of the interface. Numbers, times and dates are formatted by Intl, never written here.
 import type { Lang } from '../../../../shared/api'
 import { bn, es, fr, hi, id, ms, tr, ur } from './strings-today-langs.ts'
+import { withPacks } from '../../i18n/pack-core'
 
 /** Plural forms by Intl.PluralRules; only `other` is required (scripts/i18n-check.mjs). */
 export type Plural = Partial<Record<'zero' | 'one' | 'two' | 'few' | 'many', string>> & { other: string }
@@ -426,4 +427,4 @@ const ar: TodayStrings = {
   privacyMosquesApple: "يذهب موقع تقريبي، بدقة كيلو تقريبًا، إلى خرائط أبل عند البحث، ولا يصل إلينا. ونرتّب المساجد حسب المسافة على جوالك، والاتجاهات تفتح في خرائط جوجل أو أبل.",
 }
 
-export const TODAY: Record<Lang, TodayStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const TODAY: Record<Lang, TodayStrings> = withPacks<TodayStrings>('web/src/v2/daily/strings-today.ts#TODAY', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

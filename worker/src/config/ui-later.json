@@ -1,0 +1,102 @@
+{
+ "bs": {
+  "errRateLimited": "Dostigli ste današnju granicu pitanja. Rado ćemo primiti vaše pitanje sutra.",
+  "errAnswersLimited": "Današnji novi odgovori su potrošeni; rado ćemo primiti vaše pitanje sutra. Ostatak aplikacije je dostupan, s čestim pitanjima i ranijim odgovorima.",
+  "errBurst": "Za kratko vrijeme stiglo je mnogo pitanja. Molimo pitajte ponovo za minutu.",
+  "errMonthlyCap": "Novi odgovori su pauzirani do početka sljedećeg mjeseca. Ostatak aplikacije je dostupan, s čestim pitanjima i ranijim odgovorima.",
+  "errBadInput": "Pitanje može imati do 500 znakova; možete ga malo skratiti.",
+  "errServer": "Nešto je pošlo naopako kod nas. Molimo pokušajte ponovo.",
+  "referralTitle": "Ovo pitanje traži fetvu od nadležne institucije",
+  "abstainBody": "U priznatim izvorima nisam pronašao tekst koji odgovara vašem pitanju, a sam ne stvaram tekstove."
+ },
+ "de": {
+  "errRateLimited": "Sie haben das heutige Fragenlimit erreicht. Wir freuen uns morgen auf Ihre Frage.",
+  "errAnswersLimited": "Die neuen Antworten für heute sind aufgebraucht; wir freuen uns morgen auf Ihre Frage. Der Rest der App ist verfügbar, mit häufigen Fragen und früheren Antworten.",
+  "errBurst": "In kurzer Zeit kamen viele Fragen an. Bitte fragen Sie in einer Minute erneut.",
+  "errMonthlyCap": "Neue Antworten sind bis zum Beginn des nächsten Monats pausiert. Der Rest der App ist verfügbar, mit häufigen Fragen und früheren Antworten.",
+  "errBadInput": "Eine Frage darf bis zu 500 Zeichen lang sein; Sie könnten sie etwas kürzen.",
+  "errServer": "Bei uns ist etwas schiefgelaufen. Bitte versuchen Sie es erneut.",
+  "referralTitle": "Diese Frage braucht eine Fatwa von einer zuständigen Stelle",
+  "abstainBody": "Ich habe in den anerkannten Quellen keinen Text gefunden, der zu Ihrer Frage passt, und ich erstelle keine eigenen Texte."
+ },
+ "fa": {
+  "errRateLimited": "به سقف پرسش‌های امروز رسیده‌اید. خوشحال می‌شویم فردا پرسش شما را دریافت کنیم.",
+  "errAnswersLimited": "پاسخ‌های تازهٔ امروز به پایان رسیده است؛ خوشحال می‌شویم فردا پرسش شما را دریافت کنیم. بقیهٔ برنامه، همراه با پرسش‌های پرتکرار و پاسخ‌های پیشین، در دسترس است.",
+  "errBurst": "در زمانی کوتاه پرسش‌های بسیاری رسید. لطفاً یک دقیقهٔ دیگر دوباره بپرسید.",
+  "errMonthlyCap": "پاسخ‌های تازه تا آغاز ماه آینده متوقف شده‌اند. بقیهٔ برنامه، همراه با پرسش‌های پرتکرار و پاسخ‌های پیشین، در دسترس است.",
+  "errBadInput": "پرسش می‌تواند تا ۵۰۰ نویسه باشد؛ می‌توانید آن را کمی کوتاه‌تر کنید.",
+  "errServer": "از سوی ما خطایی رخ داد. لطفاً دوباره تلاش کنید.",
+  "referralTitle": "این پرسش به فتوای مرجعی صلاحیت‌دار نیاز دارد",
+  "abstainBody": "در منابع معتبر متنی که با پرسش شما مطابق باشد نیافتم، و از خود متنی پدید نمی‌آورم."
+ },
+ "ha": {
+  "errRateLimited": "Ka kai iyakar tambayoyin yau. Za mu yi farin cikin karɓar tambayarka gobe.",
+  "errAnswersLimited": "Sababbin amsoshin yau sun ƙare; za mu yi farin cikin karɓar tambayarka gobe. Sauran manhajar tana nan, tare da tambayoyin da ake yawan yi da amsoshin da suka gabata.",
+  "errBurst": "Tambayoyi da yawa sun zo cikin ɗan lokaci. Don Allah ka sake tambaya bayan minti ɗaya.",
+  "errMonthlyCap": "An dakatar da sababbin amsoshi har zuwa farkon wata mai zuwa. Sauran manhajar tana nan, tare da tambayoyin da ake yawan yi da amsoshin da suka gabata.",
+  "errBadInput": "Tambaya za ta iya kai haruffa 500; za ka iya ɗan taƙaita ta.",
+  "errServer": "Wani abu ya lalace daga ɓangarenmu. Don Allah ka sake gwadawa.",
+  "referralTitle": "Wannan tambaya tana buƙatar fatawa daga hukuma ƙwararriya",
+  "abstainBody": "Ban sami nassi a cikin majiyoyi amintattu da ya dace da tambayarka ba, kuma ba na ƙirƙirar nassoshi daga kaina."
+ },
+ "ps": {
+  "errRateLimited": "د نن ورځې د پوښتنو حد ته ورسېدئ. سبا به ستاسو پوښتنه په خوښۍ ومنو.",
+  "errAnswersLimited": "د نن ورځې نوي ځوابونه پای ته ورسېدل؛ سبا به ستاسو پوښتنه په خوښۍ ومنو. د اپلیکېشن پاتې برخه، له تکراري پوښتنو او پخوانیو ځوابونو سره، شتون لري.",
+  "errBurst": "په لنډ وخت کې ډېرې پوښتنې راغلې. مهرباني وکړئ یوه دقیقه وروسته بیا پوښتنه وکړئ.",
+  "errMonthlyCap": "نوي ځوابونه د راتلونکې میاشتې تر پیله درول شوي. د اپلیکېشن پاتې برخه، له تکراري پوښتنو او پخوانیو ځوابونو سره، شتون لري.",
+  "errBadInput": "پوښتنه تر ۵۰۰ تورو پورې کېدای شي؛ کولی شئ یو څه یې لنډه کړئ.",
+  "errServer": "زموږ له خوا ستونزه پېښه شوه. مهرباني وکړئ بیا هڅه وکړئ.",
+  "referralTitle": "دا پوښتنه د واکمن مرجع فتوا ته اړتیا لري",
+  "abstainBody": "په باوري سرچینو کې مې داسې متن ونه موند چې ستاسو له پوښتنې سره سم وي، او زه له ځانه متن نه جوړوم."
+ },
+ "ru": {
+  "errRateLimited": "Вы достигли дневного лимита вопросов. Будем рады вашему вопросу завтра.",
+  "errAnswersLimited": "Новые ответы на сегодня закончились; будем рады вашему вопросу завтра. Остальная часть приложения доступна, в том числе частые вопросы и прежние ответы.",
+  "errBurst": "За короткое время пришло много вопросов. Пожалуйста, задайте вопрос снова через минуту.",
+  "errMonthlyCap": "Новые ответы приостановлены до начала следующего месяца. Остальная часть приложения доступна, в том числе частые вопросы и прежние ответы.",
+  "errBadInput": "Вопрос может содержать до 500 символов; вы можете немного его сократить.",
+  "errServer": "С нашей стороны что-то пошло не так. Пожалуйста, попробуйте ещё раз.",
+  "referralTitle": "Этот вопрос требует фетвы от компетентной инстанции",
+  "abstainBody": "Я не нашёл в одобренных источниках текста, соответствующего вашему вопросу, и не создаю текстов от себя."
+ },
+ "so": {
+  "errRateLimited": "Waxaad gaartay xadka su'aalaha maanta. Waan ku faraxsanaan lahayn su'aashaada berri.",
+  "errAnswersLimited": "Jawaabaha cusub ee maanta way dhammaadeen; waan ku faraxsanaan lahayn su'aashaada berri. Inta kale ee barnaamijka way diyaar tahay, oo ay ku jiraan su'aalaha inta badan la weydiiyo iyo jawaabihii hore.",
+  "errBurst": "Su'aalo badan ayaa yimid waqti gaaban gudihiis. Fadlan mar kale weydii daqiiqad kadib.",
+  "errMonthlyCap": "Jawaabaha cusub waa la joojiyay ilaa bilowga bisha soo socota. Inta kale ee barnaamijka way diyaar tahay, oo ay ku jiraan su'aalaha inta badan la weydiiyo iyo jawaabihii hore.",
+  "errBadInput": "Su'aashu waxay noqon kartaa ilaa 500 xaraf; waad yara soo gaabin kartaa.",
+  "errServer": "Wax ayaa ka khaldamay dhinacayaga. Fadlan mar kale isku day.",
+  "referralTitle": "Su'aashan waxay u baahan tahay fatwo ka timaadda hay'ad ku takhasustay",
+  "abstainBody": "Kama aanan helin ilaha la isku halleyn karo qoraal ku habboon su'aashaada, mana abuuro qoraallo aniga iga yimid."
+ },
+ "sw": {
+  "errRateLimited": "Umefikia kikomo cha maswali ya leo. Tutafurahi kupokea swali lako kesho.",
+  "errAnswersLimited": "Majibu mapya ya leo yamekwisha; tutafurahi kupokea swali lako kesho. Sehemu nyingine ya programu inapatikana, pamoja na maswali yanayoulizwa mara kwa mara na majibu ya awali.",
+  "errBurst": "Maswali mengi yamefika kwa muda mfupi. Tafadhali uliza tena baada ya dakika moja.",
+  "errMonthlyCap": "Majibu mapya yamesitishwa hadi mwanzo wa mwezi ujao. Sehemu nyingine ya programu inapatikana, pamoja na maswali yanayoulizwa mara kwa mara na majibu ya awali.",
+  "errBadInput": "Swali linaweza kuwa na herufi hadi 500; unaweza kulifupisha kidogo.",
+  "errServer": "Kuna hitilafu upande wetu. Tafadhali jaribu tena.",
+  "referralTitle": "Swali hili linahitaji fatwa kutoka mamlaka husika",
+  "abstainBody": "Sikupata andiko katika vyanzo vilivyoidhinishwa linalolingana na swali lako, na mimi siundi maandiko yangu mwenyewe."
+ },
+ "uz": {
+  "errRateLimited": "Бугунги саволлар чегарасига етдингиз. Эртага саволингизни мамнуният билан қабул қиламиз.",
+  "errAnswersLimited": "Бугунги янги жавоблар тугади; эртага саволингизни мамнуният билан қабул қиламиз. Илованинг қолган қисми, кўп бериладиган саволлар ва аввалги жавоблар билан, мавжуд.",
+  "errBurst": "Қисқа вақт ичида кўп савол келди. Илтимос, бир дақиқадан сўнг қайта сўранг.",
+  "errMonthlyCap": "Янги жавоблар келаси ой бошигача тўхтатилган. Илованинг қолган қисми, кўп бериладиган саволлар ва аввалги жавоблар билан, мавжуд.",
+  "errBadInput": "Савол 500 белгигача бўлиши мумкин; уни бироз қисқартиришингиз мумкин.",
+  "errServer": "Бизнинг томонимизда хатолик юз берди. Илтимос, қайта уриниб кўринг.",
+  "referralTitle": "Бу савол ваколатли идоранинг фатвосини талаб қилади",
+  "abstainBody": "Ишончли манбаларда саволингизга мос матн топмадим, ўзимдан эса матн яратмайман."
+ },
+ "zh": {
+  "errRateLimited": "您已达到今天的提问上限。欢迎您明天再来提问。",
+  "errAnswersLimited": "今天的新回答已用完；欢迎您明天再来提问。应用的其余部分仍可使用，包括常见问题和以往的回答。",
+  "errBurst": "短时间内收到了大量问题。请一分钟后再问。",
+  "errMonthlyCap": "新回答已暂停，直到下个月初。应用的其余部分仍可使用，包括常见问题和以往的回答。",
+  "errBadInput": "问题最多可包含 500 个字符；您可以稍作精简。",
+  "errServer": "我们这边出了点问题。请重试。",
+  "referralTitle": "这个问题需要有资质的机构作出教法裁决",
+  "abstainBody": "我在权威来源中没有找到与您的问题相符的经文，我也不会自行编写经文。"
+ }
+}

@@ -3,6 +3,8 @@
 // through public/tajweed/tuhfa.json, never from here. ar/en ours; the other eight are machine translations, and the
 // page says so (`mt`). No exclamation marks, no Latin letters in the Arabic (worker/test/tajweed-lessons-0072.test.ts).
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 export type TajweedStrings = {
   dir: 'rtl' | 'ltr'
@@ -39,7 +41,7 @@ export type TajweedStrings = {
   missing: string
 }
 
-export const TAJWEED_STRINGS: Record<Lang, TajweedStrings> = {
+const TAJWEED_STRINGS_BASE: Record<BaseLang, TajweedStrings> = {
   ar: {
     dir: 'rtl',
     sectionsH: 'الأبواب',
@@ -239,6 +241,7 @@ export const TAJWEED_STRINGS: Record<Lang, TajweedStrings> = {
     missing: 'पाठों का पाठ इस संस्करण में नहीं है।',
   },
 }
+export const TAJWEED_STRINGS: Record<Lang, TajweedStrings> = withPacks<TajweedStrings>('web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS', TAJWEED_STRINGS_BASE)
 
 /** A label with its {placeholders} filled. */
 export const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k: string) => v[k] ?? '')

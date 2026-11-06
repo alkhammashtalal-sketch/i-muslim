@@ -1,5 +1,6 @@
 import { createContext, useContext } from 'react'
 import type { Lang } from '../../../shared/api'
+import { isInterfaceLang, LANG_REGISTRY, langEntry } from '../../../shared/langs'
 import ar from './ar'
 import bn from './bn'
 import en, { type Strings } from './en'
@@ -9,32 +10,28 @@ import hi from './hi'
 import id from './id'
 import ms from './ms'
 import tr from './tr'
+import { withPacks } from './pack-core'
 import ur from './ur'
 
 export type { Strings }
 
-export const LANGS: { code: Lang; native: string; dir: 'rtl' | 'ltr'; reviewed: boolean }[] = [
-  { code: 'ar', native: 'العربية', dir: 'rtl', reviewed: true },
-  { code: 'en', native: 'English', dir: 'ltr', reviewed: true },
-  { code: 'ur', native: 'اردو', dir: 'rtl', reviewed: false },
-  { code: 'id', native: 'Indonesia', dir: 'ltr', reviewed: false },
-  { code: 'ms', native: 'Melayu', dir: 'ltr', reviewed: false },
-  { code: 'tr', native: 'Türkçe', dir: 'ltr', reviewed: false },
-  { code: 'fr', native: 'Français', dir: 'ltr', reviewed: false },
-  { code: 'es', native: 'Español', dir: 'ltr', reviewed: false },
-  { code: 'bn', native: 'বাংলা', dir: 'ltr', reviewed: false },
-  { code: 'hi', native: 'हिन्दी', dir: 'ltr', reviewed: false },
-]
+/** The languages the interface can be shown in today (shared/langs.ts: the built ones), each by its own name. */
+export const LANGS: { code: Lang; native: string; dir: 'rtl' | 'ltr'; reviewed: boolean }[] = LANG_REGISTRY.filter((l) => isInterfaceLang(l.code)).map(
+  ({ code, native, dir, reviewed }) => ({ code, native, dir, reviewed }),
+)
 
-export const STRINGS: Record<Lang, Strings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+// The ten's strings beside Arabic; the later languages' from their packs (pack-core.ts).
+export const STRINGS: Record<Lang, Strings> = withPacks<Strings>('web/src/i18n#STRINGS', { ar, en, ur, id, ms, tr, fr, es, bn, hi })
 
-export const langMeta = (code: Lang) => LANGS.find((l) => l.code === code)!
-export const isLang = (v: unknown): v is Lang => LANGS.some((l) => l.code === v)
+/** A language's registry entry (any language of shared/langs.ts, built or waiting). */
+export const langMeta = (code: Lang) => langEntry(code)!
+/** A language the interface can be shown in today. */
+export const isLang = (v: unknown): v is Lang => isInterfaceLang(v)
 
 /** `lang` is the interface language; `content` the language of the sources' translations (the ayat's meanings,
  *  al-Mukhtasar, HadeethEnc), the same as `lang` or any other served language with the English interface (reply 0033
  *  §أ1). Generated explanations and answers stay in `lang`. */
-export const I18nContext = createContext<{ lang: Lang; t: Strings; content: string }>({ lang: 'ar', t: ar, content: 'ar' })
+export const I18nContext = createContext<{ lang: Lang; t: Strings; content: string; packGen?: number }>({ lang: 'ar', t: ar, content: 'ar' })
 export const useI18n = () => useContext(I18nContext)
 
 export const levelLabel = (t: Strings, level: 'A' | 'B' | 'C' | 'D') =>

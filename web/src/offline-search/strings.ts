@@ -1,10 +1,12 @@
 // Interface strings of «اسأل» with no connection (reply 0056 ب). The line is the reply's own words in Arabic; English
 // reviewed; the other eight are machine translations of the interface (CLAUDE.md §4).
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 export type OfflineSearchStrings = { line: string; retry: string; places: string; results: string; none: string; ayah: string; dhikr: string; mawaqif: string; open: string }
 
-export const OFFLINE_SEARCH: Record<Lang, OfflineSearchStrings> = {
+const OFFLINE_SEARCH_BASE: Record<BaseLang, OfflineSearchStrings> = {
   ar: {
     line: 'لا يوجد اتصال: هذه نتائج بحث بالكلمات في المصحف والأذكار، وليست إجابة. أعد السؤال حين يعود الاتصال.',
     retry: 'أعد السؤال',
@@ -116,3 +118,4 @@ export const OFFLINE_SEARCH: Record<Lang, OfflineSearchStrings> = {
     open: 'खोलें',
   },
 }
+export const OFFLINE_SEARCH: Record<Lang, OfflineSearchStrings> = withPacks<OfflineSearchStrings>('web/src/offline-search/strings.ts#OFFLINE_SEARCH', OFFLINE_SEARCH_BASE)

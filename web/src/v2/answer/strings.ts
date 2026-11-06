@@ -2,6 +2,7 @@
 // AnsTip, AnsSuggest, PinAfter, SettingsAfter, SourceAfter). Arabic as on the boards (approved by Talal on 11 October);
 // English reviewed; the other eight follow the project's machine-translated interface strings.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 const ar = {
   ayatGroup: 'الآيات في الإجابة',
@@ -756,4 +757,4 @@ const hi: AnswerStrings = {
   tipOk: 'समझ गया',
 }
 
-export const ANSWER: Record<Lang, AnswerStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const ANSWER: Record<Lang, AnswerStrings> = withPacks<AnswerStrings>('web/src/v2/answer/strings.ts#ANSWER', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

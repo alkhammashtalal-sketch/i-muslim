@@ -1,6 +1,7 @@
 // Interface strings of the downloaded recitations (reply 0056 أ). Arabic and English reviewed; the other eight are
 // machine translations of the interface (CLAUDE.md §4). {size} is a size in the reader's language («١٫٢ غيغابايت»).
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
 
 export type DownloadStrings = {
   download: string
@@ -310,4 +311,4 @@ const hi: DownloadStrings = {
   playsHere: 'आपके डिवाइस से बिना कनेक्शन बजती है',
 }
 
-export const DOWNLOADS: Record<Lang, DownloadStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const DOWNLOADS: Record<Lang, DownloadStrings> = withPacks<DownloadStrings>('web/src/quran/download-strings.ts#DOWNLOADS', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

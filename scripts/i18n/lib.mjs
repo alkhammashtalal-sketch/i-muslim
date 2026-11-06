@@ -25,7 +25,16 @@ const require = createRequire(path.join(REPO, 'web/package.json'))
 export const ts = require('typescript')
 
 export const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
-const LANGSET = new Set(LANGS)
+// The later languages (shared/langs.ts, langs-w1) are language keys too: a table that also holds them is still a
+// language map. The inventory itself stays the ten's.
+const LATER = (() => {
+  try {
+    return [...fs.readFileSync(path.join(REPO, 'shared/langs.ts'), 'utf8').matchAll(/\bcode: '([a-z]{2})'/g)].map((m) => m[1])
+  } catch {
+    return []
+  }
+})()
+const LANGSET = new Set([...LANGS, ...LATER])
 const LETTER = /\p{L}/u
 
 // Maps whose values are not interface text (locale tags, codes), named; everything else found is listed.
@@ -134,7 +143,7 @@ function nodePath(node, sf) {
     if (!p) break
     if (ts.isPropertyAssignment(p) && p.initializer === n) parts.unshift(propName(p.name) ?? '?')
     else if (ts.isArrayLiteralExpression(p)) parts.unshift(String(p.elements.indexOf(n)))
-    else if (ts.isVariableDeclaration(p) && p.initializer === n) parts.unshift(p.name.getText?.(sf) ?? '?')
+    else if (ts.isVariableDeclaration(p) && p.initializer === n) parts.unshift((p.name.getText?.(sf) ?? '?').replace(/_BASE$/, '')) // langs-w1: `X_BASE` (the ten) is wrapped by withPacks into `X`; the id keeps `X`
     else if (ts.isExportAssignment(p)) parts.unshift('default')
     else if (ts.isReturnStatement(p)) {
       const fn = ts.findAncestor(p, (a) => ts.isFunctionDeclaration(a) || ts.isVariableDeclaration(a) || ts.isMethodDeclaration(a))
@@ -417,9 +426,11 @@ export const ANDROID_GENERATED = { 'widget_strings.xml': 'web/scripts/android-wi
 /** Languages the interface marks «ترجمة آلية» (web/src/i18n/index.ts, reviewed: false). */
 export function machineMarkedLangs() {
   const out = new Set()
-  const f = path.join(ROOT, 'web/src/i18n/index.ts')
-  if (!fs.existsSync(f)) return out
-  const text = fs.readFileSync(f, 'utf8')
-  for (const m of text.matchAll(/code:\s*'([a-z]{2})'[^}]*reviewed:\s*false/g)) out.add(m[1])
+  // The languages' list: web/src/i18n/index.ts, or since langs-w1 the registry shared/langs.ts it reads.
+  for (const f of [path.join(ROOT, 'web/src/i18n/index.ts'), path.join(ROOT, 'shared/langs.ts')]) {
+    if (!fs.existsSync(f)) continue
+    const text = fs.readFileSync(f, 'utf8')
+    for (const m of text.matchAll(/code:\s*'([a-z]{2})'[^}]*reviewed:\s*false/g)) out.add(m[1])
+  }
   return out
 }

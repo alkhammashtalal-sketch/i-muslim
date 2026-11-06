@@ -2,6 +2,7 @@
 // range of suras (§6; Downloads.tsx). Arabic and English reviewed; the other eight are machine translations of the
 // interface (CLAUDE.md §4). The fonts keep their names (Amiri is the family's own name), written in each script.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 export type DisplayStrings = {
   title: string
@@ -391,4 +392,4 @@ const hi: DisplayStrings = {
   rangeProgress: 'हिस्से की {m} में से {n} सूरह डाउनलोड हुईं',
 }
 
-export const DISPLAY: Record<Lang, DisplayStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const DISPLAY: Record<Lang, DisplayStrings> = withPacks<DisplayStrings>('web/src/v2/reading/display-strings.ts#DISPLAY', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

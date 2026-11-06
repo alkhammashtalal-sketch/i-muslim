@@ -3,6 +3,7 @@
 // translations of the interface (CLAUDE.md §4). The rule names themselves are in tajweed-rules.json, in Arabic with
 // their Latin pronunciation.
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
 
 export type WordStrings = {
   /** The word sheet's title, and what a screen reader says for a word of the ayah sheet ({n} of {m}). */
@@ -312,4 +313,4 @@ const hi: WordStrings = {
   listenHint: 'क़ारी की आवाज़ में तिलावत सुनने के लिए «{listen}» बटन का इस्तेमाल करें।',
 }
 
-export const WORD: Record<Lang, WordStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const WORD: Record<Lang, WordStrings> = withPacks<WordStrings>('web/src/quran/word-strings.ts#WORD', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

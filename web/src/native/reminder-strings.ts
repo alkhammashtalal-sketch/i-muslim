@@ -2,6 +2,8 @@
 // their page, in the app's ten languages: Arabic and English reviewed, the other eight machine translation like the
 // rest of the interface. No sacred text here: each reminder's hadith comes from HadeethEnc (data/reminders.json, its
 // quote a verbatim part of the hadith's text), never from this file. The name of the day is the names file's own.
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 export type ReminderText = {
   /** Settings: the switches, and what each says of its time ({n} the minutes). */
   friday: string
@@ -35,7 +37,7 @@ export type ReminderText = {
   openCalendar: string
 }
 
-export const REMINDER_TEXT: Record<string, ReminderText> = {
+const REMINDER_TEXT_BASE: Record<BaseLang, ReminderText> = {
   ar: {
     friday: 'تذكير يوم الجمعة',
     fridayWhen: 'يوم الجمعة بعد الشروق بـ{n} دقيقة: سورة الكهف، والإكثار من الصلاة على النبي ﷺ',
@@ -307,3 +309,4 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     openCalendar: 'कैलेंडर',
   },
 }
+export const REMINDER_TEXT: Record<string, ReminderText> = withPacks<ReminderText>('web/src/native/reminder-strings.ts#REMINDER_TEXT', REMINDER_TEXT_BASE)

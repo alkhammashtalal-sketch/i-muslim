@@ -1,4 +1,5 @@
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 // «تُتلى الآن» (reply 0047 §4, board RepeatAfter): the player's own words. Arabic as on the board, English reviewed,
 // the eight others machine-translated like the rest of the interface.
@@ -312,7 +313,7 @@ const hi: PlayerStrings = {
   tapToChange: 'बदलने के लिए टैप करें',
 }
 
-export const PLAYER: Record<Lang, PlayerStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const PLAYER: Record<Lang, PlayerStrings> = withPacks<PlayerStrings>('web/src/v2/reading/player-strings.ts#PLAYER', { ar, en, ur, id, ms, tr, fr, es, bn, hi })
 
 /** «{n} times» in the language, Arabic in its own forms: مرة واحدة، مرتان، ٣–١٠ مرات، ١١ مرة فأكثر. */
 export function timesText(n: number, lang: Lang, num: (n: number) => string): string {

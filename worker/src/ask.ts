@@ -28,6 +28,8 @@ import gateConfig from './config/gate.json'
 import limits from './config/limits.json'
 import llmConfig from './config/llm.json'
 import messages from './config/messages.json'
+import uiLater from './config/ui-later.json'
+import { isRegistered } from '../../shared/langs'
 import { gate, isDisputedTopic, type GateRule } from './gate'
 import type { Env } from './index'
 import { sameBytes, sha256Hex } from './lib/keys.ts'
@@ -50,8 +52,13 @@ import { callFailed, NeedModel, QUEUE_NAME, queueOn, type JobInput } from './que
 import { verify } from './verify'
 
 export const ALIFTA_URL = 'https://www.alifta.gov.sa'
-const LANGS: Lang[] = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
-const UI = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+// Every language of the registry (shared/langs.ts): the ten, and the later ones whose few texts the Worker sends are in
+// config/ui-later.json (written from their packs by scripts/i18n/worker-ui.mjs; English where a pack has none yet).
+type UiText = Pick<typeof en, (typeof UI_KEYS)[number]>
+const UI_KEYS = ['errRateLimited', 'errAnswersLimited', 'errBurst', 'errMonthlyCap', 'errBadInput', 'errServer', 'referralTitle', 'abstainBody'] as const
+const UI_TEN: Record<string, UiText> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+const UI_LATER = uiLater as Record<string, Partial<UiText>>
+const UI = new Proxy({} as Record<Lang, UiText>, { get: (_, lang: string) => UI_TEN[lang] ?? { ...en, ...UI_LATER[lang] } })
 const DISPUTED = messages.disputed as Record<Lang, string>
 
 /** searchBase: the search's own lists before the fix «understand» asks the model for its words (src/retrieve.ts);
@@ -372,7 +379,7 @@ export async function askQueued(env: Env, job: JobInput, failed: string[], deps:
 
 async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDeps): Promise<Response> {
   // 1. Input.
-  const lang: Lang = LANGS.includes(body?.lang as Lang) ? (body!.lang as Lang) : 'ar'
+  const lang: Lang = isRegistered(body?.lang) ? body!.lang : 'ar'
   // The ayat's meanings in the reader's content language (reply 0033 §أ1), when it is a served translation; the
   // answer itself stays in the interface language.
   const ml = meaningLang(typeof body?.ml === 'string' ? body.ml : null) ?? lang

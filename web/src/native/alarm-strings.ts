@@ -2,6 +2,8 @@
 // §ب6, §ب7), in the app's ten languages: Arabic and English reviewed, the other eight machine translation like the rest
 // of the interface. No sacred text. The Live Activity's own words are in web/ios/App/Shared/PrayerCountdown.swift
 // (CountdownText), the permission's in each InfoPlist.strings (NSAlarmKitUsageDescription).
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 export type AlarmText = {
   section: string
   alarm: string
@@ -28,7 +30,7 @@ export type AlarmText = {
   replacesRamadan: string
 }
 
-export const ALARM_TEXT: Record<string, AlarmText> = {
+const ALARM_TEXT_BASE: Record<BaseLang, AlarmText> = {
   ar: {
     section: 'المنبّه',
     alarm: 'منبّه الفجر',
@@ -250,3 +252,4 @@ export const ALARM_TEXT: Record<string, AlarmText> = {
     replacesRamadan: 'रमज़ान की उलटी गिनती अभी लॉक स्क्रीन पर है; नमाज़ की गिनती दिखाएँ तो वह उसकी जगह ले लेगी।',
   },
 }
+export const ALARM_TEXT: Record<string, AlarmText> = withPacks<AlarmText>('web/src/native/alarm-strings.ts#ALARM_TEXT', ALARM_TEXT_BASE)

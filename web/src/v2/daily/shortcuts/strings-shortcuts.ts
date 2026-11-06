@@ -3,6 +3,7 @@
 // names (the wudu lesson's short name, the Quran, «اسأل») and the arranging controls. Arabic from Talal's words and
 // English reviewed with them; the other eight are machine translation, like the rest of the interface.
 import type { Lang } from '../../../../../shared/api'
+import { withPacks } from '../../../i18n/pack-core'
 
 const en = {
   wuduLesson: 'Ablution',
@@ -155,4 +156,4 @@ const hi: ShortcutStrings = {
   resetDone: 'बटन अपने मूल क्रम में लौट आए',
 }
 
-export const SHORTCUTS: Record<Lang, ShortcutStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const SHORTCUTS: Record<Lang, ShortcutStrings> = withPacks<ShortcutStrings>('web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

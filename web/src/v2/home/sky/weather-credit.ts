@@ -16,6 +16,8 @@ import type { Lang } from '../../../../../shared/api'
 import type { Card } from './info'
 import { SKY_TEXT, fill } from './strings'
 import type { WeatherNow, Weather } from './weather'
+import { withPacks } from '../../../i18n/pack-core'
+import type { BaseLang } from '../../../../../shared/langs'
 
 export const OPEN_METEO_SITE = 'https://open-meteo.com/'
 
@@ -42,7 +44,7 @@ export type CreditText = {
   look: string
 }
 
-export const CREDIT_TEXT: Record<Lang, CreditText> = {
+const CREDIT_TEXT_BASE: Record<BaseLang, CreditText> = {
   ar: {
     name: 'أوبن ميتيو',
     tempFrom: 'الحرارة الآن {n}، بيانات الطقس من {name}',
@@ -124,6 +126,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     look: 'आपकी जगह का मौसम {name} से, अनुमानित स्थान के साथ',
   },
 }
+export const CREDIT_TEXT: Record<Lang, CreditText> = withPacks<CreditText>('web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT', CREDIT_TEXT_BASE)
 
 export const creditText = (lang: Lang) => CREDIT_TEXT[lang] ?? CREDIT_TEXT.ar
 

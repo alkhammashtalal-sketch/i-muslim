@@ -52,8 +52,8 @@ describe('3. sharing from the app: the text with its reference, the app’s line
       else expect(SHARE_STRINGS[l].fromApp, l).toContain('Muslim')
     }
     expect(SHARE_STRINGS.en.fromApp).toBe('From the Muslim app')
-    // A language outside the ten (never the interface's) reads the Arabic line.
-    expect(appShareText('x', 'fa')).toBe(`x\nمن تطبيق مسلم\n${APP_STORE_URL}`)
+    // A language outside the registry (shared/langs.ts; never the interface's) reads the Arabic line.
+    expect(appShareText('x', 'ko')).toBe(`x\nمن تطبيق مسلم\n${APP_STORE_URL}`)
   })
   it('the app hands the sheet a title and that text, never a URL', () => {
     expect(appShareData('البقرة: ٢٥٥', { text: ayah, lang: 'ar' })).toEqual({ title: 'البقرة: ٢٥٥', text: appShareText(ayah, 'ar') })

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { Lang } from '../../shared/api'
 import { isLang } from './i18n'
+import { isPackLang, isRegistered } from '../../shared/langs'
 import { contentFor } from './v2/lang/served'
 import { firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
@@ -33,8 +34,11 @@ function load(): Settings {
   // URL override (?lang=en) lets a shared link or a screenshot open in a given language.
   const params = new URLSearchParams(location.search)
   const lang = params.get('lang')
-  if (isLang(lang)) s.lang = lang
-  if (!isLang(s.lang)) s.lang = 'ar'
+  // …and a later language still waiting (shared/langs.ts) is shown by its link alone, for its reviewers (its pack where
+  // it has strings, English where not); it is never kept as the choice: the next launch without it opens as saved.
+  const preview = !isLang(lang) && isRegistered(lang) && isPackLang(lang)
+  if (isLang(lang) || preview) s.lang = lang as Lang
+  if (!isLang(s.lang) && !preview) s.lang = 'ar'
   s.content = contentFor(stored.content, s.lang)
   // «مظهر يومك»: «الأصلي» unless a known option was chosen (improvement 6 of the sky options)
   s.look = homeLookOf(stored.look)
@@ -52,6 +56,9 @@ export function toStored(settings: Settings): Partial<Settings> {
   if (qiblaOf(qibla) !== QIBLA_DEFAULT) kept.qibla = qibla
   return kept
 }
+
+/** The interface language the app opens in (main.tsx loads its strings before the first screen). */
+export const initialLang = (): Lang => load().lang
 
 export function useSettings() {
   const [settings, setSettings] = useState<Settings>(load)

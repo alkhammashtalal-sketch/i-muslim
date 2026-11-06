@@ -3,4 +3,9 @@
 // next until reply 0033-add2 §2; every one is in https://hadeethenc.com/api/v1/languages (checked 13 October 2026).
 export const TEN = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
 export const MORE = ['fa', 'ps', 'ug', 'ku', 'zh', 'ta', 'ml', 'ff', 'ja', 'vi', 'th', 'km', 'tl', 'bs', 'sr', 'az', 'uz', 'ky', 'si', 'te', 'as']
-export const HADEETHENC_LANGS = [...TEN, ...MORE]
+// LATER: the later interface languages of shared/langs.ts (add-on 0072-add130 §2, wave 1) whose HadeethEnc rows were not
+// fetched before (every one is in /languages, read 6 November 2026): fetched with --langs de,so,sw,ha,ru, built into
+// data/processed/hadith.jsonl with the rest, and loaded on next only with Talal's word (the deploy plan,
+// relay/w1/0072-review-queue/langs/README-w1.md).
+export const LATER = ['de', 'so', 'sw', 'ha', 'ru']
+export const HADEETHENC_LANGS = [...TEN, ...MORE, ...LATER]

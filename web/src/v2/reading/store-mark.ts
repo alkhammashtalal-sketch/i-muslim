@@ -6,10 +6,12 @@ import type { Lang } from '../../../../shared/api'
 import { isAndroid } from '../../native/platform'
 import { storeLink } from '../../native/share-text'
 import { sepOf } from '../daily/arabic-marks'
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
 
 /** The app's name on the image's foot, per interface language (as i18n's appName; «مسلم» in quotes in Arabic, as the
  *  images carried it before). */
-export const APP_NAME_ON_IMAGE: Record<Lang, string> = {
+const APP_NAME_ON_IMAGE_BASE: Record<BaseLang, string> = {
   ar: '«مسلم»',
   en: 'Muslim',
   ur: 'مسلم',
@@ -21,6 +23,7 @@ export const APP_NAME_ON_IMAGE: Record<Lang, string> = {
   bn: 'মুসলিম',
   hi: 'मुस्लिम',
 }
+export const APP_NAME_ON_IMAGE: Record<Lang, string> = withPacks<string>('web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE', APP_NAME_ON_IMAGE_BASE)
 
 /** Where every QR code of the app points (add-on 0072-add40): null keeps the store's own link (App Store, or Google Play
  *  in the Android app once it has one); once the site's stable link (…/get) is deployed, that URL here, in one line, and

@@ -1,6 +1,9 @@
 // Made by web/scripts/android-hijri-names.mjs from CLDR 48.0 (ICU 78.3, Node 24.21.0): the Umm al-Qura month
 // names (long and short) and the era of each language but Arabic, as CLDR writes them for the iPhone and the browsers.
-export const HIJRI_NAMES: Record<string, { long: string[]; short: string[]; era: string }> = {
+import { withPacks } from '../../i18n/pack-core'
+import type { BaseLang } from '../../../../shared/langs'
+// Arabic has none here (its names come from Intl); the later languages from their packs, English where they have none.
+const HIJRI_NAMES_BASE: Record<Exclude<BaseLang, 'ar'>, { long: string[]; short: string[]; era: string }> = {
   en: {
     long: ['Muharram', 'Safar', 'Rabiʻ I', 'Rabiʻ II', 'Jumada I', 'Jumada II', 'Rajab', 'Shaʻban', 'Ramadan', 'Shawwal', 'Dhuʻl-Qiʻdah', 'Dhuʻl-Hijjah'],
     short: ['Muh.', 'Saf.', 'Rab. I', 'Rab. II', 'Jum. I', 'Jum. II', 'Raj.', 'Sha.', 'Ram.', 'Shaw.', 'Dhuʻl-Q.', 'Dhuʻl-H.'],
@@ -47,3 +50,7 @@ export const HIJRI_NAMES: Record<string, { long: string[]; short: string[]; era:
     era: 'AH',
   },
 }
+export const HIJRI_NAMES: Record<string, { long: string[]; short: string[]; era: string }> = withPacks<{ long: string[]; short: string[]; era: string }>(
+  'web/src/native/android/hijri-names.ts#HIJRI_NAMES',
+  HIJRI_NAMES_BASE as Record<BaseLang, { long: string[]; short: string[]; era: string }>,
+)

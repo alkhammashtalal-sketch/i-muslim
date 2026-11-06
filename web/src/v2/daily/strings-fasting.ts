@@ -4,6 +4,7 @@
 // data/fasting-days.json (HadeethEnc, as received), and its heading reuses the calendar's own names (TODAY.events) where
 // it has one. No digits: numbers are Intl's.
 import type { Lang } from '../../../../shared/api'
+import { withPacks } from '../../i18n/pack-core'
 
 export type FastNameKey =
   | 'mon'
@@ -448,4 +449,4 @@ const hi: FastStrings = {
   join: '{line}: {status}',
 }
 
-export const FAST: Record<Lang, FastStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }
+export const FAST: Record<Lang, FastStrings> = withPacks<FastStrings>('web/src/v2/daily/strings-fasting.ts#FAST', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

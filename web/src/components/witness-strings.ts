@@ -1,10 +1,12 @@
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 // Strings of the sources bar on the answer card (command 20). Kept apart from i18n/*.ts (another window's files).
 // Arabic and English are reviewed; the eight others are machine-translated like the rest of the interface.
 type S = { bar: string; of: string }
 
-export const WITNESS: Record<Lang, S> = {
+const WITNESS_BASE: Record<BaseLang, S> = {
   ar: { bar: 'الشواهد', of: 'الشاهد {i} من {n}' },
   en: { bar: 'Sources', of: 'Source {i} of {n}' },
   ur: { bar: 'شواہد', of: 'شاہد {i} از {n}' },
@@ -16,3 +18,4 @@ export const WITNESS: Record<Lang, S> = {
   bn: { bar: 'প্রমাণ', of: 'প্রমাণ {i} / {n}' },
   hi: { bar: 'प्रमाण', of: 'प्रमाण {i} / {n}' },
 }
+export const WITNESS: Record<Lang, S> = withPacks<S>('web/src/components/witness-strings.ts#WITNESS', WITNESS_BASE)

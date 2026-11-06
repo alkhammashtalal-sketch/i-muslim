@@ -3,6 +3,7 @@
 // setting globalThis.__mawaqifPreview (e2e only, as the word meanings' sample).
 import data from '../../../../../data/mawaqif.json'
 import type { Lang } from '../../../../../shared/api'
+import { localizeData } from '../../../i18n/pack-core'
 import type { QuranRange } from '../adhkar/adhkar-model'
 
 export type MawaqifItem = {
@@ -25,7 +26,8 @@ export type MawaqifItem = {
 export type MawaqifStage = { id: string | null; name?: Record<Lang, string>; items: MawaqifItem[] }
 export type Situation = { id: string; icon: string; name: Record<Lang, string>; proposed?: boolean; stages: MawaqifStage[] }
 type Doc = { status: string; situations: Situation[] }
-const DOC = data as unknown as Doc
+// The situations' names and intro lines in the later languages from their packs (web/src/i18n/pack-core.ts).
+const DOC = localizeData('data/mawaqif.json', data) as unknown as Doc
 
 const preview = () => !!(globalThis as { __mawaqifPreview?: boolean }).__mawaqifPreview
 /** Shown once reviewed (or in a test's preview). */

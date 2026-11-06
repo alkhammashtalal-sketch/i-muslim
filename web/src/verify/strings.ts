@@ -1,4 +1,6 @@
 import type { Lang } from '../../../shared/api'
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
 
 // Strings of the /verify page (command 17). Kept apart from i18n/*.ts while those files have another window's
 // uncommitted work. Arabic and English are reviewed; the eight others are machine-translated like the rest of the UI.
@@ -147,7 +149,7 @@ const en: VerifyStrings = {
 type Rest = Omit<VerifyStrings, 'type'> & { type: VerifyStrings['type'] }
 const mt = (s: Partial<Rest>): VerifyStrings => ({ ...en, ...s, type: { ...en.type, ...s.type } })
 
-export const VERIFY: Record<Lang, VerifyStrings> = {
+const VERIFY_BASE: Record<BaseLang, VerifyStrings> = {
   ar,
   en,
   ur: mt({
@@ -519,3 +521,4 @@ export const VERIFY: Record<Lang, VerifyStrings> = {
     otherTool: 'ChatGPT',
   }),
 }
+export const VERIFY: Record<Lang, VerifyStrings> = withPacks<VerifyStrings>('web/src/verify/strings.ts#VERIFY', VERIFY_BASE)
