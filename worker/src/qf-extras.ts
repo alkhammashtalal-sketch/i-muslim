@@ -137,7 +137,9 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
   if (p === '/api/qf/extras') return json({ reciters: true, pages: true, sync: syncOn(env) }, 200, false)
 
   if (p === '/api/qf/reciters')
-    return edge(request, async () => {
+    // Kept at the edge under the `passed` list too: a reciter or «المعلّم» passing is served at once, not after the
+    // six days of an answer cached before (next, 6 Nov 2026: «المعلّم» stayed null after his deploy).
+    return edge(new Request(`${url.origin}/api/qf/reciters?passed=${cfg.passed.join('-')}`), async () => {
       const list = await chapterReciters(env, fetcher)
       if (!list) return json({ ok: false, error: 'unavailable' }, 503, false)
       const ten = resolveTen(list, cfg)
