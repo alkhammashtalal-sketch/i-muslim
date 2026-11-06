@@ -55,6 +55,35 @@ describe('the worker: a print\'s page words by Content Sync (GET /api/qf/mushaf/
     resetToken()
     ;(globalThis as { caches?: unknown }).caches = undefined
   })
+  it('the words\' text from Content Sync\'s text mushafs (4 «Uthmani Hafs» → u, 5 «KFGQPC HAFS» → q) by ayah and position; under another name, none', async () => {
+    // As next sends them (6 Nov 2026): glyph rows with the code in `text` and no text of their own; the text mushafs'
+    // rows with the word's letters in `text`, keyed by verse_id (1–6236) and position_in_verse.
+    const glyphs = { sync_sequence: 7, records: [] as Record<string, unknown>[] }
+    for (let page = 1; page <= 604; page++) glyphs.records.push({ record_type: 'mushaf_word', mushaf_id: 1, verse_id: 6230 + (page % 7), text: '\uFC41', char_type_name: 'word', page_number: page, line_number: 1, position_in_verse: 1 })
+    const textOf = (name: string, t: string) => ({ records: [{ record_type: 'mushaf', name }, ...Array.from({ length: 7 }, (_, i) => ({ record_type: 'mushaf_word', verse_id: 6230 + i, position_in_verse: 1, text: `${t}${i}` }))] })
+    for (const [u4, q5, wantU, wantQ] of [['Uthmani Hafs', 'KFGQPC HAFS', 'u', 'q'], ['Uthmani Hafs', 'Something else', 'u', null]] as const) {
+      resetToken()
+      const calls: string[] = []
+      const fetcher = (async (input: RequestInfo | URL) => {
+        const url = String(input)
+        calls.push(url)
+        if (url.endsWith('/oauth2/token')) return new Response(JSON.stringify({ access_token: 'tok', expires_in: 3600 }))
+        if (url.endsWith('/snapshots/mushafs/1')) return new Response(JSON.stringify(glyphs))
+        if (url.endsWith('/snapshots/mushafs/4')) return new Response(JSON.stringify(textOf(u4, 'u')))
+        if (url.endsWith('/snapshots/mushafs/5')) return new Response(JSON.stringify(textOf(q5, 'q')))
+        return new Response('{}', { status: 404 })
+      }) as typeof fetch
+      const r = await get('/api/qf/mushaf/v2?from=1&to=7', SYNC, fetcher)
+      const j = (await r.json()) as { pages: Record<string, { s: number; a: number; u: string | null; q: string | null }[]> }
+      // page 1: verse 6231 = 114:... ; each page's one word takes its own ayah's text
+      for (let page = 1; page <= 7; page++) {
+        const w = j.pages[String(page)][0]
+        const i = (6230 + (page % 7)) - 6230
+        expect(w.u).toBe(wantU ? `u${i}` : null)
+        expect(w.q).toBe(wantQ ? `q${i}` : null)
+      }
+    }
+  })
   it('off without QF_SYNC: 404 sync_off, nothing asked of QF', async () => {
     const q = fakeQf(snapshot('v2'))
     const r = (await get('/api/qf/mushaf/v2?from=1&to=50', { ...KEYS } as Env, q.fetcher))!
@@ -82,7 +111,8 @@ describe('the worker: a print\'s page words by Content Sync (GET /api/qf/mushaf/
       { s: 114, a: 1, p: 1, t: 'word', c: 'ﱁ604', l: 1, u: 'بِسۡمِ', q: null },
       { s: 114, a: 1, p: 2, t: 'end', c: 'ﱁ604', l: 2, u: '١', q: null },
     ])
-    expect(q.calls.filter((c) => c.includes('/snapshots/'))).toEqual([expect.stringMatching(/\/resources\/snapshots\/mushafs\/1$/)])
+    // the glyph snapshot, then Content Sync's two text mushafs for the words' text (add150 §1: «Uthmani Hafs», «KFGQPC HAFS»)
+    expect(q.calls.filter((c) => c.includes('/snapshots/'))).toEqual([expect.stringMatching(/\/resources\/snapshots\/mushafs\/1$/), expect.stringMatching(/\/mushafs\/4$/), expect.stringMatching(/\/mushafs\/5$/)])
   })
   it('V1 (1405): Mushaf 2 and its code_v1', async () => {
     const q = fakeQf(snapshot('v1'))
@@ -115,7 +145,7 @@ describe('the worker: a print\'s page words by Content Sync (GET /api/qf/mushaf/
     ;(globalThis as { caches?: unknown }).caches = { default: { match: async (k: Request) => store.get(k.url)?.clone(), put: async (k: Request, r: Response) => void store.set(k.url, r) } }
     const q = fakeQf(snapshot('v2'))
     for (let from = 1; from <= 604; from += 50) expect((await get(`/api/qf/mushaf/v2?from=${from}&to=${Math.min(604, from + 49)}`, SYNC, q.fetcher))!.status).toBe(200)
-    expect(q.calls.filter((c) => c.includes('/snapshots/')).length).toBe(1)
+    expect(q.calls.filter((c) => c.includes('/snapshots/')).length).toBe(3) // one of each, for the thirteen answers
     expect([...store.keys()]).toEqual([`https://w.test/api/qf/mushaf/v2/whole?parse=${SYNC_PARSE}`])
   })
   it('the reading of a row: other record types and rows without a page, line or code are left out', () => {

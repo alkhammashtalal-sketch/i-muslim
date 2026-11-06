@@ -129,7 +129,7 @@ const off = () => json({ ok: false, error: 'off' }, 404, false)
 
 export async function handleQfExtras(request: Request, env: Env, url: URL, fetcher: typeof fetch = fetch, cfg: ExtrasConfig = CONFIG): Promise<Response | null> {
   const p = url.pathname
-  if (request.method !== 'GET' || !/^\/api\/qf\/(extras|reciters|recitation|sync|page|mushaf)(\/|$)/.test(p)) return null
+  if (request.method !== 'GET' || !/^\/api\/qf\/(extras|reciters|recitation|sync|page|mushaf|mushaf-probe)(\/|$)/.test(p)) return null
   // The flag first, before the edge cache: off is off at once, whatever was cached while it was on. On but without
   // the keys is a fault, not «off» (503): the app keeps what it has downloaded (the Opus review of add71 #9).
   if (env.QF_EXTRAS === 'on' && !extrasOn(env)) return json({ ok: false, error: 'not_configured' }, 503, false)
@@ -215,6 +215,25 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
 
   const ms = p.match(/^\/api\/qf\/mushaf\/(v1|v2)$/)
   if (ms) return mushafSync(env, url, ms[1] as 'v1' | 'v2', fetcher, cfg)
+  // Which Content Sync mushaf carries the words' Uthmani text (add-on 0072-add150 §1: the QCF snapshots' word rows hold
+  // only the glyph code): names, counts and the kind of each word row's `text` only (letters or glyphs), never the text.
+  const mp = p.match(/^\/api\/qf\/mushaf-probe\/(\d{1,2})$/)
+  if (mp) {
+    if (!syncOn(env)) return json({ ok: false, error: 'sync_off' }, 404, false)
+    const r = await qfRequest(env, `/resources/snapshots/mushafs/${mp[1]}`, fetcher)
+    const snap = r.body as { records?: Record<string, unknown>[] } | null
+    if (!snap || !Array.isArray(snap.records)) return json({ ok: false, status: r.status }, 200, false)
+    const m = snap.records.find((x) => x.record_type === 'mushaf') ?? {}
+    const words = snap.records.filter((x) => x.record_type === 'mushaf_word')
+    const kinds: Record<string, number> = {}
+    for (const w of words) {
+      const t = typeof w.text === 'string' ? w.text : ''
+      const k = !t ? 'empty' : /[\u0621-\u064A]/.test(t) ? 'letters' : 'glyphs'
+      kinds[k] = (kinds[k] ?? 0) + 1
+    }
+    const pages = new Set(words.map((w) => w.page_number)).size
+    return json({ id: Number(mp[1]), name: m.name ?? null, pages_count: m.pages_count ?? null, lines_per_page: m.lines_per_page ?? null, font: m.default_font_name ?? null, words: words.length, pages, kinds, wordKeys: words[0] ? Object.keys(words[0]) : [] }, 200, false)
+  }
 
   const pg = p.match(/^\/api\/qf\/page\/(\d{1,3})$/)
   if (pg) {
@@ -267,7 +286,7 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
 /** Pages per answer: the app asks the 604 in thirteen steps. */
 export const MUSHAF_SYNC_SPAN = 50
 /** The version of syncWord's reading of the rows, in the edge key of the processed copy. */
-export const SYNC_PARSE = 2
+export const SYNC_PARSE = 3
 type SyncWord = { s: number; a: number; p: number; t: string; c: string; l: number; u: string | null; q: string | null }
 
 const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'string' && /^\d+$/.test(v) ? Number(v) : NaN)
@@ -322,6 +341,30 @@ export function pagesOfSnapshot(records: Record<string, unknown>[], codes: 'v1' 
   return pages
 }
 
+/** Content Sync's text mushafs (next, 6 Nov 2026, /api/qf/mushaf-probe): 4 «Uthmani Hafs» (the verses API's
+ *  text_uthmani, the app's `u`) and 5 «KFGQPC HAFS» (text_qpc_hafs, `q`); 83,665 words each, as the glyph ones. */
+export const TEXT_MUSHAFS = [
+  { id: 4, name: 'Uthmani Hafs' },
+  { id: 5, name: 'KFGQPC HAFS' },
+] as const
+
+/** One text mushaf's words as «sura:ayah:position» → text, or null when it is not there under its expected name. */
+export async function textOfMushaf(env: Env, t: { id: number; name: string }, fetcher: typeof fetch): Promise<Map<string, string> | null> {
+  const r = await qfRequest(env, `/resources/snapshots/mushafs/${t.id}`, fetcher)
+  const snap = r.body as { records?: Record<string, unknown>[] } | null
+  if (!snap || !Array.isArray(snap.records)) return null
+  const m = snap.records.find((x) => x.record_type === 'mushaf')
+  if (!m || String(m.name ?? '').trim() !== t.name) return null
+  const out = new Map<string, string>()
+  for (const x of snap.records) {
+    if (x.record_type !== 'mushaf_word' || typeof x.text !== 'string') continue
+    const sa = ayahOfVerseId(num(x.verse_id))
+    const p = num(x.position_in_verse)
+    if (sa && p >= 1) out.set(`${sa[0]}:${sa[1]}:${p}`, x.text)
+  }
+  return out
+}
+
 async function mushafSync(env: Env, url: URL, codes: 'v1' | 'v2', fetcher: typeof fetch, cfg: ExtrasConfig): Promise<Response> {
   if (!syncOn(env)) return json({ ok: false, error: 'sync_off' }, 404, false)
   const from = Number(url.searchParams.get('from'))
@@ -353,6 +396,17 @@ async function mushafSync(env: Env, url: URL, codes: 'v1' | 'v2', fetcher: typeo
       }
       return json({ ok: false, error: 'shape', pages: count, records: snap.records.length, types, keys, byType }, 503, false)
     }
+    // The words' text, which the app matches letter for letter against the Complex's before it draws a page
+    // (qcf-match.ts): the glyph snapshots carry only the code, so the text comes from Content Sync's own text mushafs
+    // at the same word (ayah and position in it), never from the verses API (Developer Terms §3.1). Each is taken only
+    // under its expected name; a word without one keeps null, and the app then shows that page in the Complex's text.
+    const texts = await Promise.all(TEXT_MUSHAFS.map((t) => textOfMushaf(env, t, fetcher)))
+    for (const ws of Object.values(pages))
+      for (const w of ws) {
+        const k = `${w.s}:${w.a}:${w.p}`
+        w.u = texts[0]?.get(k) ?? w.u
+        w.q = texts[1]?.get(k) ?? w.q
+      }
     const res = json({ sync_sequence: snap.sync_sequence ?? null, fetched: new Date().toISOString(), pages }, 200, false)
     res.headers.set('cache-control', `public, max-age=${SYNC_CACHE_S}`)
     return res
