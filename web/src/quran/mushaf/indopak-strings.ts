@@ -41,7 +41,7 @@ export const IP_STRINGS: Record<Lang, IpStrings> = {
   },
   tr: {
     name: 'Kral Fahd Kompleksi’nin «Hafs Nesta‘lik» mushafı',
-    line: 'Hint/Pakistan resmi — Hafs an Âsım',
+    line: 'Hint/Pakistan hattı — Hafs an Âsım',
     layout: '610 sayfa, her sayfada 15 satır, Kompleksin dosyasının sayfalarına göre.',
     failed: 'Bu mushaf cihazınızda açılamadı. «Mushaflar»dan yeniden indirin.',
   },

@@ -176,10 +176,10 @@ const tr: DevCalStrings = {
   opened: 'Takvim uygulaması açıldı: etkinliği orada kaydedin.',
   denied: 'Uygulamaya takviminize ekleme izni verilmedi. Dilediğiniz zaman telefonun Ayarlar bölümünde, Muslim uygulamasının sayfasından izin verebilirsiniz.',
   failed: 'Şu anda eklenemedi. Lütfen birazdan yeniden deneyin.',
-  occasionsIntro: 'Takvimin özel günlerinden dilediğinizi seçin. Her biri önümüzdeki üç yıl için, bu sayfadaki gibi Ümmü’l-Kurra tarihlerinde, tüm gün etkinlik olarak eklenir.',
+  occasionsIntro: 'Takvimin özel günlerinden dilediğinizi seçin. Her biri önümüzdeki üç yıl için, bu sayfadaki gibi Ümmü’l-Kurâ tarihlerinde, tüm gün etkinlik olarak eklenir.',
   nextOn: 'Sonraki: {date}',
   willAdd: { zero: 'Henüz bir şey seçilmedi', one: 'Bir etkinlik eklenecek', other: '{n} etkinlik eklenecek' },
-  hint: 'Hicri tarihi Takvim uygulamasında göstermek için: Ayarlar → Uygulamalar → Takvim → Alternatif Takvimler → Hicri (Ümmü’l-Kurra)',
+  hint: 'Hicri tarihi Takvim uygulamasında göstermek için: Ayarlar → Uygulamalar → Takvim → Alternatif Takvimler → Hicri (Ümmü’l-Kurâ)',
 }
 
 const fr: DevCalStrings = {
