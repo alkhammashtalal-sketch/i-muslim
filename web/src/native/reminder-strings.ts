@@ -150,7 +150,7 @@ export const REMINDER_TEXT: Record<string, ReminderText> = {
     fastBid: 'Peringatan puasa Hari Putih',
     fastBidWhen: 'Malam sebelum setiap harinya, {n} minit selepas Maghrib, mengikut tarikh Hijrah dalam aplikasi',
     fastMonThu: 'Peringatan puasa Isnin dan Khamis',
-    fastMonThuWhen: 'Malam Ahad dan malam Rabu, {n} minit selepas Maghrib',
+    fastMonThuWhen: 'Petang Ahad dan petang Rabu, {n} minit selepas Maghrib',
     fastNote: 'Tiada peringatan puasa sunat dalam Ramadan, pada dua hari raya dan hari-hari Tasyrik',
     nameDay: 'Peringatan Nama Allah hari ini',
     nameDayWhen: 'Setiap hari, {n} minit selepas matahari terbit',

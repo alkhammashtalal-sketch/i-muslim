@@ -5,7 +5,7 @@ const tr: Strings = {
   footer: 'Kaynağa bağlı bilgi asistanı · müftü değildir · yapay zekâ destekli',
   logoI: 'i logosu', // the «i» mark under the footer line on the welcome page (screen readers only)
   logoPalm: 'Hurma ağacı logosu',
-  welcomeTitle: 'İslam’ı, şartlarını ve ibadetlerini sorun',
+  welcomeTitle: 'İslam, şartları ve ibadetleri hakkında sorun',
   welcomeSub: 'Metni onaylı kaynağından, referansı ve bağlantısıyla gösteririm.',
   tagline: "Güvenilir bilgi asistanı", // under the «مسلم» wordmark in the shamsa (command 14)
   suggestionsTitle: 'Önerilen sorular',

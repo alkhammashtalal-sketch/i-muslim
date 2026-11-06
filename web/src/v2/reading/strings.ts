@@ -634,7 +634,7 @@ const ms: ReadingStrings = {
   saveImage: 'Simpan',
   themeNight: 'Malam',
   themeDay: 'Siang',
-  shapeSquare: 'Segi empat',
+  shapeSquare: 'Segi empat sama',
   shapeStory: 'Story',
   noReciters: 'Tiada qari dengan nama itu.',
   chosenReciter: 'Qari pilihan',
