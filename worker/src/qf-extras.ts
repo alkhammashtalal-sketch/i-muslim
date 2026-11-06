@@ -266,6 +266,8 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
 // «online only» for its words.
 /** Pages per answer: the app asks the 604 in thirteen steps. */
 export const MUSHAF_SYNC_SPAN = 50
+/** The version of syncWord's reading of the rows, in the edge key of the processed copy. */
+export const SYNC_PARSE = 2
 type SyncWord = { s: number; a: number; p: number; t: string; c: string; l: number; u: string | null; q: string | null }
 
 const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'string' && /^\d+$/.test(v) ? Number(v) : NaN)
@@ -280,8 +282,9 @@ export function ayahOfVerseId(id: number): [number, number] | null {
   return [s, id - before]
 }
 /** A print's glyph code: the page font's own characters, never a letter of the Arabic block (U+0600–U+06FF), which
- *  every Uthmani word has. */
-const GLYPHS = /^[^\s\u0600-\u06FF]+$/u
+ *  every Uthmani word has. Some words are two glyphs with a space between them («ﱤ ﱥ», as QF's verses API gives
+ *  code_v2 too): the space is kept, or those words would be missing from their page (the check of 6 Nov 2026). */
+const GLYPHS = /^(?=[^\s])[^\u0600-\u06FF]+$/u
 
 /** One snapshot row as the app's word, or null when it is not a positioned word with this print's glyph code.
  *  QF's «mushaf_word» rows (next, 6 Nov 2026: id, mushaf_id, word_id, verse_id, text, char_type_id, char_type_name,
@@ -327,7 +330,8 @@ async function mushafSync(env: Env, url: URL, codes: 'v1' | 'v2', fetcher: typeo
   const id = codes === 'v1' ? (cfg.pages.v1Mushaf ?? 2) : cfg.pages.mushaf
   // The whole processed copy at the edge under one key for SYNC_CACHE_S (as the reciters' snapshot): a print synced in
   // thirteen answers asks QF for one snapshot.
-  const whole = await edge(new Request(`${url.origin}/api/qf/mushaf/${codes}/whole`), async () => {
+  // `parse`: the reading of the rows (syncWord); a new reading never serves a copy processed by an older one.
+  const whole = await edge(new Request(`${url.origin}/api/qf/mushaf/${codes}/whole?parse=${SYNC_PARSE}`), async () => {
     const r = await qfRequest(env, `/resources/snapshots/mushafs/${id}`, fetcher)
     if (r.status === 404) return json({ ok: false, error: 'gone' }, 404, false)
     const snap = r.body as { sync_sequence?: number; records?: Record<string, unknown>[] } | null

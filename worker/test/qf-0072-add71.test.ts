@@ -370,6 +370,9 @@ describe('Content Sync «mushaf_word» rows as next sends them (add-on 0072-add1
     const row = { id: 1, mushaf_id: 1, word_id: 1, verse_id: 8, text: 'ﱁ', char_type_id: 1, char_type_name: 'word', page_number: 2, line_number: 2, position_in_verse: 1, position_in_line: 1, position_in_page: 1, record_type: 'mushaf_word' }
     expect(syncWord(row, 'v2')).toEqual({ page: 2, s: 2, a: 1, p: 1, t: 'word', c: 'ﱁ', l: 2, u: null, q: null })
     expect(syncWord({ ...row, text: 'الٓمٓ' }, 'v2')).toBeNull()
+    // a word of two glyphs with a space, as QF's verses API gives its code_v2 (38:21 on page 454)
+    expect(syncWord({ ...row, text: '\uFC64 \uFC65' }, 'v2')?.c).toBe('\uFC64 \uFC65')
+    expect(syncWord({ ...row, text: ' ' }, 'v2')).toBeNull()
     expect(syncWord({ ...row, verse_id: 9999 }, 'v2')).toBeNull()
   })
 })
