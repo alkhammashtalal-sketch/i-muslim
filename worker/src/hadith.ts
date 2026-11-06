@@ -8,6 +8,7 @@
 // Texts are returned as stored, never edited. Weak, mawdu and mixed rows come back with their class, so the page shows
 // their badge (rule 10, V2 §11); they are never the hadith of the day (tier 1 only).
 import dayConfig from './config/hadith-day.json'
+import dayExclude from './config/hadith-day-exclude.json'
 import { readQuiz, type HadithQuiz } from './hadith-quiz'
 import type { Env } from './index'
 import { riyadhDay } from './lib/keys'
@@ -112,8 +113,12 @@ const DAY_CATEGORIES = new Set(((dayConfig as { categories?: string[] }).categor
 
 /** The card of the day: tier 1, the grade exactly «صحيح» as written, not mawquf, and at least one of its categories
  *  under root 3 or 5 (reply 0031-add16 §1), so a seq numbered before that rule never shows a fiqh-only hadith. */
-export const dayEligible = (r: Pick<Row, 'tier' | 'grade' | 'mawquf' | 'categories'>) =>
-  r.tier === '1' && (r.grade ?? '').trim() === 'صحيح' && !isMawquf(r) && list<string | number>(r.categories).some((c) => DAY_CATEGORIES.has(String(c)))
+export const dayEligible = (r: Pick<Row, 'tier' | 'grade' | 'mawquf' | 'categories'> & { id?: string }) =>
+  r.tier === '1' &&
+  (r.grade ?? '').trim() === 'صحيح' &&
+  !isMawquf(r) &&
+  !(r.id !== undefined && EXCLUDE_IDS.has(String(r.id))) &&
+  list<string | number>(r.categories).some((c) => DAY_CATEGORIES.has(String(c)))
 
 export const langOf = (v: string | null) => (v && LANG_SET.has(v) ? v : 'ar')
 
@@ -136,14 +141,21 @@ export const dayIndex = (now = Date.now()) => Math.floor(Date.parse(`${riyadhDay
  *  first design «المخطوطة» on the post; scripts/index/load-hadith.mjs lists them, web/e2e/v2-0072-cards-final.spec.ts
  *  measures). */
 const LONG_SEQ = new Set<number>((dayConfig as { long_seq?: number[] }).long_seq ?? [])
+/** The seqs of the day's hadiths whose shown wording is not the two Sahihs' (add-on 0072-add155 §4.1, rule 10;
+ *  config/hadith-day-exclude.json, numbered by scripts/index/load-hadith.mjs): never the hadith of the day. */
+const EXCLUDE_SEQ = new Set<number>((dayConfig as { exclude_seq?: number[] }).exclude_seq ?? [])
+/** The same hadiths by id: a check that holds even if D1's seq is renumbered before this config. */
+const EXCLUDE_IDS = new Set<string>(dayExclude.ids.map((x) => x.id))
+/** A seq that never takes a day: too long for one post of cards, or not of the two Sahihs' wording. */
+const skipSeq = (seq: number) => LONG_SEQ.has(seq) || EXCLUDE_SEQ.has(seq)
 
 /** The day's seq: the Riyadh day index modulo N; a hadith too long for one post of cards gives its day to another,
  *  half the cycle on (the next that fits), so no two days running show the same one and every other day keeps its own. */
 export function daySeq(now = Date.now(), n = Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)): number {
   let seq = dayIndex(now) % n
-  if (!LONG_SEQ.has(seq)) return seq
+  if (!skipSeq(seq)) return seq
   seq = (seq + Math.floor(n / 2)) % n
-  for (let k = 0; k < n && LONG_SEQ.has(seq); k++) seq = (seq + 1) % n
+  for (let k = 0; k < n && skipSeq(seq); k++) seq = (seq + 1) % n
   return seq
 }
 
