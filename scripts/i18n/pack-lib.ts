@@ -226,6 +226,7 @@ export function checkPack(code: string, pack: Pack, tables: Iterable<TableInfo>)
   const latinScript = entry.tag === 'zh-Hans' || ['fa', 'ps', 'ru', 'uz'].includes(code) || entry.dir === 'rtl'
   const cats = new Intl.PluralRules(entry.tag).resolvedOptions().pluralCategories as string[]
   const problems: Problem[] = []
+  const sameOnPurpose = new Set(((pack._meta as { same_as_english?: string[] } | undefined)?.same_as_english ?? []) as string[])
   let needed = 0
   let done = 0
   const known = new Set<string>()
@@ -264,7 +265,8 @@ export function checkPack(code: string, pack: Pack, tables: Iterable<TableInfo>)
       }
       if (!text.trim()) problems.push({ table: t.id, key: n.key, kind: 'empty' })
       if (vars(text).join() !== vars(n.en).join()) problems.push({ table: t.id, key: n.key, kind: 'vars', detail: `${vars(text)} ≠ ${vars(n.en)}` })
-      if (text === n.en && /[A-Za-z]{3,}/.test(latinLeft(n.en))) problems.push({ table: t.id, key: n.key, kind: 'english' })
+      // the same as English only where the pack says so on purpose (a name the language writes as English does: «Ramadan»)
+      if (text === n.en && /[A-Za-z]{3,}/.test(latinLeft(n.en)) && !sameOnPurpose.has(`${t.id}/${n.key}`)) problems.push({ table: t.id, key: n.key, kind: 'english' })
       if (latinScript && /[A-Za-z]{2,}/.test(latinLeft(text))) problems.push({ table: t.id, key: n.key, kind: 'latin', detail: latinLeft(text).match(/[A-Za-z]{2,}/g)?.slice(0, 4).join(' ') })
     }
     // nothing English does not have (a typo would never be read)

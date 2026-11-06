@@ -1,4 +1,14 @@
 {
+ "de": {
+  "errRateLimited": "Sie haben das heutige Fragenlimit erreicht. Wir freuen uns morgen auf Ihre Frage.",
+  "errAnswersLimited": "Die neuen Antworten für heute sind aufgebraucht; wir freuen uns morgen auf Ihre Frage. Der Rest der App ist verfügbar, mit häufigen Fragen und früheren Antworten.",
+  "errBurst": "In kurzer Zeit kamen viele Fragen an. Bitte fragen Sie in einer Minute erneut.",
+  "errMonthlyCap": "Neue Antworten sind bis zum Beginn des nächsten Monats pausiert. Der Rest der App ist verfügbar, mit häufigen Fragen und früheren Antworten.",
+  "errBadInput": "Eine Frage darf bis zu 500 Zeichen lang sein; Sie könnten sie etwas kürzen.",
+  "errServer": "Bei uns ist etwas schiefgelaufen. Bitte versuchen Sie es erneut.",
+  "referralTitle": "Diese Frage braucht eine Fatwa von einer zuständigen Stelle",
+  "abstainBody": "Ich habe in den anerkannten Quellen keinen Text gefunden, der zu Ihrer Frage passt, und ich erstelle keine eigenen Texte."
+ },
  "fa": {
   "errRateLimited": "به سقف پرسش‌های امروز رسیده‌اید. خوشحال می‌شویم فردا پرسش شما را دریافت کنیم.",
   "errAnswersLimited": "پاسخ‌های تازهٔ امروز به پایان رسیده است؛ خوشحال می‌شویم فردا پرسش شما را دریافت کنیم. بقیهٔ برنامه، همراه با پرسش‌های پرتکرار و پاسخ‌های پیشین، در دسترس است.",
