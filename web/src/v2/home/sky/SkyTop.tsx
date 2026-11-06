@@ -30,6 +30,7 @@ import { SkyCard } from './SkyCard'
 import { openToday } from '../../daily/Screen'
 import { SOURCES_PATH } from '../../sources/place'
 import { creditSwitches, creditText, OPEN_METEO_SITE, weatherCard } from './weather-credit'
+import { watchIdle } from './idle'
 
 /** «المصادر والشكر», where the full credits live (with their Latin names and licences). */
 const toSources = () => openToday(SOURCES_PATH)
@@ -158,6 +159,20 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
     return () => {
       io.disconnect()
       delete el.dataset.off
+    }
+  }, [])
+  // At rest (add-on 0072-add150 §2, on every device): after 30 s with no touch, no key, no scroll, the same pause, in
+  // place; the next sign of the reader, or the app coming back, and they go on from there (idle.ts).
+  useEffect(() => {
+    const el = box.current
+    if (!el) return
+    const stop = watchIdle((rest) => {
+      if (rest) el.dataset.idle = '1'
+      else delete el.dataset.idle
+    })
+    return () => {
+      stop()
+      delete el.dataset.idle
     }
   }, [])
   const far = useRef<HTMLCanvasElement>(null)
