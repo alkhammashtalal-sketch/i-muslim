@@ -1,5 +1,5 @@
 {
- "_about": "Real photos under the lessons' steps (add-on 0072-add156 §3, Talal: «ويكون في صور حقيقية تحت توضح، جاهزة من النت»). Each is a photo of a man doing the step, from Wikimedia Commons under a free licence (CC0, CC BY or CC BY-SA), cut to the step and saved as WebP in web/public/lessons/photos; no photo is generated or drawn. Where no photo met the conditions (a man, no awra in sight, the step itself clearly, no commercial logo, good quality), the step keeps the companion alone: the wudu's mouth and nose, arms to the elbows, head and ears, and the prayer's hands on the chest, sitting between the prostrations and the rest (relay/w1/0072-review-queue/lessons-v2/README.md). Each photo's row in data/sources.json (source) and docs/COMPONENTS.csv; the caption is our sentence, the credit as the licence asks (author, licence with its link, the file's page, and that it was cut).",
+ "_about": "Real photos under the lessons' steps (add-on 0072-add156 §3, Talal: «ويكون في صور حقيقية تحت توضح، جاهزة من النت»). Each is a photo of a man doing the step, from Wikimedia Commons under a free licence (CC0, CC BY or CC BY-SA), cut to the step and saved as WebP in web/public/lessons/photos; no photo is generated or drawn. Where no photo met the conditions (a man, no awra in sight, the step itself clearly, no commercial logo, good quality), the step keeps the companion alone: the wudu's mouth and nose, arms to the elbows, head and ears, and the prayer's hands on the chest, sitting between the prostrations, the tashahhud and the rest; a photo with prayer beads in the praying hand is left out (relay/w1/0072-review-queue/lessons-v2/README.md). Each photo's row in data/sources.json (source) and docs/COMPONENTS.csv; the caption is our sentence, the credit as the licence asks (author, licence with its link, the file's page, and that it was cut).",
  "photos": [
   {
    "id": "wudu-hands",
@@ -56,20 +56,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:Sujud_Salah_Satu_Gerakan_Salat.jpg",
    "original": { "width": 5472, "height": 3648, "cut": { "left": 0, "top": 985, "width": 3830, "height": 2189 } },
    "source": "photo-lesson-prayer-sujud"
-  },
-  {
-   "id": "prayer-tashahhud",
-   "lesson": "prayer",
-   "steps": ["tashahhud"],
-   "src": "/lessons/photos/prayer-tashahhud.webp",
-   "width": 900,
-   "height": 862,
-   "caption": { "ar": "جالسٌ في التشهد، يشير بسبّابة يده اليمنى.", "en": "Sitting in the tashahhud, pointing with the index finger of his right hand." },
-   "author": "Pharouqenr",
-   "licence": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
-   "page": "https://commons.wikimedia.org/wiki/File:Final_Sitting_(Tashahhud)_in_Prayer_with_Finger_Raised.jpg",
-   "original": { "width": 3109, "height": 4961, "cut": { "left": 249, "top": 2183, "width": 2798, "height": 2679 } },
-   "source": "photo-lesson-prayer-tashahhud"
   }
  ]
 }
