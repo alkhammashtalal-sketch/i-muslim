@@ -7,6 +7,7 @@ import sizes from '../config/recitation-sizes.json'
 import { isAndroid, isNative } from '../native/platform'
 import { deviceStorage } from '../storage/device'
 import { api } from '../api/base'
+import { numberLocale } from '../i18n/digits'
 
 // Downloaded recitations (reply 0056 أ): the very files of mp3quran.net that the player streams (whose terms say «جميع
 // الحقوق متاحة للجميع و يحق لأي زائر أو مطور استخدام اي مادة أو رابط من الموقع»), kept on the device so a sura plays
@@ -494,7 +495,7 @@ export function formatBytes(bytes: number, lang: string): string {
   const gb = bytes >= 1e9
   const v = gb ? bytes / 1e9 : bytes / 1e6
   try {
-    return new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang, { style: 'unit', unit: gb ? 'gigabyte' : 'megabyte', unitDisplay: 'short', maximumFractionDigits: v < 10 ? 1 : 0 }).format(v)
+    return new Intl.NumberFormat(numberLocale(lang), { style: 'unit', unit: gb ? 'gigabyte' : 'megabyte', unitDisplay: 'short', maximumFractionDigits: v < 10 ? 1 : 0 }).format(v)
   } catch {
     return `${v.toFixed(v < 10 ? 1 : 0)} ${gb ? 'GB' : 'MB'}`
   }

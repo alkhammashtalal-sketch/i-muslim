@@ -8,11 +8,12 @@ import { PageHead } from '../../v2/reading/ui'
 import { dismissDueLine, dueLine, GRADES, plan, preview, rate, removeFromPlan, useHifz, type HideLevel } from './hifz-store'
 import { MORE, MUSHAF } from './strings'
 import { useSuras } from '../../v2/reading/useSuraNames'
+import { numberLocale } from '../../i18n/digits'
 
 // Memorisation's screens (add-on 0072-add130 §1.1, the v130 design): the bar over the page while words are hidden, the
 // four answers with each one's next date, the quiet due line, and «خطتي».
 
-const dateFmt = (d: Date, lang: string) => d.toLocaleDateString(lang === 'ar' ? 'ar-u-nu-arab' : lang, { day: 'numeric', month: 'long' })
+const dateFmt = (d: Date, lang: string) => d.toLocaleDateString(numberLocale(lang), { day: 'numeric', month: 'long' })
 
 export function HifzBar({ page, level, onLevel, onShowAll, onDone }: { page: number; level: HideLevel; onLevel: (l: HideLevel) => void; onShowAll: () => void; onDone: () => void }) {
   const { lang } = useI18n()

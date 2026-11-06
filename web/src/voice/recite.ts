@@ -6,6 +6,7 @@ import { hasRecitation, rangeMs, reciteRange } from '../quran/recitation'
 import type { Speech } from '../trust/speakable'
 import type { AyahOutcome, OnAyah } from './speaker'
 import { VOICE_MODE } from './voicemode-strings'
+import { toWesternDigits } from '../i18n/digits'
 
 // Talal's decision (6 October, 09:05): «ويفضل إذا كان فيه آية أو حديث بيقرأ يكون بصوت تسجيل معتمد وصحيح». In voice
 // conversation, an ayah is heard in the chosen reciter's recorded voice (mp3quran.net, read 54) instead of the fixed
@@ -27,7 +28,7 @@ const letters = (s: string) =>
     .replace(/[^\p{L}\s]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim()
-const westernNumber = (s: string) => Number(s.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))))
+const westernNumber = (s: string) => Number(toWesternDigits(s))
 
 let names: Promise<Map<string, { n: number; name: string }>> | null = null
 function suraNames() {

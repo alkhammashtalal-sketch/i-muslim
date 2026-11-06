@@ -15,6 +15,8 @@
 //   - at most 20 cards in a set (Instagram's carousel limit).
 // No text is altered: the parts of a cut text, joined, are the text exactly (sentences(t).join('') === t).
 
+import { numberLocale } from '../../i18n/digits'
+
 export type Dir = 'rtl' | 'ltr'
 export type Shape = 'post' | 'story' | 'square'
 /** The three designs (add-on 0072-add39): «المخطوطة» (the default), «الورق», «الهندسة»; and the two illuminated ones
@@ -456,7 +458,7 @@ export function defaultChoice(sections: Section[], m: Measure): string[] {
  *  Arabic, the language's own default elsewhere (Bengali digits in Bengali, Latin in the others). */
 export const digitsOf = (lang: string, n: number): string => {
   try {
-    return new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang, { useGrouping: false }).format(n)
+    return new Intl.NumberFormat(numberLocale(lang), { useGrouping: false }).format(n)
   } catch {
     return String(n)
   }

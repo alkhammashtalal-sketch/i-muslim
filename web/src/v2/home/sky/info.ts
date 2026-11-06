@@ -8,6 +8,7 @@ import { bodies, nightOf, phaseName, type LatLng, type PhaseName } from './engin
 import type { Catalog, Cons } from './engine/draw'
 import type { Names } from './engine/load'
 import { SKY_TEXT, fill } from './strings'
+import { numberLocale } from '../../../i18n/digits'
 
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
@@ -30,7 +31,7 @@ export function magnitudeText(lang: Lang, m: number) {
   return (m < 0 ? '\u2212' : '') + s
 }
 
-const numberTag = (lang: Lang) => (lang === 'ar' ? 'ar-SA' : lang)
+const numberTag = (lang: Lang) => numberLocale(lang)
 const num = (lang: Lang, n: number, digits = 0) => new Intl.NumberFormat(numberTag(lang), { maximumFractionDigits: digits, minimumFractionDigits: digits }).format(n)
 
 export type MoonFacts = { phase: PhaseName; litPercent: number; evening: boolean; sunUp: boolean; hijriAt: Date }

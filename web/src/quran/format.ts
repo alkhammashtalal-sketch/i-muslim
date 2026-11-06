@@ -1,4 +1,4 @@
-import { numberLocale } from '../i18n'
+import { digitsIn, numberLocale, numberingSystem } from '../i18n'
 import type { Lang } from '../../../shared/api'
 
 /** Fill {name} placeholders. */
@@ -24,9 +24,10 @@ export const foldArabic = (s: string) =>
     .replace(/^ال/, '')
     .trim()
 
-/** References are composed by us (e.g. "البقرة: 255"): in the Arabic UI show Eastern Arabic digits (DECISIONS 14). Display only. */
-export const displayRef = (ref: string, lang: Lang) =>
-  lang === 'ar' ? ref.replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]) : ref
+/** References are composed by us (e.g. "البقرة: 255"): in the Arabic UI show Eastern Arabic digits (DECISIONS 14), and
+ *  in the other interface written in the Arabic script, Urdu, its own (۲۵۵, add-on 0072-add152 §1). In a Latin, Bengali
+ *  or Devanagari interface the Arabic reference keeps its digits, as quoted. Display only. */
+export const displayRef = (ref: string, lang: Lang) => (/^arab/.test(numberingSystem(lang)) ? digitsIn(ref, lang) : ref)
 
 /** «سورة البقرة» from a reference such as "البقرة: 255", for the cartouche on an ayah frame (Arabic in every language). */
 export const suraTitle = (ref: string) => `سورة ${ref.split(':')[0].trim()}`

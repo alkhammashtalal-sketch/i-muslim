@@ -6,15 +6,15 @@
 //   - «النص بالعربية» in the interface's language, above a quoted text shown in Arabic outside the Arabic interface
 //     (no machine translation). Arabic and English reviewed, the others machine translation like the interface.
 import type { Lang } from '../../../../shared/api'
+import { digitsIn } from '../../i18n/digits'
 
 export const AR_SEP = '✦'
 
 /** The separator between two parts of a line, with its spaces: « ✦ » in Arabic, « · » elsewhere. */
 export const sepOf = (lang: string) => (lang === 'ar' ? ` ${AR_SEP} ` : ' · ')
 
-const INDIC = '٠١٢٣٤٥٦٧٨٩'
 /** Every Latin digit of an Arabic line as its Arabic-Indic one; nothing else changes. */
-export const arabicIndicIn = (s: string) => s.replace(/[0-9]/g, (d) => INDIC[d.charCodeAt(0) - 48])
+export const arabicIndicIn = (s: string) => digitsIn(s, 'ar')
 
 /** «النص بالعربية», in each interface language (shown only outside Arabic). */
 export const QUOTE_IN_ARABIC: Record<Lang, string> = {

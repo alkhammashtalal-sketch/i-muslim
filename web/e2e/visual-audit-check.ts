@@ -65,8 +65,7 @@ export function touchables(): { key: string; label: string; shared: boolean }[] 
  *  it is whole on the screen, nothing covers its centre, an icon-only control has its icon in its middle, it is 44×44
  *  at least (an inline link inside a sentence is exempt, as in WCAG 2.5.8), no text runs out of it, a <button> that
  *  holds an svg or an image is not a grid (WebView 74 puts the icon at the start of such a button), and no two of them
- *  overlap. Then the digits: in Arabic no Latin digits in the interface's text, and in the other languages no Arabic
- *  ones outside Arabic text (each number in the interface language's digits, add-on 0072-add151 §1.3). */
+ *  overlap. Then the digits (digits below). */
 export function geometry(lang: string): string[] {
   const out: string[] = []
   const vw = document.documentElement.clientWidth
@@ -190,7 +189,27 @@ export function geometry(lang: string): string[] {
     }
     main.scrollTop = 0
   } else pass()
-  // Digits.
+  out.push(...digits(lang))
+  return [...new Set(out)]
+}
+
+/** Each number in the interface language's own digits (add-on 0072-add152 §1; web/src/i18n/digits.ts): in the text
+ *  of the interface language (its element's lang), no digit of another numbering system. Arabic arab (٠١٢), Urdu
+ *  arabext (۰۱۲), Bengali beng (০১২), the others Latin (Hindi too, as CLDR). Not a number of the interface: a web
+ *  address, an e-mail, a version, a reference written in Latin inside a Latin-script interface, text in another
+ *  language than the interface's (lang), and, in an interface not written in the Arabic script, a quoted Arabic text
+ *  (its letters Arabic). Each finding: `digits <found system>-in-<lang>` (latin, arab, arabext, beng, deva). */
+export function digits(lang: string): string[] {
+  const out: string[] = []
+  const label = (e: Element) => {
+    const cls = typeof e.className === 'string' ? e.className.split(/\s+/).filter(Boolean).slice(0, 2).join('.') : ''
+    return `${e.tagName.toLowerCase()}${cls ? '.' + cls : ''}`
+  }
+  const SYS: Record<string, RegExp> = { latin: /[0-9]/, arab: /[٠-٩]/, arabext: /[۰-۹]/, beng: /[০-৯]/, deva: /[०-९]/ }
+  const OWN: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', bn: 'beng' }
+  const base = lang.split('-')[0]
+  const own = OWN[base] ?? 'latin'
+  const arabicScript = own === 'arab' || own === 'arabext'
   const dialogs = [...document.querySelectorAll('dialog[open]')]
   const root = dialogs.length ? dialogs[dialogs.length - 1] : document.body
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
@@ -202,18 +221,17 @@ export function geometry(lang: string): string[] {
     if (el.closest('script, style, code, kbd, pre, .sr-only, svg, [aria-hidden="true"], input, textarea')) continue
     if (el.getBoundingClientRect().width < 1) continue
     const lang0 = (el.closest('[lang]')?.getAttribute('lang') ?? document.documentElement.lang).split('-')[0]
-    // Not a number of the interface: a web address, an e-mail, a version, a reference written in Latin («Sahih
-    // al-Bukhari 1»), or text in another language than the interface's.
+    if (lang0 !== base) continue
     if (/https?:|www\.|@|\.(com|net|org|sa|ws)\b/.test(t)) continue
-    if (lang === 'ar') {
-      if (lang0 !== 'ar') continue
-      if (/[0-9]/.test(t) && !el.closest('[dir="ltr"], bdi[lang]:not([lang="ar"])')) {
-        flagged.add(el)
-        out.push(`digits latin-in-ar ${A.label(el)} «${t.trim().slice(0, 40)}»`)
-      }
-    } else if (lang0 !== 'ar' && /[٠-٩۰-۹]/.test(t)) {
+    // Inside an interface not written in the Arabic script, a run of Arabic letters is quoted Arabic.
+    if (!arabicScript && /[\u0600-\u06FF]{2}/.test(t)) continue
+    // A Latin reference or name inside an Arabic-script interface (left to right, or an isolated run in another language).
+    if (arabicScript && el.closest(`[dir="ltr"], bdi[lang]:not([lang="${base}"])`)) continue
+    for (const [sys, re] of Object.entries(SYS)) {
+      if (sys === own || !re.test(t)) continue
       flagged.add(el)
-      out.push(`digits arabic-in-${lang} ${A.label(el)} «${t.trim().slice(0, 40)}»`)
+      out.push(`digits ${sys}-in-${base} ${label(el)} «${t.trim().slice(0, 40)}»`)
+      break
     }
   }
   return [...new Set(out)]

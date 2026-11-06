@@ -16,6 +16,7 @@ import { DISPLAY } from '../v2/reading/display-strings'
 import { IcTextSize } from '../v2/reading/ReaderDisplay'
 import '../v2/reading/display.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
+import { toWesternDigits } from '../i18n/digits'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -50,7 +51,7 @@ export function ReaderLink({
 
 /** "2:255", "2 255", "٢:٢٥٥" → {sura, aya} */
 function parseRef(q: string): { sura: number; aya?: number } | null {
-  const western = q.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+  const western = toWesternDigits(q)
   const m = western.trim().match(/^(\d{1,3})(?:\s*[:：.\s]\s*(\d{1,3}))?$/)
   if (!m) return null
   return { sura: Number(m[1]), aya: m[2] ? Number(m[2]) : undefined }

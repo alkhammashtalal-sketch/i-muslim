@@ -11,6 +11,7 @@ import { sepOf } from '../daily/arabic-marks'
 import { quoteNote } from '../daily/arabic-marks'
 import type { Block, Deck, Section } from './model'
 import { dirOf } from './decks'
+import { numberLocale } from '../../i18n/digits'
 
 type LessonData = { quran?: Record<string, { sura: number; aya: number; sura_name: string }> }
 const AR_SEP = sepOf('ar')
@@ -169,7 +170,7 @@ export function lessonStepDeck(card: Element, lang: string, data: unknown, lesso
 export function lessonDeck(cards: Element[], lang: string, data: unknown, lesson: string, whole: string, fileBase: string): Deck {
   const sections: Section[] = cards.map((card, i) => {
     const { title, sections } = stepSections(card, lang, data as LessonData, `s${i}`)
-    const n = new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang).format(i + 1)
+    const n = new Intl.NumberFormat(numberLocale(lang)).format(i + 1)
     // The field's heading («الدليل», «ماذا تقول») over the first quoted text of it, as the step shows it; our own words
     // carry it as their title (./draw.ts draws it when it is not the card's heading).
     const blocks = sections.flatMap((x) =>

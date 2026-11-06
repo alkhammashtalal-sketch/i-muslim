@@ -8,6 +8,7 @@ import { JUZ, quarterInfo } from './meta'
 import { useReadingStrings } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { api } from '../../api/base'
+import { toWesternDigits } from '../../i18n/digits'
 
 type Quarter = { q: number; sura: number; aya: number; page: number; first: string; more: boolean }
 
@@ -52,7 +53,7 @@ export function JuzIndex({ query, initialOpen }: { query: string; initialOpen?: 
     const all = JUZ.map((_, i) => i + 1)
     const q = query.trim()
     if (!q) return all
-    const digits = q.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).match(/\d{1,2}/)
+    const digits = toWesternDigits(q).match(/\d{1,2}/)
     if (digits) return all.filter((j) => j === Number(digits[0]))
     const f = foldArabic(q)
     return all.filter((j) => {

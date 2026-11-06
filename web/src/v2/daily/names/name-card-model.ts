@@ -6,6 +6,7 @@
 //   القراءة» shows the rest in place. The page shows it all.
 import type { ToolHadith } from '../api'
 import type { NameEnriched, NameHadithRef, NameQuote, NameReadings } from './name-day-api'
+import { digitsIn, toWesternDigits } from '../../../i18n/digits'
 
 export const SECTIONS = ['evidence', 'meaning', 'salaf', 'heart', 'dua', 'tafsir'] as const
 export type SectionKey = (typeof SECTIONS)[number]
@@ -15,10 +16,10 @@ export const quoteAttribution = (q: Pick<NameQuote, 'attribution' | 'by'>): stri
 
 /** Western digits as Arabic-Indic ones («ج10، ص29» → «ج١٠، ص٢٩»): the volume and page in the Arabic interface (add-on
  *  0072-add23 §4.5). Only the digits change. */
-export const toArabicDigits = (s: string): string => s.replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)])
+export const toArabicDigits = (s: string): string => digitsIn(s, 'ar')
 
 /** Arabic-Indic digits as Western ones: the other interfaces (add-on 0072-add33 §3). */
-export const toLatinDigits = (s: string): string => s.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+export const toLatinDigits = (s: string): string => toWesternDigits(s)
 
 /** The context line («في تفسير قوله تعالى في الشعراء 80»): the ayah's number in Arabic-Indic digits in the Arabic
  *  interface, Western in the others, as the volume and page (add-on 0072-add33 §3). Only the digits change. */

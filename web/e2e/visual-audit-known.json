@@ -90,28 +90,53 @@
   "why": "The «أرقام الآيات» choice shows each digit style as a sample, in every language: the other style on purpose."
  },
  {
-  "kind": "digits arabic-in-ur",
-  "has": "span.ms-",
-  "why": "The Urdu strings of «المصاحف» write the prints' years and page counts in Urdu digits (۱۴۲۲ھ), as Urdu prose does, while the app's own numbers in Urdu are Latin (numberLocale): a decision for Talal in the report."
- },
- {
-  "kind": "digits arabic-in-ur",
-  "has": "p.small.ms-note",
-  "why": "As above."
- },
- {
-  "kind": "digits arabic-in-ur",
-  "has": "span.sr-row-sub",
-  "why": "As above, on «المصادر والشكر»."
- },
- {
   "kind": "small 38×36",
   "has": "«بڑا»",
   "why": "Urdu at 320 px: the three text sizes share the row and «بڑا» is its word wide (38 px drawn, 40×46 touched with its extension); wider would change the approved row. Measured, left."
  },
  {
-  "kind": "digits arabic-in-ur",
+  "kind": "digits latin-in-",
+  "has": "p.translation",
+  "why": "The meaning's translation (QuranEnc) as its translator wrote it, its footnote marks [1] with it: a source text shown verbatim (CLAUDE.md §2 ط, §4), not a number of the interface (add-on 0072-add152 §1)."
+ },
+ {
+  "kind": "digits latin-in-ur",
+  "has": "ورژن ",
+  "why": "A version number (the app's, QuranEnc's, the encyclopedia's): an identifier written as the store and the source write it, as «الإصدار 1.1.2» in Arabic."
+ },
+ {
+  "kind": "digits latin-in-bn",
+  "has": "সংস্করণ ",
+  "why": "As above, in Bengali."
+ },
+ {
+  "kind": "digits latin-in-bn",
+  "has": "version ",
+  "why": "The Complex's font version (an identifier) in the English line «المصاحف» shows in Bengali until its string is translated (the languages' review, add-on 0072-add152 §3)."
+ },
+ {
+  "kind": "digits arab-in-ur",
+  "has": "الإصدار ",
+  "why": "The Complex's font name and version in Arabic as its data writes it (editions.ts edition.ar), quoted inside the Urdu screen: an identifier."
+ },
+ {
+  "kind": "digits arab-in-ur",
   "has": "span.rdd-mushaf-sub",
-  "why": "The Complex's font version as its data writes it (an identifier), inside the Urdu line: with decision 4 for Talal."
+  "why": "As above, on «الخط والحجم»."
+ },
+ {
+  "kind": "digits latin-in-",
+  "has": "span.sr-row-sub",
+  "why": "«المصادر والشكر»: credits, licence names and versions, and catalogue numbers as their owners write them (data/sources.json)."
+ },
+ {
+  "kind": "digits latin-in-",
+  "has": "bdi.sr-ver",
+  "why": "«المصادر والشكر»: a source's or a library's version, an identifier."
+ },
+ {
+  "kind": "digits latin-in-bn bdi «",
+  "has": "sources",
+  "why": "«المصادر والشكر» in Bengali: a credit or a licence written in Latin (a proper name), isolated in its own run."
  }
 ]

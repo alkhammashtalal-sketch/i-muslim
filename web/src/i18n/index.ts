@@ -40,5 +40,5 @@ export const useI18n = () => useContext(I18nContext)
 export const levelLabel = (t: Strings, level: 'A' | 'B' | 'C' | 'D') =>
   ({ A: t.levelA, B: t.levelB, C: t.levelC, D: t.levelD })[level]
 
-// Arabic UI uses Arabic-Indic digits; other languages use their locale default.
-export const numberLocale = (lang: Lang) => (lang === 'ar' ? 'ar-u-nu-arab' : lang)
+// Each language's own digits (add-on 0072-add152 §1): src/i18n/digits.ts.
+export { digitsIn, numberLocale, numberingSystem, toWesternDigits } from './digits'

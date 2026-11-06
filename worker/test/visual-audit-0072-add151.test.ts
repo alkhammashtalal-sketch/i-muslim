@@ -63,10 +63,11 @@ describe('a download size in the interface language’s digits', () => {
     expect(formatBytes(90e6, 'ar-u-nu-arab')).toMatch(/^٩٠/)
     expect(formatBytes(1.2e9, 'ar')).toMatch(/^١٫٢/)
     expect(formatBytes(90e6, 'en')).toBe('90 MB')
-    expect(formatBytes(90e6, 'ur')).toMatch(/^90/)
+    // Urdu in its own digits since add-on 0072-add152 §1 (Talal: arabext)
+    expect(formatBytes(90e6, 'ur')).toMatch(/^۹۰/)
   })
   it('the downloads page passes the language through the same rule for its percentages', () => {
-    expect(read('src/v2/reading/Downloads.tsx')).toContain("new Intl.NumberFormat(lang === 'ar' ? numberLocale('ar') : lang, { style: 'percent'")
+    expect(read('src/v2/reading/Downloads.tsx')).toContain("new Intl.NumberFormat(numberLocale(lang), { style: 'percent'")
   })
 })
 

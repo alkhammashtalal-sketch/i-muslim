@@ -8,6 +8,7 @@ import { fmt } from '../quran/format'
 import { ayahPlayer, type Recited } from './recite'
 import { VOICE_MODE } from './voicemode-strings'
 import { loadVoices, pickVoice, speak, type Reading } from './speaker'
+import { numberLocale } from '../i18n/digits'
 
 /** Starts reading a reply aloud with the device voices, by the rules of trust/speakable.ts (no ayah or hadith text is
  *  ever read by a machine voice). Outside Arabic, the first passage's machine explanation is asked for first (cached
@@ -52,7 +53,7 @@ export async function startReading(
   if (others > 0 && parts.length) {
     const forms = VOICE_MODE[lang].more
     const line = forms[new Intl.PluralRules(lang).select(others)] ?? forms.other
-    parts.splice(parts.length - 1, 0, { kind: 'say', text: fmt(line, { n: new Intl.NumberFormat(lang === 'ar' ? 'ar-SA-u-nu-arab' : lang).format(others) }), lang })
+    parts.splice(parts.length - 1, 0, { kind: 'say', text: fmt(line, { n: new Intl.NumberFormat(numberLocale(lang, { region: lang === 'ar' ? 'SA' : undefined })).format(others) }), lang })
   }
   return speak(parts, voices, { onAyah: ayahPlayer(lang, onRecite) })
 }

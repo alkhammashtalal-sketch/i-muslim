@@ -4,6 +4,8 @@
 // web/src/daily/prayer.ts) and the app's local notifications (web/src/native/bells.ts, reply 0033 §ب3).
 // `before`: the alert before a prayer (add-on 0072-add68 §3), «{p}» the prayer's name and «{n}» the minutes in the
 // language's digits: it says which prayer and when, nothing more.
+import { numberLocale } from '../i18n/digits'
+
 export const PUSH_TEXT: Record<string, { title: string; prayer: Record<string, string>; now: string; sunrise: string; ward: string; before: string }> = {
   ar: { title: 'مسلم', prayer: { fajr: 'الفجر', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء' }, now: 'حان وقت صلاة {p}', sunrise: 'وقت الشروق', ward: 'وِردك اليوم: نكمل من حيث وقفت', before: 'صلاة {p} بعد {n} دقيقة' },
   en: { title: 'Muslim', prayer: { fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }, now: 'It is time for {p} prayer', sunrise: 'Sunrise', ward: 'Your daily portion: continue where you stopped', before: '{p} prayer in {n} minutes' },
@@ -25,9 +27,9 @@ export function pushMessage(lang: string, kind: string): { title: string; body: 
   return { title: s.title, body: s.now.replace('{p}', s.prayer[kind] ?? kind), tag: kind, url: '/today/times' }
 }
 
-/** The language's digits, as the interface writes numbers (web/src/i18n numberLocale; the same rule, kept here so the
- *  Worker's copy of this file needs no interface code; worker/test/pre-prayer-0072.test.ts compares them). */
-export const digitsLocale = (lang: string) => (lang === 'ar' ? 'ar-u-nu-arab' : lang)
+/** The language's digits, as the interface writes numbers (src/i18n/digits.ts, which has no imports, so the Worker's
+ *  copy of this file needs no interface code; worker/test/pre-prayer-0072.test.ts compares them). */
+export const digitsLocale = (lang: string) => numberLocale(lang)
 
 /** The alert `min` minutes before a prayer (add-on 0072-add68 §3): its name and the minutes, opening the times page. */
 export function preMessage(lang: string, prayer: string, min: number): { title: string; body: string; url: string } {

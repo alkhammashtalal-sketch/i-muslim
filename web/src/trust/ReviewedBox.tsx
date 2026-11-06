@@ -7,6 +7,7 @@ import { getMukhtasar, type Mukhtasar } from '../quran/mukhtasar'
 import { getReviewed, type Reviewed } from '../quran/reviewed'
 import { contentDir } from '../v2/lang/served'
 import './trust.css'
+import { numberLocale } from '../i18n/digits'
 
 /** «اشرح لي بلغتي» outside Arabic, for an ayah (command 21): shown only when a reviewed translation of al-Muyassar was
  *  published for it in this language (the button appears once the file has answered, so it never flickers). The text
@@ -59,7 +60,7 @@ export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string 
       </section>
     )
   if (!r) return null
-  const date = new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${r.reviewed_at}T12:00:00`))
+  const date = new Intl.DateTimeFormat(numberLocale(lang), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${r.reviewed_at}T12:00:00`))
   return (
     <section className="explain-box" aria-label={t.reviewedTitle}>
       <p className="section-label explain-title">{t.reviewedTitle}</p>
