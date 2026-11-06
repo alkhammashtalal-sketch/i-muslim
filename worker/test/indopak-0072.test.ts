@@ -17,7 +17,8 @@ import { memoryStore } from '../../web/src/quran/mushaf/blob-store'
 import { createIndopak, deleteIndopak, indexOf, IP_PAGES, ipNumbersDrawn, parseIpData, type IpData } from '../../web/src/quran/mushaf/indopak'
 import { IP_STRINGS } from '../../web/src/quran/mushaf/indopak-strings'
 import { fitIpPage } from '../../web/src/quran/mushaf/IndopakPage'
-import { getMushafPrefs, setEdition } from '../../web/src/quran/mushaf/editions'
+import { getMushafPrefs, savedEdition, setEdition } from '../../web/src/quran/mushaf/editions'
+import { INDOPAK_ON, indopakOn } from '../../web/src/quran/mushaf/indopak-flag'
 import manifest from '../../web/src/quran/mushaf/indopak-manifest.json'
 // @ts-expect-error a build script, plain JavaScript
 import * as lib from '../../scripts/ingest/indopak-lib.mjs'
@@ -338,7 +339,35 @@ describe('where the ayah numbers are drawn reversed, the Indo-Pak mushaf is not 
   })
   it('the sheet mounts the card only behind the check', () => {
     const src = fs.readFileSync(path.join(ROOT, 'web/src/quran/mushaf/MushafSheets.tsx'), 'utf8')
-    expect(src).toMatch(/\{ipNumbersDrawn\(\) && \(\s*<IndopakCard /)
+    expect(src).toMatch(/\{INDOPAK_ON && ipNumbersDrawn\(\) && \(\s*<IndopakCard /)
     expect(src.match(/<IndopakCard /g)?.length).toBe(1)
+  })
+})
+
+describe('the build switch (add-on 0072-add149 §1: not offered before the 42 ayat are checked against a print)', () => {
+  it('is off by default, on only with VITE_INDOPAK=1', () => {
+    expect(indopakOn(undefined)).toBe(false)
+    expect(indopakOn('')).toBe(false)
+    expect(indopakOn('0')).toBe(false)
+    expect(indopakOn('true')).toBe(false)
+    expect(indopakOn('1')).toBe(true)
+    expect(process.env.VITE_INDOPAK).toBeUndefined()
+    expect(INDOPAK_ON).toBe(false)
+  })
+  it('vite.config.ts writes __INDOPAK__ by the same rule', () => {
+    const cfg = read('web/vite.config.ts')
+    expect(cfg).toContain("__INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) === '1'),")
+  })
+  it('a saved choice of the Indo-Pak mushaf reads as «نص المصحف بلا صفحات» where the switch is off; the prints stay', () => {
+    expect(savedEdition('indopak', false)).toBe('text')
+    expect(savedEdition('indopak', true)).toBe('indopak')
+    for (const k of ['v4', 'v2', 'v1', 'text'] as const) {
+      expect(savedEdition(k, false)).toBe(k)
+      expect(savedEdition(k, true)).toBe(k)
+    }
+    expect(savedEdition(undefined, true)).toBe('text')
+    expect(savedEdition('v9', true)).toBe('text')
+    // The store reads the saved choice through it (editions.ts clean).
+    expect(read('web/src/quran/mushaf/editions.ts')).toMatch(/edition: savedEdition\(p\.edition\),/)
   })
 })

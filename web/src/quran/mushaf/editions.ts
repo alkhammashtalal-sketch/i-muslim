@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { loadPrefs, savePrefs } from '../prefs'
+import { INDOPAK_ON } from './indopak-flag'
 import type { MushafStrings } from './strings'
 
 // The prints of the Madinah mushaf (add-on 0072-add129 §1), each in its own page fonts from Quran Foundation, which
@@ -46,11 +47,15 @@ export const PAPERS: Paper[] = ['white', 'cream', 'sepia', 'night']
  *  letter (add71's view, approved by Talal 5 Nov 2026 as an additional choice, off by default: the Complex's own text
  *  in its font stays the default). */
 type Store = { edition: ReaderEdition; tajweed: TajweedMode; paper: Paper; qcfText: boolean }
+/** The saved choice of the reader's edition: «نص المصحف بلا صفحات» unless it is a print, or the Indo-Pak mushaf in a
+ *  build that offers it (indopak-flag.ts): a choice of it saved where the switch was on reads as the text view here. */
+export const savedEdition = (v: unknown, indopakOn: boolean = INDOPAK_ON): ReaderEdition =>
+  isEditionKey(v) || v === 'text' || (v === 'indopak' && indopakOn) ? (v as ReaderEdition) : 'text'
 const clean = (p: Record<string, unknown>): Store => ({
   qcfText: p.qcfText === true,
   // «نص المصحف بلا صفحات» until a print is downloaded and chosen (Talal, 5 Nov 2026: the prints are optional downloads
   // and the basic reader is there at once).
-  edition: isEditionKey(p.edition) || p.edition === 'text' || p.edition === 'indopak' ? (p.edition as ReaderEdition) : 'text',
+  edition: savedEdition(p.edition),
   tajweed: p.tajweedMode === 'marifa' || p.tajweedMode === 'simple' ? p.tajweedMode : 'off',
   paper: PAPERS.includes(p.paper as Paper) ? (p.paper as Paper) : 'cream',
 })

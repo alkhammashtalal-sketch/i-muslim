@@ -125,6 +125,9 @@ export default defineConfig(({ mode }) => {
       // The tajweed lessons' switch (add-ons 0072-add147 §4, 0072-add148; src/lessons/tajweed-flag.ts): on unless
       // VITE_TAJWEED_LESSONS=0, and only with their data in the build.
       __TAJWEED_LESSONS__: JSON.stringify((env.VITE_TAJWEED_LESSONS ?? process.env.VITE_TAJWEED_LESSONS) !== '0' && fs.existsSync(path.resolve(here, 'public/tajweed/tuhfa.json'))),
+      // The Indo-Pak mushaf's switch (add-on 0072-add149 §1; src/quran/mushaf/indopak-flag.ts): off unless
+      // VITE_INDOPAK=1, until its 42 ayat are checked against a printed Indo-Pak mushaf.
+      __INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) === '1'),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {
