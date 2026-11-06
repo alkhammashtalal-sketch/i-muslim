@@ -286,7 +286,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     section: 'El aspecto de tu día',
     hint: 'El cielo se calcula para tu ciudad y tu hora.',
     names: { original: 'Original', khalil: 'La araña de Khalil', zaman: 'El anillo de Muhammad Zaman', maghribi: 'La araña marroquí' },
-    isDefault: 'Predeterminado',
+    isDefault: 'Por defecto',
     qiblaMark: 'Señal de la qibla',
     qiblaHint: 'Indica la dirección de la qibla desde donde estás.',
     qiblaStyles: { A: 'Cubo', B: 'Placa' },
