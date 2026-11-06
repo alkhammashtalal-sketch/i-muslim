@@ -290,7 +290,7 @@ const fr: LangStrings = {
   requestSent: 'Votre demande est arrivée, merci',
   requestLimited: 'Les demandes du jour ont atteint leur limite. Vous pourrez la demander demain.',
   requestFailed: 'La demande n’est pas arrivée. Veuillez réessayer.',
-  requestLetters: 'Écrivez le nom de la langue en lettres seulement, de 2 à 40.',
+  requestLetters: 'Écrivez le nom de la langue en lettres seulement, de 2 à 40 lettres.',
   untilThen: 'En attendant',
 }
 

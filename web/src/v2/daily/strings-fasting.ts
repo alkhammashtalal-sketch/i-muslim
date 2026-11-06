@@ -292,12 +292,12 @@ const tr: FastStrings = {
 const fr: FastStrings = {
   legend: { recommended: 'Recommandé', not: 'Pas de jeûne', single: 'Pas seul' },
   status: {
-    rec: 'le jeûner est recommandé',
+    rec: 'jeûner ce jour est recommandé',
     recSix: 'jeûner six de ses jours est recommandé',
     recMore: 'jeûner beaucoup en ce mois est recommandé',
     not: 'ce n’est pas un jour de jeûne',
     notHabit: 'ce n’est pas un jour de jeûne, sauf pour qui y rencontre son jeûne habituel',
-    single: 'le jeûner seul est déconseillé, sauf avec un jour avant ou après',
+    single: 'jeûner ce jour seul est déconseillé, sauf avec un jour avant ou après',
   },
   names: {
     mon: 'lundi',

@@ -348,7 +348,7 @@ const VERIFY_BASE: Record<BaseLang, VerifyStrings> = {
     question: 'La question posée',
     expected: 'Comportement attendu (termes du dossier)',
     appDid: 'Ce qu’a fait l’application',
-    type: { answer: 'Réponse avec le texte et sa référence', abstain: 'Excuse : aucun texte correspondant', referral: 'Renvoi à l’instance de fatwa', error: 'Erreur d’exécution' },
+    type: { answer: 'Réponse avec le texte et sa référence', abstain: 'Abstention : aucun texte correspondant', referral: 'Renvoi à l’instance de fatwa', error: 'Erreur d’exécution' },
     disputed: 'A indiqué que les savants ont plus d’un avis',
     quotes: 'Sources affichées',
     noQuotes: 'Aucune source',
