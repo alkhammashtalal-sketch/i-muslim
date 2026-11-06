@@ -7,10 +7,15 @@ import { ML } from '../quran/api'
 import { createOffline, type Kv, type Offline } from './offline'
 import { isAndroid, isNative } from './platform'
 import { installAndroidHijri } from './android/hijri'
+import { installAndroidDates } from './android/dates'
 
 // The Android app: Umm al-Qura dates with CLDR's month and era names where Android's web view writes Gregorian ones
-// (reply 0067, android/hijri.ts), before anything is drawn. The iPhone and the browser: nothing.
-if (isAndroid()) installAndroidHijri()
+// (reply 0067, android/hijri.ts), and the dates of the languages Android 10's web view has no data for, Urdu and Malay
+// (add-on 0072-add152 §5, android/dates.ts), before anything is drawn. The iPhone and the browser: nothing.
+if (isAndroid()) {
+  installAndroidHijri()
+  installAndroidDates()
+}
 
 // Library/NoCloud on iOS: kept like the app's own data, never purged by the system, never copied to iCloud (the
 // meanings and kept reads can be downloaded again). Android: the app's files folder.

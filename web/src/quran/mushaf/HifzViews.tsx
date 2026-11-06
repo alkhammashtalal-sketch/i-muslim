@@ -13,7 +13,8 @@ import { numberLocale } from '../../i18n/digits'
 // Memorisation's screens (add-on 0072-add130 §1.1, the v130 design): the bar over the page while words are hidden, the
 // four answers with each one's next date, the quiet due line, and «خطتي».
 
-const dateFmt = (d: Date, lang: string) => d.toLocaleDateString(numberLocale(lang), { day: 'numeric', month: 'long' })
+// Intl.DateTimeFormat, not toLocaleDateString: the Android app's dates for Urdu and Malay go through it (native/android/dates.ts).
+const dateFmt = (d: Date, lang: string) => new Intl.DateTimeFormat(numberLocale(lang), { day: 'numeric', month: 'long' }).format(d)
 
 export function HifzBar({ page, level, onLevel, onShowAll, onDone }: { page: number; level: HideLevel; onLevel: (l: HideLevel) => void; onShowAll: () => void; onDone: () => void }) {
   const { lang } = useI18n()

@@ -1,0 +1,105 @@
+// CLDR's dates for the languages Android 10's web view has no data for (add-on 0072-add152 §5): WebView 74 writes an
+// Urdu or Malay date with the root locale («2026 M11 6», «Fri», «18:40», «1448 جمادی الاول 26») where the iPhone and
+// the browsers write CLDR's («۶ نومبر، ۲۰۲۶», «جمعہ», «۶:۴۰ PM», «۲۶ جمادی الاول، ۱۴۴۸ ہجری»). For each of the app's
+// languages but Arabic and English: the month names of both calendars (Gregorian and Umm al-Qura), the weekday names,
+// AM and PM, and the order of each date the app writes (its option sets, below), from Node's full ICU (its CLDR version
+// is written into the file). web/src/native/android/dates.ts writes a date from them only for a language the web view
+// lacks (checked once, at start); the numbers come from the web view itself, in the language's digits.
+//   cd web && node scripts/android-date-names.mjs
+import fs from 'node:fs'
+import path from 'node:path'
+
+const WEB = path.resolve(import.meta.dirname, '..')
+const LANGS = ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+const NU = { ur: 'arabext', bn: 'beng' }
+const CALS = ['gregory', 'islamic-umalqura']
+// Every option set the app formats a date or a time with (gregorianText, hijriWritten, hijriText, hijriDisc, timeOf,
+// the day card and its corners, the calendar, the hifz plan, the review date, the verify page).
+export const SKELETONS = [
+  { weekday: 'long' },
+  { weekday: 'short' },
+  { weekday: 'narrow' },
+  { day: 'numeric', month: 'long', year: 'numeric' },
+  { day: 'numeric', month: 'short', year: 'numeric' },
+  { day: 'numeric', month: 'long' },
+  { day: 'numeric', month: 'short' },
+  { month: 'long', year: 'numeric' },
+  { weekday: 'long', day: 'numeric', month: 'long' },
+  { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
+  { hour: 'numeric', minute: '2-digit' },
+  { dateStyle: 'long' },
+]
+const KEYS = ['weekday', 'era', 'year', 'month', 'day', 'hour', 'minute', 'second', 'dateStyle', 'timeStyle']
+const skeleton = (o) => KEYS.filter((k) => o[k] !== undefined).map((k) => `${k}:${o[k]}`).join(',')
+const tag = (l, ca) => `${l}-u-ca-${ca}${NU[l] ? `-nu-${NU[l]}` : ''}`
+// A Friday, 6 November 2026 (26 Jumada I 1448), 05:04 UTC: a one-digit day and hour show whether each number is padded.
+const at = new Date(Date.UTC(2026, 10, 6, 5, 4))
+const fmt = (l, ca, o) => new Intl.DateTimeFormat(tag(l, ca), { ...o, timeZone: 'UTC' })
+
+// A day in each month of each calendar.
+const monthNum = (ca) => new Intl.DateTimeFormat(`en-u-ca-${ca}-nu-latn`, { month: 'numeric', timeZone: 'UTC' })
+const monthDays = (ca) => {
+  const days = new Map()
+  for (let t = Date.UTC(2026, 0, 1, 12); days.size < 12; t += 86_400_000) {
+    const m = Number(monthNum(ca).format(t))
+    if (!days.has(m)) days.set(m, new Date(t))
+  }
+  return days
+}
+const part = (f, d, type) => f.formatToParts(d).find((p) => p.type === type)?.value ?? ''
+
+const out = {}
+for (const l of LANGS) {
+  const months = {}
+  for (const ca of CALS) {
+    const days = monthDays(ca)
+    months[ca] = Object.fromEntries(['long', 'short'].map((s) => [s, Array.from({ length: 12 }, (_, i) => part(fmt(l, ca, { day: 'numeric', month: s, year: 'numeric' }), days.get(i + 1), 'month'))]))
+  }
+  // Sunday first (1 November 2026 is a Sunday), in each calendar: CLDR names the days apart for Umm al-Qura in some
+  // languages (Indonesian «Ahad» where the Gregorian has «Minggu»).
+  const weekday = Object.fromEntries(CALS.map((ca) => [ca, Object.fromEntries(['long', 'short', 'narrow'].map((s) => [s, Array.from({ length: 7 }, (_, i) => fmt(l, ca, { weekday: s }).format(new Date(Date.UTC(2026, 10, 1 + i, 12))))]))]))
+  const period = [part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit' }), new Date(Date.UTC(2026, 10, 6, 6)), 'dayPeriod'), part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit' }), new Date(Date.UTC(2026, 10, 6, 18)), 'dayPeriod')]
+  const era = Object.fromEntries(CALS.map((ca) => [ca, part(fmt(l, ca, { day: 'numeric', month: 'long', year: 'numeric', era: 'short' }), at, 'era')]))
+  const tpl = {}
+  for (const ca of CALS)
+    for (const o of SKELETONS) {
+      const toks = fmt(l, ca, o)
+        .formatToParts(at)
+        .map((p) => {
+          if (p.type === 'literal') return `'${p.value}`
+          if (p.type === 'day') return `d${[...p.value].length}`
+          if (p.type === 'year') return 'y'
+          if (p.type === 'month') return /^\p{Nd}+$/u.test(p.value) ? 'Mn' : o.month === 'short' ? 'Ms' : o.month === 'long' || o.dateStyle ? 'Ml' : `M?${o.month}`
+          if (p.type === 'weekday') return `W${(o.weekday ?? 'long')[0]}`
+          if (p.type === 'hour') return `h${[...p.value].length}`
+          if (p.type === 'minute') return `m${[...p.value].length}`
+          if (p.type === 'dayPeriod') return 'a'
+          if (p.type === 'era') return 'G'
+          throw new Error(`android-date-names: ${l} ${ca} ${skeleton(o)}: part ${p.type}`)
+        })
+      // A 24-hour clock has no AM/PM: its hours are written 0–23.
+      if (o.hour && !toks.includes('a')) toks.unshift('H')
+      tpl[`${ca}|${skeleton(o)}`] = toks
+    }
+  out[l] = { months, weekday, period, era, tpl }
+}
+
+const file = path.join(WEB, 'src/native/android/date-names.ts')
+fs.writeFileSync(
+  file,
+  `// Made by web/scripts/android-date-names.mjs from CLDR ${process.versions.cldr} (ICU ${process.versions.icu}, Node ${process.versions.node}): for each language
+// but Arabic and English, the month names of the Gregorian and Umm al-Qura calendars, the weekdays of each (Sunday first), AM
+// and PM, the eras, and each date the app writes as tokens: d1/d2 day (its least digits), y year, Ml/Ms/Mn month
+// long/short/number, Wl/Ws/Wn weekday, h1/h2 hour (H first: a 24-hour clock), m2 minute, a AM/PM, G era, and 'text as
+// it is.
+export type DateData = {
+  months: Record<string, { long: string[]; short: string[] }>
+  weekday: Record<string, { long: string[]; short: string[]; narrow: string[] }>
+  period: [string, string]
+  era: Record<string, string>
+  tpl: Record<string, string[]>
+}
+export const DATE_DATA: Record<string, DateData> = ${JSON.stringify(out, null, 1)}
+`,
+)
+console.log(`android-date-names: ${LANGS.length} languages × ${CALS.length} calendars × ${SKELETONS.length} dates, CLDR ${process.versions.cldr} → ${path.relative(WEB, file)}`)
