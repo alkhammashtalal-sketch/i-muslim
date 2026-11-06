@@ -272,6 +272,23 @@ const ms: SourcesStrings = {
   failed: 'Laporan tidak sampai. Semak sambungan dan cuba lagi.',
   limited: 'Laporan anda untuk hari ini sudah mencukupi, terima kasih. Anda boleh melapor lagi esok.',
   privacy: 'Kami hanya menyimpan jenis, tempat, catatan anda dan tarikh hari ini, bukan alamat peranti anda.',
+  noteCount: '{n} daripada {max}',
+  typeOther: 'Lain-lain',
+  typeTranslation: 'Terjemahan',
+  typeText: 'Teks',
+  hadithNo: 'No. {n}',
+  whereSource: 'Sumber',
+  whereLang: 'Bahasa',
+  whereHadith: 'Hadis',
+  whereAyah: 'Ayat',
+  where: 'Tempat',
+  langValue: '{l}: {v}',
+  rowTerms: 'Syarat',
+  rowVersion: 'Versi',
+  rowVia: 'Sampai kepada kami melalui',
+  rowPublished: 'Diterbitkan oleh',
+  sheetTitle: 'Tentang sumber',
+  aboutOf: 'Tentang sumber: {name}',
 }
 
 const tr: SourcesStrings = {

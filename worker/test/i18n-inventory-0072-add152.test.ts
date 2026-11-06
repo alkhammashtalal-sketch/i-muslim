@@ -61,8 +61,8 @@ describe('inventory and apply on a fixture tree', () => {
   w(
     'web/src/x/strings.ts',
     [
-      "const en = { a: 'Download ({size})', b: 'Close', c: \"It's here\", p: { other: '{n} days', one: '{n} day' } }",
-      "const ar = { a: 'نزّل ({size})', b: 'أغلق', c: 'هنا', p: { other: '{n} يوم' } }",
+      "const en = { a: 'Download ({size})', b: 'Close', c: \"It's here\", d: 'Done', p: { other: '{n} days', one: '{n} day' } }",
+      "const ar = { a: 'نزّل ({size})', b: 'أغلق', c: 'هنا', d: 'تم', p: { other: '{n} يوم' } }",
       'const machine = (o) => ({ ...en, ...o })',
       'const P = (other, one) => (one ? { one, other } : { other })',
       'const id = {',
@@ -133,15 +133,16 @@ describe('inventory and apply on a fixture tree', () => {
     set('web/src/x/strings.ts#X/a', 'ڈاؤن لوڈ') // placeholder lost: refused
     set('ios:InfoPlist.strings#K', 'نیا') // read only: skipped
     set('web/src/x/strings.ts#LBL/', "نام نیا ${'x'}")
+    set('web/src/x/strings.ts#X/d', 'ہو گیا') // a second key added to the same one-line object
     const f = path.join(root, 'ur-review.json')
     fs.writeFileSync(f, JSON.stringify(ur))
     const r = run('apply.mjs', f)
     expect(r.code).toBe(1)
-    expect(r.out).toMatch(/4 written|5 written/)
+    expect(r.out).toMatch(/6 written, 1 refused/)
     expect(r.out).toMatch(/refused web\/src\/x\/strings.ts#X\/a: placeholders differ/)
     const after = fs.readFileSync(path.join(root, 'web/src/x/strings.ts'), 'utf8')
     expect(after).toContain("b: 'بند کریں\\'s'")
-    expect(after).toMatch(/ur: machine\(\{ a: 'ڈاؤن لوڈ \(\{size\}\)', b: 'بند کریں\\'s', c: 'یہاں ہے' \}\)/)
+    expect(after).toMatch(/ur: machine\(\{ a: 'ڈاؤن لوڈ \(\{size\}\)', b: 'بند کریں\\'s', c: 'یہاں ہے', d: 'ہو گیا' \}\)/)
     expect(after).toContain("ur: `نام نیا ${'x'}`")
     // nothing else changed
     expect(after.replace(/ur: machine\(.*\),/, '').replace(/ur: `.*` \}/, '')).toBe(before.replace(/ur: machine\(.*\),/, '').replace(/ur: `.*` \}/, ''))

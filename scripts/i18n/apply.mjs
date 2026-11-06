@@ -32,22 +32,23 @@ export function serialize(value, orig, kind, file) {
   return "'" + body.replace(/'/g, "\\'") + "'"
 }
 
-/** Adds `prop: value` as the object's last property (before its closing brace at x.start), in the object's layout. */
-function insertProp(src, x, file) {
+/** Adds each `prop: value` of x.props as the object's last properties (before its closing brace at x.start), in the
+ *  object's layout: one line for a one-line object, a line each otherwise. */
+function insertProps(src, x, file) {
   const body = src.slice(x.objStart, x.start)
   let j = x.start - 1
   while (j > x.objStart && /\s/.test(src[j])) j--
   const sep = src[j] === ',' || src[j] === '{' ? '' : ','
-  const name = x.json || !/^[A-Za-z_$][\w$]*$/.test(x.prop) ? JSON.stringify(x.prop) : x.prop
   const q = (body.match(/'/g)?.length ?? 0) >= (body.match(/"/g)?.length ?? 0) ? "'" : '"'
-  const val = serialize(x.value, x.json ? '"' : q, 'string', file)
-  const multi = body.includes('\n')
-  if (!multi) return src.slice(0, j + 1) + `${sep} ${name}: ${val}` + src.slice(j + 1)
-  // the indentation of the object's last property line
+  const props = x.props.map((p) => {
+    const name = x.json || !/^[A-Za-z_$][\w$]*$/.test(p.prop) ? JSON.stringify(p.prop) : p.prop
+    return `${name}: ${serialize(p.value, x.json ? '"' : q, 'string', file)}`
+  })
+  if (!body.includes('\n')) return src.slice(0, j + 1) + `${sep} ${props.join(', ')}` + src.slice(j + 1)
   const lineStart = src.lastIndexOf('\n', j) + 1
-  if (/\/\/|\*\//.test(src.slice(lineStart, j + 1))) throw new Error(`${file}: a comment ends the object; add ${x.prop} by hand`)
+  if (/\/\/|\*\//.test(src.slice(lineStart, j + 1))) throw new Error(`${file}: a comment ends the object; add ${x.props.map((p) => p.prop).join(', ')} by hand`)
   const indent = /^[ \t]*/.exec(src.slice(lineStart))[0]
-  return src.slice(0, j + 1) + `${sep}\n${indent}${name}: ${val},` + src.slice(j + 1)
+  return src.slice(0, j + 1) + sep + props.map((p) => `\n${indent}${p},`).join('') + src.slice(j + 1)
 }
 
 export function apply(reviewed, { dry = false } = {}) {
@@ -71,7 +72,10 @@ export function apply(reviewed, { dry = false } = {}) {
       const { file, end, json, prop } = cur.insert
       const src = (edits.get(file)?.src) ?? fs.readFileSync(path.join(ROOT, file), 'utf8')
       const list = edits.get(file) ?? { src, list: [] }
-      list.list.push({ start: end - 1, end: end - 1, insert: true, objStart: cur.insert.start, prop, json, value: e.fixed_text, id: e.id })
+      // every key added to one object goes in one insertion, in the review's order
+      const same = list.list.find((x) => x.insert && x.start === end - 1)
+      if (same) same.props.push({ prop, value: e.fixed_text }), same.ids.push(e.id)
+      else list.list.push({ start: end - 1, end: end - 1, insert: true, objStart: cur.insert.start, json, props: [{ prop, value: e.fixed_text }], ids: [e.id] })
       edits.set(file, list)
       continue
     }
@@ -97,11 +101,11 @@ export function apply(reviewed, { dry = false } = {}) {
     list.sort((a, b) => b.start - a.start)
     let out = src
     for (const x of list) {
-      if (x.insert) out = insertProp(out, x, file)
+      if (x.insert) out = insertProps(out, x, file)
       else out = out.slice(0, x.start) + x.text + out.slice(x.end)
     }
     if (!dry) fs.writeFileSync(path.join(ROOT, file), out)
-    for (const x of list) done.push({ id: x.id, file })
+    for (const x of list) for (const id of x.ids ?? [x.id]) done.push({ id, file })
   }
   if (!dry && done.length) {
     // read back: every written string must now hold its new value, and nothing else of the language changed

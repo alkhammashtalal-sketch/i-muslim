@@ -163,7 +163,7 @@ const ms: NameDayStrings = {
   duaQuran: 'Doa daripada al-Quran',
   praiseQuran: 'Pujian daripada al-Quran',
   duaSunnah: 'Doa atau zikir daripada Sunnah',
-  moreTafsir: 'Baki {name} bagi ayat ini',
+  moreTafsir: 'Sambungan {name} bagi ayat ini',
   madeHeading: 'Penjelasan pendidikan yang disediakan oleh aplikasi, bukan petikan daripada ulama',
   inArabic: 'Penerangan tersedia dalam bahasa Arab',
   more: 'Lebih lanjut tentang nama ini',

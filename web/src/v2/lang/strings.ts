@@ -211,7 +211,7 @@ const ms: LangStrings = {
   searchHint: 'Taip nama bahasa anda dengan apa-apa cara yang anda tahu: {en}, «عربي» atau {code}. Salah ejaan tidak mengapa: «Inggeri» menemui bahasa Inggeris, dan «{farsi}» menemui bahasa Parsi.',
   notFoundTitle: 'Kami belum menemui «{q}» dalam bahasa kami',
   notAmong: 'Jika «{q}» tiada dalam senarai ini, mintalah.',
-  notFoundBody: 'Kami menambah sesuatu bahasa apabila ada terjemahan muktamad makna al-Quran dan hadis. Mintalah, supaya kami tahu berapa ramai yang memerlukannya.',
+  notFoundBody: 'Kami menambah sesuatu bahasa apabila ada terjemahan muktabar makna al-Quran dan hadis. Mintalah, supaya kami tahu berapa ramai yang memerlukannya.',
   request: 'Minta bahasa ini',
   requestPrivacy: 'Permintaan hanya dikira, tanpa nama, tanpa e-mel, tanpa sebarang data tentang anda.',
   requestSent: 'Permintaan anda telah sampai, terima kasih',

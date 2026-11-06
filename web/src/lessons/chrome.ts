@@ -300,7 +300,7 @@ export const CHROME: Partial<Record<Lang, Chrome>> = {
     next: 'Seterusnya',
     count: 'Langkah {n} daripada {total}',
     replay: 'Main semula pergerakan',
-    noface: 'Tanpa ciri wajah',
+    noface: 'Tanpa raut wajah',
     loading: 'Memuatkan peneman…',
     canvasAria: 'Peneman pelajaran dalam keadaan: {t}',
     doH: 'Apa yang dilakukan',
@@ -308,7 +308,7 @@ export const CHROME: Partial<Record<Lang, Chrome>> = {
     readH: 'Apa yang dibaca',
     howH: 'Dalil',
     rulingH: 'Hukumnya',
-    mapH: 'Pelajaran dan teks-teksnya',
+    mapH: 'Peta pelajaran dan teks-teksnya',
     contentNote: 'Kandungan pelajaran ini dalam bahasa Inggeris, seperti yang telah disemak, dan teks Arabnya sentiasa dipaparkan. Tajuk-tajuk di halaman ini ialah terjemahan mesin.',
   },
   tr: {

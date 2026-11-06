@@ -184,7 +184,7 @@ export const HOME: Record<Lang, HomeStrings> = {
   },
   ms: {
     askLabel: 'Tanya «Muslim»',
-    askNote: 'Menjawab daripada teks, bukan mufti',
+    askNote: 'Menjawab daripada teks, tidak memberi fatwa',
     askNow: 'Tanya sekarang',
     dayTitle: 'Ayat dan hadis hari ini',
     hadithDayTitle: 'Hadis hari ini',
