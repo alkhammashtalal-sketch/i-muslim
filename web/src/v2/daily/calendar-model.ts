@@ -9,6 +9,8 @@ export const EVENTS = calendar.events as CalEvent[]
 /** The days the coordinator decided are never marked (12 Rabi' I, 27 Rajab, 15 Sha'ban, 1 Muharram): no mark of any
  *  kind, even when a range covers them (Sha'ban's month, the white days on the 15th). */
 const NOT_MARKED = new Set((calendar.not_marked.days as { month: number; day: number }[]).map((d) => `${d.month}-${d.day}`))
+/** One of those four days (the fasting calendar, fasting-model.ts, leaves them unmarked too). */
+export const neverMarked = (h: { month: number; day: number }) => NOT_MARKED.has(`${h.month}-${h.day}`)
 
 /** Days on which fasting is recommended (the dot): not Ramadan (obligatory), and never the two Eids or Tashreeq. */
 export const FASTING = new Set(['six_shawwal', 'dhul_hijjah_ten', 'arafah', 'muharram', 'tasua', 'ashura', 'shaban', 'mon_thu', 'white_days'])

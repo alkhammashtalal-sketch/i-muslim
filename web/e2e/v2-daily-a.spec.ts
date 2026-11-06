@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 import fatwas from '../../data/fatwas.json' with { type: 'json' }
 import { TODAY } from '../src/v2/daily/strings-today'
+import { FAST } from '../src/v2/daily/strings-fasting'
 
 // The daily screens, part D items 1-4, 7, 9 (reply 0032; boards out/design-v2/daily HomeToday, PrayerTimes, Qibla,
 // Calendar, Goals, Mosques). The place is set on the device (localStorage) or by emulated geolocation; /api/mosques and
@@ -252,14 +253,21 @@ test('calendar: the Umm al-Qura month, the dot legend, a Monday shows its hadith
   await setup(page)
   await page.goto('/today/calendar?lang=ar')
   const days = page.locator('.dt-cal-day')
+  await expect(days.first()).toBeVisible()
   expect(await days.count()).toBeGreaterThanOrEqual(29)
-  await expect(page.locator('.dt-cal-legend')).toHaveText(ar.fastingLegend)
+  // The three marks of the fasting calendar (add-on 0072-add156 §2).
+  await expect(page.locator('.dt-cal-legend-item')).toHaveText([FAST.ar.legend.recommended, FAST.ar.legend.not, FAST.ar.legend.single])
   await expect(page.getByText(ar.courtLine)).toBeVisible()
   // A Monday (second column) is dotted and opens the hadith of the Monday and Thursday fast.
   const monday = page.locator('.dt-cal-grid > *').nth(7 + 1).locator('xpath=self::button')
   const firstMonday = (await monday.count()) ? monday : page.locator('.dt-cal-grid > *').nth(7 + 8)
   await expect(firstMonday.locator('.dt-cal-dot')).toHaveCount(1)
   await firstMonday.click()
+  // A marked day opens its evidence (add-on 0072-add156 §2): the Monday-Thursday hadith among its own, then closed.
+  const fast = page.locator('dialog.sheet[open]')
+  await expect(fast.locator('.dt-fast-hadith[data-reason="mon_thu"] .dt-fast-quote')).toContainText('تُعْرَضُ الأعمالُ')
+  await fast.getByRole('button', { name: /إغلاق|Close/ }).click()
+  await expect(page.locator('dialog.sheet[open]')).toHaveCount(0)
   await expect(page.locator('.dt-day-title')).toContainText(ar.events.mon_thu)
   await expect(page.locator('.dt-hadith-text')).toContainText('يتحرى صوم الإثنين والخميس')
   await expect(page.locator('.dt-grade')).toHaveText('صحيح')

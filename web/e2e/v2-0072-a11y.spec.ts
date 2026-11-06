@@ -199,12 +199,21 @@ for (const lang of ['ar', 'en'])
     test('A4: the calendar is a grid of named buttons, with the weekday and the fasting days', async ({ page }) => {
       await load(page, SCREENS.find((x) => x.name === 'calendar')!, lang)
       await expect(page.locator('[role="grid"], [role="columnheader"]')).toHaveCount(0)
-      const labels = await page.locator('.dt-cal-day').evaluateAll((els) => els.map((e) => [e.getAttribute('aria-label') ?? '', e.querySelector('.dt-cal-dot') ? 1 : 0] as const))
+      const labels = await page
+        .locator('.dt-cal-day')
+        .evaluateAll((els) => els.map((e) => [e.getAttribute('aria-label') ?? '', e.querySelector('.dt-cal-dot') ? 1 : 0, e.querySelector('.dt-cal-mark.is-not') ? 1 : 0, e.querySelector('.dt-cal-mark.is-single') ? 1 : 0] as const))
       expect(labels.length).toBeGreaterThanOrEqual(28)
       const week = lang === 'ar' ? /^(الأحد|الاثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)، / : /^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday), /
       for (const [l] of labels) expect(l).toMatch(week)
-      const fasting = lang === 'ar' ? 'أيام يُستحب صيامها' : 'Days on which fasting is recommended'
-      for (const [l, dot] of labels) expect(l.endsWith(fasting), l).toBe(dot === 1)
+      // The fasting marks' words in each day's name (add-on 0072-add156 §2): the mark's own legend word, and only there.
+      const legend = lang === 'ar' ? ['يُستحب', 'لا يُصام', 'يُكره إفراده'] : ['Recommended', 'Not fasted', 'Not alone']
+      const sep = lang === 'ar' ? '، ' : ', '
+      for (const [l, dot, not, single] of labels) {
+        const parts = l.split(sep)
+        expect(parts.includes(legend[0]), l).toBe(dot === 1)
+        expect(parts.includes(legend[1]), l).toBe(not === 1)
+        expect(parts.includes(legend[2]), l).toBe(single === 1)
+      }
       expect(labels.some(([, dot]) => dot === 1)).toBe(true)
     })
 

@@ -300,6 +300,44 @@
 .dc-occ-when {
   white-space: nowrap;
 }
+/* «غدًا الاثنين: يُستحب صيامه» (add-on 0072-add156 §2; DayCard.tsx, behind FAST_TOMORROW_CARD): one small line under the
+ * date card and its occasion, outside the painting, with the calendar's own mark; it opens the day's evidence. The
+ * sighting line under it on the Eids and the days before Ramadan. */
+.dc-fast {
+  align-self: center;
+  max-width: 400px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-top: -10px;
+  padding: 2px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font: inherit;
+  color: var(--text);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: center;
+  cursor: pointer;
+}
+.dc-fast-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.dc-fast-sighting {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.dc-fast > svg {
+  flex: none;
+  color: var(--faint);
+}
 
 /* 2 and 3. «آية اليوم» and «حديث اليوم»: plain paper in the painting's colours, a thin gold rule, the day card's
  * corners. Their height follows their text: the ayah is never clamped or scrolled (CLAUDE.md §3 rule 4). */

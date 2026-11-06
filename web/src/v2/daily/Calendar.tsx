@@ -5,11 +5,17 @@
 // stored in data/fatwas.json, with its full link (reply 0031-add14); and from fatwa 13471 one sentence only, cut as
 // written, then «الفتوى كاملة في موقع الشيخ» to its full link: its stored text has two private-use marks of the site's
 // font, and nothing of ours is written in their place (reply 0031-add16 §5).
+// The fasting calendar (add-on 0072-add156 §2, fasting-model.ts): a small gold dot «يُستحب», a grey mark «لا يُصام» and a
+// ring «يُكره إفراده» on the days, the three under the month; a tap on a marked day (or on Ramadan's first and last)
+// opens its evidence (FastingSheet.tsx) over the day's card. The marks follow the offset, as the Hijri days do.
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { totalOffset } from '../../daily/hijri'
 import { useI18n } from '../../i18n'
 import { monthAround, noon, sameDay, type CalDay, type CalEvent } from './calendar-model'
+import { fastDayLocal } from './fasting-model'
+import { FastingSheet } from './FastingSheet'
+import { FAST } from './strings-fasting'
 import { fill, gregorianText, hijriWritten, num } from './format'
 import { getHadith, hadeethEncUrl, type HadithView } from './hadith-client'
 import { contentDir } from '../lang/served'
@@ -43,6 +49,10 @@ export function Calendar() {
   const [addDay, setAddDay] = useState(false)
   const [addOccasions, setAddOccasions] = useState(false)
   const month = useMemo(() => monthAround(anchor, offset), [anchor, offset])
+  // Each day's fasting mark, with the same offset as its Hijri date.
+  const fasts = useMemo(() => new Map((month ?? []).map((d) => [d.date.getTime(), fastDayLocal(d.date, offset)] as const)), [month, offset])
+  const [fastSheet, setFastSheet] = useState<Date | null>(null)
+  const f = FAST[lang]
 
   if (!month)
     return (
@@ -118,27 +128,55 @@ export function Calendar() {
           {month.map((d) => {
             const isToday = sameDay(d.date, today)
             const isSel = sameDay(d.date, selected)
+            const fd = fasts.get(d.date.getTime()) ?? null
+            const kind = fd?.kind ?? null
+            const single = kind === 'single' || !!fd?.reasons.includes('friday')
             return (
               <button
                 key={d.date.getTime()}
                 type="button"
                 className={`dt-cal-day${isToday ? ' is-today' : ''}${isSel && !isToday ? ' is-selected' : ''}`}
-                aria-label={[weekdaysLong[d.weekday], fill(s.dayLabel, { hijri: hijriName(d), greg: gregorianText(d.date, lang, { day: 'numeric', month: 'long' }) }), d.fasting ? s.fastingLegend : '']
+                data-fast={kind ?? undefined}
+                aria-label={[
+                  weekdaysLong[d.weekday],
+                  fill(s.dayLabel, { hijri: hijriName(d), greg: gregorianText(d.date, lang, { day: 'numeric', month: 'long' }) }),
+                  kind === 'recommended' ? f.legend.recommended : kind === 'not' ? f.legend.not : '',
+                  single ? f.legend.single : '',
+                ]
                   .filter(Boolean)
                   .join(lang === 'ar' || lang === 'ur' ? '، ' : ', ')}
                 aria-pressed={isSel}
-                onClick={() => setSelected(d.date)}
+                onClick={() => {
+                  setSelected(d.date)
+                  if (fd && (fd.kind || fd.ramadan)) setFastSheet(d.date)
+                }}
               >
                 <span className="dt-cal-h">{num(d.h.day, lang)}</span>
                 <span className="dt-cal-g">{num(d.date.getDate(), lang)}</span>
-                {d.fasting && <span className="dt-cal-dot" aria-hidden="true" />}
+                {(kind || single) && (
+                  <span className="dt-cal-marks" aria-hidden="true">
+                    {kind === 'recommended' && <span className="dt-cal-dot" />}
+                    {kind === 'not' && <span className="dt-cal-mark is-not" />}
+                    {single && <span className="dt-cal-mark is-single" />}
+                  </span>
+                )}
               </button>
             )
           })}
         </div>
         <div className="dt-cal-legend">
-          <span className="dt-cal-dot is-legend" aria-hidden="true" />
-          {s.fastingLegend}
+          <span className="dt-cal-legend-item">
+            <span className="dt-cal-dot is-legend" aria-hidden="true" />
+            {f.legend.recommended}
+          </span>
+          <span className="dt-cal-legend-item">
+            <span className="dt-cal-mark is-not is-legend" aria-hidden="true" />
+            {f.legend.not}
+          </span>
+          <span className="dt-cal-legend-item">
+            <span className="dt-cal-mark is-single is-legend" aria-hidden="true" />
+            {f.legend.single}
+          </span>
         </div>
       </section>
 
@@ -175,6 +213,12 @@ export function Calendar() {
       {sel && device.day && addDay && <AddDaySheet open onClose={() => setAddDay(false)} date={sel.date} offset={offset} ability={device} />}
       {device.many && addOccasions && <AddOccasionsSheet open onClose={() => setAddOccasions(false)} offset={offset} />}
 
+      <FastingSheet
+        open={!!fastSheet}
+        onClose={() => setFastSheet(null)}
+        title={fastSheet ? (hijriWritten(shift(fastSheet), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? '') : ''}
+        day={fastSheet ? (fasts.get(fastSheet.getTime()) ?? null) : null}
+      />
       <Sheet open={why} onClose={() => setWhy(false)} title={s.whyButton}>
         <WhyNotMarked />
       </Sheet>

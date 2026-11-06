@@ -1,0 +1,248 @@
+{
+ "_about": "تقويم الصيام (الملحق 0072-add156 §2): لكل نوع من الأيام حديث من موسوعة الأحاديث النبوية (hadith.jsonl) بلفظه: الاقتباس العربي جزء حرفي من نص الحديث بتشكيله، وبلغة القارئ عنوان الموسوعة نفسه للحديث بتلك اللغة (ترجمة بشرية، ولا ترجمة آلية)، والدرجة والتخريج من حقلي الصف العربي كما هما، أو سطر الرواية المقتبسة إن كانت في الصف روايات (كما في data/reminders.json لـ10108 و5908، واقتباساتهما المعتمدة منقولة منه كما هي). يبنيه scripts/ingest/fasting-days-build.mjs، ويفحصه worker/test/fasting-days-0072.test.ts. وما لم يوجد في بياناتنا لا يظهر: «ذاك يوم وُلدت فيه» في صوم الاثنين (مسلم 1162) ليس في نسخة الموسوعة عندنا.",
+ "reasons": {
+  "mon_thu": {
+   "kind": "recommended",
+   "id": "5908",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "تُعْرَضُ الأعمالُ يومَ الاثنين والخميس، فَأُحِبُّ أَنْ يُعْرَضَ عَملي وأنا صائم",
+    "en": "Deeds are presented (to Allah) on Monday and Thursday. So, I like my deeds to be presented while I am fasting.",
+    "ur": "سوموار اور جمعرات کو (اللہ کے ہاں) اعمال پيش کیے جاتے ہيں، لہٰذا مجھے يہ پسند ہے کہ ميرا عمل (بارگاہِ الٰہی میں) پيش کیا جائے تو ميں روزے سے ہوں",
+    "id": "Amalan-amalan dipaparkan (kepada Allah) pada hari Senin dan Kamis, sehingga aku lebih suka bila amalanku diangkat saat aku sedang berpuasa.",
+    "tr": "Ameller Pazartesi ve Perşembe günü Allah'a sunulur.Ve ben amelimin oruçlu olduğum zaman arz olunmasını isterim.",
+    "fr": "Les œuvres sont présentées le lundi et le jeudi, et j’aime que mes œuvres soient présentées alors que je jeûne.",
+    "es": "Las acciones se muestran el lunes y el jueves,así que me gusta que se muestren mis acciones mientras estoy en ayuno",
+    "bn": "সোম ও বৃহস্পতিবার বান্দার আমলসমূহ উপস্থাপন করা হয়। আমি পছন্দ করি যে, আমার আমলসমূহ আমার সিয়াম অবস্থায় তুলে ধরা হোক।",
+    "hi": "सोमवार तथा बृहस्पतिवार को सारे आमाल पेश किए जाते हैं। अतः मैं पसंद करता हूँ कि मेरे कार्य इस दशा में पेश हों कि मैं रोज़े से रहूँ।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "حديث أبي هريرة الأول رواه الترمذي"
+  },
+  "white_days": {
+   "kind": "recommended",
+   "id": "10108",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلاَثاً، فَصُمْ ثَلاَثَ عَشْرَةَ، وَأرْبَعَ عَشْرَةَ، وَخَمْسَ عَشْرَةَ",
+    "en": "If you fast three days of the month, then fast the thirteenth, fourteenth and fifteenth.",
+    "ur": "اگر تم مہینے کے تین روزے رکھو، تو تیرہ، چودہ اور پندرہ تاریخ کے روزے رکھا کرو",
+    "id": "Apabila engkau puasa tiga hari setiap bulan, maka puasalah pada hari ketiga belas, keempat belas dan kelima belas.",
+    "tr": "Her (hicri) ay üç gün oruç tutarsan on üç, on dört ve on beşinde tut.",
+    "fr": "Lorsque tu jeûnes trois jours dans le mois, jeûne le treize, le quatorze et le quinze !",
+    "es": "Si ayunas tres días del mes ayuna los días trece, catorce y quince",
+    "bn": "প্রত্যেক মাসে (নফল) সাওম পালন করলে তেরো, চৌদ্দ ও পনেরো তারিখে পালন করো।",
+    "hi": "अगर तुम महीने के तीन रोज़े रखो, तो (चाँद की) तेरहवीं, चौदहवीं और पंद्रहवीं तारीख़ों को रखो।"
+   },
+   "gradeAr": "حديث أبي ذر حسن",
+   "attributionAr": "حديث أبي ذر رواه الترمذي والنسائي وأحمد"
+  },
+  "arafah": {
+   "kind": "recommended",
+   "id": "65874",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "صِيَامُ يَوْمِ عَرَفَةَ، أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ، وَالسَّنَةَ الَّتِي بَعْدَهُ"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه مسلم"
+  },
+  "dhul_hijjah_ten": {
+   "kind": "recommended",
+   "id": "6255",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "ما مِنْ أيَّامٍ العمَلُ الصَّالِحُ فيها أحبُّ إلى اللهِ مِن هذه الأيام",
+    "en": "There are no days in which righteous deeds are more beloved to Allah than on these days",
+    "ur": "ایسے کوئی دن نہیں ہیں، جن میں نیکی کے کام کرنا اللہ کے نزدیک ان دنوں میں نیکی کے کام کرنے سے زیادہ محبوب ہو",
+    "id": "Tiada hari yang amal saleh padanya lebih dicintai oleh Allah daripada hari-hari ini",
+    "tr": "Bu günlerde yapılan salih amelin Allah Teâlâ'ya daha sevimli olduğu bu on günden (Zilhicce'nin ilk on gününden) başka gün yoktur",
+    "fr": "Il n'est pas de jours où les œuvres vertueuses soient plus aimées d'Allah que ces jours-ci",
+    "es": "No hay días en los que las buenas acciones sean más queridas para Al-lah que en estos días (es decir, en los primeros diez días de \"dhul hiyyah\")",
+    "bn": "এমন কোন দিন নাই যাতে নেক আমল করা আল্লাহর নিকট এ দিনগুলো অর্থাৎ যিলহজ্জ মাসের দশ দিনের নেক আমল অপেক্ষা অধিক প্রিয় হবে।",
+    "hi": "ऐसे कोई दिन नहीं हैं, जिनमें नेकी के काम करना अल्लाह के निकट इन (दस) दिनों में नेकी के काम करने से अधिक प्रिय हों।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه البخاري وأبو داود، واللفظ له"
+  },
+  "tasua": {
+   "kind": "recommended",
+   "id": "6217",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "لَئِن بَقِيتُ إلى قابلٍ لأصومنّ التاسِع",
+    "en": "If I were to live till the next year, I would definitely fast the ninth day",
+    "ur": "اگر میں اگلے سال زندہ رہا، تو (محرم کی) نویں تاریخ کو بھی روزہ رکھوں گا۔",
+    "id": "Jika aku masih hidup hingga tahun depan sungguh aku akan puasa di hari ke-9 (Muharram).",
+    "tr": "Eğer önümüzdeki seneye (sağ) kalırsam, mutlaka dokuzuncu gününde de oruç tutacağım.",
+    "fr": "Si je reste jusqu'à l'année suivante, je jeûnerai certes le neuvième jour.",
+    "es": "Si permaneciera hasta el próximo año, ayunaría el noveno (el noveno día del mes del de Muharram)",
+    "bn": "আগামী বছর যদি আমি বেঁচে থাকি, তাহলে মুহাররম মাসের নবম তারিখে অবশ্যই রোযা রাখব।",
+    "hi": "यदि अगले साल तक जीवित रहा, तो मुहर्रम महीने की नौवीं तारीख़ को रोज़ा रखूँगा"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه مسلم"
+  },
+  "ashura": {
+   "kind": "recommended",
+   "id": "65874",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "صِيَامُ يَوْمِ عَاشُورَاءَ، أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه مسلم"
+  },
+  "six_shawwal": {
+   "kind": "recommended",
+   "id": "65523",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "من صام رمضان ثم أتبعه ستًّا من شوال كان كصيام الدهر"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه مسلم"
+  },
+  "muharram": {
+   "kind": "recommended",
+   "id": "11261",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "أفضل الصِّيام، بعد رمضان، شَهر الله المُحَّرم، وأفضل الصلاة، بعد الفَريضة، صلاة الليل",
+    "en": "The most excellent fast after Ramadan is Allah's month, Muharram, and the most excellent prayer after what is prescribed is prayer during the night",
+    "ur": "رمضان کے بعد سب سے افضل روزے اللہ کے مہینے محرم کے روزے ہیں اور فرض نمازوں کے بعد سب سے افضل رات کی نماز (تہجد) ہے۔",
+    "id": "Sebaik-baik puasa setelah puasa Ramadan adalah puasa pada bulan Allah yaitu Muharram, dan sebaik-baik salat setelah salat wajib adalah salat malam.",
+    "tr": "Ramazan'dan sonra en fazîletli oruç, Allah'ın muharrem ayı orucudur. Farz namazlardan sonra en fazîletli namaz ise, gece namazıdır.",
+    "fr": "Le meilleur jeûne après le Ramadan est celui du mois d'Allah Al-Muḥarram, et la meilleure prière après la prière prescrite est la prière nocturne.",
+    "es": "El mejor ayuno después de Ramadán es el ayuno en el mes de Al-lah Muharram y el mejor rezo después de los obligatorios es el rezo de la noche.",
+    "bn": "রমযান মাসের সিয়ামের পর সর্বোত্তম সিয়াম হচ্ছে আল্লাহর মাস মুহার্রামের সিয়াম। আর ফরয সালাতের পর সর্বোত্তম সালাত হচ্ছে রাতের (তাহাজ্জুুদের) সালাত।",
+    "hi": "रमज़ान के बाद सबसे श्रेष्ठ रोज़े अल्लाह के महीने मुहर्रम के रोज़े हैं तथा फ़र्ज़ नमाज़ों के बाद सबसे उत्तम नमाज़ रात की नमाज़ है।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه مسلم"
+  },
+  "shaban": {
+   "kind": "recommended",
+   "id": "6213",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "لم يكن النبي صلى الله عليه وسلم يصوم مِنْ شهر أكثر من شعبان",
+    "en": "The Prophet (may Allah's peace and blessings be upon him) would not fast in any month more than he did in Sha‘bān",
+    "ur": "نبی کریم ﷺ شعبان سے زیادہ اور کسی مہینے میں روزے نہیں رکھتے تھے۔",
+    "id": "Nabi -ṣallallāhu 'alaihi wa sallam- tidak puasa di suatu bulan yang lebih banyak dibanding bulan Sya'ban.",
+    "tr": "Nebî -sallallahu aleyhi ve sellem- yılın hiçbir ayında Şaban ayında tuttuğu kadar çok oruç tutmazdı.",
+    "fr": "Il n’est pas un mois où le Prophète (sur lui la paix et le salut) jeûnait plus que le mois de Shaʽbân.",
+    "es": "El Mensajero de Allah -la paz y las bendiciones de Al-lah sean con él- no ayunaba (ayuno voluntario) en ningún mes más que ayunaba en Sha'ban.",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম শাবানের চাইতে বেশি সিয়াম কোনো মাসে রাখতেন না।",
+    "hi": "अल्लाह के नबी (सल्लल्लाहु अलैहि व सल्लम) किसी महीने में शाबान से अधिक रोज़ा (उपवास) नहीं रखते थे"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "متفق عليه"
+  },
+  "eid_fitr": {
+   "kind": "not",
+   "id": "4527",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "شَهِدْتُ العِيدَ مَعَ عُمَرَ بْنِ الخَطَّابِ رَضِيَ اللَّهُ عَنْهُ، فَقَالَ: هَذَانِ يَوْمَانِ نَهَى رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ صِيَامِهِمَا: يَوْمُ فِطْرِكُمْ مِنْ صِيَامِكُمْ، وَاليَوْمُ الآخَرُ تَأْكُلُونَ فِيهِ مِنْ نُسُكِكُمْ",
+    "en": "I witnessed Eid with ‘Umar ibn al-Khattāb (may Allah be pleased with him), and he said: These are two days that the Messenger of Allah (may Allah's peace and blessings be upon him) forbade fasting: the day of breaking your fast, and the other day in which you eat from your sacrifice",
+    "ur": "میں نے عمر بن خطاب رضی اللہ عنہ کے ساتھ نماز عید ادا کی۔ انہوں نے فرمایا کہ یہ دو دن ایسے ہیں، جن میں روزہ رکھنے سے رسول اللہ ﷺ نے منع فرمایا ہے۔ ایک ( رمضان کے ) روزوں کے بعد افطار کا دن ( عید الفطرکا دن )، اور دوسرا وہ دن جس میں تم اپنی قربانی کا گوشت کھاتے ہو (یعنی عید الاضحی کا دن)۔",
+    "id": "Aku menghadiri salat hari raya bersama Umar bin Al-Khaṭṭāb -raḍiyallāhu 'anhu-, lalu ia berkata, \"Dua hari ini adalah hari yang dilarang oleh Rasulullah ﷺ untuk berpuasa padanya; hari berbuka dari puasa kalian (Idulfitri) dan hari lainnya saat kalian makan sembelihan kalian (Iduladha)",
+    "tr": "Ömer b. el-Hattab -radıyallahu anh- ile birlikte bayram namazını kıldım. O, şöyle dedi: Şu iki gün, Rasûlullah -sallallahu aleyhi ve sellem-'in oruç tutmayı yasakladığı günlerdir: Orucunuzu bitirip yemek yemeye başladığınız gün ve diğeri ise kurbanınızı yediğiniz kurban günüdür",
+    "es": "He aquí dos días que el Mensajero de Al-lah, Él le bendiga y le dé paz, exhortó a que no se ayunara en ellos: el Eid Al-Fitr (Fin del Ramadán) y el Eid Al-Adha (Fiesta del Sacrificio que marca el fin de la Peregrinación mayor).",
+    "bn": "আমি একদা ঈদে ‘উমার ইবনুল খাত্তাব রাদিয়াল্লাহু আনহুর সাথে ছিলাম, তখন তিনি বললেন, আল্লাহর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এই দুই দিনে সাওম পালন করতে নিষেধ করেছেন। (ঈদুল ফিতরের দিন) যে দিন তোমরা তোমাদের সাওম ছেড়ে দাও। আরেক দিন, যেদিন তোমরা তোমাদের কুরবানীর মাংস খাও।",
+    "hi": "मैंने उमर बिन ख़त्ताब -रज़ियल्लाहु अनहु- के साथ ईद की नमाज़ अदा की। उन्होंने फ़रमाया कि यह दो दिन ऐसे हैं, जिनमें रोज़ा रखने से अल्लाह के रसूल -सल्लल्लाहु अलैहि व सल्लम- ने मना किया है। एक (रमज़ान के) रोज़ों के बाद इफ़तार (ईद अल-फ़ित्र) का दिन, और दूसरा वह दिन, जिसमें तुम अपनी क़ुरबानी का मांस खाते हो (यानी ईद अल-अज़हा का दिन)।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "متفق عليه"
+  },
+  "eid_adha": {
+   "kind": "not",
+   "id": "4527",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "شَهِدْتُ العِيدَ مَعَ عُمَرَ بْنِ الخَطَّابِ رَضِيَ اللَّهُ عَنْهُ، فَقَالَ: هَذَانِ يَوْمَانِ نَهَى رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ صِيَامِهِمَا: يَوْمُ فِطْرِكُمْ مِنْ صِيَامِكُمْ، وَاليَوْمُ الآخَرُ تَأْكُلُونَ فِيهِ مِنْ نُسُكِكُمْ",
+    "en": "I witnessed Eid with ‘Umar ibn al-Khattāb (may Allah be pleased with him), and he said: These are two days that the Messenger of Allah (may Allah's peace and blessings be upon him) forbade fasting: the day of breaking your fast, and the other day in which you eat from your sacrifice",
+    "ur": "میں نے عمر بن خطاب رضی اللہ عنہ کے ساتھ نماز عید ادا کی۔ انہوں نے فرمایا کہ یہ دو دن ایسے ہیں، جن میں روزہ رکھنے سے رسول اللہ ﷺ نے منع فرمایا ہے۔ ایک ( رمضان کے ) روزوں کے بعد افطار کا دن ( عید الفطرکا دن )، اور دوسرا وہ دن جس میں تم اپنی قربانی کا گوشت کھاتے ہو (یعنی عید الاضحی کا دن)۔",
+    "id": "Aku menghadiri salat hari raya bersama Umar bin Al-Khaṭṭāb -raḍiyallāhu 'anhu-, lalu ia berkata, \"Dua hari ini adalah hari yang dilarang oleh Rasulullah ﷺ untuk berpuasa padanya; hari berbuka dari puasa kalian (Idulfitri) dan hari lainnya saat kalian makan sembelihan kalian (Iduladha)",
+    "tr": "Ömer b. el-Hattab -radıyallahu anh- ile birlikte bayram namazını kıldım. O, şöyle dedi: Şu iki gün, Rasûlullah -sallallahu aleyhi ve sellem-'in oruç tutmayı yasakladığı günlerdir: Orucunuzu bitirip yemek yemeye başladığınız gün ve diğeri ise kurbanınızı yediğiniz kurban günüdür",
+    "es": "He aquí dos días que el Mensajero de Al-lah, Él le bendiga y le dé paz, exhortó a que no se ayunara en ellos: el Eid Al-Fitr (Fin del Ramadán) y el Eid Al-Adha (Fiesta del Sacrificio que marca el fin de la Peregrinación mayor).",
+    "bn": "আমি একদা ঈদে ‘উমার ইবনুল খাত্তাব রাদিয়াল্লাহু আনহুর সাথে ছিলাম, তখন তিনি বললেন, আল্লাহর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এই দুই দিনে সাওম পালন করতে নিষেধ করেছেন। (ঈদুল ফিতরের দিন) যে দিন তোমরা তোমাদের সাওম ছেড়ে দাও। আরেক দিন, যেদিন তোমরা তোমাদের কুরবানীর মাংস খাও।",
+    "hi": "मैंने उमर बिन ख़त्ताब -रज़ियल्लाहु अनहु- के साथ ईद की नमाज़ अदा की। उन्होंने फ़रमाया कि यह दो दिन ऐसे हैं, जिनमें रोज़ा रखने से अल्लाह के रसूल -सल्लल्लाहु अलैहि व सल्लम- ने मना किया है। एक (रमज़ान के) रोज़ों के बाद इफ़तार (ईद अल-फ़ित्र) का दिन, और दूसरा वह दिन, जिसमें तुम अपनी क़ुरबानी का मांस खाते हो (यानी ईद अल-अज़हा का दिन)।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "متفق عليه"
+  },
+  "tashreeq": {
+   "kind": "not",
+   "id": "65519",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "أيام التشريق أيام أكل وشرب"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه مسلم"
+  },
+  "before_ramadan": {
+   "kind": "not",
+   "id": "4508",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "لَا تَقَدَّمُوا رَمَضَانَ بِصَوْمِ يَوْمٍ وَلَا يَوْمَيْنِ إِلَّا رَجُلٌ كَانَ يَصُومُ صَوْمًا فَلْيَصُمْهُ",
+    "en": "Do not precede Ramadan by fasting a day or two unless a man has a habitual fast, then let him fast it",
+    "ur": "رمضان سے ایک یا دو دن پہلے روزے نہ رکھو۔ مگر جو شخص (پہلے سے) روزے رکھ رہا ہو وہ رکھ سکتا ہے“۔",
+    "id": "Janganlah kalian mendahului Ramadan dengan berpuasa satu ataupun dua hari, kecuali seseorang yang terbiasa melakukan suatu puasa maka hendaklah ia melanjutkannya",
+    "tr": "Ramazanı bir veya iki gün önceden oruç tutarak karşılamayın. Ancak bir kimse âdeti olarak oruç tutuyorsa, o orucunu tutabilir",
+    "es": "No adelanten Ramadán ayunando uno o dos días antes, excepto que coincida con un ayuno que se acostumbre a hacer.",
+    "bn": "তোমরা কেউ রমাযানের একদিন কিংবা দু’দিন আগে হতে সাওম শুরু করবে না। তবে কেউ যদি এ সময় সিয়াম পালনে অভ্যস্ত থাকে তাহলে সে সেদিন সাওম পালন করতে পারবে”।",
+    "hi": "रमज़ान से एक या दो दिन पहले रोज़े न रखो। परन्तु जो व्यक्ति (पहले से) रोज़े रख रहा हो, वह रख सकता है।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "متفق عليه"
+  },
+  "doubt": {
+   "kind": "not",
+   "id": "65509",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "كنا عند عمار في اليوم الذي يشك فيه، فأتي بشاة، فتنحى بعض القوم، فقال عمار: من صام هذا اليوم فقد عصى أبا القاسم صلى الله عليه وسلم"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "رواه أبو داود والترمذي والنسائي وابن ماجه"
+  },
+  "friday": {
+   "kind": "single",
+   "id": "4449",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "لا يَصُومَنَّ أحدكم يوم الجمعة، إلا أن يصومَ يومًا قبله أو بعده",
+    "en": "None of you should fast on Friday, unless he fasts a day before it or a day after it",
+    "ur": "تم میں سے کوئی شخص جمعہ کے دن روزہ نہ رکھے مگر ایک دن پہلے یا اس کے ایک (دن) بعد روزہ رکھتا ہو۔",
+    "id": "Janganlah sekali-kali salah seorang dari kalian berpuasa pada hari Jumat kecuali dia berpuasa sehari ‎sebelumnya atau sesudahnya.‎",
+    "tr": "Sizden biriniz, cumadan bir gün önce veya bir gün sonra oruç tutmadıkça, sadece cuma günü oruç tutmasın.",
+    "fr": "Qu’aucun d’entre vous ne jeûne le jour du vendredi, sauf s’il jeûne un jour avant ou après.",
+    "es": "Que ninguno de vosotros ayune en el día del viernes, si no se ayuna un día antes o un día después.",
+    "bn": "তোমাদের কেউ যেন শুধু জুমআর দিন সিয়াম পালন না করে। কিন্তু তার পূর্বে অথবা পরে একদিন সাওম পালন করবে।",
+    "hi": "तुममें से कोई व्यक्ति जुमा के दिन हरगिज़ रोज़ा न रखे, मगर यह कि उससे पहले या उसके बाद भी एक दिन रख ले।"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "متفق عليه"
+  },
+  "sighting": {
+   "kind": "note",
+   "id": "65492",
+   "version": "v1.7.0",
+   "quote": {
+    "ar": "صوموا لرؤيته وأفطروا لرؤيته، فإن غبي عليكم فأكملوا عدة شعبان ثلاثين"
+   },
+   "gradeAr": "صحيح",
+   "attributionAr": "متفق عليه، واللفظ للبخاري"
+  }
+ },
+ "not_found": [
+  {
+   "what": "صوم الاثنين: «ذاك يوم وُلدت فيه» (مسلم 1162)",
+   "why": "حديث أبي قتادة في نسختنا من الموسوعة (65874، مسلم 1162) بلا هذه الجملة، ولا حديث غيره فيها؛ فالاثنين يظهر بحديث «تُعرض الأعمال» (5908) وحده."
+  }
+ ]
+}
