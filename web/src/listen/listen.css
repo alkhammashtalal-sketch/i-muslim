@@ -39,6 +39,7 @@
   padding: 0 12px 0 10px;
   border-radius: 999px;
   border: 1px solid var(--hear-line, var(--gold-line, rgba(148, 113, 44, 0.42)));
+  background: var(--hear-bg, rgba(255, 255, 255, 0.7));
   background: var(--hear-bg, color-mix(in srgb, var(--card, #fbf7ec) 70%, transparent));
   font-family: var(--font-ui, inherit);
   font-size: 0.8125rem; /* V2 rule 4: 13 px at least */
@@ -50,6 +51,7 @@
 .hear-btn.is-on .hear-in,
 :is(#lsn-wudu, #lsn-prayer) .hear-btn.is-on .hear-in {
   border-color: var(--hear-on, var(--gold, #c9a24a));
+  background: #f7f2e6;
   background: color-mix(in srgb, var(--hear-on, var(--gold, #c9a24a)) 14%, var(--card, #fbf7ec));
 }
 .hear-btn:focus-visible,

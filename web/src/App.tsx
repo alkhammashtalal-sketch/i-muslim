@@ -397,6 +397,26 @@ export default function App() {
   // The bottom bar (V2) on the home page, the library and About; a conversation keeps the composer at the bottom instead.
   // The daily screens and the hadith page are detail pages with their own back button and title (boards).
   const showNav = !inVerify && !inToday && !inHadith && !inLang && !inStarter && (view === 'about' || inLibrary || turns.length === 0)
+  // The floating bar's own height as --v2-nav-h on the shell (add-on 0072-add151 §1.2): the pages under it keep that much
+  // room and more at their end (v2-shell.css), so nothing to press at a page's end stays under the bar, also when its
+  // labels wrap at a large text size (French at 200% made it 89 px, past the fixed 104 px of room).
+  const navRef = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const nav = navRef.current
+    const shell = nav?.closest<HTMLElement>('.shell')
+    if (!nav || !shell || typeof ResizeObserver !== 'function') return
+    const set = () => {
+      const h = Math.ceil(nav.getBoundingClientRect().height)
+      if (h > 0 && shell.style.getPropertyValue('--v2-nav-h') !== `${h}px`) shell.style.setProperty('--v2-nav-h', `${h}px`)
+    }
+    set()
+    const ro = new ResizeObserver(set)
+    ro.observe(nav)
+    return () => {
+      ro.disconnect()
+      shell.style.removeProperty('--v2-nav-h')
+    }
+  }, [showNav])
 
   return (
     <I18nContext.Provider value={i18n}>
@@ -561,7 +581,7 @@ export default function App() {
             </>
           )}
           {showNav && (
-            <nav className="v2-nav" aria-label={t.navLabel}>
+            <nav className="v2-nav" aria-label={t.navLabel} ref={navRef}>
               <a href="/" aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), goTo('/'))}>
                 <IconChat />
                 {t.navAsk}

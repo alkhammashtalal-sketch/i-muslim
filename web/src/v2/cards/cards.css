@@ -1,5 +1,9 @@
-/* «اصنع كروت» (add-on 0072-add30 §1): the button under a text, and the builder sheet. */
-.cd-make {
+/* «اصنع كروت» (add-on 0072-add30 §1): the button under a text, and the builder sheet.
+ * The button and its row are written a second time for the «علّمني» lessons, as the listen button is (listen.css):
+ * their stylesheet reverts every element by an id, and the wudu lesson's two buttons were the browser's own, 33 px
+ * high (add-on 0072-add151, the audit's touch-area check). */
+.cd-make,
+:is(#lsn-wudu, #lsn-prayer) .cd-make {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -20,7 +24,8 @@
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
-.cd-make-row {
+.cd-make-row,
+:is(#lsn-wudu, #lsn-prayer) .cd-make-row {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;

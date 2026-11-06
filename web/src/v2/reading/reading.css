@@ -28,8 +28,9 @@
   background: var(--icon-btn);
   color: var(--text);
   border-radius: 999px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   flex: none;
 }
@@ -586,8 +587,9 @@
   border-radius: 999px;
   border: 0;
   padding: 0;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: var(--primary);
   color: var(--on-primary);
   cursor: pointer;
@@ -905,8 +907,9 @@
   border: 0;
   background: transparent;
   color: var(--faint);
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 .rd-star[aria-pressed='true'] {

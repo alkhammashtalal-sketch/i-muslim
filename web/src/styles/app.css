@@ -52,6 +52,7 @@ a {
 /* ---------- Layout ---------- */
 
 .shell {
+  min-height: 100vh;
   min-height: 100dvh;
   display: flex;
   justify-content: center;
@@ -65,6 +66,7 @@ a {
   position: relative;
   width: 100%;
   max-width: var(--col);
+  height: 100vh;
   height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -307,6 +309,7 @@ a {
 .badge-reviewed {
   color: var(--green);
   border-color: var(--green);
+  background: rgba(47, 107, 87, 0.08);
   background: color-mix(in srgb, var(--green) 8%, transparent);
 }
 
@@ -760,6 +763,7 @@ dialog.sheet {
   margin: auto auto 0;
   width: 100%;
   max-width: var(--col);
+  max-height: 88vh;
   max-height: 88dvh;
   background: var(--paper);
   color: var(--text);
@@ -924,7 +928,10 @@ a.list-sub {
   padding: 4px;
   gap: 2px;
 }
+/* Each choice is drawn 36 px high in its frame, and touched over 46 (V2 rule 4; add-on 0072-add151, the audit's touch
+ * area): an invisible extension into the frame above and below it, not a taller look. */
 .segmented button {
+  position: relative;
   min-height: 36px;
   min-width: 44px;
   padding: 0 14px;
@@ -935,6 +942,14 @@ a.list-sub {
   font-size: 0.8125rem;
   font-weight: 500;
   cursor: pointer;
+}
+.segmented button::after {
+  content: '';
+  position: absolute;
+  top: -5px;
+  bottom: -5px;
+  left: -1px;
+  right: -1px;
 }
 .segmented button[aria-checked='true'] {
   background: var(--azure-fill);

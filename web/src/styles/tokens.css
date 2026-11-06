@@ -88,6 +88,14 @@
 /* Text size follows the phone's setting (V2 rule 5): rem-based sizes everywhere, and these steps on top. The middle
  * one is the phone's own Text Size on the iPhone, 100%–200% (--phone-scale, src/text-size.ts; reply 0047 §3, add-on
  * 0072-add34 §ب3). */
+/* The floating glass (the bottom bar, the meanings strip, the next-prayer line) is frosted with backdrop-filter, which
+ * Android 10's WebView 74 lacks (Chrome 76): there the page showed through the bar's 12% (add-on 0072-add151 §1.2,
+ * im29). Without the blur the glass is nearly opaque instead; an engine with it is unchanged. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass: rgba(255, 255, 255, 0.97);
+  }
+}
 :root[data-font='sm'] {
   font-size: 93.75%;
 }

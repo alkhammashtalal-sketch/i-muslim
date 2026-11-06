@@ -387,6 +387,7 @@
   min-height: 28px;
   padding: 2px 10px 2px 9px;
   border-radius: 999px;
+  border: 1px solid rgba(47, 107, 87, 0.4);
   border: 1px solid color-mix(in srgb, var(--green) 40%, transparent);
   background: var(--green-bg);
   color: var(--green);
@@ -400,6 +401,7 @@
   font-size: 0.84375rem;
 }
 .grade-badge.is-weak {
+  border-color: rgba(164, 71, 45, 0.45);
   border-color: color-mix(in srgb, var(--warn) 45%, transparent);
   background: var(--warn-bg);
   color: var(--warn);

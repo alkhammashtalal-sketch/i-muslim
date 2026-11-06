@@ -110,7 +110,7 @@ function ReportForm({ loc, start }: { loc: ReportLoc | null; start: SourceReport
         <legend>{s.typeLegend}</legend>
         <div className="sr-chips">
           {KINDS.map((k) => (
-            <label key={k.kind} className="sr-chip">
+            <label key={k.kind} className={`sr-chip${kind === k.kind ? ' is-checked' : ''}`}>
               <input type="radio" name={`${id}-kind`} value={k.kind} checked={kind === k.kind} onChange={() => setKind(k.kind)} />
               <span>{s[k.key]}</span>
             </label>

@@ -27,7 +27,10 @@ body,
   min-height: 62px;
   /* «مسلم» at the start, the language button in the middle, the settings at the end (reply 0045 ب). */
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  /* The end column never narrower than its buttons: with two (a conversation's «محادثة جديدة» and the settings) at
+   * 320 px in English they ran 5 px over the language button (add-on 0072-add151). Where both sides fit, as on every
+   * first screen, the columns are equal and the language button in the middle as before. */
+  grid-template-columns: minmax(0, 1fr) auto minmax(max-content, 1fr);
   align-items: center;
 }
 .topbar.v2 > :first-child {
@@ -70,6 +73,10 @@ body,
   display: flex;
   gap: 8px;
 }
+/* A round icon button centres its icon with flex, not grid (add-on 0072-add151 §1.1): Android 10's WebView 74 lays a
+ * <button> with display: grid out with its svg at the start side, whatever place-items says (12 px off in a 44 px
+ * circle, measured on im29); every icon-only button of the app does the same (e2e/v2-0072-visual-audit.spec.ts fails
+ * on a grid button that holds an svg or an image). */
 .v2-icon-btn {
   width: 44px;
   height: 44px;
@@ -78,8 +85,9 @@ body,
   background: var(--icon-btn);
   color: var(--text);
   border-radius: 999px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   flex: none;
 }
@@ -145,8 +153,10 @@ body,
   background: var(--primary);
   color: var(--on-primary);
 }
+/* Room under each page for the floating bar: its height (--v2-nav-h, measured in App.tsx; 60 px before it is), the
+ * 22 px it floats above the edge, and 22 px more (add-on 0072-add151 §1.2). 104 px at the bar's usual height. */
 .has-v2-nav .scroll {
-  padding-bottom: 104px;
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px);
 }
 /* Narrow phones: the three labels stay whole (English «About the app» at 320 px). */
 @media (max-width: 380px) {
@@ -179,5 +189,5 @@ body,
 }
 /* The last thing on the About page (the judges' link) stays above the floating bar. */
 .has-v2-nav .verify-entry {
-  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 36px + env(safe-area-inset-bottom));
 }

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useI18n } from '../../i18n'
+import { numberLocale, useI18n } from '../../i18n'
 import { fmt, numFmt } from '../../quran/format'
 import {
   cancelAll,
@@ -33,7 +33,7 @@ import './downloads.css'
 import './display.css'
 
 const pct = (bytes: number, total: number, lang: string) =>
-  new Intl.NumberFormat(lang, { style: 'percent', maximumFractionDigits: 0 }).format(total ? Math.min(1, bytes / total) : 0)
+  new Intl.NumberFormat(lang === 'ar' ? numberLocale('ar') : lang, { style: 'percent', maximumFractionDigits: 0 }).format(total ? Math.min(1, bytes / total) : 0)
 
 /** «تنزيل» under «استمع» on a sura page (reply 0056 أ): the size, then the progress, then «منزّلة ✓». */
 export function SuraDownload({ sura }: { sura: number }) {

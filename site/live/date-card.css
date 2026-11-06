@@ -174,11 +174,13 @@
 .dc-day {
   font-family: var(--font-text);
   font-weight: 700;
+  font-size: 2.375rem;
   font-size: min(2.375rem, 44cqi);
   line-height: 1;
   color: var(--dc-ink);
 }
 .dc-month {
+  font-size: 0.8125rem;
   font-size: min(0.8125rem, 15cqi);
   max-width: 86%;
   overflow-wrap: anywhere;
@@ -188,6 +190,7 @@
   color: var(--dc-disc-ink);
 }
 .dc-year {
+  font-size: 0.8125rem;
   font-size: min(0.8125rem, 15cqi);
   font-weight: 500;
   line-height: 1;

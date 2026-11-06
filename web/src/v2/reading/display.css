@@ -111,6 +111,7 @@
 .reader-index .rd-shortcuts {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- two by two above where it is not read */
 @container (min-width: 21em) {
   .reader-index .rd-shortcuts {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -217,10 +218,10 @@
   padding: 0;
 }
 .rdd-switch::before {
-  /* 44 px to touch around the 32 px track */
+  /* 44 px to touch around the 32 px track (from its padding box: 30 + 2 × 7; it was 6, 43 in all: add-on 0072-add151) */
   content: '';
   position: absolute;
-  inset: -6px -2px;
+  inset: -7px -2px;
 }
 .rdd-switch-knob {
   position: absolute;

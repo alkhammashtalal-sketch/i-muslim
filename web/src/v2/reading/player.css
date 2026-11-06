@@ -132,8 +132,9 @@
 }
 .np-step,
 .np-main {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex: none;
   padding: 0;
   border-radius: 999px;

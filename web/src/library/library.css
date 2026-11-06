@@ -82,10 +82,12 @@
   -webkit-tap-highlight-color: transparent;
 }
 .segment.is-selected {
+  background: rgba(201, 162, 74, 0.14);
   background: color-mix(in srgb, var(--gold) 14%, transparent);
 }
 @media (hover: hover) {
   .segment:hover {
+    background: rgba(201, 162, 74, 0.08);
     background: color-mix(in srgb, var(--gold) 8%, transparent);
   }
 }

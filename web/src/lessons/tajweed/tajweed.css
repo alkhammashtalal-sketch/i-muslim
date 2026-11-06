@@ -97,6 +97,8 @@
 /* references */
 #lsn-tajweed .tj-src { margin: 4px 0 0; font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
 #lsn-tajweed .tj-src a { color: var(--azure); }
+/* a page's link is touched over 44 px, its line as it was (V2 rule 4; add-on 0072-add151) */
+#lsn-tajweed .tj-src a { position: relative; display: inline-block; padding-block: 12.5px; margin-block: -12.5px; }
 #lsn-tajweed .tj-read { margin-top: 4px; font-size: 0.8125rem; color: var(--muted); }
 
 /* the footer: the source's card and the IslamHouse books */

@@ -4,6 +4,8 @@
 /* The app's own class names (.card, .btn, .dots, .ayah, .badge…) are not the page's: inside the lesson every element
    starts from the browser's defaults, as on its review page (an id outweighs the app's classes; SVG keeps its
    presentation attributes). The page's rules below, all under #lsn-wudu, then apply as they did there. */
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- WebView 74 reads neither :where() nor revert:
+   there the lesson keeps the app's base styles under its own rules (seen on im29, add-on 0072-add151) */
 #lsn-wudu :where(*:not(svg, svg *)) { all: revert; }
 /* The prayer lesson review page (reply 0071 §4.1). Colours: the «سماء» tokens, day «ضحى» and night «سجى», exactly as in
    out/design-v2/boards (AnsAfter, AnsAfterN). Gold, turquoise and coral are ornament only, never text.
@@ -83,7 +85,7 @@
 
 /* what to say */
 #lsn-wudu .say-box { position: relative; border-radius: var(--radius-sm); background: var(--soft-box); padding: 16px 14px 14px; border: 1.5px solid var(--gold); }
-#lsn-wudu .say-box::before { content: ''; position: absolute; inset: 4px; border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); border-radius: 12px; pointer-events: none; }
+#lsn-wudu .say-box::before { content: ''; position: absolute; inset: 4px; border: 1px solid rgba(201, 162, 74, 0.45); border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); border-radius: 12px; pointer-events: none; }
 #lsn-wudu .say-box .dhikr { font-size: 1.6rem; line-height: 2.15; margin: 0; white-space: pre-line; }
 #lsn-wudu .slot { margin-top: 12px; border: 1.5px dashed var(--review); background: var(--review-bg); color: var(--review); border-radius: 12px; padding: 8px 12px; font-size: 0.875rem; font-weight: 500; display: flex; align-items: center; gap: 8px; }
 #lsn-wudu .slot svg { width: 16px; height: 16px; flex-shrink: 0; }

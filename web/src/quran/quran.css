@@ -227,10 +227,12 @@
   -webkit-tap-highlight-color: transparent;
 }
 .ayah.is-selected {
+  background: rgba(201, 162, 74, 0.16);
   background: color-mix(in srgb, var(--gold) 16%, transparent);
 }
 @media (hover: hover) {
   .ayah:hover {
+    background: rgba(201, 162, 74, 0.09);
     background: color-mix(in srgb, var(--gold) 9%, transparent);
   }
 }
@@ -376,6 +378,7 @@
 }
 /* The ayah being recited: a light gold ground and a thin frame (not colour alone), on every line it spans. */
 .ayah.is-reciting {
+  background: rgba(201, 162, 74, 0.22);
   background: color-mix(in srgb, var(--gold) 22%, transparent);
   outline: 1px solid var(--gold-line);
   outline-offset: 1px;
@@ -402,6 +405,7 @@
   white-space: nowrap;
 }
 .frame.is-reciting .frame-inner {
+  background: #f3ebd9;
   background: color-mix(in srgb, var(--gold) 14%, var(--quote-bg));
   outline: 1px solid var(--gold-line);
   outline-offset: -5px;
@@ -490,6 +494,8 @@
   justify-content: space-between;
   align-items: baseline;
   white-space: nowrap;
+  /* Without container units: the page's width less its margins, as viewport units (6.1% of 328 px at 360 wide). */
+  font-size: min(5.6vw, 34px);
   font-size: min(6.1cqi, 34px);
   line-height: 2.05;
 }
@@ -536,6 +542,7 @@
 }
 @media (hover: hover) {
   .ayw:hover {
+    background: rgba(201, 162, 74, 0.12);
     background: color-mix(in srgb, var(--gold) 12%, transparent);
   }
 }
@@ -629,4 +636,19 @@
 }
 .word-listen {
   align-self: center;
+}
+
+/* 44 px to touch (V2 rule 4; add-on 0072-add151, the audit's touch area): the translation's footnotes fold (a plain
+ * summary was 26 px) and the transliteration switch under a sura in «آيات» (a plain label was 26 px). */
+.meaning-notes > summary {
+  min-height: 44px;
+  padding-block: 9px;
+  cursor: pointer;
+}
+.reader-translit-row .switch-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
 }
