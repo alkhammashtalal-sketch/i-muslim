@@ -5,14 +5,17 @@
 //   ar        arab     ٠١٢٣٤٥٦٧٨٩
 //   ur        arabext  ۰۱۲۳۴۵۶۷۸۹  Talal's decision: CLDR's own default for ur is latn
 //   fa, ps    arabext  ۰۱۲۳۴۵۶۷۸۹  (CLDR's default; for later languages)
+//   ku (ckb)  arab     ٠١٢٣٤٥٦٧٨٩  (CLDR's default for Central Kurdish, the Kurdish of the sources)
 //   bn        beng     ০১২৩৪৫৬৭৮৯  (CLDR's default)
 //   others    CLDR's default: latn for en, id, ms, tr, fr, es and hi (CLDR keeps hi on latn, deva being its native
 //             system only), and whatever CLDR gives a later language (mr deva, my mymr …).
 // No imports: the Worker reads web/src/daily/notify-text.ts, which takes its digits from here.
 
-const NAMED: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', bn: 'beng' }
-// The script a later language is written in, where its plain code would give another (uz: Latin; the app's Uzbek is Cyrillic).
-const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans' }
+const NAMED: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', ckb: 'arab', bn: 'beng' }
+// The tag of a later language where its plain code would give another script or language (shared/langs.ts `tag`): uz is
+// Latin to CLDR, the app's Uzbek Cyrillic; ku is Kurmanji in Latin to CLDR, the app's Kurdish Central Kurdish (ckb) in
+// Arabic script; tl is fil to CLDR.
+const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans', ku: 'ckb', tl: 'fil' }
 
 /** The numbering system named in the tag for a language, or null where its CLDR default is taken as it is. */
 export const namedNumbering = (lang: string): string | null => NAMED[lang.split('-')[0].toLowerCase()] ?? null

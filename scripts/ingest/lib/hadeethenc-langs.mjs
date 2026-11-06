@@ -6,6 +6,7 @@ export const MORE = ['fa', 'ps', 'ug', 'ku', 'zh', 'ta', 'ml', 'ff', 'ja', 'vi',
 // LATER: the later interface languages of shared/langs.ts (add-on 0072-add130 §2, wave 1) whose HadeethEnc rows were not
 // fetched before (every one is in /languages, read 6 November 2026): fetched with --langs de,so,sw,ha,ru, built into
 // data/processed/hadith.jsonl with the rest, and loaded on next only with Talal's word (the deploy plan,
-// relay/w1/0072-review-queue/langs/README-w1.md).
-export const LATER = ['de', 'so', 'sw', 'ha', 'ru']
+// relay/w1/0072-review-queue/langs/README-w1.md). Wave 2 (add-on 0072-add152 §3 ب3) adds am, yo, pt and it, fetched with
+// --langs am,yo,pt,it on 6 November 2026; its other eight (tl, ta, ml, ku, th, vi, ja, az) are in MORE already.
+export const LATER = ['de', 'so', 'sw', 'ha', 'ru', 'am', 'yo', 'pt', 'it']
 export const HADEETHENC_LANGS = [...TEN, ...MORE, ...LATER]
