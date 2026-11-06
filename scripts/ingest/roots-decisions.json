@@ -1,5 +1,138 @@
 {
- "about": "Search by root (add-on 0072-add144 §2): a word whose root the Quranic Arabic Corpus and QUL give differently, settled by a printed dictionary read in the actual book: first «المعجم المفهرس لألفاظ القرآن الكريم» (محمد فؤاد عبد الباقي), then «مفردات ألفاظ القرآن» (الراغب الأصفهاني). Each entry: loc (sura:ayah:word in the Complex's Hafs text), root (as the book gives it), by (the book), edition and page, and where the copy read is. A difference not here is shown under both roots. Empty: no dictionary has been read yet (5 Nov 2026). `exclude` (add-on 0072-add148 §1): a word whose root a check against «المعجم المفهرس» found in conflict, or that a licence keeps out: { loc, why, by }; it is left out of roots.json (no root, not searchable by root). Empty: the dictionary is not on shamela.ws, the approved site, so no word has been checked yet (5 Nov 2026).",
+ "about": "Search by root (add-on 0072-add144 §2): a word whose root the Quranic Arabic Corpus and QUL give differently, settled by a printed dictionary read in the actual book: first «المعجم المفهرس لألفاظ القرآن الكريم» (محمد فؤاد عبد الباقي), then «مفردات ألفاظ القرآن» (الراغب الأصفهاني). Each entry: loc (sura:ayah:word in the Complex's Hafs text), root (as the book gives it), by (the book), edition and page, and where the copy read is. A difference not here is shown under both roots. Empty: no dictionary has been read yet (5 Nov 2026). `exclude` (add-on 0072-add148 §1, add-on 0072-add149 §2): a word whose root a check against a printed dictionary found in conflict, or that a licence keeps out; it is left out of roots.json (no root, not searchable by root). Each entry: loc, word (the Complex's word), qulRoot (QUL's root), refEntry (the entry the reference puts the word under, head word only: nothing of the book's text is copied), by (the book, its edition and its shamela.ws id), refPage (volume and printed page as shamela.ws shows it), refUrl, raghib (what «المفردات» has), why. Since «المعجم المفهرس» is not on shamela.ws, add149 §2 checks against «المفردات في غريب القرآن» (al-Raghib, shamela.ws 23636) and, where it does not settle a word, «لسان العرب» (shamela.ws 1687): the 300-word sample (relay prep-147 roots/sample-300-verified.csv, 6 Nov 2026) found two words in conflict, «أولات» and «مدين», excluded in all their places (2 and 10).",
  "decisions": [],
- "exclude": []
+ "exclude": [
+  {
+   "loc": "7:85:2",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "9:70:14",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "11:84:2",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "11:95:7",
+   "word": "لِّمَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "20:40:29",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "22:44:2",
+   "word": "مَدۡيَنَۖ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "28:22:4",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "28:23:4",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "28:45:12",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "The same name as 29:36:2 (sampled): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "29:36:2",
+   "word": "مَدۡيَنَ",
+   "qulRoot": "م د ن",
+   "refEntry": "مدن",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٣ ص ٤٠٣",
+   "refUrl": "https://shamela.ws/book/1687/6964",
+   "raghib": "مادة «مدن» في «المفردات» (shamela.ws 23636) لا تذكر «مدين»",
+   "why": "Sample word 199 (add149 §2): «لسان العرب» names «مدين» under the entry مدن but calls it a foreign name, and of its two Arabic readings prefers the one that makes the mīm extra (so not م د ن); the Quranic Arabic Corpus's page gives it no root (a proper noun); QUL gives م د ن. A conflict: not published (add148)."
+  },
+  {
+   "loc": "65:4:15",
+   "word": "وَأُوْلَٰتُ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "The same word as 65:6:13 (sampled): «لسان العرب» treats «أولات» as a plural with no singular of its own letters (its singular «ذات»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل. A conflict: not published (add148)."
+  },
+  {
+   "loc": "65:6:13",
+   "word": "أُوْلَٰتِ",
+   "qulRoot": "ا و ل",
+   "refEntry": "ألا / إلى (باب الألف اللينة)",
+   "by": "لسان العرب، ابن منظور، دار صادر، الطبعة الثالثة ١٤١٤هـ (shamela.ws 1687)",
+   "refPage": "ج ١٥ ص ٤٣٦",
+   "refUrl": "https://shamela.ws/book/1687/8043",
+   "raghib": "لا مادة لها في «المفردات» (shamela.ws 23636)",
+   "why": "Sample word 279 (add149 §2): «لسان العرب» treats «أولات» as a plural with no singular of its own letters (its singular «ذات»), under the soft-alif chapter, not under the root أ و ل; QUL gives ا و ل (the Quranic Arabic Corpus's page gives أ و ل). A conflict: not published (add148)."
+  }
+ ]
 }
