@@ -46,7 +46,8 @@ describe('room under each page for the floating bar', () => {
   it('the bar measures itself into --v2-nav-h, and the page keeps that, its 22 px float and 22 px more', () => {
     const app = read('src/App.tsx')
     expect(app).toContain("shell.style.setProperty('--v2-nav-h', `${h}px`)")
-    expect(app).toContain('<nav className="v2-nav" aria-label={t.navLabel} ref={navRef}>')
+    // (its class takes is-hidden while a page is read downwards, add-on 0072-add152 §2)
+    expect(app).toContain("<nav className={`v2-nav${barHidden ? ' is-hidden' : ''}`} aria-label={t.navLabel} ref={navRef}>")
     const css = read('src/styles/v2-shell.css')
     expect(rule(css, '.has-v2-nav .scroll')).toContain('padding-bottom: calc(var(--v2-nav-h, 60px) + 44px);')
   })
