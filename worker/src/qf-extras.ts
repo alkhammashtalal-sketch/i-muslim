@@ -318,7 +318,15 @@ async function mushafSync(env: Env, url: URL, codes: 'v1' | 'v2', fetcher: typeo
       const types: Record<string, number> = {}
       for (const x of snap.records.slice(0, 5000)) types[String(x.record_type ?? '')] = (types[String(x.record_type ?? '')] ?? 0) + 1
       const keys = [...new Set(snap.records.slice(0, 50).flatMap((x) => Object.keys(x)))].slice(0, 40)
-      return json({ ok: false, error: 'shape', pages: count, records: snap.records.length, types, keys }, 503, false)
+      // The field names of each record type's first rows (names only): the word rows come after the mushaf's and its
+      // pages' rows, so the first 50 rows alone never showed them (next, 6 Nov 2026, add-on 0072-add150 §1).
+      const byType: Record<string, string[]> = {}
+      for (const x of snap.records) {
+        const k = String(x.record_type ?? '')
+        if (!byType[k]) byType[k] = Object.keys(x).slice(0, 40)
+        if (Object.keys(byType).length >= 6) break
+      }
+      return json({ ok: false, error: 'shape', pages: count, records: snap.records.length, types, keys, byType }, 503, false)
     }
     const res = json({ sync_sequence: snap.sync_sequence ?? null, fetched: new Date().toISOString(), pages }, 200, false)
     res.headers.set('cache-control', `public, max-age=${SYNC_CACHE_S}`)
