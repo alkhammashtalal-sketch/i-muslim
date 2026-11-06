@@ -112,11 +112,15 @@ function langKeys(obj) {
   const ls = keys.filter((k) => LANGSET.has(k))
   if (ls.length !== keys.length || ls.length < 2) return null
   if (!ls.includes('ar') && !ls.includes('en') && ls.length < 3) return null
-  // `{ id: …, ar: …, en: … }` alone is ambiguous (an id field beside two texts): a map needs a third code beyond id.
-  if (ls.includes('id') && ls.length === 3 && !ls.some((k) => !['id', 'ar', 'en'].includes(k))) {
+  // `{ id: '301', ar: … }`: an `id` holding a code (digits, no spaces) is a record's id, not Indonesian
+  if (ls.includes('id')) {
     const idp = obj.properties.find((p) => propName(p.name) === 'id')
     const v = idp && ts.isPropertyAssignment(idp) ? unwrap(idp.initializer) : null
-    if (v && (ts.isStringLiteral(v) || ts.isNumericLiteral(v)) && !/\s/.test(v.text) && /\d/.test(v.text)) return null
+    if (v && (ts.isNumericLiteral(v) || (ts.isStringLiteral(v) && !/\s/.test(v.text) && /\d/.test(v.text)))) {
+      const rest = ls.filter((k) => k !== 'id')
+      if (rest.length < 2 || (!rest.includes('ar') && !rest.includes('en') && rest.length < 3)) return null
+      return null
+    }
   }
   return ls
 }

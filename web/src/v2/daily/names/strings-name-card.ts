@@ -98,7 +98,7 @@ const id: NameCardStrings = {
   evidence: 'Dalil',
   meaning: 'Makna nama ini menurut para ulama',
   salaf: 'Dari perkataan Salaf tentang nama ini',
-  heart: 'Pengaruhnya di hatimu',
+  heart: 'Pengaruhnya di hati Anda',
   dua: 'Berdoalah kepada Allah dengannya',
   tafsir: 'Tafsir ayat',
   readMore: 'Lanjutkan membaca',

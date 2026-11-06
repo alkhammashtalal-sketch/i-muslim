@@ -162,7 +162,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     moon: 'Bulan',
     night: 'Malam {date}',
     today: 'Hari ini, {date}',
-    phases: { new: 'Bulan baru', waxingCrescent: 'Sabit awal', firstQuarter: 'Kuartal pertama', waxingGibbous: 'Cembung awal', full: 'Purnama', waningGibbous: 'Cembung akhir', lastQuarter: 'Kuartal akhir', waningCrescent: 'Sabit akhir' },
+    phases: { new: 'Bulan baru', waxingCrescent: 'Sabit awal', firstQuarter: 'Kuartir pertama', waxingGibbous: 'Cembung awal', full: 'Purnama', waningGibbous: 'Cembung akhir', lastQuarter: 'Kuartir akhir', waningCrescent: 'Sabit akhir' },
     lit: '{n}% bercahaya',
     star: 'Bintang',
     starIn: 'Sebuah bintang di {c}',

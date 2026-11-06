@@ -122,7 +122,7 @@ const id: DevCalStrings = {
   opened: 'Aplikasi kalender terbuka: simpan acaranya di sana.',
   denied: 'Aplikasi belum diizinkan menambah ke kalender Anda. Anda dapat mengizinkannya kapan saja di Pengaturan ponsel, pada halaman aplikasi Muslim.',
   failed: 'Belum dapat ditambahkan. Silakan coba lagi sebentar lagi.',
-  occasionsIntro: 'Pilih momen kalender yang Anda inginkan. Masing-masing ditambahkan sebagai acara sepanjang hari untuk tiga tahun ke depan, pada tanggal Umm al-Qura seperti di halaman ini.',
+  occasionsIntro: 'Pilih momen kalender yang Anda inginkan. Masing-masing ditambahkan sebagai acara sepanjang hari untuk tiga tahun ke depan, pada tanggal Ummul Qura seperti di halaman ini.',
   nextOn: 'Berikutnya: {date}',
   willAdd: { zero: 'Belum ada yang dipilih', other: '{n} acara akan ditambahkan' },
   hint: 'Untuk menampilkan tanggal Hijriah di aplikasi Kalender: Pengaturan → App → Kalender → Kalender Alternatif → Hijriah (Umm al-Qura)',

@@ -117,14 +117,14 @@ const id: RamadanStrings = {
   todayRow: 'Hari ini',
   tableNote: 'Waktu ini hasil hitungan aplikasi untuk tempat Anda, dengan metode yang dipilih di layar waktu salat.',
   aboutSuhoor: 'Tentang akhir sahur',
-  arabicOnly: 'Fatwa dalam bahasa Arab, sebagaimana di situs Syaikh.',
+  arabicOnly: 'Fatwa dalam bahasa Arab, sebagaimana di situs Syekh.',
   lockStart: 'Tampilkan hitung mundur di Layar Terkunci',
   lockEnd: 'Hentikan hitung mundur',
   lockOn: 'Hitung mundur kini ada di Layar Terkunci.',
   lockLater: 'Bisa tampil di Layar Terkunci mulai delapan jam sebelum waktunya.',
   lockOff: 'Aktivitas Langsung dimatikan untuk aplikasi ini di Pengaturan.',
   lockError: 'Hitung mundur belum dimulai. Silakan coba lagi.',
-  noCalendar: 'Perangkat ini tidak menyediakan kalender Umm al-Qura, jadi hari-hari bulan ini tidak dapat ditampilkan.',
+  noCalendar: 'Perangkat ini tidak menyediakan kalender Ummul Qura, jadi hari-hari bulan ini tidak dapat ditampilkan.',
 }
 
 const ms: RamadanStrings = {

@@ -129,27 +129,27 @@ const id: AboutStrings = {
     listen: { name: 'Tilawah', text: 'Dengarkan surah atau ayat dengan suara para qari dari mp3quran.net, dan unduh satu surah atau seluruh Al-Qur’an untuk didengarkan tanpa koneksi.' },
     hadith: {
       name: 'Hadis',
-      text: 'Setiap hadis memiliki halamannya dari Ensiklopedia Hadis Nabi yang Diterjemahkan: teks, derajat, dan takhrijnya, penjelasan dan faedahnya, serta terjemahannya dalam bahasa Anda bila ensiklopedia telah menerjemahkannya.',
+      text: 'Setiap hadis memiliki halamannya dari Ensiklopedia Hadis Nabi Terjemahan: teks, derajat, dan takhrijnya, penjelasan dan faedahnya, serta terjemahannya dalam bahasa Anda bila ensiklopedia telah menerjemahkannya.',
     },
     day: { name: 'Kartu hari ini', text: "Di beranda: tanggal Hijriah dan Masehi beserta momen berikutnya dan hadisnya di bawahnya, ayat hari ini, dan hadis hari ini dari Shahih al-Bukhari atau Shahih Muslim. Langit kartu tanggal dan bagian atas halaman mengikuti waktu-waktu hari, sebagai hiasan saja." },
     prayer: { name: 'Salat', text: "Waktu salat untuk tempat Anda dengan metode perhitungan bawaan negara Anda, yang dapat Anda ubah, dengan tanda pada waktu terlarang untuk salat sunah saat Anda berada di dalamnya; arah kiblat dengan kompas ponsel Anda; dan masjid di dekat Anda." },
     adhkar: {
       name: 'Zikir dan tasbih',
-      text: 'Zikir pagi, petang, salat, dan lainnya sesuai teks Al-Qur’an dan Ensiklopedia Hadis Nabi yang Diterjemahkan; zikir untuk setiap keadaan; dan penghitung tasbih.',
+      text: 'Zikir pagi, petang, salat, dan lainnya sesuai teks Al-Qur’an dan Ensiklopedia Hadis Nabi Terjemahan; zikir untuk setiap keadaan; dan penghitung tasbih.',
     },
-    calendar: { name: 'Kalender', text: 'Bulan Hijriah menurut kalender Umm al-Qura, dengan hari-hari yang dianjurkan untuk berpuasa serta momen-momen beserta hadisnya.' },
+    calendar: { name: 'Kalender', text: 'Bulan Hijriah menurut kalender Ummul Qura, dengan hari-hari yang dianjurkan untuk berpuasa serta momen-momen beserta hadisnya.' },
     goals: { name: 'Targetku', text: "Target yang Anda pilih sendiri beserta hitungan harinya, dan «Salat lima waktu»: tanda untuk setiap salat dan hitungan hari Anda menunaikan kelimanya. Semuanya hanya di perangkat Anda." },
     names: { name: 'Asmaul Husna', text: "Satu nama Allah setiap hari di beranda; kartunya membuka halamannya dengan dalilnya dari Al-Qur’an atau Sunnah, dan dari sana daftar seluruh Asmaul Husna." },
     salaf: { name: "Perkataan Salaf", text: "Di beranda, hanya pada antarmuka bahasa Arab: satu perkataan singkat Salaf setiap hari, dengan lafaznya dari kitab-kitab klasik di al-Maktabah asy-Syamilah, beserta yang mengatakannya, kitab, jilid dan halamannya, serta tautan ke halaman itu. Tidak diterjemahkan, sehingga tidak tampil dalam bahasa lain." },
     books: { name: 'Kitab akidah', text: 'Al-Ushul ats-Tsalatsah, Syuruth ash-Shalah, al-Qawa’id al-Arba’, dan Kitab at-Tauhid, sesuai teks al-Maktabah asy-Syamilah, dengan tautan ke setiap halaman.' },
-    starter: { name: 'Mulai di sini', text: 'Bagi yang baru mengenal Islam: sepuluh langkah singkat, setiap langkah berisi satu pertanyaan yang jawabannya ditampilkan dari sumber yang diakui.' },
-    lessons: { name: "Pelajaran wudu dan salat", text: "Di «Mulai di sini»: «Ajari saya wudu» dan «Ajari saya salat», langkah demi langkah dengan sosok tanpa wajah, setiap langkah dengan teksnya dari Al-Qur’an atau Sunnah, rujukan dan tautannya. Dalam bahasa Arab dan Inggris." },
+    starter: { name: 'Jalur awal', text: 'Bagi yang baru mengenal Islam: sepuluh langkah singkat, setiap langkah berisi satu pertanyaan yang jawabannya ditampilkan dari sumber yang diakui.' },
+    lessons: { name: "Pelajaran wudu dan salat", text: "Di «Jalur awal»: «Ajari saya wudu» dan «Ajari saya salat», langkah demi langkah dengan sosok tanpa wajah, setiap langkah dengan teksnya dari Al-Qur’an atau Sunnah, rujukan dan tautannya. Dalam bahasa Arab dan Inggris." },
     app: {
       name: 'Di aplikasi ponsel',
       text: 'Widget layar utama: salat berikutnya, waktu salat hari ini, tanggal, ayat hari ini, hadis hari ini, tasbih, dan zikir. Pengingat pada waktu setiap salat yang Anda pilih. Teks Al-Qur’an, Tafsir al-Muyassar, dan zikir ada di dalam aplikasi, untuk dibaca tanpa koneksi.',
     },
   },
-  mukhtasarNotHere: 'Al-Mukhtasar tidak tersedia dalam bahasa {name}.',
+  mukhtasarNotHere: 'Al-Mukhtashar tidak tersedia dalam bahasa {name}.',
 }
 
 const ms: AboutStrings = {
