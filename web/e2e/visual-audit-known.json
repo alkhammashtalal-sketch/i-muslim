@@ -1,0 +1,117 @@
+[
+ {
+  "kind": "small",
+  "has": "button.dt-cal-day",
+  "why": "The month's seven columns: at 320–375 px wide a day is 35–43 px wide (52 high); 7 × 44 px does not fit with the card's margins. The approved calendar board; decision for Talal in the report."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "«الإصدار ",
+  "why": "A version number (the app's, the encyclopedia's): an identifier written as the store and the source write it."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "CC BY-SA",
+  "why": "A licence's name and version, as its owner writes it."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "three.js",
+  "why": "A component's name and version, as its owner writes it."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "span.hd-ref",
+  "why": "The hadith's takhrij as the encyclopedia writes it (CLAUDE.md §3.4: source fields verbatim)."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "span.sl-source",
+  "why": "The book's volume and page as the source record writes them (decision for Talal in the report)."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "a.nd-cite",
+  "why": "A citation inside the book's own text («القواعد المثلى»), verbatim."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "span.sr-row-sub",
+  "why": "Credits on «المصادر والشكر»: licence names and years as their owners write them."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "المائدة: ",
+  "why": "The wudu lesson's reviewed source line (generated from its review page, verbatim)."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "موسوعة الأحاديث النبوية المترجمة",
+  "why": "The wudu lesson's reviewed source line: the encyclopedia's version."
+ },
+ {
+  "kind": "http 404",
+  "has": "/api/lessons/prayers",
+  "why": "The prayer lesson asks our server for the prayers after the five; the Worker has no such route yet and the lesson keeps its bundled five (lesson-prayer.tsx, prayers.js: «or null»)."
+ },
+ {
+  "kind": "press NO EFFECT tasbih",
+  "has": "tool-btn",
+  "why": "«صفّر» with the count already at zero: nothing to reset."
+ },
+ {
+  "kind": "press NO EFFECT lesson-",
+  "has": "«أعد الحركة»",
+  "why": "Replays the figure's movement on the WebGL canvas: a drawing, no change in the page (checked on the device)."
+ },
+ {
+  "kind": "press NO EFFECT lesson-",
+  "has": "«Replay the movement»",
+  "why": "As above."
+ },
+ {
+  "kind": "press NO EFFECT lesson-",
+  "has": "«حرکت دوبارہ دکھائیں»",
+  "why": "As above."
+ },
+ {
+  "kind": "press NO EFFECT times",
+  "has": "button.dt-bell",
+  "why": "A prayer's bell asks the browser for notifications; the test browser refuses them and the web keeps its line silent (Ward.tsx, PrayerTimes). On the phones the system asks: checked on im29 and the SE."
+ },
+ {
+  "kind": "press NO EFFECT ward",
+  "has": "button.rd-switch",
+  "why": "The ward reminder: the same notification permission as the bells."
+ },
+ {
+  "kind": "digits ",
+  "has": "bdi.rdd-digits",
+  "why": "The «أرقام الآيات» choice shows each digit style as a sample, in every language: the other style on purpose."
+ },
+ {
+  "kind": "digits arabic-in-ur",
+  "has": "span.ms-",
+  "why": "The Urdu strings of «المصاحف» write the prints' years and page counts in Urdu digits (۱۴۲۲ھ), as Urdu prose does, while the app's own numbers in Urdu are Latin (numberLocale): a decision for Talal in the report."
+ },
+ {
+  "kind": "digits arabic-in-ur",
+  "has": "p.small.ms-note",
+  "why": "As above."
+ },
+ {
+  "kind": "digits arabic-in-ur",
+  "has": "span.sr-row-sub",
+  "why": "As above, on «المصادر والشكر»."
+ },
+ {
+  "kind": "small 38×36",
+  "has": "«بڑا»",
+  "why": "Urdu at 320 px: the three text sizes share the row and «بڑا» is its word wide (38 px drawn, 40×46 touched with its extension); wider would change the approved row. Measured, left."
+ },
+ {
+  "kind": "digits arabic-in-ur",
+  "has": "span.rdd-mushaf-sub",
+  "why": "The Complex's font version as its data writes it (an identifier), inside the Urdu line: with decision 4 for Talal."
+ }
+]
