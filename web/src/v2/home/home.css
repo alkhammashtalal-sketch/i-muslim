@@ -574,14 +574,21 @@
 .dc-foot {
   justify-content: space-between;
   align-items: flex-start;
-  flex-wrap: nowrap;
+  /* One line where both fit, as drawn; at 320 px with large text in English the listen button ran 20 px under
+   * «Tafsir», so then «التفسير» goes under it, still at the end (add-on 0072-add151). */
+  flex-wrap: wrap;
+  row-gap: 4px;
 }
 /* The reciter's line while it plays wraps inside the listen side; «التفسير» keeps its place. */
 .dc-foot .dc-listen {
-  flex: 1 1 auto;
+  /* from nothing, so the line breaks only when its words cannot fit beside «التفسير» (never narrower than the button) */
+  flex: 1 1 0;
+  min-width: min-content;
 }
 .dc-foot .dc-pill {
   flex: none;
+  /* the row is always dir="rtl" (DayCard.tsx), the pill may be ltr: its left end, physically */
+  margin-right: auto;
 }
 .dc-foot .hear-row {
   margin: 0;

@@ -37,3 +37,7 @@
   padding-block: 11.5px;
   margin-block: -11.5px;
 }
+/* A prayer's name on its card at 320 px with large text: «Maghrib» ran 13 px out of its column (add-on 0072-add151). */
+#lsn-prayer .pm-card .pm-name {
+  font-size: min(1.45rem, 7vw);
+}

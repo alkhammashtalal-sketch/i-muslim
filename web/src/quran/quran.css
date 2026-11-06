@@ -637,3 +637,18 @@
 .word-listen {
   align-self: center;
 }
+
+/* 44 px to touch (V2 rule 4; add-on 0072-add151, the audit's touch area): the translation's footnotes fold (a plain
+ * summary was 26 px) and the transliteration switch under a sura in «آيات» (a plain label was 26 px). */
+.meaning-notes > summary {
+  min-height: 44px;
+  padding-block: 9px;
+  cursor: pointer;
+}
+.reader-translit-row .switch-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}

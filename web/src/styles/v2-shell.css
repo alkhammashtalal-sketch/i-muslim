@@ -27,7 +27,10 @@ body,
   min-height: 62px;
   /* «مسلم» at the start, the language button in the middle, the settings at the end (reply 0045 ب). */
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  /* The end column never narrower than its buttons: with two (a conversation's «محادثة جديدة» and the settings) at
+   * 320 px in English they ran 5 px over the language button (add-on 0072-add151). Where both sides fit, as on every
+   * first screen, the columns are equal and the language button in the middle as before. */
+  grid-template-columns: minmax(0, 1fr) auto minmax(max-content, 1fr);
   align-items: center;
 }
 .topbar.v2 > :first-child {

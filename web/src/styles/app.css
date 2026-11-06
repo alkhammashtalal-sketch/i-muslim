@@ -928,7 +928,7 @@ a.list-sub {
   padding: 4px;
   gap: 2px;
 }
-/* Each choice is drawn 36 px high in its 4 px frame, and touched over 44 (V2 rule 4; add-on 0072-add151, the audit's touch
+/* Each choice is drawn 36 px high in its frame, and touched over 46 (V2 rule 4; add-on 0072-add151, the audit's touch
  * area): an invisible extension into the frame above and below it, not a taller look. */
 .segmented button {
   position: relative;
@@ -946,8 +946,8 @@ a.list-sub {
 .segmented button::after {
   content: '';
   position: absolute;
-  top: -4px;
-  bottom: -4px;
+  top: -5px;
+  bottom: -5px;
   left: -1px;
   right: -1px;
 }
