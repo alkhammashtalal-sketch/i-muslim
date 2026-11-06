@@ -226,7 +226,9 @@ describe('al-Husary\'s Muallim (QF 12) for «المعلّم»', () => {
   })
   it('the app: «المعلّم» plays him only when the server lists him, else the ayah repetition', () => {
     const reader = read('web/src/quran/mushaf/MushafReader.tsx')
-    expect(reader).toContain("if (!muallim) return setSheet('repeat')")
+    // a press before the list arrived waits for it (add150's device check), then the same rule
+    expect(reader).toContain('const m = muallim ?? (await loadQfReciters().then(muallimReciter))')
+    expect(reader).toContain("if (!m) return setSheet('repeat')")
     expect(reader).toContain('<Tool label={s.teaching} icon={<IcRepeat size={22} />} onClick={teach} />')
     expect(read('web/src/quran/recitation.ts')).toContain('muallim = good(j?.muallim) ? toReciter(j.muallim) : null')
   })
