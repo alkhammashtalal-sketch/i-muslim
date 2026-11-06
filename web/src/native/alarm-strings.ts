@@ -115,7 +115,7 @@ export const ALARM_TEXT: Record<string, AlarmText> = {
     countdownOff: 'Aktivitas Langsung untuk aplikasi ini mati di Pengaturan.',
     countdownTooFar: 'Salat berikutnya lebih dari dua belas jam lagi, jadi tampilkan hitung mundur nanti.',
     countdownError: 'Hitung mundur tidak dapat dimulai sekarang.',
-    replacesRamadan: 'Hitung mundur Ramadan sedang di Layar Kunci; hitung mundur salat akan menggantikannya jika Anda menampilkannya.',
+    replacesRamadan: 'Hitung mundur Ramadan sedang di Layar Terkunci; hitung mundur salat akan menggantikannya jika Anda menampilkannya.',
   },
   ms: {
     section: 'Penggera',
