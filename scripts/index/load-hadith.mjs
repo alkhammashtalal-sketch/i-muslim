@@ -80,6 +80,11 @@ const seq = new Map(day.map((r, i) => [r.id, i]))
 // shortest over it measured 5,393. The worker gives such a seq's day to another (worker/src/hadith.ts daySeq).
 const DAY_MAX_CHARS = 5392
 const longSeq = day.filter((r) => String(r.hadeeth ?? '').length > DAY_MAX_CHARS).map((r) => seq.get(r.id))
+// Add-on 0072-add155 §4.1 (rule 10): the day's hadiths whose shown wording is not the two Sahihs' (or that carry a
+// narration from another book), by id in worker/src/config/hadith-day-exclude.json. They keep their seq, so the other
+// days keep theirs, and the worker gives their day to another as it does for the long ones.
+const EXCLUDE_IDS = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/src/config/hadith-day-exclude.json'), 'utf8')).ids.map((x) => x.id)
+const excludeSeq = EXCLUDE_IDS.filter((id) => seq.has(id)).map((id) => seq.get(id)).sort((a, b) => a - b)
 // «تأكد من فهمك» (reply 0033 §أ2): every row's questions, by the same roots.
 const { quizzes, stats: quizStats } = buildQuizzes(rows, rootOf)
 const quizOf = (r) => quizzes.get(`${r.id}|${r.lang}`) ?? null
@@ -163,6 +168,7 @@ fs.writeFileSync(
       categories: acceptedCats,
       max_chars: DAY_MAX_CHARS,
       long_seq: longSeq,
+      exclude_seq: excludeSeq,
     },
     null,
     1,

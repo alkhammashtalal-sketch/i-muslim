@@ -29,12 +29,16 @@ export function dayList(spec: string | undefined): Set<number> {
   return out
 }
 
-/** The events of a day: by its Hijri month and day, or by its weekday (0 = Sunday). */
+/** The events of a day: by its Hijri month and day, or by its weekday (0 = Sunday). On an Eid, a Tashreeq day or in
+ *  Ramadan no voluntary fast is named (the Sharia review, add-on 0072-add155 §3.2): the 13th of Dhul-Hijjah is not
+ *  shown as a «white day», nor an Eid on a Monday as «الاثنين والخميس», with their fasting hadiths under the Eid's
+ *  «هذان يومان نهى رسول الله ﷺ عن صيامهما» or Tashreeq's «أيام أكل وشرب». */
 export function eventsOn(h: { month: number; day: number }, weekday: number): CalEvent[] {
   if (NOT_MARKED.has(`${h.month}-${h.day}`)) return []
-  return EVENTS.filter((e) =>
+  const all = EVENTS.filter((e) =>
     e.when.some((w) => (w.weekdays ? w.weekdays.includes(WEEKDAYS[weekday]) : (w.month === 'each' || w.month === h.month) && dayList(w.days).has(h.day))),
   )
+  return all.some((e) => NO_DOT.has(e.key)) ? all.filter((e) => !FASTING.has(e.key)) : all
 }
 
 export type CalDay = { date: Date; h: { day: number; month: number; year: number }; weekday: number; events: CalEvent[]; fasting: boolean }

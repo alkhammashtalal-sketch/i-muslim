@@ -4,7 +4,7 @@ import type { Lang } from '../../../shared/api'
 
 export const SUGGESTIONS: Record<Lang, string[]> = {
   ar: ['ما هو الإسلام؟', 'ما هي أركان الإسلام؟', 'ما أركان الإيمان؟', 'لماذا خلق الله الإنسان؟'],
-  en: ['What is Islam?', 'What are the pillars of Islam?', 'What are the pillars of faith?', 'Why did God create human beings?'],
+  en: ['What is Islam?', 'What are the pillars of Islam?', 'What are the pillars of faith?', 'Why did Allah create human beings?'],
   ur: ['اسلام کیا ہے؟', 'اسلام کے ارکان کیا ہیں؟', 'ایمان کے ارکان کیا ہیں؟', 'اللہ نے انسان کو کیوں پیدا کیا؟'],
   id: ['Apa itu Islam?', 'Apa saja rukun Islam?', 'Apa saja rukun iman?', 'Mengapa Allah menciptakan manusia?'],
   ms: ['Apakah itu Islam?', 'Apakah rukun Islam?', 'Apakah rukun iman?', 'Mengapa Allah mencipta manusia?'],

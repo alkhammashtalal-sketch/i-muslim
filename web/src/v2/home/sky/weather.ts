@@ -15,7 +15,9 @@
 import { cacheStorage } from '../../../storage/device'
 
 export type Weather = 'clear' | 'partly' | 'cloudy' | 'rain'
-export type WeatherNow = { state: Weather; cloud: number; precip: number; temp: number | null; at: string }
+/** `afterRain`: no rain this hour, but rain in one of the AFTER_RAIN_HOURS before it (the Sharia review, add-on
+ *  0072-add155 §2.3: the line «مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ» under the sky). */
+export type WeatherNow = { state: Weather; cloud: number; precip: number; temp: number | null; at: string; afterRain: boolean }
 type Stored = { lat: number; lng: number; fetched: number; time: string[]; cloud: number[]; precip: number[]; code: number[]; temp?: number[] }
 
 // a cache, not the person's data: outside the muslim.* keys (not copied to iCloud or the backup file), kept in
@@ -27,6 +29,8 @@ const HOUR = 3_600_000
 const BACKOFF = 15 * 60_000
 const TIMEOUT = 6_000
 const round1 = (x: number) => Math.round(x * 10) / 10
+/** How long after the rain the line stays: the three hours after the last rainy hour. */
+export const AFTER_RAIN_HOURS = 3
 
 /** The state of one hour (pure; tested). */
 export function weatherOf(cloud: number, precip: number, code: number | null = null): Weather {
@@ -63,7 +67,11 @@ export function hourOf(s: Stored | null, lat: number, lng: number, now: Date): W
   }
   if (best < 0 || bd > 3 * HOUR) return null
   const temp = s.temp?.[best]
-  return { state: weatherOf(s.cloud[best], s.precip[best], s.code[best]), cloud: s.cloud[best], precip: s.precip[best], temp: typeof temp === 'number' && Number.isFinite(temp) ? temp : null, at: s.time[best] }
+  const state = weatherOf(s.cloud[best], s.precip[best], s.code[best])
+  // rain in one of the hours just before this one (the hours are the forecast's grid, one an hour, the past day included)
+  let afterRain = false
+  for (let k = 1; state !== 'rain' && k <= AFTER_RAIN_HOURS && best - k >= 0; k++) if (weatherOf(s.cloud[best - k], s.precip[best - k], s.code[best - k]) === 'rain') afterRain = true
+  return { state, cloud: s.cloud[best], precip: s.precip[best], temp: typeof temp === 'number' && Number.isFinite(temp) ? temp : null, at: s.time[best], afterRain }
 }
 
 /** Whether a fetch is due: no copy for this city, or a copy fetched in an earlier clock hour; and no failure in the

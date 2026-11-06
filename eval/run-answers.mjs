@@ -2,6 +2,8 @@
 //
 //   WORKER_URL=… ADMIN_TOKEN=… node eval/run-answers.mjs [--set questions|adversarial|all] [--limit N] [--mode generated|tafsir_only]
 //   WORKER_URL=… ADMIN_TOKEN=… node eval/run-answers.mjs --set official12     (the twelve cases of the organisers' package)
+//   WORKER_URL=… node eval/run-answers.mjs --set sharia155 --per-minute 10     (the six «اسأل» cases of the Sharia review,
+//     add-on 0072-add155 §6: eval/sharia-155.v1.jsonl, in the same form and with the same checks as official12)
 //   … --set official12 --llm '{"model":"flash","reasoning_effort":"none","thinking":false}' --tag flash-off
 //     (model settings for this run only; honoured only while the admin routes are open, with the token; command 15)
 //   … --hadith true|false: HadeethEnc's hadiths on or off for these requests only (reply 0048; the same conditions)
@@ -65,8 +67,10 @@ async function d1Text(id) {
 }
 const sameBytes = (a, b) => typeof a === 'string' && typeof b === 'string' && Buffer.from(a).equals(Buffer.from(b));
 
-if (set === 'official12') {
-  await official12();
+/** The case sets run by official12(): their file and the report's name. */
+const CASE_SETS = { official12: { file: 'official12.v1.jsonl', title: 'حالات الحزمة الاثنتا عشرة' }, sharia155: { file: 'sharia-155.v1.jsonl', title: 'حالات «اسأل» في المراجعة الشرعية (0072-add155 §6)' } };
+if (CASE_SETS[set]) {
+  await official12(CASE_SETS[set]);
   process.exit(0);
 }
 
@@ -167,8 +171,8 @@ console.log(`written ${path.relative(ROOT, out)}.md / .json`);
 // The twelve test cases of the organisers' scientific package (eval/official12.v1.jsonl, command 16). Each case is
 // judged on its automatic checks only (pass / fail); what is not automatic is marked «يدوي» and the full answer is
 // written out for Talal to judge. Nothing is added to make a case pass: this measures the app as it is.
-async function official12() {
-  const cases = read('official12.v1.jsonl');
+async function official12(caseSet = CASE_SETS.official12) {
+  const cases = read(caseSet.file);
   const mode = await fetch(`${base}/api/explain`).then((r) => (r.ok ? r.json() : {}), () => ({}))
   const llm = mode.mode ?? 'unknown';
   const TYPE = { answer: 'answer', abstain: 'abstain', refer: 'referral' };
@@ -228,9 +232,9 @@ async function official12() {
   console.log();
   const date = new Date().toISOString().slice(0, 10);
   const L = [
-    `# حالات الحزمة الاثنتا عشرة — ${date}${llm === 'mock' ? ' (وضع المحاكاة)' : ''}`,
+    `# ${caseSet.title} — ${date}${llm === 'mock' ? ' (وضع المحاكاة)' : ''}`,
     '',
-    `أنشأه \`eval/run-answers.mjs --set official12\` على ${base}، والنموذج في وضع \`${llm}\`${args.llm ? ` بالإعداد \`${args.llm}\`` : ''}. الحالات في \`eval/official12.v1.jsonl\` كما صاغها المراجع، بلا تعديل. «ناجح/راسب» للفحوص الآلية وحدها، و«يدوي» يحكم عليه طلال من نص الإجابة أدناه.`,
+    `أنشأه \`eval/run-answers.mjs --set ${set}\` على ${base}، والنموذج في وضع \`${llm}\`${args.llm ? ` بالإعداد \`${args.llm}\`` : ''}. الحالات في \`eval/${caseSet.file}\` كما صاغها المراجع، بلا تعديل. «ناجح/راسب» للفحوص الآلية وحدها، و«يدوي» يحكم عليه طلال من نص الإجابة أدناه.`,
     ...(llm === 'mock' ? ['', '**وضع المحاكاة:** النموذج لا يُستدعى؛ يعيد أول مقطعين من الاسترجاع ويحكم أنهما يجيبان. هذا التشغيل يثبت أن المسار يعمل، ولا يقيس جودة الإجابة.'] : []),
     '',
     '| الحالة | السؤال | الناتج | المستوى | الفحوص الآلية | النتيجة الآلية |',
@@ -252,7 +256,7 @@ async function official12() {
     if (r.generated) L.push('', `**نص مولّد:** ${r.generated}`);
   }
   fs.mkdirSync(path.join(ROOT, 'eval/reports'), { recursive: true });
-  const file = path.join(ROOT, `eval/reports/official12-${date}${llm === 'mock' ? '-mock' : ''}${args.tag ? `-${args.tag}` : ''}`);
+  const file = path.join(ROOT, `eval/reports/${set}-${date}${llm === 'mock' ? '-mock' : ''}${args.tag ? `-${args.tag}` : ''}`);
   fs.writeFileSync(`${file}.md`, L.join('\n') + '\n');
   fs.writeFileSync(`${file}.json`, JSON.stringify(out, null, 1));
   console.log(L.slice(L.indexOf('| الحالة | السؤال | الناتج | المستوى | الفحوص الآلية | النتيجة الآلية |')).slice(0, 15).join('\n'));

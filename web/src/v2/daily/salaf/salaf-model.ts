@@ -46,8 +46,11 @@ export const salafOfDay = (now = Date.now()): SalafCard | null => SALAF_CARDS[sa
 /** The Riyadh date of `now` (UTC+3): the day whose saying it is, for the share image's Hijri date. */
 export const salafDay = (now = Date.now()) => new Date(now + 3 * 3600_000).toISOString().slice(0, 10)
 
-/** «قال فلان» or «يُروى عن فلان», as the review decided for each card (§1). */
-export const salafAttribution = (c: SalafCard): string => (c.attribution === 'yurwa' ? `يُروى عن ${c.sayer}` : `قال ${c.sayer}`)
+/** What follows «يُروى عن فلان» on a saying whose chain the review found broken or missing (the Sharia review, add-on
+ *  0072-add155 §4.2, Talal's words: «يُروى عن… ولا يثبت»). */
+export const NOT_ESTABLISHED = '، ولا يثبت'
+/** «قال فلان», or «يُروى عن فلان، ولا يثبت», as the review decided for each card (§1; 0072-add155 §4.2). */
+export const salafAttribution = (c: SalafCard): string => (c.attribution === 'yurwa' ? `يُروى عن ${c.sayer}${NOT_ESTABLISHED}` : `قال ${c.sayer}`)
 
 /** «ج3، ص65» from the Shamela form «ج3 - ص65»; «ص99» as it is. */
 export const salafVolPage = (c: SalafCard): string => c.vol_page.replace(/\s*-\s*/g, '، ')

@@ -1,0 +1,10 @@
+{
+ "_about": "The Sharia review (add-on 0072-add155 §2.3; Talal, 0072-add156 §1.4): the line under the sky in the hours after rain in the user’s city, «مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ», the believer’s words in HadeethEnc 65010 as our data holds it (data/processed/hadith.jsonl, lang ar): the words cut from its text with their own marks, and its grade, attribution and reference copied, not typed (scripts/sky/build-after-rain.mjs). The line opens the whole hadith (/hadith/65010).",
+ "id": "65010",
+ "version": "v1.7.0",
+ "words": "مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ",
+ "grade": "صحيح",
+ "attribution": "متفق عليه",
+ "reference": "صحيح البخاري (1/ 169) (846)، صحيح مسلم (1/ 83) (71)، البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج (2/ 484)، المفهم لما أشكل من تلخيص كتاب مسلم (1/ 260).",
+ "class": "sahih"
+}
