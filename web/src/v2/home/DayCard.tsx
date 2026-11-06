@@ -19,7 +19,8 @@ import { SkyLayers } from './SkyLayers'
 import { totalOffset } from '../../daily/hijri'
 import { IcChevron } from '../daily/icons'
 import { loadGlobalOffset, loadHijriOffset } from '../daily/store'
-import { cardHijri, occasionWhen } from './occasions'
+import { cardHijri, occasionWhen, SIGHTED } from './occasions'
+import { TODAY } from '../daily/strings-today'
 import { HOME } from './strings'
 import './home.css'
 
@@ -171,6 +172,13 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
           <span className="sr-only">. {s.occ.opens}</span>
           <IcChevron size={16} />
         </a>
+      )}
+      {/* The Sharia review (add-on 0072-add155 §3.4): a countdown to Ramadan, an Eid or Arafah is the calendar's; the
+          sighting's announcement decides, in the calendar page's own words (courtLine). */}
+      {occ && SIGHTED.has(occ.occasion.key) && (
+        <p className="dc-occ-note" data-testid="occasion-sighting">
+          {TODAY[lang].courtLine}
+        </p>
       )}
       {afterDate}
       {a && ayah && (

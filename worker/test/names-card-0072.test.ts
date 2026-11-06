@@ -62,7 +62,7 @@ describe('the sections (add-on 0072-add11 §1)', () => {
 describe('the quotes (add-on 0072-add11 §2, the rules of 0072-add4)', () => {
   it('«قال» for a connected chain, «يُروى عن» for any other', () => {
     expect(quoteAttribution(q())).toBe('قال ابن عباس')
-    expect(quoteAttribution(q({ attribution: 'yurwa' }))).toBe('يُروى عن ابن عباس')
+    expect(quoteAttribution(q({ attribution: 'yurwa' }))).toBe('يُروى عن ابن عباس، ولا يثبت')
   })
   it('the book, its author as read after «لـ», the volume and page', () => {
     expect(quoteRef(q())).toBe('ج24، ص692')

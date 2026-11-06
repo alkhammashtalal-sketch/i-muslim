@@ -300,6 +300,18 @@
 .dc-occ-when {
   white-space: nowrap;
 }
+/* Under a countdown to Ramadan, an Eid or Arafah (add-on 0072-add155 §3.4): the calendar's line on the sighting, small
+ * and quiet, in the notes' ink. */
+.dc-occ-note {
+  align-self: center;
+  max-width: 400px;
+  margin: -6px 0 0;
+  padding: 0 14px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+}
 
 /* 2 and 3. «آية اليوم» and «حديث اليوم»: plain paper in the painting's colours, a thin gold rule, the day card's
  * corners. Their height follows their text: the ayah is never clamped or scrolled (CLAUDE.md §3 rule 4). */
