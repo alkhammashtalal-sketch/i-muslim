@@ -1,4 +1,14 @@
 {
+ "az": {
+  "errRateLimited": "Bugünkü sual limitinə çatdınız. Sabah sualınızı məmnuniyyətlə qəbul edərik.",
+  "errAnswersLimited": "Bugünkü yeni cavablar bitdi; sabah sualınızı məmnuniyyətlə qəbul edərik. Tətbiqin qalan hissəsi, tez-tez verilən suallar və əvvəlki cavablarla birlikdə əlçatandır.",
+  "errBurst": "Qısa müddətdə çoxlu sual gəldi. Zəhmət olmasa, bir dəqiqədən sonra yenidən soruşun.",
+  "errMonthlyCap": "Yeni cavablar növbəti ayın əvvəlinədək dayandırılıb. Tətbiqin qalan hissəsi, tez-tez verilən suallar və əvvəlki cavablarla birlikdə əlçatandır.",
+  "errBadInput": "Sual 500 simvola qədər ola bilər; onu bir az qısalda bilərsiniz.",
+  "errServer": "Bizim tərəfimizdə xəta baş verdi. Zəhmət olmasa, yenidən cəhd edin.",
+  "referralTitle": "Bu sual səlahiyyətli qurumdan fətva tələb edir",
+  "abstainBody": "Təsdiqlənmiş mənbələrdə sualınıza uyğun mətn tapmadım və özümdən mətn yaratmıram."
+ },
  "bs": {
   "errRateLimited": "Dostigli ste današnju granicu pitanja. Rado ćemo primiti vaše pitanje sutra.",
   "errAnswersLimited": "Današnji novi odgovori su potrošeni; rado ćemo primiti vaše pitanje sutra. Ostatak aplikacije je dostupan, s čestim pitanjima i ranijim odgovorima.",
@@ -39,6 +49,16 @@
   "referralTitle": "Wannan tambaya tana buƙatar fatawa daga hukuma ƙwararriya",
   "abstainBody": "Ban sami nassi a cikin majiyoyi amintattu da ya dace da tambayarka ba, kuma ba na ƙirƙirar nassoshi daga kaina."
  },
+ "it": {
+  "errRateLimited": "Hai raggiunto il limite di domande di oggi. Saremo lieti di ricevere la tua domanda domani.",
+  "errAnswersLimited": "Le nuove risposte di oggi sono esaurite; saremo lieti di ricevere la tua domanda domani. Il resto dell’app è disponibile, con le domande frequenti e le risposte precedenti.",
+  "errBurst": "Sono arrivate molte domande in poco tempo. Per favore, chiedi di nuovo tra un minuto.",
+  "errMonthlyCap": "Le nuove risposte sono sospese fino all’inizio del mese prossimo. Il resto dell’app è disponibile, con le domande frequenti e le risposte precedenti.",
+  "errBadInput": "Una domanda può avere fino a 500 caratteri; potresti accorciarla un po’.",
+  "errServer": "Qualcosa è andato storto da parte nostra. Per favore, riprova.",
+  "referralTitle": "Questa domanda richiede una fatwa da un’autorità competente",
+  "abstainBody": "Non ho trovato nelle fonti approvate un testo che corrisponda alla tua domanda, e non creo testi di mia iniziativa."
+ },
  "ps": {
   "errRateLimited": "د نن ورځې د پوښتنو حد ته ورسېدئ. سبا به ستاسو پوښتنه په خوښۍ ومنو.",
   "errAnswersLimited": "د نن ورځې نوي ځوابونه پای ته ورسېدل؛ سبا به ستاسو پوښتنه په خوښۍ ومنو. د اپلیکېشن پاتې برخه، له تکراري پوښتنو او پخوانیو ځوابونو سره، شتون لري.",
@@ -48,6 +68,16 @@
   "errServer": "زموږ له خوا ستونزه پېښه شوه. مهرباني وکړئ بیا هڅه وکړئ.",
   "referralTitle": "دا پوښتنه د واکمن مرجع فتوا ته اړتیا لري",
   "abstainBody": "په باوري سرچینو کې مې داسې متن ونه موند چې ستاسو له پوښتنې سره سم وي، او زه له ځانه متن نه جوړوم."
+ },
+ "pt": {
+  "errRateLimited": "Você atingiu o limite de perguntas de hoje. Teremos prazer em receber a sua pergunta amanhã.",
+  "errAnswersLimited": "As novas respostas de hoje se esgotaram; teremos prazer em receber a sua pergunta amanhã. O resto do app está disponível, com as perguntas frequentes e as respostas anteriores.",
+  "errBurst": "Muitas perguntas chegaram em pouco tempo. Pergunte novamente daqui a um minuto, por favor.",
+  "errMonthlyCap": "As novas respostas estão pausadas até o início do próximo mês. O resto do app está disponível, com as perguntas frequentes e as respostas anteriores.",
+  "errBadInput": "Uma pergunta pode ter até 500 caracteres; você pode encurtá-la um pouco.",
+  "errServer": "Algo deu errado do nosso lado. Tente novamente, por favor.",
+  "referralTitle": "Esta pergunta precisa de uma fatwa de uma autoridade competente",
+  "abstainBody": "Não encontrei nas fontes aprovadas um texto que corresponda à sua pergunta, e não crio textos por conta própria."
  },
  "ru": {
   "errRateLimited": "Вы достигли дневного лимита вопросов. Будем рады вашему вопросу завтра.",
@@ -79,6 +109,16 @@
   "referralTitle": "Swali hili linahitaji fatwa kutoka mamlaka husika",
   "abstainBody": "Sikupata andiko katika vyanzo vilivyoidhinishwa linalolingana na swali lako, na mimi siundi maandiko yangu mwenyewe."
  },
+ "tl": {
+  "errRateLimited": "Naabot mo na ang limitasyon ng mga tanong ngayong araw. Ikagagalak naming tanggapin ang tanong mo bukas.",
+  "errAnswersLimited": "Naubos na ang mga bagong sagot ngayong araw; ikagagalak naming tanggapin ang tanong mo bukas. Magagamit ang iba pang bahagi ng app, kasama ang mga madalas itanong at ang mga naunang sagot.",
+  "errBurst": "Maraming tanong ang dumating sa maikling panahon. Pakisubukang magtanong muli pagkalipas ng isang minuto.",
+  "errMonthlyCap": "Nakahinto ang mga bagong sagot hanggang sa simula ng susunod na buwan. Magagamit ang iba pang bahagi ng app, kasama ang mga madalas itanong at ang mga naunang sagot.",
+  "errBadInput": "Hanggang 500 character ang isang tanong; maaari mo itong paikliin nang kaunti.",
+  "errServer": "May nangyaring mali sa panig namin. Pakisubukang muli.",
+  "referralTitle": "Kailangan ng tanong na ito ng fatwā mula sa isang kinauukulang awtoridad",
+  "abstainBody": "Wala akong natagpuang teksto sa mga aprubadong sanggunian na tumutugma sa tanong mo, at hindi ako lumilikha ng sarili kong mga teksto."
+ },
  "uz": {
   "errRateLimited": "Бугунги саволлар чегарасига етдингиз. Эртага саволингизни мамнуният билан қабул қиламиз.",
   "errAnswersLimited": "Бугунги янги жавоблар тугади; эртага саволингизни мамнуният билан қабул қиламиз. Илованинг қолган қисми, кўп бериладиган саволлар ва аввалги жавоблар билан, мавжуд.",
@@ -88,6 +128,26 @@
   "errServer": "Бизнинг томонимизда хатолик юз берди. Илтимос, қайта уриниб кўринг.",
   "referralTitle": "Бу савол ваколатли идоранинг фатвосини талаб қилади",
   "abstainBody": "Ишончли манбаларда саволингизга мос матн топмадим, ўзимдан эса матн яратмайман."
+ },
+ "vi": {
+  "errRateLimited": "Bạn đã đạt giới hạn câu hỏi của hôm nay. Chúng tôi rất vui được nhận câu hỏi của bạn vào ngày mai.",
+  "errAnswersLimited": "Các câu trả lời mới của hôm nay đã hết; chúng tôi rất vui được nhận câu hỏi của bạn vào ngày mai. Phần còn lại của ứng dụng vẫn dùng được, cùng các câu hỏi thường gặp và câu trả lời trước đây.",
+  "errBurst": "Có nhiều câu hỏi đến trong thời gian ngắn. Vui lòng hỏi lại sau một phút.",
+  "errMonthlyCap": "Các câu trả lời mới tạm dừng đến đầu tháng sau. Phần còn lại của ứng dụng vẫn dùng được, cùng các câu hỏi thường gặp và câu trả lời trước đây.",
+  "errBadInput": "Một câu hỏi có thể dài tối đa 500 ký tự; bạn có thể rút ngắn một chút.",
+  "errServer": "Đã có lỗi từ phía chúng tôi. Vui lòng thử lại.",
+  "referralTitle": "Câu hỏi này cần Fatwa từ một cơ quan có thẩm quyền",
+  "abstainBody": "Tôi không tìm thấy văn bản nào trong các nguồn được công nhận khớp với câu hỏi của bạn, và tôi không tự tạo ra văn bản."
+ },
+ "yo": {
+  "errRateLimited": "Ẹ ti de opin awọn ibeere oni. Inu wa yoo dun lati gba ibeere yin lọla.",
+  "errAnswersLimited": "Awọn idahun tuntun oni ti tan; inu wa yoo dun lati gba ibeere yin lọla. Iyoku ohun elo naa wa, pẹlu awọn ibeere ti a maa n beere ati awọn idahun iṣaaju.",
+  "errBurst": "Ọpọlọpọ ibeere de ni igba kukuru. Ẹ jọwọ ẹ tun beere lẹyin iṣẹju kan.",
+  "errMonthlyCap": "A da awọn idahun tuntun duro titi di ibẹrẹ oṣu to n bọ. Iyoku ohun elo naa wa, pẹlu awọn ibeere ti a maa n beere ati awọn idahun iṣaaju.",
+  "errBadInput": "Ibeere le to ami 500; ẹ le ge e kuru diẹ.",
+  "errServer": "Nnkan kan ṣe aṣiṣe ni ẹgbẹ wa. Ẹ jọwọ ẹ tun gbiyanju.",
+  "referralTitle": "Ibeere yii nilo fatwa lati ọdọ alaṣẹ to ni ẹtọ",
+  "abstainBody": "Emi ko ri ọrọ kan ninu awọn orisun ti a fọwọsi ti o baamu ibeere yin, emi ki i si ṣe ọrọ jade lati ọdọ ara mi."
  },
  "zh": {
   "errRateLimited": "您已达到今天的提问上限。欢迎您明天再来提问。",
