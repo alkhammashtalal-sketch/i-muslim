@@ -327,7 +327,7 @@ export const WIDGET_STRINGS: Record<Lang, WidgetStrings> = {
     tasbih: 'Tesbih',
     adhkarNow: 'Vakti geldi',
     cont: 'Devam →',
-    openApp: 'Vakitleri güncellemek için uygulamayı aç',
+    openApp: 'Vakitleri güncellemek için uygulamayı açın',
     noPlace: 'Uygulamada şehrinizi seçin',
     readAyah: 'Okumak için dokunun',
     midnight: 'Gece yarısı',

@@ -40,7 +40,7 @@
 /* Siri and Spotlight (add-on 0072-add30 §4; MuslimShortcuts.swift): the titles are the widgets' and controls' words. */
 "shortcut.next.title" = "Salat berikutnya";
 "shortcut.next.short" = "Salat berikutnya";
-"shortcut.next.description" = "Memberi tahu salat berikutnya dan waktunya dari jadwal yang tersimpan di ponselmu, tanpa membuka aplikasi.";
+"shortcut.next.description" = "Memberi tahu salat berikutnya dan waktunya dari jadwal yang tersimpan di ponsel Anda, tanpa membuka aplikasi.";
 "shortcut.next.none" = "Buka aplikasi untuk memperbarui waktu";
 "shortcut.tasbih.title" = "Buka tasbih";
 "shortcut.tasbih.short" = "Tasbih";
