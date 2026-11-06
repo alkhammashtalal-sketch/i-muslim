@@ -112,7 +112,7 @@ export const HOME: Record<Lang, HomeStrings> = {
   },
   ur: {
     askLabel: '«مسلم» سے پوچھیں',
-    askNote: 'نص سے جواب دیتا ہے، فتویٰ نہیں دیتا',
+    askNote: 'متن سے جواب دیتا ہے، فتویٰ نہیں دیتا',
     askNow: 'ابھی پوچھیں',
     dayTitle: 'آج کی آیت اور حدیث',
     hadithDayTitle: 'آج کی حدیث',

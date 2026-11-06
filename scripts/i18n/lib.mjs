@@ -35,7 +35,15 @@ export const NOT_TEXT = new Set([
 // Files keyed by language codes that are not the interface's text: the language picker's names and aliases (each
 // language's own name, its Arabic and English names), and Android's app name and identifiers («مسلم» in every
 // language by CLAUDE.md §8).
-export const NOT_TEXT_FILES = new Set(['data/lang-aliases.json', 'data/served-langs.json', 'android:strings.xml'])
+// And the copies of CLDR's own names and units that stand in for what an old Android web view lacks
+// (worker/test/android-0067.test.ts and android-webview74.test.ts hold them equal to Node's ICU): CLDR's, not ours.
+export const NOT_TEXT_FILES = new Set([
+  'data/lang-aliases.json',
+  'data/served-langs.json',
+  'android:strings.xml',
+  'web/src/native/android/hijri-names.ts',
+  'web/src/native/android/webview74-polyfills.js',
+])
 
 // Maps that hold the eight languages only, their Arabic and English being another map's (by its id): the lessons'
 // frame words (web/src/lessons/chrome.ts says so). The other map's keys absent here are the lesson's content, which
@@ -322,6 +330,7 @@ export function mapsOfFile(file, text) {
     }
     return { sf, maps, files }
   }
+  if (NOT_TEXT_FILES.has(file)) return { sf, maps: [], files }
   const visit = (n) => {
     const codes = langKeys(n)
     if (codes) {

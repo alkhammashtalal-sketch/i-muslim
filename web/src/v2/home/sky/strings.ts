@@ -129,7 +129,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
     moon: 'چاند',
     night: '{date} کی رات',
     today: 'آج، {date}',
-    phases: { new: 'نیا چاند', waxingCrescent: 'بڑھتا ہلال', firstQuarter: 'پہلی چوتھائی', waxingGibbous: 'بڑھتا محدب', full: 'پورا چاند', waningGibbous: 'گھٹتا محدب', lastQuarter: 'آخری چوتھائی', waningCrescent: 'گھٹتا ہلال' },
+    phases: { new: 'اماوس', waxingCrescent: 'بڑھتا ہلال', firstQuarter: 'پہلی چوتھائی', waxingGibbous: 'بڑھتا محدب', full: 'پورا چاند', waningGibbous: 'گھٹتا محدب', lastQuarter: 'آخری چوتھائی', waningCrescent: 'گھٹتا ہلال' },
     lit: '{n}٪ روشن',
     star: 'ستارہ',
     starIn: '{c} میں ایک ستارہ',
