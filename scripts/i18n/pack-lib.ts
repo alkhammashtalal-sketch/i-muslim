@@ -228,7 +228,9 @@ export type Problem = { table: string; key: string; kind: 'missing' | 'extra' | 
 export function checkPack(code: string, pack: Pack, tables: Iterable<TableInfo>): { problems: Problem[]; needed: number; done: number } {
   const entry = langEntry(code)
   if (!entry) throw new Error(`${code}: not in shared/langs.ts`)
-  const latinScript = entry.tag === 'zh-Hans' || ['fa', 'ps', 'ru', 'uz'].includes(code) || entry.dir === 'rtl'
+  // a language written in another script than Latin (wave 1: Han, Arabic, Cyrillic; wave 2: Ethiopic, Tamil, Malayalam,
+  // Thai, Japanese, and Central Kurdish in Arabic script)
+  const latinScript = entry.tag === 'zh-Hans' || ['fa', 'ps', 'ru', 'uz', 'am', 'ta', 'ml', 'th', 'ja'].includes(code) || entry.dir === 'rtl'
   const cats = new Intl.PluralRules(entry.tag).resolvedOptions().pluralCategories as string[]
   const problems: Problem[] = []
   const sameOnPurpose = new Set(((pack._meta as { same_as_english?: string[] } | undefined)?.same_as_english ?? []) as string[])
@@ -274,7 +276,7 @@ export function checkPack(code: string, pack: Pack, tables: Iterable<TableInfo>)
       if (text === n.en && /[A-Za-z]{3,}/.test(latinLeft(n.en)) && !sameOnPurpose.has(`${t.id}/${n.key}`)) problems.push({ table: t.id, key: n.key, kind: 'english' })
       if (latinScript && /[A-Za-z]{2,}/.test(latinLeft(text))) problems.push({ table: t.id, key: n.key, kind: 'latin', detail: latinLeft(text).match(/[A-Za-z]{2,}/g)?.slice(0, 4).join(' ') })
       // no word of two scripts (a Latin «a» typed inside a Cyrillic word looks right and reads wrong)
-      const mixed = (text.match(/[\p{L}\p{M}]+/gu) ?? []).filter((w) => /[A-Za-z]/.test(w) && /[\u0400-\u04FF\u0600-\u06FF\u4E00-\u9FFF]/u.test(w))
+      const mixed = (text.match(/[\p{L}\p{M}]+/gu) ?? []).filter((w) => /[A-Za-z]/.test(w) && /[\u0400-\u04FF\u0600-\u06FF\u4E00-\u9FFF\u1200-\u137F\u0B80-\u0BFF\u0D00-\u0D7F\u0E00-\u0E7F\u3040-\u30FF]/u.test(w))
       if (mixed.length) problems.push({ table: t.id, key: n.key, kind: 'latin', detail: `mixed: ${mixed.join(' ')}` })
     }
     // nothing English does not have (a typo would never be read)

@@ -1,5 +1,5 @@
 {
- "_about": "The Sharia review's terms (add-on 0072-add155 §5): words that can turn a belief when an interface text is translated. Each rule fires on a string whose Arabic carries the term (after the marks are set aside) and whose translation uses a word listed here for that language. The forms the approved translators use come first (QuranEnc's own translations of 112:1, 33:56, 51:56, 10:62 and 2:186 in data/processed/meanings*.jsonl, and HadeethEnc where our data has the language); see relay/w1/0072-review-queue/sharia-audit/terms/. Checked by scripts/i18n/terms-check.mjs (worker/test/terms-check-0072-add155.test.ts). A finding is for the language's reviewer to read: it names the string, the rule and the word.",
+ "_about": "The Sharia review's terms (add-on 0072-add155 §5): words that can turn a belief when an interface text is translated. Each rule fires on a string whose Arabic carries the term (after the marks are set aside) and whose translation uses a word listed here for that language. The forms the approved translators use come first (QuranEnc's own translations of 112:1, 33:56, 51:56, 10:62 and 2:186 in data/processed/meanings*.jsonl, and HadeethEnc where our data has the language); see relay/w1/0072-review-queue/sharia-audit/terms/. Checked by scripts/i18n/terms-check.mjs (worker/test/terms-check-0072-add155.test.ts). A finding is for the language's reviewer to read: it names the string, the rule and the word. Wave 2 of the later languages (am, yo, tl, ta, ml, ku, th, vi, ja, pt, it, az; langs-w2) from the same QuranEnc ayat of their reference translations (shared/langs.ts): Kurdish (Central Kurdish) writes «الله» as «خوا», as QuranEnc's Kurdish does.",
  "allah": {
   "_rule": "«الله» stays as the language's approved translators write it, never a generic or local word for a god. `accept`: the QuranEnc translator's form (and HadeethEnc's where it differs); `forbid`: what must not stand for «الله».",
   "en": {
@@ -166,6 +166,112 @@
    "forbid": [
     "\\bBog(a|u|om)?\\b"
    ]
+  },
+  "am": {
+   "accept": [
+    "አላህ"
+   ],
+   "forbid": [
+    "እግዚአብሔር"
+   ]
+  },
+  "yo": {
+   "accept": [
+    "Allāhu",
+    "Allahu",
+    "Allah",
+    "Ọlọhun"
+   ],
+   "forbid": [
+    "Ọlọ́run",
+    "\\bỌlọrun\\b",
+    "\\bOlorun\\b"
+   ]
+  },
+  "tl": {
+   "accept": [
+    "Allāh",
+    "Allah"
+   ],
+   "forbid": [
+    "\\bDiyos\\b"
+   ]
+  },
+  "ta": {
+   "accept": [
+    "அல்லாஹ்"
+   ],
+   "forbid": [
+    "கடவுள்",
+    "ஆண்டவர்"
+   ]
+  },
+  "ml": {
+   "accept": [
+    "അല്ലാഹു",
+    "അല്ലാഹ"
+   ],
+   "forbid": [
+    "ദൈവ"
+   ]
+  },
+  "ku": {
+   "accept": [
+    "خوا",
+    "اللە",
+    "الله"
+   ],
+   "forbid": [
+    "یەزدان"
+   ]
+  },
+  "th": {
+   "accept": [
+    "อัลลอฮ์"
+   ],
+   "forbid": [
+    "พระเจ้า"
+   ]
+  },
+  "vi": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bChúa\\b"
+   ]
+  },
+  "ja": {
+   "accept": [
+    "アッラー"
+   ],
+   "forbid": [
+    "(?<![精])神"
+   ]
+  },
+  "pt": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bDeus\\b"
+   ]
+  },
+  "it": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bDio\\b"
+   ]
+  },
+  "az": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bTanrı"
+   ]
   }
  },
  "salawat": {
@@ -230,6 +336,48 @@
   ],
   "bs": [
    "\\bmol(i|ite|iti) (za|se) (Vjerovjesnika|Poslanika|Muhammeda)"
+  ],
+  "am": [
+   "ለነቢዩ (መ)?ጸል"
+  ],
+  "yo": [
+   "\\bkirun fun Anọbi",
+   "\\bjọsin fun Anọbi"
+  ],
+  "tl": [
+   "\\bmanalangin (para )?(sa|kay) (Propeta|Muhammad)",
+   "\\bsambahin ang Propeta"
+  ],
+  "ta": [
+   "நபிக்காக (பிரார்த்த|தொழ)",
+   "நபியை வணங்"
+  ],
+  "ml": [
+   "നബിക്ക് വേണ്ടി (പ്രാർത്ഥി|നമസ്കരി)",
+   "നബിയെ ആരാധി"
+  ],
+  "ku": [
+   "نوێژ بۆ پێغەمبەر",
+   "پەرستنی پێغەمبەر"
+  ],
+  "th": [
+   "(ละหมาด|สวดมนต์)ให้ท่านนบี"
+  ],
+  "vi": [
+   "cầu nguyện cho (Nabi|Thiên Sứ)"
+  ],
+  "ja": [
+   "預言者(に|のために)(祈|礼拝)"
+  ],
+  "pt": [
+   "\\bor(ar|e|em|ai|amos) (pelo|ao) Profeta",
+   "\\brez(ar|e|em) (pelo|ao) Profeta"
+  ],
+  "it": [
+   "\\bpreg(are|a|ate|hiamo|hi) (per il|il) Profeta"
+  ],
+  "az": [
+   "Peyğəmbər(ə| üçün) (dua|namaz|ibadət)"
   ]
  },
  "dua": {
@@ -301,6 +449,46 @@
   ],
   "bs": [
    "\\bnamaz"
+  ],
+  "am": [
+   "ሶላት"
+  ],
+  "yo": [
+   "\\birun\\b"
+  ],
+  "tl": [
+   "\\bṣalāh\\b",
+   "\\bsalah\\b",
+   "\\bpagdarasal\\b"
+  ],
+  "ta": [
+   "தொழுகை"
+  ],
+  "ml": [
+   "നമസ്കാര",
+   "നിസ്കാര"
+  ],
+  "ku": [
+   "نوێژ"
+  ],
+  "th": [
+   "ละหมาด"
+  ],
+  "vi": [
+   "\\blễ nguyện\\b",
+   "\\bSalah\\b"
+  ],
+  "ja": [
+   "礼拝"
+  ],
+  "pt": [
+   "\\boraç(ão|ões)\\b"
+  ],
+  "it": [
+   "\\bpreghier(a|e)\\b"
+  ],
+  "az": [
+   "\\bnamaz"
   ]
  },
  "wali": {
@@ -365,6 +553,46 @@
   ],
   "bs": [
    "\\bsvet(ac|ci|aca)"
+  ],
+  "am": [
+   "ቅዱሳን",
+   "ቅዱስ"
+  ],
+  "yo": [
+   "\\beniyan mimọ\\b"
+  ],
+  "tl": [
+   "\\bsanto\\b",
+   "\\bbanal na tao\\b"
+  ],
+  "ta": [
+   "புனிதர்",
+   "மகான்"
+  ],
+  "ml": [
+   "പുണ്യവാള"
+  ],
+  "ku": [
+   "پیرۆز"
+  ],
+  "th": [
+   "นักบุญ"
+  ],
+  "vi": [
+   "\\bthánh nhân\\b"
+  ],
+  "ja": [
+   "聖人",
+   "聖者"
+  ],
+  "pt": [
+   "\\bsant(o|os|a|as)\\b"
+  ],
+  "it": [
+   "\\bsant(o|i|a|e)\\b"
+  ],
+  "az": [
+   "\\bmüqəddəs\\b"
   ]
  },
  "ibada": {
@@ -431,6 +659,43 @@
   ],
   "bs": [
    "\\bljubav"
+  ],
+  "am": [
+   "ፍቅር"
+  ],
+  "yo": [
+   "\\bifẹ\\b"
+  ],
+  "tl": [
+   "\\bpag-ibig\\b"
+  ],
+  "ta": [
+   "அன்பு"
+  ],
+  "ml": [
+   "സ്നേഹ"
+  ],
+  "ku": [
+   "خۆشەویستی"
+  ],
+  "th": [
+   "ความรัก"
+  ],
+  "vi": [
+   "\\btình yêu\\b"
+  ],
+  "ja": [
+   "愛"
+  ],
+  "pt": [
+   "\\bamor\\b"
+  ],
+  "it": [
+   "\\bamore\\b"
+  ],
+  "az": [
+   "\\bsevgi\\b",
+   "\\beşq\\b"
   ]
  },
  "attributes": {
@@ -490,6 +755,42 @@
   ],
   "bs": [
    "\\bruk(a|e) (znači|tj\\.) (moć|blagodat)"
+  ],
+  "am": [
+   "እጅ ማለት (ኃይል|ጸጋ)"
+  ],
+  "yo": [
+   "\\bọwọ (tumọ si|iyẹn ni) (agbara|oore)"
+  ],
+  "tl": [
+   "\\bkamay (ay nangangahulugang|ibig sabihin) (kapangyarihan|biyaya)"
+  ],
+  "ta": [
+   "கை என்பது (சக்தி|அருள்)"
+  ],
+  "ml": [
+   "കൈ എന്നാൽ (ശക്തി|അനുഗ്രഹം)"
+  ],
+  "ku": [
+   "دەست واتە (توانا|نیعمەت)"
+  ],
+  "th": [
+   "มือ หมายถึง (อำนาจ|ความโปรดปราน)"
+  ],
+  "vi": [
+   "\\btay (nghĩa là|tức là) (quyền năng|ân huệ)"
+  ],
+  "ja": [
+   "手(とは|は)(力|恩恵)"
+  ],
+  "pt": [
+   "\\bmão (significa|quer dizer|ou seja) (poder|graça)"
+  ],
+  "it": [
+   "\\bmano (significa|cioè) (potere|grazia)"
+  ],
+  "az": [
+   "\\bəl (deməkdir|yəni) (qüdrət|nemət)"
   ]
  }
 }

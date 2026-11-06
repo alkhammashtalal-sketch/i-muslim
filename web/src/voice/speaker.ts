@@ -29,6 +29,19 @@ const PREFERRED: Record<Lang, string[]> = {
   uz: ['uz-Cyrl-UZ', 'uz-UZ', 'uz'],
   bs: ['bs-BA', 'bs'],
   so: ['so-SO', 'so'],
+  // wave 2
+  am: ['am-ET', 'am'],
+  yo: ['yo-NG', 'yo'],
+  tl: ['fil-PH', 'tl-PH', 'fil', 'tl'],
+  ta: ['ta-IN', 'ta-LK', 'ta'],
+  ml: ['ml-IN', 'ml'],
+  ku: ['ckb-IQ', 'ckb'],
+  th: ['th-TH', 'th'],
+  vi: ['vi-VN', 'vi'],
+  ja: ['ja-JP', 'ja'],
+  pt: ['pt-BR', 'pt-PT', 'pt'],
+  it: ['it-IT', 'it'],
+  az: ['az-AZ', 'az'],
 }
 
 export const speechSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window

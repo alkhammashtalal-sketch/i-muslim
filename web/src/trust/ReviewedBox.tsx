@@ -60,7 +60,8 @@ export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string 
       </section>
     )
   if (!r) return null
-  const date = new Intl.DateTimeFormat(numberLocale(lang), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${r.reviewed_at}T12:00:00`))
+  // Gregorian named: Thai's own default is the Buddhist era (2569 for 2026)
+  const date = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${r.reviewed_at}T12:00:00`))
   return (
     <section className="explain-box" aria-label={t.reviewedTitle}>
       <p className="section-label explain-title">{t.reviewedTitle}</p>

@@ -95,7 +95,7 @@ describe('the packs (web/src/i18n/packs)', () => {
     const ALLOWED = new Set(['web/src/config/starter-path.json\u0000steps.shahada.q', 'web/src/quran/mushaf/root-strings.ts#ROOTS\u0000rootHint'])
     for (const code of PACK_LANGS) {
       const pack = readPack(code)
-      if (!pack || code === 'fa' || code === 'ps') continue
+      if (!pack || code === 'fa' || code === 'ps' || code === 'ku') continue
       for (const t of tables) {
         const own = (pack[t.id] ?? {}) as Record<string, string>
         const en = flatten(t.base.en)

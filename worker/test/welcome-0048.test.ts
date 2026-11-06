@@ -71,14 +71,17 @@ describe('the first run\'s languages (the phone\'s)', () => {
     const own = (code: string) => (isInterfaceLang(code) ? { lang: code, content: code } : { lang: 'en', content: code })
     expect(firstRunLanguage(['fa-IR'])).toEqual({ lang: 'fa', content: 'fa' })
     expect(firstRunLanguage(['zh-Hans-CN'])).toEqual(own('zh'))
-    expect(firstRunLanguage(['fil-PH'])).toEqual({ lang: 'en', content: 'tl' })
+    expect(firstRunLanguage(['fil-PH'])).toEqual(own('tl'))
+    // Central Kurdish by its CLDR code reaches the sources' Kurdish (ku), wave 2
+    expect(firstRunLanguage(['ckb-IQ'])).toEqual(own('ku'))
     expect(firstRunLanguage(['bs'])).toEqual(own('bs'))
     // The 28 with the meanings alone (add-on 0072-add60 §7) too, by Talal's decision (add-on 0072-add62 §2).
     expect(firstRunLanguage(['de-DE', 'ar'])).toEqual(own('de'))
     expect(firstRunLanguage(['sw-KE'])).toEqual(own('sw'))
-    expect(firstRunLanguage(['am-ET'])).toEqual({ lang: 'en', content: 'am' })
+    expect(firstRunLanguage(['am-ET'])).toEqual(own('am'))
   })
   it('anything else, or nothing: English', () => {
+    // Italian waits for Talal (its QuranEnc key is off the list) and has no content of its own yet
     expect(firstRunLanguage(['it-IT', 'ar'])).toEqual({ lang: 'en', content: 'en' })
     expect(firstRunLanguage([])).toEqual({ lang: 'en', content: 'en' })
     expect(firstRunLanguage(undefined)).toEqual({ lang: 'en', content: 'en' })

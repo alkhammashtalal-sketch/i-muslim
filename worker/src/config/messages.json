@@ -20,7 +20,19 @@
   "ps": "په دې مسئله کې د علماوو له یوې زیاتې وینا شته",
   "uz": "Бу масалада уламоларнинг биттадан ортиқ қавли бор",
   "bs": "Učenjaci o ovom pitanju imaju više od jednog mišljenja",
-  "so": "Culimadu arrintan waxay ka qabaan wax ka badan hal aragti"
+  "so": "Culimadu arrintan waxay ka qabaan wax ka badan hal aragti",
+  "am": "በዚህ ጉዳይ ላይ ዑለማዎች ከአንድ በላይ አቋም አላቸው",
+  "yo": "Awọn onimọ ni ju erongba kan lọ lori ọrọ yii",
+  "tl": "May higit sa isang pananaw ang mga iskolar sa usaping ito",
+  "ta": "இந்த விஷயத்தில் அறிஞர்களிடம் ஒன்றுக்கு மேற்பட்ட கருத்துகள் உள்ளன",
+  "ml": "ഈ വിഷയത്തിൽ പണ്ഡിതന്മാർക്ക് ഒന്നിലധികം അഭിപ്രായങ്ങളുണ്ട്",
+  "ku": "لەم مەسەلەیەدا زانایان زیاتر لە یەک بۆچوونیان هەیە",
+  "th": "ในประเด็นนี้ นักวิชาการมีทัศนะมากกว่าหนึ่งทัศนะ",
+  "vi": "Các học giả có nhiều hơn một quan điểm về vấn đề này",
+  "ja": "この問題については、学者の間に複数の見解があります",
+  "pt": "Os sábios têm mais de uma opinião sobre esta questão",
+  "it": "I sapienti hanno più di un parere su questa questione",
+  "az": "Bu məsələdə alimlərin birdən çox rəyi var"
  },
  "gradeLine": {
   "ar": "درجته في موسوعة الأحاديث النبوية: {grade}",
@@ -42,7 +54,19 @@
   "ps": "د نبوي احادیثو په پوهنغونډ (HadeethEnc) کې یې درجه: {grade}",
   "uz": "Унинг Набавий ҳадислар энциклопедиясидаги (HadeethEnc) даражаси: {grade}",
   "bs": "Njegov stepen u Enciklopediji poslaničkih hadisa (HadeethEnc): {grade}",
-  "so": "Darajadiisa ku jirta Insaykloobiidiyada Axaadiista Nabiga (HadeethEnc): {grade}"
+  "so": "Darajadiisa ku jirta Insaykloobiidiyada Axaadiista Nabiga (HadeethEnc): {grade}",
+  "am": "በነቢያዊ ሐዲሶች ኢንሳይክሎፒዲያ (HadeethEnc) ያለው ደረጃ፦ {grade}",
+  "yo": "Ipo rẹ ninu Iwe-imọ Awọn Hadiisi Anabi (HadeethEnc): {grade}",
+  "tl": "Ang antas nito sa Ensiklopedya ng mga Ḥadīth ng Propeta (HadeethEnc): {grade}",
+  "ta": "நபிமொழிகளின் கலைக்களஞ்சியத்தில் (HadeethEnc) இதன் தரம்: {grade}",
+  "ml": "പ്രവാചക ഹദീഥുകളുടെ വിജ്ഞാനകോശത്തിൽ (HadeethEnc) ഇതിന്റെ പദവി: {grade}",
+  "ku": "پلەی لە ئینسایکلۆپیدیای فەرموودە پێغەمبەرییەکان (HadeethEnc): {grade}",
+  "th": "สถานะในสารานุกรมหะดีษของท่านนบี (HadeethEnc): {grade}",
+  "vi": "Mức độ của nó trong Bách khoa toàn thư Hadith của Nabi (HadeethEnc): {grade}",
+  "ja": "預言者のハディース百科事典（HadeethEnc）での等級：{grade}",
+  "pt": "O seu grau na Enciclopédia dos Hadiths Proféticos (HadeethEnc): {grade}",
+  "it": "Il suo grado nell’Enciclopedia degli hadith profetici (HadeethEnc): {grade}",
+  "az": "Peyğəmbər hədisləri ensiklopediyasında (HadeethEnc) dərəcəsi: {grade}"
  },
  "gradeNotFound": {
   "ar": "لم نجد هذا الحديث بهذا اللفظ في موسوعة الأحاديث النبوية، فلا نحكم على درجته. اسأل أهل العلم بالحديث.",
@@ -64,6 +88,18 @@
   "ps": "دا حدیث مو په دې الفاظو د نبوي احادیثو په پوهنغونډ کې ونه موند، نو د هغه د درجې په اړه حکم نه کوو. له حدیث پوهانو وپوښتئ.",
   "uz": "Бу ҳадисни бу лафзлар билан Набавий ҳадислар энциклопедиясидан топмадик, шунинг учун унинг даражаси ҳақида ҳукм чиқармаймиз. Ҳадис уламоларидан сўранг.",
   "bs": "Ovaj hadis s ovim riječima nismo pronašli u Enciklopediji poslaničkih hadisa, pa ne donosimo sud o njegovom stepenu. Upitaj učenjake hadisa.",
-  "so": "Xadiiskan erayadan kuma aanaan helin Insaykloobiidiyada Axaadiista Nabiga, sidaas darteed ma xukumayno darajadiisa. Weydii culimada xadiiska."
+  "so": "Xadiiskan erayadan kuma aanaan helin Insaykloobiidiyada Axaadiista Nabiga, sidaas darteed ma xukumayno darajadiisa. Weydii culimada xadiiska.",
+  "am": "ይህን ሐዲስ በዚህ አገላለጽ በነቢያዊ ሐዲሶች ኢንሳይክሎፒዲያ ውስጥ አላገኘነውም፤ ስለዚህ በደረጃው ላይ ብይን አንሰጥም። የሐዲስ ዑለማዎችን ይጠይቁ።",
+  "yo": "A ko ri hadiisi yii pẹlu awọn ọrọ wọnyi ninu Iwe-imọ Awọn Hadiisi Anabi, nitori naa a ko ṣe idajọ lori ipo rẹ. Ẹ bi awọn onimọ hadiisi leere.",
+  "tl": "Hindi namin natagpuan ang ḥadīth na ito sa ganitong pananalita sa Ensiklopedya ng mga Ḥadīth ng Propeta, kaya hindi kami humahatol sa antas nito. Magtanong sa mga maalam sa ḥadīth.",
+  "ta": "இந்த ஹதீஸை இந்த வார்த்தைகளில் நபிமொழிகளின் கலைக்களஞ்சியத்தில் நாங்கள் காணவில்லை; எனவே அதன் தரம் குறித்து நாங்கள் தீர்ப்பளிக்கவில்லை. ஹதீஸ் அறிஞர்களிடம் கேளுங்கள்.",
+  "ml": "ഈ ഹദീഥ് ഈ വാക്കുകളിൽ പ്രവാചക ഹദീഥുകളുടെ വിജ്ഞാനകോശത്തിൽ ഞങ്ങൾ കണ്ടെത്തിയില്ല; അതിനാൽ അതിന്റെ പദവിയെക്കുറിച്ച് ഞങ്ങൾ വിധി പറയുന്നില്ല. ഹദീഥ് പണ്ഡിതന്മാരോട് ചോദിക്കുക.",
+  "ku": "ئەم فەرموودەیەمان بەم دەستەواژانە لە ئینسایکلۆپیدیای فەرموودە پێغەمبەرییەکاندا نەدۆزییەوە، بۆیە حوکم لەسەر پلەکەی نادەین. لە زانایانی فەرموودە بپرسن.",
+  "th": "เราไม่พบหะดีษนี้ด้วยถ้อยคำนี้ในสารานุกรมหะดีษของท่านนบี จึงไม่ตัดสินสถานะของหะดีษนี้ โปรดถามผู้รู้ด้านหะดีษ",
+  "vi": "Chúng tôi không tìm thấy Hadith này với lời lẽ này trong Bách khoa toàn thư Hadith của Nabi, vì vậy chúng tôi không đánh giá mức độ của nó. Hãy hỏi các học giả về Hadith.",
+  "ja": "このハディースはこの文言では預言者のハディース百科事典に見つかりませんでした。そのため、その等級については判断しません。ハディースの学者にお尋ねください。",
+  "pt": "Não encontrámos este hadith com estas palavras na Enciclopédia dos Hadiths Proféticos, por isso não julgamos o seu grau. Pergunte aos sábios do hadith.",
+  "it": "Non abbiamo trovato questo hadith con queste parole nell’Enciclopedia degli hadith profetici, perciò non ci pronunciamo sul suo grado. Chiedi ai sapienti dell’hadith.",
+  "az": "Bu hədisi bu sözlərlə Peyğəmbər hədisləri ensiklopediyasında tapmadıq, ona görə də onun dərəcəsi barədə hökm vermirik. Hədis alimlərindən soruşun."
  }
 }

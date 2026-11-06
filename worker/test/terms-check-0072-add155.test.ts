@@ -9,7 +9,7 @@ import { checkString, checkStrings, normAr, packRows, rx, TERMS } from '../../sc
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const rules = (lang: string, ar: string, text: string) => (checkString(lang, ar, text) as { rule: string }[]).map((f) => f.rule)
-const LANGS = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'bs', 'de', 'fa', 'ha', 'ps', 'ru', 'sw', 'uz', 'zh']
+const LANGS = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'bs', 'de', 'fa', 'ha', 'ps', 'ru', 'sw', 'uz', 'zh', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
 
 describe('the terms file', () => {
   it('every rule for every language of the app and of the later packs, each pattern a valid Unicode expression', () => {
@@ -21,7 +21,7 @@ describe('the terms file', () => {
       }
   })
   it('«الله» as QuranEnc’s translators write it (112:1 in data/processed/meanings*.jsonl) is accepted in each language', () => {
-    const forms: Record<string, string> = { en: 'Allah', fr: 'Allah', es: 'Al-lah', de: 'Allah', id: 'Allah', ms: 'Allah', tr: 'Allah', ur: 'اللہ', hi: 'अल्लाह', bn: 'আল্লাহ', zh: '安拉', sw: 'Mwenyezi Mungu', ha: 'Allah', fa: 'الله', ps: 'الله', uz: 'Аллоҳ', bs: 'Allah', ru: 'Аллах' }
+    const forms: Record<string, string> = { en: 'Allah', fr: 'Allah', es: 'Al-lah', de: 'Allah', id: 'Allah', ms: 'Allah', tr: 'Allah', ur: 'اللہ', hi: 'अल्लाह', bn: 'আল্লাহ', zh: '安拉', sw: 'Mwenyezi Mungu', ha: 'Allah', fa: 'الله', ps: 'الله', uz: 'Аллоҳ', bs: 'Allah', ru: 'Аллах', am: 'አላህ', yo: 'Allāhu', tl: 'Allāh', ta: 'அல்லாஹ்', ml: 'അല്ലാഹു', ku: 'خوا', th: 'อัลลอฮ์', vi: 'Allah', ja: 'アッラー', pt: 'Allah', it: 'Allah', az: 'Allah' }
     for (const [lang, w] of Object.entries(forms)) {
       expect(TERMS.allah[lang].accept, lang).toContain(w)
       expect(rules(lang, 'لماذا خلق الله الإنسان؟', `… ${w} …`), lang).toEqual([])

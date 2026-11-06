@@ -5,14 +5,41 @@
 //   ar        arab     ٠١٢٣٤٥٦٧٨٩
 //   ur        arabext  ۰۱۲۳۴۵۶۷۸۹  Talal's decision: CLDR's own default for ur is latn
 //   fa, ps    arabext  ۰۱۲۳۴۵۶۷۸۹  (CLDR's default; for later languages)
+//   ku (ckb)  arab     ٠١٢٣٤٥٦٧٨٩  (CLDR's default for Central Kurdish, the Kurdish of the sources)
 //   bn        beng     ০১২৩৪৫৬৭৮৯  (CLDR's default)
 //   others    CLDR's default: latn for en, id, ms, tr, fr, es and hi (CLDR keeps hi on latn, deva being its native
 //             system only), and whatever CLDR gives a later language (mr deva, my mymr …).
 // No imports: the Worker reads web/src/daily/notify-text.ts, which takes its digits from here.
 
-const NAMED: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', bn: 'beng' }
-// The script a later language is written in, where its plain code would give another (uz: Latin; the app's Uzbek is Cyrillic).
-const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans' }
+const NAMED: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', ckb: 'arab', bn: 'beng' }
+// The tag of a later language where its plain code would give another script or language (shared/langs.ts `tag`): uz is
+// Latin to CLDR, the app's Uzbek Cyrillic; ku is Kurmanji in Latin to CLDR, the app's Kurdish Central Kurdish (ckb) in
+// Arabic script; tl is fil to CLDR.
+const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans', ku: 'ckb', tl: 'fil' }
+
+// Where this engine carries no dates for a language, Intl falls to the device's own language (an Arabic phone wrote
+// a Yoruba date as «الجمعة، 6 نوفمبر 2026»): Chrome and Android's WebView have no Central Kurdish or Yoruba, and only
+// a stub of Azerbaijani («M11», «Fri»); Safari and Node have all three. There the nearest locale that does write them
+// stands in, its digits still the language's own: Central Kurdish takes Iraqi Arabic (تشرين الثاني, as Sorani says
+// تشرینی دووەم), Yoruba and Azerbaijani English, as the app does for any interface it lacks (add-on 0072-add152 §3).
+const NEAREST: Record<string, string> = { ckb: 'ar-IQ', yo: 'en', az: 'en' }
+// CLDR has no Umm al-Qura month names for Central Kurdish (it writes «Jumada I» in Latin letters inside the Kurdish
+// date, Safari and Node alike): there its Hijri dates take Iraqi Arabic's (جمادى الأولى) on every engine.
+const HIJRI_NEAREST: Record<string, string> = { ckb: 'ar-IQ' }
+const engineHas = new Map<string, boolean>()
+function hasDates(tag: string): boolean {
+  let ok = engineHas.get(tag)
+  if (ok === undefined) {
+    try {
+      const f = new Intl.DateTimeFormat(tag, { month: 'long' })
+      ok = f.resolvedOptions().locale.split('-')[0] === tag.split('-')[0] && !/^M\d/.test(f.format(new Date(2026, 10, 6)))
+    } catch {
+      ok = false
+    }
+    engineHas.set(tag, ok)
+  }
+  return ok
+}
 
 /** The numbering system named in the tag for a language, or null where its CLDR default is taken as it is. */
 export const namedNumbering = (lang: string): string | null => NAMED[lang.split('-')[0].toLowerCase()] ?? null
@@ -30,7 +57,8 @@ export const numberingSystem = (lang: string): string => {
  *  'en'. `ca` adds a calendar (the extension keys in BCP 47 order: ca before nu), `region` a region subtag (ar-SA). */
 export function numberLocale(lang: string, opts: { ca?: string; region?: string } = {}): string {
   const base = SCRIPT_TAG[lang] ?? lang.split('-u-')[0]
-  const tag = opts.region ? `${base.split('-')[0]}-${opts.region}` : base
+  const own = (opts.ca?.startsWith('islamic') && HIJRI_NEAREST[base]) || (NEAREST[base] && !hasDates(base) ? NEAREST[base] : base)
+  const tag = opts.region ? `${own.split('-')[0]}-${opts.region}` : own
   const keys = [opts.ca ? `ca-${opts.ca}` : '', namedNumbering(base) ? `nu-${namedNumbering(base)}` : ''].filter(Boolean)
   return keys.length ? `${tag}-u-${keys.join('-')}` : tag
 }

@@ -64,4 +64,17 @@ export const FROM_SUNNAH: Record<Lang, string> = {
   uz: 'Суннатдан',
   bs: 'Iz sunneta',
   so: 'Ka mid ah Sunnada',
+  // wave 2 (shared/langs.ts), the same
+  am: 'ከሱና',
+  yo: 'Lati inu Sunnah',
+  tl: 'Mula sa Sunnah',
+  ta: 'சுன்னாவிலிருந்து',
+  ml: 'സുന്നത്തിൽ നിന്ന്',
+  ku: 'لە سوننەتەوە',
+  th: 'จากซุนนะฮ์',
+  vi: 'Từ Sunnah',
+  ja: 'スンナより',
+  pt: 'Da Sunnah',
+  it: 'Dalla Sunna',
+  az: 'Sünnədən',
 }

@@ -10,7 +10,9 @@
 //   dir         the direction of its script.
 //   tag         the BCP 47 tag for `lang` attributes and Intl: the script named where the code alone is ambiguous
 //               (zh-Hans: the simplified characters of QuranEnc's and HadeethEnc's Chinese; uz-Cyrl: their Uzbek is
-//               in Cyrillic, coverage.md, a decision for Talal).
+//               in Cyrillic, coverage.md, a decision for Talal); CLDR's own language where the sources' code is not
+//               it (ku → ckb: their Kurdish is Central Kurdish in Arabic script, CLDR's ku being Kurmanji in Latin;
+//               tl → fil, as Intl canonicalizes it).
 //   numbering   the digits of the interface (add-on 0072-add152 §1): CLDR's default for the tag, except Urdu (arabext,
 //               Talal's decision; CLDR's own default is latn). Checked against Intl in worker/test/langs-registry.test.ts.
 //   status      'built': the interface is complete in this language (its pack passes pack-check) and it can be chosen;
@@ -42,7 +44,7 @@ export type LangEntry = {
   readonly waiting?: string
   readonly strings: 'inline' | 'pack'
   readonly reviewed: boolean
-  readonly wave: 0 | 1
+  readonly wave: 0 | 1 | 2
   readonly meanings: 'original' | 'ksu' | 'quranenc' | null
   readonly quranenc: string | null
   readonly quranencUnlisted?: readonly string[]
@@ -79,6 +81,23 @@ export const LANG_REGISTRY = [
   { code: 'uz', native: 'Ўзбекча', english: 'Uzbek (Cyrillic)', dir: 'ltr', tag: 'uz-Cyrl', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'uzbek_rwwad', mokhtasar: 'uzbek_mokhtasar', hadeethenc: 'uz', wbw: null, store: NONE },
   { code: 'bs', native: 'Bosanski', english: 'Bosnian', dir: 'ltr', tag: 'bs', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'bosnian_rwwad', mokhtasar: 'bosnian_mokhtasar', hadeethenc: 'bs', wbw: null, store: NONE },
   { code: 'so', native: 'Soomaali', english: 'Somali', dir: 'ltr', tag: 'so', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'somali_yacob', mokhtasar: null, hadeethenc: 'so', wbw: null, store: NONE },
+  // Wave 2 (add-on 0072-add130 §2, add-on 0072-add152 §3 ب3), in the order Talal named them. Kurdish is Central Kurdish
+  // (Sorani) in Arabic script, the Kurdish of QuranEnc and HadeethEnc: its code is theirs and the app's content code
+  // (ku), its tag CLDR's (ckb). Tagalog's code is theirs too (tl), its tag the one CLDR gives it (fil).
+  { code: 'am', native: 'አማርኛ', english: 'Amharic', dir: 'ltr', tag: 'am', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'amharic_sadiq', mokhtasar: null, hadeethenc: 'am', wbw: null, store: PLAY },
+  { code: 'yo', native: 'Yorùbá', english: 'Yoruba', dir: 'ltr', tag: 'yo', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'yoruba_mikail', mokhtasar: null, hadeethenc: 'yo', wbw: null, store: NONE },
+  { code: 'tl', native: 'Filipino', english: 'Filipino (Tagalog)', dir: 'ltr', tag: 'fil', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'tagalog_rwwad', mokhtasar: 'tagalog_mokhtasar', hadeethenc: 'tl', wbw: null, store: PLAY },
+  { code: 'ta', native: 'தமிழ்', english: 'Tamil', dir: 'ltr', tag: 'ta', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'tamil_omar', mokhtasar: 'tamil_mokhtasar', hadeethenc: 'ta', wbw: null, store: BOTH },
+  { code: 'ml', native: 'മലയാളം', english: 'Malayalam', dir: 'ltr', tag: 'ml', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'malayalam_kunhi', mokhtasar: 'malayalam_mokhtasar', hadeethenc: 'ml', wbw: null, store: BOTH },
+  { code: 'ku', native: 'کوردی', english: 'Central Kurdish (Sorani)', dir: 'rtl', tag: 'ckb', numbering: 'arab', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'kurdish_bamoki', mokhtasar: 'kurdish_mokhtasar', hadeethenc: 'ku', wbw: null, store: NONE },
+  { code: 'th', native: 'ไทย', english: 'Thai', dir: 'ltr', tag: 'th', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'thai_rwwad', mokhtasar: 'thai_mokhtasar', hadeethenc: 'th', wbw: null, store: BOTH },
+  { code: 'vi', native: 'Tiếng Việt', english: 'Vietnamese', dir: 'ltr', tag: 'vi', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'vietnamese_rwwad', mokhtasar: 'vietnamese_mokhtasar', hadeethenc: 'vi', wbw: null, store: BOTH },
+  { code: 'ja', native: '日本語', english: 'Japanese', dir: 'ltr', tag: 'ja', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'japanese_saeedsato', mokhtasar: 'japanese_mokhtasar', hadeethenc: 'ja', wbw: null, store: BOTH },
+  { code: 'pt', native: 'Português', english: 'Portuguese', dir: 'ltr', tag: 'pt', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'portuguese_nasr', mokhtasar: null, hadeethenc: 'pt', wbw: null, store: BOTH },
+  // Italian: QuranEnc's Italian (italian_rwwad) is not on /translations/list, and its al-Mukhtasar is kept, not shown
+  // (CLAUDE.md §2 ط); the strings are complete, waiting for Talal's word as Russian is.
+  { code: 'it', native: 'Italiano', english: 'Italian', dir: 'ltr', tag: 'it', numbering: 'latn', status: 'waiting', waiting: "Talal's word: QuranEnc's Italian key (italian_rwwad) is not on /translations/list; the strings are complete", strings: 'pack', reviewed: false, wave: 2, meanings: null, quranenc: null, quranencUnlisted: ['italian_rwwad'], mokhtasar: null, hadeethenc: 'it', wbw: null, store: BOTH },
+  { code: 'az', native: 'Azərbaycanca', english: 'Azerbaijani', dir: 'ltr', tag: 'az', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'azeri_musayev', mokhtasar: 'azeri_mokhtasar', hadeethenc: 'az', wbw: null, store: PLAY },
 ] as const satisfies readonly LangEntry[]
 
 /** Every language of the registry, built or waiting. */
