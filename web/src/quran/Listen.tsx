@@ -24,6 +24,7 @@ import { SuraDownload } from '../v2/reading/Downloads'
 import { navigate, quranPath } from './route'
 import { NowPlaying, ReciterPicker } from '../v2/reading/NowPlaying'
 import { PLAYER } from '../v2/reading/player-strings'
+import { WORD } from './word-strings'
 
 const IconPlay = () => (
   <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -163,6 +164,11 @@ export function ListenBar({ sura, ayat, name, onOpenAyah }: { sura: number; ayat
   const num = numFmt(lang)
   return (
     <div className="listen listen-bar">
+      {/* For screen readers only (add-on 0072-add150 §3): the Quran's words are not read by the machine voice
+          (CLAUDE.md §11), so the way to hear them, the human recitation, is named first; nothing changes on the screen. */}
+      <p className="sr-only" data-testid="listen-hint">
+        {fmt(WORD[lang].listenHint, { listen: t.listen })}
+      </p>
       <Buttons r={r} label={t.listen} />
       <button type="button" className="btn listen-player" onClick={() => setSheet('player')} aria-haspopup="dialog">
         {p.open}

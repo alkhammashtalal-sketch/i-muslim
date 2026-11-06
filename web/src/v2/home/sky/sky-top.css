@@ -120,11 +120,16 @@
 .sky-top.is-still .sky-twinkle {
   animation: none;
 }
-/* off screen (SkyTop.tsx: data-off while no part of the sky is in view): paused where they are, not stopped */
+/* off screen (SkyTop.tsx: data-off while no part of the sky is in view), and at rest after 30 s without a touch
+   (data-idle, idle.ts; add-on 0072-add150 §2): paused where they are, not stopped */
 .sky-top[data-off] .sky-far,
 .sky-top[data-off] .sky-near,
 .sky-top[data-off] .sky-twinkle,
-.sky-top[data-off] .sky-rain {
+.sky-top[data-off] .sky-rain,
+.sky-top[data-idle] .sky-far,
+.sky-top[data-idle] .sky-near,
+.sky-top[data-idle] .sky-twinkle,
+.sky-top[data-idle] .sky-rain {
   animation-play-state: paused;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -386,6 +391,12 @@
 .sky-top.wx-rain .sky-rain {
   animation: sky-rain 2.6s linear infinite;
 }
+/* paused in place off screen and at rest like the clouds and the stars (the shorthand above, later in the file and as
+   specific as the rule up there, set it running again: add-on 0072-add150 §2) */
+.sky-top.wx-rain[data-off] .sky-rain,
+.sky-top.wx-rain[data-idle] .sky-rain {
+  animation-play-state: paused;
+}
 @keyframes sky-rain {
   from {
     transform: translateY(0);
@@ -469,10 +480,17 @@
   appearance: none;
   -webkit-tap-highlight-color: transparent;
 }
+/* its touch area: 44 px high and at least 44 px wide around the number, however short the number (add-on 0072-add150
+   §5), centred on it; nothing drawn */
 .sky-temp.is-credit::before {
   content: '';
   position: absolute;
-  inset: -11px -8px;
+  left: 50%;
+  top: 50%;
+  width: calc(100% + 16px);
+  min-width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
 }
 .sky-temp.is-credit:focus-visible {
   outline: 2px solid #f1e2bd;

@@ -1,7 +1,7 @@
-// Open-Meteo's credit (D6, D7; add-ons 0072-add147 §3 and 0072-add148): build switches off by default, the strings in
-// the ten languages, the weather's card, and the licence link of «المصادر والشكر». With the switches off the sky's
-// temperature and «مظهر يومك» render exactly what they rendered before; web/e2e/om-credit-0072.spec.ts compares them on
-// the page, to the pixel.
+// Open-Meteo's credit (D6, D7; add-ons 0072-add147 §3 and 0072-add148; approved and ON in every build by add-on
+// 0072-add150 §5): the build switches, the strings in the ten languages, the weather's card, and the licence link of
+// «المصادر والشكر». With the switches set to «off» the sky's temperature and «مظهر يومك» render exactly what they
+// rendered before; web/e2e/om-credit-0072.spec.ts compares them on the page, to the pixel.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -13,18 +13,21 @@ const { creditSwitches, CREDIT_TEXT, weatherCard, OPEN_METEO_SITE } = await impo
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
 
 describe('the switches', () => {
-  it('are all off unless the build sets them to «on»', () => {
-    expect(creditSwitches({})).toEqual({ temp: null, look: false })
-    expect(creditSwitches(undefined)).toEqual({ temp: null, look: false })
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'true', VITE_OM_CREDIT_LINK: '1', VITE_OM_CREDIT_LOOK: 'yes' })).toEqual({ temp: null, look: false })
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'on' })).toEqual({ temp: 'card', look: false })
-    expect(creditSwitches({ VITE_OM_CREDIT_LINK: 'on' })).toEqual({ temp: 'link', look: false })
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'on', VITE_OM_CREDIT_LINK: 'on', VITE_OM_CREDIT_LOOK: 'on' })).toEqual({ temp: 'card', look: true })
+  it('D6 (the card) and D7 (the line) are on in every build, as Talal approved (add150 §5); only «off» turns one off', () => {
+    expect(creditSwitches({})).toEqual({ temp: 'card', look: true })
+    expect(creditSwitches(undefined)).toEqual({ temp: 'card', look: true })
+    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'false', VITE_OM_CREDIT_LINK: '1', VITE_OM_CREDIT_LOOK: 'no' })).toEqual({ temp: 'card', look: true })
+    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'on', VITE_OM_CREDIT_LOOK: 'on' })).toEqual({ temp: 'card', look: true })
+    // the quieter link wins only with the card turned off, and only when asked for
+    expect(creditSwitches({ VITE_OM_CREDIT_LINK: 'on' })).toEqual({ temp: 'card', look: true })
+    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'off', VITE_OM_CREDIT_LINK: 'on' })).toEqual({ temp: 'link', look: true })
+    // all off: the quiet number of before, and no line
+    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'off', VITE_OM_CREDIT_LOOK: 'off' })).toEqual({ temp: null, look: false })
   })
-  it('no env file of the web app turns one on', () => {
+  it('no env file of the web app turns one off (or on)', () => {
     for (const f of fs.readdirSync(path.join(ROOT, 'web')).filter((f) => f.startsWith('.env'))) expect(read(`web/${f}`), f).not.toMatch(/VITE_OM_CREDIT/)
   })
-  it('off, SkyTop draws the temperature as before, and «مظهر يومك» has no line', () => {
+  it('turned off, SkyTop draws the temperature as before, and «مظهر يومك» has no line', () => {
     const top = read('web/src/v2/home/sky/SkyTop.tsx')
     expect(top).toContain('const CREDIT = creditSwitches().temp')
     // the span of before, in the branch taken when the switch is off
@@ -42,6 +45,9 @@ describe('the switches', () => {
 })
 
 describe('the strings: ten languages, nothing Latin inside the Arabic or the Urdu', () => {
+  it('D7 in Arabic exactly as Talal approved it (add150 §5)', () => {
+    expect(CREDIT_TEXT.ar.look.replace('{name}', CREDIT_TEXT.ar.name)).toBe('طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي')
+  })
   it('every key in every language, the same placeholders, calm wording', () => {
     const flat = (o: object): Record<string, string> => Object.fromEntries(Object.entries(o).flatMap(([k, v]) => (typeof v === 'string' ? [[k, v]] : Object.entries(flat(v)).map(([k2, v2]) => [`${k}.${k2}`, v2]))))
     const ar = flat(CREDIT_TEXT.ar)

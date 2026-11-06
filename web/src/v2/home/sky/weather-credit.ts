@@ -1,15 +1,17 @@
 // Open-Meteo's credit where its data shows (D6 and D7 of relay/w1/0072-review-queue/release-1.2-docs/stores-final-ar.md;
 // the proposal in open-meteo-attribution-ar.md; add-ons 0072-add147 §3 and 0072-add148). Their licence page: «You must
-// include a link next to any location Open-Meteo data are displayed». Talal: no name and no button on the home screen,
-// and the condition is not to be ignored. Three build switches, each OFF unless the build sets it (Talal decides):
-//   VITE_OM_CREDIT_CARD=on   D6, option A: the temperature itself becomes a button, drawn exactly as today, and a tap
+// include a link next to any location Open-Meteo data are displayed». Talal approved D6 and D7 (add-on 0072-add150 §5,
+// 6 November): both ON in every build. Three build switches:
+//   VITE_OM_CREDIT_CARD      D6 as approved, option A («الحرارة زر بلا تغيير في شكلها، يفتح بطاقة فيها المصدر ورابطه»):
+//                            the temperature itself is a button, drawn exactly as before, and a tap (or Enter, Space)
 //                            opens a small card in the sky (as a star's): the temperature, the weather, «بيانات الطقس
-//                            من أوبن ميتيو» linked to open-meteo.com, and «المصادر والشكر».
-//   VITE_OM_CREDIT_LINK=on   the quieter second option (add148): the temperature itself is the link to open-meteo.com,
-//                            drawn exactly as today, with no card; its spoken name carries the credit. Ignored when
-//                            the card is on.
-//   VITE_OM_CREDIT_LOOK=on   D7: under the looks in «مظهر يومك», one quiet line naming the weather's source, linked.
-// All off (the default): SkyTop and LookSettings render exactly what they rendered before this file.
+//                            من أوبن ميتيو» linked to open-meteo.com, and «المصادر والشكر». ON unless the build sets
+//                            it to «off».
+//   VITE_OM_CREDIT_LINK=on   the quieter option Talal did not choose (add148): the temperature itself is the link to
+//                            open-meteo.com, with no card. Only when the card is turned off; off by default.
+//   VITE_OM_CREDIT_LOOK      D7 as approved: under the looks in «مظهر يومك», «طقس مكانك من خدمة أوبن ميتيو، بموضع
+//                            تقريبي», the service's name linked. ON unless the build sets it to «off».
+// With CARD and LOOK set to «off», SkyTop and LookSettings render exactly what they rendered before this file.
 import type { Lang } from '../../../../../shared/api'
 import type { Card } from './info'
 import { SKY_TEXT, fill } from './strings'
@@ -19,10 +21,11 @@ export const OPEN_METEO_SITE = 'https://open-meteo.com/'
 
 type Env = Record<string, string | boolean | undefined>
 const on = (env: Env | undefined, key: string) => env?.[key] === 'on'
+const off = (env: Env | undefined, key: string) => env?.[key] === 'off'
 /** The switches, read from the build (vite's import.meta.env); the env is a parameter for the tests. */
 export function creditSwitches(env: Env | undefined = (import.meta as { env?: Env }).env) {
-  const card = on(env, 'VITE_OM_CREDIT_CARD')
-  return { temp: card ? ('card' as const) : on(env, 'VITE_OM_CREDIT_LINK') ? ('link' as const) : null, look: on(env, 'VITE_OM_CREDIT_LOOK') }
+  const card = !off(env, 'VITE_OM_CREDIT_CARD')
+  return { temp: card ? ('card' as const) : on(env, 'VITE_OM_CREDIT_LINK') ? ('link' as const) : null, look: !off(env, 'VITE_OM_CREDIT_LOOK') }
 }
 
 export type CreditText = {
@@ -46,7 +49,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'الطقس الآن',
     by: 'بيانات الطقس من {name}',
     states: { clear: 'صحو', partly: 'غائم جزئيًا', cloudy: 'غائم', rain: 'مطر' },
-    look: 'طقس مكانك من خدمة {name}، بموضع تقريبي.',
+    look: 'طقس مكانك من خدمة {name}، بموضع تقريبي',
   },
   en: {
     name: 'Open-Meteo',
@@ -54,7 +57,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'Weather now',
     by: 'Weather data by {name}',
     states: { clear: 'Clear', partly: 'Partly cloudy', cloudy: 'Cloudy', rain: 'Rain' },
-    look: 'Your place’s weather comes from {name}, by an approximate area.',
+    look: 'Your place’s weather comes from the {name} service, using an approximate location',
   },
   ur: {
     name: 'اوپن میٹیو',
@@ -62,7 +65,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'اس وقت موسم',
     by: 'موسم کا ڈیٹا {name} سے',
     states: { clear: 'صاف', partly: 'جزوی ابر آلود', cloudy: 'ابر آلود', rain: 'بارش' },
-    look: 'آپ کی جگہ کا موسم {name} سے، تخمینی علاقے کے ساتھ۔',
+    look: 'آپ کی جگہ کا موسم {name} سے، تخمینی مقام کے ساتھ',
   },
   id: {
     name: 'Open-Meteo',
@@ -70,7 +73,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'Cuaca sekarang',
     by: 'Data cuaca dari {name}',
     states: { clear: 'Cerah', partly: 'Berawan sebagian', cloudy: 'Berawan', rain: 'Hujan' },
-    look: 'Cuaca tempat Anda dari {name}, dengan area perkiraan.',
+    look: 'Cuaca tempat Anda dari {name}, dengan lokasi perkiraan',
   },
   ms: {
     name: 'Open-Meteo',
@@ -78,7 +81,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'Cuaca sekarang',
     by: 'Data cuaca daripada {name}',
     states: { clear: 'Cerah', partly: 'Separa mendung', cloudy: 'Mendung', rain: 'Hujan' },
-    look: 'Cuaca tempat anda daripada {name}, dengan kawasan anggaran.',
+    look: 'Cuaca tempat anda daripada {name}, dengan lokasi anggaran',
   },
   tr: {
     name: 'Open-Meteo',
@@ -86,7 +89,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'Şu anki hava',
     by: 'Hava durumu verisi: {name}',
     states: { clear: 'Açık', partly: 'Parçalı bulutlu', cloudy: 'Bulutlu', rain: 'Yağmurlu' },
-    look: 'Bulunduğunuz yerin havası {name} hizmetinden, yaklaşık bir bölgeyle.',
+    look: 'Bulunduğunuz yerin havası {name} hizmetinden, yaklaşık bir konumla',
   },
   fr: {
     name: 'Open-Meteo',
@@ -94,7 +97,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'La météo maintenant',
     by: 'Données météo de {name}',
     states: { clear: 'Dégagé', partly: 'Partiellement nuageux', cloudy: 'Nuageux', rain: 'Pluie' },
-    look: 'La météo de votre lieu vient de {name}, pour une zone approximative.',
+    look: 'La météo de votre lieu vient de {name}, à partir d’une position approximative',
   },
   es: {
     name: 'Open-Meteo',
@@ -102,7 +105,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'El tiempo ahora',
     by: 'Datos del tiempo de {name}',
     states: { clear: 'Despejado', partly: 'Parcialmente nublado', cloudy: 'Nublado', rain: 'Lluvia' },
-    look: 'El tiempo de tu lugar viene de {name}, para una zona aproximada.',
+    look: 'El tiempo de tu lugar viene de {name}, a partir de una ubicación aproximada',
   },
   bn: {
     name: 'Open-Meteo',
@@ -110,7 +113,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'এখন আবহাওয়া',
     by: 'আবহাওয়ার তথ্য {name} থেকে',
     states: { clear: 'পরিষ্কার', partly: 'আংশিক মেঘলা', cloudy: 'মেঘলা', rain: 'বৃষ্টি' },
-    look: 'আপনার জায়গার আবহাওয়া {name} থেকে, আনুমানিক এলাকা দিয়ে।',
+    look: 'আপনার জায়গার আবহাওয়া {name} থেকে, আনুমানিক অবস্থান দিয়ে',
   },
   hi: {
     name: 'Open-Meteo',
@@ -118,7 +121,7 @@ export const CREDIT_TEXT: Record<Lang, CreditText> = {
     title: 'अभी मौसम',
     by: 'मौसम का डेटा {name} से',
     states: { clear: 'साफ़', partly: 'आंशिक बादल', cloudy: 'बादल', rain: 'बारिश' },
-    look: 'आपकी जगह का मौसम {name} से, अनुमानित इलाक़े के साथ।',
+    look: 'आपकी जगह का मौसम {name} से, अनुमानित स्थान के साथ',
   },
 }
 
