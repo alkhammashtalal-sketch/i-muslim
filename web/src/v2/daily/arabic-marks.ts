@@ -5,9 +5,9 @@
 //   - Latin digits inside an Arabic reference line («ج10، ص29») as Arabic-Indic («ج١٠، ص٢٩»);
 //   - «النص بالعربية» in the interface's language, above a quoted text shown in Arabic outside the Arabic interface
 //     (no machine translation). Arabic and English reviewed, the others machine translation like the interface.
-import type { Lang } from '../../../../shared/api'
 import { withPacks } from '../../i18n/pack-core'
 import type { BaseLang } from '../../../../shared/langs'
+import type { Lang } from '../../../../shared/api'
 
 export const AR_SEP = '✦'
 
