@@ -27,6 +27,7 @@ import {
 } from '../../web/src/native/offline-data'
 import { ML } from '../../web/src/quran/api'
 import { nowPlayingArtist, nowPlayingTitle } from '../../web/src/quran/media-session'
+import { registerPack } from '../../web/src/i18n/pack-core'
 import { RECITERS, SHOW_RECITER_NAME } from '../../web/src/quran/recitation'
 import { ADHKAR_LANGS as BUILT_ADHKAR_LANGS, bundledSura, toolHadithIds } from '../../web/scripts/native-offline-gen'
 import { ADHKAR_TRANSLATIONS, handleAdhkar } from '../src/adhkar'
@@ -556,7 +557,10 @@ describe('lock screen and the native project', () => {
   it('the recitation’s title names the sura and the ayah, never its text', () => {
     expect(nowPlayingTitle(2, 255, 'ar', new Map([[2, 'البقرة']]))).toBe('سورة البقرة · ٢٥٥')
     expect(nowPlayingTitle(2, 255, 'en', null)).toBe('Surah 2 · 255')
-    expect(nowPlayingTitle(2, 255, 'fa', null)).toBe('Surah 2 · 255')
+    // a language outside the registry reads English; Persian, a built later language, its own words and digits
+    expect(nowPlayingTitle(2, 255, 'ko', null)).toBe('Surah 2 · 255')
+    registerPack('fa', JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/i18n/packs/fa.json'), 'utf8')))
+    expect(nowPlayingTitle(2, 255, 'fa', null)).toBe('سورهٔ ۲ · ۲۵۵')
   })
 
   it('the lock screen names the reciter only as the one switch SHOW_RECITER_NAME allows (docs/SOURCES.md)', () => {
@@ -567,7 +571,8 @@ describe('lock screen and the native project', () => {
     // Off: the attribution without a name, as the player shows it then; no name in any language.
     expect(nowPlayingArtist('ar', r, false)).toBe('التلاوة: موقع إم بي ثري قرآن')
     expect(nowPlayingArtist('en', r, false)).toBe('Recitation: mp3quran.net')
-    expect(nowPlayingArtist('fa', r, false)).toBe('Recitation: mp3quran.net')
+    expect(nowPlayingArtist('ko', r, false)).toBe('Recitation: mp3quran.net')
+    expect(nowPlayingArtist('fa', r, false)).toBe('تلاوت: mp3quran.net')
     for (const l of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa']) {
       const a = nowPlayingArtist(l, r, false)
       expect(a, l).not.toContain(r.name.ar)

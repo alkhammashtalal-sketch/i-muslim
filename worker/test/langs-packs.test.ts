@@ -7,7 +7,7 @@ import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { LANG_REGISTRY, PACK_LANGS } from '../../shared/langs'
 import { hasPack, localizeData, registerPack, TABLES, withPacks, type TableInfo } from '../../web/src/i18n/pack-core'
-import { checkPack, loadTables, readPack, tableModules } from '../../scripts/i18n/pack-lib'
+import { checkPack, flatten, loadTables, readPack, tableModules } from '../../scripts/i18n/pack-lib'
 import uiLater from '../src/config/ui-later.json'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -91,13 +91,21 @@ describe('the packs (web/src/i18n/packs)', () => {
     }
   })
 
-  it('no pack holds a sacred text: no ayah or hadith wording, only the interface (the Arabic script appears in fa and ps alone)', () => {
+  it('no pack brings Arabic words of its own: only what its English has (names typed as examples), and the Shahadah asked about in the starting path', () => {
+    const ALLOWED = new Set(['web/src/config/starter-path.json\u0000steps.shahada.q', 'web/src/quran/mushaf/root-strings.ts#ROOTS\u0000rootHint'])
     for (const code of PACK_LANGS) {
       const pack = readPack(code)
       if (!pack || code === 'fa' || code === 'ps') continue
-      const all = JSON.stringify(pack)
-      // Arabic letters only in the marks the interface keeps (ﷺ, ۩) and source names quoted in Arabic
-      expect((all.match(/[ء-ي]{4,}/g) ?? []).length, code).toBeLessThan(5)
+      for (const t of tables) {
+        const own = (pack[t.id] ?? {}) as Record<string, string>
+        const en = flatten(t.base.en)
+        for (const [k, v] of Object.entries(own)) {
+          const base = k.replace(/\.(zero|one|two|few|many|other)$/, '')
+          const english = en[k] ?? en[`${base}.other`] ?? ''
+          const runs = (v.match(/[\u0621-\u064A\u0671-\u06D3]{2,}/g) ?? []).filter((r) => !english.includes(r))
+          if (!ALLOWED.has(`${t.id}\u0000${k}`)) expect(runs, `${code} ${t.id} ${k}`).toEqual([])
+        }
+      }
     }
   })
 })
