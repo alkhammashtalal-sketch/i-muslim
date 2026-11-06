@@ -268,6 +268,9 @@ export function checkPack(code: string, pack: Pack, tables: Iterable<TableInfo>)
       // the same as English only where the pack says so on purpose (a name the language writes as English does: «Ramadan»)
       if (text === n.en && /[A-Za-z]{3,}/.test(latinLeft(n.en)) && !sameOnPurpose.has(`${t.id}/${n.key}`)) problems.push({ table: t.id, key: n.key, kind: 'english' })
       if (latinScript && /[A-Za-z]{2,}/.test(latinLeft(text))) problems.push({ table: t.id, key: n.key, kind: 'latin', detail: latinLeft(text).match(/[A-Za-z]{2,}/g)?.slice(0, 4).join(' ') })
+      // no word of two scripts (a Latin «a» typed inside a Cyrillic word looks right and reads wrong)
+      const mixed = (text.match(/[\p{L}\p{M}]+/gu) ?? []).filter((w) => /[A-Za-z]/.test(w) && /[\u0400-\u04FF\u0600-\u06FF\u4E00-\u9FFF]/u.test(w))
+      if (mixed.length) problems.push({ table: t.id, key: n.key, kind: 'latin', detail: `mixed: ${mixed.join(' ')}` })
     }
     // nothing English does not have (a typo would never be read)
     for (const k of Object.keys(own)) {
