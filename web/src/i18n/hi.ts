@@ -35,7 +35,7 @@ const hi: Strings = {
   generatedTag: 'ऊपर के पाठों से बनाई गई व्याख्या',
   explanationRefs: 'संदर्भ',
   tafsirFrom: 'प्रयुक्त तफ़सीर',
-  fullText: 'पूरा पाठ',
+  fullText: 'संपूर्ण पाठ',
   copyWithRef: 'संदर्भ सहित कॉपी करें',
   copied: 'कॉपी हो गया',
   share: 'साझा करें',
@@ -113,7 +113,7 @@ const hi: Strings = {
   demoCap: 'सेवा रुकी (मासिक सीमा)',
   demoServer: 'कनेक्शन त्रुटि',
 
-  fullTextTitle: 'पूरा पाठ',
+  fullTextTitle: 'संपूर्ण पाठ',
   arabicText: 'अरबी पाठ',
   englishText: 'अंग्रेज़ी',
   before: 'पहले',
