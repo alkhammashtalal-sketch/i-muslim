@@ -114,7 +114,9 @@ export function SourceInfoSheet({ source, onClose, status }: { source: Source | 
           </OutLink>
         </>,
       ])
-    else if (source.terms)
+    // Both when a row has both (QUL's roots, add-on 0072-add149 §2: QUL's own terms, and the Quranic Arabic Corpus's
+    // licence its morphology comes from); every other row has one or the other.
+    if (source.terms && (!source.licence || source.termsWithLicence))
       rows.push([
         source.termsLabel === 'licence' ? s.rowLicence : s.rowTerms,
         <>

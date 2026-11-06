@@ -51,8 +51,12 @@ const INDEX = path.join(ROOT, 'web/public/uthmani/index.json')
 const OUT = path.join(ROOT, 'web/public/roots/roots.json')
 const REPORT = path.join(SOURCES, 'roots-build/report.json')
 const DECISIONS = path.join(ROOT, 'scripts/ingest/roots-decisions.json')
-/** The data's credit when QUL is a source: the library and its resource, no person's name (CLAUDE.md §14). */
-export const QUL_NOTICE = 'Word roots: QUL (Quranic Universal Library), Tarteel, https://qul.tarteel.ai/resources/morphology/76 (Quranic morphology, «Word root»). Used under QUL\'s FAQ (https://qul.tarteel.ai/faq), the source credited. Only the roots are used; the text is the King Fahd Complex\'s Hafs file.'
+/** The data's credit when QUL is a source: the library and its resource, no person's name (CLAUDE.md §14); and, since
+ *  QUL's credits page gives its morphology's origin as the Quranic Arabic Corpus (add-on 0072-add149 §2), that corpus,
+ *  its link and its licence, as its terms of use ask («its source (the Quranic Arabic Corpus) is clearly indicated, and a
+ *  link is made to http://corpus.quran.com»). Its copyright line names a person: whether the data carries it waits for
+ *  Talal (CLAUDE.md §14; relay prep-147). */
+export const QUL_NOTICE = 'Word roots: QUL (Quranic Universal Library), Tarteel, https://qul.tarteel.ai/resources/morphology/76 (Quranic morphology, «Word root»). Used under QUL\'s FAQ (https://qul.tarteel.ai/faq), the source credited. Origin of the morphology, per QUL\'s credits (https://qul.tarteel.ai/credits): the Quranic Arabic Corpus, http://corpus.quran.com, under the GNU General Public License, version 3 (https://corpus.quran.com/license.jsp), with its terms of use. Only the roots are used; the text is the King Fahd Complex\'s Hafs file.'
 
 // Buckwalter, as the corpus writes its forms and roots (https://corpus.quran.com/java/buckwalter.jsp): the letters and
 // hamza seats; the marks are dropped (the comparison is by letters alone, letters.ts).
