@@ -96,7 +96,7 @@
    "terms": {
     "ar": "من واجهتهم البرمجية عبر خادمنا وحده؛ الصوت والتوقيت لا يُحفظان عندنا فوق أسبوع، والتنزيل عبر مزامنتهم وحدها. وخطوط صفحات المصحف تُنزَّل من روابطهم الموثقة بطلبك، وتُحفظ داخل التطبيق وحده بذكرهم.",
     "en": "From their API through our server only; audio and timings are never kept over a week, and downloads go through their Content Sync only. The mushaf page fonts download from their documented links at your request, and are kept only inside the app, with their credit.",
-    "ur": "ان کے اے پی آئی سے، صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، اور ڈاؤن لوڈ صرف ان کی ہم آہنگی کے ذریعے۔ مصحف کے صفحات کے خطوط آپ کی درخواست پر ان کے دستاویزی روابط سے ڈاؤن لوڈ ہوتے ہیں، اور ان کے ذکر کے ساتھ صرف ایپ کے اندر محفوظ رہتے ہیں۔",
+    "ur": "ان کے اے پی آئی سے، صرف ہمارے سرور کے ذریعے؛ آواز اور اوقات ایک ہفتے سے زیادہ محفوظ نہیں رہتے، اور ڈاؤن لوڈ صرف ان کے Content Sync کے ذریعے۔ مصحف کے صفحات کے خطوط آپ کی درخواست پر ان کے دستاویزی روابط سے ڈاؤن لوڈ ہوتے ہیں، اور ان کے ذکر کے ساتھ صرف ایپ کے اندر محفوظ رہتے ہیں۔",
     "id": "Dari API mereka melalui server kami saja; audio dan waktu ayat tidak disimpan lebih dari seminggu, dan unduhan hanya melalui Content Sync mereka. Fon halaman mushaf diunduh dari tautan resmi mereka atas permintaan Anda, dan disimpan hanya di dalam aplikasi dengan menyebut mereka.",
     "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, dan muat turun hanya melalui Content Sync mereka. Fon halaman mushaf dimuat turun daripada pautan rasmi mereka atas permintaan anda, dan disimpan hanya dalam aplikasi dengan menyebut mereka.",
     "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır. Mushaf sayfa yazı tipleri isteğiniz üzerine belgelenmiş bağlantılarından indirilir ve onlar anılarak yalnızca uygulamanın içinde tutulur.",
@@ -305,7 +305,7 @@
    "terms": {
     "ar": "يتاح النقل بشروطهم السبعة، منها: بلا تعديل ولا إضافة ولا حذف، وذكر الناشر والمصدر ورقم الإصدار، والتحديث مع كل إصدار جديد.",
     "en": "Republishing is allowed under their seven terms, among them: no change, addition or deletion; naming the publisher, the source and the version number; and updating with each new version.",
-    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی، اضافہ یا حذف نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ اور ہر نئے ورژن کے ساتھ تجدید۔",
+    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی، اضافہ یا حذف نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ اور ہر نئے ورژن کے ساتھ تازہ کاری۔",
     "id": "Boleh diterbitkan ulang dengan tujuh syarat mereka, di antaranya: tanpa perubahan, penambahan, atau penghapusan; menyebut penerbit, sumber, dan nomor versi; serta memperbarui setiap ada versi baru.",
     "ms": "Boleh diterbitkan semula dengan tujuh syarat mereka, antaranya: tanpa pindaan, tambahan atau pemadaman; menyebut penerbit, sumber dan nombor versi; serta mengemas kini setiap kali ada versi baharu.",
     "tr": "Yedi şartlarıyla yeniden yayımlanabilir; bunlardan bazıları: değiştirmeden, eklemeden ve silmeden; yayıncı, kaynak ve sürüm numarası belirtilerek; her yeni sürümle güncellenerek.",
@@ -342,7 +342,7 @@
    "terms": {
     "ar": "يتاح النقل بشروطهم السبعة، منها: بلا تعديل ولا إضافة ولا حذف، وذكر الناشر والمصدر ورقم الإصدار، والتحديث مع كل إصدار جديد.",
     "en": "Republishing is allowed under their seven terms, among them: no change, addition or deletion; naming the publisher, the source and the version number; and updating with each new version.",
-    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی، اضافہ یا حذف نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ اور ہر نئے ورژن کے ساتھ تجدید۔",
+    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی، اضافہ یا حذف نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ اور ہر نئے ورژن کے ساتھ تازہ کاری۔",
     "id": "Boleh diterbitkan ulang dengan tujuh syarat mereka, di antaranya: tanpa perubahan, penambahan, atau penghapusan; menyebut penerbit, sumber, dan nomor versi; serta memperbarui setiap ada versi baru.",
     "ms": "Boleh diterbitkan semula dengan tujuh syarat mereka, antaranya: tanpa pindaan, tambahan atau pemadaman; menyebut penerbit, sumber dan nombor versi; serta mengemas kini setiap kali ada versi baharu.",
     "tr": "Yedi şartlarıyla yeniden yayımlanabilir; bunlardan bazıları: değiştirmeden, eklemeden ve silmeden; yayıncı, kaynak ve sürüm numarası belirtilerek; her yeni sürümle güncellenerek.",
@@ -376,7 +376,7 @@
    "terms": {
     "ar": "يتاح النقل بشروطهم السبعة، منها: بلا تعديل، وذكر الناشر والمصدر ورقم الإصدار، والتحديث مع كل إصدار، ولا إعلانات لا تليق.",
     "en": "Republishing is allowed under their seven terms, among them: no change; naming the publisher, the source and the version number; updating with each version; and no unfitting advertisements.",
-    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ ہر ورژن کے ساتھ تجدید؛ اور نامناسب اشتہارات نہیں۔",
+    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ ہر ورژن کے ساتھ تازہ کاری؛ اور نامناسب اشتہارات نہیں۔",
     "id": "Boleh diterbitkan ulang dengan tujuh syarat mereka, di antaranya: tanpa perubahan; menyebut penerbit, sumber, dan nomor versi; memperbarui setiap versi; dan tanpa iklan yang tidak pantas.",
     "ms": "Boleh diterbitkan semula dengan tujuh syarat mereka, antaranya: tanpa pindaan; menyebut penerbit, sumber dan nombor versi; mengemas kini setiap versi; dan tiada iklan yang tidak sesuai.",
     "tr": "Yedi şartlarıyla yeniden yayımlanabilir; bunlardan bazıları: değiştirmeden; yayıncı, kaynak ve sürüm numarası belirtilerek; her sürümle güncellenerek; uygunsuz reklam olmadan.",

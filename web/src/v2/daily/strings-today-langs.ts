@@ -31,7 +31,7 @@ export const ur: TodayStrings = {
   iftar: 'افطار',
   atMaghrib: 'مغرب کی اذان پر',
   midnight: 'آدھی رات',
-  lastThird: 'رات کا آخری تہائی',
+  lastThird: 'رات کی آخری تہائی',
   forbiddenTitle: 'نفل نماز کے ممنوع اوقات',
   afterSunrise: 'طلوعِ آفتاب کے بعد',
   beforeZawal: 'زوال سے کچھ پہلے',

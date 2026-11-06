@@ -77,7 +77,7 @@ const PRAYERS: Partial<Record<Lang, PrayerChrome>> = {
     endPr: 'مشق ختم کریں',
     donePr: 'مشق ختم ہو گئی۔',
     againPr: 'شروع سے',
-    modeH: 'میں نماز پڑھتا ہوں:',
+    modeH: 'میری نماز:',
     modeSolo: 'اکیلے یا امام بن کر',
     modeFollower: 'مقتدی بن کر',
     bbBadge: 'ابن باز کے الفاظ',
