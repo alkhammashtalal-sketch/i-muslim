@@ -42,3 +42,67 @@
 #lsn-prayer .pm-card .pm-name {
   font-size: min(1.45rem, 7vw);
 }
+/* A real photo under a step (add-on 0072-add156 §3; ./photos.js): the close-ups' frame and heading, the photo at its own
+   proportions, our line under it, then its credit as its licence asks. */
+:is(#lsn-prayer, #lsn-wudu) .lsn-photo {
+  margin: 4px 0 14px;
+  padding: 0;
+}
+:is(#lsn-prayer, #lsn-wudu) .lsn-photo .feet-h {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+:is(#lsn-prayer, #lsn-wudu) .lsn-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--soft-box);
+}
+:is(#lsn-prayer, #lsn-wudu) .lsn-photo .photo-line {
+  margin: 10px 0 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--text);
+}
+:is(#lsn-prayer, #lsn-wudu) .lsn-photo .photo-credit {
+  margin: 4px 0 0;
+}
+/* The step bar on a narrow screen or at a large text size (./stepper-fit.js, the language review of add-on 0072-add156):
+   one row as approved while it fits; else the count above and the two buttons under it ('stack'); else each button the
+   full width ('column'). The labels and the count keep to one line, so the bar is measured as they are. */
+:is(#lsn-prayer, #lsn-wudu) nav.stepper .btn span,
+:is(#lsn-prayer, #lsn-wudu) nav.stepper .count {
+  white-space: nowrap;
+}
+:is(#lsn-prayer, #lsn-wudu) nav.stepper.stack,
+:is(#lsn-prayer, #lsn-wudu) nav.stepper.column {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: 'prog prog' 'prev next';
+  row-gap: 8px;
+}
+:is(#lsn-prayer, #lsn-wudu) nav.stepper.column {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'prog' 'prev' 'next';
+}
+:is(#lsn-prayer, #lsn-wudu) nav.stepper:is(.stack, .column) > .progress {
+  grid-area: prog;
+}
+:is(#lsn-prayer, #lsn-wudu) nav.stepper:is(.stack, .column) > .btn {
+  grid-area: prev;
+  justify-content: center;
+  min-width: 0;
+  padding-inline: 12px;
+}
+:is(#lsn-prayer, #lsn-wudu) nav.stepper:is(.stack, .column) > .btn.primary {
+  grid-area: next;
+}
+:is(#lsn-prayer, #lsn-wudu) nav.stepper.column .btn span {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}

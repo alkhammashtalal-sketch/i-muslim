@@ -1,0 +1,61 @@
+{
+ "_about": "Real photos under the lessons' steps (add-on 0072-add156 §3, Talal: «ويكون في صور حقيقية تحت توضح، جاهزة من النت»). Each is a photo of a man doing the step, from Wikimedia Commons under a free licence (CC0, CC BY or CC BY-SA), cut to the step and saved as WebP in web/public/lessons/photos; no photo is generated or drawn. Where no photo met the conditions (a man, no awra in sight, the step itself clearly, no commercial logo, good quality), the step keeps the companion alone: the wudu's mouth and nose, arms to the elbows, head and ears, and the prayer's hands on the chest, sitting between the prostrations, the tashahhud and the rest; a photo with prayer beads in the praying hand is left out (relay/w1/0072-review-queue/lessons-v2/README.md). Each photo's row in data/sources.json (source) and docs/COMPONENTS.csv; the caption is our sentence, the credit as the licence asks (author, licence with its link, the file's page, and that it was cut).",
+ "photos": [
+  {
+   "id": "wudu-hands",
+   "lesson": "wudu",
+   "steps": ["hands"],
+   "src": "/lessons/photos/wudu-hands.webp",
+   "width": 900,
+   "height": 788,
+   "caption": { "ar": "يغسل كفّيه، وكمّاه مشمّران فوق المرفقين.", "en": "He washes his hands, his sleeves rolled up above the elbows." },
+   "author": "Pharouqenr",
+   "licence": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+   "page": "https://commons.wikimedia.org/wiki/File:Performing_Ablution_(Wudu)_During_Ramadan.jpg",
+   "original": { "width": 3840, "height": 5760, "cut": { "left": 77, "top": 2304, "width": 3686, "height": 3226 } },
+   "source": "photo-lesson-wudu-hands"
+  },
+  {
+   "id": "wudu-face",
+   "lesson": "wudu",
+   "steps": ["face"],
+   "src": "/lessons/photos/wudu-face.webp",
+   "width": 900,
+   "height": 701,
+   "caption": { "ar": "يغسل وجهه بكفّيه.", "en": "He washes his face with his hands." },
+   "author": "Nahedismaeil2",
+   "licence": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1_%D9%84%D9%84%D8%B5%D9%84%D8%A7%D8%A9_%D8%A8%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85_%D8%A8%D8%A7%D9%85%D8%B1_%D8%A7%D9%84%D9%84%D9%87.jpg",
+   "original": { "width": 7000, "height": 5000, "cut": { "left": 3920, "top": 2050, "width": 2310, "height": 1800 } },
+   "source": "photo-lesson-wudu-face"
+  },
+  {
+   "id": "wudu-feet",
+   "lesson": "wudu",
+   "steps": ["feet"],
+   "src": "/lessons/photos/wudu-feet.webp",
+   "width": 900,
+   "height": 496,
+   "caption": { "ar": "يغسل قدميه، وقد رفع سرواله فوق الكعبين.", "en": "He washes his feet, his trousers lifted above the ankles." },
+   "author": "Wolfgang Sauber",
+   "licence": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+   "page": "https://commons.wikimedia.org/wiki/File:Delhi_Freitagsmoschee_-_Waschung_1.jpg",
+   "original": { "width": 4000, "height": 3000, "cut": { "left": 1420, "top": 1500, "width": 1360, "height": 750 } },
+   "source": "photo-lesson-wudu-feet"
+  },
+  {
+   "id": "prayer-sujud",
+   "lesson": "prayer",
+   "steps": ["sujud1", "sujud2"],
+   "src": "/lessons/photos/prayer-sujud.webp",
+   "width": 900,
+   "height": 514,
+   "caption": { "ar": "ساجدٌ: جبهته وكفّاه وركبتاه وأطراف قدميه على الأرض.", "en": "In prostration: his forehead, palms, knees and the tips of his feet on the ground." },
+   "author": "Muhamad Izzul Fiqih",
+   "licence": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+   "page": "https://commons.wikimedia.org/wiki/File:Sujud_Salah_Satu_Gerakan_Salat.jpg",
+   "original": { "width": 5472, "height": 3648, "cut": { "left": 0, "top": 985, "width": 3830, "height": 2189 } },
+   "source": "photo-lesson-prayer-sujud"
+  }
+ ]
+}

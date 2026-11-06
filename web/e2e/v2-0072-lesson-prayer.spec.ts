@@ -3,7 +3,8 @@ import { expect, test, type Page } from '@playwright/test'
 import data from '../src/lessons/prayer-data.json' with { type: 'json' }
 import bundled from '../src/lessons/prayer/prayers-batch-1.json' with { type: 'json' }
 import { buildSteps } from '../src/lessons/prayer/prayers.js'
-import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, textsAreTheRows, TRANSLIT } from './lesson-helpers'
+import photos from '../src/lessons/photos.json' with { type: 'json' }
+import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows, TRANSLIT } from './lesson-helpers'
 
 // «علّمني الصلاة» in the app (add-on 0072; review page relay/w1/0071-prayer) at /today/lesson/prayer, each prayer
 // step by step (add-on 0072-add13; review page relay/w1/0072-prayers/batch-1): the choice of a prayer with today's
@@ -387,4 +388,54 @@ test('while the texts come: a calm empty line in their place, then the texts', a
   await expect(page.locator('#lsn-prayer .lsn-pending').first()).toBeVisible()
   await expect(page.locator('#lsn-prayer .lsn-pending')).toHaveCount(0, { timeout: 15_000 })
   expect(await textsAreTheRows(page, 'prayer')).toBeGreaterThan(0)
+})
+
+// Add-on 0072-add156 §3: the real photos under the prayer's steps (the seven parts in prostration, the pointing in the
+// tashahhud), each with its caption and credit; and the language review: the step bar and the prayers' cards at 320
+// and at the largest text size.
+for (const ph of photos.photos.filter((p) => p.lesson === 'prayer')) {
+  for (const key of ph.steps) {
+    test(`a real photo under «${key}»: shown whole, its caption, its photographer, licence and page`, async ({ page }) => {
+      const w = await openLesson(page, { step: step('fajr', key) })
+      const fig = page.locator(`#lsn-prayer figure.lsn-photo[data-photo="${ph.id}"]`)
+      await fig.scrollIntoViewIfNeeded()
+      const img = fig.locator('img')
+      await expect(img).toHaveAttribute('src', ph.src)
+      await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth)).toBe(ph.width)
+      await expect(fig.locator('.photo-line')).toHaveText(ph.caption.ar)
+      await expect(fig.locator('.photo-credit')).toContainText(ph.author)
+      await expect(fig.locator(`a[href="${ph.licence.url}"]`)).toHaveText(ph.licence.name)
+      await expect(fig.locator(`a[href="${ph.page}"]`)).toHaveText('ويكيميديا كومنز')
+      await noSideScroll(page)
+      expect(pageErrors(w)).toEqual([])
+    })
+  }
+}
+
+for (const [lang, width, font] of [['id', 320, 'md'], ['ms', 320, 'md'], ['fr', 320, 'md'], ['ms', 320, 'lg'], ['ar', 390, 'lg']] as const) {
+  test(`the step bar fits: ${lang} at ${width}, text ${font}`, async ({ page }) => {
+    const w = await openLesson(page, { lang, width, font, step: 2 })
+    await stepperFits(page, 'prayer')
+    await noSideScroll(page)
+    expect(pageErrors(w)).toEqual([])
+  })
+}
+
+test('the prayers’ cards at 320 with the largest text, in Malay: each name and its time inside its card', async ({ page }) => {
+  const w = await openLesson(page, { prayer: undefined, lang: 'ms', width: 320, font: 'lg', step: 0, place: RIYADH })
+  const cards = page.locator('#lsn-prayer .pm-card')
+  await expect(cards).toHaveCount(PRAYERS.length)
+  await expect(page.locator('#lsn-prayer .pm-card .pm-time').first()).toBeVisible()
+  const out = await cards.evaluateAll((els) =>
+    els.flatMap((card) => {
+      const c = card.getBoundingClientRect()
+      return [...card.querySelectorAll('.pm-name, .pm-meta, .pm-time')].map((el) => {
+        const q = el.getBoundingClientRect()
+        return { prayer: (card as HTMLElement).dataset.prayer, part: el.className, over: Math.round(Math.max(q.right - c.right, c.left - q.left, (el as HTMLElement).scrollWidth - (el as HTMLElement).clientWidth)) }
+      })
+    }),
+  )
+  expect(out.filter((x) => x.over > 0)).toEqual([])
+  await noSideScroll(page)
+  expect(pageErrors(w)).toEqual([])
 })

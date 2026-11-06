@@ -29,7 +29,8 @@ const RELAY = at >= 0 ? path.resolve(args.splice(at, 2)[1]) : path.join(ROOT, 'r
 
 export const LESSONS = {
   prayer: { dir: '0071-prayer', qala: 'tools/qala_reviewed.json' },
-  wudu: { dir: '0072-wudu', qala: 'tools/qala_reviewed.json' },
+  // add-on 0072-add156 §3: the wudu page's second review copy (the elbow, the sleeves and the ears' water)
+  wudu: { dir: '0072-wudu-v2', qala: 'tools/qala_reviewed.json' },
 }
 // The review pages' links to each other, and the app's route for each.
 const ROUTES = { '../0071-prayer/index.html': '/today/lesson/prayer', '../0072-wudu/index.html': '/today/lesson/wudu' }

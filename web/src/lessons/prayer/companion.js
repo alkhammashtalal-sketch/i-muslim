@@ -16,6 +16,8 @@ import * as THREE from 'three'
 const D = Math.PI / 180
 const L = { thigh: 0.43, shin: 0.42, foot: 0.148, toe: 0.05, spine1: 0.25, spine2: 0.25, neck: 0.14, headR: 0.105, upper: 0.29, fore: 0.25, hipHalf: 0.095, shoulderHalf: 0.165 }
 const RIGHT = -1 // the figure's right side is -x when it faces +z
+// the ears' shape, as the wudu companion's (wudu/companion.js EAR_SHAPE, add-on 0072-add156 §3)
+export const EAR_SHAPE = { t: 0.0055, h: 0.029, w: 0.0125, out: 0.0075, y: 0.003, z: -0.0125, flare: 24, tilt: -10 }
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z)
 const rotY = (v, deg) => { const a = deg * D, c = Math.cos(a), s = Math.sin(a); return V(v.x * c + v.z * s, v.y, -v.x * s + v.z * c) }
 const rotZ = (v, deg) => { const a = deg * D, c = Math.cos(a), s = Math.sin(a); return V(v.x * c - v.y * s, v.x * s + v.y * c, v.z) }
@@ -382,8 +384,8 @@ const ROBE = { upW: [0.166, 0.19], upD: [0.122, 0.112], lowW: [0.19, 0.205], low
 
 // ---- the scene --------------------------------------------------------------------------------------------------
 const THEMES = {
-  day: { robe: 0xf2ede3, skin: 0xc79e7c, hair: 0x3a2e28, cap: 0xfbfaf6, hemiSky: 0xe4eef9, hemiGround: 0xcbb795, hemi: 1.55, key: 0xfff0db, keyI: 2.3, fill: 0xd6e4ff, fillI: 0.55, floor: [236, 228, 210], shadow: 0.2, exposure: 1.0, dot: 0x2f8f86, arrow: 0xffffff },
-  night: { robe: 0xf3ecdc, skin: 0xc29a78, hair: 0x3a2e28, cap: 0xfbf7ee, hemiSky: 0xc3c8de, hemiGround: 0x54442c, hemi: 1.6, key: 0xfff4e4, keyI: 2.2, fill: 0xffd59a, fillI: 0.8, floor: [58, 80, 140], shadow: 0.34, exposure: 1.05, dot: 0x5fd0c4, arrow: 0xfff6dc },
+  day: { robe: 0xf2ede3, skin: 0xc79e7c, ear: 0xb98468, hair: 0x3a2e28, cap: 0xfbfaf6, hemiSky: 0xe4eef9, hemiGround: 0xcbb795, hemi: 1.45, key: 0xfff0db, keyI: 2.3, fill: 0xd6e4ff, fillI: 0.5, rim: 0xeaf2ff, rimI: 0.75, floor: [236, 228, 210], shadow: 0.22, exposure: 1.0, dot: 0x2f8f86, arrow: 0xffffff },
+  night: { robe: 0xf3ecdc, skin: 0xc29a78, ear: 0xb48064, hair: 0x3a2e28, cap: 0xfbf7ee, hemiSky: 0xc3c8de, hemiGround: 0x54442c, hemi: 1.6, key: 0xfff4e4, keyI: 2.2, fill: 0xffd59a, fillI: 0.8, rim: 0xffe9c4, rimI: 0.5, floor: [58, 80, 140], shadow: 0.34, exposure: 1.05, dot: 0x5fd0c4, arrow: 0xfff6dc },
 }
 
 function rugTexture() {
@@ -482,9 +484,16 @@ export function createCompanion(canvas, opts = {}) {
   const fill = new THREE.DirectionalLight(0xffffff, 0.5)
   fill.position.set(2.5, 2, -2)
   scene.add(fill)
+  // add-on 0072-add156 §3 (as the wudu companion): a soft light from behind and above, so the figure's outline and its
+  // hands stand clear of the sky behind them (no shadow of its own: one shadow-casting light, as before)
+  const rim = new THREE.DirectionalLight(0xffffff, 0.6)
+  rim.position.set(1.4, 3.2, -3.4)
+  scene.add(rim)
 
   const mat = (c, rough = 0.86) => new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 })
-  const robeM = mat(0xffffff), skinM = mat(0xffffff, 0.7), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
+  const robeM = mat(0xffffff, 0.9), skinM = mat(0xffffff, 0.62), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
+  // the ears a shade warmer than the skin around them (add-on 0072-add156 §3, as the wudu companion)
+  const earM = mat(0xffffff, 0.6)
 
   // floor glow, rug, and a shadow catcher
   const floorMat = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false })
@@ -564,6 +573,14 @@ export function createCompanion(canvas, opts = {}) {
   cap.scale.set(0.93, 1.04, 1)
   cap.position.y = 0.004
   cap.rotation.x = -0.12
+  // the ears (add-on 0072-add156 §3, the same shape as the wudu companion's): a plain smooth shape on each side of the
+  // head; no feature of the face is drawn
+  for (const s of [RIGHT, -RIGHT]) {
+    const ear = hm(sph(1, 20, 14), earM)
+    ear.scale.set(EAR_SHAPE.t, EAR_SHAPE.h, EAR_SHAPE.w)
+    ear.position.set(s * (L.headR * 0.93 + EAR_SHAPE.out), EAR_SHAPE.y, EAR_SHAPE.z)
+    ear.rotation.set(EAR_SHAPE.tilt * D, -s * EAR_SHAPE.flare * D, 0, 'YXZ')
+  }
 
   // ---- the feet close-up: markers seen only by the second camera (layer 1) ----
   const markers = new THREE.Group()
@@ -617,10 +634,11 @@ export function createCompanion(canvas, opts = {}) {
   function setTheme(name) {
     theme = name
     const T = THEMES[name]
-    robeM.color.setHex(T.robe); skinM.color.setHex(T.skin); hairM.color.setHex(T.hair); capM.color.setHex(T.cap)
+    robeM.color.setHex(T.robe); skinM.color.setHex(T.skin); hairM.color.setHex(T.hair); capM.color.setHex(T.cap); earM.color.setHex(T.ear)
     hemi.color.setHex(T.hemiSky); hemi.groundColor.setHex(T.hemiGround); hemi.intensity = T.hemi
     key.color.setHex(T.key); key.intensity = T.keyI
     fill.color.setHex(T.fill); fill.intensity = T.fillI
+    rim.color.setHex(T.rim); rim.intensity = T.rimI
     if (floorMat.map) floorMat.map.dispose()
     floorMat.map = floorTexture(T.floor); floorMat.needsUpdate = true
     shadowCatch.material.opacity = T.shadow
