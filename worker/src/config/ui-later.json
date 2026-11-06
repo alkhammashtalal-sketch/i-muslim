@@ -29,6 +29,16 @@
   "referralTitle": "این پرسش به فتوای مرجعی صلاحیت‌دار نیاز دارد",
   "abstainBody": "در منابع معتبر متنی که با پرسش شما مطابق باشد نیافتم، و از خود متنی پدید نمی‌آورم."
  },
+ "ha": {
+  "errRateLimited": "Ka kai iyakar tambayoyin yau. Za mu yi farin cikin karɓar tambayarka gobe.",
+  "errAnswersLimited": "Sababbin amsoshin yau sun ƙare; za mu yi farin cikin karɓar tambayarka gobe. Sauran manhajar tana nan, tare da tambayoyin da ake yawan yi da amsoshin da suka gabata.",
+  "errBurst": "Tambayoyi da yawa sun zo cikin ɗan lokaci. Don Allah ka sake tambaya bayan minti ɗaya.",
+  "errMonthlyCap": "An dakatar da sababbin amsoshi har zuwa farkon wata mai zuwa. Sauran manhajar tana nan, tare da tambayoyin da ake yawan yi da amsoshin da suka gabata.",
+  "errBadInput": "Tambaya za ta iya kai haruffa 500; za ka iya ɗan taƙaita ta.",
+  "errServer": "Wani abu ya lalace daga ɓangarenmu. Don Allah ka sake gwadawa.",
+  "referralTitle": "Wannan tambaya tana buƙatar fatawa daga hukuma ƙwararriya",
+  "abstainBody": "Ban sami nassi a cikin majiyoyi amintattu da ya dace da tambayarka ba, kuma ba na ƙirƙirar nassoshi daga kaina."
+ },
  "ps": {
   "errRateLimited": "د نن ورځې د پوښتنو حد ته ورسېدئ. سبا به ستاسو پوښتنه په خوښۍ ومنو.",
   "errAnswersLimited": "د نن ورځې نوي ځوابونه پای ته ورسېدل؛ سبا به ستاسو پوښتنه په خوښۍ ومنو. د اپلیکېشن پاتې برخه، له تکراري پوښتنو او پخوانیو ځوابونو سره، شتون لري.",
