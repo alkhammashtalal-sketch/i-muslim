@@ -29,9 +29,10 @@ export const QR_TARGET: string | null = null
 
 export type StoreMark = { line: string; rtl: boolean; url: string }
 
-/** The foot's line and link for an interface language («✦» beside Arabic, «·» elsewhere: arabic-marks.ts sepOf). */
+/** The foot's line and link for an interface language («✦» beside Arabic, «·» elsewhere: the line has no number, so
+ *  Urdu keeps its approved «·», though arabic-marks.ts sepOf gives Urdu the star beside its digits). */
 export function storeMark(lang: string, android = isAndroid()): StoreMark {
   const l = (lang in APP_NAME_ON_IMAGE ? lang : 'ar') as Lang
   const s = storeLink(android)
-  return { line: `${APP_NAME_ON_IMAGE[l]}${sepOf(l)}${s.store}`, rtl: l === 'ar' || l === 'ur', url: QR_TARGET ?? s.url }
+  return { line: `${APP_NAME_ON_IMAGE[l]}${sepOf(l === 'ar' ? 'ar' : 'en')}${s.store}`, rtl: l === 'ar' || l === 'ur', url: QR_TARGET ?? s.url }
 }

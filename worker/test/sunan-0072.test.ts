@@ -92,7 +92,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
         ]
         expect(line.parts.map((p) => p.text), `${lang} ${k}`).toEqual(want)
         expect(line.text).toBe(want.join(sunanSep(lang)))
-        expect(line.sep).toBe(lang === 'ar' ? ' ✦ ' : ' · ')
+        expect(line.sep).toBe(lang === 'ar' || lang === 'ur' ? ' ✦ ' : ' · ') // Urdu's own digits too (add-on 0072-add152 §1)
         expect(line.spoken, `${lang} ${k}`).not.toMatch(/\{|undefined/)
       }
     }

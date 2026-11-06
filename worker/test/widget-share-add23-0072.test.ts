@@ -73,6 +73,8 @@ describe('§4.4–§4.5 the marks of the Arabic lines', () => {
   it('«✦» in Arabic, «·» elsewhere; Latin digits as Arabic-Indic', () => {
     expect(M.sepOf('ar')).toBe(' ✦ ')
     expect(M.sepOf('en')).toBe(' · ')
+    expect(M.sepOf('ur')).toBe(' ✦ ') // Urdu's own digits are Arabic-Indic too (add-on 0072-add152 §1)
+    expect(M.sepOf('bn')).toBe(' · ')
     expect(M.arabicIndicIn('ج10، ص29')).toBe('ج١٠، ص٢٩')
     expect(M.arabicIndicIn('«الزهد» ص99')).toBe('«الزهد» ص٩٩')
   })
