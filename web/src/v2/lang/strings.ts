@@ -326,7 +326,7 @@ const es: LangStrings = {
   requestSent: 'Tu solicitud ha llegado, gracias',
   requestLimited: 'Las solicitudes de hoy llegaron a su límite. Puedes solicitarlo mañana.',
   requestFailed: 'La solicitud no llegó. Inténtalo de nuevo.',
-  requestLetters: 'Escribe el nombre del idioma solo con letras, de 2 a 40.',
+  requestLetters: 'Escribe el nombre del idioma solo con letras, de 2 a 40 letras.',
   untilThen: 'Mientras tanto',
 }
 

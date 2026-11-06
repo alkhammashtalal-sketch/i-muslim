@@ -589,7 +589,7 @@ const es: AnswerStrings = {
   pinBestHint: 'Predeterminado: el más sólido y cercano a tu pregunta primero',
   pinAllTafsir: 'Todos los tafsires juntos',
   pinAllHadith: 'Todas las explicaciones juntas',
-  pinAllHint: 'Ordenados del más sólido y cercano al menos',
+  pinAllHint: 'Ordenados de más a menos sólido y cercano',
   pinNow: 'Fijado ahora',
   pinTafsirNote: 'Tu elección se guarda. Las explicaciones de hadices tienen su propia elección en Ajustes.',
   pinHadithNote: 'Tu elección se guarda. El tafsir de las aleyas tiene su propia elección en Ajustes.',
