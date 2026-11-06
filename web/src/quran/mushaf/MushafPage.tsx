@@ -12,6 +12,7 @@ import { isOpening, OPENING, pageSlots, slotCount, type Slot } from './layout'
 import { MUSHAF } from './strings'
 import type { HideLevel } from './hifz-store'
 import { WORD } from '../word-strings'
+import { ayahPopup } from '../ayah-popup'
 
 // One page of a print on clean paper (add-on 0072-add129 §7): no frame, header or ornament drawn by us. The words are
 // the glyph codes of the print's page font, on their lines, in order; the ayah-end mark is that font's own glyph; the
@@ -266,7 +267,7 @@ function QcfBody(props: Props & { words: QcfWord[] }) {
               const cls = `${sel ? ' is-selected' : ''}${rec ? ' is-reciting' : ''}${rec && w.t === 'word' && (w.o ? w.o.includes(reciting!.word) : reciting!.word === w.p) ? ' is-word' : ''}${hidden?.has(k) && !revealed?.has(k) ? ' is-hidden' : ''}${revealed?.has(k) ? ' is-revealed' : ''}${lit?.has(k) ? ' is-lit' : ''}`
               if (w.t === 'end')
                 return (
-                  <span key={key} role="button" tabIndex={0} className={`mw-end${cls}`} style={wordStyle} data-s={w.s} data-a={w.a} aria-label={ayahLabel(w.s, w.a)} aria-haspopup="dialog" onClick={() => props.onAyah(w.s, w.a)} onKeyDown={(ev) => {
+                  <span key={key} role="button" tabIndex={0} className={`mw-end${cls}`} style={wordStyle} data-s={w.s} data-a={w.a} aria-label={ayahLabel(w.s, w.a)} aria-haspopup={ayahPopup()} onClick={() => props.onAyah(w.s, w.a)} onKeyDown={(ev) => {
                     if (ev.key === 'Enter' || ev.key === ' ') {
                       ev.preventDefault()
                       props.onAyah(w.s, w.a)

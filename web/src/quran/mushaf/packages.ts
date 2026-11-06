@@ -32,7 +32,11 @@ import { getMushafPrefs, setEdition } from './editions'
 export type PrintKey = 'v4' | 'v2' | 'v1'
 export type Codes = 'v1' | 'v2'
 export const CODES: Record<PrintKey, Codes> = { v4: 'v2', v2: 'v2', v1: 'v1' }
-export type PkgError = 'integrity' | 'network' | 'offline' | 'quota' | 'storage' | 'manifest'
+// 'unavailable': the server answered every try, but not with the file (404, or the app's own page from a single-page
+// server): the file is not there yet, which «انقطع الاتصال» misnamed (add-on 0072-add148, morning-1.2 §6 item 2).
+export type PkgError = 'integrity' | 'network' | 'offline' | 'quota' | 'storage' | 'manifest' | 'unavailable'
+/** The error a download that got no file ends with: the server answered without it, or no answer came. */
+export const missingOr = (e: unknown, online: boolean): PkgError => ((e as { name?: string })?.name === 'Missing' ? 'unavailable' : online ? 'network' : 'offline')
 export type PkgStatus = 'none' | 'downloading' | 'partial' | 'failed' | 'ready'
 export type WordsState = 'none' | 'syncing' | 'synced' | 'unavailable' | 'failed'
 export type PkgView = {
@@ -163,7 +167,7 @@ export function createPackages(d: Deps) {
         const r = await d.fetch(it.url, { signal })
         // A missing file on a single-page server comes back as its page (200 text/html): not the file, so not kept.
         if (!r.ok || /text\/html/.test(r.headers.get('content-type') ?? '')) {
-          last = new Error(`HTTP ${r.status}`)
+          last = Object.assign(new Error(`HTTP ${r.status}`), { name: r.status === 404 || r.ok ? 'Missing' : 'Error' })
           continue
         }
         const b = await r.arrayBuffer()
@@ -211,7 +215,7 @@ export function createPackages(d: Deps) {
           b = await fetchChecked(it, key, abort.signal)
         } catch (e) {
           if ((e as { name?: string })?.name === 'AbortError') return
-          error = d.online() ? 'network' : 'offline'
+          error = missingOr(e, d.online())
           return
         }
         // A file whose SHA-256 is not the app's entry is never kept, and the download stops: nothing else is trusted

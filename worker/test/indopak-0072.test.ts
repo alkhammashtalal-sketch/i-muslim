@@ -255,11 +255,12 @@ describe('the Indo-Pak package manager (indopak.ts)', () => {
     expect(p.view().status).toBe('ready')
     expect(net.calls).toEqual(['https://app.test/mushaf/indopak/pages.json'])
   })
-  it('a server answering with its page (text/html) is not the file; no connection: «offline», nothing asked', async () => {
+  it('a server answering with its page (text/html) is not the file: «unavailable», not «network»; no connection: «offline», nothing asked', async () => {
     const net: Net = { calls: [], html: 'mushaf/indopak/font.otf' }
     const { p } = manager(net)
     await p.download()
-    expect(p.view()).toMatchObject({ status: 'failed', error: 'network', files: 0 })
+    // The file is not on the server (next before its files are deployed): not a dropped connection (morning-1.2 §6 item 2).
+    expect(p.view()).toMatchObject({ status: 'failed', error: 'unavailable', files: 0 })
     const off = manager({ calls: [], down: true })
     await off.p.download()
     expect(off.p.view()).toMatchObject({ status: 'none', error: 'offline' })

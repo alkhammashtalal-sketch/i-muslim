@@ -209,6 +209,19 @@ describe.skipIf(!HAVE)('the app\'s package manager (packages.ts), on the 1405 pr
     await p2.download('v1')
     expect(p2.view('v1').error).toBe('integrity')
   }, 60_000)
+  it('the server answers without the files (404, or its own page): «unavailable», not «network»; a 500 stays «network»', async () => {
+    // next before its /mushaf files are deployed answers with the app's page: «انقطع الاتصال» misnamed it (morning-1.2 §6 item 2).
+    for (const [answer, want] of [
+      [() => new Response('', { status: 404 }), 'unavailable'],
+      [() => new Response('<!doctype html>', { status: 200, headers: { 'content-type': 'text/html' } }), 'unavailable'],
+      [() => new Response('', { status: 500 }), 'network'],
+    ] as const) {
+      const net: Net = { calls: [], broken: (u) => (/\/p(4\d\d)\.woff2$/.test(u) ? answer() : null) }
+      const { p } = manager({ net })
+      await p.download('v1')
+      expect(p.view('v1')).toMatchObject({ status: 'failed', error: want })
+    }
+  }, 60_000)
   it('a partial download (the connection drops): what came is kept, a later press fetches only the rest', async () => {
     let fail = true
     const net: Net = { calls: [], broken: (u) => (fail && /\/p(4\d\d)\.woff2$/.test(u) ? 'throw' : null) }

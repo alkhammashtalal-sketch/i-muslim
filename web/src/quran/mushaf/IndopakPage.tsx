@@ -2,6 +2,7 @@ import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type Po
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
 import { WORD } from '../word-strings'
+import { ayahPopup } from '../ayah-popup'
 import { MUSHAF } from './strings'
 import { IP_FAMILY, SPLIT_AYAT, type IpIndex, type IpLine } from './indopak'
 import type { HideLevel } from './hifz-store'
@@ -144,7 +145,7 @@ export function IndopakPage(props: Props) {
                   const cls = `${sel ? ' is-selected' : ''}${rec ? ' is-reciting' : ''}${hid ? ' is-hidden' : ''}${props.revealed?.has(k) ? ' is-revealed' : ''}`
                   if (end)
                     return (
-                      <span key={j} role="button" tabIndex={0} className={`mw-end${cls}`} style={font} data-s={ss} data-a={aa} aria-label={ayahLabel(ss, aa)} aria-haspopup="dialog" onClick={() => props.onAyah(ss, aa)} onKeyDown={(ev) => {
+                      <span key={j} role="button" tabIndex={0} className={`mw-end${cls}`} style={font} data-s={ss} data-a={aa} aria-label={ayahLabel(ss, aa)} aria-haspopup={ayahPopup()} onClick={() => props.onAyah(ss, aa)} onKeyDown={(ev) => {
                         if (ev.key === 'Enter' || ev.key === ' ') {
                           ev.preventDefault()
                           props.onAyah(ss, aa)

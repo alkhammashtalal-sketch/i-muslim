@@ -169,10 +169,13 @@ export function createIndopak(d: IpDeps) {
     let error: PkgError | null = null
     for (const f of todo) {
       let b: ArrayBuffer | 'integrity' | null = null
+      let missing = false
       try {
         const r = await d.fetch(`${d.appOrigin}/${f.path}`, { signal })
         // A missing file on a single-page server comes back as its page (200 text/html): not the file.
-        b = r.ok && !/text\/html/.test(r.headers.get('content-type') ?? '') ? await checked(f, await r.arrayBuffer()) : null
+        const file = r.ok && !/text\/html/.test(r.headers.get('content-type') ?? '')
+        missing = !file && (r.ok || r.status === 404)
+        b = file ? await checked(f, await r.arrayBuffer()) : null
       } catch (e) {
         if ((e as { name?: string })?.name === 'AbortError') break
         b = null
@@ -182,7 +185,7 @@ export function createIndopak(d: IpDeps) {
         break
       }
       if (!b) {
-        error = d.online() ? 'network' : 'offline'
+        error = missing ? 'unavailable' : d.online() ? 'network' : 'offline'
         break
       }
       try {

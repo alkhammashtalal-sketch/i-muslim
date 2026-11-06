@@ -35,6 +35,7 @@ import { useTranslit } from './mushaf/translit'
 import { MORE, MUSHAF } from './mushaf/strings'
 import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
 import { IcMushaf } from './mushaf/icons'
+import { ayahPopup } from './ayah-popup'
 
 type Props = {
   sura: number
@@ -54,7 +55,7 @@ export function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
   const d = useReaderDisplay()
   const label = sura ? fmt(WORD[lang].ayahLabel, { n: numFmt(lang)(aya), name: sura }) : fmt(t.ayahButton, { n: numFmt(lang)(aya) })
   return (
-    <button type="button" className="ayah-num" aria-label={label} aria-haspopup="dialog">
+    <button type="button" className="ayah-num" aria-label={label} aria-haspopup={ayahPopup()}>
       <Mkp n={ayahDigits(aya, d.digits)} size={Math.round(28 * d.quran)} />
     </button>
   )

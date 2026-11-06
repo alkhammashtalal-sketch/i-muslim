@@ -53,13 +53,14 @@ function Preview({ e, page }: { e: Edition; page: number }) {
   )
 }
 
-const ERR: Record<PkgError, 'errIntegrity' | 'errNetwork' | 'errOffline' | 'errQuota' | 'errStorage' | 'errManifest'> = {
+const ERR: Record<PkgError, 'errIntegrity' | 'errNetwork' | 'errOffline' | 'errQuota' | 'errStorage' | 'errManifest' | 'errUnavailable'> = {
   integrity: 'errIntegrity',
   network: 'errNetwork',
   offline: 'errOffline',
   quota: 'errQuota',
   storage: 'errStorage',
   manifest: 'errManifest',
+  unavailable: 'errUnavailable',
 }
 
 /** What a package row does: the three prints' (packages.ts), or the Indo-Pak mushaf's (indopak.ts). */

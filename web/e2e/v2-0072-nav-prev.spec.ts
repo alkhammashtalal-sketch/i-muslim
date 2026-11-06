@@ -30,6 +30,22 @@ async function swipe(el: Locator, dx: number) {
   }, dx)
 }
 
+/** The same swipe on the element `sel` finds at the moment of the touch: a lesson rebuilds its card when its texts
+ *  arrive (lesson.js render, «reTexts»), and a card found a moment earlier may be gone by then, so a touch on it never
+ *  reaches the lesson (the cause of the intermittent failure in morning-1.2 §5). Found and touched in one evaluate. */
+async function swipeAt(page: Page, sel: string, dx: number) {
+  await page.evaluate(([sel, dx]) => {
+    const node = document.querySelector(sel as string)
+    if (!node) throw new Error(`no ${sel}`)
+    const r = node.getBoundingClientRect()
+    const x = r.left + r.width / 2
+    const y = r.top + Math.min(r.height / 2, 120)
+    const t = (cx: number) => new Touch({ identifier: 1, target: node, clientX: cx, clientY: y })
+    node.dispatchEvent(new TouchEvent('touchstart', { touches: [t(x)], changedTouches: [t(x)], bubbles: true }))
+    node.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [t(x + (dx as number))], bubbles: true }))
+  }, [sel, dx] as const)
+}
+
 /** Both at least 44 × 44, and «السابق» on the right of «التالي» in Arabic, on the left in English. */
 async function placed(prev: Locator, next: Locator, rtl: boolean) {
   const p = (await prev.boundingBox())!
@@ -156,15 +172,15 @@ test.describe('the lessons: a swipe both ways', () => {
     test(`«علّمني الوضوء» (${lang})`, async ({ page }) => {
       await openLesson(page, 'wudu', { data: wudu, lang, step: 2 })
       const rtl = lang === 'ar'
-      const card = page.locator('#lsn-wudu article.card')
-      await swipe(card, rtl ? 120 : -120)
+      const card = '#lsn-wudu article.card'
+      await swipeAt(page, card, rtl ? 120 : -120)
       await expect(page).toHaveURL(/step=3/)
-      await swipe(page.locator('#lsn-wudu article.card'), rtl ? -120 : 120)
+      await swipeAt(page, card, rtl ? -120 : 120)
       await expect(page).toHaveURL(/step=2/)
-      await swipe(page.locator('#lsn-wudu article.card'), rtl ? -120 : 120)
+      await swipeAt(page, card, rtl ? -120 : 120)
       await expect(page).toHaveURL(/step=1/)
       // the first step: no turning back past it
-      await swipe(page.locator('#lsn-wudu article.card'), rtl ? -120 : 120)
+      await swipeAt(page, card, rtl ? -120 : 120)
       await page.waitForTimeout(300)
       await expect(page).toHaveURL(/step=1/)
       const [prev, next] = [page.locator('#lsn-wudu .stepper .btn').first(), page.locator('#lsn-wudu .stepper .btn.primary')]
@@ -175,9 +191,9 @@ test.describe('the lessons: a swipe both ways', () => {
 
   test('«علّمني الصلاة» (fajr): the steps by a swipe', async ({ page }) => {
     await openLesson(page, 'prayer', { data: prayer, prayer: 'fajr', step: 2 })
-    await swipe(page.locator('#lsn-prayer article.card'), 120)
+    await swipeAt(page, '#lsn-prayer article.card', 120)
     await expect(page).toHaveURL(/step=3/)
-    await swipe(page.locator('#lsn-prayer article.card'), -120)
+    await swipeAt(page, '#lsn-prayer article.card', -120)
     await expect(page).toHaveURL(/step=2/)
   })
 })
