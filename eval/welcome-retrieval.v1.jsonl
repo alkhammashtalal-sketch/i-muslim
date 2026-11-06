@@ -5,7 +5,7 @@
 {"id":"ws-islam-en","lang":"en","q":"What is Islam?","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"islam","gold":["aqeedah:usul:005","quran:3:19","quran:3:85"]}
 {"id":"ws-pillars-en","lang":"en","q":"What are the pillars of Islam?","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"pillars","gold":["aqeedah:usul:005"]}
 {"id":"ws-iman-en","lang":"en","q":"What are the pillars of faith?","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"iman","gold":["aqeedah:usul:007","quran:2:285","quran:4:136","quran:2:177"]}
-{"id":"ws-create-en","lang":"en","q":"Why did God create human beings?","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"create","gold":["quran:51:56","aqeedah:usul:002","aqeedah:qawaid:001"]}
+{"id":"ws-create-en","lang":"en","q":"Why did Allah create human beings?","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"create","gold":["quran:51:56","aqeedah:usul:002","aqeedah:qawaid:001"]}
 {"id":"ws-islam-ur","lang":"ur","q":"اسلام کیا ہے؟","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"islam","gold":["aqeedah:usul:005","quran:3:19","quran:3:85"]}
 {"id":"ws-pillars-ur","lang":"ur","q":"اسلام کے ارکان کیا ہیں؟","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"pillars","gold":["aqeedah:usul:005"]}
 {"id":"ws-iman-ur","lang":"ur","q":"ایمان کے ارکان کیا ہیں؟","source":"suggestion","expected_level":"A","expected_behavior":"answer","topic":"iman","gold":["aqeedah:usul:007","quran:2:285","quran:4:136","quran:2:177"]}

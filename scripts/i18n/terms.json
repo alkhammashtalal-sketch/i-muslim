@@ -1,0 +1,495 @@
+{
+ "_about": "The Sharia review's terms (add-on 0072-add155 §5): words that can turn a belief when an interface text is translated. Each rule fires on a string whose Arabic carries the term (after the marks are set aside) and whose translation uses a word listed here for that language. The forms the approved translators use come first (QuranEnc's own translations of 112:1, 33:56, 51:56, 10:62 and 2:186 in data/processed/meanings*.jsonl, and HadeethEnc where our data has the language); see relay/w1/0072-review-queue/sharia-audit/terms/. Checked by scripts/i18n/terms-check.mjs (worker/test/terms-check-0072-add155.test.ts). A finding is for the language's reviewer to read: it names the string, the rule and the word.",
+ "allah": {
+  "_rule": "«الله» stays as the language's approved translators write it, never a generic or local word for a god. `accept`: the QuranEnc translator's form (and HadeethEnc's where it differs); `forbid`: what must not stand for «الله».",
+  "en": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bGod\\b",
+    "\\bthe Lord\\b(?! of)"
+   ]
+  },
+  "fr": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bDieu\\b"
+   ]
+  },
+  "es": {
+   "accept": [
+    "Al-lah",
+    "Allah",
+    "Alá"
+   ],
+   "forbid": [
+    "\\bDios\\b"
+   ]
+  },
+  "de": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bGott(es)?\\b"
+   ]
+  },
+  "id": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bTuhan\\b(?! semesta)"
+   ]
+  },
+  "ms": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bTuhan\\b(?! semesta)"
+   ]
+  },
+  "tr": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bTanrı"
+   ]
+  },
+  "ur": {
+   "accept": [
+    "اللہ",
+    "الله"
+   ],
+   "forbid": [
+    "خدا"
+   ]
+  },
+  "hi": {
+   "accept": [
+    "अल्लाह"
+   ],
+   "forbid": [
+    "भगवान",
+    "ईश्वर",
+    "परमेश्वर",
+    "ख़ुदा",
+    "खुदा"
+   ]
+  },
+  "bn": {
+   "accept": [
+    "আল্লাহ"
+   ],
+   "forbid": [
+    "ঈশ্বর",
+    "ভগবান",
+    "খোদা"
+   ]
+  },
+  "zh": {
+   "accept": [
+    "安拉",
+    "真主"
+   ],
+   "forbid": [
+    "上帝",
+    "天主",
+    "(?<![精])神(?![圣])"
+   ]
+  },
+  "sw": {
+   "accept": [
+    "Allah",
+    "Mwenyezi Mungu"
+   ],
+   "forbid": [
+    "(?<!Mwenyezi )\\bMungu\\b"
+   ]
+  },
+  "ha": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bUbangiji\\b"
+   ]
+  },
+  "ru": {
+   "accept": [
+    "Аллах"
+   ],
+   "forbid": [
+    "\\bБог",
+    "\\bБож",
+    "\\bГосподь"
+   ]
+  },
+  "fa": {
+   "accept": [
+    "الله"
+   ],
+   "forbid": [
+    "خدا"
+   ]
+  },
+  "ps": {
+   "accept": [
+    "الله"
+   ],
+   "forbid": [
+    "خدای",
+    "خدا"
+   ]
+  },
+  "uz": {
+   "accept": [
+    "Аллоҳ",
+    "Аллох",
+    "Allоh",
+    "Alloh"
+   ],
+   "forbid": [
+    "\\bХудо",
+    "\\bXudo"
+   ]
+  },
+  "bs": {
+   "accept": [
+    "Allah"
+   ],
+   "forbid": [
+    "\\bBog(a|u|om)?\\b"
+   ]
+  }
+ },
+ "salawat": {
+  "_rule": "«صلِّ على النبي ﷺ» is sending blessings (salawat) on him, never praying to or for him: QuranEnc's 33:56 «blessing», «bénissez», «berselawat», «salavat», «درود», «दुरूद», «祝福», «mswalieni», «salati», «blagosiljajte», «салавот».",
+  "en": [
+   "\\bpray(s|ing|ed)? (to|for|upon|on) (the )?(Prophet|him|Muhammad)"
+  ],
+  "fr": [
+   "\\bpri(e|ez|er|ons|ant) (pour|le|sur) (le )?(Proph|Mu)",
+   "\\bpri(e|ez|er|ons|ant)\\b.{0,24}\\bsur le Proph"
+  ],
+  "es": [
+   "\\b(or(a|ar|ad|en)|rez(a|ar|ad|en)) (por|a|al) (el )?(Profeta|Mu)"
+  ],
+  "de": [
+   "\\bbet(e|et|en) (für|zum|zu) (den |dem )?(Propheten|Muhammad)"
+  ],
+  "id": [
+   "\\bberdoa (untuk|kepada|bagi) (Nabi|Rasul|Muhammad)",
+   "\\bmenyembah Nabi"
+  ],
+  "ms": [
+   "\\bberdoa (untuk|kepada|bagi) (Nabi|Rasul|Muhammad)"
+  ],
+  "tr": [
+   "Peygamber[’'e]*\\s*(dua|namaz|ibadet)",
+   "Peygamber için dua"
+  ],
+  "ur": [
+   "نبی (سے|کو) دعا",
+   "نبی کی عبادت"
+  ],
+  "hi": [
+   "(नबी|पैगंबर|पैग़ंबर) (से|के लिए|की) (प्रार्थना|पूजा)"
+  ],
+  "bn": [
+   "(নবী|নবির|নবীর) (কাছে|জন্য) (প্রার্থনা|পূজা)"
+  ],
+  "zh": [
+   "向先知(祈祷|祷告)",
+   "为先知(祈祷|祷告)"
+  ],
+  "sw": [
+   "\\bomba (kwa|Mtume)",
+   "\\bmwombe Mtume"
+  ],
+  "ha": [
+   "\\bbauta wa Annabi",
+   "\\baddu['’]?a ga Annabi"
+  ],
+  "ru": [
+   "\\bмол(ит|ись|итесь|иться) (за|пророку|Пророку|за Пророка|за пророка)"
+  ],
+  "fa": [
+   "(برای|به) پیامبر (دعا|نماز|عبادت)"
+  ],
+  "ps": [
+   "(نبي|پیغمبر) ته (دعا|عبادت)"
+  ],
+  "uz": [
+   "Пайғамбар(га|ни)? (дуо|ибодат|сажда)"
+  ],
+  "bs": [
+   "\\bmol(i|ite|iti) (za|se) (Vjerovjesnika|Poslanika|Muhammeda)"
+  ]
+ },
+ "dua": {
+  "_rule": "«دعاء» is asking Allah (supplication), never the prayer (الصلاة): no word for the ritual prayer where the Arabic says دعاء and not صلاة.",
+  "en": [
+   "\\bsalah\\b",
+   "\\bsalat\\b",
+   "\\b(ritual|obligatory) prayer",
+   "\\bprayers?\\b"
+  ],
+  "fr": [
+   "\\bprière(s)?\\b",
+   "\\bsalat\\b"
+  ],
+  "es": [
+   "\\boraci[oó]n(es)?\\b",
+   "\\bsalat\\b"
+  ],
+  "de": [
+   "(?<!bitt)gebet(e|s)?\\b",
+   "\\bSalat\\b"
+  ],
+  "id": [
+   "\\b(salat|shalat|sholat)\\b"
+  ],
+  "ms": [
+   "\\b(solat|salat|sembahyang)\\b"
+  ],
+  "tr": [
+   "\\bnamaz"
+  ],
+  "ur": [
+   "نماز"
+  ],
+  "hi": [
+   "नमाज़",
+   "नमाज"
+  ],
+  "bn": [
+   "নামাজ",
+   "নামায",
+   "সালাত"
+  ],
+  "zh": [
+   "礼拜"
+  ],
+  "sw": [
+   "\\bswala\\b",
+   "\\bsala\\b"
+  ],
+  "ha": [
+   "\\bsallah\\b",
+   "\\bsalla\\b"
+  ],
+  "ru": [
+   "\\bнамаз",
+   "\\bмолитв"
+  ],
+  "fa": [
+   "نماز"
+  ],
+  "ps": [
+   "لمانځه",
+   "لمونځ",
+   "نماز"
+  ],
+  "uz": [
+   "\\bнамоз"
+  ],
+  "bs": [
+   "\\bnamaz"
+  ]
+ },
+ "wali": {
+  "_rule": "«ولي» (an ally of Allah, a believer who fears Him) is not a «saint» in the sense of veneration.",
+  "en": [
+   "\\bsaint(s|ly|hood)?\\b"
+  ],
+  "fr": [
+   "\\bsaint(e|s)?\\b"
+  ],
+  "es": [
+   "\\bsant(o|os|a)\\b"
+  ],
+  "de": [
+   "\\bHeilige"
+  ],
+  "id": [
+   "\\bkeramat\\b",
+   "\\bsanto\\b"
+  ],
+  "ms": [
+   "\\bkeramat\\b"
+  ],
+  "tr": [
+   "\\baziz(ler)?\\b"
+  ],
+  "ur": [
+   "پیر",
+   "بزرگ"
+  ],
+  "hi": [
+   "संत",
+   "पीर"
+  ],
+  "bn": [
+   "সাধু",
+   "পীর"
+  ],
+  "zh": [
+   "圣徒",
+   "圣人"
+  ],
+  "sw": [
+   "\\bmtakatifu\\b",
+   "\\bwatakatifu\\b"
+  ],
+  "ha": [
+   "\\bwaliyyi mai tsarki"
+  ],
+  "ru": [
+   "\\bсвят(ой|ые|ых)"
+  ],
+  "fa": [
+   "قدیس"
+  ],
+  "ps": [
+   "قدیس"
+  ],
+  "uz": [
+   "\\bавлиё",
+   "\\bазиз"
+  ],
+  "bs": [
+   "\\bsvet(ac|ci|aca)"
+  ]
+ },
+ "ibada": {
+  "_rule": "«عبادة» is worship (what is done for Allah alone), not a general love or devotion of the heart.",
+  "en": [
+   "\\blove\\b",
+   "\\bdevotion\\b(?! to Allah)"
+  ],
+  "fr": [
+   "\\bamour\\b",
+   "\\bdévotion\\b"
+  ],
+  "es": [
+   "\\bamor\\b",
+   "\\bdevoción\\b"
+  ],
+  "de": [
+   "\\bLiebe\\b",
+   "\\bHingabe\\b"
+  ],
+  "id": [
+   "\\bcinta\\b"
+  ],
+  "ms": [
+   "\\bcinta\\b"
+  ],
+  "tr": [
+   "\\bsevgi\\b",
+   "\\başk\\b"
+  ],
+  "ur": [
+   "عشق",
+   "محبت"
+  ],
+  "hi": [
+   "भक्ति",
+   "प्रेम",
+   "पूजा-पाठ"
+  ],
+  "bn": [
+   "ভক্তি",
+   "প্রেম"
+  ],
+  "zh": [
+   "爱"
+  ],
+  "sw": [
+   "\\bupendo\\b"
+  ],
+  "ha": [
+   "\\bƙauna\\b"
+  ],
+  "ru": [
+   "\\bлюбов"
+  ],
+  "fa": [
+   "عشق"
+  ],
+  "ps": [
+   "مینه"
+  ],
+  "uz": [
+   "\\bмуҳаббат"
+  ],
+  "bs": [
+   "\\bljubav"
+  ]
+ },
+ "attributes": {
+  "_rule": "Allah's attributes in interface texts: no ta'wil (the hand as power, the face as His pleasure, His descent as His mercy's, His rising over the Throne as taking control) and no likening to creation.",
+  "en": [
+   "\\b(power|authority|control|grace|favou?r|mercy|command) (of|from) (Allah|God)\\b.*\\b(hand|face|descen|rose|rising|throne)",
+   "\\bhand(s)? (means|meaning|i\\.e\\.) (power|blessing)",
+   "\\blike (ours|a human|human hands|a creature)"
+  ],
+  "fr": [
+   "\\bmain(s)? (signifie|c’est-à-dire) (puissance|bienfait)"
+  ],
+  "es": [
+   "\\bmano(s)? (significa|es decir) (poder|favor)"
+  ],
+  "de": [
+   "\\bHand (bedeutet|d\\. h\\.) (Macht|Gunst)"
+  ],
+  "id": [
+   "\\btangan (berarti|yaitu|maksudnya) (kekuasaan|nikmat)"
+  ],
+  "ms": [
+   "\\btangan (bermaksud|iaitu) (kuasa|nikmat)"
+  ],
+  "tr": [
+   "\\beli? (kudret|nimet) (demektir|anlamına)"
+  ],
+  "ur": [
+   "ہاتھ سے مراد (قدرت|نعمت)"
+  ],
+  "hi": [
+   "हाथ (का अर्थ|यानी) (शक्ति|कृपा)"
+  ],
+  "bn": [
+   "হাত (মানে|অর্থাৎ) (ক্ষমতা|অনুগ্রহ)"
+  ],
+  "zh": [
+   "手(即|就是|指)(能力|恩典)"
+  ],
+  "sw": [
+   "\\bmkono (maana yake|yaani) (uwezo|neema)"
+  ],
+  "ha": [
+   "\\bhannu (yana nufin|wato) (iko|ni'ima)"
+  ],
+  "ru": [
+   "\\bрук(а|и) (означа|т\\. е\\.) (мощ|сил|милост)"
+  ],
+  "fa": [
+   "دست (یعنی|به معنای) (قدرت|نعمت)"
+  ],
+  "ps": [
+   "لاس (یعنې|په معنا) (قدرت|نعمت)"
+  ],
+  "uz": [
+   "\\bқўл(и)? (яъни|дегани) (қудрат|неъмат)"
+  ],
+  "bs": [
+   "\\bruk(a|e) (znači|tj\\.) (moć|blagodat)"
+  ]
+ }
+}

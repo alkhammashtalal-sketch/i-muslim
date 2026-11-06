@@ -86,7 +86,7 @@ const en: MawaqifStrings = {
   voiceBody: 'Say one of these phrases to Siri and the app opens at the dhikr.',
   voiceSteps: ['Say "Hey Siri", then one of the phrases below.', 'The first time, Siri may ask whether to open Muslim. Allow it once.'],
   carTitle: 'As you get in the car',
-  carBody: 'When your phone connects to the car (Bluetooth or CarPlay), the travel prayer opens by itself. You set this up in Shortcuts.',
+  carBody: 'When your phone connects to the car (Bluetooth or CarPlay), the travel supplication opens by itself. You set this up in Shortcuts.',
   carSteps: ['Open Shortcuts, then Automation, then New Automation.', 'Choose CarPlay or Bluetooth and your car, then When Connected.', 'Choose Run Immediately.', 'Add the action "Open a situation\'s dhikr" from Muslim and choose Travel.'],
   nfcTitle: 'With an NFC tag',
   nfcBody: 'Like a hang tag: stick it in the car or by your bed, bring the phone close and the dhikr you chose opens. Any NFC tag will do.',

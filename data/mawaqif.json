@@ -151,7 +151,7 @@
      "id": "dua",
      "name": {
       "ar": "دعاء السفر",
-      "en": "The travel prayer",
+      "en": "The travel supplication",
       "ur": "سفر کی دعا",
       "id": "Doa safar",
       "ms": "Doa musafir",
@@ -345,7 +345,7 @@
        "attribution": "الرواية الأولى رواها مسلم، والرواية الثانية متفق عليها، والرواية الثالثة رواها مسلم",
        "intro": {
         "ar": "إذا رجعت تقول دعاء السفر، وتزيد:",
-        "en": "On the way back, say the travel prayer and add:",
+        "en": "On the way back, say the travel supplication and add:",
         "ur": "واپسی پر سفر کی دعا پڑھیں اور یہ اضافہ کریں:",
         "id": "Saat pulang, ucapkan doa safar dan tambahkan:",
         "ms": "Ketika pulang, ucapkan doa musafir dan tambahkan:",
@@ -1548,7 +1548,7 @@
      "id": "guest",
      "name": {
       "ar": "دعاء الضيف لأهل الطعام",
-      "en": "The guest’s prayer for the hosts",
+      "en": "The guest’s supplication for the hosts",
       "ur": "مہمان کی دعا میزبانوں کے لیے",
       "id": "Doa tamu untuk tuan rumah",
       "ms": "Doa tetamu untuk tuan rumah",
