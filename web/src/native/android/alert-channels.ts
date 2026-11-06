@@ -71,17 +71,17 @@ const ENTRY_TEXT_BASE: Record<BaseLang, { title: string; hint: string; channel: 
   },
   fr: {
     title: 'Un canal à part pour l’alerte de l’heure de prière',
-    hint: 'L’alerte à l’entrée de chacune des cinq prières arrive sur un canal à part, d’importance élevée : tu peux laisser ce canal seul passer outre Ne pas déranger dans les réglages de l’appareil pour Muslim, sous « Entrée de l’heure de prière ». Le lever du soleil, la lecture du jour et les adhkar n’en font pas partie.',
+    hint: 'L’alerte à l’entrée de chacune des cinq prières arrive sur un canal à part, d’importance élevée : vous pouvez autoriser ce seul canal à passer outre « Ne pas déranger » dans les réglages de l’appareil pour Muslim, sous « Entrée de l’heure de prière ». Le lever du soleil, la lecture du jour et les adhkar n’en font pas partie.',
     channel: 'Entrée de l’heure de prière',
   },
   es: {
     title: 'Un canal propio para el aviso de la hora de oración',
-    hint: 'El aviso al entrar cada una de las cinco oraciones llega por un canal propio de importancia alta, así que puedes dejar que solo ese canal pase No molestar en los ajustes del dispositivo para Muslim, en «Entra la hora de oración». No incluye la salida del sol, la lectura del día ni los adhkar.',
-    channel: 'Entra la hora de oración',
+    hint: 'El aviso al entrar cada una de las cinco oraciones llega por un canal propio de importancia alta, así que puedes dejar que solo ese canal pase «No molestar» en los ajustes del dispositivo para Muslim, en «Inicio de la hora de oración». No incluye la salida del sol, la lectura del día ni los adhkar.',
+    channel: 'Inicio de la hora de oración',
   },
   bn: {
     title: 'ওয়াক্ত শুরুর বিজ্ঞপ্তির জন্য আলাদা চ্যানেল',
-    hint: 'পাঁচ ওয়াক্ত নামাজের সময় শুরুর বিজ্ঞপ্তি উচ্চ গুরুত্বের একটি আলাদা চ্যানেলে আসে, তাই ডিভাইসের সেটিংসে মুসলিমের «নামাজের সময় শুরু» চ্যানেলটিকে একাই «বিরক্ত করবেন না» পেরোতে দিতে পারেন। সূর্যোদয়, অংশ ও জিকির এতে নেই।',
+    hint: 'পাঁচ ওয়াক্ত নামাজের সময় শুরুর বিজ্ঞপ্তি উচ্চ গুরুত্বের একটি আলাদা চ্যানেলে আসে, তাই ডিভাইসের সেটিংসে মুসলিমের «নামাজের সময় শুরু» চ্যানেলটিকে একাই «বিরক্ত করবেন না» পেরোতে দিতে পারেন। সূর্যোদয়, অংশ ও যিকির এতে নেই।',
     channel: 'নামাজের সময় শুরু',
   },
   hi: {

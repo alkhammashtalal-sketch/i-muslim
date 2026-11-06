@@ -156,8 +156,8 @@ const fr: NameCardStrings = {
   evidence: 'La preuve',
   meaning: 'Le sens du nom selon les savants',
   salaf: 'Des paroles des Salaf sur ce nom',
-  heart: 'Son effet sur ton cœur',
-  dua: 'Invoque Allah par ce nom',
+  heart: 'Son effet sur votre cœur',
+  dua: 'Invoquez Allah par ce nom',
   tafsir: 'Tafsir du verset',
   readMore: 'Continuer la lecture',
   quoteInArabic: 'Le texte est en arabe, tel que dans sa source',
@@ -168,22 +168,22 @@ const fr: NameCardStrings = {
 }
 
 const es: NameCardStrings = {
-  today: 'El Nombre de Allah de hoy',
-  other: 'Uno de los nombres de Allah',
+  today: 'El Nombre de Al-lah de hoy',
+  other: 'Uno de los nombres de Al-lah',
   ofCount: '{n} de {count}',
-  cardLabel: 'El Nombre de Allah de hoy: {name}',
+  cardLabel: 'El Nombre de Al-lah de hoy: {name}',
   evidence: 'La prueba',
   meaning: 'El significado del nombre según los sabios',
   salaf: 'De los dichos de los Salaf sobre el nombre',
   heart: 'Su efecto en tu corazón',
-  dua: 'Invoca a Allah con él',
+  dua: 'Invoca a Al-lah con él',
   tafsir: 'Tafsir de la aleya',
   readMore: 'Seguir leyendo',
   quoteInArabic: 'El texto está en árabe, como en su fuente',
   meaningSunnah: 'De la Sunna sobre el significado del nombre',
   share: 'Compartir',
   shareLabel: 'Compartir «{name}»',
-  navLabel: 'Los nombres de Allah',
+  navLabel: 'Los nombres de Al-lah',
 }
 
 const bn: NameCardStrings = {
@@ -196,7 +196,7 @@ const bn: NameCardStrings = {
   salaf: 'এই নাম সম্পর্কে সালাফের উক্তি থেকে',
   heart: 'আপনার হৃদয়ে এর প্রভাব',
   dua: 'এই নামে আল্লাহকে ডাকুন',
-  tafsir: 'আয়াতের তাফসির',
+  tafsir: 'আয়াতের তাফসীর',
   readMore: 'আরও পড়ুন',
   quoteInArabic: 'পাঠটি আরবিতে, যেমন তার উৎসে আছে',
   meaningSunnah: 'নামটির অর্থ বিষয়ে সুন্নাহ থেকে',

@@ -16,6 +16,8 @@ import { deleteIndopak, indopak, INDOPAK, IP_BYTES, ipNumbersDrawn, useIndopakBu
 import { INDOPAK_ON } from './indopak-flag'
 import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
+import { DISPLAY } from '../../v2/reading/display-strings'
+import { digitsIn } from '../../i18n/digits'
 
 // The reader's sheets (add-on 0072-add129 §4–§6): «المصاحف» with each print as an optional package (Talal, 5 Nov
 // 2026: its size before it downloads, an online preview first, progress and stop, resume, delete, and a print chosen
@@ -321,7 +323,9 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen
           <div key={m.key} className="ms-row-wrap">
             <button type="button" className="ms-row" aria-pressed={prefs.edition === 'text' && riwaya === m.key} onClick={() => toText(m.key)} data-testid={`riwaya-${m.key}`}>
               <span className="ms-t">{ar ? m.riwaya.ar : m.riwaya.latn}</span>
-              <span className="ms-s">{ar ? m.edition.ar : m.edition.latn}</span>
+              {/* the edition in the reader's language (DISPLAY.mushafEdition, as «الخط والحجم» shows it), never the data's
+                  English `latn`, which showed «the Complex's computer font, version …» in Bengali and the other six */}
+              <span className="ms-s">{ar ? m.edition.ar : fmt(DISPLAY[lang].mushafEdition, { v: digitsIn(m.version, lang) })}</span>
             </button>
             {['warsh', 'qalun', 'douri', 'shubah'].includes(m.key) && (
               <button type="button" className="btn btn-quiet" onClick={() => onAbout(m.key)}>

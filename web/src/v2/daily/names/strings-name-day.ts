@@ -241,8 +241,8 @@ const fr: NameDayStrings = {
 }
 
 const es: NameDayStrings = {
-  title: 'Uno de los nombres de Allah',
-  cardLabel: 'Uno de los nombres de Allah: {name}',
+  title: 'Uno de los nombres de Al-lah',
+  cardLabel: 'Uno de los nombres de Al-lah: {name}',
   evidence: 'Evidencia',
   meaningAyah: 'Evidencia coránica del significado, no de la forma del nombre',
   duaQuran: 'Una súplica del Corán',
@@ -255,7 +255,7 @@ const es: NameDayStrings = {
   prev: 'Nombre anterior',
   next: 'Nombre siguiente',
   allNames: 'Todos los nombres',
-  orderIntro: 'Aquí siguen el orden de la tarjeta diaria «Uno de los nombres de Allah», en {n} entradas, cada una abre su página; al final, un apéndice que no entra en la tarjeta.',
+  orderIntro: 'Aquí siguen el orden de la tarjeta diaria «Uno de los nombres de Al-lah», en {n} entradas, cada una abre su página; al final, un apéndice que no entra en la tarjeta.',
   appendixTitle: 'Nombres en construcción posesiva, o cuya inclusión se discute',
   appendixNote: 'Nota del apéndice',
   inBook: 'Este nombre en {book}',
@@ -275,7 +275,7 @@ const bn: NameDayStrings = {
   meaningAyah: 'অর্থের কুরআনি দলিল, নামের শব্দের নয়',
   duaQuran: 'কুরআন থেকে একটি দোয়া',
   praiseQuran: 'কুরআন থেকে একটি প্রশংসা',
-  duaSunnah: 'সুন্নাহ থেকে একটি দোয়া বা জিকির',
+  duaSunnah: 'সুন্নাহ থেকে একটি দোয়া বা যিকির',
   moreTafsir: 'এই আয়াতে {name}-এর বাকি অংশ',
   madeHeading: 'অ্যাপের প্রস্তুত করা শিক্ষামূলক ব্যাখ্যা, আলেমদের থেকে উদ্ধৃত নয়',
   inArabic: 'ব্যাখ্যাটি আরবিতে পাওয়া যায়',

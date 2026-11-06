@@ -15,7 +15,7 @@ const MIC_BASE: Record<BaseLang, S> = {
   ms: { voiceAutoStop: 'Sila bercakap; rakaman berhenti sendiri apabila anda diam' },
   tr: { voiceAutoStop: 'Konuşun; sustuğunuzda kayıt kendiliğinden durur' },
   fr: { voiceAutoStop: 'Parlez ; l’enregistrement s’arrête de lui-même quand vous vous taisez' },
-  es: { voiceAutoStop: 'Hable; la grabación se detiene sola cuando guarde silencio' },
+  es: { voiceAutoStop: 'Habla; la grabación se detiene sola cuando te calles' },
   bn: { voiceAutoStop: 'কথা বলুন; আপনি চুপ করলে রেকর্ডিং নিজেই থেমে যাবে' },
   hi: { voiceAutoStop: 'बोलिए; आपके चुप होने पर रिकॉर्डिंग अपने आप रुक जाएगी' },
 }

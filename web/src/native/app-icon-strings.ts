@@ -71,7 +71,7 @@ const APP_ICON_TEXT_BASE: Record<BaseLang, AppIconText> = {
     section: 'Icono de la app',
     hint: 'Tu dispositivo muestra un aviso al cambiarlo.',
     names: { ornate: 'Ornamentado', classic: 'Clásico', framed: 'Enmarcado', ivory: 'Marfil' },
-    isDefault: 'Predeterminado',
+    isDefault: 'Por defecto',
     error: 'No se pudo cambiar el icono ahora.',
   },
   bn: {

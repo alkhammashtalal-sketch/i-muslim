@@ -48,16 +48,16 @@ const IP_STRINGS_BASE: Record<BaseLang, IpStrings> = {
     failed: 'Bu mushaf cihazınızda açılamadı. «Mushaflar»dan yeniden indirin.',
   },
   fr: {
-    name: 'Mushaf «Hafs Nastaliq» du Complexe du roi Fahd',
+    name: 'Mushaf « Hafs Nastaliq » du Complexe du Roi Fahd',
     line: 'Graphie indo-pakistanaise — Hafs ‘an ‘Asim',
     layout: '610 pages de 15 lignes, selon les pages du fichier du Complexe.',
     failed: 'Ce Mushaf n’a pas pu s’ouvrir sur votre appareil. Téléchargez-le de nouveau depuis «Mushafs».',
   },
   es: {
-    name: 'Mushaf «Hafs Nastaliq» del Complejo Rey Fahd',
+    name: 'Mushaf «Hafs Nastaliq» del Complejo del Rey Fahd',
     line: 'Grafía indopakistaní — Hafs ‘an ‘Asim',
     layout: '610 páginas de 15 líneas, según las páginas del archivo del Complejo.',
-    failed: 'Este Mushaf no se pudo abrir en su dispositivo. Descárguelo de nuevo desde «Mushafs».',
+    failed: 'Este Mushaf no se pudo abrir en tu dispositivo. Descárgalo de nuevo desde «Mushafs».',
   },
   bn: {
     name: 'বাদশাহ ফাহাদ কমপ্লেক্সের «হাফস নাস্তালিক» মুসহাফ',
@@ -66,7 +66,7 @@ const IP_STRINGS_BASE: Record<BaseLang, IpStrings> = {
     failed: 'এই মুসহাফ আপনার ডিভাইসে খোলা গেল না। «মুসহাফসমূহ» থেকে আবার ডাউনলোড করুন।',
   },
   hi: {
-    name: 'शाह फ़हद कॉम्प्लेक्स का «हफ़्स नस्तालीक़» मुसहफ़',
+    name: 'किंग फ़हद कॉम्प्लेक्स का «हफ़्स नस्तालीक़» मुसहफ़',
     line: 'भारतीय/पाकिस्तानी लिपि — हफ़्स अन आसिम',
     layout: '610 पृष्ठ, हर पृष्ठ पर 15 पंक्तियाँ, कॉम्प्लेक्स की फ़ाइल के पृष्ठों के अनुसार।',
     failed: 'यह मुसहफ़ आपके डिवाइस पर नहीं खुल सका। «मुसहफ़» से इसे फिर डाउनलोड करें।',

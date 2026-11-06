@@ -206,8 +206,8 @@ const fr: PlayerStrings = {
   nowPlaying: 'Récitation en cours',
   title: 'Récitation',
   minimise: 'Réduire',
-  changeReciter: 'Changer de récitant',
-  pickReciter: 'Choisir le récitant',
+  changeReciter: 'Changer de récitateur',
+  pickReciter: 'Choisir le récitateur',
   ayahOf: 'Verset {n} sur {m}',
   litWith: 'Le verset s’éclaire avec la récitation',
   tapForTafsir: 'Touchez le verset pour lire son tafsir',
@@ -238,7 +238,7 @@ const es: PlayerStrings = {
   pickReciter: 'Elegir recitador',
   ayahOf: 'Aleya {n} de {m}',
   litWith: 'La aleya se ilumina con la recitación',
-  tapForTafsir: 'Toque la aleya para leer su tafsir',
+  tapForTafsir: 'Toca la aleya para leer su tafsir',
   prevAyah: 'Aleya anterior',
   nextAyah: 'Aleya siguiente',
   repeat: 'Repetir la aleya',
@@ -254,7 +254,7 @@ const es: PlayerStrings = {
   sleep: 'Temporizador',
   sleepOff: 'Desactivado',
   sleepMin: '{n} min',
-  tapToChange: 'Toque para cambiar',
+  tapToChange: 'Toca para cambiar',
 }
 
 const bn: PlayerStrings = {

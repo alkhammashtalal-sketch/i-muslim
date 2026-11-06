@@ -1,5 +1,5 @@
 /* The App Shortcuts' phrases (reply 0050 د); ${applicationName} is the name under the icon. */
-"Travel prayer in ${applicationName}" = "Prière du voyage dans ${applicationName}";
+"Travel prayer in ${applicationName}" = "Invocation du voyage dans ${applicationName}";
 "Sleep adhkar in ${applicationName}" = "Adhkar du sommeil dans ${applicationName}";
 "Waking adhkar in ${applicationName}" = "Adhkar du réveil dans ${applicationName}";
 "Entering home in ${applicationName}" = "Entrer chez soi dans ${applicationName}";

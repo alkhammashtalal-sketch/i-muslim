@@ -30,17 +30,17 @@ const hi: Strings = {
   fromCache: 'सहेजा गया उत्तर',
   originalSource: 'मूल स्रोत ↗',
   meaningAyah: 'अंग्रेज़ी में अर्थ · Sahih International',
-  meaningHadith: 'अंग्रेज़ी अनुवाद · नबवी हदीसों का विश्वकोश (HadeethEnc)',
+  meaningHadith: 'अंग्रेज़ी अनुवाद · अनूदित नबवी हदीस विश्वकोश (HadeethEnc)',
   plainExplanation: 'सरल व्याख्या',
   generatedTag: 'ऊपर के पाठों से बनाई गई व्याख्या',
   explanationRefs: 'संदर्भ',
   tafsirFrom: 'प्रयुक्त तफ़सीर',
-  fullText: 'पूरा पाठ',
-  copyWithRef: 'स्रोत सहित कॉपी करें',
+  fullText: 'संपूर्ण पाठ',
+  copyWithRef: 'संदर्भ सहित कॉपी करें',
   copied: 'कॉपी हो गया',
   share: 'साझा करें',
   report: 'त्रुटि की सूचना दें',
-  askScholar: 'किसी आलिम से पूछें',
+  askScholar: 'सक्षम संस्था से पूछें',
   disclaimer: 'यह उत्तर एक स्वीकृत स्रोत से लिया गया है और फ़तवा नहीं है।',
 
   referralTitle: 'इस प्रश्न के लिए किसी सक्षम संस्था से फ़तवा आवश्यक है',
@@ -91,7 +91,7 @@ const hi: Strings = {
   language: 'भाषा',
   reviewedLang: 'समीक्षित',
   mtLang: 'मशीनी अनुवाद',
-  langNote: '“मशीनी अनुवाद” चिह्नित भाषाओं में मूल अरबी पाठ हमेशा दिखाया जाता है, और शरई शब्द व्याख्या के साथ अरबी में ही रहते हैं।',
+  langNote: '«मशीनी अनुवाद» चिह्नित भाषाओं में मूल अरबी पाठ हमेशा दिखाया जाता है, और शरई शब्द व्याख्या के साथ अरबी में ही रहते हैं।',
   fontSize: 'पाठ का आकार',
   fontSmall: 'छोटा',
   fontMedium: 'मध्यम',
@@ -113,7 +113,7 @@ const hi: Strings = {
   demoCap: 'सेवा रुकी (मासिक सीमा)',
   demoServer: 'कनेक्शन त्रुटि',
 
-  fullTextTitle: 'पूरा पाठ',
+  fullTextTitle: 'संपूर्ण पाठ',
   arabicText: 'अरबी पाठ',
   englishText: 'अंग्रेज़ी',
   before: 'पहले',
@@ -132,12 +132,12 @@ const hi: Strings = {
   reportPrivacy: 'हम केवल अंश संख्या और कारण भेजते हैं — आपका प्रश्न या कोई व्यक्तिगत डेटा नहीं।',
 
   installTitle: 'ऐप इंस्टॉल करें',
-  iosStep1: 'ब्राउज़र के नीचे शेयर बटन दबाएँ',
-  iosStep2: '“होम स्क्रीन में जोड़ें” चुनें',
-  iosStep3: '“जोड़ें” दबाएँ',
+  iosStep1: 'सफ़ारी ब्राउज़र के नीचे शेयर बटन दबाएँ',
+  iosStep2: '«होम स्क्रीन में जोड़ें» चुनें',
+  iosStep3: '«जोड़ें» दबाएँ',
   androidButton: 'इंस्टॉल करें',
   installed: 'ऐप इंस्टॉल है',
-  installFallback: 'ब्राउज़र का मेनू खोलें और “ऐप इंस्टॉल करें” या “होम स्क्रीन में जोड़ें” चुनें।',
+  installFallback: 'ब्राउज़र का मेनू खोलें और «ऐप इंस्टॉल करें» या «होम स्क्रीन में जोड़ें» चुनें।',
 
   aboutTitle: '«मुस्लिम» ऐप के बारे में',
   howTitle: "«पूछें» कैसे जवाब देता है",
@@ -252,7 +252,7 @@ const hi: Strings = {
   mukhtasarTitle: "अल-मुख़्तसर फ़ी तफ़सीरिल क़ुरआनिल करीम", // reply 0031-add9: behind MUKHTASAR_PUBLIC
   mukhtasarSource: "स्रोत: अल-मुख़्तसर वेबसाइट ↗",
   mukhtasarPublisher: "तफ़सीर सेंटर फ़ॉर क़ुरआनिक स्टडीज़", // reply 0031-add14: the publisher of al-Mukhtasar on QuranEnc
-  meaningMine: 'आयत का अर्थ', // command 22: the meaning in the reader's language (seven languages)
+  meaningMine: 'आयत का हिंदी अर्थ', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "क़ुरआन करीम विश्वकोश, संस्करण {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "फ़ुटनोट",
   meaningEnButton: 'अंग्रेज़ी में अर्थ',
@@ -260,11 +260,11 @@ const hi: Strings = {
   meaningArchive: 'आयात परियोजना का संग्रह',
   speakMeaningArchive: 'आयत का अर्थ, आयात परियोजना के संग्रह से',
   howFoundMeanings: 'सात भाषाओं में आयतों का अर्थ आयात परियोजना में अपनाए गए अनुवादों से है; अंग्रेज़ी में Sahih International से; हिंदी में अंग्रेज़ी दिखाई जाती है।',
-  explainBoxTitle: "तफ़सीर अल-मुयस्सर की सरल मशीनी व्याख्या",
+  explainBoxTitle: "तफ़सीर अल-मुयस्सर से सरल मशीनी व्याख्या",
   explainSource: "स्रोत: तफ़सीर अल-मुयस्सर ↗",
   explainUnavailable: "व्याख्या अभी तैयार नहीं हो सकी। ऊपर तफ़सीर अल-मुयस्सर ही संदर्भ है।",
   badgeMTUntested: "मशीनी अनुवाद — अपरीक्षित भाषा",
-  aboutLanguages: "इंटरफ़ेस दस भाषाओं में है: अरबी और अंग्रेज़ी समीक्षित हैं, और बाक़ी आठ मशीनी अनुवाद हैं। आयतों के अर्थ अरबी के अलावा {m} में हैं, «क़ुरआन विश्वकोश» और किंग सऊद विश्वविद्यालय की «आयात परियोजना» से। तफ़सीर «अल-मुख़्तसर» का अनुवाद {x} में है। और हदीसें अपनी व्याख्या के साथ {h} में हैं, जितनी «अनूदित नबवी हदीस विश्वकोश» ने अनुवाद की हैं। ये सब प्रकाशित अनुवाद हैं; हम किसी आयत या हदीस का मशीनी अनुवाद नहीं करते। कुछ आयतों के लिए अत-तफ़सीर अल-मुयस्सर का समीक्षित मशीनी अनुवाद है, स्पष्ट चिह्न के साथ।",
+  aboutLanguages: "इंटरफ़ेस दस भाषाओं में है: अरबी और अंग्रेज़ी समीक्षित हैं, और बाक़ी आठ मशीनी अनुवाद हैं। आयतों के अर्थ अरबी के अलावा {m} में हैं, «क़ुरआन करीम विश्वकोश» और किंग सऊद विश्वविद्यालय की «आयात परियोजना» से। तफ़सीर «अल-मुख़्तसर» का अनुवाद {x} में है। और हदीसें अपनी व्याख्या के साथ {h} में हैं, जितनी «अनूदित नबवी हदीस विश्वकोश» ने अनुवाद की हैं। ये सब प्रकाशित अनुवाद हैं; हम किसी आयत या हदीस का मशीनी अनुवाद नहीं करते। कुछ आयतों के लिए तफ़सीर अल-मुयस्सर का समीक्षित मशीनी अनुवाद है, स्पष्ट चिह्न के साथ।",
   langCount: {"one": "{n} भाषा", "other": "{n} भाषाओं"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage
@@ -272,7 +272,7 @@ const hi: Strings = {
 
   // Explain on request for any passage (CLAUDE.md §3 rule 12)
   simplify: "मेरे लिए आसान करें",
-  explainFrom: "{source} की सरल मशीनी व्याख्या",
+  explainFrom: "{source} से सरल मशीनी व्याख्या",
   explainSourceLink: "स्रोत: {source} ↗",
   machineExplanation: "मशीनी व्याख्या",
 
@@ -305,7 +305,7 @@ const hi: Strings = {
   speakAyahSlot: "क़ुरआन की एक आयत, आपकी स्क्रीन पर है।",
   speakQuoteSlot: "एक उद्धृत पाठ, आपकी स्क्रीन पर है।",
   speakHadithSlot: "एक हदीस, आपकी स्क्रीन पर है।",
-  speakMuyassar: "अत-तफ़सीर अल-मुयस्सर:",
+  speakMuyassar: "तफ़सीर अल-मुयस्सर:",
   speakMeaningEn: "अंग्रेज़ी में इसका अर्थ, सहीह इंटरनेशनल से:",
   speakMachineMuyassar: 'यह तफ़सीर अल-मुयस्सर का मशीनी अनुवाद है, जो स्वतंत्र समीक्षा में सफल रहा।',
   speakMachinePassage: "यह इस अंश की एक सरल मशीनी व्याख्या है।",

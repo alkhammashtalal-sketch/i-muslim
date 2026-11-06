@@ -14,7 +14,7 @@
     <string name="widget_tasbih_name">Tasbih</string>
     <string name="widget_tasbih_desc">Cuenta desde el propio widget</string>
     <string name="widget_adhkar_name">Adhkar del momento</string>
-    <string name="widget_adhkar_desc">Los de la mañana tras Fajr, los de la tarde tras Asr</string>
+    <string name="widget_adhkar_desc">Los de la mañana tras Fayr, los de la tarde tras Asr</string>
     <string name="widget_mawaqif_name">Adhkar</string>
     <string name="widget_mawaqif_desc">Abra los adhkar del viaje, del sueño y más con un toque</string>
     <string name="widget_open_app">Abre la aplicación para actualizar los horarios</string>

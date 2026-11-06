@@ -12,7 +12,7 @@ const WELCOME_BASE: Record<BaseLang, WelcomeStrings> = {
   id: { start: 'Mulai', again: 'Halaman sambutan', label: 'Selamat datang di Muslim' },
   ms: { start: 'Mula', again: 'Halaman alu-aluan', label: 'Selamat datang ke Muslim' },
   tr: { start: 'Başla', again: 'Karşılama sayfası', label: 'Muslim’e hoş geldiniz' },
-  fr: { start: 'Commencer', again: 'Page d’accueil', label: 'Bienvenue dans Muslim' },
+  fr: { start: 'Commencer', again: 'Page de bienvenue', label: 'Bienvenue dans Muslim' },
   es: { start: 'Empezar', again: 'Página de bienvenida', label: 'Bienvenido a Muslim' },
   bn: { start: 'শুরু করুন', again: 'স্বাগত পাতা', label: 'মুসলিম-এ স্বাগতম' },
   hi: { start: 'शुरू करें', again: 'स्वागत पृष्ठ', label: 'मुस्लिम में आपका स्वागत है' },

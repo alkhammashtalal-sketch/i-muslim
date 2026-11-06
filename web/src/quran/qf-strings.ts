@@ -59,7 +59,7 @@ const QF_NO_OFFLINE_BASE: Record<BaseLang, string> = {
   id: 'Tilawah qari ini hanya dapat didengar secara daring dan tidak dapat diunduh untuk didengar luring.',
   ms: 'Bacaan qari ini hanya boleh didengar dalam talian dan tidak boleh dimuat turun untuk didengar luar talian.',
   tr: 'Bu kârinin tilaveti yalnızca çevrimiçi dinlenebilir; çevrimdışı dinlemek için indirilemez.',
-  fr: 'Ce récitant s’écoute en ligne seulement ; sa récitation ne se télécharge pas pour une écoute hors ligne.',
+  fr: 'Ce récitateur s’écoute en ligne seulement ; sa récitation ne se télécharge pas pour une écoute hors ligne.',
   es: 'Este recitador solo se escucha en línea; su recitación no se descarga para escucharla sin conexión.',
   bn: 'এই ক্বারীর তিলাওয়াত শুধু অনলাইনে শোনা যায়; অফলাইনে শোনার জন্য ডাউনলোড হয় না।',
   hi: 'इस क़ारी की तिलावत केवल ऑनलाइन सुनी जा सकती है; ऑफ़लाइन सुनने के लिए डाउनलोड नहीं होती।',

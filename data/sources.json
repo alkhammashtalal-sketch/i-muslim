@@ -54,7 +54,7 @@
     "id": "Teks mushaf rasm Utsmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri, dan Syu'bah, dengan fon Kompleks, untuk tampilan «Halaman»; dan fon «Hafs Utsmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
     "ms": "Teks mushaf rasm Uthmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri dan Syu'bah, dengan fon Kompleks, untuk paparan «Halaman»; dan fon «Hafs Uthmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
     "tr": "Hafs, Verş, Kâlûn, Bezzî, Kunbül, Dûrî ve Şu'be rivayetlerinde Osmanî hatlı mushaf metni, Kompleksin yazı tipleriyle, «Sayfa» görünümü için; ve okuma metni için «Osmanî Hafs» yazı tipi; ve Hint/Pakistan mushafı için «Hafs Nesta‘lik» (sürüm 0.10) metni ve yazı tipi",
-    "fr": "Le texte du mushaf en graphie uthmanie selon les riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri et Shu‘ba, dans les polices du Complexe, pour la vue «Page» ; et la police «Hafs ottoman» pour le texte de lecture; et «Hafs Nastaliq» (version 0.10), texte et police, pour le Mushaf indo-pakistanais",
+    "fr": "Le texte du mushaf en graphie uthmanie selon les riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri et Shu‘ba, dans les polices du Complexe, pour la vue « Page » ; la police « Hafs uthmani » pour le texte de lecture ; et « Hafs Nastaliq » (version 0.10), texte et police, pour le Mushaf indo-pakistanais",
     "es": "El texto del mushaf en grafía uthmani según las riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri y Shu‘ba, con las fuentes del Complejo, para la vista «Página»; y la fuente «Hafs uthmani» para el texto de lectura; y «Hafs Nastaliq» (versión 0.10), texto y fuente, para el Mushaf indopakistaní",
     "bn": "হাফস, ওয়ারশ, কালুন, বাযযি, কুনবুল, দুরি ও শু‘বা রিওয়ায়াতে উসমানি লিপির মুসহাফ-পাঠ, কমপ্লেক্সের ফন্টে, «পৃষ্ঠা» দেখার জন্য; এবং পাঠের লেখার জন্য «উসমানি হাফস» ফন্ট; এবং ভারতীয়/পাকিস্তানি মুসহাফের জন্য «হাফস নাস্তালিক» (সংস্করণ ০.১০) পাঠ ও ফন্ট",
     "hi": "हफ़्स, वर्श, क़ालून, बज़्ज़ी, क़ुंबुल, दूरी और शुअबा रिवायतों में उस्मानी लिपि का मुसहफ़-पाठ, कॉम्प्लेक्स के फ़ॉन्टों में, «पृष्ठ» दृश्य के लिए; और पढ़ने के पाठ के लिए «उस्मानी हफ़्स» फ़ॉन्ट; और भारतीय/पाकिस्तानी मुसहफ़ के लिए «हफ़्स नस्तालीक़» (संस्करण 0.10) पाठ और फ़ॉन्ट"
@@ -88,7 +88,7 @@
     "id": "Fon halaman Mushaf Madinah beserta barisnya, dan tilawah para qari yang waktu ayatnya tidak lolos pemeriksaan di sumber pertama kami, beserta waktu ayatnya",
     "ms": "Fon halaman Mushaf Madinah bersama barisnya, dan bacaan para qari yang masa ayatnya tidak lulus semakan di sumber pertama kami, bersama masa ayatnya",
     "tr": "Medine Mushafı'nın satırlarıyla sayfa yazı tipleri ve ayet zamanlamaları ilk kaynağımızda denetimi geçemeyen kârilerin tilavetleri, ayet zamanlamalarıyla",
-    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitants dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets",
+    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitateurs dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets",
     "es": "Las fuentes de las páginas del Mushaf de Medina con sus líneas, y las recitaciones de recitadores cuyos tiempos no superaron la verificación en nuestra primera fuente, con los tiempos de las aleyas",
     "bn": "মদীনা মুসহাফের পৃষ্ঠার ফন্ট তার লাইনসহ, এবং যে ক্বারীদের সময়সূচি আমাদের প্রথম উৎসে যাচাইয়ে উত্তীর্ণ হয়নি তাদের তিলাওয়াত, আয়াতের সময়সূচিসহ",
     "hi": "मदीना मुसहफ़ के पृष्ठों के फ़ॉन्ट उसकी पंक्तियों सहित, और उन क़ारियों की तिलावतें जिनकी समय-सारणी हमारे पहले स्रोत में जाँच में खरी नहीं उतरी, आयतों की समय-सारणी सहित"
@@ -101,7 +101,7 @@
     "ms": "Daripada API mereka melalui pelayan kami sahaja; audio dan masa ayat tidak disimpan lebih seminggu, dan muat turun hanya melalui Content Sync mereka. Fon halaman mushaf dimuat turun daripada pautan rasmi mereka atas permintaan anda, dan disimpan hanya dalam aplikasi dengan menyebut mereka.",
     "tr": "API'lerinden yalnızca sunucumuz aracılığıyla; ses ve zamanlamalar bir haftadan uzun tutulmaz, indirmeler yalnızca Content Sync ile yapılır. Mushaf sayfa yazı tipleri isteğiniz üzerine belgelenmiş bağlantılarından indirilir ve onlar anılarak yalnızca uygulamanın içinde tutulur.",
     "fr": "Depuis leur API, par notre serveur seulement ; l’audio et le minutage ne sont jamais gardés plus d’une semaine, et les téléchargements passent par leur Content Sync seulement. Les polices des pages du mushaf se téléchargent depuis leurs liens documentés à votre demande, et ne sont gardées que dans l’application, avec leur mention.",
-    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, y las descargas pasan solo por su Content Sync. Las fuentes de las páginas del mushaf se descargan de sus enlaces documentados cuando usted lo pide, y se guardan solo dentro de la aplicación, con su mención.",
+    "es": "Desde su API, solo a través de nuestro servidor; el audio y los tiempos nunca se guardan más de una semana, y las descargas pasan solo por su Content Sync. Las fuentes de las páginas del mushaf se descargan de sus enlaces documentados cuando lo pides, y se guardan solo dentro de la aplicación, con su mención.",
     "bn": "তাদের সিস্টেম থেকে শুধু আমাদের সার্ভারের মাধ্যমে; অডিও ও সময়সূচি এক সপ্তাহের বেশি রাখা হয় না, আর ডাউনলোড শুধু তাদের সিঙ্ক দিয়ে। মুসহাফের পৃষ্ঠার ফন্ট আপনার অনুরোধে তাদের নথিভুক্ত লিংক থেকে নামে, আর তাদের উল্লেখসহ শুধু অ্যাপের ভেতরে থাকে।",
     "hi": "उनके सिस्टम से केवल हमारे सर्वर के ज़रिए; आवाज़ और समय-सारणी एक सप्ताह से अधिक नहीं रखी जाती, और डाउनलोड केवल उनके सिंक से। मुसहफ़ के पृष्ठों के फ़ॉन्ट आपके कहने पर उनके प्रलेखित लिंक से डाउनलोड होते हैं, और उनके उल्लेख के साथ केवल ऐप के अंदर रहते हैं।"
    },
@@ -137,7 +137,7 @@
     "tr": "Kompleksin mushafındaki kelimeler üzerinde tecvid renkleri ve kurallarının adları, harfleri harfi harfine uyduğu yerde; ve yedi dilde kelime kelime anlam, QuranWBW.com'dan; ve 1439 baskısının satırları («KFGQPC V4 layout» tablosu, kaynak 19), baskıyla karşılaştırılarak; ve Hint/Pakistan mushafının satırları («KFGQPC Nastaleeq 15 lines layout» tablosu, kaynak 8)",
     "fr": "Les couleurs du tajwid et le nom de ses règles sur les mots du mushaf du Complexe, là où ses lettres concordent lettre pour lettre ; et le sens mot à mot en sept langues, de QuranWBW.com ; et les lignes de l'édition 1439 (la table «KFGQPC V4 layout», ressource 19), vérifiées sur l'imprimé; et les lignes du Mushaf indo-pakistanais (la table «KFGQPC Nastaleeq 15 lines layout», ressource 8)",
     "es": "Los colores del tajwid y el nombre de sus reglas sobre las palabras del mushaf del Complejo, donde sus letras coinciden letra por letra; y el significado palabra por palabra en siete idiomas, de QuranWBW.com; y las líneas de la edición de 1439 (la tabla «KFGQPC V4 layout», recurso 19), cotejadas con el impreso; y las líneas del Mushaf indopakistaní (la tabla «KFGQPC Nastaleeq 15 lines layout», recurso 8)",
-    "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষর অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে; এবং ১৪৩৯ সংস্করণের লাইন («KFGQPC V4 layout» সারণি, উৎস 19), মুদ্রিত কপির সঙ্গে মিলিয়ে; এবং ভারতীয়/পাকিস্তানি মুসহাফের লাইন («KFGQPC Nastaleeq 15 lines layout» সারণি, উৎস 8)",
+    "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে; এবং ১৪৩৯ সংস্করণের লাইন («KFGQPC V4 layout» সারণি, উৎস 19), মুদ্রিত কপির সঙ্গে মিলিয়ে; এবং ভারতীয়/পাকিস্তানি মুসহাফের লাইন («KFGQPC Nastaleeq 15 lines layout» সারণি, উৎস 8)",
     "hi": "कॉम्प्लेक्स के मुसहफ़ के शब्दों पर तजवीद के रंग और उसके नियमों के नाम, जहाँ अक्षर अक्षरशः मिलें; और सात भाषाओं में शब्दशः अर्थ, QuranWBW.com से; और 1439 संस्करण की पंक्तियाँ («KFGQPC V4 layout» तालिका, स्रोत 19), छपी प्रति से मिलाकर; और भारतीय/पाकिस्तानी मुसहफ़ की पंक्तियाँ («KFGQPC Nastaleeq 15 lines layout» तालिका, स्रोत 8)"
    },
    "terms": {
@@ -333,7 +333,7 @@
     "ms": "Daripada Pusat Tafsir untuk Kajian al-Quran, diterjemahkan ke {n} bahasa; dipaparkan dalam «Terangkan dalam bahasa saya» jika bahasa anda termasuk",
     "tr": "Tefsir Kur'ânî Araştırmalar Merkezi'nden, {n} dile çevrilmiş; diliniz aralarındaysa «Benim dilimde açıkla» içinde görünür",
     "fr": "Du Centre Tafsir d'études coraniques, traduit en {n} langues ; affiché dans « Expliquer dans ma langue » si la vôtre en fait partie",
-    "es": "Del Centro Tafsir de Estudios Coránicos, traducido a {n} idiomas; aparece en «Explícamelo en mi idioma» si el suyo está entre ellos",
+    "es": "Del Centro Tafsir de Estudios Coránicos, traducido a {n} idiomas; aparece en «Explícamelo en mi idioma» si el tuyo está entre ellos",
     "bn": "তাফসীর সেন্টার ফর কুরআনিক স্টাডিজ থেকে, {n}টি ভাষায় অনূদিত; আপনার ভাষা তার মধ্যে থাকলে «আমার ভাষায় বুঝিয়ে দিন»-এ দেখানো হয়",
     "hi": "तफ़सीर सेंटर फ़ॉर क़ुरआनिक स्टडीज़ से, {n} भाषाओं में अनूदित; आपकी भाषा इनमें हो तो «मेरी भाषा में समझाएँ» में दिखता है"
    },
@@ -360,7 +360,7 @@
   {
    "id": "hadeethenc",
    "group": "hadith",
-   "name": { "ar": "موسوعة الأحاديث النبوية المترجمة", "en": "Encyclopedia of Translated Prophetic Hadiths", "ur": "مترجم احادیثِ نبویہ کا انسائیکلوپیڈیا", "id": "Ensiklopedia Hadis Nabi Terjemahan", "ms": "Ensiklopedia Hadis Nabi Terjemahan", "tr": "Tercümeli Nebevî Hadisler Ansiklopedisi", "fr": "Encyclopédie des hadiths prophétiques traduits", "es": "Enciclopedia de hadices proféticos traducidos", "bn": "অনূদিত নববী হাদীস বিশ্বকোষ", "hi": "अनूदित नबवी हदीसों का विश्वकोश" },
+   "name": { "ar": "موسوعة الأحاديث النبوية المترجمة", "en": "Encyclopedia of Translated Prophetic Hadiths", "ur": "مترجم احادیثِ نبویہ کا انسائیکلوپیڈیا", "id": "Ensiklopedia Hadis Nabi Terjemahan", "ms": "Ensiklopedia Hadis Nabi Terjemahan", "tr": "Tercümeli Nebevî Hadisler Ansiklopedisi", "fr": "Encyclopédie des hadiths prophétiques traduits", "es": "Enciclopedia de hadices proféticos traducidos", "bn": "অনূদিত নববী হাদীস বিশ্বকোষ", "hi": "अनूदित नबवी हदीस विश्वकोश" },
    "take": {
     "ar": "نص الحديث ودرجته ومخرّجه، وشرحه وفوائده، وترجماتها",
     "en": "The hadith text, its grade and who recorded it, its explanation and benefits, and their translations",
@@ -370,7 +370,7 @@
     "tr": "Hadis metni, derecesi ve tahrici, şerhi ve faydaları ile bunların tercümeleri",
     "fr": "Le texte du hadith, son degré et qui l'a rapporté, son explication et ses enseignements, et leurs traductions",
     "es": "El texto del hadiz, su grado y quién lo recogió, su explicación y beneficios, y sus traducciones",
-    "bn": "হাদীসের মূল পাঠ, এর মান ও বর্ণনাসূত্র, ব্যাখ্যা ও শিক্ষা, এবং সেগুলোর অনুবাদ",
+    "bn": "হাদীসের মূল পাঠ, এর মান ও কে তা বর্ণনা করেছেন, ব্যাখ্যা ও শিক্ষা, এবং সেগুলোর অনুবাদ",
     "hi": "हदीस का पाठ, उसका दर्जा और उसे दर्ज करने वाले, उसकी व्याख्या और लाभ, और उनके अनुवाद"
    },
    "terms": {
@@ -554,7 +554,7 @@
     "ms": "Daripada API awam mereka; audio dimainkan dari pelayan mereka apabila anda menekan, dan tidak kami simpan.",
     "tr": "Herkese açık API'lerinden; ses, siz bastığınızda kendi sunucularından çalınır, biz barındırmayız.",
     "fr": "Depuis leur API publique ; l'audio est lu depuis leurs serveurs quand vous appuyez, nous ne l'hébergeons pas.",
-    "es": "De su API pública; el audio se reproduce desde sus servidores cuando usted pulsa, y no lo alojamos.",
+    "es": "De su API pública; el audio se reproduce desde sus servidores cuando pulsas, y no lo alojamos.",
     "bn": "তাদের উন্মুক্ত এপিআই থেকে; আপনি চাপলে অডিও তাদের সার্ভার থেকে বাজে, আমরা তা রাখি না।",
     "hi": "उनके सार्वजनिक एपीआई से; आपके दबाने पर आवाज़ उनके सर्वर से चलती है, हम उसे नहीं रखते।"
    },
@@ -565,7 +565,7 @@
   {
    "id": "photo-alqatami",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ ناصر القطامي", "en": "Photo of Sheikh Nasser Alqatami", "ur": "شیخ ناصر القطامی کی تصویر", "id": "Foto Syekh Nasser Alqatami", "ms": "Foto Syeikh Nasser Alqatami", "tr": "Şeyh Nâsır el-Katâmî'nin fotoğrafı", "fr": "Photo du cheikh Nasser Alqatami", "es": "Foto del jeque Nasser Alqatami", "bn": "শাইখ নাসের আল-কাতামির ছবি", "hi": "शेख़ नासिर अल-क़तामी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ ناصر القطامي", "en": "Photo of Sheikh Nasser Alqatami", "ur": "شیخ ناصر القطامی کی تصویر", "id": "Foto Syekh Nasser Alqatami", "ms": "Foto Syeikh Nasser Alqatami", "tr": "Şeyh Nâsır el-Katâmî'nin fotoğrafı", "fr": "Photo du cheikh Nasser Alqatami", "es": "Foto del jeque Nasser Alqatami", "bn": "শাইখ নাসের আল-কাতামির ছবি", "hi": "शैख़ नासिर अल-क़तामी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -599,7 +599,7 @@
   {
    "id": "photo-alsudais",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ عبدالرحمن السديس", "en": "Photo of Sheikh Abdulrahman Alsudais", "ur": "شیخ عبدالرحمن السدیس کی تصویر", "id": "Foto Syekh Abdurrahman As-Sudais", "ms": "Foto Syeikh Abdul Rahman As-Sudais", "tr": "Şeyh Abdurrahman es-Sudeys'in fotoğrafı", "fr": "Photo du cheikh Abdulrahman Alsudais", "es": "Foto del jeque Abdulrahman Alsudais", "bn": "শাইখ আব্দুর রহমান আস-সুদাইসের ছবি", "hi": "शेख़ अब्दुर्रहमान अस-सुदैस की तस्वीर" },
+   "name": { "ar": "صورة الشيخ عبدالرحمن السديس", "en": "Photo of Sheikh Abdulrahman Alsudais", "ur": "شیخ عبدالرحمن السدیس کی تصویر", "id": "Foto Syekh Abdurrahman As-Sudais", "ms": "Foto Syeikh Abdul Rahman As-Sudais", "tr": "Şeyh Abdurrahman es-Sudeys'in fotoğrafı", "fr": "Photo du cheikh Abdulrahman Alsudais", "es": "Foto del jeque Abdulrahman Alsudais", "bn": "শাইখ আব্দুর রহমান আস-সুদাইসের ছবি", "hi": "शैख़ अब्दुर्रहमान अस-सुदैस की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -622,7 +622,7 @@
   {
    "id": "photo-alafasy",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ مشاري العفاسي", "en": "Photo of Sheikh Mishary Alafasy", "ur": "شیخ مشاری العفاسی کی تصویر", "id": "Foto Syekh Mishary Alafasy", "ms": "Foto Syeikh Mishary Alafasy", "tr": "Şeyh Mişârî el-Afâsî'nin fotoğrafı", "fr": "Photo du cheikh Mishary Alafasy", "es": "Foto del jeque Mishary Alafasy", "bn": "শাইখ মিশারি আল-আফাসির ছবি", "hi": "शेख़ मिशारी अल-अफ़ासी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ مشاري العفاسي", "en": "Photo of Sheikh Mishary Alafasy", "ur": "شیخ مشاری العفاسی کی تصویر", "id": "Foto Syekh Mishary Alafasy", "ms": "Foto Syeikh Mishary Alafasy", "tr": "Şeyh Mişârî el-Afâsî'nin fotoğrafı", "fr": "Photo du cheikh Mishary Alafasy", "es": "Foto del jeque Mishary Alafasy", "bn": "শাইখ মিশারি আল-আফাসির ছবি", "hi": "शैख़ मिशारी अल-अफ़ासी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -656,7 +656,7 @@
   {
    "id": "photo-alajmi",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ أحمد بن علي العجمي", "en": "Photo of Sheikh Ahmad bin Ali Al-Ajmi", "ur": "شیخ احمد بن علی العجمی کی تصویر", "id": "Foto Syekh Ahmad bin Ali Al-Ajmi", "ms": "Foto Syeikh Ahmad bin Ali Al-Ajmi", "tr": "Şeyh Ahmed b. Ali el-Acemî'nin fotoğrafı", "fr": "Photo du cheikh Ahmad bin Ali Al-Ajmi", "es": "Foto del jeque Ahmad bin Ali Al-Ajmi", "bn": "শাইখ আহমাদ বিন আলি আল-আজমির ছবি", "hi": "शेख़ अहमद बिन अली अल-अजमी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ أحمد بن علي العجمي", "en": "Photo of Sheikh Ahmad bin Ali Al-Ajmi", "ur": "شیخ احمد بن علی العجمی کی تصویر", "id": "Foto Syekh Ahmad bin Ali Al-Ajmi", "ms": "Foto Syeikh Ahmad bin Ali Al-Ajmi", "tr": "Şeyh Ahmed b. Ali el-Acemî'nin fotoğrafı", "fr": "Photo du cheikh Ahmad bin Ali Al-Ajmi", "es": "Foto del jeque Ahmad bin Ali Al-Ajmi", "bn": "শাইখ আহমাদ বিন আলি আল-আজমির ছবি", "hi": "शैख़ अहमद बिन अली अल-अजमी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -690,7 +690,7 @@
   {
    "id": "photo-aldosari",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ ياسر الدوسري", "en": "Photo of Sheikh Yasser Al-Dosari", "ur": "شیخ یاسر الدوسری کی تصویر", "id": "Foto Syekh Yasser Al-Dosari", "ms": "Foto Syeikh Yasser Al-Dosari", "tr": "Şeyh Yâsir ed-Devserî'nin fotoğrafı", "fr": "Photo du cheikh Yasser Al-Dosari", "es": "Foto del jeque Yasser Al-Dosari", "bn": "শাইখ ইয়াসির আদ-দাওসারির ছবি", "hi": "शेख़ यासिर अद-दोसरी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ ياسر الدوسري", "en": "Photo of Sheikh Yasser Al-Dosari", "ur": "شیخ یاسر الدوسری کی تصویر", "id": "Foto Syekh Yasser Al-Dosari", "ms": "Foto Syeikh Yasser Al-Dosari", "tr": "Şeyh Yâsir ed-Devserî'nin fotoğrafı", "fr": "Photo du cheikh Yasser Al-Dosari", "es": "Foto del jeque Yasser Al-Dosari", "bn": "শাইখ ইয়াসির আদ-দাওসারির ছবি", "hi": "शैख़ यासिर अद-दोसरी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -724,7 +724,7 @@
   {
    "id": "photo-abdulsamad",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ عبدالباسط عبدالصمد", "en": "Photo of Sheikh Abdulbasit Abdulsamad", "ur": "شیخ عبدالباسط عبدالصمد کی تصویر", "id": "Foto Syekh Abdul Basith Abdush Shamad", "ms": "Foto Syeikh Abdul Basit Abdul Samad", "tr": "Şeyh Abdülbâsıt Abdüssamed'in fotoğrafı", "fr": "Photo du cheikh Abdelbasset Abdessamad", "es": "Foto del jeque Abdulbasit Abdulsamad", "bn": "শাইখ আব্দুল বাসিত আব্দুস সামাদের ছবি", "hi": "शेख़ अब्दुल बासित अब्दुस समद की तस्वीर" },
+   "name": { "ar": "صورة الشيخ عبدالباسط عبدالصمد", "en": "Photo of Sheikh Abdulbasit Abdulsamad", "ur": "شیخ عبدالباسط عبدالصمد کی تصویر", "id": "Foto Syekh Abdul Basith Abdush Shamad", "ms": "Foto Syeikh Abdul Basit Abdul Samad", "tr": "Şeyh Abdülbâsıt Abdüssamed'in fotoğrafı", "fr": "Photo du cheikh Abdelbasset Abdessamad", "es": "Foto del jeque Abdulbasit Abdulsamad", "bn": "শাইখ আব্দুল বাসিত আব্দুস সামাদের ছবি", "hi": "शैख़ अब्दुल बासित अब्दुस समद की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -757,7 +757,7 @@
   {
    "id": "photo-nauina",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ أحمد نعينع", "en": "Photo of Sheikh Ahmad Nauina", "ur": "شیخ احمد نعینع کی تصویر", "id": "Foto Syekh Ahmad Nauina", "ms": "Foto Syeikh Ahmad Nauina", "tr": "Şeyh Ahmed Nuayna'nın fotoğrafı", "fr": "Photo du cheikh Ahmad Nauina", "es": "Foto del jeque Ahmad Nauina", "bn": "শাইখ আহমাদ নুআইনার ছবি", "hi": "शेख़ अहमद नुऐना की तस्वीर" },
+   "name": { "ar": "صورة الشيخ أحمد نعينع", "en": "Photo of Sheikh Ahmad Nauina", "ur": "شیخ احمد نعینع کی تصویر", "id": "Foto Syekh Ahmad Nauina", "ms": "Foto Syeikh Ahmad Nauina", "tr": "Şeyh Ahmed Nuayna'nın fotoğrafı", "fr": "Photo du cheikh Ahmad Nauina", "es": "Foto del jeque Ahmad Nauina", "bn": "শাইখ আহমাদ নুআইনার ছবি", "hi": "शैख़ अहमद नुऐना की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -791,7 +791,7 @@
   {
    "id": "photo-taher",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ شيرزاد عبدالرحمن طاهر", "en": "Photo of Sheikh Shirazad Abdulrahman Taher", "ur": "شیخ شیرزاد عبدالرحمن طاہر کی تصویر", "id": "Foto Syekh Shirazad Abdulrahman Taher", "ms": "Foto Syeikh Shirazad Abdulrahman Taher", "tr": "Şeyh Şîrzâd Abdurrahman Tâhir'in fotoğrafı", "fr": "Photo du cheikh Shirazad Abdulrahman Taher", "es": "Foto del jeque Shirazad Abdulrahman Taher", "bn": "শাইখ শিরযাদ আব্দুর রহমান তাহেরের ছবি", "hi": "शेख़ शीरज़ाद अब्दुर्रहमान ताहिर की तस्वीर" },
+   "name": { "ar": "صورة الشيخ شيرزاد عبدالرحمن طاهر", "en": "Photo of Sheikh Shirazad Abdulrahman Taher", "ur": "شیخ شیرزاد عبدالرحمن طاہر کی تصویر", "id": "Foto Syekh Shirazad Abdulrahman Taher", "ms": "Foto Syeikh Shirazad Abdulrahman Taher", "tr": "Şeyh Şîrzâd Abdurrahman Tâhir'in fotoğrafı", "fr": "Photo du cheikh Shirazad Abdulrahman Taher", "es": "Foto del jeque Shirazad Abdulrahman Taher", "bn": "শাইখ শিরযাদ আব্দুর রহমান তাহেরের ছবি", "hi": "शैख़ शीरज़ाद अब्दुर्रहमान ताहिर की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -825,7 +825,7 @@
   {
    "id": "photo-abdulhakam",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ صابر عبدالحكم", "en": "Photo of Sheikh Saber Abdulhakam", "ur": "شیخ صابر عبدالحکم کی تصویر", "id": "Foto Syekh Saber Abdulhakam", "ms": "Foto Syeikh Saber Abdulhakam", "tr": "Şeyh Sâbir Abdülhakem'in fotoğrafı", "fr": "Photo du cheikh Saber Abdulhakam", "es": "Foto del jeque Saber Abdulhakam", "bn": "শাইখ সাবের আব্দুল হাকামের ছবি", "hi": "शेख़ साबिर अब्दुल हकम की तस्वीर" },
+   "name": { "ar": "صورة الشيخ صابر عبدالحكم", "en": "Photo of Sheikh Saber Abdulhakam", "ur": "شیخ صابر عبدالحکم کی تصویر", "id": "Foto Syekh Saber Abdulhakam", "ms": "Foto Syeikh Saber Abdulhakam", "tr": "Şeyh Sâbir Abdülhakem'in fotoğrafı", "fr": "Photo du cheikh Saber Abdulhakam", "es": "Foto del jeque Saber Abdulhakam", "bn": "শাইখ সাবের আব্দুল হাকামের ছবি", "hi": "शैख़ साबिर अब्दुल हकम की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -859,7 +859,7 @@
   {
    "id": "photo-alahmad",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ عبدالعزيز الأحمد", "en": "Photo of Sheikh Abdulaziz Al-Ahmad", "ur": "شیخ عبدالعزیز الاحمد کی تصویر", "id": "Foto Syekh Abdulaziz Al-Ahmad", "ms": "Foto Syeikh Abdulaziz Al-Ahmad", "tr": "Şeyh Abdülaziz el-Ahmed'in fotoğrafı", "fr": "Photo du cheikh Abdulaziz Al-Ahmad", "es": "Foto del jeque Abdulaziz Al-Ahmad", "bn": "শাইখ আব্দুল আযীয আল-আহমাদের ছবি", "hi": "शेख़ अब्दुल अज़ीज़ अल-अहमद की तस्वीर" },
+   "name": { "ar": "صورة الشيخ عبدالعزيز الأحمد", "en": "Photo of Sheikh Abdulaziz Al-Ahmad", "ur": "شیخ عبدالعزیز الاحمد کی تصویر", "id": "Foto Syekh Abdulaziz Al-Ahmad", "ms": "Foto Syeikh Abdulaziz Al-Ahmad", "tr": "Şeyh Abdülaziz el-Ahmed'in fotoğrafı", "fr": "Photo du cheikh Abdulaziz Al-Ahmad", "es": "Foto del jeque Abdulaziz Al-Ahmad", "bn": "শাইখ আব্দুল আযীয আল-আহমাদের ছবি", "hi": "शैख़ अब्दुल अज़ीज़ अल-अहमद की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -902,7 +902,7 @@
     "ms": "Waktu solat dengan kaedah Umm al-Qura, dan arah kiblat",
     "tr": "Ümmü'l-Kurâ yöntemiyle namaz vakitleri ve kıble yönü",
     "fr": "Les horaires de prière selon la méthode d'Umm al-Qura, et la direction de la qibla",
-    "es": "Los horarios de oración con el método de Umm al-Qura y la dirección de la alquibla",
+    "es": "Los horarios de oración con el método de Umm al-Qura y la dirección de la qibla",
     "bn": "উম্মুল কুরা পদ্ধতিতে নামাজের সময়, এবং কিবলার দিক",
     "hi": "उम्मुल क़ुरा पद्धति से नमाज़ के समय, और क़िबला की दिशा"
    },
@@ -925,7 +925,7 @@
     "ms": "Membetulkan kompas dari utara magnet ke utara sebenar di skrin kiblat",
     "tr": "Kıble ekranında pusulayı manyetik kuzeyden gerçek kuzeye düzeltir",
     "fr": "Corrige la boussole du nord magnétique au nord vrai sur l'écran de la qibla",
-    "es": "Corrige la brújula del norte magnético al norte verdadero en la pantalla de la alquibla",
+    "es": "Corrige la brújula del norte magnético al norte verdadero en la pantalla de la qibla",
     "bn": "কিবলা পর্দায় কম্পাসকে চৌম্বক উত্তর থেকে প্রকৃত উত্তরে সংশোধন",
     "hi": "क़िबला स्क्रीन पर कंपास को चुंबकीय उत्तर से वास्तविक उत्तर में सुधारना"
    },
@@ -963,7 +963,7 @@
     "id": "Saat Anda membuka layar; disimpan seminggu per sel",
     "ms": "Apabila anda membuka skrin; disimpan seminggu bagi setiap petak",
     "tr": "Ekranı açtığınızda; her hücre için bir hafta saklanır",
-    "fr": "À l'ouverture de l'écran ; conservé une semaine par case",
+    "fr": "À l'ouverture de l'écran ; conservé une semaine pour chaque zone de la carte",
     "es": "Al abrir la pantalla; se guarda una semana por celda",
     "bn": "আপনি পর্দা খুললে; প্রতি ঘরের জন্য এক সপ্তাহ রাখা হয়",
     "hi": "जब आप स्क्रीन खोलें; हर खाने के लिए एक हफ़्ता रखा जाता है"
@@ -1002,7 +1002,7 @@
     "id": "Tanggal Hijriah, dari peramban itu sendiri",
     "ms": "Tarikh Hijrah, daripada pelayar itu sendiri",
     "tr": "Hicri tarih, doğrudan tarayıcıdan",
-    "fr": "La date de l'Hégire, depuis le navigateur lui-même",
+    "fr": "La date hégirienne, depuis le navigateur lui-même",
     "es": "La fecha de la Hégira, desde el propio navegador",
     "bn": "হিজরি তারিখ, সরাসরি ব্রাউজার থেকে",
     "hi": "हिजरी तारीख़, सीधे ब्राउज़र से"
@@ -1015,7 +1015,7 @@
     "ms": "Dikira dalam pelayar anda, tanpa fail dan tanpa pelayan",
     "tr": "Tarayıcınızda hesaplanır; dosya ve sunucu yok",
     "fr": "Calculé dans votre navigateur, sans fichier ni serveur",
-    "es": "Se calcula en su navegador, sin archivo ni servidor",
+    "es": "Se calcula en tu navegador, sin archivo ni servidor",
     "bn": "আপনার ব্রাউজারে হিসাব হয়, কোনো ফাইল বা সার্ভার ছাড়া",
     "hi": "आपके ब्राउज़र में गणना होती है, बिना फ़ाइल और सर्वर के"
    }
@@ -1033,8 +1033,8 @@
     "tr": "«Gününüzün görünümü»nün iki örümceği: Mağrip (1504) ve Halil’in (1656)",
     "fr": "Les deux araignées de «L’aspect de votre journée» : la marocaine (1504) et celle de Khalil (1656)",
     "es": "Las dos arañas de «El aspecto de tu día»: la marroquí (1504) y la de Khalil (1656)",
-    "bn": "«আপনার দিনের রূপ»-এর দুটি রিটি: মরক্কোর (১৫০৪) ও খলিলের (১৬৫৬)",
-    "hi": "«आपके दिन का रूप» के दो रीटी: मोरक्को का (1504) और ख़लील का (1656)"
+    "bn": "«আপনার দিনের রূপ»-এর দুটি অ্যাস্ট্রোলেব-জালিকা: মরক্কোর (১৫০৪) ও খলিলের (১৬৫৬)",
+    "hi": "«आपके दिन का रूप» में एस्ट्रोलैब की दो जालियाँ: मोरक्को की (1504) और ख़लील की (1656)"
    },
    "tail": "NMAH-77-12008, NMAH-78-1427 · CC0",
    "licence": {
@@ -1077,10 +1077,10 @@
     "id": "Bima Sakti («Deep Star Maps 2020») dan tekstur Bulan («CGI Moon Kit») dalam «Tampilan hari Anda»",
     "ms": "Bima Sakti («Deep Star Maps 2020») dan tekstur Bulan («CGI Moon Kit») dalam «Rupa hari anda»",
     "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay dokusu («CGI Moon Kit»)",
-    "fr": "La Voie lactée («Deep Star Maps 2020») et la carte de la Lune («CGI Moon Kit») dans «L’aspect de votre journée»",
-    "es": "La Vía Láctea («Deep Star Maps 2020») y el mapa de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
-    "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ ও চাঁদের মানচিত্র",
-    "hi": "«आपके दिन का रूप» में आकाशगंगा और चाँद का मानचित्र"
+    "fr": "La Voie lactée (« Deep Star Maps 2020 ») et la texture de la Lune (« CGI Moon Kit ») dans « L’aspect de votre journée »",
+    "es": "La Vía Láctea («Deep Star Maps 2020») y la textura de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
+    "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ («Deep Star Maps 2020») ও চাঁদের পৃষ্ঠের ছবি («CGI Moon Kit»)",
+    "hi": "«आपके दिन का रूप» में आकाशगंगा («Deep Star Maps 2020») और चाँद की सतह का चित्र («CGI Moon Kit»)"
    },
    "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC; LRO/LROC",
    "licence": {
@@ -1231,8 +1231,8 @@
     "tr": "“Tezhip” ve “Altın varak” kart tasarımlarının arka planı",
     "fr": "Le fond des modèles de cartes « Enluminure » et « Feuille d’or »",
     "es": "El fondo de los diseños de tarjetas «Iluminación» y «Pan de oro»",
-    "bn": "কার্ড নকশা “অলংকরণ” ও “সোনার পাত”-এর পটভূমি",
-    "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” की पृष्ठभूमि"
+    "bn": "কার্ড নকশা «অলংকরণ» ও «সোনার পাত»-এর পটভূমি",
+    "hi": "कार्ड डिज़ाइन «अलंकरण» और «सोने का वर्क» की पृष्ठभूमि"
    },
    "tail": "CC0",
    "tailLabel": "licence",
@@ -1255,8 +1255,8 @@
     "tr": "“Çiçekli Tezhip” kart tasarımlarının arka planı",
     "fr": "Le fond des modèles de cartes « Enluminure florale »",
     "es": "El fondo de los diseños de tarjetas «Iluminación floral»",
-    "bn": "কার্ড নকশা “ফুলেল অলংকরণ”-এর পটভূমি",
-    "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” की पृष्ठभूमि"
+    "bn": "কার্ড নকশা «ফুলেল অলংকরণ»-এর পটভূমি",
+    "hi": "कार्ड डिज़ाइन «पुष्प अलंकरण» की पृष्ठभूमि"
    },
    "tail": "CC0",
    "tailLabel": "licence",
@@ -1279,8 +1279,8 @@
     "tr": "“Fas Çini Mozaiği” kart tasarımlarının arka planı",
     "fr": "Le fond des modèles de cartes « Zellige »",
     "es": "El fondo de los diseños de tarjetas «Mosaico zellige»",
-    "bn": "কার্ড নকশা “টালি মোজাইক”-এর পটভূমি",
-    "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” की पृष्ठभूमि"
+    "bn": "কার্ড নকশা «টালি মোজাইক»-এর পটভূমি",
+    "hi": "कार्ड डिज़ाइन «टाइल मोज़ेक» की पृष्ठभूमि"
    },
    "tail": "Public domain",
    "tailLabel": "licence",
@@ -1303,8 +1303,8 @@
     "tr": "“Tezhip” ve “Altın varak” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Enluminure » et « Feuille d’or »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación» y «Pan de oro»",
-    "bn": "কার্ড নকশা “অলংকরণ” ও “সোনার পাত”-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” में छोटी पंक्तियों का फ़ॉन्ट"
+    "bn": "কার্ড নকশা «অলংকরণ» ও «সোনার পাত»-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन «अलंकरण» और «सोने का वर्क» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",
@@ -1327,8 +1327,8 @@
     "tr": "“Çiçekli Tezhip” ve “İznik” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Enluminure florale » et « Iznik »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación floral» y «Iznik»",
-    "bn": "কার্ড নকশা “ফুলেল অলংকরণ” ও “ইজনিক টালি”-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” और “इज़निक टाइल” में छोटी पंक्तियों का फ़ॉन्ट"
+    "bn": "কার্ড নকশা «ফুলেল অলংকরণ» ও «ইজনিক টালি»-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन «पुष्प अलंकरण» और «इज़निक टाइल» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",
@@ -1351,8 +1351,8 @@
     "tr": "“Memlük Yıldızı” ve “Kûfî” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Étoile mamelouke » et « Coufique »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Estrella mameluca» y «Cúfico»",
-    "bn": "কার্ড নকশা “মামলুক তারা” ও “কুফি লিপি”-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “मामलूक सितारा” और “कूफ़ी लिपि” में छोटी पंक्तियों का फ़ॉन्ट"
+    "bn": "কার্ড নকশা «মামলুক তারা» ও «কুফি লিপি»-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन «मामलूक सितारा» और «कूफ़ी लिपि» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",
@@ -1375,8 +1375,8 @@
     "tr": "“Fas Çini Mozaiği” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Zellige »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Mosaico zellige»",
-    "bn": "কার্ড নকশা “টালি মোজাইক”-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” में छोटी पंक्तियों का फ़ॉन्ट"
+    "bn": "কার্ড নকশা «টালি মোজাইক»-এ ছোট লাইনের ফন্ট",
+    "hi": "कार्ड डिज़ाइन «टाइल मोज़ेक» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",

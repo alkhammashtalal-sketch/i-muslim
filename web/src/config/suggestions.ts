@@ -11,9 +11,9 @@ const SUGGESTIONS_BASE: Record<BaseLang, string[]> = {
   id: ['Apa itu Islam?', 'Apa saja rukun Islam?', 'Apa saja rukun iman?', 'Mengapa Allah menciptakan manusia?'],
   ms: ['Apakah itu Islam?', 'Apakah rukun Islam?', 'Apakah rukun iman?', 'Mengapa Allah mencipta manusia?'],
   tr: ['İslam nedir?', 'İslam’ın şartları nelerdir?', 'İmanın şartları nelerdir?', 'Allah insanı neden yarattı?'],
-  fr: ['Qu’est-ce que l’islam ?', 'Quels sont les piliers de l’islam ?', 'Quels sont les piliers de la foi ?', 'Pourquoi Dieu a-t-il créé l’être humain ?'],
-  es: ['¿Qué es el islam?', '¿Cuáles son los pilares del islam?', '¿Cuáles son los pilares de la fe?', '¿Por qué creó Dios al ser humano?'],
-  bn: ['ইসলাম কী?', 'ইসলামের স্তম্ভগুলো কী কী?', 'ঈমানের স্তম্ভগুলো কী কী?', 'আল্লাহ মানুষকে কেন সৃষ্টি করেছেন?'],
+  fr: ['Qu’est-ce que l’islam ?', 'Quels sont les piliers de l’islam ?', 'Quels sont les piliers de la foi ?', 'Pourquoi Allah a-t-il créé l’être humain ?'],
+  es: ['¿Qué es el islam?', '¿Cuáles son los pilares del islam?', '¿Cuáles son los pilares de la fe?', '¿Por qué creó Al-lah al ser humano?'],
+  bn: ['ইসলাম কী?', 'ইসলামের রুকনগুলো কী কী?', 'ঈমানের রুকনগুলো কী কী?', 'আল্লাহ মানুষকে কেন সৃষ্টি করেছেন?'],
   hi: ['इस्लाम क्या है?', 'इस्लाम के स्तंभ क्या हैं?', 'ईमान के स्तंभ क्या हैं?', 'अल्लाह ने इंसान को क्यों बनाया?'],
 }
 export const SUGGESTIONS: Record<Lang, string[]> = withPacks<string[]>('web/src/config/suggestions.ts#SUGGESTIONS', SUGGESTIONS_BASE)

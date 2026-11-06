@@ -216,7 +216,7 @@ const UNDERSTAND_BASE: Record<BaseLang, UnderstandStrings> = {
     reread: 'व्याख्या फिर से पढ़ें',
     benefitsHidden: 'ये उत्तर देने के बाद दिखती हैं, ताकि आप प्रश्न से पहले उत्तर न देखें।',
     showNow: 'अभी दिखाएँ',
-    sourceName: 'अनूदित नबवी हदीसों का विश्वकोश',
+    sourceName: 'अनूदित नबवी हदीस विश्वकोश',
     sourceDetail: 'हदीस की सीख',
   },
 }

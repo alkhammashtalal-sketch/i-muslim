@@ -30,17 +30,17 @@ const fr: Strings = {
   fromCache: 'Réponse enregistrée',
   originalSource: 'Source originale ↗',
   meaningAyah: 'Sens en anglais · Sahih International',
-  meaningHadith: 'Traduction anglaise · Encyclopédie des hadiths prophétiques (HadeethEnc)',
+  meaningHadith: 'Traduction anglaise · Encyclopédie des hadiths prophétiques traduits (HadeethEnc)',
   plainExplanation: 'Explication simple',
   generatedTag: 'Explication générée à partir des textes ci-dessus',
   explanationRefs: 'Références',
   tafsirFrom: 'Tafsir utilisé',
   fullText: 'Texte complet',
-  copyWithRef: 'Copier avec la source',
+  copyWithRef: 'Copier avec la référence',
   copied: 'Copié',
   share: 'Partager',
   report: 'Signaler une erreur',
-  askScholar: 'Demander à un savant',
+  askScholar: 'Demander à l’autorité compétente',
   disclaimer: 'Cette réponse est tirée d’une source approuvée et ne constitue pas une fatwa.',
 
   referralTitle: 'Cette question nécessite une fatwa d’une autorité compétente',
@@ -82,7 +82,7 @@ const fr: Strings = {
   srcQuran: 'Le Coran et son tafsir',
   srcQuranBy: 'Projet Ayat, Université du Roi Saoud',
   srcAqeedah: 'Croyance et fondements',
-  srcAqeedahBy: 'Al-Maktaba al-Shamela',
+  srcAqeedahBy: 'al-Maktaba ash-Shamila',
   srcFatwa: 'Autorité de renvoi pour les questions de fatwa',
   srcFatwaBy: 'Présidence générale des recherches scientifiques et de l’Ifta — pour le renvoi uniquement, non citée dans les réponses',
   srcRecitation: 'Récitation humaine',
@@ -132,7 +132,7 @@ const fr: Strings = {
   reportPrivacy: 'Nous envoyons uniquement le numéro du passage et la raison — ni votre question ni aucune donnée personnelle.',
 
   installTitle: 'Installer l’application',
-  iosStep1: 'Touchez le bouton Partager en bas du navigateur',
+  iosStep1: 'Touchez le bouton Partager en bas du navigateur Safari',
   iosStep2: 'Choisissez « Sur l’écran d’accueil »',
   iosStep3: 'Touchez « Ajouter »',
   androidButton: 'Installer',
@@ -162,7 +162,7 @@ const fr: Strings = {
   navAsk: "Demander",
   navLibrary: "Bibliothèque",
   navLabel: "Navigation", // reply 0032 B: the bottom bar
-  readQuran: "Lire le Saint Coran",
+  readQuran: "Lire le Noble Coran",
   quranIndexTitle: "Sourates",
   suraSearchLabel: "Rechercher une sourate",
   suraSearchPlaceholder: "Nom, numéro ou 2:255",
@@ -194,15 +194,15 @@ const fr: Strings = {
   readerLoading: "Chargement…",
   readerNotFound: "Cette sourate ou ce verset est introuvable.",
   readerSourceNote: "Texte du Coran issu du projet Mushaf de l’Université du Roi Saoud, sans modification.",
-  featuredTitle: "Un verset du Saint Coran",
+  featuredTitle: "Un verset du Noble Coran",
   openInMushaf: "Ouvrir dans le Mushaf",
   muyassarSource: "Source du Tafsir al-Muyassar (fichier du projet) ↗",
 
   // Aqeedah library and starter path (command 10)
-  tabQuran: "Le Saint Coran",
+  tabQuran: "Le Noble Coran",
   tabBooks: "Livres de croyance (aqida)",
   bookMeta: "{c} chapitres · {s} passages",
-  booksSourceNote: "Ouvrages du cheikh Muhammad ibn Abd al-Wahhab, tirés d’al-Maktaba al-Shamila sans modification, avec un lien vers chaque page.",
+  booksSourceNote: "Ouvrages du cheikh Muhammad ibn Abd al-Wahhab, tirés d’al-Maktaba ash-Shamila sans modification, avec un lien vers chaque page.",
   booksInArabic: "Ces livres sont affichés en arabe, comme dans leur source.",
   bookChapters: "Chapitres",
   pageShort: "p. {n}",
@@ -251,7 +251,7 @@ const fr: Strings = {
   reviewedTag: 'A passé une relecture indépendante',
   mukhtasarTitle: "Al-Mukhtasar : l'exégèse abrégée du Noble Coran", // reply 0031-add9: behind MUKHTASAR_PUBLIC
   mukhtasarSource: "Source : site d'Al-Mukhtasar ↗",
-  mukhtasarPublisher: "Centre Tafsir des études coraniques", // reply 0031-add14: the publisher of al-Mukhtasar on QuranEnc
+  mukhtasarPublisher: "Centre Tafsir d'études coraniques", // reply 0031-add14: the publisher of al-Mukhtasar on QuranEnc
   meaningMine: 'Sens du verset en français', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Encyclopédie du Noble Coran, version {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Notes",
@@ -260,7 +260,7 @@ const fr: Strings = {
   meaningArchive: 'Archive du projet Ayat',
   speakMeaningArchive: 'Le sens du verset, d’après l’archive du projet Ayat',
   howFoundMeanings: 'Le sens des versets en sept langues vient des traductions retenues par le projet Ayat ; en anglais, de Sahih International ; en hindi, l’anglais est affiché.',
-  explainBoxTitle: "Explication automatique simple du Tafsir al-Muyassar",
+  explainBoxTitle: "Explication automatique simplifiée, tirée du Tafsir al-Muyassar",
   explainSource: "Source : Tafsir al-Muyassar ↗",
   explainUnavailable: "L’explication n’a pas pu être préparée pour l’instant. Le Tafsir al-Muyassar ci-dessus reste la référence.",
   badgeMTUntested: "Traduction automatique — langue non testée",
@@ -272,7 +272,7 @@ const fr: Strings = {
 
   // Explain on request for any passage (CLAUDE.md §3 rule 12)
   simplify: "Simplifier pour moi",
-  explainFrom: "Explication automatique simple de {source}",
+  explainFrom: "Explication automatique simplifiée, tirée de {source}",
   explainSourceLink: "Source : {source} ↗",
   machineExplanation: "Explication automatique",
 
