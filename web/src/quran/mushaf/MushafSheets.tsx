@@ -13,6 +13,7 @@ import { PKG } from './package-strings'
 import { ABOUT_HAFS, deletePrint, mb, packages, useBusyPackage, usePackage, type PkgError, type PkgView } from './packages'
 import { toBase64 } from './blob-store'
 import { deleteIndopak, indopak, INDOPAK, IP_BYTES, ipNumbersDrawn, useIndopakBusy, useIndopakPackage, useIpPages } from './indopak'
+import { INDOPAK_ON } from './indopak-flag'
 import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 
@@ -294,8 +295,9 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen
               onChosen?.()
             }} />
         ))}
-        {/* Only where its ayah numbers are drawn in order (indopak.ts ipNumbersDrawn), as 1439 only with colour fonts. */}
-        {ipNumbersDrawn() && (
+        {/* Only in a build that offers it (indopak-flag.ts, add149 §1), and where its ayah numbers are drawn in order
+            (indopak.ts ipNumbersDrawn), as 1439 only with colour fonts. */}
+        {INDOPAK_ON && ipNumbersDrawn() && (
           <IndopakCard chosen={prefs.edition === INDOPAK} onChoose={() => {
               setEdition(INDOPAK)
               onChosen?.()

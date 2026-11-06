@@ -140,8 +140,10 @@ test('«المصاحف»: three prints with a real preview; 1422 has the surah n
   await tapPaper(page)
   await page.locator('.mr-tool', { hasText: 'المصاحف' }).click()
   const sheet = page.locator('dialog[open]')
-  // The three prints and the Indo-Pak mushaf (add-on 0072-add147 §4).
-  await expect(sheet.locator('.ms-print')).toHaveCount(4)
+  // The three prints; and the Indo-Pak mushaf (add-on 0072-add147 §4) only in a build with VITE_INDOPAK=1 (add149 §1).
+  await expect(sheet.locator('.ms-print:not([data-testid="print-indopak"])')).toHaveCount(3)
+  // Without the switch the card is not offered (run this spec with the same VITE_INDOPAK as vite).
+  if (process.env.VITE_INDOPAK !== '1') await expect(sheet.getByTestId('print-indopak')).toHaveCount(0)
   await expect(sheet.getByTestId('print-v4')).toHaveAttribute('aria-current', 'true')
   await expect(sheet.getByTestId('print-v4').locator('.mp-frame')).toBeVisible()
   await expect(sheet.getByTestId('print-v2').locator('.mp-sn')).toBeVisible()
