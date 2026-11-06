@@ -1,20 +1,27 @@
 // Small marks of the Arabic lines, shared by the widgets' file (native/widget-names.ts) and the share images
 // (NameShare.tsx, SalafShare.tsx), and open to the name card (add-on 0072-add23 §4.4, §4.5, §4.7):
 //   - the separator: «·» beside Arabic-Indic digits reads as a zero («هود · ٥٧»), so every Arabic line takes «✦», as the
-//     card's header; the other interfaces keep «·»;
+//     card's header, and so does Urdu since its numbers are in its own Arabic-Indic digits («فرض ۲ · ۴ بعد» read as
+//     «۲ ۴۰», add-on 0072-add152 §1); the other interfaces keep «·»;
 //   - Latin digits inside an Arabic reference line («ج10، ص29») as Arabic-Indic («ج١٠، ص٢٩»);
 //   - «النص بالعربية» in the interface's language, above a quoted text shown in Arabic outside the Arabic interface
 //     (no machine translation). Arabic and English reviewed, the others machine translation like the interface.
 import type { Lang } from '../../../../shared/api'
+import { digitsIn, numberingSystem } from '../../i18n/digits'
 
 export const AR_SEP = '✦'
 
-/** The separator between two parts of a line, with its spaces: « ✦ » in Arabic, « · » elsewhere. */
-export const sepOf = (lang: string) => (lang === 'ar' ? ` ${AR_SEP} ` : ' · ')
+const starred = new Map<string, boolean>()
+/** The separator between two parts of a line, with its spaces: « ✦ » in Arabic and in Urdu (digits in the Arabic
+ *  script, whose zero is a dot), « · » elsewhere. */
+export const sepOf = (lang: string) => {
+  let s = starred.get(lang)
+  if (s === undefined) starred.set(lang, (s = /^arab/.test(numberingSystem(lang))))
+  return s ? ` ${AR_SEP} ` : ' · '
+}
 
-const INDIC = '٠١٢٣٤٥٦٧٨٩'
 /** Every Latin digit of an Arabic line as its Arabic-Indic one; nothing else changes. */
-export const arabicIndicIn = (s: string) => s.replace(/[0-9]/g, (d) => INDIC[d.charCodeAt(0) - 48])
+export const arabicIndicIn = (s: string) => digitsIn(s, 'ar')
 
 /** «النص بالعربية», in each interface language (shown only outside Arabic). */
 export const QUOTE_IN_ARABIC: Record<Lang, string> = {

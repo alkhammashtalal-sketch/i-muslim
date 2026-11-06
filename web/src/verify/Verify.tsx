@@ -6,6 +6,7 @@ import { bookPath, quranPath } from '../quran/route'
 import raw from './data.json'
 import { VERIFY } from './strings'
 import './verify.css'
+import { numberLocale } from '../i18n/digits'
 
 // «تحقّق بنفسك» (/verify, command 17): the twelve official cases of the challenge's package, what the app did with
 // each, and the comparison with a general model, from eval/reports/ (scripts/verify/build-data.mjs). For the judges;
@@ -262,7 +263,7 @@ export function Verify({ onTry }: { onTry: (q: string) => void }) {
   const v = VERIFY[lang]
   const num = numFmt(lang)
   const tally = data.cases.reduce((m, c) => ({ ...m, [c.result]: m[c.result] + 1 }), { pass: 0, fail: 0, manual: 0 } as Record<Result, number>)
-  const date = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-arab' : lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${data.date}T00:00:00Z`))
+  const date = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory', region: lang === 'ar' ? 'SA' : undefined }), { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${data.date}T00:00:00Z`))
   const honest = fmt(v.honest, { date, model: '\u0000' }).split('\u0000')
   return (
     <main id="main" className="page verify" tabIndex={-1}>

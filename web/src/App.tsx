@@ -49,6 +49,7 @@ import { isNative } from './native/platform'
 import { iosStatusBar } from './native/status-bar'
 import { launchReady } from './native/launch'
 import { installMediaSession } from './quran/media-session'
+import { useBarAutoHide } from './v2/nav/useBarAutoHide'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
@@ -417,6 +418,9 @@ export default function App() {
       shell.style.removeProperty('--v2-nav-h')
     }
   }, [showNav])
+  // It hides while a page is read downwards and comes back when wanted (add-on 0072-add152 §2, v2/nav/bar-hide.ts).
+  // A conversation's turns change the page too: each new page starts with the bar shown.
+  const barHidden = useBarAutoHide(navRef, showNav, `${view}|${JSON.stringify(route)}|${turns.length === 0}`)
 
   return (
     <I18nContext.Provider value={i18n}>
@@ -581,7 +585,7 @@ export default function App() {
             </>
           )}
           {showNav && (
-            <nav className="v2-nav" aria-label={t.navLabel} ref={navRef}>
+            <nav className={`v2-nav${barHidden ? ' is-hidden' : ''}`} aria-label={t.navLabel} ref={navRef}>
               <a href="/" aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), goTo('/'))}>
                 <IconChat />
                 {t.navAsk}

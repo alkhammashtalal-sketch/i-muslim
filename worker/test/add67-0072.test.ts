@@ -77,7 +77,8 @@ describe('§1 Friday in the sunnahs’ line', () => {
       expect(w.spoken.after[4], lang).not.toBe(w.spoken.after[2])
       const line = sunanLine('dhuhr', lang, true)!
       expect(line.parts.map((p) => p.text), lang).toEqual([w.fard.replace('{n}', num(2, lang)), w.after.replace('{n}', num(4, lang))])
-      expect(line.sep).toBe(lang === 'ar' ? ' ✦ ' : ' · ')
+      // ✦ beside digits in the Arabic script: Arabic, and Urdu since add-on 0072-add152 §1 (its own digits, ۰ a dot)
+      expect(line.sep).toBe(lang === 'ar' || lang === 'ur' ? ' ✦ ' : ' · ')
       expect(line.spoken).toBe([w.spoken.fard[2], w.spoken.after[4]].join(w.comma))
       expect(sunanRowName('dhuhr', TODAY[lang].prayers.dhuhr, lang, true)).toBe(w.jumuah)
       expect(sunanRowName('dhuhr', TODAY[lang].prayers.dhuhr, lang, false)).toBe(TODAY[lang].prayers.dhuhr)

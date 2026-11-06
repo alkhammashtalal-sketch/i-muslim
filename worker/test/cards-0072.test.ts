@@ -211,7 +211,7 @@ describe('the set: cover first, closing last, 20 at most, the corner in the inte
     expect(cornerOf('ar', '{i} من {n}', 1, 5)).toBe('١ من ٥')
     expect(cornerOf('en', '{i} of {n}', 3, 12)).toBe('3 of 12')
     expect(digitsOf('bn', 12)).toBe('১২')
-    expect(digitsOf('ur', 7)).toBe('7')
+    expect(digitsOf('ur', 7)).toBe('۷') // Urdu in its own digits since add-on 0072-add152 §1 (Talal: arabext)
   })
 })
 

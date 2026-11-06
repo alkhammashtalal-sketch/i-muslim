@@ -38,7 +38,7 @@ export const distanceText = (m: number, lang: Lang) =>
     ? new Intl.NumberFormat(loc(lang), { style: 'unit', unit: 'meter', unitDisplay: 'short' }).format(Math.round(m / 10) * 10)
     : new Intl.NumberFormat(loc(lang), { style: 'unit', unit: 'kilometer', unitDisplay: 'short', maximumFractionDigits: 1 }).format(m / 1000)
 
-const gregTag = (lang: Lang) => `${lang}-u-ca-gregory${lang === 'ar' ? '-nu-arab' : ''}`
+const gregTag = (lang: Lang) => numberLocale(lang, { ca: 'gregory' })
 
 /** The Gregorian date written in the interface language («١٣ أكتوبر»), in a time zone. */
 export const gregorianText = (d: Date, lang: Lang, opts: Intl.DateTimeFormatOptions, timeZone?: string) =>
@@ -47,7 +47,7 @@ export const gregorianText = (d: Date, lang: Lang, opts: Intl.DateTimeFormatOpti
 /** The Hijri date (Umm al-Qura, named explicitly) written in the interface language, or null without the calendar. */
 export function hijriWritten(d: Date, lang: Lang, opts: Intl.DateTimeFormatOptions, timeZone?: string): string | null {
   try {
-    const f = new Intl.DateTimeFormat(`${lang === 'ar' ? 'ar-SA' : lang}-u-ca-islamic-umalqura${lang === 'ar' ? '-nu-arab' : ''}`, {
+    const f = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'islamic-umalqura', region: lang === 'ar' ? 'SA' : undefined }), {
       ...opts,
       ...(timeZone ? { timeZone } : {}),
     })

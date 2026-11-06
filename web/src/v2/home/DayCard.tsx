@@ -103,7 +103,7 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
     }
   }, [content, now])
 
-  const locale = lang === 'ar' ? 'ar-u-ca-gregory-nu-arab' : `${numberLocale(lang)}-u-ca-gregory`
+  const locale = numberLocale(lang, { ca: 'gregory' })
   // The weekday and the Gregorian date go to the sky's two lower corners: the weekday at the start, the date at the end.
   const weekday = new Intl.DateTimeFormat(locale, { weekday: 'long' }).format(now)
   const gDate = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(now)

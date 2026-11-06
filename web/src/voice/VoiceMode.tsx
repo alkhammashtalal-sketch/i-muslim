@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import type { Strings } from '../i18n/en'
-import { arabicDigits, displayRef, fmt } from '../quran/format'
+import { displayRef, fmt, numFmt } from '../quran/format'
 import { RecitationCredit } from '../quran/Listen'
 import type { Heard } from '../trust/speakable'
 import { onReply, onStage } from './bus'
@@ -398,7 +398,7 @@ export function VoiceMode({
                   ? (view.message ?? t.voiceFailed)
                   : v.tap
 
-  const digits = (x: number) => (lang === 'ar' ? arabicDigits(x) : String(x))
+  const digits = numFmt(lang)
   const end = () => conv.current?.close()
   return (
     <dialog

@@ -13,6 +13,7 @@ import { setWard, useReading } from './store'
 import { reviewMoment } from '../../native/review'
 import { Chips, PageHead, useReadingStrings } from './ui'
 import { isolate, useSuras } from './useSuraNames'
+import { toWesternDigits } from '../../i18n/digits'
 
 const PRESETS = [7, 15, 30, 60]
 
@@ -175,7 +176,7 @@ export function Ward() {
             className="rd-custom"
             onSubmit={(e) => {
               e.preventDefault()
-              const n = Number(customValue.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))))
+              const n = Number(toWesternDigits(customValue))
               if (Number.isFinite(n) && n >= 1) changeDays(n)
             }}
           >

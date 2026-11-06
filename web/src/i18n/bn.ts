@@ -165,7 +165,7 @@ const bn: Strings = {
   readQuran: "পবিত্র কুরআন পড়ুন",
   quranIndexTitle: "সূরার তালিকা",
   suraSearchLabel: "সূরা খুঁজুন",
-  suraSearchPlaceholder: "নাম, নম্বর বা 2:255",
+  suraSearchPlaceholder: "নাম, নম্বর বা ২:২৫৫",
   suraNoResults: "আপনার খোঁজের সাথে কোনো সূরা মেলেনি।",
   goToAyah: "{ref}-এ যান",
   suraNum: "সূরা {n}",

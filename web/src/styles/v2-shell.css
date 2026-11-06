@@ -153,6 +153,25 @@ body,
   background: var(--primary);
   color: var(--on-primary);
 }
+/* Hidden while the page is read downwards (add-on 0072-add152 §2, src/v2/nav/bar-hide.ts): moved under the screen's
+ * edge in 200 ms, its shadow too, and back. Still in the accessibility tree and reachable by the keyboard (the focus
+ * brings it back). With «reduce motion» it does not slide: it fades out and in where it stands. */
+.v2-nav {
+  transition: transform 200ms ease-out;
+}
+.v2-nav.is-hidden {
+  transform: translateX(-50%) translateY(calc(100% + 46px + env(safe-area-inset-bottom)));
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .v2-nav {
+    transition: opacity 150ms linear;
+  }
+  .v2-nav.is-hidden {
+    transform: translateX(-50%);
+    opacity: 0;
+  }
+}
 /* Room under each page for the floating bar: its height (--v2-nav-h, measured in App.tsx; 60 px before it is), the
  * 22 px it floats above the edge, and 22 px more (add-on 0072-add151 §1.2). 104 px at the bar's usual height. */
 .has-v2-nav .scroll {

@@ -1428,7 +1428,7 @@ function loadIllFaces(): Promise<void> {
 export const loadHafs = loadIllFaces
 
 export async function loadFonts(deck: Deck, chrome = '') {
-  const sample = [deck.title, deck.kicker ?? '', deck.quoteNote ?? '', ...deck.sections.flatMap((s) => [s.heading, ...s.blocks.flatMap((b) => [b.text, b.kind === 'ayah' ? `${b.ref} ${b.source} ${b.meaning?.text ?? ''} ${b.meaning?.by ?? ''}` : b.kind === 'quote' ? `${b.by ?? ''} ${b.source} ${b.label ?? ''}` : `${b.title} ${b.note ?? ''}`])]), chrome, '٠١٢٣٤٥٦٧٨٩ ০১২৩৪৫৬৭৮৯ ०१२३४५६७८९ 0123456789 ﴿﴾ / — «مسلم» App Store'].join(' ')
+  const sample = [deck.title, deck.kicker ?? '', deck.quoteNote ?? '', ...deck.sections.flatMap((s) => [s.heading, ...s.blocks.flatMap((b) => [b.text, b.kind === 'ayah' ? `${b.ref} ${b.source} ${b.meaning?.text ?? ''} ${b.meaning?.by ?? ''}` : b.kind === 'quote' ? `${b.by ?? ''} ${b.source} ${b.label ?? ''}` : `${b.title} ${b.note ?? ''}`])]), chrome, '٠١٢٣٤٥٦٧٨٩ ۰۱۲۳۴۵۶۷۸۹ ০১২৩৪৫৬৭৮৯ ०१२३४५६७८९ 0123456789 ﴿﴾ / — «مسلم» App Store'].join(' ')
   try {
     await Promise.all([
       document.fonts.load(`40px ${NASKH}`, sample),

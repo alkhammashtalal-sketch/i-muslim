@@ -15,6 +15,7 @@ import { defaultChoice, layoutSectionX, MAX_CARDS, STYLES, type Deck, type Shape
 import { drawCards, drawCover, layoutFor, loadFonts, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import './cards.css'
+import { numberLocale } from '../../i18n/digits'
 
 /** The app's name on the cards' foot, per interface language (CLAUDE.md §8: «مسلم», never the letter i), as the share
  *  images write it (../reading/store-mark.ts). */
@@ -252,8 +253,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const asked = useRef<number | null>(null)
   const total = shown ? shown.length : pages.length
   const cur = Math.max(0, Math.min(at, total - 1))
-  const nf = new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang)
-  const pct = new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang, { style: 'percent' })
+  const nf = new Intl.NumberFormat(numberLocale(lang))
+  const pct = new Intl.NumberFormat(numberLocale(lang), { style: 'percent' })
   const onStripScroll = () => {
     const el = strip.current
     if (!el) return
@@ -333,7 +334,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           </div>
         )}
         <p className="cd-count" role="status" data-testid="cards-count">
-          {chosen.length ? countLine(lang, pages.length, new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang).format(pages.length)) : s.none}
+          {chosen.length ? countLine(lang, pages.length, new Intl.NumberFormat(numberLocale(lang)).format(pages.length)) : s.none}
         </p>
         {over && (
           <div className="cd-warn" role="alert" data-testid="cards-over">
@@ -362,7 +363,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
                       )}
                       {overPost.has(id) && (
                         <span className="cd-long" id={`${id}-long`} data-testid="cards-over-post">
-                          {fill(s.overPost, { n: new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-arab' : lang).format(overPost.get(id)!) })}
+                          {fill(s.overPost, { n: new Intl.NumberFormat(numberLocale(lang)).format(overPost.get(id)!) })}
                         </span>
                       )}
                     </span>

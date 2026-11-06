@@ -35,7 +35,7 @@ describe('the rule of reply 0067: the iPhone app as it is', () => {
     // Every Android module of web/src is in its own folder, and imported only behind the switch or by Android files
     // (webview74-polyfills.js by none: the Android build's polyfills chunk carries it, add-on 0072-add122 §5).
     const dir = path.join(WEB, 'src/native/android')
-    expect(fs.readdirSync(dir).sort()).toEqual(['Mawaqif.tsx', 'VoiceMissing.tsx', 'alert-channels.ts', 'android.css', 'back.ts', 'bars.ts', 'calendar.ts', 'hijri-names.ts', 'hijri.ts', 'maps.ts', 'media.ts', 'shortcuts.ts', 'speech.ts', 'strings.ts', 'voice-missing.ts', 'webview74-polyfills.js'].sort())
+    expect(fs.readdirSync(dir).sort()).toEqual(['Mawaqif.tsx', 'VoiceMissing.tsx', 'alert-channels.ts', 'android.css', 'back.ts', 'bars.ts', 'calendar.ts', 'date-names.ts', 'dates.ts', 'hijri-names.ts', 'hijri.ts', 'maps.ts', 'media.ts', 'shortcuts.ts', 'speech.ts', 'strings.ts', 'voice-missing.ts', 'webview74-polyfills.js'].sort())
     expect(fs.existsSync(path.join(WEB, 'src/native/android-bars.ts'))).toBe(false)
   })
 })
@@ -416,6 +416,7 @@ describe('Umm al-Qura dates in the Android app: CLDR’s names where Android’s
     expect(HIJRI_NAMES.en.long[4]).toBe('Jumada I')
     expect(HIJRI_NAMES.en.era).toBe('AH')
     for (const l of LANGS9) expect(HIJRI_NAMES[l].long).toHaveLength(12)
-    expect(read('web/src/native/boot.ts')).toMatch(/import \{ installAndroidHijri \} from '\.\/android\/hijri'\n\n[^\n]*\n[^\n]*\nif \(isAndroid\(\)\) installAndroidHijri\(\)/)
+    // (and after it, the dates of the languages Android 10's web view lacks, add-on 0072-add152 §5)
+    expect(read('web/src/native/boot.ts')).toMatch(/import \{ installAndroidHijri \} from '\.\/android\/hijri'\nimport \{ installAndroidDates \} from '\.\/android\/dates'\n\n(?:\/\/[^\n]*\n)+if \(isAndroid\(\)\) \{\n  installAndroidHijri\(\)\n  installAndroidDates\(\)\n\}/)
   })
 })

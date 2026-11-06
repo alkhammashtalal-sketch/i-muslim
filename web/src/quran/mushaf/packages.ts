@@ -6,6 +6,7 @@ import { checkFontBytes, fontManifest, fontManifestBytes, fromHex, sameDigest, s
 import extras from './font-sha256/extras.json'
 import { cdnFontUrl, CDN_NAMES } from './cdn'
 import { getMushafPrefs, setEdition } from './editions'
+import { numberLocale } from '../../i18n/digits'
 
 // The three prints as optional packages (Talal's decision, 5 Nov 2026, relay/w1/0072-talal-final-1.2.md, «القارئ ١
 // الحجم»): nothing is downloaded unless the person asks; the size is shown before; after the package and its data are
@@ -478,4 +479,4 @@ export async function deletePrint(key: PrintKey, p: Packages = packages()): Prom
 
 /** A size in MB, one decimal, in the interface's digits. */
 export const mb = (bytes: number, lang: string) =>
-  `${(bytes / 1e6).toLocaleString(lang === 'ar' ? 'ar-u-nu-arab' : lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 })} ${lang === 'ar' ? 'م.ب' : 'MB'}`
+  `${(bytes / 1e6).toLocaleString(numberLocale(lang), { maximumFractionDigits: 1, minimumFractionDigits: 1 })} ${lang === 'ar' ? 'م.ب' : 'MB'}`

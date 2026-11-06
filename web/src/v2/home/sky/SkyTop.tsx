@@ -35,6 +35,7 @@ import { watchIdle } from './idle'
 /** «المصادر والشكر», where the full credits live (with their Latin names and licences). */
 const toSources = () => openToday(SOURCES_PATH)
 import './sky-top.css'
+import { numberLocale } from '../../../i18n/digits'
 
 const SkyViewer = lazy(() => import('./SkyViewer'))
 /** Open-Meteo's credit on the temperature (weather-credit.ts): the card (D6) in every build; null, the quiet number of before, only when the build turns it off. */
@@ -42,7 +43,7 @@ const CREDIT = creditSwitches().temp
 /** The temperature in the reader's digits, rounded, °C (a true minus sign below zero). */
 const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
-  return (n < 0 ? '\u2212' : '') + new Intl.NumberFormat(lang === 'ar' ? 'ar-SA' : lang, { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
+  return (n < 0 ? '\u2212' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
 }
 
 /** No city yet: the sky is Makkah's (the qibla is not drawn). */
@@ -333,7 +334,9 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       const typing = !!a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable)
       tall = typing ? Math.max(tall, window.innerHeight) : window.innerHeight
       const nav = document.querySelector<HTMLElement>('.v2-nav')
-      const fromFoot = nav ? window.innerHeight - nav.getBoundingClientRect().top : 0
+      // where the bar stands, not where it is drawn now: hidden while the page is read, it is moved off the screen
+      // (add-on 0072-add152 §2), and its height and its distance from the foot stay the same
+      const fromFoot = nav ? nav.getBoundingClientRect().height + (parseFloat(getComputedStyle(nav).bottom) || 0) : 0
       const limit = tall - fromFoot - FIT_GAP
       const end = next.getBoundingClientRect().bottom + sc.scrollTop + (H - Math.round(H * fitRef.current))
       const f = end > limit ? Math.max(FIT_MIN, Math.floor((1 - (end - limit) / H) * 1000) / 1000) : 1

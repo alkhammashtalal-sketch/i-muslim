@@ -22,6 +22,7 @@ import { TODAY } from '../strings-today'
 import { countdownAt, hoursMinutes, liveFits, monthTable, ramadanState, type Countdown, type RamadanState } from './ramadan-model'
 import { RAMADAN } from './strings-ramadan'
 import './ramadan.css'
+import { numberLocale } from '../../../i18n/digits'
 
 /** The fasting adhkar, in the adhkar page all year (data/mawaqif.json «الصيام»; add-on 0072-add38 §1). */
 const toAdhkar = (e: MouseEvent) => {
@@ -159,7 +160,7 @@ export function RamadanPage() {
   )
 }
 
-const numLocale = (lang: Lang) => (lang === 'ar' ? 'ar-u-nu-arab' : lang)
+const numLocale = (lang: Lang) => numberLocale(lang)
 
 export function daysText(n: number, lang: Lang) {
   const p = RAMADAN[lang].days
