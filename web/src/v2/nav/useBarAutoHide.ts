@@ -3,8 +3,9 @@ import { BAR, BAR_START, barStep } from './bar-hide'
 
 /** Whether the floating bar is hidden now (./bar-hide.ts): the page's own scrolling column (main#main.scroll, heard on
  *  the document, so a new page's column needs no new listener; a sheet's or a list's own scrolling is not the page's),
- *  a pause in it, a tap in the top strip, the focus moving into the bar. `pageKey` changes with the page: every page
- *  starts with the bar shown. `on` false (no bar on this page): nothing is listened to. */
+ *  a pause in it, a tap in the top strip or on the header away from its buttons, the focus moving into the bar.
+ *  `pageKey` changes with the page: every page starts with the bar shown. `on` false (no bar on this page): nothing is
+ *  listened to. */
 export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolean, pageKey: string): boolean {
   const [state, dispatch] = useReducer(barStep, BAR_START)
   useEffect(() => dispatch({ kind: 'reset' }), [pageKey, on])
@@ -25,8 +26,11 @@ export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolea
     document.body.appendChild(probe)
     safeTop = parseFloat(getComputedStyle(probe).paddingTop) || 0
     probe.remove()
+    // A tap in the top strip, or on the page's header where nothing is to be pressed (its title, its background).
     const onDown = (e: PointerEvent) => {
-      if (e.clientY <= safeTop + BAR.topStrip) dispatch({ kind: 'top-tap' })
+      const t = e.target as Element | null
+      const onHeader = !!t?.closest?.('header') && !t.closest('button, a, input, select, textarea, [role="button"], [role="link"]')
+      if (e.clientY <= safeTop + BAR.topStrip || onHeader) dispatch({ kind: 'top-tap' })
     }
     const nav = navRef.current
     const onFocus = () => dispatch({ kind: 'focus' })

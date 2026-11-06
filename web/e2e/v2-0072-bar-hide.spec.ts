@@ -67,8 +67,9 @@ for (const [w, h] of SIZES)
     await page.setViewportSize({ width: w, height: h })
     await open(page, '/quran/2')
     expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true, ariaHidden: false })
+    // al-Baqarah's ayat arrive after the page (a cold server takes a few seconds): it scrolls once they are in
+    await expect.poll(() => max(page), { timeout: 30000, message: 'al-Baqarah scrolls' }).toBeGreaterThan(1000)
     const m = await max(page)
-    expect(m, 'al-Baqarah scrolls').toBeGreaterThan(1000)
 
     // down: hidden, off the screen, still in the accessibility tree
     await scrollTo(page, 600)
@@ -86,6 +87,12 @@ for (const [w, h] of SIZES)
     await scrollTo(page, 1400)
     expect((await bar(page)).hidden).toBe(true)
     await page.mouse.click(Math.round(w / 2), 6)
+    await page.waitForTimeout(260)
+    expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true })
+    // down, then a tap on the header away from its buttons (its title): back
+    await scrollTo(page, 1600)
+    expect((await bar(page)).hidden).toBe(true)
+    await page.locator('header.topbar h1').first().click()
     await page.waitForTimeout(260)
     expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true })
     // down, then the keyboard's focus into it: back
