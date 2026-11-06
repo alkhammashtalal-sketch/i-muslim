@@ -4,7 +4,22 @@
   "language": "Persian",
   "status": "machine translation (add-on 0072-add152 §3 أ3): every string translated from the English beside the Arabic by Claude Opus 5.5 with the language's glossary (relay/w1/0072-review-queue/langs/fa/glossary.json: the Islamic terms as QuranEnc's and HadeethEnc's translators write them); not reviewed by people. Marked «ترجمة آلية» in the app as the eight are.",
   "no_sacred_text": "Interface strings only: no ayah, hadith, word meaning or tafsir is translated here (those come from QuranEnc and HadeethEnc alone).",
-  "generated": "2026-11-06"
+  "generated": "2026-11-06",
+  "same_as_english": [
+   "data/sources.json/sources.photo-abdulhakam.published",
+   "data/sources.json/sources.photo-alafasy.published",
+   "data/sources.json/sources.photo-alahmad.published",
+   "data/sources.json/sources.photo-alajmi.published",
+   "data/sources.json/sources.photo-aldosari.published",
+   "data/sources.json/sources.photo-alqatami.published",
+   "data/sources.json/sources.photo-alsudais.published",
+   "data/sources.json/sources.photo-nauina.published",
+   "data/sources.json/sources.photo-taher.published",
+   "data/sources.json/sources.qul-roots.by",
+   "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
+   "web/src/v2/reading/display-strings.ts#DISPLAY/sizeNow",
+   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue"
+  ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
   "lead": "برنامهٔ «مسلم» متن‌هایی از قرآن کریم و سنت پیامبر را از منابع معتبر، حرف به حرف و همراه با مرجع و پیوندشان، به شما نشان می‌دهد؛ همراه با آنچه در طول روز یاری‌تان می‌کند.",
@@ -987,7 +1002,7 @@
   "events.arafah": "روز عرفه",
   "events.eid_adha": "عید قربان",
   "events.tashreeq": "ایام تشریق",
-  "events.muharram": "ماه خدا، محرم",
+  "events.muharram": "ماهِ الله، محرّم",
   "events.tasua": "تاسوعا",
   "events.ashura": "عاشورا",
   "events.shaban": "شعبان",
