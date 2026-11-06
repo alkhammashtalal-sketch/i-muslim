@@ -73,7 +73,7 @@ const ur: Strings = {
   errMonthlyCap: "نئے جوابات اگلے مہینے کے شروع تک عارضی طور پر رکے ہوئے ہیں۔ باقی ایپ دستیاب ہے، اور اس کے ساتھ اکثر پوچھے جانے والے سوالات اور پچھلے جوابات بھی۔", // the month's model budget (reply 0037 §5): only new answers stop
   errAnswersLimited: "آج کے نئے جوابات مکمل ہو گئے؛ کل آپ کے سوال کا خوشی سے انتظار رہے گا۔ باقی ایپ دستیاب ہے، اور اس کے ساتھ اکثر پوچھے جانے والے سوالات اور پچھلے جوابات بھی۔", // the day's 60 new answers per device
   errBurst: "تھوڑے وقت میں بہت سے سوالات آئے۔ براہِ کرم ایک منٹ بعد دوبارہ پوچھیں۔", // 6 new answers in a minute per device
-  errBadInput: "سوال میں 500 حروف کی گنجائش ہے؛ آپ اسے تھوڑا مختصر کر سکتے ہیں۔",
+  errBadInput: "سوال میں ۵۰۰ حروف کی گنجائش ہے؛ آپ اسے تھوڑا مختصر کر سکتے ہیں۔",
   errServer: 'ہماری طرف سے خرابی ہوئی۔ دوبارہ کوشش کریں۔',
 
   sourcesTitle: 'جوابات کہاں سے آتے ہیں؟',
@@ -165,7 +165,7 @@ const ur: Strings = {
   readQuran: "قرآنِ کریم پڑھیں",
   quranIndexTitle: "سورتوں کی فہرست",
   suraSearchLabel: "سورتیں تلاش کریں",
-  suraSearchPlaceholder: "نام، نمبر یا 2:255",
+  suraSearchPlaceholder: "نام، نمبر یا ۲:۲۵۵",
   suraNoResults: "آپ کی تلاش سے کوئی سورت نہیں ملی۔",
   goToAyah: "{ref} پر جائیں",
   suraNum: "سورت {n}",
@@ -288,7 +288,7 @@ const ur: Strings = {
   voiceNoMic: "اس آلے پر کوئی مائیکروفون نہیں ملا",
   voiceLimit: "آج کی ریکارڈنگز مکمل ہو گئیں؛ آپ سوال لکھ سکتے ہیں۔",
   voicePaused: "آواز کی ریکارڈنگ اگلے مہینے کے شروع تک عارضی طور پر رکی ہوئی ہے؛ آپ سوال لکھ سکتے ہیں۔", // the month's 20,000 recordings (reply 0037 §5)
-  voiceTooLong: "ریکارڈنگ 30 سیکنڈ سے لمبی ہے؛ مختصر سوال آزمائیں۔",
+  voiceTooLong: "ریکارڈنگ ۳۰ سیکنڈ سے لمبی ہے؛ مختصر سوال آزمائیں۔",
   voiceFailed: "ابھی آواز کو متن میں نہیں بدلا جا سکا؛ آپ سوال لکھ سکتے ہیں۔",
 
   // Voice conversation: the app reads its reply (command 12). Never the text of an ayah or a hadith.
