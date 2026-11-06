@@ -248,7 +248,7 @@ const es: RamadanStrings = {
 }
 
 const bn: RamadanStrings = {
-  adhkar: 'রোজার জিকির',
+  adhkar: 'রোজার যিকির',
   title: 'রমজান',
   yearTitle: 'রমজান {y}',
   cardLabel: 'রমজান: {line}',
@@ -267,7 +267,7 @@ const bn: RamadanStrings = {
   todayRow: 'আজ',
   tableNote: 'সময়গুলো আপনার স্থানের জন্য অ্যাপের নিজস্ব হিসাব, নামাজের সময়ের পর্দায় বাছাই করা পদ্ধতিতে।',
   aboutSuhoor: 'সাহরির শেষ সময় সম্পর্কে',
-  arabicOnly: 'ফতোয়াটি আরবিতে, শায়খের সাইটে যেমন আছে।',
+  arabicOnly: 'ফতোয়াটি আরবিতে, শাইখের সাইটে যেমন আছে।',
   lockStart: 'লক স্ক্রিনে কাউন্টডাউন দেখান',
   lockEnd: 'কাউন্টডাউন বন্ধ করুন',
   lockOn: 'কাউন্টডাউন এখন লক স্ক্রিনে আছে।',

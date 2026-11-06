@@ -318,7 +318,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
   bn: {
     section: 'আপনার দিনের রূপ',
     hint: 'আকাশ আপনার শহর ও সময়ের জন্য হিসাব করা।',
-    names: { original: 'মূল', khalil: 'খলিলের রিটি', zaman: 'মুহাম্মদ জামানের বলয়', maghribi: 'মরক্কোর রিটি' },
+    names: { original: 'মূল', khalil: 'খলিলের জালিকা', zaman: 'মুহাম্মদ জামানের বলয়', maghribi: 'মরক্কোর জালিকা' },
     isDefault: 'ডিফল্ট',
     qiblaMark: 'কিবলার চিহ্ন',
     qiblaHint: 'আপনার অবস্থান থেকে কিবলার দিক দেখায়।',

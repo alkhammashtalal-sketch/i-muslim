@@ -337,7 +337,7 @@ const bn: DisplayStrings = {
   fontHint: '«আয়াত» ও আয়াতের পাতার জন্য; «পৃষ্ঠা» তার মুসহাফের নিজস্ব ফন্টে।',
   quranSize: 'কুরআনের লেখার আকার',
   translationSize: 'অনুবাদের আকার',
-  tafsirSize: 'তাফসিরের আকার',
+  tafsirSize: 'তাফসীরের আকার',
   smaller: '{what} ছোট করুন',
   larger: '{what} বড় করুন',
   sizeNow: '{what}: {pct}',

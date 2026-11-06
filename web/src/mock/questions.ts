@@ -24,6 +24,6 @@ export const ABSTAIN_Q: Record<Lang, string> = {
   tr: 'Çarşamba gününün fazileti hakkında bir hadis söyle',
   fr: 'Donne-moi un hadith sur le mérite du mercredi',
   es: 'Dame un hadiz sobre la virtud del miércoles',
-  bn: 'বুধবারের ফজিলত সম্পর্কে একটি হাদিস দিন',
+  bn: 'বুধবারের ফজিলত সম্পর্কে একটি হাদীস দিন',
   hi: 'बुधवार की फ़ज़ीलत के बारे में कोई हदीस बताइए',
 }

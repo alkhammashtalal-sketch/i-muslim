@@ -137,7 +137,7 @@
     "tr": "Kompleksin mushafındaki kelimeler üzerinde tecvid renkleri ve kurallarının adları, harfleri harfi harfine uyduğu yerde; ve yedi dilde kelime kelime anlam, QuranWBW.com'dan; ve 1439 baskısının satırları («KFGQPC V4 layout» tablosu, kaynak 19), baskıyla karşılaştırılarak; ve Hint/Pakistan mushafının satırları («KFGQPC Nastaleeq 15 lines layout» tablosu, kaynak 8)",
     "fr": "Les couleurs du tajwid et le nom de ses règles sur les mots du mushaf du Complexe, là où ses lettres concordent lettre pour lettre ; et le sens mot à mot en sept langues, de QuranWBW.com ; et les lignes de l'édition 1439 (la table «KFGQPC V4 layout», ressource 19), vérifiées sur l'imprimé; et les lignes du Mushaf indo-pakistanais (la table «KFGQPC Nastaleeq 15 lines layout», ressource 8)",
     "es": "Los colores del tajwid y el nombre de sus reglas sobre las palabras del mushaf del Complejo, donde sus letras coinciden letra por letra; y el significado palabra por palabra en siete idiomas, de QuranWBW.com; y las líneas de la edición de 1439 (la tabla «KFGQPC V4 layout», recurso 19), cotejadas con el impreso; y las líneas del Mushaf indopakistaní (la tabla «KFGQPC Nastaleeq 15 lines layout», recurso 8)",
-    "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষর অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে; এবং ১৪৩৯ সংস্করণের লাইন («KFGQPC V4 layout» সারণি, উৎস 19), মুদ্রিত কপির সঙ্গে মিলিয়ে; এবং ভারতীয়/পাকিস্তানি মুসহাফের লাইন («KFGQPC Nastaleeq 15 lines layout» সারণি, উৎস 8)",
+    "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে; এবং ১৪৩৯ সংস্করণের লাইন («KFGQPC V4 layout» সারণি, উৎস 19), মুদ্রিত কপির সঙ্গে মিলিয়ে; এবং ভারতীয়/পাকিস্তানি মুসহাফের লাইন («KFGQPC Nastaleeq 15 lines layout» সারণি, উৎস 8)",
     "hi": "कॉम्प्लेक्स के मुसहफ़ के शब्दों पर तजवीद के रंग और उसके नियमों के नाम, जहाँ अक्षर अक्षरशः मिलें; और सात भाषाओं में शब्दशः अर्थ, QuranWBW.com से; और 1439 संस्करण की पंक्तियाँ («KFGQPC V4 layout» तालिका, स्रोत 19), छपी प्रति से मिलाकर; और भारतीय/पाकिस्तानी मुसहफ़ की पंक्तियाँ («KFGQPC Nastaleeq 15 lines layout» तालिका, स्रोत 8)"
    },
    "terms": {
@@ -370,7 +370,7 @@
     "tr": "Hadis metni, derecesi ve kaynağı, şerhi ve faydaları ile bunların tercümeleri",
     "fr": "Le texte du hadith, son degré et qui l'a rapporté, son explication et ses enseignements, et leurs traductions",
     "es": "El texto del hadiz, su grado y quién lo recogió, su explicación y beneficios, y sus traducciones",
-    "bn": "হাদীসের মূল পাঠ, এর মান ও বর্ণনাসূত্র, ব্যাখ্যা ও শিক্ষা, এবং সেগুলোর অনুবাদ",
+    "bn": "হাদীসের মূল পাঠ, এর মান ও কে তা বর্ণনা করেছেন, ব্যাখ্যা ও শিক্ষা, এবং সেগুলোর অনুবাদ",
     "hi": "हदीस का पाठ, उसका दर्जा और उसे दर्ज करने वाले, उसकी व्याख्या और लाभ, और उनके अनुवाद"
    },
    "terms": {
@@ -1033,7 +1033,7 @@
     "tr": "«Gününüzün görünümü»nün iki örümceği: Mağrip (1504) ve Halil’in (1656)",
     "fr": "Les deux araignées de «L’aspect de votre journée» : la marocaine (1504) et celle de Khalil (1656)",
     "es": "Las dos arañas de «El aspecto de tu día»: la marroquí (1504) y la de Khalil (1656)",
-    "bn": "«আপনার দিনের রূপ»-এর দুটি রিটি: মরক্কোর (১৫০৪) ও খলিলের (১৬৫৬)",
+    "bn": "«আপনার দিনের রূপ»-এর দুটি অ্যাস্ট্রোলেব-জালিকা: মরক্কোর (১৫০৪) ও খলিলের (১৬৫৬)",
     "hi": "«आपके दिन का रूप» के दो रीटी: मोरक्को का (1504) और ख़लील का (1656)"
    },
    "tail": "NMAH-77-12008, NMAH-78-1427 · CC0",
@@ -1079,7 +1079,7 @@
     "tr": "«Gününüzün görünümü»nde Samanyolu («Deep Star Maps 2020») ve Ay haritası («CGI Moon Kit»)",
     "fr": "La Voie lactée (« Deep Star Maps 2020 ») et la texture de la Lune (« CGI Moon Kit ») dans « L’aspect de votre journée »",
     "es": "La Vía Láctea («Deep Star Maps 2020») y la textura de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
-    "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ ও চাঁদের মানচিত্র",
+    "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ («Deep Star Maps 2020») ও চাঁদের পৃষ্ঠের ছবি («CGI Moon Kit»)",
     "hi": "«आपके दिन का रूप» में आकाशगंगा और चाँद का मानचित्र"
    },
    "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC; LRO/LROC",
@@ -1231,7 +1231,7 @@
     "tr": "“Tezhip” ve “Altın varak” kart tasarımlarının arka planı",
     "fr": "Le fond des modèles de cartes « Enluminure » et « Feuille d’or »",
     "es": "El fondo de los diseños de tarjetas «Iluminación» y «Pan de oro»",
-    "bn": "কার্ড নকশা “অলংকরণ” ও “সোনার পাত”-এর পটভূমি",
+    "bn": "কার্ড নকশা «অলংকরণ» ও «সোনার পাত»-এর পটভূমি",
     "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” की पृष्ठभूमि"
    },
    "tail": "CC0",
@@ -1255,7 +1255,7 @@
     "tr": "“Çiçekli Tezhip” kart tasarımlarının arka planı",
     "fr": "Le fond des modèles de cartes « Enluminure florale »",
     "es": "El fondo de los diseños de tarjetas «Iluminación floral»",
-    "bn": "কার্ড নকশা “ফুলেল অলংকরণ”-এর পটভূমি",
+    "bn": "কার্ড নকশা «ফুলেল অলংকরণ»-এর পটভূমি",
     "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” की पृष्ठभूमि"
    },
    "tail": "CC0",
@@ -1279,7 +1279,7 @@
     "tr": "“Fas Çini Mozaiği” kart tasarımlarının arka planı",
     "fr": "Le fond des modèles de cartes « Zellige »",
     "es": "El fondo de los diseños de tarjetas «Mosaico zellige»",
-    "bn": "কার্ড নকশা “টালি মোজাইক”-এর পটভূমি",
+    "bn": "কার্ড নকশা «টালি মোজাইক»-এর পটভূমি",
     "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” की पृष्ठभूमि"
    },
    "tail": "Public domain",
@@ -1303,7 +1303,7 @@
     "tr": "“Tezhip” ve “Altın varak” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Enluminure » et « Feuille d’or »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación» y «Pan de oro»",
-    "bn": "কার্ড নকশা “অলংকরণ” ও “সোনার পাত”-এ ছোট লাইনের ফন্ট",
+    "bn": "কার্ড নকশা «অলংকরণ» ও «সোনার পাত»-এ ছোট লাইনের ফন্ট",
     "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
@@ -1327,7 +1327,7 @@
     "tr": "“Çiçekli Tezhip” ve “İznik” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Enluminure florale » et « Iznik »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación floral» y «Iznik»",
-    "bn": "কার্ড নকশা “ফুলেল অলংকরণ” ও “ইজনিক টালি”-এ ছোট লাইনের ফন্ট",
+    "bn": "কার্ড নকশা «ফুলেল অলংকরণ» ও «ইজনিক টালি»-এ ছোট লাইনের ফন্ট",
     "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” और “इज़निक टाइल” में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
@@ -1351,7 +1351,7 @@
     "tr": "“Memlük Yıldızı” ve “Kûfî” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Étoile mamelouke » et « Coufique »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Estrella mameluca» y «Cúfico»",
-    "bn": "কার্ড নকশা “মামলুক তারা” ও “কুফি লিপি”-এ ছোট লাইনের ফন্ট",
+    "bn": "কার্ড নকশা «মামলুক তারা» ও «কুফি লিপি»-এ ছোট লাইনের ফন্ট",
     "hi": "कार्ड डिज़ाइन “मामलूक सितारा” और “कूफ़ी लिपि” में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
@@ -1375,7 +1375,7 @@
     "tr": "“Fas Çini Mozaiği” kart tasarımlarında kısa satırların yazı tipi",
     "fr": "La police des lignes courtes des modèles de cartes « Zellige »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Mosaico zellige»",
-    "bn": "কার্ড নকশা “টালি মোজাইক”-এ ছোট লাইনের ফন্ট",
+    "bn": "কার্ড নকশা «টালি মোজাইক»-এ ছোট লাইনের ফন্ট",
     "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",

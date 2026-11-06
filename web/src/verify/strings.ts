@@ -461,7 +461,7 @@ export const VERIFY: Record<Lang, VerifyStrings> = {
     cites: 'সূত্র উল্লেখ করেছে',
     refsInSources: 'সূত্রে থাকা কুরআনের উদ্ধৃতি',
     misattributed: 'কোনো আয়াতের নামে এমন লেখা যা তার সাথে মেলে না',
-    hadithRefs: 'হাদিসের সূত্র যা আমাদের উৎসে যাচাই করা যায় না',
+    hadithRefs: 'হাদীসের সূত্র যা আমাদের উৎসে যাচাই করা যায় না',
     allVerified: 'যে উত্তরগুলোর সব লেখা «উৎসের সাথে মিলে»',
     reportsTitle: 'GitHub-এ প্রতিবেদন',
     judgesLink: 'বিচারকদের জন্য: নিজে যাচাই করুন',
