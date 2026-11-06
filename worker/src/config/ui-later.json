@@ -1,4 +1,14 @@
 {
+ "bs": {
+  "errRateLimited": "Dostigli ste današnju granicu pitanja. Rado ćemo primiti vaše pitanje sutra.",
+  "errAnswersLimited": "Današnji novi odgovori su potrošeni; rado ćemo primiti vaše pitanje sutra. Ostatak aplikacije je dostupan, s čestim pitanjima i ranijim odgovorima.",
+  "errBurst": "Za kratko vrijeme stiglo je mnogo pitanja. Molimo pitajte ponovo za minutu.",
+  "errMonthlyCap": "Novi odgovori su pauzirani do početka sljedećeg mjeseca. Ostatak aplikacije je dostupan, s čestim pitanjima i ranijim odgovorima.",
+  "errBadInput": "Pitanje može imati do 500 znakova; možete ga malo skratiti.",
+  "errServer": "Nešto je pošlo naopako kod nas. Molimo pokušajte ponovo.",
+  "referralTitle": "Ovo pitanje traži fetvu od nadležne institucije",
+  "abstainBody": "U priznatim izvorima nisam pronašao tekst koji odgovara vašem pitanju, a sam ne stvaram tekstove."
+ },
  "de": {
   "errRateLimited": "Sie haben das heutige Fragenlimit erreicht. Wir freuen uns morgen auf Ihre Frage.",
   "errAnswersLimited": "Die neuen Antworten für heute sind aufgebraucht; wir freuen uns morgen auf Ihre Frage. Der Rest der App ist verfügbar, mit häufigen Fragen und früheren Antworten.",
