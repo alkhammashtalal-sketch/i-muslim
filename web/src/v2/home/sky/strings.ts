@@ -351,7 +351,7 @@ export const SKY_TEXT: Record<Lang, SkyText> = {
   hi: {
     section: 'आपके दिन का रूप',
     hint: 'आकाश आपके शहर और समय के लिए गणना किया गया है।',
-    names: { original: 'मूल', khalil: 'ख़लील का रीटी', zaman: 'मुहम्मद ज़मान का वलय', maghribi: 'मोरक्को का रीटी' },
+    names: { original: 'मूल', khalil: 'ख़लील का जाल', zaman: 'मुहम्मद ज़मान का वलय', maghribi: 'मोरक्को का जाल' },
     isDefault: 'डिफ़ॉल्ट',
     qiblaMark: 'क़िबला का चिह्न',
     qiblaHint: 'आपकी जगह से क़िबला की दिशा दिखाता है।',

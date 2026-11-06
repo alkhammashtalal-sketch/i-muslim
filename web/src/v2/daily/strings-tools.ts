@@ -711,7 +711,7 @@ const hi: ToolStrings = {
   readNight: 'रात को पढ़ें:',
   readSleep: 'सोने से पहले पढ़ें:',
   cat: { '301': 'सुबह और शाम', '465': 'नमाज़', '313': 'वर्णित दुआएँ', '302': 'सामान्य अज़कार', '303': 'घर', '306': 'मस्जिद', '307': 'कठिनाई', '308': 'विभिन्न अवसर', morning: 'सुबह के अज़कार', evening: 'शाम के अज़कार' },
-  hadithSource: 'अनूदित नबवी हदीसों का विश्वकोश',
+  hadithSource: 'अनूदित नबवी हदीस विश्वकोश',
   hadithNo: 'हदीस {n}',
   sourceAbout: 'स्रोत के बारे में: {name}',
   openSource: 'हदीस उसकी साइट पर खोलें',
@@ -757,6 +757,7 @@ const hi: ToolStrings = {
   wordsPending: 'स्रोत की प्रतीक्षा',
   wordsNote: 'हर शब्द के नीचे आपकी भाषा में उसका अर्थ, फिर स्वीकृत अनुवाद से पूरी आयत का अर्थ।',
   close: 'बंद करें',
+  tasbihUnit: '{n} तस्बीह',
 }
 
 export const TOOLS: Record<Lang, ToolStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }

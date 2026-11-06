@@ -384,11 +384,11 @@ const hi: DisplayStrings = {
   rangeTitle: 'एक सूरह से दूसरी सूरह तक डाउनलोड',
   rangeFrom: 'इस सूरह से',
   rangeTo: 'इस सूरह तक',
-  rangeSize: '{n} सूरह, लगभग {size}',
-  rangeAsk: 'ये सूरह डाउनलोड करें',
-  rangeConfirm: 'सूरह {from} से {to} तक {name} की आवाज़ में डाउनलोड होंगी, लगभग {size}, एक के बाद एक। आप इसे रोककर फिर शुरू कर सकते हैं।',
-  rangeDone: 'इस हिस्से की सभी सूरह डाउनलोड हो चुकी हैं ✓',
-  rangeProgress: 'हिस्से की {m} में से {n} सूरह डाउनलोड हुईं',
+  rangeSize: 'सूरतों की संख्या: {n}, लगभग {size}',
+  rangeAsk: 'ये सूरतें डाउनलोड करें',
+  rangeConfirm: 'सूरतें {from} से {to} तक {name} की आवाज़ में डाउनलोड होंगी, लगभग {size}, एक के बाद एक। आप इसे रोककर फिर शुरू कर सकते हैं।',
+  rangeDone: 'इस हिस्से की सभी सूरतें डाउनलोड हो चुकी हैं ✓',
+  rangeProgress: 'हिस्से की {m} में से {n} सूरतें डाउनलोड हुईं',
 }
 
 export const DISPLAY: Record<Lang, DisplayStrings> = { ar, en, ur, id, ms, tr, fr, es, bn, hi }

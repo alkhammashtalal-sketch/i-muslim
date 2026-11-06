@@ -360,7 +360,7 @@
   {
    "id": "hadeethenc",
    "group": "hadith",
-   "name": { "ar": "موسوعة الأحاديث النبوية المترجمة", "en": "Encyclopedia of Translated Prophetic Hadiths", "ur": "مترجم احادیثِ نبویہ کا انسائیکلوپیڈیا", "id": "Ensiklopedia Hadis Nabi Terjemahan", "ms": "Ensiklopedia Hadis Nabi Terjemahan", "tr": "Tercümeli Nebevî Hadisler Ansiklopedisi", "fr": "Encyclopédie des hadiths prophétiques traduits", "es": "Enciclopedia de hadices proféticos traducidos", "bn": "অনূদিত নববী হাদীস বিশ্বকোষ", "hi": "अनूदित नबवी हदीसों का विश्वकोश" },
+   "name": { "ar": "موسوعة الأحاديث النبوية المترجمة", "en": "Encyclopedia of Translated Prophetic Hadiths", "ur": "مترجم احادیثِ نبویہ کا انسائیکلوپیڈیا", "id": "Ensiklopedia Hadis Nabi Terjemahan", "ms": "Ensiklopedia Hadis Nabi Terjemahan", "tr": "Tercümeli Nebevî Hadisler Ansiklopedisi", "fr": "Encyclopédie des hadiths prophétiques traduits", "es": "Enciclopedia de hadices proféticos traducidos", "bn": "অনূদিত নববী হাদীস বিশ্বকোষ", "hi": "अनूदित नबवी हदीस विश्वकोश" },
    "take": {
     "ar": "نص الحديث ودرجته ومخرّجه، وشرحه وفوائده، وترجماتها",
     "en": "The hadith text, its grade and who recorded it, its explanation and benefits, and their translations",
@@ -565,7 +565,7 @@
   {
    "id": "photo-alqatami",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ ناصر القطامي", "en": "Photo of Sheikh Nasser Alqatami", "ur": "شیخ ناصر القطامی کی تصویر", "id": "Foto Syekh Nasser Alqatami", "ms": "Foto Syeikh Nasser Alqatami", "tr": "Şeyh Nâsır el-Katâmî'nin fotoğrafı", "fr": "Photo du cheikh Nasser Alqatami", "es": "Foto del jeque Nasser Alqatami", "bn": "শাইখ নাসের আল-কাতামির ছবি", "hi": "शेख़ नासिर अल-क़तामी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ ناصر القطامي", "en": "Photo of Sheikh Nasser Alqatami", "ur": "شیخ ناصر القطامی کی تصویر", "id": "Foto Syekh Nasser Alqatami", "ms": "Foto Syeikh Nasser Alqatami", "tr": "Şeyh Nâsır el-Katâmî'nin fotoğrafı", "fr": "Photo du cheikh Nasser Alqatami", "es": "Foto del jeque Nasser Alqatami", "bn": "শাইখ নাসের আল-কাতামির ছবি", "hi": "शैख़ नासिर अल-क़तामी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -599,7 +599,7 @@
   {
    "id": "photo-alsudais",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ عبدالرحمن السديس", "en": "Photo of Sheikh Abdulrahman Alsudais", "ur": "شیخ عبدالرحمن السدیس کی تصویر", "id": "Foto Syekh Abdurrahman As-Sudais", "ms": "Foto Syeikh Abdul Rahman As-Sudais", "tr": "Şeyh Abdurrahman es-Sudeys'in fotoğrafı", "fr": "Photo du cheikh Abdulrahman Alsudais", "es": "Foto del jeque Abdulrahman Alsudais", "bn": "শাইখ আব্দুর রহমান আস-সুদাইসের ছবি", "hi": "शेख़ अब्दुर्रहमान अस-सुदैस की तस्वीर" },
+   "name": { "ar": "صورة الشيخ عبدالرحمن السديس", "en": "Photo of Sheikh Abdulrahman Alsudais", "ur": "شیخ عبدالرحمن السدیس کی تصویر", "id": "Foto Syekh Abdurrahman As-Sudais", "ms": "Foto Syeikh Abdul Rahman As-Sudais", "tr": "Şeyh Abdurrahman es-Sudeys'in fotoğrafı", "fr": "Photo du cheikh Abdulrahman Alsudais", "es": "Foto del jeque Abdulrahman Alsudais", "bn": "শাইখ আব্দুর রহমান আস-সুদাইসের ছবি", "hi": "शैख़ अब्दुर्रहमान अस-सुदैस की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -622,7 +622,7 @@
   {
    "id": "photo-alafasy",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ مشاري العفاسي", "en": "Photo of Sheikh Mishary Alafasy", "ur": "شیخ مشاری العفاسی کی تصویر", "id": "Foto Syekh Mishary Alafasy", "ms": "Foto Syeikh Mishary Alafasy", "tr": "Şeyh Mişârî el-Afâsî'nin fotoğrafı", "fr": "Photo du cheikh Mishary Alafasy", "es": "Foto del jeque Mishary Alafasy", "bn": "শাইখ মিশারি আল-আফাসির ছবি", "hi": "शेख़ मिशारी अल-अफ़ासी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ مشاري العفاسي", "en": "Photo of Sheikh Mishary Alafasy", "ur": "شیخ مشاری العفاسی کی تصویر", "id": "Foto Syekh Mishary Alafasy", "ms": "Foto Syeikh Mishary Alafasy", "tr": "Şeyh Mişârî el-Afâsî'nin fotoğrafı", "fr": "Photo du cheikh Mishary Alafasy", "es": "Foto del jeque Mishary Alafasy", "bn": "শাইখ মিশারি আল-আফাসির ছবি", "hi": "शैख़ मिशारी अल-अफ़ासी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -656,7 +656,7 @@
   {
    "id": "photo-alajmi",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ أحمد بن علي العجمي", "en": "Photo of Sheikh Ahmad bin Ali Al-Ajmi", "ur": "شیخ احمد بن علی العجمی کی تصویر", "id": "Foto Syekh Ahmad bin Ali Al-Ajmi", "ms": "Foto Syeikh Ahmad bin Ali Al-Ajmi", "tr": "Şeyh Ahmed b. Ali el-Acemî'nin fotoğrafı", "fr": "Photo du cheikh Ahmad bin Ali Al-Ajmi", "es": "Foto del jeque Ahmad bin Ali Al-Ajmi", "bn": "শাইখ আহমাদ বিন আলি আল-আজমির ছবি", "hi": "शेख़ अहमद बिन अली अल-अजमी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ أحمد بن علي العجمي", "en": "Photo of Sheikh Ahmad bin Ali Al-Ajmi", "ur": "شیخ احمد بن علی العجمی کی تصویر", "id": "Foto Syekh Ahmad bin Ali Al-Ajmi", "ms": "Foto Syeikh Ahmad bin Ali Al-Ajmi", "tr": "Şeyh Ahmed b. Ali el-Acemî'nin fotoğrafı", "fr": "Photo du cheikh Ahmad bin Ali Al-Ajmi", "es": "Foto del jeque Ahmad bin Ali Al-Ajmi", "bn": "শাইখ আহমাদ বিন আলি আল-আজমির ছবি", "hi": "शैख़ अहमद बिन अली अल-अजमी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -690,7 +690,7 @@
   {
    "id": "photo-aldosari",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ ياسر الدوسري", "en": "Photo of Sheikh Yasser Al-Dosari", "ur": "شیخ یاسر الدوسری کی تصویر", "id": "Foto Syekh Yasser Al-Dosari", "ms": "Foto Syeikh Yasser Al-Dosari", "tr": "Şeyh Yâsir ed-Devserî'nin fotoğrafı", "fr": "Photo du cheikh Yasser Al-Dosari", "es": "Foto del jeque Yasser Al-Dosari", "bn": "শাইখ ইয়াসির আদ-দাওসারির ছবি", "hi": "शेख़ यासिर अद-दोसरी की तस्वीर" },
+   "name": { "ar": "صورة الشيخ ياسر الدوسري", "en": "Photo of Sheikh Yasser Al-Dosari", "ur": "شیخ یاسر الدوسری کی تصویر", "id": "Foto Syekh Yasser Al-Dosari", "ms": "Foto Syeikh Yasser Al-Dosari", "tr": "Şeyh Yâsir ed-Devserî'nin fotoğrafı", "fr": "Photo du cheikh Yasser Al-Dosari", "es": "Foto del jeque Yasser Al-Dosari", "bn": "শাইখ ইয়াসির আদ-দাওসারির ছবি", "hi": "शैख़ यासिर अद-दोसरी की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -724,7 +724,7 @@
   {
    "id": "photo-abdulsamad",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ عبدالباسط عبدالصمد", "en": "Photo of Sheikh Abdulbasit Abdulsamad", "ur": "شیخ عبدالباسط عبدالصمد کی تصویر", "id": "Foto Syekh Abdul Basith Abdush Shamad", "ms": "Foto Syeikh Abdul Basit Abdul Samad", "tr": "Şeyh Abdülbâsıt Abdüssamed'in fotoğrafı", "fr": "Photo du cheikh Abdelbasset Abdessamad", "es": "Foto del jeque Abdulbasit Abdulsamad", "bn": "শাইখ আব্দুল বাসিত আব্দুস সামাদের ছবি", "hi": "शेख़ अब्दुल बासित अब्दुस समद की तस्वीर" },
+   "name": { "ar": "صورة الشيخ عبدالباسط عبدالصمد", "en": "Photo of Sheikh Abdulbasit Abdulsamad", "ur": "شیخ عبدالباسط عبدالصمد کی تصویر", "id": "Foto Syekh Abdul Basith Abdush Shamad", "ms": "Foto Syeikh Abdul Basit Abdul Samad", "tr": "Şeyh Abdülbâsıt Abdüssamed'in fotoğrafı", "fr": "Photo du cheikh Abdelbasset Abdessamad", "es": "Foto del jeque Abdulbasit Abdulsamad", "bn": "শাইখ আব্দুল বাসিত আব্দুস সামাদের ছবি", "hi": "शैख़ अब्दुल बासित अब्दुस समद की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -757,7 +757,7 @@
   {
    "id": "photo-nauina",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ أحمد نعينع", "en": "Photo of Sheikh Ahmad Nauina", "ur": "شیخ احمد نعینع کی تصویر", "id": "Foto Syekh Ahmad Nauina", "ms": "Foto Syeikh Ahmad Nauina", "tr": "Şeyh Ahmed Nuayna'nın fotoğrafı", "fr": "Photo du cheikh Ahmad Nauina", "es": "Foto del jeque Ahmad Nauina", "bn": "শাইখ আহমাদ নুআইনার ছবি", "hi": "शेख़ अहमद नुऐना की तस्वीर" },
+   "name": { "ar": "صورة الشيخ أحمد نعينع", "en": "Photo of Sheikh Ahmad Nauina", "ur": "شیخ احمد نعینع کی تصویر", "id": "Foto Syekh Ahmad Nauina", "ms": "Foto Syeikh Ahmad Nauina", "tr": "Şeyh Ahmed Nuayna'nın fotoğrafı", "fr": "Photo du cheikh Ahmad Nauina", "es": "Foto del jeque Ahmad Nauina", "bn": "শাইখ আহমাদ নুআইনার ছবি", "hi": "शैख़ अहमद नुऐना की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -791,7 +791,7 @@
   {
    "id": "photo-taher",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ شيرزاد عبدالرحمن طاهر", "en": "Photo of Sheikh Shirazad Abdulrahman Taher", "ur": "شیخ شیرزاد عبدالرحمن طاہر کی تصویر", "id": "Foto Syekh Shirazad Abdulrahman Taher", "ms": "Foto Syeikh Shirazad Abdulrahman Taher", "tr": "Şeyh Şîrzâd Abdurrahman Tâhir'in fotoğrafı", "fr": "Photo du cheikh Shirazad Abdulrahman Taher", "es": "Foto del jeque Shirazad Abdulrahman Taher", "bn": "শাইখ শিরযাদ আব্দুর রহমান তাহেরের ছবি", "hi": "शेख़ शीरज़ाद अब्दुर्रहमान ताहिर की तस्वीर" },
+   "name": { "ar": "صورة الشيخ شيرزاد عبدالرحمن طاهر", "en": "Photo of Sheikh Shirazad Abdulrahman Taher", "ur": "شیخ شیرزاد عبدالرحمن طاہر کی تصویر", "id": "Foto Syekh Shirazad Abdulrahman Taher", "ms": "Foto Syeikh Shirazad Abdulrahman Taher", "tr": "Şeyh Şîrzâd Abdurrahman Tâhir'in fotoğrafı", "fr": "Photo du cheikh Shirazad Abdulrahman Taher", "es": "Foto del jeque Shirazad Abdulrahman Taher", "bn": "শাইখ শিরযাদ আব্দুর রহমান তাহেরের ছবি", "hi": "शैख़ शीरज़ाद अब्दुर्रहमान ताहिर की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -825,7 +825,7 @@
   {
    "id": "photo-abdulhakam",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ صابر عبدالحكم", "en": "Photo of Sheikh Saber Abdulhakam", "ur": "شیخ صابر عبدالحکم کی تصویر", "id": "Foto Syekh Saber Abdulhakam", "ms": "Foto Syeikh Saber Abdulhakam", "tr": "Şeyh Sâbir Abdülhakem'in fotoğrafı", "fr": "Photo du cheikh Saber Abdulhakam", "es": "Foto del jeque Saber Abdulhakam", "bn": "শাইখ সাবের আব্দুল হাকামের ছবি", "hi": "शेख़ साबिर अब्दुल हकम की तस्वीर" },
+   "name": { "ar": "صورة الشيخ صابر عبدالحكم", "en": "Photo of Sheikh Saber Abdulhakam", "ur": "شیخ صابر عبدالحکم کی تصویر", "id": "Foto Syekh Saber Abdulhakam", "ms": "Foto Syeikh Saber Abdulhakam", "tr": "Şeyh Sâbir Abdülhakem'in fotoğrafı", "fr": "Photo du cheikh Saber Abdulhakam", "es": "Foto del jeque Saber Abdulhakam", "bn": "শাইখ সাবের আব্দুল হাকামের ছবি", "hi": "शैख़ साबिर अब्दुल हकम की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -859,7 +859,7 @@
   {
    "id": "photo-alahmad",
    "group": "recitation",
-   "name": { "ar": "صورة الشيخ عبدالعزيز الأحمد", "en": "Photo of Sheikh Abdulaziz Al-Ahmad", "ur": "شیخ عبدالعزیز الاحمد کی تصویر", "id": "Foto Syekh Abdulaziz Al-Ahmad", "ms": "Foto Syeikh Abdulaziz Al-Ahmad", "tr": "Şeyh Abdülaziz el-Ahmed'in fotoğrafı", "fr": "Photo du cheikh Abdulaziz Al-Ahmad", "es": "Foto del jeque Abdulaziz Al-Ahmad", "bn": "শাইখ আব্দুল আযীয আল-আহমাদের ছবি", "hi": "शेख़ अब्दुल अज़ीज़ अल-अहमद की तस्वीर" },
+   "name": { "ar": "صورة الشيخ عبدالعزيز الأحمد", "en": "Photo of Sheikh Abdulaziz Al-Ahmad", "ur": "شیخ عبدالعزیز الاحمد کی تصویر", "id": "Foto Syekh Abdulaziz Al-Ahmad", "ms": "Foto Syeikh Abdulaziz Al-Ahmad", "tr": "Şeyh Abdülaziz el-Ahmed'in fotoğrafı", "fr": "Photo du cheikh Abdulaziz Al-Ahmad", "es": "Foto del jeque Abdulaziz Al-Ahmad", "bn": "শাইখ আব্দুল আযীয আল-আহমাদের ছবি", "hi": "शैख़ अब्दुल अज़ीज़ अल-अहमद की तस्वीर" },
    "take": {
     "ar": "صورته في صفحة القرّاء وقسم الاستماع والإعدادات، مقصوصة إلى الرأس والكتفين ومفرّغة على خلفية بيضاء",
     "en": "His photo on the reciters page, in the listening section and in the settings, cut to the head and shoulders and set on a white background",
@@ -1034,7 +1034,7 @@
     "fr": "Les deux araignées de «L’aspect de votre journée» : la marocaine (1504) et celle de Khalil (1656)",
     "es": "Las dos arañas de «El aspecto de tu día»: la marroquí (1504) y la de Khalil (1656)",
     "bn": "«আপনার দিনের রূপ»-এর দুটি অ্যাস্ট্রোলেব-জালিকা: মরক্কোর (১৫০৪) ও খলিলের (১৬৫৬)",
-    "hi": "«आपके दिन का रूप» के दो रीटी: मोरक्को का (1504) और ख़लील का (1656)"
+    "hi": "«आपके दिन का रूप» में एस्ट्रोलैब की दो जालियाँ: मोरक्को की (1504) और ख़लील की (1656)"
    },
    "tail": "NMAH-77-12008, NMAH-78-1427 · CC0",
    "licence": {
@@ -1080,7 +1080,7 @@
     "fr": "La Voie lactée (« Deep Star Maps 2020 ») et la texture de la Lune (« CGI Moon Kit ») dans « L’aspect de votre journée »",
     "es": "La Vía Láctea («Deep Star Maps 2020») y la textura de la Luna («CGI Moon Kit») en «El aspecto de tu día»",
     "bn": "«আপনার দিনের রূপ»-এ ছায়াপথ («Deep Star Maps 2020») ও চাঁদের পৃষ্ঠের ছবি («CGI Moon Kit»)",
-    "hi": "«आपके दिन का रूप» में आकाशगंगा और चाँद का मानचित्र"
+    "hi": "«आपके दिन का रूप» में आकाशगंगा («Deep Star Maps 2020») और चाँद की सतह का चित्र («CGI Moon Kit»)"
    },
    "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC; LRO/LROC",
    "licence": {
@@ -1232,7 +1232,7 @@
     "fr": "Le fond des modèles de cartes « Enluminure » et « Feuille d’or »",
     "es": "El fondo de los diseños de tarjetas «Iluminación» y «Pan de oro»",
     "bn": "কার্ড নকশা «অলংকরণ» ও «সোনার পাত»-এর পটভূমি",
-    "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” की पृष्ठभूमि"
+    "hi": "कार्ड डिज़ाइन «अलंकरण» और «सोने का वर्क» की पृष्ठभूमि"
    },
    "tail": "CC0",
    "tailLabel": "licence",
@@ -1256,7 +1256,7 @@
     "fr": "Le fond des modèles de cartes « Enluminure florale »",
     "es": "El fondo de los diseños de tarjetas «Iluminación floral»",
     "bn": "কার্ড নকশা «ফুলেল অলংকরণ»-এর পটভূমি",
-    "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” की पृष्ठभूमि"
+    "hi": "कार्ड डिज़ाइन «पुष्प अलंकरण» की पृष्ठभूमि"
    },
    "tail": "CC0",
    "tailLabel": "licence",
@@ -1280,7 +1280,7 @@
     "fr": "Le fond des modèles de cartes « Zellige »",
     "es": "El fondo de los diseños de tarjetas «Mosaico zellige»",
     "bn": "কার্ড নকশা «টালি মোজাইক»-এর পটভূমি",
-    "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” की पृष्ठभूमि"
+    "hi": "कार्ड डिज़ाइन «टाइल मोज़ेक» की पृष्ठभूमि"
    },
    "tail": "Public domain",
    "tailLabel": "licence",
@@ -1304,7 +1304,7 @@
     "fr": "La police des lignes courtes des modèles de cartes « Enluminure » et « Feuille d’or »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación» y «Pan de oro»",
     "bn": "কার্ড নকশা «অলংকরণ» ও «সোনার পাত»-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “अलंकरण” और “सोने का वर्क” में छोटी पंक्तियों का फ़ॉन्ट"
+    "hi": "कार्ड डिज़ाइन «अलंकरण» और «सोने का वर्क» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",
@@ -1328,7 +1328,7 @@
     "fr": "La police des lignes courtes des modèles de cartes « Enluminure florale » et « Iznik »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Iluminación floral» y «Iznik»",
     "bn": "কার্ড নকশা «ফুলেল অলংকরণ» ও «ইজনিক টালি»-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “पुष्प अलंकरण” और “इज़निक टाइल” में छोटी पंक्तियों का फ़ॉन्ट"
+    "hi": "कार्ड डिज़ाइन «पुष्प अलंकरण» और «इज़निक टाइल» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",
@@ -1352,7 +1352,7 @@
     "fr": "La police des lignes courtes des modèles de cartes « Étoile mamelouke » et « Coufique »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Estrella mameluca» y «Cúfico»",
     "bn": "কার্ড নকশা «মামলুক তারা» ও «কুফি লিপি»-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “मामलूक सितारा” और “कूफ़ी लिपि” में छोटी पंक्तियों का फ़ॉन्ट"
+    "hi": "कार्ड डिज़ाइन «मामलूक सितारा» और «कूफ़ी लिपि» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",
@@ -1376,7 +1376,7 @@
     "fr": "La police des lignes courtes des modèles de cartes « Zellige »",
     "es": "La fuente de las líneas cortas en los diseños de tarjetas «Mosaico zellige»",
     "bn": "কার্ড নকশা «টালি মোজাইক»-এ ছোট লাইনের ফন্ট",
-    "hi": "कार्ड डिज़ाइन “टाइल मोज़ेक” में छोटी पंक्तियों का फ़ॉन्ट"
+    "hi": "कार्ड डिज़ाइन «टाइल मोज़ेक» में छोटी पंक्तियों का फ़ॉन्ट"
    },
    "tail": "SIL OFL 1.1",
    "tailLabel": "licence",

@@ -452,7 +452,7 @@ export const ALERT_TEXT: Record<string, AlertText> = {
     sessionTitle: 'नमाज़ के बाद तस्बीह',
     sessionOn: 'सत्र लॉक स्क्रीन पर है',
     sessionEnd: 'सत्र समाप्त करें',
-    sessionOff: 'सेटिंग्स में इस ऐप की लाइव गतिविधियाँ बंद हैं',
+    sessionOff: 'सेटिंग्स में इस ऐप की लाइव एक्टिविटी बंद हैं',
     narration: 'रिवायत',
     hundred: 'सौ की पूर्ति',
     thirtyFour: 'चौंतीस तकबीर',
