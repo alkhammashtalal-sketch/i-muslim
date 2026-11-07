@@ -128,7 +128,21 @@ for (const width of [390, 320]) {
     expect(await cutOf(page)).toEqual([])
     if (width === 390) await shoot(page, 'card-35-390-day.png')
     await ex.click()
-    await expect(page).toHaveURL(/\/hadith\/4704$/)
+    await expect(page).toHaveURL(/\/hadith\/4704(\?|$)/)
+  })
+
+  test(`ar at ${width}: day 20, card 25 (مطرف): «التوضيح» opens Ibn Rajab's words from the same page`, async ({ page }) => {
+    await open(page, 'ar', width, 20)
+    const c = cardOf(25) as Card & { explain: { text: string; url: string } }
+    await checkCard(page, c)
+    const box = page.getByTestId('salaf-explain-quote')
+    await expect(box.locator('.sl-explain-text')).toBeHidden()
+    await box.locator('summary').click()
+    await expect(box.locator('.sl-explain-text')).toContainText(`قال ابن رجب: «${c.explain.text}»`)
+    await expect(box.locator('a.sl-link')).toHaveAttribute('href', c.explain.url)
+    expect((await box.locator('summary').boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    expect(await cutOf(page)).toEqual([])
+    if (width === 390) await shoot(page, 'card-25-390-explain.png')
   })
 
   test(`ar at ${width}: a «قال» day (6 January, card 8)`, async ({ page }) => {

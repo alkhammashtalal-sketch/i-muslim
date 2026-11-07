@@ -13,7 +13,9 @@ import { pronounce } from './pronounce'
 
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
-export type Row = { label: string; value: string; source: string; ltr?: boolean }
+/** `sub`: under the value, on its own line and in its own isolate (add-on 0072-add157 §3): the Arabic name's
+ *  pronunciation in the reader's letters, and a constellation's own name. */
+export type Row = { label: string; value: string; source: string; ltr?: boolean; sub?: string }
 /** 'weather': Open-Meteo's credit card (weather-credit.ts; only behind its build switch), with its `link`. */
 export type Card = { kind: 'moon' | 'star' | 'weather'; title: string; lines: string[]; rows: Row[]; foot?: string; link?: { href: string; text: string } }
 export const MOON_SOURCE = 'astronomy-engine 2.1.19 (MIT), Umm al-Qura (Intl)'
@@ -84,19 +86,25 @@ function starVoc(names: Names, hip: number): string {
  *  reader's letters, then its own name in the reader's language when that name is no god's or myth figure's; with no
  *  Arabic name in the sources, the IAU English name. Arabic: the Arabic name alone. */
 export function consName(abbr: string, cons: Cons, names: Names, lang: Lang): string {
+  const p = consParts(abbr, cons, names, lang)
+  return [p.name, p.sub].filter(Boolean).join(' · ')
+}
+/** consName in its two parts: the name (Arabic first), and under it its pronunciation and its own name. */
+export function consParts(abbr: string, cons: Cons, names: Names, lang: Lang): { name: string; sub: string } {
+  const one = (name: string) => ({ name, sub: '' })
   const c = cons.names[abbr]
   const a2 = names.ar2?.constellations[abbr]
   const ar = a2 ? a2.ar : c?.ar ?? ''
-  if (lang === 'ar') return ar
-  if (!c && !a2) return abbr
+  if (lang === 'ar') return one(ar)
+  if (!c && !a2) return one(abbr)
   const myth = new Set([...(names.ar2?.consMyth['*'] ?? []), ...(names.ar2?.consMyth[lang] ?? [])])
   // d3-celestial writes some spaces as U+2005: plain spaces here
   const own = (c ? ((c as unknown as Record<string, string | undefined>)[lang] ?? c.en) || '' : '').replace(/\s+/g, ' ').trim()
   const local = own && !myth.has(abbr) ? own : ''
-  if (!names.ar2) return local || c?.la || abbr
-  if (!ar) return (c?.en ?? '').replace(/\s+/g, ' ').trim() || abbr
+  if (!names.ar2) return one(local || c?.la || abbr)
+  if (!ar) return one((c?.en ?? '').replace(/\s+/g, ' ').trim() || abbr)
   const pron = pronounce(a2!.voc, lang)
-  return [ar, pron, local].filter(Boolean).join(' · ')
+  return { name: ar, sub: [pron, local].filter(Boolean).join(' · ') }
 }
 
 export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src: StarSources, lang: Lang): Card {
@@ -106,17 +114,18 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src
   const abbr = cat.cons[cat.con[i]] ?? ''
   const c = cons.names[abbr]
   const ar = lang === 'ar'
-  const conName = names.ar2 ? consName(abbr, cons, names, lang) : c ? (ar ? c.ar : (c[lang as 'fr'] ?? (lang === 'en' ? c.en : c.la))) || c.la : abbr
+  const cp = names.ar2 ? consParts(abbr, cons, names, lang) : null
+  const conName = cp ? cp.name : c ? (ar ? c.ar : (c[lang as 'fr'] ?? (lang === 'en' ? c.en : c.la))) || c.la : abbr
   const voc = nm?.ar ? starVoc(names, hip) : ''
   const pron = !ar && voc ? pronounce(voc, lang) : ''
   const rows: Row[] = []
   // the Arabic name first in every language (add-on 0072-add157 §3), with its pronunciation in the reader's letters;
   // outside Arabic an Arabic-letter copy of a foreign name is not an Arabic name, and is not shown
-  if (nm?.ar && (ar || !names.ar2 || voc)) rows.push({ label: t.arName, value: pron ? `${nm.ar} · ${pron}` : nm.ar, source: ar ? SOURCES_AR.ar : SHORT.ar })
+  if (nm?.ar && (ar || !names.ar2 || voc)) rows.push({ label: t.arName, value: nm.ar, ...(pron ? { sub: pron } : {}), source: ar ? SOURCES_AR.ar : SHORT.ar })
   // the international (Latin) name only outside the Arabic interface
   if (nm?.iau && !ar) rows.push({ label: t.iauName, value: nm.iau, source: SHORT.iau })
   rows.push({ label: t.magnitude, value: magnitudeText(lang, cat.mag[i]), source: ar ? SOURCES_AR.stars : SHORT.stars, ltr: true })
-  if (conName && !(ar && LATIN.test(conName))) rows.push({ label: t.constellation, value: conName, source: ar ? SOURCES_AR.cons : SHORT.cons })
+  if (conName && !(ar && LATIN.test(conName))) rows.push({ label: t.constellation, value: conName, ...(cp?.sub ? { sub: cp.sub } : {}), source: ar ? SOURCES_AR.cons : SHORT.cons })
   const pc = cat.dist[i]
   const ly = pc > 0 ? pc * 3.26156 : NaN
   rows.push({ label: t.distance, value: Number.isFinite(ly) ? fill(t.lightYears, { n: num(lang, ly < 100 ? Math.round(ly * 10) / 10 : Math.round(ly), ly < 100 ? 1 : 0) }) : t.unknown, source: ar ? SOURCES_AR.stars : SHORT.stars })

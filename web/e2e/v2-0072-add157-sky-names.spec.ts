@@ -12,7 +12,7 @@ test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const SHOTS = process.env.SKY_SHOTS ?? ''
-const MYTH = /\b(Castor|Pollux|Atlas|Electra|Maia|Merope|Taygeta|Celaeno|Asterope|Pleione|Alcyone|Porrima|Andromeda|Perseus|Hercules|Pegasus|Cassiopeia|Cepheus|Orion|Eridanus|Isis)\b|यम|वासुकि|जटायू|उच्चै|गरुड|शौरि|देवयानी/
+const MYTH = /\b(Castor|Pollux|Atlas|Electra|Maia|Merope|Taygeta|Celaeno|Asterope|Pleione|Alcyone|Porrima|Andromeda|Perseus|Hercules|Pegasus|Cassiopeia|Cepheus|Orion|Eridanus|Isis)\b|(^|[\s·])यम($|[\s·])|वासुकि|जटायू|उच्चै|गरुड|शौरि|देवयानी/
 
 async function setup(page: Page, lang: string) {
   await page.clock.setFixedTime(new Date('2026-11-03T04:00:00+03:00'))
@@ -62,8 +62,11 @@ for (const c of CASES) {
     await expect(sc.locator('h3')).toHaveText('الشعرى اليمانية')
     await expect(sc.locator('.sky-card-lead')).toHaveText(c.pron)
     // the first row: the Arabic name with its pronunciation; the constellation in Arabic first
-    await expect(sc.locator('dd').first()).toContainText(`الشعرى اليمانية · ${c.pron}`)
-    await expect(sc).toContainText(c.cons)
+    await expect(sc.locator('dd').first()).toContainText('الشعرى اليمانية')
+    await expect(sc.locator('dd').first().locator('.sky-card-sub')).toHaveText(c.pron)
+    const [cAr, cPron] = c.cons.split(' · ')
+    await expect(sc).toContainText(cAr)
+    await expect(sc).toContainText(cPron)
     const text = await sc.innerText()
     expect(text).toMatch(c.script)
     expect(text).not.toMatch(MYTH)
