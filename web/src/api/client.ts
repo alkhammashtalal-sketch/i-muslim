@@ -119,8 +119,9 @@ async function askOnce(req: AskRequest, demo?: DemoKind, onStage?: (stage: 'revi
     res = await fetch(api('/api/ask'), {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      // canWait: this app knows «in review» and asks by the id.
-      body: JSON.stringify({ ...req, canWait: true }),
+      // canWait: this app knows «in review» and asks by the id. v 2: it draws a disputed matter as an answer card with its
+      // fatwas (add-on 0072-add157 §4.1).
+      body: JSON.stringify({ ...req, canWait: true, v: 2 }),
       signal: timeoutSignal(ASK_TIMEOUT_MS),
     })
   } catch {

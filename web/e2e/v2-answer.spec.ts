@@ -102,14 +102,17 @@ test('c07 (one source, no buttons): al-Saʿdi empty and no Ibn Kathir for the ay
   await expect(panel.locator('.v2-chips')).toHaveCount(0)
 })
 
-test('c08: «للاستزادة» is a line of its own at the end, to the fatwa body, not a source button', async ({ page }) => {
+test('c08 (add-on 0072-add157 §4.2): the end line in its own frame, Talal’s words then the three bodies, each a link of 44', async ({ page }) => {
   const card = await ask(page)
-  const more = card.locator('.v2-more')
-  await expect(more).toContainText('للاستزادة: فتاوى في الموضوع')
-  await expect(more).toContainText('الرئاسة العامة للبحوث العلمية والإفتاء')
-  await expect(more).toHaveAttribute('href', /alifta\.gov\.sa/)
-  await expect(chips(card).filter({ hasText: 'للاستزادة' })).toHaveCount(0)
-  expect((await box(more)).height).toBeGreaterThanOrEqual(44)
+  const more = card.locator('.v2-more-help')
+  await expect(more).toContainText('إن أردت تفصيلًا أكثر فاسأل هنا، أو ارجع إلى:')
+  const links = more.locator('a.v2-more-link')
+  await expect(links.nth(0)).toHaveAttribute('href', /alifta\.gov\.sa/)
+  await expect(links.nth(0)).toContainText('الرئاسة العامة للبحوث العلمية والإفتاء')
+  await expect(links.nth(1)).toHaveAttribute('href', /binbaz\.org\.sa/)
+  await expect(links.nth(2)).toHaveAttribute('href', /binothaimeen\.net/)
+  await expect(chips(card).filter({ hasText: 'الرئاسة العامة' })).toHaveCount(0)
+  for (let i = 0; i < 3; i++) expect((await box(links.nth(i))).height).toBeGreaterThanOrEqual(44)
 })
 
 test('c09: a light source line under each part; tapping it opens «عن المصدر» with documented rows and the link', async ({ page }) => {

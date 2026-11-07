@@ -1486,7 +1486,15 @@
   "tipTitle": "Majiyoyin bayani",
   "tipBody": "Mafi dacewa da tambayarka yana zuwa da farko, tare da tauraro. Taɓa kowace majiya don karanta bayaninta, ko «Duka» don ganin su duka bisa tsari.",
   "tipOnce": "Za ka ga wannan sau ɗaya kawai",
-  "tipOk": "Na gane"
+  "tipOk": "Na gane",
+  "moreAsk": "Idan kana son ƙarin bayani, ka tambaya a nan, ko ka koma zuwa:",
+  "moreBinbaz": "Shafin Ibn Baz",
+  "moreOthaimeen": "Shafin Ibn Uthaimin",
+  "moreCountry": "Hukumar fatawa ta hukuma a ƙasarka: {body}",
+  "bodyEG": "Dar al-Ifta ta Masar",
+  "bodyJO": "Babbar Sashen Ifta na Jordan",
+  "disputedEvidence": "Dalilai a wannan mas'ala",
+  "disputedViews": "Abin da malamai suka faɗa a wannan mas'ala"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Yi katuna",

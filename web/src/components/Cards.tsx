@@ -15,7 +15,7 @@ import { Mkp, MushafFrame } from './Ornaments'
 import { AyahEnd } from '../quran/AyahEnd'
 import { ReaderLink } from '../quran/QuranIndex'
 import { quranPath } from '../quran/route'
-import { IconCheck, IconCopy, IconExternalV2, IconInfoCircle, IconThumbDown, IconThumbUp } from '../v2/answer/icons'
+import { IconCheck, IconCopy, IconThumbDown, IconThumbUp } from '../v2/answer/icons'
 import { SourceLine, SourceSheet } from '../v2/answer/SourceSheets'
 import { HadithBox, HadithText } from '../v2/answer/HadithBox'
 import { HADITH } from '../v2/hadith/strings'
@@ -32,6 +32,7 @@ import { CardsSheet, MakeCardsButton } from '../v2/cards/CardsSheet'
 import { answerDeck } from '../v2/cards/decks'
 import type { Deck } from '../v2/cards/model'
 import { getHadith } from '../v2/hadith/api'
+import { MoreHelp } from '../v2/answer/MoreHelp'
 
 // Right-to-left scripts an answer may come back in (any language can be asked).
 const RTL_LANGS = new Set(['ar', 'ur', 'fa', 'he', 'yi', 'ps', 'sd', 'ug', 'dv', 'ckb'])
@@ -346,20 +347,9 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
             </section>
           )}
 
-          {/* «للاستزادة» (c08): the referral to the fatwas through the existing mechanism (source د), a line of its own. */}
-          <a className="v2-more" href={ALIFTA_URL} target="_blank" rel="noopener noreferrer">
-            <span className="v2-more-lead">
-              <IconInfoCircle />
-            </span>
-            <span className="v2-more-text">
-              {a.more}
-              <br />
-              <span className="v2-more-org">{a.moreOrg}</span>
-            </span>
-            <span className="v2-more-end">
-              <IconExternalV2 />
-            </span>
-          </a>
+          {/* «إن أردت تفصيلًا أكثر فاسأل هنا، أو ارجع إلى…» (add-on 0072-add157 §4.2) in the place of «للاستزادة» (c08):
+              the three bodies of source د, and the reader's country's checked official body. */}
+          <MoreHelp />
 
           {/* «اصنع كروت» (add-on 0072-add30 §1): the answer's texts as a set of cards. */}
           <div className="cd-make-row">
@@ -397,21 +387,7 @@ export function ReferralCard({ res }: { res: ReferralResponse }) {
       <IconExternal />
     </a>
   )
-  if (res.disputed) {
-    // Rule 11: the fixed sentence, then the texts with their references; nothing generated.
-    return (
-      <article className="card" aria-label={res.message}>
-        <div className="badges">
-          <span className="badge badge-level">{levelLabel(t, res.level)}</span>
-          <DemoBadge />
-        </div>
-        <DisputedBadge message={res.message} />
-        <DisputedQuotes quotes={res.quotes ?? []} />
-        <p className="card-body">{t.referralBody}</p>
-        {button}
-      </article>
-    )
-  }
+  if (res.disputed) return <DisputedCard res={res} />
   if (res.evidence?.length || res.fatwa) {
     // Reply 0071 §4.4 (0069-add6 §2): the referral, then the texts its general ruling rests on with their references,
     // and (reply 0072 item 13, fix «fatwa-ref») a published fatwa on a similar general question, verbatim with its
@@ -433,6 +409,7 @@ export function ReferralCard({ res }: { res: ReferralResponse }) {
         {res.fatwa && <FatwaBlock fatwa={res.fatwa} />}
         <p className="card-body">{t.referralEvidenceNote}</p>
         {button}
+        <MoreHelp />
       </article>
     )
   }
@@ -450,25 +427,79 @@ export function ReferralCard({ res }: { res: ReferralResponse }) {
   )
 }
 
+/** Rule 11 with all its texts (add-on 0072-add157 §4.1, fix «all-evidence»): the fixed sentence, the matter's ayat and
+ *  hadiths with their references and grades, then the scholars' published fatwas each verbatim under its own title with
+ *  its scholar, number and page; nothing generated, nothing chosen. Then the end line (§4.2). An answer card (`v` 2) or
+ *  the disputed referral of the apps before it. */
+export function DisputedCard({ res }: { res: AnswerResponse | ReferralResponse }) {
+  const { t, lang } = useI18n()
+  const a = ANSWER[lang]
+  const quotes = res.quotes ?? []
+  const fatwas = res.fatwas ?? []
+  const message = res.message || t.disputedText
+  return (
+    <article className="card" aria-label={message} data-testid="disputed-card">
+      <div className="badges">
+        <span className="badge badge-level">{levelLabel(t, res.level)}</span>
+        <DemoBadge />
+      </div>
+      <DisputedBadge message={message} />
+      {quotes.length > 0 && (
+        <>
+          <p className="section-label">{a.disputedEvidence}</p>
+          <DisputedQuotes quotes={quotes} />
+        </>
+      )}
+      {fatwas.length > 0 && (
+        <>
+          <p className="section-label">{a.disputedViews}</p>
+          {lang !== 'ar' && t.referralFatwaInArabic && <p className="card-body">{t.referralFatwaInArabic}</p>}
+          {fatwas.map((f) => (
+            <FatwaBlock key={f.id} fatwa={f} titled />
+          ))}
+        </>
+      )}
+      <p className="card-body">{t.referralBody}</p>
+      <MoreHelp />
+    </article>
+  )
+}
+
 /** A published fatwa under a referral (reply 0072 item 13; 0069-add6 §2 ب): its question and answer as D1 holds them
  *  (the site's own words, line breaks kept, its font's private marks not drawn), in Arabic in every language; then the
- *  scholar, the site's own number where it shows one, and its page. Nothing of ours is written in it. */
-function FatwaBlock({ fatwa }: { fatwa: FatwaQuote }) {
+ *  scholar, the site's own number where it shows one, and its page. Nothing of ours is written in it. `titled`: one of
+ *  a disputed matter's fatwas (add-on 0072-add157 §4.1), under the site's own title, its answer folded to a few lines
+ *  until «اقرأ المزيد» (the text whole, only folded). */
+function FatwaBlock({ fatwa, titled = false }: { fatwa: FatwaQuote; titled?: boolean }) {
   const { t, lang } = useI18n()
+  const [open, setOpen] = useState(!titled)
   const scholar = fatwa.site === 'binbaz.org.sa' ? t.referralFatwaBinbaz : fatwa.site === 'binothaimeen.net' ? t.referralFatwaOthaimeen : fatwa.scholar
   return (
-    <section className="section ref-fatwa" aria-label={t.referralFatwaTitle}>
-      <p className="section-label">{t.referralFatwaTitle}</p>
-      {lang !== 'ar' && t.referralFatwaInArabic && <p className="card-body">{t.referralFatwaInArabic}</p>}
+    <section className="section ref-fatwa" aria-label={titled ? fatwa.title : t.referralFatwaTitle}>
+      {titled ? (
+        <p className="ref-fatwa-name" lang="ar" dir="rtl">
+          {fatwa.title}
+        </p>
+      ) : (
+        <>
+          <p className="section-label">{t.referralFatwaTitle}</p>
+          {lang !== 'ar' && t.referralFatwaInArabic && <p className="card-body">{t.referralFatwaInArabic}</p>}
+        </>
+      )}
       <div className="segment-box">
         <p className="ref-fatwa-label">{t.referralFatwaQuestion}</p>
         <p className="ref-fatwa-text" lang="ar" dir="rtl">
           <StoredText text={fatwa.question} />
         </p>
         <p className="ref-fatwa-label">{t.referralFatwaAnswer}</p>
-        <p className="ref-fatwa-text" lang="ar" dir="rtl">
+        <p className={`ref-fatwa-text${open ? '' : ' is-clamped'}`} lang="ar" dir="rtl">
           <StoredText text={fatwa.answer} />
         </p>
+        {!open && (
+          <button type="button" className="text-link" onClick={() => setOpen(true)}>
+            {ANSWER[lang].readMore}
+          </button>
+        )}
       </div>
       <div className="quote-meta">
         <span className="ref">

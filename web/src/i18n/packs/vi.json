@@ -1528,7 +1528,15 @@
   "tipTitle": "Nguồn của lời giải thích",
   "tipBody": "Nguồn phù hợp nhất với câu hỏi của bạn xuất hiện trước, có dấu sao. Chạm vào nguồn bất kỳ để đọc lời giải thích, hoặc «Tất cả» để xem tất cả theo thứ tự.",
   "tipOnce": "Bạn sẽ chỉ thấy điều này một lần",
-  "tipOk": "Đã hiểu"
+  "tipOk": "Đã hiểu",
+  "moreAsk": "Nếu muốn biết chi tiết hơn, hãy hỏi tại đây, hoặc tham khảo:",
+  "moreBinbaz": "Trang web của Ibn Baz",
+  "moreOthaimeen": "Trang web của Ibn Uthaymin",
+  "moreCountry": "Cơ quan fatwa chính thức ở quốc gia của bạn: {body}",
+  "bodyEG": "Dar al-Ifta Ai Cập",
+  "bodyJO": "Cục Ifta Tổng hợp Jordan",
+  "disputedEvidence": "Các bằng chứng trong vấn đề này",
+  "disputedViews": "Lời các học giả về vấn đề này"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Tạo thẻ",

@@ -1453,7 +1453,15 @@
   "tipTitle": "İzahın mənbələri",
   "tipBody": "Sualınıza ən uyğun olan ulduzla birinci gəlir. İzahını oxumaq üçün istənilən mənbəyə, hamısını sıra ilə görmək üçün isə «Hamısı» düyməsinə toxunun.",
   "tipOnce": "Bunu yalnız bir dəfə görəcəksiniz",
-  "tipOk": "Anladım"
+  "tipOk": "Anladım",
+  "moreAsk": "Daha ətraflı bilmək istəsəniz, burada soruşun və ya bunlara müraciət edin:",
+  "moreBinbaz": "İbn Bazın saytı",
+  "moreOthaimeen": "İbn Useyminin saytı",
+  "moreCountry": "Ölkənizdəki rəsmi fətva qurumu: {body}",
+  "bodyEG": "Misir Darul-İftası",
+  "bodyJO": "İordaniya Ümumi İfta İdarəsi",
+  "disputedEvidence": "Bu məsələnin dəlilləri",
+  "disputedViews": "Alimlərin bu məsələdə dedikləri"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Kart yarat",

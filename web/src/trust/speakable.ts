@@ -199,6 +199,11 @@ export function speakable({ res, lang, t, ar, explanation, meaningEn = true }: S
       return [say(t.disputedText), ...refs, say(t.speakLinkOnScreen)]
     }
     case 'answer': {
+      // A disputed matter (add-on 0072-add157 §4.1): read as the disputed referral is, the sentence and the references.
+      if (res.disputed) {
+        const refs = res.quotes.map((x) => (x.kind === 'ayah' ? say(ayahRef(x, lang, t)) : say(spokenBookRef(x.ref), 'ar')))
+        return [say(t.disputedText), ...refs, say(t.speakLinkOnScreen)]
+      }
       const q = res.quotes[0]
       if (!q) return [say(t.abstainBody)]
       const ayahRuns = protectedRuns(ayahTexts(res.quotes))

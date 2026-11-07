@@ -2,6 +2,7 @@ import type { Quote } from '../../../shared/api'
 import { MushafFrame } from '../components/Ornaments'
 import { useI18n } from '../i18n'
 import { displayRef } from '../quran/format'
+import { MeaningBlock } from '../quran/Meaning'
 import './trust.css'
 
 /**
@@ -48,6 +49,18 @@ export function DisputedQuotes({ quotes }: { quotes: Quote[] }) {
               {t.originalSource}
             </a>
           </div>
+          {/* Rule 10: a hadith's grade as HadeethEnc writes it, with its takhrij (add-on 0072-add157 §4.1). */}
+          {q.kind === 'hadith' && (q.grade || q.hadith?.attribution) && (
+            <p className="small" lang="ar" dir="rtl">
+              {[q.grade, q.hadith?.attribution].filter(Boolean).join(' · ')}
+            </p>
+          )}
+          {q.kind === 'ayah' && q.meaning && <MeaningBlock meaning={q.meaning} textEn={q.text_en} />}
+          {q.kind === 'ayah' && !q.meaning && lang !== 'ar' && q.text_en && (
+            <p className="translation" lang="en" dir="ltr">
+              {q.text_en}
+            </p>
+          )}
         </section>
       ))}
     </div>

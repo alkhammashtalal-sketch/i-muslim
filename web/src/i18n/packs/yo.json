@@ -1505,7 +1505,15 @@
   "tipTitle": "Awọn orisun alaye naa",
   "tipBody": "Eyi to baamu ibeere yin julọ yoo kọkọ han, pẹlu irawọ. Ẹ tẹ orisun eyikeyi lati ka alaye rẹ, tabi «Gbogbo» lati ri gbogbo wọn ni tito.",
   "tipOnce": "Ẹ o ri eyi lẹẹkan ṣoṣo",
-  "tipOk": "O ye mi"
+  "tipOk": "O ye mi",
+  "moreAsk": "Ti o ba fẹ alaye siwaju sii, beere nibi, tabi lọ si:",
+  "moreBinbaz": "Oju opo wẹẹbu Ibn Baz",
+  "moreOthaimeen": "Oju opo wẹẹbu Ibn Uthaymeen",
+  "moreCountry": "Ile-iṣẹ fatwa ti ijọba ni orilẹ-ede rẹ: {body}",
+  "bodyEG": "Dar al-Ifta ti Egipti",
+  "bodyJO": "Ẹka Ifta Gbogbogbo ti Jọdani",
+  "disputedEvidence": "Awọn ẹri ninu ọrọ yii",
+  "disputedViews": "Ohun ti awọn onimọ sọ lori ọrọ yii"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Ṣe awọn kaadi",

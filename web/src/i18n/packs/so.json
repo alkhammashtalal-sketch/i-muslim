@@ -1472,7 +1472,15 @@
   "tipTitle": "Ilaha sharaxaadda",
   "tipBody": "Kan ugu habboon su'aashaada ayaa marka hore yimaada, oo xiddig leh. Taabo il kasta si aad u akhrido sharaxaaddeeda, ama «Dhammaan» si aad dhammaantood u aragto si isku xigta.",
   "tipOnce": "Tan hal mar oo keliya ayaad arki doontaa",
-  "tipOk": "Waan fahmay"
+  "tipOk": "Waan fahmay",
+  "moreAsk": "Haddii aad rabto faahfaahin dheeraad ah, halkan ku weydii, ama u noqo:",
+  "moreBinbaz": "Mareegta Ibnu Baaz",
+  "moreOthaimeen": "Mareegta Ibnu Cuthaymiin",
+  "moreCountry": "Hay'adda rasmiga ah ee fatwada ee dalkaaga: {body}",
+  "bodyEG": "Daarul Iftaa ee Masar",
+  "bodyJO": "Waaxda Guud ee Iftaa ee Urdun",
+  "disputedEvidence": "Caddaymaha arrintan",
+  "disputedViews": "Waxa culimadu ka yiraahdeen arrintan"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Samee kaarar",

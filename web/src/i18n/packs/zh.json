@@ -1413,7 +1413,15 @@
   "tipTitle": "解释的来源",
   "tipBody": "与您的问题最相符的来源带星号排在最前。点按任一来源即可阅读其解释，或点按“全部”按顺序查看全部。",
   "tipOnce": "此提示只会出现一次",
-  "tipOk": "知道了"
+  "tipOk": "知道了",
+  "moreAsk": "如需更详细的说明，可在这里继续提问，或查阅：",
+  "moreBinbaz": "伊本·巴兹网站",
+  "moreOthaimeen": "伊本·欧赛敏网站",
+  "moreCountry": "您所在国家的官方教法机构：{body}",
+  "bodyEG": "埃及教法判令院",
+  "bodyJO": "约旦教法判令总署",
+  "disputedEvidence": "此问题的证据",
+  "disputedViews": "学者们对此问题的说法"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "制作卡片",
