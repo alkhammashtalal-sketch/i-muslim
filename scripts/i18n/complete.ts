@@ -67,7 +67,9 @@ const SCRIPTS = ['Latin', 'Cyrillic', 'Arabic', 'Devanagari', 'Bengali', 'Han', 
 export function mixedWords(s: string): string[] {
   return (s.replace(/ﷺ/g, " ").match(/[\p{L}\p{M}]+/gu) ?? []).filter((w) => {
     const found = new Set(SCRIPTS.filter(([, r]) => r.test(w)).map(([n]) => n))
-    for (const j of ['Han', 'Hiragana', 'Katakana']) if (found.size > 1 && found.has(j) && [...found].every((x) => ['Han', 'Hiragana', 'Katakana'].includes(x))) return false
+    // Chinese and Japanese write without spaces: a name in Latin letters beside their characters is normal there
+    const cjk = ['Han', 'Hiragana', 'Katakana']
+    if ([...found].some((x) => cjk.includes(x))) for (const x of [...found]) if (cjk.includes(x) || x === 'Latin') found.delete(x)
     return found.size > 1
   })
 }
