@@ -202,7 +202,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -319,7 +318,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -781,7 +779,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -979,7 +976,6 @@
    "web/src/config/recitation.json#reciters.84.name/",
    "web/src/config/recitation.json#reciters.85.name/",
    "web/src/config/recitation.json#reciters.9.name/",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
   "bs": [
@@ -1095,7 +1091,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -1637,7 +1632,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -1835,7 +1829,6 @@
    "web/src/config/recitation.json#reciters.84.name/",
    "web/src/config/recitation.json#reciters.85.name/",
    "web/src/config/recitation.json#reciters.9.name/",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -1947,7 +1940,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -2062,7 +2054,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -2174,7 +2165,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -2286,7 +2276,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.1.title/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ],
@@ -2714,7 +2703,6 @@
    "ios:Localizable.strings#shortcut.tasbih.description",
    "ios:Localizable.strings#shortcut.tasbih.short",
    "ios:Localizable.strings#shortcut.tasbih.title",
-   "web/src/v2/daily/sunan-friday.json#1.text/",
    "web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.2.title/"
   ]
  }
