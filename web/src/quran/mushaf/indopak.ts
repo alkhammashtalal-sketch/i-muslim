@@ -61,9 +61,12 @@ export function parseIpData(j: unknown): IpData | null {
   return d
 }
 
-/** The ayat whose words the Complex's Nastaleeq file splits otherwise than its Hafs file (docs/sources-quran-reader.md,
- *  data/indopak-fingerprints.json `differ`, «split»): their words have no place-for-place word sheet. */
-export const SPLIT_AYAT = new Set(['4:78', '6:111', '10:32', '11:6', '23:44', '26:92'])
+/** The ayat whose words on the Indo-Pak pages are not as many as the Complex's Hafs words (the Nastaleeq file splits
+ *  or joins a word otherwise): their words have no place-for-place word sheet. After the corrections from the
+ *  Complex's print (add-on 0072-add149 §1: 6:111, 10:32 and 11:6 now as Hafs), the eleven that worker/test/
+ *  indopak-0072.test.ts counts on the built pages: three of the 42 (4:78, 23:44, 26:92), 72:16 («وَّاَنْ لَّوِ»), and
+ *  seven whose split was hidden by an alif spelling. */
+export const SPLIT_AYAT = new Set(['3:165', '4:78', '4:91', '23:44', '26:92', '37:17', '41:47', '41:51', '56:48', '59:2', '72:16'])
 
 /** The page index: each page's first ayah, each ayah's page (where its first word is), and each word's place in its
  *  ayah (from 1, the ayah's number not counted), by page, line and place on the line. */

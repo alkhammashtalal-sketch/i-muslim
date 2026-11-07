@@ -38,7 +38,68 @@ export const DATA_PATH = 'mushaf/indopak/pages.json'
 const MANIFEST = path.join(ROOT, 'web/src/quran/mushaf/indopak-manifest.json')
 const FINGERPRINTS = path.join(ROOT, 'data/indopak-fingerprints.json')
 
-/** The Complex's file read and checked: its font's bytes, its text, its pages and ayat. */
+// ---- corrections from the Complex's printed mushaf (add-on 0072-add149 §1) ----------------------------------------------
+// The reference: the Complex's own «مصحف نستعليق», printed at the Complex in 1440 AH (its colophon), 15 lines, the same
+// 610 pages as the Word file (print page = file page + 1, PDF page = file page + 5). The Complex's listing links it at
+// https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/nastaleeq-1.pdf (data/sources/qurancomplex-isdarat/
+// isdarat-hafs.html); that server did not answer, so the copy read is the one published on Box (add157 §6), matched to
+// the listing in relay/w1/0072-review-queue/indopak-147/indopak-42-verified-ar.md.
+export const PRINT = {
+  title: 'مصحف نستعليق — مجمع الملك فهد لطباعة المصحف الشريف، 1440هـ',
+  url: 'https://app.box.com/s/2db7hpobmu0387tof2f3modjog92vo1l',
+  sha256: '97587a1dc756d8390258a95ae9e5a08a22e87e761405d5af02ccc92d75410a27',
+}
+/**
+ * The file's text corrected from the print, each one listed: never a letter or a mark, only the whitespace inside one
+ * word (applyTextPatches refuses anything else). `print`: the print's page number (its PDF page is print + 4).
+ *  - Four words the Word file breaks after their first letter, the waw, with a paragraph mark: the print's line ends
+ *    there, the waw the last letter of its line and the rest of the word the first of the next. On our pages the whole
+ *    word is on one line (as the file keeps «وَالشَّهَادَةِ», al-An'am 73, and «وَهُوَ», Hud 7, which the print breaks the
+ *    same way), so the break is no word's end: the word is joined.
+ *  - Two words the file splits with a space inside a line, where the print sets them as one word: al-Nazi'at 33
+ *    «وَلِاَنْعَامِكُمْ» as the same words in 'Abasa 32 (one word in the file, the print alike), and Yunus 32 «فَمَاذَا»
+ *    as al-A'raf 110 and al-Shu'ara 35 (one word in the file, the print alike).
+ */
+export const TEXT_PATCHES = [
+  { ayah: '6:111', before: 'وَ\rحَشَرْنَا', after: 'وَحَشَرْنَا', print: 143, why: 'the print\'s line 1 ends with the waw, line 2 begins «حشرنا»' },
+  { ayah: '8:41', before: 'وَ\rلِلرَّسُوْلِ', after: 'وَلِلرَّسُوْلِ', print: 183, why: 'the print\'s line 1 ends with the waw, line 2 begins «للرسول»' },
+  { ayah: '10:32', before: 'فَمَا ذَا', after: 'فَمَاذَا', print: 213, why: 'the print sets «فماذا» as one word, as in 7:110 (print 165) and 26:35 (print 369)' },
+  { ayah: '11:6', before: 'وَ\rيَعْلَمُ', after: 'وَيَعْلَمُ', print: 223, why: 'the print\'s line 1 ends with the waw, line 2 begins «يعلم»' },
+  { ayah: '58:1', before: 'وَ\rتَشْتَكِيْ٘', after: 'وَتَشْتَكِيْ٘', print: 543, why: 'the print\'s line 3 ends with the waw, line 4 begins «تشتكي»' },
+  { ayah: '79:33', before: 'وَ لِاَنْعَامِكُمْ', after: 'وَلِاَنْعَامِكُمْ', print: 589, why: 'the print sets «ولانعامكم» as one word, as in 80:32 (print 591)' },
+]
+/** The text with the patches applied: each `before` found exactly once, and only whitespace changed. */
+export function applyTextPatches(text, patches = TEXT_PATCHES) {
+  let out = text
+  for (const p of patches) {
+    const n = out.split(p.before).length - 1
+    if (n !== 1) throw new Error(`patch ${p.ayah}: «${p.before}» is in the text ${n} times, not once`)
+    if (p.before.replace(/\s/g, '') !== p.after.replace(/\s/g, '') || /\s/.test(p.after)) throw new Error(`patch ${p.ayah}: not one word joined (only whitespace may change)`)
+    out = out.replace(p.before, p.after)
+  }
+  return out
+}
+/**
+ * Line breaks from the print where QUL's layout is not the print's (add149 §1, the 34 lines): `word`, the last word of
+ * `line` on our page, goes to the start of the next line, as the print has it.
+ *  - Page 91 (print 92), lines 10–11: QUL crosses «حَسَنَةً» and «يَّكُنْ» (al-Nisa 85); the print's line 10 ends with
+ *    «شَفَاعَةً» and line 11 begins «حَسَنَةً يَّكُنْ».
+ */
+export const LINE_PATCHES = [{ page: 91, line: 10, word: 'حَسَنَةً', print: 92 }]
+export function applyLinePatches(n, lines, patches = LINE_PATCHES) {
+  const notes = []
+  for (const p of patches.filter((x) => x.page === n)) {
+    const L = lines[p.line - 1]
+    const N = lines[p.line]
+    if (L?.k !== 'a' || N?.k !== 'a' || L.w.at(-1)?.[0] !== p.word) throw new Error(`line patch p${n}:${p.line}: «${p.word}» is not the line's last word`)
+    N.w.unshift(L.w.pop())
+    notes.push({ page: n, line: p.line, kind: 'print-line' })
+  }
+  return notes
+}
+
+/** The Complex's file read and checked: its font's bytes, its text (`text` as in the file, `patched` with
+ *  TEXT_PATCHES), its pages and ayat (from the patched text), and `fileAyat` (from the file's text as it is). */
 export function readComplex(srcDir) {
   const zip = fs.readFileSync(path.join(srcDir, 'qurancomplex-nastaleeq/HafsNastaleeq-Ver10.zip'))
   if (sha256(zip) !== ZIP_SHA) throw new Error('the zip is not the one fetched on 3 November (SHA-256)')
@@ -48,10 +109,16 @@ export function readComplex(srcDir) {
   if (!font || sha256(font) !== FONT_SHA) throw new Error('the font is not the zip\'s')
   if (!doc || sha256(doc) !== DOC_SHA) throw new Error('the Word file is not the zip\'s')
   const text = docText(doc)
-  return { font, text, ...complexPages(text) }
+  const patched = applyTextPatches(text)
+  const fileAyat = complexPages(text).ayat
+  const r = complexPages(patched)
+  // The patches change those ayat and no other.
+  const changed = r.ayat.filter((a, i) => ayahSha(a.words) !== ayahSha(fileAyat[i].words)).map((a) => `${a.s}:${a.a}`)
+  if (changed.join() !== TEXT_PATCHES.map((p) => p.ayah).join()) throw new Error(`the patches changed ${changed.join(' ')}`)
+  return { font, text, patched, fileAyat, ...r }
 }
 
-/** QUL's 610 pages laid with the Complex's words. */
+/** QUL's 610 pages laid with the Complex's words, and the print's line breaks of LINE_PATCHES. */
 export function layAll(srcDir, pages) {
   const dir = path.join(srcDir, 'qul-layouts/nastaleeq15-pages')
   const laid = []
@@ -60,7 +127,7 @@ export function layAll(srcDir, pages) {
     const html = fs.readFileSync(path.join(dir, `p${n}.html`), 'utf8')
     const r = layPage(n, pages[n - 1], parseQulPage(html, n, LAYOUT_MUSHAF))
     laid.push(r.lines)
-    notes.push(...r.notes)
+    notes.push(...r.notes, ...applyLinePatches(n, r.lines))
   }
   return { laid, notes }
 }
@@ -72,7 +139,7 @@ async function main() {
     if (process.argv.includes('--if-sources')) return console.log('indopak: no data/sources here; the package is not built')
     throw new Error('data/sources (the Complex\'s zip and QUL\'s 610 pages) or web/public/uthmani/hafs.json not found')
   }
-  const { font, text, pages, ayat } = readComplex(src)
+  const { font, text, pages, ayat, fileAyat } = readComplex(src)
   // Every character of the pages is in the font (the title page's two ornate brackets are not drawn: not a page).
   const chars = cmapChars(font)
   const body = text.split('\x0c').slice(1).join('')
@@ -128,11 +195,18 @@ async function main() {
   }
   fs.writeFileSync(MANIFEST, `${JSON.stringify(manifest, null, 1)}\n`)
   const fingerprints = {
-    about: 'Each ayah of the Complex\'s «رواية حفص نستعليق» 0.10: the SHA-256 of its words exactly as in the Word file (its number and pause mark the last word), joined by one space; and its page in the file. `differ`: the 42 ayat whose words differ from the Complex\'s Hafs 3.0 in a letter\'s rasm (accepted, add-on 0072-add127 §7; relay/w1/0072-review-queue/reader-qf/indopak-42.md). scripts/ingest/indopak-build.mjs',
+    about: 'Each ayah of the Complex\'s «رواية حفص نستعليق» 0.10: the SHA-256 of its words exactly as in the Word file (its number and pause mark the last word), joined by one space, after the corrections from the Complex\'s print listed in `patches` (whitespace inside one word only, add-on 0072-add149 §1; each with its fingerprint in the file as it is); and its page in the file. `differ`: the ayat whose words differ from the Complex\'s Hafs 3.0 in a letter\'s rasm, each matched to the print (the 42 of add127 §7 less the three corrected; relay/w1/0072-review-queue/indopak-147/indopak-42-verified-ar.md). scripts/ingest/indopak-build.mjs',
     zip: ZIP_SHA,
     doc: DOC_SHA,
     tiers,
     differ,
+    // The corrections from the Complex's print (TEXT_PATCHES): each ayah's fingerprint in the file as it is, and as
+    // corrected (the one in `ayat`).
+    print: PRINT,
+    patches: TEXT_PATCHES.map((p) => {
+      const i = ayat.findIndex((a) => `${a.s}:${a.a}` === p.ayah)
+      return { ayah: p.ayah, print: p.print, why: p.why, file: ayahSha(fileAyat[i].words), corrected: fp[i] }
+    }),
     ayat: ayat.map((a, k) => `${a.s}:${a.a} ${a.page} ${fp[k]}`),
   }
   fs.writeFileSync(FINGERPRINTS, `${JSON.stringify({ ...fingerprints, ayat: undefined })}`.slice(0, -1) + `,"ayat":[\n${fingerprints.ayat.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`)
