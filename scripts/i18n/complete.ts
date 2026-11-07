@@ -62,6 +62,16 @@ export const nonLatin = (code: string) => {
 const LATIN_OK = [/https?:\/\/\S+/g, /\b[\w.-]+\.(?:com|net|org|sa|ws)\b[\w/.?=&%#-]*/g, /\{[a-zA-Z0-9_]+\}/g, /\b(?:HadeethEnc|QuranEnc|Quran Foundation|Wikimedia Commons|three\.js|IBM Plex Sans Arabic|Amiri|Sahih International|CC BY-SA \d\.\d|CC BY \d\.\d|mp3quran|Abdulrahman Alsudaes)\b/g]
 const latinLeft = (s: string) => LATIN_OK.reduce((t, r) => t.replace(r, ' '), s)
 
+// A word written in two scripts (a Devanagari letter typed inside a Cyrillic word looks right and reads wrong).
+const SCRIPTS = ['Latin', 'Cyrillic', 'Arabic', 'Devanagari', 'Bengali', 'Han', 'Hiragana', 'Katakana', 'Thai', 'Tamil', 'Malayalam', 'Ethiopic', 'Greek'].map((n) => [n, new RegExp(`\\p{Script=${n}}`, 'u')] as const)
+export function mixedWords(s: string): string[] {
+  return (s.replace(/ﷺ/g, " ").match(/[\p{L}\p{M}]+/gu) ?? []).filter((w) => {
+    const found = new Set(SCRIPTS.filter(([, r]) => r.test(w)).map(([n]) => n))
+    for (const j of ['Han', 'Hiragana', 'Katakana']) if (found.size > 1 && found.has(j) && [...found].every((x) => ['Han', 'Hiragana', 'Katakana'].includes(x))) return false
+    return found.size > 1
+  })
+}
+
 type Row = { k: string; en: string; ar: string; ids: string[] }
 export function lessonRows(): Row[] {
   return JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/lessons/tr/source.json'), 'utf8')).rows
@@ -84,6 +94,7 @@ export function lessonGaps(code: string, rows = lessonRows()): Gap[] {
     }
     if (vars(v).join() !== vars(r.en).join()) gaps.push({ id, kind: 'lesson', en: r.en, detail: `placeholders ${vars(v)} ≠ ${vars(r.en)}` })
     else if (nonLatin(code) && /[A-Za-z]{3,}/.test(latinLeft(v))) gaps.push({ id, kind: 'lesson', en: r.en, detail: `Latin left: ${latinLeft(v).match(/[A-Za-z]{3,}/g)?.slice(0, 3).join(' ')}` })
+    else if (mixedWords(v).length) gaps.push({ id, kind: 'lesson', en: r.en, detail: `a word of two scripts: ${mixedWords(v).slice(0, 3).join(' ')}` })
   }
   // nothing the source does not have (a line of an English that changed: its new key is asked for above)
   const keys = new Set(rows.map((r) => r.k))
