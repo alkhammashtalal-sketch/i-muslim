@@ -57,7 +57,16 @@ export type NameHadithRef = { id: string; grade: string; attribution: string; ur
  *  `meaningHadith` beside it, add-on 0072-add16 §4), `salaf`, and
  *  `heart` («أثره في قلبك», the reading rewritten, Arabic; a citation by number written as in the readings). */
 export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadithRef; salaf?: NameQuote[]; heart?: string }
-export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings } & NameEnriched
+/** Add-on 0072-add157 §1.2: a card's readings rewritten from the scholars' quoted words, when the server has them for
+ *  the card (worker/src/names-day.ts, data/names-quoted.json): a scholar's words (`quote`), a plain sentence beside the
+ *  words it simplifies (`simple`), the name's evidence or a dua by it (`ayah`, `hadith`: ids, read from our data). */
+export type QuotedItem =
+  | { kind: 'quote'; quotes: NameQuote[] }
+  | { kind: 'simple'; text: string; quotes: NameQuote[] }
+  | { kind: 'ayah'; id: string; role: 'evidence' | 'dua' }
+  | { kind: 'hadith'; id: string; role: 'evidence' | 'dua' }
+export type NameQuoted = { meaning: QuotedItem[]; easy: QuotedItem[]; deep: QuotedItem[] }
+export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted } & NameEnriched
 
 /** The date in Riyadh (UTC+3, no daylight saving): the day the card turns, as the ayah and the hadith of the day. */
 export const riyadhDate = (now = Date.now()) => new Date(now + 3 * 3600_000).toISOString().slice(0, 10)
@@ -85,7 +94,7 @@ export const getNameDay = (day: string, lang: string) => once<NameDay>(api(`/api
 
 // Add-on 0072-add1: the name's own page and «كل الأسماء».
 export type NameRef = { n: number; name: string; num?: [number, number] | null }
-export type NameEntryDay = { index: number; count: number; entry: NameEntry; readings?: NameReadings; prev: NameRef; next: NameRef } & NameEnriched
+export type NameEntryDay = { index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted; prev: NameRef; next: NameRef } & NameEnriched
 /** An entry of the file's appendix: not in the rotation; `note`, its «تنبيه الملحق», only while the switch is on. */
 export type NameAppendix = NameRef & { note?: string }
 /** `count`: the 99 names of «القواعد المثلى» (add-on 0072-add157 §1; the cards before it); `entries`: the cards. */

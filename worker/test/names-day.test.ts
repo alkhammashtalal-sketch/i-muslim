@@ -134,7 +134,11 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
     const { readings, ...entry } = NAME_ENTRIES[1]
     expect(off.body.entry).toEqual(entry)
     const on = await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/entry/2')
-    expect(on.body.readings).toEqual(readings)
+    // Card 2 has its readings from the scholars' quoted words (add-on 0072-add157 §1.2): `quoted`, and the old field
+    // made from them (worker/test/names-quoted-157.test.ts); a card without them sends its own (card 1 here).
+    expect(on.body.quoted).toBeTruthy()
+    expect((await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/entry/1')).body.readings).toEqual(NAME_ENTRIES[0].readings)
+    expect(readings).toBeTruthy()
     // Round: the first's previous is the last, the last's next the first.
     expect((await getJson(envWith(), '/api/names/entry/1')).body.prev).toEqual({ n: 98, name: 'المحسن' })
     expect((await getJson(envWith(), '/api/names/entry/98')).body.next).toEqual({ n: 1, name: 'الصمد' })

@@ -26,6 +26,7 @@
 // by batch (add-on 0072-add12). The readings themselves still follow NAMES_READINGS alone.
 import data from '../../data/names-daily.json'
 import enriched from '../../data/names-enriched.json'
+import quotedData from '../../data/names-quoted.json'
 import type { Env } from './index'
 import { json } from './reader'
 import { riyadhDay } from './lib/keys'
@@ -102,6 +103,47 @@ export function enrichedOf(n: number): NameEnriched {
   }
 }
 
+/** Add-on 0072-add157 §1.2: a card's readings rewritten from the scholars' quoted words (data/names-quoted.json). An
+ *  item is a scholar's words (`quote`), a plain sentence beside the words it simplifies (`simple`), or the name's
+ *  evidence or a dua by it (`ayah`, `hadith`: ids only, the app reads their text from our data). */
+export type QuotedItem =
+  | { kind: 'quote'; quotes: NameQuote[] }
+  | { kind: 'simple'; text: string; quotes: NameQuote[] }
+  | { kind: 'ayah'; id: string; role: 'evidence' | 'dua' }
+  | { kind: 'hadith'; id: string; role: 'evidence' | 'dua' }
+export type NameQuoted = { meaning: QuotedItem[]; easy: QuotedItem[]; deep: QuotedItem[] }
+export const NAME_QUOTED = quotedData.entries as unknown as Record<string, NameQuoted & { name: string }>
+
+/** A card's quoted readings, or null while it keeps its old reading (the old stays until the new passed its checks). */
+export function quotedOf(n: number): NameQuoted | null {
+  const q = NAME_QUOTED[String(n)]
+  return q ? { meaning: q.meaning, easy: q.easy, deep: q.deep } : null
+}
+
+/** The quoted readings as the old `readings` field (an app before them shows it as it showed the old): each quote in
+ *  «» with its scholar, book and page, a plain sentence with the words it simplifies after it, the evidence and the
+ *  duas as links to their texts. */
+export function quotedAsReadings(q: NameQuoted): NameReadings {
+  const src = (x: NameQuote) => `(${x.by}، «${x.book}»${x.ref ? `، ${x.ref}` : ''})`
+  const one = (it: QuotedItem): string => {
+    if (it.kind === 'quote') return it.quotes.map((x) => `«${x.text}» ${src(x)}`).join(' ')
+    if (it.kind === 'simple') return `${it.text} ${it.quotes.map((x) => `[«${x.text}» ${src(x)}]`).join(' ')}`
+    if (it.kind === 'ayah') {
+      const [, s, a] = it.id.split(':')
+      return `{{${s}:${a}|${it.id}}}`
+    }
+    return `{{${it.id}|hadith:${it.id}}}`
+  }
+  const join = (xs: QuotedItem[]) => xs.map(one).join(' ')
+  return { meaning: join(q.meaning), easy: join(q.easy), deep: [join(q.deep)] }
+}
+
+/** The readings to send while NAMES_READINGS is on: the quoted ones where the card has them, else the old. */
+function readingsFor(n: number, old: NameReadings) {
+  const q = quotedOf(n)
+  return q ? { readings: quotedAsReadings(q), quoted: q } : { readings: old }
+}
+
 const DAY = 86_400_000
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/
 /** Cached ten minutes, like the hadith of the day: a switch turned off stops the readings within that time. */
@@ -136,7 +178,7 @@ export function nameOfDay(env: NamesEnv, day: string) {
     count: NAMES_COUNT,
     cards: NAME_ENTRIES.length,
     entry,
-    ...(namesReadingsOn(env) ? { readings } : {}),
+    ...(namesReadingsOn(env) ? readingsFor(entry.n, readings) : {}),
     ...(namesEnrichedOn(env) ? enrichedOf(entry.n) : {}),
   }
 }
@@ -156,7 +198,7 @@ export function nameEntry(env: NamesEnv, n: number) {
     count: NAMES_COUNT,
     cards: count,
     entry,
-    ...(namesReadingsOn(env) ? { readings } : {}),
+    ...(namesReadingsOn(env) ? readingsFor(entry.n, readings) : {}),
     ...(namesEnrichedOn(env) ? enrichedOf(entry.n) : {}),
     prev: near(index - 1),
     next: near(index + 1),

@@ -45,9 +45,9 @@ import { HadithBlock, useTools } from '../ToolParts'
 import { fill } from '../strings-tools'
 import { loadGlobalOffset, loadHijriOffset } from '../store'
 import { totalOffset } from '../../../daily/hijri'
-import type { ToolHadith } from '../api'
+import { getToolHadith, type ToolHadith } from '../api'
 import { cardPlan, contextRequired, contextText, heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteOrigin, quoteSite, quoteSource, riyadhNoon, shownCount, shownQuotes, type SectionKey } from './name-card-model'
-import { NAMES_PATH, namePath, numLabel, type NameEnriched, type NameEntry, type NameQuote, type NameReadings, type NameRef } from './name-day-api'
+import { getNameAyah, NAMES_PATH, namePath, numLabel, type NameEnriched, type NameEntry, type NameQuote, type NameQuoted, type NameReadings, type NameRef, type QuotedItem } from './name-day-api'
 import { AyahMeaning, Readings, type Loaded } from './NameEntry'
 import { bookNamesOf, NameSheet, useSuraNames, type Name } from './Names'
 import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
@@ -62,7 +62,7 @@ export const SHAMSA_SRC = '/art/medallion.png'
 const DISC = 300 / 660
 
 /** `sunnah`: the hadith `meaningHadith` names, read by its id (NameEntry.tsx loadMeaningHadith), or none. */
-export type CardData = { entry: NameEntry; count: number; readings?: NameReadings; prev?: NameRef; next?: NameRef; sunnah?: ToolHadith | null } & NameEnriched
+export type CardData = { entry: NameEntry; count: number; readings?: NameReadings; quoted?: NameQuoted; prev?: NameRef; next?: NameRef; sunnah?: ToolHadith | null } & NameEnriched
 
 type Props = {
   mode: 'home' | 'page'
@@ -388,6 +388,57 @@ function Quote({ q }: { q: NameQuote }) {
   )
 }
 
+/** Add-on 0072-add157 §1.2: an ayah or a hadith of the quoted readings, read by its id from our data as the card's own
+ *  parts are (the evidence, or a dua by the name); left out when it does not load. */
+function QuotedRef({ it }: { it: Extract<QuotedItem, { kind: 'ayah' | 'hadith' }> }) {
+  const { lang, content } = useI18n()
+  const d = NAME_DAY[lang] ?? NAME_DAY.ar
+  const [x, setX] = useState<Loaded | null>(null)
+  useEffect(() => {
+    let alive = true
+    const label = it.role === 'evidence' ? d.evidence : it.kind === 'ayah' ? d.duaQuran : d.duaSunnah
+    ;(it.kind === 'ayah'
+      ? getNameAyah(it.id, lang !== 'ar' ? content : 'ar', false).then((p): Loaded | null => (p?.ayah ? { kind: 'ayah', id: it.id, label, tafsir: false, p } : null))
+      : getToolHadith(it.id, content).then((h): Loaded => ({ kind: 'hadith', id: it.id, label, tafsir: false, h }))
+    ).then(
+      (v) => alive && setX(v),
+      () => alive && setX(null),
+    )
+    return () => {
+      alive = false
+    }
+  }, [it, lang, content, d])
+  return x ? <Quoted x={x} label={x.label} /> : null
+}
+
+/** One part of the quoted readings («المعنى», «قراءة ميسرة», «قراءة أعمق», add-on 0072-add157 §1.2): each sentence a
+ *  scholar's words with their source, or a plain sentence of ours with the words it simplifies beside it. */
+function QuotedPart({ label, items, part }: { label: string; items: QuotedItem[]; part: string }) {
+  return (
+    <div className="nc-qpart" data-part={`quoted-${part}`} data-testid={`name-quoted-${part}`}>
+      <p className="nd-label nc-label" lang="ar" dir="rtl">
+        {label}
+      </p>
+      {items.map((it, i) =>
+        it.kind === 'quote' ? (
+          it.quotes.map((q, k) => <Quote key={`${i}-${k}`} q={q} />)
+        ) : it.kind === 'simple' ? (
+          <div key={i} className="nc-simple" data-part="simple">
+            <p className="nc-simple-text" lang="ar" dir="rtl">
+              {it.text}
+            </p>
+            {it.quotes.map((q, k) => (
+              <Quote key={k} q={q} />
+            ))}
+          </div>
+        ) : (
+          <QuotedRef key={`${it.kind}${it.id}${i}`} it={it} />
+        ),
+      )}
+    </div>
+  )
+}
+
 /** Paragraphs of a tafsir, all of them: the fold is the section's own. */
 function TafsirParagraphs({ x }: { x: TafsirText }) {
   const ps = x.paragraphs?.length ? x.paragraphs : [x.text]
@@ -577,9 +628,18 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   // The hadith on the meaning (add-on 0072-add16 §4) first in «معنى الاسم»: the Prophet's own words on the name, then
   // the scholars'. Only the one the server named, with its grade and takhrij as sent.
   const sunnah = meaningHadithShown(meaningHadithRef(data.meaningHadith), data.sunnah)
-  const meaningItems: ({ kind: 'hadith'; h: ToolHadith } | { kind: 'quote'; q: NameQuote })[] = [...(sunnah ? [{ kind: 'hadith' as const, h: sunnah }] : []), ...meanings.map((q) => ({ kind: 'quote' as const, q }))]
+  // Add-on 0072-add157 §1.2: the readings rewritten from the scholars' words, when the server has them for this card, as
+  // the last parts of «معنى الاسم عند العلماء» (the three, each under its own label); they take the old reading's place.
+  const quoted = data.quoted
+  const qparts = quoted ? (['meaning', 'easy', 'deep'] as const).filter((k) => quoted[k]?.length).map((k) => ({ kind: 'qpart' as const, part: k, items: quoted[k] })) : []
+  const meaningItems: ({ kind: 'hadith'; h: ToolHadith } | { kind: 'quote'; q: NameQuote } | { kind: 'qpart'; part: 'meaning' | 'easy' | 'deep'; items: QuotedItem[] })[] = [
+    ...(sunnah ? [{ kind: 'hadith' as const, h: sunnah }] : []),
+    ...meanings.map((q) => ({ kind: 'quote' as const, q })),
+    ...qparts,
+  ]
   const salaf = shownQuotes(data.salaf)
-  const heart = heartOf(data)
+  const heartAny = heartOf(data)
+  const heart = qparts.length && heartAny?.kind === 'readings' ? null : heartAny
   const has: Record<SectionKey, number> = { evidence: evidence.length, meaning: meaningItems.length, salaf: salaf.length, heart: heart ? 1 : 0, dua: duas.length, tafsir: tafsir ? 1 : 0 }
   const plan = cardPlan(has, mode)
   const n = (k: SectionKey) => shownCount(k, has[k], open, plan)
@@ -665,6 +725,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
                   <p className="nd-label nc-label">{c.meaningSunnah}</p>
                   <HadithBlock h={x.h} sep={eastern ? '✦' : '·'} />
                 </div>
+              ) : x.kind === 'qpart' ? (
+                <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />
               ) : (
                 <Quote key={i} q={x.q} />
               ),
