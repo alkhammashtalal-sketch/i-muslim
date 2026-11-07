@@ -42,6 +42,15 @@
 #lsn-prayer .pm-card .pm-name {
   font-size: min(1.45rem, 7vw);
 }
+/* The rakahs' table in the languages with long words (Amharic at 320 px ran two columns off the screen, add-on
+   0072-add157 §7): the five columns share the width and a long word breaks inside its cell instead of widening it. */
+#lsn-prayer table.rakat {
+  table-layout: fixed;
+}
+#lsn-prayer table.rakat th,
+#lsn-prayer table.rakat td {
+  overflow-wrap: anywhere;
+}
 /* A real photo under a step (add-on 0072-add156 §3; ./photos.js): the close-ups' frame and heading, the photo at its own
    proportions, our line under it, then its credit as its licence asks. */
 :is(#lsn-prayer, #lsn-wudu) .lsn-photo {

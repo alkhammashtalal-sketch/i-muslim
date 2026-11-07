@@ -718,7 +718,12 @@ function render() {
 let loading = null
 function placeQibla(f) {
   if (!f) return
-  qiblaTag.style.left = `${Math.min(88, Math.max(4, f.x * 100))}%`
+  // kept whole inside the close-up: a longer word than «Qibla» (Indonesian «Kiblat») centred near the edge ran out
+  // of it (add-on 0072-add157 §7)
+  const w = VIEW.feet.host.clientWidth
+  const half = qiblaTag.offsetWidth / 2
+  const x = Math.min(88, Math.max(4, f.x * 100))
+  qiblaTag.style.left = w && half ? `${Math.min(w - half - 2, Math.max(half + 2, (x / 100) * w))}px` : `${x}%`
   qiblaTag.style.top = `${Math.min(86, Math.max(4, f.y * 100))}%`
 }
 // the labels on the close-ups: the qibla tag on the feet, the numbers 1..7 beside the seven dots

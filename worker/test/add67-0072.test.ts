@@ -4,6 +4,7 @@
 //      other days keep «الظهر». Its evidence in the sheet: 65764 and 3062 with their text as our data has it.
 //   §2 The next prayer's gold pill in the large times widget: its text reaches 4.5:1 on every gold it sits on.
 //   §3 «السابق» in «تأكد من فهمك»: worker/test/understand-prev-add67.test.ts.
+import { PACK_LANGS } from '../../shared/langs'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
@@ -186,13 +187,14 @@ describe('§1 Friday in the sunnahs’ line', () => {
 
   const HADITHS = path.join(ROOT, 'data/processed/hadith.jsonl')
   describe.runIf(fs.existsSync(HADITHS))('against our data', () => {
-    it('sunan-friday.json is our data’s text, attribution, grade and release, in every one of the ten languages it has', () => {
+    it('sunan-friday.json is our data’s text, attribution, grade and release, in every one of the languages it has', () => {
       const want = new Map<string, { text: Record<string, string>; version: Record<string, string>; attribution?: string; grade?: string }>()
       for (const line of fs.readFileSync(HADITHS, 'utf8').split('\n')) {
         const id = /"id":"(\d+)"/.exec(line)?.[1]
         if (!id || !['65764', '3062'].includes(id)) continue
         const r = JSON.parse(line) as { lang: string; hadeeth: string; version: string; attribution: string; grade: string }
-        if (!(LANGS as readonly string[]).includes(r.lang)) continue
+        // the ten and the later languages (add-on 0072-add157 §7.2: scripts/ingest/sunan-friday-build.mjs reads both)
+        if (!(LANGS as readonly string[]).includes(r.lang) && !(PACK_LANGS as readonly string[]).includes(r.lang)) continue
         const w = want.get(id) ?? { text: {}, version: {} }
         w.text[r.lang] = r.hadeeth
         w.version[r.lang] = r.version
