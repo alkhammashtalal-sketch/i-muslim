@@ -462,19 +462,23 @@ describe('where the ayah numbers are drawn reversed, the Indo-Pak mushaf is not 
   })
 })
 
-describe('the build switch (add-on 0072-add149 §1: not offered before the 42 ayat are checked against a print)', () => {
-  it('is off by default, on only with VITE_INDOPAK=1', () => {
-    expect(indopakOn(undefined)).toBe(false)
-    expect(indopakOn('')).toBe(false)
-    expect(indopakOn('0')).toBe(false)
-    expect(indopakOn('true')).toBe(false)
+describe('the build switch (add-on 0072-add149 §1: on once the 42 ayat are checked against the print, with a kill switch)', () => {
+  it('is on by default, off with VITE_INDOPAK=0', () => {
+    expect(indopakOn(undefined)).toBe(true)
+    expect(indopakOn('')).toBe(true)
     expect(indopakOn('1')).toBe(true)
+    expect(indopakOn('0')).toBe(false)
     expect(process.env.VITE_INDOPAK).toBeUndefined()
-    expect(INDOPAK_ON).toBe(false)
+    expect(INDOPAK_ON).toBe(true)
   })
   it('vite.config.ts writes __INDOPAK__ by the same rule', () => {
     const cfg = read('web/vite.config.ts')
-    expect(cfg).toContain("__INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) === '1'),")
+    expect(cfg).toContain("__INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) !== '0'),")
+  })
+  it('every one of the 42 has its verdict against the print, and every correction is in the build (the switch\'s condition)', () => {
+    const all = [...ACCEPTED_42.split, ...ACCEPTED_42.seat, ...ACCEPTED_42.other, ...CORRECTED_FROM_42]
+    expect(new Set(all).size).toBe(42)
+    for (const k of CORRECTED_FROM_42) expect((TEXT_PATCHES as { ayah: string }[]).some((p) => p.ayah === k)).toBe(true)
   })
   it('a saved choice of the Indo-Pak mushaf reads as «نص المصحف بلا صفحات» where the switch is off; the prints stay', () => {
     expect(savedEdition('indopak', false)).toBe('text')
