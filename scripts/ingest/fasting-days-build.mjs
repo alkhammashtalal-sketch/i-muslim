@@ -18,7 +18,9 @@ import path from 'node:path'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const JSONL = path.join(ROOT, 'data/processed/hadith.jsonl')
 const OUT = path.join(ROOT, 'data/fasting-days.json')
-const LANGS = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+// the ten's languages, and the later languages' (shared/langs.ts, their packs in web/src/i18n/packs) wherever
+// hadith.jsonl holds HadeethEnc's own row in them (add-on 0072-add157 §7.2)
+const LANGS = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', ...fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => /^[a-z]{2}\.json$/.test(f)).map((f) => f.slice(0, 2)).sort()]
 const reminders = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/reminders.json'), 'utf8')).hadiths
 
 /** Each reason: its kind, the hadith, and how its Arabic quote is found: `title` (HadeethEnc's own Arabic title, found in
@@ -83,8 +85,9 @@ function span(text, from, to, last = false) {
 
 /** A title as a quote: no enclosing quotation marks; with `cut`, up to where the Prophet's words close inside it. */
 function cleanTitle(t, cut) {
-  let s = t.trim().replace(/^[«“”"'‘’]+/, '').replace(/[»“”"'‘’]+$/, '').trim()
-  const close = cut ? s.search(/[”"»]/) : -1
+  // braces stand for quotation marks in some languages' HadeethEnc (Vietnamese, Filipino)
+  let s = t.trim().replace(/^[«“”"'‘’{]+/, '').replace(/[»“”"'‘’}]+$/, '').trim()
+  const close = cut ? s.search(/[”"»}]/) : -1
   if (close > 10) s = s.slice(0, close).replace(/[\s,،!]+$/, '').trim()
   return s
 }

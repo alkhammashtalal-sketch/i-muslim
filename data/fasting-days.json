@@ -60,7 +60,20 @@
     "fr": "Il n'est pas de jours où les œuvres vertueuses soient plus aimées d'Allah que ces jours-ci",
     "es": "No hay días en los que las buenas acciones sean más queridas para Al-lah que en estos días (es decir, en los primeros diez días de \"dhul hiyyah\")",
     "bn": "এমন কোন দিন নাই যাতে নেক আমল করা আল্লাহর নিকট এ দিনগুলো অর্থাৎ যিলহজ্জ মাসের দশ দিনের নেক আমল অপেক্ষা অধিক প্রিয় হবে।",
-    "hi": "ऐसे कोई दिन नहीं हैं, जिनमें नेकी के काम करना अल्लाह के निकट इन (दस) दिनों में नेकी के काम करने से अधिक प्रिय हों।"
+    "hi": "ऐसे कोई दिन नहीं हैं, जिनमें नेकी के काम करना अल्लाह के निकट इन (दस) दिनों में नेकी के काम करने से अधिक प्रिय हों।",
+    "az": "Zülhiccənin ilk on günündə",
+    "bs": "„Nema dana u kojima je dobro djelo Allahu draže od ovih dana",
+    "fa": "هیچ روزهایی نیست که عمل صالح در آن نزد الله محبوب‌تر از این روزها باشد",
+    "ja": "これらの日々（ズルヒッジャ月の１０日間）よりも、そこにおける善行がアッラーから愛される日々はない。",
+    "ku": "هیچ ڕۆژێک نییە کە ئەنجامدانی کردەوەی چاک خۆشەویست بێت لای خوای گەورە وەکو ئەم ڕۆژانە",
+    "ml": "ഈ ദിവസങ്ങളേക്കാൾ സൽകർമ്മങ്ങൾ അല്ലാഹുവിന് പ്രിയങ്കരമായ മറ്റൊരു ദിവസവുമില്ല.",
+    "ps": "هېڅ داسې ورځې نشته چې نېک عمل پکې الله جل جلاله ته لدې ورځو څخه زیات محبوب وي، یعنې (د ذی الحجې) لس ورځې",
+    "ta": "துல்ஹிஜ்ஜா பத்து நாட்களில் செய்யும் அமல்கள்தான் ஏனைய நாட்களில் செய்யும் அமல்களை விடவும் அல்லாஹ்வுக்கு மிகவும் விருப்பமானதாக உள்ளது",
+    "th": "ไม่มีวันใดๆ ที่การงานที่ดีจะเป็นที่ชื่นชอบที่สุดสำหรับอัลลอฮฺมากกว่าในวันเหล่านี้ (หมายถึงสิบวันแรกของเดือนซุลหิจญะฮ์",
+    "tl": "Walang anumang mga araw na ang maayos na gawain sa mga iyon ay higit na kaibig-ibig kay Allāh kaysa sa mga araw na ito.",
+    "uz": "Аллоҳ учун ушбу кунларда ( яъни ўн кунликда) қилинадиган солиҳ амаллардан кўра севимлироқ амал йўқдир",
+    "vi": "Không có những ngày nào mà việc làm ngoan đạo lại được yêu thích ở nơi Allah hơn những ngày này.",
+    "zh": "今世中再没有比这几日的工作更优越的工作。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "رواه البخاري وأبو داود، واللفظ له"
@@ -78,7 +91,12 @@
     "fr": "Si je reste jusqu'à l'année suivante, je jeûnerai certes le neuvième jour.",
     "es": "Si permaneciera hasta el próximo año, ayunaría el noveno (el noveno día del mes del de Muharram)",
     "bn": "আগামী বছর যদি আমি বেঁচে থাকি, তাহলে মুহাররম মাসের নবম তারিখে অবশ্যই রোযা রাখব।",
-    "hi": "यदि अगले साल तक जीवित रहा, तो मुहर्रम महीने की नौवीं तारीख़ को रोज़ा रखूँगा"
+    "hi": "यदि अगले साल तक जीवित रहा, तो मुहर्रम महीने की नौवीं तारीख़ को रोज़ा रखूँगा",
+    "bs": "Ukoliko poživim do iduće godine, postiću i deveti dan.",
+    "fa": "اگر سالِ آينده زنده باشم، حتماً روز تاسوعا (=نُهم محرم) را نيز روزه می گيرم.",
+    "ku": "ئەگەر هەتا ساڵی داهاتوو لە ژیاندا بمێنم؛ ئەوا ڕۆژی نۆیەمیش بە ڕۆژوو دەبم",
+    "tl": "At kung mananatili pa ako sa hinaharap,talagang mag-aayuno ako sa ika-siyam",
+    "zh": "如果我活到明年，我一定会在（穆哈然月）的第九天斋戒。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "رواه مسلم"
@@ -116,7 +134,12 @@
     "fr": "Le meilleur jeûne après le Ramadan est celui du mois d'Allah Al-Muḥarram, et la meilleure prière après la prière prescrite est la prière nocturne.",
     "es": "El mejor ayuno después de Ramadán es el ayuno en el mes de Al-lah Muharram y el mejor rezo después de los obligatorios es el rezo de la noche.",
     "bn": "রমযান মাসের সিয়ামের পর সর্বোত্তম সিয়াম হচ্ছে আল্লাহর মাস মুহার্রামের সিয়াম। আর ফরয সালাতের পর সর্বোত্তম সালাত হচ্ছে রাতের (তাহাজ্জুুদের) সালাত।",
-    "hi": "रमज़ान के बाद सबसे श्रेष्ठ रोज़े अल्लाह के महीने मुहर्रम के रोज़े हैं तथा फ़र्ज़ नमाज़ों के बाद सबसे उत्तम नमाज़ रात की नमाज़ है।"
+    "hi": "रमज़ान के बाद सबसे श्रेष्ठ रोज़े अल्लाह के महीने मुहर्रम के रोज़े हैं तथा फ़र्ज़ नमाज़ों के बाद सबसे उत्तम नमाज़ रात की नमाज़ है।",
+    "bs": "Najbolji post nakon ramazana je post u Allahovom mjesecu muharremu, a najbolji namaz nakon obaveznih namaza je noćni namaz.",
+    "fa": "بهترين روزه پس از روزه ی رمضان، روزه گرفتن در ماهِ الله، محرّم است؛ و بهترين نماز پس از نماز فرض، نماز شب می باشد.",
+    "ku": "باشترین ڕۆژووگرتن لە دوای ڕۆژووگرتنی مانگی ڕەمەزان؛ ڕۆژووگرتنی مانگی خودایە (مانگی موحەرەم)، وباشترین نوێژکردن لە پاش نوێژە فەرزەکان؛ شەو نوێژکردنە",
+    "tl": "(Ang pinaka-mainam na pag-aayuno pagkatapos ng Buwan ng Ramadhan ay ang Buwan ng Allah na Muharram,at ang pinakamainam na Pagdarasal pagkatapos ng ng mga Obligado ay ang Dasal na Gabi",
+    "zh": "除了斋月的斋戒以外，最尊贵的斋戒是穆哈拉姆月份的斋戒；除了主命礼拜以外，最尊贵的礼拜是夜间拜。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "رواه مسلم"
@@ -134,7 +157,12 @@
     "fr": "Il n’est pas un mois où le Prophète (sur lui la paix et le salut) jeûnait plus que le mois de Shaʽbân.",
     "es": "El Mensajero de Allah -la paz y las bendiciones de Al-lah sean con él- no ayunaba (ayuno voluntario) en ningún mes más que ayunaba en Sha'ban.",
     "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম শাবানের চাইতে বেশি সিয়াম কোনো মাসে রাখতেন না।",
-    "hi": "अल्लाह के नबी (सल्लल्लाहु अलैहि व सल्लम) किसी महीने में शाबान से अधिक रोज़ा (उपवास) नहीं रखते थे"
+    "hi": "अल्लाह के नबी (सल्लल्लाहु अलैहि व सल्लम) किसी महीने में शाबान से अधिक रोज़ा (उपवास) नहीं रखते थे",
+    "bs": "Vjerovjesnik, sallallahu 'alejhi ve sellem, nije nijedan mjesec više postio od ša'bana, jer on je zaista postio cijeli ša'ban.",
+    "fa": "رسول الله صلی الله علیه وسلم هيچ ماهی را به اندازه ی ماه شعبان روزه نمی گرفت.",
+    "ku": "پێغەمبەر -صلى اللە علیە وسلم- هیچ مانگێک هێندەی مانگی شەعبان بە ڕۆژوو نەدەبوو",
+    "tl": "Hindi ginawa ng Propeta-pagpalain siya ni Allah at pangalagaan na mag-ayuno ng maraming beses sa mga buwan maliban sa Sha`ban",
+    "zh": "先知－愿主福安之－在“舍尔巴乃”月的斋戒比任何一个月都多。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "متفق عليه"
@@ -151,7 +179,17 @@
     "tr": "Ömer b. el-Hattab -radıyallahu anh- ile birlikte bayram namazını kıldım. O, şöyle dedi: Şu iki gün, Rasûlullah -sallallahu aleyhi ve sellem-'in oruç tutmayı yasakladığı günlerdir: Orucunuzu bitirip yemek yemeye başladığınız gün ve diğeri ise kurbanınızı yediğiniz kurban günüdür",
     "es": "He aquí dos días que el Mensajero de Al-lah, Él le bendiga y le dé paz, exhortó a que no se ayunara en ellos: el Eid Al-Fitr (Fin del Ramadán) y el Eid Al-Adha (Fiesta del Sacrificio que marca el fin de la Peregrinación mayor).",
     "bn": "আমি একদা ঈদে ‘উমার ইবনুল খাত্তাব রাদিয়াল্লাহু আনহুর সাথে ছিলাম, তখন তিনি বললেন, আল্লাহর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এই দুই দিনে সাওম পালন করতে নিষেধ করেছেন। (ঈদুল ফিতরের দিন) যে দিন তোমরা তোমাদের সাওম ছেড়ে দাও। আরেক দিন, যেদিন তোমরা তোমাদের কুরবানীর মাংস খাও।",
-    "hi": "मैंने उमर बिन ख़त्ताब -रज़ियल्लाहु अनहु- के साथ ईद की नमाज़ अदा की। उन्होंने फ़रमाया कि यह दो दिन ऐसे हैं, जिनमें रोज़ा रखने से अल्लाह के रसूल -सल्लल्लाहु अलैहि व सल्लम- ने मना किया है। एक (रमज़ान के) रोज़ों के बाद इफ़तार (ईद अल-फ़ित्र) का दिन, और दूसरा वह दिन, जिसमें तुम अपनी क़ुरबानी का मांस खाते हो (यानी ईद अल-अज़हा का दिन)।"
+    "hi": "मैंने उमर बिन ख़त्ताब -रज़ियल्लाहु अनहु- के साथ ईद की नमाज़ अदा की। उन्होंने फ़रमाया कि यह दो दिन ऐसे हैं, जिनमें रोज़ा रखने से अल्लाह के रसूल -सल्लल्लाहु अलैहि व सल्लम- ने मना किया है। एक (रमज़ान के) रोज़ों के बाद इफ़तार (ईद अल-फ़ित्र) का दिन, और दूसरा वह दिन, जिसमें तुम अपनी क़ुरबानी का मांस खाते हो (यानी ईद अल-अज़हा का दिन)।",
+    "bs": "Bio sam na bajramu sa Omerom ibn Hattabom, radijallahu anhu, i on reče: 'Allahov Poslanik, sallallahu alejhi ve sellem, zabranio je postiti ova dva dana: prvi dan Ramazanskog bajrama i dan kada jedete vaše kurbane (tj. Kurban bajram).",
+    "fa": "در روز عید همراه با عمر بن خطاب رضی الله عنه حاضر بودم، پس ایشان گفتند: این دو، روزهایی هستند که رسول خدا صلی الله علیه و سلم از روزه گرفتن در آنها نهی کردند: روزِ افطارتان از روزه‌تان (عید فطر)، و روز دیگر که در آن از قربانی‌هایتان می‌خورید (عید قربان)",
+    "ku": "ئەم دوو ڕۆژە پێغەمبەر -صلى اللە علیە وسلم- نەهی کردووە لە ڕۆژووگرتن تێیاندا: ڕۆژی شکاندنی ڕۆژووەکانتان^، وئەوڕۆژەی: لە قوربانیەکانتان دەخۆن",
+    "ml": "ഞാൻ ഉമർ ബ്നുൽ ഖത്താബിനോടൊപ്പം പെരുന്നാളിന് സാക്ഷിയായിട്ടുണ്ട്. അദ്ദേഹം പറഞ്ഞു: \"ഈ രണ്ട് ദിവസങ്ങളിൽ നോമ്പെടുക്കുന്നത് നബി -ﷺ- വിലക്കിയിട്ടുണ്ട്. നിങ്ങളുടെ നോമ്പ് നിങ്ങൾ അവസാനിപ്പിക്കുന്ന ദിവസവും, നിങ്ങളുടെ ബലിമൃഗത്തിൽ നിന്ന് (മാംസം) നിങ്ങൾ ഭക്ഷിക്കുന്ന ദിവസവും",
+    "ps": "د عمربن الخطاب رضي الله عنه سره مې اختر راغی، هغه وویل: دا دوه ورځې دي چې رسول الله صلی الله علیه وسلم یې روژه نیول منع کړي دي: یوه مو هغه ورځ چې د روژې پسې بوزه شوئ (د کوچني اختر ورځ) او بله ورځ چې له خپلو قربانیو څخه پکې خوراک کوئ (د لوی اختر ورځ)",
+    "ta": "நான் ஒரு பெருநாளில் உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு  அவர்களுடன் கலந்து கொண்டேன். அப்போது அவர்கள் (பின்வருமாறு) கூறினார்கள்: இவ்விரு நாட்களிலும் நோன்பு நோற்பதை அல்லாஹ்வின் தூதர் (ஸல்) அவர்கள் தடை செய்தார்கள். ஒன்று, உங்கள் நோன்பிலிருந்து நீங்கள் விடுபடும் நோன்புப் பெருநாள் (ஈதுல் ஃபித்ர்) ஆகும்; மற்றொன்று, உங்கள் குர்பானி பிராணிகளின் இறைச்சியை நீங்கள் உண்ணும் (ஹஜ்ஜு) பெருநாள் ஆகும்",
+    "th": "ข้าพเจ้าได้ร่วมละหมาดอีดกับท่านอุมัร อิบนุ อัลค็อฏฏ็อบ เราะฎิยัลลอฮุอันฮุ ท่านกล่าวว่า: \"มีสองวันที่ท่านรอซูล ศ็อลลัลลอฮุอะลัยฮิวะซัลลัม ห้ามการถือศีลอด: วันแรกคือวันที่พวกท่านละศีลอดจากการถือศีลอดของพวกท่าน (วันอีดุลฟิฏรฺ) และอีกวันหนึ่งคือวันที่พวกท่านกินจากการเชือดพลีของพวกท่าน (วันอีดุลอัฎฮา)",
+    "tl": "Nakasaki ako sa `īd kasama ni `Umar bin Al-Khaṭṭāb (malugod si Allāh sa kanya) saka nagsabi siya: \"Ang dalawang ito ay dalawang araw na sumaway ang Propeta (basbasan siya ni Allāh at pangalagaan) laban sa pag-aayuno sa dalawang ito: ang araw ng pagtigil-ayuno ninyo mula sa pag-aayuno ninyo at ang isa pang araw na doon ay kakain kayo mula sa alay ninyo.",
+    "vi": "Tôi đã chứng kiến ​​​​'Eid với 'Umar bin Al-Khattab và ông ấy nói: Đây là hai ngày mà Thiên Sứ của Allah ﷺ cấm nhịn chay: ngày các ngươi xả chay (hoàn thành tháng Ramadan) và một ngày khác là ngày các ngươi sẽ ăn từ nghi thức Hajj của mình",
+    "zh": "我曾与欧麦尔·本·赫塔布（愿主喜悦他）一起参加节日拜。他说：‘这两天是安拉的使者（愿主福安之）禁止封斋的日子：一个是你们结束斋戒的开斋日；另一个是你们在其中食用你们所宰牲品的日子。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "متفق عليه"
@@ -168,7 +206,17 @@
     "tr": "Ömer b. el-Hattab -radıyallahu anh- ile birlikte bayram namazını kıldım. O, şöyle dedi: Şu iki gün, Rasûlullah -sallallahu aleyhi ve sellem-'in oruç tutmayı yasakladığı günlerdir: Orucunuzu bitirip yemek yemeye başladığınız gün ve diğeri ise kurbanınızı yediğiniz kurban günüdür",
     "es": "He aquí dos días que el Mensajero de Al-lah, Él le bendiga y le dé paz, exhortó a que no se ayunara en ellos: el Eid Al-Fitr (Fin del Ramadán) y el Eid Al-Adha (Fiesta del Sacrificio que marca el fin de la Peregrinación mayor).",
     "bn": "আমি একদা ঈদে ‘উমার ইবনুল খাত্তাব রাদিয়াল্লাহু আনহুর সাথে ছিলাম, তখন তিনি বললেন, আল্লাহর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এই দুই দিনে সাওম পালন করতে নিষেধ করেছেন। (ঈদুল ফিতরের দিন) যে দিন তোমরা তোমাদের সাওম ছেড়ে দাও। আরেক দিন, যেদিন তোমরা তোমাদের কুরবানীর মাংস খাও।",
-    "hi": "मैंने उमर बिन ख़त्ताब -रज़ियल्लाहु अनहु- के साथ ईद की नमाज़ अदा की। उन्होंने फ़रमाया कि यह दो दिन ऐसे हैं, जिनमें रोज़ा रखने से अल्लाह के रसूल -सल्लल्लाहु अलैहि व सल्लम- ने मना किया है। एक (रमज़ान के) रोज़ों के बाद इफ़तार (ईद अल-फ़ित्र) का दिन, और दूसरा वह दिन, जिसमें तुम अपनी क़ुरबानी का मांस खाते हो (यानी ईद अल-अज़हा का दिन)।"
+    "hi": "मैंने उमर बिन ख़त्ताब -रज़ियल्लाहु अनहु- के साथ ईद की नमाज़ अदा की। उन्होंने फ़रमाया कि यह दो दिन ऐसे हैं, जिनमें रोज़ा रखने से अल्लाह के रसूल -सल्लल्लाहु अलैहि व सल्लम- ने मना किया है। एक (रमज़ान के) रोज़ों के बाद इफ़तार (ईद अल-फ़ित्र) का दिन, और दूसरा वह दिन, जिसमें तुम अपनी क़ुरबानी का मांस खाते हो (यानी ईद अल-अज़हा का दिन)।",
+    "bs": "Bio sam na bajramu sa Omerom ibn Hattabom, radijallahu anhu, i on reče: 'Allahov Poslanik, sallallahu alejhi ve sellem, zabranio je postiti ova dva dana: prvi dan Ramazanskog bajrama i dan kada jedete vaše kurbane (tj. Kurban bajram).",
+    "fa": "در روز عید همراه با عمر بن خطاب رضی الله عنه حاضر بودم، پس ایشان گفتند: این دو، روزهایی هستند که رسول خدا صلی الله علیه و سلم از روزه گرفتن در آنها نهی کردند: روزِ افطارتان از روزه‌تان (عید فطر)، و روز دیگر که در آن از قربانی‌هایتان می‌خورید (عید قربان)",
+    "ku": "ئەم دوو ڕۆژە پێغەمبەر -صلى اللە علیە وسلم- نەهی کردووە لە ڕۆژووگرتن تێیاندا: ڕۆژی شکاندنی ڕۆژووەکانتان^، وئەوڕۆژەی: لە قوربانیەکانتان دەخۆن",
+    "ml": "ഞാൻ ഉമർ ബ്നുൽ ഖത്താബിനോടൊപ്പം പെരുന്നാളിന് സാക്ഷിയായിട്ടുണ്ട്. അദ്ദേഹം പറഞ്ഞു: \"ഈ രണ്ട് ദിവസങ്ങളിൽ നോമ്പെടുക്കുന്നത് നബി -ﷺ- വിലക്കിയിട്ടുണ്ട്. നിങ്ങളുടെ നോമ്പ് നിങ്ങൾ അവസാനിപ്പിക്കുന്ന ദിവസവും, നിങ്ങളുടെ ബലിമൃഗത്തിൽ നിന്ന് (മാംസം) നിങ്ങൾ ഭക്ഷിക്കുന്ന ദിവസവും",
+    "ps": "د عمربن الخطاب رضي الله عنه سره مې اختر راغی، هغه وویل: دا دوه ورځې دي چې رسول الله صلی الله علیه وسلم یې روژه نیول منع کړي دي: یوه مو هغه ورځ چې د روژې پسې بوزه شوئ (د کوچني اختر ورځ) او بله ورځ چې له خپلو قربانیو څخه پکې خوراک کوئ (د لوی اختر ورځ)",
+    "ta": "நான் ஒரு பெருநாளில் உமர் இப்னுல் கத்தாப் ரழியல்லாஹு அன்ஹு  அவர்களுடன் கலந்து கொண்டேன். அப்போது அவர்கள் (பின்வருமாறு) கூறினார்கள்: இவ்விரு நாட்களிலும் நோன்பு நோற்பதை அல்லாஹ்வின் தூதர் (ஸல்) அவர்கள் தடை செய்தார்கள். ஒன்று, உங்கள் நோன்பிலிருந்து நீங்கள் விடுபடும் நோன்புப் பெருநாள் (ஈதுல் ஃபித்ர்) ஆகும்; மற்றொன்று, உங்கள் குர்பானி பிராணிகளின் இறைச்சியை நீங்கள் உண்ணும் (ஹஜ்ஜு) பெருநாள் ஆகும்",
+    "th": "ข้าพเจ้าได้ร่วมละหมาดอีดกับท่านอุมัร อิบนุ อัลค็อฏฏ็อบ เราะฎิยัลลอฮุอันฮุ ท่านกล่าวว่า: \"มีสองวันที่ท่านรอซูล ศ็อลลัลลอฮุอะลัยฮิวะซัลลัม ห้ามการถือศีลอด: วันแรกคือวันที่พวกท่านละศีลอดจากการถือศีลอดของพวกท่าน (วันอีดุลฟิฏรฺ) และอีกวันหนึ่งคือวันที่พวกท่านกินจากการเชือดพลีของพวกท่าน (วันอีดุลอัฎฮา)",
+    "tl": "Nakasaki ako sa `īd kasama ni `Umar bin Al-Khaṭṭāb (malugod si Allāh sa kanya) saka nagsabi siya: \"Ang dalawang ito ay dalawang araw na sumaway ang Propeta (basbasan siya ni Allāh at pangalagaan) laban sa pag-aayuno sa dalawang ito: ang araw ng pagtigil-ayuno ninyo mula sa pag-aayuno ninyo at ang isa pang araw na doon ay kakain kayo mula sa alay ninyo.",
+    "vi": "Tôi đã chứng kiến ​​​​'Eid với 'Umar bin Al-Khattab và ông ấy nói: Đây là hai ngày mà Thiên Sứ của Allah ﷺ cấm nhịn chay: ngày các ngươi xả chay (hoàn thành tháng Ramadan) và một ngày khác là ngày các ngươi sẽ ăn từ nghi thức Hajj của mình",
+    "zh": "我曾与欧麦尔·本·赫塔布（愿主喜悦他）一起参加节日拜。他说：‘这两天是安拉的使者（愿主福安之）禁止封斋的日子：一个是你们结束斋戒的开斋日；另一个是你们在其中食用你们所宰牲品的日子。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "متفق عليه"
@@ -195,7 +243,17 @@
     "tr": "Ramazanı bir veya iki gün önceden oruç tutarak karşılamayın. Ancak bir kimse âdeti olarak oruç tutuyorsa, o orucunu tutabilir",
     "es": "No adelanten Ramadán ayunando uno o dos días antes, excepto que coincida con un ayuno que se acostumbre a hacer.",
     "bn": "তোমরা কেউ রমাযানের একদিন কিংবা দু’দিন আগে হতে সাওম শুরু করবে না। তবে কেউ যদি এ সময় সিয়াম পালনে অভ্যস্ত থাকে তাহলে সে সেদিন সাওম পালন করতে পারবে”।",
-    "hi": "रमज़ान से एक या दो दिन पहले रोज़े न रखो। परन्तु जो व्यक्ति (पहले से) रोज़े रख रहा हो, वह रख सकता है।"
+    "hi": "रमज़ान से एक या दो दिन पहले रोज़े न रखो। परन्तु जो व्यक्ति (पहले से) रोज़े रख रहा हो, वह रख सकता है।",
+    "bs": "Neka niko od vas ne posti dan ili dva prije ramazana osim onoga koji posti na svoj uobičajen način, pa neka posti i taj dan!",
+    "fa": "با روزه گرفتن یک یا دو روز [پیش از رمضان]، به پیشواز رمضان نروید، مگر مردی که روزه‌ای [طبق عادت] داشته که آن را روزه می‌گرفته است، پس [می‌تواند] آن روز را روزه بگیرد",
+    "ku": "پێش ڕەمەزان بە ڕۆژێک یان دووڕۆژ بە ڕۆژوو مەبن، مەگەر کەسێک نەبێت کە ڕۆژوویەکی دیاریکراوی گرتبێت وئە ڕۆژووە بکەوێتە پێش ڕەمەزان بە ڕۆژێک یان دووڕۆژ؛ ئەوا با بە ڕۆژوو بێت",
+    "ml": "റമദാനിന് തൊട്ടുമുൻപുള്ള ദിവസമോ രണ്ട് ദിവസങ്ങൾക്ക് മുൻപോ നിങ്ങൾ നോമ്പെടുത്തു തുടങ്ങരുത്; എന്നാൽ ഒരാൾ (സ്ഥിരമായി ഏതെങ്കിലും) നോമ്പ് എടുക്കാറുണ്ടായിരുന്നെങ്കിൽ അവനത് നോറ്റുകൊള്ളട്ടെ",
+    "ps": "له رمضان څخه یوه او یا دوه ورځې مخکې روژه مه نیسئ، مګر هغه څوک چې عادتي روژې نیسي، نو هغه دې یې ونیسي",
+    "ta": "ரமழானுக்கு ஒரு நாள் முந்தியோ இரண்டு நாட்களுக்கு முந்தியோ உங்களில் யாரும் நோன்பு நோற்க வேண்டாம்; (அந் நாட்களில் வழக்கமாக) நோன்பு நோற்கும் மனிதரைத் தவிர! அவர் அந்நாளில் நோன்பு நோற்கட்டும்!",
+    "th": "อย่าถือศีลอดก่อนเดือนรอมฎอนด้วยการถือศีลอดหนึ่งหรือสองวัน เว้นแต่ผู้ที่ถือศีลอดเป็นประจำ ให้เขาถือศีลอดได้",
+    "tl": "Huwag kayong manguna sa Ramaḍān ng pag-aayuno ng isang araw ni ng dalawang araw, maliban sa isang taong dating nag-aayuno ng isang pag-aayuno kaya mag-ayuno siya nito.",
+    "vi": "Đừng nhịn chay trước tháng Ramadan một hoặc hai ngày, ngoại trừ người đã thường nhịn chay thì hãy cứ để y nhịn.",
+    "zh": "你们不要在斋月前提前斋戒一天或两天；除非那人本来就有固定的斋戒习惯，那就让他按其习惯斋戒。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "متفق عليه"
@@ -223,7 +281,12 @@
     "fr": "Qu’aucun d’entre vous ne jeûne le jour du vendredi, sauf s’il jeûne un jour avant ou après.",
     "es": "Que ninguno de vosotros ayune en el día del viernes, si no se ayuna un día antes o un día después.",
     "bn": "তোমাদের কেউ যেন শুধু জুমআর দিন সিয়াম পালন না করে। কিন্তু তার পূর্বে অথবা পরে একদিন সাওম পালন করবে।",
-    "hi": "तुममें से कोई व्यक्ति जुमा के दिन हरगिज़ रोज़ा न रखे, मगर यह कि उससे पहले या उसके बाद भी एक दिन रख ले।"
+    "hi": "तुममें से कोई व्यक्ति जुमा के दिन हरगिज़ रोज़ा न रखे, मगर यह कि उससे पहले या उसके बाद भी एक दिन रख ले।",
+    "bs": "Čuo sam Allahovog Poslanika, sallallahu alejhi ve sellem, da kaže: 'Neka niko ne posti tokom petka, osim da posti dan prije ili dan poslije.",
+    "fa": "هيچيک از شما روز جمعه را روزه نگيرد، مگر آنکه روزِ قبل يا بعد از آن را هم روزه بگيرد.",
+    "ku": "با هیچ یەکێکتان ڕۆژی جومعە بە ڕۆژوو نەبێت، مەگەر لەگەڵی؛ ڕۆژێک لە پێشی یان ڕۆژێک لە پاشی بە ڕۆژوو بێت",
+    "tl": "Hinding hindi mag-aayuno ang isa sa inyo sa araw ng Biyernes,maliban kapag siya ay nag-ayuno ng isang araw bago ito o [mag-aayuno] sa kasunod nito",
+    "zh": "我听说真主的使者－愿主福安之－说：“你们不要在星期五斋戒，可以在前一天或后一天斋戒。"
    },
    "gradeAr": "صحيح",
    "attributionAr": "متفق عليه"
