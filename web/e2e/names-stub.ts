@@ -11,7 +11,7 @@ import { test, type Page } from '@playwright/test'
 export type Readings = { meaning: string; easy: string; deep: string[] }
 export type Entry = { n: number; name: string; quranOnly: boolean; hadith?: string | null; ayah?: string | null; meaningAyah?: string | null; duas?: { kind: string; id: string }[] }
 export type Day = { entry: Entry; readings?: Readings }
-type Data = { epoch: string; entries: (Entry & { readings: Readings })[]; appendix: { n: number; name: string; note: string }[] }
+type Data = { epoch: string; count: number; entries: (Entry & { readings: Readings; num?: [number, number] | null })[]; appendix: { n: number; name: string; note: string }[] }
 
 export const DATA = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/names-daily.json'), 'utf8')) as Data
 
@@ -20,6 +20,8 @@ export const shown = (t: string) => t.replace(/\{\{([^{}|]+)\|[^{}|]+\}\}/g, '$1
 
 export function fromData(u: URL): { status: number; body: Record<string, unknown> } {
   const n = DATA.entries.length
+  // Add-on 0072-add157 §1: `count` the 99 names, `cards` the rotation.
+  const count = DATA.count
   const ref = (k: number) => {
     const e = DATA.entries[(k + n) % n]
     return { n: e.n, name: e.name }
@@ -29,17 +31,17 @@ export function fromData(u: URL): { status: number; body: Record<string, unknown
     return { entry, readings }
   }
   if (u.pathname === '/api/names/list')
-    return { status: 200, body: { count: n, entries: DATA.entries.map((e) => ({ n: e.n, name: e.name })), appendix: DATA.appendix } }
+    return { status: 200, body: { count, cards: n, entries: DATA.entries.map((e) => ({ n: e.n, name: e.name, num: e.num })), appendix: DATA.appendix } }
   const m = u.pathname.match(/^\/api\/names\/entry\/(\d{1,3})$/)
   if (m) {
     const k = Number(m[1])
     if (k < 1 || k > n) return { status: 404, body: { ok: false, error: 'not_found' } }
-    return { status: 200, body: { index: k - 1, count: n, ...one(k - 1), prev: ref(k - 2), next: ref(k) } }
+    return { status: 200, body: { index: k - 1, count, cards: n, ...one(k - 1), prev: ref(k - 2), next: ref(k) } }
   }
   const day = u.searchParams.get('day')!
   const d = Math.round((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${DATA.epoch}T00:00:00Z`)) / 86_400_000)
   const index = ((d % n) + n) % n
-  return { status: 200, body: { day, index, count: n, ...one(index) } }
+  return { status: 200, body: { day, index, count, cards: n, ...one(index) } }
 }
 
 // Add-on 0072-add11 §2–3: the fields the server adds while NAMES_ENRICHED is on (worker/src/names-day.ts on the content

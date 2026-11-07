@@ -39,6 +39,7 @@ import { DISPUTE_LINE, EDITS as EDITS7, EVIDENCE } from './add7-edits.mjs'
 import { apply79, NO_QUOTE } from './add79-duas.mjs'
 import { EDITS as EDITS102 } from './add102-edits.mjs'
 import { EDITS as EDITS157 } from './add157-edits.mjs'
+import { ADDED as ADDED157, ninetyNine } from './add157-ninety-nine.mjs'
 import { findForbidden } from './forbidden.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -463,14 +464,22 @@ if (entries.filter((e) => e.quranOnly).length !== 4) fail(`${entries.filter((e) 
 for (const id of ayahIds) if (!/^quran:\d{1,3}:\d{1,3}$/.test(id) || !quranById.has(id)) fail(`${id} is not in quran.jsonl`)
 for (const id of hadithIds) if (!['1', '2', '3'].includes(tierOf.get(id))) fail(`hadith ${id} is not an accepted Arabic row of hadith.jsonl (tier ${tierOf.get(id) ?? 'none'})`)
 
+// Add-on 0072-add157 §1: the book's 99 on the cards (scripts/names/add157-ninety-nine.mjs): الحفي and المحسن join the
+// rotation, each card names its book names and its place among the 99.
+for (const x of ADDED157) {
+  if (x.ayah && !quranById.has(x.ayah)) fail(`add157 §1: ${x.ayah} is not in quran.jsonl`)
+  if (x.hadith && !['1', '2', '3'].includes(tierOf.get(x.hadith))) fail(`add157 §1: hadith ${x.hadith} is not an accepted Arabic row of hadith.jsonl`)
+}
+const n99 = ninetyNine(entries, appendixEntries, JSON.parse(fs.readFileSync(path.join(ROOT, 'data/names.json'), 'utf8')).names, fail)
 const out = {
   _about:
-    'The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. Add-ons 0072-add79 §2 and 0072-add80 §2 (scripts/names/add79-duas.mjs): every dua contains the name itself, a prophetic dua of HadeethEnc first, then a Quranic dua or praise (`praise`), else none and the card hides the slide; the tafsir only of an ayah that contains the name. Add-on 0072-add157 §1.3 (scripts/names/add157-edits.mjs): what the readings credit to al-Saʿdi, Ibn Kathir or al-Tabari is their own words between «», or given to its real speaker. `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.',
-  rule: `One entry a day for everyone, by the Riyadh date: (days from ${EPOCH} to that date) mod ${entries.length}, never negative. Entry 1 on ${EPOCH}; after the last entry the list starts again (reply 0068 question (b) is open: the card repeats until Talal decides).`,
+    'The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order, then الحفي and المحسن from its appendix (add-on 0072-add157 §1, scripts/names/add157-ninety-nine.mjs): 98 cards that carry the 99 names of «القواعد المثلى» (`count`), each card with its book names (`names`) and its place among them (`num`, [first, last]; null for الستير, not in that list); the rest of the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. Add-ons 0072-add79 §2 and 0072-add80 §2 (scripts/names/add79-duas.mjs): every dua contains the name itself, a prophetic dua of HadeethEnc first, then a Quranic dua or praise (`praise`), else none and the card hides the slide; the tafsir only of an ayah that contains the name. Add-on 0072-add157 §1.3 (scripts/names/add157-edits.mjs): what the readings credit to al-Saʿdi, Ibn Kathir or al-Tabari is their own words between «», or given to its real speaker. `appendix`: the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1) but الحفي and المحسن, four entries numbered after the cards, not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.',
+  rule: `One entry a day for everyone, by the Riyadh date: (days from ${EPOCH} to that date) mod ${n99.entries.length}, never negative. Entry 1 on ${EPOCH}; after the last entry the list starts again (reply 0068 question (b) is open: the card repeats until Talal decides).`,
   epoch: EPOCH,
-  count: entries.length,
-  entries,
-  appendix: appendixEntries,
+  count: 99,
+  cards: n99.entries.length,
+  entries: n99.entries,
+  appendix: n99.appendix,
 }
 const text = `${JSON.stringify(out, null, 1)}\n`
 if (findForbidden(text).length) fail('the output names the book whose order inspired the list')

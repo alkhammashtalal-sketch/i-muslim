@@ -196,7 +196,7 @@ test.describe('«أسماء الله», one page', () => {
   test('ar: the book’s parts kept, the 96 in the card’s order, the search, and the appendix with its notes', async ({ page }) => {
     await allNames(page, 'ar')
     await expect(page.locator('.tool-head h1')).toHaveText('الأسماء الحسنى')
-    await expect(page.getByTestId('names-order')).toContainText('٩٦')
+    await expect(page.getByTestId('names-order')).toContainText('٩٨')
     // The order is the card's, and each row opens its page.
     const rows = page.getByTestId('names-list').locator('li a')
     expect(await rows.locator('.nm-name').allTextContents()).toEqual(DATA.entries.map((e) => e.name))

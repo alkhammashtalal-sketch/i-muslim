@@ -5,12 +5,13 @@
 // Sheikh's own words in the same book on why not the well-known list (with the page's link), the search, and for each
 // name its sheet: its evidence where it was found (an ayah where the name itself is said of Allah, with its text and
 // al-Muyassar from D1, or a sahih or hasan hadith from HadeethEnc) and the book's page.
-// What it adds (add-on 0072-add1): the list in the order of the daily card «اسم من أسماء الله», its 96 entries from the
+// What it adds (add-on 0072-add1): the list in the order of the daily card «اسم من أسماء الله», its cards from the
 // server (GET /api/names/list), each opening the name's page (/today/name/<n>), with the book's evidence reference of
 // each name beside it, or that it is not in the book's list (الستير); then the reviewed file's appendix, «أسماء مضافة
-// أو مختلف في عدّها», each with its «تنبيه الملحق» while the server sends it (NAMES_READINGS), in Arabic. All 99 of
-// the book are there: 97 in the entries (المتعالي as the Mushaf writes it, «المتعال») and الحفي and المحسن in the
-// appendix, each with its sheet. Where the server has no list, the book's 99 show as before.
+// أو مختلف في عدّها», each with its «تنبيه الملحق» while the server sends it (NAMES_READINGS), in Arabic.
+// Add-on 0072-add157 §1: all 99 of the book are numbered in the list, 1 to 99 (المتعالي as the Mushaf writes it,
+// «المتعال»; a pair on its one card, «٩١–٩٢ القابض الباسط»; الحفي and المحسن cards 97 and 98, no longer in the
+// appendix), and the count says 99. Where the server has no list, the book's 99 show as before.
 import { useEffect, useMemo, useState, type MouseEvent } from 'react'
 import type { PassageResponse, SuraSummary } from '../../../../../shared/api'
 import names from '../../../../../data/names.json'
@@ -19,7 +20,7 @@ import { navigate } from '../../../quran/route'
 import { getPassage, getSuras, getToolHadith, type ToolHadith } from '../api'
 import { Failed, HadithBlock, Loading, SourceLine, ToolHead, useTools } from '../ToolParts'
 import { fill } from '../strings-tools'
-import { getNamesList, namePath, type NamesList } from './name-day-api'
+import { getNamesList, namePath, numLabel, type NamesList } from './name-day-api'
 import { Cited } from './NameEntry'
 import { NAME_DAY } from './strings-name-day'
 import './name-day.css'
@@ -188,7 +189,7 @@ export function Names() {
           <p style={{ margin: 0, fontSize: '0.96875rem', lineHeight: 1.8 }}>{fill(s.namesIntro, { q: num(fromQ), s: num(fromS) })}</p>
           {ordered && (
             <p className="nm-order" data-testid="names-order">
-              {fill(d.orderIntro, { n: num(list.count) })}
+              {fill(d.orderIntro, { n: num(list.entries.length) })}
             </p>
           )}
           <div style={{ marginTop: 8 }}>
@@ -226,7 +227,7 @@ export function Names() {
                 {entries.map((e) => (
                   <li key={e.n}>
                     <a href={namePath(e.n)} onClick={goTo(namePath(e.n))} data-n={e.n}>
-                      <span className="nm-n">{num(e.n)}</span>
+                      <span className="nm-n">{numLabel(e, num) ?? ''}</span>
                       <span className="nm-name" lang="ar" dir="rtl">
                         {e.name}
                       </span>

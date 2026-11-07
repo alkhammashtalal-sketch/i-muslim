@@ -308,8 +308,11 @@ describe('the matcher (worker/test/name-match.ts)', () => {
 
 describe('«ادعُ الله به»: a dua that contains the name, else no slide (add-on 0072-add79 §2)', () => {
   it('the data is the decision of scripts/names/add79-duas.mjs, entry by entry', () => {
-    expect(Object.keys(D).map(Number)).toEqual(entries.map((e) => e.n))
-    for (const e of entries) expect(e.duas, e.name).toEqual(D[e.n].duas)
+    // The reviewed file's 96; الحفي and المحسن (add-on 0072-add157 §1) have no dua that names them.
+    const file = entries.filter((e) => e.n <= 96)
+    expect(Object.keys(D).map(Number)).toEqual(file.map((e) => e.n))
+    for (const e of file) expect(e.duas, e.name).toEqual(D[e.n].duas)
+    for (const e of entries.filter((x) => x.n > 96)) expect(e.duas, e.name).toEqual([])
   })
 
   it('every hadith dua carries its words, and they name the name (both names for a pair)', () => {

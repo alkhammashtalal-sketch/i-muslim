@@ -5,7 +5,8 @@
 // What it checks (`pairsOf`, shared with worker/test/names-links-157.test.ts through the record it writes):
 //   • data/names-quoted.json: each sentence's `quote` on its `url` (the new readings, add157 §1.2);
 //   • data/names-enriched.json: each quote's `text` on its `url`, and an `origin` on its own;
-//   • data/names-daily.json: what a reading quotes from al-Tabari, on his quran.ksu.edu.sa page of the ayah it names.
+//   • data/names-daily.json: what a reading quotes from al-Tabari, on his quran.ksu.edu.sa page of the ayah it names,
+//     and from Ibn ʿUthaymin, on the page of his list in «القواعد المثلى» (shamela.ws/book/8874/20).
 // A quote matches when, diacritics, punctuation and the forms of alif, ya and ta marbuta set aside, it is a part of
 // the page's text; a quote cut with «…» matches part by part, in order. The record: data/names-links.json, one row per
 // (url, quote) with the HTTP status and `found`. The script exits 1 when a row fails; the test refuses a quote whose
@@ -68,6 +69,10 @@ export function pairsOf(root = ROOT) {
     const texts = [e.readings.meaning, e.readings.easy, ...e.readings.deep]
     for (const t of texts)
       for (const s of t.split(/(?<=[.!؟])\s+/)) {
+        // Ibn ʿUthaymin's words in a reading are from his list in «القواعد المثلى» (add-on 0072-add157 §1).
+        if (s.includes('ابن عثيمين'))
+          for (const m of s.matchAll(/«([^»]+)»/g))
+            if (!/^القواعد المثلى$/.test(m[1])) out.push({ url: 'https://shamela.ws/book/8874/20', quote: m[1], where: `daily ${e.n} uthaymin` })
         if (!s.includes('الطبري')) continue
         const linked = [...s.matchAll(/\|quran:(\d+):(\d+)\}\}/g)].map((m) => [m[1], m[2]])
         const all = [...t.matchAll(/\|quran:(\d+):(\d+)\}\}/g)].map((m) => [m[1], m[2]])

@@ -3,7 +3,8 @@
 // («يومك», NameOfDay.tsx) and the name's page (/today/name/<n>, NamePage.tsx).
 // - The header: the welcome painting's lapis and gold, its frame, and the name large inside the shamsa as «مسلم» is in
 //   the welcome's (the widgets' medallion.png, drawn whole: never cut, stretched or recompressed); under it «اسم الله
-//   لليوم · <n> من 96 · <the Hijri date>» (another name's page: «اسم من أسماء الله · <n> من 96», no date). From Isha to
+//   لليوم · <n> من 99 · <the Hijri date>» (another name's page: «اسم من أسماء الله · <n> من 99», no date; <n> the card's
+//   place among the 99, «٩١–٩٢» for a pair, none for الستير: add-on 0072-add157 §1). From Isha to
 //   Fajr the night painting: the lapis deepened toward indigo and the stars raised, as the home's date card at night.
 // - The sections in order, each on the painting's paper under a gold divider and a small ornamented head, each only
 //   when there is something in it (present-only: a section the server does not send is absent, never filled):
@@ -46,7 +47,7 @@ import { loadGlobalOffset, loadHijriOffset } from '../store'
 import { totalOffset } from '../../../daily/hijri'
 import type { ToolHadith } from '../api'
 import { cardPlan, contextRequired, contextText, heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteOrigin, quoteSite, quoteSource, riyadhNoon, shownCount, shownQuotes, type SectionKey } from './name-card-model'
-import { NAMES_PATH, namePath, type NameEnriched, type NameEntry, type NameQuote, type NameReadings, type NameRef } from './name-day-api'
+import { NAMES_PATH, namePath, numLabel, type NameEnriched, type NameEntry, type NameQuote, type NameReadings, type NameRef } from './name-day-api'
 import { AyahMeaning, Readings, type Loaded } from './NameEntry'
 import { bookNamesOf, NameSheet, useSuraNames, type Name } from './Names'
 import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
@@ -594,7 +595,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
 
   const hijri = day ? hijriDisc(lang, riyadhNoon(day), 'Asia/Riyadh', offset)?.full ?? '' : ''
   // The line's parts apart, a small gold star between them: a middle dot beside Arabic digits reads as a zero («٠»).
-  const line = [day ? c.today : c.other, fill(c.ofCount, { n: num(e.n), count: num(data.count) }), hijri].filter(Boolean)
+  const place = numLabel(e, num)
+  const line = [day ? c.today : c.other, place && fill(c.ofCount, { n: place, count: num(data.count) }), hijri].filter(Boolean)
   const outside = lang !== 'ar'
   const quoteNote = outside ? (
     <p className="nc-note" lang={lang}>

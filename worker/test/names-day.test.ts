@@ -66,8 +66,10 @@ describe('GET /api/names/day', () => {
     expect(r.cache).toBe('public, max-age=600')
     expect(r.body.day).toBe('2026-10-22')
     expect(r.body.index).toBe(0)
-    expect(r.body.count).toBe(96)
-    expect(r.body.entry).toEqual({ n: 1, name: 'الصمد', ayah: 'quran:112:2', hadith: null, meaningAyah: null, duas: [{ kind: 'hadith', id: '5486' }], quranOnly: false, tafsirOf: 'quran:112:2' })
+    // Add-on 0072-add157 §1: the 99 names of «القواعد المثلى» on 98 cards.
+    expect(r.body.count).toBe(99)
+    expect(r.body.cards).toBe(98)
+    expect(r.body.entry).toEqual({ n: 1, name: 'الصمد', ayah: 'quran:112:2', hadith: null, meaningAyah: null, duas: [{ kind: 'hadith', id: '5486' }], quranOnly: false, tafsirOf: 'quran:112:2', names: ['الصمد'], num: [1, 1] })
   })
 
   it('switch off (absent, or anything but "on"): no readings', async () => {
@@ -126,7 +128,7 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
     const off = await getJson(envWith(), '/api/names/entry/2')
     expect(off.status).toBe(200)
     expect(off.cache).toBe('public, max-age=600')
-    expect(off.body).toMatchObject({ index: 1, count: 96, prev: { n: 1, name: 'الصمد' }, next: { n: 3, name: NAME_ENTRIES[2].name } })
+    expect(off.body).toMatchObject({ index: 1, count: 99, cards: 98, prev: { n: 1, name: 'الصمد' }, next: { n: 3, name: NAME_ENTRIES[2].name } })
     expect((off.body.entry as Ref).n).toBe(2)
     expect(off.body).not.toHaveProperty('readings')
     const { readings, ...entry } = NAME_ENTRIES[1]
@@ -134,12 +136,12 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
     const on = await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/entry/2')
     expect(on.body.readings).toEqual(readings)
     // Round: the first's previous is the last, the last's next the first.
-    expect((await getJson(envWith(), '/api/names/entry/1')).body.prev).toEqual({ n: 96, name: NAME_ENTRIES[95].name })
-    expect((await getJson(envWith(), '/api/names/entry/96')).body.next).toEqual({ n: 1, name: 'الصمد' })
+    expect((await getJson(envWith(), '/api/names/entry/1')).body.prev).toEqual({ n: 98, name: 'المحسن' })
+    expect((await getJson(envWith(), '/api/names/entry/98')).body.next).toEqual({ n: 1, name: 'الصمد' })
   })
 
   it('an entry that is not one: 404, never cached; not a number: not this route', async () => {
-    for (const n of ['0', '97', '100', '999']) {
+    for (const n of ['0', '99', '100', '999']) {
       const r = await getJson(envWith(), `/api/names/entry/${n}`)
       expect(r.status, n).toBe(404)
       expect(r.cache).toBe('no-store')
@@ -147,12 +149,13 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
     for (const p of ['/api/names/entry/x', '/api/names/entry/', '/api/names/entry/1/2', '/api/names/other']) expect(await handleNamesDay(new Request(`https://x${p}`), envWith(), new URL(`https://x${p}`)), p).toBeNull()
   })
 
-  it('GET /api/names/list: the 96 in order and the six of the appendix; their notes only while the switch is on', async () => {
+  it('GET /api/names/list: the 98 cards in order with their place among the 99, and the appendix; its notes only while the switch is on', async () => {
     const off = await getJson(envWith(), '/api/names/list')
     expect(off.cache).toBe('public, max-age=600')
-    expect(off.body.count).toBe(96)
-    expect(off.body.entries).toEqual(NAME_ENTRIES.map((e) => ({ n: e.n, name: e.name })))
-    expect(off.body.appendix).toEqual([97, 98, 99, 100, 101, 102].map((n, i) => ({ n, name: NAME_APPENDIX[i].name })))
+    expect(off.body.count).toBe(99)
+    expect(off.body.cards).toBe(98)
+    expect(off.body.entries).toEqual(NAME_ENTRIES.map((e) => ({ n: e.n, name: e.name, num: e.num })))
+    expect(off.body.appendix).toEqual([99, 100, 101, 102].map((n, i) => ({ n, name: NAME_APPENDIX[i].name })))
     expect(JSON.stringify(off.body)).not.toContain(NAME_APPENDIX[0].note)
     const on = await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/list')
     expect(on.body.appendix).toEqual(NAME_APPENDIX)
@@ -160,8 +163,8 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
     expect(JSON.stringify(on.body).replace(/\{\{[^{}]*\}\}/g, '')).not.toMatch(/quran:\d|"readings"|"hadith"/)
   })
 
-  it('the appendix: the reviewed file’s six, «تنبيه الملحق» by the same rules as the readings', () => {
-    expect(data.appendix.map((a) => a.name)).toEqual(['الهادي', 'المسعر', 'مالك الملك', 'ذو الجلال والإكرام', 'الحفي', 'المحسن'])
+  it('the appendix: the reviewed file’s six but الحفي and المحسن (cards since add-on 0072-add157 §1), «تنبيه الملحق» by the same rules as the readings', () => {
+    expect(data.appendix.map((a) => a.name)).toEqual(['الهادي', 'المسعر', 'مالك الملك', 'ذو الجلال والإكرام'])
     const LINK = /\{\{([^{}|]+)\|([^{}|]+)\}\}/g
     for (const a of data.appendix) {
       expect(Object.keys(a).sort()).toEqual(['n', 'name', 'note'])
@@ -172,33 +175,32 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
       for (const m of a.note.matchAll(LINK)) expect(m[2]).toMatch(/^quran:\d{1,3}:\d{1,3}$/)
     }
     expect(data.appendix[0].note).toContain('«وإن الله لهاد الذين آمنوا إلى صراط مستقيم» ({{الحج: 54|quran:22:54}})')
-    expect(data.appendix[4].note).toContain('«وإن كان عندنا تردد في إدخال (الحفي)، لأنه إنما ورد مقيدًا»')
-    expect(data.appendix[5].note).toBe('دليله يحتاج تحققًا؛ أُثبت بنقل الموسوعة العقدية، وتذكر الموسوعة أن في أسانيد لفظه مقالًا.')
     // Ibn ʿUthaymin, with «القواعد المثلى», in the five others' notes, as add7-names.json keeps him.
     expect((KEPT as { n: number; at: string; name: string }[]).filter((k) => k.at === 'note').map((k) => [k.n, k.name])).toEqual([97, 98, 99, 100, 101].map((n) => [n, 'ابن عثيمين']))
   })
 
   it('the app’s routes: /today/name and /today/name/<n> the name’s page, /today/names the one names page', () => {
-    for (const p of ['/today/name', '/today/name/', '/today/name/1', '/today/name/96']) expect(parseRoute(p), p).toEqual({ view: 'today', tool: 'name' })
+    for (const p of ['/today/name', '/today/name/', '/today/name/1', '/today/name/98']) expect(parseRoute(p), p).toEqual({ view: 'today', tool: 'name' })
     expect(parseRoute('/today/names')).toEqual({ view: 'tools', tool: 'names' })
     expect(parseRoute('/today/name/x')).toEqual({ view: 'chat' })
   })
 })
 
 describe('the rotation', () => {
-  it('entry 1 on the epoch, one a day, again after the 96th; before the epoch it counts back', () => {
+  it('entry 1 on the epoch, one a day, again after the 98th (add-on 0072-add157 §1: the cards 1–96 keep their days); before the epoch it counts back', () => {
     expect(NAMES_EPOCH).toBe('2026-10-22')
     expect(nameDayIndex('2026-10-22')).toBe(0)
     expect(nameDayIndex('2026-10-23')).toBe(1)
     expect(nameDayIndex('2027-01-25')).toBe(95)
-    expect(nameDayIndex('2027-01-26')).toBe(0)
-    expect(nameDayIndex('2026-10-21')).toBe(95)
+    expect(nameDayIndex('2027-01-27')).toBe(97)
+    expect(nameDayIndex('2027-01-28')).toBe(0)
+    expect(nameDayIndex('2026-10-21')).toBe(97)
     expect(nameDayIndex('2025-01-01')).toBeGreaterThanOrEqual(0)
   })
-  it('96 days in a row show the 96 entries once each', () => {
+  it('98 days in a row show the 98 cards once each', () => {
     const start = Date.parse('2026-12-01T00:00:00Z')
-    const seen = new Set(Array.from({ length: 96 }, (_, k) => nameDayIndex(new Date(start + k * 86_400_000).toISOString().slice(0, 10))))
-    expect(seen.size).toBe(96)
+    const seen = new Set(Array.from({ length: 98 }, (_, k) => nameDayIndex(new Date(start + k * 86_400_000).toISOString().slice(0, 10))))
+    expect(seen.size).toBe(98)
   })
   it('validDay', () => {
     expect(validDay('2026-10-22')).toBe(true)
@@ -209,13 +211,15 @@ describe('the rotation', () => {
 })
 
 describe('data/names-daily.json', () => {
-  const entries = data.entries
+  // The reviewed file's 96 (add-on 0072-add157 §1 adds الحفي and المحسن after them: worker/test/names-99-157.test.ts).
+  const entries = data.entries.filter((e) => e.n <= 96)
   const APPENDIX = ['الهادي', 'المسعر', 'مالك الملك', 'ذو الجلال والإكرام', 'الحفي', 'المحسن']
   // Six until add-on 0071-add7 §2, which gives السيد and الوتر their HadeethEnc evidence (3389, 10416).
   const FOUR = ['الجواد', 'الحكم', 'المعطي', 'المنان']
 
   it('the 96 main entries, numbered 1–96 in the reviewed order; the appendix is not in the rotation', () => {
-    expect(data.count).toBe(96)
+    expect(data.count).toBe(99)
+    expect(data.cards).toBe(98)
     expect(entries.map((e) => e.n)).toEqual(Array.from({ length: 96 }, (_, k) => k + 1))
     expect(new Set(entries.map((e) => e.name)).size).toBe(96)
     for (const a of APPENDIX) expect(entries.map((e) => e.name)).not.toContain(a)
@@ -225,7 +229,7 @@ describe('data/names-daily.json', () => {
 
   it('ids only: no text of the Quran, a hadith or a tafsir beside the name and the readings', () => {
     for (const e of entries) {
-      expect(Object.keys(e).sort(), e.name).toEqual(['ayah', 'duas', 'hadith', 'meaningAyah', 'n', 'name', 'quranOnly', 'readings', 'tafsirOf'])
+      expect(Object.keys(e).sort(), e.name).toEqual(['ayah', 'duas', 'hadith', 'meaningAyah', 'n', 'name', 'names', 'num', 'quranOnly', 'readings', 'tafsirOf'])
       for (const id of [e.ayah, e.meaningAyah, e.tafsirOf]) if (id) expect(id).toMatch(/^quran:\d{1,3}:\d{1,3}$/)
       if (e.hadith) expect(e.hadith).toMatch(/^\d{1,7}$/)
       for (const d of e.duas) expect(d.kind === 'ayah' ? /^quran:\d{1,3}:\d{1,3}$/.test(d.id) : d.kind === 'hadith' && /^\d{1,7}$/.test(d.id), `${e.name} ${d.id}`).toBe(true)
@@ -342,7 +346,7 @@ describe('data/names-daily.json', () => {
 })
 
 describe('what the readings cite (add-on 0071-add5 §2)', () => {
-  const entries = data.entries
+  const entries = data.entries.filter((e) => e.n <= 96)
   const LINK = /\{\{([^{}|]+)\|([^{}|]+)\}\}/g
   const texts = (e: (typeof entries)[number]) => [e.readings.meaning, e.readings.easy, ...e.readings.deep]
   const links = entries.flatMap((e) => texts(e).flatMap((t) => [...t.matchAll(LINK)].map((m) => ({ n: e.n, name: e.name, t, at: m.index, words: m[1], id: m[2] }))))
@@ -477,7 +481,7 @@ describe('what the readings cite (add-on 0071-add5 §2)', () => {
 })
 
 describe('the scholars named in the readings (add-on 0071-add7 §3, CLAUDE.md §3 rule 14)', () => {
-  const entries = data.entries
+  const entries = data.entries.filter((e) => e.n <= 96)
   const SCHOLARS = ['ابن كثير', 'السعدي', 'الطبري', 'ابن جرير', 'ابن هبيرة', 'الخطابي', 'الأزهري', 'ابن منده', 'البيهقي', 'ابن القيم', 'ابن باز', 'ابن عثيمين', 'الألباني', 'ابن عباس', 'قتادة', 'مجاهد', 'عكرمة', 'ابن تيمية', 'القرطبي', 'البغوي']
   const RE = new RegExp(`(?<![\\p{L}\\p{M}])(?:و|ف|ل|ب|ك)?(${SCHOLARS.join('|')})(?![\\p{L}\\p{M}])`, 'gu')
   type Kept = { n: number; at: string; name: string; ref: string; url: string; ayah?: string; tafsir?: string; evidence: string; checked: string }

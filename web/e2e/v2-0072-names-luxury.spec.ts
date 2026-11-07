@@ -5,7 +5,7 @@ import { DATA, ENRICHED, PLACEHOLDER_MEANINGS, PLACEHOLDER_SALAF, shown } from '
 import { namesRoute } from './names-stub'
 
 // The luxury name card (add-on 0072-add11 §1): one design for the home («يومك») and the name's page.
-// - The header: the painting's sky and gold frame, the name in the shamsa, «اسم الله لليوم · <n> من 96 · <Hijri>».
+// - The header: the painting's sky and gold frame, the name in the shamsa, «اسم الله لليوم · <n> من 99 · <Hijri>».
 // - The sections in order, present-only: الدليل، معنى الاسم عند العلماء، من أقوال السلف في الاسم، أثره في قلبك، ادعُ الله
 //   به، تفسير الآية (folded). The two new sections come from the server (§2, another branch): here they are the
 //   placeholders of e2e/names-stub.ts (their words say so), and without them the sections are absent.
@@ -182,7 +182,7 @@ test.describe('the home: the card opens in place', () => {
     const card = await home(page, 'ar', { n: 2 })
     // The header: the name in the shamsa, the line under it.
     await expect(card.locator('h2.nc-name')).toHaveText('الحفيظ')
-    await expect(card.getByTestId('name-line')).toContainText('اسم الله لليوم، ٢ من ٩٦، ')
+    await expect(card.getByTestId('name-line')).toContainText('اسم الله لليوم، ٢ من ٩٩، ')
     await expect(card.getByTestId('name-line')).toContainText('هـ')
     await expect(card.locator('.nc-shamsa-art')).toHaveAttribute('alt', '')
     await expect(card).toHaveAttribute('aria-label', 'اسم الله لليوم: الحفيظ')
@@ -302,7 +302,7 @@ test.describe('the name’s page: the same card, open whole', () => {
     const card = await namePage(page, 'ar', { n: 2 })
     expect(await sections(card)).toEqual(ORDER_2)
     await expect(card.getByTestId('name-more')).toHaveCount(0)
-    await expect(card.getByTestId('name-line')).toContainText('اسم الله لليوم، ٢ من ٩٦، ')
+    await expect(card.getByTestId('name-line')).toContainText('اسم الله لليوم، ٢ من ٩٩، ')
     await card.getByTestId('name-book').click()
     await expect(page.getByTestId('name-sheet')).toBeVisible()
     await page.keyboard.press('Escape')
@@ -310,13 +310,13 @@ test.describe('the name’s page: the same card, open whole', () => {
     await expect(page).toHaveURL(/\/today\/name\/3(\?|$)/)
     const next = page.getByTestId('name-page').getByTestId('name-day')
     await expect(next).toHaveAttribute('data-n', '3')
-    await expect(next.getByTestId('name-line')).toHaveText('اسم من أسماء الله، ٣ من ٩٦')
+    await expect(next.getByTestId('name-line')).toHaveText('اسم من أسماء الله، ٣ من ٩٩')
   })
 
   test('en: the name in Arabic, the line in English, the meaning of the ayah, the quotes and the readings in Arabic under their lines', async ({ page }) => {
     const card = await namePage(page, 'en', { n: 2 })
     await expect(card.locator('.nc-name')).toHaveAttribute('lang', 'ar')
-    await expect(card.getByTestId('name-line')).toContainText('Allah’s Name for today, 2 of 96, ')
+    await expect(card.getByTestId('name-line')).toContainText('Allah’s Name for today, 2 of 99, ')
     await expect(card.locator('[data-sec="evidence"] .nc-h')).toHaveText('The evidence')
     await expect(card.locator('[data-sec="evidence"] .translation[lang="en"]')).not.toBeEmpty()
     await expect(card.locator('[data-sec="meaning"] .nc-note')).toHaveText('The text is in Arabic, as in its source')
