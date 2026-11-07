@@ -1,0 +1,3006 @@
+{
+ "about": "The app-wide link check (add-on 0072-add157 §2.4; scripts/links/check-links.mjs): each link the app shows, its HTTP status after redirects, the final URL when it moved, and for each quote attached to it (by the first 16 hex digits of the SHA-256 of its folded letters) whether the page holds it. Written by --live --write; read by worker/test/links-157.test.ts.",
+ "checked": "2026-11-07",
+ "held": {
+  "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal in relay/w1/0072-review-queue/disputed-157/links.md.",
+  "https://fonts.qurancomplex.gov.sa/ten-readings": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal.",
+  "https://policy.qurancomplex.gov.sa/": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal.",
+  "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf": "8 Nov 2026: the connection is refused from here (port 443), likely closed to addresses outside India; the licence of a geodata row on the sources page. Not replaced; for the coordinator to open by hand."
+ },
+ "links": {
+  "http://scripts.sil.org/OFL": {
+   "status": 200,
+   "ok": true,
+   "final": "https://openfontlicense.org/"
+  },
+  "https://api-docs.quran.foundation/docs/quickstart/migration/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://api-docs.quran.foundation/docs/tutorials/fonts/font-rendering/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://api-docs.quran.foundation/legal/developer-terms": {
+   "status": 200,
+   "ok": true,
+   "final": "https://api-docs.quran.foundation/legal/developer-terms/"
+  },
+  "https://apps.apple.com/app/id6822315551": {
+   "status": 200,
+   "ok": true,
+   "final": "https://apps.apple.com/us/app/i-muslim-quran-hadith/id6822315551"
+  },
+  "https://ar.assabile.com/abdelbasset-abdessamad/photos": {
+   "status": 200,
+   "ok": true
+  },
+  "https://archive.org/details/adhan.recordings.from.doha.qatar": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binbaz.org.sa/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binbaz.org.sa/fatwas/10166/%D8%B5%D9%81%D8%A9-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%EF%B7%BA-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "be3c5b2bb3b80734": true,
+    "d2cbf8a7340d5d53": true,
+    "c598b27789f67f26": true,
+    "d79757aeb50b076c": true,
+    "4e54506e86719880": true,
+    "32749232589b4d3f": true,
+    "5598f34f02311f37": true,
+    "b65f26e307e328c3": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/10693/الاوقات-التي-نهي-عن-الصلاة-فيها-والحكمة-من-ذلك": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/10693/%D8%A7%D9%84%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D9%86%D9%87%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%81%D9%8A%D9%87%D8%A7-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9-%D9%85%D9%86-%D8%B0%D9%84%D9%83",
+   "quotes": {
+    "0c708b10827a77e9": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/11314/%D8%AD%D9%83%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%85%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "e18161c0cb315a6e": true,
+    "885389d528538b88": true,
+    "12a08fe5f095d742": true,
+    "eeaef9bb67cd2deb": true,
+    "ccca2a07761a694c": true,
+    "79212ebcf742b3d0": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/11916/حكم-الامساكيات-التي-توزع-في-شهر-رمضان": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/11916/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D9%85%D8%B3%D8%A7%D9%83%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D9%88%D8%B2%D8%B9-%D9%81%D9%8A-%D8%B4%D9%87%D8%B1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+   "quotes": {
+    "764efcd440b22ade": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/12171/%D8%AD%D9%83%D9%85-%D8%AA%D8%B1%D9%83-%D8%A7%D9%84%D8%B3%D8%AC%D9%88%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D8%AD%D8%AF-%D8%A7%D9%84%D8%A7%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "fc91ff9938705433": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/12188/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D9%89%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%83-%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B4": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "69f76c35f8961a31": true,
+    "ed3d980217629f7b": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/12198/%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "dbfb4c7b6639fedf": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/12226/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D9%87%D8%B1-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%84%D9%84%D9%85%D9%86%D9%81%D8%B1%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "4b0bcede6b6d981b": true,
+    "e0a817f120f28b97": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/1224/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%82%D8%B6%D8%A7%D8%A1-%D9%85%D9%86-%D8%A7%D8%AF%D8%B1%D9%83-%D8%B1%D9%83%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "0ebf5e17294c0f51": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/12348/حكم-الصلاة-وقت-وقوف-الشمس": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/12348/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%88%D9%82%D8%AA-%D9%88%D9%82%D9%88%D9%81-%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+   "quotes": {
+    "d9bf532ffbcdb137": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/13135/%D8%AD%D9%83%D9%85-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%AC%D8%A8-%D8%A7%D9%88-%D8%B1%D9%83%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%85%D8%AF%D8%A7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "089f7680ac86ce16": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/13471/حكم-الاحتفال-بمولد-النبي-ﷺ-او-غيره": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/13471/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84-%D8%A8%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%EF%B7%BA-%D8%A7%D9%88-%D8%BA%D9%8A%D8%B1%D9%87",
+   "quotes": {
+    "0e0a085340e56081": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/13505/%D9%81%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D9%88%D8%B3%D9%86%D9%86%D9%87": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "1bcba8d3bd87c69d": true,
+    "56c1ce64903370b4": true,
+    "46f26814267237aa": true,
+    "26616f5ea7636aa4": true,
+    "68ecb8c4c630a5e2": true,
+    "8faefb11309348a9": true,
+    "3604b38eacbef75c": true,
+    "9ba5fccb6a02a231": true,
+    "d4decce780d0633d": true,
+    "a1dde0506e6d4cbb": true,
+    "1d9d829dd1c8e235": true,
+    "21f400e0dabe86d4": true,
+    "6c3ea9628ffe0ada": true,
+    "2dfa122bb9989646": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/13609/%D8%AD%D9%83%D9%85-%D8%BA%D8%B3%D9%84-%D8%A7%D9%84%D8%B1%D8%AC%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D9%83%D8%B9%D8%A8%D9%8A%D9%86-%D8%AB%D9%84%D8%A7%D8%AB%D8%A7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "666c8886fcc62f46": true,
+    "a58cc60d8831e720": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/14154/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%B4%D8%A7%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%A8%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "906b8ea94dfecd3b": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/1432/%D8%AF%D8%B1%D8%AC%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%AD%D9%85-%D8%A7%D9%84%D9%84%D9%87-%D8%B1%D8%AC%D9%84%D8%A7-%D8%B5%D9%84%D9%89-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B8%D9%87%D8%B1-%D8%A7%D8%B1%D8%A8%D8%B9%D8%A7": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binbaz.org.sa/fatwas/15824/حكم-الاحتفال-بليلة-النصف-من-شعبان": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/15824/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84-%D8%A8%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D9%85%D9%86-%D8%B4%D8%B9%D8%A8%D8%A7%D9%86",
+   "quotes": {
+    "4c8b7e3616b1e632": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/16837/%D8%AD%D9%83%D9%85-%D9%82%D9%88%D9%84-%D8%A7%D9%85%D9%8A%D9%86-%D8%A7%D8%AE%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "3fa91bdceacb96d4": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/17391/%D8%AD%D9%83%D9%85-%D8%B9%D8%AF%D9%85-%D8%AA%D8%AD%D8%B1%D9%8A%D9%83-%D8%A7%D9%84%D9%84%D8%B3%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B4%D9%81%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "073910dcbf032c0b": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/17622/%D8%AD%D9%83%D9%85-%D8%AC%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "49b06cfaf0fdf839": true,
+    "192e6a75d13b57fd": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/18827/%D8%B5%D9%81%D8%A9-%D8%A7%D9%84%D9%85%D8%B6%D9%85%D8%B6%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%86%D8%B4%D8%A7%D9%82": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "ef253f5725ed6975": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/19926/%D9%85%D8%A7-%D8%B5%D8%AD%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AB-%D9%84%D8%A7-%D9%88%D8%B6%D9%88%D8%A1-%D9%84%D9%85%D9%86-%D9%84%D9%85-%D9%8A%D8%B0%D9%83%D8%B1-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%84%D9%87": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a4c03f8deb909dbe": true,
+    "2693b24acbcf4df1": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/19967/%D8%B5%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "85977507f58443aa": true,
+    "4fa8ff1f989152f1": true,
+    "86c451bec1163fc3": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/20567/%D8%AD%D9%83%D9%85-%D8%AA%D8%A7%D8%AE%D9%8A%D8%B1-%D8%AA%D9%83%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "0c4a38dfeed75711": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/21090/%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%88%D8%A7%D8%AC%D8%A8%D8%A9-%D8%A7%D9%85-%D8%B3%D9%86%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "ff9bcfbda3b97fe9": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/23669/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D9%87%D9%8A%D9%89%D8%A9-%D8%A7%D9%84%D8%A7%D8%B5%D8%A7%D8%A8%D8%B9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%AC%D8%AF%D8%AA%D9%8A%D9%86": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "4d9e45a6be7a52cb": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/24108/%D8%AD%D9%83%D9%85-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D8%B3%D8%B1%D9%89-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "1b6181e14106a858": true,
+    "60bc39f3a0629c90": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/24500/%D8%AD%D9%83%D9%85-%D8%BA%D8%B3%D9%84-%D8%A7%D9%84%D8%A7%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%AB%D9%84%D8%A7%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "2b18296e044593c0": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/2465/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A8%D8%B3%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "ab19dcbf83748b1f": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/24720/%D8%AD%D9%83%D9%85-%D8%BA%D8%B3%D9%84-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "cb6c3e8842a0bbf2": true,
+    "429c26bb073a0311": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/24729/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%84%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "2cdec76b88ed77c5": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/24833/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%B0%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D8%B3%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D9%83%D9%84-%D8%B1%D9%83%D8%B9%D8%A9-%D8%A8%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "15164466fa355e70": true,
+    "66ce5cac89e62532": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/25335/%D8%AD%D9%83%D9%85-%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%86-%D8%AA%D8%B1%D9%83-%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%AC%D8%AF%D8%AA%D9%8A%D9%86-%D8%B9%D9%85%D8%AF%D8%A7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a46089243eb340b9": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/2536/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B8-%D8%A8%D8%A7%D9%84%D9%86%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "66c132d6ac200d20": true,
+    "0364e04640fe39da": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/25815/%D8%AD%D9%83%D9%85-%D9%88%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D8%B3%D8%AD-%D8%B8%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%A7%D8%B0%D9%86%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D8%BA%D9%8A%D9%86": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "2ab6e4587fa00a32": true,
+    "4d798e933c8ef031": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/2912/%D8%AD%D9%83%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%B3%D9%88%D8%B1%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "980631ea1aee44b4": true,
+    "56df2dcdc8410cbd": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/30931/%D9%85%D8%A7-%D8%AD%D9%83%D9%85-%D8%AA%D8%B1%D9%83-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%85%D8%AF%D8%A7-%D8%A7%D9%88-%D8%B3%D9%87%D9%88%D8%A7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "9f8813f5c173cc85": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/31513/%D9%85%D8%A7-%D8%AD%D9%83%D9%85-%D8%AA%D8%AE%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B5%D8%A7%D8%A8%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "7e6fef44892ee326": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/3711/%D9%85%D8%A7-%D8%AD%D9%83%D9%85-%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%86-%D9%84%D8%A7-%D9%8A%D8%AD%D8%B3%D9%86-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "7e1eb801feff79c4": true,
+    "627d0e3cd232e7dd": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4021/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D9%88%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "c92c0a286936f87b": true,
+    "99679e564b51b828": true,
+    "4f8ea7508cd9abd2": true,
+    "c9bc3f5f359a5571": true,
+    "baeaf9e4e96f886a": true,
+    "832fdf2152ff5156": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4023/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "601becdc21797bf8": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4031/%D9%87%D9%84-%D9%8A%D8%A8%D8%B7%D9%84-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D9%86%D8%B8%D8%B1-%D8%A7%D9%84%D9%89-%D9%85%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%AC%D9%88%D8%AF": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "353327bdcb67855c": true,
+    "dc3394d951000525": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4053/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D9%87%D8%B1-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%84%D9%85%D9%86-%D8%B5%D9%84%D9%89-%D9%85%D9%86%D9%81%D8%B1%D8%AF%D8%A7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "3f9b5fd2041de9da": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4110/%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%EF%B7%BA-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a317de472b47ff3d": true,
+    "ddb0f1193d44251c": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4145/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D8%AA%D8%AD%D8%B1%D9%8A%D9%83-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%A8%D8%A9-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "58b26cfdc210545a": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4189/%D8%AD%D9%83%D9%85-%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%86-%D8%B3%D9%84%D9%85-%D9%88%D9%84%D9%85-%D9%8A%D9%83%D9%85%D9%84-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "e243ab0bedbec806": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/4218/%D8%AD%D9%83%D9%85-%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%86-%D8%AA%D8%B1%D9%83-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%86%D8%A7%D8%B3%D9%8A%D8%A7-%D8%A7%D9%88-%D9%85%D8%AA%D8%B9%D9%85%D8%AF%D8%A7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "f81c7956d58f9517": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/6606/%D9%87%D9%84-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9-%D9%85%D8%B3%D8%AA%D8%AD%D8%A8%D8%A9-%D8%A7%D9%85-%D9%84%D8%A7%D8%B2%D9%85%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "810ba2ed4bbb5a62": true,
+    "b07568999286b24e": true,
+    "27dbb39217af8ca9": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/6797/%D8%AD%D9%83%D9%85-%D9%85%D9%86-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D8%B9%D9%86%D8%AF-%D8%AA%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%B1%D8%A7%D9%85-%D9%81%D9%82%D8%B7": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "23cec5d07d7e86ac": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/6987/%D8%AD%D9%83%D9%85-%D8%B6%D9%85-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B1%D9%81%D8%B9-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "2378d37a5240cc70": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/7862/%D8%AD%D9%83%D9%85-%D8%AC%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%A8%D9%88%D9%82-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "e72d1000999d2e3e": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a40b4fee6b0e24c0": true,
+    "7f6e9a70fb388534": true,
+    "900397e333c2ffa3": true,
+    "890a7bde2ba43bd5": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/8680/%D8%AD%D9%83%D9%85-%D9%85%D8%B3%D8%AD-%D8%A7%D9%84%D8%A7%D8%B0%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a48a838f4b54f991": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/8842/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "20ec316be7654fb0": true,
+    "37637e347df6fadf": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/9346/%D9%87%D9%84-%D8%AA%D8%AC%D8%B2%D9%89-%D8%B3%D8%AC%D8%AF%D8%AA%D8%A7-%D8%A7%D9%84%D8%B3%D9%87%D9%88-%D8%B9%D9%86-%D8%B1%D9%83%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "4c96f4d6615856d6": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/9609/%D8%AA%D8%AD%D8%B1%D9%8A%D9%83-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%A8%D8%A9-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "2725e5c82a3a44f5": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/9934/%D9%85%D9%88%D8%AC%D8%A8%D8%A7%D8%AA-%D8%B3%D8%AC%D9%88%D8%AF-%D8%A7%D9%84%D8%B3%D9%87%D9%88-%D9%88%D8%B5%D9%81%D8%AA%D9%87": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "666ef6dc0a217a3d": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D8%AD%D9%83%D9%85%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D9%81%D8%B8%D8%A9%20%D9%88%D8%A8%D8%B1%D9%83%D8%A7%D8%AA%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/a50daa95-6f0a-44c8-94b1-7a63eb28e3c0?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "bc21de219eddf511": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%85%D8%AA%D9%89%20%D9%8A%D8%AA%D9%85%20%D8%AA%D8%AD%D8%B1%D9%8A%D9%83%20%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%A8%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%D8%9F/5a0b1a01-657b-4bc7-9e81-3d24695c76f3?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "eb71955f47b8f854": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%86%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%B5%D9%89%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%20%D9%81%D9%85%D8%A7%20%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%AA%D9%87%20%D8%9F/3aaf682a-c78b-4754-b88b-506517abdebc?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "d8818894c6b91be1": true,
+    "4fcb514f281245f0": true,
+    "3a28b939376b0ebb": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%89%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/5fe981d2-f0fe-44c9-ad16-86da4f935352?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "981c5b607820da9e": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D9%83%D8%A8%D9%8A%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD/%D9%87%D9%84%20%D8%AA%D8%B4%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A8%D8%B3%D9%85%D9%84%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%B0%D8%A9%20%D9%81%D9%8A%20%D9%83%D9%84%20%D8%B1%D9%83%D8%B9%D8%A9%20%D8%9F/ddf46b24-0411-44a8-95ef-62e6fcb31df0?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "058fb28238f02950": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9%20%D9%88%D8%A7%D9%84%D8%B1%D9%81%D8%B9%20%D9%85%D9%86%D9%87/%D8%AD%D9%83%D9%85%20%D9%88%D8%B6%D8%B9%20%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D8%AF%D8%B1%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%B1%D9%81%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9/69fceb2d-4a60-4c08-9942-7b9b770768a5?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "ebb4f3ae15b400af": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9%20%D9%88%D8%A7%D9%84%D8%B1%D9%81%D8%B9%20%D9%85%D9%86%D9%87/%D8%B9%D8%AF%D8%A9%20%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D9%81%D9%8A%20%D9%82%D9%86%D9%88%D8%AA%20%D8%A7%D9%84%D9%81%D8%AC%D8%B1/02a6050c-0487-4a0a-95fe-0494cc8e9212?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a4795a19dcdb78be": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%AD%D9%83%D9%85%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%84%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%85%20%D8%AE%D9%84%D9%81%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85/489e4a6d-dacc-4d32-80a1-87e28881a219?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "c037f343596b799d": true,
+    "882b6ed39a54eb9a": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%88%D8%AC%D9%88%D8%A8%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%85%20%D9%84%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9/07a8a8e2-c77e-4c89-9ac4-40a2e3234b91?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "1313e42e9477f5b6": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%88%D8%B6%D8%B9%20%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D8%AF%D8%B1%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/40b8aac4-58c2-4cd5-b6d8-cfe4fd6fed5a?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "00c751639da91b20": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B3%D9%86%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%AD%D9%83%D9%85%20%D8%AC%D9%84%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9/f577dfa1-e33e-464f-b6cf-29e30c966389?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "c26251e9c49dee39": true,
+    "64627bd87b378990": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B3%D9%86%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/1dc0e317-3e52-46cf-86f4-87ab3e0390e9?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "c44b12ab903f49eb": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%81%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D9%88%D8%B5%D9%81%D8%AA%D9%87/%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1/8cfad87d-5735-45ba-bef3-3087821a576f?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "a1a83264d3bbeadd": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%81%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D9%88%D8%B5%D9%81%D8%AA%D9%87/%D9%87%D9%84%20%D9%8A%D8%AC%D8%A8%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%89%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%8A%D8%B3%D8%B1%D9%89%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D8%9F/3f58d37c-16c9-4be3-b28d-00edd384507a?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "5c8cbbc292849f87": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D8%B2/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D8%B2%20-%201/b68e6c55-7e7b-45b4-b2b2-c32f6e1f0884": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "735a863151fdabc0": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20-%2018/5ef7e1fd-387d-498a-8cd6-82f2e0426db9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "dbdd2307b8b2206f": true,
+    "7ae4a1619a0dd850": true
+   }
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%85%D8%A7%20%D9%8A%D8%B3%D9%86%20%D9%84%D9%87%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1/%D8%AD%D9%83%D9%85%20%D8%A7%D9%84%D8%AA%D8%B3%D9%85%D9%8A%D8%A9%20%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1/63306ae6-25e7-4679-b447-7791acf88ba5?CategoryTree=true": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "54671980169e7afa": true
+   }
+  },
+  "https://capacitorjs.com/docs/guides/storage": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net": {
+   "status": 200,
+   "ok": true,
+   "final": "https://cdn.mp3quran.net/"
+  },
+  "https://cdn.mp3quran.net/audio/abdulaziz-ahmad/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulaziz-turki/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulaziz-zahrani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulbari-muhammad/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulbari-thubaiti/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulhadi-kanakeri/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-buaijan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-khalaf/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-khayyat/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-matrood/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-mousa/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulmohsen-obaikan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrahman-majed/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/001.mp3": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r3/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulwadood-haneef/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulwali-arkani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/adel-rayyan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-amer/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-deeban/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-hawashi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-masarawi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-naina/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-nufais/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-saber/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-shaheen/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ahmad-tarabulsi/r2/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/akram-alaqmi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ali-jaber/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/anas-emadi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/bandar-baleela/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/dawood-hamza/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/fares-abbad/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/haitham-dukhain/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/hani-rifai/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/hassan-daghriri/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/hassan-saleh/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ibrahim-asiri/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ibrahim-dosari/r2/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/idrees-abkar/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/imad-hafez/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/issa-sanankoua/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/jamaan-osaimi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/khalid-jalil/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/khalid-mohammadi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/khalid-mohanna/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/khalid-qahtani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/khalifa-tunaiji/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/majed-zamil/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mansour-salimi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-abdulkareem/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-bukhait/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-burhaji/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-khalil/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-shah/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-shareef/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-tablawi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/nasser-qatami/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/neama-hassan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/peshawa-kurdi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/raad-kurdi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/sahl-yassin/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/salah-budair/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/salah-bukhatir/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/salah-hashim/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saleh-habdan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saleh-sahood/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saleh-shamrani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/sayed-hashemi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/shirzad-taher/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/tawfeeq-sayegh/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/wadee-yamani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/yasser-dosari/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/yousef-ahmad/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/zain-ahmad/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/zaki-daghistani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://collections.si.edu/search/detail/edanmdm:nmah_997137": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%88%D0%B0%D1%80%D0%B8_%D0%A0%D0%B0%D1%88%D0%B8%D0%B4.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A6_%D8%B4%D9%8A%D8%B1%D8%B2%D8%A7%D8%AF_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%B7%D8%A7%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D9%84%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A8%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A6_%D8%B5%D8%A7%D8%A8%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AD%D9%83%D9%85_%D8%A3%D9%8A%D9%85%D9%86_%D8%B0%D9%88_%D8%A7%D9%84%D8%BA%D9%86%D9%89.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1_%D9%84%D9%84%D8%B5%D9%84%D8%A7%D8%A9_%D8%A8%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85_%D8%A8%D8%A7%D9%85%D8%B1_%D8%A7%D9%84%D9%84%D9%87.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Abdul-Rahman_Al-Sudais_(Cropped,_2011).jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Ahmad_bin_Ali_Al-Ajmi.png": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Alhambra_(Page_207).jpeg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Delhi_Freitagsmoschee_-_Waschung_1.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:DrAhmedNeinaa.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Performing_Ablution_(Wudu)_During_Ramadan.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Sujud_Salah_Satu_Gerakan_Salat.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/Template:Copyrighted_free_use": {
+   "status": 200,
+   "ok": true
+  },
+  "https://corpus.quran.com": {
+   "status": 200,
+   "ok": true,
+   "final": "https://corpus.quran.com/"
+  },
+  "https://corpus.quran.com/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://corpus.quran.com/download/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://corpus.quran.com/license.jsp": {
+   "status": 200,
+   "ok": true
+  },
+  "https://creativecommons.org/licenses/by-sa/2.0/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://creativecommons.org/licenses/by-sa/3.0/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://creativecommons.org/licenses/by-sa/4.0/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://creativecommons.org/licenses/by/4.0/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://creativecommons.org/publicdomain/zero/1.0/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf": {
+   "status": 0,
+   "ok": false,
+   "error": "fetch failed"
+  },
+  "https://developers.cloudflare.com/workers-ai/platform/pricing/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://dorar.net/h/lz8Olioy": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://dorar.net/hadith/search?q=ووضع": {
+   "status": 403,
+   "ok": false,
+   "final": "https://dorar.net/hadith/search?q=%D9%88%D9%88%D8%B6%D8%B9",
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://dorar.net/hadith/sharh/146478": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": {
+   "status": 0,
+   "ok": false,
+   "error": "fetch failed"
+  },
+  "https://fonts.qurancomplex.gov.sa/ten-readings": {
+   "status": 0,
+   "ok": false,
+   "error": "fetch failed"
+  },
+  "https://github.com/IBM/plex": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/aleftypefoundry/bouazzi-maghribi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/aliftype/amiri": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/alkhammashtalal-sketch/i-muslim/blob/main/eval/official12.v1.jsonl": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/alkhammashtalal-sketch/i-muslim/blob/main/eval/reports/compare-general-2026-10-06-run1.md": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/alkhammashtalal-sketch/i-muslim/blob/main/eval/reports/compare-general-2026-10-06-run2.md": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/alkhammashtalal-sketch/i-muslim/blob/main/eval/reports/compare-general-2026-10-06-run3.md": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/alkhammashtalal-sketch/i-muslim/blob/main/eval/reports/compare-tool-chatgpt-2026-10-06.md": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/alkhammashtalal-sketch/i-muslim/blob/main/eval/reports/official12-2026-10-06-flash-off-levels.md": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/astronexus/HYG-Database": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/batoulapps/adhan-js": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/batoulapps/adhan-js/blob/develop/LICENSE": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/cosinekitty/astronomy": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/cosinekitty/astronomy/blob/master/LICENSE": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/google/fonts/tree/main/ofl/katibeh": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/google/fonts/tree/main/ofl/reemkufi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/google/fonts/tree/main/ofl/scheherazadenew": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/mrdoob/three.js": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/ofrohn/d3-celestial": {
+   "status": 200,
+   "ok": true
+  },
+  "https://github.com/ofrohn/d3-celestial/blob/master/LICENSE": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com": {
+   "status": 200,
+   "ok": true,
+   "final": "https://hadeethenc.com/ar/home"
+  },
+  "https://hadeethenc.com/": {
+   "status": 200,
+   "ok": true,
+   "final": "https://hadeethenc.com/ar/home"
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10046": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10104": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10108": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10110": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10121": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10407": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10416": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10571": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10635": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10883": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10901": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10902": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10906": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10908": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10909": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10915": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10916": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10922": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10925": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10927": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10928": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10931": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10941": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10945": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10947": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10951": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/11261": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3006": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3018": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3033": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3037": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3058": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3059": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3086": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3095": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3096": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3100": {
+   "status": 200,
+   "ok": true,
+   "final": "https://hadeethenc.com/ar/browse/hadith/10916"
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3103": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3104": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3105": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3150": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3177": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3185": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3230": {
+   "status": 200,
+   "ok": true,
+   "final": "https://hadeethenc.com/ar/browse/hadith/10925"
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3284": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3285": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3290": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3293": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3313": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3368": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3389": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3433": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3444": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3504": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3534": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3535": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3546": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3566": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3578": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3727": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3755": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4196": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4316": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4498": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4527": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4540": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4560": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4828": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5141": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5215": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5271": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5321": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5337": {
+   "status": 200,
+   "ok": true,
+   "final": "https://hadeethenc.com/ar/browse/hadith/3433"
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5377": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5378": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5382": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5391": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5431": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5471": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5473": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5541": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5542": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5797": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5844": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5879": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5882": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5884": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5932": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5937": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5976": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6003": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6015": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6018": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6034": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6050": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6076": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6102": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6167": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6177": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6183": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6185": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6206": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6209": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6213": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6217": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6255": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6270": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6272": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6274": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6335": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65010": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65060": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65081": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65082": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65092": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65098": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65100": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65104": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65260": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65287": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65349": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65435": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65440": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65441": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65442": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65446": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65459": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65463": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65511": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65519": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65523": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65525": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65527": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65528": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65532": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65533": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65692": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65725": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65731": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65732": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65772": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65874": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65911": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65912": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65913": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65916": {
+   "status": 200,
+   "ok": true,
+   "final": "https://hadeethenc.com/ar/browse/hadith/66116"
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65919": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65951": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65997": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65999": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/66001": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/66011": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/66058": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/66243": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/66257": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/66387": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8290": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8292": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8294": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8375": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8378": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8380": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8381": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8383": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8384": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8386": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8388": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8956": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10883": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10901": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10902": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10906": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10908": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10909": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10915": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10916": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10922": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10925": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10927": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10928": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10931": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10941": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10945": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10947": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10951": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3018": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3033": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3059": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3086": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3095": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3096": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3103": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3104": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3105": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3177": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3185": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3284": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3313": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3368": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3444": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3534": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3535": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3566": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3727": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4560": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5215": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5321": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5377": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5378": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5382": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5391": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5844": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/6050": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65081": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65082": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65098": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65100": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65104": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65463": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8375": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8378": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8380": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8381": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8383": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8384": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8386": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8388": {
+   "status": 200,
+   "ok": true
+  },
+  "https://mokhtasr.com": {
+   "status": 200,
+   "ok": true,
+   "final": "https://mokhtasr.com/ar"
+  },
+  "https://open-meteo.com/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://open-meteo.com/en/licence": {
+   "status": 200,
+   "ok": true
+  },
+  "https://openfontlicense.org/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://policy.qurancomplex.gov.sa/": {
+   "status": 0,
+   "ok": false,
+   "error": "fetch failed"
+  },
+  "https://polyhaven.com/hdris": {
+   "status": 200,
+   "ok": true
+  },
+  "https://polyhaven.com/license": {
+   "status": 200,
+   "ok": true
+  },
+  "https://qul.tarteel.ai/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://qul.tarteel.ai/faq": {
+   "status": 200,
+   "ok": true
+  },
+  "https://qul.tarteel.ai/resources/morphology/76": {
+   "status": 200,
+   "ok": true
+  },
+  "https://qul.tarteel.ai/resources/mushaf-layout/19": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.foundation": {
+   "status": 200,
+   "ok": true,
+   "final": "https://quran.foundation/"
+  },
+  "https://quran.ksu.edu.sa/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/ayat/?pg=patches": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya1.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya2.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya3.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya4.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya5.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya7.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura112-aya1.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura112-aya2.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura112-aya3.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura112-aya4.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura5-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya1.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya3.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya4.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya5.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya7.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya3.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya4.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/1.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/108.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/604.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/": {
+   "status": 200,
+   "ok": true,
+   "final": "https://quranenc.com/ar/home"
+  },
+  "https://quranenc.com/ar/home": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/ar/home/api": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/10495/1680#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10495/1680",
+   "quotes": {
+    "15fbd34b2d4fb8c2": true
+   }
+  },
+  "https://shamela.ws/book/10495/2316#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10495/2316",
+   "quotes": {
+    "da13ec66588f9c68": true
+   }
+  },
+  "https://shamela.ws/book/10495/2795#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10495/2795",
+   "quotes": {
+    "57aea73e03374304": true
+   }
+  },
+  "https://shamela.ws/book/10495/833#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10495/833",
+   "quotes": {
+    "9ed98ebf32b1c609": true
+   }
+  },
+  "https://shamela.ws/book/10495/998#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10495/998",
+   "quotes": {
+    "8876036330539f27": true
+   }
+  },
+  "https://shamela.ws/book/10649/1319#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10649/1319"
+  },
+  "https://shamela.ws/book/10906/3343#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10906/3343",
+   "quotes": {
+    "e35a9515180357c9": true
+   }
+  },
+  "https://shamela.ws/book/10906/3905#p16": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10906/3905",
+   "quotes": {
+    "18b08f5d35e7699d": true
+   }
+  },
+  "https://shamela.ws/book/10906/5526#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10906/5526",
+   "quotes": {
+    "89cd9012e34b4bba": true
+   }
+  },
+  "https://shamela.ws/book/10906/6007#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10906/6007",
+   "quotes": {
+    "77cb36f70b90cf25": true
+   }
+  },
+  "https://shamela.ws/book/10906/6278#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10906/6278",
+   "quotes": {
+    "069f181d8ab0aad7": true
+   }
+  },
+  "https://shamela.ws/book/10906/8134#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10906/8134",
+   "quotes": {
+    "fc737532931b2e01": true
+   }
+  },
+  "https://shamela.ws/book/11274/297#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11274/297",
+   "quotes": {
+    "0fcfe2ce3186ae74": true
+   }
+  },
+  "https://shamela.ws/book/11318": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/11363/206#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11363/206",
+   "quotes": {
+    "00b67ba1b2a55c43": true
+   }
+  },
+  "https://shamela.ws/book/11363/210#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11363/210",
+   "quotes": {
+    "2cca4e504b4256e9": true
+   }
+  },
+  "https://shamela.ws/book/11363/247#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11363/247",
+   "quotes": {
+    "b91fe9c8ebf3cb71": true
+   }
+  },
+  "https://shamela.ws/book/11363/334#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11363/334",
+   "quotes": {
+    "a3858978a284f73f": true
+   }
+  },
+  "https://shamela.ws/book/11363/75#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11363/75",
+   "quotes": {
+    "9082a450b67efc0b": true
+   }
+  },
+  "https://shamela.ws/book/12031/1095#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/12031/1095",
+   "quotes": {
+    "00390a6908dfa897": true
+   }
+  },
+  "https://shamela.ws/book/12031/1371#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/12031/1371",
+   "quotes": {
+    "a7ce39a0710785d1": true
+   }
+  },
+  "https://shamela.ws/book/12031/159#p10": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/12031/159",
+   "quotes": {
+    "a1e30b0c4904dcc2": true
+   }
+  },
+  "https://shamela.ws/book/12031/458#p17": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/12031/458",
+   "quotes": {
+    "9f75371c9efcfcdd": true
+   }
+  },
+  "https://shamela.ws/book/12031/885#p8": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/12031/885",
+   "quotes": {
+    "3a104480129f6f42": true
+   }
+  },
+  "https://shamela.ws/book/239": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/239/14#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/239/14"
+  },
+  "https://shamela.ws/book/251/133#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/251/133",
+   "quotes": {
+    "42633fe7ece2596e": true,
+    "6003a76cdb0921db": true
+   }
+  },
+  "https://shamela.ws/book/251/135#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/251/135",
+   "quotes": {
+    "77ff09831b1100d3": true
+   }
+  },
+  "https://shamela.ws/book/251/136#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/251/136",
+   "quotes": {
+    "cb8b486d195fa7b0": true
+   }
+  },
+  "https://shamela.ws/book/42/2115#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2115",
+   "quotes": {
+    "0cc9f705eca3ec42": true
+   }
+  },
+  "https://shamela.ws/book/42/2138#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2138",
+   "quotes": {
+    "560b1e4b5b54df05": true
+   }
+  },
+  "https://shamela.ws/book/42/2145#p11": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2145",
+   "quotes": {
+    "dd514803493bf675": true
+   }
+  },
+  "https://shamela.ws/book/42/2146#p13": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2146",
+   "quotes": {
+    "a1e2973dcb2403ba": true
+   }
+  },
+  "https://shamela.ws/book/42/2146#p16": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2146",
+   "quotes": {
+    "c7ac2a38e36078dd": true
+   }
+  },
+  "https://shamela.ws/book/42/2146#p9": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2146",
+   "quotes": {
+    "490e69b09b8aa9a4": true
+   }
+  },
+  "https://shamela.ws/book/42/2147#p12": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2147",
+   "quotes": {
+    "0c3a9028bc854360": true
+   }
+  },
+  "https://shamela.ws/book/42/2148#p14": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2148",
+   "quotes": {
+    "a08b02bb4d8f4db2": true
+   }
+  },
+  "https://shamela.ws/book/42/2149#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/42/2149",
+   "quotes": {
+    "5d86f656dc04ed2d": true
+   }
+  },
+  "https://shamela.ws/book/43/11089#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/43/11089",
+   "quotes": {
+    "2d2fa5f6f4d1fea0": true
+   }
+  },
+  "https://shamela.ws/book/7798/13106#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/13106",
+   "quotes": {
+    "ca71d6c71b64cdc7": true
+   }
+  },
+  "https://shamela.ws/book/7798/13639#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/13639",
+   "quotes": {
+    "ef43a8acf9555ca0": true
+   }
+  },
+  "https://shamela.ws/book/7798/15050#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/15050",
+   "quotes": {
+    "a69676d0b5e69d55": true,
+    "fdfa85f0eaa0bbd8": true
+   }
+  },
+  "https://shamela.ws/book/7798/15050#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/15050",
+   "quotes": {
+    "3079109442f1f8bd": true
+   }
+  },
+  "https://shamela.ws/book/7798/15219#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/15219",
+   "quotes": {
+    "add25b6ec476f193": true
+   }
+  },
+  "https://shamela.ws/book/7798/15219#p8": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/15219",
+   "quotes": {
+    "2bc559da706fce2d": true
+   }
+  },
+  "https://shamela.ws/book/7798/1653#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/1653",
+   "quotes": {
+    "622074e698d0037a": true
+   }
+  },
+  "https://shamela.ws/book/7798/301#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/301",
+   "quotes": {
+    "a0d8f9e9a66f913c": true
+   }
+  },
+  "https://shamela.ws/book/7798/8527#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/7798/8527",
+   "quotes": {
+    "e9c84bd825514a64": true
+   }
+  },
+  "https://shamela.ws/book/8370/1003#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8370/1003",
+   "quotes": {
+    "734aaa7c71a73fe9": true
+   }
+  },
+  "https://shamela.ws/book/8370/30#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8370/30",
+   "quotes": {
+    "dbce77b305732e81": true
+   }
+  },
+  "https://shamela.ws/book/8473/3604#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8473/3604",
+   "quotes": {
+    "2485c79c9e11744a": true
+   }
+  },
+  "https://shamela.ws/book/8473/4126#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8473/4126",
+   "quotes": {
+    "de07c37aa6b40c85": true
+   }
+  },
+  "https://shamela.ws/book/8473/4483#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8473/4483",
+   "quotes": {
+    "ebe18efe85a34697": true
+   }
+  },
+  "https://shamela.ws/book/8473/4573#p9": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8473/4573",
+   "quotes": {
+    "3970180d9b67e017": true
+   }
+  },
+  "https://shamela.ws/book/8473/523#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8473/523",
+   "quotes": {
+    "4fe1ffee2cd28579": true
+   }
+  },
+  "https://shamela.ws/book/8494/1656#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8494/1656",
+   "quotes": {
+    "8d86bf88f9584f1d": true
+   }
+  },
+  "https://shamela.ws/book/8494/1836#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8494/1836",
+   "quotes": {
+    "ba53014fb5dd3d75": true
+   }
+  },
+  "https://shamela.ws/book/8494/658#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8494/658",
+   "quotes": {
+    "ae39f8afb388cded": true
+   }
+  },
+  "https://shamela.ws/book/8494/750#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8494/750",
+   "quotes": {
+    "93cae96ac27ded8f": true
+   }
+  },
+  "https://shamela.ws/book/8494/850#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8494/850",
+   "quotes": {
+    "7b118f20eb73d442": true
+   }
+  },
+  "https://shamela.ws/book/8874": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/8874/18": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "ba8527603b8c18ba": true
+   }
+  },
+  "https://shamela.ws/book/8874/19": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/8874/20": {
+   "status": 200,
+   "ok": true
+  },
+  "https://shamela.ws/book/9270/158#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/9270/158",
+   "quotes": {
+    "5e16f71264a8f11a": true
+   }
+  },
+  "https://shamela.ws/book/9270/166#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/9270/166",
+   "quotes": {
+    "6e1de5bec548e4b9": true
+   }
+  },
+  "https://shamela.ws/book/95700/110#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/95700/110",
+   "quotes": {
+    "29cd550d6a27371b": true
+   }
+  },
+  "https://shamela.ws/book/95700/110#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/95700/110",
+   "quotes": {
+    "200410ba48f731b5": true
+   }
+  },
+  "https://shamela.ws/book/95700/122#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/95700/122",
+   "quotes": {
+    "bd84e336be7c81fc": true
+   }
+  },
+  "https://shamela.ws/page/terms": {
+   "status": 200,
+   "ok": true
+  },
+  "https://sunnah.com/abudawud:1047": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/abudawud:175": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/abudawud:734": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/abudawud:753": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/abudawud:990": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/bukhari:828": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/bulugh/2/158": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/ibnmajah:912": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/mishkat:912": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/muslim:580b": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/nasai:102": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/nasai:140": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/tirmidhi:240": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/tirmidhi:3391": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/tirmidhi:55": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://svs.gsfc.nasa.gov/4851": {
+   "status": 200,
+   "ok": true
+  },
+  "https://tarajm.com/people/10674": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.alifta.gov.sa": {
+   "status": 200,
+   "ok": true,
+   "final": "https://alifta.gov.sa/ar/home"
+  },
+  "https://www.clevelandart.org/art/1924.746.1.a": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.clevelandart.org/art/1924.746.1.b": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.flickr.com/photos/193847236@N06/52088123559/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.geonames.org/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.metmuseum.org/art/collection/search/451699": {
+   "status": 429,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://www.metmuseum.org/policies/image-resources": {
+   "status": 429,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://www.mp3quran.net": {
+   "status": 200,
+   "ok": true,
+   "final": "https://www.mp3quran.net/ar"
+  },
+  "https://www.mp3quran.net/": {
+   "status": 200,
+   "ok": true,
+   "final": "https://www.mp3quran.net/ar"
+  },
+  "https://www.mp3quran.net/eng/api": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.nasa.gov/nasa-brand-center/images-and-media/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.ncei.noaa.gov/products/world-magnetic-model": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.openstreetmap.org/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.openstreetmap.org/copyright": {
+   "status": 200,
+   "ok": true
+  },
+  "https://www.si.edu/openaccess": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  }
+ }
+}

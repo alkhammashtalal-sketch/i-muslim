@@ -20,6 +20,7 @@ import { photoBlock } from '../photos.js'
 import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
 import { buildSteps, isBinbaz, practiceBeats } from './prayers.js'
+import { viewsBlock, viewsFor } from '../views.js'
 // Add-on 0072-add13 §1 (each prayer, step by step): the lesson opens with «أي صلاة تريد أن تتعلم؟», a card for each
 // prayer of the definitions it is given (opts.prayers: prayers.js), with its rakahs, its recitation and today's time
 // from the prayer-times screen (opts.times). A chosen prayer's steps are the approved steps, every rakah written out
@@ -476,6 +477,8 @@ function rulingBlock(st) {
       h('p', { class: 'badge', text: t.disputedBadge }),
       h('p', { class: 'topic', text: khilaf.topic[state.lang] }),
       h('p', { class: 'fixed', text: t.disputedText }),
+      // the views as their scholars said them, with who said them and the links (add-on 0072-add157 §2, ../views.js)
+      viewsBlock(h, state.lang, viewsFor(khilaf.topic.ar), khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text)),
       // our data first, then sunnah.com and the Dorar link (add-on 0071-add10), then Ibn Baz's words
       ...khilaf.texts.filter((x) => x.src !== 'binbaz').map((x) => excerptBlock(x, 'how-item')),
       ...sunnah.map(evItem),
@@ -484,7 +487,7 @@ function rulingBlock(st) {
       h('p', {}, h('a', { class: 'btn referral', href: 'https://www.alifta.gov.sa', target: '_blank', rel: 'noopener', text: t.referralButton }))))
   }
   // Ibn Baz's words on a matter with no second view in our sources (add-on 0072-add17 ش4): titled so, not «فيها أكثر من قول»
-  for (const B of bbBoxes) kids.push(h('div', { class: 'bb-box', role: 'note' }, h('p', { class: 'badge', text: t.bbBadge }), h('p', { class: 'topic', text: B.topic[state.lang] }), ...B.texts.map((r) => rulingQuote(r))))
+  for (const B of bbBoxes) kids.push(h('div', { class: 'bb-box', role: 'note' }, h('p', { class: 'badge', text: t.bbBadge }), h('p', { class: 'topic', text: B.topic[state.lang] }), viewsBlock(h, state.lang, viewsFor(B.topic.ar), B.texts.map((r) => r.text)), ...B.texts.map((r) => rulingQuote(r))))
   return kids
 }
 // a row of prayer-evidence.md that our data does not have, in its step after our texts (add-on 0071-add10):

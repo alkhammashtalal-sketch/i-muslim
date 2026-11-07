@@ -52,7 +52,13 @@ export type NameHadithRef = { id: string; grade: string; attribution: string; ur
 /** What the server adds for the luxury card (add-on 0072-add11 §2–3), each only when it has it: `meaning` (with
  *  `meaningHadith` beside it, add-on 0072-add16 §4), `salaf`, and
  *  `heart` («أثره في قلبك», the reading rewritten, Arabic; a citation by number written as in the readings). */
-export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadithRef; salaf?: NameQuote[]; heart?: string }
+/** A view on a matter with more than one view (add-on 0072-add157 §2), as worker/src/names-day.ts sends it: `ruling` is
+ *  its scholar's own words (a slice of `quote`), `by` said it, `via` reports it; the fatwa's number (binbaz.org.sa) or
+ *  the lesson's series (binothaimeen.net), its title and link. Arabic in every interface, like the quotes. */
+export type NameView = { ruling: string; by: string; by_en: string; via?: string; via_en?: string; quote: string; site: string; number?: string; id?: string; title: string; series?: string; url: string }
+/** The card's matter of more than one view («الشافي»: the ruling on seeking treatment) and its views, in a fixed order. */
+export type NameKhilaf = { topic: { ar: string; en: string }; views: NameView[] }
+export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadithRef; salaf?: NameQuote[]; heart?: string; khilaf?: NameKhilaf }
 export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings } & NameEnriched
 
 /** The date in Riyadh (UTC+3, no daylight saving): the day the card turns, as the ayah and the hadith of the day. */

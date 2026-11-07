@@ -106,3 +106,35 @@
   overflow-wrap: anywhere;
   text-align: center;
 }
+/* «الأقوال ومن قالها» in a «فيها أكثر من قول» box (add-on 0072-add157 §2; ../views.js): each view's ruling in its
+   scholar's words, who said it, his words when the box does not already show them, and the page's link */
+:is(#lsn-prayer, #lsn-wudu) .views {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--card);
+}
+:is(#lsn-prayer, #lsn-wudu) .views-head {
+  margin: 0 0 6px;
+  font-weight: 700;
+  color: var(--text);
+}
+:is(#lsn-prayer, #lsn-wudu) .view {
+  margin: 0;
+  padding: 8px 0;
+}
+:is(#lsn-prayer, #lsn-wudu) .view + .view {
+  border-top: 1px solid var(--border);
+}
+:is(#lsn-prayer, #lsn-wudu) .view-line {
+  margin: 0 0 4px;
+  line-height: 1.9;
+}
+:is(#lsn-prayer, #lsn-wudu) .view-quote {
+  font-family: var(--font-ui);
+  margin: 0 0 4px;
+  line-height: 2;
+}
+:is(#lsn-prayer, #lsn-wudu) .view .src {
+  margin: 0;
+}

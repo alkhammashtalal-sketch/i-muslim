@@ -1,0 +1,587 @@
+{
+ "_about": "المسائل التي فيها أكثر من قول (الملحق 0072-add157 §2، كلمة طلال: «ينكتب إيش هو الصواب: مستحب أو كذا، وجنبه العالم أو المرجع مع روابطها الصحيحة الشغالة 100%»). لكل مسألة `key` (عنوان صندوق «فيها أكثر من قول» في الدرس بحروفه، أو name:<الاسم> لبطاقة الاسم) و`where` (المواضع)، و`views`: كل قول كما قاله صاحبه، `ruling` كلماته هو من نص `quote` بحروفها، و`by` قائله، و`via` إن نقله عالم عن غيره، ثم الموقع ورقم الفتوى (binbaz.org.sa) أو معرّف الدرس وسلسلته (binothaimeen.net) وعنوانها ورابطها. لا ترجيح من عندنا: الأقوال بترتيب ثابت (ابن باز ثم ابن عثيمين ثم من نقلا عنه)، ثم سطر الإحالة في الواجهة. كل نص مقابَل بنص صفحته (binbaz.org.sa من صفحته، وbinothaimeen.net من واجهة الموقع لمعرّف الدرس لأن صفحته تُرسم في المتصفح)، ويحفظه فحص الروابط (scripts/links/check-links.mjs ولقطته data/link-snapshot.json). الفتاوى الجديدة مسجّلة للمنسّق في relay/w1/0072-review-queue/disputed-157/named-fatwas.md.",
+ "checked": "2026-11-08",
+ "places": [
+  {
+   "key": "حكم التسمية في الوضوء",
+   "where": [
+    "lesson:wudu:tasmiya"
+   ],
+   "views": [
+    {
+     "ruling": "سنة",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "فالتسمية في أول الوضوء سنة",
+     "site": "binbaz.org.sa",
+     "number": "13505",
+     "title": "فروض الوضوء وسننه",
+     "url": "https://binbaz.org.sa/fatwas/13505/%D9%81%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D9%88%D8%B3%D9%86%D9%86%D9%87"
+    },
+    {
+     "ruling": "سنة وليست بواجبة",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "فالصواب أن البسملة في الوضوء سنة وليست بواجبة",
+     "site": "binothaimeen.net",
+     "id": "63306ae6-25e7-4679-b447-7791acf88ba5",
+     "title": "حكم التسمية قبل الوضوء",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [201]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%85%D8%A7%20%D9%8A%D8%B3%D9%86%20%D9%84%D9%87%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1/%D8%AD%D9%83%D9%85%20%D8%A7%D9%84%D8%AA%D8%B3%D9%85%D9%8A%D8%A9%20%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1/63306ae6-25e7-4679-b447-7791acf88ba5?CategoryTree=true"
+    },
+    {
+     "ruling": "وجوب التسمية مع الذكر",
+     "by": "بعض أهل العلم",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "والجمهور على أنها سنة، وذهب بعض أهل العلم إلى وجوب التسمية مع الذكر، وسقوطها مع الجهل والنسيان",
+     "site": "binbaz.org.sa",
+     "number": "13505",
+     "title": "فروض الوضوء وسننه",
+     "url": "https://binbaz.org.sa/fatwas/13505/%D9%81%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D9%88%D8%B3%D9%86%D9%86%D9%87"
+    }
+   ]
+  },
+  {
+   "key": "البدء باليمنى",
+   "where": [
+    "lesson:wudu:arms"
+   ],
+   "views": [
+    {
+     "ruling": "الصواب أنه لا يجوز",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "الصواب أنه لا يجوز، وفيه خلافٌ مشهور: الأكثر يرون أنه من باب الاستحباب",
+     "site": "binbaz.org.sa",
+     "number": "24108",
+     "title": "حكم تقديم اليُسرى على اليُمنى في الوضوء",
+     "url": "https://binbaz.org.sa/fatwas/24108/%D8%AD%D9%83%D9%85-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D8%B3%D8%B1%D9%89-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1"
+    },
+    {
+     "ruling": "فالبداءة باليمين أفضل",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "فالبداءة باليمين أفضل، ولكن لو بدأ بالشمال فإنه يكون مخالفاً للسنة ووضوءه صحيح؛ لأنه لم يدع شيئاً واجباً في الوضوء",
+     "site": "binothaimeen.net",
+     "id": "3f58d37c-16c9-4be3-b28d-00edd384507a",
+     "title": "هل يجب تقديم اليمنى على اليسرى في الوضوء ؟",
+     "series": "فتاوى نور على الدرب، الشريط رقم [125]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%81%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D9%88%D8%B5%D9%81%D8%AA%D9%87/%D9%87%D9%84%20%D9%8A%D8%AC%D8%A8%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%89%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%8A%D8%B3%D8%B1%D9%89%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D8%9F/3f58d37c-16c9-4be3-b28d-00edd384507a?CategoryTree=true"
+    },
+    {
+     "ruling": "من باب الاستحباب",
+     "by": "الأكثر من أهل العلم",
+     "by_en": "Most scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "الصواب أنه لا يجوز، وفيه خلافٌ مشهور: الأكثر يرون أنه من باب الاستحباب",
+     "site": "binbaz.org.sa",
+     "number": "24108",
+     "title": "حكم تقديم اليُسرى على اليُمنى في الوضوء",
+     "url": "https://binbaz.org.sa/fatwas/24108/%D8%AD%D9%83%D9%85-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D8%B3%D8%B1%D9%89-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1"
+    }
+   ]
+  },
+  {
+   "key": "ماء الأذنين",
+   "where": [
+    "lesson:wudu:ears"
+   ],
+   "views": [
+    {
+     "ruling": "السنة ألا يأخذ",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "السنة ألا يأخذ، السنة أن يكون الأذنان تابعتين للرأس، هذا هو الأفضل، فلا يحتاج إلى ماءٍ جديدٍ، المحفوظ أنه أخذ لرأسه ماءً جديدًا غير فضل يديه، وإن كان ابنُ عمر يأخذ للأذنين ماءً جديدًا، ولكن الأفضل عدم ذلك، إلا إذا يبست يداه، كان الماء قليلًا يبست يداه، يأخذ لأذنيه ماءً جديدًا لا بأس",
+     "site": "binbaz.org.sa",
+     "number": "25815",
+     "title": "حكم وكيفية مسح ظاهر الأذنين والصّدغين",
+     "url": "https://binbaz.org.sa/fatwas/25815/%D8%AD%D9%83%D9%85-%D9%88%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D8%B3%D8%AD-%D8%B8%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%A7%D8%B0%D9%86%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D8%BA%D9%8A%D9%86"
+    },
+    {
+     "ruling": "ولا تأخذ لهما ماءً جديداً إلا إذا يبست اليد",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "وتمسح الأذنين بما بقي من بلل اليدين بعد مسح الرأس، ولا تأخذ لهما ماءً جديداً إلا إذا يبست اليد، فخذ لهما ماء جديداً",
+     "site": "binothaimeen.net",
+     "id": "8cfad87d-5735-45ba-bef3-3087821a576f",
+     "title": "صفة الوضوء",
+     "series": "فتاوى نور على الدرب، الشريط رقم [66]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%81%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D9%88%D8%B5%D9%81%D8%AA%D9%87/%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1/8cfad87d-5735-45ba-bef3-3087821a576f?CategoryTree=true"
+    },
+    {
+     "ruling": "يأخذ للأذنين ماءً جديدًا",
+     "by": "ابن عمر رضي الله عنهما، من فعله",
+     "by_en": "Ibn Umar, by his practice",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "وإن كان ابنُ عمر يأخذ للأذنين ماءً جديدًا",
+     "site": "binbaz.org.sa",
+     "number": "25815",
+     "title": "حكم وكيفية مسح ظاهر الأذنين والصّدغين",
+     "url": "https://binbaz.org.sa/fatwas/25815/%D8%AD%D9%83%D9%85-%D9%88%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D8%B3%D8%AD-%D8%B8%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%A7%D8%B0%D9%86%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D8%BA%D9%8A%D9%86"
+    }
+   ]
+  },
+  {
+   "key": "وضع اليدين على الصدر",
+   "where": [
+    "lesson:prayer:istiftah"
+   ],
+   "views": [
+    {
+     "ruling": "السنة في وضع اليدين في الصلاة على الصدر",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "السنة في وضع اليدين في الصلاة على الصدر",
+     "site": "binbaz.org.sa",
+     "number": "12198",
+     "title": "السنة في وضع اليدين في الصلاة",
+     "url": "https://binbaz.org.sa/fatwas/12198/%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9"
+    },
+    {
+     "ruling": "الصواب: أنه يضعها على صدره",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "الصواب: أنه يضعها على صدره هذا أحسن ما قيل في ذلك",
+     "site": "binothaimeen.net",
+     "id": "40b8aac4-58c2-4cd5-b6d8-cfe4fd6fed5a",
+     "title": "الأفضل وضع اليدين على الصدر في الصلاة",
+     "series": "فتاوى نور على الدرب، الشريط رقم [370]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%88%D8%B6%D8%B9%20%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D8%AF%D8%B1%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/40b8aac4-58c2-4cd5-b6d8-cfe4fd6fed5a?CategoryTree=true"
+    },
+    {
+     "ruling": "تحت السرة",
+     "by": "المشهور من مذهب الحنابلة",
+     "by_en": "The well-known position of the Hanbali school",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "يعني يجعل اليد اليمني واليسرى تحت السرة. وهذه الصفة التي ذكرها المؤلف هي المشروعة على المشهور من المذهب",
+     "site": "binothaimeen.net",
+     "id": "5ef7e1fd-387d-498a-8cd6-82f2e0426db9",
+     "title": "كتاب الصلاة - 18",
+     "series": "زاد المستقنع، كتاب الصلاة",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20-%2018/5ef7e1fd-387d-498a-8cd6-82f2e0426db9"
+    },
+    {
+     "ruling": "فوق السرة ولكنها تحت الصدر",
+     "by": "الإمام أحمد، في نصٍّ له",
+     "by_en": "Imam Ahmad, in a stated text of his",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "ونص الإمام أحمد على ذلك أنه يضع اليدين فوق السرة ولكنها تحت الصدر",
+     "site": "binothaimeen.net",
+     "id": "5ef7e1fd-387d-498a-8cd6-82f2e0426db9",
+     "title": "كتاب الصلاة - 18",
+     "series": "زاد المستقنع، كتاب الصلاة",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20-%2018/5ef7e1fd-387d-498a-8cd6-82f2e0426db9"
+    }
+   ]
+  },
+  {
+   "key": "اليدان بعد الرفع من الركوع",
+   "where": [
+    "lesson:prayer:itidal"
+   ],
+   "views": [
+    {
+     "ruling": "الصواب أن يضعهما على صدره",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "وقال بعض أهل العلم يرسلهما، ولكن الصواب أن يضعهما على صدره",
+     "site": "binbaz.org.sa",
+     "number": "4021",
+     "title": "كيفية الوضوء والصلاة حتى التسليم",
+     "url": "https://binbaz.org.sa/fatwas/4021/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D9%88%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85"
+    },
+    {
+     "ruling": "يضع يده اليمنى على اليسرى فوق الصدر",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "والصحيح الذي دلت عليه السنة أن المصلي إذا رفع من الركوع فإنه يصنع بيده، كما صنع بهما قبل الركوع؛ أي يضع يده اليمنى على اليسرى فوق الصدر",
+     "site": "binothaimeen.net",
+     "id": "02a6050c-0487-4a0a-95fe-0494cc8e9212",
+     "title": "عدة أسئلة في قنوت الفجر",
+     "series": "فتاوى نور على الدرب، الشريط رقم [212]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9%20%D9%88%D8%A7%D9%84%D8%B1%D9%81%D8%B9%20%D9%85%D9%86%D9%87/%D8%B9%D8%AF%D8%A9%20%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D9%81%D9%8A%20%D9%82%D9%86%D9%88%D8%AA%20%D8%A7%D9%84%D9%81%D8%AC%D8%B1/02a6050c-0487-4a0a-95fe-0494cc8e9212?CategoryTree=true"
+    },
+    {
+     "ruling": "مخير",
+     "by": "الإمام أحمد، في رواية عنه",
+     "by_en": "Imam Ahmad, in a report from him",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "وعن الإمام أحمد رحمه الله أن الإنسان مخير في وضع اليدين بعد الركوع إن شاء أرسلهما وإن شاء وضع اليد اليمنى على اليسرى",
+     "site": "binothaimeen.net",
+     "id": "69fceb2d-4a60-4c08-9942-7b9b770768a5",
+     "title": "حكم وضع اليدين على الصدر بعد الرفع من الركوع",
+     "series": "فتاوى نور على الدرب، الشريط رقم [231]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9%20%D9%88%D8%A7%D9%84%D8%B1%D9%81%D8%B9%20%D9%85%D9%86%D9%87/%D8%AD%D9%83%D9%85%20%D9%88%D8%B6%D8%B9%20%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D8%AF%D8%B1%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%B1%D9%81%D8%B9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9/69fceb2d-4a60-4c08-9942-7b9b770768a5?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "لمن تُستحب جلسة الاستراحة",
+   "where": [
+    "lesson:prayer:istiraha"
+   ],
+   "views": [
+    {
+     "ruling": "مستحبة للجميع",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "وظاهر الحديث أنها مستحبة للجميع؛ لأن الراوي ذكرها من صفة صلاة النبي عليه الصلاة والسلام",
+     "site": "binbaz.org.sa",
+     "number": "6606",
+     "title": "هل جلسة الاستراحة مستحبة أم لازمة؟",
+     "url": "https://binbaz.org.sa/fatwas/6606/%D9%87%D9%84-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9-%D9%85%D8%B3%D8%AA%D8%AD%D8%A8%D8%A9-%D8%A7%D9%85-%D9%84%D8%A7%D8%B2%D9%85%D8%A9"
+    },
+    {
+     "ruling": "من كان يستطيع أن ينهض بدونها فهو الأفضل",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "والقول الثالث: الوسط، نقول: من كان يستطيع أن ينهض بدونها فهو الأفضل، ومن لا يستطيع إما لكبر أو ضعف أو مرض أو غير ذلك فليرح نفسه",
+     "site": "binothaimeen.net",
+     "id": "f577dfa1-e33e-464f-b6cf-29e30c966389",
+     "title": "حكم جلسة الاستراحة",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [165]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B3%D9%86%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%AD%D9%83%D9%85%20%D8%AC%D9%84%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9/f577dfa1-e33e-464f-b6cf-29e30c966389?CategoryTree=true"
+    },
+    {
+     "ruling": "ليست بسنة لا للقوي ولا للضعيف",
+     "by": "قولٌ لأهل العلم",
+     "by_en": "A view among scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "والقول الثاني: أنها ليست بسنة لا للقوي ولا للضعيف، وأن النبي صلى الله عليه وسلم إنما فعلها للراحة فقط",
+     "site": "binothaimeen.net",
+     "id": "f577dfa1-e33e-464f-b6cf-29e30c966389",
+     "title": "حكم جلسة الاستراحة",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [165]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B3%D9%86%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%AD%D9%83%D9%85%20%D8%AC%D9%84%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9/f577dfa1-e33e-464f-b6cf-29e30c966389?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "تحريك السبابة",
+   "where": [
+    "lesson:prayer:tashahhud",
+    "prayers:tashahhud"
+   ],
+   "views": [
+    {
+     "ruling": "عند الدعاء في التشهد الأخير",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "أما التحريك فيكون عند الدعاء في التشهد الأخير، عند الدعاء خاصة",
+     "site": "binbaz.org.sa",
+     "number": "9609",
+     "title": "تحريك السبابة أثناء التشهد",
+     "url": "https://binbaz.org.sa/fatwas/9609/%D8%AA%D8%AD%D8%B1%D9%8A%D9%83-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%A8%D8%A9-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF"
+    },
+    {
+     "ruling": "أن تحرك عند ذكر الدعاء فقط",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "وأما تحريكها فأقرب ما يكون عندي أن تحرك عند ذكر الدعاء فقط؛ كما جاء في الحديث يحركها يدعو بها، فإذا قلت: السلام عليك أيها النبي، فهذا دعاء تحركها",
+     "site": "binothaimeen.net",
+     "id": "5a0b1a01-657b-4bc7-9e81-3d24695c76f3",
+     "title": "متى يتم تحريك السبابة في الصلاة؟",
+     "series": "فتاوى نور على الدرب، الشريط رقم [302]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%85%D8%AA%D9%89%20%D9%8A%D8%AA%D9%85%20%D8%AA%D8%AD%D8%B1%D9%8A%D9%83%20%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%A8%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%D8%9F/5a0b1a01-657b-4bc7-9e81-3d24695c76f3?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "حكم الصلاة على النبي ﷺ في التشهد الأخير",
+   "where": [
+    "lesson:prayer:ibrahimiyya"
+   ],
+   "views": [
+    {
+     "ruling": "ينبغي الإتيان بها في التشهد الأخير",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "وتقدم أنه ينبغي الإتيان بها في التشهد الأخير، خروجًا من خلاف العلماء",
+     "site": "binbaz.org.sa",
+     "number": "8842",
+     "title": "حكم الصلاة على النبي في التشهد الأخير",
+     "url": "https://binbaz.org.sa/fatwas/8842/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1"
+    },
+    {
+     "ruling": "ركن لا تصح الصلاة إلا به",
+     "by": "المشهور من مذهب الإمام أحمد عند أصحابه",
+     "by_en": "The well-known position of Imam Ahmad’s school",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "والمشهور من مذهب الإمام أحمد رحمه الله عند أصحابه أن الصلاة علي النبي صلي الله علية وسلم ركن لا تصح الصلاة إلا به",
+     "site": "binothaimeen.net",
+     "id": "3aaf682a-c78b-4754-b88b-506517abdebc",
+     "title": "نسي الصلاة على النبي صىلى الله عليه وسلم في التشهد الأخير فما حكم صلاته ؟",
+     "series": "فتاوى نور على الدرب، الشريط رقم [313]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%86%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%B5%D9%89%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%20%D9%81%D9%85%D8%A7%20%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%AA%D9%87%20%D8%9F/3aaf682a-c78b-4754-b88b-506517abdebc?CategoryTree=true"
+    },
+    {
+     "ruling": "سنة",
+     "by": "من قال من أهل العلم",
+     "by_en": "Scholars who hold it",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "فمن قال: إنها سنة؛ قال: لا يلزمه شيء",
+     "site": "binothaimeen.net",
+     "id": "3aaf682a-c78b-4754-b88b-506517abdebc",
+     "title": "نسي الصلاة على النبي صىلى الله عليه وسلم في التشهد الأخير فما حكم صلاته ؟",
+     "series": "فتاوى نور على الدرب، الشريط رقم [313]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%86%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%B5%D9%89%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%20%D9%81%D9%85%D8%A7%20%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%AA%D9%87%20%D8%9F/3aaf682a-c78b-4754-b88b-506517abdebc?CategoryTree=true"
+    },
+    {
+     "ruling": "واجب",
+     "by": "من قال من أهل العلم",
+     "by_en": "Scholars who hold it",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "ومن قال: إنها واجب، قال: إن تعمد تركها بطلت صلاته، وإن نسيها جبرها بسجود السهو",
+     "site": "binothaimeen.net",
+     "id": "3aaf682a-c78b-4754-b88b-506517abdebc",
+     "title": "نسي الصلاة على النبي صىلى الله عليه وسلم في التشهد الأخير فما حكم صلاته ؟",
+     "series": "فتاوى نور على الدرب، الشريط رقم [313]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%86%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%B5%D9%89%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%20%D9%81%D9%85%D8%A7%20%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%AA%D9%87%20%D8%9F/3aaf682a-c78b-4754-b88b-506517abdebc?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "زيادة «وبركاته» في التسليم",
+   "where": [
+    "lesson:prayer:taslim"
+   ],
+   "views": [
+    {
+     "ruling": "الأولى والأحوط ألا يزيدها",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "ولكن الأولى والأحوط ألا يزيدها خروجًا من خلاف العلماء",
+     "site": "binbaz.org.sa",
+     "number": "19967",
+     "title": "صفة السلام من الصلاة",
+     "url": "https://binbaz.org.sa/fatwas/19967/%D8%B5%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9"
+    },
+    {
+     "ruling": "لا بأس بها أحياناً",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "لا بأس بها أحياناً",
+     "site": "binothaimeen.net",
+     "id": "a50daa95-6f0a-44c8-94b1-7a63eb28e3c0",
+     "title": "حكم زيادة لفظة وبركاته في التسليم من الصلاة",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [19]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D8%AD%D9%83%D9%85%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D9%81%D8%B8%D8%A9%20%D9%88%D8%A8%D8%B1%D9%83%D8%A7%D8%AA%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/a50daa95-6f0a-44c8-94b1-7a63eb28e3c0?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "موضع التورّك",
+   "where": [
+    "lesson:prayer:tawarruk",
+    "lesson:prayer:rakat",
+    "prayers:tawarruk"
+   ],
+   "views": [
+    {
+     "ruling": "والتورك يكون في التشهد الأخير من الرباعية والثلاثية",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "السنة فيها الافتراش كالتشهد الأول هذا هو الأفضل، والتورك يكون في التشهد الأخير من الرباعية والثلاثية في المغرب والعشاء والظهر والعصر",
+     "site": "binbaz.org.sa",
+     "number": "12188",
+     "title": "ما السنة في الصلاة الثنائية التورك أم الافتراش؟",
+     "url": "https://binbaz.org.sa/fatwas/12188/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D9%89%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%83-%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B4"
+    },
+    {
+     "ruling": "التورك يكون في التشهد الأخير في كل صلاة ذات تشهدين",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "التورك يكون في التشهد الأخير في كل صلاة ذات تشهدين، أي: الأخيرة من المغرب، والأخيرة من العشاء، والأخيرة من العصر، والأخيرة من الظهر، أما الصلاة الثنائية؛ كالفجر وكذلك الرواتب فإنه ليس فيها تورك",
+     "site": "binothaimeen.net",
+     "id": "1dc0e317-3e52-46cf-86f4-87ab3e0390e9",
+     "title": "محل التورك في الصلاة",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [71]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B3%D9%86%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/1dc0e317-3e52-46cf-86f4-87ab3e0390e9?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "التعوذ في الركعات بعد الأولى",
+   "where": [
+    "prayers:taawwudh"
+   ],
+   "views": [
+    {
+     "ruling": "السنة في الأولى فقط",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "في خلاف بين أهل العلم، السنة في الأولى فقط، أما الركعات الأخرى فيكفي، تكفي التسمية إن شاء الله، هذا هو الأرجح",
+     "site": "binbaz.org.sa",
+     "number": "24833",
+     "title": "حكم الاستعاذة والبسملة في كل ركعة بالصلاة",
+     "url": "https://binbaz.org.sa/fatwas/24833/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%B0%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D8%B3%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D9%83%D9%84-%D8%B1%D9%83%D8%B9%D8%A9-%D8%A8%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9"
+    },
+    {
+     "ruling": "تسن في أول ركعة وفي الركعات الباقية",
+     "by": "من قال من أهل العلم",
+     "by_en": "Scholars who hold it",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "أما الاستعاذة فمن العلماء من قال: إنها تسن في أول ركعة وفي الركعات الباقية، وقال بعض العلماء أنها لا تسن إلا في أول ركعة",
+     "site": "binothaimeen.net",
+     "id": "ddf46b24-0411-44a8-95ef-62e6fcb31df0",
+     "title": "هل تشرع البسملة والاستعاذة في كل ركعة ؟",
+     "series": "فتاوى نور على الدرب، الشريط رقم [328]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D9%83%D8%A8%D9%8A%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD/%D9%87%D9%84%20%D8%AA%D8%B4%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A8%D8%B3%D9%85%D9%84%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%B0%D8%A9%20%D9%81%D9%8A%20%D9%83%D9%84%20%D8%B1%D9%83%D8%B9%D8%A9%20%D8%9F/ddf46b24-0411-44a8-95ef-62e6fcb31df0?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "الصلاة على النبي ﷺ بعد التشهد الأول",
+   "where": [
+    "prayers:salat1"
+   ],
+   "views": [
+    {
+     "ruling": "يشرع أن يصلي فيه على النبي ﷺ فقط",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "أما التشهد الأول في الظهر والعصر والمغرب والعشاء فإن الصحيح فيه أنه يشرع أن يصلي فيه على النبي ﷺ فقط، أما الدعاء فيكون في التشهد الأخير",
+     "site": "binbaz.org.sa",
+     "number": "4110",
+     "title": "الصلاة على النبي ﷺ بعد التشهد الأول في الصلاة",
+     "url": "https://binbaz.org.sa/fatwas/4110/%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%EF%B7%BA-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9"
+    },
+    {
+     "ruling": "أنه لا يزيد",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "لكن القول الصحيح عندي: أنه لا يزيد، وأنه يقتصر على قوله: أشهد أن لا إله إلا الله وأشهد أن محمداً عبده ورسوله",
+     "site": "binothaimeen.net",
+     "id": "5fe981d2-f0fe-44c9-ad16-86da4f935352",
+     "title": "هل يصلى على النبي في التشهد الأولى",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [122]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%89%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/5fe981d2-f0fe-44c9-ad16-86da4f935352?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "قراءة المأموم الفاتحة",
+   "where": [
+    "prayers:fread"
+   ],
+   "views": [
+    {
+     "ruling": "الواجب قراءة الفاتحة مطلقًا",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "الواجب قراءة الفاتحة مطلقًا، سواء سكت الإمام، أم لم يسكت الإمام",
+     "site": "binbaz.org.sa",
+     "number": "11314",
+     "title": "حكم قراءة المأموم الفاتحة في الصلاة الجهرية والسرية",
+     "url": "https://binbaz.org.sa/fatwas/11314/%D8%AD%D9%83%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%85%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%A9"
+    },
+    {
+     "ruling": "تلزمه قراءة الفاتحة في الصلاة السرية والجهرية",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "الصحيح: أن المأموم تلزمه قراءة الفاتحة في الصلاة السرية والجهرية، وأنه يقرأ ولو كان الإمام يقرأ",
+     "site": "binothaimeen.net",
+     "id": "07a8a8e2-c77e-4c89-9ac4-40a2e3234b91",
+     "title": "وجوب قراءة المأموم للفاتحة في الصلاة الجهرية",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [96]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D9%88%D8%AC%D9%88%D8%A8%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%85%20%D9%84%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D9%8A%D8%A9/07a8a8e2-c77e-4c89-9ac4-40a2e3234b91?CategoryTree=true"
+    },
+    {
+     "ruling": "لا قراءة على المأموم مطلقاً",
+     "by": "من قال من أهل العلم",
+     "by_en": "Scholars who hold it",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "القول الأول: أنه لا قراءة على المأموم مطلقاًً، لا في السرية، ولا في الجهرية",
+     "site": "binothaimeen.net",
+     "id": "489e4a6d-dacc-4d32-80a1-87e28881a219",
+     "title": "حكم قراءة الفاتحة للمأموم خلف الإمام",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [130]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%AD%D9%83%D9%85%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%84%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%85%20%D8%AE%D9%84%D9%81%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85/489e4a6d-dacc-4d32-80a1-87e28881a219?CategoryTree=true"
+    },
+    {
+     "ruling": "إذا كانت الصلاة جهرية فقراءة الإمام قراءة لمن خلفه",
+     "by": "من قال من أهل العلم",
+     "by_en": "Scholars who hold it",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "القول الثالث: وسط بين القولين يقول: إذا كانت الصلاة جهرية فقراءة الإمام قراءة لمن خلفه",
+     "site": "binothaimeen.net",
+     "id": "489e4a6d-dacc-4d32-80a1-87e28881a219",
+     "title": "حكم قراءة الفاتحة للمأموم خلف الإمام",
+     "series": "لقاءات الباب المفتوح، لقاء الباب المفتوح [130]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/%D8%AD%D9%83%D9%85%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%84%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%85%20%D8%AE%D9%84%D9%81%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85/489e4a6d-dacc-4d32-80a1-87e28881a219?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "name:الشافي",
+   "where": [
+    "name:الشافي"
+   ],
+   "topic": {
+    "ar": "حكم التداوي",
+    "en": "Seeking medical treatment"
+   },
+   "views": [
+    {
+     "ruling": "الصواب في التداوي أنه مستحب ومشروع",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "الصواب في التداوي أنه مستحب ومشروع",
+     "site": "binbaz.org.sa",
+     "number": "8104",
+     "title": "حكم التداوي من الأمراض",
+     "url": "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6"
+    },
+    {
+     "ruling": "أن ما عُلم نفعه أو غلب على الظن مع احتمال الهلاك بعدمه، فهو واجب",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "وهذا القول أقرب الأقوال: أن ما عُلم نفعه أو غلب على الظن مع احتمال الهلاك بعدمه، فهو واجب. وأما ما غلب على الظن نفعه، ولكن ليس هناك هلاك محقق في تركه فهو أفضل. وما تساوى فيه الأمران فتركه أفضل",
+     "site": "binothaimeen.net",
+     "id": "b68e6c55-7e7b-45b4-b2b2-c32f6e1f0884",
+     "title": "كتاب الجنائز - 1",
+     "series": "زاد المستقنع، كتاب الجنائز",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D8%B2/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D8%B2%20-%201/b68e6c55-7e7b-45b4-b2b2-c32f6e1f0884"
+    },
+    {
+     "ruling": "مستوي الطرفين لا يستحب ولا يكره",
+     "by": "بعض أهل العلم",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "وذهب بعض أهل العلم إلى أنه مستوي الطرفين لا يستحب ولا يكره بل هو حلال",
+     "site": "binbaz.org.sa",
+     "number": "8104",
+     "title": "حكم التداوي من الأمراض",
+     "url": "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6"
+    },
+    {
+     "ruling": "تركه أفضل",
+     "by": "آخرون من أهل العلم",
+     "by_en": "Other scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "وذهب آخرون إلى أن تركه أفضل",
+     "site": "binbaz.org.sa",
+     "number": "8104",
+     "title": "حكم التداوي من الأمراض",
+     "url": "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6"
+    }
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 //   - the arms washed to and including the elbows, the sleeve rolled above the elbow first, with Jabir's hadith (8383)
 //     and al-Mughira's (65732) under them; the feet to and including the ankles; the head wiped once, front to back and
 //     back; the ears wiped, not washed, nothing poured into them, and the ears' water a matter of more than one view
-//     (the fixed sentence and the referral only: no fatwa outside the named ones of CLAUDE.md §2);
+//     (the fixed sentence, Ibn Baz 25815 and Ibn Uthaymeen with their links, add-on 0072-add157 §2, and the referral);
 //   - the companion: the sleeves rolled from the hands to the feet and down after, the hem lifted for the feet, the
 //     washing hand reaching over the elbow when still, one ear shape in both lessons;
 //   - each real photo: a WebP of its own size in web/public, a free licence, its row in data/sources.json and in
@@ -15,9 +15,12 @@ import { describe, expect, it } from 'vitest'
 import wudu from '../../web/src/lessons/wudu-data.json'
 import prayer from '../../web/src/lessons/prayer-data.json'
 import photos from '../../web/src/lessons/photos.json'
+import disputedData from '../../data/disputed-views.json'
 import { photoFor } from '../../web/src/lessons/photos.js'
 import { CYCLE, EAR_SHAPE, ELBOW_OVER, POSES } from '../../web/src/lessons/wudu/companion.js'
 import { EAR_SHAPE as PRAYER_EAR } from '../../web/src/lessons/prayer/companion.js'
+type DisputedView = { site: string; number?: string; id?: string; quote: string; by: string }
+const disputed = disputedData as unknown as { places: { key: string; views: DisputedView[] }[] }
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 type Step = (typeof wudu.steps)[number] & { hand?: string; khilaf?: { topic: { ar: string }; texts: { src?: string; id?: string }[] } }
@@ -81,10 +84,18 @@ describe('the wudu steps, as the hadith describe them (add-on 0072-add156 §3)',
     expect(s.do.en).toContain('a wiping, not a washing')
     expect(s.hand).toBe('ear')
     expect(s.khilaf!.topic.ar).toBe('ماء الأذنين')
-    // the box is the fixed sentence and the referral (lesson.js); Ibn Baz's 25815 is not a named fatwa of CLAUDE.md §2,
-    // so neither it nor any quote of it is in the data the app ships (the coordinator, 6 November)
+    // the box: the fixed sentence, the views and the referral (lesson.js). Ibn Baz's 25815 is back by Talal's rule of
+    // add-on 0072-add157 §2 («ينكتب إيش هو الصواب … وجنبه العالم أو المرجع مع روابطها»), quoted with its link from
+    // data/disputed-views.json (lessons/views.js), not from the lesson's generated data, whose box keeps no texts
     expect(s.khilaf!.texts).toEqual([])
-    expect(JSON.stringify(wudu)).not.toContain('25815')
+    const ears = disputed.places.find((p) => p.key === 'ماء الأذنين')!
+    expect(ears.views.map((v) => `${v.site}:${v.number ?? v.id}`)).toEqual([
+      'binbaz.org.sa:25815',
+      'binothaimeen.net:8cfad87d-5735-45ba-bef3-3087821a576f',
+      'binbaz.org.sa:25815',
+    ])
+    expect(ears.views[0].quote).toContain('يأخذ لأذنيه ماءً جديدًا لا بأس')
+    expect(ears.views[2].by).toContain('ابن عمر')
     // nowhere does a step pour water into the ears or wash them
     for (const st of steps) {
       for (const l of ['ar', 'en'] as const) expect(st.do[l], `${st.key} ${l}`).not.toMatch(/(تصب|يصب|صبّ|صب الماء)[^.]*أذن|غسل الأذن|pour[^.]*ear|wash(es|ing)? (the|your) ears/)

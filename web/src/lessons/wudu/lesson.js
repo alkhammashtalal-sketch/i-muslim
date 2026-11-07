@@ -19,6 +19,7 @@ import { createTexts } from '../texts.js'
 import { photoBlock } from '../photos.js'
 import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
+import { viewsBlock, viewsFor } from '../views.js'
 // The companion (add-on 0071-add6, Talal 22 October 15:10): the first design drawn in code (companion.js), with feet,
 // fingers, the tawarruk and the feet close-up added in its own style. The Quaternius and VRM characters are no longer
 // used by this page; they stay in compare/ for comparison only.
@@ -415,6 +416,8 @@ function rulingBlock(st) {
       h('p', { class: 'badge', text: t.disputedBadge }),
       h('p', { class: 'topic', text: st.khilaf.topic[state.lang] }),
       h('p', { class: 'fixed', text: t.disputedText }),
+      // the views as their scholars said them, with who said them and the links (add-on 0072-add157 §2, ../views.js)
+      viewsBlock(h, state.lang, viewsFor(st.khilaf.topic.ar), st.khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text)),
       // our data first, then sunnah.com and the Dorar link (add-on 0071-add10), then Ibn Baz's words
       ...st.khilaf.texts.filter((x) => x.src !== 'binbaz').map((x) => excerptBlock(x, 'how-item')),
       ...st.sunnah.filter((p) => p.place === 'khilaf').map(evItem),

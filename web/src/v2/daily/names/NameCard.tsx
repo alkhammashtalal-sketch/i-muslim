@@ -48,6 +48,7 @@ import type { ToolHadith } from '../api'
 import { cardPlan, contextRequired, contextText, heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteOrigin, quoteSite, quoteSource, riyadhNoon, shownCount, shownQuotes, type SectionKey } from './name-card-model'
 import { NAMES_PATH, namePath, type NameEnriched, type NameEntry, type NameQuote, type NameReadings, type NameRef } from './name-day-api'
 import { AyahMeaning, Readings, type Loaded } from './NameEntry'
+import { NameKhilafBox } from './NameKhilaf'
 import { bookNamesOf, NameSheet, useSuraNames, type Name } from './Names'
 import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
 import { NAME_CARD } from './strings-name-card'
@@ -667,6 +668,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
                 <Quote key={i} q={x.q} />
               ),
             )}
+            {/* A matter of more than one view on the name (add-on 0072-add157 §2), once the section shows all it has. */}
+            {data.khilaf && n('meaning') === meaningItems.length && <NameKhilafBox khilaf={data.khilaf} shown={meanings.map((q) => q.text)} />}
           </Section>
         )}
         {n('salaf') > 0 && (
