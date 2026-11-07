@@ -23,8 +23,9 @@ const NOT_SAHIHAYN_WORDING =
   /خلق أفعال العباد|الأدب المفرد|لفظ الترمذي|لفظ أبي داود|لفظ النسائي|لفظ أحمد|أحمد والدارمي|مختصرا والنسائي|مختصرًا والنسائي|رواه الخرائطي|يخالف ما في صحيح|ذكره بالمعنى/
 
 describe('the hadith of the day: the two Sahihs’ wording only (0072-add155 §4.1)', () => {
-  it('nine ids, each with its reason, and as many seqs in hadith-day.json, none of them a long one', () => {
-    expect(IDS).toHaveLength(9)
+  it('nine ids by their wording, seven by their moved or removed HadeethEnc page (0072-add157 §5.2), each with its reason, and as many seqs in hadith-day.json, none of them a long one', () => {
+    expect(IDS).toHaveLength(16)
+    expect(dayExclude.ids.filter((x) => 'moved_to' in x).map((x) => x.id)).toEqual(['3314', '3394', '5324', '5327', '5356', '11217', '66363'])
     expect(new Set(IDS).size).toBe(IDS.length)
     for (const x of dayExclude.ids) expect(x.why.length, x.id).toBeGreaterThan(10)
     expect(cfg.exclude_seq).toHaveLength(IDS.length)

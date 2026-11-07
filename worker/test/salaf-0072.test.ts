@@ -37,20 +37,28 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
       expect(c.vol_page, `${c.n}`).toMatch(/^(ج\d+ - )?ص\d+$/)
       // The topic short (§2: two words, and the review's own «التحذير من العُجب»), the text short (one to three
       // lines; §5 د).
-      expect(c.topic.split(/\s+/).length, `${c.n}`).toBeLessThanOrEqual(c.n === 19 ? 3 : 2)
+      expect(c.topic.split(/\s+/).length, `${c.n}`).toBeLessThanOrEqual(c.topic === 'التحذير من العُجب' ? 3 : 2)
       expect(c.text.length, `${c.n}`).toBeLessThanOrEqual(160)
-      // Without the edition's diacritics (§5 ج): only the app's own «المَلِك» (13) carries a vowel mark.
-      const marks = c.text.replace(/المَلِك/g, '').match(/[ً-ْ]/g)
+      // Without the edition's diacritics (§5 ج): only the app's own logged marks («المَلِك» 13, «يُعجَب» 36) carry a vowel.
+      const own = ((c as { app_diacritics?: { as: string }[] }).app_diacritics ?? []).map((d) => d.as)
+      const marks = own.reduce((t, w) => t.split(w).join(''), c.text).match(/[ً-ْ]/g)
       expect(marks, `${c.n}`).toBeNull()
     })
     // The topics and attributions the review set (§1, §2).
     const by = (n: number) => SALAF_CARDS.find((c) => c.n === n)!
-    for (const n of [1, 2, 3, 5, 19, 22]) expect(by(n).attribution, `${n}`).toBe('yurwa')
-    expect(SALAF_CARDS.filter((c) => c.attribution === 'yurwa')).toHaveLength(6)
+    // The six whose chains were not established («يُروى… ولا يثبت», 0072-add155 §4.2) were replaced by sayings with
+    // established chains on the same topic and day (0072-add157 §5.1): none is shown, each kept in `replaced`.
+    expect(SALAF_CARDS.filter((c) => c.attribution === 'yurwa')).toHaveLength(0)
+    const replaced = (data as unknown as { replaced: { n: number; day: number; topic: string; replaced_by: number }[] }).replaced
+    expect(replaced.map((r) => r.n).sort((a, b) => a - b)).toEqual([1, 2, 3, 5, 19, 22])
+    for (const r of replaced) {
+      const c = by(r.replaced_by)
+      expect([c.day, c.topic], `${r.n}`).toEqual([r.day, r.topic])
+    }
     expect(by(10).topic).toBe('حفظ اللسان')
     expect(by(17).topic).toBe('معرفة الله')
     expect(by(18).topic).toBe('العمل بالعلم')
-    expect(by(19).topic).toBe('التحذير من العُجب')
+    expect(by(36).topic).toBe('التحذير من العُجب')
     expect(by(30).topic).toBe('العمل بالعلم')
     expect(by(25).sayer).toBe('مطرف بن عبد الله')
     expect(by(13).text).toBe('ما دمت في صلاة فأنت تقرع باب المَلِك ومن يقرع باب المَلِك يفتح له')
@@ -82,7 +90,8 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
   it('no raw page and no edition text in the repository: only the shown text, no `text` with diacritics', () => {
     const raw = fs.readFileSync(path.join(ROOT, 'data/salaf-daily.json'), 'utf8')
     expect(raw).not.toMatch(/<html|<div|page_file|live_file|chapter_on_page/)
-    expect(raw.length).toBeLessThan(40_000)
+    // the new cards' chain proofs (narrators' grades quoted from «تقريب التهذيب») make it longer, still no page
+    expect(raw.length).toBeLessThan(120_000)
   })
 
   it('every shown text is samples.json\'s display_text, letter for letter (when the relay file is present)', (ctx) => {
@@ -93,7 +102,10 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
     }
     expect(s.rotation.epoch).toBe(data.epoch)
     expect(s.samples).toHaveLength(SALAF_CARDS.length)
+    const replaced = new Set((data as unknown as { replaced: { n: number }[] }).replaced.map((r) => r.n))
     for (const x of s.samples) {
+      // the six replaced by 0072-add157 §5.1 are in `replaced`, no longer in the cards
+      if (replaced.has(x.n)) continue
       const c = SALAF_CARDS.find((y) => y.n === x.n)!
       expect(c, `${x.n}`).toBeTruthy()
       expect(c.text, `${x.n}`).toBe(x.display_text)
@@ -107,7 +119,7 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
 describe('«من أقوال السلف»: the rotation (§5 ب)', () => {
   it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 27th day wraps to the first', () => {
     expect(salafIndex(noon(0))).toBe(0)
-    expect(salafOfDay(noon(0))!.n).toBe(1)
+    expect(salafOfDay(noon(0))!.n).toBe(32)
     for (let d = 0; d < 26; d++) expect(salafIndex(noon(d))).toBe(d)
     expect(salafIndex(noon(26))).toBe(0)
     expect(salafIndex(noon(27))).toBe(1)
@@ -151,12 +163,14 @@ describe('«من أقوال السلف»: the card', () => {
 
   it('«قال فلان» or «يُروى عن فلان», «الكتاب» with its volume and page, and the link opening outside', () => {
     const by = (n: number) => SALAF_CARDS.find((c) => c.n === n)!
-    expect(salafAttribution(by(1))).toBe('يُروى عن عمر بن الخطاب، ولا يثبت')
+    expect(salafAttribution({ ...by(32), attribution: 'yurwa', sayer: 'عمر بن الخطاب' })).toBe('يُروى عن عمر بن الخطاب، ولا يثبت')
+    expect(salafAttribution(by(32))).toBe('قال عوف بن مالك')
     expect(salafAttribution(by(8))).toBe('قال طلق بن حبيب')
     expect(salafVolPage(by(8))).toBe('ج3، ص65')
-    expect(salafVolPage(by(1))).toBe('ص99')
+    expect(salafVolPage(by(32))).toBe('ص165')
     // The book with its author (add-on 0072-add7 §3.4), then the volume and page.
-    expect(salafSource(by(1))).toBe('«الزهد» للإمام أحمد بن حنبل، ص99')
+    expect(salafSource(by(32))).toBe('«الزهد» للإمام أحمد بن حنبل، ص165')
+    expect(salafSource(by(35))).toBe('«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص301')
     expect(salafSource(by(8))).toBe('«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص65')
     expect(salafSource(by(13))).toBe('«صفة الصفوة» لابن الجوزي، ج1، ص156')
     expect(salafSource(by(23))).toBe('«سير أعلام النبلاء» للذهبي، ج10، ص29')

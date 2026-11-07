@@ -1,0 +1,381 @@
+{
+ "_about": "add-on 0072-add157 §5.2–§5.3: each daily card checked by scripts/daily/daily-audit.mjs against data/daily-links.json: source (book), ref (page or number), link (HTTP 200 and the page holds the text), grade (or the state of the chain), explain (a simple explanation quoted from a scholar in our sources), translation (human: QuranEnc/KSU for ayat, HadeethEnc for hadiths, in every built language). `gaps` lists each item that misses something; worker/test/daily-cards-0072-add157.test.ts keeps every link passing and lets no gap grow.",
+ "built_langs": [
+  "ar",
+  "en",
+  "ur",
+  "id",
+  "ms",
+  "tr",
+  "fr",
+  "es",
+  "bn",
+  "hi",
+  "fa",
+  "zh",
+  "sw",
+  "ha",
+  "de",
+  "ps",
+  "uz",
+  "bs",
+  "so",
+  "am",
+  "yo",
+  "tl",
+  "ta",
+  "ml",
+  "ku",
+  "th",
+  "vi",
+  "ja",
+  "pt",
+  "az"
+ ],
+ "kinds": {
+  "ayah-of-day": {
+   "items": 67,
+   "complete": 67,
+   "missing": {
+    "source": 0,
+    "ref": 0,
+    "link": 0,
+    "grade": 0,
+    "explain": 0,
+    "translation": 0
+   },
+   "gaps": []
+  },
+  "hadith-of-day": {
+   "items": 1056,
+   "complete": 1050,
+   "missing": {
+    "source": 0,
+    "ref": 6,
+    "link": 0,
+    "grade": 0,
+    "explain": 0,
+    "translation": 0
+   },
+   "gaps": [
+    {
+     "key": "5501",
+     "missing": [
+      "ref"
+     ]
+    },
+    {
+     "key": "65029",
+     "missing": [
+      "ref"
+     ]
+    },
+    {
+     "key": "65066",
+     "missing": [
+      "ref"
+     ]
+    },
+    {
+     "key": "65070",
+     "missing": [
+      "ref"
+     ]
+    },
+    {
+     "key": "65072",
+     "missing": [
+      "ref"
+     ]
+    },
+    {
+     "key": "65078",
+     "missing": [
+      "ref"
+     ]
+    }
+   ],
+   "translation": {
+    "human": "HadeethEnc",
+    "arabic_only_by_lang": {
+     "ms": 969,
+     "sw": 660,
+     "de": 768,
+     "ps": 696,
+     "uz": 841,
+     "so": 865,
+     "am": 697,
+     "yo": 847,
+     "ta": 712,
+     "th": 684,
+     "vi": 556,
+     "ja": 904,
+     "az": 820,
+     "fr": 512,
+     "bn": 371,
+     "tl": 369,
+     "ku": 380,
+     "pt": 570,
+     "ml": 672,
+     "ha": 435,
+     "en": 302,
+     "ur": 327,
+     "id": 310,
+     "tr": 328,
+     "es": 370,
+     "hi": 307,
+     "fa": 319,
+     "zh": 321,
+     "bs": 303
+    }
+   }
+  },
+  "salaf": {
+   "items": 26,
+   "complete": 0,
+   "missing": {
+    "source": 0,
+    "ref": 0,
+    "link": 0,
+    "grade": 0,
+    "explain": 18,
+    "translation": 26
+   },
+   "gaps": [
+    {
+     "key": "32",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 5 narrators quoted from «تقريب التهذيب», 1 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "33",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: 6 narrators quoted from «تقريب التهذيب», 1 more proof pages; explanation: hadeethenc 3219; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "34",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 5 narrators quoted from «تقريب التهذيب», 2 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "35",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: 0 narrators quoted from «تقريب التهذيب», 1 more proof pages, the author’s grading; explanation: hadeethenc 4704; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "6",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "8",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "31",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; explanation: quote https://shamela.ws/book/10495/998#p2; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "10",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "11",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "12",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "13",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "14",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "15",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "17",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "18",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "36",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 5 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "20",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "21",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "24",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "37",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: 4 narrators quoted from «تقريب التهذيب», 0 more proof pages; explanation: quran quran:73:8; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "25",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; explanation: quote https://shamela.ws/book/11363/206#p6; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "23",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "28",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "26",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; explanation: quote https://shamela.ws/book/11363/210#p4; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "29",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; explanation: quote https://shamela.ws/book/11363/334#p3; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "30",
+     "missing": [
+      "translation"
+     ],
+     "note": "chain: «قال» by the review of 0072-add4 (named, no break on the page); no narrator proofs yet; explanation: quote https://shamela.ws/book/11363/75#p4; translation: Arabic card only (0072-add4 §5 أ)"
+    }
+   ]
+  },
+  "name": {
+   "items": 96,
+   "complete": 93,
+   "missing": {
+    "source": 3,
+    "ref": 0,
+    "link": 0,
+    "grade": 0,
+    "explain": 0,
+    "translation": 0
+   },
+   "gaps": [
+    {
+     "key": "83 الجواد",
+     "missing": [
+      "source"
+     ]
+    },
+    {
+     "key": "93 المعطي",
+     "missing": [
+      "source"
+     ]
+    },
+    {
+     "key": "94 المنان",
+     "missing": [
+      "source"
+     ]
+    }
+   ]
+  }
+ },
+ "checked_links_at": "2026-11-07T22:17:25.537Z"
+}

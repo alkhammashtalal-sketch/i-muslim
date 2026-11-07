@@ -1,5 +1,5 @@
 {
- "_about": "Add-on 0072-add155 §4.1 and CLAUDE.md rule 10 («بطاقة اليوم من المتفق عليه وما رواه البخاري أو مسلم فقط»): tier-1 «صحيح» hadiths whose shown wording is not that of the two Sahihs, or that carry a narration from another book, by HadeethEnc's own attribution line. They stay in HadeethEnc's pages and in search; they are never the hadith of the day. scripts/index/load-hadith.mjs writes their seqs to hadith-day.json (exclude_seq) and worker/src/hadith.ts skips them as it skips the long ones; worker/test/hadith-day-exclude-0072.test.ts checks every attribution of the day's pool again when data/processed is there.",
+ "_about": "Add-on 0072-add155 §4.1 and CLAUDE.md rule 10 («بطاقة اليوم من المتفق عليه وما رواه البخاري أو مسلم فقط»): tier-1 «صحيح» hadiths whose shown wording is not that of the two Sahihs, or that carry a narration from another book, by HadeethEnc's own attribution line. They stay in HadeethEnc's pages and in search; they are never the hadith of the day. scripts/index/load-hadith.mjs writes their seqs to hadith-day.json (exclude_seq) and worker/src/hadith.ts skips them as it skips the long ones; worker/test/hadith-day-exclude-0072.test.ts checks every attribution of the day's pool again when data/processed is there. Add-on 0072-add157 §5.2: also the hadiths whose HadeethEnc link no longer opens on our text (moved to a new id, or removed), found by scripts/daily/daily-links.mjs: out of the day until the next HadeethEnc refresh (`moved_to`).",
  "ids": [
   { "id": "8302", "why": "رواه البخاري في خلق أفعال العباد وابن أبي عاصم في السنة وابن منده في كتاب التوحيد: ليس في الصحيحين" },
   { "id": "10573", "why": "رواه البخاري في خلق أفعال العباد والطبراني: ليس في الصحيحين" },
@@ -9,6 +9,13 @@
   { "id": "6334", "why": "متفق عليه بمعناه، واللفظ المعروض لفظ الترمذي" },
   { "id": "6107", "why": "اللفظ المعروض لفظ البخاري في الأدب المفرد، ولفظ مسلم فيه اختلاف" },
   { "id": "8878", "why": "ذُكر بالمعنى، ولفظ مسلم غيره (ملحوظة الموسوعة)" },
-  { "id": "11207", "why": "رواه البخاري مختصرًا والنسائي: اللفظ المعروض أتم من لفظ البخاري" }
+  { "id": "11207", "why": "رواه البخاري مختصرًا والنسائي: اللفظ المعروض أتم من لفظ البخاري" },
+  { "id": "3314", "why": "نقلته الموسوعة إلى رقم جديد (الرابط يحيل إلى 65184)، وصفحته لا تحمل النص المخزن عندنا (v1.7.0): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": "65184" },
+  { "id": "3394", "why": "نقلته الموسوعة إلى رقم جديد (الرابط يحيل إلى 10887)، وصفحته لا تحمل النص المخزن عندنا (v1.7.0): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": "10887" },
+  { "id": "5324", "why": "نقلته الموسوعة إلى رقم جديد (الرابط يحيل إلى 10409)، وصفحته لا تحمل النص المخزن عندنا (v1.7.0): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": "10409" },
+  { "id": "5327", "why": "نقلته الموسوعة إلى رقم جديد (الرابط يحيل إلى 58257)، وصفحته لا تحمل النص المخزن عندنا (v1.7.0): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": "58257" },
+  { "id": "5356", "why": "نقلته الموسوعة إلى رقم جديد (الرابط يحيل إلى 58122)، وصفحته لا تحمل النص المخزن عندنا (v1.7.0): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": "58122" },
+  { "id": "11217", "why": "نقلته الموسوعة إلى رقم جديد (الرابط يحيل إلى 65137)، وصفحته لا تحمل النص المخزن عندنا (v1.7.0): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": "65137" },
+  { "id": "66363", "why": "حذفته الموسوعة: الرابط يحيل إلى 66103 وهو 404 (8 نوفمبر 2026): خارج حديث اليوم حتى تحديث بيانات الموسوعة (0072-add157 §5.2)", "moved_to": null }
  ]
 }
