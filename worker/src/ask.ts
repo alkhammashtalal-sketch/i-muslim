@@ -712,14 +712,18 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
       const f = await withFatwa(env, deps, refuse, q, lang, res)
       return out(f.res, { verdict: 'referral', fatwa: f.note })
     }
-    // Fix «all-evidence»: the passages the model chose (or those sent) and the hadiths the block kept, all of them, under
-    // the fixed sentence; nothing generated (add-on 0072-add157 §4.1).
-    if (v.disputed && fixes.has('all-evidence')) {
+    // Fix «all-evidence»: a matter of scholarly difference (the model's «disputed», or its level C, which is that: «a
+    // matter of scholarly difference or ijtihad») shows its texts — the passages the model chose and the hadiths the
+    // block kept, all of them — under the fixed sentence; nothing generated (add-on 0072-add157 §4.1: «الجواب بكل
+    // الأدلة المعتبرة في المسألة بمراجعها، والخلاف صريحًا»). A disputed one with none chosen shows those sent, as before;
+    // a level C with no text, and a personal case (D), stay referred.
+    if ((v.disputed || v.level === 'C') && fixes.has('all-evidence')) {
       const used = (result.raw as { used_passages?: unknown } | null)?.used_passages
       const chosen = Array.isArray(used) ? [...new Set(used.map(String).filter((i) => sent.includes(i)))] : []
-      const ids = [...(chosen.length ? chosen : sent).slice(0, 5), ...kept.filter((i) => !chosen.includes(i))]
-      const d = await disputedReply(env, lang, ids, [], ml, v2)
-      if (d) return out(d, { verdict: 'referral', reason: 'disputed' })
+      const first = chosen.length ? chosen : v.disputed ? sent : []
+      const ids = [...first.slice(0, 5), ...kept.filter((i) => !first.includes(i))]
+      const d = ids.length ? await disputedReply(env, lang, ids, [], ml, v2) : null
+      if (d) return out(d, { verdict: 'referral', reason: v.disputed ? 'disputed' : 'level-c' })
     }
     return out(v.disputed ? await disputedReferral(env, lang, sent, ml) : referral(lang, v.level), { verdict: 'referral' })
   }

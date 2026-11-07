@@ -269,6 +269,19 @@ describe('fix «all-evidence»: a disputed matter with all its texts, nothing ge
   })
 })
 
+describe('fix «all-evidence» on a level C the model gives', () => {
+  it('its chosen texts and the block’s hadiths under the sentence; with no text, the referral as before', async () => {
+    const reply = { level: 'C', answerable: true, disputed: false, answer_lang: 'ar', used_passages: [] }
+    const r = (await post({ q: 'سؤال عن صوم يوم بعينه', lang: 'ar', v: 2 }, env, deps(reply, [], ['quran:4:101'], ['hadith:3449']))) as AnswerResponse
+    expect(r.type).toBe('answer')
+    expect(r.disputed).toBe(true)
+    expect(r.quotes.map((q) => q.id)).toEqual(['hadith:3449'])
+    const none = (await post({ q: 'سؤال آخر عن صوم يوم بعينه', lang: 'ar', v: 2 }, env, deps(reply, [], ['quran:4:101'], []))) as ReferralResponse
+    expect(none.type).toBe('referral')
+    expect(none.disputed).toBeFalsy()
+  })
+})
+
 describe('fix «followup» on the answer path', () => {
   const reply = { level: 'B', answerable: true, disputed: false, answer_lang: 'ar', used_passages: ['quran:4:101'] }
   it('a follow-up names the next topic with its earlier question', async () => {
