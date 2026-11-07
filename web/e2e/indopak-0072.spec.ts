@@ -5,13 +5,14 @@ import { expect, test, type Page } from '@playwright/test'
 // The Indo-Pak mushaf (add-on 0072-add147 §4): the King Fahd Complex's «حفص نستعليق» on QUL's 15-line pages, an
 // optional package in «المصاحف» under «الرسم الهندي/الباكستاني — رواية حفص عن عاصم». Its two files are the app's own
 // (web/public/mushaf/indopak, built by scripts/ingest/indopak-build.mjs, outside git), served here by vite:
-// The card is in the build only with VITE_INDOPAK=1 (add-on 0072-add149 §1, src/quran/mushaf/indopak-flag.ts):
-//   VITE_INDOPAK=1 VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5241 --strictPort
-//   VITE_INDOPAK=1 BASE_URL=http://localhost:5241 npx playwright test e2e/indopak-0072.spec.ts --project mobile
+// The card is in the build unless VITE_INDOPAK=0 (add-on 0072-add149 §1, src/quran/mushaf/indopak-flag.ts); run vite
+// and this spec with the same setting:
+//   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5241 --strictPort
+//   BASE_URL=http://localhost:5241 npx playwright test e2e/indopak-0072.spec.ts --project mobile
 //   (SHOTS=<folder> for the pictures)
 const PUB = path.resolve(import.meta.dirname, '../public')
 test.skip(!fs.existsSync(path.join(PUB, 'mushaf/indopak/pages.json')), 'needs web/public/mushaf/indopak (node scripts/ingest/indopak-build.mjs)')
-test.skip(process.env.VITE_INDOPAK !== '1', 'the card is in the build only with VITE_INDOPAK=1 (add149 §1): run vite and this spec with it')
+test.skip(process.env.VITE_INDOPAK === '0', 'the card is not in a build with VITE_INDOPAK=0 (add149 §1)')
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS
 const shot = async (page: Page, name: string) => {

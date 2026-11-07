@@ -14,7 +14,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { memoryStore } from '../../web/src/quran/mushaf/blob-store'
-import { createIndopak, deleteIndopak, indexOf, IP_PAGES, ipNumbersDrawn, parseIpData, type IpData } from '../../web/src/quran/mushaf/indopak'
+import { createIndopak, deleteIndopak, indexOf, IP_PAGES, ipNumbersDrawn, parseIpData, SPLIT_AYAT, type IpData } from '../../web/src/quran/mushaf/indopak'
 import { IP_STRINGS } from '../../web/src/quran/mushaf/indopak-strings'
 import { fitIpPage } from '../../web/src/quran/mushaf/IndopakPage'
 import { getMushafPrefs, savedEdition, setEdition } from '../../web/src/quran/mushaf/editions'
@@ -23,7 +23,7 @@ import manifest from '../../web/src/quran/mushaf/indopak-manifest.json'
 // @ts-expect-error a build script, plain JavaScript
 import * as lib from '../../scripts/ingest/indopak-lib.mjs'
 // @ts-expect-error a build script, plain JavaScript
-import { readComplex, layAll, DOC_SHA, FONT_SHA, ZIP_SHA } from '../../scripts/ingest/indopak-build.mjs'
+import { readComplex, layAll, applyLinePatches, applyTextPatches, LINE_PATCHES, PRINT, TEXT_PATCHES, DOC_SHA, FONT_SHA, ZIP_SHA } from '../../scripts/ingest/indopak-build.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -39,13 +39,17 @@ const HAFS = path.join(ROOT, 'web/public/uthmani/hafs.json')
 const BUILT = path.join(ROOT, 'web/public', manifest.data.path)
 const FONT = path.join(ROOT, 'web/public', manifest.font.path)
 
-const FP = JSON.parse(read('data/indopak-fingerprints.json')) as { zip: string; doc: string; tiers: Record<string, number>; differ: string[]; ayat: string[] }
+type Patch = { ayah: string; print: number; why: string; file: string; corrected: string }
+const FP = JSON.parse(read('data/indopak-fingerprints.json')) as { zip: string; doc: string; tiers: Record<string, number>; differ: string[]; ayat: string[]; patches: Patch[]; print: { sha256: string } }
 const SURA_AYAT = JSON.parse(read('web/src/v2/reading/quran-meta.json')).suraAyat as Record<string, number>
 
 // The 42 ayat of relay/w1/0072-review-queue/reader-qf/indopak-42.md (add127 §7: known Indo-Pak rasm, the same words,
-// accepted), by sura:ayah, as that table lists them.
+// accepted), by sura:ayah, as that table lists them; each matched to the Complex's print (add149 §1,
+// relay/w1/0072-review-queue/indopak-147/indopak-42-verified-ar.md): 39 as the print, and three whose split the print
+// does not have, corrected (TEXT_PATCHES), now the same words as Hafs.
+const CORRECTED_FROM_42 = ['6:111', '10:32', '11:6']
 const ACCEPTED_42 = {
-  split: ['4:78', '10:32', '23:44', '26:92', '6:111', '11:6'],
+  split: ['4:78', '23:44', '26:92'],
   seat: ['7:103', '10:75', '10:83', '11:97', '23:46', '28:32', '43:46', '3:144', '21:34', '6:34', '2:257', '6:128', '41:31', '10:15', '16:90', '20:130', '30:8', '30:16', '42:51', '24:11', '70:38', '74:52', '80:37', '28:30', '35:43', '20:76', '39:34', '46:4'],
   other: ['6:121', '33:6', '19:74', '20:71', '26:49', '55:54', '68:50', '72:16'],
 }
@@ -72,10 +76,11 @@ describe('the fingerprints of the 6,236 ayat (data/indopak-fingerprints.json)', 
     expect(FP.doc).toBe(DOC_SHA)
     expect(ZIP_SHA).toBe('56543ae78f1792b6b8911ba57dd70fb542a311ac0339b1f85563ff446d021442')
   })
-  it('the words against the Complex\'s Hafs: 4,192 the same, 2,002 alif and hamza spelling, and the 42 of add127 §7', () => {
-    expect(FP.tiers).toEqual({ same: 4192, alif: 2002, seat: 28, split: 6, other: 8 })
+  it('the words against the Complex\'s Hafs: 4,195 the same, 2,002 alif and hamza spelling, and 39 of the 42 of add127 §7 (three corrected)', () => {
+    expect(FP.tiers).toEqual({ same: 4195, alif: 2002, seat: 28, split: 3, other: 8 })
     const by = (t: string) => FP.differ.filter((x) => x.endsWith(` ${t}`)).map((x) => x.split(' ')[0])
-    expect(FP.differ.length).toBe(42)
+    expect(FP.differ.length).toBe(39)
+    for (const k of CORRECTED_FROM_42) expect(FP.differ.some((x) => x.startsWith(`${k} `))).toBe(false)
     expect(sorted(by('split'))).toEqual(sorted(ACCEPTED_42.split))
     expect(sorted(by('seat'))).toEqual(sorted(ACCEPTED_42.seat))
     expect(sorted(by('other'))).toEqual(sorted(ACCEPTED_42.other))
@@ -86,7 +91,9 @@ describe('the lines where QUL\'s data is not the file\'s text (data/indopak-layo
   it('are listed with what was done; on every line placed by count, the words are QUL\'s, place for place', () => {
     const { notes } = JSON.parse(read('data/indopak-layout-notes.json')) as { notes: { page: number; line: number; kind: string; samePlaces?: boolean }[] }
     expect(notes.length).toBeGreaterThan(0)
-    expect(notes.every((n) => ['split-word', 'qul-script', 'mark-order', 'crossed', 'qul-text'].includes(n.kind))).toBe(true)
+    expect(notes.every((n) => ['split-word', 'qul-script', 'mark-order', 'crossed', 'qul-text', 'print-line'].includes(n.kind))).toBe(true)
+    // The one line break taken from the Complex's print (add149 §1): al-Nisa 85, page 91, line 10.
+    expect(notes.filter((n) => n.kind === 'print-line')).toEqual([{ page: 91, line: 10, kind: 'print-line' }])
     expect(notes.filter((n) => n.kind === 'qul-script').every((n) => n.samePlaces === true)).toBe(true)
     // «لَوْمَا» (al-Hijr 7) is one word in the Complex's file, two in QUL's: it stays whole.
     expect(notes).toContainEqual(expect.objectContaining({ page: 262, line: 5, kind: 'split-word' }))
@@ -124,6 +131,32 @@ describe.skipIf(!SRC)('the Complex\'s file read again (data/sources, outside git
       matched++
     })
     expect(matched).toBe(6236)
+    // The file as it is: every ayah its fingerprint but the six corrected, which are their `file` fingerprints.
+    const fixed = new Map(FP.patches.map((p) => [p.ayah, p]))
+    let same = 0
+    c.fileAyat.forEach((a: { s: number; a: number; words: string[] }, i: number) => {
+      const k = `${a.s}:${a.a}`
+      const h = lib.ayahSha(a.words)
+      if (fixed.has(k)) expect(h).toBe(fixed.get(k)!.file)
+      else if (h === FP.ayat[i].split(' ')[2]) same++
+    })
+    expect(same).toBe(6236 - 6)
+  })
+  it('each correction from the print joins one word the file splits, its letters unchanged (add149 §1)', () => {
+    const c = readComplex(SRC!)
+    const at = (ayat: { s: number; a: number; words: string[] }[], k: string) => ayat.find((a) => `${a.s}:${a.a}` === k)!.words
+    for (const p of TEXT_PATCHES as { ayah: string; before: string; after: string }[]) {
+      const file = at(c.fileAyat, p.ayah)
+      const fixed = at(c.ayat, p.ayah)
+      // One word fewer; the letters and marks of the ayah the same, in the same order.
+      expect(fixed.length, p.ayah).toBe(file.length - 1)
+      expect(fixed.join(''), p.ayah).toBe(file.join(''))
+      expect(fixed, p.ayah).toContain(p.after)
+      const i = file.findIndex((w, j) => `${w}${file[j + 1]}` === p.after)
+      expect(i, p.ayah).toBeGreaterThanOrEqual(0)
+      expect(lib.ayahSha(file), p.ayah).toBe(FP.patches.find((x) => x.ayah === p.ayah)!.file)
+      expect(lib.ayahSha(fixed), p.ayah).toBe(FP.patches.find((x) => x.ayah === p.ayah)!.corrected)
+    }
   })
   it.skipIf(!fs.existsSync(HAFS))('the words against web/public/uthmani/hafs.json: the same tiers, the same 42', () => {
     const c = readComplex(SRC!)
@@ -316,6 +349,91 @@ describe('the card, the page and the index', () => {
   })
 })
 
+describe('the corrections from the Complex\'s print (add-on 0072-add149 §1)', () => {
+  const T = TEXT_PATCHES as { ayah: string; before: string; after: string; print: number }[]
+  it('the print is the Complex\'s «مصحف نستعليق» of 1440 AH, the copy read pinned by its SHA-256', () => {
+    expect(PRINT.sha256).toBe('97587a1dc756d8390258a95ae9e5a08a22e87e761405d5af02ccc92d75410a27')
+    expect(FP.print.sha256).toBe(PRINT.sha256)
+  })
+  it('six, each listed with its ayah and its print page; the fingerprints file lists the same six', () => {
+    expect(T.map((p) => p.ayah)).toEqual(['6:111', '8:41', '10:32', '11:6', '58:1', '79:33'])
+    expect(FP.patches.map((p) => p.ayah)).toEqual(T.map((p) => p.ayah))
+    expect(T.map((p) => p.print)).toEqual([143, 183, 213, 223, 543, 589])
+    for (const p of FP.patches) {
+      expect(p.file).toMatch(/^[0-9a-f]{64}$/)
+      expect(p.corrected).not.toBe(p.file)
+      expect(FP.ayat.find((x) => x.startsWith(`${p.ayah} `))!.split(' ')[2]).toBe(p.corrected)
+    }
+  })
+  it('each only removes whitespace inside one word: never a letter or a mark', () => {
+    for (const p of T) {
+      expect(p.before.replace(/\s/g, ''), p.ayah).toBe(p.after)
+      expect(p.after, p.ayah).not.toMatch(/\s/)
+      expect(p.before.match(/\s/g)?.length, p.ayah).toBe(1)
+    }
+  })
+  it('the 6:111 patch: «وَ» then the file\'s line break then «حَشَرْنَا» becomes one word', () => {
+    const p = T[0]
+    expect(p.before.split('\r').length).toBe(2)
+    expect(applyTextPatches(`x ${p.before} y`, [p])).toBe(`x ${p.after} y`)
+  })
+  it('8:41, 11:6 and 58:1: the same, the waw before the file\'s line break joined to its word', () => {
+    for (const p of [T[1], T[3], T[4]]) {
+      expect(p.before.startsWith('وَ\r'), p.ayah).toBe(true)
+      expect(applyTextPatches(`a ${p.before} b`, [p])).toBe(`a ${p.after} b`)
+    }
+  })
+  it('10:32 and 79:33: a space inside one word, joined', () => {
+    for (const p of [T[2], T[5]]) {
+      expect(p.before.split(' ').length, p.ayah).toBe(2)
+      expect(applyTextPatches(`a ${p.before} b`, [p])).toBe(`a ${p.after} b`)
+    }
+  })
+  it('a patch not found once, or one that changes a letter, stops the build', () => {
+    const p = { ayah: 't', before: 'وَ\rقَالَ', after: 'وَقَالَ' }
+    expect(() => applyTextPatches('none here', [p])).toThrow(/0 times/)
+    expect(() => applyTextPatches(`${p.before} ${p.before}`, [p])).toThrow(/2 times/)
+    expect(() => applyTextPatches(p.before, [{ ...p, after: 'وَقَالُ' }])).toThrow(/only whitespace/)
+    expect(() => applyTextPatches(p.before, [{ ...p, after: 'وَ قَالَ' }])).toThrow(/only whitespace/)
+  })
+  it('the line patch: page 91, «حَسَنَةً» to the start of line 11, as the print; refused when it is not the line\'s last word', () => {
+    expect(LINE_PATCHES).toEqual([{ page: 91, line: 10, word: 'حَسَنَةً', print: 92 }])
+    const w = (t: string) => [t, 4, 85] as [string, number, number]
+    const lines = [{ k: 'a', w: [w('شَفَاعَةً'), w('حَسَنَةً')] }, { k: 'a', w: [w('يَّكُنْ')] }] as { k: 'a'; w: [string, number, number][] }[]
+    const pad = Array.from({ length: 9 }, () => ({ k: '-' }))
+    const page = [...pad, ...lines] as never[]
+    expect(applyLinePatches(91, page)).toEqual([{ page: 91, line: 10, kind: 'print-line' }])
+    expect(lines[0].w.map((x) => x[0])).toEqual(['شَفَاعَةً'])
+    expect(lines[1].w.map((x) => x[0])).toEqual(['حَسَنَةً', 'يَّكُنْ'])
+    expect(() => applyLinePatches(91, page)).toThrow(/not the line's last word/)
+  })
+  it.skipIf(!fs.existsSync(BUILT))('the built pages: page 91 line 11 begins «حَسَنَةً»; each corrected word is one word on its line', () => {
+    const data = parseIpData(JSON.parse(fs.readFileSync(BUILT, 'utf8')))!
+    const L = data.pages[90][10] as { k: string; w: [string][] }
+    expect(L.w[0][0]).toBe('حَسَنَةً')
+    const words = data.pages.flat().flatMap((x) => ((x as { k: string }).k === 'a' ? (x as { w: [string, number, number][] }).w : []))
+    for (const p of T) {
+      const [s, a] = p.ayah.split(':').map(Number)
+      expect(words.filter((x) => x[1] === s && x[2] === a).map((x) => x[0]), p.ayah).toContain(p.after)
+    }
+    // No word of the whole mushaf is a lone «وَ» any more.
+    expect(words.filter((x) => x[0] === 'وَ').length).toBe(0)
+  })
+  it.skipIf(!fs.existsSync(BUILT) || !fs.existsSync(HAFS))('the word sheet: SPLIT_AYAT is every ayah whose words are not as many as the Hafs words', () => {
+    const data = parseIpData(JSON.parse(fs.readFileSync(BUILT, 'utf8')))!
+    const held = lib.ayatOfPages(data.pages) as Map<string, string[]>
+    const hafs = JSON.parse(fs.readFileSync(HAFS, 'utf8')) as { suras: { sura: number; ayat: { aya: number; words: string[] }[] }[] }
+    const differ: string[] = []
+    for (const s of hafs.suras)
+      for (const a of s.ayat) {
+        const k = `${s.sura}:${a.aya}`
+        const n = held.get(k)!.filter((t) => !lib.END.test(t) && lib.letters(t)).length
+        if (n !== a.words.filter((w) => lib.letters(w)).length) differ.push(k)
+      }
+    expect(differ).toEqual([...SPLIT_AYAT])
+  })
+})
+
 describe('where the ayah numbers are drawn reversed, the Indo-Pak mushaf is not offered (add148, decision 8)', () => {
   const g = globalThis as { CSS?: unknown }
   const keep = g.CSS
@@ -344,19 +462,23 @@ describe('where the ayah numbers are drawn reversed, the Indo-Pak mushaf is not 
   })
 })
 
-describe('the build switch (add-on 0072-add149 §1: not offered before the 42 ayat are checked against a print)', () => {
-  it('is off by default, on only with VITE_INDOPAK=1', () => {
-    expect(indopakOn(undefined)).toBe(false)
-    expect(indopakOn('')).toBe(false)
-    expect(indopakOn('0')).toBe(false)
-    expect(indopakOn('true')).toBe(false)
+describe('the build switch (add-on 0072-add149 §1: on once the 42 ayat are checked against the print, with a kill switch)', () => {
+  it('is on by default, off with VITE_INDOPAK=0', () => {
+    expect(indopakOn(undefined)).toBe(true)
+    expect(indopakOn('')).toBe(true)
     expect(indopakOn('1')).toBe(true)
+    expect(indopakOn('0')).toBe(false)
     expect(process.env.VITE_INDOPAK).toBeUndefined()
-    expect(INDOPAK_ON).toBe(false)
+    expect(INDOPAK_ON).toBe(true)
   })
   it('vite.config.ts writes __INDOPAK__ by the same rule', () => {
     const cfg = read('web/vite.config.ts')
-    expect(cfg).toContain("__INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) === '1'),")
+    expect(cfg).toContain("__INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) !== '0'),")
+  })
+  it('every one of the 42 has its verdict against the print, and every correction is in the build (the switch\'s condition)', () => {
+    const all = [...ACCEPTED_42.split, ...ACCEPTED_42.seat, ...ACCEPTED_42.other, ...CORRECTED_FROM_42]
+    expect(new Set(all).size).toBe(42)
+    for (const k of CORRECTED_FROM_42) expect((TEXT_PATCHES as { ayah: string }[]).some((p) => p.ayah === k)).toBe(true)
   })
   it('a saved choice of the Indo-Pak mushaf reads as «نص المصحف بلا صفحات» where the switch is off; the prints stay', () => {
     expect(savedEdition('indopak', false)).toBe('text')
