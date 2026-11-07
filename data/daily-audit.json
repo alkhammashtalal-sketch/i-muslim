@@ -97,37 +97,124 @@
    ],
    "translation": {
     "human": "HadeethEnc",
-    "arabic_only_by_lang": {
-     "ms": 969,
-     "sw": 660,
-     "de": 768,
-     "ps": 696,
-     "uz": 841,
-     "so": 865,
-     "am": 697,
-     "yo": 847,
-     "ta": 712,
-     "th": 684,
-     "vi": 556,
-     "ja": 904,
-     "az": 820,
-     "fr": 512,
-     "bn": 371,
-     "tl": 369,
-     "ku": 380,
-     "pt": 570,
-     "ml": 672,
-     "ha": 435,
-     "en": 302,
-     "ur": 327,
-     "id": 310,
-     "tr": 328,
-     "es": 370,
-     "hi": 307,
-     "fa": 319,
-     "zh": 321,
-     "bs": 303
-    }
+    "arabic_only": [
+     {
+      "lang": "ms",
+      "hadiths": 969
+     },
+     {
+      "lang": "sw",
+      "hadiths": 660
+     },
+     {
+      "lang": "de",
+      "hadiths": 768
+     },
+     {
+      "lang": "ps",
+      "hadiths": 696
+     },
+     {
+      "lang": "uz",
+      "hadiths": 841
+     },
+     {
+      "lang": "so",
+      "hadiths": 865
+     },
+     {
+      "lang": "am",
+      "hadiths": 697
+     },
+     {
+      "lang": "yo",
+      "hadiths": 847
+     },
+     {
+      "lang": "ta",
+      "hadiths": 712
+     },
+     {
+      "lang": "th",
+      "hadiths": 684
+     },
+     {
+      "lang": "vi",
+      "hadiths": 556
+     },
+     {
+      "lang": "ja",
+      "hadiths": 904
+     },
+     {
+      "lang": "az",
+      "hadiths": 820
+     },
+     {
+      "lang": "fr",
+      "hadiths": 512
+     },
+     {
+      "lang": "bn",
+      "hadiths": 371
+     },
+     {
+      "lang": "tl",
+      "hadiths": 369
+     },
+     {
+      "lang": "ku",
+      "hadiths": 380
+     },
+     {
+      "lang": "pt",
+      "hadiths": 570
+     },
+     {
+      "lang": "ml",
+      "hadiths": 672
+     },
+     {
+      "lang": "ha",
+      "hadiths": 435
+     },
+     {
+      "lang": "en",
+      "hadiths": 302
+     },
+     {
+      "lang": "ur",
+      "hadiths": 327
+     },
+     {
+      "lang": "id",
+      "hadiths": 310
+     },
+     {
+      "lang": "tr",
+      "hadiths": 328
+     },
+     {
+      "lang": "es",
+      "hadiths": 370
+     },
+     {
+      "lang": "hi",
+      "hadiths": 307
+     },
+     {
+      "lang": "fa",
+      "hadiths": 319
+     },
+     {
+      "lang": "zh",
+      "hadiths": 321
+     },
+     {
+      "lang": "bs",
+      "hadiths": 303
+     }
+    ]
    }
   },
   "salaf": {

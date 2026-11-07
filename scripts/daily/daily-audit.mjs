@@ -83,7 +83,8 @@ function kind(name, rows) {
     return { key: it.key, missing }
   })
   kind('hadith-of-day', rows)
-  report.kinds['hadith-of-day'].translation = { human: 'HadeethEnc', arabic_only_by_lang: arabicOnly }
+  // as a list, not keyed by language code (scripts/i18n/inventory.mjs reads language-keyed files as interface strings)
+  report.kinds['hadith-of-day'].translation = { human: 'HadeethEnc', arabic_only: Object.entries(arabicOnly).map(([lang, hadiths]) => ({ lang, hadiths })) }
 }
 
 // «من أقوال السلف»
