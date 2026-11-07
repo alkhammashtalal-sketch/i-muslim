@@ -65,7 +65,15 @@ export function catalog(j: Columns): Catalog {
   return { n: j.hip.length, hip: Int32Array.from(j.hip), ra: Float32Array.from(j.ra), de: Float32Array.from(j.de), mag: Float32Array.from(j.mag), bv: j.bv, con: Uint8Array.from(j.con), dist: Float32Array.from(j.dist), cons: j.cons }
 }
 
-export type Names = { source: { iau: string; ar: string }; names: Record<string, { iau: string; ar: string; bayer: string }> }
+/** add-on 0072-add157 §3 (names-ar.json, scripts/sky/names-ar-table.py): each constellation's Arabic name with its
+ *  vowels and source, the local constellation names that are a myth's (by language, «*» all), and per star whether its
+ *  d3-celestial «ar» is an Arabic name (with its vowels), the IAU name in Arabic letters, an omen's or a god's. */
+export type NamesAr = {
+  constellations: Record<string, { ar: string; voc: string; src: 'd3c' | 'sufi' | 'iau' }>
+  consMyth: Record<string, string[]>
+  stars: Record<string, { kind?: 'arabic' | 'translit' | 'omen' | 'myth'; voc?: string; iauMyth?: boolean }>
+}
+export type Names = { source: { iau: string; ar: string }; names: Record<string, { iau: string; ar: string; bayer: string }>; ar2?: NamesAr }
 export type SkyBundle = SkyData & { names: Names; consInfo: Cons; srcStars: string; files: Record<SkyImage, Blob> }
 
 /** The pictures drawn as they are (the rings, the clouds, the hour's sky). Only those the look on screen needs are kept
@@ -108,10 +116,13 @@ let loading: Promise<SkyBundle> | null = null
 export function loadSky(): Promise<SkyBundle> {
   if (loading) return loading
   loading = (async () => {
-    const [stars, cons, names, cal, ring, ...ims] = await Promise.all([
+    const [stars, cons, names0, ar2, cal, ring, ...ims] = await Promise.all([
       json<Columns & { source: string }>('stars.json'),
       json<Cons>('constellations.json'),
       json<Names>('names.json'),
+      // a new file (not names.json, which browsers may hold in the sky's cache); without it the names show as before,
+      // still with no omen's or god's name (info.ts shownNames)
+      json<NamesAr>('names-ar.json').catch(() => undefined),
       json<Record<'khalil' | 'maghribi', ReteCal & { rimOuter: number }>>('rete-calibration.json'),
       json<SkyData['ring']>('zaman-ring.json'),
       image('milkyway.webp'),
@@ -119,6 +130,7 @@ export function loadSky(): Promise<SkyBundle> {
       ...SKY_IMAGES.map((n) => file(`${n}.webp`)),
     ])
     const [mw, moon, ...blobs] = ims as [Bitmap, Bitmap, ...Blob[]]
+    const names: Names = ar2 ? { ...names0, ar2 } : names0
     const khalil = cal.khalil, maghribi = cal.maghribi
     if (!khalil.rimOuter) khalil.rimOuter = khalil.rcap
     return {

@@ -9,6 +9,7 @@ import type { Catalog, Cons } from './engine/draw'
 import type { Names } from './engine/load'
 import { SKY_TEXT, fill } from './strings'
 import { numberLocale } from '../../../i18n/digits'
+import { pronounce } from './pronounce'
 
 const DAY = 86_400_000
 /** `ltr`: a number written left to right in its own isolate (a minus sign before the digits). */
@@ -57,11 +58,45 @@ export const SHORT = { stars: 'HYG v4.1 (Hipparcos), CC BY-SA 4.0', iau: 'IAU WG
  *  rain, luck or a day («من قال مُطرنا بنوء كذا وكذا فذلك كافر بي»، HadeethEnc 65010, agreed upon). A star whose
  *  traditional Arabic name is one of the «سعود» (luck) or names rain or a naw' («سعد السعود»، «سعد مطر»…) shows neither
  *  that name nor the international name made from it («Sadalsuud», «Matar»): it is «a star in …» like any unnamed one. */
-export const OMEN_NAME = /سعد|مطر|نوء|أنواء|نحس/
-/** The names a star shows: none when its Arabic name is an omen's (OMEN_NAME). */
+export const OMEN_NAME = /سعد|سعود|مطر|نوء|أنواء|نحس/
+/** add-on 0072-add157 §3.3: no name of a god, a goddess or a divine being of any mythology, in any language. The IAU
+ *  names (and their Arabic-letter copies in d3-celestial) that are such names; each with its reason in
+ *  web/public/sky/names-ar.json (starMythIau, starMythAr), built by scripts/sky/names-ar-table.py. */
+export const MYTH_IAU = new Set(['Atlas', 'Electra', 'Maia', 'Merope', 'Taygeta', 'Celaeno', 'Asterope', 'Pleione', 'Alcyone', 'Prima Hyadum', 'Secunda Hyadum', 'Castor', 'Pollux', 'Porrima', 'Ran', 'Tonatiuh', 'Tupã', 'Xihe', 'Kamuy', 'Mago', 'Taiyi', 'Tianyi'])
+export const MYTH_AR = new Set(['إيزيس', 'أطلس', 'إلكترا', 'مايا', 'ميروب', 'تيجيتا', 'سيلاينو', 'أستيروب', 'بليون', 'السيون', 'بريما هيادم', 'هيادم الثانية', 'ران', 'توناتيه', 'تائييي', 'تيانيي'])
+/** The names a star shows: none when its Arabic name is an omen's (OMEN_NAME); never a god's name (MYTH_IAU, MYTH_AR). */
 export function shownNames(nm: Names['names'][string] | undefined): Names['names'][string] | undefined {
-  if (!nm || !OMEN_NAME.test(nm.ar ?? '')) return nm
-  return { ...nm, ar: '', iau: '' }
+  if (!nm) return nm
+  if (OMEN_NAME.test(nm.ar ?? '')) return { ...nm, ar: '', iau: '' }
+  const arBase = (nm.ar ?? '').replace(/\s+[0-9]+$/, '').trim()
+  const ar = MYTH_AR.has(arBase) ? '' : nm.ar
+  const iau = MYTH_IAU.has(nm.iau ?? '') ? '' : nm.iau
+  return ar === nm.ar && iau === nm.iau ? nm : { ...nm, ar, iau }
+}
+
+/** The Arabic name of a star with its vowels (to read its pronunciation), when it is an Arabic name and not the IAU
+ *  name written in Arabic letters (web/public/sky/names-ar.json). */
+function starVoc(names: Names, hip: number): string {
+  const x = names.ar2?.stars[String(hip)]
+  return x?.kind === 'arabic' ? (x.voc ?? '') : ''
+}
+/** A constellation's name in `lang` (add-on 0072-add157 §3): the Arabic name first, with its pronunciation in the
+ *  reader's letters, then its own name in the reader's language when that name is no god's or myth figure's; with no
+ *  Arabic name in the sources, the IAU English name. Arabic: the Arabic name alone. */
+export function consName(abbr: string, cons: Cons, names: Names, lang: Lang): string {
+  const c = cons.names[abbr]
+  const a2 = names.ar2?.constellations[abbr]
+  const ar = a2 ? a2.ar : c?.ar ?? ''
+  if (lang === 'ar') return ar
+  if (!c && !a2) return abbr
+  const myth = new Set([...(names.ar2?.consMyth['*'] ?? []), ...(names.ar2?.consMyth[lang] ?? [])])
+  // d3-celestial writes some spaces as U+2005: plain spaces here
+  const own = (c ? ((c as unknown as Record<string, string | undefined>)[lang] ?? c.en) || '' : '').replace(/\s+/g, ' ').trim()
+  const local = own && !myth.has(abbr) ? own : ''
+  if (!names.ar2) return local || c?.la || abbr
+  if (!ar) return (c?.en ?? '').replace(/\s+/g, ' ').trim() || abbr
+  const pron = pronounce(a2!.voc, lang)
+  return [ar, pron, local].filter(Boolean).join(' · ')
 }
 
 export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src: StarSources, lang: Lang): Card {
@@ -70,10 +105,14 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src
   const nm = shownNames(names.names[String(hip)])
   const abbr = cat.cons[cat.con[i]] ?? ''
   const c = cons.names[abbr]
-  const conName = c ? (lang === 'ar' ? c.ar : (c[lang as 'fr'] ?? (lang === 'en' ? c.en : c.la))) || c.la : abbr
   const ar = lang === 'ar'
+  const conName = names.ar2 ? consName(abbr, cons, names, lang) : c ? (ar ? c.ar : (c[lang as 'fr'] ?? (lang === 'en' ? c.en : c.la))) || c.la : abbr
+  const voc = nm?.ar ? starVoc(names, hip) : ''
+  const pron = !ar && voc ? pronounce(voc, lang) : ''
   const rows: Row[] = []
-  if (nm?.ar) rows.push({ label: t.arName, value: nm.ar, source: ar ? SOURCES_AR.ar : SHORT.ar })
+  // the Arabic name first in every language (add-on 0072-add157 §3), with its pronunciation in the reader's letters;
+  // outside Arabic an Arabic-letter copy of a foreign name is not an Arabic name, and is not shown
+  if (nm?.ar && (ar || !names.ar2 || voc)) rows.push({ label: t.arName, value: pron ? `${nm.ar} · ${pron}` : nm.ar, source: ar ? SOURCES_AR.ar : SHORT.ar })
   // the international (Latin) name only outside the Arabic interface
   if (nm?.iau && !ar) rows.push({ label: t.iauName, value: nm.iau, source: SHORT.iau })
   rows.push({ label: t.magnitude, value: magnitudeText(lang, cat.mag[i]), source: ar ? SOURCES_AR.stars : SHORT.stars, ltr: true })
@@ -81,14 +120,23 @@ export function starCard(cat: Catalog, i: number, names: Names, cons: Cons, _src
   const pc = cat.dist[i]
   const ly = pc > 0 ? pc * 3.26156 : NaN
   rows.push({ label: t.distance, value: Number.isFinite(ly) ? fill(t.lightYears, { n: num(lang, ly < 100 ? Math.round(ly * 10) / 10 : Math.round(ly), ly < 100 ? 1 : 0) }) : t.unknown, source: ar ? SOURCES_AR.stars : SHORT.stars })
-  // the title: the Arabic name in Arabic, else «a star in …»; elsewhere the IAU name, else its designation
-  const title = ar ? nm?.ar || fill(t.starIn, { c: conName && !LATIN.test(conName) ? conName : '' }).trim() : nm?.iau || (nm?.bayer ? `${nm.bayer} ${c?.la ?? abbr}` : `HIP ${hip}`)
-  return { kind: 'star', title, lines: [], rows }
+  // the title: the Arabic name (outside Arabic with its pronunciation under it), else the IAU name, else «a star in …»
+  // in Arabic or the designation elsewhere (with the constellation's abbreviation when its Latin name is a myth's)
+  const conAr = ar ? conName : ''
+  const mythLa = names.ar2?.consMyth['*']?.includes(abbr)
+  const desig = nm?.bayer ? `${nm.bayer} ${mythLa ? abbr : c?.la ?? abbr}` : `HIP ${hip}`
+  const title = ar
+    ? nm?.ar || (conAr && !LATIN.test(conAr) ? fill(t.starIn, { c: conAr }) : t.star)
+    : (pron && nm?.ar) || nm?.iau || desig
+  return { kind: 'star', title, lines: pron ? [pron] : [], rows }
 }
-/** The name written beside a star on the zoomed map (the same rule as the card's title, without the catalogue number). */
+/** The name written beside a star on the zoomed map (the same rule as the card's title, without the catalogue number):
+ *  in Arabic the Arabic name; elsewhere the Arabic name's pronunciation in the reader's letters, else the IAU name. */
 export function starLabel(cat: Catalog, i: number, names: Names, lang: Lang): string | null {
-  const nm = shownNames(names.names[String(cat.hip[i])])
+  const hip = cat.hip[i]
+  const nm = shownNames(names.names[String(hip)])
   if (!nm) return null
-  // in Arabic only the Arabic names (no Latin among them); elsewhere the IAU name
-  return lang === 'ar' ? nm.ar || null : nm.iau || null
+  if (lang === 'ar') return nm.ar || null
+  const voc = nm.ar ? starVoc(names, hip) : ''
+  return (voc && pronounce(voc, lang)) || nm.iau || null
 }
