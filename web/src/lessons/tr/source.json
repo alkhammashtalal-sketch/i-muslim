@@ -1,0 +1,2940 @@
+{
+ "_about": "scripts/i18n/lesson-source.mjs: every English line the lessons show, once, with its Arabic; each language’s translation is web/src/lessons/tr/<code>.json by these keys.",
+ "rows": [
+  {
+   "k": "16f05adf",
+   "en": "Rakah {i} of {n}",
+   "ar": "الركعة {i} من {n}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "1ec9eded",
+   "en": "Al-Muyassar tafsir (Arabic) · {ref}",
+   "ar": "التفسير الميسر · {ref}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "1eec4a10",
+   "en": "HadeethEnc · version {v} · no. {id}",
+   "ar": "موسوعة الأحاديث النبوية المترجمة · الإصدار {v} · رقم {id}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "227ba84d",
+   "en": "Quran {ref}",
+   "ar": "القرآن {ref}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "318f1829",
+   "en": "The {name} prayer",
+   "ar": "صلاة {name}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "3705f605",
+   "en": "Recited by {n} · mp3quran.net. The audio is requested only when you press.",
+   "ar": "التلاوة بصوت {n} · موقع إم بي ثري قرآن. ولا يُطلب الصوت إلا عند الضغط.",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "42a41c7e",
+   "en": "Rakah {i}",
+   "ar": "الركعة {i}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "475c13e4",
+   "en": "The heel, close up, in the step: {t}",
+   "ar": "العقب عن قرب في خطوة: {t}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "563b13ba",
+   "en": "The feet, close up, in the posture: {t}",
+   "ar": "القدمان عن قرب في هيئة: {t}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "75d9d8f4",
+   "en": "Beginning with the right applies to the feet too: see «More than one view» in the step «{t}».",
+   "ar": "البدء باليمنى في الرجلين أيضًا: صندوق «فيها أكثر من قول» في خطوة «{t}».",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "78cee4b8",
+   "en": "Step {n} of {total}",
+   "ar": "الخطوة {n} من {total}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "88686367",
+   "en": "{n} rakahs",
+   "ar": "{n} ركعات",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "937a5357",
+   "en": "This lesson’s own words are a machine translation. Each hadith is shown in Arabic with the English translation HadeethEnc publishes.",
+   "ar": "كلمات هذا الدرس ترجمة آلية. وكل حديث يظهر بالعربية مع الترجمة الإنجليزية التي تنشرها موسوعة الأحاديث.",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "a9f84daf",
+   "en": "{i} of {n}",
+   "ar": "{i} من {n}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "f24e6982",
+   "en": "Ibn Baz’s fatwas · {title}",
+   "ar": "فتاوى ابن باز · {title}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "f634af0a",
+   "en": "The lesson companion in the posture: {t}",
+   "ar": "رفيق الدرس في هيئة: {t}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "d01d9003",
+   "en": "Photo",
+   "ar": "تصوير",
+   "ids": [
+    "web/src/lessons/photos.js#WORDS/by"
+   ]
+  },
+  {
+   "k": "2bb20b11",
+   "en": "Wikimedia Commons",
+   "ar": "ويكيميديا كومنز",
+   "ids": [
+    "web/src/lessons/photos.js#WORDS/commons"
+   ]
+  },
+  {
+   "k": "adf4c662",
+   "en": "cut from the original",
+   "ar": "مقصوصة من الأصل",
+   "ids": [
+    "web/src/lessons/photos.js#WORDS/cut"
+   ]
+  },
+  {
+   "k": "d47bfbc0",
+   "en": "A real photo",
+   "ar": "صورة حقيقية",
+   "ids": [
+    "web/src/lessons/photos.js#WORDS/head"
+   ]
+  },
+  {
+   "k": "4742110e",
+   "en": "He washes his hands, his sleeves rolled up above the elbows.",
+   "ar": "يغسل كفّيه، وكمّاه مشمّران فوق المرفقين.",
+   "ids": [
+    "web/src/lessons/photos.json#photos.0.caption/"
+   ]
+  },
+  {
+   "k": "35b807de",
+   "en": "He washes his face with his hands.",
+   "ar": "يغسل وجهه بكفّيه.",
+   "ids": [
+    "web/src/lessons/photos.json#photos.1.caption/"
+   ]
+  },
+  {
+   "k": "3823d0f4",
+   "en": "He washes his feet, his trousers lifted above the ankles.",
+   "ar": "يغسل قدميه، وقد رفع سرواله فوق الكعبين.",
+   "ids": [
+    "web/src/lessons/photos.json#photos.2.caption/"
+   ]
+  },
+  {
+   "k": "686a5496",
+   "en": "In prostration: his forehead, palms, knees and the tips of his feet on the ground.",
+   "ar": "ساجدٌ: جبهته وكفّاه وركبتاه وأطراف قدميه على الأرض.",
+   "ids": [
+    "web/src/lessons/photos.json#photos.3.caption/"
+   ]
+  },
+  {
+   "k": "2783da6b",
+   "en": "the 3D companion",
+   "ar": "رسم الرفيق ثلاثي الأبعاد",
+   "ids": [
+    "web/src/lessons/prayer-data.json#licenses.0.use/",
+    "web/src/lessons/wudu-data.json#licenses.0.use/"
+   ]
+  },
+  {
+   "k": "9ccc25ad",
+   "en": "type for ayat and hadith",
+   "ar": "خط الآيات والأحاديث",
+   "ids": [
+    "web/src/lessons/prayer-data.json#licenses.1.use/",
+    "web/src/lessons/wudu-data.json#licenses.1.use/"
+   ]
+  },
+  {
+   "k": "16b79377",
+   "en": "interface type",
+   "ar": "خط الواجهة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#licenses.2.use/",
+    "web/src/lessons/wudu-data.json#licenses.2.use/"
+   ]
+  },
+  {
+   "k": "7340fe02",
+   "en": "Abdulrahman Alsudaes",
+   "ar": "عبدالرحمن السديس",
+   "ids": [
+    "web/src/lessons/prayer-data.json#recitation.reciter/"
+   ]
+  },
+  {
+   "k": "11dccc22",
+   "en": "You make ablution, then stand facing the qibla, intending the prayer in your heart.",
+   "ar": "تتوضأ، ثم تقف مستقبل القبلة ناويًا الصلاة بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.0.do/"
+   ]
+  },
+  {
+   "k": "6b611b1b",
+   "en": "Purity",
+   "ar": "الطهارة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.0.how.2.topic/"
+   ]
+  },
+  {
+   "k": "00a0a57a",
+   "en": "Facing the qibla",
+   "ar": "استقبال القبلة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.0.how.3.topic/"
+   ]
+  },
+  {
+   "k": "e6f2112f",
+   "en": "The intention",
+   "ar": "النية",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.0.how.4.topic/",
+    "web/src/lessons/wudu-data.json#steps.1.title/"
+   ]
+  },
+  {
+   "k": "615cbaf9",
+   "en": "The sutra",
+   "ar": "السترة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.0.how.5.topic/"
+   ]
+  },
+  {
+   "k": "eab691f2",
+   "en": "Before we begin",
+   "ar": "قبل أن نبدأ",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.0.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.intro/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.intro/",
+    "web/src/lessons/wudu-data.json#steps.0.title/"
+   ]
+  },
+  {
+   "k": "837f1ca4",
+   "en": "You raise your hands level with your shoulders and say the takbir.",
+   "ar": "ترفع يديك حذو منكبيك وتكبّر.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.1.do/"
+   ]
+  },
+  {
+   "k": "a9e74474",
+   "en": "Raising the hands in four places",
+   "ar": "رفع اليدين في أربعة مواضع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.1.how.4.topic/"
+   ]
+  },
+  {
+   "k": "8a1c8935",
+   "en": "Standing and the opening takbir",
+   "ar": "القيام وتكبيرة الإحرام",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.1.title/"
+   ]
+  },
+  {
+   "k": "ae291a9e",
+   "en": "You raise your head and sit briefly, then rise for the second rakah.",
+   "ar": "ترفع رأسك وتجلس جلسة خفيفة، ثم تقوم للركعة الثانية.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.10.do/"
+   ]
+  },
+  {
+   "k": "3a774d30",
+   "en": "For whom the resting sit is recommended",
+   "ar": "لمن تُستحب جلسة الاستراحة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.10.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "b46ad92d",
+   "en": "Recommended; it may be left out",
+   "ar": "مستحبة، ويجوز تركها",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.10.tag/"
+   ]
+  },
+  {
+   "k": "831f95cc",
+   "en": "The brief resting sit",
+   "ar": "جلسة الاستراحة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.10.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.istiraha/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.istiraha/"
+   ]
+  },
+  {
+   "k": "c008a91f",
+   "en": "You stand for the second rakah and pray it like the first.",
+   "ar": "تقوم للركعة الثانية وتصلّيها كالأولى.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.11.do/"
+   ]
+  },
+  {
+   "k": "869f2abc",
+   "en": "Standing for the second rakah",
+   "ar": "القيام للركعة الثانية",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.11.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.title.stand2/",
+    "web/src/lessons/prayer/template.js#WORDS.title.stand2/"
+   ]
+  },
+  {
+   "k": "78cd6843",
+   "en": "You sit on your left foot laid flat, your hands on your thighs, closing the fingers of your right hand and pointing with its index finger.",
+   "ar": "تجلس على قدمك اليسرى مفروشة، ويداك على فخذيك، وتقبض أصابع يدك اليمنى وتشير بسبابتها.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.12.do/"
+   ]
+  },
+  {
+   "k": "15e9740b",
+   "en": "The form of the hands",
+   "ar": "صفة اليدين",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.12.how.3.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.how.4.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.sunnah.0.topic/"
+   ]
+  },
+  {
+   "k": "a04ab72a",
+   "en": "Another form of the right hand",
+   "ar": "صفة أخرى لليمنى",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.12.how.5.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.how.6.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.how.7.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.sunnah.1.topic/"
+   ]
+  },
+  {
+   "k": "2f7aecc6",
+   "en": "Moving the index finger",
+   "ar": "تحريك السبابة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.12.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "c803b082",
+   "en": "The tashahhud",
+   "ar": "التشهد",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.12.title/"
+   ]
+  },
+  {
+   "k": "6739f469",
+   "en": "You stay seated as you are and send blessings upon the Prophet.",
+   "ar": "تبقى جالسًا كما أنت، وتصلّي على النبي ﷺ.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.13.do/"
+   ]
+  },
+  {
+   "k": "699bed9c",
+   "en": "The ruling on blessings upon the Prophet in the last tashahhud",
+   "ar": "حكم الصلاة على النبي ﷺ في التشهد الأخير",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.13.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "72605823",
+   "en": "Blessings upon the Prophet",
+   "ar": "الصلاة الإبراهيمية",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.13.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.ibrahimiyya/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.ibrahimiyya/"
+   ]
+  },
+  {
+   "k": "979ddf23",
+   "en": "You stay seated, seek refuge with Allah from four things, then supplicate as you wish.",
+   "ar": "تبقى جالسًا، وتتعوذ بالله من أربع، ثم تدعو بما شئت.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.14.do/"
+   ]
+  },
+  {
+   "k": "ca50ba3e",
+   "en": "Supplication before the salam",
+   "ar": "الدعاء قبل السلام",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.14.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.qabla/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.qabla/"
+   ]
+  },
+  {
+   "k": "a7ab9e97",
+   "en": "You give the salam to your right, then to your left.",
+   "ar": "تسلّم عن يمينك ثم عن يسارك.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.15.do/"
+   ]
+  },
+  {
+   "k": "4a20b346",
+   "en": "Adding «wa barakatuh» to the salam",
+   "ar": "زيادة «وبركاته» في التسليم",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.15.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "3d73860c",
+   "en": "The closing salam",
+   "ar": "التسليم",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.15.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.taslim/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.taslim/"
+   ]
+  },
+  {
+   "k": "d69cd85f",
+   "en": "After the salam you ask Allah’s forgiveness three times, then remember Allah.",
+   "ar": "بعد السلام تستغفر الله ثلاثًا، ثم تذكر الله.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.16.do/"
+   ]
+  },
+  {
+   "k": "af0e916b",
+   "en": "Al-Awzāʿī’s words (a narrator of the hadith)",
+   "ar": "من كلام الأوزاعي (راوي الحديث)",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.16.how.1.speaker/"
+   ]
+  },
+  {
+   "k": "010a7652",
+   "en": "After the prayer",
+   "ar": "بعد الصلاة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.16.title/",
+    "web/src/lessons/prayer/lesson.js#T/kicker.4",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.after/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.after/"
+   ]
+  },
+  {
+   "k": "101709bb",
+   "en": "In the last tashahhud of a three- or four-rakah prayer you sit in tawarruk.",
+   "ar": "في التشهد الأخير من الصلاة الثلاثية أو الرباعية تجلس متورّكًا.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.17.do/"
+   ]
+  },
+  {
+   "k": "2722ceb1",
+   "en": "Where the tawarruk is",
+   "ar": "موضع التورّك",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.17.khilaf.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.khilaf.topic/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.box.tawarruk/",
+    "web/src/lessons/prayer/prayers-batch-1.json#steps.0.boxes.tawarruk.topic/",
+    "web/src/lessons/prayer/template.js#WORDS.box.tawarruk/"
+   ]
+  },
+  {
+   "k": "be7d5440",
+   "en": "The last tashahhud of a four- or three-rakah prayer",
+   "ar": "التشهد الأخير في الصلاة الرباعية أو الثلاثية",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.17.title/"
+   ]
+  },
+  {
+   "k": "6b30d4c4",
+   "en": "In place of al-Fatiha you say what the Prophet taught, until you learn it.",
+   "ar": "تقول مكان الفاتحة ما علّمه النبي ﷺ، حتى تتعلمها.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.18.do/"
+   ]
+  },
+  {
+   "k": "d8f42e3f",
+   "en": "For the new Muslim: if you do not know al-Fatiha yet",
+   "ar": "للمسلم الجديد: إن لم تحفظ الفاتحة بعد",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.18.title/"
+   ]
+  },
+  {
+   "k": "ce1dcf13",
+   "en": "If you cannot stand you pray sitting; if you cannot, then lying on your side.",
+   "ar": "إن لم تستطع القيام صلّيت قاعدًا، فإن لم تستطع فعلى جنب.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.19.do/"
+   ]
+  },
+  {
+   "k": "80d816e7",
+   "en": "If you cannot stand",
+   "ar": "من لا يستطيع القيام",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.19.title/"
+   ]
+  },
+  {
+   "k": "49dd7dcc",
+   "en": "You place your right hand on your left hand, and say the opening supplication.",
+   "ar": "تضع يدك اليمنى على يدك اليسرى، وتقرأ دعاء الاستفتاح.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.2.do/"
+   ]
+  },
+  {
+   "k": "0e5e8e8a",
+   "en": "The gaze in prayer",
+   "ar": "النظر في الصلاة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.2.how.3.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.sunnah.2.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.sunnah.3.topic/",
+    "web/src/lessons/prayer-data.json#steps.12.sunnah.4.topic/"
+   ]
+  },
+  {
+   "k": "c6c95c5b",
+   "en": "Placing the hands on the chest",
+   "ar": "وضع اليدين على الصدر",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.2.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "6421669c",
+   "en": "The opening supplication",
+   "ar": "دعاء الاستفتاح",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.2.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.istiftah/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.istiftah/"
+   ]
+  },
+  {
+   "k": "52e30f33",
+   "en": "You complete your bowing and prostration at ease, do not raise your eyes to the sky, and do not go ahead of the imam.",
+   "ar": "تتمّ ركوعك وسجودك مطمئنًا، ولا ترفع بصرك إلى السماء، ولا تسبق الإمام.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.20.do/"
+   ]
+  },
+  {
+   "k": "b722fbaf",
+   "en": "Hurrying through the prayer",
+   "ar": "العجلة ونقر الصلاة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.20.how.0.topic/"
+   ]
+  },
+  {
+   "k": "63ad1047",
+   "en": "Leaving out calmness",
+   "ar": "ترك الطمأنينة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.20.how.1.topic/"
+   ]
+  },
+  {
+   "k": "e9ea8c3a",
+   "en": "Raising the eyes to the sky",
+   "ar": "رفع البصر إلى السماء",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.20.how.2.topic/"
+   ]
+  },
+  {
+   "k": "782a846a",
+   "en": "Going ahead of the imam",
+   "ar": "سبق الإمام",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.20.how.3.topic/",
+    "web/src/lessons/prayer-data.json#steps.20.how.4.topic/"
+   ]
+  },
+  {
+   "k": "62264fc1",
+   "en": "Common mistakes",
+   "ar": "أخطاء شائعة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.20.title/"
+   ]
+  },
+  {
+   "k": "5cfbf36a",
+   "en": "The table gives each prayer’s rakahs, whether it is recited aloud or quietly, and where the first tashahhud and the tawarruk come.",
+   "ar": "في الجدول عدد ركعات كل صلاة، والجهر فيها والإسرار، وموضع التشهد الأول والتورّك.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.do/"
+   ]
+  },
+  {
+   "k": "296cba1d",
+   "en": "The number of rakahs",
+   "ar": "عدد الركعات",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.how.0.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.1.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.2.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.3.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.4.topic/"
+   ]
+  },
+  {
+   "k": "2801d10b",
+   "en": "Aloud and quiet",
+   "ar": "الجهر والإسرار",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.how.5.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.6.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.7.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.8.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.bbhow.0.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.bbhow.1.topic/",
+    "web/src/lessons/prayer/prayers-batch-1.json#steps.0.bb.jahr_all.topic/",
+    "web/src/lessons/prayer/prayers-texts.json#bb.jahr_all.topic/"
+   ]
+  },
+  {
+   "k": "8fa14d63",
+   "en": "The first tashahhud and the tawarruk",
+   "ar": "التشهد الأول والتورّك",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.how.9.topic/",
+    "web/src/lessons/prayer-data.json#steps.21.how.10.topic/"
+   ]
+  },
+  {
+   "k": "1f9e1921",
+   "en": "Fajr",
+   "ar": "الفجر",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.0.p/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.0.name/"
+   ]
+  },
+  {
+   "k": "d2d4898b",
+   "en": "aloud",
+   "ar": "جهر",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.0.r/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.0.recite/"
+   ]
+  },
+  {
+   "k": "fcbe2888",
+   "en": "Dhuhr",
+   "ar": "الظهر",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.1.p/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.1.name/"
+   ]
+  },
+  {
+   "k": "58bdb05d",
+   "en": "quiet",
+   "ar": "إسرار",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.1.r/",
+    "web/src/lessons/prayer-data.json#steps.21.table.2.r/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.1.recite/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.2.recite/"
+   ]
+  },
+  {
+   "k": "538af91c",
+   "en": "after the second",
+   "ar": "بعد الثانية",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.1.t1/",
+    "web/src/lessons/prayer-data.json#steps.21.table.2.t1/",
+    "web/src/lessons/prayer-data.json#steps.21.table.3.t1/",
+    "web/src/lessons/prayer-data.json#steps.21.table.4.t1/"
+   ]
+  },
+  {
+   "k": "f54eff82",
+   "en": "in the last tashahhud",
+   "ar": "في التشهد الأخير",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.1.tw/",
+    "web/src/lessons/prayer-data.json#steps.21.table.2.tw/",
+    "web/src/lessons/prayer-data.json#steps.21.table.3.tw/",
+    "web/src/lessons/prayer-data.json#steps.21.table.4.tw/"
+   ]
+  },
+  {
+   "k": "7e5137bb",
+   "en": "Asr",
+   "ar": "العصر",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.2.p/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.2.name/"
+   ]
+  },
+  {
+   "k": "00281096",
+   "en": "Maghrib",
+   "ar": "المغرب",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.3.p/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.3.name/"
+   ]
+  },
+  {
+   "k": "5a5435c2",
+   "en": "aloud in the first two, quiet in the third",
+   "ar": "جهر في الأوليين، وسرّ في الثالثة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.3.r/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.3.recite/"
+   ]
+  },
+  {
+   "k": "c15ae381",
+   "en": "Isha",
+   "ar": "العشاء",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.4.p/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.4.name/"
+   ]
+  },
+  {
+   "k": "3c5cb606",
+   "en": "aloud in the first two, quiet in the last two",
+   "ar": "جهر في الأوليين، وسرّ في الأخريين",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.table.4.r/",
+    "web/src/lessons/prayer/prayers-batch-1.json#prayers.4.recite/"
+   ]
+  },
+  {
+   "k": "c82e2613",
+   "en": "The rakahs of the five prayers",
+   "ar": "عدد ركعات الصلوات الخمس",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.21.title/"
+   ]
+  },
+  {
+   "k": "0e220a59",
+   "en": "These are rulings on some parts of the prayer in Ibn Baz’s words on his pages, each with its link.",
+   "ar": "هذه أحكام بعض ما في الصلاة بكلام ابن باز في صفحاته، وتحت كل منها رابطه.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.do/"
+   ]
+  },
+  {
+   "k": "cc899b79",
+   "en": "What he calls a pillar, or says cannot be left out",
+   "ar": "ما قال فيه: ركن، أو لا بد منه",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.h/"
+   ]
+  },
+  {
+   "k": "c40fcc39",
+   "en": "Standing upright after bowing",
+   "ar": "الاعتدال بعد الركوع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.1.topic/"
+   ]
+  },
+  {
+   "k": "604b22d8",
+   "en": "Prostrating on the seven parts",
+   "ar": "السجود على الأعضاء السبعة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.2.topic/"
+   ]
+  },
+  {
+   "k": "a7503c33",
+   "en": "Calmness in each posture",
+   "ar": "الطمأنينة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.3.topic/"
+   ]
+  },
+  {
+   "k": "fb940a94",
+   "en": "The last tashahhud",
+   "ar": "التشهد الأخير",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.4.topic/",
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/tashMark.2",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.title.last/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.last/",
+    "web/src/lessons/prayer/template.js#WORDS.title.last/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.last/"
+   ]
+  },
+  {
+   "k": "459272a3",
+   "en": "The salam",
+   "ar": "التسليم",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.5.topic/"
+   ]
+  },
+  {
+   "k": "5d084672",
+   "en": "If a prostration is left out",
+   "ar": "من ترك سجدة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.6.topic/"
+   ]
+  },
+  {
+   "k": "12fb3f61",
+   "en": "What he calls obligatory",
+   "ar": "ما قال فيه: واجب",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.1.h/"
+   ]
+  },
+  {
+   "k": "d81f7a8b",
+   "en": "The first tashahhud",
+   "ar": "التشهد الأول",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.1.items.0.topic/",
+    "web/src/lessons/prayer-data.json#steps.22.groups.1.items.1.topic/",
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/tashMark.1",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.title.tash1/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.tash1/",
+    "web/src/lessons/prayer/template.js#WORDS.title.tash1/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.tash1/"
+   ]
+  },
+  {
+   "k": "d3d66e49",
+   "en": "«Rabbi ighfir li» between the prostrations",
+   "ar": "«رب اغفر لي» بين السجدتين",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.1.items.2.topic/"
+   ]
+  },
+  {
+   "k": "f64f86a6",
+   "en": "The glorification in bowing",
+   "ar": "التسبيح في الركوع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.groups.1.items.3.topic/"
+   ]
+  },
+  {
+   "k": "cd4c5f0e",
+   "en": "For the new Muslim: what the prayer is not valid without, and what the prostration of forgetfulness makes up",
+   "ar": "للمسلم الجديد: ما لا تصح الصلاة إلا به، وما يُجبر بسجود السهو",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.22.title/"
+   ]
+  },
+  {
+   "k": "2ef4c640",
+   "en": "Seeking refuge and the basmala before al-Fatiha",
+   "ar": "الاستعاذة والبسملة قبل الفاتحة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.3.before.0.topic/"
+   ]
+  },
+  {
+   "k": "7fd30092",
+   "en": "You seek refuge with Allah and say the basmala, in Ibn Baz’s words below, then recite al-Fatiha standing, then say: Amin.",
+   "ar": "تقول: أعوذ بالله من الشيطان الرجيم، بسم الله الرحمن الرحيم، ثم تقرأ الفاتحة وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.3.do/"
+   ]
+  },
+  {
+   "k": "bf2eae1f",
+   "en": "Saying Amin",
+   "ar": "التأمين",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.3.how.2.topic/",
+    "web/src/lessons/prayer-data.json#steps.3.how.3.topic/"
+   ]
+  },
+  {
+   "k": "f5976d1f",
+   "en": "Al-Fatiha",
+   "ar": "الفاتحة",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.3.title/",
+    "web/src/lessons/prayer-data.json#steps.22.groups.0.items.0.topic/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.fatiha/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.fatiha/"
+   ]
+  },
+  {
+   "k": "92b787e2",
+   "en": "After al-Fatiha you recite what is easy for you of the Quran.",
+   "ar": "تقرأ بعد الفاتحة ما تيسر لك من القرآن.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.4.do/"
+   ]
+  },
+  {
+   "k": "f69356bb",
+   "en": "What is easy of the Quran",
+   "ar": "ما تيسر من القرآن",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.4.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.surah/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.surah/"
+   ]
+  },
+  {
+   "k": "b460f21a",
+   "en": "You raise your hands, say the takbir and bow: your back level, your head in line with it, your palms on your knees.",
+   "ar": "ترفع يديك وتكبّر وتركع: ظهرك مستوٍ ورأسك على امتداده، وكفّاك على ركبتيك.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.5.do/"
+   ]
+  },
+  {
+   "k": "5ec21756",
+   "en": "Raising the hands for bowing",
+   "ar": "رفع اليدين عند الركوع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.5.how.2.topic/"
+   ]
+  },
+  {
+   "k": "b810eb12",
+   "en": "Bowing is for glorifying",
+   "ar": "الركوع موضع تعظيم",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.5.how.7.topic/"
+   ]
+  },
+  {
+   "k": "7e026384",
+   "en": "The elbows",
+   "ar": "المرفقان",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.5.how.8.topic/"
+   ]
+  },
+  {
+   "k": "590c2672",
+   "en": "Bowing",
+   "ar": "الركوع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.5.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.ruku/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.ruku/"
+   ]
+  },
+  {
+   "k": "dc1821ac",
+   "en": "You raise your head and your hands until you stand upright, then place your hands on your chest.",
+   "ar": "ترفع رأسك ويديك حتى تستوي قائمًا، ثم تضع يديك على صدرك.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.6.do/"
+   ]
+  },
+  {
+   "k": "e853f9b9",
+   "en": "The hands after rising from bowing",
+   "ar": "اليدان بعد الرفع من الركوع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.6.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "3e3fb8d5",
+   "en": "Rising from bowing",
+   "ar": "الرفع من الركوع",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.6.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.itidal/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.itidal/"
+   ]
+  },
+  {
+   "k": "09d1fd04",
+   "en": "You say the takbir and prostrate on seven parts: the forehead with the nose, the palms, the knees and the tips of the feet.",
+   "ar": "تكبّر وتسجد على سبعة أعضاء: الجبهة مع الأنف، والكفين، والركبتين، وأطراف القدمين.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.7.do/"
+   ]
+  },
+  {
+   "k": "18e2470b",
+   "en": "Supplication in prostration",
+   "ar": "الدعاء في السجود",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.7.how.6.topic/",
+    "web/src/lessons/prayer-data.json#steps.7.how.7.topic/"
+   ]
+  },
+  {
+   "k": "24287e71",
+   "en": "Prostration",
+   "ar": "السجود",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.7.title/"
+   ]
+  },
+  {
+   "k": "d4a7541c",
+   "en": "The hands between the two prostrations",
+   "ar": "اليدان بين السجدتين",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.8.bbhow.0.topic/"
+   ]
+  },
+  {
+   "k": "b675607d",
+   "en": "You rise saying the takbir and sit on your left foot laid flat, your hands on your thighs.",
+   "ar": "ترفع رأسك مكبّرًا، وتجلس على قدمك اليسرى مفروشة، ويداك على فخذيك.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.8.do/"
+   ]
+  },
+  {
+   "k": "d6c3175f",
+   "en": "Sitting between the two prostrations",
+   "ar": "الجلسة بين السجدتين",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.8.title/"
+   ]
+  },
+  {
+   "k": "8a46c121",
+   "en": "You say the takbir and make the second prostration like the first.",
+   "ar": "تكبّر وتسجد السجدة الثانية كالأولى.",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.9.do/"
+   ]
+  },
+  {
+   "k": "65c606b5",
+   "en": "The second prostration",
+   "ar": "السجدة الثانية",
+   "ids": [
+    "web/src/lessons/prayer-data.json#steps.9.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.sujud2/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.sujud2/"
+   ]
+  },
+  {
+   "k": "f8117fab",
+   "en": "From the start",
+   "ar": "من البداية",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/againPr"
+   ]
+  },
+  {
+   "k": "b52b36b7",
+   "en": "Back",
+   "ar": "السابق",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/backPr",
+    "web/src/lessons/prayer/lesson.js#T/prev",
+    "web/src/lessons/wudu/lesson.js#T/prev"
+   ]
+  },
+  {
+   "k": "a107c1f3",
+   "en": "Ibn Baz’s words",
+   "ar": "من كلام ابن باز",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/bbBadge"
+   ]
+  },
+  {
+   "k": "108e7892",
+   "en": "Which prayer would you like to learn?",
+   "ar": "أي صلاة تريد أن تتعلم؟",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/choose"
+   ]
+  },
+  {
+   "k": "bd30bcbd",
+   "en": "Choose a prayer, and the lesson goes with you through it rakah by rakah, each rakah with all its steps.",
+   "ar": "اختر صلاة، فيمرّ معك الدرس عليها ركعةً ركعة، وكل ركعة بخطواتها كلها.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/chooseLead"
+   ]
+  },
+  {
+   "k": "dadbbca7",
+   "en": "The practice is over.",
+   "ar": "انتهى التدرّب.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/donePr"
+   ]
+  },
+  {
+   "k": "647ba0a5",
+   "en": "End the practice",
+   "ar": "إنهاء التدرّب",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/endPr"
+   ]
+  },
+  {
+   "k": "bc981983",
+   "en": "Next",
+   "ar": "التالي",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/fwdPr",
+    "web/src/lessons/prayer/lesson.js#T/next",
+    "web/src/lessons/wudu/lesson.js#T/next"
+   ]
+  },
+  {
+   "k": "22a9a074",
+   "en": "The prayer’s map",
+   "ar": "خريطة الصلاة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/mapAria"
+   ]
+  },
+  {
+   "k": "5e6c1e2a",
+   "en": "Behind an imam",
+   "ar": "مأمومًا",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/modeFollower"
+   ]
+  },
+  {
+   "k": "55b6fb3c",
+   "en": "I pray:",
+   "ar": "أصلّي:",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/modeH"
+   ]
+  },
+  {
+   "k": "3c0b3dfe",
+   "en": "Alone or as imam",
+   "ar": "منفردًا أو إمامًا",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/modeSolo"
+   ]
+  },
+  {
+   "k": "5f997c0b",
+   "en": "Set your place on the prayer times screen, and each prayer’s time shows here.",
+   "ar": "حدّد مكانك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/noPlace"
+   ]
+  },
+  {
+   "k": "0387e6b6",
+   "en": "First rakah",
+   "ar": "الركعة الأولى",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.1",
+    "web/src/lessons/prayer/lesson.js#T/kicker.1"
+   ]
+  },
+  {
+   "k": "3f35bb50",
+   "en": "Second rakah",
+   "ar": "الركعة الثانية",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.2",
+    "web/src/lessons/prayer/lesson.js#T/kicker.2"
+   ]
+  },
+  {
+   "k": "cdeb9ad3",
+   "en": "Third rakah",
+   "ar": "الركعة الثالثة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.3"
+   ]
+  },
+  {
+   "k": "35fe4faf",
+   "en": "Fourth rakah",
+   "ar": "الركعة الرابعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.4"
+   ]
+  },
+  {
+   "k": "92c4ff52",
+   "en": "Fifth rakah",
+   "ar": "الركعة الخامسة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.5"
+   ]
+  },
+  {
+   "k": "cb433b99",
+   "en": "Sixth rakah",
+   "ar": "الركعة السادسة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.6"
+   ]
+  },
+  {
+   "k": "7e41dd57",
+   "en": "Seventh rakah",
+   "ar": "الركعة السابعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.7"
+   ]
+  },
+  {
+   "k": "d74fc320",
+   "en": "Eighth rakah",
+   "ar": "الركعة الثامنة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/ord.8"
+   ]
+  },
+  {
+   "k": "e7967372",
+   "en": "Choose another prayer",
+   "ar": "اختر صلاة أخرى",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/other"
+   ]
+  },
+  {
+   "k": "781961bc",
+   "en": "Pause",
+   "ar": "إيقاف مؤقت",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/pausePr",
+    "web/src/lessons/prayer/lesson.js#T/pause",
+    "web/src/lessons/wudu/lesson.js#T/pause"
+   ]
+  },
+  {
+   "k": "b988ad51",
+   "en": "Practise with me",
+   "ar": "تدرّب معي",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/practice"
+   ]
+  },
+  {
+   "k": "a7e95b66",
+   "en": "It shows what you say in the prayer, in order, in large type and calmly, so you can practise it before you pray.",
+   "ar": "يعرض لك ما تقوله في الصلاة بالترتيب، بخط كبير وبهدوء، لتتدرّب عليه قبل أن تصلي.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/practiceLead"
+   ]
+  },
+  {
+   "k": "4d59ea54",
+   "en": "For practice before the prayer",
+   "ar": "للتدرّب قبل الصلاة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/practiceNote"
+   ]
+  },
+  {
+   "k": "b3bd0b5a",
+   "en": "Resume",
+   "ar": "أكمل",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/resumePr",
+    "web/src/lessons/prayer/lesson.js#T/resume",
+    "web/src/lessons/wudu/lesson.js#T/resume"
+   ]
+  },
+  {
+   "k": "952f3754",
+   "en": "Start",
+   "ar": "ابدأ",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/start"
+   ]
+  },
+  {
+   "k": "51e4bf7f",
+   "en": "The times are from the prayer times screen, for your place.",
+   "ar": "الأوقات من شاشة المواقيت، لمكانك.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/timesNote"
+   ]
+  },
+  {
+   "k": "aa922af4",
+   "en": "Prayer times",
+   "ar": "شاشة المواقيت",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/timesOpen"
+   ]
+  },
+  {
+   "k": "24345a14",
+   "en": "Today",
+   "ar": "اليوم",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/today"
+   ]
+  },
+  {
+   "k": "61ac44aa",
+   "en": "ltr",
+   "ar": "rtl",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/dir",
+    "web/src/lessons/wudu/lesson.js#T/dir"
+   ]
+  },
+  {
+   "k": "5803b7f4",
+   "en": "More than one view",
+   "ar": "فيها أكثر من قول",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/disputedBadge",
+    "web/src/lessons/wudu/lesson.js#T/disputedBadge"
+   ]
+  },
+  {
+   "k": "9126a10c",
+   "en": "Scholars hold more than one view on this matter",
+   "ar": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/disputedText",
+    "web/src/lessons/wudu/lesson.js#T/disputedText"
+   ]
+  },
+  {
+   "k": "779b1d58",
+   "en": "What to do",
+   "ar": "ماذا تفعل",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/doH",
+    "web/src/lessons/wudu/lesson.js#T/doH"
+   ]
+  },
+  {
+   "k": "b870335f",
+   "en": "Grade and who graded",
+   "ar": "الدرجة ومن حكم",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/evParts.grade",
+    "web/src/lessons/wudu/lesson.js#T/evParts.grade"
+   ]
+  },
+  {
+   "k": "7de19cb6",
+   "en": "Narrator",
+   "ar": "الراوي",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/evParts.narrator",
+    "web/src/lessons/wudu/lesson.js#T/evParts.narrator"
+   ]
+  },
+  {
+   "k": "872037cb",
+   "en": "Source and number",
+   "ar": "المخرّج والرقم",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/evParts.takhrij",
+    "web/src/lessons/wudu/lesson.js#T/evParts.takhrij"
+   ]
+  },
+  {
+   "k": "70ad0fbe",
+   "en": "Example: Surat al-Ikhlas",
+   "ar": "مثال: سورة الإخلاص",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/example",
+    "web/src/lessons/wudu/lesson.js#T/example"
+   ]
+  },
+  {
+   "k": "189290d6",
+   "en": "The texts this description rests on",
+   "ar": "النصوص التي يقوم عليها هذا الوصف",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/feetEv",
+    "web/src/lessons/wudu/lesson.js#T/feetEv"
+   ]
+  },
+  {
+   "k": "d633f345",
+   "en": "The feet, close up",
+   "ar": "القدمان عن قرب",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/feetH"
+   ]
+  },
+  {
+   "k": "25174926",
+   "en": "The right foot upright, its toes toward the qibla; the left laid flat, and you sit on it.",
+   "ar": "اليمنى منصوبة وأصابعها إلى القبلة، واليسرى مفروشة تجلس عليها",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/feetLine.sit",
+    "web/src/lessons/wudu/lesson.js#T/feetLine.sit"
+   ]
+  },
+  {
+   "k": "b200c8e2",
+   "en": "Both feet upright, the tips of their toes on the ground toward the qibla.",
+   "ar": "القدمان منصوبتان، وأطراف أصابعهما على الأرض إلى القبلة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/feetLine.sujud",
+    "web/src/lessons/wudu/lesson.js#T/feetLine.sujud"
+   ]
+  },
+  {
+   "k": "e8bd2cdd",
+   "en": "From the HadeethEnc English translation of hadith",
+   "ar": "من فوائد الحديث في الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/feetLineSrc",
+    "web/src/lessons/wudu/lesson.js#T/feetLineSrc"
+   ]
+  },
+  {
+   "k": "cc7c45b8",
+   "en": "Ibn Baz’s words, not a hadith",
+   "ar": "من كلام ابن باز، لا من حديث",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/fromBinbaz",
+    "web/src/lessons/wudu/lesson.js#T/fromBinbaz"
+   ]
+  },
+  {
+   "k": "0f6efd0e",
+   "en": "From the HadeethEnc explanation",
+   "ar": "من شرح الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/fromExpl",
+    "web/src/lessons/prayer/lesson.js#T/fromHE",
+    "web/src/lessons/wudu/lesson.js#T/fromExpl",
+    "web/src/lessons/wudu/lesson.js#T/fromHE"
+   ]
+  },
+  {
+   "k": "cfd4130c",
+   "en": "From the hadith’s benefits in HadeethEnc",
+   "ar": "من فوائد الحديث في الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/fromHints",
+    "web/src/lessons/wudu/lesson.js#T/fromHints"
+   ]
+  },
+  {
+   "k": "5ab427de",
+   "en": "From the word meanings in HadeethEnc",
+   "ar": "من معاني الكلمات في الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/fromWords",
+    "web/src/lessons/wudu/lesson.js#T/fromWords"
+   ]
+  },
+  {
+   "k": "0f14a351",
+   "en": "The full text, as in HadeethEnc",
+   "ar": "النص كاملًا كما في الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/full",
+    "web/src/lessons/wudu/lesson.js#T/full"
+   ]
+  },
+  {
+   "k": "9a418d59",
+   "en": "Where no ruling is written here, we have not yet found a text on it in our sources.",
+   "ar": "ما لا حكم مكتوبًا عليه هنا، لم نجد له نصًا في مصادرنا بعد.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/groupsNone"
+   ]
+  },
+  {
+   "k": "32639365",
+   "en": "The right hand in the tashahhud, close up: the fingers closed and the index pointing",
+   "ar": "اليد اليمنى في التشهد عن قرب: الأصابع مقبوضة والسبابة مشيرة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/handAria",
+    "web/src/lessons/wudu/lesson.js#T/handAria"
+   ]
+  },
+  {
+   "k": "59455240",
+   "en": "The right hand in the tashahhud",
+   "ar": "اليد اليمنى في التشهد",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/handH",
+    "web/src/lessons/wudu/lesson.js#T/handH"
+   ]
+  },
+  {
+   "k": "6e918023",
+   "en": "The evidence",
+   "ar": "الدليل",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/howH",
+    "web/src/lessons/wudu/lesson.js#T/howH"
+   ]
+  },
+  {
+   "k": "7b148744",
+   "en": "Welcome. This lesson goes with you through the prayer, posture after posture, each with the text it rests on. The example is the two rakahs of Fajr. Move on with “Next” when you are ready.",
+   "ar": "أهلًا بك. هذا الدرس يمرّ معك على الصلاة هيئةً بعد هيئة، ومع كل هيئة النص الذي تقوم عليه. المثال ركعتا الفجر. تقدّم بزر «التالي» حين تكون مستعدًا.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/intro"
+   ]
+  },
+  {
+   "k": "2473e96b",
+   "en": "Introduction",
+   "ar": "تمهيد",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/kicker.0",
+    "web/src/lessons/wudu/lesson.js#T/kicker.0"
+   ]
+  },
+  {
+   "k": "eee94a18",
+   "en": "Appendix: an example from Dhuhr",
+   "ar": "ملحق: مثال من صلاة الظهر",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/kicker.3"
+   ]
+  },
+  {
+   "k": "f3f60044",
+   "en": "Appendix",
+   "ar": "ملحق",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/kicker.5",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.more/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.more/",
+    "web/src/lessons/wudu/lesson.js#T/kicker.4"
+   ]
+  },
+  {
+   "k": "c4de7475",
+   "en": "Listen to al-Fatiha",
+   "ar": "استمع للفاتحة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/listen",
+    "web/src/lessons/wudu/lesson.js#T/listen"
+   ]
+  },
+  {
+   "k": "3d5b23e0",
+   "en": "Loading the companion…",
+   "ar": "يُحمَّل الرفيق…",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/loading",
+    "web/src/lessons/wudu/lesson.js#T/loading"
+   ]
+  },
+  {
+   "k": "0efa3566",
+   "en": "The lesson and its texts",
+   "ar": "خريطة الدرس ونصوصه",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/mapH",
+    "web/src/lessons/wudu/lesson.js#T/mapH"
+   ]
+  },
+  {
+   "k": "39c472d0",
+   "en": "Meaning, from the HadeethEnc English translation as published",
+   "ar": "معناه من شرح موسوعة الأحاديث",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/meaningHadith",
+    "web/src/lessons/wudu/lesson.js#T/meaningHadith"
+   ]
+  },
+  {
+   "k": "edf98451",
+   "en": "There is no English translation of this hadith in our HadeethEnc data.",
+   "ar": "",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/noEn",
+    "web/src/lessons/wudu/lesson.js#T/noEn"
+   ]
+  },
+  {
+   "k": "fc3baa08",
+   "en": "There is no English text of this part in our HadeethEnc data; the Arabic is shown as stored.",
+   "ar": "",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/noEnPart",
+    "web/src/lessons/wudu/lesson.js#T/noEnPart"
+   ]
+  },
+  {
+   "k": "8a6651a4",
+   "en": "The companion could not be shown on this device.",
+   "ar": "تعذّر عرض الرفيق على هذا الجهاز.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/noGL",
+    "web/src/lessons/wudu/lesson.js#T/noGL"
+   ]
+  },
+  {
+   "k": "bcd38520",
+   "en": "No facial features",
+   "ar": "بلا ملامح وجه",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/noface",
+    "web/src/lessons/wudu/lesson.js#T/noface"
+   ]
+  },
+  {
+   "k": "a453b34c",
+   "en": "Don’t know al-Fatiha yet?",
+   "ar": "لا تحفظ الفاتحة بعد؟",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/nofatiha",
+    "web/src/lessons/wudu/lesson.js#T/nofatiha"
+   ]
+  },
+  {
+   "k": "03d2060c",
+   "en": "Placing the palms level with the shoulders has also been reported.",
+   "ar": "وورد أيضًا وضع الكفين حذو المنكبين",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/notes.palms",
+    "web/src/lessons/wudu/lesson.js#T/notes.palms"
+   ]
+  },
+  {
+   "k": "072c29e2",
+   "en": "Hadith scholars have discussed whether the wording “on his chest” is established.",
+   "ar": "وفي ثبوت لفظ «على صدره» كلام لأهل الحديث",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/notes.sadr",
+    "web/src/lessons/wudu/lesson.js#T/notes.sadr"
+   ]
+  },
+  {
+   "k": "afd856c1",
+   "en": "Some narrations add: «العلي العظيم».",
+   "ar": "وفي بعض الروايات زيادة: العلي العظيم",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/notes.ziyada"
+   ]
+  },
+  {
+   "k": "f364bb2a",
+   "en": "Open in HadeethEnc",
+   "ar": "افتحه في الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/openHadith",
+    "web/src/lessons/wudu/lesson.js#T/openHadith"
+   ]
+  },
+  {
+   "k": "308f8ec9",
+   "en": "Open the page",
+   "ar": "افتح الصفحة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/openPage",
+    "web/src/lessons/wudu/lesson.js#T/openPage"
+   ]
+  },
+  {
+   "k": "1a8907b0",
+   "en": "Open the ayah at its source",
+   "ar": "افتح الآية في موقعها",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/openQuran",
+    "web/src/lessons/wudu/lesson.js#T/openQuran"
+   ]
+  },
+  {
+   "k": "4c53a261",
+   "en": "Open al-Muyassar at its source",
+   "ar": "افتح التفسير الميسر في موقعه",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/openTafsir",
+    "web/src/lessons/wudu/lesson.js#T/openTafsir"
+   ]
+  },
+  {
+   "k": "407f792a",
+   "en": "Pronunciation, as the HadeethEnc English translation writes it",
+   "ar": "النطق كما كتبته الترجمة الإنجليزية في الموسوعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/pronH",
+    "web/src/lessons/wudu/lesson.js#T/pronH"
+   ]
+  },
+  {
+   "k": "e043cc15",
+   "en": "Transliteration · Quran Foundation",
+   "ar": "Transliteration · Quran Foundation",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/qfSrc",
+    "web/src/lessons/wudu/lesson.js#T/qfSrc"
+   ]
+  },
+  {
+   "k": "aa24ada1",
+   "en": "Qibla",
+   "ar": "القبلة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/qibla",
+    "web/src/lessons/wudu/lesson.js#T/qibla"
+   ]
+  },
+  {
+   "k": "2c575268",
+   "en": "Quran text, al-Muyassar and Sahih International: quran.ksu.edu.sa",
+   "ar": "نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/quranSrc",
+    "web/src/lessons/wudu/lesson.js#T/quranSrc"
+   ]
+  },
+  {
+   "k": "ef36821d",
+   "en": "What to recite",
+   "ar": "ماذا تقرأ",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/readH",
+    "web/src/lessons/wudu/lesson.js#T/readH"
+   ]
+  },
+  {
+   "k": "80ee4428",
+   "en": "The Muslim app does not give rulings on individual cases. You can put your question to the official qualified authority.",
+   "ar": "تطبيق «مسلم» لا يُصدر حكمًا على الحالات الفردية. يمكنك عرض سؤالك على الجهة الرسمية المختصة.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/referralBody",
+    "web/src/lessons/wudu/lesson.js#T/referralBody"
+   ]
+  },
+  {
+   "k": "dde8b86c",
+   "en": "General Presidency of Scholarly Research and Ifta",
+   "ar": "الرئاسة العامة للبحوث العلمية والإفتاء",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/referralButton",
+    "web/src/lessons/wudu/lesson.js#T/referralButton"
+   ]
+  },
+  {
+   "k": "0141d1d6",
+   "en": "In this rakah you repeat these steps:",
+   "ar": "وفي هذه الركعة تعيد هذه الخطوات:",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/repeat",
+    "web/src/lessons/wudu/lesson.js#T/repeat"
+   ]
+  },
+  {
+   "k": "32a7e146",
+   "en": "Replay the movement",
+   "ar": "أعد الحركة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/replay",
+    "web/src/lessons/wudu/lesson.js#T/replay"
+   ]
+  },
+  {
+   "k": "0abe967b",
+   "en": "Its ruling",
+   "ar": "حكمه",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/rulingH",
+    "web/src/lessons/wudu/lesson.js#T/rulingH"
+   ]
+  },
+  {
+   "k": "2e8569e3",
+   "en": "We have not yet found an explicit text on its ruling in our sources.",
+   "ar": "لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/rulingNone",
+    "web/src/lessons/wudu/lesson.js#T/rulingNone"
+   ]
+  },
+  {
+   "k": "bde191b2",
+   "en": "What to say",
+   "ar": "ماذا تقول",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/sayH",
+    "web/src/lessons/wudu/lesson.js#T/sayH"
+   ]
+  },
+  {
+   "k": "5a1a38ca",
+   "en": "Its meaning, as the HadeethEnc English translation of hadith 10945 words the salam to the left",
+   "ar": "",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/sayMeaningEn"
+   ]
+  },
+  {
+   "k": "0833812d",
+   "en": "What the prayer is not valid without",
+   "ar": "ما لا تصح الصلاة إلا به",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/see.minimum"
+   ]
+  },
+  {
+   "k": "538577f7",
+   "en": "The companion in prostration with seven dots on the places of prostration",
+   "ar": "الرفيق ساجدًا وعليه سبع نقاط على مواضع السجود",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/sevenAria",
+    "web/src/lessons/wudu/lesson.js#T/sevenAria"
+   ]
+  },
+  {
+   "k": "2a08bc8a",
+   "en": "The seven places of prostration",
+   "ar": "مواضع السجود السبعة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/sevenH",
+    "web/src/lessons/wudu/lesson.js#T/sevenH"
+   ]
+  },
+  {
+   "k": "c158d299",
+   "en": "1 forehead with nose · 2 and 3 the palms · 4 and 5 the knees · 6 and 7 the tips of the feet",
+   "ar": "١ الجبهة مع الأنف · ٢ و٣ الكفّان · ٤ و٥ الركبتان · ٦ و٧ أطراف القدمين",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/sevenLegend",
+    "web/src/lessons/wudu/lesson.js#T/sevenLegend"
+   ]
+  },
+  {
+   "k": "f50eb6ce",
+   "en": "Open the site",
+   "ar": "افتح الموقع",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/site",
+    "web/src/lessons/wudu/lesson.js#T/site"
+   ]
+  },
+  {
+   "k": "9a6293e9",
+   "en": "Al-Durar Al-Saniyyah (dorar.net)",
+   "ar": "الدرر السنية",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/srcName.dorar",
+    "web/src/lessons/wudu/lesson.js#T/srcName.dorar"
+   ]
+  },
+  {
+   "k": "90c7e39f",
+   "en": "sunnah.com",
+   "ar": "sunnah.com",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/srcName.sunnah",
+    "web/src/lessons/wudu/lesson.js#T/srcName.sunnah"
+   ]
+  },
+  {
+   "k": "8c4f3272",
+   "en": "Prayer",
+   "ar": "الصلاة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tableH.0",
+    "web/src/lessons/wudu/lesson.js#T/tableH.0"
+   ]
+  },
+  {
+   "k": "d09e985c",
+   "en": "Rakahs",
+   "ar": "الركعات",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tableH.1",
+    "web/src/lessons/wudu/lesson.js#T/tableH.1"
+   ]
+  },
+  {
+   "k": "226d98be",
+   "en": "Recitation",
+   "ar": "القراءة",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tableH.2",
+    "web/src/lessons/wudu/lesson.js#T/tableH.2"
+   ]
+  },
+  {
+   "k": "2cefce14",
+   "en": "First tashahhud",
+   "ar": "التشهد الأول",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tableH.3",
+    "web/src/lessons/wudu/lesson.js#T/tableH.3"
+   ]
+  },
+  {
+   "k": "f67e06bf",
+   "en": "Tawarruk",
+   "ar": "التورّك",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tableH.4",
+    "web/src/lessons/wudu/lesson.js#T/tableH.4"
+   ]
+  },
+  {
+   "k": "94041628",
+   "en": "The table’s words are ours; their evidence is listed under it.",
+   "ar": "كلمات الجدول من كتابتنا، وأدلتها في «الدليل» تحته.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tableNote",
+    "web/src/lessons/wudu/lesson.js#T/tableNote"
+   ]
+  },
+  {
+   "k": "29ffc3e6",
+   "en": "Tap any ayah to see its tafsir.",
+   "ar": "المس أي آية لترى تفسيرها.",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/tapAyah",
+    "web/src/lessons/wudu/lesson.js#T/tapAyah"
+   ]
+  },
+  {
+   "k": "ba9197f9",
+   "en": "Then finish with these steps:",
+   "ar": "ثم تكمل بهذه الخطوات:",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/then",
+    "web/src/lessons/wudu/lesson.js#T/then"
+   ]
+  },
+  {
+   "k": "8c7c3176",
+   "en": "Transliteration",
+   "ar": "النطق",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#T/translitH",
+    "web/src/lessons/wudu/lesson.js#T/translitH"
+   ]
+  },
+  {
+   "k": "a4f11516",
+   "en": "The batch’s texts",
+   "ar": "نصوص الدفعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#steps.0.title/",
+    "web/src/lessons/prayer/template.js#textsStep.return.title/"
+   ]
+  },
+  {
+   "k": "c16c15b2",
+   "en": "The follower reciting al-Fatiha",
+   "ar": "قراءة المأموم الفاتحة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.box.fread/",
+    "web/src/lessons/prayer/prayers-batch-1.json#steps.0.boxes.fread.topic/",
+    "web/src/lessons/prayer/template.js#WORDS.box.fread/"
+   ]
+  },
+  {
+   "k": "ed6903ec",
+   "en": "The blessing on the Prophet after the first tashahhud",
+   "ar": "الصلاة على النبي ﷺ بعد التشهد الأول",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.box.salat1/",
+    "web/src/lessons/prayer/prayers-batch-1.json#steps.0.boxes.salat1.topic/",
+    "web/src/lessons/prayer/template.js#WORDS.box.salat1/"
+   ]
+  },
+  {
+   "k": "805cfc43",
+   "en": "Seeking refuge in the rakahs after the first",
+   "ar": "التعوذ في الركعات بعد الأولى",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.box.taawwudh/",
+    "web/src/lessons/prayer/prayers-batch-1.json#steps.0.boxes.taawwudh.topic/",
+    "web/src/lessons/prayer/template.js#WORDS.box.taawwudh/"
+   ]
+  },
+  {
+   "k": "439d3215",
+   "en": "Al-Fatiha alone, quietly.",
+   "ar": "الفاتحة وحدها، سرًّا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.alone/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.alone/"
+   ]
+  },
+  {
+   "k": "9c9c58e1",
+   "en": "As you rise, you say only: Rabbana wa laka al-hamd.",
+   "ar": "تقول عند الرفع: ربنا ولك الحمد، وحدها",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.f.itidal/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.f.itidal/"
+   ]
+  },
+  {
+   "k": "afbc1f8f",
+   "en": "Recite al-Fatiha, then listen to your imam.",
+   "ar": "تقرأ الفاتحة ثم تنصت لإمامك",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.f.jahr/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.f.jahr/"
+   ]
+  },
+  {
+   "k": "a249ad50",
+   "en": "Seek refuge and say the basmala quietly, then recite al-Fatiha and what is easy of the Quran aloud.",
+   "ar": "تتعوّذ وتبسمل سرًّا، ثم تقرأ الفاتحة وما تيسر من القرآن جهرًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.jahr/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.jahr/"
+   ]
+  },
+  {
+   "k": "0065dd90",
+   "en": "Say the basmala quietly, then recite al-Fatiha and what is easy of the Quran aloud.",
+   "ar": "تبسمل سرًّا، ثم تقرأ الفاتحة وما تيسر من القرآن جهرًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.jahr2/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.jahr2/"
+   ]
+  },
+  {
+   "k": "b2f69209",
+   "en": "After the second prostration of the second rakah, do not stand up: raise your head saying the takbir and sit for the last tashahhud.",
+   "ar": "بعد السجدة الثانية من الركعة الثانية لا تقم، بل ارفع رأسك مكبّرًا واجلس للتشهد الأخير",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.last2/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.last2/"
+   ]
+  },
+  {
+   "k": "314635a0",
+   "en": "Al-Fatiha, then what is easy of the Quran, quietly.",
+   "ar": "الفاتحة ثم ما تيسر من القرآن، سرًّا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.sirr/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.sirr/"
+   ]
+  },
+  {
+   "k": "f9440181",
+   "en": "Stand up for the third rakah saying the takbir and raising your hands.",
+   "ar": "قم إلى الثالثة مكبّرًا رافعًا يديك",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.stand3/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.stand3/"
+   ]
+  },
+  {
+   "k": "6665bca3",
+   "en": "After the second prostration of the second rakah, do not stand up: raise your head saying the takbir and sit for the first tashahhud.",
+   "ar": "بعد السجدة الثانية من الركعة الثانية لا تقم، بل ارفع رأسك مكبّرًا واجلس للتشهد الأول",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.tash1/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.tash1/"
+   ]
+  },
+  {
+   "k": "c9d89452",
+   "en": "After the second prostration of the third rakah, do not stand up: raise your head saying the takbir and sit for the last tashahhud in tawarruk.",
+   "ar": "بعد السجدة الثانية من الركعة الثالثة لا تقم، بل ارفع رأسك مكبّرًا واجلس للتشهد الأخير متورّكًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.tawarruk3/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.tawarruk3/"
+   ]
+  },
+  {
+   "k": "d4ef7c7e",
+   "en": "After the second prostration of the fourth rakah, do not stand up: raise your head saying the takbir and sit for the last tashahhud in tawarruk.",
+   "ar": "بعد السجدة الثانية من الركعة الرابعة لا تقم، بل ارفع رأسك مكبّرًا واجلس للتشهد الأخير متورّكًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.cue.tawarruk4/",
+    "web/src/lessons/prayer/template.js#WORDS.cue.tawarruk4/"
+   ]
+  },
+  {
+   "k": "0772a798",
+   "en": "You seek refuge, say the basmala and recite al-Fatiha quietly, then listen to your imam.",
+   "ar": "تتعوّذ وتبسمل وتقرأ الفاتحة سرًّا، ثم تنصت لإمامك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.fatiha.f1/",
+    "web/src/lessons/prayer/template.js#WORDS.do.fatiha.f1/"
+   ]
+  },
+  {
+   "k": "29225fe3",
+   "en": "You say the basmala and recite al-Fatiha quietly, then listen to your imam.",
+   "ar": "تبسمل وتقرأ الفاتحة سرًّا، ثم تنصت لإمامك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.fatiha.f2/",
+    "web/src/lessons/prayer/template.js#WORDS.do.fatiha.f2/"
+   ]
+  },
+  {
+   "k": "316e55c6",
+   "en": "You seek refuge and say the basmala quietly, in Ibn Baz’s words below, then recite al-Fatiha aloud standing, then say: Amin.",
+   "ar": "تتعوّذ وتبسمل سرًّا، ثم تقرأ الفاتحة جهرًا وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.fatiha.jahr1/",
+    "web/src/lessons/prayer/template.js#WORDS.do.fatiha.jahr1/"
+   ]
+  },
+  {
+   "k": "e5168135",
+   "en": "You say the basmala quietly, in Ibn Baz’s words below, then recite al-Fatiha aloud standing, then say: Amin.",
+   "ar": "تبسمل سرًّا، ثم تقرأ الفاتحة جهرًا وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.fatiha.jahr2/",
+    "web/src/lessons/prayer/template.js#WORDS.do.fatiha.jahr2/"
+   ]
+  },
+  {
+   "k": "8ee6ba91",
+   "en": "You seek refuge, say the basmala and recite al-Fatiha quietly, standing, then say: Amin.",
+   "ar": "تتعوّذ وتبسمل وتقرأ الفاتحة سرًّا وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.fatiha.sirr1/",
+    "web/src/lessons/prayer/template.js#WORDS.do.fatiha.sirr1/"
+   ]
+  },
+  {
+   "k": "6f8aec86",
+   "en": "You say the basmala and recite al-Fatiha quietly, standing, then say: Amin.",
+   "ar": "تبسمل وتقرأ الفاتحة سرًّا وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.fatiha.sirr2/",
+    "web/src/lessons/prayer/template.js#WORDS.do.fatiha.sirr2/"
+   ]
+  },
+  {
+   "k": "6c295d3f",
+   "en": "You make ablution, then stand facing the qibla, intending the {name} prayer in your heart.",
+   "ar": "تتوضأ، ثم تقف مستقبل القبلة ناويًا صلاة {name} بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.intro/",
+    "web/src/lessons/prayer/template.js#WORDS.do.intro/"
+   ]
+  },
+  {
+   "k": "1144f715",
+   "en": "You raise your head and sit briefly, then rise for the fourth rakah.",
+   "ar": "ترفع رأسك وتجلس جلسة خفيفة، ثم تقوم للركعة الرابعة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.istiraha4/",
+    "web/src/lessons/prayer/template.js#WORDS.do.istiraha4/"
+   ]
+  },
+  {
+   "k": "d8ac713d",
+   "en": "You stand up for the second rakah saying the takbir, and place your right hand on your left hand.",
+   "ar": "تقوم للركعة الثانية مكبّرًا، وتضع يدك اليمنى على يدك اليسرى.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.stand2/",
+    "web/src/lessons/prayer/template.js#WORDS.do.stand2/"
+   ]
+  },
+  {
+   "k": "6d63414c",
+   "en": "You stand up for the third rakah saying the takbir and raising your hands, then place your right hand on your left hand.",
+   "ar": "تقوم إلى الثالثة مكبّرًا رافعًا يديك، ثم تضع يدك اليمنى على يدك اليسرى.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.stand3/",
+    "web/src/lessons/prayer/template.js#WORDS.do.stand3/"
+   ]
+  },
+  {
+   "k": "24e2b457",
+   "en": "You stand up for the fourth rakah saying the takbir, and place your right hand on your left hand.",
+   "ar": "تقوم إلى الرابعة مكبّرًا، وتضع يدك اليمنى على يدك اليسرى.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.stand4/",
+    "web/src/lessons/prayer/template.js#WORDS.do.stand4/"
+   ]
+  },
+  {
+   "k": "163c802f",
+   "en": "You sit in tawarruk, your hands on your thighs, closing the fingers of your right hand and pointing with its index finger.",
+   "ar": "تجلس متورّكًا، ويداك على فخذيك، وتقبض أصابع يدك اليمنى وتشير بسبابتها.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.do.tawarruk/",
+    "web/src/lessons/prayer/template.js#WORDS.do.tawarruk/"
+   ]
+  },
+  {
+   "k": "9282427e",
+   "en": "Welcome. This lesson goes with you through the {name} prayer rakah by rakah, each rakah with all its steps, and each step with the text it rests on. Move on with “Next” when you are ready.",
+   "ar": "أهلًا بك. هذا الدرس يمرّ معك على صلاة {name} ركعةً ركعة، وكل ركعة بخطواتها كلها، ومع كل خطوة النص الذي تقوم عليه. تقدّم بزر «التالي» حين تكون مستعدًا.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.intro/",
+    "web/src/lessons/prayer/template.js#WORDS.intro/"
+   ]
+  },
+  {
+   "k": "67b59e7b",
+   "en": "Sitting between the prostrations",
+   "ar": "الجلسة بين السجدتين",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.jalsa/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.jalsa/"
+   ]
+  },
+  {
+   "k": "742f03c3",
+   "en": "Standing",
+   "ar": "القيام",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.stand/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.stand/"
+   ]
+  },
+  {
+   "k": "d1556dc9",
+   "en": "The opening takbir",
+   "ar": "تكبيرة الإحرام",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.takbir/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.takbir/"
+   ]
+  },
+  {
+   "k": "cf4fa8aa",
+   "en": "Aloud",
+   "ar": "جهرًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.tag.jahr/",
+    "web/src/lessons/prayer/template.js#WORDS.tag.jahr/"
+   ]
+  },
+  {
+   "k": "b41e2d13",
+   "en": "Quietly",
+   "ar": "سرًّا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.tag.sirr/",
+    "web/src/lessons/prayer/template.js#WORDS.tag.sirr/"
+   ]
+  },
+  {
+   "k": "0fe7d02e",
+   "en": "Standing for the third rakah",
+   "ar": "القيام للركعة الثالثة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.title.stand3/",
+    "web/src/lessons/prayer/template.js#WORDS.title.stand3/"
+   ]
+  },
+  {
+   "k": "6104816b",
+   "en": "Standing for the fourth rakah",
+   "ar": "القيام للركعة الرابعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.title.stand4/",
+    "web/src/lessons/prayer/template.js#WORDS.title.stand4/"
+   ]
+  },
+  {
+   "k": "747775aa",
+   "en": "The first prostration",
+   "ar": "السجدة الأولى",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.title.sujud1/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.sujud1/",
+    "web/src/lessons/prayer/template.js#WORDS.title.sujud1/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.sujud1/"
+   ]
+  },
+  {
+   "k": "3c0f9b34",
+   "en": "Al-Fatiha alone, and at times something more (in Dhuhr especially), in Ibn Baz’s words",
+   "ar": "الفاتحة وحدها، والزيادة أحيانًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.alone/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.alone/"
+   ]
+  },
+  {
+   "k": "7af3390f",
+   "en": "Seeking refuge and the basmala quietly, in Ibn Baz’s words",
+   "ar": "التعوذ والبسملة سرًّا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.basmala/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.basmala/"
+   ]
+  },
+  {
+   "k": "444ab176",
+   "en": "The follower recites al-Fatiha, then listens to the imam, in Ibn Baz’s words",
+   "ar": "قراءة المأموم",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.follower/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.follower/"
+   ]
+  },
+  {
+   "k": "b074a688",
+   "en": "The takbir with the resting sit: either way, in Ibn Baz’s words",
+   "ar": "التكبير مع جلسة الاستراحة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.istiraha/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.istiraha/"
+   ]
+  },
+  {
+   "k": "60aa34ae",
+   "en": "After the first tashahhud: the blessing on the Prophet is better, in Ibn Baz’s words",
+   "ar": "بعد التشهد الأول",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.salat1/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.salat1/"
+   ]
+  },
+  {
+   "k": "f4eb25a5",
+   "en": "Quietly still means with the tongue moving, in Ibn Baz’s words",
+   "ar": "معنى «سرًّا»",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.sirr/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.sirr/"
+   ]
+  },
+  {
+   "k": "19f85dd0",
+   "en": "How to sit in tawarruk",
+   "ar": "صفة التورّك",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.tawarruk/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.tawarruk/"
+   ]
+  },
+  {
+   "k": "2de7c8da",
+   "en": "A woman recites aloud too, unless men not of her family are near, in Ibn Baz’s words",
+   "ar": "جهر المرأة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-1.json#words.topic.women/",
+    "web/src/lessons/prayer/template.js#WORDS.topic.women/"
+   ]
+  },
+  {
+   "k": "4b15f602",
+   "en": "You perform ablution for the prayer when you are not in a state of ablution, as Allah commands in His Book and as the Prophet performed it.",
+   "ar": "تتوضأ للصلاة إذا لم تكن على وضوء، كما أمر الله في كتابه، وكما توضأ النبي ﷺ.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.0.do/"
+   ]
+  },
+  {
+   "k": "46d3f096",
+   "en": "The ayah of ablution",
+   "ar": "آية الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.0.how.0.topic/",
+    "web/src/lessons/wudu-data.json#steps.10.how.0.topic/"
+   ]
+  },
+  {
+   "k": "4e83eb34",
+   "en": "In your heart, you intend to perform ablution for the prayer.",
+   "ar": "تنوي بقلبك أنك تتوضأ للصلاة.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.1.do/"
+   ]
+  },
+  {
+   "k": "babd3c29",
+   "en": "You do the parts in the order of the ayah, one after another.",
+   "ar": "تأتي بالأعضاء على ترتيبها في الآية، متتابعة.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.10.do/"
+   ]
+  },
+  {
+   "k": "48903044",
+   "en": "One after another",
+   "ar": "الموالاة",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.10.how.2.topic/",
+    "web/src/lessons/wudu-data.json#steps.10.how.3.note/"
+   ]
+  },
+  {
+   "k": "c8004e24",
+   "en": "Abu Dawud 175",
+   "ar": "أبو داود 175",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.10.how.3.label/"
+   ]
+  },
+  {
+   "k": "c2534c2d",
+   "en": "The order, one after another",
+   "ar": "الترتيب والتتابع",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.10.title/"
+   ]
+  },
+  {
+   "k": "54869ec1",
+   "en": "When you finish the ablution, you say the two testimonies.",
+   "ar": "إذا أتممت الوضوء قلت الشهادتين.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.do/"
+   ]
+  },
+  {
+   "k": "96c93807",
+   "en": "The Prophet’s words, as the HadeethEnc explanation shows",
+   "ar": "من قول النبي ﷺ، كما يبيّن شرح الموسوعة",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.how.0.speaker/"
+   ]
+  },
+  {
+   "k": "fadbe7b9",
+   "en": "Two rakahs after ablution",
+   "ar": "ركعتان بعد الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.how.1.topic/"
+   ]
+  },
+  {
+   "k": "65f550d3",
+   "en": "At-Tirmidhi 55",
+   "ar": "الترمذي 55",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.notes.0.ref.label/"
+   ]
+  },
+  {
+   "k": "009c44e6",
+   "en": "Hadith scholars differ on the grade of this addition",
+   "ar": "وفي درجة هذه الزيادة خلاف بين المحدّثين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.notes.0.text/"
+   ]
+  },
+  {
+   "k": "31d7436b",
+   "en": "What the one who performs ablution says, in the Prophet’s words in the same hadith",
+   "ar": "ما يقوله المتوضئ، في قول النبي ﷺ في الحديث نفسه",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.say.speaker/"
+   ]
+  },
+  {
+   "k": "006bf170",
+   "en": "After the ablution",
+   "ar": "بعد الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.11.title/"
+   ]
+  },
+  {
+   "k": "f57ba683",
+   "en": "You wash each part once, twice or three times, and wipe the head once.",
+   "ar": "تغسل كل عضو مرة أو مرتين أو ثلاثًا، وتمسح الرأس مرة.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.do/"
+   ]
+  },
+  {
+   "k": "d9c76878",
+   "en": "Once",
+   "ar": "مرة",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.how.0.topic/"
+   ]
+  },
+  {
+   "k": "ccfdecde",
+   "en": "Twice",
+   "ar": "مرتين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.how.1.topic/"
+   ]
+  },
+  {
+   "k": "8e725a02",
+   "en": "Three times",
+   "ar": "ثلاثًا",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.how.2.topic/"
+   ]
+  },
+  {
+   "k": "39832701",
+   "en": "An-Nasa’i 140",
+   "ar": "النسائي 140",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.how.3.label/"
+   ]
+  },
+  {
+   "k": "96f736bd",
+   "en": "More than three times",
+   "ar": "الزيادة على الثلاث",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.how.3.note/",
+    "web/src/lessons/wudu-data.json#steps.12.rulings.2.topic/"
+   ]
+  },
+  {
+   "k": "6219629e",
+   "en": "Once, twice or three times",
+   "ar": "مرة أو مرتين أو ثلاثًا",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.12.title/"
+   ]
+  },
+  {
+   "k": "2e4fe7df",
+   "en": "You perform your ablution well.",
+   "ar": "تُحسن وضوءك.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.13.do/"
+   ]
+  },
+  {
+   "k": "850a4f20",
+   "en": "The virtue of ablution",
+   "ar": "فضل الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.13.title/"
+   ]
+  },
+  {
+   "k": "61edc64a",
+   "en": "You mention the name of Allah as you begin the ablution.",
+   "ar": "تذكر اسم الله عند بدء الوضوء.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.2.do/"
+   ]
+  },
+  {
+   "k": "4d77dcb2",
+   "en": "The hadith’s grade",
+   "ar": "درجة الحديث",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.2.khilaf.texts.3.topic/"
+   ]
+  },
+  {
+   "k": "d4c5aeac",
+   "en": "The ruling on mentioning the name of Allah in ablution",
+   "ar": "حكم التسمية في الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.2.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "2437093b",
+   "en": "Mentioning the name of Allah",
+   "ar": "التسمية",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.2.title/"
+   ]
+  },
+  {
+   "k": "8f9aec78",
+   "en": "You wash your hands three times.",
+   "ar": "تغسل كفيك ثلاث مرات.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.3.do/"
+   ]
+  },
+  {
+   "k": "e17e245e",
+   "en": "On waking from sleep",
+   "ar": "عند القيام من النوم",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.3.how.2.topic/",
+    "web/src/lessons/wudu-data.json#steps.3.how.3.topic/",
+    "web/src/lessons/wudu-data.json#steps.3.rulings.1.topic/",
+    "web/src/lessons/wudu-data.json#steps.3.rulings.2.topic/"
+   ]
+  },
+  {
+   "k": "bdebbdc8",
+   "en": "Washing the hands",
+   "ar": "غسل الكفين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.3.title/"
+   ]
+  },
+  {
+   "k": "de780c2e",
+   "en": "You take a handful of water, rinse your mouth from it and draw it into your nose, then blow it out, three times.",
+   "ar": "تأخذ غرفة من الماء فتتمضمض منها وتستنشق ثم تستنثر، ثلاث مرات.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.4.do/"
+   ]
+  },
+  {
+   "k": "ada515f1",
+   "en": "Performing ablution thoroughly",
+   "ar": "إسباغ الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.4.how.3.topic/"
+   ]
+  },
+  {
+   "k": "1d233d7d",
+   "en": "How the mouth and nose are rinsed",
+   "ar": "صفة المضمضة والاستنشاق",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.4.how.4.topic/"
+   ]
+  },
+  {
+   "k": "7fa04884",
+   "en": "Rinsing the mouth and the nose",
+   "ar": "المضمضة والاستنشاق",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.4.title/"
+   ]
+  },
+  {
+   "k": "b3fa9505",
+   "en": "You wash your face three times: from the hairline to the lower end of the beard and chin, and from ear to ear.",
+   "ar": "تغسل وجهك ثلاث مرات: من منابت شعر الرأس إلى ما نزل من اللحية والذقن، ومن الأذن إلى الأذن.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.5.do/"
+   ]
+  },
+  {
+   "k": "1dc8be14",
+   "en": "The boundaries of the parts",
+   "ar": "حدود الأعضاء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.5.how.1.topic/",
+    "web/src/lessons/wudu-data.json#steps.6.how.2.topic/"
+   ]
+  },
+  {
+   "k": "67d6d29a",
+   "en": "Washing the face",
+   "ar": "غسل الوجه",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.5.title/"
+   ]
+  },
+  {
+   "k": "7c374a35",
+   "en": "You roll your sleeve up above the elbow, then wash your right arm from the fingertips up to and including the elbow, three times, then the left in the same way.",
+   "ar": "تشمّر كمّك فوق المرفق، ثم تغسل يدك اليمنى من أطراف الأصابع حتى تُدخل المرفق في الغسل، ثلاثًا، ثم اليسرى مثلها.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.6.do/"
+   ]
+  },
+  {
+   "k": "1b90516d",
+   "en": "The elbow is washed with the arm",
+   "ar": "المرفق داخل في الغسل",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.6.how.3.topic/",
+    "web/src/lessons/wudu-data.json#steps.6.how.4.topic/"
+   ]
+  },
+  {
+   "k": "6e32037b",
+   "en": "Bringing the forearms out to wash them",
+   "ar": "إخراج الذراعين للغسل",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.6.how.5.topic/"
+   ]
+  },
+  {
+   "k": "a328244c",
+   "en": "Beginning with the right",
+   "ar": "البدء باليمنى",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.6.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "072d9dcb",
+   "en": "Washing the arms to the elbows",
+   "ar": "غسل اليدين إلى المرفقين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.6.title/"
+   ]
+  },
+  {
+   "k": "beb768e0",
+   "en": "You wipe your head once with both hands: from the front of it to the nape, then back to where you began.",
+   "ar": "تمسح رأسك بيديك مرة واحدة: تبدأ بمقدَّمه إلى قفاك، ثم تردّهما إلى حيث بدأت.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.7.do/"
+   ]
+  },
+  {
+   "k": "7f3c9572",
+   "en": "Wiping the head",
+   "ar": "مسح الرأس",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.7.title/"
+   ]
+  },
+  {
+   "k": "c5166b9c",
+   "en": "You wipe your ears together with your head, a wiping, not a washing: you put your index fingers into your ears and wipe their backs with your thumbs.",
+   "ar": "تمسح أذنيك مع رأسك، مسحًا لا غسلًا: تُدخل سبابتيك في أذنيك وتمسح بإبهاميك ظاهرهما.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.8.do/"
+   ]
+  },
+  {
+   "k": "cdcfa3fa",
+   "en": "Wiping is not washing",
+   "ar": "المسح غير الغسل",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.8.how.1.topic/"
+   ]
+  },
+  {
+   "k": "df565878",
+   "en": "An-Nasa’i 102",
+   "ar": "النسائي 102",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.8.how.2.label/"
+   ]
+  },
+  {
+   "k": "d94986d9",
+   "en": "How the ears are wiped",
+   "ar": "صفة مسح الأذنين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.8.how.2.note/"
+   ]
+  },
+  {
+   "k": "6ef28ae8",
+   "en": "The water for the ears",
+   "ar": "ماء الأذنين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.8.khilaf.topic/"
+   ]
+  },
+  {
+   "k": "3d7ea6dd",
+   "en": "Wiping the ears",
+   "ar": "مسح الأذنين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.8.title/"
+   ]
+  },
+  {
+   "k": "e36b9787",
+   "en": "You wash your right foot up to and including the ankles, three times, then the left, without leaving any part of the heel unwashed.",
+   "ar": "تغسل رجلك اليمنى حتى تُدخل الكعبين، ثلاثًا، ثم اليسرى، ولا تترك من العقب شيئًا.",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.9.do/"
+   ]
+  },
+  {
+   "k": "ea4de837",
+   "en": "The sitting in the drawing is only to show the heel; it is not part of how ablution is done",
+   "ar": "الجلوس في الرسم ليظهر العقب، وليس من صفة الوضوء",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.9.drawnote/"
+   ]
+  },
+  {
+   "k": "493decfa",
+   "en": "Not even a nail’s breadth left",
+   "ar": "لا يُترك موضع ظفر",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.9.how.3.topic/"
+   ]
+  },
+  {
+   "k": "1c7ef51b",
+   "en": "Washing the feet to the ankles",
+   "ar": "غسل الرجلين إلى الكعبين",
+   "ids": [
+    "web/src/lessons/wudu-data.json#steps.9.title/"
+   ]
+  },
+  {
+   "k": "40f3e282",
+   "en": "The right hand at the ear: the index in the ear, the thumb behind it",
+   "ar": "اليد اليمنى عند الأذن: السبابة في الأذن، والإبهام خلفها",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/earAria"
+   ]
+  },
+  {
+   "k": "6492e044",
+   "en": "The ear, close up",
+   "ar": "الأذن عن قرب",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/earH"
+   ]
+  },
+  {
+   "k": "f563da4b",
+   "en": "The index inside the ear, the thumb on its back.",
+   "ar": "السبابة داخل الأذن، والإبهام على ظاهرها",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/earLine"
+   ]
+  },
+  {
+   "k": "d83f3ed6",
+   "en": "The right arm, close up: the sleeve rolled up above the elbow, the left hand washing the arm up over the elbow",
+   "ar": "الذراع اليمنى عن قرب: الكمّ مشمّر فوق المرفق، واليد اليسرى تغسل الذراع حتى تتجاوز المرفق",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/elbowAria"
+   ]
+  },
+  {
+   "k": "69a28298",
+   "en": "The elbow, close up",
+   "ar": "المرفق عن قرب",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/elbowH"
+   ]
+  },
+  {
+   "k": "09eeb071",
+   "en": "The sleeve rolled up above the elbow, and the elbow washed with the arm.",
+   "ar": "الكمّ مشمّر فوق المرفق، والمرفق داخل في الغسل",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/elbowLine"
+   ]
+  },
+  {
+   "k": "bf1b16cb",
+   "en": "The heel, close up",
+   "ar": "العقب عن قرب",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/feetH"
+   ]
+  },
+  {
+   "k": "fe963ff1",
+   "en": "Welcome. This lesson goes with you through ablution, step after step, each with the text it rests on. Move on with “Next” when you are ready.",
+   "ar": "أهلًا بك. هذا الدرس يمرّ معك على الوضوء خطوةً بعد خطوة، ومع كل خطوة النص الذي تقوم عليه. تقدّم بزر «التالي» حين تكون مستعدًا.",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/intro"
+   ]
+  },
+  {
+   "k": "c5587a0d",
+   "en": "Before washing",
+   "ar": "قبل الغسل",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/kicker.1"
+   ]
+  },
+  {
+   "k": "c087b8e5",
+   "en": "The parts of ablution",
+   "ar": "أعضاء الوضوء",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/kicker.2"
+   ]
+  },
+  {
+   "k": "18a88df1",
+   "en": "Finishing",
+   "ar": "الختام",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/kicker.3"
+   ]
+  },
+  {
+   "k": "2c924e30",
+   "en": "Note",
+   "ar": "تنبيه",
+   "ids": [
+    "web/src/lessons/wudu/lesson.js#T/noticeH"
+   ]
+  }
+ ]
+}

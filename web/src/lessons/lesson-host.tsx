@@ -2,7 +2,8 @@
 // relay/w1/<lesson>/src/lesson.js) draws into one element that React leaves alone, as it drew into its page. The app
 // gives it the content language, the frame words of the eight machine-translated interfaces (chrome.ts), its routes
 // (an in-app link opens the app's screen), the hadith and ayah texts by id from our server (texts.js), and al-Fatiha's
-// transliteration when our server sends it.
+// transliteration when our server sends it. In every other interface language the lesson's own words come translated
+// (tr.ts, add-on 0072-add157 §7): the lesson is drawn once they are loaded.
 // Imported by the lesson pages only: it is in their lazy chunks.
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -10,6 +11,7 @@ import type { Lang } from '../../../shared/api'
 import { api } from '../api/base'
 import { openToday } from '../v2/daily/Screen'
 import { CHROME, contentLang, type Chrome } from './chrome'
+import { loadLessonTr, type LessonTr } from './tr'
 import { hasRoute } from './registry'
 import { ListenAyah, ListenText } from '../listen/Listen'
 import type { SpeakGuard, SpeakRole } from '../listen/guard'
@@ -25,6 +27,8 @@ export type MountOptions = {
   lang: 'ar' | 'en'
   /** the interface's own frame words when it is neither Arabic nor English */
   chrome?: Chrome
+  /** the lesson's own words in the interface's language when it is neither Arabic nor English (tr.ts) */
+  tr?: LessonTr
   navigate: (href: string) => void
   hasRoute: (href: string) => boolean
   scrollTop: () => void
@@ -186,14 +190,28 @@ export function LessonHost({
     if (!l?.lessonCards) return
     setDeck(l.lessonCards().then((cs) => (cs.length ? lessonDeck(cs, lang, data, title, cardsStrings(lang).wholeLesson, `muslim-cards-${id}-all`) : null)))
   }
+  // the lesson's own words in the interface's language (tr.ts): undefined while they load, null where there are none
+  const [tr, setTr] = useState<{ lang: Lang; tr: LessonTr | null } | undefined>(undefined)
+  useEffect(() => {
+    let alive = true
+    void loadLessonTr(lang).then((x) => {
+      if (alive) setTr({ lang, tr: x })
+    })
+    return () => {
+      alive = false
+    }
+  }, [lang])
+  const ready = tr?.lang === lang
+  const own = tr && tr.lang === lang ? tr.tr : null
   useEffect(() => {
     const root = ref.current
-    if (!root) return
+    if (!root || !ready) return
     const content = contentLang(lang)
     const lesson = mount(root, {
       data,
       lang: content,
       chrome: content === 'en' && lang !== 'en' ? CHROME[lang] : undefined,
+      tr: content === 'en' && own ? own : undefined,
       navigate: goApp,
       hasRoute,
       scrollTop,
@@ -217,7 +235,7 @@ export function LessonHost({
       setSlots([])
       setCardSlots([])
     }
-  }, [lang, data, mount, translitSura, listen, cards, more, onMounted])
+  }, [lang, ready, own, data, mount, translitSura, listen, cards, more, onMounted])
   // the page's stylesheet is scoped to #lsn-<id> (scripts/lessons/build.mjs): an id, so the app's classes do not reach in
   return (
     <div className="lsn-frame">

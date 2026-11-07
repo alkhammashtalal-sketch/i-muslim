@@ -15,12 +15,15 @@ export function photoFor(lesson, key) {
   return PHOTOS.photos.find((p) => p.lesson === lesson && p.steps.includes(key)) ?? null
 }
 
-/** The photo's figure, built with the lesson page's own DOM helper h(tag, attrs, ...kids); lang 'ar' or 'en'. */
-export function photoBlock(h, lesson, key, lang) {
+/** The photo's figure, built with the lesson page's own DOM helper h(tag, attrs, ...kids); lang 'ar' or 'en'; tr the
+ *  lesson's words in the interface's language (../tr.ts), or null. */
+export function photoBlock(h, lesson, key, lang, tr = null) {
   const p = photoFor(lesson, key)
   if (!p) return null
-  const w = WORDS[lang === 'ar' ? 'ar' : 'en']
-  const caption = p.caption[lang === 'ar' ? 'ar' : 'en']
+  // in the other interface languages, the English words in the reader's language (../tr.ts)
+  const t = (s) => (tr && lang !== 'ar' ? tr.t(s) : s)
+  const w = Object.fromEntries(Object.entries(WORDS[lang === 'ar' ? 'ar' : 'en']).map(([k, v]) => [k, t(v)]))
+  const caption = t(p.caption[lang === 'ar' ? 'ar' : 'en'])
   const sep = () => h('span', { 'aria-hidden': 'true', text: ' · ' })
   return h('figure', { class: 'lsn-photo', 'data-photo': p.id },
     h('figcaption', { class: 'feet-h', text: w.head }),
