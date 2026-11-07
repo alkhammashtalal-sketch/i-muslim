@@ -2393,5 +2393,18 @@
   "recited": "Akhris la duubay · {ref}",
   "more.one": "Waxaa shaashaddaada ku jira {n} il oo kale.",
   "more.other": "Waxaa shaashaddaada ku jira {n} ilood oo kale."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Xogtaada",
+  "hint": "Calaamadahaaga, qoraalladaada, wirdigaaga maalinlaha ah iyo dejimahaaga waxaa lagu kaydiyaa qalabkan oo keliya, meelna looma diro. Waxaad nuqul ka mid ah ku kaydin kartaa fayl, oo aad ku soo celin kartaa qalabkan ama mid kale.",
+  "backup": "Kaydi nuqul xogtayda",
+  "restore": "Ka soo celi nuqul kayd ah",
+  "confirm": "Xogta faylka ku jirta ayaa beddeli doonta xogta u dhiganta ee qalabkan, kadibna barnaamijku dib ayuu u furmi doonaa.",
+  "confirmYes": "Soo celi",
+  "cancel": "Jooji",
+  "badFile": "Faylkani maaha nuqul kayd ah oo barnaamijka Muslim, sidaas darteed waxba lama beddelin.",
+  "failed": "Taas hadda lama samayn karin, waxna lama beddelin.",
+  "fileTitle": "Nuqulka kaydka xogta Muslim",
+  "later": "Xogtaada lama soo dejin karin markan, sidaas darteed kaydinta iyo soo celinta waxay diyaar noqon doonaan marka aad dib u furto barnaamijka."
  }
 }

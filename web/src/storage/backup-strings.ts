@@ -1,5 +1,9 @@
 // The texts of «بياناتك» in the app's settings (add-on 0072-add25 §5), in the app's ten languages: Arabic and English
-// reviewed, the other eight machine translation like the rest of the interface. No sacred text here.
+// reviewed, the other eight machine translation like the rest of the interface; the later languages from their packs
+// (withPacks, add-on 0072-add157 §7.1: they read Arabic before). No sacred text here.
+import type { BaseLang, Lang } from '../../../shared/langs'
+import { withPacks } from '../i18n/pack-core'
+
 export type BackupText = {
   section: string
   hint: string
@@ -15,7 +19,7 @@ export type BackupText = {
   later: string
 }
 
-export const BACKUP_TEXT: Record<string, BackupText> = {
+const BACKUP_BASE: Record<BaseLang, BackupText> = {
   ar: {
     section: 'بياناتك',
     hint: 'علاماتك وملاحظاتك وورْدك وإعداداتك محفوظة على هذا الجهاز وحده، ولا تُرسل إلى أي مكان. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
@@ -147,3 +151,5 @@ export const BACKUP_TEXT: Record<string, BackupText> = {
     later: 'इस बार आपका डेटा लोड नहीं हो सका, इसलिए ऐप दोबारा खोलने पर बैकअप और बहाली उपलब्ध होंगे।',
   },
 }
+
+export const BACKUP_TEXT: Record<Lang, BackupText> = withPacks<BackupText>('web/src/storage/backup-strings.ts#BACKUP_TEXT', BACKUP_BASE)

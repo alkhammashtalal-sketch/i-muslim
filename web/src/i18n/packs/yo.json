@@ -2419,5 +2419,18 @@
   "restOnScreen": "Awọn aaya yooku wa loju iboju yin.",
   "recited": "Kika ti a gba silẹ · {ref}",
   "more.other": "Awọn ẹri {n} miiran wa loju iboju yin."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Data rẹ",
+  "hint": "Awọn ami-iwe rẹ, awọn akọsilẹ rẹ, ipin ojoojumọ rẹ ati awọn eto rẹ wa lori ẹrọ yii nikan, a ko si fi wọn ranṣẹ si ibikibi. O le fi ẹda wọn pamọ sinu faili kan, ki o si da a pada sori ẹrọ yii tabi omiiran.",
+  "backup": "Ṣe ẹda afẹyinti data mi",
+  "restore": "Da pada lati inu afẹyinti",
+  "confirm": "Data inu faili naa yoo rọpo data ti o baamu lori ẹrọ yii, lẹyin naa ohun elo naa yoo tun ṣi.",
+  "confirmYes": "Da pada",
+  "cancel": "Fagile",
+  "badFile": "Faili yii kii ṣe afẹyinti ohun elo Muslim, nitori naa a ko yi nnkankan pada.",
+  "failed": "A ko le ṣe iyẹn nisinsinyi, a ko si yi nnkankan pada.",
+  "fileTitle": "Afẹyinti data Muslim",
+  "later": "A ko le gbe data rẹ wọle ni akoko yii; afẹyinti ati dida pada yoo wa nigba ti o ba tun ṣi ohun elo naa."
  }
 }

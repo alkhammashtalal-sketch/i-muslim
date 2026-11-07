@@ -2398,5 +2398,18 @@
   "recited": "Usomaji uliorekodiwa · {ref}",
   "more.one": "Kuna dalili {n} nyingine kwenye skrini yako.",
   "more.other": "Kuna dalili {n} nyingine kwenye skrini yako."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Data yako",
+  "hint": "Alama zako, maelezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki pekee na hazitumwi popote. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
+  "backup": "Hifadhi nakala ya data yangu",
+  "restore": "Rejesha kutoka kwa nakala",
+  "confirm": "Data iliyo katika faili itachukua nafasi ya data inayolingana kwenye kifaa hiki, kisha programu itafunguka upya.",
+  "confirmYes": "Rejesha",
+  "cancel": "Ghairi",
+  "badFile": "Faili hii si nakala ya programu ya «Muslim», kwa hiyo hakuna kilichobadilishwa.",
+  "failed": "Hilo halikuweza kufanyika sasa hivi, na hakuna kilichobadilishwa.",
+  "fileTitle": "Nakala ya data ya Muslim",
+  "later": "Data yako haikuweza kupakiwa wakati huu, kwa hiyo kuhifadhi na kurejesha nakala kutapatikana utakapofungua programu tena."
  }
 }

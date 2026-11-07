@@ -2374,5 +2374,18 @@
   "recited": "Yazılmış tilavət · {ref}",
   "more.one": "Ekranınızda daha {n} dəlil var.",
   "more.other": "Ekranınızda daha {n} dəlil var."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Məlumatlarınız",
+  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız yalnız bu cihazda saxlanılır və heç yerə göndərilmir. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
+  "backup": "Məlumatlarımın ehtiyat nüsxəsini çıxar",
+  "restore": "Ehtiyat nüsxədən bərpa et",
+  "confirm": "Fayldakı məlumatlar bu cihazdakı uyğun məlumatların yerini tutacaq, sonra tətbiq yenidən açılacaq.",
+  "confirmYes": "Bərpa et",
+  "cancel": "Ləğv et",
+  "badFile": "Bu fayl Muslim tətbiqinin ehtiyat nüsxəsi deyil, ona görə heç nə dəyişmədi.",
+  "failed": "Bunu indi etmək mümkün olmadı və heç nə dəyişmədi.",
+  "fileTitle": "Muslim məlumatlarının ehtiyat nüsxəsi",
+  "later": "Bu dəfə məlumatlarınız yüklənmədi; ehtiyat nüsxə və bərpa tətbiqi yenidən açdığınızda mümkün olacaq."
  }
 }
