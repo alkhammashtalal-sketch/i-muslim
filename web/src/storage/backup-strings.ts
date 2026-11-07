@@ -19,7 +19,7 @@ export type BackupText = {
   later: string
 }
 
-const BACKUP_BASE: Record<BaseLang, BackupText> = {
+const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   ar: {
     section: 'بياناتك',
     hint: 'علاماتك وملاحظاتك وورْدك وإعداداتك محفوظة على هذا الجهاز وحده، ولا تُرسل إلى أي مكان. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
@@ -152,4 +152,4 @@ const BACKUP_BASE: Record<BaseLang, BackupText> = {
   },
 }
 
-export const BACKUP_TEXT: Record<Lang, BackupText> = withPacks<BackupText>('web/src/storage/backup-strings.ts#BACKUP_TEXT', BACKUP_BASE)
+export const BACKUP_TEXT: Record<Lang, BackupText> = withPacks<BackupText>('web/src/storage/backup-strings.ts#BACKUP_TEXT', BACKUP_TEXT_BASE)
