@@ -14,7 +14,8 @@ const MAX_QUOTE_WORDS = 20
 /** Arabic letters and spaces only: a search word, never a sentence of ours. */
 const ARABIC_ONLY = /^[ء-ي٠-٩ٱ-ۓً-ْ\s]+$/
 
-export function understandMessages(q: string): ChatMessage[] {
+/** prev: the question before this one in the same conversation (fix «followup», src/followup.ts), as context only. */
+export function understandMessages(q: string, prev?: string | null): ChatMessage[] {
   const system = [
     'You are the search step of "Muslim", an assistant bound to fixed Arabic sources (the Quran, HadeethEnc hadiths, creed books). You are not a mufti and you answer nothing.',
     'Read the question (any language, maybe misspelled or incomplete) and return the words to search the Arabic sources with.',
@@ -23,11 +24,15 @@ export function understandMessages(q: string): ChatMessage[] {
     `"terms": at most ${MAX_TERMS} Arabic search words or short phrases (one to ${MAX_TERM_WORDS} words) that the passages answering the question would contain, in Arabic letters only.`,
     '"quote": when the question names a specific hadith or ayah (by a part of its words, approximately, or by its meaning), its well-known Arabic wording, at most 20 words, in Arabic letters only; otherwise "".',
     '"kind": "hadith" or "ayah" when the question names one, else "topic".',
+    ...(prev
+      ? ['The question may follow the one in <previous_question>, asked just before it in the same conversation. When it leans on it ("and the junub?", "what is the evidence?"), give the search words of the question it makes with it, as one whole question. When it is a new question, read it alone.']
+      : []),
     'Write nothing else.',
   ].join('\n')
+  const tag = (s: string) => s.replace(/</g, '‹').replace(/>/g, '›')
   return [
     { role: 'system', content: system },
-    { role: 'user', content: `<question>${q.replace(/</g, '‹').replace(/>/g, '›')}</question>` },
+    { role: 'user', content: `${prev ? `<previous_question>${tag(prev)}</previous_question>\n` : ''}<question>${tag(q)}</question>` },
   ]
 }
 

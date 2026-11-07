@@ -1,4 +1,498 @@
 {
-  "_about": "Rule 11 of CLAUDE.md: matters with more than one recognised scholarly view, approved by the Sharia reviewer. Filled by the reviewer only; matched as whole-word phrases on the normalized question. A match turns the reply into a referral that shows the retrieved texts with their references and nothing generated.",
-  "topics": []
+  "_about": "Rule 11 of CLAUDE.md, filled by Talal's decision in add-on 0072-add157 §4.1 («تُملأ disputed-topics.json بالمسائل الشائعة … بنصوص من مصادرنا الثابتة»; the reviewer's list until then was empty). Each topic: `match`, groups of whole-word phrases on the normalized question (src/topics.ts): every group must hit, a group by any of its phrases, a one-word phrase also by the word without its prefixes (و، ال، لل، بال …); `fatwas`, published fatwas of our index (D1 `fatwas`, data/processed/fatwas.jsonl; source د) that state the matter and name the difference of the scholars in their own words, shown verbatim with the scholar, the site's number and the page, never summarised; `evidence`, ayat and HadeethEnc hadiths (sahih and hasan only, rule 10) from D1 `passages`, shown by id with their reference and grade. No text here is ours but the topic's id and the words matched. The list of every fatwa, with its number and link, is relay/w1/0072-review-queue/ask-157/named-fatwas.md. A legacy entry may still be a plain phrase.",
+  "topics": [
+    {
+      "id": "haid-quran",
+      "match": [
+        [
+          "حائض",
+          "حيض",
+          "حايض",
+          "حائضا",
+          "النفساء",
+          "نفساء",
+          "النفاس",
+          "الدوره الشهريه",
+          "menstruating",
+          "menstruation",
+          "menses",
+          "period"
+        ],
+        [
+          "تقرا",
+          "يقرا",
+          "اقرا",
+          "قراءه",
+          "القران",
+          "قران",
+          "المصحف",
+          "مصحف",
+          "تلاوه",
+          "quran",
+          "qur'an",
+          "koran"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:1835",
+        "fatwa:binbaz:1832",
+        "fatwa:binothaimeen:510c5afd-4935-45bf-a750-1d9b13dab62d"
+      ],
+      "evidence": [
+        "hadith:8402",
+        "hadith:65258"
+      ]
+    },
+    {
+      "id": "junub-quran",
+      "match": [
+        [
+          "جنب",
+          "جنبا",
+          "الجنابه",
+          "جنابه",
+          "junub",
+          "janabah",
+          "janaba"
+        ],
+        [
+          "تقرا",
+          "يقرا",
+          "اقرا",
+          "قراءه",
+          "القران",
+          "قران",
+          "المصحف",
+          "مصحف",
+          "تلاوه",
+          "quran",
+          "qur'an",
+          "koran"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:3781",
+        "fatwa:binbaz:3778",
+        "fatwa:binothaimeen:510c5afd-4935-45bf-a750-1d9b13dab62d"
+      ],
+      "evidence": [
+        "hadith:65258",
+        "hadith:8402"
+      ]
+    },
+    {
+      "id": "mushaf-wudu",
+      "match": [
+        [
+          "مس",
+          "يمس",
+          "تمس",
+          "امس",
+          "لمس",
+          "يلمس",
+          "المس",
+          "مسك",
+          "يمسك",
+          "امسك",
+          "حمل",
+          "يحمل",
+          "touch",
+          "touching",
+          "hold",
+          "holding"
+        ],
+        [
+          "المصحف",
+          "مصحف",
+          "القران",
+          "quran",
+          "qur'an",
+          "mushaf",
+          "koran"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:928",
+        "fatwa:binothaimeen:0dfe6dfe-390a-4c97-9ec2-d4e531d7fd6a"
+      ],
+      "evidence": [
+        "quran:56:79",
+        "hadith:8401"
+      ]
+    },
+    {
+      "id": "hijama-sawm",
+      "match": [
+        [
+          "حجامه",
+          "الحجامه",
+          "احتجم",
+          "يحتجم",
+          "احتجام",
+          "الاحتجام",
+          "cupping",
+          "hijama",
+          "hijamah"
+        ],
+        [
+          "صائم",
+          "الصائم",
+          "صيام",
+          "صوم",
+          "يفطر",
+          "تفطر",
+          "يفسد",
+          "رمضان",
+          "fast",
+          "fasting",
+          "ramadan"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:1241"
+      ],
+      "evidence": [
+        "hadith:65502"
+      ]
+    },
+    {
+      "id": "nafl-before-qada",
+      "match": [
+        [
+          "قضاء",
+          "اقضي",
+          "يقضي",
+          "تقضي",
+          "عليه صيام",
+          "علي صيام",
+          "make up",
+          "qada"
+        ],
+        [
+          "ست من شوال",
+          "السته من شوال",
+          "الست من شوال",
+          "شوال",
+          "نفل",
+          "تطوع",
+          "النافله",
+          "عرفه",
+          "عاشوراء",
+          "voluntary",
+          "shawwal",
+          "sunnah fast"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:1792"
+      ],
+      "evidence": [
+        "hadith:65523"
+      ]
+    },
+    {
+      "id": "tahiyya-forbidden-times",
+      "match": [
+        [
+          "تحيه المسجد",
+          "ذوات الاسباب",
+          "tahiyyat al masjid",
+          "greeting the mosque"
+        ],
+        [
+          "بعد العصر",
+          "بعد الفجر",
+          "بعد الصبح",
+          "وقت النهي",
+          "اوقات النهي",
+          "قبل المغرب",
+          "قبل اذان المغرب",
+          "forbidden time",
+          "forbidden times",
+          "after asr",
+          "after fajr"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:2772",
+        "fatwa:binbaz:1453"
+      ],
+      "evidence": [
+        "hadith:65091",
+        "hadith:10603"
+      ]
+    },
+    {
+      "id": "qunut-fajr",
+      "match": [
+        [
+          "قنوت",
+          "يقنت",
+          "نقنت",
+          "qunut"
+        ],
+        [
+          "الفجر",
+          "الصبح",
+          "fajr",
+          "dawn prayer",
+          "subh"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:02a6050c-0487-4a0a-95fe-0494cc8e9212"
+      ],
+      "evidence": [
+        "hadith:10935",
+        "hadith:10934",
+        "hadith:65728"
+      ]
+    },
+    {
+      "id": "jalsat-istiraha",
+      "match": [
+        [
+          "جلسه الاستراحه",
+          "جلسه استراحه",
+          "sitting of rest",
+          "jalsat al istiraha"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:f577dfa1-e33e-464f-b6cf-29e30c966389"
+      ],
+      "evidence": [
+        "hadith:10931"
+      ]
+    },
+    {
+      "id": "thin-socks",
+      "match": [
+        [
+          "المسح",
+          "مسح",
+          "يمسح",
+          "امسح",
+          "wipe",
+          "wiping"
+        ],
+        [
+          "الجوارب",
+          "الجورب",
+          "جوارب",
+          "جورب",
+          "الشراب",
+          "socks"
+        ],
+        [
+          "الخفيف",
+          "خفيف",
+          "خفيفه",
+          "شفاف",
+          "شفافه",
+          "الشفافه",
+          "رقيق",
+          "رقيقه",
+          "thin",
+          "transparent",
+          "sheer"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:2d6152f5-a186-4d6c-8aeb-d0a82161b853"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "travel-distance",
+      "match": [
+        [
+          "مسافه",
+          "كيلو",
+          "كيلومتر",
+          "كم كيلو",
+          "distance",
+          "kilometres",
+          "kilometers",
+          "km"
+        ],
+        [
+          "السفر",
+          "سفر",
+          "المسافر",
+          "القصر",
+          "يقصر",
+          "اقصر",
+          "travel",
+          "traveller",
+          "traveler",
+          "shorten"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:d252dab2-24a5-42b1-9e82-67568f43af2d"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "rain-jam",
+      "match": [
+        [
+          "المطر",
+          "مطر",
+          "الامطار",
+          "امطار",
+          "rain",
+          "raining"
+        ],
+        [
+          "جمع",
+          "الجمع",
+          "يجمع",
+          "نجمع",
+          "combine",
+          "combining",
+          "join"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:5e3b240d-4f7b-495f-b725-8ef2b063d258"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "tilawa-sajda-wudu",
+      "match": [
+        [
+          "سجود التلاوه",
+          "سجده التلاوه",
+          "سجود الشكر",
+          "سجده الشكر",
+          "prostration of recitation",
+          "sajdat al tilawah",
+          "sujud al tilawah"
+        ],
+        [
+          "طهاره",
+          "وضوء",
+          "الوضوء",
+          "متوضئ",
+          "متوضا",
+          "طاهر",
+          "wudu",
+          "ablution",
+          "purity"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:4413",
+        "fatwa:binothaimeen:c3c4d0c0-d61d-4b9f-9d7a-f0e87d4d62bf"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "moon-other-country",
+      "match": [
+        [
+          "اختلاف المطالع",
+          "المطالع",
+          "اختلاف الرؤيه",
+          "رؤيه بلد",
+          "بلد اخر",
+          "دوله اخري",
+          "بلاد اخري",
+          "السعوديه",
+          "moon sighting",
+          "another country",
+          "different countries",
+          "saudi"
+        ],
+        [
+          "رمضان",
+          "الهلال",
+          "هلال",
+          "الصوم",
+          "الصيام",
+          "نصوم",
+          "العيد",
+          "شوال",
+          "ramadan",
+          "moon",
+          "eid",
+          "fast"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:dbb958e6-a4a7-47c4-b295-5b38bc019f53",
+        "fatwa:binbaz:7193"
+      ],
+      "evidence": [
+        "hadith:65492",
+        "hadith:65494"
+      ]
+    },
+    {
+      "id": "woman-feet-prayer",
+      "match": [
+        [
+          "قدمي",
+          "القدمين",
+          "قدميها",
+          "قدماها",
+          "رجليها",
+          "feet"
+        ],
+        [
+          "الصلاه",
+          "صلاه",
+          "صلاتها",
+          "تصلي",
+          "prayer",
+          "pray",
+          "salah"
+        ],
+        [
+          "المراه",
+          "امراه",
+          "تصلي",
+          "woman",
+          "women"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binothaimeen:acba298b-a8c0-4be2-9b3d-ff871da7a956"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "blood-wudu",
+      "match": [
+        [
+          "دم",
+          "الدم",
+          "نزيف",
+          "رعاف",
+          "الرعاف",
+          "blood",
+          "bleeding",
+          "nosebleed"
+        ],
+        [
+          "الوضوء",
+          "وضوء",
+          "ينقض",
+          "ينتقض",
+          "نواقض",
+          "wudu",
+          "ablution",
+          "invalidate",
+          "break"
+        ]
+      ],
+      "fatwas": [
+        "fatwa:binbaz:985"
+      ],
+      "evidence": []
+    }
+  ]
 }

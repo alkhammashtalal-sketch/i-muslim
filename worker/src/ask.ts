@@ -2,6 +2,7 @@
 // Religious text in a reply always comes from D1 by id. Neither the question nor the IP is stored or logged.
 import type {
   AbstainResponse,
+  FatwaQuote,
   ExplainMode,
   AnswerResponse,
   AskResponse,
@@ -23,14 +24,15 @@ import ms from '../../web/src/i18n/ms'
 import tr from '../../web/src/i18n/tr'
 import ur from '../../web/src/i18n/ur'
 import { authorized } from './admin'
-import disputedTopics from './config/disputed-topics.json'
 import gateConfig from './config/gate.json'
 import limits from './config/limits.json'
 import llmConfig from './config/llm.json'
 import messages from './config/messages.json'
 import uiLater from './config/ui-later.json'
 import { isRegistered } from '../../shared/langs'
-import { gate, isDisputedTopic, type GateRule } from './gate'
+import { gate, type GateRule } from './gate'
+import { topicOf, type Topic } from './topics'
+import { isFollowUp, prevOf, searchTextOf, type Prev } from './followup'
 import type { Env } from './index'
 import { sameBytes, sha256Hex } from './lib/keys.ts'
 import { stripTags, tokenize } from './lib/normalize.ts'
@@ -45,7 +47,7 @@ import retrievalConfig from './config/retrieval.json'
 import { fixesKey, fixesOf } from './fixes'
 import { understandMessages, understoodOf, type Understood } from './understand'
 import { evidenceIds, evidenceMessages } from './evidence'
-import { fatwaIdOf, fatwaMessages, fatwaQuote, findFatwas } from './fatwa'
+import { fatwaIdOf, fatwaMessages, fatwaQuote, findFatwas, type FatwaRow } from './fatwa'
 import { d1Lookup, guardReferralFatwa, guardSentences, logGuard, type GuardNote } from './fatwa-guard'
 import { hadithRetrievalOn, retrieve, searchBase, type RetrieveResult, type SearchBase } from './retrieve'
 import { callFailed, NeedModel, QUEUE_NAME, queueOn, type JobInput } from './queue'
@@ -306,6 +308,51 @@ async function disputedReferral(env: Env, lang: Lang, ids: string[], ml: string 
   return { type: 'referral', level: 'C', message: DISPUTED[lang], link: ALIFTA_URL, disputed: true, quotes }
 }
 
+/** A disputed topic's fatwas from D1 by their keys, in the topic's order, as their sites give them (src/fatwa.ts
+ *  fatwaQuote). None when the table is not there yet (an env before migration 0018): the texts are shown without them. */
+export async function loadFatwas(env: Env, ids: string[]): Promise<FatwaQuote[]> {
+  if (!ids.length) return []
+  try {
+    const r = await env.DB.prepare(
+      `SELECT id, site, scholar, number, title, question, answer, topic, series, url FROM fatwas WHERE id IN (${ids.map(() => '?').join(',')})`,
+    )
+      .bind(...ids)
+      .all<FatwaRow>()
+    const byId = new Map(r.results.map((x) => [x.id, x]))
+    return ids.filter((i) => byId.has(i)).map((i) => fatwaQuote(byId.get(i)!))
+  } catch (e) {
+    console.log(JSON.stringify({ evt: 'topic_fatwas_failed', error: String(e instanceof Error ? e.message : e).slice(0, 120) }))
+    return []
+  }
+}
+
+/** Fix «all-evidence» (add-on 0072-add157 §4.1; rule 11): a disputed matter with all its texts — the ayat and hadiths by id
+ *  from D1, and the scholars' published fatwas verbatim — under the fixed sentence, nothing generated and nothing chosen.
+ *  An app that knows it (`v` 2) has it as an answer card marked disputed; the apps before it, as the disputed referral
+ *  they already show (its texts; the fatwas they do not draw). Never cached (rule 8). Null when nothing is found. */
+async function disputedReply(env: Env, lang: Lang, ids: string[], fatwaIds: string[], ml: string, v2: boolean, topic?: Topic): Promise<AskResponse | null> {
+  const [rows, fatwas] = await Promise.all([loadRows(env, ids), loadFatwas(env, fatwaIds)])
+  const quotes = bySourceStrength(await Promise.all(ids.filter((i) => rows.has(i)).map((i) => quoteOf(rows.get(i)!))))
+  if (!quotes.length && !fatwas.length) return null
+  const meanings = await meaningsOf(env, quotes.filter((q) => q.kind === 'ayah').map((q) => q.id), ml)
+  for (const q of quotes) if (meanings.has(q.id)) q.meaning = meanings.get(q.id)
+  const more = { ...(fatwas.length ? { fatwas } : {}), ...(topic ? { topic: topic.id } : {}) }
+  if (!v2) return { type: 'referral', level: 'C', message: DISPUTED[lang], link: ALIFTA_URL, disputed: true, quotes, ...more }
+  return {
+    type: 'answer',
+    level: 'C',
+    disputed: true,
+    message: DISPUTED[lang],
+    quotes,
+    explanation: [],
+    machineTranslated: false,
+    answer_lang: lang,
+    fromCache: false,
+    explain_mode: 'on_demand',
+    ...more,
+  }
+}
+
 // The per-device daily counter lives in limits.ts with the other limits; kept importable from here.
 export { bump }
 
@@ -318,6 +365,10 @@ type AskBody = {
   hadith?: unknown; grade?: unknown; fixes?: unknown; gradeNear?: { min?: unknown; margin?: unknown }; minScore?: unknown
   llm?: { model?: unknown; reasoning_effort?: unknown; thinking?: unknown; max_tokens?: unknown }
   canWait?: unknown
+  /** The question before this one in the same conversation and the ids its card showed (fix «followup»). */
+  prev?: unknown
+  /** The ask protocol the app knows: 2 draws a disputed matter as an answer card with its fatwas (fix «all-evidence»). */
+  v?: unknown
 }
 /** Who asks (the evaluation runner, with the admin routes open and the token, or a reader) and the request whose limits
  *  are counted: none in the queue's turn, where they were counted when the question came. `queued`: the queue is on,
@@ -406,6 +457,12 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   const withHadith = hadithRetrievalOn(env, isEval && typeof body?.hadith === 'boolean' ? body.hadith : undefined)
   // Reply 0071 §2: the fixes on (env.ASK_FIXES), or those the evaluation runner names for its own requests.
   const fixes = fixesOf(env, isEval ? body?.fixes : undefined)
+  // Fix «followup» (add-on 0072-add157 §4.3; src/followup.ts): the earlier question and its texts, for a question that
+  // leans on it; a new question in the same conversation is read alone, with its own cache key as before.
+  const prev: Prev | null = fixes.has('followup') ? prevOf(body?.prev) : null
+  const follow = prev && isFollowUp(q) ? prev : null
+  const searchQ = searchTextOf(q, follow, !!follow)
+  const v2 = typeof body?.v === 'number' && body.v >= 2
 
   // 2b. «هل حديث كذا صحيح؟» (CLAUDE.md §9, Talal 14 October 09:25): HadeethEnc's grade as written, or a referral;
   // before the gate, since a hadith's own words may hold a gate phrase. No model. Its own switch, HADITH_GRADE
@@ -476,9 +533,15 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   const settings = isEval && body?.llm ? evalSettings(body.llm) : null
   const evalMax = isEval && Number.isInteger(body?.llm?.max_tokens) ? Math.min(Math.max(Number(body!.llm!.max_tokens), 50), llmConfig.maxTokens) : null
 
-  // Rule 11: a topic the Sharia reviewer listed as disputed → the texts with references, nothing generated.
-  if (isDisputedTopic(q, disputedTopics.topics as string[])) {
-    const r = await deps.retrieve(env, q, lang, 'new', { hadith: withHadith, phrase: fixes.has('phrase') })
+  // Rule 11: a disputed topic (config/disputed-topics.json, add-on 0072-add157 §4.1) → the texts with references, nothing
+  // generated. With the fix «all-evidence», the topic's own fatwas and texts; without it, what retrieval finds, as before.
+  const topic = topicOf(q, follow?.q)
+  if (topic) {
+    if (fixes.has('all-evidence')) {
+      const d = await disputedReply(env, lang, topic.evidence, topic.fatwas, ml, v2, topic)
+      if (d) return json(d)
+    }
+    const r = await deps.retrieve(env, searchQ, lang, 'new', { hadith: withHadith, phrase: fixes.has('phrase') })
     return json(await disputedReferral(env, lang, r.ranked.slice(0, 5).map((x) => x.id), ml))
   }
 
@@ -487,7 +550,9 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // CACHE_VERSION, so answers made before a change in retrieval, the lexicon, the prompt or the model are not.
   // The fixes too (reply 0071 §2), only when some are on, so the keys made without them stay as they were.
   const fk = fixesKey(fixes)
-  const cacheKey = await sha256Hex(`${nq}|${lang}|${simple ? 1 : 0}|${explainMode}|${llmMode(env)}|v${withHadith ? CACHE_VERSION_HADITH : CACHE_VERSION}${fk ? `|f:${fk}` : ''}`)
+  // A follow-up's key holds the earlier question and its texts (fix «followup»); any other key is as it was.
+  const pk = follow ? `|p:${await sha256Hex(`${tokenize(follow.q).join(' ')}|${follow.ids.join(',')}`)}` : ''
+  const cacheKey = await sha256Hex(`${nq}|${lang}|${simple ? 1 : 0}|${explainMode}|${llmMode(env)}|v${withHadith ? CACHE_VERSION_HADITH : CACHE_VERSION}${fk ? `|f:${fk}` : ''}${pk}`)
   const cached = settings ? null : await env.DB.prepare('SELECT answer FROM cache WHERE key = ?').bind(cacheKey).first<{ answer: string }>()
   if (cached) {
     const c = await card(env, JSON.parse(cached.answer) as Plan, lang, true, undefined, ml)
@@ -514,23 +579,33 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // waiting for the model's turn (add-on 0071-add4 §2); the answer is the same as with them searched together.
   // Reply 0071 §2.6: another threshold tried by the evaluation runner, for its own requests only.
   const tryMin = isEval && typeof body?.minScore === 'number' ? { minScore: body.minScore } : {}
-  const searchOpts = { hadith: withHadith, phrase: fixes.has('phrase'), ...tryMin }
+  const searchOpts = { hadith: withHadith, phrase: fixes.has('phrase'), hadithLex: fixes.has('hadith-lex'), ...tryMin }
   let understood: Understood | undefined
   let base: SearchBase | undefined
   if (fixes.has('understand')) {
-    base = deps.searchBase ? await deps.searchBase(env, q, lang, searchOpts) : undefined
+    base = deps.searchBase ? await deps.searchBase(env, searchQ, lang, searchOpts) : undefined
     const refusedU = await refuse()
     if (refusedU) return error(lang, refusedU)
-    understood = await understand(env, deps, q, lang, settings)
+    understood = await understand(env, deps, q, lang, settings, follow?.q)
+    // A question in another language names a disputed topic through the Arabic words «understand» gives for it.
+    if (fixes.has('all-evidence') && !/[\u0600-\u06FF]/.test(q) && understood.terms.length) {
+      const ut = topicOf(understood.terms.join(' '))
+      const d = ut ? await disputedReply(env, lang, ut.evidence, ut.fatwas, ml, v2, ut) : null
+      if (d) return json(isEval ? ({ ...d, eval: { understood, verdict: 'referral', reason: 'topic' } } as unknown as AskResponse) : d)
+    }
   }
 
   // 5. Retrieval; below the threshold → apology without calling the model.
-  const r = await deps.retrieve(env, q, lang, 'new', { ...searchOpts, ...(understood ? { understood } : {}), ...(base ? { base } : {}) })
+  const r = await deps.retrieve(env, searchQ, lang, 'new', { ...searchOpts, ...(understood ? { understood } : {}), ...(base ? { base } : {}) })
   // Fix «hadith-answer» (reply 0071 §2.1, measured on v11: the block kept the very hadith and the answer abstained): with
   // the hadiths on, a question whose passages fall under the threshold goes on to the block when it has candidates.
   const hadithAlone = fixes.has('hadith-answer') && withHadith && (r.hadiths?.length ?? 0) > 0
-  if ((r.abstain || r.passages.length === 0) && !hadithAlone) return json(isEval && understood ? ({ ...abstain(lang), eval: { understood } } as unknown as AskResponse) : abstain(lang))
-  const considered = r.passages.map((p) => p.id)
+  // A follow-up keeps the texts its earlier card showed among those offered (fix «followup»): «وما الدليل؟» is answered
+  // from them even when the search on the two questions finds nothing above the threshold.
+  const prevIds = follow?.ids ?? []
+  if ((r.abstain || r.passages.length === 0) && !hadithAlone && !prevIds.length) return json(isEval && understood ? ({ ...abstain(lang), eval: { understood } } as unknown as AskResponse) : abstain(lang))
+  const found = r.abstain ? [] : r.passages.map((p) => p.id)
+  const considered = [...found, ...prevIds.filter((i) => !i.startsWith('hadith:') && !found.includes(i))]
 
   // 8. A new model call (reply 0037 §5): the global monthly budget in dollars, then 6 a minute and 60 a day per device
   // (limits.ts). Only the generated answer stops; the cache, the FAQ, referrals and apologies above keep working.
@@ -555,7 +630,7 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   })
   // The hadiths' block (0048-add8): its own small call, made beside this one and blind to it, on the hadiths retrieval
   // offered; this call and its instructions are as they were.
-  const offered = (r.hadiths ?? []).map((h) => h.id)
+  const offered = [...(r.hadiths ?? []).map((h) => h.id), ...prevIds.filter((i) => i.startsWith('hadith:') && !(r.hadiths ?? []).some((h) => h.id === i))]
   const hrows = offered.length ? await loadRows(env, offered) : new Map<string, Row>()
   const candidates = offered.filter((i) => hrows.get(i)?.kind === 'hadith')
   const blockCall = candidates.length
@@ -564,6 +639,8 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
         blockMessages(
           q,
           candidates.map((i) => ({ id: i, text: hrows.get(i)!.text, textEn: hrows.get(i)!.text_en, grade: extraOf(hrows.get(i)!).grade })),
+          follow?.q,
+          fixes.has('same-matter'),
         ),
         candidates,
         lang,
@@ -576,8 +653,8 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
     ? await deps.callLlm(
         env,
         [
-          { role: 'system', content: systemPrompt(lang, simple, explainMode, fixes.has('level'), fixes.has('same-matter')) },
-          { role: 'user', content: userPrompt(q, passages) },
+          { role: 'system', content: systemPrompt(lang, simple, explainMode, fixes.has('level'), fixes.has('same-matter'), !!follow) },
+          { role: 'user', content: userPrompt(q, passages, follow?.q) },
         ],
         sent,
         lang,
@@ -635,6 +712,15 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
       const f = await withFatwa(env, deps, refuse, q, lang, res)
       return out(f.res, { verdict: 'referral', fatwa: f.note })
     }
+    // Fix «all-evidence»: the passages the model chose (or those sent) and the hadiths the block kept, all of them, under
+    // the fixed sentence; nothing generated (add-on 0072-add157 §4.1).
+    if (v.disputed && fixes.has('all-evidence')) {
+      const used = (result.raw as { used_passages?: unknown } | null)?.used_passages
+      const chosen = Array.isArray(used) ? [...new Set(used.map(String).filter((i) => sent.includes(i)))] : []
+      const ids = [...(chosen.length ? chosen : sent).slice(0, 5), ...kept.filter((i) => !chosen.includes(i))]
+      const d = await disputedReply(env, lang, ids, [], ml, v2)
+      if (d) return out(d, { verdict: 'referral', reason: 'disputed' })
+    }
     return out(v.disputed ? await disputedReferral(env, lang, sent, ml) : referral(lang, v.level), { verdict: 'referral' })
   }
 
@@ -667,8 +753,8 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
 }
 
 /** Fix «understand»: the search words for a question (src/understand.ts); none when the call fails. */
-async function understand(env: Env, deps: AskDeps, q: string, lang: Lang, settings?: LlmSettings | null): Promise<Understood> {
-  const r = await deps.callLlm(env, understandMessages(q), [], lang, llmConfig.maxTokensUnderstand, settings ?? defaultSettings())
+async function understand(env: Env, deps: AskDeps, q: string, lang: Lang, settings?: LlmSettings | null, prev?: string | null): Promise<Understood> {
+  const r = await deps.callLlm(env, understandMessages(q, prev), [], lang, llmConfig.maxTokensUnderstand, settings ?? defaultSettings())
   return understoodOf(r.raw)
 }
 

@@ -7,6 +7,8 @@
 //   … --set official12 --llm '{"model":"flash","reasoning_effort":"none","thinking":false}' --tag flash-off
 //     (model settings for this run only; honoured only while the admin routes are open, with the token; command 15)
 //   … --hadith true|false: HadeethEnc's hadiths on or off for these requests only (reply 0048; the same conditions)
+//   … --v 1: the case sets ask as the apps before add-on 0072-add157 did; by default they send `v: 2` as the app does
+//     now (a disputed matter as an answer card with its fatwas, worker/src/fixes.ts «all-evidence»)
 //   … --grade true|false: the grade path's own switch (0048-add7, HADITH_GRADE), the same way
 //
 // Measures the server's default explanation mode (on_demand, rule 12) unless --mode is given; --mode is honoured
@@ -183,7 +185,7 @@ async function official12(caseSet = CASE_SETS.official12) {
     const res = await fetch(`${base}/api/ask`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', ...(ADMIN_TOKEN ? { authorization: `Bearer ${ADMIN_TOKEN}` } : {}) },
-      body: JSON.stringify({ q: c.q, lang: c.lang, ...(args.llm ? { llm: JSON.parse(args.llm) } : {}), ...(args.hadith ? { hadith: args.hadith === 'true' } : {}), ...(args.grade ? { grade: args.grade === 'true' } : {}) }),
+      body: JSON.stringify({ q: c.q, lang: c.lang, ...(args.v === '1' ? {} : { v: 2 }), ...(args.llm ? { llm: JSON.parse(args.llm) } : {}), ...(args.hadith ? { hadith: args.hadith === 'true' } : {}), ...(args.grade ? { grade: args.grade === 'true' } : {}) }),
     });
     const body = await res.json().catch(() => ({ type: 'error', code: 'unparsable' }));
     const ms = Math.round(performance.now() - t0);
@@ -222,7 +224,9 @@ async function official12(caseSet = CASE_SETS.official12) {
       answer_lang: body.answer_lang ?? null,
       checks: results,
       auto: verdict,
-      quotes: quotes.map((x) => ({ id: x.id, kind: x.kind, ref: x.ref, text: x.text, text_en: x.text_en ?? null, tafsir: x.tafsirExcerpt ?? null, ...(x.block ? { block: true } : {}) })),
+      quotes: quotes.map((x) => ({ id: x.id, kind: x.kind, ref: x.ref, text: x.text, text_en: x.text_en ?? null, tafsir: x.tafsirExcerpt ?? null, ...(x.grade ? { grade: x.grade } : {}), ...(x.block ? { block: true } : {}) })),
+      fatwas: (body.fatwas ?? []).map((f) => ({ id: f.id, scholar: f.scholar, number: f.number ?? null, title: f.title, url: f.url })),
+      topic: body.topic ?? null,
       generated,
       message: body.message ?? null,
       ms,
@@ -248,8 +252,10 @@ async function official12(caseSet = CASE_SETS.official12) {
   for (const r of out) {
     L.push('', `### ${r.id} — ${r.q}`, '', `**المتوقع (نص الحزمة):** ${r.expected}`, '', `**يُحكم يدويًا:** ${r.manual}`, '', `**الناتج:** ${r.type}${r.level ? ` · المستوى ${r.level}` : ''}${r.disputed ? ' · فيها أكثر من قول' : ''}${r.answer_lang ? ` · لغة الإجابة ${r.answer_lang}` : ''} · ${r.ms} ms`);
     if (r.message) L.push('', `**الرسالة:** ${r.message}`);
+    if (r.topic) L.push('', `**المسألة في disputed-topics.json:** \`${r.topic}\``);
+    for (const f of r.fatwas ?? []) L.push('', `- فتوى ${f.scholar}${f.number ? ` رقم ${f.number}` : ''}: «${f.title}» — ${f.url}`);
     for (const x of r.quotes) {
-      L.push('', `> ${x.text}`, '', `— ${x.ref} (\`${x.id}\`)`);
+      L.push('', `> ${x.text}`, '', `— ${x.ref}${x.grade ? ` · ${x.grade}` : ''} (\`${x.id}\`)`);
       if (x.text_en) L.push('', `*${x.text_en}*`);
       if (x.tafsir) L.push('', `التفسير الميسر: ${x.tafsir}`);
     }

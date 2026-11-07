@@ -168,7 +168,8 @@ const before = usage()
 const rows = []
 for (const it of items) {
   const t0 = performance.now()
-  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, canWait: true, hadith, llm: {}, ...(fixes ? { fixes } : {}), ...(minScore !== null ? { minScore } : {}) }))
+  // v 2 as the app sends it (add-on 0072-add157 §4.1: a disputed matter as an answer card with its fatwas).
+  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, canWait: true, v: 2, hadith, llm: {}, ...(fixes ? { fixes } : {}), ...(minScore !== null ? { minScore } : {}) }))
   const ms = Math.round(performance.now() - t0)
   const row = {
     id: it.id,
@@ -205,7 +206,7 @@ for (const it of items) {
   }
   // The failing ones: the same question through retrieval alone (one embedding, no model), to name the stage.
   if (!SUCCESS.has(row.outcome)) {
-    const r = await post('/api/admin/retrieve', { q: it.q, lang: it.lang, opts: { hadith, ...(fixes?.includes('phrase') ? { phrase: true } : {}), ...(minScore !== null ? { minScore } : {}) } })
+    const r = await post('/api/admin/retrieve', { q: it.q, lang: it.lang, opts: { hadith, ...(fixes?.includes('phrase') ? { phrase: true } : {}), ...(fixes?.includes('hadith-lex') ? { hadithLex: true } : {}), ...(minScore !== null ? { minScore } : {}) } })
     row.retrieval = r?.ok
       ? { abstain: r.abstain, topVectorScore: r.topVectorScore, topHadithScore: r.topHadithScore ?? null, topics: r.topics, ranked: (r.ranked ?? []).map((x) => x.id), sent: (r.passages ?? []).map((x) => x.id), hadiths: (r.hadiths ?? []).map((x) => x.id) }
       : null

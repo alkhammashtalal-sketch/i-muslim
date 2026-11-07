@@ -1,7 +1,9 @@
 // Proves every lexicon target exists in our fixed sources (command 05). Exits 1 if any is missing.
 //   node scripts/index/check-lexicon.mjs
-// Arabic targets are searched in the Quran text, al-Muyassar, al-Saadi (HTML removed) and the creed books;
-// English targets in the Sahih International meanings. Same tokenizer as the search index.
+// Arabic targets are searched in the Quran text, al-Muyassar, al-Saadi (HTML removed), the creed books and HadeethEnc's
+// Arabic hadiths, sahih and hasan (source ب; their keyword table hadith_fts takes the lexicon's terms too, reply 0048 —
+// add-on 0072-add157 §4.4: «صوموا لرؤيته» and «فإن لم تستطع فقاعدا» are found in the hadiths alone); English targets in
+// the Sahih International meanings. Same tokenizer as the search index.
 import fs from 'node:fs';
 import path from 'node:path';
 import { stripTags, tokenize } from '../../worker/src/lib/normalize.ts';
@@ -13,9 +15,16 @@ const read = (f) =>
 
 const quran = read('quran.jsonl');
 const aqeedah = read('aqeedah.jsonl');
+// HadeethEnc's Arabic rows that are passages (sahih and hasan), read line by line: the file is large.
+const hadiths = [];
+for (const line of fs.readFileSync(path.join(P, 'hadith.jsonl'), 'utf8').split('\n')) {
+  if (!line) continue;
+  const h = JSON.parse(line);
+  if (h.lang === 'ar' && ['sahih', 'hasan'].includes(h.class)) hadiths.push(`${h.title ?? ''} ${h.hadeeth ?? ''}`);
+}
 const join = (texts) => ` ${texts.map((t) => tokenize(t ?? '').join(' ')).join(' | ')} `;
 const corpus = {
-  ar: join([...quran.flatMap((r) => [r.text, r.muyassar, stripTags(r.saadi ?? '')]), ...aqeedah.map((r) => r.text)]),
+  ar: join([...quran.flatMap((r) => [r.text, r.muyassar, stripTags(r.saadi ?? '')]), ...aqeedah.map((r) => r.text), ...hadiths]),
   en: join(quran.map((r) => r.text_en)),
 };
 
