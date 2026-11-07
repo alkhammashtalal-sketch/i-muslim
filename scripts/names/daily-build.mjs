@@ -38,6 +38,7 @@ import { EDITS } from './add5-edits.mjs'
 import { DISPUTE_LINE, EDITS as EDITS7, EVIDENCE } from './add7-edits.mjs'
 import { apply79, NO_QUOTE } from './add79-duas.mjs'
 import { EDITS as EDITS102 } from './add102-edits.mjs'
+import { EDITS as EDITS157 } from './add157-edits.mjs'
 import { findForbidden } from './forbidden.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -293,6 +294,23 @@ const ALL_EDITS = [
   ...EDITS7.map((e, k) => ({ ...e, id: `add7:${k}` })),
   ...EDITS102.map((e, k) => ({ ...e, id: `add102:${k}` })),
 ]
+// Add-on 0072-add157 §1.3: the readings' attributions to al-Saʿdi, Ibn Kathir and al-Tabari, in their own words or
+// given to their real speaker (scripts/names/add157-edits.mjs), on the readings as linked, each `before` once.
+const used157 = new Set()
+function apply157(n, r) {
+  const x = { meaning: r.meaning, easy: r.easy, deep: [...r.deep] }
+  EDITS157.forEach((e, k) => {
+    if (e.n !== n) return
+    const i = e.at.startsWith('deep:') ? Number(e.at.slice(5)) : -1
+    const t = i >= 0 ? x.deep[i] : x[e.at]
+    if (typeof t !== 'string' || t.split(e.before).length !== 2) fail(`edit add157:${k} (entry ${n}, ${e.at}): «${e.before.slice(0, 50)}…» is not once in the reading`)
+    const v = t.replace(e.before, () => e.after).replace(/\s{2,}/g, ' ').trim()
+    if (i >= 0) x.deep[i] = v
+    else x[e.at] = v
+    used157.add(k)
+  })
+  return x
+}
 const used = new Set()
 function edited(n, r) {
   const x = { meaning: r.meaning, easy: r.easy, deep: [...r.deep] }
@@ -370,7 +388,7 @@ const entries = main.map((b) => {
     for (const x of cs) report.linked.push({ n: b.n, ...x })
     return text
   }
-  const readings = { meaning: link(ed.meaning, 'meaning'), easy: link(ed.easy, 'easy'), deep: ed.deep.map((p, i) => link(p, `deep:${i}`)) }
+  const readings = apply157(b.n, { meaning: link(ed.meaning, 'meaning'), easy: link(ed.easy, 'easy'), deep: ed.deep.map((p, i) => link(p, `deep:${i}`)) })
   if (quranOnly) for (const [k, t] of [['meaning', ed.meaning], ['easy', ed.easy], ...ed.deep.map((p, i) => [`deep:${i}`, p])]) {
     const h = hadithMentions(t)
     if (h) fail(`entry ${b.n} «${b.name}» (${k}) has no HadeethEnc hadith and still mentions one: «${h}»`)
@@ -438,6 +456,7 @@ const appendixEntries = blocks
 if (appendixEntries.length !== 6) fail(`${appendixEntries.length} appendix entries, six expected (add-on 0071-add1)`)
 
 for (const e of ALL_EDITS) if (!e.withdrawn && !used.has(e.id)) fail(`edit ${e.id} (entry ${e.n}, ${e.at}) applies to no entry`)
+EDITS157.forEach((e, k) => used157.has(k) || fail(`edit add157:${k} (entry ${e.n}, ${e.at}) applies to no entry`))
 if (entries.filter((e) => e.quranOnly).length !== 4) fail(`${entries.filter((e) => e.quranOnly).length} entries with no HadeethEnc hadith, four expected (add-on 0071-add7 §2)`)
 
 // Every id is in our data: the ayat in quran.jsonl, the hadiths in hadith.jsonl in Arabic and accepted (tier 1–3).
@@ -446,7 +465,7 @@ for (const id of hadithIds) if (!['1', '2', '3'].includes(tierOf.get(id))) fail(
 
 const out = {
   _about:
-    'The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. Add-ons 0072-add79 §2 and 0072-add80 §2 (scripts/names/add79-duas.mjs): every dua contains the name itself, a prophetic dua of HadeethEnc first, then a Quranic dua or praise (`praise`), else none and the card hides the slide; the tafsir only of an ayah that contains the name. `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.',
+    'The daily card «اسم من أسماء الله» (reply 0068; reply 0071 §4.2; add-ons 0071-add1, 0071-add2 §2 and 0071-add5 §2), built by scripts/names/daily-build.mjs from the reviewed names file of add-on 0071-add1 and the ids that matched our data (scripts/names/verify-draft.mjs). The 96 entries of its main part in its order; the appendix is not in the daily rotation. Ids only for the Quran, the hadiths and the tafsir: their texts are read from D1 when the card is shown. `readings` are the file’s own «المعنى», «قراءة ميسرة» and «قراءة أعمق», an educational explanation prepared for the app, in Arabic only; the Worker sends them only while NAMES_READINGS is on (worker/src/names-day.ts). Add-on 0071-add5 §2: an ayah or a hadith they cite by number is a link {{its words|quran:s:a or hadith:id}} to the text in our data, and what did not match was removed (scripts/names/add5-edits.mjs, logged in the names changelog), as was every mention of a hadith in the six entries with no HadeethEnc hadith. Add-ons 0072-add79 §2 and 0072-add80 §2 (scripts/names/add79-duas.mjs): every dua contains the name itself, a prophetic dua of HadeethEnc first, then a Quranic dua or praise (`praise`), else none and the card hides the slide; the tafsir only of an ayah that contains the name. Add-on 0072-add157 §1.3 (scripts/names/add157-edits.mjs): what the readings credit to al-Saʿdi, Ibn Kathir or al-Tabari is their own words between «», or given to its real speaker. `appendix`: the six entries of the file’s appendix («أسماء مضافة أو مختلف في عدّها», add-on 0072-add1), not in the rotation, each with its «تنبيه الملحق» by the same rules as the readings and sent like them only while NAMES_READINGS is on. Checked in worker/test/names-day.test.ts.',
   rule: `One entry a day for everyone, by the Riyadh date: (days from ${EPOCH} to that date) mod ${entries.length}, never negative. Entry 1 on ${EPOCH}; after the last entry the list starts again (reply 0068 question (b) is open: the card repeats until Talal decides).`,
   epoch: EPOCH,
   count: entries.length,

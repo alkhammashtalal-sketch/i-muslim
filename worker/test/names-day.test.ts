@@ -12,6 +12,7 @@ import KEPT from '../../scripts/names/add7-names.json'
 import { findForbidden } from '../../scripts/names/forbidden.mjs'
 import { NO_QUOTE } from '../../scripts/names/add79-duas.mjs'
 import data from '../../data/names-daily.json'
+import { EDITS as EDITS157 } from '../../scripts/names/add157-edits.mjs'
 import { quoteMatch } from '../src/hadith-grade'
 import type { Env } from '../src/index'
 import { normalizeArabic, tokenize } from '../src/lib/normalize'
@@ -30,6 +31,23 @@ async function get(env: Env, p: string) {
   const res = await handleNamesDay(new Request(`https://x${p}`), env, new URL(`https://x${p}`))
   if (!res) return { status: 0, body: null as never, cache: null }
   return { status: res.status, body: (await res.json()) as Record<string, unknown> & { entry: (typeof NAME_ENTRIES)[number]; readings?: unknown; index: number }, cache: res.headers.get('cache-control') }
+}
+
+/** An entry's readings as the reviewed file and the edits of add5, add7 and add102 left them, before add-on 0072-add157
+ *  §1.3 put the scholars' own words in their attributions (scripts/names/add157-edits.mjs, reverted here): the checks
+ *  that count what the reviewed file wrote (its links, its kept names, its names kept by meaning) read these. */
+type E157 = { n: number; at: string; before: string; after: string }
+function pre157(e: (typeof data.entries)[number]) {
+  const x = { meaning: e.readings.meaning, easy: e.readings.easy, deep: [...e.readings.deep] }
+  for (const d of [...(EDITS157 as E157[])].reverse()) {
+    if (d.n !== e.n) continue
+    const i = d.at.startsWith('deep:') ? Number(d.at.slice(5)) : -1
+    const t = i >= 0 ? x.deep[i] : x[d.at as 'meaning' | 'easy']
+    const v = t.replace(d.after, () => d.before)
+    if (i >= 0) x.deep[i] = v
+    else x[d.at as 'meaning' | 'easy'] = v
+  }
+  return x
 }
 
 afterEach(() => {
@@ -338,7 +356,10 @@ describe('what the readings cite (add-on 0071-add5 §2)', () => {
       expect(l.words, l.name).toMatch(/^\S.*\S$/)
     }
     // The citations as the reviewed file writes them, now links (counted when the data was built).
-    expect(links.filter((l) => l.id.startsWith('quran:'))).toHaveLength(17)
+    // add157 §1.3 replaced sentences with links and added others (the scholar's ayah named beside his words).
+    const quranLinks = (t: string) => [...t.matchAll(LINK)].filter((m) => m[2].startsWith('quran:')).length
+    const delta157 = (EDITS157 as E157[]).reduce((k, d) => k + quranLinks(d.after) - quranLinks(d.before), 0)
+    expect(links.filter((l) => l.id.startsWith('quran:'))).toHaveLength(17 + delta157)
     expect(links.filter((l) => l.id.startsWith('hadith:')).map((l) => `${l.name} ${l.words} ${l.id}`)).toEqual([
       'الأول صحيح مسلم 2713 hadith:6335',
       'الظاهر صحيح مسلم 2713 hadith:6335',
@@ -464,7 +485,7 @@ describe('the scholars named in the readings (add-on 0071-add7 §3, CLAUDE.md §
 
   it('each name left is one add7-names.json keeps, with a reference that opened and holds the claim', () => {
     const seen = new Map<string, number>()
-    for (const e of entries) for (const t of [e.readings.meaning, e.readings.easy, ...e.readings.deep]) for (const m of t.matchAll(RE)) seen.set(`${e.n} ${m[1]}`, (seen.get(`${e.n} ${m[1]}`) ?? 0) + 1)
+    for (const e of entries) for (const t of Object.values(pre157(e)).flat()) for (const m of t.matchAll(RE)) seen.set(`${e.n} ${m[1]}`, (seen.get(`${e.n} ${m[1]}`) ?? 0) + 1)
     const want = new Map<string, number>()
     // The readings' names here; the appendix notes' (at 'note') in the appendix test.
     for (const k of kept.filter((k) => k.at !== 'note')) want.set(`${k.n} ${k.name}`, (want.get(`${k.n} ${k.name}`) ?? 0) + 1)
@@ -533,7 +554,7 @@ describe('a kept name whose claim is his by meaning (add-on 0071-add10 §2)', ()
   })
 
   it('the readings carry them, and add7-names.json marks the 19 names so kept', () => {
-    const byN = new Map(data.entries.map((e) => [e.n, [e.readings.meaning, e.readings.easy, ...e.readings.deep].join(' ')]))
+    const byN = new Map(data.entries.map((e) => [e.n, Object.values(pre157(e)).flat().join(' ')]))
     for (const e of sense) expect(byN.get(e.n)!.replace(/\{\{([^{}|]+)\|[^{}|]+\}\}/g, '$1'), `${e.n}`).toContain(e.after.trim())
     const marked = (KEPT as { n: number; name: string; sense?: string }[]).filter((k) => k.sense)
     expect(marked).toHaveLength(19)
