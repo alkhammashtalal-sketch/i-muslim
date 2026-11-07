@@ -59,7 +59,7 @@ export const nonLatin = (code: string) => {
   return !!e && (e.tag === 'zh-Hans' || ['fa', 'ps', 'ru', 'uz', 'am', 'ta', 'ml', 'th', 'ja', 'ur', 'bn', 'hi', 'ku'].includes(code) || e.dir === 'rtl')
 }
 // the names and marks the packs keep in Latin letters (pack-lib.ts), and the lesson's own (the reciter's mp3quran site)
-const LATIN_OK = [/https?:\/\/\S+/g, /\b[\w.-]+\.(?:com|net|org|sa|ws)\b[\w/.?=&%#-]*/g, /\{[a-zA-Z0-9_]+\}/g, /\b(?:HadeethEnc|QuranEnc|Quran Foundation|Wikimedia Commons|three\.js|IBM Plex Sans Arabic|Amiri|Sahih International|CC BY-SA \d\.\d|CC BY \d\.\d|mp3quran)\b/g]
+const LATIN_OK = [/https?:\/\/\S+/g, /\b[\w.-]+\.(?:com|net|org|sa|ws)\b[\w/.?=&%#-]*/g, /\{[a-zA-Z0-9_]+\}/g, /\b(?:HadeethEnc|QuranEnc|Quran Foundation|Wikimedia Commons|three\.js|IBM Plex Sans Arabic|Amiri|Sahih International|CC BY-SA \d\.\d|CC BY \d\.\d|mp3quran|Abdulrahman Alsudaes)\b/g]
 const latinLeft = (s: string) => LATIN_OK.reduce((t, r) => t.replace(r, ' '), s)
 
 type Row = { k: string; en: string; ar: string; ids: string[] }
