@@ -378,7 +378,9 @@ function feetBlock(st) {
   const t = T[state.lang]
   const F = DATA.feet[st.feet]
   qiblaTag.textContent = t.qibla
-  qiblaTag.hidden = st.feet === 'heel'
+  // shown once the figure has placed it (without WebGL the close-up has no figure, and the tag no place)
+  qiblaTag.dataset.feet = st.feet
+  qiblaTag.hidden = st.feet === 'heel' || !qiblaTag.dataset.placed
   VIEW.feet.canvas.setAttribute('aria-label', t.feetAria(st.title[state.lang]))
   const lines = F.line ? closeLine(F) : [h('p', { class: 'feet-line ui', text: t.feetLine[st.feet] })]
   return h('figure', { class: 'feet' }, h('figcaption', { class: 'feet-h', text: t.feetH }), offscreen ? null : VIEW.feet.host, ...lines, evidenceDetails(F))
@@ -718,6 +720,10 @@ function render() {
 let loading = null
 function placeQibla(f) {
   if (!f) return
+  if (!qiblaTag.dataset.placed) {
+    qiblaTag.dataset.placed = '1'
+    qiblaTag.hidden = qiblaTag.dataset.feet === 'heel'
+  }
   // kept whole inside the close-up: a longer word than «Qibla» (Indonesian «Kiblat») centred near the edge ran out
   // of it (add-on 0072-add157 §7)
   const w = VIEW.feet.host.clientWidth

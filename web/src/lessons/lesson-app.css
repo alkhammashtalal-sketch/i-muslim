@@ -51,6 +51,11 @@
 #lsn-prayer table.rakat td {
   overflow-wrap: anywhere;
 }
+/* The qibla tag of the feet close-up when it is hidden (the heel's close-up, or before the figure has placed it): the
+   page's own rule for the tag set no display, and an absolutely placed span was still drawn, at the close-up's edge. */
+#lsn-wudu .qibla-tag[hidden] {
+  display: none;
+}
 /* A real photo under a step (add-on 0072-add156 §3; ./photos.js): the close-ups' frame and heading, the photo at its own
    proportions, our line under it, then its credit as its licence asks. */
 :is(#lsn-prayer, #lsn-wudu) .lsn-photo {
