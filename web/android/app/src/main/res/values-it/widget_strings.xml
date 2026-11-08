@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): it, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Prossima preghiera</string>
+    <string name="widget_next_desc">La prossima preghiera, il suo orario e il tempo rimanente</string>
+    <string name="widget_times_name">Orari di oggi</string>
+    <string name="widget_times_desc">Tutti gli orari di preghiera di oggi</string>
+    <string name="widget_date_name">Data</string>
+    <string name="widget_date_desc">La data hijri e gregoriana</string>
+    <string name="widget_ayah_name">Versetto del giorno</string>
+    <string name="widget_ayah_desc">Il versetto del giorno e il suo riferimento</string>
+    <string name="widget_hadith_name">Hadith del giorno</string>
+    <string name="widget_hadith_desc">L’hadith del giorno con il suo grado e la sua fonte</string>
+    <string name="widget_tasbih_name">Tasbih</string>
+    <string name="widget_tasbih_desc">Conta direttamente dal widget</string>
+    <string name="widget_adhkar_name">Adhkar del momento</string>
+    <string name="widget_adhkar_desc">Adhkar del mattino dopo il Fajr, adhkar della sera dopo l’Asr</string>
+    <string name="widget_mawaqif_name">Adhkar</string>
+    <string name="widget_mawaqif_desc">Apri con un tocco gli adhkar del viaggio, del sonno e altri</string>
+    <string name="widget_open_app">Apri l’app per aggiornare gli orari</string>
+    <string name="widget_mq_travel">Viaggio</string>
+    <string name="widget_mq_sleep">Sonno</string>
+    <string name="widget_mq_waking">Il risveglio</string>
+    <string name="widget_mq_home">Casa</string>
+    <string name="widget_mq_mosque">La moschea</string>
+    <string name="widget_mq_food">Cibo</string>
+    <string name="widget_mq_distress">Angoscia</string>
+    <string name="widget_mq_all">Tutti gli adhkar</string>
+    <string name="media_channel">Recitazione</string>
+    <string name="media_play">Riproduci</string>
+    <string name="media_pause">Pausa</string>
+    <string name="media_next">Successivo</string>
+    <string name="media_stop">Ferma</string>
+</resources>

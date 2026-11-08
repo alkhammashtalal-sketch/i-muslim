@@ -6,7 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { firstRunLanguage } from '../../web/src/v2/lang/first-run'
-import { isInterfaceLang } from '../../shared/langs'
+import { isInterfaceLang, LANG_REGISTRY } from '../../shared/langs'
 import { ART_RATIO, artBox } from '../../web/src/v2/welcome/Welcome'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -81,8 +81,9 @@ describe('the first run\'s languages (the phone\'s)', () => {
     expect(firstRunLanguage(['am-ET'])).toEqual(own('am'))
   })
   it('anything else, or nothing: English', () => {
-    // Italian waits for Talal (its QuranEnc key is off the list) and has no content of its own yet
-    expect(firstRunLanguage(['it-IT', 'ar'])).toEqual({ lang: 'en', content: 'en' })
+    // a language neither built nor served (Korean): English; Italian is built since add-on 0072-add158 §1.6
+    expect(firstRunLanguage(['ko-KR'])).toEqual({ lang: 'en', content: 'en' })
+    expect(firstRunLanguage(['it-IT', 'ar'])).toEqual({ lang: 'it', content: 'it' })
     expect(firstRunLanguage([])).toEqual({ lang: 'en', content: 'en' })
     expect(firstRunLanguage(undefined)).toEqual({ lang: 'en', content: 'en' })
   })
@@ -90,17 +91,22 @@ describe('the first run\'s languages (the phone\'s)', () => {
 
 describe('the iOS bundle', () => {
   const app = path.join(ROOT, 'web/ios/App/App')
-  it('declares the ten languages and carries a localization folder for each, in the project', () => {
+  // The ten, then the later built languages by their Apple tags (shared/langs.ts; add-on 0072-add158 §1.8)
+  const LATER = LANG_REGISTRY.filter((l) => l.status === 'built' && l.strings === 'pack').map((l) => l.tag)
+  it('declares the built languages and carries a localization folder for each, in the project', () => {
     const plist = fs.readFileSync(path.join(app, 'Info.plist'), 'utf8')
-    const declared = [...plist.slice(plist.indexOf('CFBundleLocalizations')).split('</array>')[0].matchAll(/<string>([a-z]+)<\/string>/g)].map((m) => m[1])
-    expect(declared.sort()).toEqual([...TEN].sort())
+    const declared = [...plist.slice(plist.indexOf('CFBundleLocalizations')).split('</array>')[0].matchAll(/<string>([A-Za-z-]+)<\/string>/g)].map((m) => m[1])
+    expect(declared).toEqual([...TEN, ...LATER])
+    expect(LATER).toContain('zh-Hans')
+    expect(LATER).toContain('ckb')
     const pbx = fs.readFileSync(path.join(ROOT, 'web/ios/App/App.xcodeproj/project.pbxproj'), 'utf8')
-    for (const l of TEN) {
+    const q = (l: string) => (l.includes('-') ? `"${l}"` : l)
+    for (const l of [...TEN, ...LATER]) {
       const strings = fs.readFileSync(path.join(app, `${l}.lproj/InfoPlist.strings`), 'utf8')
       for (const k of ['NSLocationWhenInUseUsageDescription', 'NSLocationAlwaysAndWhenInUseUsageDescription', 'NSMicrophoneUsageDescription', 'NSPhotoLibraryAddUsageDescription'])
         expect(strings, `${l} ${k}`).toMatch(new RegExp(`"${k}" = "[^"]+";`))
-      expect(pbx, l).toContain(`path = ${l}.lproj/InfoPlist.strings;`)
-      expect(pbx.slice(pbx.indexOf('knownRegions'), pbx.indexOf('mainGroup')), l).toMatch(new RegExp(`\\b${l},`))
+      expect(pbx, l).toContain(`path = ${q(`${l}.lproj/InfoPlist.strings`)};`)
+      expect(pbx.slice(pbx.indexOf('knownRegions'), pbx.indexOf('mainGroup')), l).toContain(`\t${q(l)},\n`)
     }
   })
 })

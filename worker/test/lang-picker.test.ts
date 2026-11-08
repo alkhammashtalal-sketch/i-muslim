@@ -19,11 +19,13 @@ const top = (q: string, ui: 'ar' | 'en' = 'ar') => searchLangs(q, ui)[0]?.row.co
 
 describe('served languages (data/served-langs.json)', () => {
   const codes = served.langs.map((l) => l.code)
-  it('are Arabic, English and every language with a human meaning translation served by meaning.ts: 59', () => {
+  it('are Arabic, English and every language with a human meaning translation served by meaning.ts: 61', () => {
     expect(codes.slice(0, 2)).toEqual(['ar', 'en'])
     expect(new Set(codes)).toEqual(new Set(['ar', 'en', ...MEANING_LANGS]))
-    // 31, and QuranEnc's 28 other languages since add-on 0072-add60 §7, the African ones among them.
-    expect(codes.length).toBe(59)
+    // 31, and QuranEnc's 28 other languages since add-on 0072-add60 §7, the African ones among them, and Russian and
+    // Italian since add-on 0072-add158 §1.6 (their Rowad keys outside /translations/list).
+    expect(codes.length).toBe(61)
+    for (const c of ['ru', 'it']) expect(codes, c).toContain(c)
     for (const c of ['sw', 'so', 'am', 'ha', 'yo', 'om', 'rw', 'rn', 'ln', 'aa', 'ak', 'mos', 'nqo']) expect(codes, c).toContain(c)
   })
   it('the badges follow the rule of reply 0033-add2 §2, from each language’s counts in the file', () => {
@@ -41,7 +43,8 @@ describe('served languages (data/served-langs.json)', () => {
     const by = (b: string) => served.langs.filter((l) => l.badges.includes(b)).map((l) => l.code).sort()
     expect(by('full')).toContain('ar')
     // And QuranEnc's 28 other languages (add-on 0072-add60 §7): al-Mukhtasar is in none of them.
-    expect(by('no-tafsir')).toEqual(['en', 'ms', 'ur', ...Object.keys(KEYS_ADD60)].sort())
+    // Russian has none in QuranEnc, and Italian's is kept, not shown (CLAUDE.md §2 ط; add-on 0072-add158 §1.6).
+    expect(by('no-tafsir')).toEqual(['en', 'ms', 'ur', 'ru', 'it', ...Object.keys(KEYS_ADD60)].sort())
     // Malay, as in the reply: no translated tafsir, and some hadiths in Arabic.
     expect(served.langs.find((l) => l.code === 'ms')?.badges).toEqual(['no-tafsir', 'some-hadith-ar'])
   })
@@ -125,10 +128,13 @@ describe('names and order', () => {
     expect(names.slice(0, 3)).toEqual(['الأذربيجانية', 'الأردية', 'الأسامية'])
   })
   it('the device language is the first served one of navigator.languages', () => {
-    expect(deviceLang(['it-IT', 'ar-SA', 'en'])).toBe('ar')
+    expect(deviceLang(['ko-KR', 'ar-SA', 'en'])).toBe('ar')
+    // Italian is served since add-on 0072-add158 §1.6
+    expect(deviceLang(['it-IT', 'ar-SA', 'en'])).toBe('it')
     expect(deviceLang(['zh-Hans-CN'])).toBe('zh')
     expect(deviceLang(['fil-PH'])).toBe('tl')
-    expect(deviceLang(['it', 'ru'])).toBeNull()
+    expect(deviceLang(['ko', 'el'])).toBeNull()
+    expect(deviceLang(['it', 'ru'])).toBe('it')
     // German is served since add-on 0072-add60 §7 (QuranEnc's german_rwwad), with the English interface.
     expect(deviceLang(['de-DE', 'it'])).toBe('de')
   })
@@ -221,7 +227,9 @@ describe('search', () => {
     expect(top('Persian', 'en')).toBe('fa')
   })
   it('nothing for what is not a served language', () => {
-    for (const q of ['Hmong', 'Klingon', 'Italiano', 'Русский', 'Zulu', 'qq', '١٢٣', 'إيطالي', 'الروسية']) expect(searchLangs(q, 'ar'), q).toEqual([])
+    for (const q of ['Hmong', 'Klingon', 'Ελληνικά', '한국어', 'Zulu', 'qq', '١٢٣', 'يوناني', 'اليونانية']) expect(searchLangs(q, 'ar'), q).toEqual([])
+    // Russian and Italian are served since add-on 0072-add158 §1.6
+    for (const [q, c] of [['Italiano', 'it'], ['Русский', 'ru'], ['إيطالي', 'it'], ['الروسية', 'ru']]) expect(searchLangs(q, 'ar')[0]?.row.code, q).toBe(c)
   })
   it('QuranEnc’s other languages (add-on 0072-add60 §7) are found by the names people type', () => {
     expect(top('Deutsch')).toBe('de')

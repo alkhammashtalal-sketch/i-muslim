@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): so, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "Muuji tirinta salaadda xigta";
+"countdown.start.description" = "Wuxuu tusiyaa tirinta ilaa salaadda xigta Shaashadda Quful iyo Dynamic Island, adigoon furin barnaamijka";
+"alarm.stopped.title" = "Kadib marka Digniinta Subaxa la joojiyo";

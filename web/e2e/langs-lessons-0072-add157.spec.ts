@@ -15,7 +15,8 @@ test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never
 test.use({ serviceWorkers: 'block' })
 test.describe.configure({ mode: 'parallel' })
 
-const ALL = ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'az']
+// Russian and Italian since add-on 0072-add158 §1.6 (built)
+const ALL = ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
 const LANGS = (process.env.LESSON_LANGS ?? ALL.join(',')).split(',')
 const OUT = process.env.LESSON_AUDIT_OUT ?? path.resolve('test-results/lessons-langs')
 const SIZES: [number, number][] = [

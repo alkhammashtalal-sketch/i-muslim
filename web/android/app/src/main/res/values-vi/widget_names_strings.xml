@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): vi, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_name_name">Tên gọi của Allah hôm nay</string>
+    <string name="widget_name_small_desc">Tên gọi trong họa tiết mặt trời, và số thứ tự trên 96</string>
+    <string name="widget_name_medium_desc">Tên gọi trong họa tiết mặt trời, kèm bằng chứng bên cạnh</string>
+    <string name="widget_name_large_desc">Tên gọi, bằng chứng và các trang của nó, lật bằng nút “Tiếp”</string>
+    <string name="widget_salaf_name">Lời của các Salaf</string>
+    <string name="widget_salaf_medium_desc">Mỗi ngày một lời của các Salaf, bằng tiếng Ả Rập</string>
+    <string name="widget_salaf_large_desc">Mỗi ngày một lời của các Salaf, bằng tiếng Ả Rập</string>
+</resources>

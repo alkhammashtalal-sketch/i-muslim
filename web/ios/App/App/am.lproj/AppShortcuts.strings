@@ -1,0 +1,16 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): am, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"Travel prayer in ${applicationName}" = "የጉዞ ዱዓ በ${applicationName}";
+"Sleep adhkar in ${applicationName}" = "የእንቅልፍ አዝካር በ${applicationName}";
+"Waking adhkar in ${applicationName}" = "የመንቃት አዝካር በ${applicationName}";
+"Entering home in ${applicationName}" = "ወደ ቤት መግባት በ${applicationName}";
+"Leaving home in ${applicationName}" = "ከቤት መውጣት በ${applicationName}";
+"Mosque adhkar in ${applicationName}" = "የመስጂድ አዝካር በ${applicationName}";
+"Food adhkar in ${applicationName}" = "የምግብ አዝካር በ${applicationName}";
+"When is the next prayer in ${applicationName}" = "የሚቀጥለው ሶላት መቼ ነው በ${applicationName}";
+"Next prayer in ${applicationName}" = "የሚቀጥለው ሶላት በ${applicationName}";
+"Open the tasbih in ${applicationName}" = "ተስቢሑን በ${applicationName} ክፈት";
+"Tasbih in ${applicationName}" = "ተስቢሕ በ${applicationName}";
+"Name of Allah for today in ${applicationName}" = "የዛሬው የአላህ ስም በ${applicationName}";
+"Today's Name of Allah in ${applicationName}" = "የዛሬው የአላህ ስም ምንድን ነው በ${applicationName}";

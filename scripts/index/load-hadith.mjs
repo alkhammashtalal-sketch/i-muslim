@@ -21,6 +21,8 @@
 // the others: data/processed/hadith-langs.sql, with no other file written.
 //   node scripts/index/load-hadith.mjs --langs fa,ps,ug,…
 //   cd worker && bash ../scripts/wr.sh d1 execute imuslim-next --remote --env next --file ../data/processed/hadith-langs.sql
+// --out <name> writes those rows to data/processed/<name> instead, so an earlier hadith-langs.sql stays as it was
+// (add-on 0072-add158 §1.6: the nine later languages, data/processed/hadith-langs-158.sql).
 import fs from 'node:fs'
 import path from 'node:path'
 import { buildQuizzes } from './hadith-quiz.mjs'
@@ -35,6 +37,8 @@ const rows = [...read('hadith.jsonl'), ...read('hadith_weak.jsonl')]
 const argv = process.argv.slice(2)
 const ONLY = argv.includes('--langs') ? new Set(String(argv[argv.indexOf('--langs') + 1] ?? '').split(',').filter(Boolean)) : null
 if (ONLY && !ONLY.size) throw new Error('--langs needs a list, e.g. --langs fa,ps')
+const OUT_NAME = argv.includes('--out') ? String(argv[argv.indexOf('--out') + 1] ?? '') : 'hadith-langs.sql'
+if (!/^[\w.-]+\.sql$/.test(OUT_NAME)) throw new Error(`--out needs a file name ending in .sql, not «${OUT_NAME}»`)
 const q = (s) => (s == null ? 'NULL' : `'${(typeof s === 'object' ? JSON.stringify(s) : String(s)).replace(/'/g, "''")}'`)
 const list = (v) => (Array.isArray(v) ? v : typeof v === 'string' && v.startsWith('[') ? JSON.parse(v) : [])
 
@@ -115,12 +119,12 @@ for (const r of ONLY ? rows.filter((x) => ONLY.has(x.lang)) : rows) {
 flush()
 if (ONLY) {
   // The rows of the languages asked for, alone (reply 0033-add2 §2): the same statements, nothing else written.
-  const file = path.join(P, 'hadith-langs.sql')
+  const file = path.join(P, OUT_NAME)
   fs.writeFileSync(file, out.join('\n') + '\n')
   const n = {}
   for (const r of rows) if (ONLY.has(r.lang)) n[r.lang] = (n[r.lang] ?? 0) + 1
   console.log(
-    `hadith-langs.sql: ${Object.values(n).reduce((a, b) => a + b, 0)} rows ${JSON.stringify(n)}; ${out.length} statements, ` +
+    `${OUT_NAME}: ${Object.values(n).reduce((a, b) => a + b, 0)} rows ${JSON.stringify(n)}; ${out.length} statements, ` +
       `${(fs.statSync(file).size / 1e6).toFixed(1)} MB, the largest ${Math.max(...out.map((s) => Buffer.byteLength(s)))} bytes`,
   )
   console.log('| lang | rows | with benefits | with a quiz | questions | dropped | tier X | none kept |')

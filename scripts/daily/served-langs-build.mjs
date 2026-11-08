@@ -35,6 +35,8 @@ const P = (...x) => path.join(ROOT, ...x)
 const QURAN = P('data/processed/quran.jsonl')
 const MEANINGS = P('data/processed/meanings.jsonl')
 const MEANINGS_ADD60 = P('data/processed/meanings-add60.jsonl')
+// Russian and Italian (add-on 0072-add158 §1.6: QuranEnc's keys outside /translations/list, taken as they are)
+const MEANINGS_ADD158 = P('data/processed/meanings-add158.jsonl')
 const HADITH = P('data/processed/hadith.jsonl')
 const HADITH_WEAK = P('data/processed/hadith_weak.jsonl')
 const MOKHTASAR = P('data/raw/quranenc-mokhtasar')
@@ -95,6 +97,7 @@ const meanings = new Map() // lang → { rows, source_key, translator, version, 
 for await (const r of (async function* () {
   yield* lines(MEANINGS)
   if (fs.existsSync(MEANINGS_ADD60)) yield* lines(MEANINGS_ADD60)
+  if (fs.existsSync(MEANINGS_ADD158)) yield* lines(MEANINGS_ADD158)
 })()) {
   if (!String(r.text ?? '').trim()) continue
   const m = meanings.get(r.lang) ?? { rows: 0, source_key: r.source_key ?? null, translator: r.translator ?? null, version: r.version ?? null, sample: [] }

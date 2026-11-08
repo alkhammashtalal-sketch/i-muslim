@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ta, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">அடுத்த தொழுகை</string>
+    <string name="widget_next_desc">அடுத்த தொழுகை, அதன் நேரம், மீதமுள்ள நேரம்</string>
+    <string name="widget_times_name">இன்றைய நேரங்கள்</string>
+    <string name="widget_times_desc">இன்றைய அனைத்துத் தொழுகை நேரங்களும்</string>
+    <string name="widget_date_name">தேதி</string>
+    <string name="widget_date_desc">ஹிஜ்ரி மற்றும் கிரிகோரியன் தேதி</string>
+    <string name="widget_ayah_name">இன்றைய வசனம்</string>
+    <string name="widget_ayah_desc">இன்றைய வசனமும் அதன் குறிப்பும்</string>
+    <string name="widget_hadith_name">இன்றைய ஹதீஸ்</string>
+    <string name="widget_hadith_desc">இன்றைய ஹதீஸ், அதன் தரம் மற்றும் மூலத்துடன்</string>
+    <string name="widget_tasbih_name">தஸ்பீஹ்</string>
+    <string name="widget_tasbih_desc">விட்ஜெட்டிலிருந்தே எண்ணுங்கள்</string>
+    <string name="widget_adhkar_name">நேரத்திற்கான அத்கார்</string>
+    <string name="widget_adhkar_desc">ஃபஜ்ருக்குப் பின் காலை அத்கார், அஸ்ருக்குப் பின் மாலை அத்கார்</string>
+    <string name="widget_mawaqif_name">அத்கார்</string>
+    <string name="widget_mawaqif_desc">பயணம், உறக்கம் மற்றும் பலவற்றுக்கான அத்கார்களை ஒரு தட்டலில் திறங்கள்</string>
+    <string name="widget_open_app">நேரங்களைப் புதுப்பிக்கச் செயலியைத் திறங்கள்</string>
+    <string name="widget_mq_travel">பயணம்</string>
+    <string name="widget_mq_sleep">உறக்கம்</string>
+    <string name="widget_mq_waking">விழித்தல்</string>
+    <string name="widget_mq_home">வீடு</string>
+    <string name="widget_mq_mosque">பள்ளிவாசல்</string>
+    <string name="widget_mq_food">உணவு</string>
+    <string name="widget_mq_distress">துயரம்</string>
+    <string name="widget_mq_all">அனைத்து அத்கார்</string>
+    <string name="media_channel">ஓதுதல்</string>
+    <string name="media_play">இயக்கு</string>
+    <string name="media_pause">இடைநிறுத்து</string>
+    <string name="media_next">அடுத்தது</string>
+    <string name="media_stop">நிறுத்து</string>
+</resources>

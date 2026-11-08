@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): sw, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Swala inayofuata</string>
+    <string name="widget_next_desc">Swala inayofuata, wakati wake na muda uliobaki</string>
+    <string name="widget_times_name">Nyakati za leo</string>
+    <string name="widget_times_desc">Nyakati zote za Swala za leo</string>
+    <string name="widget_date_name">Tarehe</string>
+    <string name="widget_date_desc">Tarehe ya Hijria na ya Kigregori</string>
+    <string name="widget_ayah_name">Aya ya siku</string>
+    <string name="widget_ayah_desc">Aya ya siku na rejea yake</string>
+    <string name="widget_hadith_name">Hadithi ya siku</string>
+    <string name="widget_hadith_desc">Hadithi ya siku pamoja na daraja na chanzo chake</string>
+    <string name="widget_tasbih_name">Tasbihi</string>
+    <string name="widget_tasbih_desc">Hesabu kutoka wijeti yenyewe</string>
+    <string name="widget_adhkar_name">Adhkari za wakati huu</string>
+    <string name="widget_adhkar_desc">Adhkari za asubuhi baada ya Alfajiri, za jioni baada ya Alasiri</string>
+    <string name="widget_mawaqif_name">Adhkari</string>
+    <string name="widget_mawaqif_desc">Fungua adhkari za safari, kulala na nyinginezo kwa mguso mmoja</string>
+    <string name="widget_open_app">Fungua programu kusasisha nyakati</string>
+    <string name="widget_mq_travel">Safari</string>
+    <string name="widget_mq_sleep">Kulala</string>
+    <string name="widget_mq_waking">Kuamka</string>
+    <string name="widget_mq_home">Nyumbani</string>
+    <string name="widget_mq_mosque">Msikiti</string>
+    <string name="widget_mq_food">Chakula</string>
+    <string name="widget_mq_distress">Dhiki</string>
+    <string name="widget_mq_all">Adhkari zote</string>
+    <string name="media_channel">Usomaji</string>
+    <string name="media_play">Cheza</string>
+    <string name="media_pause">Sitisha</string>
+    <string name="media_next">Inayofuata</string>
+    <string name="media_stop">Simamisha</string>
+</resources>

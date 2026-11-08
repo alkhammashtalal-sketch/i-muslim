@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ja, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">次の礼拝</string>
+    <string name="widget_next_desc">次の礼拝、その時刻と残り時間</string>
+    <string name="widget_times_name">今日の時刻</string>
+    <string name="widget_times_desc">今日の礼拝時刻すべて</string>
+    <string name="widget_date_name">日付</string>
+    <string name="widget_date_desc">ヒジュラ暦と西暦の日付</string>
+    <string name="widget_ayah_name">今日のアーヤ</string>
+    <string name="widget_ayah_desc">今日のアーヤとその典拠</string>
+    <string name="widget_hadith_name">今日のハディース</string>
+    <string name="widget_hadith_desc">今日のハディース、等級と出典付き</string>
+    <string name="widget_tasbih_name">タスビーフ</string>
+    <string name="widget_tasbih_desc">ウィジェットからそのまま数える</string>
+    <string name="widget_adhkar_name">時間帯のズィクル</string>
+    <string name="widget_adhkar_desc">ファジュル後は朝のズィクル、アスル後は夕方のズィクル</string>
+    <string name="widget_mawaqif_name">ズィクル</string>
+    <string name="widget_mawaqif_desc">旅、睡眠などのズィクルをワンタップで開く</string>
+    <string name="widget_open_app">時刻を更新するにはアプリを開いてください</string>
+    <string name="widget_mq_travel">旅</string>
+    <string name="widget_mq_sleep">睡眠</string>
+    <string name="widget_mq_waking">目覚め</string>
+    <string name="widget_mq_home">家</string>
+    <string name="widget_mq_mosque">モスク</string>
+    <string name="widget_mq_food">食事</string>
+    <string name="widget_mq_distress">苦難</string>
+    <string name="widget_mq_all">すべてのズィクル</string>
+    <string name="media_channel">読誦</string>
+    <string name="media_play">再生</string>
+    <string name="media_pause">一時停止</string>
+    <string name="media_next">次へ</string>
+    <string name="media_stop">停止</string>
+</resources>

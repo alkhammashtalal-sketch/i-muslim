@@ -1,0 +1,16 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): so, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"Travel prayer in ${applicationName}" = "Ducada safarka ee ${applicationName}";
+"Sleep adhkar in ${applicationName}" = "Adkaarta hurdada ee ${applicationName}";
+"Waking adhkar in ${applicationName}" = "Adkaarta toosidda ee ${applicationName}";
+"Entering home in ${applicationName}" = "Gelitaanka guriga ee ${applicationName}";
+"Leaving home in ${applicationName}" = "Ka bixitaanka guriga ee ${applicationName}";
+"Mosque adhkar in ${applicationName}" = "Adkaarta masjidka ee ${applicationName}";
+"Food adhkar in ${applicationName}" = "Adkaarta cuntada ee ${applicationName}";
+"When is the next prayer in ${applicationName}" = "Goorma ayay tahay salaadda xigta ee ${applicationName}";
+"Next prayer in ${applicationName}" = "Salaadda xigta ee ${applicationName}";
+"Open the tasbih in ${applicationName}" = "Ka fur tasbiixda ${applicationName}";
+"Tasbih in ${applicationName}" = "Tasbiixda ${applicationName}";
+"Name of Allah for today in ${applicationName}" = "Magaca Alle ee maanta ee ${applicationName}";
+"Today's Name of Allah in ${applicationName}" = "Waa maxay magaca Alle ee maanta ee ${applicationName}";

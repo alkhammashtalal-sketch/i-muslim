@@ -1,0 +1,16 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): tl, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"Travel prayer in ${applicationName}" = "Panalangin sa paglalakbay sa ${applicationName}";
+"Sleep adhkar in ${applicationName}" = "Adhkār sa pagtulog sa ${applicationName}";
+"Waking adhkar in ${applicationName}" = "Adhkār sa paggising sa ${applicationName}";
+"Entering home in ${applicationName}" = "Pagpasok sa bahay sa ${applicationName}";
+"Leaving home in ${applicationName}" = "Paglabas ng bahay sa ${applicationName}";
+"Mosque adhkar in ${applicationName}" = "Adhkār sa masjid sa ${applicationName}";
+"Food adhkar in ${applicationName}" = "Adhkār sa pagkain sa ${applicationName}";
+"When is the next prayer in ${applicationName}" = "Kailan ang susunod na ṣalāh sa ${applicationName}";
+"Next prayer in ${applicationName}" = "Susunod na ṣalāh sa ${applicationName}";
+"Open the tasbih in ${applicationName}" = "Buksan ang tasbīḥ sa ${applicationName}";
+"Tasbih in ${applicationName}" = "Tasbīḥ sa ${applicationName}";
+"Name of Allah for today in ${applicationName}" = "Pangalan ni Allāh ngayong araw sa ${applicationName}";
+"Today's Name of Allah in ${applicationName}" = "Ano ang Pangalan ni Allāh ngayong araw sa ${applicationName}";

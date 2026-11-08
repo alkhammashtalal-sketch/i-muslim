@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ta, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "அடுத்த தொழுகைக்கான கவுண்ட்டவுனைக் காட்டு";
+"countdown.start.description" = "செயலியைத் திறக்காமலே, அடுத்த தொழுகை வரையிலான கவுண்ட்டவுனைப் பூட்டுத் திரையிலும் Dynamic Island-இலும் காட்டுகிறது";
+"alarm.stopped.title" = "ஃபஜ்ர் அலாரம் நின்ற பிறகு";

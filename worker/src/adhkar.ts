@@ -17,8 +17,13 @@ import { json } from './reader'
 export { ADHKAR_CATEGORIES, MAX }
 
 /** The languages whose rows carry a translation; any other language reads as Arabic. The app's offline copy is made
- * for 'ar' and these (web/scripts/native-offline-gen.ts), and the app answers from it by its manifest. */
-export const ADHKAR_TRANSLATIONS = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
+ * for 'ar' and these (web/scripts/native-offline-gen.ts), and the app answers from it by its manifest. Since add-on
+ * 0072-add158 §1.6 (HadeethEnc taken as it is and linked), every interface language HadeethEnc has rows in, in the
+ * order of shared/langs.ts: the ten, then the later ones. */
+export const ADHKAR_TRANSLATIONS = [
+  'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi',
+  'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az',
+] as const
 const LANGS = new Set<string>(ADHKAR_TRANSLATIONS)
 const ENTRIES = new Map((highlights.highlights as HighlightEntry[]).map((h) => [h.id, h]))
 

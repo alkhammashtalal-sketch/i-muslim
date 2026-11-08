@@ -1,0 +1,16 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ja, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"Travel prayer in ${applicationName}" = "${applicationName}で旅のドゥアー";
+"Sleep adhkar in ${applicationName}" = "${applicationName}で寝る前のズィクル";
+"Waking adhkar in ${applicationName}" = "${applicationName}で目覚めのズィクル";
+"Entering home in ${applicationName}" = "${applicationName}で家に入るとき";
+"Leaving home in ${applicationName}" = "${applicationName}で家を出るとき";
+"Mosque adhkar in ${applicationName}" = "${applicationName}でモスクのズィクル";
+"Food adhkar in ${applicationName}" = "${applicationName}で食事のズィクル";
+"When is the next prayer in ${applicationName}" = "${applicationName}で次の礼拝はいつ";
+"Next prayer in ${applicationName}" = "${applicationName}で次の礼拝";
+"Open the tasbih in ${applicationName}" = "${applicationName}でタスビーフを開く";
+"Tasbih in ${applicationName}" = "${applicationName}でタスビーフ";
+"Name of Allah for today in ${applicationName}" = "${applicationName}で今日のアッラーの御名";
+"Today's Name of Allah in ${applicationName}" = "${applicationName}で今日のアッラーの御名は";

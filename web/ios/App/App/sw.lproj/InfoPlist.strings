@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): sw, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Mahali ulipo hutumika kwenye kifaa chako kwa nyakati za swala, kibla na anga. Eneo la takriban tu ndilo hutumwa nje, kwa ajili ya hali ya hewa na misikiti iliyo karibu; mahali halisi ulipo hakutumwi kamwe kwa seva yoyote.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Mahali ulipo hutumika kwenye kifaa chako kwa nyakati za swala, kibla na anga. Eneo la takriban tu ndilo hutumwa nje, kwa ajili ya hali ya hewa na misikiti iliyo karibu; mahali halisi ulipo hakutumwi kamwe kwa seva yoyote.";
+"NSMicrophoneUsageDescription" = "Maikrofoni hutumika tu unapobonyeza kitufe chake ili kuuliza kwa sauti. Rekodi hutumwa ili igeuzwe kuwa maandishi, yanayotokea kwenye kisanduku cha swali ili uyakague na kuyatuma mwenyewe. Sauti haihifadhiwi.";
+"NSPhotoLibraryAddUsageDescription" = "Hutumika tu unapochagua kuhifadhi picha uliyotengeneza katika programu (picha ya aya au «Tengeneza kadi»), ili iongezwe kwenye Picha zako.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Hutumika tu unapochagua kuongeza tukio fulani au matukio kwenye kalenda yako. Programu inaweza kuongeza matukio lakini haiwezi kusoma kalenda yako.";
+"NSAlarmKitUsageDescription" = "Hutumika tu unapowasha «Kengele ya Alfajiri» katika Mipangilio, ili ilie wakati wa Alfajiri hata simu ikiwa kimya. Unaweza kuizima wakati wowote.";

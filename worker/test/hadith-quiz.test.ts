@@ -392,7 +392,8 @@ describe.skipIf(!hasData)('the real data (reply 0033 §أ2: 5503, 4965, 66269, 6
     for (const r of all) if (!shown(r) || !shown(byKey.get(`${r.id}|ar`))) expect(quizzes.has(`${r.id}|${r.lang}`)).toBe(false)
     // Most rows with benefits get a quiz in every language (the counts are in the loader's output and the report).
     for (const [lang, s] of Object.entries(stats)) expect(s.quizzes / s.withHints, lang).toBeGreaterThan(0.95)
-  })
+    // every row of every language, 52,323 since add-on 0072-add158 §1.6 added nine: about 10 s alone, more under a full run
+  }, 120_000)
   it('through the route: the real rows of 5503 and their sources, Arabic and Urdu', async () => {
     for (const lang of ['ar', 'ur']) {
       const q = quizzes.get(`5503|${lang}`)!

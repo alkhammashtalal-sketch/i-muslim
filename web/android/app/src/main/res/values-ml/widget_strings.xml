@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ml, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">അടുത്ത നമസ്കാരം</string>
+    <string name="widget_next_desc">അടുത്ത നമസ്കാരം, അതിന്റെ സമയം, ബാക്കിയുള്ള സമയം</string>
+    <string name="widget_times_name">ഇന്നത്തെ സമയങ്ങൾ</string>
+    <string name="widget_times_desc">ഇന്നത്തെ എല്ലാ നമസ്കാര സമയങ്ങളും</string>
+    <string name="widget_date_name">തീയതി</string>
+    <string name="widget_date_desc">ഹിജ്റ, ഗ്രിഗോറിയൻ തീയതി</string>
+    <string name="widget_ayah_name">ഇന്നത്തെ ആയത്ത്</string>
+    <string name="widget_ayah_desc">ഇന്നത്തെ ആയത്തും അതിന്റെ അവലംബവും</string>
+    <string name="widget_hadith_name">ഇന്നത്തെ ഹദീസ്</string>
+    <string name="widget_hadith_desc">ഇന്നത്തെ ഹദീസ്, പദവിയും സ്രോതസ്സും സഹിതം</string>
+    <string name="widget_tasbih_name">തസ്ബീഹ്</string>
+    <string name="widget_tasbih_desc">വിഡ്ജറ്റിൽ നിന്ന് തന്നെ എണ്ണുക</string>
+    <string name="widget_adhkar_name">സമയത്തിന്റെ അദ്കാർ</string>
+    <string name="widget_adhkar_desc">ഫജ്റിന് ശേഷം പ്രഭാത അദ്കാർ, അസ്റിന് ശേഷം പ്രദോഷ അദ്കാർ</string>
+    <string name="widget_mawaqif_name">അദ്കാർ</string>
+    <string name="widget_mawaqif_desc">യാത്ര, ഉറക്കം തുടങ്ങിയവയുടെ അദ്കാർ ഒറ്റ ടാപ്പിൽ തുറക്കുക</string>
+    <string name="widget_open_app">സമയങ്ങൾ പുതുക്കാൻ ആപ്പ് തുറക്കുക</string>
+    <string name="widget_mq_travel">യാത്ര</string>
+    <string name="widget_mq_sleep">ഉറക്കം</string>
+    <string name="widget_mq_waking">ഉണരൽ</string>
+    <string name="widget_mq_home">വീട്</string>
+    <string name="widget_mq_mosque">പള്ളി</string>
+    <string name="widget_mq_food">ഭക്ഷണം</string>
+    <string name="widget_mq_distress">ദുരിതം</string>
+    <string name="widget_mq_all">എല്ലാ അദ്കാറുകളും</string>
+    <string name="media_channel">പാരായണം</string>
+    <string name="media_play">പ്ലേ ചെയ്യുക</string>
+    <string name="media_pause">താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="media_next">അടുത്തത്</string>
+    <string name="media_stop">നിർത്തുക</string>
+</resources>

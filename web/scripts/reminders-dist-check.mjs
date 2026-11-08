@@ -20,11 +20,14 @@ import { fileURLToPath } from 'node:url'
 const web = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const dist = path.resolve(web, process.argv[2] ?? 'dist')
 /** The approved entries (add-on 0072-add48): kind → id and the SHA-256 of the entry as data/reminders.json holds it.
- *  Friday has none since add-on 0072-add87: 65928 is general, not about Friday (add-on 0072-add80 §3). */
+ *  Friday has none since add-on 0072-add87: 65928 is general, not about Friday (add-on 0072-add80 §3).
+ *  Add-on 0072-add158 §1.6 (Talal, 8 November: HadeethEnc taken as it is and linked, no further review): each entry
+ *  gains its quote in the later languages HadeethEnc has the hadith in (fa, ru, zh, ha, bs, tl, ku, pt), cut verbatim
+ *  from that language's own row; the Arabic and the ten's quotes, the grade and the takhrij are unchanged. */
 const APPROVED = {
-  fastBid: ['10108', 'c6a7180713af4092678c97241c46837f8f7aba40b4303a42a09188f023b164ff'],
-  fastMonThu: ['5908', '93008c5e213ca7957f34c45b5610c3c8f7ea06b208a5799a6d27259fa296d846'],
-  nameDay: ['64673', '662c21a41afd6d2a21ffcd3a5dc43a408c7cb30ffb0df879623fa5dd896a5c00'],
+  fastBid: ['10108', '64d41dbeaf0041be2ab4173cfde062247546d8bc1cb8e1cc9fbd907eed4ca1e0'],
+  fastMonThu: ['5908', '523fdb185140ca1bda7f89df9b133d2c10af76720792876fd16746c354b6afdb'],
+  nameDay: ['64673', '08794d50b10b08c0b87239e498a924e9990ad98373825e30a6fed47453492045'],
 }
 /** Friday's evidence since add-on 0072-add99 §3: Abu Dawud 1047 from sunnah.com and the Dorar's link for al-Kahf
  *  (data/reminder-friday.json), approved as the coordinator gave them: the SHA-256 of its two entries. */

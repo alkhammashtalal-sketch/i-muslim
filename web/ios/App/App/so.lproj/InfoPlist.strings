@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): so, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Goobtaada waxaa lagu isticmaalaa qalabkaaga waqtiyada salaadda, qiblada iyo cirka. Waxaa dibadda loo diraa oo keliya aag qiyaas ah, cimilada iyo masaajidda u dhow awgood; goobtaada saxda ah weligeed looma diro server kasta.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Goobtaada waxaa lagu isticmaalaa qalabkaaga waqtiyada salaadda, qiblada iyo cirka. Waxaa dibadda loo diraa oo keliya aag qiyaas ah, cimilada iyo masaajidda u dhow awgood; goobtaada saxda ah weligeed looma diro server kasta.";
+"NSMicrophoneUsageDescription" = "Makarafoonka waxaa la isticmaalaa oo keliya marka aad riixdo badhankiisa si aad cod ugu weydiiso. Duubista waxaa loo diraa si loogu beddelo qoraal, oo ka muuqda sanduuqa su'aasha si aad dib u eegto oo aad adigu dirto. Codka lama kaydiyo.";
+"NSPhotoLibraryAddUsageDescription" = "Waxaa la isticmaalaa oo keliya marka aad doorato inaad kaydiso sawir aad ku samaysay barnaamijka (sawirka aayad ama «Samee kaarar»), si loogu daro Sawirradaada.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Waxaa la isticmaalaa oo keliya marka aad doorato inaad ku darto dhacdo ama munaasabadaha kalandarkaaga. Barnaamijku wuu ku dari karaa dhacdooyin, laakiin ma akhrin karo kalandarkaaga.";
+"NSAlarmKitUsageDescription" = "Waxaa la isticmaalaa oo keliya marka aad shido «Digniinta Subaxa» ee Dejinta, si ay u dhawaaqdo waqtiga Subaxa xitaa haddii taleefanku aamusan yahay. Waad demin kartaa wakhti kasta.";

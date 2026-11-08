@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ku, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">نوێژی داهاتوو</string>
+    <string name="widget_next_desc">نوێژی داهاتوو، کاتەکەی و کاتی ماوە</string>
+    <string name="widget_times_name">کاتەکانی ئەمڕۆ</string>
+    <string name="widget_times_desc">هەموو کاتەکانی نوێژی ئەمڕۆ</string>
+    <string name="widget_date_name">ڕێکەوت</string>
+    <string name="widget_date_desc">ڕێکەوتی کۆچی و زایینی</string>
+    <string name="widget_ayah_name">ئایەتی ڕۆژ</string>
+    <string name="widget_ayah_desc">ئایەتی ڕۆژ و سەرچاوەکەی</string>
+    <string name="widget_hadith_name">فەرموودەی ڕۆژ</string>
+    <string name="widget_hadith_desc">فەرموودەی ڕۆژ لەگەڵ پلە و سەرچاوەکەی</string>
+    <string name="widget_tasbih_name">تەسبیح</string>
+    <string name="widget_tasbih_desc">لە خودی ویجێتەکەوە بژمێرن</string>
+    <string name="widget_adhkar_name">زیکرەکانی کات</string>
+    <string name="widget_adhkar_desc">زیکرەکانی بەیانی دوای نوێژی بەیانی، زیکرەکانی ئێوارە دوای عەسر</string>
+    <string name="widget_mawaqif_name">زیکرەکان</string>
+    <string name="widget_mawaqif_desc">زیکرەکانی سەفەر و خەوتن و ئەوانی تر بە یەک لێدان بکەنەوە</string>
+    <string name="widget_open_app">بۆ نوێکردنەوەی کاتەکان ئەپەکە بکەنەوە</string>
+    <string name="widget_mq_travel">سەفەر</string>
+    <string name="widget_mq_sleep">خەوتن</string>
+    <string name="widget_mq_waking">لەخەوهەستان</string>
+    <string name="widget_mq_home">ماڵ</string>
+    <string name="widget_mq_mosque">مزگەوت</string>
+    <string name="widget_mq_food">خواردن</string>
+    <string name="widget_mq_distress">خەم و پەژارە</string>
+    <string name="widget_mq_all">هەموو زیکرەکان</string>
+    <string name="media_channel">خوێندنەوەی قورئان</string>
+    <string name="media_play">لێدان</string>
+    <string name="media_pause">وەستاندنی کاتی</string>
+    <string name="media_next">دواتر</string>
+    <string name="media_stop">ڕاگرتن</string>
+</resources>

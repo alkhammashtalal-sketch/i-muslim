@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): vi, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Lễ nguyện Salah tiếp theo</string>
+    <string name="widget_next_desc">Lễ nguyện tiếp theo, giờ của nó và thời gian còn lại</string>
+    <string name="widget_times_name">Giờ lễ nguyện hôm nay</string>
+    <string name="widget_times_desc">Toàn bộ giờ lễ nguyện hôm nay</string>
+    <string name="widget_date_name">Ngày</string>
+    <string name="widget_date_desc">Ngày Hijri và ngày dương lịch</string>
+    <string name="widget_ayah_name">Câu Kinh trong ngày</string>
+    <string name="widget_ayah_desc">Câu Kinh trong ngày và nguồn trích dẫn</string>
+    <string name="widget_hadith_name">Hadith trong ngày</string>
+    <string name="widget_hadith_desc">Hadith trong ngày kèm mức độ và nguồn</string>
+    <string name="widget_tasbih_name">Tasbih</string>
+    <string name="widget_tasbih_desc">Đếm ngay trên tiện ích</string>
+    <string name="widget_adhkar_name">Azkar theo thời điểm</string>
+    <string name="widget_adhkar_desc">Azkar buổi sáng sau Fajr, Azkar buổi chiều sau Asr</string>
+    <string name="widget_mawaqif_name">Azkar</string>
+    <string name="widget_mawaqif_desc">Mở Azkar khi đi xa, trước khi ngủ và những Azkar khác bằng một chạm</string>
+    <string name="widget_open_app">Mở ứng dụng để cập nhật giờ lễ nguyện</string>
+    <string name="widget_mq_travel">Đi xa</string>
+    <string name="widget_mq_sleep">Giấc ngủ</string>
+    <string name="widget_mq_waking">Thức dậy</string>
+    <string name="widget_mq_home">Nhà</string>
+    <string name="widget_mq_mosque">Masjid</string>
+    <string name="widget_mq_food">Ăn uống</string>
+    <string name="widget_mq_distress">Phiền muộn</string>
+    <string name="widget_mq_all">Tất cả Azkar</string>
+    <string name="media_channel">Đọc tụng</string>
+    <string name="media_play">Phát</string>
+    <string name="media_pause">Tạm dừng</string>
+    <string name="media_next">Tiếp</string>
+    <string name="media_stop">Dừng</string>
+</resources>

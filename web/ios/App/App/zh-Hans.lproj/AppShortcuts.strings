@@ -1,0 +1,16 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): zh, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"Travel prayer in ${applicationName}" = "${applicationName}中的旅行祈祷词";
+"Sleep adhkar in ${applicationName}" = "${applicationName}中的睡前记念词";
+"Waking adhkar in ${applicationName}" = "${applicationName}中的醒来记念词";
+"Entering home in ${applicationName}" = "${applicationName}中的进家门";
+"Leaving home in ${applicationName}" = "${applicationName}中的出家门";
+"Mosque adhkar in ${applicationName}" = "${applicationName}中的清真寺记念词";
+"Food adhkar in ${applicationName}" = "${applicationName}中的饮食记念词";
+"When is the next prayer in ${applicationName}" = "${applicationName}中下一番礼拜是什么时候";
+"Next prayer in ${applicationName}" = "${applicationName}中的下一番礼拜";
+"Open the tasbih in ${applicationName}" = "在${applicationName}中打开赞念";
+"Tasbih in ${applicationName}" = "${applicationName}中的赞念";
+"Name of Allah for today in ${applicationName}" = "${applicationName}中今日的安拉尊名";
+"Today's Name of Allah in ${applicationName}" = "${applicationName}中今日的安拉尊名是什么";

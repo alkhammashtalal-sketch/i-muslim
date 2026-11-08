@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): uz, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Навбатдаги намоз</string>
+    <string name="widget_next_desc">Навбатдаги намоз, унинг вақти ва қолган вақт</string>
+    <string name="widget_times_name">Бугунги вақтлар</string>
+    <string name="widget_times_desc">Бугунги барча намоз вақтлари</string>
+    <string name="widget_date_name">Сана</string>
+    <string name="widget_date_desc">Ҳижрий ва милодий сана</string>
+    <string name="widget_ayah_name">Кун ояти</string>
+    <string name="widget_ayah_desc">Кун ояти ва унинг манбаси</string>
+    <string name="widget_hadith_name">Кун ҳадиси</string>
+    <string name="widget_hadith_desc">Кун ҳадиси даражаси ва манбаси билан</string>
+    <string name="widget_tasbih_name">Тасбеҳ</string>
+    <string name="widget_tasbih_desc">Виджетнинг ўзидан санаш</string>
+    <string name="widget_adhkar_name">Вақт зикрлари</string>
+    <string name="widget_adhkar_desc">Бомдоддан кейин тонг зикрлари, асрдан кейин кеч зикрлари</string>
+    <string name="widget_mawaqif_name">Зикрлар</string>
+    <string name="widget_mawaqif_desc">Сафар, уйқу ва бошқа зикрларни бир тегишда очинг</string>
+    <string name="widget_open_app">Вақтларни янгилаш учун иловани очинг</string>
+    <string name="widget_mq_travel">Сафар</string>
+    <string name="widget_mq_sleep">Уйқу</string>
+    <string name="widget_mq_waking">Уйғониш</string>
+    <string name="widget_mq_home">Уй</string>
+    <string name="widget_mq_mosque">Масжид</string>
+    <string name="widget_mq_food">Таом</string>
+    <string name="widget_mq_distress">Ғам-ташвиш</string>
+    <string name="widget_mq_all">Барча зикрлар</string>
+    <string name="media_channel">Тиловат</string>
+    <string name="media_play">Ижро этиш</string>
+    <string name="media_pause">Пауза</string>
+    <string name="media_next">Кейинги</string>
+    <string name="media_stop">Тўхтатиш</string>
+</resources>

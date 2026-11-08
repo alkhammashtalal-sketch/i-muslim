@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): am, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "አካባቢዎ በመሣሪያዎ ላይ ለሶላት ሰዓታት፣ ለቂብላ እና ለሰማይ ያገለግላል። ወደ ውጭ የሚላከው ግምታዊ አካባቢ ብቻ ነው፣ ለአየር ሁኔታ እና በአቅራቢያ ላሉ መስጂዶች፤ ትክክለኛ አካባቢዎ ወደ የትኛውም አገልጋይ ፈጽሞ አይላክም።";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "አካባቢዎ በመሣሪያዎ ላይ ለሶላት ሰዓታት፣ ለቂብላ እና ለሰማይ ያገለግላል። ወደ ውጭ የሚላከው ግምታዊ አካባቢ ብቻ ነው፣ ለአየር ሁኔታ እና በአቅራቢያ ላሉ መስጂዶች፤ ትክክለኛ አካባቢዎ ወደ የትኛውም አገልጋይ ፈጽሞ አይላክም።";
+"NSMicrophoneUsageDescription" = "ማይክሮፎኑ የሚያገለግለው በድምፅ ለመጠየቅ ቁልፉን ሲጫኑ ብቻ ነው። ቅጂው ወደ ጽሑፍ እንዲቀየር ይላካል፤ ጽሑፉም እርስዎ እንዲገመግሙትና እንዲልኩት በጥያቄ ሳጥኑ ውስጥ ይታያል። ድምፁ አይቀመጥም።";
+"NSPhotoLibraryAddUsageDescription" = "የሚያገለግለው በመተግበሪያው የሠሩትን ምስል (የአንቀጽ ምስል ወይም «ካርዶችን ሥራ») ለማስቀመጥ ሲመርጡ ብቻ ነው፣ ወደ ፎቶዎችዎ እንዲታከል።";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "የሚያገለግለው አንድ ክስተት ወይም አጋጣሚዎቹን ወደ የቀን መቁጠሪያዎ ለማከል ሲመርጡ ብቻ ነው። መተግበሪያው ክስተቶችን ማከል ይችላል፣ ነገር ግን የቀን መቁጠሪያዎን ማንበብ አይችልም።";
+"NSAlarmKitUsageDescription" = "የሚያገለግለው በቅንብሮች ውስጥ «የፈጅር ማንቂያ»ን ሲያበሩ ብቻ ነው፣ ስልኩ ፀጥ ቢልም በፈጅር ሰዓት እንዲጮህ። በፈለጉ ጊዜ ማጥፋት ይችላሉ።";

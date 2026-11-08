@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): yo, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "A n lo ibi ti ẹ wa lori ẹrọ yin fun awọn akoko irun, Qibla ati oju-ọrun. Agbegbe isunmọ nikan ni a n fi ranṣẹ si ita, fun oju-ọjọ ati awọn mọṣalaaṣi to wa nitosi; a kò ni fi ibi ti ẹ wa gangan ranṣẹ si olupin kankan rara.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "A n lo ibi ti ẹ wa lori ẹrọ yin fun awọn akoko irun, Qibla ati oju-ọrun. Agbegbe isunmọ nikan ni a n fi ranṣẹ si ita, fun oju-ọjọ ati awọn mọṣalaaṣi to wa nitosi; a kò ni fi ibi ti ẹ wa gangan ranṣẹ si olupin kankan rara.";
+"NSMicrophoneUsageDescription" = "A n lo gbohungbohun nikan nigba ti ẹ ba tẹ bọtini rẹ lati beere pẹlu ohun. A n fi ohun ti a gba silẹ ranṣẹ ki a le sọ ọ di ọrọ kikọ, ti yoo han ninu apoti ibeere ki ẹ le ṣayẹwo rẹ ki ẹ si fi ranṣẹ funra yin. A kò ni tọju ohun naa.";
+"NSPhotoLibraryAddUsageDescription" = "A n lo o nikan nigba ti ẹ ba yan lati fi aworan ti ẹ ṣe ninu ohun elo naa pamọ (aworan aaya kan tabi “Ṣe awọn kaadi”), ki a le fi kun Photos yin.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "A n lo o nikan nigba ti ẹ ba yan lati fi iṣẹlẹ kan tabi awọn iṣẹlẹ pataki kun kalẹnda yin. Ohun elo naa le fi awọn iṣẹlẹ kun, ṣugbọn ko le ka kalẹnda yin.";
+"NSAlarmKitUsageDescription" = "A n lo o nikan nigba ti ẹ ba tan “Itaniji Subhi” ninu Eto, ki o le dun ni akoko Subhi bi foonu ba tilẹ wa lori idakẹjẹ. Ẹ le pa a nigbakugba.";

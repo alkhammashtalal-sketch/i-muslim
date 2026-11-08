@@ -436,7 +436,7 @@
    ],
    "meanings": {
     "rows": 6236,
-    "source": "quranenc.com (ط): tamil_omar v1.0.3"
+    "source": "quranenc.com (ط): tamil_omar v1.0.4"
    },
    "mukhtasar": "tamil_mokhtasar",
    "hadith": {
@@ -1056,7 +1056,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1064,10 +1064,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 779,
+    "explained": 779,
+    "of_arabic": 779,
+    "percent": 21.8
    }
   },
   {
@@ -1120,18 +1120,18 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
-    "source": "quranenc.com (ط): german_rwwad v1.0.15"
+    "source": "quranenc.com (ط): german_rwwad v1.0.16"
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 622,
+    "explained": 622,
+    "of_arabic": 622,
+    "percent": 17.4
    }
   },
   {
@@ -1184,7 +1184,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1192,10 +1192,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 1753,
+    "explained": 1449,
+    "of_arabic": 1449,
+    "percent": 40.6
    }
   },
   {
@@ -1568,7 +1568,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1576,10 +1576,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 1382,
+    "explained": 1382,
+    "of_arabic": 1382,
+    "percent": 38.7
    }
   },
   {
@@ -1696,7 +1696,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1704,10 +1704,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 365,
+    "explained": 365,
+    "of_arabic": 365,
+    "percent": 10.2
    }
   },
   {
@@ -1792,7 +1792,7 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
@@ -1800,10 +1800,10 @@
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 919,
+    "explained": 919,
+    "of_arabic": 919,
+    "percent": 25.7
    }
   },
   {
@@ -1856,18 +1856,82 @@
    "dir": "ltr",
    "badges": [
     "no-tafsir",
-    "hadith-ar"
+    "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
-    "source": "quranenc.com (ط): yoruba_mikail v1.0.9"
+    "source": "quranenc.com (ط): yoruba_mikail v1.0.10"
    },
    "mukhtasar": null,
    "hadith": {
-    "rows": 0,
-    "explained": 0,
-    "of_arabic": 0,
-    "percent": 0
+    "rows": 406,
+    "explained": 406,
+    "of_arabic": 406,
+    "percent": 11.4
+   }
+  },
+  {
+   "code": "ru",
+   "names": {
+    "self": "русский",
+    "ar": "الروسية",
+    "en": "Russian",
+    "ur": "روسی",
+    "id": "Rusia",
+    "ms": "Rusia",
+    "tr": "Rusça",
+    "fr": "russe",
+    "es": "ruso",
+    "bn": "রুশ",
+    "hi": "रूसी"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "some-hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): russian_rwwad v1.0.1"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 2248,
+    "explained": 2248,
+    "of_arabic": 2248,
+    "percent": 62.9
+   }
+  },
+  {
+   "code": "it",
+   "names": {
+    "self": "italiano",
+    "ar": "الإيطالية",
+    "en": "Italian",
+    "ur": "اطالوی",
+    "id": "Italia",
+    "ms": "Itali",
+    "tr": "İtalyanca",
+    "fr": "italien",
+    "es": "italiano",
+    "bn": "ইতালীয়",
+    "hi": "इतालवी"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "some-hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): italian_rwwad v1.0.2"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 275,
+    "explained": 275,
+    "of_arabic": 275,
+    "percent": 7.7
    }
   }
  ]

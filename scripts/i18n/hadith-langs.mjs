@@ -20,8 +20,9 @@ export function quoteIds() {
   for (const [k, v] of Object.entries(read('data/reminders.json').hadiths)) out[`data/reminders.json#hadiths.${k}.quote/`] = v.id
   read('web/src/v2/daily/sunan-friday.json').forEach((v, i) => (out[`web/src/v2/daily/sunan-friday.json#${i}.text/`] = v.id))
   const src = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/sunan.ts'), 'utf8')
-  const block = src.slice(src.indexOf('hadiths: ['), src.indexOf(']', src.indexOf('hadiths: [')))
-  ;[...block.matchAll(/\{ id: '(\d+)'/g)].forEach((m, i) => (out[`web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.${i}.title/`] = m[1]))
+  // up to the fatwa that follows the list (a title may hold a bracket: Persian's «[نماز فرض]»)
+  const block = src.slice(src.indexOf('hadiths: ['), src.indexOf('fatwa: {', src.indexOf('hadiths: [')))
+  ;[...block.matchAll(/\{ id: '(\d+)', attribution/g)].forEach((m, i) => (out[`web/src/v2/daily/sunan.ts#SUNAN_SOURCES.hadiths.${i}.title/`] = m[1]))
   return out
 }
 

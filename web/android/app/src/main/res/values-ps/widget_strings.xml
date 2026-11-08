@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ps, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">راتلونکی لمونځ</string>
+    <string name="widget_next_desc">راتلونکی لمونځ، د هغه وخت او پاتې وخت</string>
+    <string name="widget_times_name">د نن وختونه</string>
+    <string name="widget_times_desc">د نن ورځې د لمانځه ټول وختونه</string>
+    <string name="widget_date_name">نېټه</string>
+    <string name="widget_date_desc">هجري او میلادي نېټه</string>
+    <string name="widget_ayah_name">د ورځې آیت</string>
+    <string name="widget_ayah_desc">د ورځې آیت او د هغه سرچینه</string>
+    <string name="widget_hadith_name">د ورځې حدیث</string>
+    <string name="widget_hadith_desc">د ورځې حدیث له خپلې درجې او سرچینې سره</string>
+    <string name="widget_tasbih_name">تسبیح</string>
+    <string name="widget_tasbih_desc">په خپله وېجټ کې شمېرنه</string>
+    <string name="widget_adhkar_name">د وخت اذکار</string>
+    <string name="widget_adhkar_desc">له سهار وروسته د سهار اذکار، له مازدیګر وروسته د ماښام اذکار</string>
+    <string name="widget_mawaqif_name">اذکار</string>
+    <string name="widget_mawaqif_desc">د سفر، خوب او نورو اذکار په یوه لمس پرانیزئ</string>
+    <string name="widget_open_app">د وختونو د تازه کولو لپاره اپلیکېشن پرانیزئ</string>
+    <string name="widget_mq_travel">سفر</string>
+    <string name="widget_mq_sleep">خوب</string>
+    <string name="widget_mq_waking">راویښېدل</string>
+    <string name="widget_mq_home">کور</string>
+    <string name="widget_mq_mosque">جومات</string>
+    <string name="widget_mq_food">خواړه</string>
+    <string name="widget_mq_distress">پرېشاني</string>
+    <string name="widget_mq_all">ټول اذکار</string>
+    <string name="media_channel">تلاوت</string>
+    <string name="media_play">غږول</string>
+    <string name="media_pause">لنډ ودرول</string>
+    <string name="media_next">راتلونکی</string>
+    <string name="media_stop">ودرول</string>
+</resources>

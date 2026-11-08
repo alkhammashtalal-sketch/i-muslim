@@ -3,8 +3,8 @@ import { expect, test } from '@playwright/test'
 // The second wave of interface languages (add-on 0072-add152 §3 ب3; shared/langs.ts, wave 2): the picker finds each by
 // its own name or its English one, and picking one turns the interface into it. Central Kurdish (Sorani) is written in
 // Arabic script, right to left, with Arabic-Indic digits and the tag ckb (its content code stays the sources' «ku»);
-// Japanese carries lang="ja" so the system draws its characters in Japanese forms; Italian waits for Talal's word on its
-// QuranEnc key, so its link opens it for its reviewers and it is never kept.
+// Japanese carries lang="ja" so the system draws its characters in Japanese forms; Italian, which waited for Talal's word
+// on its QuranEnc key, is built since add-on 0072-add158 §1.6.
 test.use({ serviceWorkers: 'block' })
 
 test('the picker: search by the language’s own name, pick Tamil: the interface in Tamil, left to right', async ({ page }) => {
@@ -62,12 +62,16 @@ test('Filipino by its English name: «Tagalog» finds it, the tag is fil', async
   await expect(page.locator('html')).toHaveAttribute('lang', 'fil')
 })
 
-test('Italian waits for Talal: its link opens it for its reviewers, the next launch without it opens as saved', async ({ page }) => {
-  await page.goto('/?lang=it')
+test('Italian is built (add-on 0072-add158 §1.6): the picker finds «Italiano», the interface turns Italian and stays so', async ({ page }) => {
+  await page.goto('/language')
+  await page.getByRole('searchbox').fill('Italiano')
+  const row = page.locator('button.lp-row', { hasText: 'Italiano' }).first()
+  await expect(row).toBeVisible()
+  await row.click()
+  await expect(page.locator('html')).toHaveAttribute('lang', 'it')
+  await page.goto('/')
   await expect(page.locator('html')).toHaveAttribute('lang', 'it')
   await expect(page.getByText('Chiedi a «Muslim»').first()).toBeVisible()
-  await page.goto('/')
-  await expect(page.locator('html')).toHaveAttribute('lang', 'ar')
 })
 
 test('Yoruba and Azerbaijani dates never fall to the device language: the date card has no Arabic letters on an Arabic phone', async ({ page }) => {

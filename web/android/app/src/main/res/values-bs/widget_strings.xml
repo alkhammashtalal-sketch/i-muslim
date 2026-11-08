@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): bs, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Sljedeći namaz</string>
+    <string name="widget_next_desc">Sljedeći namaz, njegovo vrijeme i preostalo vrijeme</string>
+    <string name="widget_times_name">Današnja vremena</string>
+    <string name="widget_times_desc">Sva današnja namaska vremena</string>
+    <string name="widget_date_name">Datum</string>
+    <string name="widget_date_desc">Hidžretski i gregorijanski datum</string>
+    <string name="widget_ayah_name">Ajet dana</string>
+    <string name="widget_ayah_desc">Ajet dana i njegov izvor</string>
+    <string name="widget_hadith_name">Hadis dana</string>
+    <string name="widget_hadith_desc">Hadis dana sa stepenom i izvorom</string>
+    <string name="widget_tasbih_name">Tespih</string>
+    <string name="widget_tasbih_desc">Brojite u samom vidžetu</string>
+    <string name="widget_adhkar_name">Zikrovi vremena</string>
+    <string name="widget_adhkar_desc">Jutarnji zikrovi nakon sabaha, večernji nakon ikindije</string>
+    <string name="widget_mawaqif_name">Zikrovi</string>
+    <string name="widget_mawaqif_desc">Otvorite zikrove za putovanje, spavanje i drugo jednim dodirom</string>
+    <string name="widget_open_app">Otvorite aplikaciju da ažurirate vremena</string>
+    <string name="widget_mq_travel">Putovanje</string>
+    <string name="widget_mq_sleep">Spavanje</string>
+    <string name="widget_mq_waking">Buđenje</string>
+    <string name="widget_mq_home">Kuća</string>
+    <string name="widget_mq_mosque">Džamija</string>
+    <string name="widget_mq_food">Hrana</string>
+    <string name="widget_mq_distress">Nevolja</string>
+    <string name="widget_mq_all">Svi zikrovi</string>
+    <string name="media_channel">Učenje</string>
+    <string name="media_play">Pusti</string>
+    <string name="media_pause">Pauza</string>
+    <string name="media_next">Sljedeće</string>
+    <string name="media_stop">Zaustavi</string>
+</resources>

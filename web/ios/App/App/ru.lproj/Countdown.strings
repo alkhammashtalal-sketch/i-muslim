@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ru, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "Показать отсчёт до следующей молитвы";
+"countdown.start.description" = "Показывает обратный отсчёт до следующей молитвы на экране блокировки и в Dynamic Island, не открывая приложение";
+"alarm.stopped.title" = "После того как будильник на Фаджр выключен";

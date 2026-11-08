@@ -105,7 +105,8 @@ and begins «أما الظهر فالرواتب…», as above. The full answer:
 
 The prayer times page has a line under the times, «السنن الرواتب ✦ الأحاديث والفتوى», that opens a sheet with
 the three hadiths, each by its HadeethEnc `title` (in the interface's language where our data has it, else the Arabic
-one marked as Arabic; 65715 is in Arabic only), its attribution and grade as HadeethEnc gives them, and a button to its
+one marked as Arabic; 65715 is in Arabic only; the later interface languages' titles are HadeethEnc's own in each, taken
+as they are by add-on 0072-add158 §1.6), its attribution and grade as HadeethEnc gives them, and a button to its
 page in the app; and Ibn Baz's fatwa as «فتوى ابن باز ١٤٣٢» (the sheikh and the number in the language's digits) with
 its series «فتاوى الجامع الكبير» and its link. The fatwa's own title, «درجة حديث: «رحم الله رجلاً صلى قبل الظهر
 أربعاً»», is not shown: under a list of four before Dhuhr it would read as a hadith for it, while the fatwa says that

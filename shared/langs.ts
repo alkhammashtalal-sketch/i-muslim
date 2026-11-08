@@ -24,8 +24,9 @@
 //   meanings    where the translation of the meanings comes from: 'original' (Arabic), 'ksu' (source أ: Sahih
 //               International for English, Basmeih for Malay, Muhiuddin Khan for Bengali), 'quranenc' (source ط, the key
 //               in `quranenc`), or null: none that the sources' rules let us show yet (English is shown, labelled).
-//   quranenc    the QuranEnc key shown, only a key on https://quranenc.com/api/v1/translations/list (CLAUDE.md §2 ط,
-//               add-on 0072-add60 §7); a key outside the list is in `quranencUnlisted`, waiting for Talal's word.
+//   quranenc    the QuranEnc key shown, a key on https://quranenc.com/api/v1/translations/list (CLAUDE.md §2 ط,
+//               add-on 0072-add60 §7), or one QuranEnc's API serves outside the list that Talal took (add-on 0072-add158
+//               §1.6: russian_rwwad, italian_rwwad); another key outside the list is in `quranencUnlisted`, not shown.
 //   mokhtasar   QuranEnc's al-Mukhtasar key in the language, or null.
 //   hadeethenc  HadeethEnc's language code (source ب), or null.
 //   wbw         a human word-by-word translation the app can show: 'qul' (QUL, add-on 0072-add64), or null: the English
@@ -72,7 +73,9 @@ export const LANG_REGISTRY = [
   { code: 'hi', native: 'हिन्दी', english: 'Hindi', dir: 'ltr', tag: 'hi', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'hindi_omari', mokhtasar: 'hindi_mokhtasar', hadeethenc: 'hi', wbw: 'qul', store: BOTH },
   // Wave 1 (add-on 0072-add130 §2, add-on 0072-add152 §3 ب2), in the order Talal named them.
   { code: 'fa', native: 'فارسی', english: 'Persian', dir: 'rtl', tag: 'fa', numbering: 'arabext', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'persian_ih', mokhtasar: 'persian_mokhtasar', hadeethenc: 'fa', wbw: null, store: PLAY },
-  { code: 'ru', native: 'Русский', english: 'Russian', dir: 'ltr', tag: 'ru', numbering: 'latn', status: 'waiting', waiting: "Talal's word: QuranEnc's Russian keys (russian_rwwad, russian_aboadel) are not on /translations/list; the strings are complete", strings: 'pack', reviewed: false, wave: 1, meanings: null, quranenc: null, quranencUnlisted: ['russian_rwwad', 'russian_aboadel'], mokhtasar: null, hadeethenc: 'ru', wbw: null, store: BOTH },
+  // Russian: QuranEnc's Rowad key (russian_rwwad) is served by its API though not on /translations/list; built by
+  // add-on 0072-add158 §1.6 (Talal, 8 November: the trusted sources taken as they are and linked).
+  { code: 'ru', native: 'Русский', english: 'Russian', dir: 'ltr', tag: 'ru', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'russian_rwwad', quranencUnlisted: ['russian_aboadel'], mokhtasar: null, hadeethenc: 'ru', wbw: null, store: BOTH },
   { code: 'zh', native: '中文', english: 'Chinese (Simplified)', dir: 'ltr', tag: 'zh-Hans', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'chinese_makin', mokhtasar: 'chinese_mokhtasar', hadeethenc: 'zh', wbw: null, store: BOTH },
   { code: 'sw', native: 'Kiswahili', english: 'Swahili', dir: 'ltr', tag: 'sw', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'swahili_rwwad', mokhtasar: null, hadeethenc: 'sw', wbw: null, store: PLAY },
   { code: 'ha', native: 'Hausa', english: 'Hausa', dir: 'ltr', tag: 'ha', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'hausa_gummi', mokhtasar: null, hadeethenc: 'ha', wbw: null, store: NONE },
@@ -94,9 +97,9 @@ export const LANG_REGISTRY = [
   { code: 'vi', native: 'Tiếng Việt', english: 'Vietnamese', dir: 'ltr', tag: 'vi', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'vietnamese_rwwad', mokhtasar: 'vietnamese_mokhtasar', hadeethenc: 'vi', wbw: null, store: BOTH },
   { code: 'ja', native: '日本語', english: 'Japanese', dir: 'ltr', tag: 'ja', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'japanese_saeedsato', mokhtasar: 'japanese_mokhtasar', hadeethenc: 'ja', wbw: null, store: BOTH },
   { code: 'pt', native: 'Português', english: 'Portuguese', dir: 'ltr', tag: 'pt', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'portuguese_nasr', mokhtasar: null, hadeethenc: 'pt', wbw: null, store: BOTH },
-  // Italian: QuranEnc's Italian (italian_rwwad) is not on /translations/list, and its al-Mukhtasar is kept, not shown
-  // (CLAUDE.md §2 ط); the strings are complete, waiting for Talal's word as Russian is.
-  { code: 'it', native: 'Italiano', english: 'Italian', dir: 'ltr', tag: 'it', numbering: 'latn', status: 'waiting', waiting: "Talal's word: QuranEnc's Italian key (italian_rwwad) is not on /translations/list; the strings are complete", strings: 'pack', reviewed: false, wave: 2, meanings: null, quranenc: null, quranencUnlisted: ['italian_rwwad'], mokhtasar: null, hadeethenc: 'it', wbw: null, store: BOTH },
+  // Italian: QuranEnc's Italian (italian_rwwad) is served by its API though not on /translations/list; built by add-on
+  // 0072-add158 §1.6 as Russian is. Its al-Mukhtasar stays kept, not shown (CLAUDE.md §2 ط, unchanged).
+  { code: 'it', native: 'Italiano', english: 'Italian', dir: 'ltr', tag: 'it', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'italian_rwwad', mokhtasar: null, hadeethenc: 'it', wbw: null, store: BOTH },
   { code: 'az', native: 'Azərbaycanca', english: 'Azerbaijani', dir: 'ltr', tag: 'az', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'azeri_musayev', mokhtasar: 'azeri_mokhtasar', hadeethenc: 'az', wbw: null, store: PLAY },
 ] as const satisfies readonly LangEntry[]
 
