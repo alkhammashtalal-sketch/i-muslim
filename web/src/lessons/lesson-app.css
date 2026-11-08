@@ -51,6 +51,11 @@
 #lsn-prayer table.rakat td {
   overflow-wrap: anywhere;
 }
+/* A step's title with one long word (German «Eröffnungsbittgebet», a Swahili title at 320 px with the largest text,
+   add-on 0072-add157 §7): it breaks inside the word rather than run out of the card. */
+:is(#lsn-prayer, #lsn-wudu) h1 {
+  overflow-wrap: anywhere;
+}
 /* The qibla tag of the feet close-up when it is hidden (the heel's close-up, or before the figure has placed it): the
    page's own rule for the tag set no display, and an absolutely placed span was still drawn, at the close-up's edge. */
 #lsn-wudu .qibla-tag[hidden] {
