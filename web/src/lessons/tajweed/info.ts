@@ -1,5 +1,5 @@
 // «دروس التجويد» (add-ons 0072-add122 §3, 0072-add127 §3-§4, 0072-add147 §4): the lesson's entry in the registry, read
-// only when the lessons are on (../tajweed-flag.ts: on by default, add-on 0072-add148; off with VITE_TAJWEED_LESSONS=0).
+// only when the lessons are on (../tajweed-flag.ts: in every build that carries their data, add-on 0072-add148).
 // Named info.ts, not meta.ts, so the registry's glob of the merged lessons does not take it when they are off.
 import { withPacks } from '../../i18n/pack-core'
 import type { LessonMeta } from '../registry'

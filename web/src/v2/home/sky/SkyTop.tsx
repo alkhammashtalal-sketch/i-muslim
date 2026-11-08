@@ -30,7 +30,7 @@ import AFTER_RAIN from '../../../../../data/sky-after-rain.json'
 import { SkyCard } from './SkyCard'
 import { openToday } from '../../daily/Screen'
 import { SOURCES_PATH } from '../../sources/place'
-import { creditSwitches, creditText, OPEN_METEO_SITE, weatherCard } from './weather-credit'
+import { creditText, weatherCard } from './weather-credit'
 import { watchIdle } from './idle'
 
 /** «المصادر والشكر», where the full credits live (with their Latin names and licences). */
@@ -39,8 +39,6 @@ import './sky-top.css'
 import { numberLocale } from '../../../i18n/digits'
 
 const SkyViewer = lazy(() => import('./SkyViewer'))
-/** Open-Meteo's credit on the temperature (weather-credit.ts): the card (D6) in every build; null, the quiet number of before, only when the build turns it off. */
-const CREDIT = creditSwitches().temp
 /** The temperature in the reader's digits, rounded, °C (a true minus sign below zero). */
 const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
@@ -101,16 +99,12 @@ const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
 const FIT_GAP = 8
 const FIT_MIN = 0.6
 
-/** The temperature as a control (weather-credit.ts): a button that opens the weather's card, or the link to the source. */
-function TempCredit({ kind, style, label, onCard, children, el }: { kind: 'card' | 'link'; style: CSSProperties; label: string; onCard: () => void; children: ReactNode; el?: RefObject<HTMLButtonElement | null> }) {
-  return kind === 'card' ? (
+/** The temperature as a control (weather-credit.ts, D6): a button that opens the weather's card. */
+function TempCredit({ style, label, onCard, children, el }: { style: CSSProperties; label: string; onCard: () => void; children: ReactNode; el?: RefObject<HTMLButtonElement | null> }) {
+  return (
     <button ref={el} type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">
       {children}
     </button>
-  ) : (
-    <a className="sky-temp is-credit" style={style} aria-label={label} href={OPEN_METEO_SITE} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-testid="sky-temp">
-      {children}
-    </a>
   )
 }
 
@@ -616,17 +610,11 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
           // instrument, °C, on its own soft band; nothing at all without a weather answer. Outside the scaled scene (it
           // keeps its size on a small phone), receding with the instrument.
           <div ref={tempBox} className="sky-instr sky-instr-temp" style={{ transformOrigin: `${W / 2}px ${Math.round(CY * fit)}px` }}>
-            {CREDIT === null ? (
-              <span className="sky-temp" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} role="img" aria-label={fill(t.tempNow, { n: tempText(lang, wx.temp) })} data-testid="sky-temp">
-                <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
-              </span>
-            ) : (
-              // Open-Meteo's credit (D6, approved: on in every build): the same number on the same band, now a control; its name
-              // says the source, and a tap opens the weather's card (or, the quieter option, their site)
-              <TempCredit kind={CREDIT} style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} label={fill(creditText(lang).tempFrom, { n: tempText(lang, wx.temp), name: creditText(lang).name })} onCard={() => wx.temp != null && setCard(weatherCard(wx, tempText(lang, wx.temp), lang))} el={tempBtn}>
-                <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
-              </TempCredit>
-            )}
+            {/* Open-Meteo's credit (D6, approved: in every build): the same number on the same band, a control; its name
+                says the source, and a tap opens the weather's card */}
+            <TempCredit style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} label={fill(creditText(lang).tempFrom, { n: tempText(lang, wx.temp), name: creditText(lang).name })} onCard={() => wx.temp != null && setCard(weatherCard(wx, tempText(lang, wx.temp), lang))} el={tempBtn}>
+              <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
+            </TempCredit>
           </div>
         )}
         {zoomed && (

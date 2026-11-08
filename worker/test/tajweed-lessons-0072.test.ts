@@ -7,7 +7,7 @@ import { describe, expect, it } from 'vitest'
 import { ISLAMHOUSE_BOOKS, SHAMELA_TUHFA } from '../../scripts/ingest/tajweed-sources.mjs'
 import { TAJWEED_STRINGS } from '../../web/src/lessons/tajweed/strings'
 import { TAJWEED_META } from '../../web/src/lessons/tajweed/info'
-import { TAJWEED_LESSONS, tajweedOn } from '../../web/src/lessons/tajweed-flag'
+import { TAJWEED_LESSONS } from '../../web/src/lessons/tajweed-flag'
 import { LESSONS, loadLesson } from '../../web/src/lessons/registry'
 
 // The tajweed lessons (add-ons 0072-add122 §3, 0072-add127 §3-§4, 0072-add147 §4): «تحفة الأطفال» with al-Dabbaa's
@@ -88,16 +88,14 @@ function contrast(a: string, b: string) {
   return (x + 0.05) / (y + 0.05)
 }
 
-describe('the tajweed lessons: the switch (add-on 0072-add148: in 1.2, on by default, with a kill switch)', () => {
-  it('is on by default, off with VITE_TAJWEED_LESSONS=0, and off in a build without the data', () => {
-    expect(tajweedOn(undefined, true)).toBe(true)
-    expect(tajweedOn('1', true)).toBe(true)
-    expect(tajweedOn('', true)).toBe(true)
-    expect(tajweedOn('0', true)).toBe(false)
-    expect(tajweedOn(undefined, false)).toBe(false)
+describe('the tajweed lessons: in 1.2 (add-on 0072-add148), in every build that carries their data (the build switch removed, add158 §2.1)', () => {
+  it('on in every build with the data, off only in one without it: no build switch', () => {
+    const cfg = fs.readFileSync(path.join(ROOT, 'web/vite.config.ts'), 'utf8')
+    expect(cfg).toContain("__TAJWEED_LESSONS__: JSON.stringify(fs.existsSync(path.resolve(here, 'public/tajweed/tuhfa.json'))),")
+    expect(cfg).not.toMatch(/VITE_TAJWEED_LESSONS/)
+    expect(fs.readFileSync(path.join(ROOT, 'scripts/ingest/tajweed-build.mjs'), 'utf8')).not.toMatch(/VITE_TAJWEED_LESSONS/)
   })
-  it('puts the lesson in the registry by default, its page a lazy chunk; the lessons merged before stay', () => {
-    expect(process.env.VITE_TAJWEED_LESSONS).toBeUndefined()
+  it('puts the lesson in the registry, its page a lazy chunk; the lessons merged before stay', () => {
     expect(TAJWEED_LESSONS).toBe(true)
     expect(LESSONS.tajweed).toEqual(TAJWEED_META)
     expect(typeof loadLesson('tajweed')).toBe('function')

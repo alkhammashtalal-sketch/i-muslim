@@ -1,8 +1,8 @@
 // Quick-access buttons in «يومك» (add-on 0072-add13 §3): one grid of the app's pages, in the order the reader keeps on
 // this device. «ترتيب» turns the grid into a list: each row is dragged by its handle (pointer or touch), or moved with
 // its two arrow buttons, or with the arrow keys on its handle; the new place is announced to screen readers.
-// Two looks for Talal's choice (model.ts): (a) the emoji he named, (b) gold line drawings; the Names of Allah are
-// «ﷲ» in gold in both. Off until he chooses: the «يومك» grid of eight stays (HomeSlots.tsx).
+// Two looks (model.ts): (a) the emoji Talal named and chose, (b) gold line drawings (by the address, for the review);
+// the Names of Allah are «ﷲ» in gold in both. With ?shortcuts=off the «يومك» grid of eight shows (HomeSlots.tsx).
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
@@ -31,9 +31,8 @@ import { SHORTCUTS } from './strings-shortcuts'
 import './shortcuts.css'
 import { focusAsk } from '../../home/focus-ask'
 
-const env = import.meta.env as Record<string, string | undefined>
-/** The look in force now (the address's ?shortcuts= over the build's VITE_SHORTCUTS). */
-export const shortcutsLook = () => shortcutStyle(location.search, env.VITE_SHORTCUTS)
+/** The look in force now (the address's ?shortcuts=, else Talal's). */
+export const shortcutsLook = () => shortcutStyle(location.search)
 
 export function shortcutLabel(id: ShortcutId, lang: Lang): string {
   const tools = TODAY[lang].tools
@@ -60,7 +59,7 @@ const available = (): ShortcutId[] =>
 /** The grid in its place: under the next-prayer line («times», App.tsx) or above the day's cards («cards», Home.tsx). */
 export function ShortcutsSlot({ at }: { at: ShortcutPlace }) {
   const look = shortcutsLook()
-  if (look === 'off' || shortcutPlace(location.search, env.VITE_SHORTCUTS_AT) !== at) return null
+  if (look === 'off' || shortcutPlace(location.search) !== at) return null
   return <Shortcuts look={look} at={at} />
 }
 

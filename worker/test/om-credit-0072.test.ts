@@ -1,7 +1,6 @@
-// Open-Meteo's credit (D6, D7; add-ons 0072-add147 §3 and 0072-add148; approved and ON in every build by add-on
-// 0072-add150 §5): the build switches, the strings in the ten languages, the weather's card, and the licence link of
-// «المصادر والشكر». With the switches set to «off» the sky's temperature and «مظهر يومك» render exactly what they
-// rendered before; web/e2e/om-credit-0072.spec.ts compares them on the page, to the pixel.
+// Open-Meteo's credit (D6, D7; add-ons 0072-add147 §3 and 0072-add148; approved and in every build by add-on
+// 0072-add150 §5, its build switches removed by add-on 0072-add158 §2.1): the strings in the ten languages, the
+// weather's card, and the licence link of «المصادر والشكر»; web/e2e/om-credit-0072.spec.ts checks them on the page.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -9,35 +8,21 @@ import registry from '../../data/sources.json'
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
-const { creditSwitches, CREDIT_TEXT, weatherCard, OPEN_METEO_SITE } = await import('../../web/src/v2/home/sky/weather-credit')
+const { CREDIT_TEXT, weatherCard, OPEN_METEO_SITE } = await import('../../web/src/v2/home/sky/weather-credit')
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
 
-describe('the switches', () => {
-  it('D6 (the card) and D7 (the line) are on in every build, as Talal approved (add150 §5); only «off» turns one off', () => {
-    expect(creditSwitches({})).toEqual({ temp: 'card', look: true })
-    expect(creditSwitches(undefined)).toEqual({ temp: 'card', look: true })
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'false', VITE_OM_CREDIT_LINK: '1', VITE_OM_CREDIT_LOOK: 'no' })).toEqual({ temp: 'card', look: true })
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'on', VITE_OM_CREDIT_LOOK: 'on' })).toEqual({ temp: 'card', look: true })
-    // the quieter link wins only with the card turned off, and only when asked for
-    expect(creditSwitches({ VITE_OM_CREDIT_LINK: 'on' })).toEqual({ temp: 'card', look: true })
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'off', VITE_OM_CREDIT_LINK: 'on' })).toEqual({ temp: 'link', look: true })
-    // all off: the quiet number of before, and no line
-    expect(creditSwitches({ VITE_OM_CREDIT_CARD: 'off', VITE_OM_CREDIT_LOOK: 'off' })).toEqual({ temp: null, look: false })
-  })
-  it('no env file of the web app turns one off (or on)', () => {
+describe('in every build (add150 §5; the build switches removed, add158 §2.1)', () => {
+  it('no build switch is left, and no env file of the web app names one', () => {
+    for (const f of ['web/src/v2/home/sky/weather-credit.ts', 'web/src/v2/home/sky/SkyTop.tsx', 'web/src/v2/home/sky/LookSettings.tsx', 'web/vite.config.ts']) expect(read(f), f).not.toMatch(/VITE_OM_CREDIT|creditSwitches/)
     for (const f of fs.readdirSync(path.join(ROOT, 'web')).filter((f) => f.startsWith('.env'))) expect(read(`web/${f}`), f).not.toMatch(/VITE_OM_CREDIT/)
   })
-  it('turned off, SkyTop draws the temperature as before, and «مظهر يومك» has no line', () => {
+  it('D6: SkyTop draws the temperature as the button that opens the card, and only so; D7: the line on every look but «الأصلي»', () => {
     const top = read('web/src/v2/home/sky/SkyTop.tsx')
-    expect(top).toContain('const CREDIT = creditSwitches().temp')
-    // the span of before, in the branch taken when the switch is off
-    expect(top).toContain(`{CREDIT === null ? (
-              <span className="sky-temp" style={{ ['--lc' as string]: L.ring.label, ['--lb' as string]: L.band ?? 'rgba(9,22,64,0.9)' }} role="img" aria-label={fill(t.tempNow, { n: tempText(lang, wx.temp) })} data-testid="sky-temp">
-                <bdi dir="ltr" aria-hidden="true">{tempText(lang, wx.temp)}</bdi>
-              </span>
-            ) : (`)
+    expect(top.match(/data-testid="sky-temp"/g)?.length).toBe(1)
+    expect(top).toContain('<button ref={el} type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">')
+    expect(top).not.toContain('href={OPEN_METEO_SITE}')
     const look = read('web/src/v2/home/sky/LookSettings.tsx')
-    expect(look).toContain('{LOOK_CREDIT && value !== HOME_LOOK_DEFAULT && <WeatherSource lang={lang} />}')
+    expect(look).toContain('{value !== HOME_LOOK_DEFAULT && <WeatherSource lang={lang} />}')
     // the control's own CSS touches only .is-credit: .sky-temp itself is as it was
     const css = read('web/src/v2/home/sky/sky-top.css')
     expect(css).toMatch(/\.sky-temp \{\n  position: absolute;\n  top: 12px;\n  right: 18px;\n  height: 22px;\n  padding: 0 7px;[\s\S]*?pointer-events: none;\n\}/)
