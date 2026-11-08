@@ -12,6 +12,9 @@
 // --fixes a,b (reply 0071 §2, worker/src/fixes.ts: level, phrase, understand, grade-tr): those fixes for these requests
 // only, each measured on its own before any is turned on; none by default (the Worker's own ASK_FIXES then apply).
 // --per-minute N (default 6): Workers AI's limits are the account's, shared with next, the app's server.
+// --retries N (default 4; add-on 0072-add158 §4): a question one of whose model calls failed with no reply (3021, a
+// timeout: the answer's, the block's, «understand»'s or a fatwa step's) is asked again after 30 s, and counted as an
+// error only after N more tries; such a failure is never judged as an answer, an abstention or a referral.
 // Never next nor the live link: next is frozen (FREEZE_NEXT, replies 0070 and 0071), and the live link too.
 // Every request carries `llm: {}` (the default model settings, worker/src/ask.ts evalSettings): such a request neither
 // reads nor writes the answers' cache, so each run measures the whole path, and no run is served another's answers.
@@ -52,6 +55,8 @@ const shownOf = (body) => (body?.type === 'grade' && body.hadith?.id ? [`hadith:
 /** One question's outcome from the response body. */
 function outcomeOf(item, body) {
   if (!body || body.type === 'error' || !body.type) return 'error'
+  // A model call failed with no reply even after the retries (3021, a timeout): nothing was judged.
+  if (callErrors(body).length) return 'error'
   // The answer's call failed (a timeout of Workers AI, say): the Worker apologises, but nothing was judged; an error.
   if (body.type === 'abstain' && body.eval?.error) return 'error'
   const shown = new Set(shownOf(body))
@@ -164,12 +169,31 @@ async function settled(body) {
   }
 }
 
+/** The model calls of a reply that failed with no reply (Workers AI's limit 3021, a timeout; add-on 0072-add158 §4: «الخطأ
+ *  3021 حدّ استعمال، لا جواب: يُعاد السؤال ولا يُحسب»): the answer's call, the hadiths' block, «understand», the fatwa
+ *  steps. A reply that is not the JSON asked for (bad_json) is judged by the checks, as the queue does (worker/src/queue.ts). */
+const callErrors = (body) =>
+  [body?.eval?.error, body?.eval?.block?.error, body?.eval?.understood?.error, body?.eval?.fatwa?.error, body?.eval?.fatwas?.error].filter(
+    (e) => typeof e === 'string' && e && !['search', 'limits'].includes(e) && !e.startsWith('bad_json'),
+  )
+// --retries N (default 4): a question whose call failed is asked again after a wait, at most N times, before it is
+// counted as an error; a reply with an error code (the burst, the day's limit) likewise.
+const retries = Number(args.retries ?? 4)
+
 const before = usage()
 const rows = []
 for (const it of items) {
   const t0 = performance.now()
   // v 2 as the app sends it (add-on 0072-add157 §4.1: a disputed matter as an answer card with its fatwas).
-  const body = await settled(await post('/api/ask', { q: it.q, lang: it.lang, canWait: true, v: 2, hadith, llm: {}, ...(fixes ? { fixes } : {}), ...(minScore !== null ? { minScore } : {}) }))
+  const ask = () => post('/api/ask', { q: it.q, lang: it.lang, canWait: true, v: 2, hadith, llm: {}, ...(fixes ? { fixes } : {}), ...(minScore !== null ? { minScore } : {}) }).then(settled)
+  let body = await ask()
+  let asked = 1
+  while (asked <= retries && (callErrors(body).length || body?.type === 'error')) {
+    process.stdout.write(`\r${it.id}: ${callErrors(body).join('; ') || body?.code}, asked again (${asked})            `)
+    await new Promise((r) => setTimeout(r, 30000))
+    body = await ask()
+    asked++
+  }
   const ms = Math.round(performance.now() - t0)
   const row = {
     id: it.id,
@@ -202,6 +226,12 @@ for (const it of items) {
     // The fatwa guard (add-on 0072-add69 §2): a fatwa the guard did not let through, or whose link it set.
     fatwaGuard: body.eval?.fatwa?.guard ?? null,
     fromCache: body.fromCache ?? false,
+    // A level C's fatwas (add-on 0072-add158 §1.3): those shown, offered and chosen.
+    fatwas: (body.fatwas ?? []).map((f) => f.id),
+    fatwasNote: body.eval?.fatwas ?? null,
+    // How many times it was asked (more than once: a call failed, 3021 or a timeout, and it was asked again).
+    asked,
+    callErrors: callErrors(body),
     ms,
   }
   // The failing ones: the same question through retrieval alone (one embedding, no model), to name the stage.

@@ -388,10 +388,14 @@ export function ReferralCard({ res }: { res: ReferralResponse }) {
     </a>
   )
   if (res.disputed) return <DisputedCard res={res} />
-  if (res.evidence?.length || res.fatwa) {
+  // A level C (add-on 0072-add158 §1.3): the published fatwas of our index on the matter, each verbatim; one is drawn as
+  // the personal case's fatwa is, several under «أقوال أهل العلم في المسألة», each under its own title.
+  const fatwas = res.fatwas?.length ? res.fatwas : res.fatwa ? [res.fatwa] : []
+  if (res.evidence?.length || fatwas.length) {
     // Reply 0071 §4.4 (0069-add6 §2): the referral, then the texts its general ruling rests on with their references,
     // and (reply 0072 item 13, fix «fatwa-ref») a published fatwa on a similar general question, verbatim with its
-    // scholar and its page; then «your case may differ» and the authority. Nothing generated, and no ruling on the case.
+    // scholar and its page; then «your case may differ» (a personal case only) and the authority. Nothing generated,
+    // and no ruling on the case.
     return (
       <article className="card" aria-label={t.referralTitle}>
         <div className="badges">
@@ -406,8 +410,9 @@ export function ReferralCard({ res }: { res: ReferralResponse }) {
             <DisputedQuotes quotes={res.evidence} />
           </>
         ) : null}
-        {res.fatwa && <FatwaBlock fatwa={res.fatwa} />}
-        <p className="card-body">{t.referralEvidenceNote}</p>
+        {fatwas.length === 1 && <FatwaBlock fatwa={fatwas[0]} />}
+        {fatwas.length > 1 && <FatwaList fatwas={fatwas} />}
+        {res.level === 'D' && <p className="card-body">{t.referralEvidenceNote}</p>}
         {button}
         <MoreHelp />
       </article>
@@ -450,18 +455,25 @@ export function DisputedCard({ res }: { res: AnswerResponse | ReferralResponse }
           <DisputedQuotes quotes={quotes} />
         </>
       )}
-      {fatwas.length > 0 && (
-        <>
-          <p className="section-label">{a.disputedViews}</p>
-          {lang !== 'ar' && t.referralFatwaInArabic && <p className="card-body">{t.referralFatwaInArabic}</p>}
-          {fatwas.map((f) => (
-            <FatwaBlock key={f.id} fatwa={f} titled />
-          ))}
-        </>
-      )}
+      {fatwas.length > 0 && <FatwaList fatwas={fatwas} />}
       <p className="card-body">{t.referralBody}</p>
       <MoreHelp />
     </article>
+  )
+}
+
+/** The scholars' published fatwas on a matter (add-ons 0072-add157 §4.1, 0072-add158 §1.3), each verbatim under its own
+ *  title, with its scholar, number and page; in the order given, none preferred. */
+function FatwaList({ fatwas }: { fatwas: FatwaQuote[] }) {
+  const { t, lang } = useI18n()
+  return (
+    <>
+      <p className="section-label">{ANSWER[lang].disputedViews}</p>
+      {lang !== 'ar' && t.referralFatwaInArabic && <p className="card-body">{t.referralFatwaInArabic}</p>}
+      {fatwas.map((f) => (
+        <FatwaBlock key={f.id} fatwa={f} titled />
+      ))}
+    </>
   )
 }
 

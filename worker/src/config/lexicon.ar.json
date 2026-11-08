@@ -1,5 +1,5 @@
 {
-  "_about": "Query expansion only (command 05). 'when' = everyday words a person may type; 'add' = words/phrases added to the keyword query. Every 'add' entry must occur in the indexed fixed sources (Quran text, al-Muyassar, al-Saadi, the three creed books): scripts/index/check-lexicon.mjs fails otherwise. Matching uses the same normalization as the index.",
+  "_about": "Query expansion only (command 05). 'when' = everyday words a person may type; 'add' = words/phrases added to the keyword query. Every 'add' entry must occur in the indexed fixed sources (Quran text, al-Muyassar, al-Saadi, the creed books, and HadeethEnc's sahih and hasan hadiths, whose keyword table takes these terms too: add-ons 0072-add157 §4.4 and 0072-add158 §1.3): scripts/index/check-lexicon.mjs fails otherwise. Matching uses the same normalization as the index.",
   "entries": [
     {
       "topic": "الوضوء",
@@ -1850,6 +1850,71 @@
       ],
       "add": [
         "والواجبات ثمانيه"
+      ]
+    },
+    {
+      "topic": "صفة الصلاة",
+      "when": [
+        "كيف اصلي",
+        "كيف نصلي",
+        "صفه الصلاه",
+        "كيفيه الصلاه",
+        "طريقه الصلاه",
+        "صفه صلاه النبي",
+        "كيف صلي النبي",
+        "كيف كان النبي يصلي",
+        "كيف كان يصلي النبي",
+        "اتعلم الصلاه",
+        "تعلم الصلاه",
+        "تعليم الصلاه"
+      ],
+      "add": [
+        "اذا قمت الي الصلاه فكبر",
+        "اذا قام الي الصلاه يكبر حين يقوم",
+        "واركان الصلاه اربعه عشر"
+      ]
+    },
+    {
+      "topic": "قصر الصلاة وجمعها",
+      "when": [
+        "قصر الصلاه",
+        "يقصر الصلاه",
+        "تقصر الصلاه",
+        "نقصر الصلاه",
+        "اقصر الصلاه",
+        "قصر الصلوات",
+        "جمع الصلاه",
+        "جمع الصلاتين",
+        "الجمع بين الصلاتين",
+        "يجمع بين الصلاتين",
+        "القصر والجمع",
+        "الجمع والقصر",
+        "يقصر ويجمع",
+        "صلاه المسافر",
+        "صلاه السفر"
+      ],
+      "add": [
+        "تقصروا من الصلاه",
+        "لا يزيد في السفر علي ركعتين",
+        "وفي السفر ركعتين",
+        "فرض الله الصلاه حين فرضها ركعتين",
+        "يجمع في السفر"
+      ]
+    },
+    {
+      "topic": "صوم يوم الجمعة",
+      "when": [
+        "صيام يوم الجمعه",
+        "صوم يوم الجمعه",
+        "يصوم يوم الجمعه",
+        "صيام الجمعه",
+        "صوم الجمعه",
+        "افراد يوم الجمعه",
+        "افراد الجمعه"
+      ],
+      "add": [
+        "لا يصومن احدكم يوم الجمعه",
+        "صوم يوم الجمعه"
       ]
     }
   ]

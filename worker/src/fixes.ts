@@ -19,7 +19,11 @@
 //               numbers and pages, and its ayat and hadiths; a question the model finds disputed shows the passages it
 //               chose and the hadiths the block kept, not the passages sent alone. To an app that knows it (`v` 2) both
 //               come as an answer card that says «هذه المسألة فيها أكثر من قول عند أهل العلم», with nothing generated;
-//               to the apps before it, as the disputed referral they show. Never cached (rule 8).
+//               to the apps before it, as the disputed referral they show. Never cached (rule 8). Add-on 0072-add158 §1.3
+//               (Talal 16 October, «حتى الأشياء اللي محتاجة فتوى … تدوّر له فتوى … وتعطيها»): a level C is not an empty
+//               referral when we hold a text or a published fatwa on it: the gate's C shows its topic, or the texts it
+//               rests on and (with «fatwa-ref») the fatwas of our index on that very matter; the model's C its texts and
+//               those fatwas (src/ask.ts gateCReply, withFatwasC). The model only chooses; with nothing found, as before.
 //   hadith-lex: add-on 0072-add157 §4.4: the lexicon's phrases alone as a list of their own in the hadiths' keyword
 //               table (src/retrieve.ts), so «كيف يصلي المريض؟» offers «صل قائما، فإن لم تستطع فقاعدا…» (eval s155-02).
 //   followup:   add-on 0072-add157 §4.3: a question asked in the same conversation, with the question before it and the

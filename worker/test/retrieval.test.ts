@@ -61,8 +61,9 @@ test('the most specific phrase wins: «شروط الصلاة» adds the treatise
   assert.ok(r.topics.includes('شروط الصلاة') && r.topics.includes('الصلاة')) // both reported
   assert.ok(r.add.includes('شروط الصلاه'))
   assert.ok(!r.add.includes('اقيموا الصلاه')) // the broader topic's trigger lies inside «شروط الصلاه»
-  // A question about prayer in general still gets the general terms.
-  assert.ok(expand('كيف أصلي؟', lexAr).add.includes('اقيموا الصلاه'))
+  // A question about prayer in general still gets the general terms («كيف أصلي؟» names the manner of prayer since add-on
+  // 0072-add158 §1.3: its own entry, «صفة الصلاة», test/ask-158-0072-add158.test.ts).
+  assert.ok(expand('لماذا أصلي؟', lexAr).add.includes('اقيموا الصلاه'))
   // Wording without the term itself, and the pillars.
   assert.ok(expand('ما الذي يجب أن يتحقق قبل أن أصلي؟', lexAr).add.includes('شروط الصلاه'))
   assert.ok(expand('كم أركان الصلاة؟', lexAr).add.includes('واركان الصلاه اربعه عشر'))
@@ -70,7 +71,7 @@ test('the most specific phrase wins: «شروط الصلاة» adds the treatise
 
 test('a precise phrase (the longest trigger, two words or more) names the targets of the reserved seat', () => {
   assert.deepEqual(expand('ما شروط الصلاة؟', lexAr).precise, ['شروط الصلاه', 'شروط الصلاه تسعه'])
-  assert.equal(expand('كيف أصلي؟', lexAr).precise, null) // one general word: no seat
+  assert.equal(expand('لماذا أصلي؟', lexAr).precise, null) // one general word: no seat
   assert.deepEqual(expandMulti('نماز کی شرائط کیا ہیں؟', lexMulti).precise, ['شروط الصلاه', 'شروط الصلاه تسعه'])
 })
 

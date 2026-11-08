@@ -44,10 +44,10 @@ import { MUYASSAR_NAME, MUYASSAR_URL, SAADI_NAME } from './passage'
 import { systemPrompt, userPrompt, type PromptPassage } from './prompt'
 import { findNear, findQuoted, findQuotedTr, gradeAnswer, gradeQuestionOf, gradeQuestionTr, type Found } from './hadith-grade'
 import retrievalConfig from './config/retrieval.json'
-import { fixesKey, fixesOf } from './fixes'
+import { fixesKey, fixesOf, type Fixes } from './fixes'
 import { understandMessages, understoodOf, type Understood } from './understand'
 import { evidenceIds, evidenceMessages } from './evidence'
-import { fatwaIdOf, fatwaMessages, fatwaQuote, findFatwas, type FatwaRow } from './fatwa'
+import { fatwaIdOf, fatwaIdsOf, fatwaMessages, fatwaMessagesC, fatwaQuote, findFatwas, type FatwaRow } from './fatwa'
 import { d1Lookup, guardReferralFatwa, guardSentences, logGuard, type GuardNote } from './fatwa-guard'
 import { hadithRetrievalOn, retrieve, searchBase, type RetrieveResult, type SearchBase } from './retrieve'
 import { callFailed, NeedModel, QUEUE_NAME, queueOn, type JobInput } from './queue'
@@ -96,8 +96,10 @@ export const CACHE_VERSION = 3
  *  and those made with them not without (switching off again finds version 3's as they were). 5: the first two seats
  *  for the ayat and the creed passages (0048-add4 ب), so the answers measured before them are not served. 6: the hadiths
  *  a block of their own beside the passages (0048-add8). 7: combination B promoted to next (add-on 0071-add3 §2), so
- *  «اسأل»'s answers are made again with it. */
-export const CACHE_VERSION_HADITH = 7
+ *  «اسأل»'s answers are made again with it. 8: the lexicon's entries for the manner of prayer, shortening and combining
+ *  it, and fasting Friday alone (add-on 0072-add158 §1.3: «كيف أصلي؟», s155-01, s155-06), so no answer made before them
+ *  is served. */
+export const CACHE_VERSION_HADITH = 8
 /** The grade answers' own keys (0048-add7): raised with a change in how a grade question is read or answered. */
 export const CACHE_VERSION_GRADE = 1
 /** «هل حديث كذا صحيح؟» (0048-add7): env.HADITH_GRADE === 'on', apart from HADITH_RETRIEVAL. */
@@ -235,9 +237,10 @@ async function withEvidence(
   q: string,
   lang: Lang,
   ml: string,
-  retrieval: { hadith: boolean; phrase: boolean } | null,
+  retrieval: { hadith: boolean; phrase: boolean; hadithLex?: boolean } | null,
   base: ReferralResponse,
   chosen?: string[],
+  level: 'C' | 'D' = 'D',
 ): Promise<ReferralResponse> {
   let ids = chosen ?? []
   if (!chosen && retrieval) {
@@ -248,7 +251,7 @@ async function withEvidence(
     const rows = await loadRows(env, offered)
     const list = offered.filter((i) => rows.has(i) && ['ayah', 'hadith'].includes(rows.get(i)!.kind)).map((i) => ({ id: i, text: rows.get(i)!.text, textEn: rows.get(i)!.text_en }))
     if (!list.length) return base
-    const res = await deps.callLlm(env, evidenceMessages(q, list), list.map((x) => x.id), lang, llmConfig.maxTokensBlock, defaultSettings())
+    const res = await deps.callLlm(env, evidenceMessages(q, list, level), list.map((x) => x.id), lang, llmConfig.maxTokensBlock, defaultSettings())
     ids = evidenceIds(res.raw, list.map((x) => x.id))
   }
   if (!ids.length) return base
@@ -300,6 +303,66 @@ async function withFatwa(
   return { res: g.quote ? { ...base, fatwa: g.quote } : base, note }
 }
 
+/** What the evaluation runner reads of a level C's fatwas (add-on 0072-add158 §1.3): offered, chosen, why none. */
+type FatwasNote = { offered: string[]; chosen: string[]; error?: string; guard?: GuardNote[] }
+
+/** Level C (add-on 0072-add158 §1.3, Talal 16 October: «حتى الأشياء اللي محتاجة فتوى … تدوّر له فتوى … وتعطيها»): the
+ *  published fatwas of our index on the very matter (src/fatwa.ts findFatwas: the general ones, by meaning and words),
+ *  chosen by one small call that only chooses (fatwaMessagesC: the same matter, a general question, every view kept),
+ *  each read again by its key through the guard of add-on 0072-add69 §2 (its number, site and link ours) before it is
+ *  shown verbatim. None found, the index not bound (an env before it), the new-call limits refused, or none fits: none,
+ *  and the referral is as before. Never cached (rule 8). */
+async function withFatwasC(env: Env, deps: AskDeps, refuse: () => Promise<NewCallRefusal | null>, q: string, lang: Lang): Promise<{ fatwas: FatwaQuote[]; note: FatwasNote }> {
+  const note: FatwasNote = { offered: [], chosen: [] }
+  let rows: FatwaRow[]
+  try {
+    rows = (await findFatwas(env, q)).rows
+  } catch (e) {
+    console.log(JSON.stringify({ evt: 'fatwa_search_failed', error: String(e instanceof Error ? e.message : e).slice(0, 120) }))
+    return { fatwas: [], note: { ...note, error: 'search' } }
+  }
+  if (!rows.length) return { fatwas: [], note }
+  note.offered = rows.map((r) => r.id)
+  if (await refuse()) return { fatwas: [], note: { ...note, error: 'limits' } }
+  const r = await deps.callLlm(env, fatwaMessagesC(q, rows), note.offered, lang, llmConfig.maxTokensBlock, defaultSettings())
+  if (r.raw === null) note.error = r.error ?? 'llm_failed'
+  note.chosen = fatwaIdsOf(r.raw, note.offered)
+  const fatwas: FatwaQuote[] = []
+  for (const id of note.chosen) {
+    const g = await guardReferralFatwa(d1Lookup(env), fatwaQuote(rows.find((x) => x.id === id)!))
+    logGuard('referral', g.note)
+    if (g.note.quoteDropped || g.note.relinked) (note.guard ??= []).push(g.note)
+    if (g.quote) fatwas.push(g.quote)
+  }
+  return { fatwas, note }
+}
+
+/** A level C the gate holds (add-on 0072-add158 §1.3; fix «all-evidence»): a disputed topic of config/disputed-topics.json
+ *  with all its texts and named fatwas (disputedReply); else the referral, with the texts the matter rests on (one small
+ *  call that only chooses, evidenceMessages level C) and, with the fix «fatwa-ref», the published fatwas of our index
+ *  on it (withFatwasC). Nothing generated, nothing chosen between views; with nothing found, the referral as before.
+ *  To an app that knows it (`v` 2) every fatwa; to the apps before it the first, which they draw (`fatwa`). */
+async function gateCReply(
+  env: Env,
+  deps: AskDeps,
+  refuse: () => Promise<NewCallRefusal | null>,
+  a: { q: string; searchQ: string; prevQ?: string | null; lang: Lang; ml: string; v2: boolean; fixes: Fixes; retrieval: { hadith: boolean; phrase: boolean; hadithLex: boolean } },
+): Promise<{ res: AskResponse; note: { reason: string; fatwas?: FatwasNote } }> {
+  const topic = topicOf(a.q, a.prevQ)
+  if (topic) {
+    const d = await disputedReply(env, a.lang, topic.evidence, topic.fatwas, a.ml, a.v2, topic)
+    if (d) return { res: d, note: { reason: 'gate-topic' } }
+  }
+  let res = await withEvidence(env, deps, refuse, a.searchQ, a.lang, a.ml, a.retrieval, referral(a.lang, 'C'), undefined, 'C')
+  let fnote: FatwasNote | undefined
+  if (a.fixes.has('fatwa-ref')) {
+    const f = await withFatwasC(env, deps, refuse, a.searchQ, a.lang)
+    fnote = f.note
+    if (f.fatwas.length) res = { ...res, ...(a.v2 ? { fatwas: f.fatwas } : { fatwa: f.fatwas[0] }) }
+  }
+  return { res, note: { reason: 'gate', ...(fnote ? { fatwas: fnote } : {}) } }
+}
+
 async function disputedReferral(env: Env, lang: Lang, ids: string[], ml: string = lang): Promise<ReferralResponse> {
   const rows = await loadRows(env, ids)
   const quotes = await Promise.all(ids.filter((i) => rows.has(i)).map((i) => quoteOf(rows.get(i)!)))
@@ -327,11 +390,14 @@ export async function loadFatwas(env: Env, ids: string[]): Promise<FatwaQuote[]>
 }
 
 /** Fix «all-evidence» (add-on 0072-add157 §4.1; rule 11): a disputed matter with all its texts — the ayat and hadiths by id
- *  from D1, and the scholars' published fatwas verbatim — under the fixed sentence, nothing generated and nothing chosen.
+ *  from D1, and the scholars' published fatwas verbatim (a topic's named ones by id, or `found`, those a level C found in
+ *  the fatwas' index, add-on 0072-add158 §1.3) — under the fixed sentence, nothing generated and nothing chosen.
  *  An app that knows it (`v` 2) has it as an answer card marked disputed; the apps before it, as the disputed referral
  *  they already show (its texts; the fatwas they do not draw). Never cached (rule 8). Null when nothing is found. */
-async function disputedReply(env: Env, lang: Lang, ids: string[], fatwaIds: string[], ml: string, v2: boolean, topic?: Topic): Promise<AskResponse | null> {
-  const [rows, fatwas] = await Promise.all([loadRows(env, ids), loadFatwas(env, fatwaIds)])
+async function disputedReply(env: Env, lang: Lang, ids: string[], fatwaIds: string[], ml: string, v2: boolean, topic?: Topic, found: FatwaQuote[] = []): Promise<AskResponse | null> {
+  const [rows, named] = await Promise.all([loadRows(env, ids), loadFatwas(env, fatwaIds)])
+  // A level C the model gives: the published fatwas found for it (withFatwasC), after any the topic names.
+  const fatwas = [...named, ...found.filter((f) => !named.some((x) => x.id === f.id))]
   const quotes = bySourceStrength(await Promise.all(ids.filter((i) => rows.has(i)).map((i) => quoteOf(rows.get(i)!))))
   if (!quotes.length && !fatwas.length) return null
   const meanings = await meaningsOf(env, quotes.filter((q) => q.kind === 'ayah').map((q) => q.id), ml)
@@ -523,6 +589,11 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
       const f = await withFatwa(env, deps, refuse, q, lang, res)
       return json(isEval ? ({ ...f.res, eval: { verdict: 'referral', reason: 'gate', fatwa: f.note } } as unknown as AskResponse) : f.res)
     }
+    // Level C (add-on 0072-add158 §1.3, fix «all-evidence»): the published fatwa and the texts, not an empty referral.
+    if (g.level === 'C' && fixes.has('all-evidence')) {
+      const c = await gateCReply(env, deps, refuse, { q, searchQ, prevQ: follow?.q, lang, ml, v2, fixes, retrieval: { hadith: withHadith, phrase: fixes.has('phrase'), hadithLex: fixes.has('hadith-lex') } })
+      return json(isEval ? ({ ...c.res, eval: { verdict: 'referral', ...c.note } } as unknown as AskResponse) : c.res)
+    }
     return json(referral(lang, g.level))
   }
 
@@ -580,7 +651,7 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   // Reply 0071 §2.6: another threshold tried by the evaluation runner, for its own requests only.
   const tryMin = isEval && typeof body?.minScore === 'number' ? { minScore: body.minScore } : {}
   const searchOpts = { hadith: withHadith, phrase: fixes.has('phrase'), hadithLex: fixes.has('hadith-lex'), ...tryMin }
-  let understood: Understood | undefined
+  let understood: (Understood & { error?: string }) | undefined
   let base: SearchBase | undefined
   if (fixes.has('understand')) {
     base = deps.searchBase ? await deps.searchBase(env, searchQ, lang, searchOpts) : undefined
@@ -716,14 +787,18 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
     // matter of scholarly difference or ijtihad») shows its texts — the passages the model chose and the hadiths the
     // block kept, all of them — under the fixed sentence; nothing generated (add-on 0072-add157 §4.1: «الجواب بكل
     // الأدلة المعتبرة في المسألة بمراجعها، والخلاف صريحًا»). A disputed one with none chosen shows those sent, as before;
-    // a level C with no text, and a personal case (D), stay referred.
+    // With the fix «fatwa-ref», the published fatwas of our index on the matter beside them (add-on 0072-add158 §1.3,
+    // withFatwasC), so a level C is not an empty referral when we hold a fatwa on it. With no text and no fatwa, a level
+    // C stays referred as before, and a personal case (D) always does.
     if ((v.disputed || v.level === 'C') && fixes.has('all-evidence')) {
       const used = (result.raw as { used_passages?: unknown } | null)?.used_passages
       const chosen = Array.isArray(used) ? [...new Set(used.map(String).filter((i) => sent.includes(i)))] : []
       const first = chosen.length ? chosen : v.disputed ? sent : []
       const ids = [...first.slice(0, 5), ...kept.filter((i) => !first.includes(i))]
-      const d = ids.length ? await disputedReply(env, lang, ids, [], ml, v2) : null
-      if (d) return out(d, { verdict: 'referral', reason: v.disputed ? 'disputed' : 'level-c' })
+      const f = fixes.has('fatwa-ref') ? await withFatwasC(env, deps, refuse, searchQ, lang) : null
+      const d = ids.length || f?.fatwas.length ? await disputedReply(env, lang, ids, [], ml, v2, undefined, f?.fatwas ?? []) : null
+      if (d) return out(d, { verdict: 'referral', reason: v.disputed ? 'disputed' : 'level-c', ...(f ? { fatwas: f.note } : {}) })
+      if (f) return out(referral(lang, v.level), { verdict: 'referral', reason: 'level-c-none', fatwas: f.note })
     }
     return out(v.disputed ? await disputedReferral(env, lang, sent, ml) : referral(lang, v.level), { verdict: 'referral' })
   }
@@ -757,9 +832,10 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
 }
 
 /** Fix «understand»: the search words for a question (src/understand.ts); none when the call fails. */
-async function understand(env: Env, deps: AskDeps, q: string, lang: Lang, settings?: LlmSettings | null, prev?: string | null): Promise<Understood> {
+async function understand(env: Env, deps: AskDeps, q: string, lang: Lang, settings?: LlmSettings | null, prev?: string | null): Promise<Understood & { error?: string }> {
   const r = await deps.callLlm(env, understandMessages(q, prev), [], lang, llmConfig.maxTokensUnderstand, settings ?? defaultSettings())
-  return understoodOf(r.raw)
+  // A failed call (no reply: Workers AI's limit 3021, a timeout) is noted for the evaluation runner, which asks again.
+  return r.raw === null && r.error ? { ...understoodOf(r.raw), error: r.error } : understoodOf(r.raw)
 }
 
 const EVAL_MODELS: Record<string, string> = { flash: llmConfig.model, pro: llmConfig.altModel }

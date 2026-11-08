@@ -55,7 +55,13 @@
       // without the binding no fatwa is searched (src/fatwa.ts), and the answers' cache key is the same (src/fixes.ts).
       // QF_ENV (add-ons 0072-add81 §1, 0072-add82): Quran Foundation's production hosts (src/qf.ts), with the production
       // client id and secret set by `secret put`; content is granted on production, so no permissions request.
-      "vars": { "ADMIN_ENABLED": "false", "LLM_MODE": "live", "EXPLAIN_MODE": "on_demand", "READER_EXPLAIN": "false", "MUKHTASAR_PUBLIC": "false", "MUKHTASAR_QURANENC": "true", "HADITH_RETRIEVAL": "on", "HADITH_GRADE": "on", "ASK_FIXES": "level,hadith-answer,grade-tr,phrase,understand,fatwa-ref", "ASK_QUEUE": "on", "ASK_RATE": "14", "NAMES_READINGS": "on", "NAMES_ENRICHED": "on", "QF_ENV": "production" },
+      // all-evidence, followup, hadith-lex (add-on 0072-add158 §1.3, Talal 8 November 12:46: «النشر على next بعد أن
+      // تثبت الإعادة الكاملة أنه لا يخسر سؤالًا»): the disputed matters with all their texts and fatwas, a level C with
+      // the published fatwas on its matter (behind fatwa-ref's guard), follow-ups, and the lexicon's phrases in the
+      // hadiths' search; measured on v11 resources first with this very list (relay/w1/0072-review-queue/ask-158/
+      // README.md). same-matter stays off here (the coordinator's decision): with it the model answers «ما الذي يفطر
+      // الصائم؟» (basic-60 b26) about half the time, and Talal's rule is that no question is lost.
+      "vars": { "ADMIN_ENABLED": "false", "LLM_MODE": "live", "EXPLAIN_MODE": "on_demand", "READER_EXPLAIN": "false", "MUKHTASAR_PUBLIC": "false", "MUKHTASAR_QURANENC": "true", "HADITH_RETRIEVAL": "on", "HADITH_GRADE": "on", "ASK_FIXES": "level,hadith-answer,grade-tr,phrase,understand,fatwa-ref,all-evidence,followup,hadith-lex", "ASK_QUEUE": "on", "ASK_RATE": "14", "NAMES_READINGS": "on", "NAMES_ENRICHED": "on", "QF_ENV": "production" },
       // Prayer bells (reply 0032 part E): every minute, next only. Idle until VAPID_PUBLIC_KEY and VAPID_PRIVATE_KEY are set.
       // «نتابع إصداراتهم» (reply 0033 §أ3): the first of each month at 03:00 UTC, the sources' versions (src/sources.ts).
       "triggers": { "crons": ["* * * * *", "0 3 1 * *"] },
