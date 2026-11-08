@@ -17,6 +17,7 @@ import { ART, illShape, illSizes, isIlluminated, katibehFor, type IllStyle } fro
 import { R7_STYLES } from '../../web/src/v2/cards/designs-r7'
 import { CARDS } from '../../web/src/v2/cards/strings'
 import { SIZES } from '../../web/src/v2/cards/model'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
@@ -354,7 +355,7 @@ describe('a hadith: its isnad never alone on a card, the matn from the same card
   it.skipIf(!fs.existsSync(HADITH))('every Arabic hadith of HadeethEnc: no card with the isnad alone, the text joined back letter for letter', () => {
     let n = 0
     let out = 0
-    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const line of hadithLines('ar')) {
       if (!line.trim()) continue
       const h = JSON.parse(line) as { lang: string; hadeeth?: string }
       if (h.lang !== 'ar' || !h.hadeeth) continue
@@ -424,7 +425,7 @@ describe('a narrative hadith: its isnad ends at its narrator’s «قال:» (ad
   it.skipIf(!fs.existsSync(HADITH))('every Arabic hadith of HadeethEnc: the isnad never past the matn’s «, and a few hundred narrative ones end before it', () => {
     let n = 0
     let shorter = 0
-    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const line of hadithLines('ar')) {
       if (!line.trim()) continue
       const h = JSON.parse(line) as { lang: string; hadeeth?: string }
       if (h.lang !== 'ar' || !h.hadeeth) continue
