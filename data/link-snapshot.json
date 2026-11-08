@@ -31,8 +31,8 @@
    "ok": true
   },
   "https://apps.apple.com/app/id6822315551": {
-   "status": 429,
-   "ok": false,
+   "status": 200,
+   "ok": true,
    "final": "https://apps.apple.com/us/app/i-muslim-quran-hadith/id6822315551"
   },
   "https://ar.assabile.com/abdelbasset-abdessamad/photos": {
@@ -3809,6 +3809,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/6326": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/6327": {
    "status": 200,
    "ok": true
@@ -6286,6 +6290,118 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya57.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya61.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya1.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya40.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya64.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya163.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya235.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya255.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya14.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya25.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya31.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya80.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya150.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya26.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya53.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya62.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya18.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura96-aya3.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/muyassar/sura1-aya1.html": {
    "status": 200,
    "ok": true
@@ -6398,6 +6514,10 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya40.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya64.html": {
    "status": 200,
    "ok": true
@@ -6470,7 +6590,15 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya245.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya255.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya268.html": {
    "status": 200,
    "ok": true
   },
@@ -6606,6 +6734,10 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya130.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya43.html": {
    "status": 200,
    "ok": true
@@ -6674,6 +6806,14 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya26.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya27.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html": {
    "status": 200,
    "ok": true
@@ -6722,6 +6862,10 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura73-aya8.html": {
    "status": 200,
    "ok": true
@@ -6747,6 +6891,14 @@
    "ok": true
   },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura96-aya3.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya86.html": {
    "status": 200,
    "ok": true
   },
@@ -6778,6 +6930,1838 @@
   "https://shamela.ws/": {
    "status": 200,
    "ok": true
+  },
+  "https://shamela.ws/book/10090/100#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/100",
+   "quotes": {
+    "dd1b76a90240ae0f": true
+   }
+  },
+  "https://shamela.ws/book/10090/100#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/100",
+   "quotes": {
+    "520d0b527fc7fdbd": true
+   }
+  },
+  "https://shamela.ws/book/10090/101#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/101",
+   "quotes": {
+    "bc6396b7c27d4836": true
+   }
+  },
+  "https://shamela.ws/book/10090/101#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/101",
+   "quotes": {
+    "80417f6118648294": true,
+    "2d10439a00623b7f": true
+   }
+  },
+  "https://shamela.ws/book/10090/101#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/101",
+   "quotes": {
+    "ad3e5cb9e73a3c59": true
+   }
+  },
+  "https://shamela.ws/book/10090/105#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/105",
+   "quotes": {
+    "61347537eba4bc83": true
+   }
+  },
+  "https://shamela.ws/book/10090/108#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/108",
+   "quotes": {
+    "5bdb1c4d6a0bb3df": true
+   }
+  },
+  "https://shamela.ws/book/10090/109#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/109",
+   "quotes": {
+    "05ee29a282958236": true,
+    "264bccf5c0e5d9e7": true
+   }
+  },
+  "https://shamela.ws/book/10090/109#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/109",
+   "quotes": {
+    "7d559305969f9b2c": true,
+    "72b6702fd5bc09a6": true,
+    "d9896fd30fc23e0f": true
+   }
+  },
+  "https://shamela.ws/book/10090/109#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/109",
+   "quotes": {
+    "4dbe6d63eda6ccca": true
+   }
+  },
+  "https://shamela.ws/book/10090/109#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/109",
+   "quotes": {
+    "dcf8266ca553d032": true,
+    "18384c178e3e275b": true,
+    "ebc91209589704e6": true,
+    "d1f6c7b1b5f197d4": true
+   }
+  },
+  "https://shamela.ws/book/10090/110#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/110",
+   "quotes": {
+    "9177c36bb68f7470": true
+   }
+  },
+  "https://shamela.ws/book/10090/110#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/110",
+   "quotes": {
+    "8c000aa45153b0b1": true,
+    "fff8cd9552b40edf": true
+   }
+  },
+  "https://shamela.ws/book/10090/110#p8": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/110",
+   "quotes": {
+    "18861353a92db348": true
+   }
+  },
+  "https://shamela.ws/book/10090/111#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/111",
+   "quotes": {
+    "0a580b02da7b8f1e": true,
+    "d8b0562b4e7a8469": true,
+    "cb82ac435354a62b": true,
+    "f4fe8e2dfe39b7a1": true
+   }
+  },
+  "https://shamela.ws/book/10090/112#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/112",
+   "quotes": {
+    "8ab8e93c22792fae": true
+   }
+  },
+  "https://shamela.ws/book/10090/113#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/113",
+   "quotes": {
+    "6915979423b67570": true,
+    "f94c5ebc1d3e6377": true
+   }
+  },
+  "https://shamela.ws/book/10090/113#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/113",
+   "quotes": {
+    "da33933b6b70d060": true
+   }
+  },
+  "https://shamela.ws/book/10090/115#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/115",
+   "quotes": {
+    "2b5598e2f8eb664b": true,
+    "fdfbe6b47a1b3820": true
+   }
+  },
+  "https://shamela.ws/book/10090/115#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/115",
+   "quotes": {
+    "6de8ab7375840ec8": true
+   }
+  },
+  "https://shamela.ws/book/10090/115#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/115",
+   "quotes": {
+    "212af57eed67636c": true,
+    "ac05616e456c0bad": true
+   }
+  },
+  "https://shamela.ws/book/10090/116#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/116",
+   "quotes": {
+    "2750c5ce55b84581": true,
+    "0860cab63e3d2de2": true
+   }
+  },
+  "https://shamela.ws/book/10090/116#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/116",
+   "quotes": {
+    "9ade505f148d4d6a": true,
+    "456e8393bb4f83e8": true,
+    "0d04a34b632ded00": true
+   }
+  },
+  "https://shamela.ws/book/10090/116#p9": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/116",
+   "quotes": {
+    "2ddf65e9a5abd9b1": true,
+    "255394dd831c3534": true,
+    "0c415b14791cb794": true
+   }
+  },
+  "https://shamela.ws/book/10090/119#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/119",
+   "quotes": {
+    "2724edda1eb6e7cf": true,
+    "cd78df6d851d4037": true,
+    "eae30ccb2dadb30c": true
+   }
+  },
+  "https://shamela.ws/book/10090/119#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/119",
+   "quotes": {
+    "0f5d65843dccf92f": true,
+    "cdfd327463d782c2": true
+   }
+  },
+  "https://shamela.ws/book/10090/120#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/120",
+   "quotes": {
+    "d21066e3da3b5caa": true
+   }
+  },
+  "https://shamela.ws/book/10090/120#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/120",
+   "quotes": {
+    "4a058f4ef84c0de2": true,
+    "37041f22837ef952": true
+   }
+  },
+  "https://shamela.ws/book/10090/122#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/122",
+   "quotes": {
+    "51f72ce7468fec9c": true,
+    "a8f716710f61b49b": true,
+    "503b054df09a5dca": true,
+    "9af891ec643d0ad2": true,
+    "2d490d36dcf6413f": true,
+    "8e64b1b8e8b1de6f": true,
+    "fff9fd727297fd0a": true
+   }
+  },
+  "https://shamela.ws/book/10090/18#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/18",
+   "quotes": {
+    "acd88ccd98dd1f2e": true,
+    "8c40924bae1386a3": true
+   }
+  },
+  "https://shamela.ws/book/10090/19#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/19",
+   "quotes": {
+    "573f1cc7eea65c4e": true,
+    "dd514803493bf675": true
+   }
+  },
+  "https://shamela.ws/book/10090/19#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/19",
+   "quotes": {
+    "407ac05a67a4152c": true
+   }
+  },
+  "https://shamela.ws/book/10090/20#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/20",
+   "quotes": {
+    "0d70eb962cb21439": true,
+    "402ebcbf96e46494": true
+   }
+  },
+  "https://shamela.ws/book/10090/20#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/20",
+   "quotes": {
+    "51b0839fd25a20d6": true,
+    "9804a0862c09fc17": true
+   }
+  },
+  "https://shamela.ws/book/10090/20#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/20",
+   "quotes": {
+    "c2e2e9ffbd5beb4c": true
+   }
+  },
+  "https://shamela.ws/book/10090/21#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/21",
+   "quotes": {
+    "114b5cedc2cf6623": true
+   }
+  },
+  "https://shamela.ws/book/10090/21#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/21",
+   "quotes": {
+    "58d16f74c270c6f4": true
+   }
+  },
+  "https://shamela.ws/book/10090/23#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/23",
+   "quotes": {
+    "75549c3ce027444c": true,
+    "20abe6c332485d78": true,
+    "e91a05c3a38644ea": true,
+    "0575a77f1c4ce3ba": true,
+    "f6ac62316c739067": true,
+    "c969c701c0ce30fc": true,
+    "99452977ded7eb8f": true
+   }
+  },
+  "https://shamela.ws/book/10090/24#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/24",
+   "quotes": {
+    "4d234d17344b904e": true,
+    "3f1c79f4424784fd": true,
+    "4fe7867fc744db34": true,
+    "2b5af82628adf03a": true
+   }
+  },
+  "https://shamela.ws/book/10090/24#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/24",
+   "quotes": {
+    "b2a44ef41ebbfb7e": true,
+    "034223810bf201d2": true,
+    "8a8063e3aee6b8c5": true,
+    "7bec438548a7af93": true,
+    "77b9a2871cd68eb0": true
+   }
+  },
+  "https://shamela.ws/book/10090/24#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/24",
+   "quotes": {
+    "dd07535686ec70f4": true,
+    "0dc3cdea477756a7": true,
+    "aea8361d32a2d2d1": true,
+    "02200d63c6128e3c": true,
+    "6ee2c2311349ec02": true
+   }
+  },
+  "https://shamela.ws/book/10090/24#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/24",
+   "quotes": {
+    "17ddfe24ea5ddf8b": true
+   }
+  },
+  "https://shamela.ws/book/10090/26#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/26",
+   "quotes": {
+    "9864ffc3d12c7f0a": true,
+    "77b4a547121fd408": true,
+    "ec135b4ba9e550f3": true,
+    "be08761179788fce": true
+   }
+  },
+  "https://shamela.ws/book/10090/26#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/26",
+   "quotes": {
+    "ea40d26ffeb09122": true,
+    "684af684e06f8250": true,
+    "af32d2a50e8c7894": true
+   }
+  },
+  "https://shamela.ws/book/10090/26#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/26",
+   "quotes": {
+    "4b7df83438f7db1e": true,
+    "dc96af197704286c": true
+   }
+  },
+  "https://shamela.ws/book/10090/26#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/26",
+   "quotes": {
+    "2ef75b988a018576": true,
+    "609fa9752213bfbc": true,
+    "00b63a81eab5c880": true
+   }
+  },
+  "https://shamela.ws/book/10090/26#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/26",
+   "quotes": {
+    "4a457e3ec5b5d1f5": true
+   }
+  },
+  "https://shamela.ws/book/10090/27#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/27",
+   "quotes": {
+    "8977f57e205531e1": true,
+    "d34690f2baeb0756": true
+   }
+  },
+  "https://shamela.ws/book/10090/27#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/27",
+   "quotes": {
+    "f34d40d7b0c945c1": true,
+    "247b3da00e0ac773": true,
+    "1bfab8c6aa71c818": true
+   }
+  },
+  "https://shamela.ws/book/10090/28#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/28",
+   "quotes": {
+    "bd8974ff01219fa7": true,
+    "823126384cfa8b3b": true,
+    "fe2ba4eb5f50c4c1": true,
+    "00e074fc6d748503": true,
+    "fff898a18117a7f2": true,
+    "28ea8571201396b2": true
+   }
+  },
+  "https://shamela.ws/book/10090/30#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/30",
+   "quotes": {
+    "a9d3c8a560155a46": true,
+    "d1d70b8dc086229c": true,
+    "e220cc32b7e03f86": true
+   }
+  },
+  "https://shamela.ws/book/10090/31#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/31",
+   "quotes": {
+    "d6d51302c228416a": true
+   }
+  },
+  "https://shamela.ws/book/10090/31#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/31",
+   "quotes": {
+    "e6cd7991f8a343ea": true
+   }
+  },
+  "https://shamela.ws/book/10090/31#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/31",
+   "quotes": {
+    "1c7083b27b7b87f3": true,
+    "4872e0fc6ab26caa": true
+   }
+  },
+  "https://shamela.ws/book/10090/33#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/33",
+   "quotes": {
+    "1b859c8aef75e10f": true,
+    "082f7ff29cc0d098": true,
+    "8f80ae64eacce1f1": true,
+    "a302af8476d6f5b9": true,
+    "e87df2268fe1994b": true,
+    "3e5357be994a1537": true,
+    "edcc38abc28332c9": true,
+    "49a4dbb087af8f4a": true,
+    "b00b20dd69019640": true,
+    "e88b92b193f2bb12": true,
+    "6ad76d3fab7ce5c4": true
+   }
+  },
+  "https://shamela.ws/book/10090/33#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/33",
+   "quotes": {
+    "d5ab741c3956bc58": true
+   }
+  },
+  "https://shamela.ws/book/10090/33#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/33",
+   "quotes": {
+    "239354c6c0cfdd14": true
+   }
+  },
+  "https://shamela.ws/book/10090/34#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/34",
+   "quotes": {
+    "522a9fa0ad513660": true,
+    "de60860f7c5f68eb": true
+   }
+  },
+  "https://shamela.ws/book/10090/35#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/35",
+   "quotes": {
+    "be65cab947a15427": true,
+    "bf7b911e63409344": true,
+    "e14ffdb22b2ca91b": true,
+    "3db7fe4fbbb33056": true
+   }
+  },
+  "https://shamela.ws/book/10090/36#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/36",
+   "quotes": {
+    "722d574fec5133a3": true
+   }
+  },
+  "https://shamela.ws/book/10090/36#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/36",
+   "quotes": {
+    "04e8d6112cf5dace": true,
+    "8805bbaf7f1139e8": true
+   }
+  },
+  "https://shamela.ws/book/10090/37#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/37",
+   "quotes": {
+    "6c7e54c89a85aa03": true,
+    "2a8d35132334f400": true
+   }
+  },
+  "https://shamela.ws/book/10090/37#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/37",
+   "quotes": {
+    "ab35d6767d629752": true,
+    "c2307801d479e7fe": true
+   }
+  },
+  "https://shamela.ws/book/10090/37#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/37",
+   "quotes": {
+    "fb989a0e16a1631f": true
+   }
+  },
+  "https://shamela.ws/book/10090/38#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/38",
+   "quotes": {
+    "031a42975aad1a57": true
+   }
+  },
+  "https://shamela.ws/book/10090/39#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/39",
+   "quotes": {
+    "d9190af518bb395f": true
+   }
+  },
+  "https://shamela.ws/book/10090/39#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/39",
+   "quotes": {
+    "835f0b38cd0ab7a6": true,
+    "25dbed5f7d3b49cd": true,
+    "37f62e734cc1a96f": true,
+    "5905685f55628a45": true
+   }
+  },
+  "https://shamela.ws/book/10090/39#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/39",
+   "quotes": {
+    "626a5a474ea94747": true
+   }
+  },
+  "https://shamela.ws/book/10090/39#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/39",
+   "quotes": {
+    "201f554f44ba9cba": true,
+    "6d10a9e5f73dfa32": true
+   }
+  },
+  "https://shamela.ws/book/10090/41#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/41",
+   "quotes": {
+    "caf74540af602a24": true,
+    "c6ab3a810462c70b": true
+   }
+  },
+  "https://shamela.ws/book/10090/41#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/41",
+   "quotes": {
+    "bb42cc5bb11f32a8": true
+   }
+  },
+  "https://shamela.ws/book/10090/42#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/42",
+   "quotes": {
+    "2bbac5236ec95de1": true
+   }
+  },
+  "https://shamela.ws/book/10090/43#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/43",
+   "quotes": {
+    "acb75a67718cfa93": true
+   }
+  },
+  "https://shamela.ws/book/10090/43#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/43",
+   "quotes": {
+    "2e90d148aca99bd8": true
+   }
+  },
+  "https://shamela.ws/book/10090/44#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/44",
+   "quotes": {
+    "2fd84de39d0ae70a": true
+   }
+  },
+  "https://shamela.ws/book/10090/45#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/45",
+   "quotes": {
+    "b17102ec1e5cc6ec": true,
+    "c6f85a0b0aa7244f": true,
+    "79e434ad4787d03b": true
+   }
+  },
+  "https://shamela.ws/book/10090/45#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/45",
+   "quotes": {
+    "90a25e24891c2cba": true
+   }
+  },
+  "https://shamela.ws/book/10090/45#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/45",
+   "quotes": {
+    "7b5ed463552aadbf": true,
+    "fb2d7fd109a02037": true
+   }
+  },
+  "https://shamela.ws/book/10090/46#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/46",
+   "quotes": {
+    "7da172fecc36aaf1": true,
+    "9e11726703611e46": true
+   }
+  },
+  "https://shamela.ws/book/10090/46#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/46",
+   "quotes": {
+    "99ba9cef88681a12": true,
+    "c37ef4e9d34f5f9c": true,
+    "599820ce766b19c4": true
+   }
+  },
+  "https://shamela.ws/book/10090/46#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/46",
+   "quotes": {
+    "6bb65e5c7f537060": true,
+    "fa78448509c62be7": true
+   }
+  },
+  "https://shamela.ws/book/10090/46#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/46",
+   "quotes": {
+    "1b8bb8ccdb9b29e1": true,
+    "9457381f3cb9ef13": true
+   }
+  },
+  "https://shamela.ws/book/10090/46#p8": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/46",
+   "quotes": {
+    "c86f20743b1847f5": true
+   }
+  },
+  "https://shamela.ws/book/10090/47#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/47",
+   "quotes": {
+    "421f151f01d04b93": true,
+    "4dda0bfaedd8044c": true
+   }
+  },
+  "https://shamela.ws/book/10090/47#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/47",
+   "quotes": {
+    "691bc807f9d65f3d": true,
+    "c2b594b3eac2bf99": true,
+    "601a240deb53b008": true,
+    "d36d98ba6474069f": true,
+    "92eea98764d670db": true
+   }
+  },
+  "https://shamela.ws/book/10090/47#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/47",
+   "quotes": {
+    "6af19f5cef84fb78": true
+   }
+  },
+  "https://shamela.ws/book/10090/48#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/48",
+   "quotes": {
+    "4fef468af2cbeca9": true,
+    "5cca084e57ea75ad": true,
+    "4c779e9d2517a3ca": true
+   }
+  },
+  "https://shamela.ws/book/10090/48#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/48",
+   "quotes": {
+    "a6efc916c806a990": true,
+    "6eccde88d926587e": true
+   }
+  },
+  "https://shamela.ws/book/10090/48#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/48",
+   "quotes": {
+    "184c16c189753845": true
+   }
+  },
+  "https://shamela.ws/book/10090/48#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/48",
+   "quotes": {
+    "0d1385cfb8da8d18": true,
+    "e0a6a51a735c7172": true
+   }
+  },
+  "https://shamela.ws/book/10090/49#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/49",
+   "quotes": {
+    "c68d190596a6252e": true,
+    "ed821d271570038d": true,
+    "6c20dfed7dd36dee": true
+   }
+  },
+  "https://shamela.ws/book/10090/49#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/49",
+   "quotes": {
+    "f08388e00eeda75a": true,
+    "d5fd3b9b9c157801": true
+   }
+  },
+  "https://shamela.ws/book/10090/50#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/50",
+   "quotes": {
+    "1572955981a4b1eb": true
+   }
+  },
+  "https://shamela.ws/book/10090/50#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/50",
+   "quotes": {
+    "9b9d0ff6a70286b1": true,
+    "50897a1318379fc2": true
+   }
+  },
+  "https://shamela.ws/book/10090/50#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/50",
+   "quotes": {
+    "15a239a5cbec5481": true
+   }
+  },
+  "https://shamela.ws/book/10090/50#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/50",
+   "quotes": {
+    "8ef9853de793b07f": true
+   }
+  },
+  "https://shamela.ws/book/10090/51#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/51",
+   "quotes": {
+    "e441cdaf80a3bc47": true
+   }
+  },
+  "https://shamela.ws/book/10090/51#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/51",
+   "quotes": {
+    "ef99640e02938e64": true
+   }
+  },
+  "https://shamela.ws/book/10090/52#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/52",
+   "quotes": {
+    "ba05c2abda7c1279": true
+   }
+  },
+  "https://shamela.ws/book/10090/52#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/52",
+   "quotes": {
+    "da3b1762b90e9710": true
+   }
+  },
+  "https://shamela.ws/book/10090/54#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/54",
+   "quotes": {
+    "b5254d5eb812cbd3": true,
+    "39f63f42985f64ff": true
+   }
+  },
+  "https://shamela.ws/book/10090/54#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/54",
+   "quotes": {
+    "ed4febe2404e16fe": true,
+    "a70688ced4b0bc99": true
+   }
+  },
+  "https://shamela.ws/book/10090/54#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/54",
+   "quotes": {
+    "2d2758dcd9852cbd": true,
+    "26f081f53606a3c6": true
+   }
+  },
+  "https://shamela.ws/book/10090/54#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/54",
+   "quotes": {
+    "30c0f2312d3e08d9": true
+   }
+  },
+  "https://shamela.ws/book/10090/55#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/55",
+   "quotes": {
+    "a3e2f0fa58101173": true,
+    "0e52d3281d62e85e": true
+   }
+  },
+  "https://shamela.ws/book/10090/55#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/55",
+   "quotes": {
+    "f5f0f2d2cdf920a1": true,
+    "1f9e8a1c34175f48": true,
+    "0e2228a7b4a5d1d3": true
+   }
+  },
+  "https://shamela.ws/book/10090/55#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/55",
+   "quotes": {
+    "ae74b4e6fd260cf9": true
+   }
+  },
+  "https://shamela.ws/book/10090/56#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/56",
+   "quotes": {
+    "b03149a6e4423feb": true
+   }
+  },
+  "https://shamela.ws/book/10090/56#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/56",
+   "quotes": {
+    "5d982dc3a29cad3b": true
+   }
+  },
+  "https://shamela.ws/book/10090/56#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/56",
+   "quotes": {
+    "85828a323dece82a": true,
+    "9e674508cd0efd28": true,
+    "f6339ac3dbf6c4e2": true
+   }
+  },
+  "https://shamela.ws/book/10090/56#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/56",
+   "quotes": {
+    "02d85068f601248e": true,
+    "1c43f514e73e30d0": true
+   }
+  },
+  "https://shamela.ws/book/10090/57#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/57",
+   "quotes": {
+    "6cf8f5cae610bd25": true,
+    "f7603d93a5d53b6c": true,
+    "c10ae4bc2da3a3fb": true,
+    "3ce8c5c34a92d0a1": true
+   }
+  },
+  "https://shamela.ws/book/10090/57#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/57",
+   "quotes": {
+    "d2821b71434dafc7": true
+   }
+  },
+  "https://shamela.ws/book/10090/58#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/58",
+   "quotes": {
+    "0bfe647d4ca867a2": true,
+    "8c503d07debe3376": true,
+    "8a3dbac2abdff9e7": true,
+    "ae5dc9c340f5e2a9": true
+   }
+  },
+  "https://shamela.ws/book/10090/58#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/58",
+   "quotes": {
+    "1c065497c27b01a0": true,
+    "6ccb0cd9572144eb": true
+   }
+  },
+  "https://shamela.ws/book/10090/58#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/58",
+   "quotes": {
+    "616cb6f266bb3613": true,
+    "9f88170f6139c862": true,
+    "ea89683aa55a1c5e": true,
+    "3983da1c90ea41bd": true,
+    "8cb87e036c7800e2": true
+   }
+  },
+  "https://shamela.ws/book/10090/60#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/60",
+   "quotes": {
+    "a7fd6c8e44f29997": true,
+    "ff17d180edad3e8d": true
+   }
+  },
+  "https://shamela.ws/book/10090/60#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/60",
+   "quotes": {
+    "39b5b1ff09eb0748": true
+   }
+  },
+  "https://shamela.ws/book/10090/61#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/61",
+   "quotes": {
+    "f30470305c2341fc": true,
+    "85f53f9260ad8975": true,
+    "c9be1c10143e9de0": true
+   }
+  },
+  "https://shamela.ws/book/10090/61#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/61",
+   "quotes": {
+    "3782221023b71129": true
+   }
+  },
+  "https://shamela.ws/book/10090/61#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/61",
+   "quotes": {
+    "b518b8886534250b": true,
+    "1693bdbd003bc7c2": true
+   }
+  },
+  "https://shamela.ws/book/10090/62#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/62",
+   "quotes": {
+    "4dac12b9ccf48dd8": true,
+    "d8f6059f598213cb": true
+   }
+  },
+  "https://shamela.ws/book/10090/62#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/62",
+   "quotes": {
+    "cfd1a9c53a55ca44": true
+   }
+  },
+  "https://shamela.ws/book/10090/62#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/62",
+   "quotes": {
+    "923e90f59e64ec12": true,
+    "0923ed1fdbef48da": true
+   }
+  },
+  "https://shamela.ws/book/10090/64#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/64",
+   "quotes": {
+    "68f6096ba5291207": true
+   }
+  },
+  "https://shamela.ws/book/10090/65#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/65",
+   "quotes": {
+    "c4b946ee2282ebe5": true
+   }
+  },
+  "https://shamela.ws/book/10090/65#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/65",
+   "quotes": {
+    "c8cc41781f85de84": true
+   }
+  },
+  "https://shamela.ws/book/10090/65#p8": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/65",
+   "quotes": {
+    "c26d7ce517836086": true
+   }
+  },
+  "https://shamela.ws/book/10090/66#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/66",
+   "quotes": {
+    "1778b2b0a8c4d6fa": true,
+    "b31c7744c7b5e766": true
+   }
+  },
+  "https://shamela.ws/book/10090/66#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/66",
+   "quotes": {
+    "daf6fdc2f406077e": true
+   }
+  },
+  "https://shamela.ws/book/10090/66#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/66",
+   "quotes": {
+    "38ce118df845e784": true,
+    "d6436a0dfec6e81a": true
+   }
+  },
+  "https://shamela.ws/book/10090/67#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/67",
+   "quotes": {
+    "1496a4cf2b6f1144": true
+   }
+  },
+  "https://shamela.ws/book/10090/68#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/68",
+   "quotes": {
+    "21baf1d75b5b6282": true,
+    "6114ba97a327070a": true,
+    "0b20f2ac9391d7c2": true,
+    "18d14164976ae5d6": true,
+    "bf805f9ddb581750": true
+   }
+  },
+  "https://shamela.ws/book/10090/68#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/68",
+   "quotes": {
+    "6e6be05b1d4f6f93": true,
+    "28e3089533557011": true
+   }
+  },
+  "https://shamela.ws/book/10090/70#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/70",
+   "quotes": {
+    "ec8bf8737db119f3": true
+   }
+  },
+  "https://shamela.ws/book/10090/70#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/70",
+   "quotes": {
+    "ff3a9c1c60e8bdc8": true
+   }
+  },
+  "https://shamela.ws/book/10090/70#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/70",
+   "quotes": {
+    "3a6bc0def17f9620": true,
+    "2dec34143eb9097a": true
+   }
+  },
+  "https://shamela.ws/book/10090/71#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/71",
+   "quotes": {
+    "697f0be33c03a381": true,
+    "36d6b1ca60279e68": true,
+    "528cf8906ad6afaa": true
+   }
+  },
+  "https://shamela.ws/book/10090/71#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/71",
+   "quotes": {
+    "52ac232722afc8b5": true,
+    "5ed541dc46c72a0b": true
+   }
+  },
+  "https://shamela.ws/book/10090/72#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/72",
+   "quotes": {
+    "20f903498e7af80e": true
+   }
+  },
+  "https://shamela.ws/book/10090/72#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/72",
+   "quotes": {
+    "fe322ddfcae0efb1": true
+   }
+  },
+  "https://shamela.ws/book/10090/72#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/72",
+   "quotes": {
+    "662f9434fac21e52": true
+   }
+  },
+  "https://shamela.ws/book/10090/73#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/73",
+   "quotes": {
+    "9d46882c020c4d8c": true
+   }
+  },
+  "https://shamela.ws/book/10090/75#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/75",
+   "quotes": {
+    "5b9f740efb7d41a8": true
+   }
+  },
+  "https://shamela.ws/book/10090/75#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/75",
+   "quotes": {
+    "f6399eb73285a317": true
+   }
+  },
+  "https://shamela.ws/book/10090/76#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/76",
+   "quotes": {
+    "4f1cdb92b96e7beb": true
+   }
+  },
+  "https://shamela.ws/book/10090/76#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/76",
+   "quotes": {
+    "2a78393caff0af07": true
+   }
+  },
+  "https://shamela.ws/book/10090/76#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/76",
+   "quotes": {
+    "b7e32c2d7ede9861": true
+   }
+  },
+  "https://shamela.ws/book/10090/76#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/76",
+   "quotes": {
+    "6ac71b8ba70ed6cd": true,
+    "94dc7ece1b5532b0": true
+   }
+  },
+  "https://shamela.ws/book/10090/76#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/76",
+   "quotes": {
+    "b66bc2a09fa20133": true,
+    "3dc909d3326c6f44": true
+   }
+  },
+  "https://shamela.ws/book/10090/77#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/77",
+   "quotes": {
+    "68562297b25521ef": true,
+    "f2e9c735cc3cf3cb": true,
+    "d4114dfc114d6dea": true,
+    "df7985905500f55e": true
+   }
+  },
+  "https://shamela.ws/book/10090/77#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/77",
+   "quotes": {
+    "c85cf220e334a78d": true,
+    "930ea36253c06771": true,
+    "8d46008c69c87e7d": true,
+    "f070d33f4e07d26e": true
+   }
+  },
+  "https://shamela.ws/book/10090/78#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/78",
+   "quotes": {
+    "7d2604425c2454aa": true,
+    "9a9bc68fef76517c": true,
+    "6b61f4d1f76f3a6b": true
+   }
+  },
+  "https://shamela.ws/book/10090/78#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/78",
+   "quotes": {
+    "41a0b7404fc265d0": true,
+    "6f7380dcf5689a6e": true,
+    "6f642cc75a0ca5fc": true
+   }
+  },
+  "https://shamela.ws/book/10090/79#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/79",
+   "quotes": {
+    "6e3978ace4c467eb": true,
+    "cd4b2c695f00a6c9": true,
+    "f8dd2eceec445a57": true
+   }
+  },
+  "https://shamela.ws/book/10090/79#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/79",
+   "quotes": {
+    "bb47f2a98faa2085": true
+   }
+  },
+  "https://shamela.ws/book/10090/79#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/79",
+   "quotes": {
+    "10ea82fd5469bf5b": true
+   }
+  },
+  "https://shamela.ws/book/10090/80#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/80",
+   "quotes": {
+    "c33d223f0a750ea9": true
+   }
+  },
+  "https://shamela.ws/book/10090/80#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/80",
+   "quotes": {
+    "bccc9c2e61d6910d": true,
+    "7628795f71ccff3a": true,
+    "cc215514aa06a214": true,
+    "9ff12e309944c1fa": true,
+    "9923210bdd52e030": true,
+    "f4b50c0c0af0cdb5": true,
+    "89396b0ca526c48c": true,
+    "39925f4263b760da": true
+   }
+  },
+  "https://shamela.ws/book/10090/80#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/80",
+   "quotes": {
+    "cb65a416a0934919": true,
+    "f05f27df86f8987f": true
+   }
+  },
+  "https://shamela.ws/book/10090/80#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/80",
+   "quotes": {
+    "85f343c7627e97a7": true,
+    "5984087b1028cf5c": true
+   }
+  },
+  "https://shamela.ws/book/10090/81#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/81",
+   "quotes": {
+    "1ca4c6ebad6943b2": true,
+    "66bf1811594ffeed": true,
+    "bad3f1c52b9cacb1": true
+   }
+  },
+  "https://shamela.ws/book/10090/83#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/83",
+   "quotes": {
+    "43a0353bc62e6da6": true,
+    "ce2fad65af1e8817": true,
+    "3141ed009d6a4fd6": true,
+    "b56ca4d3e01cc8c1": true
+   }
+  },
+  "https://shamela.ws/book/10090/83#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/83",
+   "quotes": {
+    "2bda4cd4eb6d40d2": true
+   }
+  },
+  "https://shamela.ws/book/10090/83#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/83",
+   "quotes": {
+    "d9867118cf56e9f4": true
+   }
+  },
+  "https://shamela.ws/book/10090/84#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/84",
+   "quotes": {
+    "f3ff1c590d9e3d0d": true
+   }
+  },
+  "https://shamela.ws/book/10090/84#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/84",
+   "quotes": {
+    "b111bd09db2a0469": true
+   }
+  },
+  "https://shamela.ws/book/10090/85#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/85",
+   "quotes": {
+    "9d35bc7448ae44be": true,
+    "97aa5b32e006e39f": true
+   }
+  },
+  "https://shamela.ws/book/10090/85#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/85",
+   "quotes": {
+    "dd4b21abe663c740": true,
+    "b38b69ed45a06327": true
+   }
+  },
+  "https://shamela.ws/book/10090/85#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/85",
+   "quotes": {
+    "03fbd016a5a6f7dc": true
+   }
+  },
+  "https://shamela.ws/book/10090/86#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/86",
+   "quotes": {
+    "5293e8613cd0d8ac": true,
+    "c1d25f2b25987168": true,
+    "8714882824917b8e": true,
+    "7d47a2ffdfdb7e52": true,
+    "2f9c1abf119e6e5f": true,
+    "5bf81c04d62cc4f3": true,
+    "3331fa5b318da64d": true
+   }
+  },
+  "https://shamela.ws/book/10090/87#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/87",
+   "quotes": {
+    "7666fd9c9356ef1a": true
+   }
+  },
+  "https://shamela.ws/book/10090/87#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/87",
+   "quotes": {
+    "845e7cd0d11a87ae": true,
+    "8336336b57d2dfe7": true
+   }
+  },
+  "https://shamela.ws/book/10090/87#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/87",
+   "quotes": {
+    "17520e6937ff501e": true
+   }
+  },
+  "https://shamela.ws/book/10090/88#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/88",
+   "quotes": {
+    "32153f9b1b08c359": true,
+    "c8120f0dbda37390": true,
+    "efd96ec81864e86d": true
+   }
+  },
+  "https://shamela.ws/book/10090/88#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/88",
+   "quotes": {
+    "2059c5e169836722": true
+   }
+  },
+  "https://shamela.ws/book/10090/89#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/89",
+   "quotes": {
+    "490ffc020aaa548b": true,
+    "013b194486ff4a85": true
+   }
+  },
+  "https://shamela.ws/book/10090/90#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/90",
+   "quotes": {
+    "e94449f90c833abd": true,
+    "fc9a78ea34c0363f": true
+   }
+  },
+  "https://shamela.ws/book/10090/90#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/90",
+   "quotes": {
+    "5ec61479a686ee3d": true,
+    "fd0967e155ee0ea4": true
+   }
+  },
+  "https://shamela.ws/book/10090/90#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/90",
+   "quotes": {
+    "9cdf42abcc7cea4f": true,
+    "0555c58f5651fbd7": true
+   }
+  },
+  "https://shamela.ws/book/10090/91#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/91",
+   "quotes": {
+    "c1a95bde72760844": true
+   }
+  },
+  "https://shamela.ws/book/10090/91#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/91",
+   "quotes": {
+    "a2846b031f82b4ab": true,
+    "c2b3c1b6fa3d2638": true
+   }
+  },
+  "https://shamela.ws/book/10090/91#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/91",
+   "quotes": {
+    "f8d3cbba5a2bca69": true
+   }
+  },
+  "https://shamela.ws/book/10090/92#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/92",
+   "quotes": {
+    "eea6d27f7802900d": true,
+    "306cdef07cdd07f5": true
+   }
+  },
+  "https://shamela.ws/book/10090/92#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/92",
+   "quotes": {
+    "2720ba25fda9f918": true
+   }
+  },
+  "https://shamela.ws/book/10090/92#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/92",
+   "quotes": {
+    "8bd5273f1590898e": true,
+    "191cdc8e0f1a2f89": true,
+    "0d1fd6af1416a9b5": true
+   }
+  },
+  "https://shamela.ws/book/10090/92#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/92",
+   "quotes": {
+    "f59801677869e479": true
+   }
+  },
+  "https://shamela.ws/book/10090/92#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/92",
+   "quotes": {
+    "55945e985ba1e684": true
+   }
+  },
+  "https://shamela.ws/book/10090/93#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/93",
+   "quotes": {
+    "6ed6089f5ba57953": true,
+    "e78e7586532e20a1": true
+   }
+  },
+  "https://shamela.ws/book/10090/93#p5": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/93",
+   "quotes": {
+    "5a19b79af1816267": true,
+    "281b15a9179ce9a3": true
+   }
+  },
+  "https://shamela.ws/book/10090/93#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/93",
+   "quotes": {
+    "1bfa6e1dbf838166": true
+   }
+  },
+  "https://shamela.ws/book/10090/95#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/95",
+   "quotes": {
+    "2582616bc134a66f": true
+   }
+  },
+  "https://shamela.ws/book/10090/95#p8": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/95",
+   "quotes": {
+    "1fcddb6ef9569ce1": true,
+    "e1f0688480a074e2": true
+   }
+  },
+  "https://shamela.ws/book/10090/95#p9": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/95",
+   "quotes": {
+    "e4004f7d1d4c14cd": true,
+    "7a51695b8c3c06aa": true
+   }
+  },
+  "https://shamela.ws/book/10090/96#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/96",
+   "quotes": {
+    "212f3bee65ba0d8c": true,
+    "f8efef952e84313e": true
+   }
+  },
+  "https://shamela.ws/book/10090/96#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/96",
+   "quotes": {
+    "8360d8ff426909a6": true,
+    "fb7aefbd6a846da3": true,
+    "a7c5ed22f507cf16": true,
+    "1fedb9aed90c0eed": true,
+    "93b6f2325ef28b5f": true,
+    "3e7d5f51e2c6d509": true
+   }
+  },
+  "https://shamela.ws/book/10090/96#p6": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/96",
+   "quotes": {
+    "89aa87363d7d9d4d": true
+   }
+  },
+  "https://shamela.ws/book/10090/96#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/96",
+   "quotes": {
+    "0261a2b34f4c9343": true,
+    "d8f5c9efbbf6ba2f": true
+   }
+  },
+  "https://shamela.ws/book/10090/97#p1": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/97",
+   "quotes": {
+    "37cc877e0fa3899d": true,
+    "540a4d357a125be7": true,
+    "6422914a9cf9d918": true,
+    "6ebeba10f687f4fa": true
+   }
+  },
+  "https://shamela.ws/book/10090/98#p7": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/98",
+   "quotes": {
+    "cab57c8d6ddee60f": true,
+    "f1022f5c9d623a33": true,
+    "9d7e672d5d466f8e": true
+   }
+  },
+  "https://shamela.ws/book/10090/99#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/99",
+   "quotes": {
+    "225691fd5c2bd93c": true,
+    "00f39eb5e2a828cc": true,
+    "f3fa139a1352bd65": true
+   }
+  },
+  "https://shamela.ws/book/10090/99#p4": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10090/99",
+   "quotes": {
+    "fb10ceed77246d66": true,
+    "17ef159cdb66e80e": true,
+    "a415f50074a77375": true
+   }
   },
   "https://shamela.ws/book/10495/1069#p6": {
    "status": 200,
@@ -7488,7 +9472,33 @@
   },
   "https://shamela.ws/book/8874/20": {
    "status": 200,
-   "ok": true
+   "ok": true,
+   "quotes": {
+    "6da97cb0c9ef25a3": true,
+    "4caa9d4c541b1b5d": true
+   }
+  },
+  "https://shamela.ws/book/8874/20#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8874/20",
+   "quotes": {
+    "fd077674077924e2": true,
+    "ce1ddc6e47da5f82": true,
+    "d61b1fb0f0d17741": true,
+    "f4cb096c1046a57b": true
+   }
+  },
+  "https://shamela.ws/book/8874/20#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/8874/20",
+   "quotes": {
+    "a5c05e08f65ba3f1": true,
+    "3cea6c4e871b50ad": true,
+    "6da97cb0c9ef25a3": true,
+    "4caa9d4c541b1b5d": true
+   }
   },
   "https://shamela.ws/book/9270/158#p1": {
    "status": 200,
