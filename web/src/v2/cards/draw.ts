@@ -219,9 +219,9 @@ type RowKind = 'head' | 'note' | 'label' | 'context' | 'lines' | 'chip' | 'ref' 
 type Row = { kind: RowKind; lines: string[]; font: string; lh: number; dir: 'rtl' | 'ltr'; color: string; before: number; bar?: boolean; tag?: string; tagFont?: string; inkTop?: number; inkBot?: number }
 
 /** The distance between the middles of a block's lines: `lh`, or more where two of its lines, aligned as drawn, would
- *  come nearer than LINE_GAP of ink (add-on 0072-add158 §2.3); a height that keeps them apart is left as it is. */
-function clearLh(font: string, lines: string[], lh: number, align: Align): number {
-  for (let i = 0; i + 1 < lines.length; i++) lh = Math.max(lh, inkSpacing(font, lines[i], lines[i + 1], align) + LINE_GAP + 2)
+ *  come nearer than `gap` of ink (add-on 0072-add158 §2.3); a height that keeps them apart is left as it is. */
+function clearLh(font: string, lines: string[], lh: number, align: Align, gap = LINE_GAP): number {
+  for (let i = 0; i + 1 < lines.length; i++) lh = Math.max(lh, inkSpacing(font, lines[i], lines[i + 1], align) + gap + 2)
   return lh
 }
 
@@ -440,11 +440,10 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // The row after the ayah: clear of the Hafs marks it lets fall, LINE_GAP to spare (CLAUDE.md §8, add-on 0072-add114).
     const after = prev?.inkBot ? Math.max(before, prev.inkBot + LINE_GAP + 2) : before
     if (!cling) {
-      // A text's lines (a vocalized hadith, a saying, a tafsir): never closer than their ink, with LINE_GAP to spare, as
-      // in the designs drawn from the art (CLAUDE.md §8: no two lines touch; add-on 0072-add158 §2.3: the harakat of
-      // HadeethEnc 10108 met the line above in «الورق» and «الهندسة»). A line height that keeps them apart already is as
-      // it was.
-      if (kind !== 'chip') lh = clearLh(font, lines, lh, d.center ? 'center' : dir === 'rtl' ? 'right' : 'left')
+      // A text's lines (a vocalized hadith, a saying, a tafsir): never closer than CLASSIC_GAP of ink (CLAUDE.md §8: no
+      // two lines touch; add-on 0072-add158 §2.3: the harakat of HadeethEnc 10108 met the line above in «الورق» and
+      // «الهندسة»). A line height that keeps them apart already is as it was.
+      if (kind !== 'chip') lh = clearLh(font, lines, lh, d.center ? 'center' : dir === 'rtl' ? 'right' : 'left', CLASSIC_GAP)
       rows.push({ kind, lines, font, lh, dir, color, before: after, ...extra })
       return
     }
@@ -516,6 +515,11 @@ const rowsHeight = (rows: Row[]) => rows.reduce((h, r) => h + r.before + r.lines
 const inkOver = (rows: Row[][]) => [rows[0]?.[0]?.inkTop ?? 0, rows.at(-1)?.at(-1)?.inkBot ?? 0] as const
 /** The least space between the ink of two lines in the designs drawn from the art (add-on 0072-add107: 10 px). */
 export const LINE_GAP = 10
+/** The three first designs' text: 4 px of ink at the least between two lines (add-on 0072-add158 §2.3). Their lines were
+ *  set by the face's line height alone; 10 px, as the art designs', made a long vocalized hadith take a fifth more cards
+ *  in «المخطوطة» (HadeethEnc 3073: 16 to 20, past one post, under the day's max_chars); at 4 px the lines never touch and
+ *  no hadith of 2,500 letters up to max_chars passes one post there (measured). The ayah keeps LINE_GAP (add-on 0072-add114). */
+const CLASSIC_GAP = 4
 /** The space between two pieces on a card: the design's gap, and the ink the one lets fall and the next lets rise. */
 const pieceGap = (d: Spec, s: number, prev: Row[], next: Row[]) => d.gap * s + (prev.at(-1)?.inkBot ?? 0) + (next[0]?.inkTop ?? 0)
 const headHeight = (d: Spec) => (d.headInFlow ? d.label * 1.4 + 34 : 0)
@@ -641,7 +645,8 @@ function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d:
         const across = (rs: Row[][]) => {
           const boxes: Box[] = []
           for (const r of rs) drawRowsIll(ctx, r, d.box.top, d, boxes)
-          return boxes.every((b) => b.x0 >= d.ill!.body.x0 && b.x1 <= d.ill!.body.x1)
+          // 2 px inside: the measured box and the drawn ink's edge pixels differ by a little (20:33 in «ورق الذهب»: 0.5 px)
+          return boxes.every((b) => b.x0 >= d.ill!.body.x0 + 2 && b.x1 <= d.ill!.body.x1 - 2)
         }
         const ok = (rs: Row[][]) =>
           (!isAyah || n(rows[0]) > 1 || n(rs[0]) === 1) && height(rs, 1) <= room && across(rs) && (!d.ill!.specks.length || clearOfSpecks(ctx, d, rs, 1, room, height(rs, 1)) !== null)

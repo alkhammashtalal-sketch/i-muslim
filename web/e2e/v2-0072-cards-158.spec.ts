@@ -13,7 +13,7 @@ import { illCheck, type IllResult } from './cards-ill-check'
 //   data/processed/hadith.jsonl), the name of the day (الحفيظ), and the longest saying of the Salaf.
 // For every card of the builder's set (e2e/cards-ill-check.ts with `full`):
 //   - it fits, every line inside the design's writing frame (the art designs: the body, the crown, the foot);
-//   - no two lines touch: 10 px of ink at the least, in the ten (add-on 0072-add107; the three first since this add-on);
+//   - no two lines touch: 10 px of ink at the least in the seven (add-on 0072-add107), 4 in the three first (this add-on);
 //     the contrast after smoothing 4.5 at the least, and the ayah the largest text on its card, in the seven;
 //   - its sources on it: each text's by-line (the grade with the takhrij, «قال فلان»), its source line, an ayah's place
 //     and its meaning's translator, the app's note under its own words;
@@ -33,8 +33,8 @@ const LANGS = (process.env.CARDS_LANGS ?? 'ar,en,hi').split(',')
 const ART = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic']
 const CLASSIC = ['manuscript', 'paper', 'geometry']
 const SHAPES = ['post', 'story', 'square']
-/** The three first designs as the seven since add-on 0072-add158 §2.3: 10 px of ink at the least (draw.ts LINE_GAP). */
-const MIN_GAP_CLASSIC = 10
+/** The three first designs' text since add-on 0072-add158 §2.3: 4 px of ink at the least (draw.ts CLASSIC_GAP). */
+const MIN_GAP_CLASSIC = 4
 const HADITH = path.resolve(import.meta.dirname, '../../data/processed/hadith.jsonl')
 const HADITH_ID = '10108'
 /** The sections no card of a design holds at a size, known and reported (README «ما بقي»): `<kind> <lang> <style>
