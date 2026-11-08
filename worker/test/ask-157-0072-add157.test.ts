@@ -11,7 +11,6 @@
 // In-memory D1 from the migrations, a fake model: no network.
 import fs from 'node:fs'
 import path from 'node:path'
-import readline from 'node:readline'
 import { DatabaseSync } from 'node:sqlite'
 import { beforeEach, describe, expect, it } from 'vitest'
 import type { AnswerResponse, ReferralResponse } from '../../shared/api'
@@ -27,6 +26,7 @@ import { FOLLOW_UP, systemPrompt, userPrompt } from '../src/prompt'
 import { TOPICS, topicOf, topicsOf } from '../src/topics'
 import { understandMessages } from '../src/understand'
 import { SqliteD1 } from './d1-sqlite'
+import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const PROCESSED = path.join(ROOT, 'data/processed')
@@ -93,8 +93,7 @@ describe('disputed topics (0072-add157 §4.1)', () => {
   it.skipIf(!hasHadiths)('every hadith is sahih or hasan in HadeethEnc (rule 10)', async () => {
     const want = new Set(TOPICS.flatMap((t) => t.evidence).filter((e) => e.startsWith('hadith:')).map((e) => e.slice(7)))
     const found = new Map<string, string>()
-    const rl = readline.createInterface({ input: fs.createReadStream(path.join(PROCESSED, 'hadith.jsonl')) })
-    for await (const line of rl) {
+    for (const line of hadithLinesOf(want)) {
       const m = /"id":"(\d+)"/.exec(line.slice(0, 120))
       if (!m || !want.has(m[1]) || !line.includes('"lang":"ar"')) continue
       found.set(m[1], (JSON.parse(line) as { class: string }).class)

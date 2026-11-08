@@ -13,6 +13,7 @@ import type { Env } from '../src/index'
 import { handleStarter } from '../src/starter'
 import { buildStories, checkStoriesFile, entryFor, MAX_STORIES } from '../src/starter-rules'
 import { SqliteD1 } from './d1-sqlite'
+import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const MIGRATIONS = ['0008_hadiths.sql', '0009_hadith_mawquf.sql'].map((f) => path.join(ROOT, 'worker/migrations', f))
@@ -208,9 +209,7 @@ describe('with the processed data (when present)', () => {
   it('the fixture\'s stories are D1\'s rows: titles, grades and takhrij exactly as loaded', () => {
     if (!fs.existsSync(PROCESSED)) return
     const want = new Set(fixture.steps.salah.stories)
-    const rows = fs
-      .readFileSync(PROCESSED, 'utf8')
-      .split('\n')
+    const rows = hadithLinesOf(want)
       .filter((l) => l && want.has(JSON.parse(l).id))
       .map((l) => JSON.parse(l) as { id: string; lang: string; title: string; grade: string; attribution: string; class: string; tier: string; categories: string[] })
     const row = (id: string, lang: string) => {

@@ -6,6 +6,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { ADHKAR_CATEGORIES } from '../src/adhkar'
 import { highlightFor, locateSegments, quotePairs, type HighlightEntry } from '../src/adhkar-rules'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -16,7 +17,7 @@ export const strip = (s: string) => s.replace(/[ً-ْٰـ‌‍]/g, '').replace(
 type H = { id: string; hadeeth: string; tier: string; categories: string[] }
 const arabic = (): Map<string, H> => {
   const m = new Map<string, H>()
-  for (const l of fs.readFileSync(HADITH, 'utf8').trim().split('\n')) {
+  for (const l of hadithLines('ar')) {
     const r = JSON.parse(l)
     if (r.lang === 'ar') m.set(r.id, r)
   }

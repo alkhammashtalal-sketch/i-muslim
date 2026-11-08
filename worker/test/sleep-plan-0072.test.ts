@@ -6,6 +6,7 @@ import { describe, expect, it } from 'vitest'
 import { addDays } from '../../web/src/native/bells'
 import { dayTimes, ymdIn } from '../../web/src/daily/prayer'
 import { beforeIsha, NAP_AFTER_DHUHR_MS, planNight, readSleep, SLEEP_DEFAULTS, type SleepPrefs } from '../../web/src/native/sleep-plan'
+import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -68,7 +69,7 @@ describe.skipIf(!fs.existsSync(HADITH))('the evidence of add-on 0072-add84, in o
   it('6365, 4538, 65911, 6967, 65888 agreed upon, 5941 sahih: accepted Arabic rows, not mawquf', () => {
     const want: Record<string, string> = { '6365': 'متفق عليه', '4538': 'متفق عليه', '65911': 'متفق عليه', '6967': 'متفق عليه', '65888': 'متفق عليه', '5941': '' }
     const rows = new Map<string, { tier: string; grade: string; attribution: string; mawquf?: boolean }>()
-    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const line of hadithLinesOf(Object.keys(want))) {
       if (!line) continue
       const r = JSON.parse(line)
       if (String(r.id) in want && (r.lang ?? 'ar') === 'ar') rows.set(String(r.id), r)

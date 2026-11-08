@@ -8,6 +8,7 @@ import { PACK_LANGS } from '../../shared/langs'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
+import { hadithLinesOf } from './hadith-data'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -189,7 +190,7 @@ describe('§1 Friday in the sunnahs’ line', () => {
   describe.runIf(fs.existsSync(HADITHS))('against our data', () => {
     it('sunan-friday.json is our data’s text, attribution, grade and release, in every one of the languages it has', () => {
       const want = new Map<string, { text: Record<string, string>; version: Record<string, string>; attribution?: string; grade?: string }>()
-      for (const line of fs.readFileSync(HADITHS, 'utf8').split('\n')) {
+      for (const line of hadithLinesOf(['65764', '3062'])) {
         const id = /"id":"(\d+)"/.exec(line)?.[1]
         if (!id || !['65764', '3062'].includes(id)) continue
         const r = JSON.parse(line) as { lang: string; hadeeth: string; version: string; attribution: string; grade: string }

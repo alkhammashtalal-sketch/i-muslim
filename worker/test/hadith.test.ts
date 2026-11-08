@@ -7,6 +7,7 @@ import dayConfig from '../src/config/hadith-day.json'
 import { dayEligible, dayIndex, daySeq, handleHadith, hadithUrl } from '../src/hadith'
 import type { Env } from '../src/index'
 import { SqliteD1 } from './d1-sqlite'
+import { hadithLines } from './hadith-data'
 
 const MIGRATION = path.resolve(import.meta.dirname, '../migrations/0008_hadiths.sql')
 const N = (dayConfig as { tier1_ar: number }).tier1_ar
@@ -174,7 +175,7 @@ describe('the hadith of the day: chapters that suit every reader (reply 0031-add
   })
   it.skipIf(!fs.existsSync(HADITH))('the «تلقي الركبان» hadith (5847) is refused; the list size is the rule applied to the data', () => {
     const ar = new Map<string, { id: string; tier: string; grade: string; mawquf?: boolean; categories: string[]; title: string }>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').trim().split('\n')) {
+    for (const l of hadithLines('ar')) {
       const r = JSON.parse(l)
       if (r.lang === 'ar') ar.set(r.id, r)
     }
@@ -229,7 +230,7 @@ describe('the day never a hadith longer than one post of cards (add-on 0072-add1
   it.skipIf(!fs.existsSync(HADITH))('the long seqs are the day hadiths over max_chars, numbered as the loader numbers them', () => {
     const cats = new Set((dayConfig as { categories: string[] }).categories.map(String))
     const day: { id: string; hadeeth: string }[] = []
-    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const line of hadithLines('ar')) {
       if (!line.trim()) continue
       const r = JSON.parse(line) as { id: string; lang: string; tier: string; grade?: string; mawquf?: boolean; categories?: (string | number)[]; hadeeth: string }
       if (r.lang !== 'ar' || String(r.tier) !== '1' || (r.grade ?? '').trim() !== 'صحيح' || r.mawquf || !(r.categories ?? []).some((c) => cats.has(String(c)))) continue

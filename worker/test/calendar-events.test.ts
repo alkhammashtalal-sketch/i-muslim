@@ -4,6 +4,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -16,7 +17,7 @@ describe('calendar events', () => {
   })
   it.skipIf(!fs.existsSync(HADITH))('each event: a sahih hadith (tier 1 or 2) whose text holds the evidence', () => {
     const ar = new Map<string, { hadeeth: string; tier: string; grade: string }>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').trim().split('\n')) {
+    for (const l of hadithLines('ar')) {
       const r = JSON.parse(l)
       if (r.lang === 'ar') ar.set(r.id, r)
     }

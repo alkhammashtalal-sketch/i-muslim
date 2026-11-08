@@ -12,6 +12,7 @@ import { EXTRA_DEFAULTS, fastNotice, remindersOfDay, type ExtraReminders, type R
 import { capital, nameOf, statusOf, tomorrowLine } from '../../web/src/v2/daily/fasting-line'
 import { fastDay, fastDayLocal, fastDayYmd, hadithsOf, type FastDay } from '../../web/src/v2/daily/fasting-model'
 import { FAST } from '../../web/src/v2/daily/strings-fasting'
+import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const JSONL = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -326,7 +327,7 @@ describe('data/fasting-days.json', () => {
   })
   it.skipIf(!fs.existsSync(JSONL))('every quote a verbatim part of HadeethEnc’s own row; grades and takhrij as written; sahih or hasan; a translation only where HadeethEnc has one', () => {
     const rows = new Map<string, { hadeeth: string; title: string; grade: string; attribution: string; tier?: string; version: string }>()
-    for (const l of fs.readFileSync(JSONL, 'utf8').split('\n')) {
+    for (const l of hadithLinesOf(Object.values(R).map((x) => x.id))) {
       if (!l) continue
       const r = JSON.parse(l)
       if (Object.values(R).some((x) => x.id === r.id)) rows.set(`${r.id}|${r.lang}`, r)

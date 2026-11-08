@@ -35,6 +35,7 @@ import {
 } from '../../web/src/native/reminders'
 import { parseRoute } from '../../web/src/quran/route'
 import { toolHadithIds } from '../../web/scripts/native-offline-gen'
+import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
@@ -395,7 +396,7 @@ describe.skipIf(!fs.existsSync(JSONL))('the hadiths, letter for letter as in Had
   it('quotes are verbatim parts of the text; grade and takhrij verbatim parts of the Arabic row; sahih or hasan; every translation quoted', () => {
     const want = new Set(Object.values(data.hadiths).map((h) => h.id))
     const rows = new Map<string, { hadeeth: string; grade: string; attribution: string; version: string }>()
-    for (const line of fs.readFileSync(JSONL, 'utf8').split('\n')) {
+    for (const line of hadithLinesOf(want)) {
       if (!line) continue
       const m = /"id":"(\d+)"/.exec(line)
       if (!m || !want.has(m[1])) continue

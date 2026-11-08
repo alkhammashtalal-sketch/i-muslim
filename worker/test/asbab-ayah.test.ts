@@ -14,6 +14,7 @@ import { getAsbab, handleAsbab } from '../src/asbab'
 import { handleHadith } from '../src/hadith'
 import type { Env } from '../src/index'
 import { SqliteD1 } from './d1-sqlite'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const MAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/asbab-map.json'), 'utf8'))
@@ -248,7 +249,7 @@ describe.skipIf(!fs.existsSync(HADITH))('next’s data (data/processed/hadith.js
   it('every shown id has its Arabic row, accepted by its grade', () => {
     const want = new Set(ASBAB_ALL_IDS)
     const found = new Map<string, { tier: string; class: string }>()
-    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const line of hadithLines('ar')) {
       if (!line.includes('"lang":"ar"')) continue
       const m = line.match(/"id":"(\d+)"/)
       if (!m || !want.has(m[1])) continue

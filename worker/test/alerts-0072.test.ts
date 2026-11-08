@@ -26,6 +26,7 @@ import {
 } from '../../web/src/native/alert-sounds'
 import { ALERT_TEXT } from '../../web/src/native/alert-strings'
 import { WIDGET_STRINGS } from '../../web/src/native/widget-strings'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -345,7 +346,7 @@ describe('the tasbih session on the lock screen (add-on 0072-add19 §3)', () => 
   const has = fs.existsSync(HADITH)
   const arabic = () => {
     const m = new Map<string, { hadeeth: string; tier?: string; grade: string; attribution: string }>()
-    for (const line of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const line of hadithLines('ar')) {
       if (!line.includes('"lang":"ar"') && !line.includes('"lang": "ar"')) continue
       const o = JSON.parse(line)
       if (o.lang === 'ar' && !m.has(o.id)) m.set(o.id, o)

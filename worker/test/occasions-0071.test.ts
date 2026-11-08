@@ -11,6 +11,7 @@ import { TODAY } from '../../web/src/v2/daily/strings-today'
 import { hijriDisc } from '../../web/src/v2/home/hijri-disc'
 import { beginsOn, cardHijri, holdsOn, nextOccasion, occasionWhen, OCCASIONS, whenOf } from '../../web/src/v2/home/occasions'
 import { HOME } from '../../web/src/v2/home/strings'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -49,7 +50,7 @@ describe('the occasions: the Sharia-fixed ones only, each with its hadith', () =
   })
   it.skipIf(!fs.existsSync(HADITH))('the sacred months’ hadith: sahih (tier 1), agreed upon, and its words hold the evidence', () => {
     const rows = new Map<string, { hadeeth: string; tier: string; grade: string; attribution: string }>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').trim().split('\n')) {
+    for (const l of hadithLines('ar')) {
       if (!l.includes('"10104"')) continue
       const r = JSON.parse(l)
       if (r.lang === 'ar') rows.set(r.id, r)

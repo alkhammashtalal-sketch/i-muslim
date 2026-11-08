@@ -9,6 +9,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
 import { LANG_REGISTRY } from '../../shared/langs'
+import { hadithLinesOf } from './hadith-data'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -256,7 +257,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
   describe.runIf(fs.existsSync(path.join(PROCESSED, 'hadith.jsonl')))('the evidence as our data has it', () => {
     it('the three hadiths: number, attribution and grade; and the text quoted in docs/SUNAN.md', () => {
       const want = new Map<string, { attribution: string; grade: string; hadeeth: string }>()
-      for (const line of fs.readFileSync(path.join(PROCESSED, 'hadith.jsonl'), 'utf8').split('\n')) {
+      for (const line of hadithLinesOf(['65715', '11249', '3062', '11253'])) {
         if (!line.startsWith('{"lang":"ar"')) continue
         const id = /"id":"(\d+)"/.exec(line)?.[1]
         if (id && ['65715', '11249', '3062', '11253'].includes(id)) want.set(id, JSON.parse(line))
@@ -270,7 +271,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
       }
       // Each title verbatim, in every one of the app's languages our data has it in, and none it lacks.
       const titles = new Map<string, Record<string, string>>()
-      for (const line of fs.readFileSync(path.join(PROCESSED, 'hadith.jsonl'), 'utf8').split('\n')) {
+      for (const line of hadithLinesOf(['65715', '11249', '3062'])) {
         const id = /"id":"(\d+)"/.exec(line)?.[1]
         if (!id || !['65715', '11249', '3062'].includes(id)) continue
         const r = JSON.parse(line) as { lang: string; title: string }

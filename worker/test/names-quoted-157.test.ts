@@ -13,6 +13,7 @@ import { findForbidden } from '../../scripts/names/forbidden.mjs'
 import { holds, fold } from '../../scripts/names/check-quote-links.mjs'
 import type { Env } from '../src/index'
 import { handleNamesDay, NAME_ENTRIES, quotedAsReadings, type NameQuoted, type QuotedItem } from '../src/names-day'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
@@ -110,7 +111,7 @@ describe('names readings from the scholarsâ€™ quoted words (add-on 0072-add157 Â
     const katheer = new Map<string, string>()
     for (const m of fs.readFileSync(KATHEER, 'utf8').matchAll(/\('katheer', (\d+), (\d+), '((?:[^']|'')*)'\)/g)) katheer.set(`quran:${m[1]}:${m[2]}`, fold(m[3].replace(/''/g, "'").replace(/<[^>]+>/g, ' ')))
     const hadith = new Map<string, { tier: string; text: string }>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const l of hadithLines('ar')) {
       if (!l.startsWith('{"lang":"ar"')) continue
       const r = JSON.parse(l)
       hadith.set(r.id, { tier: r.tier, text: fold(`${r.explanation} ${(r.hints ?? []).join(' ')}`) })
