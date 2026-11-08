@@ -128,6 +128,8 @@ test('the marks over the Mushaf: the 6,236 ayat in the ten designs, every line i
 // in its annotations, MARKS_OUT=<file> appends them as JSON lines).
 const MARK_STYLES = (process.env.CARDS_MARKS_STYLES ? process.env.CARDS_MARKS_STYLES.split(',') : [...STYLES]) as string[]
 const MARK_SHAPES = (process.env.CARDS_MARKS_SHAPES ?? 'post,story,square').split(',')
+/** For a quick look after a change to how a short ayah grows: the ayat of at most this many letters only (unset: all). */
+const MARK_MAX_LEN = Number(process.env.CARDS_MARKS_MAX_LEN ?? Infinity)
 
 async function marksDrawn(arg: { ayat: Ayah[]; style: string; shape: string; sample: string }) {
   const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
@@ -264,7 +266,8 @@ for (const style of MARK_STYLES)
         .filter(Boolean)
         .map((l) => JSON.parse(l) as { sura: number; aya: number; text: string })
         .map((j) => ({ s: j.sura, a: j.aya, text: j.text }))
-      expect(ayat).toHaveLength(6236)
+        .filter((x) => x.text.length <= MARK_MAX_LEN)
+      if (MARK_MAX_LEN === Infinity) expect(ayat).toHaveLength(6236)
       await page.goto('/?lang=ar&theme=light')
       const t0 = Date.now()
       let lines = 0
@@ -290,7 +293,7 @@ for (const style of MARK_STYLES)
         bad.push(...r.bad)
         left.push(...r.left)
       }
-      const part = { style, shape, ayat: ayat.length - left.length, lines, minGap: +minGap.toFixed(1), gapAt, maxOut: +maxOut.toFixed(1), left, bad: bad.length, seconds: Math.round((Date.now() - t0) / 1000) }
+      const part = { style, shape, ...(MARK_MAX_LEN === Infinity ? {} : { maxLen: MARK_MAX_LEN }), ayat: ayat.length - left.length, lines, minGap: +minGap.toFixed(1), gapAt, maxOut: +maxOut.toFixed(1), left, bad: bad.length, seconds: Math.round((Date.now() - t0) / 1000) }
       test.info().annotations.push({ type: 'marks', description: JSON.stringify(part) })
       if (process.env.MARKS_OUT) fs.appendFileSync(process.env.MARKS_OUT, `${JSON.stringify(part)}\n`)
       console.log(`marks drawn ${style} ${shape}: ${JSON.stringify(part)}`)
