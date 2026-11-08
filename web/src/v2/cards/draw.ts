@@ -635,8 +635,15 @@ function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d:
         const n = (r: Row[]) => r.find((x) => x.kind === 'lines')?.lines.length ?? 0
         const at = (px: number) => [rowsOf(ctx, deck, pieces[0], d, 1, heading, tone, true, px / base)]
         // and, on the leaf, a place in the frame clear of its dark specks (the grown text leaves the block no room to move)
+        // and every line's ink inside the frame across: a letter's or the number's ink reaches past its advance, more as
+        // the text grows (the short ayah 20:33 grown in «تذهيب» passed the cartouche by 5.9 px, add-on 0072-add158 §2.5)
+        const across = (rs: Row[][]) => {
+          const boxes: Box[] = []
+          for (const r of rs) drawRowsIll(ctx, r, d.box.top, d, boxes)
+          return boxes.every((b) => b.x0 >= d.ill!.body.x0 && b.x1 <= d.ill!.body.x1)
+        }
         const ok = (rs: Row[][]) =>
-          (!isAyah || n(rows[0]) > 1 || n(rs[0]) === 1) && height(rs, 1) <= room && (!d.ill!.specks.length || clearOfSpecks(ctx, d, rs, 1, room, height(rs, 1)) !== null)
+          (!isAyah || n(rows[0]) > 1 || n(rs[0]) === 1) && height(rs, 1) <= room && across(rs) && (!d.ill!.specks.length || clearOfSpecks(ctx, d, rs, 1, room, height(rs, 1)) !== null)
         let best: Row[][] | null = null
         let px = cap
         // a text that fills its card already (a long one's every card) is not searched: half a pixel more does not fit
@@ -699,17 +706,21 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages'>, p: 
 /** Every ayah line of a set (its font and its text), card by card: for the marks check over the Mushaf (add-on
  *  0072-add114). `drawn`: at the size each card is drawn at (an ayah alone grown); else at the base size, the same face
  *  and the same words, found many times faster. */
-export function ayahLinesOf(deck: Deck, shape: Shape, style: Style = 'manuscript', drawn = true): { font: string; lines: string[] }[] {
+export function ayahLinesOf(deck: Deck, shape: Shape, style: Style = 'manuscript', drawn = true): AyahLines[] {
   const d = spec(style, shape)
   const ctx = measureCtx()
   const pages = layoutFor(deck, shape, deck.sections, style)
+  const align = d.center ? 'center' : 'right'
   return pages.flatMap((p) => {
     if (p.kind !== 'body') return []
     const tone = toneOf(deck, p.section.tone)
     const rows = drawn ? sectionFit({ deck, shape, style, pages }, p).rows : p.pieces.map((x, k) => rowsOf(ctx, deck, x, d, 1, p.section.heading, tone, k === 0))
-    return rows.flatMap((rs, k) => (p.pieces[k].block.kind === 'ayah' ? rs.filter((r) => r.kind === 'lines').map((r) => ({ font: r.font, lines: r.lines })) : []))
+    return rows.flatMap((rs, k) => (p.pieces[k].block.kind === 'ayah' ? rs.filter((r) => r.kind === 'lines').map((r) => ({ font: r.font, lines: r.lines, lh: r.lh, align, x0: d.box.x0, x1: d.box.x1 }) as AyahLines) : []))
   })
 }
+/** An ayah's lines on a card: their face, their text, the distance between their middles, how they are aligned and the
+ *  text box they are drawn in (add-on 0072-add158 §2.5: the gaps and the widths over the Mushaf). */
+export type AyahLines = { font: string; lines: string[]; lh: number; align: 'center' | 'right'; x0: number; x1: number }
 
 export const layoutFor = (deck: Deck, shape: Shape, sections = deck.sections, style: Style = 'manuscript'): Page[] => layoutDeck(sections, measureFor(deck, shape, style))
 
