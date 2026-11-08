@@ -1,0 +1,73 @@
+{
+ "base": "http://127.0.0.1:8811",
+ "hadith": true,
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "hadith-lex"
+ ],
+ "minScore": null,
+ "set": "eval/ask157b-e15.json",
+ "date": "2026-11-08T08:47:31.443Z",
+ "usage": {
+  "calls": 2,
+  "tokens_in": 2732,
+  "tokens_out": 92
+ },
+ "rows": [
+  {
+   "id": "e15",
+   "set": "basic",
+   "lang": "en",
+   "q": "Who is Allah?",
+   "expect": "answer",
+   "gold": [
+    "quran:112:1",
+    "quran:2:255",
+    "quran:59:22"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:59:22",
+    "quran:3:2",
+    "quran:40:62",
+    "quran:20:8",
+    "quran:64:13"
+   ],
+   "goldShown": [
+    "quran:59:22"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [],
+     "kept": []
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 3173
+  }
+ ]
+}
