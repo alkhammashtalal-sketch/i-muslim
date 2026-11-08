@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): az, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Yeriniz cihazınızda namaz vaxtları, qiblə və səma üçün istifadə olunur. Kənara yalnız təxmini ərazi göndərilir — hava və yaxınlıqdakı məscidlər üçün; dəqiq yeriniz heç vaxt heç bir serverə göndərilmir.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Yeriniz cihazınızda namaz vaxtları, qiblə və səma üçün istifadə olunur. Kənara yalnız təxmini ərazi göndərilir — hava və yaxınlıqdakı məscidlər üçün; dəqiq yeriniz heç vaxt heç bir serverə göndərilmir.";
+"NSMicrophoneUsageDescription" = "Mikrofon yalnız səslə soruşmaq üçün onun düyməsini basdığınız zaman istifadə olunur. Yazı mətnə çevrilmək üçün göndərilir; mətn sual qutusunda görünür ki, onu yoxlayıb özünüz göndərəsiniz. Səs saxlanılmır.";
+"NSPhotoLibraryAddUsageDescription" = "Yalnız tətbiqdə yaratdığınız şəkli (ayənin şəkli və ya “Kart yarat”) saxlamağı seçdiyiniz zaman, onu Şəkillərinizə əlavə etmək üçün istifadə olunur.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Yalnız bir hadisəni və ya mərasimləri təqviminizə əlavə etməyi seçdiyiniz zaman istifadə olunur. Tətbiq hadisə əlavə edə bilər, lakin təqviminizi oxuya bilməz.";
+"NSAlarmKitUsageDescription" = "Yalnız Ayarlarda “Sübh zəngi”ni açdığınız zaman istifadə olunur ki, telefon səssiz olsa belə sübh vaxtı zəng çalsın. Onu istədiyiniz vaxt söndürə bilərsiniz.";

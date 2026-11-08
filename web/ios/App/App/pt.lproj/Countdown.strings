@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): pt, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "Mostrar a contagem regressiva da próxima oração";
+"countdown.start.description" = "Mostra a contagem regressiva até a próxima oração na Tela Bloqueada e na Dynamic Island, sem abrir o app";
+"alarm.stopped.title" = "Depois que o despertador do Fajr parar";

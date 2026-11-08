@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): bs, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Vaša lokacija koristi se na Vašem uređaju za vremena namaza, kiblu i nebo. Šalje se samo približno područje, za vremensku prognozu i obližnje džamije; Vaša tačna lokacija nikada se ne šalje nijednom serveru.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Vaša lokacija koristi se na Vašem uređaju za vremena namaza, kiblu i nebo. Šalje se samo približno područje, za vremensku prognozu i obližnje džamije; Vaša tačna lokacija nikada se ne šalje nijednom serveru.";
+"NSMicrophoneUsageDescription" = "Mikrofon se koristi samo kada pritisnete njegovo dugme da biste pitali glasom. Snimak se šalje da bi se pretvorio u tekst, koji se pojavljuje u polju za pitanje da ga pregledate i pošaljete. Zvuk se ne čuva.";
+"NSPhotoLibraryAddUsageDescription" = "Koristi se samo kada odlučite sačuvati sliku koju ste napravili u aplikaciji (sliku ajeta ili „Napravi kartice“), da bi se dodala u Vaše Fotografije.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Koristi se samo kada odlučite dodati događaj ili prilike u svoj kalendar. Aplikacija može dodavati događaje, ali ne može čitati Vaš kalendar.";
+"NSAlarmKitUsageDescription" = "Koristi se samo kada uključite „Alarm za sabah“ u Postavkama, da zvoni u vrijeme sabaha čak i kada je telefon utišan. Možete ga isključiti u bilo kojem trenutku.";

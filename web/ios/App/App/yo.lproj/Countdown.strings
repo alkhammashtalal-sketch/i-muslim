@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): yo, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "Fi kika iṣẹju to ku si irun to kan han";
+"countdown.start.description" = "O n fi kika iṣẹju to ku si irun to kan han lori Iboju Titiipa ati ninu Dynamic Island, laisi ṣiṣi ohun elo naa";
+"alarm.stopped.title" = "Lẹyin ti itaniji Subhi ba duro";

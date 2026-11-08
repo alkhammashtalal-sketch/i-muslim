@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ha, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Ana amfani da wurinka a kan na'urarka don lokutan sallah, alƙibla da sararin sama. Wani yanki na kusa-kusa kawai ake aikawa waje, don yanayi da masallatai na kusa; ba a taɓa aika ainihin wurinka zuwa kowace sabar ba.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Ana amfani da wurinka a kan na'urarka don lokutan sallah, alƙibla da sararin sama. Wani yanki na kusa-kusa kawai ake aikawa waje, don yanayi da masallatai na kusa; ba a taɓa aika ainihin wurinka zuwa kowace sabar ba.";
+"NSMicrophoneUsageDescription" = "Ana amfani da makirufo ne kawai lokacin da ka danna maɓallinsa don yin tambaya da murya. Ana aika rikodin don a mayar da shi rubutu, wanda zai bayyana a akwatin tambaya domin ka duba ka aika da kanka. Ba a adana sautin.";
+"NSPhotoLibraryAddUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka zaɓi adana hoton da ka yi a cikin manhajar (hoton aya ko «Yi katuna»), don a ƙara shi cikin Hotunanka.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka zaɓi ƙara wani abu ko bukukuwa zuwa kalandarka. Manhajar na iya ƙara abubuwa, amma ba za ta iya karanta kalandarka ba.";
+"NSAlarmKitUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka kunna «Ƙararrawar Asuba» a Saituna, domin ta yi ƙara a lokacin Asuba ko da wayar tana shiru. Za ka iya kashe ta a kowane lokaci.";

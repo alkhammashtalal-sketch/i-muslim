@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): pt, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Sua localização é usada no seu dispositivo para os horários de oração, a qibla e o céu. Apenas uma área aproximada é enviada, para o clima e as mesquitas próximas; sua localização exata nunca é enviada a nenhum servidor.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Sua localização é usada no seu dispositivo para os horários de oração, a qibla e o céu. Apenas uma área aproximada é enviada, para o clima e as mesquitas próximas; sua localização exata nunca é enviada a nenhum servidor.";
+"NSMicrophoneUsageDescription" = "O microfone é usado apenas quando você toca no botão dele para perguntar por voz. A gravação é enviada para ser convertida em texto, que aparece na caixa da pergunta para você revisar e enviar. O áudio não é armazenado.";
+"NSPhotoLibraryAddUsageDescription" = "Usado apenas quando você escolhe salvar uma imagem que criou no app (a imagem de um versículo ou “Criar cartões”), para adicioná-la às suas Fotos.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Usado apenas quando você escolhe adicionar um evento ou as ocasiões ao seu calendário. O app pode adicionar eventos, mas não pode ler o seu calendário.";
+"NSAlarmKitUsageDescription" = "Usado apenas quando você ativa o “Despertador do Fajr” em Configurações, para que ele toque na hora do Fajr mesmo com o telefone no silencioso. Você pode desativá-lo a qualquer momento.";

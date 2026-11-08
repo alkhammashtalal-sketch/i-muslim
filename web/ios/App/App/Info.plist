@@ -50,6 +50,28 @@
 		<string>es</string>
 		<string>bn</string>
 		<string>hi</string>
+		<string>fa</string>
+		<string>ru</string>
+		<string>zh-Hans</string>
+		<string>sw</string>
+		<string>ha</string>
+		<string>de</string>
+		<string>ps</string>
+		<string>uz-Cyrl</string>
+		<string>bs</string>
+		<string>so</string>
+		<string>am</string>
+		<string>yo</string>
+		<string>fil</string>
+		<string>ta</string>
+		<string>ml</string>
+		<string>ckb</string>
+		<string>th</string>
+		<string>vi</string>
+		<string>ja</string>
+		<string>pt</string>
+		<string>it</string>
+		<string>az</string>
 	</array>
 	<key>CFBundleName</key>
 	<string>$(PRODUCT_NAME)</string>

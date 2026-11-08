@@ -1,0 +1,9 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): de, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"NSLocationWhenInUseUsageDescription" = "Ihr Standort wird auf Ihrem Gerät für die Gebetszeiten, die Qibla und den Himmel verwendet. Nur ein ungefähres Gebiet wird gesendet, für das Wetter und Moscheen in der Nähe; Ihr genauer Standort wird nie an einen Server gesendet.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Ihr Standort wird auf Ihrem Gerät für die Gebetszeiten, die Qibla und den Himmel verwendet. Nur ein ungefähres Gebiet wird gesendet, für das Wetter und Moscheen in der Nähe; Ihr genauer Standort wird nie an einen Server gesendet.";
+"NSMicrophoneUsageDescription" = "Das Mikrofon wird nur verwendet, wenn Sie seine Taste drücken, um per Sprache zu fragen. Die Aufnahme wird gesendet, um in Text umgewandelt zu werden, der im Fragefeld erscheint, damit Sie ihn prüfen und senden. Der Ton wird nicht gespeichert.";
+"NSPhotoLibraryAddUsageDescription" = "Wird nur verwendet, wenn Sie ein in der App erstelltes Bild sichern möchten (das Bild eines Verses oder „Karten erstellen“), um es Ihren Fotos hinzuzufügen.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Wird nur verwendet, wenn Sie ein Ereignis oder die Anlässe Ihrem Kalender hinzufügen möchten. Die App kann Ereignisse hinzufügen, aber Ihren Kalender nicht lesen.";
+"NSAlarmKitUsageDescription" = "Wird nur verwendet, wenn Sie den „Fadschr-Wecker“ in den Einstellungen einschalten, damit er zur Fadschr-Zeit klingelt, auch wenn das Telefon stumm ist. Sie können ihn jederzeit ausschalten.";

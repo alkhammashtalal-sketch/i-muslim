@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): zh, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "显示下一番礼拜倒计时";
+"countdown.start.description" = "在锁定屏幕和灵动岛上显示到下一番礼拜的倒计时，无需打开应用";
+"alarm.stopped.title" = "晨礼闹钟停止后";

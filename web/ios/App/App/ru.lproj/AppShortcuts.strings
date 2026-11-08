@@ -1,0 +1,16 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ru, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"Travel prayer in ${applicationName}" = "Дуа в поездке в ${applicationName}";
+"Sleep adhkar in ${applicationName}" = "Азкары перед сном в ${applicationName}";
+"Waking adhkar in ${applicationName}" = "Азкары при пробуждении в ${applicationName}";
+"Entering home in ${applicationName}" = "Вход в дом в ${applicationName}";
+"Leaving home in ${applicationName}" = "Выход из дома в ${applicationName}";
+"Mosque adhkar in ${applicationName}" = "Азкары мечети в ${applicationName}";
+"Food adhkar in ${applicationName}" = "Азкары еды в ${applicationName}";
+"When is the next prayer in ${applicationName}" = "Когда следующая молитва в ${applicationName}";
+"Next prayer in ${applicationName}" = "Следующая молитва в ${applicationName}";
+"Open the tasbih in ${applicationName}" = "Открыть тасбих в ${applicationName}";
+"Tasbih in ${applicationName}" = "Тасбих в ${applicationName}";
+"Name of Allah for today in ${applicationName}" = "Имя Аллаха на сегодня в ${applicationName}";
+"Today's Name of Allah in ${applicationName}" = "Какое сегодня Имя Аллаха в ${applicationName}";

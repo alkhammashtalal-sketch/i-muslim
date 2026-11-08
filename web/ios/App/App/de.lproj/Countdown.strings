@@ -1,0 +1,6 @@
+/* Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): de, machine translation
+   like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. */
+
+"countdown.start.title" = "Countdown zum nächsten Gebet zeigen";
+"countdown.start.description" = "Zeigt den Countdown zum nächsten Gebet auf dem Sperrbildschirm und in der Dynamic Island, ohne die App zu öffnen";
+"alarm.stopped.title" = "Nachdem der Fadschr-Wecker gestoppt wurde";
