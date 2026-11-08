@@ -589,7 +589,7 @@
  },
  "web/src/native/reminder-strings.ts#REMINDER_TEXT": {
   "friday": "Xasuusinta Jimcaha",
-  "fridayWhen": "Maalinta Jimcaha, {n} daqiiqo kadib qorrax soo baxa: Suuratul Kahf, iyo badinta salaadka Nabiga ﷺ",
+  "fridayWhen": "Maalinta Jimcaha, {n} daqiiqo kadib qorrax soo baxa: Suuratul Kahf, iyo badinta Nabiga ﷺ ku salliga",
   "fastBid": "Xasuusinta soonka Maalmaha Cadcad",
   "fastBidWhen": "Fiidka ka horreeya mid kasta, {n} daqiiqo kadib Maqribka, iyadoo la raacayo taariikhda Hijriga ee barnaamijka",
   "fastMonThu": "Xasuusinta soonka Isniinta iyo Khamiista",
@@ -598,7 +598,7 @@
   "nameDay": "Xasuusinta Magaca Alle ee maanta",
   "nameDayWhen": "Maalin kasta, {n} daqiiqo kadib qorrax soo baxa",
   "fridayTitle": "Jimce",
-  "fridayLine": "Suuratul Kahf, iyo badinta salaadka Nabiga ﷺ",
+  "fridayLine": "Suuratul Kahf, iyo badinta Nabiga ﷺ ku salliga",
   "bidTitle": "Soonka Maalmaha Cadcad",
   "bidLine.13": "Berri waa 13-ka bisha Hijriga",
   "bidLine.14": "Berri waa 14-ka bisha Hijriga",
