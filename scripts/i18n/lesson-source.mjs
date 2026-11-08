@@ -19,7 +19,7 @@ import { inventory } from './inventory.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 export const SOURCE = path.join(ROOT, 'web/src/lessons/tr/source.json')
-export const LESSON_FILE = /^web\/src\/lessons\/(wudu\/lesson\.js|prayer\/lesson\.js|prayer\/template\.js|prayer\/prayers\.js|photos\.js|photos\.json|wudu-data\.json|prayer-data\.json|prayer\/prayers-batch-1\.json|prayer\/prayers-texts\.json)#/
+export const LESSON_FILE = /^web\/src\/lessons\/(wudu\/lesson\.js|prayer\/lesson\.js|prayer\/template\.js|prayer\/prayers\.js|photos\.js|photos\.json|views\.js|wudu-data\.json|prayer-data\.json|prayer\/prayers-batch-1\.json|prayer\/prayers-texts\.json)#/
 // the review page's header, language and theme buttons, review note and unused words: not in the app
 const NOT_SHOWN = /#(T|PRAYER_T)\/(name|sub|dir|review|langBtn|langAria|themeDay|themeNight|themeAria|why)$/
 export const keyOf = (en) => crypto.createHash('sha1').update(en).digest('hex').slice(0, 8)
@@ -42,6 +42,9 @@ export const TEMPLATES = [
   { en: 'Rakah {i} of {n}', ar: 'الركعة {i} من {n}' },
   { en: '{i} of {n}', ar: '{i} من {n}' },
   { en: 'Quran {ref}', ar: 'القرآن {ref}' },
+  // the «more than one view» box's views (../views.js, add-on 0072-add157 §2): its source lines
+  { en: 'Ibn Baz’s fatwas · fatwa {number} · {title}', ar: 'فتاوى ابن باز · الفتوى {number} · {title}' },
+  { en: 'Ibn Uthaymeen’s site · {series} · {title}', ar: 'موقع ابن عثيمين · {series} · {title}' },
   {
     en: 'This lesson’s own words are a machine translation. Each hadith is shown in Arabic with the English translation HadeethEnc publishes.',
     ar: 'كلمات هذا الدرس ترجمة آلية. وكل حديث يظهر بالعربية مع الترجمة الإنجليزية التي تنشرها موسوعة الأحاديث.',
@@ -62,6 +65,13 @@ export function buildSource() {
     cur.ids.push(e.id)
     byEn.set(e.en, cur)
   }
+  // who holds each view and who reports it, as data/disputed-views.json writes them in English (our own labels; the
+  // views themselves stay Arabic, as their scholars said them)
+  const views = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/disputed-views.json'), 'utf8'))
+  for (const p of views.places)
+    for (const v of p.views)
+      for (const [en, ar] of [[v.by_en, v.by], [v.via_en, v.via]])
+        if (en && !byEn.has(en)) byEn.set(en, { k: keyOf(en), en, ar, ids: ['data/disputed-views.json#by'] })
   for (const t of TEMPLATES) if (!byEn.has(t.en)) byEn.set(t.en, { k: keyOf(t.en), en: t.en, ar: t.ar, ids: ['template'] })
   const rows = [...byEn.values()].sort((a, b) => (a.ids[0] < b.ids[0] ? -1 : a.ids[0] > b.ids[0] ? 1 : a.k < b.k ? -1 : 1))
   const keys = new Set()

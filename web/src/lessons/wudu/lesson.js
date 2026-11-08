@@ -436,7 +436,7 @@ function rulingBlock(st) {
       h('p', { class: 'topic', text: st.khilaf.topic[state.lang] }),
       h('p', { class: 'fixed', text: t.disputedText }),
       // the views as their scholars said them, with who said them and the links (add-on 0072-add157 §2, ../views.js)
-      viewsBlock(h, state.lang, viewsFor(st.khilaf.topic.ar), st.khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text)),
+      viewsBlock(h, state.lang, viewsFor(st.khilaf.topic.ar), st.khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text), TR),
       // our data first, then sunnah.com and the Dorar link (add-on 0071-add10), then Ibn Baz's words
       ...st.khilaf.texts.filter((x) => x.src !== 'binbaz').map((x) => excerptBlock(x, 'how-item')),
       ...st.sunnah.filter((p) => p.place === 'khilaf').map(evItem),

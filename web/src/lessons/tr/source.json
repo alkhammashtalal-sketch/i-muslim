@@ -2,6 +2,118 @@
  "_about": "scripts/i18n/lesson-source.mjs: every English line the lessons show, once, with its Arabic; each language’s translation is web/src/lessons/tr/<code>.json by these keys.",
  "rows": [
   {
+   "k": "00b3f895",
+   "en": "Imam Ahmad, in a report from him",
+   "ar": "الإمام أحمد، في رواية عنه",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "042c2d19",
+   "en": "Ibn Baz",
+   "ar": "ابن باز",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "0b430597",
+   "en": "as Ibn Uthaymeen reports it",
+   "ar": "كما حكاه ابن عثيمين",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "15a3a3ff",
+   "en": "Most scholars",
+   "ar": "الأكثر من أهل العلم",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "1cf60ae2",
+   "en": "Ibn Uthaymeen",
+   "ar": "ابن عثيمين",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "2a0c59cd",
+   "en": "A view among scholars",
+   "ar": "قولٌ لأهل العلم",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "47a63664",
+   "en": "The well-known position of the Hanbali school",
+   "ar": "المشهور من مذهب الحنابلة",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "4f06280a",
+   "en": "Some scholars",
+   "ar": "بعض أهل العلم",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "563d9c00",
+   "en": "Scholars who hold it",
+   "ar": "من قال من أهل العلم",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "71d78dab",
+   "en": "Ibn Umar, by his practice",
+   "ar": "ابن عمر رضي الله عنهما، من فعله",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "889ff5fa",
+   "en": "as Ibn Baz reports it",
+   "ar": "كما حكاه ابن باز",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "8dc429e1",
+   "en": "Imam Ahmad, in a stated text of his",
+   "ar": "الإمام أحمد، في نصٍّ له",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "d1cf2260",
+   "en": "The well-known position of Imam Ahmad’s school",
+   "ar": "المشهور من مذهب الإمام أحمد عند أصحابه",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
+   "k": "d2b55af9",
+   "en": "Other scholars",
+   "ar": "آخرون من أهل العلم",
+   "ids": [
+    "data/disputed-views.json#by"
+   ]
+  },
+  {
    "k": "16f05adf",
    "en": "Rakah {i} of {n}",
    "ar": "الركعة {i} من {n}",
@@ -74,6 +186,14 @@
    ]
   },
   {
+   "k": "5a692eea",
+   "en": "Ibn Uthaymeen’s site · {series} · {title}",
+   "ar": "موقع ابن عثيمين · {series} · {title}",
+   "ids": [
+    "template"
+   ]
+  },
+  {
    "k": "75d9d8f4",
    "en": "Beginning with the right applies to the feet too: see «More than one view» in the step «{t}».",
    "ar": "البدء باليمنى في الرجلين أيضًا: صندوق «فيها أكثر من قول» في خطوة «{t}».",
@@ -101,6 +221,14 @@
    "k": "937a5357",
    "en": "This lesson’s own words are a machine translation. Each hadith is shown in Arabic with the English translation HadeethEnc publishes.",
    "ar": "كلمات هذا الدرس ترجمة آلية. وكل حديث يظهر بالعربية مع الترجمة الإنجليزية التي تنشرها موسوعة الأحاديث.",
+   "ids": [
+    "template"
+   ]
+  },
+  {
+   "k": "a2f534a1",
+   "en": "Ibn Baz’s fatwas · fatwa {number} · {title}",
+   "ar": "فتاوى ابن باز · الفتوى {number} · {title}",
    "ids": [
     "template"
    ]
@@ -1710,6 +1838,7 @@
    "ar": "افتح الصفحة",
    "ids": [
     "web/src/lessons/prayer/lesson.js#T/openPage",
+    "web/src/lessons/views.js#WORDS/open",
     "web/src/lessons/wudu/lesson.js#T/openPage"
    ]
   },
@@ -2389,6 +2518,14 @@
    "ids": [
     "web/src/lessons/prayer/prayers-batch-1.json#words.topic.women/",
     "web/src/lessons/prayer/template.js#WORDS.topic.women/"
+   ]
+  },
+  {
+   "k": "4196e8b4",
+   "en": "The views and who held them",
+   "ar": "الأقوال ومن قالها",
+   "ids": [
+    "web/src/lessons/views.js#WORDS/head"
    ]
   },
   {

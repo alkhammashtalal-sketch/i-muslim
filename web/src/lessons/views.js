@@ -33,9 +33,21 @@ const WORDS = {
 
 /** The block, drawn with the lesson's own `h`. `shown`: the texts the box already shows (Ibn Baz's slices), so a view
  *  whose quote is one of them gives its line and link without repeating the words. */
-export function viewsBlock(h, lang, place, shown = []) {
+export function viewsBlock(h, lang, place, shown = [], tr = null) {
   if (!place?.views?.length) return null
-  const w = WORDS[lang === 'ar' ? 'ar' : 'en']
+  const base = WORDS[lang === 'ar' ? 'ar' : 'en']
+  // in the other interface languages, the box's own words in the reader's language (./tr.ts, add-on 0072-add157 §7)
+  const own = tr && lang !== 'ar'
+  const w = own
+    ? {
+        ...base,
+        head: tr.t(base.head),
+        open: tr.t(base.open),
+        via: (v) => `, ${tr.t(v.via_en)}`,
+        src: (v) => (v.site === 'binbaz.org.sa' ? tr.fill('Ibn Baz’s fatwas · fatwa {number} · {title}', { number: v.number, title: v.title }) : tr.fill('Ibn Uthaymeen’s site · {series} · {title}', { series: v.series, title: v.title })),
+      }
+    : base
+  const byOf = (v) => (lang === 'ar' ? v.by : own ? tr.t(v.by_en) : v.by_en)
   const seen = new Set(shown.map((t) => String(t).trim()))
   return h('div', { class: 'views', 'data-views': place.key },
     h('p', { class: 'views-head', text: w.head }),
@@ -44,7 +56,7 @@ export function viewsBlock(h, lang, place, shown = []) {
         h('p', { class: 'view-line' },
           h('strong', { lang: 'ar', dir: 'rtl', text: v.ruling }),
           w.sep,
-          h('span', { text: (lang === 'ar' ? v.by : v.by_en) + (v.via ? w.via(v) : '') })),
+          h('span', { text: byOf(v) + (v.via ? w.via(v) : '') })),
         seen.has(v.quote.trim()) ? null : h('p', { class: 'ar view-quote', lang: 'ar', dir: 'rtl', text: `«${v.quote}»` }),
         h('p', { class: 'src' }, h('span', { text: w.src(v) }), h('a', { href: v.url, target: '_blank', rel: 'noopener', text: w.open })))))
 }
