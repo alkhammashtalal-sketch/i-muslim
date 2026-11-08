@@ -1784,7 +1784,9 @@
   "meaningSunnah": "Aus der Sunna zur Bedeutung des Namens",
   "share": "Teilen",
   "shareLabel": "„{name}“ teilen",
-  "navLabel": "Die Namen Allahs"
+  "navLabel": "Die Namen Allahs",
+  "pairedBy": "As-Sa‘di nennt die beiden Namen zusammen",
+  "pairOpen": "Zu „{name}“"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar des Fastens",

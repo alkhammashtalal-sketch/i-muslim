@@ -1705,7 +1705,9 @@
   "meaningSunnah": "Adın mənası barədə sünnədən",
   "share": "Paylaş",
   "shareLabel": "Paylaş: «{name}»",
-  "navLabel": "Allahın adları"
+  "navLabel": "Allahın adları",
+  "pairedBy": "əs-Sədi bu iki adı birlikdə zikr edir",
+  "pairOpen": "«{name}» adına keçin"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Oruc zikrləri",

@@ -19,7 +19,7 @@ export type NameEntry = {
   quranOnly: boolean
   tafsirOf: string | null
   /** Add-on 0072-add157 §1: the names of «القواعد المثلى» on this card, and its place among the 99 ([first, last];
-   *  null for الستير, not in that list). Absent from a server before it. */
+   *  null for الستير and المانع, not in that list). Absent from a server before it. */
   names?: string[]
   num?: [number, number] | null
 }
@@ -63,7 +63,11 @@ export type NameView = { ruling: string; by: string; by_en: string; via?: string
 /** The card's matter of more than one view («الشافي»: the ruling on seeking treatment) and its views, in a fixed order. */
 export type NameKhilaf = { topic: { ar: string; en: string } & Partial<Record<string, string>>; views: NameView[] }
 export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadithRef; salaf?: NameQuote[]; heart?: string; khilaf?: NameKhilaf }
-export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted } & NameEnriched
+/** Add-on 0072-add158 §1.4: the card paired with this one (المعطي ↔ المانع), and al-Saʿdi's words that pair the two
+ *  names, verbatim with his book, printed page and link: the line «يقرنهما السعدي». Sent beside the readings, only
+ *  while the server's switch is on; absent from every other card. */
+export type NamePair = { n: number; name: string; quote: NameQuote }
+export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted; pair?: NamePair } & NameEnriched
 /** Add-on 0072-add157 §1.2: a card's readings rewritten from the scholars' quoted words, when the server has them for
  *  the card (worker/src/names-day.ts, data/names-quoted.json): a scholar's words (`quote`), a plain sentence beside the
  *  words it simplifies (`simple`), the name's evidence or a dua by it (`ayah`, `hadith`: ids, read from our data). */
@@ -100,13 +104,13 @@ export const getNameDay = (day: string, lang: string) => once<NameDay>(api(`/api
 
 // Add-on 0072-add1: the name's own page and «كل الأسماء».
 export type NameRef = { n: number; name: string; num?: [number, number] | null }
-export type NameEntryDay = { index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted; prev: NameRef; next: NameRef } & NameEnriched
+export type NameEntryDay = { index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted; pair?: NamePair; prev: NameRef; next: NameRef } & NameEnriched
 /** An entry of the file's appendix: not in the rotation; `note`, its «تنبيه الملحق», only while the switch is on. */
 export type NameAppendix = NameRef & { note?: string }
 /** `count`: the 99 names of «القواعد المثلى» (add-on 0072-add157 §1; the cards before it); `entries`: the cards. */
 export type NamesList = { count: number; cards?: number; entries: NameRef[]; appendix: NameAppendix[] }
 
-/** Entry `n` (1–98) with its neighbours in the order. */
+/** Entry `n` (1–99) with its neighbours in the order. */
 export const getNameEntry = (n: number) => once<NameEntryDay>(api(`/api/names/entry/${n}`))
 /** The cards in their order, each with its place among the 99, and the appendix. */
 export const getNamesList = () => once<NamesList>(api('/api/names/list'))

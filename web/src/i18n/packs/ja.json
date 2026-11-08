@@ -1678,7 +1678,9 @@
   "meaningSunnah": "御名の意味についてのスンナから",
   "share": "共有",
   "shareLabel": "「{name}」を共有",
-  "navLabel": "アッラーの御名"
+  "navLabel": "アッラーの御名",
+  "pairedBy": "サアディーはこの二つの御名を対にして挙げています",
+  "pairOpen": "「{name}」へ"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斎戒のズィクル",

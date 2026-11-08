@@ -1,7 +1,8 @@
 // Add-on 0072-add157 §1: all 99 names of «القواعد المثلى» (data/names.json) show in the app. Talal saw 96 because the
 // card said «n من 96» and «كل الأسماء (96)»: it counted the reviewed file's 96 cards, on which the book's names were 93
 // alone, two pairs together («القابض الباسط», «المقدم المؤخر») and الستير (not in the book's list), while الحفي and
-// المحسن were in the appendix. Now 98 cards carry the 99 (scripts/names/add157-ninety-nine.mjs), each with its place.
+// المحسن were in the appendix. Now the cards carry the 99 (scripts/names/add157-ninety-nine.mjs), each with its place;
+// since add-on 0072-add158 §1.4 they are 99, with المانع after المحسن (worker/test/names-pair-158.test.ts).
 import { describe, expect, it } from 'vitest'
 import book from '../../data/names.json'
 import daily from '../../data/names-daily.json'
@@ -25,17 +26,17 @@ describe('the 99 names of «القواعد المثلى» on the cards (add-on 0
     expect([...onCards].sort()).toEqual(book.names.map((n) => n.name).sort())
   })
 
-  it('98 cards: the 96 of the reviewed file keep their numbers and days, الحفي and المحسن are 97 and 98', () => {
+  it('99 cards: the 96 of the reviewed file keep their numbers and days, الحفي and المحسن are 97 and 98, المانع 99 (add158)', () => {
     expect(daily.count).toBe(99)
-    expect(daily.cards).toBe(98)
-    expect(cards.map((c) => c.n)).toEqual(Array.from({ length: 98 }, (_, k) => k + 1))
-    expect(cards.slice(96).map((c) => c.name)).toEqual(['الحفي', 'المحسن'])
+    expect(daily.cards).toBe(99)
+    expect(cards.map((c) => c.n)).toEqual(Array.from({ length: 99 }, (_, k) => k + 1))
+    expect(cards.slice(96).map((c) => c.name)).toEqual(['الحفي', 'المحسن', 'المانع'])
     expect(nameDayIndex('2026-11-08')).toBe(17)
     expect(daily.appendix.map((a) => a.name)).not.toEqual(expect.arrayContaining(['الحفي']))
-    expect(daily.appendix.map((a) => a.n)).toEqual([99, 100, 101, 102])
+    expect(daily.appendix.map((a) => a.n)).toEqual([100, 101, 102, 103])
   })
 
-  it('each card’s place among the 99 follows the daily order, 1 to 99 with no gap; a pair takes two, الستير none', () => {
+  it('each card’s place among the 99 follows the daily order, 1 to 99 with no gap; a pair takes two, الستير and المانع none', () => {
     let next = 1
     for (const c of cards) {
       if (!c.names.length) {
@@ -51,6 +52,7 @@ describe('the 99 names of «القواعد المثلى» on the cards (add-on 0
     expect(by('المقدم المؤخر')).toMatchObject({ names: ['المقدم', 'المؤخر'], num: [93, 94] })
     expect(by('المتعال')).toMatchObject({ names: ['المتعالي'] })
     expect(by('الستير')).toMatchObject({ names: [], num: null })
+    expect(by('المانع')).toMatchObject({ names: [], num: null })
   })
 
   it('الحفي and المحسن: their evidence of data/names.json, and Ibn ʿUthaymin’s own words on them, checked on shamela.ws', () => {
@@ -67,16 +69,16 @@ describe('the 99 names of «القواعد المثلى» on the cards (add-on 0
     }
   })
 
-  it('the server says 99: the day, the name’s page and «كل الأسماء» (count 99, cards 98, each with its place)', async () => {
+  it('the server says 99: the day, the name’s page and «كل الأسماء» (count 99, cards 99, each with its place)', async () => {
     const get = async (p: string) => (await (await handleNamesDay(new Request(`https://x${p}`), env, new URL(`https://x${p}`)))!.json()) as Record<string, unknown>
     expect(NAMES_COUNT).toBe(99)
-    expect(NAME_ENTRIES).toHaveLength(98)
-    expect(await get('/api/names/day?day=2026-11-08')).toMatchObject({ count: 99, cards: 98 })
+    expect(NAME_ENTRIES).toHaveLength(99)
+    expect(await get('/api/names/day?day=2026-11-08')).toMatchObject({ count: 99, cards: 99 })
     expect(await get('/api/names/entry/97')).toMatchObject({ count: 99, entry: { name: 'الحفي', num: [98, 98] }, next: { n: 98, name: 'المحسن' } })
     const list = await get('/api/names/list')
     const entries = list.entries as { n: number; name: string; num: [number, number] | null }[]
     expect(list.count).toBe(99)
-    // The list as the app numbers it: every number 1–99 is shown, on 98 rows.
+    // The list as the app numbers it: every number 1–99 is shown, on 99 rows (two pairs on one each, الستير and المانع none).
     const shown = entries.flatMap((e) => (e.num ? Array.from({ length: e.num[1] - e.num[0] + 1 }, (_, k) => e.num![0] + k) : []))
     expect(shown).toEqual(Array.from({ length: 99 }, (_, k) => k + 1))
   })

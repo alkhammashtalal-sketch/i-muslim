@@ -1456,6 +1456,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/10924": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/10925": {
    "status": 200,
    "ok": true
@@ -4142,6 +4146,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/65102": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/65104": {
    "status": 200,
    "ok": true
@@ -6358,6 +6366,10 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya2.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html": {
    "status": 200,
    "ok": true
@@ -6699,6 +6711,10 @@
    "ok": true
   },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya2.html": {
    "status": 200,
    "ok": true
   },
@@ -7403,6 +7419,7 @@
    "final": "https://shamela.ws/book/10090/30",
    "quotes": {
     "a9d3c8a560155a46": true,
+    "4265c6da3b53d2fc": true,
     "d1d70b8dc086229c": true,
     "e220cc32b7e03f86": true
    }
@@ -7412,7 +7429,8 @@
    "ok": true,
    "final": "https://shamela.ws/book/10090/31",
    "quotes": {
-    "d6d51302c228416a": true
+    "d6d51302c228416a": true,
+    "ee0c75de84ba65ff": true
    }
   },
   "https://shamela.ws/book/10090/31#p3": {

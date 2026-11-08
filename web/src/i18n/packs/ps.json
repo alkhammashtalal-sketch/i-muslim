@@ -1685,7 +1685,9 @@
   "meaningSunnah": "د نوم د مانا په اړه له سنتو",
   "share": "شریکول",
   "shareLabel": "«{name}» شریکول",
-  "navLabel": "د الله نومونه"
+  "navLabel": "د الله نومونه",
+  "pairedBy": "سعدي دا دوه نومونه یو ځای یادوي",
+  "pairOpen": "«{name}» ته لاړ شئ"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "د روژې اذکار",

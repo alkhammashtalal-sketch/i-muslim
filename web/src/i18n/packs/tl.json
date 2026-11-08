@@ -1769,7 +1769,9 @@
   "meaningSunnah": "Mula sa Sunnah tungkol sa kahulugan ng pangalan",
   "share": "Ibahagi",
   "shareLabel": "Ibahagi ang «{name}»",
-  "navLabel": "Ang mga Pangalan ni Allāh"
+  "navLabel": "Ang mga Pangalan ni Allāh",
+  "pairedBy": "Ipinapares ni al-Saʿdi ang dalawang pangalang ito",
+  "pairOpen": "Pumunta sa «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkār sa pag-aayuno",

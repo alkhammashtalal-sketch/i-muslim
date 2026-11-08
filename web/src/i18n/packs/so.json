@@ -1724,7 +1724,9 @@
   "meaningSunnah": "Sunnada ee macnaha magaca",
   "share": "La wadaag",
   "shareLabel": "La wadaag «{name}»",
-  "navLabel": "Magacyada Alle"
+  "navLabel": "Magacyada Alle",
+  "pairedBy": "Al-Sacdi labada magac wuu isla xusaa",
+  "pairOpen": "U gudub «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adkaarta soonka",
