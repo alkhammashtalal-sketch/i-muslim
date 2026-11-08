@@ -534,6 +534,49 @@
 [dir='rtl'] .v2-more-end svg {
   transform: scaleX(-1);
 }
+/* «إن أردت تفصيلًا أكثر…» (add-on 0072-add157 §4.2): the same frame, Talal's line then the bodies, each a link of 44. */
+.v2-more-help {
+  align-items: flex-start;
+}
+.v2-more-help .v2-more-lead {
+  padding-top: 4px;
+}
+.v2-more-ask {
+  margin: 0 0 4px;
+}
+.v2-more-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.v2-more-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--text);
+  text-decoration: none;
+}
+.v2-more-link:focus-visible {
+  outline: 2px solid var(--azure);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+.v2-more-list li + li {
+  border-top: 1px solid var(--border);
+}
+.ref-fatwa-text.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 8;
+  line-clamp: 8;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.ref-fatwa-name {
+  font-weight: 600;
+  margin: 0 0 6px;
+}
 
 /* ---------- Actions: «اشرح لي بلغتي» the one filled button (c18), then icons of 44 ---------- */
 .v2-answer .explain-btn {

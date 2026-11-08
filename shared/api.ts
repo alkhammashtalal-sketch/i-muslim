@@ -4,7 +4,10 @@ export type { Lang }
 /** `ml`: the content language of the ayat's meanings when it differs from the interface language (reply 0033 §أ1). */
 /** canWait: the client understands «in review» (PendingResponse) and asks by the id. Without it (the apps released before
  *  the queue: iOS 1.0.0) the answer comes in the reply as before, never «pending» (worker/src/queue.ts). */
-export type AskRequest = { q: string; lang: Lang; simple?: boolean; ml?: string; canWait?: boolean }
+/** prev: the question before this one in the same conversation and the ids of the texts its card showed (add-on
+ *  0072-add157 §4.3, worker/src/followup.ts). v: the ask protocol the app knows (2: a disputed matter as an answer card
+ *  with its fatwas, add-on 0072-add157 §4.1). */
+export type AskRequest = { q: string; lang: Lang; simple?: boolean; ml?: string; canWait?: boolean; prev?: { q: string; ids: Cite[] }; v?: number }
 export type Cite = string // passage id, e.g. "quran:2:255"
 export type Sentence = { text: string; cites: Cite[] }
 export type Quote = {
@@ -30,7 +33,15 @@ export type QuoteHadith = { id: string; class: string; tier: string; attribution
 export type Meaning = { lang: string; text: string; translator: string; version?: string | null; footnotes?: string | null; source_key?: string | null }
 export type AnswerResponse = {
   type: 'answer'
-  level: 'A' | 'B'
+  /** C only with `disputed` (add-on 0072-add157 §4.1): a disputed matter's texts, nothing generated. */
+  level: 'A' | 'B' | 'C'
+  /** Rule 11 (add-on 0072-add157 §4.1, fix «all-evidence», to an app that sends `v` 2): more than one scholarly view;
+   *  `message` is the fixed sentence, `quotes` every text of the matter, `fatwas` the scholars' own words; nothing generated. */
+  disputed?: boolean
+  message?: string
+  fatwas?: FatwaQuote[]
+  /** The disputed topic's id (worker/src/config/disputed-topics.json). */
+  topic?: string
   direct?: Sentence // absent in on_demand mode (rule 12): no generated text is shown by default
   quotes: Quote[]
   explanation: Sentence[]
@@ -55,6 +66,9 @@ export type ReferralResponse = {
   /** A personal case (level D), still referred, with one published fatwa on a general question of the same matter,
    *  verbatim from D1 (reply 0072 item 13, add-on 0069-add6 §2 ب; fix «fatwa-ref», worker/src/fatwa.ts). */
   fatwa?: FatwaQuote
+  /** A disputed topic's published fatwas, each verbatim with its scholar (fix «all-evidence», add-on 0072-add157 §4.1). */
+  fatwas?: FatwaQuote[]
+  topic?: string
 }
 /** A published fatwa as its site gives it: the question and the answer verbatim (paragraphs joined by a line break),
  *  the scholar (the explainer's name, CLAUDE.md §3 rule 14), the site's own number where it shows one, its page. */

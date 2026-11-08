@@ -19,7 +19,8 @@
     "u_terms": 1,
     "u_phrase": 2,
     "hadith_u_terms": 1,
-    "hadith_u_phrase": 2
+    "hadith_u_phrase": 2,
+    "hadith_lex": 2
   },
   "expandVectorQuery": false,
   "arabicFtsLangs": [

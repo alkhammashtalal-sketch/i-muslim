@@ -1426,7 +1426,15 @@
   "tipTitle": "説明の典拠",
   "tipBody": "質問に最も適したものが星付きで最初に表示されます。どの典拠でもタップすると説明を読めます。「すべて」で順にすべて表示します。",
   "tipOnce": "これは一度だけ表示されます",
-  "tipOk": "わかりました"
+  "tipOk": "わかりました",
+  "moreAsk": "さらに詳しく知りたい場合は、ここで質問するか、次を参照してください：",
+  "moreBinbaz": "イブン・バーズのサイト",
+  "moreOthaimeen": "イブン・ウサイミーンのサイト",
+  "moreCountry": "お住まいの国の公式ファトワー機関：{body}",
+  "bodyEG": "エジプト・ファトワー庁",
+  "bodyJO": "ヨルダン一般ファトワー局",
+  "disputedEvidence": "この問題の典拠",
+  "disputedViews": "この問題についての学者の言葉"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "カードを作る",

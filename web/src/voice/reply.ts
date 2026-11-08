@@ -25,8 +25,8 @@ export async function startReading(
 ): Promise<Reading | null | undefined> {
   let explanation: string | undefined
   // Whether the machine explanation is on (/api/explain): off, nothing is asked for and nothing «machine» is read.
-  const explainOn = heard.type === 'answer' && lang !== 'ar' ? (await getExplainStatus()).enabled : false
-  if (heard.type === 'answer' && lang !== 'ar' && !heard.direct && heard.explanation.length === 0) {
+  const explainOn = heard.type === 'answer' && !heard.disputed && lang !== 'ar' ? (await getExplainStatus()).enabled : false
+  if (heard.type === 'answer' && !heard.disputed && lang !== 'ar' && !heard.direct && heard.explanation.length === 0) {
     const q = heard.quotes[0]
     if (q && (q.kind === 'ayah' || q.kind === 'aqeedah') && explainOn) {
       const r = await postExplain(q.id, lang)
@@ -36,7 +36,7 @@ export async function startReading(
   // The reviewed translation of al-Muyassar (command 21), when one is published for the first source: read after the
   // English meaning, under its own label (speakMachineMuyassar).
   let reviewed = false
-  if (!explanation && heard.type === 'answer' && lang !== 'ar' && heard.quotes[0]?.kind === 'ayah') {
+  if (!explanation && heard.type === 'answer' && !heard.disputed && lang !== 'ar' && heard.quotes[0]?.kind === 'ayah') {
     const r = await getReviewed(heard.quotes[0].id, lang)
     if (r) {
       explanation = r.text
@@ -49,7 +49,7 @@ export async function startReading(
   if (!pickVoice(voices, lang)) return null
   const parts = speakable({ res: heard, lang, t, ar: STRINGS.ar, explanation, meaningEn: explainOn || reviewed })
   // The first source is read; the others stay on screen, and the reading says how many (command 20).
-  const others = heard.type === 'answer' ? heard.quotes.length - 1 : 0
+  const others = heard.type === 'answer' && !heard.disputed ? heard.quotes.length - 1 : 0
   if (others > 0 && parts.length) {
     const forms = VOICE_MODE[lang].more
     const line = forms[new Intl.PluralRules(lang).select(others)] ?? forms.other

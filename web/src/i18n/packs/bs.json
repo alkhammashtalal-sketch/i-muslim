@@ -1466,7 +1466,15 @@
   "tipTitle": "Izvori objašnjenja",
   "tipBody": "Najbolje podudaranje za vaše pitanje dolazi prvo, sa zvjezdicom. Dodirnite bilo koji izvor da pročitate njegovo objašnjenje, ili „Sve“ da ih vidite sve redom.",
   "tipOnce": "Ovo ćete vidjeti samo jednom",
-  "tipOk": "Razumijem"
+  "tipOk": "Razumijem",
+  "moreAsk": "Ako želite više pojedinosti, pitajte ovdje ili se obratite:",
+  "moreBinbaz": "Stranica Ibn Baza",
+  "moreOthaimeen": "Stranica Ibn Usejmina",
+  "moreCountry": "Službeno tijelo za fetve u vašoj zemlji: {body}",
+  "bodyEG": "Darul-ifta Egipta",
+  "bodyJO": "Opća uprava za ifta Jordana",
+  "disputedEvidence": "Dokazi o ovom pitanju",
+  "disputedViews": "Šta učenjaci kažu o ovom pitanju"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Napravi kartice",

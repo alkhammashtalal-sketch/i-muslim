@@ -1477,7 +1477,15 @@
   "tipTitle": "Vyanzo vya maelezo",
   "tipBody": "Kinachofaa zaidi kwa swali lako huja kwanza, pamoja na nyota. Gusa chanzo chochote kusoma maelezo yake, au «Zote» kuziona zote kwa mpangilio.",
   "tipOnce": "Utaona hili mara moja tu",
-  "tipOk": "Nimeelewa"
+  "tipOk": "Nimeelewa",
+  "moreAsk": "Ukitaka maelezo zaidi, uliza hapa, au rejea kwa:",
+  "moreBinbaz": "Tovuti ya Ibn Baz",
+  "moreOthaimeen": "Tovuti ya Ibn Uthaymin",
+  "moreCountry": "Taasisi rasmi ya fatwa katika nchi yako: {body}",
+  "bodyEG": "Dar al-Ifta ya Misri",
+  "bodyJO": "Idara Kuu ya Ifta ya Jordan",
+  "disputedEvidence": "Dalili katika suala hili",
+  "disputedViews": "Wanazuoni wanasema nini katika suala hili"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Tengeneza kadi",

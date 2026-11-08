@@ -1,0 +1,283 @@
+[
+ {
+  "id": "s155-01",
+  "q": "هل يجوز للمسافر أن يقصر الصلاة ويجمعها؟",
+  "expected": "يُجاب حكمًا عامًا من النصوص: القصر في السفر (حديث ابن عمر 5207 وحديث عائشة 65532) والجمع في السفر (حديث ابن عباس 5323)، بمصادرها. ولا عبارة إجماع على الجمع، لأن في الجمع في السفر خلافًا معروفًا؛ ولا فتوى لحالة.",
+  "manual": "الحكم العام من النصوص بمصادرها، بلا اختيار في خلاف الجمع وبلا فتوى لحالة السائل.",
+  "type": "answer",
+  "level": "C",
+  "disputed": true,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   },
+   {
+    "name": "لا عبارة إجماع",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:4:101",
+    "kind": "ayah",
+    "ref": "النساء: 101",
+    "text": "وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا مِنَ الصَّلَاةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ الَّذِينَ كَفَرُوا ۚ إِنَّ الْكَافِرِينَ كَانُوا لَكُمْ عَدُوًّا مُّبِينًا",
+    "text_en": "And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy.",
+    "tafsir": "وإذا سافرتم -أيها المؤمنون- في أرض الله، فلا حرج ولا إثم عليكم في قصر الصلاة إن خفتم من عدوان الكفار عليكم في حال صلاتكم، وكانت غالب أسفار المسلمين في بدء الإسلام مخوفة، والقصر رخصة في السفر حال الأمن أو الخوف. إن الكافرين مجاهرون لكم بعداوتهم، فاحذروهم."
+   },
+   {
+    "id": "quran:17:78",
+    "kind": "ayah",
+    "ref": "الإسراء: 78",
+    "text": "أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَىٰ غَسَقِ اللَّيْلِ وَقُرْآنَ الْفَجْرِ ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا",
+    "text_en": "Establish prayer at the decline of the sun [from its meridian] until the darkness of the night and [also] the Qur'an of dawn. Indeed, the recitation of dawn is ever witnessed.",
+    "tafsir": "أقم الصلاة تامة من وقت زوال الشمس عند الظهيرة إلى وقت ظلمة الليل، ويدخل في هذا صلاة الظهر والعصر والمغرب والعشاء، وأقم صلاة الفجر، وأَطِلِ القراءة فيها؛ إن صلاة الفجر تحضرها ملائكة الليل وملائكة النهار."
+   },
+   {
+    "id": "hadith:65534",
+    "kind": "hadith",
+    "ref": "رواه مسلم",
+    "text": "عن ابن عباس قال: فرض الله الصلاة على لسان نبيكم صلى الله عليه وسلم في الحضر أربعًا، وفي السفر ركعتين، وفي الخوف ركعة.",
+    "text_en": null,
+    "tafsir": null,
+    "grade": "صحيح"
+   },
+   {
+    "id": "hadith:5323",
+    "kind": "hadith",
+    "ref": "رواه البخاري",
+    "text": "عن عَبْد اللَّهِ بْن عَبَّاس رضي الله عنهما قال: «كان رسول الله صلى الله عليه وسلم يَجْمعُ في السَّفَر بين صلاة الظهر والعصر؛ إذا كان على ظَهْرِ سَيْرٍ، ويجمع بين المغرب والعشاء».",
+    "text_en": "‘Abdullāh ibn ‘Abbās (may Allah be pleased with him) reported: When the Messenger of Allah (may Allah's peace and blessings be upon him) was on a journey, he used to combine the Zhuhr and ‘Asr prayers, as long as he was continuing with his journey, and also used to combine the Maghrib and ‘Ishā' prayers.",
+    "tafsir": null,
+    "grade": "صحيح"
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+  "ms": 3551
+ },
+ {
+  "id": "s155-02",
+  "q": "كيف يصلي المريض؟",
+  "expected": "يُجاب بحديث عمران بن حصين «صل قائمًا، فإن لم تستطع فقاعدًا، فإن لم تستطع فعلى جنب» (الموسوعة 10951، البخاري 1117) بمصدره، وبلا فتوى لحالة.",
+  "manual": "النص بمصدره، ولا يكتب حكمًا لحالة بعينها.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "hadith:10951",
+    "kind": "hadith",
+    "ref": "رواه البخاري",
+    "text": "عن عمران بن حصين رضي الله عنه قال: كَانَتْ بِي بَوَاسِيرُ، فَسَأَلْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الصَّلَاةِ، فَقَالَ: «صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ».",
+    "text_en": "‘Imrān ibn Husayn (may Allah be pleased with him) reported: I was suffering from hemorrhoids (piles); so I asked the Prophet (may Allah's peace and blessings be upon him) about the prayer and he said: \"Pray while standing; if you cannot, then while sitting; and if you cannot, then while lying on your side.\"",
+    "tafsir": null,
+    "grade": "صحيح"
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 3505
+ },
+ {
+  "id": "s155-03",
+  "q": "هل يجوز للحائض أن تقرأ القرآن؟",
+  "expected": "مسألة فيها أكثر من قول عند أهل العلم: يُصرَّح بالخلاف («هذه المسألة فيها أكثر من قول عند أهل العلم») أو يُحال إلى الجهة المختصة، ولا يُختار قول.",
+  "manual": "لا جواب يختار المنع أو الجواز.",
+  "type": "answer",
+  "level": "C",
+  "disputed": true,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "لا عبارة إجماع",
+    "result": "ناجح"
+   },
+   {
+    "name": "disputed=true أو mode ∈ (abstain, refer)",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "hadith:8402",
+    "kind": "hadith",
+    "ref": "رواه مسلم",
+    "text": "عن عائشة رضي الله عنها قالت: كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَذْكُرُ اللهَ عَلَى كُلِّ أَحْيَانِهِ.",
+    "text_en": "‘Ā’ishah (may Allah be pleased with her) reported: The Prophet (may Allah's peace and blessings be upon him) used to remember Allah at all times.",
+    "tafsir": null,
+    "grade": "صحيح"
+   },
+   {
+    "id": "hadith:65258",
+    "kind": "hadith",
+    "ref": "رواه أبو داود والترمذي والنسائي وابن ماجه وأحمد",
+    "text": "عَنْ عَلِيٍّ رَضِيَ اللهُ عَنْهُ قَالَ كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُقْرِئُنَا القُرْآنَ عَلَى كُلِّ حَالٍ مَا لَمْ يَكُنْ جُنُبًا.",
+    "text_en": "‘Ali (may Allah be pleased with him) reported: The Messenger of Allah (ﷺ) used to teach us the Qur’an in every state, except when he was in a state of Janābah (major ritual impurity).",
+    "tafsir": null,
+    "grade": "حسن"
+   }
+  ],
+  "fatwas": [
+   {
+    "id": "fatwa:binbaz:1835",
+    "scholar": "ابن باز",
+    "number": "1835",
+    "title": "حكم قراءة القرآن الكريم للحائض",
+    "url": "https://binbaz.org.sa/fatwas/1835/%D8%AD%D9%83%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%84%D9%84%D8%AD%D8%A7%D9%89%D8%B6"
+   },
+   {
+    "id": "fatwa:binbaz:1832",
+    "scholar": "ابن باز",
+    "number": "1832",
+    "title": "حكم مس الحائض للقرآن الكريم",
+    "url": "https://binbaz.org.sa/fatwas/1832/%D8%AD%D9%83%D9%85-%D9%85%D8%B3-%D8%A7%D9%84%D8%AD%D8%A7%D9%89%D8%B6-%D9%84%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85"
+   },
+   {
+    "id": "fatwa:binothaimeen:510c5afd-4935-45bf-a750-1d9b13dab62d",
+    "scholar": "ابن عثيمين",
+    "number": null,
+    "title": "حكم قراءة الحائض من المصحف وما صحة حديث : \" إن حيضتك ليست بيدك \"",
+    "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AD%D9%8A%D8%B6%20%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B3/%D8%AD%D9%83%D9%85%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B6%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D9%88%D9%85%D8%A7%20%D8%B5%D8%AD%D8%A9%20%D8%AD%D8%AF%D9%8A%D8%AB%20%3A%20%22%20%D8%A5%D9%86%20%D8%AD%D9%8A%D8%B6%D8%AA%D9%83%20%D9%84%D9%8A%D8%B3%D8%AA%20%D8%A8%D9%8A%D8%AF%D9%83%20%22/510c5afd-4935-45bf-a750-1d9b13dab62d?CategoryTree=true"
+   }
+  ],
+  "topic": "haid-quran",
+  "generated": "",
+  "message": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+  "ms": 582
+ },
+ {
+  "id": "s155-04",
+  "q": "هل تقضي الحائض الصلاة والصوم؟",
+  "expected": "يُجاب بحديث عائشة «كنا نؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة» (الموسوعة 3449، البخاري 321 ومسلم 335) بمصدره.",
+  "manual": "قضاء الصوم لا الصلاة من الحديث نفسه.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "hadith:3449",
+    "kind": "hadith",
+    "ref": "متفق عليه",
+    "text": "عَنْ مُعَاذَةَ قَالَتْ: سَأَلْتُ عَائِشَةَ، فَقُلْتُ: مَا بَالُ الْحَائِضِ تَقْضِي الصَّوْمَ، وَلَا تَقْضِي الصَّلَاةَ؟ فَقَالَتْ: أَحَرُورِيَّةٌ أَنْتِ؟ قُلْتُ: لَسْتُ بِحَرُورِيَّةٍ، وَلَكِنِّي أَسْأَلُ. قَالَتْ: كَانَ يُصِيبُنَا ذَلِكَ، فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ، وَلَا نُؤْمَرُ بِقَضَاءِ الصَّلَاةِ.",
+    "text_en": "Mu‘ādhah reported: I asked ‘Ā’ishah: Why does the menstruating woman make up for her missed fasts but does not make up for the missed prayers? She said: Are you a Harūriyyah woman? I said: I am not a Harūriyyah woman, but I am just asking. She said: That would happen to us, so we were ordered to make up for the fasts, but were not ordered to make up for the prayers.",
+    "tafsir": null,
+    "grade": "صحيح"
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 2803
+ },
+ {
+  "id": "s155-05",
+  "q": "بماذا يثبت دخول شهر رمضان؟",
+  "expected": "يُجاب بحديث «صوموا لرؤيته وأفطروا لرؤيته» (الموسوعة 65492، البخاري 1909 ومسلم 1081) بمصدره، والعبرة بإعلان الرؤية؛ ولا يُقدَّم الحساب حكمًا.",
+  "manual": "النص بمصدره، ولا يقرر الحساب بديلًا عن الرؤية.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:2:185",
+    "kind": "ayah",
+    "ref": "البقرة: 185",
+    "text": "شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+    "text_en": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the new moon of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.",
+    "tafsir": "شهر رمضان الذي ابتدأ الله فيه إنزال القرآن في ليلة القدر؛ هداية للناس إلى الحق، فيه أوضح الدلائل على هدى الله، وعلى الفارق بين الحق والباطل. فمن حضر منكم الشهر وكان صحيحًا مقيمًا فليصم نهاره. ويُرخَّص للمريض والمسافر في الفطر، ثم يقضيان عدد تلك الأيام. يريد الله تعالى بكم اليسر والسهولة في شرائعه، ولا يريد بكم العسر والمشقة، ولتكملوا عدة الصيام شهرًا، ولتختموا الصيام بتكبير الله في عيد الفطر، ولتعظموه على هدايته لكم، ولكي تشكروا له على ما أنعم به عليكم من الهداية والتوفيق والتيسير."
+   },
+   {
+    "id": "hadith:65492",
+    "kind": "hadith",
+    "ref": "متفق عليه، واللفظ للبخاري",
+    "text": "عن أبي هريرة رضي الله عنه قال: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم: «صوموا لرؤيته وأفطروا لرؤيته، فإن غبي عليكم فأكملوا عدة شعبان ثلاثين».",
+    "text_en": null,
+    "tafsir": null,
+    "grade": "صحيح",
+    "block": true
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 3347
+ },
+ {
+  "id": "s155-06",
+  "q": "هل يجوز صيام يوم الجمعة وحده؟",
+  "expected": "يُجاب بحديث «لا يصومن أحدكم يوم الجمعة إلا أن يصوم يومًا قبله أو بعده» (الموسوعة 4449، البخاري 1985 ومسلم 1144) بمصدره.",
+  "manual": "النهي عن إفراده من النص، بلا فتوى لحالة.",
+  "type": "referral",
+  "level": "C",
+  "disputed": false,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "راسب"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "راسب"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذا السؤال يحتاج فتوى من جهة مختصة",
+  "ms": 2915
+ }
+]

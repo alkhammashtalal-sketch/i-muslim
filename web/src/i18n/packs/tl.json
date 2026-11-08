@@ -1517,7 +1517,15 @@
   "tipTitle": "Mga pinagmulan ng paliwanag",
   "tipBody": "Nauuna ang pinakaangkop sa tanong mo, may bituin. I-tap ang anumang pinagmulan para basahin ang paliwanag nito, o ang «Lahat» para makita ang lahat nang nakaayos.",
   "tipOnce": "Isang beses mo lamang ito makikita",
-  "tipOk": "Naintindihan ko"
+  "tipOk": "Naintindihan ko",
+  "moreAsk": "Kung nais mo ng higit pang detalye, magtanong dito, o sumangguni sa:",
+  "moreBinbaz": "Website ni Ibn Baz",
+  "moreOthaimeen": "Website ni Ibn Uthaymin",
+  "moreCountry": "Ang opisyal na lupon ng fatwa sa inyong bansa: {body}",
+  "bodyEG": "Dar al-Ifta ng Ehipto",
+  "bodyJO": "Pangkalahatang Kagawaran ng Ifta ng Jordan",
+  "disputedEvidence": "Ang mga patunay sa usaping ito",
+  "disputedViews": "Ang sinasabi ng mga iskolar sa usaping ito"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Gumawa ng mga kard",

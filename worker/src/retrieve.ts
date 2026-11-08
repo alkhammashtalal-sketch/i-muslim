@@ -62,7 +62,10 @@ function baselineMatch(q: string): string | null {
 /** understood: the search words of the fix «understand» (src/understand.ts), any language's question. */
 /** minScore: the passages' threshold tried for measurement (reply 0071 §2.6), the evaluation runner's own requests only. */
 /** base: the search's own lists already run for this question (src/queue.ts: a question waiting for the model's turn). */
-export type RetrieveOptions = { multiLexicon?: boolean; hadith?: boolean; hadithMin?: number; minScore?: number; phrase?: boolean; understood?: Understood; base?: SearchBase }
+/** hadithLex: fix «hadith-lex» (add-on 0072-add157 §4.4): the lexicon's phrases alone, a list of their own in the hadiths'
+ *  keyword table, as `lex` is in the passages' (a precise phrase such as «فان لم تستطع فقاعدا» is not lost among the
+ *  question's common words, «كيف يصلي المريض؟»). */
+export type RetrieveOptions = { multiLexicon?: boolean; hadith?: boolean; hadithMin?: number; minScore?: number; phrase?: boolean; understood?: Understood; base?: SearchBase; hadithLex?: boolean }
 
 /** Words that only frame a quote («حديث …», «آية …»), normalized; never part of the phrase searched. */
 const FRAME = new Set(['حديث', 'الحديث', 'احاديث', 'ايه', 'الايه', 'اية', 'ايات', 'الايات', 'سوره', 'السوره', 'قوله', 'تعالي', 'نص'])
@@ -135,6 +138,8 @@ export type SearchBase = {
   hadith: string[]
   hadithEn: string[]
   hadithPhrase: string[]
+  /** Fix «hadith-lex»: absent in a list kept before it (src/queue.ts), read as none. */
+  hadithLex?: string[]
   topVectorScore: number
   topHadithScore: number
   topics: string[]
@@ -175,14 +180,16 @@ export async function searchBase(env: Env, q: string, lang: Lang, opts: Retrieve
   const hadithMatch = isAr ? match : lexMatch
   // Fix «phrase» (reply 0071 §2.2): Arabic questions only, in the passages and, with them on, the hadiths.
   const phraseMatch = opts.phrase && isAr ? phraseMatchOf(q) : null
-  const [vh, kwHadith, kwHadithEn, kwHadithPhrase] = withHadith
+  const hadithLexMatch = opts.hadithLex && withHadith ? lexMatch : null
+  const [vh, kwHadith, kwHadithEn, kwHadithPhrase, kwHadithLex] = withHadith
     ? await Promise.all([
         env.VECTORIZE_HADITH!.query(vec, { topK: cfg.vectorTopK }),
         hadithMatch ? fts(env, 'SELECT id, bm25(hadith_fts) AS r FROM hadith_fts WHERE hadith_fts MATCH ? ORDER BY r LIMIT ?', hadithMatch, cfg.ftsTopK) : none,
         isEn ? fts(env, 'SELECT id, bm25(hadith_en_fts) AS r FROM hadith_en_fts WHERE hadith_en_fts MATCH ? ORDER BY r LIMIT ?', match, cfg.ftsTopK) : none,
         phraseMatch ? fts(env, 'SELECT id, bm25(hadith_fts) AS r FROM hadith_fts WHERE hadith_fts MATCH ? ORDER BY r LIMIT ?', phraseMatch, cfg.ftsTopK) : none,
+        hadithLexMatch ? fts(env, 'SELECT id, bm25(hadith_fts) AS r FROM hadith_fts WHERE hadith_fts MATCH ? ORDER BY r LIMIT ?', hadithLexMatch, cfg.ftsTopK) : none,
       ])
-    : [null, { ids: [], read: 0 }, { ids: [], read: 0 }, { ids: [], read: 0 }]
+    : [null, { ids: [], read: 0 }, { ids: [], read: 0 }, { ids: [], read: 0 }, { ids: [], read: 0 }]
 
   const [v, kwAyah, kwTafsir, kwEn, kwLex, kwSeat, kwPhrase] = await Promise.all([
     env.VECTORIZE.query(vec, { topK: cfg.vectorTopK }),
@@ -236,10 +243,11 @@ export async function searchBase(env: Env, q: string, lang: Lang, opts: Retrieve
     hadith: kwHadith.ids,
     hadithEn: kwHadithEn.ids,
     hadithPhrase: kwHadithPhrase.ids,
+    ...(hadithLexMatch ? { hadithLex: kwHadithLex.ids } : {}),
     topVectorScore: v.matches[0]?.score ?? 0,
     topHadithScore: vh?.matches[0]?.score ?? 0,
     topics,
-    rowsRead: kwAyah.read + kwTafsir.read + kwEn.read + kwLex.read + kwSeat.read + kwHadith.read + kwHadithEn.read + kwPhrase.read + kwHadithPhrase.read,
+    rowsRead: kwAyah.read + kwTafsir.read + kwEn.read + kwLex.read + kwSeat.read + kwHadith.read + kwHadithEn.read + kwPhrase.read + kwHadithPhrase.read + kwHadithLex.read,
   }
 }
 
@@ -304,6 +312,7 @@ function fuse(b: SearchBase, ul: UnderstoodLists, opts: RetrieveOptions): Retrie
           hadith_en: b.hadithEn,
           ...(b.phrase ? { hadith_phrase: b.hadithPhrase } : {}),
           ...(u ? { hadith_u_terms: ul.hadithTerms, hadith_u_phrase: ul.hadithPhrase } : {}),
+          ...(b.hadithLex?.length ? { hadith_lex: b.hadithLex } : {}),
         },
         weights,
         cfg.rrfK,

@@ -1571,7 +1571,15 @@
   "tipTitle": "Fontes da explicação",
   "tipBody": "O mais adequado para a sua pergunta vem primeiro, com uma estrela. Toque em qualquer fonte para ler a sua explicação, ou em «Todos» para ver todas em ordem.",
   "tipOnce": "Você verá isto apenas uma vez",
-  "tipOk": "Entendi"
+  "tipOk": "Entendi",
+  "moreAsk": "Se quiser mais pormenores, pergunte aqui ou consulte:",
+  "moreBinbaz": "O site de Ibn Baz",
+  "moreOthaimeen": "O site de Ibn Uthaymin",
+  "moreCountry": "O órgão oficial de fatwas no seu país: {body}",
+  "bodyEG": "Dar al-Ifta do Egito",
+  "bodyJO": "Departamento Geral de Ifta da Jordânia",
+  "disputedEvidence": "As provas nesta questão",
+  "disputedViews": "O que os sábios dizem sobre esta questão"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
   "make": "Criar cartões",

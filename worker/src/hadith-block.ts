@@ -11,12 +11,19 @@ const PROMPT_CHARS = 700
 
 export type BlockCandidate = { id: string; text: string; textEn?: string | null; grade?: string }
 
-export function blockMessages(q: string, candidates: BlockCandidate[]): ChatMessage[] {
+/** Fix «same-matter» (src/fixes.ts; add-on 0072-add157 §4.4): a hadith in which the Prophet ﷺ commands, does or allows
+ *  the very act asked about answers a question on its ruling or its manner, even if its words are not the question's. */
+export const BLOCK_SAME_MATTER =
+  'A hadith answers a question about the ruling or the manner of an act when, in its own words, the Prophet ﷺ commands that very act, forbids it, allows it, does it or describes how it is done ("how does the sick person pray?", "what establishes the start of Ramadan?", "may the traveller shorten the prayer?"): choose it even if it does not repeat the question\'s words. A hadith about another act, or one that only shares a word, still does not answer.'
+
+/** prev: the question before this one, for a follow-up (fix «followup», src/followup.ts). sameMatter: fix «same-matter». */
+export function blockMessages(q: string, candidates: BlockCandidate[], prev?: string | null, sameMatter = false): ChatMessage[] {
   const system = [
     'You choose hadiths that answer a question directly. You are given the question and a numbered list of hadiths.',
     `Return JSON only: {"ids": [...]} with at most ${BLOCK_MAX} ids copied exactly from the list, the hadiths whose own words answer the question itself.`,
     'Return {"ids": []} when none answers it directly: a hadith on a nearby topic, or one that only mentions a word of the question, does not.',
     'Questions about the Quran, its stories, or a definition from the creed are answered by the Quran and the creed books; choose a hadith for them only when its words state the answer.',
+    ...(sameMatter ? [BLOCK_SAME_MATTER] : []),
     'Write nothing else: no explanation, no text of a hadith.',
   ].join('\n')
   const list = candidates
@@ -28,16 +35,23 @@ export function blockMessages(q: string, candidates: BlockCandidate[]): ChatMess
     .join('\n\n')
   return [
     { role: 'system', content: system },
-    { role: 'user', content: `Question: ${q}\n\nHadiths:\n${list}` },
+    { role: 'user', content: `${prev ? `Earlier question in the same conversation (context only): ${prev}\nQuestion (it may lean on the earlier one): ` : 'Question: '}${q}\n\nHadiths:\n${list}` },
   ]
 }
 
-/** The ids the model kept: only those offered, each once, at most two, in its order. Anything else: none. */
+/** The ids the model kept: only those offered, each once, at most two, in its order. Anything else: none. The model
+ *  sometimes writes an offered id without its «hadith:» (measured on v11, add-on 0072-add157 §4.4: {"ids":["65492"]}
+ *  for hadith:65492): read as that id when it is one offered, never as any other. */
 export function blockIds(raw: unknown, offered: string[]): string[] {
   const ids = (raw as { ids?: unknown } | null)?.ids
   if (!Array.isArray(ids)) return []
   const out: string[] = []
-  for (const x of ids) if (typeof x === 'string' && offered.includes(x) && !out.includes(x)) out.push(x)
+  for (const x of ids) {
+    const v = typeof x === 'number' && Number.isInteger(x) ? String(x) : x
+    if (typeof v !== 'string') continue
+    const id = offered.includes(v) ? v : /^\d{1,7}$/.test(v.trim()) && offered.includes(`hadith:${v.trim()}`) ? `hadith:${v.trim()}` : null
+    if (id && !out.includes(id)) out.push(id)
+  }
   return out.slice(0, BLOCK_MAX)
 }
 

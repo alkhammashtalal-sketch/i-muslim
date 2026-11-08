@@ -14,9 +14,19 @@
 //               review, add-on 0072-add155 §6: «كيف يصلي المريض؟» was answered with al-Baqarah 184, the sick person's
 //               fast; eval/sharia-155.v1.jsonl s155-02); and a report of one place's or one person's practice is not the
 //               answer for everyone on its own (s155-05). In the prompt only (src/prompt.ts); off until measured on v11.
+//   all-evidence: add-on 0072-add157 §4.1 «الجواب بكل الأدلة المعتبرة في المسألة بمراجعها، والخلاف صريحًا إن وُجد»: a
+//               disputed topic (config/disputed-topics.json, src/topics.ts) shows its fatwas verbatim with their scholars,
+//               numbers and pages, and its ayat and hadiths; a question the model finds disputed shows the passages it
+//               chose and the hadiths the block kept, not the passages sent alone. To an app that knows it (`v` 2) both
+//               come as an answer card that says «هذه المسألة فيها أكثر من قول عند أهل العلم», with nothing generated;
+//               to the apps before it, as the disputed referral they show. Never cached (rule 8).
+//   hadith-lex: add-on 0072-add157 §4.4: the lexicon's phrases alone as a list of their own in the hadiths' keyword
+//               table (src/retrieve.ts), so «كيف يصلي المريض؟» offers «صل قائما، فإن لم تستطع فقاعدا…» (eval s155-02).
+//   followup:   add-on 0072-add157 §4.3: a question asked in the same conversation, with the question before it and the
+//               ids its card showed (`prev`), read in its light (src/followup.ts). Without `prev`, nothing differs.
 import type { Env } from './index'
 
-export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'same-matter'] as const
+export const FIXES = ['level', 'phrase', 'understand', 'grade-tr', 'grade-near', 'evidence', 'hadith-answer', 'fatwa-ref', 'same-matter', 'all-evidence', 'followup', 'hadith-lex'] as const
 export type Fix = (typeof FIXES)[number]
 export type Fixes = ReadonlySet<Fix>
 
@@ -28,8 +38,9 @@ export function fixesOf(env: Env, override?: unknown): Fixes {
   return parse((env.ASK_FIXES ?? '').split(','))
 }
 
-/** The fixes that change only a referral, which is never cached (rule 8): not part of the key, so turning one on does
- *  not set every cached answer aside (add-on 0072-add69 §2: fatwa-ref on next without emptying «اسأل»'s cache). */
-const REFERRAL_ONLY: readonly Fix[] = ['fatwa-ref']
+/** The fixes that change only what is never cached (a referral, a disputed matter: rule 8), or nothing without a key of
+ *  their own (followup: the earlier question is part of the key itself, src/ask.ts): not part of the key, so turning one
+ *  on does not set every cached answer aside (add-on 0072-add69 §2: fatwa-ref on next without emptying «اسأل»'s cache). */
+const REFERRAL_ONLY: readonly Fix[] = ['fatwa-ref', 'all-evidence', 'followup']
 /** Part of the answers' cache key, so an answer made with a fix is never served without it, nor the other way round. */
 export const fixesKey = (f: Fixes) => [...f].filter((x) => !REFERRAL_ONLY.includes(x)).sort().join(',')

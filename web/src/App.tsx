@@ -5,7 +5,8 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import type { AnswerResponse, AskResponse, Quote } from '../../shared/api'
 import { ask, awaitAnswer, NetworkError, pendingAsks, USE_MOCK, type DemoKind } from './api/client'
 import { About } from './components/About'
-import { AbstainCard, AnswerCard, ErrorCard, ReferralCard } from './components/Cards'
+import { AbstainCard, AnswerCard, DisputedCard, ErrorCard, ReferralCard } from './components/Cards'
+import { prevTurnOf } from './api/followup'
 import { Composer, type Draft } from './components/Composer'
 import { IconChat, IconChevronBack, IconInfo, IconPen, IconShelf, IconSliders } from './components/Icons'
 import { Loading, type AskStage } from './components/Loading'
@@ -65,6 +66,7 @@ const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./v
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */
 type Turn = { id: number; q: string; demo?: DemoKind; status: 'loading' | 'done' | 'network' | 'offline'; stage?: AskStage; res?: AskResponse; off?: OfflineFound }
+
 type SheetName = 'settings' | 'install' | 'full' | 'report' | 'starter' | 'howfound' | null
 
 function useOnline() {
@@ -150,6 +152,11 @@ export default function App() {
   const i18n = useMemo(() => ({ lang, t, content, packGen }), [lang, t, content, packGen])
 
   const [turns, setTurns] = useState<Turn[]>([])
+  // The conversation as it stands, for a follow-up's earlier question (add-on 0072-add157 §4.3; prevTurnOf).
+  const turnsRef = useRef<Turn[]>([])
+  useEffect(() => {
+    turnsRef.current = turns
+  }, [turns])
   const [sheet, setSheet] = useState<SheetName>(null)
   // The welcome page (0048-add2): the first run, until «ابدأ»; and in the app on every launch on its home (Talal, 1
   // November 12:31, add-on 0072-add62 §1; v2/welcome/seen.ts); «صفحة الترحيب» in «عن التطبيق» shows it again. A
@@ -241,7 +248,10 @@ export default function App() {
           setTurns((ts) => ts.map((x) => (x.id === id ? { ...x, stage: 'review' } : x)))
           announceStage('review')
         }
-        const res = await ask({ q, lang, simple: settings.simple, ...(content !== lang ? { ml: content } : {}) }, demo, review)
+        // A question in the same conversation goes with the one before it and the texts its card showed (add-on
+        // 0072-add157 §4.3): the server reads it in their light when it leans on them; nothing else is sent.
+        const prev = prevTurnOf(turnsRef.current, id)
+        const res = await ask({ q, lang, simple: settings.simple, ...(content !== lang ? { ml: content } : {}), ...(prev ? { prev } : {}) }, demo, review)
         setTurns((ts) => ts.map((x) => (x.id === id ? { ...x, status: 'done', res } : x)))
         announceReply(res)
       } catch (e) {
@@ -383,6 +393,8 @@ export default function App() {
     const res = turn.res!
     switch (res.type) {
       case 'answer':
+        // A disputed matter with all its texts (add-on 0072-add157 §4.1): the fixed sentence, the texts, the fatwas.
+        if (res.disputed) return <DisputedCard res={res} />
         return (
           <AnswerCard
             res={res}

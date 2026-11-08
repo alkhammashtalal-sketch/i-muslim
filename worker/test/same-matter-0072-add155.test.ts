@@ -30,11 +30,14 @@ describe('fix «same-matter» (0072-add155 §6)', () => {
     expect(SAME_MATTER).toContain('states the ruling itself')
   })
 
-  it('stays off on next until measured (the deploy waits for Talal)', () => {
+  it('stays off on next until measured (the deploy waits for Talal); v11 carries it for the measurement (add157 §4.4)', () => {
     const text = fs.readFileSync(WRANGLER, 'utf8')
-    const fixes = [...text.matchAll(/"ASK_FIXES":\s*"([^"]*)"/g)].map((m) => m[1])
-    expect(fixes.length).toBeGreaterThan(0)
-    for (const f of fixes) expect(f.split(',')).not.toContain('same-matter')
+    const next = text.slice(text.indexOf('"next": {'), text.indexOf('"v11": {'))
+    const v11 = text.slice(text.indexOf('"v11": {'))
+    const fixesIn = (s: string) => [...s.matchAll(/"ASK_FIXES":\s*"([^"]*)"/g)].map((m) => m[1].split(','))
+    expect(fixesIn(next)).toHaveLength(1)
+    expect(fixesIn(next)[0]).not.toContain('same-matter')
+    expect(fixesIn(v11)[0]).toContain('same-matter')
   })
 
   it('the six cases are in the eval set, each with its expected behaviour and checks', () => {

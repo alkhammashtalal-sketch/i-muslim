@@ -199,6 +199,7 @@ export async function handleRetrieve(request: Request, env: Env): Promise<Respon
     ...(typeof body?.opts?.hadithMin === 'number' ? { hadithMin: body.opts.hadithMin } : {}),
     ...(typeof body?.opts?.minScore === 'number' ? { minScore: body.opts.minScore } : {}),
     ...(typeof body?.opts?.phrase === 'boolean' ? { phrase: body.opts.phrase } : {}),
+    ...(typeof body?.opts?.hadithLex === 'boolean' ? { hadithLex: body.opts.hadithLex } : {}),
   }
   const result = await retrieve(env, q, body?.lang ?? 'ar', body?.mode === 'baseline' ? 'baseline' : 'new', opts)
   const ids = result.ranked.slice(0, cfg.finalK).map((r) => r.id)
