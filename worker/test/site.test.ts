@@ -25,6 +25,15 @@ const SITE = path.join(ROOT, 'site')
 const PUBLIC = path.join(SITE, 'public')
 const read = (p: string) => fs.readFileSync(path.join(PUBLIC, p), 'utf8')
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
+/** The privacy policy's pages (add-on 0072-add158 §3.4): Arabic (the reference) and English, reviewed, and the other
+ *  eight of CLAUDE.md §4 as machine translation, each marked so at its top. */
+const POLICY = LANGS.map((l) => ({ lang: l, file: l === 'ar' ? 'privacy.html' : `${l}/privacy.html`, url: l === 'ar' ? '/privacy' : `/${l}/privacy` }))
+const MACHINE = POLICY.filter((p) => p.lang !== 'ar' && p.lang !== 'en')
+const RTL = new Set(['ar', 'ur', 'fa', 'ps', 'ku'])
+/** A page's language: its folder, or Arabic at the root. */
+const pageLang = (file: string) => (file.includes('/') ? file.split('/')[0] : 'ar')
+/** The app's name in a language, as the app itself writes it (web/src/i18n/<lang>.ts `appName`; English for the rest). */
+const appName = (lang: string) => (lang === 'en' ? 'Muslim' : fs.readFileSync(path.join(ROOT, `web/src/i18n/${lang}.ts`), 'utf8').match(/appName: '([^']+)'/)![1])
 /** The support and privacy address (reply 0038): an address, not the app's name in text, so it alone may hold «imuslim». */
 const MAIL = 'imuslim.support@gmail.com'
 
@@ -110,7 +119,7 @@ describe('site/wrangler.jsonc', () => {
 
 describe('the pages', () => {
   it('are the six pages, the two download pages and two not-found pages, at the URLs the static assets give them', () => {
-    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/index.html', 'en/privacy.html', 'en/support.html', 'get.html', 'index.html', 'privacy.html', 'support.html'])
+    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/index.html', 'en/privacy.html', 'en/support.html', 'get.html', 'index.html', 'privacy.html', 'support.html', ...MACHINE.map((p) => p.file)].sort())
     // The download pages, as site/src/get.js fetches them from env.ASSETS.
     expect(resolve('/get')).toEqual({ file: path.join(PUBLIC, 'get.html') })
     expect(resolve('/en/get')).toEqual({ file: path.join(PUBLIC, 'en/get.html') })
@@ -122,11 +131,12 @@ describe('the pages', () => {
 
   it.each(HTML)('%s: language, title, and nothing from another server or inline', (file) => {
     const html = read(file)
-    const lang = file.startsWith('en/') ? 'en' : 'ar'
-    expect(html).toMatch(new RegExp(`^<!doctype html>\\n<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}">`))
+    const lang = pageLang(file)
+    expect(html).toMatch(new RegExp(`^<!doctype html>\\n<html lang="${lang}" dir="${RTL.has(lang) ? 'rtl' : 'ltr'}">`))
     expect(html).toMatch(/<meta charset="utf-8">/)
     expect(html).toMatch(/<meta name="viewport" content="width=device-width, initial-scale=1/)
-    expect(html).toMatch(lang === 'ar' ? /<title>[^<]*مسلم<\/title>/ : /<title>[^<]*Muslim<\/title>/)
+    // The name «مسلم», Muslim, or the app's own name in the page's language (CLAUDE.md §8).
+    expect(html).toMatch(new RegExp(`<title>[^<]*${appName(lang)}</title>`))
     // Scripts: files of this site only, never inline; no inline styles or handlers (the CSP would block them anyway).
     for (const tag of html.match(/<script\b[^>]*>/g) ?? []) expect(tag).toMatch(/^<script src="\/assets\/[a-z-]+\.js" defer>$/)
     expect(html).not.toMatch(/<script\b(?![^>]*\ssrc=)[^>]*>/)
@@ -329,9 +339,10 @@ describe('the privacy policy', () => {
   const en = visibleText(read('en/privacy.html'))
 
   it('carries its date of last update', () => {
-    for (const f of ['privacy.html', 'en/privacy.html']) expect(read(f)).toMatch(/<time datetime="2026-10-25">/)
-    expect(ar).toContain('آخر تحديث: ٢٥ أكتوبر ٢٠٢٦')
-    expect(en).toContain('Last updated: 25 October 2026')
+    // The 1.2 text (add-on 0072-add158 §3.4), the same day in all ten pages.
+    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-11-08">/)
+    expect(ar).toContain('آخر تحديث: ٨ نوفمبر ٢٠٢٦')
+    expect(en).toContain('Last updated: 8 November 2026')
   })
 
   it('names, in both languages, what part ب of reply 0033 asks for', () => {
@@ -359,6 +370,75 @@ describe('the privacy policy', () => {
   })
 })
 
+describe('the privacy policy in the ten interface languages (add-on 0072-add158 §3.4)', () => {
+  const SECTIONS = ['p-short', 'p-device', 'p-server', 'p-limit', 'p-others', 'p-perm', 'p-delete', 'p-web', 'p-change']
+  const count = (html: string, re: RegExp) => (html.match(re) ?? []).length
+  const en = read('en/privacy.html')
+
+  it('one page per language at /<lang>/privacy (Arabic at /privacy), with the English page’s sections, items and facts', () => {
+    for (const p of POLICY) {
+      const html = read(p.file)
+      expect(resolve(p.url), p.url).toEqual({ file: path.join(PUBLIC, p.file) })
+      expect([...html.matchAll(/ id="(p-[a-z]+)"/g)].map((m) => m[1]), p.file).toEqual(SECTIONS)
+      // A translation that dropped or merged an item would change these counts.
+      for (const re of [/<li>/g, /<dt>/g, /<section /g, /href="mailto:/g]) expect(count(html, re), `${p.file} ${re}`).toBe(count(en, re))
+      // Every page names the others for search engines, and marks its own place in the footer.
+      for (const q of POLICY) expect(html, `${p.file} → ${q.lang}`).toContain(`<link rel="alternate" hreflang="${q.lang}" href="${SITE_ORIGIN}${q.url}">`)
+      expect(html, p.file).toContain(`href="${p.url}" aria-current="page"`)
+    }
+  })
+
+  it('the eight machine translations say so at the top and point to the Arabic page as the reference, and to the English', () => {
+    for (const p of MACHINE) {
+      const html = read(p.file)
+      const top = html.slice(html.indexOf('<h1>'), html.indexOf('<p class="lead">'))
+      expect(top, p.file).toMatch(new RegExp(`<p class="updated" lang="${p.lang}"><strong>[^<]+</strong>[^<]*<a href="/privacy" hreflang="ar">[^<]+</a>[^<]*<a href="/en/privacy" hreflang="en">`))
+      expect(html, p.file).toContain('<a class="lang" href="/privacy" lang="ar" hreflang="ar">العربية</a>')
+      expect(html, p.file).toContain('<a class="lang" href="/en/privacy" lang="en" hreflang="en">English</a>')
+    }
+    // The Arabic and English pages list the eight.
+    for (const f of ['privacy.html', 'en/privacy.html']) for (const p of MACHINE) expect(read(f), `${f} → ${p.url}`).toContain(`<a href="${p.url}"`)
+  })
+
+  it('says what 1.2 sends: the weather from the device to Open-Meteo at 0.1°, and Quran Foundation’s fonts and recitations', () => {
+    const weather = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/weather.ts'), 'utf8')
+    expect(weather).toContain("export const OPEN_METEO = 'https://api.open-meteo.com/v1/forecast'")
+    expect(weather).toContain('const round1 = (x: number) => Math.round(x * 10) / 10')
+    for (const p of POLICY) {
+      const html = read(p.file)
+      expect(html, p.file).toContain('href="https://open-meteo.com/en/terms"')
+      expect(visibleText(html), p.file).toMatch(/0[.,]1°|٠٫١°|۰٫۱°|০\.১°/)
+      expect(visibleText(html), p.file).toMatch(/90|٩٠|۹۰|৯০/)
+    }
+    // The hosts by name where the script allows Latin (the Arabic-script pages describe them without the host names).
+    for (const p of POLICY.filter((x) => x.lang !== 'ar' && x.lang !== 'ur')) for (const host of ['verses.quran.foundation', 'download.quranicaudio.com']) expect(visibleText(read(p.file)), `${p.file} ${host}`).toContain(host)
+  })
+
+  it('no page keeps the old claim that the location stays on the device, now that an approximate area leaves it for the weather', () => {
+    // The 25 October line, and the app's own short line in each language (web/src/i18n/<lang>.ts `privacyBody`), when
+    // they open a sentence or an item unqualified.
+    const OLD: Record<string, RegExp> = {
+      ar: /(^|[.،:]\s|<li>)\s*و?موقعك يبقى على جهازك/,
+      en: /(^|[.;:]\s|<li>)\s*your location stays on your device/i,
+      ur: /(^|[۔؛:]\s|<li>)\s*آپ کا مقام آپ کے آلے پر ہی رہتا ہے/,
+      id: /(^|[.;:]\s|<li>)\s*lokasi anda tetap di perangkat anda/i,
+      ms: /(^|[.;:]\s|<li>)\s*lokasi anda kekal (pada|dalam) peranti anda/i,
+      tr: /(^|[.;:]\s|<li>)\s*konumunuz cihazınızda kalır/i,
+      fr: /(^|[.;:]\s|<li>)\s*votre position reste sur votre appareil/i,
+      es: /(^|[.;:]\s|<li>)\s*tu ubicación se queda en tu dispositivo/i,
+      bn: /(^|[।;:]\s|<li>)\s*আপনার অবস্থান আপনার ডিভাইসেই থাকে/,
+      hi: /(^|[।;:]\s|<li>)\s*आपका स्थान आपके डिवाइस पर ही रहता है/,
+    }
+    for (const p of POLICY) {
+      const html = read(p.file)
+      expect(html, p.file).not.toMatch(OLD[p.lang])
+      // «In short»'s location item names the approximate area that leaves the device.
+      const short = html.slice(html.indexOf('id="p-short"'), html.indexOf('id="p-device"'))
+      expect(short, p.file).toMatch(/تقريبي|approximate|تخمینی|perkiraan|anggaran|yaklaşık|approximative|aproximada|আনুমানিক|अनुमानित/)
+    }
+  })
+})
+
 describe('what the policy says matches the server and the app', () => {
   const ar = visibleText(read('privacy.html'))
   const en = visibleText(read('en/privacy.html'))
@@ -378,7 +458,8 @@ describe('what the policy says matches the server and the app', () => {
   })
 
   it('the Arabic pages write no Latin letters but the link «English» (CLAUDE.md §8, as the app writes «كلاودفلير»)', () => {
-    for (const f of HTML.filter((x) => !x.startsWith('en/'))) {
+    // Urdu's page too: the same rule for the other Arabic-script language the site carries.
+    for (const f of HTML.filter((x) => pageLang(x) === 'ar' || pageLang(x) === 'ur')) {
       const text = visibleText(read(f)).replace(/&[a-z]+;/g, ' ')
       expect(text.replace('English', '').replaceAll(MAIL, ''), f).not.toMatch(/[A-Za-z]/)
     }
