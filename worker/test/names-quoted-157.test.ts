@@ -130,9 +130,13 @@ describe('names readings from the scholarsâ€™ quoted words (add-on 0072-add157 Â
     const on = await get(env(true), '/api/names/entry/18')
     expect(on.quoted).toEqual({ meaning: entries['18'].meaning, easy: entries['18'].easy, deep: entries['18'].deep })
     expect(on.readings).toEqual(quotedAsReadings(entries['18']))
-    const old = await get(env(true), '/api/names/entry/1')
-    expect(old.quoted).toBeUndefined()
-    expect(old.readings).toEqual(daily.entries[0].readings)
+    // A card the file has not reached yet keeps its own reading (while there is one).
+    const rest = daily.entries.find((e) => !entries[String(e.n)])
+    if (rest) {
+      const old = await get(env(true), `/api/names/entry/${rest.n}`)
+      expect(old.quoted).toBeUndefined()
+      expect(old.readings).toEqual(rest.readings)
+    }
     const off = await get(env(false), '/api/names/entry/18')
     expect(off.quoted).toBeUndefined()
     expect(off.readings).toBeUndefined()

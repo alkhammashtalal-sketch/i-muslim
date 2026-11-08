@@ -1,6 +1,6 @@
 {
  "_about": "The names cards' links, opened and checked by scripts/names/check-quote-links.mjs (add-on 0072-add157 §1.5): each (url, quote) the names data shows, the HTTP status and whether the page holds the quoted words. worker/test/names-links-157.test.ts refuses a quote without a passing row.",
- "checked": "2026-11-07",
+ "checked": "2026-11-08",
  "links": [
   {
    "url": "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6",
@@ -11,6 +11,18 @@
   {
    "url": "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6",
    "quote": "تعاطي الأسباب لا ينافي التوكل، بل هو من التوكل",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://hadeethenc.com/ar/browse/hadith/4949",
+   "quote": "الحث على الاستعانة بالله تعالى، والالتجاء إليه، والمسارعة إلى العمل الصالح.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://hadeethenc.com/ar/browse/hadith/4949",
+   "quote": "من ثقُل عليه شيء، فليقل: حسبنا الله ونعم الوكيل.",
    "status": 200,
    "found": true
   },
@@ -147,6 +159,36 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya61.html",
+   "quote": "إن ربي قريب مجيب كما قال تعالى: وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya1.html",
+   "quote": "هو الواحد الأحد، الذي لا نظير له ولا وزير، ولا نديد ولا شبيه ولا عديل",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya1.html",
+   "quote": "ولا يطلق هذا اللفظ على أحد في الإثبات إلا على الله عز وجل؛ لأنه الكامل في جميع صفاته وأفعاله",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
+   "quote": "قال عكرمة، عن ابن عباس: يعني الذي يصمد الخلائق إليه في حوائجهم ومسائلهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
+   "quote": "قال علي بن أبي طلحة، عن ابن عباس: هو السيد الذي قد كمل في سؤدده، والشريف الذي قد كمل في شرفه، والعظيم الذي قد كمل في عظمته",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya64.html",
    "quote": "وهو أرحم الراحمين أي: هو أرحم الراحمين بي، وسيرحم كبري وضعفي ووجدي بولدي، وأرجو من الله أن يرده علي، ويجمع شملي به",
    "status": 200,
@@ -155,6 +197,12 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya235.html",
    "quote": "وأرشدهم إلى إضمار الخير دون الشر، ثم لم يؤيسهم من رحمته، ولم يقنطهم من عائدته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya14.html",
+   "quote": "هذا أول واجب على المكلفين أن يعلموا أنه لا إله إلا الله، وحده لا شريك له",
    "status": 200,
    "found": true
   },
@@ -177,8 +225,44 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
+   "quote": "أي: ليوفيهم ثواب ما فعلوه ويضاعفه لهم بزيادات لم تخطر لهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
+   "quote": "إنه غفور أي: لذنوبهم، شكور للقليل من أعمالهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya53.html",
+   "quote": "هذه الآية الكريمة دعوة لجميع العصاة من الكفرة وغيرهم إلى التوبة والإنابة، وإخبار بأن الله يغفر الذنوب جميعا لمن تاب منها ورجع عنها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya53.html",
+   "quote": "ولا يصح حمل هذه الآية على غير توبة؛ لأن الشرك لا يغفر لمن لم يتب منه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya62.html",
+   "quote": "يخبر تعالى أنه خالق الأشياء كلها، وربها ومليكها والمتصرف فيها، وكل تحت تدبيره وقهره وكلاءته",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html",
    "quote": "فأولئك عسى الله أن يعفو عنهم أي: يتجاوز عنهم بترك الهجرة، وعسى من الله موجبة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+   "quote": "الجبار المتكبر أي: الذي لا تليق الجبرية إلا له، ولا التكبر إلا لعظمته",
    "status": 200,
    "found": true
   },
@@ -251,6 +335,54 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya57.html",
    "quote": "فإن ضرركم، إنما يعود عليكم، فالله لا تضره معصية العاصين. ولا تنفعه طاعة المطيعين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
+   "quote": "إن ربي قريب مجيب أي: قريب ممن دعاه دعاء مسألة، أو دعاء عبادة، يجيبه بإعطائه سؤله، وقبول عبادته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
+   "quote": "فاستغفروه مما صدر منكم، من الكفر، والشرك، والمعاصي، وأقلعوا عنها، ثم توبوا إليه أي: ارجعوا إليه بالتوبة النصوح، والإنابة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html",
+   "quote": "الذي له الأسماء الحسنى، والصفات الكاملة العليا، والأفعال المقدسة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html",
+   "quote": "فهو الأحد المنفرد بالكمال، الذي له الأسماء الحسنى، والصفات الكاملة العليا، والأفعال المقدسة، الذي لا نظير له ولا مثيل.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html",
+   "quote": "قل قولًا جازمًا به، معتقدًا له، عارفًا بمعناه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html",
+   "quote": "هو الله أحد أي: قد انحصرت فيه الأحدية، فهو الأحد المنفرد بالكمال، الذي له الأسماء الحسنى، والصفات الكاملة العليا، والأفعال المقدسة، الذي لا نظير له ولا مثيل.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
+   "quote": "الله الصمد أي: المقصود في جميع الحوائج. فأهل العالم العلوي والسفلي مفتقرون إليه غاية الافتقار، يسألونه حوائجهم، ويرغبون إليه في مهماتهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
+   "quote": "لأنه الكامل في أوصافه، العليم الذي قد كمل في علمه، الحليم الذي قد كمل في حلمه، الرحيم الذي كمل في رحمته الذي وسعت رحمته كل شيء",
    "status": 200,
    "found": true
   },
@@ -429,6 +561,18 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya14.html",
+   "quote": "إنني أنا الله لا إله إلا أنا أي: الله المستحق الألوهية المتصف بها، لأنه الكامل في أسمائه وصفاته، المنفرد بأفعاله",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya14.html",
+   "quote": "ثم خص الصلاة بالذكر وإن كانت داخلة في العبادة، لفضلها وشرفها، وتضمنها عبودية القلب واللسان والجوارح.",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
    "quote": "بأن الله هو الحق أي: الثابت، الذي لا يزال ولا يزول، الأول الذي ليس قبله شيء، الآخر الذي ليس بعده شيء، كامل الأسماء والصفات، صادق الوعد",
    "status": 200,
@@ -467,6 +611,60 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
    "quote": "الذي له الغنى التام من جميع الوجوه، فلا يحتاج إلى ما يحتاج إليه خلقه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya30.html",
+   "quote": "إنه غفور شكور غفر لهم السيئات، وقبل منهم القليل من الحسنات.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya34.html",
+   "quote": "شكور حيث قبل منا الحسنات وضاعفها، وأعطانا من فضله ما لم تبلغه أعمالنا ولا أمانينا",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
+   "quote": "إنه هو الغفور الرحيم أي: وصفه المغفرة والرحمة، وصفان لازمان ذاتيان، لا تنفك ذاته عنهما",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
+   "quote": "لا تقنطوا من رحمة الله أي: لا تيأسوا منها، فتلقوا بأيديكم إلى التهلكة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
+   "quote": "ولكن اعرفوا ربكم بأسمائه الدالة على كرمه وجوده، واعلموا أنه يغفر الذنوب جميعا",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
+   "quote": "ولم تزل آثارهما سارية في الوجود، مالئة للموجود",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya62.html",
+   "quote": "أن اللّه تعالى أخبر عن نفسه الكريمة أنه خالق لجميع العالم العلوي والسفلي، وأنه على كل شيء وكيل",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya62.html",
+   "quote": "فإخباره بأنه على كل شيء وكيل، يدل على إحاطة علمه بجميع الأشياء، وكمال قدرته على تدبيرها، وكمال تدبيره، وكمال حكمته التي يضع بها الأشياء مواضعها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya62.html",
+   "quote": "والوكالة التامة لا بد فيها من علم الوكيل، بما كان وكيلا عليه، وإحاطته بتفاصيله، ومن قدرة تامة على ما هو وكيل عليه",
    "status": 200,
    "found": true
   },
@@ -531,6 +729,18 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya19.html",
+   "quote": "الذي يوصل عباده -وخصوصا المؤمنين- إلى ما فيه الخير لهم من حيث لا يعلمون ولا يحتسبون.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya19.html",
+   "quote": "واللطف من أوصافه تعالى معناه: الذي يدرك الضمائر والسرائر، الذي يوصل عباده -وخصوصا المؤمنين- إلى ما فيه الخير لهم من حيث لا يعلمون ولا يحتسبون.",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya117.html",
    "quote": "وأنت على كل شيء شهيد علما وسمعا وبصرا، فعلمك قد أحاط بالمعلومات، وسمعك بالمسموعات، وبصرك بالمبصرات",
    "status": 200,
@@ -580,6 +790,12 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+   "quote": "الجبار الذي قهر جميع العباد، وأذعن له سائر الخلق، الذي يجبر الكسير، ويغني الفقير",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
    "quote": "العزيز الذي لا يغالب ولا يمانع، بل قد قهر كل شيء، وخضع له كل شيء",
    "status": 200,
    "found": true
@@ -587,6 +803,12 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
    "quote": "القدوس السلام أي: المقدس السالم من كل عيب وآفة ونقص، المعظم الممجد",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+   "quote": "المتكبر الذي له الكبرياء والعظمة، المتنزه عن جميع العيوب والظلم والجور.",
    "status": 200,
    "found": true
   },
@@ -664,6 +886,12 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+   "quote": "فيقول الداعي مثلا اللّهم اغفر لي وارحمني، إنك أنت الغفور الرحيم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
    "quote": "وارزقني يا رزاق، والطف بي يا لطيف ونحو ذلك",
    "status": 200,
    "found": true
@@ -717,6 +945,36 @@
    "found": true
   },
   {
+   "url": "https://shamela.ws/book/10090/100#p1",
+   "quote": "وكم استشرف العبد على مطلوب من مطالب الدنيا من ولاية ورياسة أو سبب من الأسباب المحبوبة فيصرفه الله عنها ويصرفها عنه رحمة به لئلا تضره في دينه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/100#p3",
+   "quote": "فالرحمة التي تصل العبد من حيث لا يشعر بها أو لا يشعر بأسبابها هي اللطف فإذا قال العبد: يالطيف الطف بي أو لي وأسألك لطفك فمعناه تولني ولاية خاصة بها تصلح أحوالي الظاهرة، والباطنة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/101#p1",
+   "quote": "فاعترف بهذه النعمة فقال: ﴿إِنَّ رَبِّي لَطِيفٌ لِمَا يَشَاءُ إِنَّهُ هُوَ الْعَلِيمُ الْحَكِيمُ﴾",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/101#p3",
+   "quote": "ومن لطفه بعباده أنه يقدر أرزاقهم بحسب علمه بمصلحتهم لا بحسب مراداتهم فقد يريدون شيئاً وغيره أصلح فيقدر لهم الأصلح وإن كرهوه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/105#p4",
+   "quote": "ومن لطف الله تعالى بعبده أن يجعل ما يبتليه به من المعاصي سبباً لرحمته فيفتح له عند وقوع ذلك باب التوبة والتضرع والابتهال إلى ربه",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://shamela.ws/book/10090/115#p3",
    "quote": "المقدم والمؤخر من أسمائه الحسنى المزدوجة المتقابلة التي لا يطلق واحد بمفرده على الله إلا مقروناً بالآخر فإن الكمال من اجتماعهما فهو تعالى المقدم لمن شاء والمؤخر لمن شاء بحكمته",
    "status": 200,
@@ -743,6 +1001,102 @@
   {
    "url": "https://shamela.ws/book/10090/115#p5",
    "quote": "ويكون شرعياً كما فضل الأنبياء على الخلق، وفضل بعضهم على بعض، وفضل بعض عباده على بعض، وقدمهم في العلم، والإيمان، والعمل، والأخلاق",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/122#p2",
+   "quote": "الوكيل: المتولي لتدبير خلقه بعلمه وكمال قدرته وشمول حكمته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/122#p2",
+   "quote": "الوكيل: المتولي لتدبير خلقه بعلمه وكمال قدرته وشمول حكمته والذي تولى أولياءه فيسرهم لليسرى وجنبهم العسرى وكفاهم الأمور. فمن أتخذه وكيلاً كفاه.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/122#p2",
+   "quote": "فمن أتخذه وكيلاً كفاه.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/122#p2",
+   "quote": "والذي تولى أولياءه فيسرهم لليسرى وجنبهم العسرى وكفاهم الأمور",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/122#p2",
+   "quote": "وكفاهم الأمور. فمن أتخذه وكيلاً كفاه.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/19#p2",
+   "quote": "الله: هو المألوه المعبود، ذو الألوهية، والعبودية على خلقه أجمعين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/19#p2",
+   "quote": "الله: هو المألوه المعبود، ذو الألوهية، والعبودية على خلقه أجمعين، لما اتصف به من صفات الألوهية التي هى صفات الكمال",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/19#p3",
+   "quote": "واسم الله هو الجامع لجميع الأسماء الحسنى، والصفات العلى",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/20#p1",
+   "quote": "فإذا تقرر عنده أنَّ الله وحده المألوه أوجب له أن يعلق بربه حبه وخوفه ورجاءه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/20#p1",
+   "quote": "فإذا تقرر عنده أنَّ الله وحده المألوه أوجب له أن يعلق بربه حبه وخوفه ورجاءه، وأناب إليه في كل أموره",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/20#p4",
+   "quote": "الله، فإنه الاسم الجامع لمعاني الألوهية كلها، وهي جميع أوصاف الكمال",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/23#p3",
+   "quote": "الواحد الأحد هو الذي توحّد بجميع الكمالات، وتفرّد بكل كمال، ومجد وجلال، وجمال، وحمد، وحكمة، ورحمة، وغيرها من صفات الكمال فليس له فيها مثيل ولا نظير",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/23#p3",
+   "quote": "بأن يعترفوا بكماله المطلق، وتفرده بالوحدانية، ويفردوه بأنواع العبادة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/23#p3",
+   "quote": "فهو الأحد في حياته، وقيوميته، وعلمه، وقدرته، وعظمته، وجلاله، وجماله، وحمده، وحكمته، ورحمته، وغيرها من صفاته، موصوف بغاية الكمال",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/23#p3",
+   "quote": "فيجب على العبيد توحيده، عقداً، وقولاً، وعملاً",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/23#p3",
+   "quote": "ولا مناسب بوجه من الوجوه",
    "status": 200,
    "found": true
   },
@@ -959,6 +1313,60 @@
   {
    "url": "https://shamela.ws/book/10090/37#p4",
    "quote": "والثاني: توبته على عبده بقبولها وإجابتها، ومحو الذنوب بها فإن التوبة النصوح تجب ما قبلها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/38#p6",
+   "quote": "الجبار بمعنى العلي الأعلى، وبمعنى القهار، وبمعنى",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p1",
+   "quote": "الرؤوف، الجبار للقلوب المنكسرة، وللضعيف العاجز، ولمن لاذ به، ولجأ إليه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p2",
+   "quote": "فقلوب المنكسرين لأجله جبرها دان قريب وإذا دعا الداعي فقال: اللهم أجبرني، فإنه يريد هذا الجبر الذي حقيقته اصلاح العبد ودفع جميع المكاره عنه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p2",
+   "quote": "فيجبر الكسير ويغني الفقير ويُيّسر على المعسر كل عسير",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p2",
+   "quote": "ويجبر المصاب بتوفيقه للثبات، والصبر، ويعيضه على مصابه أعظم الأجر إذا قام بواجبها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p2",
+   "quote": "ويجبر جبراً خاصاً قلوب الخاضعين لعظمته وجلاله، وقلوب المحبين بما يفيض عليها من أنواع كراماته، وأصناف المعارف والأحوال الإيمانية",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p3",
+   "quote": "والمعنى الثاني: أنه القهار لكل شيء، الذي دان له كل شيء، وخضع له كل شيء.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p4",
+   "quote": "والمعنى الثالث: أنه العلي على كل شيء",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/39#p4",
+   "quote": "وقد يراد به معنى رابع وهو المتكبر عن كل سوء، ونقص، وعن مماثلة أحد، وعن أن يكون له كفؤ أو ضد أو سمي أو شريك في خصائصه، وحقوقه",
    "status": 200,
    "found": true
   },
@@ -1654,7 +2062,25 @@
   },
   {
    "url": "https://shamela.ws/book/10090/80#p3",
+   "quote": "وقد يجزئ الله العبد على العمل بأنواع من الثواب العاجل قبل الآجل",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/80#p3",
+   "quote": "ولا يضيع أجر من أحسن عملا بل يضاعفه أضعافاً مضاعفة بغير عدٍ ولا حساب",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/80#p3",
    "quote": "وليس عليه حق واجب بمقتضى أعمال العباد وإنما هو الذي أوجب الحق على نفسه كرماً منه وجوداً",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/80#p3",
+   "quote": "ومن أسمائه تعالى الشاكر الشكور وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
    "status": 200,
    "found": true
   },
@@ -1677,8 +2103,26 @@
    "found": true
   },
   {
+   "url": "https://shamela.ws/book/10090/80#p3",
+   "quote": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/80#p4",
+   "quote": "فإذا قام عبده بأوامره، وامتثل طاعته أعانه على ذلك، وأثنى عليه، ومدحه، وجازاه في قلبه نوراً وإيماناً وسعة",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://shamela.ws/book/10090/80#p4",
    "quote": "فإذا قام عبده بأوامره، وامتثل طاعته أعانه على ذلك، وأثنى عليه، ومدحه، وجازاه في قلبه نوراً وإيماناً وسعة، وفي بدنه قوة ونشاطاً وفي جميع أحواله زيادة بركة ونماء، وفي أعماله زيادة توفيق.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/80#p5",
+   "quote": "ثم بعد ذلك يقدم على الثواب الآجل عند ربه كاملاً موفوراً، لم تنقصه هذه الأمور.",
    "status": 200,
    "found": true
   },
@@ -1703,6 +2147,42 @@
   {
    "url": "https://shamela.ws/book/10090/81#p3",
    "quote": "الشهيد أي: المطلع على جميع الأشياء سمع جميع الأصوات خفيها، وجليها وأبصر جميع الموجودات دقيقها، وجليلها صغيرها، وكبيرها، وأحاط علمه بكل شيء الذي شهد لعباده، وعلى عباده بما عملوه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/83#p3",
+   "quote": "الصمد: أي الرب الكامل والسيد، العظيم، الذي لم يبق صفة كمال إلا اتصف بها، ووصف بغايتها، وكمالها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/83#p3",
+   "quote": "بحيث لا تحيط الخلائق ببعض تلك الصفات بقلوبهم، ولا تعبر عنها ألسنتهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/83#p4",
+   "quote": "فهو الغني بذاته، وجميع الكائنات فقيرة إليه بذاتهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/83#p5",
+   "quote": "والصمد: هو الذي تقصده الخلائق كلها في جميع حاجاتها وأحوالها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/84#p2",
+   "quote": "فهو الصمد الذي تصمد إليه أي: تقصده جميع المخلوقات بالذل والحاجة والافتقار.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/84#p3",
+   "quote": "ويفزع إليه العالم بأسره، وهو الذي قد كمل بعلمه وحكمته وحلمه، وقدرته، وعظمته ورحمته وسائر أوصافه",
    "status": 200,
    "found": true
   },
@@ -1811,6 +2291,78 @@
   {
    "url": "https://shamela.ws/book/10090/90#p4",
    "quote": "وقد وعد بالمغفرة، والعفو لمن أتى بأسبابها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/91#p2",
+   "quote": "الغفور الذي لم يزل يغفر الذنوب ويتوب عل كل من يتوب",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/91#p4",
+   "quote": "وقد فتح الله الأسباب لنيل مغفرته بالتوبة، والاستغفار، والإيمان، والعمل الصالح، والإحسان إلى عباد الله، والعفو عنهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/91#p4",
+   "quote": "وقوة الطمع في فضل الله، وحسن الظن بالله، وغير ذلك مما جعله الله مقرباً لمغفرته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/95#p7",
+   "quote": "القريب أي: هو القريب من كل أحد، وقربه نوعان",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/95#p8",
+   "quote": "قرب عام من كل أحد بعلمه، وخبرته، ومراقبته، ومشاهدته، واحاطته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/95#p8",
+   "quote": "قرب عام من كل أحد بعلمه، وخبرته، ومراقبته، ومشاهدته، واحاطته وهو أقرب إلى الإنسان من حبل الوريد.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/95#p9",
+   "quote": "وقرب خاص من عابديه، وسائليه، ومجيبيه، وهو قرب يقتضي المحبة، والنصرة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/95#p9",
+   "quote": "وقرب خاص من عابديه، وسائليه، ومجيبيه، وهو قرب يقتضي المحبة، والنصرة، والتأييد في الحركات، والسكنات، والإجابة للداعين، والقبول، والإثابة.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/96#p1",
+   "quote": "ولهذا يقرن باسمه القريب اسمه المجيب",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/96#p1",
+   "quote": "وهذا القرب قربه لا تدرك له حقيقة، وإنما تعلم آثاره من لطف بعبده، وعنايته به وتوفيقه، وتسديده، ومن آثاره الإجابة للداعين والإثابة للعابدين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/99#p4",
+   "quote": "الذي لطف علمه حتى أدرك الخفايا، والخبايا، وما احتوت عليه الصدور، وما في الأراضي من خفايا البذور",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/99#p4",
+   "quote": "ومن أسمائه الحسنى اللطيف: الذي لطف علمه حتى أدرك الخفايا، والخبايا، وما احتوت عليه الصدور، وما في الأراضي من خفايا البذور ولطف بأوليائه، وأصفيائه، فيسرهم لليسرى وجنبهم العسرى",
    "status": 200,
    "found": true
   },

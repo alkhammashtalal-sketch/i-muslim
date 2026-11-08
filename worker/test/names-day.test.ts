@@ -16,7 +16,7 @@ import { EDITS as EDITS157 } from '../../scripts/names/add157-edits.mjs'
 import { quoteMatch } from '../src/hadith-grade'
 import type { Env } from '../src/index'
 import { normalizeArabic, tokenize } from '../src/lib/normalize'
-import { handleNamesDay, nameDayIndex, NAME_APPENDIX, NAME_ENTRIES, NAMES_EPOCH, validDay } from '../src/names-day'
+import { handleNamesDay, nameDayIndex, NAME_APPENDIX, NAME_ENTRIES, NAMES_EPOCH, quotedAsReadings, quotedOf, validDay } from '../src/names-day'
 import { parseRoute } from '../../web/src/quran/route'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -48,6 +48,13 @@ function pre157(e: (typeof data.entries)[number]) {
     else x[d.at as 'meaning' | 'easy'] = v
   }
   return x
+}
+
+/** What the server sends as `readings` for card k (index): the quoted readings made into the old field where the card
+ *  has them (add-on 0072-add157 §1.2), else its own. */
+const sentReadings = (k: number) => {
+  const q = quotedOf(NAME_ENTRIES[k].n)
+  return q ? quotedAsReadings(q) : NAME_ENTRIES[k].readings
 }
 
 afterEach(() => {
@@ -86,7 +93,7 @@ describe('GET /api/names/day', () => {
     const langs = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'xx']
     for (const p of ['/api/names/day?day=2026-10-22', ...langs.map((l) => `/api/names/day?day=2026-10-22&lang=${l}`)]) {
       const r = await get(on, p)
-      expect(r.body.readings, p).toEqual(NAME_ENTRIES[0].readings)
+      expect(r.body.readings, p).toEqual(sentReadings(0))
     }
     // The same answer whatever the language: nothing in it is translated.
     expect((await get(on, '/api/names/day?day=2026-10-23&lang=en')).body).toEqual((await get(on, '/api/names/day?day=2026-10-23&lang=ar')).body)
@@ -135,9 +142,9 @@ describe('the name’s page and «كل الأسماء» (add-on 0072-add1)', () 
     expect(off.body.entry).toEqual(entry)
     const on = await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/entry/2')
     // Card 2 has its readings from the scholars' quoted words (add-on 0072-add157 §1.2): `quoted`, and the old field
-    // made from them (worker/test/names-quoted-157.test.ts); a card without them sends its own (card 1 here).
+    // made from them (worker/test/names-quoted-157.test.ts); a card without them sends its own.
     expect(on.body.quoted).toBeTruthy()
-    expect((await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/entry/1')).body.readings).toEqual(NAME_ENTRIES[0].readings)
+    expect((await getJson(envWith({ NAMES_READINGS: 'on' }), '/api/names/entry/1')).body.readings).toEqual(sentReadings(0))
     expect(readings).toBeTruthy()
     // Round: the first's previous is the last, the last's next the first.
     expect((await getJson(envWith(), '/api/names/entry/1')).body.prev).toEqual({ n: 98, name: 'المحسن' })
