@@ -584,7 +584,7 @@
    "from": "machine"
   },
   "ios:AppShortcuts.strings#Travel prayer in ${applicationName}": {
-   "t": "Дуа в поездке в ${applicationName}",
+   "t": "Дуа в дорогу в ${applicationName}",
    "from": "machine"
   },
   "ios:AppShortcuts.strings#Sleep adhkar in ${applicationName}": {
@@ -2352,7 +2352,7 @@
    "from": "machine"
   },
   "ios:AppShortcuts.strings#Today's Name of Allah in ${applicationName}": {
-   "t": "Welcher Name Allahs ist heute in ${applicationName}",
+   "t": "Was ist der Name Allahs für heute in ${applicationName}",
    "from": "machine"
   },
   "ios:Countdown.strings#countdown.start.title": {
