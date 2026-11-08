@@ -2,7 +2,7 @@
 // 6 November: eval/reports/sharia155-2026-11-06.md). «كيف يصلي المريض؟» was answered with al-Baqarah 184 (the sick
 // person's fast), and «بماذا يثبت دخول شهر رمضان؟» with Kurayb's report alone (one land's sighting). The fix
 // «same-matter» (src/fixes.ts) adds one rule to the model's instructions; like every fix it is off until measured on
-// v11 (eval/run-basic.mjs, then this set); next names it since add-on 0072-add158 §1.3, after the full rerun.
+// v11 (eval/run-basic.mjs, then this set), so next's ASK_FIXES does not name it yet.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -30,17 +30,14 @@ describe('fix «same-matter» (0072-add155 §6)', () => {
     expect(SAME_MATTER).toContain('states the ruling itself')
   })
 
-  it('on in next after the full rerun on v11 lost no question (add-on 0072-add158 §1.3), with the fixes of add157 §4', () => {
+  it('stays off on next until measured (the deploy waits for Talal); v11 carries it for the measurement (add157 §4.4)', () => {
     const text = fs.readFileSync(WRANGLER, 'utf8')
     const next = text.slice(text.indexOf('"next": {'), text.indexOf('"v11": {'))
     const v11 = text.slice(text.indexOf('"v11": {'))
     const fixesIn = (s: string) => [...s.matchAll(/"ASK_FIXES":\s*"([^"]*)"/g)].map((m) => m[1].split(','))
     expect(fixesIn(next)).toHaveLength(1)
-    for (const f of ['same-matter', 'all-evidence', 'followup', 'hadith-lex', 'fatwa-ref']) expect(fixesIn(next)[0]).toContain(f)
-    // v11 measures what next serves: the same list
-    expect(fixesIn(v11)[0].slice().sort()).toEqual(fixesIn(next)[0].slice().sort())
-    // never the live config
-    expect(text.slice(0, text.indexOf('"env": {'))).not.toContain('ASK_FIXES')
+    expect(fixesIn(next)[0]).not.toContain('same-matter')
+    expect(fixesIn(v11)[0]).toContain('same-matter')
   })
 
   it('the six cases are in the eval set, each with its expected behaviour and checks', () => {
