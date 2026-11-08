@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test } from '@playwright/test'
 import { check } from './fit-check'
+import { frames } from './helpers/frames'
 import { known, setup } from './helpers/audit-screens'
 
 // The wudu and prayer lessons in every interface language (add-on 0072-add157 §7: «ما أبغى أحد يدخل الإسلام مو فاهم»):
@@ -70,6 +71,7 @@ for (const lang of LANGS)
           for (const [w, h] of SIZES) {
             await page.setViewportSize({ width: w, height: h })
             await page.waitForTimeout(250)
+            await frames(page)
             for (const x of await page.evaluate(check)) found.push(`${l.id} step ${n} ${w}×${h} ${font}: ${x}`)
           }
         }

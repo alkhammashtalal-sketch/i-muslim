@@ -206,7 +206,10 @@ export function digits(lang: string): string[] {
     return `${e.tagName.toLowerCase()}${cls ? '.' + cls : ''}`
   }
   const SYS: Record<string, RegExp> = { latin: /[0-9]/, arab: /[٠-٩]/, arabext: /[۰-۹]/, beng: /[০-৯]/, deva: /[०-९]/ }
-  const OWN: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', bn: 'beng' }
+  // The interface's own digits (web/src/i18n/digits.ts, shared/langs.ts `numbering`): Central Kurdish keeps the Arabic
+  // digits. Kurdish and Filipino write their `lang` attribute with their tag (ckb, fil: shared/langs.ts `tag`).
+  const OWN: Record<string, string> = { ar: 'arab', ur: 'arabext', fa: 'arabext', ps: 'arabext', ku: 'arab', bn: 'beng' }
+  const TAG: Record<string, string> = { ku: 'ckb', tl: 'fil' }
   const base = lang.split('-')[0]
   const own = OWN[base] ?? 'latin'
   const arabicScript = own === 'arab' || own === 'arabext'
@@ -221,7 +224,7 @@ export function digits(lang: string): string[] {
     if (el.closest('script, style, code, kbd, pre, .sr-only, svg, [aria-hidden="true"], input, textarea')) continue
     if (el.getBoundingClientRect().width < 1) continue
     const lang0 = (el.closest('[lang]')?.getAttribute('lang') ?? document.documentElement.lang).split('-')[0]
-    if (lang0 !== base) continue
+    if (lang0 !== base && lang0 !== TAG[base]) continue
     if (/https?:|www\.|@|\.(com|net|org|sa|ws)\b/.test(t)) continue
     // Inside an interface not written in the Arabic script, a run of Arabic letters is quoted Arabic.
     if (!arabicScript && /[\u0600-\u06FF]{2}/.test(t)) continue

@@ -148,6 +148,8 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  /* 44 wide too while the suras' names load and the link holds the sura's number alone («١١٢», 18 wide; visual-158) */
+  min-width: 44px;
   font-family: 'IBM Plex Sans Arabic', sans-serif;
   font-size: 0.875rem;
   font-weight: 600;
@@ -249,6 +251,15 @@
   white-space: nowrap;
   background: transparent;
   color: var(--muted);
+}
+/* 44 wide at least, and never narrower than its label: a short label («33») beside a long one («Babu iyaka») shrank to
+   42 wide at 375 (visual-158). A min-width would let a long label («Tanpa batas») shrink below its text, and max() with
+   min-content is beyond WebView 74; this strut keeps the button's own minimum (20 + its 24 of padding) and draws nothing. */
+.tool-seg button::before {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 0;
 }
 .tool-seg button[aria-selected='true'] {
   background: var(--seg-on);

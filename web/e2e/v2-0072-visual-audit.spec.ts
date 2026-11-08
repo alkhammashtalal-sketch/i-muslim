@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test } from '@playwright/test'
 import { check } from './fit-check'
+import { frames } from './helpers/frames'
 import { known, load, SCREENS, setup } from './helpers/audit-screens'
 
 // The visual and press audit before 1.2 (add-on 0072-add151 §2, Talal: «ما يكون فيه تشوه بصري، أو زر ما يشتغل»).
@@ -19,7 +20,7 @@ import { known, load, SCREENS, setup } from './helpers/audit-screens'
 // Findings go to AUDIT_OUT (a folder, default test-results/visual-audit) as JSON, one file per test. The test fails on any
 // finding not in KNOWN below (each one there is a decision for Talal, or a measured exception, with its reason).
 //   AUDIT_SCREENS=home,sura narrows the screens.
-//   AUDIT_LANGS=ar,en,ur AUDIT_PARTS=geometry,large,press BASE_URL=http://localhost:<port> \
+//   AUDIT_LANGS=ar,en,ur AUDIT_PARTS=geometry,large,press,dates BASE_URL=http://localhost:<port> \
 //     npx playwright test e2e/v2-0072-visual-audit.spec.ts --project=mobile --workers=2
 // About 25 minutes for the whole run on this Mac; each language and part is its own test, so --workers splits them.
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
@@ -27,7 +28,7 @@ test.use({ serviceWorkers: 'block' })
 test.describe.configure({ mode: 'parallel' })
 
 const LANGS = (process.env.AUDIT_LANGS ?? 'ar,en,ur').split(',')
-const PARTS = (process.env.AUDIT_PARTS ?? 'geometry,large,press').split(',')
+const PARTS = (process.env.AUDIT_PARTS ?? 'geometry,large,press,dates').split(',')
 const OUT = process.env.AUDIT_OUT ?? path.resolve('test-results/visual-audit')
 const SIZES: [number, number][] = [
   [320, 568],
@@ -57,6 +58,7 @@ for (const lang of LANGS) {
         for (const [w, h] of SIZES) {
           await page.setViewportSize({ width: w, height: h })
           await page.waitForTimeout(250)
+          await frames(page)
           const g = await page.evaluate((l) => (window as unknown as { __va_geometry: (l: string) => string[] }).__va_geometry(l), lang)
           const f = await page.evaluate(check)
           for (const x of [...g, ...f]) found.push(`${s.name} ${w}×${h}: ${x}`)
@@ -82,6 +84,7 @@ for (const lang of LANGS) {
         for (const [w, h] of [SIZES[0], SIZES[3]]) {
           await page.setViewportSize({ width: w, height: h })
           await page.waitForTimeout(250)
+          await frames(page)
           const g = await page.evaluate((l) => (window as unknown as { __va_geometry: (l: string) => string[] }).__va_geometry(l), lang)
           const f = await page.evaluate(check)
           for (const x of [...g, ...f]) found.push(`${s.name} ${w}×${h} lg: ${x}`)
@@ -91,6 +94,25 @@ for (const lang of LANGS) {
       save(`large-${lang}`, { found: all, failures })
       const open = all.filter((x) => !known(x))
       expect(open, open.slice(0, 60).join('\n')).toEqual([])
+    })
+
+  // The dates in the language's own words and digits (visual-158, add-on 0072-add158 §2.2): this Chrome, as Android's web
+  // view, has no Pashto, Hausa, Somali or Bosnian dates, and fell back to the phone's language (an Arabic month in a
+  // Hausa calendar, Pashto's numbers in Latin digits) or to the root locale's «2026 M11 9». web/src/i18n/digits.ts
+  // gives each such language its stand-in; the calendar's heading and weekdays are checked here.
+  if (PARTS.includes('dates'))
+    test(`dates: ${lang}, the calendar's heading and weekdays in the language's words and digits`, async ({ page }) => {
+      test.skip(test.info().project.name !== 'mobile', 'one project')
+      const failures: string[] = []
+      await setup(page, lang, 'md', failures)
+      await load(page, { name: 'calendar', url: '/today/calendar' }, lang)
+      const head = await page.locator('.dt-cal-head').innerText()
+      const days = await page.locator('.dt-cal-grid, .dt-cal').first().innerText().catch(() => '')
+      const text = `${head}\n${days.split('\n').slice(0, 7).join(' ')}`
+      const arabicScript = ['ar', 'ur', 'fa', 'ps', 'ku'].includes(lang)
+      expect(text, 'the root locale\'s stub month').not.toMatch(/\bM\d{1,2}\b/)
+      if (arabicScript) expect(text, 'Latin digits in an Arabic-script interface').not.toMatch(/[0-9]/)
+      else expect(text, 'Arabic letters in a date of a language not written in them').not.toMatch(/[\u0600-\u06FF]/)
     })
 
   if (PARTS.includes('press'))

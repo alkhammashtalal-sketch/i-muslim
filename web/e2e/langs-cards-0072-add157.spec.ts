@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { check } from './fit-check'
+import { frames } from './helpers/frames'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fromData, PLACEHOLDER_MEANINGS } from './names-stub'
@@ -47,6 +48,7 @@ async function fit(page: Page, what: string, font: string, found: string[]) {
   for (const [w, h] of SIZES) {
     await page.setViewportSize({ width: w, height: h })
     await page.waitForTimeout(300)
+    await frames(page)
     for (const x of await page.evaluate(check)) found.push(`${what} ${w}×${h} ${font}: ${x}`)
   }
 }

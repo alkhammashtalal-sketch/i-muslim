@@ -138,5 +138,15 @@
   "kind": "digits latin-in-bn bdi «",
   "has": "sources",
   "why": "«المصادر والشكر» in Bengali: a credit or a licence written in Latin (a proper name), isolated in its own run."
+ },
+ {
+  "kind": "digits latin-in-fa",
+  "has": "نسخهٔ ",
+  "why": "As above, in Persian (visual-158): a version number, an identifier, as «ورژن» in Urdu."
+ },
+ {
+  "kind": "digits latin-in-",
+  "has": "mp3qu",
+  "why": "The site's own name, mp3quran (its 3 is a letter of the name), in the reciters' note (visual-158)."
  }
 ]

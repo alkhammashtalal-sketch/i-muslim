@@ -22,7 +22,11 @@ const SCRIPT_TAG: Record<string, string> = { uz: 'uz-Cyrl', zh: 'zh-Hans', ku: '
 // a stub of Azerbaijani («M11», «Fri»); Safari and Node have all three. There the nearest locale that does write them
 // stands in, its digits still the language's own: Central Kurdish takes Iraqi Arabic (تشرين الثاني, as Sorani says
 // تشرینی دووەم), Yoruba and Azerbaijani English, as the app does for any interface it lacks (add-on 0072-add152 §3).
-const NEAREST: Record<string, string> = { ckb: 'ar-IQ', yo: 'en', az: 'en' }
+// Pashto, Hausa, Somali and Bosnian too (visual-158, add-on 0072-add158 §2.2): Chrome and its web view have none of
+// them (Bosnian a stub, «2026 M11 9»), and an Arabic phone wrote their dates in Arabic, Pashto's numbers in Latin
+// digits («4:45 ص»). Pashto takes Afghanistan's Dari (fa-AF), which writes the same Solar Hijri dates as CLDR's
+// Pashto on Safari and Node, in the same Eastern Arabic digits; Hausa, Somali and Bosnian English, as Yoruba.
+const NEAREST: Record<string, string> = { ckb: 'ar-IQ', yo: 'en', az: 'en', ps: 'fa-AF', ha: 'en', so: 'en', bs: 'en' }
 // CLDR has no Umm al-Qura month names for Central Kurdish (it writes «Jumada I» in Latin letters inside the Kurdish
 // date, Safari and Node alike): there its Hijri dates take Iraqi Arabic's (جمادى الأولى) on every engine.
 const HIJRI_NEAREST: Record<string, string> = { ckb: 'ar-IQ' }
