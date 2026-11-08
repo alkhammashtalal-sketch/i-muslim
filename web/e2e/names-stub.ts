@@ -58,6 +58,14 @@ export const PLACEHOLDER_SALAF = [
 ]
 export const PLACEHOLDER_HEART = '[نص تجريبي لشكل «أثره في قلبك»: فقرة بخطاب قريب إلى القارئ، كل معنى فيها يرجع إلى نص معروض فوقها.]'
 type Enriched = { meaning?: unknown[]; meaningHadith?: unknown; salaf?: unknown[]; heart?: string }
+// Add-on 0072-add157 §2: a name's matter of more than one view («الشافي»), as worker/src/names-day.ts sends it from
+// data/disputed-views.json (key «name:<الاسم>») while NAMES_ENRICHED is on.
+type Place = { key: string; topic?: { ar: string; en: string }; views: unknown[] }
+export const KHILAF = new Map(
+  (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/disputed-views.json'), 'utf8')) as { places: Place[] }).places
+    .filter((p) => p.key.startsWith('name:'))
+    .map((p) => [p.key.slice(5), { topic: p.topic, views: p.views }]),
+)
 /** The content branch's reviewed batch, when given (NAMES_ENRICHED_FILE). */
 export const ENRICHED: Record<string, Enriched> | null = process.env.NAMES_ENRICHED_FILE
   ? (JSON.parse(fs.readFileSync(process.env.NAMES_ENRICHED_FILE, 'utf8')) as { entries: Record<string, Enriched> }).entries
@@ -88,6 +96,8 @@ export async function namesRoute(page: Page, { readings = true, enriched = false
         for (const k of ['meaning', 'meaningHadith', 'salaf', 'heart'] as const) if (real[k]) r.body[k] = real[k]
         test.info().annotations.push({ type: 'enriched', description: `entry ${n}: the content branch's reviewed batch (NAMES_ENRICHED_FILE)` })
       } else Object.assign(r.body, { meaning: PLACEHOLDER_MEANINGS, salaf: PLACEHOLDER_SALAF })
+      const name = (r.body.entry as { name?: string } | undefined)?.name
+      if (name && KHILAF.has(name)) r.body.khilaf = KHILAF.get(name)
     }
     if (heart && r.status === 200 && n != null && !real) r.body.heart = PLACEHOLDER_HEART
     if (!readings) {

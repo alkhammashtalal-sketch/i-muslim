@@ -1,0 +1,50 @@
+// «الأقوال ومن قالها» in a lesson's «فيها أكثر من قول» box (add-on 0072-add157 §2; Talal: «ينكتب إيش هو الصواب: مستحب
+// أو كذا، وجنبه العالم أو المرجع مع روابطها الصحيحة الشغالة 100%»). Each view as its scholar said it: his own words for
+// the ruling (a slice of his quoted text), who said it (and who reports it, when a scholar reports another's view), the
+// fatwa or lesson and its link. Fixed order (Ibn Baz, Ibn Uthaymeen, then the views they report), no preference of
+// ours; the box's own fixed sentence and its referral stay as they are. The data: data/disputed-views.json, keyed by
+// the box's Arabic topic, each quote checked against its page by scripts/links/check-links.mjs.
+import data from '../../../data/disputed-views.json'
+
+const BY_KEY = new Map(data.places.map((p) => [p.key, p]))
+const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
+
+/** The views of the box whose Arabic topic is `topicAr`, or null. */
+export function viewsFor(topicAr) {
+  return BY_KEY.get(topicAr) ?? null
+}
+
+const WORDS = {
+  ar: {
+    head: 'الأقوال ومن قالها',
+    sep: ' — ',
+    via: (v) => `، ${v.via}`,
+    src: (v) => (v.site === 'binbaz.org.sa' ? `فتاوى ابن باز · الفتوى ${ar(v.number)} · ${ar(v.title)}` : `موقع ابن عثيمين · ${ar(v.series)} · ${ar(v.title)}`),
+    open: 'افتح الصفحة',
+  },
+  en: {
+    head: 'The views and who held them',
+    sep: ' — ',
+    via: (v) => `, ${v.via_en}`,
+    src: (v) => (v.site === 'binbaz.org.sa' ? `Ibn Baz’s fatwas · fatwa ${v.number} · ${v.title}` : `Ibn Uthaymeen’s site · ${v.series} · ${v.title}`),
+    open: 'Open the page',
+  },
+}
+
+/** The block, drawn with the lesson's own `h`. `shown`: the texts the box already shows (Ibn Baz's slices), so a view
+ *  whose quote is one of them gives its line and link without repeating the words. */
+export function viewsBlock(h, lang, place, shown = []) {
+  if (!place?.views?.length) return null
+  const w = WORDS[lang === 'ar' ? 'ar' : 'en']
+  const seen = new Set(shown.map((t) => String(t).trim()))
+  return h('div', { class: 'views', 'data-views': place.key },
+    h('p', { class: 'views-head', text: w.head }),
+    ...place.views.map((v) =>
+      h('div', { class: 'view', 'data-site': v.site, 'data-view': v.number ?? v.id },
+        h('p', { class: 'view-line' },
+          h('strong', { lang: 'ar', dir: 'rtl', text: v.ruling }),
+          w.sep,
+          h('span', { text: (lang === 'ar' ? v.by : v.by_en) + (v.via ? w.via(v) : '') })),
+        seen.has(v.quote.trim()) ? null : h('p', { class: 'ar view-quote', lang: 'ar', dir: 'rtl', text: `«${v.quote}»` }),
+        h('p', { class: 'src' }, h('span', { text: w.src(v) }), h('a', { href: v.url, target: '_blank', rel: 'noopener', text: w.open })))))
+}

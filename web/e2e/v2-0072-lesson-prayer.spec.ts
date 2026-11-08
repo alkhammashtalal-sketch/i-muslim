@@ -267,6 +267,11 @@ test('the close-ups: the feet, the seven places with their numbers, and the hand
   const box = page.locator('#lsn-prayer .khilaf').first()
   await expect(box.locator('.fixed')).toHaveText('هذه المسألة فيها أكثر من قول عند أهل العلم')
   await expect(box.locator('a.referral')).toHaveAttribute('href', 'https://www.alifta.gov.sa')
+  // add-on 0072-add157 §2: Ibn Baz (9609) and Ibn Uthaymeen beside him, each with his link; on the tawarruk Ibn
+  // Uthaymeen's words beside Ibn Baz's
+  await expect(box.locator('.views .view-line')).toHaveText(['عند الدعاء في التشهد الأخير — ابن باز', 'أن تحرك عند ذكر الدعاء فقط — ابن عثيمين'])
+  await expect(box.locator('.views .view').nth(1).locator('.src a')).toHaveAttribute('href', /^https:\/\/binothaimeen\.net\//)
+  await expect(page.locator('#lsn-prayer .bb-box .views .view')).toHaveCount(2)
   if (SHOTS) await shotWhole(page, path.join(SHOTS, 'prayer-13-tashahhud-ar.png'))
   // a four-rakah prayer's last sitting: the tawarruk, its feet close-up
   await go(page, 'dhuhr', step('dhuhr', 'ibrahimiyya'))

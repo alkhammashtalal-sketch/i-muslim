@@ -539,3 +539,55 @@
 .nc-sep-say {
   font-size: 0;
 }
+
+/* A matter of more than one view on the name (add-on 0072-add157 §2; NameKhilaf.tsx): the badge and the fixed sentence
+   of rule 11, the matter, each view in its scholar's words with who said it and the link, then the referral. */
+.nc-khilaf {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid var(--nc-gold);
+  border-radius: 18px;
+  background: var(--nc-leaf);
+}
+.nc-khilaf-badge {
+  display: inline-block;
+  margin: 0 0 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--nc-gold);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.nc-khilaf-topic {
+  margin: 0 0 4px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.nc-khilaf-fixed {
+  margin: 0 0 10px;
+  line-height: 1.8;
+}
+.nc-khilaf-head {
+  margin: 0 0 4px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.nc-view {
+  padding: 8px 0;
+}
+.nc-view + .nc-view {
+  border-top: 1px solid var(--nc-gold);
+}
+.nc-view-line {
+  margin: 0 0 4px;
+  line-height: 1.9;
+}
+.nc-view-quote {
+  margin: 0 0 4px;
+  font-family: var(--font-text);
+  line-height: 1.95;
+}
+.nc-khilaf-referral {
+  margin: 8px 0 0;
+  line-height: 1.8;
+}

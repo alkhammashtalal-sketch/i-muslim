@@ -75,6 +75,29 @@ test('§1 الشافي: Ibn Baz’s two sentences last in «معنى الاسم�
   }
 })
 
+test('add157 §2 الشافي: the ruling on seeking treatment, each view as its scholar said it with his link, no choice of ours, then the referral', async ({ page }) => {
+  const card = await namePage(page, 4)
+  const box = card.locator('[data-sec="meaning"] [data-part="khilaf"]')
+  await expect(box.locator('.nc-khilaf-badge')).toHaveText('فيها أكثر من قول')
+  await expect(box.locator('.nc-khilaf-topic')).toHaveText('حكم التداوي')
+  await expect(box.locator('.nc-khilaf-fixed')).toHaveText('هذه المسألة فيها أكثر من قول عند أهل العلم')
+  const views = box.locator('.nc-view')
+  await expect(views.locator('.nc-view-line')).toHaveText([
+    'الصواب في التداوي أنه مستحب ومشروع — ابن باز',
+    'أن ما عُلم نفعه أو غلب على الظن مع احتمال الهلاك بعدمه، فهو واجب — ابن عثيمين',
+    'مستوي الطرفين لا يستحب ولا يكره — بعض أهل العلم، كما حكاه ابن باز',
+    'تركه أفضل — آخرون من أهل العلم، كما حكاه ابن باز',
+  ])
+  await expect(views.nth(0).locator('a')).toHaveAttribute('href', IBN_BAZ)
+  await expect(views.nth(0).locator('.nc-src > span')).toHaveText('فتاوى ابن باز ✦ الفتوى ٨١٠٤ ✦ حكم التداوي من الأمراض')
+  await expect(views.nth(1).locator('a')).toHaveAttribute('href', /^https:\/\/binothaimeen\.net\/ar\/voice_library\/lessonDetails\/.+\/b68e6c55-7e7b-45b4-b2b2-c32f6e1f0884$/)
+  await expect(views.nth(1).locator('.nc-view-quote')).toContainText('وما تساوى فيه الأمران فتركه أفضل')
+  await expect(box.locator('a[href="https://www.alifta.gov.sa"]')).toHaveText('الرئاسة العامة للبحوث العلمية والإفتاء')
+  // another name carries no such box
+  const other = await namePage(page, 9)
+  await expect(other.locator('[data-part="khilaf"]')).toHaveCount(0)
+})
+
 test('§4.4–4.5 Arabic: no «·» beside an Arabic-Indic digit anywhere in the card; the star instead; the volume and page in Arabic-Indic digits', async ({ page }) => {
   for (const n of [9, 4, 15]) {
     const card = await namePage(page, n)

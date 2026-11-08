@@ -17,12 +17,14 @@
 // Add-on 0072-add11 §2–4, the enriched card: while NAMES_ENRICHED is "on" (env v11 alone), the day and the entry also
 // carry, for an entry that has them in data/names-enriched.json (reviewed batch by batch in relay/w1/0072-names-content/),
 // `meaning` («معنى الاسم عند العلماء»), with `meaningHadith` beside it for the three names a hadith explains (add-on
-// 0072-add16 §4), `salaf` («من أقوال السلف في الاسم») and `heart` («أثره في قلبك»). Present
+// 0072-add16 §4), `salaf` («من أقوال السلف في الاسم») and `heart` («أثره في قلبك»), and `khilaf`, a matter of more than
+// one view on the card with each view as its scholar said it (data/disputed-views.json, add-on 0072-add157 §2). Present
 // only: a section with no text is absent, never an empty list, and an entry not yet in a batch carries none of them.
 // They are Arabic for every interface language, like the readings; `heart` is what replaces an entry's reading, batch
 // by batch (add-on 0072-add12). The readings themselves still follow NAMES_READINGS alone.
 import data from '../../data/names-daily.json'
 import enriched from '../../data/names-enriched.json'
+import disputed from '../../data/disputed-views.json'
 import type { Env } from './index'
 import { json } from './reader'
 import { riyadhDay } from './lib/keys'
@@ -72,14 +74,24 @@ export type NameQuote = {
 /** A HadeethEnc hadith that explains the name (add-on 0072-add16 §4): its id, and its grade and takhrij as HadeethEnc
  *  gives them; the app reads the text by id from /api/adhkar/hadith, like the entry's own hadith. */
 export type NameHadith = { id: string; grade: string; attribution: string; url: string }
+/** A view on a matter with more than one view (add-on 0072-add157 §2; data/disputed-views.json): `ruling` is its
+ *  scholar's own words, a slice of `quote`; `by` said it, `via` reports it; the fatwa's number (binbaz.org.sa) or the
+ *  lesson's id and series (binothaimeen.net), its title and link. */
+export type NameView = { ruling: string; by: string; by_en: string; via?: string; via_en?: string; quote: string; site: string; number?: string; id?: string; title: string; series?: string; url: string }
+/** The matter on the name's card («الشافي»: the ruling on seeking treatment), its topic and its views in a fixed order. */
+export type NameKhilaf = { topic: { ar: string; en: string }; views: NameView[] }
 /** What an entry adds to the card while NAMES_ENRICHED is on; only the sections it has. */
-export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadith; salaf?: NameQuote[]; heart?: string }
+export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadith; salaf?: NameQuote[]; heart?: string; khilaf?: NameKhilaf }
 type StoredEnriched = NameEnriched & { name: string; batch: number }
 
 export const NAMES_EPOCH: string = data.epoch
 export const NAME_ENTRIES = data.entries as Stored[]
 export const NAME_APPENDIX = data.appendix as NameAppendix[]
 export const NAME_ENRICHED = enriched.entries as unknown as Record<string, StoredEnriched>
+/** The names' matters of more than one view, by name (data/disputed-views.json, key «name:<الاسم>»). */
+export const NAME_KHILAF: Map<string, NameKhilaf> = new Map(
+  (disputed.places as unknown as ({ key: string } & NameKhilaf)[]).filter((p) => p.key.startsWith('name:')).map((p) => [p.key.slice(5), { topic: p.topic, views: p.views }]),
+)
 
 /** The enriched texts of entry `n`, present sections only; {} for an entry no batch has reached. */
 export function enrichedOf(n: number): NameEnriched {
@@ -90,6 +102,7 @@ export function enrichedOf(n: number): NameEnriched {
     ...(e.meaningHadith ? { meaningHadith: e.meaningHadith } : {}),
     ...(e.salaf?.length ? { salaf: e.salaf } : {}),
     ...(e.heart ? { heart: e.heart } : {}),
+    ...(NAME_KHILAF.has(e.name) ? { khilaf: NAME_KHILAF.get(e.name)! } : {}),
   }
 }
 

@@ -83,6 +83,13 @@ test('a disputed matter: the fixed sentence, the texts and the referral, no choi
   await expect(box.locator('.fixed')).toHaveText('هذه المسألة فيها أكثر من قول عند أهل العلم')
   await expect(box.locator('a.referral')).toHaveAttribute('href', 'https://www.alifta.gov.sa')
   await expect(box.locator('a.referral')).toHaveText('الرئاسة العامة للبحوث العلمية والإفتاء')
+  // add-on 0072-add157 §2: the views as said, with who said them and the links; Ibn Baz's words already in the box are
+  // not repeated in his line
+  const views = box.locator('.views .view')
+  await expect(views.locator('.view-line')).toHaveText(['سنة — ابن باز', 'سنة وليست بواجبة — ابن عثيمين', 'وجوب التسمية مع الذكر — بعض أهل العلم، كما حكاه ابن باز'])
+  await expect(views.nth(0).locator('.view-quote')).toHaveCount(0)
+  await expect(views.nth(1).locator('.view-quote')).toHaveText('«فالصواب أن البسملة في الوضوء سنة وليست بواجبة»')
+  await expect(views.nth(0).locator('.src a')).toHaveAttribute('href', /^https:\/\/binbaz\.org\.sa\/fatwas\/13505\//)
   if (SHOTS) await shotWhole(page, path.join(SHOTS, 'wudu-03-tasmiya-ar.png'))
 })
 
@@ -171,7 +178,7 @@ test('the arms: the elbow close-up drawn, the sleeve rolled above the elbow, the
   expect(w.outside).toEqual([])
 })
 
-test('the ears: wiped, not washed; the ears’ water a matter of more than one view: the fixed sentence and the referral, no choice made', async ({ page }) => {
+test('the ears: wiped, not washed; the ears’ water a matter of more than one view: the fixed sentence, the views with their links, the referral, no choice made', async ({ page }) => {
   const w = await openLesson(page, 'wudu', { step: step('ears') })
   await expect(page.locator('#lsn-wudu .do-text')).toContainText('مسحًا لا غسلًا')
   const box = page.locator('#lsn-wudu .khilaf')
@@ -180,9 +187,16 @@ test('the ears: wiped, not washed; the ears’ water a matter of more than one v
   await expect(box.locator('.fixed')).toHaveText('هذه المسألة فيها أكثر من قول عند أهل العلم')
   await expect(box.locator('a.referral')).toHaveAttribute('href', 'https://www.alifta.gov.sa')
   await expect(box.locator('a.referral')).toHaveText('الرئاسة العامة للبحوث العلمية والإفتاء')
-  // no fatwa outside the named ones of CLAUDE.md §2: no quote and no link of Ibn Baz's 25815
-  await expect(box.locator('[data-ref^="binbaz:"]')).toHaveCount(0)
-  await expect(page.locator('#lsn-wudu a[href*="binbaz.org.sa/fatwas/25815"]')).toHaveCount(0)
+  // add-on 0072-add157 §2: each view in its scholar's words with who said it and the link — Ibn Baz 25815 (back by
+  // Talal's rule), Ibn Uthaymeen, and Ibn Umar's practice as Ibn Baz reports it; in a fixed order, no choice of ours
+  const views = box.locator('.views .view')
+  await expect(views).toHaveCount(3)
+  await expect(views.nth(0).locator('.view-line')).toContainText('السنة ألا يأخذ — ابن باز')
+  await expect(views.nth(0).locator('.view-quote')).toContainText('يأخذ لأذنيه ماءً جديدًا لا بأس')
+  await expect(views.nth(0).locator('a')).toHaveAttribute('href', /^https:\/\/binbaz\.org\.sa\/fatwas\/25815\//)
+  await expect(views.nth(1).locator('.view-line')).toContainText('ابن عثيمين')
+  await expect(views.nth(1).locator('a')).toHaveAttribute('href', /^https:\/\/binothaimeen\.net\/ar\/voice_library\/lessonDetails\/.+\/8cfad87d-5735-45ba-bef3-3087821a576f/)
+  await expect(views.nth(2).locator('.view-line')).toContainText('ابن عمر')
   await expect(page.locator('#lsn-wudu figure.lsn-photo')).toHaveCount(0)
   expect(pageErrors(w)).toEqual([])
 })
