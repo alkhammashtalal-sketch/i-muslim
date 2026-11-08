@@ -46,6 +46,11 @@ export function SkyCard({ card, close, source, allSources, onSources, onClose }:
                 ) : (
                   <bdi>{r.value}</bdi>
                 )}
+                {r.sub && (
+                  <span className="sky-card-sub">
+                    <bdi>{r.sub}</bdi>
+                  </span>
+                )}
                 <span className="sky-card-src">
                   {source}: <bdi>{r.source}</bdi>
                 </span>

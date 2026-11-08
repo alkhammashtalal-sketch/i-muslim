@@ -78,9 +78,10 @@ describe('a countdown to Ramadan, an Eid or Arafah: the sighting decides (0072-a
 
 describe('a saying whose chain is not established: «يُروى عن فلان، ولا يثبت» (0072-add155 §4.2)', () => {
   it('on the salaf card and in the names’ quotes; «قال» stays for a connected one', () => {
-    const yurwa = SALAF_CARDS.filter((c) => c.attribution === 'yurwa')
-    expect(yurwa.length).toBeGreaterThan(0)
-    for (const c of yurwa) expect(salafAttribution(c)).toBe(`يُروى عن ${c.sayer}، ولا يثبت`)
+    // add-on 0072-add157 §5.1: the six such salaf cards were replaced by sayings with established chains, so none is
+    // shown now (worker/test/salaf-0072.test.ts); the wording stays for any card the review marks so
+    expect(SALAF_CARDS.filter((c) => c.attribution === 'yurwa')).toHaveLength(0)
+    expect(salafAttribution({ ...SALAF_CARDS[0], attribution: 'yurwa', sayer: 'فلان' })).toBe('يُروى عن فلان، ولا يثبت')
     for (const c of SALAF_CARDS.filter((x) => x.attribution === 'qala')) expect(salafAttribution(c)).toBe(`قال ${c.sayer}`)
     expect(quoteAttribution({ attribution: 'yurwa', by: 'ابن عباس' })).toBe('يُروى عن ابن عباس، ولا يثبت')
     expect(quoteAttribution({ attribution: 'qala', by: 'الطبري' })).toBe('قال الطبري')

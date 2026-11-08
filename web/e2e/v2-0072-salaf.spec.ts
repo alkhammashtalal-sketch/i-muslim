@@ -4,8 +4,9 @@ import { expect, test, type Page } from '@playwright/test'
 import data from '../../data/salaf-daily.json' with { type: 'json' }
 
 // «من أقوال السلف» on the home page (reply 0072 item 11; add-on 0072-add4): one card a day by the Riyadh date, under
-// «يومك» after «اسم من أسماء الله», in the Arabic interface only. By a fixed clock: day 0 (1 January 2026) is a
-// «يُروى عن» card (1, عمر بن الخطاب), day 5 a «قال» card (8, طلق بن حبيب), day 21 the gloss (23), day 10 «المَلِك»
+// «يومك» after «اسم من أسماء الله», in the Arabic interface only. By a fixed clock: day 0 (1 January 2026) is card 32
+// (عوف بن مالك, add-on 0072-add157 §5.1: it replaced the «يُروى عن» card 1, with «ثبوت الإسناد»), day 5 a «قال» card (8,
+// طلق بن حبيب), day 3 card 35 (ابن عمر, with «التوضيح» to HadeethEnc 4704), day 21 the gloss (23), day 10 «المَلِك»
 // (13). The source line «الكتاب» لمؤلفه، ج…، ص… (add-on 0072-add7 §3.4). At 390 and 320, at 100% and 135% text: the card whole and nothing of it cut; the link a 44 px target opening
 // outside; the English interface without the card. The card needs no server: its words are data/salaf-daily.json's.
 //   npx vite preview --port 4193 && BASE_URL=http://127.0.0.1:4193 npx playwright test e2e/v2-0072-salaf.spec.ts --project=mobile
@@ -69,7 +70,7 @@ async function checkCard(page: Page, c: Card) {
   await expect(card.locator('.sl-sayer')).toHaveText(`${c.attribution === 'yurwa' ? 'يُروى عن' : 'قال'} ${c.sayer}`)
   // The book with its author, then the volume and page (add-on 0072-add7 §3.4), then the link.
   await expect(card.locator('.sl-source')).toHaveText(`«${c.book_title}» ${c.author_by}، ${c.vol_page.replace(' - ', '، ')}`)
-  const link = card.locator('a.sl-link')
+  const link = card.locator('.sl-ref').first().locator('a.sl-link')
   await expect(link).toHaveAttribute('href', c.url)
   await expect(link).toHaveAttribute('target', '_blank')
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
@@ -98,12 +99,50 @@ async function checkCard(page: Page, c: Card) {
 }
 
 for (const width of [390, 320]) {
-  test(`ar at ${width}: a «يُروى عن» day (1 January, card 1)`, async ({ page }) => {
+  test(`ar at ${width}: day 0 (1 January), card 32, which replaced a «يُروى عن» card, with the proof of its chain`, async ({ page }) => {
     await open(page, 'ar', width, 0)
-    await checkCard(page, cardOf(1))
-    await expect(page.getByTestId('salaf-day').locator('.sl-source')).toHaveText('«الزهد» للإمام أحمد بن حنبل، ص99')
+    const c = cardOf(32)
+    await checkCard(page, c)
+    await expect(page.getByTestId('salaf-day').locator('.sl-source')).toHaveText('«الزهد» للإمام أحمد بن حنبل، ص165')
+    await expect(page.getByTestId('salaf-day').locator('.sl-sayer')).toHaveText('قال عوف بن مالك')
+    // its proofs (Sahih Muslim, «تقريب التهذيب») are outside the fixed sources: in the data, not linked on the card until
+    // Talal decides (CLAUDE.md §2); the card reads «قال», the chain established
+    await expect(page.getByTestId('salaf-proof')).toHaveCount(0)
+    expect((c as { chain: { narrators: unknown[] } }).chain.narrators.length).toBe(5)
+    await expect(page.getByText('ولا يثبت')).toHaveCount(0)
     expect(await cutOf(page)).toEqual([])
-    if (width === 390) await shoot(page, 'yurwa-1-390-day.png')
+    if (width === 390) await shoot(page, 'card-32-390-day.png')
+  })
+
+  test(`ar at ${width}: day 3, card 35 (ابن عمر): «التوضيح» opens HadeethEnc 4704 in the app`, async ({ page }) => {
+    await open(page, 'ar', width, 3)
+    await checkCard(page, cardOf(35))
+    const proof = page.getByTestId('salaf-proof')
+    await expect(proof).toHaveText('ثبوت الإسناد')
+    await expect(proof).toHaveAttribute('href', 'https://hadeethenc.com/ar/browse/hadith/4704')
+    await expect(proof).toHaveAttribute('target', '_blank')
+    expect((await proof.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    const ex = page.getByTestId('salaf-explain')
+    await expect(ex).toHaveText('التوضيح')
+    await expect(ex).toHaveAttribute('href', '/hadith/4704')
+    expect(await cutOf(page)).toEqual([])
+    if (width === 390) await shoot(page, 'card-35-390-day.png')
+    await ex.click()
+    await expect(page).toHaveURL(/\/hadith\/4704(\?|$)/)
+  })
+
+  test(`ar at ${width}: day 20, card 25 (مطرف): «التوضيح» opens Ibn Rajab's words from the same page`, async ({ page }) => {
+    await open(page, 'ar', width, 20)
+    const c = cardOf(25) as Card & { explain: { text: string; url: string } }
+    await checkCard(page, c)
+    const box = page.getByTestId('salaf-explain-quote')
+    await expect(box.locator('.sl-explain-text')).toBeHidden()
+    await box.locator('summary').click()
+    await expect(box.locator('.sl-explain-text')).toContainText(`قال ابن رجب: «${c.explain.text}»`)
+    await expect(box.locator('a.sl-link')).toHaveAttribute('href', c.explain.url)
+    expect((await box.locator('summary').boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    expect(await cutOf(page)).toEqual([])
+    if (width === 390) await shoot(page, 'card-25-390-explain.png')
   })
 
   test(`ar at ${width}: a «قال» day (6 January, card 8)`, async ({ page }) => {
@@ -165,6 +204,6 @@ test('ar at 390 with the phone on dark: the same day look (the app is day only, 
   await shoot(page, 'qala-8-390-dark.png')
   await page.clock.setFixedTime(dayAt(0))
   await page.reload()
-  await checkCard(page, cardOf(1))
-  await shoot(page, 'yurwa-1-390-dark.png')
+  await checkCard(page, cardOf(32))
+  await shoot(page, 'card-32-390-dark.png')
 })

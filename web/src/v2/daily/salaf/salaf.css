@@ -97,3 +97,25 @@
   outline: 3px solid var(--azure);
   outline-offset: 1px;
 }
+/* add-on 0072-add157 §5: «التوضيح» quoted from the book (Ibn Rajab on the same page), closed until asked for: the
+ * card's approved look unchanged until then; the quote in the small line's ink. */
+.sl-explain {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.sl-explain > summary {
+  justify-content: center;
+  cursor: pointer;
+  list-style: none;
+}
+.sl-explain > summary::-webkit-details-marker {
+  display: none;
+}
+.sl-explain-text {
+  margin: 0 0 6px;
+  color: var(--text);
+  font-size: 0.875rem;
+  line-height: 1.9;
+}

@@ -9,7 +9,8 @@
 import { useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { IcShare } from '../../reading/icons'
-import { salafAttribution, salafDay, salafOfDay, salafParts, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
+import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafOfDay, salafParts, salafProofUrl, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
+import { navigate } from '../../../quran/route'
 import { SalafShareSheet } from './SalafShare'
 import { CardsSheet, MakeCardsButton } from '../../cards/CardsSheet'
 import { salafDeck } from '../../cards/decks'
@@ -18,6 +19,10 @@ import './salaf.css'
 const TITLE = 'من أقوال السلف'
 const SHAMELA = 'المكتبة الشاملة'
 const SHARE = 'شارك'
+/** add-on 0072-add157 §5: the proof of the chain (Sahih Muslim, a collection of authentic reports, the author's own
+ *  grading, or «تقريب التهذيب») and the explanation from our sources, under the source line, when the card has them. */
+const PROOF = 'ثبوت الإسناد'
+const EXPLAIN = 'التوضيح'
 
 /** The card itself, for the home page and for the widget's share link (SalafPage.tsx). */
 export function SalafCardView({ card, onShare, onCards }: { card: Card; onShare?: () => void; onCards?: () => void }) {
@@ -48,6 +53,7 @@ export function SalafCardView({ card, onShare, onCards }: { card: Card; onShare?
           {SHAMELA}
         </a>
       </p>
+      <SalafMore card={card} />
       {onShare && (
         <p className="sl-share">
           <button type="button" className="sl-share-btn" onClick={onShare} aria-haspopup="dialog" data-testid="salaf-share">
@@ -59,6 +65,40 @@ export function SalafCardView({ card, onShare, onCards }: { card: Card; onShare?
         </p>
       )}
     </section>
+  )
+}
+
+function SalafMore({ card }: { card: Card }) {
+  const proof = salafProofUrl(card)
+  const explain = salafExplainPath(card)
+  const quote = salafExplainQuote(card)
+  if (quote)
+    return (
+      <details className="sl-explain" data-testid="salaf-explain-quote">
+        <summary className="sl-link">{EXPLAIN}</summary>
+        <p className="sl-explain-text">
+          {`قال ${quote.by}: «${quote.text}»`}{' '}
+          <a className="sl-link" href={quote.url} target="_blank" rel="noopener noreferrer">
+            {SHAMELA}
+          </a>
+        </p>
+      </details>
+    )
+  if (!proof && !explain) return null
+  return (
+    <p className="sl-ref sl-more" data-testid="salaf-more">
+      {proof && (
+        <a className="sl-link" href={proof} target="_blank" rel="noopener noreferrer" data-testid="salaf-proof">
+          {PROOF}
+        </a>
+      )}
+      {proof && explain && <span aria-hidden="true"> · </span>}
+      {explain && (
+        <a className="sl-link" href={explain} onClick={(e) => (e.preventDefault(), navigate(explain))} data-testid="salaf-explain">
+          {EXPLAIN}
+        </a>
+      )}
+    </p>
   )
 }
 
