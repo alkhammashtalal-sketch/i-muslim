@@ -83,10 +83,10 @@ test('a name card: «٩٨ من ٩٩», and its readings from the scholars’ quo
   await expect(card).not.toContainText('شرح تعليمي أعدّه التطبيق، وليس نقلًا عن العلماء')
 })
 
-test('a card without quoted readings yet keeps its old reading (nothing switched off)', async ({ page }) => {
+test('every card now has them: card 1, «١ من ٩٩», its three parts, and no «شرح تعليمي أعدّه التطبيق»', async ({ page }) => {
   await page.goto('/today/name/1?lang=ar&theme=light')
   const card = page.getByTestId('name-day').first()
   await expect(card.getByTestId('name-line')).toContainText(`${ar(1)} من ${ar(99)}`)
-  await expect(card.getByTestId('name-quoted-meaning')).toHaveCount(0)
-  await expect(card).toContainText('شرح تعليمي أعدّه التطبيق، وليس نقلًا عن العلماء')
+  for (const part of ['meaning', 'easy', 'deep']) await expect(card.getByTestId(`name-quoted-${part}`)).toBeVisible()
+  await expect(card).not.toContainText('شرح تعليمي أعدّه التطبيق، وليس نقلًا عن العلماء')
 })
