@@ -7259,12 +7259,11 @@
   },
   "https://shamela.ws/book/8494/1265#p1": {
    "status": 200,
-   "ok": false,
+   "ok": true,
    "final": "https://shamela.ws/book/8494/1265",
    "quotes": {
-    "bd1b5396d16976bd": false
-   },
-   "error": "quote not on the page"
+    "416f5b58eed98be4": true
+   }
   },
   "https://shamela.ws/book/8494/1656#p1": {
    "status": 200,
