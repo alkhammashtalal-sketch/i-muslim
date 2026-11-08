@@ -2428,5 +2428,9 @@
   "failed": "Ba a iya yin hakan yanzu ba, kuma ba a canza komai ba.",
   "fileTitle": "Kwafin bayanan Muslim",
   "later": "Ba a iya loda bayananka a wannan karon ba, don haka ajiye kwafi da dawo da shi za su samu idan ka sake buɗe manhajar."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Ra'ayoyi da masu faɗinsu",
+  "open": "Buɗe shafin"
  }
 }

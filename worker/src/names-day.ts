@@ -87,7 +87,7 @@ export type NameHadith = { id: string; grade: string; attribution: string; url: 
  *  lesson's id and series (binothaimeen.net), its title and link. */
 export type NameView = { ruling: string; by: string; by_en: string; via?: string; via_en?: string; quote: string; site: string; number?: string; id?: string; title: string; series?: string; url: string }
 /** The matter on the name's card («الشافي»: the ruling on seeking treatment), its topic and its views in a fixed order. */
-export type NameKhilaf = { topic: { ar: string; en: string }; views: NameView[] }
+export type NameKhilaf = { topic: { ar: string; en: string } & Partial<Record<string, string>>; views: NameView[] }
 /** What an entry adds to the card while NAMES_ENRICHED is on; only the sections it has. */
 export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadith; salaf?: NameQuote[]; heart?: string; khilaf?: NameKhilaf }
 type StoredEnriched = NameEnriched & { name: string; batch: number }

@@ -2415,5 +2415,9 @@
   "failed": "To trenutno nije uspjelo i ništa nije promijenjeno.",
   "fileTitle": "Sigurnosna kopija podataka Muslim",
   "later": "Vaši podaci ovaj put nisu učitani; pravljenje i vraćanje kopije bit će dostupno kad ponovo otvorite aplikaciju."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Mišljenja i ko ih je zastupao",
+  "open": "Otvorite stranicu"
  }
 }

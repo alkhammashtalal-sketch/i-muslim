@@ -2395,5 +2395,9 @@
   "failed": "Bunu indi etmək mümkün olmadı və heç nə dəyişmədi.",
   "fileTitle": "Muslim məlumatlarının ehtiyat nüsxəsi",
   "later": "Bu dəfə məlumatlarınız yüklənmədi; ehtiyat nüsxə və bərpa tətbiqi yenidən açdığınızda mümkün olacaq."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Rəylər və onları deyənlər",
+  "open": "Səhifəni açın"
  }
 }

@@ -61,7 +61,7 @@ export type NameHadithRef = { id: string; grade: string; attribution: string; ur
  *  the lesson's series (binothaimeen.net), its title and link. Arabic in every interface, like the quotes. */
 export type NameView = { ruling: string; by: string; by_en: string; via?: string; via_en?: string; quote: string; site: string; number?: string; id?: string; title: string; series?: string; url: string }
 /** The card's matter of more than one view («الشافي»: the ruling on seeking treatment) and its views, in a fixed order. */
-export type NameKhilaf = { topic: { ar: string; en: string }; views: NameView[] }
+export type NameKhilaf = { topic: { ar: string; en: string } & Partial<Record<string, string>>; views: NameView[] }
 export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadithRef; salaf?: NameQuote[]; heart?: string; khilaf?: NameKhilaf }
 export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted } & NameEnriched
 /** Add-on 0072-add157 §1.2: a card's readings rewritten from the scholars' quoted words, when the server has them for

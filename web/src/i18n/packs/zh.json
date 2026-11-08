@@ -2348,5 +2348,9 @@
   "failed": "暂时无法完成，没有任何更改。",
   "fileTitle": "“穆斯林”数据备份",
   "later": "这次未能加载您的数据，下次打开应用时即可备份和恢复。"
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "各种主张及其持有者",
+  "open": "打开网页"
  }
 }

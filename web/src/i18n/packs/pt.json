@@ -2520,5 +2520,9 @@
   "failed": "Não foi possível fazer isso agora, e nada foi alterado.",
   "fileTitle": "Backup de dados do Muslim",
   "later": "Os seus dados não puderam ser carregados desta vez; o backup e a restauração estarão disponíveis quando você abrir o app de novo."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "As opiniões e quem as sustentou",
+  "open": "Abrir a página"
  }
 }

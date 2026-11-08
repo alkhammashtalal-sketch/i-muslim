@@ -2474,5 +2474,9 @@
   "failed": "Das ging gerade nicht, und nichts wurde geändert.",
   "fileTitle": "Muslim-Datensicherung",
   "later": "Ihre Daten konnten diesmal nicht geladen werden; Sichern und Wiederherstellen sind beim nächsten Öffnen der App verfügbar."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Die Ansichten und wer sie vertrat",
+  "open": "Die Seite öffnen"
  }
 }

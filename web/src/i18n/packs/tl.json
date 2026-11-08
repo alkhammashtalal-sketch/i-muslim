@@ -2459,5 +2459,9 @@
   "failed": "Hindi ito magawa ngayon, at walang binago.",
   "fileTitle": "Backup ng data ng Muslim",
   "later": "Hindi na-load ang iyong data sa pagkakataong ito, kaya magagamit ang pag-back up at pagbabalik kapag binuksan mong muli ang app."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Ang mga pananaw at ang mga nagsabi nito",
+  "open": "Buksan ang pahina"
  }
 }

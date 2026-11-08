@@ -2414,5 +2414,9 @@
   "failed": "Taas hadda lama samayn karin, waxna lama beddelin.",
   "fileTitle": "Nuqulka kaydka xogta Muslim",
   "later": "Xogtaada lama soo dejin karin markan, sidaas darteed kaydinta iyo soo celinta waxay diyaar noqon doonaan marka aad dib u furto barnaamijka."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Aragtiyada iyo cidda qabtay",
+  "open": "Fur bogga"
  }
 }

@@ -2419,5 +2419,9 @@
   "failed": "Hilo halikuweza kufanyika sasa hivi, na hakuna kilichobadilishwa.",
   "fileTitle": "Nakala ya data ya Muslim",
   "later": "Data yako haikuweza kupakiwa wakati huu, kwa hiyo kuhifadhi na kurejesha nakala kutapatikana utakapofungua programu tena."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Rai na waliozishika",
+  "open": "Fungua ukurasa"
  }
 }

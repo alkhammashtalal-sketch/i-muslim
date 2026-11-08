@@ -2440,5 +2440,9 @@
   "failed": "A ko le ṣe iyẹn nisinsinyi, a ko si yi nnkankan pada.",
   "fileTitle": "Afẹyinti data Muslim",
   "later": "A ko le gbe data rẹ wọle ni akoko yii; afẹyinti ati dida pada yoo wa nigba ti o ba tun ṣi ohun elo naa."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Awọn erongba ati awọn ti o sọ wọn",
+  "open": "Ṣi oju-iwe naa"
  }
 }

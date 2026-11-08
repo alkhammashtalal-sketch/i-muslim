@@ -2463,5 +2463,9 @@
   "failed": "Hiện không thể thực hiện, và không có gì thay đổi.",
   "fileTitle": "Bản sao lưu dữ liệu Muslim",
   "later": "Lần này không tải được dữ liệu của bạn; sao lưu và khôi phục sẽ có khi bạn mở lại ứng dụng."
+ },
+ "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
+  "head": "Các quan điểm và người chủ trương",
+  "open": "Mở trang"
  }
 }
