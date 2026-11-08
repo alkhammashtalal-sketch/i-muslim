@@ -378,6 +378,10 @@
   ],
   "az": [
    "Peyğəmbər(ə| üçün) (dua|namaz|ibadət)"
+  ],
+  "so": [
+   "\\bsalaad(ka|da|dii) (ee )?Nabiga",
+   "\\bsalawaad(ka|da) (ee )?Nabiga"
   ]
  },
  "dua": {
