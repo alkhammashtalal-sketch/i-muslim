@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">ഇന്നത്തെ അല്ലാഹുവിന്റെ നാമം</string>
-    <string name="widget_name_small_desc">സൂര്യമുദ്രയിൽ നാമവും, 96-ൽ അതിന്റെ നമ്പറും</string>
+    <string name="widget_name_small_desc">സൂര്യമുദ്രയിൽ നാമവും, 99-ൽ അതിന്റെ നമ്പറും</string>
     <string name="widget_name_medium_desc">സൂര്യമുദ്രയിൽ നാമം, അരികിൽ അതിന്റെ തെളിവ്</string>
     <string name="widget_name_large_desc">നാമവും തെളിവും പേജുകളും; «അടുത്തത്» ബട്ടൺ കൊണ്ട് മറിക്കാം</string>
     <string name="widget_salaf_name">സലഫിന്റെ വചനങ്ങൾ</string>

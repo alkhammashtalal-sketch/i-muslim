@@ -4,7 +4,7 @@
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
     <string name="widget_name_name">আজকের আল্লাহর নাম</string>
-    <string name="widget_name_small_desc">পদকে নাম, আর ৯৬-এর মধ্যে তার নম্বর</string>
+    <string name="widget_name_small_desc">পদকে নাম, আর ৯৯-এর মধ্যে তার নম্বর</string>
     <string name="widget_name_medium_desc">পদকে নাম, পাশে তার দলিল</string>
     <string name="widget_name_large_desc">নাম, তার দলিল ও পাতা, «পরবর্তী» দিয়ে উল্টান</string>
     <string name="widget_salaf_name">সালাফের বাণী</string>

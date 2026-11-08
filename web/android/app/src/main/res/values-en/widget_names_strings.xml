@@ -4,7 +4,7 @@
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
     <string name="widget_name_name">A Name of Allah for Today</string>
-    <string name="widget_name_small_desc">The name in the shamsa, and its number of 96</string>
+    <string name="widget_name_small_desc">The name in the shamsa, and its number of 99</string>
     <string name="widget_name_medium_desc">The name in the shamsa, with its evidence beside it</string>
     <string name="widget_name_large_desc">The name, its evidence and its pages, turned with «Next»</string>
     <string name="widget_salaf_name">Sayings of the Salaf</string>

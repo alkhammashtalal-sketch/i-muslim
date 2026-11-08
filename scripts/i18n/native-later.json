@@ -10,7 +10,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "نام در شمسه، و شمارهٔ آن از ۹۶",
+   "t": "نام در شمسه، و شمارهٔ آن از ۹۹",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -440,7 +440,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Имя в солнечном медальоне и его номер из 96",
+   "t": "Имя в солнечном медальоне и его номер из 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -870,7 +870,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "日轮纹饰中的尊名，及其在96个中的序号",
+   "t": "日轮纹饰中的尊名，及其在99个中的序号",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -1300,7 +1300,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Jina ndani ya pambo la jua, na nambari yake kati ya 96",
+   "t": "Jina ndani ya pambo la jua, na nambari yake kati ya 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -1730,7 +1730,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Sunan a cikin adon rana, da lambarsa cikin 96",
+   "t": "Sunan a cikin adon rana, da lambarsa cikin 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -2160,7 +2160,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Der Name im Sonnenmedaillon und seine Nummer von 96",
+   "t": "Der Name im Sonnenmedaillon und seine Nummer von 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -2590,7 +2590,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "نوم په شمسه کې، او له ۹۶ څخه یې شمېره",
+   "t": "نوم په شمسه کې، او له ۹۹ څخه یې شمېره",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -3020,7 +3020,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Исм қуёш нақшида ва унинг 96 тадан рақами",
+   "t": "Исм қуёш нақшида ва унинг 99 тадан рақами",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -3450,7 +3450,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Ime u sunčanom medaljonu i njegov broj od 96",
+   "t": "Ime u sunčanom medaljonu i njegov broj od 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -3880,7 +3880,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Magaca oo ku dhex jira qurxinta qorraxda, iyo lambarkiisa 96 ka mid ah",
+   "t": "Magaca oo ku dhex jira qurxinta qorraxda, iyo lambarkiisa 99 ka mid ah",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -4310,7 +4310,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "ስሙ በፀሐይ ጌጥ ውስጥ፣ ከ96ቱ ያለው ቁጥሩም",
+   "t": "ስሙ በፀሐይ ጌጥ ውስጥ፣ ከ99ቱ ያለው ቁጥሩም",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -4740,7 +4740,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Orukọ naa ninu ọṣọ oorun, pẹlu nọmba rẹ ninu 96",
+   "t": "Orukọ naa ninu ọṣọ oorun, pẹlu nọmba rẹ ninu 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -5170,7 +5170,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Ang pangalan sa medalyong araw, at ang bilang nito sa 96",
+   "t": "Ang pangalan sa medalyong araw, at ang bilang nito sa 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -5600,7 +5600,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "சூரியப் பதக்கத்தில் திருநாமமும், 96-இல் அதன் எண்ணும்",
+   "t": "சூரியப் பதக்கத்தில் திருநாமமும், 99-இல் அதன் எண்ணும்",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -6030,7 +6030,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "സൂര്യമുദ്രയിൽ നാമവും, 96-ൽ അതിന്റെ നമ്പറും",
+   "t": "സൂര്യമുദ്രയിൽ നാമവും, 99-ൽ അതിന്റെ നമ്പറും",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -6460,7 +6460,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "ناوەکە لە شەمسەدا، و ژمارەکەی لە ٩٦",
+   "t": "ناوەکە لە شەمسەدا، و ژمارەکەی لە ٩٩",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -6890,7 +6890,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "พระนามในลายตะวัน และลำดับจากทั้งหมด 96",
+   "t": "พระนามในลายตะวัน และลำดับจากทั้งหมด 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -7320,7 +7320,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Tên gọi trong họa tiết mặt trời, và số thứ tự trên 96",
+   "t": "Tên gọi trong họa tiết mặt trời, và số thứ tự trên 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -7750,7 +7750,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "シャムサ（太陽紋）の中の御名と、96のうちの番号",
+   "t": "シャムサ（太陽紋）の中の御名と、99のうちの番号",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -8180,7 +8180,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "O nome no medalhão solar e o seu número entre os 96",
+   "t": "O nome no medalhão solar e o seu número entre os 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -8610,7 +8610,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Il nome nel medaglione solare e il suo numero su 96",
+   "t": "Il nome nel medaglione solare e il suo numero su 99",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {
@@ -9040,7 +9040,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "Ad günəş medalyonunda, 96 ad arasındakı nömrəsi ilə",
+   "t": "Ad günəş medalyonunda, 99 ad arasındakı nömrəsi ilə",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {

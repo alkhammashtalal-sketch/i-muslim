@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">Name Allahs für heute</string>
-    <string name="widget_name_small_desc">Der Name im Sonnenmedaillon und seine Nummer von 96</string>
+    <string name="widget_name_small_desc">Der Name im Sonnenmedaillon und seine Nummer von 99</string>
     <string name="widget_name_medium_desc">Der Name im Sonnenmedaillon, daneben sein Beleg</string>
     <string name="widget_name_large_desc">Der Name, sein Beleg und seine Seiten, geblättert mit „Weiter“</string>
     <string name="widget_salaf_name">Aussprüche der Salaf</string>

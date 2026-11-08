@@ -4,7 +4,7 @@
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
     <string name="widget_name_name">Le nom d’Allah du jour</string>
-    <string name="widget_name_small_desc">Le nom dans le médaillon, et son numéro sur 96</string>
+    <string name="widget_name_small_desc">Le nom dans le médaillon, et son numéro sur 99</string>
     <string name="widget_name_medium_desc">Le nom dans le médaillon, sa preuve à côté</string>
     <string name="widget_name_large_desc">Le nom, sa preuve et ses pages, tournées avec «Suivant»</string>
     <string name="widget_salaf_name">Paroles des Salaf</string>

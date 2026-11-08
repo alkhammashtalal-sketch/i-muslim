@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">የዛሬው የአላህ ስም</string>
-    <string name="widget_name_small_desc">ስሙ በፀሐይ ጌጥ ውስጥ፣ ከ96ቱ ያለው ቁጥሩም</string>
+    <string name="widget_name_small_desc">ስሙ በፀሐይ ጌጥ ውስጥ፣ ከ99ቱ ያለው ቁጥሩም</string>
     <string name="widget_name_medium_desc">ስሙ በፀሐይ ጌጥ ውስጥ፣ ማስረጃውም ከጎኑ</string>
     <string name="widget_name_large_desc">ስሙ፣ ማስረጃው እና ገጾቹ፣ በ«ቀጣይ» ቁልፍ የሚገለጡ</string>
     <string name="widget_salaf_name">የሰለፎች ንግግሮች</string>

@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">இன்றைய அல்லாஹ்வின் திருநாமம்</string>
-    <string name="widget_name_small_desc">சூரியப் பதக்கத்தில் திருநாமமும், 96-இல் அதன் எண்ணும்</string>
+    <string name="widget_name_small_desc">சூரியப் பதக்கத்தில் திருநாமமும், 99-இல் அதன் எண்ணும்</string>
     <string name="widget_name_medium_desc">சூரியப் பதக்கத்தில் திருநாமம், அருகில் அதன் ஆதாரம்</string>
     <string name="widget_name_large_desc">திருநாமம், அதன் ஆதாரம், அதன் பக்கங்கள்; «அடுத்தது» பொத்தானால் புரட்டலாம்</string>
     <string name="widget_salaf_name">ஸலஃபுகளின் கூற்றுகள்</string>

@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">Allahovo ime za danas</string>
-    <string name="widget_name_small_desc">Ime u sunčanom medaljonu i njegov broj od 96</string>
+    <string name="widget_name_small_desc">Ime u sunčanom medaljonu i njegov broj od 99</string>
     <string name="widget_name_medium_desc">Ime u sunčanom medaljonu, a pored njega njegov dokaz</string>
     <string name="widget_name_large_desc">Ime, njegov dokaz i stranice, koje se listaju dugmetom „Sljedeća“</string>
     <string name="widget_salaf_name">Izreke selefa</string>

@@ -4,7 +4,7 @@
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
     <string name="widget_name_name">Günün Esmâsı</string>
-    <string name="widget_name_small_desc">Şemse içinde isim ve 96 içindeki sırası</string>
+    <string name="widget_name_small_desc">Şemse içinde isim ve 99 içindeki sırası</string>
     <string name="widget_name_medium_desc">Şemse içinde isim, yanında delili</string>
     <string name="widget_name_large_desc">İsim, delili ve sayfaları, «Sonraki» ile çevrilir</string>
     <string name="widget_salaf_name">Selef Sözleri</string>

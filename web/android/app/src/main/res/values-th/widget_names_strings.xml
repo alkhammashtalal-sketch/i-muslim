@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">พระนามของอัลลอฮ์ประจำวัน</string>
-    <string name="widget_name_small_desc">พระนามในลายตะวัน และลำดับจากทั้งหมด 96</string>
+    <string name="widget_name_small_desc">พระนามในลายตะวัน และลำดับจากทั้งหมด 99</string>
     <string name="widget_name_medium_desc">พระนามในลายตะวัน พร้อมหลักฐานอยู่ข้างๆ</string>
     <string name="widget_name_large_desc">พระนาม หลักฐาน และหน้าต่างๆ พลิกด้วยปุ่ม “ถัดไป”</string>
     <string name="widget_salaf_name">คำพูดของสะลัฟ</string>

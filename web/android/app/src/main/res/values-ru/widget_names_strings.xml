@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">Имя Аллаха на сегодня</string>
-    <string name="widget_name_small_desc">Имя в солнечном медальоне и его номер из 96</string>
+    <string name="widget_name_small_desc">Имя в солнечном медальоне и его номер из 99</string>
     <string name="widget_name_medium_desc">Имя в солнечном медальоне, рядом его довод</string>
     <string name="widget_name_large_desc">Имя, его довод и страницы, которые листаются кнопкой «Далее»</string>
     <string name="widget_salaf_name">Изречения праведных предшественников</string>

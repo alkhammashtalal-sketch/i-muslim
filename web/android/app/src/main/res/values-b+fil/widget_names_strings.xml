@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">Pangalan ni Allāh ngayong araw</string>
-    <string name="widget_name_small_desc">Ang pangalan sa medalyong araw, at ang bilang nito sa 96</string>
+    <string name="widget_name_small_desc">Ang pangalan sa medalyong araw, at ang bilang nito sa 99</string>
     <string name="widget_name_medium_desc">Ang pangalan sa medalyong araw, kasama ang patunay nito sa tabi</string>
     <string name="widget_name_large_desc">Ang pangalan, ang patunay nito at ang mga pahina nito, na inililipat gamit ang “Susunod”</string>
     <string name="widget_salaf_name">Mga sinabi ng mga Salaf</string>

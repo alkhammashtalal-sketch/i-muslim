@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">ناوی خوای ئەمڕۆ</string>
-    <string name="widget_name_small_desc">ناوەکە لە شەمسەدا، و ژمارەکەی لە ٩٦</string>
+    <string name="widget_name_small_desc">ناوەکە لە شەمسەدا، و ژمارەکەی لە ٩٩</string>
     <string name="widget_name_medium_desc">ناوەکە لە شەمسەدا، و بەڵگەکەی لە تەنیشتیەوە</string>
     <string name="widget_name_large_desc">ناوەکە و بەڵگەکەی و لاپەڕەکانی، کە بە دوگمەی «دواتر» هەڵدەدرێنەوە</string>
     <string name="widget_salaf_name">وتەکانی پێشینان</string>

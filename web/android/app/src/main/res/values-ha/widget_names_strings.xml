@@ -3,7 +3,7 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="widget_name_name">Sunan Allah na yau</string>
-    <string name="widget_name_small_desc">Sunan a cikin adon rana, da lambarsa cikin 96</string>
+    <string name="widget_name_small_desc">Sunan a cikin adon rana, da lambarsa cikin 99</string>
     <string name="widget_name_medium_desc">Sunan a cikin adon rana, da dalilinsa a gefensa</string>
     <string name="widget_name_large_desc">Sunan, dalilinsa da shafukansa, ana juya su da maɓallin «Na gaba»</string>
     <string name="widget_salaf_name">Maganganun Magabata</string>

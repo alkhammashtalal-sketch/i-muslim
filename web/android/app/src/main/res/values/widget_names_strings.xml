@@ -4,7 +4,7 @@
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
     <string name="widget_name_name">اسم الله لليوم</string>
-    <string name="widget_name_small_desc">الاسم في الشمسة، ورقمه من ٩٦</string>
+    <string name="widget_name_small_desc">الاسم في الشمسة، ورقمه من ٩٩</string>
     <string name="widget_name_medium_desc">الاسم في الشمسة وشاهده بجانبه</string>
     <string name="widget_name_large_desc">الاسم وشاهده وصفحاته، تتصفحها بزر «التالي»</string>
     <string name="widget_salaf_name">من أقوال السلف</string>
