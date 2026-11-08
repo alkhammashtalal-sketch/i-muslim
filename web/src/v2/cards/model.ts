@@ -131,6 +131,12 @@ const END = /[.!?؟۔।…]+[»"”’')\]）}﴾]*(?=\s|$)|\n+/g
 const CLAUSE = /[،؛]\s+(?=و|ف|ثم\s|أو\s|بل\s|لكن)/g
 /** The last resort before leaving a text out: any «،» «؛» or «:» with a space after it. */
 const PAUSE = /[،؛:]\s+/g
+/** In the app's words, the end of a quoted item: its reference's «)» or «]» before the next quotation (the last resort). */
+const ITEM = /[)\]](?=\s+[«\[(])/g
+/** The marks a hadith's matn is quoted with in HadeethEnc, made plain as the last resort (spansOf `speech`). */
+const LOOSE_MATN = /[«»"“”()]/g
+/** A pause in another script than Arabic: «,» or «;» before a space, or the CJK «，» «；» «：» «、» and «。» (the last resort). */
+const FOREIGN = /[,;](?=\s)|[，；：、。！？]/g
 /** In a hadith, after an ayah's reference «… } [الفتح: 24] حتى بلغ …»: where a clause of its narrative goes on. */
 const REF = /\]\s+/g
 
@@ -162,6 +168,11 @@ export function sentences(text: string): string[] {
   const inside = guarded(text)
   return splitAt(0, text.length, cutsOf(text, inside, END)).map(([a, b]) => text.slice(a, b)).filter((x, _i, all) => x.length > 0 || all.length === 1)
 }
+
+/** A by-line (a hadith's grade and takhrij) as the designs drawn from the art write it: one paragraph, its own line
+ *  breaks (HadeethEnc's, one a narration of a hadith of several) taken as spaces, every letter as it is (add-on
+ *  0072-add158 §2.3; ./draw.ts rowsIll). */
+export const byLine = (t: string) => t.replace(/[ \t]*\n\s*/g, ' ')
 
 /** One unit of a text in the layout: its span in the text. */
 type Span = [number, number]
@@ -198,8 +209,12 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   // A hadith with a speech in its narrative longer than a card (al-Hudaybiya, HadeethEnc 66342): as a last resort the
   // speech's own «…» is cut at its sentences, then its clauses, then its pauses, so no hadith is left off its cards
   // (add-on 0072-add112 §3); an ayah quoted in it ({…}, ﴿…﴾) is still never cut.
+  // `speech` (layoutSectionX asks it only when a card cannot hold the hadith otherwise, even drawn smaller): a matn quoted
+  // with HadeethEnc's other marks, "…", “…” or (…) (3012: «مرفوعاً: "ما بعث الله من نبي …"», 3064: «قال: (شُكِيَ …)»),
+  // cut inside them as inside «…»; without it such a hadith was left off the cards of «تذهيب» and «تشجير» (add-on
+  // 0072-add158 §2.3). An ayah quoted in it ({…}, ﴿…﴾) and a reference ([…]) are still never cut.
   if (hadith) {
-    const loose = guarded(t.replace(/[«»]/g, ' '))
+    const loose = guarded(t.replace(speech ? LOOSE_MATN : /[«»]/g, ' '))
     for (const re of [END, CLAUSE, PAUSE])
       spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, loose, re, a, b)))))
     // and an isnad so long that it and the matn's first clause fill more than a card (al-Hudaybiya in «تشجير»): its
@@ -208,11 +223,22 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   }
   // A hadith's translation that a card cannot hold even drawn smaller (layoutSectionX asks): its quoted speech ("…",
   // “…”, «…») cut at its sentences, then its clauses, then its pauses, as the hadith's own; an ayah quoted in it ({…},
-  // ﴿…﴾) still never.
-  if (speech && block.kind === 'quote' && block.speech) {
+  // ﴿…﴾) still never. And the app's own words (add-on 0072-add158 §2.3): the name's «أثره في قلبك», whose deep reading
+  // quotes al-Saʿdi at length in «…», was left off the cards of seven designs; its quotations cut so as the last resort,
+  // every card of it under its title and its note.
+  if (speech && ((block.kind === 'quote' && block.speech) || block.kind === 'explain')) {
     const loose = guarded(t.replace(/[«»"“”]/g, ' '))
-    for (const re of [END, CLAUSE, PAUSE])
+    // the app's words: first between its quoted items, after a quotation's reference «…» (السعدي، ص183) | «…»
+    for (const re of block.kind === 'explain' ? [END, ITEM, CLAUSE, PAUSE] : [END, CLAUSE, PAUSE])
       spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, cutsOf(t, loose, re, a, b))))
+  }
+  // The last resort for any text (layoutSectionX asks it only when no card holds the text otherwise, even drawn
+  // smaller): the pauses of other scripts, «, » «; » and the CJK «，» «；» «：» «、» with its full stop «。», which END and
+  // PAUSE do not know; never inside a quoting pair, as above. HadeethEnc's English explanation of 10108 has a sentence of
+  // 325 letters joined by commas alone, which left it off «تذهيب» (add-on 0072-add158 §2.3).
+  if (speech) {
+    const g = hadith ? guarded(t.replace(LOOSE_MATN, ' ')) : (block.kind === 'quote' && block.speech) || block.kind === 'explain' ? guarded(t.replace(/[«»"“”]/g, ' ')) : inside
+    spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, FOREIGN, a, b)))))
   }
   return spans.filter(([a, b]) => b > a)
 }
@@ -332,9 +358,10 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
     const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
     let units = cut(false)
     // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card);
-    // a hadith's translation is cut inside its quoted speech first (Block speech).
+    // a hadith's translation is cut inside its quoted speech first (Block speech), a hadith inside its matn's "…", and
+    // any text at the pauses of another script (spansOf `speech`, add-on 0072-add158 §2.3).
     if (fits && !held(units)) {
-      if (block.kind === 'quote' && block.speech) units = cut(true)
+      units = cut(true)
       if (!held(units)) fits = false
     }
     const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)

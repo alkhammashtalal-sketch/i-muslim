@@ -15,7 +15,7 @@
 // The two illuminated designs (add-on 0072-add104 §1, ./illuminated.ts) draw the approved r3: the crop of the museum's
 // frontispiece over the whole card, every text inside its gold cartouche in the work's dark ink, the ayah in the King
 // Fahd Complex's Hafs face, the source lines, the headings and «١ من ٢» in Katibeh.
-import { cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
+import { byLine, cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
 // The Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the reader's own copy (CLAUDE.md §8, add-on 0072-add62 §4): it draws
@@ -176,8 +176,9 @@ function widthOf(ctx: CanvasRenderingContext2D, t: string): number {
   return w
 }
 
-/** A waqf mark or an ayah's number, written apart in source (أ)'s text: kept on the line of the word before it. */
-const CLINGS = /^[\u06D6-\u06DD\u0660-\u0669]+$/
+/** A waqf mark, the sajda mark ۩ or an ayah's number, written apart in source (أ)'s text: kept on the line of the word
+ *  before it (add-on 0072-add158 §2.5: «۩ ١٥» of 13:15 opened a line of its own in «المخطوطة» and «الورق»). */
+const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
 
 /** Lines that fit `width`, breaking between words only; a line break in the text stays one. `cling`: a waqf mark or
  *  the ayah's number never starts a line (the illuminated designs' ayah). */
@@ -216,6 +217,13 @@ type RowKind = 'head' | 'note' | 'label' | 'context' | 'lines' | 'chip' | 'ref' 
  *  illuminated designs): how far the ink of its first line rises over its line box, and of its last line falls under it
  *  (the Hafs face's marks and the ornament of the ayah's number reach past a line of 1.5). */
 type Row = { kind: RowKind; lines: string[]; font: string; lh: number; dir: 'rtl' | 'ltr'; color: string; before: number; bar?: boolean; tag?: string; tagFont?: string; inkTop?: number; inkBot?: number }
+
+/** The distance between the middles of a block's lines: `lh`, or more where two of its lines, aligned as drawn, would
+ *  come nearer than `gap` of ink (add-on 0072-add158 §2.3); a height that keeps them apart is left as it is. */
+function clearLh(font: string, lines: string[], lh: number, align: Align, gap = LINE_GAP): number {
+  for (let i = 0; i + 1 < lines.length; i++) lh = Math.max(lh, inkSpacing(font, lines[i], lines[i + 1], align) + gap + 2)
+  return lh
+}
 
 /** The illuminated designs: whether the section's heading is written over a piece. Not over an ayah (r3: the ayah and its
  *  place alone), nor where the piece's own source, by-line or label already says it (a tafsir under «تفسير السعدي»). */
@@ -293,10 +301,13 @@ function inkProfile(font: string, text: string): InkProfile {
   return out
 }
 
+/** How a block's lines are aligned on the card: centred, from the right (right to left), from the left. */
+type Align = 'center' | 'right' | 'left'
+
 /** The least distance between the middles of two lines, one over the other, at which their ink just meets (each
  *  column against its neighbours 8 px either way: the measures' 3 px each side, and 2 more for where a letter's edge falls
  *  on the card's pixels), as they are aligned on the card. */
-export function inkSpacing(font: string, upper: string, lower: string, align: 'center' | 'right'): number {
+export function inkSpacing(font: string, upper: string, lower: string, align: Align): number {
   const key = `${align}|${font}|${upper}|${lower}`
   const got = spacings.get(key)
   if (got !== undefined) return got
@@ -305,11 +316,11 @@ export function inkSpacing(font: string, upper: string, lower: string, align: 'c
   spacings.set(key, need)
   return need
 }
-function inkSpacingOf(font: string, upper: string, lower: string, align: 'center' | 'right'): number {
+function inkSpacingOf(font: string, upper: string, lower: string, align: Align): number {
   const a = inkProfile(font, upper)
   const b = inkProfile(font, lower)
   // a column of the upper line in the lower's columns: both drawn a size (the same) into their canvases
-  const shift = align === 'center' ? (b.w - a.w) / 2 : b.w - a.w
+  const shift = align === 'center' ? (b.w - a.w) / 2 : align === 'right' ? b.w - a.w : 0
   let need = 0
   for (let i = 0; i < a.bot.length; i++) {
     if (a.bot[i] === -Infinity) continue
@@ -341,8 +352,9 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     // The lines of an Arabic-script text (Hafs: its marks stand high, a waqf mark written apart higher still; Amiri and
     // the short lines' faces: their tall letters and their marks): never closer than their ink, column by column, with LINE_GAP to spare (CLAUDE.md §8:
     // no two lines touch; add-on 0072-add107: 10 px at the least).
-    if (lines.length > 1 && dir === 'rtl')
-      for (let i = 0; i + 1 < lines.length; i++) lh = Math.max(lh, inkSpacing(font, lines[i], lines[i + 1], d.center ? 'center' : 'right') + LINE_GAP + 2)
+    // And the lines of another script as well (add-on 0072-add158 §2.3: an English source line of two lines in «ورق
+    // الذهب» was 9 px of ink apart), aligned as drawn; a height that keeps them apart already is as it was.
+    if (lines.length > 1) lh = clearLh(font, lines, lh, d.center ? 'center' : dir === 'rtl' ? 'right' : 'left')
     // The ink beyond the line boxes, so no two lines of different rows ever touch (CLAUDE.md §8): the space before a
     // row grows by what the row above lets fall and what this one lets rise, with 3 px between them at the least.
     ctx.textBaseline = 'middle'
@@ -396,7 +408,10 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     else if (b.big) add('lines', text, naskh(700, d.bigQuote * grow), d.bigQuote * grow * 1.65 * s, 'rtl', first, { balance: true })
     else add('lines', text, naskh(400, d.txt * grow), d.txt * grow * d.txtLh * s, 'rtl', first)
     const bdir = isArabic(b.lang) ? 'rtl' : b.dir
-    if (b.by) add('ref', b.by, deco(400, d.ref * 0.9, b.by), decoLh(d.ref * 0.9), bdir, d.refGap * s)
+    // The grade and the takhrij one paragraph in the frame, their own line breaks (HadeethEnc's, one line a narration
+    // of a hadith of several) taken as spaces, every letter as it is: at 27 px at the least their five lines of 10108
+    // were taller than the cartouche of «تذهيب», and the hadith was left off its cards (add-on 0072-add158 §2.3).
+    if (b.by) add('ref', byLine(b.by), deco(400, d.ref * 0.9, b.by), decoLh(d.ref * 0.9), bdir, d.refGap * s)
     add('source', b.source, deco(400, d.ref * 0.8, b.source), decoLh(d.ref * 0.8), bdir, b.by ? 2 * s : d.refGap * s)
     return rows
   }
@@ -425,6 +440,10 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // The row after the ayah: clear of the Hafs marks it lets fall, LINE_GAP to spare (CLAUDE.md §8, add-on 0072-add114).
     const after = prev?.inkBot ? Math.max(before, prev.inkBot + LINE_GAP + 2) : before
     if (!cling) {
+      // A text's lines (a vocalized hadith, a saying, a tafsir): never closer than CLASSIC_GAP of ink (CLAUDE.md §8: no
+      // two lines touch; add-on 0072-add158 §2.3: the harakat of HadeethEnc 10108 met the line above in «الورق» and
+      // «الهندسة»). A line height that keeps them apart already is as it was.
+      if (kind !== 'chip') lh = clearLh(font, lines, lh, d.center ? 'center' : dir === 'rtl' ? 'right' : 'left', CLASSIC_GAP)
       rows.push({ kind, lines, font, lh, dir, color, before: after, ...extra })
       return
     }
@@ -496,6 +515,11 @@ const rowsHeight = (rows: Row[]) => rows.reduce((h, r) => h + r.before + r.lines
 const inkOver = (rows: Row[][]) => [rows[0]?.[0]?.inkTop ?? 0, rows.at(-1)?.at(-1)?.inkBot ?? 0] as const
 /** The least space between the ink of two lines in the designs drawn from the art (add-on 0072-add107: 10 px). */
 export const LINE_GAP = 10
+/** The three first designs' text: 4 px of ink at the least between two lines (add-on 0072-add158 §2.3). Their lines were
+ *  set by the face's line height alone; 10 px, as the art designs', made a long vocalized hadith take a fifth more cards
+ *  in «المخطوطة» (HadeethEnc 3073: 16 to 20, past one post, under the day's max_chars); at 4 px the lines never touch and
+ *  no hadith of 2,500 letters up to max_chars passes one post there (measured). The ayah keeps LINE_GAP (add-on 0072-add114). */
+const CLASSIC_GAP = 4
 /** The space between two pieces on a card: the design's gap, and the ink the one lets fall and the next lets rise. */
 const pieceGap = (d: Spec, s: number, prev: Row[], next: Row[]) => d.gap * s + (prev.at(-1)?.inkBot ?? 0) + (next[0]?.inkTop ?? 0)
 const headHeight = (d: Spec) => (d.headInFlow ? d.label * 1.4 + 34 : 0)
@@ -616,8 +640,16 @@ function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d:
         const n = (r: Row[]) => r.find((x) => x.kind === 'lines')?.lines.length ?? 0
         const at = (px: number) => [rowsOf(ctx, deck, pieces[0], d, 1, heading, tone, true, px / base)]
         // and, on the leaf, a place in the frame clear of its dark specks (the grown text leaves the block no room to move)
+        // and every line's ink inside the frame across: a letter's or the number's ink reaches past its advance, more as
+        // the text grows (the short ayah 20:33 grown in «تذهيب» passed the cartouche by 5.9 px, add-on 0072-add158 §2.5)
+        const across = (rs: Row[][]) => {
+          const boxes: Box[] = []
+          for (const r of rs) drawRowsIll(ctx, r, d.box.top, d, boxes)
+          // 2 px inside: the measured box and the drawn ink's edge pixels differ by a little (20:33 in «ورق الذهب»: 0.5 px)
+          return boxes.every((b) => b.x0 >= d.ill!.body.x0 + 2 && b.x1 <= d.ill!.body.x1 - 2)
+        }
         const ok = (rs: Row[][]) =>
-          (!isAyah || n(rows[0]) > 1 || n(rs[0]) === 1) && height(rs, 1) <= room && (!d.ill!.specks.length || clearOfSpecks(ctx, d, rs, 1, room, height(rs, 1)) !== null)
+          (!isAyah || n(rows[0]) > 1 || n(rs[0]) === 1) && height(rs, 1) <= room && across(rs) && (!d.ill!.specks.length || clearOfSpecks(ctx, d, rs, 1, room, height(rs, 1)) !== null)
         let best: Row[][] | null = null
         let px = cap
         // a text that fills its card already (a long one's every card) is not searched: half a pixel more does not fit
@@ -680,17 +712,21 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages'>, p: 
 /** Every ayah line of a set (its font and its text), card by card: for the marks check over the Mushaf (add-on
  *  0072-add114). `drawn`: at the size each card is drawn at (an ayah alone grown); else at the base size, the same face
  *  and the same words, found many times faster. */
-export function ayahLinesOf(deck: Deck, shape: Shape, style: Style = 'manuscript', drawn = true): { font: string; lines: string[] }[] {
+export function ayahLinesOf(deck: Deck, shape: Shape, style: Style = 'manuscript', drawn = true): AyahLines[] {
   const d = spec(style, shape)
   const ctx = measureCtx()
   const pages = layoutFor(deck, shape, deck.sections, style)
+  const align = d.center ? 'center' : 'right'
   return pages.flatMap((p) => {
     if (p.kind !== 'body') return []
     const tone = toneOf(deck, p.section.tone)
     const rows = drawn ? sectionFit({ deck, shape, style, pages }, p).rows : p.pieces.map((x, k) => rowsOf(ctx, deck, x, d, 1, p.section.heading, tone, k === 0))
-    return rows.flatMap((rs, k) => (p.pieces[k].block.kind === 'ayah' ? rs.filter((r) => r.kind === 'lines').map((r) => ({ font: r.font, lines: r.lines })) : []))
+    return rows.flatMap((rs, k) => (p.pieces[k].block.kind === 'ayah' ? rs.filter((r) => r.kind === 'lines').map((r) => ({ font: r.font, lines: r.lines, lh: r.lh, align, x0: d.box.x0, x1: d.box.x1 }) as AyahLines) : []))
   })
 }
+/** An ayah's lines on a card: their face, their text, the distance between their middles, how they are aligned and the
+ *  text box they are drawn in (add-on 0072-add158 §2.5: the gaps and the widths over the Mushaf). */
+export type AyahLines = { font: string; lines: string[]; lh: number; align: 'center' | 'right'; x0: number; x1: number }
 
 export const layoutFor = (deck: Deck, shape: Shape, sections = deck.sections, style: Style = 'manuscript'): Page[] => layoutDeck(sections, measureFor(deck, shape, style))
 
@@ -1494,9 +1530,18 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   if (d.style === 'manuscript') {
     // The shamsa whole, faded at its rim into the lapis, the name in its disc; under it the title.
     const size = H <= 1080 ? 480 : 640
-    const titleFit = fitTitle(ctx, name ? deck.title : deck.title, (px) => (name ? `600 ${px}px ${UI}` : `700 ${px}px ${NASKH}`), name ? 40 : 64, 28, W - 300, name ? 2 : 4)
-    const titleLh = titleFit.px * (name ? 1.4 : 1.6)
+    const titleFace = (px: number) => (name ? `600 ${px}px ${UI}` : `700 ${px}px ${NASKH}`)
     const kick = !name && deck.kicker ? 60 : 0
+    // its lines never nearer than LINE_GAP of ink (a vocalized title: HadeethEnc 10108's), and the block inside the card
+    // clear of «١ من ٨» over it and «مسلم» under it: a long title (10108's English one on the square ran over both) drawn
+    // smaller, to 28 px at the least (add-on 0072-add158 §2.3)
+    const fitAt = (from: number) => {
+      const f = fitTitle(ctx, deck.title, titleFace, from, 28, W - 300, name ? 2 : 4)
+      return { ...f, lh: clearLh(titleFace(f.px), f.lines, f.px * (name ? 1.4 : 1.6), 'center') }
+    }
+    let titleFit = fitAt(name ? 40 : 64)
+    while (titleFit.px > 28 && size + 40 + titleFit.lines.length * titleFit.lh + kick > H - 240) titleFit = fitAt(titleFit.px - 2)
+    const titleLh = titleFit.lh
     const block = size + 40 + titleFit.lines.length * titleLh + kick
     let y = (H - block) / 2
     if (kick) {
@@ -1536,7 +1581,8 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     const r = (useB4() ? size : Math.round(size * 0.86)) * SHAMSA_DISC
     if (name) {
       const f = fitTitle(ctx, name, (px) => `700 ${px}px ${NASKH}`, Math.round(r * 1.03), 40, r * 1.75, 2)
-      f.lines.forEach((l, k) => text(ctx, l, cx, y + size / 2 - 30 * (size / 640) * 0.5 + (k - (f.lines.length - 1) / 2) * f.px * 1.2, `700 ${f.px}px ${NASKH}`, '#1e3a6b', 'center', 'rtl'))
+      const nlh = clearLh(`700 ${f.px}px ${NASKH}`, f.lines, f.px * 1.2, 'center')
+      f.lines.forEach((l, k) => text(ctx, l, cx, y + size / 2 - 30 * (size / 640) * 0.5 + (k - (f.lines.length - 1) / 2) * nlh, `700 ${f.px}px ${NASKH}`, '#1e3a6b', 'center', 'rtl'))
     } else star(ctx, cx, y + size / 2, r * 0.75, '#94712c')
     y += size + 40
     titleFit.lines.forEach((l) => {
@@ -1549,7 +1595,7 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   if (d.style === 'paper') {
     // The kicker, a gold rule, the name (or the title) large in lapis, a gold rule, «١ / ٦».
     const big = name ? fitTitle(ctx, name, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 220 : 290, 60, W - 220, 1) : fitTitle(ctx, deck.title, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 84 : 110, 36, W - 220, 4)
-    const lh = big.px * (name ? 1.2 : 1.45)
+    const lh = clearLh(`700 ${big.px}px ${NASKH}`, big.lines, big.px * (name ? 1.2 : 1.45), 'center')
     const kicker = deck.kicker ?? ''
     const block = (kicker ? 30 * 1.4 : 0) + 81.5 + big.lines.length * lh + 81.5 + 42
     let y = (H - block) / 2
@@ -1584,13 +1630,15 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   const cy = top + size / 2
   if (name) {
     const f = fitTitle(ctx, name, (px) => `700 ${px}px ${NASKH}`, Math.round(size * 0.222), 40, size * 0.52, 2)
-    f.lines.forEach((l, k) => text(ctx, l, cx, cy - size * 0.02 + (k - (f.lines.length - 1) / 2) * f.px * 1.2, `700 ${f.px}px ${NASKH}`, tone, 'center', 'rtl'))
+    const nlh = clearLh(`700 ${f.px}px ${NASKH}`, f.lines, f.px * 1.2, 'center')
+    f.lines.forEach((l, k) => text(ctx, l, cx, cy - size * 0.02 + (k - (f.lines.length - 1) / 2) * nlh, `700 ${f.px}px ${NASKH}`, tone, 'center', 'rtl'))
     const t = fitTitle(ctx, deck.title, (px) => `600 ${px}px ${UI}`, 46, 28, W - 180, 2)
-    t.lines.forEach((l, k) => text(ctx, l, cx, H - 150 - 23 - (t.lines.length - 1 - k) * t.px * 1.4, `600 ${t.px}px ${UI}`, '#ffffff', 'center', tdir))
+    const tlh = clearLh(`600 ${t.px}px ${UI}`, t.lines, t.px * 1.4, 'center')
+    t.lines.forEach((l, k) => text(ctx, l, cx, H - 150 - 23 - (t.lines.length - 1 - k) * tlh, `600 ${t.px}px ${UI}`, '#ffffff', 'center', tdir))
   } else {
     star(ctx, cx, cy, size * 0.16, tone)
     const t = fitTitle(ctx, deck.title, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 56 : 66, 30, W - 180, 3)
-    const lh = t.px * 1.5
+    const lh = clearLh(`700 ${t.px}px ${NASKH}`, t.lines, t.px * 1.5, 'center')
     const ty = Math.min(H - 150 - t.lines.length * lh, top + size + 40)
     t.lines.forEach((l, k) => text(ctx, l, cx, ty + lh * (k + 0.5), `700 ${t.px}px ${NASKH}`, '#ffffff', 'center', tdir))
     if (deck.kicker) text(ctx, deck.kicker, cx, ty - 40, `600 32px ${UI}`, '#ffffff', 'center', dirOfText(deck.kicker), 0.85)
