@@ -2,7 +2,7 @@
 // of the reviewed names file a day (data/names-daily.json, scripts/names/daily-build.mjs), the same for everyone on
 // the same Riyadh date. No D1 read: the entry is ids only (the evidence ayah or HadeethEnc hadith, the ayah for the
 // meaning, the duas), and the app reads their texts by those ids from /api/passage and /api/adhkar/hadith.
-//   GET /api/names/day[?day=YYYY-MM-DD][&lang=xx] → { day, index, count, entry, readings? }  (the same for every lang)
+//   GET /api/names/day[?day=YYYY-MM-DD][&lang=xx] → { day, index, count, entry, readings?, pair? }  (the same for every lang)
 // `readings` («المعنى»، «قراءة ميسرة»، «قراءة أعمق»: an educational explanation prepared for the app, not quoted from
 // the scholars) travel only while NAMES_READINGS is "on" (envs next and v11, add-on 0072-add12; worker/wrangler.jsonc), to every interface
 // language (add-on 0071-add5 §2, reply 0068 question (a)): they are Arabic and stay Arabic, never machine-translated,
@@ -11,12 +11,15 @@
 // (scripts/names/daily-build.mjs).
 // The app passes its own Riyadh date as `day`, so the card turns with the ayah of the day on the same device.
 // Add-on 0072-add1, the name's own page and «كل الأسماء»:
-//   GET /api/names/entry/<n> (1–98) → { index, count, cards, entry, readings?, prev, next }  (prev/next: { n, name }, round)
+//   GET /api/names/entry/<n> (1–99) → { index, count, cards, entry, readings?, pair?, prev, next }  (prev/next: { n, name }, round)
 //   GET /api/names/list → { count, cards, entries: [{ n, name, num }], appendix: [{ n, name, note? }] }  (`note`, the
 //     file's «تنبيه الملحق», travels with the readings, only while NAMES_READINGS is on)
-// Add-on 0072-add157 §1: `count` is the 99 names of «القواعد المثلى», `cards` the rotation's 98 cards that carry them
-// (two pairs share a card each, الستير is not in that list); each entry's `num` is its place among the 99 ([first,
-// last], null for الستير) and `names` the book's names on it, so the app says «٩١–٩٢ من ٩٩», never «من ٩٦».
+// Add-on 0072-add157 §1: `count` is the 99 names of «القواعد المثلى», `cards` the rotation's cards that carry them
+// (98 then, 99 since add158; two pairs share a card each, الستير is not in that list); each entry's `num` is its place among the 99 ([first,
+// last], null for الستير and المانع) and `names` the book's names on it, so the app says «٩١–٩٢ من ٩٩», never «من ٩٦».
+// Add-on 0072-add158 §1.4: المانع is card 99 (not in that list either, so the count stays 99), and المعطي and المانع
+// each carry `pair`, sent beside the readings while NAMES_READINGS is on: the other card ({ n, name }) and al-Saʿdi's
+// words that pair the two names (`quote`, a NameQuote with his book, printed page and link), the line «يقرنهما السعدي».
 // Add-on 0072-add11 §2–4, the enriched card: while NAMES_ENRICHED is "on" (env v11 alone), the day and the entry also
 // carry, for an entry that has them in data/names-enriched.json (reviewed batch by batch in relay/w1/0072-names-content/),
 // `meaning` («معنى الاسم عند العلماء»), with `meaningHadith` beside it for the three names a hadith explains (add-on
@@ -54,7 +57,9 @@ export type NameEntry = {
   /** The one ayah whose tafsir the card shows, only one that contains the name (add-on 0072-add80 §2). */
   tafsirOf: string | null
 }
-type Stored = NameEntry & { readings: NameReadings }
+/** Add-on 0072-add158 §1.4: the card paired with this one (المعطي ↔ المانع) and al-Saʿdi's words that pair them. */
+export type NamePair = { n: number; name: string; quote: NameQuote }
+type Stored = NameEntry & { readings: NameReadings; pair?: NamePair }
 /** An entry of the file's appendix (add-on 0072-add1): not in the rotation; its note as the readings, by the same rules. */
 export type NameAppendix = { n: number; name: string; note: string }
 
@@ -95,7 +100,7 @@ type StoredEnriched = NameEnriched & { name: string; batch: number }
 export const NAMES_EPOCH: string = data.epoch
 /** The 99 names of «القواعد المثلى» the cards carry (add-on 0072-add157 §1); the rotation counts the cards. */
 export const NAMES_COUNT: number = data.count
-export const NAME_ENTRIES = data.entries as Stored[]
+export const NAME_ENTRIES = data.entries as unknown as Stored[]
 export const NAME_APPENDIX = data.appendix as NameAppendix[]
 export const NAME_ENRICHED = enriched.entries as unknown as Record<string, StoredEnriched>
 /** The names' matters of more than one view, by name (data/disputed-views.json, key «name:<الاسم>»). */
@@ -151,10 +156,11 @@ export function quotedAsReadings(q: NameQuoted): NameReadings {
   return { meaning: join(q.meaning), easy: join(q.easy), deep: [join(q.deep)] }
 }
 
-/** The readings to send while NAMES_READINGS is on: the quoted ones where the card has them, else the old. */
-function readingsFor(n: number, old: NameReadings) {
+/** The readings to send while NAMES_READINGS is on: the quoted ones where the card has them, else the old; and the
+ *  card's pair with al-Saʿdi's words, where it has one (add-on 0072-add158 §1.4). */
+function readingsFor(n: number, old: NameReadings, pair?: NamePair) {
   const q = quotedOf(n)
-  return q ? { readings: quotedAsReadings(q), quoted: q } : { readings: old }
+  return { ...(q ? { readings: quotedAsReadings(q), quoted: q } : { readings: old }), ...(pair ? { pair } : {}) }
 }
 
 const DAY = 86_400_000
@@ -184,24 +190,24 @@ type NamesEnv = Pick<Env, 'NAMES_READINGS' | 'NAMES_ENRICHED'>
  *  everyone). */
 export function nameOfDay(env: NamesEnv, day: string) {
   const index = nameDayIndex(day)
-  const { readings, ...entry } = NAME_ENTRIES[index]
+  const { readings, pair, ...entry } = NAME_ENTRIES[index]
   return {
     day,
     index,
     count: NAMES_COUNT,
     cards: NAME_ENTRIES.length,
     entry,
-    ...(namesReadingsOn(env) ? readingsFor(entry.n, readings) : {}),
+    ...(namesReadingsOn(env) ? readingsFor(entry.n, readings, pair) : {}),
     ...(namesEnrichedOn(env) ? enrichedOf(entry.n) : {}),
   }
 }
 
-/** Entry `n` (1–98) with its neighbours in the order, round from the last to the first; null when there is none. */
+/** Entry `n` (1–99) with its neighbours in the order, round from the last to the first; null when there is none. */
 export function nameEntry(env: NamesEnv, n: number) {
   const count = NAME_ENTRIES.length
   if (!Number.isInteger(n) || n < 1 || n > count) return null
   const index = n - 1
-  const { readings, ...entry } = NAME_ENTRIES[index]
+  const { readings, pair, ...entry } = NAME_ENTRIES[index]
   const near = (k: number) => {
     const e = NAME_ENTRIES[(k + count) % count]
     return { n: e.n, name: e.name }
@@ -211,14 +217,14 @@ export function nameEntry(env: NamesEnv, n: number) {
     count: NAMES_COUNT,
     cards: count,
     entry,
-    ...(namesReadingsOn(env) ? readingsFor(entry.n, readings) : {}),
+    ...(namesReadingsOn(env) ? readingsFor(entry.n, readings, pair) : {}),
     ...(namesEnrichedOn(env) ? enrichedOf(entry.n) : {}),
     prev: near(index - 1),
     next: near(index + 1),
   }
 }
 
-/** «كل الأسماء»: the 98 cards in their order with their place among the 99, and the appendix, names only but for its notes. */
+/** «كل الأسماء»: the 99 cards in their order with their place among the 99 names, and the appendix, names only but for its notes. */
 export function namesList(env: Pick<Env, 'NAMES_READINGS'>) {
   const on = namesReadingsOn(env)
   return {

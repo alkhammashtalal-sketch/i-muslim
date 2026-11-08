@@ -57,6 +57,12 @@
    "found": true
   },
   {
+   "url": "https://hadeethenc.com/ar/browse/hadith/10924",
+   "quote": "ولا معطي لما منعت أي: لا معطي من أردت حرمانه من العطاء بحكمتك وعدلك",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://hadeethenc.com/ar/browse/hadith/3389",
    "quote": "النهي عن الغلو في المدح، فهو من مداخل الشيطان.",
    "status": 200,
@@ -363,6 +369,12 @@
    "found": true
   },
   {
+   "url": "https://hadeethenc.com/ar/browse/hadith/65102",
+   "quote": "وما قدره الله من عطاء أو منع لا راد له",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://hadeethenc.com/ar/browse/hadith/65287",
    "quote": "حسبنا الله ونعم الوكيل",
    "status": 200,
@@ -647,6 +659,12 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya26.html",
    "quote": "وهو الفتاح العليم أي: الحاكم العادل العالم بحقائق الأمور",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya2.html",
+   "quote": "يخبر تعالى أنه ما شاء كان، وما لم يشأ لم يكن، وأنه لا مانع لما أعطى، ولا معطي لما منع",
    "status": 200,
    "found": true
   },
@@ -1613,6 +1631,18 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
    "quote": "ولكن الموفق منهم، الذي لا يزال يشاهد فقره في كل حال من أمور دينه ودنياه، ويتضرع له، ويسأله أن لا يكله إلى نفسه طرفة عين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya2.html",
+   "quote": "ثم ذكر انفراده تعالى بالتدبير والعطاء والمنع",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya2.html",
+   "quote": "فهذا يوجب التعلق باللّه تعالى، والافتقار إليه من جميع الوجوه، وأن لا يدعى إلا هو، ولا يخاف ويرجى، إلا هو",
    "status": 200,
    "found": true
   },
@@ -3034,6 +3064,12 @@
   },
   {
    "url": "https://shamela.ws/book/10090/30#p2",
+   "quote": "فلا معطي لما منع ولا مانع لما أعطى",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/30#p2",
    "quote": "هذه الأسماء الكريمة من الأسماء المتقابلات التي لا ينبغي أن يُثنى على الله بها إلا كل واحد مع الآخر لأن الكمال المطلق من اجتماع الوصفين، فهو القابض للأرزاق والأرواح والنفوس، والباسط للأرزاق، والرحمة، والقلوب",
    "status": 200,
    "found": true
@@ -3047,6 +3083,12 @@
   {
    "url": "https://shamela.ws/book/10090/31#p2",
    "quote": "وهذه الأمور كلها تبع لعدله، وحكمته، وحمده",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/31#p2",
+   "quote": "وهذه الأمور كلها تبع لعدله، وحكمته، وحمده، فإن له الحكمة في خفض من يخفضه، ويذله، ويحرمه، ولا حجة لأحد على الله، كما له الفضل الخفي على من رفعه وأعطاه ويبسط له الخيرات.",
    "status": 200,
    "found": true
   },

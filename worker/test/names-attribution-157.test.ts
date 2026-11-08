@@ -116,9 +116,18 @@ describe('names readings: attributions in the scholars’ own words (add-on 0072
     const sql = fs.readFileSync(KATHEER, 'utf8')
     for (const m of sql.matchAll(/\('katheer', (\d+), (\d+), '((?:[^']|'')*)'\)/g)) katheer.set(`quran:${m[1]}:${m[2]}`, fold(m[3].replace(/''/g, "'").replace(/<[^>]+>/g, ' ')))
     const missing: string[] = []
+    const rows = links.links as { url: string; quote: string; status: number; found: boolean }[]
     for (const { e, s } of attributed)
       for (const q of quotesOf(s)) {
         if (q.who !== 'saadi' && q.who !== 'katheer') continue
+        // Al-Saʿdi's words from his «تفسير أسماء الله الحسنى», named so in the sentence (المانع's reading, add-on
+        // 0072-add158 §1.4): on its shamela.ws page, through the link record.
+        if (q.who === 'saadi' && s.includes('«تفسير أسماء الله الحسنى»')) {
+          if (q.quote === 'تفسير أسماء الله الحسنى') continue
+          const row = rows.find((r) => r.quote === q.quote && r.url.startsWith('https://shamela.ws/book/10090/'))
+          if (!(row && row.status === 200 && row.found)) missing.push(`${e.n} saadi (book): «${q.quote}»`)
+          continue
+        }
         const src = q.who === 'saadi' ? saadi : katheer
         if (![...ayatOf(e)].some((a) => holds(src.get(a) ?? '', q.quote))) missing.push(`${e.n} ${q.who}: «${q.quote}»`)
       }

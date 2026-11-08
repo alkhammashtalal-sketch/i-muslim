@@ -332,7 +332,9 @@ describe('«ادعُ الله به»: a dua that contains the name, else no slid
 
   it('the two left with nothing quoted, and no other (الحكم has its evidence since add-on 0072-add96 §3)', () => {
     const bare = entries.filter((e) => !e.ayah && !e.hadith && !e.meaningAyah && !e.duas.length).map((e) => e.n)
-    expect(bare).toEqual(NO_QUOTE)
+    // And المانع, card 99 since add-on 0072-add158 §1.4: like المعطي, no text of our data names it; its card is its
+    // readings from the scholars' quoted words (worker/test/names-pair-158.test.ts).
+    expect(bare).toEqual([...NO_QUOTE, 99])
   })
 
   it.skipIf(!fs.existsSync(HADITH))('every hadith dua: an accepted Arabic row (sahih or hasan, not mawquf), its words verbatim in it', () => {

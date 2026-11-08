@@ -6,7 +6,8 @@
 //   • data/names-quoted.json: each sentence's `quote` on its `url` (the new readings, add157 §1.2);
 //   • data/names-enriched.json: each quote's `text` on its `url`, and an `origin` on its own;
 //   • data/names-daily.json: what a reading quotes from al-Tabari, on his quran.ksu.edu.sa page of the ayah it names,
-//     and from Ibn ʿUthaymin, on the page of his list in «القواعد المثلى» (shamela.ws/book/8874/20).
+//     and from Ibn ʿUthaymin, on the page of his list in «القواعد المثلى» (shamela.ws/book/8874/20); and a card's
+//     `pair`, al-Saʿdi's words that pair المعطي and المانع (add-on 0072-add158 §1.4).
 // A quote matches when, diacritics, punctuation and the forms of alif, ya and ta marbuta set aside, it is a part of
 // the page's text; a quote cut with «…» matches part by part, in order. The record: data/names-links.json, one row per
 // (url, quote) with the HTTP status and `found`. The script exits 1 when a row fails; the test refuses a quote whose
@@ -66,6 +67,8 @@ export function pairsOf(root = ROOT) {
       }
   const daily = r('data/names-daily.json')
   for (const e of daily?.entries ?? []) {
+    // Al-Saʿdi's words that pair المعطي and المانع (add-on 0072-add158 §1.4, scripts/names/add158-pair.mjs).
+    if (e.pair) out.push({ url: e.pair.quote.url, quote: e.pair.quote.text, where: `daily ${e.n} pair` })
     const texts = [e.readings.meaning, e.readings.easy, ...e.readings.deep]
     for (const t of texts)
       for (const s of t.split(/(?<=[.!؟])\s+/)) {
