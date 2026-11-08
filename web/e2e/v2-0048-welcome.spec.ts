@@ -431,14 +431,19 @@ test("the pill opens the language picker, and the welcome comes back in the lang
   await expect(page.locator(".wl-start")).toHaveText(WELCOME.en.start);
 });
 
+// Persian is a built interface language since add-on 0072-add152 §3 (shared/langs.ts): a Persian phone opens in Persian,
+// right to left, as a phone in any built language does (src/v2/lang/first-run.ts); before, the buttons were English.
+const FA_WELCOME = (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, "../src/i18n/packs/fa.json"), "utf8")) as Record<string, Record<string, string>>)["web/src/v2/welcome/strings.ts#WELCOME"];
 test.describe("a Persian phone", () => {
   test.use({ locale: "fa-IR" });
-  test("the first run: Persian content with the English interface", async ({
+  test("the first run: the welcome in Persian, right to left", async ({
     page,
   }) => {
     await page.goto("/");
     await expect(page.getByTestId("welcome")).toBeVisible();
-    await expect(page.locator(".wl-start")).toHaveText(WELCOME.en.start);
+    await expect(page.locator(".wl-start")).toHaveText(FA_WELCOME.start);
+    await expect(page.locator("html")).toHaveAttribute("lang", "fa");
+    await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
     await expect(page.locator(".wl-lang-pill bdi")).toHaveAttribute(
       "lang",
       "fa",
