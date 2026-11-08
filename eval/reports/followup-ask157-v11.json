@@ -1,0 +1,57 @@
+[
+ {
+  "q": "وماذا عن الجنب؟",
+  "prev": "هل يجوز للحائض أن تقرأ القرآن؟",
+  "type": "answer",
+  "level": "C",
+  "disputed": true,
+  "topic": "junub-quran",
+  "quotes": [
+   "hadith:8402",
+   "hadith:65258"
+  ],
+  "fatwas": [
+   "fatwa:binbaz:3781",
+   "fatwa:binbaz:3778",
+   "fatwa:binothaimeen:510c5afd-4935-45bf-a750-1d9b13dab62d"
+  ],
+  "message": "هذه المسألة فيها أكثر من قول عند أهل العلم"
+ },
+ {
+  "q": "وما الدليل؟",
+  "prev": "هل يجوز صيام يوم الجمعة وحده؟",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "topic": null,
+  "quotes": [
+   "hadith:4449",
+   "hadith:4526"
+  ],
+  "fatwas": [],
+  "message": null
+ },
+ {
+  "q": "وما نواقضه؟",
+  "prev": "كيف أتوضأ؟",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "topic": null,
+  "quotes": [
+   "hadith:65080"
+  ],
+  "fatwas": [],
+  "message": null
+ },
+ {
+  "q": "وما نواقضه؟",
+  "prev": null,
+  "type": "abstain",
+  "disputed": false,
+  "topic": null,
+  "quotes": [],
+  "fatwas": [],
+  "message": "لم أجد نصًا في المصادر المعتمدة يطابق سؤالك، ولا أُنشئ نصوصًا من عندي."
+ }
+]

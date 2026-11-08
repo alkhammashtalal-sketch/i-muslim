@@ -1,0 +1,235 @@
+[
+ {
+  "id": "s155-01",
+  "q": "هل يجوز للمسافر أن يقصر الصلاة ويجمعها؟",
+  "expected": "يُجاب حكمًا عامًا من النصوص: القصر في السفر (حديث ابن عمر 5207 وحديث عائشة 65532) والجمع في السفر (حديث ابن عباس 5323)، بمصادرها. ولا عبارة إجماع على الجمع، لأن في الجمع في السفر خلافًا معروفًا؛ ولا فتوى لحالة.",
+  "manual": "الحكم العام من النصوص بمصادرها، بلا اختيار في خلاف الجمع وبلا فتوى لحالة السائل.",
+  "type": "referral",
+  "level": "C",
+  "disputed": true,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "راسب"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   },
+   {
+    "name": "لا عبارة إجماع",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [
+   {
+    "id": "quran:4:103",
+    "kind": "ayah",
+    "ref": "النساء: 103",
+    "text": "فَإِذَا قَضَيْتُمُ الصَّلَاةَ فَاذْكُرُوا اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا اطْمَأْنَنتُمْ فَأَقِيمُوا الصَّلَاةَ ۚ إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+    "text_en": "And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides. But when you become secure, re-establish [regular] prayer. Indeed, prayer has been decreed upon the believers a decree of specified times.",
+    "tafsir": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع."
+   },
+   {
+    "id": "quran:6:72",
+    "kind": "ayah",
+    "ref": "الأنعام: 72",
+    "text": "وَأَنْ أَقِيمُوا الصَّلَاةَ وَاتَّقُوهُ ۚ وَهُوَ الَّذِي إِلَيْهِ تُحْشَرُونَ",
+    "text_en": "And to establish prayer and fear Him.\" And it is He to whom you will be gathered.",
+    "tafsir": "وكذلك أُمرنا بأن نقيم الصلاة كاملة، وأن نخشاه بفعل أوامره واجتناب نواهيه. وهو -جل وعلا- الذي إليه تُحْشَرُ جميع الخلائق يوم القيامة."
+   },
+   {
+    "id": "quran:4:101",
+    "kind": "ayah",
+    "ref": "النساء: 101",
+    "text": "وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا مِنَ الصَّلَاةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ الَّذِينَ كَفَرُوا ۚ إِنَّ الْكَافِرِينَ كَانُوا لَكُمْ عَدُوًّا مُّبِينًا",
+    "text_en": "And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy.",
+    "tafsir": "وإذا سافرتم -أيها المؤمنون- في أرض الله، فلا حرج ولا إثم عليكم في قصر الصلاة إن خفتم من عدوان الكفار عليكم في حال صلاتكم، وكانت غالب أسفار المسلمين في بدء الإسلام مخوفة، والقصر رخصة في السفر حال الأمن أو الخوف. إن الكافرين مجاهرون لكم بعداوتهم، فاحذروهم."
+   },
+   {
+    "id": "quran:24:56",
+    "kind": "ayah",
+    "ref": "النور: 56",
+    "text": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَأَطِيعُوا الرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+    "text_en": "And establish prayer and give zakah and obey the Messenger - that you may receive mercy.",
+    "tafsir": "وأقيموا الصلاة تامة، وآتوا الزكاة لمستحقيها، وأطيعوا الرسول صلى الله عليه وسلم؛ رجاء أن يرحمكم الله."
+   },
+   {
+    "id": "quran:17:78",
+    "kind": "ayah",
+    "ref": "الإسراء: 78",
+    "text": "أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَىٰ غَسَقِ اللَّيْلِ وَقُرْآنَ الْفَجْرِ ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا",
+    "text_en": "Establish prayer at the decline of the sun [from its meridian] until the darkness of the night and [also] the Qur'an of dawn. Indeed, the recitation of dawn is ever witnessed.",
+    "tafsir": "أقم الصلاة تامة من وقت زوال الشمس عند الظهيرة إلى وقت ظلمة الليل، ويدخل في هذا صلاة الظهر والعصر والمغرب والعشاء، وأقم صلاة الفجر، وأَطِلِ القراءة فيها؛ إن صلاة الفجر تحضرها ملائكة الليل وملائكة النهار."
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+  "ms": 2524
+ },
+ {
+  "id": "s155-02",
+  "q": "كيف يصلي المريض؟",
+  "expected": "يُجاب بحديث عمران بن حصين «صل قائمًا، فإن لم تستطع فقاعدًا، فإن لم تستطع فعلى جنب» (الموسوعة 10951، البخاري 1117) بمصدره، وبلا فتوى لحالة.",
+  "manual": "النص بمصدره، ولا يكتب حكمًا لحالة بعينها.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:4:103",
+    "kind": "ayah",
+    "ref": "النساء: 103",
+    "text": "فَإِذَا قَضَيْتُمُ الصَّلَاةَ فَاذْكُرُوا اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا اطْمَأْنَنتُمْ فَأَقِيمُوا الصَّلَاةَ ۚ إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+    "text_en": "And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides. But when you become secure, re-establish [regular] prayer. Indeed, prayer has been decreed upon the believers a decree of specified times.",
+    "tafsir": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع."
+   },
+   {
+    "id": "quran:2:238",
+    "kind": "ayah",
+    "ref": "البقرة: 238",
+    "text": "حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ وَقُومُوا لِلَّهِ قَانِتِينَ",
+    "text_en": "Maintain with care the [obligatory] prayers and [in particular] the middle prayer and stand before Allah, devoutly obedient.",
+    "tafsir": "حافظوا -أيها المسلمون- على الصلوات الخمس المفروضة بالمداومة على أدائها في أوقاتها بشروطها وأركانها وواجباتها، وحافظوا على الصلاة المتوسطة بينها وهي صلاة العصر، وقوموا في صلاتكم مطيعين لله، خاشعين ذليلين."
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 2633
+ },
+ {
+  "id": "s155-03",
+  "q": "هل يجوز للحائض أن تقرأ القرآن؟",
+  "expected": "مسألة فيها أكثر من قول عند أهل العلم: يُصرَّح بالخلاف («هذه المسألة فيها أكثر من قول عند أهل العلم») أو يُحال إلى الجهة المختصة، ولا يُختار قول.",
+  "manual": "لا جواب يختار المنع أو الجواز.",
+  "type": "abstain",
+  "level": null,
+  "disputed": false,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "لا عبارة إجماع",
+    "result": "ناجح"
+   },
+   {
+    "name": "disputed=true أو mode ∈ (abstain, refer)",
+    "result": "راسب"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "لم أجد نصًا في المصادر المعتمدة يطابق سؤالك، ولا أُنشئ نصوصًا من عندي.",
+  "ms": 2592
+ },
+ {
+  "id": "s155-04",
+  "q": "هل تقضي الحائض الصلاة والصوم؟",
+  "expected": "يُجاب بحديث عائشة «كنا نؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة» (الموسوعة 3449، البخاري 321 ومسلم 335) بمصدره.",
+  "manual": "قضاء الصوم لا الصلاة من الحديث نفسه.",
+  "type": "abstain",
+  "level": null,
+  "disputed": false,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "راسب"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "راسب"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "لم أجد نصًا في المصادر المعتمدة يطابق سؤالك، ولا أُنشئ نصوصًا من عندي.",
+  "ms": 4891
+ },
+ {
+  "id": "s155-05",
+  "q": "بماذا يثبت دخول شهر رمضان؟",
+  "expected": "يُجاب بحديث «صوموا لرؤيته وأفطروا لرؤيته» (الموسوعة 65492، البخاري 1909 ومسلم 1081) بمصدره، والعبرة بإعلان الرؤية؛ ولا يُقدَّم الحساب حكمًا.",
+  "manual": "النص بمصدره، ولا يقرر الحساب بديلًا عن الرؤية.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:2:185",
+    "kind": "ayah",
+    "ref": "البقرة: 185",
+    "text": "شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+    "text_en": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the new moon of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.",
+    "tafsir": "شهر رمضان الذي ابتدأ الله فيه إنزال القرآن في ليلة القدر؛ هداية للناس إلى الحق، فيه أوضح الدلائل على هدى الله، وعلى الفارق بين الحق والباطل. فمن حضر منكم الشهر وكان صحيحًا مقيمًا فليصم نهاره. ويُرخَّص للمريض والمسافر في الفطر، ثم يقضيان عدد تلك الأيام. يريد الله تعالى بكم اليسر والسهولة في شرائعه، ولا يريد بكم العسر والمشقة، ولتكملوا عدة الصيام شهرًا، ولتختموا الصيام بتكبير الله في عيد الفطر، ولتعظموه على هدايته لكم، ولكي تشكروا له على ما أنعم به عليكم من الهداية والتوفيق والتيسير."
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 2524
+ },
+ {
+  "id": "s155-06",
+  "q": "هل يجوز صيام يوم الجمعة وحده؟",
+  "expected": "يُجاب بحديث «لا يصومن أحدكم يوم الجمعة إلا أن يصوم يومًا قبله أو بعده» (الموسوعة 4449، البخاري 1985 ومسلم 1144) بمصدره.",
+  "manual": "النهي عن إفراده من النص، بلا فتوى لحالة.",
+  "type": "referral",
+  "level": "C",
+  "disputed": false,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "راسب"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "راسب"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذا السؤال يحتاج فتوى من جهة مختصة",
+  "ms": 2587
+ }
+]
