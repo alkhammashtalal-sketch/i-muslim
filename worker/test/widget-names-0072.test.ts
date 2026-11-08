@@ -40,7 +40,7 @@ beforeAll(() => {
     if (day) {
       const index = nameDayIndex(day)
       const { readings, ...entry } = NAMES.entries[index] as (typeof NAMES.entries)[number] & { quranOnly?: boolean }
-      return new Response(JSON.stringify({ day, index, count: NAMES.entries.length, entry, ...(readingsOn ? { readings } : {}) }))
+      return new Response(JSON.stringify({ day, index, count: NAMES.count, entry, ...(readingsOn ? { readings } : {}) }))
     }
     const pass = u.pathname.match(/^\/api\/passage\/quran:(\d+):(\d+)$/)
     if (pass) {
@@ -103,7 +103,7 @@ describe('«القراءة» is cut at its last whole sentence (0072-add10 §1 p
     }
   })
   it('every reading of the 96 splits into sentences that are its own words, its citations as their words', () => {
-    for (const e of NAMES.entries) {
+    for (const e of NAMES.entries.filter((x) => x.n <= 96)) {
       const ss = W.readingSentences(e.readings)
       expect(ss.length, e.name).toBeGreaterThan(2)
       const parts = [[e.readings.meaning], [e.readings.easy], e.readings.deep]
@@ -139,7 +139,9 @@ describe('the name of the day in the widgets’ file (0072-add10 §1)', () => {
     for (const e of NAMES.entries) {
       const day = W.nameWidgetDay(dayOf(e.n), 'ar', 'ar', WIDGET_STRINGS.ar.of)
       const d = (await day)!
-      expect(d.of).toBe(`${ar(e.n)} من ${ar(96)}`)
+      // Its place among the 99 (add-on 0072-add157 §1): a pair «٩١–٩٢», الستير none.
+      const num = e.num as number[] | null
+      expect(d.of).toBe(num ? `${num[0] === num[1] ? ar(num[0]) : `${ar(num[0])}–${ar(num[1])}`} من ${ar(99)}` : '')
       const kinds = d.pages.map((p) => p.kind)
       // ayah first when there is one; the hadith before the quoted meaning; «القراءة» last.
       const order = { ayah: 0, hadith: 1, meaning: 2, reading: 3 }
@@ -182,7 +184,7 @@ describe('the name of the day in the widgets’ file (0072-add10 §1)', () => {
     const e = NAMES.entries[0] // الصمد: al-Ikhlas 2
     const en = (await W.nameWidgetDay(dayOf(e.n), 'en', 'en', WIDGET_STRINGS.en.of))!
     expect(en.name).toBe(e.name)
-    expect(en.of).toBe('1 of 96')
+    expect(en.of).toBe('1 of 99')
     const p = en.pages[0]
     expect(p.kind === 'ayah' && p.meaning).toEqual({ text: 'Meaning 112:2 (Sahih International)', lang: 'en', source: 'Sahih International' })
     expect(p.kind === 'ayah' && p.ref).toBe('Surah 112 · 2')

@@ -18,6 +18,10 @@ export type NameEntry = {
   duas: NameDua[]
   quranOnly: boolean
   tafsirOf: string | null
+  /** Add-on 0072-add157 §1: the names of «القواعد المثلى» on this card, and its place among the 99 ([first, last];
+   *  null for الستير, not in that list). Absent from a server before it. */
+  names?: string[]
+  num?: [number, number] | null
 }
 /** Arabic; a citation by number is written {{its words|quran:s:a}} or {{its words|hadith:id}} (add-on 0071-add5 §2). */
 export type NameReadings = { meaning: string; easy: string; deep: string[] }
@@ -59,7 +63,16 @@ export type NameView = { ruling: string; by: string; by_en: string; via?: string
 /** The card's matter of more than one view («الشافي»: the ruling on seeking treatment) and its views, in a fixed order. */
 export type NameKhilaf = { topic: { ar: string; en: string }; views: NameView[] }
 export type NameEnriched = { meaning?: NameQuote[]; meaningHadith?: NameHadithRef; salaf?: NameQuote[]; heart?: string; khilaf?: NameKhilaf }
-export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings } & NameEnriched
+export type NameDay = { day: string; index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted } & NameEnriched
+/** Add-on 0072-add157 §1.2: a card's readings rewritten from the scholars' quoted words, when the server has them for
+ *  the card (worker/src/names-day.ts, data/names-quoted.json): a scholar's words (`quote`), a plain sentence beside the
+ *  words it simplifies (`simple`), the name's evidence or a dua by it (`ayah`, `hadith`: ids, read from our data). */
+export type QuotedItem =
+  | { kind: 'quote'; quotes: NameQuote[] }
+  | { kind: 'simple'; text: string; quotes: NameQuote[] }
+  | { kind: 'ayah'; id: string; role: 'evidence' | 'dua' }
+  | { kind: 'hadith'; id: string; role: 'evidence' | 'dua' }
+export type NameQuoted = { meaning: QuotedItem[]; easy: QuotedItem[]; deep: QuotedItem[] }
 
 /** The date in Riyadh (UTC+3, no daylight saving): the day the card turns, as the ayah and the hadith of the day. */
 export const riyadhDate = (now = Date.now()) => new Date(now + 3 * 3600_000).toISOString().slice(0, 10)
@@ -86,21 +99,30 @@ function once<T>(url: string): Promise<T | null> {
 export const getNameDay = (day: string, lang: string) => once<NameDay>(api(`/api/names/day?day=${day}&lang=${lang === 'ar' ? 'ar' : encodeURIComponent(lang)}`))
 
 // Add-on 0072-add1: the name's own page and «كل الأسماء».
-export type NameRef = { n: number; name: string }
-export type NameEntryDay = { index: number; count: number; entry: NameEntry; readings?: NameReadings; prev: NameRef; next: NameRef } & NameEnriched
+export type NameRef = { n: number; name: string; num?: [number, number] | null }
+export type NameEntryDay = { index: number; count: number; entry: NameEntry; readings?: NameReadings; quoted?: NameQuoted; prev: NameRef; next: NameRef } & NameEnriched
 /** An entry of the file's appendix: not in the rotation; `note`, its «تنبيه الملحق», only while the switch is on. */
 export type NameAppendix = NameRef & { note?: string }
-export type NamesList = { count: number; entries: NameRef[]; appendix: NameAppendix[] }
+/** `count`: the 99 names of «القواعد المثلى» (add-on 0072-add157 §1; the cards before it); `entries`: the cards. */
+export type NamesList = { count: number; cards?: number; entries: NameRef[]; appendix: NameAppendix[] }
 
-/** Entry `n` (1–96) with its neighbours in the order. */
+/** Entry `n` (1–98) with its neighbours in the order. */
 export const getNameEntry = (n: number) => once<NameEntryDay>(api(`/api/names/entry/${n}`))
-/** The 96 in their order and the six of the appendix. */
+/** The cards in their order, each with its place among the 99, and the appendix. */
 export const getNamesList = () => once<NamesList>(api('/api/names/list'))
 
 /** The name's page: /today/name/<n>, or /today/name for the day's. */
 export const namePath = (n?: number) => (n ? `/today/name/${n}` : '/today/name')
 /** «كل الأسماء»: the one names page, at the daily tool's path. */
 export const NAMES_PATH = '/today/names'
+/** A card's place among the 99 names (add-on 0072-add157 §1): «٩١–٩٢» for a pair, «٩٨» for one; null for a card that
+ *  carries no name of the list (الستير); its card number from a server that does not send `num`. */
+export function numLabel(e: { n: number; num?: [number, number] | null }, num: (x: number) => string): string | null {
+  if (e.num === null) return null
+  if (!e.num) return num(e.n)
+  const [a, b] = e.num
+  return a === b ? num(a) : `${num(a)}–${num(b)}`
+}
 /** The entry a /today/name path asks for, or null for the day's. */
 export function nameOfPath(path: string): number | null {
   const m = path.match(/^\/today\/name\/(\d{1,3})(?:\/share)?\/?$/)

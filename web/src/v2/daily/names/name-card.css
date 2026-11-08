@@ -591,3 +591,20 @@
   margin: 8px 0 0;
   line-height: 1.8;
 }
+/* Add-on 0072-add157 §1.2: the readings from the scholars' quoted words, each part under its label, a plain sentence of
+   ours above the words it simplifies (the quote beside it, never a sentence without its basis). */
+.nc-qpart + .nc-qpart,
+.nc-quote + .nc-qpart {
+  margin-top: 22px;
+}
+.nc-qpart > .nc-quote + .nc-quote,
+.nc-qpart > .nc-simple,
+.nc-qpart > .nd-part,
+.nc-qpart > .nc-quote + .nc-simple {
+  margin-top: 14px;
+}
+.nc-simple-text {
+  margin: 0 0 8px;
+  font-size: 1.0625rem;
+  line-height: 2;
+}

@@ -48,7 +48,7 @@ export function NameOfDay() {
       day={d.day}
       parts={cur.full ?? cur.lead}
       pending={!cur.full}
-      data={{ entry: d.entry, count: d.count, readings: d.readings, meaning: d.meaning, meaningHadith: d.meaningHadith, sunnah: cur.sunnah, salaf: d.salaf, heart: d.heart, khilaf: d.khilaf, prev: near?.prev, next: near?.next }}
+      data={{ entry: d.entry, count: d.count, readings: d.readings, quoted: d.quoted, meaning: d.meaning, meaningHadith: d.meaningHadith, sunnah: cur.sunnah, salaf: d.salaf, heart: d.heart, khilaf: d.khilaf, prev: near?.prev, next: near?.next }}
     />
   )
 }

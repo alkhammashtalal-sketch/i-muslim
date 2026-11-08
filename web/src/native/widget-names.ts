@@ -20,7 +20,7 @@
 // The Quranic evidence is never cut: the widget shrinks it to 0.7 and otherwise shows its place and «اضغط لقراءتها».
 import type { Lang } from '../../../shared/api'
 import { getToolHadith, type ToolHadith } from '../v2/daily/api'
-import { firstQuoted, getNameAyah, getNameDay, partsOf, readingPieces, type NameDay, type NameReadings } from '../v2/daily/names/name-day-api'
+import { firstQuoted, getNameAyah, getNameDay, numLabel, partsOf, readingPieces, type NameDay, type NameReadings } from '../v2/daily/names/name-day-api'
 import { NAME_DAY } from '../v2/daily/names/strings-name-day'
 import { salafAttribution, salafOfDay, salafParts, salafSource, salafVolPage } from '../v2/daily/salaf/salaf-model'
 import { fill, num } from '../v2/daily/format'
@@ -253,7 +253,11 @@ export async function nameWidgetDay(day: string, lang: Lang, content: string, of
     count: d.count,
     name: d.entry.name,
     latin: null,
-    of: fill(of, { n: num(d.entry.n, lang), t: num(d.count, lang) }),
+    // Its place among the 99 (add-on 0072-add157 §1): «٩١–٩٢ من ٩٩» for a pair, the name alone for الستير.
+    of: (() => {
+      const place = numLabel(d.entry, (x) => num(x, lang))
+      return place ? fill(of, { n: place, t: num(d.count, lang) }) : ''
+    })(),
     url: `imuslim://today/name/${d.entry.n}`,
     shareUrl: `imuslim://today/name/${d.entry.n}/share`,
     pages,
