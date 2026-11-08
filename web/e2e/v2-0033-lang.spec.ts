@@ -136,14 +136,16 @@ test.describe('the list (LangPicker, LangPickerN)', () => {
     await expect(top.locator('.lp-row').nth(1)).toContainText('English')
     await expect(top.locator('.lp-row').nth(1)).toContainText(AR.lastChosen)
     // Since add-on 0072-add60 §7, QuranEnc's 28 other languages (the meanings alone, no hadith yet) in a group of their
-    // own under the 31, so the first screen stays as the welcome page's lock has it.
+    // own under the 31, so the first screen stays as the welcome page's lock has it; 33 since add-on 0072-add158 §1.6
+    // (Russian and Italian).
     await expect(page.locator('.lp-head h2')).toHaveText([AR.allLangs, AR.meaningsOnly])
-    await expect(page.locator('.lp-count')).toHaveText(['٣١ لغة', '٢٨ لغة'])
+    await expect(page.locator('.lp-count')).toHaveText(['٣٣ لغة', '٢٨ لغة'])
     const all = page.locator('.lp-card').nth(1).locator('.lp-row')
-    await expect(all).toHaveCount(31)
+    await expect(all).toHaveCount(33)
     const more = page.getByTestId('lp-meanings-only').locator('.lp-row')
     await expect(more).toHaveCount(28)
-    await expect(more.filter({ hasText: 'Kiswahili' }).locator('.lp-badge')).toHaveText([AR.badgeNoTafsir, AR.badgeHadithAr])
+    // Swahili has HadeethEnc's rows since add-on 0072-add158 §1.6: some hadiths in Arabic, no longer all
+    await expect(more.filter({ hasText: 'Kiswahili' }).locator('.lp-badge')).toHaveText([AR.badgeNoTafsir, AR.badgeSomeHadithAr])
     // Ordered by the Arabic name with the browser's Intl.Collator('ar'); line 2 hidden where it equals line 1
     // (Arabic); the two corrections.
     const firstSubs = await all.locator('.lp-sub').allTextContents()
@@ -294,7 +296,7 @@ test.describe('a language not served (LangNotFound)', () => {
     expect(posted).toHaveLength(1)
   })
 
-  test('«ألباني»: its «أل» is not the article (Albanian itself since add-on 0072-add60 §7); «الإيطالية» and «إيطالية» are one request', async ({ page }) => {
+  test('«ألباني»: its «أل» is not the article (Albanian itself since add-on 0072-add60 §7); «اليونانية» and «يونانية» are one request', async ({ page }) => {
     const posted: unknown[] = []
     await page.route('**/api/lang-request', (r) => {
       posted.push(r.request().postDataJSON())
@@ -308,16 +310,17 @@ test.describe('a language not served (LangNotFound)', () => {
     await shot(page, 'LangSearch-albanian')
     await pageCheck(page)
     await contrastCheck(page)
-    // A language not served, its «ال» dropped: one request text with or without it.
+    // A language not served, its «ال» dropped: one request text with or without it (Greek; Italian is served since
+    // add-on 0072-add158 §1.6).
     await page.getByRole('button', { name: AR.clear }).click()
-    await search(page).fill('الإيطالية')
-    await expect(page.locator('.lp-nf-title')).toHaveText('ما لقينا «الإيطالية» بين لغاتنا الحين')
+    await search(page).fill('اليونانية')
+    await expect(page.locator('.lp-nf-title')).toHaveText('ما لقينا «اليونانية» بين لغاتنا الحين')
     await page.getByRole('button', { name: AR.request }).click()
     await expect(page.getByText(AR.requestSent)).toBeVisible()
     await page.getByRole('button', { name: AR.clear }).click()
-    await search(page).fill('إيطالية')
+    await search(page).fill('يونانية')
     await expect(page.getByText(AR.requestSent)).toBeVisible() // the same text: already sent from this device
-    expect(posted).toEqual([{ text: 'ايطاليه' }])
+    expect(posted).toEqual([{ text: 'يونانيه' }])
   })
 
   test('over the daily limit the server says 429 and the page says so; a name with digits cannot be requested', async ({ page }) => {
