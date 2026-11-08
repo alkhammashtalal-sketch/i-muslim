@@ -1718,7 +1718,9 @@
   "meaningSunnah": "Iz sunneta o značenju imena",
   "share": "Podijeli",
   "shareLabel": "Podijeli „{name}“",
-  "navLabel": "Allahova imena"
+  "navLabel": "Allahova imena",
+  "pairedBy": "Es-Sa‘di ova dva imena spominje zajedno",
+  "pairOpen": "Idi na „{name}“"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikrovi posta",

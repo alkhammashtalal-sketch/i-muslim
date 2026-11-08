@@ -1693,7 +1693,9 @@
   "meaningSunnah": "திருநாமத்தின் பொருள் பற்றி சுன்னாவிலிருந்து",
   "share": "பகிர்",
   "shareLabel": "«{name}» ஐப் பகிர்",
-  "navLabel": "அல்லாஹ்வின் திருநாமங்கள்"
+  "navLabel": "அல்லாஹ்வின் திருநாமங்கள்",
+  "pairedBy": "அஸ்-ஸஅதீ இவ்விரு திருநாமங்களையும் சேர்த்தே கூறுகிறார்",
+  "pairOpen": "«{name}» க்குச் செல்க"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "நோன்பின் அத்கார்",

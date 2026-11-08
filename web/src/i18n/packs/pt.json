@@ -1823,7 +1823,9 @@
   "meaningSunnah": "Da Sunnah sobre o significado do nome",
   "share": "Compartilhar",
   "shareLabel": "Compartilhar «{name}»",
-  "navLabel": "Os Nomes de Allah"
+  "navLabel": "Os Nomes de Allah",
+  "pairedBy": "Al-Saʿdi associa os dois nomes",
+  "pairOpen": "Ir para «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar do jejum",

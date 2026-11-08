@@ -32,6 +32,11 @@ export type NameCardStrings = {
   shareLabel: string
   /** The footer's navigation, for screen readers. */
   navLabel: string
+  /** Add-on 0072-add158 §1.4: over al-Saʿdi's words that pair المعطي and المانع, on each of the two cards («يقرنهما
+   *  السعدي», Talal's words). */
+  pairedBy: string
+  /** Under them: the link to the other name's card, {name} its Arabic name. */
+  pairOpen: string
 }
 
 const ar: NameCardStrings = {
@@ -51,6 +56,8 @@ const ar: NameCardStrings = {
   share: 'شارك',
   shareLabel: 'شارك «{name}»',
   navLabel: 'أسماء الله',
+  pairedBy: 'يقرنهما السعدي',
+  pairOpen: 'انتقل إلى «{name}»',
 }
 
 const en: NameCardStrings = {
@@ -70,6 +77,8 @@ const en: NameCardStrings = {
   share: 'Share',
   shareLabel: 'Share «{name}»',
   navLabel: 'The Names of Allah',
+  pairedBy: 'Al-Saʿdi pairs the two names',
+  pairOpen: 'Go to «{name}»',
 }
 
 const ur: NameCardStrings = {
@@ -89,6 +98,8 @@ const ur: NameCardStrings = {
   share: 'شیئر کریں',
   shareLabel: '«{name}» شیئر کریں',
   navLabel: 'اللہ کے نام',
+  pairedBy: 'السعدی ان دونوں ناموں کو ساتھ ذکر کرتے ہیں',
+  pairOpen: '«{name}» پر جائیں',
 }
 
 const id: NameCardStrings = {
@@ -108,6 +119,8 @@ const id: NameCardStrings = {
   share: 'Bagikan',
   shareLabel: 'Bagikan «{name}»',
   navLabel: 'Nama-nama Allah',
+  pairedBy: 'As-Saʿdi menyebut kedua nama ini bersamaan',
+  pairOpen: 'Buka «{name}»',
 }
 
 const ms: NameCardStrings = {
@@ -127,6 +140,8 @@ const ms: NameCardStrings = {
   share: 'Kongsi',
   shareLabel: 'Kongsi «{name}»',
   navLabel: 'Nama-nama Allah',
+  pairedBy: 'As-Saʿdi menyebut kedua-dua nama ini bersama',
+  pairOpen: 'Pergi ke «{name}»',
 }
 
 const tr: NameCardStrings = {
@@ -146,6 +161,8 @@ const tr: NameCardStrings = {
   share: 'Paylaş',
   shareLabel: '«{name}» paylaş',
   navLabel: 'Allah’ın isimleri',
+  pairedBy: 'Sa‘dî bu iki ismi birlikte zikreder',
+  pairOpen: '«{name}» ismine git',
 }
 
 const fr: NameCardStrings = {
@@ -165,6 +182,8 @@ const fr: NameCardStrings = {
   share: 'Partager',
   shareLabel: 'Partager «{name}»',
   navLabel: 'Les noms d’Allah',
+  pairedBy: 'As-Saʿdi associe ces deux noms',
+  pairOpen: 'Aller à «{name}»',
 }
 
 const es: NameCardStrings = {
@@ -184,6 +203,8 @@ const es: NameCardStrings = {
   share: 'Compartir',
   shareLabel: 'Compartir «{name}»',
   navLabel: 'Los nombres de Al-lah',
+  pairedBy: 'As-Saʿdi une estos dos nombres',
+  pairOpen: 'Ir a «{name}»',
 }
 
 const bn: NameCardStrings = {
@@ -203,6 +224,8 @@ const bn: NameCardStrings = {
   share: 'শেয়ার করুন',
   shareLabel: '«{name}» শেয়ার করুন',
   navLabel: 'আল্লাহর নামসমূহ',
+  pairedBy: 'সা‘দী এ দুটি নাম একসঙ্গে উল্লেখ করেন',
+  pairOpen: '«{name}»-এ যান',
 }
 
 const hi: NameCardStrings = {
@@ -222,6 +245,8 @@ const hi: NameCardStrings = {
   share: 'शेयर करें',
   shareLabel: '«{name}» शेयर करें',
   navLabel: 'अल्लाह के नाम',
+  pairedBy: 'अस-सादी इन दोनों नामों को एक साथ ज़िक्र करते हैं',
+  pairOpen: '«{name}» पर जाएँ',
 }
 
 export const NAME_CARD: Record<Lang, NameCardStrings> = withPacks<NameCardStrings>('web/src/v2/daily/names/strings-name-card.ts#NAME_CARD', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

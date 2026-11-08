@@ -1682,7 +1682,9 @@
   "meaningSunnah": "จากซุนนะฮ์เกี่ยวกับความหมายของพระนาม",
   "share": "แชร์",
   "shareLabel": "แชร์ «{name}»",
-  "navLabel": "พระนาม​ของ​อัลลอฮ์"
+  "navLabel": "พระนาม​ของ​อัลลอฮ์",
+  "pairedBy": "อัสสะอ์ดีย์กล่าวถึงพระนามทั้งสองนี้คู่กัน",
+  "pairOpen": "ไปที่ «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "อัซการการถือศีลอด",

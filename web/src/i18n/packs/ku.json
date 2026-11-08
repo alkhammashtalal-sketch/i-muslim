@@ -1686,7 +1686,9 @@
   "meaningSunnah": "لە سوننەتەوە دەربارەی واتای ناوەکە",
   "share": "هاوبەشکردن",
   "shareLabel": "«{name}» هاوبەش بکە",
-  "navLabel": "ناوەکانی خوا"
+  "navLabel": "ناوەکانی خوا",
+  "pairedBy": "سەعدی ئەم دوو ناوە پێکەوە دەهێنێت",
+  "pairOpen": "بڕۆ بۆ «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "زیکرەکانی ڕۆژوو",

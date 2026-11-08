@@ -1685,7 +1685,9 @@
   "meaningSunnah": "ስለ ስሙ ትርጉም ከሱና",
   "share": "አጋራ",
   "shareLabel": "«{name}»ን አጋራ",
-  "navLabel": "የአላህ ስሞች"
+  "navLabel": "የአላህ ስሞች",
+  "pairedBy": "አስ-ሰዕዲ ሁለቱን ስሞች አጣምሮ ይጠቅሳቸዋል",
+  "pairOpen": "ወደ «{name}» ይሂዱ"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "የጾም አዝካር",

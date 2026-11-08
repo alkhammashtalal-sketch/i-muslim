@@ -1780,7 +1780,9 @@
   "meaningSunnah": "Từ Sunnah về ý nghĩa của tên gọi",
   "share": "Chia sẻ",
   "shareLabel": "Chia sẻ «{name}»",
-  "navLabel": "Các tên gọi của Allah"
+  "navLabel": "Các tên gọi của Allah",
+  "pairedBy": "Al-Saʿdi ghép đôi hai tên gọi này",
+  "pairOpen": "Đến «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Azkar nhịn chay",

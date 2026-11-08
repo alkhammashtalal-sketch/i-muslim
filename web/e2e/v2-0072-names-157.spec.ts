@@ -11,7 +11,7 @@ import { expect, test, type Page } from '@playwright/test'
 //   BASE_URL=http://localhost:5231 npx playwright test v2-0072-names-157 --project=mobile
 test.use({ serviceWorkers: 'block' })
 const ROOT = path.resolve(import.meta.dirname, '../..')
-type Entry = { n: number; name: string; num: [number, number] | null; readings: unknown }
+type Entry = { n: number; name: string; num: [number, number] | null; readings: unknown; pair?: unknown }
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/names-daily.json'), 'utf8')) as { count: number; epoch: string; entries: Entry[]; appendix: { n: number; name: string; note: string }[] }
 const QUOTED = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/names-quoted.json'), 'utf8')).entries as Record<string, Record<string, unknown>>
 const ar = (n: number) => new Intl.NumberFormat('ar-SA-u-nu-arab', { useGrouping: false }).format(n)
@@ -21,9 +21,10 @@ async function names(page: Page) {
     const u = new URL(route.request().url())
     const n = DATA.entries.length
     const one = (k: number) => {
-      const { readings, ...entry } = DATA.entries[k]
+      // `pair` (add-on 0072-add158 §1.4) beside the readings, never inside the entry, as the server sends it.
+      const { readings, pair, ...entry } = DATA.entries[k]
       const q = QUOTED[String(entry.n)]
-      return { entry, readings, ...(q ? { quoted: { meaning: q.meaning, easy: q.easy, deep: q.deep } } : {}) }
+      return { entry, readings, ...(pair ? { pair } : {}), ...(q ? { quoted: { meaning: q.meaning, easy: q.easy, deep: q.deep } } : {}) }
     }
     const ref = (k: number) => ({ n: DATA.entries[(k + n) % n].n, name: DATA.entries[(k + n) % n].name })
     let body: unknown
@@ -45,11 +46,11 @@ test.beforeEach(async ({ page }) => {
   await names(page)
 })
 
-test('the names page: all 99 numbered, 1 to 99, on 98 rows; a pair on one row; الحفي and المحسن no longer in the appendix', async ({ page }) => {
+test('the names page: all 99 numbered, 1 to 99, on 99 rows (add158: المانع the last, no number); a pair on one row; الحفي and المحسن no longer in the appendix', async ({ page }) => {
   await page.goto('/today/names?lang=ar&theme=light')
   const list = page.getByTestId('names-list')
-  await expect(list.locator('li')).toHaveCount(98)
-  await expect(page.getByTestId('names-order')).toContainText(ar(98))
+  await expect(list.locator('li')).toHaveCount(99)
+  await expect(page.getByTestId('names-order')).toContainText(ar(99))
   const nums = await list.locator('.nm-n').allTextContents()
   const shown = nums.flatMap((t) => {
     const m = t.split('–').map((x) => Number(x.replace(/[٠-٩]/g, (c) => String(c.charCodeAt(0) - 0x660))))
@@ -60,6 +61,8 @@ test('the names page: all 99 numbered, 1 to 99, on 98 rows; a pair on one row; �
   await expect(list.locator('a[data-n="97"] .nm-n')).toHaveText(ar(98))
   await expect(list.locator('a[data-n="98"] .nm-n')).toHaveText(ar(99))
   await expect(list.locator('a[data-n="97"]')).toContainText('الحفي')
+  await expect(list.locator('a[data-n="99"]')).toContainText('المانع')
+  await expect(list.locator('a[data-n="99"] .nm-n')).toHaveText('')
   await expect(page.getByTestId('names-appendix').locator('.nm-name')).not.toContainText(['الحفي', 'المحسن'])
 })
 

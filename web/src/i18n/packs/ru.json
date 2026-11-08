@@ -1704,7 +1704,9 @@
   "meaningSunnah": "Из Сунны о смысле имени",
   "share": "Поделиться",
   "shareLabel": "Поделиться «{name}»",
-  "navLabel": "Имена Аллаха"
+  "navLabel": "Имена Аллаха",
+  "pairedBy": "Ас-Саади упоминает эти два имени вместе",
+  "pairOpen": "Перейти к «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Азкары поста",

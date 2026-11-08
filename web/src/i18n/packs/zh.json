@@ -1665,7 +1665,9 @@
   "meaningSunnah": "圣行中关于这个尊名含义的内容",
   "share": "分享",
   "shareLabel": "分享“{name}”",
-  "navLabel": "安拉的尊名"
+  "navLabel": "安拉的尊名",
+  "pairedBy": "赛阿迪将这两个尊名并提",
+  "pairOpen": "前往“{name}”"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斋戒记念词",

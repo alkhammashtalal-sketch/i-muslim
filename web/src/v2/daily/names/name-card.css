@@ -591,6 +591,19 @@
   margin: 8px 0 0;
   line-height: 1.8;
 }
+/* Add-on 0072-add158 §1.4: «يقرنهما السعدي» on المعطي and المانع, at the head of the meaning: al-Saʿdi's words in their
+   quote box, framed as the matter of more than one view is, and the way to the other name under them. */
+.nc-pair {
+  margin: 0 0 18px;
+  padding: 14px;
+  border: 1px solid var(--nc-gold);
+  border-radius: 18px;
+  background: var(--nc-leaf);
+}
+.nc-pair-go {
+  margin: 10px 0 0;
+  line-height: 1.8;
+}
 /* Add-on 0072-add157 §1.2: the readings from the scholars' quoted words, each part under its label, a plain sentence of
    ours above the words it simplifies (the quote beside it, never a sentence without its basis). */
 .nc-qpart + .nc-qpart,

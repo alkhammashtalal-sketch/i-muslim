@@ -1757,7 +1757,9 @@
   "meaningSunnah": "Lati inu Sunnah lori itumọ orukọ naa",
   "share": "Pin",
   "shareLabel": "Pin «{name}»",
-  "navLabel": "Awọn Orukọ Allahu"
+  "navLabel": "Awọn Orukọ Allahu",
+  "pairedBy": "Al-Saʿdi so awọn orukọ mejeeji pọ",
+  "pairOpen": "Lọ si «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Awọn iranti awẹ",

@@ -1691,7 +1691,9 @@
   "meaningSunnah": "Исм маъноси ҳақида суннатдан",
   "share": "Улашиш",
   "shareLabel": "«{name}»ни улашиш",
-  "navLabel": "Аллоҳнинг исмлари"
+  "navLabel": "Аллоҳнинг исмлари",
+  "pairedBy": "Саъдий бу икки исмни бирга зикр қилади",
+  "pairOpen": "«{name}» исмига ўтиш"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Рўза зикрлари",

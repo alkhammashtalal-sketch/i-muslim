@@ -47,7 +47,7 @@ import { loadGlobalOffset, loadHijriOffset } from '../store'
 import { totalOffset } from '../../../daily/hijri'
 import { getToolHadith, type ToolHadith } from '../api'
 import { cardPlan, contextRequired, contextText, heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteOrigin, quoteSite, quoteSource, riyadhNoon, shownCount, shownQuotes, type SectionKey } from './name-card-model'
-import { getNameAyah, NAMES_PATH, namePath, numLabel, type NameEnriched, type NameEntry, type NameQuote, type NameQuoted, type NameReadings, type NameRef, type QuotedItem } from './name-day-api'
+import { getNameAyah, NAMES_PATH, namePath, numLabel, type NameEnriched, type NameEntry, type NamePair, type NameQuote, type NameQuoted, type NameReadings, type NameRef, type QuotedItem } from './name-day-api'
 import { AyahMeaning, Readings, type Loaded } from './NameEntry'
 import { NameKhilafBox } from './NameKhilaf'
 import { bookNamesOf, NameSheet, useSuraNames, type Name } from './Names'
@@ -63,7 +63,7 @@ export const SHAMSA_SRC = '/art/medallion.png'
 const DISC = 300 / 660
 
 /** `sunnah`: the hadith `meaningHadith` names, read by its id (NameEntry.tsx loadMeaningHadith), or none. */
-export type CardData = { entry: NameEntry; count: number; readings?: NameReadings; quoted?: NameQuoted; prev?: NameRef; next?: NameRef; sunnah?: ToolHadith | null } & NameEnriched
+export type CardData = { entry: NameEntry; count: number; readings?: NameReadings; quoted?: NameQuoted; pair?: NamePair; prev?: NameRef; next?: NameRef; sunnah?: ToolHadith | null } & NameEnriched
 
 type Props = {
   mode: 'home' | 'page'
@@ -412,6 +412,28 @@ function QuotedRef({ it }: { it: Extract<QuotedItem, { kind: 'ayah' | 'hadith' }
   return x ? <Quoted x={x} label={x.label} /> : null
 }
 
+/** «يقرنهما السعدي» (add-on 0072-add158 §1.4) on المعطي and on المانع, at the head of «معنى الاسم عند العلماء»: the
+ *  label in the reader's language, al-Saʿdi's words that pair the two names letter for letter with his book, page and
+ *  link (Arabic in every interface, as every quote), and the way to the other name's card. */
+function PairLine({ pair, home }: { pair: NamePair; home: boolean }) {
+  const { lang } = useI18n()
+  const c = NAME_CARD[lang] ?? NAME_CARD.ar
+  const to = namePath(pair.n)
+  return (
+    <div className="nc-pair" data-part="pair" data-testid="name-pair" data-n={pair.n}>
+      <p className="nd-label nc-label" lang={lang}>
+        {c.pairedBy}
+      </p>
+      <Quote q={pair.quote} />
+      <p className="nc-pair-go" lang={lang}>
+        <a className="nc-link" href={to} onClick={go(to, home)} data-testid="name-pair-link">
+          {fill(c.pairOpen, { name: pair.name })}
+        </a>
+      </p>
+    </div>
+  )
+}
+
 /** One part of the quoted readings («المعنى», «قراءة ميسرة», «قراءة أعمق», add-on 0072-add157 §1.2): each sentence a
  *  scholar's words with their source, or a plain sentence of ours with the words it simplifies beside it. */
 function QuotedPart({ label, items, part }: { label: string; items: QuotedItem[]; part: string }) {
@@ -719,7 +741,16 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
           </Section>
         )}
         {n('meaning') > 0 && (
-          <Section k="meaning" title={c.meaning} sub={quoteNote}>
+          <Section
+            k="meaning"
+            title={c.meaning}
+            sub={
+              <>
+                {quoteNote}
+                {data.pair && <PairLine pair={data.pair} home={home} />}
+              </>
+            }
+          >
             {meaningItems.slice(0, n('meaning')).map((x, i) =>
               x.kind === 'hadith' ? (
                 <div key={`h${x.h.id}`} className="nd-part nc-item nc-sunnah" data-part="meaning-hadith" data-id={x.h.id}>

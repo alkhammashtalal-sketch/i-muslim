@@ -1729,7 +1729,9 @@
   "meaningSunnah": "Kutoka Sunna kuhusu maana ya jina",
   "share": "Shiriki",
   "shareLabel": "Shiriki «{name}»",
-  "navLabel": "Majina ya Allah"
+  "navLabel": "Majina ya Allah",
+  "pairedBy": "As-Sa‘di huyataja majina haya mawili pamoja",
+  "pairOpen": "Nenda kwa «{name}»"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkari za funga",
