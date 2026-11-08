@@ -250,6 +250,12 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html",
+   "quote": "وقال: الكبير المتعال… فكل شيء تحت قهره وسلطانه وعظمته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html",
    "quote": "وكل ما عبد من دونه تعالى فهو باطل; لأنه لا يملك ضرا ولا نفعا",
    "status": 200,
    "found": true
@@ -303,14 +309,62 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
+   "quote": "قال ابن عباس، وعطاء، وعطية، وقتادة، ومطر الوراق: مقيتا أي: حفيظا. وقال مجاهد: شهيدا",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
+   "quote": "من يشفع شفاعة حسنة يكن له نصيب منها أي: من سعى في أمر، فترتب عليه خير، كان له نصيب من ذلك",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
+   "quote": "وقال الضحاك: المقيت: الرزاق",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
+   "quote": "وقال سعيد بن جبير، والسدي، وابن زيد: قديرا",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html",
    "quote": "فأولئك عسى الله أن يعفو عنهم أي: يتجاوز عنهم بترك الهجرة، وعسى من الله موجبة",
    "status": 200,
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
+   "quote": "عند مليك مقتدر أي: عند الملك العظيم الخالق للأشياء كلها ومقدرها، وهو مقتدر على ما يشاء مما يطلبون ويريدون",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
+   "quote": "في مقعد صدق أي: في دار كرامة الله ورضوانه وفضله وامتنانه وجوده وإحسانه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
+   "quote": "وهو مقتدر على ما يشاء مما يطلبون ويريدون",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
    "quote": "الجبار المتكبر أي: الذي لا تليق الجبرية إلا له، ولا التكبر إلا لعظمته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+   "quote": "الذي لا تليق الجبرية إلا له، ولا التكبر إلا لعظمته",
    "status": 200,
    "found": true
   },
@@ -333,8 +387,38 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+   "quote": "المؤمن قال الضحاك عن ابن عباس: أي أمن خلقه من أن يظلمهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+   "quote": "قال الضحاك عن ابن عباس: أي أمن خلقه من أن يظلمهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+   "quote": "وقال قتادة: أمن بقوله: إنه حق. وقال ابن زيد: صدق عباده المؤمنين في إيمانهم به",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+   "quote": "وقال قتادة: المتكبر: يعني عن كل سوء",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
    "quote": "أي: الذي إذا أراد شيئا قال له: كن، فيكون على الصفة التي يريد، والصورة التي يختار",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+   "quote": "أي: الذي ينفذ ما يريد إيجاده على الصفة التي يريدها",
    "status": 200,
    "found": true
   },
@@ -352,7 +436,25 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+   "quote": "الذي إذا أراد شيئا قال له: كن، فيكون على الصفة التي يريد، والصورة التي يختار",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
    "quote": "فالخلق: التقدير. والفري: التنفيذ",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+   "quote": "كقوله: في أي صورة ما شاء ركبك",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+   "quote": "ولهذا قال: المصور أي: الذي ينفذ ما يريد إيجاده على الصفة التي يريدها",
    "status": 200,
    "found": true
   },
@@ -431,6 +533,30 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
    "quote": "فاستغفروه مما صدر منكم، من الكفر، والشرك، والمعاصي، وأقلعوا عنها، ثم توبوا إليه أي: ارجعوا إليه بالتوبة النصوح، والإنابة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
+   "quote": "أي: لا تزال رحمته وإحسانه وبركاته، وهي: الزيادة من خيره وإحسانه، وحلول الخير الإلهي على العبد",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
+   "quote": "إنه حميد مجيد أي: حميد الصفات، لأن صفاته صفات كمال، حميد الأفعال لأن أفعاله إحسان، وجود، وبر، وحكمة، وعدل، وقسط.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
+   "quote": "مجيد، والمجد: هو عظمة الصفات وسعتها، فله صفات الكمال، وله من كل صفة كمال أكملها وأتمها وأعمها.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
+   "quote": "وله من كل صفة كمال أكملها وأتمها وأعمها.",
    "status": 200,
    "found": true
   },
@@ -641,6 +767,12 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
    "quote": "وفي هذه الآية وما أشبهها، رد على القدرية القائلين بأن أفعالهم غير داخلة في قدرة الله تعالى",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
+   "quote": "وهو تعالى محيط بهم، قدرة وعلما فلا يفوتونه ولا يعجزونه، بل يحفظ عليهم أعمالهم، ويجازيهم عليها أتم الجزاء.",
    "status": 200,
    "found": true
   },
@@ -945,6 +1077,54 @@
    "found": true
   },
   {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
+   "quote": "أي: الجميع ملكه وعبيده، فهم المملوكون وهو المالك المتفرد بتدبيرهم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
+   "quote": "وقد أحاط علمه بجميع المعلومات، وبصره بجميع المبصرات، وسمعه بجميع المسموعات",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
+   "quote": "ونفذت مشيئته وقدرته بجميع الموجودات، ووسعت رحمته أهل الأرض والسماوات، وقهر بعزه وقهره كل مخلوق، ودانت له جميع الأشياء.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
+   "quote": "وهذه الآية الكريمة فيها بيان إحاطة الله تعالى بجميع الأشياء",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
+   "quote": "أي: شاهدًا حفيظًا حسيبًا على هذه الأعمال",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
+   "quote": "ففي هذا الحث العظيم على التعاون على البر والتقوى، والزجر العظيم عن التعاون على الإثم والعدوان",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
+   "quote": "فمن شفع غيره وقام معه على أمر من أمور الخير... كان له نصيب من شفاعته بحسب سعيه وعمله ونفعه... ومَنْ عاون غيره على أمر من الشر كان عليه كفل من الإثم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
+   "quote": "وكان الله على كل شيء مقيتا أي: شاهدًا حفيظًا حسيبًا على هذه الأعمال، فيجازي كُلًّا ما يستحقه.",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya86.html",
    "quote": "إن الله كان على كل شيء حسيبا فيحفظ على العباد أعمالهم، حسنها وسيئها، صغيرها وكبيرها، ثم يجازيهم بما اقتضاه فضله وعدله وحكمه المحمود",
    "status": 200,
@@ -1024,6 +1204,12 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
+   "quote": "أي: الذي له القوة والقدرة كلها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
    "quote": "إن الله هو الرزاق أي: كثير الرزق، الذي ما من دابة في الأرض ولا في السماء إلا على الله رزقها، ويعلم مستقرها ومستودعها",
    "status": 200,
    "found": true
@@ -1036,13 +1222,43 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
+   "quote": "ذو القوة المتين أي: الذي له القوة والقدرة كلها، الذي أوجد بها الأجرام العظيمة، السفلية والعلوية، وبها تصرف في الظواهر والبواطن",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
+   "quote": "فلا يفوته منهم أحد، ويعلم ما تنقص الأرض منهم، فسبحان القوي المتين.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
+   "quote": "ولا يعجزه هارب، ولا يخرج عن سلطانه أحد",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
    "quote": "ومن قدرته وقوته، أنه يبعث الأموات بعد ما مزقهم البلى",
    "status": 200,
    "found": true
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
+   "quote": "ومن قدرته وقوته، أنه يبعث الأموات بعد ما مزقهم البلى، وعصفت بترابهم الرياح، وابتلعتهم الطيور والسباع",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
    "quote": "ومن قوته، أنه أوصل رزقه إلى جميع العالم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
+   "quote": "ونفذت مشيئته في جميع البريات، فما شاء الله كان، وما لم يشأ لم يكن",
    "status": 200,
    "found": true
   },
@@ -1061,6 +1277,18 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura52-aya28.html",
    "quote": "وهذا شامل لدعاء العبادة ودعاء المسألة أي: لم نزل نتقرب إليه بأنواع القربات وندعوه في سائر الأوقات",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya55.html",
+   "quote": "جعلنا الله منهم، ولا حرمنا خير ما عنده بشر ما عندنا.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya55.html",
+   "quote": "فلا تسأل بعد هذا عما يعطيهم ربهم من كرامته وجوده، ويمدهم به من إحسانه ومنته",
    "status": 200,
    "found": true
   },
@@ -1126,6 +1354,12 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+   "quote": "أي: المصدق لرسله وأنبيائه بما جاءوا به، بالآيات البينات",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
    "quote": "أي: المقدس السالم من كل عيب وآفة ونقص",
    "status": 200,
    "found": true
@@ -1150,7 +1384,25 @@
   },
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+   "quote": "المؤمن أي: المصدق لرسله وأنبيائه بما جاءوا به، بالآيات البينات، والبراهين القاطعات، والحجج الواضحات.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
    "quote": "المتكبر الذي له الكبرياء والعظمة، المتنزه عن جميع العيوب والظلم والجور.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+   "quote": "المتنزه عن جميع العيوب والظلم والجور.",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+   "quote": "سبحان الله عما يشركون وهذا تنزيه عام عن كل ما وصفه به من أشرك به وعانده.",
    "status": 200,
    "found": true
   },
@@ -1169,6 +1421,12 @@
   {
    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
    "quote": "أن جميع من في السماوات والأرض مفتقرون إليه على الدوام، يسبحون بحمده، ويسألونه حوائجهم، فيعطيهم من فضله وكرمه ما تقتضيه رحمته وحكمته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
+   "quote": "المصور للمصورات",
    "status": 200,
    "found": true
   },
@@ -1419,6 +1677,78 @@
    "found": true
   },
   {
+   "url": "https://shamela.ws/book/10090/110#p4",
+   "quote": "المتكبر عن السوء، والنقص، والعيوب لعظمته، وكبريائه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/110#p7",
+   "quote": "من أسمائه المجيب لدعوة الداعين، وسؤال السائلين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/110#p7",
+   "quote": "من أسمائه المجيب لدعوة الداعين، وسؤال السائلين، وعباده المستجيبين، وإجابته نوعان",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/110#p8",
+   "quote": "إجابة عامة لكل من دعاه دعاء عبادة أو دعاء مسألة قال تعالى: ﴿وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ﴾",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/111#p2",
+   "quote": "منها دعوة المضطر الذي وقع في شدة وكربة عظيمة، فإن الله يجيب دعوته",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/111#p2",
+   "quote": "والتوسل إلى الله بأحب الوسائل إليه من أسمائه، وصفاته، ونعمه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/111#p2",
+   "quote": "وسبب ذلك شدة الافتقار إلى الله، وقوة الانكسار، وانقطاع تعلقه بالمخلوقين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/111#p2",
+   "quote": "وكذلك دعوة المريض، والمظلوم، والصائم، والوالد على ولده، أو له في الأوقات والأحوال الشريفة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/112#p3",
+   "quote": "المجيد الذي له المجد العظيم، والمجد هو عظمة الصفات،",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/113#p1",
+   "quote": "فهو العليم الكامل في علمه، الرحيم الذي وسعت رحمته كل شيء، القدير الذي لا يعجزه شيء",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/113#p1",
+   "quote": "وسعتها فكل وصف من أوصافه عظيم شأنه فهو العليم الكامل في علمه، الرحيم الذي وسعت رحمته كل شيء، القدير الذي لا يعجزه شيء",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/113#p3",
+   "quote": "المحيط بكل شيء علماً، وقدرة، ورحمة، وقهرا",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://shamela.ws/book/10090/115#p3",
    "quote": "المقدم والمؤخر من أسمائه الحسنى المزدوجة المتقابلة التي لا يطلق واحد بمفرده على الله إلا مقروناً بالآخر فإن الكمال من اجتماعهما فهو تعالى المقدم لمن شاء والمؤخر لمن شاء بحكمته",
    "status": 200,
@@ -1445,6 +1775,36 @@
   {
    "url": "https://shamela.ws/book/10090/115#p5",
    "quote": "ويكون شرعياً كما فضل الأنبياء على الخلق، وفضل بعضهم على بعض، وفضل بعض عباده على بعض، وقدمهم في العلم، والإيمان، والعمل، والأخلاق",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/116#p3",
+   "quote": "المقيت الذي أوصل إلى كل موجود مابه يقتات وأوصل إليها أرزاقها",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/116#p3",
+   "quote": "المقيت الذي أوصل إلى كل موجود مابه يقتات وأوصل إليها أرزاقها وصرفها كيف يشاء بحكمه وحمده",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/116#p9",
+   "quote": "الذي أرسل رسله وأنزل كتبه بالآيات، والبراهين",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/116#p9",
+   "quote": "المؤمن الذي أثنى على نفسه بصفات الكمال، وبكمال الجلال والجمال",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/116#p9",
+   "quote": "المؤمن الذي أثنى على نفسه بصفات الكمال، وبكمال الجلال والجمال، الذي أرسل رسله وأنزل كتبه بالآيات، والبراهين وصدق رسله بكل آية وبرهان، يدل على صدقهم وصحة ماجاؤا به",
    "status": 200,
    "found": true
   },
@@ -1527,6 +1887,12 @@
    "found": true
   },
   {
+   "url": "https://shamela.ws/book/10090/21#p1",
+   "quote": "ومثل الحميد المجيد، فإن الحميد الاسم الذي دل على جميع المحامد والكمالات لله تعالى، والمجيد الذي دل على أوصاف العظمة والجلال",
+   "status": 200,
+   "found": true
+  },
+  {
    "url": "https://shamela.ws/book/10090/21#p3",
    "quote": "ومثل اسمه العظيم الكبير الذي له جميع معاني العظمة والكبرياء في ذاته وأسمائه وصفاته، وله جميع معاني التعظيم من خواص خلقه.",
    "status": 200,
@@ -1576,6 +1942,12 @@
   },
   {
    "url": "https://shamela.ws/book/10090/24#p2",
+   "quote": "وذلك دال على أن جميع معاني العلو ثابتة لله من كل وجه",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/24#p2",
    "quote": "وذلك دال على أن جميع معاني العلو ثابتة لله من كل وجه، فله علو الذات",
    "status": 200,
    "found": true
@@ -1601,6 +1973,12 @@
   {
    "url": "https://shamela.ws/book/10090/24#p3",
    "quote": "وهو أنه مستو على عرشه، فوق جميع خلقه، مباين لهم، وهو مع هذا مطلع على أحوالهم، مشاهد لهم، مدبر لأمورهم الظاهرة والباطنة",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/24#p3",
+   "quote": "وهو مع هذا مطلع على أحوالهم، مشاهد لهم، مدبر لأمورهم الظاهرة والباطنة",
    "status": 200,
    "found": true
   },
@@ -1769,6 +2147,12 @@
   {
    "url": "https://shamela.ws/book/10090/28#p4",
    "quote": "الذي خلق جميع الموجودات وبرأها، وسواها بحكمته، وصورها بحمده وحكمته، وهو لم يزل ولا يزال على هذا الوصف العظيم",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/28#p4",
+   "quote": "وصورها بحمده وحكمته",
    "status": 200,
    "found": true
   },
@@ -3197,6 +3581,12 @@
   {
    "url": "https://shamela.ws/book/10090/96#p4",
    "quote": "القدير: كامل القدرة بقدرته أوجد الموجودات، وبقدرته دبرها، بقدرته سواها وأحكمها، وبقدرته يحيي ويميت، ويبعث العباد للجزاء",
+   "status": 200,
+   "found": true
+  },
+  {
+   "url": "https://shamela.ws/book/10090/96#p4",
+   "quote": "وبقدرته يحيي ويميت، ويبعث العباد للجزاء",
    "status": 200,
    "found": true
   },
