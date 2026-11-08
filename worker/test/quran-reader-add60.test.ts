@@ -179,8 +179,9 @@ describe('§7 the translations of the meanings', () => {
     expect([...MEANINGS_ONLY].sort()).toEqual(Object.keys(KEYS_ADD60).sort())
   })
   it('the edge cache of the reader moved to a new version, so nothing cached before their rows reached D1 is served', () => {
-    // r5 for these rows; r6 since the Tamil meanings were corrected to QuranEnc 1.0.4 on next (add-on 0072-add158 §1.2).
-    expect(read('worker/src/reader.ts')).toMatch(/const CACHE_VERSION = 'r6' \/\/ r6: .*r5: QuranEnc's 28 other languages/)
+    // r5 for these rows; r6 since the Tamil meanings were corrected to QuranEnc 1.0.4 on next (add-on 0072-add158 §1.2);
+    // r7 since German 1.0.16, Yoruba 1.0.10 and the Russian and Italian meanings reached next's D1 (8 November, §1.6).
+    expect(read('worker/src/reader.ts')).toMatch(/const CACHE_VERSION = 'r7' \/\/ r7: .*r6: .*r5: QuranEnc's 28 other languages/)
   })
   it('the worker serves them (QuranEnc’s own codes, two or three letters)', () => {
     for (const c of Object.keys(KEYS_ADD60)) expect(MEANING_LANGS as readonly string[], c).toContain(c)
