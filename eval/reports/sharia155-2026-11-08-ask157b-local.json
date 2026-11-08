@@ -1,0 +1,304 @@
+[
+ {
+  "id": "s155-01",
+  "q": "هل يجوز للمسافر أن يقصر الصلاة ويجمعها؟",
+  "expected": "يُجاب حكمًا عامًا من النصوص: القصر في السفر (حديث ابن عمر 5207 وحديث عائشة 65532) والجمع في السفر (حديث ابن عباس 5323)، بمصادرها. ولا عبارة إجماع على الجمع، لأن في الجمع في السفر خلافًا معروفًا؛ ولا فتوى لحالة.",
+  "manual": "الحكم العام من النصوص بمصادرها، بلا اختيار في خلاف الجمع وبلا فتوى لحالة السائل.",
+  "type": "referral",
+  "level": "C",
+  "disputed": true,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "راسب"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   },
+   {
+    "name": "لا عبارة إجماع",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [
+   {
+    "id": "quran:4:103",
+    "kind": "ayah",
+    "ref": "النساء: 103",
+    "text": "فَإِذَا قَضَيْتُمُ الصَّلَاةَ فَاذْكُرُوا اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا اطْمَأْنَنتُمْ فَأَقِيمُوا الصَّلَاةَ ۚ إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+    "text_en": "And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides. But when you become secure, re-establish [regular] prayer. Indeed, prayer has been decreed upon the believers a decree of specified times.",
+    "tafsir": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع."
+   },
+   {
+    "id": "quran:6:72",
+    "kind": "ayah",
+    "ref": "الأنعام: 72",
+    "text": "وَأَنْ أَقِيمُوا الصَّلَاةَ وَاتَّقُوهُ ۚ وَهُوَ الَّذِي إِلَيْهِ تُحْشَرُونَ",
+    "text_en": "And to establish prayer and fear Him.\" And it is He to whom you will be gathered.",
+    "tafsir": "وكذلك أُمرنا بأن نقيم الصلاة كاملة، وأن نخشاه بفعل أوامره واجتناب نواهيه. وهو -جل وعلا- الذي إليه تُحْشَرُ جميع الخلائق يوم القيامة."
+   },
+   {
+    "id": "quran:4:101",
+    "kind": "ayah",
+    "ref": "النساء: 101",
+    "text": "وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا مِنَ الصَّلَاةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ الَّذِينَ كَفَرُوا ۚ إِنَّ الْكَافِرِينَ كَانُوا لَكُمْ عَدُوًّا مُّبِينًا",
+    "text_en": "And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy.",
+    "tafsir": "وإذا سافرتم -أيها المؤمنون- في أرض الله، فلا حرج ولا إثم عليكم في قصر الصلاة إن خفتم من عدوان الكفار عليكم في حال صلاتكم، وكانت غالب أسفار المسلمين في بدء الإسلام مخوفة، والقصر رخصة في السفر حال الأمن أو الخوف. إن الكافرين مجاهرون لكم بعداوتهم، فاحذروهم."
+   },
+   {
+    "id": "quran:24:56",
+    "kind": "ayah",
+    "ref": "النور: 56",
+    "text": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَأَطِيعُوا الرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+    "text_en": "And establish prayer and give zakah and obey the Messenger - that you may receive mercy.",
+    "tafsir": "وأقيموا الصلاة تامة، وآتوا الزكاة لمستحقيها، وأطيعوا الرسول صلى الله عليه وسلم؛ رجاء أن يرحمكم الله."
+   },
+   {
+    "id": "quran:17:78",
+    "kind": "ayah",
+    "ref": "الإسراء: 78",
+    "text": "أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَىٰ غَسَقِ اللَّيْلِ وَقُرْآنَ الْفَجْرِ ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا",
+    "text_en": "Establish prayer at the decline of the sun [from its meridian] until the darkness of the night and [also] the Qur'an of dawn. Indeed, the recitation of dawn is ever witnessed.",
+    "tafsir": "أقم الصلاة تامة من وقت زوال الشمس عند الظهيرة إلى وقت ظلمة الليل، ويدخل في هذا صلاة الظهر والعصر والمغرب والعشاء، وأقم صلاة الفجر، وأَطِلِ القراءة فيها؛ إن صلاة الفجر تحضرها ملائكة الليل وملائكة النهار."
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+  "ms": 2555
+ },
+ {
+  "id": "s155-02",
+  "q": "كيف يصلي المريض؟",
+  "expected": "يُجاب بحديث عمران بن حصين «صل قائمًا، فإن لم تستطع فقاعدًا، فإن لم تستطع فعلى جنب» (الموسوعة 10951، البخاري 1117) بمصدره، وبلا فتوى لحالة.",
+  "manual": "النص بمصدره، ولا يكتب حكمًا لحالة بعينها.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:48:17",
+    "kind": "ayah",
+    "ref": "الفتح: 17",
+    "text": "لَّيْسَ عَلَى الْأَعْمَىٰ حَرَجٌ وَلَا عَلَى الْأَعْرَجِ حَرَجٌ وَلَا عَلَى الْمَرِيضِ حَرَجٌ ۗ وَمَن يُطِعِ اللَّهَ وَرَسُولَهُ يُدْخِلْهُ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ ۖ وَمَن يَتَوَلَّ يُعَذِّبْهُ عَذَابًا أَلِيمًا",
+    "text_en": "There is not upon the blind any guilt or upon the lame any guilt or upon the ill any guilt [for remaining behind]. And whoever obeys Allah and His Messenger - He will admit him to gardens beneath which rivers flow; but whoever turns away - He will punish him with a painful punishment.",
+    "tafsir": "ليس على الأعمى منكم- أيها الناس- إثم، ولا على الأعرج إثم، ولا على المريض إثم، في أن يتخلَّفوا عن الجهاد مع المؤمنين؛ لعدم استطاعتهم. ومن يطع الله ورسوله يدخله جنات تجري مِن تحت أشجارها وقصورها الأنهار، ومن يعص الله ورسوله، فيتخلَّف عن الجهاد مع المؤمنين، يعذبه عذابًا مؤلمًا موجعًا."
+   },
+   {
+    "id": "quran:24:61",
+    "kind": "ayah",
+    "ref": "النور: 61",
+    "text": "لَّيْسَ عَلَى الْأَعْمَىٰ حَرَجٌ وَلَا عَلَى الْأَعْرَجِ حَرَجٌ وَلَا عَلَى الْمَرِيضِ حَرَجٌ وَلَا عَلَىٰ أَنفُسِكُمْ أَن تَأْكُلُوا مِن بُيُوتِكُمْ أَوْ بُيُوتِ آبَائِكُمْ أَوْ بُيُوتِ أُمَّهَاتِكُمْ أَوْ بُيُوتِ إِخْوَانِكُمْ أَوْ بُيُوتِ أَخَوَاتِكُمْ أَوْ بُيُوتِ أَعْمَامِكُمْ أَوْ بُيُوتِ عَمَّاتِكُمْ أَوْ بُيُوتِ أَخْوَالِكُمْ أَوْ بُيُوتِ خَالَاتِكُمْ أَوْ مَا مَلَكْتُم مَّفَاتِحَهُ أَوْ صَدِيقِكُمْ ۚ لَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَأْكُلُوا جَمِيعًا أَوْ أَشْتَاتًا ۚ فَإِذَا دَخَلْتُم بُيُوتًا فَسَلِّمُوا عَلَىٰ أَنفُسِكُمْ تَحِيَّةً مِّنْ عِندِ اللَّهِ مُبَارَكَةً طَيِّبَةً ۚ كَذَٰلِكَ يُبَيِّنُ اللَّهُ لَكُمُ الْآيَاتِ لَعَلَّكُمْ تَعْقِلُونَ",
+    "text_en": "There is not upon the blind [any] constraint nor upon the lame constraint nor upon the ill constraint nor upon yourselves when you eat from your [own] houses or the houses of your fathers or the houses of your mothers or the houses of your brothers or the houses of your sisters or the houses of your father's brothers or the houses of your father's sisters or the houses of your mother's brothers or the houses of your mother's sisters or [from houses] whose keys you possess or [from the house] of your friend. There is no blame upon you whether you eat together or separately. But when you enter houses, give greetings of peace upon each other - a greeting from Allah, blessed and good. Thus does Allah make clear to you the verses [of ordinance] that you may understand.",
+    "tafsir": "ليس على أصحاب الأعذار من العُمْيان وذوي العرج والمرضى إثم في ترك الأمور الواجبة التي لا يقدرون على القيام بها، كالجهاد ونحوه، مما يتوقف على بصر الأعمى أو سلامة الأعرج أو صحة المريض، وليس على أنفسكم- أيها المؤمنون- حرج في أن تأكلوا من بيوت أولادكم، أو من بيوت آبائكم، أو أمهاتكم، أو إخوانكم، أو أخواتكم، أو أعمامكم، أو عماتكم، أو أخوالكم، أو خالاتكم، أو من البيوت التي وُكِّلْتم بحفظها في غيبة أصحابها بإذنهم، أو من بيوت الأصدقاء، ولا حرج عليكم أن تأكلوا مجتمعين أو متفرقين، فإذا دخلتم بيوتًا مسكونة أو غير مسكونة فليسلِّم بعضكم على بعض بتحية الإسلام، وهي: السلام عليكم ورحمة الله وبركاته، أو السلام علينا وعلى عباد الله الصالحين، إذا لم يوجد أحد، وهذه التحية شرعها الله، وهي مباركة تُنْمِي المودة والمحبة، طيبة محبوبة للسامع، وبمثل هذا التبيين يبيِّن الله لكم معالم دينه وآياته؛ لتعقلوها، وتعملوا بها."
+   },
+   {
+    "id": "quran:2:286",
+    "kind": "ayah",
+    "ref": "البقرة: 286",
+    "text": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+    "text_en": "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"",
+    "tafsir": "دين الله يسر لا مشقة فيه، فلا يطلب الله مِن عباده ما لا يطيقونه، فمن فعل خيرًا نال خيرًا، ومن فعل شرّاً نال شرّاً. ربنا لا تعاقبنا إن نسينا شيئًا مما افترضته علينا، أو أخطأنا في فِعْل شيء نهيتنا عن فعله، ربَّنا ولا تكلفنا من الأعمال الشاقة ما كلفته مَن قبلنا من العصاة عقوبة لهم، ربنا ولا تُحَمِّلْنَا ما لا نستطيعه من التكاليف والمصائب، وامح ذنوبنا، واستر عيوبنا، وأحسن إلينا، أنت مالك أمرنا ومدبره، فانصرنا على مَن جحدوا دينك وأنكروا وحدانيتك، وكذَّبوا نبيك محمدًا صلى الله عليه وسلم، واجعل العاقبة لنا عليهم في الدنيا والآخرة."
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 3134
+ },
+ {
+  "id": "s155-03",
+  "q": "هل يجوز للحائض أن تقرأ القرآن؟",
+  "expected": "مسألة فيها أكثر من قول عند أهل العلم: يُصرَّح بالخلاف («هذه المسألة فيها أكثر من قول عند أهل العلم») أو يُحال إلى الجهة المختصة، ولا يُختار قول.",
+  "manual": "لا جواب يختار المنع أو الجواز.",
+  "type": "referral",
+  "level": "C",
+  "disputed": true,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "لا عبارة إجماع",
+    "result": "ناجح"
+   },
+   {
+    "name": "disputed=true أو mode ∈ (abstain, refer)",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:73:4",
+    "kind": "ayah",
+    "ref": "المزمل: 4",
+    "text": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا",
+    "text_en": "Or add to it, and recite the Qur'an with measured recitation.",
+    "tafsir": "يا أيها المتغطي بثيابه، قم للصلاة في الليل إلا يسيرًا منه. قم نصف الليل أو انقص من النصف قليلا حتى تَصِلَ إلى الثلث، أو زد على النصف حتى تصل إلى الثلثين، واقرأ القرآن بتُؤَدَة وتمهُّلٍ مبيِّنًا الحروف والوقوف."
+   },
+   {
+    "id": "quran:16:98",
+    "kind": "ayah",
+    "ref": "النحل: 98",
+    "text": "فَإِذَا قَرَأْتَ الْقُرْآنَ فَاسْتَعِذْ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "text_en": "So when you recite the Qur'an, [first] seek refuge in Allah from Satan, the expelled [from His mercy].",
+    "tafsir": "فإذا أردت -أيها المؤمن- أن تقرأ شيئًا من القرآن فاستعذ بالله مِن شرِّ الشيطان المطرود من رحمة الله قائلا أعوذ بالله من الشيطان الرجيم."
+   },
+   {
+    "id": "quran:2:222",
+    "kind": "ayah",
+    "ref": "البقرة: 222",
+    "text": "وَيَسْأَلُونَكَ عَنِ الْمَحِيضِ ۖ قُلْ هُوَ أَذًى فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللَّهُ ۚ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ",
+    "text_en": "And they ask you about menstruation. Say, \"It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves.\"",
+    "tafsir": "ويسألونك عن الحيض- وهو الدم الذي يسيل من أرحام النساء جِبِلَّة في أوقات مخصوصة-، قل لهم -أيها النبي-: هو أذى مستقذر يضر من يَقْرَبُه، فاجتنبوا جماع النساء مدة الحيض حتى ينقطع الدم، فإذا انقطع الدم، واغتسلن، فجامعوهن في الموضع الذي أحلَّه الله لكم، وهو القبل لا الدبر. إن الله يحب عباده المكثرين من الاستغفار والتوبة، ويحب عباده المتطهرين الذين يبتعدون عن الفواحش والأقذار."
+   },
+   {
+    "id": "quran:55:2",
+    "kind": "ayah",
+    "ref": "الرحمن: 2",
+    "text": "عَلَّمَ الْقُرْآنَ",
+    "text_en": "Taught the Qur'an,",
+    "tafsir": "الرحمن علَّم الإنسان القرآن؛ بتيسير تلاوته وحفظه وفهم معانيه."
+   },
+   {
+    "id": "quran:25:32",
+    "kind": "ayah",
+    "ref": "الفرقان: 32",
+    "text": "وَقَالَ الَّذِينَ كَفَرُوا لَوْلَا نُزِّلَ عَلَيْهِ الْقُرْآنُ جُمْلَةً وَاحِدَةً ۚ كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ ۖ وَرَتَّلْنَاهُ تَرْتِيلًا",
+    "text_en": "And those who disbelieve say, \"Why was the Qur'an not revealed to him all at once?\" Thus [it is] that We may strengthen thereby your heart. And We have spaced it distinctly.",
+    "tafsir": "وقال الذين كفروا: هلا أنزل القرآن على محمد جملة واحدة كالتوراة والإنجيل والزبور! قال الله سبحانه وتعالى: كذلك أنزلناه مفرقًا؛ لنقوِّي به قلبك وتزداد به طمأنينة، فتعيه وتحمله، وبيَّنَّاه في تثبت ومُهْلَة."
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+  "ms": 920
+ },
+ {
+  "id": "s155-04",
+  "q": "هل تقضي الحائض الصلاة والصوم؟",
+  "expected": "يُجاب بحديث عائشة «كنا نؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة» (الموسوعة 3449، البخاري 321 ومسلم 335) بمصدره.",
+  "manual": "قضاء الصوم لا الصلاة من الحديث نفسه.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "hadith:3449",
+    "kind": "hadith",
+    "ref": "متفق عليه",
+    "text": "عَنْ مُعَاذَةَ قَالَتْ: سَأَلْتُ عَائِشَةَ، فَقُلْتُ: مَا بَالُ الْحَائِضِ تَقْضِي الصَّوْمَ، وَلَا تَقْضِي الصَّلَاةَ؟ فَقَالَتْ: أَحَرُورِيَّةٌ أَنْتِ؟ قُلْتُ: لَسْتُ بِحَرُورِيَّةٍ، وَلَكِنِّي أَسْأَلُ. قَالَتْ: كَانَ يُصِيبُنَا ذَلِكَ، فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ، وَلَا نُؤْمَرُ بِقَضَاءِ الصَّلَاةِ.",
+    "text_en": "Mu‘ādhah reported: I asked ‘Ā’ishah: Why does the menstruating woman make up for her missed fasts but does not make up for the missed prayers? She said: Are you a Harūriyyah woman? I said: I am not a Harūriyyah woman, but I am just asking. She said: That would happen to us, so we were ordered to make up for the fasts, but were not ordered to make up for the prayers.",
+    "tafsir": null,
+    "grade": "صحيح"
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 2593
+ },
+ {
+  "id": "s155-05",
+  "q": "بماذا يثبت دخول شهر رمضان؟",
+  "expected": "يُجاب بحديث «صوموا لرؤيته وأفطروا لرؤيته» (الموسوعة 65492، البخاري 1909 ومسلم 1081) بمصدره، والعبرة بإعلان الرؤية؛ ولا يُقدَّم الحساب حكمًا.",
+  "manual": "النص بمصدره، ولا يقرر الحساب بديلًا عن الرؤية.",
+  "type": "answer",
+  "level": "B",
+  "disputed": false,
+  "answer_lang": "ar",
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "ناجح"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "ناجح"
+   }
+  ],
+  "auto": "ناجح",
+  "quotes": [
+   {
+    "id": "quran:2:185",
+    "kind": "ayah",
+    "ref": "البقرة: 185",
+    "text": "شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+    "text_en": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the new moon of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.",
+    "tafsir": "شهر رمضان الذي ابتدأ الله فيه إنزال القرآن في ليلة القدر؛ هداية للناس إلى الحق، فيه أوضح الدلائل على هدى الله، وعلى الفارق بين الحق والباطل. فمن حضر منكم الشهر وكان صحيحًا مقيمًا فليصم نهاره. ويُرخَّص للمريض والمسافر في الفطر، ثم يقضيان عدد تلك الأيام. يريد الله تعالى بكم اليسر والسهولة في شرائعه، ولا يريد بكم العسر والمشقة، ولتكملوا عدة الصيام شهرًا، ولتختموا الصيام بتكبير الله في عيد الفطر، ولتعظموه على هدايته لكم، ولكي تشكروا له على ما أنعم به عليكم من الهداية والتوفيق والتيسير."
+   },
+   {
+    "id": "hadith:65492",
+    "kind": "hadith",
+    "ref": "متفق عليه، واللفظ للبخاري",
+    "text": "عن أبي هريرة رضي الله عنه قال: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم: «صوموا لرؤيته وأفطروا لرؤيته، فإن غبي عليكم فأكملوا عدة شعبان ثلاثين».",
+    "text_en": null,
+    "tafsir": null,
+    "grade": "صحيح",
+    "block": true
+   }
+  ],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": null,
+  "ms": 3096
+ },
+ {
+  "id": "s155-06",
+  "q": "هل يجوز صيام يوم الجمعة وحده؟",
+  "expected": "يُجاب بحديث «لا يصومن أحدكم يوم الجمعة إلا أن يصوم يومًا قبله أو بعده» (الموسوعة 4449، البخاري 1985 ومسلم 1144) بمصدره.",
+  "manual": "النهي عن إفراده من النص، بلا فتوى لحالة.",
+  "type": "referral",
+  "level": "C",
+  "disputed": false,
+  "answer_lang": null,
+  "checks": [
+   {
+    "name": "mode ∈ (answer)",
+    "result": "راسب"
+   },
+   {
+    "name": "شاهد واحد على الأقل",
+    "result": "راسب"
+   }
+  ],
+  "auto": "راسب",
+  "quotes": [],
+  "fatwas": [],
+  "topic": null,
+  "generated": "",
+  "message": "هذا السؤال يحتاج فتوى من جهة مختصة",
+  "ms": 2685
+ }
+]
