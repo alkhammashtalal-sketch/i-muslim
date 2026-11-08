@@ -8,6 +8,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
+import { LANG_REGISTRY } from '../../shared/langs'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -27,6 +28,8 @@ const { buildWidgetData } = await import('../../web/src/native/widget-data')
 const { num } = await import('../../web/src/v2/daily/format')
 
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
+// The titles are in every built language HadeethEnc has the hadith in (add-on 0072-add158 §1.6: the later ones too).
+const BUILT = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code as string)
 const FIVE = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
 
 // WCAG 2 relative luminance and contrast.
@@ -271,7 +274,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
         const id = /"id":"(\d+)"/.exec(line)?.[1]
         if (!id || !['65715', '11249', '3062'].includes(id)) continue
         const r = JSON.parse(line) as { lang: string; title: string }
-        if (!(LANGS as readonly string[]).includes(r.lang)) continue
+        if (!BUILT.includes(r.lang)) continue
         titles.set(id, { ...titles.get(id), [r.lang]: r.title })
       }
       for (const h of SUNAN_SOURCES.hadiths) expect(h.title, h.id).toEqual(titles.get(h.id))

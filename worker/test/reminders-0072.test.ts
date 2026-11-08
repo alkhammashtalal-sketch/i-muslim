@@ -6,6 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { LANG_REGISTRY } from '../../shared/langs'
 import data from '../../data/reminders.json'
 import namesDaily from '../../data/names-daily.json'
 import { hijriParts } from '../../web/src/daily/hijri'
@@ -40,6 +41,8 @@ const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
 const ALL = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
 const TEXTS: AdhkarTexts = { title: 'مسلم', morning: 'أذكار الصباح', evening: 'أذكار المساء', morningUrl: '/today/adhkar', eveningUrl: '/today/adhkar' }
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+// The quotes are in every built language HadeethEnc has the hadith in (add-on 0072-add158 §1.6: the later ones too).
+const BUILT = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code as string)
 const on = (p: Partial<ExtraReminders>): ExtraReminders => ({ ...EXTRA_DEFAULTS, ...p })
 /** The hadiths as data/reminders.json holds them: the app's REMINDER_HADITHS is empty while REMINDER_VIRTUE is off. */
 const H = data.hadiths as ReminderHadiths
@@ -408,7 +411,7 @@ describe.skipIf(!fs.existsSync(JSONL))('the hadiths, letter for letter as in Had
       expect(ar.attribution, k).toContain(h.attributionAr)
       expect(ar.version).toBe(h.version)
       for (const [l, q] of Object.entries(h.quote as Record<string, string>)) expect(rows.get(`${h.id}|${l}`)?.hadeeth ?? '', `${k} ${l}`).toContain(q)
-      const translated = LANGS.filter((l) => l !== 'ar' && rows.has(`${h.id}|${l}`))
+      const translated = BUILT.filter((l) => l !== 'ar' && rows.has(`${h.id}|${l}`))
       expect([...h.translated].sort(), k).toEqual([...translated].sort())
       for (const l of translated) expect(Object.keys(h.quote), `${k} ${l}`).toContain(l)
     }

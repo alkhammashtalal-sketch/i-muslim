@@ -15,17 +15,31 @@
     "fr": "Lorsque tu jeûnes trois jours dans le mois, jeûne le treize, le quatorze et le quinze !",
     "es": "Si ayunas tres días del mes ayuna los días trece, catorce y quince",
     "bn": "প্রত্যেক মাসে (নফল) সাওম পালন করলে তেরো, চৌদ্দ ও পনেরো তারিখে পালন করো।",
-    "hi": "अगर तुम महीने के तीन रोज़े रखो, तो (चाँद की) तेरहवीं, चौदहवीं और पंद्रहवीं तारीख़ों को रखो।"
+    "hi": "अगर तुम महीने के तीन रोज़े रखो, तो (चाँद की) तेरहवीं, चौदहवीं और पंद्रहवीं तारीख़ों को रखो।",
+    "fa": "هرگاه قصدِ روزه گرفتن سه روز از ماه را داشتی، روزهای سيزدهم، چهاردهم و پانزدهم را روزه بگير",
+    "ru": "Если будешь поститься по три дня в месяц, то постись в тринадцатый, четырнадцатый и пятнадцатый [дни месяца]",
+    "zh": "如果你一个月斋戒三天，那么就在十三、十四和十五日斋戒。",
+    "ha": "Idan kun yi azumi sau uku a wata, to ku yi azumi sau uku, goma sha huxu. , da goma sha biyar.",
+    "bs": "Ako postiš u mjesecu tri dana, onda posti trinaesti, četrnaesti i petnaesti.",
+    "tl": "Kapag mag-aayuno ka sa isang buwan nang tatlong araw, mag-ayuno ka sa ikalabintatlo, ikalabing-apat, at ikalabinlimang araw.",
+    "ku": "ئەگەر لە مانگێکدا سێ (ڕۆژ) بەڕۆژوو بوویت؛ ئەوا (ڕۆژانی) سیانزە وچواردە وپانزە بەڕۆژوو بە (لە مانگی کۆچی)"
    },
    "translated": [
     "bn",
+    "bs",
     "en",
     "es",
+    "fa",
     "fr",
+    "ha",
     "hi",
     "id",
+    "ku",
+    "ru",
+    "tl",
     "tr",
-    "ur"
+    "ur",
+    "zh"
    ]
   },
   "fastMonThu": {
@@ -42,17 +56,27 @@
     "fr": "Les œuvres sont présentées le lundi et le jeudi, et j’aime que mes œuvres soient présentées alors que je jeûne.",
     "es": "Las acciones se muestran el lunes y el jueves,así que me gusta que se muestren mis acciones mientras estoy en ayuno",
     "bn": "সোম ও বৃহস্পতিবার বান্দার আমলসমূহ উপস্থাপন করা হয়। আমি পছন্দ করি যে, আমার আমলসমূহ আমার সিয়াম অবস্থায় তুলে ধরা হোক।",
-    "hi": "सोमवार तथा बृहस्पतिवार को सारे आमाल पेश किए जाते हैं। अतः मैं पसंद करता हूँ कि मेरे कार्य इस दशा में पेश हों कि मैं रोज़े से रहूँ।"
+    "hi": "सोमवार तथा बृहस्पतिवार को सारे आमाल पेश किए जाते हैं। अतः मैं पसंद करता हूँ कि मेरे कार्य इस दशा में पेश हों कि मैं रोज़े से रहूँ।",
+    "fa": "اعمالِ (مردم) در روز دوشنبه و پنجشنبه - به الله متعال - عرضه می شود. لذا دوست دارم درحالی اعمالم - به الله متعال - عرضه گردد که روزه هستم",
+    "ru": "Дела людей представляются в понедельник и в четверг, и я хочу, чтобы мои дела представлялись в то время, когда я соблюдаю пост",
+    "zh": "各项行为在星期一和星期四呈现给真主，我喜欢在我斋戒的时候把我的行为呈现出来。",
+    "bs": "Djela se predočavaju (Allahu) ponedjeljkom i četvrtkom, pa volim da se moje djelo predoči, kad ja postim.",
+    "tl": "Iniaalay ang ang gawain sa araw ng Lunes at Huwebes,at ibig ko na ialay ang aking mga gawain na ako ay nag-aayuno"
    },
    "translated": [
     "bn",
+    "bs",
     "en",
     "es",
+    "fa",
     "fr",
     "hi",
     "id",
+    "ru",
+    "tl",
     "tr",
-    "ur"
+    "ur",
+    "zh"
    ]
   },
   "nameDay": {
@@ -66,14 +90,26 @@
     "ur": "اللہ کے ننانوے یعنی ایک کم ایک سو نام ہیں، جو ان کی حفاظت کرے گا، وہ جنت میں داخل ہوگا",
     "id": "Sesungguhnya Allah mempunyai 99 nama, yaitu seratus kurang satu; siapa yang mampu menghafal dan menjaganya pasti akan masuk surga.",
     "fr": "Certes, Allah possède quatre-vingt-dix-neuf noms, cent moins un. Quiconque les cerne, les dénombre [connaît et agit conformément à leurs sens] entrera au Paradis !",
-    "hi": "अल्लाह के सौ से एक कम निन्यानवे नाम हैं। जिसने उनको याद किया तथा उनके तक़ाज़ों पर अमल किया, वह जन्नत में दाख़िल होगा।"
+    "hi": "अल्लाह के सौ से एक कम निन्यानवे नाम हैं। जिसने उनको याद किया तथा उनके तक़ाज़ों पर अमल किया, वह जन्नत में दाख़िल होगा।",
+    "fa": "الله نود و نه اسم دارد؛ يعنی يكی كمتر از صد؛ هركس آنها را برشمارد، وارد بهشت می شود",
+    "ru": "У Аллаха девяносто девять имён, сотня без одного. Кто сочтёт их, войдёт в Рай",
+    "zh": "真主有九十九个尊名，一百减一。凡是记住这些尊名的人，都会进入天堂。",
+    "bs": "Doista, Allah ima devedeset i devet imena, stotinu manje jedno. Onaj ko ih pobroji ući će u džennet.",
+    "ku": "خوای گەورە نەوەد ونۆ ناوی هەیە، هەرکەسێک لەبەریان بکات دەچێتە بەهەشتەوە",
+    "pt": "Na verdade, Allah tem noventa e nove nomes, cem menos um. Quem os memorizar entrará Paraíso."
    },
    "translated": [
+    "bs",
     "en",
+    "fa",
     "fr",
     "hi",
     "id",
-    "ur"
+    "ku",
+    "pt",
+    "ru",
+    "ur",
+    "zh"
    ]
   }
  },

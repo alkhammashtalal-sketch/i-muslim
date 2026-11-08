@@ -39,6 +39,9 @@ const REASONS = [
     span: ['ما من أيام العمل', 'من هذه الأيام'],
     titles: true,
     cut: true,
+    // German closes the Prophet's words with ‘“ and Amharic with ' (their titles go on «Gemeint sind…», «ማለትም…»;
+    // add-on 0072-add158 §1.6): the cut is at that mark, as at ” " » } in the others
+    closeMarks: { de: '‘“', am: "'" },
     fromText: { es: ['No hay días en los que', '"dhul hiyyah")'] },
   },
   // The Spanish title of 6217 is cut short in the source («…ayunaría el noven»): the same words from its text.
@@ -84,11 +87,11 @@ function span(text, from, to, last = false) {
 }
 
 /** A title as a quote: no enclosing quotation marks; with `cut`, up to where the Prophet's words close inside it. */
-function cleanTitle(t, cut) {
+function cleanTitle(t, cut, marks = '') {
   // braces stand for quotation marks in some languages' HadeethEnc (Vietnamese, Filipino)
-  let s = t.trim().replace(/^[«“”"'‘’{]+/, '').replace(/[»“”"'‘’}]+$/, '').trim()
-  const close = cut ? s.search(/[”"»}]/) : -1
-  if (close > 10) s = s.slice(0, close).replace(/[\s,،!]+$/, '').trim()
+  let s = t.trim().replace(/^[«“”"'‘’‚{]+/, '').replace(/[»“”"'‘’}]+$/, '').trim()
+  const close = cut ? [...s].findIndex((c, i) => '”"»}'.includes(c) || (marks.includes(c) && i > 10)) : -1
+  if (close > 10) s = [...s].slice(0, close).join('').replace(/[\s,،!]+$/, '').trim()
   return s
 }
 /** The words of a translation's own text from `from` to `to`, exactly as written. */
@@ -127,7 +130,7 @@ for (const x of REASONS) {
       for (const l of LANGS) {
         const t = rows.get(`${x.id}|${l}`)
         if (t && x.fromText?.[l]) quote[l] = fromText(t.hadeeth, x.fromText[l])
-        else if (t?.title) quote[l] = cleanTitle(t.title, x.cut)
+        else if (t?.title) quote[l] = cleanTitle(t.title, x.cut, x.closeMarks?.[l])
       }
   }
   reasons[x.key] = { kind: x.kind, id: x.id, version: ar.version, quote, gradeAr, attributionAr }
