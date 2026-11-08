@@ -242,7 +242,7 @@
   "notMuftiTitle": "Asistent znanja, a ne muftija",
   "notMuftiBody": "Aplikacija „Muslim“ ne izdaje propise. Prikazuje priznate tekstove i sve što traži fetvu upućuje Generalnom predsjedništvu za naučna istraživanja i fetve.",
   "privacyTitle": "Privatnost",
-  "privacyBody": "Bez računa i bez ličnih podataka; vaša lokacija ostaje na vašem uređaju.",
+  "privacyBody": "Bez računa i bez ličnih podataka; vaša tačna lokacija ostaje na vašem uređaju.",
   "licensesTitle": "Licence i izvori",
   "licensesBody": "Fontovi: IBM Plex Sans Arabic i Amiri, pod licencom SIL Open Font License. Namaska vremena biblioteka adhan, deklinacija kompasa magvar, omotač aplikacije Capacitor i sučelje React, sve pod MIT licencom. Vjerski tekstovi pripadaju svojim izvorima i prikazuju se kako su napisani, s linkovima; izvori su navedeni na stranici „{sources}“.",
   "navAsk": "Pitajte",

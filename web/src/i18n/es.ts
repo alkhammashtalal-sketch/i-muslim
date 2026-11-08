@@ -154,7 +154,7 @@ const es: Strings = {
   notMuftiTitle: 'Un asistente de conocimiento, no un muftí',
   notMuftiBody: 'La aplicación Muslim no emite dictámenes. Muestra textos aprobados y remite todo lo que requiere una fetua a la Presidencia General de Investigación Científica e Ifta.',
   privacyTitle: 'Privacidad',
-  privacyBody: "Sin cuentas ni datos personales; tu ubicación se queda en tu dispositivo.",
+  privacyBody: "Sin cuentas ni datos personales; tu ubicación exacta se queda en tu dispositivo.",
   licensesTitle: 'Licencias y fuentes',
   licensesBody: "Fuentes tipográficas: IBM Plex Sans Arabic y Amiri, con SIL Open Font License. Horarios de oración con la biblioteca adhan, declinación de la brújula con magvar, la aplicación con Capacitor y su interfaz con React, todas con licencia MIT. Los textos religiosos pertenecen a sus fuentes y se muestran tal cual con sus enlaces; las fuentes se nombran en la página «{sources}».",
 

@@ -154,7 +154,7 @@ const tr: Strings = {
   notMuftiTitle: 'Bilgi asistanı, müftü değil',
   notMuftiBody: 'Muslim uygulaması hüküm vermez. Onaylı metinleri gösterir ve fetva gerektiren her şeyi İlmî Araştırmalar ve İfta Genel Başkanlığı’na yönlendirir.',
   privacyTitle: 'Gizlilik',
-  privacyBody: "Hesap yok, kişisel veri yok; konumunuz cihazınızda kalır.",
+  privacyBody: "Hesap yok, kişisel veri yok; tam konumunuz cihazınızda kalır.",
   licensesTitle: 'Lisanslar ve kaynaklar',
   licensesBody: "Yazı tipleri: IBM Plex Sans Arabic ve Amiri, SIL Open Font License ile. Namaz vakitleri adhan kütüphanesiyle, pusula sapması magvar ile, uygulama kabuğu Capacitor ve arayüzü React ile; hepsi MIT lisanslı. Dinî metinler kaynaklarına aittir ve bağlantılarıyla olduğu gibi gösterilir; kaynakların adları «{sources}» sayfasındadır.",
 

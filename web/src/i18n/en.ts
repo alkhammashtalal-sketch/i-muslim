@@ -157,7 +157,7 @@ const en = {
   notMuftiTitle: 'A knowledge assistant, not a mufti',
   notMuftiBody: 'The Muslim app does not issue rulings. It shows approved texts and refers anything that needs a fatwa to the General Presidency of Scholarly Research and Ifta.',
   privacyTitle: 'Privacy',
-  privacyBody: "No accounts and no personal data; your location stays on your device.",
+  privacyBody: "No accounts and no personal data; your precise location stays on your device.",
   licensesTitle: 'Licenses and sources',
   licensesBody: "Fonts: IBM Plex Sans Arabic and Amiri, under the SIL Open Font License. Prayer times by the adhan library, the compass declination by magvar, the app shell by Capacitor and its interface by React, all under the MIT License. The religious texts belong to their sources and are shown as written with their links; the sources are named on the «{sources}» page.",
 

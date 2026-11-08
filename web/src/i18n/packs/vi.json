@@ -318,7 +318,7 @@
   "notMuftiTitle": "Một trợ lý kiến thức, không phải Mufti",
   "notMuftiBody": "Ứng dụng Muslim không đưa ra phán quyết. Ứng dụng hiển thị các văn bản được công nhận và chuyển mọi điều cần Fatwa đến Tổng cục Nghiên cứu Khoa học và Ifta.",
   "privacyTitle": "Quyền riêng tư",
-  "privacyBody": "Không có tài khoản và không có dữ liệu cá nhân; vị trí của bạn ở lại trên thiết bị của bạn.",
+  "privacyBody": "Không có tài khoản và không có dữ liệu cá nhân; vị trí chính xác của bạn ở lại trên thiết bị của bạn.",
   "licensesTitle": "Giấy phép và nguồn",
   "licensesBody": "Phông chữ: IBM Plex Sans Arabic và Amiri, theo SIL Open Font License. Giờ lễ nguyện Salah tính bằng thư viện adhan, độ lệch la bàn bằng magvar, khung ứng dụng bằng Capacitor và giao diện bằng React, tất cả theo MIT License. Các văn bản tôn giáo thuộc về nguồn của chúng và được hiển thị đúng như được viết, kèm đường dẫn; các nguồn được nêu tên trong trang «{sources}».",
   "navAsk": "Hỏi",

@@ -203,7 +203,7 @@
   "notMuftiTitle": "知识助手，而非穆夫提",
   "notMuftiBody": "“穆斯林”应用不作出裁决。它展示权威经文，并将凡需要教法裁决的问题转介给学术研究与教法裁决总署。",
   "privacyTitle": "隐私",
-  "privacyBody": "无需账户，不收集个人数据；您的位置只保存在您的设备上。",
+  "privacyBody": "无需账户，不收集个人数据；您的精确位置只保存在您的设备上。",
   "licensesTitle": "许可与来源",
   "licensesBody": "字体：IBM Plex Sans Arabic 和 Amiri，采用 SIL Open Font License。礼拜时间由 adhan 库计算，指南针磁偏角由 magvar 计算，应用外壳采用 Capacitor，界面采用 React，均采用 MIT 许可。宗教文本归其来源所有，按原文连同链接显示；各来源列于“{sources}”页面。",
   "navAsk": "提问",
