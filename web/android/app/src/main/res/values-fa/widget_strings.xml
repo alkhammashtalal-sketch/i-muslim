@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): fa, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">نماز بعدی</string>
+    <string name="widget_next_desc">نماز بعدی، وقت آن و زمان باقی‌مانده</string>
+    <string name="widget_times_name">اوقات امروز</string>
+    <string name="widget_times_desc">همهٔ اوقات نماز امروز</string>
+    <string name="widget_date_name">تاریخ</string>
+    <string name="widget_date_desc">تاریخ هجری و میلادی</string>
+    <string name="widget_ayah_name">آیهٔ روز</string>
+    <string name="widget_ayah_desc">آیهٔ روز و مرجع آن</string>
+    <string name="widget_hadith_name">حدیث روز</string>
+    <string name="widget_hadith_desc">حدیث روز با درجه و منبعش</string>
+    <string name="widget_tasbih_name">تسبیح</string>
+    <string name="widget_tasbih_desc">از خود ابزارک بشمارید</string>
+    <string name="widget_adhkar_name">اذکار این وقت</string>
+    <string name="widget_adhkar_desc">اذکار صبح پس از فجر، اذکار شام پس از عصر</string>
+    <string name="widget_mawaqif_name">اذکار</string>
+    <string name="widget_mawaqif_desc">اذکار سفر، خواب و دیگر موقعیت‌ها را با یک لمس باز کنید</string>
+    <string name="widget_open_app">برای به‌روزرسانی اوقات، برنامه را باز کنید</string>
+    <string name="widget_mq_travel">سفر</string>
+    <string name="widget_mq_sleep">خواب</string>
+    <string name="widget_mq_waking">بیدار شدن</string>
+    <string name="widget_mq_home">خانه</string>
+    <string name="widget_mq_mosque">مسجد</string>
+    <string name="widget_mq_food">خوراک</string>
+    <string name="widget_mq_distress">اندوه سخت</string>
+    <string name="widget_mq_all">همهٔ اذکار</string>
+    <string name="media_channel">تلاوت</string>
+    <string name="media_play">پخش</string>
+    <string name="media_pause">مکث</string>
+    <string name="media_next">بعدی</string>
+    <string name="media_stop">توقف</string>
+</resources>

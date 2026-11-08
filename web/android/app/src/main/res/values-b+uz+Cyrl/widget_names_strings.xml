@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): uz, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_name_name">Бугунги Аллоҳ исми</string>
+    <string name="widget_name_small_desc">Исм қуёш нақшида ва унинг 96 тадан рақами</string>
+    <string name="widget_name_medium_desc">Исм қуёш нақшида, ёнида эса унинг далили</string>
+    <string name="widget_name_large_desc">Исм, унинг далили ва саҳифалари, «Кейинги» тугмаси билан варақланади</string>
+    <string name="widget_salaf_name">Салафлар сўзлари</string>
+    <string name="widget_salaf_medium_desc">Ҳар куни салафларнинг бир сўзи, араб тилида</string>
+    <string name="widget_salaf_large_desc">Ҳар куни салафларнинг бир сўзи, араб тилида</string>
+</resources>

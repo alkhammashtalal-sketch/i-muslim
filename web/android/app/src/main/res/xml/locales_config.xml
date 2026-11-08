@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The app's languages in Android's own per-app language setting (Android 13+; reply 0066), the ten of the interface,
-     as the iPhone app lists them (CFBundleLocalizations). The web view takes the chosen one as navigator.languages. -->
+     as the iPhone app lists them (CFBundleLocalizations). The web view takes the chosen one as navigator.languages.
+     Then the later languages with their native strings (add-on 0072-add158 §1.8), by their registry tags (shared/langs.ts). -->
 <locale-config xmlns:android="http://schemas.android.com/apk/res/android">
     <locale android:name="ar" />
     <locale android:name="en" />
@@ -12,4 +13,26 @@
     <locale android:name="es" />
     <locale android:name="bn" />
     <locale android:name="hi" />
+    <locale android:name="fa" />
+    <locale android:name="ru" />
+    <locale android:name="zh-Hans" />
+    <locale android:name="sw" />
+    <locale android:name="ha" />
+    <locale android:name="de" />
+    <locale android:name="ps" />
+    <locale android:name="uz-Cyrl" />
+    <locale android:name="bs" />
+    <locale android:name="so" />
+    <locale android:name="am" />
+    <locale android:name="yo" />
+    <locale android:name="fil" />
+    <locale android:name="ta" />
+    <locale android:name="ml" />
+    <locale android:name="ckb" />
+    <locale android:name="th" />
+    <locale android:name="vi" />
+    <locale android:name="ja" />
+    <locale android:name="pt" />
+    <locale android:name="it" />
+    <locale android:name="az" />
 </locale-config>

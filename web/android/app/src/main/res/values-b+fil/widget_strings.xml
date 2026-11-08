@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): tl, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Susunod na ṣalāh</string>
+    <string name="widget_next_desc">Ang susunod na ṣalāh, ang oras nito at ang natitirang oras</string>
+    <string name="widget_times_name">Mga oras ngayong araw</string>
+    <string name="widget_times_desc">Lahat ng oras ng ṣalāh ngayong araw</string>
+    <string name="widget_date_name">Petsa</string>
+    <string name="widget_date_desc">Ang petsang Hijri at Gregorian</string>
+    <string name="widget_ayah_name">Talata ng araw</string>
+    <string name="widget_ayah_desc">Ang talata ng araw at ang sanggunian nito</string>
+    <string name="widget_hadith_name">Ḥadīth ng araw</string>
+    <string name="widget_hadith_desc">Ang ḥadīth ng araw kasama ang antas at pinagmulan nito</string>
+    <string name="widget_tasbih_name">Tasbīḥ</string>
+    <string name="widget_tasbih_desc">Magbilang mula mismo sa widget</string>
+    <string name="widget_adhkar_name">Adhkār sa oras na ito</string>
+    <string name="widget_adhkar_desc">Adhkār sa umaga pagkatapos ng Fajr, adhkār sa gabi pagkatapos ng Asr</string>
+    <string name="widget_mawaqif_name">Adhkār</string>
+    <string name="widget_mawaqif_desc">Buksan sa isang tap ang adhkār sa paglalakbay, pagtulog at iba pa</string>
+    <string name="widget_open_app">Buksan ang app para i-update ang mga oras</string>
+    <string name="widget_mq_travel">Paglalakbay</string>
+    <string name="widget_mq_sleep">Pagtulog</string>
+    <string name="widget_mq_waking">Paggising</string>
+    <string name="widget_mq_home">Bahay</string>
+    <string name="widget_mq_mosque">Ang masjid</string>
+    <string name="widget_mq_food">Pagkain</string>
+    <string name="widget_mq_distress">Pighati</string>
+    <string name="widget_mq_all">Lahat ng adhkār</string>
+    <string name="media_channel">Pagbigkas</string>
+    <string name="media_play">I-play</string>
+    <string name="media_pause">I-pause</string>
+    <string name="media_next">Susunod</string>
+    <string name="media_stop">Ihinto</string>
+</resources>

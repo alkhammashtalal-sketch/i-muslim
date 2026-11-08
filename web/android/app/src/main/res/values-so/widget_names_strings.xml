@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): so, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_name_name">Magaca Alle ee maanta</string>
+    <string name="widget_name_small_desc">Magaca oo ku dhex jira qurxinta qorraxda, iyo lambarkiisa 96 ka mid ah</string>
+    <string name="widget_name_medium_desc">Magaca oo ku dhex jira qurxinta qorraxda, daliilkiisana dhinaciisa</string>
+    <string name="widget_name_large_desc">Magaca, daliilkiisa iyo boggiisa, oo lagu rogo badhanka «Xiga»</string>
+    <string name="widget_salaf_name">Hadallada Salafka</string>
+    <string name="widget_salaf_medium_desc">Hal hadal oo Salafka ah maalin kasta, Carabi</string>
+    <string name="widget_salaf_large_desc">Hal hadal oo Salafka ah maalin kasta, Carabi</string>
+</resources>

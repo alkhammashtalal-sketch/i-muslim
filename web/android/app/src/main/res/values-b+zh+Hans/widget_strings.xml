@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): zh, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">下一番礼拜</string>
+    <string name="widget_next_desc">下一番礼拜、其时间和剩余时间</string>
+    <string name="widget_times_name">今日时间</string>
+    <string name="widget_times_desc">今天全部礼拜时间</string>
+    <string name="widget_date_name">日期</string>
+    <string name="widget_date_desc">伊斯兰历和公历日期</string>
+    <string name="widget_ayah_name">每日经文</string>
+    <string name="widget_ayah_desc">每日经文及其出处</string>
+    <string name="widget_hadith_name">每日圣训</string>
+    <string name="widget_hadith_desc">每日圣训及其等级和出处</string>
+    <string name="widget_tasbih_name">赞念</string>
+    <string name="widget_tasbih_desc">直接在小组件中计数</string>
+    <string name="widget_adhkar_name">当时的记念词</string>
+    <string name="widget_adhkar_desc">晨礼后为早晨记念词，晡礼后为傍晚记念词</string>
+    <string name="widget_mawaqif_name">记念词</string>
+    <string name="widget_mawaqif_desc">轻触即可打开旅行、睡前等记念词</string>
+    <string name="widget_open_app">打开应用以更新时间</string>
+    <string name="widget_mq_travel">旅行</string>
+    <string name="widget_mq_sleep">睡眠</string>
+    <string name="widget_mq_waking">醒来</string>
+    <string name="widget_mq_home">家</string>
+    <string name="widget_mq_mosque">清真寺</string>
+    <string name="widget_mq_food">饮食</string>
+    <string name="widget_mq_distress">忧患</string>
+    <string name="widget_mq_all">全部记念词</string>
+    <string name="media_channel">诵读</string>
+    <string name="media_play">播放</string>
+    <string name="media_pause">暂停</string>
+    <string name="media_next">下一个</string>
+    <string name="media_stop">停止</string>
+</resources>

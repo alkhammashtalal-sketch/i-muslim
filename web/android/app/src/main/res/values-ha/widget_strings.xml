@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): ha, machine translation
+     like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
+<resources>
+    <string name="widget_next_name">Sallah ta gaba</string>
+    <string name="widget_next_desc">Sallah ta gaba, lokacinta da lokacin da ya rage</string>
+    <string name="widget_times_name">Lokutan yau</string>
+    <string name="widget_times_desc">Dukkan lokutan sallah na yau</string>
+    <string name="widget_date_name">Kwanan wata</string>
+    <string name="widget_date_desc">Kwanan watan Hijira da na Miladiyya</string>
+    <string name="widget_ayah_name">Ayar yini</string>
+    <string name="widget_ayah_desc">Ayar yini da madogararta</string>
+    <string name="widget_hadith_name">Hadisin yini</string>
+    <string name="widget_hadith_desc">Hadisin yini tare da darajarsa da majiyarsa</string>
+    <string name="widget_tasbih_name">Tasbihi</string>
+    <string name="widget_tasbih_desc">Ƙirga daga widget ɗin da kansa</string>
+    <string name="widget_adhkar_name">Zikiran lokaci</string>
+    <string name="widget_adhkar_desc">Zikiran safiya bayan Asuba, zikiran yamma bayan La\'asar</string>
+    <string name="widget_mawaqif_name">Zikirai</string>
+    <string name="widget_mawaqif_desc">Buɗe zikiran tafiya, barci da sauransu da taɓawa ɗaya</string>
+    <string name="widget_open_app">Buɗe manhajar don sabunta lokuta</string>
+    <string name="widget_mq_travel">Tafiya</string>
+    <string name="widget_mq_sleep">Barci</string>
+    <string name="widget_mq_waking">Farkawa</string>
+    <string name="widget_mq_home">Gida</string>
+    <string name="widget_mq_mosque">Masallaci</string>
+    <string name="widget_mq_food">Abinci</string>
+    <string name="widget_mq_distress">Damuwa</string>
+    <string name="widget_mq_all">Dukkan zikirai</string>
+    <string name="media_channel">Karatu</string>
+    <string name="media_play">Kunna</string>
+    <string name="media_pause">Dakata</string>
+    <string name="media_next">Na gaba</string>
+    <string name="media_stop">Tsaya</string>
+</resources>
