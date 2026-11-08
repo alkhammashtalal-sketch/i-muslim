@@ -7,7 +7,7 @@
 //     every view; none fits, and the referral is as before; never cached (rule 8); a personal case (D) is unchanged;
 //   - the fatwa bodies of the end line are the five Talal named, and no other;
 //   - the lexicon's entries for «كيف أصلي؟» (b05, e03), shortening and combining the prayer (s155-01) and fasting Friday
-//     alone (s155-06), each target found in our sources (scripts/index/check-lexicon.mjs).
+//     alone (s155-06), and «Who is Allah?» (e15), each target found in our sources (scripts/index/check-lexicon.mjs).
 // In-memory D1 from the migrations, a fake model and a fake fatwas' index: no network.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -285,5 +285,9 @@ describe('the lexicon for b05/e03, s155-01 and s155-06 (0072-add158 §1.3)', () 
     expect(fri.precise).toEqual(['لا يصومن احدكم يوم الجمعه', 'صوم يوم الجمعه'])
     expect(fri.add).not.toContain('فاسعوا الي ذكر الله') // the Friday prayer's ayah is not the Friday fast
     expect(ex('ما صلاة الجمعة؟', lexAr).add).not.toContain('لا يصومن احدكم يوم الجمعه')
+  })
+  it('«Who is Allah?» (e15) seats al-Hashr 22 by its own words; other questions about Allah are as they were', () => {
+    expect(ex('Who is Allah?', lexEn).precise).toContain('هو الله الذي لا اله الا هو عالم الغيب والشهاده')
+    expect(ex('Does Allah forgive all sins?', lexEn).add).not.toContain('هو الله الذي لا اله الا هو عالم الغيب والشهاده')
   })
 })

@@ -585,6 +585,20 @@
         "لا يصومن احدكم يوم الجمعه",
         "صوم يوم الجمعه"
       ]
+    },
+    {
+      "topic": "who is allah",
+      "when": [
+        "who is allah",
+        "who is god",
+        "what is allah",
+        "who is your god",
+        "who do muslims worship"
+      ],
+      "add": [
+        "no deity except him",
+        "هو الله الذي لا اله الا هو عالم الغيب والشهاده"
+      ]
     }
   ]
 }
