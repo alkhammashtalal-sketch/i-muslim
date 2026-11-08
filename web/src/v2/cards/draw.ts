@@ -15,7 +15,7 @@
 // The two illuminated designs (add-on 0072-add104 §1, ./illuminated.ts) draw the approved r3: the crop of the museum's
 // frontispiece over the whole card, every text inside its gold cartouche in the work's dark ink, the ayah in the King
 // Fahd Complex's Hafs face, the source lines, the headings and «١ من ٢» in Katibeh.
-import { cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
+import { byLine, cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
 // The Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the reader's own copy (CLAUDE.md §8, add-on 0072-add62 §4): it draws
@@ -396,7 +396,10 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     else if (b.big) add('lines', text, naskh(700, d.bigQuote * grow), d.bigQuote * grow * 1.65 * s, 'rtl', first, { balance: true })
     else add('lines', text, naskh(400, d.txt * grow), d.txt * grow * d.txtLh * s, 'rtl', first)
     const bdir = isArabic(b.lang) ? 'rtl' : b.dir
-    if (b.by) add('ref', b.by, deco(400, d.ref * 0.9, b.by), decoLh(d.ref * 0.9), bdir, d.refGap * s)
+    // The grade and the takhrij one paragraph in the frame, their own line breaks (HadeethEnc's, one line a narration
+    // of a hadith of several) taken as spaces, every letter as it is: at 27 px at the least their five lines of 10108
+    // were taller than the cartouche of «تذهيب», and the hadith was left off its cards (add-on 0072-add158 §2.3).
+    if (b.by) add('ref', byLine(b.by), deco(400, d.ref * 0.9, b.by), decoLh(d.ref * 0.9), bdir, d.refGap * s)
     add('source', b.source, deco(400, d.ref * 0.8, b.source), decoLh(d.ref * 0.8), bdir, b.by ? 2 * s : d.refGap * s)
     return rows
   }
