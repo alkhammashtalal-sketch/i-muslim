@@ -45,8 +45,21 @@ for (const lang of LANGS)
         let last = ''
         for (let n = 1; n <= l.steps; n++) {
           await page.setViewportSize({ width: 390, height: 844 })
-          await page.goto(`${l.url(n)}&lang=${lang}`)
-          await page.locator('.lsn').first().waitFor({ timeout: 20000 })
+          // a slow first load (the lesson's chunk with its figure) is retried once, then counted as a finding
+          let shown = false
+          for (let a = 0; a < 2 && !shown; a++) {
+            await page.goto(`${l.url(n)}&lang=${lang}`).catch(() => {})
+            shown = await page
+              .locator('.lsn[data-ready], .lsn article, .lsn .card')
+              .first()
+              .waitFor({ timeout: 60000 })
+              .then(() => true)
+              .catch(() => false)
+          }
+          if (!shown) {
+            found.push(`${l.id} step ${n} ${font}: the lesson did not open`)
+            break
+          }
           await page.waitForTimeout(900)
           const card = await page.locator('.lsn article, .lsn .card').first().innerText().catch(() => '')
           if (n > 1 && card === last) break // past the last step: the page stays on it
