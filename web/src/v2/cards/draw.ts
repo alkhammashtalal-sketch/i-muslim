@@ -176,8 +176,9 @@ function widthOf(ctx: CanvasRenderingContext2D, t: string): number {
   return w
 }
 
-/** A waqf mark or an ayah's number, written apart in source (أ)'s text: kept on the line of the word before it. */
-const CLINGS = /^[\u06D6-\u06DD\u0660-\u0669]+$/
+/** A waqf mark, the sajda mark ۩ or an ayah's number, written apart in source (أ)'s text: kept on the line of the word
+ *  before it (add-on 0072-add158 §2.5: «۩ ١٥» of 13:15 opened a line of its own in «المخطوطة» and «الورق»). */
+const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
 
 /** Lines that fit `width`, breaking between words only; a line break in the text stays one. `cling`: a waqf mark or
  *  the ayah's number never starts a line (the illuminated designs' ayah). */
