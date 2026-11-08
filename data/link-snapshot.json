@@ -2,10 +2,10 @@
  "about": "The app-wide link check (add-on 0072-add157 §2.4; scripts/links/check-links.mjs): each link the app shows, its HTTP status after redirects, the final URL when it moved, and for each quote attached to it (by the first 16 hex digits of the SHA-256 of its folded letters) whether the page holds it. Written by --live --write; read by worker/test/links-157.test.ts.",
  "checked": "2026-11-08",
  "held": {
-  "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal in relay/w1/0072-review-queue/disputed-157/links.md.",
-  "https://fonts.qurancomplex.gov.sa/ten-readings": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal.",
-  "https://policy.qurancomplex.gov.sa/": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal.",
-  "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf": "8 Nov 2026: the connection is refused from here (port 443), likely closed to addresses outside India; the licence of a geodata row on the sources page. Not replaced; for the coordinator to open by hand."
+  "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal in relay/w1/0072-review-queue/disputed-157/links.md. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/nastaleeq-reading, which answers 404.",
+  "https://fonts.qurancomplex.gov.sa/ten-readings": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/ten-readings, which answers 404.",
+  "https://policy.qurancomplex.gov.sa/": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to the Complex home page https://qurancomplex.gov.sa/ (200), not to a policy page.",
+  "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf": "8 Nov 2026: the connection is refused from here (port 443), likely closed to addresses outside India; the licence of a geodata row on the sources page. Not replaced; for the coordinator to open by hand. Re-checked 8 Nov 2026 19:50 UTC (content-158): still refused (fetch failed)."
  },
  "links": {
   "http://scripts.sil.org/OFL": {
@@ -1119,14 +1119,14 @@
    "error": "the site answers automated clients with 403: opened by hand"
   },
   "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": {
-   "status": 0,
+   "status": 404,
    "ok": false,
-   "error": "fetch failed"
+   "final": "https://qurancomplex.gov.sa/nastaleeq-reading"
   },
   "https://fonts.qurancomplex.gov.sa/ten-readings": {
-   "status": 0,
+   "status": 404,
    "ok": false,
-   "error": "fetch failed"
+   "final": "https://qurancomplex.gov.sa/ten-readings"
   },
   "https://github.com/IBM/plex": {
    "status": 200,
@@ -6257,9 +6257,9 @@
    "ok": true
   },
   "https://policy.qurancomplex.gov.sa/": {
-   "status": 0,
-   "ok": false,
-   "error": "fetch failed"
+   "status": 200,
+   "ok": true,
+   "final": "https://qurancomplex.gov.sa/"
   },
   "https://polyhaven.com/hdris": {
    "status": 200,
