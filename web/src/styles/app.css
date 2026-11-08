@@ -142,12 +142,6 @@ a {
   cursor: pointer;
 }
 
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
 .brand.is-home .rose {
   display: none;
 }
@@ -390,11 +384,6 @@ a {
   gap: 8px;
   flex-wrap: wrap;
 }
-.section-label-orn {
-  font-size: 0.875rem;
-  color: var(--azure);
-  gap: 7px;
-}
 .translation {
   margin: 0;
   font-size: 0.9375rem;
@@ -549,26 +538,6 @@ a {
   align-items: stretch;
   gap: 10px;
   padding-top: 0;
-}
-.welcome-text {
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-.welcome-title {
-  margin: 0;
-  font-family: var(--font-text);
-  font-size: 1.3125rem;
-  font-weight: 700;
-  line-height: 1.45;
-  color: var(--azure);
-}
-.welcome-sub {
-  margin: 0;
-  font-size: 0.78125rem;
-  color: var(--muted);
-  line-height: 1.6;
 }
 .suggestions {
   width: 100%;
@@ -850,60 +819,6 @@ dialog.sheet::backdrop {
 .list > li:last-child {
   border-bottom: 0;
 }
-.list-title {
-  font-size: 0.875rem;
-  font-weight: 500;
-}
-.list-sub {
-  font-size: 0.75rem;
-  color: var(--muted);
-  text-align: end;
-}
-a.list-sub {
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: flex-end;
-}
-
-.lang-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-}
-.lang-btn {
-  min-height: 48px;
-  border: 1.2px solid var(--gold-line);
-  background: var(--card);
-  box-shadow:
-    inset 0 0 0 2.6px var(--card),
-    inset 0 0 0 3.2px var(--ink-line);
-  border-radius: 22px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  padding: 0 12px;
-  cursor: pointer;
-  font-size: 0.875rem;
-  font-weight: 500;
-}
-.lang-btn[aria-pressed='true'] {
-  border: 1.5px solid var(--gold);
-  background: var(--azure-fill);
-  color: var(--on-azure-fill);
-  box-shadow:
-    inset 0 0 0 2.5px var(--azure-fill),
-    inset 0 0 0 3.1px var(--gold);
-  font-weight: 600;
-}
-.lang-btn[aria-pressed='true'] .tag {
-  color: var(--on-azure-fill);
-}
-.lang-btn .tag {
-  font-size: 0.6875rem;
-  color: var(--muted);
-}
 
 .row {
   display: flex;
@@ -1061,11 +976,6 @@ a.list-sub {
   place-items: center;
   flex-shrink: 0;
   color: var(--azure);
-}
-.step-num {
-  font-weight: 700;
-  color: var(--azure);
-  min-width: 1.2em;
 }
 
 .ctx {

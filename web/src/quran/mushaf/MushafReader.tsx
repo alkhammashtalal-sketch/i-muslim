@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as RPointerEvent, type ReactNode } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent as RPointerEvent, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
@@ -479,4 +479,3 @@ function Tool({ label, icon, onClick, pressed }: { label: string; icon: ReactNod
 
 /** The page to open for a link: the ayah's page, or the last page read, or 1. */
 export const startPage = (sura?: number, aya?: number) => (sura ? pageOf(sura, aya ?? 1) : (loadPrefs().lastPage ?? 1))
-export const useStartPage = (sura?: number, aya?: number) => useMemo(() => startPage(sura, aya), [sura, aya])

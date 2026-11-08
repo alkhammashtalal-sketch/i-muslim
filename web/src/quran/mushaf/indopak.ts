@@ -306,10 +306,6 @@ export function indopak(): Indopak {
   })
   return device
 }
-export const setIndopakForTest = (p: Indopak | null) => {
-  device = p
-  face = null
-}
 
 export function useIndopakPackage(): PkgView {
   const p = indopak()

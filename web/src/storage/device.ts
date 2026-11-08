@@ -358,8 +358,6 @@ export function createDeviceStorage(deps: Deps) {
   return { storage, hydrate, flush, status: () => ({ ...status, early: [...status.early] }) as StorageStatus, entries, onWrite }
 }
 
-export type DeviceStorage = ReturnType<typeof createDeviceStorage>
-
 /** Capacitor's plugin object is a Proxy that answers every property as a native method, `then` included: returned
  *  from an async function it is taken for a promise, and its «then» is rejected («Preferences.then() is not
  *  implemented»), which the first simulator run showed (the app ran on localStorage). So it is handed over wrapped in

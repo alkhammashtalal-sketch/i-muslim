@@ -31,7 +31,6 @@ export const MEANINGS_ONLY: ReadonlySet<string> = new Set([
 ])
 
 export const isServed = (code: unknown): code is string => typeof code === 'string' && BY_CODE.has(code)
-export const servedLang = (code: string) => BY_CODE.get(code)
 
 // Arabic-script languages among the translations (the fallback when neither the data nor Intl says).
 const RTL = new Set(['ar', 'ur', 'fa', 'ps', 'ug', 'ku', 'ckb', 'nqo'])

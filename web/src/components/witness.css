@@ -1,10 +1,4 @@
-/* The sources bar on the answer card (command 20): one rounded tab per source, the chosen one filled. */
-.witness-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 2px 0 4px;
-}
+/* The sources on the answer card (command 20): one rounded tab per source, the chosen one filled. */
 .witness {
   min-height: 44px;
   padding: 0 14px;
@@ -25,20 +19,6 @@
 .witness:focus-visible {
   outline: 2px solid var(--azure);
   outline-offset: 2px;
-}
-.ayah-extras {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.ayah-extras-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.ayah-extras .tafsir-text p {
-  margin: 0 0 0.6em;
-  line-height: 1.9;
 }
 /* The panels of the sources not chosen: .section sets display, which would override [hidden]. */
 .card [role='tabpanel'][hidden] {

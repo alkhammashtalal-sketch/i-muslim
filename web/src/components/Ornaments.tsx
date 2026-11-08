@@ -289,31 +289,7 @@ function JadwalArt({ w, h, s, id }: { w: number; h: number; s: FrameSpec; id: nu
   )
 }
 
-const PAGE: FrameSpec = { o: 10.5, ruleW: 0.8, rope: 4, band: 14, goldW: 1.9, roseScale: 1, alm: 'all', quarters: true, tig: true }
-const PAGE_SMALL: FrameSpec = { ...PAGE, rope: 3, band: 10, roseScale: 0.75 }
 const AYAH: FrameSpec = { o: 0.4, ruleW: 0.7, rope: 3, band: 10, goldW: 1.4, roseScale: 0.55, alm: 'sides', quarters: false, tig: false }
-
-/** The page itself: margin with tig rays, the jadwal, roses, hizb marks and quarter shamsas; the paper and its grain.
- *  Drawn behind the content of the centre column (the content sits on the paper, inside --folio-inset). */
-export function PageFrame() {
-  const [ref, size] = useSize<HTMLDivElement>()
-  const id = useUid()
-  const spec = size && size.w <= 340 ? PAGE_SMALL : PAGE
-  const paper = spec === PAGE ? 30 : 25
-  return (
-    <div ref={ref} className="folio-art" aria-hidden="true">
-      {size && size.w > 0 && (
-        <>
-          <svg className="folio-paper" width={size.w} height={size.h} aria-hidden="true" focusable="false">
-            <rect x={paper} y={paper} width={Math.max(0, size.w - 2 * paper)} height={Math.max(0, size.h - 2 * paper)} className="o-paper" />
-            <rect width={size.w} height={size.h} className="o-grain" />
-          </svg>
-          <JadwalArt w={size.w} h={size.h} s={spec} id={id} />
-        </>
-      )}
-    </div>
-  )
-}
 
 /** A small rose, as an icon (chips, labels, dividers, the header). */
 /** The rosette, the one drawing of it everywhere (0048-add1 §أ: drawings of their own with a 24-unit box cut its lobes on
@@ -488,22 +464,6 @@ export function Tashjir() {
           </g>
         </svg>
       )}
-    </div>
-  )
-}
-
-/** The welcome shamsa (a static image of the model's medallion, the day one) with the «مسلم» wordmark and a
- *  short line in its clear centre. The wordmark stays Arabic in every language; the header carries the page's name. */
-export function Shamsa({ line }: { line: string }) {
-  return (
-    <div className="shamsa">
-      <div className="shamsa-art" aria-hidden="true" />
-      <div className="shamsa-text">
-        <span className="shamsa-name wordmark" lang="ar" aria-hidden="true">
-          مسلم
-        </span>
-        <span className="shamsa-line">{line}</span>
-      </div>
     </div>
   )
 }

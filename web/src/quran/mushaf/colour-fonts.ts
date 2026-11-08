@@ -60,8 +60,3 @@ export function colourFontsHere(): Promise<boolean> {
 }
 /** As last known (undefined before the first answer). */
 export const knownColourFonts = () => known
-/** For tests. */
-export const setColourFontsForTest = (v: boolean | undefined) => {
-  known = v
-  asked = v === undefined ? null : Promise.resolve(v)
-}
