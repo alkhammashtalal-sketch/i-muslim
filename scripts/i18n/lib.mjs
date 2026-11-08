@@ -375,6 +375,19 @@ const RES = 'web/android/app/src/main/res'
 const ANDROID_DIR = { ar: 'values', en: 'values-en', ur: 'values-ur', id: 'values-in', ms: 'values-ms', tr: 'values-tr', fr: 'values-fr', es: 'values-es', bn: 'values-bn', hi: 'values-hi' }
 const IOS = 'web/ios/App/App'
 const IOS_DIR = { ar: 'ar.lproj', en: 'en.lproj', ur: 'ur.lproj', id: 'id.lproj', ms: 'ms.lproj', tr: 'tr.lproj', fr: 'fr.lproj', es: 'es.lproj', bn: 'bn.lproj', hi: 'hi.lproj' }
+// The later languages' native folders (add-on 0072-add158 §1.8), by their registry tags (shared/langs.ts): Apple's
+// <tag>.lproj; Android's values-<code>, or values-b+<tag> where the tag names a script or a three-letter language.
+const TAGS = (() => {
+  try {
+    return Object.fromEntries([...fs.readFileSync(path.join(REPO, 'shared/langs.ts'), 'utf8').matchAll(/\bcode: '([a-z]{2})'[^}]*?\btag: '([A-Za-z-]+)'/g)].map((m) => [m[1], m[2]]))
+  } catch {
+    return {}
+  }
+})()
+/** Android's resource folder for a language: the ten's as they are (Indonesian keeps «in»), a later one's by its tag. */
+export const androidDirOf = (code) => ANDROID_DIR[code] ?? (/^[a-z]{2}$/.test(TAGS[code] ?? code) ? `values-${TAGS[code] ?? code}` : `values-b+${(TAGS[code] ?? code).split('-').join('+')}`)
+/** Apple's localization folder for a language: <tag>.lproj (zh-Hans, uz-Cyrl, ckb, fil). */
+export const iosDirOf = (code) => IOS_DIR[code] ?? `${TAGS[code] ?? code}.lproj`
 
 export const androidUnescape = (s) => s.replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\n/g, '\n').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&')
 export const androidEscape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, "\\'").replace(/"/g, '\\"').replace(/\n/g, '\\n')

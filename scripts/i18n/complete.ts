@@ -10,7 +10,8 @@
 //   - the lessons' own words (web/src/lessons/tr/source.json, scripts/i18n/lesson-source.mjs): every line in
 //     web/src/lessons/tr/<code>.json, with the placeholders of its English and, in a language not written in Latin
 //     letters, no Latin word but the names the packs keep;
-//   - the app's native strings (Android's values-xx, iOS's xx.lproj) for the later languages: absent today (a gap each).
+//   - the app's native strings for the later languages (Android's values-xx, iOS's <tag>.lproj; scripts/i18n/lib.mjs
+//     androidDirOf/iosDirOf, add-on 0072-add158 §1.8): every key of the Arabic files, each a gap until written.
 // Not counted (each with its reason in NOT_SHOWN): the model's prompt words, the names a language writes as English
 // does (a reciter's name in a language written in Latin letters), and a quoted hadith HadeethEnc does not have in the
 // language (its English is shown, by the sources' rule; scripts/i18n/hadith-langs.json).
@@ -26,7 +27,7 @@ import { checkPack, loadTables, readPack, vars } from './pack-lib'
 // @ts-expect-error a plain .mjs script
 import { collectMaps, inventory } from './inventory.mjs'
 // @ts-expect-error a plain .mjs script
-import { androidStrings, iosStrings, nativeFiles, NOT_TEXT_FILES } from './lib.mjs'
+import { androidDirOf, androidStrings, iosDirOf, iosStrings, nativeFiles, NOT_TEXT_FILES } from './lib.mjs'
 // @ts-expect-error a plain .mjs script
 import { LESSON_FILE } from './lesson-source.mjs'
 
@@ -166,20 +167,20 @@ export async function completeness(codes?: string[]): Promise<LangResult[]> {
         if (RECITER.test(e.id) && reciterNames[code]?.[e.id]) continue
         gaps.push({ id: e.id, kind: 'no-pack-table', en: e.en })
       }
-      // the native strings: Android's values-xx and iOS's xx.lproj (none yet for the later languages)
+      // the native strings: Android's values-xx and iOS's <tag>.lproj (scripts/i18n/native-later.mjs)
       for (const f of nat.android as Set<string>) {
         if (NOT_TEXT_FILES.has(`android:${f}`)) continue
         for (const s of androidStrings(`web/android/app/src/main/res/values/${f}`) as { key: string; value: string }[]) {
           total++
-          const own = androidStrings(`web/android/app/src/main/res/values-${code}/${f}`) as { key: string }[]
-          if (!own.some((x) => x.key === s.key)) gaps.push({ id: `android:${f}#${s.key}`, kind: 'native', en: s.value })
+          const own = androidStrings(`web/android/app/src/main/res/${androidDirOf(code)}/${f}`) as { key: string; value: string }[]
+          if (!own.some((x) => x.key === s.key && x.value.trim())) gaps.push({ id: `android:${f}#${s.key}`, kind: 'native', en: s.value })
         }
       }
       for (const f of nat.ios as Set<string>) {
         for (const s of iosStrings(`web/ios/App/App/ar.lproj/${f}`) as { key: string; value: string }[]) {
           total++
-          const own = iosStrings(`web/ios/App/App/${code}.lproj/${f}`) as { key: string }[]
-          if (!own.some((x) => x.key === s.key)) gaps.push({ id: `ios:${f}#${s.key}`, kind: 'native', en: s.key })
+          const own = iosStrings(`web/ios/App/App/${iosDirOf(code)}/${f}`) as { key: string; value: string }[]
+          if (!own.some((x) => x.key === s.key && x.value.trim())) gaps.push({ id: `ios:${f}#${s.key}`, kind: 'native', en: s.key })
         }
       }
     }
