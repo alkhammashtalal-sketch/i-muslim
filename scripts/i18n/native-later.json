@@ -8180,7 +8180,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
-   "t": "O nome no medalhão solar e o seu número entre 96",
+   "t": "O nome no medalhão solar e o seu número entre os 96",
    "from": "machine"
   },
   "android:widget_names_strings.xml#widget_name_medium_desc": {

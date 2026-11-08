@@ -4,7 +4,7 @@
   "lang": "zh",
   "review": {
    "first": "Claude Opus 5.5 (the translator): read back against the Arabic, terms-check clean",
-   "second": "pending: an independent model or a speaker",
+   "second": "Claude Sonnet 5.5 (independent model, add-on 0072-add158 §1.7, rev3-a): every line read against the Arabic and English, no meaning difference after the fixes listed in relay review3.md",
    "back_translation": "see relay langs/quality.md"
   }
  },
@@ -191,8 +191,8 @@
  "70ad0fbe": "例：《忠诚章》",
  "189290d6": "这一描述所依据的经训原文",
  "d633f345": "双脚特写",
- "25174926": "右脚竖起，脚趾朝向朝向；左脚铺平，您坐在上面。",
- "b200c8e2": "双脚竖起，脚趾尖着地，朝向朝向。",
+ "25174926": "右脚竖起，脚趾指向朝向；左脚铺平，您坐在上面。",
+ "b200c8e2": "双脚竖起，脚趾尖着地，指向朝向。",
  "e8bd2cdd": "摘自 HadeethEnc 对圣训的英语译文",
  "cc7c45b8": "伊本·巴兹的话，不是圣训",
  "0f6efd0e": "摘自 HadeethEnc 的解释",
@@ -273,7 +273,7 @@
  "e5168135": "按照下面伊本·巴兹的原话，您低声念太斯米，然后站着高声诵读《开端章》，再说：阿敏。",
  "8ee6ba91": "您站着低声念求护词、太斯米并诵读《开端章》，然后说：阿敏。",
  "6f8aec86": "您站着低声念太斯米并诵读《开端章》，然后说：阿敏。",
- "6c295d3f": "您做小净，然后面向朝向站立，心中举意礼{name}。",
+ "6c295d3f": "您做小净，然后面向朝向站立，心中举意{name}。",
  "1144f715": "您抬起头，短暂坐一下，然后起身礼第四拜。",
  "d8ac713d": "您念着大赞词起身礼第二拜，并把右手放在左手上。",
  "6d63414c": "您念着大赞词、抬起双手起身礼第三拜，然后把右手放在左手上。",

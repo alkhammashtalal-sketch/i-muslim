@@ -4,7 +4,7 @@
   "lang": "bn",
   "review": {
    "first": "Claude Opus 5.5 (the translator): read back against the Arabic, terms-check clean",
-   "second": "pending: an independent model or a speaker",
+   "second": "Claude Sonnet 5.5 (independent model, add-on 0072-add158 §1.7, rev3-a): every line read against the Arabic and English, no meaning difference after the fixes listed in relay review3.md",
    "back_translation": "see relay langs/quality.md"
   }
  },
