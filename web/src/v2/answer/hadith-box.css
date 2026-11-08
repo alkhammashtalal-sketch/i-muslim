@@ -33,6 +33,11 @@
   display: inline-flex;
   align-items: center;
 }
+/* «الشرح» is one short word: its box is as wide as the word (28–36 px on the SE and Android 10, device pass add158
+ * §2.2). At least 44 px wide to touch, the word and its underline where they were. */
+.hd-ans-ex .text-link {
+  min-width: 44px;
+}
 .hd-ans-ex-text {
   margin: 4px 0 0;
   font-size: 1rem;
