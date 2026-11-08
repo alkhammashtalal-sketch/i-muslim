@@ -131,6 +131,8 @@ const END = /[.!?؟۔।…]+[»"”’')\]）}﴾]*(?=\s|$)|\n+/g
 const CLAUSE = /[،؛]\s+(?=و|ف|ثم\s|أو\s|بل\s|لكن)/g
 /** The last resort before leaving a text out: any «،» «؛» or «:» with a space after it. */
 const PAUSE = /[،؛:]\s+/g
+/** In the app's words, the end of a quoted item: its reference's «)» or «]» before the next quotation (the last resort). */
+const ITEM = /[)\]](?=\s+[«\[(])/g
 /** The marks a hadith's matn is quoted with in HadeethEnc, made plain as the last resort (spansOf `speech`). */
 const LOOSE_MATN = /[«»"“”()]/g
 /** A pause in another script than Arabic: «,» or «;» before a space, or the CJK «，» «；» «：» «、» and «。» (the last resort). */
@@ -226,7 +228,8 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   // every card of it under its title and its note.
   if (speech && ((block.kind === 'quote' && block.speech) || block.kind === 'explain')) {
     const loose = guarded(t.replace(/[«»"“”]/g, ' '))
-    for (const re of [END, CLAUSE, PAUSE])
+    // the app's words: first between its quoted items, after a quotation's reference «…» (السعدي، ص183) | «…»
+    for (const re of block.kind === 'explain' ? [END, ITEM, CLAUSE, PAUSE] : [END, CLAUSE, PAUSE])
       spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, cutsOf(t, loose, re, a, b))))
   }
   // The last resort for any text (layoutSectionX asks it only when no card holds the text otherwise, even drawn

@@ -6,8 +6,8 @@
 //      otherwise, the isnad still with the matn's first words, every letter back in its place.
 //   2. The grade and the takhrij of a hadith of several narrations (10108) are one paragraph in the designs drawn from
 //      the art (model.ts byLine): their own line breaks as spaces, every letter as it is.
-//   3. The app's own words (the name's «أثره في قلبك», quoting al-Saʿdi at length in «…») cut inside their quotations as
-//      a hadith's speech is, and any text at the pauses of another script («, », «; », the CJK «，» «。»), as the last
+//   3. The app's own words (the name's «أثره في قلبك», quoting al-Saʿdi at length in «…») cut between their quoted items
+//      (after a quotation's reference), then inside their quotations as a hadith's speech is, and any text at the pauses of another script («, », «; », the CJK «，» «。»), as the last
 //      resort only: a section of them was left off the cards (10108's English explanation in «تذهيب»).
 // The fit in the real faces is measured by the e2e spec; here the layout with a measure by the letter.
 import { describe, expect, it } from 'vitest'
@@ -81,6 +81,16 @@ describe('the last resort for the app\'s words and for other scripts (add-on 007
     expect(pieces.join('')).toBe(QUOTED)
     expect(pieces.length).toBeGreaterThan(1)
     for (const p of pieces) expect((p.match(/﴿/g) ?? []).length).toBe((p.match(/﴾/g) ?? []).length)
+  })
+  it('the app\'s words of quoted items with no pause between them: cut after a quotation\'s reference, before the next', () => {
+    const ITEMS = '«الحفيظ: الذي حفظ ما خلقه» (السعدي، «تفسير أسماء الله الحسنى»، ص182) «ولطف بهم في الحركات والسكنات» (السعدي، «تفسير أسماء الله الحسنى»، ص182) «والحفيظ يتضمن معنيين» (السعدي، ص183)'
+    const x = layoutSectionX(sec([{ ...explain, text: ITEMS }]), byLetters(80))
+    expect(x.fits).toBe(true)
+    const pieces = x.cards.flat().map((p) => p.text)
+    expect(pieces.join('')).toBe(ITEMS)
+    // each quotation with its reference on one card
+    for (const p of pieces) expect((p.match(/«/g) ?? []).length).toBe((p.match(/»/g) ?? []).length)
+    for (const p of pieces) expect((p.match(/\(/g) ?? []).length).toBe((p.match(/\)/g) ?? []).length)
   })
   it('the same when a card holds them whole: one card, as before', () => {
     expect(layoutSectionX(sec([explain]), byLetters(400)).cards.map((c) => c.map((p) => p.text))).toEqual([[QUOTED]])
