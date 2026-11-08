@@ -272,7 +272,15 @@ for (const style of MARK_STYLES)
       const bad: string[] = []
       const left: string[] = []
       for (let i = 0; i < ayat.length; i += 640) {
-        const r = await page.evaluate(marksDrawn, { ayat: ayat.slice(i, i + 640), style, shape, sample: KURSI.slice(0, 60) })
+        // the development server reloads its pages when a file it serves changes: the part again on a fresh page
+        let r: Awaited<ReturnType<typeof marksDrawn>> | null = null
+        for (let t = 0; !r; t++)
+          try {
+            r = await page.evaluate(marksDrawn, { ayat: ayat.slice(i, i + 640), style, shape, sample: KURSI.slice(0, 60) })
+          } catch (e) {
+            if (t >= 2 || !/context was destroyed|navigation/.test(String(e))) throw e
+            await page.goto('/?lang=ar&theme=light')
+          }
         expect(r.control).toEqual({ amiriApart: true, lackFound: true })
         lines += r.lines
         if (r.minGap < minGap) [minGap, gapAt] = [r.minGap, r.gapAt]
