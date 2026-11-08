@@ -89,6 +89,8 @@ async function marks(arg: { ayat: Ayah[]; styles: readonly string[]; shapes: str
 
 test('the marks over the Mushaf: the 6,236 ayat in the ten designs, every line in Ver13, word for word (add-on 0072-add114 §3)', async ({ page }) => {
   test.skip(!fs.existsSync(QURAN), 'data/processed/quran.jsonl (source (أ)) is not in this tree')
+  // 62,360 layouts: a quarter of an hour, more on a busy machine
+  test.setTimeout(2 * 3_600_000)
   const ayat: Ayah[] = fs
     .readFileSync(QURAN, 'utf8')
     .split('\n')
