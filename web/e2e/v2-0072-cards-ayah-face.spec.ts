@@ -115,6 +115,179 @@ test('the marks over the Mushaf: the 6,236 ayat in the ten designs, every line i
   expect(left.length).toBeLessThan(10)
 })
 
+// Add-on 0072-add158 §2.5: the marks over the Mushaf in the ten designs at the three sizes, each card at the size it is
+// drawn at (an ayah alone grown to fill its frame, a long ayah's cards at one size: draw.ts ayahLinesOf), the three
+// checks of the first test, and, measured here on each line's own ink (the line drawn alone, its columns' top and bottom):
+//   - no line opens with a waqf mark, the sajda mark, a small high letter or the ayah's number (۞ opens its ayah);
+//   - no two lines of an ayah nearer than 10 px of ink (LINE_GAP), each column against its neighbours 3 px either way,
+//     the lines aligned as they are drawn (centred, or from the right);
+//   - every line's ink inside the design's writing frame across (draw.ts writingFrame: no letter or mark cut at its sides).
+// By a tenth of the Mushaf at a time; CARDS_MARKS_STYLES and CARDS_MARKS_SHAPES run it in parts (the numbers of each part
+// in its annotations, MARKS_OUT=<file> appends them as JSON lines).
+const MARK_STYLES = (process.env.CARDS_MARKS_STYLES ? process.env.CARDS_MARKS_STYLES.split(',') : [...STYLES]) as string[]
+const MARK_SHAPES = (process.env.CARDS_MARKS_SHAPES ?? 'post,story,square').split(',')
+
+async function marksDrawn(arg: { ayat: Ayah[]; style: string; shape: string; sample: string }) {
+  const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
+  const draw = await load('/src/v2/cards/draw.ts')
+  const dig = (n: number) => String(n).replace(/\d/g, (x) => '٠١٢٣٤٥٦٧٨٩'[Number(x)])
+  const deckOf = (x: Ayah) => ({
+    title: 'الآية', lang: 'ar', dir: 'rtl', quoteNote: null, tone: 'ayah', fileBase: 'x',
+    sections: [{ id: 'ayah', label: 'الآية', heading: 'الآية', blocks: [{ kind: 'ayah', text: x.text, num: dig(x.a), ref: `${x.s} ✦ ${dig(x.a)}`, source: 'نص المصحف ✦ المصحف الإلكتروني' }] }],
+  })
+  await draw.loadFonts(deckOf(arg.ayat[0]))
+  const c = document.createElement('canvas').getContext('2d')!
+  c.direction = 'rtl'
+  const box = (font: string, t: string) => {
+    c.font = font
+    const m = c.measureText(t)
+    return [m.width, m.actualBoundingBoxLeft, m.actualBoundingBoxRight, m.actualBoundingBoxAscent, m.actualBoundingBoxDescent].map((v) => v.toFixed(2)).join(',')
+  }
+  const own = (face: string, t: string) => box(`40px ${face}, serif`, t) === box(`40px ${face}, monospace`, t)
+  const control = {
+    amiriApart: box('40px "Cards Hafs", serif', arg.sample) !== box('700 40px "Amiri Arabic", serif', arg.sample),
+    lackFound: !own('"Cards Hafs"', `${arg.sample} Жmw`),
+  }
+  // a line's ink alone: drawn from its left end at `pad`, middle baseline; per column its top and bottom about the middle
+  const ink = document.createElement('canvas').getContext('2d', { willReadFrequently: true })!
+  const profiles = new Map<string, { w: number; pad: number; top: Float32Array; bot: Float32Array; left: number; right: number }>()
+  const profile = (font: string, t: string) => {
+    const key = `${font}|${t}`
+    const got = profiles.get(key)
+    if (got) return got
+    const px = parseFloat(/(\d+(?:\.\d+)?)px/.exec(font)?.[1] ?? '40')
+    ink.font = font
+    ink.direction = 'rtl'
+    const w = ink.measureText(t).width
+    const pad = Math.ceil(px)
+    const cv = ink.canvas
+    cv.width = Math.ceil(w) + 2 * pad
+    cv.height = Math.ceil(px * 4)
+    ink.font = font
+    ink.direction = 'rtl'
+    ink.textAlign = 'left'
+    ink.textBaseline = 'middle'
+    ink.fillText(t, pad, cv.height / 2)
+    const d = ink.getImageData(0, 0, cv.width, cv.height).data
+    const top = new Float32Array(cv.width).fill(Infinity)
+    const bot = new Float32Array(cv.width).fill(-Infinity)
+    let left = Infinity
+    let right = -Infinity
+    for (let y = 0; y < cv.height; y++)
+      for (let x = 0; x < cv.width; x++)
+        if (d[(y * cv.width + x) * 4 + 3] > 24) {
+          const v = y - cv.height / 2
+          if (v < top[x]) top[x] = v
+          if (v > bot[x]) bot[x] = v
+          if (x < left) left = x
+          if (x > right) right = x
+        }
+    const out = { w, pad, top, bot, left, right }
+    if (profiles.size > 4000) profiles.clear()
+    profiles.set(key, out)
+    return out
+  }
+  const frame = draw.writingFrame(arg.style, arg.shape).rects[0] as { x0: number; x1: number }
+  const seen = new Map<string, boolean>()
+  const bad: string[] = []
+  const left: string[] = []
+  let lines = 0
+  let minGap = 1e9
+  let gapAt = ''
+  let maxOut = -1e9
+  for (const x of arg.ayat) {
+    const got: { font: string; lines: string[]; lh: number; align: 'center' | 'right'; x0: number; x1: number }[] = draw.ayahLinesOf(deckOf(x), arg.shape, arg.style, true)
+    const where = `${arg.style} ${arg.shape} ${x.s}:${x.a}`
+    if (!got.length) {
+      left.push(where)
+      continue
+    }
+    const words = got.flatMap((g) => g.lines.join(' ').split(/\s+/)).join(' ')
+    if (words !== `${x.text.trim()} ${dig(x.a)}`.split(/\s+/).join(' ')) bad.push(`${where}: not its text word for word`)
+    for (const g of got) {
+      if (!/^(400 )?[\d.]+px "Cards Hafs"/.test(g.font)) bad.push(`${where}: in ${g.font}`)
+      // where each line's left end lies on the card, as drawn (centred in its box, or from its right)
+      const at = (p: { w: number }) => (g.align === 'center' ? (g.x0 + g.x1) / 2 - p.w / 2 : g.x1 - p.w)
+      const ps = g.lines.map((l) => profile(g.font, l))
+      g.lines.forEach((l, i) => {
+        lines++
+        let ok = seen.get(l)
+        if (ok === undefined) seen.set(l, (ok = own('"Cards Hafs"', l)))
+        if (!ok) bad.push(`${where}: a glyph not Ver13's in «${l.slice(0, 30)}»`)
+        // (۞, the hizb's mark, opens its ayah in source (أ): at the head of its first line, as words checks above)
+        if (/^[\u06D6-\u06DD\u06DF-\u06ED\u0660-\u0669]/.test(l.trim())) bad.push(`${where}: a line opens with «${l.trim().slice(0, 2)}»`)
+        const p = ps[i]
+        const x0 = at(p) + p.left - p.pad
+        const x1 = at(p) + p.right - p.pad + 1
+        const out = Math.max(frame.x0 - x0, x1 - frame.x1)
+        if (out > maxOut) maxOut = out
+        if (out > 0) bad.push(`${where}: «${l.slice(0, 20)}» ${out.toFixed(1)} px past the frame`)
+      })
+      for (let i = 0; i + 1 < ps.length; i++) {
+        const a = ps[i]
+        const b = ps[i + 1]
+        // a column of the upper line in the lower's columns
+        const shift = at(a) - a.pad - (at(b) - b.pad)
+        let need = -1e9
+        for (let xa = 0; xa < a.bot.length; xa++) {
+          if (a.bot[xa] === -Infinity) continue
+          for (let k = -3; k <= 3; k++) {
+            const xb = Math.round(xa + shift) + k
+            if (xb < 0 || xb >= b.top.length || b.top[xb] === Infinity) continue
+            need = Math.max(need, a.bot[xa] - b.top[xb])
+          }
+        }
+        if (need === -1e9) continue
+        const gap = g.lh - need
+        if (gap < minGap) {
+          minGap = gap
+          gapAt = `${where} line ${i + 1}`
+        }
+        if (gap < 10) bad.push(`${where}: lines ${i + 1} and ${i + 2} ${gap.toFixed(1)} px apart`)
+      }
+    }
+  }
+  return { control, bad: bad.slice(0, 40), nbad: bad.length, left, lines, minGap, gapAt, maxOut }
+}
+
+for (const style of MARK_STYLES)
+  for (const shape of MARK_SHAPES)
+    test(`the marks over the Mushaf as drawn: ${style} ${shape}, the 6,236 ayat, line heads, 10 px between lines, inside the frame (add-on 0072-add158 §2.5)`, async ({ page }) => {
+      test.skip(!fs.existsSync(QURAN), 'data/processed/quran.jsonl (source (أ)) is not in this tree')
+      // a design drawn from the art grows each short ayah to fill its frame, size by size: up to an hour a part on a busy machine
+      test.setTimeout(4 * 3_600_000)
+      const ayat: Ayah[] = fs
+        .readFileSync(QURAN, 'utf8')
+        .split('\n')
+        .filter(Boolean)
+        .map((l) => JSON.parse(l) as { sura: number; aya: number; text: string })
+        .map((j) => ({ s: j.sura, a: j.aya, text: j.text }))
+      expect(ayat).toHaveLength(6236)
+      await page.goto('/?lang=ar&theme=light')
+      const t0 = Date.now()
+      let lines = 0
+      let minGap = 1e9
+      let gapAt = ''
+      let maxOut = -1e9
+      const bad: string[] = []
+      const left: string[] = []
+      for (let i = 0; i < ayat.length; i += 640) {
+        const r = await page.evaluate(marksDrawn, { ayat: ayat.slice(i, i + 640), style, shape, sample: KURSI.slice(0, 60) })
+        expect(r.control).toEqual({ amiriApart: true, lackFound: true })
+        lines += r.lines
+        if (r.minGap < minGap) [minGap, gapAt] = [r.minGap, r.gapAt]
+        maxOut = Math.max(maxOut, r.maxOut)
+        bad.push(...r.bad)
+        left.push(...r.left)
+      }
+      const part = { style, shape, ayat: ayat.length - left.length, lines, minGap: +minGap.toFixed(1), gapAt, maxOut: +maxOut.toFixed(1), left, bad: bad.length, seconds: Math.round((Date.now() - t0) / 1000) }
+      test.info().annotations.push({ type: 'marks', description: JSON.stringify(part) })
+      if (process.env.MARKS_OUT) fs.appendFileSync(process.env.MARKS_OUT, `${JSON.stringify(part)}\n`)
+      console.log(`marks drawn ${style} ${shape}: ${JSON.stringify(part)}`)
+      expect(bad).toEqual([])
+      expect(left.length).toBeLessThan(10)
+    })
+
 test('Ayat al-Kursi as drawn, the ten designs at the three sizes: Ver13, word for word, its lines 10 px apart (add-on 0072-add114 §3)', async ({ page }) => {
   await page.goto('/?lang=ar&theme=light')
   const r = await page.evaluate(marks, { ayat: [{ s: 2, a: 255, text: KURSI }], styles: STYLES, shapes: ['post', 'story', 'square'], drawn: true, sample: KURSI.slice(0, 60) })

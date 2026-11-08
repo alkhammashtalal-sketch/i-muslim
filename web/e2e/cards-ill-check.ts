@@ -10,11 +10,22 @@
 //   - the ayah: its size against the largest other text on its card;
 //   - the place: every line inside the cartouche (the body, the crown for the number, the foot for the app's name).
 
+// With `full` (add-on 0072-add158 §2.3, e2e/v2-0072-cards-158.spec.ts), for the ten designs alike:
+//   - the gap between lines in the three first designs too (their faint large number behind the text, an ornament at
+//     18% ink, left out of it), and every line inside the writing frame;
+//   - each card's sources: every piece's by-line (the grade and the takhrij, «قال فلان»), its source line, an ayah's
+//     place and its meaning's translator, an explanation's note, written on the card (its lines joined);
+//   - each card's ayah lines: in «Cards Hafs», no line opening with a waqf mark or the ayah's number, and the lines
+//     joined word for word the pieces' text with the number on the last part;
+//   - every section of the set laid out: those no card holds (left out, with the builder's «too long» line), and of
+//     those laid out, each text's pieces joined its text exactly, a hadith's first card past its isnad.
+
 /** `frameOnly`: the writing-frame check alone (add-on 0072-add108 §3), for the three first designs. */
-export type IllArg = { styles: string[]; shapes: string[]; board?: { style: string; shape: string; pages: number[] }[]; frameOnly?: boolean; /** every section, not the builder's first 20 cards */ all?: boolean }
+export type IllArg = { styles: string[]; shapes: string[]; board?: { style: string; shape: string; pages: number[] }[]; frameOnly?: boolean; /** every section, not the builder's first 20 cards */ all?: boolean; /** the checks of add-on 0072-add158 §2.3 (above) */ full?: boolean; /** with `full`: the first card of each section at the post, at a third of its size, for the boards */ firsts?: boolean }
 export type IllRole = { role: string; minBlur: number; p1Raw: number; px: number; worstAt: number[] }
-export type IllCard = { style: string; shape: string; page: number; kind: string; fits: string; scale: string; roles: IllRole[]; minGap: number; gapAt: string; ayahPx: number; otherPx: number; outside: string[] }
-export type IllResult = { deck: string; forms: { style: string; shape: string; pages: number; sections: string[]; cards: IllCard[] }[]; board: { style: string; shape: string; page: number; url: string }[] }
+export type IllCard = { style: string; shape: string; page: number; kind: string; fits: string; scale: string; roles: IllRole[]; minGap: number; gapAt: string; ayahPx: number; otherPx: number; outside: string[]; /** `full`: a source not on the card, an ayah line amiss */ amiss?: string[]; /** `full`: the card's lines */ lines?: number }
+export type IllForm = { style: string; shape: string; pages: number; sections: string[]; cards: IllCard[]; /** `full`: the sections no card holds */ left?: string[]; /** `full`: a text not whole on its cards, a hadith's isnad alone */ whole?: string[] }
+export type IllResult = { deck: string; forms: IllForm[]; board: { style: string; shape: string; page: number; url: string }[]; /** `firsts`: each section's first card */ firsts?: { style: string; section: string; url: string }[] }
 
 export async function illCheck(arg: IllArg): Promise<IllResult> {
   type Log = { role: string; text: string; font: string; px: number; x: number; y: number; align: CanvasTextAlign; dir: 'rtl' | 'ltr'; baseline: CanvasTextBaseline; color: string }
@@ -74,6 +85,85 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
         }
     return { top, bot }
   }
+  /** The gaps: two lines one over the other (their centres apart by more than a third of the smaller size), the least
+   *  vertical space between their ink, column by column (each column ±3 px). */
+  const gapOf = (lines: { e: Log; b: { x0: number; x1: number; y0: number; y1: number } }[]) => {
+    const inks = lines.map(({ e, b }) => ({ e, b, ink: inkOf(e, b) }))
+    let minGap = 1e9
+    let gapAt = ''
+    for (let i = 0; i < inks.length; i++)
+      for (let j = 0; j < inks.length; j++) {
+        if (i === j) continue
+        const a = inks[i]
+        const c = inks[j]
+        const ca = (a.b.y0 + a.b.y1) / 2
+        const cc = (c.b.y0 + c.b.y1) / 2
+        if (!(cc > ca + Math.min(a.e.px, c.e.px) / 3)) continue
+        if (c.b.y0 - a.b.y1 > 60) continue
+        for (const [x] of a.ink.bot) {
+          let ab = -1
+          let ct = 1e9
+          for (let d = -3; d <= 3; d++) {
+            const v = a.ink.bot.get(x + d)
+            if (v !== undefined && v > ab) ab = v
+            const t = c.ink.top.get(x + d)
+            if (t !== undefined && t < ct) ct = t
+          }
+          if (ab >= 0 && ct < 1e9 && ct - ab < minGap) {
+            minGap = ct - ab
+            gapAt = `${a.e.role}«${a.e.text.slice(-12)}» over ${c.e.role}«${c.e.text.slice(0, 12)}» at x ${x}`
+          }
+        }
+      }
+    return { minGap, gapAt }
+  }
+  /** An ornament's ink, not a line of text: a colour at 25% or less (the large number of «الورق», at 18%). */
+  const faint = (c: string) => {
+    const a = /rgba\([^)]*,\s*([\d.]+)\)/.exec(c ?? '')
+    return !!a && Number(a[1]) <= 0.25
+  }
+  const flat = (t: string) => t.replace(/\s+/g, ' ').trim()
+  // (۞, the hizb's mark, opens its ayah in source (أ))
+  const WAQF_HEAD = /^[\u06D6-\u06DD\u06DF-\u06ED\u0660-\u0669]/
+  /** `full`: what a card's lines leave out of its pieces' sources, and its ayah lines amiss. */
+  const amissOf = (p: { kind: string; pieces?: { block: any; text: string; last: boolean; parts: number }[] }, log: Log[], style: string) => {
+    if (p.kind !== 'body' || !p.pieces) return []
+    const out: string[] = []
+    const all = flat(log.map((e) => e.text).join(' '))
+    const need = (what: string, t: string | undefined) => {
+      if (t && t.trim() && !all.includes(flat(t))) out.push(`${what} «${flat(t).slice(0, 40)}» not on the card`)
+    }
+    for (const pc of p.pieces) {
+      const b = pc.block
+      need('source', b.source)
+      if (b.kind === 'ayah') {
+        need('place', b.ref)
+        if (b.meaning) need('translator', b.meaning.by)
+      }
+      if (b.kind === 'quote') need('by-line', b.by)
+      if (b.kind === 'explain') need('note', b.note)
+    }
+    // the ayah lines: in «Cards Hafs», none opening with a waqf mark or the number, the words those of the pieces
+    const hafs = log.filter((e) => /Cards Hafs/.test(e.font))
+    for (const e of hafs) if (WAQF_HEAD.test(e.text.trim())) out.push(`an ayah line opens with «${e.text.trim().slice(0, 2)}»`)
+    const ayat = p.pieces.filter((pc) => pc.block.kind === 'ayah')
+    const want = flat(ayat.map((pc) => `${pc.text.trim()}${pc.last ? ` ${pc.block.num}` : ''}`).join(' '))
+    const got = flat(hafs.map((e) => e.text).join(' '))
+    if (want !== got) out.push(`the ayah lines «${got.slice(0, 30)}…» not the ayah «${want.slice(0, 30)}…» (${style})`)
+    if (ayat.length && log.some((e) => !/Cards Hafs/.test(e.font) && /Amiri/.test(e.font) && ayat.some((pc) => e.text.length > 12 && flat(pc.text).includes(flat(e.text))))) out.push('an ayah line in Amiri')
+    return out
+  }
+  /** A card at a third of its size, for the boards. */
+  const third = (c: HTMLCanvasElement) => {
+    const t = document.createElement('canvas')
+    t.width = Math.round(c.width / 3)
+    t.height = Math.round(c.height / 3)
+    const x = t.getContext('2d')!
+    x.imageSmoothingQuality = 'high'
+    x.drawImage(c, 0, 0, t.width, t.height)
+    return t.toDataURL('image/png')
+  }
+  const firsts: { style: string; section: string; url: string }[] | null = arg.full && arg.firsts ? [] : null
   const forms: IllResult['forms'] = []
   const board: IllResult['board'] = []
   for (const style of arg.styles)
@@ -88,9 +178,31 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
       const cards: HTMLCanvasElement[] = await draw.drawCards(opts, 1)
       const logs = g.__cardsLog
       g.__cardsLog = undefined
+      // the ground with no text, for the contrast (the designs drawn from the art)
       g.__cardsNoText = true
-      const grounds: HTMLCanvasElement[] = await draw.drawCards(opts, 1)
+      const grounds: HTMLCanvasElement[] = arg.frameOnly ? cards.map(() => document.createElement('canvas')) : await draw.drawCards(opts, 1)
       g.__cardsNoText = false
+      // `full`: every section laid out, those left out, each text whole on its cards, a hadith past its isnad
+      const left: string[] = []
+      const whole: string[] = []
+      if (arg.full)
+        for (const sec of deck.sections as { id: string; blocks: { kind: string; text: string; big?: boolean }[] }[]) {
+          const x = model.layoutSectionX(sec, m)
+          if (!x.fits) {
+            left.push(sec.id)
+            continue
+          }
+          const pcs = (x.cards as { block: { kind: string; text: string; big?: boolean }; text: string }[][]).flat()
+          // an ayah with its meaning too tall for one card is laid out as the ayah, then its meaning as a quote: the
+          // pieces of each block, by the block they lie in
+          const byBlock = new Map<unknown, string[]>()
+          for (const pc of pcs) byBlock.set(pc.block, [...(byBlock.get(pc.block) ?? []), pc.text])
+          for (const [b, ts] of byBlock) {
+            const bb = b as { kind: string; text: string; big?: boolean }
+            if (ts.join('') !== bb.text) whole.push(`${sec.id}: «${bb.text.slice(0, 24)}» not whole on its cards`)
+            if (bb.kind === 'quote' && bb.big && model.isnadEnd(bb.text) > 0 && ts[0].length <= model.isnadEnd(bb.text)) whole.push(`${sec.id}: the isnad alone on its first card`)
+          }
+        }
       const W = cards[0].width
       const H = cards[0].height
       const frame = draw.writingFrame(style, shape).rects as { x0: number; x1: number; top: number; bottom: number }[]
@@ -98,12 +210,16 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
       const out: IllCard[] = []
       for (let k = 0; k < cards.length; k++) {
         const log: Log[] = logs[k] ?? []
+        const amiss = arg.full ? amissOf(pages[k], log, style) : undefined
+        if (firsts && shape === 'post' && pages[k].kind === 'body' && pages[k].head && !firsts.some((f) => f.style === style && f.section === pages[k].section.id)) firsts.push({ style, section: pages[k].section.id, url: third(cards[k]) })
         if (arg.frameOnly) {
           const outside = log
             .map((e) => ({ e, b: boxOf(e) }))
             .filter(({ b }) => !frame.some((r) => b.x0 >= r.x0 - 1 && b.x1 <= r.x1 + 1 && b.y0 >= r.top - 1 && b.y1 <= r.bottom + 1))
             .map(({ e, b }) => `${e.text.slice(0, 24)} [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}]`)
-          out.push({ style, shape, page: k, kind: pages[k].kind === 'body' ? pages[k].section.id : pages[k].kind, fits: cards[k].dataset.fits ?? '', scale: cards[k].dataset.scale ?? '', roles: [], minGap: -1, gapAt: '', ayahPx: 0, otherPx: 0, outside })
+          // `full`: the gaps here too, the faint large number of «الورق» (an ornament at 18% ink behind the text) apart
+          const gap = arg.full ? gapOf(log.filter((e) => !faint(e.color)).map((e) => ({ e, b: boxOf(e) }))) : { minGap: 1e9, gapAt: '' }
+          out.push({ style, shape, page: k, kind: pages[k].kind === 'body' ? pages[k].section.id : pages[k].kind, fits: cards[k].dataset.fits ?? '', scale: cards[k].dataset.scale ?? '', roles: [], minGap: gap.minGap === 1e9 ? -1 : gap.minGap, gapAt: gap.gapAt, ayahPx: 0, otherPx: 0, outside, ...(amiss ? { amiss, lines: log.length } : {}) })
           cards[k].width = grounds[k].width = 0
           continue
         }
@@ -145,34 +261,7 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
           const rect = slot ? { x0: slot.cx - slot.w / 2, x1: slot.cx + slot.w / 2, top: slot.y0, bottom: slot.y1 } : shp!.body
           if (!inR(b, rect)) outside.push(`${e.role}:${e.text.slice(0, 24)} [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}]`)
         }
-        // The gaps: two lines one over the other (their centres apart by more than a third of the smaller size).
-        const inks = lines.map(({ e, b }) => ({ e, b, ink: inkOf(e, b) }))
-        let minGap = 1e9
-        let gapAt = ''
-        for (let i = 0; i < inks.length; i++)
-          for (let j = 0; j < inks.length; j++) {
-            if (i === j) continue
-            const a = inks[i]
-            const c = inks[j]
-            const ca = (a.b.y0 + a.b.y1) / 2
-            const cc = (c.b.y0 + c.b.y1) / 2
-            if (!(cc > ca + Math.min(a.e.px, c.e.px) / 3)) continue
-            if (c.b.y0 - a.b.y1 > 60) continue
-            for (const [x] of a.ink.bot) {
-              let ab = -1
-              let ct = 1e9
-              for (let d = -3; d <= 3; d++) {
-                const v = a.ink.bot.get(x + d)
-                if (v !== undefined && v > ab) ab = v
-                const t = c.ink.top.get(x + d)
-                if (t !== undefined && t < ct) ct = t
-              }
-              if (ab >= 0 && ct < 1e9 && ct - ab < minGap) {
-                minGap = ct - ab
-                gapAt = `${a.e.role}«${a.e.text.slice(-12)}» over ${c.e.role}«${c.e.text.slice(0, 12)}» at x ${x}`
-              }
-            }
-          }
+        const { minGap, gapAt } = gapOf(lines)
         const q = (a: number[], p: number) => {
           a.sort((x, y) => x - y)
           return a[Math.min(a.length - 1, Math.floor(a.length * p))]
@@ -183,13 +272,14 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
           style, shape, page: k, kind: pages[k].kind === 'body' ? pages[k].section.id : pages[k].kind, fits: cards[k].dataset.fits ?? '', scale: cards[k].dataset.scale ?? '',
           roles: [...roles].map(([role, v]) => ({ role, minBlur: +v.blur.toFixed(2), p1Raw: +q(v.raw, 0.01).toFixed(2), px: v.px, worstAt: v.at })),
           minGap: minGap === 1e9 ? -1 : minGap, gapAt, ayahPx: ayah.length ? Math.min(...ayah) : 0, otherPx: other.length ? Math.max(...other) : 0, outside,
+          ...(amiss ? { amiss, lines: log.length } : {}),
         })
         const want = arg.board?.find((x) => x.style === style && x.shape === shape)
         if (want?.pages.includes(k) || want?.pages.includes(k - cards.length)) board.push({ style, shape, page: k, url: cards[k].toDataURL('image/png') })
         // Each card let go once measured (a set at full size, twice, is large).
         cards[k].width = grounds[k].width = 0
       }
-      forms.push({ style, shape, pages: pages.length, sections: sections.map((x) => x.id), cards: out })
+      forms.push({ style, shape, pages: pages.length, sections: sections.map((x) => x.id), cards: out, ...(arg.full ? { left, whole } : {}) })
     }
-  return { deck: deck.fileBase, forms, board }
+  return { deck: deck.fileBase, forms, board, ...(firsts ? { firsts } : {}) }
 }
