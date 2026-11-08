@@ -2501,5 +2501,18 @@
   "more.one": "C’è ancora {n} prova sul tuo schermo.",
   "more.many": "Ci sono altre {n} prove sul tuo schermo.",
   "more.other": "Ci sono altre {n} prove sul tuo schermo."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "I tuoi dati",
+  "hint": "I tuoi segnalibri, le note, la porzione quotidiana e le impostazioni restano solo su questo dispositivo e non vengono inviati da nessuna parte. Puoi salvarne una copia in un file e ripristinarla su questo o su un altro dispositivo.",
+  "backup": "Fai un backup dei miei dati",
+  "restore": "Ripristina da un backup",
+  "confirm": "I dati del file sostituiranno i dati corrispondenti su questo dispositivo, poi l’app si riaprirà.",
+  "confirmYes": "Ripristina",
+  "cancel": "Annulla",
+  "badFile": "Questo file non è un backup dell’app Muslim, quindi non è stato modificato nulla.",
+  "failed": "Non è stato possibile farlo ora, e nulla è stato modificato.",
+  "fileTitle": "Backup dei dati di Muslim",
+  "later": "Questa volta i tuoi dati non sono stati caricati; backup e ripristino saranno disponibili quando riaprirai l’app."
  }
 }

@@ -2402,5 +2402,18 @@
   "more.one": "Na vašem ekranu je još {n} dokaz.",
   "more.few": "Na vašem ekranu su još {n} dokaza.",
   "more.other": "Na vašem ekranu je još {n} dokaza."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Vaši podaci",
+  "hint": "Vaše oznake, bilješke, dnevni vird i postavke čuvaju se samo na ovom uređaju i nikamo se ne šalju. Možete sačuvati njihovu kopiju u datoteci i vratiti je na ovom ili drugom uređaju.",
+  "backup": "Napravi sigurnosnu kopiju podataka",
+  "restore": "Vrati iz sigurnosne kopije",
+  "confirm": "Podaci iz datoteke zamijenit će odgovarajuće podatke na ovom uređaju, a zatim će se aplikacija ponovo otvoriti.",
+  "confirmYes": "Vrati",
+  "cancel": "Otkaži",
+  "badFile": "Ova datoteka nije sigurnosna kopija aplikacije „Muslim“, pa ništa nije promijenjeno.",
+  "failed": "To trenutno nije uspjelo i ništa nije promijenjeno.",
+  "fileTitle": "Sigurnosna kopija podataka Muslim",
+  "later": "Vaši podaci ovaj put nisu učitani; pravljenje i vraćanje kopije bit će dostupno kad ponovo otvorite aplikaciju."
  }
 }

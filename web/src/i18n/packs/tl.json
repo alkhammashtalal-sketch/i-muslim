@@ -2446,5 +2446,18 @@
   "recited": "Nirekord na pagbigkas · {ref}",
   "more.one": "May {n} pang patunay sa screen mo.",
   "more.other": "May {n} pang patunay sa screen mo."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Ang iyong data",
+  "hint": "Ang iyong mga bookmark, tala, pang-araw-araw na bahagi at mga setting ay nasa device na ito lamang at hindi ipinapadala kahit saan. Maaari mong i-save ang kopya ng mga ito sa isang file, at ibalik ito sa device na ito o sa iba.",
+  "backup": "I-back up ang aking data",
+  "restore": "Ibalik mula sa backup",
+  "confirm": "Papalitan ng data sa file ang katugmang data sa device na ito, pagkatapos ay muling magbubukas ang app.",
+  "confirmYes": "Ibalik",
+  "cancel": "Kanselahin",
+  "badFile": "Ang file na ito ay hindi backup ng app na Muslim, kaya walang binago.",
+  "failed": "Hindi ito magawa ngayon, at walang binago.",
+  "fileTitle": "Backup ng data ng Muslim",
+  "later": "Hindi na-load ang iyong data sa pagkakataong ito, kaya magagamit ang pag-back up at pagbabalik kapag binuksan mong muli ang app."
  }
 }

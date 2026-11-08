@@ -38,6 +38,9 @@ function hasWebGL() {
 
 export function mountLesson(root, opts) {
 const DATA = structuredClone(opts.data)
+// the lesson's own words in the interface's language (../tr.ts, add-on 0072-add157 §7): the data's { ar, en } texts
+const TR = opts.tr ?? null
+if (TR) TR.data(DATA)
 // the step's hadith and ayah texts, from our server by id (../texts.js)
 const TX = createTexts({ data: DATA, lang: opts.lang === 'en' ? 'en' : 'ar', fetchHadith: opts.fetchHadith, fetchAyah: opts.fetchAyah })
 const STEPS = DATA.steps
@@ -173,6 +176,20 @@ if (opts.chrome) {
   Object.assign(T.en, { dir: c.dir, prev: c.prev, next: c.next, count: (i) => fill(c.count, { n: i + 1, total: N }), replay: c.replay, noface: c.noface,
     loading: c.loading, canvasAria: (x) => fill(c.canvasAria, { t: x }), doH: c.doH, sayH: c.sayH, readH: c.readH, howH: c.howH, rulingH: c.rulingH, mapH: c.mapH })
 }
+// the lesson's own words in the interface's language (../tr.ts), over the English page; T's functions as templates
+if (TR) {
+  TR.applyT(T.en, {
+    count: (i) => TR.fill('Step {n} of {total}', { n: i + 1, total: N }),
+    hadithSrc: (x) => TR.fill('HadeethEnc · version {v} · no. {id}', { v: x.en ? x.en.version : x.ar.version, id: x.id }),
+    tafsirH: (ref) => TR.fill('Al-Muyassar tafsir (Arabic) · {ref}', { ref }),
+    reciter: (n) => TR.fill('Recited by {n} · mp3quran.net. The audio is requested only when you press.', { n }),
+    canvasAria: (t) => TR.fill('The lesson companion in the posture: {t}', { t }),
+    see: (t) => TR.fill('Beginning with the right applies to the feet too: see «More than one view» in the step «{t}».', { t }),
+    feetAria: (t) => TR.fill('The heel, close up, in the step: {t}', { t }),
+    rulingSrc: (title) => TR.fill('Ibn Baz’s fatwas · {title}', { title }),
+  })
+}
+const quranRef = (ref) => (TR ? TR.fill('Quran {ref}', { ref }) : `Quran ${ref}`)
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
 
 // ---- state ----
@@ -297,7 +314,7 @@ function quranEvidence(ex) {
   const enMeaning = state.lang === 'en' ? okText(TX.ayah(A.id, 'text_en')) : null
   if (ayahText) kids.push(listen({ kind: 'ayah', id: A.id, meaning: enMeaning ? { text: enMeaning, lang: 'en', ayah: ayahText } : null }))
   if (state.lang === 'en') kids.push(ayahPart(A, 'text_en', 'p', { class: 'en-text', lang: 'en', dir: 'ltr' }))
-  kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : `Quran ${A.sura}:${A.aya}`} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
+  kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
   kids.push(h('details', { class: 'full' }, h('summary', { text: t.tafsirH(state.lang === 'ar' ? A.ref : `${A.sura}:${A.aya}`) }),
     ayahPart(A, 'muyassar', 'p', { class: 'ar', lang: 'ar', dir: 'rtl' }),
     okText(TX.ayah(A.id, 'muyassar')) ? listen({ kind: 'speak', text: okText(TX.ayah(A.id, 'muyassar')), lang: 'ar', role: 'tafsir', guard: { ayat: [ayahText || ''], muyassarOf: A.id } }) : null,
@@ -362,7 +379,9 @@ function feetBlock(st) {
   const t = T[state.lang]
   const F = DATA.feet[st.feet]
   qiblaTag.textContent = t.qibla
-  qiblaTag.hidden = st.feet === 'heel'
+  // shown once the figure has placed it (without WebGL the close-up has no figure, and the tag no place)
+  qiblaTag.dataset.feet = st.feet
+  qiblaTag.hidden = st.feet === 'heel' || !qiblaTag.dataset.placed
   VIEW.feet.canvas.setAttribute('aria-label', t.feetAria(st.title[state.lang]))
   const lines = F.line ? closeLine(F) : [h('p', { class: 'feet-line ui', text: t.feetLine[st.feet] })]
   return h('figure', { class: 'feet' }, h('figcaption', { class: 'feet-h', text: t.feetH }), offscreen ? null : VIEW.feet.host, ...lines, evidenceDetails(F))
@@ -568,7 +587,7 @@ function lessonMap() {
   return [h('h2', { text: t.mapH }), h('ol', { class: 'map' }, STEPS.map((s) => {
     // hadith numbers, and the ayah by its sura and number
     const ids = [...new Set([...s.how.filter((x) => x.src !== 'quran').map((x) => x.id), ...(s.say?.id ? [s.say.id] : [])])]
-    const qs = s.how.filter((x) => x.src === 'quran').map((x) => { const A = DATA.quran[x.id]; return state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : `Quran ${A.sura}:${A.aya}` })
+    const qs = s.how.filter((x) => x.src === 'quran').map((x) => { const A = DATA.quran[x.id]; return state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`) })
     const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...qs].filter(Boolean).join(' · ')
     return h('li', {}, h('span', { class: 'n', text: state.lang === 'ar' ? ar(s.n + 1) : String(s.n + 1) }),
       h('span', {}, h('button', { type: 'button', onclick: () => go(s.n), text: s.title[state.lang] }), h('br'), h('span', { class: 'ids', text: idText })))
@@ -615,7 +634,7 @@ function stepCard(st) {
     st.seven ? sevenBlock() : null,
     ...st.sunnah.filter((p) => p.place === 'seven').map(evItem),
     // a real photo of the step, where one met the conditions (add-on 0072-add156 §3)
-    photoBlock(h, 'wudu', st.key, state.lang),
+    photoBlock(h, 'wudu', st.key, state.lang, TR),
     tableBlock(st),
     ...sayBlock(st),
     h('h2', { text: t.howH }),
@@ -666,7 +685,7 @@ function render() {
   // «اصنع كروت» (add-on 0072-add30 §1): the app draws its buttons in this element at the step's foot
   if (opts.cards) card.append(opts.cards({ kind: 'step', step: state.step, count: N }))
 
-  const note = opts.chrome ? h('p', { class: 'content-note', text: opts.chrome.contentNote }) : null
+  const note = TR || opts.chrome ? h('p', { class: 'content-note', text: TR ? TR.note : opts.chrome.contentNote }) : null
   const main = h('div', { class: 'lesson' }, note, stage, nav, card)
   app.replaceChildren(main, footer())
   stepper.fit()
@@ -704,7 +723,16 @@ function render() {
 let loading = null
 function placeQibla(f) {
   if (!f) return
-  qiblaTag.style.left = `${Math.min(88, Math.max(4, f.x * 100))}%`
+  if (!qiblaTag.dataset.placed) {
+    qiblaTag.dataset.placed = '1'
+    qiblaTag.hidden = qiblaTag.dataset.feet === 'heel'
+  }
+  // kept whole inside the close-up: a longer word than «Qibla» (Indonesian «Kiblat») centred near the edge ran out
+  // of it (add-on 0072-add157 §7)
+  const w = VIEW.feet.host.clientWidth
+  const half = qiblaTag.offsetWidth / 2
+  const x = Math.min(88, Math.max(4, f.x * 100))
+  qiblaTag.style.left = w && half ? `${Math.min(w - half - 2, Math.max(half + 2, (x / 100) * w))}px` : `${x}%`
   qiblaTag.style.top = `${Math.min(86, Math.max(4, f.y * 100))}%`
 }
 // the labels on the close-ups: the qibla tag on the feet, the numbers 1..7 beside the seven dots

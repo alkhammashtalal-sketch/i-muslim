@@ -2507,5 +2507,18 @@
   "more.one": "Há mais {n} evidência na sua tela.",
   "more.many": "Há mais {n} evidências na sua tela.",
   "more.other": "Há mais {n} evidências na sua tela."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Os seus dados",
+  "hint": "Os seus marcadores, notas, porção diária e configurações ficam só neste aparelho e não são enviados para lugar nenhum. Você pode salvar uma cópia deles em um arquivo e restaurá-la neste ou em outro aparelho.",
+  "backup": "Fazer backup dos meus dados",
+  "restore": "Restaurar de um backup",
+  "confirm": "Os dados do arquivo vão substituir os dados correspondentes neste aparelho, e depois o app abre de novo.",
+  "confirmYes": "Restaurar",
+  "cancel": "Cancelar",
+  "badFile": "Este arquivo não é um backup do app Muslim, então nada foi alterado.",
+  "failed": "Não foi possível fazer isso agora, e nada foi alterado.",
+  "fileTitle": "Backup de dados do Muslim",
+  "later": "Os seus dados não puderam ser carregados desta vez; o backup e a restauração estarão disponíveis quando você abrir o app de novo."
  }
 }

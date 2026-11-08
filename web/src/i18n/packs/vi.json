@@ -2450,5 +2450,18 @@
   "restOnScreen": "Các câu Kinh còn lại có trên màn hình của bạn.",
   "recited": "Bài đọc tụng đã thu âm · {ref}",
   "more.other": "Còn {n} bằng chứng khác trên màn hình của bạn."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Dữ liệu của bạn",
+  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn chỉ được lưu trên thiết bị này và không gửi đi đâu cả. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
+  "backup": "Sao lưu dữ liệu của tôi",
+  "restore": "Khôi phục từ bản sao lưu",
+  "confirm": "Dữ liệu trong tệp sẽ thay thế dữ liệu tương ứng trên thiết bị này, rồi ứng dụng sẽ mở lại.",
+  "confirmYes": "Khôi phục",
+  "cancel": "Hủy",
+  "badFile": "Tệp này không phải bản sao lưu của ứng dụng Muslim, nên không có gì thay đổi.",
+  "failed": "Hiện không thể thực hiện, và không có gì thay đổi.",
+  "fileTitle": "Bản sao lưu dữ liệu Muslim",
+  "later": "Lần này không tải được dữ liệu của bạn; sao lưu và khôi phục sẽ có khi bạn mở lại ứng dụng."
  }
 }

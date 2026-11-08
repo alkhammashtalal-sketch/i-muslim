@@ -49,6 +49,8 @@ export const NOT_TEXT = new Set([
 export const NOT_TEXT_FILES = new Set([
   'data/lang-aliases.json',
   'data/served-langs.json',
+  // the reciters' names as mp3quran.net writes them in each language (scripts/ingest/reciter-names.mjs): the source's
+  'web/src/config/reciter-names.json',
   'android:strings.xml',
   'web/src/native/android/hijri-names.ts',
   'web/src/native/android/webview74-polyfills.js',

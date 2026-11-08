@@ -101,16 +101,29 @@ function hasWebGL() {
 
 export function mountLesson(root, opts) {
 const DATA = structuredClone(opts.data)
+// the lesson's own words in the interface's language (../tr.ts, add-on 0072-add157 §7): the data's { ar, en } texts,
+// and the prayers' definitions' (a translated copy of each set, kept by the set it came from)
+const TR = opts.tr ?? null
+if (TR) TR.data(DATA)
+const SETS = new WeakMap()
+const own = (set) => {
+  if (!TR || !set) return set
+  if (!SETS.has(set)) SETS.set(set, TR.data(structuredClone(set)))
+  return SETS.get(set)
+}
 // the step's hadith and ayah texts, from our server by id (../texts.js); made again when a server set brings steps
 const newTexts = () => createTexts({ data: DATA, lang: opts.lang === 'en' ? 'en' : 'ar', fetchHadith: opts.fetchHadith, fetchAyah: opts.fetchAyah })
 let TX = newTexts()
 // the prayers' definitions (prayers.js) and the chosen prayer; without definitions, the approved lesson as it was
 let SET = null
+let SET_FROM = null // the set as given (setPrayers compares it); SET is its translated copy
 let PRAYER = null
 let STEPS = DATA.steps
 let N = STEPS.length
-function useSet(set) {
-  if (!set) return
+function useSet(given) {
+  if (!given) return
+  SET_FROM = given
+  const set = own(given)
   const added = (set.steps ?? []).filter((s) => !DATA.steps.some((b) => b.key === s.key))
   if (added.length || Object.keys(set.hadith ?? {}).some((id) => !(id in DATA.hadith))) {
     DATA.steps.push(...structuredClone(added))
@@ -259,6 +272,24 @@ if (opts.chrome) {
   // the choice of a prayer and «تدرّب معي» (add-on 0072-add13), where the interface has them
   if (c.prayers) Object.assign(T.en, c.prayers)
 }
+// the lesson's own words in the interface's language (../tr.ts), over the English page; T's functions as templates
+if (TR) {
+  TR.applyT(T.en, {
+    count: (i) => TR.fill('Step {n} of {total}', { n: i + 1, total: N }),
+    hadithSrc: (x) => TR.fill('HadeethEnc · version {v} · no. {id}', { v: x.en ? x.en.version : x.ar.version, id: x.id }),
+    tafsirH: (ref) => TR.fill('Al-Muyassar tafsir (Arabic) · {ref}', { ref }),
+    reciter: (n) => TR.fill('Recited by {n} · mp3quran.net. The audio is requested only when you press.', { n }),
+    canvasAria: (t) => TR.fill('The lesson companion in the posture: {t}', { t }),
+    feetAria: (t) => TR.fill('The feet, close up, in the posture: {t}', { t }),
+    rulingSrc: (title) => TR.fill('Ibn Baz’s fatwas · {title}', { title }),
+    rakat: (n) => TR.fill('{n} rakahs', { n }),
+    prayerOf: (name) => TR.fill('The {name} prayer', { name }),
+    rakahN: (i) => TR.fill('Rakah {i}', { i }),
+    rakahOf: (i, n) => TR.fill('Rakah {i} of {n}', { i, n }),
+    beatOf: (i, n) => TR.fill('{i} of {n}', { i, n }),
+  })
+}
+const quranRef = (ref) => (TR ? TR.fill('Quran {ref}', { ref }) : `Quran ${ref}`)
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
 
 // ---- state ----
@@ -650,7 +681,7 @@ function lessonMap() {
     let q = null
     if (s.say?.kind === 'quran') {
       const A = DATA.quran[s.say.ayat[0]], B = DATA.quran[s.say.ayat.at(-1)]
-      q = state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}–${ar(B.aya)}` : `Quran ${A.sura}:${A.aya}–${B.aya}`
+      q = state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}–${ar(B.aya)}` : quranRef(`${A.sura}:${A.aya}–${B.aya}`)
     }
     const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), q].filter(Boolean).join(' · ')
     // in a prayer, each step with its rakah (add-on 0072-add13)
@@ -758,7 +789,7 @@ function chooser() {
       h('span', { class: 'pm-meta', text: p.recite[state.lang] }),
       time ? h('span', { class: 'pm-time' }, h('span', { class: 'pm-today', text: t.today }), ' ', h('bdi', { text: time })) : null))
   })
-  const note = opts.chrome ? h('p', { class: 'content-note', text: opts.chrome.contentNote }) : null
+  const note = TR || opts.chrome ? h('p', { class: 'content-note', text: TR ? TR.note : opts.chrome.contentNote }) : null
   return h('div', { class: 'lesson pm-choose' }, note, h('section', { class: 'card' },
     h('h1', { text: t.choose }),
     h('p', { class: 'intro-text', text: t.chooseLead }),
@@ -841,7 +872,7 @@ function stepCard(st) {
     ...st.sunnah.filter((p) => p.place === 'seven').map(evItem),
     st.hand ? handBlock() : null,
     // a real photo of the step, where one met the conditions (add-on 0072-add156 §3)
-    photoBlock(h, 'prayer', st.key, state.lang),
+    photoBlock(h, 'prayer', st.key, state.lang, TR),
     tableBlock(st),
     ...sayBlock(st),
     ...notesAt(st, 'say'),
@@ -896,7 +927,7 @@ function render() {
   // «اصنع كروت» (add-on 0072-add30 §1): the app draws its buttons in this element at the step's foot
   if (opts.cards) card.append(opts.cards({ kind: 'step', step: state.step, count: N }))
 
-  const note = opts.chrome ? h('p', { class: 'content-note', text: opts.chrome.contentNote }) : null
+  const note = TR || opts.chrome ? h('p', { class: 'content-note', text: TR ? TR.note : opts.chrome.contentNote }) : null
   const main = h('div', { class: 'lesson' }, note, PRAYER ? prayerBar() : null, PRAYER ? prayerMap(st, go) : null, stage, nav, card)
   app.replaceChildren(main, footer())
   stepper.fit()
@@ -963,7 +994,7 @@ function renderPractice() {
     const text = ayahPart(A, 'text', 'span', {})
     big = text ? h('p', { class: 'ar pm-big', lang: 'ar', dir: 'rtl' }, text, '⁠', ayahMark(A.aya)) : null
     if (state.lang === 'en') meaning = ayahPart(A, 'text_en', 'p', { class: 'en-text pm-mean', lang: 'en', dir: 'ltr' })
-    src = h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : `Quran ${A.sura}:${A.aya}`} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran }))
+    src = h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran }))
   } else if (b.kind === 'binbaz') {
     big = h('p', { class: 'ar pm-big', lang: 'ar', dir: 'rtl', 'data-ref': `binbaz:${b.r.id}`, 'data-kind': 'excerpt', 'data-start': b.r.start, 'data-end': b.r.end, text: b.r.text })
     // its meaning in English as HadeethEnc's translation words it, where the step names one
@@ -986,7 +1017,7 @@ function renderPractice() {
     play,
     h('button', { class: 'btn', type: 'button', disabled: P.beat === BEATS.length - 1, onclick: () => toBeat(P.beat + 1) }, h('span', { text: t.fwdPr }), svg(t.dir === 'rtl' ? ICON.left : ICON.right)))
   const firstBeat = (n) => BEATS.findIndex((x) => x.st.n >= n)
-  const note = opts.chrome ? h('p', { class: 'content-note', text: opts.chrome.contentNote }) : null
+  const note = TR || opts.chrome ? h('p', { class: 'content-note', text: TR ? TR.note : opts.chrome.contentNote }) : null
   const view = h('section', { class: 'lesson pm-practice', 'aria-label': `${t.practice} · ${t.practiceNote}` }, note,
     h('div', { class: 'pm-practice-head' }, h('p', { class: 'pm-pr-label', text: t.practiceNote }), h('p', { class: 'pm-pr-lead', text: t.practiceLead })),
     prayerMap(st, (n) => toBeat(firstBeat(n))),
@@ -1145,7 +1176,7 @@ return {
   // the prayers' definitions as our server sends them, merged with the bundled ones (prayers.js loadPrayers): a new
   // prayer shows among the cards; the prayer being learned keeps its place
   setPrayers(set) {
-    if (!set || set === SET || destroyed) return
+    if (!set || set === SET_FROM || destroyed) return
     const id = PRAYER?.id ?? null
     const step = state.step
     useSet(set)

@@ -9,7 +9,8 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url))
 const IDS = ['65764', '3062']
-const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+// the ten and the later languages (web/src/i18n/packs, add-on 0072-add157 §7.2) wherever our data has the hadith in them
+const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', ...fs.readdirSync(`${ROOT}web/src/i18n/packs`).filter((f) => /^[a-z]{2}\.json$/.test(f)).map((f) => f.slice(0, 2)).sort()]
 const OUT = `${ROOT}web/src/v2/daily/sunan-friday.json`
 
 const rows = new Map()

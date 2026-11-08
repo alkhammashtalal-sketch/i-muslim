@@ -1,5 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import config from '../config/recitation.json'
+import RECITER_NAMES from '../config/reciter-names.json'
 import meta from '../v2/reading/quran-meta.json'
 import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfGone, qfTimingUrl, rememberQfReciter, rememberedQfReciters } from './downloads'
 import { deviceStorage } from '../storage/device'
@@ -113,7 +114,10 @@ export function useAllReciters(ask = true): Reciter[] {
 }
 export const getReciter = () => reciter
 /** The reciter's name as mp3quran gives it: Arabic in Arabic, English elsewhere. */
-export const reciterLabel = (r: Reciter, lang: string) => (lang === 'ar' ? r.name.ar : (r.name.en ?? r.name.ar))
+/** The reciter's name in the interface's language as mp3quran.net writes it there (web/src/config/reciter-names.json,
+ *  add-on 0072-add157 §7.1), else its English name; Arabic in Arabic. A server's reciter not in the list keeps English. */
+export const reciterLabel = (r: Reciter, lang: string) =>
+  lang === 'ar' ? r.name.ar : ((RECITER_NAMES.names as Record<string, Record<string, string>>)[lang]?.[String(r.read)] ?? r.name.en ?? r.name.ar)
 export const hasRecitation = (sura: number) => reciter.suras.includes(sura)
 // A downloaded sura plays from the device (reply 0056 أ; downloads.ts), else from mp3quran's server.
 // A Quran Foundation reciter's file is the audio_url his timing came with (through our server).

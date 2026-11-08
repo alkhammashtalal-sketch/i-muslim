@@ -2415,5 +2415,18 @@
   "recited": "Karatun da aka naɗa · {ref}",
   "more.one": "Akwai ƙarin majiya {n} a allonka.",
   "more.other": "Akwai ƙarin majiyoyi {n} a allonka."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Bayananka",
+  "hint": "Alamominka, bayanai, wirdin yau da kullum da saitunanka ana adana su a wannan na'urar kaɗai kuma ba a aika su ko'ina ba. Za ka iya adana kwafinsu a cikin fayil, ka dawo da shi a wannan na'urar ko wata.",
+  "backup": "Ajiye kwafin bayanaina",
+  "restore": "Dawo daga kwafi",
+  "confirm": "Bayanan da ke cikin fayil ɗin za su maye gurbin bayanan da suka dace a wannan na'urar, sannan manhajar za ta sake buɗewa.",
+  "confirmYes": "Dawo",
+  "cancel": "Soke",
+  "badFile": "Wannan fayil ba kwafin manhajar Muslim ba ne, don haka ba a canza komai ba.",
+  "failed": "Ba a iya yin hakan yanzu ba, kuma ba a canza komai ba.",
+  "fileTitle": "Kwafin bayanan Muslim",
+  "later": "Ba a iya loda bayananka a wannan karon ba, don haka ajiye kwafi da dawo da shi za su samu idan ka sake buɗe manhajar."
  }
 }

@@ -2461,5 +2461,18 @@
   "recited": "Aufgenommene Rezitation · {ref}",
   "more.one": "Auf Ihrem Bildschirm ist noch {n} weiterer Beleg.",
   "more.other": "Auf Ihrem Bildschirm sind noch {n} weitere Belege."
+ },
+ "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
+  "section": "Ihre Daten",
+  "hint": "Ihre Lesezeichen, Notizen, Ihr tägliches Pensum und Ihre Einstellungen bleiben nur auf diesem Gerät und werden nirgendwohin gesendet. Sie können eine Kopie davon in einer Datei speichern und auf diesem oder einem anderen Gerät wiederherstellen.",
+  "backup": "Meine Daten sichern",
+  "restore": "Aus einer Sicherung wiederherstellen",
+  "confirm": "Die Daten in der Datei ersetzen die entsprechenden Daten auf diesem Gerät, dann öffnet sich die App neu.",
+  "confirmYes": "Wiederherstellen",
+  "cancel": "Abbrechen",
+  "badFile": "Diese Datei ist keine Sicherung der App „Muslim“, daher wurde nichts geändert.",
+  "failed": "Das ging gerade nicht, und nichts wurde geändert.",
+  "fileTitle": "Muslim-Datensicherung",
+  "later": "Ihre Daten konnten diesmal nicht geladen werden; Sichern und Wiederherstellen sind beim nächsten Öffnen der App verfügbar."
  }
 }
