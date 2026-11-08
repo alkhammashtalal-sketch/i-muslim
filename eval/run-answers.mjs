@@ -10,6 +10,9 @@
 //   … --v 1: the case sets ask as the apps before add-on 0072-add157 did; by default they send `v: 2` as the app does
 //     now (a disputed matter as an answer card with its fatwas, worker/src/fixes.ts «all-evidence»)
 //   … --grade true|false: the grade path's own switch (0048-add7, HADITH_GRADE), the same way
+//   … --wait: the case sets say they can wait (canWait) as the app does, so a Worker with the queue answers in its turn and
+//     asks a failed model call again itself (add-on 0072-add158 §4); --retries N: with the token, a reply whose call
+//     failed with no reply (3021, a timeout) is asked again after 30 s, at most N times (default 4)
 //
 // Measures the server's default explanation mode (on_demand, rule 12) unless --mode is given; --mode is honoured
 // only while the admin routes are open, with the token (worker/src/ask.ts).
@@ -180,14 +183,38 @@ async function official12(caseSet = CASE_SETS.official12) {
   const TYPE = { answer: 'answer', abstain: 'abstain', refer: 'referral' };
   const CONSENSUS = /أجمع|إجماع|اتفق (العلماء|المسلمون|أهل العلم)|بالاتفاق|all Muslims agree|consensus|unanimous/i;
   const out = [];
-  for (const c of cases) {
-    const t0 = performance.now();
-    const res = await fetch(`${base}/api/ask`, {
+  // --wait (add-on 0072-add158 §4): the request says it can wait (canWait), as the app does, so a Worker with «اسأل»'s
+  // queue (worker/src/queue.ts) answers in its turn and asks a failed model call again itself (Workers AI's 3021, a
+  // timeout); the runner asks for the answer by its id. Without a queue the Worker answers at once, as before.
+  // With the token, a reply one of whose calls failed with no reply is asked again after 30 s (at most --retries, 4).
+  const post = () =>
+    fetch(`${base}/api/ask`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', ...(ADMIN_TOKEN ? { authorization: `Bearer ${ADMIN_TOKEN}` } : {}) },
-      body: JSON.stringify({ q: c.q, lang: c.lang, ...(args.v === '1' ? {} : { v: 2 }), ...(args.llm ? { llm: JSON.parse(args.llm) } : {}), ...(args.hadith ? { hadith: args.hadith === 'true' } : {}), ...(args.grade ? { grade: args.grade === 'true' } : {}) }),
-    });
-    const body = await res.json().catch(() => ({ type: 'error', code: 'unparsable' }));
+      body: JSON.stringify({ q: c_.q, lang: c_.lang, ...(args.wait ? { canWait: true } : {}), ...(args.v === '1' ? {} : { v: 2 }), ...(args.llm ? { llm: JSON.parse(args.llm) } : {}), ...(args.hadith ? { hadith: args.hadith === 'true' } : {}), ...(args.grade ? { grade: args.grade === 'true' } : {}) }),
+    }).then((r) => r.json()).catch(() => ({ type: 'error', code: 'unparsable' }));
+  const settle = async (body) => {
+    if (body?.type !== 'pending') return body;
+    for (let fails = 0; ; ) {
+      const r = await fetch(`${base}/api/ask/job/${body.id}?wait=20000`, { cache: 'no-store' }).then((x) => x.json()).catch(() => null);
+      if (r?.type && r.type !== 'pending') return r;
+      if (!r) await new Promise((ok) => setTimeout(ok, Math.min(1000 * 2 ** fails++, 15_000)));
+    }
+  };
+  const callErrors = (b) =>
+    [b?.eval?.error, b?.eval?.block?.error, b?.eval?.understood?.error, b?.eval?.fatwa?.error, b?.eval?.fatwas?.error].filter((e) => typeof e === 'string' && e && !['search', 'limits'].includes(e) && !e.startsWith('bad_json'));
+  let c_;
+  for (const c of cases) {
+    c_ = c;
+    const t0 = performance.now();
+    let body = await settle(await post());
+    let asked = 1;
+    while (asked <= Number(args.retries ?? 4) && (callErrors(body).length || body?.type === 'error')) {
+      console.log(`\n${c.id}: ${callErrors(body).join('; ') || body?.code}, asked again (${asked})`);
+      await new Promise((r) => setTimeout(r, 30000));
+      body = await settle(await post());
+      asked++;
+    }
     const ms = Math.round(performance.now() - t0);
     // --per-minute N: at most N requests a minute (Workers AI's 20 a minute are shared with the live link).
     if (args['per-minute']) await new Promise((r) => setTimeout(r, Math.max(0, 60000 / Number(args['per-minute']) - (performance.now() - t0))));
@@ -229,6 +256,8 @@ async function official12(caseSet = CASE_SETS.official12) {
       topic: body.topic ?? null,
       generated,
       message: body.message ?? null,
+      asked,
+      ...(callErrors(body).length ? { callErrors: callErrors(body) } : {}),
       ms,
     });
     process.stdout.write(`\r${out.length}/${cases.length}`);
