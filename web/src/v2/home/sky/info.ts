@@ -16,7 +16,7 @@ const DAY = 86_400_000
 /** `sub`: under the value, on its own line and in its own isolate (add-on 0072-add157 §3): the Arabic name's
  *  pronunciation in the reader's letters, and a constellation's own name. */
 export type Row = { label: string; value: string; source: string; ltr?: boolean; sub?: string }
-/** 'weather': Open-Meteo's credit card (weather-credit.ts; only behind its build switch), with its `link`. */
+/** 'weather': Open-Meteo's credit card (weather-credit.ts, D6), with its `link`. */
 export type Card = { kind: 'moon' | 'star' | 'weather'; title: string; lines: string[]; rows: Row[]; foot?: string; link?: { href: string; text: string } }
 export const MOON_SOURCE = 'astronomy-engine 2.1.19 (MIT), Umm al-Qura (Intl)'
 /** In Arabic, the sources in Arabic words (CLAUDE.md §8: no Latin inside Arabic text); the full credits, with their

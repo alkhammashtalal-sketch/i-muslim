@@ -44,11 +44,3 @@ export function useQfExtras(ask = true): QfExtras {
 
 /** The extras' last answer, or null before the first. */
 export const knownQfExtras = () => known
-
-/** For tests. */
-export const resetQfExtras = () => {
-  status = null
-  known = null
-}
-
-export const QF_SOURCE = { name: 'Quran Foundation', url: 'https://quran.foundation' }

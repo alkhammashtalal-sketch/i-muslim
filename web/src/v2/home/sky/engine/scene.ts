@@ -231,13 +231,6 @@ function clouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: Scene
   }
 }
 
-/** The page's sky behind everything at the top (the CSS gradient continues it below). */
-export function pageSky(g: CanvasRenderingContext2D, W: number, H: number, L: SceneLook) {
-  const gr = g.createLinearGradient(0, 0, 0, H)
-  L.page.forEach(([at, c]) => gr.addColorStop(at, c))
-  g.fillStyle = gr; g.fillRect(0, 0, W, H)
-}
-
 /** The instrument's geometry and the view inside its window, for this moment. */
 export function geometry(d: SkyData, s: SceneInput): { view: View; R: number; Rin: number; working: boolean; b: Bodies } {
   const at = s.at, b = bodies(at, s.place), lst = lstDeg(at, s.place.lng), prec = precessor(at)
@@ -321,16 +314,4 @@ export function drawFrame(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput
   const b13 = R - 13
   // the map view (option 3) has east on the right; the looking-up view (option 1) on the left
   return { n: [CX, CY - b13], s: [CX, CY + b13], e: [working ? CX + b13 : CX - b13, CY], w: [working ? CX - b13 : CX + b13, CY], q }
-}
-
-/** The whole scene on one canvas (the review images); the app draws the same layers on separate canvases. */
-export function drawScene(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput): SceneOut {
-  const cl = s.clouds ?? 'all'
-  drawGlow(g, s)
-  if (cl === 'all' || cl === 'behind') drawClouds(g, d, s, 'behind')
-  const w = drawWindow(g, d, s, d.deep)
-  const labels = drawFrame(g, d, s)
-  if (cl === 'all' || cl === 'front') drawClouds(g, d, s, 'front')
-  const { R, Rin } = geometry(d, s)
-  return { ...w, R, Rin, labels }
 }

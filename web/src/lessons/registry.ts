@@ -24,7 +24,7 @@ export type LessonPage = {
 const metas = import.meta.glob<LessonMeta>('./*/meta.ts', { eager: true, import: 'META' })
 const pages: Record<string, () => Promise<LessonPage>> = {
   ...import.meta.glob<LessonPage>('./*/lesson-*.tsx'),
-  // the tajweed lessons, unless their switch is off (add-ons 0072-add147 §4, 0072-add148; tajweed-flag.ts)
+  // the tajweed lessons, in a build that carries their data (add-ons 0072-add147 §4, 0072-add148; tajweed-flag.ts)
   // (the build's literal written here, in the module of the import, so a build with them off has no chunk for them)
   ...((typeof __TAJWEED_LESSONS__ === 'undefined' ? TAJWEED_LESSONS : __TAJWEED_LESSONS__) ? { './tajweed/lesson-tajweed.tsx': () => import('./tajweed/page-tajweed') } : {}),
 }

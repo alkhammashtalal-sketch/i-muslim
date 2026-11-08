@@ -22,7 +22,6 @@ import {
   shortcutPlace,
   shortcutStyle,
   SHORTCUTS_LOOK,
-  SHORTCUTS_ON,
   SHORTCUTS_PLACE,
 } from '../../web/src/v2/daily/shortcuts/model'
 import { SHORTCUTS } from '../../web/src/v2/daily/shortcuts/strings-shortcuts'
@@ -65,27 +64,22 @@ describe('the order', () => {
   })
 })
 
-describe('the switch', () => {
-  it('Talal’s choice is configured (add-on 0072-add15; the place from add-on 0072-add28 §3: under the date card); the buttons follow the one line SHORTCUTS_ON', () => {
+describe('the look and the place', () => {
+  it('Talal’s choice, on (add-on 0072-add15, add-on 0072-add23 §3; the place from add-on 0072-add28 §3: under the date card)', () => {
     expect(SHORTCUTS_LOOK).toBe('emoji')
     expect(SHORTCUTS_PLACE).toBe('date')
-    expect(shortcutStyle('')).toBe(SHORTCUTS_ON ? 'emoji' : 'off')
-    expect(fs.readFileSync(path.join(WEB, 'src/v2/daily/shortcuts/model.ts'), 'utf8')).toMatch(/^export const SHORTCUTS_ON: boolean = (true|false)$/m)
-    // switched on (the one line SHORTCUTS_ON = true): his look, his place; the address still overrides
-    expect(shortcutStyle('', undefined, true)).toBe('emoji')
-    expect(shortcutStyle('?shortcuts=off', undefined, true)).toBe('off')
-    expect(shortcutStyle('', 'off', true)).toBe('off')
-  })
-  it('off unless asked (the flag off); the address over the build', () => {
-    expect(shortcutStyle('', undefined, false)).toBe('off')
-    expect(shortcutStyle('', 'line')).toBe('line')
-    expect(shortcutStyle('?shortcuts=emoji', 'line')).toBe('emoji')
-    expect(shortcutStyle('?shortcuts=off', 'emoji')).toBe('off')
-    expect(shortcutStyle('?shortcuts=bogus', 'nope', false)).toBe('off')
+    expect(shortcutStyle('')).toBe('emoji')
     expect(shortcutPlace('')).toBe('date')
+  })
+  it('no build switch is left (add158 §2.1); the address still shows the other looks and places', () => {
+    for (const f of ['src/v2/daily/shortcuts/model.ts', 'src/v2/daily/shortcuts/Shortcuts.tsx']) expect(fs.readFileSync(path.join(WEB, f), 'utf8'), f).not.toMatch(/VITE_SHORTCUTS|SHORTCUTS_ON/)
+    expect(shortcutStyle('?shortcuts=off')).toBe('off')
+    expect(shortcutStyle('?shortcuts=line')).toBe('line')
+    expect(shortcutStyle('?shortcuts=emoji')).toBe('emoji')
+    expect(shortcutStyle('?shortcuts=bogus')).toBe('emoji')
     expect(shortcutPlace('?shortcutsAt=cards')).toBe('cards')
     expect(shortcutPlace('?shortcutsAt=times')).toBe('times')
-    expect(shortcutPlace('', 'times')).toBe('times')
+    expect(shortcutPlace('?shortcutsAt=bogus')).toBe('date')
   })
 })
 

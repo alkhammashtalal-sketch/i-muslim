@@ -21,6 +21,7 @@ import reminders from '../../data/reminders.json'
 import calendar from '../../data/calendar-events.json'
 import { DUAS, EVIDENCE_AYAH, NO_QUOTE, TAFSIR_HIDDEN } from '../../scripts/names/add79-duas.mjs'
 import { namesIt, unify, wordsNaming } from './name-match'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
@@ -263,7 +264,7 @@ const entries = data.entries as unknown as { n: number; name: string; ayah: stri
 /** The Arabic rows of HadeethEnc by id (the ones asked for), as /api/adhkar/hadith serves them. */
 function hadithRows(ids: Set<string>) {
   const rows = new Map<string, { hadeeth: string; tier: string; grade: string; mawquf?: boolean }>()
-  for (const l of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+  for (const l of hadithLines('ar')) {
     if (!l.startsWith('{"lang":"ar"')) continue
     const r = JSON.parse(l)
     if (ids.has(r.id)) rows.set(r.id, r)

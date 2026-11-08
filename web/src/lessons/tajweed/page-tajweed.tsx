@@ -1,7 +1,7 @@
 // «دروس التجويد» (add-ons 0072-add122 §3, 0072-add127 §3-§4, 0072-add147 §4): the poem «تحفة الأطفال» with al-Dabbaa's
 // commentary, from shamela.ws book 9632, section by section as the book's own table of contents divides it; and,
 // outside Arabic, the IslamHouse tajweed books in the reader's language (human translations only, add127 §4).
-// A lazy chunk, loaded on its route only; left out of a build whose switch is off (../tajweed-flag.ts).
+// A lazy chunk, loaded on its route only; left out of a build without their data (../tajweed-flag.ts).
 //
 // Every text on the page is a field of public/tajweed/tuhfa.json, built by scripts/ingest/tajweed-build.mjs from the
 // fetched pages, shown as it is: each element that holds one carries data-ref (its id) and its textContent is the

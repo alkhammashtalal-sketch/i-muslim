@@ -5,6 +5,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
+import { hadithLines } from './hadith-data'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -28,8 +29,7 @@ const split = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/adhkar-split.json
 const highlights = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/adhkar-highlights.json'), 'utf8')).highlights as { id: string; segments: string[] }[]
 // data/processed is outside git: in the clean tree a deploy tests from, the data's own check is skipped.
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
-const hadiths = (fs.existsSync(HADITH) ? fs.readFileSync(HADITH, 'utf8') : '')
-  .split('\n')
+const hadiths = (fs.existsSync(HADITH) ? hadithLines('ar') : [])
   .filter((l) => /"lang": ?"ar"/.test(l))
   .map((l) => JSON.parse(l) as { id: string; lang: string; hadeeth: string; explanation?: string; categories?: string[] })
   .filter((r) => r.lang === 'ar')

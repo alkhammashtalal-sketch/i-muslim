@@ -18,7 +18,6 @@ import { createIndopak, deleteIndopak, indexOf, IP_PAGES, ipNumbersDrawn, parseI
 import { IP_STRINGS } from '../../web/src/quran/mushaf/indopak-strings'
 import { fitIpPage } from '../../web/src/quran/mushaf/IndopakPage'
 import { getMushafPrefs, savedEdition, setEdition } from '../../web/src/quran/mushaf/editions'
-import { INDOPAK_ON, indopakOn } from '../../web/src/quran/mushaf/indopak-flag'
 import manifest from '../../web/src/quran/mushaf/indopak-manifest.json'
 // @ts-expect-error a build script, plain JavaScript
 import * as lib from '../../scripts/ingest/indopak-lib.mjs'
@@ -457,38 +456,26 @@ describe('where the ayah numbers are drawn reversed, the Indo-Pak mushaf is not 
   })
   it('the sheet mounts the card only behind the check', () => {
     const src = fs.readFileSync(path.join(ROOT, 'web/src/quran/mushaf/MushafSheets.tsx'), 'utf8')
-    expect(src).toMatch(/\{INDOPAK_ON && ipNumbersDrawn\(\) && \(\s*<IndopakCard /)
+    expect(src).toMatch(/\{ipNumbersDrawn\(\) && \(\s*<IndopakCard /)
     expect(src.match(/<IndopakCard /g)?.length).toBe(1)
   })
 })
 
-describe('the build switch (add-on 0072-add149 §1: on once the 42 ayat are checked against the print, with a kill switch)', () => {
-  it('is on by default, off with VITE_INDOPAK=0', () => {
-    expect(indopakOn(undefined)).toBe(true)
-    expect(indopakOn('')).toBe(true)
-    expect(indopakOn('1')).toBe(true)
-    expect(indopakOn('0')).toBe(false)
-    expect(process.env.VITE_INDOPAK).toBeUndefined()
-    expect(INDOPAK_ON).toBe(true)
+describe('in every build (add-on 0072-add157 §6: in 1.2, the 42 ayat checked against the print; the build switch of add149 §1 removed, add158 §2.1)', () => {
+  it('no build switch is left: vite.config.ts defines no __INDOPAK__, and no flag file', () => {
+    expect(read('web/vite.config.ts')).not.toMatch(/__INDOPAK__|VITE_INDOPAK/)
+    expect(fs.existsSync(path.join(ROOT, 'web/src/quran/mushaf/indopak-flag.ts'))).toBe(false)
   })
-  it('vite.config.ts writes __INDOPAK__ by the same rule', () => {
-    const cfg = read('web/vite.config.ts')
-    expect(cfg).toContain("__INDOPAK__: JSON.stringify((env.VITE_INDOPAK ?? process.env.VITE_INDOPAK) !== '0'),")
-  })
-  it('every one of the 42 has its verdict against the print, and every correction is in the build (the switch\'s condition)', () => {
+  it('every one of the 42 has its verdict against the print, and every correction is in the build', () => {
     const all = [...ACCEPTED_42.split, ...ACCEPTED_42.seat, ...ACCEPTED_42.other, ...CORRECTED_FROM_42]
     expect(new Set(all).size).toBe(42)
     for (const k of CORRECTED_FROM_42) expect((TEXT_PATCHES as { ayah: string }[]).some((p) => p.ayah === k)).toBe(true)
   })
-  it('a saved choice of the Indo-Pak mushaf reads as «نص المصحف بلا صفحات» where the switch is off; the prints stay', () => {
-    expect(savedEdition('indopak', false)).toBe('text')
-    expect(savedEdition('indopak', true)).toBe('indopak')
-    for (const k of ['v4', 'v2', 'v1', 'text'] as const) {
-      expect(savedEdition(k, false)).toBe(k)
-      expect(savedEdition(k, true)).toBe(k)
-    }
-    expect(savedEdition(undefined, true)).toBe('text')
-    expect(savedEdition('v9', true)).toBe('text')
+  it('a saved choice of the Indo-Pak mushaf or a print is kept; anything else reads as «نص المصحف بلا صفحات»', () => {
+    expect(savedEdition('indopak')).toBe('indopak')
+    for (const k of ['v4', 'v2', 'v1', 'text'] as const) expect(savedEdition(k)).toBe(k)
+    expect(savedEdition(undefined)).toBe('text')
+    expect(savedEdition('v9')).toBe('text')
     // The store reads the saved choice through it (editions.ts clean).
     expect(read('web/src/quran/mushaf/editions.ts')).toMatch(/edition: savedEdition\(p\.edition\),/)
   })

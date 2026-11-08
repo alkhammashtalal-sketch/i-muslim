@@ -1,12 +1,12 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
-import { SHORTCUT_IDS, SHORTCUTS_ON } from '../src/v2/daily/shortcuts/model'
+import { SHORTCUT_IDS } from '../src/v2/daily/shortcuts/model'
 import { SHORTCUTS } from '../src/v2/daily/shortcuts/strings-shortcuts'
 import { TODAY } from '../src/v2/daily/strings-today'
 
 // Quick-access buttons in «يومك» (add-on 0072-add13 §3), on a preview (never a deployed link). Both looks from one build
-// by the address (?shortcuts=emoji|line, ?shortcutsAt=times|cards); without them the grid of eight stays.
+// by the address (?shortcuts=emoji|line, ?shortcutsAt=times|cards); without them Talal's emoji under the date card.
 //   T1 both looks: twelve buttons, «ﷲ» for the Names in both, emoji only in (a), line drawings only in (b)
 //   T2 each button opens its page (and «اسأل» focuses the question box)
 //   T3 reorder: by drag on the handle, by the arrow buttons, by the arrow keys; announced; kept after a reload; reset
@@ -48,16 +48,11 @@ const ids = (page: Page) => tiles(page).evaluateAll((els) => els.map((e) => e.ge
 const rowIds = (page: Page) => page.locator('.sc-row').evaluateAll((els) => els.map((e) => e.getAttribute('data-id')))
 
 // ---------- T5
-test('by default as SHORTCUTS_ON says (off until Talal has seen the fix: the grid of eight); ?shortcuts=off the eight', async ({ page }) => {
+test('on by default, Talal\'s emoji (add-on 0072-add23 §3); ?shortcuts=off the eight', async ({ page }) => {
   await setup(page)
   await page.goto(`${BASE}/?lang=ar&theme=light`)
-  if (SHORTCUTS_ON) {
-    await expect(page.getByTestId('shortcuts')).toHaveAttribute('data-look', 'emoji')
-    await expect(page.locator('.dt-today-grid')).toHaveCount(0)
-  } else {
-    await expect(page.locator('.dt-today-grid a.dt-tool')).toHaveCount(8)
-    await expect(page.getByTestId('shortcuts')).toHaveCount(0)
-  }
+  await expect(page.getByTestId('shortcuts')).toHaveAttribute('data-look', 'emoji')
+  await expect(page.locator('.dt-today-grid')).toHaveCount(0)
   await page.goto(`${BASE}/?lang=ar&theme=light&shortcuts=off`)
   await expect(page.locator('.dt-today-grid a.dt-tool')).toHaveCount(8)
   await expect(page.getByTestId('shortcuts')).toHaveCount(0)

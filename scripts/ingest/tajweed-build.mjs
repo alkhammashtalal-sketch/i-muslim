@@ -204,12 +204,6 @@ export function buildIslamHouse() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  // the kill switch (add-on 0072-add148): a build with VITE_TAJWEED_LESSONS=0 carries none of the lessons' data
-  if (process.env.VITE_TAJWEED_LESSONS === '0') {
-    fs.rmSync(path.dirname(APP), { recursive: true, force: true })
-    console.log('tajweed: VITE_TAJWEED_LESSONS=0, the lessons are off; web/public/tajweed removed')
-    process.exit(0)
-  }
   if (process.argv.includes('--if-raw') && !fs.existsSync(path.join(SHAMELA_DIR, 'manifest.jsonl'))) process.exit(0)
   const tuhfa = buildTuhfa()
   const islamhouse = buildIslamHouse()

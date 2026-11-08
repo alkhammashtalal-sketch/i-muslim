@@ -467,8 +467,8 @@
   left: 18px;
 }
 
-/* Open-Meteo's credit on the temperature (weather-credit.ts, behind its build switch; off by default): the same number on
- * the same band, drawn exactly as .sky-temp, now a control. Only what a button or a link adds by default is taken away,
+/* Open-Meteo's credit on the temperature (weather-credit.ts, D6, in every build): the same number on the same band, drawn
+ * exactly as .sky-temp, a control. Only what a button or a link adds by default is taken away,
  * and an invisible frame around it makes the target 44 px high. */
 .sky-temp.is-credit {
   box-sizing: border-box;

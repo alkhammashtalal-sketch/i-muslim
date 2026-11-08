@@ -214,10 +214,6 @@ async function cachedWords(url: string, now: number, good: (j: Answer | null) =>
     return null
   }
 }
-/** Whether the page's words are kept on this device under six days (the offline download, add130 §1.7). */
-export async function pageKept(codes: 'v1' | 'v2', page: number, now = Date.now()): Promise<boolean> {
-  return (await cachedWords(pageApi(codes, page), now, (j) => (j ? j.words : null))) !== null
-}
 
 export type DrawnPage = { page: number; edition: EditionKey; words: QcfWord[]; ok: true } | { page: number; edition: EditionKey; ok: false; reason: string }
 const drawn = new Map<string, Promise<DrawnPage>>()
@@ -262,12 +258,4 @@ export function useDrawnPage(e: Edition | null, page: number): DrawnPage | undef
     }
   }, [e, page])
   return v && v.page === page && v.edition === e?.key ? v : undefined
-}
-
-/** For tests. */
-export const resetPages = () => {
-  drawn.clear()
-  known.clear()
-  faces.clear()
-  frame = null
 }

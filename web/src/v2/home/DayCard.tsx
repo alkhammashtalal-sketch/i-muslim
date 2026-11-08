@@ -31,8 +31,7 @@ import { hijriWritten } from '../daily/format'
 import './home.css'
 
 // The ayah of the day (reply 0031-add16 §1): data/daily-ayat.json, a list made by a fixed rule (the Beautiful Names'
-// Quran evidence and the ayat beginning with «رَبَّنَا»), one a day by the Riyadh date (./daily-ayah.ts). The first
-// version's FeaturedAyah keeps its own list (config/featured-ayat.json).
+// Quran evidence and the ayat beginning with «رَبَّنَا»), one a day by the Riyadh date (./daily-ayah.ts).
 //
 // Reply 0071 §3 (a prototype for Talal's word: «آية اليوم وحديث اليوم … في نفس الكرت مع التاريخ … نفرّقها … كل واحدة
 // تكون زي في بطاقة بشكل بسيط»): three cards in this order, each on its own:

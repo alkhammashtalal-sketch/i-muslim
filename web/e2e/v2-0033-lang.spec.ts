@@ -17,6 +17,8 @@ test.skip(({ isMobile }) => !isMobile, 'mobile project only')
 test.use({ serviceWorkers: 'block' })
 
 const AR = LANG_PICKER.ar
+// the Persian pack's picker strings (packs load in the browser; read here from the file itself)
+const FA_PICKER = (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../src/i18n/packs/fa.json'), 'utf8')) as Record<string, Record<string, string>>)['web/src/v2/lang/strings.ts#LANG_PICKER']
 const BADGE_AR: Record<string, string> = { full: AR.badgeFull, 'no-tafsir': AR.badgeNoTafsir, 'some-hadith-ar': AR.badgeSomeHadithAr, 'hadith-ar': AR.badgeHadithAr }
 const LEGEND_AR: Record<string, string> = { full: AR.legendFull, 'no-tafsir': AR.legendNoTafsir, 'some-hadith-ar': AR.legendSomeHadithAr, 'hadith-ar': AR.legendHadithAr }
 /** A language's badges as data/served-langs.json gives them, in Arabic. */
@@ -338,15 +340,17 @@ test.describe('a language not served (LangNotFound)', () => {
 })
 
 test.describe('content language (decision 2)', () => {
-  test('Persian: English buttons, the meanings asked and shown in Persian right to left, HadeethEnc asked in Persian', async ({ page }) => {
+  // Persian is a built interface language since add-on 0072-add152 §3 (shared/langs.ts, e2e/langs-w1.spec.ts): picking
+  // it sets both the buttons and the content, right to left, as Urdu does; it was a language of the meanings alone before.
+  test('Persian: a built language sets both, right to left; the meanings and HadeethEnc asked in Persian', async ({ page }) => {
     await page.goto('/language?lang=ar&theme=light')
     await rowOf(page, 'فارسی').click()
-    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
-    await expect(page.locator('html')).toHaveAttribute('dir', 'ltr')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'fa')
+    await expect(page.locator('html')).toHaveAttribute('dir', 'rtl')
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.settings.v1') ?? '{}'))
-    expect(stored).toMatchObject({ lang: 'en', content: 'fa' })
+    expect(stored).toMatchObject({ lang: 'fa', content: 'fa' })
     expect(await page.evaluate(() => JSON.parse(localStorage.getItem('muslim.lang.v1') ?? '{}').prev)).toBe('ar')
-    // The header's language button and the settings row name the content language.
+    // The header's language button names the language.
     await expect(page.locator('header .v2-lang-pill')).toHaveText('فارسی')
     // The reader asks for the Persian meaning and shows it right to left.
     const sura = page.waitForRequest((r) => /\/api\/sura\/1\?/.test(r.url()))
@@ -369,10 +373,9 @@ test.describe('content language (decision 2)', () => {
     await page.goto('/language')
     await expect(rowOf(page, 'فارسی')).toHaveAttribute('aria-pressed', 'true')
     await expect(page.locator('.lp-card').first().locator('.lp-row')).toHaveCount(1)
-    // English interface: line 2 in English, ordered by the English names.
-    await expect(page.getByRole('heading', { level: 1, name: 'Language' })).toBeVisible()
-    await expect(rowOf(page, 'فارسی').locator('.lp-sub')).toHaveText('Persian')
-    await shot(page, 'LangPicker-en-fa')
+    // The picker in Persian: its title from the Persian pack (web/src/i18n/packs/fa.json).
+    await expect(page.getByRole('heading', { level: 1, name: FA_PICKER.title })).toBeVisible()
+    await shot(page, 'LangPicker-fa')
   })
 
   test('Urdu: one of the ten sets both, right to left; the picker says its buttons are machine-translated', async ({ page }) => {

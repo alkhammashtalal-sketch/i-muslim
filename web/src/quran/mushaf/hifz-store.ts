@@ -87,5 +87,3 @@ export function useHifz(): Stored {
     () => data,
   )
 }
-/** For tests. */
-export const reloadHifz = () => write(read())

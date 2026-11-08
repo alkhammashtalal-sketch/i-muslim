@@ -155,7 +155,6 @@ function setOptions(next: Partial<PlayerOptions>) {
   }
   for (const f of optionListeners) f()
 }
-export const getPlayerOptions = () => options
 export function usePlayerOptions(): PlayerOptions {
   return useSyncExternalStore(
     (f) => {

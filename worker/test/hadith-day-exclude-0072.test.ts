@@ -4,11 +4,11 @@
 // scripts/index/load-hadith.mjs, and skipped by daySeq as the long ones are; dayEligible refuses them by id too.
 import fs from 'node:fs'
 import path from 'node:path'
-import readline from 'node:readline'
 import { describe, expect, it } from 'vitest'
 import dayConfig from '../src/config/hadith-day.json'
 import dayExclude from '../src/config/hadith-day-exclude.json'
 import { dayEligible, daySeq } from '../src/hadith'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const DAY_SQL = path.join(ROOT, 'data/processed/hadith-day.sql')
@@ -63,7 +63,7 @@ describe('the hadith of the day: the two Sahihs’ wording only (0072-add155 §4
     const sql = fs.readFileSync(DAY_SQL, 'utf8')
     const pool = new Set([...sql.matchAll(/WHEN '(\d+)' THEN \d+/g)].map((m) => m[1]))
     const flagged: string[] = []
-    for await (const line of readline.createInterface({ input: fs.createReadStream(HADITH) })) {
+    for (const line of hadithLines('ar')) {
       if (!line.includes('"lang":"ar"') && !line.includes('"lang": "ar"')) continue
       const r = JSON.parse(line) as { id: string; lang: string; attribution?: string }
       if (r.lang === 'ar' && pool.has(r.id) && NOT_SAHIHAYN_WORDING.test(r.attribution ?? '')) flagged.push(r.id)

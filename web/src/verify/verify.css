@@ -76,9 +76,6 @@
 .verify-sub .text-link {
   font-size: inherit;
 }
-.verify-checks {
-  font-size: 0.8125rem;
-}
 .verify-result dd {
   display: flex;
   flex-direction: column;
@@ -126,15 +123,6 @@
     max-width: 760px;
     margin-inline: auto;
   }
-}
-.verify-entry {
-  flex-shrink: 0;
-  padding: 10px 16px;
-  text-align: center;
-  border-top: 1px solid var(--border);
-}
-.verify-entry .text-link {
-  font-size: 0.875rem;
 }
 .verify-model {
   white-space: nowrap;

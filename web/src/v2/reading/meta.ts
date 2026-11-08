@@ -4,7 +4,6 @@ import meta from './quran-meta.json'
 
 export type Pos = [number, number] // [sura, aya]
 export const JUZ = meta.juz as Pos[]
-export const QUARTERS = meta.quarters as Pos[]
 export const PAGES = meta.pages as Pos[]
 export const SAJDA = meta.sajda as Pos[]
 export const SURA_TYPE = meta.suraType as ('makki' | 'madani' | null)[]

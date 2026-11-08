@@ -63,23 +63,6 @@ export function pageSlots(page: number, words: QcfWord[], widths?: Map<number, n
   return out
 }
 
-/** The suras whose words are on the page, in order. */
-export const surasOn = (words: QcfWord[]) => [...new Set(words.map((w) => w.s))]
-
-/** The ayat on the page as [sura, aya] pairs, in order. */
-export function ayatOn(words: QcfWord[]): [number, number][] {
-  const seen = new Set<string>()
-  const out: [number, number][] = []
-  for (const w of words) {
-    const k = `${w.s}:${w.a}`
-    if (!seen.has(k)) {
-      seen.add(k)
-      out.push([w.s, w.a])
-    }
-  }
-  return out
-}
-
 /**
  * The opening pages' printed proportions (add132 §2, §4), measured on the Complex's PDF of the 1439 print by the
  * design (relay …/v-wahy/tools/opening.json): a line pitch of 64.2 px where the widest line is 479 px and the header

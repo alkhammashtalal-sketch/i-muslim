@@ -304,7 +304,7 @@ describe('the rain’s supplication: HadeethEnc 65527 as our data holds it (add1
   })
   const src = process.env.HADITH_JSONL ?? path.resolve(WEB, '../data/processed/hadith.jsonl')
   it.runIf(fs.existsSync(src))('copied, not typed: the same text, grade, attribution and reference as data/processed', () => {
-    const line = fs.readFileSync(src, 'utf8').split('\n').find((l) => /"id":\s*"65527"/.test(l) && /"lang":\s*"ar"/.test(l))!
+    const line = hadithLines('ar').find((l) => /"id":\s*"65527"/.test(l) && /"lang":\s*"ar"/.test(l))!
     const row = JSON.parse(line)
     for (const k of ['hadeeth', 'grade', 'attribution', 'reference', 'version']) expect(rain[k], k).toBe(row[k])
   })
@@ -541,6 +541,7 @@ describe('the sky’s style sheets in the Android build (WebView 74): nothing le
 
 // ---- the pictures kept decoded (Android 10 memory, v11): only what the look on screen draws
 import { SKY_IMAGES, skyImages, skyImagesFor, type SkyBundle } from '../../web/src/v2/home/sky/engine/load'
+import { hadithLines } from './hadith-data'
 
 describe('the sky decodes only the pictures its look draws', () => {
   it('the frame or rete, the hour’s clouds, and the hour’s sky or the cloudy one', () => {

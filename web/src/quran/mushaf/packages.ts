@@ -456,10 +456,6 @@ export function packages(): Packages {
   }
   return device
 }
-/** For tests: a manager of their own as this device's. */
-export const setPackagesForTest = (p: Packages | null) => {
-  device = p
-}
 
 export function usePackage(key: PrintKey): PkgView {
   const p = packages()

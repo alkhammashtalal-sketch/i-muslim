@@ -9,11 +9,8 @@ import type { Lang } from '../../../../../shared/api'
 import { HOME_LOOKS, HOME_LOOK_DEFAULT, QIBLA_DEFAULT, QIBLA_STYLES, drawsQibla, type HomeLook, type QiblaStyle } from './look'
 import { CubeA, SealB } from './QiblaGlyph'
 import { SKY_TEXT } from './strings'
-import { creditSwitches, creditText, OPEN_METEO_SITE } from './weather-credit'
+import { creditText, OPEN_METEO_SITE } from './weather-credit'
 import './look-settings.css'
-
-/** D7 (weather-credit.ts, approved: on in every build): the weather's source under the looks, unless the build turns it off. */
-const LOOK_CREDIT = creditSwitches().look
 
 export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQibla }: { lang: Lang; value: HomeLook; onChange: (look: HomeLook) => void; qibla?: QiblaStyle; onQibla?: (style: QiblaStyle) => void }) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
@@ -32,7 +29,8 @@ export function LookSettings({ lang, value, onChange, qibla = QIBLA_DEFAULT, onQ
         </div>
       </div>
       <p className="v2-set-hint">{t.hint}</p>
-      {LOOK_CREDIT && value !== HOME_LOOK_DEFAULT && <WeatherSource lang={lang} />}
+      {/* D7 (weather-credit.ts, approved: in every build): the weather's source under the sky's looks */}
+      {value !== HOME_LOOK_DEFAULT && <WeatherSource lang={lang} />}
       {onQibla && drawsQibla(value) && (
         <div className="v2-qibla-pick" data-testid="qibla-mark-settings">
           <h4 id="set-qibla-mark">{t.qiblaMark}</h4>

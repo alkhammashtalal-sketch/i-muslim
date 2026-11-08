@@ -10,6 +10,7 @@ import { describe, expect, it } from 'vitest'
 import { catalog } from '../../web/src/v2/home/sky/engine/load'
 import { OMEN_NAME, shownNames, starCard, starLabel } from '../../web/src/v2/home/sky/info'
 import { AFTER_RAIN_HOURS, hourOf } from '../../web/src/v2/home/sky/weather'
+import { hadithLines } from './hadith-data'
 
 const WEB = path.resolve(import.meta.dirname, '../../web')
 const SKY = path.join(WEB, 'public/sky')
@@ -65,7 +66,7 @@ describe('after the rain: «مُطِرْنَا بِفَضْلِ اللهِ وَ�
   })
   const src = process.env.HADITH_JSONL ?? path.join(ROOT, 'data/processed/hadith.jsonl')
   it.runIf(fs.existsSync(src))('copied, not typed: the words a part of its text letter for letter, and its grade, takhrij and reference', () => {
-    const line = fs.readFileSync(src, 'utf8').split('\n').find((l) => /"id":\s*"65010"/.test(l) && /"lang":\s*"ar"/.test(l))!
+    const line = hadithLines('ar').find((l) => /"id":\s*"65010"/.test(l) && /"lang":\s*"ar"/.test(l))!
     const row = JSON.parse(line)
     expect(row.hadeeth).toContain(after.words)
     for (const k of ['grade', 'attribution', 'reference', 'version', 'class']) expect(after[k], k).toBe(row[k])

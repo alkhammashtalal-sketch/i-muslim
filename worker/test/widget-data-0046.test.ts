@@ -27,6 +27,10 @@ const { timeOf, gregorianText } = await import('../../web/src/v2/daily/format')
 const { hijriDisc } = await import('../../web/src/v2/home/hijri-disc')
 const { dailyAyah } = await import('../../web/src/v2/home/daily-ayah')
 const { WIDGET_STRINGS } = await import('../../web/src/native/widget-strings')
+// imported here, not in the test's body: the app's module graph behind NativeDevice takes long to transform on a
+// loaded machine, and that time counted against the test's timeout (add-on 0072-add158 §2.1)
+const { widgetPath } = await import('../../web/src/native/NativeDevice')
+const { parseRoute } = await import('../../web/src/quran/route')
 
 // Coordinates from GeoNames (data/processed/cities.json), not from memory.
 const CITIES: [string, number, number, string][] = [
@@ -151,8 +155,6 @@ describe('the widgets show what the app shows (reply 0046)', () => {
   })
 
   it('each widget opens its own screen in the app (imuslim:// through @capacitor/app appUrlOpen)', async () => {
-    const { widgetPath } = await import('../../web/src/native/NativeDevice')
-    const { parseRoute } = await import('../../web/src/quran/route')
     const open = (url: string) => parseRoute(widgetPath(url)!)
     expect(open('imuslim://today/times')).toEqual({ view: 'today', tool: 'times' })
     expect(open('imuslim://today/calendar')).toEqual({ view: 'today', tool: 'calendar' })

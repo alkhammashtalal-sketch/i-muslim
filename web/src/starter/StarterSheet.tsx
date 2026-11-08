@@ -1,4 +1,3 @@
-import { Rose } from '../components/Ornaments'
 import { Sheet } from '../components/Sheet'
 import { useI18n } from '../i18n'
 import { fmt, numFmt } from '../quran/format'
@@ -6,20 +5,6 @@ import { STEPS, useProgress } from './progress'
 import './starter.css'
 
 export { STEPS }
-
-/** Home card that opens the starter path. */
-export function StarterCard({ onOpen }: { onOpen: () => void }) {
-  const { t } = useI18n()
-  return (
-    <button type="button" className="starter-card" onClick={onOpen} aria-haspopup="dialog">
-      <Rose size={25} />
-      <span className="starter-card-text">
-        <span className="starter-card-title">{t.starterCardTitle}</span>
-        <span className="starter-card-sub">{t.starterCardSub}</span>
-      </span>
-    </button>
-  )
-}
 
 /** Ten steps; each opens its page (reply 0036 part ب), whose question goes to the conversation through the normal
  *  answer engine. A step asked or finished on this device shows «قُرئت». */

@@ -50,7 +50,6 @@ export function useReading(): ReadingData {
     () => data,
   )
 }
-export const getReading = () => data
 
 const same = (s: number, a: number) => (x: { sura: number; aya: number }) => x.sura === s && x.aya === a
 const now = () => new Date().toISOString()
@@ -80,6 +79,3 @@ export function toggleFavReciter(read: number) {
   const has = data.favReciters.includes(read)
   write({ ...data, favReciters: has ? data.favReciters.filter((r) => r !== read) : [...data.favReciters, read] })
 }
-
-/** For tests: forget the cached copy and read localStorage again. */
-export const reloadReading = () => write(read())

@@ -1,11 +1,11 @@
 // Quick-access buttons in «يومك» (add-on 0072-add13 §3): which buttons, their routes, their order on this device, and
 // the two looks Talal compares. Pure functions (no React), tested in worker/test/shortcuts-0072.test.ts.
 //
-// Talal's choice (add-on 0072-add15): look (a), the emoji, under «اسأل» above the day's cards, 📍 for the mosques and
-// 🎯 for the goals; «أذكار المواقف» stays a card under the grid. The buttons stay off (SHORTCUTS_ON) until he has seen
-// the shots of the «ﷲ» fix: the «يومك» grid of eight as it was. The build's VITE_SHORTCUTS (off | emoji | line) and
-// VITE_SHORTCUTS_AT (times | cards), and the address's ?shortcuts= and ?shortcutsAt= over them, still show either look
-// in either place, for the review.
+// Talal's choice (add-on 0072-add15): look (a), the emoji, 📍 for the mosques and 🎯 for the goals; «أذكار المواقف»
+// stays a card under the grid. On since he approved the «ﷲ» fix (add-on 0072-add23 §3), under the date card (add-on
+// 0072-add28 §3). Their two build switches are removed (add-on 0072-add158 §2.1); the
+// address's ?shortcuts= (off | emoji | line) and ?shortcutsAt= (times | cards | date) still show the other looks and
+// places, for the review and the tests (?shortcuts=off: the «يومك» grid of eight).
 import { deviceStorage } from '../../../storage/device'
 
 export const SHORTCUT_IDS = [
@@ -124,15 +124,11 @@ const pick = <T extends string>(v: string | null | undefined, allowed: readonly 
 
 /** Talal's look (add-on 0072-add15 §1). */
 export const SHORTCUTS_LOOK: Exclude<ShortcutStyle, 'off'> = 'emoji'
-/** The one line that turns the buttons on: on since Talal approved the «ﷲ» fix (add-on 0072-add23 §3; 0072-add15: «أراجعها، ثم تُشغَّل
- *  الأزرار»): true. Off, the «يومك» grid of eight stays. */
-export const SHORTCUTS_ON: boolean = true
 
-/** The look in force: the address's ?shortcuts= over the build's VITE_SHORTCUTS, else Talal's look when the buttons
- *  are on, else «off». */
-export function shortcutStyle(search: string, build?: string, on: boolean = SHORTCUTS_ON): ShortcutStyle {
+/** The look in force: the address's ?shortcuts=, else Talal's look. */
+export function shortcutStyle(search: string): ShortcutStyle {
   const q = new URLSearchParams(search).get('shortcuts')
-  return pick(q, ['off', 'emoji', 'line'] as const) ?? pick(build, ['off', 'emoji', 'line'] as const) ?? (on ? SHORTCUTS_LOOK : 'off')
+  return pick(q, ['off', 'emoji', 'line'] as const) ?? SHORTCUTS_LOOK
 }
 
 /** The place (add-on 0072-add28 §3, Talal 25 October 13:40): the first screen of «يومك» stays as in build 17, the blue
@@ -142,9 +138,9 @@ export const SHORTCUTS_PLACE: ShortcutPlace = 'date'
 
 /** Where the grid stands: right under the date card («date», the default), above the day's cards under «اسأل»
  *  («cards»), or under the next-prayer line, above «اسأل» («times»). */
-export function shortcutPlace(search: string, build?: string): ShortcutPlace {
+export function shortcutPlace(search: string): ShortcutPlace {
   const q = new URLSearchParams(search).get('shortcutsAt')
-  return pick(q, ['times', 'cards', 'date'] as const) ?? pick(build, ['times', 'cards', 'date'] as const) ?? SHORTCUTS_PLACE
+  return pick(q, ['times', 'cards', 'date'] as const) ?? SHORTCUTS_PLACE
 }
 
 /** A stored order made whole: unknown and repeated ids dropped, and any id it lacks (a button added later) put back

@@ -45,7 +45,6 @@ const set = (s: AdhanState) => {
   state = s
   for (const f of listeners) f()
 }
-export const getAdhan = () => state
 export function useAdhan(): AdhanState {
   return useSyncExternalStore(
     (f) => {

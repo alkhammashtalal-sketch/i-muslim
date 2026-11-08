@@ -12,6 +12,7 @@ import en from '../../web/src/i18n/en'
 import { maskQuoted, speakableText, type SpeakRole } from '../../web/src/listen/guard'
 import { nameInAyah } from '../../web/src/listen/name-word'
 import { normalizeArabic } from '../src/lib/normalize'
+import { HAS_HADITH, hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(__dirname, '../..')
 type Rec = { id: string; text: string; text_en?: string; muyassar?: string }
@@ -103,7 +104,8 @@ describe('guard: never the Quran', () => {
 })
 
 describe('guard: never the Arabic hadith (§3)', () => {
-  const h = lines('hadith.jsonl', 'hadith.sample.jsonl')
+  // the full file's Arabic rows through the shared reader (hadith-data.ts), in the file's order; else the samples
+  const h = HAS_HADITH ? { recs: hadithLines('ar'), full: true } : lines('hadith.jsonl', 'hadith.sample.jsonl')
   // Arabic rows, a spread through the file (the whole file is 272 MB; every 40th Arabic row is enough here).
   const rows: { id: string; hadeeth: string; explanation?: string }[] = []
   let k = 0

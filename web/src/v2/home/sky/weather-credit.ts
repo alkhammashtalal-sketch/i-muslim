@@ -1,17 +1,14 @@
 // Open-Meteo's credit where its data shows (D6 and D7 of relay/w1/0072-review-queue/release-1.2-docs/stores-final-ar.md;
 // the proposal in open-meteo-attribution-ar.md; add-ons 0072-add147 §3 and 0072-add148). Their licence page: «You must
 // include a link next to any location Open-Meteo data are displayed». Talal approved D6 and D7 (add-on 0072-add150 §5,
-// 6 November): both ON in every build. Three build switches:
-//   VITE_OM_CREDIT_CARD      D6 as approved, option A («الحرارة زر بلا تغيير في شكلها، يفتح بطاقة فيها المصدر ورابطه»):
-//                            the temperature itself is a button, drawn exactly as before, and a tap (or Enter, Space)
-//                            opens a small card in the sky (as a star's): the temperature, the weather, «بيانات الطقس
-//                            من أوبن ميتيو» linked to open-meteo.com, and «المصادر والشكر». ON unless the build sets
-//                            it to «off».
-//   VITE_OM_CREDIT_LINK=on   the quieter option Talal did not choose (add148): the temperature itself is the link to
-//                            open-meteo.com, with no card. Only when the card is turned off; off by default.
-//   VITE_OM_CREDIT_LOOK      D7 as approved: under the looks in «مظهر يومك», «طقس مكانك من خدمة أوبن ميتيو، بموضع
-//                            تقريبي», the service's name linked. ON unless the build sets it to «off».
-// With CARD and LOOK set to «off», SkyTop and LookSettings render exactly what they rendered before this file.
+// 6 November), in every build; their build switches are removed (add-on 0072-add158 §2.1), with the quieter option he
+// did not choose (the temperature as a plain link):
+//   D6, option A («الحرارة زر بلا تغيير في شكلها، يفتح بطاقة فيها المصدر ورابطه»): the temperature itself is a button,
+//       drawn exactly as the quiet number before it, and a tap (or Enter, Space) opens a small card in the sky (as a
+//       star's): the temperature, the weather, «بيانات الطقس من أوبن ميتيو» linked to open-meteo.com, and «المصادر
+//       والشكر» (SkyTop.tsx).
+//   D7: under the looks in «مظهر يومك», «طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي», the service's name linked
+//       (LookSettings.tsx).
 import type { Lang } from '../../../../../shared/api'
 import type { Card } from './info'
 import { SKY_TEXT, fill } from './strings'
@@ -20,15 +17,6 @@ import { withPacks } from '../../../i18n/pack-core'
 import type { BaseLang } from '../../../../../shared/langs'
 
 export const OPEN_METEO_SITE = 'https://open-meteo.com/'
-
-type Env = Record<string, string | boolean | undefined>
-const on = (env: Env | undefined, key: string) => env?.[key] === 'on'
-const off = (env: Env | undefined, key: string) => env?.[key] === 'off'
-/** The switches, read from the build (vite's import.meta.env); the env is a parameter for the tests. */
-export function creditSwitches(env: Env | undefined = (import.meta as { env?: Env }).env) {
-  const card = !off(env, 'VITE_OM_CREDIT_CARD')
-  return { temp: card ? ('card' as const) : on(env, 'VITE_OM_CREDIT_LINK') ? ('link' as const) : null, look: !off(env, 'VITE_OM_CREDIT_LOOK') }
-}
 
 export type CreditText = {
   /** The service's name: in Arabic letters in Arabic and Urdu (CLAUDE.md §8: no Latin inside Arabic text). */

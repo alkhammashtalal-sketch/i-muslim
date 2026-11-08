@@ -18,6 +18,7 @@ import type { Env } from '../src/index'
 import { normalizeArabic, tokenize } from '../src/lib/normalize'
 import { handleNamesDay, nameDayIndex, NAME_APPENDIX, NAME_ENTRIES, NAMES_EPOCH, quotedAsReadings, quotedOf, validDay } from '../src/names-day'
 import { parseRoute } from '../../web/src/quran/route'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
@@ -304,7 +305,7 @@ describe('data/names-daily.json', () => {
   it.skipIf(!fs.existsSync(HADITH))('the evidence of السيد and الوتر, and the words quoted from it, are its stored text (hadith.jsonl)', () => {
     const want = new Set(EVIDENCE.map((x) => x.hadith))
     const rows = new Map<string, { hadeeth: string; tier: string; attribution: string }>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const l of hadithLines('ar')) {
       if (!l.startsWith('{"lang":"ar"')) continue
       const r = JSON.parse(l)
       if (want.has(r.id)) rows.set(r.id, r)
@@ -354,7 +355,7 @@ describe('data/names-daily.json', () => {
   it.skipIf(!fs.existsSync(HADITH))('every hadith id is an accepted Arabic row of HadeethEnc (tier 1–3), as /api/adhkar/hadith serves', () => {
     const want = new Set(entries.flatMap((e) => [e.hadith, ...e.duas.filter((d) => d.kind === 'hadith').map((d) => d.id)]).filter(Boolean) as string[])
     const tier = new Map<string, string>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const l of hadithLines('ar')) {
       if (!l.startsWith('{"lang":"ar"')) continue
       const r = JSON.parse(l)
       if (want.has(r.id)) tier.set(r.id, r.tier)
@@ -479,7 +480,7 @@ describe('what the readings cite (add-on 0071-add5 §2)', () => {
   it.skipIf(!fs.existsSync(HADITH))('every hadith link: its sentence quotes that HadeethEnc row by the rule of CLAUDE.md §9, and its takhrij names the book', () => {
     const want = new Set(links.filter((l) => l.id.startsWith('hadith:')).map((l) => l.id.slice(7)))
     const rows = new Map<string, { hadeeth: string; attribution: string; tier: string }>()
-    for (const l of fs.readFileSync(HADITH, 'utf8').split('\n')) {
+    for (const l of hadithLines('ar')) {
       if (!l.startsWith('{"lang":"ar"')) continue
       const r = JSON.parse(l)
       if (want.has(r.id)) rows.set(r.id, r)

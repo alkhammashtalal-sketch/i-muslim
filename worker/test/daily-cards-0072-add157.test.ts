@@ -12,6 +12,7 @@ import { describe, expect, it } from 'vitest'
 import { dailyLinks, fold, needleOf } from '../../scripts/daily/daily-links.mjs'
 import salaf from '../../data/salaf-daily.json'
 import { SALAF_CARDS, salafExplainPath, salafExplainQuote, salafProofUrl } from '../../web/src/v2/daily/salaf/salaf-model'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'))
@@ -23,8 +24,7 @@ const HAVE = fs.existsSync(path.join(ROOT, 'data/processed/hadith.jsonl')) && fs
 const items = (HAVE ? dailyLinks() : []) as Item[]
 const pass = (it: Item) => links.results[it.url]?.status === 200 && links.results[it.url].needles[it.needle] === true
 const hadith = new Map(
-  (HAVE ? fs.readFileSync(path.join(ROOT, 'data/processed/hadith.jsonl'), 'utf8') : '')
-    .split('\n')
+  (HAVE ? hadithLines('ar') : [])
     .filter((l) => l.includes('"lang":"ar"'))
     .map((l) => JSON.parse(l))
     .map((r) => [String(r.id), r]),

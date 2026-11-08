@@ -7,6 +7,7 @@ import { HADITH } from '../../web/src/v2/hadith/strings'
 import { SHOWN_REFERENCES, splitReferences } from '../../web/src/v2/hadith/references'
 import { READING } from '../../web/src/v2/reading/strings'
 import { AFTER_ISHA_MS } from '../src/push/schedule'
+import { hadithLines } from './hadith-data'
 
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
 // Hadith 4196 «من صام رمضان»: its reference field as stored (data/processed/hadith.jsonl, HadeethEnc v1.7.0).
@@ -39,9 +40,7 @@ describe('hadith references (reply 0031-add16 §3)', () => {
   it('the stored record of 4196, when the data is here, splits back to its own text', () => {
     const file = path.resolve(import.meta.dirname, '../../data/processed/hadith.jsonl')
     if (!fs.existsSync(file)) return
-    const line = fs
-      .readFileSync(file, 'utf8')
-      .split('\n')
+    const line = hadithLines('ar')
       .find((l) => l.startsWith('{"lang":"ar",') && l.includes('"id":"4196"'))
     expect(line).toBeTruthy()
     const rec = JSON.parse(line!)

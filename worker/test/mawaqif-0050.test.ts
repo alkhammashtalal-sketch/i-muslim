@@ -4,6 +4,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { hadithLines } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 type Item = { hadith: string; kind: 'say' | 'action' | 'quran'; segments: string[]; quran?: { s: number; from?: number; to?: number }[]; count?: number; grade: string; intro: Record<string, string> }
@@ -20,7 +21,7 @@ const items = doc.situations.flatMap((s) => s.stages.flatMap((st) => st.items.ma
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
 const rows = new Map<string, { hadeeth: string; class: string; mawquf?: boolean; grade: string }>()
 if (fs.existsSync(HADITH))
-  for (const l of fs.readFileSync(HADITH, 'utf8').split('\n'))
+  for (const l of hadithLines('ar'))
     if (/"lang": ?"ar"/.test(l)) {
       const r = JSON.parse(l)
       if (r.lang === 'ar') rows.set(r.id, r)

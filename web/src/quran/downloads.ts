@@ -173,7 +173,6 @@ export function useDownloads(): DownloadsState {
     snap,
   )
 }
-export const getDownloads = snap
 
 // ---- The two stores --------------------------------------------------------------------------------------------------
 type RecitationStore = { prepare(o: { path: string }): Promise<{ excluded: boolean }> }

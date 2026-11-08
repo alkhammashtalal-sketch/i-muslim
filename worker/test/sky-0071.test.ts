@@ -86,18 +86,23 @@ describe('T2: 10,000 instants of 2026 in eight cities, each with its own method'
       return o
     }
     let n = 0
+    // every breach is gathered and the list must be empty: the same two checks as one expect() each (160,000 calls,
+    // past the timeout on a loaded machine; add-on 0072-add158 §2.1)
+    const bad: string[] = []
     for (let i = 0; i < 10_000; i++) {
       const now = new Date(start + Math.floor(rand() * span))
       for (const [city, place, method] of CITIES) {
         const { pt } = obj(city, place, method, now)
         const cur = pt.currentPrayer(now) as Current
-        expect(skyStateOf(pt, now)).toBe(SKY_OF[cur])
+        const state = skyStateOf(pt, now)
+        if (state !== SKY_OF[cur]) bad.push(`${city} ${now.toISOString()}: state ${state}, the table ${SKY_OF[cur]}`)
         // The line's rule on the same object: the first of the five after now, else tomorrow's Fajr.
         const next = FIVE.find((p) => pt[p] > now) ?? 'fajr'
-        expect(next).toBe(NEXT_OF[cur])
+        if (next !== NEXT_OF[cur]) bad.push(`${city} ${now.toISOString()}: next ${next}, the table ${NEXT_OF[cur]}`)
         n++
       }
     }
+    expect(bad).toEqual([])
     expect(n).toBe(80_000)
   }, 120_000)
 })

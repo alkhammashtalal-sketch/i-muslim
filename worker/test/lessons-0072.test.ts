@@ -24,6 +24,7 @@ import { handleHadith } from '../src/hadith'
 import type { Env } from '../src/index'
 import { getPassage } from '../src/passage'
 import { buildDb } from './d1-sqlite'
+import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const LESSONS_DIR = path.join(ROOT, 'web/src/lessons')
@@ -98,14 +99,9 @@ function reviewData(id: string): Lesson | null {
 /** The rows of the hadith ids asked for, Arabic and English (the file is 272 MB: lines are picked by their id first). */
 function hadithRows(ids: Set<string>) {
   const rows = new Map<string, Obj>()
-  const text = fs.readFileSync(path.join(PROCESSED, 'hadith.jsonl'), 'utf8')
-  let pos = 0
-  while (pos < text.length) {
-    let nl = text.indexOf('\n', pos)
-    if (nl < 0) nl = text.length
-    const m = text.slice(pos, Math.min(nl, pos + 120)).match(/"lang": ?"(ar|en)".*?"id": ?"(\d+)"/)
-    if (m && ids.has(m[2])) rows.set(`${m[2]}:${m[1]}`, JSON.parse(text.slice(pos, nl)))
-    pos = nl + 1
+  for (const line of hadithLinesOf(ids)) {
+    const m = line.slice(0, 120).match(/"lang": ?"(ar|en)".*?"id": ?"(\d+)"/)
+    if (m && ids.has(m[2])) rows.set(`${m[2]}:${m[1]}`, JSON.parse(line))
   }
   return rows
 }
