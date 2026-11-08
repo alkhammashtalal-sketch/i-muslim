@@ -11,7 +11,7 @@ import { saveImages, shareImages } from '../../native/photos'
 import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
-import { defaultChoice, layoutSectionX, MAX_CARDS, STYLES, type Deck, type Shape, type Style } from './model'
+import { defaultChoice, layoutSectionX, MAX_CARDS, setReady, STYLES, type Deck, type Shape, type Style } from './model'
 import { drawCards, drawCover, layoutFor, loadFonts, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import './cards.css'
@@ -298,7 +298,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   }
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
   let body: ReactNode
-  if (!deck)
+  if (!setReady(deck, fontsFor))
     body = (
       <p className="small" role="status">
         {s.making}
