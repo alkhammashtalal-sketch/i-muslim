@@ -66,7 +66,10 @@ describe('names readings from the scholars’ quoted words (add-on 0072-add157 �
       expect(e.meaning.some((it) => it.kind === 'quote'), `${n} meaning`).toBe(true)
       expect(e.easy.filter((it) => it.kind === 'simple').length, `${n} easy`).toBeGreaterThanOrEqual(2)
       expect(e.easy.every((it) => it.kind === 'simple'), `${n} easy`).toBe(true)
-      expect(e.deep.some((it) => (it.kind === 'ayah' || it.kind === 'hadith') && it.role === 'evidence'), `${n} evidence`).toBe(true)
+      // The evidence, where our data has one for the card (المعطي and المنان have no ayah or hadith of their own: the
+      // card shows the name and its readings alone, add-on 0072-add79 §2).
+      const own = NAME_ENTRIES.find((x) => x.n === Number(n))!
+      if (own.ayah || own.hadith || own.meaningAyah) expect(e.deep.some((it) => (it.kind === 'ayah' || it.kind === 'hadith') && it.role === 'evidence'), `${n} evidence`).toBe(true)
       expect(e.deep.filter((it) => it.kind === 'quote' || it.kind === 'simple').length, `${n} effect`).toBeGreaterThanOrEqual(2)
       // A dua by the name from the texts: one of the card's own duas, or al-Saʿdi on «فادعوه بها» (al-Aʿraf 180).
       const dua = e.deep.some((it) => it.kind !== 'quote' && it.kind !== 'simple' && it.role === 'dua') || e.deep.some((it) => it.kind === 'quote' && (it.quotes as Q[]).some((q) => q.ayah === 'quran:7:180'))
