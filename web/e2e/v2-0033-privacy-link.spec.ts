@@ -1,20 +1,26 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { expect, test } from '@playwright/test'
 import { STRINGS } from '../src/i18n'
+import { registerPack, type Pack } from '../src/i18n/pack-core'
 import { SITE_LINKS } from '../src/v2/site/strings'
 
 // «سياسة الخصوصية» in the settings (reply 0033 §ج; Apple guideline 5.1.1): a plain link to the site's page in the
-// interface language (Arabic, or English for every other language), opened outside the app with no opener and no
-// referrer. On a local preview only; the site is stubbed, so nothing is fetched from it.
+// interface language (Arabic, the language's own page for the ten of CLAUDE.md §4 (add-on 0072-add158 §3.4), English
+// for every other language), opened outside the app with no opener and no referrer. On a local preview only; the site is stubbed, so nothing is fetched from it.
 //   cd web && BASE_URL=http://localhost:8852 npx playwright test e2e/v2-0033-privacy-link.spec.ts --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.use({ serviceWorkers: 'block' })
 
 const SITE = 'https://i-muslim-site.alkhammashtalal.workers.dev'
+// German, a language without its own policy page, reads its labels from its pack (web/src/i18n/packs/de.json).
+registerPack('de', JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../src/i18n/packs/de.json'), 'utf8')) as Pack)
 const CASES = [
   { lang: 'ar', page: `${SITE}/privacy` },
   { lang: 'en', page: `${SITE}/en/privacy` },
-  { lang: 'fr', page: `${SITE}/en/privacy` },
-  { lang: 'ur', page: `${SITE}/en/privacy` },
+  { lang: 'fr', page: `${SITE}/fr/privacy` },
+  { lang: 'ur', page: `${SITE}/ur/privacy` },
+  { lang: 'de', page: `${SITE}/en/privacy` },
 ] as const
 
 for (const c of CASES) {

@@ -686,7 +686,9 @@ describe('«عن التطبيق» for the store (reply 0042)', () => {
     }
     expect(STRINGS.ar.aboutLanguages).toContain('ولا نترجم آية ولا حديثًا آليًا')
 
-    expect(STRINGS.ar.privacyBody).toBe('لا حسابات ولا بيانات شخصية، وموقعك يبقى على جهازك.')
+    // Add-on 0072-add158 §3.4: an approximate area leaves the device for the weather, so the line names the precise one.
+    expect(STRINGS.ar.privacyBody).toBe('لا حسابات ولا بيانات شخصية، وموقعك الدقيق يبقى على جهازك.')
+    expect(STRINGS.en.privacyBody).toBe('No accounts and no personal data; your precise location stays on your device.')
   })
 })
 

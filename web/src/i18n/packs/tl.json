@@ -300,7 +300,7 @@
   "notMuftiTitle": "Katuwang sa kaalaman, hindi muftī",
   "notMuftiBody": "Hindi nagbibigay ng hatol ang app na Muslim. Ipinapakita nito ang mga aprubadong teksto at ipinapasa ang anumang nangangailangan ng fatwā sa Pangkalahatang Panguluhan ng Siyentipikong Pananaliksik at Iftā'.",
   "privacyTitle": "Pagkapribado",
-  "privacyBody": "Walang account at walang personal na datos; nananatili sa device mo ang lokasyon mo.",
+  "privacyBody": "Walang account at walang personal na datos; nananatili sa device mo ang eksaktong lokasyon mo.",
   "licensesTitle": "Mga lisensiya at sanggunian",
   "licensesBody": "Mga font: IBM Plex Sans Arabic at Amiri, sa ilalim ng SIL Open Font License. Ang mga oras ng ṣalāh ay sa library na adhan, ang deklinasyon ng compass ay sa magvar, ang balangkas ng app ay sa Capacitor at ang interface nito ay sa React, lahat sa ilalim ng MIT License. Ang mga tekstong panrelihiyon ay pag-aari ng kanilang mga sanggunian at ipinapakita gaya ng pagkakasulat, kasama ang kanilang mga link; nakapangalan ang mga sanggunian sa pahinang «{sources}».",
   "navAsk": "Magtanong",

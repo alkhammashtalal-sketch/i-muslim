@@ -341,7 +341,7 @@
   "notMuftiTitle": "Un assistente di conoscenza, non un mufti",
   "notMuftiBody": "L’app Muslim non emette giudizi. Mostra testi approvati e rimanda tutto ciò che richiede una fatwa alla Presidenza generale per la ricerca scientifica e l’Ifta.",
   "privacyTitle": "Privacy",
-  "privacyBody": "Nessun account e nessun dato personale; la tua posizione resta sul tuo dispositivo.",
+  "privacyBody": "Nessun account e nessun dato personale; la tua posizione esatta resta sul tuo dispositivo.",
   "licensesTitle": "Licenze e fonti",
   "licensesBody": "Caratteri: IBM Plex Sans Arabic e Amiri, con la SIL Open Font License. Gli orari di preghiera con la libreria adhan, la declinazione della bussola con magvar, la struttura dell’app con Capacitor e la sua interfaccia con React, tutti con la MIT License. I testi religiosi appartengono alle loro fonti e sono mostrati così come sono scritti, con i loro link; le fonti sono indicate nella pagina «{sources}».",
   "navAsk": "Chiedi",

@@ -154,7 +154,7 @@ const ms: Strings = {
   notMuftiTitle: 'Pembantu pengetahuan, bukan mufti',
   notMuftiBody: 'Aplikasi “Muslim” tidak mengeluarkan hukum. Ia memaparkan teks muktabar dan merujuk semua yang memerlukan fatwa kepada Presidensi Umum Penyelidikan Ilmiah dan Ifta.',
   privacyTitle: 'Privasi',
-  privacyBody: "Tiada akaun dan tiada data peribadi; lokasi anda kekal pada peranti anda.",
+  privacyBody: "Tiada akaun dan tiada data peribadi; lokasi tepat anda kekal pada peranti anda.",
   licensesTitle: 'Lesen dan sumber',
   licensesBody: "Fon: IBM Plex Sans Arabic dan Amiri, di bawah SIL Open Font License. Waktu solat dengan pustaka adhan, deklinasi kompas dengan magvar, rangka aplikasi dengan Capacitor dan antara mukanya dengan React, semuanya di bawah lesen MIT. Teks agama milik sumbernya dan dipaparkan seperti asalnya bersama pautannya; nama sumber ada di halaman «{sources}».",
 

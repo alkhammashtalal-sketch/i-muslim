@@ -8,7 +8,8 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { NOTE_MAX, parseSourceReport } from '../src/report'
 import { REPORT_MONTHS, RETENTION, USAGE_DAYS } from '../src/retention'
-import { SITE_ORIGIN, sitePage } from '../../web/src/v2/site/links'
+import { PRIVACY_PAGE_LANGS, SITE_ORIGIN, sitePage } from '../../web/src/v2/site/links'
+import { INTERFACE_LANGS } from '../../shared/langs'
 import { SITE_LINKS } from '../../web/src/v2/site/strings'
 // @ts-expect-error a plain ES module without types
 import { COPIES } from '../../site/scripts/copy-assets.mjs'
@@ -435,6 +436,10 @@ describe('the privacy policy in the ten interface languages (add-on 0072-add158 
       // «In short»'s location item names the approximate area that leaves the device.
       const short = html.slice(html.indexOf('id="p-short"'), html.indexOf('id="p-device"'))
       expect(short, p.file).toMatch(/تقريبي|approximate|تخمینی|perkiraan|anggaran|yaklaşık|approximative|aproximada|আনুমানিক|अनुमानित/)
+      // The app's own line in «عن التطبيق» says the precise location stays (the policy pages' own word in each language).
+      const line = fs.readFileSync(path.join(ROOT, `web/src/i18n/${p.lang}.ts`), 'utf8').match(/privacyBody: "([^"]+)"/)![1]
+      expect(line, `${p.lang}.privacyBody`).not.toMatch(OLD[p.lang])
+      expect(line, `${p.lang}.privacyBody`).toMatch(/الدقيق|precise|درست|persis|tepat|tam konumunuz|exacte|exacta|সঠিক|सटीक/)
     }
   })
 })
@@ -560,13 +565,32 @@ describe('the support form', () => {
 })
 
 describe('the app’s link to the privacy policy', () => {
-  it('opens the Arabic page in Arabic and the English page in every other interface language', () => {
+  it('opens the policy in the interface language where the site has it, and the English page for every other language', () => {
     expect(sitePage('privacy', 'ar')).toBe('https://i-muslim-site.alkhammashtalal.workers.dev/privacy')
-    for (const l of LANGS.filter((x) => x !== 'ar')) expect(sitePage('privacy', l), l).toBe('https://i-muslim-site.alkhammashtalal.workers.dev/en/privacy')
+    // Add-on 0072-add158 §3.4: the ten of CLAUDE.md §4 each open their own page.
+    expect([...PRIVACY_PAGE_LANGS].sort()).toEqual(LANGS.filter((x) => x !== 'ar').sort())
+    for (const l of PRIVACY_PAGE_LANGS) {
+      expect(sitePage('privacy', l), l).toBe(`https://i-muslim-site.alkhammashtalal.workers.dev/${l}/privacy`)
+      expect(fs.existsSync(path.join(PUBLIC, l, 'privacy.html')), `site/public/${l}/privacy.html`).toBe(true)
+      expect(resolve(new URL(sitePage('privacy', l)).pathname).file, l).toBe(path.join(PUBLIC, l, 'privacy.html'))
+    }
+    // Every other built interface language falls back to the English page.
+    const others = INTERFACE_LANGS.filter((l) => l !== 'ar' && !PRIVACY_PAGE_LANGS.includes(l))
+    expect(others.length).toBeGreaterThan(0)
+    for (const l of others) {
+      expect(fs.existsSync(path.join(PUBLIC, l, 'privacy.html')), `site/public/${l}/privacy.html`).toBe(false)
+      expect(sitePage('privacy', l), l).toBe('https://i-muslim-site.alkhammashtalal.workers.dev/en/privacy')
+    }
+    // Support has its page in Arabic and English only.
     expect(sitePage('support', 'ar')).toBe(`${SITE_ORIGIN}/support`)
+    for (const l of INTERFACE_LANGS.filter((x) => x !== 'ar')) {
+      expect(sitePage('support', l), l).toBe(`${SITE_ORIGIN}/en/support`)
+      if (l !== 'en') expect(fs.existsSync(path.join(PUBLIC, l, 'support.html')), `site/public/${l}/support.html`).toBe(false)
+    }
     // The pages it opens exist, under the origin the site's own pages declare.
     expect(resolve(new URL(sitePage('privacy', 'ar')).pathname).file).toBe(path.join(PUBLIC, 'privacy.html'))
-    expect(resolve(new URL(sitePage('privacy', 'fr')).pathname).file).toBe(path.join(PUBLIC, 'en/privacy.html'))
+    expect(resolve(new URL(sitePage('privacy', 'de')).pathname).file).toBe(path.join(PUBLIC, 'en/privacy.html'))
+    expect(resolve(new URL(sitePage('support', 'fr')).pathname).file).toBe(path.join(PUBLIC, 'en/support.html'))
     expect(read('privacy.html')).toContain(`hreflang="ar" href="${SITE_ORIGIN}/privacy"`)
   })
 

@@ -154,7 +154,7 @@ const fr: Strings = {
   notMuftiTitle: 'Un assistant de connaissances, pas un mufti',
   notMuftiBody: 'L’application Muslim ne rend aucun avis juridique. Elle affiche des textes approuvés et renvoie tout ce qui nécessite une fatwa vers la Présidence générale des recherches scientifiques et de l’Ifta.',
   privacyTitle: 'Confidentialité',
-  privacyBody: "Aucun compte, aucune donnée personnelle ; votre position reste sur votre appareil.",
+  privacyBody: "Aucun compte, aucune donnée personnelle ; votre position exacte reste sur votre appareil.",
   licensesTitle: 'Licences et sources',
   licensesBody: "Polices : IBM Plex Sans Arabic et Amiri, sous SIL Open Font License. Heures de prière avec la bibliothèque adhan, déclinaison de la boussole avec magvar, l'application avec Capacitor et son interface avec React, toutes sous licence MIT. Les textes religieux appartiennent à leurs sources et sont affichés tels quels avec leurs liens ; les sources sont nommées sur la page « {sources} ».",
 

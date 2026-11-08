@@ -315,7 +315,7 @@
   "notMuftiTitle": "Ein Wissensassistent, kein Mufti",
   "notMuftiBody": "Die App „Muslim“ erteilt keine Urteile. Sie zeigt anerkannte Texte und verweist alles, was eine Fatwa erfordert, an das Generalpräsidium für wissenschaftliche Forschung und Ifta.",
   "privacyTitle": "Datenschutz",
-  "privacyBody": "Keine Konten und keine persönlichen Daten; Ihr Standort bleibt auf Ihrem Gerät.",
+  "privacyBody": "Keine Konten und keine persönlichen Daten; Ihr genauer Standort bleibt auf Ihrem Gerät.",
   "licensesTitle": "Lizenzen und Quellen",
   "licensesBody": "Schriften: IBM Plex Sans Arabic und Amiri unter der SIL Open Font License. Gebetszeiten durch die Bibliothek adhan, die Kompassabweichung durch magvar, die App-Hülle durch Capacitor und die Oberfläche durch React, alle unter der MIT-Lizenz. Die religiösen Texte gehören ihren Quellen und werden wie geschrieben mit ihren Links gezeigt; die Quellen sind auf der Seite „{sources}“ genannt.",
   "navAsk": "Fragen",
