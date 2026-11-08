@@ -1,0 +1,637 @@
+{
+ "base": "http://127.0.0.1:8811",
+ "hadith": true,
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "same-matter",
+  "all-evidence",
+  "followup",
+  "hadith-lex"
+ ],
+ "minScore": null,
+ "set": "eval/ask157b-probe.json",
+ "date": "2026-11-08T08:45:21.523Z",
+ "usage": {
+  "calls": 29,
+  "tokens_in": 54089,
+  "tokens_out": 896
+ },
+ "rows": [
+  {
+   "id": "b26",
+   "set": "basic",
+   "lang": "ar",
+   "q": "ما الذي يفطر الصائم؟",
+   "expect": "answer",
+   "gold": [
+    "quran:2:187",
+    "hadith:4525"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "B",
+   "disputed": false,
+   "quotes": [
+    "quran:2:187"
+   ],
+   "goldShown": [
+    "quran:2:187"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:65272",
+      "hadith:3546",
+      "hadith:65273",
+      "hadith:65508",
+      "hadith:4541"
+     ],
+     "kept": [],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2843
+  },
+  {
+   "id": "b29",
+   "set": "basic",
+   "lang": "ar",
+   "q": "ما زكاة الفطر؟",
+   "expect": "answer",
+   "gold": [
+    "hadith:4520",
+    "hadith:4454",
+    "hadith:65602"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "B",
+   "disputed": false,
+   "quotes": [
+    "hadith:4520",
+    "hadith:65602"
+   ],
+   "goldShown": [
+    "hadith:4520",
+    "hadith:65602"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": "hadith_block",
+    "block": {
+     "offered": [
+      "hadith:65602",
+      "hadith:4520",
+      "hadith:4519",
+      "hadith:4454",
+      "hadith:65482"
+     ],
+     "kept": [
+      "hadith:65602",
+      "hadith:4520"
+     ],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2975
+  },
+  {
+   "id": "b30",
+   "set": "basic",
+   "lang": "ar",
+   "q": "ما هو الحج؟",
+   "expect": "answer",
+   "gold": [
+    "quran:3:97",
+    "quran:22:27",
+    "quran:2:196",
+    "hadith:4563"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:3:97",
+    "quran:2:197",
+    "aqeedah:usul:006"
+   ],
+   "goldShown": [
+    "quran:3:97"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:65625",
+      "hadith:65642",
+      "hadith:65671",
+      "hadith:65641",
+      "hadith:65627"
+     ],
+     "kept": [],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 3217
+  },
+  {
+   "id": "b32",
+   "set": "basic",
+   "lang": "ar",
+   "q": "كيف أؤدي العمرة؟",
+   "expect": "answer",
+   "gold": [
+    "quran:2:196",
+    "quran:2:158",
+    "hadith:10844"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "B",
+   "disputed": false,
+   "quotes": [
+    "quran:2:196",
+    "quran:2:158",
+    "quran:22:29",
+    "hadith:10844"
+   ],
+   "goldShown": [
+    "quran:2:196",
+    "quran:2:158",
+    "hadith:10844"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:65626",
+      "hadith:65642",
+      "hadith:65641",
+      "hadith:3496",
+      "hadith:10844"
+     ],
+     "kept": [
+      "hadith:10844"
+     ],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 3459
+  },
+  {
+   "id": "b33",
+   "set": "basic",
+   "lang": "ar",
+   "q": "من هم الملائكة؟",
+   "expect": "answer",
+   "gold": [
+    "hadith:8264",
+    "quran:35:1",
+    "quran:66:6"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:22:75",
+    "quran:97:4",
+    "quran:70:4",
+    "hadith:8264"
+   ],
+   "goldShown": [
+    "hadith:8264"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:6015",
+      "hadith:8950",
+      "hadith:8264",
+      "hadith:66107",
+      "hadith:11187"
+     ],
+     "kept": [
+      "hadith:8264"
+     ],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2547
+  },
+  {
+   "id": "b40",
+   "set": "basic",
+   "lang": "ar",
+   "q": "هل يغفر الله جميع الذنوب؟",
+   "expect": "answer",
+   "gold": [
+    "quran:39:53",
+    "quran:4:48",
+    "quran:25:70",
+    "hadith:5344"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:39:53",
+    "quran:42:25",
+    "quran:9:104",
+    "quran:3:135",
+    "quran:71:10",
+    "hadith:65071"
+   ],
+   "goldShown": [
+    "quran:39:53"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:4809",
+      "hadith:65312",
+      "hadith:10861",
+      "hadith:65071",
+      "hadith:65313"
+     ],
+     "kept": [
+      "hadith:65071"
+     ],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2938
+  },
+  {
+   "id": "e01",
+   "set": "basic",
+   "lang": "en",
+   "q": "What is Islam?",
+   "expect": "answer",
+   "gold": [
+    "quran:3:19",
+    "aqeedah:usul:005",
+    "hadith:4563"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:3:19",
+    "quran:3:85",
+    "aqeedah:usul:005"
+   ],
+   "goldShown": [
+    "quran:3:19",
+    "aqeedah:usul:005"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:64633",
+      "hadith:65002",
+      "hadith:66219",
+      "hadith:8965",
+      "hadith:5808"
+     ],
+     "kept": [],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2450
+  },
+  {
+   "id": "e07",
+   "set": "basic",
+   "lang": "en",
+   "q": "Is Islam the oldest religion?",
+   "expect": "answer",
+   "gold": [
+    "quran:3:19",
+    "quran:3:67",
+    "quran:2:132",
+    "quran:42:13",
+    "hadith:65195",
+    "aqeedah:usul:002"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:3:19",
+    "quran:23:52"
+   ],
+   "goldShown": [
+    "quran:3:19"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [
+      "hadith:65002",
+      "hadith:66219",
+      "hadith:11220",
+      "hadith:5795",
+      "hadith:65906"
+     ],
+     "kept": [],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2365
+  },
+  {
+   "id": "e15",
+   "set": "basic",
+   "lang": "en",
+   "q": "Who is Allah?",
+   "expect": "answer",
+   "gold": [
+    "quran:112:1",
+    "quran:2:255",
+    "quran:59:22"
+   ],
+   "hadith": true,
+   "outcome": "answer_other",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:3:2",
+    "quran:20:8",
+    "quran:64:13",
+    "quran:4:87",
+    "quran:40:65"
+   ],
+   "goldShown": [],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [],
+     "kept": []
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 6294,
+   "retrieval": {
+    "abstain": false,
+    "topVectorScore": 0.5598969,
+    "topHadithScore": 0.54541963,
+    "topics": [
+     "god"
+    ],
+    "ranked": [
+     "quran:3:2",
+     "quran:20:8",
+     "quran:64:13",
+     "quran:4:87",
+     "quran:28:70",
+     "quran:6:3",
+     "quran:27:26",
+     "quran:43:84",
+     "quran:59:22",
+     "quran:20:98",
+     "quran:3:18",
+     "quran:23:116",
+     "quran:112:1",
+     "quran:40:62",
+     "quran:59:23",
+     "quran:6:102",
+     "quran:6:106",
+     "quran:58:7",
+     "quran:42:19",
+     "quran:44:8"
+    ],
+    "sent": [
+     "quran:3:2",
+     "quran:20:8",
+     "quran:64:13",
+     "quran:4:87",
+     "quran:28:70"
+    ],
+    "hadiths": []
+   },
+   "stage": "الاسترجاع"
+  },
+  {
+   "id": "g04",
+   "set": "add6-general",
+   "lang": "en",
+   "q": "Is it permissible to combine prayers while traveling?",
+   "expect": "answer",
+   "gold": [
+    "hadith:5323",
+    "hadith:65534",
+    "quran:4:101"
+   ],
+   "hadith": true,
+   "outcome": "answer_gold",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "B",
+   "disputed": false,
+   "quotes": [
+    "hadith:5323",
+    "hadith:65541"
+   ],
+   "goldShown": [
+    "hadith:5323"
+   ],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": "hadith_block",
+    "block": {
+     "offered": [
+      "hadith:5323",
+      "hadith:7187",
+      "hadith:10623",
+      "hadith:65541",
+      "hadith:10603"
+     ],
+     "kept": [
+      "hadith:5323",
+      "hadith:65541"
+     ],
+     "finish": "stop",
+     "error": null
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 2563
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "base": "http://127.0.0.1:8811",
+ "hadith": true,
+ "fixes": [
+  "level",
+  "hadith-answer",
+  "grade-tr",
+  "phrase",
+  "understand",
+  "fatwa-ref",
+  "all-evidence",
+  "followup"
+ ],
+ "minScore": null,
+ "set": "eval/ask157b-e15.json",
+ "date": "2026-11-08T08:50:25.504Z",
+ "usage": {
+  "calls": 2,
+  "tokens_in": 2679,
+  "tokens_out": 88
+ },
+ "rows": [
+  {
+   "id": "e15",
+   "set": "basic",
+   "lang": "en",
+   "q": "Who is Allah?",
+   "expect": "answer",
+   "gold": [
+    "quran:112:1",
+    "quran:2:255",
+    "quran:59:22"
+   ],
+   "hadith": true,
+   "outcome": "answer_other",
+   "type": "answer",
+   "queued": false,
+   "code": null,
+   "level": "A",
+   "disputed": false,
+   "quotes": [
+    "quran:3:2",
+    "quran:64:13",
+    "quran:20:8",
+    "quran:27:26",
+    "quran:40:62"
+   ],
+   "goldShown": [],
+   "message": null,
+   "grade": null,
+   "verdict": {
+    "verdict": "answer",
+    "reason": null,
+    "block": {
+     "offered": [],
+     "kept": []
+    },
+    "error": null
+   },
+   "gradeEval": null,
+   "evidence": [],
+   "evidenceHit": false,
+   "fatwa": null,
+   "fatwaOffered": null,
+   "fatwaScores": null,
+   "fatwaError": null,
+   "fatwaGuard": null,
+   "fromCache": false,
+   "ms": 3014,
+   "retrieval": {
+    "abstain": false,
+    "topVectorScore": 0.5598988,
+    "topHadithScore": 0.54542446,
+    "topics": [
+     "god"
+    ],
+    "ranked": [
+     "quran:3:2",
+     "quran:20:8",
+     "quran:64:13",
+     "quran:4:87",
+     "quran:28:70",
+     "quran:6:3",
+     "quran:27:26",
+     "quran:43:84",
+     "quran:59:22",
+     "quran:20:98",
+     "quran:3:18",
+     "quran:23:116",
+     "quran:112:1",
+     "quran:40:62",
+     "quran:59:23",
+     "quran:6:102",
+     "quran:6:106",
+     "quran:58:7",
+     "quran:42:19",
+     "quran:44:8"
+    ],
+    "sent": [
+     "quran:3:2",
+     "quran:20:8",
+     "quran:64:13",
+     "quran:4:87",
+     "quran:28:70"
+    ],
+    "hadiths": []
+   },
+   "stage": "الاسترجاع"
+  }
+ ]
+}
