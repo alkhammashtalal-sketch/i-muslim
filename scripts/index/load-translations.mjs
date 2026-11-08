@@ -10,13 +10,18 @@
 // The 28 languages of add-on 0072-add60 §7 alone (data/processed/meanings-add60.jsonl, quranenc-build.mjs), so the 29
 // already on the database are not written again (174,608 rows):
 //   node scripts/index/load-translations.mjs --add60    writes data/processed/ayah_translations-add60.sql
+//
+// Russian and Italian alone (add-on 0072-add158 §1.6; data/processed/meanings-add158.jsonl), 12,472 new rows:
+//   node scripts/index/load-translations.mjs --add158   writes data/processed/ayah_translations-add158.sql
 import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const ADD60 = process.argv.includes('--add60');
-const MEANINGS = path.join(ROOT, ADD60 ? 'data/processed/meanings-add60.jsonl' : 'data/processed/meanings.jsonl');
-if (ADD60 && !fs.existsSync(MEANINGS)) throw new Error('data/processed/meanings-add60.jsonl is missing: run scripts/ingest/quranenc-build.mjs');
+const ADD158 = process.argv.includes('--add158');
+const PART = ADD60 ? '-add60' : ADD158 ? '-add158' : '';
+const MEANINGS = path.join(ROOT, PART ? `data/processed/meanings${PART}.jsonl` : 'data/processed/meanings.jsonl');
+if (PART && !fs.existsSync(MEANINGS)) throw new Error(`data/processed/meanings${PART}.jsonl is missing: run scripts/ingest/quranenc-build.mjs`);
 const v7 = fs.existsSync(MEANINGS);
 const rows = fs.readFileSync(v7 ? MEANINGS : path.join(ROOT, 'data/processed/ayah_translations.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
 const n = (x) => (x == null ? 'NULL' : q(x));
@@ -30,7 +35,8 @@ for (let i = 0; i < rows.length; i += 40) {
       : `INSERT OR REPLACE INTO ayah_translations (lang, sura, aya, text, translator) VALUES\n${chunk.map((r) => `(${q(r.lang)}, ${r.sura}, ${r.aya}, ${q(r.text)}, ${q(r.translator)})`).join(',\n')};`,
   );
 }
-const file = path.join(ROOT, ADD60 ? 'data/processed/ayah_translations-add60.sql' : 'data/processed/ayah_translations.sql');
+const FILES = { '': 'data/processed/ayah_translations.sql', '-add60': 'data/processed/ayah_translations-add60.sql', '-add158': 'data/processed/ayah_translations-add158.sql' };
+const file = path.join(ROOT, FILES[PART]);
 fs.writeFileSync(file, out.join('\n') + '\n');
 const byLang = {};
 for (const r of rows) byLang[r.lang] = (byLang[r.lang] ?? 0) + 1;

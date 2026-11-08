@@ -7,11 +7,14 @@
 //   International (passages.text_en), with no row here.
 //   The 28 languages of add-on 0072-add60 §7 (KEYS_ADD60), built the same way, go to data/processed/meanings-add60.jsonl,
 //   so meanings.jsonl (the 27 and the archive's two) stays as it was.
+//   Russian and Italian (KEYS_158, add-on 0072-add158 §1.6: QuranEnc's keys outside /translations/list, taken as they
+//   are) go to data/processed/meanings-add158.jsonl, their translator from the title QuranEnc's home page gives them
+//   (MANIFEST.json).
 // Checks (any failure stops): 6,236 ayat per language, no empty text, exactly the (sura, aya) pairs of quran.jsonl.
 //   node scripts/ingest/quranenc-build.mjs
 import fs from 'node:fs'
 import path from 'node:path'
-import { KEYS, KEYS_ADD60 } from './quranenc-fetch.mjs'
+import { KEYS, KEYS_158, KEYS_ADD60 } from './quranenc-fetch.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const RAW = path.join(ROOT, 'data/raw/quranenc')
@@ -26,7 +29,8 @@ const listOf = (loc) => (lists[loc] ??= (() => {
   return new Map((j.translations ?? j).map((t) => [t.key, t.title]))
 })())
 const nameOf = (lang, key) => {
-  const title = (UI.has(lang) ? listOf(lang) : listOf('en')).get(key) ?? listOf('en').get(key)
+  // a key outside /translations/list (add-on 0072-add158 §1.6): the title read from QuranEnc's home page, in English
+  const title = (UI.has(lang) ? listOf(lang) : listOf('en')).get(key) ?? listOf('en').get(key) ?? (manifest.keys?.[key]?.listed === false ? manifest.keys[key].title : null)
   if (!title) throw new Error(`no title for ${key}`)
   // «Language - Translator»; some titles have no space before the dash («Traducción al Español- Isa García»).
   const m = title.match(/^(.*\S)\s*-\s+(\S.*)$/)
@@ -80,3 +84,6 @@ console.log(`meanings.jsonl: ${out.length} rows, ${new Set(out.map((r) => r.lang
 const more = Object.entries(KEYS_ADD60).flatMap(([lang, key]) => quranEnc(lang, key))
 const was60 = writeIfChanged('meanings-add60.jsonl', more.map((r) => JSON.stringify(r)).join('\n') + '\n')
 console.log(`meanings-add60.jsonl: ${more.length} rows, ${new Set(more.map((r) => r.lang)).size} languages (${was60})`)
+const m158 = Object.entries(KEYS_158).flatMap(([lang, key]) => quranEnc(lang, key))
+const was158 = writeIfChanged('meanings-add158.jsonl', m158.map((r) => JSON.stringify(r)).join('\n') + '\n')
+console.log(`meanings-add158.jsonl: ${m158.length} rows, ${new Set(m158.map((r) => r.lang)).size} languages (${was158})`)

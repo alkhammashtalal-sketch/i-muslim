@@ -59,6 +59,10 @@ export function offlineDb(): Env {
   const add60 = path.join(PROCESSED, 'ayah_translations-add60.sql')
   if (!fs.existsSync(add60)) throw new Error('data/processed/ayah_translations-add60.sql is missing: node scripts/ingest/quranenc-build.mjs && node scripts/index/load-translations.mjs --add60')
   d1.db.exec(fs.readFileSync(add60, 'utf8'))
+  // Russian and Italian (add-on 0072-add158 §1.6), as next is loaded with them (load-translations --add158).
+  const add158 = path.join(PROCESSED, 'ayah_translations-add158.sql')
+  if (!fs.existsSync(add158)) throw new Error('data/processed/ayah_translations-add158.sql is missing: node scripts/ingest/quranenc-build.mjs && node scripts/index/load-translations.mjs --add158')
+  d1.db.exec(fs.readFileSync(add158, 'utf8'))
   return { DB: d1 } as unknown as Env
 }
 

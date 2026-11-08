@@ -369,7 +369,8 @@ describe('offline: the adhkar languages of the app’s copy are the Worker’s',
     const db = new DatabaseSync(':memory:')
     db.exec(read('worker/migrations/0008_hadiths.sql'))
     const ins = db.prepare('INSERT INTO hadiths (id, lang, title, text, attribution, grade, class, tier, version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
-    for (const [lang, text] of [['ar', 'نص'], ['en', 'English'], ['fa', 'فارسی']]) ins.run('5000', lang, `t-${lang}`, text, 'رواه مسلم', 'صحيح', 'sahih', '1', 'v1')
+    // Uyghur: HadeethEnc has rows in it, and it is not an interface language (Persian is one since add-on 0072-add158 §1.6)
+    for (const [lang, text] of [['ar', 'نص'], ['en', 'English'], ['ug', 'ئۇيغۇرچە']]) ins.run('5000', lang, `t-${lang}`, text, 'رواه مسلم', 'صحيح', 'sahih', '1', 'v1')
     db.prepare('INSERT INTO hadith_categories (category, id, tier) VALUES (?, ?, ?)').run('301', '5000', '1')
     const env = { DB: new SqliteD1(db) } as unknown as Env
     const get = async (lang: string) => {
@@ -377,7 +378,7 @@ describe('offline: the adhkar languages of the app’s copy are the Worker’s',
       return (await handleAdhkar(new Request(u), env, u))!.json() as Promise<{ items: { translation?: unknown }[] }>
     }
     expect((await get('en')).items[0].translation).toBeTruthy()
-    expect(await get('fa')).toEqual(await get('ar'))
+    expect(await get('ug')).toEqual(await get('ar'))
     expect((await get('ar')).items[0].translation).toBeUndefined()
   })
 })

@@ -75,7 +75,7 @@ describe('the registry', () => {
     }
   })
 
-  it('the meanings are a QuranEnc key on /translations/list that next serves, or none yet (Russian: waiting for Talal)', () => {
+  it('the meanings are a QuranEnc key next serves: on /translations/list, or Russian’s and Italian’s outside it (add-on 0072-add158 §1.6)', () => {
     const byCode = new Map(served.langs.map((l) => [l.code, l]))
     for (const l of LANG_REGISTRY) {
       if (l.meanings === 'quranenc') {
@@ -89,13 +89,14 @@ describe('the registry', () => {
       }
       if (l.quranencUnlisted) for (const k of l.quranencUnlisted) expect(k, l.code).not.toBe(l.quranenc)
     }
+    // add-on 0072-add158 §1.6 (Talal, 8 November): Russian and Italian by the Rowad keys QuranEnc's API serves outside
+    // the list; Russian's other key stays unshown, and Italian's al-Mukhtasar stays kept, not shown (CLAUDE.md §2 ط)
     const ru = LANG_REGISTRY.find((l) => l.code === 'ru')!
-    expect(ru.meanings).toBeNull()
-    expect(ru.quranencUnlisted).toEqual(['russian_rwwad', 'russian_aboadel'])
-    // Italian likewise: italian_rwwad is not on the list, and its al-Mukhtasar is kept, not shown (CLAUDE.md §2 ط)
+    expect([ru.meanings, ru.quranenc, ru.status]).toEqual(['quranenc', 'russian_rwwad', 'built'])
+    expect(ru.quranencUnlisted).toEqual(['russian_aboadel'])
     const it_ = LANG_REGISTRY.find((l) => l.code === 'it')!
-    expect([it_.meanings, it_.mokhtasar, it_.status]).toEqual([null, null, 'waiting'])
-    expect(it_.quranencUnlisted).toEqual(['italian_rwwad'])
+    expect([it_.meanings, it_.quranenc, it_.mokhtasar, it_.status]).toEqual(['quranenc', 'italian_rwwad', null, 'built'])
+    expect(LANG_REGISTRY.filter((l) => l.status === 'waiting').map((l) => l.code)).toEqual([])
   })
 
   it('every language has its HadeethEnc code in the fetch list; Uzbek’s is the Cyrillic one, as its texts are', () => {

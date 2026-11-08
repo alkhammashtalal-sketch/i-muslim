@@ -183,7 +183,8 @@ describe('§7 the translations of the meanings', () => {
   })
   it('the worker serves them (QuranEnc’s own codes, two or three letters)', () => {
     for (const c of Object.keys(KEYS_ADD60)) expect(MEANING_LANGS as readonly string[], c).toContain(c)
-    expect(MEANING_LANGS).toHaveLength(57)
+    // and Russian and Italian since add-on 0072-add158 §1.6 (their Rowad keys outside /translations/list)
+    expect(MEANING_LANGS).toHaveLength(59)
     for (const c of MEANING_LANGS) expect(c).toMatch(/^[a-z]{2,3}$/)
     expect(read('worker/src/reader.ts')).toContain('/^\\/api\\/meanings\\/([a-z]{2,3})\\/(\\d{1,3})$/')
   })
