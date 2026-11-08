@@ -175,27 +175,37 @@ describe.skipIf(!hasData)('the tajweed and the meanings on all 6,236 ayat (data/
   it('ships an ayah only when its letters agree word by word, and every span is a piece of the Complex\'s own word', () => {
     const { stats, tajweed } = built!
     let checked = 0
+    // every breach is gathered and the list must be empty: the same checks as one expect() each, which made the
+    // test pass its timeout on a loaded machine (some 300,000 calls; add-on 0072-add158 §2.1)
+    const bad: string[] = []
     for (const s of hafs.suras) {
       const raw = JSON.parse(fs.readFileSync(path.join(RAW, 'verses', `${s.sura}.json`), 'utf8')) as { verses: { verse_key: string; [k: string]: unknown }[] }
       for (const a of s.ayat) {
         const spans = tajweed[s.sura][a.aya] as Span[] | undefined
         if (!spans) continue
-        const v = raw.verses.find((x) => x.verse_key === `${s.sura}:${a.aya}`)!
+        const at = `${s.sura}:${a.aya}`
+        const v = raw.verses.find((x) => x.verse_key === at)!
         const qw = parseTagged(String(v[TAJWEED_FIELD])) as [string, string | null][][]
-        expect(qw.length).toBe(a.words.length)
-        qw.forEach((w, i) => expect(difference(w.map(([c]) => c).join(''), a.words[i]), `${s.sura}:${a.aya} word ${i + 1}`).not.toBe('letters'))
-        qw.forEach((w, i) => expect(letters(w.map(([c]) => c).join('')), `${s.sura}:${a.aya} word ${i + 1}`).toBe(letters(a.words[i])))
+        if (qw.length !== a.words.length) bad.push(`${at}: ${qw.length} words, the Complex ${a.words.length}`)
+        qw.forEach((w, i) => {
+          const q = w.map(([c]) => c).join('')
+          if (difference(q, a.words[i]) === 'letters') bad.push(`${at} word ${i + 1}: differs in letters`)
+          if (letters(q) !== letters(a.words[i])) bad.push(`${at} word ${i + 1}: letters ${letters(q)} ≠ ${letters(a.words[i])}`)
+        })
         for (const [w, st, en, r] of spans) {
           const word = a.words[w]
-          expect(st >= 0 && en <= word.length && st < en, `${s.sura}:${a.aya}`).toBe(true)
+          if (!(st >= 0 && en <= word.length && st < en)) bad.push(`${at}: span ${st}–${en} outside word ${w + 1}`)
           // a span starts on a letter (never inside a letter's marks)
-          expect(units(word).some(([u]: [number]) => u === st), `${s.sura}:${a.aya} word ${w + 1}`).toBe(true)
-          expect(RULES[r].show).not.toBe(false)
+          if (!units(word).some(([u]: [number]) => u === st)) bad.push(`${at} word ${w + 1}: span starts inside a letter's marks`)
+          if (RULES[r].show === false) bad.push(`${at}: rule ${r} not shown`)
         }
-        a.words.forEach((word, i) => expect(pieces(word, spans, i).map((x) => x.text).join('')).toBe(word))
+        a.words.forEach((word, i) => {
+          if (pieces(word, spans, i).map((x) => x.text).join('') !== word) bad.push(`${at} word ${i + 1}: pieces do not join back`)
+        })
         checked++
       }
     }
+    expect(bad).toEqual([])
     expect(checked).toBe(stats.shipped)
     const k = stats.byKind as Record<string, number>
     expect(k.identical + k.listed + k.marks + k.letters + k.count).toBe(6236)
