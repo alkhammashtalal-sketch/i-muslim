@@ -18,8 +18,11 @@ WT="$(mktemp -d)/v11-$SHA"
 git -C "$ROOT" worktree add --detach "$WT" "$SHA" >/dev/null
 trap 'git -C "$ROOT" worktree remove --force "$WT" >/dev/null 2>&1 || true' EXIT
 
+# worker/ first: the web build's completeness gate (scripts/i18n/complete-gate.mjs, add-on 0072-add157 §7) reads the
+# packs through worker/node_modules, and stops the build without them (as scripts/deploy.sh orders it).
+(cd "$WT/worker" && npm ci --silent)
 (cd "$WT/web" && npm ci --silent && npm run build)
-(cd "$WT/worker" && npm ci --silent && npm run typecheck && npm test)
+(cd "$WT/worker" && npm run typecheck && npm test)
 # Only a commit without its own v11 section takes HEAD's file; a newer one keeps its own (its v11 vars and bindings).
 grep -q '"v11"' "$WT/worker/wrangler.jsonc" || git -C "$ROOT" show HEAD:worker/wrangler.jsonc > "$WT/worker/wrangler.jsonc"
 cd "$WT/worker"
