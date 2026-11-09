@@ -87,6 +87,13 @@ describe('in its own chunks, before the first screen', () => {
     expect(load).not.toMatch(/add-(all|golden)-tz/)
   })
 
+  it('named intl-* in the build, out of the web\'s first-visit precache, kept once loaded', () => {
+    const vite = read('vite.config.ts')
+    expect(vite).toContain("'assets/intl-[name]-[hash].js'")
+    expect(vite).toContain("'**/assets/intl-*'")
+    expect(vite).toContain("cacheName: 'intl-polyfill'")
+  })
+
   it('awaited with the language\'s strings: the first screen and the picker\'s choice', () => {
     expect(read('src/i18n/pack-load.ts')).toContain('await Promise.all([loadStrings(code), ensureIntl(code)])')
     expect(read('src/main.tsx')).toContain('void loadPack(initialLang()).finally(start)')

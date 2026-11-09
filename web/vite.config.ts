@@ -23,6 +23,8 @@ function rootsSources(file: string): string[] {
   return Array.isArray(sources) ? sources.filter((x): x is string => typeof x === 'string') : []
 }
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
+// The FormatJS polyfill and its four languages' data (web/src/i18n/intl-polyfill.ts, add-on 0072-add159): named intl-*.
+const INTL_CHUNK = /[\\/]node_modules[\\/]@formatjs[\\/]|[\\/]src[\\/]i18n[\\/]intl-(?:polyfill-load|hijri-cldr)\./
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
@@ -138,11 +140,17 @@ export default defineConfig(({ mode }) => {
       ...(androidLegacy ? {} : { cssTarget: ['chrome107', 'edge107', 'firefox104', 'safari15', 'ios15'] }),
       assetsInlineLimit: (file: string) => (/\.(woff2?|ttf|otf)$/.test(file) ? false : undefined),
       // The «علّمني» lessons' chunks (web/src/lessons: three.js, the companion and each lesson's texts) are named
-      // lesson-*, so the service worker leaves them out of the first visit's precache and keeps them once opened.
+      // lesson-*, so the service worker leaves them out of the first visit's precache and keeps them once opened. The
+      // Intl polyfill's chunks likewise intl-* (only a Pashto, Hausa, Somali or Bosnian reader on an engine without them
+      // loads them; add-on 0072-add159).
       rolldownOptions: {
         output: {
           chunkFileNames: (chunk: { name: string; moduleIds: readonly string[] }) =>
-            !chunk.name.startsWith('lesson-') && chunk.moduleIds.some((m) => LESSON_CHUNK.test(m)) ? 'assets/lesson-[name]-[hash].js' : 'assets/[name]-[hash].js',
+            !chunk.name.startsWith('lesson-') && chunk.moduleIds.some((m) => LESSON_CHUNK.test(m))
+              ? 'assets/lesson-[name]-[hash].js'
+              : !chunk.name.startsWith('intl-') && chunk.moduleIds.some((m) => INTL_CHUNK.test(m))
+                ? 'assets/intl-[name]-[hash].js'
+                : 'assets/[name]-[hash].js',
         },
       },
     },
@@ -179,7 +187,9 @@ export default defineConfig(({ mode }) => {
               // The shamsa of the share images (620 KB, add-on 0072-add10 §3) is fetched when a sheet opens.
               // The app icons' thumbnails (add-on 0072-add31 §2) are the iPhone app's settings only; the web never shows them.
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
-              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*'],
+              // The Intl polyfill's chunks (intl-*, about 1.6 MB for the four languages): only where the engine lacks the
+              // chosen language, so no other reader downloads them (add-on 0072-add159).
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*'],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -268,6 +278,12 @@ export default defineConfig(({ mode }) => {
                   urlPattern: ({ url }) => /^\/assets\/Sky(Top|Viewer)-[^/]+\.(js|css)$/.test(url.pathname),
                   handler: 'CacheFirst',
                   options: { cacheName: 'sky-options', expiration: { maxEntries: 8 }, cacheableResponse: { statuses: [200] } },
+                },
+                {
+                  // The Intl polyfill loaded once (its chunks, named intl-* above) stands again offline.
+                  urlPattern: ({ url }) => /^\/assets\/intl-[^/]+\.js$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: { cacheName: 'intl-polyfill', expiration: { maxEntries: 20 }, cacheableResponse: { statuses: [200] } },
                 },
                 {
                   // A lesson opened once (its chunks, named lesson-* above) opens again offline.
