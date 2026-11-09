@@ -226,6 +226,11 @@
   font-size: 0.90625rem;
   cursor: pointer;
 }
+/* The icon keeps its size beside a long label (it shrank to 13 px of 17 at the iPhone's largest text, device pass
+ * add158 §2.2); the label wraps instead. */
+.dt-chip > svg {
+  flex: none;
+}
 .dt-chip[aria-pressed='true'] {
   background: var(--tint-blue);
   border: 1.5px solid var(--primary);
@@ -1281,6 +1286,7 @@
   flex: none;
   width: 44px;
   height: 44px;
+  padding: 0; /* the iPhone gives a button 1em each side: the bell drew at 12 px, and at 0 px at the largest text */
   margin-inline-end: -8px;
   border: 0;
   background: transparent;
@@ -1294,6 +1300,7 @@
   flex: none;
   width: 44px;
   height: 44px;
+  padding: 0; /* as .dt-bell */
   border: 0;
   background: transparent;
   color: var(--faint);

@@ -5,6 +5,11 @@
 //      says «تُصنع الكروت…» until the set and its faces are both there, as it did before the set came.
 //   2. «الشرح» under a hadith in an answer (HadithBox): a text button as wide as its one word, 28 px in Arabic and 34 px
 //      in Hindi on the devices; touch needs 44.
+//   3. The iPhone's web view gives every button 1em of padding on each side unless the page sets one. The round icon
+//      buttons of fixed size (44–46 px) set none, so their icons were squeezed: 12–14 px instead of 20 at the default
+//      text size, and 0 px (gone) at the largest («اسأل» card and conversation: the microphone, «محادثة صوتية», send;
+//      the prayer times' bell and adhan; the reciters' star). Android's 6 px left room. They now set padding 0; the
+//      chips' icons keep their size beside a long label.
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { setReady } from '../../web/src/v2/cards/model'
@@ -33,5 +38,30 @@ describe('«الشرح» under a hadith in an answer is 44 px wide to touch (dev
   it('hadith-box.css gives the button a 44 px minimum width', () => {
     const css = readFileSync(new URL('../../web/src/v2/answer/hadith-box.css', import.meta.url), 'utf8')
     expect(css).toMatch(/\.hd-ans-ex \.text-link \{\s*min-width: 44px;\s*\}/)
+  })
+})
+
+describe('round icon buttons set their own padding, so the iPhone does not squeeze their icons (device pass add158 §2.2)', () => {
+  const css = (f: string) => readFileSync(new URL(`../../web/src/${f}`, import.meta.url), 'utf8')
+  const rule = (src: string, sel: string) => {
+    const i = src.indexOf(`${sel} {`)
+    expect(i, sel).toBeGreaterThanOrEqual(0)
+    return src.slice(i, src.indexOf('}', i))
+  }
+  it.each([
+    ['voice/voice.css', '.mic-btn'],
+    ['voice/voice.css', '.voice-toggle'],
+    ['v2/answer/answer.css', '.composer:not(.is-home) .send'],
+    ['v2/daily/today.css', '.dt-bell'],
+    ['v2/daily/today.css', '.dt-adhan'],
+    ['v2/reading/reading.css', '.rd-star'],
+  ])('%s %s: padding 0', (f, sel) => {
+    expect(rule(css(f), sel)).toMatch(/\n  padding: 0;/)
+  })
+  it('the chips keep their icon at its size', () => {
+    expect(rule(css('v2/daily/today.css'), '.dt-chip > svg')).toMatch(/flex: none;/)
+  })
+  it('«اسأل الآن» keeps its own 18 px sides: the .send rule of the first version is not touched (app.css loads last)', () => {
+    expect(rule(css('styles/app.css'), '.send')).not.toMatch(/padding/)
   })
 })

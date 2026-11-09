@@ -985,6 +985,7 @@ dialog.v2-sheet::backdrop {
 .composer:not(.is-home) .send {
   width: 44px;
   height: 44px;
+  padding: 0; /* as .mic-btn (voice.css): the iPhone gives a button 1em each side */
   border: 0;
   box-shadow: none;
   border-radius: 999px;
