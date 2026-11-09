@@ -93,3 +93,11 @@ test('every card now has them: card 1, «١ من ٩٩», its three parts, and no
   for (const part of ['meaning', 'easy', 'deep']) await expect(card.getByTestId(`name-quoted-${part}`)).toBeVisible()
   await expect(card).not.toContainText('شرح تعليمي أعدّه التطبيق، وليس نقلًا عن العلماء')
 })
+
+test('the label above the quoted words is in the reader’s language and direction: «Meaning:», never «:Meaning» (shots-12)', async ({ page }) => {
+  await page.goto('/today/name/1?lang=en&theme=light')
+  const label = page.getByTestId('name-day').first().getByTestId('name-quoted-meaning').locator('.nc-label').first()
+  await expect(label).toHaveText('Meaning:')
+  expect(await label.evaluate((el) => getComputedStyle(el).direction)).toBe('ltr')
+  await expect(label).not.toHaveAttribute('dir', 'rtl')
+})

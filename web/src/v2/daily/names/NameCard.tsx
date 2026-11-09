@@ -439,9 +439,9 @@ function PairLine({ pair, home }: { pair: NamePair; home: boolean }) {
 function QuotedPart({ label, items, part }: { label: string; items: QuotedItem[]; part: string }) {
   return (
     <div className="nc-qpart" data-part={`quoted-${part}`} data-testid={`name-quoted-${part}`}>
-      <p className="nd-label nc-label" lang="ar" dir="rtl">
-        {label}
-      </p>
+      {/* The label is in the reader's language (NAME_DAY[lang]), so it takes the page's direction: forced RTL put
+          English's colon first («:Meaning», shots-12). The quoted words under it keep their own lang="ar". */}
+      <p className="nd-label nc-label">{label}</p>
       {items.map((it, i) =>
         it.kind === 'quote' ? (
           it.quotes.map((q, k) => <Quote key={`${i}-${k}`} q={q} />)
