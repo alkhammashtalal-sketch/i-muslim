@@ -1040,3 +1040,10 @@ dialog.sheet::backdrop {
   align-items: flex-start;
   gap: 4px;
 }
+
+/* Japanese: Chrome 123 and newer (Android's web view with it) trim the space of full-width punctuation by default, and
+   a line ending in «。」» or «』» then ran 5–12 px past its box (meanings, their notes, the sources' lines; visual-158).
+   Without the trim, as Safari and older web views write it. */
+:lang(ja) {
+  text-spacing-trim: space-all;
+}

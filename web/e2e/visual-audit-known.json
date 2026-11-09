@@ -293,5 +293,15 @@
   "kind": "press NO EFFECT lesson-",
   "has": "«重放动作»",
   "why": "«Replay the movement» in zh: draws in the lesson's figure, which changes no part of the page the audit watches (as «أعد الحركة», visual-158)."
+ },
+ {
+  "kind": "digits latin-in-ku",
+  "has": "وەشانی ",
+  "why": "As above, in Central Kurdish (visual-158): a version number, an identifier."
+ },
+ {
+  "kind": "digits latin-in-ps",
+  "has": "نسخه ",
+  "why": "As above, in Pashto (visual-158): a version number, an identifier."
  }
 ]

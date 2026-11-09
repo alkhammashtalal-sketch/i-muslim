@@ -42,6 +42,9 @@ describe('layout fixes found in the languages beyond the first three', () => {
     expect(rule(read('src/styles/app.css'), '.translation')).toMatch(/overflow-wrap: break-word;/)
     expect(rule(read('src/starter/starter.css'), '.ss-stories-intro')).toMatch(/overflow-wrap: break-word;/)
   })
+  it('Japanese keeps the full width of its punctuation (Chrome’s trim ran a line ending in «。」» 6 px past its box)', () => {
+    expect(read('src/styles/app.css')).toMatch(/\n:lang\(ja\) \{\n  text-spacing-trim: space-all;\n\}/)
+  })
   it('the sura link in the adhkar is 44 wide while it holds the sura number alone (18 wide before the names load)', () => {
     expect(rule(read('src/v2/daily/tools.css'), '.dhikr-sura-name')).toMatch(/min-width: 44px;/)
   })
