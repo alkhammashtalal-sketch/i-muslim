@@ -6,13 +6,21 @@
 // is written into the file). web/src/native/android/dates.ts writes a date from them only for a language the web view
 // lacks (checked once, at start); the numbers come from the web view itself, in the language's digits.
 //   cd web && node scripts/android-date-names.mjs
+// The same for the Umm al-Qura dates of the languages the FormatJS polyfill writes where the engine lacks them (add-on
+// 0072-add159; FormatJS has the Gregorian calendar only), into their own file, a chunk of the polyfill:
+//   cd web && node scripts/android-date-names.mjs --langs ha,so,bs --cals islamic-umalqura --out src/i18n/intl-hijri-cldr.ts
 import fs from 'node:fs'
 import path from 'node:path'
 
 const WEB = path.resolve(import.meta.dirname, '..')
-const LANGS = ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+const arg = (k) => {
+  const i = process.argv.indexOf(`--${k}`)
+  return i > 1 ? process.argv[i + 1] : undefined
+}
+const OUT = arg('out')
+const LANGS = arg('langs')?.split(',') ?? ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
 const NU = { ur: 'arabext', bn: 'beng' }
-const CALS = ['gregory', 'islamic-umalqura']
+const CALS = arg('cals')?.split(',') ?? ['gregory', 'islamic-umalqura']
 // Every option set the app formats a date or a time with (gregorianText, hijriWritten, hijriText, hijriDisc, timeOf,
 // the day card and its corners, the calendar, the hifz plan, the review date, the verify page).
 export const SKELETONS = [
@@ -69,7 +77,16 @@ for (const l of LANGS) {
           if (p.type === 'literal') return `'${p.value}`
           if (p.type === 'day') return `d${[...p.value].length}`
           if (p.type === 'year') return 'y'
-          if (p.type === 'month') return /^\p{Nd}+$/u.test(p.value) ? 'Mn' : o.month === 'short' ? 'Ms' : o.month === 'long' || o.dateStyle ? 'Ml' : `M?${o.month}`
+          if (p.type === 'month') {
+            if (/^\p{Nd}+$/u.test(p.value)) return 'Mn'
+            const t = o.month === 'short' ? 'Ms' : o.month === 'long' || o.dateStyle ? 'Ml' : `M?${o.month}`
+            // Where CLDR writes the other width than the one asked (Hausa's Umm al-Qura «Jummaʼa 26 Jum. I» for a long
+            // month with its weekday), the width it writes.
+            const mi = Number(monthNum(ca).format(at)) - 1
+            if (t === 'Ml' && p.value !== months[ca].long[mi] && p.value === months[ca].short[mi]) return 'Ms'
+            if (t === 'Ms' && p.value !== months[ca].short[mi] && p.value === months[ca].long[mi]) return 'Ml'
+            return t
+          }
           if (p.type === 'weekday') return `W${(o.weekday ?? 'long')[0]}`
           if (p.type === 'hour') return `h${[...p.value].length}`
           if (p.type === 'minute') return `m${[...p.value].length}`
@@ -84,6 +101,22 @@ for (const l of LANGS) {
   out[l] = { months, weekday, period, era, tpl }
 }
 
+if (OUT) {
+  const file = path.resolve(WEB, OUT)
+  fs.writeFileSync(
+    file,
+    `// Made by web/scripts/android-date-names.mjs --langs ${LANGS.join(',')} --cals ${CALS.join(',')} from CLDR ${process.versions.cldr} (ICU ${process.versions.icu}, Node ${process.versions.node}):
+// the ${CALS.join(' and ')} dates of the languages the FormatJS polyfill writes where the engine lacks them (add-on
+// 0072-add159), which FormatJS cannot write (it has the Gregorian calendar only): month and weekday names, the era and
+// each date the app writes as tokens, in the shape of web/src/native/android/date-names.ts. Read by intl-polyfill-load.ts.
+import type { DateData } from '../native/android/date-names'
+
+export const HIJRI_CLDR: Record<string, DateData> = ${JSON.stringify(out, null, 1)}
+`,
+  )
+  console.log(`android-date-names: ${LANGS.length} languages × ${CALS.length} calendars × ${SKELETONS.length} dates, CLDR ${process.versions.cldr} → ${path.relative(WEB, file)}`)
+  process.exit(0)
+}
 const file = path.join(WEB, 'src/native/android/date-names.ts')
 fs.writeFileSync(
   file,

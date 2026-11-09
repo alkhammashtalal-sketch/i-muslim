@@ -30,6 +30,13 @@ const NEAREST: Record<string, string> = { ckb: 'ar-IQ', yo: 'en', az: 'en', ps: 
 // CLDR has no Umm al-Qura month names for Central Kurdish (it writes «Jumada I» in Latin letters inside the Kurdish
 // date, Safari and Node alike): there its Hijri dates take Iraqi Arabic's (جمادى الأولى) on every engine.
 const HIJRI_NEAREST: Record<string, string> = { ckb: 'ar-IQ' }
+// Where the FormatJS polyfill now writes a language's dates (intl-polyfill.ts, add-on 0072-add159: Pashto, Hausa, Somali
+// and Bosnian on Chrome and Android's web view), its own tag stands, and the polyfill writes the date in it.
+const POLYFILLED = new Set<string>()
+/** Called by intl-polyfill.ts once the polyfill writes the language's dates. */
+export const markPolyfilled = (lang: string) => void POLYFILLED.add(lang)
+/** The locale that stands in for a language the engine has no dates for (NEAREST above), or the language itself. */
+export const nearestLocale = (lang: string): string => NEAREST[lang] ?? lang
 const engineHas = new Map<string, boolean>()
 function hasDates(tag: string): boolean {
   let ok = engineHas.get(tag)
@@ -61,7 +68,7 @@ export const numberingSystem = (lang: string): string => {
  *  'en'. `ca` adds a calendar (the extension keys in BCP 47 order: ca before nu), `region` a region subtag (ar-SA). */
 export function numberLocale(lang: string, opts: { ca?: string; region?: string } = {}): string {
   const base = SCRIPT_TAG[lang] ?? lang.split('-u-')[0]
-  const own = (opts.ca?.startsWith('islamic') && HIJRI_NEAREST[base]) || (NEAREST[base] && !hasDates(base) ? NEAREST[base] : base)
+  const own = (opts.ca?.startsWith('islamic') && HIJRI_NEAREST[base]) || (NEAREST[base] && !POLYFILLED.has(base) && !hasDates(base) ? NEAREST[base] : base)
   const tag = opts.region ? `${own.split('-')[0]}-${opts.region}` : own
   const keys = [opts.ca ? `ca-${opts.ca}` : '', namedNumbering(base) ? `nu-${namedNumbering(base)}` : ''].filter(Boolean)
   return keys.length ? `${tag}-u-${keys.join('-')}` : tag
