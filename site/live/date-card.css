@@ -121,6 +121,9 @@
   margin: 0;
   font-size: 0.9375rem;
   line-height: 1.65;
+  /* a word longer than the line breaks instead of running out of its card (a Malayalam meaning at the largest text on
+     320, QuranEnc's text as it is; visual-158) */
+  overflow-wrap: break-word;
 }
 
 /* ── From web/src/v2/home/home.css ── */
