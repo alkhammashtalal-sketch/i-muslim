@@ -48,6 +48,18 @@ export function check(): string[] {
         for (const q of range.getClientRects()) {
           if (q.width < 1) continue
           if (q.left < inL || q.right > inR) {
+            // Only where a letter runs out: a space at a line's end may hang past the edge, unseen (Japanese «　»
+            // after a note's mark, visual-158).
+            const t = n.textContent!
+            let ink = false
+            for (let i = 0; i < t.length && !ink; i++) {
+              if (/\s/.test(t[i])) continue
+              const c = document.createRange()
+              c.setStart(n, i)
+              c.setEnd(n, i + 1)
+              for (const g of c.getClientRects()) if (g.width >= 1 && (g.left < inL || g.right > inR)) ink = true
+            }
+            if (!ink) continue
             out.push(`wider-than-box ${Math.round(q.left)}..${Math.round(q.right)} in ${Math.round(inL)}..${Math.round(inR)} ${label(e)}`)
             break
           }

@@ -71,6 +71,11 @@ describe('the audit measures the layout the page settles on', () => {
       expect(s, spec).toMatch(/setViewportSize[\s\S]{0,120}await frames\(page\)/)
     }
   })
+  it('counts a line wider than its box only where a letter runs out, not a space hanging at its end (Japanese «　»)', () => {
+    const c = read('e2e/fit-check.ts')
+    expect(c).toContain('if (/\\s/.test(t[i])) continue')
+    expect(c).toContain('if (!ink) continue')
+  })
   it('reads Central Kurdish in its Arabic digits and Kurdish and Filipino by their tags (ckb, fil)', () => {
     const c = read('e2e/visual-audit-check.ts')
     expect(c).toContain("ku: 'arab'")
