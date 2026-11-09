@@ -13,6 +13,8 @@
 //   4. The floating bar's scroll bookkeeping (add152) lived in React state, a new state on every scroll event, so the
 //      whole app rendered on each one: on the SE 98% of the frames were late while scrolling al-Baqara (1.1.1: 2%).
 //      It is kept outside React now (bar-hide.ts barTracker): the app renders when the bar hides or comes back only.
+//   5. Android 10's WebView 74 has no Intl.DisplayNames: the ayah sheet said «ثبّت صوت ar من الإعدادات», a Latin code
+//      inside the Arabic line (CLAUDE.md §8). The interface's own language is now named by its own name there.
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { setReady } from '../../web/src/v2/cards/model'
@@ -93,5 +95,24 @@ describe('the floating bar renders the app only when it hides or comes back (dev
     const hook = readFileSync(new URL('../../web/src/v2/nav/useBarAutoHide.ts', import.meta.url), 'utf8')
     expect(hook).not.toMatch(/useReducer/)
     expect(hook).toMatch(/useState\(\(\) => barTracker\(setHidden\)\)/)
+  })
+})
+
+describe('the missing-voice line names the language without Intl.DisplayNames (device pass add158 §2.2)', () => {
+  it('with DisplayNames: as before', async () => {
+    const { langName } = await import('../../web/src/listen/Listen')
+    expect(langName('ar-SA', 'ar')).toBe(new Intl.DisplayNames(['ar'], { type: 'language' }).of('ar'))
+  })
+  it('without it (WebView 74): the interface language by its own name, never «ar»', async () => {
+    const { langName } = await import('../../web/src/listen/Listen')
+    const real = Intl.DisplayNames
+    ;(Intl as { DisplayNames?: unknown }).DisplayNames = undefined
+    try {
+      expect(langName('ar-SA', 'ar')).toBe('العربية')
+      expect(langName('ar', 'ar')).not.toMatch(/[a-z]/)
+      expect(langName('en-US', 'ar')).toBe('en-US')
+    } finally {
+      ;(Intl as { DisplayNames?: unknown }).DisplayNames = real
+    }
   })
 })
