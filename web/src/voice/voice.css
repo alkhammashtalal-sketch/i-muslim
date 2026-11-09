@@ -9,6 +9,7 @@
 .mic-btn {
   width: 46px;
   height: 46px;
+  padding: 0; /* the iPhone gives a button 1em each side: the icon drew at 14 px, and at 0 px at the largest text */
   border-radius: 23px;
   border: 2px solid var(--gold);
   background: var(--azure-fill);
@@ -112,6 +113,7 @@
 .voice-toggle {
   width: 44px;
   height: 44px;
+  padding: 0; /* as .mic-btn */
   margin-block-end: 1px;
   border-radius: 22px;
   border: 1.2px solid var(--gold-line);

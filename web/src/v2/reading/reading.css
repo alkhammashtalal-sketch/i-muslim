@@ -904,6 +904,7 @@
   flex: none;
   width: 44px;
   height: 44px;
+  padding: 0; /* the iPhone gives a button 1em each side: the star drew at 12 px, and at 0 px at the largest text */
   border: 0;
   background: transparent;
   color: var(--faint);

@@ -464,6 +464,12 @@ export function layoutDeck(sections: Section[], m: Measure): Page[] {
   return pages
 }
 
+/** Whether the sheet can show its set (device pass add158 §2.2): only once the set has come AND its faces are loaded,
+ *  since the sections are listed and chosen only then. Before that it says «تُصنع الكروت…»; on Android 10 the faces
+ *  take seconds, and the sheet said «اختر قسمًا واحدًا على الأقل.» over an empty list meanwhile, as if the person had to
+ *  do something. */
+export const setReady = <D>(deck: D | null, fontsFor: D | null): deck is D => deck !== null && fontsFor === deck
+
 /** The sections kept by default: in their order, those that fit, while the set stays within 20 cards. */
 export function defaultChoice(sections: Section[], m: Measure): string[] {
   let total = 2

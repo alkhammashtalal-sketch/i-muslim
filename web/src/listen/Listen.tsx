@@ -12,7 +12,7 @@ import { STRINGS, isLang, useI18n } from '../i18n'
 import { hasRecitation, parseAyahId, playableOffline, prime, stop as stopRecitation, useOnline, useRecitation } from '../quran/recitation'
 import { RECITATION } from '../quran/recitation-strings'
 import { RecitationCredit } from '../quran/Listen'
-import { contentDir } from '../v2/lang/served'
+import { contentDir, nativeName } from '../v2/lang/served'
 import { ensureVoices, releaseKey, reciteNow, recitedKey, speakNow, stopSpeaking, useSpeaking, voiceFor, voicesNow } from './engine'
 import { speakableText, type SpeakGuard, type SpeakRole } from './guard'
 import { nameInAyah } from './name-word'
@@ -149,11 +149,15 @@ function useHasVoice(tag: string): boolean | null {
   return has
 }
 
-function langName(tag: string, ui: string): string {
+/** The voice's language by its name in the interface language. Where Intl.DisplayNames is missing (Android 10's
+ *  WebView 74 never updated: Chrome 81 brought it) the line read «ثبّت صوت ar من الإعدادات»; the voice of the interface's
+ *  own language is then named by its own name («العربية»), the others by their code as before (device pass add158). */
+export function langName(tag: string, ui: string): string {
+  const code = tag.split('-')[0]
   try {
-    return new Intl.DisplayNames([ui], { type: 'language' }).of(tag.split('-')[0]) ?? tag
+    return new Intl.DisplayNames([ui], { type: 'language' }).of(code) ?? tag
   } catch {
-    return tag
+    return code === ui.split('-')[0] ? nativeName(code) : tag
   }
 }
 

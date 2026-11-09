@@ -45,3 +45,21 @@ export function barStep(s: BarState, e: BarEvent): BarState {
   const hidden = travel > BAR.travel ? true : travel < -BAR.travel ? false : s.hidden
   return { hidden, lastY: y, travel }
 }
+
+/** The state kept outside React (device pass add158 §2.2): every scroll event moves `lastY`, so a state in React
+ *  rendered the whole app on each one (the iPhone SE: 98% of the frames late while scrolling al-Baqara, 2% in 1.1.1).
+ *  `onHidden` is called only when the bar's hidden flag changes; the steps are `barStep`'s, unchanged. */
+export function barTracker(onHidden: (hidden: boolean) => void) {
+  let s: BarState = BAR_START
+  return {
+    step(e: BarEvent) {
+      const next = barStep(s, e)
+      const flip = next.hidden !== s.hidden
+      s = next
+      if (flip) onHidden(next.hidden)
+    },
+    get state() {
+      return s
+    },
+  }
+}
