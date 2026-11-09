@@ -303,5 +303,10 @@
   "kind": "digits latin-in-ps",
   "has": "نسخه ",
   "why": "As above, in Pashto (visual-158): a version number, an identifier."
+ },
+ {
+  "kind": "http 404: GET /api/mukhtasar/",
+  "has": "?lang=it",
+  "why": "By design: Italian's al-Mukhtasar is kept, not shown (add-on 0072-add158 §1.6; worker/src/mukhtasar.ts NOT_SHOWN answers 404), and the reader shows the ayah without it (visual-158)."
  }
 ]

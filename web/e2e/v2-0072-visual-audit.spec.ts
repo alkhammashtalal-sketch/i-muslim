@@ -178,19 +178,25 @@ for (const lang of LANGS) {
           const before = await page.evaluate(() => (window as unknown as { __va_snapshot: () => unknown }).__va_snapshot())
           // A field takes the focus and the keyboard; the option already chosen (aria-checked, -selected, -pressed or
           // -current) stays chosen: neither is a control without an effect.
-          const chosen = await target.evaluate(
-            (e) =>
-              ['aria-checked', 'aria-selected', 'aria-pressed'].some((a) => e.getAttribute(a) === 'true') ||
-              !!(e.getAttribute('aria-current') && e.getAttribute('aria-current') !== 'false') ||
-              !!e.querySelector('input:checked'),
-            undefined,
-            { timeout: 2000 },
-          )
-          const field = await target.evaluate((e) => e.matches('input:not([type=radio]):not([type=checkbox]):not([type=button]), textarea, select'), undefined, { timeout: 2000 })
+          // (a slow page on a loaded machine, the 286 ayat of al-Baqarah, took more than 2 s here and ended the whole
+          // language's run: 10 s, and a miss reads as neither, visual-158)
+          const chosen = await target
+            .evaluate(
+              (e) =>
+                ['aria-checked', 'aria-selected', 'aria-pressed'].some((a) => e.getAttribute(a) === 'true') ||
+                !!(e.getAttribute('aria-current') && e.getAttribute('aria-current') !== 'false') ||
+                !!e.querySelector('input:checked'),
+              undefined,
+              { timeout: 10000 },
+            )
+            .catch(() => false)
+          const field = await target
+            .evaluate((e) => e.matches('input:not([type=radio]):not([type=checkbox]):not([type=button]), textarea, select'), undefined, { timeout: 10000 })
+            .catch(() => false)
           const errs0 = failures.length
           const popup = page.waitForEvent('popup', { timeout: 900 }).then(() => true, () => false)
           const clicked = await target
-            .click({ timeout: 2500 })
+            .click({ timeout: 6000 })
             .then(() => '')
             .catch((e: Error) => (/intercepts pointer events/.test(e.message) ? 'covered: ' + (e.message.match(/<[^>]+>/)?.[0] ?? '') : 'not pressable: ' + e.message.split('\n')[0].slice(0, 100)))
           await page.waitForTimeout(600)
