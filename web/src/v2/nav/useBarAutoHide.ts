@@ -1,14 +1,16 @@
-import { useEffect, useReducer, type RefObject } from 'react'
-import { BAR, BAR_START, barStep } from './bar-hide'
+import { useEffect, useState, type RefObject } from 'react'
+import { BAR, barTracker } from './bar-hide'
 
 /** Whether the floating bar is hidden now (./bar-hide.ts): the page's own scrolling column (main#main.scroll, heard on
  *  the document, so a new page's column needs no new listener; a sheet's or a list's own scrolling is not the page's),
  *  a pause in it, a tap in the top strip or on the header away from its buttons, the focus moving into the bar.
  *  `pageKey` changes with the page: every page starts with the bar shown. `on` false (no bar on this page): nothing is
- *  listened to. */
+ *  listened to. The scrolling's bookkeeping stays out of React (bar-hide.ts barTracker): the app renders again only
+ *  when the bar hides or comes back, not on each scroll event. */
 export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolean, pageKey: string): boolean {
-  const [state, dispatch] = useReducer(barStep, BAR_START)
-  useEffect(() => dispatch({ kind: 'reset' }), [pageKey, on])
+  const [hidden, setHidden] = useState(false)
+  const [{ step: dispatch }] = useState(() => barTracker(setHidden))
+  useEffect(() => dispatch({ kind: 'reset' }), [pageKey, on, dispatch])
   useEffect(() => {
     if (!on) return
     let idle = 0
@@ -43,6 +45,6 @@ export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolea
       document.removeEventListener('pointerdown', onDown, { capture: true })
       nav?.removeEventListener('focusin', onFocus)
     }
-  }, [on, navRef])
-  return on && state.hidden
+  }, [on, navRef, dispatch])
+  return on && hidden
 }

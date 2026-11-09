@@ -10,9 +10,13 @@
 //      text size, and 0 px (gone) at the largest («اسأل» card and conversation: the microphone, «محادثة صوتية», send;
 //      the prayer times' bell and adhan; the reciters' star). Android's 6 px left room. They now set padding 0; the
 //      chips' icons keep their size beside a long label.
+//   4. The floating bar's scroll bookkeeping (add152) lived in React state, a new state on every scroll event, so the
+//      whole app rendered on each one: on the SE 98% of the frames were late while scrolling al-Baqara (1.1.1: 2%).
+//      It is kept outside React now (bar-hide.ts barTracker): the app renders when the bar hides or comes back only.
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { setReady } from '../../web/src/v2/cards/model'
+import { BAR_START, barStep, barTracker, type BarEvent } from '../../web/src/v2/nav/bar-hide'
 
 describe('the cards sheet shows its set only once its faces are loaded (device pass add158 §2.2)', () => {
   const deck = { title: 'البقرة: ١' }
@@ -63,5 +67,31 @@ describe('round icon buttons set their own padding, so the iPhone does not squee
   })
   it('«اسأل الآن» keeps its own 18 px sides: the .send rule of the first version is not touched (app.css loads last)', () => {
     expect(rule(css('styles/app.css'), '.send')).not.toMatch(/padding/)
+  })
+})
+
+describe('the floating bar renders the app only when it hides or comes back (device pass add158 §2.2)', () => {
+  const scroll = (y: number, max = 4000): BarEvent => ({ kind: 'scroll', y, max })
+  it('a long scroll down, then up: two changes, not one per scroll event', () => {
+    const calls: boolean[] = []
+    const t = barTracker((h) => calls.push(h))
+    for (let y = 0; y <= 2000; y += 4) t.step(scroll(y))
+    for (let y = 2000; y >= 1000; y -= 4) t.step(scroll(y))
+    expect(calls).toEqual([true, false])
+  })
+  it('the same steps as barStep, event for event', () => {
+    const t = barTracker(() => {})
+    let s = BAR_START
+    const evs: BarEvent[] = [scroll(0), scroll(50), scroll(300), { kind: 'idle' }, scroll(320), scroll(200), { kind: 'top-tap' }, scroll(900), { kind: 'reset' }, scroll(40)]
+    for (const e of evs) {
+      t.step(e)
+      s = barStep(s, e)
+      expect(t.state).toEqual(s)
+    }
+  })
+  it('the hook keeps it out of React state: no useReducer over barStep', () => {
+    const hook = readFileSync(new URL('../../web/src/v2/nav/useBarAutoHide.ts', import.meta.url), 'utf8')
+    expect(hook).not.toMatch(/useReducer/)
+    expect(hook).toMatch(/useState\(\(\) => barTracker\(setHidden\)\)/)
   })
 })
