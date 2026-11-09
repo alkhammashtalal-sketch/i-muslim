@@ -17,9 +17,16 @@ export const skeleton = (o: Intl.DateTimeFormatOptions) =>
 const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 type Part = { type: string; value: string }
 
-/** The parts of a date in a language from date-names.ts, or null when it has no such date (the engine writes it). */
-export function partsMaker(Real: typeof Intl.DateTimeFormat, lang: string, calendar: string, nu: string, options: Intl.DateTimeFormatOptions): ((at?: Date | number) => Part[]) | null {
-  const data: DateData | undefined = DATE_DATA[lang]
+/** The parts of a date in a language from date-names.ts, or null when it has no such date (the engine writes it).
+ *  `data`: another table of the same shape (the polyfill's Umm al-Qura dates, web/src/i18n/intl-hijri-cldr.ts). */
+export function partsMaker(
+  Real: typeof Intl.DateTimeFormat,
+  lang: string,
+  calendar: string,
+  nu: string,
+  options: Intl.DateTimeFormatOptions,
+  data: DateData | undefined = DATE_DATA[lang],
+): ((at?: Date | number) => Part[]) | null {
   const toks = data?.tpl[`${calendar}|${skeleton(options)}`]
   if (!data || !toks) return null
   const names = data.months[calendar]

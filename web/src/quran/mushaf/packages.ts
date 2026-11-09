@@ -473,6 +473,7 @@ export async function deletePrint(key: PrintKey, p: Packages = packages()): Prom
   if (getMushafPrefs().edition === key) setEdition('text')
 }
 
-/** A size in MB, one decimal, in the interface's digits. */
+/** A size in MB, one decimal, in the interface's digits (through Intl.NumberFormat, where the polyfill of
+ *  web/src/i18n/intl-polyfill.ts writes the languages the engine lacks; toLocaleString would bypass it). */
 export const mb = (bytes: number, lang: string) =>
-  `${(bytes / 1e6).toLocaleString(numberLocale(lang), { maximumFractionDigits: 1, minimumFractionDigits: 1 })} ${lang === 'ar' ? 'م.ب' : 'MB'}`
+  `${new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 1, minimumFractionDigits: 1 }).format(bytes / 1e6)} ${lang === 'ar' ? 'م.ب' : 'MB'}`
