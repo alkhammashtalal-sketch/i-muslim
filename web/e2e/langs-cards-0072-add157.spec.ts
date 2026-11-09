@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { check } from './fit-check'
+import { frames } from './helpers/frames'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fromData, PLACEHOLDER_MEANINGS } from './names-stub'
@@ -47,6 +48,7 @@ async function fit(page: Page, what: string, font: string, found: string[]) {
   for (const [w, h] of SIZES) {
     await page.setViewportSize({ width: w, height: h })
     await page.waitForTimeout(300)
+    await frames(page)
     for (const x of await page.evaluate(check)) found.push(`${what} ${w}×${h} ${font}: ${x}`)
   }
 }
@@ -66,10 +68,14 @@ for (const lang of LANGS)
       const box = card.locator('[data-part="khilaf"]')
       if (await box.count()) {
         await box.scrollIntoViewIfNeeded()
-        // our own words in the reader's language: no Arabic letter in the matter, the heading or the link
-        for (const sel of ['.nc-khilaf-topic', '.nc-khilaf-head'])
-          expect(await box.locator(sel).innerText(), `${lang} ${sel}`).not.toMatch(/[؀-ۿ]/)
-        expect(await box.locator('.nc-view a').first().innerText(), `${lang} link`).not.toMatch(/[؀-ۿ]/)
+        // our own words in the reader's language: no Arabic letter in the matter, the heading or the link (in a
+        // language not written in Arabic letters; Arabic, Urdu, Persian, Pashto and Kurdish are, and only fit there:
+        // every language since visual-158, add-on 0072-add158 §2.2)
+        if (!['ar', 'ur', 'fa', 'ps', 'ku'].includes(lang)) {
+          for (const sel of ['.nc-khilaf-topic', '.nc-khilaf-head'])
+            expect(await box.locator(sel).innerText(), `${lang} ${sel}`).not.toMatch(/[؀-ۿ]/)
+          expect(await box.locator('.nc-view a').first().innerText(), `${lang} link`).not.toMatch(/[؀-ۿ]/)
+        }
       } else found.push('name card: no «more than one view» box on الشافي (the enriched batch missing)')
       await fit(page, 'name card', font, found)
       // the star card: Sirius, from the wide sky

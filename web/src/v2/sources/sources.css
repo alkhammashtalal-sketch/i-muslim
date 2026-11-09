@@ -156,8 +156,16 @@
   line-height: 1.7;
   color: var(--muted);
 }
+/* the text beside the icon takes the rest of the row, never more (a long word cannot widen the card) */
+.sr-follow > div {
+  flex: 1;
+  min-width: 0;
+}
+/* «آخر فحص: …» stays one piece where the line holds it, as it was, and wraps inside itself where it does not: a whole
+   line wider than a 320 screen pushed the page sideways in Swahili («Ukaguzi wa mwisho: 1 Novemba 2026.», visual-158) */
 .sr-checked {
-  white-space: nowrap;
+  display: inline-block;
+  max-width: 100%;
 }
 
 /* ---------- «وجدت خطأ؟» ---------- */

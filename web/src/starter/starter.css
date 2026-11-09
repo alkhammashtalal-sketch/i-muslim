@@ -117,6 +117,8 @@
   font-size: 0.90625rem;
   line-height: 1.75;
   color: var(--muted);
+  /* a word longer than the line breaks instead of running out of its card (visual-158) */
+  overflow-wrap: break-word;
 }
 .ss-list {
   list-style: none;

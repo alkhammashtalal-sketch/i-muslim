@@ -388,6 +388,9 @@ a {
   margin: 0;
   font-size: 0.9375rem;
   line-height: 1.65;
+  /* a word longer than the line breaks instead of running out of its card (a Malayalam meaning at the largest text on
+     320, QuranEnc's text as it is; visual-158) */
+  overflow-wrap: break-word;
 }
 .explanation {
   margin: 0;
@@ -1036,4 +1039,11 @@ dialog.sheet::backdrop {
   flex-direction: column;
   align-items: flex-start;
   gap: 4px;
+}
+
+/* Japanese: Chrome 123 and newer (Android's web view with it) trim the space of full-width punctuation by default, and
+   a line ending in «。」» or «』» then ran 5–12 px past its box (meanings, their notes, the sources' lines; visual-158).
+   Without the trim, as Safari and older web views write it. */
+:lang(ja) {
+  text-spacing-trim: space-all;
 }
