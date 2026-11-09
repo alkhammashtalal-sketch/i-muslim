@@ -99,6 +99,6 @@ describe('the dates the web view lacks', () => {
     expect(boot).toMatch(/if \(isAndroid\(\)\) \{\s*installAndroidHijri\(\)\s*installAndroidDates\(\)\s*\}/)
     const gen = fs.readFileSync(path.join(ROOT, 'web/scripts/android-date-names.mjs'), 'utf8')
     for (const o of SKELETONS) expect(gen, skeleton(o)).toContain(JSON.stringify(o).replace(/"(\w+)":/g, '$1: ').replace(/"/g, "'").replace(/,/g, ', ').replace(/^\{/, '{ ').replace(/\}$/, ' }'))
-    expect(Object.keys(DATE_DATA).sort()).toEqual(['bn', 'es', 'fr', 'hi', 'id', 'ms', 'tr', 'ur'])
+    expect(Object.keys(DATE_DATA).sort()).toEqual(['bn', 'es', 'fr', 'hi', 'id', 'ml', 'ms', 'ta', 'tr', 'ur', 'uz'])
   })
 })

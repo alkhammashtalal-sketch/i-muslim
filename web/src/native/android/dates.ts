@@ -34,6 +34,8 @@ export function partsMaker(
   const digits = [1, 2].map((w) => new Intl.NumberFormat(`en-u-nu-${nu}`, { useGrouping: false, minimumIntegerDigits: w }))
   const n = (v: number, w: number) => digits[Math.min(w, 2) - 1].format(v)
   const h24 = toks[0] === 'H'
+  // a weekday within a date, where CLDR names it otherwise than alone (date-names.ts weekdayInDate)
+  const inDate = toks.filter((t) => t[0] !== "'" && t !== 'H').length > 1 ? data.weekdayInDate?.[calendar] : undefined
   return (at?: Date | number) => {
     const p = numbers.formatToParts(at ?? Date.now())
     const v = (t: string) => p.find((x) => x.type === t)?.value ?? ''
@@ -52,7 +54,7 @@ export function partsMaker(
       else if (t === 'Ml') out.push({ type: 'month', value: names.long[month - 1] })
       else if (t === 'Ms') out.push({ type: 'month', value: names.short[month - 1] })
       else if (t === 'Mn') out.push({ type: 'month', value: n(month, 1) })
-      else if (t[0] === 'W') out.push({ type: 'weekday', value: data.weekday[calendar][t === 'Ws' ? 'short' : t === 'Wn' ? 'narrow' : 'long'][wd] })
+      else if (t[0] === 'W') out.push({ type: 'weekday', value: (inDate ?? data.weekday[calendar])[t === 'Ws' ? 'short' : t === 'Wn' ? 'narrow' : 'long'][wd] })
       else if (t[0] === 'h') out.push({ type: 'hour', value: n(h24 ? hour : hour % 12 || 12, Number(t[1])) })
       else if (t[0] === 'm') out.push({ type: 'minute', value: n(minute, Number(t[1])) })
       else if (t === 'a') out.push({ type: 'dayPeriod', value: data.period[hour < 12 ? 0 : 1] })

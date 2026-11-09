@@ -35,7 +35,7 @@ describe('the rule of reply 0067: the iPhone app as it is', () => {
     // Every Android module of web/src is in its own folder, and imported only behind the switch or by Android files
     // (webview74-polyfills.js by none: the Android build's polyfills chunk carries it, add-on 0072-add122 §5).
     const dir = path.join(WEB, 'src/native/android')
-    expect(fs.readdirSync(dir).sort()).toEqual(['Mawaqif.tsx', 'VoiceMissing.tsx', 'alert-channels.ts', 'android.css', 'back.ts', 'bars.ts', 'calendar.ts', 'date-names.ts', 'dates.ts', 'hijri-names.ts', 'hijri.ts', 'maps.ts', 'media.ts', 'shortcuts.ts', 'speech.ts', 'strings.ts', 'voice-missing.ts', 'webview74-polyfills.js'].sort())
+    expect(fs.readdirSync(dir).sort()).toEqual(['Mawaqif.tsx', 'VoiceMissing.tsx', 'alert-channels.ts', 'android.css', 'back.ts', 'bars.ts', 'calendar.ts', 'date-names.ts', 'dates.ts', 'hijri-names-later.ts', 'hijri-names.ts', 'hijri.ts', 'maps.ts', 'media.ts', 'shortcuts.ts', 'speech.ts', 'strings.ts', 'voice-missing.ts', 'webview74-polyfills.js'].sort())
     expect(fs.existsSync(path.join(WEB, 'src/native/android-bars.ts'))).toBe(false)
   })
 })
@@ -355,6 +355,9 @@ describe('5. the recitation on the lock screen', () => {
 
 describe('Umm al-Qura dates in the Android app: CLDR’s names where Android’s web view writes Gregorian ones', () => {
   const LANGS9 = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+  // The later built languages (add-on 0072-add158 §3, build-12), by the locale's first subtag, with the tag the app asks
+  // for; Central Kurdish (Iraqi Arabic's names) and Pashto (Dari's) are checked in android-hijri-later-0072-add158.test.ts.
+  const LATER = [['fa', 'fa'], ['ru', 'ru'], ['sw', 'sw'], ['ha', 'ha'], ['de', 'de'], ['ps', 'ps'], ['uz', 'uz-Cyrl'], ['bs', 'bs'], ['so', 'so'], ['am', 'am'], ['yo', 'yo'], ['fil', 'fil'], ['ta', 'ta'], ['ml', 'ml'], ['ckb', 'ckb'], ['th', 'th'], ['vi', 'vi'], ['pt', 'pt'], ['it', 'it'], ['az', 'az']]
   const Node = Intl.DateTimeFormat
   /** Android's web view as seen on WebView 113 and 145: the calendar's numbers, the Gregorian month name and «BC». */
   const Broken = function (locales?: string | string[], options?: Intl.DateTimeFormatOptions) {
@@ -380,12 +383,12 @@ describe('Umm al-Qura dates in the Android app: CLDR’s names where Android’s
     vi.doUnmock('../../web/src/native/platform')
   })
 
-  it('finds the nine languages the web view gets wrong, and writes each date as CLDR does, in every month', async () => {
+  it('finds the languages the web view gets wrong, and writes each date as CLDR does, in every month', async () => {
     vi.resetModules()
     vi.doMock('../../web/src/native/platform', () => ({ isAndroid: () => true, isNative: () => true, platform: () => 'android' }))
     const { installAndroidHijri, wrongLanguages } = await import('../../web/src/native/android/hijri')
     expect(wrongLanguages(Node)).toEqual([])
-    expect(wrongLanguages(Broken)).toEqual(LANGS9)
+    expect(wrongLanguages(Broken)).toEqual([...LANGS9, ...LATER.map(([k]) => k)])
     const want = new Map<string, string>()
     const OPTS: Intl.DateTimeFormatOptions[] = [
       { day: 'numeric', month: 'long', year: 'numeric' },
@@ -394,14 +397,17 @@ describe('Umm al-Qura dates in the Android app: CLDR’s names where Android’s
       { day: 'numeric', month: 'long' },
     ]
     const dates = Array.from({ length: 13 }, (_, i) => new Date(Date.UTC(2026, 0, 10 + i * 29, 12)))
-    for (const l of [...LANGS9, 'ar'])
+    const tags = [...LANGS9, 'ar', ...LATER.filter(([k]) => k !== 'ckb' && k !== 'ps').map(([, t]) => t)]
+    for (const l of tags)
       for (const o of OPTS) for (const d of dates) want.set(`${l}|${JSON.stringify(o)}|${d.toISOString()}`, new Node(`${l}-u-ca-islamic-umalqura`, { ...o, timeZone: 'Asia/Riyadh' }).format(d))
     Intl.DateTimeFormat = Broken
     expect(new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 9, 15, 12)))).toBe('May 4, 1448 BC')
     installAndroidHijri()
     for (const [k, v] of want) {
       const [l, o, d] = k.split('|')
-      expect(new Intl.DateTimeFormat(`${l}-u-ca-islamic-umalqura`, { ...JSON.parse(o), timeZone: 'Asia/Riyadh' }).format(new Date(d)), k).toBe(v)
+      // the spaces ICU varies between format and formatToParts (U+202F before Russian «г.») read as one
+      const sp = (x: string) => x.replace(/[\u202f\u00a0]/g, ' ')
+      expect(sp(new Intl.DateTimeFormat(`${l}-u-ca-islamic-umalqura`, { ...JSON.parse(o), timeZone: 'Asia/Riyadh' }).format(new Date(d))), k).toBe(sp(v))
     }
     // The app's own writers, as the widgets and the screens call them.
     const { hijriDisc } = await import('../../web/src/v2/home/hijri-disc')
@@ -413,6 +419,9 @@ describe('Umm al-Qura dates in the Android app: CLDR’s names where Android’s
   it('the table is CLDR’s (made by web/scripts/android-hijri-names.mjs) and the patch is installed first, in the Android app only', async () => {
     const { HIJRI_NAMES } = await import('../../web/src/native/android/hijri-names')
     expect(Object.keys(HIJRI_NAMES)).toEqual(LANGS9)
+    const { HIJRI_NAMES_LATER } = await import('../../web/src/native/android/hijri-names-later')
+    expect(Object.keys(HIJRI_NAMES_LATER)).toEqual(['fa', 'ru', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'fil', 'ta', 'ml', 'ckb', 'th', 'vi', 'pt', 'it', 'az'])
+    for (const l of Object.keys(HIJRI_NAMES_LATER)) expect(HIJRI_NAMES_LATER[l].long).toHaveLength(12)
     expect(HIJRI_NAMES.en.long[4]).toBe('Jumada I')
     expect(HIJRI_NAMES.en.era).toBe('AH')
     for (const l of LANGS9) expect(HIJRI_NAMES[l].long).toHaveLength(12)

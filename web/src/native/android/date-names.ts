@@ -9,6 +9,8 @@ export type DateData = {
   period: [string, string]
   era: Record<string, string>
   tpl: Record<string, string[]>
+  /** a weekday's names within a date, where CLDR writes them otherwise than alone (Malayalam) */
+  weekdayInDate?: Record<string, { long: string[]; short: string[]; narrow: string[] }>
 }
 export const DATE_DATA: Record<string, DateData> = {
  "ur": {
@@ -2240,6 +2242,904 @@ export const DATE_DATA: Record<string, DateData> = {
     "Ml",
     "' ",
     "y"
+   ]
+  }
+ },
+ "ta": {
+  "months": {
+   "gregory": {
+    "long": [
+     "ஜனவரி",
+     "பிப்ரவரி",
+     "மார்ச்",
+     "ஏப்ரல்",
+     "மே",
+     "ஜூன்",
+     "ஜூலை",
+     "ஆகஸ்ட்",
+     "செப்டம்பர்",
+     "அக்டோபர்",
+     "நவம்பர்",
+     "டிசம்பர்"
+    ],
+    "short": [
+     "ஜன.",
+     "பிப்.",
+     "மார்.",
+     "ஏப்.",
+     "மே",
+     "ஜூன்",
+     "ஜூலை",
+     "ஆக.",
+     "செப்.",
+     "அக்.",
+     "நவ.",
+     "டிச."
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "முஹர்ரம்",
+     "சஃபர்",
+     "ரபி 1",
+     "ரபி 2",
+     "ஜுமதா 1",
+     "ஜுமதா 2",
+     "ரஜப்",
+     "ஷஃபான்",
+     "ரமலான்",
+     "ஷவ்வால்",
+     "துல் கஃதா",
+     "துல் ஹிஜ்ஜா"
+    ],
+    "short": [
+     "முஹ.",
+     "சஃப.",
+     "ரபி 1",
+     "ரபி 2",
+     "ஜும. 1",
+     "ஜும. 2",
+     "ரஜ.",
+     "ஷஃ.",
+     "ரம.",
+     "ஷவ்.",
+     "துல் கஃ.",
+     "துல் ஹிஜ்."
+    ]
+   }
+  },
+  "weekday": {
+   "gregory": {
+    "long": [
+     "ஞாயிறு",
+     "திங்கள்",
+     "செவ்வாய்",
+     "புதன்",
+     "வியாழன்",
+     "வெள்ளி",
+     "சனி"
+    ],
+    "short": [
+     "ஞாயி.",
+     "திங்.",
+     "செவ்.",
+     "புத.",
+     "வியா.",
+     "வெள்.",
+     "சனி"
+    ],
+    "narrow": [
+     "ஞா",
+     "தி",
+     "செ",
+     "பு",
+     "வி",
+     "வெ",
+     "ச"
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "ஞாயிறு",
+     "திங்கள்",
+     "செவ்வாய்",
+     "புதன்",
+     "வியாழன்",
+     "வெள்ளி",
+     "சனி"
+    ],
+    "short": [
+     "ஞாயி.",
+     "திங்.",
+     "செவ்.",
+     "புத.",
+     "வியா.",
+     "வெள்.",
+     "சனி"
+    ],
+    "narrow": [
+     "ஞா",
+     "தி",
+     "செ",
+     "பு",
+     "வி",
+     "வெ",
+     "ச"
+    ]
+   }
+  },
+  "period": [
+   "AM",
+   "PM"
+  ],
+  "era": {
+   "gregory": "கி.பி.",
+   "islamic-umalqura": "AH"
+  },
+  "tpl": {
+   "gregory|weekday:long": [
+    "Wl"
+   ],
+   "gregory|weekday:short": [
+    "Ws"
+   ],
+   "gregory|weekday:narrow": [
+    "Wn"
+   ],
+   "gregory|year:numeric,month:long,day:numeric": [
+    "d1",
+    "' ",
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "gregory|year:numeric,month:short,day:numeric": [
+    "d1",
+    "' ",
+    "Ms",
+    "', ",
+    "y"
+   ],
+   "gregory|month:long,day:numeric": [
+    "d1",
+    "' ",
+    "Ml"
+   ],
+   "gregory|month:short,day:numeric": [
+    "Ms",
+    "' ",
+    "d1"
+   ],
+   "gregory|year:numeric,month:long": [
+    "Ml",
+    "' ",
+    "y"
+   ],
+   "gregory|weekday:long,month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d1",
+    "', ",
+    "Wl"
+   ],
+   "gregory|weekday:long,year:numeric,month:long,day:numeric": [
+    "Wl",
+    "', ",
+    "d1",
+    "' ",
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "gregory|hour:numeric,minute:2-digit": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "a"
+   ],
+   "gregory|dateStyle:long": [
+    "d1",
+    "' ",
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "islamic-umalqura|weekday:long": [
+    "Wl"
+   ],
+   "islamic-umalqura|weekday:short": [
+    "Ws"
+   ],
+   "islamic-umalqura|weekday:narrow": [
+    "Wn"
+   ],
+   "islamic-umalqura|year:numeric,month:long,day:numeric": [
+    "d2",
+    "' ",
+    "Ml",
+    "', ",
+    "y",
+    "' ",
+    "G"
+   ],
+   "islamic-umalqura|year:numeric,month:short,day:numeric": [
+    "d2",
+    "' ",
+    "Ms",
+    "', ",
+    "y",
+    "' ",
+    "G"
+   ],
+   "islamic-umalqura|month:long,day:numeric": [
+    "d2",
+    "' ",
+    "Ml"
+   ],
+   "islamic-umalqura|month:short,day:numeric": [
+    "d2",
+    "' ",
+    "Ms"
+   ],
+   "islamic-umalqura|year:numeric,month:long": [
+    "Ml",
+    "' ",
+    "y",
+    "' ",
+    "G"
+   ],
+   "islamic-umalqura|weekday:long,month:long,day:numeric": [
+    "Wl",
+    "', ",
+    "d2",
+    "' ",
+    "Ml"
+   ],
+   "islamic-umalqura|weekday:long,year:numeric,month:long,day:numeric": [
+    "Wl",
+    "', ",
+    "d2",
+    "' ",
+    "Ml",
+    "', ",
+    "y",
+    "' ",
+    "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "a"
+   ],
+   "islamic-umalqura|dateStyle:long": [
+    "d2",
+    "' ",
+    "Ml",
+    "', ",
+    "y",
+    "' ",
+    "G"
+   ]
+  }
+ },
+ "ml": {
+  "months": {
+   "gregory": {
+    "long": [
+     "ജനുവരി",
+     "ഫെബ്രുവരി",
+     "മാർച്ച്",
+     "ഏപ്രിൽ",
+     "മേയ്",
+     "ജൂൺ",
+     "ജൂലൈ",
+     "ഓഗസ്റ്റ്",
+     "സെപ്റ്റംബർ",
+     "ഒക്‌ടോബർ",
+     "നവംബർ",
+     "ഡിസംബർ"
+    ],
+    "short": [
+     "ജനു",
+     "ഫെബ്രു",
+     "മാർ",
+     "ഏപ്രി",
+     "മേയ്",
+     "ജൂൺ",
+     "ജൂലൈ",
+     "ഓഗ",
+     "സെപ്റ്റം",
+     "ഒക്ടോ",
+     "നവം",
+     "ഡിസം"
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "മുഹറം",
+     "സഫർ",
+     "റബീഹുൽ അവ്വൽ",
+     "റബീഹുൽ ആഖിർ",
+     "ജമാദുൽ അവ്വൽ",
+     "ജമാദുൽ ആഖിർ",
+     "റജബ്",
+     "ശഹബാൻ",
+     "റമളാൻ",
+     "ശവ്വാൽ",
+     "ദുൽ ഖഹദ്",
+     "ദുൽ ഹിജ്ജ"
+    ],
+    "short": [
+     "മുഹ.",
+     "സഫ.",
+     "റബീഹുൽ അവ്വ.",
+     "റബീഹുൽ ആഖി.",
+     "ജമാദുൽ അവ്വ.",
+     "ജമാദുൽ ആഖി.",
+     "റജ.",
+     "ശഹബാ.",
+     "റമദാ.",
+     "ശവ്വാ.",
+     "ദുൽ ഖഹ.",
+     "ദുൽ ഹി."
+    ]
+   }
+  },
+  "weekday": {
+   "gregory": {
+    "long": [
+     "ഞായറാഴ്‌ച",
+     "തിങ്കളാഴ്‌ച",
+     "ചൊവ്വാഴ്‌ച",
+     "ബുധനാഴ്‌ച",
+     "വ്യാഴാഴ്‌ച",
+     "വെള്ളിയാഴ്‌ച",
+     "ശനിയാഴ്‌ച"
+    ],
+    "short": [
+     "ഞായർ",
+     "തിങ്കൾ",
+     "ചൊവ്വ",
+     "ബുധൻ",
+     "വ്യാഴം",
+     "വെള്ളി",
+     "ശനി"
+    ],
+    "narrow": [
+     "ഞാ",
+     "തി",
+     "ചൊ",
+     "ബു",
+     "വ്യാ",
+     "വെ",
+     "ശ"
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "ഞായറാഴ്‌ച",
+     "തിങ്കളാഴ്‌ച",
+     "ചൊവ്വാഴ്‌ച",
+     "ബുധനാഴ്‌ച",
+     "വ്യാഴാഴ്‌ച",
+     "വെള്ളിയാഴ്‌ച",
+     "ശനിയാഴ്‌ച"
+    ],
+    "short": [
+     "ഞായർ",
+     "തിങ്കൾ",
+     "ചൊവ്വ",
+     "ബുധൻ",
+     "വ്യാഴം",
+     "വെള്ളി",
+     "ശനി"
+    ],
+    "narrow": [
+     "ഞാ",
+     "തി",
+     "ചൊ",
+     "ബു",
+     "വ്യാ",
+     "വെ",
+     "ശ"
+    ]
+   }
+  },
+  "period": [
+   "AM",
+   "PM"
+  ],
+  "era": {
+   "gregory": "എഡി",
+   "islamic-umalqura": "ഹിജറ"
+  },
+  "tpl": {
+   "gregory|weekday:long": [
+    "Wl"
+   ],
+   "gregory|weekday:short": [
+    "Ws"
+   ],
+   "gregory|weekday:narrow": [
+    "Wn"
+   ],
+   "gregory|year:numeric,month:long,day:numeric": [
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d1"
+   ],
+   "gregory|year:numeric,month:short,day:numeric": [
+    "y",
+    "' ",
+    "Ms",
+    "' ",
+    "d1"
+   ],
+   "gregory|month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d1"
+   ],
+   "gregory|month:short,day:numeric": [
+    "Ms",
+    "' ",
+    "d1"
+   ],
+   "gregory|year:numeric,month:long": [
+    "y",
+    "' ",
+    "Ml"
+   ],
+   "gregory|weekday:long,month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d1",
+    "', ",
+    "Wl"
+   ],
+   "gregory|weekday:long,year:numeric,month:long,day:numeric": [
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d1",
+    "', ",
+    "Wl"
+   ],
+   "gregory|hour:numeric,minute:2-digit": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "a"
+   ],
+   "gregory|dateStyle:long": [
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d1"
+   ],
+   "islamic-umalqura|weekday:long": [
+    "Wl"
+   ],
+   "islamic-umalqura|weekday:short": [
+    "Ws"
+   ],
+   "islamic-umalqura|weekday:narrow": [
+    "Wn"
+   ],
+   "islamic-umalqura|year:numeric,month:long,day:numeric": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|year:numeric,month:short,day:numeric": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ms",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|month:short,day:numeric": [
+    "Ms",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|year:numeric,month:long": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml"
+   ],
+   "islamic-umalqura|weekday:long,month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d2",
+    "', ",
+    "Wl"
+   ],
+   "islamic-umalqura|weekday:long,year:numeric,month:long,day:numeric": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d2",
+    "', ",
+    "Wl"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "a"
+   ],
+   "islamic-umalqura|dateStyle:long": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d2"
+   ]
+  },
+  "weekdayInDate": {
+   "gregory": {
+    "long": [
+     "ഞായറാഴ്‌ച",
+     "തിങ്കളാഴ്‌ച",
+     "ചൊവ്വാഴ്ച",
+     "ബുധനാഴ്‌ച",
+     "വ്യാഴാഴ്‌ച",
+     "വെള്ളിയാഴ്‌ച",
+     "ശനിയാഴ്‌ച"
+    ],
+    "short": [
+     "ഞായർ",
+     "തിങ്കൾ",
+     "ചൊവ്വ",
+     "ബുധൻ",
+     "വ്യാഴം",
+     "വെള്ളി",
+     "ശനി"
+    ],
+    "narrow": [
+     "ഞ",
+     "തി",
+     "ചൊ",
+     "ബു",
+     "വ്യാ",
+     "വെ",
+     "ശ"
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "ഞായറാഴ്‌ച",
+     "തിങ്കളാഴ്‌ച",
+     "ചൊവ്വാഴ്ച",
+     "ബുധനാഴ്‌ച",
+     "വ്യാഴാഴ്‌ച",
+     "വെള്ളിയാഴ്‌ച",
+     "ശനിയാഴ്‌ച"
+    ],
+    "short": [
+     "ഞായർ",
+     "തിങ്കൾ",
+     "ചൊവ്വ",
+     "ബുധൻ",
+     "വ്യാഴം",
+     "വെള്ളി",
+     "ശനി"
+    ],
+    "narrow": [
+     "ഞ",
+     "തി",
+     "ചൊ",
+     "ബു",
+     "വ്യാ",
+     "വെ",
+     "ശ"
+    ]
+   }
+  }
+ },
+ "uz": {
+  "months": {
+   "gregory": {
+    "long": [
+     "январ",
+     "феврал",
+     "март",
+     "апрел",
+     "май",
+     "июн",
+     "июл",
+     "август",
+     "сентябр",
+     "октябр",
+     "ноябр",
+     "декабр"
+    ],
+    "short": [
+     "янв",
+     "фев",
+     "мар",
+     "апр",
+     "май",
+     "июн",
+     "июл",
+     "авг",
+     "сен",
+     "окт",
+     "ноя",
+     "дек"
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "Muharram",
+     "Safar",
+     "Rabiʻ I",
+     "Rabiʻ II",
+     "Jumada I",
+     "Jumada II",
+     "Rajab",
+     "Shaʻban",
+     "Ramadan",
+     "Shawwal",
+     "Dhuʻl-Qiʻdah",
+     "Dhuʻl-Hijjah"
+    ],
+    "short": [
+     "Muh.",
+     "Saf.",
+     "Rab. I",
+     "Rab. II",
+     "Jum. I",
+     "Jum. II",
+     "Raj.",
+     "Sha.",
+     "Ram.",
+     "Shaw.",
+     "Dhuʻl-Q.",
+     "Dhuʻl-H."
+    ]
+   }
+  },
+  "weekday": {
+   "gregory": {
+    "long": [
+     "якшанба",
+     "душанба",
+     "сешанба",
+     "чоршанба",
+     "пайшанба",
+     "жума",
+     "шанба"
+    ],
+    "short": [
+     "якш",
+     "душ",
+     "сеш",
+     "чор",
+     "пай",
+     "жум",
+     "шан"
+    ],
+    "narrow": [
+     "Я",
+     "Д",
+     "С",
+     "Ч",
+     "П",
+     "Ж",
+     "Ш"
+    ]
+   },
+   "islamic-umalqura": {
+    "long": [
+     "якшанба",
+     "душанба",
+     "сешанба",
+     "чоршанба",
+     "пайшанба",
+     "жума",
+     "шанба"
+    ],
+    "short": [
+     "якш",
+     "душ",
+     "сеш",
+     "чор",
+     "пай",
+     "жум",
+     "шан"
+    ],
+    "narrow": [
+     "Я",
+     "Д",
+     "С",
+     "Ч",
+     "П",
+     "Ж",
+     "Ш"
+    ]
+   }
+  },
+  "period": [
+   "",
+   ""
+  ],
+  "era": {
+   "gregory": "милодий",
+   "islamic-umalqura": "AH"
+  },
+  "tpl": {
+   "gregory|weekday:long": [
+    "Wl"
+   ],
+   "gregory|weekday:short": [
+    "Ws"
+   ],
+   "gregory|weekday:narrow": [
+    "Wn"
+   ],
+   "gregory|year:numeric,month:long,day:numeric": [
+    "d1",
+    "' ",
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "gregory|year:numeric,month:short,day:numeric": [
+    "d1",
+    "' ",
+    "Ms",
+    "', ",
+    "y"
+   ],
+   "gregory|month:long,day:numeric": [
+    "d1",
+    "' ",
+    "Ml"
+   ],
+   "gregory|month:short,day:numeric": [
+    "d1",
+    "' ",
+    "Ms"
+   ],
+   "gregory|year:numeric,month:long": [
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "gregory|weekday:long,month:long,day:numeric": [
+    "Wl",
+    "', ",
+    "d1",
+    "' ",
+    "Ml"
+   ],
+   "gregory|weekday:long,year:numeric,month:long,day:numeric": [
+    "Wl",
+    "', ",
+    "d1",
+    "' ",
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "gregory|hour:numeric,minute:2-digit": [
+    "H",
+    "h1",
+    "':",
+    "m2"
+   ],
+   "gregory|dateStyle:long": [
+    "d1",
+    "' ",
+    "Ml",
+    "', ",
+    "y"
+   ],
+   "islamic-umalqura|weekday:long": [
+    "Wl"
+   ],
+   "islamic-umalqura|weekday:short": [
+    "Ws"
+   ],
+   "islamic-umalqura|weekday:narrow": [
+    "Wn"
+   ],
+   "islamic-umalqura|year:numeric,month:long,day:numeric": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|year:numeric,month:short,day:numeric": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ms",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|month:short,day:numeric": [
+    "Ms",
+    "' ",
+    "d2"
+   ],
+   "islamic-umalqura|year:numeric,month:long": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml"
+   ],
+   "islamic-umalqura|weekday:long,month:long,day:numeric": [
+    "Ml",
+    "' ",
+    "d2",
+    "', ",
+    "Wl"
+   ],
+   "islamic-umalqura|weekday:long,year:numeric,month:long,day:numeric": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d2",
+    "', ",
+    "Wl"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit": [
+    "H",
+    "h1",
+    "':",
+    "m2"
+   ],
+   "islamic-umalqura|dateStyle:long": [
+    "G",
+    "' ",
+    "y",
+    "' ",
+    "Ml",
+    "' ",
+    "d2"
    ]
   }
  }

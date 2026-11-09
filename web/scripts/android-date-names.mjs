@@ -18,8 +18,12 @@ const arg = (k) => {
   return i > 1 ? process.argv[i + 1] : undefined
 }
 const OUT = arg('out')
-const LANGS = arg('langs')?.split(',') ?? ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+// And three later languages Android 10's web view has no dates for either, which no nearby locale or polyfill writes
+// (add-on 0072-add158 §3, build-12: its root locale's «M11» for November in Tamil, Malayalam and Uzbek), keyed as
+// dates.ts reads a locale (its first subtag), from CLDR for the app's tag (TAGS: the app's Uzbek is Cyrillic).
+const LANGS = arg('langs')?.split(',') ?? ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'ta', 'ml', 'uz']
 const NU = { ur: 'arabext', bn: 'beng' }
+const TAGS = { uz: 'uz-Cyrl' }
 const CALS = arg('cals')?.split(',') ?? ['gregory', 'islamic-umalqura']
 // Every option set the app formats a date or a time with (gregorianText, hijriWritten, hijriText, hijriDisc, timeOf,
 // the day card and its corners, the calendar, the hifz plan, the review date, the verify page).
@@ -39,7 +43,7 @@ export const SKELETONS = [
 ]
 const KEYS = ['weekday', 'era', 'year', 'month', 'day', 'hour', 'minute', 'second', 'dateStyle', 'timeStyle']
 const skeleton = (o) => KEYS.filter((k) => o[k] !== undefined).map((k) => `${k}:${o[k]}`).join(',')
-const tag = (l, ca) => `${l}-u-ca-${ca}${NU[l] ? `-nu-${NU[l]}` : ''}`
+const tag = (l, ca) => `${TAGS[l] ?? l}-u-ca-${ca}${NU[l] ? `-nu-${NU[l]}` : ''}`
 // A Friday, 6 November 2026 (26 Jumada I 1448), 05:04 UTC: a one-digit day and hour show whether each number is padded.
 const at = new Date(Date.UTC(2026, 10, 6, 5, 4))
 const fmt = (l, ca, o) => new Intl.DateTimeFormat(tag(l, ca), { ...o, timeZone: 'UTC' })
@@ -66,6 +70,9 @@ for (const l of LANGS) {
   // Sunday first (1 November 2026 is a Sunday), in each calendar: CLDR names the days apart for Umm al-Qura in some
   // languages (Indonesian «Ahad» where the Gregorian has «Minggu»).
   const weekday = Object.fromEntries(CALS.map((ca) => [ca, Object.fromEntries(['long', 'short', 'narrow'].map((s) => [s, Array.from({ length: 7 }, (_, i) => fmt(l, ca, { weekday: s }).format(new Date(Date.UTC(2026, 10, 1 + i, 12))))]))]))
+  // Inside a date CLDR may write a weekday otherwise than alone (Malayalam's Tuesday: «ചൊവ്വാഴ്‌ച» alone, «ചൊവ്വാഴ്ച» in
+  // «ജൂൺ 22, ചൊവ്വാഴ്ച»): those names too, only where they differ (dates.ts reads them for a weekday within a date).
+  const weekdayInDate = Object.fromEntries(CALS.map((ca) => [ca, Object.fromEntries(['long', 'short', 'narrow'].map((s) => [s, Array.from({ length: 7 }, (_, i) => part(fmt(l, ca, { weekday: s, day: 'numeric', month: 'long' }), new Date(Date.UTC(2026, 10, 1 + i, 12)), 'weekday'))]))]))
   const period = [part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit' }), new Date(Date.UTC(2026, 10, 6, 6)), 'dayPeriod'), part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit' }), new Date(Date.UTC(2026, 10, 6, 18)), 'dayPeriod')]
   const era = Object.fromEntries(CALS.map((ca) => [ca, part(fmt(l, ca, { day: 'numeric', month: 'long', year: 'numeric', era: 'short' }), at, 'era')]))
   const tpl = {}
@@ -98,7 +105,7 @@ for (const l of LANGS) {
       if (o.hour && !toks.includes('a')) toks.unshift('H')
       tpl[`${ca}|${skeleton(o)}`] = toks
     }
-  out[l] = { months, weekday, period, era, tpl }
+  out[l] = { months, weekday, period, era, tpl, ...(JSON.stringify(weekdayInDate) !== JSON.stringify(weekday) ? { weekdayInDate } : {}) }
 }
 
 if (OUT) {
@@ -131,6 +138,8 @@ export type DateData = {
   period: [string, string]
   era: Record<string, string>
   tpl: Record<string, string[]>
+  /** a weekday's names within a date, where CLDR writes them otherwise than alone (Malayalam) */
+  weekdayInDate?: Record<string, { long: string[]; short: string[]; narrow: string[] }>
 }
 export const DATE_DATA: Record<string, DateData> = ${JSON.stringify(out, null, 1)}
 `,

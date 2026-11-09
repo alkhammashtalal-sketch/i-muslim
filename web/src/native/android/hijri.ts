@@ -7,6 +7,12 @@
 // the widgets' data) write what the iPhone writes, with no change of their own.
 import { isAndroid } from '../platform'
 import { HIJRI_NAMES } from './hijri-names'
+import { HIJRI_NAMES_LATER } from './hijri-names-later'
+
+// The nine of reply 0067 (their own keys only: a later language's entry there is its pack's translation, not CLDR's),
+// then the later built languages from CLDR (hijri-names-later.ts; add-on 0072-add158 §3, build-12: Android 10 wrote
+// «Mei 1448» for Jumada I 1448 in Swahili).
+const NAMES: Record<string, { long: string[]; short: string[]; era: string }> = { ...HIJRI_NAMES, ...HIJRI_NAMES_LATER }
 
 type Parts = Intl.DateTimeFormatPart[]
 
@@ -20,7 +26,7 @@ const monthNumber = (Real: typeof Intl.DateTimeFormat, at: Date | number | undef
 
 /** The web view's parts with CLDR's month (long or short, as asked) and era names in place of the Gregorian ones. */
 export function fixParts(parts: Parts, lang: string, month: number, style: string | undefined): Parts {
-  const names = HIJRI_NAMES[lang]
+  const names = NAMES[lang]
   if (!names || !(month >= 1 && month <= 12)) return parts
   return parts.map((p) => {
     if (p.type === 'month' && (style === 'long' || style === 'short') && !/^[\p{Nd}]+$/u.test(p.value)) return { ...p, value: names[style][month - 1] }
@@ -32,7 +38,7 @@ export function fixParts(parts: Parts, lang: string, month: number, style: strin
 /** The languages whose Umm al-Qura month the engine writes with a Gregorian name (15 October 2026 is Jumada I 4). */
 export function wrongLanguages(Real: typeof Intl.DateTimeFormat = Intl.DateTimeFormat): string[] {
   const at = new Date(Date.UTC(2026, 9, 15, 12))
-  return Object.keys(HIJRI_NAMES).filter((l) => {
+  return Object.keys(NAMES).filter((l) => {
     try {
       const hijri = new Real(`${l}-u-ca-islamic-umalqura`, { month: 'long', timeZone: 'UTC' }).format(at)
       const gregorian = new Real(`${l}-u-ca-gregory`, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 4, 15)))
