@@ -1,0 +1,18 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "gu",
+ "meaning": {
+  "source": "quranenc",
+  "key": "gujarati_omari",
+  "version": "1.1.3",
+  "translator": "Rabella Al-Omari"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 30
+ },
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

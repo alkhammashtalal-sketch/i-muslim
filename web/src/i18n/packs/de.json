@@ -123,7 +123,10 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/rowVersion",
    "web/src/v2/sources/strings.ts#SOURCES_UI/typeText",
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2381,7 +2384,9 @@
   "sent": "Ihre Meldung ist angekommen, danke.",
   "failed": "Die Meldung ist nicht angekommen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
   "limited": "Für heute haben wir genug Meldungen von Ihnen, danke. Morgen können Sie wieder melden.",
-  "privacy": "Wir behalten nur die Art, die Stelle, Ihre Notiz und das heutige Datum, nie die Adresse Ihres Geräts."
+  "privacy": "Wir behalten nur die Art, die Stelle, Ihre Notiz und das heutige Datum, nie die Adresse Ihres Geräts.",
+  "aboutTr": "Über die Übersetzungen",
+  "aboutTrSub": "Was Menschen übersetzt haben, was eine Maschine übersetzt hat und was noch auf Arabisch ist"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Starten",
@@ -2480,5 +2485,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Die Ansichten und wer sie vertrat",
   "open": "Die Seite öffnen"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "Über die Übersetzungen",
+  "intro": "Lesesprache: {lang}. Hier steht, was Menschen in diese Sprache übersetzt haben und wer, was maschinell übersetzt ist und was noch auf Arabisch ist.",
+  "alwaysTitle": "In jeder Sprache gleich",
+  "alwaysArabic": "Der arabische Originaltext wird immer angezeigt.",
+  "alwaysNoMt": "Der Text eines Verses oder eines Hadith wird nie maschinell übersetzt.",
+  "humanTitle": "Von Menschen übersetzt",
+  "allOriginal": "Die religiösen Texte stehen hier im arabischen Original, wie in ihren Quellen.",
+  "meaning": "Die Bedeutungen der Verse",
+  "tafsir": "Tafsir",
+  "footnotes": "Die Fußnoten des Übersetzers",
+  "tafsirEn": "Tafsir Ibn Kathir, gekürzt, auf Englisch",
+  "hadith": "Hadithe und ihre Erläuterungen",
+  "wbw": "Wort für Wort",
+  "ayatN": "Verse: {n}",
+  "hadithN": "Hadithe: {n}",
+  "textsN": "Texte: {n}",
+  "machineTitle": "Maschinelle Übersetzung",
+  "interface": "Die Oberfläche der App",
+  "interfaceReviewed": "Von Muttersprachlern geprüft.",
+  "interfaceMt": "Maschinell übersetzt; noch von keinem Muttersprachler geprüft.",
+  "barrierTitle": "Noch nicht in Ihrer Sprache",
+  "barrierNote": "Texte, deren Bedeutung noch nicht in Ihrer Sprache angezeigt wird. Wir arbeiten daran.",
+  "arabicOnly": "Nur auf Arabisch",
+  "englishOnly": "Auf Arabisch, mit der Bedeutung auf Englisch",
+  "absent": "Noch nicht in Ihrer Sprache angezeigt",
+  "noneLeft": "Nichts: Jeder Text hat eine Bedeutung in Ihrer Sprache.",
+  "notMeasured": "Das haben wir in dieser Sprache noch nicht gemessen.",
+  "measured": "Die Zahlen stammen aus einer Prüfung jedes Textes der App.",
+  "reportTitle": "Einen Fehler in einer Übersetzung gefunden?",
+  "g.hadithText": "Hadith-Texte",
+  "g.hadithMore": "Erläuterungen und Grade der Hadithe",
+  "g.adhkar": "Adhkar",
+  "g.names": "Die Namen Allahs",
+  "g.salaf": "Aussprüche der Salaf",
+  "g.lessons": "Lektionen",
+  "g.fasting": "Fastenkalender",
+  "g.fatwas": "Fatwas",
+  "g.ask": "Auszüge in den Antworten",
+  "g.cards": "Karten",
+  "g.extras": "Benachrichtigungen und Widgets"
  }
 }

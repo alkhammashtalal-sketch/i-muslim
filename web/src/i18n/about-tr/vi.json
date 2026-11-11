@@ -1,0 +1,122 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "vi",
+ "meaning": {
+  "source": "quranenc",
+  "key": "vietnamese_rwwad",
+  "version": "1.0.9",
+  "translator": "Rowwad Translation Center"
+ },
+ "tafsir": {
+  "source": "mukhtasar",
+  "key": "vietnamese_mokhtasar",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 1203,
+  "explained": 1203,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": {
+  "meaning": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "wbw": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 6236,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "tafsir": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "hadithText": {
+   "human": 1203,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 2370,
+   "absent": 0
+  },
+  "hadithMore": {
+   "human": 4400,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 15648,
+   "absent": 349
+  },
+  "adhkar": {
+   "human": 197,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 231,
+   "absent": 0
+  },
+  "names": {
+   "human": 112,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 1209,
+   "absent": 0
+  },
+  "salaf": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 26
+  },
+  "lessons": {
+   "human": 0,
+   "machine": 355,
+   "englishOnly": 148,
+   "arabicOnly": 137,
+   "absent": 0
+  },
+  "fasting": {
+   "human": 10,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 37,
+   "absent": 0
+  },
+  "fatwas": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 16,
+   "absent": 0
+  },
+  "ask": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 411,
+   "absent": 0
+  },
+  "cards": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 3670,
+   "absent": 0
+  },
+  "extras": {
+   "human": 3,
+   "machine": 107,
+   "englishOnly": 2,
+   "arabicOnly": 13,
+   "absent": 0
+  }
+ }
+}

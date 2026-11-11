@@ -2321,7 +2321,9 @@
   "sent": "Warbixintaadu way timid, mahadsanid.",
   "failed": "Warbixintu ma iman. Hubi xiriirkaaga oo mar kale isku day.",
   "limited": "Maanta warbixinno kugu filan ayaan kaa helnay, mahadsanid. Berri mar kale ayaad warbixin kartaa.",
-  "privacy": "Waxaan hayn oo keliya nooca, meesha, qoraalkaaga iyo taariikhda maanta, marnaba cinwaanka qalabkaaga."
+  "privacy": "Waxaan hayn oo keliya nooca, meesha, qoraalkaaga iyo taariikhda maanta, marnaba cinwaanka qalabkaaga.",
+  "aboutTr": "Ku saabsan tarjumaadaha",
+  "aboutTrSub": "Waxa dad tarjumay, waxa mashiin tarjumay, iyo waxa weli Carabi ah"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Bilow",
@@ -2420,5 +2422,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Aragtiyada iyo cidda qabtay",
   "open": "Fur bogga"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "Ku saabsan tarjumaadaha",
+  "intro": "Luqadda akhriska: {lang}. Halkan waxaa ku qoran waxa dad u tarjumay luqaddan iyo cidda tarjumtay, waxa mashiin tarjumay, iyo waxa weli Carabi ah.",
+  "alwaysTitle": "Isku mid luqad kasta",
+  "alwaysArabic": "Qoraalka asalka ah ee Carabiga had iyo jeer waa la muujiyaa.",
+  "alwaysNoMt": "Qoraalka aayadda iyo kan xadiiska weligood mashiin laguma tarjumo.",
+  "humanTitle": "Waxa dad tarjumay",
+  "allOriginal": "Qoraallada diiniga ah halkan waxay ku yihiin Carabigoodii asalka ahaa, sida ay ugu jiraan ilahooda.",
+  "meaning": "Macnaha aayadaha",
+  "tafsir": "Tafsiir",
+  "footnotes": "Raadraacyada turjumaanka",
+  "tafsirEn": "Tafsiirka Ibnu Kathiir, la soo koobay, Ingiriisi",
+  "hadith": "Xadiisyada iyo sharraxooda",
+  "wbw": "Macnaha eray eray",
+  "ayatN": "Aayado: {n}",
+  "hadithN": "Xadiisyo: {n}",
+  "textsN": "Qoraallo: {n}",
+  "machineTitle": "Tarjumad mashiin",
+  "interface": "Wejiga barnaamijka",
+  "interfaceReviewed": "Waxaa dib u eegay dadka luqadda leh.",
+  "interfaceMt": "Tarjumad mashiin; weli ma dib u eegin qof luqadda leh.",
+  "barrierTitle": "Weli kuma jiro luqaddaada",
+  "barrierNote": "Qoraallo aan macnahoodu weli lagu muujin luqaddaada. Waan ka shaqaynaynaa.",
+  "arabicOnly": "Carabi keliya",
+  "englishOnly": "Carabi, macnahana Ingiriisi",
+  "absent": "Weli laguma muujiyo luqaddaada",
+  "noneLeft": "Waxba: qoraal kasta macnihiisu waa ku jiraa luqaddaada.",
+  "notMeasured": "Weli kama aanan cabbirin luqaddan.",
+  "measured": "Tirooyinku waxay ka yimaadeen hubin qoraal kasta oo barnaamijka ku jira.",
+  "reportTitle": "Ma ku aragtay khalad tarjumad?",
+  "g.hadithText": "Qoraallada xadiisyada",
+  "g.hadithMore": "Sharraxa iyo darajooyinka xadiisyada",
+  "g.adhkar": "Adkaarta",
+  "g.names": "Magacyada Alle",
+  "g.salaf": "Hadallada Salafka",
+  "g.lessons": "Casharrada",
+  "g.fasting": "Kalandarka soonka",
+  "g.fatwas": "Fatwooyinka",
+  "g.ask": "Qaybo ku jira jawaabaha",
+  "g.cards": "Kaararka",
+  "g.extras": "Ogeysiisyada iyo qalabka shaashadda"
  }
 }

@@ -2302,7 +2302,9 @@
   "sent": "Bildirişiniz çatdı, təşəkkür edirik.",
   "failed": "Bildiriş çatmadı. Bağlantınızı yoxlayıb yenidən cəhd edin.",
   "limited": "Bu gün sizdən kifayət qədər bildiriş aldıq, təşəkkür edirik. Sabah yenidən bildirə bilərsiniz.",
-  "privacy": "Yalnız növü, yeri, qeydinizi və bugünkü tarixi saxlayırıq, cihazınızın ünvanını isə heç vaxt."
+  "privacy": "Yalnız növü, yeri, qeydinizi və bugünkü tarixi saxlayırıq, cihazınızın ünvanını isə heç vaxt.",
+  "aboutTr": "Tərcümələr haqqında",
+  "aboutTrSub": "İnsanların tərcümə etdiyi, maşının tərcümə etdiyi və hələ ərəbcə olan"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Başla",
@@ -2401,5 +2403,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Rəylər və onları deyənlər",
   "open": "Səhifəni açın"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "Tərcümələr haqqında",
+  "intro": "Oxu dili: {lang}. Burada bu dilə insanların nəyi tərcümə etdiyi və kimin etdiyi, nəyin maşın tərcüməsi olduğu və nəyin hələ ərəbcə olduğu göstərilir.",
+  "alwaysTitle": "Hər dildə eyni",
+  "alwaysArabic": "Orijinal ərəb mətni həmişə göstərilir.",
+  "alwaysNoMt": "Ayənin və hədisin mətni heç vaxt maşınla tərcümə olunmur.",
+  "humanTitle": "İnsanların tərcüməsi",
+  "allOriginal": "Buradakı dini mətnlər mənbələrindəki kimi orijinal ərəbcədədir.",
+  "meaning": "Ayələrin mənaları",
+  "tafsir": "Təfsir",
+  "footnotes": "Tərcüməçinin haşiyələri",
+  "tafsirEn": "İbn Kəsir təfsiri, qısaldılmış, ingiliscə",
+  "hadith": "Hədislər və onların şərhi",
+  "wbw": "Söz-söz məna",
+  "ayatN": "Ayələr: {n}",
+  "hadithN": "Hədislər: {n}",
+  "textsN": "Mətnlər: {n}",
+  "machineTitle": "Maşın tərcüməsi",
+  "interface": "Tətbiqin interfeysi",
+  "interfaceReviewed": "Dil daşıyıcıları yoxlayıb.",
+  "interfaceMt": "Maşın tərcüməsi; hələ heç bir dil daşıyıcısı yoxlamayıb.",
+  "barrierTitle": "Hələ sizin dilinizdə olmayanlar",
+  "barrierNote": "Mənası hələ sizin dilinizdə göstərilməyən mətnlər. Onların üzərində işləyirik.",
+  "arabicOnly": "Yalnız ərəbcə",
+  "englishOnly": "Ərəbcə, mənası ingiliscə",
+  "absent": "Hələ sizin dilinizdə göstərilmir",
+  "noneLeft": "Heç nə: hər mətnin sizin dilinizdə mənası var.",
+  "notMeasured": "Bunu bu dildə hələ ölçməmişik.",
+  "measured": "Rəqəmlər tətbiqdəki hər mətnin yoxlanışından gəlir.",
+  "reportTitle": "Tərcümədə səhv tapdınız?",
+  "g.hadithText": "Hədislərin mətni",
+  "g.hadithMore": "Hədislərin şərhi və dərəcələri",
+  "g.adhkar": "Zikrlər",
+  "g.names": "Allahın adları",
+  "g.salaf": "Sələfin sözləri",
+  "g.lessons": "Dərslər",
+  "g.fasting": "Oruc təqvimi",
+  "g.fatwas": "Fətvalar",
+  "g.ask": "Cavablardakı parçalar",
+  "g.cards": "Kartlar",
+  "g.extras": "Bildirişlər və vidjetlər"
  }
 }

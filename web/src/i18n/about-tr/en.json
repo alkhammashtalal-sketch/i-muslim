@@ -1,0 +1,119 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "en",
+ "meaning": {
+  "source": "ksu",
+  "translator": "Sahih International"
+ },
+ "tafsir": {
+  "source": "ibn-kathir-en",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 2327,
+  "explained": 2327,
+  "version": "v1.25.0"
+ },
+ "wbw": "qul",
+ "muyassarMt": 45,
+ "audit": {
+  "meaning": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "wbw": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "tafsir": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "hadithText": {
+   "human": 2327,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 1246,
+   "absent": 0
+  },
+  "hadithMore": {
+   "human": 7835,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 11089,
+   "absent": 1473
+  },
+  "adhkar": {
+   "human": 302,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 126,
+   "absent": 0
+  },
+  "names": {
+   "human": 142,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 1179,
+   "absent": 0
+  },
+  "salaf": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 26
+  },
+  "lessons": {
+   "human": 503,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 137,
+   "absent": 0
+  },
+  "fasting": {
+   "human": 22,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 25,
+   "absent": 0
+  },
+  "fatwas": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 16,
+   "absent": 0
+  },
+  "ask": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 411,
+   "absent": 0
+  },
+  "cards": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 3670,
+   "absent": 0
+  },
+  "extras": {
+   "human": 115,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 10,
+   "absent": 0
+  }
+ }
+}

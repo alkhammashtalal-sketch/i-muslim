@@ -2366,7 +2366,9 @@
   "sent": "Dumating ang ulat mo, salamat.",
   "failed": "Hindi dumating ang ulat. Tingnan ang koneksiyon mo at subukang muli.",
   "limited": "Sapat na ang mga ulat mo para sa araw na ito, salamat. Maaari kang mag-ulat muli bukas.",
-  "privacy": "Ang uri, ang lugar, ang tala mo at ang petsa ngayon lamang ang itinatago namin, at hindi kailanman ang address ng device mo."
+  "privacy": "Ang uri, ang lugar, ang tala mo at ang petsa ngayon lamang ang itinatago namin, at hindi kailanman ang address ng device mo.",
+  "aboutTr": "Tungkol sa mga salin",
+  "aboutTrSub": "Ang isinalin ng tao, ang isinalin ng makina, at ang nasa Arabe pa"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Magsimula",
@@ -2465,5 +2467,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Ang mga pananaw at ang mga nagsabi nito",
   "open": "Buksan ang pahina"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "Tungkol sa mga salin",
+  "intro": "Wika ng pagbasa: {lang}. Narito kung ano ang isinalin ng mga tao sa wikang ito at kung sino, ano ang isinalin ng makina, at ano ang nasa Arabe pa.",
+  "alwaysTitle": "Pareho sa bawat wika",
+  "alwaysArabic": "Laging ipinapakita ang orihinal na tekstong Arabe.",
+  "alwaysNoMt": "Hindi kailanman isinasalin ng makina ang teksto ng talata at ng ḥadīth.",
+  "humanTitle": "Isinalin ng mga tao",
+  "allOriginal": "Ang mga tekstong panrelihiyon dito ay nasa orihinal na Arabe, gaya ng nasa kanilang mga sanggunian.",
+  "meaning": "Ang mga kahulugan ng mga talata",
+  "tafsir": "Tafsīr",
+  "footnotes": "Mga talababa ng tagasalin",
+  "tafsirEn": "Tafsīr ni Ibn Kathīr, pinaikli, sa Ingles",
+  "hadith": "Mga ḥadīth at ang paliwanag nila",
+  "wbw": "Salita sa salita",
+  "ayatN": "Mga talata: {n}",
+  "hadithN": "Mga ḥadīth: {n}",
+  "textsN": "Mga teksto: {n}",
+  "machineTitle": "Salin ng makina",
+  "interface": "Ang interface ng app",
+  "interfaceReviewed": "Sinuri ng mga katutubong nagsasalita.",
+  "interfaceMt": "Salin ng makina; hindi pa nasusuri ng katutubong nagsasalita.",
+  "barrierTitle": "Wala pa sa iyong wika",
+  "barrierNote": "Mga tekstong hindi pa ipinapakita ang kahulugan sa iyong wika. Ginagawa namin ang mga ito.",
+  "arabicOnly": "Sa Arabe lamang",
+  "englishOnly": "Sa Arabe, na may kahulugan sa Ingles",
+  "absent": "Hindi pa ipinapakita sa iyong wika",
+  "noneLeft": "Wala: bawat teksto ay may kahulugan sa iyong wika.",
+  "notMeasured": "Hindi pa namin ito nasusukat sa wikang ito.",
+  "measured": "Ang mga bilang ay mula sa pagsusuri ng bawat teksto sa app.",
+  "reportTitle": "May nakitang mali sa isang salin?",
+  "g.hadithText": "Mga teksto ng ḥadīth",
+  "g.hadithMore": "Mga paliwanag at antas ng ḥadīth",
+  "g.adhkar": "Adhkār",
+  "g.names": "Ang mga Pangalan ni Allāh",
+  "g.salaf": "Mga sinabi ng mga Salaf",
+  "g.lessons": "Mga aralin",
+  "g.fasting": "Kalendaryo ng pag-aayuno",
+  "g.fatwas": "Mga fatwā",
+  "g.ask": "Mga sipi sa mga sagot",
+  "g.cards": "Mga kard",
+  "g.extras": "Mga abiso at widget"
  }
 }

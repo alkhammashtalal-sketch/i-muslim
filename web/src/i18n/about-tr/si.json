@@ -1,0 +1,23 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "si",
+ "meaning": {
+  "source": "quranenc",
+  "key": "sinhalese_mahir",
+  "version": "1.0.6",
+  "translator": "Rowwad Translation Center"
+ },
+ "tafsir": {
+  "source": "mukhtasar",
+  "key": "sinhalese_mokhtasar",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 1318,
+  "explained": 1316,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

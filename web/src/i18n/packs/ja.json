@@ -2269,7 +2269,9 @@
   "sent": "ご報告が届きました。ありがとうございます。",
   "failed": "報告が届きませんでした。接続を確認して、もう一度お試しください。",
   "limited": "本日はもう十分なご報告をいただきました。ありがとうございます。明日また報告できます。",
-  "privacy": "保存するのは種類、場所、メモ、今日の日付だけで、端末のアドレスは決して保存しません。"
+  "privacy": "保存するのは種類、場所、メモ、今日の日付だけで、端末のアドレスは決して保存しません。",
+  "aboutTr": "翻訳について",
+  "aboutTrSub": "人が訳したもの、機械が訳したもの、まだアラビア語のままのもの"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "はじめる",
@@ -2367,5 +2369,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "見解とその主張者",
   "open": "ページを開く"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "翻訳について",
+  "intro": "読む言語：{lang}。ここでは、人がこの言語に訳したものとその訳者、機械が訳したもの、そしてまだアラビア語のままのものを示します。",
+  "alwaysTitle": "すべての言語で共通",
+  "alwaysArabic": "アラビア語の原文は常に表示されます。",
+  "alwaysNoMt": "アーヤとハディースの本文は、決して機械翻訳しません。",
+  "humanTitle": "人による翻訳",
+  "allOriginal": "ここでの宗教のテキストは、出典にあるとおりアラビア語の原文です。",
+  "meaning": "アーヤの意味",
+  "tafsir": "タフスィール",
+  "footnotes": "訳者の脚注",
+  "tafsirEn": "イブン・カスィールのタフスィール（要約・英語）",
+  "hadith": "ハディースとその解説",
+  "wbw": "逐語の意味",
+  "ayatN": "アーヤ：{n}",
+  "hadithN": "ハディース：{n}",
+  "textsN": "テキスト：{n}",
+  "machineTitle": "機械翻訳",
+  "interface": "アプリの画面表示",
+  "interfaceReviewed": "母語話者が確認済みです。",
+  "interfaceMt": "機械翻訳です。まだ母語話者は確認していません。",
+  "barrierTitle": "まだあなたの言語にないもの",
+  "barrierNote": "意味がまだあなたの言語で表示されないテキストです。取り組んでいます。",
+  "arabicOnly": "アラビア語のみ",
+  "englishOnly": "アラビア語と英語の意味",
+  "absent": "まだあなたの言語で表示されないもの",
+  "noneLeft": "ありません。すべてのテキストにあなたの言語の意味があります。",
+  "notMeasured": "この言語ではまだ測っていません。",
+  "measured": "数字は、アプリ内のすべてのテキストの点検によるものです。",
+  "reportTitle": "翻訳に誤りを見つけましたか？",
+  "g.hadithText": "ハディースの本文",
+  "g.hadithMore": "ハディースの解説と等級",
+  "g.adhkar": "ズィクル",
+  "g.names": "アッラーの御名",
+  "g.salaf": "サラフの言葉",
+  "g.lessons": "レッスン",
+  "g.fasting": "斎戒カレンダー",
+  "g.fatwas": "ファトワー",
+  "g.ask": "回答の中の抜粋",
+  "g.cards": "カード",
+  "g.extras": "通知とウィジェット"
  }
 }

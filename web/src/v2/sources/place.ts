@@ -6,6 +6,8 @@ import { REGISTRY_OF } from './registry'
 
 export const NOTE_MAX = 500
 export const SOURCES_PATH = '/sources'
+/** «عن الترجمات» (add-on 0072-add160 §ج5), a daily screen (TodayView.tsx). */
+export const TRANSLATIONS_PATH = '/today/translations'
 
 /** A source and its version, as a report names them. */
 export type ReportSource = { source: string; version?: string }

@@ -1,0 +1,23 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "km",
+ "meaning": {
+  "source": "quranenc",
+  "key": "khmer_rwwad",
+  "version": "1.0.4",
+  "translator": "Rowwad Translation Center"
+ },
+ "tafsir": {
+  "source": "mukhtasar",
+  "key": "khmer_mokhtasar",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 841,
+  "explained": 841,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}
