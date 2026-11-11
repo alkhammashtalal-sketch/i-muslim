@@ -7,7 +7,7 @@ import CONFIG from '../config/translator-notes.json'
 import type { Footnotes } from './tafsir-place'
 
 const LANGS = CONFIG.langs as Record<string, { key: string; translator: string; version: string }>
-export const hasTranslatorNotes = (lang: string) => Object.hasOwn(LANGS, lang)
+export const hasTranslatorNotes = (lang: string) => Object.prototype.hasOwnProperty.call(LANGS, lang)
 
 const memo = new Map<string, Promise<Footnotes | null>>()
 

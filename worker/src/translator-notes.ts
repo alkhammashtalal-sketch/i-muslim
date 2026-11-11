@@ -18,7 +18,7 @@ export async function handleTranslatorNotes(request: Request, env: Env, url: URL
   const m = url.pathname.match(/^\/api\/translator-notes\/(\d{1,3})\/(\d{1,3})$/)
   if (!m || request.method !== 'GET') return null
   const lang = url.searchParams.get('lang') ?? ''
-  const c = Object.hasOwn(NOTES_LANGS, lang) ? NOTES_LANGS[lang] : null
+  const c = Object.prototype.hasOwnProperty.call(NOTES_LANGS, lang) ? NOTES_LANGS[lang] : null
   const sura = Number(m[1])
   const aya = Number(m[2])
   if (!quranEncOn(env) || !c || sura < 1 || sura > 114 || aya < 1) return notFound()
