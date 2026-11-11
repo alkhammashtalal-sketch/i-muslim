@@ -12,7 +12,7 @@ import { fatwa } from '../fatwas'
 import { duration, fill, gregorianText, num, timeOf } from '../format'
 import { useHijriOffset } from '../hijri-offset'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
-import { useNow } from '../PrayerTimes'
+import { useNow } from '../prayer-state'
 import { EVENT as NAV_EVENT } from '../../../quran/route'
 import { Screen } from '../Screen'
 import { IcChevron } from '../icons'
@@ -22,6 +22,10 @@ import { TODAY } from '../strings-today'
 import { countdownAt, hoursMinutes, liveFits, monthTable, ramadanState, type Countdown, type RamadanState } from './ramadan-model'
 import { RAMADAN } from './strings-ramadan'
 import './ramadan.css'
+import { daysText, RAMADAN_PATH } from './days-text'
+
+// The home card's line and path, read there without this page's code (add-on 0072-add160 §ب12).
+export { daysText, RAMADAN_PATH }
 import { numberLocale } from '../../../i18n/digits'
 
 /** The fasting adhkar, in the adhkar page all year (data/mawaqif.json «الصيام»; add-on 0072-add38 §1). */
@@ -162,11 +166,6 @@ export function RamadanPage() {
 
 const numLocale = (lang: Lang) => numberLocale(lang)
 
-export function daysText(n: number, lang: Lang) {
-  const p = RAMADAN[lang].days
-  const rule = new Intl.PluralRules(lang).select(n) as keyof typeof p
-  return fill(p[rule] ?? p.other, { n: num(n, lang) })
-}
 
 const dateLong = (d: { y: number; m: number; d: number }, lang: Lang) =>
   gregorianText(civilNoon(d), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, 'UTC')
@@ -319,4 +318,3 @@ function Fatwa11916({ lang }: { lang: Lang }) {
   )
 }
 
-export const RAMADAN_PATH = '/today/ramadan'

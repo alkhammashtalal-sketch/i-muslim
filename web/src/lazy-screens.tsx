@@ -1,0 +1,34 @@
+import { Suspense, useState, type ReactNode } from 'react'
+
+// The screens and sheets App.tsx loads when first opened (add-on 0072-add160 §ب12, docs/PERFORMANCE.md): their code is
+// a file of the app (the native build's own copy, or the service worker's precache on the web), never the network, so
+// none of it is waited for before the first screen.
+
+/** A sheet loaded on demand: mounted once `open` is first true (its file loading meanwhile), then kept mounted as
+ *  before, so it opens, closes and keeps its state as it did when it was mounted at start. */
+export function OnceOpened({ open, children }: { open: boolean; children: ReactNode }) {
+  const [seen, setSeen] = useState(open)
+  if (open && !seen) setSeen(true)
+  return seen ? <Suspense fallback={null}>{children}</Suspense> : null
+}
+
+/** How long after the first screen the likeliest next screens' files are read ahead (none of it before). */
+export const WARM_AFTER_MS = 4000
+
+/** The library and the daily screens, read ahead once the first screen is up and the page idle, so their first opening
+ *  is as quick as before. Only the code is read: nothing is drawn and nothing is fetched from the network. */
+export function warmScreens(): () => void {
+  let idle = 0
+  const go = () => {
+    void import('./quran/Quran').catch(() => undefined)
+    void import('./v2/daily/TodayView').catch(() => undefined)
+  }
+  const t = window.setTimeout(() => {
+    if (typeof window.requestIdleCallback === 'function') idle = window.requestIdleCallback(go, { timeout: 4000 })
+    else go()
+  }, WARM_AFTER_MS)
+  return () => {
+    window.clearTimeout(t)
+    if (idle && typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(idle)
+  }
+}

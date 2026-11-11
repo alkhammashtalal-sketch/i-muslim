@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react'
+import { lazy, useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { PassageResponse } from '../../../../shared/api'
 import { Mkp } from '../../components/Ornaments'
 import { numberLocale, useI18n } from '../../i18n'
@@ -25,11 +25,15 @@ import { HOME } from './strings'
 import { FAST_TOMORROW_CARD } from './fast-tomorrow-flag'
 import { fastDayLocal, type FastDay } from '../daily/fasting-model'
 import { tomorrowLine } from '../daily/fasting-line'
-import { FastingSheet, FastMark } from '../daily/FastingSheet'
+import { FastMark } from '../daily/FastMark'
+import { OnceOpened } from '../../lazy-screens'
 import { FAST } from '../daily/strings-fasting'
 import { hijriWritten } from '../daily/format'
 import { CompactCard, isCompact, SealBook, SealQuote, useCardView } from './yourday/Card'
 import './home.css'
+
+// The fasting day's evidence loads when first opened (its hadiths and method 2 lines; add-on 0072-add160 §ب12).
+const FastingSheet = lazy(() => import('../daily/FastingSheet').then((m) => ({ default: m.FastingSheet })))
 
 // The ayah of the day (reply 0031-add16 §1): data/daily-ayat.json, a list made by a fixed rule (the Beautiful Names'
 // Quran evidence and the ayat beginning with «رَبَّنَا»), one a day by the Riyadh date (./daily-ayah.ts).
@@ -177,12 +181,14 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
             <span className="sr-only">. {FAST[lang].opens}</span>
             <IcChevron size={16} />
           </button>
-          <FastingSheet
-            open={fastOpen}
-            onClose={() => setFastOpen(false)}
-            title={hijriWritten(new Date(tomorrow.getTime() + offset * 86_400_000), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
-            day={fast}
-          />
+          <OnceOpened open={fastOpen}>
+            <FastingSheet
+              open={fastOpen}
+              onClose={() => setFastOpen(false)}
+              title={hijriWritten(new Date(tomorrow.getTime() + offset * 86_400_000), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+              day={fast}
+            />
+          </OnceOpened>
         </>
       )}
       {afterDate}

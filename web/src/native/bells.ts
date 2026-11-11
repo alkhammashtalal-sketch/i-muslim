@@ -14,6 +14,7 @@ import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
 import { anyExtraOn, REMINDER_KINDS, remindersOfDay, type ExtraReminders, type ReminderHadiths, type ReminderKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
+import { addDays } from './add-days'
 import type { AdhanPrefs } from './adhan-prefs'
 
 export type BellKind = 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'
@@ -85,11 +86,8 @@ export type AdhkarTexts = { title: string; morning: string; evening: string; mor
 
 /** Days since 1970-01-01 of a civil date (no time zone involved). */
 const dayNumber = (d: Ymd) => Math.round(Date.UTC(d.y, d.m - 1, d.d) / DAY_MS)
-/** The civil date `k` days after `d`, by the calendar (never by adding 24 hours, which a DST change can skip). */
-export const addDays = (d: Ymd, k: number): Ymd => {
-  const t = new Date(Date.UTC(d.y, d.m - 1, d.d + k))
-  return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
-}
+// The civil date `k` days after `d` (add-days.ts: the rating's rules read it without the alerts' code).
+export { addDays }
 /** A stable id for one alert of one civil day: the same alert keeps its id from one plan to the next (fits in 32 bits). */
 export const alertId = (day: Ymd, kind: AlertKind) => dayNumber(day) * DAY_SLOTS + ALL_KINDS.indexOf(kind) + 1
 

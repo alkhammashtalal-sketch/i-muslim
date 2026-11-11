@@ -1,5 +1,7 @@
 // First: inside the iOS/Android app, the offline layer must stand before any module reads the API (reply 0033 §ب3).
 import './native/boot'
+// The first screen's style sheets in their order (styles/boot-css-web.ts; in the app's build, main-native.tsx's list).
+import './styles/boot-css-web'
 import '@fontsource/ibm-plex-sans-arabic/400.css'
 import '@fontsource/ibm-plex-sans-arabic/500.css'
 import '@fontsource/ibm-plex-sans-arabic/600.css'
