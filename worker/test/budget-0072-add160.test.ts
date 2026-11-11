@@ -16,9 +16,9 @@ const WEB = path.resolve(__dirname, '../../web')
 
 /** What was measured (bytes; gzip at level 9), 12 November 2026. */
 export const MEASURED = {
-  web: { mainGzip: 395_986, bootGzip: 662_361, cssGzip: 41_048 },
-  ios: { mainGzip: 194_348, bootGzip: 676_295, cssGzip: 41_102, assets: 98_905_333 },
-  android: { mainGzip: 196_473, bootGzip: 682_551, cssGzip: 45_992, assets: 83_649_013 },
+  web: { mainGzip: 396_290, bootGzip: 662_665, cssGzip: 41_048 },
+  ios: { mainGzip: 193_669, bootGzip: 676_711, cssGzip: 41_102, assets: 98_906_011 },
+  android: { mainGzip: 195_807, bootGzip: 682_992, cssGzip: 45_992, assets: 83_649_686 },
 } as const
 /** The budget: what was measured, plus 3%. */
 export const BUDGET_MARGIN = 0.03

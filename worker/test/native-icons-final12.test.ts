@@ -32,6 +32,6 @@ describe('the web icons out of the app (final-1.2 decision 5)', () => {
   it('removed in the native build only (the native shell plugin)', () => {
     const config = fs.readFileSync(path.join(WEB, 'vite.config.ts'), 'utf8')
     const shell = config.slice(config.indexOf("name: 'muslim-native-shell'"), config.indexOf('return {', config.indexOf("name: 'muslim-native-shell'")))
-    expect(shell).toContain("for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(here, 'dist/icons', f), { force: true })")
+    expect(shell).toContain("for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(outDir, 'icons', f), { force: true })")
   })
 })
