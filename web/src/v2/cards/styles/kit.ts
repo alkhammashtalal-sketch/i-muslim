@@ -1,0 +1,129 @@
+// A design's kit (add-ons 0072-add162 §٣ and 0072-add163 §٤): its faces (a title face and a body face for Arabic script,
+// a Latin face and its bold for every other script, the faces of the short lines), its palette, and, for the designs
+// drawn by this folder, its ground, emblem and separator. One file per design (./<name>.ts), registered in ./index.ts:
+// a design is added by adding a file, with no limit.
+//
+// The Quran is never in a kit's face: the ayah is always the King Fahd Complex's Hafs face (../draw.ts HAFS), in every
+// design. The decorative faces are for titles, names, headings and the other short lines.
+import type { Shape, Style, Tone } from '../model'
+import { AFTER_AR, stackOf } from './fonts'
+
+/** A face as a card draws it: its CSS stack, its weight, and the least line height (a multiple of the size) at which
+ *  two of its lines never touch with every mark of the texts the cards carry (HarfBuzz's ink over the samples, the fonts
+ *  page relay/w1/0072-review-queue/cards-1.3-fonts/, plus a margin, as the approved mockups set them). */
+export type Face = { stack: string; weight: number; lh: number; name: string }
+
+const F = (family: string, weight: number, lh: number, name: string, latin = false, own = false): Face => ({
+  stack: own ? `"Cards Salawat", ${family}, ${AFTER_AR}` : stackOf(family, latin),
+  weight,
+  lh,
+  name,
+})
+
+/** The faces of the kits. Amiri is the app's own (styles/amiri-text.css); Katibeh, Scheherazade Medium, Reem Kufi 400
+ *  and Bouazzi Maghribi are r7's short-line faces (../draw.ts loadIllFaces), each kept for its design; the rest
+ *  ./fonts.ts. */
+export const FACES = {
+  amiri: F('"Amiri Arabic", "Amiri"', 400, 2.05, 'Amiri', false, true),
+  amiriB: F('"Amiri Arabic", "Amiri"', 700, 2.05, 'Amiri 700', false, true),
+  naskh: F('Cards Naskh', 400, 1.7, 'Noto Naskh Arabic'),
+  naskhB: F('Cards Naskh', 700, 1.7, 'Noto Naskh Arabic 700'),
+  wide: F('Cards Naskh Wide', 400, 2.1, 'Scheherazade New'),
+  wideB: F('Cards Naskh Wide', 700, 2.1, 'Scheherazade New 700'),
+  markaziB: F('Cards Markazi', 700, 1.62, 'Markazi Text 700'),
+  ruqaaB: F('Cards Ruqaa', 700, 1.8, 'Aref Ruqaa 700'),
+  reemB: F('Cards Kufi Title', 700, 1.95, 'Reem Kufi 700'),
+  kufam: F('Cards Kufam', 400, 1.9, 'Kufam'),
+  kufamB: F('Cards Kufam', 700, 1.9, 'Kufam 700'),
+  messiriB: F('Cards Messiri', 700, 1.68, 'El Messiri 700'),
+  alex: F('Cards Alexandria', 400, 2.0, 'Alexandria'),
+  alexB: F('Cards Alexandria', 700, 2.0, 'Alexandria 700'),
+  nastaliq: F('Cards Nastaliq', 400, 3.35, 'Noto Nastaliq Urdu'),
+  nastaliqB: F('Cards Nastaliq', 700, 3.35, 'Noto Nastaliq Urdu 700'),
+  // r7's short-line faces, each as its design drew it
+  katibeh: F('"Cards Katibeh"', 400, 1.6, 'Katibeh', false, true),
+  sheh: F('"Cards Scheherazade"', 400, 2.1, 'Scheherazade New Medium', false, true),
+  reem: F('"Cards Reem Kufi"', 400, 1.95, 'Reem Kufi', false, true),
+  bouazzi: F('"Cards Bouazzi"', 400, 1.9, 'Bouazzi Maghribi', false, true),
+  // other scripts
+  serif: F('Cards Noto Serif', 400, 1.5, 'Noto Serif', true),
+  serifB: F('Cards Noto Serif', 700, 1.45, 'Noto Serif 700', true),
+  sans: F('Cards Noto Sans', 400, 1.5, 'Noto Sans', true),
+  sansB: F('Cards Noto Sans', 700, 1.45, 'Noto Sans 700', true),
+  corm: F('Cards Cormorant', 600, 1.45, 'Cormorant Garamond 600', true),
+  cormB: F('Cards Cormorant', 700, 1.4, 'Cormorant Garamond 700', true),
+  play: F('Cards Display Serif', 400, 1.5, 'Playfair Display', true),
+  playB: F('Cards Display Serif', 700, 1.45, 'Playfair Display 700', true),
+  mont: F('Cards Montserrat', 500, 1.5, 'Montserrat 500', true),
+  montB: F('Cards Montserrat', 700, 1.45, 'Montserrat 700', true),
+  lora: F('Cards Text Serif', 400, 1.5, 'Lora', true),
+  loraB: F('Cards Text Serif', 700, 1.45, 'Lora 700', true),
+} as const
+
+/** The registered families a set of faces needs (./fonts.ts loads only these). */
+export const familiesOf = (faces: Face[]): string[] => [...new Set(faces.flatMap((f) => [...f.stack.matchAll(/"(Cards [^"]+)"/g)].map((m) => m[1])))]
+
+export type Palette = {
+  /** a quoted text, the ayah, the source lines, a label or heading, the card's number, the app's name */
+  ink: string
+  big: string
+  ref: string
+  label: string
+  num: string
+  app: string
+  /** the cover's title and its small line over it */
+  title: string
+  kicker: string
+  /** the closing card: its words and its line under them, the code's dark and its tile */
+  closeInk: string
+  closeHint: string
+  qrDark: string
+  qrLight: string
+}
+
+/** Where a card is drawn: its size, the bands of the apps (a story's: `safe` the heights of the top and bottom bands
+ *  and the side band's width, ../legible.ts SAFE; 0 on the post and the square), its kind, its colour (a tone), its
+ *  reading side. */
+export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean }
+/** The place of a card's text and its head and foot lines. */
+export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number }
+
+/** A design drawn by this folder (the ten of add-on 0072-add162 §٤): its look, beside its faces. */
+export type Look = {
+  pal: Palette
+  /** the text centred, or from its reading side */
+  align: 'center' | 'side'
+  /** the head: the number over the heading in the middle (col), or the heading at the reading side and the number at
+   *  the other end (row) */
+  head: 'col' | 'row'
+  /** the text's place at a size (its default: ../draw.ts lookLayout) */
+  layout?: (f: Frame) => Partial<Layout>
+  /** the ground and its ornament, drawn by code (no picture) */
+  ground: (ctx: CanvasRenderingContext2D, f: Frame, box: Layout) => void
+  /** the cover's emblem, `size` square from (x, y); with a name inside it, where the name is written and on what */
+  emblem: (ctx: CanvasRenderingContext2D, x: number, y: number, size: number, f: Frame, named: boolean) => { color: string; ground: string; width: number; at: number }
+  /** the name's starting size on the cover, a part of the emblem's side (0.2; «البسيط» writes it large with no shape) */
+  nameK?: number
+  /** the mark between two texts on a card, `w` wide around `cx` at `y` */
+  sep?: (ctx: CanvasRenderingContext2D, cx: number, x0: number, x1: number, y: number, f: Frame) => void
+  /** a line's ground behind the head's number or heading where the look draws one (a chip), else the card's */
+  chip?: { fill: string; ink: string }
+  /** For the checks (worker/test/cards-legible-0072-add162.test.ts): every colour a text of each kind of card may lie
+   *  on, the gradients' ends and the ornament's under the text frame. */
+  grounds: { body: string[]; cover: string[]; closing: string[] }
+}
+
+export type Kit = {
+  style: Style
+  /** Arabic script: the cover's title and the headings; the texts; a hadith's text (bold); the short lines (the number,
+   *  the app's name, the source lines) */
+  title: Face
+  body: Face
+  bold: Face
+  meta: Face
+  /** every other script: the texts, and the titles and short lines */
+  latin: Face
+  latinTitle: Face
+  /** the ten drawn here */
+  look?: Look
+}

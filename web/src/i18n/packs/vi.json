@@ -132,7 +132,13 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
-   "web/src/v2/wird/strings.ts#WIRD/bukhariN"
+   "web/src/v2/wird/strings.ts#WIRD/bukhariN",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1552,7 +1558,7 @@
   "moveDown": "Chuyển {name} xuống",
   "shape": "Kích thước",
   "post": "Bài đăng 3:4",
-  "story": "Story",
+  "story": "Tin Instagram",
   "square": "Vuông",
   "style": "Kiểu",
   "manuscript": "Bản chép tay",
@@ -1592,7 +1598,25 @@
   "postsNote": "Một bài đăng Instagram chứa được 20 ảnh, nên các thẻ được làm thành nhiều bài đăng, mỗi bài có bìa và thẻ kết riêng. “Lưu tất cả” lưu hết.",
   "styleTooSmall": "Khung của “{name}” không chứa được một số phần với chữ dễ đọc ở kích thước này, nên các thẻ được làm theo “{other}”.",
   "noStyleHolds": "Không có kiểu nào chứa được một số phần với chữ dễ đọc ở kích thước này; hãy thử kích thước khác.",
-  "continues": "Còn tiếp…"
+  "continues": "Còn tiếp…",
+  "sadu": "Dệt Sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Đêm",
+  "mihrab": "Mihrab",
+  "marble": "Đá cẩm thạch",
+  "desert": "Sa mạc",
+  "simple": "Đơn giản",
+  "dawn": "Bình minh",
+  "oasis": "Ốc đảo",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Cỡ chữ trên thẻ",
+  "sizeNormal": "Bình thường",
+  "sizeLarge": "Lớn",
+  "sizeLarger": "Lớn hơn",
+  "urduFace": "Chữ Urdu",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Đi xa",

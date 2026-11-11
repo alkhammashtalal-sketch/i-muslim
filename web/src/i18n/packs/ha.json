@@ -81,7 +81,12 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
-   "web/src/v2/wird/strings.ts#WIRD/bukhariN"
+   "web/src/v2/wird/strings.ts#WIRD/bukhariN",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1508,7 +1513,7 @@
   "moveDown": "Matsar da {name} ƙasa",
   "shape": "Girma",
   "post": "Wallafa 3:4",
-  "story": "Labari",
+  "story": "Labarin Instagram",
   "square": "Murabba'i",
   "style": "Salo",
   "manuscript": "Rubutun hannu",
@@ -1548,7 +1553,25 @@
   "postsNote": "Wallafa ɗaya ta Instagram tana ɗaukar hotuna 20, don haka an yi katunan a matsayin wallafa da yawa, kowacce da bangonta da katin rufewa. “Adana duka” yana adana su duka.",
   "styleTooSmall": "Firam ɗin “{name}” ba ya iya ɗaukar wasu sassa da rubutu mai sauƙin karatu a wannan girma, don haka an yi katunan da “{other}”.",
   "noStyleHolds": "Babu wani zane da yake ɗaukar wasu sassa da rubutu mai sauƙin karatu a wannan girma; gwada wani girma.",
-  "continues": "Za a ci gaba…"
+  "continues": "Za a ci gaba…",
+  "sadu": "Saƙar Sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Dare",
+  "mihrab": "Mihrabi",
+  "marble": "Marmara",
+  "desert": "Hamada",
+  "simple": "Mai sauƙi",
+  "dawn": "Alfijir",
+  "oasis": "Ƙorama",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Girman rubutu a katunan",
+  "sizeNormal": "Na yau da kullum",
+  "sizeLarge": "Babba",
+  "sizeLarger": "Mafi girma",
+  "urduFace": "Rubutun Urdu",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Tafiya",

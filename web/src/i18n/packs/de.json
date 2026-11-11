@@ -130,7 +130,13 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
-   "web/src/v2/wird/strings.ts#WIRD/rHayd"
+   "web/src/v2/wird/strings.ts#WIRD/rHayd",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1557,7 +1563,7 @@
   "moveDown": "{name} nach unten",
   "shape": "Format",
   "post": "Beitrag 3:4",
-  "story": "Story",
+  "story": "Instagram-Story",
   "square": "Quadrat",
   "style": "Stil",
   "manuscript": "Handschrift",
@@ -1597,7 +1603,25 @@
   "postsNote": "Ein Instagram-Beitrag fasst 20 Fotos, deshalb werden die Karten als mehrere Beiträge erstellt, jeder mit eigenem Titel- und Schlussbild. „Alle speichern“ speichert sie alle.",
   "styleTooSmall": "Der Rahmen von „{name}“ fasst einige Abschnitte in dieser Größe nicht in bequem lesbarer Schrift, deshalb werden die Karten in „{other}“ erstellt.",
   "noStyleHolds": "Kein Design fasst einige Abschnitte in dieser Größe in bequem lesbarer Schrift; versuchen Sie eine andere Größe.",
-  "continues": "Fortsetzung folgt…"
+  "continues": "Fortsetzung folgt…",
+  "sadu": "Sadu-Webmuster",
+  "ruqaa": "Ruqʿa",
+  "night": "Nacht",
+  "mihrab": "Mihrab",
+  "marble": "Marmor",
+  "desert": "Wüste",
+  "simple": "Schlicht",
+  "dawn": "Morgendämmerung",
+  "oasis": "Oase",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Textgröße der Karten",
+  "sizeNormal": "Normal",
+  "sizeLarge": "Groß",
+  "sizeLarger": "Größer",
+  "urduFace": "Urdu-Schrift",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naschī"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Reise",

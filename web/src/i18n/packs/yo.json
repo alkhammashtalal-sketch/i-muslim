@@ -108,7 +108,13 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
-   "web/src/v2/wird/strings.ts#WIRD/bukhariN"
+   "web/src/v2/wird/strings.ts#WIRD/bukhariN",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1528,7 +1534,7 @@
   "moveDown": "Gbe {name} silẹ",
   "shape": "Iwọn",
   "post": "Ifiranṣẹ 3:4",
-  "story": "Itan",
+  "story": "Ìtàn Instagram",
   "square": "Onigun mẹrin",
   "style": "Ara",
   "manuscript": "Iwe afọwọkọ",
@@ -1568,7 +1574,25 @@
   "postsNote": "Ìfiránṣẹ́ Instagram kan máa ń gba àwòrán 20, nítorí náà a ṣe àwọn káàdì ní ìfiránṣẹ́ púpọ̀, ọ̀kọ̀ọ̀kan pẹ̀lú èèpo àti káàdì ìparí tirẹ̀. “Fi gbogbo rẹ pamọ” máa ń fi gbogbo wọn pamọ́.",
   "styleTooSmall": "Fírémù “{name}” kò lè gba àwọn apá kan pẹ̀lú ìkọ̀wé tí ó rọrùn láti kà ní ìwọ̀n yìí, nítorí náà a ṣe àwọn káàdì ní “{other}”.",
   "noStyleHolds": "Kò sí àpẹrẹ kankan tí ó gba àwọn apá kan pẹ̀lú ìkọ̀wé tí ó rọrùn láti kà ní ìwọ̀n yìí; gbìyànjú ìwọ̀n mìíràn.",
-  "continues": "Ó ń tẹ̀síwájú…"
+  "continues": "Ó ń tẹ̀síwájú…",
+  "sadu": "Àṣọ Sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Òru",
+  "mihrab": "Mihrab",
+  "marble": "Òkúta mábìlì",
+  "desert": "Aṣálẹ̀",
+  "simple": "Rírọrùn",
+  "dawn": "Àfẹ̀mọ́jú",
+  "oasis": "Ibi omi ní aṣálẹ̀",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Ìwọ̀n ọ̀rọ̀ lórí káàdì",
+  "sizeNormal": "Déédé",
+  "sizeLarge": "Ńlá",
+  "sizeLarger": "Ńlá jù",
+  "urduFace": "Kíkọ Urdu",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Irin-ajo",

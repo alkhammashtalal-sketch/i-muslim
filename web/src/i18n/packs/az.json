@@ -46,7 +46,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/v2/cards/strings.ts#CARDS/snap"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1473,7 +1474,7 @@
   "moveDown": "Aşağı apar: {name}",
   "shape": "Ölçü",
   "post": "Paylaşım 3:4",
-  "story": "Hekayə",
+  "story": "Instagram hekayəsi",
   "square": "Kvadrat",
   "style": "Üslub",
   "manuscript": "Əlyazma",
@@ -1513,7 +1514,25 @@
   "postsNote": "Bir Instagram paylaşımı 20 şəkil götürür, ona görə kartlar hər birinin öz üz qabığı və son kartı olan bir neçə paylaşım kimi hazırlanıb. «Hamısını saxla» hamısını saxlayır.",
   "styleTooSmall": "«{name}» çərçivəsi bu ölçüdə bəzi bölmələri rahat oxunan yazı ilə tuta bilmir, ona görə kartlar «{other}» ilə hazırlanıb.",
   "noStyleHolds": "Bu ölçüdə heç bir dizayn bəzi bölmələri rahat oxunan yazı ilə tutmur; başqa ölçü sınayın.",
-  "continues": "Davamı var…"
+  "continues": "Davamı var…",
+  "sadu": "Sadu toxuması",
+  "ruqaa": "Riqə",
+  "night": "Gecə",
+  "mihrab": "Mehrab",
+  "marble": "Mərmər",
+  "desert": "Səhra",
+  "simple": "Sadə",
+  "dawn": "Dan",
+  "oasis": "Vaha",
+  "nastaliq": "Nəstəliq",
+  "snap": "Snapchat",
+  "fontSize": "Kartlarda yazı ölçüsü",
+  "sizeNormal": "Adi",
+  "sizeLarge": "Böyük",
+  "sizeLarger": "Daha böyük",
+  "urduFace": "Urdu yazısı",
+  "urduNastaliq": "Nəstəliq",
+  "urduNaskh": "Nəsx"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Səfər",
