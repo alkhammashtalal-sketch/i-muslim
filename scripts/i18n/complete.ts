@@ -47,7 +47,8 @@ export const NOT_SHOWN: { test: RegExp; why: string }[] = [
 ]
 // a lesson file's entry: counted by its line in source.json (and the function pieces by their templates)
 const isLesson = (id: string) => LESSON_FILE.test(id)
-const RECITER = /^web\/src\/config\/recitation\.json#reciters\.\d+\.name\//
+// recitation.json's reciters and those added in 1.3 (recitation-more.json, add-on 0072-add160 §ب3)
+const RECITER = /^web\/src\/config\/recitation(-more)?\.json#reciters\.\d+\.name\//
 // The hadiths the app quotes beside its own lines, and the languages HadeethEnc has each in
 // (scripts/i18n/hadith-langs.mjs): where HadeethEnc lacks the language, the quote's English translation is shown by
 // the sources' rule (CLAUDE.md §4: a hadith in the reader's language from HadeethEnc only), not a gap.
@@ -196,12 +197,16 @@ function readReciterNames(): Record<string, Record<string, string>> {
   const f = path.join(ROOT, 'web/src/config/reciter-names.json')
   if (!fs.existsSync(f)) return {}
   const d = JSON.parse(fs.readFileSync(f, 'utf8')) as { names: Record<string, Record<string, string>> }
-  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/config/recitation.json'), 'utf8')) as { reciters: { read: number }[] }
   const out: Record<string, Record<string, string>> = {}
-  for (const [lang, byRead] of Object.entries(d.names ?? {}))
-    rec.reciters.forEach((r, i) => {
-      if (byRead[String(r.read)]) (out[lang] ??= {})[`web/src/config/recitation.json#reciters.${i}.name/`] = byRead[String(r.read)]
-    })
+  for (const file of ['recitation.json', 'recitation-more.json']) {
+    const f = path.join(ROOT, 'web/src/config', file)
+    if (!fs.existsSync(f)) continue
+    const rec = JSON.parse(fs.readFileSync(f, 'utf8')) as { reciters: { read: number }[] }
+    for (const [lang, byRead] of Object.entries(d.names ?? {}))
+      rec.reciters.forEach((r, i) => {
+        if (byRead[String(r.read)]) (out[lang] ??= {})[`web/src/config/${file}#reciters.${i}.name/`] = byRead[String(r.read)]
+      })
+  }
   return out
 }
 

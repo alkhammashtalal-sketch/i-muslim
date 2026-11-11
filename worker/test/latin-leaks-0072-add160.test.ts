@@ -35,7 +35,14 @@ const KEPT = {
   // mp3quran's own Bengali, Russian, Malayalam and Thai lists write in Latin letters (read ids); Russian 4 is
   // mp3quran's «Абу Бакр Aль Шатри», a Latin «A» inside the Cyrillic, as its list writes it.
   recitersAll: ['hi', 'uz', 'am', 'ta', 'ja'],
-  recitersSome: { bn: [340, 10905], ru: [4, 314, 340, 10905], ml: [10905], th: [10905] } as Record<string, number[]>,
+  // mp3quran writes these names in Latin letters in its own list of the language; with those added in 1.3 (add-on
+  // 0072-add160 §ب3), as its lists of 11 November 2026 give them.
+  recitersSome: {
+    bn: [340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
+    ru: [4, 136, 283, 297, 306, 307, 314, 316, 340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
+    ml: [10904, 10905, 10906, 10908, 10913, 10917, 10918],
+    th: [10904, 10905, 10906, 10908, 10913, 10917, 10918],
+  } as Record<string, number[]>,
 }
 
 describe('the time of day in the reader’s letters (digits.ts timeOptions)', () => {
@@ -118,7 +125,8 @@ describe('what stays in Latin letters, by name', () => {
   })
 
   it('the reciters: Latin names only where mp3quran gives no other (add-on 0072-add158 §1.6)', () => {
-    const rec = JSON.parse(read('web/src/config/recitation.json')).reciters as { read: number; name: { ar: string; en: string } }[]
+    // recitation.json's and those added in 1.3 (recitation-more.json, add-on 0072-add160 §ب3)
+    const rec = [...JSON.parse(read('web/src/config/recitation.json')).reciters, ...JSON.parse(read('web/src/config/recitation-more.json')).reciters] as { read: number; name: { ar: string; en: string } }[]
     const names = JSON.parse(read('web/src/config/reciter-names.json')).names as Record<string, Record<string, string>>
     for (const l of NON_LATIN.filter((x) => x !== 'ar')) {
       const latin = rec.filter((r) => LATIN.test((names[l]?.[String(r.read)] ?? r.name.en).replace(/MP3/g, ''))).map((r) => r.read)

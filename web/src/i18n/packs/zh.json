@@ -577,7 +577,9 @@
   "credit": "诵读：mp3quran.net",
   "creditNamed": "{name} 诵读 · mp3quran.net",
   "reciter": "诵读者",
-  "nowAyah": "第 {n} 节"
+  "nowAyah": "第 {n} 节",
+  "wholeOnly": "仅整章，不逐节跟随",
+  "wholeGroup": "整章诵读"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "经卷页面字体来自"
@@ -2199,6 +2201,11 @@
   "sources.photo-alahmad.take": "他在诵读者页面、收听部分和设置中的照片，裁剪至头肩部，置于白色背景上",
   "sources.photo-alahmad.published": "Wikimedia Commons（维基共享资源）",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná，CC BY-SA 4.0，经由 Wikimedia Commons",
+  "sources.photo-minshawi.name": "穆罕默德·西迪格·明沙维谢赫的照片",
+  "sources.photo-minshawi.take": "他在诵读者页面、收听部分和设置中的照片，裁剪至头肩部，置于白色背景上",
+  "sources.photo-minshawi.prepared": "作者不详",
+  "sources.photo-minshawi.published": "Wikimedia Commons（维基共享资源）",
+  "sources.photo-minshawi.credit": "作者不详，公有领域（埃及），经由 Wikimedia Commons",
   "sources.adhan.take": "按乌姆古拉方法计算礼拜时间，以及朝向方向",
   "sources.wmm.name": "世界地磁模型",
   "sources.wmm.take": "在朝向页面将指南针从磁北校正为真北",

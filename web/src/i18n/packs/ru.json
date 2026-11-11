@@ -599,7 +599,9 @@
   "credit": "Чтение: mp3quran.net",
   "creditNamed": "Читает {name} · mp3quran.net",
   "reciter": "Чтец",
-  "nowAyah": "Аят {n}"
+  "nowAyah": "Аят {n}",
+  "wholeOnly": "Только сура целиком, без отслеживания аятов",
+  "wholeGroup": "Чтение сур целиком"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Шрифты страниц Мусхафа от"
@@ -2257,6 +2259,11 @@
   "sources.photo-alahmad.take": "Его фотография на странице чтецов, в разделе прослушивания и в настройках, обрезанная до головы и плеч и помещённая на белый фон",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, через Wikimedia Commons",
+  "sources.photo-minshawi.name": "Фотография шейха Мухаммада Сиддика аль-Миншави",
+  "sources.photo-minshawi.take": "Его фотография на странице чтецов, в разделе прослушивания и в настройках, обрезанная до головы и плеч и помещённая на белый фон",
+  "sources.photo-minshawi.prepared": "Неизвестный автор",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Неизвестный автор, общественное достояние (Египет), через Wikimedia Commons",
   "sources.adhan.take": "Время молитв по методу Умм аль-Кура и направление киблы",
   "sources.wmm.name": "Мировая магнитная модель",
   "sources.wmm.take": "Исправляет компас с магнитного севера на истинный на экране киблы",

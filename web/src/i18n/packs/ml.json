@@ -600,7 +600,9 @@
   "credit": "പാരായണം: mp3quran.net",
   "creditNamed": "പാരായണം: {name} · mp3quran.net",
   "reciter": "ഖാരിഅ്",
-  "nowAyah": "ആയത്ത് {n}"
+  "nowAyah": "ആയത്ത് {n}",
+  "wholeOnly": "മുഴുവൻ സൂറത്ത് മാത്രം, ആയത്തുകൾ പിന്തുടരാതെ",
+  "wholeGroup": "മുഴുവൻ സൂറത്തിന്റെ പാരായണം"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "മുസ്ഹഫ് പേജ് ഫോണ്ടുകളുടെ സ്രോതസ്സ്:"
@@ -2234,6 +2236,11 @@
   "sources.photo-alahmad.take": "ഖാരിഅ് പേജിലും കേൾക്കൽ ഭാഗത്തും ക്രമീകരണങ്ങളിലും അദ്ദേഹത്തിന്റെ ചിത്രം, തലയും തോളും വരെ മുറിച്ച്, വെള്ള പശ്ചാത്തലത്തിൽ",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, Wikimedia Commons വഴി",
+  "sources.photo-minshawi.name": "ശൈഖ് മുഹമ്മദ് സിദ്ദീഖ് അൽ-മിൻഷാവിയുടെ ചിത്രം",
+  "sources.photo-minshawi.take": "ഖാരിഅ് പേജിലും കേൾക്കൽ ഭാഗത്തും ക്രമീകരണങ്ങളിലും അദ്ദേഹത്തിന്റെ ചിത്രം, തലയും തോളും വരെ മുറിച്ച്, വെള്ള പശ്ചാത്തലത്തിൽ",
+  "sources.photo-minshawi.prepared": "അജ്ഞാത രചയിതാവ്",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "അജ്ഞാത രചയിതാവ്, പൊതുസഞ്ചയം (ഈജിപ്ത്), Wikimedia Commons വഴി",
   "sources.adhan.take": "ഉമ്മുൽ ഖുറാ രീതി പ്രകാരം നമസ്കാര സമയ കണക്കുകൂട്ടലും ഖിബ്‌ലയുടെ ദിശയും",
   "sources.wmm.name": "ലോക കാന്തിക മാതൃക",
   "sources.wmm.take": "ഖിബ്‌ല സ്ക്രീനിൽ കോമ്പസിനെ കാന്തിക വടക്കിൽ നിന്ന് യഥാർത്ഥ വടക്കിലേക്ക് തിരുത്തൽ",

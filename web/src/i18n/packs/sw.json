@@ -639,7 +639,9 @@
   "credit": "Usomaji: mp3quran.net",
   "creditNamed": "Inasomwa na {name} · mp3quran.net",
   "reciter": "Msomaji",
-  "nowAyah": "Aya {n}"
+  "nowAyah": "Aya {n}",
+  "wholeOnly": "Sura nzima tu, bila kufuata aya",
+  "wholeGroup": "Kisomo cha sura nzima"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Fonti za kurasa za Msahafu kutoka"
@@ -2273,6 +2275,11 @@
   "sources.photo-alahmad.take": "Picha yake kwenye ukurasa wa wasomaji, katika sehemu ya kusikiliza na katika mipangilio, imekatwa hadi kichwa na mabega na kuwekwa juu ya mandharinyuma meupe",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, kupitia Wikimedia Commons",
+  "sources.photo-minshawi.name": "Picha ya Sheikh Muhammad Siddiq Al-Minshawi",
+  "sources.photo-minshawi.take": "Picha yake kwenye ukurasa wa wasomaji, katika sehemu ya kusikiliza na katika mipangilio, imekatwa hadi kichwa na mabega na kuwekwa juu ya mandharinyuma meupe",
+  "sources.photo-minshawi.prepared": "Mwandishi asiyejulikana",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Mwandishi asiyejulikana, kikoa cha umma (Misri), kupitia Wikimedia Commons",
   "sources.adhan.take": "Nyakati za Swala kwa njia ya Ummul-Qura, na mwelekeo wa Kibla",
   "sources.wmm.name": "Modeli ya Sumaku ya Dunia",
   "sources.wmm.take": "Husahihisha dira kutoka kaskazini ya sumaku hadi kaskazini halisi kwenye skrini ya Kibla",

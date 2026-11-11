@@ -593,7 +593,9 @@
   "credit": "خوێندنەوە: mp3quran.net",
   "creditNamed": "بە دەنگی {name} · mp3quran.net",
   "reciter": "قورئانخوێن",
-  "nowAyah": "ئایەتی {n}"
+  "nowAyah": "ئایەتی {n}",
+  "wholeOnly": "تەنها سوورەتی تەواو، بەبێ شوێنکەوتنی ئایەتەکان",
+  "wholeGroup": "خوێندنەوەی سوورەتی تەواو"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "فۆنتی لاپەڕەکانی موسحەف لە"
@@ -2227,6 +2229,11 @@
   "sources.photo-alahmad.take": "وێنەکەی لە لاپەڕەی قورئانخوێن و بەشی گوێگرتن و ڕێکخستنەکاندا، بڕدراو بۆ سەر و شان، لەسەر باکگراوندێکی سپی",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná، CC BY-SA 4.0، لە ڕێگەی Wikimedia Commons",
+  "sources.photo-minshawi.name": "وێنەی شێخ محەممەد سدیق مینشاوی",
+  "sources.photo-minshawi.take": "وێنەکەی لە لاپەڕەی قورئانخوێن و بەشی گوێگرتن و ڕێکخستنەکاندا، بڕدراو بۆ سەر و شان، لەسەر باکگراوندێکی سپی",
+  "sources.photo-minshawi.prepared": "نووسەری نەناسراو",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "نووسەری نەناسراو، موڵکی گشتی (میسر)، لە ڕێگەی Wikimedia Commons",
   "sources.adhan.take": "ژماردنی کاتەکانی نوێژ بە ڕێگەی ئوم ئەلقوڕا و ئاراستەی قیبلە",
   "sources.wmm.name": "مۆدێلی موگناتیسیی جیهانی",
   "sources.wmm.take": "ڕاستکردنەوەی قیبلەنما لە باکووری موگناتیسییەوە بۆ باکووری ڕاستەقینە لە شاشەی قیبلەدا",

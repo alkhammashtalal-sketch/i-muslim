@@ -28,19 +28,29 @@ if (process.argv.includes('--fetch'))
     fs.writeFileSync(path.join(RAW, `reciters-${l}.json`), await r.text())
   }
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
-const ar = read(path.join(RAW, 'reciters-ar.json')).reciters
-const reciterOf = new Map(ar.flatMap((x) => x.moshaf.map((m) => [m.id, x.id])))
-const rec = read(path.join(ROOT, 'web/src/config/recitation.json')).reciters
+// The reciters added in 1.3 (web/src/config/recitation-more.json, add-on 0072-add160 §ب3) take their names from the
+// lists read with them (data/sources/mp3quran/reciters-1.3/, scripts/ingest/recitation-more-fetch.mjs); those of
+// recitation.json keep the lists they were written from, so no name already shown changes.
+const SRC = path.join(ROOT, 'data/sources/mp3quran/reciters-1.3')
+const cache = new Map()
+const lists = (dir, mp) => {
+  const k = `${dir}:${mp}`
+  if (!cache.has(k)) cache.set(k, new Map(read(path.join(dir, `reciters-${mp}.json`)).reciters.map((x) => [x.id, x.name.trim()])))
+  return cache.get(k)
+}
+const reciterOfIn = (dir) => new Map(read(path.join(dir, 'reciters-ar.json')).reciters.flatMap((x) => x.moshaf.map((m) => [m.id, x.id])))
+const rec = read(path.join(ROOT, 'web/src/config/recitation.json')).reciters.map((r) => ({ ...r, dir: RAW }))
+const moreFile = path.join(ROOT, 'web/src/config/recitation-more.json')
+if (fs.existsSync(moreFile)) rec.push(...read(moreFile).reciters.map((r) => ({ ...r, dir: SRC })))
+const reciterOf = new Map([RAW, ...(rec.some((r) => r.dir === SRC) ? [SRC] : [])].map((d) => [d, reciterOfIn(d)]))
+const nameIn = (r, mp) => lists(r.dir, mp).get(reciterOf.get(r.dir).get(r.read))
 const names = {}
-for (const [mp, app] of Object.entries(LANGS)) {
-  const list = new Map(read(path.join(RAW, `reciters-${mp}.json`)).reciters.map((x) => [x.id, x.name.trim()]))
+for (const [mp, app] of Object.entries(LANGS))
   for (const r of rec) {
-    const n = list.get(reciterOf.get(r.read))
+    const n = nameIn(r, mp)
     if (n) (names[app] ??= {})[r.read] = n
   }
-}
 for (const l of ARABIC_SCRIPT) names[l] = Object.fromEntries(rec.map((r) => [r.read, r.name.ar]))
-const eng = new Map(read(path.join(RAW, 'reciters-eng.json')).reciters.map((x) => [x.id, x.name.trim()]))
-for (const l of LATIN_AS_ENGLISH) names[l] = Object.fromEntries(rec.map((r) => [r.read, eng.get(reciterOf.get(r.read)) ?? r.name.en]))
+for (const l of LATIN_AS_ENGLISH) names[l] = Object.fromEntries(rec.map((r) => [r.read, nameIn(r, 'eng') ?? r.name.en]))
 fs.writeFileSync(path.join(ROOT, 'web/src/config/reciter-names.json'), JSON.stringify({ _about: 'scripts/ingest/reciter-names.mjs: the reciters’ names as mp3quran.net writes them in each language (/reciters?language=), by read id. Pashto and Central Kurdish: the Arabic name (mp3quran’s own). Hindi, Uzbek, Amharic, Tamil and Japanese: mp3quran’s English name, in Latin letters (add-on 0072-add158 §1.6: no list of theirs, and neither QuranEnc nor HadeethEnc publishes these names).', names }, null, 1) + '\n')
 console.log(Object.entries(names).map(([l, v]) => `${l} ${Object.keys(v).length}`).join(', '))

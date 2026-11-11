@@ -621,7 +621,9 @@
   "credit": "Učenje: mp3quran.net",
   "creditNamed": "Uči {name} · mp3quran.net",
   "reciter": "Učač",
-  "nowAyah": "Ajet {n}"
+  "nowAyah": "Ajet {n}",
+  "wholeOnly": "Samo cijela sura, bez praćenja ajeta",
+  "wholeGroup": "Učenje cijelih sura"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Fontovi stranica Mushafa od"
@@ -2267,6 +2269,11 @@
   "sources.photo-alahmad.take": "Njegova fotografija na stranici učača, u dijelu za slušanje i u postavkama, izrezana na glavu i ramena i postavljena na bijelu pozadinu",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, preko Wikimedia Commons",
+  "sources.photo-minshawi.name": "Fotografija šejha Muhammeda Siddika el-Minšavija",
+  "sources.photo-minshawi.take": "Njegova fotografija na stranici učača, u dijelu za slušanje i u postavkama, izrezana na glavu i ramena i postavljena na bijelu pozadinu",
+  "sources.photo-minshawi.prepared": "Nepoznati autor",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Nepoznati autor, javno vlasništvo (Egipat), preko Wikimedia Commons",
   "sources.adhan.take": "Namaska vremena metodom Ummul-Kura i smjer kible",
   "sources.wmm.name": "Svjetski magnetni model",
   "sources.wmm.take": "Ispravlja kompas s magnetnog na stvarni sjever na ekranu kible",

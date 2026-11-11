@@ -931,6 +931,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/abdulbadi-ghailan/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/abdulbari-muhammad/r1/": {
    "status": 200,
    "ok": true
@@ -947,11 +951,43 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/abdulelah-aoun/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/abdulhadi-kanakeri/r1/": {
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/abdulkareem-hazmi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-abdal/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-basfar/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/abdullah-buaijan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-juhani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-kamel/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdullah-kandari/r1/": {
    "status": 200,
    "ok": true
   },
@@ -971,11 +1007,23 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/abdullah-qarafi/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/": {
    "status": 200,
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/abdulmohsen-obaikan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulmohsen-qasim/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrahman-badr/r1/": {
    "status": 200,
    "ok": true
   },
@@ -987,11 +1035,19 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/abdulrahman-shahat/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/": {
    "status": 200,
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/001.mp3": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/abdulrahman-suwayid/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1012,6 +1068,10 @@
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/adel-kalbani/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1063,6 +1123,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/ahmad-humaid/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/ahmad-masarawi/r1/": {
    "status": 200,
    "ok": true
@@ -1083,6 +1147,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/ahmad-suwailem/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/ahmad-tarabulsi/r1/": {
    "status": 200,
    "ok": true
@@ -1092,6 +1160,10 @@
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/akram-alaqmi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1107,7 +1179,23 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/ali-souissi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/alijon-hamdan/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/anas-emadi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/asim-luhaidan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/badr-turki/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1123,11 +1211,19 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/faisal-hajri/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/fares-abbad/r1/": {
    "status": 200,
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/fateh-zubair/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/fouad-khamiri/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1139,6 +1235,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/hashim-abudalal/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/hassan-daghriri/r1/": {
    "status": 200,
    "ok": true
@@ -1147,7 +1247,15 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/hatem-waer/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/hicham-lharraz/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ibrahim-akhdar/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1160,6 +1268,10 @@
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/ibrahim-dosari/r2/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/ibrahim-jormy/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1183,6 +1295,14 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/junaid-abdullah/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/": {
    "status": 200,
    "ok": true
@@ -1203,11 +1323,35 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/khalid-ziyadi/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/khalifa-tunaiji/r1/": {
    "status": 200,
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/maher-shakhashiro/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mahmoud-abdulhakam/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mahmoud-banna/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mahmoud-harfoush/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1223,7 +1367,15 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/mahmoud-rifai/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/majed-zamil/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/malallah-jaber/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1239,7 +1391,15 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/moeedh-harthi/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/muftah-saltani/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muftah-saltani/r3/": {
    "status": 200,
    "ok": true
   },
@@ -1267,6 +1427,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/muhammad-ayyub/r2/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/muhammad-bukhait/r1/": {
    "status": 200,
    "ok": true
@@ -1275,11 +1439,43 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/muhammad-faqih/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/muhammad-iraoui/r1/": {
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/muhammad-khalil/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-khan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-minshawi/r2/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-minshawi/r3/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-muhaisni/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1303,6 +1499,50 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/muhammad-tablawi/r2/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/muhammad-zubaidi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/musa-bilal/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mustafa-azzawi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/mustafa-lahouni/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/nabil-rifai/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/nadhir-maliki/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/nasser-asfour/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/nasser-majed/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/nasser-qatami/r1/": {
    "status": 200,
    "ok": true
@@ -1316,6 +1556,10 @@
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/okasha-kameny/r2/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/omar-duraiwiz/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1339,7 +1583,15 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/rami-duais/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saad-muqrin/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1351,11 +1603,23 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/saber-abdulhakam/r2/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/saber-abdulhakam/r3/": {
    "status": 200,
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/saber-abdulhakam/r4/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saber-abdulhakam/r5/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saber-abdulhakam/r6/": {
    "status": 200,
    "ok": true
   },
@@ -1395,6 +1659,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/saleh-quraishi/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/saleh-sahood/r1/": {
    "status": 200,
    "ok": true
@@ -1403,7 +1671,19 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/salman-siddiq/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/saud-shuraim/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/sayed-hashemi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1427,6 +1707,10 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/yahya-hawwa/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/yassen-jazairi/r1/": {
    "status": 200,
    "ok": true
@@ -1435,11 +1719,27 @@
    "status": 200,
    "ok": true
   },
+  "https://cdn.mp3quran.net/audio/yasser-qurashi/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/yasser-salama/r1/": {
+   "status": 200,
+   "ok": true
+  },
   "https://cdn.mp3quran.net/audio/younes-souilass/r1/": {
    "status": 200,
    "ok": true
   },
   "https://cdn.mp3quran.net/audio/yousef-ahmad/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/yousef-aidarous/r1/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://cdn.mp3quran.net/audio/yousef-shoaey/r1/": {
    "status": 200,
    "ok": true
   },
@@ -1498,6 +1798,10 @@
    "ok": true
   },
   "https://commons.wikimedia.org/wiki/File:DrAhmedNeinaa.jpg": {
+   "status": 200,
+   "ok": true
+  },
+  "https://commons.wikimedia.org/wiki/File:Elminshwey.jpg": {
    "status": 200,
    "ok": true
   },

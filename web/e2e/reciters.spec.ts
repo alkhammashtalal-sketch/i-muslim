@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test'
 import create from './fixtures/answer-create.json' with { type: 'json' }
 import config from '../src/config/recitation.json' with { type: 'json' }
+import { ALL_RECITERS } from './helpers/all-reciters'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
 import { textView } from './helpers/text-view'
@@ -29,7 +30,7 @@ test('the Mushaf: «تغيير القارئ» under «استمع» (reply 0047 �
 
   await page.locator('.listen-bar .listen-reciter').click()
   const picker = page.locator('dialog.sheet[open]', { has: page.locator('.np-picker') })
-  await expect(picker.locator('.np-pick')).toHaveCount(config.reciters.length)
+  await expect(picker.locator('.np-pick')).toHaveCount(ALL_RECITERS.length)
   await expect(picker.locator('.np-pick[aria-pressed="true"]')).toContainText(first.name.ar)
   await picker.locator('.np-pick', { hasText: second.name.ar }).click()
   await expect(picker).toHaveCount(0)

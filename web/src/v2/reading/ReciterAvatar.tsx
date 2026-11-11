@@ -9,6 +9,7 @@ import nauina from './photos/ahmad-nauina.jpg'
 import taher from './photos/shirazad-taher.jpg'
 import abdulhakam from './photos/saber-abdulhakam.jpg'
 import alahmad from './photos/abdulaziz-alahmad.jpg'
+import minshawi from './photos/muhammad-alminshawi.jpg'
 import './ReciterAvatar.css'
 
 /** The reciters' photos (reply 0047 §1; CLAUDE.md §8: real photos of reciters with a known licence and its credit), by
@@ -20,8 +21,10 @@ import './ReciterAvatar.css'
  *  Abdulbasit Abdulsamad from an archive portrait on assabile.com, by Talal's decision and on his responsibility, its
  *  licence not required (0055-add1). Then four more from Wikimedia Commons, each an author's own work under the
  *  licence its page states (add-on 0072-add62 §3, read 1 November 2026; docs/sources-quran-reader.md): Ahmad Nauina,
- *  Shirazad Taher, Saber Abdulhakam and Abdulaziz Al-Ahmad (CC BY-SA 4.0; the cuts stay under it). The initial stays
- *  for a reciter without a photo. Credits on «المصادر والشكر». */
+ *  Shirazad Taher, Saber Abdulhakam and Abdulaziz Al-Ahmad (CC BY-SA 4.0; the cuts stay under it). Muhammad Siddiq
+ *  al-Minshawi (add-on 0072-add160 §ب3, read 11 November 2026): an archive portrait on Commons, its author unknown, in
+ *  the public domain in Egypt and the US by its page ({{PD-Egypt}}). The initial stays for a reciter without a photo.
+ *  Credits on «المصادر والشكر». */
 export const RECITER_PHOTOS: Partial<Record<number, string>> = {
   86: qatami,
   54: sudais,
@@ -33,12 +36,14 @@ export const RECITER_PHOTOS: Partial<Record<number, string>> = {
   38: taher,
   39: abdulhakam,
   55: alahmad,
+  112: minshawi,
 }
 
 /** A reciter's circle (board RecitersFav): his photo where there is one, else the initial of his name in a medallion.
  *  His name is always written beside it, so the circle is hidden from screen readers. */
 export function ReciterAvatar({ reciter, small = false, large = false }: { reciter: Reciter; small?: boolean; large?: boolean }) {
-  const photo = RECITER_PHOTOS[reciter.read]
+  // Another recording of the same reciter (add-on 0072-add160 §ب3) shows his photo too.
+  const photo = RECITER_PHOTOS[reciter.read] ?? (reciter.like ? RECITER_PHOTOS[reciter.like] : undefined)
   return (
     <span className={`rd-avatar${photo ? ' has-photo' : ''}${small ? ' is-small' : ''}${large ? ' is-large' : ''}`} aria-hidden="true" data-photo={photo ? reciter.read : undefined}>
       {photo ? <img src={photo} alt="" width={48} height={48} decoding="async" draggable={false} /> : reciter.name.ar.trim().charAt(0)}

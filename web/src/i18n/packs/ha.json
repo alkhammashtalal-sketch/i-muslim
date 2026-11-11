@@ -648,7 +648,9 @@
   "credit": "Karatu: mp3quran.net",
   "creditNamed": "Muryar {name} · mp3quran.net",
   "reciter": "Mai karatu",
-  "nowAyah": "Aya {n}"
+  "nowAyah": "Aya {n}",
+  "wholeOnly": "Cikakkiyar sura kawai, ba tare da bin ayoyi ba",
+  "wholeGroup": "Karatun cikakkiyar sura"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Rubutun haruffan shafukan Mus'hafi daga"
@@ -2282,6 +2284,11 @@
   "sources.photo-alahmad.take": "Hotonsa a shafin makaranta, a sashen sauraro da kuma a saituna, an yanke shi zuwa kai da kafaɗu kuma an ɗora shi a kan farin bango",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, ta hanyar Wikimedia Commons",
+  "sources.photo-minshawi.name": "Hoton Shaikh Muhammad Siddiq Al-Minshawi",
+  "sources.photo-minshawi.take": "Hotonsa a shafin makaranta, a sashen sauraro da kuma a saituna, an yanke shi zuwa kai da kafaɗu kuma an ɗora shi a kan farin bango",
+  "sources.photo-minshawi.prepared": "Marubucin da ba a sani ba",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Marubucin da ba a sani ba, mallakar jama’a (Masar), ta hanyar Wikimedia Commons",
   "sources.adhan.take": "Lokutan sallah bisa hanyar Ummul Ƙura, da inda alƙibla take",
   "sources.wmm.name": "Samfurin Maganaɗisun Duniya",
   "sources.wmm.take": "Yana gyara kamfas daga arewa ta maganaɗisu zuwa arewa ta gaskiya a allon alƙibla",

@@ -22,7 +22,7 @@ import {
   useDownloads,
 } from '../../quran/downloads'
 import { DOWNLOADS } from '../../quran/download-strings'
-import { allReciters, reciterLabel, useOnline, useReciter } from '../../quran/recitation'
+import { allReciters, isAddedReciter, reciterLabel, useOnline, useReciter } from '../../quran/recitation'
 import { QF_NO_OFFLINE } from '../../quran/qf-strings'
 import { navigate } from '../../quran/route'
 import { ReciterAvatar } from './ReciterAvatar'
@@ -45,6 +45,8 @@ export function SuraDownload({ sura }: { sura: number }) {
   const here = isDownloaded(reciter.read, sura)
   const mine = d.job && d.job.read === reciter.read && d.job.sura === sura ? d.job : null
   const failed = d.failed?.read === reciter.read && d.failed.sura === sura
+  // A reciter added in 1.3 (add-on 0072-add160 §ب3) is heard by streaming only for now: no download offered.
+  if (isAddedReciter(reciter)) return null
   // A Quran Foundation reciter while Content Sync is not open to us: said plainly, and no button (add-on 0072-add71 §1).
   if (reciter.qf && !reciter.offline && !here)
     return (
@@ -113,6 +115,7 @@ export function MushafDownload() {
   const rangeHave = q?.all ? q.all.filter((x) => isDownloaded(reciter.read, x)).length : 0
   const suraName = (n: number) => suras?.find((x) => x.n === n)?.name ?? num(n)
   const busy = !online || !!d.job
+  if (isAddedReciter(reciter)) return null // streaming only for now (add-on 0072-add160 §ب3)
   if (reciter.qf && !reciter.offline && !have)
     return (
       <section className="rd-card dl-card" data-testid="mushaf-download">

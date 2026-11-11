@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/recitation.json' with { type: 'json' }
+import { ALL_RECITERS } from './helpers/all-reciters'
 import { DISPLAY } from '../src/v2/reading/display-strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { check } from './fit-check'
@@ -130,7 +131,7 @@ test('§6 the reciters: the larger list, the search, the star first in the playe
   await readerApi(page)
   await fakeRecitation(page)
   await page.goto('/quran/reciters?lang=ar')
-  await expect(page.locator('.rd-reciter')).toHaveCount(config.reciters.length)
+  await expect(page.locator('.rd-reciter')).toHaveCount(ALL_RECITERS.length)
   const last = config.reciters[config.reciters.length - 1]
   await page.locator('#reciter-q').fill(last.name.ar.split(' ').slice(-1)[0])
   await expect(page.locator('.rd-reciter', { hasText: last.name.ar })).toBeVisible()

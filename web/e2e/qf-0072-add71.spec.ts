@@ -2,6 +2,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/recitation.json' with { type: 'json' }
+import { ALL_RECITERS } from './helpers/all-reciters'
+// Quran Foundation's al-Shuraim: mp3quran's is on the list too since 1.3 (add-on 0072-add160 §ب3), with his riwaya
+// line; QF's row has none.
+const qfShuraim = (page: import('@playwright/test').Page) => page.locator('.rd-reciter', { hasText: 'سعود الشريم', hasNot: page.locator('.rd-row-sub') })
 import { fakeRecitation } from './helpers/fake-recitation'
 import { routeCdn } from './helpers/packages'
 
@@ -101,9 +105,9 @@ test.describe('flag off (the default): nothing changes', () => {
   test('«القرّاء»: mp3quran\'s list alone, no Quran Foundation line', async ({ page }) => {
     const asked = await api(page, 'off')
     await page.goto('/quran/reciters?lang=ar')
-    await expect(page.locator('.rd-reciter')).toHaveCount(config.reciters.length)
+    await expect(page.locator('.rd-reciter')).toHaveCount(ALL_RECITERS.length)
     await page.waitForTimeout(500)
-    await expect(page.locator('.rd-reciter')).toHaveCount(config.reciters.length)
+    await expect(page.locator('.rd-reciter')).toHaveCount(ALL_RECITERS.length)
     await expect(page.getByTestId('qf-reciters-credit')).toHaveCount(0)
     expect(asked).toEqual(['/api/qf/extras'])
   })
@@ -131,8 +135,8 @@ test.describe('flag on: they appear', () => {
   test('«القرّاء»: the Quran Foundation reciters after mp3quran\'s, with the credit line', async ({ page }) => {
     await api(page, 'on')
     await page.goto('/quran/reciters?lang=ar')
-    await expect(page.locator('.rd-reciter')).toHaveCount(config.reciters.length + 2)
-    await expect(page.locator('.rd-reciter', { hasText: 'سعود الشريم' })).toBeVisible()
+    await expect(page.locator('.rd-reciter')).toHaveCount(ALL_RECITERS.length + 2)
+    await expect(qfShuraim(page)).toBeVisible()
     await expect(page.getByTestId('qf-reciters-credit')).toContainText('Quran Foundation')
     if (SHOTS) {
       await page.getByTestId('qf-reciters-credit').scrollIntoViewIfNeeded()
@@ -148,7 +152,7 @@ test.describe('flag on: they appear', () => {
       return r.fulfill({ status: 200, contentType: 'audio/mpeg', body: fs.readFileSync(path.join(import.meta.dirname, 'fixtures/silence-8s.mp3')) })
     })
     await page.goto('/quran/reciters?lang=ar')
-    await page.locator('.rd-reciter', { hasText: 'سعود الشريم' }).locator('.rd-reciter-pick').click()
+    await qfShuraim(page).locator('.rd-reciter-pick').click()
     // Content Sync not open (QF_SYNC off): no download, said plainly.
     await expect(page.getByTestId('qf-no-offline')).toContainText('للاستماع بالاتصال فقط')
     if (SHOTS) await page.getByTestId('mushaf-download').screenshot({ path: path.join(SHOTS, 'd-no-offline-ar.png') })

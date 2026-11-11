@@ -678,7 +678,9 @@
   "credit": "Pagbigkas: mp3quran.net",
   "creditNamed": "Binigkas ni {name} · mp3quran.net",
   "reciter": "Mambibigkas",
-  "nowAyah": "Talata {n}"
+  "nowAyah": "Talata {n}",
+  "wholeOnly": "Buong kabanata lamang, nang hindi sinusundan ang mga talata",
+  "wholeGroup": "Pagbigkas ng buong kabanata"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Mga font ng pahina ng Muṣḥaf mula sa"
@@ -2312,6 +2314,11 @@
   "sources.photo-alahmad.take": "Ang larawan niya sa pahina ng mga mambibigkas, sa bahagi ng pakikinig at sa mga setting, pinutol hanggang ulo at balikat at inilagay sa puting likuran",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, sa pamamagitan ng Wikimedia Commons",
+  "sources.photo-minshawi.name": "Larawan ni Shaykh Muhammad Siddiq Al-Minshawi",
+  "sources.photo-minshawi.take": "Ang larawan niya sa pahina ng mga mambibigkas, sa bahagi ng pakikinig at sa mga setting, pinutol hanggang ulo at balikat at inilagay sa puting likuran",
+  "sources.photo-minshawi.prepared": "Hindi kilalang may-akda",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Hindi kilalang may-akda, pampublikong pag-aari (Ehipto), sa pamamagitan ng Wikimedia Commons",
   "sources.adhan.take": "Mga oras ng ṣalāh ayon sa paraang Umm al-Qura, at ang direksiyon ng qiblah",
   "sources.wmm.name": "World Magnetic Model",
   "sources.wmm.take": "Itinatama ang compass mula sa magnetikong hilaga tungo sa tunay na hilaga sa screen ng qiblah",

@@ -4,7 +4,7 @@ import { useI18n } from '../i18n'
 import { fmt, numFmt } from './format'
 import {
   SHOW_RECITER_NAME,
-  hasRecitation,
+  hasSuraRecitation,
   pause,
   play,
   playableOffline,
@@ -16,6 +16,7 @@ import {
   useOnline,
   useRecitation,
   useReciter,
+  wholeOnly,
   type RecitationState,
 } from './recitation'
 import { RECITATION } from './recitation-strings'
@@ -158,9 +159,13 @@ export function ListenBar({ sura, ayat, name, onOpenAyah }: { sura: number; ayat
     window.addEventListener('recitation-next-sura', go)
     return () => window.removeEventListener('recitation-next-sura', go)
   }, [])
-  if (!hasRecitation(sura) || !ayat.length) return null
+  useReciter() // the bar follows a reciter chosen from its own picker
+  if (!hasSuraRecitation(sura) || !ayat.length) return null
+  // A sura this voice has as a whole only (add-on 0072-add160 §ب3): «استمع» plays it from its start, labelled, with no
+  // ayah followed; the ayah options («خيارات التلاوة», «الآية ٥ من ٨») are not offered for it.
+  const whole = wholeOnly(sura)
   const r = { sura, from: 1, to: ayat.length }
-  const on = (s.status === 'playing' || s.status === 'paused') && s.sura === sura
+  const on = (s.status === 'playing' || s.status === 'paused') && s.sura === sura && !s.whole
   const num = numFmt(lang)
   return (
     <div className="listen listen-bar">
@@ -170,15 +175,22 @@ export function ListenBar({ sura, ayat, name, onOpenAyah }: { sura: number; ayat
         {fmt(WORD[lang].listenHint, { listen: t.listen })}
       </p>
       <Buttons r={r} label={t.listen} />
-      <button type="button" className="btn listen-player" onClick={() => setSheet('player')} aria-haspopup="dialog">
-        {p.open}
-      </button>
+      {!whole && (
+        <button type="button" className="btn listen-player" onClick={() => setSheet('player')} aria-haspopup="dialog">
+          {p.open}
+        </button>
+      )}
       <button type="button" className="text-link listen-reciter" onClick={() => setSheet('reciter')} aria-haspopup="dialog">
         {p.changeReciter}
       </button>
       {on && (
         <p className="small listen-now" aria-hidden="true">
           {fmt(p.ayahOf, { n: num(s.aya - s.from + 1), m: num(s.to - s.from + 1) })}
+        </p>
+      )}
+      {whole && (
+        <p className="small listen-now" data-testid="listen-whole">
+          {t.wholeOnly}
         </p>
       )}
       <SuraDownload sura={sura} />

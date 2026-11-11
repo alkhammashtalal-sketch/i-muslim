@@ -595,7 +595,9 @@
   "credit": "การอ่าน: mp3quran.net",
   "creditNamed": "อ่านโดย {name} · mp3quran.net",
   "reciter": "ผู้อ่าน",
-  "nowAyah": "อายะฮ์ที่ {n}"
+  "nowAyah": "อายะฮ์ที่ {n}",
+  "wholeOnly": "ทั้งสูเราะฮ์เท่านั้น โดยไม่ติดตามอายะฮ์",
+  "wholeGroup": "การอ่านทั้งสูเราะฮ์"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "แบบอักษรหน้ามุศหัฟจาก"
@@ -2217,6 +2219,11 @@
   "sources.photo-alahmad.take": "ภาพของท่านในหน้าผู้อ่าน ส่วนการฟัง และการตั้งค่า ตัดเหลือศีรษะและไหล่ และวางบนพื้นหลังสีขาว",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0 ผ่าน Wikimedia Commons",
+  "sources.photo-minshawi.name": "ภาพของเชคมุฮัมมัด ศิดดีก อัลมินชาวี",
+  "sources.photo-minshawi.take": "ภาพของท่านในหน้าผู้อ่าน ส่วนการฟัง และการตั้งค่า ตัดเหลือศีรษะและไหล่ และวางบนพื้นหลังสีขาว",
+  "sources.photo-minshawi.prepared": "ผู้สร้างสรรค์ที่ไม่ทราบชื่อ",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "ผู้สร้างสรรค์ที่ไม่ทราบชื่อ, สาธารณสมบัติ (อียิปต์) ผ่าน Wikimedia Commons",
   "sources.adhan.take": "การคำนวณเวลาละหมาดตามวิธีอุมมุลกุรอ และทิศกิบลัต",
   "sources.wmm.name": "แบบจำลองสนามแม่เหล็กโลก",
   "sources.wmm.take": "แก้เข็มทิศจากทิศเหนือแม่เหล็กเป็นทิศเหนือจริงในหน้าจอกิบลัต",

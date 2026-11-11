@@ -674,7 +674,9 @@
   "credit": "Kika: mp3quran.net",
   "creditNamed": "Oluka: {name} · mp3quran.net",
   "reciter": "Oluka",
-  "nowAyah": "Aaya {n}"
+  "nowAyah": "Aaya {n}",
+  "wholeOnly": "Gbogbo suura nikan, láìtẹ̀lé àwọn aaya",
+  "wholeGroup": "Kíkà gbogbo suura"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Awọn fọọnti oju-iwe Mus-haf lati"
@@ -2296,6 +2298,11 @@
   "sources.photo-alahmad.take": "Aworan rẹ lori oju-iwe awọn oluka, ninu abala igbọran ati ninu eto, ti a ge ku si ori ati ejika ti a si fi si ori ẹhin funfun",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, nipasẹ Wikimedia Commons",
+  "sources.photo-minshawi.name": "Aworan Sheikh Muhammad Siddiq Al-Minshawi",
+  "sources.photo-minshawi.take": "Aworan rẹ lori oju-iwe awọn oluka, ninu abala igbọran ati ninu eto, ti a ge ku si ori ati ejika ti a si fi si ori ẹhin funfun",
+  "sources.photo-minshawi.prepared": "Onkọwe ti a ko mọ",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Onkọwe ti a ko mọ, ohun-ini gbogbo eniyan (Íjíbítì), nipasẹ Wikimedia Commons",
   "sources.adhan.take": "Awọn akoko irun nipasẹ ọna Umm al-Qura, ati itọsọna Qibla",
   "sources.wmm.name": "World Magnetic Model",
   "sources.wmm.take": "O n ṣatunṣe kọmpasi lati ariwa oofa si ariwa gidi loju iboju Qibla",

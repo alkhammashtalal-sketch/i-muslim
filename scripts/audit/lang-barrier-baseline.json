@@ -52,6 +52,7 @@
  ],
  "written": "2026-11-11",
  "skipped": [],
+ "raised": "2026-11-11, reciters-1.3 (add-on 0072-add160 §ب3), for the coordinator to accept or refuse: ui latinLeak raised by exactly the names of the 75 reciters added, in Latin letters where mp3quran has no list of the language (hi, uz, am, ta, ja: +75 each, add-on 0072-add158 §1.6) or writes them in Latin in its own list (bn +6, ru +12, ml +6, th +6). No other count changed; none fell.",
  "counts": {
   "ar": {
    "ayah": {
@@ -920,7 +921,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 4
+    "latinLeak": 10
    },
    "notifications": {
     "englishOnly": 0,
@@ -1018,7 +1019,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 89
+    "latinLeak": 164
    },
    "notifications": {
     "englishOnly": 0,
@@ -1214,7 +1215,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 5
+    "latinLeak": 17
    },
    "notifications": {
     "englishOnly": 0,
@@ -1802,7 +1803,7 @@
     "englishOnly": 3,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 88
+    "latinLeak": 163
    },
    "notifications": {
     "englishOnly": 0,
@@ -2096,7 +2097,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 87
+    "latinLeak": 162
    },
    "notifications": {
     "englishOnly": 0,
@@ -2390,7 +2391,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 88
+    "latinLeak": 163
    },
    "notifications": {
     "englishOnly": 0,
@@ -2488,7 +2489,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 2
+    "latinLeak": 8
    },
    "notifications": {
     "englishOnly": 0,
@@ -2684,7 +2685,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 3
+    "latinLeak": 9
    },
    "notifications": {
     "englishOnly": 0,
@@ -2880,7 +2881,7 @@
     "englishOnly": 5,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 88
+    "latinLeak": 163
    },
    "notifications": {
     "englishOnly": 0,

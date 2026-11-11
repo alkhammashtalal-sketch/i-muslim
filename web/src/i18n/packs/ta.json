@@ -600,7 +600,9 @@
   "credit": "ஓதுதல்: mp3quran.net",
   "creditNamed": "ஓதுபவர் {name} · mp3quran.net",
   "reciter": "காரி",
-  "nowAyah": "வசனம் {n}"
+  "nowAyah": "வசனம் {n}",
+  "wholeOnly": "முழு அத்தியாயம் மட்டும், வசனங்களைப் பின்தொடராமல்",
+  "wholeGroup": "முழு அத்தியாய ஓதல்"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "முஸ்ஹஃப் பக்க எழுத்துருக்களின் மூலம்:"
@@ -2234,6 +2236,11 @@
   "sources.photo-alahmad.take": "காரி பக்கம், கேட்கும் பகுதி மற்றும் அமைப்புகளில் அவரது படம், தலையும் தோள்களும் வரை வெட்டப்பட்டு வெள்ளைப் பின்னணியில்",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, Wikimedia Commons வழியாக",
+  "sources.photo-minshawi.name": "ஷைக் முஹம்மது சித்தீக் அல்-மின்ஷாவி அவர்களின் படம்",
+  "sources.photo-minshawi.take": "காரி பக்கம், கேட்கும் பகுதி மற்றும் அமைப்புகளில் அவரது படம், தலையும் தோள்களும் வரை வெட்டப்பட்டு வெள்ளைப் பின்னணியில்",
+  "sources.photo-minshawi.prepared": "அறியப்படாத ஆசிரியர்",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "அறியப்படாத ஆசிரியர், பொதுக் களம் (எகிப்து), Wikimedia Commons வழியாக",
   "sources.adhan.take": "உம்முல் குரா முறைப்படி தொழுகை நேரக் கணக்கீடும் கிப்லா திசையும்",
   "sources.wmm.name": "உலகக் காந்தப்புல மாதிரி",
   "sources.wmm.take": "கிப்லா திரையில் திசைகாட்டியைக் காந்த வடக்கிலிருந்து உண்மை வடக்கிற்குத் திருத்துதல்",

@@ -4,6 +4,7 @@ import { foldArabic, fmt } from '../../quran/format'
 import { navigate } from '../../quran/route'
 import { reciterLabel, setReciter, useAllReciters, useReciter, type Reciter } from '../../quran/recitation'
 import { QF_RECITERS_NOTE } from '../../quran/qf-strings'
+import { RECITATION } from '../../quran/recitation-strings'
 import { IcSearch, IcStar } from './icons'
 import { RIWAYA } from './meta'
 import { ReciterAvatar } from './ReciterAvatar'
@@ -33,7 +34,11 @@ export function Reciters() {
   }
   const shown = RECITERS.filter(match)
   const favs = shown.filter((x) => favReciters.includes(x.read))
-  const rest = filter === 'fav' ? [] : shown.filter((x) => !favReciters.includes(x.read))
+  // Those heard by whole suras only (add-on 0072-add160 §ب3) in a group of their own after the others, labelled.
+  const isWhole = (x: Reciter) => !x.suras.length && !!x.whole?.length
+  const others = filter === 'fav' ? [] : shown.filter((x) => !favReciters.includes(x.read))
+  const rest = others.filter((x) => !isWhole(x))
+  const wholes = others.filter(isWhole)
 
   const row = (x: Reciter) => {
     const fav = favReciters.includes(x.read)
@@ -48,6 +53,13 @@ export function Reciters() {
             {RIWAYA[x.read] && (
               <span className="rd-row-sub" lang="ar">
                 {RIWAYA[x.read]}
+                {x.style && x.style !== 'مرتل' && ` · ${x.style}`}
+              </span>
+            )}
+            {isWhole(x) && (
+              // A long word at large text sizes breaks rather than overflow (the fit check, quran-reader-add60.spec.ts).
+              <span className="rd-row-sub" style={{ overflowWrap: 'anywhere' }}>
+                {RECITATION[lang].wholeOnly}
               </span>
             )}
           </span>
@@ -107,6 +119,14 @@ export function Reciters() {
             {r.allReciters}
           </h2>
           {rest.map(row)}
+        </section>
+      )}
+      {wholes.length > 0 && (
+        <section className="rd-card" style={{ padding: '0 14px 4px' }} aria-labelledby="rec-whole" data-testid="reciters-whole">
+          <h2 className="rd-group-title" id="rec-whole">
+            {RECITATION[lang].wholeGroup}
+          </h2>
+          {wholes.map(row)}
         </section>
       )}
       {shown.length === 0 && <p className="rd-empty">{r.noReciters}</p>}

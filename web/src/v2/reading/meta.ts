@@ -1,15 +1,18 @@
 // Positions in the Mushaf (reply 0032 C), from quran-meta.json (scripts/reading/build-reading.mjs: QuranData of the
 // KSU archive and mp3quran's reads.json). Numbers only; the Quran's text always comes from D1.
 import meta from './quran-meta.json'
+import more from '../../config/recitation-more.json'
 
 export type Pos = [number, number] // [sura, aya]
 export const JUZ = meta.juz as Pos[]
 export const PAGES = meta.pages as Pos[]
 export const SAJDA = meta.sajda as Pos[]
 export const SURA_TYPE = meta.suraType as ('makki' | 'madani' | null)[]
-export const RIWAYA = meta.riwaya as Record<string, string | null>
+// The reciters added in 1.3 (web/src/config/recitation-more.json, add-on 0072-add160 §ب3) carry mp3quran's own labels.
+const added = (k: 'riwaya' | 'style') => Object.fromEntries((more.reciters as { read: number; riwaya?: string; style?: string }[]).map((r) => [String(r.read), r[k] ?? null]))
+export const RIWAYA = { ...(meta.riwaya as Record<string, string | null>), ...added('riwaya') } as Record<string, string | null>
 /** The style of the recording we play, from mp3quran's list («مرتل»; reply 0047 §4). */
-export const STYLE = meta.style as Record<string, string | null>
+export const STYLE = { ...(meta.style as Record<string, string | null>), ...added('style') } as Record<string, string | null>
 
 const cmp = (a: Pos, b: Pos) => a[0] - b[0] || a[1] - b[1]
 /** Index of the last start at or before a position (starts sorted). */
