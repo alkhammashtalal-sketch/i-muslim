@@ -19,7 +19,7 @@ export type TranslationsSummary = {
     | null
   /** HadeethEnc's rows in the language, and its version where data/sources.json names it. */
   hadith: { rows: number; explained: number; version: string | null } | null
-  wbw: 'qul' | null
+  wbw: 'qul' | 'qf' | null
   /** The ayat of the reviewed machine translation of al-Muyassar published in the language (web/public/explain). */
   muyassarMt: number
   /** The audit's counts by group; null where the audit does not measure the language. */

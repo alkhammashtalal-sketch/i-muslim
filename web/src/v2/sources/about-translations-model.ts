@@ -58,6 +58,7 @@ export function aboutModel(o: { c: TranslationsSummary | null; l: TranslationsSu
       human.push({ kind: 'human', id: 'hadeethenc', name: s.hadith, link: site('hadeethenc', c.hadith.version ? `${text(h.name, lang)} · ${versionLabel(c.hadith.version)}` : text(h.name, lang)), count: fmt(s.hadithN, { n: num(c.hadith.rows) }) })
     }
     if (c.wbw === 'qul') human.push({ kind: 'human', id: 'qul', name: s.wbw, link: site('qul', text(src('qul').name, lang)) })
+    else if (c.wbw === 'qf') human.push({ kind: 'human', id: 'qf-wbw', name: s.wbw, link: site('qf', text(src('qf').name, lang)) })
   }
   // The English interface was reviewed by people; the Arabic one is the original.
   if (reviewed && lang !== 'ar') human.push({ kind: 'human', id: 'interface', name: s.interface, note: s.interfaceReviewed })

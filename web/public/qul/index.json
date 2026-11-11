@@ -36,36 +36,43 @@
   "langs": {
    "en": {
     "resource": 92,
+    "name": "English Word by Word Translation",
     "url": "https://qul.tarteel.ai/resources/translation/92",
     "bytes": 1047467
    },
    "ur": {
     "resource": 93,
+    "name": "Urdu wbw translation",
     "url": "https://qul.tarteel.ai/resources/translation/93",
     "bytes": 1633686
    },
    "bn": {
     "resource": 94,
+    "name": "Bengali wbw translation",
     "url": "https://qul.tarteel.ai/resources/translation/94",
     "bytes": 2541544
    },
    "fr": {
     "resource": 95,
+    "name": "French wbw translation",
     "url": "https://qul.tarteel.ai/resources/translation/95",
     "bytes": 1301961
    },
    "id": {
     "resource": 96,
+    "name": "Indonesian wbw translation",
     "url": "https://qul.tarteel.ai/resources/translation/96",
     "bytes": 1205263
    },
    "tr": {
     "resource": 99,
+    "name": "Turkish wbw translation",
     "url": "https://qul.tarteel.ai/resources/translation/99",
     "bytes": 1036025
    },
    "hi": {
     "resource": 44,
+    "name": "Hindi wbw translation",
     "url": "https://qul.tarteel.ai/resources/translation/44",
     "bytes": 2279083
    }

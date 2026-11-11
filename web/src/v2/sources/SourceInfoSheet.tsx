@@ -99,6 +99,13 @@ export function SourceInfoSheet({ source, onClose, status }: { source: Source | 
           {source.via}
         </bdi>,
       ])
+    if (source.resources?.length)
+      rows.push([
+        s.rowResources,
+        <bdi key="resources" dir="ltr" lang="en" data-testid="source-resources">
+          {source.resources.join(' · ')}
+        </bdi>,
+      ])
     const version = versionOf(source, lang, s, status)
     if (version) rows.push([s.rowVersion, version])
     if (source.fetched?.length) rows.push([s.rowFetched, source.fetched.map((d) => dateText(d, lang)).join(' · ')])

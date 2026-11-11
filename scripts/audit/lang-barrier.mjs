@@ -291,8 +291,12 @@ export async function audit(opts = {}) {
     const rows = Math.min(AYAT, l === 'en' ? served.quran.sahih_international : (servedOf[l]?.meanings?.rows ?? 0))
     T.add(l, 'ayah', 'meaning', 'human', rows)
     T.add(l, 'ayah', 'meaning', l === 'en' ? 'arabicOnly' : 'englishOnly', AYAT - rows)
-    // the word by word (web/src/v2/daily/words, add-on 0072-add130 §1.3): QUL's words in the language, else English
-    T.add(l, 'ayah', 'wbw', entry[l].wbw === 'qul' ? 'human' : 'englishOnly', AYAT)
+    // the word by word (the word sheet, web/src/quran/word-meanings.ts; add-on 0072-add130 §1.3, item A7 of 1.3): QUL's
+    // words in the language, or Quran Foundation's (Persian and Tamil, worker/src/qf-wbw.ts, read while the Worker's
+    // QF_WBW is on), else English with the ayah's human meaning beside it (counted in `via`, still a barrier)
+    const ownWbw = entry[l].wbw === 'qul' || entry[l].wbw === 'qf'
+    T.add(l, 'ayah', 'wbw', ownWbw ? 'human' : 'englishOnly', AYAT)
+    if (!ownWbw) T.viaAdd(l, 'ayah.wbw:english-word-beside-human-ayah-meaning', rows)
   }
   T.add('ar', 'ayah', 'meaning', 'human', AYAT)
   T.add('ar', 'ayah', 'wbw', 'human', AYAT)
