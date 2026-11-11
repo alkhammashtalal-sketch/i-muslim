@@ -49,8 +49,10 @@ test('five prayers, each its own adhan from the server, play and stop on the tap
   await page.goto('/today/times')
   for (const p of ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']) await expect(page.getByTestId(`adhan-${p}`)).toBeVisible()
   await expect(page.getByTestId('adhan-sunrise')).toHaveCount(0)
-  await expect(page.getByTestId('adhan-source')).toContainText('Adhan Recordings from Doha, Qatar')
-  await expect(page.getByTestId('adhan-source')).toContainText('Public Domain Mark 1.0')
+  // Arabic (add-on 0072-add160 §أ10): the sentence in Arabic is the link to the collection's page, with no Latin line
+  // under it; the collection's name and mark are on the English page (below) and in «عن التطبيق».
+  await expect(page.getByTestId('adhan-source').getByRole('link')).toHaveAttribute('href', 'https://archive.org/details/adhan.recordings.from.doha.qatar')
+  expect(await page.getByTestId('adhan-source').innerText()).not.toMatch(/[A-Za-z]/)
   // Nothing plays by itself.
   expect(await adhanAudio(page)).toBeNull()
   if (SHOTS) {
@@ -80,10 +82,12 @@ test('five prayers, each its own adhan from the server, play and stop on the tap
 })
 
 for (const width of [320, 390])
-  test(`the source line at ${width} px: «Public Domain Mark 1.0» on one line, nothing past the screen`, async ({ page }) => {
+  test(`the source line at ${width} px (English): «Public Domain Mark 1.0» on one line, nothing past the screen`, async ({ page }) => {
     await page.setViewportSize({ width, height: 844 })
     await asIosApp(page)
-    await page.goto('/today/times')
+    // the Latin line is the English page's (add-on 0072-add160 §أ10)
+    await page.goto('/today/times?lang=en')
+    await expect(page.getByTestId('adhan-source')).toContainText('Adhan Recordings from Doha, Qatar')
     const mark = page.getByTestId('adhan-source').getByText('Public Domain Mark 1.0', { exact: true })
     await expect(mark).toBeVisible()
     const box = (await mark.boundingBox())!
@@ -92,7 +96,7 @@ for (const width of [320, 390])
     expect(box.x).toBeGreaterThanOrEqual(0)
     expect(box.x + box.width).toBeLessThanOrEqual(width)
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
-    if (SHOTS) await page.getByTestId('adhan-source').screenshot({ path: `${SHOTS}/times-adhan-source-${width}-ar.png` })
+    if (SHOTS) await page.getByTestId('adhan-source').screenshot({ path: `${SHOTS}/times-adhan-source-${width}-en.png` })
   })
 
 test('another sound started elsewhere (a listen button, a recitation) stops the adhan', async ({ page }) => {

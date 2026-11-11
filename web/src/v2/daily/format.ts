@@ -2,15 +2,16 @@
 // Eastern Arabic digits, like the rest of the interface), plural forms through Intl.PluralRules.
 import type { Lang } from '../../../../shared/api'
 import { numberLocale } from '../../i18n'
+import { timeOptions } from '../../i18n/digits'
 import type { Plural } from './strings-today'
 
 export const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? `{${k}}`))
 
 const loc = (lang: Lang) => numberLocale(lang)
 
-/** «٣:٠٠ م» / "3:00 PM" in the place's time zone. */
-export const timeOf = (d: Date, lang: Lang, timeZone: string) =>
-  new Intl.DateTimeFormat(loc(lang), { timeZone, hour: 'numeric', minute: '2-digit' }).format(d)
+/** «٣:٠٠ م» / "3:00 PM" in the place's time zone; «۳:۰۰ سہ پہر», «शाम 5:30» where CLDR's AM and PM are Latin letters
+ *  in a language not written in them (timeOptions, add-on 0072-add160 §أ10). */
+export const timeOf = (d: Date, lang: Lang, timeZone: string) => new Intl.DateTimeFormat(loc(lang), { timeZone, ...timeOptions(loc(lang)) }).format(d)
 
 /** A number in the interface language's digits. */
 export const num = (n: number, lang: Lang, digits = 0) =>

@@ -8,7 +8,7 @@
 // the Umm al-Qura month names of android/hijri.ts for the languages it covers).
 import { DATE_DATA, type DateData } from './date-names'
 
-const KEYS = ['weekday', 'era', 'year', 'month', 'day', 'hour', 'minute', 'second', 'dateStyle', 'timeStyle'] as const
+const KEYS = ['weekday', 'era', 'year', 'month', 'day', 'hour', 'minute', 'second', 'dateStyle', 'timeStyle', 'dayPeriod'] as const
 /** The option set of a date, as date-names.ts keys it: «year:numeric,month:long,day:numeric». */
 export const skeleton = (o: Intl.DateTimeFormatOptions) =>
   KEYS.filter((k) => (o as Record<string, unknown>)[k] !== undefined)
@@ -58,6 +58,8 @@ export function partsMaker(
       else if (t[0] === 'h') out.push({ type: 'hour', value: n(h24 ? hour : hour % 12 || 12, Number(t[1])) })
       else if (t[0] === 'm') out.push({ type: 'minute', value: n(minute, Number(t[1])) })
       else if (t === 'a') out.push({ type: 'dayPeriod', value: data.period[hour < 12 ? 0 : 1] })
+      // CLDR's own day period (digits.ts timeOptions, add-on 0072-add160 §أ10)
+      else if (t === 'B') out.push({ type: 'dayPeriod', value: (minute === 0 ? data.flexAt?.[hour] : undefined) ?? data.flex?.[hour] ?? data.period[hour < 12 ? 0 : 1] })
       else if (t === 'G') out.push({ type: 'era', value: data.era[calendar] })
     }
     return out

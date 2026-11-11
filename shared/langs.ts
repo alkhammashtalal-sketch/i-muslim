@@ -128,3 +128,6 @@ export const isPackLang = (v: unknown): v is PackLang => typeof v === 'string' &
 /** The BCP 47 tag for `lang` attributes (zh-Hans, uz-Cyrl); the code itself for an unknown one. */
 export const langTag = (code: string): string => BY_CODE.get(code)?.tag ?? code
 export const langDir = (code: string): 'rtl' | 'ltr' => BY_CODE.get(code)?.dir ?? 'ltr'
+/** Whether the language is written in Latin letters (its own name is: «Türkçe», «Filipino»; not «اردو», «বাংলা», «Ўзбекча»).
+ *  A Latin name of a source or a work stands in its own line only there (add-on 0072-add160 §أ10). */
+export const writtenInLatin = (code: string): boolean => /[A-Za-z]/.test(BY_CODE.get(code)?.native ?? '')
