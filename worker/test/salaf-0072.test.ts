@@ -152,11 +152,13 @@ describe('«من أقوال السلف»: the rotation (§5 ب)', () => {
 })
 
 describe('«من أقوال السلف»: the card', () => {
-  it('shown in the Arabic interface only', () => {
+  it('shown in the Arabic interface, and in each language whose method 2 rows are reviewed (add-on 0072-add163 §ب)', () => {
     expect(salafShown('ar')).toBe(true)
     for (const l of LANGS.filter((x) => x !== 'ar')) expect(salafShown(l), l).toBe(false)
     const src = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/salaf/SalafCard.tsx'), 'utf8')
-    expect(src).toContain('if (!salafShown(lang) || !card) return null')
+    // the Arabic card as it was; another language's only with its reviewed rows (data/method2/web/index.json)
+    expect(src).toContain("const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : null")
+    expect(src).toContain('if (!card || !(salafShown(lang) || inLang)) return null')
     // On the home page under «يومك», after «اسم من أسماء الله»: a card of «يومك» since add-on 0072-add161 §2 (its
     // default place in the layout, right after the Name).
     const slots = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/yourday/YourDay.tsx'), 'utf8')

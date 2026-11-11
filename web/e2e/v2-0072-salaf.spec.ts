@@ -8,7 +8,7 @@ import data from '../../data/salaf-daily.json' with { type: 'json' }
 // (عوف بن مالك, add-on 0072-add157 §5.1: it replaced the «يُروى عن» card 1, with «ثبوت الإسناد»), day 5 a «قال» card (8,
 // طلق بن حبيب), day 3 card 35 (ابن عمر, with «التوضيح» to HadeethEnc 4704), day 21 the gloss (23), day 10 «المَلِك»
 // (13). The source line «الكتاب» لمؤلفه، ج…، ص… (add-on 0072-add7 §3.4). At 390 and 320, at 100% and 135% text: the card whole and nothing of it cut; the link a 44 px target opening
-// outside; the English interface without the card. The card needs no server: its words are data/salaf-daily.json's.
+// outside; a language whose method 2 rows are still in draft (Amharic) without the card (add-on 0072-add163 §ب). The card needs no server: its words are data/salaf-daily.json's.
 //   npx vite preview --port 4193 && BASE_URL=http://127.0.0.1:4193 npx playwright test e2e/v2-0072-salaf.spec.ts --project=mobile
 // SHOTS=<dir> also saves the card at 390 (ar, by day and with the phone on dark: the app is day only, reply 0043-add7)
 // and the English home without it.
@@ -181,8 +181,10 @@ for (const width of [390, 320]) {
       expect(await cutOf(page)).toEqual([])
     })
 
-  test(`en at ${width}: the home page without the card`, async ({ page }) => {
-    await open(page, 'en', width, 5)
+  // add-on 0072-add163 §ب: the card shows in each language whose method 2 rows are reviewed (English among them,
+  // e2e/method2-wired-0072-add163.spec.ts); a language still in draft (Amharic) keeps the home without it
+  test(`am at ${width}: the home page without the card`, async ({ page }) => {
+    await open(page, 'am', width, 5)
     await expect(page.locator('.dt-today h2')).toBeVisible()
     await expect(page.getByTestId('salaf-day')).toHaveCount(0)
     await expect(page.locator('.sl-card')).toHaveCount(0)
@@ -192,7 +194,7 @@ for (const width of [390, 320]) {
       const end = await page.locator('.dt-today').evaluate((el) => el.getBoundingClientRect().bottom + (document.querySelector('.scroll')?.scrollTop ?? 0))
       await page.setViewportSize({ width, height: Math.ceil(end) + 400 })
       await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))))
-      await page.screenshot({ path: path.join(SHOTS, 'en-home-390-hidden.png'), fullPage: false })
+      await page.screenshot({ path: path.join(SHOTS, 'am-home-390-hidden.png'), fullPage: false })
     }
   })
 }

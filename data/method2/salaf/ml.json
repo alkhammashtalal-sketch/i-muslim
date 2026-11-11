@@ -1,0 +1,1163 @@
+{
+ "set": "salaf",
+ "lang": "ml",
+ "method": "method-2",
+ "about": "«من أقوال السلف» (CLAUDE.md §1 الطريقة 2; add-on 0072-add160 §أ5): the meaning of each saying in this language, our translation (Claude Opus) from the Arabic of data/salaf-daily.json, marked «ترجمة آلية» and always shown beside the Arabic. `.text` and `.explain` rows are written once and kept; `.topic`, `.sayer`, `.source` and the labels are composed from scripts/translate/glossary/ml.json. `glossTr`: the part of the translation that renders the narrator's gloss (lighter ink). `humanQuotes`: a quoted ayah given by the human translation of its meaning from our data, never translated. Draft, for the independent review.",
+ "glossary": "scripts/translate/glossary/ml.json",
+ "rows": [
+  {
+   "id": "salaf.label.title",
+   "ar": "من أقوال السلف",
+   "tr": "സലഫുകളുടെ വാക്കുകളിൽ നിന്ന്",
+   "glossaryTerms": ["label.title"],
+   "backTranslation": "From the sayings of the Salaf",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf.label.shamela",
+   "ar": "المكتبة الشاملة",
+   "tr": "അൽ-മക്തബ അശ്ശാമില",
+   "glossaryTerms": ["label.shamela"],
+   "backTranslation": "al-Maktabah al-Shamilah",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf.label.proof",
+   "ar": "ثبوت الإسناد",
+   "tr": "പരമ്പര സ്ഥിരപ്പെട്ടത്",
+   "glossaryTerms": ["label.proof"],
+   "backTranslation": "The chain is established",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf.label.explain",
+   "ar": "التوضيح",
+   "tr": "വിശദീകരണം",
+   "glossaryTerms": ["label.explain"],
+   "backTranslation": "Explanation",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-32.topic",
+   "ar": "التوبة",
+   "tr": "പശ്ചാത്താപം (തൗബ)",
+   "glossaryTerms": ["topic.tawbah"],
+   "backTranslation": "Repentance",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-32.text",
+   "ar": "ما من ذنب إلا وأنا أعرف توبته، قال: قيل: يا أبا عبد الرحمن، وما توبته؟ قال: أن تتركه ثم لا تعود إليه",
+   "tr": "“പശ്ചാത്താപത്തിന്റെ രീതി എനിക്കറിയാത്ത ഒരു പാപവുമില്ല.” അദ്ദേഹത്തോട് ചോദിക്കപ്പെട്ടു: “അബൂ അബ്ദിർറഹ്മാൻ, അതിന്റെ പശ്ചാത്താപം എന്താണ്?” അദ്ദേഹം പറഞ്ഞു: “നീ അത് ഉപേക്ഷിക്കുകയും പിന്നീട് ഒരിക്കലും അതിലേക്ക് മടങ്ങാതിരിക്കുകയും ചെയ്യുക.”",
+   "glossaryTerms": ["tpl.saidGrade"],
+   "backTranslation": "“There is no sin whose way of repentance I do not know.” He was asked: “Abu Abdir-Rahman, what is its repentance?” He said: “That you abandon it and then never return to it.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-32.sayer",
+   "ar": "قال عوف بن مالك",
+   "tr": "ഔഫ് ബ്നു മാലിക് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
+   "backTranslation": "Awf ibn Malik said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-32.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص165",
+   "tr": "“അസ്സുഹ്ദ്”, ഇമാം അഹ്മദ് ബ്നു ഹമ്പൽ, പേജ് 165",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-33.topic",
+   "ar": "الدعاء",
+   "tr": "പ്രാർത്ഥന (ദുആ)",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-33.text",
+   "ar": "إن دعاء الأخ لأخيه في الله عز وجل يستجاب",
+   "tr": "പ്രതാപിയും മഹാനുമായ അല്ലാഹുവിന് വേണ്ടി ഒരു സഹോദരൻ തന്റെ സഹോദരന് വേണ്ടി നടത്തുന്ന പ്രാർത്ഥന സ്വീകരിക്കപ്പെടും.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "The prayer a brother makes for his brother for the sake of Allah, the Mighty and Great, will be accepted.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-33.sayer",
+   "ar": "قال أبو بكر الصديق",
+   "tr": "അബൂബക്ർ സിദ്ദീഖ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
+   "backTranslation": "Abu Bakr al-Siddiq said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-33.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص92",
+   "tr": "“അസ്സുഹ്ദ്”, ഇമാം അഹ്മദ് ബ്നു ഹമ്പൽ, പേജ് 92",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-34.topic",
+   "ar": "حسن الخلق",
+   "tr": "സൽസ്വഭാവം",
+   "glossaryTerms": ["topic.khuluq"],
+   "backTranslation": "Good character",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-34.text",
+   "ar": "بحسب المرء من الكذب أن يحدث بكل ما سمع",
+   "tr": "ഒരാൾ താൻ കേൾക്കുന്നതെല്ലാം പറഞ്ഞു നടക്കുന്നത് തന്നെ അവൻ കള്ളം പറയുന്നവനാകാൻ മതിയാകും.",
+   "glossaryTerms": [],
+   "backTranslation": "A person going about saying everything he hears is enough for him to be a liar.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-34.sayer",
+   "ar": "قال عبد الله بن مسعود",
+   "tr": "അബ്ദുല്ലാഹ് ബ്നു മസ്ഊദ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
+   "backTranslation": "Abdullah ibn Mas'ud said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-34.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص134",
+   "tr": "“അസ്സുഹ്ദ്”, ഇമാം അഹ്മദ് ബ്നു ഹമ്പൽ, പേജ് 134",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-35.topic",
+   "ar": "اغتنام العمر",
+   "tr": "ആയുസ്സ് പ്രയോജനപ്പെടുത്തൽ",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-35.text",
+   "ar": "إذا أصبحت فلا تنتظر المساء، وإذا أمسيت فلا تنتظر الصباح، وخذ في صحتك لمرضك، وفي حياتك لموتك.",
+   "tr": "വൈകുന്നേരമായാൽ ഇനിയൊരു പകൽ നീ പ്രതീക്ഷിക്കരുത്.പകലിൽ പ്രവേശിച്ചാൽ ഇനിയൊരു വൈകുന്നേരവും നീ പ്രതീക്ഷിക്കരുത്. നിൻ്റെ ആരോഗ്യത്തിൽ നിന്ന് അനാരോഗ്യത്തിലേക്കുള്ളതും, നിൻ്റെ ജീവിതത്തിൽ നിന്ന് മരണത്തിലേക്കുള്ളതും നീ സമ്പാദിക്കുക.",
+   "glossaryTerms": [],
+   "backTranslation": "If you reach the evening, do not wait for the morning, and if you reach the morning, do not wait for the evening. Take from your health for your sickness and from your life for your death.",
+   "humanSource": {
+    "kind": "hadeethenc",
+    "hadith": "4704",
+    "lang": "ml",
+    "url": "https://hadeethenc.com/ml/browse/hadith/4704",
+    "what": "Ibn ʿUmar's words after the hadith, as HadeethEnc translates them (al-Bukhari 6416); its order and wording, verbatim"
+   },
+   "status": "human",
+   "reviewer": null,
+   "mark": "human"
+  },
+  {
+   "id": "salaf-35.sayer",
+   "ar": "قال عبد الله بن عمر",
+   "tr": "അബ്ദുല്ലാഹ് ബ്നു ഉമർ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
+   "backTranslation": "Abdullah ibn Umar said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-35.source",
+   "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص301",
+   "tr": "“ഹിൽയതുൽ ഔലിയാഅ്”, അബൂ നുഐം അൽ-അസ്ബഹാനി, വാല്യം 3, പേജ് 301",
+   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-6.topic",
+   "ar": "حسن الخلق",
+   "tr": "സൽസ്വഭാവം",
+   "glossaryTerms": ["topic.khuluq"],
+   "backTranslation": "Good character",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-6.text",
+   "ar": "ما تكلمت بشيء في الغضب فندمت عليه في الرضا",
+   "tr": "ദേഷ്യത്തിലിരിക്കെ ഞാൻ എന്തെങ്കിലും പറയുകയും ശാന്തനായ ശേഷം അതിൽ ഖേദിക്കുകയും ചെയ്തിട്ടില്ല.",
+   "glossaryTerms": [],
+   "backTranslation": "I have not said anything while angry and then regretted it after becoming calm.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-6.sayer",
+   "ar": "قال مورق العجلي",
+   "tr": "മുവർരിഖ് അൽ-ഇജ്ലി പറഞ്ഞു",
+   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "backTranslation": "Muwarriq al-'Ijli said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-6.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
+   "tr": "“അസ്സുഹ്ദ്”, ഇമാം അഹ്മദ് ബ്നു ഹമ്പൽ, പേജ് 247",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-8.topic",
+   "ar": "الشكر",
+   "tr": "നന്ദി",
+   "glossaryTerms": ["topic.shukr"],
+   "backTranslation": "Gratitude",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-8.text",
+   "ar": "إن حقوق الله تعالى أعظم من أن يقوم بها العباد، وإن نعم الله أكثر من أن تحصى، ولكن أصبحوا تائبين وأمسوا تائبين.",
+   "tr": "ഉന്നതനായ അല്ലാഹുവിന്റെ അവകാശങ്ങൾ അടിമകൾക്ക് പൂർത്തീകരിക്കാൻ കഴിയുന്നതിലും മഹത്തരമാണ്; അല്ലാഹുവിന്റെ അനുഗ്രഹങ്ങൾ എണ്ണിത്തീർക്കാൻ കഴിയുന്നതിലും അധികമാണ്; എങ്കിലും നിങ്ങൾ പശ്ചാത്തപിക്കുന്നവരായി പ്രഭാതത്തിലും പശ്ചാത്തപിക്കുന്നവരായി സായാഹ്നത്തിലും പ്രവേശിക്കുക.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "The rights of Allah the Most High are greater than servants can fulfil; Allah's blessings are more than can be counted; but enter the morning as those who repent and the evening as those who repent.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-8.sayer",
+   "ar": "قال طلق بن حبيب",
+   "tr": "ത്വൽഖ് ബ്നു ഹബീബ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
+   "backTranslation": "Talq ibn Habib said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-8.source",
+   "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص65",
+   "tr": "“ഹിൽയതുൽ ഔലിയാഅ്”, അബൂ നുഐം അൽ-അസ്ബഹാനി, വാല്യം 3, പേജ് 65",
+   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-31.topic",
+   "ar": "الزهد",
+   "tr": "ഇഹലോക വിരക്തി (സുഹ്ദ്)",
+   "glossaryTerms": ["topic.zuhd"],
+   "backTranslation": "Detachment from the world",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-31.text",
+   "ar": "يسير الدنيا يشغل عن كثير الآخرة",
+   "tr": "ഇഹലോകത്തിന്റെ അൽപം പരലോകത്തിന്റെ ധാരാളത്തിൽ നിന്ന് മനുഷ്യനെ തിരിച്ചുകളയും.",
+   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "backTranslation": "A little of this world will turn a person away from much of the hereafter.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-31.sayer",
+   "ar": "قال أبو حازم سلمة بن دينار",
+   "tr": "അബൂ ഹാസിം സലമ ബ്നു ദീനാർ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
+   "backTranslation": "Abu Hazim Salamah ibn Dinar said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-31.source",
+   "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص230",
+   "tr": "“ഹിൽയതുൽ ഔലിയാഅ്”, അബൂ നുഐം അൽ-അസ്ബഹാനി, വാല്യം 3, പേജ് 230",
+   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-31.explain",
+   "ar": "قال أبو حازم، في تمام قوله: «فإنك تجد الرجل يشغل نفسه بهم غيره؛ حتى لهو أشد اهتماما من صاحب الهم بهم نفسه»",
+   "tr": "അബൂ ഹാസിം, തന്റെ വാക്കിന്റെ തുടർച്ചയിൽ പറഞ്ഞു: “കാരണം, മറ്റൊരാളുടെ ആശങ്കയിൽ സ്വയം മുഴുകി, ആ ആശങ്കയുടെ ഉടമ തന്റെ കാര്യത്തിൽ ആകുലനാകുന്നതിനേക്കാൾ അധികം അതിൽ ആകുലനാകുന്ന മനുഷ്യനെ നിനക്ക് കാണാം.”",
+   "quoteTr": "കാരണം, മറ്റൊരാളുടെ ആശങ്കയിൽ സ്വയം മുഴുകി, ആ ആശങ്കയുടെ ഉടമ തന്റെ കാര്യത്തിൽ ആകുലനാകുന്നതിനേക്കാൾ അധികം അതിൽ ആകുലനാകുന്ന മനുഷ്യനെ നിനക്ക് കാണാം.",
+   "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
+   "backTranslation": "Abu Hazim, continuing his words said: “Because you can see a man who immerses himself in another's worry, and is more anxious about it than the owner of that worry is anxious about his own matter.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-10.topic",
+   "ar": "حفظ اللسان",
+   "tr": "നാവിനെ സൂക്ഷിക്കൽ",
+   "glossaryTerms": ["topic.lisan"],
+   "backTranslation": "Guarding the tongue",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-10.text",
+   "ar": "عالجت الصمت عشرين سنة فلم أقدر منه على ما أريد.",
+   "tr": "ഇരുപത് വർഷം ഞാൻ മൗനം പരിശീലിച്ചു; എന്നിട്ടും ഞാൻ ആഗ്രഹിച്ചത് അതിൽ നിന്ന് നേടാൻ എനിക്ക് കഴിഞ്ഞില്ല.",
+   "glossaryTerms": [],
+   "backTranslation": "For twenty years I practised silence; even so I could not attain from it what I wished.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-10.sayer",
+   "ar": "قال عبد الله بن أبي زكريا",
+   "tr": "അബ്ദുല്ലാഹ് ബ്നു അബീ സകരിയ്യ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
+   "backTranslation": "Abdullah ibn Abi Zakariyya said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-10.source",
+   "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج5، ص149",
+   "tr": "“ഹിൽയതുൽ ഔലിയാഅ്”, അബൂ നുഐം അൽ-അസ്ബഹാനി, വാല്യം 5, പേജ് 149",
+   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-11.topic",
+   "ar": "اغتنام العمر",
+   "tr": "ആയുസ്സ് പ്രയോജനപ്പെടുത്തൽ",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-11.text",
+   "ar": "عافانا الله وإياك من السوء كله، يا أخي إن الدنيا غمها لا يفنى، وفرحها لا يدوم، وفكرها لا ينقضي، فاعمل لنفسك حتى تنجو ولا تتوان فتعطب، والسلام.",
+   "tr": "അല്ലാഹു നമ്മെയും നിന്നെയും എല്ലാ തിന്മകളിൽ നിന്നും കാത്തുരക്ഷിക്കട്ടെ. എന്റെ സഹോദരാ, ഇഹലോകത്തിന്റെ ദുഃഖം തീരുകയില്ല; അതിന്റെ സന്തോഷം നിലനിൽക്കുകയില്ല; അതിന്റെ ചിന്തകൾ അവസാനിക്കുകയില്ല. അതിനാൽ നീ രക്ഷപ്പെടാൻ വേണ്ടി നിനക്കായി പ്രവർത്തിക്കുക; അലസനാകരുത്, നീ നശിച്ചുപോകും. വസ്സലാം.",
+   "glossaryTerms": ["w.allah","w.dunya"],
+   "backTranslation": "May Allah protect us and you from all evils. My brother, the sorrow of this world will not end; its joy will not last; its thoughts will not cease. So work for yourself in order to be saved; do not be lazy, you will perish. Peace.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-11.sayer",
+   "ar": "قال سفيان الثوري",
+   "tr": "സുഫ്യാൻ അഥ്ഥൗരി പറഞ്ഞു",
+   "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
+   "backTranslation": "Sufyan al-Thawri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-11.source",
+   "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج7، ص5",
+   "tr": "“ഹിൽയതുൽ ഔലിയാഅ്”, അബൂ നുഐം അൽ-അസ്ബഹാനി, വാല്യം 7, പേജ് 5",
+   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-12.topic",
+   "ar": "حسن الخلق",
+   "tr": "സൽസ്വഭാവം",
+   "glossaryTerms": ["topic.khuluq"],
+   "backTranslation": "Good character",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-12.text",
+   "ar": "كان يقال من أخلاق الأنبياء والأصفياء الأخيار، الطاهرة قلوبهم، خلائق ثلاثة: الحلم، والأناة وحظ من قيام الليل.",
+   "tr": "ഇങ്ങനെ പറയപ്പെട്ടിരുന്നു: നബിമാരുടെയും ഹൃദയശുദ്ധിയുള്ള തിരഞ്ഞെടുക്കപ്പെട്ട ഉത്തമരുടെയും സ്വഭാവങ്ങളിൽ മൂന്നെണ്ണമുണ്ട്: സഹനശീലം, തിരക്കുകൂട്ടാതിരിക്കൽ, രാത്രി നമസ്കാരത്തിൽ നിന്ന് ഒരു പങ്ക്.",
+   "glossaryTerms": [],
+   "backTranslation": "It used to be said: among the characters of the prophets and of the chosen best ones with pure hearts there are three: forbearance, not hurrying, a share of night prayer.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-12.sayer",
+   "ar": "قال الفضيل بن عياض",
+   "tr": "ഫുദൈൽ ബ്നു ഇയാദ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
+   "backTranslation": "al-Fudayl ibn Iyad said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-12.source",
+   "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج8، ص95",
+   "tr": "“ഹിൽയതുൽ ഔലിയാഅ്”, അബൂ നുഐം അൽ-അസ്ബഹാനി, വാല്യം 8, പേജ് 95",
+   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-13.topic",
+   "ar": "الصلاة",
+   "tr": "നമസ്കാരം",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-13.text",
+   "ar": "ما دمت في صلاة فأنت تقرع باب المَلِك ومن يقرع باب المَلِك يفتح له",
+   "tr": "നീ നമസ്കാരത്തിലായിരിക്കുന്നിടത്തോളം രാജാവിന്റെ വാതിലിൽ മുട്ടുകയാണ്; രാജാവിന്റെ വാതിലിൽ മുട്ടുന്നവന് അത് തുറന്നുകൊടുക്കപ്പെടും.",
+   "glossaryTerms": [],
+   "backTranslation": "As long as you are in prayer you are knocking at the King's door; for whoever knocks at the King's door it will be opened.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-13.sayer",
+   "ar": "قال عبد الله بن مسعود",
+   "tr": "അബ്ദുല്ലാഹ് ബ്നു മസ്ഊദ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
+   "backTranslation": "Abdullah ibn Mas'ud said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-13.source",
+   "ar": "«صفة الصفوة» لابن الجوزي، ج1، ص156",
+   "tr": "“സ്വിഫതുസ്സഫ്വ”, ഇബ്നുൽ ജൗസി, വാല്യം 1, പേജ് 156",
+   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-14.topic",
+   "ar": "الهمة",
+   "tr": "ഉന്നതമായ ലക്ഷ്യബോധം",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-14.text",
+   "ar": "إن الله عز وجل جعل الجنة ثمنا لأنفسكم فلا تبيعوها بغيرها.",
+   "tr": "പ്രതാപിയും മഹാനുമായ അല്ലാഹു സ്വർഗത്തെ നിങ്ങളുടെ ആത്മാക്കളുടെ വിലയാക്കിയിരിക്കുന്നു; അതിനാൽ അവയെ മറ്റൊന്നിനും വിൽക്കരുത്.",
+   "glossaryTerms": ["w.allah","w.jannah"],
+   "backTranslation": "Allah, the Mighty and Great, has made Paradise the price of your souls; so do not sell them for anything else.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-14.sayer",
+   "ar": "قال محمد بن الحنفية",
+   "tr": "മുഹമ്മദ് ബ്നുൽ ഹനഫിയ്യ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
+   "backTranslation": "Muhammad ibn al-Hanafiyyah said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-14.source",
+   "ar": "«صفة الصفوة» لابن الجوزي، ج1، ص344",
+   "tr": "“സ്വിഫതുസ്സഫ്വ”, ഇബ്നുൽ ജൗസി, വാല്യം 1, പേജ് 344",
+   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-15.topic",
+   "ar": "الإخلاص",
+   "tr": "ആത്മാർത്ഥത (ഇഖ്ലാസ്)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-15.text",
+   "ar": "كل ما لا يبتغى به وجه الله عز وجل يضمحل.",
+   "tr": "പ്രതാപിയും മഹാനുമായ അല്ലാഹുവിന്റെ മുഖം ഉദ്ദേശിക്കാതെ ചെയ്യുന്നതെല്ലാം മാഞ്ഞുപോകും.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Everything done without intending the Face of Allah, the Mighty and Great, will fade away.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-15.sayer",
+   "ar": "قال الربيع بن خثيم",
+   "tr": "റബീഅ് ബ്നു ഖുഥൈം പറഞ്ഞു",
+   "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
+   "backTranslation": "al-Rabi' ibn Khuthaym said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-15.source",
+   "ar": "«صفة الصفوة» لابن الجوزي، ج2، ص35",
+   "tr": "“സ്വിഫതുസ്സഫ്വ”, ഇബ്നുൽ ജൗസി, വാല്യം 2, പേജ് 35",
+   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-17.topic",
+   "ar": "معرفة الله",
+   "tr": "അല്ലാഹുവിനെ അറിയൽ",
+   "glossaryTerms": ["topic.marifah"],
+   "backTranslation": "Knowing Allah",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-17.text",
+   "ar": "خرج أهل الدنيا من الدنيا ولم يذوقوا أطيب شيء فيها. قالوا: وما هو؟ قال: معرفة الله عز وجل.",
+   "tr": "ഇഹലോകവാസികൾ ഇഹലോകത്തിലെ ഏറ്റവും മധുരമുള്ളത് രുചിക്കാതെ ഇഹലോകം വിട്ടുപോയി. അവർ ചോദിച്ചു: “അതെന്താണ്?” അദ്ദേഹം പറഞ്ഞു: “പ്രതാപിയും മഹാനുമായ അല്ലാഹുവിനെ അറിയൽ.”",
+   "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
+   "backTranslation": "The people of this world left this world without tasting the sweetest thing in this world. They asked: “What is that?” He said: “Knowing Allah, the Mighty and Great.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-17.sayer",
+   "ar": "قال مالك بن دينار",
+   "tr": "മാലിക് ബ്നു ദീനാർ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
+   "backTranslation": "Malik ibn Dinar said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-17.source",
+   "ar": "«صفة الصفوة» لابن الجوزي، ج2، ص167",
+   "tr": "“സ്വിഫതുസ്സഫ്വ”, ഇബ്നുൽ ജൗസി, വാല്യം 2, പേജ് 167",
+   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-18.topic",
+   "ar": "العمل بالعلم",
+   "tr": "അറിവനുസരിച്ച് പ്രവർത്തിക്കൽ",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-18.text",
+   "ar": "أعربنا الكلام فما نلحن، ولحنا في الأعمال فما نعرب.",
+   "tr": "ഞങ്ങൾ ഞങ്ങളുടെ സംസാരം വ്യാകരണപ്രകാരം ശരിയാക്കി, അതിനാൽ തെറ്റുന്നില്ല; എന്നാൽ കർമ്മങ്ങളിൽ ഞങ്ങൾ തെറ്റി, അവ ശരിയാക്കുന്നില്ല.",
+   "glossaryTerms": [],
+   "backTranslation": "We made our speech correct according to grammar, so we do not err; but in deeds we erred, and we do not correct them.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-18.sayer",
+   "ar": "قال إبراهيم بن أدهم",
+   "tr": "ഇബ്രാഹീം ബ്നു അദ്ഹം പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
+   "backTranslation": "Ibrahim ibn Adham said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-18.source",
+   "ar": "«صفة الصفوة» لابن الجوزي، ج2، ص337",
+   "tr": "“സ്വിഫതുസ്സഫ്വ”, ഇബ്നുൽ ജൗസി, വാല്യം 2, പേജ് 337",
+   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-36.topic",
+   "ar": "التحذير من العُجب",
+   "tr": "ആത്മപ്രശംസയെക്കുറിച്ചുള്ള മുന്നറിയിപ്പ്",
+   "glossaryTerms": ["topic.ujb"],
+   "backTranslation": "A warning against self-admiration",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-36.text",
+   "ar": "بحسب الرجل من العلم أن يخشى الله عز وجل، وبحسب الرجل من الجهل أن يُعجَب بعلمه",
+   "tr": "ഒരാൾ പ്രതാപിയും മഹാനുമായ അല്ലാഹുവിനെ ഭയപ്പെടുന്നത് തന്നെ അവന്റെ അറിവിന് മതി; ഒരാൾ സ്വന്തം അറിവിൽ അഹങ്കരിക്കുന്നത് തന്നെ അവന്റെ അജ്ഞതയ്ക്ക് മതി.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "A person fearing Allah, the Mighty and Great, is itself enough for his knowledge; a person being proud of his own knowledge is itself enough for his ignorance.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-36.sayer",
+   "ar": "قال مسروق بن الأجدع",
+   "tr": "മസ്റൂഖ് ബ്നുൽ അജ്ദഅ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
+   "backTranslation": "Masruq ibn al-Ajda' said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-36.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص282",
+   "tr": "“അസ്സുഹ്ദ്”, ഇമാം അഹ്മദ് ബ്നു ഹമ്പൽ, പേജ് 282",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-20.topic",
+   "ar": "حسن الخلق",
+   "tr": "സൽസ്വഭാവം",
+   "glossaryTerms": ["topic.khuluq"],
+   "backTranslation": "Good character",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-20.text",
+   "ar": "أما بعد، فإنه من أكثر ذكر الموت، رضي من الدنيا باليسير، ومن عد كلامه من عمله، قل كلامه إلا فيما ينفعه، والسلام.",
+   "tr": "അമ്മാ ബഅ്ദ്: മരണത്തെ ധാരാളമായി ഓർക്കുന്നവൻ ഇഹലോകത്തിന്റെ അൽപത്തിൽ തൃപ്തിപ്പെടും; തന്റെ സംസാരം തന്റെ കർമ്മത്തിന്റെ ഭാഗമായി കണക്കാക്കുന്നവൻ തനിക്ക് ഉപകാരമുള്ളതിലല്ലാതെ കുറച്ചേ സംസാരിക്കൂ. വസ്സലാം.",
+   "glossaryTerms": ["w.dunya"],
+   "backTranslation": "As for what follows: whoever remembers death a lot will be satisfied with a little of this world; whoever counts his speech as part of his deeds will speak only little except in what benefits him. Peace.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-20.sayer",
+   "ar": "قال عمر بن عبد العزيز",
+   "tr": "ഉമർ ബ്നു അബ്ദിൽ അസീസ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
+   "backTranslation": "Umar ibn Abd al-Aziz said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-20.source",
+   "ar": "«سير أعلام النبلاء» للذهبي، ج5، ص133",
+   "tr": "“സിയറു അഅ്ലാമിന്നുബലാഅ്”, ദഹബി, വാല്യം 5, പേജ് 133",
+   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-21.topic",
+   "ar": "الإخلاص",
+   "tr": "ആത്മാർത്ഥത (ഇഖ്ലാസ്)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-21.text",
+   "ar": "رب عمل صغير تكثره النية، ورب عمل كثير تصغره النية.",
+   "tr": "എത്രയെത്ര ചെറിയ കർമ്മങ്ങളെയാണ് ഉദ്ദേശ്യം വലുതാക്കുന്നത്; എത്രയെത്ര വലിയ കർമ്മങ്ങളെയാണ് ഉദ്ദേശ്യം ചെറുതാക്കുന്നത്.",
+   "glossaryTerms": [],
+   "backTranslation": "How many small deeds the intention makes big; how many big deeds the intention makes small.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-21.sayer",
+   "ar": "قال عبد الله بن المبارك",
+   "tr": "അബ്ദുല്ലാഹ് ബ്നുൽ മുബാറക് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
+   "backTranslation": "Abdullah ibn al-Mubarak said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-21.source",
+   "ar": "«سير أعلام النبلاء» للذهبي، ج8، ص400",
+   "tr": "“സിയറു അഅ്ലാമിന്നുബലാഅ്”, ദഹബി, വാല്യം 8, പേജ് 400",
+   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-24.topic",
+   "ar": "الدعاء",
+   "tr": "പ്രാർത്ഥന (ദുആ)",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-24.text",
+   "ar": "لا تستبطئ الإجابة وقد سددت طريقها بالذنوب",
+   "tr": "പാപങ്ങൾ കൊണ്ട് നീ തന്നെ അതിന്റെ വഴി അടച്ചിരിക്കെ, ഉത്തരം വൈകുന്നുവെന്ന് നീ കരുതരുത്.",
+   "glossaryTerms": [],
+   "backTranslation": "Do not think the answer is delayed, while you yourself have closed its way with sins.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-24.sayer",
+   "ar": "قال يحيى بن معاذ الرازي",
+   "tr": "യഹ്യ ബ്നു മുആദ് അർറാസി പറഞ്ഞു",
+   "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
+   "backTranslation": "Yahya ibn Mu'adh al-Razi said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-24.source",
+   "ar": "«سير أعلام النبلاء» للذهبي، ج13، ص15",
+   "tr": "“സിയറു അഅ്ലാമിന്നുബലാഅ്”, ദഹബി, വാല്യം 13, പേജ് 15",
+   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-37.topic",
+   "ar": "الإخلاص",
+   "tr": "ആത്മാർത്ഥത (ഇഖ്ലാസ്)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-37.text",
+   "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
+   "tr": "“അവങ്കലേക്കു മാത്രമായി മടങ്ങുകയും ചെയ്യുക” [അൽ-മുസ്സമ്മിൽ: 8]: അദ്ദേഹം പറഞ്ഞു: ഉദ്ദേശ്യത്തെ പൂർണ്ണമായി നിഷ്കളങ്കമാക്കുക.",
+   "glossaryTerms": ["tpl.saidGrade"],
+   "backTranslation": "“return to Him alone” [Al-Muzzammil: 8]: he said: make the intention completely sincere.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "73:8",
+     "sura": 73,
+     "aya": 8,
+     "sourceKey": "malayalam_kunhi",
+     "source": "the malayalam_kunhi translation of the meanings in our data",
+     "text": "അവങ്കലേക്കു മാത്രമായി മടങ്ങുകയും ചെയ്യുക"
+    }
+   ]
+  },
+  {
+   "id": "salaf-37.sayer",
+   "ar": "قال مجاهد بن جبر",
+   "tr": "മുജാഹിദ് ബ്നു ജബ്ർ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
+   "backTranslation": "Mujahid ibn Jabr said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-37.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص176",
+   "tr": "“അസ്സുഹ്ദ്”, ഇമാം അഹ്മദ് ബ്നു ഹമ്പൽ, പേജ് 176",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-25.topic",
+   "ar": "الدعاء",
+   "tr": "പ്രാർത്ഥന (ദുആ)",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-25.text",
+   "ar": "اللهم ارض عنا فإن لم ترض عنا فاعف عنا",
+   "tr": "അല്ലാഹുവേ, ഞങ്ങളെക്കുറിച്ച് നീ തൃപ്തിപ്പെടേണമേ; നീ ഞങ്ങളെക്കുറിച്ച് തൃപ്തിപ്പെട്ടിട്ടില്ലെങ്കിൽ ഞങ്ങൾക്ക് മാപ്പേകേണമേ.",
+   "glossaryTerms": [],
+   "backTranslation": "O Allah, be pleased with us; if You are not pleased with us, then grant us pardon.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-25.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "മുത്വർരിഫ് ബ്നു അബ്ദില്ല പറഞ്ഞു",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-25.source",
+   "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص206",
+   "tr": "“ലത്വാഇഫുൽ മആരിഫ്”, ഇബ്നു റജബ് അൽ-ഹമ്പലി, പേജ് 206",
+   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-25.explain",
+   "ar": "قال ابن رجب: «من عظمت ذنوبه في نفسه لم يطمع في الرضا وكان غاية أمله أن يطمع في العفو ومن كملت معرفته لم ير نفسه إلا في هذه المنزلة»",
+   "tr": "ഇബ്നു റജബ് പറഞ്ഞു: “തന്റെ പാപങ്ങൾ സ്വന്തം ദൃഷ്ടിയിൽ വലുതായവൻ തൃപ്തി പ്രതീക്ഷിക്കുകയില്ല; അവന്റെ പ്രതീക്ഷയുടെ പരമാവധി മാപ്പാണ്; (അല്ലാഹുവിനെക്കുറിച്ചുള്ള) അറിവ് പൂർണ്ണമായവൻ തന്നെ ഈ സ്ഥാനത്തല്ലാതെ കാണുകയില്ല.”",
+   "quoteTr": "തന്റെ പാപങ്ങൾ സ്വന്തം ദൃഷ്ടിയിൽ വലുതായവൻ തൃപ്തി പ്രതീക്ഷിക്കുകയില്ല; അവന്റെ പ്രതീക്ഷയുടെ പരമാവധി മാപ്പാണ്; (അല്ലാഹുവിനെക്കുറിച്ചുള്ള) അറിവ് പൂർണ്ണമായവൻ തന്നെ ഈ സ്ഥാനത്തല്ലാതെ കാണുകയില്ല.",
+   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
+   "backTranslation": "Ibn Rajab said: “He whose sins are big in his own view will not expect pleasure; the maximum of his expectation is pardon; he whose knowing (of Allah) is complete will not see himself except in this position.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-23.topic",
+   "ar": "الإخلاص",
+   "tr": "ആത്മാർത്ഥത (ഇഖ്ലാസ്)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-23.text",
+   "ar": "وددت أن الناس تعلموا هذا العلم -يعني: كتبه- على أن لا ينسب إلي منه شيء",
+   "tr": "ജനങ്ങൾ ഈ അറിവ് — അതായത് അദ്ദേഹത്തിന്റെ ഗ്രന്ഥങ്ങൾ — പഠിക്കണമെന്നും അതിൽ നിന്ന് ഒന്നും എന്നിലേക്ക് ചേർക്കപ്പെടരുതെന്നും ഞാൻ ആഗ്രഹിക്കുന്നു.",
+   "glossaryTerms": [],
+   "backTranslation": "I wish that people should learn this knowledge — that is, his books — and that nothing of it should be attributed to me.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "glossTr": "— അതായത് അദ്ദേഹത്തിന്റെ ഗ്രന്ഥങ്ങൾ —"
+  },
+  {
+   "id": "salaf-23.sayer",
+   "ar": "قال الشافعي",
+   "tr": "ശാഫിഈ പറഞ്ഞു",
+   "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
+   "backTranslation": "al-Shafi'i said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-23.source",
+   "ar": "«سير أعلام النبلاء» للذهبي، ج10، ص29",
+   "tr": "“സിയറു അഅ്ലാമിന്നുബലാഅ്”, ദഹബി, വാല്യം 10, പേജ് 29",
+   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-28.topic",
+   "ar": "الهمة",
+   "tr": "ഉന്നതമായ ലക്ഷ്യബോധം",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-28.text",
+   "ar": "إن استطعت أن لا يسبقك إلى الله أحد فافعل",
+   "tr": "അല്ലാഹുവിലേക്കുള്ള വഴിയിൽ ആരും നിന്നെ മുൻകടക്കാതിരിക്കാൻ നിനക്ക് സാധിക്കുമെങ്കിൽ അപ്രകാരം ചെയ്യുക.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "If you are able that no one overtakes you on the path to Allah, then do so.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-28.sayer",
+   "ar": "قال وهيب بن الورد",
+   "tr": "വുഹൈബ് ബ്നുൽ വർദ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
+   "backTranslation": "Wuhayb ibn al-Ward said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-28.source",
+   "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص244",
+   "tr": "“ലത്വാഇഫുൽ മആരിഫ്”, ഇബ്നു റജബ് അൽ-ഹമ്പലി, പേജ് 244",
+   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-26.topic",
+   "ar": "الإخلاص",
+   "tr": "ആത്മാർത്ഥത (ഇഖ്ലാസ്)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-26.text",
+   "ar": "أدركتهم يجتهدون في العمل الصالح فإذا فعلوه وقع عليهم الهم أيقبل منهم أم لا.",
+   "tr": "അവർ സൽകർമ്മങ്ങളിൽ കഠിനമായി പരിശ്രമിക്കുന്നതായി ഞാൻ കണ്ടു; അവ ചെയ്തു കഴിഞ്ഞാൽ, അത് തങ്ങളിൽ നിന്ന് സ്വീകരിക്കപ്പെടുമോ ഇല്ലയോ എന്ന ആശങ്ക അവരെ പിടികൂടുമായിരുന്നു.",
+   "glossaryTerms": [],
+   "backTranslation": "I saw them striving hard in good deeds; when they had done them, the anxiety of whether it would be accepted from them or not would seize them.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-26.sayer",
+   "ar": "قال عبد العزيز بن أبي رواد",
+   "tr": "അബ്ദുൽ അസീസ് ബ്നു അബീ റവ്വാദ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
+   "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-26.source",
+   "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص209",
+   "tr": "“ലത്വാഇഫുൽ മആരിഫ്”, ഇബ്നു റജബ് അൽ-ഹമ്പലി, പേജ് 209",
+   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-26.explain",
+   "ar": "قال ابن رجب: «كان السلف الصالح يجتهدون في إتمام العمل وإكماله وإتقانه ثم يهتمون بعد ذلك بقبوله ويخافون من رده»",
+   "tr": "ഇബ്നു റജബ് പറഞ്ഞു: “സച്ചരിതരായ മുൻഗാമികൾ കർമ്മം പൂർത്തിയാക്കാനും പരിപൂർണ്ണമാക്കാനും ഭംഗിയാക്കാനും പരിശ്രമിച്ചിരുന്നു; അതിനു ശേഷം അത് സ്വീകരിക്കപ്പെടുമോ എന്ന് ആകുലപ്പെടുകയും അത് തള്ളപ്പെടുമോ എന്ന് ഭയപ്പെടുകയും ചെയ്തിരുന്നു.”",
+   "quoteTr": "സച്ചരിതരായ മുൻഗാമികൾ കർമ്മം പൂർത്തിയാക്കാനും പരിപൂർണ്ണമാക്കാനും ഭംഗിയാക്കാനും പരിശ്രമിച്ചിരുന്നു; അതിനു ശേഷം അത് സ്വീകരിക്കപ്പെടുമോ എന്ന് ആകുലപ്പെടുകയും അത് തള്ളപ്പെടുമോ എന്ന് ഭയപ്പെടുകയും ചെയ്തിരുന്നു.",
+   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
+   "backTranslation": "Ibn Rajab said: “The righteous predecessors used to strive to complete, perfect and beautify the deed; after that they used to worry whether it would be accepted and fear whether it would be rejected.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-29.topic",
+   "ar": "الصلاة",
+   "tr": "നമസ്കാരം",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-29.text",
+   "ar": "أهل الليل في ليلهم ألذ من أهل اللهو في لهوهم",
+   "tr": "രാത്രിയുടെ ആളുകൾ അവരുടെ രാത്രിയിൽ അനുഭവിക്കുന്ന ആനന്ദം, വിനോദത്തിന്റെ ആളുകൾ അവരുടെ വിനോദത്തിൽ അനുഭവിക്കുന്നതിനേക്കാൾ അധികമാണ്.",
+   "glossaryTerms": [],
+   "backTranslation": "The delight the people of the night experience in their night is more than what the people of amusement experience in their amusement.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-29.sayer",
+   "ar": "قال أبو سليمان الداراني",
+   "tr": "അബൂ സുലൈമാൻ അദ്ദാറാനി പറഞ്ഞു",
+   "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
+   "backTranslation": "Abu Sulayman al-Darani said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-29.source",
+   "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص324",
+   "tr": "“ലത്വാഇഫുൽ മആരിഫ്”, ഇബ്നു റജബ് അൽ-ഹമ്പലി, പേജ് 324",
+   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-29.explain",
+   "ar": "قال ابن رجب: «فإن الله تعالى يعجل لأوليائه وأهل طاعته من نفحات نعيم الجنة وروحها ما يجدونه ويشهدونه بقلوبهم مما لا يحيط به عبارة ولا تحصره إشارة»",
+   "tr": "ഇബ്നു റജബ് പറഞ്ഞു: “കാരണം, ഉന്നതനായ അല്ലാഹു തന്റെ മിത്രങ്ങൾക്കും തന്നെ അനുസരിക്കുന്നവർക്കും സ്വർഗീയ അനുഗ്രഹങ്ങളുടെയും അതിന്റെ ആശ്വാസത്തിന്റെയും ഇളംകാറ്റ് മുൻകൂട്ടി നൽകുന്നു; അവർ അത് ഹൃദയങ്ങൾ കൊണ്ട് അനുഭവിക്കുകയും ദർശിക്കുകയും ചെയ്യുന്നു; അതിനെ ഒരു വാക്കിനും ഉൾക്കൊള്ളാനോ ഒരു സൂചനയ്ക്കും പരിമിതപ്പെടുത്താനോ കഴിയില്ല.”",
+   "quoteTr": "കാരണം, ഉന്നതനായ അല്ലാഹു തന്റെ മിത്രങ്ങൾക്കും തന്നെ അനുസരിക്കുന്നവർക്കും സ്വർഗീയ അനുഗ്രഹങ്ങളുടെയും അതിന്റെ ആശ്വാസത്തിന്റെയും ഇളംകാറ്റ് മുൻകൂട്ടി നൽകുന്നു; അവർ അത് ഹൃദയങ്ങൾ കൊണ്ട് അനുഭവിക്കുകയും ദർശിക്കുകയും ചെയ്യുന്നു; അതിനെ ഒരു വാക്കിനും ഉൾക്കൊള്ളാനോ ഒരു സൂചനയ്ക്കും പരിമിതപ്പെടുത്താനോ കഴിയില്ല.",
+   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
+   "backTranslation": "Ibn Rajab said: “Because Allah the Most High gives in advance to His friends and those who obey Him a breeze of the blessings of Paradise and its comfort; they experience and witness it with their hearts; no word can contain it nor any hint limit it.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-30.topic",
+   "ar": "العمل بالعلم",
+   "tr": "അറിവനുസരിച്ച് പ്രവർത്തിക്കൽ",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-30.text",
+   "ar": "العلماء كثير والحكماء قليل",
+   "tr": "പണ്ഡിതന്മാർ ധാരാളമുണ്ട്; എന്നാൽ ജ്ഞാനികൾ കുറവാണ്.",
+   "glossaryTerms": [],
+   "backTranslation": "Scholars are plenty; but the wise are few.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-30.sayer",
+   "ar": "قال الفضيل بن عياض",
+   "tr": "ഫുദൈൽ ബ്നു ഇയാദ് പറഞ്ഞു",
+   "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
+   "backTranslation": "al-Fudayl ibn Iyad said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-30.source",
+   "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص84",
+   "tr": "“ലത്വാഇഫുൽ മആരിഫ്”, ഇബ്നു റജബ് അൽ-ഹമ്പലി, പേജ് 84",
+   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-30.explain",
+   "ar": "قال ابن رجب: «فالحكمة هي العلم النافع الذي يتبعه العمل الصالح وهو نور يقذف في القلب يفهم بها معنى العلم المنزل من السماء ويحض على اتباعه والعمل به»",
+   "tr": "ഇബ്നു റജബ് പറഞ്ഞു: “ജ്ഞാനം എന്നത് സൽകർമ്മം പിന്തുടരുന്ന ഉപകാരപ്രദമായ അറിവാണ്; അത് ഹൃദയത്തിൽ ഇട്ടുകൊടുക്കപ്പെടുന്ന ഒരു പ്രകാശമാണ്; അതിലൂടെ ആകാശത്ത് നിന്ന് ഇറക്കപ്പെട്ട അറിവിന്റെ അർത്ഥം മനസ്സിലാക്കപ്പെടുന്നു; അതിനെ പിന്തുടരാനും അതനുസരിച്ച് പ്രവർത്തിക്കാനും അത് പ്രേരിപ്പിക്കുന്നു.”",
+   "quoteTr": "ജ്ഞാനം എന്നത് സൽകർമ്മം പിന്തുടരുന്ന ഉപകാരപ്രദമായ അറിവാണ്; അത് ഹൃദയത്തിൽ ഇട്ടുകൊടുക്കപ്പെടുന്ന ഒരു പ്രകാശമാണ്; അതിലൂടെ ആകാശത്ത് നിന്ന് ഇറക്കപ്പെട്ട അറിവിന്റെ അർത്ഥം മനസ്സിലാക്കപ്പെടുന്നു; അതിനെ പിന്തുടരാനും അതനുസരിച്ച് പ്രവർത്തിക്കാനും അത് പ്രേരിപ്പിക്കുന്നു.",
+   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
+   "backTranslation": "Ibn Rajab said: “Wisdom is beneficial knowledge that good deeds follow; it is a light put into the heart; through it the meaning of the knowledge sent down from the sky is understood; it urges one to follow it and act according to it.”",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  }
+ ]
+}

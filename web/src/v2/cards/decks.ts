@@ -22,6 +22,7 @@ import { isWeak, type Hadith, type HadithPair } from '../hadith/api'
 import { HADITH } from '../hadith/strings'
 import { HOME } from '../home/strings'
 import { contentDir } from '../lang/served'
+import { anyMachine, lineBeside, type Method2File } from '../method2/m2-model'
 import type { Block, Deck, Dir, Meaning, Section } from './model'
 import { cardsStrings } from './strings'
 
@@ -245,7 +246,7 @@ function hadeethEncSource(row: Pick<Hadith, 'version'>, lang: string): string {
  *  Arabic alone. Nothing is machine translated, rewritten or shortened: a long text is cut over cards after complete
  *  sentences by the layout. `pair.tr`: the row of the page's content language, when the page shows it. A weak,
  *  fabricated or mixed hadith has no set (rule 10: shown on its page with its warning, never passed on alone). */
-export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boolean } = {}): Deck | null {
+export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boolean; m2?: Method2File | null; content?: string; mark?: string } = {}): Deck | null {
   const { ar } = pair
   if (isWeak(ar) || !ar.text?.trim()) return null
   const tr = lang !== 'ar' && pair.tr && pair.tr.lang !== 'ar' ? pair.tr : undefined
@@ -255,8 +256,15 @@ export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boole
   const trDir = tr ? contentDir(tr.lang) : 'ltr'
   const by = [ar.grade, ar.attribution].filter(Boolean).join(AR_SEP)
   const hadith: Block[] = [{ kind: 'quote', text: ar.text, lang: 'ar', dir: 'rtl', by: by || undefined, source: hadeethEncSource(ar, lang), big: true }]
+  // The «grade · takhrij» line in the reader's language under the Arabic one (add-on 0072-add163 §ب): HadeethEnc's
+  // row's own wording, else the reviewed method 2 line with its mark «ترجمة آلية»; the Arabic line stays as it is.
+  const content = opts.content ?? lang
+  const beside = lang !== 'ar' && content !== 'ar' ? lineBeside(ar, tr && tr.lang === content ? tr : null, opts.m2 ?? null, content) : null
+  const besideText = beside ? [beside.grade, beside.attribution].filter(Boolean).join(sepOf(content)) + (anyMachine(beside) && opts.mark ? ` (${opts.mark})` : '') : ''
   // HadeethEnc's translation: its quoted speech cut only when a card could not hold it otherwise (model.ts Block speech)
-  if (tr?.text?.trim()) hadith.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: trDir, source: hadeethEncSource(tr, lang), label: trLabel, speech: true })
+  if (tr?.text?.trim()) hadith.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: trDir, by: besideText || undefined, source: hadeethEncSource(tr, lang), label: trLabel, speech: true })
+  else if (besideText)
+    hadith.push({ kind: 'quote', text: besideText, lang: content, dir: contentDir(content), source: anyMachine(beside) ? (opts.mark ?? hadeethEncSource(ar, lang)) : hadeethEncSource(ar, lang) })
   const sections: Section[] = [{ id: 'hadith', label: h.hadith, heading: h.hadith, blocks: hadith, tone: 'hadith' }]
   const meaning = (row: Hadith, translated: boolean): Block[] =>
     row.explanation?.trim() ? [{ kind: 'quote', text: row.explanation, lang: row.lang, dir: translated ? trDir : 'rtl', source: hadeethEncSource(row, lang), label: translated ? trLabel : undefined }] : []

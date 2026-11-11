@@ -1,0 +1,10 @@
+{
+ "lang": "fr",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "takhrij:bb0d3105582c": "Rapporté par {c.abudawud} {mod.thisWording}, et par {c.bukhari} sans l'ajout {Q0}",
+  "takhrij:5e7e59318d4f": "{basis.sahihMuslim}"
+ }
+}

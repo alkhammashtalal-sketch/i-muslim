@@ -16,6 +16,8 @@ import { fastDayYmd } from '../v2/daily/fasting-model'
 import { tomorrowLine } from '../v2/daily/fasting-line'
 import { FAST } from '../v2/daily/strings-fasting'
 import { REMINDER_TEXT } from './reminder-strings'
+import { lineBeside, type Method2File } from '../v2/method2/m2-model'
+import { peekMethod2 } from '../v2/method2/m2-cache'
 
 export type ReminderKind = 'friday' | 'fastBid' | 'fastMonThu' | 'nameDay'
 export const REMINDER_KINDS: readonly ReminderKind[] = ['friday', 'fastBid', 'fastMonThu', 'nameDay']
@@ -119,16 +121,27 @@ const mark = (lang: string, q: string) => (lang === 'ar' || lang === 'ur' ? `«$
 
 /** A reminder's body after its own line: the Arabic quote; the reader's language from HadeethEnc when it has it; then
  *  the grade and the takhrij as the Arabic row gives them. */
-export function hadithLines(k: ReminderKind, lang: string, source: ReminderHadiths = REMINDER_HADITHS, friday: FridayEvidence | null = FRIDAY_EVIDENCE): string[] {
+export function hadithLines(k: ReminderKind, lang: string, source: ReminderHadiths = REMINDER_HADITHS, friday: FridayEvidence | null = FRIDAY_EVIDENCE, m2: Method2File | null = peekMethod2(lang)): string[] {
   // Friday: the quote in Arabic in every language (sunnah.com's Arabic only; no machine translation, CLAUDE.md §4), then
   // the grade with who graded it and the book with its number.
-  if (k === 'friday') return friday ? [mark('ar', friday.friday.quote), `${friday.friday.gradeAr} · ${fridaySource(friday.friday)}`] : []
+  if (k === 'friday') return friday ? [mark('ar', friday.friday.quote), `${friday.friday.gradeAr} · ${fridaySource(friday.friday)}`, ...m2Lines({ grade: friday.friday.gradeAr, attribution: null }, lang, m2)] : []
   const h = source[k]
   if (!h?.quote.ar) return []
   const out = [mark('ar', h.quote.ar)]
   if (lang !== 'ar' && h.quote[lang]) out.push(mark(lang, h.quote[lang]))
   out.push(`${h.gradeAr} · ${h.attributionAr}`)
+  out.push(...m2Lines({ grade: h.gradeAr, attribution: h.attributionAr }, lang, m2))
   return out
+}
+
+/** Under the Arabic grade line, its reviewed method 2 line in the reader's language with the language's own «ترجمة
+ *  آلية» (add-on 0072-add163 §ب): when the language's file is already read (the planner does not wait for it), and
+ *  none in Arabic or in a language still in draft. */
+function m2Lines(ar: { grade: string | null; attribution: string | null }, lang: string, m2: Method2File | null): string[] {
+  const b = lineBeside(ar, null, m2, lang)
+  if (!b) return []
+  const line = [b.grade, b.attribution].filter(Boolean).join(' · ')
+  return [m2?.mark ? `${line} (${m2.mark})` : line]
 }
 
 export type ReminderAlert = { kind: ReminderKind; at: number; title: string; body: string; url: string }

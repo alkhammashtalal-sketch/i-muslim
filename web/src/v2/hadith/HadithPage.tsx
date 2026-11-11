@@ -8,6 +8,9 @@ import { webOrigin } from '../../api/base'
 import { getHadith, getQuiz, getSameTopic, hadithShareText, isWeak, knownToday, NotFound, quizLang, splitIntro, type Hadith, type HadithBrief, type HadithPair, type QuizQuestion } from './api'
 import { DorarGrade } from './DorarGrade'
 import { GradeBadge } from './GradeBadge'
+import { trSource, withMethod2 } from '../daily/tr-source'
+import { loadMethod2, useMethod2 } from '../method2/m2-load'
+import { M2Mark } from '../method2/M2Mark'
 import { splitReferences } from './references'
 import { HADITH } from './strings'
 import { SourceFoot } from '../sources/ReportError'
@@ -24,6 +27,8 @@ import type { Deck } from '../cards/model'
 // (reply 0033-add2 §2: their HadeethEnc rows).
 const RTL = { has: (l: string) => contentDir(l) === 'rtl' }
 const LONG = 700
+/** The page shows the content language's row (HadeethEnc's) when it is not Arabic and there is one. */
+const showTrOf = (content: string, tr: Hadith | undefined | null) => content !== 'ar' && !!tr
 // The lines the explanation keeps once an answer folds it (understand.css, .hd-ex.is-folded).
 const FOLD_LINES = 5
 
@@ -98,9 +103,10 @@ function Row({ k, children, lang }: { k: string; children: ReactNode; lang?: str
  *  explanation (no written permission yet) and Ibn Baz's audio (not linked yet). The references show their first two
  *  lines, the rest under «كل المراجع» (reply 0031-add16 §3). */
 export function HadithPage({ id }: { id: string }) {
-  const { lang, content } = useI18n()
+  const { lang, content, t } = useI18n()
   const s = HADITH[lang]
   const num = numFmt(lang)
+  const m2 = useMethod2(content)
   const [sheet, setSheet] = useState(false)
   const [more, setMore] = useState(false)
   // «كل المراجع» is open for one hadith only: the page stays mounted from one hadith to the next (same-topic links, back).
@@ -203,6 +209,9 @@ export function HadithPage({ id }: { id: string }) {
     )
 
   const { ar, tr } = pair
+  // The grade and the takhrij beside the Arabic in the reader's language: HadeethEnc's row's own (as before), else the
+  // reviewed method 2 line, marked «ترجمة آلية» (add-on 0072-add163 §ب); Arabic: nothing (the page as it was)
+  const beside = content !== 'ar' ? withMethod2(ar, trSource(ar, showTrOf(content, tr) ? tr : null), m2, content) : null
   // The translation is in the content language (reply 0044: HadeethEnc's 21 other languages are in D1 now); with an
   // English interface and Persian content, the Persian row is shown as Persian, right to left. The interface's own
   // texts stay in the interface language (lang).
@@ -253,7 +262,7 @@ export function HadithPage({ id }: { id: string }) {
           {weak && (
             <>
               <div className="hd-grade-line is-first">
-                <GradeBadge h={ar} alt={showTr ? tr?.grade : null} large />
+                <GradeBadge h={ar} alt={beside?.grade ?? null} altLang={beside?.machine?.grade ? beside.lang : undefined} altMark={beside?.machine?.grade ? <M2Mark /> : null} large />
               </div>
               <p className="hd-weak-note">{s.weakNote}</p>
             </>
@@ -278,15 +287,16 @@ export function HadithPage({ id }: { id: string }) {
           )}
           {!weak && (
             <div className="hd-grade-line">
-              <GradeBadge h={ar} alt={showTr ? tr?.grade : null} large />
+              <GradeBadge h={ar} alt={beside?.grade ?? null} altLang={beside?.machine?.grade ? beside.lang : undefined} altMark={beside?.machine?.grade ? <M2Mark /> : null} large />
             </div>
           )}
           {ar.attribution && (
             <Row k={s.narrated} lang="ar">
               {ar.attribution}
-              {showTr && tr?.attribution && tr.attribution !== ar.attribution && (
-                <span className="hd-row-tr" lang={trLang} dir={RTL.has(trLang) ? 'rtl' : 'ltr'}>
-                  {tr.attribution}
+              {beside?.attribution && (
+                <span className="hd-row-tr" lang={beside.lang} dir={RTL.has(beside.lang) ? 'rtl' : 'ltr'} {...(beside.machine?.attribution ? { 'data-machine': '' } : {})}>
+                  {beside.attribution}
+                  {beside.machine?.attribution && <M2Mark />}
                 </span>
               )}
             </Row>
@@ -327,7 +337,9 @@ export function HadithPage({ id }: { id: string }) {
                   const shown: HadithPair = showTr && tr ? pair : { ar }
                   const day = knownToday(content)
                   setCards(
-                    (day ? day.catch(() => null) : Promise.resolve(null)).then((d) => hadithDeck(shown, lang, { today: !!d?.hadith && d.hadith.ar.id === ar.id })),
+                    Promise.all([day ? day.catch(() => null) : Promise.resolve(null), loadMethod2(content)]).then(([d, file]) =>
+                      hadithDeck(shown, lang, { today: !!d?.hadith && d.hadith.ar.id === ar.id, m2: file, content, mark: t.badgeMT }),
+                    ),
                   )
                 }}
               />

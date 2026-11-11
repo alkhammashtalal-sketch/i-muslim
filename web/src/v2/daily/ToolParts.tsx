@@ -12,7 +12,9 @@ import type { ToolHadith } from './api'
 import { hadeethEncUrl } from './api'
 import { contentDir } from '../lang/served'
 import { fill, TOOLS } from './strings-tools'
-import { trSource, type TrSource } from './tr-source'
+import { trSource, withMethod2, type TrSource } from './tr-source'
+import { useMethod2 } from '../method2/m2-load'
+import { M2Mark } from '../method2/M2Mark'
 import { highlightParts } from './verbatim'
 
 export function useTools() {
@@ -87,18 +89,21 @@ export function HadithTitle({ h, id }: { h: ToolHadith; id?: string }) {
  *  badge and takhrij stay the only `.tool-badge` and `.tool-muted` of their line. */
 export function TrSourceLine({ tr, tier }: { tr: TrSource | null; tier?: string }) {
   if (!tr) return null
+  // a part from method 2 (add-on 0072-add163 §ب) carries `data-machine`, and the line the «ترجمة آلية» mark
+  const machine = !!tr.machine && (tr.machine.grade || tr.machine.attribution)
   return (
     <div className="tool-src-tr" lang={tr.lang} dir={contentDir(tr.lang)} data-testid="src-tr">
       {tr.grade && (
-        <span className={`tool-badge-tr${tier === '3' ? ' hasan' : ''}`} data-tr="grade">
+        <span className={`tool-badge-tr${tier === '3' ? ' hasan' : ''}`} data-tr="grade" {...(tr.machine?.grade ? { 'data-machine': '' } : {})}>
           {tr.grade}
         </span>
       )}
       {tr.attribution && (
-        <span className="tool-muted-tr" data-tr="attribution">
+        <span className="tool-muted-tr" data-tr="attribution" {...(tr.machine?.attribution ? { 'data-machine': '' } : {})}>
           {tr.attribution}
         </span>
       )}
+      {machine && <M2Mark />}
     </div>
   )
 }
@@ -106,6 +111,8 @@ export function TrSourceLine({ tr, tier }: { tr: TrSource | null; tier?: string 
 /** `trGrade`: the language row's grade and takhrij beside the Arabic (the adhkar, add-on 0072-add160). */
 export function HadithBlock({ h, children, sep, trGrade = false }: { h: ToolHadith; children?: ReactNode; sep?: string; trGrade?: boolean }) {
   const { lang, s, num } = useTools()
+  const { content } = useI18n()
+  const m2 = useMethod2(trGrade && lang !== 'ar' ? content : 'ar')
   const tr = lang !== 'ar' ? h.translation : undefined
   return (
     <>
@@ -133,7 +140,7 @@ export function HadithBlock({ h, children, sep, trGrade = false }: { h: ToolHadi
           </span>
         )}
       </div>
-      {trGrade && <TrSourceLine tr={trSource(h, tr)} tier={h.tier} />}
+      {trGrade && <TrSourceLine tr={withMethod2(h, trSource(h, tr), m2, content)} tier={h.tier} />}
       {children}
       <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)} sep={sep}>
         <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>

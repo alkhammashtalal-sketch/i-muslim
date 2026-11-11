@@ -1,0 +1,18 @@
+{
+ "lang": "bn",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "takhrij:3404a214b486": "এটি {c.tirmidhi}, {c.ahmad} ও {c.darimi} বর্ণনা করেছেন, তবে তাদের বর্ণনায় {Q0} শব্দগুলো নেই; এই শব্দগুলো {c.ibnabishaybah}-এর বর্ণনায় এসেছে, এমন সনদে যাতে সাহাবীর নাম বাদ পড়েছে (মুরসাল)",
+  "grade:30696beb5f48": "{g.atharSahih}।\nসতর্কতা:\n{name.umar}-এর আসারটিকে {grader.albani} (আল্লাহ তাঁর প্রতি রহম করুন) সহীহ বলেছেন।\n{name.hafsah}-এর আসারটিকে ইমাম মুহাম্মাদ ইবনে আব্দুল ওয়াহহাব (আল্লাহ তাঁর প্রতি রহম করুন) সহীহ বলেছেন।\n{name.jundub}-এর আসারটিকে ইমাম মুহাম্মাদ ইবনে আব্দুল ওয়াহহাব (আল্লাহ তাঁর প্রতি রহম করুন) এবং {grader.albani} সহীহ বলেছেন",
+  "takhrij:27e395324db6": "{ord.1} হাদীস: {agreed}, শব্দগুলো {c.muslim}-এর; {c.bukhari} এর {part.first} বর্ণনা করেছেন, এবং {part.last} {name.aishah} ({ra.f}) থেকে বর্ণনা করেছেন।\n{ord.2} হাদীস: {agreed}",
+  "takhrij:7558a76b2f40": "এটি {c.bukhari} বর্ণনা করেছেন।\nটীকা:\n{book.tawhid} গ্রন্থে হাদীসটির শুরুর অংশ {basis.sahihBukhari}-তে যা আছে তা থেকে ভিন্ন। {c.bukhari}-এর শব্দ হলো {Q0}। তাখরীজের উৎসগুলোতে «{X0}»-এর উল্লেখ নেই; তবে ইবনুল আ‘রাবীর মু‘জাম (2/455, {ref.no} 890) এবং আবুশ শাইখ আল-আসবাহানীর আমসালুল হাদীস ({ref.page} 154, {ref.no} 116) গ্রন্থে {Q1} এসেছে",
+  "takhrij:7170c011f7c7": "এটি {c.bukhari} বর্ণনা করেছেন।\nটীকা:\n{c.bukhari}-এর শব্দ হলো {Q0}; আর {Q1} বর্ণনা করেছেন আল-খারাইতী, মাসাবিউল আখলাক গ্রন্থে ({ref.no} 720)",
+  "takhrij:3080ac9f476f": "এটি {c.daraqutni} বর্ণনা করেছেন; আর {c.bayhaqi} ও {c.abdurrazzaq}-এর কাছে এটি {mod.meaning} রয়েছে",
+  "takhrij:53fc4046a069": "এটি {c.muslim} বর্ণনা করেছেন {Q0} অতিরিক্ত অংশ ছাড়া; ওই অতিরিক্ত অংশটি বর্ণনা করেছেন {c.nasai}",
+  "takhrij:70c8189f41c8": "এটি {c.muslim} বর্ণনা করেছেন {Q0} শব্দে; এখানে উল্লিখিত শব্দগুলো {c.ahmad}-এর",
+  "takhrij:b65478d3368e": "{agreed}; তবে {c.bukhari}-তে এটি {name.abuhurayrah}-এর হাদীস, আর {c.muslim}-এ {name.aishah}-এর হাদীস",
+  "takhrij:1df8d3c8380e": "{agreed}; {c.muslim} {mod.also} এটিকে নবী (সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম)-এর বাণী হিসেবে বর্ণনা করেছেন"
+ }
+}

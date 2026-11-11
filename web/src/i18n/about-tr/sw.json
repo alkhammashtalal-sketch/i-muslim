@@ -49,16 +49,16 @@
   },
   "hadithMore": {
    "human": 3611,
-   "machine": 0,
+   "machine": 5272,
    "englishOnly": 0,
-   "arabicOnly": 16721,
+   "arabicOnly": 11449,
    "absent": 65
   },
   "adhkar": {
    "human": 172,
-   "machine": 0,
+   "machine": 118,
    "englishOnly": 0,
-   "arabicOnly": 256,
+   "arabicOnly": 138,
    "absent": 0
   },
   "names": {
@@ -69,11 +69,11 @@
    "absent": 0
   },
   "salaf": {
-   "human": 0,
-   "machine": 0,
+   "human": 1,
+   "machine": 25,
    "englishOnly": 0,
    "arabicOnly": 0,
-   "absent": 26
+   "absent": 0
   },
   "lessons": {
    "human": 0,
@@ -84,9 +84,9 @@
   },
   "fasting": {
    "human": 10,
-   "machine": 0,
+   "machine": 16,
    "englishOnly": 0,
-   "arabicOnly": 37,
+   "arabicOnly": 21,
    "absent": 0
   },
   "fatwas": {
@@ -104,17 +104,17 @@
    "absent": 0
   },
   "cards": {
-   "human": 0,
-   "machine": 0,
+   "human": 918,
+   "machine": 2617,
    "englishOnly": 0,
-   "arabicOnly": 3670,
+   "arabicOnly": 135,
    "absent": 0
   },
   "extras": {
    "human": 3,
-   "machine": 107,
+   "machine": 111,
    "englishOnly": 2,
-   "arabicOnly": 13,
+   "arabicOnly": 9,
    "absent": 0
   }
  }

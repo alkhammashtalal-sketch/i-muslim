@@ -1,11 +1,13 @@
+import type { ReactNode } from 'react'
 import type { Hadith } from './api'
+import { contentDir } from '../lang/served'
 import { isWeak } from './api'
 import './hadith.css'
 
 /** The grade as HadeethEnc writes it, verbatim (rule 10). Sahih and hasan in green with a check; weak, fabricated and
  *  mixed grades in the warning colour (V2 §11), the mixed one with its whole text, so the reader sees which part is
  *  sound. `alt` adds the language's own wording of the grade from the translation row, beside the Arabic. */
-export function GradeBadge({ h, alt, large = false }: { h: Pick<Hadith, 'grade' | 'class'>; alt?: string | null; large?: boolean }) {
+export function GradeBadge({ h, alt, large = false, altLang, altMark }: { h: Pick<Hadith, 'grade' | 'class'>; alt?: string | null; large?: boolean; /** method 2 (add-on 0072-add163 §ب): the language of a marked line, and its mark */ altLang?: string; altMark?: ReactNode }) {
   if (!h.grade) return null
   const weak = isWeak(h)
   return (
@@ -27,7 +29,14 @@ export function GradeBadge({ h, alt, large = false }: { h: Pick<Hadith, 'grade' 
       <span lang="ar" dir="rtl" className="grade-text">
         {h.grade}
       </span>
-      {alt && alt !== h.grade && <span className="grade-alt">· {alt}</span>}
+      {alt && alt !== h.grade && (altLang ? (
+        <span className="grade-alt" lang={altLang} dir={contentDir(altLang)} data-machine="">
+          · {alt}
+        </span>
+      ) : (
+        <span className="grade-alt">· {alt}</span>
+      ))}
+      {alt && alt !== h.grade && altMark}
     </span>
   )
 }

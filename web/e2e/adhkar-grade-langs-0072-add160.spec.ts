@@ -7,7 +7,7 @@ import { HAS_HADITH, hadithLinesOf } from '../../worker/test/hadith-data'
 // The grade and the takhrij in the reader's language (add-on 0072-add160; CLAUDE.md §1, §3.10), in Urdu, Turkish and
 // French: one dhikr of «أذكار الصباح» (3008) and one of «أذكار المواقف» (travel, 5271) show the Arabic grade and
 // takhrij as before, and beside them HadeethEnc's own row in the language, verbatim; a situation whose hadith has no
-// row in the language (home, 3037, in French) shows the Arabic alone. The adhkar list is the Worker's answer built
+// row in the language (home, 3037, in French) shows the reviewed method 2 line, marked (add-on 0072-add163 §ب). The adhkar list is the Worker's answer built
 // here from data/processed as worker/src/adhkar.ts builds it (its unit test, worker/test/adhkar-grade-langs-0072-add160
 // .test.ts, checks the Worker itself); «أذكار المواقف» is the app's own data, its language file loaded with the page.
 //   cd web && BASE_URL=http://localhost:<port> npx playwright test e2e/adhkar-grade-langs-0072-add160.spec.ts --project=mobile
@@ -111,5 +111,12 @@ for (const lang of LANGS)
     const own = !!hr && (hr.grade !== home.grade || hr.attribution !== home.attribution)
     expect(own, lang).toBe(lang === 'tr')
     if (own) await expect(page.locator('.mq-card').getByTestId('src-tr').locator('.tool-badge-tr')).toHaveText(hr!.grade!)
-    else await expect(page.locator('.mq-card').getByTestId('src-tr')).toHaveCount(0)
+    // no row of its own: the reviewed method 2 line in its place, marked «ترجمة آلية» (add-on 0072-add163 §ب)
+    else {
+      const m = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../../data/method2/web/${lang}.json`), 'utf8')) as { grade: Record<string, string> }
+      const line = page.locator('.mq-card').getByTestId('src-tr')
+      await expect(line.locator('.tool-badge-tr')).toHaveText(m.grade[home.grade])
+      await expect(line.locator('.tool-badge-tr')).toHaveAttribute('data-machine', '')
+      await expect(line.getByTestId('m2-mark')).toHaveCount(1)
+    }
   })
