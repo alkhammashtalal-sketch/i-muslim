@@ -6,7 +6,9 @@
 import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../../i18n'
 import { getAdhkar, type ToolHadith } from '../api'
-import { Failed, HadithBlock, HadithTitle, Highlighted, Loading, SourceLine, ToolHead, useTools } from '../ToolParts'
+import { Failed, HadithBlock, HadithTitle, Highlighted, Loading, SourceLine, ToolHead, TrSourceLine, useTools } from '../ToolParts'
+import { trSource, type TrSource } from '../tr-source'
+import { mawaqifTrOf, useMawaqifTr } from '../mawaqif/mawaqif-langs'
 import { getHadith, hadeethEncUrl } from '../hadith-client'
 import { Words } from '../mawaqif/Words'
 import { ADHKAR_SECTIONS, isSection, sectionItems, sectionsShown, situation, type AdhkarSection } from '../mawaqif/mawaqif-model'
@@ -96,6 +98,7 @@ function DhikrCard({
   grade,
   tier,
   attribution,
+  tr,
   counter,
   open: startOpen,
   children,
@@ -107,6 +110,8 @@ function DhikrCard({
   grade: string | null
   tier: string
   attribution: string | null
+  /** The language row's grade and takhrij beside the Arabic (add-on 0072-add160). */
+  tr: TrSource | null
   counter?: ReactNode
   open: boolean
   children: ReactNode
@@ -137,6 +142,7 @@ function DhikrCard({
           </span>
         )}
       </div>
+      <TrSourceLine tr={tr} tier={tier} />
       {counter}
       <button type="button" className="dhikr-more" aria-expanded={open} aria-controls={foldId} onClick={toggle} data-testid={`more-${id}`}>
         <span>{s.fullHadith}</span>
@@ -195,6 +201,8 @@ function SectionFold({ hadith, highlights }: { hadith: string; highlights: strin
 
 function SectionCards({ k }: { k: AdhkarSection }) {
   const { lang } = useTools()
+  const { content } = useI18n()
+  const trFile = useMawaqifTr(content)
   const opened = new URLSearchParams(location.search).get('hadith')
   return (
     <>
@@ -213,6 +221,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               grade={it.grade}
               tier={/حسن/.test(it.grade) && !/صحيح/.test(it.grade) ? '3' : '1'}
               attribution={it.attribution}
+              tr={trSource(it, mawaqifTrOf(trFile, it.hadith))}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>
@@ -312,6 +321,7 @@ export function Adhkar() {
                   grade={h.grade}
                   tier={h.tier}
                   attribution={h.attribution}
+                  tr={lang !== 'ar' ? trSource(h, h.translation) : null}
                   counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
                 >
                   {(h as AdhkarItem).composed && (
@@ -324,7 +334,7 @@ export function Adhkar() {
               ) : (
                 <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
                   <HadithTitle h={h} id={`adhkar-${h.id}`} />
-                  <HadithBlock h={h}>{h.count && <Counter key={h.id} h={h} part={null} />}</HadithBlock>
+                  <HadithBlock h={h} trGrade>{h.count && <Counter key={h.id} h={h} part={null} />}</HadithBlock>
                 </section>
               )}
             </Fragment>

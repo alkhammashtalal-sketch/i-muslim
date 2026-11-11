@@ -1,0 +1,138 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "ha",
+ "rows": {
+  "3006": {
+   "grade": "Ingantacce ne",
+   "attribution": "Al-Tirmithi Ya Rawaito shi - Al-Nasa'i Ya Rawaito shi - Abu Daud Ya Rawaito shi - Ahmad ne ya rawaito shi"
+  },
+  "3037": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  },
+  "3150": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "3285": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari ne ya rawaito shi"
+  },
+  "3293": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari ne ya rawaito shi"
+  },
+  "3504": {
+   "grade": "Ingantacce ne",
+   "attribution": "Al-Tirmithi Ya Rawaito shi - Abu Daud Ya Rawaito shi"
+  },
+  "3546": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "3578": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "4498": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "5141": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "5431": {
+   "grade": "Hasan ne",
+   "attribution": "Abu Dawud da Tirmizi da Ibnu Majah da Ahmad ne Suka Rawaito shi"
+  },
+  "5473": {
+   "grade": "Isnadinsa ingantacce ne",
+   "attribution": "Al-Nasa'i Ya Rawaito shi - Abu Daud Ya Rawaito shi - Ahmad ne ya rawaito shi"
+  },
+  "5542": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "5882": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  },
+  "5884": {
+   "grade": "Hasan ne",
+   "attribution": "Tirmizi ne ya ruwaito shi"
+  },
+  "5932": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  },
+  "5976": {
+   "grade": "Ingantacce ne",
+   "attribution": "Tirmizi ne ya ruwaito shi"
+  },
+  "6018": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  },
+  "6076": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "6167": {
+   "grade": "Ingantacce ne",
+   "attribution": "Tirmizi ne ya ruwaito shi"
+  },
+  "6177": {
+   "grade": "Ingantacce ne",
+   "attribution": "Ibnu Abi Hatim ya rawaito shi - Al-Tirmithi Ya Rawaito shi - Ahmad ne ya rawaito shi - Al-Darumi Ya Rawaito shi"
+  },
+  "6185": {
+   "grade": "Hasan ne",
+   "attribution": "Al-Tirmithi Ya Rawaito shi - Abu Daud Ya Rawaito shi - Ahmad ne ya rawaito shi"
+  },
+  "6270": {
+   "grade": "Ingantacce ne",
+   "attribution": "Abu Daud ne ya ruwaito shi da Kuma Tirmizi da Ahmad"
+  },
+  "6272": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  },
+  "6274": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "8294": {
+   "grade": "Hasan ne",
+   "attribution": "Abu Dawud ne Ya Rawaito shi"
+  },
+  "10046": {
+   "grade": "Ingantacce ne",
+   "attribution": "Abu Dawud da Tirmizi da Ibnu Majah da Ahmad ne Suka Rawaito shi"
+  },
+  "10571": {
+   "grade": "Ingantacce ne",
+   "attribution": "Ibnu Majah ne ya Rawaito shi - Abu Daud Ya Rawaito shi - Ahmad ne ya rawaito shi"
+  },
+  "10635": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari ne ya rawaito shi"
+  },
+  "65010": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari da Muslim ne suka rawaito shi"
+  },
+  "65060": {
+   "grade": "Ingantacce ne",
+   "attribution": "Bukhari ne ya rawaito shi"
+  },
+  "65092": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  },
+  "65772": {
+   "grade": "Ingantacce ne",
+   "attribution": "Muslim ne ya rawaito shi"
+  }
+ }
+}

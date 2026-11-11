@@ -1,0 +1,182 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "tr",
+ "rows": {
+  "3006": {
+   "grade": "Sahih Hadis",
+   "attribution": "Tirmizî rivayet etmiştir - Nesâî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "3037": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "3058": {
+   "grade": "Sahih Hadis",
+   "attribution": "İbn Mâce rivayet etmiştir - Tirmizî rivayet etmiştir - Nesâî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "3150": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "3285": {
+   "grade": "Sahih Hadis",
+   "attribution": "Buhârî rivayet etmiştir"
+  },
+  "3290": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun Aleyh"
+  },
+  "3293": {
+   "grade": "Sahih Hadis",
+   "attribution": "Buhârî rivayet etmiştir"
+  },
+  "3504": {
+   "grade": "Sahih Hadis",
+   "attribution": "Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir"
+  },
+  "3546": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "3578": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "4498": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "4828": {
+   "grade": "Sahih Hadis",
+   "attribution": "Buhârî rivayet etmiştir"
+  },
+  "5141": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "5271": {
+   "grade": "Sahih Hadis",
+   "attribution": "Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "5431": {
+   "grade": "Hasen hadis",
+   "attribution": "Ebû Dâvûd, Tirmizî, İbn Mâce ve Ahmed rivayet etmiştir"
+  },
+  "5473": {
+   "grade": "Bu hadisin isnadı sahihtir",
+   "attribution": "Nesâî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "5542": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "5882": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "5884": {
+   "grade": "Hasen hadis",
+   "attribution": "Tirmizî rivayet etmiştir"
+  },
+  "5932": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "5976": {
+   "grade": "Sahih Hadis",
+   "attribution": "Tirmizî rivayet etmiştir"
+  },
+  "6003": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "6018": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "6034": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun Aleyh"
+  },
+  "6076": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "6102": {
+   "grade": "Hasen Hadis",
+   "attribution": "İbn Mâce rivayet etmiştir - Tirmizî rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "6167": {
+   "grade": "Sahih Hadis",
+   "attribution": "Tirmizî rivayet etmiştir"
+  },
+  "6177": {
+   "grade": "Sahih Hadis",
+   "attribution": "İbn Ebî Şeybe rivayet etmiştir - Tirmizî rivayet etmiştir - Ahmed rivayet etmiştir - Dârimî rivayet etmiştir"
+  },
+  "6185": {
+   "grade": "Hasen Hadis",
+   "attribution": "Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "6206": {
+   "grade": "Bu hadisin her iki rivayeti de sahihtir",
+   "attribution": "Buhârî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir"
+  },
+  "6270": {
+   "grade": "Sahih Hadis",
+   "attribution": "Ebû Dâvûd, Tirmizî ve Ahmed rivayet etmiştir"
+  },
+  "6272": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "6274": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "8294": {
+   "grade": "Hasen hadis",
+   "attribution": "Ebû Dâvûd rivayet etmiştir"
+  },
+  "8956": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "10046": {
+   "grade": "Sahih Hadis",
+   "attribution": "Ebû Dâvûd, Tirmizî, İbn Mâce ve Ahmed rivayet etmiştir"
+  },
+  "10110": {
+   "grade": "Bu hadisin isnadı sahihtir",
+   "attribution": "İbn Mâce rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir - Dârimî rivayet etmiştir"
+  },
+  "10407": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "10571": {
+   "grade": "Sahih Hadis",
+   "attribution": "İbn Mâce rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir"
+  },
+  "10635": {
+   "grade": "Sahih Hadis",
+   "attribution": "Buhârî rivayet etmiştir"
+  },
+  "65010": {
+   "grade": "Sahih Hadis",
+   "attribution": "Muttefekun aleyh"
+  },
+  "65060": {
+   "grade": "Sahih Hadis",
+   "attribution": "Buhârî rivayet etmiştir"
+  },
+  "65092": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  },
+  "65772": {
+   "grade": "Sahih Hadis",
+   "attribution": "Müslim rivayet etmiştir"
+  }
+ }
+}

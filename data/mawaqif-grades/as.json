@@ -1,0 +1,110 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "as",
+ "rows": {
+  "3037": {
+   "grade": "ছহীহ",
+   "attribution": "(মুছলিম)"
+  },
+  "3150": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "3285": {
+   "grade": "ছহীহ",
+   "attribution": "(বুখাৰী)"
+  },
+  "3293": {
+   "grade": "ছহীহ",
+   "attribution": "(বুখাৰী)"
+  },
+  "3546": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "3578": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "4498": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "5141": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "5431": {
+   "grade": "হাছান",
+   "attribution": "(আবু দাঊদ, তিৰমিজী, ইবনে মাজাহ, আহমদ)"
+  },
+  "5542": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "5884": {
+   "grade": "হাছান",
+   "attribution": "(তিৰমিজী)"
+  },
+  "5932": {
+   "grade": "ছহীহ",
+   "attribution": "(মুছলিম)"
+  },
+  "5976": {
+   "grade": "ছহীহ",
+   "attribution": "(তিৰমিজী)"
+  },
+  "6018": {
+   "grade": "ছহীহ",
+   "attribution": "(মুছলিম)"
+  },
+  "6076": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "6167": {
+   "grade": "ছহীহ",
+   "attribution": "(তিৰমিজী)"
+  },
+  "6270": {
+   "grade": "ছহীহ",
+   "attribution": "(আবু দাঊদ, তিৰমিজী, আৰু আহমদ)"
+  },
+  "6272": {
+   "grade": "ছহীহ",
+   "attribution": "(মুছলিম)"
+  },
+  "6274": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "8294": {
+   "grade": "হাছান",
+   "attribution": "(আবু দাঊদ)"
+  },
+  "10046": {
+   "grade": "ছহীহ",
+   "attribution": "(আবু দাঊদ, তিৰমিজী, ইবনে মাজাহ, আহমদ)"
+  },
+  "10635": {
+   "grade": "ছহীহ",
+   "attribution": "(বুখাৰী)"
+  },
+  "65010": {
+   "grade": "ছহীহ",
+   "attribution": "(মুত্তাফাক আলাইহ {বুখাৰী মুছলিম})"
+  },
+  "65060": {
+   "grade": "ছহীহ",
+   "attribution": "(বুখাৰী)"
+  },
+  "65092": {
+   "grade": "ছহীহ",
+   "attribution": "(মুছলিম)"
+  },
+  "65772": {
+   "grade": "ছহীহ",
+   "attribution": "(মুছলিম)"
+  }
+ }
+}

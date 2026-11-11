@@ -1,0 +1,98 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "fr",
+ "rows": {
+  "3006": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par At-Tirmidhî - Rapporté par An-Nassâ'î - Rapporté par Abû Dâwud - Rapporté par Aḥmad"
+  },
+  "3058": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Ibn Mâjah - Rapporté par At-Tirmidhî - Rapporté par An-Nassâ'î - Rapporté par Abû Dâwud - Rapporté par Aḥmad"
+  },
+  "3150": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al Bukhârî et Muslim"
+  },
+  "3290": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al-Bukhârî et Muslim"
+  },
+  "3504": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par At-Tirmidhî - Rapporté par Abû Dâwud"
+  },
+  "4828": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al-Bûkhârî"
+  },
+  "5271": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par At-Tirmidhî - Rapporté par Abû Dâwud - Rapporté par Aḥmad"
+  },
+  "5473": {
+   "grade": "Sa chaine de transmission est authentique",
+   "attribution": "Rapporté par An-Nassâ'î - Rapporté par Abû Dâwud - Rapporté par Aḥmad"
+  },
+  "5882": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Muslim"
+  },
+  "5932": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Muslim"
+  },
+  "6003": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Muslim"
+  },
+  "6034": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al-Bukhârî et Muslim"
+  },
+  "6102": {
+   "grade": "Bon",
+   "attribution": "Rapporté par Ibn Mâjah - Rapporté par At-Tirmidhî - Rapporté par Aḥmad"
+  },
+  "6177": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Ibn Abî Shaybah - Rapporté par At-Tirmidhî - Rapporté par Aḥmad - Rapporté par Ad-Dârimî"
+  },
+  "6185": {
+   "grade": "Bon",
+   "attribution": "Rapporté par At-Tirmidhî - Rapporté par Abû Dâwud - Rapporté par Aḥmad"
+  },
+  "6206": {
+   "grade": "Authentique dans ses deux versions",
+   "attribution": "Rapporté par Al-Bûkhârî - Rapporté par Abû Dâwud"
+  },
+  "6274": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al Bukhârî et Muslim"
+  },
+  "8956": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Muslim"
+  },
+  "10110": {
+   "grade": "Sa chaine de transmission est authentique",
+   "attribution": "Rapporté par Ibn Mâjah - Rapporté par Abû Dâwud - Rapporté par Aḥmad - Rapporté par Ad-Dârimî"
+  },
+  "10407": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Muslim"
+  },
+  "10571": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Ibn Mâjah - Rapporté par Abû Dâwud - Rapporté par Aḥmad"
+  },
+  "65010": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al Bukhârî et Muslim"
+  },
+  "65060": {
+   "grade": "Authentique",
+   "attribution": "Rapporté par Al Bukhârî"
+  }
+ }
+}

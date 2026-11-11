@@ -1,0 +1,54 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "az",
+ "rows": {
+  "3037": {
+   "grade": "Səhih",
+   "attribution": "Muslim rəvayət etdi"
+  },
+  "3150": {
+   "grade": "Səhih",
+   "attribution": "Müttəfəqun aleyhi(əl-Buxari və Musliminsəhih gördüyü hədislər)"
+  },
+  "5431": {
+   "grade": "Həsən",
+   "attribution": "Əbu Davud, Ət-Tirmizi, İbn Məcə, Əhməd rəvayət ediblər"
+  },
+  "5932": {
+   "grade": "Səhih",
+   "attribution": "Muslim rəvayət etdi"
+  },
+  "6076": {
+   "grade": "Səhih",
+   "attribution": "Müttəfəqun aleyhi(əl-Buxari və Musliminsəhih gördüyü hədislər)"
+  },
+  "6272": {
+   "grade": "Səhih",
+   "attribution": "Muslim rəvayət etdi"
+  },
+  "6274": {
+   "grade": "Səhih",
+   "attribution": "Müttəfəqun aleyhi(əl-Buxari və Musliminsəhih gördüyü hədislər)"
+  },
+  "8294": {
+   "grade": "Həsən",
+   "attribution": "Əbu Davud rəvayət etdi"
+  },
+  "10046": {
+   "grade": "Səhih",
+   "attribution": "Əbu Davud, Ət-Tirmizi, İbn Məcə, Əhməd rəvayət ediblər"
+  },
+  "65010": {
+   "grade": "Səhih",
+   "attribution": "Müttəfəqun aleyhi(əl-Buxari və Musliminsəhih gördüyü hədislər)"
+  },
+  "65060": {
+   "grade": "Səhih",
+   "attribution": "Əl-Buxari rəvayət etdi"
+  },
+  "65092": {
+   "grade": "Səhih",
+   "attribution": "Muslim rəvayət etdi"
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "km",
+ "rows": {
+  "3037": {
+   "grade": "صحيح",
+   "attribution": "رواه مسلم"
+  },
+  "3150": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "3285": {
+   "grade": "صحيح",
+   "attribution": "رواه البخاري"
+  },
+  "3293": {
+   "grade": "صحيح",
+   "attribution": "رواه البخاري"
+  },
+  "3546": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "3578": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "4498": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "5141": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "5431": {
+   "grade": "حسن",
+   "attribution": "رواه أبو داود والترمذي وابن ماجه وأحمد"
+  },
+  "5542": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "5884": {
+   "grade": "حسن",
+   "attribution": "رواه الترمذي"
+  },
+  "5932": {
+   "grade": "صحيح",
+   "attribution": "رواه مسلم"
+  },
+  "5976": {
+   "grade": "صحيح",
+   "attribution": "رواه الترمذي"
+  },
+  "6018": {
+   "grade": "صحيح",
+   "attribution": "رواه مسلم"
+  },
+  "6076": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "6167": {
+   "grade": "صحيح",
+   "attribution": "رواه الترمذي"
+  },
+  "6270": {
+   "grade": "صحيح",
+   "attribution": "رواه أبو داود والترمذي وأحمد"
+  },
+  "6272": {
+   "grade": "صحيح",
+   "attribution": "رواه مسلم"
+  },
+  "6274": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "8294": {
+   "grade": "حسن",
+   "attribution": "رواه أبو داود"
+  },
+  "10046": {
+   "grade": "صحيح",
+   "attribution": "رواه أبو داود والترمذي وابن ماجه وأحمد"
+  },
+  "10635": {
+   "grade": "صحيح",
+   "attribution": "رواه البخاري"
+  },
+  "65010": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "65060": {
+   "grade": "صحيح",
+   "attribution": "رواه البخاري"
+  },
+  "65092": {
+   "grade": "صحيح",
+   "attribution": "رواه مسلم"
+  },
+  "65772": {
+   "grade": "صحيح",
+   "attribution": "رواه مسلم"
+  }
+ }
+}

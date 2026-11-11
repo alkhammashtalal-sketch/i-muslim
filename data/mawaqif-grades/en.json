@@ -1,0 +1,182 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "en",
+ "rows": {
+  "3006": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by At-Termedhy - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad"
+  },
+  "3037": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Muslim"
+  },
+  "3058": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Ibn Majah - Narrated by At-Termedhy - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad"
+  },
+  "3150": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "3285": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Al-Bukhāri"
+  },
+  "3290": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Bukhari & Muslim"
+  },
+  "3293": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Al-Bukhāri"
+  },
+  "3504": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by At-Termedhy - Narrated by Abu Daoud"
+  },
+  "3546": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "3578": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "4498": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "4828": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Bukhari"
+  },
+  "5141": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "5271": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad"
+  },
+  "5431": {
+   "grade": "Hasan",
+   "attribution": "Narrated by Abu Dāwūd, At-Tirmidhi, Ibn Mājah, and Ahmad"
+  },
+  "5473": {
+   "grade": "Its chain of narrators is Sahih/Authentic",
+   "attribution": "An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad"
+  },
+  "5542": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "5882": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Muslim"
+  },
+  "5884": {
+   "grade": "Hasan",
+   "attribution": "Narrated by At-Tirmidhi"
+  },
+  "5932": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Muslim"
+  },
+  "5976": {
+   "grade": "Authentic",
+   "attribution": "Narrated by At-Tirmidhi"
+  },
+  "6003": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Muslim"
+  },
+  "6018": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Muslim"
+  },
+  "6034": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Bukhari & Muslim"
+  },
+  "6076": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "6102": {
+   "grade": "Good hadith",
+   "attribution": "Narrated by Ibn Majah - Narrated by At-Termedhy - Narrated by Ahmad"
+  },
+  "6167": {
+   "grade": "Authentic",
+   "attribution": "Narrated by At-Tirmidhi"
+  },
+  "6177": {
+   "grade": "Authentic hadith",
+   "attribution": "Ibn Abi Shaybah - Narrated by At-Termedhy - Narrated by Ahmad - Ad-Daarimi"
+  },
+  "6185": {
+   "grade": "Good hadith",
+   "attribution": "Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad"
+  },
+  "6206": {
+   "grade": "Sahih/Authentic with its two versions",
+   "attribution": "Narrated by Bukhari - Narrated by Abu Daoud"
+  },
+  "6270": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Abu Dāwūd, At-Tirmidhi, and Ahmad"
+  },
+  "6272": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Muslim"
+  },
+  "6274": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "8294": {
+   "grade": "Hasan",
+   "attribution": "Narrated by Abu Dāwūd"
+  },
+  "8956": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Muslim"
+  },
+  "10046": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Abu Dāwūd, At-Tirmidhi, Ibn Mājah, and Ahmad"
+  },
+  "10110": {
+   "grade": "Its chain of narrators is Sahih/Authentic",
+   "attribution": "Narrated by Ibn Majah - Narrated by Abu Daoud - Narrated by Ahmad - Ad-Daarimi"
+  },
+  "10407": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Muslim"
+  },
+  "10571": {
+   "grade": "Authentic hadith",
+   "attribution": "Narrated by Ibn Majah - Narrated by Abu Daoud - Narrated by Ahmad"
+  },
+  "10635": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Al-Bukhāri"
+  },
+  "65010": {
+   "grade": "Authentic",
+   "attribution": "Agreed upon"
+  },
+  "65060": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Al-Bukhāri"
+  },
+  "65092": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Muslim"
+  },
+  "65772": {
+   "grade": "Authentic",
+   "attribution": "Narrated by Muslim"
+  }
+ }
+}

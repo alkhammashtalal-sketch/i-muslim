@@ -1,0 +1,126 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "pt",
+ "rows": {
+  "3037": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Musslim"
+  },
+  "3150": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "3285": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Bukhari"
+  },
+  "3293": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Bukhari"
+  },
+  "3504": {
+   "grade": "Autêntico",
+   "attribution": "Relatado por Attirmidhi - Relatado por Abu Dawud"
+  },
+  "3546": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "3578": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "4498": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "5141": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "5431": {
+   "grade": "hassan",
+   "attribution": "Narrado por Abu Daud, Tirmizi, ibn Majah e Ahmad;"
+  },
+  "5542": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "5882": {
+   "grade": "Autêntico",
+   "attribution": "Relatado por Musslim"
+  },
+  "5884": {
+   "grade": "hassan",
+   "attribution": "Narrado por Tirmizi"
+  },
+  "5932": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Musslim"
+  },
+  "5976": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Tirmizi"
+  },
+  "6018": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Musslim"
+  },
+  "6076": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "6167": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Tirmizi"
+  },
+  "6270": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Abu Daud, Tirmizi e Ahmad;"
+  },
+  "6272": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Musslim"
+  },
+  "6274": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "8294": {
+   "grade": "hassan",
+   "attribution": "Narrado por Abu Daud;"
+  },
+  "8956": {
+   "grade": "Autêntico",
+   "attribution": "Relatado por Musslim"
+  },
+  "10046": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Abu Daud, Tirmizi, ibn Majah e Ahmad;"
+  },
+  "10571": {
+   "grade": "Autêntico",
+   "attribution": "Relatado por Ibn ,Májah - Relatado por Abu Dawud - Relatado por Ahmad"
+  },
+  "10635": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Bukhari"
+  },
+  "65010": {
+   "grade": "Sahih",
+   "attribution": "Bukhari e Musslim"
+  },
+  "65060": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Bukhari"
+  },
+  "65092": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Musslim"
+  },
+  "65772": {
+   "grade": "Sahih",
+   "attribution": "Narrado por Musslim"
+  }
+ }
+}

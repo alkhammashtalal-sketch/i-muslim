@@ -1,0 +1,14 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "ms",
+ "rows": {
+  "65010": {
+   "grade": "صحيح",
+   "attribution": "متفق عليه"
+  },
+  "65060": {
+   "grade": "صحيح",
+   "attribution": "رواه البخاري"
+  }
+ }
+}

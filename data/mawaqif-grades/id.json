@@ -1,0 +1,182 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "id",
+ "rows": {
+  "3006": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Nasā`i - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad"
+  },
+  "3037": {
+   "grade": "Sahih",
+   "attribution": "HR. Muslim"
+  },
+  "3058": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Ibnu Mājah - Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Nasā`i - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad"
+  },
+  "3150": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "3285": {
+   "grade": "Sahih",
+   "attribution": "HR. Bukhari"
+  },
+  "3290": {
+   "grade": "Hadis sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "3293": {
+   "grade": "Sahih",
+   "attribution": "HR. Bukhari"
+  },
+  "3504": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Abu Daud"
+  },
+  "3546": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "3578": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "4498": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "4828": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Bukhari"
+  },
+  "5141": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "5271": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad"
+  },
+  "5431": {
+   "grade": "Hasan",
+   "attribution": "HR. Abu Daud, Tirmizi, Ibnu Majah, dan Ahmad"
+  },
+  "5473": {
+   "grade": "Sanadnya sahih",
+   "attribution": "Diriwayatkan oleh Nasā`i - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad"
+  },
+  "5542": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "5882": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Muslim"
+  },
+  "5884": {
+   "grade": "Hasan",
+   "attribution": "HR. Tirmizi"
+  },
+  "5932": {
+   "grade": "Sahih",
+   "attribution": "HR. Muslim"
+  },
+  "5976": {
+   "grade": "Sahih",
+   "attribution": "HR. Tirmizi"
+  },
+  "6003": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Muslim"
+  },
+  "6018": {
+   "grade": "Sahih",
+   "attribution": "HR. Muslim"
+  },
+  "6034": {
+   "grade": "Hadis sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "6076": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "6102": {
+   "grade": "Hadis hasan",
+   "attribution": "Diriwayatkan oleh Ibnu Mājah - Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Ahmad"
+  },
+  "6167": {
+   "grade": "Sahih",
+   "attribution": "HR. Tirmizi"
+  },
+  "6177": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Ibnu Abi Syaibah - Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Ahmad - Diriwayatkan oleh Dārimi"
+  },
+  "6185": {
+   "grade": "Hadis hasan",
+   "attribution": "Diriwayatkan oleh Tirmiżi - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad"
+  },
+  "6206": {
+   "grade": "Sahih dengan dua riwayatnya",
+   "attribution": "Diriwayatkan oleh Bukhari - Diriwayatkan oleh Abu Daud"
+  },
+  "6270": {
+   "grade": "Sahih",
+   "attribution": "HR. Abu Daud, Tirmizi, dan Ahmad"
+  },
+  "6272": {
+   "grade": "Sahih",
+   "attribution": "HR. Muslim"
+  },
+  "6274": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "8294": {
+   "grade": "Hasan",
+   "attribution": "HR. Abu Daud"
+  },
+  "8956": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Muslim"
+  },
+  "10046": {
+   "grade": "Sahih",
+   "attribution": "HR. Abu Daud, Tirmizi, Ibnu Majah, dan Ahmad"
+  },
+  "10110": {
+   "grade": "Sanadnya sahih",
+   "attribution": "Diriwayatkan oleh Ibnu Mājah - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad - Diriwayatkan oleh Dārimi"
+  },
+  "10407": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Muslim"
+  },
+  "10571": {
+   "grade": "Hadis sahih",
+   "attribution": "Diriwayatkan oleh Ibnu Mājah - Diriwayatkan oleh Abu Daud - Diriwayatkan oleh Ahmad"
+  },
+  "10635": {
+   "grade": "Sahih",
+   "attribution": "HR. Bukhari"
+  },
+  "65010": {
+   "grade": "Sahih",
+   "attribution": "Muttafaq 'alaih"
+  },
+  "65060": {
+   "grade": "Sahih",
+   "attribution": "HR. Bukhari"
+  },
+  "65092": {
+   "grade": "Sahih",
+   "attribution": "HR. Muslim"
+  },
+  "65772": {
+   "grade": "Sahih",
+   "attribution": "HR. Muslim"
+  }
+ }
+}

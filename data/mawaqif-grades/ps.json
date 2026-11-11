@@ -1,0 +1,110 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "ps",
+ "rows": {
+  "3037": {
+   "grade": "صحيح دی",
+   "attribution": "مسلم روايت کړی دی"
+  },
+  "3150": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "3285": {
+   "grade": "صحيح دی",
+   "attribution": "بخاري روايت کړی دی"
+  },
+  "3293": {
+   "grade": "صحيح دی",
+   "attribution": "بخاري روايت کړی دی"
+  },
+  "3546": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "3578": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "4498": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "5141": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "5431": {
+   "grade": "حسن",
+   "attribution": "ابو داود، الترمذي، ابن ماجه او احمد روایت کړی دی"
+  },
+  "5542": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "5884": {
+   "grade": "حسن",
+   "attribution": "الترمذي روایت کړی دی"
+  },
+  "5932": {
+   "grade": "صحيح دی",
+   "attribution": "مسلم روايت کړی دی"
+  },
+  "5976": {
+   "grade": "صحيح دی",
+   "attribution": "الترمذي روایت کړی دی"
+  },
+  "6018": {
+   "grade": "صحيح دی",
+   "attribution": "مسلم روايت کړی دی"
+  },
+  "6076": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "6167": {
+   "grade": "صحيح دی",
+   "attribution": "الترمذي روایت کړی دی"
+  },
+  "6270": {
+   "grade": "صحيح دی",
+   "attribution": "ابو داود، الترمذي، او احمد روايت کړی دی"
+  },
+  "6272": {
+   "grade": "صحيح دی",
+   "attribution": "مسلم روايت کړی دی"
+  },
+  "6274": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "8294": {
+   "grade": "حسن",
+   "attribution": "ابو داود روايت کړی دی"
+  },
+  "10046": {
+   "grade": "صحيح دی",
+   "attribution": "ابو داود، الترمذي، ابن ماجه او احمد روایت کړی دی"
+  },
+  "10635": {
+   "grade": "صحيح دی",
+   "attribution": "بخاري روايت کړی دی"
+  },
+  "65010": {
+   "grade": "صحيح دی",
+   "attribution": "متفق علیه دی"
+  },
+  "65060": {
+   "grade": "صحيح دی",
+   "attribution": "بخاري روايت کړی دی"
+  },
+  "65092": {
+   "grade": "صحيح دی",
+   "attribution": "مسلم روايت کړی دی"
+  },
+  "65772": {
+   "grade": "صحيح دی",
+   "attribution": "مسلم روايت کړی دی"
+  }
+ }
+}

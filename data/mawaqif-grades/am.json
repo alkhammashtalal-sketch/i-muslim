@@ -1,0 +1,110 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "am",
+ "rows": {
+  "3037": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ሙስሊም ዘግበውታል።"
+  },
+  "3150": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "3285": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪ ዘግበውታል።"
+  },
+  "3293": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪ ዘግበውታል።"
+  },
+  "3546": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "3578": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "4498": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "5141": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "5431": {
+   "grade": "ሐሰን ነው።",
+   "attribution": "አቡዳውድ፣ ቲርሚዚ፣ ኢብኑማጀህና አሕመድ ዘግበውታል።"
+  },
+  "5542": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "5884": {
+   "grade": "ሐሰን ነው።",
+   "attribution": "ቲርሚዚ ዘግበውታል።"
+  },
+  "5932": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ሙስሊም ዘግበውታል።"
+  },
+  "5976": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቲርሚዚ ዘግበውታል።"
+  },
+  "6018": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ሙስሊም ዘግበውታል።"
+  },
+  "6076": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "6167": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቲርሚዚ ዘግበውታል።"
+  },
+  "6270": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "አቡዳውድ፣ ቲርሚዚና አሕመድ ዘግበውታል።"
+  },
+  "6272": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ሙስሊም ዘግበውታል።"
+  },
+  "6274": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "8294": {
+   "grade": "ሐሰን ነው።",
+   "attribution": "አቡዳውድ ዘግበውታል።"
+  },
+  "10046": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "አቡዳውድ፣ ቲርሚዚ፣ ኢብኑማጀህና አሕመድ ዘግበውታል።"
+  },
+  "10635": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪ ዘግበውታል።"
+  },
+  "65010": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪና ሙስሊም ዘግበውታል።"
+  },
+  "65060": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ቡኻሪ ዘግበውታል።"
+  },
+  "65092": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ሙስሊም ዘግበውታል።"
+  },
+  "65772": {
+   "grade": "ሶሒሕ ነው።",
+   "attribution": "ሙስሊም ዘግበውታል።"
+  }
+ }
+}

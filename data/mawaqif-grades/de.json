@@ -1,0 +1,90 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "de",
+ "rows": {
+  "3037": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Muslim"
+  },
+  "3150": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "3285": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von al-Bukhari"
+  },
+  "3546": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "3578": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "4498": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "5141": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "5431": {
+   "grade": "Gesund",
+   "attribution": "Überliefert von Abu Dawud, at-Tirmidhi, ibn Majah und Ahmad"
+  },
+  "5932": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Muslim"
+  },
+  "5976": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von at-Tirmidhi"
+  },
+  "6018": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Muslim"
+  },
+  "6076": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "6270": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Abu Dawud, at-Tirmidhi und Ahmad"
+  },
+  "6272": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Muslim"
+  },
+  "6274": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "8294": {
+   "grade": "Gesund",
+   "attribution": "Überliefert von Abu Dawud"
+  },
+  "10046": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Abu Dawud, at-Tirmidhi, ibn Majah und Ahmad"
+  },
+  "10635": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von al-Bukhari"
+  },
+  "65010": {
+   "grade": "Authentischer Text",
+   "attribution": "Muttafaqun alayh (Übereinstimmend bei al-Bukhari und Muslim verzeichnet)"
+  },
+  "65060": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von al-Bukhari"
+  },
+  "65092": {
+   "grade": "Authentischer Text",
+   "attribution": "Überliefert von Muslim"
+  }
+ }
+}

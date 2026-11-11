@@ -8,10 +8,13 @@ import { useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
 import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
+import { TrSourceLine } from '../ToolParts'
+import { trSource } from '../tr-source'
 import { openToday, Screen } from '../Screen'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc, SituationIcon } from './icons'
 import { mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
+import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
 import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
@@ -109,8 +112,10 @@ function FullHadith({ item }: { item: MawaqifItem }) {
 }
 
 function SituationPage({ sit, step }: { sit: Situation; step: string | null }) {
-  const { lang } = useI18n()
+  const { lang, content } = useI18n()
   const s = MAWAQIF[lang]
+  // HadeethEnc's grade and takhrij in the reader's language beside the Arabic (add-on 0072-add160)
+  const trFile = useMawaqifTr(content)
   const steps = useMemo(() => stepsOf(sit), [sit])
   const first = Math.max(0, step ? steps.findIndex((x) => x.stage.id === step) : 0)
   const [at, setAt] = useState(first)
@@ -178,6 +183,7 @@ function SituationPage({ sit, step }: { sit: Situation; step: string | null }) {
               {item.grade}
             </span>
           </div>
+          <TrSourceLine tr={trSource(item, mawaqifTrOf(trFile, item.hadith))} tier={grade(item.grade) ? '3' : '1'} />
           <FullHadith key={item.hadith + cur.index} item={item} />
         </section>
         <p className="mq-awake">{s.awake}</p>
