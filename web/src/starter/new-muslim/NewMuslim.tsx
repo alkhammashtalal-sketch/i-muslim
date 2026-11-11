@@ -364,7 +364,7 @@ function PlanCard({ lang }: { lang: Lang }) {
                   <button type="button" className="nm-day-btn" aria-current={here ? 'step' : undefined} onClick={() => goToDay(d.day)} data-day={d.day}>
                     <span className="nm-day-n">{fill(S.day, { n: num(d.day, lang) })}</span>
                     <span className="nm-day-t">{d.review ? S.review : titles.join(' · ')}</span>
-                    {here ? <span className="nm-here">{S.current}</span> : plan.seen.includes(d.day) ? <span className="nm-seen" aria-label={S.opened}>✓</span> : null}
+                    {here ? <span className="nm-here">{S.current}</span> : plan.seen.includes(d.day) ? <span className="nm-seen" role="img" aria-label={S.opened}>✓</span> : null}
                   </button>
                 </li>
               )
