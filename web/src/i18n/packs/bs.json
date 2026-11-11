@@ -50,7 +50,9 @@
    "web/src/v2/reading/strings.ts#READING/filterLabel",
    "web/src/v2/reading/strings.ts#READING/hizbN",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2465,5 +2467,47 @@
   "g.ask": "Odlomci u odgovorima",
   "g.cards": "Kartice",
   "g.extras": "Obavještenja i vidžeti"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Za svaki namaz svoj zvuk",
+  "intro": "Odaberite šta se čuje kad nastupi vrijeme svakog namaza i iz kojeg snimka.",
+  "modes.system": "Sistemski zvuk",
+  "modes.full": "Cijeli ezan",
+  "modes.short": "Početak ezana",
+  "modes.calm": "Smiren ton",
+  "modes.spoken": "Izgovoreni podsjetnik",
+  "modes.vibrate": "Samo vibracija",
+  "modes.silent": "Bez zvuka",
+  "muezzin": "Ezan iz",
+  "places.doha": "Doha",
+  "places.egypt": "Egipat",
+  "preview": "Poslušaj",
+  "stopPreview": "Zaustavi",
+  "previewFailed": "Zvuk sada nije počeo; pokušajte ponovo malo kasnije",
+  "volume": "Jačina ezana",
+  "volumeHint": "Za ezan u aplikaciji i slušanje ovdje, te za cijeli ezan na Androidu. Na iPhoneu zvuk obavijesti prati jačinu zvuka uređaja.",
+  "fullAlarm": "Cijeli ezan svira kao alarm sistema, i kad je telefon utišan, s dugmetom Zaustavi.",
+  "fullFallback": "U obavijesti svira početak ezana, a cijeli ezan u aplikaciji.",
+  "fullAndroid": "Svira cijeli ezan, s dugmetom «Zaustavi» u njegovoj obavijesti.",
+  "vibrateIos": "iPhone vibrira ako je vibracija uključena u postavkama Zvukovi i haptika.",
+  "spokenHint": "Zvuk se jednom napravi na vašem uređaju jednim od njegovih glasova; ništa se ne šalje.",
+  "voice": "Glas",
+  "voiceDefault": "Zadani glas",
+  "voiceEnhanced": "Poboljšan",
+  "voiceMale": "Muški",
+  "voiceFemale": "Ženski",
+  "noVoice": "Ovaj uređaj nema glas za ovaj jezik, pa obavijest stiže sa svojim tekstom i smirenim tonom.",
+  "exactTitle": "Alarmi i podsjetnici",
+  "exactWhy": "Da bi ezan počeo tačno na vrijeme, Androidu treba vaša dozvola za «Alarmi i podsjetnici». Koristimo je samo za namaze za koje ste odabrali cijeli ezan i možete je povući kad god želite.",
+  "exactOpen": "Otvori postavku",
+  "exactLater": "Ne sada",
+  "alarmDenied": "Alarmi nisu dozvoljeni u postavkama uređaja, pa u obavijesti svira početak ezana.",
+  "iqama": "Podsjetnik za ikamet",
+  "iqamaWhen": "{n} min. nakon ezana",
+  "iqamaBody": "Vrijeme je za ikamet namaza: {p}",
+  "playing": "Ezan: {p}",
+  "stop": "Zaustavi",
+  "channel": "{p}: {s}",
+  "sources": "Snimci ezana, svi objavljeni pod otvorenom licencom kako piše na njihovim stranicama:"
  }
 }

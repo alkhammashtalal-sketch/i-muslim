@@ -19,13 +19,14 @@ const NOW = new Date('2026-11-02T09:00:00Z') // 12:00 in Riyadh: Dhuhr (11:37) h
 const plan = (p: Partial<PlanInput> = {}) => planAlerts({ place: RIYADH, bells: [], ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, ...p })
 
 describe('the choice', () => {
-  it('off by default, 15 or 30 minutes, anything else read as 15', () => {
+  it('off by default, 5, 10, 15, 20 or 30 minutes (add-on 0072-add163 §٣.7), anything else read as 15', () => {
     expect(PRE_DEFAULTS).toEqual({ on: false, min: 15 })
-    expect([...PRE_MINUTES]).toEqual([15, 30])
+    expect([...PRE_MINUTES]).toEqual([5, 10, 15, 20, 30])
     expect(readPre(null)).toEqual({ on: false, min: 15 })
     expect(readPre({ on: true, min: 30 })).toEqual({ on: true, min: 30 })
     expect(readPre({ on: 'yes' as unknown as boolean, min: 45 })).toEqual({ on: false, min: 15 })
-    expect(preMinutes(5)).toBe(15)
+    expect(preMinutes(5)).toBe(5)
+    expect(preMinutes(7)).toBe(15)
   })
 })
 

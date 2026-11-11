@@ -103,7 +103,9 @@
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/reading/strings.ts#READING/srcSaadi",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2490,5 +2492,47 @@
   "g.ask": "Àwọn apá nínú ìdáhùn",
   "g.cards": "Àwọn káàdì",
   "g.extras": "Àwọn ìfitónilétí àti wíjẹ́ẹ̀tì"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Ohun fun irun kọọkan",
+  "intro": "Yan ohun ti a o gbọ nigba ti akoko irun kọọkan ba to, ati lati inu gbigbasilẹ wo.",
+  "modes.system": "Ohun ẹrọ",
+  "modes.full": "Adhan kikun",
+  "modes.short": "Ibẹrẹ adhan",
+  "modes.calm": "Ohun pẹlẹ",
+  "modes.spoken": "Iranti ohun",
+  "modes.vibrate": "Gbigbọn nikan",
+  "modes.silent": "Idakẹjẹ",
+  "muezzin": "Adhan lati",
+  "places.doha": "Doha",
+  "places.egypt": "Ijipti",
+  "preview": "Tẹti si",
+  "stopPreview": "Duro",
+  "previewFailed": "Ohun naa ko bẹrẹ nisinsinyi; tun gbiyanju laipẹ",
+  "volume": "Iwọn ohun adhan",
+  "volumeHint": "Fun adhan inu app ati gbigbọ nibi, ati fun adhan kikun lori Android. Lori iPhone, ohun ifitonileti tẹle iwọn ohun ẹrọ naa.",
+  "fullAlarm": "Adhan kikun n dun bi itaniji ẹrọ, paapaa ti foonu ba wa ni idakẹjẹ, pẹlu bọtini Duro.",
+  "fullFallback": "Ibẹrẹ adhan n dun ninu ifitonileti, adhan kikun si wa ninu app.",
+  "fullAndroid": "Adhan kikun n dun, bọtini «Duro» si wa ninu ifitonileti rẹ.",
+  "vibrateIos": "iPhone yoo gbọn ti gbigbọn ba wa ni titan ninu eto Ohun ati Ifọwọkan.",
+  "spokenHint": "A ṣe ohun naa lẹẹkan lori ẹrọ rẹ pẹlu ọkan ninu awọn ohun rẹ; a ko fi nkankan ranṣẹ.",
+  "voice": "Ohun olukawe",
+  "voiceDefault": "Ohun aiyipada",
+  "voiceEnhanced": "Ti a mu dara si",
+  "voiceMale": "Ọkunrin",
+  "voiceFemale": "Obinrin",
+  "noVoice": "Ẹrọ yii ko ni ohun fun ede yii, nitorinaa ifitonileti yoo wa pẹlu ọrọ rẹ ati ohun pẹlẹ.",
+  "exactTitle": "Awọn itaniji ati awọn iranti",
+  "exactWhy": "Ki adhan le bẹrẹ ni deede akoko rẹ, Android nilo aṣẹ rẹ fun «Awọn itaniji ati awọn iranti». A n lo o nikan fun awọn irun ti o yan adhan kikun fun, o si le gba a pada nigbakugba.",
+  "exactOpen": "Ṣii eto naa",
+  "exactLater": "Kii ṣe bayi",
+  "alarmDenied": "A ko gba itaniji laaye ninu eto ẹrọ, nitorinaa ibẹrẹ adhan ni yoo dun ninu ifitonileti.",
+  "iqama": "Iranti iqama",
+  "iqamaWhen": "Iṣẹju {n} lẹhin adhan",
+  "iqamaBody": "Akoko iqama irun {p} ti to",
+  "playing": "Adhan {p}",
+  "stop": "Duro",
+  "channel": "{p}: {s}",
+  "sources": "Awọn gbigbasilẹ adhan, gbogbo wọn ni a tẹjade labẹ iwe-aṣẹ ṣiṣi bi o ti wa lori awọn oju-iwe wọn:"
  }
 }

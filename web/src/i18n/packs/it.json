@@ -151,7 +151,9 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
-   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar"
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2566,5 +2568,47 @@
   "g.ask": "Estratti nelle risposte",
   "g.cards": "Schede",
   "g.extras": "Notifiche e widget"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Un suono per ogni preghiera",
+  "intro": "Scegli che cosa senti all’inizio di ogni preghiera e da quale registrazione.",
+  "modes.system": "Suono di sistema",
+  "modes.full": "Adhan completo",
+  "modes.short": "Inizio dell’adhan",
+  "modes.calm": "Tono calmo",
+  "modes.spoken": "Promemoria vocale",
+  "modes.vibrate": "Solo vibrazione",
+  "modes.silent": "Silenzioso",
+  "muezzin": "Adhan da",
+  "places.doha": "Doha",
+  "places.egypt": "Egitto",
+  "preview": "Ascolta",
+  "stopPreview": "Ferma",
+  "previewFailed": "Il suono non è partito ora; riprova tra poco",
+  "volume": "Volume dell’adhan",
+  "volumeHint": "Per l’adhan nell’app e l’ascolto qui, e per l’adhan completo su Android. Su iPhone il suono dell’avviso segue il volume del dispositivo.",
+  "fullAlarm": "L’adhan completo suona come sveglia di sistema, anche con il telefono in silenzioso, con un pulsante Ferma.",
+  "fullFallback": "L’inizio dell’adhan suona nell’avviso, e l’adhan completo nell’app.",
+  "fullAndroid": "Suona l’adhan completo, con un pulsante «Ferma» nella sua notifica.",
+  "vibrateIos": "L’iPhone vibra se la vibrazione è attiva nelle impostazioni Suoni e feedback aptico.",
+  "spokenHint": "Il suono viene creato una volta sul tuo dispositivo con una delle sue voci; non viene inviato nulla.",
+  "voice": "Voce",
+  "voiceDefault": "Voce predefinita",
+  "voiceEnhanced": "Migliorata",
+  "voiceMale": "Uomo",
+  "voiceFemale": "Donna",
+  "noVoice": "Questo dispositivo non ha una voce per questa lingua: l’avviso arriva con il suo testo e un tono calmo.",
+  "exactTitle": "Sveglie e promemoria",
+  "exactWhy": "Perché l’adhan inizi esattamente all’ora, Android ha bisogno del tuo permesso per «Sveglie e promemoria». Lo usiamo solo per le preghiere per cui hai scelto l’adhan completo, e puoi revocarlo quando vuoi.",
+  "exactOpen": "Apri l’impostazione",
+  "exactLater": "Non ora",
+  "alarmDenied": "Le sveglie non sono consentite nelle impostazioni del dispositivo, quindi l’inizio dell’adhan suona nell’avviso.",
+  "iqama": "Promemoria dell’iqama",
+  "iqamaWhen": "{n} minuti dopo l’adhan",
+  "iqamaBody": "È l’ora dell’iqama della preghiera del {p}",
+  "playing": "Adhan del {p}",
+  "stop": "Ferma",
+  "channel": "{p}: {s}",
+  "sources": "Le registrazioni dell’adhan, tutte pubblicate con licenza aperta come indicato nelle loro pagine:"
  }
 }

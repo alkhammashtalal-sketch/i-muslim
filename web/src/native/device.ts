@@ -21,6 +21,10 @@ import type { ExtraReminders } from './reminders'
 import type { PreAlert } from './pre-prayer'
 import { platform } from './platform'
 import { WIDGET_STRINGS } from './widget-strings'
+import { fullPrayers, loadAdhanPrefs, saveAdhanPrefs, type AdhanPrefs } from './adhan-prefs'
+import { adhanCaps } from './adhan-device'
+import type { Caps } from './adhan-sound'
+import type { PlannedAlert } from './bells'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
 export const adhkarTexts = (lang: string): AdhkarTexts => {
@@ -35,9 +39,29 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   // The calendar's and the date card's Hijri offset (as the widgets take it, widget-data.ts), for al-ayyam al-bid.
   const hijriOffset = totalOffset(loadHijriOffset(), await loadGlobalOffset().catch(() => 0))
   const timeSensitive = { on: loadTimeSensitive(), setting: await timeSensitiveSetting().catch(() => null) }
-  return { place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready }, timeSensitive }
+  // «لكل صلاة صوتها» (adhan-prefs.ts): each prayer's own choice, and what the phone's alarm can ring for the full adhan.
+  const adhanPrefs = loadAdhanPrefs()
+  const caps: Caps = await adhanCaps(adhanPrefs, choice, ready).catch(() => ({ alarm: {} }))
+  return { place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
-const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert()): AlertPrefs => ({ bells: push.bells, ward: push.ward, adhkar, extra, pre })
+const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert()): AlertPrefs => ({ bells: push.bells, ward: push.ward, adhkar, extra, pre, iqama: loadAdhanPrefs().iqama })
+
+type Ctx = Awaited<ReturnType<typeof ctxOf>>
+/** After the notifications: the full adhan's alarms from the same plan (Android: the adhan service; iOS 26: AlarmKit
+ *  for the chosen prayers whose bell is on). Never asks for a permission here. */
+const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
+  const a = ctx.sound.adhan
+  if (ctx.platform === 'android') {
+    const { adhanItems, scheduleAdhan } = await import('./android/adhan-alarm')
+    await scheduleAdhan(adhanItems(plan, a.prefs, a.caps, ctx.sound.ready, ctx.lang), ctx.lang, a.prefs.volume)
+  } else if (ctx.platform === 'ios') {
+    const { configureAdhanAlarm } = await import('./adhan-alarm-ios')
+    const { ADHAN_TEXT } = await import('./adhan-strings')
+    const bells = new Set(plan.map((x) => x.kind))
+    const full = fullPrayers(a.prefs, ctx.sound.choice).filter((x) => a.caps.alarm[x] && bells.has(x))
+    await configureAdhanAlarm(a.prefs, full, ctx.sound.ready, (ADHAN_TEXT[ctx.lang] ?? ADHAN_TEXT.ar).stop, false)
+  }
+}
 
 // Taps and reschedules go through one queue (notify.ts alertQueue), so they never interleave.
 const queue = alertQueue()
@@ -83,7 +107,40 @@ export async function applyTimeSensitive(on: boolean, lang: string) {
 /** Plan the alerts again from the saved choice, place and settings (launch, return to the foreground, a change),
  *  read when its turn in the queue comes. Calls that arrive while one is waiting are folded into it. */
 export function rescheduleAlerts(lang: string): Promise<number> {
-  return queue.reschedule(async () => reschedule(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders()), await ctxOf(savedPlace(), lang)).catch(() => 0))
+  return queue.reschedule(async () => {
+    const ctx = await ctxOf(savedPlace(), lang)
+    return reschedule(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx)).catch(() => 0)
+  })
+}
+
+/** The iqama reminder's switch or minutes (adhan-prefs.ts): the permission is asked only when it is being turned on,
+ *  as the bells do. */
+export function applyIqama(next: AdhanPrefs, lang: string): Promise<ApplyResult> {
+  return queue.tap(async () => applyLocal(LocalNotifications, { ...prefsOf(loadPushPrefs(), loadAdhkarReminders()), iqama: next.iqama }, await ctxOf(savedPlace(), lang), () => saveAdhanPrefs(next)))
+}
+
+/** A change in «لكل صلاة صوتها»: saved, its files made ready, the alerts and alarms planned again. On iOS 26 a prayer
+ *  turned to the full adhan asks the system for alarms here, from the person's tap (`ask`). Says whether the full adhan
+ *  will ring as an alarm for every prayer that chose it. */
+export async function applyAdhanPrefs(next: AdhanPrefs, lang: string, ask = false): Promise<{ alarm: boolean; denied: boolean }> {
+  saveAdhanPrefs(next)
+  const choice = loadSoundPrefs().prayer
+  let denied = false
+  if (ask && platform() === 'ios' && fullPrayers(next, choice).length) {
+    const { AdhanAlarm, configureAdhanAlarm } = await import('./adhan-alarm-ios')
+    const a = await AdhanAlarm.available().catch(() => null)
+    if (a?.supported && a.auth !== 'authorized') {
+      const ready = await prepareSounds(choice, lang).catch(() => ({}))
+      const { ADHAN_TEXT } = await import('./adhan-strings')
+      const r = await configureAdhanAlarm(next, fullPrayers(next, choice), ready, (ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).stop, true)
+      denied = r.error === 'denied'
+    }
+  }
+  await rescheduleAlerts(lang)
+  const ready = await prepareSounds(choice, lang).catch(() => ({}))
+  const caps: Caps = await adhanCaps(next, choice, ready).catch(() => ({ alarm: {} }))
+  const full = fullPrayers(next, choice)
+  return { alarm: full.length > 0 && full.every((p) => caps.alarm[p]), denied }
 }
 
 /** Where a tapped alert leads (the url pushMessage gave it: the prayer times, or the reader for the portion). */

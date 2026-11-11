@@ -108,7 +108,9 @@
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/reading/strings.ts#READING/srcSaadi",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2509,5 +2511,47 @@
   "g.ask": "Mga sipi sa mga sagot",
   "g.cards": "Mga kard",
   "g.extras": "Mga abiso at widget"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Sariling tunog sa bawat ṣalāh",
+  "intro": "Piliin kung ano ang maririnig sa pagpasok ng oras ng bawat ṣalāh, at mula sa aling rekording.",
+  "modes.system": "Tunog ng system",
+  "modes.full": "Buong adhān",
+  "modes.short": "Simula ng adhān",
+  "modes.calm": "Mahinahong tono",
+  "modes.spoken": "Paalalang binibigkas",
+  "modes.vibrate": "Pag-vibrate lang",
+  "modes.silent": "Tahimik",
+  "muezzin": "Adhān mula sa",
+  "places.doha": "Doha",
+  "places.egypt": "Ehipto",
+  "preview": "Pakinggan",
+  "stopPreview": "Ihinto",
+  "previewFailed": "Hindi nagsimula ang tunog ngayon; pakisubukang muli maya-maya",
+  "volume": "Lakas ng adhān",
+  "volumeHint": "Para sa adhān sa loob ng app at sa pakikinig dito, at sa buong adhān sa Android. Sa iPhone, sumusunod ang tunog ng alerto sa volume ng device.",
+  "fullAlarm": "Tumutunog ang buong adhān bilang alarma ng system, kahit naka-silent ang telepono, may buton na Ihinto.",
+  "fullFallback": "Tumutunog ang simula ng adhān sa alerto, at ang buong adhān sa loob ng app.",
+  "fullAndroid": "Tumutunog ang buong adhān, may buton na «Ihinto» sa notipikasyon nito.",
+  "vibrateIos": "Nagba-vibrate ang iPhone kung naka-on ang vibration sa settings na Sounds & Haptics.",
+  "spokenHint": "Ginagawa ang tunog nang isang beses sa iyong device gamit ang isa sa mga boses nito; walang ipinapadala.",
+  "voice": "Boses",
+  "voiceDefault": "Default na boses",
+  "voiceEnhanced": "Pinahusay",
+  "voiceMale": "Lalaki",
+  "voiceFemale": "Babae",
+  "noVoice": "Walang boses ang device na ito para sa wikang ito, kaya darating ang alerto na may teksto at mahinahong tono.",
+  "exactTitle": "Mga alarma at paalala",
+  "exactWhy": "Para magsimula ang adhān nang eksakto sa oras, kailangan ng Android ang pahintulot mo para sa «Mga alarma at paalala». Ginagamit lang namin ito sa mga ṣalāh na pinili mo ang buong adhān, at maaari mo itong bawiin anumang oras.",
+  "exactOpen": "Buksan ang setting",
+  "exactLater": "Hindi muna",
+  "alarmDenied": "Hindi pinapayagan ang mga alarma sa settings ng device, kaya ang simula ng adhān ang tutunog sa alerto.",
+  "iqama": "Paalala ng iqāmah",
+  "iqamaWhen": "{n} minuto pagkatapos ng adhān",
+  "iqamaBody": "Oras na ng iqāmah ng ṣalāh sa {p}",
+  "playing": "Adhān ng {p}",
+  "stop": "Ihinto",
+  "channel": "{p}: {s}",
+  "sources": "Ang mga rekording ng adhān, lahat ay inilathala sa bukás na lisensiya ayon sa kanilang mga pahina:"
  }
 }

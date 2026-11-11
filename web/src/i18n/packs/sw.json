@@ -68,7 +68,9 @@
    "web/src/v2/reading/strings.ts#READING/muyassar",
    "web/src/v2/reading/strings.ts#READING/srcKatheer",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2469,5 +2471,47 @@
   "g.ask": "Vifungu katika majibu",
   "g.cards": "Kadi",
   "g.extras": "Arifa na wijeti"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Sauti ya kila Swala",
+  "intro": "Chagua kinachosikika wakati wa kila Swala unapoingia, na kutoka rekodi ipi.",
+  "modes.system": "Sauti ya mfumo",
+  "modes.full": "Adhana kamili",
+  "modes.short": "Mwanzo wa adhana",
+  "modes.calm": "Mlio mtulivu",
+  "modes.spoken": "Ukumbusho wa sauti",
+  "modes.vibrate": "Mtetemo tu",
+  "modes.silent": "Kimya",
+  "muezzin": "Adhana kutoka",
+  "places.doha": "Doha",
+  "places.egypt": "Misri",
+  "preview": "Sikiliza",
+  "stopPreview": "Simamisha",
+  "previewFailed": "Sauti haikuanza sasa hivi; jaribu tena baada ya muda mfupi",
+  "volume": "Kiwango cha sauti ya adhana",
+  "volumeHint": "Kwa adhana ndani ya programu na kusikiliza hapa, na kwa adhana kamili kwenye Android. Kwenye iPhone sauti ya arifa hufuata kiwango cha sauti cha kifaa.",
+  "fullAlarm": "Adhana kamili hulia kama kengele ya mfumo, hata simu ikiwa kimya, ikiwa na kitufe cha Simamisha.",
+  "fullFallback": "Mwanzo wa adhana hulia kwenye arifa, na adhana kamili ndani ya programu.",
+  "fullAndroid": "Adhana kamili hulia, na kwenye arifa yake kuna kitufe cha «Simamisha».",
+  "vibrateIos": "iPhone hutetemeka ikiwa mtetemo umewashwa katika mipangilio ya Sauti na Mguso.",
+  "spokenHint": "Sauti hutengenezwa mara moja kwenye kifaa chako kwa mojawapo ya sauti zake; hakuna kinachotumwa.",
+  "voice": "Sauti ya msomaji",
+  "voiceDefault": "Sauti chaguo-msingi",
+  "voiceEnhanced": "Iliyoboreshwa",
+  "voiceMale": "Mwanamume",
+  "voiceFemale": "Mwanamke",
+  "noVoice": "Kifaa hiki hakina sauti ya lugha hii, kwa hivyo arifa huja na maandishi yake na mlio mtulivu.",
+  "exactTitle": "Kengele na vikumbusho",
+  "exactWhy": "Ili adhana ianze kwa wakati wake kamili, Android inahitaji ruhusa yako ya «Kengele na vikumbusho». Tunaitumia tu kwa Swala ulizochagulia adhana kamili, na unaweza kuiondoa wakati wowote.",
+  "exactOpen": "Fungua mpangilio",
+  "exactLater": "Si sasa",
+  "alarmDenied": "Kengele haziruhusiwi katika mipangilio ya kifaa, kwa hivyo mwanzo wa adhana hulia kwenye arifa.",
+  "iqama": "Ukumbusho wa iqama",
+  "iqamaWhen": "Dakika {n} baada ya adhana",
+  "iqamaBody": "Wakati wa iqama ya Swala ya {p} umefika",
+  "playing": "Adhana ya {p}",
+  "stop": "Simamisha",
+  "channel": "{p}: {s}",
+  "sources": "Rekodi za adhana, zote zimechapishwa kwa leseni huria kama ilivyo kwenye kurasa zake:"
  }
 }

@@ -13,17 +13,25 @@ import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions,
 import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
 import { anyExtraOn, REMINDER_KINDS, remindersOfDay, type ExtraReminders, type ReminderHadiths, type ReminderKind } from './reminders'
+import { ADHAN_TEXT, prayerName } from './adhan-strings'
+import type { AdhanPrefs } from './adhan-prefs'
 
 export type BellKind = 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'
 export type AdhkarKind = 'adhkarMorning' | 'adhkarEvening'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind
+/** The iqama reminder after each of the five prayers (add-on 0072-add163 §٣.7, adhan-prefs.ts): off by default. */
+export type IqamaKind = 'iqFajr' | 'iqDhuhr' | 'iqAsr' | 'iqMaghrib' | 'iqIsha'
+export const IQAMA_KINDS: readonly IqamaKind[] = ['iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha']
+export const IQAMA_PRAYER = { iqFajr: 'fajr', iqDhuhr: 'dhuhr', iqAsr: 'asr', iqMaghrib: 'maghrib', iqIsha: 'isha' } as const
+export const isIqamaKind = (k: unknown): k is IqamaKind => (IQAMA_KINDS as readonly unknown[]).includes(k)
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening
  *  adhkar reminders (add-on 0072-add18 §2), then the optional reminders of add-on 0072-add30 §5 (reminders.ts: Friday,
  *  al-ayyam al-bid, Monday and Thursday, the Name of the day), then the alerts before the five prayers (add-on
- *  0072-add68 §3, pre-prayer.ts). 18 kinds, within the id's DAY_SLOTS a day. */
-export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS]
+ *  0072-add68 §3, pre-prayer.ts), then the iqama reminders (add-on 0072-add163 §٣.7), last so no earlier kind's id moves.
+ *  23 kinds, within the id's DAY_SLOTS a day. */
+export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS]
 /** The id's slots a day: 32 since 1.2 (16 before, when there were 13 kinds). Every plan replaces the whole pending set
  *  (notify.ts reschedule), so the ids of an older plan never meet these. */
 export const DAY_SLOTS = 32
@@ -54,6 +62,8 @@ export type PlanInput = {
   extra?: ExtraReminders
   /** The alert before each of the five prayers (add-on 0072-add68 §3, pre-prayer.ts); none when absent or off. */
   pre?: PreAlert
+  /** The iqama reminder after each of the five (adhan-prefs.ts); none when absent or off. */
+  iqama?: AdhanPrefs['iqama']
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid. */
   hijriOffset?: number
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
@@ -94,6 +104,7 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   if (ad?.evening && input.adhkarTexts) on.add('adhkarEvening')
   const pre = input.pre?.on ? preMinutes(input.pre.min) : 0
   if (pre) for (const k of PRE_KINDS) on.add(k)
+  if (input.iqama?.on) for (const k of IQAMA_KINDS) on.add(k)
   const ex = anyExtraOn(input.extra) ? input.extra : undefined
   if ((!on.size && !ex) || !limit) return []
   const now = input.now.getTime()
@@ -110,6 +121,14 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
         const at = t[prayer].getTime() - pre * 60_000
         if (!Number.isFinite(at) || at <= now) continue
         out.push({ id: alertId(day, kind), at, kind, ...preMessage(input.lang, prayer, pre) })
+        continue
+      }
+      if (isIqamaKind(kind)) {
+        const prayer = IQAMA_PRAYER[kind]
+        const at = t[prayer].getTime() + input.iqama!.min[prayer] * 60_000
+        if (!Number.isFinite(at) || at <= now) continue
+        const x = ADHAN_TEXT[input.lang] ?? ADHAN_TEXT.ar
+        out.push({ id: alertId(day, kind), at, kind, title: pushMessage(input.lang, prayer).title, body: x.iqamaBody.replace('{p}', prayerName(input.lang, prayer)), url: '/today/times' })
         continue
       }
       const at =

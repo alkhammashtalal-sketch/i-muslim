@@ -77,7 +77,9 @@
    "web/src/v2/reading/strings.ts#READING/muyassar",
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2478,5 +2480,47 @@
   "g.ask": "Sassa a cikin amsoshi",
   "g.cards": "Katuna",
   "g.extras": "Sanarwa da wijet"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Sauti ga kowace sallah",
+  "intro": "Zaɓi abin da za a ji idan lokacin kowace sallah ya yi, da kuma daga wane rakodi.",
+  "modes.system": "Sautin tsarin waya",
+  "modes.full": "Cikakken kiran sallah",
+  "modes.short": "Farkon kiran sallah",
+  "modes.calm": "Sauti mai natsuwa",
+  "modes.spoken": "Tunatarwa da murya",
+  "modes.vibrate": "Jijjiga kawai",
+  "modes.silent": "Shiru",
+  "muezzin": "Kiran sallah daga",
+  "places.doha": "Doha",
+  "places.egypt": "Masar",
+  "preview": "Saurara",
+  "stopPreview": "Tsaya",
+  "previewFailed": "Sautin bai fara yanzu ba; sake gwadawa nan ba da jimawa ba",
+  "volume": "Ƙarfin sautin kiran sallah",
+  "volumeHint": "Don kiran sallah a cikin manhaja da sauraro a nan, da kuma cikakken kiran sallah a Android. A iPhone, sautin sanarwa yana bin ƙarfin sautin na’urar.",
+  "fullAlarm": "Cikakken kiran sallah yana kara kamar ƙararrawar tsarin, ko da wayar tana kan shiru, kuma yana da maɓallin Tsaya.",
+  "fullFallback": "Farkon kiran sallah yana kara a sanarwa, cikakken kiran sallah kuma a cikin manhaja.",
+  "fullAndroid": "Cikakken kiran sallah yana kara, kuma a sanarwarsa akwai maɓallin «Tsaya».",
+  "vibrateIos": "iPhone yana jijjiga idan an kunna jijjiga a saitunan Sauti da Taɓawa.",
+  "spokenHint": "Ana yin sautin sau ɗaya a na’urarka da ɗaya daga cikin muryoyinta; ba a aika komai.",
+  "voice": "Murya",
+  "voiceDefault": "Muryar asali",
+  "voiceEnhanced": "Ingantacciya",
+  "voiceMale": "Namiji",
+  "voiceFemale": "Mace",
+  "noVoice": "Wannan na’ura ba ta da murya don wannan harshe, don haka sanarwa za ta zo da rubutunta da sauti mai natsuwa.",
+  "exactTitle": "Ƙararrawa da tunatarwa",
+  "exactWhy": "Domin kiran sallah ya fara daidai lokacinsa, Android yana buƙatar izininka na «Ƙararrawa da tunatarwa». Muna amfani da shi ne kawai ga sallolin da ka zaɓa wa cikakken kiran sallah, kuma kana iya janye shi a kowane lokaci.",
+  "exactOpen": "Buɗe saiti",
+  "exactLater": "Ba yanzu ba",
+  "alarmDenied": "Ba a ba da izinin ƙararrawa a saitunan na’ura ba, don haka farkon kiran sallah ne zai kara a sanarwa.",
+  "iqama": "Tunatarwar iƙama",
+  "iqamaWhen": "Minti {n} bayan kiran sallah",
+  "iqamaBody": "Lokacin iƙamar sallar {p} ya yi",
+  "playing": "Kiran sallar {p}",
+  "stop": "Tsaya",
+  "channel": "{p}: {s}",
+  "sources": "Rakodin kiran sallah, duk an wallafa su da lasisi a buɗe kamar yadda yake a shafukansu:"
  }
 }

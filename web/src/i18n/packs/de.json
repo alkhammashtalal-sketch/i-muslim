@@ -126,7 +126,9 @@
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
-   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas"
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2527,5 +2529,47 @@
   "g.ask": "Auszüge in den Antworten",
   "g.cards": "Karten",
   "g.extras": "Benachrichtigungen und Widgets"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Ein Ton für jedes Gebet",
+  "intro": "Wählen Sie, was zu Beginn jeder Gebetszeit erklingt und aus welcher Aufnahme.",
+  "modes.system": "Systemton",
+  "modes.full": "Vollständiger Adhan",
+  "modes.short": "Beginn des Adhan",
+  "modes.calm": "Ruhiger Ton",
+  "modes.spoken": "Gesprochene Erinnerung",
+  "modes.vibrate": "Nur Vibration",
+  "modes.silent": "Lautlos",
+  "muezzin": "Adhan aus",
+  "places.doha": "Doha",
+  "places.egypt": "Ägypten",
+  "preview": "Anhören",
+  "stopPreview": "Stopp",
+  "previewFailed": "Der Ton ist gerade nicht gestartet; bitte versuchen Sie es gleich noch einmal",
+  "volume": "Lautstärke des Adhan",
+  "volumeHint": "Für den Adhan in der App und das Anhören hier sowie für den vollständigen Adhan unter Android. Auf dem iPhone folgt der Ton der Benachrichtigung der Lautstärke des Geräts.",
+  "fullAlarm": "Der vollständige Adhan erklingt als Wecker des Systems, auch wenn das Telefon stumm ist, mit einer Stopp-Taste.",
+  "fullFallback": "Der Beginn des Adhan erklingt in der Benachrichtigung, der vollständige Adhan in der App.",
+  "fullAndroid": "Der vollständige Adhan erklingt, mit einer Taste „Stopp“ in seiner Benachrichtigung.",
+  "vibrateIos": "Das iPhone vibriert, wenn die Vibration in den Einstellungen „Töne & Haptik“ eingeschaltet ist.",
+  "spokenHint": "Der Ton wird einmal auf Ihrem Gerät mit einer seiner Stimmen erzeugt; nichts wird gesendet.",
+  "voice": "Stimme",
+  "voiceDefault": "Standardstimme",
+  "voiceEnhanced": "Erweitert",
+  "voiceMale": "Mann",
+  "voiceFemale": "Frau",
+  "noVoice": "Dieses Gerät hat keine Stimme für diese Sprache; die Benachrichtigung kommt mit ihrem Text und einem ruhigen Ton.",
+  "exactTitle": "Wecker & Erinnerungen",
+  "exactWhy": "Damit der Adhan genau pünktlich beginnt, braucht Android Ihre Erlaubnis für „Wecker & Erinnerungen“. Wir nutzen sie nur für die Gebete, für die Sie den vollständigen Adhan gewählt haben, und Sie können sie jederzeit zurücknehmen.",
+  "exactOpen": "Einstellung öffnen",
+  "exactLater": "Jetzt nicht",
+  "alarmDenied": "Wecker sind in den Geräteeinstellungen nicht erlaubt; daher erklingt der Beginn des Adhan in der Benachrichtigung.",
+  "iqama": "Erinnerung an die Iqama",
+  "iqamaWhen": "{n} Minuten nach dem Adhan",
+  "iqamaBody": "Es ist Zeit für die Iqama des {p}-Gebets",
+  "playing": "{p}-Adhan",
+  "stop": "Stopp",
+  "channel": "{p}: {s}",
+  "sources": "Die Adhan-Aufnahmen, alle unter einer offenen Lizenz veröffentlicht, wie auf ihren Seiten angegeben:"
  }
 }

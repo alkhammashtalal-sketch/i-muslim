@@ -19,12 +19,15 @@ import { interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type S
 import { entryChannel } from './android/alert-channels'
 import { anyExtraOn, isReminderKind, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
+import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
+import { entrySound, type Caps } from './adhan-sound'
+import { isIqamaKind } from './bells'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'>
 /** The bells, the portion reminder, (add-on 0072-add18 §2) the morning and evening adhkar reminders, (add-on
  *  0072-add30 §5) the optional reminders: Friday, the fasting days, the Name of the day, and (add-on 0072-add68 §3) the
  *  alert before the five prayers. */
-export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert }
+export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert; iqama?: AdhanPrefs['iqama'] }
 export type AlertContext = {
   place: Place | null
   method: Method
@@ -36,15 +39,16 @@ export type AlertContext = {
   adhkarTexts?: AdhkarTexts
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid. */
   hijriOffset?: number
-  /** The prayer alert's sound (add-on 0072-add18 §1) and the downloaded files the phone has verified. */
-  sound?: { choice: SoundChoice; ready: Ready }
+  /** The prayer alert's sound (add-on 0072-add18 §1) and the downloaded files the phone has verified; and each prayer's
+   *  own choice with what the phone's alarm can ring («لكل صلاة صوتها», adhan-prefs.ts, adhan-sound.ts). */
+  sound?: { choice: SoundChoice; ready: Ready; adhan?: { prefs: AdhanPrefs; caps: Caps } }
   /** «حساس للوقت» (add-on 0072-add34 §ب5): the switch, and the iPhone's setting (null: unknown or not an iPhone, so the
    *  level is never asked; Android reads the switch alone). */
   timeSensitive?: { on: boolean; setting: TimeSensitiveSetting | null }
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
-const anyOn = (p: AlertPrefs) => p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on
+const anyOn = (p: AlertPrefs) => p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on
 
 async function cancelAll(api: NotifyApi) {
   const { notifications } = await api.getPending()
@@ -68,15 +72,29 @@ const ANDROID_ICON = { smallIcon: 'ic_stat_muslim', iconColor: '#1E3A6B' }
 // The alert before a prayer (add-on 0072-add68 §3) takes the reminders' quiet sound: the prayer's own sound (the adhan
 // when chosen) stays for its entry.
 const soundKind = (k: PlannedAlert['kind']): AlertSoundKind =>
-  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || isPreKind(k) ? 'adhkar' : 'prayer'
+  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || isPreKind(k) || isIqamaKind(k) ? 'adhkar' : 'prayer'
 
 /** The alert's sound; on Android, with the switch on, the five entries' own high-importance channel for that sound. */
-const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive']) => {
+const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {
   if (!platform) return {}
   const ready = sound?.ready ?? {}
-  const base = soundFor(soundKind(a.kind), sound?.choice ?? 'system', platform, ready)
+  const choice = sound?.choice ?? 'system'
+  let base: { sound?: string; channelId?: string }
+  if (sound?.adhan && isPrayer(a.kind)) {
+    const { prefs, caps } = sound.adhan
+    const prayer = a.kind
+    const e = entrySound({ prayer, mode: modeFor(prefs, prayer, choice), muezzin: muezzinFor(prefs, prayer), lang, os: platform, ready, caps, own: prefs.modes[prayer] !== undefined || prefs.muezzin[prayer] !== undefined })
+    base = {}
+    if (e.sound) base.sound = e.sound
+    if (e.channelId) base.channelId = e.channelId
+  } else base = soundFor(soundKind(a.kind), choice, platform, ready)
   return platform === 'android' ? entryChannel(a.kind, base, ready, ts?.on ?? false) : base
 }
+
+/** Android: an entry whose full adhan the adhan service plays has no plain notification (the service shows its own,
+ *  with «إيقاف»). */
+export const alarmRings = (a: PlannedAlert, ctx: Pick<AlertContext, 'platform' | 'sound'>) =>
+  ctx.platform === 'android' && isPrayer(a.kind) && !!ctx.sound?.adhan?.caps.alarm[a.kind] && modeFor(ctx.sound.adhan.prefs, a.kind, ctx.sound.choice) === 'full'
 
 /** «حساس للوقت» (add-on 0072-add34 §ب5), iPhone only: the five prayers' entry, when the switch is on and the app carries
  *  the entitlement (alert-sounds.ts interruptionLevelFor). */
@@ -87,7 +105,7 @@ const levelOf = (kind: string, platform?: AlertContext['platform'], ts?: AlertCo
 
 /** The plugin's notification for one planned alert, with its sound (alert-sounds.ts soundFor): a file name on iOS, a
  *  channel on Android. */
-export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive']) => ({
+export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang?: string) => ({
   id: a.id,
   title: a.title,
   body: a.body,
@@ -95,7 +113,7 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
   isExactNotification: exact,
   extra: { url: a.url, kind: a.kind },
   ...(platform === 'android' ? ANDROID_ICON : {}),
-  ...soundOf(a, platform, sound, ts),
+  ...soundOf(a, platform, sound, ts, lang),
   ...levelOf(a.kind, platform, ts),
 })
 
@@ -103,16 +121,20 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
  * Put the system's pending alerts in line with the choice: nothing when everything is off, when no place is set, or
  * when the permission is not granted; otherwise the next 64 at most. Returns how many are pending now.
  */
-export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertContext, now = new Date()): Promise<number> {
+export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertContext, now = new Date(), onPlan?: (plan: PlannedAlert[]) => Promise<unknown>): Promise<number> {
   if (!anyOn(prefs) || !ctx.place || (await api.checkPermissions()).display !== 'granted') {
     await cancelAll(api)
+    await onPlan?.([])
     return 0
   }
-  const plan = planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now })
+  const plan = planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now })
   const exact = await exactAllowed(api, ctx.platform)
   await cancelAll(api)
-  if (plan.length) await api.schedule({ notifications: plan.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive)) })
-  return plan.length
+  const shown = plan.filter((a) => !alarmRings(a, ctx))
+  if (shown.length) await api.schedule({ notifications: shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang)) })
+  // The full adhan's alarms (Android's service, from the same plan) after the notifications.
+  await onPlan?.(plan)
+  return shown.length
 }
 
 /**

@@ -28,7 +28,8 @@
    "web/src/v2/hadith/strings.ts#HADITH/dorarName",
    "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
    "web/src/v2/reading/display-strings.ts#DISPLAY/sizeNow",
-   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue"
+   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2415,5 +2416,47 @@
   "g.ask": "ข้อความในคำตอบ",
   "g.cards": "การ์ด",
   "g.extras": "การแจ้งเตือนและวิดเจ็ต"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "เสียงของแต่ละเวลาละหมาด",
+  "intro": "เลือกเสียงที่จะได้ยินเมื่อถึงเวลาละหมาดแต่ละเวลา และจากเสียงบันทึกใด",
+  "modes.system": "เสียงระบบ",
+  "modes.full": "อะซานเต็ม",
+  "modes.short": "ช่วงต้นของอะซาน",
+  "modes.calm": "เสียงนุ่มนวล",
+  "modes.spoken": "เสียงพูดเตือน",
+  "modes.vibrate": "สั่นเท่านั้น",
+  "modes.silent": "เงียบ",
+  "muezzin": "อะซานจาก",
+  "places.doha": "โดฮา",
+  "places.egypt": "อียิปต์",
+  "preview": "ฟัง",
+  "stopPreview": "หยุด",
+  "previewFailed": "เสียงยังไม่เริ่มในตอนนี้ โปรดลองอีกครั้งในอีกสักครู่",
+  "volume": "ระดับเสียงอะซาน",
+  "volumeHint": "สำหรับอะซานในแอปและการฟังที่นี่ และอะซานเต็มบน Android บน iPhone เสียงการแจ้งเตือนเป็นไปตามระดับเสียงของอุปกรณ์",
+  "fullAlarm": "อะซานเต็มดังเป็นนาฬิกาปลุกของระบบ แม้โทรศัพท์จะปิดเสียง และมีปุ่มหยุด",
+  "fullFallback": "ช่วงต้นของอะซานดังในการแจ้งเตือน และอะซานเต็มในแอป",
+  "fullAndroid": "อะซานเต็มดังขึ้น และในการแจ้งเตือนมีปุ่ม «หยุด»",
+  "vibrateIos": "iPhone จะสั่นหากเปิดการสั่นไว้ในการตั้งค่าเสียงและการสัมผัส",
+  "spokenHint": "เสียงถูกสร้างครั้งเดียวบนอุปกรณ์ของคุณด้วยเสียงหนึ่งของอุปกรณ์ ไม่มีสิ่งใดถูกส่งออกไป",
+  "voice": "เสียงพูด",
+  "voiceDefault": "เสียงพูดเริ่มต้น",
+  "voiceEnhanced": "ปรับปรุงแล้ว",
+  "voiceMale": "ชาย",
+  "voiceFemale": "หญิง",
+  "noVoice": "อุปกรณ์นี้ไม่มีเสียงพูดสำหรับภาษานี้ การแจ้งเตือนจึงมาพร้อมข้อความและเสียงนุ่มนวล",
+  "exactTitle": "การปลุกและการเตือนความจำ",
+  "exactWhy": "เพื่อให้อะซานเริ่มตรงเวลาพอดี Android ต้องได้รับอนุญาต «การปลุกและการเตือนความจำ» จากคุณ เราใช้เฉพาะกับเวลาละหมาดที่คุณเลือกอะซานเต็มเท่านั้น และคุณถอนได้ทุกเมื่อ",
+  "exactOpen": "เปิดการตั้งค่า",
+  "exactLater": "ไว้ทีหลัง",
+  "alarmDenied": "ไม่ได้อนุญาตการปลุกในการตั้งค่าอุปกรณ์ ช่วงต้นของอะซานจึงดังในการแจ้งเตือน",
+  "iqama": "การเตือนอิกอมะฮ์",
+  "iqamaWhen": "{n} นาทีหลังอะซาน",
+  "iqamaBody": "ถึงเวลาอิกอมะฮ์ของละหมาด{p}แล้ว",
+  "playing": "อะซาน{p}",
+  "stop": "หยุด",
+  "channel": "{p}: {s}",
+  "sources": "เสียงบันทึกอะซาน ทั้งหมดเผยแพร่ด้วยสัญญาอนุญาตแบบเปิดตามที่ระบุในหน้าของแต่ละรายการ:"
  }
 }

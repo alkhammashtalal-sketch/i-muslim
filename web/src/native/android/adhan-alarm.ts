@@ -1,0 +1,73 @@
+// Android only (CLAUDE.md §14; add-on 0072-add163 §٣.3): the full adhan at a prayer's time. An exact alarm
+// (AlarmManager.setExactAndAllowWhileIdle, allowed by SCHEDULE_EXACT_ALARM, which the person grants in the system's
+// «Alarms & reminders» after the app's explanation) starts a foreground service that plays the verified full adhan
+// with a «إيقاف» button in its notification. Native: web/android/…/adhan/AdhanAlarmPlugin.java, AdhanReceiver.java,
+// AdhanService.java. Without the grant, or behind the flag below, the prayer rings the short adhan on its notification
+// channel (adhan-sound.ts entrySound), as before. Also the prayers' own notification channels (one per prayer and sound).
+import { registerPlugin } from '@capacitor/core'
+import type { ChannelSpec } from './alert-channels'
+import type { PlannedAlert } from '../bells'
+import type { Ready } from '../alert-sounds'
+import { muezzinFor, isPrayer, type AdhanPrefs, type Prayer } from '../adhan-prefs'
+import { fullId, type Caps, type PrayerChannelSpec } from '../adhan-sound'
+import { ADHAN_TEXT, prayerName } from '../adhan-strings'
+import { isAndroid } from '../platform'
+
+/** The plan B of add163 §٣.3 (ج): with this off, no exact alarm and no service; the short adhan on the channel. */
+export const ANDROID_FULL_ADHAN_SERVICE = true
+
+export type AdhanItem = { id: number; at: number; prayer: Prayer; file: string; title: string; body: string }
+type Plugin = {
+  /** Whether exact alarms are allowed now (always on Android 11 and earlier). */
+  status(): Promise<{ exact: boolean; sdk: number }>
+  /** The system's «Alarms & reminders» page for this app (ACTION_REQUEST_SCHEDULE_EXACT_ALARM), from the person's tap. */
+  openExactSettings(): Promise<void>
+  /** Replaces every adhan alarm set before with these (kept, so a restart of the phone sets them again). */
+  schedule(o: { items: AdhanItem[]; stop: string; volume: number; channel: string }): Promise<{ scheduled: number }>
+  /** Plays a kept full adhan now in the service (the settings' preview of the alarm path), or stops it. */
+  stop(): Promise<void>
+}
+export const AdhanService = registerPlugin<Plugin>('AdhanService')
+
+export async function exactAllowed(): Promise<boolean> {
+  if (!isAndroid() || !ANDROID_FULL_ADHAN_SERVICE) return false
+  return AdhanService.status().then(
+    (r) => r.exact,
+    () => false,
+  )
+}
+
+/** The full-adhan alarms from the planned alerts: each entry of a prayer the alarm rings (Caps), with its file. */
+export function adhanItems(plan: PlannedAlert[], prefs: AdhanPrefs, caps: Caps, ready: Ready, lang: string): AdhanItem[] {
+  const t = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
+  const out: AdhanItem[] = []
+  for (const a of plan) {
+    if (!isPrayer(a.kind) || !caps.alarm[a.kind]) continue
+    const file = ready[fullId(a.kind, muezzinFor(prefs, a.kind))]
+    if (!file) continue
+    out.push({ id: a.id, at: a.at, prayer: a.kind, file, title: t.playing.replace('{p}', prayerName(lang, a.kind)), body: a.body })
+  }
+  return out
+}
+
+export async function scheduleAdhan(items: AdhanItem[], lang: string, volume: number) {
+  if (!isAndroid()) return 0
+  const t = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
+  return AdhanService.schedule({ items: ANDROID_FULL_ADHAN_SERVICE ? items : [], stop: t.stop, volume, channel: t.section })
+    .then((r) => r.scheduled)
+    .catch(() => 0)
+}
+
+/** The prayers' own channels as the plugin makes them: named «{prayer}: {sound}» in the interface language. */
+export function prayerChannelList(specs: PrayerChannelSpec[], lang: string): ChannelSpec[] {
+  const t = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
+  const sound = (s: PrayerChannelSpec) => (s.what === 'short' ? t.modes.short : s.what === 'spoken' ? t.modes.spoken : t.modes[s.what])
+  return specs.map((s) => ({
+    key: s.key,
+    name: t.channel.replace('{p}', prayerName(lang, s.prayer)).replace('{s}', sound(s)),
+    ...(s.file ? { file: s.file } : {}),
+    ...(s.raw ? { raw: s.raw } : {}),
+    ...(s.what === 'vibrate' ? { silent: true, vibrate: true } : {}),
+    ...(s.what === 'silent' ? { silent: true, vibrate: false } : {}),
+  }))
+}

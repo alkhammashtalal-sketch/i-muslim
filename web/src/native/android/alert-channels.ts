@@ -13,7 +13,8 @@ import { CALM, TIME_SENSITIVE_KINDS, type Ready } from '../alert-sounds'
 import { withPacks } from '../../i18n/pack-core'
 import type { BaseLang } from '../../../../shared/langs'
 
-export type ChannelSpec = { key: string; name: string; file?: string; raw?: string }
+/** `silent`: a channel with no sound (a prayer's «اهتزاز فقط» or «صامت», adhan-sound.ts), vibrating when `vibrate`. */
+export type ChannelSpec = { key: string; name: string; file?: string; raw?: string; silent?: boolean; vibrate?: boolean }
 
 /** The channels the alerts need now, from what is ready on the phone; with `entry`, also the five entries' own. */
 export function alertChannels(ready: Ready, lang: string, entry = false): ChannelSpec[] {

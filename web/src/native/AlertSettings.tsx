@@ -15,6 +15,7 @@ import { isAndroid } from './platform'
 import { REMINDER_TEXT } from './reminder-strings'
 import { EXTRA_MINUTES, minKey, type ExtraReminders, type ReminderKind } from './reminders'
 import { PRE_MINUTES, type PreAlert } from './pre-prayer'
+import { AdhanSettings } from './AdhanSettings'
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -175,6 +176,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
         </div>
         {offered.includes('adhan') && <p className="v2-set-hint">{t.adhanNote}</p>}
       </div>
+      <AdhanSettings lang={lang} legacy={shown} />
       {(android || (tsSetting && tsSetting !== 'notSupported')) && (
         <div className="v2-set-group" data-testid="alert-ts">
           <div className="row">

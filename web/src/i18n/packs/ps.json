@@ -24,7 +24,8 @@
    "web/src/v2/daily/strings-fasting.ts#FAST/join",
    "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
    "web/src/v2/reading/display-strings.ts#DISPLAY/sizeNow",
-   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue"
+   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2425,5 +2426,47 @@
   "g.ask": "په ځوابونو کې برخې",
   "g.cards": "کارتونه",
   "g.extras": "خبرتیاوې او وېجټونه"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "د هر لمانځه لپاره خپل غږ",
+  "intro": "وټاکئ چې د هر لمانځه د وخت په راتګ څه واورېدل شي، او له کوم ثبت څخه.",
+  "modes.system": "د سیسټم غږ",
+  "modes.full": "بشپړ اذان",
+  "modes.short": "د اذان پیل",
+  "modes.calm": "ارام غږ",
+  "modes.spoken": "غږیز یادونه",
+  "modes.vibrate": "یوازې رپېدل",
+  "modes.silent": "بې غږه",
+  "muezzin": "اذان له",
+  "places.doha": "دوحه",
+  "places.egypt": "مصر",
+  "preview": "واورئ",
+  "stopPreview": "ودرول",
+  "previewFailed": "غږ اوس پیل نه شو؛ لږ وروسته بیا هڅه وکړئ",
+  "volume": "د اذان د غږ کچه",
+  "volumeHint": "د اپ دننه د اذان او دلته د اورېدو لپاره، او په اندروید کې د بشپړ اذان لپاره. په آیفون کې د خبرتیا غږ د وسیلې د غږ کچې پسې ځي.",
+  "fullAlarm": "بشپړ اذان د سیسټم د زنګ په توګه غږېږي، که څه هم ټیلیفون بې غږه وي، او د ودرولو تڼۍ لري.",
+  "fullFallback": "په خبرتیا کې د اذان پیل غږېږي، او بشپړ اذان د اپ دننه.",
+  "fullAndroid": "بشپړ اذان غږېږي، او په خبرتیا کې یې د «ودرول» تڼۍ شته.",
+  "vibrateIos": "که د غږونو او لمس په تنظیماتو کې رپېدل روښانه وي، آیفون رپېږي.",
+  "spokenHint": "غږ ستاسو په وسیله کې د هغې د یوه غږ په مرسته یو ځل جوړېږي؛ هېڅ نه لېږل کېږي.",
+  "voice": "غږ",
+  "voiceDefault": "اصلي غږ",
+  "voiceEnhanced": "ښه شوی",
+  "voiceMale": "نارینه",
+  "voiceFemale": "ښځینه",
+  "noVoice": "دا وسیله د دې ژبې لپاره غږ نه لري، نو خبرتیا له خپل متن او ارام غږ سره راځي.",
+  "exactTitle": "زنګونه او یادونې",
+  "exactWhy": "د دې لپاره چې اذان په خپل سم وخت پیل شي، اندروید ستاسو «زنګونه او یادونې» اجازې ته اړتیا لري. موږ یې یوازې د هغو لمونځونو لپاره کاروو چې تاسو پکې بشپړ اذان غوره کړی، او هر وخت یې بېرته اخیستلی شئ.",
+  "exactOpen": "تنظیم پرانیزئ",
+  "exactLater": "اوس نه",
+  "alarmDenied": "د وسیلې په تنظیماتو کې زنګ ته اجازه نه ده ورکړل شوې، نو په خبرتیا کې د اذان پیل غږېږي.",
+  "iqama": "د اقامت یادونه",
+  "iqamaWhen": "له اذان {n} دقیقې وروسته",
+  "iqamaBody": "د {p} د لمانځه د اقامت وخت راورسېد",
+  "playing": "د {p} اذان",
+  "stop": "ودرول",
+  "channel": "{p}: {s}",
+  "sources": "د اذان ثبتونه، ټول د خلاص جواز سره خپاره شوي لکه څنګه چې یې په پاڼو کې راغلي:"
  }
 }
