@@ -30,6 +30,9 @@ export type WordStrings = {
   back: string
   tajweedBy: string
   meaningBy: string
+  /** Under a word meaning from Quran Foundation (Persian and Tamil, word-meanings.ts): followed by the name «Quran
+   *  Foundation», a proper name written apart, never inside the Arabic sentence (as in qf-strings.ts). */
+  meaningByQf: string
   /** What a screen reader says for an ayah in the reading (add66): its number, its sura, and the double tap. */
   ayahLabel: string
   switchLabel: string
@@ -62,6 +65,7 @@ const ar: WordStrings = {
   back: 'رجوع إلى الآية',
   tajweedBy: 'ألوان التجويد من المكتبة القرآنية الشاملة',
   meaningBy: 'معنى الكلمة من المكتبة القرآنية الشاملة',
+  meaningByQf: 'معنى الكلمة من',
   ayahLabel: 'آية {n} من سورة {name}، اضغط مرتين للتفسير',
   switchLabel: 'التجويد الملوّن',
   switchHint: 'يلوّن «صفحة» بمصحف حفص، والآية في ورقتها، بأحكام التجويد. والقراءة بلا ألوان ما دام مطفأً.',
@@ -89,6 +93,7 @@ const en: WordStrings = {
   back: 'Back to the ayah',
   tajweedBy: 'Tajweed colours: QUL (Quranic Universal Library)',
   meaningBy: 'Word meanings: QuranWBW, via QUL',
+  meaningByQf: 'Word meanings from',
   ayahLabel: 'Ayah {n} of {name}, double-tap for the tafsir',
   switchLabel: 'Coloured tajweed',
   switchHint: 'Colours «Page» in the Hafs mushaf, and the ayah in its sheet, by the rules of tajweed. Reading has no colours while it is off.',
@@ -116,6 +121,7 @@ const ur: WordStrings = {
   back: 'آیت پر واپس',
   tajweedBy: 'تجوید کے رنگ: QUL',
   meaningBy: 'الفاظ کے معانی: QuranWBW، بذریعہ QUL',
+  meaningByQf: 'الفاظ کے معانی:',
   ayahLabel: '{name} کی آیت {n}، تفسیر کے لیے دو بار تھپتھپائیں',
   switchLabel: 'رنگین تجوید',
   switchHint: 'مصحفِ حفص میں «صفحہ» اور شیٹ میں آیت کو تجوید کے احکام سے رنگتا ہے۔ بند ہو تو متن بغیر رنگوں کے رہتا ہے۔',
@@ -143,6 +149,7 @@ const id: WordStrings = {
   back: 'Kembali ke ayat',
   tajweedBy: 'Warna tajwid: QUL (Quranic Universal Library)',
   meaningBy: 'Arti kata: QuranWBW, melalui QUL',
+  meaningByQf: 'Arti kata:',
   ayahLabel: 'Ayat {n} dari {name}, ketuk dua kali untuk tafsir',
   switchLabel: 'Tajwid berwarna',
   switchHint: 'Mewarnai «Halaman» pada mushaf Hafs, dan ayat di lembarnya, menurut hukum tajwid. Bacaan tanpa warna selama dimatikan.',
@@ -170,6 +177,7 @@ const ms: WordStrings = {
   back: 'Kembali ke ayat',
   tajweedBy: 'Warna tajwid: QUL (Quranic Universal Library)',
   meaningBy: 'Makna perkataan: QuranWBW, melalui QUL',
+  meaningByQf: 'Makna perkataan:',
   ayahLabel: 'Ayat {n} daripada {name}, ketik dua kali untuk tafsir',
   switchLabel: 'Tajwid berwarna',
   switchHint: 'Mewarnakan «Halaman» dalam mushaf Hafs, dan ayat dalam helaiannya, mengikut hukum tajwid. Bacaan tanpa warna selagi ia dimatikan.',
@@ -197,6 +205,7 @@ const tr: WordStrings = {
   back: 'Ayete dön',
   tajweedBy: 'Tecvid renkleri: QUL (Quranic Universal Library)',
   meaningBy: 'Kelime anlamları: QuranWBW, QUL aracılığıyla',
+  meaningByQf: 'Kelime anlamları:',
   ayahLabel: '{name}, {n}. ayet, tefsir için iki kez dokunun',
   switchLabel: 'Renkli tecvid',
   switchHint: 'Hafs mushafında «Sayfa» görünümünü ve sayfasındaki ayeti tecvid kurallarına göre renklendirir. Kapalıyken okuma renksizdir.',
@@ -224,6 +233,7 @@ const fr: WordStrings = {
   back: 'Retour au verset',
   tajweedBy: 'Couleurs du tajwid : QUL (Quranic Universal Library)',
   meaningBy: 'Sens des mots : QuranWBW, via QUL',
+  meaningByQf: 'Sens des mots :',
   ayahLabel: 'Verset {n} de {name}, touchez deux fois pour le tafsir',
   switchLabel: 'Tajwid en couleurs',
   switchHint: 'Colore « Page » dans le mushaf de Hafs, et le verset dans sa fiche, selon les règles du tajwid. La lecture reste sans couleurs tant qu’il est désactivé.',
@@ -251,6 +261,7 @@ const es: WordStrings = {
   back: 'Volver a la aleya',
   tajweedBy: 'Colores del tajwid: QUL (Quranic Universal Library)',
   meaningBy: 'Significado de las palabras: QuranWBW, vía QUL',
+  meaningByQf: 'Significado de las palabras:',
   ayahLabel: 'Aleya {n} de {name}, toca dos veces para el tafsir',
   switchLabel: 'Tajwid en colores',
   switchHint: 'Colorea «Página» en el mushaf de Hafs, y la aleya en su hoja, según las reglas del tajwid. La lectura queda sin colores mientras esté apagado.',
@@ -278,6 +289,7 @@ const bn: WordStrings = {
   back: 'আয়াতে ফিরুন',
   tajweedBy: 'তাজবীদের রং: QUL (Quranic Universal Library)',
   meaningBy: 'শব্দের অর্থ: QuranWBW, QUL-এর মাধ্যমে',
+  meaningByQf: 'শব্দের অর্থ:',
   ayahLabel: '{name}-এর আয়াত {n}, তাফসীরের জন্য দুবার ট্যাপ করুন',
   switchLabel: 'রঙিন তাজবীদ',
   switchHint: 'হাফস মুসহাফে «পৃষ্ঠা» এবং শিটে আয়াতকে তাজবীদের নিয়মে রাঙায়। বন্ধ থাকলে পাঠ রংহীন।',
@@ -305,6 +317,7 @@ const hi: WordStrings = {
   back: 'आयत पर वापस',
   tajweedBy: 'तजवीद के रंग: QUL (Quranic Universal Library)',
   meaningBy: 'शब्दों के अर्थ: QuranWBW, QUL के माध्यम से',
+  meaningByQf: 'शब्दों के अर्थ:',
   ayahLabel: '{name} की आयत {n}, तफ़सीर के लिए दो बार टैप करें',
   switchLabel: 'रंगीन तजवीद',
   switchHint: 'हफ़्स मुसहफ़ में «पृष्ठ» और शीट में आयत को तजवीद के नियमों से रंगता है। बंद रहने पर पढ़ना बिना रंगों के है।',

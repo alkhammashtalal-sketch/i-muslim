@@ -29,8 +29,10 @@
 //               §1.6: russian_rwwad, italian_rwwad); another key outside the list is in `quranencUnlisted`, not shown.
 //   mokhtasar   QuranEnc's al-Mukhtasar key in the language, or null.
 //   hadeethenc  HadeethEnc's language code (source ب), or null.
-//   wbw         a human word-by-word translation the app can show: 'qul' (QUL, add-on 0072-add64), or null: the English
-//               words with the ayah's meaning in the language beside them (add-on 0072-add130 §1.3). Never a machine one.
+//   wbw         a human word-by-word translation the app can show: 'qul' (QUL, add-on 0072-add64), 'qf' (Quran
+//               Foundation through our Worker, worker/src/qf-wbw.ts, while QF_WBW is on; decisions 9 and 24 of 1.3), or
+//               null: the English words with the ayah's meaning in the language beside them (add-on 0072-add130 §1.3).
+//               Never a machine one.
 //   store       whether App Store Connect and Google Play have a store page in the language (coverage.md).
 export type LangStatus = 'built' | 'waiting'
 
@@ -51,7 +53,7 @@ export type LangEntry = {
   readonly quranencUnlisted?: readonly string[]
   readonly mokhtasar: string | null
   readonly hadeethenc: string | null
-  readonly wbw: 'qul' | null
+  readonly wbw: 'qul' | 'qf' | null
   readonly store: { readonly appStore: boolean; readonly googlePlay: boolean }
 }
 
@@ -72,7 +74,7 @@ export const LANG_REGISTRY = [
   { code: 'bn', native: 'বাংলা', english: 'Bengali', dir: 'ltr', tag: 'bn', numbering: 'beng', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'ksu', quranenc: null, quranencUnlisted: ['bengali_rwwad', 'bengali_zakaria'], mokhtasar: 'bengali_mokhtasar', hadeethenc: 'bn', wbw: 'qul', store: BOTH },
   { code: 'hi', native: 'हिन्दी', english: 'Hindi', dir: 'ltr', tag: 'hi', numbering: 'latn', status: 'built', strings: 'inline', reviewed: false, wave: 0, meanings: 'quranenc', quranenc: 'hindi_omari', mokhtasar: 'hindi_mokhtasar', hadeethenc: 'hi', wbw: 'qul', store: BOTH },
   // Wave 1 (add-on 0072-add130 §2, add-on 0072-add152 §3 ب2), in the order Talal named them.
-  { code: 'fa', native: 'فارسی', english: 'Persian', dir: 'rtl', tag: 'fa', numbering: 'arabext', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'persian_ih', mokhtasar: 'persian_mokhtasar', hadeethenc: 'fa', wbw: null, store: PLAY },
+  { code: 'fa', native: 'فارسی', english: 'Persian', dir: 'rtl', tag: 'fa', numbering: 'arabext', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'persian_ih', mokhtasar: 'persian_mokhtasar', hadeethenc: 'fa', wbw: 'qf', store: PLAY },
   // Russian: QuranEnc's Rowad key (russian_rwwad) is served by its API though not on /translations/list; built by
   // add-on 0072-add158 §1.6 (Talal, 8 November: the trusted sources taken as they are and linked).
   { code: 'ru', native: 'Русский', english: 'Russian', dir: 'ltr', tag: 'ru', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 1, meanings: 'quranenc', quranenc: 'russian_rwwad', quranencUnlisted: ['russian_aboadel'], mokhtasar: null, hadeethenc: 'ru', wbw: null, store: BOTH },
@@ -90,7 +92,7 @@ export const LANG_REGISTRY = [
   { code: 'am', native: 'አማርኛ', english: 'Amharic', dir: 'ltr', tag: 'am', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'amharic_sadiq', mokhtasar: null, hadeethenc: 'am', wbw: null, store: PLAY },
   { code: 'yo', native: 'Yorùbá', english: 'Yoruba', dir: 'ltr', tag: 'yo', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'yoruba_mikail', mokhtasar: null, hadeethenc: 'yo', wbw: null, store: NONE },
   { code: 'tl', native: 'Filipino', english: 'Filipino (Tagalog)', dir: 'ltr', tag: 'fil', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'tagalog_rwwad', mokhtasar: 'tagalog_mokhtasar', hadeethenc: 'tl', wbw: null, store: PLAY },
-  { code: 'ta', native: 'தமிழ்', english: 'Tamil', dir: 'ltr', tag: 'ta', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'tamil_omar', mokhtasar: 'tamil_mokhtasar', hadeethenc: 'ta', wbw: null, store: BOTH },
+  { code: 'ta', native: 'தமிழ்', english: 'Tamil', dir: 'ltr', tag: 'ta', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'tamil_omar', mokhtasar: 'tamil_mokhtasar', hadeethenc: 'ta', wbw: 'qf', store: BOTH },
   { code: 'ml', native: 'മലയാളം', english: 'Malayalam', dir: 'ltr', tag: 'ml', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'malayalam_kunhi', mokhtasar: 'malayalam_mokhtasar', hadeethenc: 'ml', wbw: null, store: BOTH },
   { code: 'ku', native: 'کوردی', english: 'Central Kurdish (Sorani)', dir: 'rtl', tag: 'ckb', numbering: 'arab', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'kurdish_bamoki', mokhtasar: 'kurdish_mokhtasar', hadeethenc: 'ku', wbw: null, store: NONE },
   { code: 'th', native: 'ไทย', english: 'Thai', dir: 'ltr', tag: 'th', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'thai_rwwad', mokhtasar: 'thai_mokhtasar', hadeethenc: 'th', wbw: null, store: BOTH },
