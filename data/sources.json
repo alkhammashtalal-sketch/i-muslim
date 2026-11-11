@@ -82,16 +82,16 @@
    "flag": "qf",
    "name": "Quran Foundation",
    "take": {
-    "ar": "خطوط صفحات المصحف المدني بسطوره، وتلاوات قرّاء لم تجتز توقيتاتهم في المصدر الأول الفحص، بتوقيت آياتها",
-    "en": "The Madinah Mushaf's page fonts with its lines, and recitations by reciters whose timings failed the check at our first source, with their ayah timings",
-    "ur": "مدنی مصحف کے صفحات کے خطوط اس کی سطروں سمیت، اور ان قاریوں کی تلاوتیں جن کے اوقات پہلے ماخذ میں جانچ میں پورے نہیں اترے، آیات کے اوقات کے ساتھ",
-    "id": "Fon halaman Mushaf Madinah beserta barisnya, dan tilawah para qari yang waktu ayatnya tidak lolos pemeriksaan di sumber pertama kami, beserta waktu ayatnya",
-    "ms": "Fon halaman Mushaf Madinah bersama barisnya, dan bacaan para qari yang masa ayatnya tidak lulus semakan di sumber pertama kami, bersama masa ayatnya",
-    "tr": "Medine Mushafı'nın satırlarıyla sayfa yazı tipleri ve ayet zamanlamaları ilk kaynağımızda denetimi geçemeyen kârilerin tilavetleri, ayet zamanlamalarıyla",
-    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitateurs dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets",
-    "es": "Las fuentes de las páginas del Mushaf de Medina con sus líneas, y las recitaciones de recitadores cuyos tiempos no superaron la verificación en nuestra primera fuente, con los tiempos de las aleyas",
-    "bn": "মদীনা মুসহাফের পৃষ্ঠার ফন্ট তার লাইনসহ, এবং যে ক্বারীদের সময়সূচি আমাদের প্রথম উৎসে যাচাইয়ে উত্তীর্ণ হয়নি তাদের তিলাওয়াত, আয়াতের সময়সূচিসহ",
-    "hi": "मदीना मुसहफ़ के पृष्ठों के फ़ॉन्ट उसकी पंक्तियों सहित, और उन क़ारियों की तिलावतें जिनकी समय-सारणी हमारे पहले स्रोत में जाँच में खरी नहीं उतरी, आयतों की समय-सारणी सहित"
+    "ar": "خطوط صفحات المصحف المدني بسطوره، وتلاوات قرّاء لم تجتز توقيتاتهم في المصدر الأول الفحص، بتوقيت آياتها؛ ومعنى الكلمة كلمة كلمة بالفارسية والتاميلية",
+    "en": "The Madinah Mushaf's page fonts with its lines, and recitations by reciters whose timings failed the check at our first source, with their ayah timings; and the meaning word by word in Persian and Tamil",
+    "ur": "مدنی مصحف کے صفحات کے خطوط اس کی سطروں سمیت، اور ان قاریوں کی تلاوتیں جن کے اوقات پہلے ماخذ میں جانچ میں پورے نہیں اترے، آیات کے اوقات کے ساتھ؛ اور فارسی اور تمل میں لفظ بہ لفظ معانی",
+    "id": "Fon halaman Mushaf Madinah beserta barisnya, dan tilawah para qari yang waktu ayatnya tidak lolos pemeriksaan di sumber pertama kami, beserta waktu ayatnya; dan arti kata per kata dalam bahasa Persia dan Tamil",
+    "ms": "Fon halaman Mushaf Madinah bersama barisnya, dan bacaan para qari yang masa ayatnya tidak lulus semakan di sumber pertama kami, bersama masa ayatnya; dan makna perkataan demi perkataan dalam bahasa Parsi dan Tamil",
+    "tr": "Medine Mushafı'nın satırlarıyla sayfa yazı tipleri ve ayet zamanlamaları ilk kaynağımızda denetimi geçemeyen kârilerin tilavetleri, ayet zamanlamalarıyla; ve Farsça ile Tamilce kelime kelime anlam",
+    "fr": "Les polices des pages du Mushaf de Médine avec ses lignes, et les récitations de récitateurs dont le minutage n’a pas passé la vérification chez notre première source, avec le minutage des versets ; et le sens mot à mot en persan et en tamoul",
+    "es": "Las fuentes de las páginas del Mushaf de Medina con sus líneas, y las recitaciones de recitadores cuyos tiempos no superaron la verificación en nuestra primera fuente, con los tiempos de las aleyas; y el significado palabra por palabra en persa y tamil",
+    "bn": "মদীনা মুসহাফের পৃষ্ঠার ফন্ট তার লাইনসহ, এবং যে ক্বারীদের সময়সূচি আমাদের প্রথম উৎসে যাচাইয়ে উত্তীর্ণ হয়নি তাদের তিলাওয়াত, আয়াতের সময়সূচিসহ; এবং ফারসি ও তামিল ভাষায় শব্দে শব্দে অর্থ",
+    "hi": "मदीना मुसहफ़ के पृष्ठों के फ़ॉन्ट उसकी पंक्तियों सहित, और उन क़ारियों की तिलावतें जिनकी समय-सारणी हमारे पहले स्रोत में जाँच में खरी नहीं उतरी, आयतों की समय-सारणी सहित; और फ़ारसी और तमिल में शब्द-दर-शब्द अर्थ"
    },
    "terms": {
     "ar": "من واجهتهم البرمجية عبر خادمنا وحده؛ الصوت والتوقيت لا يُحفظان عندنا فوق أسبوع، والتنزيل عبر مزامنتهم وحدها. وخطوط صفحات المصحف تُنزَّل من روابطهم الموثقة بطلبك، وتُحفظ داخل التطبيق وحده بذكرهم.",
@@ -140,6 +140,7 @@
     "bn": "কমপ্লেক্সের মুসহাফের শব্দে তাজবীদের রং ও নিয়মের নাম, যেখানে অক্ষরে অক্ষরে মেলে; এবং সাত ভাষায় শব্দে শব্দে অর্থ, QuranWBW.com থেকে; এবং ১৪৩৯ সংস্করণের লাইন («KFGQPC V4 layout» সারণি, উৎস 19), মুদ্রিত কপির সঙ্গে মিলিয়ে; এবং ভারতীয়/পাকিস্তানি মুসহাফের লাইন («KFGQPC Nastaleeq 15 lines layout» সারণি, উৎস 8)",
     "hi": "कॉम्प्लेक्स के मुसहफ़ के शब्दों पर तजवीद के रंग और उसके नियमों के नाम, जहाँ अक्षर अक्षरशः मिलें; और सात भाषाओं में शब्दशः अर्थ, QuranWBW.com से; और 1439 संस्करण की पंक्तियाँ («KFGQPC V4 layout» तालिका, स्रोत 19), छपी प्रति से मिलाकर; और भारतीय/पाकिस्तानी मुसहफ़ की पंक्तियाँ («KFGQPC Nastaleeq 15 lines layout» तालिका, स्रोत 8)"
    },
+   "resources": ["English Word by Word Translation (92)", "Urdu wbw translation (93)", "Bengali wbw translation (94)", "French wbw translation (95)", "Indonesian wbw translation (96)", "Turkish wbw translation (99)", "Hindi wbw translation (44)"],
    "terms": {
     "ar": "إذن الأسئلة الشائعة في QUL بالاستعمال، ومنه التجاري، ويُذكر المصدر لكل مورد: نص التجويد Uthmani Tajweed، والكلمة بكلمة (92 و93 و94 و95 و96 و99 و44). ونص المجمع لا يتغير منه حرف. والجدول 19 أرقام أسطر لا نص.",
     "en": "QUL's FAQ permits use, commercial use included, with each resource credited: the tajweed text Uthmani Tajweed and the word by word (92, 93, 94, 95, 96, 99, 44). Not a letter of the Complex's text changes. Table 19 is line numbers, not text.",

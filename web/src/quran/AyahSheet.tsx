@@ -33,7 +33,8 @@ import { LISTEN } from '../listen/strings'
 import { AyahWords } from './AyahWords'
 import { WordSheet } from './WordSheet'
 import { alignWords } from './align'
-import { useAyahWbw, useSuraTajweed, useTajweedColors } from './tajweed'
+import { useSuraTajweed, useTajweedColors } from './tajweed'
+import { useWordMeanings } from './word-meanings'
 import { addMushafFont, mushafFamily, READER_MUSHAF, uthmaniAyah, type UthmaniAyah } from './uthmani'
 import { loadPrefs, savePrefs } from './prefs'
 import { WORD } from './word-strings'
@@ -151,7 +152,6 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   const [word, setWord] = useState<number | null>(null)
   const [hint] = useState(() => !loadPrefs().wordHintSeen)
   const tajweed = useSuraTajweed(sura, open)
-  const meanings = useAyahWbw(sura, aya, content)
   useEffect(() => {
     if (!open) return
     let alive = true
@@ -166,6 +166,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   }, [open, sura, aya, id])
   useEffect(() => setWord(null), [id])
   const complex = uth?.id === id ? uth.a : null
+  const meanings = useWordMeanings(sura, aya, content, complex?.words.length ?? null, open)
 
   // Ibn Kathir when chosen (or with «all»), once per ayah.
   useEffect(() => {
@@ -590,7 +591,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
           <CardsSheet open={sub === 'cards'} onClose={() => setSub(null)} deck={cardsDeck} />
         </>
       )}
-      {complex && <WordSheet open={open && word !== null} sura={sura} aya={aya} words={complex.words} index={word ?? 0} spans={spans} meanings={meanings} onIndex={setWord} onClose={() => setWord(null)} />}
+      {complex && <WordSheet open={open && word !== null} sura={sura} aya={aya} words={complex.words} index={word ?? 0} spans={spans} meanings={meanings} ayahMeaning={p?.meaning ?? null} onIndex={setWord} onClose={() => setWord(null)} />}
     </>
   )
 }

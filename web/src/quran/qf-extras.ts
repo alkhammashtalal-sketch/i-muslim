@@ -7,8 +7,9 @@ import { api } from '../api/base'
 // QF reciter, the downloads, or «صفحة» with the QCF fonts in the app. A 404 (the flag off, the default) or no
 // connection: nothing changes anywhere.
 
-export type QfExtras = { reciters: boolean; pages: boolean; sync: boolean }
-const NONE: QfExtras = { reciters: false, pages: false, sync: false }
+/** `wbw`: the word meanings in Persian and Tamil are served (worker/src/qf-wbw.ts, flag QF_WBW), for the sources page. */
+export type QfExtras = { reciters: boolean; pages: boolean; sync: boolean; wbw: boolean }
+const NONE: QfExtras = { reciters: false, pages: false, sync: false, wbw: false }
 let status: Promise<QfExtras> | null = null
 let known: QfExtras | null = null
 const listeners = new Set<() => void>()
@@ -18,7 +19,7 @@ export function getQfExtras(): Promise<QfExtras> {
     .then(async (r) => {
       // Any answer of the server (a 404 with the flag off): known. No connection: unknown, asked again next time.
       const j = r.ok ? ((await r.json().catch(() => null)) as Partial<QfExtras> | null) : null
-      const v: QfExtras = { reciters: j?.reciters === true, pages: j?.pages === true, sync: j?.sync === true }
+      const v: QfExtras = { reciters: j?.reciters === true, pages: j?.pages === true, sync: j?.sync === true, wbw: j?.wbw === true }
       known = v
       for (const f of listeners) f()
       return v

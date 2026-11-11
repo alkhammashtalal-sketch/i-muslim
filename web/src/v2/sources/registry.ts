@@ -22,6 +22,9 @@ export type Source = {
   prepared?: Text
   published?: Text
   via?: string
+  /** The source's own resources we use, by the names and numbers its pages give them (proper names, as written; QUL's
+   *  word-by-word resources, add-on 0072-add64 §2: «يُذكر المصدر لكل مورد في صفحة المصادر»). */
+  resources?: string[]
   version?: string
   versions?: Partial<Record<Lang, string>>
   versionFrom?: 'meanings' | 'mukhtasar'

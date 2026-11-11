@@ -87,10 +87,11 @@ export function Sources() {
   const [open, setOpen] = useState<Source | null>(null)
   const [report, setReport] = useState(false)
   const live = status?.lang === content ? status.value : null
-  // Quran Foundation's row (add-on 0072-add71) only while its reciters and pages are on; the page is otherwise as it was.
+  // Quran Foundation's row (add-on 0072-add71) only while its reciters and pages, or its word meanings in Persian and
+  // Tamil (worker/src/qf-wbw.ts), are on; the page is otherwise as it was.
   const qf = useQfExtras()
   // Search by root's sources (add-on 0072-add144 §2, add-on 0072-add147 §2) only in a build whose data comes from them.
-  const shownSource = (x: Source) => (x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4') : x.flag !== 'qf' || qf.reciters || qf.pages)
+  const shownSource = (x: Source) => (x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4') : x.flag !== 'qf' || qf.reciters || qf.pages || qf.wbw)
 
   useEffect(() => {
     let alive = true

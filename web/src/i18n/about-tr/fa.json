@@ -17,7 +17,7 @@
   "explained": 2274,
   "version": null
  },
- "wbw": null,
+ "wbw": "qf",
  "muyassarMt": 0,
  "audit": {
   "meaning": {
@@ -28,9 +28,9 @@
    "absent": 0
   },
   "wbw": {
-   "human": 0,
+   "human": 6236,
    "machine": 0,
-   "englishOnly": 6236,
+   "englishOnly": 0,
    "arabicOnly": 0,
    "absent": 0
   },

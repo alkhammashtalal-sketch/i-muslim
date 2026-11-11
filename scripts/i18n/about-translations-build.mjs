@@ -8,7 +8,7 @@
 //             translator's footnotes, counted as the audit counts them (data/raw/quranenc-mokhtasar, data/raw/quranenc);
 //             English: Ibn Kathir abridged (source ك); Arabic: the original;
 //   hadith    HadeethEnc's rows in the language (data/served-langs.json) and its version (data/sources.json);
-//   wbw       shared/langs.ts (`wbw: 'qul'`);
+//   wbw       shared/langs.ts (`wbw: 'qul'` or `'qf'`);
 //   muyassarMt the ayat of the reviewed machine translation of al-Muyassar published in the language (web/public/explain);
 //   audit     the language-barrier audit (scripts/audit/lang-barrier.mjs, without the interface strings, which have their
 //             own gate and change with every new string), grouped as the page shows it; null for a language the audit

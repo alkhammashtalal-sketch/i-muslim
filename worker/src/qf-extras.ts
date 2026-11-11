@@ -34,6 +34,7 @@ import type { Env } from './index'
 import config from './config/qf-extras.json'
 import meta from '../../web/src/v2/reading/quran-meta.json'
 import { edge, json, QF_CREDIT, qfRequest } from './qf'
+import { wbwOn } from './qf-wbw'
 
 type Muallim = { qf: number; style: string; ar: string; en: string }
 export type ExtrasConfig = Omit<typeof config, 'pages' | 'muallim'> & { pages: typeof config.pages & { v1Mushaf?: number } } & { passed: number[]; reciters: { mp3quran: number; ar: string; en: string; match: string[]; qf: number | null }[]; muallim?: Muallim | null }
@@ -133,8 +134,12 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
   // The flag first, before the edge cache: off is off at once, whatever was cached while it was on. On but without
   // the keys is a fault, not «off» (503): the app keeps what it has downloaded (the Opus review of add71 #9).
   if (env.QF_EXTRAS === 'on' && !extrasOn(env)) return json({ ok: false, error: 'not_configured' }, 503, false)
+  // The word meanings in Persian and Tamil (src/qf-wbw.ts, flag QF_WBW) are said here too, for Quran Foundation's row
+  // on «المصادر والشكر»; the key is there only while they are on, so the answer is otherwise exactly as it was.
+  const wbw = wbwOn(env) ? { wbw: true } : {}
+  if (p === '/api/qf/extras' && !extrasOn(env) && wbwOn(env)) return json({ reciters: false, pages: false, sync: false, ...wbw }, 200, false)
   if (!extrasOn(env)) return off()
-  if (p === '/api/qf/extras') return json({ reciters: true, pages: true, sync: syncOn(env) }, 200, false)
+  if (p === '/api/qf/extras') return json({ reciters: true, pages: true, sync: syncOn(env), ...wbw }, 200, false)
 
   if (p === '/api/qf/reciters')
     // Kept at the edge under the `passed` list too: a reciter or «المعلّم» passing is served at once, not after the
