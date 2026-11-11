@@ -20,7 +20,7 @@ const OUT = process.env.CARDS_FINAL ?? ''
 const SHAPES = ['post', 'story', 'square'] as const
 const STYLES = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'] as const
 const NAME_AR: Record<(typeof STYLES)[number], string> = { manuscript: 'المخطوطة', paper: 'الورق', geometry: 'الهندسة', tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق', kufic: 'كوفي' }
-const SHAPE_AR = { post: 'منشور ٣:٤', story: 'قصة', square: 'مربع' } as const
+const SHAPE_AR = { post: 'منشور ٣:٤', story: 'قصة إنستغرام', square: 'مربع' } as const
 
 /** The deep reading of the name with the longest one, its parts as the name's card joins them (decks.ts nameDeck). */
 const deepest = (() => {

@@ -64,7 +64,12 @@
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1493,7 +1498,7 @@
   "moveDown": "Hoos u dhig {name}",
   "shape": "Cabbirka",
   "post": "Boost 3:4",
-  "story": "Sheeko",
+  "story": "Sheekada Instagram",
   "square": "Afargees",
   "style": "Qaabka",
   "manuscript": "Qoraal gacmeed",
@@ -1533,7 +1538,25 @@
   "postsNote": "Hal qoraal oo Instagram ah wuxuu qaadaa 20 sawir, sidaas darteed kaararka waxaa loo sameeyay dhowr qoraal, mid kastaa wuxuu leeyahay jaldi iyo kaar xiritaan u gaar ah. “Kaydi dhammaan” wuu kaydiyaa dhammaantood.",
   "styleTooSmall": "Qaabka “{name}” kuma qaadi karo qaybaha qaarkood qoraal fudud oo la akhriyo cabbirkan, sidaas darteed kaararka waxaa lagu sameeyay “{other}”.",
   "noStyleHolds": "Ma jiro naqshad qaadda qaybaha qaarkood qoraal fudud oo la akhriyo cabbirkan; isku day cabbir kale.",
-  "continues": "Waa la sii wadaa…"
+  "continues": "Waa la sii wadaa…",
+  "sadu": "Dhar Sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Habeen",
+  "mihrab": "Mixraab",
+  "marble": "Marmar",
+  "desert": "Lama-degaan",
+  "simple": "Fudud",
+  "dawn": "Waaberi",
+  "oasis": "Doox",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Cabbirka qoraalka kaararka",
+  "sizeNormal": "Caadi",
+  "sizeLarge": "Weyn",
+  "sizeLarger": "Ka weyn",
+  "urduFace": "Farta Urduuga",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safarka",

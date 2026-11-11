@@ -1,0 +1,254 @@
+[
+ {
+  "family": "Cards Salawat",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/Salawat-400.woff2",
+  "bytes": 1820,
+  "from": "google/fonts ofl/amiri/Amiri-Regular.ttf",
+  "sha256": "ab391c4147d054c4",
+  "font": "Amiri"
+ },
+ {
+  "family": "Cards Salawat",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Salawat-700.woff2",
+  "bytes": 1828,
+  "from": "google/fonts ofl/amiri/Amiri-Bold.ttf",
+  "sha256": "cfccb794268e7d57",
+  "font": "Amiri"
+ },
+ {
+  "family": "Cards Naskh",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/Naskh-400.woff2",
+  "bytes": 56620,
+  "from": "google/fonts ofl/notonaskharabic/NotoNaskhArabic[wght].ttf",
+  "sha256": "67b5a525a661b607",
+  "font": "Noto Naskh Arabic"
+ },
+ {
+  "family": "Cards Naskh",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Naskh-700.woff2",
+  "bytes": 57308,
+  "from": "google/fonts ofl/notonaskharabic/NotoNaskhArabic[wght].ttf",
+  "sha256": "67b5a525a661b607",
+  "font": "Noto Naskh Arabic"
+ },
+ {
+  "family": "Cards Kufam",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/Kufam-400.woff2",
+  "bytes": 39344,
+  "from": "google/fonts ofl/kufam/Kufam[wght].ttf",
+  "sha256": "f17a89b518c833de",
+  "font": "Kufam"
+ },
+ {
+  "family": "Cards Kufam",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Kufam-700.woff2",
+  "bytes": 43096,
+  "from": "google/fonts ofl/kufam/Kufam[wght].ttf",
+  "sha256": "f17a89b518c833de",
+  "font": "Kufam"
+ },
+ {
+  "family": "Cards Kufi Title",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/KufiTitle-700.woff2",
+  "bytes": 15728,
+  "from": "google/fonts ofl/reemkufi/ReemKufi[wght].ttf",
+  "sha256": "33ead1986cd48c13",
+  "font": "Reem Kufi"
+ },
+ {
+  "family": "Cards Ruqaa",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Ruqaa-700.woff2",
+  "bytes": 56276,
+  "from": "google/fonts ofl/arefruqaa/ArefRuqaa-Bold.ttf",
+  "sha256": "247071015b7eefd6",
+  "font": "Aref Ruqaa"
+ },
+ {
+  "family": "Cards Naskh Wide",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/NaskhWide-400.woff2",
+  "bytes": 101168,
+  "from": "google/fonts ofl/scheherazadenew/ScheherazadeNew-Regular.ttf",
+  "sha256": "794bac8dc9e83d1d",
+  "font": "Scheherazade New"
+ },
+ {
+  "family": "Cards Naskh Wide",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/NaskhWide-700.woff2",
+  "bytes": 113628,
+  "from": "google/fonts ofl/scheherazadenew/ScheherazadeNew-Bold.ttf",
+  "sha256": "91363517a63dbc74",
+  "font": "Scheherazade New"
+ },
+ {
+  "family": "Cards Markazi",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Markazi-700.woff2",
+  "bytes": 32816,
+  "from": "google/fonts ofl/markazitext/MarkaziText[wght].ttf",
+  "sha256": "424b7331681160ff",
+  "font": "Markazi Text"
+ },
+ {
+  "family": "Cards Messiri",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Messiri-700.woff2",
+  "bytes": 20344,
+  "from": "google/fonts ofl/elmessiri/ElMessiri[wght].ttf",
+  "sha256": "5d58d5259d2acccc",
+  "font": "El Messiri"
+ },
+ {
+  "family": "Cards Alexandria",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/Alexandria-400.woff2",
+  "bytes": 23716,
+  "from": "google/fonts ofl/alexandria/Alexandria[wght].ttf",
+  "sha256": "db8ae03b62d55a65",
+  "font": "Alexandria"
+ },
+ {
+  "family": "Cards Alexandria",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Alexandria-700.woff2",
+  "bytes": 24756,
+  "from": "google/fonts ofl/alexandria/Alexandria[wght].ttf",
+  "sha256": "db8ae03b62d55a65",
+  "font": "Alexandria"
+ },
+ {
+  "family": "Cards Nastaliq",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/Nastaliq-400.woff2",
+  "bytes": 145668,
+  "from": "google/fonts ofl/notonastaliqurdu/NotoNastaliqUrdu[wght].ttf",
+  "sha256": "98a4787f34eb6fde",
+  "font": "Noto Nastaliq Urdu"
+ },
+ {
+  "family": "Cards Nastaliq",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Nastaliq-700.woff2",
+  "bytes": 144528,
+  "from": "google/fonts ofl/notonastaliqurdu/NotoNastaliqUrdu[wght].ttf",
+  "sha256": "98a4787f34eb6fde",
+  "font": "Noto Nastaliq Urdu"
+ },
+ {
+  "family": "Cards Noto Serif",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/NotoSerif-400.woff2",
+  "bytes": 97464,
+  "from": "google/fonts ofl/notoserif/NotoSerif[wdth,wght].ttf",
+  "sha256": "4d8e676142465686",
+  "font": "Noto Serif"
+ },
+ {
+  "family": "Cards Noto Serif",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/NotoSerif-700.woff2",
+  "bytes": 104820,
+  "from": "google/fonts ofl/notoserif/NotoSerif[wdth,wght].ttf",
+  "sha256": "4d8e676142465686",
+  "font": "Noto Serif"
+ },
+ {
+  "family": "Cards Noto Sans",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/NotoSans-400.woff2",
+  "bytes": 93556,
+  "from": "google/fonts ofl/notosans/NotoSans[wdth,wght].ttf",
+  "sha256": "bfb7bb691513f12e",
+  "font": "Noto Sans"
+ },
+ {
+  "family": "Cards Noto Sans",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/NotoSans-700.woff2",
+  "bytes": 97876,
+  "from": "google/fonts ofl/notosans/NotoSans[wdth,wght].ttf",
+  "sha256": "bfb7bb691513f12e",
+  "font": "Noto Sans"
+ },
+ {
+  "family": "Cards Cormorant",
+  "weight": 600,
+  "file": "web/src/v2/cards/fonts/kit/Cormorant-600.woff2",
+  "bytes": 103892,
+  "from": "google/fonts ofl/cormorantgaramond/CormorantGaramond[wght].ttf",
+  "sha256": "b20b7d9626dd956b",
+  "font": "Cormorant Garamond"
+ },
+ {
+  "family": "Cards Cormorant",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Cormorant-700.woff2",
+  "bytes": 97788,
+  "from": "google/fonts ofl/cormorantgaramond/CormorantGaramond[wght].ttf",
+  "sha256": "b20b7d9626dd956b",
+  "font": "Cormorant Garamond"
+ },
+ {
+  "family": "Cards Display Serif",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/DisplaySerif-400.woff2",
+  "bytes": 57064,
+  "from": "google/fonts ofl/playfairdisplay/PlayfairDisplay[wght].ttf",
+  "sha256": "c40f2293766a503b",
+  "font": "Playfair Display"
+ },
+ {
+  "family": "Cards Display Serif",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/DisplaySerif-700.woff2",
+  "bytes": 62076,
+  "from": "google/fonts ofl/playfairdisplay/PlayfairDisplay[wght].ttf",
+  "sha256": "c40f2293766a503b",
+  "font": "Playfair Display"
+ },
+ {
+  "family": "Cards Montserrat",
+  "weight": 500,
+  "file": "web/src/v2/cards/fonts/kit/Montserrat-500.woff2",
+  "bytes": 81640,
+  "from": "google/fonts ofl/montserrat/Montserrat[wght].ttf",
+  "sha256": "0f7b311b2f3279e4",
+  "font": "Montserrat"
+ },
+ {
+  "family": "Cards Montserrat",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/Montserrat-700.woff2",
+  "bytes": 83752,
+  "from": "google/fonts ofl/montserrat/Montserrat[wght].ttf",
+  "sha256": "0f7b311b2f3279e4",
+  "font": "Montserrat"
+ },
+ {
+  "family": "Cards Text Serif",
+  "weight": 400,
+  "file": "web/src/v2/cards/fonts/kit/TextSerif-400.woff2",
+  "bytes": 44364,
+  "from": "google/fonts ofl/lora/Lora[wght].ttf",
+  "sha256": "822a6621ccbe8d97",
+  "font": "Lora"
+ },
+ {
+  "family": "Cards Text Serif",
+  "weight": 700,
+  "file": "web/src/v2/cards/fonts/kit/TextSerif-700.woff2",
+  "bytes": 44436,
+  "from": "google/fonts ofl/lora/Lora[wght].ttf",
+  "sha256": "822a6621ccbe8d97",
+  "font": "Lora"
+ }
+]

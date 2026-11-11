@@ -104,7 +104,7 @@ const base = (style: IllStyle, body: Rect, crown: Slot, foot: Slot, x: Partial<I
 /** CMA 1924.746.1.a, full px (1291, 1550)–(3391, 5300.8) at the cards' one scale 1080/2100, in web/public: the post
  *  shows its rows 360–1800, the square 324–1404, the story 0–1920 (r7: post (1291, 2250)–(3391, 5050); the story's and
  *  the square's tops moved by a few source px so the three fall on whole card pixels). */
-const TASHJIR_TOP: Record<Shape, number> = { post: 360, story: 0, square: 324 }
+const TASHJIR_TOP: Record<Shape, number> = { post: 360, story: 0, snap: 0, square: 324 }
 
 /** The page and its border as r7 drew them (the crop 1:1 from the shipped file, the rules by code): what the card
  *  shows outside the shamsa, byte for byte (r8 spec §4; e2e/v2-0072-cards-illuminated). */
@@ -623,7 +623,7 @@ R7.zellige = (shape, W, H) => {
 // MARK: - D. «إزنيق»
 
 const I = { cobalt: '#0b285c', cobaltMid: '#14497d', turq: '#44a0ae', turqLight: '#88c1c1', green: '#5f985e', greenDark: '#29572d', red: '#5e3c48', redLight: '#8c6b76', white: '#dcdfd6', black: '#0e1819' }
-const IZNIK: Record<Shape, { cy: number; eb: number }> = { post: { cy: 712, eb: 500 }, story: { cy: 949, eb: 666 }, square: { cy: 534, eb: 375 } }
+const IZNIK: Record<Shape, { cy: number; eb: number }> = { post: { cy: 712, eb: 500 }, story: { cy: 949, eb: 666 }, snap: { cy: 949, eb: 666 }, square: { cy: 534, eb: 375 } }
 
 R7.iznik = (shape, W) => {
   const C: P = [W / 2, IZNIK[shape].cy]

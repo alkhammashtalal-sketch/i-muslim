@@ -20,10 +20,10 @@ const B4 = process.env.CARDS_B4 === '1'
 if (B4) test.beforeEach(async ({ page }) => page.addInitScript(() => ((window as { __cardsB4?: boolean }).__cardsB4 = true)))
 // Every size × design (thirty) of a set, each drawn at full size, and with SHOTS saved: longer than the default minute.
 test.describe.configure({ timeout: SHOTS ? 900_000 : 480_000 })
-const SIZE = { post: [1080, 1440], story: [1080, 1920], square: [1080, 1080] } as const
-const SHAPE_AR = { post: 'منشور ٣:٤', story: 'قصة', square: 'مربع' } as const
+const SIZE = { post: [1080, 1440], story: [1080, 1920], snap: [1080, 1920], square: [1080, 1080] } as const
+const SHAPE_AR = { post: 'منشور ٣:٤', story: 'قصة إنستغرام', snap: 'سناب', square: 'مربع' } as const
 const STYLE_AR = { manuscript: 'المخطوطة', paper: 'الورق', geometry: 'الهندسة', tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق', kufic: 'كوفي' } as const
-const SHAPE_EN = { post: 'Post 3:4', story: 'Story', square: 'Square' } as const
+const SHAPE_EN = { post: 'Post 3:4', story: 'Instagram story', snap: 'Snapchat', square: 'Square' } as const
 const STYLE_EN = { manuscript: 'Manuscript', paper: 'Paper', geometry: 'Geometry', tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik', kufic: 'Kufic' } as const
 /** The ten designs (add-on 0072-add39, the two of add-on 0072-add104 §1, the five of add-ons 0072-add107 and 0072-add110). */
 const STYLES = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'] as const
@@ -64,7 +64,8 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       await sheet.getByRole('radio', { name: styles[style], exact: true }).click()
       await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveAttribute('aria-checked', 'true')
       // Each design's choice shows its cover.
-      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(STYLES.length)
+      // the twenty designs' covers (add-on 0072-add163 §٤; this spec walks the ten it has always walked)
+      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(20, { timeout: 90_000 })
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
@@ -78,7 +79,7 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       // No limit (add-on 0072-add162 §2): over 20 cards a post or a square is made as posts of 20, listed; the buttons
       // never wait.
       await expect(page.getByTestId('cards-save')).toBeEnabled()
-      if (n > 20 && shape !== 'story') await expect(page.getByTestId('cards-posts')).toBeVisible()
+      if (n > 20 && shape !== 'story' && shape !== 'snap') await expect(page.getByTestId('cards-posts')).toBeVisible()
       await expect(strip.locator('img')).toHaveCount(n)
       // Drawn at the base size, except where a card one text has alone (an ayah, one sentence or clause) needs it smaller:
       // never squeezed to fit more; and the other cards of its section at that one size (add-on 0072-add115 §2). On the

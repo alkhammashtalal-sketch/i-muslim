@@ -9,7 +9,7 @@
 //    Each the points times 1080 / 390, rounded up (44.3, 33.2, 30.5): never under the point size. A long text is drawn
 //    smaller down to these and no further: what does not fit then goes on more cards (./model.ts).
 // 2. Every text against its ground at 4.5:1 at the least (WCAG 2 AA), checked for each design.
-// 3. The story (9:16) keeps every text out of the bands Instagram and Snapchat draw over (STORY_SAFE).
+// 3. A story (9:16) keeps every text out of the bands its app draws over: Instagram's or Snapchat's (SAFE).
 
 /** The three roles of a text and their least size in points on a 390-pt screen (add-on 0072-add162 §1). */
 export const MIN_PT = { body: 16, source: 12, chrome: 11 } as const
@@ -26,11 +26,22 @@ export const floorPx = (role: TextRole, px: number, W = 1080): number => Math.ma
 /** The least contrast of a text on its ground (WCAG 2.x AA, normal text). */
 export const MIN_CONTRAST = 4.5
 
-/** The story's bands where the apps draw their own buttons, names and reply bar, in card px on 1080 × 1920; no text
- *  of a card in them. The larger of Meta's and Snap's guidance on each side (Meta's ads guide: 14% top, 35% bottom, 6%
- *  each side → 269, 672 and 65 px; Snap inside it on every side). The quotes and the pages, read 11 November 2026:
- *  docs/CARDS_SAFE_ZONES.md. */
-export const STORY_SAFE = { top: Math.ceil(1920 * 0.14), bottom: Math.ceil(1920 * 0.35), side: Math.ceil(1080 * 0.06) } as const
+/** The bands of a 9:16 card where each app draws its own buttons, names and reply bar, in card px on 1080 × 1920: no
+ *  text of a card in them (add-on 0072-add163 §٤ الوضوح 2: two shapes, each its own app's numbers). The quotes, the
+ *  pages and what each publishes: docs/CARDS_SAFE_ZONES.md.
+ *  - «قصة إنستغرام»: Meta publishes no number for an ordinary (non-ad) story, only for ads in Stories and Reels: «leave
+ *    roughly 14% of the top, 35% of the bottom and 6% on each side» → 269, 672 and 65 px. Kept, the safer, with that
+ *    note (the bottom band is where an ordinary story's reply bar and buttons lie too).
+ *  - «سناب»: Snap's own, «the top 150 px and the bottom 330 px» of a 1080 × 1920 Snap free of text and logos; no side
+ *    number, so Meta's 6% (65 px) there. */
+export const SAFE = {
+  post: { top: 0, bottom: 0, side: 0 },
+  square: { top: 0, bottom: 0, side: 0 },
+  story: { top: Math.ceil(1920 * 0.14), bottom: Math.ceil(1920 * 0.35), side: Math.ceil(1080 * 0.06) },
+  snap: { top: 150, bottom: 330, side: Math.ceil(1080 * 0.06) },
+} as const
+/** Instagram's story bands (kept under this name for the stage-one callers). */
+export const STORY_SAFE = SAFE.story
 
 /** Instagram's limit of photos in one carousel post (Meta, August 2024): a set over it is made as several posts, each
  *  with its own cover and closing card (./model.ts postsOf). The story and Snapchat take the cards one by one. */

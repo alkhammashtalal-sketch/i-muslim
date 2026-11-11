@@ -257,8 +257,10 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
             }
           cur.px = Math.max(cur.px, e.px)
           roles.set(e.role, cur)
-          const slot = e.role === 'corner' ? shp!.crown : e.role === 'app' ? shp!.foot : null
-          const rect = slot ? { x0: slot.cx - slot.w / 2, x1: slot.cx + slot.w / 2, top: slot.y0, bottom: slot.y1 } : shp!.body
+          // a text card in its panel (add-on 0072-add163 §٤: the larger frame), the cover and the closing card in the art's own
+          const own = pages[k].kind === 'body' && draw.panelShape ? draw.panelShape(style, shape, W, H) : shp!
+          const slot = e.role === 'corner' ? own.crown : e.role === 'app' ? own.foot : null
+          const rect = slot ? { x0: slot.cx - slot.w / 2, x1: slot.cx + slot.w / 2, top: slot.y0, bottom: slot.y1 } : own.body
           if (!inR(b, rect)) outside.push(`${e.role}:${e.text.slice(0, 24)} [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}]`)
         }
         const { minGap, gapAt } = gapOf(lines)

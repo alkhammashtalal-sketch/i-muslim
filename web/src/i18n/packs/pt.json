@@ -164,7 +164,14 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
-   "web/src/v2/wird/strings.ts#WIRD/bukhariN"
+   "web/src/v2/wird/strings.ts#WIRD/bukhariN",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1600,7 +1607,7 @@
   "moveDown": "Mover {name} para baixo",
   "shape": "Tamanho",
   "post": "Post 3:4",
-  "story": "Story",
+  "story": "Story do Instagram",
   "square": "Quadrado",
   "style": "Estilo",
   "manuscript": "Manuscrito",
@@ -1640,7 +1647,25 @@
   "postsNote": "Uma publicação do Instagram comporta 20 fotos, por isso os cartões são feitos como várias publicações, cada uma com sua capa e seu cartão final. “Salvar todos” salva todos.",
   "styleTooSmall": "A moldura de “{name}” não comporta algumas seções com texto confortável neste tamanho, por isso os cartões são feitos em “{other}”.",
   "noStyleHolds": "Nenhum estilo comporta algumas seções com texto confortável neste tamanho; tente outro tamanho.",
-  "continues": "Continua…"
+  "continues": "Continua…",
+  "sadu": "Tecido sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Noite",
+  "mihrab": "Mihrab",
+  "marble": "Mármore",
+  "desert": "Deserto",
+  "simple": "Simples",
+  "dawn": "Alvorada",
+  "oasis": "Oásis",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Tamanho do texto dos cartões",
+  "sizeNormal": "Normal",
+  "sizeLarge": "Grande",
+  "sizeLarger": "Maior",
+  "urduFace": "Escrita do urdu",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Viagem",
