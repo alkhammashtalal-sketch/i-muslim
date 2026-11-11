@@ -1,0 +1,12 @@
+{
+ "lang": "es",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "takhrij:27e395324db6": "El {ord.1|primer} hadiz: {agreed}, la redacción es la de {c.muslim}; {c.bukhari} registró {part.first}, y registró {part.last} de {name.aishah} ({ra.f}).\nEl {ord.2|segundo} hadiz: {agreed}",
+  "takhrij:3080ac9f476f": "Registrado por {c.daraqutni}; {c.bayhaqi} y {c.abdurrazzaq} lo recogen {mod.meaning}",
+  "takhrij:70c8189f41c8": "Registrado por {c.muslim} con la redacción {Q0}; la redacción aquí citada es la de {c.ahmad}",
+  "takhrij:1df8d3c8380e": "{agreed}; {c.muslim} {mod.also} lo registró como palabras del Profeta (la paz y las bendiciones de Al-lah sean con él)"
+ }
+}

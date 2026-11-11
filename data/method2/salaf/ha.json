@@ -178,12 +178,19 @@
   {
    "id": "salaf-35.text",
    "ar": "إذا أصبحت فلا تنتظر المساء، وإذا أمسيت فلا تنتظر الصباح، وخذ في صحتك لمرضك، وفي حياتك لموتك.",
-   "tr": "Idan ka wayi gari kada ka jira maraice, idan kuma ka kai maraice kada ka jira safiya. Ka ɗauka daga lafiyarka don rashin lafiyarka, kuma daga rayuwarka don mutuwarka.",
+   "tr": "Idan ka kai maraice to kada ka saurari safiya, idan ka wayi gari to kada ka saurari yammaci, ka yi riƙo daga lafiyarka dan rasshin lafiyarka, kuma daga rayuwarka dan mutuwarka.",
    "glossaryTerms": [],
-   "backTranslation": "When morning comes upon you do not wait for the evening, and when you reach the evening do not wait for the morning. Take from your health for your sickness, and from your life for your death.",
-   "status": "draft",
+   "backTranslation": "If you reach the evening, do not wait for the morning, and if you reach the morning, do not wait for the evening. Take from your health for your sickness and from your life for your death.",
+   "humanSource": {
+    "kind": "hadeethenc",
+    "hadith": "4704",
+    "lang": "ha",
+    "url": "https://hadeethenc.com/ha/browse/hadith/4704",
+    "what": "Ibn ʿUmar's words after the hadith, as HadeethEnc translates them (al-Bukhari 6416); its order and wording, verbatim"
+   },
+   "status": "human",
    "reviewer": null,
-   "mark": "machine"
+   "mark": "human"
   },
   {
    "id": "salaf-35.sayer",

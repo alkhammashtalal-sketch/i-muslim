@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 137,
-  "untranslated": 4,
+  "rows": 141,
+  "reviewed": 136,
+  "freeNotes": 4,
+  "untranslated": 0,
   "humanGrade": 1955,
   "humanTakhrij": 1955
  },
@@ -841,11 +843,11 @@
    "id": "grade:c591dd4fbc66",
    "field": "grade",
    "ar": "صحيح بطرقه وشواهده",
-   "tr": "Auténtico por el conjunto de sus cadenas",
-   "glossaryTerms": ["g.sahihTuruq","tpl.clauseSep"],
-   "backTranslation": "Authentic (sahih) through all its chains together",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
+   "tr": "Auténtico por sus cadenas y sus narraciones de apoyo",
+   "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
+   "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -920,6 +922,20 @@
    "backTranslation": "Both are authentic (sahih)",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:27e395324db6",
+   "field": "takhrij",
+   "ar": "الحديث الأول: متفق عليه، ولفظه لمسلم؛ وروى البخاري أوله، وروى آخره عن عائشة -رضي الله عنها-.\nالحديث الثاني: متفق عليه",
+   "tr": "El primer hadiz: Registrado por Al-Bujari y Muslim (muttafaq alaih), la redacción es la de Muslim; Al-Bujari registró su comienzo, y registró su final de Aisha (que Al-lah esté complacido con ella).\nEl segundo hadiz: Registrado por Al-Bujari y Muslim (muttafaq alaih)",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.aishah","ord.1","ord.2","ordm.1","ordm.2","part.first","part.last","ra.f","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "The first hadith: Agreed upon (by al-Bukhari and Muslim), the wording is that of Muslim; al-Bukhari narrated its beginning, and narrated its end from Aishah (may Allah be pleased with her).\nThe second hadith: Agreed upon (by al-Bukhari and Muslim)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1428,6 +1444,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:3080ac9f476f",
+   "field": "takhrij",
+   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
+   "tr": "Registrado por Ad-Daraqutni; Al-Baihaqi y Abd Ar-Razzaq lo recogen según su sentido",
+   "glossaryTerms": ["c.abdurrazzaq","c.bayhaqi","c.daraqutni","mod.meaning","tpl.narrated"],
+   "backTranslation": "Narrated by al-Daraqutni; al-Bayhaqi and Abd al-Razzaq have it with its meaning",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:dd35653f3a86",
    "field": "takhrij",
    "ar": "رواه الدارمي",
@@ -1560,6 +1590,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:70c8189f41c8",
+   "field": "takhrij",
+   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
+   "tr": "Registrado por Muslim con la redacción «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; la redacción aquí citada es la de Ahmad",
+   "glossaryTerms": ["c.ahmad","c.muslim","tpl.narrated","tpl.thisWordingOf","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim in the wording «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; the wording given here is that of Ahmad",
+   "keptArabic": ["«من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9ffa74ad45bf",
    "field": "takhrij",
    "ar": "رواه مسلم مختصرا، وأبو داود وأحمد بتمامه",
@@ -1644,6 +1688,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:1df8d3c8380e",
+   "field": "takhrij",
+   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
+   "tr": "Registrado por Al-Bujari y Muslim (muttafaq alaih); Muslim también lo registró como palabras del Profeta (la paz y las bendiciones de Al-lah sean con él)",
+   "glossaryTerms": ["agreed","c.muslim","mod.also","tpl.narrated"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); Muslim also narrated it as the words of the Prophet (peace and blessings be upon him)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:5dd2772244ea",
    "field": "takhrij",
    "ar": "متفق عليه، وهذا لفظ البخاري",
@@ -1668,34 +1726,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "takhrij:27e395324db6",
-   "field": "takhrij",
-   "ar": "الحديث الأول: متفق عليه، ولفظه لمسلم؛ وروى البخاري أوله، وروى آخره عن عائشة -رضي الله عنها-.\nالحديث الثاني: متفق عليه",
-   "uses": 1,
-   "why": "cannot read: «V2:narratedPart PART:last FROM:from N:aishah RA:f SEP:.»"
-  },
-  {
-   "id": "takhrij:3080ac9f476f",
-   "field": "takhrij",
-   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
-   "uses": 1,
-   "why": "unknown words: «وهو عند البيهقي وعبد الرزاق بمعناه»"
-  },
-  {
-   "id": "takhrij:70c8189f41c8",
-   "field": "takhrij",
-   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
-   "uses": 1,
-   "why": "unknown words: «بلفظ: ⟦Q0⟧ ، وهذا لفظ أحمد»"
-  },
-  {
-   "id": "takhrij:1df8d3c8380e",
-   "field": "takhrij",
-   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
-   "uses": 1,
-   "why": "unknown words: «مرفوعا أيضا إلى النبي - صلى الله عليه وس»"
-  }
- ]
+ "untranslated": []
 }

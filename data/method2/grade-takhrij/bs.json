@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 139,
-  "untranslated": 4,
+  "rows": 143,
+  "reviewed": 139,
+  "freeNotes": 4,
+  "untranslated": 0,
   "humanGrade": 1524,
   "humanTakhrij": 1524
  },
@@ -982,6 +984,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:bb0d3105582c",
+   "field": "takhrij",
+   "ar": "رواه أبو داود بهذا اللفظ، ورواه البخاري  بدون زيادة (بعد الطهر)",
+   "tr": "Bilježi ga Ebu Davud ovim riječima, a bilježi ga i Buhari, bez dodatka (بعد الطهر)",
+   "glossaryTerms": ["c.abudawud","c.bukhari","mod.thisWording","tpl.additionGrade","tpl.narrated"],
+   "backTranslation": "Narrated by Abu Dawud with this wording, and by al-Bukhari without the addition (بعد الطهر)",
+   "keptArabic": ["(بعد الطهر)"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:0e9ac94acbcc",
    "field": "takhrij",
    "ar": "رواه أبو داود وابن ماجه والدارمي",
@@ -1134,6 +1150,20 @@
    "backTranslation": "Narrated by Ahmad; its origin is in Sahih Muslim",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:457e7e12dbe2",
+   "field": "takhrij",
+   "ar": "رواه إماما المحدثين أبو عبد الله محمد بن إسماعيل بن إبراهيم بن المغيرة بن بردزبه البخاري،  وأبو الحسين مسلم بن الحجاج بن مسلم القشيري النيسابوري في صحيحيهما اللذين هما أصح الكتب المصنفة",
+   "tr": "Bilježe ga dva imama učenjaka hadisa, Ebu Abdullah Muhammed ibn Ismail ibn Ibrahim ibn Mugire ibn Berdizbeh Buhari, i Ebu el-Husejn Muslim ibn el-Hadždžadž ibn Muslim el-Kušejri en-Nejsaburi, u svoja njihova dva Sahiha, koja su najvjerodostojnije knjige ikada sastavljene",
+   "glossaryTerms": ["book.theirSahihs","c.bukhari","c.muslim","name.mughirah","tpl.narrated"],
+   "backTranslation": "Narrated by the two imams of the hadith scholars, Abu Abdullah Muhammad ibn Isma'il ibn Ibrahim ibn al-Mughirah ibn Bardizbah al-Bukhari, and Abu al-Husayn Muslim ibn al-Hajjaj ibn Muslim al-Qushayri al-Naysaburi, in their two Sahihs, the most authentic books ever compiled",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1362,6 +1392,20 @@
    "backTranslation": "Narrated by al-Bayhaqi",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:aaa8b9bde82a",
+   "field": "takhrij",
+   "ar": "رواه البيهقي، وغيره هكذا، وبعضه في الصحيحين",
+   "tr": "U ovom obliku bilježe ga Bejheki i drugi, a dio hadisa nalazi se u dva Sahiha (Buhari i Muslim)",
+   "glossaryTerms": ["basis.sahihayn","c.bayhaqi","c.others","part.some","tpl.narrated"],
+   "backTranslation": "Narrated in this form by al-Bayhaqi and others; part of it is in the two Sahihs (al-Bukhari and Muslim)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1642,6 +1686,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:9acab5324928",
+   "field": "takhrij",
+   "ar": "رويناه في كتاب الحجة بإسناد صحيح",
+   "tr": "Prenijeli smo ga u Kitabul-hudždže s lancem koji je Vjerodostojan (sahih)",
+   "glossaryTerms": ["g.sahih"],
+   "backTranslation": "We narrated it in Kitab al-Hujjah with a chain that is Authentic (sahih)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9bb32b8e327b",
    "field": "takhrij",
    "ar": "متفق عليه، والحديث الثاني رواه مسلم.",
@@ -1690,34 +1748,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "takhrij:bb0d3105582c",
-   "field": "takhrij",
-   "ar": "رواه أبو داود بهذا اللفظ، ورواه البخاري  بدون زيادة (بعد الطهر)",
-   "uses": 1,
-   "why": "unknown words: «بدون زيادة ⟦Q0⟧»"
-  },
-  {
-   "id": "takhrij:457e7e12dbe2",
-   "field": "takhrij",
-   "ar": "رواه إماما المحدثين أبو عبد الله محمد بن إسماعيل بن إبراهيم بن المغيرة بن بردزبه البخاري،  وأبو الحسين مسلم بن الحجاج بن مسلم القشيري النيسابوري في صحيحيهما اللذين هما أصح الكتب المصنفة",
-   "uses": 1,
-   "why": "unknown words: «إماما المحدثين أبو عبد الله محمد بن إسما»"
-  },
-  {
-   "id": "takhrij:aaa8b9bde82a",
-   "field": "takhrij",
-   "ar": "رواه البيهقي، وغيره هكذا، وبعضه في الصحيحين",
-   "uses": 1,
-   "why": "unknown words: «هكذا، وبعضه في الصحيحين»"
-  },
-  {
-   "id": "takhrij:9acab5324928",
-   "field": "takhrij",
-   "ar": "رويناه في كتاب الحجة بإسناد صحيح",
-   "uses": 1,
-   "why": "unknown words: «رويناه في كتاب الحجة بإسناد صحيح»"
-  }
- ]
+ "untranslated": []
 }

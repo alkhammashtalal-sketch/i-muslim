@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 116,
-  "untranslated": 2,
+  "rows": 118,
+  "reviewed": 116,
+  "freeNotes": 2,
+  "untranslated": 0,
   "humanGrade": 1789,
   "humanTakhrij": 1789
  },
@@ -850,6 +852,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:bb0d3105582c",
+   "field": "takhrij",
+   "ar": "رواه أبو داود بهذا اللفظ، ورواه البخاري  بدون زيادة (بعد الطهر)",
+   "tr": "Rapporté par Abû Dâwud avec cette formulation, et par Al-Bukhârî sans l'ajout (بعد الطهر)",
+   "glossaryTerms": ["c.abudawud","c.bukhari","mod.thisWording","tpl.additionGrade","tpl.narrated"],
+   "backTranslation": "Narrated by Abu Dawud with this wording, and by al-Bukhari without the addition (بعد الطهر)",
+   "keptArabic": ["(بعد الطهر)"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:0e9ac94acbcc",
    "field": "takhrij",
    "ar": "رواه أبو داود وابن ماجه والدارمي",
@@ -1354,6 +1370,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:5e7e59318d4f",
+   "field": "takhrij",
+   "ar": "صحيح مسلم",
+   "tr": "le Ṣaḥîḥ de Muslim",
+   "glossaryTerms": ["basis.sahihMuslim"],
+   "backTranslation": "Sahih Muslim",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9c5ab7e44dc1",
    "field": "takhrij",
    "ar": "متفق عليه بجميع رواياته",
@@ -1414,20 +1444,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "takhrij:bb0d3105582c",
-   "field": "takhrij",
-   "ar": "رواه أبو داود بهذا اللفظ، ورواه البخاري  بدون زيادة (بعد الطهر)",
-   "uses": 1,
-   "why": "unknown words: «بدون زيادة ⟦Q0⟧»"
-  },
-  {
-   "id": "takhrij:5e7e59318d4f",
-   "field": "takhrij",
-   "ar": "صحيح مسلم",
-   "uses": 1,
-   "why": "cannot read: «SAH:sahihMuslim»"
-  }
- ]
+ "untranslated": []
 }

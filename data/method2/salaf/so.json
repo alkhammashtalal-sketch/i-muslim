@@ -98,7 +98,7 @@
   {
    "id": "salaf-33.text",
    "ar": "إن دعاء الأخ لأخيه في الله عز وجل يستجاب",
-   "tr": "Hubaal ducada uu walaalku u baryo walaalkiis Alle aawadii, Alle oo sarreeya oo weyn, waa la aqbalaa.",
+   "tr": "Hubaal ducada uu walaalku u baryo walaalkiis Allaah aawadii, Allaah oo sarreeya oo weyn, waa la aqbalaa.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Surely the supplication a brother makes for his brother for the sake of Allah, Allah the High and Great, is accepted.",
    "status": "draft",
@@ -258,7 +258,7 @@
   {
    "id": "salaf-8.text",
    "ar": "إن حقوق الله تعالى أعظم من أن يقوم بها العباد، وإن نعم الله أكثر من أن تحصى، ولكن أصبحوا تائبين وأمسوا تائبين.",
-   "tr": "Xuquuqda Alle ee sarreeya way ka weyn yihiin in addoomuhu gutaan, nicmooyinka Allena way ka badan yihiin in la tiriyo; laakiin subaxa ku galaa idinkoo toobad keenaya, fiidkana ku galaa idinkoo toobad keenaya.",
+   "tr": "Xuquuqda Allaah ee sarreeya way ka weyn yihiin in addoomuhu gutaan, nicmooyinka Allaahna way ka badan yihiin in la tiriyo; laakiin subaxa ku galaa idinkoo toobad keenaya, fiidkana ku galaa idinkoo toobad keenaya.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The rights of Allah the High are greater than the servants can fulfil, and the blessings of Allah are more than can be counted; but enter the morning repenting, and enter the evening repenting.",
    "status": "draft",
@@ -389,7 +389,7 @@
   {
    "id": "salaf-11.text",
    "ar": "عافانا الله وإياك من السوء كله، يا أخي إن الدنيا غمها لا يفنى، وفرحها لا يدوم، وفكرها لا ينقضي، فاعمل لنفسك حتى تنجو ولا تتوان فتعطب، والسلام.",
-   "tr": "Alle ha naga ilaaliyo annaga iyo adigaba xumaan kasta. Walaalkayow, murugada adduunku ma dhammaato, farxaddiisuna ma waarto, welwelkiisuna ma idlaado. Ee naftaada u camal fal si aad u badbaaddo, hana caajisin oo aad halligmin. Wassalaam.",
+   "tr": "Allaah ha naga ilaaliyo annaga iyo adigaba xumaan kasta. Walaalkayow, murugada adduunku ma dhammaato, farxaddiisuna ma waarto, welwelkiisuna ma idlaado. Ee naftaada u camal fal si aad u badbaaddo, hana caajisin oo aad halligmin. Wassalaam.",
    "glossaryTerms": ["w.allah","w.dunya"],
    "backTranslation": "May Allah protect us and you from every evil. O my brother, the sorrow of the world does not end, its joy does not last, and its worry does not run out. So act for yourself so that you are saved, and do not be lazy lest you perish. Peace.",
    "status": "draft",
@@ -509,7 +509,7 @@
   {
    "id": "salaf-14.text",
    "ar": "إن الله عز وجل جعل الجنة ثمنا لأنفسكم فلا تبيعوها بغيرها.",
-   "tr": "Alle oo sarreeya oo weyn wuxuu Jannada ka dhigay qiimaha nafahiinna, ee ha ku iibinina wax kale.",
+   "tr": "Allaah oo sarreeya oo weyn wuxuu Jannada ka dhigay qiimaha nafahiinna, ee ha ku iibinina wax kale.",
    "glossaryTerms": ["w.allah","w.jannah"],
    "backTranslation": "Allah the High and Great has made Paradise the price of your souls, so do not sell them for anything else.",
    "status": "draft",
@@ -549,7 +549,7 @@
   {
    "id": "salaf-15.text",
    "ar": "كل ما لا يبتغى به وجه الله عز وجل يضمحل.",
-   "tr": "Wax kasta oo aan loo samayn wejiga Alle oo sarreeya oo weyn raadintiis way baaba'aan.",
+   "tr": "Wax kasta oo aan loo samayn wejiga Allaah oo sarreeya oo weyn raadintiis way baaba'aan.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Everything that is not done in seeking the face of Allah the High and Great perishes.",
    "status": "draft",
@@ -579,7 +579,7 @@
   {
    "id": "salaf-17.topic",
    "ar": "معرفة الله",
-   "tr": "Aqoonsiga Alle",
+   "tr": "Aqoonsiga Allaah",
    "glossaryTerms": ["topic.marifah"],
    "backTranslation": "Knowing Allah",
    "status": "draft",
@@ -589,7 +589,7 @@
   {
    "id": "salaf-17.text",
    "ar": "خرج أهل الدنيا من الدنيا ولم يذوقوا أطيب شيء فيها. قالوا: وما هو؟ قال: معرفة الله عز وجل.",
-   "tr": "Dadka adduunku waxay ka baxeen adduunka iyagoon dhadhamin waxa ugu macaan ee ku jira. Waxay yiraahdeen: “Waa maxay?” Wuxuu yiri: “Waa aqoonsiga Alle oo sarreeya oo weyn.”",
+   "tr": "Dadka adduunku waxay ka baxeen adduunka iyagoon dhadhamin waxa ugu macaan ee ku jira. Waxay yiraahdeen: “Waa maxay?” Wuxuu yiri: “Waa aqoonsiga Allaah oo sarreeya oo weyn.”",
    "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
    "backTranslation": "The people of the world left the world without tasting the sweetest thing in it. They said: “What is it?” He said: “It is knowing Allah the High and Great.”",
    "status": "draft",
@@ -669,7 +669,7 @@
   {
    "id": "salaf-36.text",
    "ar": "بحسب الرجل من العلم أن يخشى الله عز وجل، وبحسب الرجل من الجهل أن يُعجَب بعلمه",
-   "tr": "Waxaa ku filan qofka inuu cilmi leeyahay inuu ka cabsado Alle oo sarreeya oo weyn, waxaana ku filan qofka inuu jaahil yahay inuu cilmigiisa isla weyneeyo.",
+   "tr": "Waxaa ku filan qofka inuu cilmi leeyahay inuu ka cabsado Allaah oo sarreeya oo weyn, waxaana ku filan qofka inuu jaahil yahay inuu cilmigiisa isla weyneeyo.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "It is enough for a person to have knowledge that he fears Allah the High and Great, and it is enough for a person to be ignorant that he is conceited about his knowledge.",
    "status": "draft",
@@ -910,8 +910,8 @@
   {
    "id": "salaf-25.explain",
    "ar": "قال ابن رجب: «من عظمت ذنوبه في نفسه لم يطمع في الرضا وكان غاية أمله أن يطمع في العفو ومن كملت معرفته لم ير نفسه إلا في هذه المنزلة»",
-   "tr": "Ibn Rajab wuxuu yiri: “Qofkii dembiyadiisu indhihiisa ku weynaadaan ma rajeeyo raallinimo, rajadiisa ugu sarreysaana waa in la cafiyo; qofkii aqoontiisu (Alle) dhammaystirantahayna naftiisa ma arko meeshan mooyee.”",
-   "quoteTr": "Qofkii dembiyadiisu indhihiisa ku weynaadaan ma rajeeyo raallinimo, rajadiisa ugu sarreysaana waa in la cafiyo; qofkii aqoontiisu (Alle) dhammaystirantahayna naftiisa ma arko meeshan mooyee.",
+   "tr": "Ibn Rajab wuxuu yiri: “Qofkii dembiyadiisu indhihiisa ku weynaadaan ma rajeeyo raallinimo, rajadiisa ugu sarreysaana waa in la cafiyo; qofkii aqoontiisu (Allaah) dhammaystirantahayna naftiisa ma arko meeshan mooyee.”",
+   "quoteTr": "Qofkii dembiyadiisu indhihiisa ku weynaadaan ma rajeeyo raallinimo, rajadiisa ugu sarreysaana waa in la cafiyo; qofkii aqoontiisu (Allaah) dhammaystirantahayna naftiisa ma arko meeshan mooyee.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Whoever's sins become great in his eyes does not hope for pleasure, and his highest hope is to be pardoned; and whoever's knowledge (of Allah) is complete does not see himself except in this place.”",
    "status": "draft",
@@ -972,7 +972,7 @@
   {
    "id": "salaf-28.text",
    "ar": "إن استطعت أن لا يسبقك إلى الله أحد فافعل",
-   "tr": "Haddii aad awoodo inaan qofna kaaga hormarin jidka Alle, samee.",
+   "tr": "Haddii aad awoodo inaan qofna kaaga hormarin jidka Allaah, samee.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "If you are able that no one gets ahead of you on the path to Allah, do it.",
    "status": "draft",
@@ -1093,8 +1093,8 @@
   {
    "id": "salaf-29.explain",
    "ar": "قال ابن رجب: «فإن الله تعالى يعجل لأوليائه وأهل طاعته من نفحات نعيم الجنة وروحها ما يجدونه ويشهدونه بقلوبهم مما لا يحيط به عبارة ولا تحصره إشارة»",
-   "tr": "Ibn Rajab wuxuu yiri: “Waayo Alle oo sarreeya wuxuu u degdegaa awliyadiisa iyo kuwa adeeca neecawda nicmada Jannada iyo raaxadeeda, oo ay ku helaan oo ku arkaan quluubtooda, oo aan eray koobi karin, calaamadna xaddidi karin.”",
-   "quoteTr": "Waayo Alle oo sarreeya wuxuu u degdegaa awliyadiisa iyo kuwa adeeca neecawda nicmada Jannada iyo raaxadeeda, oo ay ku helaan oo ku arkaan quluubtooda, oo aan eray koobi karin, calaamadna xaddidi karin.",
+   "tr": "Ibn Rajab wuxuu yiri: “Waayo Allaah oo sarreeya wuxuu u degdegaa awliyadiisa iyo kuwa adeeca neecawda nicmada Jannada iyo raaxadeeda, oo ay ku helaan oo ku arkaan quluubtooda, oo aan eray koobi karin, calaamadna xaddidi karin.”",
+   "quoteTr": "Waayo Allaah oo sarreeya wuxuu u degdegaa awliyadiisa iyo kuwa adeeca neecawda nicmada Jannada iyo raaxadeeda, oo ay ku helaan oo ku arkaan quluubtooda, oo aan eray koobi karin, calaamadna xaddidi karin.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
    "backTranslation": "Ibn Rajab said: “Because Allah the High hastens for His friends and those who obey Him the breeze of the blessings of Paradise and its comfort, which they find and see with their hearts, which no word can contain and no sign can limit.”",
    "status": "draft",

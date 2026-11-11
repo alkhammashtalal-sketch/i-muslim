@@ -389,7 +389,10 @@
    "ar": "في صحيحه",
    "translit": "Ṣaḥīḥuh",
    "render": "il suo Sahih",
-   "back": "his Sahih"
+   "back": "his Sahih",
+   "forms": [
+    "nel suo Sahih"
+   ]
   },
   "book.hisSunan": {
    "ar": "في سننه",
@@ -455,7 +458,10 @@
    "ar": "في صحيحيهما",
    "translit": "Ṣaḥīḥayhimā",
    "render": "i loro due Sahih",
-   "back": "their two Sahihs"
+   "back": "their two Sahihs",
+   "forms": [
+    "nei loro due Sahih"
+   ]
   },
   "book.longHadith": {
    "ar": "في جملة حديث طويل",
@@ -635,7 +641,10 @@
    "ar": "أوله",
    "translit": "awwalah",
    "render": "l'inizio",
-   "back": "its beginning"
+   "back": "its beginning",
+   "forms": [
+    "all'inizio"
+   ]
   },
   "part.last": {
    "ar": "آخره",
@@ -653,19 +662,28 @@
    "ar": "صحيح مسلم",
    "translit": "Ṣaḥīḥ Muslim",
    "render": "il Sahih di Muslim",
-   "back": "Sahih Muslim"
+   "back": "Sahih Muslim",
+   "forms": [
+    "nel Sahih di Muslim"
+   ]
   },
   "basis.sahihBukhari": {
    "ar": "صحيح البخاري",
    "translit": "Ṣaḥīḥ al-Bukhārī",
    "render": "il Sahih di Al-Bukhari",
-   "back": "Sahih al-Bukhari"
+   "back": "Sahih al-Bukhari",
+   "forms": [
+    "nel Sahih di Al-Bukhari"
+   ]
   },
   "basis.sahihayn": {
    "ar": "الصحيحين",
    "translit": "al-Ṣaḥīḥayn",
    "render": "i due Sahih (Al-Bukhari e Muslim)",
-   "back": "the two Sahihs (al-Bukhari and Muslim)"
+   "back": "the two Sahihs (al-Bukhari and Muslim)",
+   "forms": [
+    "nei due Sahih (Al-Bukhari e Muslim)"
+   ]
   },
   "basis.agreed": {
    "ar": "أصله متفق عليه",
@@ -680,7 +698,11 @@
    ],
    "translit": "al-ūlā",
    "render": "prima",
-   "back": "first"
+   "back": "first",
+   "forms": [
+    "primo",
+    "prime"
+   ]
   },
   "ord.2": {
    "ar": "الثانية",
@@ -689,7 +711,10 @@
    ],
    "translit": "al-thāniyah",
    "render": "seconda",
-   "back": "second"
+   "back": "second",
+   "forms": [
+    "secondo"
+   ]
   },
   "ord.3": {
    "ar": "الثالثة",
@@ -707,7 +732,10 @@
    ],
    "translit": "al-rābiʿah",
    "render": "quarta",
-   "back": "fourth"
+   "back": "fourth",
+   "forms": [
+    "quarto"
+   ]
   },
   "ord.other": {
    "ar": "الأخرى",
@@ -760,7 +788,10 @@
      "3044"
     ],
     "matches": false
-   }
+   },
+   "forms": [
+    "autentica (sahih)"
+   ]
   },
   "g.hasan": {
    "ar": "حسن",
@@ -866,12 +897,16 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "Autentico per l'insieme delle sue catene",
    "back": "Authentic (sahih) through all its chains together"
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "Autentico grazie alle sue catene e alle sue versioni di sostegno",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",

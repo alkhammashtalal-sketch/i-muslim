@@ -963,12 +963,16 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "اپنی تمام سندوں کے مجموعے سے صحیح",
    "back": "Authentic (sahih) through all its chains together"
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "یہ حدیث اپنی سندوں اور شواہد کی بنا پر صحیح ہے",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",

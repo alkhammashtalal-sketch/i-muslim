@@ -982,9 +982,6 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "Authentique par l'ensemble de ses chaînes",
    "back": "Authentic (sahih) through all its chains together",
@@ -997,6 +994,13 @@
     ],
     "matches": false
    }
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "Authentique par ses chaînes et ses hadiths témoins",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",

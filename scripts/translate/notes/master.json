@@ -1,0 +1,146 @@
+{
+ "about": "The English master of the long notes the grammar cannot read whole (scripts/translate/build-grade-takhrij.mjs, add-on 0072-add163 §أ4): one rendering per Arabic line, written by Claude Opus from the Arabic, clause by clause. Each language's rendering (notes/<lang>.json) follows it; its back-translation is this master with the language glossary's own back-translation of each term. {key}: a glossary term; {Q0}…: the quoted words of the Arabic (scripts/translate/build-grade-takhrij.mjs keptQuotes), kept byte for byte; {X0}…: other words of a hadith in the line (`extra`), kept likewise. A scholar's quoted words that are not a hadith (a grader's verdict, a book title, Ahmad Shakir's note) are kept in Arabic and given their meaning after them. Draft, for the independent review.",
+ "rows": {
+  "takhrij:3404a214b486": {
+   "en": "Narrated by {c.tirmidhi}, {c.ahmad} and {c.darimi}, but their narrations do not have the words {Q0}; these words come in the narration of {c.ibnabishaybah}, with a chain that omits the Companion (mursal)"
+  },
+  "grade:30696beb5f48": {
+   "en": "{g.atharSahih}.\nNote:\nThe report of {name.umar} was graded authentic by {grader.albani} (may Allah have mercy on him).\nThe report of {name.hafsah} was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of {name.jundub} was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by {grader.albani}"
+  },
+  "grade:34f52fbd7b9e": {
+   "en": "{g.sahih}.\nNote: no grading of it by {grader.albani} was found, but {grader.ibnhajar} said: {Q0} (its chain is strong), and Sulayman Al al-Shaykh said: {Q1} (and its chain is good).\nal-'Ujab fi Bayan al-Asbab ({ref.page} 51), Taysir al-'Aziz al-Hamid ({ref.page} 587)"
+  },
+  "takhrij:27e395324db6": {
+   "en": "The {ord.1} hadith: {agreed}, the wording is that of {c.muslim}; {c.bukhari} narrated {part.first}, and narrated {part.last} from {name.aishah} ({ra.f}).\nThe {ord.2} hadith: {agreed}"
+  },
+  "takhrij:6348b0348c92": {
+   "en": "The {ord.1} three narrations: {agreed}.\nThe {ord.4} narration: narrated by {c.bukhari}"
+  },
+  "takhrij:a3ba8f331f4e": {
+   "en": "The {ord.1} narration:\n{agreed}:\n{c.bukhari}: ({ref.vol} 5/8, {ref.no} 3674), {mod.wordingHis}; ({ref.vol} 5/13, {ref.no} 3695); ({ref.vol} 9/54, {ref.no} 7097).\n{c.muslim}: ({ref.vol} 4/1868, {ref.no} 2403).\nThe {ord.2} narration:\nThe {ord.1} addition, {Q0}, was narrated by {c.bukhari} in {book.hisSahih}: ({ref.vol} 9/89, {ref.no} 7262).\nThe {ord.2} addition, {Q1}, was {mod.also} narrated by {c.bukhari}: ({ref.vol} 8/48, {ref.no} 6216)"
+  },
+  "takhrij:76def64605ea": {
+   "en": "The {ord.1} narration: {agreed}.\nThe {ord.2} narration, {Q0}: narrated by {c.ahmad}, {c.nasai} and {c.ibnkhuzaymah}"
+  },
+  "takhrij:b8e933a320b2": {
+   "en": "The {ord.1} hadith of {name.abuhurayrah}: narrated by {c.tirmidhi}.\nThe other two hadiths are one hadith, narrated by {c.muslim}, in which the words {Q0} are said three times"
+  },
+  "takhrij:17eb1d8221dd": {
+   "en": "The hadith of {name.anas}: narrated by {c.bukhari}; in the wording of {c.bukhari} it is {Q0} instead of {Q1}.\nThe hadith of {name.ibnmasud}: narrated by {c.bukhari}"
+  },
+  "takhrij:bb0d3105582c": {
+   "en": "Narrated by {c.abudawud} {mod.thisWording}, and by {c.bukhari} without the addition {Q0}"
+  },
+  "takhrij:90ede702ca6b": {
+   "en": "Narrated by {c.ahmad}.\nNote:\n{c.bukhari} narrated a part of this hadith {mod.muallaq}, saying: “It is mentioned from {name.jabir}, from Abdullah ibn Unays, who said: I heard the Prophet (peace and blessings be upon him) say: {Q0}”"
+  },
+  "takhrij:457e7e12dbe2": {
+   "en": "Narrated by the two imams of the hadith scholars, Abu Abdullah Muhammad ibn Isma'il ibn Ibrahim ibn {name.mughirah} ibn Bardizbah {c.bukhari}, and Abu al-Husayn {c.muslim} ibn al-Hajjaj ibn {c.muslim} al-Qushayri al-Naysaburi, in {book.theirSahihs}, the most authentic books ever compiled"
+  },
+  "takhrij:3d01b8ff84f0": {
+   "en": "Narrated by {c.ibnabishaybah} and {c.abdurrazzaq}; but {c.abdurrazzaq} gives it with a doubt whether it is from {name.ibnmasud} or from {name.ibnumar}"
+  },
+  "takhrij:5bab325764ea": {
+   "en": "Narrated by {c.ibnhibban} and {c.hakim}; {c.nasai} narrated it in {book.kubra}, but as the hadith of {name.abuhurayrah}"
+  },
+  "takhrij:6c9cb53278ca": {
+   "en": "Narrated by {c.ibnmajah} and Imam {c.ahmad}; {c.bukhari} mentioned it in {book.hisSahih} {mod.muallaq}, stating it definitively"
+  },
+  "takhrij:fc9f270e7e27": {
+   "en": "Narrated by {c.bukhari} {mod.similar}. For benefit: {grader.nawawi} may have taken it from al-Humaydi's book; see al-Jam' bayn al-Sahihayn (1/556, {ref.no} 925)"
+  },
+  "takhrij:2b7e15ad3661": {
+   "en": "Narrated by {c.bukhari} {mod.muallaq}, and by {c.muslim}.\nFor benefit:\nA mu'allaq report is one the author mentions without its chain of narrators"
+  },
+  "takhrij:dd2484a4c494": {
+   "en": "Narrated by {c.bukhari} and {c.muslim}. The wording of {c.muslim} is {Q0}; as for the wording {Q1}, it is the wording of {c.nasai} in {book.kubra}. Shaykh Ibn Uthaymin (may Allah have mercy on him) pointed this out"
+  },
+  "takhrij:7558a76b2f40": {
+   "en": "Narrated by {c.bukhari}.\nNote:\nThe beginning of the hadith in {book.tawhid} differs from what is in {basis.sahihBukhari}. The wording of {c.bukhari} is {Q0}. The sources of the takhrij do not mention «{X0}»; but Ibn al-A'rabi in his Mu'jam (2/455, {ref.no} 890) and Abu al-Shaykh al-Asbahani in Amthal al-Hadith ({ref.page} 154, {ref.no} 116) have {Q1}",
+   "extra": [
+    "الخميلة"
+   ]
+  },
+  "takhrij:7170c011f7c7": {
+   "en": "Narrated by {c.bukhari}.\nNote:\nThe wording of {c.bukhari} is {Q0}; {Q1} was narrated by al-Khara'iti in Masawi' al-Akhlaq ({ref.no} 720)"
+  },
+  "takhrij:aaa8b9bde82a": {
+   "en": "Narrated in this form by {c.bayhaqi} and {c.others}; {part.some} is in {basis.sahihayn}"
+  },
+  "takhrij:73b6066a8c32": {
+   "en": "Narrated by {c.tirmidhi} and {c.ibnmajah}.\nNote: {grader.nawawi} gave the hadith with a slight change in its wording from what is in the books that narrate it with their chains; the hadith also has several wordings"
+  },
+  "takhrij:3080ac9f476f": {
+   "en": "Narrated by {c.daraqutni}; {c.bayhaqi} and {c.abdurrazzaq} have it {mod.meaning}"
+  },
+  "takhrij:dfa05b21f48a": {
+   "en": "Narrated by {c.abdurrazzaq}; the origin of the hadith is in {basis.sahihMuslim}, in the wording {Q0}, the whole hadith"
+  },
+  "takhrij:ba9fee3d5240": {
+   "en": "Narrated by {c.abdullahibnahmad}, but with the wording {Q0}; and by Ibn Jarir al-Tabari and {c.dhahabi}"
+  },
+  "takhrij:53fc4046a069": {
+   "en": "Narrated by {c.muslim} without the addition {Q0}; that addition was narrated by {c.nasai}"
+  },
+  "takhrij:ea684ad633ba": {
+   "en": "Narrated by {c.muslim} with the addition: «{X0}»",
+   "extra": [
+    "بكرسي حسبت قوائمه حديداً"
+   ]
+  },
+  "takhrij:70c8189f41c8": {
+   "en": "Narrated by {c.muslim} in the wording {Q0}; the wording given here is that of {c.ahmad}"
+  },
+  "takhrij:f187473e1b9c": {
+   "en": "Narrated by {c.muslim}, with a slight difference in its wording; the wording given here is that of {c.bukhari} in {book.adab}"
+  },
+  "takhrij:e14785ee8977": {
+   "en": "Narrated by {c.muslim}; {c.bukhari} narrated it from {name.aishah} ({ra.f}), and within it is a hadith from Ubadah ibn al-Samit ({ra.m}).\nHe narrated it from {name.abumusa} ({ra.m}) {mod.abridged}"
+  },
+  "takhrij:b15d4cff4240": {
+   "en": "Narrated by {c.muslim}; the words {Q0} are not in {c.muslim}, and {grader.nawawi} may have taken them from Ibn al-Athir; see Jami' al-Usul (8/472, {ref.no} 6242)"
+  },
+  "takhrij:c29cd99b5881": {
+   "en": "Narrated by {c.muslim}.\nNote:\n{c.bukhari} narrated the hadith {mod.abridged} in {book.hisSahih} {Q0}. Shaykh {c.ahmad} Shakir says in his edition of Ihkam al-Ahkam {Q1} ({ref.page} 591), {ref.no} 2: {Q2} (end of his words), meaning: “{c.bukhari} did not narrate this hadith in this form in his Sahih; rather, he gave chapter titles to parts of this story of Fatimah, by way of alluding to it (5323)…”"
+  },
+  "takhrij:78224c1c78f8": {
+   "en": "Narrated by {c.muslim}.\nNote: the wording of {c.muslim} is {Q0}; the author gave it by its meaning"
+  },
+  "takhrij:9acab5324928": {
+   "en": "We narrated it in Kitab al-Hujjah with a chain that is {g.sahih}"
+  },
+  "takhrij:5e7e59318d4f": {
+   "en": "{basis.sahihMuslim}"
+  },
+  "takhrij:b65478d3368e": {
+   "en": "{agreed}; but in {c.bukhari} it is the hadith of {name.abuhurayrah}, and in {c.muslim} the hadith of {name.aishah}"
+  },
+  "takhrij:1df8d3c8380e": {
+   "en": "{agreed}; {c.muslim} {mod.also} narrated it as the words of the Prophet (peace and blessings be upon him)"
+  },
+  "takhrij:9cc0dd48b718": {
+   "en": "{agreed}: {c.bukhari} narrated it in full in this wording, and {c.muslim} narrated {Q0}"
+  },
+  "takhrij:74a6c8b63842": {
+   "en": "{agreed}.\nThe {ord.1} narration is the wording of {c.bukhari}, with an addition at {part.first}.\nThe {ord.2} narration is the wording of {c.muslim}"
+  },
+  "takhrij:587a958c253c": {
+   "en": "{agreed}.\nNote:\n{c.bukhari} and {c.muslim} narrated it as two separate hadiths, in two places"
+  },
+  "takhrij:480c2498a8cc": {
+   "en": "{agreed}.\n{c.muslim}"
+  },
+  "takhrij:938ac0680130": {
+   "en": "{agreed}.\nNote: its wording is taken from al-Humaydi's book that brings together {basis.sahihayn} (al-Jam' bayn al-Sahihayn)"
+  },
+  "takhrij:dd2ab4a52c81": {
+   "en": "{agreed}.\nThe {ord.2} wording: narrated by {c.muslim} (1625) in the wording {Q0}.\nAs for the words {Q1} (and {name.jabir} said): narrated by {c.muslim}, {ref.no} 1625.\nThe wording {Q2}: narrated by {c.muslim}, {ref.no} 1625"
+  },
+  "takhrij:b0eeb07c51c8": {
+   "en": "{agreed}.\nIn {c.muslim}: {Q0}"
+  },
+  "takhrij:3634fed4ca45": {
+   "en": "Note: the narration of {c.nasai} and {c.ahmad} is from {name.rabiah}"
+  }
+ }
+}

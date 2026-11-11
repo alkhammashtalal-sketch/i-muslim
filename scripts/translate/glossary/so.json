@@ -723,26 +723,30 @@
   "ra.m": {
    "ar": "رضي الله عنه",
    "translit": "raḍiya Allāhu ʿanh",
-   "render": "Alle ha ka raalli noqdo",
-   "back": "may Allah be pleased with him"
+   "render": "Allaha ka raalli ahaadee",
+   "back": "may Allah be pleased with him",
+   "hadeethenc_note": "HadeethEnc's Somali rows write «Allaha ka raalli ahaadee» (15 times)."
   },
   "ra.f": {
    "ar": "رضي الله عنها",
    "translit": "raḍiya Allāhu ʿanhā",
-   "render": "Alle ha ka raalli noqdo",
-   "back": "may Allah be pleased with her"
+   "render": "Allaha ka raalli ahaadee",
+   "back": "may Allah be pleased with her",
+   "hadeethenc_note": "HadeethEnc's Somali rows write «Allaha ka raalli ahaadee» (15 times)."
   },
   "ra.d": {
    "ar": "رضي الله عنهما",
    "translit": "raḍiya Allāhu ʿanhumā",
-   "render": "Alle ha ka raalli noqdo labadoodaba",
-   "back": "may Allah be pleased with them both"
+   "render": "Allaha ka raalli ahaadee labadoodaba",
+   "back": "may Allah be pleased with them both",
+   "hadeethenc_note": "HadeethEnc's Somali rows write «Allaha ka raalli ahaadee» (15 times)."
   },
   "ra.p": {
    "ar": "رضي الله عنهم",
    "translit": "raḍiya Allāhu ʿanhum",
-   "render": "Alle ha ka raalli noqdo dhammaantood",
-   "back": "may Allah be pleased with them"
+   "render": "Allaha ka raalli ahaadee dhammaantood",
+   "back": "may Allah be pleased with them",
+   "hadeethenc_note": "HadeethEnc's Somali rows write «Allaha ka raalli ahaadee» (15 times)."
   },
   "g.sahih": {
    "ar": "صحيح",
@@ -862,9 +866,6 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "Saxiix marka la isu geeyo jidadkiisa",
    "back": "Authentic (sahih) through all its chains together",
@@ -877,6 +878,13 @@
     ],
     "matches": false
    }
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "Saxiix marka loo eego jidadkiisa iyo riwaayadaha xoojinaya",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",
@@ -1351,7 +1359,7 @@
   "topic.marifah": {
    "ar": "معرفة الله",
    "translit": "maʿrifat Allāh",
-   "render": "Aqoonsiga Alle",
+   "render": "Aqoonsiga Allaah",
    "back": "Knowing Allah"
   },
   "topic.amal": {
@@ -1645,11 +1653,13 @@
   "w.allah": {
    "ar": "الله",
    "translit": "Allāh",
-   "render": "Alle",
+   "render": "Allaah",
    "forms": [
-    "Allah"
+    "Allah",
+    "Alle"
    ],
-   "back": "Allah"
+   "back": "Allah",
+   "note": "HadeethEnc's Somali grade and takhrij lines write «Allaah» (55 against 2 for «Alle»; independent review)."
   },
   "w.jannah": {
    "ar": "الجنة",

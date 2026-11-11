@@ -1,0 +1,20 @@
+{
+ "lang": "ku",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "takhrij:27e395324db6": "فەرموودەی {ord.1}: {agreed}، دەقەکە هی {c.muslim}ە؛ {c.bukhari} {part.first}ی گێڕاوەتەوە، و {part.last}ی لە {name.aishah}ەوە ({ra.f}) گێڕاوەتەوە.\nفەرموودەی {ord.2}: {agreed}",
+  "takhrij:a3ba8f331f4e": "ڕیوایەتی {ord.1}:\n{agreed}:\n{c.bukhari}: ({ref.vol} 5/8، {ref.no} 3674)، {mod.wordingHis}؛ ({ref.vol} 5/13، {ref.no} 3695)؛ ({ref.vol} 9/54، {ref.no} 7097).\n{c.muslim}: ({ref.vol} 4/1868، {ref.no} 2403).\nڕیوایەتی {ord.2}:\nزیادەی {ord.1}، {Q0}، {c.bukhari} لە {book.hisSahih}دا گێڕاویەتیەوە: ({ref.vol} 9/89، {ref.no} 7262).\nزیادەی {ord.2}، {Q1}، {mod.also} {c.bukhari} گێڕاویەتیەوە: ({ref.vol} 8/48، {ref.no} 6216)",
+  "takhrij:b8e933a320b2": "فەرموودەی {ord.1}ی {name.abuhurayrah}: {c.tirmidhi} گێڕاویەتیەوە.\nدوو فەرموودەکەی تر یەک فەرموودەن، {c.muslim} گێڕاویەتیەوە، و تێیدا وشەکانی {Q0} سێ جار دووبارە کراونەتەوە",
+  "takhrij:fc9f270e7e27": "{c.bukhari} {mod.similar} گێڕاویەتیەوە. بۆ سوود: لەوانەیە {grader.nawawi} لە کتێبەکەی حومەیدییەوە وەریگرتبێت؛ بڕوانە: الجمع بين الصحيحين (1/556، {ref.no} 925)",
+  "takhrij:3080ac9f476f": "{c.daraqutni} گێڕاویەتیەوە؛ و لای {c.bayhaqi} و {c.abdurrazzaq} {mod.meaning} هەیە",
+  "takhrij:dfa05b21f48a": "{c.abdurrazzaq} گێڕاویەتیەوە؛ بنەڕەتی فەرموودەکە لە {basis.sahihMuslim}دایە، بەم دەقە: {Q0}، هەموو فەرموودەکە",
+  "takhrij:53fc4046a069": "{c.muslim} بەبێ زیادەی {Q0} گێڕاویەتیەوە؛ ئەو زیادەیە {c.nasai} گێڕاویەتیەوە",
+  "takhrij:70c8189f41c8": "{c.muslim} بە دەقی {Q0} گێڕاویەتیەوە؛ ئەو دەقەی لێرەدا هاتووە هی {c.ahmad}ە",
+  "takhrij:c29cd99b5881": "{c.muslim} گێڕاویەتیەوە.\nئاگاداری:\n{c.bukhari} فەرموودەکەی {mod.abridged} لە {book.hisSahih} {Q0}دا گێڕاوەتەوە. شێخ {c.ahmad} شاکیر لە پشکنینەکەیدا بۆ إحكام الأحكام {Q1} ({ref.page} 591)، {ref.no} 2 دەڵێت: {Q2} (کۆتایی قسەکەی)، واتە: «{c.bukhari} ئەم فەرموودەیەی بەم شێوەیە لە صەحیحەکەیدا نەگێڕاوەتەوە؛ بەڵکو بۆ هەندێک بەشی ئەم بەسەرهاتەی فاتیمە، بە ئاماژەکردن بۆی، ناونیشانی بەشی داناوە (5323)…»",
+  "takhrij:9acab5324928": "ئێمە لە کتاب الحجة دا بە زنجیرەیەکی {g.sahih|صەحیحە} گێڕاومانەتەوە",
+  "takhrij:5e7e59318d4f": "{basis.sahihMuslim}",
+  "takhrij:dd2ab4a52c81": "{agreed}.\nدەقی {ord.2}: {c.muslim} (1625) بە دەقی {Q0} گێڕاویەتیەوە.\nسەبارەت بە وشەکانی {Q1} (و {name.jabir} وتی): {c.muslim} گێڕاویەتیەوە، {ref.no} 1625.\nدەقی {Q2}: {c.muslim} گێڕاویەتیەوە، {ref.no} 1625"
+ }
+}

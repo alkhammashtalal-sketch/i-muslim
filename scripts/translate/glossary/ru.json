@@ -962,9 +962,6 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "Достоверный по совокупности путей передачи",
    "back": "Authentic (sahih) through all its chains together",
@@ -979,6 +976,13 @@
     ],
     "matches": false
    }
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "Достоверный благодаря путям передачи и подкрепляющим версиям",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",
@@ -1804,13 +1808,15 @@
   "w.akhirah": {
    "ar": "الآخرة",
    "translit": "al-ākhirah",
-   "render": "вечная жизнь",
+   "render": "мир вечный",
    "forms": [
-    "вечной жизни",
-    "вечную жизнь",
-    "вечной жизнью"
+    "мире вечном",
+    "мира вечного",
+    "миру вечному",
+    "миром вечным"
    ],
-   "back": "the Hereafter"
+   "back": "the Hereafter",
+   "note": "HadeethEnc's Russian rows write «мир вечный» (in its cases 172 times against 6 for «вечная жизнь»; independent review)."
   },
   "w.dunya": {
    "ar": "الدنيا",

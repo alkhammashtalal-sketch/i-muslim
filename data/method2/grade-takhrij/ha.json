@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 182,
-  "untranslated": 17,
+  "rows": 199,
+  "reviewed": 0,
+  "freeNotes": 17,
+  "untranslated": 0,
   "humanGrade": 1753,
   "humanTakhrij": 1753
  },
@@ -897,6 +899,20 @@
    "uses": 1
   },
   {
+   "id": "grade:30696beb5f48",
+   "field": "grade",
+   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
+   "tr": "Waɗannan maganganun ingantattu ne.\nFaɗakarwa:\nMaganar Umar al-Albani (Allah Ya yi masa rahama) ne ya inganta ta.\nMaganar Hafsah Imam Muhammad ibn Abd al-Wahhab (Allah Ya yi masa rahama) ne ya inganta ta.\nMaganar Jundub Imam Muhammad ibn Abd al-Wahhab (Allah Ya yi masa rahama) da al-Albani ne suka inganta ta",
+   "glossaryTerms": ["g.atharSahih","grader.albani","name.hafsah","name.jundub","name.umar","tpl.gradedBy"],
+   "backTranslation": "The reports are authentic (sahih).\nNote:\nThe report of Umar was graded authentic by al-Albani (may Allah have mercy on him).\nThe report of Hafsah was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of Jundub was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by al-Albani",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "grade:f908934dd95c",
    "field": "grade",
    "ar": "حديث ابن عباس: صحيح.\nحديث النزال: صحيح.\nحديث عبد الله بن عمرو: حسن",
@@ -985,9 +1001,9 @@
    "id": "grade:c591dd4fbc66",
    "field": "grade",
    "ar": "صحيح بطرقه وشواهده",
-   "tr": "Ingantacce ne idan aka haɗa hanyoyinsa",
-   "glossaryTerms": ["g.sahihTuruq","tpl.clauseSep"],
-   "backTranslation": "Authentic (sahih) through all its chains together",
+   "tr": "Ingantacce ne saboda hanyoyinsa da riwayoyi masu ƙarfafa shi",
+   "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
+   "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -1092,6 +1108,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:a3ba8f331f4e",
+   "field": "takhrij",
+   "ar": "الرواية الأولى:\nمتفق عليها:\nالبخاري: (ج5/8، ح3674) واللفظ له (ج5/13، ح3695) (ج9/54، ح7097).\nمسلم: (ج4/1868، ح2403).\nالرواية الثانية:\nالزيادة الأولى: \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\" أخرجها البخاري في صحيحه: (ج9/89، ح7262).\nوأما الزيادة الثانية: \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\"، فقد أخرجها البخاري أيضا: (ج8/48، ح6216)",
+   "tr": "Riwaya ta farko:\nBukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi):\nBukhari: (juz'i 5/8, lamba 3674), lafazin nasa ne; (juz'i 5/13, lamba 3695); (juz'i 9/54, lamba 7097).\nMuslim: (juz'i 4/1868, lamba 2403).\nRiwaya ta biyu:\nƘari ta farko, \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\", Bukhari ne ya rawaito shi a cikin Sahihinsa: (juz'i 9/89, lamba 7262).\nƘari ta biyu, \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\", haka nan Bukhari ne ya rawaito shi: (juz'i 8/48, lamba 6216)",
+   "glossaryTerms": ["agreed","book.hisSahih","c.bukhari","c.muslim","mod.also","mod.wordingHis","ord.1","ord.2","ordm.1","ordm.2","ref.no","ref.vol","tpl.narrated","tpl.narratedMany","tpl.saidGrade"],
+   "backTranslation": "The first narration:\nAgreed upon (by al-Bukhari and Muslim):\nal-Bukhari: (vol. 5/8, no. 3674), the wording is his; (vol. 5/13, no. 3695); (vol. 9/54, no. 7097).\nMuslim: (vol. 4/1868, no. 2403).\nThe second narration:\nThe first addition, \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\", was narrated by al-Bukhari in his Sahih: (vol. 9/89, no. 7262).\nThe second addition, \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\", was also narrated by al-Bukhari: (vol. 8/48, no. 6216)",
+   "keptArabic": ["\"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\"","\"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:f3079d360b3e",
    "field": "takhrij",
    "ar": "الرواية الأولى: رواها مسلم\nالرواية الثانية: رواها مسلم\nالرواية الثالثة: متفق عليها",
@@ -1122,6 +1152,20 @@
    "tr": "Riwaya ta farko: Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi)\nRiwayoyi ta biyu da ta uku: Muslim ne ya rawaito shi",
    "glossaryTerms": ["agreed","c.muslim","ord.1","ord.2","ord.3","tpl.clauseSep","tpl.labelNarr","tpl.labelNarrs","tpl.labelled","tpl.listLast","tpl.listSep","tpl.narrated"],
    "backTranslation": "The first narration: Agreed upon (by al-Bukhari and Muslim)\nThe second and third narrations: Narrated by Muslim",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:76def64605ea",
+   "field": "takhrij",
+   "ar": "الرواية الأولى: متفق عليها.\nالرواية الثانية: \"لا يجهرون\" رواها أحمد والنسائي وابن خزيمة",
+   "tr": "Riwaya ta farko: Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi).\nRiwaya ta biyu, \"لا يجهرون\": Ahmad, Nasa'i da Ibn Khuzaymah ne suka rawaito ta",
+   "glossaryTerms": ["agreed","c.ahmad","c.ibnkhuzaymah","c.nasai","ord.1","ord.2","ordm.1","ordm.2","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "The first narration: Agreed upon (by al-Bukhari and Muslim).\nThe second narration, \"لا يجهرون\": narrated by Ahmad, al-Nasa'i and Ibn Khuzaymah",
+   "keptArabic": ["\"لا يجهرون\""],
+   "how": "free-note",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -1170,6 +1214,20 @@
    "tr": "Hadisin Abu Huraira (Allah Ya yarda da shi): Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi)\nHadisin Salman (Allah Ya yarda da shi): Muslim ne ya rawaito shi",
    "glossaryTerms": ["agreed","c.muslim","name.abuhurayrah","name.salman","ra.m","tpl.clauseSep","tpl.labelHadithOf","tpl.labelled","tpl.narrated","tpl.withRA"],
    "backTranslation": "The hadith of Abu Hurayrah (may Allah be pleased with him): Agreed upon (by al-Bukhari and Muslim)\nThe hadith of Salman (may Allah be pleased with him): Narrated by Muslim",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:b8e933a320b2",
+   "field": "takhrij",
+   "ar": "حديث أبي هريرة الأول رواه الترمذي.\nوالحديثان الآخران هما حديث واحد، رواه مسلم، وكرر لفظة: \"أنظروا هذين حتى يصطلحا\" ثلاثاً",
+   "tr": "Hadisin Abu Huraira na farko (ta farko): Tirmizi ne ya rawaito shi.\nSauran hadisai biyun hadisi ɗaya ne, Muslim ne ya rawaito shi, kuma a cikinsa an maimaita kalmomin \"أنظروا هذين حتى يصطلحا\" sau uku",
+   "glossaryTerms": ["c.muslim","c.tirmidhi","name.abuhurayrah","ord.1","ordm.1","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "The first hadith of Abu Hurayrah: narrated by al-Tirmidhi.\nThe other two hadiths are one hadith, narrated by Muslim, in which the words \"أنظروا هذين حتى يصطلحا\" are said three times",
+   "keptArabic": ["\"أنظروا هذين حتى يصطلحا\""],
+   "how": "free-note",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -1776,6 +1834,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:7558a76b2f40",
+   "field": "takhrij",
+   "ar": "رواه البخاري.\nملحوظة:\nأول الحديث في كتاب التوحيد يخالف ما في صحيح البخاري، لفظ البخاري: (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)، وليس في مصادر التخريج ذكر الخميلة، لكن عند ابن الأعرابي في معجمه (2/ 455 ح890) وأبي الشيخ الأصبهاني في أمثال الحديث  (ص: 154 ح116): (عبد الحُلة)",
+   "tr": "Bukhari ne ya rawaito shi.\nLura:\nFarkon hadisin a cikin al-Tawhid ya saɓa da abin da ke cikin Sahihul Bukhari. Lafazin Bukhari shi ne (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ). Majiyoyin takhriji ba su ambaci «الخميلة» ba; amma a cikin Mu'jam na Ibn al-A'rabi (2/455, lamba 890) da Amthal al-Hadith na Abu al-Shaykh al-Asbahani (sh. 154, lamba 116) akwai (عبد الحُلة)",
+   "glossaryTerms": ["basis.sahihBukhari","book.tawhid","c.bukhari","ref.no","ref.page","tpl.narrated","tpl.narratedMany","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by al-Bukhari.\nNote:\nThe beginning of the hadith in al-Tawhid differs from what is in Sahih al-Bukhari. The wording of al-Bukhari is (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ). The sources of the takhrij do not mention «الخميلة»; but Ibn al-A'rabi in his Mu'jam (2/455, no. 890) and Abu al-Shaykh al-Asbahani in Amthal al-Hadith (p. 154, no. 116) have (عبد الحُلة)",
+   "keptArabic": ["(تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)","(عبد الحُلة)","الخميلة"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:a3c0c2662391",
    "field": "takhrij",
    "ar": "رواه البيهقي والدراقطني",
@@ -1848,6 +1920,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:73b6066a8c32",
+   "field": "takhrij",
+   "ar": "رواه الترمذي وابن ماجه.\nملحوظة: ذكر النووي الحديث بتغيير يسير في لفظه عما في كتب التخريج المسندة، كما أن للحديث عدة ألفاظ",
+   "tr": "Tirmizi da Ibnu Majah ne suka rawaito shi.\nLura: al-Nawawi ya kawo hadisin da ɗan canji a lafazinsa daga abin da ke cikin littattafan da suka rawaito shi da sanadodinsu; kuma hadisin yana da lafuzza da yawa",
+   "glossaryTerms": ["c.ibnmajah","c.tirmidhi","grader.nawawi","tpl.narrated","tpl.narratedMany","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by al-Tirmidhi and Ibn Majah.\nNote: al-Nawawi gave the hadith with a slight change in its wording from what is in the books that narrate it with their chains; the hadith also has several wordings",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:4864f118de93",
    "field": "takhrij",
    "ar": "رواه الترمذي والنسائي في الكبرى وأحمد",
@@ -1890,6 +1976,20 @@
    "tr": "al-Daraqutni da al-Bayhaqi ne suka rawaito shi",
    "glossaryTerms": ["c.bayhaqi","c.daraqutni","tpl.clauseSep","tpl.listLast","tpl.listSep","tpl.narratedMany"],
    "backTranslation": "Narrated by al-Daraqutni and al-Bayhaqi",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:3080ac9f476f",
+   "field": "takhrij",
+   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
+   "tr": "al-Daraqutni ne ya rawaito shi; kuma yana wurin al-Bayhaqi da Abd al-Razzaq da ma'anarsa",
+   "glossaryTerms": ["c.abdurrazzaq","c.bayhaqi","c.daraqutni","mod.meaning","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Narrated by al-Daraqutni; al-Bayhaqi and Abd al-Razzaq have it with its meaning",
+   "keptArabic": [],
+   "how": "free-note",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -1992,12 +2092,54 @@
    "uses": 1
   },
   {
+   "id": "takhrij:53fc4046a069",
+   "field": "takhrij",
+   "ar": "رواه مسلم بدون زيادة \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\" فرواها النسائي",
+   "tr": "Muslim ne ya rawaito shi ba tare da ƙarin \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\" ba; Nasa'i ne ya rawaito wannan ƙarin",
+   "glossaryTerms": ["c.muslim","c.nasai","tpl.additionGrade","tpl.narrated","tpl.narratedMany","tpl.saidGrade"],
+   "backTranslation": "Narrated by Muslim without the addition \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\"; that addition was narrated by al-Nasa'i",
+   "keptArabic": ["\"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:eb36a0f29c47",
    "field": "takhrij",
    "ar": "رواه مسلم بروايتيه",
    "tr": "Muslim (da riwayoyinsa biyu) ne ya rawaito shi",
    "glossaryTerms": ["c.muslim","mod.bothNarr","tpl.clauseSep","tpl.modSep","tpl.narrated","tpl.withMods"],
    "backTranslation": "Narrated by Muslim (with both its narrations)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:ea684ad633ba",
+   "field": "takhrij",
+   "ar": "رواه مسلم بزيادة: بكرسي حسبت قوائمه حديداً",
+   "tr": "Muslim ne ya rawaito shi da ƙari: «بكرسي حسبت قوائمه حديداً»",
+   "glossaryTerms": ["c.muslim","tpl.additionGrade","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Narrated by Muslim with the addition: «بكرسي حسبت قوائمه حديداً»",
+   "keptArabic": ["بكرسي حسبت قوائمه حديداً"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:70c8189f41c8",
+   "field": "takhrij",
+   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
+   "tr": "Muslim ne ya rawaito shi da lafazin «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; lafazin da aka kawo a nan na Ahmad ne",
+   "glossaryTerms": ["c.ahmad","c.muslim","tpl.narrated","tpl.narratedMany","tpl.thisWordingOf","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim in the wording «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; the wording given here is that of Ahmad",
+   "keptArabic": ["«من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»"],
+   "how": "free-note",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -2034,6 +2176,34 @@
    "tr": "Muslim ne ya rawaito shi; Bukhari ya rawaito wani ɓangarensa (a taƙaice)",
    "glossaryTerms": ["c.bukhari","c.muslim","mod.abridged","part.some","tpl.clauseSep","tpl.modSep","tpl.narrated","tpl.partBy","tpl.withMods"],
    "backTranslation": "Narrated by Muslim; al-Bukhari narrated part of it (abridged)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:f187473e1b9c",
+   "field": "takhrij",
+   "ar": "رواه مسلم وفي لفظه اختلاف يسير، وهذا لفظ البخاري في الأدب المفرد",
+   "tr": "Muslim ne ya rawaito shi, da ɗan bambanci a lafazinsa; lafazin da aka kawo a nan na Bukhari ne a cikin al-Adab al-Mufrad",
+   "glossaryTerms": ["book.adab","c.bukhari","c.muslim","tpl.narrated","tpl.narratedMany","tpl.thisWordingOf","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim, with a slight difference in its wording; the wording given here is that of al-Bukhari in al-Adab al-Mufrad",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:e14785ee8977",
+   "field": "takhrij",
+   "ar": "رواه مسلم، ورواه البخاري عن عائشة -رضي الله عنها- في ضمنه حديث عن عبادة بن الصامت-رضي الله عنه-.\nرواه عن أبي موسى -رضي الله عنه- مختصرا",
+   "tr": "Muslim ne ya rawaito shi; Bukhari kuma ya rawaito shi daga A'isha (Allah Ya yarda da ita), kuma a cikinsa akwai hadisi daga Ubadah ibn al-Samit (Allah Ya yarda da shi).\nYa rawaito shi daga Abu Musa (Allah Ya yarda da shi) a taƙaice",
+   "glossaryTerms": ["c.bukhari","c.muslim","mod.abridged","name.abumusa","name.aishah","ra.f","ra.m","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Narrated by Muslim; al-Bukhari narrated it from Aishah (may Allah be pleased with her), and within it is a hadith from Ubadah ibn al-Samit (may Allah be pleased with him).\nHe narrated it from Abu Musa (may Allah be pleased with him) abridged",
+   "keptArabic": [],
+   "how": "free-note",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -2136,6 +2306,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:b65478d3368e",
+   "field": "takhrij",
+   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
+   "tr": "Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi); amma a wurin Bukhari hadisin Abu Huraira ne, a wurin Muslim kuma hadisin A'isha ne",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.abuhurayrah","name.aishah"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); but in al-Bukhari it is the hadith of Abu Hurayrah, and in Muslim the hadith of Aishah",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9bb32b8e327b",
    "field": "takhrij",
    "ar": "متفق عليه، والحديث الثاني رواه مسلم.",
@@ -2172,12 +2356,54 @@
    "uses": 1
   },
   {
+   "id": "takhrij:1df8d3c8380e",
+   "field": "takhrij",
+   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
+   "tr": "Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi); haka nan Muslim ya rawaito shi a matsayin maganar Annabi (tsira da amincin Allah su tabbata a gare shi)",
+   "glossaryTerms": ["agreed","c.muslim","mod.also","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); Muslim also narrated it as the words of the Prophet (peace and blessings be upon him)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:5dd2772244ea",
    "field": "takhrij",
    "ar": "متفق عليه، وهذا لفظ البخاري",
    "tr": "Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi); wannan lafazin Bukhari ne",
    "glossaryTerms": ["agreed","c.bukhari","tpl.clauseSep","tpl.thisWordingOf"],
    "backTranslation": "Agreed upon (by al-Bukhari and Muslim); this is the wording of al-Bukhari",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:74a6c8b63842",
+   "field": "takhrij",
+   "ar": "متفق عليه.\nالرواية الأولى لفظ البخاري مع زيادة في أوله.\nالرواية الثانية لفظ مسلم",
+   "tr": "Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi).\nRiwaya ta farko lafazin Bukhari ne, da ƙari a farkonsa.\nRiwaya ta biyu lafazin Muslim ne",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","ord.1","ord.2","ordm.1","ordm.2","part.first","tpl.additionGrade","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim).\nThe first narration is the wording of al-Bukhari, with an addition at its beginning.\nThe second narration is the wording of Muslim",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:587a958c253c",
+   "field": "takhrij",
+   "ar": "متفق عليه.\nتنبيه:\nأخرجه البخاري ومسلم في حديثسن متفرقين في موضعين",
+   "tr": "Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi).\nFaɗakarwa:\nBukhari da Muslim sun rawaito shi a matsayin hadisai biyu daban-daban, a wurare biyu",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim).\nNote:\nal-Bukhari and Muslim narrated it as two separate hadiths, in two places",
+   "keptArabic": [],
+   "how": "free-note",
    "status": "draft",
    "reviewer": null,
    "mark": "machine",
@@ -2196,6 +2422,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:dd2ab4a52c81",
+   "field": "takhrij",
+   "ar": "متفق عليه.\nواللفظ الثاني: رواه مسلم (1625) بلفظ: \" أيما رجل أعمر رجلا عمرى له ..\" \nأما قوله\" وقال جابر\": فرواه مسلم ح(1625).\nولفظ: \" أمسكوا عليكم..\": رواه مسلم ح(1625)",
+   "tr": "Bukhari da Muslim ne suka rawaito shi (muttafaƙun alaihi).\nLafazi ta biyu: Muslim ne ya rawaito shi (1625) da lafazin \" أيما رجل أعمر رجلا عمرى له ..\".\nAmma kalmomin \" وقال جابر\" (kuma Jabir ya ce): Muslim ne ya rawaito su, lamba 1625.\nLafazin \" أمسكوا عليكم..\": Muslim ne ya rawaito shi, lamba 1625",
+   "glossaryTerms": ["agreed","c.muslim","name.jabir","ord.2","ordm.2","ref.no","tpl.narrated","tpl.narratedMany","tpl.saidGrade","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim).\nThe second wording: narrated by Muslim (1625) in the wording \" أيما رجل أعمر رجلا عمرى له ..\".\nAs for the words \" وقال جابر\" (and Jabir said): narrated by Muslim, no. 1625.\nThe wording \" أمسكوا عليكم..\": narrated by Muslim, no. 1625",
+   "keptArabic": ["\" أيما رجل أعمر رجلا عمرى له ..\"","\" وقال جابر\"","\" أمسكوا عليكم..\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:b773560f4e63",
    "field": "takhrij",
    "ar": "متفق عليه. الرواية الأولى لفظ البخاري، والثانية لفظ مسلم",
@@ -2208,125 +2448,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "grade:30696beb5f48",
-   "field": "grade",
-   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:a3ba8f331f4e",
-   "field": "takhrij",
-   "ar": "الرواية الأولى:\nمتفق عليها:\nالبخاري: (ج5/8، ح3674) واللفظ له (ج5/13، ح3695) (ج9/54، ح7097).\nمسلم: (ج4/1868، ح2403).\nالرواية الثانية:\nالزيادة الأولى: \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\" أخرجها البخاري في صحيحه: (ج9/89، ح7262).\nوأما الزيادة الثانية: \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\"، فقد أخرجها البخاري أيضا: (ج8/48، ح6216)",
-   "uses": 1,
-   "why": "cannot read: «C:bukhari SEP:: REF:0 M:wordingHis REF:1 REF:2 SEP:.»"
-  },
-  {
-   "id": "takhrij:76def64605ea",
-   "field": "takhrij",
-   "ar": "الرواية الأولى: متفق عليها.\nالرواية الثانية: \"لا يجهرون\" رواها أحمد والنسائي وابن خزيمة",
-   "uses": 1,
-   "why": "cannot read: «Q:0 V:narrated C:ahmad AND C:nasai AND C:ibnkhuzaymah»"
-  },
-  {
-   "id": "takhrij:b8e933a320b2",
-   "field": "takhrij",
-   "ar": "حديث أبي هريرة الأول رواه الترمذي.\nوالحديثان الآخران هما حديث واحد، رواه مسلم، وكرر لفظة: \"أنظروا هذين حتى يصطلحا\" ثلاثاً",
-   "uses": 1,
-   "why": "unknown words: «والحديثان الآخران هما حديث واحد، رواه مس»"
-  },
-  {
-   "id": "takhrij:7558a76b2f40",
-   "field": "takhrij",
-   "ar": "رواه البخاري.\nملحوظة:\nأول الحديث في كتاب التوحيد يخالف ما في صحيح البخاري، لفظ البخاري: (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)، وليس في مصادر التخريج ذكر الخميلة، لكن عند ابن الأعرابي في معجمه (2/ 455 ح890) وأبي الشيخ الأصبهاني في أمثال الحديث  (ص: 154 ح116): (عبد الحُلة)",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:73b6066a8c32",
-   "field": "takhrij",
-   "ar": "رواه الترمذي وابن ماجه.\nملحوظة: ذكر النووي الحديث بتغيير يسير في لفظه عما في كتب التخريج المسندة، كما أن للحديث عدة ألفاظ",
-   "uses": 1,
-   "why": "unknown words: «ذكر النووي الحديث بتغيير يسير في لفظه عم»"
-  },
-  {
-   "id": "takhrij:3080ac9f476f",
-   "field": "takhrij",
-   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
-   "uses": 1,
-   "why": "unknown words: «وهو عند البيهقي وعبد الرزاق بمعناه»"
-  },
-  {
-   "id": "takhrij:53fc4046a069",
-   "field": "takhrij",
-   "ar": "رواه مسلم بدون زيادة \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\" فرواها النسائي",
-   "uses": 1,
-   "why": "unknown words: «بدون زيادة ⟦Q0⟧ فرواها النسائي»"
-  },
-  {
-   "id": "takhrij:ea684ad633ba",
-   "field": "takhrij",
-   "ar": "رواه مسلم بزيادة: بكرسي حسبت قوائمه حديداً",
-   "uses": 1,
-   "why": "unknown words: «بزيادة: بكرسي حسبت قوائمه حديدا»"
-  },
-  {
-   "id": "takhrij:70c8189f41c8",
-   "field": "takhrij",
-   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
-   "uses": 1,
-   "why": "unknown words: «بلفظ: ⟦Q0⟧ ، وهذا لفظ أحمد»"
-  },
-  {
-   "id": "takhrij:f187473e1b9c",
-   "field": "takhrij",
-   "ar": "رواه مسلم وفي لفظه اختلاف يسير، وهذا لفظ البخاري في الأدب المفرد",
-   "uses": 1,
-   "why": "unknown words: «وفي لفظه اختلاف يسير، وهذا لفظ البخاري ف»"
-  },
-  {
-   "id": "takhrij:e14785ee8977",
-   "field": "takhrij",
-   "ar": "رواه مسلم، ورواه البخاري عن عائشة -رضي الله عنها- في ضمنه حديث عن عبادة بن الصامت-رضي الله عنه-.\nرواه عن أبي موسى -رضي الله عنه- مختصرا",
-   "uses": 1,
-   "why": "unknown words: «في ضمنه حديث عن عبادة بن الصامت رضي الله»"
-  },
-  {
-   "id": "takhrij:b65478d3368e",
-   "field": "takhrij",
-   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
-   "uses": 1,
-   "why": "unknown words: «لكنه عند البخاري من حديث أبي هريرة وعند»"
-  },
-  {
-   "id": "takhrij:1df8d3c8380e",
-   "field": "takhrij",
-   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
-   "uses": 1,
-   "why": "unknown words: «مرفوعا أيضا إلى النبي - صلى الله عليه وس»"
-  },
-  {
-   "id": "takhrij:74a6c8b63842",
-   "field": "takhrij",
-   "ar": "متفق عليه.\nالرواية الأولى لفظ البخاري مع زيادة في أوله.\nالرواية الثانية لفظ مسلم",
-   "uses": 1,
-   "why": "unknown words: «مع زيادة في أوله.»"
-  },
-  {
-   "id": "takhrij:587a958c253c",
-   "field": "takhrij",
-   "ar": "متفق عليه.\nتنبيه:\nأخرجه البخاري ومسلم في حديثسن متفرقين في موضعين",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:dd2ab4a52c81",
-   "field": "takhrij",
-   "ar": "متفق عليه.\nواللفظ الثاني: رواه مسلم (1625) بلفظ: \" أيما رجل أعمر رجلا عمرى له ..\" \nأما قوله\" وقال جابر\": فرواه مسلم ح(1625).\nولفظ: \" أمسكوا عليكم..\": رواه مسلم ح(1625)",
-   "uses": 1,
-   "why": "unknown words: «بلفظ: ⟦Q0⟧»"
-  }
- ]
+ "untranslated": []
 }

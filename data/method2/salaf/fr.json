@@ -178,12 +178,19 @@
   {
    "id": "salaf-35.text",
    "ar": "إذا أصبحت فلا تنتظر المساء، وإذا أمسيت فلا تنتظر الصباح، وخذ في صحتك لمرضك، وفي حياتك لموتك.",
-   "tr": "Lorsque tu arrives au matin, n'attends pas le soir, et lorsque tu arrives au soir, n'attends pas le matin. Prends de ta santé pour ta maladie, et de ta vie pour ta mort.",
+   "tr": "Lorsque tu arrives au soir, n’attends donc pas le matin ; et lorsque tu arrives au matin, n’attends donc pas le soir. Profite de ta santé avant de tomber malade, et de ta vie avant de mourir.",
    "glossaryTerms": [],
-   "backTranslation": "When you reach the morning, do not wait for the evening, and when you reach the evening, do not wait for the morning. Take from your health for your illness, and from your life for your death.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
+   "backTranslation": "If you reach the evening, do not wait for the morning, and if you reach the morning, do not wait for the evening. Take from your health for your sickness and from your life for your death.",
+   "humanSource": {
+    "kind": "hadeethenc",
+    "hadith": "4704",
+    "lang": "fr",
+    "url": "https://hadeethenc.com/fr/browse/hadith/4704",
+    "what": "Ibn ʿUmar's words after the hadith, as HadeethEnc translates them (al-Bukhari 6416); its order and wording, verbatim"
+   },
+   "status": "human",
+   "reviewer": null,
+   "mark": "human"
   },
   {
    "id": "salaf-35.sayer",

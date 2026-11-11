@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 100,
-  "untranslated": 1,
+  "rows": 101,
+  "reviewed": 100,
+  "freeNotes": 1,
+  "untranslated": 0,
   "humanGrade": 2248,
   "humanTakhrij": 2248
  },
@@ -1163,6 +1165,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:78224c1c78f8",
+   "field": "takhrij",
+   "ar": "رواه مسلم.\nملحوظة: لفظ مسلم: «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»، والمصنف ذكره بالمعنى",
+   "tr": "Передал Муслим.\nПримечание: формулировка Муслима — «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»; автор привёл его по смыслу",
+   "glossaryTerms": ["c.muslim","mod.meaning","tpl.narrated","tpl.narratedMany","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim.\nNote: the wording of Muslim is «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»; the author gave it by its meaning",
+   "keptArabic": ["«المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:f723ed219e3c",
    "field": "takhrij",
    "ar": "رواهما مسلم",
@@ -1223,13 +1239,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "takhrij:78224c1c78f8",
-   "field": "takhrij",
-   "ar": "رواه مسلم.\nملحوظة: لفظ مسلم: «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»، والمصنف ذكره بالمعنى",
-   "uses": 1,
-   "why": "unknown words: «والمصنف ذكره بالمعنى»"
-  }
- ]
+ "untranslated": []
 }

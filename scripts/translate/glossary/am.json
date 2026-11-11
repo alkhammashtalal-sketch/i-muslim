@@ -187,8 +187,10 @@
   "c.hakim": {
    "ar": "الحاكم",
    "translit": "al-Ḥākim",
-   "render": "ሐኪም",
-   "back": "al-Hakim"
+   "render": "አል-ሓኪም",
+   "back": "al-Hakim",
+   "how": "transliteration",
+   "note": "«ሐኪም» alone reads as «doctor» in Amharic; the collector al-Hakim is written with the article (independent review, am)."
   },
   "c.bayhaqi": {
    "ar": "البيهقي",
@@ -841,9 +843,6 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "በሁሉም ሰነዶቹ ድምር ሶሒሕ ነው",
    "back": "Authentic (sahih) through all its chains together",
@@ -858,6 +857,13 @@
     ],
     "matches": false
    }
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "በሰነዶቹና በደጋፊ ዘገባዎቹ ሶሒሕ ነው",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",

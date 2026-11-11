@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 121,
-  "untranslated": 3,
+  "rows": 124,
+  "reviewed": 120,
+  "freeNotes": 3,
+  "untranslated": 0,
   "humanGrade": 2149,
   "humanTakhrij": 2149
  },
@@ -693,6 +695,20 @@
    "uses": 1
   },
   {
+   "id": "grade:30696beb5f48",
+   "field": "grade",
+   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
+   "tr": "Bu eserler sahihtir.\nUyarı:\nÖmer'in eserini Elbânî (Allah ona rahmet etsin) sahih saymıştır.\nHafsa'nın eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) sahih saymıştır.\nJundub'un eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) ve Elbânî sahih saymıştır",
+   "glossaryTerms": ["g.atharSahih","grader.albani","name.hafsah","name.jundub","name.umar","tpl.gradedBy"],
+   "backTranslation": "The reports are authentic (sahih).\nNote:\nThe report of Umar was graded authentic by al-Albani (may Allah have mercy on him).\nThe report of Hafsah was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of Jundub was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by al-Albani",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "grade:90ef705fd602",
    "field": "grade",
    "ar": "حسن لشواهده",
@@ -757,11 +773,11 @@
    "id": "grade:c591dd4fbc66",
    "field": "grade",
    "ar": "صحيح بطرقه وشواهده",
-   "tr": "Bütün tarikleriyle birlikte sahihtir",
-   "glossaryTerms": ["g.sahihTuruq","tpl.clauseSep"],
-   "backTranslation": "Authentic (sahih) through all its chains together",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
+   "tr": "Tarikleri ve şahitleriyle sahihtir",
+   "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
+   "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1186,6 +1202,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:7558a76b2f40",
+   "field": "takhrij",
+   "ar": "رواه البخاري.\nملحوظة:\nأول الحديث في كتاب التوحيد يخالف ما في صحيح البخاري، لفظ البخاري: (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)، وليس في مصادر التخريج ذكر الخميلة، لكن عند ابن الأعرابي في معجمه (2/ 455 ح890) وأبي الشيخ الأصبهاني في أمثال الحديث  (ص: 154 ح116): (عبد الحُلة)",
+   "tr": "Buhârî rivayet etmiştir.\nNot:\nHadisin al-Tawhid kitabındaki baş kısmı, Sahîh-i Buhârî'deki ile farklıdır. Buhârî'nin lafzı (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ) şeklindedir. Tahric kaynaklarında «الخميلة» geçmemektedir; ancak İbnü'l-A'râbî'nin Mu'cem'inde (2/455, no. 890) ve Ebü'ş-Şeyh el-Isbahânî'nin Emsâlü'l-Hadîs'inde (s. 154, no. 116) (عبد الحُلة) şeklinde geçer",
+   "glossaryTerms": ["basis.sahihBukhari","book.tawhid","c.bukhari","ref.no","ref.page","tpl.narrated","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by al-Bukhari.\nNote:\nThe beginning of the hadith in al-Tawhid differs from what is in Sahih al-Bukhari. The wording of al-Bukhari is (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ). The sources of the takhrij do not mention «الخميلة»; but Ibn al-A'rabi in his Mu'jam (2/455, no. 890) and Abu al-Shaykh al-Asbahani in Amthal al-Hadith (p. 154, no. 116) have (عبد الحُلة)",
+   "keptArabic": ["(تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)","(عبد الحُلة)","الخميلة"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:45972bdd76f7",
    "field": "takhrij",
    "ar": "رواه البيهقي",
@@ -1450,6 +1480,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:b65478d3368e",
+   "field": "takhrij",
+   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
+   "tr": "Muttefekun aleyh (Buhârî ve Müslim); ancak Buhârî'de Ebû Hüreyre hadisi, Müslim'de ise Âişe hadisidir",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.abuhurayrah","name.aishah"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); but in al-Bukhari it is the hadith of Abu Hurayrah, and in Muslim the hadith of Aishah",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9bb32b8e327b",
    "field": "takhrij",
    "ar": "متفق عليه، والحديث الثاني رواه مسلم.",
@@ -1474,27 +1518,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "grade:30696beb5f48",
-   "field": "grade",
-   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:7558a76b2f40",
-   "field": "takhrij",
-   "ar": "رواه البخاري.\nملحوظة:\nأول الحديث في كتاب التوحيد يخالف ما في صحيح البخاري، لفظ البخاري: (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)، وليس في مصادر التخريج ذكر الخميلة، لكن عند ابن الأعرابي في معجمه (2/ 455 ح890) وأبي الشيخ الأصبهاني في أمثال الحديث  (ص: 154 ح116): (عبد الحُلة)",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:b65478d3368e",
-   "field": "takhrij",
-   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
-   "uses": 1,
-   "why": "unknown words: «لكنه عند البخاري من حديث أبي هريرة وعند»"
-  }
- ]
+ "untranslated": []
 }

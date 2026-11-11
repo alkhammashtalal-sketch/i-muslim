@@ -1,0 +1,25 @@
+{
+ "lang": "ha",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "grade:30696beb5f48": "{g.atharSahih}.\nFaɗakarwa:\nMaganar {name.umar} {grader.albani} (Allah Ya yi masa rahama) ne ya inganta ta.\nMaganar {name.hafsah} Imam Muhammad ibn Abd al-Wahhab (Allah Ya yi masa rahama) ne ya inganta ta.\nMaganar {name.jundub} Imam Muhammad ibn Abd al-Wahhab (Allah Ya yi masa rahama) da {grader.albani} ne suka inganta ta",
+  "takhrij:a3ba8f331f4e": "Riwaya {ord.1}:\n{agreed}:\n{c.bukhari}: ({ref.vol} 5/8, {ref.no} 3674), {mod.wordingHis}; ({ref.vol} 5/13, {ref.no} 3695); ({ref.vol} 9/54, {ref.no} 7097).\n{c.muslim}: ({ref.vol} 4/1868, {ref.no} 2403).\nRiwaya {ord.2}:\nƘari {ord.1}, {Q0}, {c.bukhari} ne ya rawaito shi a cikin {book.hisSahih}: ({ref.vol} 9/89, {ref.no} 7262).\nƘari {ord.2}, {Q1}, {mod.also} {c.bukhari} ne ya rawaito shi: ({ref.vol} 8/48, {ref.no} 6216)",
+  "takhrij:76def64605ea": "Riwaya {ord.1}: {agreed}.\nRiwaya {ord.2}, {Q0}: {c.ahmad}, {c.nasai} da {c.ibnkhuzaymah} ne suka rawaito ta",
+  "takhrij:b8e933a320b2": "Hadisin {name.abuhurayrah} na farko ({ord.1}): {c.tirmidhi} ne ya rawaito shi.\nSauran hadisai biyun hadisi ɗaya ne, {c.muslim} ne ya rawaito shi, kuma a cikinsa an maimaita kalmomin {Q0} sau uku",
+  "takhrij:7558a76b2f40": "{c.bukhari} ne ya rawaito shi.\nLura:\nFarkon hadisin a cikin {book.tawhid} ya saɓa da abin da ke cikin {basis.sahihBukhari}. Lafazin {c.bukhari} shi ne {Q0}. Majiyoyin takhriji ba su ambaci «{X0}» ba; amma a cikin Mu'jam na Ibn al-A'rabi (2/455, {ref.no} 890) da Amthal al-Hadith na Abu al-Shaykh al-Asbahani ({ref.page} 154, {ref.no} 116) akwai {Q1}",
+  "takhrij:73b6066a8c32": "{c.tirmidhi} da {c.ibnmajah} ne suka rawaito shi.\nLura: {grader.nawawi} ya kawo hadisin da ɗan canji a lafazinsa daga abin da ke cikin littattafan da suka rawaito shi da sanadodinsu; kuma hadisin yana da lafuzza da yawa",
+  "takhrij:3080ac9f476f": "{c.daraqutni} ne ya rawaito shi; kuma yana wurin {c.bayhaqi} da {c.abdurrazzaq} {mod.meaning}",
+  "takhrij:53fc4046a069": "{c.muslim} ne ya rawaito shi ba tare da ƙarin {Q0} ba; {c.nasai} ne ya rawaito wannan ƙarin",
+  "takhrij:ea684ad633ba": "{c.muslim} ne ya rawaito shi da ƙari: «{X0}»",
+  "takhrij:70c8189f41c8": "{c.muslim} ne ya rawaito shi da lafazin {Q0}; lafazin da aka kawo a nan na {c.ahmad} ne",
+  "takhrij:f187473e1b9c": "{c.muslim} ne ya rawaito shi, da ɗan bambanci a lafazinsa; lafazin da aka kawo a nan na {c.bukhari} ne a cikin {book.adab}",
+  "takhrij:e14785ee8977": "{c.muslim} ne ya rawaito shi; {c.bukhari} kuma ya rawaito shi daga {name.aishah} ({ra.f}), kuma a cikinsa akwai hadisi daga Ubadah ibn al-Samit ({ra.m}).\nYa rawaito shi daga {name.abumusa} ({ra.m}) {mod.abridged}",
+  "takhrij:b65478d3368e": "{agreed}; amma a wurin {c.bukhari} hadisin {name.abuhurayrah} ne, a wurin {c.muslim} kuma hadisin {name.aishah} ne",
+  "takhrij:1df8d3c8380e": "{agreed}; {mod.also} {c.muslim} ya rawaito shi a matsayin maganar Annabi (tsira da amincin Allah su tabbata a gare shi)",
+  "takhrij:74a6c8b63842": "{agreed}.\nRiwaya {ord.1} lafazin {c.bukhari} ne, da ƙari a {part.first}.\nRiwaya {ord.2} lafazin {c.muslim} ne",
+  "takhrij:587a958c253c": "{agreed}.\nFaɗakarwa:\n{c.bukhari} da {c.muslim} sun rawaito shi a matsayin hadisai biyu daban-daban, a wurare biyu",
+  "takhrij:dd2ab4a52c81": "{agreed}.\nLafazi {ord.2}: {c.muslim} ne ya rawaito shi (1625) da lafazin {Q0}.\nAmma kalmomin {Q1} (kuma {name.jabir} ya ce): {c.muslim} ne ya rawaito su, {ref.no} 1625.\nLafazin {Q2}: {c.muslim} ne ya rawaito shi, {ref.no} 1625"
+ }
+}

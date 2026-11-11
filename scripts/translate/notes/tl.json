@@ -1,0 +1,17 @@
+{
+ "lang": "tl",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "takhrij:3404a214b486": "Isinaysay ito ni {c.tirmidhi}, {c.ahmad} at {c.darimi}, ngunit wala sa mga salaysay nila ang mga salitang {Q0}; dumating ang mga salitang ito sa salaysay ni {c.ibnabishaybah}, sa kawing na nawala ang Kasamahan (mursal)",
+  "grade:30696beb5f48": "{g.atharSahih}.\nPaalala:\nAng ulat ni {name.umar} ay itinuring na tumpak ni {grader.albani} (kaawaan siya ni Allāh).\nAng ulat ni {name.hafsah} ay itinuring na tumpak ni Imām Muhammad ibn Abd al-Wahhab (kaawaan siya ni Allāh).\nAng ulat ni {name.jundub} ay itinuring na tumpak ni Imām Muhammad ibn Abd al-Wahhab (kaawaan siya ni Allāh) at ni {grader.albani}",
+  "takhrij:27e395324db6": "Ang {ord.1} ḥadīth: {agreed}, ang pananalita ay kay {c.muslim}; isinaysay ni {c.bukhari} ang {part.first}, at isinaysay niya ang {part.last} mula kay {name.aishah} ({ra.f}).\nAng {ord.2} ḥadīth: {agreed}",
+  "takhrij:7558a76b2f40": "Isinaysay ito ni {c.bukhari}.\nTala:\nAng simula ng ḥadīth sa {book.tawhid} ay iba sa nasa {basis.sahihBukhari}. Ang pananalita ni {c.bukhari} ay {Q0}. Hindi binanggit ng mga pinagkunan ng takhrīj ang «{X0}»; ngunit nasa Mu'jam ni Ibn al-A'rabi (2/455, {ref.no} 890) at sa Amthal al-Hadith ni Abu al-Shaykh al-Asbahani ({ref.page} 154, {ref.no} 116) ang {Q1}",
+  "takhrij:7170c011f7c7": "Isinaysay ito ni {c.bukhari}.\nTala:\nAng pananalita ni {c.bukhari} ay {Q0}; ang {Q1} naman ay isinaysay ni al-Khara'iti sa Masawi' al-Akhlaq ({ref.no} 720)",
+  "takhrij:3080ac9f476f": "Isinaysay ito ni {c.daraqutni}; nasa salaysay rin nina {c.bayhaqi} at {c.abdurrazzaq} {mod.meaning}",
+  "takhrij:70c8189f41c8": "Isinaysay ito ni {c.muslim} sa pananalitang {Q0}; ang pananalitang binanggit dito ay kay {c.ahmad}",
+  "takhrij:b65478d3368e": "{agreed}; ngunit kay {c.bukhari} ito ay ḥadīth ni {name.abuhurayrah}, at kay {c.muslim} ay ḥadīth ni {name.aishah}",
+  "takhrij:1df8d3c8380e": "{agreed}; isinaysay {mod.also} ito ni {c.muslim} bilang mga salita ng Propeta (basbasan siya ni Allāh at pangalagaan)"
+ }
+}

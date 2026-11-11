@@ -178,12 +178,19 @@
   {
    "id": "salaf-35.text",
    "ar": "إذا أصبحت فلا تنتظر المساء، وإذا أمسيت فلا تنتظر الصباح، وخذ في صحتك لمرضك، وفي حياتك لموتك.",
-   "tr": "Когда наступит утро — не жди вечера, а когда наступит вечер — не жди утра. Бери от своего здоровья для своей болезни и от своей жизни для своей смерти.",
+   "tr": "Когда настанет вечер — не ожидай утра, а когда наступит утро — не ожидай вечера. Пользуйся своим здоровьем до наступления болезни и своей жизнью до наступления смерти",
    "glossaryTerms": [],
-   "backTranslation": "When the morning comes, do not wait for the evening, and when the evening comes, do not wait for the morning. Take from your health for your illness and from your life for your death.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
+   "backTranslation": "If you reach the evening, do not wait for the morning, and if you reach the morning, do not wait for the evening. Take from your health for your sickness and from your life for your death.",
+   "humanSource": {
+    "kind": "hadeethenc",
+    "hadith": "4704",
+    "lang": "ru",
+    "url": "https://hadeethenc.com/ru/browse/hadith/4704",
+    "what": "Ibn ʿUmar's words after the hadith, as HadeethEnc translates them (al-Bukhari 6416); its order and wording, verbatim"
+   },
+   "status": "human",
+   "reviewer": null,
+   "mark": "human"
   },
   {
    "id": "salaf-35.sayer",
@@ -298,12 +305,13 @@
   {
    "id": "salaf-31.text",
    "ar": "يسير الدنيا يشغل عن كثير الآخرة",
-   "tr": "Малое из этого мира отвлекает от многого в вечной жизни.",
+   "tr": "Малое из этого мира отвлекает от многого в мире вечном.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A little of this world distracts from much in the eternal life.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "changedAfterReview": "«мир вечный» for الآخرة, HadeethEnc's Russian wording (add-on 0072-add163 fixes); needs the independent review again"
   },
   {
    "id": "salaf-31.sayer",

@@ -22,7 +22,7 @@ const DATA = fs.existsSync(path.join(ROOT, 'data/processed/hadith.jsonl'))
 const LANGS = LANG_REGISTRY.map((l) => l.code).filter((c) => c !== 'ar')
 const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'))
 
-type Row = { id: string; ar: string; tr: string; backTranslation: string; status: string; reviewer: string | null; mark: string; glossaryTerms: string[]; keptArabic?: string[]; humanQuotes?: { kind: string; text: string }[] }
+type Row = { id: string; ar: string; tr: string; backTranslation: string; status: string; reviewer: string | null; mark: string; glossaryTerms: string[]; keptArabic?: string[]; humanQuotes?: { kind: string; text: string }[]; humanSource?: { kind: string; hadith: string } }
 
 describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', () => {
   it('has a glossary, a grade-and-takhrij file and a salaf file for each of the 31 languages', () => {
@@ -46,6 +46,13 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
         const d = read(`data/method2/${set}/${l}.json`)
         expect(d.lang).toBe(l)
         for (const r of d.rows as Row[]) {
+          // a saying HadeethEnc gives in its own human translation (card 35, add-on 0072-add163): its words, marked human
+          if (r.mark === 'human') {
+            expect(set).toBe('salaf')
+            expect(r.status).toBe('human')
+            expect(r.humanSource?.kind).toBe('hadeethenc')
+            continue
+          }
           expect(r.mark, `${l} ${set} ${r.id}`).toBe('machine')
           // a draft has no reviewer; a row the independent model reviewed carries its name (the machine mark stays)
           if (r.status === 'draft') expect(r.reviewer).toBeNull()

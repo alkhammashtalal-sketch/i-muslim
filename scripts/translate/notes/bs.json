@@ -1,0 +1,12 @@
+{
+ "lang": "bs",
+ "about": "The long notes of the grade and takhrij lines the grammar cannot read whole, in this language (scripts/translate/notes/master.json is the English master). Written once by Claude Opus from the Arabic (add-on 0072-add163 §أ4), glossary terms as {key} and the quoted words of a hadith as {Q0}/{X0}, kept in Arabic. Draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "rows": {
+  "takhrij:bb0d3105582c": "Bilježi ga {c.abudawud} {mod.thisWording}, a bilježi ga i {c.bukhari}, bez dodatka {Q0}",
+  "takhrij:457e7e12dbe2": "Bilježe ga dva imama učenjaka hadisa, Ebu Abdullah Muhammed ibn Ismail ibn Ibrahim ibn {name.mughirah} ibn Berdizbeh {c.bukhari}, i Ebu el-Husejn {c.muslim} ibn el-Hadždžadž ibn {c.muslim} el-Kušejri en-Nejsaburi, u svoja {book.theirSahihs}, koja su najvjerodostojnije knjige ikada sastavljene",
+  "takhrij:aaa8b9bde82a": "U ovom obliku bilježe ga {c.bayhaqi} i {c.others}, a {part.some} nalazi se u {basis.sahihayn}",
+  "takhrij:9acab5324928": "Prenijeli smo ga u Kitabul-hudždže s lancem koji je {g.sahih}"
+ }
+}

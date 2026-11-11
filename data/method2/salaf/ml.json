@@ -178,12 +178,19 @@
   {
    "id": "salaf-35.text",
    "ar": "إذا أصبحت فلا تنتظر المساء، وإذا أمسيت فلا تنتظر الصباح، وخذ في صحتك لمرضك، وفي حياتك لموتك.",
-   "tr": "നീ പ്രഭാതത്തിലെത്തിയാൽ സായാഹ്നം പ്രതീക്ഷിക്കരുത്; സായാഹ്നത്തിലെത്തിയാൽ പ്രഭാതം പ്രതീക്ഷിക്കരുത്. നിന്റെ ആരോഗ്യത്തിൽ നിന്ന് നിന്റെ രോഗത്തിനായും, നിന്റെ ജീവിതത്തിൽ നിന്ന് നിന്റെ മരണത്തിനായും എടുത്തുവെക്കുക.",
+   "tr": "വൈകുന്നേരമായാൽ ഇനിയൊരു പകൽ നീ പ്രതീക്ഷിക്കരുത്.പകലിൽ പ്രവേശിച്ചാൽ ഇനിയൊരു വൈകുന്നേരവും നീ പ്രതീക്ഷിക്കരുത്. നിൻ്റെ ആരോഗ്യത്തിൽ നിന്ന് അനാരോഗ്യത്തിലേക്കുള്ളതും, നിൻ്റെ ജീവിതത്തിൽ നിന്ന് മരണത്തിലേക്കുള്ളതും നീ സമ്പാദിക്കുക.",
    "glossaryTerms": [],
-   "backTranslation": "If you reach the morning, do not expect the evening; if you reach the evening, do not expect the morning. Set aside from your health for your illness, and from your life for your death.",
-   "status": "draft",
+   "backTranslation": "If you reach the evening, do not wait for the morning, and if you reach the morning, do not wait for the evening. Take from your health for your sickness and from your life for your death.",
+   "humanSource": {
+    "kind": "hadeethenc",
+    "hadith": "4704",
+    "lang": "ml",
+    "url": "https://hadeethenc.com/ml/browse/hadith/4704",
+    "what": "Ibn ʿUmar's words after the hadith, as HadeethEnc translates them (al-Bukhari 6416); its order and wording, verbatim"
+   },
+   "status": "human",
    "reviewer": null,
-   "mark": "machine"
+   "mark": "human"
   },
   {
    "id": "salaf-35.sayer",

@@ -13,12 +13,15 @@
 //   4. the parts kept: the quoted words of a hadith (`keptArabic`) stand in the translation byte for byte; a quoted
 //      ayah is given by its human translation from our data (`humanQuotes`), never translated;
 //   5. every row is marked machine, with its back-translation, a draft with no reviewer or a reviewed row with one;
+//      except a saying HadeethEnc gives in a human translation (build-salaf.mjs HUMAN_SAYINGS): its row's own words,
+//      verbatim, marked human with its source;
 //   6. no saying of set 2 is the text of a hadith: none is inside a HadeethEnc Arabic hadith text (letters only).
 // Exit code 1 on any error.
 import fs from 'node:fs'
 import path from 'node:path'
 import { lexicon, stripMarks } from './grammar.mjs'
-import { glossaryOf, translateOne, rowId } from './build-grade-takhrij.mjs'
+import { glossaryOf, translateOne, rowId, renderNote, isRefBracket } from './build-grade-takhrij.mjs'
+import { HUMAN_SAYINGS, excerpt, readHumanSayings } from './build-salaf.mjs'
 import { ARABIC_SCRIPT, P, appUses, readHadith, salafAttribution, salafCards, salafSource, SALAF_LABELS, targetLangs } from './sources.mjs'
 
 /** Not written in Latin letters (scripts/audit/lang-barrier.mjs `nonLatin`). */
@@ -99,7 +102,7 @@ function checkRow(lang, set, row, gl, entries, err) {
   // 4. kept parts
   for (const q of row.keptArabic ?? []) if (!row.tr.includes(q)) err(`${where}: the quoted Arabic ${q} is not kept as it is`)
   for (const m of row.ar.matchAll(/«[^»]*»|"[^"]*"|\(\([^)]*\)\)|\([^()]*[ء-ي][^()]*\)/g))
-    if (set === 'grade-takhrij' && !/^\((الألباني|النووي|ابن حجر)\)$/.test(m[0]) && !/^«(الموطأ|القَدَر|القدر)»$/.test(m[0]) && !row.tr.includes(m[0]) && !/^\((?:\s*(?:ج|ص|ح|رقم|\/|،|\d)\s*)+\)$/.test(m[0]))
+    if (set === 'grade-takhrij' && !/^\((الألباني|النووي|ابن حجر)\)$/.test(m[0]) && !/^«(الموطأ|القَدَر|القدر)»$/.test(m[0]) && !row.tr.includes(m[0]) && !isRefBracket(m[0]))
       err(`${where}: the quoted ${m[0]} is not kept`)
   // a placeholder of the Arabic stays
   for (const m of row.ar.matchAll(/\{\w+\}/g)) if (!row.tr.includes(m[0])) err(`${where}: placeholder ${m[0]} lost`)
@@ -140,6 +143,7 @@ export async function check({ quiet = false, only = null } = {}) {
       if (r.lang === 'ar' && r.hadeeth) hadithTexts.push(letters(r.hadeeth))
     }
   }
+  const humanRows = readHumanSayings()
   // the human meanings of the ayat (a quoted ayah is given by one of them, never translated)
   const stats = {}
   for (const lang of langs) {
@@ -164,7 +168,17 @@ export async function check({ quiet = false, only = null } = {}) {
         if (!now[row.field]?.has(row.ar)) err(`${lang} set 1 ${row.id}: the Arabic is not in the data now: ${row.ar.slice(0, 60)}`)
         if (row.id !== rowId(row.field, row.ar)) err(`${lang} set 1 ${row.id}: id does not match its Arabic`)
         checkRow(lang, 'grade-takhrij', row, gl, entries, err)
-        if (row.status === 'draft') {
+        if (row.how === 'free-note') {
+          // a free note (scripts/translate/notes): what its placeholders render now, from the glossary and the Arabic
+          let n = null
+          try {
+            n = renderNote(row.field, row.ar, lang, gl)
+          } catch (e) {
+            err(`${lang} set 1 ${row.id}: ${e.message}`)
+          }
+          if (n && (n.tr !== row.tr || n.backTranslation !== row.backTranslation)) err(`${lang} set 1 ${row.id}: the free note is not what notes/${lang}.json renders now (run build-grade-takhrij.mjs)`)
+          if (!n && row.status === 'draft') err(`${lang} set 1 ${row.id}: a free note with no entry in scripts/translate/notes`)
+        } else if (row.status === 'draft') {
           const t = translateOne(row.field, row.ar, gl)
           if (!t.ok || t.tr !== row.tr || t.back !== row.backTranslation) err(`${lang} set 1 ${row.id}: the draft is not what the glossary renders now (run build-grade-takhrij.mjs)`)
         }
@@ -187,6 +201,15 @@ export async function check({ quiet = false, only = null } = {}) {
         const want = salafAr.get(row.id)
         if (want === undefined) err(`${lang} set 2 ${row.id}: no such text in data/salaf-daily.json`)
         else if (row.ar !== want) err(`${lang} set 2 ${row.id}: the Arabic differs from data/salaf-daily.json`)
+        if (row.mark === 'human') {
+          // HadeethEnc's own human wording of the saying (build-salaf.mjs HUMAN_SAYINGS): verbatim from its row, attributed
+          const hs = row.humanSource
+          const span = HUMAN_SAYINGS[row.id.match(/^salaf-(\d+)\./)?.[1]]?.excerpts?.[lang]
+          const src = hs?.kind === 'hadeethenc' ? humanRows[hs.hadith]?.[lang] : null
+          if (row.status !== 'human' || row.reviewer !== null || !hs || hs.lang !== lang) err(`${lang} set 2 ${row.id}: a human row is status human, with its source in the language`)
+          else if (!src || !span || excerpt(src, span) !== row.tr) err(`${lang} set 2 ${row.id}: not HadeethEnc ${hs.hadith}'s ${lang} wording, verbatim`)
+          continue
+        }
         checkRow(lang, 'salaf', row, gl, entries, err)
         for (const q of row.humanQuotes ?? []) {
           if (!row.tr.includes(q.text)) err(`${lang} set 2 ${row.id}: the human translation of ${q.ref} is not in the translation`)

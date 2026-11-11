@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 146,
-  "untranslated": 9,
+  "rows": 155,
+  "reviewed": 145,
+  "freeNotes": 9,
+  "untranslated": 0,
   "humanGrade": 1949,
   "humanTakhrij": 1949
  },
@@ -705,6 +707,20 @@
    "uses": 2
   },
   {
+   "id": "takhrij:3404a214b486",
+   "field": "takhrij",
+   "ar": "رواه الترمذي وأحمد والدارمي، وليس عندهم لفظة: \"هلال رشد وخير\"، وجاءت عند ابن ابي شيبة بسند مرسل",
+   "tr": "Isinaysay ito ni At-Tirmidhīy, Aḥmad at al-Darimi, ngunit wala sa mga salaysay nila ang mga salitang \"هلال رشد وخير\"; dumating ang mga salitang ito sa salaysay ni Ibn Abi Shaybah, sa kawing na nawala ang Kasamahan (mursal)",
+   "glossaryTerms": ["c.ahmad","c.darimi","c.ibnabishaybah","c.tirmidhi","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Narrated by al-Tirmidhi, Ahmad and al-Darimi, but their narrations do not have the words \"هلال رشد وخير\"; these words come in the narration of Ibn Abi Shaybah, with a chain that omits the Companion (mursal)",
+   "keptArabic": ["\"هلال رشد وخير\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 2
+  },
+  {
    "id": "takhrij:9550e08f4520",
    "field": "takhrij",
    "ar": "رواه الترمذي والنسائي وابن ماجه وأحمد",
@@ -773,6 +789,20 @@
    "backTranslation": "Its chain of narrators is authentic (sahih)",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "grade:30696beb5f48",
+   "field": "grade",
+   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
+   "tr": "Ang mga ulat na ito ay tumpak.\nPaalala:\nAng ulat ni Umar ay itinuring na tumpak ni al-Albani (kaawaan siya ni Allāh).\nAng ulat ni Hafsah ay itinuring na tumpak ni Imām Muhammad ibn Abd al-Wahhab (kaawaan siya ni Allāh).\nAng ulat ni Jundub ay itinuring na tumpak ni Imām Muhammad ibn Abd al-Wahhab (kaawaan siya ni Allāh) at ni al-Albani",
+   "glossaryTerms": ["g.atharSahih","grader.albani","name.hafsah","name.jundub","name.umar","tpl.gradedBy"],
+   "backTranslation": "The reports are authentic (sahih).\nNote:\nThe report of Umar was graded authentic by al-Albani (may Allah have mercy on him).\nThe report of Hafsah was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of Jundub was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by al-Albani",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -853,11 +883,11 @@
    "id": "grade:c591dd4fbc66",
    "field": "grade",
    "ar": "صحيح بطرقه وشواهده",
-   "tr": "Tumpak sa kabuuan ng mga kawing nito",
-   "glossaryTerms": ["g.sahihTuruq","tpl.clauseSep"],
-   "backTranslation": "Authentic (sahih) through all its chains together",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
+   "tr": "Tumpak dahil sa mga kawing nito at sa mga sumusuportang salaysay nito",
+   "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
+   "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -968,6 +998,20 @@
    "backTranslation": "The report of Umar: Narrated by Abu Dawud and Ahmad\nThe report of Hafsah: Narrated by Malik in al-Muwatta (as a report without a chain (balagh)); al-Bayhaqi narrated it with a connected chain\nThe report of Jundub: Narrated by al-Bukhari in al-Tarikh al-Kabir",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:27e395324db6",
+   "field": "takhrij",
+   "ar": "الحديث الأول: متفق عليه، ولفظه لمسلم؛ وروى البخاري أوله، وروى آخره عن عائشة -رضي الله عنها-.\nالحديث الثاني: متفق عليه",
+   "tr": "Ang unang ḥadīth: Napagkaisahan ang katumpakan (Al-Bukhārīy at Muslim), ang pananalita ay kay Muslim; isinaysay ni Al-Bukhārīy ang simula nito, at isinaysay niya ang wakas nito mula kay Aishah (malugod si Allāh sa kanya).\nAng ikalawang ḥadīth: Napagkaisahan ang katumpakan (Al-Bukhārīy at Muslim)",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.aishah","ord.1","ord.2","part.first","part.last","ra.f","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "The first hadith: Agreed upon (by al-Bukhari and Muslim), the wording is that of Muslim; al-Bukhari narrated its beginning, and narrated its end from Aishah (may Allah be pleased with her).\nThe second hadith: Agreed upon (by al-Bukhari and Muslim)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1440,6 +1484,34 @@
    "uses": 1
   },
   {
+   "id": "takhrij:7558a76b2f40",
+   "field": "takhrij",
+   "ar": "رواه البخاري.\nملحوظة:\nأول الحديث في كتاب التوحيد يخالف ما في صحيح البخاري، لفظ البخاري: (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)، وليس في مصادر التخريج ذكر الخميلة، لكن عند ابن الأعرابي في معجمه (2/ 455 ح890) وأبي الشيخ الأصبهاني في أمثال الحديث  (ص: 154 ح116): (عبد الحُلة)",
+   "tr": "Isinaysay ito ni Al-Bukhārīy.\nTala:\nAng simula ng ḥadīth sa al-Tawhid ay iba sa nasa Ṣaḥīḥ Al-Bukhārīy. Ang pananalita ni Al-Bukhārīy ay (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ). Hindi binanggit ng mga pinagkunan ng takhrīj ang «الخميلة»; ngunit nasa Mu'jam ni Ibn al-A'rabi (2/455, blg. 890) at sa Amthal al-Hadith ni Abu al-Shaykh al-Asbahani (p. 154, blg. 116) ang (عبد الحُلة)",
+   "glossaryTerms": ["basis.sahihBukhari","book.tawhid","c.bukhari","ref.no","ref.page","tpl.narrated","tpl.narratedMany","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by al-Bukhari.\nNote:\nThe beginning of the hadith in al-Tawhid differs from what is in Sahih al-Bukhari. The wording of al-Bukhari is (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ). The sources of the takhrij do not mention «الخميلة»; but Ibn al-A'rabi in his Mu'jam (2/455, no. 890) and Abu al-Shaykh al-Asbahani in Amthal al-Hadith (p. 154, no. 116) have (عبد الحُلة)",
+   "keptArabic": ["(تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)","(عبد الحُلة)","الخميلة"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:7170c011f7c7",
+   "field": "takhrij",
+   "ar": "رواه البخاري.\nملحوظة:\nلفظ البخاري: \"من استمع إلى حديث قوم\"، و\"من تَسَمَّعَ\" رواه الخرائطي في مساويء الأخلاق (ح720)",
+   "tr": "Isinaysay ito ni Al-Bukhārīy.\nTala:\nAng pananalita ni Al-Bukhārīy ay \"من استمع إلى حديث قوم\"; ang \"من تَسَمَّعَ\" naman ay isinaysay ni al-Khara'iti sa Masawi' al-Akhlaq (blg. 720)",
+   "glossaryTerms": ["c.bukhari","ref.no","tpl.narrated","tpl.narratedMany","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by al-Bukhari.\nNote:\nThe wording of al-Bukhari is \"من استمع إلى حديث قوم\"; \"من تَسَمَّعَ\" was narrated by al-Khara'iti in Masawi' al-Akhlaq (no. 720)",
+   "keptArabic": ["\"من استمع إلى حديث قوم\"","\"من تَسَمَّعَ\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:45972bdd76f7",
    "field": "takhrij",
    "ar": "رواه البيهقي",
@@ -1520,6 +1592,20 @@
    "backTranslation": "Narrated by al-Daraqutni and al-Bayhaqi",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:3080ac9f476f",
+   "field": "takhrij",
+   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
+   "tr": "Isinaysay ito ni al-Daraqutni; nasa salaysay rin nina al-Bayhaqi at Abd al-Razzaq ayon sa kahulugan",
+   "glossaryTerms": ["c.abdurrazzaq","c.bayhaqi","c.daraqutni","mod.meaning","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Narrated by al-Daraqutni; al-Bayhaqi and Abd al-Razzaq have it with its meaning",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1644,6 +1730,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:70c8189f41c8",
+   "field": "takhrij",
+   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
+   "tr": "Isinaysay ito ni Muslim sa pananalitang «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; ang pananalitang binanggit dito ay kay Aḥmad",
+   "glossaryTerms": ["c.ahmad","c.muslim","tpl.narrated","tpl.narratedMany","tpl.thisWordingOf","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim in the wording «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; the wording given here is that of Ahmad",
+   "keptArabic": ["«من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9ffa74ad45bf",
    "field": "takhrij",
    "ar": "رواه مسلم مختصرا، وأبو داود وأحمد بتمامه",
@@ -1740,6 +1840,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:b65478d3368e",
+   "field": "takhrij",
+   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
+   "tr": "Napagkaisahan ang katumpakan (Al-Bukhārīy at Muslim); ngunit kay Al-Bukhārīy ito ay ḥadīth ni Abu Hurayrah, at kay Muslim ay ḥadīth ni Aishah",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.abuhurayrah","name.aishah"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); but in al-Bukhari it is the hadith of Abu Hurayrah, and in Muslim the hadith of Aishah",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9bb32b8e327b",
    "field": "takhrij",
    "ar": "متفق عليه، والحديث الثاني رواه مسلم.",
@@ -1748,6 +1862,20 @@
    "backTranslation": "Agreed upon (by al-Bukhari and Muslim); The second hadith: Narrated by Muslim",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:1df8d3c8380e",
+   "field": "takhrij",
+   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
+   "tr": "Napagkaisahan ang katumpakan (Al-Bukhārīy at Muslim); isinaysay rin ito ni Muslim bilang mga salita ng Propeta (basbasan siya ni Allāh at pangalagaan)",
+   "glossaryTerms": ["agreed","c.muslim","mod.also","tpl.narrated","tpl.narratedMany"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); Muslim also narrated it as the words of the Prophet (peace and blessings be upon him)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1776,69 +1904,5 @@
    "uses": 1
   }
  ],
- "untranslated": [
-  {
-   "id": "takhrij:3404a214b486",
-   "field": "takhrij",
-   "ar": "رواه الترمذي وأحمد والدارمي، وليس عندهم لفظة: \"هلال رشد وخير\"، وجاءت عند ابن ابي شيبة بسند مرسل",
-   "uses": 2,
-   "why": "unknown words: «وليس عندهم لفظة: ⟦Q0⟧ ، وجاءت عند ابن اب»"
-  },
-  {
-   "id": "grade:30696beb5f48",
-   "field": "grade",
-   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:27e395324db6",
-   "field": "takhrij",
-   "ar": "الحديث الأول: متفق عليه، ولفظه لمسلم؛ وروى البخاري أوله، وروى آخره عن عائشة -رضي الله عنها-.\nالحديث الثاني: متفق عليه",
-   "uses": 1,
-   "why": "cannot read: «V2:narratedPart PART:last FROM:from N:aishah RA:f SEP:.»"
-  },
-  {
-   "id": "takhrij:7558a76b2f40",
-   "field": "takhrij",
-   "ar": "رواه البخاري.\nملحوظة:\nأول الحديث في كتاب التوحيد يخالف ما في صحيح البخاري، لفظ البخاري: (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)، وليس في مصادر التخريج ذكر الخميلة، لكن عند ابن الأعرابي في معجمه (2/ 455 ح890) وأبي الشيخ الأصبهاني في أمثال الحديث  (ص: 154 ح116): (عبد الحُلة)",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:7170c011f7c7",
-   "field": "takhrij",
-   "ar": "رواه البخاري.\nملحوظة:\nلفظ البخاري: \"من استمع إلى حديث قوم\"، و\"من تَسَمَّعَ\" رواه الخرائطي في مساويء الأخلاق (ح720)",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:3080ac9f476f",
-   "field": "takhrij",
-   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
-   "uses": 1,
-   "why": "unknown words: «وهو عند البيهقي وعبد الرزاق بمعناه»"
-  },
-  {
-   "id": "takhrij:70c8189f41c8",
-   "field": "takhrij",
-   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
-   "uses": 1,
-   "why": "unknown words: «بلفظ: ⟦Q0⟧ ، وهذا لفظ أحمد»"
-  },
-  {
-   "id": "takhrij:b65478d3368e",
-   "field": "takhrij",
-   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
-   "uses": 1,
-   "why": "unknown words: «لكنه عند البخاري من حديث أبي هريرة وعند»"
-  },
-  {
-   "id": "takhrij:1df8d3c8380e",
-   "field": "takhrij",
-   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
-   "uses": 1,
-   "why": "unknown words: «مرفوعا أيضا إلى النبي - صلى الله عليه وس»"
-  }
- ]
+ "untranslated": []
 }

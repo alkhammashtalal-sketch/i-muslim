@@ -967,9 +967,6 @@
   },
   "g.sahihTuruq": {
    "ar": "صحيح بمجموع طرقه",
-   "arForms": [
-    "صحيح بطرقه وشواهده"
-   ],
    "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
    "render": "بە کۆی ڕێگاکانیەوە صەحیحە",
    "back": "Authentic (sahih) through all its chains together",
@@ -984,6 +981,13 @@
     ],
     "matches": false
    }
+  },
+  "g.sahihTuruqShawahid": {
+   "ar": "صحيح بطرقه وشواهده",
+   "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
+   "render": "بە ڕێگاکانی و شاهیدەکانیەوە صەحیحە",
+   "back": "Authentic (sahih) through its chains and its supporting narrations",
+   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",
@@ -1786,7 +1790,8 @@
    "ar": "الآخرة",
    "translit": "al-ākhirah",
    "render": "قیامەت",
-   "back": "the Hereafter"
+   "back": "the Hereafter",
+   "note": "«قیامەت» kept: HadeethEnc's Kurdish rows use it for الآخرة (independent review)."
   },
   "w.dunya": {
    "ar": "الدنيا",

@@ -14,8 +14,10 @@
   }
  },
  "counts": {
-  "rows": 252,
-  "untranslated": 27,
+  "rows": 279,
+  "reviewed": 251,
+  "freeNotes": 27,
+  "untranslated": 0,
   "humanGrade": 1382,
   "humanTakhrij": 1382
  },
@@ -921,6 +923,20 @@
    "uses": 2
   },
   {
+   "id": "takhrij:3404a214b486",
+   "field": "takhrij",
+   "ar": "رواه الترمذي وأحمد والدارمي، وليس عندهم لفظة: \"هلال رشد وخير\"، وجاءت عند ابن ابي شيبة بسند مرسل",
+   "tr": "Narrado por Tirmizi, Ahmad e al-Darimi, mas nas suas narrações não constam as palavras \"هلال رشد وخير\"; estas palavras vêm na narração de Ibn Abi Shaybah, com uma cadeia em que falta o Companheiro (mursal)",
+   "glossaryTerms": ["c.ahmad","c.darimi","c.ibnabishaybah","c.tirmidhi","tpl.narrated"],
+   "backTranslation": "Narrated by al-Tirmidhi, Ahmad and al-Darimi, but their narrations do not have the words \"هلال رشد وخير\"; these words come in the narration of Ibn Abi Shaybah, with a chain that omits the Companion (mursal)",
+   "keptArabic": ["\"هلال رشد وخير\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 2
+  },
+  {
    "id": "takhrij:b4d283d06572",
    "field": "takhrij",
    "ar": "رواه الطبراني والحاكم",
@@ -967,6 +983,20 @@
    "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 2
+  },
+  {
+   "id": "grade:30696beb5f48",
+   "field": "grade",
+   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
+   "tr": "Estes relatos são autênticos.\nNota:\nO relato de Umar foi considerado autêntico por al-Albani (que ALLAH tenha misericórdia dele).\nO relato de Hafsah foi considerado autêntico pelo Imam Muhammad ibn Abd al-Wahhab (que ALLAH tenha misericórdia dele).\nO relato de Jundub foi considerado autêntico pelo Imam Muhammad ibn Abd al-Wahhab (que ALLAH tenha misericórdia dele) e por al-Albani",
+   "glossaryTerms": ["g.atharSahih","grader.albani","name.hafsah","name.jundub","name.umar","tpl.gradedBy"],
+   "backTranslation": "The reports are authentic (sahih).\nNote:\nThe report of Umar was graded authentic by al-Albani (may Allah have mercy on him).\nThe report of Hafsah was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of Jundub was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by al-Albani",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
   },
   {
    "id": "grade:5931ad7a3716",
@@ -1129,11 +1159,11 @@
    "id": "grade:c591dd4fbc66",
    "field": "grade",
    "ar": "صحيح بطرقه وشواهده",
-   "tr": "Autêntico pelo conjunto das suas cadeias",
-   "glossaryTerms": ["g.sahihTuruq","tpl.clauseSep"],
-   "backTranslation": "Authentic (sahih) through all its chains together",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
+   "tr": "Autêntico pelas suas cadeias e pelas suas narrações de apoio",
+   "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
+   "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1296,6 +1326,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:27e395324db6",
+   "field": "takhrij",
+   "ar": "الحديث الأول: متفق عليه، ولفظه لمسلم؛ وروى البخاري أوله، وروى آخره عن عائشة -رضي الله عنها-.\nالحديث الثاني: متفق عليه",
+   "tr": "O primeiro hadith: Bukhari e Musslim (muttafaq alaih), a redação é a de Musslim; Bukhari narrou o seu início e narrou o seu final a partir de Aishah (que ALLAH esteja satisfeito com ela).\nO segundo hadith: Bukhari e Musslim (muttafaq alaih)",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.aishah","ord.1","ord.2","ordm.1","ordm.2","part.first","part.last","ra.f","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "The first hadith: Agreed upon (by al-Bukhari and Muslim), the wording is that of Muslim; al-Bukhari narrated its beginning, and narrated its end from Aishah (may Allah be pleased with her).\nThe second hadith: Agreed upon (by al-Bukhari and Muslim)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:e21da76dcf3f",
    "field": "takhrij",
    "ar": "الحديث الأول: متفق عليه.\nالحديث الثاني: متفق عليه",
@@ -1328,6 +1372,20 @@
    "backTranslation": "The first narration: Agreed upon (by al-Bukhari and Muslim); The second narration: Narrated by Muslim",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:a3ba8f331f4e",
+   "field": "takhrij",
+   "ar": "الرواية الأولى:\nمتفق عليها:\nالبخاري: (ج5/8، ح3674) واللفظ له (ج5/13، ح3695) (ج9/54، ح7097).\nمسلم: (ج4/1868، ح2403).\nالرواية الثانية:\nالزيادة الأولى: \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\" أخرجها البخاري في صحيحه: (ج9/89، ح7262).\nوأما الزيادة الثانية: \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\"، فقد أخرجها البخاري أيضا: (ج8/48، ح6216)",
+   "tr": "A primeira narração:\nBukhari e Musslim (muttafaq alaih):\nBukhari: (v. 5/8, n.º 3674), a redação é a dele; (v. 5/13, n.º 3695); (v. 9/54, n.º 7097).\nMusslim: (v. 4/1868, n.º 2403).\nA segunda narração:\nO primeiro acréscimo, \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\", foi narrado por Bukhari no seu Sahih: (v. 9/89, n.º 7262).\nO segundo acréscimo, \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\", foi também narrado por Bukhari: (v. 8/48, n.º 6216)",
+   "glossaryTerms": ["agreed","book.hisSahih","c.bukhari","c.muslim","mod.also","mod.wordingHis","ord.1","ord.2","ordm.1","ordm.2","ref.no","ref.vol","tpl.narrated","tpl.saidGrade"],
+   "backTranslation": "The first narration:\nAgreed upon (by al-Bukhari and Muslim):\nal-Bukhari: (vol. 5/8, no. 3674), the wording is his; (vol. 5/13, no. 3695); (vol. 9/54, no. 7097).\nMuslim: (vol. 4/1868, no. 2403).\nThe second narration:\nThe first addition, \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\", was narrated by al-Bukhari in his Sahih: (vol. 9/89, no. 7262).\nThe second addition, \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\", was also narrated by al-Bukhari: (vol. 8/48, no. 6216)",
+   "keptArabic": ["\"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\"","\"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1388,6 +1446,20 @@
    "backTranslation": "The first narration: Agreed upon (by al-Bukhari and Muslim)\nThe second narration: Agreed upon (by al-Bukhari and Muslim)\nThe third narration: Narrated by Muslim",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:76def64605ea",
+   "field": "takhrij",
+   "ar": "الرواية الأولى: متفق عليها.\nالرواية الثانية: \"لا يجهرون\" رواها أحمد والنسائي وابن خزيمة",
+   "tr": "A primeira narração: Bukhari e Musslim (muttafaq alaih).\nA segunda narração, \"لا يجهرون\": narrada por Ahmad, An-Nassai e Ibn Khuzaymah",
+   "glossaryTerms": ["agreed","c.ahmad","c.ibnkhuzaymah","c.nasai","ord.1","ord.2","ordm.1","ordm.2","tpl.narrated"],
+   "backTranslation": "The first narration: Agreed upon (by al-Bukhari and Muslim).\nThe second narration, \"لا يجهرون\": narrated by Ahmad, al-Nasa'i and Ibn Khuzaymah",
+   "keptArabic": ["\"لا يجهرون\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -1476,6 +1548,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:b8e933a320b2",
+   "field": "takhrij",
+   "ar": "حديث أبي هريرة الأول رواه الترمذي.\nوالحديثان الآخران هما حديث واحد، رواه مسلم، وكرر لفظة: \"أنظروا هذين حتى يصطلحا\" ثلاثاً",
+   "tr": "O primeiro hadith de Abu Hurayrah: narrado por Tirmizi.\nOs outros dois hadiths são um só hadith, narrado por Musslim, no qual as palavras \"أنظروا هذين حتى يصطلحا\" são ditas três vezes",
+   "glossaryTerms": ["c.muslim","c.tirmidhi","name.abuhurayrah","ord.1","ordm.1","tpl.narrated"],
+   "backTranslation": "The first hadith of Abu Hurayrah: narrated by al-Tirmidhi.\nThe other two hadiths are one hadith, narrated by Muslim, in which the words \"أنظروا هذين حتى يصطلحا\" are said three times",
+   "keptArabic": ["\"أنظروا هذين حتى يصطلحا\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:1486dbeadf4a",
    "field": "takhrij",
    "ar": "حديث أبي هريرة رضي الله عنه: رواه البخاري\nحديث ابن عباس رضي الله عنهما:متفق عليه",
@@ -1556,6 +1642,20 @@
    "backTranslation": "The hadith of Anas: Narrated by Muslim\nThe hadith of Jabir: Narrated by Muslim",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:17eb1d8221dd",
+   "field": "takhrij",
+   "ar": "حديث أنس: رواه البخاري ولفظه في البخاري: \"هذا الأمل\"، بدل: \"هذا الإنسان\".\nحديث ابن مسعود: رواه البخاري",
+   "tr": "O hadith de Anas: narrado por Bukhari; na redação de Bukhari está \"هذا الأمل\" em vez de \"هذا الإنسان\".\nO hadith de Ibn Mas'ud: narrado por Bukhari",
+   "glossaryTerms": ["c.bukhari","name.anas","name.ibnmasud","tpl.narrated","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "The hadith of Anas: narrated by al-Bukhari; in the wording of al-Bukhari it is \"هذا الأمل\" instead of \"هذا الإنسان\".\nThe hadith of Ibn Mas'ud: narrated by al-Bukhari",
+   "keptArabic": ["\"هذا الأمل\"","\"هذا الإنسان\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2052,6 +2152,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:90ede702ca6b",
+   "field": "takhrij",
+   "ar": "رواه أحمد\nتنبيه:\nروى البخاري تعليقًا جملة من هذا الحديث، فقال: ويذكر عن جابر، عن عبد الله بن أنيس قال: سمعت النبي -صلى الله عليه وسلم- يقول: «يحشر الله العباد، فيناديهم بصوت يسمعه من بعد كما يسمعه من قرب: أنا الملك، أنا الديان»",
+   "tr": "Narrado por Ahmad.\nNota:\nBukhari narrou uma parte deste hadith sem cadeia de transmissão (mu'allaq), dizendo: “Menciona-se, de Jabir, de Abdullah ibn Unays, que disse: Ouvi o Profeta (que a paz e bênçãos de ALLAH estejam sobre ele) dizer: «يحشر الله العباد، فيناديهم بصوت يسمعه من بعد كما يسمعه من قرب: أنا الملك، أنا الديان»”",
+   "glossaryTerms": ["c.ahmad","c.bukhari","mod.muallaq","name.jabir","tpl.narrated","tpl.saidGrade"],
+   "backTranslation": "Narrated by Ahmad.\nNote:\nal-Bukhari narrated a part of this hadith without its chain (mu'allaq), saying: “It is mentioned from Jabir, from Abdullah ibn Unays, who said: I heard the Prophet (peace and blessings be upon him) say: «يحشر الله العباد، فيناديهم بصوت يسمعه من بعد كما يسمعه من قرب: أنا الملك، أنا الديان»”",
+   "keptArabic": ["«يحشر الله العباد، فيناديهم بصوت يسمعه من بعد كما يسمعه من قرب: أنا الملك، أنا الديان»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:c05acfbbdb3d",
    "field": "takhrij",
    "ar": "رواه أحمد وأبو نعيم",
@@ -2160,6 +2274,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:5bab325764ea",
+   "field": "takhrij",
+   "ar": "رواه ابن حبان والحاكم، أما النسائي فرواه في الكبرى لكن من حديث أبي هريرة",
+   "tr": "Narrado por Ibn Hibban e al-Hakim; An-Nassai narrou-o em al-Sunan al-Kubra, mas como hadith de Abu Hurayrah",
+   "glossaryTerms": ["book.kubra","c.hakim","c.ibnhibban","c.nasai","name.abuhurayrah","tpl.narrated"],
+   "backTranslation": "Narrated by Ibn Hibban and al-Hakim; al-Nasa'i narrated it in al-Sunan al-Kubra, but as the hadith of Abu Hurayrah",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:878ad36f80d7",
    "field": "takhrij",
    "ar": "رواه ابن حبان، وأصله في صحيح مسلم",
@@ -2192,6 +2320,20 @@
    "backTranslation": "Narrated by Ibn Sa'd; its origin is in al-Tirmidhi",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:6c9cb53278ca",
+   "field": "takhrij",
+   "ar": "رواه ابن ماجه والإمام أحمد، وذكره البخاري في صحيحه تعليقًا مجزومًا به",
+   "tr": "Narrado por Ibn Májah e pelo Imam Ahmad; Bukhari mencionou-o no seu Sahih sem cadeia de transmissão (mu'allaq), de forma categórica",
+   "glossaryTerms": ["book.hisSahih","c.ahmad","c.bukhari","c.ibnmajah","mod.muallaq","tpl.narrated"],
+   "backTranslation": "Narrated by Ibn Majah and Imam Ahmad; al-Bukhari mentioned it in his Sahih without its chain (mu'allaq), stating it definitively",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2240,6 +2382,20 @@
    "backTranslation": "Narrated by al-Bukhari (with similar wording)",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:fc9f270e7e27",
+   "field": "takhrij",
+   "ar": "رواه البخاري بنحوه، للفائدة: قد يكون النووي أخذه من كتاب الحميدي، انظر: الجمع بين الصحيح (1/556 رقم925)",
+   "tr": "Narrado por Bukhari com redação semelhante. Para benefício: al-Nawawi talvez o tenha tirado do livro de al-Humaydi; ver al-Jam' bayn al-Sahihayn (1/556, n.º 925)",
+   "glossaryTerms": ["c.bukhari","grader.nawawi","mod.similar","ref.no","tpl.narrated"],
+   "backTranslation": "Narrated by al-Bukhari with similar wording. For benefit: al-Nawawi may have taken it from al-Humaydi's book; see al-Jam' bayn al-Sahihayn (1/556, no. 925)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2300,6 +2456,20 @@
    "backTranslation": "Narrated by al-Bukhari (without its chain (mu'allaq), in a definite form); al-Nasa'i, Ibn Majah and Ahmad narrated it with a connected chain",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:2b7e15ad3661",
+   "field": "takhrij",
+   "ar": "رواه البخاري معلقًا ومسلم.\nللفائدة:\nالتعليق: أن يذكر المصنف الخبر بلا إسناد",
+   "tr": "Narrado por Bukhari sem cadeia de transmissão (mu'allaq), e por Musslim.\nPara benefício:\nUm relato mu'allaq é aquele que o autor menciona sem a sua cadeia de transmissão",
+   "glossaryTerms": ["c.bukhari","c.muslim","mod.muallaq","tpl.narrated"],
+   "backTranslation": "Narrated by al-Bukhari without its chain (mu'allaq), and by Muslim.\nFor benefit:\nA mu'allaq report is one the author mentions without its chain of narrators",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2496,6 +2666,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:73b6066a8c32",
+   "field": "takhrij",
+   "ar": "رواه الترمذي وابن ماجه.\nملحوظة: ذكر النووي الحديث بتغيير يسير في لفظه عما في كتب التخريج المسندة، كما أن للحديث عدة ألفاظ",
+   "tr": "Narrado por Tirmizi e Ibn Májah.\nNota: al-Nawawi citou o hadith com uma ligeira alteração na redação em relação aos livros que o narram com as suas cadeias; o hadith tem também várias redações",
+   "glossaryTerms": ["c.ibnmajah","c.tirmidhi","grader.nawawi","tpl.narrated","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by al-Tirmidhi and Ibn Majah.\nNote: al-Nawawi gave the hadith with a slight change in its wording from what is in the books that narrate it with their chains; the hadith also has several wordings",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:c677a8631486",
    "field": "takhrij",
    "ar": "رواه الترمذي والدارمي",
@@ -2552,6 +2736,20 @@
    "backTranslation": "Narrated by al-Hakim, al-Bayhaqi and al-Tabarani",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:3080ac9f476f",
+   "field": "takhrij",
+   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
+   "tr": "Narrado por al-Daraqutni; al-Bayhaqi e Abd al-Razzaq trazem-no segundo o sentido",
+   "glossaryTerms": ["c.abdurrazzaq","c.bayhaqi","c.daraqutni","mod.meaning","tpl.narrated"],
+   "backTranslation": "Narrated by al-Daraqutni; al-Bayhaqi and Abd al-Razzaq have it with its meaning",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2664,6 +2862,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:dfa05b21f48a",
+   "field": "takhrij",
+   "ar": "رواه عبد الرزاق، وأصل الحديث في صحيح مسلم، ولفظه: «إن الله كتب الإحسان على كل شيء...» الحديث",
+   "tr": "Narrado por Abd al-Razzaq; a origem do hadith está no Sahih de Musslim, com a redação «إن الله كتب الإحسان على كل شيء...», o hadith completo",
+   "glossaryTerms": ["basis.sahihMuslim","c.abdurrazzaq","tpl.basisIn","tpl.narrated","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Abd al-Razzaq; the origin of the hadith is in Sahih Muslim, in the wording «إن الله كتب الإحسان على كل شيء...», the whole hadith",
+   "keptArabic": ["«إن الله كتب الإحسان على كل شيء...»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:6afa26ad0d2e",
    "field": "takhrij",
    "ar": "رواه عبد الله بن أحمد",
@@ -2712,6 +2924,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:53fc4046a069",
+   "field": "takhrij",
+   "ar": "رواه مسلم بدون زيادة \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\" فرواها النسائي",
+   "tr": "Narrado por Musslim sem o acréscimo \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\"; esse acréscimo foi narrado por An-Nassai",
+   "glossaryTerms": ["c.muslim","c.nasai","tpl.additionGrade","tpl.narrated","tpl.saidGrade"],
+   "backTranslation": "Narrated by Muslim without the addition \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\"; that addition was narrated by al-Nasa'i",
+   "keptArabic": ["\"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:063773a3fb11",
    "field": "takhrij",
    "ar": "رواه مسلم بروايتيه، ورواه البخاري بمعناه من حديث أنس-رضي الله عنه",
@@ -2720,6 +2946,34 @@
    "backTranslation": "Narrated by Muslim (with both its narrations); Narrated by al-Bukhari (with its meaning), from the hadith of Anas (may Allah be pleased with him)",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:ea684ad633ba",
+   "field": "takhrij",
+   "ar": "رواه مسلم بزيادة: بكرسي حسبت قوائمه حديداً",
+   "tr": "Narrado por Musslim com o acréscimo: «بكرسي حسبت قوائمه حديداً»",
+   "glossaryTerms": ["c.muslim","tpl.additionGrade","tpl.narrated"],
+   "backTranslation": "Narrated by Muslim with the addition: «بكرسي حسبت قوائمه حديداً»",
+   "keptArabic": ["بكرسي حسبت قوائمه حديداً"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:70c8189f41c8",
+   "field": "takhrij",
+   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
+   "tr": "Narrado por Musslim com a redação «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; a redação aqui apresentada é a de Ahmad",
+   "glossaryTerms": ["c.ahmad","c.muslim","tpl.narrated","tpl.thisWordingOf","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim in the wording «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; the wording given here is that of Ahmad",
+   "keptArabic": ["«من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2796,6 +3050,34 @@
    "uses": 1
   },
   {
+   "id": "takhrij:e14785ee8977",
+   "field": "takhrij",
+   "ar": "رواه مسلم، ورواه البخاري عن عائشة -رضي الله عنها- في ضمنه حديث عن عبادة بن الصامت-رضي الله عنه-.\nرواه عن أبي موسى -رضي الله عنه- مختصرا",
+   "tr": "Narrado por Musslim; Bukhari narrou-o a partir de Aishah (que ALLAH esteja satisfeito com ela), e dentro dele há um hadith de Ubadah ibn al-Samit (que ALLAH esteja satisfeito com ele).\nEle narrou-o a partir de Abu Musa (que ALLAH esteja satisfeito com ele) de forma resumida",
+   "glossaryTerms": ["c.bukhari","c.muslim","mod.abridged","name.abumusa","name.aishah","ra.f","ra.m","tpl.narrated"],
+   "backTranslation": "Narrated by Muslim; al-Bukhari narrated it from Aishah (may Allah be pleased with her), and within it is a hadith from Ubadah ibn al-Samit (may Allah be pleased with him).\nHe narrated it from Abu Musa (may Allah be pleased with him) abridged",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:b15d4cff4240",
+   "field": "takhrij",
+   "ar": "رواه مسلم، ولفظة: \"في الدنيا\" لا توجد في مسلم، ولعل النووي أخذها من ابن الأثير، انظر: جامع الأصول (8/472 رقم6242)",
+   "tr": "Narrado por Musslim; as palavras \"في الدنيا\" não constam em Musslim, e al-Nawawi talvez as tenha tirado de Ibn al-Athir; ver Jami' al-Usul (8/472, n.º 6242)",
+   "glossaryTerms": ["c.muslim","grader.nawawi","ref.no","tpl.narrated"],
+   "backTranslation": "Narrated by Muslim; the words \"في الدنيا\" are not in Muslim, and al-Nawawi may have taken them from Ibn al-Athir; see Jami' al-Usul (8/472, no. 6242)",
+   "keptArabic": ["\"في الدنيا\""],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:aa1d2fdee9e2",
    "field": "takhrij",
    "ar": "رواه مسلم.\nحديث عائشة رواه مسلم",
@@ -2804,6 +3086,20 @@
    "backTranslation": "Narrated by Muslim\nThe hadith of Aishah: Narrated by Muslim",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:78224c1c78f8",
+   "field": "takhrij",
+   "ar": "رواه مسلم.\nملحوظة: لفظ مسلم: «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»، والمصنف ذكره بالمعنى",
+   "tr": "Narrado por Musslim.\nNota: a redação de Musslim é «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»; o autor citou-o segundo o sentido",
+   "glossaryTerms": ["c.muslim","tpl.narrated","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Narrated by Muslim.\nNote: the wording of Muslim is «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»; the author gave it by its meaning",
+   "keptArabic": ["«المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -2940,6 +3236,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:b65478d3368e",
+   "field": "takhrij",
+   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
+   "tr": "Bukhari e Musslim (muttafaq alaih); mas em Bukhari é o hadith de Abu Hurayrah, e em Musslim o hadith de Aishah",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","name.abuhurayrah","name.aishah"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); but in al-Bukhari it is the hadith of Abu Hurayrah, and in Muslim the hadith of Aishah",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:9bb32b8e327b",
    "field": "takhrij",
    "ar": "متفق عليه، والحديث الثاني رواه مسلم.",
@@ -2988,6 +3298,20 @@
    "uses": 1
   },
   {
+   "id": "takhrij:1df8d3c8380e",
+   "field": "takhrij",
+   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
+   "tr": "Bukhari e Musslim (muttafaq alaih); Musslim também o narrou como palavras do Profeta (que a paz e bênçãos de ALLAH estejam sobre ele)",
+   "glossaryTerms": ["agreed","c.muslim","mod.also","tpl.narrated"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim); Muslim also narrated it as the words of the Prophet (peace and blessings be upon him)",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:5dd2772244ea",
    "field": "takhrij",
    "ar": "متفق عليه، وهذا لفظ البخاري",
@@ -3012,6 +3336,34 @@
    "uses": 1
   },
   {
+   "id": "takhrij:9cc0dd48b718",
+   "field": "takhrij",
+   "ar": "متفق عليه: رواه البخاري بلفظه تاما، وأما مسلم فأخرج «عليكم بالسكينة»",
+   "tr": "Bukhari e Musslim (muttafaq alaih): Bukhari narrou-o por inteiro com esta redação, e Musslim narrou «عليكم بالسكينة»",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","tpl.narrated","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim): al-Bukhari narrated it in full in this wording, and Muslim narrated «عليكم بالسكينة»",
+   "keptArabic": ["«عليكم بالسكينة»"],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:74a6c8b63842",
+   "field": "takhrij",
+   "ar": "متفق عليه.\nالرواية الأولى لفظ البخاري مع زيادة في أوله.\nالرواية الثانية لفظ مسلم",
+   "tr": "Bukhari e Musslim (muttafaq alaih).\nA primeira narração é a redação de Bukhari, com um acréscimo no seu início.\nA segunda narração é a redação de Musslim",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","ord.1","ord.2","ordm.1","ordm.2","part.first","tpl.additionGrade","tpl.wordingNOf","tpl.wordingOf"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim).\nThe first narration is the wording of al-Bukhari, with an addition at its beginning.\nThe second narration is the wording of Muslim",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
+  },
+  {
    "id": "takhrij:556f5e9d665f",
    "field": "takhrij",
    "ar": "متفق عليه.\nالرواية الثانية: رواها البخاري",
@@ -3020,6 +3372,20 @@
    "backTranslation": "Agreed upon (by al-Bukhari and Muslim)\nThe second narration: Narrated by al-Bukhari",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
+   "mark": "machine",
+   "uses": 1
+  },
+  {
+   "id": "takhrij:587a958c253c",
+   "field": "takhrij",
+   "ar": "متفق عليه.\nتنبيه:\nأخرجه البخاري ومسلم في حديثسن متفرقين في موضعين",
+   "tr": "Bukhari e Musslim (muttafaq alaih).\nNota:\nBukhari e Musslim narraram-no como dois hadiths separados, em dois lugares",
+   "glossaryTerms": ["agreed","c.bukhari","c.muslim","tpl.narrated"],
+   "backTranslation": "Agreed upon (by al-Bukhari and Muslim).\nNote:\nal-Bukhari and Muslim narrated it as two separate hadiths, in two places",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
    "mark": "machine",
    "uses": 1
   },
@@ -3046,197 +3412,21 @@
    "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
-  }
- ],
- "untranslated": [
-  {
-   "id": "takhrij:3404a214b486",
-   "field": "takhrij",
-   "ar": "رواه الترمذي وأحمد والدارمي، وليس عندهم لفظة: \"هلال رشد وخير\"، وجاءت عند ابن ابي شيبة بسند مرسل",
-   "uses": 2,
-   "why": "unknown words: «وليس عندهم لفظة: ⟦Q0⟧ ، وجاءت عند ابن اب»"
-  },
-  {
-   "id": "grade:30696beb5f48",
-   "field": "grade",
-   "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:27e395324db6",
-   "field": "takhrij",
-   "ar": "الحديث الأول: متفق عليه، ولفظه لمسلم؛ وروى البخاري أوله، وروى آخره عن عائشة -رضي الله عنها-.\nالحديث الثاني: متفق عليه",
-   "uses": 1,
-   "why": "cannot read: «V2:narratedPart PART:last FROM:from N:aishah RA:f SEP:.»"
-  },
-  {
-   "id": "takhrij:a3ba8f331f4e",
-   "field": "takhrij",
-   "ar": "الرواية الأولى:\nمتفق عليها:\nالبخاري: (ج5/8، ح3674) واللفظ له (ج5/13، ح3695) (ج9/54، ح7097).\nمسلم: (ج4/1868، ح2403).\nالرواية الثانية:\nالزيادة الأولى: \"وَأَمَرَنِي رسُول الله صلَّى الله عليه وسلَّم بِحفظِ البابِ\" أخرجها البخاري في صحيحه: (ج9/89، ح7262).\nوأما الزيادة الثانية: \"أنَّ عُثمَانَ حِينَ بَشَّرَهُ حَمِدَ الله تَعَالَى، ثُمَّ قَالَ: اللهُ الْمُسْتَعَانُ\"، فقد أخرجها البخاري أيضا: (ج8/48، ح6216)",
-   "uses": 1,
-   "why": "cannot read: «C:bukhari SEP:: REF:0 M:wordingHis REF:1 REF:2 SEP:.»"
-  },
-  {
-   "id": "takhrij:76def64605ea",
-   "field": "takhrij",
-   "ar": "الرواية الأولى: متفق عليها.\nالرواية الثانية: \"لا يجهرون\" رواها أحمد والنسائي وابن خزيمة",
-   "uses": 1,
-   "why": "cannot read: «Q:0 V:narrated C:ahmad AND C:nasai AND C:ibnkhuzaymah»"
-  },
-  {
-   "id": "takhrij:b8e933a320b2",
-   "field": "takhrij",
-   "ar": "حديث أبي هريرة الأول رواه الترمذي.\nوالحديثان الآخران هما حديث واحد، رواه مسلم، وكرر لفظة: \"أنظروا هذين حتى يصطلحا\" ثلاثاً",
-   "uses": 1,
-   "why": "unknown words: «والحديثان الآخران هما حديث واحد، رواه مس»"
-  },
-  {
-   "id": "takhrij:17eb1d8221dd",
-   "field": "takhrij",
-   "ar": "حديث أنس: رواه البخاري ولفظه في البخاري: \"هذا الأمل\"، بدل: \"هذا الإنسان\".\nحديث ابن مسعود: رواه البخاري",
-   "uses": 1,
-   "why": "unknown words: «في البخاري: ⟦Q0⟧ ، بدل: ⟦Q1⟧ .»"
-  },
-  {
-   "id": "takhrij:90ede702ca6b",
-   "field": "takhrij",
-   "ar": "رواه أحمد\nتنبيه:\nروى البخاري تعليقًا جملة من هذا الحديث، فقال: ويذكر عن جابر، عن عبد الله بن أنيس قال: سمعت النبي -صلى الله عليه وسلم- يقول: «يحشر الله العباد، فيناديهم بصوت يسمعه من بعد كما يسمعه من قرب: أنا الملك، أنا الديان»",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:5bab325764ea",
-   "field": "takhrij",
-   "ar": "رواه ابن حبان والحاكم، أما النسائي فرواه في الكبرى لكن من حديث أبي هريرة",
-   "uses": 1,
-   "why": "unknown words: «أما النسائي فرواه في الكبرى لكن من حديث»"
-  },
-  {
-   "id": "takhrij:6c9cb53278ca",
-   "field": "takhrij",
-   "ar": "رواه ابن ماجه والإمام أحمد، وذكره البخاري في صحيحه تعليقًا مجزومًا به",
-   "uses": 1,
-   "why": "unknown words: «وذكره البخاري في صحيحه تعليقا مجزوما به»"
-  },
-  {
-   "id": "takhrij:fc9f270e7e27",
-   "field": "takhrij",
-   "ar": "رواه البخاري بنحوه، للفائدة: قد يكون النووي أخذه من كتاب الحميدي، انظر: الجمع بين الصحيح (1/556 رقم925)",
-   "uses": 1,
-   "why": "unknown words: «قد يكون النووي أخذه من كتاب الحميدي، انظ»"
-  },
-  {
-   "id": "takhrij:2b7e15ad3661",
-   "field": "takhrij",
-   "ar": "رواه البخاري معلقًا ومسلم.\nللفائدة:\nالتعليق: أن يذكر المصنف الخبر بلا إسناد",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
-  },
-  {
-   "id": "takhrij:73b6066a8c32",
-   "field": "takhrij",
-   "ar": "رواه الترمذي وابن ماجه.\nملحوظة: ذكر النووي الحديث بتغيير يسير في لفظه عما في كتب التخريج المسندة، كما أن للحديث عدة ألفاظ",
-   "uses": 1,
-   "why": "unknown words: «ذكر النووي الحديث بتغيير يسير في لفظه عم»"
-  },
-  {
-   "id": "takhrij:3080ac9f476f",
-   "field": "takhrij",
-   "ar": "رواه الدارقطني، وهو عند البيهقي وعبد الرزاق بمعناه",
-   "uses": 1,
-   "why": "unknown words: «وهو عند البيهقي وعبد الرزاق بمعناه»"
-  },
-  {
-   "id": "takhrij:dfa05b21f48a",
-   "field": "takhrij",
-   "ar": "رواه عبد الرزاق، وأصل الحديث في صحيح مسلم، ولفظه: «إن الله كتب الإحسان على كل شيء...» الحديث",
-   "uses": 1,
-   "why": "cannot read: «WOF:wordingOf SEP:: Q:0 LH:hadith»"
-  },
-  {
-   "id": "takhrij:53fc4046a069",
-   "field": "takhrij",
-   "ar": "رواه مسلم بدون زيادة \"قلت لرسول الله - صلى الله عليه وسلم: يا رسول الله، غفر الله لك، قال: «ولك»\" فرواها النسائي",
-   "uses": 1,
-   "why": "unknown words: «بدون زيادة ⟦Q0⟧ فرواها النسائي»"
-  },
-  {
-   "id": "takhrij:ea684ad633ba",
-   "field": "takhrij",
-   "ar": "رواه مسلم بزيادة: بكرسي حسبت قوائمه حديداً",
-   "uses": 1,
-   "why": "unknown words: «بزيادة: بكرسي حسبت قوائمه حديدا»"
-  },
-  {
-   "id": "takhrij:70c8189f41c8",
-   "field": "takhrij",
-   "ar": "رواه مسلم بلفظ: «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»، وهذا لفظ أحمد",
-   "uses": 1,
-   "why": "unknown words: «بلفظ: ⟦Q0⟧ ، وهذا لفظ أحمد»"
-  },
-  {
-   "id": "takhrij:e14785ee8977",
-   "field": "takhrij",
-   "ar": "رواه مسلم، ورواه البخاري عن عائشة -رضي الله عنها- في ضمنه حديث عن عبادة بن الصامت-رضي الله عنه-.\nرواه عن أبي موسى -رضي الله عنه- مختصرا",
-   "uses": 1,
-   "why": "unknown words: «في ضمنه حديث عن عبادة بن الصامت رضي الله»"
-  },
-  {
-   "id": "takhrij:b15d4cff4240",
-   "field": "takhrij",
-   "ar": "رواه مسلم، ولفظة: \"في الدنيا\" لا توجد في مسلم، ولعل النووي أخذها من ابن الأثير، انظر: جامع الأصول (8/472 رقم6242)",
-   "uses": 1,
-   "why": "unknown words: «ولفظة: ⟦Q0⟧ لا توجد في مسلم، ولعل النووي»"
-  },
-  {
-   "id": "takhrij:78224c1c78f8",
-   "field": "takhrij",
-   "ar": "رواه مسلم.\nملحوظة: لفظ مسلم: «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»، والمصنف ذكره بالمعنى",
-   "uses": 1,
-   "why": "unknown words: «والمصنف ذكره بالمعنى»"
-  },
-  {
-   "id": "takhrij:b65478d3368e",
-   "field": "takhrij",
-   "ar": "متفق عليه، لكنه عند البخاري من حديث أبي هريرة وعند مسلم من حديث عائشة",
-   "uses": 1,
-   "why": "unknown words: «لكنه عند البخاري من حديث أبي هريرة وعند»"
-  },
-  {
-   "id": "takhrij:1df8d3c8380e",
-   "field": "takhrij",
-   "ar": "متفق عليه، ورواه مسلم مرفوعًا أيضًا إلى النبي -صلى الله عليه وسلم",
-   "uses": 1,
-   "why": "unknown words: «مرفوعا أيضا إلى النبي - صلى الله عليه وس»"
-  },
-  {
-   "id": "takhrij:9cc0dd48b718",
-   "field": "takhrij",
-   "ar": "متفق عليه: رواه البخاري بلفظه تاما، وأما مسلم فأخرج «عليكم بالسكينة»",
-   "uses": 1,
-   "why": "unknown words: «بلفظه تاما، وأما مسلم فأخرج ⟦Q0⟧»"
-  },
-  {
-   "id": "takhrij:74a6c8b63842",
-   "field": "takhrij",
-   "ar": "متفق عليه.\nالرواية الأولى لفظ البخاري مع زيادة في أوله.\nالرواية الثانية لفظ مسلم",
-   "uses": 1,
-   "why": "unknown words: «مع زيادة في أوله.»"
-  },
-  {
-   "id": "takhrij:587a958c253c",
-   "field": "takhrij",
-   "ar": "متفق عليه.\nتنبيه:\nأخرجه البخاري ومسلم في حديثسن متفرقين في موضعين",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP::»"
   },
   {
    "id": "takhrij:3634fed4ca45",
    "field": "takhrij",
    "ar": "ملاحظة: رواية النسائي وأحمد عن ربيعة بن عامر",
-   "uses": 1,
-   "why": "cannot read: «NOTE:note SEP:: LOF:narrOf C:nasai AND C:ahmad FROM:from N:rabiah»"
+   "tr": "Nota: a narração de An-Nassai e Ahmad é de Rabi'ah ibn Amir",
+   "glossaryTerms": ["c.ahmad","c.nasai","name.rabiah"],
+   "backTranslation": "Note: the narration of al-Nasa'i and Ahmad is from Rabi'ah ibn Amir",
+   "keptArabic": [],
+   "how": "free-note",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "uses": 1
   }
- ]
+ ],
+ "untranslated": []
 }
