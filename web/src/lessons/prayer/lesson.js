@@ -154,7 +154,7 @@ const T = {
     replay: 'أعد الحركة', noface: 'بلا ملامح وجه', why: 'لماذا',
     prev: 'السابق', next: 'التالي', count: (i) => `الخطوة ${ar(i + 1)} من ${ar(N)}`,
     howH: 'الدليل', sayH: 'ماذا تقول', readH: 'ماذا تقرأ', doH: 'ماذا تفعل', rulingH: 'حكمه',
-    translitH: 'النطق', qfSrc: 'Transliteration · Quran Foundation',
+    translitH: 'النطق', qfSrc: 'النطق اللاتيني · Quran Foundation',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
     hadithSrc: (h) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${h.ar.version} · رقم ${ar(h.id)}`,
@@ -658,7 +658,7 @@ function quranBlock(say, withAudio) {
   const box = h('div', { class: 'say-box' }, say.example ? h('p', { class: 'example', text: t.example }) : null, list,
     state.lang === 'en' && RV ? RV.ayahCredit(ayat) : null,
     state.lang === 'en' && ayat.some((A) => RL.ayah(A.id).s === 'none') ? h('p', { class: 'src' }, h('span', { text: 'Meaning: Sahih International, quran.ksu.edu.sa' })) : null,
-    ayat.some((A) => A.translit) ? h('p', { class: 'src' }, h('a', { href: DATA.qf.source.url, target: '_blank', rel: 'noopener', lang: 'en', dir: 'ltr', text: t.qfSrc })) : null)
+    ayat.some((A) => A.translit) ? h('p', { class: 'src' }, h('a', { href: DATA.qf.source.url, target: '_blank', rel: 'noopener', lang: state.lang === 'ar' ? null : 'en', dir: state.lang === 'ar' ? 'rtl' : 'ltr', text: t.qfSrc })) : null)
   showTafsir()
   return [box, withAudio ? listenBlock() : null, h('p', { class: 'src', text: t.tapAyah }), tafsir]
 }

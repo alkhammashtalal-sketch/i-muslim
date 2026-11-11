@@ -86,7 +86,7 @@
     "englishOnly": 0,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 27
+    "latinLeak": 0
    },
    "notifications": {
     "englishOnly": 0,
@@ -282,7 +282,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 10
+    "latinLeak": 1
    },
    "notifications": {
     "englishOnly": 0,
@@ -870,7 +870,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 28
+    "latinLeak": 4
    },
    "notifications": {
     "englishOnly": 0,
@@ -968,7 +968,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 113
+    "latinLeak": 89
    },
    "notifications": {
     "englishOnly": 0,
@@ -1066,7 +1066,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 13
+    "latinLeak": 1
    },
    "notifications": {
     "englishOnly": 0,
@@ -1164,7 +1164,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 17
+    "latinLeak": 5
    },
    "notifications": {
     "englishOnly": 0,
@@ -1262,7 +1262,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 15
+    "latinLeak": 1
    },
    "notifications": {
     "englishOnly": 0,
@@ -1654,7 +1654,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 14
+    "latinLeak": 2
    },
    "notifications": {
     "englishOnly": 0,
@@ -1752,7 +1752,7 @@
     "englishOnly": 3,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 100
+    "latinLeak": 88
    },
    "notifications": {
     "englishOnly": 0,
@@ -2046,7 +2046,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 99
+    "latinLeak": 87
    },
    "notifications": {
     "englishOnly": 0,
@@ -2340,7 +2340,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 101
+    "latinLeak": 88
    },
    "notifications": {
     "englishOnly": 0,
@@ -2438,7 +2438,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 15
+    "latinLeak": 2
    },
    "notifications": {
     "englishOnly": 0,
@@ -2536,7 +2536,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 13
+    "latinLeak": 1
    },
    "notifications": {
     "englishOnly": 0,
@@ -2634,7 +2634,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 15
+    "latinLeak": 3
    },
    "notifications": {
     "englishOnly": 0,
@@ -2830,7 +2830,7 @@
     "englishOnly": 5,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 100
+    "latinLeak": 88
    },
    "notifications": {
     "englishOnly": 0,

@@ -103,3 +103,33 @@ export const digitsIn = (s: string, lang: string): string => {
   if (!nf) perDigit.set(loc, (nf = new Intl.NumberFormat(loc, { useGrouping: false })))
   return s.replace(/[0-9]/g, (d) => nf.format(Number(d)))
 }
+
+// The time of day (add-on 0072-add160 §أ10): CLDR writes AM and PM in Latin letters for some languages that are not
+// written in them (Urdu, Bengali, Hindi, Tamil, Malayalam: «۵:۳۰ PM», «৫:৩০ PM», «5:30 pm»). There a time takes CLDR's
+// own day periods instead, in the language's letters and order («۵:۳۰ شام», «৫:৩০ সন্ধ্যা», «शाम 5:30»): Intl's
+// `dayPeriod` option, no hand-written names. Arabic (its own «ص» and «م»), a language written in Latin letters, a
+// 24-hour clock, and an engine without the option keep the plain hour and minute, as before. Asked of the Intl in use
+// (Android's patched one included, android/dates.ts), so a later patch is asked again.
+const LATIN_LETTER = /[A-Za-z]/
+const ownPeriods = new WeakMap<object, Map<string, boolean>>()
+/** The options of a time («hour:minute» and its day period) for a locale from numberLocale. */
+export function timeOptions(locale: string): Intl.DateTimeFormatOptions {
+  const plain: Intl.DateTimeFormatOptions = { hour: 'numeric', minute: '2-digit' }
+  let seen = ownPeriods.get(Intl.DateTimeFormat)
+  if (!seen) ownPeriods.set(Intl.DateTimeFormat, (seen = new Map()))
+  let own = seen.get(locale)
+  if (own === undefined) {
+    try {
+      const at = Date.UTC(2026, 10, 6, 17, 30)
+      const period = (o: Intl.DateTimeFormatOptions) =>
+        new Intl.DateTimeFormat(locale, { ...plain, ...o, timeZone: 'UTC' }).formatToParts(at).find((p) => p.type === 'dayPeriod')?.value ?? ''
+      const latin = period({})
+      const flexible = period({ dayPeriod: 'short' })
+      own = LATIN_LETTER.test(latin) && flexible !== '' && !LATIN_LETTER.test(flexible)
+    } catch {
+      own = false
+    }
+    seen.set(locale, own)
+  }
+  return own ? { ...plain, dayPeriod: 'short' } : plain
+}

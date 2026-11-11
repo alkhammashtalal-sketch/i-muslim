@@ -1,12 +1,15 @@
 // Made by web/scripts/android-date-names.mjs from CLDR 48.0 (ICU 78.3, Node 24.21.0): for each language
 // but Arabic and English, the month names of the Gregorian and Umm al-Qura calendars, the weekdays of each (Sunday first), AM
 // and PM, the eras, and each date the app writes as tokens: d1/d2 day (its least digits), y year, Ml/Ms/Mn month
-// long/short/number, Wl/Ws/Wn weekday, h1/h2 hour (H first: a 24-hour clock), m2 minute, a AM/PM, G era, and 'text as
-// it is.
+// long/short/number, Wl/Ws/Wn weekday, h1/h2 hour (H first: a 24-hour clock), m2 minute, a AM/PM, B CLDR's own day
+// period (flex by the hour, flexAt on the hour where it differs), G era, and 'text as it is.
 export type DateData = {
   months: Record<string, { long: string[]; short: string[] }>
   weekday: Record<string, { long: string[]; short: string[]; narrow: string[] }>
   period: [string, string]
+  /** CLDR's own day periods by the hour (0–23, at half past), and on the hour where they differ (token B) */
+  flex?: string[]
+  flexAt?: Record<string, string>
   era: Record<string, string>
   tpl: Record<string, string[]>
   /** a weekday's names within a date, where CLDR writes them otherwise than alone (Malayalam) */
@@ -213,6 +216,13 @@ export const DATE_DATA: Record<string, DateData> = {
     "'، ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "B"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -290,8 +300,41 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "B"
    ]
-  }
+  },
+  "flex": [
+   "رات",
+   "رات",
+   "رات",
+   "رات",
+   "صبح",
+   "صبح",
+   "صبح",
+   "صبح",
+   "صبح",
+   "صبح",
+   "صبح",
+   "صبح",
+   "دوپہر",
+   "دوپہر",
+   "دوپہر",
+   "دوپہر",
+   "سہ پہر",
+   "سہ پہر",
+   "شام",
+   "شام",
+   "رات",
+   "رات",
+   "رات",
+   "رات"
+  ]
  },
  "id": {
   "months": {
@@ -492,6 +535,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "' ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "'.",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -568,6 +617,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "'.",
+    "m2"
    ]
   }
  },
@@ -771,6 +826,13 @@ export const DATE_DATA: Record<string, DateData> = {
     "' ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "B"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -848,8 +910,41 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "B"
    ]
-  }
+  },
+  "flex": [
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "pagi",
+   "tengah hari",
+   "tengah hari",
+   "petang",
+   "petang",
+   "petang",
+   "petang",
+   "petang",
+   "malam",
+   "malam",
+   "malam",
+   "malam",
+   "malam"
+  ]
  },
  "tr": {
   "months": {
@@ -1050,6 +1145,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "' ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -1126,6 +1227,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "Ml",
     "' ",
     "y"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
    ]
   }
  },
@@ -1328,6 +1435,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "' ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -1404,6 +1517,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
    ]
   }
  },
@@ -1606,6 +1725,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "' de ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -1682,6 +1807,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
    ]
   }
  },
@@ -1885,6 +2016,13 @@ export const DATE_DATA: Record<string, DateData> = {
     "', ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "B"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -1962,8 +2100,41 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "h1",
+    "':",
+    "m2",
+    "' ",
+    "B"
    ]
-  }
+  },
+  "flex": [
+   "রাত্রি",
+   "রাত্রি",
+   "রাত্রি",
+   "রাত্রি",
+   "ভোর",
+   "ভোর",
+   "সকাল",
+   "সকাল",
+   "সকাল",
+   "সকাল",
+   "সকাল",
+   "সকাল",
+   "দুপুর",
+   "দুপুর",
+   "দুপুর",
+   "দুপুর",
+   "বিকাল",
+   "বিকাল",
+   "সন্ধ্যা",
+   "সন্ধ্যা",
+   "রাত্রি",
+   "রাত্রি",
+   "রাত্রি",
+   "রাত্রি"
+  ]
  },
  "hi": {
   "months": {
@@ -2165,6 +2336,13 @@ export const DATE_DATA: Record<string, DateData> = {
     "' ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "B",
+    "' ",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -2242,8 +2420,41 @@ export const DATE_DATA: Record<string, DateData> = {
     "Ml",
     "' ",
     "y"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "B",
+    "' ",
+    "h1",
+    "':",
+    "m2"
    ]
-  }
+  },
+  "flex": [
+   "रात",
+   "रात",
+   "रात",
+   "रात",
+   "सुबह",
+   "सुबह",
+   "सुबह",
+   "सुबह",
+   "सुबह",
+   "सुबह",
+   "सुबह",
+   "सुबह",
+   "दोपहर",
+   "दोपहर",
+   "दोपहर",
+   "दोपहर",
+   "शाम",
+   "शाम",
+   "शाम",
+   "शाम",
+   "रात",
+   "रात",
+   "रात",
+   "रात"
+  ]
  },
  "ta": {
   "months": {
@@ -2445,6 +2656,13 @@ export const DATE_DATA: Record<string, DateData> = {
     "', ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "B",
+    "' ",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -2522,7 +2740,43 @@ export const DATE_DATA: Record<string, DateData> = {
     "y",
     "' ",
     "G"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "B",
+    "' ",
+    "h1",
+    "':",
+    "m2"
    ]
+  },
+  "flex": [
+   "இரவு",
+   "இரவு",
+   "இரவு",
+   "அதிகாலை",
+   "அதிகாலை",
+   "காலை",
+   "காலை",
+   "காலை",
+   "காலை",
+   "காலை",
+   "காலை",
+   "காலை",
+   "மதியம்",
+   "மதியம்",
+   "பிற்பகல்",
+   "பிற்பகல்",
+   "மாலை",
+   "மாலை",
+   "அந்தி மாலை",
+   "அந்தி மாலை",
+   "அந்தி மாலை",
+   "இரவு",
+   "இரவு",
+   "இரவு"
+  ],
+  "flexAt": {
+   "12": "நண்பகல்"
   }
  },
  "ml": {
@@ -2725,6 +2979,13 @@ export const DATE_DATA: Record<string, DateData> = {
     "' ",
     "d1"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "B",
+    "' ",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -2802,7 +3063,43 @@ export const DATE_DATA: Record<string, DateData> = {
     "Ml",
     "' ",
     "d2"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "B",
+    "' ",
+    "h1",
+    "':",
+    "m2"
    ]
+  },
+  "flex": [
+   "രാത്രി",
+   "രാത്രി",
+   "രാത്രി",
+   "പുലർച്ചെ",
+   "പുലർച്ചെ",
+   "പുലർച്ചെ",
+   "രാവിലെ",
+   "രാവിലെ",
+   "രാവിലെ",
+   "രാവിലെ",
+   "രാവിലെ",
+   "രാവിലെ",
+   "ഉച്ചയ്ക്ക്",
+   "ഉച്ചയ്ക്ക്",
+   "ഉച്ചതിരിഞ്ഞ്",
+   "വൈകുന്നേരം",
+   "വൈകുന്നേരം",
+   "വൈകുന്നേരം",
+   "സന്ധ്യ",
+   "രാത്രി",
+   "രാത്രി",
+   "രാത്രി",
+   "രാത്രി",
+   "രാത്രി"
+  ],
+  "flexAt": {
+   "12": "ഉച്ച"
   },
   "weekdayInDate": {
    "gregory": {
@@ -3064,6 +3361,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "', ",
     "y"
    ],
+   "gregory|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
+   ],
    "islamic-umalqura|weekday:long": [
     "Wl"
    ],
@@ -3140,6 +3443,12 @@ export const DATE_DATA: Record<string, DateData> = {
     "Ml",
     "' ",
     "d2"
+   ],
+   "islamic-umalqura|hour:numeric,minute:2-digit,dayPeriod:short": [
+    "H",
+    "h1",
+    "':",
+    "m2"
    ]
   }
  }

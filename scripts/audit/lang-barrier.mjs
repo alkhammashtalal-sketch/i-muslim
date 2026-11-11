@@ -162,12 +162,22 @@ const idsOf = (v) => (Array.isArray(v) ? v.map(String) : String(v ?? '').match(/
 // Latin letters left in a text of a language not written in them. Allowed: links and domains, placeholders, the «i»
 // mark, and proper names the interface keeps in Latin by decision (the sources', the fonts', the platforms').
 const LATIN_OK = [
+  // Named exceptions (add-on 0072-add160 §أ10; relay/w1/0072-review-queue/latin-1.3/README.md; each named in
+  // worker/test/latin-leaks-0072-add160.test.ts): the names of works, datasets, products and licences as their
+  // sources write them, which have no name in the reader's script (QUL's tables «KFGQPC V4 layout» and «KFGQPC
+  // Nastaleeq 15 lines layout», its «Uthmani Tajweed» and the corpus's «Word root»; the GPL; Quran Foundation's «Content
+  // Sync»; Flickr; NASA's «Deep Star Maps 2020» and «CGI Moon Kit»; the verify page's ChatGPT and its «Astra» model; the
+  // device «iPhone XS»; the font «Amiri Quran»); Apple's own «App» in Chinese Settings («设置 → App → 日历»); and
+  // «Englsh», the language picker's example of a misspelt English name, which is typed in Latin letters.
+  /KFGQPC (?:V4|Nastaleeq 15 lines) layout|Uthmani Tajweed|Word root|GNU General Public License|Content Sync|Flickr|Deep Star Maps(?: 2020)?|CGI Moon Kit|ChatGPT|\bAstra\b|iPhone XS|Amiri Quran|Englsh|→ App →/g,
+  // code inside a template the inventory reads («${AR(n)} ركعات»): not text on the screen
+  /\$\{[^}]*\}/g,
   /https?:\/\/\S+/g,
   /\b(?:[\w-]+\.)+(?:com|net|org|sa|ws|io|dev)\b\S*/gi,
   /\{[A-Za-z]+\}|\$\{[A-Za-z]+\}|%\d*\$?[@sdf]|%@/g,
   /Sahih International|HadeethEnc|QuranEnc|Quran Foundation|Quran\.com|mp3quran|GeoNames|OpenStreetMap|Open-Meteo|Nominatim/gi,
   /IBM Plex Sans Arabic|Amiri|KFGQPC|Uthmanic|HAFS|SIL Open Font License|\bOFL\b|\bMIT\b|CC BY(?:-SA)?(?: \d\.\d)?|GODL-India/g,
-  /Quranic Universal Library|Quranic Arabic Corpus|QuranWBW|Hey Siri|Tarteel|Wikimedia Commons|Internet Archive|Dynamic Island|Live Activit(?:y|ies)|\bi ?Muslim\b/g,
+  /Quranic Universal Library|Quranic Arabic Corpus|QuranWBW|Hey Siri|Tarteel|Wikimedia Commons|Internet Archive|Dynamic Island|Live Activit(?:y|ies)|\bi ?Muslim\b|\bMuslim\b/g,
   /\b(?:iOS|iPadOS|Android|iPhone|iPad|Apple|Google|Siri|Safari|Chrome|Maps|Shortcuts|CarPlay|Bluetooth|NFC|Instagram|WhatsApp|Telegram|Hey|Play|App Store|VoiceOver|TalkBack|Wi-?Fi|GPS|PDF|QR|PNG|JPEG|MP3|AI|MB|KB|GB|DeepSeek|Workers AI|Cloudflare|Whisper|GitHub|Capacitor|React|adhan|magvar|QUL|IslamHouse|Unicode|UTF-8)\b/g,
   /(^|[^A-Za-z])i(?=[^A-Za-z]|$)/g,
 ]
@@ -191,6 +201,7 @@ export async function audit(opts = {}) {
   const entry = Object.fromEntries(REG.map((l) => [l.code, l]))
   const nonLatin = (code) => code === 'ar' || entry[code].dir === 'rtl' || ['zh', 'fa', 'ps', 'ru', 'uz', 'am', 'ta', 'ml', 'th', 'ja', 'ur', 'bn', 'hi', 'ku'].includes(code)
   const T = new Tally(LANGS)
+  const ENDONYMS = new Set(REG.map((l) => l.native))
   const NON_AR = LANGS.filter((l) => l !== 'ar')
   /** One text that Arabic shows: human in Arabic; elsewhere by `cls(lang)`. */
   const each = (kind, field, n, cls) => {
@@ -631,10 +642,11 @@ export async function audit(opts = {}) {
     for (const [, id] of uiQuotes) each('ui', 'quotes', 1, (l) => (l === 'en' || (HL.langs[id] ?? []).includes(l) ? 'human' : 'englishOnly'))
 
     // dates and times: the Hijri date as the day card writes it (web/src/v2/home/hijri-disc.ts) and a time
-    // (web/src/v2/daily/format.ts timeOf), through Node's ICU with the app's own locale (web/src/i18n/digits.ts)
+    // (web/src/v2/daily/format.ts timeOf), through Node's ICU with the app's own locale and time options (web/src/i18n/digits.ts)
     let numberLocale = null
+    let timeOptions = null
     try {
-      numberLocale = (await import(pathToFileURL(P('web/src/i18n/digits.ts')).href)).numberLocale
+      ;({ numberLocale, timeOptions } = await import(pathToFileURL(P('web/src/i18n/digits.ts')).href))
     } catch {
       T.notes.push('ui: dates not checked (web/src/i18n/digits.ts could not be loaded by Node)')
     }
@@ -642,7 +654,8 @@ export async function audit(opts = {}) {
       const at = new Date(Date.UTC(2026, 10, 11, 14, 30))
       for (const l of LANGS.filter(nonLatin)) {
         const hijri = new Intl.DateTimeFormat(numberLocale(l, { ca: 'islamic-umalqura' }), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Riyadh' }).format(at)
-        const time = new Intl.DateTimeFormat(numberLocale(l), { timeZone: 'Asia/Riyadh', hour: 'numeric', minute: '2-digit' }).format(at)
+        // the app's own options (digits.ts timeOptions: CLDR's day periods where its AM and PM are Latin letters)
+        const time = new Intl.DateTimeFormat(numberLocale(l), { timeZone: 'Asia/Riyadh', ...timeOptions(numberLocale(l)) }).format(at)
         for (const [what, t] of [
           ['hijri', hijri],
           ['time', time],
@@ -712,7 +725,9 @@ export async function audit(opts = {}) {
         continue
       }
       for (const s of readJson(out).strings) {
-        if (!s.text || s.missing || /recitation\.json#reciters/.test(s.id) || /\/dir$/.test(s.id) || CREDIT.test(s.id)) continue
+        // worker/src/explain.ts: the model's prompt (its language names and terms), never on the screen; a language's
+        // own name as a button writes it («English» in the Arabic lesson's language button), as the picker does
+        if (!s.text || s.missing || /recitation\.json#reciters/.test(s.id) || /\/dir$/.test(s.id) || CREDIT.test(s.id) || /^worker\/src\/explain\.ts#/.test(s.id) || ENDONYMS.has(s.text.trim())) continue
         const left = latinLeft(s.text)
         if (left && !(l !== 'ar' && s.text === s.en)) T.leak(l, 'ui', 'latin', 1, `${s.id}: ${left.slice(0, 4).join(' ')}`)
       }

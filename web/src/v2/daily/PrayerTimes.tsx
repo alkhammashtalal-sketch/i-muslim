@@ -22,6 +22,7 @@ import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
 import { isNative } from '../../native/platform'
+import { writtenInLatin } from '../../../../shared/langs'
 import { LockCountdown } from '../../native/LockCountdown'
 import type { SoundManifest } from '../../native/alert-sounds'
 import { alertsAvailable, alertsChanged, applyAlerts, deniedIn, iosNeedsHomeScreen, loadPushPrefs, resyncPush, type Bell, type PushPrefs } from './push'
@@ -232,17 +233,30 @@ export function PrayerTimes() {
               {al.adhanCantPlay}
             </p>
           )}
-          {/* The adhans' source (licenses/adhan-doha.md): the sentence, then the collection's name and mark on their own line. */}
+          {/* The adhans' source (licenses/adhan-doha.md): the sentence, then the collection's name and mark on their own
+              line, in a language written in Latin letters. Elsewhere (Arabic, Urdu, Bengali, Hindi …; add-on 0072-add160
+              §أ10, final-1.2 decision 22) no Latin line inside the page: the sentence in the reader's language is the
+              link to the collection's page, and its name and mark stay in «عن التطبيق». */}
           {anyAdhan && (
             <div className="dt-note dt-adhan-source" data-testid="adhan-source">
-              <p>{al.adhanFrom}</p>
-              <p dir="ltr" lang="en">
-                <a className="text-link" href={ADHAN_CREDIT.url} target="_blank" rel="noopener noreferrer">
-                  {ADHAN_CREDIT.name}
-                </a>
-                {' · '}
-                <span className="dt-nowrap">{ADHAN_CREDIT.mark}</span>
-              </p>
+              {writtenInLatin(lang) ? (
+                <>
+                  <p>{al.adhanFrom}</p>
+                  <p dir="ltr" lang="en">
+                    <a className="text-link" href={ADHAN_CREDIT.url} target="_blank" rel="noopener noreferrer">
+                      {ADHAN_CREDIT.name}
+                    </a>
+                    {' · '}
+                    <span className="dt-nowrap">{ADHAN_CREDIT.mark}</span>
+                  </p>
+                </>
+              ) : (
+                <p>
+                  <a className="text-link" href={ADHAN_CREDIT.url} target="_blank" rel="noopener noreferrer">
+                    {al.adhanFrom}
+                  </a>
+                </p>
+              )}
             </div>
           )}
           {bells && iosNeedsHomeScreen() && <p className="dt-note">{s.bellIos}</p>}

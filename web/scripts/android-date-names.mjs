@@ -40,8 +40,10 @@ export const SKELETONS = [
   { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
   { hour: 'numeric', minute: '2-digit' },
   { dateStyle: 'long' },
+  // a time with CLDR's own day periods where its AM and PM are Latin letters (digits.ts timeOptions, add-on 0072-add160 §أ10)
+  { hour: 'numeric', minute: '2-digit', dayPeriod: 'short' },
 ]
-const KEYS = ['weekday', 'era', 'year', 'month', 'day', 'hour', 'minute', 'second', 'dateStyle', 'timeStyle']
+const KEYS = ['weekday', 'era', 'year', 'month', 'day', 'hour', 'minute', 'second', 'dateStyle', 'timeStyle', 'dayPeriod']
 const skeleton = (o) => KEYS.filter((k) => o[k] !== undefined).map((k) => `${k}:${o[k]}`).join(',')
 const tag = (l, ca) => `${TAGS[l] ?? l}-u-ca-${ca}${NU[l] ? `-nu-${NU[l]}` : ''}`
 // A Friday, 6 November 2026 (26 Jumada I 1448), 05:04 UTC: a one-digit day and hour show whether each number is padded.
@@ -74,6 +76,11 @@ for (const l of LANGS) {
   // «ജൂൺ 22, ചൊവ്വാഴ്ച»): those names too, only where they differ (dates.ts reads them for a weekday within a date).
   const weekdayInDate = Object.fromEntries(CALS.map((ca) => [ca, Object.fromEntries(['long', 'short', 'narrow'].map((s) => [s, Array.from({ length: 7 }, (_, i) => part(fmt(l, ca, { weekday: s, day: 'numeric', month: 'long' }), new Date(Date.UTC(2026, 10, 1 + i, 12)), 'weekday'))]))]))
   const period = [part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit' }), new Date(Date.UTC(2026, 10, 6, 6)), 'dayPeriod'), part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit' }), new Date(Date.UTC(2026, 10, 6, 18)), 'dayPeriod')]
+  // CLDR's own day periods (dayPeriod 'short'), by the hour: at half past each hour, and on the hour where it differs
+  // (Tamil's and Malayalam's noon), for the languages whose times write them.
+  const flexPart = (h, m) => part(fmt(l, 'gregory', { hour: 'numeric', minute: '2-digit', dayPeriod: 'short' }), new Date(Date.UTC(2026, 10, 6, h, m)), 'dayPeriod')
+  const flex = Array.from({ length: 24 }, (_, h) => flexPart(h, 30))
+  const flexAt = Object.fromEntries(flex.map((v, h) => [h, flexPart(h, 0)]).filter(([h, v]) => v !== flex[h]))
   const era = Object.fromEntries(CALS.map((ca) => [ca, part(fmt(l, ca, { day: 'numeric', month: 'long', year: 'numeric', era: 'short' }), at, 'era')]))
   const tpl = {}
   for (const ca of CALS)
@@ -97,15 +104,16 @@ for (const l of LANGS) {
           if (p.type === 'weekday') return `W${(o.weekday ?? 'long')[0]}`
           if (p.type === 'hour') return `h${[...p.value].length}`
           if (p.type === 'minute') return `m${[...p.value].length}`
-          if (p.type === 'dayPeriod') return 'a'
+          if (p.type === 'dayPeriod') return o.dayPeriod ? 'B' : 'a'
           if (p.type === 'era') return 'G'
           throw new Error(`android-date-names: ${l} ${ca} ${skeleton(o)}: part ${p.type}`)
         })
       // A 24-hour clock has no AM/PM: its hours are written 0–23.
-      if (o.hour && !toks.includes('a')) toks.unshift('H')
+      if (o.hour && !toks.includes('a') && !toks.includes('B')) toks.unshift('H')
       tpl[`${ca}|${skeleton(o)}`] = toks
     }
-  out[l] = { months, weekday, period, era, tpl, ...(JSON.stringify(weekdayInDate) !== JSON.stringify(weekday) ? { weekdayInDate } : {}) }
+  const hasFlex = Object.values(tpl).some((t) => t.includes('B'))
+  out[l] = { months, weekday, period, era, tpl, ...(hasFlex ? { flex, ...(Object.keys(flexAt).length ? { flexAt } : {}) } : {}), ...(JSON.stringify(weekdayInDate) !== JSON.stringify(weekday) ? { weekdayInDate } : {}) }
 }
 
 if (OUT) {
@@ -130,12 +138,15 @@ fs.writeFileSync(
   `// Made by web/scripts/android-date-names.mjs from CLDR ${process.versions.cldr} (ICU ${process.versions.icu}, Node ${process.versions.node}): for each language
 // but Arabic and English, the month names of the Gregorian and Umm al-Qura calendars, the weekdays of each (Sunday first), AM
 // and PM, the eras, and each date the app writes as tokens: d1/d2 day (its least digits), y year, Ml/Ms/Mn month
-// long/short/number, Wl/Ws/Wn weekday, h1/h2 hour (H first: a 24-hour clock), m2 minute, a AM/PM, G era, and 'text as
-// it is.
+// long/short/number, Wl/Ws/Wn weekday, h1/h2 hour (H first: a 24-hour clock), m2 minute, a AM/PM, B CLDR's own day
+// period (flex by the hour, flexAt on the hour where it differs), G era, and 'text as it is.
 export type DateData = {
   months: Record<string, { long: string[]; short: string[] }>
   weekday: Record<string, { long: string[]; short: string[]; narrow: string[] }>
   period: [string, string]
+  /** CLDR's own day periods by the hour (0–23, at half past), and on the hour where they differ (token B) */
+  flex?: string[]
+  flexAt?: Record<string, string>
   era: Record<string, string>
   tpl: Record<string, string[]>
   /** a weekday's names within a date, where CLDR writes them otherwise than alone (Malayalam) */
