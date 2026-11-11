@@ -15,6 +15,8 @@ async function asIosApp(page: Page, lang: string) {
   await page.addInitScript((l) => {
     localStorage.setItem('muslim.welcome.v1', '1')
     localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false }))
+    // A city chosen, as the iqama reminder (like every reminder) needs one.
+    localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
     const calls: { plugin: string; method: string; options: unknown }[] = []
     ;(window as unknown as { __calls: typeof calls }).__calls = calls
     const answers: Record<string, Record<string, (o: unknown) => unknown>> = {
