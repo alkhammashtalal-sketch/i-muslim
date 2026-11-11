@@ -226,12 +226,13 @@ export function startGpsRefresh(delayMs = 2000): () => void {
 const fold = (s: string) => s.normalize('NFKD').replace(/[̀-ًͯ-ٰٟ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase().trim()
 
 /** Cities whose name (Latin or Arabic) starts with the query, the most populous first. */
-export function searchCities(rows: CityRow[], q: string, limit = 20): CityRow[] {
+export function searchCities(rows: CityRow[], q: string, limit = 20, local?: (r: CityRow) => string | undefined): CityRow[] {
   const f = fold(q)
   if (!f) return []
   const out: CityRow[] = []
   for (const r of rows) {
-    if (fold(r[0]).startsWith(f) || (r[1] && fold(r[1]).startsWith(f))) out.push(r)
+    const l = local?.(r)
+    if (fold(r[0]).startsWith(f) || (r[1] && fold(r[1]).startsWith(f)) || (l && fold(l).startsWith(f))) out.push(r)
     if (out.length >= limit) break
   }
   return out

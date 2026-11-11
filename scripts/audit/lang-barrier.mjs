@@ -797,8 +797,16 @@ export async function audit(opts = {}) {
       }
       T.leak(l, 'ui', 'reciters', n, ex)
     }
-    // the located city (web/src/v2/daily/place.tsx cityName): GeoNames' Arabic name in Arabic, its own name otherwise
-    for (const l of LANGS.filter((x) => nonLatin(x) && x !== 'ar')) T.leak(l, 'ui', 'city', 1, 'GeoNames ascii name (Riyadh)')
+    // the located city (web/src/v2/daily/place.tsx cityName): GeoNames' Arabic name in Arabic; since decision 13
+    // (decisions-1.3) its name in the reader's language where GeoNames has one (public/geo/names/<lang>.json, by the
+    // list's row index), else its own name. Riyadh stands for the list: a leak where the language has no name for it.
+    const cityFile = P('web/public/geo/cities.json')
+    const riyadh = has(cityFile) ? readJson(cityFile).rows.findIndex((r) => r[0] === 'Riyadh' && r[4] === 'SA') : -1
+    for (const l of LANGS.filter((x) => nonLatin(x) && x !== 'ar')) {
+      const f = P(`web/public/geo/names/${l}.json`)
+      const local = riyadh >= 0 && has(f) ? readJson(f).names?.[riyadh] : null
+      if (!local || latinLeft(local)) T.leak(l, 'ui', 'city', 1, 'GeoNames ascii name (Riyadh)')
+    }
     // Latin in the packs (web/src/i18n/packs/<code>.json) of the languages not written in Latin letters
     for (const l of LANGS.filter((x) => nonLatin(x) && entry[x].strings === 'pack')) {
       const f = P(`web/src/i18n/packs/${l}.json`)

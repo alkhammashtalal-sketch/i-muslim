@@ -2283,7 +2283,7 @@
   "sources.wmm.terms": "İctimai mülkiyyət",
   "sources.osm.take": "Yaxınlıqdakı məscidlər",
   "sources.osm.fetchedNote": "Ekranı açanda; hər xana üçün bir həftə saxlanılır",
-  "sources.geonames.take": "Yerini paylaşmayanlar üçün şəhər adları",
+  "sources.geonames.take": "Yerini paylaşmayanlar üçün şəhər adları və qeyd olunduğu yerdə şəhərin sizin dilinizdəki adı",
   "sources.ummalqura.name": "Ümmül-Qura təqvimi",
   "sources.ummalqura.take": "Hicri tarix, brauzerin özündən",
   "sources.ummalqura.fetchedNote": "Brauzerinizdə hesablanır, fayl və server olmadan",

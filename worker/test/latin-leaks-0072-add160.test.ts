@@ -138,9 +138,15 @@ describe('what stays in Latin letters, by name', () => {
     }
   })
 
-  it('the located city: GeoNames’ own name outside Arabic (its list has no name labelled by language)', () => {
+  it('the located city: its name in the reader’s language where GeoNames has one (decision 13), else GeoNames’ own name', () => {
     const place = read('web/src/v2/daily/place.tsx')
-    expect(place).toMatch(/export const cityName = \(r: CityRow, lang: Lang\) => \(lang === 'ar' && r\[1\] \? r\[1\] : r\[0\]\)/)
+    expect(place).toMatch(/export const cityName = \(r: CityRow, lang: Lang\) => \(lang === 'ar' && r\[1\] \? r\[1\] : \(localCityName\(r, lang\) \?\? r\[0\]\)\)/)
+    // Riyadh in each language not written in Latin letters: in its own letters, but Uzbek (GeoNames has no Cyrillic
+    // Uzbek name for it; the other names' letters are checked in worker/test/city-names-d13.test.ts)
+    const rows = JSON.parse(read('web/public/geo/cities.json')).rows as [string, string, number, number, string][]
+    const riyadh = rows.findIndex((r) => r[0] === 'Riyadh' && r[4] === 'SA')
+    const missing = NON_LATIN.filter((l) => l !== 'ar' && !(JSON.parse(read(`web/public/geo/names/${l}.json`)).names as Record<string, string>)[riyadh])
+    expect(missing).toEqual(['uz'])
   })
 
   it('the names of works and products the audit keeps, and nothing of ours', () => {

@@ -2372,7 +2372,7 @@
   "sources.wmm.terms": "Gemeinfrei",
   "sources.osm.take": "Moscheen in der Nähe",
   "sources.osm.fetchedNote": "Wenn Sie den Bildschirm öffnen; eine Woche pro Zelle gespeichert",
-  "sources.geonames.take": "Städtenamen, für alle, die ihren Standort nicht teilen",
+  "sources.geonames.take": "Städtenamen, für alle, die ihren Standort nicht teilen, und der Name der Stadt in Ihrer Sprache, wo er verzeichnet ist",
   "sources.ummalqura.name": "Umm-al-Qura-Kalender",
   "sources.ummalqura.take": "Das Hidschra-Datum, aus dem Browser selbst",
   "sources.ummalqura.fetchedNote": "In Ihrem Browser berechnet, ohne Datei und ohne Server",

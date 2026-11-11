@@ -2420,7 +2420,7 @@
   "sources.wmm.terms": "Domínio público",
   "sources.osm.take": "Mesquitas próximas",
   "sources.osm.fetchedNote": "Quando você abre a tela; guardado por uma semana por célula",
-  "sources.geonames.take": "Nomes de cidades, para quem não compartilha a localização",
+  "sources.geonames.take": "Nomes de cidades, para quem não compartilha a localização, e o nome da cidade no seu idioma quando consta lá",
   "sources.ummalqura.name": "Calendário Umm al-Qura",
   "sources.ummalqura.take": "A data hijri, do próprio navegador",
   "sources.ummalqura.fetchedNote": "Calculada no seu navegador, sem arquivo e sem servidor",

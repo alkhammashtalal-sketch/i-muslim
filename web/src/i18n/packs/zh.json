@@ -2234,7 +2234,7 @@
   "sources.wmm.terms": "公有领域",
   "sources.osm.take": "附近的清真寺",
   "sources.osm.fetchedNote": "在您打开该页面时；每个网格保存一周",
-  "sources.geonames.take": "城市名称，供不分享位置的用户使用",
+  "sources.geonames.take": "城市名称，供不分享位置的用户使用；有收录时并显示城市在您的语言中的名称",
   "sources.ummalqura.name": "乌姆古拉历",
   "sources.ummalqura.take": "伊斯兰历日期，由浏览器本身提供",
   "sources.ummalqura.fetchedNote": "在您的浏览器中计算，无需文件和服务器",

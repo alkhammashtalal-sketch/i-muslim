@@ -2304,7 +2304,7 @@
   "sources.wmm.terms": "Javno dobro",
   "sources.osm.take": "Obližnje džamije",
   "sources.osm.fetchedNote": "Kada otvorite ekran; čuva se sedmicu po ćeliji",
-  "sources.geonames.take": "Nazivi gradova, za one koji ne dijele svoju lokaciju",
+  "sources.geonames.take": "Nazivi gradova, za one koji ne dijele svoju lokaciju, i naziv grada na vašem jeziku gdje je naveden",
   "sources.ummalqura.name": "Kalendar Ummul-Kura",
   "sources.ummalqura.take": "Hidžretski datum, iz samog preglednika",
   "sources.ummalqura.fetchedNote": "Računa se u vašem pregledniku, bez datoteke i bez servera",

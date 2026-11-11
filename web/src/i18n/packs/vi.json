@@ -2361,7 +2361,7 @@
   "sources.wmm.terms": "Phạm vi công cộng",
   "sources.osm.take": "Các Masjid gần đây",
   "sources.osm.fetchedNote": "Khi bạn mở màn hình; lưu một tuần cho mỗi ô",
-  "sources.geonames.take": "Tên thành phố, cho những ai không chia sẻ vị trí",
+  "sources.geonames.take": "Tên thành phố, cho những ai không chia sẻ vị trí, và tên thành phố bằng ngôn ngữ của bạn khi có ghi",
   "sources.ummalqura.name": "Lịch Umm al-Qura",
   "sources.ummalqura.take": "Ngày Hijri, từ chính trình duyệt",
   "sources.ummalqura.fetchedNote": "Được tính trong trình duyệt của bạn, không cần tệp hay máy chủ",

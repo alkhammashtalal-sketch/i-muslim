@@ -135,7 +135,7 @@ function settings(): { lang: Lang; content: string } {
 
 async function placeName(place: Place, lang: Lang): Promise<string> {
   if (place.source === 'city' && place.name) return place.name
-  const near = await nearestCity(place).catch(() => null)
+  const near = await nearestCity(place, lang).catch(() => null)
   return near ? cityName(near, lang) : ''
 }
 
