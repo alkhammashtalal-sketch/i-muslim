@@ -18,7 +18,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { createReaderLang, FALLBACK, needBoth, readerLangViews } from '../../web/src/lessons/reader-lang.js'
-import { LESSON_IDS, hadithRows, langFile, lessonItems, meaningRows, registry } from '../../scripts/lessons/langs.mjs'
+import { LESSON_IDS, hadithRows, langFile, lessonItems, lessonSources, meaningRows, registry } from '../../scripts/lessons/langs.mjs'
 import { LANG_REGISTRY as LANGS } from '../../shared/langs'
 import { handleHadith } from '../src/hadith'
 import type { Env } from '../src/index'
@@ -42,7 +42,8 @@ const built = LANGS.filter((l) => l.status === 'built' && l.code !== 'ar')
 const files = Object.fromEntries(built.map((l) => [l.code, JSON.parse(fs.readFileSync(path.join(LANGS_DIR, `${l.code}.json`), 'utf8')) as LangData]))
 const items = lessonItems() as { ayat: string[]; hadith: string[]; parts: { lesson: string; where: string; id: string; field: string; en: boolean }[] }
 const lessons = Object.fromEntries(LESSON_IDS.map((id: string) => [id, JSON.parse(read(`web/src/lessons/${id}-data.json`)) as { hadith: Record<string, { en?: unknown }>; quran?: Record<string, unknown> }]))
-const english = new Set(Object.values(lessons).flatMap((d) => Object.entries(d.hadith).filter(([, H]) => H.en).map(([id]) => id)))
+// the two lessons' rows and batch 2's (the other prayers, add-on 0072-add160 §ب6)
+const english = new Set((lessonSources() as { d: { hadith: Record<string, { en?: unknown }> } }[]).flatMap(({ d }) => Object.entries(d.hadith).filter(([, H]) => H.en).map(([id]) => id)))
 
 describe('the lessons in the reader’s language: the files (add-on 0072-add160 §أ6)', () => {
   it('a file for every built language but Arabic, and nothing else; the registry the script reads is shared/langs.ts', () => {
@@ -57,7 +58,8 @@ describe('the lessons in the reader’s language: the files (add-on 0072-add160 
   it('every ayah and hadith of the two lessons, in every file; no text kept, only hashes', () => {
     expect(items.ayat).toHaveLength(12)
     expect(items.ayat).toEqual([...new Set(Object.values(lessons).flatMap((d) => Object.keys(d.quran ?? {})))].sort((a, b) => a.localeCompare(b, 'en', { numeric: true })))
-    expect(items.hadith).toHaveLength(72)
+    // 72 in the two lessons, 71 more in the other prayers (batch 2: 74 rows, 5215, 65532 and 65533 already in the lessons)
+    expect(items.hadith).toHaveLength(143)
     for (const [code, f] of Object.entries(files)) {
       expect(f.lang, code).toBe(code)
       expect(Object.keys(f.ayat).sort(), code).toEqual([...items.ayat].sort())

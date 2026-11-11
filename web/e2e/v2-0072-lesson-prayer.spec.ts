@@ -2,6 +2,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import data from '../src/lessons/prayer-data.json' with { type: 'json' }
 import bundled from '../src/lessons/prayer/prayers-batch-1.json' with { type: 'json' }
+import batch2 from '../src/lessons/prayer/prayers-batch-2.json' with { type: 'json' }
 import { buildSteps } from '../src/lessons/prayer/prayers.js'
 import photos from '../src/lessons/photos.json' with { type: 'json' }
 import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows, TRANSLIT, lessonTr } from './lesson-helpers'
@@ -46,7 +47,8 @@ const posOf = (p: Def, s: Step, lang: 'ar' | 'en') => {
 test('the lesson opens with «أي صلاة تريد أن تتعلم؟»: a card for each prayer, its rakahs, recitation and time today', async ({ page }) => {
   const w = await openLesson(page, { prayer: undefined, step: 0, place: RIYADH })
   await expect(page.locator('#lsn-prayer .card h1')).toHaveText('أي صلاة تريد أن تتعلم؟')
-  const cards = page.locator('#lsn-prayer .pm-card')
+  // the five first; the other prayers (batch 2, add-on 0072-add160 §ب6) under their own heading, tested in v2-0072-prayers-2.spec.ts
+  const cards = page.locator('#lsn-prayer .pm-cards:not(.pm-cards-other) .pm-card')
   await expect(cards.locator('.pm-name')).toHaveText(['الفجر', 'الظهر', 'العصر', 'المغرب', 'العشاء'])
   await expect(cards.nth(0).locator('.pm-meta')).toHaveText(['ركعتان', 'جهر'])
   await expect(cards.nth(3).locator('.pm-meta')).toHaveText(['ثلاث ركعات', 'جهر في الأوليين، وسرّ في الثالثة'])
@@ -63,7 +65,7 @@ test('the lesson opens with «أي صلاة تريد أن تتعلم؟»: a card
   await expect(page.locator('#lsn-prayer .pm-t')).toHaveCount(2)
   await expect(page.locator('#lsn-prayer .intro-text')).toContainText('صلاة الظهر ركعةً ركعة')
   await page.locator('#lsn-prayer .pm-other').click()
-  await expect(page.locator('#lsn-prayer .pm-card')).toHaveCount(5)
+  await expect(page.locator('#lsn-prayer .pm-cards:not(.pm-cards-other) .pm-card')).toHaveCount(5)
   await expect(page).not.toHaveURL(/prayer=/)
   expect(pageErrors(w)).toEqual([])
   expect(w.outside).toEqual([])
@@ -233,14 +235,16 @@ test('«تدرّب معي», «للتدرّب قبل الصلاة»: what is sai
   expect(w.outside).toEqual([])
 })
 
-test('our server’s later batches: a valid set adds its prayers to the cards; a broken one leaves the five', async ({ page }) => {
-  const duha = { id: 'duha', batch: 2, time: null, rakat: 2, name: { ar: 'الضحى', en: 'Duha' }, recite: { ar: 'سرّ', en: 'quiet' }, rakahs: ['sirr', 'sirr'], seq: PRAYERS[0].seq }
-  await openLesson(page, { prayer: undefined, step: 0, prayers: { v: 1, batch: 2, words: {}, prayers: [duha] } })
-  await expect(page.locator('#lsn-prayer .pm-card .pm-name')).toHaveText(['الفجر', 'الظهر', 'العصر', 'المغرب', 'العشاء', 'الضحى'])
+test('our server’s later batches: a valid set adds its prayers to the cards; a broken one leaves the bundled ones', async ({ page }) => {
+  // the bundled cards: the five and batch 2's (add-on 0072-add160 §ب6); a server's prayer after them
+  const BUNDLED = [...PRAYERS, ...(batch2.prayers as unknown as Def[])].map((p) => p.name.ar)
+  const extra = { id: 'extra_test', batch: 3, time: null, rakat: 2, name: { ar: 'صلاة للاختبار', en: 'Test' }, recite: { ar: 'سرّ', en: 'quiet' }, rakahs: ['sirr', 'sirr'], seq: PRAYERS[0].seq }
+  await openLesson(page, { prayer: undefined, step: 0, prayers: { v: 1, batch: 3, words: {}, prayers: [extra] } })
+  await expect(page.locator('#lsn-prayer .pm-card .pm-name')).toHaveText([...BUNDLED, 'صلاة للاختبار'])
   await page.goto('about:blank')
-  await openLesson(page, { prayer: undefined, step: 0, prayers: { v: 1, prayers: [{ ...duha, seq: [{ k: 'nosuch', r: 1 }] }] } })
+  await openLesson(page, { prayer: undefined, step: 0, prayers: { v: 1, prayers: [{ ...extra, seq: [{ k: 'nosuch', r: 1 }] }] } })
   await page.waitForTimeout(500)
-  await expect(page.locator('#lsn-prayer .pm-card')).toHaveCount(5)
+  await expect(page.locator('#lsn-prayer .pm-card')).toHaveCount(BUNDLED.length)
 })
 
 test('the close-ups: the feet, the seven places with their numbers, and the hand in the tashahhud', async ({ page }) => {
@@ -432,7 +436,7 @@ for (const [lang, width, font] of [['id', 320, 'md'], ['ms', 320, 'md'], ['fr', 
 test('the prayers’ cards at 320 with the largest text, in Malay: each name and its time inside its card', async ({ page }) => {
   const w = await openLesson(page, { prayer: undefined, lang: 'ms', width: 320, font: 'lg', step: 0, place: RIYADH })
   const cards = page.locator('#lsn-prayer .pm-card')
-  await expect(cards).toHaveCount(PRAYERS.length)
+  await expect(cards).toHaveCount(PRAYERS.length + batch2.prayers.length)
   await expect(page.locator('#lsn-prayer .pm-card .pm-time').first()).toBeVisible()
   const out = await cards.evaluateAll((els) =>
     els.flatMap((card) => {
