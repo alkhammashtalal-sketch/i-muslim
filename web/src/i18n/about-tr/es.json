@@ -112,10 +112,10 @@
    "absent": 0
   },
   "extras": {
-   "human": 5,
+   "human": 7,
    "machine": 159,
    "englishOnly": 2,
-   "arabicOnly": 7,
+   "arabicOnly": 5,
    "absent": 0
   }
  }

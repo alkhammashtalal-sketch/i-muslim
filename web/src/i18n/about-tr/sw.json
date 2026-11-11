@@ -34,9 +34,9 @@
    "absent": 0
   },
   "tafsir": {
-   "human": 55,
+   "human": 5604,
    "machine": 0,
-   "englishOnly": 6181,
+   "englishOnly": 632,
    "arabicOnly": 0,
    "absent": 0
   },
@@ -111,10 +111,10 @@
    "absent": 0
   },
   "extras": {
-   "human": 3,
+   "human": 5,
    "machine": 159,
    "englishOnly": 2,
-   "arabicOnly": 9,
+   "arabicOnly": 7,
    "absent": 0
   }
  }
