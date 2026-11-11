@@ -48,16 +48,16 @@
   },
   "hadithMore": {
    "human": 6629,
-   "machine": 3285,
+   "machine": 3296,
    "englishOnly": 0,
-   "arabicOnly": 9412,
+   "arabicOnly": 9401,
    "absent": 1071
   },
   "adhkar": {
    "human": 286,
-   "machine": 64,
+   "machine": 66,
    "englishOnly": 0,
-   "arabicOnly": 78,
+   "arabicOnly": 76,
    "absent": 0
   },
   "names": {
@@ -104,9 +104,9 @@
   },
   "cards": {
    "human": 1923,
-   "machine": 1637,
+   "machine": 1648,
    "englishOnly": 0,
-   "arabicOnly": 110,
+   "arabicOnly": 99,
    "absent": 0
   },
   "extras": {
