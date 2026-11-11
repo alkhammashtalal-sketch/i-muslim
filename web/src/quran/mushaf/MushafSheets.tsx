@@ -326,7 +326,7 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen
                   English `latn`, which showed «the Complex's computer font, version …» in Bengali and the other six */}
               <span className="ms-s">{ar ? m.edition.ar : fmt(DISPLAY[lang].mushafEdition, { v: digitsIn(m.version, lang) })}</span>
             </button>
-            {['warsh', 'qalun', 'douri', 'shubah'].includes(m.key) && (
+            {['warsh', 'qalun', 'douri', 'susi', 'shubah'].includes(m.key) && (
               <button type="button" className="btn btn-quiet" onClick={() => onAbout(m.key)}>
                 {s.aboutMushaf}
               </button>

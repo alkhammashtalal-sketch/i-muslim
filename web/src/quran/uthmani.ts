@@ -11,7 +11,7 @@ import { loadPrefs, savePrefs } from './prefs'
 //   const a = await uthmaniAyah(2, 255)            // { aya: 255, words: ['ٱللَّهُ', 'لَآ', …], hizb?: true } in Hafs, or null
 //   const w = await uthmaniAyah(2, 5, 'warsh')     // the same ayah number in another riwaya's own count
 
-export type MushafKey = 'hafs' | 'warsh' | 'qalun' | 'bazzi' | 'qunbul' | 'douri' | 'shubah'
+export type MushafKey = 'hafs' | 'warsh' | 'qalun' | 'bazzi' | 'qunbul' | 'douri' | 'susi' | 'shubah'
 export type MushafInfo = {
   key: MushafKey
   riwaya: { ar: string; latn: string }

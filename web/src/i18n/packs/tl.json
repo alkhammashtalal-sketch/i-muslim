@@ -110,7 +110,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2226,7 +2227,7 @@
   "sources.ksu.terms": "Wala kaming natagpuang teksto ng lisensiya sa site, kaya ipinapakita namin ang bawat teksto kasama ang numero at link nito, at hindi kailanman inilalathala itong muli nang buo.",
   "sources.qurancomplex.name": "Ang mga Muṣḥaf ng Complex sa sulat Uthmani",
   "sources.qurancomplex.by": "King Fahd Glorious Quran Printing Complex",
-  "sources.qurancomplex.take": "Ang tekstong Uthmani ng Muṣḥaf sa mga riwāyah ni Ḥafṣ, Warsh, Qālūn, al-Bazzī, Qunbul, al-Dūrī at Shuʿbah, sa mga font ng Complex, para sa view na «Pahina»; ang font na «Uthmani Hafs» para sa teksto ng pagbasa; at ang «Hafs Nastaleeq» (bersiyon 0.10), teksto at font, para sa Indo-Pak na Muṣḥaf",
+  "sources.qurancomplex.take": "Ang tekstong Uthmani ng Muṣḥaf sa mga riwāyah ni Ḥafṣ, Warsh, Qālūn, al-Bazzī, Qunbul, al-Dūrī, al-Sūsī at Shuʿbah, sa mga font ng Complex, para sa view na «Pahina»; ang font na «Uthmani Hafs» para sa teksto ng pagbasa; at ang «Hafs Nastaleeq» (bersiyon 0.10), teksto at font, para sa Indo-Pak na Muṣḥaf",
   "sources.qurancomplex.published": "King Fahd Glorious Quran Printing Complex",
   "sources.qurancomplex.terms": "Ang lisensiya sa mga file ng font ng Complex: gamitin, kopyahin at ipamahagi nang libre, hindi kailanman ipagbibili o babaguhin. Kaya ang mga font at ang teksto ay gaya ng inilathala ng Complex, walang binago.",
   "sources.qf.take": "Ang mga font ng pahina ng Muṣḥaf ng Madīnah kasama ang mga linya nito, at mga pagbigkas ng mga mambibigkas na hindi pumasa sa pagsusuri ang mga timing sa una naming sanggunian, kasama ang mga timing ng kanilang mga talata",
@@ -2594,5 +2595,38 @@
   "stop": "Ihinto",
   "channel": "{p}: {s}",
   "sources": "Ang mga rekording ng adhān, lahat ay inilathala sa bukás na lisensiya ayon sa kanilang mga pahina:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Mga Qira’ah",
+  "title": "Mga qira’ah at riwayah",
+  "intro": "Bawat riwayah sa sariling teksto ng King Fahd Complex para sa Paglilimbag ng Banal na Qur’an at sa font nito para rito, gaya ng pagkalathala ng Complex.",
+  "tenNote": "Ang sampung qira’ah ay may dalawampung riwayah; inilathala ng Complex ang teksto ng walo sa mga ito, mula sa apat na qira’ah, at narito ang lahat ng walo.",
+  "readerOf": "Ang qira’ah ni {name}",
+  "about": "Tungkol sa qira’ah na ito",
+  "diff": "Mga pagkakaiba kay Hafs",
+  "listen": "Pakinggan sa riwayah na ito",
+  "narrators": "Ang kanyang dalawang tagapagsalaysay",
+  "ayatCount": "Mga talata nito ayon sa bilang ng riwayah na ito: {n}",
+  "pages": "Ang riwayah at ang kawing nito, mula sa mushaf ng Complex",
+  "pagesNone": "Hindi naglathala ang Complex sa site nito ng nakalimbag na mushaf sa riwayah na ito, kaya walang pahina ng pagpapakilala para rito.",
+  "fontLink": "Ang font at file ng riwayah sa site ng Complex",
+  "licence": "Ang lisensya sa font file ng Complex: libreng gamitin, kopyahin at ipamahagi, hindi ipagbibili o babaguhin. Kaya ang teksto at font dito ay gaya ng pagkalathala ng Complex.",
+  "diffIntro": "Kung saan naiiba ang mga salita ng riwayah na ito sa kay Hafs sa Surah {sura}, awtomatikong kinalkula salita por salita mula sa dalawang file ng Complex.",
+  "levelLetters": "Mga titik",
+  "levelLettersNote": "Inihahambing ang mga titik, ang mga hamzah at ang maliliit na titik, hindi ang mga patinig o iba pang tanda.",
+  "levelExact": "Lahat ng tanda",
+  "levelExactNote": "Bawat titik at tanda gaya sa dalawang file, kasama ang pagkakaiba ng paglalagay ng tanda sa mga file ng Complex.",
+  "diffCount": "Mga lugar: {n}",
+  "diffNone": "Walang pagkakaiba sa surah na ito sa antas na ito.",
+  "ayahOf": "{name}, talata {n}",
+  "absent": "Walang salita sa lugar nito",
+  "more": "Magpakita pa",
+  "loading": "Naglo-load…",
+  "failed": "Hindi ma-load ang file ngayon; susubukang muli kapag nakakonekta ang device.",
+  "sizeNote": "Isang beses ida-download ang file ({mb} MB), pagkatapos ay gagana nang offline.",
+  "listenNote": "Mga pagbigkas ng tao sa riwayah na ito ayon sa label ng mp3quran.net, pinapatugtog mula sa kanilang mga server kapag pinindot mo; hindi namin ito iniimbak.",
+  "playSura": "Pakinggan ang Surah {sura}",
+  "notInMoshaf": "Wala ang surah na ito sa recording na ito.",
+  "hafs": "Hafs"
  }
 }

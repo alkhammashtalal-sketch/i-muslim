@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type CSSProperties } from 'react'
 import type { SuraAyah, SuraResponse } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { contentDir } from '../v2/lang/served'
@@ -17,7 +17,7 @@ import { SajdaBadge } from '../v2/reading/SajdaBadge'
 import { ayahDigits, useReaderDisplay } from './reader-display'
 import { IcTextSize, ReaderDisplaySheet } from '../v2/reading/ReaderDisplay'
 import { DISPLAY } from '../v2/reading/display-strings'
-import { ayahText, mushafFamily, mushafInfo, READER_MUSHAF, useMushafKey, useUthmaniSura, type UthmaniSura } from './uthmani'
+import { ayahText, mushafFamily, mushafInfo, READER_MUSHAF, setMushaf, useMushafKey, useUthmaniSura, type UthmaniSura } from './uthmani'
 import { qcfFamily, useQcfPages, type QcfPage } from './qcf'
 import { linesOf } from './qcf-match'
 import { QF_PAGES_CREDIT } from './qf-strings'
@@ -26,7 +26,7 @@ import type { WordStart } from './AyahSheet'
 import { AyahWords } from './AyahWords'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { WORD } from './word-strings'
-import { getMushafPrefs, useMushafPrefs } from './mushaf/editions'
+import { getMushafPrefs, setEdition, useMushafPrefs } from './mushaf/editions'
 import { knownReady } from './mushaf/pages'
 import { indopak } from './mushaf/indopak'
 import { mushafPagePath, navigate } from './route'
@@ -34,8 +34,12 @@ import { pageOf } from '../v2/reading/meta'
 import { useTranslit } from './mushaf/translit'
 import { MORE, MUSHAF } from './mushaf/strings'
 import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
-import { IcMushaf } from './mushaf/icons'
+import { IcMushaf, IcQiraat } from './mushaf/icons'
+import { QIRAAT } from './qiraat-strings'
 import { ayahPopup } from './ayah-popup'
+
+// «القراءات» (add-on 0072-add160 §ب2): its sheets and data load when the button is first pressed.
+const QiraatSheets = lazy(() => import('./QiraatSheets'))
 
 type Props = {
   sura: number
@@ -138,6 +142,8 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   // must open where the reader starts, before any print is on the device.
   const [masahif, setMasahif] = useState<null | 'list' | 'about' | 'tajweed'>(null)
   const [aboutKey, setAboutKey] = useState('hafs')
+  // «القراءات»: null until first opened (its chunk is fetched then), then open or closed.
+  const [qiraat, setQiraat] = useState<boolean | null>(null)
   const display = useReaderDisplay()
   // No English meaning in the Arabic interface (Talal, 6 October 19:00); the seven languages read their own.
   const withEn = mode === 'ayah' && lang !== 'ar'
@@ -315,7 +321,31 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
           <IcMushaf size={20} />
           {MUSHAF[lang].masahif}
         </button>
+        <button type="button" className="rdd-open" aria-haspopup="dialog" onClick={() => setQiraat(true)} data-testid="open-qiraat">
+          <IcQiraat size={20} />
+          {QIRAAT[lang].open}
+        </button>
       </div>
+      {qiraat !== null && (
+        <Suspense fallback={null}>
+          <QiraatSheets
+            open={qiraat}
+            onClose={() => setQiraat(false)}
+            sura={sura}
+            // the sura's Arabic name where the line reads «سورة …», else its number (the strings say «Surah {sura}»)
+            suraName={s && (lang === 'ar' || lang === 'ur') ? s.name : num(sura)}
+            onChoose={(k) => {
+              // A riwaya is read in the Complex's text view, as «المصاحف» chooses it; Hafs as it was.
+              setMushaf(k)
+              setQiraat(false)
+              if (k !== READER_MUSHAF) {
+                setEdition('text')
+                chooseMode('mushaf')
+              }
+            }}
+          />
+        </Suspense>
+      )}
       <MasahifSheet
         open={masahif === 'list'}
         onClose={() => setMasahif(null)}

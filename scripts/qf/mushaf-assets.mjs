@@ -179,6 +179,9 @@ export const ABOUT = {
   qalun: { pdf: 'qaloun-1.pdf', from: 608, to: 613 },
   douri: { pdf: 'douri-1.pdf', from: 608, to: 613 },
   shubah: { pdf: 'shuba-1.pdf', from: 608, to: 612 },
+  // al-Susi (add-on 0072-add160 §ب2): its print has its last Quran page at PDF page 607, «هذا المصحف الكريم» on 608–611
+  // (أ–د, to the page where «اصطلاحات الضبط» begins, as al-Duri's 608–613 end).
+  susi: { pdf: 'sousi-1.pdf', from: 608, to: 611 },
 }
 const JXA = `ObjC.import('PDFKit'); ObjC.import('AppKit'); ObjC.import('Foundation')
 function run(argv) {

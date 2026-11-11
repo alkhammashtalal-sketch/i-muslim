@@ -129,7 +129,8 @@
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2232,7 +2233,7 @@
   "sources.ksu.terms": "Chúng tôi không tìm thấy văn bản giấy phép nào trên trang, nên hiển thị mỗi văn bản kèm số và đường dẫn, và không bao giờ tái bản toàn bộ.",
   "sources.qurancomplex.name": "Các Mushaf của Tổ hợp bằng chữ Uthmani",
   "sources.qurancomplex.by": "Tổ hợp Vua Fahd in ấn Kinh Qur'an cao quý",
-  "sources.qurancomplex.take": "Văn bản Uthmani của Mushaf theo các Riwayah của Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri và Shu'ba, bằng phông chữ của Tổ hợp, cho chế độ xem «Trang»; phông chữ «Hafs Uthmani» cho văn bản đọc; và «Hafs Nastaleeq» (phiên bản 0.10), văn bản và phông chữ, cho Mushaf Ấn Độ - Pakistan",
+  "sources.qurancomplex.take": "Văn bản Uthmani của Mushaf theo các Riwayah của Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, al-Susi và Shu'ba, bằng phông chữ của Tổ hợp, cho chế độ xem «Trang»; phông chữ «Hafs Uthmani» cho văn bản đọc; và «Hafs Nastaleeq» (phiên bản 0.10), văn bản và phông chữ, cho Mushaf Ấn Độ - Pakistan",
   "sources.qurancomplex.published": "Tổ hợp Vua Fahd in ấn Kinh Qur'an cao quý",
   "sources.qurancomplex.terms": "Giấy phép trong các tệp phông chữ của Tổ hợp: được dùng, sao chép và phân phối miễn phí, không bao giờ bán hay chỉnh sửa. Vì vậy phông chữ và văn bản đúng như Tổ hợp đã công bố, không thay đổi.",
   "sources.qf.take": "Phông chữ các trang của Mushaf Madinah cùng các dòng, và bài đọc tụng của những Qari có thời gian không qua được kiểm tra ở nguồn đầu tiên của chúng tôi, kèm thời gian các câu Kinh",
@@ -2599,5 +2600,38 @@
   "stop": "Dừng",
   "channel": "{p}: {s}",
   "sources": "Các bản ghi Adhan, tất cả được công bố theo giấy phép mở như ghi trên trang của chúng:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Các cách đọc",
+  "title": "Các cách đọc và các bản truyền",
+  "intro": "Mỗi bản truyền bằng chính văn bản của Tổ hợp In Kinh Qur’an Vua Fahd và phông chữ của Tổ hợp dành cho nó, đúng như Tổ hợp đã công bố.",
+  "tenNote": "Mười cách đọc có hai mươi bản truyền; Tổ hợp đã công bố văn bản của tám bản trong số đó, thuộc bốn cách đọc, và cả tám đều ở đây.",
+  "readerOf": "Cách đọc của {name}",
+  "about": "Về cách đọc này",
+  "diff": "Khác biệt so với Hafs",
+  "listen": "Nghe theo bản truyền này",
+  "narrators": "Hai người truyền của ông",
+  "ayatCount": "Số câu theo cách đếm của bản truyền này: {n}",
+  "pages": "Bản truyền và chuỗi truyền của nó, từ mushaf của Tổ hợp",
+  "pagesNone": "Tổ hợp chưa công bố trên trang của mình một mushaf in theo bản truyền này, nên ở đây không có trang giới thiệu.",
+  "fontLink": "Phông chữ và tệp của bản truyền trên trang của Tổ hợp",
+  "licence": "Giấy phép trong tệp phông chữ của Tổ hợp: dùng, sao chép và phân phối miễn phí, không bán và không sửa đổi. Vì vậy văn bản và phông chữ ở đây đúng như Tổ hợp đã công bố.",
+  "diffIntro": "Những chỗ từ ngữ của bản truyền này khác với của Hafs trong chương {sura}, được tính tự động từng từ một từ hai tệp của Tổ hợp.",
+  "levelLetters": "Chữ cái",
+  "levelLettersNote": "So sánh các chữ cái, các hamzah và các chữ nhỏ, không so sánh nguyên âm hay các dấu khác.",
+  "levelExact": "Mọi dấu",
+  "levelExactNote": "Mọi chữ cái và dấu như trong hai tệp, kể cả sự khác nhau về cách đánh dấu giữa các tệp của Tổ hợp.",
+  "diffCount": "Số chỗ: {n}",
+  "diffNone": "Không có khác biệt nào trong chương này ở mức này.",
+  "ayahOf": "{name}, câu {n}",
+  "absent": "Không có từ ở vị trí này",
+  "more": "Hiện thêm",
+  "loading": "Đang tải…",
+  "failed": "Chưa tải được tệp; sẽ thử lại khi thiết bị có kết nối.",
+  "sizeNote": "Tệp được tải một lần ({mb} MB), sau đó dùng được khi không có mạng.",
+  "listenNote": "Các bài đọc của con người theo bản truyền này như mp3quran.net ghi nhãn, phát từ máy chủ của họ khi bạn nhấn; chúng tôi không lưu trữ.",
+  "playSura": "Nghe chương {sura}",
+  "notInMoshaf": "Chương này không có trong bản ghi này.",
+  "hafs": "Hafs"
  }
 }

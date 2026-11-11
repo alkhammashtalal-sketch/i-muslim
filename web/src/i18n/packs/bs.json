@@ -52,7 +52,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2181,7 +2182,7 @@
   "sources.ksu.terms": "Na stranici nismo pronašli tekst licence, pa svaki tekst prikazujemo s brojem i linkom i nikada ga ne objavljujemo ponovo u cijelosti.",
   "sources.qurancomplex.name": "Mushafi Kompleksa osmanskim pismom",
   "sources.qurancomplex.by": "Kompleks kralja Fahda za štampanje plemenitog Kur'ana",
-  "sources.qurancomplex.take": "Osmanski tekst Mushafa u rivajetima Hafsa, Verša, Kaluna, el-Bezzija, Kunbula, ed-Durija i Šu‘be, fontovima Kompleksa, za prikaz „Stranica“; font „Osmanski Hafs“ za tekst čitanja; i „Hafs Nastalik“ (verzija 0.10), tekst i font, za indo-pakistanski Mushaf",
+  "sources.qurancomplex.take": "Osmanski tekst Mushafa u rivajetima Hafsa, Verša, Kaluna, el-Bezzija, Kunbula, ed-Durija, es-Susija i Šu‘be, fontovima Kompleksa, za prikaz „Stranica“; font „Osmanski Hafs“ za tekst čitanja; i „Hafs Nastalik“ (verzija 0.10), tekst i font, za indo-pakistanski Mushaf",
   "sources.qurancomplex.published": "Kompleks kralja Fahda za štampanje plemenitog Kur'ana",
   "sources.qurancomplex.terms": "Licenca u datotekama fontova Kompleksa: besplatno korištenje, kopiranje i distribucija, nikada prodaja ni izmjena. Zato su fontovi i tekst onakvi kakve ih je Kompleks objavio, neizmijenjeni.",
   "sources.qf.take": "Fontovi stranica Medinskog Mushafa s njegovim redovima i učenja učača čija vremena nisu prošla provjeru kod našeg prvog izvora, s vremenima njihovih ajeta",
@@ -2550,5 +2551,38 @@
   "stop": "Zaustavi",
   "channel": "{p}: {s}",
   "sources": "Snimci ezana, svi objavljeni pod otvorenom licencom kako piše na njihovim stranicama:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Kiraeti",
+  "title": "Kiraeti i rivajeti",
+  "intro": "Svaki rivajet u vlastitom tekstu Kompleksa kralja Fehda za štampanje Plemenitog Kur’ana i u njegovom fontu za taj rivajet, onako kako ih je Kompleks objavio.",
+  "tenNote": "Deset kiraeta ima dvadeset rivajeta; Kompleks je objavio tekst osam od njih, iz četiri kiraeta, i svih osam je ovdje.",
+  "readerOf": "Kiraet {name}",
+  "about": "O ovom kiraetu",
+  "diff": "Razlike u odnosu na Hafsa",
+  "listen": "Slušaj u ovom rivajetu",
+  "narrators": "Njegova dva prenosioca",
+  "ayatCount": "Broj ajeta po brojanju ovog rivajeta: {n}",
+  "pages": "Rivajet i njegov sened, iz mushafa Kompleksa",
+  "pagesNone": "Kompleks na svojoj stranici nije objavio štampani mushaf u ovom rivajetu, pa ovdje nema uvodnih stranica.",
+  "fontLink": "Font i datoteka rivajeta na stranici Kompleksa",
+  "licence": "Licenca u datoteci fonta Kompleksa: besplatno korištenje, kopiranje i dijeljenje, bez prodaje i izmjena. Zato su tekst i font ovdje onakvi kako ih je Kompleks objavio.",
+  "diffIntro": "Mjesta gdje se riječi ovog rivajeta razlikuju od Hafsovih u suri {sura}, automatski izračunato riječ po riječ iz dvije datoteke Kompleksa.",
+  "levelLetters": "Harfovi",
+  "levelLettersNote": "Upoređuju se harfovi, hemze i mali harfovi, ne hareketi ni drugi znakovi.",
+  "levelExact": "Svi znakovi",
+  "levelExactNote": "Svaki harf i znak kao u dvije datoteke, uključujući razlike u označavanju među datotekama Kompleksa.",
+  "diffCount": "Mjesta: {n}",
+  "diffNone": "Na ovom nivou nema razlike u ovoj suri.",
+  "ayahOf": "{name}, ajet {n}",
+  "absent": "Nema riječi na njenom mjestu",
+  "more": "Prikaži više",
+  "loading": "Učitava se…",
+  "failed": "Datoteka se sada nije mogla učitati; pokušat će se ponovo kada uređaj bude povezan.",
+  "sizeNote": "Datoteka se preuzima jednom ({mb} MB), a zatim radi bez veze.",
+  "listenNote": "Ljudska učenja u ovom rivajetu kako ih označava mp3quran.net, puštaju se s njihovih servera kada pritisnete; mi ih ne čuvamo.",
+  "playSura": "Slušaj suru {sura}",
+  "notInMoshaf": "Ova sura nije u ovom snimku.",
+  "hafs": "Hafs"
  }
 }

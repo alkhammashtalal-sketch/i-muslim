@@ -48,16 +48,16 @@
    "name": { "ar": "مصاحف المجمع بالرسم العثماني", "en": "The Complex's mushafs in Uthmanic script", "ur": "مجمع کے رسمِ عثمانی میں مصاحف", "id": "Mushaf Kompleks dengan rasm Utsmani", "ms": "Mushaf Kompleks dengan rasm Uthmani", "tr": "Kompleksin Osmanî hatlı mushafları", "fr": "Les mushafs du Complexe en graphie uthmanie", "es": "Los mushafs del Complejo en grafía uthmani", "bn": "উসমানি লিপিতে কমপ্লেক্সের মুসহাফসমূহ", "hi": "उस्मानी लिपि में कॉम्प्लेक्स के मुसहफ़" },
    "by": { "ar": "مجمع الملك فهد لطباعة المصحف الشريف", "en": "King Fahd Glorious Quran Printing Complex", "ur": "مجمع ملک فہد برائے طباعتِ مصحف شریف", "id": "Kompleks Percetakan Al-Qur'an Raja Fahd", "ms": "Kompleks Percetakan Al-Quran Raja Fahd", "tr": "Kral Fahd Kur'an Basım Kompleksi", "fr": "Complexe du Roi Fahd pour l'impression du Noble Coran", "es": "Complejo del Rey Fahd para la Impresión del Noble Corán", "bn": "বাদশাহ ফাহাদ কুরআন মুদ্রণ কমপ্লেক্স", "hi": "किंग फ़हद क़ुरआन मुद्रण कॉम्प्लेक्स" },
    "take": {
-    "ar": "نص المصحف بالرسم العثماني لروايات حفص وورش وقالون والبزي وقنبل والدوري وشعبة، بخطوط المجمع، لعرض «صفحة»؛ وخط «حفص العثماني» لنص القراءة؛ و«حفص نستعليق» (الإصدار ٠٫١٠) نصًا وخطًا للمصحف الهندي/الباكستاني",
-    "en": "The Uthmanic text of the mushaf in the riwayat of Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri and Shu‘ba, in the Complex's fonts, for the «Page» view; and the «Uthmanic Hafs» font for the reading text; and «Hafs Nastaleeq» (version 0.10), text and font, for the Indo-Pak mushaf",
-    "ur": "حفص، ورش، قالون، بزی، قنبل، دوری اور شعبہ کی روایات میں رسمِ عثمانی کا متن، مجمع کے خطوط میں، «صفحہ» کے لیے؛ اور پڑھنے کے متن کے لیے «حفص عثمانی» خط؛ اور ہندی/پاکستانی مصحف کے لیے «حفص نستعلیق» (نسخہ ۰٫۱۰) متن اور خط",
-    "id": "Teks mushaf rasm Utsmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri, dan Syu'bah, dengan fon Kompleks, untuk tampilan «Halaman»; dan fon «Hafs Utsmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
-    "ms": "Teks mushaf rasm Uthmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri dan Syu'bah, dengan fon Kompleks, untuk paparan «Halaman»; dan fon «Hafs Uthmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
-    "tr": "Hafs, Verş, Kâlûn, Bezzî, Kunbül, Dûrî ve Şu'be rivayetlerinde Osmanî hatlı mushaf metni, Kompleksin yazı tipleriyle, «Sayfa» görünümü için; ve okuma metni için «Osmanî Hafs» yazı tipi; ve Hint/Pakistan mushafı için «Hafs Nesta‘lik» (sürüm 0.10) metni ve yazı tipi",
-    "fr": "Le texte du mushaf en graphie uthmanie selon les riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri et Shu‘ba, dans les polices du Complexe, pour la vue « Page » ; la police « Hafs uthmani » pour le texte de lecture ; et « Hafs Nastaliq » (version 0.10), texte et police, pour le Mushaf indo-pakistanais",
-    "es": "El texto del mushaf en grafía uthmani según las riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri y Shu‘ba, con las fuentes del Complejo, para la vista «Página»; y la fuente «Hafs uthmani» para el texto de lectura; y «Hafs Nastaliq» (versión 0.10), texto y fuente, para el Mushaf indopakistaní",
-    "bn": "হাফস, ওয়ারশ, কালুন, বাযযি, কুনবুল, দুরি ও শু‘বা রিওয়ায়াতে উসমানি লিপির মুসহাফ-পাঠ, কমপ্লেক্সের ফন্টে, «পৃষ্ঠা» দেখার জন্য; এবং পাঠের লেখার জন্য «উসমানি হাফস» ফন্ট; এবং ভারতীয়/পাকিস্তানি মুসহাফের জন্য «হাফস নাস্তালিক» (সংস্করণ ০.১০) পাঠ ও ফন্ট",
-    "hi": "हफ़्स, वर्श, क़ालून, बज़्ज़ी, क़ुंबुल, दूरी और शुअबा रिवायतों में उस्मानी लिपि का मुसहफ़-पाठ, कॉम्प्लेक्स के फ़ॉन्टों में, «पृष्ठ» दृश्य के लिए; और पढ़ने के पाठ के लिए «उस्मानी हफ़्स» फ़ॉन्ट; और भारतीय/पाकिस्तानी मुसहफ़ के लिए «हफ़्स नस्तालीक़» (संस्करण 0.10) पाठ और फ़ॉन्ट"
+    "ar": "نص المصحف بالرسم العثماني لروايات حفص وورش وقالون والبزي وقنبل والدوري والسوسي وشعبة، بخطوط المجمع، لعرض «صفحة»؛ وخط «حفص العثماني» لنص القراءة؛ و«حفص نستعليق» (الإصدار ٠٫١٠) نصًا وخطًا للمصحف الهندي/الباكستاني",
+    "en": "The Uthmanic text of the mushaf in the riwayat of Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, al-Susi and Shu‘ba, in the Complex's fonts, for the «Page» view; and the «Uthmanic Hafs» font for the reading text; and «Hafs Nastaleeq» (version 0.10), text and font, for the Indo-Pak mushaf",
+    "ur": "حفص، ورش، قالون، بزی، قنبل، دوری، سوسی اور شعبہ کی روایات میں رسمِ عثمانی کا متن، مجمع کے خطوط میں، «صفحہ» کے لیے؛ اور پڑھنے کے متن کے لیے «حفص عثمانی» خط؛ اور ہندی/پاکستانی مصحف کے لیے «حفص نستعلیق» (نسخہ ۰٫۱۰) متن اور خط",
+    "id": "Teks mushaf rasm Utsmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri, as-Susi, dan Syu'bah, dengan fon Kompleks, untuk tampilan «Halaman»; dan fon «Hafs Utsmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
+    "ms": "Teks mushaf rasm Uthmani riwayat Hafs, Warsy, Qalun, al-Bazzi, Qunbul, ad-Duri, as-Susi dan Syu'bah, dengan fon Kompleks, untuk paparan «Halaman»; dan fon «Hafs Uthmani» untuk teks bacaan; dan «Hafs Nastaleeq» (versi 0.10), teks dan fon, untuk mushaf India/Pakistan",
+    "tr": "Hafs, Verş, Kâlûn, Bezzî, Kunbül, Dûrî, Sûsî ve Şu'be rivayetlerinde Osmanî hatlı mushaf metni, Kompleksin yazı tipleriyle, «Sayfa» görünümü için; ve okuma metni için «Osmanî Hafs» yazı tipi; ve Hint/Pakistan mushafı için «Hafs Nesta‘lik» (sürüm 0.10) metni ve yazı tipi",
+    "fr": "Le texte du mushaf en graphie uthmanie selon les riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri, as-Susi et Shu‘ba, dans les polices du Complexe, pour la vue « Page » ; la police « Hafs uthmani » pour le texte de lecture ; et « Hafs Nastaliq » (version 0.10), texte et police, pour le Mushaf indo-pakistanais",
+    "es": "El texto del mushaf en grafía uthmani según las riwayat de Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri, as-Susi y Shu‘ba, con las fuentes del Complejo, para la vista «Página»; y la fuente «Hafs uthmani» para el texto de lectura; y «Hafs Nastaliq» (versión 0.10), texto y fuente, para el Mushaf indopakistaní",
+    "bn": "হাফস, ওয়ারশ, কালুন, বাযযি, কুনবুল, দুরি, সুসি ও শু‘বা রিওয়ায়াতে উসমানি লিপির মুসহাফ-পাঠ, কমপ্লেক্সের ফন্টে, «পৃষ্ঠা» দেখার জন্য; এবং পাঠের লেখার জন্য «উসমানি হাফস» ফন্ট; এবং ভারতীয়/পাকিস্তানি মুসহাফের জন্য «হাফস নাস্তালিক» (সংস্করণ ০.১০) পাঠ ও ফন্ট",
+    "hi": "हफ़्स, वर्श, क़ालून, बज़्ज़ी, क़ुंबुल, दूरी, सूसी और शुअबा रिवायतों में उस्मानी लिपि का मुसहफ़-पाठ, कॉम्प्लेक्स के फ़ॉन्टों में, «पृष्ठ» दृश्य के लिए; और पढ़ने के पाठ के लिए «उस्मानी हफ़्स» फ़ॉन्ट; और भारतीय/पाकिस्तानी मुसहफ़ के लिए «हफ़्स नस्तालीक़» (संस्करण 0.10) पाठ और फ़ॉन्ट"
    },
    "published": { "ar": "مجمع الملك فهد لطباعة المصحف الشريف", "en": "King Fahd Glorious Quran Printing Complex", "ur": "مجمع ملک فہد برائے طباعتِ مصحف شریف", "id": "Kompleks Percetakan Al-Qur'an Raja Fahd", "ms": "Kompleks Percetakan Al-Quran Raja Fahd", "tr": "Kral Fahd Kur'an Basım Kompleksi", "fr": "Complexe du Roi Fahd pour l'impression du Noble Coran", "es": "Complejo del Rey Fahd para la Impresión del Noble Corán", "bn": "বাদশাহ ফাহাদ কুরআন মুদ্রণ কমপ্লেক্স", "hi": "किंग फ़हद क़ुरआन मुद्रण कॉम्प्लेक्स" },
    "terms": {
@@ -73,7 +73,7 @@
     "hi": "कॉम्प्लेक्स की फ़ॉन्ट फ़ाइलों का लाइसेंस: मुफ़्त उपयोग, नक़ल और वितरण, बिना बेचे और बिना बदले। इसलिए फ़ॉन्ट और पाठ वैसे ही हैं जैसे कॉम्प्लेक्स ने प्रकाशित किए, बिना बदलाव।"
    },
    "termsUrl": "https://policy.qurancomplex.gov.sa/",
-   "fetched": ["2026-11-01"],
+   "fetched": ["2026-11-01", "2026-11-03"],
    "site": "https://fonts.qurancomplex.gov.sa/ten-readings"
   },
   {
@@ -559,7 +559,7 @@
     "hi": "उनके सार्वजनिक एपीआई से; आपके दबाने पर आवाज़ उनके सर्वर से चलती है, हम उसे नहीं रखते।"
    },
    "termsUrl": "https://www.mp3quran.net/eng/api",
-   "fetched": ["2026-10-06", "2026-11-01"],
+   "fetched": ["2026-10-06", "2026-11-01", "2026-11-11"],
    "site": "https://www.mp3quran.net/"
   },
   {

@@ -51,6 +51,9 @@ export const NOT_TEXT_FILES = new Set([
   'data/served-langs.json',
   // the reciters' names as mp3quran.net writes them in each language (scripts/ingest/reciter-names.mjs): the source's
   'web/src/config/reciter-names.json',
+  // the riwayat's recitations (add-on 0072-add160 §ب2): each reciter's name and moshaf label as mp3quran.net gives them
+  // in Arabic and English (scripts/ingest/qiraat-recitations.mjs), the source's own, never translated
+  'web/src/config/qiraat-recitations.json',
   'android:strings.xml',
   'web/src/native/android/hijri-names.ts',
   'web/src/native/android/webview74-polyfills.js',

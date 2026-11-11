@@ -24,7 +24,7 @@ describe('the Uthmanic layer: the Complex\'s mushafs, one file each', () => {
   const index = JSON.parse(fs.readFileSync(path.join(OUT, 'index.json'), 'utf8')) as { mushafs: { key: string; font: string; total: number; bytes: number }[] }
 
   it('lists Hafs first, then the other riwayat of the Complex\'s page, each with its font and size', () => {
-    expect(index.mushafs.map((m) => m.key)).toEqual(['hafs', 'warsh', 'qalun', 'bazzi', 'qunbul', 'douri', 'shubah'])
+    expect(index.mushafs.map((m) => m.key)).toEqual(['hafs', 'warsh', 'qalun', 'bazzi', 'qunbul', 'douri', 'susi', 'shubah'])
     // Full source texts stay out of the public repository (CLAUDE.md §7).
     expect(fs.readFileSync(path.join(ROOT, 'web/.gitignore'), 'utf8')).toMatch(/^public\/uthmani\/\*\.json\n!public\/uthmani\/index\.json$/m)
     for (const m of index.mushafs) {
