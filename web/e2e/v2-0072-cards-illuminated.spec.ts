@@ -29,7 +29,7 @@ const NAME = {
   en: { tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik', kufic: 'Kufic' },
   ur: { tadhhib: 'تذہیب', goldleaf: 'سونے کا ورق', tashjir: 'تشجیر', mamluk: 'مملوک ستارہ', zellige: 'کاشی کاری', iznik: 'ازنیق کاشی', kufic: 'کوفی خط' },
 } as const
-const SHAPE = { ar: { post: 'منشور ٣:٤', story: 'قصة', square: 'مربع' }, en: { post: 'Post 3:4', story: 'Story', square: 'Square' }, ur: { post: '', story: '', square: '' } } as const
+const SHAPE = { ar: { post: 'منشور ٣:٤', story: 'قصة إنستغرام', square: 'مربع' }, en: { post: 'Post 3:4', story: 'Instagram story', square: 'Square' }, ur: { post: '', story: '', square: '' } } as const
 
 /** What each set gives the boards: its cards by page (a negative counts from the end) or by section. */
 type Pick = number | string

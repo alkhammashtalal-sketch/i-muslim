@@ -250,6 +250,14 @@
     "7bed2ca8e7a326ef": true
    }
   },
+  "https://binbaz.org.sa/fatwas/16698/%D8%A7%D9%81%D8%B6%D9%84-%D8%B2%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D8%AF%D9%89-%D9%81%D9%8A%D9%87-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "e850cdf02ca6123e": true,
+    "8df90f188e2bb068": true
+   }
+  },
   "https://binbaz.org.sa/fatwas/16837/%D8%AD%D9%83%D9%85-%D9%82%D9%88%D9%84-%D8%A7%D9%85%D9%8A%D9%86-%D8%A7%D8%AE%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9": {
    "status": 200,
    "ok": true,
@@ -308,6 +316,13 @@
    "ok": true,
    "quotes": {
     "ff9bcfbda3b97fe9": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/22522/%D9%85%D8%A7-%D8%AD%D9%83%D9%85-%D9%85%D9%86-%D8%A7%D8%AD%D8%AF%D8%AB-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D9%81": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "25947bae5a9e572b": true
    }
   },
   "https://binbaz.org.sa/fatwas/23669/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D9%87%D9%8A%D9%89%D8%A9-%D8%A7%D9%84%D8%A7%D8%B5%D8%A7%D8%A8%D8%B9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%AC%D8%AF%D8%AA%D9%8A%D9%86": {
@@ -604,6 +619,13 @@
    "quotes": {
     "dc2209318f4439c2": true,
     "b5c359ac6fcb326b": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/7378/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D8%A7%D9%81%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D8%AC": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "8cf193b965b0634a": true
    }
   },
   "https://binbaz.org.sa/fatwas/7862/%D8%AD%D9%83%D9%85-%D8%AC%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%A8%D9%88%D9%82-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8": {
@@ -1982,6 +2004,10 @@
    "ok": true,
    "final": "https://hadeethenc.com/ar/home"
   },
+  "https://hadeethenc.com/ar/browse/hadith/10010": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/10011": {
    "status": 200,
    "ok": true
@@ -2148,6 +2174,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/10622": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/10623": {
    "status": 200,
    "ok": true
@@ -2161,6 +2191,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/10650": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/10844": {
    "status": 200,
    "ok": true
   },
@@ -2468,6 +2502,14 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/2753": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/2758": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/2935": {
    "status": 200,
    "ok": true
@@ -2568,6 +2610,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/3020": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/3021": {
    "status": 200,
    "ok": true
@@ -2576,11 +2622,19 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/3026": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/3030": {
    "status": 200,
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/3033": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3034": {
    "status": 200,
    "ok": true
   },
@@ -2612,6 +2666,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/3052": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/3053": {
    "status": 200,
    "ok": true
@@ -2638,6 +2696,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/3062": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3065": {
    "status": 200,
    "ok": true
   },
@@ -2703,6 +2765,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/3107": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3108": {
    "status": 200,
    "ok": true
   },
@@ -2827,6 +2893,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/3180": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/3184": {
    "status": 200,
    "ok": true
@@ -2840,6 +2910,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/3227": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3229": {
    "status": 200,
    "ok": true
   },
@@ -2897,6 +2971,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/3305": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/3309": {
    "status": 200,
    "ok": true
   },
@@ -3625,6 +3703,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/4448": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/4458": {
    "status": 200,
    "ok": true
@@ -3645,7 +3727,27 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/4528": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4532": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/4534": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4535": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4536": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4537": {
    "status": 200,
    "ok": true
   },
@@ -3654,6 +3756,14 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/4540": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4543": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/4544": {
    "status": 200,
    "ok": true
   },
@@ -3847,6 +3957,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/5207": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5208": {
    "status": 200,
    "ok": true
   },
@@ -4309,6 +4423,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/5738": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5772": {
    "status": 200,
    "ok": true
   },
@@ -4817,6 +4935,10 @@
    "status": 200,
    "ok": true,
    "final": "https://hadeethenc.com/ar/browse/hadith/10094"
+  },
+  "https://hadeethenc.com/ar/browse/hadith/64665": {
+   "status": 200,
+   "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/64673": {
    "status": 200,
@@ -5506,6 +5628,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/65510": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/65511": {
    "status": 200,
    "ok": true
@@ -5515,6 +5641,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/65513": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65518": {
    "status": 200,
    "ok": true
   },
@@ -5559,6 +5689,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/65538": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65539": {
    "status": 200,
    "ok": true
   },
@@ -5642,7 +5776,151 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/65626": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65628": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65629": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65630": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65631": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65632": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65634": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65635": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65638": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65639": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65640": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65644": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65645": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65646": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65647": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65648": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65649": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65650": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65652": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65653": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65654": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65657": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65658": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65659": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65660": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65661": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65662": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65663": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65664": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65668": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/65669": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65671": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65672": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65673": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65674": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65675": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65676": {
    "status": 200,
    "ok": true
   },
@@ -5823,6 +6101,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/65793": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65794": {
    "status": 200,
    "ok": true
   },
@@ -6080,6 +6362,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/65943": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/65944": {
    "status": 200,
    "ok": true
   },
@@ -6683,6 +6969,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/7185": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/7200": {
    "status": 200,
    "ok": true
@@ -6712,6 +7002,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/8285": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/8288": {
    "status": 200,
    "ok": true
   },
@@ -7031,11 +7325,23 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/10010": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/10036": {
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/10622": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/10623": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/10844": {
    "status": 200,
    "ok": true
   },
@@ -7167,11 +7473,39 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/2753": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/2758": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/3018": {
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/3020": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3024": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3026": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/3033": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3034": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3052": {
    "status": 200,
    "ok": true
   },
@@ -7180,6 +7514,10 @@
    "ok": true
   },
   "https://hadeethenc.com/en/browse/hadith/3062": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3065": {
    "status": 200,
    "ok": true
   },
@@ -7219,11 +7557,23 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/3108": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/3177": {
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/3180": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/3185": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3229": {
    "status": 200,
    "ok": true
   },
@@ -7232,6 +7582,10 @@
    "ok": true
   },
   "https://hadeethenc.com/en/browse/hadith/3293": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/3309": {
    "status": 200,
    "ok": true
   },
@@ -7271,7 +7625,43 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/4448": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4521": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4528": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4532": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4535": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4536": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4537": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/4538": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4543": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/4544": {
    "status": 200,
    "ok": true
   },
@@ -7292,6 +7682,10 @@
    "ok": true
   },
   "https://hadeethenc.com/en/browse/hadith/5207": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/5208": {
    "status": 200,
    "ok": true
   },
@@ -7359,6 +7753,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/5772": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/5844": {
    "status": 200,
    "ok": true
@@ -7368,6 +7766,14 @@
    "ok": true
   },
   "https://hadeethenc.com/en/browse/hadith/6075": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/64665": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/65000": {
    "status": 200,
    "ok": true
   },
@@ -7403,7 +7809,15 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/en/browse/hadith/7185": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/en/browse/hadith/7200": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/en/browse/hadith/8288": {
    "status": 200,
    "ok": true
   },
@@ -7662,7 +8076,27 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura2-aya196.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura2-aya197.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura2-aya203.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura3-aya97.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/muyassar/sura5-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/muyassar/sura5-aya95.html": {
    "status": 200,
    "ok": true
   },
@@ -7798,7 +8232,19 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya196.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya197.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya203.html": {
    "status": 200,
    "ok": true
   },
@@ -7899,6 +8345,10 @@
    "ok": true
   },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya9.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya97.html": {
    "status": 200,
    "ok": true
   },
@@ -8011,6 +8461,10 @@
    "ok": true
   },
   "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya6.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya95.html": {
    "status": 200,
    "ok": true
   },
@@ -8130,7 +8584,27 @@
    "status": 200,
    "ok": true
   },
+  "https://quran.ksu.edu.sa/translations/english/123.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/30.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/31.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/32.html": {
+   "status": 200,
+   "ok": true
+  },
   "https://quran.ksu.edu.sa/translations/english/604.html": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quran.ksu.edu.sa/translations/english/62.html": {
    "status": 200,
    "ok": true
   },

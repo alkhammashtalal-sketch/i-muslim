@@ -72,7 +72,12 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
-   "web/src/v2/wird/strings.ts#WIRD/bukhariN"
+   "web/src/v2/wird/strings.ts#WIRD/bukhariN",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -413,6 +418,9 @@
   "meaningsSaved": "Maana za aya zimehifadhiwa kwenye kifaa hiki",
   "meaningsLater": "Zilizobaki zitahifadhiwa utakaporudi mtandaoni",
   "meaningsProgress": "Maendeleo ya kuhifadhi"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Nifundishe Hija na Umra"
  },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Nifundishe Swala"
@@ -1501,7 +1509,7 @@
   "moveDown": "Sogeza {name} chini",
   "shape": "Ukubwa",
   "post": "Chapisho 3:4",
-  "story": "Hadithi fupi",
+  "story": "Hadithi ya Instagram",
   "square": "Mraba",
   "style": "Mtindo",
   "manuscript": "Mswada",
@@ -1541,7 +1549,25 @@
   "postsNote": "Chapisho moja la Instagram hubeba picha 20, kwa hiyo kadi zimetengenezwa kama machapisho kadhaa, kila moja na jalada lake na kadi ya kufunga. “Hifadhi zote” huzihifadhi zote.",
   "styleTooSmall": "Fremu ya “{name}” haiwezi kubeba baadhi ya sehemu kwa maandishi yanayosomeka kwa urahisi katika ukubwa huu, kwa hiyo kadi zimetengenezwa kwa “{other}”.",
   "noStyleHolds": "Hakuna muundo unaobeba baadhi ya sehemu kwa maandishi yanayosomeka kwa urahisi katika ukubwa huu; jaribu ukubwa mwingine.",
-  "continues": "Itaendelea…"
+  "continues": "Itaendelea…",
+  "sadu": "Mfumo wa Sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Usiku",
+  "mihrab": "Mihrabu",
+  "marble": "Marumaru",
+  "desert": "Jangwa",
+  "simple": "Rahisi",
+  "dawn": "Alfajiri",
+  "oasis": "Oasisi",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Ukubwa wa maandishi ya kadi",
+  "sizeNormal": "Kawaida",
+  "sizeLarge": "Kubwa",
+  "sizeLarger": "Kubwa zaidi",
+  "urduFace": "Hati ya Kiurdu",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safari",

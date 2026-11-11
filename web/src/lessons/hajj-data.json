@@ -1,0 +1,6107 @@
+{
+ "_generated": {
+  "by": "scripts/lessons/hajj.mjs",
+  "from": "data/processed/hadith.jsonl (HadeethEnc ar v1.7.0, en v1.25.0); data/processed/quran.jsonl (quran.ksu.edu.sa); data/processed/fatwas.jsonl (binbaz.org.sa)",
+  "addon": "0072-add160 §ب5"
+ },
+ "steps": [
+  {
+   "n": 0,
+   "key": "intro",
+   "pose": "ready",
+   "title": {
+    "ar": "قبل أن نبدأ",
+    "en": "Before we begin"
+   },
+   "kicker": 0,
+   "do": {
+    "ar": "الحج ركن من أركان الإسلام، يجب على المسلم المستطيع، وفضله عظيم.",
+    "en": "Hajj is one of the pillars of Islam. It is due on the Muslim who is able, and its reward is great."
+   },
+   "how": [
+    {
+     "id": "65000",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 84,
+      "end": 281,
+      "field": "hadeeth",
+      "sha": "23cc44d5e3582388"
+     },
+     "en": {
+      "start": 157,
+      "end": 363,
+      "field": "hadeeth",
+      "sha": "cdd4a2737b988cf9"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "src": "quran",
+     "id": "quran:3:97",
+     "topic": null
+    },
+    {
+     "id": "2758",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 68,
+      "end": 151,
+      "field": "hadeeth",
+      "sha": "85f74d0993617150"
+     },
+     "en": {
+      "start": 138,
+      "end": 290,
+      "field": "hadeeth",
+      "sha": "6895d04c3e30b035"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65626",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 65,
+      "end": 138,
+      "field": "hadeeth",
+      "sha": "85ca3fb0e0a2a87e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 1,
+   "key": "u_what",
+   "pose": "ready",
+   "title": {
+    "ar": "العمرة",
+    "en": "Umrah"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "العمرة: إحرام، ثم طواف بالبيت، ثم سعي بين الصفا والمروة، ثم حلق أو تقصير. ولمتابعة العمرة فضل، ولعمرة رمضان فضل خاص، تجد نصوصهما أدناه.",
+    "en": "Umrah is: entering ihram, then tawaf around the House, then sa‘y between Safa and Marwa, then shaving or shortening the hair. Repeating umrah has merit, and an umrah in Ramadan has a merit of its own; their texts are below."
+   },
+   "how": [
+    {
+     "id": "3309",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 598,
+      "end": 689,
+      "field": "hadeeth",
+      "sha": "e5deabf7ec5e1cf8"
+     },
+     "en": {
+      "start": 952,
+      "end": 1121,
+      "field": "hadeeth",
+      "sha": "41e7d8a082cb113a"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65626",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 65,
+      "end": 138,
+      "field": "hadeeth",
+      "sha": "85ca3fb0e0a2a87e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "2753",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 352,
+      "end": 429,
+      "field": "hadeeth",
+      "sha": "6e29ba982c21999c"
+     },
+     "en": {
+      "start": 412,
+      "end": 486,
+      "field": "hadeeth",
+      "sha": "df8d64328b2234c4"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [
+    {
+     "src": "binbaz",
+     "id": "16698",
+     "url": "https://binbaz.org.sa/fatwas/16698/%D8%A7%D9%81%D8%B6%D9%84-%D8%B2%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D8%AF%D9%89-%D9%81%D9%8A%D9%87-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+     "title": "أفضل زمان تؤدى فيه العمرة رمضان",
+     "start": 0,
+     "end": 35,
+     "text": "أفضل زمان تؤدى فيه العمرة شهر رمضان",
+     "topic": null
+    },
+    {
+     "src": "binbaz",
+     "id": "16698",
+     "url": "https://binbaz.org.sa/fatwas/16698/%D8%A7%D9%81%D8%B6%D9%84-%D8%B2%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D8%AF%D9%89-%D9%81%D9%8A%D9%87-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+     "title": "أفضل زمان تؤدى فيه العمرة رمضان",
+     "start": 210,
+     "end": 279,
+     "text": "ثم بعد ذلك العمرة في ذي القعدة، لأن عُمَرَهُ ﷺ كلها وقعت في ذي القعدة",
+     "topic": null
+    }
+   ],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 2,
+   "key": "u_miqat",
+   "pose": "ready",
+   "title": {
+    "ar": "الميقات",
+    "en": "The miqat"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "تُحرم من الميقات الذي تمرّ به في طريقك. ومن كان بيته دون المواقيت أحرم من مكانه. ومن كان في مكة وأراد العمرة خرج إلى أدنى الحِلّ فأحرم منه.",
+    "en": "You enter ihram at the miqat you pass on your way. Whoever lives closer than the miqats enters ihram from where he is. Whoever is in Makkah and wants umrah goes out to the nearest point outside the sanctuary and enters ihram there."
+   },
+   "how": [
+    {
+     "id": "65628",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 17,
+      "end": 247,
+      "field": "hadeeth",
+      "sha": "9f52dcf1c4a9a884"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65628",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 53,
+      "field": "hints",
+      "idx": 2,
+      "sha": "9c375ea89b2999ee"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65628",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 804,
+      "end": 870,
+      "field": "explanation",
+      "sha": "f6f19c6dac0982e0"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 3,
+   "key": "u_ready",
+   "pose": "ready",
+   "title": {
+    "ar": "قبل الإحرام",
+    "en": "Before ihram"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "تغتسل، ثم يلبس الرجل إزارًا ورداءً ونعلين، وتلبس المرأة ثيابها الساترة. ولا طيب في ثياب الإحرام، وفي الطيب في البدن عند الإحرام أكثر من قول، تجده في الصندوق أدناه.",
+    "en": "You bathe. Then a man wears a waist sheet, an upper sheet and sandals, and a woman wears her own covering clothes. No perfume goes on the clothes of ihram; on perfume on the body when entering ihram there is more than one view, in the box below."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 847,
+      "end": 879,
+      "field": "hadeeth",
+      "sha": "b84bac76be7190ab"
+     },
+     "en": {
+      "start": 1615,
+      "end": 1717,
+      "field": "hadeeth",
+      "sha": "b8fee992e61a11a6"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 63,
+      "field": "hints",
+      "idx": 1,
+      "sha": "5be18c52109ed0cf"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65631",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 58,
+      "end": 141,
+      "field": "hadeeth",
+      "sha": "c888dcfeed333613"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65631",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 40,
+      "field": "hints",
+      "idx": 2,
+      "sha": "47ad2be31ce1e306"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3180",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 180,
+      "end": 221,
+      "field": "explanation",
+      "sha": "41ce41945337a29b"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4532",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 93,
+      "end": 194,
+      "field": "hadeeth",
+      "sha": "7d1e1ec40505ce58"
+     },
+     "en": {
+      "start": 180,
+      "end": 332,
+      "field": "hadeeth",
+      "sha": "633f7e65d4bc1f4f"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4544",
+     "field": "hints",
+     "idx": 7,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 91,
+      "field": "hints",
+      "idx": 7,
+      "sha": "d82f7a71bd663104"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": [
+    {
+     "topic": {
+      "ar": "الطيب في البدن عند الإحرام",
+      "en": "Perfume on the body when entering ihram"
+     },
+     "texts": [
+      {
+       "id": "10844",
+       "field": "hints",
+       "idx": 0,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 146,
+        "field": "hints",
+        "idx": 0,
+        "sha": "1afc7c1af6c087ee"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "65631",
+       "field": "hints",
+       "idx": 0,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 123,
+        "field": "hints",
+        "idx": 0,
+        "sha": "a82ce664842eff16"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "65632",
+       "field": "hadeeth",
+       "idx": null,
+       "en_field": "hadeeth",
+       "en_idx": null,
+       "ar": {
+        "start": 15,
+        "end": 88,
+        "field": "hadeeth",
+        "sha": "4d2f932e64102ea7"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "key": "u_ihram",
+   "pose": "ready",
+   "title": {
+    "ar": "الإحرام والتلبية",
+    "en": "Ihram and the talbiya"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "تنوي بقلبك الدخول في العمرة وتُهلّ بها، ثم تلبّي بتلبية النبي ﷺ. يرفع الرجل بها صوته، وتخفض المرأة صوتها.",
+    "en": "You intend in your heart to enter umrah and declare it, then you say the talbiya of the Prophet ﷺ. A man raises his voice with it, and a woman keeps hers low."
+   },
+   "how": [
+    {
+     "id": "65640",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 129,
+      "end": 181,
+      "field": "hadeeth",
+      "sha": "dfc65220f1ae2cfb"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 1192,
+      "end": 1411,
+      "field": "hadeeth",
+      "sha": "197df44f46cb8b78"
+     },
+     "en": {
+      "start": 2347,
+      "end": 2816,
+      "field": "hadeeth",
+      "sha": "487fd0480671fc3b"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "65639",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 89,
+      "end": 144,
+      "field": "hadeeth",
+      "sha": "541b23cc3fef219f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4535",
+     "field": "hints",
+     "idx": 3,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 84,
+      "field": "hints",
+      "idx": 3,
+      "sha": "598d3dfc617863f9"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65639",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 54,
+      "field": "hints",
+      "idx": 2,
+      "sha": "dd5ab648d1fc22b5"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": {
+    "kind": "hadith",
+    "id": "4535",
+    "field": "hadeeth",
+    "idx": null,
+    "en_field": "hadeeth",
+    "en_idx": null,
+    "ar": {
+     "start": 119,
+     "end": 251,
+     "field": "hadeeth",
+     "sha": "9bf91eff3621ae91"
+    },
+    "en": {
+     "start": 164,
+     "end": 470,
+     "field": "hadeeth",
+     "sha": "b7a899c0d557a145"
+    },
+    "topic": null,
+    "label": null,
+    "nofull": false,
+    "speaker": null
+   },
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": [
+    {
+     "topic": {
+      "ar": "صلاة خاصة للإحرام",
+      "en": "A prayer of its own for ihram"
+     },
+     "texts": [
+      {
+       "id": "10622",
+       "field": "hints",
+       "idx": 4,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 239,
+        "field": "hints",
+        "idx": 4,
+        "sha": "7be4befcb0c96980"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "65635",
+       "field": "hadeeth",
+       "idx": null,
+       "en_field": "hadeeth",
+       "en_idx": null,
+       "ar": {
+        "start": 32,
+        "end": 208,
+        "field": "hadeeth",
+        "sha": "06289b76ccfe6057"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "key": "u_haram",
+   "pose": "ready",
+   "title": {
+    "ar": "ما يجتنبه المحرم",
+    "en": "What one in ihram avoids"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "إذا أحرمت فلا يلبس الرجل القميص ولا العمامة ولا السراويل ولا البرنس ولا الخفين، ولا يغطي رأسه. ولا تنتقب المرأة ولا تلبس القفازين. ولا تتطيّب، ولا تحلق شعرك، ولا تصيد، ولا تعقد نكاحًا ولا تخطب، وتجتنب الجماع ومقدماته، والمعاصي، والجدال.",
+    "en": "Once in ihram, a man does not wear a shirt, a turban, trousers, a hooded cloak or leather socks, and does not cover his head. A woman does not wear a face cover or gloves. You do not put on perfume, shave your hair, hunt, contract a marriage or propose one, and you keep away from marital relations and what leads to them, from sins and from quarrelling."
+   },
+   "how": [
+    {
+     "id": "4544",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 133,
+      "end": 433,
+      "field": "hadeeth",
+      "sha": "f05f66d18996092f"
+     },
+     "en": {
+      "start": 225,
+      "end": 587,
+      "field": "hadeeth",
+      "sha": "34dea969ca13381d"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4544",
+     "field": "hints",
+     "idx": 6,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 145,
+      "field": "hints",
+      "idx": 6,
+      "sha": "17cb4fa8e13a10f9"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10844",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 569,
+      "end": 662,
+      "field": "hadeeth",
+      "sha": "194bbf51edc0e68c"
+     },
+     "en": {
+      "start": 1013,
+      "end": 1111,
+      "field": "hadeeth",
+      "sha": "c0bee9f1cbab13d8"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3180",
+     "field": "hints",
+     "idx": 7,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 53,
+      "field": "hints",
+      "idx": 7,
+      "sha": "3fb2077152ac80aa"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4536",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 42,
+      "field": "hints",
+      "idx": 2,
+      "sha": "2bca47f52f870ee8"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "5772",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 145,
+      "end": 184,
+      "field": "hadeeth",
+      "sha": "4e4b90c36cefc428"
+     },
+     "en": {
+      "start": 228,
+      "end": 282,
+      "field": "hadeeth",
+      "sha": "22b94a6f7fc1faa4"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "src": "quran",
+     "id": "quran:5:95",
+     "topic": null
+    },
+    {
+     "id": "65944",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 329,
+      "end": 385,
+      "field": "hadeeth",
+      "sha": "5f47f780d2979ea1"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "src": "quran",
+     "id": "quran:2:197",
+     "topic": null
+    },
+    {
+     "id": "2758",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 70,
+      "end": 146,
+      "field": "explanation",
+      "sha": "ea0af834466d607f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": [
+    {
+     "topic": {
+      "ar": "قطع الخفين لمن لم يجد نعلين",
+      "en": "Cutting the leather socks for one who finds no sandals"
+     },
+     "texts": [
+      {
+       "id": "4544",
+       "field": "hints",
+       "idx": 11,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 61,
+        "field": "hints",
+        "idx": 11,
+        "sha": "a1e36487eae5e92c"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "4532",
+       "field": "hints",
+       "idx": 3,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 64,
+        "field": "hints",
+        "idx": 3,
+        "sha": "5adf248466c4ab78"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "4532",
+       "field": "explanation",
+       "idx": null,
+       "en_field": "explanation",
+       "en_idx": null,
+       "ar": {
+        "start": 90,
+        "end": 176,
+        "field": "explanation",
+        "sha": "e46fa393552e997b"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "key": "u_tawaf",
+   "pose": "ready",
+   "title": {
+    "ar": "الطواف",
+    "en": "Tawaf"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "إذا بلغت البيت طفت به سبعة أشواط، تبدأ من الحجر الأسود، فتستلمه وتقبّله إن تيسّر لك، ولك أن تشير إليه وتكبّر. ويرمل الرجل في الأشواط الثلاثة الأولى ويمشي في الأربعة، ويضطبع في هذا الطواف. وتطوف على طهارة.",
+    "en": "When you reach the House you go round it seven times, starting at the Black Stone: you touch it and kiss it if that is easy for you, and you may point to it and say Allahu akbar. A man walks briskly in the first three rounds and normally in the last four, and wears his upper sheet under the right arm in this tawaf. You perform tawaf in a state of purity."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 1474,
+      "end": 1532,
+      "field": "hadeeth",
+      "sha": "0efdf18892ca1449"
+     },
+     "en": {
+      "start": 2929,
+      "end": 3103,
+      "field": "hadeeth",
+      "sha": "b459ddbf5ad5d4c7"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "3309",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 811,
+      "end": 973,
+      "field": "hadeeth",
+      "sha": "f433364b071be475"
+     },
+     "en": {
+      "start": 1350,
+      "end": 1558,
+      "field": "hadeeth",
+      "sha": "62f269d1fb4b2e3c"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 9,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 48,
+      "field": "hints",
+      "idx": 9,
+      "sha": "ef6bfe6707e1746a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3024",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 35,
+      "end": 253,
+      "field": "hadeeth",
+      "sha": "a723d0d1e8d68fc9"
+     },
+     "en": {
+      "start": 0,
+      "end": 284,
+      "field": "hadeeth",
+      "sha": "6829f4b4db1cb583"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من فعل عمر رضي الله عنه وكلامه",
+      "en": "What ‘Umar did and said (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "3024",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 66,
+      "field": "hints",
+      "idx": 0,
+      "sha": "a241928e073fce52"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65648",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 60,
+      "end": 133,
+      "field": "hadeeth",
+      "sha": "d86460e30478e631"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3020",
+     "field": "hints",
+     "idx": 4,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 53,
+      "field": "hints",
+      "idx": 4,
+      "sha": "2817089453d52500"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65645",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 52,
+      "end": 143,
+      "field": "hadeeth",
+      "sha": "c71a32de3bd32c0a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65645",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 291,
+      "end": 408,
+      "field": "explanation",
+      "sha": "ddeb47d5437002d8"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65645",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 32,
+      "field": "hints",
+      "idx": 0,
+      "sha": "fd6530bafdf376bc"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10010",
+     "field": "hints",
+     "idx": 11,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 141,
+      "field": "hints",
+      "idx": 11,
+      "sha": "d7dc99970550bbac"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [
+    {
+     "src": "binbaz",
+     "id": "22522",
+     "url": "https://binbaz.org.sa/fatwas/22522/%D9%85%D8%A7-%D8%AD%D9%83%D9%85-%D9%85%D9%86-%D8%A7%D8%AD%D8%AF%D8%AB-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D9%81",
+     "title": "ما حكم مَنْ أحدث أثناء الطواف؟",
+     "start": 0,
+     "end": 60,
+     "text": "الطواف مثل الصلاة، إذا أحدث ينقطع، يذهب يتوضأ ويعيده من أوله",
+     "topic": null
+    }
+   ],
+   "links": [
+    {
+     "key": "wudu",
+     "ar": "درس الوضوء",
+     "en": "The ablution lesson",
+     "href": "/today/lesson/wudu"
+    }
+   ],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 7,
+   "key": "u_tawaf2",
+   "pose": "ready",
+   "title": {
+    "ar": "في أثناء الطواف",
+    "en": "During the tawaf"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "تستلم الركن اليماني بيدك ولا تقبّله، ولا تستلم غير الركنين. وتقول بين الركنين الدعاء الذي تراه في «ماذا تقول». وتذكر الله وتدعوه بما شئت، فليس لكل شوط دعاء مخصوص.",
+    "en": "You touch the Yemeni corner with your hand without kissing it, and touch no corner but these two. Between the two corners you say the supplication under “What to say”. You remember Allah and ask Him for what you wish; no round has a supplication of its own."
+   },
+   "how": [
+    {
+     "id": "3026",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 40,
+      "end": 135,
+      "field": "hadeeth",
+      "sha": "c75e3a311034881e"
+     },
+     "en": {
+      "start": 0,
+      "end": 207,
+      "field": "hadeeth",
+      "sha": "cd7954699052e06d"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3026",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 367,
+      "end": 492,
+      "field": "explanation",
+      "sha": "f0e07d9e8fc2dd52"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65646",
+     "field": "hints",
+     "idx": 3,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 78,
+      "field": "hints",
+      "idx": 3,
+      "sha": "91ad4af6cc788f30"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65646",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 42,
+      "field": "hints",
+      "idx": 2,
+      "sha": "50dedb3c27b120ba"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": {
+    "kind": "hadith",
+    "id": "65646",
+    "field": "hadeeth",
+    "idx": null,
+    "en_field": "hadeeth",
+    "en_idx": null,
+    "ar": {
+     "start": 88,
+     "end": 179,
+     "field": "hadeeth",
+     "sha": "67073a15c4969459"
+    },
+    "en": null,
+    "topic": null,
+    "label": null,
+    "nofull": false,
+    "speaker": null
+   },
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 8,
+   "key": "u_rakatain",
+   "pose": "stand",
+   "title": {
+    "ar": "ركعتا الطواف",
+    "en": "The two rakahs of tawaf"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "ثم تصلي ركعتين خلف مقام إبراهيم، تقرأ فيهما بعد الفاتحة سورتي الإخلاص والكافرون. ثم تشرب من زمزم.",
+    "en": "Then you pray two rakahs behind the Station of Ibrahim, reciting after al-Fatiha the surahs al-Ikhlas and al-Kafirun. Then you drink from Zamzam."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 1534,
+      "end": 1649,
+      "field": "hadeeth",
+      "sha": "cf1007f516a9bf86"
+     },
+     "en": {
+      "start": 3104,
+      "end": 3318,
+      "field": "hadeeth",
+      "sha": "4566aaef5ff33cf8"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 1717,
+      "end": 1773,
+      "field": "hadeeth",
+      "sha": "49c0ac2d665f6baa"
+     },
+     "en": {
+      "start": 3647,
+      "end": 3766,
+      "field": "hadeeth",
+      "sha": "8a3dbe34c83c5f8e"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من كلام محمد بن علي، والد جعفر، في روايته عن جابر رضي الله عنه",
+      "en": "The words of Muhammad ibn ‘Ali, Ja‘far’s father, in his report from Jabir (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "3309",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 975,
+      "end": 1036,
+      "field": "hadeeth",
+      "sha": "8206c7d827a0f6f5"
+     },
+     "en": {
+      "start": 1565,
+      "end": 1621,
+      "field": "hadeeth",
+      "sha": "f40cbe354ed54f37"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 11,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 220,
+      "field": "hints",
+      "idx": 11,
+      "sha": "688ed90e58d4a8a2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65647",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 122,
+      "end": 161,
+      "field": "hadeeth",
+      "sha": "99e66265e5df0c0e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65676",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 65,
+      "end": 104,
+      "field": "hadeeth",
+      "sha": "a233cf1765acf83f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [
+    {
+     "key": "prayer",
+     "ar": "درس الصلاة",
+     "en": "The prayer lesson",
+     "href": "/today/lesson/prayer"
+    }
+   ],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 9,
+   "key": "u_say",
+   "pose": "ready",
+   "title": {
+    "ar": "السعي بين الصفا والمروة",
+    "en": "Sa‘y between Safa and Marwa"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "تبدأ بالصفا، فترقى عليه حتى ترى البيت، وتستقبل القبلة فتوحّد الله وتكبّره، وتقول هذا الذكر ثلاثًا وتدعو بينها. ثم تمشي إلى المروة، ويسعى الرجل سعيًا شديدًا بين العلمين الأخضرين، وتفعل على المروة كما فعلت على الصفا. سبعة أشواط، تختمها بالمروة.",
+    "en": "You begin at Safa: you climb it until you see the House, face the qibla, declare Allah’s oneness and greatness, and say this remembrance three times with supplication between. Then you walk to Marwa; a man runs between the two green markers. On Marwa you do as you did on Safa. Seven rounds, ending at Marwa."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 1801,
+      "end": 1990,
+      "field": "hadeeth",
+      "sha": "dba75130650d492b"
+     },
+     "en": {
+      "start": 3851,
+      "end": 4197,
+      "field": "hadeeth",
+      "sha": "d9aadc8240b70b4f"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 2135,
+      "end": 2301,
+      "field": "hadeeth",
+      "sha": "c9bdd3f545086cd8"
+     },
+     "en": {
+      "start": 4326,
+      "end": 4619,
+      "field": "hadeeth",
+      "sha": "433f496fdf113282"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 2303,
+      "end": 2335,
+      "field": "hadeeth",
+      "sha": "75d37e2696e91ad6"
+     },
+     "en": {
+      "start": 4625,
+      "end": 4668,
+      "field": "hadeeth",
+      "sha": "4b5ffaf0e1b7dd32"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "3309",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 1038,
+      "end": 1113,
+      "field": "hadeeth",
+      "sha": "dfedad15cd5d9fe7"
+     },
+     "en": {
+      "start": 1623,
+      "end": 1709,
+      "field": "hadeeth",
+      "sha": "7c596c1bcfeca750"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65650",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 68,
+      "end": 126,
+      "field": "hadeeth",
+      "sha": "5cfe166001aef21c"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 16,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 196,
+      "field": "hints",
+      "idx": 16,
+      "sha": "b41fba50231c1246"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 22,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 156,
+      "field": "hints",
+      "idx": 22,
+      "sha": "49ef8433f953077f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 21,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 81,
+      "field": "hints",
+      "idx": 21,
+      "sha": "646d429824792a96"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "hints",
+     "idx": 10,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 64,
+      "field": "hints",
+      "idx": 10,
+      "sha": "1429acb940e68f71"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": {
+    "kind": "hadith",
+    "id": "10622",
+    "field": "hadeeth",
+    "idx": null,
+    "en_field": "hadeeth",
+    "en_idx": null,
+    "ar": {
+     "start": 1999,
+     "end": 2133,
+     "field": "hadeeth",
+     "sha": "924f8bf1d5c2c3c5"
+    },
+    "en": {
+     "start": 4213,
+     "end": 4324,
+     "field": "hadeeth",
+     "sha": "25979a605919432c"
+    },
+    "topic": null,
+    "label": null,
+    "nofull": false,
+    "speaker": null
+   },
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 10,
+   "key": "u_halq",
+   "pose": "ready",
+   "title": {
+    "ar": "الحلق أو التقصير",
+    "en": "Shaving or shortening"
+   },
+   "kicker": 1,
+   "do": {
+    "ar": "ثم يحلق الرجل رأسه أو يقصّر منه، والحلق أفضل، وتقصّر المرأة من شعرها قدر أنملة. وبهذا تمّت عمرتك، وحلّ لك ما حرم عليك بالإحرام.",
+    "en": "Then a man shaves his head or shortens his hair, and shaving is better; a woman shortens her hair by a fingertip’s length. With this your umrah is complete, and what ihram forbade you is allowed again."
+   },
+   "how": [
+    {
+     "id": "7185",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 77,
+      "end": 313,
+      "field": "hadeeth",
+      "sha": "23a22b83c16772c3"
+     },
+     "en": {
+      "start": 0,
+      "end": 579,
+      "field": "hadeeth",
+      "sha": "3a65396019bbb4e4"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "7185",
+     "field": "hints",
+     "idx": 9,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 48,
+      "field": "hints",
+      "idx": 9,
+      "sha": "eae08433c50da3dc"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65663",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 52,
+      "end": 99,
+      "field": "hadeeth",
+      "sha": "52671a12f9d26699"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65663",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 220,
+      "end": 307,
+      "field": "explanation",
+      "sha": "e239d9f739158bad"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "7185",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 365,
+      "end": 477,
+      "field": "explanation",
+      "sha": "78b028e5f3c64694"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4537",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 106,
+      "end": 187,
+      "field": "hadeeth",
+      "sha": "3ad4d1cadc509b49"
+     },
+     "en": {
+      "start": 289,
+      "end": 499,
+      "field": "hadeeth",
+      "sha": "cddf7e7dd53d179e"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 11,
+   "key": "h_types",
+   "pose": "ready",
+   "title": {
+    "ar": "أنواع النسك الثلاثة",
+    "en": "The three ways of Hajj"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "يُحرم الحاج بواحد من ثلاثة أنساك. التمتع: يعتمر ويحلّ، ثم يحرم بالحج، وعليه هدي. والقِران: يحرم بالعمرة والحج معًا، ويكفيه طواف واحد وسعي واحد، وعليه هدي. والإفراد: يحرم بالحج وحده.",
+    "en": "The pilgrim enters ihram for one of three ways. Tamattu‘: he performs umrah and leaves ihram, then enters ihram for Hajj, and owes a sacrifice. Qiran: he enters ihram for umrah and Hajj together; one tawaf and one sa‘y suffice him, and he owes a sacrifice. Ifrad: he enters ihram for Hajj alone."
+   },
+   "how": [
+    {
+     "id": "65640",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 129,
+      "end": 211,
+      "field": "hadeeth",
+      "sha": "7892a1537188220a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 121,
+      "field": "hints",
+      "idx": 2,
+      "sha": "4c275227b5c69398"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 271,
+      "end": 367,
+      "field": "explanation",
+      "sha": "7afb79e27b6cbcb0"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 502,
+      "end": 810,
+      "field": "hadeeth",
+      "sha": "788071d8f8cb46b9"
+     },
+     "en": {
+      "start": 821,
+      "end": 1289,
+      "field": "hadeeth",
+      "sha": "dad64c3a36c4be14"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "src": "quran",
+     "id": "quran:2:196",
+     "topic": null
+    },
+    {
+     "id": "65638",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 190,
+      "end": 223,
+      "field": "hadeeth",
+      "sha": "d5a15088228871e2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "hints",
+     "idx": 22,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 54,
+      "field": "hints",
+      "idx": 22,
+      "sha": "5f604e354324c9fa"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10010",
+     "field": "hints",
+     "idx": 21,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 97,
+      "field": "hints",
+      "idx": 21,
+      "sha": "aa636d3bee03740f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65644",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 16,
+      "end": 70,
+      "field": "hadeeth",
+      "sha": "67015bee93ccdcc2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 12,
+   "key": "h_tarwiya",
+   "pose": "ready",
+   "title": {
+    "ar": "اليوم الثامن: يوم التروية",
+    "en": "The 8th: the day of Tarwiya"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "في اليوم الثامن من ذي الحجة يحرم بالحج من حلّ من عمرته، من مكانه في مكة، ويتوجّه الحجاج إلى منى، فيصلّون بها الظهر والعصر والمغرب والعشاء والفجر، ويقصرون الرباعية ركعتين.",
+    "en": "On the 8th of Dhu al-Hijjah, whoever left ihram after umrah enters ihram for Hajj from where he is in Makkah, and the pilgrims go to Mina. There they pray Dhuhr, Asr, Maghrib, Isha and Fajr, shortening the four-rakah prayers to two."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 3249,
+      "end": 3379,
+      "field": "hadeeth",
+      "sha": "497e1783325370bb"
+     },
+     "en": {
+      "start": 6860,
+      "end": 7096,
+      "field": "hadeeth",
+      "sha": "cb85fcdc30ff79d6"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 25,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 181,
+      "field": "hints",
+      "idx": 25,
+      "sha": "f49e3cdbfd27021e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65628",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 675,
+      "end": 720,
+      "field": "explanation",
+      "sha": "f2c4204fefac1433"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10010",
+     "field": "hints",
+     "idx": 17,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 160,
+      "field": "hints",
+      "idx": 17,
+      "sha": "ba92f0abf373d45f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65539",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 39,
+      "end": 136,
+      "field": "hadeeth",
+      "sha": "e82b4127c5e4d610"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 13,
+   "key": "h_arafa",
+   "pose": "ready",
+   "title": {
+    "ar": "اليوم التاسع: يوم عرفة",
+    "en": "The 9th: the day of Arafah"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "بعد طلوع الشمس تسير إلى عرفة. فإذا زالت الشمس سمعت الخطبة، وصلّيت الظهر والعصر جمعًا وقصرًا بأذان واحد وإقامتين. ثم تقف بعرفة مستقبل القبلة، تذكر الله وتدعوه حتى تغرب الشمس. وعرفة كلها موقف، والوقوف بها لا يتم الحج إلا به.",
+    "en": "After sunrise you go to Arafah. When the sun passes its height you hear the sermon and pray Dhuhr and Asr together and shortened, with one call to prayer and two iqamas. Then you stand at Arafah facing the qibla, remembering Allah and asking Him, until the sun sets. All of Arafah is a place to stand, and Hajj is not complete without standing there."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 3381,
+      "end": 3655,
+      "field": "hadeeth",
+      "sha": "12a2b0353fc6d1d9"
+     },
+     "en": {
+      "start": 7109,
+      "end": 7542,
+      "field": "hadeeth",
+      "sha": "019bf4ce5e88bf12"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 3657,
+      "end": 3727,
+      "field": "hadeeth",
+      "sha": "4ef4f43c81f13587"
+     },
+     "en": {
+      "start": 7548,
+      "end": 7720,
+      "field": "hadeeth",
+      "sha": "f69f541fccacd7cf"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 4477,
+      "end": 4705,
+      "field": "hadeeth",
+      "sha": "3a4fa034189ecbb6"
+     },
+     "en": {
+      "start": 9139,
+      "end": 9554,
+      "field": "hadeeth",
+      "sha": "62b24e7f9cc294bb"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 30,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 151,
+      "field": "hints",
+      "idx": 30,
+      "sha": "9f0da3ea53f29d8e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65510",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 90,
+      "end": 103,
+      "field": "hadeeth",
+      "sha": "c27c1d141f409dfc"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65652",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 42,
+      "field": "hints",
+      "idx": 0,
+      "sha": "a3699db70c7d5f2a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 32,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 60,
+      "field": "hints",
+      "idx": 32,
+      "sha": "cd084aea9b5d852c"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 35,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 161,
+      "field": "hints",
+      "idx": 35,
+      "sha": "7a4bba55fa74c334"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "8288",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 33,
+      "end": 169,
+      "field": "hadeeth",
+      "sha": "bdbb0a9d4487a1db"
+     },
+     "en": {
+      "start": 0,
+      "end": 316,
+      "field": "hadeeth",
+      "sha": "def03b93652dcb15"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65654",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 131,
+      "end": 184,
+      "field": "hadeeth",
+      "sha": "fc23586bf94c98d8"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65654",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 27,
+      "field": "hints",
+      "idx": 0,
+      "sha": "50c27ac2051826d3"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65653",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 265,
+      "end": 358,
+      "field": "hadeeth",
+      "sha": "34780f3c1ce20264"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 14,
+   "key": "h_muzdalifa",
+   "pose": "ready",
+   "title": {
+    "ar": "ليلة مزدلفة",
+    "en": "The night at Muzdalifah"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "إذا غربت الشمس دفعت إلى مزدلفة بسكينة. فإذا بلغتها صلّيت المغرب والعشاء جمعًا، والعشاء ركعتين، بأذان واحد وإقامتين، ثم تبيت بها، وتصلي الفجر أول وقته. ثم تقف عند المشعر الحرام تذكر الله وتدعوه حتى يُسفر جدًّا، وتدفع إلى منى قبل طلوع الشمس. وقد رخّص النبي ﷺ للضعفة أن يدفعوا بليل.",
+    "en": "When the sun sets you move on to Muzdalifah calmly. There you pray Maghrib and Isha together, Isha as two rakahs, with one call to prayer and two iqamas, then spend the night, and pray Fajr at the start of its time. Then you stand at al-Mash‘ar al-Haram remembering Allah and asking Him until the light is full, and move on to Mina before sunrise. The Prophet ﷺ allowed the weak to leave at night."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 4768,
+      "end": 4916,
+      "field": "hadeeth",
+      "sha": "86d47c12306c6d1d"
+     },
+     "en": {
+      "start": 9668,
+      "end": 9861,
+      "field": "hadeeth",
+      "sha": "3df69aa6c80bfcfb"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "3034",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 227,
+      "end": 308,
+      "field": "hadeeth",
+      "sha": "af6ed9a11c6a93b3"
+     },
+     "en": {
+      "start": 292,
+      "end": 358,
+      "field": "hadeeth",
+      "sha": "495bd48cae5b4336"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 4969,
+      "end": 5150,
+      "field": "hadeeth",
+      "sha": "33b82eef1cc62ff8"
+     },
+     "en": {
+      "start": 9960,
+      "end": 10290,
+      "field": "hadeeth",
+      "sha": "932dd132d1e8f6e6"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10623",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 92,
+      "end": 125,
+      "field": "hadeeth",
+      "sha": "687c6b5fb34fc5b9"
+     },
+     "en": {
+      "start": 165,
+      "end": 227,
+      "field": "hadeeth",
+      "sha": "0a829ef0db13d40f"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65657",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 39,
+      "end": 157,
+      "field": "hadeeth",
+      "sha": "0d5e481be65154e7"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65657",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 351,
+      "end": 407,
+      "field": "explanation",
+      "sha": "d3ada472fe2c74c2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 5152,
+      "end": 5282,
+      "field": "hadeeth",
+      "sha": "3a7effffc22c3060"
+     },
+     "en": {
+      "start": 10357,
+      "end": 10679,
+      "field": "hadeeth",
+      "sha": "8a874a3ae320bf7b"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "65510",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 138,
+      "end": 150,
+      "field": "hadeeth",
+      "sha": "2341b5c0a128d85e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65659",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 32,
+      "end": 100,
+      "field": "hadeeth",
+      "sha": "aad370f685065349"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65658",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 82,
+      "field": "hints",
+      "idx": 0,
+      "sha": "8246b549de8c8158"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65658",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 86,
+      "field": "hints",
+      "idx": 1,
+      "sha": "176f00e4af024d82"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 15,
+   "key": "h_aqaba",
+   "pose": "ready",
+   "title": {
+    "ar": "اليوم العاشر: رمي جمرة العقبة",
+    "en": "The 10th: stoning Jamrat al-Aqabah"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "يوم النحر تبدأ برمي جمرة العقبة وحدها بسبع حصيات صغار، واحدةً بعد واحدة، تكبّر مع كل حصاة، ولا تقف بعدها للدعاء. والرمي اتباعٌ للنبي ﷺ.",
+    "en": "On the Day of Sacrifice you begin by stoning Jamrat al-Aqabah alone with seven small pebbles, one after another, saying Allahu akbar with each, and you do not stop after it to supplicate. The stoning is following the Prophet ﷺ."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 5683,
+      "end": 5788,
+      "field": "hadeeth",
+      "sha": "4045269f87e33e67"
+     },
+     "en": {
+      "start": 11428,
+      "end": 11622,
+      "field": "hadeeth",
+      "sha": "1f5187c4943926e2"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "4448",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 35,
+      "end": 205,
+      "field": "hadeeth",
+      "sha": "fe16010907a92fcc"
+     },
+     "en": {
+      "start": 0,
+      "end": 302,
+      "field": "hadeeth",
+      "sha": "908c125d39d8ed8a"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف عبد الرحمن بن يزيد لرمي ابن مسعود رضي الله عنه",
+      "en": "‘Abdur-Rahman ibn Yazid describing Ibn Mas‘ud’s stoning (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "65661",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 14,
+      "end": 67,
+      "field": "hadeeth",
+      "sha": "52e767c3bfe58944"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65662",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 35,
+      "end": 120,
+      "field": "hadeeth",
+      "sha": "6c36d665bd80b4ce"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4448",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 45,
+      "field": "hints",
+      "idx": 0,
+      "sha": "372742f2010654c0"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4448",
+     "field": "hints",
+     "idx": 4,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 48,
+      "field": "hints",
+      "idx": 4,
+      "sha": "a040ccbb66d53373"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4448",
+     "field": "hints",
+     "idx": 3,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 71,
+      "field": "hints",
+      "idx": 3,
+      "sha": "96c2737c639c2da0"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4448",
+     "field": "hints",
+     "idx": 5,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 77,
+      "field": "hints",
+      "idx": 5,
+      "sha": "93910bf0ff8805af"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 16,
+   "key": "h_nahr",
+   "pose": "ready",
+   "title": {
+    "ar": "النحر",
+    "en": "The sacrifice"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "ثم ينحر المتمتع والقارن هديه، ومنى كلها منحر، وتجزئ البدنة أو البقرة عن سبعة. ويأكل منه ويتصدّق، ولا يعطي الجزار منه أجرته. ومن لم يجد هديًا صام ثلاثة أيام في الحج وسبعة إذا رجع.",
+    "en": "Then the one doing tamattu‘ or qiran sacrifices his animal; all of Mina is a place of sacrifice, and a camel or a cow suffices for seven. He eats from it and gives in charity, and does not pay the butcher from it. Whoever finds no animal fasts three days during Hajj and seven when he returns."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 5790,
+      "end": 5952,
+      "field": "hadeeth",
+      "sha": "a40abf41d9f6782d"
+     },
+     "en": {
+      "start": 11693,
+      "end": 12039,
+      "field": "hadeeth",
+      "sha": "02ddb940f016d42a"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "65510",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 105,
+      "end": 136,
+      "field": "hadeeth",
+      "sha": "ede211ccee918808"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "64665",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 27,
+      "end": 134,
+      "field": "hadeeth",
+      "sha": "39a9a25f89a9a98b"
+     },
+     "en": {
+      "start": 0,
+      "end": 253,
+      "field": "hadeeth",
+      "sha": "c2011e1e65f4914d"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3065",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 38,
+      "end": 217,
+      "field": "hadeeth",
+      "sha": "ae6d58ceac77dcf2"
+     },
+     "en": {
+      "start": 0,
+      "end": 310,
+      "field": "hadeeth",
+      "sha": "3fb579f757a20db0"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 41,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 40,
+      "field": "hints",
+      "idx": 41,
+      "sha": "a619d85b216462c6"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3065",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 112,
+      "field": "hints",
+      "idx": 2,
+      "sha": "a6a4d4bd5689d49f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 722,
+      "end": 810,
+      "field": "hadeeth",
+      "sha": "6e1faf3fcb282019"
+     },
+     "en": {
+      "start": 1170,
+      "end": 1289,
+      "field": "hadeeth",
+      "sha": "42202b4d1f7064ca"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65518",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 41,
+      "end": 97,
+      "field": "hadeeth",
+      "sha": "0b9055c9900b1625"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 17,
+   "key": "h_halq",
+   "pose": "ready",
+   "title": {
+    "ar": "الحلق والتحلل الأول",
+    "en": "Shaving and the first release"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "ثم تحلق رأسك أو تقصّر، وتبدأ بالشقّ الأيمن. وبالرمي والحلق تحلّ التحلل الأول، فلك أن تتطيّب، ويبقى عليك اجتناب النساء حتى تطوف طواف الإفاضة.",
+    "en": "Then you shave your head or shorten your hair, beginning with the right side. With the stoning and the shaving comes the first release: you may put on perfume, and you keep away from your spouse until you have made tawaf al-ifadah."
+   },
+   "how": [
+    {
+     "id": "3052",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 28,
+      "end": 197,
+      "field": "hadeeth",
+      "sha": "496a11e2df0a5f20"
+     },
+     "en": {
+      "start": 62,
+      "end": 472,
+      "field": "hadeeth",
+      "sha": "547e77ecb6f3dc1e"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3052",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 48,
+      "field": "hints",
+      "idx": 0,
+      "sha": "e0b614bc53da9b9c"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "7185",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 77,
+      "end": 313,
+      "field": "hadeeth",
+      "sha": "23a22b83c16772c3"
+     },
+     "en": {
+      "start": 0,
+      "end": 579,
+      "field": "hadeeth",
+      "sha": "3a65396019bbb4e4"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65663",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 52,
+      "end": 99,
+      "field": "hadeeth",
+      "sha": "52671a12f9d26699"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 1107,
+      "end": 1194,
+      "field": "explanation",
+      "sha": "2a848aed5cde6857"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65631",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 43,
+      "field": "hints",
+      "idx": 1,
+      "sha": "2bb437e79a401b9a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "5208",
+     "field": "hints",
+     "idx": 3,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 58,
+      "field": "hints",
+      "idx": 3,
+      "sha": "41788ead9e59c5dd"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 18,
+   "key": "h_ifada",
+   "pose": "ready",
+   "title": {
+    "ar": "طواف الإفاضة والسعي",
+    "en": "Tawaf al-ifadah and sa‘y"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "ثم تنزل إلى مكة فتطوف طواف الإفاضة، ولا يتم الحج إلا به، ولا رمل فيه. ثم يسعى المتمتع بين الصفا والمروة لحجه، ويكفي القارنَ سعيُه الأول. وبه تحلّ من كل شيء.",
+    "en": "Then you go down to Makkah and make tawaf al-ifadah; Hajj is not complete without it, and there is no brisk walking in it. Then the one doing tamattu‘ makes sa‘y between Safa and Marwa for his Hajj, while the one doing qiran is sufficed by his first sa‘y. With it everything becomes allowed to you."
+   },
+   "how": [
+    {
+     "id": "10622",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 5954,
+      "end": 6022,
+      "field": "hadeeth",
+      "sha": "00e90fb814780865"
+     },
+     "en": {
+      "start": 12040,
+      "end": 12198,
+      "field": "hadeeth",
+      "sha": "f9dc6065f9abc494"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+      "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 42,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 35,
+      "end": 125,
+      "field": "hints",
+      "idx": 42,
+      "sha": "273477472ae3dddd"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "5208",
+     "field": "hints",
+     "idx": 7,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 57,
+      "field": "hints",
+      "idx": 7,
+      "sha": "85bc7f4af07862c9"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10010",
+     "field": "hints",
+     "idx": 18,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 45,
+      "field": "hints",
+      "idx": 18,
+      "sha": "47477e417e841e13"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65668",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 12,
+      "end": 74,
+      "field": "hadeeth",
+      "sha": "5f12573a0df911b2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65649",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 107,
+      "end": 186,
+      "field": "explanation",
+      "sha": "3398580b7778ea8c"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65649",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 38,
+      "end": 121,
+      "field": "hadeeth",
+      "sha": "5b4ba6f542ec0e46"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3309",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 1196,
+      "end": 1265,
+      "field": "explanation",
+      "sha": "c64639e1ecdd1126"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "5208",
+     "field": "hints",
+     "idx": 3,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 58,
+      "field": "hints",
+      "idx": 3,
+      "sha": "41788ead9e59c5dd"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 19,
+   "key": "h_order",
+   "pose": "ready",
+   "title": {
+    "ar": "إن قدّمت أو أخّرت",
+    "en": "If you do one before another"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "أعمال يوم النحر بالترتيب: الرمي، ثم النحر، ثم الحلق، ثم الطواف. وإن قدّمت منها شيئًا على شيء فلا حرج عليك.",
+    "en": "The acts of the Day of Sacrifice in order are: the stoning, then the sacrifice, then the shaving, then the tawaf. If you do one of them before another, there is no harm on you."
+   },
+   "how": [
+    {
+     "id": "65664",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 61,
+      "end": 308,
+      "field": "hadeeth",
+      "sha": "9963d87ed6563290"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65664",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 65,
+      "field": "hints",
+      "idx": 0,
+      "sha": "0216d3ba6f8e5a7a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65664",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 87,
+      "field": "hints",
+      "idx": 1,
+      "sha": "2f2337ec8400a5c9"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 20,
+   "key": "h_tashriq",
+   "pose": "ready",
+   "title": {
+    "ar": "أيام التشريق",
+    "en": "The days of Tashriq"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "تبيت بمنى ليالي أيام التشريق، وترمي كل يوم بعد زوال الشمس الجمرات الثلاث: الصغرى ثم الوسطى ثم جمرة العقبة، كل واحدة بسبع حصيات تكبّر مع كل حصاة. وبعد الصغرى والوسطى تقف مستقبل القبلة وتدعو طويلًا رافعًا يديك. ولا تُصام هذه الأيام إلا لمن لم يجد الهدي، ويُكثر فيها ذكر الله. ولك أن تتعجّل فتنفر بعد يومين، أو تتأخّر إلى الثالث.",
+    "en": "You spend the nights of the days of Tashriq at Mina, and each day after the sun passes its height you stone the three jamarat: the small, then the middle, then Jamrat al-Aqabah, each with seven pebbles, saying Allahu akbar with each. After the small and the middle you stand facing the qibla and supplicate at length with your hands raised. These days are not fasted, except by one who found no sacrificial animal, and Allah is remembered much in them. You may hurry and leave after two days, or stay on to the third."
+   },
+   "how": [
+    {
+     "id": "3108",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 40,
+      "end": 167,
+      "field": "hadeeth",
+      "sha": "9163fee44cfdfe86"
+     },
+     "en": {
+      "start": 0,
+      "end": 281,
+      "field": "hadeeth",
+      "sha": "d8c9d31a50f4c570"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3108",
+     "field": "explanation",
+     "idx": null,
+     "en_field": "explanation",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 78,
+      "field": "explanation",
+      "sha": "70a0aa42c1ec9067"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3108",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 282,
+      "field": "hints",
+      "idx": 2,
+      "sha": "78dd995ba03c054a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65661",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 69,
+      "end": 96,
+      "field": "hadeeth",
+      "sha": "f891f7e24baec44b"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65660",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 26,
+      "end": 393,
+      "field": "hadeeth",
+      "sha": "ad14d03444ee8c09"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من فعل ابن عمر رضي الله عنهما وكلامه",
+      "en": "What Ibn ‘Umar did and said (may Allah be pleased with him and his father)"
+     }
+    },
+    {
+     "id": "65660",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 67,
+      "field": "hints",
+      "idx": 2,
+      "sha": "46fac9d5751749fa"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65519",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 60,
+      "end": 86,
+      "field": "hadeeth",
+      "sha": "d37b5b473f505bf8"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65518",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 41,
+      "end": 97,
+      "field": "hadeeth",
+      "sha": "0b9055c9900b1625"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65519",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 38,
+      "field": "hints",
+      "idx": 1,
+      "sha": "24c7fd1cf9f0ca8e"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "src": "quran",
+     "id": "quran:2:203",
+     "topic": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 21,
+   "key": "h_wada",
+   "pose": "ready",
+   "title": {
+    "ar": "طواف الوداع",
+    "en": "The farewell tawaf"
+   },
+   "kicker": 2,
+   "do": {
+    "ar": "إذا أردت السفر من مكة جعلت آخر عهدك بالبيت طوافًا به، وهو طواف الوداع. وخُفّف عن الحائض فلا وداع عليها.",
+    "en": "When you are about to leave Makkah, you make your last act at the House a tawaf around it: the farewell tawaf. A menstruating woman is excused from it."
+   },
+   "how": [
+    {
+     "id": "3229",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 43,
+      "end": 119,
+      "field": "hadeeth",
+      "sha": "2789fd4b4c43cc81"
+     },
+     "en": {
+      "start": 0,
+      "end": 196,
+      "field": "hadeeth",
+      "sha": "c734bd873baf3129"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3229",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 148,
+      "field": "hints",
+      "idx": 0,
+      "sha": "3e9b2aef59bb838c"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3229",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 46,
+      "field": "hints",
+      "idx": 2,
+      "sha": "bed42884c85a9fc0"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "5208",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 207,
+      "end": 290,
+      "field": "hadeeth",
+      "sha": "c0bc4fd34572b127"
+     },
+     "en": {
+      "start": 405,
+      "end": 572,
+      "field": "hadeeth",
+      "sha": "5358064daa27dd5d"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 22,
+   "key": "a_women",
+   "pose": "ready",
+   "title": {
+    "ar": "للمرأة في حجها",
+    "en": "For a woman in her Hajj"
+   },
+   "kicker": 3,
+   "do": {
+    "ar": "تُحرم المرأة في ثيابها الساترة، ولا تنتقب ولا تلبس القفازين، وتخفض صوتها بالتلبية، ولا ترمل في الطواف ولا تسعى سعيًا شديدًا. وإن حاضت فعلت ما يفعل الحاج غير ألا تطوف بالبيت حتى تطهر، ولا وداع عليها. وتقصّر من شعرها ولا تحلق. وفي سفرها للحج بغير محرم أكثر من قول، تجده في الصندوق أدناه.",
+    "en": "A woman enters ihram in her covering clothes, without a face cover or gloves; she keeps her voice low in the talbiya, and does not walk briskly in tawaf or run in sa‘y. If her period comes, she does all that the pilgrim does except tawaf of the House until she is pure, and owes no farewell tawaf. She shortens her hair and does not shave. On her travelling for Hajj without a mahram there is more than one view, in the box below."
+   },
+   "how": [
+    {
+     "id": "4544",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 385,
+      "end": 433,
+      "field": "hadeeth",
+      "sha": "af1647dc9b9720f0"
+     },
+     "en": {
+      "start": 536,
+      "end": 587,
+      "field": "hadeeth",
+      "sha": "16f370bad16fb5c1"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4544",
+     "field": "hints",
+     "idx": 10,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 85,
+      "field": "hints",
+      "idx": 10,
+      "sha": "1adc588ed68655ed"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4544",
+     "field": "hints",
+     "idx": 7,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 91,
+      "field": "hints",
+      "idx": 7,
+      "sha": "d82f7a71bd663104"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4535",
+     "field": "hints",
+     "idx": 3,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 84,
+      "field": "hints",
+      "idx": 3,
+      "sha": "598d3dfc617863f9"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3020",
+     "field": "hints",
+     "idx": 4,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 53,
+      "field": "hints",
+      "idx": 4,
+      "sha": "2817089453d52500"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10622",
+     "field": "hints",
+     "idx": 22,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 156,
+      "field": "hints",
+      "idx": 22,
+      "sha": "49ef8433f953077f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10010",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 293,
+      "end": 384,
+      "field": "hadeeth",
+      "sha": "4b8786e6c7e60a3a"
+     },
+     "en": {
+      "start": 511,
+      "end": 675,
+      "field": "hadeeth",
+      "sha": "c90d4d91a4771386"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10010",
+     "field": "hints",
+     "idx": 8,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 126,
+      "field": "hints",
+      "idx": 8,
+      "sha": "de048865051776a6"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65640",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 79,
+      "field": "hints",
+      "idx": 0,
+      "sha": "08a9fab69fe90cc2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "3229",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 46,
+      "field": "hints",
+      "idx": 2,
+      "sha": "bed42884c85a9fc0"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65663",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 52,
+      "end": 99,
+      "field": "hadeeth",
+      "sha": "52671a12f9d26699"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": [
+    {
+     "topic": {
+      "ar": "سفر المرأة للحج بغير محرم",
+      "en": "A woman travelling for Hajj without a mahram"
+     },
+     "texts": [
+      {
+       "id": "4521",
+       "field": "hadeeth",
+       "idx": null,
+       "en_field": "hadeeth",
+       "en_idx": null,
+       "ar": {
+        "start": 93,
+        "end": 201,
+        "field": "hadeeth",
+        "sha": "6a25fceed39b0ea4"
+       },
+       "en": {
+        "start": 0,
+        "end": 288,
+        "field": "hadeeth",
+        "sha": "dcd2ff5a9d9cea62"
+       },
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "4521",
+       "field": "hints",
+       "idx": 0,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 133,
+        "field": "hints",
+        "idx": 0,
+        "sha": "83cc3f284f2020f6"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "65672",
+       "field": "explanation",
+       "idx": null,
+       "en_field": "explanation",
+       "en_idx": null,
+       "ar": {
+        "start": 606,
+        "end": 684,
+        "field": "explanation",
+        "sha": "79eb63448bcfc9b8"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "key": "a_others",
+   "pose": "ready",
+   "title": {
+    "ar": "الحج عن غيرك",
+    "en": "Hajj on behalf of another"
+   },
+   "kicker": 3,
+   "do": {
+    "ar": "يجوز أن تحج عن غيرك، كمن مات وعليه حج، بعد أن تكون قد حججت عن نفسك. والحجة الواحدة لا تكون إلا عن واحد، ولك أن تسمّيه في تلبيتك. ويصحّ حج الصغير، ولمن حجّ به أجر.",
+    "en": "You may perform Hajj on behalf of another, such as one who died owing a Hajj, once you have performed Hajj for yourself. One Hajj is for one person only, and you may name him in your talbiya. A child’s Hajj is valid, and whoever takes him has a reward."
+   },
+   "how": [
+    {
+     "id": "65674",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 63,
+      "end": 232,
+      "field": "hadeeth",
+      "sha": "29eb9425da3d7047"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65675",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 40,
+      "end": 184,
+      "field": "hadeeth",
+      "sha": "5a0cc6197376fd70"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65675",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 64,
+      "field": "hints",
+      "idx": 1,
+      "sha": "911a8fb0491ec0ec"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65675",
+     "field": "hints",
+     "idx": 2,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 139,
+      "field": "hints",
+      "idx": 2,
+      "sha": "b2dfe7c486a5e8a2"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65673",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 132,
+      "end": 192,
+      "field": "hadeeth",
+      "sha": "e6ee8555e947eb17"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [
+    {
+     "src": "binbaz",
+     "id": "7378",
+     "url": "https://binbaz.org.sa/fatwas/7378/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D8%A7%D9%81%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D8%AC",
+     "title": "حكم النية في نافلة الصيام والحج",
+     "start": 11,
+     "end": 92,
+     "text": "الحج ما يكون إلا عن واحد، فإذا نواه عن نفسه فهو لنفسه، وإن نواه عن أبيه فهو لأبيه",
+     "topic": null
+    }
+   ],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 24,
+   "key": "a_allowed",
+   "pose": "ready",
+   "title": {
+    "ar": "ما لا حرج فيه وأنت محرم",
+    "en": "What is fine while in ihram"
+   },
+   "kicker": 3,
+   "do": {
+    "ar": "لا حرج أن تغتسل وتغسل رأسك، وأن تحتجم، وأن تداوي عينيك بما ليس فيه طيب، وأن تقتل الدواب المؤذية الخمس. ومن لبس أو تطيّب ناسيًا أو جاهلًا ثم أزاله فلا فدية عليه. ومن احتاج إلى حلق رأسه لأذى حلقه، وعليه فدية: صيام ثلاثة أيام، أو إطعام ستة مساكين، أو ذبح شاة.",
+    "en": "There is no harm in bathing and washing your head, in cupping, in treating your eyes with what has no perfume, and in killing the five harmful creatures. Whoever wears clothes or perfume forgetting or not knowing, then removes it, owes no ransom. Whoever needs to shave his head because of an ailment shaves it and owes a ransom: fasting three days, feeding six poor people, or slaughtering a sheep."
+   },
+   "how": [
+    {
+     "id": "4528",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 459,
+      "end": 671,
+      "field": "hadeeth",
+      "sha": "6c0c0288f3ff2f75"
+     },
+     "en": {
+      "start": 695,
+      "end": 1066,
+      "field": "hadeeth",
+      "sha": "5db614461bf090e3"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": {
+      "ar": "من وصف عبد الله بن حنين لغسل أبي أيوب رضي الله عنه",
+      "en": "‘Abdullah ibn Hunayn describing Abu Ayyub’s washing (may Allah be pleased with him)"
+     }
+    },
+    {
+     "id": "4528",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 36,
+      "field": "hints",
+      "idx": 0,
+      "sha": "04a748cb4b8d979f"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65634",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 32,
+      "end": 75,
+      "field": "hadeeth",
+      "sha": "4178ceedc52b3aa4"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65629",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 69,
+      "field": "hints",
+      "idx": 0,
+      "sha": "b029fb3453cd73ea"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4543",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 61,
+      "end": 195,
+      "field": "hadeeth",
+      "sha": "1a34a1ddcb951438"
+     },
+     "en": {
+      "start": 131,
+      "end": 293,
+      "field": "hadeeth",
+      "sha": "a3c341731be76068"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "10844",
+     "field": "hints",
+     "idx": 1,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 108,
+      "field": "hints",
+      "idx": 1,
+      "sha": "9ad720672995c806"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4536",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 315,
+      "end": 367,
+      "field": "hadeeth",
+      "sha": "95f605f0cec6f697"
+     },
+     "en": {
+      "start": 488,
+      "end": 528,
+      "field": "hadeeth",
+      "sha": "b9641d424569a1ad"
+     },
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "4536",
+     "field": "hints",
+     "idx": 4,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 88,
+      "field": "hints",
+      "idx": 4,
+      "sha": "aac2dc9c9ceb54ce"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": null,
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": []
+  },
+  {
+   "n": 25,
+   "key": "a_ihsar",
+   "pose": "ready",
+   "title": {
+    "ar": "إن حُبست عن إتمام نسكك",
+    "en": "If you are held back from completing it"
+   },
+   "kicker": 3,
+   "do": {
+    "ar": "إن خفت مرضًا يحبسك فلك أن تشترط عند إحرامك بهذه الكلمة، فإن حُبست حللت. ومن مُنع من البيت نحر هديه وحلق وحلّ، كما فعل النبي ﷺ عام الحديبية. وفي قضاء الحج عليه أكثر من قول.",
+    "en": "If you fear an illness may hold you back, you may make a condition when you enter ihram with these words; if you are held back, you leave ihram. Whoever is prevented from reaching the House sacrifices his animal, shaves and leaves ihram, as the Prophet ﷺ did in the year of al-Hudaybiyah. On whether he must make up the Hajj there is more than one view."
+   },
+   "how": [
+    {
+     "id": "65630",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 83,
+      "end": 185,
+      "field": "hadeeth",
+      "sha": "91a4907e95c8107d"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65630",
+     "field": "hints",
+     "idx": 0,
+     "en_field": "hints",
+     "en_idx": null,
+     "ar": {
+      "start": 0,
+      "end": 30,
+      "field": "hints",
+      "idx": 0,
+      "sha": "3e7fddea810eb14a"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    },
+    {
+     "id": "65794",
+     "field": "hadeeth",
+     "idx": null,
+     "en_field": "hadeeth",
+     "en_idx": null,
+     "ar": {
+      "start": 58,
+      "end": 132,
+      "field": "hadeeth",
+      "sha": "f1acc975d78ddc1d"
+     },
+     "en": null,
+     "topic": null,
+     "label": null,
+     "nofull": false,
+     "speaker": null
+    }
+   ],
+   "say": {
+    "kind": "hadith",
+    "id": "65630",
+    "field": "hadeeth",
+    "idx": null,
+    "en_field": "hadeeth",
+    "en_idx": null,
+    "ar": {
+     "start": 164,
+     "end": 185,
+     "field": "hadeeth",
+     "sha": "355688460abf18f0"
+    },
+    "en": null,
+    "topic": null,
+    "label": null,
+    "nofull": false,
+    "speaker": null
+   },
+   "notice": [],
+   "notes": [],
+   "rulings": [],
+   "links": [],
+   "sunnah": [],
+   "pron": [],
+   "khilafs": [
+    {
+     "topic": {
+      "ar": "قضاء الحج على من أُحصر",
+      "en": "Making up the Hajj for one who was prevented"
+     },
+     "texts": [
+      {
+       "id": "65671",
+       "field": "hadeeth",
+       "idx": null,
+       "en_field": "hadeeth",
+       "en_idx": null,
+       "ar": {
+        "start": 84,
+        "end": 137,
+        "field": "hadeeth",
+        "sha": "a2f37e5db396a364"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "65671",
+       "field": "explanation",
+       "idx": null,
+       "en_field": "explanation",
+       "en_idx": null,
+       "ar": {
+        "start": 300,
+        "end": 390,
+        "field": "explanation",
+        "sha": "47449aa906436546"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      },
+      {
+       "id": "65671",
+       "field": "hints",
+       "idx": 1,
+       "en_field": "hints",
+       "en_idx": null,
+       "ar": {
+        "start": 0,
+        "end": 81,
+        "field": "hints",
+        "idx": 1,
+        "sha": "f2099f5a01ca6fac"
+       },
+       "en": null,
+       "topic": null,
+       "label": null,
+       "nofull": false,
+       "speaker": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hadith": {
+  "2753": {
+   "id": "2753",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/2753",
+    "sha": {
+     "hadeeth": "b96d64992f748bf6",
+     "explanation": "8080b7f029255aa1",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/2753",
+    "sha": {
+     "hadeeth": "901eff41a6da1ea2",
+     "explanation": "9198d4144dce67dc",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "2758": {
+   "id": "2758",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/2758",
+    "sha": {
+     "hadeeth": "f17504ed916da0c7",
+     "explanation": "a421b1c77394cc1d",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/2758",
+    "sha": {
+     "hadeeth": "e3ea18090673d180",
+     "explanation": "9afefc37bc0d720a",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "3020": {
+   "id": "3020",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3020",
+    "sha": {
+     "hadeeth": "b99d6a8ae0267f3b",
+     "explanation": "e0b5ba0588ea546d",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3020",
+    "sha": {
+     "hadeeth": "acd6cf1bb5a21ff7",
+     "explanation": "a277f7ac4de6800b",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3024": {
+   "id": "3024",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3024",
+    "sha": {
+     "hadeeth": "fdd7613a90553a13",
+     "explanation": "82493881d3fcc3c5",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3024",
+    "sha": {
+     "hadeeth": "6829f4b4db1cb583",
+     "explanation": "b407c08af422f1a2",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "3026": {
+   "id": "3026",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+    "sha": {
+     "hadeeth": "ac7074610d9db24f",
+     "explanation": "33762d8d0cfaf437",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3026",
+    "sha": {
+     "hadeeth": "cd7954699052e06d",
+     "explanation": "9756bd3d0d2957a6",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3034": {
+   "id": "3034",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+    "sha": {
+     "hadeeth": "7618e7c541f6b35c",
+     "explanation": "a97175f3a63fc907",
+     "grade": "01172d06786b3778",
+     "attribution": "13d05d23a3867460"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3034",
+    "sha": {
+     "hadeeth": "3b1246fd5edb3fdd",
+     "explanation": "ec4690afbf45f440",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3052": {
+   "id": "3052",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3052",
+    "sha": {
+     "hadeeth": "f635a7b9c8a683bc",
+     "explanation": "a5186aa5f75f0780",
+     "grade": "01172d06786b3778",
+     "attribution": "cdae20c23089180d"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3052",
+    "sha": {
+     "hadeeth": "35c2a52254996ee9",
+     "explanation": "6f026a1a314debf8",
+     "grade": "9f23ada610dca62e",
+     "attribution": "132cf29ae8cce7e8"
+    }
+   }
+  },
+  "3065": {
+   "id": "3065",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+    "sha": {
+     "hadeeth": "937be73da2eb0674",
+     "explanation": "6047708a45d80fdf",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3065",
+    "sha": {
+     "hadeeth": "3fb579f757a20db0",
+     "explanation": "a2e76fbac6e63377",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3108": {
+   "id": "3108",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3108",
+    "sha": {
+     "hadeeth": "e234cc2efb89eeff",
+     "explanation": "3c032e75bb98fc7c",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3108",
+    "sha": {
+     "hadeeth": "d8c9d31a50f4c570",
+     "explanation": "626187298ace8c48",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3180": {
+   "id": "3180",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+    "sha": {
+     "hadeeth": "5ed890c4b18204a4",
+     "explanation": "c67bbb72f4075faf",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3180",
+    "sha": {
+     "hadeeth": "659232db7d5b3d94",
+     "explanation": "554006df05835294",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3229": {
+   "id": "3229",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3229",
+    "sha": {
+     "hadeeth": "e1e07d3c86bcb238",
+     "explanation": "83bfa230ff0946d8",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3229",
+    "sha": {
+     "hadeeth": "c734bd873baf3129",
+     "explanation": "2e5b9f16dd4138c8",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3309": {
+   "id": "3309",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3309",
+    "sha": {
+     "hadeeth": "4e3f37b8b6b2da9d",
+     "explanation": "9ab4f3b72cd00ad3",
+     "grade": "01172d06786b3778",
+     "attribution": "8ca41d07fd7b285f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3309",
+    "sha": {
+     "hadeeth": "8c3f8c026f30983b",
+     "explanation": "4343cb9120284620",
+     "grade": "9f23ada610dca62e",
+     "attribution": "eb8a853802ec5f15"
+    }
+   }
+  },
+  "4448": {
+   "id": "4448",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4448",
+    "sha": {
+     "hadeeth": "f3a4387f7ae9c022",
+     "explanation": "a0c934c876314ba7",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4448",
+    "sha": {
+     "hadeeth": "908c125d39d8ed8a",
+     "explanation": "af87c36ee2bc88e5",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "4521": {
+   "id": "4521",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4521",
+    "sha": {
+     "hadeeth": "3c5d2fac80baa511",
+     "explanation": "113195eca809ce63",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4521",
+    "sha": {
+     "hadeeth": "dcd2ff5a9d9cea62",
+     "explanation": "7ea5c23c909f0bdd",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "4528": {
+   "id": "4528",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4528",
+    "sha": {
+     "hadeeth": "648305df90fbe77c",
+     "explanation": "1cedc477a6489551",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4528",
+    "sha": {
+     "hadeeth": "8fd7ce1e3b6cc57e",
+     "explanation": "d5fb294f4ad90ab3",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "4532": {
+   "id": "4532",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4532",
+    "sha": {
+     "hadeeth": "9b2fdf00c3769fe4",
+     "explanation": "23ea81a0025c552e",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4532",
+    "sha": {
+     "hadeeth": "b465b4e5cd34281f",
+     "explanation": "5980b408e18505fd",
+     "grade": "9f23ada610dca62e",
+     "attribution": "da94324aedaa1d81"
+    }
+   }
+  },
+  "4535": {
+   "id": "4535",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4535",
+    "sha": {
+     "hadeeth": "ba02ff5f2b1ef889",
+     "explanation": "3f236a408f6c40a7",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4535",
+    "sha": {
+     "hadeeth": "a4effac478803cee",
+     "explanation": "f678f3d827fd91c9",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "4536": {
+   "id": "4536",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4536",
+    "sha": {
+     "hadeeth": "a1dd609c63688f9d",
+     "explanation": "379706341158fa52",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4536",
+    "sha": {
+     "hadeeth": "cdd38f574379e92d",
+     "explanation": "5ae13490824f1758",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "4537": {
+   "id": "4537",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4537",
+    "sha": {
+     "hadeeth": "7e0868c38a1540d6",
+     "explanation": "ea6fd5f5f807718f",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4537",
+    "sha": {
+     "hadeeth": "99246d7d27ebd20c",
+     "explanation": "dc748b1eb56b597c",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "4543": {
+   "id": "4543",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4543",
+    "sha": {
+     "hadeeth": "d9d540ecbb800b99",
+     "explanation": "eabd8bfec0e915c6",
+     "grade": "01172d06786b3778",
+     "attribution": "0271bfad28fbedbb"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4543",
+    "sha": {
+     "hadeeth": "fadfcda8b8326ba4",
+     "explanation": "d3db2023cdfba288",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "4544": {
+   "id": "4544",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4544",
+    "sha": {
+     "hadeeth": "0c2c083eee812f4c",
+     "explanation": "cdb1fa0ad71ce277",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4544",
+    "sha": {
+     "hadeeth": "7d32f50229a7bea7",
+     "explanation": "2dde49b02f79db99",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5208": {
+   "id": "5208",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5208",
+    "sha": {
+     "hadeeth": "4eb4015e98ebaa87",
+     "explanation": "e1413e7e72b4737b",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5208",
+    "sha": {
+     "hadeeth": "a5271432af895d66",
+     "explanation": "5ae12535295711fd",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5772": {
+   "id": "5772",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5772",
+    "sha": {
+     "hadeeth": "2f9776366f7a04ad",
+     "explanation": "7e0d0b80d236dec6",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5772",
+    "sha": {
+     "hadeeth": "5c0f692b2ea3b5c3",
+     "explanation": "22edfe8e7189701f",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "7185": {
+   "id": "7185",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/7185",
+    "sha": {
+     "hadeeth": "383af92ea09b9f49",
+     "explanation": "8075253e699ee0d9",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/7185",
+    "sha": {
+     "hadeeth": "3a65396019bbb4e4",
+     "explanation": "cc5f53a237a30714",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "8288": {
+   "id": "8288",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/8288",
+    "sha": {
+     "hadeeth": "99bbea7653ee18a4",
+     "explanation": "301b79486fc168e9",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/8288",
+    "sha": {
+     "hadeeth": "def03b93652dcb15",
+     "explanation": "998fdb621838ddc3",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "10010": {
+   "id": "10010",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/10010",
+    "sha": {
+     "hadeeth": "1d581ddd6137a969",
+     "explanation": "ce873dce7ec8abca",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/10010",
+    "sha": {
+     "hadeeth": "b76ae926299e9b05",
+     "explanation": "2b2a5d5b902e38f7",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "10622": {
+   "id": "10622",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/10622",
+    "sha": {
+     "hadeeth": "3691b4cacbec2e7d",
+     "explanation": "c77fc47eb92f71ce",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/10622",
+    "sha": {
+     "hadeeth": "8375d8dc4eed1c20",
+     "explanation": "6e4eeb9d2fddbdd5",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "10623": {
+   "id": "10623",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/10623",
+    "sha": {
+     "hadeeth": "cd6a31baebada710",
+     "explanation": "17130b2745c7f96b",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/10623",
+    "sha": {
+     "hadeeth": "9f547b5383fbd505",
+     "explanation": "0b63c00bb3119fe6",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "10844": {
+   "id": "10844",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/10844",
+    "sha": {
+     "hadeeth": "58fb7cbc62855641",
+     "explanation": "0c1c859fc65bf93a",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/10844",
+    "sha": {
+     "hadeeth": "8fdf5c8702ee7391",
+     "explanation": "9b08df0f4f2b7341",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "64665": {
+   "id": "64665",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/64665",
+    "sha": {
+     "hadeeth": "c7e9a092dbb9e30d",
+     "explanation": "8ec31a10c7f20ad0",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/64665",
+    "sha": {
+     "hadeeth": "c2011e1e65f4914d",
+     "explanation": "c3607d9be8dc7f82",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "65000": {
+   "id": "65000",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65000",
+    "sha": {
+     "hadeeth": "86dd9cf27136371b",
+     "explanation": "3927b6175b581b81",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/65000",
+    "sha": {
+     "hadeeth": "0095a7e0820be67d",
+     "explanation": "32501f8a0bb5c9f5",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "65510": {
+   "id": "65510",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65510",
+    "sha": {
+     "hadeeth": "69eca2935e313327",
+     "explanation": "7d76e78bfa27cc01",
+     "grade": "01172d06786b3778",
+     "attribution": "d3aebbdb18ef68fb"
+    }
+   }
+  },
+  "65518": {
+   "id": "65518",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65518",
+    "sha": {
+     "hadeeth": "b1199774153a1c93",
+     "explanation": "b3a297eacec46aa4",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65519": {
+   "id": "65519",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+    "sha": {
+     "hadeeth": "7377a9f8811e7d2a",
+     "explanation": "9a9da9efe9c28e09",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65539": {
+   "id": "65539",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65539",
+    "sha": {
+     "hadeeth": "8b3899c5334cab6e",
+     "explanation": "dabe54132e79033c",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65626": {
+   "id": "65626",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65626",
+    "sha": {
+     "hadeeth": "6a6b21bd3e12126f",
+     "explanation": "28944a8dafd5e471",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65628": {
+   "id": "65628",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65628",
+    "sha": {
+     "hadeeth": "45c80991ea887e3d",
+     "explanation": "23cba8e3bb9ecc12",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65629": {
+   "id": "65629",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65629",
+    "sha": {
+     "hadeeth": "c862b6c42010ac74",
+     "explanation": "a9748b4a706b354d",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65630": {
+   "id": "65630",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65630",
+    "sha": {
+     "hadeeth": "bd69025d4eec4fac",
+     "explanation": "813e05302b269ddc",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65631": {
+   "id": "65631",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65631",
+    "sha": {
+     "hadeeth": "fdc9d97909a866e1",
+     "explanation": "09388e6766e9eddc",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65632": {
+   "id": "65632",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65632",
+    "sha": {
+     "hadeeth": "c6f3d7a3b27d1fbe",
+     "explanation": "771b67ad7528ee9c",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65634": {
+   "id": "65634",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65634",
+    "sha": {
+     "hadeeth": "7295eeab47635953",
+     "explanation": "28dfdd65fcf93fc7",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65635": {
+   "id": "65635",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65635",
+    "sha": {
+     "hadeeth": "c700cf3fb670a426",
+     "explanation": "b171684d6426e9d1",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65638": {
+   "id": "65638",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65638",
+    "sha": {
+     "hadeeth": "a630cba5203fce4c",
+     "explanation": "6e0eb58de77e5c7b",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65639": {
+   "id": "65639",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65639",
+    "sha": {
+     "hadeeth": "ceb992bdaf39447c",
+     "explanation": "7906d22ce91d9709",
+     "grade": "01172d06786b3778",
+     "attribution": "e4b3765afdc4d35b"
+    }
+   }
+  },
+  "65640": {
+   "id": "65640",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65640",
+    "sha": {
+     "hadeeth": "3fc24d60df36a0b0",
+     "explanation": "69af4425181b8ccb",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65644": {
+   "id": "65644",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65644",
+    "sha": {
+     "hadeeth": "1ff7504c50e87b06",
+     "explanation": "79c668f25b18c304",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65645": {
+   "id": "65645",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65645",
+    "sha": {
+     "hadeeth": "4c731422b846741b",
+     "explanation": "b7279a21451ec793",
+     "grade": "0ebd899420d9244b",
+     "attribution": "456849a36f49b0de"
+    }
+   }
+  },
+  "65646": {
+   "id": "65646",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65646",
+    "sha": {
+     "hadeeth": "80339b58cd2e606a",
+     "explanation": "217d4e2d5d6f1d52",
+     "grade": "0ebd899420d9244b",
+     "attribution": "456849a36f49b0de"
+    }
+   }
+  },
+  "65647": {
+   "id": "65647",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65647",
+    "sha": {
+     "hadeeth": "5e9d5068f8248e6d",
+     "explanation": "ceed802f27b14ea7",
+     "grade": "01172d06786b3778",
+     "attribution": "54a1495b27eade20"
+    }
+   }
+  },
+  "65648": {
+   "id": "65648",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65648",
+    "sha": {
+     "hadeeth": "005fdce713a49b10",
+     "explanation": "bc1465b19960330c",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65649": {
+   "id": "65649",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65649",
+    "sha": {
+     "hadeeth": "b19fc80d82655305",
+     "explanation": "dde01fc236f6360d",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65650": {
+   "id": "65650",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65650",
+    "sha": {
+     "hadeeth": "92689056c22a9bb3",
+     "explanation": "4e17654f1e428d45",
+     "grade": "01172d06786b3778",
+     "attribution": "96b5d11e7974ce36"
+    }
+   }
+  },
+  "65652": {
+   "id": "65652",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65652",
+    "sha": {
+     "hadeeth": "c6ca141ddde0a4cf",
+     "explanation": "8944a1ec009c8aad",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65653": {
+   "id": "65653",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65653",
+    "sha": {
+     "hadeeth": "f154aea94b92caef",
+     "explanation": "a49131e4565f0f98",
+     "grade": "01172d06786b3778",
+     "attribution": "5ca0da6652d249da"
+    }
+   }
+  },
+  "65654": {
+   "id": "65654",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65654",
+    "sha": {
+     "hadeeth": "ae9dd3df33d2325b",
+     "explanation": "b94d84f4aba93935",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65657": {
+   "id": "65657",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65657",
+    "sha": {
+     "hadeeth": "b2d16f8a70121728",
+     "explanation": "c7e44aff96e312e3",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65658": {
+   "id": "65658",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65658",
+    "sha": {
+     "hadeeth": "9567192313db46fe",
+     "explanation": "978f377673b4b739",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65659": {
+   "id": "65659",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65659",
+    "sha": {
+     "hadeeth": "239bf5ef9538ba2f",
+     "explanation": "7324c71d7545ac0d",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65660": {
+   "id": "65660",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65660",
+    "sha": {
+     "hadeeth": "a9771bf8a8bb58fe",
+     "explanation": "7c34d107935fcf2a",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65661": {
+   "id": "65661",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65661",
+    "sha": {
+     "hadeeth": "cf820632c104cbda",
+     "explanation": "cf2e6bd557f384b9",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65662": {
+   "id": "65662",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65662",
+    "sha": {
+     "hadeeth": "d57d8afe88c2ad08",
+     "explanation": "d64d60b5d276d7a7",
+     "grade": "0ebd899420d9244b",
+     "attribution": "5a6b697aef1ee2d4"
+    }
+   }
+  },
+  "65663": {
+   "id": "65663",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65663",
+    "sha": {
+     "hadeeth": "7a08ea7b0656437e",
+     "explanation": "4d8f6590e9db28eb",
+     "grade": "01172d06786b3778",
+     "attribution": "456849a36f49b0de"
+    }
+   }
+  },
+  "65664": {
+   "id": "65664",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65664",
+    "sha": {
+     "hadeeth": "f78cebe28b3474f7",
+     "explanation": "2e6ce64493168d25",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65668": {
+   "id": "65668",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65668",
+    "sha": {
+     "hadeeth": "6927aa87f2792fa0",
+     "explanation": "aed4a167f6174773",
+     "grade": "01172d06786b3778",
+     "attribution": "a4fa0527b0a0212c"
+    }
+   }
+  },
+  "65671": {
+   "id": "65671",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65671",
+    "sha": {
+     "hadeeth": "eb67e30c8a69dc76",
+     "explanation": "d6ea082dd26f1c6a",
+     "grade": "01172d06786b3778",
+     "attribution": "5ca0da6652d249da"
+    }
+   }
+  },
+  "65672": {
+   "id": "65672",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65672",
+    "sha": {
+     "hadeeth": "a3be1023be0ae9c8",
+     "explanation": "bd4e7bf74be3e0b3",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65673": {
+   "id": "65673",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65673",
+    "sha": {
+     "hadeeth": "f6ec48d7c1c0d7f8",
+     "explanation": "6c3ad8fc0d59cf6a",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65674": {
+   "id": "65674",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+    "sha": {
+     "hadeeth": "3ec22f595d0e8253",
+     "explanation": "59488bb4ef31ea52",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65675": {
+   "id": "65675",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65675",
+    "sha": {
+     "hadeeth": "28cc068fe671370f",
+     "explanation": "bdbb9b3e9b9cb52c",
+     "grade": "01172d06786b3778",
+     "attribution": "a4fa0527b0a0212c"
+    }
+   }
+  },
+  "65676": {
+   "id": "65676",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+    "sha": {
+     "hadeeth": "4b1e6ddc83cfd5c0",
+     "explanation": "06927d4809a6af3a",
+     "grade": "0ebd899420d9244b",
+     "attribution": "e4b3765afdc4d35b"
+    }
+   }
+  },
+  "65794": {
+   "id": "65794",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65794",
+    "sha": {
+     "hadeeth": "baea1159d6874bd6",
+     "explanation": "c23ec9cc5fefa160",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65944": {
+   "id": "65944",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65944",
+    "sha": {
+     "hadeeth": "ae385fa91341b1b2",
+     "explanation": "c9b1c1e014175c48",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  }
+ },
+ "quran": {
+  "quran:3:97": {
+   "id": "quran:3:97",
+   "sura": 3,
+   "aya": 97,
+   "sura_name": "آل عمران",
+   "ref": "آل عمران: 97",
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya97.html",
+   "url_en": "https://quran.ksu.edu.sa/translations/english/62.html",
+   "url_muyassar": "https://quran.ksu.edu.sa/tafseer/muyassar/sura3-aya97.html",
+   "sha": {
+    "text": "f2f65e6d25887808",
+    "text_en": "6b55af0162c60eaa",
+    "muyassar": "ce434574404f3662"
+   }
+  },
+  "quran:2:196": {
+   "id": "quran:2:196",
+   "sura": 2,
+   "aya": 196,
+   "sura_name": "البقرة",
+   "ref": "البقرة: 196",
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya196.html",
+   "url_en": "https://quran.ksu.edu.sa/translations/english/30.html",
+   "url_muyassar": "https://quran.ksu.edu.sa/tafseer/muyassar/sura2-aya196.html",
+   "sha": {
+    "text": "fa6cfe1de250fe13",
+    "text_en": "1f8dbdff559ab425",
+    "muyassar": "bb48add800afe136"
+   }
+  },
+  "quran:2:197": {
+   "id": "quran:2:197",
+   "sura": 2,
+   "aya": 197,
+   "sura_name": "البقرة",
+   "ref": "البقرة: 197",
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya197.html",
+   "url_en": "https://quran.ksu.edu.sa/translations/english/31.html",
+   "url_muyassar": "https://quran.ksu.edu.sa/tafseer/muyassar/sura2-aya197.html",
+   "sha": {
+    "text": "e062ed872a691426",
+    "text_en": "010068ace78e1bcd",
+    "muyassar": "8a1b8af2ccd42b33"
+   }
+  },
+  "quran:5:95": {
+   "id": "quran:5:95",
+   "sura": 5,
+   "aya": 95,
+   "sura_name": "المائدة",
+   "ref": "المائدة: 95",
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya95.html",
+   "url_en": "https://quran.ksu.edu.sa/translations/english/123.html",
+   "url_muyassar": "https://quran.ksu.edu.sa/tafseer/muyassar/sura5-aya95.html",
+   "sha": {
+    "text": "d1cb1bbe3ba594c7",
+    "text_en": "297b99b9255bd236",
+    "muyassar": "1be7bec0461eef99"
+   }
+  },
+  "quran:2:203": {
+   "id": "quran:2:203",
+   "sura": 2,
+   "aya": 203,
+   "sura_name": "البقرة",
+   "ref": "البقرة: 203",
+   "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya203.html",
+   "url_en": "https://quran.ksu.edu.sa/translations/english/32.html",
+   "url_muyassar": "https://quran.ksu.edu.sa/tafseer/muyassar/sura2-aya203.html",
+   "sha": {
+    "text": "b88c7597774b278f",
+    "text_en": "db01de293f8c575a",
+    "muyassar": "8580914faf309f66"
+   }
+  }
+ },
+ "licenses": [
+  {
+   "name": "three.js",
+   "version": "0.186.1",
+   "license": "MIT",
+   "repo": "https://github.com/mrdoob/three.js",
+   "use": {
+    "ar": "رسم الرفيق ثلاثي الأبعاد",
+    "en": "the 3D companion"
+   },
+   "text": "The MIT License\n\nCopyright © 2010-2026 three.js authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n"
+  },
+  {
+   "name": "Amiri (@fontsource/amiri)",
+   "version": "5.3.0",
+   "license": "OFL-1.1",
+   "repo": "https://github.com/aliftype/amiri",
+   "use": {
+    "ar": "خط الآيات والأحاديث",
+    "en": "type for ayat and hadith"
+   },
+   "text": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). Amiri-Italic.ttf: Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). Amiri-Bold.ttf: Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). Amiri-BoldItalic.ttf: Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+  },
+  {
+   "name": "IBM Plex Sans Arabic (@fontsource/ibm-plex-sans-arabic)",
+   "version": "5.3.0",
+   "license": "OFL-1.1",
+   "repo": "https://github.com/IBM/plex",
+   "use": {
+    "ar": "خط الواجهة",
+    "en": "interface type"
+   },
+   "text": "Copyright 2019 IBM Corp. All rights reserved. IBMPlexSansArabic-ExtraLight.ttf: Copyright 2019 IBM Corp. All rights reserved. IBMPlexSansArabic-Light.ttf: Copyright 2019 IBM Corp. All rights reserved. IBMPlexSansArabic-Regular.ttf: Copyright 2019 IBM Corp. All rights reserved. IBMPlexSansArabic-Medium.ttf: Copyright 2019 IBM Corp. All rights reserved. IBMPlexSansArabic-SemiBold.ttf: Copyright 2019 IBM Corp. All rights reserved. IBMPlexSansArabic-Bold.ttf: Copyright 2019 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+  }
+ ]
+}

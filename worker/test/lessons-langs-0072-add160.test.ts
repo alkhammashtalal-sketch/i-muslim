@@ -56,10 +56,12 @@ describe('the lessons in the reader’s language: the files (add-on 0072-add160 
   })
 
   it('every ayah and hadith of the two lessons, in every file; no text kept, only hashes', () => {
-    expect(items.ayat).toHaveLength(12)
+    // 12 in the two lessons, 5 more in the Hajj lesson (add-on 0072-add160 §ب5)
+    expect(items.ayat).toHaveLength(17)
     expect(items.ayat).toEqual([...new Set(Object.values(lessons).flatMap((d) => Object.keys(d.quran ?? {})))].sort((a, b) => a.localeCompare(b, 'en', { numeric: true })))
-    // 72 in the two lessons, 71 more in the other prayers (batch 2: 74 rows, 5215, 65532 and 65533 already in the lessons)
-    expect(items.hadith).toHaveLength(143)
+    // 72 in the two lessons, 71 more in the other prayers (batch 2: 74 rows, 5215, 65532 and 65533 already in the lessons),
+    // 72 more in the Hajj lesson (add-on 0072-add160 §ب5: its 73 rows, 10623 already in the traveller's prayer)
+    expect(items.hadith).toHaveLength(215)
     for (const [code, f] of Object.entries(files)) {
       expect(f.lang, code).toBe(code)
       expect(Object.keys(f.ayat).sort(), code).toEqual([...items.ayat].sort())
@@ -87,7 +89,7 @@ describe('the lessons in the reader’s language: the files (add-on 0072-add160 
           expect(it, `${code} ${q}`).toEqual({ shown: 'en' })
         }
       }
-      expect(f.count.ayat, code).toEqual(code === 'en' ? { human: 12, en: 0 } : { human, en })
+      expect(f.count.ayat, code).toEqual(code === 'en' ? { human: 17, en: 0 } : { human, en })
       const h = { human: 0, en: 0, ar: 0 }
       for (const [id, it] of Object.entries(f.hadith)) {
         if (it.shown === code) {
@@ -318,7 +320,8 @@ describe('the Arabic excerpts are as in the release 1.2 build (9a44ce3f)', () =>
     old = null
   }
   it.skipIf(!old)('every line of the two renderers that draws an Arabic text, its grade or its takhrij is kept as it was', () => {
-    for (const id of LESSON_IDS) {
+    // the two lessons of the release 1.2 build (the Hajj lesson came after it)
+    for (const id of ['wudu', 'prayer']) {
       const rel = `web/src/lessons/${id}/lesson.js`
       const now = new Set(read(rel).split('\n'))
       const arLines = old!(rel).split('\n').filter((l) => /hadithText\([^)]*'ar'|ayahPart\(A, 'text'|function sourceLine|TX\.hadith\(id, lang, 'grade'\)|data-field': 'grade'|data-field': 'attribution'/.test(l))

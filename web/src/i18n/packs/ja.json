@@ -365,6 +365,9 @@
   "meaningsLater": "残りは再びオンラインになったときに保存されます",
   "meaningsProgress": "保存の進み具合"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "ハッジとウムラを教えて"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "礼拝を教えて"
  },
@@ -1446,7 +1449,7 @@
   "moveDown": "{name} を下へ",
   "shape": "サイズ",
   "post": "投稿 3:4",
-  "story": "ストーリー",
+  "story": "Instagram のストーリー",
   "square": "正方形",
   "style": "スタイル",
   "manuscript": "写本",
@@ -1486,7 +1489,25 @@
   "postsNote": "Instagram の1つの投稿は写真20枚までのため、カードは複数の投稿に分けて作成され、それぞれに表紙と結びのカードがあります。「すべて保存」ですべて保存されます。",
   "styleTooSmall": "「{name}」の枠はこのサイズでは一部のセクションを読みやすい文字で収められないため、カードは「{other}」で作成されました。",
   "noStyleHolds": "このサイズでは、一部のセクションを読みやすい文字で収められるデザインがありません。別のサイズをお試しください。",
-  "continues": "続く…"
+  "continues": "続く…",
+  "sadu": "サドゥ織り",
+  "ruqaa": "ルクア体",
+  "night": "夜",
+  "mihrab": "ミフラーブ",
+  "marble": "大理石",
+  "desert": "砂漠",
+  "simple": "シンプル",
+  "dawn": "夜明け",
+  "oasis": "オアシス",
+  "nastaliq": "ナスタアリーク体",
+  "snap": "スナップチャット",
+  "fontSize": "カードの文字サイズ",
+  "sizeNormal": "標準",
+  "sizeLarge": "大",
+  "sizeLarger": "特大",
+  "urduFace": "ウルドゥー語の書体",
+  "urduNastaliq": "ナスタアリーク体",
+  "urduNaskh": "ナスフ体"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "旅",

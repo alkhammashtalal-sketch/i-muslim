@@ -111,7 +111,14 @@
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
-   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
+   "web/src/v2/cards/strings.ts#CARDS/ruqaa",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
+   "web/src/v2/cards/strings.ts#CARDS/oasis",
+   "web/src/v2/cards/strings.ts#CARDS/nastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -452,6 +459,9 @@
   "meaningsSaved": "Naka-save sa device na ito ang mga kahulugan ng mga talata",
   "meaningsLater": "Mase-save ang natitira kapag online ka na ulit",
   "meaningsProgress": "Usad ng pag-save"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Turuan mo ako ng Ḥajj at ‘Umrah"
  },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Turuan mo ako ng ṣalāh"
@@ -1540,7 +1550,7 @@
   "moveDown": "Ilipat pababa ang {name}",
   "shape": "Laki",
   "post": "Post 3:4",
-  "story": "Story",
+  "story": "Instagram story",
   "square": "Parisukat",
   "style": "Istilo",
   "manuscript": "Manuskrito",
@@ -1580,7 +1590,25 @@
   "postsNote": "Ang isang post sa Instagram ay may 20 larawan, kaya ang mga card ay ginawang ilang post, bawat isa ay may sariling pabalat at pangwakas na card. Ang “I-save lahat” ay nagse-save sa lahat.",
   "styleTooSmall": "Hindi kayang ilagay ng frame ng “{name}” ang ilang bahagi sa komportableng teksto sa laking ito, kaya ang mga card ay ginawa sa “{other}”.",
   "noStyleHolds": "Walang disenyong kayang ilagay ang ilang bahagi sa komportableng teksto sa laking ito; subukan ang ibang laki.",
-  "continues": "Itutuloy…"
+  "continues": "Itutuloy…",
+  "sadu": "Habing Sadu",
+  "ruqaa": "Ruqʿa",
+  "night": "Gabi",
+  "mihrab": "Mihrab",
+  "marble": "Marmol",
+  "desert": "Disyerto",
+  "simple": "Payak",
+  "dawn": "Bukang-liwayway",
+  "oasis": "Oasis",
+  "nastaliq": "Nastaliq",
+  "snap": "Snapchat",
+  "fontSize": "Laki ng teksto sa mga card",
+  "sizeNormal": "Karaniwan",
+  "sizeLarge": "Malaki",
+  "sizeLarger": "Mas malaki",
+  "urduFace": "Sulat ng Urdu",
+  "urduNastaliq": "Nastaliq",
+  "urduNaskh": "Naskh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Paglalakbay",

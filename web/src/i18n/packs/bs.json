@@ -53,7 +53,9 @@
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
-   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
+   "web/src/v2/cards/strings.ts#CARDS/mihrab",
+   "web/src/v2/cards/strings.ts#CARDS/snap"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -395,6 +397,9 @@
   "meaningsSaved": "Značenja ajeta su spremljena na ovaj uređaj",
   "meaningsLater": "Ostatak se sprema kada ponovo budete na mreži",
   "meaningsProgress": "Napredak spremanja"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Nauči me hadžu i umri"
  },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Nauči me namazu"
@@ -1489,7 +1494,7 @@
   "moveDown": "Pomakni {name} dolje",
   "shape": "Veličina",
   "post": "Objava 3:4",
-  "story": "Priča",
+  "story": "Instagram priča",
   "square": "Kvadrat",
   "style": "Stil",
   "manuscript": "Rukopis",
@@ -1529,7 +1534,25 @@
   "postsNote": "Jedna Instagram objava prima 20 fotografija, pa su kartice napravljene kao više objava, svaka sa svojom naslovnicom i završnom karticom. „Sačuvaj sve” ih sve čuva.",
   "styleTooSmall": "Okvir „{name}” ne može primiti neke dijelove ugodnim tekstom u ovoj veličini, pa su kartice napravljene u „{other}”.",
   "noStyleHolds": "Nijedan dizajn ne prima neke dijelove ugodnim tekstom u ovoj veličini; probajte drugu veličinu.",
-  "continues": "Nastavlja se…"
+  "continues": "Nastavlja se…",
+  "sadu": "Sadu tkanje",
+  "ruqaa": "Rikʿa",
+  "night": "Noć",
+  "mihrab": "Mihrab",
+  "marble": "Mermer",
+  "desert": "Pustinja",
+  "simple": "Jednostavno",
+  "dawn": "Zora",
+  "oasis": "Oaza",
+  "nastaliq": "Nastalik",
+  "snap": "Snapchat",
+  "fontSize": "Veličina teksta na karticama",
+  "sizeNormal": "Obično",
+  "sizeLarge": "Veliko",
+  "sizeLarger": "Veće",
+  "urduFace": "Pismo urdu",
+  "urduNastaliq": "Nastalik",
+  "urduNaskh": "Nesh"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Putovanje",

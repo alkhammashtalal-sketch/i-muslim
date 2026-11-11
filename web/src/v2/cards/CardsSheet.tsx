@@ -1,7 +1,7 @@
 // «اصنع كروت» (add-on 0072-add30 §1): the button under a text and the builder sheet it opens. Before saving, the person
-// keeps or leaves out each section and moves it up or down, picks the size (an Instagram post 3:4, a story or snap
-// 9:16, a square) and the style (the five designs), sees every card, then «احفظ الكل» (Photos) or «شارك» (the
-// system sheet with all the cards at once). Made on the device by code (./model.ts, ./draw.ts): no network, no model.
+// keeps or leaves out each section and moves it up or down, picks the shape (an Instagram post 3:4, «قصة إنستغرام»,
+// «سناب», a square), the font size and, for Urdu, its face, and the design (twenty, each its kit: add-on 0072-add163
+// §٤), sees every card, then «احفظ الكل» (Photos) or «شارك» (the system sheet with all the cards at once). Made on the device by code (./model.ts, ./draw.ts): no network, no model.
 // No limit to the cards (add-on 0072-add162 §2): over Instagram's 20 a post (a post or a square), the set is made as
 // several posts, each with its cover and closing card, listed «المنشور ١ (١–٢٠)»; «احفظ الكل» saves them all; a story
 // is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
@@ -15,8 +15,8 @@ import { saveImages, shareImages } from '../../native/photos'
 import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
-import { defaultChoice, postRanges, setReady, STYLES, unfitIn, type Deck, type Shape, type Style } from './model'
-import { drawCards, drawCover, layoutFor, loadFonts, makeFiles, measureFor } from './draw'
+import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, STYLES, unfitIn, type CardOpts, type Deck, type FontSize, type Shape, type Style, type UrduFace } from './model'
+import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import './cards.css'
 import { numberLocale } from '../../i18n/digits'
@@ -47,6 +47,31 @@ export function MakeCardsButton({ onClick, className = 'cd-make', testId = 'make
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
+/** «حجم الخط في الكروت» and «خط الأردو» (add-on 0072-add163 §٤), kept the same way (without them: «عادي», «نستعليق»). */
+const SIZE_KEY = 'muslim.cards.size.v1'
+const URDU_KEY = 'muslim.cards.urdu.v1'
+const SIZES_OF: FontSize[] = ['normal', 'large', 'larger']
+const URDU_OF: UrduFace[] = ['nastaliq', 'naskh']
+function saved<T extends string>(key: string, all: T[], fallback: T): T {
+  try {
+    const v = deviceStorage.getItem(key)
+    return all.includes(v as T) ? (v as T) : fallback
+  } catch {
+    return fallback
+  }
+}
+function keep(key: string, v: string) {
+  try {
+    deviceStorage.setItem(key, v)
+  } catch {
+    // storage blocked: the choice holds while the sheet is open
+  }
+}
+/** The designs a set is drawn in when the chosen one cannot hold a section (the last resort, add-on 0072-add163 §٤),
+ *  their faces loaded with the sheet. */
+const FALLBACK: Style[] = ['manuscript', 'paper', 'geometry']
+/** Whether a set has Urdu text: the toggle «خط الأردو» is shown only then. */
+const hasUrdu = (d: Deck) => d.lang === 'ur' || d.sections.some((x) => x.blocks.some((b) => (b.kind === 'ayah' ? b.meaning?.lang === 'ur' : b.lang === 'ur')))
 function savedStyle(): Style {
   try {
     const v = deviceStorage.getItem(STYLE_KEY)
@@ -99,6 +124,14 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     setStyleState(v)
     saveStyle(v)
   }
+  const [size, setSizeState] = useState<FontSize>(() => saved(SIZE_KEY, SIZES_OF, DEFAULT_OPTS.size))
+  const [urdu, setUrduState] = useState<UrduFace>(() => saved(URDU_KEY, URDU_OF, DEFAULT_OPTS.urdu))
+  const setSize = (v: FontSize) => (setSizeState(v), keep(SIZE_KEY, v))
+  const setUrdu = (v: UrduFace) => (setUrduState(v), keep(URDU_KEY, v))
+  const opt = useMemo<CardOpts>(() => ({ size, urdu }), [size, urdu])
+  // The chosen design's faces (its kit, ./styles: loaded only now), for this set and these options: no measure before.
+  const kitKey = `${style}|${size}|${urdu}`
+  const [kitFor, setKitFor] = useState<{ deck: Deck; key: string } | null>(null)
   const [covers, setCovers] = useState<{ deck: Deck; shape: Shape; urls: Record<Style, string> } | null>(null)
   const [preview, setPreview] = useState<{ key: string; urls: string[]; scale: string[]; single: string[]; fits: string[] } | null>(null)
   const [busy, setBusy] = useState(false)
@@ -118,7 +151,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       if (!alive) return
       setDeck(d ?? null)
       if (!d) return
-      await loadFonts(d) // before any measure
+      await loadFonts(d, '', 'manuscript') // before any measure (the other designs' faces when chosen)
+      // the designs the set falls back to, the last resort (their faces with the sheet)
+      await Promise.all(FALLBACK.map((st) => loadKit(st, d, { size: 'normal', urdu: 'nastaliq' })))
       if (!alive) return
       setFontsFor(d)
       setOrder(d.sections.map((x) => x.id))
@@ -134,6 +169,19 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (import.meta.env.DEV && deck) (globalThis as { __cardsDeck?: Deck }).__cardsDeck = deck
   }, [deck])
 
+  // the chosen design's kit, with these options
+  useEffect(() => {
+    if (!open || !deck || fontsFor !== deck) return
+    let alive = true
+    void Promise.all([loadKit(style, deck, opt), ...FALLBACK.map((st) => loadKit(st, deck, opt))]).then(() => {
+      if (alive) setKitFor({ deck, key: kitKey })
+    })
+    return () => {
+      alive = false
+    }
+  }, [open, deck, fontsFor, style, opt, kitKey])
+  const kitReady = !!deck && kitFor?.deck === deck && kitFor.key === kitKey
+
   const chosen = useMemo(() => (deck ? order.map((id) => deck.sections.find((x) => x.id === id)!).filter((x) => x && kept.has(x.id)) : []), [deck, order, kept])
   // The chosen sections the person's design cannot hold at this size (a unit longer than its frame holds at the least
   // sizes, with no cut the rules allow): never left out (add-on 0072-add162 §2). That design is shown with the line, and
@@ -141,19 +189,20 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // kept for the next set. Measured only for the design chosen, and for the next ones only when it cannot.
   const { drawn, unfit } = useMemo(() => {
     const none = { drawn: style, unfit: [] as string[] }
-    if (!deck || fontsFor !== deck || !chosen.length) return none
-    const mine = unfitIn(chosen, measureFor(deck, shape, style))
+    if (!deck || fontsFor !== deck || !kitReady || !chosen.length) return none
+    const mine = unfitIn(chosen, measureFor(deck, shape, style, opt))
     if (!mine.length) return none
-    const other = STYLES.find((st) => st !== style && !unfitIn(chosen, measureFor(deck, shape, st)).length)
+    // the last resort only (add-on 0072-add163 §٤): every design holds the sets the app makes at the comfortable sizes
+    const other = FALLBACK.find((st) => st !== style && !unfitIn(chosen, measureFor(deck, shape, st, opt)).length)
     return { drawn: other ?? style, unfit: mine }
-  }, [deck, fontsFor, shape, style, chosen])
-  const pages = useMemo(() => (deck && fontsFor === deck && chosen.length ? layoutFor(deck, shape, chosen, drawn) : []), [deck, fontsFor, shape, chosen, drawn])
+  }, [deck, fontsFor, kitReady, shape, style, opt, chosen])
+  const pages = useMemo(() => (deck && fontsFor === deck && kitReady && chosen.length ? layoutFor(deck, shape, chosen, drawn, opt) : []), [deck, fontsFor, kitReady, shape, chosen, drawn, opt])
   const posts = useMemo(() => postRanges(pages), [pages])
   const opts = useMemo(
-    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf } : null),
-    [deck, shape, drawn, pages, s.of, s.scanHint, s.partOf, lang],
+    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf, opt } : null),
+    [deck, shape, drawn, pages, s.of, s.scanHint, s.partOf, lang, opt],
   )
-  const key = `${shape}|${drawn}|${chosen.map((x) => x.id).join(',')}`
+  const key = `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
 
   useEffect(() => {
     if (!open || !opts || !pages.length) return
@@ -172,7 +221,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   useEffect(() => {
     if (!open || !deck || fontsFor !== deck) return
     let alive = true
-    const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf }
+    const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf, opt }
     void Promise.all(STYLES.map((st) => drawCover({ ...base, style: st, pages: pages.length ? pages : undefined }, 0.16))).then(async (cs) => {
       if (!alive) return
       const urls = await Promise.all(cs.map(pictureOf))
@@ -181,7 +230,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, shape, pages, s.of, s.scanHint, s.partOf, lang])
+  }, [open, deck, fontsFor, shape, pages, s.of, s.scanHint, s.partOf, lang, opt])
 
   const files = async (signal: AbortSignal) => {
     const blobs = await makeFiles(opts!, { signal, progress: (p) => {
@@ -282,6 +331,15 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     setStyle(STYLES[to])
     ;(e.currentTarget.querySelector(`[data-style="${STYLES[to]}"]`) as HTMLButtonElement | null)?.focus()
   }
+  // the chosen design in view in the picker when its covers come (the twenty scroll sideways)
+  const stylesRef = useRef<HTMLDivElement>(null)
+  const coversShown = covers?.deck === deck && covers?.shape === shape
+  useEffect(() => {
+    if (!coversShown) return
+    const el = stylesRef.current?.querySelector('[aria-checked="true"]') as HTMLElement | null
+    const box = stylesRef.current
+    if (el && box) box.scrollLeft += el.getBoundingClientRect().left + el.offsetWidth / 2 - (box.getBoundingClientRect().left + box.clientWidth / 2)
+  }, [coversShown])
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
   let body: ReactNode
   if (!setReady(deck, fontsFor))
@@ -371,12 +429,42 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             options={[
               { value: 'post', label: s.post },
               { value: 'story', label: s.story },
+              { value: 'snap', label: s.snap },
               { value: 'square', label: s.square },
             ]}
           />
-          {/* The designs in two rows, each its cover small and its name under it (add-on 0072-add107 §1). A radio group:
-              one stop in the tab order, the arrows move the choice (and the focus) along the designs. */}
-          <div className="cd-styles" role="radiogroup" aria-label={s.style} data-testid="cards-styles" data-count={STYLES.length} onKeyDown={onStyleKey}>
+          {/* «حجم الخط في الكروت» (add-on 0072-add163 §٤): the body 52, 60 or 68 px, never under the least sizes */}
+          <div className="cd-opt" data-testid="cards-size">
+            <span className="cd-opt-name">{s.fontSize}</span>
+            <Tabs
+              label={s.fontSize}
+              value={size}
+              onChange={setSize}
+              options={[
+                { value: 'normal', label: s.sizeNormal },
+                { value: 'large', label: s.sizeLarge },
+                { value: 'larger', label: s.sizeLarger },
+              ]}
+            />
+          </div>
+          {hasUrdu(deck) && (
+            <div className="cd-opt" data-testid="cards-urdu">
+              <span className="cd-opt-name">{s.urduFace}</span>
+              <Tabs
+                label={s.urduFace}
+                value={urdu}
+                onChange={setUrdu}
+                options={[
+                  { value: 'nastaliq', label: s.urduNastaliq },
+                  { value: 'naskh', label: s.urduNaskh },
+                ]}
+              />
+            </div>
+          )}
+          {/* The twenty designs (add-on 0072-add163 §٤): a grid of their real covers with this set's text, in two rows
+              that scroll sideways, each its name under it. A radio group: one stop in the tab order, the arrows move the
+              choice (and the focus) along the designs, and the chosen one is brought into view. */}
+          <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-label={s.style} data-testid="cards-styles" data-count={STYLES.length} onKeyDown={onStyleKey}>
             {STYLES.map((st) => (
               <button key={st} type="button" role="radio" aria-checked={style === st} tabIndex={style === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} onClick={() => setStyle(st)}>
                 {covers?.deck === deck && covers.shape === shape ? <img src={covers.urls[st]} alt="" data-shape={shape} /> : <span className="cd-style-wait" data-shape={shape} />}

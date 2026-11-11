@@ -9,9 +9,9 @@
 //   - a hadith, a quoted saying, a tafsir and the app's own explanation are cut after a complete sentence; a sentence
 //     longer than a card after a joined clause («، و…»), then after a pause («،» «؛» «:»); never inside «…», {…}, ﴿…﴾,
 //     (…), […], “…” or "…"; never drawn under its least size (./legible.ts, add-on 0072-add162 §1): what does not fit
-//     goes on more cards; in the three first designs a part with no stop a card holds is, as the very last resort, cut
-//     between two words with «يتبع» on its card; a design drawn from the art never cuts so, and a set its frame cannot
-//     hold is drawn in the first design that holds it (./CardsSheet.tsx): no section is ever left out;
+//     goes on more cards; a part with no stop a card holds is, as the very last resort, cut between two words with «يتبع»
+//     on its card (outside every quotation in a tafsir, add-on 0072-add163 §٤), and a set a design still cannot hold is
+//     drawn in «المخطوطة», «الورق» or «الهندسة» (./CardsSheet.tsx, the last resort only): no section is ever left out;
 //   - every card carries the source of every text on it, and the app's explanation carries its title on every card
 //     it appears on;
 //   - the first card is the cover, the last the closing card («مسلم» ✦ App Store, the QR code, the icon);
@@ -24,14 +24,28 @@ import { numberLocale } from '../../i18n/digits'
 import { minPx, POST_LIMIT } from './legible'
 
 export type Dir = 'rtl' | 'ltr'
-export type Shape = 'post' | 'story' | 'square'
-/** The three designs (add-on 0072-add39): «المخطوطة» (the default), «الورق», «الهندسة»; and the two illuminated ones
- *  Talal approved from the third round (add-ons 0072-add103 §1, 0072-add104 §1): «تذهيب» and «ورق الذهب», the text
- *  inside the cartouche of the Cleveland Museum's frontispiece (./illuminated.ts); and the five of r7 (add-on
- *  0072-add107 §1, ./designs-r7.ts): «تشجير», «النجمة المملوكية», «زليج», «إزنيق», «كوفي». Ten, none removed. */
-export type Style = 'manuscript' | 'paper' | 'geometry' | 'tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'kufic'
-/** «تشجير» as r8 drew it, approved by Talal (add-on 0072-add110). Ten, none removed. */
-export const STYLES: Style[] = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic']
+/** The four shapes (add-on 0072-add163 §٤ الوضوح 2): an Instagram post 3:4, «قصة إنستغرام» and «سناب» (both 9:16, each
+ *  with its own app's bands kept clear, ./legible.ts SAFE), and the square. */
+export type Shape = 'post' | 'story' | 'snap' | 'square'
+export const SHAPES: Shape[] = ['post', 'story', 'snap', 'square']
+/** A 9:16 shape, posted card by card (no posts of 20). */
+export const isStory = (s: Shape) => s === 'story' || s === 'snap'
+/** «حجم الخط في الكروت» (add-on 0072-add163 §٤ الخطوط 7): the body's size, 52, 60 or 68 px on the 1080 px card; every
+ *  other text in proportion, none ever under its least (./legible.ts). */
+export type FontSize = 'normal' | 'large' | 'larger'
+export const BODY_PX: Record<FontSize, number> = { normal: 52, large: 60, larger: 68 }
+/** «خط الأردو» (add-on 0072-add163 §٤ الخطوط 6): Urdu in Nastaliq by default in every design, or in the design's naskh. */
+export type UrduFace = 'nastaliq' | 'naskh'
+export type CardOpts = { size: FontSize; urdu: UrduFace }
+export const DEFAULT_OPTS: CardOpts = { size: 'normal', urdu: 'nastaliq' }
+/** The three designs (add-on 0072-add39): «المخطوطة» (the default), «الورق», «الهندسة»; the two illuminated ones
+ *  (add-ons 0072-add103 §1, 0072-add104 §1, ./illuminated.ts): «تذهيب» and «ورق الذهب»; the five of r7 (add-on
+ *  0072-add107 §1, ./designs-r7.ts): «تشجير», «النجمة المملوكية», «زليج», «إزنيق», «كوفي»; and the ten of add-on
+ *  0072-add162 §٤ (./styles/, the approved mockups, two renamed by add-on 0072-add163 §٤): «السدو», «الرقعة», «الليل»,
+ *  «المحراب», «الرخام», «الصحراء», «البسيط», «الفجر», «الواحة», «النستعليق». Twenty, none removed; each its kit. */
+export type Style = 'manuscript' | 'paper' | 'geometry' | 'tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'kufic' | 'sadu' | 'ruqaa' | 'night' | 'mihrab' | 'marble' | 'desert' | 'simple' | 'dawn' | 'oasis' | 'nastaliq'
+/** The picker's order: the three, the seven drawn from the art, the ten. */
+export const STYLES: Style[] = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'sadu', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq']
 /** «الهندسة» colours a card by what is on it: a name emerald, an ayah blue, a hadith, a saying or an explanation brick,
  *  a lesson emerald, an answer of «اسأل» blue. */
 export type Tone = 'name' | 'ayah' | 'hadith' | 'lesson' | 'answer'
@@ -39,6 +53,7 @@ export type Tone = 'name' | 'ayah' | 'hadith' | 'lesson' | 'answer'
 export const SIZES: Record<Shape, { w: number; h: number }> = {
   post: { w: 1080, h: 1440 },
   story: { w: 1080, h: 1920 },
+  snap: { w: 1080, h: 1920 },
   square: { w: 1080, h: 1080 },
 }
 /** Instagram's limit of photos in one post: a longer set is made as several posts (postsOf, add-on 0072-add162 §2). */
@@ -257,12 +272,18 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
     const g = hadith ? guarded(t.replace(LOOSE_MATN, ' ')) : (block.kind === 'quote' && block.speech) || block.kind === 'explain' ? guarded(t.replace(/[«»"“”]/g, ' ')) : inside
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, FOREIGN, a, b)))))
   }
-  // The very last resort, in the three first designs alone (Measure `words`, add-on 0072-add162 §2: no section is ever
-  // left out, and no text drawn under its least size): a part with no end, clause or pause a card holds (Ibn Kathir on
-  // 5:92, chains of narrators of 20,000 letters with no stop) is cut between two words, never inside a word nor inside an
-  // ayah quoted in it ({…}, ﴿…﴾), and its card says «يتبع» (draw.ts). An ayah itself is never cut so.
+  // The very last resort (Measure `words`, add-on 0072-add162 §2: no section is ever left out, and no text drawn under
+  // its least size): a part with no end, clause or pause a card holds (Ibn Kathir on 5:92, chains of narrators of 20,000
+  // letters with no stop) is cut between two words, never inside a word, and its card says «يتبع» (draw.ts).
+  //  - A tafsir, a saying, the app's words: only between words outside every quotation (add-on 0072-add163 §٤ fix 7),
+  //    never inside a hadith or a saying quoted in it («…», "…", “…»), an ayah quoted in it ({…}, ﴿…﴾, Ibn Kathir's
+  //    (…)) nor a reference ([…]).
+  //  - A hadith, or its translation, is cut inside its own quoted speech as at its sentences (add-on 0072-add112 §3), an
+  //    ayah quoted in it ({…}, ﴿…﴾) never.
+  // An ayah itself is never cut so.
   if (speech && words) {
-    const g = guarded(t.replace(/[«»"“”()[\]]/g, ' '))
+    const own = hadith || (block.kind === 'quote' && block.speech)
+    const g = own ? guarded(t.replace(/[«»"“”()[\]]/g, ' ')) : guarded(t)
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, /\s+/g, a, b)))))
   }
   return spans.filter(([a, b]) => b > a)
@@ -346,9 +367,9 @@ export type Measure = {
   /** The illuminated designs (add-on 0072-add104 §1): an ayah longer than the cartouche holds at its size is cut after
    *  a waqf mark, as the approved r3 cut Ayat al-Kursi; every other design keeps an ayah whole. */
   splitAyah?: boolean
-  /** The three first designs (add-on 0072-add162 §2): a text with no other cut a card holds is cut between words as the
-   *  last resort (spansOf `words`), so no section is left out; the designs drawn from the art never cut so (the builder
-   *  draws such a set in one of the three). */
+  /** A text with no other cut a card holds is cut between words as the last resort (spansOf `words`, add-on 0072-add162
+   *  §2), so no section is left out: every design since the seven drawn from the art have their larger frames
+   *  (add-on 0072-add163 §٤). */
   words?: boolean
 }
 

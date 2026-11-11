@@ -352,6 +352,9 @@
   "meaningsLater": "其余部分将在您重新联网时保存",
   "meaningsProgress": "保存进度"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "教我朝觐与副朝"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "教我礼拜"
  },
@@ -1433,7 +1436,7 @@
   "moveDown": "下移{name}",
   "shape": "尺寸",
   "post": "帖子 3:4",
-  "story": "竖版",
+  "story": "Instagram 快拍",
   "square": "方形",
   "style": "样式",
   "manuscript": "手抄本",
@@ -1473,7 +1476,25 @@
   "postsNote": "一条 Instagram 帖子最多容纳 20 张照片，因此卡片分成多条帖子制作，每条都有自己的封面和结尾卡片。“全部保存”会全部保存。",
   "styleTooSmall": "“{name}”的边框在此尺寸下无法以舒适的字号容纳某些部分，因此卡片以“{other}”制作。",
   "noStyleHolds": "在此尺寸下，没有任何样式能以舒适的字号容纳某些部分；请尝试其他尺寸。",
-  "continues": "未完待续…"
+  "continues": "未完待续…",
+  "sadu": "萨杜织纹",
+  "ruqaa": "鲁格阿体",
+  "night": "夜",
+  "mihrab": "米哈拉布",
+  "marble": "大理石",
+  "desert": "沙漠",
+  "simple": "简约",
+  "dawn": "黎明",
+  "oasis": "绿洲",
+  "nastaliq": "波斯体",
+  "snap": "色拉布",
+  "fontSize": "卡片文字大小",
+  "sizeNormal": "标准",
+  "sizeLarge": "大",
+  "sizeLarger": "更大",
+  "urduFace": "乌尔都语字体",
+  "urduNastaliq": "波斯体",
+  "urduNaskh": "纳斯赫体"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "旅行",

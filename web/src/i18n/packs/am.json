@@ -367,6 +367,9 @@
   "meaningsLater": "ቀሪው እንደገና መስመር ላይ ሲሆኑ ይቀመጣል",
   "meaningsProgress": "የማስቀመጥ ሂደት"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "ሐጅ እና ዑምራ አስተምረኝ"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "ሶላት አስተምረኝ"
  },
@@ -1454,7 +1457,7 @@
   "moveDown": "{name}ን ወደ ታች አንቀሳቅስ",
   "shape": "መጠን",
   "post": "ልጥፍ 3:4",
-  "story": "ታሪክ",
+  "story": "የኢንስታግራም ታሪክ",
   "square": "ካሬ",
   "style": "ቅጥ",
   "manuscript": "የእጅ ጽሑፍ",
@@ -1494,7 +1497,25 @@
   "postsNote": "አንድ የኢንስታግራም ልጥፍ 20 ፎቶዎችን ይይዛል፤ ስለዚህ ካርዶቹ በበርካታ ልጥፎች ተዘጋጅተዋል፣ እያንዳንዱም የራሱ ሽፋንና የመዝጊያ ካርድ አለው። «ሁሉንም አስቀምጥ» ሁሉንም ያስቀምጣል።",
   "styleTooSmall": "የ«{name}» ፍሬም በዚህ መጠን አንዳንድ ክፍሎችን በሚመች ጽሑፍ መያዝ አይችልም፤ ስለዚህ ካርዶቹ በ«{other}» ተዘጋጅተዋል።",
   "noStyleHolds": "በዚህ መጠን አንዳንድ ክፍሎችን በሚመች ጽሑፍ የሚይዝ ንድፍ የለም፤ ሌላ መጠን ይሞክሩ።",
-  "continues": "ይቀጥላል…"
+  "continues": "ይቀጥላል…",
+  "sadu": "የሳዱ ሽመና",
+  "ruqaa": "ሩቅዓ",
+  "night": "ሌሊት",
+  "mihrab": "ሚሕራብ",
+  "marble": "እብነ በረድ",
+  "desert": "በረሃ",
+  "simple": "ቀላል",
+  "dawn": "ንጋት",
+  "oasis": "የበረሃ ምንጭ",
+  "nastaliq": "ናስታሊቅ",
+  "snap": "ስናፕቻት",
+  "fontSize": "በካርዶች ላይ የጽሑፍ መጠን",
+  "sizeNormal": "መደበኛ",
+  "sizeLarge": "ትልቅ",
+  "sizeLarger": "በጣም ትልቅ",
+  "urduFace": "የኡርዱ ፊደል",
+  "urduNastaliq": "ናስታሊቅ",
+  "urduNaskh": "ናስኽ"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "ጉዞ",

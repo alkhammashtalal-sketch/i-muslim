@@ -258,6 +258,889 @@
    ]
   },
   {
+   "k": "2783da6b",
+   "en": "the 3D companion",
+   "ar": "رسم الرفيق ثلاثي الأبعاد",
+   "ids": [
+    "web/src/lessons/hajj-data.json#licenses.0.use/",
+    "web/src/lessons/prayer-data.json#licenses.0.use/",
+    "web/src/lessons/wudu-data.json#licenses.0.use/"
+   ]
+  },
+  {
+   "k": "9ccc25ad",
+   "en": "type for ayat and hadith",
+   "ar": "خط الآيات والأحاديث",
+   "ids": [
+    "web/src/lessons/hajj-data.json#licenses.1.use/",
+    "web/src/lessons/prayer-data.json#licenses.1.use/",
+    "web/src/lessons/wudu-data.json#licenses.1.use/"
+   ]
+  },
+  {
+   "k": "16b79377",
+   "en": "interface type",
+   "ar": "خط الواجهة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#licenses.2.use/",
+    "web/src/lessons/prayer-data.json#licenses.2.use/",
+    "web/src/lessons/wudu-data.json#licenses.2.use/"
+   ]
+  },
+  {
+   "k": "a98db789",
+   "en": "Hajj is one of the pillars of Islam. It is due on the Muslim who is able, and its reward is great.",
+   "ar": "الحج ركن من أركان الإسلام، يجب على المسلم المستطيع، وفضله عظيم.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.0.do/"
+   ]
+  },
+  {
+   "k": "eab691f2",
+   "en": "Before we begin",
+   "ar": "قبل أن نبدأ",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.0.title/",
+    "web/src/lessons/prayer-data.json#steps.0.title/",
+    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.intro/",
+    "web/src/lessons/prayer/template.js#WORDS.pos.intro/",
+    "web/src/lessons/wudu-data.json#steps.0.title/"
+   ]
+  },
+  {
+   "k": "9527ce16",
+   "en": "Umrah is: entering ihram, then tawaf around the House, then sa‘y between Safa and Marwa, then shaving or shortening the hair. Repeating umrah has merit, and an umrah in Ramadan has a merit of its own; their texts are below.",
+   "ar": "العمرة: إحرام، ثم طواف بالبيت، ثم سعي بين الصفا والمروة، ثم حلق أو تقصير. ولمتابعة العمرة فضل، ولعمرة رمضان فضل خاص، تجد نصوصهما أدناه.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.1.do/"
+   ]
+  },
+  {
+   "k": "74bd587c",
+   "en": "Umrah",
+   "ar": "العمرة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.1.title/",
+    "web/src/lessons/hajj/lesson.js#T/kicker.1"
+   ]
+  },
+  {
+   "k": "baefa892",
+   "en": "Then a man shaves his head or shortens his hair, and shaving is better; a woman shortens her hair by a fingertip’s length. With this your umrah is complete, and what ihram forbade you is allowed again.",
+   "ar": "ثم يحلق الرجل رأسه أو يقصّر منه، والحلق أفضل، وتقصّر المرأة من شعرها قدر أنملة. وبهذا تمّت عمرتك، وحلّ لك ما حرم عليك بالإحرام.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.10.do/"
+   ]
+  },
+  {
+   "k": "4779cb41",
+   "en": "Shaving or shortening",
+   "ar": "الحلق أو التقصير",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.10.title/"
+   ]
+  },
+  {
+   "k": "c7d3cf6e",
+   "en": "The pilgrim enters ihram for one of three ways. Tamattu‘: he performs umrah and leaves ihram, then enters ihram for Hajj, and owes a sacrifice. Qiran: he enters ihram for umrah and Hajj together; one tawaf and one sa‘y suffice him, and he owes a sacrifice. Ifrad: he enters ihram for Hajj alone.",
+   "ar": "يُحرم الحاج بواحد من ثلاثة أنساك. التمتع: يعتمر ويحلّ، ثم يحرم بالحج، وعليه هدي. والقِران: يحرم بالعمرة والحج معًا، ويكفيه طواف واحد وسعي واحد، وعليه هدي. والإفراد: يحرم بالحج وحده.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.11.do/"
+   ]
+  },
+  {
+   "k": "bd529c27",
+   "en": "The three ways of Hajj",
+   "ar": "أنواع النسك الثلاثة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.11.title/"
+   ]
+  },
+  {
+   "k": "8eedeb51",
+   "en": "On the 8th of Dhu al-Hijjah, whoever left ihram after umrah enters ihram for Hajj from where he is in Makkah, and the pilgrims go to Mina. There they pray Dhuhr, Asr, Maghrib, Isha and Fajr, shortening the four-rakah prayers to two.",
+   "ar": "في اليوم الثامن من ذي الحجة يحرم بالحج من حلّ من عمرته، من مكانه في مكة، ويتوجّه الحجاج إلى منى، فيصلّون بها الظهر والعصر والمغرب والعشاء والفجر، ويقصرون الرباعية ركعتين.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.12.do/"
+   ]
+  },
+  {
+   "k": "0bb90a32",
+   "en": "The 8th: the day of Tarwiya",
+   "ar": "اليوم الثامن: يوم التروية",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.12.title/"
+   ]
+  },
+  {
+   "k": "bbd66b5f",
+   "en": "After sunrise you go to Arafah. When the sun passes its height you hear the sermon and pray Dhuhr and Asr together and shortened, with one call to prayer and two iqamas. Then you stand at Arafah facing the qibla, remembering Allah and asking Him, until the sun sets. All of Arafah is a place to stand, and Hajj is not complete without standing there.",
+   "ar": "بعد طلوع الشمس تسير إلى عرفة. فإذا زالت الشمس سمعت الخطبة، وصلّيت الظهر والعصر جمعًا وقصرًا بأذان واحد وإقامتين. ثم تقف بعرفة مستقبل القبلة، تذكر الله وتدعوه حتى تغرب الشمس. وعرفة كلها موقف، والوقوف بها لا يتم الحج إلا به.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.13.do/"
+   ]
+  },
+  {
+   "k": "5e90de84",
+   "en": "The 9th: the day of Arafah",
+   "ar": "اليوم التاسع: يوم عرفة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.13.title/"
+   ]
+  },
+  {
+   "k": "87abeb9a",
+   "en": "When the sun sets you move on to Muzdalifah calmly. There you pray Maghrib and Isha together, Isha as two rakahs, with one call to prayer and two iqamas, then spend the night, and pray Fajr at the start of its time. Then you stand at al-Mash‘ar al-Haram remembering Allah and asking Him until the light is full, and move on to Mina before sunrise. The Prophet ﷺ allowed the weak to leave at night.",
+   "ar": "إذا غربت الشمس دفعت إلى مزدلفة بسكينة. فإذا بلغتها صلّيت المغرب والعشاء جمعًا، والعشاء ركعتين، بأذان واحد وإقامتين، ثم تبيت بها، وتصلي الفجر أول وقته. ثم تقف عند المشعر الحرام تذكر الله وتدعوه حتى يُسفر جدًّا، وتدفع إلى منى قبل طلوع الشمس. وقد رخّص النبي ﷺ للضعفة أن يدفعوا بليل.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.14.do/"
+   ]
+  },
+  {
+   "k": "959927f0",
+   "en": "The night at Muzdalifah",
+   "ar": "ليلة مزدلفة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.14.title/"
+   ]
+  },
+  {
+   "k": "762bde13",
+   "en": "On the Day of Sacrifice you begin by stoning Jamrat al-Aqabah alone with seven small pebbles, one after another, saying Allahu akbar with each, and you do not stop after it to supplicate. The stoning is following the Prophet ﷺ.",
+   "ar": "يوم النحر تبدأ برمي جمرة العقبة وحدها بسبع حصيات صغار، واحدةً بعد واحدة، تكبّر مع كل حصاة، ولا تقف بعدها للدعاء. والرمي اتباعٌ للنبي ﷺ.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.15.do/"
+   ]
+  },
+  {
+   "k": "3de8db3d",
+   "en": "‘Abdur-Rahman ibn Yazid describing Ibn Mas‘ud’s stoning (may Allah be pleased with him)",
+   "ar": "من وصف عبد الرحمن بن يزيد لرمي ابن مسعود رضي الله عنه",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.15.how.1.speaker/"
+   ]
+  },
+  {
+   "k": "647d53a4",
+   "en": "The 10th: stoning Jamrat al-Aqabah",
+   "ar": "اليوم العاشر: رمي جمرة العقبة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.15.title/"
+   ]
+  },
+  {
+   "k": "ff16d33e",
+   "en": "Then the one doing tamattu‘ or qiran sacrifices his animal; all of Mina is a place of sacrifice, and a camel or a cow suffices for seven. He eats from it and gives in charity, and does not pay the butcher from it. Whoever finds no animal fasts three days during Hajj and seven when he returns.",
+   "ar": "ثم ينحر المتمتع والقارن هديه، ومنى كلها منحر، وتجزئ البدنة أو البقرة عن سبعة. ويأكل منه ويتصدّق، ولا يعطي الجزار منه أجرته. ومن لم يجد هديًا صام ثلاثة أيام في الحج وسبعة إذا رجع.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.16.do/"
+   ]
+  },
+  {
+   "k": "88479773",
+   "en": "The sacrifice",
+   "ar": "النحر",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.16.title/"
+   ]
+  },
+  {
+   "k": "78da28cf",
+   "en": "Then you shave your head or shorten your hair, beginning with the right side. With the stoning and the shaving comes the first release: you may put on perfume, and you keep away from your spouse until you have made tawaf al-ifadah.",
+   "ar": "ثم تحلق رأسك أو تقصّر، وتبدأ بالشقّ الأيمن. وبالرمي والحلق تحلّ التحلل الأول، فلك أن تتطيّب، ويبقى عليك اجتناب النساء حتى تطوف طواف الإفاضة.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.17.do/"
+   ]
+  },
+  {
+   "k": "0c1a2712",
+   "en": "Shaving and the first release",
+   "ar": "الحلق والتحلل الأول",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.17.title/"
+   ]
+  },
+  {
+   "k": "0d73a26e",
+   "en": "Then you go down to Makkah and make tawaf al-ifadah; Hajj is not complete without it, and there is no brisk walking in it. Then the one doing tamattu‘ makes sa‘y between Safa and Marwa for his Hajj, while the one doing qiran is sufficed by his first sa‘y. With it everything becomes allowed to you.",
+   "ar": "ثم تنزل إلى مكة فتطوف طواف الإفاضة، ولا يتم الحج إلا به، ولا رمل فيه. ثم يسعى المتمتع بين الصفا والمروة لحجه، ويكفي القارنَ سعيُه الأول. وبه تحلّ من كل شيء.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.18.do/"
+   ]
+  },
+  {
+   "k": "86751934",
+   "en": "Tawaf al-ifadah and sa‘y",
+   "ar": "طواف الإفاضة والسعي",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.18.title/"
+   ]
+  },
+  {
+   "k": "bfd96a70",
+   "en": "The acts of the Day of Sacrifice in order are: the stoning, then the sacrifice, then the shaving, then the tawaf. If you do one of them before another, there is no harm on you.",
+   "ar": "أعمال يوم النحر بالترتيب: الرمي، ثم النحر، ثم الحلق، ثم الطواف. وإن قدّمت منها شيئًا على شيء فلا حرج عليك.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.19.do/"
+   ]
+  },
+  {
+   "k": "2d741ca3",
+   "en": "If you do one before another",
+   "ar": "إن قدّمت أو أخّرت",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.19.title/"
+   ]
+  },
+  {
+   "k": "441e69c0",
+   "en": "You enter ihram at the miqat you pass on your way. Whoever lives closer than the miqats enters ihram from where he is. Whoever is in Makkah and wants umrah goes out to the nearest point outside the sanctuary and enters ihram there.",
+   "ar": "تُحرم من الميقات الذي تمرّ به في طريقك. ومن كان بيته دون المواقيت أحرم من مكانه. ومن كان في مكة وأراد العمرة خرج إلى أدنى الحِلّ فأحرم منه.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.2.do/"
+   ]
+  },
+  {
+   "k": "9779e7bf",
+   "en": "The miqat",
+   "ar": "الميقات",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.2.title/"
+   ]
+  },
+  {
+   "k": "0329142d",
+   "en": "You spend the nights of the days of Tashriq at Mina, and each day after the sun passes its height you stone the three jamarat: the small, then the middle, then Jamrat al-Aqabah, each with seven pebbles, saying Allahu akbar with each. After the small and the middle you stand facing the qibla and supplicate at length with your hands raised. These days are not fasted, except by one who found no sacrificial animal, and Allah is remembered much in them. You may hurry and leave after two days, or stay on to the third.",
+   "ar": "تبيت بمنى ليالي أيام التشريق، وترمي كل يوم بعد زوال الشمس الجمرات الثلاث: الصغرى ثم الوسطى ثم جمرة العقبة، كل واحدة بسبع حصيات تكبّر مع كل حصاة. وبعد الصغرى والوسطى تقف مستقبل القبلة وتدعو طويلًا رافعًا يديك. ولا تُصام هذه الأيام إلا لمن لم يجد الهدي، ويُكثر فيها ذكر الله. ولك أن تتعجّل فتنفر بعد يومين، أو تتأخّر إلى الثالث.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.20.do/"
+   ]
+  },
+  {
+   "k": "6bf6377d",
+   "en": "What Ibn ‘Umar did and said (may Allah be pleased with him and his father)",
+   "ar": "من فعل ابن عمر رضي الله عنهما وكلامه",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.20.how.4.speaker/"
+   ]
+  },
+  {
+   "k": "6ca502c5",
+   "en": "The days of Tashriq",
+   "ar": "أيام التشريق",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.20.title/"
+   ]
+  },
+  {
+   "k": "23bdd07e",
+   "en": "When you are about to leave Makkah, you make your last act at the House a tawaf around it: the farewell tawaf. A menstruating woman is excused from it.",
+   "ar": "إذا أردت السفر من مكة جعلت آخر عهدك بالبيت طوافًا به، وهو طواف الوداع. وخُفّف عن الحائض فلا وداع عليها.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.21.do/"
+   ]
+  },
+  {
+   "k": "23ba4305",
+   "en": "The farewell tawaf",
+   "ar": "طواف الوداع",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.21.title/"
+   ]
+  },
+  {
+   "k": "16c25dbf",
+   "en": "A woman enters ihram in her covering clothes, without a face cover or gloves; she keeps her voice low in the talbiya, and does not walk briskly in tawaf or run in sa‘y. If her period comes, she does all that the pilgrim does except tawaf of the House until she is pure, and owes no farewell tawaf. She shortens her hair and does not shave. On her travelling for Hajj without a mahram there is more than one view, in the box below.",
+   "ar": "تُحرم المرأة في ثيابها الساترة، ولا تنتقب ولا تلبس القفازين، وتخفض صوتها بالتلبية، ولا ترمل في الطواف ولا تسعى سعيًا شديدًا. وإن حاضت فعلت ما يفعل الحاج غير ألا تطوف بالبيت حتى تطهر، ولا وداع عليها. وتقصّر من شعرها ولا تحلق. وفي سفرها للحج بغير محرم أكثر من قول، تجده في الصندوق أدناه.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.22.do/"
+   ]
+  },
+  {
+   "k": "27c1824a",
+   "en": "A woman travelling for Hajj without a mahram",
+   "ar": "سفر المرأة للحج بغير محرم",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.22.khilafs.0.topic/"
+   ]
+  },
+  {
+   "k": "50989f55",
+   "en": "For a woman in her Hajj",
+   "ar": "للمرأة في حجها",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.22.title/"
+   ]
+  },
+  {
+   "k": "95f79c63",
+   "en": "You may perform Hajj on behalf of another, such as one who died owing a Hajj, once you have performed Hajj for yourself. One Hajj is for one person only, and you may name him in your talbiya. A child’s Hajj is valid, and whoever takes him has a reward.",
+   "ar": "يجوز أن تحج عن غيرك، كمن مات وعليه حج، بعد أن تكون قد حججت عن نفسك. والحجة الواحدة لا تكون إلا عن واحد، ولك أن تسمّيه في تلبيتك. ويصحّ حج الصغير، ولمن حجّ به أجر.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.23.do/"
+   ]
+  },
+  {
+   "k": "1e916734",
+   "en": "Hajj on behalf of another",
+   "ar": "الحج عن غيرك",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.23.title/"
+   ]
+  },
+  {
+   "k": "c9e2e8e9",
+   "en": "There is no harm in bathing and washing your head, in cupping, in treating your eyes with what has no perfume, and in killing the five harmful creatures. Whoever wears clothes or perfume forgetting or not knowing, then removes it, owes no ransom. Whoever needs to shave his head because of an ailment shaves it and owes a ransom: fasting three days, feeding six poor people, or slaughtering a sheep.",
+   "ar": "لا حرج أن تغتسل وتغسل رأسك، وأن تحتجم، وأن تداوي عينيك بما ليس فيه طيب، وأن تقتل الدواب المؤذية الخمس. ومن لبس أو تطيّب ناسيًا أو جاهلًا ثم أزاله فلا فدية عليه. ومن احتاج إلى حلق رأسه لأذى حلقه، وعليه فدية: صيام ثلاثة أيام، أو إطعام ستة مساكين، أو ذبح شاة.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.24.do/"
+   ]
+  },
+  {
+   "k": "47da07bf",
+   "en": "‘Abdullah ibn Hunayn describing Abu Ayyub’s washing (may Allah be pleased with him)",
+   "ar": "من وصف عبد الله بن حنين لغسل أبي أيوب رضي الله عنه",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.24.how.0.speaker/"
+   ]
+  },
+  {
+   "k": "979871bd",
+   "en": "What is fine while in ihram",
+   "ar": "ما لا حرج فيه وأنت محرم",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.24.title/"
+   ]
+  },
+  {
+   "k": "b78cb4d5",
+   "en": "If you fear an illness may hold you back, you may make a condition when you enter ihram with these words; if you are held back, you leave ihram. Whoever is prevented from reaching the House sacrifices his animal, shaves and leaves ihram, as the Prophet ﷺ did in the year of al-Hudaybiyah. On whether he must make up the Hajj there is more than one view.",
+   "ar": "إن خفت مرضًا يحبسك فلك أن تشترط عند إحرامك بهذه الكلمة، فإن حُبست حللت. ومن مُنع من البيت نحر هديه وحلق وحلّ، كما فعل النبي ﷺ عام الحديبية. وفي قضاء الحج عليه أكثر من قول.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.25.do/"
+   ]
+  },
+  {
+   "k": "42602983",
+   "en": "Making up the Hajj for one who was prevented",
+   "ar": "قضاء الحج على من أُحصر",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.25.khilafs.0.topic/"
+   ]
+  },
+  {
+   "k": "d9500e49",
+   "en": "If you are held back from completing it",
+   "ar": "إن حُبست عن إتمام نسكك",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.25.title/"
+   ]
+  },
+  {
+   "k": "a749caec",
+   "en": "You bathe. Then a man wears a waist sheet, an upper sheet and sandals, and a woman wears her own covering clothes. No perfume goes on the clothes of ihram; on perfume on the body when entering ihram there is more than one view, in the box below.",
+   "ar": "تغتسل، ثم يلبس الرجل إزارًا ورداءً ونعلين، وتلبس المرأة ثيابها الساترة. ولا طيب في ثياب الإحرام، وفي الطيب في البدن عند الإحرام أكثر من قول، تجده في الصندوق أدناه.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.3.do/"
+   ]
+  },
+  {
+   "k": "4922a0eb",
+   "en": "Perfume on the body when entering ihram",
+   "ar": "الطيب في البدن عند الإحرام",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.3.khilafs.0.topic/"
+   ]
+  },
+  {
+   "k": "d6bdebcc",
+   "en": "Before ihram",
+   "ar": "قبل الإحرام",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.3.title/"
+   ]
+  },
+  {
+   "k": "3a375d36",
+   "en": "You intend in your heart to enter umrah and declare it, then you say the talbiya of the Prophet ﷺ. A man raises his voice with it, and a woman keeps hers low.",
+   "ar": "تنوي بقلبك الدخول في العمرة وتُهلّ بها، ثم تلبّي بتلبية النبي ﷺ. يرفع الرجل بها صوته، وتخفض المرأة صوتها.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.4.do/"
+   ]
+  },
+  {
+   "k": "398438e9",
+   "en": "Jabir describing the Hajj of the Prophet ﷺ (may Allah be pleased with him)",
+   "ar": "من وصف جابر رضي الله عنه لحجة النبي ﷺ",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.4.how.1.speaker/",
+    "web/src/lessons/hajj-data.json#steps.6.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.8.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.9.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.9.how.1.speaker/",
+    "web/src/lessons/hajj-data.json#steps.9.how.2.speaker/",
+    "web/src/lessons/hajj-data.json#steps.12.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.13.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.13.how.1.speaker/",
+    "web/src/lessons/hajj-data.json#steps.13.how.2.speaker/",
+    "web/src/lessons/hajj-data.json#steps.14.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.14.how.2.speaker/",
+    "web/src/lessons/hajj-data.json#steps.14.how.6.speaker/",
+    "web/src/lessons/hajj-data.json#steps.15.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.16.how.0.speaker/",
+    "web/src/lessons/hajj-data.json#steps.18.how.0.speaker/"
+   ]
+  },
+  {
+   "k": "e380a2c0",
+   "en": "A prayer of its own for ihram",
+   "ar": "صلاة خاصة للإحرام",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.4.khilafs.0.topic/"
+   ]
+  },
+  {
+   "k": "212d71a5",
+   "en": "Ihram and the talbiya",
+   "ar": "الإحرام والتلبية",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.4.title/"
+   ]
+  },
+  {
+   "k": "0125d882",
+   "en": "Once in ihram, a man does not wear a shirt, a turban, trousers, a hooded cloak or leather socks, and does not cover his head. A woman does not wear a face cover or gloves. You do not put on perfume, shave your hair, hunt, contract a marriage or propose one, and you keep away from marital relations and what leads to them, from sins and from quarrelling.",
+   "ar": "إذا أحرمت فلا يلبس الرجل القميص ولا العمامة ولا السراويل ولا البرنس ولا الخفين، ولا يغطي رأسه. ولا تنتقب المرأة ولا تلبس القفازين. ولا تتطيّب، ولا تحلق شعرك، ولا تصيد، ولا تعقد نكاحًا ولا تخطب، وتجتنب الجماع ومقدماته، والمعاصي، والجدال.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.5.do/"
+   ]
+  },
+  {
+   "k": "84a902a5",
+   "en": "Cutting the leather socks for one who finds no sandals",
+   "ar": "قطع الخفين لمن لم يجد نعلين",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.5.khilafs.0.topic/"
+   ]
+  },
+  {
+   "k": "04fe8a57",
+   "en": "What one in ihram avoids",
+   "ar": "ما يجتنبه المحرم",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.5.title/"
+   ]
+  },
+  {
+   "k": "ac58a35d",
+   "en": "When you reach the House you go round it seven times, starting at the Black Stone: you touch it and kiss it if that is easy for you, and you may point to it and say Allahu akbar. A man walks briskly in the first three rounds and normally in the last four, and wears his upper sheet under the right arm in this tawaf. You perform tawaf in a state of purity.",
+   "ar": "إذا بلغت البيت طفت به سبعة أشواط، تبدأ من الحجر الأسود، فتستلمه وتقبّله إن تيسّر لك، ولك أن تشير إليه وتكبّر. ويرمل الرجل في الأشواط الثلاثة الأولى ويمشي في الأربعة، ويضطبع في هذا الطواف. وتطوف على طهارة.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.6.do/"
+   ]
+  },
+  {
+   "k": "b05264a9",
+   "en": "What ‘Umar did and said (may Allah be pleased with him)",
+   "ar": "من فعل عمر رضي الله عنه وكلامه",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.6.how.3.speaker/"
+   ]
+  },
+  {
+   "k": "9a346654",
+   "en": "Tawaf",
+   "ar": "الطواف",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.6.title/"
+   ]
+  },
+  {
+   "k": "a2e8bc4a",
+   "en": "You touch the Yemeni corner with your hand without kissing it, and touch no corner but these two. Between the two corners you say the supplication under “What to say”. You remember Allah and ask Him for what you wish; no round has a supplication of its own.",
+   "ar": "تستلم الركن اليماني بيدك ولا تقبّله، ولا تستلم غير الركنين. وتقول بين الركنين الدعاء الذي تراه في «ماذا تقول». وتذكر الله وتدعوه بما شئت، فليس لكل شوط دعاء مخصوص.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.7.do/"
+   ]
+  },
+  {
+   "k": "fadbfb34",
+   "en": "During the tawaf",
+   "ar": "في أثناء الطواف",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.7.title/"
+   ]
+  },
+  {
+   "k": "83a799c5",
+   "en": "Then you pray two rakahs behind the Station of Ibrahim, reciting after al-Fatiha the surahs al-Ikhlas and al-Kafirun. Then you drink from Zamzam.",
+   "ar": "ثم تصلي ركعتين خلف مقام إبراهيم، تقرأ فيهما بعد الفاتحة سورتي الإخلاص والكافرون. ثم تشرب من زمزم.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.8.do/"
+   ]
+  },
+  {
+   "k": "6413e52d",
+   "en": "The words of Muhammad ibn ‘Ali, Ja‘far’s father, in his report from Jabir (may Allah be pleased with him)",
+   "ar": "من كلام محمد بن علي، والد جعفر، في روايته عن جابر رضي الله عنه",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.8.how.1.speaker/"
+   ]
+  },
+  {
+   "k": "fa0c2c62",
+   "en": "The two rakahs of tawaf",
+   "ar": "ركعتا الطواف",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.8.title/"
+   ]
+  },
+  {
+   "k": "ae8c6891",
+   "en": "You begin at Safa: you climb it until you see the House, face the qibla, declare Allah’s oneness and greatness, and say this remembrance three times with supplication between. Then you walk to Marwa; a man runs between the two green markers. On Marwa you do as you did on Safa. Seven rounds, ending at Marwa.",
+   "ar": "تبدأ بالصفا، فترقى عليه حتى ترى البيت، وتستقبل القبلة فتوحّد الله وتكبّره، وتقول هذا الذكر ثلاثًا وتدعو بينها. ثم تمشي إلى المروة، ويسعى الرجل سعيًا شديدًا بين العلمين الأخضرين، وتفعل على المروة كما فعلت على الصفا. سبعة أشواط، تختمها بالمروة.",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.9.do/"
+   ]
+  },
+  {
+   "k": "66e7f3e1",
+   "en": "Sa‘y between Safa and Marwa",
+   "ar": "السعي بين الصفا والمروة",
+   "ids": [
+    "web/src/lessons/hajj-data.json#steps.9.title/"
+   ]
+  },
+  {
+   "k": "5803b7f4",
+   "en": "More than one view",
+   "ar": "فيها أكثر من قول",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/disputedBadge",
+    "web/src/lessons/prayer/lesson.js#T/disputedBadge",
+    "web/src/lessons/wudu/lesson.js#T/disputedBadge"
+   ]
+  },
+  {
+   "k": "9126a10c",
+   "en": "Scholars hold more than one view on this matter",
+   "ar": "هذه المسألة فيها أكثر من قول عند أهل العلم",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/disputedText",
+    "web/src/lessons/prayer/lesson.js#T/disputedText",
+    "web/src/lessons/wudu/lesson.js#T/disputedText"
+   ]
+  },
+  {
+   "k": "779b1d58",
+   "en": "What to do",
+   "ar": "ماذا تفعل",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/doH",
+    "web/src/lessons/prayer/lesson.js#T/doH",
+    "web/src/lessons/wudu/lesson.js#T/doH"
+   ]
+  },
+  {
+   "k": "cc7c45b8",
+   "en": "Ibn Baz’s words, not a hadith",
+   "ar": "من كلام ابن باز، لا من حديث",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/fromBinbaz",
+    "web/src/lessons/prayer/lesson.js#T/fromBinbaz",
+    "web/src/lessons/wudu/lesson.js#T/fromBinbaz"
+   ]
+  },
+  {
+   "k": "0f6efd0e",
+   "en": "From the HadeethEnc explanation",
+   "ar": "من شرح الموسوعة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/fromExpl",
+    "web/src/lessons/prayer/lesson.js#T/fromExpl",
+    "web/src/lessons/prayer/lesson.js#T/fromHE",
+    "web/src/lessons/wudu/lesson.js#T/fromExpl",
+    "web/src/lessons/wudu/lesson.js#T/fromHE"
+   ]
+  },
+  {
+   "k": "cfd4130c",
+   "en": "From the hadith’s benefits in HadeethEnc",
+   "ar": "من فوائد الحديث في الموسوعة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/fromHints",
+    "web/src/lessons/prayer/lesson.js#T/fromHints",
+    "web/src/lessons/wudu/lesson.js#T/fromHints"
+   ]
+  },
+  {
+   "k": "5ab427de",
+   "en": "From the word meanings in HadeethEnc",
+   "ar": "من معاني الكلمات في الموسوعة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/fromWords",
+    "web/src/lessons/prayer/lesson.js#T/fromWords",
+    "web/src/lessons/wudu/lesson.js#T/fromWords"
+   ]
+  },
+  {
+   "k": "0f14a351",
+   "en": "The full text, as in HadeethEnc",
+   "ar": "النص كاملًا كما في الموسوعة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/full",
+    "web/src/lessons/prayer/lesson.js#T/full",
+    "web/src/lessons/wudu/lesson.js#T/full"
+   ]
+  },
+  {
+   "k": "6e918023",
+   "en": "The evidence",
+   "ar": "الدليل",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/howH",
+    "web/src/lessons/prayer/lesson.js#T/howH",
+    "web/src/lessons/wudu/lesson.js#T/howH"
+   ]
+  },
+  {
+   "k": "52706aa0",
+   "en": "Welcome. This lesson goes with you through umrah, then through the days of Hajj in their order, step by step, each with the text it rests on. Move on with “Next” when you are ready.",
+   "ar": "أهلًا بك. هذا الدرس يمرّ معك على العمرة، ثم على أيام الحج بترتيبها، خطوةً خطوة، ومع كل خطوة النص الذي تقوم عليه. تقدّم بزر «التالي» حين تكون مستعدًا.",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/intro"
+   ]
+  },
+  {
+   "k": "2473e96b",
+   "en": "Introduction",
+   "ar": "تمهيد",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/kicker.0",
+    "web/src/lessons/prayer/lesson.js#T/kicker.0",
+    "web/src/lessons/wudu/lesson.js#T/kicker.0"
+   ]
+  },
+  {
+   "k": "4244359a",
+   "en": "The days of Hajj",
+   "ar": "أيام الحج",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/kicker.2"
+   ]
+  },
+  {
+   "k": "fe0d7ca1",
+   "en": "Rulings for you",
+   "ar": "أحكام تهمّك",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/kicker.3"
+   ]
+  },
+  {
+   "k": "3d5b23e0",
+   "en": "Loading the companion…",
+   "ar": "يُحمَّل الرفيق…",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/loading",
+    "web/src/lessons/prayer/lesson.js#T/loading",
+    "web/src/lessons/wudu/lesson.js#T/loading"
+   ]
+  },
+  {
+   "k": "0efa3566",
+   "en": "The lesson and its texts",
+   "ar": "خريطة الدرس ونصوصه",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/mapH",
+    "web/src/lessons/prayer/lesson.js#T/mapH",
+    "web/src/lessons/wudu/lesson.js#T/mapH"
+   ]
+  },
+  {
+   "k": "39c472d0",
+   "en": "Meaning, from the HadeethEnc English translation as published",
+   "ar": "معناه من شرح موسوعة الأحاديث",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/meaningHadith",
+    "web/src/lessons/prayer/lesson.js#T/meaningHadith",
+    "web/src/lessons/wudu/lesson.js#T/meaningHadith"
+   ]
+  },
+  {
+   "k": "bc981983",
+   "en": "Next",
+   "ar": "التالي",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/next",
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/fwdPr",
+    "web/src/lessons/prayer/lesson.js#T/next",
+    "web/src/lessons/wudu/lesson.js#T/next"
+   ]
+  },
+  {
+   "k": "edf98451",
+   "en": "There is no English translation of this hadith in our HadeethEnc data.",
+   "ar": "",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/noEn",
+    "web/src/lessons/prayer/lesson.js#T/noEn",
+    "web/src/lessons/wudu/lesson.js#T/noEn"
+   ]
+  },
+  {
+   "k": "fc3baa08",
+   "en": "There is no English text of this part in our HadeethEnc data; the Arabic is shown as stored.",
+   "ar": "",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/noEnPart",
+    "web/src/lessons/prayer/lesson.js#T/noEnPart",
+    "web/src/lessons/wudu/lesson.js#T/noEnPart"
+   ]
+  },
+  {
+   "k": "8a6651a4",
+   "en": "The companion could not be shown on this device.",
+   "ar": "تعذّر عرض الرفيق على هذا الجهاز.",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/noGL",
+    "web/src/lessons/prayer/lesson.js#T/noGL",
+    "web/src/lessons/wudu/lesson.js#T/noGL"
+   ]
+  },
+  {
+   "k": "bcd38520",
+   "en": "No facial features",
+   "ar": "بلا ملامح وجه",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/noface",
+    "web/src/lessons/prayer/lesson.js#T/noface",
+    "web/src/lessons/wudu/lesson.js#T/noface"
+   ]
+  },
+  {
+   "k": "f364bb2a",
+   "en": "Open in HadeethEnc",
+   "ar": "افتحه في الموسوعة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/openHadith",
+    "web/src/lessons/prayer/lesson.js#T/openHadith",
+    "web/src/lessons/wudu/lesson.js#T/openHadith"
+   ]
+  },
+  {
+   "k": "308f8ec9",
+   "en": "Open the page",
+   "ar": "افتح الصفحة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/openPage",
+    "web/src/lessons/prayer/lesson.js#T/openPage",
+    "web/src/lessons/views.js#WORDS/open",
+    "web/src/lessons/wudu/lesson.js#T/openPage"
+   ]
+  },
+  {
+   "k": "1a8907b0",
+   "en": "Open the ayah at its source",
+   "ar": "افتح الآية في موقعها",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/openQuran",
+    "web/src/lessons/prayer/lesson.js#T/openQuran",
+    "web/src/lessons/wudu/lesson.js#T/openQuran"
+   ]
+  },
+  {
+   "k": "4c53a261",
+   "en": "Open al-Muyassar at its source",
+   "ar": "افتح التفسير الميسر في موقعه",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/openTafsir",
+    "web/src/lessons/prayer/lesson.js#T/openTafsir",
+    "web/src/lessons/wudu/lesson.js#T/openTafsir"
+   ]
+  },
+  {
+   "k": "b52b36b7",
+   "en": "Back",
+   "ar": "السابق",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/prev",
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/backPr",
+    "web/src/lessons/prayer/lesson.js#T/prev",
+    "web/src/lessons/wudu/lesson.js#T/prev"
+   ]
+  },
+  {
+   "k": "2c575268",
+   "en": "Quran text, al-Muyassar and Sahih International: quran.ksu.edu.sa",
+   "ar": "نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/quranSrc",
+    "web/src/lessons/prayer/lesson.js#T/quranSrc",
+    "web/src/lessons/wudu/lesson.js#T/quranSrc"
+   ]
+  },
+  {
+   "k": "80ee4428",
+   "en": "The Muslim app does not give rulings on individual cases. You can put your question to the official qualified authority.",
+   "ar": "تطبيق «مسلم» لا يُصدر حكمًا على الحالات الفردية. يمكنك عرض سؤالك على الجهة الرسمية المختصة.",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/referralBody",
+    "web/src/lessons/prayer/lesson.js#T/referralBody",
+    "web/src/lessons/wudu/lesson.js#T/referralBody"
+   ]
+  },
+  {
+   "k": "dde8b86c",
+   "en": "General Presidency of Scholarly Research and Ifta",
+   "ar": "الرئاسة العامة للبحوث العلمية والإفتاء",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/referralButton",
+    "web/src/lessons/prayer/lesson.js#T/referralButton",
+    "web/src/lessons/wudu/lesson.js#T/referralButton"
+   ]
+  },
+  {
+   "k": "32a7e146",
+   "en": "Replay the movement",
+   "ar": "أعد الحركة",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/replay",
+    "web/src/lessons/prayer/lesson.js#T/replay",
+    "web/src/lessons/wudu/lesson.js#T/replay"
+   ]
+  },
+  {
+   "k": "0abe967b",
+   "en": "Its ruling",
+   "ar": "حكمه",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/rulingH",
+    "web/src/lessons/prayer/lesson.js#T/rulingH",
+    "web/src/lessons/wudu/lesson.js#T/rulingH"
+   ]
+  },
+  {
+   "k": "2e8569e3",
+   "en": "We have not yet found an explicit text on its ruling in our sources.",
+   "ar": "لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/rulingNone",
+    "web/src/lessons/prayer/lesson.js#T/rulingNone",
+    "web/src/lessons/wudu/lesson.js#T/rulingNone"
+   ]
+  },
+  {
+   "k": "bde191b2",
+   "en": "What to say",
+   "ar": "ماذا تقول",
+   "ids": [
+    "web/src/lessons/hajj/lesson.js#T/sayH",
+    "web/src/lessons/prayer/lesson.js#T/sayH",
+    "web/src/lessons/wudu/lesson.js#T/sayH"
+   ]
+  },
+  {
    "k": "d01d9003",
    "en": "Photo",
    "ar": "تصوير",
@@ -322,33 +1205,6 @@
    ]
   },
   {
-   "k": "2783da6b",
-   "en": "the 3D companion",
-   "ar": "رسم الرفيق ثلاثي الأبعاد",
-   "ids": [
-    "web/src/lessons/prayer-data.json#licenses.0.use/",
-    "web/src/lessons/wudu-data.json#licenses.0.use/"
-   ]
-  },
-  {
-   "k": "9ccc25ad",
-   "en": "type for ayat and hadith",
-   "ar": "خط الآيات والأحاديث",
-   "ids": [
-    "web/src/lessons/prayer-data.json#licenses.1.use/",
-    "web/src/lessons/wudu-data.json#licenses.1.use/"
-   ]
-  },
-  {
-   "k": "16b79377",
-   "en": "interface type",
-   "ar": "خط الواجهة",
-   "ids": [
-    "web/src/lessons/prayer-data.json#licenses.2.use/",
-    "web/src/lessons/wudu-data.json#licenses.2.use/"
-   ]
-  },
-  {
    "k": "7340fe02",
    "en": "Abdulrahman Alsudaes",
    "ar": "عبدالرحمن السديس",
@@ -395,17 +1251,6 @@
    "ar": "السترة",
    "ids": [
     "web/src/lessons/prayer-data.json#steps.0.how.5.topic/"
-   ]
-  },
-  {
-   "k": "eab691f2",
-   "en": "Before we begin",
-   "ar": "قبل أن نبدأ",
-   "ids": [
-    "web/src/lessons/prayer-data.json#steps.0.title/",
-    "web/src/lessons/prayer/prayers-batch-1.json#words.pos.intro/",
-    "web/src/lessons/prayer/template.js#WORDS.pos.intro/",
-    "web/src/lessons/wudu-data.json#steps.0.title/"
    ]
   },
   {
@@ -1244,16 +2089,6 @@
    ]
   },
   {
-   "k": "b52b36b7",
-   "en": "Back",
-   "ar": "السابق",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#PRAYER_T/backPr",
-    "web/src/lessons/prayer/lesson.js#T/prev",
-    "web/src/lessons/wudu/lesson.js#T/prev"
-   ]
-  },
-  {
    "k": "a107c1f3",
    "en": "Ibn Baz’s words",
    "ar": "من كلام ابن باز",
@@ -1299,16 +2134,6 @@
    "ar": "من كلام ابن عثيمين، لا من حديث",
    "ids": [
     "web/src/lessons/prayer/lesson.js#PRAYER_T/fromIU"
-   ]
-  },
-  {
-   "k": "bc981983",
-   "en": "Next",
-   "ar": "التالي",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#PRAYER_T/fwdPr",
-    "web/src/lessons/prayer/lesson.js#T/next",
-    "web/src/lessons/wudu/lesson.js#T/next"
    ]
   },
   {
@@ -1510,33 +2335,6 @@
    ]
   },
   {
-   "k": "5803b7f4",
-   "en": "More than one view",
-   "ar": "فيها أكثر من قول",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/disputedBadge",
-    "web/src/lessons/wudu/lesson.js#T/disputedBadge"
-   ]
-  },
-  {
-   "k": "9126a10c",
-   "en": "Scholars hold more than one view on this matter",
-   "ar": "هذه المسألة فيها أكثر من قول عند أهل العلم",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/disputedText",
-    "web/src/lessons/wudu/lesson.js#T/disputedText"
-   ]
-  },
-  {
-   "k": "779b1d58",
-   "en": "What to do",
-   "ar": "ماذا تفعل",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/doH",
-    "web/src/lessons/wudu/lesson.js#T/doH"
-   ]
-  },
-  {
    "k": "b870335f",
    "en": "Grade and who graded",
    "ar": "الدرجة ومن حكم",
@@ -1617,53 +2415,6 @@
    ]
   },
   {
-   "k": "cc7c45b8",
-   "en": "Ibn Baz’s words, not a hadith",
-   "ar": "من كلام ابن باز، لا من حديث",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/fromBinbaz",
-    "web/src/lessons/wudu/lesson.js#T/fromBinbaz"
-   ]
-  },
-  {
-   "k": "0f6efd0e",
-   "en": "From the HadeethEnc explanation",
-   "ar": "من شرح الموسوعة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/fromExpl",
-    "web/src/lessons/prayer/lesson.js#T/fromHE",
-    "web/src/lessons/wudu/lesson.js#T/fromExpl",
-    "web/src/lessons/wudu/lesson.js#T/fromHE"
-   ]
-  },
-  {
-   "k": "cfd4130c",
-   "en": "From the hadith’s benefits in HadeethEnc",
-   "ar": "من فوائد الحديث في الموسوعة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/fromHints",
-    "web/src/lessons/wudu/lesson.js#T/fromHints"
-   ]
-  },
-  {
-   "k": "5ab427de",
-   "en": "From the word meanings in HadeethEnc",
-   "ar": "من معاني الكلمات في الموسوعة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/fromWords",
-    "web/src/lessons/wudu/lesson.js#T/fromWords"
-   ]
-  },
-  {
-   "k": "0f14a351",
-   "en": "The full text, as in HadeethEnc",
-   "ar": "النص كاملًا كما في الموسوعة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/full",
-    "web/src/lessons/wudu/lesson.js#T/full"
-   ]
-  },
-  {
    "k": "9a418d59",
    "en": "Where no ruling is written here, we have not yet found a text on it in our sources.",
    "ar": "ما لا حكم مكتوبًا عليه هنا، لم نجد له نصًا في مصادرنا بعد.",
@@ -1690,29 +2441,11 @@
    ]
   },
   {
-   "k": "6e918023",
-   "en": "The evidence",
-   "ar": "الدليل",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/howH",
-    "web/src/lessons/wudu/lesson.js#T/howH"
-   ]
-  },
-  {
    "k": "7b148744",
    "en": "Welcome. This lesson goes with you through the prayer, posture after posture, each with the text it rests on. The example is the two rakahs of Fajr. Move on with “Next” when you are ready.",
    "ar": "أهلًا بك. هذا الدرس يمرّ معك على الصلاة هيئةً بعد هيئة، ومع كل هيئة النص الذي تقوم عليه. المثال ركعتا الفجر. تقدّم بزر «التالي» حين تكون مستعدًا.",
    "ids": [
     "web/src/lessons/prayer/lesson.js#T/intro"
-   ]
-  },
-  {
-   "k": "2473e96b",
-   "en": "Introduction",
-   "ar": "تمهيد",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/kicker.0",
-    "web/src/lessons/wudu/lesson.js#T/kicker.0"
    ]
   },
   {
@@ -1741,69 +2474,6 @@
    "ids": [
     "web/src/lessons/prayer/lesson.js#T/listen",
     "web/src/lessons/wudu/lesson.js#T/listen"
-   ]
-  },
-  {
-   "k": "3d5b23e0",
-   "en": "Loading the companion…",
-   "ar": "يُحمَّل الرفيق…",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/loading",
-    "web/src/lessons/wudu/lesson.js#T/loading"
-   ]
-  },
-  {
-   "k": "0efa3566",
-   "en": "The lesson and its texts",
-   "ar": "خريطة الدرس ونصوصه",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/mapH",
-    "web/src/lessons/wudu/lesson.js#T/mapH"
-   ]
-  },
-  {
-   "k": "39c472d0",
-   "en": "Meaning, from the HadeethEnc English translation as published",
-   "ar": "معناه من شرح موسوعة الأحاديث",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/meaningHadith",
-    "web/src/lessons/wudu/lesson.js#T/meaningHadith"
-   ]
-  },
-  {
-   "k": "edf98451",
-   "en": "There is no English translation of this hadith in our HadeethEnc data.",
-   "ar": "",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/noEn",
-    "web/src/lessons/wudu/lesson.js#T/noEn"
-   ]
-  },
-  {
-   "k": "fc3baa08",
-   "en": "There is no English text of this part in our HadeethEnc data; the Arabic is shown as stored.",
-   "ar": "",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/noEnPart",
-    "web/src/lessons/wudu/lesson.js#T/noEnPart"
-   ]
-  },
-  {
-   "k": "8a6651a4",
-   "en": "The companion could not be shown on this device.",
-   "ar": "تعذّر عرض الرفيق على هذا الجهاز.",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/noGL",
-    "web/src/lessons/wudu/lesson.js#T/noGL"
-   ]
-  },
-  {
-   "k": "bcd38520",
-   "en": "No facial features",
-   "ar": "بلا ملامح وجه",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/noface",
-    "web/src/lessons/wudu/lesson.js#T/noface"
    ]
   },
   {
@@ -1842,43 +2512,6 @@
    ]
   },
   {
-   "k": "f364bb2a",
-   "en": "Open in HadeethEnc",
-   "ar": "افتحه في الموسوعة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/openHadith",
-    "web/src/lessons/wudu/lesson.js#T/openHadith"
-   ]
-  },
-  {
-   "k": "308f8ec9",
-   "en": "Open the page",
-   "ar": "افتح الصفحة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/openPage",
-    "web/src/lessons/views.js#WORDS/open",
-    "web/src/lessons/wudu/lesson.js#T/openPage"
-   ]
-  },
-  {
-   "k": "1a8907b0",
-   "en": "Open the ayah at its source",
-   "ar": "افتح الآية في موقعها",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/openQuran",
-    "web/src/lessons/wudu/lesson.js#T/openQuran"
-   ]
-  },
-  {
-   "k": "4c53a261",
-   "en": "Open al-Muyassar at its source",
-   "ar": "افتح التفسير الميسر في موقعه",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/openTafsir",
-    "web/src/lessons/wudu/lesson.js#T/openTafsir"
-   ]
-  },
-  {
    "k": "407f792a",
    "en": "Pronunciation, as the HadeethEnc English translation writes it",
    "ar": "النطق كما كتبته الترجمة الإنجليزية في الموسوعة",
@@ -1906,15 +2539,6 @@
    ]
   },
   {
-   "k": "2c575268",
-   "en": "Quran text, al-Muyassar and Sahih International: quran.ksu.edu.sa",
-   "ar": "نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/quranSrc",
-    "web/src/lessons/wudu/lesson.js#T/quranSrc"
-   ]
-  },
-  {
    "k": "ef36821d",
    "en": "What to recite",
    "ar": "ماذا تقرأ",
@@ -1924,66 +2548,12 @@
    ]
   },
   {
-   "k": "80ee4428",
-   "en": "The Muslim app does not give rulings on individual cases. You can put your question to the official qualified authority.",
-   "ar": "تطبيق «مسلم» لا يُصدر حكمًا على الحالات الفردية. يمكنك عرض سؤالك على الجهة الرسمية المختصة.",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/referralBody",
-    "web/src/lessons/wudu/lesson.js#T/referralBody"
-   ]
-  },
-  {
-   "k": "dde8b86c",
-   "en": "General Presidency of Scholarly Research and Ifta",
-   "ar": "الرئاسة العامة للبحوث العلمية والإفتاء",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/referralButton",
-    "web/src/lessons/wudu/lesson.js#T/referralButton"
-   ]
-  },
-  {
    "k": "0141d1d6",
    "en": "In this rakah you repeat these steps:",
    "ar": "وفي هذه الركعة تعيد هذه الخطوات:",
    "ids": [
     "web/src/lessons/prayer/lesson.js#T/repeat",
     "web/src/lessons/wudu/lesson.js#T/repeat"
-   ]
-  },
-  {
-   "k": "32a7e146",
-   "en": "Replay the movement",
-   "ar": "أعد الحركة",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/replay",
-    "web/src/lessons/wudu/lesson.js#T/replay"
-   ]
-  },
-  {
-   "k": "0abe967b",
-   "en": "Its ruling",
-   "ar": "حكمه",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/rulingH",
-    "web/src/lessons/wudu/lesson.js#T/rulingH"
-   ]
-  },
-  {
-   "k": "2e8569e3",
-   "en": "We have not yet found an explicit text on its ruling in our sources.",
-   "ar": "لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/rulingNone",
-    "web/src/lessons/wudu/lesson.js#T/rulingNone"
-   ]
-  },
-  {
-   "k": "bde191b2",
-   "en": "What to say",
-   "ar": "ماذا تقول",
-   "ids": [
-    "web/src/lessons/prayer/lesson.js#T/sayH",
-    "web/src/lessons/wudu/lesson.js#T/sayH"
    ]
   },
   {

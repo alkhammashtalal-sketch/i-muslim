@@ -11,8 +11,8 @@
 // are kept here as rectangles in card pixels (relay/w1/0072-review-queue/cards-styles-0072/README.md has the method).
 // The three sizes take the same cartouche at the same scale, the crop taller or shorter around it (the story shows
 // more of the frames above and below it, the square fewer): the text room is the same in the three.
-import type { Shape, Style } from './model'
-import { STORY_SAFE } from './legible'
+import { isStory, type Shape, type Style } from './model'
+import { SAFE } from './legible'
 
 /** The designs drawn from the art, every text inside the work's own frame: the two of r3, and the five of r7
  *  (add-on 0072-add107 §1, ./designs-r7.ts). */
@@ -58,7 +58,7 @@ export const ART: Record<'tadhhib' | 'goldleaf', Art> = {
     src: '/art/cards/cards-illumination-upper.webp',
     origin: [1240, 550],
     scale: 1.2,
-    shapes: { post: { sy: 222, dy: 0 }, story: { sy: 0, dy: 266 }, square: { sy: 372, dy: -180 } },
+    shapes: { post: { sy: 222, dy: 0 }, story: { sy: 0, dy: 266 }, snap: { sy: 0, dy: 266 }, square: { sy: 372, dy: -180 } },
     body: { x0: 206, x1: 866, top: 575, bottom: 871 },
     crown: { cx: 540, y0: 529, y1: 565, w: 120 },
     foot: { cx: 550, y0: 881, y1: 917, w: 116 },
@@ -71,7 +71,7 @@ export const ART: Record<'tadhhib' | 'goldleaf', Art> = {
     src: '/art/cards/cards-illumination-lower.webp',
     origin: [1530, 4388],
     scale: 1.68,
-    shapes: { post: { sy: 154.857, dy: 0 }, story: { sy: 0, dy: 260 }, square: { sy: 249.571, dy: -159 } },
+    shapes: { post: { sy: 154.857, dy: 0 }, story: { sy: 0, dy: 260 }, snap: { sy: 0, dy: 260 }, square: { sy: 249.571, dy: -159 } },
     // the body's foot above the leaf's lower dark speck (848–856): at the least sizes (add-on 0072-add162 §1) a block
     // that fills the frame has no room to move off it, and a source line on it measured 3.4:1
     body: { x0: 96, x1: 741, top: 488, bottom: 842 },
@@ -122,7 +122,8 @@ export const R7: Partial<Record<IllStyle, (shape: Shape, W: number, H: number) =
 
 export function illShape(style: IllStyle, shape: Shape, W: number, H: number): IllShape {
   const r7 = R7[style]
-  if (r7) return shape === 'story' ? storySafe(r7(shape, W, H), H) : r7(shape, W, H)
+  // «سناب» is drawn as the story (the same art at 9:16), its text kept out of Snap's own bands
+  if (r7) return isStory(shape) ? storySafe(r7('story', W, H), H, shape) : r7(shape, W, H)
   const a = ART[style as 'tadhhib' | 'goldleaf']
   const { sy, dy } = a.shapes[shape]
   const r = (x: Rect): Rect => ({ x0: x.x0, x1: x.x1, top: x.top + dy, bottom: x.bottom + dy })
@@ -152,9 +153,10 @@ export const katibehFor = (t: string) => /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/.test(t) &&
 /** The story's text kept out of the apps' bands (add-on 0072-add162 §1, ./legible.ts STORY_SAFE): the art as it is, its
  *  text frame cut to the band between them, and a slot (the number, the app's name) that lies in a band moved inside
  *  the frame, at its top or its foot, the frame shorter by it. The two designs of r3 lie inside the band already. */
-export function storySafe(x: IllShape, H: number): IllShape {
-  const top = STORY_SAFE.top + 6
-  const bottom = H - STORY_SAFE.bottom - 6
+export function storySafe(x: IllShape, H: number, shape: Shape = 'story'): IllShape {
+  const band = SAFE[shape]
+  const top = band.top + 6
+  const bottom = H - band.bottom - 6
   const body = { ...x.body, top: Math.max(x.body.top, top), bottom: Math.min(x.body.bottom, bottom) }
   const out = (sl: Slot) => sl.y0 < top || sl.y1 > bottom
   const SLOT = 40
@@ -172,4 +174,96 @@ export function storySafe(x: IllShape, H: number): IllShape {
     body.bottom -= SLOT + GAP
   }
   return { ...x, body, crown, foot, specks: x.specks.filter((k) => k.y0 >= body.top && k.y1 <= body.bottom) }
+}
+
+// MARK: - The larger text frame (add-on 0072-add163 §٤ الوضوح 1)
+// The seven drawn from the art had small frames (تذهيب 660 × 296, تشجير 440 × 349): at the comfortable sizes 48 of 54
+// sets were drawn in «المخطوطة» instead, so the person's choice did not show. Each is redrawn with a larger frame
+// keeping its art: the cover and the closing card stay the art's own composition (its cartouche, its shamsa, its arch,
+// the picture whole at its one scale, nothing cropped or stretched), and each card of the text lays a calm panel over
+// the art's middle, in the art's own colours and with its rules and stars, the art showing round it on every side.
+// «كوفي»'s page was the large frame already (it held every set): kept. Drawing in «المخطوطة» is the last resort only.
+
+/** A panel's look: its ground, the ink of its texts and of its short lines, its outer and inner rules, its corner stars. */
+export type Panel = { fill: string; ink: string; srcInk: string; outer: string; inner: string }
+export const PANELS: Partial<Record<IllStyle, Panel>> = {
+  // the gold leaf's light, the work's lapis ink (r3), a lapis rule and a gold one
+  tadhhib: { fill: '#f6e9c8', ink: ILL_INK, srcInk: ILL_INK, outer: '#1b2c66', inner: '#c9a24a' },
+  goldleaf: { fill: '#f3e2b8', ink: ILL_INK, srcInk: ILL_INK, outer: '#0f1a44', inner: '#b88a2e' },
+  // the shamsa's darkened gold, its white ink (r8), the page's black and gold border
+  tashjir: { fill: '#3e2c12', ink: '#ffffff', srcInk: '#ffffff', outer: '#030302', inner: '#b29757' },
+  // the star's burgundy, its pale gold and ivory, the strapwork's dark and gold
+  mamluk: { fill: '#5b2926', ink: '#f6e497', srcInk: '#ebdfc7', outer: '#451a1c', inner: '#ccb062' },
+  // the stucco's light, its dark green ink, the dado's brown and orange
+  zellige: { fill: '#f2f3cd', ink: '#052d11', srcInk: '#052d11', outer: '#523b31', inner: '#d98d12' },
+  // the cobalt field, its white ink and turquoise lines, the tile's black and turquoise rules
+  iznik: { fill: '#0b285c', ink: '#fdfdfb', srcInk: '#88c1c1', outer: '#0e1819', inner: '#44a0ae' },
+}
+
+/** The panel's rectangle at a size: 84–90 px from the sides, the art over and under it (a story's inside its app's
+ *  bands). */
+export function panelRect(shape: Shape, H: number): Rect {
+  const band = SAFE[shape]
+  if (isStory(shape)) return { x0: 90, x1: 990, top: band.top + 8, bottom: H - band.bottom - 8 }
+  return shape === 'square' ? { x0: 84, x1: 996, top: 76, bottom: 1004 } : { x0: 90, x1: 990, top: 150, bottom: 1290 }
+}
+
+/** A design's text cards with their panel: the text inside it, the card's number at its top, the app's name at its foot;
+ *  the art's own frame (illShape) for the cover and the closing card. A design with no panel (كوفي) as it was. */
+export function panelShape(style: IllStyle, shape: Shape, W: number, H: number): IllShape & { panel?: Panel; panelRect?: Rect } {
+  const art = illShape(style, shape, W, H)
+  const p = PANELS[style]
+  if (!p) return art
+  const r = panelRect(shape, H)
+  const cx = (r.x0 + r.x1) / 2
+  return {
+    ...art,
+    body: { x0: r.x0 + 44, x1: r.x1 - 44, top: r.top + 84, bottom: r.bottom - 84 },
+    crown: { cx, y0: r.top + 24, y1: r.top + 70, w: 480 },
+    foot: { cx, y0: r.bottom - 70, y1: r.bottom - 24, w: 480 },
+    center: true,
+    specks: [],
+    ink: p.ink,
+    srcInk: p.srcInk,
+    shadow: null,
+    panel: p,
+    panelRect: r,
+  }
+}
+
+/** The panel over the art: its ground, a broad outer rule, a fine inner one and a hair, a small eight-pointed star at
+ *  each corner (drawn by code in the art's colours). */
+export function drawPanel(ctx: CanvasRenderingContext2D, p: Panel, r: Rect) {
+  const w = r.x1 - r.x0
+  const h = r.bottom - r.top
+  ctx.save()
+  ctx.fillStyle = p.outer
+  ctx.fillRect(r.x0 - 10, r.top - 10, w + 20, h + 20)
+  ctx.fillStyle = p.fill
+  ctx.fillRect(r.x0, r.top, w, h)
+  ctx.strokeStyle = p.inner
+  ctx.lineWidth = 3
+  ctx.strokeRect(r.x0 + 12, r.top + 12, w - 24, h - 24)
+  ctx.lineWidth = 1
+  ctx.strokeRect(r.x0 + 19, r.top + 19, w - 38, h - 38)
+  for (const [x, y] of [
+    [r.x0, r.top],
+    [r.x1, r.top],
+    [r.x0, r.bottom],
+    [r.x1, r.bottom],
+  ]) {
+    ctx.beginPath()
+    for (let k = 0; k < 16; k++) {
+      const a = -Math.PI / 2 + (k * Math.PI) / 8
+      const rr = k % 2 ? 9.2 : 16
+      ctx[k ? 'lineTo' : 'moveTo'](x + rr * Math.cos(a), y + rr * Math.sin(a))
+    }
+    ctx.closePath()
+    ctx.fillStyle = p.inner
+    ctx.fill()
+    ctx.strokeStyle = p.outer
+    ctx.lineWidth = 2
+    ctx.stroke()
+  }
+  ctx.restore()
 }
