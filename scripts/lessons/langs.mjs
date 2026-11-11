@@ -29,7 +29,8 @@ import readline from 'node:readline'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const PROCESSED = path.join(ROOT, 'data/processed')
 const OUT = path.join(ROOT, 'web/src/lessons/langs')
-export const LESSON_IDS = ['wudu', 'prayer']
+// «الحج والعمرة خطوة خطوة» (add-on 0072-add160 §ب5): web/src/lessons/hajj-data.json, its hadiths and ayat by the same file
+export const LESSON_IDS = ['wudu', 'prayer', 'hajj']
 // «علّمني الصلاة», batch 2 (add-on 0072-add160 §ب6): the other prayers' own steps and HadeethEnc rows, bundled with the
 // prayer lesson; their hadiths are shown in the reader's language by the same file
 export const BATCH2 = 'web/src/lessons/prayer/prayers-batch-2.json'
@@ -134,7 +135,7 @@ export function langFile(L, items, mrows, hrows, english) {
   }
   for (const p of items.parts) count.parts[p.en ? 'en' : 'ar']++
   return {
-    _generated: { by: 'scripts/lessons/langs.mjs', from: 'data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json, web/src/lessons/prayer/prayers-batch-2.json', addon: '0072-add160 §أ6' },
+    _generated: { by: 'scripts/lessons/langs.mjs', from: 'data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer,hajj}-data.json, web/src/lessons/prayer/prayers-batch-2.json', addon: '0072-add160 §أ6' },
     lang: L.code,
     ayat,
     hadith,

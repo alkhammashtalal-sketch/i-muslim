@@ -367,6 +367,9 @@
   "meaningsLater": "ቀሪው እንደገና መስመር ላይ ሲሆኑ ይቀመጣል",
   "meaningsProgress": "የማስቀመጥ ሂደት"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "ሐጅ እና ዑምራ አስተምረኝ"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "ሶላት አስተምረኝ"
  },

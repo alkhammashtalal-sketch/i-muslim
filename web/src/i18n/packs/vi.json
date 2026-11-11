@@ -473,6 +473,9 @@
   "meaningsLater": "Phần còn lại sẽ được lưu khi bạn trực tuyến trở lại",
   "meaningsProgress": "Tiến độ lưu"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Dạy tôi Hajj và Umrah"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Dạy tôi lễ nguyện Salah"
  },

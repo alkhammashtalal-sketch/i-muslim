@@ -366,6 +366,9 @@
   "meaningsLater": "بقیه هنگامی که دوباره به اینترنت وصل شوید ذخیره می‌شود",
   "meaningsProgress": "پیشرفت ذخیره"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "حج و عمره را به من بیاموز"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "نماز را به من بیاموز"
  },

@@ -414,6 +414,9 @@
   "meaningsLater": "Zilizobaki zitahifadhiwa utakaporudi mtandaoni",
   "meaningsProgress": "Maendeleo ya kuhifadhi"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Nifundishe Hija na Umra"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Nifundishe Swala"
  },

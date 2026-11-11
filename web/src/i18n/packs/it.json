@@ -499,6 +499,9 @@
   "meaningsLater": "Il resto viene salvato quando sei di nuovo online",
   "meaningsProgress": "Avanzamento del salvataggio"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Insegnami l’Hajj e la ‘Umra"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Insegnami la preghiera"
  },

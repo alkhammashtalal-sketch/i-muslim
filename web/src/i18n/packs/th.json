@@ -370,6 +370,9 @@
   "meaningsLater": "ส่วนที่เหลือจะบันทึกเมื่อคุณออนไลน์อีกครั้ง",
   "meaningsProgress": "ความคืบหน้าการบันทึก"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "สอนฉัน​ฮัจญ์​และ​อุมเราะฮ์"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "สอนฉัน​ละหมาด"
  },

@@ -423,6 +423,9 @@
   "meaningsLater": "Za a adana sauran idan ka sake samun intanet",
   "meaningsProgress": "Ci gaban adanawa"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Koya mini Hajji da Umrah"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Koya mini sallah"
  },

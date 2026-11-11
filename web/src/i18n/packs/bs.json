@@ -396,6 +396,9 @@
   "meaningsLater": "Ostatak se sprema kada ponovo budete na mreži",
   "meaningsProgress": "Napredak spremanja"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Nauči me hadžu i umri"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Nauči me namazu"
  },

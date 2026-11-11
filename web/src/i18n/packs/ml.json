@@ -375,6 +375,9 @@
   "meaningsLater": "വീണ്ടും ഓൺലൈനാകുമ്പോൾ ബാക്കി സംരക്ഷിക്കും",
   "meaningsProgress": "സംരക്ഷണ പുരോഗതി"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "എനിക്ക് ഹജ്ജും ഉംറയും പഠിപ്പിക്കൂ"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "എനിക്ക് നമസ്കാരം പഠിപ്പിക്കൂ"
  },
