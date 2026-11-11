@@ -136,21 +136,22 @@ describe('what stays in Latin letters, by name', () => {
     for (const kept of ['KFGQPC Nastaleeq 15 lines layout', 'Uthmani Tajweed', 'Word root', 'GNU General Public License', 'Content Sync', 'Flickr', 'Deep Star Maps 2020', 'CGI Moon Kit', 'ChatGPT', '6 Astra', 'iPhone XS', 'Amiri Quran', 'Englsh', '设置 → App → 日历'])
       expect(latinLeft(`نص ${kept} نص`), kept).toBeNull()
     expect(latinLeft('«${AR(n)}» ركعات')).toBeNull()
-    expect(latinLeft('Muslim আইকন')).toEqual(['Muslim'])
+    expect(latinLeft('Muslim আইকন')).toBeNull()
     expect(latinLeft('Settings → Accessibility')).toEqual(['Settings', 'Accessibility'])
   })
 })
 
 describe('the fixed spots', () => {
-  it('Bengali and Hindi: the app’s name and the voice tip in their own letters', () => {
+  it('Bengali and Hindi: the voice tip in their own letters; the app’s name stays «Muslim» (CLAUDE.md §8: «مسلم», and "Muslim" in other languages — never a third spelling)', () => {
     for (const l of ['bn', 'hi'] as Lang[]) {
       const m = MAWAQIF[l]
       const a = ANDROID[l]
-      for (const [k, v] of Object.entries({ iconBody: a.iconBody, icon0: a.iconSteps[0], voice1: m.voiceSteps[1], car3: m.carSteps[3], nfc3: m.nfcSteps[3], iosOnly: m.iosOnly, iosTip: VOICE_MODE[l].iosTip, ...Object.fromEntries(m.phrases.map((p, i) => [`phrase${i}`, p])) }))
-        expect(latinLeft(v), `${l} ${k}: ${v}`).toBeNull()
+      expect(latinLeft(VOICE_MODE[l].iosTip), `${l} iosTip`).toBeNull()
+      for (const [k, v] of Object.entries({ iconBody: a.iconBody, icon0: a.iconSteps[0], voice1: m.voiceSteps[1], car3: m.carSteps[3], nfc3: m.nfcSteps[3], iosOnly: m.iosOnly, ...Object.fromEntries(m.phrases.map((p, i) => [`phrase${i}`, p])) })) {
+        expect(v, `${l} ${k}`).toContain('Muslim')
+        expect(v, `${l} ${k}`).not.toMatch(/মুসলিম|मुस्लिम/)
+      }
     }
-    expect(MAWAQIF.bn.iosOnly).toContain('«মুসলিম»')
-    expect(MAWAQIF.hi.iosOnly).toContain('«मुस्लिम»')
   })
 
   it('the Arabic lessons: the transliteration’s source line in Arabic, right to left', () => {

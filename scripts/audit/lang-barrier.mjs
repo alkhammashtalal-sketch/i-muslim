@@ -177,7 +177,7 @@ const LATIN_OK = [
   /\{[A-Za-z]+\}|\$\{[A-Za-z]+\}|%\d*\$?[@sdf]|%@/g,
   /Sahih International|HadeethEnc|QuranEnc|Quran Foundation|Quran\.com|mp3quran|GeoNames|OpenStreetMap|Open-Meteo|Nominatim/gi,
   /IBM Plex Sans Arabic|Amiri|KFGQPC|Uthmanic|HAFS|SIL Open Font License|\bOFL\b|\bMIT\b|CC BY(?:-SA)?(?: \d\.\d)?|GODL-India/g,
-  /Quranic Universal Library|Quranic Arabic Corpus|QuranWBW|Hey Siri|Tarteel|Wikimedia Commons|Internet Archive|Dynamic Island|Live Activit(?:y|ies)|\bi ?Muslim\b/g,
+  /Quranic Universal Library|Quranic Arabic Corpus|QuranWBW|Hey Siri|Tarteel|Wikimedia Commons|Internet Archive|Dynamic Island|Live Activit(?:y|ies)|\bi ?Muslim\b|\bMuslim\b/g,
   /\b(?:iOS|iPadOS|Android|iPhone|iPad|Apple|Google|Siri|Safari|Chrome|Maps|Shortcuts|CarPlay|Bluetooth|NFC|Instagram|WhatsApp|Telegram|Hey|Play|App Store|VoiceOver|TalkBack|Wi-?Fi|GPS|PDF|QR|PNG|JPEG|MP3|AI|MB|KB|GB|DeepSeek|Workers AI|Cloudflare|Whisper|GitHub|Capacitor|React|adhan|magvar|QUL|IslamHouse|Unicode|UTF-8)\b/g,
   /(^|[^A-Za-z])i(?=[^A-Za-z]|$)/g,
 ]
