@@ -365,6 +365,9 @@
   "meaningsLater": "残りは再びオンラインになったときに保存されます",
   "meaningsProgress": "保存の進み具合"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "ハッジとウムラを教えて"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "礼拝を教えて"
  },

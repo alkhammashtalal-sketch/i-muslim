@@ -1,7 +1,7 @@
 {
  "_generated": {
   "by": "scripts/lessons/langs.mjs",
-  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json, web/src/lessons/prayer/prayers-batch-2.json",
+  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer,hajj}-data.json, web/src/lessons/prayer/prayers-batch-2.json",
   "addon": "0072-add160 §أ6"
  },
  "lang": "fa",
@@ -76,6 +76,46 @@
     "text": "a82fb16ea9eb2f91"
    }
   },
+  "quran:2:196": {
+   "shown": "fa",
+   "src": "quranenc",
+   "key": "persian_ih",
+   "version": "1.1.3",
+   "translator": "Rowwad Translation Center",
+   "sha": {
+    "text": "33d1445eb840b7eb"
+   }
+  },
+  "quran:2:197": {
+   "shown": "fa",
+   "src": "quranenc",
+   "key": "persian_ih",
+   "version": "1.1.3",
+   "translator": "Rowwad Translation Center",
+   "sha": {
+    "text": "de65ee9dd3cf6893"
+   }
+  },
+  "quran:2:203": {
+   "shown": "fa",
+   "src": "quranenc",
+   "key": "persian_ih",
+   "version": "1.1.3",
+   "translator": "Rowwad Translation Center",
+   "sha": {
+    "text": "711aef24cfebd541"
+   }
+  },
+  "quran:3:97": {
+   "shown": "fa",
+   "src": "quranenc",
+   "key": "persian_ih",
+   "version": "1.1.3",
+   "translator": "Rowwad Translation Center",
+   "sha": {
+    "text": "04feca8744cad1af"
+   }
+  },
   "quran:5:6": {
    "shown": "fa",
    "src": "quranenc",
@@ -84,6 +124,16 @@
    "translator": "Rowwad Translation Center",
    "sha": {
     "text": "50533754f104223e"
+   }
+  },
+  "quran:5:95": {
+   "shown": "fa",
+   "src": "quranenc",
+   "key": "persian_ih",
+   "version": "1.1.3",
+   "translator": "Rowwad Translation Center",
+   "sha": {
+    "text": "a2d257610362c055"
    }
   },
   "quran:112:1": {
@@ -128,6 +178,22 @@
   }
  },
  "hadith": {
+  "2753": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "cd2a9d5473813f67"
+   }
+  },
+  "2758": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "e2aa1d35c2d3aa53"
+   }
+  },
   "3018": {
    "shown": "fa",
    "src": "hadeethenc",
@@ -136,12 +202,52 @@
     "text": "4f0eb217a5f1c3f9"
    }
   },
+  "3020": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "8eafcf08ee7a90ed"
+   }
+  },
+  "3024": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "5f8805e900e90bd1"
+   }
+  },
+  "3026": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "1c13b9eca8176ed1"
+   }
+  },
   "3033": {
    "shown": "fa",
    "src": "hadeethenc",
    "version": "v1.30.0",
    "sha": {
     "text": "0e29a216dde58d13"
+   }
+  },
+  "3034": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "23df479f139c8bfa"
+   }
+  },
+  "3052": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "fafbbce80f35dae1"
    }
   },
   "3059": {
@@ -158,6 +264,14 @@
    "version": "v1.30.0",
    "sha": {
     "text": "14fd873a8ed0967f"
+   }
+  },
+  "3065": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "bbfa5c4a85af08a7"
    }
   },
   "3086": {
@@ -235,6 +349,14 @@
     "text": "a71be1c63d8516c4"
    }
   },
+  "3108": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "0c1893d50c9ebb03"
+   }
+  },
   "3177": {
    "shown": "fa",
    "src": "hadeethenc",
@@ -243,12 +365,28 @@
     "text": "2da4d7aabb62dd33"
    }
   },
+  "3180": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "12bb0548b1f913e8"
+   }
+  },
   "3185": {
    "shown": "fa",
    "src": "hadeethenc",
    "version": "v1.30.0",
    "sha": {
     "text": "116750202ca08d7b"
+   }
+  },
+  "3229": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "bee8a840789a6edd"
    }
   },
   "3230": {
@@ -268,6 +406,14 @@
    "version": "v1.30.0",
    "sha": {
     "text": "6d7e23d4ad69f149"
+   }
+  },
+  "3309": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "39c42b96e3b7dc97"
    }
   },
   "3313": {
@@ -342,12 +488,84 @@
     "text": "547809a5727dac02"
    }
   },
+  "4448": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "984034f8ebae3d74"
+   }
+  },
+  "4521": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "909f079fd3d27517"
+   }
+  },
+  "4528": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "ff2ef3eeda86f7f5"
+   }
+  },
+  "4532": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "71daec5e27963bd2"
+   }
+  },
+  "4535": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "0276bd2ecbda664d"
+   }
+  },
+  "4536": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "0bdd78c52510dbe5"
+   }
+  },
+  "4537": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "984949f87ab40211"
+   }
+  },
   "4538": {
    "shown": "fa",
    "src": "hadeethenc",
    "version": "v1.30.0",
    "sha": {
     "text": "3cdf736cebdd78c5"
+   }
+  },
+  "4543": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "28fe64e1a4086882"
+   }
+  },
+  "4544": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "7e4fc99894396030"
    }
   },
   "4560": {
@@ -388,6 +606,14 @@
    "version": "v1.30.0",
    "sha": {
     "text": "a2a75a3fd1223564"
+   }
+  },
+  "5208": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "cedca3f19b0c6fa7"
    }
   },
   "5214": {
@@ -518,6 +744,14 @@
     "text": "baf6569a733c5617"
    }
   },
+  "5772": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "46523d88f943a470"
+   }
+  },
   "5844": {
    "shown": "fa",
    "src": "hadeethenc",
@@ -542,12 +776,28 @@
     "text": "88b3ad8ddc64af4e"
    }
   },
+  "7185": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "0353b47a57cfbaf0"
+   }
+  },
   "7200": {
    "shown": "fa",
    "src": "hadeethenc",
    "version": "v1.30.0",
    "sha": {
     "text": "a1f99c4c08ea304d"
+   }
+  },
+  "8288": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "276def7cf2c57a67"
    }
   },
   "8375": {
@@ -622,6 +872,14 @@
     "text": "f91a10794ceac575"
    }
   },
+  "10010": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "cfa0daeeaaba0190"
+   }
+  },
   "10036": {
    "shown": "fa",
    "src": "hadeethenc",
@@ -630,12 +888,28 @@
     "text": "9d020b7cb1de9d8e"
    }
   },
+  "10622": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "0fb9bdee2aec5fcc"
+   }
+  },
   "10623": {
    "shown": "fa",
    "src": "hadeethenc",
    "version": "v1.30.0",
    "sha": {
     "text": "18954268530a2db1"
+   }
+  },
+  "10844": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "958964000d17e9fd"
    }
   },
   "10883": {
@@ -894,6 +1168,22 @@
     "text": "cf57fdafac96a7a0"
    }
   },
+  "64665": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "a13f2d12c88f5ac9"
+   }
+  },
+  "65000": {
+   "shown": "fa",
+   "src": "hadeethenc",
+   "version": "v1.30.0",
+   "sha": {
+    "text": "b7241ad9650ea52d"
+   }
+  },
   "65081": {
    "shown": "fa",
    "src": "hadeethenc",
@@ -989,10 +1279,19 @@
   "65490": {
    "shown": "ar"
   },
+  "65510": {
+   "shown": "ar"
+  },
   "65512": {
    "shown": "ar"
   },
   "65513": {
+   "shown": "ar"
+  },
+  "65518": {
+   "shown": "ar"
+  },
+  "65519": {
    "shown": "ar"
   },
   "65532": {
@@ -1008,6 +1307,9 @@
    "shown": "ar"
   },
   "65538": {
+   "shown": "ar"
+  },
+  "65539": {
    "shown": "ar"
   },
   "65541": {
@@ -1026,6 +1328,114 @@
    "shown": "ar"
   },
   "65561": {
+   "shown": "ar"
+  },
+  "65626": {
+   "shown": "ar"
+  },
+  "65628": {
+   "shown": "ar"
+  },
+  "65629": {
+   "shown": "ar"
+  },
+  "65630": {
+   "shown": "ar"
+  },
+  "65631": {
+   "shown": "ar"
+  },
+  "65632": {
+   "shown": "ar"
+  },
+  "65634": {
+   "shown": "ar"
+  },
+  "65635": {
+   "shown": "ar"
+  },
+  "65638": {
+   "shown": "ar"
+  },
+  "65639": {
+   "shown": "ar"
+  },
+  "65640": {
+   "shown": "ar"
+  },
+  "65644": {
+   "shown": "ar"
+  },
+  "65645": {
+   "shown": "ar"
+  },
+  "65646": {
+   "shown": "ar"
+  },
+  "65647": {
+   "shown": "ar"
+  },
+  "65648": {
+   "shown": "ar"
+  },
+  "65649": {
+   "shown": "ar"
+  },
+  "65650": {
+   "shown": "ar"
+  },
+  "65652": {
+   "shown": "ar"
+  },
+  "65653": {
+   "shown": "ar"
+  },
+  "65654": {
+   "shown": "ar"
+  },
+  "65657": {
+   "shown": "ar"
+  },
+  "65658": {
+   "shown": "ar"
+  },
+  "65659": {
+   "shown": "ar"
+  },
+  "65660": {
+   "shown": "ar"
+  },
+  "65661": {
+   "shown": "ar"
+  },
+  "65662": {
+   "shown": "ar"
+  },
+  "65663": {
+   "shown": "ar"
+  },
+  "65664": {
+   "shown": "ar"
+  },
+  "65668": {
+   "shown": "ar"
+  },
+  "65671": {
+   "shown": "ar"
+  },
+  "65672": {
+   "shown": "ar"
+  },
+  "65673": {
+   "shown": "ar"
+  },
+  "65674": {
+   "shown": "ar"
+  },
+  "65675": {
+   "shown": "ar"
+  },
+  "65676": {
    "shown": "ar"
   },
   "65715": {
@@ -1064,23 +1474,29 @@
   "65771": {
    "shown": "ar"
   },
+  "65794": {
+   "shown": "ar"
+  },
   "65873": {
+   "shown": "ar"
+  },
+  "65944": {
    "shown": "ar"
   }
  },
  "count": {
   "ayat": {
-   "human": 12,
+   "human": 17,
    "en": 0
   },
   "hadith": {
-   "human": 102,
+   "human": 132,
    "en": 1,
-   "ar": 40
+   "ar": 82
   },
   "parts": {
    "en": 14,
-   "ar": 38
+   "ar": 131
   }
  }
 }

@@ -510,6 +510,8 @@ export function createCompanion(canvas, opts = {}) {
   rug.position.set(0, -0.004, 0.4)
   rug.receiveShadow = true
   scene.add(rug)
+  // the Hajj lesson (add-on 0072-add160 §ب5) stands its figure on the floor alone: no prayer rug under a pilgrim
+  if (opts.rug === false) rug.visible = false
 
   const fig = new THREE.Group()
   scene.add(fig)
@@ -547,7 +549,8 @@ export function createCompanion(canvas, opts = {}) {
     fingers: HAND.fingers.map((fg) => fg.r.map((r, k) => limb(r, fg.r[k + 1] ?? r * 0.9, skinM, 12))),
     thumb: HAND.thumb.r.map((r, k) => limb(r, HAND.thumb.r[k + 1] ?? r * 0.9, skinM, 12)),
   })
-  const arms = [RIGHT, -RIGHT].map((side) => ({ side, upper: limb(0.058, 0.05, robeM), fore: limb(0.05, 0.058, robeM), hand: makeHand() }))
+  // in ihram (the Hajj lesson, opts.ihram): the forearms bare below the upper sheet that covers the shoulders
+  const arms = [RIGHT, -RIGHT].map((side) => ({ side, upper: limb(0.058, 0.05, robeM), fore: limb(0.05, 0.058, opts.ihram ? skinM : robeM), hand: makeHand() }))
   // feet: a heel-to-ball body, five toes, and the ankle under the robe
   const makeFoot = () => ({ body: new Tube(skinM, 16, 20), ankle: limb(0.034, 0.032, skinM, 16), toes: TOES.map(([, , , r]) => limb(r, r * 0.86, skinM, 12)) })
   const feet = { R: makeFoot(), L: makeFoot() }
@@ -573,6 +576,8 @@ export function createCompanion(canvas, opts = {}) {
   cap.scale.set(0.93, 1.04, 1)
   cap.position.y = 0.004
   cap.rotation.x = -0.12
+  // in ihram the head is uncovered (the Hajj lesson: 4544's «ولا العمائم، ولا البرانس»)
+  cap.visible = !opts.ihram
   // the ears (add-on 0072-add156 §3, the same shape as the wudu companion's): a plain smooth shape on each side of the
   // head; no feature of the face is drawn
   for (const s of [RIGHT, -RIGHT]) {

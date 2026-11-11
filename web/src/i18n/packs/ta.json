@@ -375,6 +375,9 @@
   "meaningsLater": "மீண்டும் இணைப்பில் வரும்போது மீதி சேமிக்கப்படும்",
   "meaningsProgress": "சேமிப்பு முன்னேற்றம்"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "எனக்கு ஹஜ்ஜும் உம்ராவும் கற்றுக்கொடு"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "எனக்குத் தொழுகை கற்றுக்கொடு"
  },

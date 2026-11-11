@@ -368,6 +368,9 @@
   "meaningsLater": "ئەوەی ماوە کاتێک دووبارە هێڵتان هەبوو پاشەکەوت دەکرێت",
   "meaningsProgress": "پێشکەوتنی پاشەکەوتکردن"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "حەج و عومرەم فێر بکە"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "نوێژم فێر بکە"
  },

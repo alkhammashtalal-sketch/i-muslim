@@ -170,7 +170,8 @@ function speakerFlags(d: Lesson, textOf: (node: Pos) => string, fullOf: (id: str
 
 describe('the «علّمني» lessons’ data (add-on 0072)', () => {
   it('the lessons are found (none yet is also a state: the shell is merged first)', () => {
-    for (const l of lessons) expect(['prayer', 'wudu']).toContain(l.id)
+    // and the Hajj lesson (add-on 0072-add160 §ب5, worker/test/hajj-0072.test.ts), with no review page of its own here
+    for (const l of lessons) expect(['prayer', 'wudu', 'hajj']).toContain(l.id)
   })
 
   for (const { id, data } of lessons) {

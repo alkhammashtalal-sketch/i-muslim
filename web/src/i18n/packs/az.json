@@ -389,6 +389,9 @@
   "meaningsLater": "Qalan hissə yenidən internetə qoşulduqda saxlanılacaq",
   "meaningsProgress": "Saxlama gedişatı"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Mənə həcci və ümrəni öyrət"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Mənə namazı öyrət"
  },

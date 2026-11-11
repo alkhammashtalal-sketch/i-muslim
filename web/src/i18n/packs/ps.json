@@ -367,6 +367,9 @@
   "meaningsLater": "پاتې برخه به هغه وخت خوندي شي چې بیا انټرنېټ ته وصل شئ",
   "meaningsProgress": "د خوندي کولو پرمختګ"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "حج او عمره راته وښیه"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "لمونځ راته وښیه"
  },

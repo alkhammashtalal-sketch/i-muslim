@@ -411,6 +411,9 @@
   "meaningsLater": "Inta kale waxaa la kaydin doonaa marka aad mar kale internet hesho",
   "meaningsProgress": "Horumarka kaydinta"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "I bar Xajka iyo Cumrada"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "I bar salaadda"
  },

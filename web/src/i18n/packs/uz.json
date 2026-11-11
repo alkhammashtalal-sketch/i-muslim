@@ -373,6 +373,9 @@
   "meaningsLater": "Қолгани интернетга қайта уланганингизда сақланади",
   "meaningsProgress": "Сақлаш жараёни"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Менга ҳаж ва умрани ўргат"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Менга намозни ўргат"
  },

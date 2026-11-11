@@ -374,6 +374,9 @@
   "meaningsLater": "Остальное сохранится, когда вы снова будете в сети",
   "meaningsProgress": "Ход сохранения"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Научи меня хаджу и умре"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Научи меня молитве"
  },

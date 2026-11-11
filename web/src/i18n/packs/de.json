@@ -478,6 +478,9 @@
   "meaningsLater": "Der Rest wird gespeichert, wenn Sie wieder online sind",
   "meaningsProgress": "Fortschritt der Speicherung"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Lehre mich Hajj und Umra"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Lehre mich das Gebet"
  },

@@ -514,6 +514,9 @@
   "meaningsLater": "O restante é salvo quando você estiver conectado novamente",
   "meaningsProgress": "Progresso do salvamento"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Ensine-me o Hajj e a Umra"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Ensine-me a oração"
  },

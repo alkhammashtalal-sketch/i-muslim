@@ -460,6 +460,9 @@
   "meaningsLater": "Mase-save ang natitira kapag online ka na ulit",
   "meaningsProgress": "Usad ng pag-save"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Turuan mo ako ng Ḥajj at ‘Umrah"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "Turuan mo ako ng ṣalāh"
  },

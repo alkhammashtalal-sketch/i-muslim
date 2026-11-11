@@ -1,0 +1,209 @@
+/* The Hajj lesson (add-on 0072-add160 §ب5): the wudu lesson's stylesheet (web/src/lessons/wudu/lesson.css, made by
+   scripts/lessons/build.mjs from its reviewed page) scoped to #lsn-hajj instead, so the two pages look alike, and the
+   step's boxes of more than one view one under another. */
+/* The app's own class names (.card, .btn, .dots, .ayah, .badge…) are not the page's: inside the lesson every element
+   starts from the browser's defaults, as on its review page (an id outweighs the app's classes; SVG keeps its
+   presentation attributes). The page's rules below, all under #lsn-hajj, then apply as they did there. */
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- WebView 74 reads neither :where() nor revert:
+   there the lesson keeps the app's base styles under its own rules (seen on im29, add-on 0072-add151) */
+#lsn-hajj :where(*:not(svg, svg *)) { all: revert; }
+/* The prayer lesson review page (reply 0071 §4.1). Colours: the «سماء» tokens, day «ضحى» and night «سجى», exactly as in
+   out/design-v2/boards (AnsAfter, AnsAfterN). Gold, turquoise and coral are ornament only, never text.
+   Fonts self-hosted next to this page: IBM Plex Sans Arabic for the interface, Amiri for ayat and hadith (both OFL). */
+
+/* Amiri for Arabic code points only (as web/src/styles/amiri-text.css): brackets and Latin fall back to Plex. */
+
+#lsn-hajj {
+  --bg: #f6f4ef; --card: #ffffff; --text: #1d1914; --muted: #6f6556; --primary: #1e3a6b; --on-primary: #ffffff;
+  --azure: #1e3a6b; --gold: #c9a24a; --gold-dark: #94712c; --border: #ebe5d9; --soft-box: #faf7f0; --track: #ebe6db;
+  --tint-blue: rgba(210, 224, 247, 0.95); --tint-gold: rgba(250, 226, 168, 0.95); --green: #2f6b57; --green-bg: rgba(47, 107, 87, 0.09);
+  --warn: #a4472d; --warn-bg: rgba(164, 71, 45, 0.09); --review: #7a5a12; --review-bg: #fbf1d6;
+  --sh1: rgba(40, 30, 15, 0.04); --sh2: rgba(40, 30, 15, 0.07); --chip: #ffffff;
+  --sky: linear-gradient(180deg, #9fc0e8 0%, #bdd5ef 32%, #dde8f1 62%, #f6f4ef 100%);
+  --font-ui: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif;
+  --radius: 22px; --radius-sm: 16px;
+  color-scheme: light;
+}
+
+#lsn-hajj, #lsn-hajj * { box-sizing: border-box; }
+
+#lsn-hajj { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-ui); font-size: 1rem; line-height: 1.6; overflow-x: hidden; }
+#lsn-hajj button, #lsn-hajj a { font: inherit; color: inherit; }
+#lsn-hajj a { color: var(--azure); text-underline-offset: 3px; }
+#lsn-hajj :focus-visible { outline: 2px solid var(--azure); outline-offset: 2px; border-radius: 8px; }
+#lsn-hajj .wrap { max-width: 480px; margin: 0 auto; }
+
+/* top bar */
+#lsn-hajj .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px 6px; }
+#lsn-hajj .brand { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+#lsn-hajj .brand .name { font-family: var(--font-text); font-weight: 700; font-size: 1.45rem; color: var(--azure); line-height: 1.2; }
+#lsn-hajj .brand .sub { font-size: 0.875rem; color: var(--muted); white-space: nowrap; }
+#lsn-hajj .tools { display: flex; gap: 6px; flex-shrink: 0; }
+#lsn-hajj .tool { min-height: 44px; min-width: 44px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--chip); color: var(--text); font-size: 0.875rem; font-weight: 500; display: inline-flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; }
+#lsn-hajj .tool svg { width: 18px; height: 18px; }
+#lsn-hajj .review-note { margin: 0 16px 8px; padding: 6px 12px; border-radius: 12px; background: var(--review-bg); color: var(--review); font-size: 0.8125rem; line-height: 1.5; }
+
+/* stage */
+#lsn-hajj .stage { position: relative; margin: 0 16px; height: 300px; border-radius: var(--radius); overflow: hidden; background: var(--sky); box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2); }
+#lsn-hajj .stage canvas { display: block; width: 100%; height: 100%; }
+#lsn-hajj .stage .cap { position: absolute; inset-inline-start: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; background: var(--card); color: var(--text); font-size: 0.8125rem; font-weight: 500; box-shadow: 0 1px 2px var(--sh1); }
+#lsn-hajj .stage .replay { position: absolute; inset-inline-end: 8px; top: 6px; }
+#lsn-hajj .stage .replay button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; }
+#lsn-hajj .stage .replay span { width: 34px; height: 34px; border-radius: 999px; background: var(--card); display: grid; place-items: center; box-shadow: 0 1px 2px var(--sh1); color: var(--azure); }
+#lsn-hajj .stage .replay svg { width: 18px; height: 18px; }
+#lsn-hajj .stage .noface { position: absolute; inset-inline-start: 12px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: var(--card); color: var(--muted); font-size: 0.8125rem; }
+#lsn-hajj .stage .noface a { color: inherit; }
+
+/* stepper */
+#lsn-hajj .stepper { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; margin: 12px 16px 0; }
+#lsn-hajj .btn { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-weight: 600; font-size: 0.9375rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+#lsn-hajj .btn.primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+#lsn-hajj .btn:disabled { opacity: 0.45; cursor: default; }
+#lsn-hajj .btn svg { width: 16px; height: 16px; }
+#lsn-hajj .progress { display: grid; gap: 4px; justify-items: center; }
+#lsn-hajj .progress .count { font-size: 0.8125rem; color: var(--muted); font-weight: 500; }
+#lsn-hajj .dots { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; }
+#lsn-hajj .dots i { width: 6px; height: 6px; border-radius: 99px; background: var(--track); }
+#lsn-hajj .dots i.on { background: var(--azure); width: 14px; }
+#lsn-hajj .dots i.done { background: var(--gold); }
+
+/* the step card */
+#lsn-hajj .card { margin: 12px 16px 0; background: var(--card); border-radius: var(--radius); padding: 18px 16px 16px; box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2); }
+#lsn-hajj .kicker { font-size: 0.8125rem; color: var(--muted); font-weight: 500; margin: 0; }
+#lsn-hajj .card h1 { font-family: var(--font-text); font-weight: 700; font-size: 1.6rem; line-height: 1.35; margin: 2px 0 10px; color: var(--text); }
+#lsn-hajj .card h2 { font-size: 0.875rem; font-weight: 600; color: var(--muted); margin: 18px 0 8px; letter-spacing: 0; }
+#lsn-hajj .intro-text { margin: 0 0 4px; font-size: 1rem; }
+#lsn-hajj .ar { font-family: var(--font-text); direction: rtl; text-align: right; }
+#lsn-hajj[dir='ltr'] .ar { text-align: right; }
+#lsn-hajj .en-text { direction: ltr; text-align: left; font-size: 0.9375rem; line-height: 1.65; color: var(--text); margin: 6px 0 0; }
+
+/* how: the texts the posture rests on */
+#lsn-hajj .how-item { border-inline-start: 3px solid var(--gold); padding: 2px 12px 2px 0; margin: 0 0 14px; }
+#lsn-hajj[dir='ltr'] .how-item { padding: 2px 0 2px 12px; }
+#lsn-hajj .how-item .ar { font-size: 1.2rem; line-height: 2; margin: 0; white-space: pre-line; }
+
+/* what to say */
+#lsn-hajj .say-box { position: relative; border-radius: var(--radius-sm); background: var(--soft-box); padding: 16px 14px 14px; border: 1.5px solid var(--gold); }
+#lsn-hajj .say-box::before { content: ''; position: absolute; inset: 4px; border: 1px solid rgba(201, 162, 74, 0.45); border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); border-radius: 12px; pointer-events: none; }
+#lsn-hajj .say-box .dhikr { font-size: 1.6rem; line-height: 2.15; margin: 0; white-space: pre-line; }
+#lsn-hajj .slot { margin-top: 12px; border: 1.5px dashed var(--review); background: var(--review-bg); color: var(--review); border-radius: 12px; padding: 8px 12px; font-size: 0.875rem; font-weight: 500; display: flex; align-items: center; gap: 8px; }
+#lsn-hajj .slot svg { width: 16px; height: 16px; flex-shrink: 0; }
+#lsn-hajj .meaning { margin-top: 12px; }
+#lsn-hajj .meaning .label { font-size: 0.8125rem; color: var(--muted); font-weight: 600; margin: 0 0 2px; }
+
+/* ayat */
+#lsn-hajj .ayat { display: grid; gap: 2px; }
+#lsn-hajj .ayah { display: block; width: 100%; text-align: right; background: transparent; border: 0; border-radius: 12px; padding: 6px 8px; cursor: pointer; color: var(--text); min-height: 44px; }
+#lsn-hajj .ayah .ar { font-size: 1.55rem; line-height: 2.15; }
+#lsn-hajj .ayah.sel { background: var(--tint-blue); }
+#lsn-hajj .ayah.now { background: var(--tint-gold); }
+#lsn-hajj .ayah .en-text { margin-top: 0; }
+/* al-Fatiha's transliteration under each ayah (add-on 0071-add14 §4) */
+#lsn-hajj .ayah .translit { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 0 0 4px; }
+#lsn-hajj .ayah .tl-label { font-size: 0.75rem; font-weight: 700; color: var(--text); }
+#lsn-hajj .ayah .tl-text { font-size: 0.95rem; font-style: italic; line-height: 1.6; color: var(--text); unicode-bidi: isolate; }
+#lsn-hajj .mark { display: inline-block; width: 1.55em; height: 1.55em; vertical-align: -0.38em; margin-inline-start: 2px; }
+#lsn-hajj .mark svg { width: 100%; height: 100%; display: block; }
+#lsn-hajj .mark text { font-family: var(--font-ui); font-size: 11px; font-weight: 600; fill: var(--text); }
+#lsn-hajj .tafsir { margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--card); border: 1px solid var(--border); }
+#lsn-hajj .tafsir .ar { font-family: var(--font-ui); font-size: 1rem; line-height: 1.95; margin: 4px 0 0; }
+#lsn-hajj .example { font-size: 0.8125rem; color: var(--muted); margin: 0 0 8px; }
+
+/* audio */
+#lsn-hajj .listen { margin-top: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#lsn-hajj .listen .btn { background: var(--tint-blue); border: 1.5px solid var(--azure); color: var(--azure); }
+#lsn-hajj .listen small { font-size: 0.8125rem; color: var(--muted); }
+
+/* source lines and full texts */
+#lsn-hajj .src { margin: 6px 0 0; font-size: 0.8125rem; line-height: 1.6; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+#lsn-hajj .src a { color: var(--azure); }
+#lsn-hajj .grade { display: inline-flex; align-items: center; min-height: 24px; padding: 0 9px; border-radius: 999px; background: var(--green-bg); color: var(--green); font-weight: 600; font-size: 0.8125rem; }
+#lsn-hajj .grade.hasan { background: var(--tint-blue); color: var(--azure); }
+#lsn-hajj details.full { margin-top: 4px; }
+#lsn-hajj details.full summary { cursor: pointer; font-size: 0.8125rem; color: var(--azure); min-height: 44px; display: flex; align-items: center; list-style: none; }
+#lsn-hajj details.full summary::-webkit-details-marker { display: none; }
+#lsn-hajj details.full summary::before { content: '+'; display: inline-grid; place-items: center; width: 18px; height: 18px; margin-inline-end: 6px; border-radius: 99px; border: 1px solid currentColor; font-size: 0.75rem; }
+#lsn-hajj details.full[open] summary::before { content: '–'; }
+#lsn-hajj details.full .ar { font-size: 1.1rem; line-height: 2; white-space: pre-line; }
+#lsn-hajj details.full .ui { font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.95; white-space: pre-line; }
+#lsn-hajj .none { font-size: 0.875rem; color: var(--muted); margin: 6px 0 0; }
+
+/* the lesson map on the first step, and the repeat line */
+#lsn-hajj .map { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+#lsn-hajj .map li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: start; font-size: 0.875rem; }
+#lsn-hajj .map .n { width: 24px; height: 24px; border-radius: 99px; background: var(--soft-box); border: 1px solid var(--border); display: grid; place-items: center; font-size: 0.75rem; font-weight: 600; }
+#lsn-hajj .map .ids { color: var(--muted); font-size: 0.8125rem; }
+#lsn-hajj .map button { all: unset; cursor: pointer; font-weight: 600; color: var(--azure); min-height: 24px; }
+#lsn-hajj .map button:focus-visible { outline: 2px solid var(--azure); border-radius: 6px; }
+#lsn-hajj .repeat { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+#lsn-hajj .repeat button { min-height: 44px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--azure); font-size: 0.875rem; font-weight: 500; cursor: pointer; }
+
+/* footer */
+#lsn-hajj footer { margin: 18px 16px 28px; display: grid; gap: 12px; }
+#lsn-hajj footer section { background: var(--card); border-radius: var(--radius); padding: 16px; box-shadow: 0 1px 2px var(--sh1); }
+#lsn-hajj footer h2 { font-size: 1rem; font-weight: 700; margin: 0 0 6px; }
+#lsn-hajj footer p, #lsn-hajj footer li { font-size: 0.875rem; line-height: 1.75; }
+#lsn-hajj footer ul { padding-inline-start: 18px; margin: 6px 0; }
+#lsn-hajj footer pre { white-space: pre-wrap; direction: ltr; text-align: left; font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 0.75rem; line-height: 1.55; background: var(--soft-box); border: 1px solid var(--border); border-radius: 12px; padding: 10px; margin: 6px 0; overflow-wrap: anywhere; }
+#lsn-hajj footer .slot { margin-top: 6px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #lsn-hajj .btn, #lsn-hajj .tool, #lsn-hajj .ayah, #lsn-hajj .dots i { transition: background-color 180ms ease, color 180ms ease, width 180ms ease; }
+}
+@media (max-width: 340px) {
+  #lsn-hajj .brand .sub { display: none; }
+}
+
+/* the feet close-up (reply 0071-add2 §3.3): a second camera on the companion */
+#lsn-hajj .feet { margin: 4px 0 14px; padding: 0; }
+#lsn-hajj .feet .feet-h { font-size: 0.875rem; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
+#lsn-hajj .feet-view { position: relative; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--radius-sm); overflow: hidden; background: var(--sky); border: 1px solid var(--border); }
+#lsn-hajj .feet-view canvas { display: block; width: 100%; height: 100%; }
+#lsn-hajj .qibla-tag { position: absolute; transform: translate(-50%, -130%); padding: 2px 9px; border-radius: 999px; background: var(--card); color: var(--text); font-size: 0.8125rem; font-weight: 600; box-shadow: 0 1px 2px var(--sh1); pointer-events: none; white-space: nowrap; }
+#lsn-hajj .feet .feet-line { margin: 10px 0 0; color: var(--text); }
+#lsn-hajj .feet .feet-line.ui { font-size: 1rem; line-height: 1.75; font-weight: 500; }
+#lsn-hajj .feet .feet-line.ar { font-size: 1.15rem; line-height: 1.95; }
+#lsn-hajj .feet .feet-line.en-text { font-size: 0.9375rem; }
+#lsn-hajj .feet details.feet-ev { margin-top: 8px; }
+#lsn-hajj .feet details.feet-ev .how-item { margin: 10px 0 8px; }
+#lsn-hajj .part-label { margin: 0 0 2px; font-size: 0.75rem; font-weight: 600; color: var(--muted); }
+
+/* long links (a model page URL) wrap instead of widening the page */
+#lsn-hajj footer a, #lsn-hajj .src a { overflow-wrap: anywhere; }
+
+/* add-ons 0071-add8 to 0071-add10: the four fixed fields, rulings, disputed matters, sunnah.com and Dorar items, the close-ups */
+#lsn-hajj .do-text { margin: 0; font-size: 1.05rem; line-height: 1.8; font-weight: 500; color: var(--text); }
+#lsn-hajj .topic { margin: 0 0 4px; font-size: 0.8125rem; font-weight: 700; color: var(--azure); }
+#lsn-hajj .pron { margin-top: 12px; }
+#lsn-hajj .pron .label { font-size: 0.8125rem; color: var(--muted); font-weight: 600; margin: 0 0 2px; }
+#lsn-hajj .pron .pron-text { font-style: italic; margin: 2px 0 0; }
+#lsn-hajj .ruling { border-inline-start: 3px solid var(--azure); padding: 2px 12px 2px 0; margin: 0 0 14px; }
+#lsn-hajj[dir="ltr"] .ruling, #lsn-hajj[dir="ltr"] .how-item { padding: 2px 0 2px 12px; }
+#lsn-hajj .ruling .ar { font-family: var(--font-ui); font-size: 1.02rem; line-height: 1.9; margin: 2px 0 0; }
+#lsn-hajj .khilaf { margin: 6px 0 14px; padding: 12px; border-radius: var(--radius-sm); border: 1.5px solid var(--review); background: var(--review-bg); }
+#lsn-hajj .khilaf .badge { display: inline-block; margin: 0 0 6px; padding: 2px 10px; border-radius: 999px; background: var(--card); color: var(--review); font-size: 0.8125rem; font-weight: 700; }
+#lsn-hajj .khilaf .fixed { margin: 0 0 10px; font-weight: 700; color: var(--text); }
+#lsn-hajj .khilaf .ui { font-size: 0.9375rem; margin: 6px 0; }
+#lsn-hajj .btn.referral { display: inline-flex; align-items: center; text-decoration: none; background: var(--card); color: var(--azure); border-color: var(--azure); }
+#lsn-hajj .ev-item .inline { display: inline; margin: 0; }
+#lsn-hajj .ev-item .fixed-note { margin: 0 0 4px; font-size: 1rem; color: var(--text); }
+#lsn-hajj .ev-item a { word-break: break-all; overflow-wrap: anywhere; }
+#lsn-hajj .ev-item a[dir='ltr'] { display: inline-block; max-width: 100%; unicode-bidi: isolate; text-align: left; }
+#lsn-hajj .links { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+#lsn-hajj .links .app-link { text-decoration: none; color: var(--azure); border-color: var(--azure); }
+#lsn-hajj .feet.seven .legend { margin: 8px 0 0; font-size: 0.875rem; font-weight: 600; color: var(--text); }
+#lsn-hajj .num-tag { position: absolute; transform: translate(-50%, -150%); min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: var(--card); color: var(--text); font-size: 0.75rem; font-weight: 700; display: grid; place-items: center; box-shadow: 0 1px 2px var(--sh1); pointer-events: none; }
+#lsn-hajj .table-wrap { overflow-x: auto; margin: 4px 0 6px; }
+#lsn-hajj table.rakat { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+#lsn-hajj table.rakat th, #lsn-hajj table.rakat td { padding: 7px 6px; border-bottom: 1px solid var(--border); text-align: start; vertical-align: top; }
+#lsn-hajj table.rakat thead th { color: var(--muted); font-weight: 600; font-size: 0.8125rem; }
+#lsn-hajj table.rakat tbody th { font-weight: 700; color: var(--text); }
+#lsn-hajj .draw-note { margin: 4px 0 10px; font-size: 0.875rem; color: var(--muted); }
+#lsn-hajj .notice { margin: 14px 0; padding: 12px; border-radius: var(--radius-sm); border: 1.5px solid var(--border); background: var(--soft-box); }
+#lsn-hajj .notice .badge { display: inline-block; margin: 0 0 6px; padding: 2px 10px; border-radius: 999px; background: var(--card); color: var(--text); font-size: 0.8125rem; font-weight: 700; }
+#lsn-hajj .note-line { margin: 10px 0; }
+#lsn-hajj .note-line .fixed-note { font-weight: 600; color: var(--text); }
+
+/* more than one box in a step (#lsn-hajj's steps may have none, one or more) */
+#lsn-hajj .khilaf + .khilaf { margin-top: 12px; }

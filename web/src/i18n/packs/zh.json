@@ -352,6 +352,9 @@
   "meaningsLater": "其余部分将在您重新联网时保存",
   "meaningsProgress": "保存进度"
  },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "教我朝觐与副朝"
+ },
  "web/src/lessons/prayer/meta.ts#META.title": {
   "": "教我礼拜"
  },
