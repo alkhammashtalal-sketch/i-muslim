@@ -128,7 +128,8 @@
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2205,7 +2206,7 @@
   "sources.ksu.terms": "Wir fanden auf der Website keinen Lizenztext, daher zeigen wir jeden Text mit seiner Nummer und seinem Link und veröffentlichen ihn nie vollständig neu.",
   "sources.qurancomplex.name": "Die Mushafe des Komplexes in uthmanischer Schrift",
   "sources.qurancomplex.by": "König-Fahd-Komplex zum Druck des edlen Quran",
-  "sources.qurancomplex.take": "Der uthmanische Text des Mushaf in den Riwayat von Hafs, Warsch, Qalun, al-Bazzi, Qunbul, ad-Duri und Schu‘ba, in den Schriften des Komplexes, für die Ansicht „Seite“; die Schrift „Uthmanisches Hafs“ für den Lesetext; und „Hafs Nastaliq“ (Version 0.10), Text und Schrift, für den indo-pakistanischen Mushaf",
+  "sources.qurancomplex.take": "Der uthmanische Text des Mushaf in den Riwayat von Hafs, Warsch, Qalun, al-Bazzi, Qunbul, ad-Duri, as-Susi und Schu‘ba, in den Schriften des Komplexes, für die Ansicht „Seite“; die Schrift „Uthmanisches Hafs“ für den Lesetext; und „Hafs Nastaliq“ (Version 0.10), Text und Schrift, für den indo-pakistanischen Mushaf",
   "sources.qurancomplex.published": "König-Fahd-Komplex zum Druck des edlen Quran",
   "sources.qurancomplex.terms": "Die Lizenz in den Schriftdateien des Komplexes: kostenlos nutzen, kopieren und verbreiten, nie verkaufen oder verändern. Daher sind Schriften und Text so, wie der Komplex sie veröffentlicht hat, unverändert.",
   "sources.qf.take": "Die Seitenschriften des Mushaf von Medina mit seinen Zeilen und Rezitationen von Rezitatoren, deren Zeitmarken bei unserer ersten Quelle die Prüfung nicht bestanden, mit ihren Verszeiten",
@@ -2573,5 +2574,39 @@
   "stop": "Stopp",
   "channel": "{p}: {s}",
   "sources": "Die Adhan-Aufnahmen, alle unter einer offenen Lizenz veröffentlicht, wie auf ihren Seiten angegeben:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Lesarten",
+  "title": "Lesarten und Überlieferungen",
+  "intro": "Jede Überlieferung im eigenen Text des König-Fahd-Komplexes für den Druck des Edlen Korans und in seiner Schrift dafür, so wie der Komplex sie veröffentlicht hat.",
+  "tenNote": "Die zehn Lesarten haben zwanzig Überlieferungen; der Komplex hat den Text von acht davon aus vier Lesarten veröffentlicht, und alle acht sind hier.",
+  "readerOf": "Die Lesart von {name}",
+  "about": "Über diese Lesart",
+  "diff": "Unterschiede zu Hafs",
+  "listen": "In dieser Überlieferung anhören",
+  "narrators": "Seine zwei Überlieferer",
+  "ayatCount": "Ihre Verse nach der Zählung dieser Überlieferung: {n}",
+  "pages": "Die Überlieferung und ihre Kette, aus dem Mushaf des Komplexes",
+  "pagesNone": "Der Komplex hat auf seiner Website keinen gedruckten Mushaf in dieser Überlieferung veröffentlicht; daher gibt es hier keine Einführungsseiten.",
+  "pdfLink": "Der Mushaf auf der Website des Komplexes",
+  "fontLink": "Schrift und Datei der Überlieferung auf der Website des Komplexes",
+  "licence": "Die Lizenz in der Schriftdatei des Komplexes: kostenlos nutzen, kopieren und verbreiten, nicht verkaufen und nicht verändern. Daher sind Text und Schrift hier so, wie der Komplex sie veröffentlicht hat.",
+  "diffIntro": "Wo die Wörter dieser Überlieferung in Sure {sura} von denen des Hafs abweichen, automatisch Wort für Wort aus den zwei Dateien des Komplexes berechnet.",
+  "levelLetters": "Buchstaben",
+  "levelLettersNote": "Verglichen werden die Buchstaben, die Hamzas und die kleinen Buchstaben, nicht die Vokalzeichen und anderen Zeichen.",
+  "levelExact": "Alle Zeichen",
+  "levelExactNote": "Jeder Buchstabe und jedes Zeichen wie in den zwei Dateien, einschließlich der Unterschiede in der Zeichensetzung zwischen den Dateien des Komplexes.",
+  "diffCount": "Stellen: {n}",
+  "diffNone": "Auf dieser Stufe kein Unterschied in dieser Sure.",
+  "ayahOf": "{name}, Vers {n}",
+  "absent": "Kein Wort an dieser Stelle",
+  "more": "Mehr anzeigen",
+  "loading": "Wird geladen…",
+  "failed": "Die Datei konnte jetzt nicht geladen werden; es wird erneut versucht, sobald das Gerät online ist.",
+  "sizeNote": "Die Datei wird einmal geladen ({mb} MB) und funktioniert dann offline.",
+  "listenNote": "Menschliche Rezitationen in dieser Überlieferung, wie mp3quran.net sie bezeichnet, abgespielt von deren Servern, wenn Sie tippen; wir hosten sie nicht.",
+  "playSura": "Sure {sura} anhören",
+  "notInMoshaf": "Diese Sure ist nicht in dieser Aufnahme.",
+  "hafs": "Hafs"
  }
 }

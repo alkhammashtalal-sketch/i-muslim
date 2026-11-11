@@ -105,7 +105,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2169,7 +2170,7 @@
   "sources.ksu.terms": "A ko ri ọrọ iwe-aṣẹ kankan lori oju opo naa, nitori naa a n fi ọrọ kọọkan han pẹlu nọmba rẹ ati ọna asopọ rẹ, a ki i si tun tẹ gbogbo rẹ jade.",
   "sources.qurancomplex.name": "Awọn Mus-haf Ile-iṣẹ naa ni akọsilẹ Uthmani",
   "sources.qurancomplex.by": "Ile-iṣẹ Ọba Fahd fun Titẹ Al-Kuraani Alapọnle",
-  "sources.qurancomplex.take": "Ọrọ Uthmani Mus-haf ninu awọn riwaya Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri ati Shu'ba, ni awọn fọọnti Ile-iṣẹ naa, fun wiwo «Oju-iwe»; fọọnti «Hafs Uthmani» fun ọrọ kika; ati «Hafs Nastaleeq» (ẹya 0.10), ọrọ ati fọọnti, fun Mus-haf India-Pakistan",
+  "sources.qurancomplex.take": "Ọrọ Uthmani Mus-haf ninu awọn riwaya Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, al-Susi ati Shu'ba, ni awọn fọọnti Ile-iṣẹ naa, fun wiwo «Oju-iwe»; fọọnti «Hafs Uthmani» fun ọrọ kika; ati «Hafs Nastaleeq» (ẹya 0.10), ọrọ ati fọọnti, fun Mus-haf India-Pakistan",
   "sources.qurancomplex.published": "Ile-iṣẹ Ọba Fahd fun Titẹ Al-Kuraani Alapọnle",
   "sources.qurancomplex.terms": "Iwe-aṣẹ ninu awọn faili fọọnti Ile-iṣẹ naa: lati lo, ṣe ẹda ati pin kaakiri lọfẹẹ, laisi tita tabi iyipada rara. Nitori naa awọn fọọnti ati ọrọ naa wa gẹgẹ bi Ile-iṣẹ naa ṣe tẹ wọn jade, laisi iyipada.",
   "sources.qf.take": "Awọn fọọnti oju-iwe Mus-haf Madinah pẹlu awọn ila rẹ, ati awọn kika awọn oluka ti akoko wọn ko kọja ayẹwo ni orisun akọkọ wa, pẹlu akoko awọn aaya wọn",
@@ -2536,5 +2537,39 @@
   "stop": "Duro",
   "channel": "{p}: {s}",
   "sources": "Awọn gbigbasilẹ adhan, gbogbo wọn ni a tẹjade labẹ iwe-aṣẹ ṣiṣi bi o ti wa lori awọn oju-iwe wọn:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Àwọn Qira’ah",
+  "title": "Àwọn qira’ah àti riwayah",
+  "intro": "Riwayah kọ̀ọ̀kan pẹ̀lú ọ̀rọ̀ tirẹ̀ gan-an ti Ilé-iṣẹ́ Ọba Fahd fún Títẹ Kùránì Alápọ̀n-ọ́nlé àti fọ́ǹtì rẹ̀ fún un, gẹ́gẹ́ bí Ilé-iṣẹ́ náà ṣe tẹ̀ wọ́n jáde.",
+  "tenNote": "Qira’ah mẹ́wàá ní riwayah ogún; Ilé-iṣẹ́ náà ti tẹ ọ̀rọ̀ mẹ́jọ nínú wọn jáde, láti inú qira’ah mẹ́rin, gbogbo mẹ́jọ̀ọ̀ sì wà níbí.",
+  "readerOf": "Qira’ah {name}",
+  "about": "Nípa qira’ah yìí",
+  "diff": "Ìyàtọ̀ sí ti Hafs",
+  "listen": "Gbọ́ ní riwayah yìí",
+  "narrators": "Àwọn olùgbàwá rẹ̀ méjì",
+  "ayatCount": "Àwọn ayah rẹ̀ nínú kíkà riwayah yìí: {n}",
+  "pages": "Riwayah náà àti ẹ̀wọ̀n rẹ̀, láti inú mushaf Ilé-iṣẹ́ náà",
+  "pagesNone": "Ilé-iṣẹ́ náà kò tíì tẹ mushaf tí a tẹ̀ ní riwayah yìí jáde lórí ojúewé rẹ̀, nítorí náà kò sí ojúewé ìfihàn fún un níbí.",
+  "pdfLink": "Mushaf lórí ojúewé Ilé-iṣẹ́ náà",
+  "fontLink": "Fọ́ǹtì àti fáìlì riwayah lórí ojúewé Ilé-iṣẹ́ náà",
+  "licence": "Ìwé-àṣẹ inú fáìlì fọ́ǹtì Ilé-iṣẹ́ náà: lílò, ṣíṣe ẹ̀dà àti pínpín lọ́fẹ̀ẹ́, láìtà àti láìyí padà. Nítorí náà ọ̀rọ̀ àti fọ́ǹtì níbí rí bí Ilé-iṣẹ́ náà ṣe tẹ̀ wọ́n jáde.",
+  "diffIntro": "Ibi tí ọ̀rọ̀ riwayah yìí ti yàtọ̀ sí ti Hafs nínú Sūrah {sura}, tí a ṣírò láìfọwọ́yí ní ọ̀rọ̀ sí ọ̀rọ̀ láti inú fáìlì méjì Ilé-iṣẹ́ náà.",
+  "levelLetters": "Àwọn lẹ́tà",
+  "levelLettersNote": "A ń fi àwọn lẹ́tà, hamzah àti lẹ́tà kéékèèké wé ara wọn, kì í ṣe fáwẹ̀lì tàbí àmì míràn.",
+  "levelExact": "Gbogbo àmì",
+  "levelExactNote": "Gbogbo lẹ́tà àti àmì bí wọ́n ṣe wà nínú fáìlì méjèèjì, pẹ̀lú ìyàtọ̀ ọ̀nà àmì láàrin àwọn fáìlì Ilé-iṣẹ́ náà.",
+  "diffCount": "Àwọn ibi: {n}",
+  "diffNone": "Kò sí ìyàtọ̀ nínú sūrah yìí ní ìpele yìí.",
+  "ayahOf": "{name}, ayah {n}",
+  "absent": "Kò sí ọ̀rọ̀ ní ipò rẹ̀",
+  "more": "Fi púpọ̀ hàn",
+  "loading": "Ó ń ṣí…",
+  "failed": "Fáìlì náà kò ṣí báyìí; a ó tún gbìyànjú nígbà tí ẹ̀rọ bá wà lórí ayélujára.",
+  "sizeNote": "A ó ṣe ìgbàsílẹ̀ fáìlì náà lẹ́ẹ̀kan ({mb} MB), lẹ́yìn náà yóò ṣiṣẹ́ láìsí ayélujára.",
+  "listenNote": "Kíkà ènìyàn ní riwayah yìí bí mp3quran.net ṣe sàmì sí wọn, a ń gbé wọn jáde láti ọ̀dọ̀ sáfà wọn nígbà tí o bá tẹ̀; a kì í tọ́jú wọn.",
+  "playSura": "Gbọ́ Sūrah {sura}",
+  "notInMoshaf": "Sūrah yìí kò sí nínú gbígbasílẹ̀ yìí.",
+  "hafs": "Hafs"
  }
 }

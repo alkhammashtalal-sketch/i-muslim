@@ -70,7 +70,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2147,7 +2148,7 @@
   "sources.ksu.terms": "Hatukupata maandishi ya leseni kwenye tovuti, hivyo tunaonyesha kila andiko pamoja na namba na kiungo chake, na kamwe hatulichapishi upya lote.",
   "sources.qurancomplex.name": "Misahafu ya Kituo kwa hati ya Kiuthmani",
   "sources.qurancomplex.by": "Kituo cha Mfalme Fahd cha Kuchapisha Msahafu Mtukufu",
-  "sources.qurancomplex.take": "Maandishi ya Kiuthmani ya Msahafu katika riwaya za Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri na Shu‘ba, kwa fonti za Kituo, kwa mwonekano wa «Ukurasa»; fonti ya «Hafs ya Kiuthmani» kwa maandishi ya kusoma; na «Hafs Nastaliq» (toleo 0.10), maandishi na fonti, kwa Msahafu wa Kihindi na Kipakistani",
+  "sources.qurancomplex.take": "Maandishi ya Kiuthmani ya Msahafu katika riwaya za Hafs, Warsh, Qalun, al-Bazzi, Qunbul, ad-Duri, as-Susi na Shu‘ba, kwa fonti za Kituo, kwa mwonekano wa «Ukurasa»; fonti ya «Hafs ya Kiuthmani» kwa maandishi ya kusoma; na «Hafs Nastaliq» (toleo 0.10), maandishi na fonti, kwa Msahafu wa Kihindi na Kipakistani",
   "sources.qurancomplex.published": "Kituo cha Mfalme Fahd cha Kuchapisha Msahafu Mtukufu",
   "sources.qurancomplex.terms": "Leseni katika faili za fonti za Kituo: kutumia, kunakili na kusambaza bila malipo, kamwe kisiuzwe wala kubadilishwa. Hivyo fonti na maandishi ni kama Kituo kilivyovichapisha, bila kubadilishwa.",
   "sources.qf.take": "Fonti za kurasa za Msahafu wa Madina pamoja na mistari yake, na usomaji wa wasomaji ambao nyakati zao hazikupita ukaguzi katika chanzo chetu cha kwanza, pamoja na nyakati za aya zao",
@@ -2515,5 +2516,39 @@
   "stop": "Simamisha",
   "channel": "{p}: {s}",
   "sources": "Rekodi za adhana, zote zimechapishwa kwa leseni huria kama ilivyo kwenye kurasa zake:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Kiraa",
+  "title": "Kiraa na riwaya",
+  "intro": "Kila riwaya kwa maandishi yenyewe ya Jumba la Mfalme Fahd la Kuchapisha Qur’ani Tukufu na fonti yake kwa riwaya hiyo, kama Jumba lilivyoyachapisha.",
+  "tenNote": "Kiraa kumi zina riwaya ishirini; Jumba limechapisha maandishi ya riwaya nane kati yake, za kiraa nne, na zote nane ziko hapa.",
+  "readerOf": "Kiraa ya {name}",
+  "about": "Kuhusu kiraa hii",
+  "diff": "Tofauti na Hafs",
+  "listen": "Sikiliza kwa riwaya hii",
+  "narrators": "Wapokezi wake wawili",
+  "ayatCount": "Aya zake kwa hesabu ya riwaya hii: {n}",
+  "pages": "Riwaya na mnyororo wake, kutoka msahafu wa Jumba",
+  "pagesNone": "Jumba halijachapisha kwenye tovuti yake msahafu uliochapishwa kwa riwaya hii, kwa hiyo hakuna kurasa za utangulizi hapa.",
+  "pdfLink": "Msahafu kwenye tovuti ya Jumba",
+  "fontLink": "Fonti na faili ya riwaya kwenye tovuti ya Jumba",
+  "licence": "Leseni katika faili ya fonti ya Jumba: kutumia, kunakili na kusambaza bure, bila kuuza wala kubadilisha. Kwa hiyo maandishi na fonti hapa ni kama Jumba lilivyoyachapisha.",
+  "diffIntro": "Mahali maneno ya riwaya hii yanapotofautiana na ya Hafs katika Sura {sura}, yamehesabiwa kiotomatiki neno kwa neno kutoka faili mbili za Jumba.",
+  "levelLetters": "Herufi",
+  "levelLettersNote": "Hulinganisha herufi, hamza na herufi ndogo, si irabu wala alama nyingine.",
+  "levelExact": "Alama zote",
+  "levelExactNote": "Kila herufi na alama kama ilivyo katika faili mbili, pamoja na tofauti za uwekaji alama kati ya faili za Jumba.",
+  "diffCount": "Mahali: {n}",
+  "diffNone": "Hakuna tofauti katika sura hii kwa kiwango hiki.",
+  "ayahOf": "{name}, aya {n}",
+  "absent": "Hakuna neno mahali pake",
+  "more": "Onyesha zaidi",
+  "loading": "Inapakia…",
+  "failed": "Faili haikuweza kupakia sasa; itajaribiwa tena kifaa kikiwa mtandaoni.",
+  "sizeNote": "Faili hupakuliwa mara moja ({mb} MB), kisha hufanya kazi bila mtandao.",
+  "listenNote": "Visomo vya binadamu kwa riwaya hii kama mp3quran.net ilivyoviwekea alama, huchezwa kutoka seva zao unapobonyeza; hatuvihifadhi.",
+  "playSura": "Sikiliza Sura {sura}",
+  "notInMoshaf": "Sura hii haimo katika rekodi hii.",
+  "hafs": "Hafs"
  }
 }

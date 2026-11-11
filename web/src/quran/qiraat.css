@@ -1,0 +1,24 @@
+/* «القراءات» (add-on 0072-add160 §ب2): the sheet's groups, the about lines and the comparison list, in «سماء»'s tokens. */
+.qr-list { gap: 16px; }
+.qr-group { display: grid; gap: 8px; }
+.qr-riwaya { display: grid; gap: 4px; }
+.qr-actions { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+.qr-latn { color: var(--muted); font: 400 13px/1.5 var(--font-ui); }
+.qr-about, .qr-diff, .qr-listen { display: grid; gap: 10px; }
+.qr-about p, .qr-diff p, .qr-listen p { margin: 0; }
+.qr-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; }
+.qr-dl dt { color: var(--muted); font: 600 14px/1.6 var(--font-ui); }
+.qr-dl dd { margin: 0; font: 400 15px/1.6 var(--font-ui); }
+.qr-links { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.qr-licence { color: var(--muted); }
+.qr-levels { justify-self: start; }
+.qr-changes { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.qr-change { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 12px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); }
+.qr-side { display: grid; gap: 2px; align-content: start; min-width: 0; }
+.qr-hafs { border-inline-start: 1px solid var(--border); padding-inline-start: 8px; }
+.qr-ref { color: var(--muted); font: 500 12px/1.5 var(--font-ui); }
+/* the Quran's words: generous size and line height, so no line touches the next (§8) */
+.qr-words { font-size: 26px; line-height: 2.1; color: var(--text); overflow-wrap: anywhere; }
+.qr-moshafs { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.qr-moshaf { display: grid; gap: 2px; padding: 10px 12px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); }
+.qr-moshaf .btn { justify-self: start; margin-top: 4px; }

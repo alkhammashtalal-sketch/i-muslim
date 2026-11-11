@@ -153,7 +153,8 @@
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2243,7 +2244,7 @@
   "sources.ksu.terms": "Non abbiamo trovato alcun testo di licenza sul sito, quindi mostriamo ogni testo con il suo numero e il suo link, e non lo ripubblichiamo mai per intero.",
   "sources.qurancomplex.name": "I Mushaf del Complesso in scrittura uthmani",
   "sources.qurancomplex.by": "Complesso Re Fahd per la stampa del Nobile Corano",
-  "sources.qurancomplex.take": "Il testo uthmani del Mushaf nelle riwayat di Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri e Shu'ba, nei caratteri del Complesso, per la vista «Pagina»; il carattere «Hafs uthmani» per il testo di lettura; e «Hafs Nastaleeq» (versione 0.10), testo e carattere, per il Mushaf indo-pakistano",
+  "sources.qurancomplex.take": "Il testo uthmani del Mushaf nelle riwayat di Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, al-Susi e Shu'ba, nei caratteri del Complesso, per la vista «Pagina»; il carattere «Hafs uthmani» per il testo di lettura; e «Hafs Nastaleeq» (versione 0.10), testo e carattere, per il Mushaf indo-pakistano",
   "sources.qurancomplex.published": "Complesso Re Fahd per la stampa del Nobile Corano",
   "sources.qurancomplex.terms": "La licenza nei file dei caratteri del Complesso: usare, copiare e distribuire gratuitamente, senza mai vendere né modificare. Perciò i caratteri e il testo sono come il Complesso li ha pubblicati, senza modifiche.",
   "sources.qf.take": "I caratteri delle pagine del Mushaf di Medina con le sue righe, e recitazioni di recitatori i cui tempi non hanno superato la verifica presso la nostra prima fonte, con i tempi dei loro versetti",
@@ -2612,5 +2613,39 @@
   "stop": "Ferma",
   "channel": "{p}: {s}",
   "sources": "Le registrazioni dell’adhan, tutte pubblicate con licenza aperta come indicato nelle loro pagine:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Letture",
+  "title": "Letture e trasmissioni",
+  "intro": "Ogni trasmissione nel testo stesso del Complesso Re Fahd per la stampa del Nobile Corano e nel suo carattere per essa, come il Complesso li ha pubblicati.",
+  "tenNote": "Le dieci letture hanno venti trasmissioni; il Complesso ha pubblicato il testo di otto di esse, di quattro letture, e tutte e otto sono qui.",
+  "readerOf": "La lettura di {name}",
+  "about": "Su questa lettura",
+  "diff": "Differenze da Hafs",
+  "listen": "Ascolta in questa trasmissione",
+  "narrators": "I suoi due trasmettitori",
+  "ayatCount": "I suoi versetti secondo il conteggio di questa trasmissione: {n}",
+  "pages": "La trasmissione e la sua catena, dal mushaf del Complesso",
+  "pagesNone": "Il Complesso non ha pubblicato sul suo sito un mushaf stampato in questa trasmissione, quindi qui non ci sono pagine di presentazione.",
+  "pdfLink": "Il mushaf sul sito del Complesso",
+  "fontLink": "Il carattere e il file della trasmissione sul sito del Complesso",
+  "licence": "La licenza nel file del carattere del Complesso: uso, copia e distribuzione gratuiti, senza vendita né modifica. Perciò il testo e il carattere qui sono come il Complesso li ha pubblicati.",
+  "diffIntro": "Dove le parole di questa trasmissione differiscono da quelle di Hafs nella sura {sura}, calcolato automaticamente parola per parola dai due file del Complesso.",
+  "levelLetters": "Lettere",
+  "levelLettersNote": "Confronta le lettere, le hamza e le lettere piccole, non le vocali né gli altri segni.",
+  "levelExact": "Tutti i segni",
+  "levelExactNote": "Ogni lettera e segno come nei due file, comprese le differenze di notazione tra i file del Complesso.",
+  "diffCount": "Punti: {n}",
+  "diffNone": "Nessuna differenza in questa sura a questo livello.",
+  "ayahOf": "{name}, versetto {n}",
+  "absent": "Nessuna parola al suo posto",
+  "more": "Mostra altro",
+  "loading": "Caricamento…",
+  "failed": "Il file non si è potuto caricare ora; si riproverà quando il dispositivo sarà connesso.",
+  "sizeNote": "Il file si scarica una volta ({mb} MB), poi funziona offline.",
+  "listenNote": "Recitazioni umane in questa trasmissione come le etichetta mp3quran.net, riprodotte dai suoi server quando premi; non le ospitiamo.",
+  "playSura": "Ascolta la sura {sura}",
+  "notInMoshaf": "Questa sura non è in questa registrazione.",
+  "hafs": "Hafs"
  }
 }

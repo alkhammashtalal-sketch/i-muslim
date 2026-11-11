@@ -79,7 +79,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
-   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
+   "web/src/quran/qiraat-strings.ts#QIRAAT/hafs"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2156,7 +2157,7 @@
   "sources.ksu.terms": "Ba mu sami nassin lasisi a shafin ba, don haka muna nuna kowane nassi da lambarsa da hanyar haɗinsa, kuma ba mu taɓa sake wallafa shi gaba ɗaya ba.",
   "sources.qurancomplex.name": "Mus'hafan Cibiyar da rubutun Usmaniyya",
   "sources.qurancomplex.by": "Cibiyar Sarki Fahd ta Buga Alƙur'ani Mai Girma",
-  "sources.qurancomplex.take": "Nassin Usmaniyya na Mus'hafi a ruwayoyin Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri da Shu'ba, da rubutun haruffan Cibiyar, don yanayin «Shafi»; da rubutun haruffan «Hafs na Usmaniyya» don nassin karatu; da «Hafs Nastaleeq» (sigar 0.10), nassi da rubutun haruffa, don Mus'hafin Indo-Pak",
+  "sources.qurancomplex.take": "Nassin Usmaniyya na Mus'hafi a ruwayoyin Hafs, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, al-Susi da Shu'ba, da rubutun haruffan Cibiyar, don yanayin «Shafi»; da rubutun haruffan «Hafs na Usmaniyya» don nassin karatu; da «Hafs Nastaleeq» (sigar 0.10), nassi da rubutun haruffa, don Mus'hafin Indo-Pak",
   "sources.qurancomplex.published": "Cibiyar Sarki Fahd ta Buga Alƙur'ani Mai Girma",
   "sources.qurancomplex.terms": "Lasisin da ke cikin fayilolin rubutun haruffan Cibiyar: amfani, kwafi da rarrabawa kyauta, ba a taɓa sayarwa ko gyarawa ba. Don haka rubutun haruffa da nassi kamar yadda Cibiyar ta wallafa su ne, ba tare da canji ba.",
   "sources.qf.take": "Rubutun haruffan shafukan Mus'hafin Madina tare da layukansa, da karatuttukan makarantan da lokutansu suka kasa wucewa bincike a majiyarmu ta farko, tare da lokutan ayoyinsu",
@@ -2524,5 +2525,39 @@
   "stop": "Tsaya",
   "channel": "{p}: {s}",
   "sources": "Rakodin kiran sallah, duk an wallafa su da lasisi a buɗe kamar yadda yake a shafukansu:"
+ },
+ "web/src/quran/qiraat-strings.ts#QIRAAT": {
+  "open": "Kira’o’i",
+  "title": "Kira’o’i da riwayoyi",
+  "intro": "Kowace riwaya da rubutun Cibiyar Sarki Fahad ta Buga Alƙur’ani Mai Girma da kanta da harafinta na wannan riwaya, kamar yadda Cibiyar ta wallafa su.",
+  "tenNote": "Kira’o’i goma suna da riwayoyi ashirin; Cibiyar ta wallafa rubutun takwas daga cikinsu, na kira’o’i huɗu, kuma dukkan takwas ɗin suna nan.",
+  "readerOf": "Kira’ar {name}",
+  "about": "Game da wannan kira’a",
+  "diff": "Bambance-bambance da Hafs",
+  "listen": "Saurara da wannan riwaya",
+  "narrators": "Masu riwaya biyu daga gare shi",
+  "ayatCount": "Ayoyinta bisa ƙidayar wannan riwaya: {n}",
+  "pages": "Riwayar da sanadinta, daga Mus’hafin Cibiyar",
+  "pagesNone": "Cibiyar ba ta wallafa a shafinta Mus’hafin da aka buga da wannan riwaya ba, don haka babu shafukan gabatarwa a nan.",
+  "pdfLink": "Mus’hafin a shafin Cibiyar",
+  "fontLink": "Harafi da fayil na riwayar a shafin Cibiyar",
+  "licence": "Lasisin da ke cikin fayil ɗin harafin Cibiyar: amfani, kwafi da rarrabawa kyauta, ba sayarwa ba kuma ba gyarawa ba. Don haka rubutun da harafin nan kamar yadda Cibiyar ta wallafa su ne.",
+  "diffIntro": "Inda kalmomin wannan riwaya suka bambanta da na Hafs a Surar {sura}, an ƙididdige su kai tsaye kalma bayan kalma daga fayiloli biyu na Cibiyar.",
+  "levelLetters": "Haruffa",
+  "levelLettersNote": "Ana kwatanta haruffa, hamza da ƙananan haruffa, ba wasulla ko sauran alamomi ba.",
+  "levelExact": "Duk alamomi",
+  "levelExactNote": "Kowane harafi da alama kamar yadda suke a fayiloli biyu, har da bambancin sanya alamomi tsakanin fayilolin Cibiyar.",
+  "diffCount": "Wurare: {n}",
+  "diffNone": "Babu bambanci a wannan sura a wannan mataki.",
+  "ayahOf": "{name}, aya ta {n}",
+  "absent": "Babu kalma a wurinta",
+  "more": "Nuna ƙari",
+  "loading": "Ana lodawa…",
+  "failed": "Ba a iya loda fayil ɗin yanzu ba; za a sake gwadawa idan na’urar ta haɗu da intanet.",
+  "sizeNote": "Ana sauke fayil ɗin sau ɗaya ({mb} MB), sannan yana aiki ba tare da intanet ba.",
+  "listenNote": "Karatuttukan mutane da wannan riwaya kamar yadda mp3quran.net ta yi musu alama, ana kunna su daga sabobinsu idan ka danna; ba mu ajiye su.",
+  "playSura": "Saurari Surar {sura}",
+  "notInMoshaf": "Wannan sura ba ta cikin wannan rikodin.",
+  "hafs": "Hafs"
  }
 }
