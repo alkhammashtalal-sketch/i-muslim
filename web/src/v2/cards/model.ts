@@ -257,14 +257,13 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
     const g = hadith ? guarded(t.replace(LOOSE_MATN, ' ')) : (block.kind === 'quote' && block.speech) || block.kind === 'explain' ? guarded(t.replace(/[«»"“”]/g, ' ')) : inside
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, FOREIGN, a, b)))))
   }
-  // The very last resort, in the three first designs alone (Measure `words`, add-on 0072-add162 §2: no section is ever
-  // left out, and no text drawn under its least size): a part with no end, clause or pause a card holds (Ibn Kathir on
-  // 5:92, chains of narrators of 20,000 letters with no stop) is cut between two words, never inside a word nor inside an
-  // ayah quoted in it ({…}, ﴿…﴾), and its card says «يتبع» (draw.ts). An ayah itself is never cut so.
-  if (speech && words) {
-    const g = guarded(t.replace(/[«»"“”()[\]]/g, ' '))
-    spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, /\s+/g, a, b)))))
-  }
+  // The very last resort (Measure `words`, add-on 0072-add162 §2: no section is ever left out, and no text drawn under
+  // its least size): a part with no end, clause or pause a card holds (Ibn Kathir on 5:92, chains of narrators of 20,000
+  // letters with no stop) is cut between two words, never inside a word, and its card says «يتبع» (draw.ts). Only
+  // between words outside every quotation (add-on 0072-add163 §٤ fix 7): never inside a hadith or a saying quoted in it
+  // («…», "…", “…”), an ayah quoted in it ({…}, ﴿…﴾, Ibn Kathir's (…)) nor a reference ([…]); a hadith's own matn as
+  // its rules allow (openMatn). An ayah itself is never cut so.
+  if (speech && words) spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, inside, /\s+/g, a, b)))))
   return spans.filter(([a, b]) => b > a)
 }
 
