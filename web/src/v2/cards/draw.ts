@@ -26,7 +26,7 @@ import { floorPx, minPx, SAFE, type TextRole } from './legible'
 import { cardsStrings } from './strings'
 import { drawStoreQr, qrCount } from './qr'
 import { drawPanel, ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, panelShape, type IllShape, type Panel, type Rect } from './illuminated'
-import { kitOf } from './styles'
+import { kitOf, KITS } from './styles'
 import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look } from './styles/kit'
 import { loadFamilies } from './styles/fonts'
 // The Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the reader's own copy (CLAUDE.md §8, add-on 0072-add62 §4): it draws
@@ -42,7 +42,7 @@ import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 import { BOUAZZI, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
 import { sepOf } from '../daily/arabic-marks'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
-export { illShape } from './illuminated'
+export { illShape, panelShape } from './illuminated'
 
 const NASKH = '"Amiri Arabic", "Amiri", serif'
 /** The illuminated designs' two faces, registered by loadFonts under names of their own. */
@@ -1793,8 +1793,9 @@ export async function loadKit(style: Style, deck: Deck, opt: CardOpts = DEFAULT_
   }
 }
 
-/** The app's own faces and the art designs' (always), and the faces of `style` (its kit: on demand). */
-export async function loadFonts(deck: Deck, chrome = '', style: Style = 'manuscript', opt: CardOpts = DEFAULT_OPTS, cover = false) {
+/** The app's own faces and the art designs' (always), and the faces of `style` (its kit: on demand); with no style,
+ *  every kit's (the checks and the review's shots draw every design; the builder always names the one it draws). */
+export async function loadFonts(deck: Deck, chrome = '', style?: Style, opt: CardOpts = DEFAULT_OPTS, cover = false) {
   const sample = sampleOf(deck, chrome)
   try {
     await Promise.all([
@@ -1804,7 +1805,7 @@ export async function loadFonts(deck: Deck, chrome = '', style: Style = 'manuscr
       document.fonts.load(`600 30px ${UI}`, sample),
       // The illuminated designs' faces, registered, then loaded by name.
       loadIllFaces().then(() => Promise.all([HAFS, KATIBEH, SCHEHERAZADE, REEM_KUFI, BOUAZZI].map((f) => document.fonts.load(`40px ${f}`, sample)))),
-      loadKit(style, deck, opt, chrome, cover),
+      ...(style ? [style] : (Object.keys(KITS) as Style[])).map((st) => loadKit(st, deck, opt, chrome, cover)),
     ])
   } catch {
     // fonts unavailable: the canvas falls back to the system's

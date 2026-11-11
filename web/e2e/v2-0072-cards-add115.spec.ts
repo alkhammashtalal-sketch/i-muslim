@@ -41,7 +41,7 @@ test('§1 (add-on 0072-add162 §2) al-Saʿdi on Ayat al-Dayn kept with the rest:
   await expect(page.getByTestId('cards-save')).toBeEnabled()
   await expect(page.getByTestId('cards-share')).toBeEnabled()
   // the story: one run, no posts
-  await sheet.getByRole('tab', { name: 'قصة', exact: true }).click()
+  await sheet.getByRole('tab', { name: 'قصة إنستغرام', exact: true }).click()
   await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-shape', 'story')
   await expect(page.getByTestId('cards-posts')).toHaveCount(0)
 })
@@ -91,7 +91,8 @@ test('§2 one size a section: Ayat al-Kursi’s cards and al-Saʿdi’s at one s
       expect(new Set(f.scales[id]).size, `${f.form} ${id} scales: ${f.scales[id].join(' ')}`).toBe(1)
     }
     // the cut Kursi's cards at one size; in a design drawn from the art the short ayah alone is larger than they are
-    if (!['manuscript', 'paper', 'geometry'].includes(f.form)) expect(f.ikhlas, f.form).toBeGreaterThan(Number(f.sizes.ayah[0].split('/')[0]))
+    // (the seven drawn from the art grow a short ayah alone; the ten of ./styles draw it at its size, add-on 0072-add163 §٤)
+    if (['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(f.form)) expect(f.ikhlas, f.form).toBeGreaterThan(Number(f.sizes.ayah[0].split('/')[0]))
   }
   test.info().annotations.push({ type: 'sizes', description: JSON.stringify(r) })
 })

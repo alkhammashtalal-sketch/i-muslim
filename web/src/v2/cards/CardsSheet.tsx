@@ -151,7 +151,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       if (!alive) return
       setDeck(d ?? null)
       if (!d) return
-      await loadFonts(d) // before any measure
+      await loadFonts(d, '', 'manuscript') // before any measure (the other designs' faces when chosen)
       // the designs the set falls back to, the last resort (their faces with the sheet)
       await Promise.all(FALLBACK.map((st) => loadKit(st, d, { size: 'normal', urdu: 'nastaliq' })))
       if (!alive) return
