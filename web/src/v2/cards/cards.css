@@ -54,7 +54,8 @@
   scroll-snap-align: center;
   background: var(--track);
 }
-.cd-thumb[data-shape='story'] {
+.cd-thumb[data-shape='story'],
+.cd-thumb[data-shape='snap'] {
   aspect-ratio: 9 / 16;
 }
 .cd-thumb[data-shape='square'] {
@@ -220,9 +221,29 @@
 /* The designs, each with its cover small (add-on 0072-add39; the two illuminated ones, add-on 0072-add104 §1): three a row. */
 .cd-styles {
   display: grid;
-  /* the ten designs in two rows of five (add-on 0072-add107 §1) */
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  /* the twenty designs (add-on 0072-add163 §٤): two rows that scroll sideways, three covers and a part of the fourth in
+     view on a phone 390 wide, so the scroll shows itself */
+  grid-template-rows: repeat(2, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * 6px) / 3.4);
   gap: 6px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  padding-bottom: 6px;
+}
+.cd-styles > .cd-style {
+  scroll-snap-align: start;
+}
+/* «حجم الخط في الكروت» and «خط الأردو»: the option's name over its choices */
+.cd-opt {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cd-opt-name {
+  font-size: 0.875rem;
+  color: var(--text);
 }
 .cd-style {
   display: flex;
@@ -269,7 +290,9 @@
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
 }
 .cd-chosen img[data-shape='story'],
-.cd-chosen-wait[data-shape='story'] {
+.cd-chosen-wait[data-shape='story'],
+.cd-chosen img[data-shape='snap'],
+.cd-chosen-wait[data-shape='snap'] {
   aspect-ratio: 9 / 16;
   max-width: 160px;
 }
@@ -301,7 +324,9 @@
   background: var(--track);
 }
 .cd-style img[data-shape='story'],
-.cd-style-wait[data-shape='story'] {
+.cd-style-wait[data-shape='story'],
+.cd-style img[data-shape='snap'],
+.cd-style-wait[data-shape='snap'] {
   aspect-ratio: 9 / 16;
   max-width: 72px;
 }
