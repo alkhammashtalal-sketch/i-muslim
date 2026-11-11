@@ -383,7 +383,10 @@
    ],
    "translit": "ghayruh",
    "render": "andere",
-   "back": "others"
+   "back": "others",
+   "forms": [
+    "anderen"
+   ]
   },
   "book.kubra": {
    "ar": "في الكبرى",
@@ -647,13 +650,19 @@
    "ar": "بعضه",
    "translit": "baʿḍah",
    "render": "einen Teil davon",
-   "back": "part of it"
+   "back": "part of it",
+   "forms": [
+    "ein Teil davon"
+   ]
   },
   "part.first": {
    "ar": "أوله",
    "translit": "awwalah",
    "render": "seinen Anfang",
-   "back": "its beginning"
+   "back": "its beginning",
+   "forms": [
+    "seinem Anfang"
+   ]
   },
   "part.last": {
    "ar": "آخره",
@@ -683,7 +692,10 @@
    "ar": "الصحيحين",
    "translit": "al-Ṣaḥīḥayn",
    "render": "den beiden Sahih-Werken (al-Bukhari und Muslim)",
-   "back": "the two Sahihs (al-Bukhari and Muslim)"
+   "back": "the two Sahihs (al-Bukhari and Muslim)",
+   "forms": [
+    "die beiden Sahih-Werke (al-Bukhari und Muslim)"
+   ]
   },
   "basis.agreed": {
    "ar": "أصله متفق عليه",
@@ -906,7 +918,7 @@
    "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
    "render": "Authentisch durch seine Ketten und seine stützenden Überlieferungen",
    "back": "Authentic (sahih) through its chains and its supporting narrations",
-   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
+   "note": "added after the first independent review (the supporting narrations, shawahid, were dropped when this was rendered as g.sahihTuruq); reviewed in the second independent review (sonnet-independent)."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",

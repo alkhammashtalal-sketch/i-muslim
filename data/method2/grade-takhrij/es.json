@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 141,
-  "reviewed": 136,
+  "reviewed": 141,
   "freeNotes": 4,
   "untranslated": 0,
   "humanGrade": 1955,
@@ -846,8 +846,8 @@
    "tr": "Auténtico por sus cadenas y sus narraciones de apoyo",
    "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
    "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -934,8 +934,8 @@
    "backTranslation": "The first hadith: Agreed upon (by al-Bukhari and Muslim), the wording is that of Muslim; al-Bukhari narrated its beginning, and narrated its end from Aishah (may Allah be pleased with her).\nThe second hadith: Agreed upon (by al-Bukhari and Muslim)",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -1452,8 +1452,8 @@
    "backTranslation": "Narrated by al-Daraqutni; al-Bayhaqi and Abd al-Razzaq have it with its meaning",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -1598,8 +1598,8 @@
    "backTranslation": "Narrated by Muslim in the wording «من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»; the wording given here is that of Ahmad",
    "keptArabic": ["«من صلى الصبح فهو في ذمة الله، فلا يطلبنكم الله من ذمته بشيء فيدركه فيكبه في نار جهنم»"],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -1696,8 +1696,8 @@
    "backTranslation": "Agreed upon (by al-Bukhari and Muslim); Muslim also narrated it as the words of the Prophet (peace and blessings be upon him)",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
