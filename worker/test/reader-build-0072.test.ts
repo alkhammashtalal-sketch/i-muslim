@@ -193,7 +193,8 @@ describe('memorisation on ts-fsrs (add130 §1.1)', () => {
     const due = hifz.rate(50, hifz.GRADES[2], now)
     expect(due.getTime()).toBe(good)
     expect(hifz.isInPlan(50)).toBe(true)
-    expect(JSON.parse(localStorage.getItem('imuslim.hifz.v1')!).cards['50']).toBeTruthy()
+    // since 1.3 the cards are kept one key a juz, for iCloud (add-on 0072-add163 §٢.8; worker/test/wird-0072.test.ts)
+    expect(JSON.parse(localStorage.getItem('imuslim.hifz.j03.v1')!).cards['50']).toBeTruthy()
   })
   it('the plan: due first; the due line shows on the day, hidden for that day with a tap; removing leaves nothing', () => {
     const now = new Date('2026-11-04T08:00:00Z')
