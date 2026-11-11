@@ -587,6 +587,15 @@ const toneOf = (deck: Deck, sectionTone: Tone | undefined) => sectionTone ?? dec
 let scratch: CanvasRenderingContext2D | null = null
 const measureCtx = () => (scratch ??= document.createElement('canvas').getContext('2d')!)
 
+/** A piece as measured: a part of a cut ayah with its «٨ من ٩» beside its place (the tag drawn with it takes room: the
+ *  place's line could wrap and the card not hold it, add-on 0072-add162 §1, where no smaller size is left to try). */
+const pieceOf = (block: Block, text: string, first: boolean): Piece => {
+  const cut = block.kind === 'ayah' && text.trim() !== block.text.trim()
+  // and as drawn: the ayah's number on its last part alone (its ornament's ink is not a last line's)
+  const last = !cut || block.text.trimEnd().endsWith(text.trimEnd())
+  return { block, text, part: cut ? 8 : 1, parts: cut ? 9 : 1, first, last, units: 1 }
+}
+
 /** The measures of each set, by design and size, while no face has loaded since (see fontGen): one Measure for the
  *  default choice, the sections left out and the set, so a piece measured for one is not measured again for another. */
 const measures = new WeakMap<Deck, { gen: number; byForm: Map<string, Measure> }>()
@@ -621,7 +630,7 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     words: !d.ill,
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
-        const rows = rowsOf(ctx, deck, { block, text, part: 1, parts: 1, first, last: true, units: 1 }, d, 1, section.heading, toneOf(deck, section.tone))
+        const rows = rowsOf(ctx, deck, pieceOf(block, text, first), d, 1, section.heading, toneOf(deck, section.tone))
         const [top, bot] = inkOver([rows])
         return rowsHeight(rows) + top + bot
       }),
@@ -630,7 +639,7 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     // leaf's specks), else as scaleFor finds (add-on 0072-add134: one measure, not twenty, for a text that fits drawn smaller).
     fits: (block, text, first, section) =>
       once(fitting, block, keyOf(text, first, section), () => {
-        const piece: Piece = { block, text, part: 1, parts: 1, first, last: true, units: 1 }
+        const piece = pieceOf(block, text, first)
         const tone = toneOf(deck, section.tone)
         const rows = [rowsOf(ctx, deck, piece, d, smallestOf(d), section.heading, tone, true)]
         if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
