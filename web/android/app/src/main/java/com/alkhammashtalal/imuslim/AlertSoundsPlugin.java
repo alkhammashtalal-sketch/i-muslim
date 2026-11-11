@@ -241,7 +241,9 @@ public class AlertSoundsPlugin extends Plugin {
                     }
                     continue;
                 }
-                NotificationChannel ch = new NotificationChannel(id, label, silent && !o.optBoolean("vibrate", false) ? NotificationManager.IMPORTANCE_DEFAULT : NotificationManager.IMPORTANCE_HIGH);
+                NotificationChannel ch = new NotificationChannel(id, label, NotificationManager.IMPORTANCE_HIGH);
+                // «صامت»: the notification shows without popping over the screen.
+                if (silent && !o.optBoolean("vibrate", false)) ch.setImportance(NotificationManager.IMPORTANCE_DEFAULT);
                 ch.setSound(sound, sound == null ? null : attrs);
                 ch.enableVibration(!silent || o.optBoolean("vibrate", false));
                 if (silent && o.optBoolean("vibrate", false)) ch.setVibrationPattern(new long[] {0, 400, 200, 400});
