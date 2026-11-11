@@ -697,7 +697,9 @@
   "credit": "Rezitation: mp3quran.net",
   "creditNamed": "Rezitiert von {name} · mp3quran.net",
   "reciter": "Rezitator",
-  "nowAyah": "Vers {n}"
+  "nowAyah": "Vers {n}",
+  "wholeOnly": "Nur die ganze Sure, ohne Verfolgung der Verse",
+  "wholeGroup": "Rezitationen ganzer Suren"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Schriften der Mushaf-Seiten von"
@@ -2331,6 +2333,11 @@
   "sources.photo-alahmad.take": "Sein Foto auf der Seite der Rezitatoren, im Hörbereich und in den Einstellungen, auf Kopf und Schultern zugeschnitten und auf weißen Hintergrund gesetzt",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, über Wikimedia Commons",
+  "sources.photo-minshawi.name": "Foto von Scheich Muhammad Siddiq al-Minschawi",
+  "sources.photo-minshawi.take": "Sein Foto auf der Seite der Rezitatoren, im Hörbereich und in den Einstellungen, auf Kopf und Schultern zugeschnitten und auf weißen Hintergrund gesetzt",
+  "sources.photo-minshawi.prepared": "Unbekannter Urheber",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Unbekannter Urheber, gemeinfrei (Ägypten), über Wikimedia Commons",
   "sources.adhan.take": "Gebetszeiten nach der Umm-al-Qura-Methode und die Qibla-Richtung",
   "sources.wmm.name": "Weltmagnetfeldmodell",
   "sources.wmm.take": "Korrigiert den Kompass auf dem Qibla-Bildschirm von magnetisch Nord auf geografisch Nord",

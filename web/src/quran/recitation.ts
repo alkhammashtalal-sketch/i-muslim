@@ -1,5 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import config from '../config/recitation.json'
+import more from '../config/recitation-more.json'
 import RECITER_NAMES from '../config/reciter-names.json'
 import meta from '../v2/reading/quran-meta.json'
 import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfGone, qfTimingUrl, rememberQfReciter, rememberedQfReciters } from './downloads'
@@ -13,11 +14,12 @@ import { getQfExtras } from './qf-extras'
 // no machine voice ever reads an ayah stays as it is. Since command 19 (Talal, 6 October) voice conversation, which
 // the user chose, may play an ayah of its reply here (reciteRange); typing never does.
 
-type Timing = { sura: number; read: number; audio: string; ayat: [number, number, number][]; words?: Record<string, [number, number, number][]> }
+type Timing = { sura: number; read: number; audio: string; ayat: [number, number, number][]; words?: Record<string, [number, number, number][]>; whole?: true }
 export type Range = { sura: number; from: number; to: number }
+/** `whole`: a whole sura played with no ayah timing (add-on 0072-add160 §ب3): `aya` is 0 then, and no ayah is lit. */
 export type RecitationState =
   | { status: 'idle' }
-  | (Range & { status: 'loading' | 'playing' | 'paused'; aya: number })
+  | (Range & { status: 'loading' | 'playing' | 'paused'; aya: number; whole?: true })
   | (Range & { status: 'error' })
 
 /** Rule 14 (no person's name in the app) has one exception, the reciter (Talal, 6 October 09:58: «يفضل يكتب اسم
@@ -29,8 +31,15 @@ export const recitationSite = config.site
 // `qf`: a reciter from Quran Foundation (add-on 0072-add71 §1), listed only while our server has them on
 // (GET /api/qf/reciters, worker/src/qf-extras.ts), his audio and timings through our server, credited to QF;
 // `offline`: whether he can be downloaded (through QF's Content Sync only).
-export type Reciter = { read: number; name: { ar: string; en: string | null }; server: string; suras: number[]; qf?: number; offline?: boolean }
-export const RECITERS = config.reciters as Reciter[]
+// `whole` (add-on 0072-add160 §ب3, web/src/config/recitation-more.json): the suras mp3quran has in his voice with no
+// timing that passed the checks, offered as a whole sura only, from its start, with no ayah lit and labelled so; a reciter
+// with no timed sura at all has `suras: []`. `riwaya` and `style`: mp3quran's labels for a reciter added there.
+// `like`: another recording of the same reciter (mp3quran's reciter id), whose photo this one shows too.
+export type Reciter = { read: number; name: { ar: string; en: string | null }; server: string; suras: number[]; whole?: number[]; riwaya?: string; style?: string; like?: number; qf?: number; offline?: boolean }
+/** The reciters of web/src/config/recitation.json as they were (the first the default), then those added in 1.3. */
+export const RECITERS = [...(config.reciters as Reciter[]), ...(more.reciters as Reciter[])]
+/** A reciter added in 1.3 (recitation-more.json): heard by streaming only, nothing of his downloaded yet. */
+export const isAddedReciter = (r: Reciter) => (more.reciters as Reciter[]).some((x) => x.read === r.read)
 const KEY = 'imuslim.reciter.v1'
 let savedQf = 0 // a Quran Foundation reciter chosen before: chosen again once the list says he is there
 // A Quran Foundation reciter with suras on this device is offered from the start, offline too, so his downloads play
@@ -119,6 +128,10 @@ export const getReciter = () => reciter
 export const reciterLabel = (r: Reciter, lang: string) =>
   lang === 'ar' ? r.name.ar : ((RECITER_NAMES.names as Record<string, Record<string, string>>)[lang]?.[String(r.read)] ?? r.name.en ?? r.name.ar)
 export const hasRecitation = (sura: number) => reciter.suras.includes(sura)
+/** The chosen reciter has this sura only as a whole, with no checked ayah timing (add-on 0072-add160 §ب3). */
+export const wholeOnly = (sura: number) => !reciter.suras.includes(sura) && !!reciter.whole?.includes(sura)
+/** The whole sura can be heard in the chosen reciter's voice: timed, or as a whole only. */
+export const hasSuraRecitation = (sura: number) => hasRecitation(sura) || wholeOnly(sura)
 // A downloaded sura plays from the device (reply 0056 أ; downloads.ts), else from mp3quran's server.
 // A Quran Foundation reciter's file is the audio_url his timing came with (through our server).
 const audioUrl = (sura: number, t?: Timing) => localUrl(reciter.read, sura) ?? (reciter.qf ? (t?.audio ?? '') : `${reciter.server}${String(sura).padStart(3, '0')}.mp3`)
@@ -186,6 +199,12 @@ export function prime(sura: number): Promise<Timing> {
   const key = `${reciter.read}:${sura}`
   const have = loaded.get(key)
   if (have) return Promise.resolve(have)
+  // A sura heard as a whole only: no timing file to fetch, and none is made up.
+  if (wholeOnly(sura)) {
+    const t: Timing = { sura, read: reciter.read, audio: '', ayat: [], whole: true }
+    loaded.set(key, t)
+    return Promise.resolve(t)
+  }
   let p = pending.get(key)
   if (!p) {
     const read = reciter.read
@@ -215,6 +234,7 @@ function follow() {
   if (options.sleepUntil !== null && Date.now() >= options.sleepUntil) return sleepNow()
   const now = audio.currentTime * 1000
   if (now >= range.end) return ended()
+  if (state.whole) return // a whole sura with no timing: its end is the audio's own
   let aya = state.from
   for (const [a, s] of range.ayat) {
     if (s > now) break
@@ -297,10 +317,18 @@ let generation = 0
 
 function start(t: Timing, r: Range, quiet = false, at = r.from) {
   const gen = ++generation
-  const first = t.ayat[at - 1]
-  const last = t.ayat[Math.min(r.to, t.ayat.length) - 1]
-  if (!first || !last) return set({ ...r, status: 'error' })
-  range = { start: first[1] / 1000, end: last[2], ayat: t.ayat, words: t.words }
+  // A whole sura with no timing (add-on 0072-add160 §ب3): from the start of the file to its end, no ayah followed.
+  const whole = t.whole ? ({ whole: true } as const) : null
+  if (whole) {
+    if (r.from !== 1 || r.to !== suraAyatCount(r.sura)) return set({ ...r, status: 'error' })
+    at = 0
+    range = { start: 0, end: Infinity, ayat: [] }
+  } else {
+    const first = t.ayat[at - 1]
+    const last = t.ayat[Math.min(r.to, t.ayat.length) - 1]
+    if (!first || !last) return set({ ...r, status: 'error' })
+    range = { start: first[1] / 1000, end: last[2], ayat: t.ayat, words: t.words }
+  }
   const a = element()
   const url = audioUrl(r.sura, t)
   // Same recording with its length known: seek. Otherwise a media fragment starts the download at the ayah, and the
@@ -322,11 +350,11 @@ function start(t: Timing, r: Range, quiet = false, at = r.from) {
   a.playbackRate = options.rate
   // A press ends any reading aloud; a recitation the reading itself starts must not end that reading.
   if (!quiet) window.dispatchEvent(new Event('recitation-start'))
-  set({ ...r, status: 'loading', aya: at })
+  set({ ...r, status: 'loading', aya: at, ...whole })
   a.play().then(
     () => {
       if (gen !== generation || state.status !== 'loading' || state.sura !== r.sura || state.from !== r.from) return
-      set({ ...r, status: 'playing', aya: at })
+      set({ ...r, status: 'playing', aya: at, ...whole })
       frame = requestAnimationFrame(loop)
     },
     () => {
@@ -338,6 +366,9 @@ function start(t: Timing, r: Range, quiet = false, at = r.from) {
 /** Plays ayat `from`..`to` of a sura (starting at ayah `at` inside that range). Call it from the user's press only. */
 export function play(sura: number, from: number, to: number, quiet = false, at = from) {
   stop()
+  // Nothing in this voice for this sura (a sura the chosen reciter does not have), or only the whole sura: a part of it
+  // cannot be played, and nothing is guessed.
+  if (!hasRecitation(sura) && !(wholeOnly(sura) && from === 1 && to === suraAyatCount(sura))) return
   byReading = quiet
   const r = { sura, from, to }
   const t = loaded.get(`${reciter.read}:${sura}`)
@@ -390,6 +421,8 @@ function ended() {
   if (was.from !== 1 || was.to !== suraAyatCount(was.sura) || was.sura >= 114) return
   const next = was.sura + 1
   play(next, 1, suraAyatCount(next))
+  // A next sura this voice does not have: nothing plays, and the page stays where it is.
+  if (getRecitation().status === 'idle') return
   window.dispatchEvent(new CustomEvent('recitation-next-sura', { detail: { sura: next } }))
 }
 
@@ -440,7 +473,7 @@ export function setSleep(minutes: SleepMinutes) {
 
 /** The previous or the next ayah of the range on, from its start; a memorising repeat goes on. */
 export function stepAyah(d: 1 | -1) {
-  if (state.status === 'idle' || state.status === 'error') return
+  if (state.status === 'idle' || state.status === 'error' || state.whole) return
   const at = Math.min(state.to, Math.max(state.from, state.aya + d))
   if (at === state.aya && state.status !== 'paused') return
   const h = onEnd
@@ -471,8 +504,9 @@ export function setReciter(read: number) {
   for (const f of reciterListeners) f()
   if (was.status === 'idle' || was.status === 'error') return
   if (byReading) return stop()
-  // The same range, from the ayah that was being recited.
-  play(was.sura, was.from, was.to, false, was.aya)
+  // The same range, from the ayah that was being recited (from the sura's start when either voice has it whole only);
+  // play() stops when the new voice cannot recite that range.
+  play(was.sura, was.from, was.to, false, was.whole || wholeOnly(was.sura) ? was.from : was.aya)
 }
 
 export function useReciter(): Reciter {

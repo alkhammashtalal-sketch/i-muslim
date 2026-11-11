@@ -698,7 +698,9 @@
   "credit": "Đọc tụng: mp3quran.net",
   "creditNamed": "Do {name} đọc · mp3quran.net",
   "reciter": "Qari",
-  "nowAyah": "Câu {n}"
+  "nowAyah": "Câu {n}",
+  "wholeOnly": "Chỉ cả Surah, không theo dõi từng câu Kinh",
+  "wholeGroup": "Đọc trọn Surah"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Phông chữ trang Mushaf từ"
@@ -2320,6 +2322,11 @@
   "sources.photo-alahmad.take": "Ảnh của ông trên trang các Qari, trong phần nghe và trong cài đặt, được cắt đến đầu và vai và đặt trên nền trắng",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, qua Wikimedia Commons",
+  "sources.photo-minshawi.name": "Ảnh của Sheikh Muhammad Siddiq Al-Minshawi",
+  "sources.photo-minshawi.take": "Ảnh của ông trên trang các Qari, trong phần nghe và trong cài đặt, được cắt đến đầu và vai và đặt trên nền trắng",
+  "sources.photo-minshawi.prepared": "Tác giả không rõ",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Tác giả không rõ, phạm vi công cộng (Ai Cập), qua Wikimedia Commons",
   "sources.adhan.take": "Giờ lễ nguyện theo phương pháp Umm al-Qura, và hướng Qiblah",
   "sources.wmm.name": "Mô hình Từ trường Thế giới",
   "sources.wmm.take": "Hiệu chỉnh la bàn từ hướng bắc từ trường sang hướng bắc thực trên màn hình Qiblah",

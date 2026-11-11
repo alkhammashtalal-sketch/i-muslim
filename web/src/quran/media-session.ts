@@ -11,12 +11,14 @@ import { arabicDigits, numFmt } from './format'
 
 type Names = Map<number, string>
 
-/** The lock screen's title: «سورة البقرة · ٢٥٥» in Arabic, «Surah 2 · 255» in the other interfaces. */
+/** The lock screen's title: «سورة البقرة · ٢٥٥» in Arabic, «Surah 2 · 255» in the other interfaces; the sura alone
+ *  for a whole sura with no ayah timing. */
 export function nowPlayingTitle(sura: number, aya: number, lang: string, names: Names | null): string {
-  if (lang === 'ar') return `سورة ${names?.get(sura) ?? arabicDigits(sura)} · ${arabicDigits(aya)}`
+  // aya 0: a whole sura heard with no ayah timing (add-on 0072-add160 §ب3), named by the sura alone.
+  if (lang === 'ar') return `سورة ${names?.get(sura) ?? arabicDigits(sura)}${aya ? ` · ${arabicDigits(aya)}` : ''}`
   const num = numFmt(isLang(lang) ? lang : 'en')
   const t = STRINGS[isLang(lang) ? lang : 'en']
-  return `${t.suraNum.replace('{n}', num(sura))} · ${num(aya)}`
+  return `${t.suraNum.replace('{n}', num(sura))}${aya ? ` · ${num(aya)}` : ''}`
 }
 
 /** The lock screen's second line: the reciter's name when the one switch SHOW_RECITER_NAME allows it (rule 14's

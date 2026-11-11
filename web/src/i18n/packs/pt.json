@@ -732,7 +732,9 @@
   "credit": "Recitação: mp3quran.net",
   "creditNamed": "Recitado por {name} · mp3quran.net",
   "reciter": "Recitador",
-  "nowAyah": "Versículo {n}"
+  "nowAyah": "Versículo {n}",
+  "wholeOnly": "Apenas a surata inteira, sem acompanhar os versículos",
+  "wholeGroup": "Recitações de suratas inteiras"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Fontes das páginas do Mushaf de"
@@ -2378,6 +2380,11 @@
   "sources.photo-alahmad.take": "A sua foto na página dos recitadores, na seção de escuta e nas configurações, recortada na cabeça e nos ombros e colocada sobre um fundo branco",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, via Wikimedia Commons",
+  "sources.photo-minshawi.name": "Foto do Sheikh Muhammad Siddiq Al-Minshawi",
+  "sources.photo-minshawi.take": "A sua foto na página dos recitadores, na seção de escuta e nas configurações, recortada na cabeça e nos ombros e colocada sobre um fundo branco",
+  "sources.photo-minshawi.prepared": "Autor desconhecido",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Autor desconhecido, domínio público (Egito), via Wikimedia Commons",
   "sources.adhan.take": "Horários de oração pelo método Umm al-Qura, e a direção da qibla",
   "sources.wmm.name": "Modelo Magnético Mundial",
   "sources.wmm.take": "Corrige a bússola do norte magnético para o norte verdadeiro na tela da qibla",

@@ -613,7 +613,9 @@
   "credit": "Tilavət: mp3quran.net",
   "creditNamed": "Qari: {name} · mp3quran.net",
   "reciter": "Qari",
-  "nowAyah": "Ayə {n}"
+  "nowAyah": "Ayə {n}",
+  "wholeOnly": "Yalnız surənin tamamı, ayələri izləmədən",
+  "wholeGroup": "Surənin tamamının tilavəti"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Müshəf səhifələrinin şriftləri:"
@@ -2247,6 +2249,11 @@
   "sources.photo-alahmad.take": "Onun şəkli qarilər səhifəsində, dinləmə bölməsində və ayarlarda, baş və çiyinlərə qədər kəsilib və ağ fon üzərinə qoyulub",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, Wikimedia Commons vasitəsilə",
+  "sources.photo-minshawi.name": "Şeyx Məhəmməd Siddiq Minşavinin şəkli",
+  "sources.photo-minshawi.take": "Onun şəkli qarilər səhifəsində, dinləmə bölməsində və ayarlarda, baş və çiyinlərə qədər kəsilib və ağ fon üzərinə qoyulub",
+  "sources.photo-minshawi.prepared": "Naməlum müəllif",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Naməlum müəllif, ictimai mülkiyyət (Misir), Wikimedia Commons vasitəsilə",
   "sources.adhan.take": "Ümmül-Qura üsulu ilə namaz vaxtları və qiblə istiqaməti",
   "sources.wmm.name": "Dünya Maqnit Modeli",
   "sources.wmm.take": "Qiblə ekranında kompası maqnit şimalından həqiqi şimala düzəldir",

@@ -631,7 +631,9 @@
   "credit": "Akhriska: mp3quran.net",
   "creditNamed": "Codka {name} · mp3quran.net",
   "reciter": "Akhriste",
-  "nowAyah": "Aayadda {n}"
+  "nowAyah": "Aayadda {n}",
+  "wholeOnly": "Suuradda oo dhan oo keliya, iyadoon aayadaha la raacin",
+  "wholeGroup": "Akhriska suuradda oo dhan"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Farta bogagga Musxafka waxaa laga keenay"
@@ -2265,6 +2267,11 @@
   "sources.photo-alahmad.take": "Sawirkiisa bogga akhristayaasha, qaybta dhegeysiga iyo dejinta, oo la jaray ilaa madaxa iyo garbaha lana dul dhigay asal cad",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, iyadoo loo marayo Wikimedia Commons",
+  "sources.photo-minshawi.name": "Sawirka Sheekh Maxamed Siddiiq Al-Minshaawi",
+  "sources.photo-minshawi.take": "Sawirkiisa bogga akhristayaasha, qaybta dhegeysiga iyo dejinta, oo la jaray ilaa madaxa iyo garbaha lana dul dhigay asal cad",
+  "sources.photo-minshawi.prepared": "Qoraa aan la aqoon",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Qoraa aan la aqoon, hanti guud (Masar), iyadoo loo marayo Wikimedia Commons",
   "sources.adhan.take": "Waqtiyada salaadda habka Ummul Qura, iyo jihada qiblada",
   "sources.wmm.name": "Moodeelka Birlabta Adduunka",
   "sources.wmm.take": "Wuxuu jiheeyaha ka saxaa waqooyiga birlabta una beddelaa waqooyiga dhabta ah shaashadda qiblada",

@@ -592,7 +592,9 @@
   "credit": "تلاوت: mp3quran.net",
   "creditNamed": "د {name} په غږ · mp3quran.net",
   "reciter": "قاري",
-  "nowAyah": "آیت {n}"
+  "nowAyah": "آیت {n}",
+  "wholeOnly": "یوازې بشپړ سورت، د آیتونو له تعقیب پرته",
+  "wholeGroup": "د بشپړ سورت تلاوت"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "د مصحف د مخونو فونټونه له"
@@ -2226,6 +2228,11 @@
   "sources.photo-alahmad.take": "د هغه انځور د قاریانو په مخ، د اورېدو په برخه او په ترتیباتو کې، تر سر او اوږو پرې شوی او په سپینه شالید ایښودل شوی",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná، CC BY-SA 4.0، د Wikimedia Commons له لارې",
+  "sources.photo-minshawi.name": "د شیخ محمد صدیق منشاوي انځور",
+  "sources.photo-minshawi.take": "د هغه انځور د قاریانو په مخ، د اورېدو په برخه او په ترتیباتو کې، تر سر او اوږو پرې شوی او په سپینه شالید ایښودل شوی",
+  "sources.photo-minshawi.prepared": "نامعلوم لیکوال",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "نامعلوم لیکوال، عامه ملکیت (مصر)، د Wikimedia Commons له لارې",
   "sources.adhan.take": "د ام القرى په طریقه د لمانځه وختونه، او د قبلې لوری",
   "sources.wmm.name": "نړیوال مقناطیسي ماډل",
   "sources.wmm.take": "د قبلې په پرده کې قطب‌نما له مقناطیسي شمال څخه ریښتیني شمال ته سموي",

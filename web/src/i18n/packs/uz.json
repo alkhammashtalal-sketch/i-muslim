@@ -598,7 +598,9 @@
   "credit": "Тиловат: mp3quran.net",
   "creditNamed": "Қори: {name} · mp3quran.net",
   "reciter": "Қори",
-  "nowAyah": "{n}-оят"
+  "nowAyah": "{n}-оят",
+  "wholeOnly": "Фақат тўлиқ сура, оятларни кузатмасдан",
+  "wholeGroup": "Тўлиқ сура тиловати"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "Мусҳаф саҳифалари шрифтлари манбаси"
@@ -2232,6 +2234,11 @@
   "sources.photo-alahmad.take": "Унинг сурати қорилар саҳифасида, тинглаш бўлимида ва созламаларда, бош ва елкагача кесилган ва оқ фонга қўйилган",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná, CC BY-SA 4.0, Wikimedia Commons орқали",
+  "sources.photo-minshawi.name": "Шайх Муҳаммад Сиддиқ Миншовий сурати",
+  "sources.photo-minshawi.take": "Унинг сурати қорилар саҳифасида, тинглаш бўлимида ва созламаларда, бош ва елкагача кесилган ва оқ фонга қўйилган",
+  "sources.photo-minshawi.prepared": "Номаълум муаллиф",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "Номаълум муаллиф, жамоат мулки (Миср), Wikimedia Commons орқали",
   "sources.adhan.take": "Умм ал-Қуро усулида намоз вақтлари ва қибла йўналиши",
   "sources.wmm.name": "Жаҳон магнит модели",
   "sources.wmm.take": "Қибла экранида компасни магнит шимолидан ҳақиқий шимолга тузатади",

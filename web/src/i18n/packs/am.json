@@ -592,7 +592,9 @@
   "credit": "ቂርኣት፦ mp3quran.net",
   "creditNamed": "ቃሪእ፦ {name} · mp3quran.net",
   "reciter": "ቃሪእ",
-  "nowAyah": "አንቀጽ {n}"
+  "nowAyah": "አንቀጽ {n}",
+  "wholeOnly": "ሙሉ ሱራ ብቻ፣ አንቀጾችን ሳይከተል",
+  "wholeGroup": "የሙሉ ሱራ ንባብ"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "የሙስሐፍ ገጽ ቅርጸ-ቁምፊዎች ምንጭ፦"
@@ -2226,6 +2228,11 @@
   "sources.photo-alahmad.take": "ምስላቸው በቃሪኡ ገጽ፣ በማዳመጫው ክፍልና በቅንብሮች ውስጥ፣ እስከ ራስና ትከሻ ተቆርጦ በነጭ ጀርባ ላይ",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná፣ CC BY-SA 4.0፣ Wikimedia Commons በኩል",
+  "sources.photo-minshawi.name": "የሸይኽ ሙሐመድ ሲዲቅ አል-ሚንሻዊ ምስል",
+  "sources.photo-minshawi.take": "ምስላቸው በቃሪኡ ገጽ፣ በማዳመጫው ክፍልና በቅንብሮች ውስጥ፣ እስከ ራስና ትከሻ ተቆርጦ በነጭ ጀርባ ላይ",
+  "sources.photo-minshawi.prepared": "ያልታወቀ ደራሲ",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "ያልታወቀ ደራሲ፣ የሕዝብ ንብረት (ግብጽ)፣ Wikimedia Commons በኩል",
   "sources.adhan.take": "በኡሙል ቁራ ዘዴ የሶላት ሰዓታት ስሌትና የቂብላ አቅጣጫ",
   "sources.wmm.name": "የዓለም መግነጢሳዊ ሞዴል",
   "sources.wmm.take": "በቂብላ ማያ ገጹ ላይ ኮምፓሱን ከመግነጢሳዊ ሰሜን ወደ እውነተኛ ሰሜን ማስተካከል",

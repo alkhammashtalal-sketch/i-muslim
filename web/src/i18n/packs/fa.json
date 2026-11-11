@@ -591,7 +591,9 @@
   "credit": "تلاوت: mp3quran.net",
   "creditNamed": "با صدای {name} · mp3quran.net",
   "reciter": "قاری",
-  "nowAyah": "آیهٔ {n}"
+  "nowAyah": "آیهٔ {n}",
+  "wholeOnly": "فقط سورهٔ کامل، بدون دنبال‌کردن آیه‌ها",
+  "wholeGroup": "تلاوت سورهٔ کامل"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "قلم‌های صفحه‌های مصحف از"
@@ -2225,6 +2227,11 @@
   "sources.photo-alahmad.take": "عکس او در صفحهٔ قاریان، در بخش شنیدن و در تنظیمات، که تا سر و شانه بریده شده و روی زمینه‌ای سفید گذاشته شده است",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná، CC BY-SA 4.0، از طریق Wikimedia Commons",
+  "sources.photo-minshawi.name": "عکس شیخ محمد صدیق منشاوی",
+  "sources.photo-minshawi.take": "عکس او در صفحهٔ قاریان، در بخش شنیدن و در تنظیمات، که تا سر و شانه بریده شده و روی زمینه‌ای سفید گذاشته شده است",
+  "sources.photo-minshawi.prepared": "پدیدآورندهٔ ناشناس",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "پدیدآورندهٔ ناشناس، مالکیت عمومی (مصر)، از طریق Wikimedia Commons",
   "sources.adhan.take": "اوقات نماز به روش ام‌القری، و جهت قبله",
   "sources.wmm.name": "مدل مغناطیسی جهانی",
   "sources.wmm.take": "قطب‌نما را در صفحهٔ قبله از شمال مغناطیسی به شمال حقیقی تصحیح می‌کند",

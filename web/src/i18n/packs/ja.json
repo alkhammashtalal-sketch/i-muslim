@@ -590,7 +590,9 @@
   "credit": "読誦：mp3quran.net",
   "creditNamed": "読誦：{name} · mp3quran.net",
   "reciter": "読誦者",
-  "nowAyah": "アーヤ {n}"
+  "nowAyah": "アーヤ {n}",
+  "wholeOnly": "スーラ全体のみ（アーヤごとの追跡なし）",
+  "wholeGroup": "スーラ全体の読誦"
  },
  "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
   "": "ムスハフのページのフォントの提供元："
@@ -2212,6 +2214,11 @@
   "sources.photo-alahmad.take": "読誦者のページ、聴くセクション、設定にある写真。頭と肩までに切り抜き、白い背景に置いています",
   "sources.photo-alahmad.published": "Wikimedia Commons",
   "sources.photo-alahmad.credit": "Ayman dhū alghiná、CC BY-SA 4.0、Wikimedia Commons 経由",
+  "sources.photo-minshawi.name": "ムハンマド・スィッディーク・ミンシャーウィー師の写真",
+  "sources.photo-minshawi.take": "読誦者のページ、聴くセクション、設定にある写真。頭と肩までに切り抜き、白い背景に置いています",
+  "sources.photo-minshawi.prepared": "作者不明",
+  "sources.photo-minshawi.published": "Wikimedia Commons",
+  "sources.photo-minshawi.credit": "作者不明、パブリックドメイン（エジプト）、Wikimedia Commons 経由",
   "sources.adhan.take": "ウンム・アル＝クラー方式による礼拝時刻の計算と、キブラの方向",
   "sources.wmm.name": "世界磁気モデル",
   "sources.wmm.take": "キブラの画面で、コンパスを磁北から真北に補正します",
