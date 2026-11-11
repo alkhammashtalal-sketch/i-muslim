@@ -72,7 +72,7 @@ public class AdhanService extends Service {
             return;
         }
         // The sound is the service's own (the recording): the channel itself makes none.
-        NotificationChannel c = new NotificationChannel(CHANNEL, name == null ? "Adhan" : name, NotificationManager.IMPORTANCE_HIGH);
+        NotificationChannel c = new NotificationChannel(CHANNEL, name == null ? getString(R.string.adhan_channel) : name, NotificationManager.IMPORTANCE_HIGH);
         c.setSound(null, null);
         c.enableVibration(false);
         nm.createNotificationChannel(c);
@@ -110,7 +110,7 @@ public class AdhanService extends Service {
         String stop = intent.getStringExtra("stop");
         float volume = intent.getFloatExtra("volume", 1f);
         channel(intent.getStringExtra("channel"));
-        Notification n = notification(title == null ? "" : title, body == null ? "" : body, stop == null ? "Stop" : stop);
+        Notification n = notification(title == null ? "" : title, body == null ? "" : body, stop == null ? getString(R.string.adhan_stop) : stop);
         int type = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ? ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK : 0;
         ServiceCompat.startForeground(this, NOTIFICATION, n, type);
         File f = file == null ? null : new File(soundsDir(this), file);

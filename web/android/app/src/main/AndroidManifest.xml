@@ -48,8 +48,13 @@
 
         <!-- «الأذان كاملًا» (add-on 0072-add163 §٣.3; adhan/): an exact alarm (AdhanReceiver) starts a foreground service
              that plays the full adhan the person chose, with «إيقاف» in its notification. mediaPlayback, compared with
-             specialUse in AdhanService.java. The receiver also sets the kept alarms again after a restart, an update, or
-             the «Alarms & reminders» grant changing (it starts no service then). -->
+             specialUse in AdhanService.java. The receiver also sets the kept alarms again after a restart, an update, the
+             «Alarms & reminders» grant changing, or the clock or the time zone changing (it starts no service then; a time
+             already past is dropped, never rung late). Add-on 0072-add163 §٥ (idea #2, «never a stale time»):
+             TIME_SET and TIMEZONE_CHANGED are on Android's list of implicit broadcasts a manifest may still receive,
+             https://developer.android.com/develop/background-work/background-tasks/broadcasts/broadcast-exceptions ;
+             MY_PACKAGE_REPLACED is sent to the app itself,
+             https://developer.android.com/reference/android/content/Intent#ACTION_MY_PACKAGE_REPLACED -->
         <service
             android:name=".adhan.AdhanService"
             android:exported="false"
@@ -59,6 +64,8 @@
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
                 <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
             </intent-filter>
         </receiver>
 
@@ -116,11 +123,18 @@
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_salaf_large" />
         </receiver>
-        <!-- The widgets' own events: «+١», the next prayer time or day start, the clock or time zone changing. -->
+        <!-- The widgets' own events: «+١», the next prayer time or day start, the clock or time zone changing; and, so a
+             widget never keeps a stale time (add-on 0072-add163 §٥, idea #2), the phone's restart (alarms are cleared
+             then: «Registered alarms … will be cleared if it is turned off and rebooted»,
+             https://developer.android.com/reference/android/app/AlarmManager) and the app's update: drawn again and the
+             next change set again. The day's change needs nothing of its own: the alarm is set at each day's start
+             (Widgets.schedule), and DATE_CHANGED is not among the broadcasts a manifest may receive (link above). -->
         <receiver android:name=".widget.WidgetActions" android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.TIME_SET" />
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
 

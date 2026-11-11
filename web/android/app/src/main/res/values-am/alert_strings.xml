@@ -3,4 +3,6 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="tile_tasbih_name">ተስቢሕ +1</string>
+    <string name="adhan_stop">አቁም</string>
+    <string name="adhan_channel">ለእያንዳንዱ ሶላት የራሱ ድምፅ</string>
 </resources>

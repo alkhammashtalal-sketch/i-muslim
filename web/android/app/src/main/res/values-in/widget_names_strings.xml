@@ -10,4 +10,7 @@
     <string name="widget_salaf_name">Perkataan Salaf</string>
     <string name="widget_salaf_medium_desc">Satu perkataan Salaf setiap hari, dalam bahasa Arab</string>
     <string name="widget_salaf_large_desc">Satu perkataan Salaf setiap hari, dalam bahasa Arab</string>
+    <!-- «اضغط لقراءتها» on an ayah too long for the widget, before the app has written its labels (WidgetPainter): the
+         app's readAyah (web/src/native/widget-strings.ts). -->
+    <string name="widget_read_ayah">Ketuk untuk membacanya</string>
 </resources>

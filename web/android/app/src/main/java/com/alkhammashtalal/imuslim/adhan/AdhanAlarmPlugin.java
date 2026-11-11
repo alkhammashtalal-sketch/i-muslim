@@ -8,6 +8,7 @@ import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Build;
 import android.provider.Settings;
+import com.alkhammashtalal.imuslim.R;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
@@ -80,9 +81,9 @@ public class AdhanAlarmPlugin extends Plugin {
         JSONObject saved = new JSONObject();
         try {
             saved.put("items", items == null ? new JSONArray() : items);
-            saved.put("stop", call.getString("stop", "Stop"));
+            saved.put("stop", call.getString("stop", ctx.getString(R.string.adhan_stop)));
             saved.put("volume", call.getDouble("volume", 1.0));
-            saved.put("channel", call.getString("channel", "Adhan"));
+            saved.put("channel", call.getString("channel", ctx.getString(R.string.adhan_channel)));
         } catch (Exception ignored) {}
         int n = arm(ctx, saved);
         JSObject r = new JSObject();
@@ -129,8 +130,8 @@ public class AdhanAlarmPlugin extends Plugin {
                 extras.putExtra("file", file);
                 extras.putExtra("title", o.optString("title"));
                 extras.putExtra("body", o.optString("body"));
-                extras.putExtra("stop", saved.optString("stop", "Stop"));
-                extras.putExtra("channel", saved.optString("channel", "Adhan"));
+                extras.putExtra("stop", saved.optString("stop", ctx.getString(R.string.adhan_stop)));
+                extras.putExtra("channel", saved.optString("channel", ctx.getString(R.string.adhan_channel)));
                 extras.putExtra("volume", (float) saved.optDouble("volume", 1.0));
                 try {
                     am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pending(ctx, BASE + (o.optInt("id") & 0xFFFF), extras, PendingIntent.FLAG_UPDATE_CURRENT));

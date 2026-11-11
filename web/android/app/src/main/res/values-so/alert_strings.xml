@@ -3,4 +3,6 @@
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
     <string name="tile_tasbih_name">Tasbiix +1</string>
+    <string name="adhan_stop">Jooji</string>
+    <string name="adhan_channel">Cod u gaar ah salaad kasta</string>
 </resources>

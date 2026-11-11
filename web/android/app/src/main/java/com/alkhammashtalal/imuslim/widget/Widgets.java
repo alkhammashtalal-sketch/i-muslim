@@ -27,7 +27,8 @@ import org.json.JSONObject;
  * - the countdown to the next prayer, Android's own live timer (Chronometer), where the iPhone has its live timer;
  * - the taps: the whole widget opens its page (imuslim://…, as on the iPhone), «+١» counts, a situation opens its own.
  * They are drawn again when the app writes its data, at each prayer time and day start ahead (an alarm), when the clock
- * or the time zone changes, and every half hour (the providers' updatePeriodMillis).
+ * or the time zone changes, after the phone restarts and the app is updated (WidgetActions), while the app is open when
+ * the clock, the zone or the date changes (WidgetBridgePlugin), and every half hour (the providers' updatePeriodMillis).
  * Add-on 0072-add10 §4, «اسم الله لليوم» and «من أقوال السلف»: drawn twice, light and dark, and Android 12 and later
  * shows the one of the phone's mode (RemoteViews.setIcon with a night icon), so the mode changing needs no redraw; «التالي»
  * and «السابق» turn the page in the widget itself (WidgetActions.NAME_NEXT, NAME_PREV), the app not opened; they are drawn again at Riyadh's
@@ -209,6 +210,9 @@ public final class Widgets {
         ctx.getSharedPreferences(PAGES, Context.MODE_PRIVATE).edit().putString("d" + id, day).putInt("p" + id, count).apply();
     }
 
+    /** The window of the widgets' alarm when exact alarms are not granted: Android 12's smallest that it keeps. */
+    static final long WINDOW_MS = 10 * 60_000L;
+
     /** The next moment a widget changes by itself: a prayer time or a day's start ahead (the iPhone's timelines), else
      *  in six hours. One alarm for all; none when no widget is on the home screen. */
     static void schedule(Context ctx) {
@@ -251,8 +255,14 @@ public final class Widgets {
             if (change < next) next = change;
         }
         next += 1000;
+        // Never a stale time (add-on 0072-add163 §٥, idea #2): exact when the person granted «Alarms & reminders» (the full
+        // adhan asks for it). Without it, a window rather than set(): set() «is treated as inexact … may be deferred»
+        // with no bound, so the widget could show a prayer already past as the next one for hours; setWindow needs no
+        // grant and bounds the delay («apps should … expect any window smaller than 10 minutes to get elongated to 10
+        // minutes», https://developer.android.com/reference/android/app/AlarmManager#setWindow(int,%20long,%20long,%20android.app.PendingIntent)).
+        // RTC, not RTC_WAKEUP: a widget no one sees while the phone sleeps is drawn when it wakes.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && !am.canScheduleExactAlarms()) {
-            am.set(AlarmManager.RTC, next, pi);
+            am.setWindow(AlarmManager.RTC, next, WINDOW_MS, pi);
         } else {
             am.setExact(AlarmManager.RTC, next, pi);
         }

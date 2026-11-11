@@ -904,7 +904,7 @@ final class WidgetPainter {
         // Even at 0.7 the ayah does not hold whole: its reference and an invitation to open it, and no part of it.
         float hh = 11.5f * u * 1.5f;
         line(header, plexSB, 11.5f * u, GOLD_DARK, 0.7f, rtl ? x0 : x0 - 2 * u, rtl ? x1 + 2 * u : x1, top + (hh - lineHeight(plexSB, 11.5f * u)) / 2, START);
-        String invite = l.optString("readAyah", "اضغط لقراءتها");
+        String invite = l.optString("readAyah", ctx.getString(R.string.widget_read_ayah));
         float rH = lineHeight(plexB, 17 * u);
         StaticLayout il = block(invite, plexR, 12.5f * u, MUTED, 0.7f, width, 2, room / 2, CENTER, dir(), 1);
         float y = top + hh + (room - hh * 2 - rH - 4 * u - il.getHeight()) / 2;

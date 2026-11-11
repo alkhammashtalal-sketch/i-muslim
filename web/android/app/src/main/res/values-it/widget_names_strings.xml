@@ -9,4 +9,5 @@
     <string name="widget_salaf_name">Detti dei Salaf</string>
     <string name="widget_salaf_medium_desc">Un detto dei Salaf al giorno, in arabo</string>
     <string name="widget_salaf_large_desc">Un detto dei Salaf al giorno, in arabo</string>
+    <string name="widget_read_ayah">Tocca per leggerlo</string>
 </resources>
