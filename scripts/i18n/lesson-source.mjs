@@ -19,7 +19,7 @@ import { inventory } from './inventory.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 export const SOURCE = path.join(ROOT, 'web/src/lessons/tr/source.json')
-export const LESSON_FILE = /^web\/src\/lessons\/(wudu\/lesson\.js|prayer\/lesson\.js|prayer\/template\.js|prayer\/prayers\.js|photos\.js|photos\.json|views\.js|wudu-data\.json|prayer-data\.json|prayer\/prayers-batch-1\.json|prayer\/prayers-texts\.json)#/
+export const LESSON_FILE = /^web\/src\/lessons\/(wudu\/lesson\.js|prayer\/lesson\.js|prayer\/template\.js|prayer\/prayers\.js|photos\.js|photos\.json|views\.js|wudu-data\.json|prayer-data\.json|prayer\/prayers-batch-1\.json|prayer\/prayers-texts\.json|prayer\/template-2\.js|prayer\/prayers-batch-2\.json|prayer\/prayers-2-texts\.json)#/
 // the review page's header, language and theme buttons, review note and unused words: not in the app
 const NOT_SHOWN = /#(T|PRAYER_T)\/(name|sub|dir|review|langBtn|langAria|themeDay|themeNight|themeAria|why)$/
 export const keyOf = (en) => crypto.createHash('sha1').update(en).digest('hex').slice(0, 8)

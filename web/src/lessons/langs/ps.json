@@ -1,7 +1,7 @@
 {
  "_generated": {
   "by": "scripts/lessons/langs.mjs",
-  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json",
+  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json, web/src/lessons/prayer/prayers-batch-2.json",
   "addon": "0072-add160 §أ6"
  },
  "lang": "ps",
@@ -147,6 +147,14 @@
   "3059": {
    "shown": "en"
   },
+  "3062": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "0f505994cf31d9cd"
+   }
+  },
   "3086": {
    "shown": "ps",
    "src": "hadeethenc",
@@ -174,6 +182,12 @@
   "3100": {
    "shown": "ar"
   },
+  "3101": {
+   "shown": "en"
+  },
+  "3102": {
+   "shown": "en"
+  },
   "3103": {
    "shown": "ps",
    "src": "hadeethenc",
@@ -192,6 +206,14 @@
   },
   "3105": {
    "shown": "en"
+  },
+  "3107": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "8eabc82e7341b568"
+   }
   },
   "3177": {
    "shown": "en"
@@ -215,6 +237,14 @@
     "text": "0224d3a0d62d69c5"
    }
   },
+  "3293": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "a3bca1cf174b399f"
+   }
+  },
   "3313": {
    "shown": "ps",
    "src": "hadeethenc",
@@ -226,6 +256,14 @@
   "3368": {
    "shown": "en"
   },
+  "3440": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "5cee202fb557c835"
+   }
+  },
   "3444": {
    "shown": "ps",
    "src": "hadeethenc",
@@ -233,6 +271,9 @@
    "sha": {
     "text": "a1877cbfb7d1ae1c"
    }
+  },
+  "3450": {
+   "shown": "en"
   },
   "3534": {
    "shown": "ps",
@@ -256,6 +297,14 @@
   "3727": {
    "shown": "en"
   },
+  "4538": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "8baeb97749d9b9e5"
+   }
+  },
   "4560": {
    "shown": "ps",
    "src": "hadeethenc",
@@ -264,10 +313,37 @@
     "text": "2aadd55254ab414a"
    }
   },
+  "4829": {
+   "shown": "en"
+  },
+  "5021": {
+   "shown": "en"
+  },
+  "5205": {
+   "shown": "en"
+  },
+  "5207": {
+   "shown": "en"
+  },
+  "5214": {
+   "shown": "en"
+  },
   "5215": {
    "shown": "en"
   },
+  "5218": {
+   "shown": "en"
+  },
+  "5274": {
+   "shown": "en"
+  },
   "5321": {
+   "shown": "en"
+  },
+  "5322": {
+   "shown": "en"
+  },
+  "5323": {
    "shown": "en"
   },
   "5377": {
@@ -297,10 +373,41 @@
   "5391": {
    "shown": "en"
   },
+  "5393": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "bf0e646283caa4a9"
+   }
+  },
+  "5396": {
+   "shown": "en"
+  },
+  "5397": {
+   "shown": "en"
+  },
+  "5399": {
+   "shown": "en"
+  },
+  "5433": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "7ee53a0ed8b6d015"
+   }
+  },
   "5844": {
    "shown": "en"
   },
   "6050": {
+   "shown": "en"
+  },
+  "6075": {
+   "shown": "en"
+  },
+  "7200": {
    "shown": "en"
   },
   "8375": {
@@ -341,6 +448,20 @@
    "sha": {
     "text": "ba02e759f6545d0f"
    }
+  },
+  "8872": {
+   "shown": "en"
+  },
+  "10036": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "e5eab1aa36a3352e"
+   }
+  },
+  "10623": {
+   "shown": "en"
   },
   "10883": {
    "shown": "ps",
@@ -423,6 +544,61 @@
     "text": "bae69aaebd617b68"
    }
   },
+  "11249": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "f6438c42d50385c6"
+   }
+  },
+  "11256": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "acb1321570b7a638"
+   }
+  },
+  "11257": {
+   "shown": "en"
+  },
+  "11259": {
+   "shown": "en"
+  },
+  "11260": {
+   "shown": "en"
+  },
+  "11261": {
+   "shown": "en"
+  },
+  "11262": {
+   "shown": "en"
+  },
+  "11263": {
+   "shown": "en"
+  },
+  "11264": {
+   "shown": "en"
+  },
+  "11266": {
+   "shown": "en"
+  },
+  "11268": {
+   "shown": "en"
+  },
+  "11278": {
+   "shown": "en"
+  },
+  "11280": {
+   "shown": "en"
+  },
+  "11283": {
+   "shown": "en"
+  },
+  "11292": {
+   "shown": "en"
+  },
   "65081": {
    "shown": "ps",
    "src": "hadeethenc",
@@ -437,6 +613,22 @@
    "version": "v1.46.0",
    "sha": {
     "text": "8b48957ee6c06876"
+   }
+  },
+  "65088": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "0fb7873132f18cc2"
+   }
+  },
+  "65091": {
+   "shown": "ps",
+   "src": "hadeethenc",
+   "version": "v1.46.0",
+   "sha": {
+    "text": "4026db933a0bf063"
    }
   },
   "65098": {
@@ -487,16 +679,97 @@
   "65463": {
    "shown": "en"
   },
+  "65480": {
+   "shown": "ar"
+  },
+  "65481": {
+   "shown": "ar"
+  },
+  "65482": {
+   "shown": "ar"
+  },
+  "65488": {
+   "shown": "ar"
+  },
+  "65490": {
+   "shown": "ar"
+  },
+  "65512": {
+   "shown": "ar"
+  },
+  "65513": {
+   "shown": "ar"
+  },
   "65532": {
    "shown": "ar"
   },
   "65533": {
    "shown": "ar"
   },
+  "65536": {
+   "shown": "ar"
+  },
+  "65537": {
+   "shown": "ar"
+  },
+  "65538": {
+   "shown": "ar"
+  },
+  "65541": {
+   "shown": "ar"
+  },
+  "65542": {
+   "shown": "ar"
+  },
+  "65556": {
+   "shown": "ar"
+  },
+  "65559": {
+   "shown": "ar"
+  },
+  "65560": {
+   "shown": "ar"
+  },
+  "65561": {
+   "shown": "ar"
+  },
+  "65715": {
+   "shown": "ar"
+  },
+  "65716": {
+   "shown": "ar"
+  },
+  "65723": {
+   "shown": "ar"
+  },
   "65731": {
    "shown": "ar"
   },
   "65732": {
+   "shown": "ar"
+  },
+  "65757": {
+   "shown": "ar"
+  },
+  "65761": {
+   "shown": "ar"
+  },
+  "65762": {
+   "shown": "ar"
+  },
+  "65763": {
+   "shown": "ar"
+  },
+  "65764": {
+   "shown": "ar"
+  },
+  "65769": {
+   "shown": "ar"
+  },
+  "65771": {
+   "shown": "ar"
+  },
+  "65873": {
    "shown": "ar"
   }
  },
@@ -506,13 +779,13 @@
    "en": 0
   },
   "hadith": {
-   "human": 31,
-   "en": 28,
-   "ar": 13
+   "human": 43,
+   "en": 60,
+   "ar": 40
   },
   "parts": {
    "en": 14,
-   "ar": 27
+   "ar": 38
   }
  }
 }
