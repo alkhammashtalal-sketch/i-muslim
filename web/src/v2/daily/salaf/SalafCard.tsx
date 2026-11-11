@@ -6,11 +6,20 @@
 // data/salaf-daily.json: no text without its source, no model's text, no translation. Arabic interface only: in any
 // other the card renders nothing (§5 أ). One date per visit of the page, as the other day cards.
 // Add-on 0072-add10 §3: «شارك» under it opens the saying as an image (SalafShare.tsx).
+// Add-on 0072-add163 §ب (CLAUDE.md §1, the first rule): in each language whose method 2 rows are reviewed
+// (data/method2/web), the card shows too, in that language's words, with the Arabic saying always and its meaning
+// under it: HadeethEnc's own human words where it has the saying (card 35, attributed), else our translation marked
+// «ترجمة آلية». The Arabic card is unchanged, letter for letter.
 import { useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { IcShare } from '../../reading/icons'
 import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafOfDay, salafParts, salafProofUrl, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
-import { navigate } from '../../../quran/route'
+import { hadithPath, navigate } from '../../../quran/route'
+import { contentDir } from '../../lang/served'
+import { HADITH } from '../../hadith/strings'
+import { SALAF_LANGS, salafIn, useMethod2 } from '../../method2/m2-load'
+import type { Method2Salaf, Method2SalafCard } from '../../method2/m2-model'
+import { M2Mark } from '../../method2/M2Mark'
 import { SalafShareSheet } from './SalafShare'
 import { CardsSheet, MakeCardsButton } from '../../cards/CardsSheet'
 import { salafDeck } from '../../cards/decks'
@@ -24,8 +33,13 @@ const SHARE = 'شارك'
 const PROOF = 'ثبوت الإسناد'
 const EXPLAIN = 'التوضيح'
 
-/** The card itself, for the home page and for the widget's share link (SalafPage.tsx). */
-export function SalafCardView({ card, onShare, onCards }: { card: Card; onShare?: () => void; onCards?: () => void }) {
+/** The card in the reader's language (method 2): the labels, and this card's lines it has. */
+type CardTr = { lang: string; labels: Method2Salaf['labels']; card: Method2SalafCard | null; share: string; sourceName: string }
+
+/** The card itself, for the home page and for the widget's share link (SalafPage.tsx). `tr`: the reader's language
+ *  (add-on 0072-add163 §ب); without it, the Arabic card as it always was. */
+export function SalafCardView({ card, onShare, onCards, tr }: { card: Card; onShare?: () => void; onCards?: () => void; tr?: CardTr | null }) {
+  if (tr) return <SalafCardTr card={card} onShare={onShare} onCards={onCards} tr={tr} />
   return (
     <section className="sl-card" aria-labelledby="sl-title" data-testid="salaf-day" data-n={card.n} lang="ar" dir="rtl">
       <h2 id="sl-title" className="sl-title">
@@ -102,17 +116,137 @@ function SalafMore({ card }: { card: Card }) {
   )
 }
 
+/** The card in the reader's language: its title, topic, «قال …» and source line in that language; the Arabic saying
+ *  in its frame as on the Arabic card, then its meaning (HadeethEnc's human words with their source, or ours marked);
+ *  a line not reviewed yet stays Arabic. */
+function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () => void; onCards?: () => void; tr: CardTr }) {
+  const dir = contentDir(tr.lang)
+  const c = tr.card
+  const proof = salafProofUrl(card)
+  const explain = salafExplainPath(card)
+  const quote = salafExplainQuote(card)
+  return (
+    <section className="sl-card is-tr" aria-labelledby="sl-title" data-testid="salaf-day" data-n={card.n} lang={tr.lang} dir={dir}>
+      <h2 id="sl-title" className="sl-title">
+        {tr.labels.title}
+      </h2>
+      {c?.topic ? (
+        <h3 className="sl-topic">{c.topic}</h3>
+      ) : (
+        <h3 className="sl-topic" lang="ar" dir="rtl">
+          {card.topic}
+        </h3>
+      )}
+      <blockquote className="sl-quote" cite={card.url} lang="ar" dir="rtl">
+        <p className="sl-text">
+          {salafParts(card).map((p, i) =>
+            p.gloss ? (
+              <span key={i} className="sl-gloss">
+                {p.text}
+              </span>
+            ) : (
+              p.text
+            ),
+          )}
+        </p>
+      </blockquote>
+      {c && (
+        <p className="sl-tr" data-testid="salaf-tr" {...(c.human ? { 'data-human': c.human.hadith } : { 'data-machine': '' })}>
+          {c.text}
+          {c.human ? (
+            <>
+              {' '}
+              <a className="sl-link sl-tr-src" href={hadithPath(c.human.hadith)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(c.human!.hadith)))} data-testid="salaf-tr-source">
+                {tr.sourceName}
+              </a>
+            </>
+          ) : (
+            <M2Mark />
+          )}
+        </p>
+      )}
+      {c?.sayer ? (
+        <p className="sl-sayer">{c.sayer}</p>
+      ) : (
+        <p className="sl-sayer" lang="ar" dir="rtl">
+          {salafAttribution(card)}
+        </p>
+      )}
+      <p className="sl-ref">
+        {c?.source ? (
+          <span className="sl-source">{c.source}</span>
+        ) : (
+          <span className="sl-source" lang="ar" dir="rtl">
+            {salafSource(card)}
+          </span>
+        )}
+        <span aria-hidden="true"> · </span>
+        <a className="sl-link" href={card.url} target="_blank" rel="noopener noreferrer">
+          {tr.labels.shamela}
+        </a>
+      </p>
+      {quote ? (
+        <details className="sl-explain" data-testid="salaf-explain-quote">
+          <summary className="sl-link">{tr.labels.explain}</summary>
+          <p className="sl-explain-text" lang="ar" dir="rtl">
+            {`قال ${quote.by}: «${quote.text}»`}{' '}
+            <a className="sl-link" href={quote.url} target="_blank" rel="noopener noreferrer">
+              {tr.labels.shamela}
+            </a>
+          </p>
+          {c?.explain && (
+            <p className="sl-explain-text sl-tr" data-machine="">
+              {c.explain}
+              <M2Mark />
+            </p>
+          )}
+        </details>
+      ) : (
+        (proof || explain) && (
+          <p className="sl-ref sl-more" data-testid="salaf-more">
+            {proof && (
+              <a className="sl-link" href={proof} target="_blank" rel="noopener noreferrer" data-testid="salaf-proof">
+                {tr.labels.proof}
+              </a>
+            )}
+            {proof && explain && <span aria-hidden="true"> · </span>}
+            {explain && (
+              <a className="sl-link" href={explain} onClick={(e) => (e.preventDefault(), navigate(explain))} data-testid="salaf-explain">
+                {tr.labels.explain}
+              </a>
+            )}
+          </p>
+        )
+      )}
+      {onShare && (
+        <p className="sl-share">
+          <button type="button" className="sl-share-btn" onClick={onShare} aria-haspopup="dialog" data-testid="salaf-share">
+            <IcShare size={17} />
+            {tr.share}
+          </button>
+          {onCards && <MakeCardsButton className="sl-share-btn" onClick={onCards} testId="salaf-cards" />}
+        </p>
+      )}
+    </section>
+  )
+}
+
 export function SalafCard() {
-  const { lang } = useI18n()
+  const { lang, content, t } = useI18n()
   const [card] = useState(() => salafOfDay())
   const [day] = useState(() => salafDay())
   const [sharing, setSharing] = useState(false)
   const [cards, setCards] = useState(false)
   const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
-  if (!salafShown(lang) || !card) return null
+  // outside Arabic, the card shows in a language whose rows are reviewed (add-on 0072-add163 §ب), in its words once read
+  const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : null
+  const m2 = useMethod2(trLang ?? 'ar')
+  const inLang = trLang && card ? salafIn(m2, trLang, card.n) : null
+  if (!card || !(salafShown(lang) || inLang)) return null
+  const tr: CardTr | null = inLang ? { lang: trLang!, labels: inLang.labels, card: inLang.card, share: t.share, sourceName: HADITH[lang].sourceName } : null
   return (
     <>
-      <SalafCardView card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} />
+      <SalafCardView card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} tr={tr} />
       <SalafShareSheet open={sharing} onClose={() => setSharing(false)} card={card} day={day} />
       <CardsSheet open={cards} onClose={() => setCards(false)} deck={deck} />
     </>

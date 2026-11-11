@@ -7,7 +7,8 @@ import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } fr
 import { useI18n } from '../../../i18n'
 import { getAdhkar, type ToolHadith } from '../api'
 import { Failed, HadithBlock, HadithTitle, Highlighted, Loading, SourceLine, ToolHead, TrSourceLine, useTools } from '../ToolParts'
-import { trSource, type TrSource } from '../tr-source'
+import { trSource, withMethod2, type TrSource } from '../tr-source'
+import { useMethod2 } from '../../method2/m2-load'
 import { mawaqifTrOf, useMawaqifTr } from '../mawaqif/mawaqif-langs'
 import { getHadith, hadeethEncUrl } from '../hadith-client'
 import { Words } from '../mawaqif/Words'
@@ -203,6 +204,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
   const { lang } = useTools()
   const { content } = useI18n()
   const trFile = useMawaqifTr(content)
+  const m2 = useMethod2(content)
   const opened = new URLSearchParams(location.search).get('hadith')
   return (
     <>
@@ -221,7 +223,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               grade={it.grade}
               tier={/حسن/.test(it.grade) && !/صحيح/.test(it.grade) ? '3' : '1'}
               attribution={it.attribution}
-              tr={trSource(it, mawaqifTrOf(trFile, it.hadith))}
+              tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>
@@ -247,6 +249,8 @@ export function Adhkar() {
   const { s, num, lang } = useTools()
   // HadeethEnc's translation in the content language (reply 0033 §أ1); none for a language it does not cover.
   const { content } = useI18n()
+  // the reviewed method 2 line where HadeethEnc's row gives no grade or takhrij (add-on 0072-add163 §ب)
+  const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCat] = useState<AdhkarChip | AdhkarSection>(() => {
     const asked = new URLSearchParams(location.search).get('part')
@@ -321,7 +325,7 @@ export function Adhkar() {
                   grade={h.grade}
                   tier={h.tier}
                   attribution={h.attribution}
-                  tr={lang !== 'ar' ? trSource(h, h.translation) : null}
+                  tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
                   counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
                 >
                   {(h as AdhkarItem).composed && (

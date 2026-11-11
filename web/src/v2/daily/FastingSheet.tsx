@@ -13,6 +13,10 @@ import { hadithsOf, type FastDay, type FastReason } from './fasting-model'
 import { FAST } from './strings-fasting'
 import { TODAY } from './strings-today'
 import './today.css'
+import { sepOf } from './arabic-marks'
+import { lineBeside, type Method2File } from '../method2/m2-model'
+import { useMethod2 } from '../method2/m2-load'
+import { M2Mark } from '../method2/M2Mark'
 
 /** The small mark of a day's kind, as in the calendar's cells and legend. */
 export function FastMark({ kind }: { kind: FastDay['kind'] }) {
@@ -24,8 +28,22 @@ export function FastMark({ kind }: { kind: FastDay['kind'] }) {
 
 const quoteMarks = (lang: string, q: string) => (lang === 'ar' || lang === 'ur' ? `«${q}»` : lang === 'fr' ? `« ${q} »` : `“${q}”`)
 
+/** The grade and takhrij in the reader's language under the Arabic line: the reviewed method 2 line, marked «ترجمة
+ *  آلية» (add-on 0072-add163 §ب; data/fasting-days.json holds no HadeethEnc wording of them); nothing otherwise. */
+function BesideLine({ ar, m2, lang }: { ar: { grade: string; attribution: string }; m2: Method2File | null; lang: string }) {
+  const b = lineBeside(ar, null, m2, lang)
+  if (!b) return null
+  return (
+    <p className="dt-fast-meta m2-line" lang={lang} dir={contentDir(lang)} data-machine="" data-testid="fast-m2">
+      {[b.grade, b.attribution].filter(Boolean).join(sepOf(lang))}
+      <M2Mark />
+    </p>
+  )
+}
+
 export function FastingSheet({ open, onClose, title, day }: { open: boolean; onClose: () => void; title: string; day: FastDay | null }) {
   const { lang, content } = useI18n()
+  const m2 = useMethod2(open && lang !== 'ar' ? content : 'ar')
   const s = FAST[lang]
   const t = TODAY[lang]
   const head = (r: FastReason) => (r in t.events ? t.events[r as keyof typeof t.events] : (s.heads[r as keyof typeof s.heads] ?? ''))
@@ -57,6 +75,7 @@ export function FastingSheet({ open, onClose, title, day }: { open: boolean; onC
                 <p className="dt-fast-meta" lang="ar" dir="rtl">
                   {h.gradeAr} · {h.attributionAr}
                 </p>
+                <BesideLine ar={{ grade: h.gradeAr, attribution: h.attributionAr }} m2={m2} lang={content} />
                 <a
                   className="dt-fast-read"
                   href={hadithPath(h.id)}

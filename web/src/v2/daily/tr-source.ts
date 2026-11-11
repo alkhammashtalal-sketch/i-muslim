@@ -5,8 +5,11 @@
 // the Arabic grade and takhrij for some hadiths), is not shown again; no row, nothing.
 // Never translated by us. Pure, so the unit tests read what the screens show (worker/test/adhkar-grade-langs-0072-add160.test.ts).
 
-/** What the language row adds beside the Arabic: its grade and takhrij as HadeethEnc writes them, each or both. */
-export type TrSource = { lang: string; grade: string | null; attribution: string | null }
+import { lineBeside, type Method2File } from '../method2/m2-model'
+
+/** What the language row adds beside the Arabic: its grade and takhrij as HadeethEnc writes them, each or both; and,
+ *  where it has neither, the reviewed method 2 line (`machine`: marked «ترجمة آلية», add-on 0072-add163 §ب). */
+export type TrSource = { lang: string; grade: string | null; attribution: string | null; machine?: { grade: boolean; attribution: boolean } }
 
 type Field = string | null | undefined
 const shown = (v: Field): v is string => typeof v === 'string' && v.trim() !== ''
@@ -28,4 +31,14 @@ export type MawaqifTrFile = { lang: string; rows: Record<string, MawaqifTrRow> }
 export const mawaqifTrOf = (file: MawaqifTrFile | null | undefined, hadith: string) => {
   const r = file?.rows[hadith]
   return file && r ? { lang: file.lang, grade: r.grade ?? null, attribution: r.attribution ?? null } : null
+}
+
+/** HadeethEnc's row first, then the reviewed method 2 line for a part it does not give (add-on 0072-add163 §ب):
+ *  `human` is what trSource returned for the screen (or null), `file` the language's method 2 file, `lang` the
+ *  reader's content language. Arabic, or a language still in draft (no file): what trSource gave, unchanged. */
+export function withMethod2(ar: { grade: Field; attribution: Field }, human: TrSource | null, file: Method2File | null | undefined, lang: string): TrSource | null {
+  // a row in another language than the reader's (never mixed with a line in the reader's): as it is
+  if (!file || lang === 'ar' || (human && human.lang !== lang)) return human
+  const l = lineBeside(ar, human, file, lang)
+  return l ? { lang: l.lang, grade: l.grade, attribution: l.attribution, machine: l.machine } : null
 }

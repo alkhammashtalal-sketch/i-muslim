@@ -1,13 +1,14 @@
 // Method 2 (CLAUDE.md §1 «الطريقة 2»; add-on 0072-add160 §أ2, §أ5): the stored translations of the hadith's grade and
 // takhrij lines (data/method2/grade-takhrij/<lang>.json) and of «من أقوال السلف» (data/method2/salaf/<lang>.json), with
-// their glossaries (scripts/translate/glossary/<lang>.json), for the 31 languages other than Arabic. Not wired into the
-// screens yet: this holds the data to its rules until it is.
+// their glossaries (scripts/translate/glossary/<lang>.json), for the 31 languages other than Arabic. Wired into the
+// screens for the reviewed rows (add-on 0072-add163 §ب; worker/test/method2-wired-0072-add163.test.ts).
 //   - the Arabic of every row is the Arabic of our data now, byte for byte;
 //   - the checker (scripts/translate/check.mjs) passes: the glossary's renderings, no Latin in a language not written
 //     in it, the quoted words of a hadith kept, the quoted ayah given by its human translation;
 //   - every row is marked machine, a draft with no reviewer or reviewed by the independent model, with its back-translation;
 //   - no text of an ayah or a hadith is machine translated;
-//   - the count of barriers it closes is the audit's own (scripts/translate/closes.mjs against lang-barrier.mjs).
+//   - the count of barriers it closes is the audit's own (scripts/translate/closes.mjs against lang-barrier.mjs), and the
+//     long notes the grammar cannot read are free renderings with their placeholders filled (scripts/translate/notes).
 import fs from 'node:fs'
 import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
@@ -129,11 +130,16 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
         'adhkar.mawaqifGrade': ['adhkar', 'mawaqifGrade'],
         'fasting.reasonGrade': ['fasting', 'reasonGrade'],
       }
-      for (const l of LANGS)
+      for (const l of LANGS) {
         for (const [k, [kind, f]] of Object.entries(fields)) {
-          expect(e[l][k].arabicOnly, `${l} ${k}`).toBe(r.rows[l][kind]?.fields?.[f]?.arabicOnly ?? 0)
-          expect(e[l][k].closes).toBeLessThanOrEqual(e[l][k].arabicOnly)
+          // wired (add-on 0072-add163 §ب): what is still Arabic alone, and what the reviewed lines made machine
+          expect(e[l][k]?.arabicOnly ?? 0, `${l} ${k}`).toBe(r.rows[l][kind]?.fields?.[f]?.arabicOnly ?? 0)
+          expect(e[l][k]?.machine ?? 0, `${l} ${k} machine`).toBe(r.rows[l][kind]?.fields?.[f]?.machine ?? 0)
+          expect(e[l][k]?.closes ?? 0).toBeLessThanOrEqual(e[l][k]?.arabicOnly ?? 0)
         }
+        const s = r.rows[l].salaf.fields.card
+        for (const x of ['arabicOnly', 'machine', 'human', 'absent']) expect(e[l]['salaf.card'][x], `${l} salaf ${x}`).toBe(s[x])
+      }
     }, 300_000)
   })
 })

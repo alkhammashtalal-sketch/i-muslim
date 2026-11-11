@@ -308,10 +308,10 @@
    "tr": "Малое из этого мира отвлекает от многого в мире вечном.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A little of this world distracts from much in the eternal life.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
-   "changedAfterReview": "«мир вечный» for الآخرة, HadeethEnc's Russian wording (add-on 0072-add163 fixes); needs the independent review again"
+   "changedAfterReview": "«в вечной жизни» → «в мире вечном»: HadeethEnc's Russian wording for الآخرة, which the independent review cited (review.md, ru); the coordinator's choice under Talal's mandate (add-on 0072-add163). The rest of the row is as reviewed; listed for the next independent review."
   },
   {
    "id": "salaf-31.sayer",

@@ -1,0 +1,19 @@
+/* The «ترجمة آلية» mark beside a method 2 line (add-on 0072-add163 §ب): small, muted, never louder than the Arabic. */
+.m2-mark {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 0 6px;
+  border: 1px solid var(--line, rgba(127, 127, 127, 0.35));
+  border-radius: 999px;
+  font-size: 0.72em;
+  line-height: 1.6;
+  color: var(--muted, inherit);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.m2-line {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.9em;
+  color: var(--muted, inherit);
+}

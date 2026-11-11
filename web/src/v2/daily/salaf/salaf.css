@@ -119,3 +119,16 @@
   font-size: 0.875rem;
   line-height: 1.9;
 }
+
+/* The card in the reader's language (add-on 0072-add163 §ب): the Arabic saying in its frame, its meaning under it in
+ * the page's text ink, a little smaller; the source of a human translation or the «ترجمة آلية» mark after it. */
+.sl-card.is-tr .sl-tr {
+  margin: 8px 0 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.sl-card.is-tr .sl-tr-src {
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}

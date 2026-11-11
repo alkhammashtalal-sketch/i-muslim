@@ -193,15 +193,16 @@ describe('the screens read it so, and the Arabic lines are untouched', () => {
 
   it('each card passes its own Arabic and its own row to trSource', () => {
     const a = read(ADHKAR)
-    expect(a).toContain("tr={lang !== 'ar' ? trSource(h, h.translation) : null}")
-    expect(a).toContain('tr={trSource(it, mawaqifTrOf(trFile, it.hadith))}')
+    // HadeethEnc's row first (trSource), then the reviewed method 2 line where it has none (add-on 0072-add163 §ب)
+    expect(a).toContain("tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}")
+    expect(a).toContain('tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}')
     expect(a).toContain('<HadithBlock h={h} trGrade>')
     expect(a).toContain('useMawaqifTr(content)')
     const m = read(MAWAQIF)
-    expect(m).toContain('<TrSourceLine tr={trSource(item, mawaqifTrOf(trFile, item.hadith))}')
+    expect(m).toContain('<TrSourceLine tr={withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content)}')
     expect(m).toContain('useMawaqifTr(content)')
     const p = read(PARTS)
-    expect(p).toContain('{trGrade && <TrSourceLine tr={trSource(h, tr)} tier={h.tier} />}')
+    expect(p).toContain('{trGrade && <TrSourceLine tr={withMethod2(h, trSource(h, tr), m2, content)} tier={h.tier} />}')
     // the line is in the row's language and direction, its own class names beside the Arabic ones
     expect(p).toMatch(/className="tool-src-tr" lang=\{tr\.lang\} dir=\{contentDir\(tr\.lang\)\}/)
   })

@@ -234,7 +234,9 @@ export async function audit(opts = {}) {
             cats: idsOf(r.categories),
             explanation: nonEmpty(r.explanation),
             hints: nonEmptyList(r.hints),
-            grade: nonEmpty(r.grade),
+            // the grade as text, as the attribution is: the screens compare the language row's with it (a flag here
+            // made «human» in adhkar.grade depend on the takhrij alone; add-on 0072-add163 §أ5)
+            grade: nonEmpty(r.grade) ? r.grade.trim() : '',
             attribution: nonEmpty(r.attribution) ? r.attribution.trim() : '',
             reference: nonEmpty(r.reference),
             words: nonEmptyList(r.words_meanings),
@@ -245,7 +247,7 @@ export async function audit(opts = {}) {
             text: nonEmpty(r.hadeeth),
             explanation: nonEmpty(r.explanation),
             hints: nonEmptyList(r.hints),
-            grade: nonEmpty(r.grade),
+            grade: nonEmpty(r.grade) ? r.grade.trim() : '',
             attribution: nonEmpty(r.attribution) ? r.attribution.trim() : '',
           })
         }
@@ -253,6 +255,35 @@ export async function audit(opts = {}) {
   }
   const trOf = (lang, id) => (lang === 'ar' ? null : (trRows[lang]?.get(String(id)) ?? null))
   const hasTr = (lang, id) => !!trOf(lang, id)?.text
+  // Method 2, wired (add-on 0072-add163 §ب; scripts/translate/build-web.mjs): the reviewed machine translations of the
+  // grade and takhrij lines and of the salaf card, as the app reads them (data/method2/web/<lang>.json). Beside an
+  // Arabic grade or takhrij with no HadeethEnc wording in the language, the screens show this line, marked.
+  const M2 = Object.fromEntries(
+    LANGS.map((l) => {
+      const f = P('data/method2/web', `${l}.json`)
+      return [l, l !== 'ar' && has(f) ? readJson(f) : { grade: {}, takhrij: {}, salaf: null }]
+    }),
+  )
+  const m2Has = (lang, field, ar) => typeof ar === 'string' && ar.trim() !== '' && Object.hasOwn(M2[lang][field], ar.trim())
+  /** One grade-and-takhrij line beside its Arabic (web/src/v2/method2/m2-model.ts lineBeside): human when each Arabic
+   *  part shown has the language row's own wording beside it, machine when each has that or a reviewed method 2 line
+   *  (one at least machine), else Arabic alone. `tr`: the language row the screen shows, or null. */
+  const lineCls = (lang, ar, tr) => {
+    const parts = [
+      ['grade', ar.grade],
+      ['takhrij', ar.attribution],
+    ].filter(([, v]) => shownF(v))
+    if (!parts.length) return null
+    let machine = false
+    for (const [f, v] of parts) {
+      const t = f === 'grade' ? tr?.grade : tr?.attribution
+      if (shownF(t) && t.trim() !== v.trim()) continue
+      if (m2Has(lang, f, v)) machine = true
+      else return 'arabicOnly'
+    }
+    return machine ? 'machine' : 'human'
+  }
+  const shownF = (v) => typeof v === 'string' && v.trim() !== ''
 
   // == ayah: the meaning beside each ayah (web/src/v2/reading; worker/src/meaning.ts), and the word by word. ========
   // A language whose meanings are not all there shows Sahih International, labelled (shared/langs.ts `meanings`).
@@ -336,8 +367,10 @@ export async function audit(opts = {}) {
           if (tr.hints) T.add(l, 'hadith', 'benefits', 'human')
           else if (a.hints) T.add(l, 'hadith', 'benefits', 'absent')
         } else if (a.hints) T.add(l, 'hadith', 'benefits', 'arabicOnly')
-        if (a.grade) T.add(l, 'hadith', 'grade', showTr && tr.grade && tr.grade !== '' ? 'human' : 'arabicOnly')
-        if (a.attribution) T.add(l, 'hadith', 'takhrij', showTr && tr.attribution && tr.attribution !== a.attribution ? 'human' : 'arabicOnly')
+        // GradeBadge's `alt`: the row's grade beside the Arabic when it is not the Arabic again; else the reviewed
+        // method 2 line, marked; the same for the takhrij row
+        if (a.grade) T.add(l, 'hadith', 'grade', lineCls(l, { grade: a.grade }, showTr ? tr : null))
+        if (a.attribution) T.add(l, 'hadith', 'takhrij', lineCls(l, { attribution: a.attribution }, showTr ? tr : null))
         if (a.reference) T.add(l, 'hadith', 'references', 'arabicOnly')
         if (a.words) T.add(l, 'hadith', 'words', 'arabicOnly')
       }
@@ -350,7 +383,6 @@ export async function audit(opts = {}) {
   // 0072-add160): from the Worker's row for the adhkar lists, from data/mawaqif-grades/<code>.json for «أذكار المواقف».
   // One count per dhikr: human when each Arabic field shown has the language's own beside it, else Arabic alone.
   // The tasbih's words and steps: Arabic phrases.
-  const shownF = (v) => typeof v === 'string' && v.trim() !== ''
   const besideAll = (ar, tr) =>
     !!tr &&
     (shownF(ar.grade) || shownF(ar.attribution)) &&
@@ -364,7 +396,7 @@ export async function audit(opts = {}) {
     for (const id of dhikr) {
       each('adhkar', 'meaning', 1, (l) => (hasTr(l, id) ? 'human' : 'arabicOnly'))
       const a = arRows.get(id)
-      each('adhkar', 'grade', 1, (l) => (hasTr(l, id) && besideAll(a, trOf(l, id)) ? 'human' : 'arabicOnly'))
+      each('adhkar', 'grade', 1, (l) => lineCls(l, a, hasTr(l, id) ? trOf(l, id) : null) ?? 'arabicOnly')
     }
     const mawaqif = readJson(P('data/mawaqif.json'))
     const mqTr = Object.fromEntries(
@@ -377,7 +409,7 @@ export async function audit(opts = {}) {
       for (const st of s.stages)
         for (const it of st.items) {
           each('adhkar', 'mawaqif', 1, (l) => (hasTr(l, it.hadith) ? 'human' : 'arabicOnly'))
-          each('adhkar', 'mawaqifGrade', 1, (l) => (besideAll(it, mqTr[l][String(it.hadith)]) ? 'human' : 'arabicOnly'))
+          each('adhkar', 'mawaqifGrade', 1, (l) => lineCls(l, it, mqTr[l][String(it.hadith)] ?? null) ?? 'arabicOnly')
           if (it.note) each('adhkar', 'mawaqif', 1, () => 'arabicOnly')
         }
     const tas = readJson(P('data/tasbih-after-prayer.json'))
@@ -415,11 +447,23 @@ export async function audit(opts = {}) {
     if (!hd) T.notes.push('names: hadith evidence and duas counted as Arabic-only (data/processed/hadith.jsonl absent)')
   }
 
-  // == salaf: «من أقوال السلف» on the home (web/src/v2/daily/salaf/salaf-model.ts salafShown): Arabic interface only.
+  // == salaf: «من أقوال السلف» on the home (web/src/v2/daily/salaf/salaf-model.ts salafShown): in Arabic, and in each
+  // language whose method 2 rows are reviewed (data/method2/web/index.json), the Arabic saying with its meaning under
+  // it: HadeethEnc's own words where it has them (human), else ours, marked (machine); a card whose saying is not
+  // reviewed yet shows its Arabic alone. Elsewhere the card is not shown (absent).
   {
     const salaf = readJson(P('data/salaf-daily.json'))
     const shownIn = salaf.show_when_interface_lang
-    for (const l of LANGS) T.add(l, 'salaf', 'card', l === shownIn ? 'human' : 'absent', salaf.cards.length)
+    for (const l of LANGS)
+      for (const c of salaf.cards) {
+        if (l === shownIn) {
+          T.add(l, 'salaf', 'card', 'human')
+          continue
+        }
+        const w = M2[l].salaf
+        const m = w?.cards?.[String(c.n)]
+        T.add(l, 'salaf', 'card', !w ? 'absent' : !m ? 'arabicOnly' : m.human ? 'human' : 'machine')
+      }
   }
 
   // == lessons: wudu and prayer (web/src/lessons; tr.ts), tajweed (lessons/tajweed). ==================================
@@ -488,7 +532,7 @@ export async function audit(opts = {}) {
     const fast = readJson(P('data/fasting-days.json'))
     for (const r of Object.values(fast.reasons)) {
       each('fasting', 'reason', 1, (l) => (r.quote?.[l] ? 'human' : 'arabicOnly'))
-      each('fasting', 'reasonGrade', 1, () => 'arabicOnly')
+      each('fasting', 'reasonGrade', 1, (l) => lineCls(l, { grade: r.gradeAr, attribution: r.attributionAr }, null) ?? 'arabicOnly')
     }
     for (const e of readJson(P('data/calendar-events.json')).events) each('fasting', 'event', 1, (l) => (hd && hasTr(l, e.hadith_id) ? 'human' : 'arabicOnly'))
   }
@@ -520,10 +564,10 @@ export async function audit(opts = {}) {
   // == cards: «اصنع كروت» (web/src/v2/cards/decks.ts). The cards repeat the screens' texts (counted under their
   // kinds); what is the cards' own: the hadith card's «grade · takhrij» line (the Arabic row's, in every language),
   // and the name card's title «اسم الله …» (Arabic in every language).
+  // The «grade · takhrij» line: the Arabic row's, with the language row's own wording or the reviewed method 2 line
+  // under it (web/src/v2/cards/decks.ts, add-on 0072-add163 §ب).
   if (hd) {
-    let n = 0
-    for (const a of arRows.values()) if (!a.weak && (a.grade || a.attribution)) n++
-    each('cards', 'hadithBy', n, () => 'arabicOnly')
+    for (const [id, a] of arRows) if (!a.weak && (a.grade || a.attribution)) each('cards', 'hadithBy', 1, (l) => lineCls(l, a, hasTr(l, id) ? trOf(l, id) : null) ?? 'arabicOnly')
   } else T.notes.push('cards: the hadith cards not counted (data/processed/hadith.jsonl absent)')
   each('cards', 'nameTitle', readJson(P('data/names-daily.json')).entries.length, () => 'arabicOnly')
 
@@ -592,9 +636,12 @@ export async function audit(opts = {}) {
     const rem = readJson(P('data/reminders.json')).hadiths
     for (const h of Object.values(rem)) {
       each('notifications', 'quote', 1, (l) => (h.quote?.[l] ? 'human' : 'arabicOnly'))
-      each('notifications', 'quote', 1, () => 'arabicOnly') // «gradeAr · attributionAr»
+      // «gradeAr · attributionAr», with the reviewed method 2 line under it (web/src/native/reminders.ts)
+      each('notifications', 'quote', 1, (l) => lineCls(l, { grade: h.gradeAr, attribution: h.attributionAr }, null) ?? 'arabicOnly')
     }
-    each('notifications', 'quote', 2, () => 'arabicOnly') // Friday: the quote and its grade line
+    const fri = readJson(P('data/reminder-friday.json')).friday
+    each('notifications', 'quote', 1, () => 'arabicOnly') // Friday: the quote (sunnah.com's Arabic)
+    each('notifications', 'quote', 1, (l) => lineCls(l, { grade: fri?.gradeAr }, null) ?? 'arabicOnly') // its grade line
   }
 
   // == store: the store pages as prepared (outside git): App Store (name, subtitle, description, keywords, what's new,
@@ -862,12 +909,15 @@ if (isMain) {
   const bfile = val('--baseline') ? path.resolve(val('--baseline')) : BASELINE
   if (args.includes('--write-baseline')) {
     const counts = baselineOf(result)
+    // the reasons written for a line raised once (`_raised`) stay with the file
+    const raised = has(bfile) ? (readJson(bfile)._raised ?? []) : []
     fs.writeFileSync(
       bfile,
       JSON.stringify(
         {
           _about:
             'scripts/audit/lang-barrier.mjs --write-baseline: per language and kind, the counts the ratchet holds (englishOnly, arabicOnly, absent, latinLeak; add-on 0072-add160 §أ). --strict fails when a count rises above its line here; lower a line when its count falls. The target is zero.',
+          ...(raised.length ? { _raised: raised } : {}),
           written: new Date().toISOString().slice(0, 10),
           skipped: result.skipped,
           counts,
