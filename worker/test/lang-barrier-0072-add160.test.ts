@@ -16,7 +16,8 @@ type Result = { langs: string[]; rows: Record<string, Record<string, Cell>>; ski
 type Diff = { lang: string; kind: string; count: string; now: number; baseline: number }
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
-const DATA = fs.existsSync(path.join(ROOT, 'data/processed/hadith.jsonl'))
+// PROCESSED_DIR: the audit reads data/processed from another checkout (scripts/audit/lang-barrier.mjs)
+const DATA = fs.existsSync(path.join(process.env.PROCESSED_DIR ? path.resolve(process.env.PROCESSED_DIR) : path.join(ROOT, 'data/processed'), 'hadith.jsonl'))
 const baseline = JSON.parse(fs.readFileSync(BASELINE, 'utf8')) as { counts: Record<string, Record<string, Record<string, number>>> }
 
 describe('the language-barrier audit (add-on 0072-add160)', () => {

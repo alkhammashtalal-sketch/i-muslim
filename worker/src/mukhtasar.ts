@@ -6,11 +6,13 @@
 //   GET /api/mukhtasar/:sura/:aya?lang=xx → { text, book_title, lang, source, version?, source_key? } | { found: false };
 //   404 while both switches are off.
 // One read by primary key per source. Arabic is never served here (rule 7: al-Muyassar and al-Saadi explain the
-// ayat), nor Italian (not among the languages with a meaning of the Quran; kept, not shown).
+// ayat). Italian, stored since reply 0031-add14 and held back while Italian had no meaning of the Quran, is served
+// since add-on 0072-add160 §أ1 (Talal, 11 November: «المختصر» first in each language; italian_rwwad is served since
+// add-on 0072-add158 §1.6).
 import type { Env } from './index'
 import { json, notFound } from './reader'
 
-const NOT_SHOWN = new Set(['ar', 'it'])
+const NOT_SHOWN = new Set(['ar'])
 export const BOOK_TITLE = 'المختصر في تفسير القرآن الكريم'
 
 export const quranEncOn = (env: Env) => env.MUKHTASAR_QURANENC === 'true'

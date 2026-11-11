@@ -98,8 +98,8 @@ export const LANG_REGISTRY = [
   { code: 'ja', native: '日本語', english: 'Japanese', dir: 'ltr', tag: 'ja', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'japanese_saeedsato', mokhtasar: 'japanese_mokhtasar', hadeethenc: 'ja', wbw: null, store: BOTH },
   { code: 'pt', native: 'Português', english: 'Portuguese', dir: 'ltr', tag: 'pt', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'portuguese_nasr', mokhtasar: null, hadeethenc: 'pt', wbw: null, store: BOTH },
   // Italian: QuranEnc's Italian (italian_rwwad) is served by its API though not on /translations/list; built by add-on
-  // 0072-add158 §1.6 as Russian is. Its al-Mukhtasar stays kept, not shown (CLAUDE.md §2 ط, unchanged).
-  { code: 'it', native: 'Italiano', english: 'Italian', dir: 'ltr', tag: 'it', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'italian_rwwad', mokhtasar: null, hadeethenc: 'it', wbw: null, store: BOTH },
+  // 0072-add158 §1.6 as Russian is. Its al-Mukhtasar, kept since reply 0031-add14, is shown since add-on 0072-add160 §أ1.
+  { code: 'it', native: 'Italiano', english: 'Italian', dir: 'ltr', tag: 'it', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'italian_rwwad', mokhtasar: 'italian_mokhtasar', hadeethenc: 'it', wbw: null, store: BOTH },
   { code: 'az', native: 'Azərbaycanca', english: 'Azerbaijani', dir: 'ltr', tag: 'az', numbering: 'latn', status: 'built', strings: 'pack', reviewed: false, wave: 2, meanings: 'quranenc', quranenc: 'azeri_musayev', mokhtasar: 'azeri_mokhtasar', hadeethenc: 'az', wbw: null, store: PLAY },
 ] as const satisfies readonly LangEntry[]
 

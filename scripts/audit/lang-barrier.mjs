@@ -35,7 +35,10 @@ import { spawnSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
-const P = (...x) => path.join(ROOT, ...x)
+// PROCESSED_DIR=<dir> reads data/processed from another checkout (a worktree has none of its own).
+const P = (...x) => (x[0] === 'data/processed' || String(x[0]).startsWith('data/processed/')) && process.env.PROCESSED_DIR
+  ? path.join(path.resolve(process.env.PROCESSED_DIR), String(x[0]).slice('data/processed'.length), ...x.slice(1))
+  : path.join(ROOT, ...x)
 export const BASELINE = P('scripts/audit/lang-barrier-baseline.json')
 const has = (f) => fs.existsSync(f)
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
@@ -52,6 +55,7 @@ export const CLOSE = {
   'ayah.meaning': 'QuranEnc (ط) بلغة القارئ، أو (أ) للبنغالية والملايوية',
   'ayah.wbw': `QUL أو QuranWBW أو QF (add160 §أ7)؛ وما لا مصدر له: ${TALAL}`,
   'tafsir.mukhtasar': 'المختصر من QuranEnc؛ وإلا ترجمة معانٍ بحواشٍ تفسيرية بشرية من QuranEnc؛ وإلا الميسر بالطريقة 2 موسومًا (add160 §أ1)',
+  'tafsir.footnotes': 'حواشي ترجمة QuranEnc المعروضة على الآية (أُنجز: tafsir-place.ts)؛ وما لا حاشية له: الميسر بالطريقة 2 موسومًا',
   'hadith.text': 'HadeethEnc (آخر إصدار)؛ ثم رياض الصالحين والأربعون النووية المترجمة (رواد، IslamHouse) بالرقم؛ وإلا يُفهم من شرحه المترجم بالطريقة 2 (والنص لا يُترجم آليًا)',
   'hadith.sharh': 'HadeethEnc؛ وإلا شرح HadeethEnc العربي بالطريقة 2 موسومًا',
   'hadith.benefits': 'HadeethEnc؛ وإلا فوائد HadeethEnc العربية بالطريقة 2 موسومة',
@@ -256,6 +260,9 @@ export async function audit(opts = {}) {
   // language with no al-Mukhtasar shown: the same English Ibn Kathir, labelled «بالإنجليزية», beside the Arabic
   // al-Muyassar and al-Saʿdi. al-Muyassar and al-Saʿdi in Arabic beside a tafsir in the reader's language are not
   // counted (Arabic beside a meaning).
+  // Since add-on 0072-add160 §أ1, a language with no al-Mukhtasar shows in its place, on each ayah where the translator
+  // wrote one, the footnotes of its QuranEnc translation of the meanings (web/src/quran/tafsir-place.ts): human
+  // (`footnotes`), read from data/raw/quranenc/<the key shown> (the version the meanings were loaded from).
   const MOK = P('data/raw/quranenc-mokhtasar')
   const mokCount = (key) => {
     const dir = path.join(MOK, key)
@@ -267,12 +274,26 @@ export async function audit(opts = {}) {
   }
   T.add('ar', 'tafsir', 'mukhtasar', 'human', AYAT)
   T.add('en', 'tafsir', 'mukhtasar', 'human', AYAT)
+  const QE = P('data/raw/quranenc')
+  const footnoted = (key) => {
+    const dir = path.join(QE, key)
+    if (!has(dir)) return null
+    let n = 0
+    for (const f of fs.readdirSync(dir).filter((x) => /^\d{1,3}\.json$/.test(x)))
+      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.footnotes)) n++
+    return n
+  }
   for (const l of NON_AR.filter((x) => x !== 'en')) {
     const key = servedOf[l]?.mukhtasar && entry[l].mokhtasar ? entry[l].mokhtasar : null
     let n = key ? (has(MOK) ? mokCount(key) : AYAT) : 0
     n = Math.min(AYAT, n ?? AYAT)
     T.add(l, 'tafsir', 'mukhtasar', 'human', n)
-    T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n)
+    // no al-Mukhtasar: the translator's footnotes where the shown QuranEnc translation has one on the ayah
+    const fkey = !key && entry[l].meanings === 'quranenc' ? entry[l].quranenc : null
+    const f = fkey ? Math.min(AYAT - n, footnoted(fkey) ?? 0) : 0
+    if (fkey && footnoted(fkey) === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
+    T.add(l, 'tafsir', 'footnotes', 'human', f)
+    T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - f)
   }
   if (!has(MOK)) T.notes.push('tafsir: data/raw/quranenc-mokhtasar absent; al-Mukhtasar counted whole where data/served-langs.json has it')
 

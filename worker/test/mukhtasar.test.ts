@@ -42,9 +42,13 @@ describe('Mukhtasar switches (replies 0031-add9 and add14)', () => {
     expect((await get(env, '/api/mukhtasar/2/255?lang=fr')).body).toEqual({ text: 'texte reçu', book_title: 'المختصر في تفسير القرآن الكريم', lang: 'fr', source: 'quranenc', version: '1.0.0', source_key: 'french_mokhtasar' })
     expect((await get(env, '/api/mukhtasar/2/255?lang=en')).body).toEqual({ found: false })
   })
-  it('Arabic and Italian are never served (rule 7; Italian kept only)', async () => {
+  it('Arabic is never served (rule 7)', async () => {
     const env = envWith({ MUKHTASAR_QURANENC: 'true', MUKHTASAR_PUBLIC: 'true' })
-    for (const p of ['/api/mukhtasar/2/255?lang=ar', '/api/mukhtasar/2/255?lang=it', '/api/mukhtasar/2/255?lang=xyz', '/api/mukhtasar/115/1?lang=fr']) expect((await get(env, p)).status).toBe(404)
+    for (const p of ['/api/mukhtasar/2/255?lang=ar', '/api/mukhtasar/2/255?lang=xyz', '/api/mukhtasar/115/1?lang=fr']) expect((await get(env, p)).status).toBe(404)
+  })
+  it('Italian is served like the other languages since add-on 0072-add160 §أ1 (it was kept only before)', async () => {
+    const env = envWith({ MUKHTASAR_QURANENC: 'true', MUKHTASAR_PUBLIC: 'false' })
+    expect((await get(env, '/api/mukhtasar/2/255?lang=it')).body).toEqual({ text: 'testo', book_title: 'المختصر في تفسير القرآن الكريم', lang: 'it', source: 'quranenc', version: '1.0.0', source_key: 'italian_mokhtasar' })
   })
   it('mokhtasr.com on (only in a private preview): its row when QuranEnc has none', async () => {
     const env = envWith({ MUKHTASAR_QURANENC: 'true', MUKHTASAR_PUBLIC: 'true' })

@@ -43,8 +43,8 @@ describe('served languages (data/served-langs.json)', () => {
     const by = (b: string) => served.langs.filter((l) => l.badges.includes(b)).map((l) => l.code).sort()
     expect(by('full')).toContain('ar')
     // And QuranEnc's 28 other languages (add-on 0072-add60 §7): al-Mukhtasar is in none of them.
-    // Russian has none in QuranEnc, and Italian's is kept, not shown (CLAUDE.md §2 ط; add-on 0072-add158 §1.6).
-    expect(by('no-tafsir')).toEqual(['en', 'ms', 'ur', 'ru', 'it', ...Object.keys(KEYS_ADD60)].sort())
+    // Russian has none in QuranEnc; Italian's, kept since reply 0031-add14, is shown since add-on 0072-add160 §أ1.
+    expect(by('no-tafsir')).toEqual(['en', 'ms', 'ur', 'ru', ...Object.keys(KEYS_ADD60)].sort())
     // Malay, as in the reply: no translated tafsir, and some hadiths in Arabic.
     expect(served.langs.find((l) => l.code === 'ms')?.badges).toEqual(['no-tafsir', 'some-hadith-ar'])
   })
@@ -74,9 +74,11 @@ describe('served languages (data/served-langs.json)', () => {
     expect(shownBadges([{ badges: ['full'] }])).toEqual(['full'])
     for (const l of SERVED) expect(l.badges, l.code).toEqual(served.langs.find((x) => x.code === l.code)?.badges)
   })
-  it('the languages with hadiths are those the worker serves hadiths in; Italian and Arabic al-Mukhtasar are never counted', () => {
+  // Italian al-Mukhtasar is counted since add-on 0072-add160 §أ1 (shown like the others); the Arabic one never is.
+  it('the languages with hadiths are those the worker serves hadiths in; Arabic al-Mukhtasar is never counted', () => {
     for (const l of served.langs) expect(l.hadith.rows > 0, l.code).toBe((HADITH_LANGS as readonly string[]).includes(l.code))
-    expect(served.langs.some((l) => typeof l.mukhtasar === 'string' && /italian|arabic_mokhtasar/.test(l.mukhtasar))).toBe(false)
+    expect(served.langs.some((l) => typeof l.mukhtasar === 'string' && /arabic_mokhtasar/.test(l.mukhtasar))).toBe(false)
+    expect(served.langs.find((l) => l.code === 'it')?.mukhtasar).toBe('italian_mokhtasar')
   })
   it('the Arabic-script languages, and N’Ko (add-on 0072-add60 §7), read right to left, from their own letters', () => {
     expect(served.langs.filter((l) => l.dir === 'rtl').map((l) => l.code).sort()).toEqual(['ar', 'fa', 'ku', 'nqo', 'ps', 'ug', 'ur'])

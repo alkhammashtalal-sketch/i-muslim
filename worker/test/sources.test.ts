@@ -107,9 +107,10 @@ describe('the registry (data/sources.json)', () => {
   })
 
   const mokhtasar = path.join(ROOT, 'data/processed/mokhtasar-qe.sql')
-  it.runIf(fs.existsSync(mokhtasar))('al-Mukhtasar languages are those loaded, less Arabic and Italian (stored, not shown)', () => {
+  // Italian is shown since add-on 0072-add160 §أ1; Arabic is stored, never shown.
+  it.runIf(fs.existsSync(mokhtasar))('al-Mukhtasar languages are those loaded, less Arabic (stored, not shown)', () => {
     const langs = new Set([...fs.readFileSync(mokhtasar, 'utf8').matchAll(/^\('quranenc', '([a-z]{2,3})', 1, 1,/gm)].map((m) => m[1]))
-    expect([...langs].filter((l) => l !== 'ar' && l !== 'it').sort()).toEqual(sources.find((s) => s.id === 'mukhtasar')!.langs)
+    expect([...langs].filter((l) => l !== 'ar').sort()).toEqual(sources.find((s) => s.id === 'mukhtasar')!.langs)
   })
 
   const manifest = path.join(ROOT, 'data/raw/hadeethenc/MANIFEST.json')
