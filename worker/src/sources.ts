@@ -18,8 +18,8 @@ import { quranEncOn } from './mukhtasar'
 export const SOURCES_CRON = '0 3 1 * *'
 export const QURANENC_LIST = 'https://quranenc.com/api/v1/translations/list/'
 const UA = 'Muslim-app/1.0 (+https://github.com/alkhammashtalal-sketch/i-muslim)'
-/** Al-Mukhtasar in Arabic and Italian is stored, never shown (mukhtasar.ts). */
-const MUKHTASAR_NOT_SHOWN = new Set(['ar', 'it'])
+/** Al-Mukhtasar in Arabic is stored, never shown (mukhtasar.ts); Italian is shown since add-on 0072-add160 §أ1. */
+const MUKHTASAR_NOT_SHOWN = new Set(['ar'])
 const LANG_RE = /^[a-z]{2,3}$/
 const VERSION_RE = /^v?\d{1,4}(\.\d{1,4}){0,3}$/
 

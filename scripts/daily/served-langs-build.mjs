@@ -7,8 +7,8 @@
 //        serves: QuranEnc's 27 keys, source ط, and the Ayat archive's Bengali and Malay, source أ), and in
 //        meanings-add60.jsonl (QuranEnc's 28 other languages, add-on 0072-add60 §7) when it is there.
 // For each: the meanings (rows, source), al-Mukhtasar as QuranEnc serves it (its *_mokhtasar keys in
-// data/raw/quranenc-mokhtasar, with all 114 suras fetched; Arabic and Italian are stored and never shown, so they do
-// not count: worker/src/mukhtasar.ts), and HadeethEnc's rows in that language (data/processed/hadith.jsonl and
+// data/raw/quranenc-mokhtasar, with all 114 suras fetched; Arabic is stored and never shown, so it does not count:
+// worker/src/mukhtasar.ts; Italian is shown since add-on 0072-add160 §أ1), and HadeethEnc's rows in that language (data/processed/hadith.jsonl and
 // hadith_weak.jsonl, both loaded on next and shown: the weak with their badge) with how many carry an explanation, and
 // how many of those are hadiths shown in Arabic (the Arabic rows of the same two files): `of_arabic`, and its share of
 // the Arabic rows, `percent`. Then the badges (scripts/daily/served-langs-rule.mjs; reply 0033-add2 §2), which say
@@ -32,13 +32,15 @@ import { BADGES, badgesOf, hadithPercent } from './served-langs-rule.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const P = (...x) => path.join(ROOT, ...x)
-const QURAN = P('data/processed/quran.jsonl')
-const MEANINGS = P('data/processed/meanings.jsonl')
-const MEANINGS_ADD60 = P('data/processed/meanings-add60.jsonl')
+// PROCESSED_DIR=<dir> reads the processed files from another checkout's data/processed (a worktree has none).
+const PROC = (f) => (process.env.PROCESSED_DIR ? path.join(path.resolve(process.env.PROCESSED_DIR), f) : P('data/processed', f))
+const QURAN = PROC('quran.jsonl')
+const MEANINGS = PROC('meanings.jsonl')
+const MEANINGS_ADD60 = PROC('meanings-add60.jsonl')
 // Russian and Italian (add-on 0072-add158 §1.6: QuranEnc's keys outside /translations/list, taken as they are)
-const MEANINGS_ADD158 = P('data/processed/meanings-add158.jsonl')
-const HADITH = P('data/processed/hadith.jsonl')
-const HADITH_WEAK = P('data/processed/hadith_weak.jsonl')
+const MEANINGS_ADD158 = PROC('meanings-add158.jsonl')
+const HADITH = PROC('hadith.jsonl')
+const HADITH_WEAK = PROC('hadith_weak.jsonl')
 const MOKHTASAR = P('data/raw/quranenc-mokhtasar')
 const OUT = P('data/served-langs.json')
 
@@ -51,8 +53,8 @@ const MOKHTASAR_LANG = {
   indonesian: 'id', tagalog: 'tl', chinese: 'zh', uyghur: 'ug', japanese: 'ja', vietnamese: 'vi', thai: 'th', khmer: 'km', persian: 'fa',
   kurdish: 'ku', pashto: 'ps', hindi: 'hi', bengali: 'bn', telugu: 'te', malayalam: 'ml', assamese: 'as', tamil: 'ta', sinhalese: 'si', fulani: 'ff',
 }
-// Stored, never served (worker/src/mukhtasar.ts NOT_SHOWN).
-const MOKHTASAR_NOT_SHOWN = new Set(['ar', 'it'])
+// Stored, never served (worker/src/mukhtasar.ts NOT_SHOWN). Italian is served since add-on 0072-add160 §أ1.
+const MOKHTASAR_NOT_SHOWN = new Set(['ar'])
 
 async function* lines(file) {
   const rl = readline.createInterface({ input: fs.createReadStream(file), crlfDelay: Infinity })
