@@ -7,7 +7,7 @@
    "second": "pending: an independent model or a speaker",
    "back_translation": "see relay langs/quality.md"
   },
-  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; not yet read by an independent model"
+  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; read by an independent model (Claude Sonnet 5.5, 12 Nov 2026, add-on 0072-add160 review): all 205 new lines of prayers batch 2 and the Hajj lesson checked by script (placeholders, numbers, ﷺ, tone, no exclamation marks, completeness) and about 20 lines per language read against the English and Arabic; fixes in relay lessons-1.3-review.md; still machine translation"
  },
  "00b3f895": "Imam Ahmed, u predaji od njega",
  "042c2d19": "Ibn Baz",
@@ -462,7 +462,7 @@
  "49b10068": "Vitr i njegovo vrijeme",
  "87cf6664": "Najmanji vitr je jedan rekat, a možete ga klanjati s tri, pet ili sedam. Ova lekcija vas vodi kroz jedan rekat.",
  "76c5514c": "Koliko rekata",
- "2d3bc437": "Kunut u vitru je pohvalan, i možete ga ponekad izostaviti. Ako ga učite, podignete ruke u dovi, prije ruku’a ili poslije.",
+ "2d3bc437": "Kunut u vitru je pohvalan, i možete ga ponekad izostaviti. Ako ga učite, podižete ruke u dovi, prije ruku’a ili poslije.",
  "ee85834f": "Kunut u vitru",
  "8349c5d4": "Ako ste ga prespavali ili zaboravili, klanjate ga u prijepodne u parnom broju: ko inače klanja tri, klanja četiri.",
  "f6b78921": "Ako propustite vitr",
@@ -553,7 +553,7 @@
  "398438e9": "Džabir, Allah bio zadovoljan njime, opisuje hadž Vjerovjesnika ﷺ",
  "e380a2c0": "Poseban namaz za ihram",
  "212d71a5": "Ihram i telbija",
- "0125d882": "U ihramu muškarac ne oblači košulju, turban, hlače, ogrtač s kapuljačom ni kožne čarape, i ne pokriva glavu. Žena ne nosi prekrivač lica ni rukavice. Ne mirišete se, ne brijete kosu, ne lovite, ne sklapate brak i ne prosite, i klonite se bračnog odnosa i onoga što do njega vodi, grijeha i prepirke.",
+ "0125d882": "U ihramu muškarac ne oblači košulju, turban, hlače, ogrtač s kapuljačom ni kožne čarape, i ne pokriva glavu. Žena ne nosi prekrivač lica ni rukavice. Ne parfemirate se, ne brijete kosu, ne lovite, ne sklapate brak i ne tražite ruku, i klonite se bračnog odnosa i onoga što do njega vodi, grijeha i prepirke.",
  "84a902a5": "Rezanje kožnih čarapa za onoga ko ne nađe sandale",
  "04fe8a57": "Ono čega se kloni onaj u ihramu",
  "ac58a35d": "Kada stignete do Kabe, obilazite je sedam puta, počevši od Crnog kamena: ako vam je lahko, dodirnete ga i poljubite, a možete mu i dati znak rukom i reći Allahu ekber. Muškarac u prva tri kruga hoda ubrzanim korakom, a u preostala četiri normalno, i u ovom tavafu provlači ridu ispod desnog pazuha. Tavaf obavljate u stanju čistoće.",
@@ -564,7 +564,7 @@
  "83a799c5": "Zatim klanjate dva rekata iza Ibrahimovog mjesta, učeći nakon El-Fatihe sure El-Ihlas i El-Kafirun. Zatim pijete zemzem.",
  "6413e52d": "Riječi Muhammeda ibn Alije, Džaferovog oca, u njegovoj predaji od Džabira, Allah bio zadovoljan njime",
  "fa0c2c62": "Dva rekata tavafa",
- "ae8c6891": "Počinjete od Safe: penjete se na nju dok ne vidite Kabu, okrećete se prema kibli, izgovarate Allahovu jednoću i veličinu, i ovaj zikr izgovarate tri puta, doveći između. Zatim idete prema Mervi; muškarac trči između dvije zelene oznake. Na Mervi činite isto što ste činili na Safi. Sedam prelazaka, koji završavaju na Mervi.",
+ "ae8c6891": "Počinjete od Safe: penjete se na nju dok ne vidite Kabu, okrećete se prema kibli, izgovarate Allahovu jednoću i veličinu, i ovaj zikr izgovarate tri puta, uz dovu između. Zatim idete prema Mervi; muškarac trči između dvije zelene oznake. Na Mervi činite isto što ste činili na Safi. Sedam prelazaka, koji završavaju na Mervi.",
  "66e7f3e1": "Sa'j između Safe i Merve",
  "52706aa0": "Dobro došli. Ova lekcija vas prati korak po korak, najprije kroz umru, zatim kroz dane hadža njihovim redom, svaki korak s tekstom na kojem se temelji. Krenite dalje sa «Sljedeći» kada budete spremni.",
  "4244359a": "Dani hadža",

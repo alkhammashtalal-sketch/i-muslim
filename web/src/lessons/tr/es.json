@@ -7,7 +7,7 @@
    "second": "Claude Sonnet 5.5 (independent model, add-on 0072-add158 §1.7, rev3-a): every line read against the Arabic and English, no meaning difference after the fixes listed in relay review3.md",
    "back_translation": "see relay langs/quality.md"
   },
-  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; not yet read by an independent model"
+  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; read by an independent model (Claude Sonnet 5.5, 12 Nov 2026, add-on 0072-add160 review): all 205 new lines of prayers batch 2 and the Hajj lesson checked by script (placeholders, numbers, ﷺ, tone, no exclamation marks, completeness) and about 20 lines per language read against the English and Arabic; fixes in relay lessons-1.3-review.md; still machine translation"
  },
  "00b3f895": "El imam Ahmad, en una narración de él",
  "042c2d19": "Ibn Baz",
@@ -366,11 +366,11 @@
  "2c924e30": "Nota",
  "8490ade6": "Palabras de Ibn Uzaymín, no un hadiz",
  "4bb78851": "Otras oraciones",
- "3278a9d4": "Palabras de ‘Abdullah ibn Abi Awfa (que Allah esté complacido con él)",
+ "3278a9d4": "Palabras de ‘Abdullah ibn Abi Awfa (que Al-lah esté complacido con él)",
  "29531bbf": "Palabras de Talha ibn ‘Abdullah ibn ‘Awf",
- "afc4b626": "Palabras de ‘Abd ar-Rahman ibn Abi Layla, sobre Zayd ibn Arqam (que Allah esté complacido con él)",
- "0922ac14": "Según lo que Abu Ghalib narra de Anas (que Allah esté complacido con él)",
- "5e81fdea": "Palabras de Ibn ‘Abbas (que Allah esté complacido con él y con su padre)",
+ "afc4b626": "Palabras de ‘Abd ar-Rahman ibn Abi Layla, sobre Zayd ibn Arqam (que Al-lah esté complacido con él)",
+ "0922ac14": "Según lo que Abu Ghalib narra de Anas (que Al-lah esté complacido con él)",
+ "5e81fdea": "Palabras de Ibn ‘Abbas (que Al-lah esté complacido con él y con su padre)",
  "c7e76749": "Sunna regular",
  "74ad0ba4": "De dos en dos, antes y después de las oraciones obligatorias",
  "955a06ef": "Witr",
@@ -434,7 +434,7 @@
  "fd54d0d6": "El tercer takbir, luego la súplica por el difunto",
  "b1a3da29": "Dices el cuarto takbir, permaneces un poco de pie suplicando y luego das el salam.",
  "d2884631": "El cuarto takbir, luego el salam",
- "8f6f0ce8": "Cuando el sol o la luna se eclipsan, se llama: la oración nos reúne. Son dos rak'as, cada una con dos recitaciones y dos inclinaciones, y recuerdas a Allah y suplicas mucho hasta que pase.",
+ "8f6f0ce8": "Cuando el sol o la luna se eclipsan, se llama: la oración nos reúne. Son dos rak'as, cada una con dos recitaciones y dos inclinaciones, y recuerdas a Al-lah y suplicas mucho hasta que pase.",
  "babd7496": "La oración del eclipse",
  "c8f86881": "Tras levantarte de la inclinación recitas al-Fatiha y una sura larga, más corta que la primera recitación, y luego te inclinas por segunda vez.",
  "253bbf1b": "Luego el imam exhorta y recuerda a la gente.",

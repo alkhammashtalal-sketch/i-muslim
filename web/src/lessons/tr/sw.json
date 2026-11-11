@@ -7,7 +7,7 @@
    "second": "pending: an independent model or a speaker",
    "back_translation": "see relay langs/quality.md"
   },
-  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; not yet read by an independent model"
+  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; read by an independent model (Claude Sonnet 5.5, 12 Nov 2026, add-on 0072-add160 review): all 205 new lines of prayers batch 2 and the Hajj lesson checked by script (placeholders, numbers, ﷺ, tone, no exclamation marks, completeness) and about 20 lines per language read against the English and Arabic; fixes in relay lessons-1.3-review.md; still machine translation"
  },
  "00b3f895": "Imamu Ahmad, katika mapokezi kutoka kwake",
  "042c2d19": "Ibn Baz",

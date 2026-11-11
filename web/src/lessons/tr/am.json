@@ -7,7 +7,7 @@
    "second": "pending: an independent model or a speaker",
    "back_translation": "see relay langs/quality.md"
   },
-  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; not yet read by an independent model"
+  "hajj_1_3": "the Hajj lesson’s own words (add-on 0072-add160 §ب5, 65 lines): machine translation by Claude Opus 5.5 from their English and Arabic, with the language’s words for the prayers and the lessons’ frame as this file already has them; structure-checked by an independent model (Claude Sonnet 5.5, 12 Nov 2026): all 205 new lines checked by script and 10 lines read; no meaning review is possible without a speaker, so this language still needs a native speaker; still machine translation"
  },
  "00b3f895": "ኢማም አሕመድ፣ ከእርሳቸው በተዘገበ ዘገባ",
  "042c2d19": "ኢብኑ ባዝ",
