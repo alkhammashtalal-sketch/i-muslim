@@ -40,6 +40,11 @@ export type QiraatStrings = {
   playSura: string
   notInMoshaf: string
   hafs: string
+  /** The riwayat mp3quran has as recitations and the Complex has no text for (decision 7, decisions-1.3). */
+  audioTitle: string
+  audioIntro: string
+  /** «تلاوة بهذه الرواية، والنص المعروض حفص»: {name} is the riwaya whose text the reader shows (Hafs unless changed). */
+  audioLabel: string
 }
 
 const ar: QiraatStrings = {
@@ -74,6 +79,9 @@ const ar: QiraatStrings = {
   playSura: 'استمع لسورة {sura}',
   notInMoshaf: 'هذه السورة ليست في هذا التسجيل.',
   hafs: 'حفص',
+  audioTitle: 'روايات بالتلاوة وحدها',
+  audioIntro: 'روايات لم ينشر المجمع نصها، ولها تلاوات بشرية في موقع إم بي ثري قرآن، تُشغَّل من خوادمه بضغطتك.',
+  audioLabel: 'تلاوة بهذه الرواية، والنص المعروض {name}',
 }
 
 const en: QiraatStrings = {
@@ -108,6 +116,9 @@ const en: QiraatStrings = {
   playSura: 'Listen to Surah {sura}',
   notInMoshaf: 'This surah is not in this recording.',
   hafs: 'Hafs',
+  audioTitle: 'Narrations in recitation only',
+  audioIntro: 'Narrations whose text the Complex has not published, with human recitations on mp3quran.net, played from its servers when you press.',
+  audioLabel: 'A recitation in this narration; the text shown is {name}',
 }
 
 const machine = (o: QiraatStrings): QiraatStrings => o
@@ -130,6 +141,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'فائل ایک بار ڈاؤن لوڈ ہوتی ہے ({mb} MB)، پھر انٹرنیٹ کے بغیر چلتی ہے۔',
     listenNote: 'اس روایت میں انسانی تلاوتیں جیسے mp3quran.net نے انہیں نشان زد کیا، آپ کے دبانے پر ان کے سرورز سے چلتی ہیں؛ ہم انہیں میزبانی نہیں کرتے۔',
     playSura: 'سورۂ {sura} سنیں', notInMoshaf: 'یہ سورت اس ریکارڈنگ میں نہیں۔', hafs: 'حفص',
+    audioTitle: 'صرف تلاوت والی روایات', audioIntro: 'وہ روایات جن کا متن مجمع نے شائع نہیں کیا، اور mp3quran.net پر ان کی انسانی تلاوتیں ہیں، جو آپ کے دبانے پر ان کے سرورز سے چلتی ہیں۔',
+    audioLabel: 'اس روایت میں تلاوت؛ دکھایا گیا متن {name} کا ہے',
   }),
   id: machine({
     open: 'Qiraat', title: 'Qiraat dan riwayat', intro: 'Setiap riwayat dengan teks Kompleks Percetakan Al-Qur’an Raja Fahd sendiri dan fonnya untuk riwayat itu, sebagaimana diterbitkan Kompleks.',
@@ -146,6 +159,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'Berkas diunduh sekali ({mb} MB), lalu berfungsi tanpa koneksi.',
     listenNote: 'Tilawah manusia dalam riwayat ini sebagaimana diberi label oleh mp3quran.net, diputar dari server mereka saat Anda menekan; kami tidak menyimpannya.',
     playSura: 'Dengarkan Surah {sura}', notInMoshaf: 'Surah ini tidak ada dalam rekaman ini.', hafs: 'Hafs',
+    audioTitle: 'Riwayat dalam bacaan saja', audioIntro: 'Riwayat yang teksnya belum diterbitkan Kompleks, dengan bacaan manusia di mp3quran.net, diputar dari servernya saat Anda menekan.',
+    audioLabel: 'Bacaan dengan riwayat ini; teks yang ditampilkan adalah {name}',
   }),
   ms: machine({
     open: 'Qiraat', title: 'Qiraat dan riwayat', intro: 'Setiap riwayat dengan teks Kompleks Percetakan Al-Quran Raja Fahd sendiri dan fonnya untuk riwayat itu, seperti yang diterbitkan Kompleks.',
@@ -162,6 +177,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'Fail dimuat turun sekali ({mb} MB), kemudian berfungsi tanpa sambungan.',
     listenNote: 'Bacaan manusia dalam riwayat ini seperti yang dilabel oleh mp3quran.net, dimainkan daripada pelayan mereka apabila anda menekan; kami tidak menyimpannya.',
     playSura: 'Dengar Surah {sura}', notInMoshaf: 'Surah ini tiada dalam rakaman ini.', hafs: 'Hafs',
+    audioTitle: 'Riwayat dalam bacaan sahaja', audioIntro: 'Riwayat yang teksnya belum diterbitkan oleh Kompleks, dengan bacaan manusia di mp3quran.net, dimainkan dari pelayannya apabila anda menekan.',
+    audioLabel: 'Bacaan dengan riwayat ini; teks yang dipaparkan ialah {name}',
   }),
   tr: machine({
     open: 'Kıraatler', title: 'Kıraatler ve rivayetler', intro: 'Her rivayet, Kral Fahd Mushaf Basım Kompleksi’nin kendi metni ve o rivayet için hazırladığı hattıyla, Kompleks’in yayımladığı gibi.',
@@ -178,6 +195,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'Dosya bir kez indirilir ({mb} MB), sonra bağlantısız çalışır.',
     listenNote: 'Bu rivayetteki insan tilavetleri, mp3quran.net’in etiketlediği gibi; bastığınızda onların sunucularından çalınır, biz barındırmayız.',
     playSura: '{sura} suresini dinle', notInMoshaf: 'Bu sure bu kayıtta yok.', hafs: 'Hafs',
+    audioTitle: 'Yalnızca tilavetle rivayetler', audioIntro: 'Metnini Kompleks’in yayımlamadığı, mp3quran.net’te insan tilavetleri bulunan rivayetler; bastığınızda onun sunucularından çalınır.',
+    audioLabel: 'Bu rivayetle tilavet; gösterilen metin {name} rivayetidir',
   }),
   fr: machine({
     open: 'Lectures', title: 'Lectures et transmissions', intro: 'Chaque transmission dans le texte même du Complexe Roi Fahd pour l’impression du Noble Coran et dans sa police pour elle, tels que le Complexe les a publiés.',
@@ -194,6 +213,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'Le fichier se télécharge une fois ({mb} Mo), puis fonctionne hors ligne.',
     listenNote: 'Des récitations humaines dans cette transmission, telles que mp3quran.net les étiquette, lues depuis ses serveurs quand vous appuyez ; nous ne les hébergeons pas.',
     playSura: 'Écouter la sourate {sura}', notInMoshaf: 'Cette sourate n’est pas dans cet enregistrement.', hafs: 'Hafs',
+    audioTitle: 'Transmissions en récitation seulement', audioIntro: 'Des transmissions dont le Complexe n’a pas publié le texte, avec des récitations humaines sur mp3quran.net, lues depuis ses serveurs quand vous appuyez.',
+    audioLabel: 'Récitation dans cette transmission ; le texte affiché est celui de {name}',
   }),
   es: machine({
     open: 'Lecturas', title: 'Lecturas y transmisiones', intro: 'Cada transmisión con el texto propio del Complejo Rey Fahd para la Impresión del Noble Corán y su fuente para ella, tal como el Complejo los publicó.',
@@ -210,6 +231,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'El archivo se descarga una vez ({mb} MB) y luego funciona sin conexión.',
     listenNote: 'Recitaciones humanas en esta transmisión tal como mp3quran.net las etiqueta, reproducidas desde sus servidores cuando pulsas; nunca las alojamos.',
     playSura: 'Escuchar la sura {sura}', notInMoshaf: 'Esta sura no está en esta grabación.', hafs: 'Hafs',
+    audioTitle: 'Transmisiones solo en recitación', audioIntro: 'Transmisiones cuyo texto el Complejo no ha publicado, con recitaciones humanas en mp3quran.net, reproducidas desde sus servidores al pulsar.',
+    audioLabel: 'Recitación en esta transmisión; el texto mostrado es el de {name}',
   }),
   bn: machine({
     open: 'কিরাআত', title: 'কিরাআত ও রিওয়ায়াত', intro: 'প্রতিটি রিওয়ায়াত বাদশাহ ফাহাদ কুরআন মুদ্রণ কমপ্লেক্সের নিজস্ব পাঠ ও সেই রিওয়ায়াতের জন্য তার ফন্টে, যেমন কমপ্লেক্স প্রকাশ করেছে।',
@@ -226,6 +249,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'ফাইলটি একবার ডাউনলোড হয় ({mb} MB), তারপর অফলাইনে চলে।',
     listenNote: 'এই রিওয়ায়াতে মানুষের তিলাওয়াত, mp3quran.net যেমন চিহ্নিত করেছে; আপনি চাপলে তাদের সার্ভার থেকে বাজে, আমরা সংরক্ষণ করি না।',
     playSura: 'সূরা {sura} শুনুন', notInMoshaf: 'এই সূরা এই রেকর্ডিংয়ে নেই।', hafs: 'হাফস',
+    audioTitle: 'শুধু তিলাওয়াতে রিওয়ায়াত', audioIntro: 'যেসব রিওয়ায়াতের পাঠ কমপ্লেক্স প্রকাশ করেনি, mp3quran.net-এ সেগুলোর মানুষের তিলাওয়াত আছে, আপনি চাপলে তাদের সার্ভার থেকে বাজে।',
+    audioLabel: 'এই রিওয়ায়াতে তিলাওয়াত; দেখানো পাঠ {name}-এর',
   }),
   hi: machine({
     open: 'क़िराअतें', title: 'क़िराअतें और रिवायतें', intro: 'हर रिवायत किंग फ़हद क़ुरआन प्रिंटिंग कॉम्प्लेक्स के अपने पाठ और उस रिवायत के लिए उसके फ़ॉन्ट में, जैसा कॉम्प्लेक्स ने प्रकाशित किया।',
@@ -242,6 +267,8 @@ const QIRAAT_BASE: Record<BaseLang, QiraatStrings> = {
     sizeNote: 'फ़ाइल एक बार डाउनलोड होती है ({mb} MB), फिर बिना इंटरनेट चलती है।',
     listenNote: 'इस रिवायत में मानवीय तिलावतें, जैसा mp3quran.net ने चिह्नित किया; आपके दबाने पर उनके सर्वर से चलती हैं, हम इन्हें होस्ट नहीं करते।',
     playSura: 'सूरह {sura} सुनें', notInMoshaf: 'यह सूरह इस रिकॉर्डिंग में नहीं है।', hafs: 'हफ़्स',
+    audioTitle: 'केवल तिलावत वाली रिवायतें', audioIntro: 'वे रिवायतें जिनका पाठ कॉम्प्लेक्स ने प्रकाशित नहीं किया, mp3quran.net पर उनकी मानवीय तिलावतें हैं, जो आपके दबाने पर उनके सर्वर से चलती हैं।',
+    audioLabel: 'इस रिवायत में तिलावत; दिखाया गया पाठ {name} का है',
   }),
 }
 

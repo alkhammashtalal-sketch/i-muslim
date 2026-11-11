@@ -2720,7 +2720,10 @@
   "listenNote": "Recitazioni umane in questa trasmissione come le etichetta mp3quran.net, riprodotte dai suoi server quando premi; non le ospitiamo.",
   "playSura": "Ascolta la sura {sura}",
   "notInMoshaf": "Questa sura non è in questa registrazione.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Trasmissioni solo in recitazione",
+  "audioIntro": "Trasmissioni di cui il Complesso non ha pubblicato il testo, con recitazioni umane su mp3quran.net, riprodotte dai suoi server quando premi.",
+  "audioLabel": "Recitazione in questa trasmissione; il testo mostrato è quello di {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Il mio wird di oggi",

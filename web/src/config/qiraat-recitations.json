@@ -1170,5 +1170,463 @@
     ]
    }
   ]
- }
+ },
+ "audioOnly": [
+  {
+   "riwayaId": 3,
+   "name": {
+    "ar": "خلف عن حمزة",
+    "en": "Rewayat Khalaf A'n Hamzah"
+   },
+   "moshafs": [
+    {
+     "reciter": {
+      "ar": "عبدالرشيد صوفي",
+      "en": "Abdulrasheed Soufi"
+     },
+     "moshaf": {
+      "id": 64,
+      "ar": "خلف عن حمزة - مرتل",
+      "en": "Rewayat Khalaf A'n Hamzah - Murattal"
+     },
+     "riwayaId": 3,
+     "server": "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r1/",
+     "suras": null
+    },
+    {
+     "reciter": {
+      "ar": "أحمد ديبان",
+      "en": "Ahmad Deban"
+     },
+     "moshaf": {
+      "id": 311,
+      "ar": "خلف عن حمزة - مرتل",
+      "en": "Rewayat Khalaf A'n Hamzah - Murattal"
+     },
+     "riwayaId": 3,
+     "server": "https://cdn.mp3quran.net/audio/ahmad-deeban/r11/",
+     "suras": [
+      94,
+      97,
+      101,
+      107,
+      108,
+      109
+     ]
+    }
+   ]
+  },
+  {
+   "riwayaId": 9,
+   "name": {
+    "ar": "قراءة يعقوب الحضرمي بروايتي رويس وروح",
+    "en": "Rewayat Rowis and Rawh A'n Yakoob Al Hadrami"
+   },
+   "moshafs": [
+    {
+     "reciter": {
+      "ar": "ياسر المزروعي",
+      "en": "Yasser Al-Mazroyee"
+     },
+     "moshaf": {
+      "id": 95,
+      "ar": "قراءة يعقوب الحضرمي بروايتي رويس وروح - مرتل",
+      "en": "Rewayat Rowis and Rawh A'n Yakoob Al Hadrami  - Murattal"
+     },
+     "riwayaId": 9,
+     "server": "https://cdn.mp3quran.net/audio/yasser-mazrouei/r1/",
+     "suras": null
+    },
+    {
+     "reciter": {
+      "ar": "أحمد عيسى المعصراوي",
+      "en": "Ahmad Issa Al Maasaraawi"
+     },
+     "moshaf": {
+      "id": 290,
+      "ar": "قراءة يعقوب الحضرمي بروايتي رويس وروح - مرتل",
+      "en": "Rewayat Rowis and Rawh A'n Yakoob Al Hadrami  - Murattal"
+     },
+     "riwayaId": 9,
+     "server": "https://cdn.mp3quran.net/audio/ahmad-masarawi/r2/",
+     "suras": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+     ]
+    }
+   ]
+  },
+  {
+   "riwayaId": 12,
+   "name": {
+    "ar": "الدوري عن الكسائي",
+    "en": "Rewayat AlDorai A'n Al-Kisa'ai"
+   },
+   "moshafs": [
+    {
+     "reciter": {
+      "ar": "محمد عبدالحكيم سعيد العبدالله",
+      "en": "Mohammad Al-Abdullah"
+     },
+     "moshaf": {
+      "id": 117,
+      "ar": "الدوري عن الكسائي - مرتل",
+      "en": "Rewayat AlDorai A'n Al-Kisa'ai - Murattal"
+     },
+     "riwayaId": 12,
+     "server": "https://cdn.mp3quran.net/audio/muhammad-abdullah/r2/",
+     "suras": null
+    },
+    {
+     "reciter": {
+      "ar": "مفتاح السلطني",
+      "en": "Muftah Alsaltany"
+     },
+     "moshaf": {
+      "id": 180,
+      "ar": "الدوري عن الكسائي - مرتل",
+      "en": "Rewayat AlDorai A'n Al-Kisa'ai - Murattal"
+     },
+     "riwayaId": 12,
+     "server": "https://cdn.mp3quran.net/audio/muftah-saltani/r2/",
+     "suras": null
+    },
+    {
+     "reciter": {
+      "ar": "محمود الشيمي",
+      "en": "Mahmood AlSheimy"
+     },
+     "moshaf": {
+      "id": 151,
+      "ar": "الدوري عن الكسائي - مرتل",
+      "en": "Rewayat AlDorai A'n Al-Kisa'ai - Murattal"
+     },
+     "riwayaId": 12,
+     "server": "https://cdn.mp3quran.net/audio/mahmoud-sheimy/r1/",
+     "suras": null
+    },
+    {
+     "reciter": {
+      "ar": "عكاشة كميني",
+      "en": "Okasha Kameny"
+     },
+     "moshaf": {
+      "id": 272,
+      "ar": "الدوري عن الكسائي - مرتل",
+      "en": "Rewayat AlDorai A'n Al-Kisa'ai - Murattal"
+     },
+     "riwayaId": 12,
+     "server": "https://cdn.mp3quran.net/audio/okasha-kameny/r1/",
+     "suras": [
+      17,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+     ]
+    },
+    {
+     "reciter": {
+      "ar": "أحمد ديبان",
+      "en": "Ahmad Deban"
+     },
+     "moshaf": {
+      "id": 310,
+      "ar": "الدوري عن الكسائي - مرتل",
+      "en": "Rewayat AlDorai A'n Al-Kisa'ai - Murattal"
+     },
+     "riwayaId": 12,
+     "server": "https://cdn.mp3quran.net/audio/ahmad-deeban/r10/",
+     "suras": [
+      1,
+      94,
+      95,
+      100,
+      103,
+      105,
+      106,
+      108,
+      109,
+      110,
+      112,
+      113,
+      114
+     ]
+    },
+    {
+     "reciter": {
+      "ar": "مشاري العفاسي",
+      "en": "Mishary Alafasi"
+     },
+     "moshaf": {
+      "id": 124,
+      "ar": "الدوري عن الكسائي - مرتل",
+      "en": "Rewayat AlDorai A'n Al-Kisa'ai - Murattal"
+     },
+     "riwayaId": 12,
+     "server": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/",
+     "suras": [
+      12,
+      14,
+      25,
+      87,
+      97,
+      99
+     ]
+    }
+   ]
+  },
+  {
+   "riwayaId": 16,
+   "name": {
+    "ar": "ابن ذكوان عن ابن عامر",
+    "en": "Ibn Thakwan A'n Ibn Amer"
+   },
+   "moshafs": [
+    {
+     "reciter": {
+      "ar": "مفتاح السلطني",
+      "en": "Muftah Alsaltany"
+     },
+     "moshaf": {
+      "id": 196,
+      "ar": "ابن ذكوان عن ابن عامر - مرتل",
+      "en": "Ibn Thakwan A'n Ibn Amer - Murattal"
+     },
+     "riwayaId": 16,
+     "server": "https://cdn.mp3quran.net/audio/muftah-saltani/r5/",
+     "suras": null
+    },
+    {
+     "reciter": {
+      "ar": "أحمد ديبان",
+      "en": "Ahmad Deban"
+     },
+     "moshaf": {
+      "id": 308,
+      "ar": "ابن ذكوان عن ابن عامر - مرتل",
+      "en": "Ibn Thakwan A'n Ibn Amer - Murattal"
+     },
+     "riwayaId": 16,
+     "server": "https://cdn.mp3quran.net/audio/ahmad-deeban/r8/",
+     "suras": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      77,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      99,
+      100,
+      101,
+      103,
+      105,
+      107,
+      108,
+      109,
+      112,
+      113,
+      114
+     ]
+    }
+   ]
+  },
+  {
+   "riwayaId": 19,
+   "name": {
+    "ar": "هشام عن ابي عامر",
+    "en": "Hesham A'n Abi A'mer"
+   },
+   "moshafs": [
+    {
+     "reciter": {
+      "ar": "أحمد ديبان",
+      "en": "Ahmad Deban"
+     },
+     "moshaf": {
+      "id": 312,
+      "ar": "هشام عن ابي عامر - مرتل",
+      "en": "Hesham A'n Abi A'mer - Murattal"
+     },
+     "riwayaId": 19,
+     "server": "https://cdn.mp3quran.net/audio/ahmad-deeban/r12/",
+     "suras": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      85,
+      90,
+      92,
+      93,
+      94,
+      95,
+      99,
+      100,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      113,
+      114
+     ]
+    }
+   ]
+  },
+  {
+   "riwayaId": 20,
+   "name": {
+    "ar": "ابن جماز عن أبي جعفر",
+    "en": "Ibn Jammaz A'n Abi Ja'far"
+   },
+   "moshafs": [
+    {
+     "reciter": {
+      "ar": "أحمد ديبان",
+      "en": "Ahmad Deban"
+     },
+     "moshaf": {
+      "id": 313,
+      "ar": "ابن جماز عن أبي جعفر - مرتل",
+      "en": "Ibn Jammaz A'n Abi Ja'far - Murattal"
+     },
+     "riwayaId": 20,
+     "server": "https://cdn.mp3quran.net/audio/ahmad-deeban/r13/",
+     "suras": [
+      1,
+      93,
+      100,
+      102,
+      103,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+     ]
+    }
+   ]
+  }
+ ]
 }

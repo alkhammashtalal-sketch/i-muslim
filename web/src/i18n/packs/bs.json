@@ -2613,7 +2613,10 @@
   "listenNote": "Ljudska učenja u ovom rivajetu kako ih označava mp3quran.net, puštaju se s njihovih servera kada pritisnete; mi ih ne čuvamo.",
   "playSura": "Slušaj suru {sura}",
   "notInMoshaf": "Ova sura nije u ovom snimku.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Rivajeti samo u učenju",
+  "audioIntro": "Rivajeti čiji tekst Kompleks nije objavio, s ljudskim učenjima na mp3quran.net, puštaju se s njegovih servera kad pritisnete.",
+  "audioLabel": "Učenje u ovom rivajetu; prikazani tekst je {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Moj današnji vird",

@@ -2613,7 +2613,10 @@
   "listenNote": "Akhrinno dad oo riwaayaddan ah sida mp3quran.net u calaamadeysay, waxaa laga shiddaa server-kooda markaad riixdo; ma kaydino.",
   "playSura": "Dhegeyso Suuradda {sura}",
   "notInMoshaf": "Suuraddan kuma jirto duubistan.",
-  "hafs": "Xafs"
+  "hafs": "Xafs",
+  "audioTitle": "Riwaayado akhris keliya leh",
+  "audioIntro": "Riwaayado aan Xaruntu daabicin qoraalkooda, oo leh akhris dad ah oo ku jira mp3quran.net, kana shiddaa seerfarradiisa markaad riixdo.",
+  "audioLabel": "Akhris riwaayaddan ah; qoraalka la muujiyay waa kan {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Wirdigayga maanta",

@@ -2668,7 +2668,10 @@
   "listenNote": "Các bài đọc của con người theo bản truyền này như mp3quran.net ghi nhãn, phát từ máy chủ của họ khi bạn nhấn; chúng tôi không lưu trữ.",
   "playSura": "Nghe chương {sura}",
   "notInMoshaf": "Chương này không có trong bản ghi này.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Các bản truyền chỉ có tiếng đọc",
+  "audioIntro": "Các bản truyền mà Tổ hợp chưa công bố văn bản, có tiếng đọc của người trên mp3quran.net, phát từ máy chủ của trang khi bạn nhấn.",
+  "audioLabel": "Tiếng đọc theo bản truyền này; văn bản hiển thị là của {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Phần wird của tôi hôm nay",

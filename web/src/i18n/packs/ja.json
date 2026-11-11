@@ -2554,7 +2554,10 @@
   "listenNote": "この伝承による人の読誦で、mp3quran.net の表示どおりです。押すと先方のサーバーから再生され、当方では保管しません。",
   "playSura": "第{sura}章を聴く",
   "notInMoshaf": "この章はこの録音にありません。",
-  "hafs": "ハフス"
+  "hafs": "ハフス",
+  "audioTitle": "読誦のみの伝承",
+  "audioIntro": "印刷所が本文を公開していない伝承で、mp3quran.net に人による読誦があるもの。押すとそのサーバーから再生します。",
+  "audioLabel": "この伝承による読誦。表示される本文は{name}のものです"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "今日の私のウィルド",

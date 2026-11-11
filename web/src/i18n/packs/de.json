@@ -2680,7 +2680,10 @@
   "listenNote": "Menschliche Rezitationen in dieser Überlieferung, wie mp3quran.net sie bezeichnet, abgespielt von deren Servern, wenn Sie tippen; wir hosten sie nicht.",
   "playSura": "Sure {sura} anhören",
   "notInMoshaf": "Diese Sure ist nicht in dieser Aufnahme.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Überlieferungen nur als Rezitation",
+  "audioIntro": "Überlieferungen, deren Text der Komplex nicht veröffentlicht hat, mit menschlichen Rezitationen auf mp3quran.net, abgespielt von dessen Servern, wenn Sie tippen.",
+  "audioLabel": "Rezitation in dieser Überlieferung; der angezeigte Text ist der von {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Mein Wird heute",

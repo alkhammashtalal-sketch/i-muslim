@@ -129,6 +129,10 @@ export type RiwayaMoshaf = {
 }
 const RECITATIONS = recitations.riwayat as Record<string, RiwayaMoshaf[]>
 export const moshafsOf = (key: MushafKey): RiwayaMoshaf[] => RECITATIONS[key] ?? []
+/** The riwayat mp3quran recites and the Complex publishes no text for (decision 7, decisions-1.3): audio alone, by
+ *  mp3quran's own riwaya id and its own name of it, labelled «تلاوة بهذه الرواية، والنص المعروض حفص»; no text claimed. */
+export type AudioOnlyRiwaya = { riwayaId: number; name: { ar: string; en: string | null }; moshafs: RiwayaMoshaf[] }
+export const AUDIO_ONLY = (recitations as { audioOnly?: AudioOnlyRiwaya[] }).audioOnly ?? []
 export const hasSura = (m: RiwayaMoshaf, sura: number) => !m.suras || m.suras.includes(sura)
 export const suraUrl = (m: RiwayaMoshaf, sura: number) => `${m.server}${String(sura).padStart(3, '0')}.mp3`
 

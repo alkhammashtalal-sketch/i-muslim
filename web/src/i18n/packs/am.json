@@ -2569,7 +2569,10 @@
   "listenNote": "በዚህ ሪዋያ የሰው ቅራኣቶች፣ mp3quran.net እንደሰየማቸው፤ ሲጫኑ ከአገልጋዮቻቸው ይጫወታሉ፣ እኛ አናስቀምጣቸውም።",
   "playSura": "ሱራ {sura}ን ያዳምጡ",
   "notInMoshaf": "ይህ ሱራ በዚህ ቅጂ ውስጥ የለም።",
-  "hafs": "ሐፍስ"
+  "hafs": "ሐፍስ",
+  "audioTitle": "በንባብ ብቻ ያሉ ሪዋያዎች",
+  "audioIntro": "ኮምፕሌክሱ ጽሑፋቸውን ያላሳተማቸው፣ በmp3quran.net የሰው ንባቦች ያሏቸው ሪዋያዎች፤ ሲጫኑ ከአገልጋዮቹ ይጫወታሉ።",
+  "audioLabel": "በዚህ ሪዋያ የሚደረግ ንባብ፤ የሚታየው ጽሑፍ የ{name} ነው"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "የዛሬ ዊርዴ",

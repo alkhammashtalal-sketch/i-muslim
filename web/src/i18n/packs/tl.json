@@ -2662,7 +2662,10 @@
   "listenNote": "Mga pagbigkas ng tao sa riwayah na ito ayon sa label ng mp3quran.net, pinapatugtog mula sa kanilang mga server kapag pinindot mo; hindi namin ito iniimbak.",
   "playSura": "Pakinggan ang Surah {sura}",
   "notInMoshaf": "Wala ang surah na ito sa recording na ito.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Mga riwayah sa pagbigkas lamang",
+  "audioIntro": "Mga riwayah na hindi pa inilalathala ng Complex ang teksto, na may pagbigkas ng tao sa mp3quran.net, pinatutugtog mula sa mga server nito kapag pinindot mo.",
+  "audioLabel": "Pagbigkas sa riwayah na ito; ang tekstong ipinapakita ay sa {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Ang wird ko ngayon",

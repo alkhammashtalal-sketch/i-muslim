@@ -2630,7 +2630,10 @@
   "listenNote": "Karatuttukan mutane da wannan riwaya kamar yadda mp3quran.net ta yi musu alama, ana kunna su daga sabobinsu idan ka danna; ba mu ajiye su.",
   "playSura": "Saurari Surar {sura}",
   "notInMoshaf": "Wannan sura ba ta cikin wannan rikodin.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Riwayoyi da karatu kaɗai",
+  "audioIntro": "Riwayoyin da Cibiyar ba ta buga rubutunsu ba, waɗanda ke da karatun mutane a mp3quran.net, ana kunna su daga sabobinsu idan ka danna.",
+  "audioLabel": "Karatu da wannan riwaya; rubutun da aka nuna na {name} ne"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Wirdina na yau",

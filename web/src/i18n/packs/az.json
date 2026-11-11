@@ -2591,7 +2591,10 @@
   "listenNote": "Bu rəvayətdə insan tilavətləri, mp3quran.net onları necə işarələyibsə; basanda onların serverlərindən səslənir, biz saxlamırıq.",
   "playSura": "{sura} surəsini dinlə",
   "notInMoshaf": "Bu surə bu yazıda yoxdur.",
-  "hafs": "Həfs"
+  "hafs": "Həfs",
+  "audioTitle": "Yalnız tilavətdə olan rəvayətlər",
+  "audioIntro": "Mətnini Kompleksin dərc etmədiyi, mp3quran.net-də insan tilavətləri olan rəvayətlər; basdıqda onun serverlərindən səslənir.",
+  "audioLabel": "Bu rəvayətlə tilavət; göstərilən mətn {name} rəvayətidir"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Bugünkü virdim",

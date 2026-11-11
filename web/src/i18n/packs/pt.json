@@ -2729,7 +2729,10 @@
   "listenNote": "Recitações humanas nesta transmissão tal como mp3quran.net as rotula, tocadas a partir dos seus servidores quando toca; nunca as alojamos.",
   "playSura": "Ouvir a surata {sura}",
   "notInMoshaf": "Esta surata não está nesta gravação.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Transmissões só em recitação",
+  "audioIntro": "Transmissões cujo texto o Complexo não publicou, com recitações humanas no mp3quran.net, tocadas dos seus servidores quando você toca.",
+  "audioLabel": "Recitação nesta transmissão; o texto mostrado é o de {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Meu wird de hoje",
