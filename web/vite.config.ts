@@ -7,6 +7,7 @@ import { defineConfig, loadEnv, type Plugin } from 'vite'
 import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
 import { css74, UA74 } from './android-css74.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
+import { onDemandOnAndroid } from './src/native/android/uthmani-paths.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
 import manifest from './pwa-manifest.json' with { type: 'json' }
 import pkg from './package.json' with { type: 'json' }
@@ -40,6 +41,14 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, here, 'VITE_')
   const frozen = fs.existsSync(path.resolve(here, '../FREEZE'))
   const apiBase = native ? checkApiBase(env.VITE_API_BASE || process.env.VITE_API_BASE || NATIVE_API_DEFAULT, frozen) : ''
+  // The build's folder as resolved (dist, or --outDir): the plugins below remove files from it, never from another.
+  let outDir = path.resolve(here, 'dist')
+  const outDirOf: Plugin = {
+    name: 'muslim-out-dir',
+    configResolved(c) {
+      outDir = path.resolve(c.root, c.build.outDir)
+    },
+  }
 
   // The native build's entry (add-on 0072-add25): src/main-native.tsx loads the device's storage, then main.tsx.
   const nativeEntry: Plugin = {
@@ -87,7 +96,7 @@ export default defineConfig(({ mode }) => {
     name: 'muslim-no-page-fonts',
     apply: 'build',
     closeBundle() {
-      fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })
+      fs.rmSync(path.resolve(outDir, 'qcf'), { recursive: true, force: true })
     },
   }
 
@@ -99,21 +108,30 @@ export default defineConfig(({ mode }) => {
     },
     // The alerts' recorded sounds stay on the server (native-build.ts serverOnly): out of the app's copy of public/.
     closeBundle() {
-      const dir = path.resolve(here, 'dist/sounds')
+      const dir = path.resolve(outDir, 'sounds')
       for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (serverOnly(`sounds/${f}`)) fs.rmSync(path.join(dir, f))
       // The 1439 print's package files (Talal, 5 Nov 2026: its header and «عن المصحف» inside the 1439 package, not in
       // the base app): the phones download them from the server on request (web/src/quran/mushaf/packages.ts), so
       // they leave the app's copy of public/. The web build keeps them: it is that server.
-      fs.rmSync(path.resolve(here, 'dist/mushaf/nashr'), { recursive: true, force: true })
-      const about = path.resolve(here, 'dist/mushaf/about')
+      fs.rmSync(path.resolve(outDir, 'mushaf/nashr'), { recursive: true, force: true })
+      const about = path.resolve(outDir, 'mushaf/about')
       for (const f of fs.existsSync(about) ? fs.readdirSync(about) : []) if (/^hafs-\d+\.jpg$/.test(f)) fs.rmSync(path.join(about, f))
       // The Indo-Pak mushaf's package (add-on 0072-add147 §4, src/quran/mushaf/indopak.ts): downloaded from the server
       // on request, never in the app's own copy.
-      fs.rmSync(path.resolve(here, 'dist/mushaf/indopak'), { recursive: true, force: true })
+      fs.rmSync(path.resolve(outDir, 'mushaf/indopak'), { recursive: true, force: true })
       // The web page's large icons (final-1.2 decision 5, about 1.4 MB): the phones show their own app icon (AppIcon,
       // mipmap), so these two leave the app's copy of public/. icon-512 stays (the lock screen's artwork,
       // src/quran/media-session.ts), and icon-192 and apple-touch-icon stay (index.html).
-      for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(here, 'dist/icons', f), { force: true })
+      for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(outDir, 'icons', f), { force: true })
+      // The Android app's riwayat on request (add-on 0072-add160 §ب12; src/native/android/uthmani-paths.ts): the texts,
+      // fonts and comparison files of the riwayat other than Hafs leave the Android app's copy (about 15 MB) and come
+      // from the server when first opened. The iPhone app's build keeps them all, as before.
+      if (androidLegacy) {
+        const walk = (dir: string): string[] =>
+          fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)])) : []
+        for (const f of walk(path.resolve(outDir, 'uthmani'))) if (onDemandOnAndroid(path.relative(outDir, f).split(path.sep).join('/'))) fs.rmSync(f)
+        fs.rmSync(path.resolve(outDir, 'uthmani/diff'), { recursive: true, force: true })
+      }
     },
   }
 
@@ -149,6 +167,10 @@ export default defineConfig(({ mode }) => {
       // loads them; add-on 0072-add159).
       rolldownOptions: {
         output: {
+          // The first screen's style sheets as one file, in their order (src/styles/boot-css-web.ts and boot-css-native.ts;
+          // add-on 0072-add160 §ب12): every style sheet the entry reaches statically, so a screen now loaded when first
+          // opened keeps its style sheet at start and in its place, and the cascade stays the one it was.
+          codeSplitting: { groups: [{ name: 'first-screen', test: /\.css(?:$|\?)/, tags: ['$initial'], priority: 100 }] },
           chunkFileNames: (chunk: { name: string; moduleIds: readonly string[] }) =>
             !chunk.name.startsWith('lesson-') && chunk.moduleIds.some((m) => LESSON_CHUNK.test(m))
               ? 'assets/lesson-[name]-[hash].js'
@@ -161,6 +183,7 @@ export default defineConfig(({ mode }) => {
     // `VITE_API_PROXY=https://… npm run dev` reads /api from a running Worker.
     server: process.env.VITE_API_PROXY ? { proxy: { '/api': { target: process.env.VITE_API_PROXY, changeOrigin: true } } } : undefined,
     plugins: [
+      outDirOf,
       react(),
       noPageFonts,
       native && nativeEntry,

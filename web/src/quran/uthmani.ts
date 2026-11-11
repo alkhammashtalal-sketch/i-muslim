@@ -1,6 +1,8 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import index from '../../public/uthmani/index.json'
 import { loadPrefs, savePrefs } from './prefs'
+import { uthmaniFetch } from './uthmani-fetch'
+import { isAndroid } from '../native/platform'
 
 // The Uthmanic text layer (add-on 0072-add65 §1–§2): the King Fahd Complex's own Uthmanic text of each of its mushafs,
 // a second source for the Quran beside (أ), for the Mushaf pages (and later the tajweed and the word sheet; add65 §3,
@@ -45,7 +47,7 @@ const ready = new Map<MushafKey, MushafData>()
 export function loadMushaf(key: MushafKey = DEFAULT_MUSHAF): Promise<MushafData> {
   let p = pending.get(key)
   if (!p) {
-    p = fetch(`/uthmani/${key}.json?v=${mushafInfo(key).v}`).then(async (r) => {
+    p = uthmaniFetch(`/uthmani/${key}.json?v=${mushafInfo(key).v}`).then(async (r) => {
       if (!r.ok || !/json/.test(r.headers.get('content-type') ?? '')) throw new Error(`uthmani ${key}: not here`)
       const d = (await r.json()) as MushafData
       ready.set(key, d)
@@ -97,6 +99,14 @@ export function addMushafFont(key: MushafKey) {
   if (added.has(key) || typeof document === 'undefined' || !('fonts' in document) || typeof FontFace === 'undefined') return
   added.add(key)
   const m = mushafInfo(key)
+  // Android carries Hafs's font alone: another riwaya's comes from the device or the server (add-on 0072-add160 §ب12).
+  if (isAndroid() && key !== DEFAULT_MUSHAF) {
+    void import('../native/android/uthmani-remote')
+      .then((a) => a.androidFontFace(mushafFamily(key), `/uthmani/fonts/${m.font}?v=${m.v}`, { display: 'swap' }))
+      .then((face) => (document.fonts.add(face), face.load()))
+      .catch(() => added.delete(key))
+    return
+  }
   const face = new FontFace(mushafFamily(key), `url(/uthmani/fonts/${m.font}?v=${m.v}) format('truetype')`, { display: 'swap' })
   document.fonts.add(face)
   face.load().catch(() => added.delete(key))
