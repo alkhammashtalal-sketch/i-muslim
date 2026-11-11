@@ -34,12 +34,15 @@ const KEPT = {
   // Add-on 0072-add158 §1.6: no mp3quran list in these languages, so mp3quran's English names; and the few names
   // mp3quran's own Bengali, Russian, Malayalam and Thai lists write in Latin letters (read ids); Russian 4 is
   // mp3quran's «Абу Бакр Aль Шатри», a Latin «A» inside the Cyrillic, as its list writes it.
-  recitersAll: ['hi', 'uz', 'am', 'ta', 'ja'],
+  recitersAll: ['hi', 'am', 'ta', 'ja'],
   // mp3quran writes these names in Latin letters in its own list of the language; with those added in 1.3 (add-on
   // 0072-add160 §ب3), as its lists of 11 November 2026 give them.
   recitersSome: {
     bn: [340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
     ru: [4, 136, 283, 297, 306, 307, 314, 316, 340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
+    // Uzbek (decision 14, decisions-1.3): mp3quran's Russian (Cyrillic) name; English where the Russian list writes
+    // Latin, and for 256 and 259, whose Russian rows are lists of keywords («Коран,Аудио,Библиотека,MP3,…»), not names.
+    uz: [4, 136, 256, 259, 283, 297, 306, 307, 314, 316, 340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
     ml: [10904, 10905, 10906, 10908, 10913, 10917, 10918],
     th: [10904, 10905, 10906, 10908, 10913, 10917, 10918],
   } as Record<string, number[]>,

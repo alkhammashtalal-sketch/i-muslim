@@ -116,6 +116,9 @@ describe('names in the reader’s language', () => {
       expect(names.ps[String(r.read)], String(r.read)).toBe(r.name.ar)
       expect(names.ku[String(r.read)], String(r.read)).toBe(r.name.ar)
       for (const l of ['hi', 'uz', 'am', 'ta', 'ja']) expect(names[l][String(r.read)], `${l}:${r.read}`).toBeTruthy()
+      // Uzbek (decision 14, decisions-1.3): mp3quran's Russian name where it is a name in Cyrillic, else its English one
+      const ru = names.ru[String(r.read)]
+      expect(names.uz[String(r.read)], `uz:${r.read}`).toBe(ru && !/[,،]/.test(ru) && (ru.match(/[\u0400-\u04FF]/g) ?? []).length > (ru.match(/[A-Za-z]/g) ?? []).length ? ru : names.hi[String(r.read)])
     }
     // al-Shuraim and al-Minshawi in every list mp3quran has
     for (const l of ['fr', 'ru', 'de', 'es', 'tr', 'zh', 'th', 'ur', 'bn', 'bs', 'fa', 'ml', 'tl', 'id', 'pt', 'ha', 'sw'])
