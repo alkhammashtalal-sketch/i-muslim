@@ -9,7 +9,6 @@
 .qr-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; }
 .qr-dl dt { color: var(--muted); font: 600 14px/1.6 var(--font-ui); }
 .qr-dl dd { margin: 0; font: 400 15px/1.6 var(--font-ui); }
-.qr-links { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
 .qr-licence { color: var(--muted); }
 .qr-levels { justify-self: start; }
 .qr-changes { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }

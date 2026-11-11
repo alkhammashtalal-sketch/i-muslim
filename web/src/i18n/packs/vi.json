@@ -2575,7 +2575,6 @@
   "ayatCount": "Số câu theo cách đếm của bản truyền này: {n}",
   "pages": "Bản truyền và chuỗi truyền của nó, từ mushaf của Tổ hợp",
   "pagesNone": "Tổ hợp chưa công bố trên trang của mình một mushaf in theo bản truyền này, nên ở đây không có trang giới thiệu.",
-  "pdfLink": "Mushaf trên trang của Tổ hợp",
   "fontLink": "Phông chữ và tệp của bản truyền trên trang của Tổ hợp",
   "licence": "Giấy phép trong tệp phông chữ của Tổ hợp: dùng, sao chép và phân phối miễn phí, không bán và không sửa đổi. Vì vậy văn bản và phông chữ ở đây đúng như Tổ hợp đã công bố.",
   "diffIntro": "Những chỗ từ ngữ của bản truyền này khác với của Hafs trong chương {sura}, được tính tự động từng từ một từ hai tệp của Tổ hợp.",

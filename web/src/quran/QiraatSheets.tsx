@@ -8,7 +8,7 @@ import { RECITATION } from './recitation-strings'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { addMushafFont, mushafFamily, mushafInfo, useMushafKey, type MushafKey } from './uthmani'
 import { AboutSheet } from './mushaf/MushafSheets'
-import { diffInfo, hasSura, HAS_PAGES, LEVELS, LINKS, moshafsOf, playRiwaya, readers, riwayaParts, stopRiwaya, useRiwayaPlay, useSuraChanges, type Level } from './qiraat'
+import { diffInfo, hasSura, HAS_PAGES, LEVELS, moshafsOf, TEN_READINGS, playRiwaya, readers, riwayaParts, stopRiwaya, useRiwayaPlay, useSuraChanges, type Level } from './qiraat'
 import './qiraat.css'
 
 // «القراءات» in the reader (add-on 0072-add160 §ب2): the riwayat of the King Fahd Complex by their reader, each one
@@ -48,7 +48,6 @@ export default function QiraatSheets({ open, onClose, sura, suraName, onChoose }
     if (open) setView({ v: 'list' })
   }, [open])
   const back = () => setView({ v: 'list' })
-  const num = numFmt(lang)
   return (
     <>
       <Sheet open={open && view.v === 'list'} onClose={onClose} title={s.title}>
@@ -99,7 +98,7 @@ export default function QiraatSheets({ open, onClose, sura, suraName, onChoose }
       {view.v === 'about' && <AboutQiraa k={view.key} onClose={back} onPages={() => setView({ v: 'pages', key: view.key })} />}
       {view.v === 'pages' && <AboutSheet open onClose={() => setView({ v: 'about', key: view.key })} about={view.key} title={mushafInfo(view.key).riwaya.ar} />}
       {view.v === 'diff' && <DiffSheet k={view.key} sura={sura} suraName={suraName} onClose={back} />}
-      {view.v === 'listen' && <ListenSheet k={view.key} sura={sura} suraName={suraName} onClose={back} num={num} />}
+      {view.v === 'listen' && <ListenSheet k={view.key} sura={sura} suraName={suraName} onClose={back} />}
     </>
   )
 }
@@ -156,20 +155,11 @@ function AboutQiraa({ k, onClose, onPages }: { k: MushafKey; onClose: () => void
             {s.pagesNone}
           </p>
         )}
-        <ul className="qr-links">
-          {LINKS[k].pdf && (
-            <li>
-              <a className="text-link" href={LINKS[k].pdf} target="_blank" rel="noopener noreferrer">
-                {s.pdfLink}
-              </a>
-            </li>
-          )}
-          <li>
-            <a className="text-link" href={LINKS[k].font} target="_blank" rel="noopener noreferrer">
-              {s.fontLink}
-            </a>
-          </li>
-        </ul>
+        <p>
+          <a className="text-link" href={TEN_READINGS} target="_blank" rel="noopener noreferrer">
+            {s.fontLink}
+          </a>
+        </p>
         <p className="small qr-licence" data-testid="qiraa-licence">
           {s.licence}
         </p>
@@ -265,13 +255,12 @@ function DiffSheet({ k, sura, suraName, onClose }: { k: MushafKey; sura: number;
 
 /** «استمع بها»: mp3quran's moshafs of this riwaya (source و), each by its reciter and mp3quran's own label; this sura on
  *  press, from their server. */
-function ListenSheet({ k, sura, suraName, onClose, num }: { k: MushafKey; sura: number; suraName: string; onClose: () => void; num: (n: number) => string }) {
+function ListenSheet({ k, sura, suraName, onClose }: { k: MushafKey; sura: number; suraName: string; onClose: () => void }) {
   const { lang } = useI18n()
   const s = QIRAAT[lang]
   const r = RECITATION[lang]
   const play = useRiwayaPlay()
   const list = moshafsOf(k)
-  void num
   return (
     <Sheet
       open

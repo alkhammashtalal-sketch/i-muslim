@@ -78,7 +78,7 @@ test('«المصحف في صفحة»: one choice with each riwaya, its edition a
   await page.getByTestId('open-display').click()
   const sheet = page.locator('dialog.sheet[open]')
   const group = sheet.getByRole('radiogroup', { name: DISPLAY.ar.mushafHeading })
-  await expect(group.getByRole('radio')).toHaveCount(7)
+  await expect(group.getByRole('radio')).toHaveCount(8) // al-Susi added (add-on 0072-add160 §ب2)
   await expect(group.getByRole('radio', { checked: true })).toContainText('رواية حفص عن عاصم الكوفي')
   await expect(sheet.getByTestId('mushaf-warsh')).toContainText(/الحجم [٠-٩]/)
   if (SHOTS) await sheet.locator('section[aria-labelledby="rdd-mushaf-h"]').screenshot({ path: path.join(SHOTS, 'c-mushaf-choice-ar.png') })

@@ -30,20 +30,10 @@ export function readers(): { reader: { ar: string; latn: string }; riwayat: Mush
   return out
 }
 
-const QC = 'https://qurancomplex.gov.sa/wp-content/uploads/isdarat'
-const FONTS = 'https://fonts.qurancomplex.gov.sa'
-/** The Complex's pages for each riwaya: its font's page (version, the zip with the font and the Word file), and its
- *  printed mushaf's PDF where the Complex publishes one (data/sources/qurancomplex-tarif/manifest.jsonl). */
-export const LINKS: Record<MushafKey, { font: string; pdf?: string }> = {
-  hafs: { font: `${FONTS}/hafs-reading`, pdf: `${QC}/hafs/standard39-2.pdf` },
-  warsh: { font: `${FONTS}/warsh-reading`, pdf: `${QC}/qiraat/warsh39-1.pdf` },
-  qalun: { font: `${FONTS}/qaloun-reading`, pdf: `${QC}/qiraat/qaloun-1.pdf` },
-  bazzi: { font: `${FONTS}/bazzi-reading` },
-  qunbul: { font: `${FONTS}/qunbul-reading` },
-  douri: { font: `${FONTS}/douri-reading`, pdf: `${QC}/qiraat/douri-1.pdf` },
-  susi: { font: `${FONTS}/sousi-reading`, pdf: `${QC}/qiraat/sousi-1.pdf` },
-  shubah: { font: `${FONTS}/shouba-reading`, pdf: `${QC}/qiraat/shuba-1.pdf` },
-}
+/** The Complex's page of its riwayat's fonts and files, «القراءات العشر» (the one the sources page shows). Since 8
+ *  November it redirects to the Complex's new site, which answers 404 (data/link-snapshot.json `held`); not replaced
+ *  (CLAUDE.md §2), asked of Talal. The printed mushafs' PDFs are named under their pages (AboutSheet), not linked. */
+export const TEN_READINGS = 'https://fonts.qurancomplex.gov.sa/ten-readings'
 /** The riwayat whose «هذا المصحف الكريم» pages are shown (scripts/qf/mushaf-assets.mjs ABOUT; Hafs's in the 1439 package). */
 export const HAS_PAGES = new Set<MushafKey>(['hafs', 'warsh', 'qalun', 'douri', 'susi', 'shubah'])
 
