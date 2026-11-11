@@ -5,13 +5,18 @@
 // transliteration when our server sends it. In every other interface language the lesson's own words come translated
 // (tr.ts, add-on 0072-add157 §7): the lesson is drawn once they are loaded.
 // Imported by the lesson pages only: it is in their lazy chunks.
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import type { Lang } from '../../../shared/api'
 import { api } from '../api/base'
 import { openToday } from '../v2/daily/Screen'
 import { CHROME, contentLang, type Chrome } from './chrome'
 import { loadLessonTr, type LessonTr } from './tr'
+import { loadReaderLang } from './reader-lang-load'
+import type { LessonLangData } from './reader-lang'
+import { useI18n } from '../i18n'
+import { quranEncUrl } from '../quran/meaning-credit'
+import { langEntry } from '../../../shared/langs'
 import { hasRoute } from './registry'
 import { ListenAyah, ListenText } from '../listen/Listen'
 import type { SpeakGuard, SpeakRole } from '../listen/guard'
@@ -36,6 +41,11 @@ export type MountOptions = {
   fetchHadith: (id: string, lang: string) => Promise<unknown>
   /** GET /api/passage/quran:S:A (worker/src/passage.ts), or null */
   fetchAyah: (id: string) => Promise<unknown>
+  /** GET /api/passage/quran:S:A?ml= (worker/src/reader.ts): the passage with its meaning in the language, or null */
+  fetchMeaning?: (id: string, lang: string) => Promise<unknown>
+  /** the lesson's ayat and hadiths in the reader's language where our data has them (add-on 0072-add160 §أ6,
+   *  reader-lang.js): the language's file, its tag and direction, and the Mushaf reader's own words in the language */
+  readerLang?: ReaderLangOpts
   /** The app's listen button (add-on 0072-add14) in an element the lesson places under the text: the app draws it there.
    *  Absent on the review page. */
   listen?: (spec: ListenSpec) => HTMLElement
@@ -55,6 +65,13 @@ export type ListenSpec =
   | { kind: 'ayah'; id: string; meaning?: { text: string; lang: string; ayah?: string } | null }
   | { kind: 'speak'; text: string; lang: string; role: SpeakRole; guard?: SpeakGuard }
 export type CardsSpec = { kind: 'step'; step: number; count: number }
+export type ReaderLangOpts = {
+  data: LessonLangData
+  tag: string
+  dir: 'rtl' | 'ltr'
+  labels: { meaningMine: string; quranEncEdition: string; meaningFootnotes: string; meaningArchive: string }
+  creditUrl: (key: string) => string
+}
 export type MountedLesson = {
   destroy: () => void
   /** Every step's card as the lesson builds it, its texts come, away from the page («الدرس كله», add-on 0072-add30 §1). */
@@ -88,6 +105,8 @@ async function getJson(url: string): Promise<unknown> {
 // The lesson's hadith and ayah texts by id (texts.js): the routes the app's hadith page and Quran reader use.
 const fetchHadith = (id: string, lang: string) => getJson(api(`/api/hadith/${id}?lang=${lang}`))
 const fetchAyah = (id: string) => getJson(api(`/api/passage/${encodeURIComponent(id)}`)) // as web/src/api/client.ts asks
+// the ayah's meaning in the reader's language, as the Mushaf reader asks it (add-on 0072-add160 §أ6)
+const fetchMeaning = (id: string, lang: string) => getJson(api(`/api/passage/${encodeURIComponent(id)}?ml=${encodeURIComponent(lang)}`))
 
 function scrollTop() {
   window.scrollTo?.(0, 0)
@@ -190,12 +209,13 @@ export function LessonHost({
     if (!l?.lessonCards) return
     setDeck(l.lessonCards().then((cs) => (cs.length ? lessonDeck(cs, lang, data, title, cardsStrings(lang).wholeLesson, `muslim-cards-${id}-all`) : null)))
   }
-  // the lesson's own words in the interface's language (tr.ts): undefined while they load, null where there are none
-  const [tr, setTr] = useState<{ lang: Lang; tr: LessonTr | null } | undefined>(undefined)
+  // the lesson's own words in the interface's language (tr.ts), and its ayat and hadiths in it (reader-lang-load.ts):
+  // undefined while they load, null where there are none
+  const [tr, setTr] = useState<{ lang: Lang; tr: LessonTr | null; rl: LessonLangData | null } | undefined>(undefined)
   useEffect(() => {
     let alive = true
-    void loadLessonTr(lang).then((x) => {
-      if (alive) setTr({ lang, tr: x })
+    void Promise.all([loadLessonTr(lang), loadReaderLang(lang)]).then(([x, rl]) => {
+      if (alive) setTr({ lang, tr: x, rl })
     })
     return () => {
       alive = false
@@ -203,6 +223,21 @@ export function LessonHost({
   }, [lang])
   const ready = tr?.lang === lang
   const own = tr && tr.lang === lang ? tr.tr : null
+  const { t: ui } = useI18n()
+  const rlData = tr && tr.lang === lang ? tr.rl : null
+  // the Mushaf reader's own words in the language, by value (the memo below stays while they do)
+  const { meaningMine, quranEncEdition, meaningFootnotes, meaningArchive } = ui
+  const readerLang = useMemo<ReaderLangOpts | undefined>(() => {
+    const e = langEntry(lang)
+    if (!rlData || !e) return undefined
+    return {
+      data: rlData,
+      tag: e.tag,
+      dir: e.dir,
+      labels: { meaningMine, quranEncEdition, meaningFootnotes, meaningArchive },
+      creditUrl: (key: string) => quranEncUrl(key, lang),
+    }
+  }, [rlData, lang, meaningMine, quranEncEdition, meaningFootnotes, meaningArchive])
   useEffect(() => {
     const root = ref.current
     if (!root || !ready) return
@@ -212,11 +247,13 @@ export function LessonHost({
       lang: content,
       chrome: content === 'en' && lang !== 'en' ? CHROME[lang] : undefined,
       tr: content === 'en' && own ? own : undefined,
+      readerLang: content === 'en' ? readerLang : undefined,
       navigate: goApp,
       hasRoute,
       scrollTop,
       fetchHadith,
       fetchAyah,
+      fetchMeaning,
       listen,
       cards,
       ...more,
@@ -235,7 +272,7 @@ export function LessonHost({
       setSlots([])
       setCardSlots([])
     }
-  }, [lang, ready, own, data, mount, translitSura, listen, cards, more, onMounted])
+  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, cards, more, onMounted])
   // the page's stylesheet is scoped to #lsn-<id> (scripts/lessons/build.mjs): an id, so the app's classes do not reach in
   return (
     <div className="lsn-frame">

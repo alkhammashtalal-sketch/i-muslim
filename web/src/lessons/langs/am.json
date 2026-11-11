@@ -1,0 +1,520 @@
+{
+ "_generated": {
+  "by": "scripts/lessons/langs.mjs",
+  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json",
+  "addon": "0072-add160 §أ6"
+ },
+ "lang": "am",
+ "ayat": {
+  "quran:1:1": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "96eacc45da75360d",
+    "footnotes": "b3139eaca47d463d"
+   }
+  },
+  "quran:1:2": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "cf49bda0af737fe4"
+   }
+  },
+  "quran:1:3": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "9569f19b4427cfe0"
+   }
+  },
+  "quran:1:4": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "935eaaf2ae557fcd"
+   }
+  },
+  "quran:1:5": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "ce2eb7c6970ac85c"
+   }
+  },
+  "quran:1:6": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "c64ae0f4cf45d061"
+   }
+  },
+  "quran:1:7": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "a8d6251c6b9d99f8",
+    "footnotes": "54dfdf948fc77760"
+   }
+  },
+  "quran:5:6": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "82fd75fa2e5883aa"
+   }
+  },
+  "quran:112:1": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "494ba91f4fbe6c60"
+   }
+  },
+  "quran:112:2": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "4a6eb634d88cda0e"
+   }
+  },
+  "quran:112:3": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "d1a0d92fddcf7031"
+   }
+  },
+  "quran:112:4": {
+   "shown": "am",
+   "src": "quranenc",
+   "key": "amharic_sadiq",
+   "version": "1.1.2",
+   "translator": "Muhammad Sadiq",
+   "sha": {
+    "text": "1dd298f67ff31920"
+   }
+  }
+ },
+ "hadith": {
+  "3018": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "90923a62e5038ff2"
+   }
+  },
+  "3033": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "7d4af84b7d9ef017"
+   }
+  },
+  "3059": {
+   "shown": "en"
+  },
+  "3086": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "6e9bc04732f3eb02"
+   }
+  },
+  "3095": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "773963c18787c920"
+   }
+  },
+  "3096": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "d843509d686ee685"
+   }
+  },
+  "3100": {
+   "shown": "ar"
+  },
+  "3103": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "4b0c693db786d357"
+   }
+  },
+  "3104": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "540e45ff8cda9de8"
+   }
+  },
+  "3105": {
+   "shown": "en"
+  },
+  "3177": {
+   "shown": "en"
+  },
+  "3185": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "32a3b048c1233bcb"
+   }
+  },
+  "3230": {
+   "shown": "ar"
+  },
+  "3284": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "6f1c635050ad7fab"
+   }
+  },
+  "3313": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "a93c848f0faf0e00"
+   }
+  },
+  "3368": {
+   "shown": "en"
+  },
+  "3444": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "9822071c56e57fb4"
+   }
+  },
+  "3534": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "d47c232ab2287a4e"
+   }
+  },
+  "3535": {
+   "shown": "en"
+  },
+  "3566": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "52f2506c8558457a"
+   }
+  },
+  "3727": {
+   "shown": "en"
+  },
+  "4560": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "ae4bcb281933af4e"
+   }
+  },
+  "5215": {
+   "shown": "en"
+  },
+  "5321": {
+   "shown": "en"
+  },
+  "5377": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "89dde014b575b3a2"
+   }
+  },
+  "5378": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "9ac834215bb4813b"
+   }
+  },
+  "5382": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "958f220498d77d67"
+   }
+  },
+  "5391": {
+   "shown": "en"
+  },
+  "5844": {
+   "shown": "en"
+  },
+  "6050": {
+   "shown": "en"
+  },
+  "8375": {
+   "shown": "en"
+  },
+  "8378": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "ca778ec12d391824"
+   }
+  },
+  "8380": {
+   "shown": "en"
+  },
+  "8381": {
+   "shown": "en"
+  },
+  "8383": {
+   "shown": "en"
+  },
+  "8384": {
+   "shown": "en"
+  },
+  "8386": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "194c2e86e9d4c7c7"
+   }
+  },
+  "8388": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "d39e1578a854b605"
+   }
+  },
+  "10883": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "985644b93ff41f26"
+   }
+  },
+  "10901": {
+   "shown": "en"
+  },
+  "10902": {
+   "shown": "en"
+  },
+  "10906": {
+   "shown": "en"
+  },
+  "10908": {
+   "shown": "en"
+  },
+  "10909": {
+   "shown": "en"
+  },
+  "10915": {
+   "shown": "en"
+  },
+  "10916": {
+   "shown": "en"
+  },
+  "10922": {
+   "shown": "en"
+  },
+  "10925": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "06dee09053601749"
+   }
+  },
+  "10927": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "9fe7f57abd6de38c"
+   }
+  },
+  "10928": {
+   "shown": "en"
+  },
+  "10931": {
+   "shown": "en"
+  },
+  "10941": {
+   "shown": "en"
+  },
+  "10945": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "162d0f767a829eb4"
+   }
+  },
+  "10947": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "670f64395eebe165"
+   }
+  },
+  "10951": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "5882a9edb5f546a4"
+   }
+  },
+  "65081": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "cad96bc55c2f4d37"
+   }
+  },
+  "65082": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "8db8a791b4289aa0"
+   }
+  },
+  "65098": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "1c0c4240ca3eaa3a"
+   }
+  },
+  "65100": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "902bbd23ee1fe14a"
+   }
+  },
+  "65104": {
+   "shown": "am",
+   "src": "hadeethenc",
+   "version": "v1.23.0",
+   "sha": {
+    "text": "db216243877c213f"
+   }
+  },
+  "65349": {
+   "shown": "ar"
+  },
+  "65435": {
+   "shown": "ar"
+  },
+  "65440": {
+   "shown": "ar"
+  },
+  "65441": {
+   "shown": "ar"
+  },
+  "65442": {
+   "shown": "ar"
+  },
+  "65446": {
+   "shown": "ar"
+  },
+  "65459": {
+   "shown": "ar"
+  },
+  "65463": {
+   "shown": "en"
+  },
+  "65532": {
+   "shown": "ar"
+  },
+  "65533": {
+   "shown": "ar"
+  },
+  "65731": {
+   "shown": "ar"
+  },
+  "65732": {
+   "shown": "ar"
+  }
+ },
+ "count": {
+  "ayat": {
+   "human": 12,
+   "en": 0
+  },
+  "hadith": {
+   "human": 31,
+   "en": 28,
+   "ar": 13
+  },
+  "parts": {
+   "en": 14,
+   "ar": 27
+  }
+ }
+}

@@ -16,6 +16,7 @@
 // HadeethEnc English translation writes none for these texts.
 import { createCompanion } from './companion.js'
 import { createTexts } from '../texts.js'
+import { createReaderLang, FALLBACK, needBoth, readerLangViews } from '../reader-lang.js'
 import { photoBlock } from '../photos.js'
 import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
@@ -49,6 +50,14 @@ const N = STEPS.length
 // an ayah by the reciter's recording, a text of ours or a translation in the device's voice; never an Arabic hadith
 const listen = (spec) => (opts.listen && !offscreen ? opts.listen(spec) : null)
 const okText = (got) => (got && got.s === 'ok' ? got.text : null)
+// the ayat and hadiths in the reader's language where our data has them (../reader-lang.js, add-on 0072-add160 §أ6):
+// on the English page of another language only; elsewhere, and wherever it gives FALLBACK, the page is as it was
+const RLO = opts.lang === 'en' ? opts.readerLang ?? null : null
+const RL = createReaderLang({ langData: RLO?.data ?? null, fetchHadith: opts.fetchHadith, fetchMeaning: opts.fetchMeaning ?? (async () => null) })
+const RV = RLO ? readerLangViews({ RL, h, tag: RLO.tag, dir: RLO.dir, labels: RLO.labels, creditUrl: RLO.creditUrl, listen: (spec) => listen(spec) }) : null
+const need = (x) => needBoth(TX.need(x), RL.need(x))
+// a hadith's translation in the reader's language, whole, once in the step (or FALLBACK: the English of today)
+const rlHadith = (id, o = {}) => (RV ? RV.hadith(id, T[state.lang], DATA.hadith[id], { arText: okText(TX.hadith(id, 'ar', 'hadeeth')) || '', ...o }) : FALLBACK)
 
 const T = {
   ar: {
@@ -276,7 +285,8 @@ function fullText(id) {
   const H = DATA.hadith[id]
   if (TX.hadith(id, 'ar', 'hadeeth').s === 'none') return null // no text from the server: the source line has the link
   const kids = [hadithText(id, 'ar', 'hadeeth', 'full', null)]
-  if (state.lang === 'en') kids.push(H.en ? hadithText(id, 'en', 'hadeeth', 'full', null, 'p', 'en-text') : h('p', { class: 'none', text: t.noEn }))
+  // in the reader's language the step shows the translation whole already (../reader-lang.js)
+  if (state.lang === 'en' && RL.hadith(id).s === 'none') kids.push(H.en ? hadithText(id, 'en', 'hadeeth', 'full', null, 'p', 'en-text') : h('p', { class: 'none', text: t.noEn }))
   return h('details', { class: 'full' }, h('summary', { text: t.full }), ...kids)
 }
 
@@ -292,10 +302,15 @@ function excerptBlock(ex, cls = 'how-item') {
   // a part of the explanation, the benefits or the word meanings is labelled so, and never shown as the hadith's own words
   if (field !== 'hadeeth') kids.push(h('p', { class: 'part-label', text: ex.label ? t[ex.label] : partLabel(field) }))
   if (ex.ar) kids.push(hadithText(ex.id, 'ar', field, 'excerpt', ex.ar, 'p', 'ar', ex.idx))
-  if (state.lang === 'en') kids.push(ex.en ? hadithText(ex.id, 'en', ex.en_field || field, 'excerpt', ex.en, 'p', 'en-text', ex.en_idx) : h('p', { class: 'none', text: !H.en ? t.noEn : field !== 'hadeeth' ? t.noEnPart : '' }))
+  // in the reader's language (add-on 0072-add160 §أ6): the hadith's translation whole in place of the English cut of its
+  // text; a part of its explanation or benefits keeps its English cut (a translation is not cut: decision 13)
+  const rl = state.lang === 'en' ? rlHadith(ex.id) : FALLBACK
+  const enKept = state.lang === 'en' && !(field === 'hadeeth' && rl !== FALLBACK)
+  if (enKept) kids.push(ex.en ? hadithText(ex.id, 'en', ex.en_field || field, 'excerpt', ex.en, 'p', 'en-text', ex.en_idx) : h('p', { class: 'none', text: !H.en ? t.noEn : field !== 'hadeeth' ? t.noEnPart : '' }))
   // the English translation (or explanation) heard in the device's voice; the Arabic is not (add-on 0072-add14 §3)
-  const enText = state.lang === 'en' && ex.en ? okText(TX.slice(ex.en)) : null
+  const enText = enKept && ex.en ? okText(TX.slice(ex.en)) : null
   if (enText) kids.push(listen({ kind: 'speak', text: enText, lang: 'en', role: (ex.en_field || field) === 'hadeeth' ? 'hadith-translation' : 'explanation', guard: { quotes: [okText(TX.hadith(ex.id, 'ar', 'hadeeth')) || ''] } }))
+  if (rl !== FALLBACK && rl) kids.push(rl)
   kids.push(sourceLine(ex.id))
   if (!ex.nofull) kids.push(fullText(ex.id)) // a long hadith is cut to its evidence, the source line links its full text (add-on 0072-add5 §21)
   return h('div', { class: cls }, ...kids)
@@ -311,9 +326,11 @@ function quranEvidence(ex) {
   if (TX.ayah(A.id, 'text').s !== 'none') kids.push(h('p', { class: 'ar', lang: 'ar', dir: 'rtl' }, ayahPart(A, 'text', 'span', {}), '⁠', ayahMark(A.aya)))
   // under the ayah: its recitation, and on the English page its meaning beside it (add-on 0072-add14 §4)
   const ayahText = okText(TX.ayah(A.id, 'text'))
-  const enMeaning = state.lang === 'en' ? okText(TX.ayah(A.id, 'text_en')) : null
-  if (ayahText) kids.push(listen({ kind: 'ayah', id: A.id, meaning: enMeaning ? { text: enMeaning, lang: 'en', ayah: ayahText } : null }))
-  if (state.lang === 'en') kids.push(ayahPart(A, 'text_en', 'p', { class: 'en-text', lang: 'en', dir: 'ltr' }))
+  // in the reader's language its meaning as the Mushaf reader shows it, in place of Sahih International (add-on 0072-add160 §أ6)
+  const rlBlock = state.lang === 'en' && RV ? RV.ayahBlock(A) : FALLBACK
+  const enMeaning = state.lang === 'en' ? (rlBlock !== FALLBACK ? RV.ayahText(A) : okText(TX.ayah(A.id, 'text_en'))) : null
+  if (ayahText) kids.push(listen({ kind: 'ayah', id: A.id, meaning: enMeaning ? { text: enMeaning, lang: rlBlock !== FALLBACK ? RL.lang : 'en', ayah: ayahText } : null }))
+  if (state.lang === 'en') kids.push(rlBlock !== FALLBACK ? rlBlock : ayahPart(A, 'text_en', 'p', { class: 'en-text', lang: 'en', dir: 'ltr' }))
   kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
   kids.push(h('details', { class: 'full' }, h('summary', { text: t.tafsirH(state.lang === 'ar' ? A.ref : `${A.sura}:${A.aya}`) }),
     ayahPart(A, 'muyassar', 'p', { class: 'ar', lang: 'ar', dir: 'rtl' }),
@@ -358,7 +375,9 @@ function closeLine(F) {
   const t = T[state.lang]
   const L = F.line, lines = []
   lines.push(hadithText(L.id, 'ar', L.field, 'excerpt', L.ar, 'p', 'feet-line ar', L.idx))
-  if (state.lang === 'en') {
+  const rl = state.lang === 'en' && L.field === 'hadeeth' ? rlHadith(L.id) : FALLBACK
+  if (rl !== FALLBACK) { if (rl) lines.push(rl) } // the hadith's translation whole, in the reader's language
+  else if (state.lang === 'en') {
     if (L.en) lines.push(hadithText(L.id, 'en', L.en_field, 'excerpt', L.en, 'p', 'feet-line en-text', L.en_idx))
     else if (F.line_en) lines.push(hadithText(F.line_en.id, 'en', F.line_en.en_field, 'excerpt', F.line_en.en, 'p', 'feet-line en-text', F.line_en.en_idx))
     else lines.push(h('p', { class: 'none', text: t.noEnPart }))
@@ -556,11 +575,15 @@ function quranBlock(say, withAudio) {
     // al-Fatiha's transliteration under its ayah, as Quran Foundation gives it through our server (add-on 0071-add14 §4)
     if (A.translit) kids.push(h('span', { class: 'translit' }, h('span', { class: 'tl-label', text: t.translitH }),
       h('span', { class: 'tl-text', lang: 'en', dir: 'ltr', 'data-ref': A.id, 'data-field': 'translit', 'data-kind': 'full', text: A.translit })))
-    if (state.lang === 'en') kids.push(ayahPart(A, 'text_en', 'span', { class: 'en-text', style: 'display:block', lang: 'en', dir: 'ltr' }))
+    if (state.lang === 'en') {
+      const line = RV ? RV.ayahLine(A, 'span', 'rl-line') : FALLBACK
+      kids.push(line !== FALLBACK ? line : ayahPart(A, 'text_en', 'span', { class: 'en-text', style: 'display:block', lang: 'en', dir: 'ltr' }))
+    }
     list.append(h('button', { class: 'ayah', type: 'button', 'data-id': A.id, 'data-sura': A.sura, 'data-aya': A.aya, onclick: () => { state.ayah = A.id; showTafsir() } }, ...kids))
   }
   const box = h('div', { class: 'say-box' }, say.example ? h('p', { class: 'example', text: t.example }) : null, list,
-    state.lang === 'en' ? h('p', { class: 'src' }, h('span', { text: 'Meaning: Sahih International, quran.ksu.edu.sa' })) : null,
+    state.lang === 'en' && RV ? RV.ayahCredit(ayat) : null,
+    state.lang === 'en' && ayat.some((A) => RL.ayah(A.id).s === 'none') ? h('p', { class: 'src' }, h('span', { text: 'Meaning: Sahih International, quran.ksu.edu.sa' })) : null,
     ayat.some((A) => A.translit) ? h('p', { class: 'src' }, h('a', { href: DATA.qf.source.url, target: '_blank', rel: 'noopener', lang: 'en', dir: 'ltr', text: t.qfSrc })) : null)
   showTafsir()
   return [box, withAudio ? listenBlock() : null, h('p', { class: 'src', text: t.tapAyah }), tafsir]
@@ -575,7 +598,8 @@ function sayBlock(st) {
     h('p', { class: 'ar dhikr', lang: 'ar', dir: 'rtl', 'data-ref': `binbaz:${say.id}`, 'data-kind': 'excerpt', 'data-start': say.start, 'data-end': say.end, text: say.text }),
     h('p', { class: 'src' }, h('span', { text: t.rulingSrc(say.title) }), h('a', { href: say.url, target: '_blank', rel: 'noopener', text: t.openPage })))]
   const H = DATA.hadith[say.id]
-  const meaning = state.lang === 'en'
+  const rl = state.lang === 'en' ? rlHadith(say.id) : FALLBACK
+  const meaning = rl !== FALLBACK ? rl : state.lang === 'en'
     ? h('div', { class: 'meaning' }, h('p', { class: 'label', text: t.meaningHadith }), say.en ? hadithText(say.id, 'en', 'hadeeth', 'excerpt', say.en, 'p', 'en-text') : h('p', { class: 'none', text: t.noEn }),
       say.en && okText(TX.slice(say.en)) ? listen({ kind: 'speak', text: okText(TX.slice(say.en)), lang: 'en', role: 'hadith-translation', guard: { quotes: [okText(TX.hadith(say.id, 'ar', 'hadeeth')) || ''] } }) : null)
     : TX.hadith(say.id, 'ar', 'explanation').s === 'none' ? null : h('details', { class: 'full meaning' }, h('summary', { text: t.meaningHadith }), hadithText(say.id, 'ar', 'explanation', 'full', null, 'p', 'ui'))
@@ -615,6 +639,7 @@ function kickerOf(i) { return STEPS[i].kicker }
 // one step's card: its title, its four fields and its links (render below; and, away from the page, «اصنع كروت للدرس كله»)
 function stepCard(st) {
   const t = T[state.lang]
+  RV?.resetStep() // each hadith's translation once in the step
   const stepBtn = (k) => { const s = STEPS.find((x) => x.key === k); return h('button', { type: 'button', onclick: () => go(s.n), text: `${state.lang === 'ar' ? ar(s.n + 1) : s.n + 1} · ${s.title[state.lang]}` }) }
   // the four fixed fields of every step (add-on 0071-add8 §أ): what to do (our sentence), what to say, the evidence, its
   // ruling; the close-ups after «what to do»; under «the evidence» our data first, then sunnah.com (add-on 0071-add10)
@@ -654,7 +679,7 @@ function stepCard(st) {
 function render() {
   const t = T[state.lang]
   const st = STEPS[state.step]
-  const asked = TX.need([st, st.feet || st.seven || st.hand ? DATA.feet : null])
+  const asked = need([st, st.feet || st.seven || st.hand ? DATA.feet : null])
   if (asked) {
     const at = state.step
     asked.then(() => {
@@ -791,7 +816,7 @@ return {
     const out = []
     for (let i = 0; i < N; i++) {
       const st = STEPS[i]
-      const asked = TX.need([st, st.feet || st.seven || st.hand ? DATA.feet : null])
+      const asked = need([st, st.feet || st.seven || st.hand ? DATA.feet : null])
       if (asked) await asked
       if (destroyed) return out
       const was = { step: state.step, ayah: state.ayah }

@@ -157,3 +157,34 @@
 :is(#lsn-prayer, #lsn-wudu) .view .src {
   margin: 0;
 }
+/* The ayat's meanings and the hadiths' translations in the reader's language (reader-lang.js, add-on 0072-add160
+   §أ6): each in its own language's direction (dir on the element; text-align: start follows it), its lines apart. */
+:is(#lsn-prayer, #lsn-wudu) .rl-tr,
+:is(#lsn-prayer, #lsn-wudu) .rl-meaning {
+  margin-top: 12px;
+}
+:is(#lsn-prayer, #lsn-wudu) .rl-text {
+  margin: 6px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: var(--text);
+  text-align: start;
+  unicode-bidi: isolate;
+}
+:is(#lsn-prayer, #lsn-wudu) .rl-text[dir='rtl'],
+:is(#lsn-prayer, #lsn-wudu) .rl-notes[dir='rtl'] {
+  line-height: 2.1;
+}
+:is(#lsn-prayer, #lsn-wudu) .ayah .rl-text {
+  margin-top: 0;
+}
+:is(#lsn-prayer, #lsn-wudu) .pm-mean.rl-text {
+  margin-top: 10px;
+  font-size: 1.0625rem;
+  text-align: center;
+}
+:is(#lsn-prayer, #lsn-wudu) .rl-notes {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  text-align: start;
+}
