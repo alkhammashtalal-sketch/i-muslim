@@ -3,7 +3,7 @@ import type { Lang } from '../../shared/api'
 import { isLang } from './i18n'
 import { isPackLang, isRegistered } from '../../shared/langs'
 import { contentFor } from './v2/lang/served'
-import { firstRunLanguage } from './v2/lang/first-run'
+import { deviceTimeZone, firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
 import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, homeLookOf, qiblaOf, type HomeLook, type QiblaStyle } from './v2/home/sky/look'
 // «مظهر يومك» (`look`): absent means «الأصلي», the default (homeLookOf); its qibla mark (`qibla`): absent means B
@@ -26,8 +26,9 @@ function load(): Settings {
   } catch {
     stored = {}
   }
-  // The first run: the phone's language (0048-add2 §6); after it, the saved choice.
-  if (!saved) stored = { ...stored, ...firstRunLanguage(typeof navigator === 'undefined' ? [] : navigator.languages?.length ? navigator.languages : [navigator.language]) }
+  // The first run: the phone's language when it is one of the 32, else Arabic or English by the region (0048-add2 §6,
+  // add-on 0072-add163 §٧); after it, the saved choice (and iCloud's, merged before this runs: main-native.tsx).
+  if (!saved) stored = { ...stored, ...firstRunLanguage(typeof navigator === 'undefined' ? [] : navigator.languages?.length ? navigator.languages : [navigator.language], deviceTimeZone()) }
   // A theme kept from before the day-only version (reply 0043-add7) is dropped.
   const { theme: _theme, ...kept } = stored as Partial<Settings> & { theme?: unknown }
   const s: Settings = { ...DEFAULTS, ...kept }

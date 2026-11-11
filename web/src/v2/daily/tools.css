@@ -174,6 +174,13 @@
 .dhikr-ayat .mkp-n {
   font-size: 13px;
 }
+/* The ayah marker as a target of 44 px or more (final-1.2 decision 1, add-on 0072-add163 §٦): 10 px of padding taken
+   back by the margin, so the marker is drawn and the line laid out exactly as before (28 px at the reader's size, 24 at
+   the smallest: 48 and 44 to the finger). No max(): Android 10's web view (Chrome 74) would drop the rule. */
+.dhikr-ayat .ayah-num {
+  padding: 10px;
+  margin: -10px calc(0.05em - 10px);
+}
 .dhikr-suras {
   display: flex;
   flex-wrap: wrap;
