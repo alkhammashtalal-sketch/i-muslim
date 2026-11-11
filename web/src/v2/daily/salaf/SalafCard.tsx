@@ -14,6 +14,7 @@ import { navigate } from '../../../quran/route'
 import { SalafShareSheet } from './SalafShare'
 import { CardsSheet, MakeCardsButton } from '../../cards/CardsSheet'
 import { salafDeck } from '../../cards/decks'
+import { CompactCard, isCompact, SealQuote, useCardView } from '../../home/yourday/Card'
 import './salaf.css'
 
 const TITLE = 'من أقوال السلف'
@@ -104,12 +105,15 @@ function SalafMore({ card }: { card: Card }) {
 
 export function SalafCard() {
   const { lang } = useI18n()
+  const view = useCardView()
   const [card] = useState(() => salafOfDay())
   const [day] = useState(() => salafDay())
   const [sharing, setSharing] = useState(false)
   const [cards, setCards] = useState(false)
   const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   if (!salafShown(lang) || !card) return null
+  // «يومك» compact (add-on 0072-add161 §2): the topic and who said it, from the card's own data.
+  if (isCompact(view)) return <CompactCard seal={<SealQuote />} title={TITLE} line={card.topic} lineAr sub={salafAttribution(card)} subAr />
   return (
     <>
       <SalafCardView card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} />

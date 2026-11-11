@@ -5,6 +5,7 @@
 // interface only (§5 أ).
 import fs from 'node:fs'
 import path from 'node:path'
+import { CARD_IDS } from '../../web/src/v2/home/yourday/model'
 import { describe, expect, it } from 'vitest'
 import data from '../../data/salaf-daily.json'
 import { SALAF_CARDS, salafAttribution, salafIndex, salafOfDay, salafParts, salafShown, salafSource, salafVolPage } from '../../web/src/v2/daily/salaf/salaf-model'
@@ -156,9 +157,12 @@ describe('«من أقوال السلف»: the card', () => {
     for (const l of LANGS.filter((x) => x !== 'ar')) expect(salafShown(l), l).toBe(false)
     const src = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/salaf/SalafCard.tsx'), 'utf8')
     expect(src).toContain('if (!salafShown(lang) || !card) return null')
-    // On the home page under «يومك», after «اسم من أسماء الله».
-    const slots = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/HomeSlots.tsx'), 'utf8')
+    // On the home page under «يومك», after «اسم من أسماء الله»: a card of «يومك» since add-on 0072-add161 §2 (its
+    // default place in the layout, right after the Name).
+    const slots = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/yourday/YourDay.tsx'), 'utf8')
     expect(slots.indexOf('<SalafCard />')).toBeGreaterThan(slots.indexOf('<NameOfDay />'))
+    const ids = CARD_IDS as readonly string[]
+    expect(ids.indexOf('salaf')).toBe(ids.indexOf('name') + 1)
   })
 
   it('«قال فلان» or «يُروى عن فلان», «الكتاب» with its volume and page, and the link opening outside', () => {

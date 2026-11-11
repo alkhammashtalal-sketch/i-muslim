@@ -1,0 +1,167 @@
+// «يومك» as cards the reader arranges (add-on 0072-add161 §2; the coordinator's choices, by Talal's mandate, in
+// 0072-add163 §1). Pure functions (no React), tested in worker/test/home-cards-0072.test.ts.
+//
+// - Every section of «يومك» under the locked first screen is a card, in one order kept on this device and in iCloud
+//   (storage/cloud.ts): shown or hidden, compact or expanded.
+// - The default is the page as it was: the cards that were there, in their order, expanded; the six new cards hidden
+//   and compact; «وِردي اليوم» first after the date card (add-on 0072-add154 §5), shown only with a plan. A reader who
+//   never arranges has nothing stored: the key is removed whenever the layout equals the default.
+// - The quick-access grid is one card; the tiles inside keep their own order (shortcuts/model.ts) and hide here.
+// - A stored layout from a later build may name cards this build does not know: they are kept as they are (in their
+//   place, written back on save) and never drawn. A card this build adds that the stored layout lacks goes in at its
+//   default place, with its defaults.
+import { deviceStorage } from '../../../storage/device'
+
+export const CARD_IDS = [
+  'wird',
+  'shortcuts',
+  'ayah',
+  'hadith',
+  'mawaqif',
+  'ramadan',
+  'name',
+  'salaf',
+  'nextPrayer',
+  'prayerLesson',
+  'wuduLesson',
+  'fasting',
+  'qibla',
+  'weather',
+] as const
+export type CardId = (typeof CARD_IDS)[number]
+export type Size = 'compact' | 'expanded'
+export const isCardId = (x: unknown): x is CardId => (CARD_IDS as readonly unknown[]).includes(x)
+
+/** The cards that were on the page before (shown and expanded by default) and the new ones (hidden and compact). */
+export const NEW_CARDS: readonly CardId[] = ['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
+/** Cards that open their own page on a tap (a tap on the others opens them in place). */
+export const TOOL_CARDS: readonly CardId[] = ['mawaqif', 'ramadan', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla']
+
+const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
+  // «وِردي اليوم» shows only with a plan (the card itself says whether there is one): «on» here is the reader's switch.
+  wird: { on: true, size: 'compact' },
+  shortcuts: { on: true, size: 'expanded' },
+  ayah: { on: true, size: 'expanded' },
+  hadith: { on: true, size: 'expanded' },
+  mawaqif: { on: true, size: 'expanded' },
+  ramadan: { on: true, size: 'expanded' },
+  name: { on: true, size: 'expanded' },
+  salaf: { on: true, size: 'expanded' },
+  nextPrayer: { on: false, size: 'compact' },
+  prayerLesson: { on: false, size: 'compact' },
+  wuduLesson: { on: false, size: 'compact' },
+  fasting: { on: false, size: 'compact' },
+  qibla: { on: false, size: 'compact' },
+  weather: { on: false, size: 'compact' },
+}
+
+/** One card's place: `id` is a string, so that a later build's card survives here. */
+export type Entry = { id: string; on: boolean; size: Size }
+export type Layout = { cards: Entry[]; tilesOff: string[] }
+
+export const LAYOUT_KEY = 'muslim.home.cards.v1'
+
+export const defaultLayout = (): Layout => ({ cards: CARD_IDS.map((id) => ({ id, ...DEFAULTS[id] })), tilesOff: [] })
+
+const isSize = (x: unknown): x is Size => x === 'compact' || x === 'expanded'
+const ID = /^[A-Za-z][A-Za-z0-9_-]{0,39}$/
+
+/** A stored layout made whole: bad entries and repeats dropped, unknown ids kept, missing known ids put back at their
+ *  default place (after the nearest default neighbour before them that is present; else first). */
+export function normalizeLayout(raw: unknown): Layout {
+  const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? (raw as Record<string, unknown>) : {}
+  const seen = new Set<string>()
+  const cards: Entry[] = []
+  if (Array.isArray(o.cards))
+    for (const v of o.cards) {
+      const e = v && typeof v === 'object' ? (v as Record<string, unknown>) : null
+      const id = e?.id
+      if (typeof id !== 'string' || !ID.test(id) || seen.has(id)) continue
+      seen.add(id)
+      const d = isCardId(id) ? DEFAULTS[id] : { on: false, size: 'compact' as Size }
+      cards.push({ id, on: typeof e!.on === 'boolean' ? e!.on : d.on, size: isSize(e!.size) ? e!.size : d.size })
+    }
+  CARD_IDS.forEach((id, k) => {
+    if (seen.has(id)) return
+    const before = CARD_IDS.slice(0, k)
+      .reverse()
+      .find((p) => seen.has(p))
+    const at = before ? cards.findIndex((c) => c.id === before) + 1 : 0
+    cards.splice(at, 0, { id, ...DEFAULTS[id] })
+    seen.add(id)
+  })
+  const tilesOff = Array.isArray(o.tilesOff) ? [...new Set(o.tilesOff.filter((t): t is string => typeof t === 'string' && ID.test(t)))] : []
+  return { cards, tilesOff }
+}
+
+export const sameLayout = (a: Layout, b: Layout) => JSON.stringify(a) === JSON.stringify(b)
+export const isDefault = (l: Layout) => sameLayout(normalizeLayout(l), defaultLayout())
+
+export const entryOf = (l: Layout, id: CardId): Entry => l.cards.find((c) => c.id === id) ?? { id, ...DEFAULTS[id] }
+
+/** The known cards in their order (a later build's are left out). */
+export const knownCards = (l: Layout): (Entry & { id: CardId })[] => l.cards.filter((c): c is Entry & { id: CardId } => isCardId(c.id))
+
+const update = (l: Layout, id: string, f: (e: Entry) => Entry): Layout => ({ ...l, cards: l.cards.map((c) => (c.id === id ? f(c) : c)) })
+
+export const setOn = (l: Layout, id: CardId, on: boolean): Layout => update(l, id, (c) => ({ ...c, on }))
+export const setSize = (l: Layout, id: CardId, size: Size): Layout => update(l, id, (c) => ({ ...c, size }))
+/** Every card of `ids` (the shown ones the reader sees) to one size. */
+export const setAllSizes = (l: Layout, size: Size, ids: readonly string[] = CARD_IDS): Layout => ({
+  ...l,
+  cards: l.cards.map((c) => (ids.includes(c.id) ? { ...c, size } : c)),
+})
+
+/** `id` moved `by` places among `view` (the cards of one list the reader sees, in their order): it takes the place of
+ *  the card it passes, in the whole order; the cards not in the view keep theirs. */
+export function moveBy(l: Layout, id: string, by: number, view: readonly string[]): Layout {
+  const from = view.indexOf(id)
+  if (from < 0 || !by) return l
+  const to = Math.max(0, Math.min(view.length - 1, from + by))
+  if (to === from) return l
+  return moveTo(l, id, view[to], to > from ? 'after' : 'before')
+}
+
+/** `id` put just before or after `target` in the whole order. */
+export function moveTo(l: Layout, id: string, target: string, side: 'before' | 'after'): Layout {
+  if (id === target) return l
+  const me = l.cards.find((c) => c.id === id)
+  if (!me || !l.cards.some((c) => c.id === target)) return l
+  const rest = l.cards.filter((c) => c.id !== id)
+  const at = rest.findIndex((c) => c.id === target) + (side === 'after' ? 1 : 0)
+  rest.splice(at, 0, me)
+  return { ...l, cards: rest }
+}
+
+/** A tile of the quick-access grid shown or hidden (the grid's order stays shortcuts/model.ts's). */
+export const setTile = (l: Layout, tile: string, on: boolean): Layout => ({
+  ...l,
+  tilesOff: on ? l.tilesOff.filter((t) => t !== tile) : l.tilesOff.includes(tile) ? l.tilesOff : [...l.tilesOff, tile],
+})
+
+/** «إعادة الترتيب الافتراضي»: the default order, shown cards and sizes; the tiles' own order is reset on their list. A
+ *  later build's cards are kept (at the end), so that this build does not erase what that one stored. */
+export function resetLayout(l: Layout): Layout {
+  const d = defaultLayout()
+  return { cards: [...d.cards, ...l.cards.filter((c) => !isCardId(c.id))], tilesOff: [] }
+}
+
+/** The layout kept on this device; the default when there is none, or storage is missing or refuses. */
+export function loadLayout(storage: Pick<Storage, 'getItem'> = deviceStorage): Layout {
+  try {
+    const raw = storage.getItem(LAYOUT_KEY)
+    return normalizeLayout(raw ? JSON.parse(raw) : null)
+  } catch {
+    return defaultLayout()
+  }
+}
+
+/** Kept only when it differs from the default (a reader who never arranges stores nothing). */
+export function saveLayout(l: Layout, storage: Pick<Storage, 'setItem' | 'removeItem'> = deviceStorage) {
+  try {
+    if (isDefault(l)) storage.removeItem(LAYOUT_KEY)
+    else storage.setItem(LAYOUT_KEY, JSON.stringify(normalizeLayout(l)))
+  } catch {
+    // storage refused: the layout holds for this visit only
+  }
+}

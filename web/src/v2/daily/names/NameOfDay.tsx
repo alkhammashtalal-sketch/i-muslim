@@ -11,6 +11,8 @@ import { getNameDay, getNameEntry, riyadhDate, type NameDay, type NameEntryDay, 
 import { NameCard } from './NameCard'
 import { loadMeaningHadith, loadParts, type Loaded } from './NameEntry'
 import type { ToolHadith } from '../api'
+import { CompactCard, isCompact, SealShamsa, useCardView } from '../../home/yourday/Card'
+import { NAME_DAY } from './strings-name-day'
 
 /** The home's first text: the evidence (the ayah, else the hadith), else the first dua the entry lists. */
 const first = (ps: NamePart[]) => ps.slice(0, 1)
@@ -19,6 +21,7 @@ type Got = { key: string; d: NameDay | null; lead: Loaded[]; full: Loaded[] | nu
 
 export function NameOfDay() {
   const { lang, content } = useI18n()
+  const view = useCardView()
   // One date per visit of the page, as the day card (the day changes rarely while it is open).
   const [day] = useState(() => riyadhDate())
   const key = `${day}|${lang}|${content}`
@@ -42,6 +45,8 @@ export function NameOfDay() {
   const cur = got?.key === key ? got : null
   if (!cur?.d || !cur.lead.length) return null
   const { d, near } = cur
+  // «يومك» compact (add-on 0072-add161 §2): the title and the name; the card whole once opened.
+  if (isCompact(view)) return <CompactCard seal={<SealShamsa />} title={NAME_DAY[lang].title} line={d.entry.name} lineAr />
   return (
     <NameCard
       mode="home"

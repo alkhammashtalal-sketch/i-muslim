@@ -58,6 +58,8 @@ export const CLOUD_KEYS = {
   'imuslim.reciter.v1': 'newest',
   'imuslim.recitation.options.v1': 'newest',
   'muslim.shortcuts.order.v1': 'newest',
+  // «يومك» as cards: the order, shown and hidden, the sizes and the hidden tiles (add-on 0072-add161 §2)
+  'muslim.home.cards.v1': 'newest',
   'muslim.prayer.v1': 'newest',
   'muslim.hijri.offset.v1': 'newest',
 } as const satisfies Record<string, Kind>

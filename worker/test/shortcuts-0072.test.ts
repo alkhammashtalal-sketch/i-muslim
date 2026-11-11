@@ -212,7 +212,10 @@ describe('the page', () => {
     expect(css).toMatch(/\.sc-handle \{[^}]*touch-action: none/)
   })
   it('switched off, the grid of eight stays', () => {
-    const slots = fs.readFileSync(path.join(WEB, 'src/v2/daily/HomeSlots.tsx'), 'utf8')
-    expect(slots).toContain("shortcutsLook() === 'off' ? <TodayTools /> : <MawaqifCard />")
+    // «يومك» as cards (add-on 0072-add161 §2): the grid is one card; switched off, the eight (with «أذكار المواقف»
+    // inside them) stand in its place, and the «أذكار المواقف» card draws nothing.
+    const slots = fs.readFileSync(path.join(WEB, 'src/v2/home/yourday/YourDay.tsx'), 'utf8')
+    expect(slots).toContain("return shortcutsLook() === 'off' ? <TodayTools /> : <ShortcutsSlot at=\"date\" />")
+    expect(slots).toContain("return shortcutsLook() === 'off' ? null : <MawaqifCard />")
   })
 })

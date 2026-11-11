@@ -2,9 +2,9 @@ import type { ReactNode } from 'react'
 import { BrandMarks } from '../../components/BrandMarks'
 import { useI18n } from '../../i18n'
 import { navigate } from '../../quran/route'
-import { TodayGrid } from '../daily/HomeSlots'
 import { ShortcutsSlot } from '../daily/shortcuts/Shortcuts'
 import { DayCards } from './DayCard'
+import { YourDay, YourDayFoot } from './yourday/YourDay'
 import { HOME } from './strings'
 import './home.css'
 import { Rose } from '../../components/Ornaments'
@@ -31,7 +31,8 @@ function IconBooks() {
 const lines = (s: string) =>
   s.split('\n').flatMap((x, k) => (k ? [<br key={k} />, x] : [x]))
 
-/** The second version's home page under «اسأل» (V2 §1, c01): the day's three cards (the date, «آية اليوم»,
+/** (Add-on 0072-add161 §2: the sections under the date card are «يومك»'s cards, yourday/YourDay.tsx.)
+ *  The second version's home page under «اسأل» (V2 §1, c01): the day's three cards (the date, «آية اليوم»,
  *  «حديث اليوم»; reply 0071 §3, a prototype), then the section cards. The question
  *  box (AskCard) and the next-prayer line above it are placed by App.tsx, at a fixed place in the scroll area, so the
  *  box's voice session survives the step into a conversation. The daily grid (part D) follows the card. Talal's marks
@@ -42,8 +43,9 @@ export function Home({ onStarter, children }: { onStarter: () => void; children?
   return (
     <div className="v2-home">
       <ShortcutsSlot at="cards" />
-      <DayCards afterDate={<ShortcutsSlot at="date" />} />
-      <TodayGrid />
+      <DayCards />
+      {/* «يومك» as cards in the reader's order (add-on 0072-add161 §2): by default the page as it was. */}
+      <YourDay />
       <div className="home-sections">
         <button type="button" className="home-tile is-starter" onClick={onStarter} aria-haspopup="dialog">
           <span className="tile-glow tint-gold" aria-hidden="true" />
@@ -76,6 +78,8 @@ export function Home({ onStarter, children }: { onStarter: () => void; children?
         </a>
       </div>
       {children}
+      {/* «+ أضف كرتًا» (add-on 0072-add163 §1.2): the one thing added for a reader who never arranges. */}
+      <YourDayFoot />
       {/* The disclosure the composer carried on the first version's welcome page (not a mufti; AI-assisted). */}
       <p className="footer-line home-footer">{t.footer}</p>
       <BrandMarks place="welcome" />

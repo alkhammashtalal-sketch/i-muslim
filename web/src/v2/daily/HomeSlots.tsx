@@ -11,16 +11,13 @@ import { prayerState } from './PrayerTimes'
 import { openToday } from './Screen'
 import { TODAY } from './strings-today'
 import { mawaqifShown } from './mawaqif/mawaqif-model'
-import { NameOfDay } from './names/NameOfDay'
-import { RamadanCard } from './ramadan/RamadanCard'
-import { SalafCard } from './salaf/SalafCard'
-import { shortcutsLook } from './shortcuts/Shortcuts'
 import { SituationIcon } from './mawaqif/icons'
 import { MAWAQIF } from './mawaqif/strings-mawaqif'
 import { isAndroid } from '../../native/platform'
 import { openMosqueSearch } from '../../native/android/maps'
 import { ANDROID } from '../../native/android/strings'
 import '../../native/android/android.css'
+import { CompactCard, isCompact, useCardView } from '../home/yourday/Card'
 import './today.css'
 
 /** The daily routes: these five here, and the other daily fork's (adhkar, tasbih, names, Mushaf page, word meanings). */
@@ -96,7 +93,7 @@ const TOOLS: [keyof typeof TODAY_PATHS, ReactNode, 'blue' | 'gold' | 'green'][] 
   ['goals', <IcTarget />, 'gold'],
 ]
 
-function TodayTools() {
+export function TodayTools() {
   const { lang } = useI18n()
   const s = TODAY[lang]
   return (
@@ -128,9 +125,13 @@ function TodayTools() {
 
 /** «أذكار المواقف» (reply 0050 ج): a card under the tools, once its table is reviewed. Its icon is not the tile
  *  «الأذكار»'s book on green (reply 0060): the raised hands of its own board (the situation «التعزية»), on gold. */
-function MawaqifCard() {
+export function MawaqifCard() {
   const { lang } = useI18n()
+  const view = useCardView()
   if (!mawaqifShown()) return null
+  // «يومك» compact (add-on 0072-add161 §2): the same title and line on the ivory card; it opens its page as before.
+  if (isCompact(view))
+    return <CompactCard seal={<SituationIcon name="hands" size={22} />} title={MAWAQIF[lang].title} line={MAWAQIF[lang].cardSub} href="/mawaqif" testId="home-mawaqif" />
   return (
     <a href="/mawaqif" className="dt-mawaqif" onClick={go('/mawaqif')} data-testid="home-mawaqif">
       <span className="dt-tool-ic is-gold" data-icon="hands">
@@ -142,22 +143,5 @@ function MawaqifCard() {
       </span>
       <IcChevron />
     </a>
-  )
-}
-
-/** «يومك» and, under it, «اسم من أسماء الله» (reply 0071 §4.2): the day's name, its texts quoted from our data, and
- *  the names file's readings while the server sends them (names/NameOfDay.tsx); then «من أقوال السلف» in the Arabic
- *  interface only (salaf/SalafCard.tsx, add-on 0072-add4). The home page renders this. */
-export function TodayGrid() {
-  // With the quick-access buttons (add-on 0072-add13 §3, shortcuts/) the grid of eight gives way to them, placed higher
-  // on the page; the «أذكار المواقف» card stays here.
-  return (
-    <>
-      {shortcutsLook() === 'off' ? <TodayTools /> : <MawaqifCard />}
-      {/* «رمضان» from 1 Sha'ban to the end of Ramadan (add-on 0072-add34 §ب8). */}
-      <RamadanCard />
-      <NameOfDay />
-      <SalafCard />
-    </>
   )
 }
