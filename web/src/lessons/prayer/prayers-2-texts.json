@@ -1,0 +1,3713 @@
+{
+ "_generated": {
+  "by": "scripts/lessons/prayer-texts-2.mjs",
+  "from": "data/processed/hadith.jsonl (HadeethEnc ar v1.7.0, en v1.25.0); data/processed/fatwas.jsonl (binbaz.org.sa, binothaimeen.net)",
+  "addon": "0072-add160 §ب6"
+ },
+ "hadith": {
+  "rw_twelve": {
+   "id": "65715",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 149,
+    "end": 271,
+    "field": "hadeeth",
+    "sha": "b3b82d44a237a474"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_list": {
+   "id": "65715",
+   "field": "explanation",
+   "idx": null,
+   "en_field": "explanation",
+   "en_idx": null,
+   "ar": {
+    "start": 359,
+    "end": 457,
+    "field": "explanation",
+    "sha": "ee4822d55a4a324f"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_four": {
+   "id": "11249",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 44,
+    "end": 121,
+    "field": "hadeeth",
+    "sha": "664868aeea0d557f"
+   },
+   "en": {
+    "start": 0,
+    "end": 203,
+    "field": "hadeeth",
+    "sha": "d01d3fba81d838b9"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_ten": {
+   "id": "3062",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 50,
+    "end": 314,
+    "field": "hadeeth",
+    "sha": "2d220dff03f41969"
+   },
+   "en": {
+    "start": 67,
+    "end": 339,
+    "field": "hadeeth",
+    "sha": "afb0a86f067ec533"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_twos": {
+   "id": "11260",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 62,
+    "end": 96,
+    "field": "hadeeth",
+    "sha": "6426d0327a8f1a2c"
+   },
+   "en": {
+    "start": 0,
+    "end": 191,
+    "field": "hadeeth",
+    "sha": "e4f7d198ca6e78f7"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_fajr_most": {
+   "id": "3440",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 46,
+    "end": 183,
+    "field": "hadeeth",
+    "sha": "62e05592f5e22483"
+   },
+   "en": {
+    "start": 0,
+    "end": 218,
+    "field": "hadeeth",
+    "sha": "d98eabbf87e3a85e"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_fajr_light": {
+   "id": "11257",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 30,
+    "end": 167,
+    "field": "hadeeth",
+    "sha": "1979d3d1c5048061"
+   },
+   "en": {
+    "start": 0,
+    "end": 343,
+    "field": "hadeeth",
+    "sha": "89508d8abc2d2248"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_fajr_read": {
+   "id": "11256",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 36,
+    "end": 183,
+    "field": "hadeeth",
+    "sha": "66365be46d01a630"
+   },
+   "en": {
+    "start": 0,
+    "end": 218,
+    "field": "hadeeth",
+    "sha": "e5aa6dd6593564ae"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_home": {
+   "id": "11292",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 503,
+    "end": 625,
+    "field": "hadeeth",
+    "sha": "69cf4f6c5dde1d73"
+   },
+   "en": {
+    "start": 707,
+    "end": 825,
+    "field": "hadeeth",
+    "sha": "6918caae87992aa6"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "rw_home2": {
+   "id": "65716",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 48,
+    "end": 145,
+    "field": "hadeeth",
+    "sha": "89728d73a4d92a6e"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_sunna": {
+   "id": "11263",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 26,
+    "end": 123,
+    "field": "hadeeth",
+    "sha": "9154910ab5d4bbb3"
+   },
+   "en": {
+    "start": 0,
+    "end": 222,
+    "field": "hadeeth",
+    "sha": "8c6e5129be3c3cd9"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_time": {
+   "id": "11266",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 151,
+    "end": 246,
+    "field": "hadeeth",
+    "sha": "b4ef5eb8605c080b"
+   },
+   "en": {
+    "start": 242,
+    "end": 407,
+    "field": "hadeeth",
+    "sha": "5015ad529c07f7bb"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_last": {
+   "id": "11259",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 174,
+    "end": 325,
+    "field": "hadeeth",
+    "sha": "3f87a9b2520c8110"
+   },
+   "en": {
+    "start": 187,
+    "end": 415,
+    "field": "hadeeth",
+    "sha": "426b7ad064b2e019"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_count": {
+   "id": "11262",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 68,
+    "end": 168,
+    "field": "hadeeth",
+    "sha": "3fe7a2fce933ffe1"
+   },
+   "en": {
+    "start": 0,
+    "end": 394,
+    "field": "hadeeth",
+    "sha": "e9d589fa02714f09"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_night": {
+   "id": "5218",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 30,
+    "end": 142,
+    "field": "hadeeth",
+    "sha": "ff4f60a7379a6aec"
+   },
+   "en": {
+    "start": 0,
+    "end": 252,
+    "field": "hadeeth",
+    "sha": "a888ed128bfb4d22"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_late": {
+   "id": "11278",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 62,
+    "end": 186,
+    "field": "hadeeth",
+    "sha": "05ef3827e77ec7d4"
+   },
+   "en": {
+    "start": 0,
+    "end": 445,
+    "field": "hadeeth",
+    "sha": "cf91eb72ad7adb6e"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "wt_missed": {
+   "id": "4829",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 29,
+    "end": 174,
+    "field": "hadeeth",
+    "sha": "92d6bc774f9c19f2"
+   },
+   "en": {
+    "start": 0,
+    "end": 230,
+    "field": "hadeeth",
+    "sha": "154cb3de179bbcd4"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qy_best": {
+   "id": "11261",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 114,
+    "end": 152,
+    "field": "hadeeth",
+    "sha": "89c347556abda131"
+   },
+   "en": {
+    "start": 0,
+    "end": 284,
+    "field": "hadeeth",
+    "sha": "1eaa3a94dd160e18"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qy_eleven": {
+   "id": "11268",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 133,
+    "end": 341,
+    "field": "hadeeth",
+    "sha": "3fae040c92aed4e8"
+   },
+   "en": {
+    "start": 178,
+    "end": 509,
+    "field": "hadeeth",
+    "sha": "102c387970dbdb8e"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qy_open": {
+   "id": "65723",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 15,
+    "end": 98,
+    "field": "hadeeth",
+    "sha": "b243f9faf2e43a47"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qy_ramadan": {
+   "id": "65512",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 51,
+    "end": 104,
+    "field": "hadeeth",
+    "sha": "bee70e89573439ca"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qy_jamaa": {
+   "id": "65513",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 41,
+    "end": 448,
+    "field": "hadeeth",
+    "sha": "33da8c40f3fb12c8"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qy_eight": {
+   "id": "11264",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 40,
+    "end": 113,
+    "field": "hadeeth",
+    "sha": "4b2d088d8340b5e1"
+   },
+   "en": {
+    "start": 131,
+    "end": 219,
+    "field": "hadeeth",
+    "sha": "8bb1ad73e93a749f"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "dh_wasiyya": {
+   "id": "4538",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 51,
+    "end": 218,
+    "field": "hadeeth",
+    "sha": "6d2d5c377c49fce3"
+   },
+   "en": {
+    "start": 0,
+    "end": 236,
+    "field": "hadeeth",
+    "sha": "5bf9b07f61ee9459"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "dh_four": {
+   "id": "11280",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 29,
+    "end": 103,
+    "field": "hadeeth",
+    "sha": "05e93e1fc2fdd032"
+   },
+   "en": {
+    "start": 0,
+    "end": 209,
+    "field": "hadeeth",
+    "sha": "c158ffffbe033dcb"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "dh_time": {
+   "id": "11283",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 165,
+    "end": 204,
+    "field": "hadeeth",
+    "sha": "d418415debcd5a86"
+   },
+   "en": {
+    "start": 0,
+    "end": 354,
+    "field": "hadeeth",
+    "sha": "e683a72d6a4b93c5"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "dh_hint_time": {
+   "id": "4538",
+   "field": "hints",
+   "idx": 5,
+   "en_field": "hints",
+   "en_idx": null,
+   "ar": {
+    "start": 0,
+    "end": 185,
+    "field": "hints",
+    "idx": 5,
+    "sha": "cc07987d5ebbb3ac"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "th_two": {
+   "id": "65091",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 108,
+    "end": 190,
+    "field": "hadeeth",
+    "sha": "4ae4ebb749dbe859"
+   },
+   "en": {
+    "start": 0,
+    "end": 225,
+    "field": "hadeeth",
+    "sha": "2e758f5af92bbc23"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "th_khutba": {
+   "id": "5205",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 42,
+    "end": 152,
+    "field": "hadeeth",
+    "sha": "f7718880ac1b5c49"
+   },
+   "en": {
+    "start": 0,
+    "end": 392,
+    "field": "hadeeth",
+    "sha": "335cff346cbadb9f"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "is_when": {
+   "id": "3293",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 221,
+    "end": 322,
+    "field": "hadeeth",
+    "sha": "5e836aec981bbefb"
+   },
+   "en": {
+    "start": 277,
+    "end": 391,
+    "field": "hadeeth",
+    "sha": "13539c30934e6272"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "is_dua": {
+   "id": "3293",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 324,
+    "end": 971,
+    "field": "hadeeth",
+    "sha": "78e62847c03d0eeb"
+   },
+   "en": {
+    "start": 967,
+    "end": 1705,
+    "field": "hadeeth",
+    "sha": "8335a0e6e2b8938d"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "is_name": {
+   "id": "3293",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 981,
+    "end": 1000,
+    "field": "hadeeth",
+    "sha": "60274761ce787a3b"
+   },
+   "en": {
+    "start": 1720,
+    "end": 1748,
+    "field": "hadeeth",
+    "sha": "abbe4d10253cb271"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_due": {
+   "id": "65769",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 50,
+    "end": 130,
+    "field": "hadeeth",
+    "sha": "816d9368663fa961"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_time": {
+   "id": "65757",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 28,
+    "end": 86,
+    "field": "hadeeth",
+    "sha": "122cc300063ee0b1"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_ghusl": {
+   "id": "10036",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 156,
+    "end": 266,
+    "field": "hadeeth",
+    "sha": "3340fd151507156c"
+   },
+   "en": {
+    "start": 0,
+    "end": 318,
+    "field": "hadeeth",
+    "sha": "ff06609b670b98c6"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_early": {
+   "id": "5393",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 106,
+    "end": 200,
+    "field": "hadeeth",
+    "sha": "812b8eef8b68350a"
+   },
+   "en": {
+    "start": 131,
+    "end": 284,
+    "field": "hadeeth",
+    "sha": "13f54d884b68eec2"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_listen": {
+   "id": "5433",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 96,
+    "end": 256,
+    "field": "hadeeth",
+    "sha": "1dd19a1a0bd1ae43"
+   },
+   "en": {
+    "start": 0,
+    "end": 417,
+    "field": "hadeeth",
+    "sha": "936b25909e78dd04"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_quiet": {
+   "id": "3107",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 71,
+    "end": 155,
+    "field": "hadeeth",
+    "sha": "8d0235848dd7b9d0"
+   },
+   "en": {
+    "start": 0,
+    "end": 256,
+    "field": "hadeeth",
+    "sha": "c0533c4fa4552fa4"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_two": {
+   "id": "5399",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 51,
+    "end": 103,
+    "field": "hadeeth",
+    "sha": "7e748af0f790c2bd"
+   },
+   "en": {
+    "start": 77,
+    "end": 191,
+    "field": "hadeeth",
+    "sha": "da5d9b876a801e7c"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_order": {
+   "id": "65761",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 47,
+    "end": 125,
+    "field": "hadeeth",
+    "sha": "d3a415be3171dab8"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_enter": {
+   "id": "65762",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 84,
+    "end": 133,
+    "field": "hadeeth",
+    "sha": "ef7e188e8681e968"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_read": {
+   "id": "65763",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 24,
+    "end": 125,
+    "field": "hadeeth",
+    "sha": "c5947aa440394e3f"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_jahr": {
+   "id": "65763",
+   "field": "hints",
+   "idx": 1,
+   "en_field": "hints",
+   "en_idx": null,
+   "ar": {
+    "start": 0,
+    "end": 60,
+    "field": "hints",
+    "idx": 1,
+    "sha": "b435254b2347b4ac"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_after4": {
+   "id": "65764",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 53,
+    "end": 151,
+    "field": "hadeeth",
+    "sha": "46621230e9809452"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jm_after2": {
+   "id": "3062",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 505,
+    "end": 614,
+    "field": "hadeeth",
+    "sha": "0837360810c17b5d"
+   },
+   "en": {
+    "start": 630,
+    "end": 760,
+    "field": "hadeeth",
+    "sha": "52fff872592533d8"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_before": {
+   "id": "5322",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 41,
+    "end": 111,
+    "field": "hadeeth",
+    "sha": "223be5d23dc24c1e"
+   },
+   "en": {
+    "start": 0,
+    "end": 199,
+    "field": "hadeeth",
+    "sha": "4eebd0dfa1697a61"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_none": {
+   "id": "65771",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 12,
+    "end": 89,
+    "field": "hadeeth",
+    "sha": "7a28007415570217"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_fitr": {
+   "id": "65481",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 20,
+    "end": 111,
+    "field": "hadeeth",
+    "sha": "7b0c26d16dc23b57"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_adha": {
+   "id": "65482",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 14,
+    "end": 103,
+    "field": "hadeeth",
+    "sha": "d7dedfcb24c1fe57"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_women": {
+   "id": "7200",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 54,
+    "end": 196,
+    "field": "hadeeth",
+    "sha": "b30f2ce730574522"
+   },
+   "en": {
+    "start": 23,
+    "end": 275,
+    "field": "hadeeth",
+    "sha": "fe989491da4ab043"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_jahr": {
+   "id": "65480",
+   "field": "explanation",
+   "idx": null,
+   "en_field": "explanation",
+   "en_idx": null,
+   "ar": {
+    "start": 558,
+    "end": 607,
+    "field": "explanation",
+    "sha": "1095b3572e224e75"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_read": {
+   "id": "65480",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 131,
+    "end": 197,
+    "field": "hadeeth",
+    "sha": "5212998c63a3f28e"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ed_follow": {
+   "id": "6075",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 164,
+    "end": 285,
+    "field": "hadeeth",
+    "sha": "0c9c87c047354efd"
+   },
+   "en": {
+    "start": 312,
+    "end": 561,
+    "field": "hadeeth",
+    "sha": "6bfae2cfdc778e6b"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_reward": {
+   "id": "5397",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 64,
+    "end": 202,
+    "field": "hadeeth",
+    "sha": "3a0278c619ac4836"
+   },
+   "en": {
+    "start": 132,
+    "end": 404,
+    "field": "hadeeth",
+    "sha": "8e0f88db9e859fe4"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_kifaya": {
+   "id": "65560",
+   "field": "hints",
+   "idx": 1,
+   "en_field": "hints",
+   "en_idx": null,
+   "ar": {
+    "start": 0,
+    "end": 29,
+    "field": "hints",
+    "idx": 1,
+    "sha": "8d21806817e5db9a"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_stand": {
+   "id": "65561",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 55,
+    "end": 292,
+    "field": "hadeeth",
+    "sha": "0d033ffd327646a4"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": {
+    "ar": "من رواية أبي غالب عن أنس رضي الله عنه",
+    "en": "As Abu Ghālib reports Anas (may Allah be pleased with him)"
+   }
+  },
+  "jz_four": {
+   "id": "5396",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 32,
+    "end": 153,
+    "field": "hadeeth",
+    "sha": "197dcbe49a8495c1"
+   },
+   "en": {
+    "start": 0,
+    "end": 247,
+    "field": "hadeeth",
+    "sha": "1809af104012571a"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_fatiha": {
+   "id": "65559",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 36,
+    "end": 119,
+    "field": "hadeeth",
+    "sha": "8d99cb6edc63dd35"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": {
+    "ar": "من كلام طلحة بن عبد الله بن عوف",
+    "en": "The words of Talhah ibn ‘Abdullah ibn ‘Awf"
+   }
+  },
+  "jz_order1": {
+   "id": "8872",
+   "field": "explanation",
+   "idx": null,
+   "en_field": "explanation",
+   "en_idx": null,
+   "ar": {
+    "start": 156,
+    "end": 202,
+    "field": "explanation",
+    "sha": "b2507abf751d7414"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_order2": {
+   "id": "8872",
+   "field": "explanation",
+   "idx": null,
+   "en_field": "explanation",
+   "en_idx": null,
+   "ar": {
+    "start": 204,
+    "end": 270,
+    "field": "explanation",
+    "sha": "64ed4de8e155f4d6"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_order3": {
+   "id": "8872",
+   "field": "explanation",
+   "idx": null,
+   "en_field": "explanation",
+   "en_idx": null,
+   "ar": {
+    "start": 273,
+    "end": 316,
+    "field": "explanation",
+    "sha": "24340bff938a2a67"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_dua": {
+   "id": "65560",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 90,
+    "end": 355,
+    "field": "hadeeth",
+    "sha": "61ab865f19616f81"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_dua2": {
+   "id": "5021",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 147,
+    "end": 405,
+    "field": "hadeeth",
+    "sha": "aa1e5e9b0289e442"
+   },
+   "en": {
+    "start": 249,
+    "end": 704,
+    "field": "hadeeth",
+    "sha": "d64e833cd130e00a"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_after4": {
+   "id": "8872",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 43,
+    "end": 229,
+    "field": "hadeeth",
+    "sha": "a0f96329288325c6"
+   },
+   "en": {
+    "start": 69,
+    "end": 370,
+    "field": "hadeeth",
+    "sha": "66b88eece90ea396"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": {
+    "ar": "من كلام عبد الله بن أبي أوفى رضي الله عنهما",
+    "en": "The words of ‘Abdullah ibn Abi Awfa (may Allah be pleased with him)"
+   }
+  },
+  "jz_salam": {
+   "id": "8872",
+   "field": "hints",
+   "idx": 3,
+   "en_field": "hints",
+   "en_idx": null,
+   "ar": {
+    "start": 0,
+    "end": 32,
+    "field": "hints",
+    "idx": 3,
+    "sha": "ce99f9037fb868a4"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_five": {
+   "id": "65556",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 32,
+    "end": 156,
+    "field": "hadeeth",
+    "sha": "22ee9ed8999bfff3"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": {
+    "ar": "من كلام عبد الرحمن بن أبي ليلى، عن زيد بن أرقم رضي الله عنه",
+    "en": "The words of ‘Abdur-Rahmān ibn Abi Layla, of Zayd ibn Arqam (may Allah be pleased with him)"
+   }
+  },
+  "jz_five_hint": {
+   "id": "65556",
+   "field": "hints",
+   "idx": 0,
+   "en_field": "hints",
+   "en_idx": null,
+   "ar": {
+    "start": 0,
+    "end": 30,
+    "field": "hints",
+    "idx": 0,
+    "sha": "8bfb433d28c9913a"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "jz_four_hint": {
+   "id": "65556",
+   "field": "hints",
+   "idx": 1,
+   "en_field": "hints",
+   "en_idx": null,
+   "ar": {
+    "start": 0,
+    "end": 33,
+    "field": "hints",
+    "idx": 1,
+    "sha": "3d16ed2b53815707"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ks_signs": {
+   "id": "3101",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 70,
+    "end": 233,
+    "field": "hadeeth",
+    "sha": "dd43898677620d7d"
+   },
+   "en": {
+    "start": 0,
+    "end": 395,
+    "field": "hadeeth",
+    "sha": "0bf5fa836fdcd186"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ks_dhikr": {
+   "id": "3102",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 328,
+    "end": 402,
+    "field": "hadeeth",
+    "sha": "d925748f9ca046e7"
+   },
+   "en": {
+    "start": 533,
+    "end": 630,
+    "field": "hadeeth",
+    "sha": "59636ceefa135efe"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ks_call": {
+   "id": "5214",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 24,
+    "end": 188,
+    "field": "hadeeth",
+    "sha": "6afe32a35403a5fe"
+   },
+   "en": {
+    "start": 0,
+    "end": 310,
+    "field": "hadeeth",
+    "sha": "b805d692261b6661"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ks_form": {
+   "id": "5215",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 128,
+    "end": 372,
+    "field": "hadeeth",
+    "sha": "ef598ea830e1fcce"
+   },
+   "en": {
+    "start": 193,
+    "end": 519,
+    "field": "hadeeth",
+    "sha": "334cb27992d32a32"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ks_read2": {
+   "id": "5215",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 164,
+    "end": 207,
+    "field": "hadeeth",
+    "sha": "085f5c309a724d65"
+   },
+   "en": {
+    "start": 250,
+    "end": 351,
+    "field": "hadeeth",
+    "sha": "4601a86e2c5a26c9"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "ks_khutba": {
+   "id": "5215",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 374,
+    "end": 444,
+    "field": "hadeeth",
+    "sha": "e756e80994aa82b2"
+   },
+   "en": {
+    "start": 520,
+    "end": 662,
+    "field": "hadeeth",
+    "sha": "3bf68570f1f65e9f"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sq_how": {
+   "id": "5274",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 58,
+    "end": 184,
+    "field": "hadeeth",
+    "sha": "9874d96b877d1757"
+   },
+   "en": {
+    "start": 0,
+    "end": 401,
+    "field": "hadeeth",
+    "sha": "be43baa2aebdd7d4"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sq_hands": {
+   "id": "65488",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 20,
+    "end": 124,
+    "field": "hadeeth",
+    "sha": "978c7c8daca70d02"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sq_dua": {
+   "id": "65873",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 110,
+    "end": 212,
+    "field": "hadeeth",
+    "sha": "40ba4a0c556afdf8"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sq_dua2": {
+   "id": "65490",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 84,
+    "end": 137,
+    "field": "hadeeth",
+    "sha": "aba6f619383a6738"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_two": {
+   "id": "5207",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 41,
+    "end": 140,
+    "field": "hadeeth",
+    "sha": "1ea0d7a48aa9a6d3"
+   },
+   "en": {
+    "start": 0,
+    "end": 259,
+    "field": "hadeeth",
+    "sha": "63a5d197129c027a"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_kept": {
+   "id": "65532",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 27,
+    "end": 121,
+    "field": "hadeeth",
+    "sha": "4fcc1895ed9aa223"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_sadaqa": {
+   "id": "65536",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 200,
+    "end": 239,
+    "field": "hadeeth",
+    "sha": "51e05f96947261e0"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_maghrib": {
+   "id": "10623",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 34,
+    "end": 139,
+    "field": "hadeeth",
+    "sha": "6ba6b0762d0466c2"
+   },
+   "en": {
+    "start": 0,
+    "end": 244,
+    "field": "hadeeth",
+    "sha": "9f547b5383fbd505"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_start": {
+   "id": "65533",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 7,
+    "end": 96,
+    "field": "hadeeth",
+    "sha": "bc51b6a5ad82a95a"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_back": {
+   "id": "65537",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 12,
+    "end": 154,
+    "field": "hadeeth",
+    "sha": "3765c51f1b494074"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_19": {
+   "id": "65538",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 32,
+    "end": 124,
+    "field": "hadeeth",
+    "sha": "eb84cc772b023755"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": {
+    "ar": "من كلام ابن عباس رضي الله عنهما",
+    "en": "The words of Ibn ‘Abbās (may Allah be pleased with him and his father)"
+   }
+  },
+  "sf_jam": {
+   "id": "5323",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 50,
+    "end": 177,
+    "field": "hadeeth",
+    "sha": "185b83dd1e219e4e"
+   },
+   "en": {
+    "start": 0,
+    "end": 305,
+    "field": "hadeeth",
+    "sha": "e173d51ab5e5e8cb"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_tabuk": {
+   "id": "65541",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 13,
+    "end": 118,
+    "field": "hadeeth",
+    "sha": "9a2d31545f5b1778"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "sf_madina": {
+   "id": "65542",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 17,
+    "end": 97,
+    "field": "hadeeth",
+    "sha": "0c74fbb59b573a91"
+   },
+   "en": null,
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qd_remember": {
+   "id": "65088",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 62,
+    "end": 145,
+    "field": "hadeeth",
+    "sha": "53ddbf085dec430b"
+   },
+   "en": {
+    "start": 0,
+    "end": 292,
+    "field": "hadeeth",
+    "sha": "93de2f8ba4ef461d"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  },
+  "qd_order": {
+   "id": "3450",
+   "field": "hadeeth",
+   "idx": null,
+   "en_field": "hadeeth",
+   "en_idx": null,
+   "ar": {
+    "start": 296,
+    "end": 430,
+    "field": "hadeeth",
+    "sha": "924e45f077d66428"
+   },
+   "en": {
+    "start": 374,
+    "end": 541,
+    "field": "hadeeth",
+    "sha": "49c193f8dc11e5ea"
+   },
+   "topic": null,
+   "label": null,
+   "speaker": null
+  }
+ },
+ "rows": {
+  "3062": {
+   "id": "3062",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3062",
+    "sha": {
+     "hadeeth": "7f6c6f74c6eb0559",
+     "grade": "01172d06786b3778",
+     "attribution": "30a5bf7aa4ccec55"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3062",
+    "sha": {
+     "hadeeth": "8d86290ece996f18",
+     "grade": "109f131ed7ad6656",
+     "attribution": "879d3fee42212f3c"
+    }
+   }
+  },
+  "3101": {
+   "id": "3101",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3101",
+    "sha": {
+     "hadeeth": "ea6af5fee126e3e3",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3101",
+    "sha": {
+     "hadeeth": "0bf5fa836fdcd186",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3102": {
+   "id": "3102",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3102",
+    "sha": {
+     "hadeeth": "d089c08e1d09039a",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3102",
+    "sha": {
+     "hadeeth": "381ef901db68284f",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "3107": {
+   "id": "3107",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3107",
+    "sha": {
+     "hadeeth": "abe1062b3aba31b1",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3107",
+    "sha": {
+     "hadeeth": "c0533c4fa4552fa4",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "3293": {
+   "id": "3293",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3293",
+    "sha": {
+     "hadeeth": "f0ad314a12fc7d1d",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3293",
+    "sha": {
+     "hadeeth": "fa772095f00b634c",
+     "grade": "109f131ed7ad6656",
+     "attribution": "8050059e00784222"
+    }
+   }
+  },
+  "3440": {
+   "id": "3440",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3440",
+    "sha": {
+     "hadeeth": "fd7483ea608ebd97",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3440",
+    "sha": {
+     "hadeeth": "d98eabbf87e3a85e",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "3450": {
+   "id": "3450",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3450",
+    "sha": {
+     "hadeeth": "98f68bfbbc83ddae",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/3450",
+    "sha": {
+     "hadeeth": "ed50e2ea80005b36",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "4538": {
+   "id": "4538",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4538",
+    "sha": {
+     "hadeeth": "94c6414b4cb5b8d1",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4538",
+    "sha": {
+     "hadeeth": "5bf9b07f61ee9459",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "4829": {
+   "id": "4829",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4829",
+    "sha": {
+     "hadeeth": "87ad265390d10fc7",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/4829",
+    "sha": {
+     "hadeeth": "154cb3de179bbcd4",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "5021": {
+   "id": "5021",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5021",
+    "sha": {
+     "hadeeth": "4193c7b812a2c7d0",
+     "grade": "01172d06786b3778",
+     "attribution": "805532a44800d3b6"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5021",
+    "sha": {
+     "hadeeth": "8e531cf0336c3044",
+     "grade": "9f23ada610dca62e",
+     "attribution": "62af9642e3f2f4e0"
+    }
+   }
+  },
+  "5205": {
+   "id": "5205",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5205",
+    "sha": {
+     "hadeeth": "a99fcb2c33014acc",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5205",
+    "sha": {
+     "hadeeth": "335cff346cbadb9f",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5207": {
+   "id": "5207",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5207",
+    "sha": {
+     "hadeeth": "2d86fa124ac9aa65",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5207",
+    "sha": {
+     "hadeeth": "63a5d197129c027a",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5214": {
+   "id": "5214",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5214",
+    "sha": {
+     "hadeeth": "47cfc5bd33084273",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5214",
+    "sha": {
+     "hadeeth": "b805d692261b6661",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5215": {
+   "id": "5215",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5215",
+    "sha": {
+     "hadeeth": "833e146f5fd353f1",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5215",
+    "sha": {
+     "hadeeth": "4ec7e6318092ee8b",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5218": {
+   "id": "5218",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5218",
+    "sha": {
+     "hadeeth": "abd5b9fe30353b59",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5218",
+    "sha": {
+     "hadeeth": "a888ed128bfb4d22",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5274": {
+   "id": "5274",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5274",
+    "sha": {
+     "hadeeth": "e7456d18ed34e430",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5274",
+    "sha": {
+     "hadeeth": "be43baa2aebdd7d4",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5322": {
+   "id": "5322",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5322",
+    "sha": {
+     "hadeeth": "dfe4e4fd9d6a5a5f",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5322",
+    "sha": {
+     "hadeeth": "4eebd0dfa1697a61",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5323": {
+   "id": "5323",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5323",
+    "sha": {
+     "hadeeth": "c999c51471c03560",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5323",
+    "sha": {
+     "hadeeth": "e173d51ab5e5e8cb",
+     "grade": "9f23ada610dca62e",
+     "attribution": "da94324aedaa1d81"
+    }
+   }
+  },
+  "5393": {
+   "id": "5393",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5393",
+    "sha": {
+     "hadeeth": "dad8b4f31e14972e",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5393",
+    "sha": {
+     "hadeeth": "a13448ba8d1f33d9",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "5396": {
+   "id": "5396",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5396",
+    "sha": {
+     "hadeeth": "996d7b862049e04c",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5396",
+    "sha": {
+     "hadeeth": "1809af104012571a",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5397": {
+   "id": "5397",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5397",
+    "sha": {
+     "hadeeth": "e88844676958f586",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5397",
+    "sha": {
+     "hadeeth": "d5d7ad3b1729f3c9",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "5399": {
+   "id": "5399",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5399",
+    "sha": {
+     "hadeeth": "779de0a4810fd8f3",
+     "grade": "56f0e52b7127dc88",
+     "attribution": "44b59e8e46a00771"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5399",
+    "sha": {
+     "hadeeth": "2f075d9bd33e756e",
+     "grade": "579b19fa1d60ae9a",
+     "attribution": "78981d37b177d5fb"
+    }
+   }
+  },
+  "5433": {
+   "id": "5433",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5433",
+    "sha": {
+     "hadeeth": "db8093ff4090b6c3",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/5433",
+    "sha": {
+     "hadeeth": "936b25909e78dd04",
+     "grade": "109f131ed7ad6656",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "6075": {
+   "id": "6075",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/6075",
+    "sha": {
+     "hadeeth": "3d32d032c9e70237",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/6075",
+    "sha": {
+     "hadeeth": "152ba04b400b0b1f",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "7200": {
+   "id": "7200",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/7200",
+    "sha": {
+     "hadeeth": "e5767e5dc1e29f66",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/7200",
+    "sha": {
+     "hadeeth": "1f943fc4db5f6604",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "8872": {
+   "id": "8872",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/8872",
+    "sha": {
+     "hadeeth": "049987c535ff5670",
+     "grade": "0ebd899420d9244b",
+     "attribution": "8116d33306e08a62"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/8872",
+    "sha": {
+     "hadeeth": "6aaa1bfdff86583e",
+     "grade": "68fa4e0450655668",
+     "attribution": "603fe40ae8c5ce64"
+    }
+   }
+  },
+  "10036": {
+   "id": "10036",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/10036",
+    "sha": {
+     "hadeeth": "61c4f216a7dcdaa8",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/10036",
+    "sha": {
+     "hadeeth": "ff06609b670b98c6",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "10623": {
+   "id": "10623",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/10623",
+    "sha": {
+     "hadeeth": "cd6a31baebada710",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/10623",
+    "sha": {
+     "hadeeth": "9f547b5383fbd505",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "11249": {
+   "id": "11249",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11249",
+    "sha": {
+     "hadeeth": "50280686772c7272",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11249",
+    "sha": {
+     "hadeeth": "d01d3fba81d838b9",
+     "grade": "109f131ed7ad6656",
+     "attribution": "8050059e00784222"
+    }
+   }
+  },
+  "11256": {
+   "id": "11256",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11256",
+    "sha": {
+     "hadeeth": "86e4bb6983184872",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11256",
+    "sha": {
+     "hadeeth": "e5aa6dd6593564ae",
+     "grade": "109f131ed7ad6656",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "11257": {
+   "id": "11257",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11257",
+    "sha": {
+     "hadeeth": "10ca93a8bf35982f",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11257",
+    "sha": {
+     "hadeeth": "89508d8abc2d2248",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "11259": {
+   "id": "11259",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11259",
+    "sha": {
+     "hadeeth": "a0a1402d224d8a3a",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11259",
+    "sha": {
+     "hadeeth": "5e1233f91d97891d",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "11260": {
+   "id": "11260",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11260",
+    "sha": {
+     "hadeeth": "863262e9c5ed77fa",
+     "grade": "01172d06786b3778",
+     "attribution": "ea50f537c4a2f712"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11260",
+    "sha": {
+     "hadeeth": "e4f7d198ca6e78f7",
+     "grade": "9f23ada610dca62e",
+     "attribution": "5bc19d4774dd8a16"
+    }
+   }
+  },
+  "11261": {
+   "id": "11261",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+    "sha": {
+     "hadeeth": "9d131f4fe5fe0b81",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11261",
+    "sha": {
+     "hadeeth": "1eaa3a94dd160e18",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "11262": {
+   "id": "11262",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11262",
+    "sha": {
+     "hadeeth": "52022da6b10ebfc9",
+     "grade": "01172d06786b3778",
+     "attribution": "1510f618bb497401"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11262",
+    "sha": {
+     "hadeeth": "e9d589fa02714f09",
+     "grade": "9f23ada610dca62e",
+     "attribution": "d35cd3f20f0cd49e"
+    }
+   }
+  },
+  "11263": {
+   "id": "11263",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11263",
+    "sha": {
+     "hadeeth": "69f27225a6681b32",
+     "grade": "01172d06786b3778",
+     "attribution": "3b9abb9efad13660"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11263",
+    "sha": {
+     "hadeeth": "8c6e5129be3c3cd9",
+     "grade": "9f23ada610dca62e",
+     "attribution": "53fc9cbd6aa7db50"
+    }
+   }
+  },
+  "11264": {
+   "id": "11264",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11264",
+    "sha": {
+     "hadeeth": "f502fcf718996d3b",
+     "grade": "0ebd899420d9244b",
+     "attribution": "bbc5c2999b7faff1"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11264",
+    "sha": {
+     "hadeeth": "2040dcd2b4b8290f",
+     "grade": "68fa4e0450655668",
+     "attribution": "497ef3cf41fa81f3"
+    }
+   }
+  },
+  "11266": {
+   "id": "11266",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11266",
+    "sha": {
+     "hadeeth": "12d1656a5d34263e",
+     "grade": "01172d06786b3778",
+     "attribution": "54a1495b27eade20"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11266",
+    "sha": {
+     "hadeeth": "38f89eb516a33daf",
+     "grade": "9f23ada610dca62e",
+     "attribution": "0b38ee2ab9a62f90"
+    }
+   }
+  },
+  "11268": {
+   "id": "11268",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11268",
+    "sha": {
+     "hadeeth": "ccf5a1388fe42d21",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11268",
+    "sha": {
+     "hadeeth": "cb9cdc0b6605cddc",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "11278": {
+   "id": "11278",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11278",
+    "sha": {
+     "hadeeth": "83e5068884b4c11a",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11278",
+    "sha": {
+     "hadeeth": "cf91eb72ad7adb6e",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "11280": {
+   "id": "11280",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11280",
+    "sha": {
+     "hadeeth": "a2133e4c88ec76a6",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11280",
+    "sha": {
+     "hadeeth": "c158ffffbe033dcb",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "11283": {
+   "id": "11283",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11283",
+    "sha": {
+     "hadeeth": "02e87e24a2a4ea87",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11283",
+    "sha": {
+     "hadeeth": "e683a72d6a4b93c5",
+     "grade": "9f23ada610dca62e",
+     "attribution": "500df1ce0edf3dd4"
+    }
+   }
+  },
+  "11292": {
+   "id": "11292",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/11292",
+    "sha": {
+     "hadeeth": "d5562d71bf57247d",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/11292",
+    "sha": {
+     "hadeeth": "927641a2577f78d9",
+     "grade": "9f23ada610dca62e",
+     "attribution": "f5ffb4b332c96798"
+    }
+   }
+  },
+  "65088": {
+   "id": "65088",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65088",
+    "sha": {
+     "hadeeth": "9386efba79a3dd14",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/65088",
+    "sha": {
+     "hadeeth": "93de2f8ba4ef461d",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "65091": {
+   "id": "65091",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65091",
+    "sha": {
+     "hadeeth": "87f7e2a3adb90530",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   },
+   "en": {
+    "version": "v1.25.0",
+    "url": "https://hadeethenc.com/en/browse/hadith/65091",
+    "sha": {
+     "hadeeth": "2e758f5af92bbc23",
+     "grade": "109f131ed7ad6656",
+     "attribution": "4c3389824f835d02"
+    }
+   }
+  },
+  "65480": {
+   "id": "65480",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65480",
+    "sha": {
+     "hadeeth": "13a01e573282e011",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65481": {
+   "id": "65481",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65481",
+    "sha": {
+     "hadeeth": "9cb02fbc75218d38",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65482": {
+   "id": "65482",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65482",
+    "sha": {
+     "hadeeth": "2c10394ef87da96f",
+     "grade": "0ebd899420d9244b",
+     "attribution": "a4f2e6d526b81c2c"
+    }
+   }
+  },
+  "65488": {
+   "id": "65488",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65488",
+    "sha": {
+     "hadeeth": "ab9dea96f4430c04",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65490": {
+   "id": "65490",
+   "class": "hasan",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65490",
+    "sha": {
+     "hadeeth": "a4776cad08499f37",
+     "grade": "0ebd899420d9244b",
+     "attribution": "456849a36f49b0de"
+    }
+   }
+  },
+  "65512": {
+   "id": "65512",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65512",
+    "sha": {
+     "hadeeth": "299f87a711b03eff",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65513": {
+   "id": "65513",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65513",
+    "sha": {
+     "hadeeth": "db3082372f98b1a9",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65532": {
+   "id": "65532",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+    "sha": {
+     "hadeeth": "8921d9bd91fca11d",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65533": {
+   "id": "65533",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65533",
+    "sha": {
+     "hadeeth": "5a469320a5e1b561",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65536": {
+   "id": "65536",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65536",
+    "sha": {
+     "hadeeth": "227ce90fb1e277c5",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65537": {
+   "id": "65537",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65537",
+    "sha": {
+     "hadeeth": "418cbe5fd5ae0445",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65538": {
+   "id": "65538",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65538",
+    "sha": {
+     "hadeeth": "dcce620234ab30fa",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65541": {
+   "id": "65541",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65541",
+    "sha": {
+     "hadeeth": "3c95b4ae9110770c",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65542": {
+   "id": "65542",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65542",
+    "sha": {
+     "hadeeth": "5186e0a6601304ba",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65556": {
+   "id": "65556",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65556",
+    "sha": {
+     "hadeeth": "74b20da85832336e",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65559": {
+   "id": "65559",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65559",
+    "sha": {
+     "hadeeth": "b8003b42904164fd",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65560": {
+   "id": "65560",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65560",
+    "sha": {
+     "hadeeth": "9eb76fb2ac780087",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65561": {
+   "id": "65561",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65561",
+    "sha": {
+     "hadeeth": "16de244731eeb171",
+     "grade": "01172d06786b3778",
+     "attribution": "d3aebbdb18ef68fb"
+    }
+   }
+  },
+  "65715": {
+   "id": "65715",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65715",
+    "sha": {
+     "hadeeth": "70b1548371125757",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65716": {
+   "id": "65716",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65716",
+    "sha": {
+     "hadeeth": "c95ad4881cde023d",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65723": {
+   "id": "65723",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65723",
+    "sha": {
+     "hadeeth": "76bd062c451cecc1",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65757": {
+   "id": "65757",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65757",
+    "sha": {
+     "hadeeth": "6a802db7e7d20222",
+     "grade": "01172d06786b3778",
+     "attribution": "f4d42cd505ff96c7"
+    }
+   }
+  },
+  "65761": {
+   "id": "65761",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65761",
+    "sha": {
+     "hadeeth": "dcd6bcf9d2c24551",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65762": {
+   "id": "65762",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65762",
+    "sha": {
+     "hadeeth": "d67401bf610f90c2",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65763": {
+   "id": "65763",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65763",
+    "sha": {
+     "hadeeth": "98ca20178497eebf",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65764": {
+   "id": "65764",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65764",
+    "sha": {
+     "hadeeth": "3ef8929d6ce94670",
+     "grade": "01172d06786b3778",
+     "attribution": "b65c58b1f08ed08f"
+    }
+   }
+  },
+  "65769": {
+   "id": "65769",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65769",
+    "sha": {
+     "hadeeth": "5614d2eda1e8fdd8",
+     "grade": "01172d06786b3778",
+     "attribution": "456849a36f49b0de"
+    }
+   }
+  },
+  "65771": {
+   "id": "65771",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65771",
+    "sha": {
+     "hadeeth": "c2143e8cc240a79c",
+     "grade": "01172d06786b3778",
+     "attribution": "cdb6f7326b383569"
+    }
+   }
+  },
+  "65873": {
+   "id": "65873",
+   "class": "sahih",
+   "ar": {
+    "version": "v1.7.0",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65873",
+    "sha": {
+     "hadeeth": "4357be9527380850",
+     "grade": "01172d06786b3778",
+     "attribution": "456849a36f49b0de"
+    }
+   }
+  }
+ },
+ "bb": {
+  "b_1432_dhuhr": {
+   "src": "binbaz",
+   "id": "1432",
+   "url": "https://binbaz.org.sa/fatwas/1432/%D8%AF%D8%B1%D8%AC%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%AD%D9%85-%D8%A7%D9%84%D9%84%D9%87-%D8%B1%D8%AC%D9%84%D8%A7-%D8%B5%D9%84%D9%89-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B8%D9%87%D8%B1-%D8%A7%D8%B1%D8%A8%D8%B9%D8%A7",
+   "title": "درجة حديث: «رحم الله رجلاً صلى قبل الظهر أربعاً»",
+   "start": 332,
+   "end": 389,
+   "text": "أما الظهر فالرواتب في الظهر ست أربعًا قبلها، وثنتين بعدها",
+   "topic": null
+  },
+  "b_1431_istiftah": {
+   "src": "binbaz",
+   "id": "1431",
+   "url": "https://binbaz.org.sa/fatwas/1431/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%81%D9%84%D8%A9",
+   "title": "حكم دعاء الاستفتاح في صلاة النافلة",
+   "start": 0,
+   "end": 38,
+   "text": "مستحب الدعاء، مستحب في السنن، والفرائض",
+   "topic": null
+  },
+  "b_2622_sunna": {
+   "src": "binbaz",
+   "id": "2622",
+   "url": "https://binbaz.org.sa/fatwas/2622/%D9%87%D9%84-%D9%8A%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D9%83-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%88%D8%AA%D8%B1",
+   "title": "هل يجوز ترك صلاة الوتر؟",
+   "start": 0,
+   "end": 130,
+   "text": "الوتر سنة مؤكدة في الحضر، والسفر، الوتر سنة مؤكدة، أقله ركعة في السفر، والحضر، ولكن لو تركه لا شيء عليه، هو نافلة، تطوع، ليس بواجب",
+   "topic": null
+  },
+  "b_5273_qunut": {
+   "src": "binbaz",
+   "id": "5273",
+   "url": "https://binbaz.org.sa/fatwas/5273/%D9%87%D9%84-%D9%8A%D9%84%D8%B2%D9%85-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%AA-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%88%D8%AA%D8%B1",
+   "title": "هل يلزم القنوت في صلاة الوتر؟",
+   "start": 0,
+   "end": 112,
+   "text": "ليس من اللوازم القنوت، مستحب القنوت، الوتر مستحب والقنوت مستحب، قد علمه النبي ﷺ الحسن بن علي فهو مستحب وليس بفرض",
+   "topic": null
+  },
+  "b_5894_qunut": {
+   "src": "binbaz",
+   "id": "5894",
+   "url": "https://binbaz.org.sa/fatwas/5894/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D9%88%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%AA%D8%B1",
+   "title": "حكم المداومة على دعاء القنوت في الوتر",
+   "start": 0,
+   "end": 123,
+   "text": "لا حرج في ذلك، دعاء القنوت سنة، كان النبي ﷺ يقنت، وقد علم الحسن كلمات القنوت في الوتر فهو سنة، فإذا قرأت في كل ليلة فلا بأس",
+   "topic": null
+  },
+  "b_3304_hands": {
+   "src": "binbaz",
+   "id": "3304",
+   "url": "https://binbaz.org.sa/fatwas/3304/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%B6%D8%A9-%D9%88%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%AA",
+   "title": "حكم الدعاء بعد الفريضة ورفع اليدين في القنوت",
+   "start": 231,
+   "end": 377,
+   "text": "أما القنوت؛ مشروع، رفع اليدين في القنوت مشروع، وقد ثبت عن النبي ﷺ أنه رفع يديه في القنوت، في النوازل، والقنوت في الوتر مثله، مثل القنوت في النوازل",
+   "topic": null
+  },
+  "u_742542fd_place": {
+   "src": "binothaimeen",
+   "id": "742542fd-963a-416d-9bbc-d612bc8a1270",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B9/%D8%AC%D9%88%D8%A7%D8%B2%20%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%AA%20%D9%84%D9%84%D9%88%D8%AA%D8%B1%20%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D8%B1%D9%83%D9%88%D8%B9%20%D9%88%D8%A8%D8%B9%D8%AF%D9%87/742542fd-963a-416d-9bbc-d612bc8a1270?CategoryTree=true",
+   "title": "جواز القنوت للوتر قبل الركوع وبعده",
+   "series": "الشريط رقم [377]",
+   "start": 24,
+   "end": 52,
+   "text": "القنوت يجوز قبل الركوع وبعده",
+   "topic": null
+  },
+  "b_1643_missed": {
+   "src": "binbaz",
+   "id": "1643",
+   "url": "https://binbaz.org.sa/fatwas/1643/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%82%D8%B6%D8%A7%D8%A1-%D9%85%D9%86-%D9%86%D8%A7%D9%85-%D8%B9%D9%86-%D8%A7%D9%84%D9%88%D8%AA%D8%B1-%D8%A7%D9%88-%D9%86%D8%B3%D9%8A%D9%87",
+   "title": "كيفية قضاء من نام عن الوتر أو نسيه",
+   "start": 188,
+   "end": 267,
+   "text": "وإذا فاته الوتر؛ يسن له أن يصلي في الضحى ما يقابل ذلك، لكن يشفع صلاته، ولا يوتر",
+   "topic": null
+  },
+  "u_863d39ba_missed": {
+   "src": "binothaimeen",
+   "id": "863d39ba-4157-42f9-9c03-199904776790",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D9%88%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AA/%D9%81%D8%A7%D8%AA%D9%87%20%D8%A7%D9%84%D9%88%D8%AA%D8%B1%20%D9%81%D9%83%D9%8A%D9%81%20%D9%8A%D9%82%D8%B6%D9%8A%D9%87%20%D9%88%D9%85%D8%AA%D9%89%20%D8%9F/863d39ba-4157-42f9-9c03-199904776790?CategoryTree=true",
+   "title": "فاته الوتر فكيف يقضيه ومتى ؟",
+   "series": "لقاء الباب المفتوح [7]",
+   "start": 0,
+   "end": 124,
+   "text": "إذا نام عن الوتر، فإنه يقضيه شفعاً، يعني: إذا كان من عادته أن يوتر بثلاث يصلي أربعاً، وإن كانت عادته أن يصلي خمساً يصلي ستاً",
+   "topic": null
+  },
+  "b_7225_tarawih": {
+   "src": "binbaz",
+   "id": "7225",
+   "url": "https://binbaz.org.sa/fatwas/7225/%D8%A7%D8%B3%D8%AA%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD-%D9%88%D8%AA%D9%84%D8%A7%D9%88%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+   "title": "استحباب التراويح وتلاوة القرآن في رمضان",
+   "start": 0,
+   "end": 49,
+   "text": "لا ريب أن صلاة التراويح قربة وعبادة عظيمة ومشروعة",
+   "topic": null
+  },
+  "b_7225_jamaa": {
+   "src": "binbaz",
+   "id": "7225",
+   "url": "https://binbaz.org.sa/fatwas/7225/%D8%A7%D8%B3%D8%AA%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD-%D9%88%D8%AA%D9%84%D8%A7%D9%88%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+   "title": "استحباب التراويح وتلاوة القرآن في رمضان",
+   "start": 851,
+   "end": 940,
+   "text": "فدل ذلك على شرعية القيام جماعة في رمضان وأنه سنته ﷺ وسنة خلفائه بعده عمر الفاروق ومن بعده",
+   "topic": null
+  },
+  "b_2772_views": {
+   "src": "binbaz",
+   "id": "2772",
+   "url": "https://binbaz.org.sa/fatwas/2772/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D9%88%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%B0%D9%86",
+   "title": "حكم تحية المسجد وقت النهي وحكم الطهارة للمؤذن",
+   "start": 0,
+   "end": 63,
+   "text": "لا بأس أن تؤدى في وقت النهي، وهو أفضل، وقد اختلف العلماء في ذلك",
+   "topic": null
+  },
+  "b_2772_jumhur": {
+   "src": "binbaz",
+   "id": "2772",
+   "url": "https://binbaz.org.sa/fatwas/2772/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D9%88%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%B0%D9%86",
+   "title": "حكم تحية المسجد وقت النهي وحكم الطهارة للمؤذن",
+   "start": 167,
+   "end": 231,
+   "text": "ذهب جمهور أهل العلم إلى منع الصلاة في هذين الوقت ولو تحية المسجد",
+   "topic": null
+  },
+  "b_2772_sawab": {
+   "src": "binbaz",
+   "id": "2772",
+   "url": "https://binbaz.org.sa/fatwas/2772/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D9%88%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%B0%D9%86",
+   "title": "حكم تحية المسجد وقت النهي وحكم الطهارة للمؤذن",
+   "start": 233,
+   "end": 459,
+   "text": "وذهب آخرون إلى جواز تحية المسجد، وذوات الأسباب، كصلاة الطواف في مكة بعد الطواف، وصلاة الكسوف إذا كسفت الشمس بعد العصر، وهذا القول هو الصواب؛ أن ذوات الأسباب يجوز فعلها في الأوقات المنهي عنها، بل يستحب؛ لأنها غير داخلة في النهي",
+   "topic": null
+  },
+  "b_2772_wide": {
+   "src": "binbaz",
+   "id": "2772",
+   "url": "https://binbaz.org.sa/fatwas/2772/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D9%88%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%B0%D9%86",
+   "title": "حكم تحية المسجد وقت النهي وحكم الطهارة للمؤذن",
+   "start": 580,
+   "end": 652,
+   "text": "من جلس في وقت النهي ولو لم يصل التحية؛ فلا بأس، ومن صلى التحية؛ فهو أفضل",
+   "topic": null
+  },
+  "b_1327_sunna": {
+   "src": "binbaz",
+   "id": "1327",
+   "url": "https://binbaz.org.sa/fatwas/1327/%D9%85%D8%A7-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A7%D8%B1%D8%A9",
+   "title": "ما دعاء الاستخارة؟",
+   "start": 0,
+   "end": 18,
+   "text": "سنة، الاستخارة سنة",
+   "topic": null
+  },
+  "b_3805_ghusl": {
+   "src": "binbaz",
+   "id": "3805",
+   "url": "https://binbaz.org.sa/fatwas/3805/%D8%A7%D9%84%D8%BA%D8%B3%D9%84-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%B3%D9%86%D8%A9-%D9%85%D9%88%D9%83%D8%AF%D8%A9",
+   "title": "الغسل يوم الجمعة سنة مؤكدة",
+   "start": 3,
+   "end": 29,
+   "text": "الغسل يوم الجمعة سنة مؤكدة",
+   "topic": null
+  },
+  "u_ca9aa7e7_ghusl": {
+   "src": "binothaimeen",
+   "id": "ca9aa7e7-d8ba-4eb1-914b-f9990d992113",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D9%87%D9%84%20%D9%8A%D9%84%D8%B2%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6%20%D8%BA%D8%B3%D9%84%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%D8%9F/ca9aa7e7-d8ba-4eb1-914b-f9990d992113?CategoryTree=true",
+   "title": "هل يلزم المريض غسل الجمعة؟",
+   "series": "اللقاء الشهري [69]",
+   "start": 696,
+   "end": 717,
+   "text": "هذا أمر واضح أنه واجب",
+   "topic": null
+  },
+  "u_2db5c30b_views": {
+   "src": "binothaimeen",
+   "id": "2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%A7%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%B1%D9%83%D8%B9%D8%A7%D8%AA%D9%87%D8%A7/2db5c30b-5ad2-4e27-9d9c-7da849523a7e?CategoryTree=true",
+   "title": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+   "series": "الشريط رقم [356]",
+   "start": 273,
+   "end": 577,
+   "text": "فمن العلماء من قال: إنه يصلي أربعاً سواءٌ في بيته أو في المسجد، وقيل ذلك بأن قول النبي صلى الله عليه وعلى آله وسلم مقدم على فعله، ومنهم من قال: بل يصلي ستاً؛ يصلي أربعاً بمقتضى قوله، ويصلي ركعتين بمقتضى فعله، ومنهم من قال: إن صلى في بيته صلى ركعتين تأسياً بفعله، وإن صلى في المسجد صلى أربعاً تأسياً بقوله",
+   "topic": null
+  },
+  "u_2db5c30b_own": {
+   "src": "binothaimeen",
+   "id": "2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%A7%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%B1%D9%83%D8%B9%D8%A7%D8%AA%D9%87%D8%A7/2db5c30b-5ad2-4e27-9d9c-7da849523a7e?CategoryTree=true",
+   "title": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+   "series": "الشريط رقم [356]",
+   "start": 579,
+   "end": 636,
+   "text": "والذي يرجح عندي أنه يصلي أربعاً سواء في بيته أم في المسجد",
+   "topic": null
+  },
+  "u_e96e1736_views": {
+   "src": "binothaimeen",
+   "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true",
+   "title": "حكم صلاة العيد",
+   "series": "لقاء الباب المفتوح [37]",
+   "start": 0,
+   "end": 35,
+   "text": "صلاة العيد فيها أقوال ثلاثة للعلماء",
+   "topic": null
+  },
+  "u_e96e1736_sunna": {
+   "src": "binothaimeen",
+   "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true",
+   "title": "حكم صلاة العيد",
+   "series": "لقاء الباب المفتوح [37]",
+   "start": 42,
+   "end": 50,
+   "text": "أنها سنة",
+   "topic": null
+  },
+  "u_e96e1736_kifaya": {
+   "src": "binothaimeen",
+   "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true",
+   "title": "حكم صلاة العيد",
+   "series": "لقاء الباب المفتوح [37]",
+   "start": 168,
+   "end": 196,
+   "text": "ومنهم من قال: إنها فرض كفاية",
+   "topic": null
+  },
+  "u_e96e1736_ayn": {
+   "src": "binothaimeen",
+   "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true",
+   "title": "حكم صلاة العيد",
+   "series": "لقاء الباب المفتوح [37]",
+   "start": 460,
+   "end": 542,
+   "text": "وهذا القول أقرب الأقوال، وهو اختيار شيخ الإسلام ابن تيمية -رحمه الله- أنها فرض عين",
+   "topic": null
+  },
+  "u_8ab7bc7a_two": {
+   "src": "binothaimeen",
+   "id": "8ab7bc7a-dfff-423a-be3b-6fa0a161e246",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%8A%20%D8%B1%D9%83%D8%B9%D8%AA%D9%8A%D9%86%20%D8%B9%D9%86%D8%AF%20%D8%AF%D8%AE%D9%88%D9%84%D9%87%20%D9%85%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/8ab7bc7a-dfff-423a-be3b-6fa0a161e246?CategoryTree=true",
+   "title": "هل يصلي ركعتين عند دخوله مصلى العيد",
+   "series": "لقاء الباب المفتوح [47]",
+   "start": 0,
+   "end": 45,
+   "text": "إذا دخلت مصلى العيد، فلا تجلس حتى تصلي ركعتين",
+   "topic": null
+  },
+  "u_8ab7bc7a_views": {
+   "src": "binothaimeen",
+   "id": "8ab7bc7a-dfff-423a-be3b-6fa0a161e246",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%8A%20%D8%B1%D9%83%D8%B9%D8%AA%D9%8A%D9%86%20%D8%B9%D9%86%D8%AF%20%D8%AF%D8%AE%D9%88%D9%84%D9%87%20%D9%85%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/8ab7bc7a-dfff-423a-be3b-6fa0a161e246?CategoryTree=true",
+   "title": "هل يصلي ركعتين عند دخوله مصلى العيد",
+   "series": "لقاء الباب المفتوح [47]",
+   "start": 184,
+   "end": 260,
+   "text": "وهناك من العلماء من يقول: صل ركعتين، وهناك من يقول: لا تصل، لكن نرى أنه يصلي",
+   "topic": null
+  },
+  "u_8e258391_takbir": {
+   "src": "binothaimeen",
+   "id": "8e258391-4960-45d4-9853-474eacc5451d",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%A7%D9%84%D8%AA%D9%83%D8%A8%D9%8A%D8%B1%20%D9%82%D8%A8%D9%84%20%D8%B9%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D8%B6%D8%AD%D9%89%20%D9%88%D8%A8%D8%B9%D8%AF%D9%87/8e258391-4960-45d4-9853-474eacc5451d?CategoryTree=true",
+   "title": "حكم التكبير قبل عيد الأضحى وبعده",
+   "series": "الشريط رقم [264]",
+   "start": 7,
+   "end": 156,
+   "text": "التكبير في عشر ذي الحجة كلها من أول يوم إلى آخر أيام التشريق الثلاثة بعد العيد يكبر الناس في المساجد، وفي الأسواق، والبيوت، ويجهرون بذلك هذا هو السنة",
+   "topic": null
+  },
+  "b_1159_no": {
+   "src": "binbaz",
+   "id": "1159",
+   "url": "https://binbaz.org.sa/fatwas/1159/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9",
+   "title": "حكم دعاء الاستفتاح في صلاة الجنازة",
+   "start": 32,
+   "end": 101,
+   "text": "فذكر العلماء أنه لا يستفتح فيها يبدأ بالتعوذ، والبسملة، ويقرأ الفاتحة",
+   "topic": null
+  },
+  "b_1159_views": {
+   "src": "binbaz",
+   "id": "1159",
+   "url": "https://binbaz.org.sa/fatwas/1159/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9",
+   "title": "حكم دعاء الاستفتاح في صلاة الجنازة",
+   "start": 243,
+   "end": 351,
+   "text": "وبعض أهل العلم يرى فيها استفتاح، ولكن الأقرب -والله أعلم- عدم ذلك؛ لأنها صلاة مخففة، ليست ذات ركوع، ولا سجود",
+   "topic": null
+  },
+  "b_1159_noruku": {
+   "src": "binbaz",
+   "id": "1159",
+   "url": "https://binbaz.org.sa/fatwas/1159/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9",
+   "title": "حكم دعاء الاستفتاح في صلاة الجنازة",
+   "start": 310,
+   "end": 351,
+   "text": "لأنها صلاة مخففة، ليست ذات ركوع، ولا سجود",
+   "topic": null
+  },
+  "b_5211_sunna": {
+   "src": "binbaz",
+   "id": "5211",
+   "url": "https://binbaz.org.sa/fatwas/5211/%D8%AD%D9%83%D9%85-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81",
+   "title": "حكم صلاة الكسوف",
+   "start": 3,
+   "end": 24,
+   "text": "صلاة الكسوف سنة مؤكدة",
+   "topic": null
+  },
+  "b_5213_form": {
+   "src": "binbaz",
+   "id": "5213",
+   "url": "https://binbaz.org.sa/fatwas/5213/%D8%B5%D9%81%D8%A9-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81",
+   "title": "صفة صلاة الكسوف",
+   "start": 95,
+   "end": 297,
+   "text": "وأصح ما ورد في ذلك في صفتها أن يصلي الإمام بالناس ركعتين في كل ركعة قراءتان وركوعان وسجدتان ويطيل فيهما القراءة والركوع والسجود، وتكون القراءة الأولى أطول من الثانية، والركوع الأول أطول من الركوع الثاني",
+   "topic": null
+  },
+  "b_5213_after": {
+   "src": "binbaz",
+   "id": "5213",
+   "url": "https://binbaz.org.sa/fatwas/5213/%D8%B5%D9%81%D8%A9-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81",
+   "title": "صفة صلاة الكسوف",
+   "start": 656,
+   "end": 719,
+   "text": "ثم بعد الصلاة يشرع للإمام إذا كان لديه علم أن يعظ الناس ويذكرهم",
+   "topic": null
+  },
+  "u_4e3504ab_third": {
+   "src": "binothaimeen",
+   "id": "4e3504ab-e738-4f9f-82b6-2adc0a17f090",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81/%D9%83%D9%8A%D9%81%D9%8A%D8%A9%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81/4e3504ab-e738-4f9f-82b6-2adc0a17f090?CategoryTree=true",
+   "title": "كيفية صلاة الكسوف",
+   "series": "لقاء الباب المفتوح [160]",
+   "start": 2401,
+   "end": 2495,
+   "text": "ولكن يجوز أن يزيد ركوعاً ثالثاً لكل ركعة؛ لأنه ورد عن بعض الصحابة، لكن الأفضل ما جاءت به السنة",
+   "topic": null
+  },
+  "b_5237_rida": {
+   "src": "binbaz",
+   "id": "5237",
+   "url": "https://binbaz.org.sa/fatwas/5237/%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%B1%D8%AF%D8%A7%D8%A1-%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D8%B7%D8%A8%D8%A9-%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D9%8A%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%AF%D8%A7%D8%A1%D9%87",
+   "title": "قلب الرداء يكون أثناء الخطبة عندما يحول الإمام رداءه",
+   "start": 3,
+   "end": 144,
+   "text": "الظاهر من الأحاديث الواردة عن النبي ﷺ في صلاة الاستسقاء أن الرداء يكون على حالته المعتادة، وإنما يقلب في أثناء الخطبة عندما يحول الإمام رداءه",
+   "topic": null
+  },
+  "u_ffcfe9e0_when": {
+   "src": "binothaimeen",
+   "id": "ffcfe9e0-4fb4-44b8-abf0-8867d9d3694b",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B3%D9%82%D8%A7%D8%A1/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B3%D9%82%D8%A7%D8%A1%20%D9%81%D9%8A%20%D9%88%D9%82%D8%AA%20%D9%87%D8%B7%D9%88%D9%84%20%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1%20%D9%88%D9%85%D8%A7%20%D9%87%D9%8A%20%D8%B3%D9%86%D9%86%D9%87%D8%A7%D8%9F/ffcfe9e0-4fb4-44b8-abf0-8867d9d3694b?CategoryTree=true",
+   "title": "حكم صلاة الاستسقاء في وقت هطول الأمطار وما هي سننها؟",
+   "series": "اللقاء الشهري [5]",
+   "start": 0,
+   "end": 61,
+   "text": "أما صلاة الاستسقاء فإنها تشرع إذا تأخر المطر وتضرر الناس بذلك",
+   "topic": null
+  },
+  "u_ffcfe9e0_humble": {
+   "src": "binothaimeen",
+   "id": "ffcfe9e0-4fb4-44b8-abf0-8867d9d3694b",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B3%D9%82%D8%A7%D8%A1/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B3%D9%82%D8%A7%D8%A1%20%D9%81%D9%8A%20%D9%88%D9%82%D8%AA%20%D9%87%D8%B7%D9%88%D9%84%20%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1%20%D9%88%D9%85%D8%A7%20%D9%87%D9%8A%20%D8%B3%D9%86%D9%86%D9%87%D8%A7%D8%9F/ffcfe9e0-4fb4-44b8-abf0-8867d9d3694b?CategoryTree=true",
+   "title": "حكم صلاة الاستسقاء في وقت هطول الأمطار وما هي سننها؟",
+   "series": "اللقاء الشهري [5]",
+   "start": 1763,
+   "end": 1875,
+   "text": "وينبغي أن يخرج بخشوع وخضوع وتضرع، خروج المستكين لله -عز وجل- المفتقر إليه، الراجي فضله، فإن ذلك أقرب إلى الإجابة",
+   "topic": null
+  },
+  "b_3136_stay": {
+   "src": "binbaz",
+   "id": "3136",
+   "url": "https://binbaz.org.sa/fatwas/3136/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%82%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%81%D8%B7%D8%B1-%D9%84%D9%84%D8%B3%D8%A7%D9%89%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1",
+   "title": "حكم القصر والفطر للسائق المسافر",
+   "start": 257,
+   "end": 355,
+   "text": "وهكذا إذا قام أربعة أيام أو أكثر، إذا نوى أكثر من أربعة أيام في بلد يقيمها؛ وجب عليه أن يتم أربعًا",
+   "topic": null
+  },
+  "u_bf5f3ae2_home": {
+   "src": "binothaimeen",
+   "id": "bf5f3ae2-064c-47d5-8e77-3330567130de",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%88%D8%AC%D9%88%D8%A8%20%D8%A7%D9%84%D8%B5%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%A3%D8%B9%D8%B0%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%AD%D8%A9%20%D9%84%D9%84%D9%81%D8%B7%D8%B1/%D9%84%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B0%20%D8%A8%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9%20%D8%AD%D8%AA%D9%89%20%D9%8A%D8%B5%D9%84%20%D8%A8%D9%84%D8%AF%D9%87/bf5f3ae2-064c-47d5-8e77-3330567130de?CategoryTree=true",
+   "title": "للمسافر الأخذ بالرخصة حتى يصل بلده",
+   "series": "الشريط رقم [130]",
+   "start": 384,
+   "end": 510,
+   "text": "ولكم أيضاً أن تترخصوا برخص السفر الأخرى كالقصر، والجمع، والمسح على الخفين ثلاثة أيام؛ لأن السفر لا ينقطع إلا بوصولكم إلى وطنكم",
+   "topic": null
+  },
+  "u_d252dab2_khilaf": {
+   "src": "binothaimeen",
+   "id": "d252dab2-24a5-42b1-9e82-67568f43af2d",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D9%88%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%85%D9%82%D8%AF%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D8%9F/d252dab2-24a5-42b1-9e82-67568f43af2d?CategoryTree=true",
+   "title": "هل السفر مقدر بالمسافة أو العرف؟",
+   "series": "لقاء الباب المفتوح [99]",
+   "start": 0,
+   "end": 67,
+   "text": "المسألة هذه فيها خلاف: هل السفر مقدر بالمسافة، أو بالزمن، أو بالعرف",
+   "topic": null
+  },
+  "u_d252dab2_jumhur": {
+   "src": "binothaimeen",
+   "id": "d252dab2-24a5-42b1-9e82-67568f43af2d",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D9%88%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%85%D9%82%D8%AF%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D8%9F/d252dab2-24a5-42b1-9e82-67568f43af2d?CategoryTree=true",
+   "title": "هل السفر مقدر بالمسافة أو العرف؟",
+   "series": "لقاء الباب المفتوح [99]",
+   "start": 69,
+   "end": 145,
+   "text": "وجمهور العلماء: على أنه مقدر بالمسافة، فما بلغ نحو واحد وثمانين كيلو فهو سفر",
+   "topic": null
+  },
+  "u_d252dab2_urf": {
+   "src": "binothaimeen",
+   "id": "d252dab2-24a5-42b1-9e82-67568f43af2d",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D9%88%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%85%D9%82%D8%AF%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D8%9F/d252dab2-24a5-42b1-9e82-67568f43af2d?CategoryTree=true",
+   "title": "هل السفر مقدر بالمسافة أو العرف؟",
+   "series": "لقاء الباب المفتوح [99]",
+   "start": 916,
+   "end": 969,
+   "text": "وأنا أقول لكم: إن الصواب مع من يقول: إن العبرة بالعرف",
+   "topic": null
+  },
+  "b_1080_jam": {
+   "src": "binbaz",
+   "id": "1080",
+   "url": "https://binbaz.org.sa/fatwas/1080/%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1",
+   "title": "جمع الصلاتين في المطر",
+   "start": 0,
+   "end": 88,
+   "text": "يجوز إذا وجد السبب، والمطر يشق على الناس؛ جاز الجمع بين الظهر والعصر وبين المغرب والعشاء",
+   "topic": null
+  },
+  "b_1080_some": {
+   "src": "binbaz",
+   "id": "1080",
+   "url": "https://binbaz.org.sa/fatwas/1080/%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1",
+   "title": "جمع الصلاتين في المطر",
+   "start": 90,
+   "end": 189,
+   "text": "وقال بعض أهل العلم: يجوز المغرب والعشاء فقط؛ لأن الظهر والعصر نهار، ولا فيه مشقة، ولكن ليس هذا بجيد",
+   "topic": null
+  },
+  "b_1080_kinds": {
+   "src": "binbaz",
+   "id": "1080",
+   "url": "https://binbaz.org.sa/fatwas/1080/%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1",
+   "title": "جمع الصلاتين في المطر",
+   "start": 750,
+   "end": 771,
+   "text": "جمع تقديم، وجمع تأخير",
+   "topic": null
+  },
+  "u_47361488_haraj": {
+   "src": "binothaimeen",
+   "id": "47361488-6712-4bfd-9eb9-828dda7e7657",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D9%88%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AA/%D8%AA%D8%A3%D8%AE%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%20%D8%A5%D9%84%D9%89%20%D9%82%D8%B1%D9%8A%D8%A8%20%D9%85%D9%86%20%D9%88%D9%82%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20%D9%88%D8%B5%D9%84%D8%A7%D8%A9%20%D9%88%D8%A7%D9%84%D8%AC%D9%85%D8%B9%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AA%D9%8A%D9%86%20%D9%84%D8%B9%D8%B0%D8%B1/47361488-6712-4bfd-9eb9-828dda7e7657?CategoryTree=true",
+   "title": "تأخير الظهر إلى قريب من وقت العصر وصلاة والجمع بين الصلاتين لعذر",
+   "series": "الشريط رقم [235]",
+   "start": 682,
+   "end": 754,
+   "text": "فيؤخذ من هذا الحديث أن الجمع إذا كان في تركه مشقة، وحرج فإنه يكون جائزاً",
+   "topic": null
+  },
+  "b_2774_now": {
+   "src": "binbaz",
+   "id": "2774",
+   "url": "https://binbaz.org.sa/fatwas/2774/%D8%AD%D9%83%D9%85-%D9%85%D9%86-%D9%86%D8%A7%D9%85-%D8%B9%D9%86-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%B5%D8%A8%D8%AD-%D8%AD%D8%AA%D9%89-%D8%AE%D8%B1%D8%AC-%D9%88%D9%82%D8%AA%D9%87%D8%A7",
+   "title": "حكم من نام عن صلاة الصبح حتى خرج وقتها",
+   "start": 0,
+   "end": 69,
+   "text": "إذا نام الإنسان عن صلاة، ثم استيقظ؛ فإنه يصليها حال استيقاظه مع سنتها",
+   "topic": null
+  },
+  "b_3903_as": {
+   "src": "binbaz",
+   "id": "3903",
+   "url": "https://binbaz.org.sa/fatwas/3903/%D9%83%D9%8A%D9%81-%D9%8A%D9%82%D8%B6%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D9%85%D8%A7-%D9%81%D8%A7%D8%AA%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9",
+   "title": "كيف يقضي المسلم ما فاته من الصلاة؟",
+   "start": 71,
+   "end": 192,
+   "text": "إن كانت جهرية قضاها جهرًا؛ كالفجر، والعشاء، والمغرب، وإن كانت سرية قضاها سرًا؛ كالظهر، والعصر، يقضيها كما يؤديها في وقتها",
+   "topic": null
+  },
+  "u_c5b1107c_all": {
+   "src": "binothaimeen",
+   "id": "c5b1107c-13c4-42c9-8a2c-19ebb68eb2b6",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D9%88%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AA/%D9%85%D9%86%20%D9%81%D8%A7%D8%AA%D8%AA%D9%87%20%D8%B5%D9%84%D9%88%D8%A7%D8%AA%20%D9%81%D9%87%D9%84%20%D9%8A%D9%82%D8%B6%D9%8A%20%D9%83%D9%84%20%D9%88%D8%A7%D8%AD%D8%AF%D8%A9%20%D9%85%D9%86%D9%87%D8%A7%20%D9%81%D9%8A%20%D9%88%D9%82%D8%AA%D9%87%D8%A7%D8%9F/c5b1107c-13c4-42c9-8a2c-19ebb68eb2b6?CategoryTree=true",
+   "title": "من فاتته صلوات فهل يقضي كل واحدة منها في وقتها؟",
+   "series": "الشريط رقم [2]",
+   "start": 7,
+   "end": 114,
+   "text": "يصليها جميعاً في آن واحد؛ لأن النبي صلى الله عليه وسلم لما فاتته صلاة العصر في غزوة الخندق قضاها قبل المغرب",
+   "topic": null
+  },
+  "b_3904_amd": {
+   "src": "binbaz",
+   "id": "3904",
+   "url": "https://binbaz.org.sa/fatwas/3904/%D9%87%D9%84-%D9%8A%D9%82%D8%B6%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%86-%D8%AA%D8%B1%D9%83%D9%87%D8%A7-%D8%B9%D9%85%D8%AF%D8%A7-%D8%A7%D8%B0%D8%A7-%D8%AA%D8%A7%D8%A8",
+   "title": "هل يقضي الصلاة من تركها عمدًا إذا تاب؟",
+   "start": 3,
+   "end": 54,
+   "text": "لا يلزمه القضاء إذا تركها عمدًا في أصح قولي العلماء",
+   "topic": null
+  },
+  "u_e3172d70_amd": {
+   "src": "binothaimeen",
+   "id": "e3172d70-7e6a-4d1a-81a7-48acdf38f475",
+   "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D9%88%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AA/%D9%87%D9%84%20%D9%8A%D9%84%D8%B2%D9%85%20%D8%AA%D8%A7%D8%B1%D9%83%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D9%82%D8%B6%D8%A7%D8%A1%20%D9%85%D8%A7%20%D9%81%D8%A7%D8%AA%20%D8%9F/e3172d70-7e6a-4d1a-81a7-48acdf38f475?CategoryTree=true",
+   "title": "هل يلزم تارك الصلاة قضاء ما فات ؟",
+   "series": "الشريط رقم [256]",
+   "start": 3111,
+   "end": 3211,
+   "text": "ليس عليه قضاء للصلوات الفائتة بعد بلوغه؛ ولكن عليه أن يصلح عمله، ويكثر من الاستغفار ومن صلاة النافلة",
+   "topic": null
+  }
+ }
+}

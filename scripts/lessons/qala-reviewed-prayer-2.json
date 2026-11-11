@@ -1,0 +1,11 @@
+{
+ "about": "«علّمني الصلاة», batch 2 (add-on 0072-add160 §ب6): excerpts flagged by the speaker rule (tools/check_qala.py, as worker/test/prayers-2-0072.test.ts runs it) and reviewed by reading their context in the HadeethEnc text: whose words they are. Each is the Prophet's ﷺ own words, named a little before the verb that introduces them.",
+ "reviewed": "2026-11-11",
+ "items": {
+  "3293:221": { "who": "قول النبي ﷺ في الحديث نفسه", "why": "جابر: «كان رسول الله ﷺ يعلمنا الاستخارة … يقول: «إذا هم أحدكم بالأمر…»»" },
+  "3293:324": { "who": "قول النبي ﷺ في الحديث نفسه", "why": "دعاء الاستخارة في كلامه ﷺ بعد «ثم ليقل:»" },
+  "3293:981": { "who": "قول النبي ﷺ في الحديث نفسه", "why": "«قال: «ويسمي حاجته»» تتمة كلامه ﷺ في الحديث" },
+  "6075:164": { "who": "قول النبي ﷺ في الحديث نفسه", "why": "عائشة: «… لما انصرف قال: إنما جعل الإمام ليؤتم به…»، والقائل رسول الله ﷺ المذكور أول الحديث" },
+  "3102:328": { "who": "قول النبي ﷺ في الحديث نفسه", "why": "أبو موسى يصف صلاته ﷺ ثم «ثم قال: إن هذه الآيات… فإذا رأيتم منها شيئا فافزعوا…»" }
+ }
+}

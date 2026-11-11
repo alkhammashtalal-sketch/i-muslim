@@ -20,7 +20,7 @@ import { createReaderLang, FALLBACK, needBoth, readerLangViews } from '../reader
 import { photoBlock } from '../photos.js'
 import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
-import { buildSteps, isBinbaz, practiceBeats } from './prayers.js'
+import { buildSteps, isFatwa, practiceBeats } from './prayers.js'
 import { viewsBlock, viewsFor } from '../views.js'
 // Add-on 0072-add13 §1 (each prayer, step by step): the lesson opens with «أي صلاة تريد أن تتعلم؟», a card for each
 // prayer of the definitions it is given (opts.prayers: prayers.js), with its rakahs, its recitation and today's time
@@ -63,6 +63,9 @@ export const PRAYER_T = {
     donePr: 'انتهى التدرّب.', againPr: 'من البداية',
     beatOf: (i, n) => `${AR(i)} من ${AR(n)}`,
     modeH: 'أصلّي:', modeSolo: 'منفردًا أو إمامًا', modeFollower: 'مأمومًا', bbBadge: 'من كلام ابن باز',
+    // batch 2 (add-on 0072-add160 §ب6): the other prayers under the five, and Ibn Uthaymeen's words with his page
+    otherH: 'صلوات أخرى',
+    fromIU: 'من كلام ابن عثيمين، لا من حديث',
   },
   en: {
     choose: 'Which prayer would you like to learn?',
@@ -85,6 +88,8 @@ export const PRAYER_T = {
     donePr: 'The practice is over.', againPr: 'From the start',
     beatOf: (i, n) => `${i} of ${n}`,
     modeH: 'I pray:', modeSolo: 'Alone or as imam', modeFollower: 'Behind an imam', bbBadge: 'Ibn Baz’s words',
+    otherH: 'Other prayers',
+    fromIU: 'Ibn Uthaymeen’s words, not a hadith',
   },
 }
 
@@ -323,7 +328,7 @@ function choose(id) {
 }
 choose(qs.get('prayer'))
 state.step = Math.min(N - 1, Math.max(0, Number(qs.get('step') || 1) - 1))
-if (PRAYER && qs.has('practice')) state.practice = { beat: Math.max(0, Number(qs.get('practice')) - 1 || 0), playing: false }
+if (PRAYER && qs.has('practice') && practiceBeats(STEPS).length) state.practice = { beat: Math.max(0, Number(qs.get('practice')) - 1 || 0), playing: false }
 const still = qs.get('still') === '1'
 const reducedMQ = matchMedia('(prefers-reduced-motion: reduce)')
 
@@ -503,12 +508,16 @@ function pronBlock(st) {
   return h('div', { class: 'pron' }, h('p', { class: 'label', text: t.pronH }),
     ...st.pron.map((p) => hadithText(p.id, 'en', 'hadeeth', 'excerpt', p.en, 'p', 'en-text pron-text')))
 }
+// a scholar's words with his page: Ibn Baz's fatwa, or Ibn Uthaymeen's lesson (batch 2) by its series, as ../views.js
+// names them
+const isIU = (r) => r?.src === 'binothaimeen'
 function rulingQuote(r, own = false) {
   const t = T[state.lang]
+  const src = isIU(r) ? (state.lang === 'ar' ? `موقع ابن عثيمين · ${r.series} · ${r.title}` : TR ? TR.fill('Ibn Uthaymeen’s site · {series} · {title}', { series: r.series, title: r.title }) : `Ibn Uthaymeen’s site · ${r.series} · ${r.title}`) : t.rulingSrc(r.title)
   return h('div', { class: 'ruling' }, r.topic ? h('p', { class: 'topic', text: r.topic[state.lang] }) : null,
-    own ? h('p', { class: 'part-label', text: t.fromBinbaz }) : null,
-    h('p', { class: 'ar', lang: 'ar', dir: 'rtl', 'data-ref': `binbaz:${r.id}`, 'data-kind': 'excerpt', 'data-start': r.start, 'data-end': r.end, text: r.text }),
-    h('p', { class: 'src' }, h('span', { text: t.rulingSrc(r.title) }), h('a', { href: r.url, target: '_blank', rel: 'noopener', text: t.openPage })))
+    own ? h('p', { class: 'part-label', text: isIU(r) ? t.fromIU : t.fromBinbaz }) : null,
+    h('p', { class: 'ar', lang: 'ar', dir: 'rtl', 'data-ref': `${isIU(r) ? 'binothaimeen' : 'binbaz'}:${r.id}`, 'data-kind': 'excerpt', 'data-start': r.start, 'data-end': r.end, text: r.text }),
+    h('p', { class: 'src' }, h('span', { text: src }), h('a', { href: r.url, target: '_blank', rel: 'noopener', text: t.openPage })))
 }
 function rulingBlock(st) {
   const t = T[state.lang]
@@ -526,11 +535,11 @@ function rulingBlock(st) {
       h('p', { class: 'topic', text: khilaf.topic[state.lang] }),
       h('p', { class: 'fixed', text: t.disputedText }),
       // the views as their scholars said them, with who said them and the links (add-on 0072-add157 §2, ../views.js)
-      viewsBlock(h, state.lang, viewsFor(khilaf.topic.ar), khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text), TR),
+      viewsBlock(h, state.lang, viewsFor(khilaf.topic.ar), khilaf.texts.filter(isFatwa).map((x) => x.text), TR),
       // our data first, then sunnah.com and the Dorar link (add-on 0071-add10), then Ibn Baz's words
-      ...khilaf.texts.filter((x) => x.src !== 'binbaz').map((x) => excerptBlock(x, 'how-item')),
+      ...khilaf.texts.filter((x) => !isFatwa(x)).map((x) => excerptBlock(x, 'how-item')),
       ...sunnah.map(evItem),
-      ...khilaf.texts.filter((x) => x.src === 'binbaz').map((r) => rulingQuote(r)),
+      ...khilaf.texts.filter(isFatwa).map((r) => rulingQuote(r)),
       h('p', { class: 'ui', text: t.referralBody }),
       h('p', {}, h('a', { class: 'btn referral', href: 'https://www.alifta.gov.sa', target: '_blank', rel: 'noopener', text: t.referralButton }))))
   }
@@ -742,6 +751,8 @@ function capOf(st) {
   if (!PRAYER) return t.kicker[st.kicker]
   const r = st.at.r
   if (r) return t.ord[r] ?? t.rakahN(r)
+  // a step outside the rakahs with a place of its own (batch 2: the funeral prayer's takbirs)
+  if (st.at.cap && SET.words[st.at.cap]) return SET.words[st.at.cap][state.lang]
   return r === 0 ? t.kicker[0] : st.at.pos === 'pos.after' ? t.kicker[4] : t.kicker[5]
 }
 const kickerOf = (st) => (PRAYER ? `${T[state.lang].prayerOf(PRAYER.name[state.lang])} · ${capOf(st)}` : capOf(st))
@@ -757,6 +768,7 @@ function posOf(st) {
 function prayerMap(st, open) {
   const t = T[state.lang]
   const n = PRAYER.rakat
+  if (!n) return null // a prayer with no rakah (the funeral prayer) or none of its own (the missed prayer): no map
   const span = (f) => {
     const idx = STEPS.filter((s) => s.at && f(s.at)).map((s) => s.n)
     return idx.length ? { first: idx[0], last: idx.at(-1) } : null
@@ -784,13 +796,13 @@ function cueBlock(st) {
   if (!st.cue && !lines.length) return null
   const ev = st.cue?.ev.filter(Boolean) ?? []
   return h('div', { class: 'pm-cue', role: 'note' }, st.cue ? h('p', { class: 'pm-cue-text', text: st.cue.text[state.lang] }) : null, ...lines,
-    ev.length ? h('details', { class: 'full pm-cue-ev' }, h('summary', { text: t.feetEv }), ...ev.map((x) => (isBinbaz(x) ? rulingQuote(x, true) : excerptBlock(x)))) : null)
+    ev.length ? h('details', { class: 'full pm-cue-ev' }, h('summary', { text: t.feetEv }), ...ev.map((x) => (isFatwa(x) ? rulingQuote(x, true) : excerptBlock(x)))) : null)
 }
 // Ibn Baz's lines the prayer sets on a step at a place ('cue', 'do', 'say'), each under its topic (add-on 0072-add17)
 function notesAt(st, at) {
   return (st.notes ?? []).filter((n) => n.at === at).map((n) => h('div', { class: 'pm-bbline' },
     n.topic ? h('p', { class: 'topic', text: n.topic[state.lang] }) : null,
-    ...n.texts.map((x) => (isBinbaz(x) ? rulingQuote(x, true) : excerptBlock(x)))))
+    ...n.texts.map((x) => (isFatwa(x) ? rulingQuote(x, true) : excerptBlock(x)))))
 }
 // «أصلّي: منفردًا أو إمامًا / مأمومًا»: one choice, the steps and «تدرّب معي» by it
 function modeSwitch() {
@@ -806,20 +818,26 @@ function chooser() {
   const link = opts.hasRoute?.('/today/times')
     ? h('a', { class: 'pm-times', href: '/today/times', onclick: (e) => { e.preventDefault(); opts.navigate('/today/times') }, text: t.timesOpen })
     : null
-  const cards = SET.prayers.map((p) => {
+  const card = (p) => {
     const time = p.time && times ? times[p.time] : null
     return h('li', {}, h('button', { type: 'button', class: 'pm-card', 'data-prayer': p.id, onclick: () => pick(p.id) },
       h('span', { class: 'pm-name', text: p.name[state.lang] }),
-      h('span', { class: 'pm-meta', text: t.rakat(p.rakat) }),
+      // the count where it is a count of rakahs (the witr's one, the funeral prayer's none: their line says it)
+      p.rakat >= 2 ? h('span', { class: 'pm-meta', text: t.rakat(p.rakat) }) : null,
       h('span', { class: 'pm-meta', text: p.recite[state.lang] }),
       time ? h('span', { class: 'pm-time' }, h('span', { class: 'pm-today', text: t.today }), ' ', h('bdi', { text: time })) : null))
-  })
+  }
+  // the five first, then the other prayers under their own heading (batch 2, add-on 0072-add160 §ب6)
+  const five = SET.prayers.filter((p) => (p.batch ?? 1) < 2)
+  const others = SET.prayers.filter((p) => (p.batch ?? 1) >= 2)
   const note = TR || opts.chrome ? h('p', { class: 'content-note', text: TR ? TR.note : opts.chrome.contentNote }) : null
   return h('div', { class: 'lesson pm-choose' }, note, h('section', { class: 'card' },
     h('h1', { text: t.choose }),
     h('p', { class: 'intro-text', text: t.chooseLead }),
     modeSwitch(),
-    h('ul', { class: 'pm-cards' }, cards),
+    h('ul', { class: 'pm-cards' }, five.map(card)),
+    others.length ? h('h2', { class: 'pm-other-h', text: t.otherH }) : null,
+    others.length ? h('ul', { class: 'pm-cards pm-cards-other' }, others.map(card)) : null,
     h('p', { class: 'pm-note' }, times ? t.timesNote : t.noPlace, link ? ' ' : null, link)))
 }
 
@@ -869,7 +887,8 @@ function prayerBar() {
   const t = T[state.lang]
   return h('div', { class: 'pm-bar' },
     h('button', { class: 'btn pm-other', type: 'button', onclick: () => pick(null) }, svg(t.dir === 'rtl' ? ICON.right : ICON.left), h('span', { text: t.other })),
-    h('button', { class: 'btn pm-practice-btn', type: 'button', onclick: () => openPractice() }, h('span', { class: 'pm-pr-name', text: t.practice }), h('span', { class: 'pm-pr-note', text: t.practiceNote })))
+    // «تدرّب معي» where the prayer has something said in its rakahs (not the funeral prayer, not the missed prayer)
+    beatsOf().length ? h('button', { class: 'btn pm-practice-btn', type: 'button', onclick: () => openPractice() }, h('span', { class: 'pm-pr-name', text: t.practice }), h('span', { class: 'pm-pr-note', text: t.practiceNote })) : null)
 }
 
 // one step's card: its title, its four fields and its links (render below; and, away from the page, «اصنع كروت للدرس كله»)
@@ -877,7 +896,7 @@ function stepCard(st) {
   const t = T[state.lang]
   RV?.resetStep() // each hadith's translation once in the step
   const stepBtn = (k) => { const s = STEPS.find((x) => x.key === k); return h('button', { type: 'button', onclick: () => go(s.n), text: `${state.lang === 'ar' ? ar(s.n + 1) : s.n + 1} · ${s.title[state.lang]}` }) }
-  const intro = PRAYER ? fillWords(SET.words.intro[state.lang], { name: PRAYER.name[state.lang] }) : t.intro
+  const intro = PRAYER ? fillWords((SET.words[PRAYER.intro] ?? SET.words.intro)[state.lang], { name: PRAYER.name[state.lang] }) : t.intro
   // the four fixed fields of every step (add-on 0071-add8 §أ): what to do (our sentence), what to say, the evidence, its
   // ruling; the close-ups after «what to do»; under «the evidence» our data first, then sunnah.com (add-on 0071-add10).
   // In a prayer, the line it sets on the step comes first, under the title (add-on 0072-add13).
@@ -887,7 +906,8 @@ function stepCard(st) {
     st.tag ? h('p', { class: 'step-tag', text: st.tag[state.lang] }) : null,
     cueBlock(st),
     state.step === 0 ? h('p', { class: 'intro-text', text: intro }) : null,
-    PRAYER && state.step === 0 ? modeSwitch() : null,
+    // the choice of alone or behind an imam where the prayer is written both ways (batch 1's five)
+    PRAYER && state.step === 0 && PRAYER.follower ? modeSwitch() : null,
     h('h2', { text: t.doH }),
     h('p', { class: 'do-text', text: st.do[state.lang] }),
     ...notesAt(st, 'do'),
@@ -1160,6 +1180,8 @@ function footer() {
     h('li', { text: L === 'ar' ? 'الأحاديث ودرجاتها ومخرّجوها وشرحها: موسوعة الأحاديث النبوية المترجمة (hadeethenc.com)، العربية v1.7.0 والإنجليزية v1.25.0، بلا تعديل.' : 'The hadith, their grades, attributions and explanation: HadeethEnc (hadeethenc.com), Arabic v1.7.0 and English v1.25.0, unmodified.' }),
     h('li', { text: L === 'ar' ? 'تلاوة الفاتحة: mp3quran.net، تُشغَّل من خوادمهم عند الضغط فقط. والأذكار بلا صوت.' : 'The recitation of al-Fatiha: mp3quran.net, played from their servers only when pressed. The adhkar have no audio.' }),
     h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. وما لم نجد له صفحة تبقى خانته فارغة. وكلامه في «ماذا تقول» و«الدليل» عليه «من كلام ابن باز، لا من حديث».' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Where we found no page, the field stays empty. His words under «What to say» and «The evidence» are marked as his words, not a hadith.' }),
+    // batch 2 (add-on 0072-add160 §ب6): Ibn Uthaymeen's lessons beside Ibn Baz's fatwas, both from our index
+    SET?.prayers.some((p) => (p.batch ?? 1) >= 2) ? h('li', { text: L === 'ar' ? 'في الصلوات الأخرى: كلام ابن باز (binbaz.org.sa) وابن عثيمين (binothaimeen.net) من فتاواهما في فهرسنا، بنصه ورابطه، وعليه اسم قائله، لا من حديث. وما فيه أكثر من قول يُعرض بأقواله ومن قالها، بلا ترجيح منا.' : 'In the other prayers: the words of Ibn Baz (binbaz.org.sa) and Ibn Uthaymeen (binothaimeen.net) from their fatwas in our index, as they are and with their links, marked with who said them, not a hadith. Where a matter has more than one view, the views are shown with who held them, with no preference of ours.' }) : null,
     h('li', { text: L === 'ar' ? 'ما ليس في موسوعة الأحاديث: من sunnah.com بعد نصوص الموسوعة، بمرجعه ودرجته ومن حكم ورابطه كما في جدول الأدلة، وعليه اسم sunnah.com، بلا نص.' : 'What HadeethEnc does not have: from sunnah.com, after the HadeethEnc texts, by its reference, grading, who graded and link as the evidence table records them, marked sunnah.com, with no text.' }),
     h('li', { text: L === 'ar' ? 'الدرر السنية (dorar.net): اسمها ورابط الصفحة فقط، بلا نقل حكم منها.' : 'Al-Durar Al-Saniyyah (dorar.net): its name and the page link only, no grading copied from it.' }),
     h('li', { text: L === 'ar' ? 'الصور الحقيقية تحت بعض الخطوات: من ويكيميديا كومنز برخص حرة، مقصوصة إلى الخطوة، وتحت كل صورة مصوّرها ورخصتها ورابطها. وما لم نجد له صورة بشروطها بقي بالرفيق وحده، ولا صورة مولّدة.' : 'The real photos under some steps: from Wikimedia Commons under free licences, cut to the step, each with its photographer, licence and link under it. A step with no photo that met the conditions keeps the companion alone; no photo is generated.' })))

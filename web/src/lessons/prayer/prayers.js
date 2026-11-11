@@ -21,7 +21,8 @@
 // of the set marked hidden (the bundled batch: pm_texts, template.js), never shown as a step.
 
 const ID = /^[a-z][a-z0-9_]{1,23}$/
-const REF = /^[a-z][a-z0-9_]*(\/[a-z0-9_]+)+#\d{1,7}$/
+// a ref's id: a hadith's or an Ibn Baz fatwa's number, or an Ibn Uthaymeen lesson's id (batch 2, add-on 0072-add160 §ب6)
+const REF = /^[a-z][a-z0-9_]*(\/[a-z0-9_]+)+#(\d{1,7}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/
 
 /** The node a ref names in the lesson's data (steps by key), or null when it is not there or is not that id. */
 export function resolveRef(ref, steps) {
@@ -74,6 +75,7 @@ export function validate(set, data) {
     }
     seen.add(p.id)
     if (!isWords(p.name) || !isWords(p.recite)) errs.push(`${at}: name or recitation`)
+    if (p.intro != null && !isWords(words[p.intro])) errs.push(`${at}: intro`)
     if (!Number.isInteger(p.rakat) || p.rakat < 0 || p.rakat > 8) errs.push(`${at}: rakat`)
     if (p.time != null && typeof p.time !== 'string') errs.push(`${at}: time`)
     if (!Array.isArray(p.seq) || !p.seq.length) {
@@ -89,7 +91,7 @@ export function validate(set, data) {
       const where = `${at} ${mode} step ${i + 1}`
       if (!it || !keys.has(it.k)) return errs.push(`${where}: no step ${it?.k}`)
       if (it.r != null && (!Number.isInteger(it.r) || it.r < 0 || it.r > p.rakat)) errs.push(`${where}: rakah`)
-      for (const f of ['pos', 'cue', 'title', 'tag']) if (it[f] != null && !isWords(words[it[f]])) errs.push(`${where}: ${f} ${it[f]}`)
+      for (const f of ['pos', 'cue', 'title', 'tag', 'cap']) if (it[f] != null && !isWords(words[it[f]])) errs.push(`${where}: ${f} ${it[f]}`)
       if (it.do != null) {
         const ok = it.do.startsWith?.('@') ? keys.has(it.do.slice(1)) : isWords(words[it.do])
         if (!ok) errs.push(`${where}: do ${it.do}`)
@@ -174,8 +176,8 @@ export function buildSteps(p, set, steps, mode = 'solo') {
     const hide = new Set((it.hide ?? []).map(R))
     const add = (it.add ?? []).map(R)
     if (hide.size || add.length) {
-      st.how = [...b.how.filter((x) => !hide.has(x)), ...add.filter((x) => !isBinbaz(x))]
-      st.bbhow = [...(b.bbhow ?? []).filter((x) => !hide.has(x)), ...add.filter(isBinbaz)]
+      st.how = [...b.how.filter((x) => !hide.has(x)), ...add.filter((x) => !isFatwa(x))]
+      st.bbhow = [...(b.bbhow ?? []).filter((x) => !hide.has(x)), ...add.filter(isFatwa)]
       st.before = (b.before ?? []).filter((x) => !hide.has(x))
     }
     // what is said before the recitation, and what is said in the step, where the prayer sets them
@@ -217,3 +219,5 @@ export function practiceBeats(steps) {
 
 /** An Ibn Baz excerpt (his words, with his page), as against a HadeethEnc node. */
 export const isBinbaz = (o) => typeof o?.text === 'string' && /^https:\/\/binbaz\.org\.sa\//.test(String(o.url ?? ''))
+/** A scholar's words with his page (source د): Ibn Baz's, or Ibn Uthaymeen's (batch 2), as against a HadeethEnc node. */
+export const isFatwa = (o) => isBinbaz(o) || (typeof o?.text === 'string' && /^https:\/\/binothaimeen\.net\//.test(String(o.url ?? '')))
