@@ -197,13 +197,14 @@ export default defineConfig(({ mode }) => {
                 {
                   // The Complex's mushafs and their fonts (add-on 0072-add65, about 1.9 MB each): Hafs when «صفحة» first
                   // opens, another when chosen (its size shown first), then kept for offline reading. Their URLs carry
-                  // the text's hash (?v=), so a corrected text is fetched anew. Only JSON and fonts are kept: a missing
+                  // the text's hash (?v=), so a corrected text is fetched anew. «الفروق عن حفص» (add160 §ب2) the same way. Only JSON and fonts are kept: a missing
                   // file is answered with the app's page (the Worker's single-page fallback), which must not stay.
-                  urlPattern: ({ url }) => /^\/uthmani\/(fonts\/[^/]+\.ttf|[a-z]+\.json)$/.test(url.pathname),
+                  urlPattern: ({ url }) => /^\/uthmani\/(fonts\/[^/]+\.ttf|[a-z]+\.json|diff\/[a-z]+-(letters|exact)\.json)$/.test(url.pathname),
                   handler: 'CacheFirst',
                   options: {
                     cacheName: 'uthmani',
-                    expiration: { maxEntries: 20 },
+                    // eight mushafs and their fonts, and the comparison files of the seven (add-on 0072-add160 §ب2)
+                    expiration: { maxEntries: 40 },
                     cacheableResponse: { statuses: [200] },
                     plugins: [
                       {

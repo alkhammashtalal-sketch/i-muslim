@@ -31,7 +31,17 @@
    "font": "KFGQPC-Warsh-V30.ttf",
    "total": 6214,
    "bytes": 1947576,
-   "v": "e3761c630346"
+   "v": "e3761c630346",
+   "diff": {
+    "letters": {
+     "bytes": 93640,
+     "v": "84b6134daf5a"
+    },
+    "exact": {
+     "bytes": 327221,
+     "v": "c402559a10ef"
+    }
+   }
   },
   {
    "key": "qalun",
@@ -47,7 +57,17 @@
    "font": "KFGQPC-Qalun-V30.ttf",
    "total": 6214,
    "bytes": 1944221,
-   "v": "b4046c104ba1"
+   "v": "b4046c104ba1",
+   "diff": {
+    "letters": {
+     "bytes": 11192,
+     "v": "9c6d2b920dd2"
+    },
+    "exact": {
+     "bytes": 326456,
+     "v": "4d776f349d77"
+    }
+   }
   },
   {
    "key": "bazzi",
@@ -63,7 +83,17 @@
    "font": "KFGQPC-Bazzi-V30.ttf",
    "total": 6220,
    "bytes": 1905139,
-   "v": "5b30388c6f26"
+   "v": "5b30388c6f26",
+   "diff": {
+    "letters": {
+     "bytes": 116870,
+     "v": "9925b00e6258"
+    },
+    "exact": {
+     "bytes": 160712,
+     "v": "9c220d39ce71"
+    }
+   }
   },
   {
    "key": "qunbul",
@@ -79,7 +109,17 @@
    "font": "UthmanicQunbul-V20.ttf",
    "total": 6220,
    "bytes": 1897878,
-   "v": "0063f2f82286"
+   "v": "0063f2f82286",
+   "diff": {
+    "letters": {
+     "bytes": 117476,
+     "v": "aedbba1ba06e"
+    },
+    "exact": {
+     "bytes": 215866,
+     "v": "299295329d0c"
+    }
+   }
   },
   {
    "key": "douri",
@@ -95,7 +135,43 @@
    "font": "UthmanicDouri-V20.ttf",
    "total": 6217,
    "bytes": 1952553,
-   "v": "136774d69114"
+   "v": "136774d69114",
+   "diff": {
+    "letters": {
+     "bytes": 9435,
+     "v": "12d691af1291"
+    },
+    "exact": {
+     "bytes": 276408,
+     "v": "0c93bf989116"
+    }
+   }
+  },
+  {
+   "key": "susi",
+   "riwaya": {
+    "ar": "رواية السوسي عن أبي عمرو البصري",
+    "latn": "as-Susi ‘an Abi ‘Amr"
+   },
+   "edition": {
+    "ar": "الخط الحاسوبي للمجمع، الإصدار ٢٫٠",
+    "latn": "the Complex's computer font, version 2.0"
+   },
+   "version": "2.0",
+   "font": "UthmanicSousi-V20.ttf",
+   "total": 6217,
+   "bytes": 1943546,
+   "v": "53a4c50403d2",
+   "diff": {
+    "letters": {
+     "bytes": 28256,
+     "v": "07a0a1dc2cbf"
+    },
+    "exact": {
+     "bytes": 302842,
+     "v": "745799d22942"
+    }
+   }
   },
   {
    "key": "shubah",
@@ -111,7 +187,17 @@
    "font": "KFGQPC-Shubah-V30.ttf",
    "total": 6236,
    "bytes": 1892809,
-   "v": "aa59bc4fbd11"
+   "v": "aa59bc4fbd11",
+   "diff": {
+    "letters": {
+     "bytes": 4074,
+     "v": "ff63ee4d27bd"
+    },
+    "exact": {
+     "bytes": 10604,
+     "v": "b727e8f6c6de"
+    }
+   }
   }
  ]
 }
