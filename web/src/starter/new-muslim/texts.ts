@@ -5,8 +5,8 @@
 import type { Meaning } from '../../../../shared/api'
 import base from './texts/base.json'
 
-export type Ayah = { sura: number; aya: number; sura_name: string; ref: string; url: string; text: string; text_en: string; muyassar: string }
-export type HadithRow = { lang: string; text: string; grade: string; attribution: string; version: string; url: string }
+export type Ayah = { sura: number; aya: number; sura_name: string; ref: string; text: string; text_en: string; muyassar: string }
+export type HadithRow = { lang: string; text: string; grade: string; attribution: string; version: string }
 export type LangTexts = { lang: string; ayat: Record<string, Meaning & { lang: string }>; hadith: Record<string, HadithRow> }
 
 export const AYAT = base.ayat as Record<string, Ayah>

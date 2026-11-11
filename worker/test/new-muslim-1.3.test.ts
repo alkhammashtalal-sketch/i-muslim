@@ -112,7 +112,7 @@ describe('the texts: our data by id, letter for letter', () => {
     for (const [id, a] of Object.entries(BASE.ayat) as [string, Record<string, unknown>][]) {
       const r = rows.get(id)!
       expect(r, id).toBeTruthy()
-      for (const k of ['sura', 'aya', 'sura_name', 'ref', 'url', 'text', 'text_en', 'muyassar']) expect(a[k], `${id} ${k}`).toBe(r[k])
+      for (const k of ['sura', 'aya', 'sura_name', 'ref', 'text', 'text_en', 'muyassar']) expect(a[k], `${id} ${k}`).toBe(r[k])
     }
   })
   it.skipIf(!HAS_HADITH)('each hadith: HadeethEnc’s Arabic row (text, grade, attribution, version), sahih or hasan; each language’s row', () => {
@@ -128,7 +128,6 @@ describe('the texts: our data by id, letter for letter', () => {
       expect(h.grade).toBe(r.grade)
       expect(h.attribution).toBe(r.attribution)
       expect(h.version).toBe(r.version)
-      expect(h.url).toBe(`https://hadeethenc.com/ar/browse/hadith/${id}`)
       expect(SHOWN_GRADES.has(r.grade.trim()), `${id} ${r.grade}`).toBe(true)
     }
     for (const L of BUILT.filter((l) => l !== 'ar')) {

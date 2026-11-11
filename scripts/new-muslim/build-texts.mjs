@@ -1,8 +1,8 @@
 // «المسلم الجديد»'s texts (add-on 0072-add160 §ج2; web/src/starter/new-muslim/path.json): every ayah and hadith a step
 // names by id, copied from data/processed as it is, letter for letter (CLAUDE.md §3 rule 4), into
-//   web/src/starter/new-muslim/texts/base.json   the ayat (quran.jsonl: text, its reference and link, al-Muyassar and
+//   web/src/starter/new-muslim/texts/base.json   the ayat (quran.jsonl: text, its reference, al-Muyassar and
 //                                                 Sahih International) and the hadiths' Arabic rows (hadith.jsonl: text,
-//                                                 grade, attribution, version, link)
+//                                                 grade, attribution, version)
 //   web/src/starter/new-muslim/texts/<code>.json  for every built language but Arabic: each ayah's meaning in the
 //                                                 language as the Mushaf reader shows it (scripts/lessons/langs.mjs's
 //                                                 rule: QuranEnc's key of shared/langs.ts, or the Ayat archive for
@@ -21,8 +21,6 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const DIR = path.join(ROOT, 'web/src/starter/new-muslim')
 const OUT = path.join(DIR, 'texts')
 const PATH = JSON.parse(fs.readFileSync(path.join(DIR, 'path.json'), 'utf8'))
-
-export const hadithUrl = (id, lang) => `https://hadeethenc.com/${lang}/browse/hadith/${id}`
 
 /** The ids the steps name, in their order: ayat ('quran:S:A') and hadiths (HadeethEnc ids). */
 export function ids(path = PATH) {
@@ -46,7 +44,8 @@ function quranRows(want) {
   return rows
 }
 
-const hadithOf = (r) => ({ lang: r.lang, text: r.hadeeth, grade: r.grade, attribution: r.attribution, version: r.version, url: hadithUrl(r.id, r.lang) })
+// no link is kept: the page opens the app's own hadith page and Mushaf reader (each with its source's link there)
+const hadithOf = (r) => ({ lang: r.lang, text: r.hadeeth, grade: r.grade, attribution: r.attribution, version: r.version })
 
 async function main() {
   const { ayat, hadith } = ids()
@@ -61,7 +60,7 @@ async function main() {
   for (const id of ayat) {
     const r = q.get(id)
     if (!r) throw new Error(`no row for ${id}`)
-    base.ayat[id] = { sura: r.sura, aya: r.aya, sura_name: r.sura_name, ref: r.ref, url: r.url, text: r.text, text_en: r.text_en, muyassar: r.muyassar }
+    base.ayat[id] = { sura: r.sura, aya: r.aya, sura_name: r.sura_name, ref: r.ref, text: r.text, text_en: r.text_en, muyassar: r.muyassar }
   }
   for (const id of hadith) {
     const r = h.get(`ar|${id}`)
