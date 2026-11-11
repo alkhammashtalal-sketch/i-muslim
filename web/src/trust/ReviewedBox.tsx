@@ -7,6 +7,7 @@ import { namedTranslator, quranEncUrl } from '../quran/meaning-credit'
 import { getMukhtasar, type Mukhtasar } from '../quran/mukhtasar'
 import { getReviewed, type Reviewed } from '../quran/reviewed'
 import { tafsirPlace, translatorFootnotes, type Footnotes } from '../quran/tafsir-place'
+import { getTranslatorNotes } from '../quran/translator-notes'
 import { contentDir } from '../v2/lang/served'
 import './trust.css'
 import { numberLocale } from '../i18n/digits'
@@ -27,12 +28,12 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
   // Al-Mukhtasar in the content language (reply 0033 §أ1); the reviewed translation of al-Muyassar in the interface's.
   const { t, lang, content } = useI18n()
   const key = `${id}|${lang}|${content}`
-  const [found, setFound] = useState<{ key: string; r: Reviewed | null; mx: Mukhtasar | null } | null>(null)
+  const [found, setFound] = useState<{ key: string; r: Reviewed | null; mx: Mukhtasar | null; other: Footnotes | null } | null>(null)
   const [openKey, setOpenKey] = useState<string | null>(null)
 
   useEffect(() => {
     let alive = true
-    Promise.all([getMukhtasar(id, content), getReviewed(id, lang)]).then(([mx, r]) => alive && setFound({ key, r, mx }))
+    Promise.all([getMukhtasar(id, content), getReviewed(id, lang), getTranslatorNotes(id, content)]).then(([mx, r, other]) => alive && setFound({ key, r, mx, other }))
     return () => {
       alive = false
     }
@@ -42,7 +43,9 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
   const mx = found?.key === key ? found.mx : null
   // The footnotes count once the server has answered for al-Mukhtasar, so the button never flickers.
   const fn: Footnotes | null = found?.key === key && meaning?.lang === content ? translatorFootnotes(meaning) : null
-  const shown = tafsirPlace({ mukhtasar: !!mx, footnotes: !!fn, reviewed: !!r })
+  // another translation's footnotes (decision 11: Swahili, Al-Barwani's), never the same as the shown one's
+  const other = found?.key === key && found.other && found.other.source_key !== fn?.source_key ? found.other : null
+  const shown = tafsirPlace({ mukhtasar: !!mx, footnotes: !!fn, otherNotes: !!other, reviewed: !!r })
   if (!shown.length) return null
   if (openKey !== key)
     return (
@@ -69,19 +72,21 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
         )}
       </section>
     )
-  const notes = fn && shown.includes('footnotes') && (
-    <section className="explain-box translator-notes" aria-label={`${t.meaningFootnotes} · ${namedTranslator(fn) ?? fn.translator}`} data-testid="translator-footnotes">
+  const box = (f: Footnotes, testId: string) => (
+    <section key={testId} className="explain-box translator-notes" aria-label={`${t.meaningFootnotes} · ${namedTranslator(f) ?? f.translator}`} data-testid={testId}>
       <p className="section-label explain-title">
-        {t.meaningFootnotes} · <bdi>{namedTranslator(fn) ?? fn.translator}</bdi>
+        {t.meaningFootnotes} · <bdi>{namedTranslator(f) ?? f.translator}</bdi>
       </p>
-      <p className="explanation" lang={fn.lang} dir={contentDir(fn.lang)}>
-        {fn.text}
+      <p className="explanation" lang={f.lang} dir={contentDir(f.lang)}>
+        {f.text}
       </p>
-      <a className="text-link" href={quranEncUrl(fn.source_key, lang)} target="_blank" rel="noopener noreferrer">
-        {fmt(t.quranEncEdition, { v: fn.version ?? '' })}
+      <a className="text-link" href={quranEncUrl(f.source_key, lang)} target="_blank" rel="noopener noreferrer">
+        {fmt(t.quranEncEdition, { v: f.version ?? '' })}
       </a>
     </section>
   )
+  const parts = [fn && shown.includes('footnotes') && box(fn, 'translator-footnotes'), other && shown.includes('otherNotes') && box(other, 'other-translator-footnotes')].filter(Boolean)
+  const notes = parts.length ? <>{parts}</> : null
   if (!r) return notes || null
   // Gregorian named: Thai's own default is the Buddhist era (2569 for 2026)
   const date = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${r.reviewed_at}T12:00:00`))

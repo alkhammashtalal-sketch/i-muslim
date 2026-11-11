@@ -317,14 +317,18 @@ export async function audit(opts = {}) {
   T.add('ar', 'tafsir', 'mukhtasar', 'human', AYAT)
   T.add('en', 'tafsir', 'mukhtasar', 'human', AYAT)
   const QE = P('data/raw/quranenc')
-  const footnoted = (key) => {
-    const dir = path.join(QE, key)
+  /** The ayat ("sura:aya") of a QuranEnc translation's folder that carry a footnote, or null when it is absent. */
+  const footnotedIn = (dir) => {
     if (!has(dir)) return null
-    let n = 0
+    const out = new Set()
     for (const f of fs.readdirSync(dir).filter((x) => /^\d{1,3}\.json$/.test(x)))
-      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.footnotes)) n++
-    return n
+      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.footnotes)) out.add(`${a.sura}:${a.aya}`)
+    return out
   }
+  // Decision 11 (decisions-1.3): another QuranEnc translation's footnotes after the shown one's, in the languages
+  // web/src/config/translator-notes.json names (Swahili: Al-Barwani's), read from their staged folder; counted with
+  // the shown translation's on the same ayah once (worker/src/translator-notes.ts serves them from D1).
+  const NOTES = has(P('web/src/config/translator-notes.json')) ? readJson(P('web/src/config/translator-notes.json')).langs : {}
   for (const l of NON_AR.filter((x) => x !== 'en')) {
     const key = servedOf[l]?.mukhtasar && entry[l].mokhtasar ? entry[l].mokhtasar : null
     let n = key ? (has(MOK) ? mokCount(key) : AYAT) : 0
@@ -332,8 +336,11 @@ export async function audit(opts = {}) {
     T.add(l, 'tafsir', 'mukhtasar', 'human', n)
     // no al-Mukhtasar: the translator's footnotes where the shown QuranEnc translation has one on the ayah
     const fkey = !key && entry[l].meanings === 'quranenc' ? entry[l].quranenc : null
-    const f = fkey ? Math.min(AYAT - n, footnoted(fkey) ?? 0) : 0
-    if (fkey && footnoted(fkey) === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
+    const own = fkey ? footnotedIn(path.join(QE, fkey)) : null
+    const other = !key && NOTES[l] ? footnotedIn(P(NOTES[l].staged)) : null
+    if (NOTES[l] && !key && other === null) T.notes.push(`tafsir: ${NOTES[l].staged} absent; ${NOTES[l].key}'s footnotes not counted`)
+    const f = Math.min(AYAT - n, new Set([...(own ?? []), ...(other ?? [])]).size)
+    if (fkey && own === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
     T.add(l, 'tafsir', 'footnotes', 'human', f)
     T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - f)
   }
