@@ -93,6 +93,8 @@ export function Ward() {
   }
   const label = (p: [number, number]) => `${name(p[0])} ${num(p[1])}`
   const portionTitle = ward.days === 30 ? 'juzN' : 'wardPortion'
+  // Arabic counting: 3–10 take the plural «أيام» («ختمة في ٣ أيام»), 11 and above «يومًا»; the shortest plan is three days.
+  const khatmaTitle = fmt(r.khatmaIn, { n: num(ward.days) }).replace('يومًا', lang === 'ar' && ward.days >= 3 && ward.days <= 10 ? 'أيام' : 'يومًا')
   const segments = list.length <= 60
 
   return (
@@ -148,11 +150,11 @@ export function Ward() {
       <section className="rd-card" style={{ padding: '14px 16px' }}>
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
           <span className="rd-section-title" style={{ margin: 0 }}>
-            {fmt(r.khatmaIn, { n: num(ward.days) })}
+            {khatmaTitle}
           </span>
           <span className="rd-row-sub">{fmt(r.wardProgress, { n: num(done), total: num(list.length) })}</span>
         </div>
-        <div className="rd-progress" role="progressbar" aria-valuemin={0} aria-valuemax={list.length} aria-valuenow={done} aria-label={fmt(r.khatmaIn, { n: num(ward.days) })}>
+        <div className="rd-progress" role="progressbar" aria-valuemin={0} aria-valuemax={list.length} aria-valuenow={done} aria-label={khatmaTitle}>
           {segments ? list.map((_, i) => <span key={i} className={i < done ? 'is-done' : ''} />) : <span style={{ background: `linear-gradient(to left, var(--primary) ${(100 * done) / list.length}%, var(--track) 0)` }} />}
         </div>
       </section>
