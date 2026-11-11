@@ -2,7 +2,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import data from '../src/lessons/wudu-data.json' with { type: 'json' }
 import photos from '../src/lessons/photos.json' with { type: 'json' }
-import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows } from './lesson-helpers'
+import { canvasDrawn, HAVE_DATA, lessonHere, lessonTr, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows } from './lesson-helpers'
 
 // «علّمني الوضوء» in the app (add-on 0072; review page relay/w1/0072-wudu) at /today/lesson/wudu: at 390 and 320, in
 // Arabic and English, by day: the steps forward and back, the close-ups (the ear, the heel) drawn, the disputed box
@@ -137,10 +137,10 @@ test('no WebGL on the device: the steps with their texts, without the figure, an
   expect(pageErrors(w)).toEqual([])
 })
 
-test('a machine-translated interface (Urdu): its frame words, the English content, the Arabic text', async ({ page }) => {
+test('a machine-translated interface (Urdu): its frame words, the lesson’s own words in Urdu (add157 §7), the Arabic text', async ({ page }) => {
   const w = await openLesson(page, 'wudu', { lang: 'ur', step: step('feet') })
   await expect(page.locator('#lsn-wudu .content-note')).toContainText('مشینی ترجمہ')
-  await expect(page.locator('#lsn-wudu .card h1')).toHaveText(title(step('feet'), 'en'))
+  await expect(page.locator('#lsn-wudu .card h1')).toHaveText(lessonTr(title(step('feet'), 'en'), 'ur'))
   await expect(page.locator('#lsn-wudu .stepper .btn.primary')).toHaveText('اگلا')
   await expect(page.locator('#lsn-wudu .feet-line[data-lang="ar"]')).toBeVisible()
   await noSideScroll(page)

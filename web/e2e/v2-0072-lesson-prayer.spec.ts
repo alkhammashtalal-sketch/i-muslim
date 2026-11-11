@@ -4,7 +4,7 @@ import data from '../src/lessons/prayer-data.json' with { type: 'json' }
 import bundled from '../src/lessons/prayer/prayers-batch-1.json' with { type: 'json' }
 import { buildSteps } from '../src/lessons/prayer/prayers.js'
 import photos from '../src/lessons/photos.json' with { type: 'json' }
-import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows, TRANSLIT } from './lesson-helpers'
+import { canvasDrawn, HAVE_DATA, lessonHere, noSideScroll, openLesson as open, pageErrors, rowText, SHOTS, shotWhole, stepperFits, textsAreTheRows, TRANSLIT, lessonTr } from './lesson-helpers'
 
 // «علّمني الصلاة» in the app (add-on 0072; review page relay/w1/0071-prayer) at /today/lesson/prayer, each prayer
 // step by step (add-on 0072-add13; review page relay/w1/0072-prayers/batch-1): the choice of a prayer with today's
@@ -358,15 +358,18 @@ test('no WebGL on the device: the steps with their texts, without the figure, an
   expect(pageErrors(w)).toEqual([])
 })
 
-test('a machine-translated interface (French): its frame words, the English content, the Arabic text', async ({ page }) => {
+test('a machine-translated interface (French): its frame words, the lesson’s own words in French (add157 §7), the Arabic text', async ({ page }) => {
   const n = step('fajr', 'fatiha', 1)
   const w = await openLesson(page, { lang: 'fr', step: n })
   await expect(page.locator('#lsn-prayer .content-note')).toContainText('traduction automatique')
-  await expect(page.locator('#lsn-prayer .card h1')).toHaveText(title('fajr', n, 'en'))
+  await expect(page.locator('#lsn-prayer .card h1')).toHaveText(lessonTr(title('fajr', n, 'en'), 'fr'))
   await expect(page.locator('#lsn-prayer .stepper .btn.primary')).toHaveText('Suivant')
   await expect(page.locator('#lsn-prayer .card h2').first()).toHaveText('Ce que vous faites')
   await expect(page.locator('#lsn-prayer .pm-practice-btn')).toContainText('Entraînez-vous avec moi')
-  await expect(page.locator('#lsn-prayer .ayah [data-field="text_en"]').first()).toHaveText(rowText('quran:1:1', 'en', 'text_en', null, null, null)!)
+  // The ayah keeps a meaning line: the reader's QuranEnc translation where our server gives it (add-on 0072-add160 §أ6,
+  // checked row by row against the data in lessons-langs-0072-add160.spec.ts), else Sahih International as before; this
+  // spec's stubbed server answers the English routes only, so either is right here.
+  await expect(page.locator('#lsn-prayer .ayah').first().locator('[data-field="text_en"], .rl-text[data-field="meaning"]').first()).toBeVisible()
   await noSideScroll(page)
   await page.locator('#lsn-prayer .pm-other').click()
   await expect(page.locator('#lsn-prayer .card h1')).toHaveText('Quelle prière voulez-vous apprendre ?')

@@ -203,6 +203,16 @@ export async function textsAreTheRows(page: Page, id: string) {
 
 /** The 404 and 503 a stubbed «none» answer logs are the test's own, not the page's (and the prayers' definitions
  *  route, which our server does not answer yet: the bundled set is the lesson). */
+/** A lesson line in the reader's language as the page shows it (add-on 0072-add157 §7): web/src/lessons/tr/<lang>.json by the
+ *  key of its English in tr/source.json, else the English (as makeLessonTr's `t`). */
+export function lessonTr(en: string, lang: string): string {
+  const src = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../src/lessons/tr/source.json'), 'utf8')) as { rows: { k: string; en: string }[] }
+  const k = src.rows.find((r) => r.en === en)?.k
+  const f = path.resolve(import.meta.dirname, `../src/lessons/tr/${lang}.json`)
+  const v = k && fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, 'utf8')) as Record<string, string>)[k] : undefined
+  return typeof v === 'string' && v.trim() ? v : en
+}
+
 export const pageErrors = (w: Watch) => w.errors.filter((e) => !/status of (404|503)/.test(e))
 
 /** A close-up's canvas has drawn something (not a blank or single-colour frame). */
