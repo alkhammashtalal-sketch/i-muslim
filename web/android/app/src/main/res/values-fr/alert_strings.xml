@@ -3,4 +3,8 @@
      ctlCount; the app's own label replaces it once written. -->
 <resources>
     <string name="tile_tasbih_name">Tasbih +1</string>
+    <!-- The full adhan's service before the app has passed its own words (adhan/AdhanAlarmPlugin.java, AdhanService.java):
+         the app's ADHAN_TEXT stop and section, the name it gives the channel (web/src/native/adhan-strings.ts). -->
+    <string name="adhan_stop">Arrêter</string>
+    <string name="adhan_channel">Un son pour chaque prière</string>
 </resources>

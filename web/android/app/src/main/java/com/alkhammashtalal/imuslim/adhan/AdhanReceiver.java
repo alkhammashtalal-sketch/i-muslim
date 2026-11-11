@@ -7,9 +7,11 @@ import androidx.core.content.ContextCompat;
 
 /**
  * The full adhan's exact alarm (AdhanAlarmPlugin.schedule) arriving: the adhan service starts in the foreground, which
- * an exact alarm allows from the background. After a restart of the phone, an update of the app, or the «Alarms &
- * reminders» grant changing, the alarms set before are set again from what the plugin kept (only the alarms: no service
- * is ever started from BOOT_COMPLETED, which Android 15 forbids for mediaPlayback).
+ * an exact alarm allows from the background. After a restart of the phone, an update of the app, the «Alarms &
+ * reminders» grant changing, or the clock or the time zone changing (add-on 0072-add163 §٥, idea #2), the alarms set
+ * before are set again from what the plugin kept, each at its own instant, and one whose time has passed is dropped
+ * (AdhanAlarmPlugin.arm), never rung late (only the alarms: no service is ever started from BOOT_COMPLETED, which
+ * Android 15 forbids for mediaPlayback).
  */
 public class AdhanReceiver extends BroadcastReceiver {
 
@@ -29,7 +31,8 @@ public class AdhanReceiver extends BroadcastReceiver {
             AdhanAlarmPlugin.dropDone(ctx, intent.getIntExtra("id", 0));
             return;
         }
-        // Intent.ACTION_BOOT_COMPLETED, ACTION_MY_PACKAGE_REPLACED, AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED
+        // Intent.ACTION_BOOT_COMPLETED, ACTION_MY_PACKAGE_REPLACED, ACTION_TIME_CHANGED (TIME_SET), ACTION_TIMEZONE_CHANGED,
+        // AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED
         AdhanAlarmPlugin.rearm(ctx);
     }
 }

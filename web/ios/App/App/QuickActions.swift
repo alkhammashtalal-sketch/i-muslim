@@ -21,10 +21,22 @@ enum QuickActions {
     }
     private static let prefix = "com.alkhammashtalal.imuslim.quick."
 
-    /// The app's language: widgets.json's, else the phone's first of the app's ten.
+    /// The app's language as its .lproj folder: widgets.json's, else the phone's first that the app has.
     static func lang() -> String {
-        if let l = SiriAnswers.load()?.lang, Bundle.main.path(forResource: l, ofType: "lproj") != nil { return l }
+        if let l = SiriAnswers.load()?.lang, Bundle.main.path(forResource: lproj(l), ofType: "lproj") != nil { return lproj(l) }
         return Bundle.main.preferredLocalizations.first ?? "ar"
+    }
+
+    /// The folder of an app code where Apple's tag differs (shared/langs.ts `tag`, scripts/i18n/lib.mjs iosDirOf):
+    /// zh → zh-Hans, uz → uz-Cyrl, ku → ckb, tl → fil (add-on 0072-add160 §ج3; before it these four fell to the phone's).
+    static func lproj(_ code: String) -> String {
+        switch code {
+        case "zh": return "zh-Hans"
+        case "uz": return "uz-Cyrl"
+        case "ku": return "ckb"
+        case "tl": return "fil"
+        default: return code
+        }
     }
 
     static func title(_ id: String, lang: String) -> String {

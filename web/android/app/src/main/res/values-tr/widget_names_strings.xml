@@ -10,4 +10,7 @@
     <string name="widget_salaf_name">Selef Sözleri</string>
     <string name="widget_salaf_medium_desc">Her gün Selef\'ten bir söz, Arapça</string>
     <string name="widget_salaf_large_desc">Her gün Selef\'ten bir söz, Arapça</string>
+    <!-- «اضغط لقراءتها» on an ayah too long for the widget, before the app has written its labels (WidgetPainter): the
+         app's readAyah (web/src/native/widget-strings.ts). -->
+    <string name="widget_read_ayah">Okumak için dokunun</string>
 </resources>

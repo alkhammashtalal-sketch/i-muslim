@@ -10,4 +10,7 @@
     <string name="widget_salaf_name">सलफ़ के कथन</string>
     <string name="widget_salaf_medium_desc">हर दिन सलफ़ का एक कथन, अरबी में</string>
     <string name="widget_salaf_large_desc">हर दिन सलफ़ का एक कथन, अरबी में</string>
+    <!-- «اضغط لقراءتها» on an ayah too long for the widget, before the app has written its labels (WidgetPainter): the
+         app's readAyah (web/src/native/widget-strings.ts). -->
+    <string name="widget_read_ayah">पढ़ने के लिए टैप करें</string>
 </resources>

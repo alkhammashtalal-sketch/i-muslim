@@ -624,6 +624,46 @@ export async function audit(opts = {}) {
       }
     }
   }
+  // The words the iPhone's widgets carry in Swift itself (add-on 0072-add160 §ج3; scripts/i18n/native-swift.ts): the
+  // gallery, the controls and the «open the app» line before the app writes its data (Views.swift MWFallback, which
+  // falls to Arabic for a language it lacks), and the prayer countdown's Live Activity, control and Siri replies
+  // (Shared/PrayerCountdown.swift CountdownText, the same). Counted per string of the Arabic entry.
+  if (has(IOS)) {
+    const swiftTable = (file, re) => {
+      const f = path.join(IOS, '..', file)
+      if (!has(f)) return null
+      const out = {}
+      for (const m of fs.readFileSync(f, 'utf8').matchAll(re)) out[m[1]] = [...m[2].matchAll(/"((?:[^"\\]|\\.)*)"(\s*:)?/g)].filter((x) => !x[2]).map((x) => x[1]) // the values, not the keys
+      return out
+    }
+    const tables = [
+      { file: 'MuslimWidgets/Views.swift', field: 'fallback', re: /^ {8}"([a-z]{2})": Strings\(openApp: ([\s\S]*?\]\)),$/gm },
+      { file: 'MuslimWidgets/Views.swift', field: 'controls', re: /^ {8}"([a-z]{2})": (\["ctlCount"[\s\S]*?\]\]),$/gm },
+      { file: 'Shared/PrayerCountdown.swift', field: 'countdown', re: /^ {8}"([a-z]{2})": Words\(([\s\S]*?)\),$/gm },
+    ]
+    for (const t of tables) {
+      const rows = swiftTable(t.file, t.re)
+      if (!rows?.ar) {
+        T.notes.push(`widgets: ${t.file} ${t.field} not found`)
+        continue
+      }
+      const n = rows.ar.length
+      for (const l of LANGS) {
+        const own = rows[l]?.filter((v) => v.trim()).length ?? 0
+        if (l === 'ar') T.add(l, 'widgets', t.field, 'human', n)
+        else {
+          if (own) T.add(l, 'widgets', t.field, l === 'en' ? 'human' : 'machine', Math.min(own, n))
+          if (n > own) T.add(l, 'widgets', t.field, 'arabicOnly', n - own)
+          if (own && nonLatin(l))
+            for (const v of rows[l]) {
+              const left = latinLeft(v.replace(/\{[a-z]\}/g, ''))
+              if (left) T.leak(l, 'widgets', t.field, 1, `${t.file}#${t.field}: ${left.join(' ')}`)
+            }
+        }
+      }
+    }
+  }
+
   // The widgets' content (web/src/native/widget-data.ts, widget-names.ts): the day's ayah (its text, no meaning), the
   // day's hadith («Arabic as served»), the name's readings, the salaf saying, and the tasbih's words, Arabic in every
   // language; the name widget's evidence ayah and hadith carry their meaning (counted under names).

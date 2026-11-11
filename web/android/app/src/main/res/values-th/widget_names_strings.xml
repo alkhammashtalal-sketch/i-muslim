@@ -9,4 +9,5 @@
     <string name="widget_salaf_name">คำพูดของสะลัฟ</string>
     <string name="widget_salaf_medium_desc">คำพูดของสะลัฟวันละหนึ่งบท เป็นภาษาอาหรับ</string>
     <string name="widget_salaf_large_desc">คำพูดของสะลัฟวันละหนึ่งบท เป็นภาษาอาหรับ</string>
+    <string name="widget_read_ayah">แตะเพื่ออ่าน</string>
 </resources>

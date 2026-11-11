@@ -70,7 +70,8 @@ enum SiriAnswers {
         return f?.nameDays?.first(where: { $0.start <= t && t < $0.end })?.url ?? "imuslim://today/names"
     }
 
-    static func rtl(_ lang: String) -> Bool { lang == "ar" || lang == "ur" }
+    /// The languages written from the right (shared/langs.ts `dir`; add-on 0072-add160 §ج3).
+    static func rtl(_ lang: String) -> Bool { ["ar", "ur", "fa", "ps", "ku"].contains(lang) }
     static func separator(_ lang: String) -> String { rtl(lang) ? "، " : ", " }
 
     /// The numbering system of a time the app wrote («٣:٢٥ م» → arab), so the countdown's digits are the same.

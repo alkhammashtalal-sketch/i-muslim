@@ -12,8 +12,10 @@ import org.json.JSONException;
 import org.json.JSONObject;
 
 /**
- * The widgets' own events (reply 0067): «+١» in the tasbih widget, the alarm at the next prayer time or day start, and
- * the clock or the time zone changing. Nothing leaves the phone.
+ * The widgets' own events (reply 0067): «+١» in the tasbih widget, the alarm at the next prayer time or day start, the
+ * clock or the time zone changing, and (add-on 0072-add163 §٥, idea #2) the phone's restart and the app's update, after
+ * which the alarm of the next change is gone or set by the older app: every widget is drawn again and the alarm set
+ * again (Widgets.updateAll). Nothing leaves the phone.
  */
 public class WidgetActions extends BroadcastReceiver {
 

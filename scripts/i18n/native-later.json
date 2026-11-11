@@ -1,5 +1,5 @@
 {
- "_about": "The app’s native strings in the later languages (add-on 0072-add158 §1.8), by inventory id (scripts/i18n/complete.ts): `t` the text, `from` the pack entry it repeats word for word (web/src/i18n/packs/<code>.json) or `machine`, a new machine translation by Claude Opus 5.5 from the English and Arabic beside it, with the language’s glossary (relay/w1/0072-review-queue/langs/<code>/glossary.json and scripts/i18n/terms.json), for the independent review of add-on 0072-add158 §1.7. No ayah or hadith text. Written to the platforms by scripts/i18n/native-later.mjs.",
+ "_about": "The app’s native strings in the later languages (add-on 0072-add158 §1.8), by inventory id (scripts/i18n/complete.ts): `t` the text, `from` the pack entry it repeats word for word (web/src/i18n/packs/<code>.json) or `machine`, a new machine translation by Claude Opus 5.5 from the English and Arabic beside it, with the language’s glossary (relay/w1/0072-review-queue/langs/<code>/glossary.json and scripts/i18n/terms.json), for the independent review of add-on 0072-add158 §1.7. No ayah or hadith text. Written to the platforms by scripts/i18n/native-later.mjs. The `swift:CountdownText#…` ids are the prayer countdown’s words in Swift (web/ios/App/Shared/PrayerCountdown.swift), written by scripts/i18n/native-swift.ts (add-on 0072-add160 §ج3); `note` says where a pack entry is taken without its closing full stop.",
  "fa": {
   "android:alert_strings.xml#tile_tasbih_name": {
    "t": "تسبیح +۱",
@@ -428,6 +428,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "برنامه را باز کنید تا نام امروز نمایان شود",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "وقت {p} رسید",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "شمارش معکوس نماز",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "شمارش معکوس تا نماز بعدی روی صفحهٔ قفل",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "شمارش معکوس تا {p} اکنون روی صفحهٔ قفل است، {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "نماز بعدی بیش از دوازده ساعت دیگر است، پس شمارش معکوس می‌تواند بعداً آغاز شود",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "فعالیت‌های زنده برای این برنامه در تنظیمات خاموش است",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "برای به‌روزرسانی اوقات، برنامه را باز کنید",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "اکنون نتوانستیم شمارش معکوس را آغاز کنیم",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "توقف",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "برای هر نماز صدای خودش",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "برای خواندن بزنید",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ru": {
@@ -858,6 +904,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Откройте приложение, чтобы увидеть Имя дня",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Наступило время молитвы: {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Отсчёт до молитвы",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Обратный отсчёт до следующей молитвы на экране блокировки",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Отсчёт до молитвы {p} теперь на экране блокировки, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "До следующей молитвы больше двенадцати часов, поэтому отсчёт можно начать позже",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Live Activities для этого приложения выключены в настройках",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Откройте приложение, чтобы обновить время",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Сейчас не удалось запустить обратный отсчёт",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Стоп",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Свой звук для каждой молитвы",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Нажмите, чтобы прочитать",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "zh": {
@@ -1288,6 +1380,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "打开应用以显示今日尊名",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "{p}的时间到了",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "礼拜倒计时",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "在锁定屏幕上显示到下一番礼拜的倒计时",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "到{p}的倒计时现已显示在锁定屏幕上，{t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "距下一番礼拜还有十二小时以上，倒计时可稍后开始",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "此应用的实时活动已在设置中关闭",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "打开应用以更新时间",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "目前无法开始倒计时",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "停止",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "每次礼拜各有其声",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "点按阅读",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "sw": {
@@ -1718,6 +1856,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Fungua programu ili Jina la leo lionekane",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Wakati wa {p} umefika",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Muda unaohesabiwa hadi swala",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Muda unaohesabiwa hadi swala inayofuata kwenye Skrini iliyofungwa",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Muda unaohesabiwa hadi {p} sasa uko kwenye Skrini iliyofungwa, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Swala inayofuata ni zaidi ya saa kumi na mbili kutoka sasa, kwa hiyo kuhesabu kunaweza kuanza baadaye",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Shughuli za Moja kwa Moja zimezimwa kwa programu hii katika Mipangilio",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Fungua programu kusasisha nyakati",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Muda unaohesabiwa haukuweza kuanza sasa",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Simamisha",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Sauti ya kila Swala",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Gusa kuisoma",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ha": {
@@ -2148,6 +2332,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Buɗe manhajar don sunan yau ya bayyana",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Lokacin {p} ya yi",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Ƙirgar lokacin sallah",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Ƙirgar lokaci zuwa sallah ta gaba a Allon Kulle",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Ƙirgar lokaci zuwa {p} tana kan Allon Kulle yanzu, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Sallah ta gaba ta wuce awa goma sha biyu, don haka ƙirgar za ta iya farawa daga baya",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Live Activities a kashe suke ga wannan manhaja a Saituna",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Buɗe manhajar don sabunta lokuta",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Ƙirgar lokaci ba ta iya farawa yanzu ba",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Tsaya",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Sauti ga kowace sallah",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Taɓa don karanta ta",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "de": {
@@ -2578,6 +2808,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Öffnen Sie die App, um den heutigen Namen zu zeigen",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Es ist Zeit für {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Gebets-Countdown",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Der Countdown zum nächsten Gebet auf dem Sperrbildschirm",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Der Countdown bis {p} ist jetzt auf dem Sperrbildschirm, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Das nächste Gebet ist mehr als zwölf Stunden entfernt, der Countdown kann später beginnen",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Live-Aktivitäten sind für diese App in den Einstellungen ausgeschaltet",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Öffnen Sie die App, um die Zeiten zu aktualisieren",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Der Countdown konnte jetzt nicht starten",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Stopp",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Ein Ton für jedes Gebet",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Zum Lesen tippen",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ps": {
@@ -3008,6 +3284,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "اپلیکېشن پرانیزئ چې د نن ورځې نوم ښکاره شي",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "د {p} وخت راورسېد",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "د لمانځه شمېرنه",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "د قفل په پرده د راتلونکي لمانځه تر وخته شمېرنه",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "تر {p} پورې شمېرنه اوس د قفل په پرده ده، {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "راتلونکی لمونځ له دولسو ساعتونو ډېر لرې دی، نو شمېرنه وروسته پیلېدای شي",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "د دې اپلیکېشن لپاره Live Activities په ترتیباتو کې بند دي",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "د وختونو د تازه کولو لپاره اپلیکېشن پرانیزئ",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "شمېرنه اوس پیل نه شوه",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "ودرول",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "د هر لمانځه لپاره خپل غږ",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "د لوستلو لپاره کېکاږئ",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "uz": {
@@ -3438,6 +3760,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Бугунги исмни кўриш учун иловани очинг",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "{p} вақти кирди",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Намоз тескари ҳисоби",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Қулф экранида навбатдаги намозгача тескари ҳисоб",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "{p} намозигача тескари ҳисоб энди қулф экранида, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Навбатдаги намозгача ўн икки соатдан кўп вақт бор, шунинг учун ҳисоб кейинроқ бошланиши мумкин",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Бу илова учун жонли фаолиятлар созламаларда ўчирилган",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Вақтларни янгилаш учун иловани очинг",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Ҳозир тескари ҳисобни бошлаб бўлмади",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Тўхтатиш",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Ҳар бир намоз учун ўз овози",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Ўқиш учун босинг",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "bs": {
@@ -3868,6 +4236,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Otvorite aplikaciju da bi se prikazalo današnje ime",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Nastupilo je vrijeme za {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Odbrojavanje do namaza",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Odbrojavanje do sljedećeg namaza na zaključanom ekranu",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Odbrojavanje do {p} je sada na zaključanom ekranu, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Do sljedećeg namaza ima više od dvanaest sati, pa odbrojavanje može početi kasnije",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Aktivnosti uživo su za ovu aplikaciju isključene u postavkama",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Otvorite aplikaciju da ažurirate vremena",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Odbrojavanje se sada nije moglo pokrenuti",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Zaustavi",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Za svaki namaz svoj zvuk",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Dodirnite da pročitate",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "so": {
@@ -4298,6 +4712,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Fur barnaamijka si magaca maanta u muuqdo",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Waqtigii {p} waa la gaadhay",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Tirinta salaadda",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Tirinta ilaa salaadda xigta ee Shaashadda Quful",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Tirinta ilaa {p} hadda waxay ku jirtaa Shaashadda Quful, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Salaadda xigta waxaa ka hadhay in ka badan laba iyo toban saacadood, sidaa darteed tirintu way bilaabmi kartaa goor dambe",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Live Activities waa ka dansan yihiin barnaamijkan Dejinta",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Fur barnaamijka si aad u cusboonaysiiso waqtiyada",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Tirinta hadda ma bilaaban karto",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Jooji",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Cod u gaar ah salaad kasta",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Taabo si aad u akhrido",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "am": {
@@ -4728,6 +5188,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "የዛሬው ስም እንዲታይ መተግበሪያውን ይክፈቱ",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "የ{p} ሰዓት ደርሷል",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "የሶላት ቆጠራ",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "በቁልፍ ማያ ገጹ ላይ እስከሚቀጥለው ሶላት ያለው ቆጠራ",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "እስከ {p} ያለው ቆጠራ አሁን በቁልፍ ማያ ገጹ ላይ ነው፣ {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "የሚቀጥለው ሶላት ከአሥራ ሁለት ሰዓት በላይ ይቀረዋል፣ ስለዚህ ቆጠራው በኋላ ሊጀምር ይችላል",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "በቅንብሮች ውስጥ ለዚህ መተግበሪያ የቀጥታ እንቅስቃሴዎች ጠፍተዋል",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "ሰዓታቱን ለማዘመን መተግበሪያውን ይክፈቱ",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "ቆጠራው አሁን ሊጀምር አልቻለም",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "አቁም",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "ለእያንዳንዱ ሶላት የራሱ ድምፅ",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "ለማንበብ ይንኩ",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "yo": {
@@ -5158,6 +5664,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Ẹ ṣi ohun elo naa ki Orukọ ti oni le han",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Asiko {p} ti to",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Kika iṣẹju si irun",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Kika iṣẹju to ku si irun to kan lori Iboju Titiipa",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Kika iṣẹju si {p} wa lori Iboju Titiipa bayii, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Irun to kan ku ju wakati mejila lọ, nitorina kika le bẹrẹ nigbamii",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Live Activities ti wa ni pipa fun ohun elo yii ninu Eto",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Ẹ ṣi ohun elo naa lati ṣe imudojuiwọn awọn akoko",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "A ko le bẹrẹ kika naa nisinsinyi",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Duro",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Ohun fun irun kọọkan",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Tẹ lati ka a",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "tl": {
@@ -5588,6 +6140,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Buksan ang app para ipakita ang Pangalan ngayong araw",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Oras na ng {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Countdown sa ṣalāh",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Ang countdown hanggang sa susunod na ṣalāh sa Lock Screen",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Nasa Lock Screen na ang countdown hanggang {p}, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Mahigit labindalawang oras pa bago ang susunod na ṣalāh, kaya maaaring magsimula ang countdown mamaya",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Naka-off ang Live Activities para sa app na ito sa Settings",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Buksan ang app para i-update ang mga oras",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Hindi masimulan ang countdown ngayon",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Ihinto",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Sariling tunog sa bawat ṣalāh",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "I-tap para basahin ito",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ta": {
@@ -6018,6 +6616,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "இன்றைய திருநாமத்தைக் காட்டச் செயலியைத் திறக்கவும்",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "{p} நேரம் வந்துவிட்டது",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "தொழுகை கவுண்ட்டவுன்",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "பூட்டுத் திரையில் அடுத்த தொழுகை வரையிலான கவுண்ட்டவுன்",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "{p} வரையிலான கவுண்ட்டவுன் இப்போது பூட்டுத் திரையில் உள்ளது, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "அடுத்த தொழுகைக்கு இன்னும் பன்னிரண்டு மணி நேரத்திற்கு மேல் உள்ளது, எனவே கவுண்ட்டவுன் பின்னர் தொடங்கலாம்",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "அமைப்புகளில் இந்தச் செயலிக்கு நேரலைச் செயல்பாடுகள் முடக்கப்பட்டுள்ளன",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "நேரங்களைப் புதுப்பிக்கச் செயலியைத் திறங்கள்",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "இப்போது கவுண்ட்டவுனைத் தொடங்க முடியவில்லை",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "நிறுத்து",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "ஒவ்வொரு தொழுகைக்கும் தனி ஒலி",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "படிக்கத் தட்டுங்கள்",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ml": {
@@ -6448,6 +7092,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "ഇന്നത്തെ നാമം കാണാൻ ആപ്പ് തുറക്കുക",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "{p} സമയമായി",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "നമസ്കാര കൗണ്ട്ഡൗൺ",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "ലോക്ക് സ്ക്രീനിൽ അടുത്ത നമസ്കാരം വരെയുള്ള കൗണ്ട്ഡൗൺ",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "{p} വരെയുള്ള കൗണ്ട്ഡൗൺ ഇപ്പോൾ ലോക്ക് സ്ക്രീനിലുണ്ട്, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "അടുത്ത നമസ്കാരത്തിന് ഇനിയും പന്ത്രണ്ട് മണിക്കൂറിലധികമുണ്ട്, അതിനാൽ കൗണ്ട്ഡൗൺ പിന്നീട് തുടങ്ങാം",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "ക്രമീകരണങ്ങളിൽ ഈ ആപ്പിന് തത്സമയ പ്രവർത്തനങ്ങൾ ഓഫാണ്",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "സമയങ്ങൾ പുതുക്കാൻ ആപ്പ് തുറക്കുക",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "ഇപ്പോൾ കൗണ്ട്ഡൗൺ ആരംഭിക്കാനായില്ല",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "നിർത്തുക",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "ഓരോ നമസ്കാരത്തിനും സ്വന്തം ശബ്ദം",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "വായിക്കാൻ ടാപ്പ് ചെയ്യുക",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ku": {
@@ -6878,6 +7568,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "ئەپەکە بکەنەوە بۆ ئەوەی ناوی ئەمڕۆ دەربکەوێت",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "کاتی {p} هات",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "ژمارەی پێچەوانەی نوێژ",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "ژمارەی پێچەوانە تا نوێژی داهاتوو لەسەر شاشەی قوفڵ",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "ژمارەی پێچەوانە تا {p} ئێستا لەسەر شاشەی قوفڵە، {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "نوێژی داهاتوو زیاتر لە دوازدە کاتژمێری ماوە، بۆیە ژمارەکە دەتوانێت دواتر دەست پێ بکات",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "چالاکییە زیندووەکان بۆ ئەم ئەپە لە ڕێکخستنەکاندا کوژاونەتەوە",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "بۆ نوێکردنەوەی کاتەکان ئەپەکە بکەنەوە",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "ئێستا ژمارەی پێچەوانە دەست پێ نەکرا",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "ڕاگرتن",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "بۆ هەر نوێژێک دەنگی خۆی",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "بۆ خوێندنەوەی لێی بدەن",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "th": {
@@ -7308,6 +8044,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "เปิดแอปเพื่อแสดงพระนามของวันนี้",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "ถึงเวลา{p}แล้ว",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "นับถอยหลังละหมาด",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "การนับถอยหลังสู่ละหมาดเวลาถัดไปบนหน้าจอล็อก",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "การนับถอยหลังสู่{p}อยู่บนหน้าจอล็อกแล้ว {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "ละหมาดเวลาถัดไปยังอีกมากกว่าสิบสองชั่วโมง จึงเริ่มนับถอยหลังภายหลังได้",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "กิจกรรมสดของแอปนี้ปิดอยู่ในการตั้งค่า",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "เปิดแอปเพื่ออัปเดตเวลาละหมาด",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "เริ่มการนับถอยหลังไม่ได้ในตอนนี้",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "หยุด",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "เสียงของแต่ละเวลาละหมาด",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "แตะเพื่ออ่าน",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "vi": {
@@ -7738,6 +8520,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Mở ứng dụng để hiển thị Tên gọi hôm nay",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Đã đến giờ {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Đếm ngược Salah",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Đếm ngược đến lễ nguyện Salah tiếp theo trên Màn hình khóa",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Đếm ngược đến {p} hiện đang ở trên Màn hình khóa, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Lễ nguyện Salah tiếp theo còn hơn mười hai giờ nữa, nên việc đếm ngược có thể bắt đầu sau",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Hoạt động trực tiếp đang tắt cho ứng dụng này trong Cài đặt",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Mở ứng dụng để cập nhật giờ lễ nguyện",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Hiện không thể bắt đầu đếm ngược",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Dừng",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Mỗi lễ nguyện Salah một âm thanh",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Nhấn để đọc",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "ja": {
@@ -8168,6 +8996,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "アプリを開いて今日の御名を表示してください",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "{p}の時間になりました",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "礼拝カウントダウン",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "ロック画面に次の礼拝までのカウントダウンを表示",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "{p}までのカウントダウンをロック画面に表示しています、{t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "次の礼拝まで十二時間以上あるため、カウントダウンは後で開始できます",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "このアプリのライブアクティビティは設定でオフになっています",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "時刻を更新するにはアプリを開いてください",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "いまはカウントダウンを開始できませんでした",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "停止",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "礼拝ごとの音",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "タップして読む",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "pt": {
@@ -8598,6 +9472,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Abra o app para mostrar o Nome de hoje",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "Chegou a hora de {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Contagem regressiva da oração",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "A contagem regressiva até a próxima oração na Tela Bloqueada",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "A contagem regressiva até {p} está na Tela Bloqueada, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "A próxima oração é daqui a mais de doze horas, então a contagem pode começar mais tarde",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "As Atividades ao Vivo estão desativadas para este app nos Ajustes",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Abra o app para atualizar os horários",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Não foi possível iniciar a contagem regressiva agora",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Parar",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Um som para cada oração",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Toque para lê-lo",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "it": {
@@ -9028,6 +9948,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Apri l’app per mostrare il Nome di oggi",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "È l’ora di {p}",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Conto alla rovescia della preghiera",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Il conto alla rovescia alla prossima preghiera nella schermata di blocco",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "Il conto alla rovescia a {p} è nella schermata di blocco, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "La prossima preghiera è tra più di dodici ore, quindi il conto alla rovescia può iniziare più tardi",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Le Attività in tempo reale sono disattivate per questa app nelle Impostazioni",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Apri l’app per aggiornare gli orari",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Non è stato possibile avviare il conto alla rovescia ora",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Ferma",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Un suono per ogni preghiera",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Tocca per leggerlo",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  },
  "az": {
@@ -9458,6 +10424,52 @@
   "ios:Localizable.strings#shortcut.name.none": {
    "t": "Bu günün adını göstərmək üçün tətbiqi açın",
    "from": "machine"
+  },
+  "swift:CountdownText#now": {
+   "t": "{p} vaxtı girdi",
+   "from": "machine"
+  },
+  "swift:CountdownText#control": {
+   "t": "Namaz geri sayımı",
+   "from": "machine"
+  },
+  "swift:CountdownText#controlDesc": {
+   "t": "Kilid ekranında növbəti namaza qədər geri sayım",
+   "from": "machine"
+  },
+  "swift:CountdownText#on": {
+   "t": "{p} namazına qədər geri sayım indi Kilid ekranındadır, {t}",
+   "from": "machine"
+  },
+  "swift:CountdownText#tooFar": {
+   "t": "Növbəti namaza on iki saatdan çox qalıb, ona görə geri sayım sonra başlaya bilər",
+   "from": "machine"
+  },
+  "swift:CountdownText#off": {
+   "t": "Bu tətbiq üçün Canlı Fəaliyyətlər Ayarlarda söndürülüb",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownOff",
+   "note": "the closing full stop left out"
+  },
+  "swift:CountdownText#noData": {
+   "t": "Vaxtları yeniləmək üçün tətbiqi açın",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#openApp"
+  },
+  "swift:CountdownText#failed": {
+   "t": "Geri sayımı indi başlatmaq mümkün olmadı",
+   "from": "web/src/native/alarm-strings.ts#ALARM_TEXT#countdownError",
+   "note": "the closing full stop left out"
+  },
+  "android:alert_strings.xml#adhan_stop": {
+   "t": "Dayandır",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#stop"
+  },
+  "android:alert_strings.xml#adhan_channel": {
+   "t": "Hər namaz üçün öz səsi",
+   "from": "web/src/native/adhan-strings.ts#ADHAN_TEXT#section"
+  },
+  "android:widget_names_strings.xml#widget_read_ayah": {
+   "t": "Oxumaq üçün toxunun",
+   "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#readAyah"
   }
  }
 }

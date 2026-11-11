@@ -9,4 +9,5 @@
     <string name="widget_salaf_name">Mga sinabi ng mga Salaf</string>
     <string name="widget_salaf_medium_desc">Isang sinabi ng mga Salaf bawat araw, sa Arabe</string>
     <string name="widget_salaf_large_desc">Isang sinabi ng mga Salaf bawat araw, sa Arabe</string>
+    <string name="widget_read_ayah">I-tap para basahin ito</string>
 </resources>
