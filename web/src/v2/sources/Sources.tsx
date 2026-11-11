@@ -1,17 +1,19 @@
 // «المصادر والشكر» at /sources (reply 0033 §أ3; boards Sources and SourcesN): every source the app uses, from the one
 // registry data/sources.json, grouped as on the board; a row opens its sheet; «نتابع إصداراتهم» with the date of the
 // last monthly check (from the Worker, never written by hand); «وجدت خطأ؟» opens «أبلغ عن خطأ» without a place; the
-// du'a at the foot as on the board. Opened from the settings and from every «عن المصدر» sheet.
+// du'a at the foot as on the board. Opened from the settings and from every «عن المصدر» sheet. Its first card opens
+// «عن الترجمات» (add-on 0072-add160 §ج5).
 import { useQfExtras } from '../../quran/qf-extras'
 import { useEffect, useState } from 'react'
 import type { Lang, SourcesStatus } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { fmt } from '../../quran/format'
 import { IconChevronEnd } from '../answer/icons'
-import { Screen } from '../daily/Screen'
+import { openToday, Screen } from '../daily/Screen'
 import { getSourcesStatus } from './api'
 import { GroupIconOf, IconFlag, IconHeart, IconSync } from './icons'
 import { dateText, GROUPS, isProper, SOURCES, takeText, text, type Source } from './registry'
+import { TRANSLATIONS_PATH } from './place'
 import { ReportErrorSheet } from './ReportError'
 import { SourceInfoSheet } from './SourceInfoSheet'
 import { SOURCES_UI, type SourcesStrings } from './strings'
@@ -104,6 +106,29 @@ export function Sources() {
   return (
     <Screen title={s.title}>
       <p className="sr-intro">{s.intro}</p>
+      {/* «عن الترجمات» (add-on 0072-add160 §ج5): which texts people translated and who, which a machine did, and
+          what is still in Arabic, in the reader's language. */}
+      <div className="sr-card sr-list">
+        <a
+          className="sr-row"
+          href={TRANSLATIONS_PATH}
+          data-testid="about-translations-entry"
+          onClick={(e) => {
+            e.preventDefault()
+            openToday(TRANSLATIONS_PATH)
+          }}
+        >
+          <span className="sr-row-in">
+            <span className="sr-row-text">
+              <span className="sr-row-name">{s.aboutTr}</span>
+              <span className="sr-row-sub">{s.aboutTrSub}</span>
+            </span>
+            <span className="sr-row-chev">
+              <IconChevronEnd />
+            </span>
+          </span>
+        </a>
+      </div>
       {GROUPS.map((g) => (
         <section key={g.id} className="sr-group" aria-labelledby={`sr-g-${g.id}`}>
           <div className="sr-group-h">

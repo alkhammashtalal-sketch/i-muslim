@@ -1,0 +1,23 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "ff",
+ "meaning": {
+  "source": "quranenc",
+  "key": "fulani_rwwad",
+  "version": "1.0.2",
+  "translator": "Rowwad Translation Center"
+ },
+ "tafsir": {
+  "source": "mukhtasar",
+  "key": "fulani_mokhtasar",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 182,
+  "explained": 182,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

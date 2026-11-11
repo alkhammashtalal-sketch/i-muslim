@@ -1,0 +1,127 @@
+/* «عن الترجمات» (add-on 0072-add160 §ج5): the cards of «المصادر والشكر» (sources.css), sizes in rem (the text follows
+ * the phone's setting), colours from the tokens only, no motion. */
+
+.at-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.at-h {
+  margin: 0 4px;
+  font-size: 0.90625rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.at-card {
+  padding: 12px 16px;
+}
+.at-always {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.at-always .at-h {
+  margin: 0;
+}
+.at-always ul,
+.at-list,
+.at-counts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.at-always li {
+  position: relative;
+  padding-inline-start: 16px;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+.at-always li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 2px;
+  top: 0.8em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-dark);
+}
+.at-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0;
+  min-width: 0;
+}
+.at-row + .at-row {
+  border-top: 1px solid var(--border);
+}
+.at-row-name {
+  font-size: 0.96875rem;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.at-row-by,
+.at-row-note,
+.at-row-count {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.at-row-count {
+  font-variant-numeric: tabular-nums;
+}
+.at-link {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--azure);
+  overflow-wrap: anywhere;
+}
+.at-link:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.at-plain {
+  margin: 4px 0;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+.at-muted {
+  color: var(--muted);
+}
+.at-small {
+  font-size: 0.8125rem;
+}
+.at-barrier + .at-barrier,
+.at-plain + .at-barrier {
+  margin-top: 8px;
+}
+.at-h3 {
+  margin: 0 0 2px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.at-counts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+.at-counts li + li {
+  border-top: 1px solid var(--border);
+}
+.at-num {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}

@@ -126,7 +126,8 @@
    "web/src/v2/reading/strings.ts#READING/tafsirHeading",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2371,7 +2372,9 @@
   "sent": "Báo cáo của bạn đã đến, cảm ơn bạn.",
   "failed": "Báo cáo chưa đến. Hãy kiểm tra kết nối và thử lại.",
   "limited": "Hôm nay chúng tôi đã nhận đủ báo cáo từ bạn, cảm ơn bạn. Bạn có thể báo lại vào ngày mai.",
-  "privacy": "Chúng tôi chỉ lưu loại lỗi, vị trí, ghi chú của bạn và ngày hôm nay, không bao giờ lưu địa chỉ thiết bị của bạn."
+  "privacy": "Chúng tôi chỉ lưu loại lỗi, vị trí, ghi chú của bạn và ngày hôm nay, không bao giờ lưu địa chỉ thiết bị của bạn.",
+  "aboutTr": "Về các bản dịch",
+  "aboutTrSub": "Những gì con người dịch, những gì máy dịch, và những gì vẫn bằng tiếng Ả Rập"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Bắt đầu",
@@ -2469,5 +2472,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Các quan điểm và người chủ trương",
   "open": "Mở trang"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "Về các bản dịch",
+  "intro": "Ngôn ngữ đọc: {lang}. Đây là những gì con người đã dịch sang ngôn ngữ này và ai dịch, những gì được dịch bằng máy, và những gì vẫn còn bằng tiếng Ả Rập.",
+  "alwaysTitle": "Giống nhau ở mọi ngôn ngữ",
+  "alwaysArabic": "Văn bản tiếng Ả Rập gốc luôn được hiển thị.",
+  "alwaysNoMt": "Văn bản của câu Kinh và của Hadith không bao giờ được dịch bằng máy.",
+  "humanTitle": "Do con người dịch",
+  "allOriginal": "Các văn bản tôn giáo ở đây bằng tiếng Ả Rập gốc, đúng như trong nguồn của chúng.",
+  "meaning": "Ý nghĩa các câu Kinh",
+  "tafsir": "Tafsir",
+  "footnotes": "Chú thích của người dịch",
+  "tafsirEn": "Tafsir Ibn Kathir, bản tóm lược, bằng tiếng Anh",
+  "hadith": "Các Hadith và lời giải thích",
+  "wbw": "Nghĩa từng từ",
+  "ayatN": "Câu Kinh: {n}",
+  "hadithN": "Hadith: {n}",
+  "textsN": "Văn bản: {n}",
+  "machineTitle": "Dịch máy",
+  "interface": "Giao diện ứng dụng",
+  "interfaceReviewed": "Đã được người bản ngữ xem lại.",
+  "interfaceMt": "Dịch máy; chưa được người bản ngữ xem lại.",
+  "barrierTitle": "Chưa có bằng ngôn ngữ của bạn",
+  "barrierNote": "Những văn bản mà ý nghĩa chưa được hiển thị bằng ngôn ngữ của bạn. Chúng tôi đang thực hiện.",
+  "arabicOnly": "Chỉ bằng tiếng Ả Rập",
+  "englishOnly": "Bằng tiếng Ả Rập, với nghĩa bằng tiếng Anh",
+  "absent": "Chưa hiển thị bằng ngôn ngữ của bạn",
+  "noneLeft": "Không có: mọi văn bản đều có nghĩa bằng ngôn ngữ của bạn.",
+  "notMeasured": "Chúng tôi chưa đo điều này ở ngôn ngữ này.",
+  "measured": "Các con số đến từ việc kiểm tra mọi văn bản trong ứng dụng.",
+  "reportTitle": "Bạn thấy lỗi trong một bản dịch?",
+  "g.hadithText": "Văn bản Hadith",
+  "g.hadithMore": "Lời giải thích và mức độ của Hadith",
+  "g.adhkar": "Azkar",
+  "g.names": "Các tên gọi của Allah",
+  "g.salaf": "Lời của các Salaf",
+  "g.lessons": "Bài học",
+  "g.fasting": "Lịch nhịn chay",
+  "g.fatwas": "Các Fatwa",
+  "g.ask": "Đoạn trích trong câu trả lời",
+  "g.cards": "Thẻ",
+  "g.extras": "Thông báo và tiện ích"
  }
 }

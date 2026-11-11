@@ -1,0 +1,23 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "te",
+ "meaning": {
+  "source": "quranenc",
+  "key": "telugu_muhammad",
+  "version": "1.0.7",
+  "translator": "Abdurrahim ibn Muhammad"
+ },
+ "tafsir": {
+  "source": "mukhtasar",
+  "key": "telugu_mokhtasar",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 854,
+  "explained": 854,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

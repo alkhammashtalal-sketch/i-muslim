@@ -2321,7 +2321,9 @@
   "sent": "Vaša prijava je stigla, hvala.",
   "failed": "Prijava nije stigla. Provjerite vezu i pokušajte ponovo.",
   "limited": "Za danas imamo dovoljno vaših prijava, hvala. Sutra možete ponovo prijaviti.",
-  "privacy": "Čuvamo samo vrstu, mjesto, vašu napomenu i današnji datum, a nikada adresu vašeg uređaja."
+  "privacy": "Čuvamo samo vrstu, mjesto, vašu napomenu i današnji datum, a nikada adresu vašeg uređaja.",
+  "aboutTr": "O prijevodima",
+  "aboutTrSub": "Šta su preveli ljudi, šta je prevela mašina i šta je još na arapskom"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Počni",
@@ -2421,5 +2423,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Mišljenja i ko ih je zastupao",
   "open": "Otvorite stranicu"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "O prijevodima",
+  "intro": "Jezik čitanja: {lang}. Ovdje je šta su na njega preveli ljudi i ko, šta je mašinski prevedeno i šta je još na arapskom.",
+  "alwaysTitle": "Isto u svakom jeziku",
+  "alwaysArabic": "Izvorni arapski tekst uvijek se prikazuje.",
+  "alwaysNoMt": "Tekst ajeta i tekst hadisa nikad se ne prevode mašinski.",
+  "humanTitle": "Preveli ljudi",
+  "allOriginal": "Vjerski tekstovi ovdje su na izvornom arapskom, kao u svojim izvorima.",
+  "meaning": "Značenja ajeta",
+  "tafsir": "Tefsir",
+  "footnotes": "Fusnote prevodioca",
+  "tafsirEn": "Tefsir Ibn Kesira, skraćeni, na engleskom",
+  "hadith": "Hadisi i njihova objašnjenja",
+  "wbw": "Riječ po riječ",
+  "ayatN": "Ajeti: {n}",
+  "hadithN": "Hadisi: {n}",
+  "textsN": "Tekstovi: {n}",
+  "machineTitle": "Mašinski prijevod",
+  "interface": "Sučelje aplikacije",
+  "interfaceReviewed": "Pregledali izvorni govornici.",
+  "interfaceMt": "Mašinski prijevod; još ga nije pregledao izvorni govornik.",
+  "barrierTitle": "Još nije na vašem jeziku",
+  "barrierNote": "Tekstovi čije se značenje još ne prikazuje na vašem jeziku. Radimo na njima.",
+  "arabicOnly": "Samo na arapskom",
+  "englishOnly": "Na arapskom, sa značenjem na engleskom",
+  "absent": "Još se ne prikazuje na vašem jeziku",
+  "noneLeft": "Ništa: svaki tekst ima značenje na vašem jeziku.",
+  "notMeasured": "Ovo još nismo izmjerili na ovom jeziku.",
+  "measured": "Brojevi dolaze iz provjere svakog teksta u aplikaciji.",
+  "reportTitle": "Našli ste grešku u prijevodu?",
+  "g.hadithText": "Tekstovi hadisa",
+  "g.hadithMore": "Objašnjenja i stepeni hadisa",
+  "g.adhkar": "Zikrovi",
+  "g.names": "Allahova imena",
+  "g.salaf": "Izreke selefa",
+  "g.lessons": "Lekcije",
+  "g.fasting": "Kalendar posta",
+  "g.fatwas": "Fetve",
+  "g.ask": "Odlomci u odgovorima",
+  "g.cards": "Kartice",
+  "g.extras": "Obavještenja i vidžeti"
  }
 }

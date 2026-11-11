@@ -49,6 +49,10 @@
   text-align: start;
   cursor: pointer;
 }
+/* The «عن الترجمات» row is a link (add-on 0072-add160 §ج5). */
+a.sr-row {
+  text-decoration: none;
+}
 .sr-row + .sr-row {
   border-top: 1px solid var(--border);
 }

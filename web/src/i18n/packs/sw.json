@@ -2326,7 +2326,9 @@
   "sent": "Ripoti yako imefika, asante.",
   "failed": "Ripoti haikufika. Angalia muunganisho wako na ujaribu tena.",
   "limited": "Tuna ripoti za kutosha kutoka kwako kwa leo, asante. Unaweza kuripoti tena kesho.",
-  "privacy": "Tunahifadhi aina, mahali, dokezo lako na tarehe ya leo tu, na kamwe si anwani ya kifaa chako."
+  "privacy": "Tunahifadhi aina, mahali, dokezo lako na tarehe ya leo tu, na kamwe si anwani ya kifaa chako.",
+  "aboutTr": "Kuhusu tafsiri",
+  "aboutTrSub": "Kilichotafsiriwa na watu, kilichotafsiriwa na mashine, na kilichobaki kwa Kiarabu"
  },
  "web/src/v2/welcome/strings.ts#WELCOME": {
   "start": "Anza",
@@ -2425,5 +2427,47 @@
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Rai na waliozishika",
   "open": "Fungua ukurasa"
+ },
+ "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR": {
+  "title": "Kuhusu tafsiri",
+  "intro": "Lugha ya kusoma: {lang}. Hapa kuna kilichotafsiriwa na watu katika lugha hii na nani alitafsiri, kilichotafsiriwa kwa mashine, na kilichobaki kwa Kiarabu.",
+  "alwaysTitle": "Sawa katika kila lugha",
+  "alwaysArabic": "Maandishi asili ya Kiarabu huonyeshwa kila wakati.",
+  "alwaysNoMt": "Maandishi ya aya na ya hadithi hayatafsiriwi kwa mashine kamwe.",
+  "humanTitle": "Imetafsiriwa na watu",
+  "allOriginal": "Maandishi ya kidini hapa yako katika Kiarabu chake asili, kama yalivyo katika vyanzo vyake.",
+  "meaning": "Maana za aya",
+  "tafsir": "Tafsiri",
+  "footnotes": "Maelezo ya chini ya mfasiri",
+  "tafsirEn": "Tafsiri ya Ibn Kathir, kwa ufupi, kwa Kiingereza",
+  "hadith": "Hadithi na maelezo yake",
+  "wbw": "Maana ya neno kwa neno",
+  "ayatN": "Aya: {n}",
+  "hadithN": "Hadithi: {n}",
+  "textsN": "Maandishi: {n}",
+  "machineTitle": "Tafsiri ya mashine",
+  "interface": "Kiolesura cha programu",
+  "interfaceReviewed": "Kimekaguliwa na wazungumzaji asilia.",
+  "interfaceMt": "Tafsiri ya mashine; bado haijakaguliwa na mzungumzaji asilia.",
+  "barrierTitle": "Bado si kwa lugha yako",
+  "barrierNote": "Maandishi ambayo maana yake bado haionyeshwi kwa lugha yako. Tunayashughulikia.",
+  "arabicOnly": "Kwa Kiarabu tu",
+  "englishOnly": "Kwa Kiarabu, na maana kwa Kiingereza",
+  "absent": "Bado hayaonyeshwi kwa lugha yako",
+  "noneLeft": "Hakuna: kila maandishi yana maana kwa lugha yako.",
+  "notMeasured": "Bado hatujapima hili kwa lugha hii.",
+  "measured": "Idadi hizi zinatokana na ukaguzi wa kila maandishi katika programu.",
+  "reportTitle": "Umepata kosa katika tafsiri?",
+  "g.hadithText": "Maandishi ya hadithi",
+  "g.hadithMore": "Maelezo na daraja za hadithi",
+  "g.adhkar": "Adhkari",
+  "g.names": "Majina ya Allah",
+  "g.salaf": "Kauli za Salaf",
+  "g.lessons": "Masomo",
+  "g.fasting": "Kalenda ya funga",
+  "g.fatwas": "Fatwa",
+  "g.ask": "Vifungu katika majibu",
+  "g.cards": "Kadi",
+  "g.extras": "Arifa na wijeti"
  }
 }

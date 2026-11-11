@@ -1,0 +1,18 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "sv",
+ "meaning": {
+  "source": "quranenc",
+  "key": "swedish_rwwad",
+  "version": "1.0.2",
+  "translator": "Rowad Translation"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 30
+ },
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

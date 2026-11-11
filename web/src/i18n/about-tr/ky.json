@@ -1,0 +1,23 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "ky",
+ "meaning": {
+  "source": "quranenc",
+  "key": "kyrgyz_hakimov",
+  "version": "1.0.2",
+  "translator": "Shamsuddin Hakimov"
+ },
+ "tafsir": {
+  "source": "mukhtasar",
+  "key": "kyrgyz_mokhtasar",
+  "ayat": 6236
+ },
+ "hadith": {
+  "rows": 517,
+  "explained": 517,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

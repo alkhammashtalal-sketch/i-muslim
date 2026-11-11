@@ -1,0 +1,113 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "ar",
+ "meaning": {
+  "source": "original"
+ },
+ "tafsir": {
+  "source": "original"
+ },
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": {
+  "meaning": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "wbw": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "tafsir": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "hadithText": {
+   "human": 3573,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "hadithMore": {
+   "human": 20397,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "adhkar": {
+   "human": 428,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "names": {
+   "human": 1321,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "salaf": {
+   "human": 26,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "lessons": {
+   "human": 640,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "fasting": {
+   "human": 47,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "fatwas": {
+   "human": 16,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "ask": {
+   "human": 411,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "cards": {
+   "human": 3670,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "extras": {
+   "human": 125,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  }
+ }
+}
