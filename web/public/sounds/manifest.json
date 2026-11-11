@@ -3,7 +3,7 @@
  "sounds": [
   {
    "id": "adhan-alarm--egypt",
-   "approved": true,
+   "approved": false,
    "files": {
     "ios": {
      "path": "/sounds/adhan-alarm--egypt.caf",
@@ -128,7 +128,7 @@
   },
   {
    "id": "adhan-full--egypt",
-   "approved": true,
+   "approved": false,
    "files": {
     "ios": {
      "path": "/sounds/adhan-full--egypt.m4a",
@@ -289,7 +289,7 @@
   },
   {
    "id": "adhan-short--egypt",
-   "approved": true,
+   "approved": false,
    "files": {
     "ios": {
      "path": "/sounds/adhan-short--egypt.caf",
