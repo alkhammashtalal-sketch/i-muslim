@@ -70,7 +70,8 @@ test.describe('«القراءات»', () => {
     for (const k of ['hafs', 'shubah', 'warsh', 'qalun', 'bazzi', 'qunbul', 'douri', 'susi']) await expect(page.getByTestId(`qiraa-${k}`)).toBeVisible()
     await expect(page.getByTestId('qiraa-hafs')).toHaveAttribute('aria-pressed', 'true')
     // the readers in the Complex's order (Hafs's first), named as the Complex names them
-    await expect(sheet.locator('h3')).toHaveText(['قراءة عاصم الكوفي', 'قراءة نافع المدني', 'قراءة ابن كثير المكي', 'قراءة أبي عمرو البصري'])
+    // (then, since decision 7 of decisions-1.3, the riwayat in recitation only: e2e/decisions-1.3.spec.ts)
+    await expect(sheet.locator('h3')).toHaveText(['قراءة عاصم الكوفي', 'قراءة نافع المدني', 'قراءة ابن كثير المكي', 'قراءة أبي عمرو البصري', 'روايات بالتلاوة وحدها'])
     await shot(page, 'qiraat-ar-sheet-390.png')
 
     // «عن هذه القراءة» for Warsh: the reader and his two narrators, the count, the licence, the Complex's pages
