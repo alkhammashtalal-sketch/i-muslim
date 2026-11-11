@@ -87,7 +87,7 @@ export const CLOSE = {
   'cards.hadithBy': 'تعديل كود: درجة صف HadeethEnc المترجم وتخريجه على الكرت؛ وإلا قاموس الدرجات',
   'cards.nameTitle': 'نص واجهة («اسم الله …») بلغة القارئ والاسم العربي بجانبه',
   'widgets.labels': 'نصوص واجهة الودجت بالطريقة 2 (native-later)',
-  'widgets.content': 'معنى الآية من QuranEnc، وترجمة الحديث من HadeethEnc، والباقي بالطريقة 2',
+  'widgets.content': 'معنى الآية وترجمة الحديث تحت العربي (أُنجز: القرار 17)؛ والباقي (القراءة، وقول السلف، وكلمات التسبيح) بالطريقة 2',
   'notifications.labels': 'نصوص التنبيه بالطريقة 2',
   'notifications.quote': 'HadeethEnc؛ وحديث الجمعة من sunnah.com بالعربية وحدها: ' + TALAL,
   'siri.labels': 'نصوص Siri بالطريقة 2',
@@ -671,10 +671,14 @@ export async function audit(opts = {}) {
     }
   }
 
-  // The widgets' content (web/src/native/widget-data.ts, widget-names.ts): the day's ayah (its text, no meaning), the
-  // day's hadith («Arabic as served»), the name's readings, the salaf saying, and the tasbih's words, Arabic in every
-  // language; the name widget's evidence ayah and hadith carry their meaning (counted under names).
-  each('widgets', 'content', 5, () => 'arabicOnly')
+  // The widgets' content (web/src/native/widget-data.ts, widget-names.ts): the name's readings, the salaf saying, and
+  // the tasbih's words, Arabic in every language; the name widget's evidence ayah and hadith carry their meaning
+  // (counted under names). Since decision 17 (decisions-1.3) the day's ayah carries its human meaning in the content
+  // language under the Arabic (the reader's own: QuranEnc or the Ayat archive, else Sahih International in English),
+  // and the day's hadith HadeethEnc's row in that language where the language has HadeethEnc.
+  each('widgets', 'content', 1, (l) => (entry[l].meanings ? 'human' : 'englishOnly'))
+  each('widgets', 'content', 1, (l) => (entry[l].hadeethenc ? 'human' : 'arabicOnly'))
+  each('widgets', 'content', 3, () => 'arabicOnly')
 
   // Notifications' own content (web/src/native/reminders.ts hadithLines): the three reminders' quotes with the
   // language's HadeethEnc title when data/reminders.json has it, then grade and takhrij in Arabic; Friday's quote in

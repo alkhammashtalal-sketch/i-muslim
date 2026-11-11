@@ -2,8 +2,10 @@
 //   GET /api/hadith/:id?lang=xx        → { ar: Hadith, tr?: Hadith }  (primary key (id, lang), one batch)
 //   GET /api/hadith/:id/same-topic     → { items: HadithBrief[] }     (hadith_categories by key, sahih only, ≤ 5)
 //   GET /api/today?lang=xx             → { day, hadith: { ar, tr? } | null }  (tier 1 by (lang, tier, seq))
-//   GET /api/today/days?n=60           → { from, days: [{ day, hadith: HadithBrief | null }] }  (the same hadithOfDay
-//                                         for each of the next n days, Arabic only: the iOS widgets, reply 0046)
+//   GET /api/today/days?n=60[&lang=xx] → { from, days: [{ day, hadith: HadithBrief | null }] }  (the same hadithOfDay
+//                                         for each of the next n days: the widgets, reply 0046; with a language other
+//                                         than Arabic, each hadith also carries `tr`, HadeethEnc's own row in it, for
+//                                         the meaning under the Arabic in the medium widget: decision 17, decisions-1.3)
 //   GET /api/hadith/:id/quiz?lang=xx   → { id, lang, questions }       (primary key (id, lang); hadith-quiz.ts)
 // Texts are returned as stored, never edited. Weak, mawdu and mixed rows come back with their class, so the page shows
 // their badge (rule 10, V2 §11); they are never the hadith of the day (tier 1 only).
@@ -176,7 +178,7 @@ export async function hadithOfDay(env: Env, lang: string, now = Date.now()): Pro
   return getHadith(env, row.id, lang)
 }
 
-export type HadithBrief = { id: string; text: string; grade: string | null; attribution: string | null }
+export type HadithBrief = { id: string; text: string; grade: string | null; attribution: string | null; tr?: { lang: string; text: string } }
 
 /** Sahih hadiths sharing a category with this one (HadeethEnc's own chapters), labelled «أحاديث صحيحة في الموضوع
  *  نفسه» by the page; never chosen by a model. Reads: one row, then the categories by key, then the rows by key. */
@@ -230,8 +232,10 @@ export async function handleHadith(request: Request, env: Env, url: URL): Promis
     const days = await Promise.all(
       Array.from({ length: n }, async (_, k) => {
         const at = now + k * 86_400_000
-        const h = await hadithOfDay(env, 'ar', at).catch(() => null)
-        const brief: HadithBrief | null = h ? { id: h.ar.id, text: h.ar.text, grade: h.ar.grade, attribution: h.ar.attribution } : null
+        const h = await hadithOfDay(env, lang, at).catch(() => null)
+        // HadeethEnc's own row in the reader's language (never a machine translation), only where it has the text
+        const tr = h?.tr && lang !== 'ar' && h.tr.text?.trim() ? { tr: { lang: h.tr.lang, text: h.tr.text } } : {}
+        const brief: HadithBrief | null = h ? { id: h.ar.id, text: h.ar.text, grade: h.ar.grade, attribution: h.ar.attribution, ...tr } : null
         return { day: riyadhDay(at), hadith: brief }
       }),
     )

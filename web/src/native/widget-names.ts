@@ -135,7 +135,7 @@ export function readingSentences(rd: NameReadings): WidgetSentence[] {
 
 type Lab = (typeof NAME_DAY)['ar']
 
-function ayahMeaning(p: { meaning?: { text: string; lang: string; translator: string } | null; text_en?: string }, lang: Lang): WidgetMeaning | null {
+export function ayahMeaning(p: { meaning?: { text: string; lang: string; translator: string } | null; text_en?: string }, lang: Lang): WidgetMeaning | null {
   if (lang === 'ar') return null
   if (p.meaning?.text) return { text: p.meaning.text, lang: p.meaning.lang, source: p.meaning.translator }
   if (p.text_en) return { text: p.text_en, lang: 'en', source: 'Sahih International' }
