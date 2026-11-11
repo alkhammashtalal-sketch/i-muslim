@@ -616,8 +616,8 @@
   "mod.notMuslim": {
    "ar": "دون مسلم",
    "translit": "dūn Muslim",
-   "render": "kì í ṣe Muslim",
-   "back": "not Muslim"
+   "render": "Muslim kò gbà á wá",
+   "back": "not narrated by Muslim"
   },
   "mod.manyWordings": {
    "ar": "له ألفاظ عديدة",
@@ -748,7 +748,8 @@
   "g.sahih": {
    "ar": "صحيح",
    "arForms": [
-    "حديث صحيح"
+    "حديث صحيح",
+    "صحيحة"
    ],
    "translit": "ṣaḥīḥ",
    "render": "Ó ní àlàáfíà (sahih)",
@@ -807,8 +808,7 @@
   "g.sahihs": {
    "ar": "صحيحان",
    "arForms": [
-    "الحديثان صحيحان",
-    "صحيحة"
+    "الحديثان صحيحان"
    ],
    "translit": "ṣaḥīḥān",
    "render": "Méjèèjì ló ní àlàáfíà",
@@ -1356,7 +1356,7 @@
   "topic.ikhlas": {
    "ar": "الإخلاص",
    "translit": "al-ikhlāṣ",
-   "render": "Ìmọ̀kanṣoṣo (ikhlas)",
+   "render": "Òtítọ́ inú (ikhlas)",
    "back": "Sincerity"
   },
   "topic.marifah": {

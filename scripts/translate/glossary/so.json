@@ -615,8 +615,8 @@
   "mod.notMuslim": {
    "ar": "دون مسلم",
    "translit": "dūn Muslim",
-   "render": "Muslim maaha",
-   "back": "not Muslim"
+   "render": "Muslim ma wariyin",
+   "back": "not narrated by Muslim"
   },
   "mod.manyWordings": {
    "ar": "له ألفاظ عديدة",
@@ -747,7 +747,8 @@
   "g.sahih": {
    "ar": "صحيح",
    "arForms": [
-    "حديث صحيح"
+    "حديث صحيح",
+    "صحيحة"
    ],
    "translit": "ṣaḥīḥ",
    "render": "Xadiis Saxiix ah",
@@ -797,8 +798,7 @@
   "g.sahihs": {
    "ar": "صحيحان",
    "arForms": [
-    "الحديثان صحيحان",
-    "صحيحة"
+    "الحديثان صحيحان"
    ],
    "translit": "ṣaḥīḥān",
    "render": "Labaduba waa saxiix",
@@ -1831,7 +1831,7 @@
    "ar": [
     "وصله"
    ],
-   "t": "{list} waxay ku wariyeen silsilad isku xiran",
+   "t": "Waxaa wariyay {list} silsilad isku xiran",
    "back": "{list} narrated it with a connected chain"
   },
   "basisIn": {

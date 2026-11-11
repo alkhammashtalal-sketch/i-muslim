@@ -11,8 +11,8 @@
    "tr": "前辈先贤语录",
    "glossaryTerms": ["label.title"],
    "backTranslation": "From the sayings of the Salaf",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -21,8 +21,8 @@
    "tr": "沙米拉图书馆",
    "glossaryTerms": ["label.shamela"],
    "backTranslation": "al-Maktabah al-Shamilah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -31,8 +31,8 @@
    "tr": "传述系统确凿",
    "glossaryTerms": ["label.proof"],
    "backTranslation": "The chain is established",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -41,8 +41,8 @@
    "tr": "解释",
    "glossaryTerms": ["label.explain"],
    "backTranslation": "Explanation",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -51,8 +51,8 @@
    "tr": "忏悔",
    "glossaryTerms": ["topic.tawbah"],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -61,8 +61,8 @@
    "tr": "“没有任何一种罪是我不知道如何忏悔的。”有人问他：“艾布·阿卜杜·拉赫曼啊，如何忏悔呢？”他说：“就是你放弃它，然后不再重犯。”",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“There is no sin that I do not know how to repent from.” Someone asked him: “O Abu Abd al-Rahman, how does one repent?” He said: “It is that you give it up and then do not commit it again.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -71,8 +71,8 @@
    "tr": "奥夫·本·马立克说",
    "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
    "backTranslation": "Awf ibn Malik said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -81,8 +81,8 @@
    "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第165页",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -91,8 +91,8 @@
    "tr": "祈祷",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -101,8 +101,8 @@
    "tr": "兄弟为了伟大的安拉而为其兄弟所作的祈祷，是会被应答的。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The prayer a brother makes for his brother for the sake of great Allah is answered.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -111,8 +111,8 @@
    "tr": "艾布·伯克尔·索迪格说",
    "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
    "backTranslation": "Abu Bakr al-Siddiq said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -121,8 +121,8 @@
    "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第92页",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -131,8 +131,8 @@
    "tr": "美好的品德",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -141,8 +141,8 @@
    "tr": "一个人把所听到的一切都讲出来，就足以算是说谎了。",
    "glossaryTerms": [],
    "backTranslation": "A person telling everything he has heard is enough to count as lying.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -151,8 +151,8 @@
    "tr": "阿卜杜拉·本·麦斯欧德说",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -161,8 +161,8 @@
    "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第134页",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -171,8 +171,8 @@
    "tr": "珍惜生命",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -181,8 +181,8 @@
    "tr": "当你到了早晨，就不要等待傍晚；当你到了傍晚，就不要等待早晨。趁健康时为生病做准备，趁活着时为死亡做准备。",
    "glossaryTerms": [],
    "backTranslation": "When you reach the morning, do not wait for the evening; when you reach the evening, do not wait for the morning. While healthy, prepare for illness; while alive, prepare for death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -191,8 +191,8 @@
    "tr": "阿卜杜拉·本·欧麦尔说",
    "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Umar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -201,8 +201,8 @@
    "tr": "《众卧里的装饰》，艾布·努埃姆·艾斯巴哈尼著，第3卷，第301页",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -211,8 +211,8 @@
    "tr": "美好的品德",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -221,8 +221,8 @@
    "tr": "我从未在愤怒时说过一句话，而在平静后为之后悔。",
    "glossaryTerms": [],
    "backTranslation": "I never said a word in anger that I regretted after calming down.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -231,8 +231,8 @@
    "tr": "穆沃里格·阿吉里说",
    "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
    "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -241,8 +241,8 @@
    "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第247页",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -251,8 +251,8 @@
    "tr": "感恩",
    "glossaryTerms": ["topic.shukr"],
    "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -261,8 +261,8 @@
    "tr": "清高的安拉的权利太重大了，众仆无法完全履行；安拉的恩典太多了，无法数清。但你们要在早晨忏悔，在傍晚忏悔。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The rights of exalted Allah are too great; the servants cannot completely fulfil them; Allah's grace is too much to count. But you should repent in the morning and repent in the evening.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -271,8 +271,8 @@
    "tr": "泰勒格·本·哈比布说",
    "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
    "backTranslation": "Talq ibn Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -281,8 +281,8 @@
    "tr": "《众卧里的装饰》，艾布·努埃姆·艾斯巴哈尼著，第3卷，第65页",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -291,8 +291,8 @@
    "tr": "淡泊今世",
    "glossaryTerms": ["topic.zuhd"],
    "backTranslation": "Detachment from the world",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -301,8 +301,8 @@
    "tr": "今世的少许，会使人忽略后世的许多。",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A little of this world makes one neglect much of the hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -311,8 +311,8 @@
    "tr": "艾布·哈齐姆·赛莱麦·本·迪纳尔说",
    "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -321,8 +321,8 @@
    "tr": "《众卧里的装饰》，艾布·努埃姆·艾斯巴哈尼著，第3卷，第230页",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -332,8 +332,8 @@
    "quoteTr": "因为你会发现，一个人为他人的忧愁而操心，以至于比忧愁的主人还更关心。",
    "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Abu Hazim, continuing his words said: “Because you will find a person fretting over another's worry, to the point of caring more than the owner of the worry himself.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -342,8 +342,8 @@
    "tr": "守护口舌",
    "glossaryTerms": ["topic.lisan"],
    "backTranslation": "Guarding the tongue",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -352,8 +352,8 @@
    "tr": "我练习沉默二十年，仍未能达到我所希望的程度。",
    "glossaryTerms": [],
    "backTranslation": "I practised silence for twenty years and still have not reached the degree I hoped for.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -362,8 +362,8 @@
    "tr": "阿卜杜拉·本·艾比·宰克里亚说",
    "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Abi Zakariyya said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -372,8 +372,8 @@
    "tr": "《众卧里的装饰》，艾布·努埃姆·艾斯巴哈尼著，第5卷，第149页",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -382,8 +382,8 @@
    "tr": "珍惜生命",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -392,8 +392,8 @@
    "tr": "愿安拉使我们和你免遭一切恶事。我的兄弟啊，今世的忧愁没有穷尽，它的欢乐不会长久，它的思虑永无止境。所以你要为自己而行善，以便得救；不要懈怠，以免毁灭。愿你平安。",
    "glossaryTerms": ["w.allah","w.dunya"],
    "backTranslation": "May Allah keep us and you from all evil. My brother, the sorrows of this world have no end, its joy will not last long, its worries never cease. So do good for yourself in order to be saved; do not slacken, lest you be destroyed. Peace be with you.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -402,8 +402,8 @@
    "tr": "苏福扬·绍里说",
    "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
    "backTranslation": "Sufyan al-Thawri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -412,8 +412,8 @@
    "tr": "《众卧里的装饰》，艾布·努埃姆·艾斯巴哈尼著，第7卷，第5页",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -422,8 +422,8 @@
    "tr": "美好的品德",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -432,8 +432,8 @@
    "tr": "从前人们常说：众先知和心灵纯洁的优秀精英们的品德中，有三种特质：宽容、从容不迫，以及在夜间礼拜中有一份。",
    "glossaryTerms": [],
    "backTranslation": "People used to say: among the morals of the prophets and the excellent elite with pure hearts there are three traits: tolerance, unhurriedness, and having a share in night prayer.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -442,8 +442,8 @@
    "tr": "福代勒·本·伊亚德说",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -452,8 +452,8 @@
    "tr": "《众卧里的装饰》，艾布·努埃姆·艾斯巴哈尼著，第8卷，第95页",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -462,8 +462,8 @@
    "tr": "礼拜",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -472,8 +472,8 @@
    "tr": "只要你在礼拜中，你就是在敲君王的门；谁敲君王的门，门就会为他打开。",
    "glossaryTerms": [],
    "backTranslation": "As long as you are in prayer, you are knocking on the King's door; whoever knocks on the King's door, the door will be opened for him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -482,8 +482,8 @@
    "tr": "阿卜杜拉·本·麦斯欧德说",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -492,8 +492,8 @@
    "tr": "《精英的品质》，伊本·焦齐著，第1卷，第156页",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -502,8 +502,8 @@
    "tr": "远大志向",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -512,8 +512,8 @@
    "tr": "伟大的安拉已将乐园作为你们生命的代价，所以你们不要把它们卖给乐园以外的任何东西。",
    "glossaryTerms": ["w.allah","w.jannah"],
    "backTranslation": "Great Allah has made Paradise the price of your lives, so do not sell them for anything other than Paradise.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -522,8 +522,8 @@
    "tr": "穆罕默德·本·哈奈菲耶说",
    "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn al-Hanafiyyah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -532,8 +532,8 @@
    "tr": "《精英的品质》，伊本·焦齐著，第1卷，第344页",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -542,8 +542,8 @@
    "tr": "虔诚",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -552,8 +552,8 @@
    "tr": "凡是不为求得伟大的安拉的喜悦而做的事，都会消失。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Whatever is not done to seek the pleasure of great Allah will vanish.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -562,8 +562,8 @@
    "tr": "赖比厄·本·胡赛姆说",
    "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
    "backTranslation": "al-Rabi' ibn Khuthaym said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -572,8 +572,8 @@
    "tr": "《精英的品质》，伊本·焦齐著，第2卷，第35页",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -582,8 +582,8 @@
    "tr": "认识安拉",
    "glossaryTerms": ["topic.marifah"],
    "backTranslation": "Knowing Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -592,8 +592,8 @@
    "tr": "今世之人离开了今世，却没有尝到其中最美好的东西。人们问：“那是什么？”他说：“认识伟大的安拉。”",
    "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
    "backTranslation": "The people of this world left this world without tasting the best thing in it. People asked: “What is it?” He said: “Knowing great Allah.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -602,8 +602,8 @@
    "tr": "马立克·本·迪纳尔说",
    "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
    "backTranslation": "Malik ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -612,8 +612,8 @@
    "tr": "《精英的品质》，伊本·焦齐著，第2卷，第167页",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -622,8 +622,8 @@
    "tr": "依所学而行",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -632,8 +632,8 @@
    "tr": "我们把语言说得规范，不再出错；却在行为上出错，而不去纠正。",
    "glossaryTerms": [],
    "backTranslation": "We made our speech proper, no longer making mistakes; but in our conduct we make mistakes and do not correct them.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -642,8 +642,8 @@
    "tr": "易卜拉欣·本·艾德海姆说",
    "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
    "backTranslation": "Ibrahim ibn Adham said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -652,8 +652,8 @@
    "tr": "《精英的品质》，伊本·焦齐著，第2卷，第337页",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -662,8 +662,8 @@
    "tr": "警惕自负",
    "glossaryTerms": ["topic.ujb"],
    "backTranslation": "A warning against self-admiration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -672,8 +672,8 @@
    "tr": "一个人敬畏伟大的安拉，就足以算是有知识了；一个人自满于自己的知识，就足以算是愚昧了。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "A person fearing great Allah is enough to count as having knowledge; a person being complacent about his own knowledge is enough to count as ignorance.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -682,8 +682,8 @@
    "tr": "麦斯鲁格·本·艾志德说",
    "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -692,8 +692,8 @@
    "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第282页",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -702,8 +702,8 @@
    "tr": "美好的品德",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -712,8 +712,8 @@
    "tr": "言归正传：谁常记念死亡，谁就会满足于今世的少许；谁把自己的言语算作行为的一部分，谁就会少说话，除非是对自己有益的话。愿你平安。",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "To the point: whoever often remembers death will be satisfied with a little of this world; whoever counts his words as part of his deeds will speak little, except words beneficial to himself. Peace be with you.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -722,8 +722,8 @@
    "tr": "欧麦尔·本·阿卜杜·阿齐兹说",
    "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -732,8 +732,8 @@
    "tr": "《高贵者的传记》，宰海比著，第5卷，第133页",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -742,8 +742,8 @@
    "tr": "虔诚",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -752,8 +752,8 @@
    "tr": "多少小的善行因举意而变大，多少大的善行因举意而变小。",
    "glossaryTerms": [],
    "backTranslation": "How many small good deeds become big because of the intention, how many big good deeds become small because of the intention.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -762,8 +762,8 @@
    "tr": "阿卜杜拉·本·穆巴拉克说",
    "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn al-Mubarak said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -772,8 +772,8 @@
    "tr": "《高贵者的传记》，宰海比著，第8卷，第400页",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -782,8 +782,8 @@
    "tr": "祈祷",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -792,8 +792,8 @@
    "tr": "你不要觉得祈祷的应答来得太迟，而你自己却已用罪恶堵塞了它的道路。",
    "glossaryTerms": [],
    "backTranslation": "Do not feel that the answer to prayer comes too late, while you yourself have blocked its road with sins.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -802,8 +802,8 @@
    "tr": "叶哈雅·本·穆阿兹·拉齐说",
    "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
    "backTranslation": "Yahya ibn Mu'adh al-Razi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -812,8 +812,8 @@
    "tr": "《高贵者的传记》，宰海比著，第13卷，第15页",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -822,8 +822,8 @@
    "tr": "虔诚",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -832,8 +832,8 @@
    "tr": "“你应当专心致志地敬事他” [披衣的人章：8]：他说：要使举意完全虔诚。",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“you should serve Him with full devotion” [Chapter of the Enwrapped One: 8]: he said: make the intention completely sincere.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "humanQuotes": [
     {
@@ -853,8 +853,8 @@
    "tr": "穆贾希德·本·杰卜尔说",
    "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
    "backTranslation": "Mujahid ibn Jabr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -863,8 +863,8 @@
    "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第176页",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -873,8 +873,8 @@
    "tr": "祈祷",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -883,8 +883,8 @@
    "tr": "主啊！求你喜悦我们；如果你不喜悦我们，那就求你原谅我们。",
    "glossaryTerms": [],
    "backTranslation": "Lord! Please be pleased with us; if You are not pleased with us, then please forgive us.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -893,8 +893,8 @@
    "tr": "穆泰里夫·本·阿卜杜拉说",
    "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -903,8 +903,8 @@
    "tr": "《知识的精妙》，伊本·赖杰卜·罕百里著，第206页",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -914,8 +914,8 @@
    "quoteTr": "在自己看来罪过重大的人，不敢奢望得到喜悦，他最大的希望是得到原谅；认识（安拉）完美的人，只把自己看作处于这个地位。",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “The person whose sins are great in his own view does not dare hope to obtain pleasure; his greatest hope is to obtain forgiveness; the person whose knowing (of Allah) is perfect sees himself only as being at this position.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -924,8 +924,8 @@
    "tr": "虔诚",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -934,8 +934,8 @@
    "tr": "我希望人们学习这门知识——即他的著作——而其中没有任何东西被归于我。",
    "glossaryTerms": [],
    "backTranslation": "I hope people learn this knowledge — that is, his writings — without anything in it being attributed to me.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "glossTr": "——即他的著作——"
   },
@@ -945,8 +945,8 @@
    "tr": "沙斐仪说",
    "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
    "backTranslation": "al-Shafi'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -955,8 +955,8 @@
    "tr": "《高贵者的传记》，宰海比著，第10卷，第29页",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -965,8 +965,8 @@
    "tr": "远大志向",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -975,8 +975,8 @@
    "tr": "如果你能做到在奔向安拉的路上无人超越你，那就去做吧。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "If you can manage that no one overtakes you on the road towards Allah, then do it.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -985,8 +985,8 @@
    "tr": "吾海布·本·沃尔德说",
    "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
    "backTranslation": "Wuhayb ibn al-Ward said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -995,8 +995,8 @@
    "tr": "《知识的精妙》，伊本·赖杰卜·罕百里著，第244页",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1005,8 +1005,8 @@
    "tr": "虔诚",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1015,8 +1015,8 @@
    "tr": "我见他们努力行善，做完之后便忧虑起来：他们的善功是否会被接受。",
    "glossaryTerms": [],
    "backTranslation": "I saw them striving to do good; after finishing they would become worried: whether their good deeds would be accepted.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1025,8 +1025,8 @@
    "tr": "阿卜杜·阿齐兹·本·艾比·拉瓦德说",
    "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
    "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1035,8 +1035,8 @@
    "tr": "《知识的精妙》，伊本·赖杰卜·罕百里著，第209页",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1046,8 +1046,8 @@
    "quoteTr": "清廉的先贤们努力完成、完善并做好善行，之后又关心它是否被接受，并害怕它被拒绝。",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “The pure predecessors strove to complete, perfect and do well their good deeds, and afterwards cared whether it was accepted and feared that it be rejected.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1056,8 +1056,8 @@
    "tr": "礼拜",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1066,8 +1066,8 @@
    "tr": "夜间礼拜的人在他们的夜晚所享受的乐趣，胜过娱乐之人在他们的娱乐中所享受的。",
    "glossaryTerms": [],
    "backTranslation": "The delight the people of night prayer enjoy in their nights exceeds what people of amusement enjoy in their amusement.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1076,8 +1076,8 @@
    "tr": "艾布·苏莱曼·达拉尼说",
    "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
    "backTranslation": "Abu Sulayman al-Darani said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1086,8 +1086,8 @@
    "tr": "《知识的精妙》，伊本·赖杰卜·罕百里著，第324页",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1097,8 +1097,8 @@
    "quoteTr": "因为清高的安拉会提前让他的卧里和顺从他的人感受到乐园恩典的气息和舒畅，他们用心灵感受和见证它，这是言语无法涵盖、示意无法限定的。",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
    "backTranslation": "Ibn Rajab said: “Because exalted Allah lets His friends and those who obey Him feel in advance the breath of Paradise's grace and comfort; they feel and witness it with their hearts; it is what words cannot cover and gestures cannot limit.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1107,8 +1107,8 @@
    "tr": "依所学而行",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1117,8 +1117,8 @@
    "tr": "有知识的人很多，而有智慧的人很少。",
    "glossaryTerms": [],
    "backTranslation": "People with knowledge are many, but people with wisdom are few.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1127,8 +1127,8 @@
    "tr": "福代勒·本·伊亚德说",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1137,8 +1137,8 @@
    "tr": "《知识的精妙》，伊本·赖杰卜·罕百里著，第84页",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1148,8 +1148,8 @@
    "quoteTr": "智慧就是伴随着善行的有益知识；它是投入心中的一道光，借此人能理解从天上降示的知识的意义，并促使人遵循它、实践它。",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Wisdom is beneficial knowledge accompanied by good deeds; it is a light cast into the heart, through which one can understand the meaning of the knowledge revealed from heaven, and which urges one to follow it and practise it.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   }
  ]

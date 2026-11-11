@@ -544,8 +544,8 @@
   "mod.notMuslim": {
    "ar": "دون مسلم",
    "translit": "dūn Muslim",
-   "render": "മുസ്ലിം അല്ല",
-   "back": "not Muslim"
+   "render": "മുസ്ലിം ഉദ്ധരിച്ചിട്ടില്ല",
+   "back": "not narrated by Muslim"
   },
   "mod.manyWordings": {
    "ar": "له ألفاظ عديدة",
@@ -676,7 +676,8 @@
   "g.sahih": {
    "ar": "صحيح",
    "arForms": [
-    "حديث صحيح"
+    "حديث صحيح",
+    "صحيحة"
    ],
    "translit": "ṣaḥīḥ",
    "render": "സ്വഹീഹ്",
@@ -724,8 +725,7 @@
   "g.sahihs": {
    "ar": "صحيحان",
    "arForms": [
-    "الحديثان صحيحان",
-    "صحيحة"
+    "الحديثان صحيحان"
    ],
    "translit": "ṣaḥīḥān",
    "render": "രണ്ടും സ്വഹീഹ്",

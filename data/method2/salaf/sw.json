@@ -11,8 +11,8 @@
    "tr": "Kutoka kwa maneno ya Salaf",
    "glossaryTerms": ["label.title"],
    "backTranslation": "From the sayings of the Salaf",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -21,8 +21,8 @@
    "tr": "al-Maktabah al-Shamilah",
    "glossaryTerms": ["label.shamela"],
    "backTranslation": "al-Maktabah al-Shamilah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -31,8 +31,8 @@
    "tr": "Mnyororo umethibiti",
    "glossaryTerms": ["label.proof"],
    "backTranslation": "The chain is established",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -41,8 +41,8 @@
    "tr": "Ufafanuzi",
    "glossaryTerms": ["label.explain"],
    "backTranslation": "Explanation",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -51,8 +51,8 @@
    "tr": "Toba",
    "glossaryTerms": ["topic.tawbah"],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -61,8 +61,8 @@
    "tr": "“Hakuna dhambi isipokuwa ninajua toba yake.” Akaulizwa: “Ewe Abu Abdurrahman, toba yake ni ipi?” Akasema: “Ni uiache, kisha usiirudie tena.”",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“There is no sin except that I know its repentance.” He was asked: “O Abu Abdurrahman, which is its repentance?” He said: “It is that you leave it, then do not return to it again.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -71,8 +71,8 @@
    "tr": "Awf ibn Malik alisema",
    "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
    "backTranslation": "Awf ibn Malik said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -81,8 +81,8 @@
    "tr": "“al-Zuhd” ya Imam Ahmad ibn Hanbal, uk. 165",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -91,8 +91,8 @@
    "tr": "Dua",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -101,8 +101,8 @@
    "tr": "Hakika dua ya ndugu kwa ajili ya ndugu yake kwa ajili ya Mwenyezi Mungu Mtukufu inajibiwa.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Indeed the supplication of a brother for his brother for the sake of Allah the Exalted is answered.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -111,8 +111,8 @@
    "tr": "Abu Bakr al-Siddiq alisema",
    "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
    "backTranslation": "Abu Bakr al-Siddiq said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -121,8 +121,8 @@
    "tr": "“al-Zuhd” ya Imam Ahmad ibn Hanbal, uk. 92",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -131,8 +131,8 @@
    "tr": "Tabia njema",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -141,8 +141,8 @@
    "tr": "Inamtosha mtu kuwa mwongo kwa kusimulia kila anachokisikia.",
    "glossaryTerms": [],
    "backTranslation": "It is enough for a person to be a liar by narrating everything that he hears.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -151,8 +151,8 @@
    "tr": "Abdullah ibn Mas'ud alisema",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -161,8 +161,8 @@
    "tr": "“al-Zuhd” ya Imam Ahmad ibn Hanbal, uk. 134",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -171,8 +171,8 @@
    "tr": "Kutumia umri vizuri",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -181,8 +181,8 @@
    "tr": "Ukipambazukiwa na asubuhi usisubiri jioni, na ukifikiwa na jioni usisubiri asubuhi. Chukua kutoka katika afya yako kwa ajili ya ugonjwa wako, na kutoka katika uhai wako kwa ajili ya kifo chako.",
    "glossaryTerms": [],
    "backTranslation": "When the morning dawns on you, do not wait for the evening, and when the evening reaches you, do not wait for the morning. Take from your health for your illness, and from your life for your death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -191,8 +191,8 @@
    "tr": "Abdullah ibn Umar alisema",
    "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Umar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -201,8 +201,8 @@
    "tr": "“Hilyat al-Awliya'” ya Abu Nu'aym al-Asbahani, juzuu 3, uk. 301",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -211,8 +211,8 @@
    "tr": "Tabia njema",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -221,8 +221,8 @@
    "tr": "Sijawahi kusema kitu nikiwa na hasira kisha nikakijutia nilipotulia.",
    "glossaryTerms": [],
    "backTranslation": "I have never said something while angry and then regretted it when I calmed down.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -231,8 +231,8 @@
    "tr": "Muwarriq al-'Ijli alisema",
    "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
    "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -241,8 +241,8 @@
    "tr": "“al-Zuhd” ya Imam Ahmad ibn Hanbal, uk. 247",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -251,8 +251,8 @@
    "tr": "Shukrani",
    "glossaryTerms": ["topic.shukr"],
    "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -261,8 +261,8 @@
    "tr": "Hakika haki za Mwenyezi Mungu aliyetukuka ni kubwa mno kiasi kwamba waja hawawezi kuzitekeleza, na neema za Mwenyezi Mungu ni nyingi mno kiasi kwamba haziwezi kuhesabika; lakini pambazukeni mkiwa mmetubia na ingieni jioni mkiwa mmetubia.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Indeed the rights of Allah the Exalted are too great for the servants to be able to fulfil them, and the blessings of Allah are too many to be counted; but greet the dawn having repented and enter the evening having repented.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -271,8 +271,8 @@
    "tr": "Talq ibn Habib alisema",
    "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
    "backTranslation": "Talq ibn Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -281,8 +281,8 @@
    "tr": "“Hilyat al-Awliya'” ya Abu Nu'aym al-Asbahani, juzuu 3, uk. 65",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -291,8 +291,8 @@
    "tr": "Kuipa dunia mgongo (zuhd)",
    "glossaryTerms": ["topic.zuhd"],
    "backTranslation": "Detachment from the world",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -301,8 +301,8 @@
    "tr": "Kidogo cha dunia kinashughulisha mtu kutokana na mengi ya Akhera.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A little of the world keeps a person busy away from much of the Hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -311,8 +311,8 @@
    "tr": "Abu Hazim Salamah ibn Dinar alisema",
    "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -321,8 +321,8 @@
    "tr": "“Hilyat al-Awliya'” ya Abu Nu'aym al-Asbahani, juzuu 3, uk. 230",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -332,8 +332,8 @@
    "quoteTr": "Kwa sababu utamkuta mtu akijishughulisha na wasiwasi wa mwingine, hadi anahangaika nao kuliko mwenye wasiwasi huo anavyohangaika na wake.",
    "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Abu Hazim, continuing his words said: “Because you will find a person occupying himself with another's worry, until he is more troubled by it than the owner of that worry is troubled by his own.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -342,8 +342,8 @@
    "tr": "Kuhifadhi ulimi",
    "glossaryTerms": ["topic.lisan"],
    "backTranslation": "Guarding the tongue",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -352,8 +352,8 @@
    "tr": "Nilijizoeza kunyamaza kwa miaka ishirini, lakini sikuweza kufikia kile nilichokitaka.",
    "glossaryTerms": [],
    "backTranslation": "I trained myself to be silent for twenty years, but I could not reach what I wanted.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -362,8 +362,8 @@
    "tr": "Abdullah ibn Abi Zakariyya alisema",
    "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Abi Zakariyya said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -372,8 +372,8 @@
    "tr": "“Hilyat al-Awliya'” ya Abu Nu'aym al-Asbahani, juzuu 5, uk. 149",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -382,8 +382,8 @@
    "tr": "Kutumia umri vizuri",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -392,8 +392,8 @@
    "tr": "Mwenyezi Mungu atuepushe sisi na wewe na kila ubaya. Ewe ndugu yangu, huzuni ya dunia haiishi, furaha yake haidumu, na mawazo yake hayamaliziki. Basi fanya amali kwa ajili ya nafsi yako ili uokoke, wala usizembee ukaangamia. Wassalaam.",
    "glossaryTerms": ["w.allah","w.dunya"],
    "backTranslation": "May Allah keep us and you away from every evil. O my brother, the sadness of the world does not end, its joy does not last, and its worries do not finish. So do deeds for yourself so that you are saved, and do not be negligent and perish. Peace.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -402,8 +402,8 @@
    "tr": "Sufyan al-Thawri alisema",
    "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
    "backTranslation": "Sufyan al-Thawri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -412,8 +412,8 @@
    "tr": "“Hilyat al-Awliya'” ya Abu Nu'aym al-Asbahani, juzuu 7, uk. 5",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -422,8 +422,8 @@
    "tr": "Tabia njema",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -432,8 +432,8 @@
    "tr": "Ilikuwa ikisemwa: miongoni mwa tabia za Manabii na wateule wema ambao nyoyo zao ni safi, ni sifa tatu: upole, kutokuwa na pupa, na fungu katika kisimamo cha usiku.",
    "glossaryTerms": [],
    "backTranslation": "It used to be said: among the characters of the Prophets and the good chosen ones whose hearts are pure are three qualities: gentleness, not being hasty, and a share in standing at night.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -442,8 +442,8 @@
    "tr": "al-Fudayl ibn Iyad alisema",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -452,8 +452,8 @@
    "tr": "“Hilyat al-Awliya'” ya Abu Nu'aym al-Asbahani, juzuu 8, uk. 95",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -462,8 +462,8 @@
    "tr": "Swala",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -472,8 +472,8 @@
    "tr": "Maadamu uko ndani ya Swala, unabisha mlango wa Mfalme, na anayebisha mlango wa Mfalme hufunguliwa.",
    "glossaryTerms": [],
    "backTranslation": "As long as you are in Prayer, you are knocking at the door of the King, and whoever knocks at the door of the King is opened for.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -482,8 +482,8 @@
    "tr": "Abdullah ibn Mas'ud alisema",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -492,8 +492,8 @@
    "tr": "“Sifat al-Safwah” ya Ibn al-Jawzi, juzuu 1, uk. 156",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -502,8 +502,8 @@
    "tr": "Hima ya juu",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -512,8 +512,8 @@
    "tr": "Hakika Mwenyezi Mungu Mtukufu ameifanya Pepo kuwa thamani ya nafsi zenu, basi msiziuze kwa kitu kingine.",
    "glossaryTerms": ["w.allah","w.jannah"],
    "backTranslation": "Indeed Allah the Exalted has made Paradise the price of your souls, so do not sell them for anything else.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -522,8 +522,8 @@
    "tr": "Muhammad ibn al-Hanafiyyah alisema",
    "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn al-Hanafiyyah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -532,8 +532,8 @@
    "tr": "“Sifat al-Safwah” ya Ibn al-Jawzi, juzuu 1, uk. 344",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -542,8 +542,8 @@
    "tr": "Ikhlasi",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -552,8 +552,8 @@
    "tr": "Kila kisichofanywa kwa ajili ya kutafuta uso wa Mwenyezi Mungu Mtukufu hutoweka.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Everything that is not done for the sake of seeking the face of Allah the Exalted vanishes.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -562,8 +562,8 @@
    "tr": "al-Rabi' ibn Khuthaym alisema",
    "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
    "backTranslation": "al-Rabi' ibn Khuthaym said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -572,8 +572,8 @@
    "tr": "“Sifat al-Safwah” ya Ibn al-Jawzi, juzuu 2, uk. 35",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -582,8 +582,8 @@
    "tr": "Kumjua Mwenyezi Mungu",
    "glossaryTerms": ["topic.marifah"],
    "backTranslation": "Knowing Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -592,8 +592,8 @@
    "tr": "Watu wa dunia wametoka duniani bila kuonja kitu kitamu zaidi kilichomo. Wakasema: “Ni kitu gani?” Akasema: “Ni kumjua Mwenyezi Mungu Mtukufu.”",
    "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
    "backTranslation": "The people of the world have left the world without tasting the sweetest thing in it. They said: “What is it?” He said: “It is knowing Allah the Exalted.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -602,8 +602,8 @@
    "tr": "Malik ibn Dinar alisema",
    "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
    "backTranslation": "Malik ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -612,8 +612,8 @@
    "tr": "“Sifat al-Safwah” ya Ibn al-Jawzi, juzuu 2, uk. 167",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -622,8 +622,8 @@
    "tr": "Kutenda kwa elimu",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -632,8 +632,8 @@
    "tr": "Tumeyasahihisha maneno yetu kisarufi hivyo hatukosei, lakini tumekosea katika matendo na hatuyasahihishi.",
    "glossaryTerms": [],
    "backTranslation": "We have corrected our words grammatically so we do not err, but we have erred in deeds and do not correct them.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -642,8 +642,8 @@
    "tr": "Ibrahim ibn Adham alisema",
    "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
    "backTranslation": "Ibrahim ibn Adham said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -652,8 +652,8 @@
    "tr": "“Sifat al-Safwah” ya Ibn al-Jawzi, juzuu 2, uk. 337",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -662,8 +662,8 @@
    "tr": "Tahadhari dhidi ya kujiona",
    "glossaryTerms": ["topic.ujb"],
    "backTranslation": "A warning against self-admiration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -672,8 +672,8 @@
    "tr": "Inamtosha mtu kuwa mjuzi kwa kumcha Mwenyezi Mungu Mtukufu, na inamtosha mtu kuwa mjinga kwa kujiona kwa elimu yake.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "It is enough for a person to be learned by fearing Allah the Exalted, and it is enough for a person to be ignorant by being conceited with his knowledge.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -682,8 +682,8 @@
    "tr": "Masruq ibn al-Ajda' alisema",
    "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -692,8 +692,8 @@
    "tr": "“al-Zuhd” ya Imam Ahmad ibn Hanbal, uk. 282",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -702,8 +702,8 @@
    "tr": "Tabia njema",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -712,8 +712,8 @@
    "tr": "Amma baad: Mwenye kukumbuka sana mauti huridhika na kidogo cha dunia, na mwenye kuhesabu maneno yake kuwa sehemu ya matendo yake huzungumza kidogo isipokuwa katika yale yanayomnufaisha. Wassalaam.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "As for what follows: whoever remembers death a lot is satisfied with a little of the world, and whoever counts his words as part of his deeds speaks little except in what benefits him. Peace.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -722,8 +722,8 @@
    "tr": "Umar ibn Abd al-Aziz alisema",
    "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -732,8 +732,8 @@
    "tr": "“Siyar A'lam al-Nubala'” ya al-Dhahabi, juzuu 5, uk. 133",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -742,8 +742,8 @@
    "tr": "Ikhlasi",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -752,8 +752,8 @@
    "tr": "Ni amali ngapi ndogo ambazo nia huzifanya kuwa kubwa, na ni amali ngapi kubwa ambazo nia huzifanya kuwa ndogo.",
    "glossaryTerms": [],
    "backTranslation": "How many small deeds there are which the intention makes great, and how many great deeds which the intention makes small.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -762,8 +762,8 @@
    "tr": "Abdullah ibn al-Mubarak alisema",
    "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn al-Mubarak said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -772,8 +772,8 @@
    "tr": "“Siyar A'lam al-Nubala'” ya al-Dhahabi, juzuu 8, uk. 400",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -782,8 +782,8 @@
    "tr": "Dua",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -792,8 +792,8 @@
    "tr": "Usione kuwa kujibiwa kwa dua kunachelewa, ilhali wewe umeuziba njia yake kwa madhambi.",
    "glossaryTerms": [],
    "backTranslation": "Do not consider that the answering of supplication is delayed, while you have blocked its road with sins.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -802,8 +802,8 @@
    "tr": "Yahya ibn Mu'adh al-Razi alisema",
    "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
    "backTranslation": "Yahya ibn Mu'adh al-Razi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -812,8 +812,8 @@
    "tr": "“Siyar A'lam al-Nubala'” ya al-Dhahabi, juzuu 13, uk. 15",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -822,8 +822,8 @@
    "tr": "Ikhlasi",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -832,8 +832,8 @@
    "tr": "“ujitolee kwake kwa ukamilifu” [Al-Muzzammil: 8]: akasema: ifanye nia iwe safi kabisa kwa ikhlasi.",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“devote yourself to Him completely” [Al-Muzzammil: 8]: he said: make the intention completely pure with sincerity.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "humanQuotes": [
     {
@@ -853,8 +853,8 @@
    "tr": "Mujahid ibn Jabr alisema",
    "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
    "backTranslation": "Mujahid ibn Jabr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -863,8 +863,8 @@
    "tr": "“al-Zuhd” ya Imam Ahmad ibn Hanbal, uk. 176",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -873,8 +873,8 @@
    "tr": "Dua",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -883,8 +883,8 @@
    "tr": "Ewe Mwenyezi Mungu, turidhie; na ikiwa hukuturidhia, basi tusamehe.",
    "glossaryTerms": [],
    "backTranslation": "O Allah, be pleased with us; and if You are not pleased with us, then pardon us.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -893,8 +893,8 @@
    "tr": "Mutarrif ibn Abdullah alisema",
    "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -903,8 +903,8 @@
    "tr": "“Lata'if al-Ma'arif” ya Ibn Rajab al-Hanbali, uk. 206",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -914,8 +914,8 @@
    "quoteTr": "Mwenye madhambi makubwa machoni pake hatamani radhi, bali upeo wa matumaini yake ni msamaha; na ambaye elimu yake (ya kumjua Mwenyezi Mungu) imekamilika hajioni isipokuwa katika daraja hili.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Whoever has great sins in his own eyes does not long for pleasure, but the limit of his hope is pardon; and whoever's knowledge (of knowing Allah) is complete does not see himself except at this level.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -924,8 +924,8 @@
    "tr": "Ikhlasi",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -934,8 +934,8 @@
    "tr": "Ningependa watu wajifunze elimu hii —yaani vitabu vyake— bila kitu chochote katika hiyo kunasibishwa kwangu.",
    "glossaryTerms": [],
    "backTranslation": "I would like people to learn this knowledge —that is, his books— without anything of it being attributed to me.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "glossTr": "—yaani vitabu vyake—"
   },
@@ -945,8 +945,8 @@
    "tr": "al-Shafi'i alisema",
    "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
    "backTranslation": "al-Shafi'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -955,8 +955,8 @@
    "tr": "“Siyar A'lam al-Nubala'” ya al-Dhahabi, juzuu 10, uk. 29",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -965,8 +965,8 @@
    "tr": "Hima ya juu",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -975,8 +975,8 @@
    "tr": "Ukiweza kuhakikisha kwamba hakuna yeyote anayekutangulia kwenda kwa Mwenyezi Mungu, basi fanya hivyo.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "If you can make sure that no one goes ahead of you towards Allah, then do so.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -985,8 +985,8 @@
    "tr": "Wuhayb ibn al-Ward alisema",
    "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
    "backTranslation": "Wuhayb ibn al-Ward said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -995,8 +995,8 @@
    "tr": "“Lata'if al-Ma'arif” ya Ibn Rajab al-Hanbali, uk. 244",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1005,8 +1005,8 @@
    "tr": "Ikhlasi",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1015,8 +1015,8 @@
    "tr": "Niliwakuta wakijitahidi katika amali njema, na wanapozifanya huwaingia wasiwasi: je, zitakubaliwa kutoka kwao au la.",
    "glossaryTerms": [],
    "backTranslation": "I found them striving in good deeds, and when they did them, anxiety entered them: will they be accepted from them or not.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1025,8 +1025,8 @@
    "tr": "Abd al-Aziz ibn Abi Rawwad alisema",
    "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
    "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1035,8 +1035,8 @@
    "tr": "“Lata'if al-Ma'arif” ya Ibn Rajab al-Hanbali, uk. 209",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1046,8 +1046,8 @@
    "quoteTr": "Wema waliotangulia walikuwa wakijitahidi kuikamilisha amali, kuitimiza na kuifanya kwa uzuri, kisha baada ya hapo wakihangaika juu ya kukubaliwa kwake na kuogopa kukataliwa kwake.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “The good predecessors used to strive to complete the deed, perfect it and do it beautifully, then after that they were concerned about its acceptance and feared its rejection.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1056,8 +1056,8 @@
    "tr": "Swala",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1066,8 +1066,8 @@
    "tr": "Watu wa usiku katika usiku wao wanapata ladha zaidi kuliko watu wa anasa katika anasa zao.",
    "glossaryTerms": [],
    "backTranslation": "The people of the night in their night get more delight than the people of pleasure in their pleasures.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1076,8 +1076,8 @@
    "tr": "Abu Sulayman al-Darani alisema",
    "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
    "backTranslation": "Abu Sulayman al-Darani said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1086,8 +1086,8 @@
    "tr": "“Lata'if al-Ma'arif” ya Ibn Rajab al-Hanbali, uk. 324",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1097,8 +1097,8 @@
    "quoteTr": "Kwa sababu Mwenyezi Mungu aliyetukuka huwaharakishia vipenzi vyake na watu wa kumtii pepo za neema za Pepo na raha yake, ambazo wanazipata na kuzishuhudia kwa nyoyo zao, zisizoweza kuelezwa kwa maneno wala kudhibitiwa kwa ishara.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
    "backTranslation": "Ibn Rajab said: “Because Allah the Exalted hastens for His beloved ones and the people of obedience to Him breezes of the bliss of Paradise and its comfort, which they find and witness with their hearts, which cannot be expressed in words nor be confined by a sign.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1107,8 +1107,8 @@
    "tr": "Kutenda kwa elimu",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1117,8 +1117,8 @@
    "tr": "Wanazuoni ni wengi, lakini wenye hekima ni wachache.",
    "glossaryTerms": [],
    "backTranslation": "Scholars are many, but those with wisdom are few.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1127,8 +1127,8 @@
    "tr": "al-Fudayl ibn Iyad alisema",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1137,8 +1137,8 @@
    "tr": "“Lata'if al-Ma'arif” ya Ibn Rajab al-Hanbali, uk. 84",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1148,8 +1148,8 @@
    "quoteTr": "Hekima ni elimu yenye manufaa inayofuatwa na amali njema; ni nuru inayotiwa moyoni, ambayo kwayo maana ya elimu iliyoteremshwa kutoka mbinguni hufahamika, na huhimiza kuifuata na kuitendea kazi.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Wisdom is beneficial knowledge followed by good deeds; it is a light put into the heart, by which the meaning of the knowledge sent down from heaven is understood, and it urges one to follow it and act on it.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   }
  ]

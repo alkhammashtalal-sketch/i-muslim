@@ -11,8 +11,8 @@
    "tr": "Từ lời của những người tiền bối (Salaf)",
    "glossaryTerms": ["label.title"],
    "backTranslation": "From the sayings of the Salaf",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -21,8 +21,8 @@
    "tr": "al-Maktabah al-Shamilah",
    "glossaryTerms": ["label.shamela"],
    "backTranslation": "al-Maktabah al-Shamilah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -31,8 +31,8 @@
    "tr": "Đường truyền được xác thực",
    "glossaryTerms": ["label.proof"],
    "backTranslation": "The chain is established",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -41,8 +41,8 @@
    "tr": "Giải thích",
    "glossaryTerms": ["label.explain"],
    "backTranslation": "Explanation",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -51,8 +51,8 @@
    "tr": "Sám hối",
    "glossaryTerms": ["topic.tawbah"],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -61,8 +61,8 @@
    "tr": "“Không có tội lỗi nào mà tôi không biết cách sám hối về nó.” Có người hỏi ông: “Này Abu Abdur-Rahman, sám hối về nó thế nào?” Ông nói: “Là ngươi từ bỏ nó, rồi không bao giờ quay lại với nó nữa.”",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“There is no sin about which I do not know how to repent.” Someone asked him: “O Abu Abdur-Rahman, how does one repent of it?” He said: “It is that you give it up, then never go back to it again.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -71,8 +71,8 @@
    "tr": "Awf ibn Malik nói",
    "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
    "backTranslation": "Awf ibn Malik said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -81,8 +81,8 @@
    "tr": "“al-Zuhd” của Imam Ahmad ibn Hanbal, tr. 165",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -91,8 +91,8 @@
    "tr": "Cầu nguyện (Du'a)",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -101,8 +101,8 @@
    "tr": "Lời cầu nguyện của người anh em cho người anh em của mình vì Allah, Đấng Toàn Năng và Vĩ Đại, sẽ được đáp lại.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The prayer of a brother for his brother for the sake of Allah, the Almighty and Great, will be answered.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -111,8 +111,8 @@
    "tr": "Abu Bakr al-Siddiq nói",
    "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
    "backTranslation": "Abu Bakr al-Siddiq said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -121,8 +121,8 @@
    "tr": "“al-Zuhd” của Imam Ahmad ibn Hanbal, tr. 92",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -131,8 +131,8 @@
    "tr": "Đức tính tốt",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -141,8 +141,8 @@
    "tr": "Đủ để một người bị coi là nói dối khi y kể lại mọi điều y nghe được.",
    "glossaryTerms": [],
    "backTranslation": "It is enough for a person to be considered lying when he retells everything he hears.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -151,8 +151,8 @@
    "tr": "Abdullah ibn Mas'ud nói",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -161,8 +161,8 @@
    "tr": "“al-Zuhd” của Imam Ahmad ibn Hanbal, tr. 134",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -171,8 +171,8 @@
    "tr": "Tận dụng cuộc đời",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -181,8 +181,8 @@
    "tr": "Khi ngươi đến buổi sáng thì đừng chờ đến buổi chiều, và khi ngươi đến buổi chiều thì đừng chờ đến buổi sáng. Hãy lấy từ sức khỏe của ngươi cho lúc ốm đau, và từ cuộc sống của ngươi cho cái chết của ngươi.",
    "glossaryTerms": [],
    "backTranslation": "When you reach the morning, do not wait for the evening, and when you reach the evening, do not wait for the morning. Take from your health for the time of illness, and from your life for your death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -191,8 +191,8 @@
    "tr": "Abdullah ibn Umar nói",
    "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Umar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -201,8 +201,8 @@
    "tr": "“Hilyat al-Awliya'” của Abu Nu'aym al-Asbahani, tập 3, tr. 301",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -211,8 +211,8 @@
    "tr": "Đức tính tốt",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -221,8 +221,8 @@
    "tr": "Tôi chưa từng nói điều gì trong lúc giận dữ mà sau đó phải hối hận khi đã bình tâm.",
    "glossaryTerms": [],
    "backTranslation": "I have never said anything in a moment of anger that I then had to regret once calm.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -231,8 +231,8 @@
    "tr": "Muwarriq al-'Ijli nói",
    "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
    "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -241,8 +241,8 @@
    "tr": "“al-Zuhd” của Imam Ahmad ibn Hanbal, tr. 247",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -251,8 +251,8 @@
    "tr": "Lòng biết ơn",
    "glossaryTerms": ["topic.shukr"],
    "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -261,8 +261,8 @@
    "tr": "Các quyền của Allah, Đấng Tối Cao, quá lớn lao để bề tôi có thể làm tròn, và ân huệ của Allah quá nhiều để có thể đếm hết; nhưng các ngươi hãy thức dậy buổi sáng trong sám hối và bước vào buổi chiều trong sám hối.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The rights of Allah, the Most High, are too great for the servants to be able to fulfil, and Allah's favours are too many to be fully counted; but wake up in the morning in repentance and enter the evening in repentance.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -271,8 +271,8 @@
    "tr": "Talq ibn Habib nói",
    "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
    "backTranslation": "Talq ibn Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -281,8 +281,8 @@
    "tr": "“Hilyat al-Awliya'” của Abu Nu'aym al-Asbahani, tập 3, tr. 65",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -291,8 +291,8 @@
    "tr": "Sống thanh đạm với trần gian",
    "glossaryTerms": ["topic.zuhd"],
    "backTranslation": "Detachment from the world",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -301,8 +301,8 @@
    "tr": "Một chút của trần gian làm sao nhãng nhiều điều của Đời Sau.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A little of the world distracts from many things of the Hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -311,8 +311,8 @@
    "tr": "Abu Hazim Salamah ibn Dinar nói",
    "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -321,8 +321,8 @@
    "tr": "“Hilyat al-Awliya'” của Abu Nu'aym al-Asbahani, tập 3, tr. 230",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -332,8 +332,8 @@
    "quoteTr": "Bởi vì ngươi thấy có người bận tâm với nỗi lo của người khác, đến mức còn lo lắng hơn cả chính chủ của nỗi lo ấy.",
    "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Abu Hazim, continuing his words said: “Because you see someone preoccupied with another's worry, to the point of worrying even more than the owner of that worry himself.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -342,8 +342,8 @@
    "tr": "Giữ gìn chiếc lưỡi",
    "glossaryTerms": ["topic.lisan"],
    "backTranslation": "Guarding the tongue",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -352,8 +352,8 @@
    "tr": "Tôi đã rèn luyện sự im lặng trong hai mươi năm, vậy mà vẫn chưa đạt được điều tôi mong muốn.",
    "glossaryTerms": [],
    "backTranslation": "I trained myself in silence for twenty years, and yet still have not attained what I wished.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -362,8 +362,8 @@
    "tr": "Abdullah ibn Abi Zakariyya nói",
    "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Abi Zakariyya said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -372,8 +372,8 @@
    "tr": "“Hilyat al-Awliya'” của Abu Nu'aym al-Asbahani, tập 5, tr. 149",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -382,8 +382,8 @@
    "tr": "Tận dụng cuộc đời",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -392,8 +392,8 @@
    "tr": "Cầu xin Allah che chở chúng tôi và anh khỏi mọi điều xấu. Này người anh em, nỗi buồn của trần gian không bao giờ hết, niềm vui của nó không kéo dài, và những lo toan của nó không bao giờ dứt. Vậy hãy làm việc cho bản thân để được cứu rỗi, và đừng lơ là kẻo bị hủy diệt. Chào bình an.",
    "glossaryTerms": ["w.allah","w.dunya"],
    "backTranslation": "May Allah protect us and you from every evil. O brother, the sadness of the world never ends, its joy does not last, and its worries never cease. So work for yourself in order to be saved, and do not be negligent lest you be destroyed. Peace.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -402,8 +402,8 @@
    "tr": "Sufyan al-Thawri nói",
    "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
    "backTranslation": "Sufyan al-Thawri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -412,8 +412,8 @@
    "tr": "“Hilyat al-Awliya'” của Abu Nu'aym al-Asbahani, tập 7, tr. 5",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -422,8 +422,8 @@
    "tr": "Đức tính tốt",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -432,8 +432,8 @@
    "tr": "Người ta thường nói: trong phẩm chất của các vị Nabi và những người được chọn lọc, tốt đẹp, có tấm lòng trong sạch, có ba điều: sự bao dung, sự điềm tĩnh không vội vàng, và một phần trong việc đứng dâng lễ nguyện ban đêm.",
    "glossaryTerms": [],
    "backTranslation": "People used to say: among the qualities of the prophets and the chosen, good people with pure hearts, there are three things: tolerance, calm without haste, and a share in standing in prayer at night.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -442,8 +442,8 @@
    "tr": "al-Fudayl ibn Iyad nói",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -452,8 +452,8 @@
    "tr": "“Hilyat al-Awliya'” của Abu Nu'aym al-Asbahani, tập 8, tr. 95",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -462,8 +462,8 @@
    "tr": "Lễ nguyện Salah",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -472,8 +472,8 @@
    "tr": "Chừng nào ngươi còn trong lễ nguyện Salah, ngươi đang gõ cửa của Đức Vua; và ai gõ cửa Đức Vua thì cửa sẽ được mở cho người đó.",
    "glossaryTerms": [],
    "backTranslation": "As long as you are in the Salah prayer, you are knocking at the door of the King; and whoever knocks at the King's door, the door will be opened for him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -482,8 +482,8 @@
    "tr": "Abdullah ibn Mas'ud nói",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -492,8 +492,8 @@
    "tr": "“Sifat al-Safwah” của Ibn al-Jawzi, tập 1, tr. 156",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -502,8 +502,8 @@
    "tr": "Ý chí cao",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -512,8 +512,8 @@
    "tr": "Allah, Đấng Toàn Năng và Vĩ Đại, đã lấy Thiên Đàng làm giá cho linh hồn của các ngươi, vậy đừng bán chúng cho thứ gì khác.",
    "glossaryTerms": ["w.allah","w.jannah"],
    "backTranslation": "Allah, the Almighty and Great, has made Paradise the price for your souls, so do not sell them for anything else.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -522,8 +522,8 @@
    "tr": "Muhammad ibn al-Hanafiyyah nói",
    "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn al-Hanafiyyah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -532,8 +532,8 @@
    "tr": "“Sifat al-Safwah” của Ibn al-Jawzi, tập 1, tr. 344",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -542,8 +542,8 @@
    "tr": "Sự thành tâm (Ikhlas)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -552,8 +552,8 @@
    "tr": "Mọi việc không làm vì sắc diện của Allah, Đấng Toàn Năng và Vĩ Đại, đều sẽ tan biến.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Every deed not done for the countenance of Allah, the Almighty and Great, will vanish.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -562,8 +562,8 @@
    "tr": "al-Rabi' ibn Khuthaym nói",
    "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
    "backTranslation": "al-Rabi' ibn Khuthaym said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -572,8 +572,8 @@
    "tr": "“Sifat al-Safwah” của Ibn al-Jawzi, tập 2, tr. 35",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -582,8 +582,8 @@
    "tr": "Hiểu biết về Allah",
    "glossaryTerms": ["topic.marifah"],
    "backTranslation": "Knowing Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -592,8 +592,8 @@
    "tr": "Người của trần gian đã rời khỏi trần gian mà chưa nếm được điều ngọt ngào nhất trong đó. Người ta hỏi: “Đó là gì?” Ông nói: “Là sự hiểu biết về Allah, Đấng Toàn Năng và Vĩ Đại.”",
    "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
    "backTranslation": "The people of the world left the world without tasting the sweetest thing in it. People asked: “What is that?” He said: “It is knowledge of Allah, the Almighty and Great.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -602,8 +602,8 @@
    "tr": "Malik ibn Dinar nói",
    "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
    "backTranslation": "Malik ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -612,8 +612,8 @@
    "tr": "“Sifat al-Safwah” của Ibn al-Jawzi, tập 2, tr. 167",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -622,8 +622,8 @@
    "tr": "Hành động theo kiến thức",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -632,8 +632,8 @@
    "tr": "Chúng ta đã sửa cho lời nói đúng ngữ pháp nên không còn sai, nhưng chúng ta lại sai trong việc làm mà không sửa chữa.",
    "glossaryTerms": [],
    "backTranslation": "We corrected our speech to be grammatical so we no longer err, but we err in deeds and do not correct them.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -642,8 +642,8 @@
    "tr": "Ibrahim ibn Adham nói",
    "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
    "backTranslation": "Ibrahim ibn Adham said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -652,8 +652,8 @@
    "tr": "“Sifat al-Safwah” của Ibn al-Jawzi, tập 2, tr. 337",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -662,8 +662,8 @@
    "tr": "Cảnh báo về sự tự mãn",
    "glossaryTerms": ["topic.ujb"],
    "backTranslation": "A warning against self-admiration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -672,8 +672,8 @@
    "tr": "Đủ để một người được coi là có kiến thức khi y kính sợ Allah, Đấng Toàn Năng và Vĩ Đại; và đủ để một người bị coi là ngu dốt khi y tự mãn về kiến thức của mình.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "It is enough for a person to be considered knowledgeable when he fears Allah, the Almighty and Great; and enough for a person to be considered ignorant when he is complacent about his own knowledge.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -682,8 +682,8 @@
    "tr": "Masruq ibn al-Ajda' nói",
    "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -692,8 +692,8 @@
    "tr": "“al-Zuhd” của Imam Ahmad ibn Hanbal, tr. 282",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -702,8 +702,8 @@
    "tr": "Đức tính tốt",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -712,8 +712,8 @@
    "tr": "Sau đây: ai thường xuyên nhớ đến cái chết sẽ hài lòng với chút ít của trần gian; và ai coi lời nói của mình là một phần việc làm của mình thì sẽ ít nói, trừ những điều có ích cho mình. Chào bình an.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "After this: whoever often remembers death will be content with a little of the world; and whoever considers his words part of his deeds will speak little, except for what is useful to him. Peace.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -722,8 +722,8 @@
    "tr": "Umar ibn Abd al-Aziz nói",
    "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -732,8 +732,8 @@
    "tr": "“Siyar A'lam al-Nubala'” của al-Dhahabi, tập 5, tr. 133",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -742,8 +742,8 @@
    "tr": "Sự thành tâm (Ikhlas)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -752,8 +752,8 @@
    "tr": "Biết bao việc làm nhỏ được định tâm làm cho lớn lao, và biết bao việc làm lớn bị định tâm làm cho nhỏ bé.",
    "glossaryTerms": [],
    "backTranslation": "How many small deeds the intention makes great, and how many great deeds the intention makes small.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -762,8 +762,8 @@
    "tr": "Abdullah ibn al-Mubarak nói",
    "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn al-Mubarak said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -772,8 +772,8 @@
    "tr": "“Siyar A'lam al-Nubala'” của al-Dhahabi, tập 8, tr. 400",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -782,8 +782,8 @@
    "tr": "Cầu nguyện (Du'a)",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -792,8 +792,8 @@
    "tr": "Ngươi đừng cho rằng sự đáp lời đến chậm, trong khi chính ngươi đã chặn đường của nó bằng tội lỗi.",
    "glossaryTerms": [],
    "backTranslation": "Do not think that the answer comes slowly, while you yourself have blocked its road with sins.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -802,8 +802,8 @@
    "tr": "Yahya ibn Mu'adh al-Razi nói",
    "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
    "backTranslation": "Yahya ibn Mu'adh al-Razi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -812,8 +812,8 @@
    "tr": "“Siyar A'lam al-Nubala'” của al-Dhahabi, tập 13, tr. 15",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -822,8 +822,8 @@
    "tr": "Sự thành tâm (Ikhlas)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -832,8 +832,8 @@
    "tr": "“hãy toàn tâm thờ phượng Ngài” [Al-Muzzammil: 8]: ông nói: hãy làm cho định tâm thật sự thành tâm.",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“worship Him wholeheartedly” [Al-Muzzammil: 8]: he said: make the intention truly sincere.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "humanQuotes": [
     {
@@ -853,8 +853,8 @@
    "tr": "Mujahid ibn Jabr nói",
    "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
    "backTranslation": "Mujahid ibn Jabr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -863,8 +863,8 @@
    "tr": "“al-Zuhd” của Imam Ahmad ibn Hanbal, tr. 176",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -873,8 +873,8 @@
    "tr": "Cầu nguyện (Du'a)",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -883,8 +883,8 @@
    "tr": "Lạy Allah, xin Ngài hài lòng về chúng con; và nếu Ngài không hài lòng về chúng con thì xin Ngài tha thứ cho chúng con.",
    "glossaryTerms": [],
    "backTranslation": "O Allah, please be pleased with us; and if You are not pleased with us, then please forgive us.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -893,8 +893,8 @@
    "tr": "Mutarrif ibn Abdullah nói",
    "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -903,8 +903,8 @@
    "tr": "“Lata'if al-Ma'arif” của Ibn Rajab al-Hanbali, tr. 206",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -914,8 +914,8 @@
    "quoteTr": "Ai thấy tội lỗi của mình là lớn lao thì không dám mong được hài lòng, mà điều mong mỏi cao nhất của y là được tha thứ; và ai có sự hiểu biết (về Allah) hoàn thiện thì chỉ thấy mình ở vị trí này.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Whoever sees his own sins as great does not dare to hope for approval, but his highest hope is to be forgiven; and whoever has complete knowledge (of Allah) sees himself only in this position.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -924,8 +924,8 @@
    "tr": "Sự thành tâm (Ikhlas)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -934,8 +934,8 @@
    "tr": "Tôi mong rằng mọi người học kiến thức này – ý nói các sách của ông – mà không có điều gì trong đó được quy cho tôi.",
    "glossaryTerms": [],
    "backTranslation": "I wish that people learn this knowledge – meaning his books – without anything in it being attributed to me.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "glossTr": "– ý nói các sách của ông –"
   },
@@ -945,8 +945,8 @@
    "tr": "al-Shafi'i nói",
    "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
    "backTranslation": "al-Shafi'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -955,8 +955,8 @@
    "tr": "“Siyar A'lam al-Nubala'” của al-Dhahabi, tập 10, tr. 29",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -965,8 +965,8 @@
    "tr": "Ý chí cao",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -975,8 +975,8 @@
    "tr": "Nếu ngươi có thể làm sao cho không ai vượt trước ngươi trên con đường đến với Allah thì hãy làm.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "If you can make it so that no one gets ahead of you on the road to Allah, then do it.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -985,8 +985,8 @@
    "tr": "Wuhayb ibn al-Ward nói",
    "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
    "backTranslation": "Wuhayb ibn al-Ward said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -995,8 +995,8 @@
    "tr": "“Lata'if al-Ma'arif” của Ibn Rajab al-Hanbali, tr. 244",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1005,8 +1005,8 @@
    "tr": "Sự thành tâm (Ikhlas)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1015,8 +1015,8 @@
    "tr": "Tôi thấy họ nỗ lực trong việc làm thiện tốt, và khi đã làm xong, nỗi lo lắng bao trùm lấy họ: liệu việc làm đó có được chấp nhận hay không.",
    "glossaryTerms": [],
    "backTranslation": "I saw them striving in good deeds, and when they had finished, worry enveloped them: whether that deed would be accepted or not.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1025,8 +1025,8 @@
    "tr": "Abd al-Aziz ibn Abi Rawwad nói",
    "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
    "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1035,8 +1035,8 @@
    "tr": "“Lata'if al-Ma'arif” của Ibn Rajab al-Hanbali, tr. 209",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1046,8 +1046,8 @@
    "quoteTr": "Những người tiền bối ngoan đạo nỗ lực hoàn thành, hoàn thiện và làm tốt việc làm, rồi sau đó họ lo lắng liệu nó có được chấp nhận và sợ nó bị bác bỏ.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “The pious predecessors strove to complete, perfect and do the deed well, then afterwards they worried whether it would be accepted and feared it would be rejected.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1056,8 +1056,8 @@
    "tr": "Lễ nguyện Salah",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1066,8 +1066,8 @@
    "tr": "Những người của ban đêm cảm nhận niềm vui trong đêm của họ nhiều hơn những người ham vui cảm nhận trong thú vui của họ.",
    "glossaryTerms": [],
    "backTranslation": "The people of the night feel more joy in their night than pleasure-seekers feel in their pleasures.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1076,8 +1076,8 @@
    "tr": "Abu Sulayman al-Darani nói",
    "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
    "backTranslation": "Abu Sulayman al-Darani said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1086,8 +1086,8 @@
    "tr": "“Lata'if al-Ma'arif” của Ibn Rajab al-Hanbali, tr. 324",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1097,8 +1097,8 @@
    "quoteTr": "Bởi vì Allah, Đấng Tối Cao, ban sớm cho những người thân cận của Ngài và những người tuân lệnh Ngài những làn hơi của niềm hạnh phúc Thiên Đàng và sự thư thái của nó, mà họ cảm nhận và chứng kiến bằng trái tim, điều mà lời nói không thể bao quát và dấu hiệu không thể giới hạn.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
    "backTranslation": "Ibn Rajab said: “Because Allah, the Most High, grants early to His close ones and those who obey Him breaths of the happiness of Paradise and its ease, which they feel and witness with the heart, which words cannot encompass and signs cannot limit.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1107,8 +1107,8 @@
    "tr": "Hành động theo kiến thức",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1117,8 +1117,8 @@
    "tr": "Người có kiến thức thì nhiều, nhưng người thông thái thì ít.",
    "glossaryTerms": [],
    "backTranslation": "People with knowledge are many, but wise people are few.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1127,8 +1127,8 @@
    "tr": "al-Fudayl ibn Iyad nói",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1137,8 +1137,8 @@
    "tr": "“Lata'if al-Ma'arif” của Ibn Rajab al-Hanbali, tr. 84",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1148,8 +1148,8 @@
    "quoteTr": "Sự khôn ngoan là kiến thức hữu ích được theo sau bởi việc làm thiện tốt; đó là ánh sáng được đặt vào trái tim, nhờ đó người ta hiểu được ý nghĩa của kiến thức được ban xuống từ trời, và nó thúc giục người ta làm theo và thực hành nó.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Wisdom is useful knowledge followed by good deeds; it is a light placed into the heart, thanks to which one understands the meaning of the knowledge sent down from heaven, and it urges one to follow and practise it.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   }
  ]

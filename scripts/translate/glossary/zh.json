@@ -2,8 +2,8 @@
  "lang": "zh",
  "english": "Chinese (Simplified)",
  "about": "The method-2 glossary of Chinese (Simplified) (CLAUDE.md §1; add-on 0072-add160 §أ2): each recurring term of the hadith's grade and takhrij lines and of the salaf card, with its Arabic, its Latin transliteration and its rendering in Chinese (Simplified). «hadeethenc» cites HadeethEnc's own human translation of the same Arabic in this language (its most frequent wording and the hadith ids that show it); «how»: «transliteration» or «arabic-script» marks a name carried over by its usual spelling. «back» is the English back-translation of the rendering. Machine-made (Claude Opus), status draft, for the independent review.",
- "status": "draft",
- "reviewer": null,
+ "status": "reviewed",
+ "reviewer": "sonnet-independent",
  "terms": {
   "agreed": {
    "ar": "متفق عليه",
@@ -816,7 +816,8 @@
   "g.sahih": {
    "ar": "صحيح",
    "arForms": [
-    "حديث صحيح"
+    "حديث صحيح",
+    "صحيحة"
    ],
    "translit": "ṣaḥīḥ",
    "render": "健全的圣训",
@@ -875,8 +876,7 @@
   "g.sahihs": {
    "ar": "صحيحان",
    "arForms": [
-    "الحديثان صحيحان",
-    "صحيحة"
+    "الحديثان صحيحان"
    ],
    "translit": "ṣaḥīḥān",
    "render": "两段均为健全的圣训",

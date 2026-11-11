@@ -11,8 +11,8 @@
    "tr": "Paroles des pieux prédécesseurs",
    "glossaryTerms": ["label.title"],
    "backTranslation": "From the sayings of the Salaf",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -21,8 +21,8 @@
    "tr": "al-Maktabah al-Shamilah",
    "glossaryTerms": ["label.shamela"],
    "backTranslation": "al-Maktabah al-Shamilah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -31,8 +31,8 @@
    "tr": "Chaîne établie",
    "glossaryTerms": ["label.proof"],
    "backTranslation": "The chain is established",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -41,8 +41,8 @@
    "tr": "Explication",
    "glossaryTerms": ["label.explain"],
    "backTranslation": "Explanation",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -51,8 +51,8 @@
    "tr": "Le repentir",
    "glossaryTerms": ["topic.tawbah"],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -61,8 +61,8 @@
    "tr": "« Il n'est pas un péché dont je ne connaisse le repentir. » On lui demanda : « Ô Abû ʿAbd Ar-Raḥmân, et quel est son repentir ? » Il répondit : « Que tu le délaisses, puis que tu n'y reviennes plus. »",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“There is no sin whose repentance I do not know.” He was asked: “O Abu Abd al-Rahman, and what is its repentance?” He answered: “That you abandon it, then that you no longer return to it.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -71,8 +71,8 @@
    "tr": "Awf ibn Malik a dit",
    "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
    "backTranslation": "Awf ibn Malik said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -81,8 +81,8 @@
    "tr": "« al-Zuhd » de Imam Ahmad ibn Hanbal, p. 165",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -91,8 +91,8 @@
    "tr": "L'invocation",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -101,8 +101,8 @@
    "tr": "L'invocation d'un frère pour son frère, pour l'amour d'Allah le Puissant et Majestueux, est exaucée.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The invocation of a brother for his brother, for the love of Allah the Mighty and Majestic, is answered.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -111,8 +111,8 @@
    "tr": "Abu Bakr al-Siddiq a dit",
    "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
    "backTranslation": "Abu Bakr al-Siddiq said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -121,8 +121,8 @@
    "tr": "« al-Zuhd » de Imam Ahmad ibn Hanbal, p. 92",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -131,8 +131,8 @@
    "tr": "Le bon comportement",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -141,8 +141,8 @@
    "tr": "Il suffit comme mensonge à un homme de raconter tout ce qu'il entend.",
    "glossaryTerms": [],
    "backTranslation": "It suffices as a lie for a man to relate everything he hears.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -151,8 +151,8 @@
    "tr": "Abdullah ibn Mas'ud a dit",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -161,8 +161,8 @@
    "tr": "« al-Zuhd » de Imam Ahmad ibn Hanbal, p. 134",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -171,8 +171,8 @@
    "tr": "Profiter de sa vie",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -181,8 +181,8 @@
    "tr": "Lorsque tu arrives au matin, n'attends pas le soir, et lorsque tu arrives au soir, n'attends pas le matin. Prends de ta santé pour ta maladie, et de ta vie pour ta mort.",
    "glossaryTerms": [],
    "backTranslation": "When you reach the morning, do not wait for the evening, and when you reach the evening, do not wait for the morning. Take from your health for your illness, and from your life for your death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -191,8 +191,8 @@
    "tr": "Abdullah ibn Umar a dit",
    "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Umar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -201,8 +201,8 @@
    "tr": "« Hilyat al-Awliya' » de Abu Nu'aym al-Asbahani, t. 3, p. 301",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -211,8 +211,8 @@
    "tr": "Le bon comportement",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -221,8 +221,8 @@
    "tr": "Je n'ai jamais rien dit sous la colère que j'aie ensuite regretté une fois apaisé.",
    "glossaryTerms": [],
    "backTranslation": "I never said anything under anger that I then regretted once calmed.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -231,8 +231,8 @@
    "tr": "Muwarriq al-'Ijli a dit",
    "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
    "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -241,8 +241,8 @@
    "tr": "« al-Zuhd » de Imam Ahmad ibn Hanbal, p. 247",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -251,8 +251,8 @@
    "tr": "La gratitude",
    "glossaryTerms": ["topic.shukr"],
    "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -261,8 +261,8 @@
    "tr": "Les droits d'Allah le Très-Haut sont trop grands pour que les serviteurs s'en acquittent, et les bienfaits d'Allah sont trop nombreux pour être comptés ; mais commencez la journée en vous repentant et finissez-la en vous repentant.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The rights of Allah the Most High are too great for the servants to fulfil them, and Allah's blessings are too numerous to be counted; but begin the day repenting and end it repenting.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -271,8 +271,8 @@
    "tr": "Talq ibn Habib a dit",
    "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
    "backTranslation": "Talq ibn Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -281,8 +281,8 @@
    "tr": "« Hilyat al-Awliya' » de Abu Nu'aym al-Asbahani, t. 3, p. 65",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -291,8 +291,8 @@
    "tr": "Le détachement du bas-monde",
    "glossaryTerms": ["topic.zuhd"],
    "backTranslation": "Detachment from the world",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -301,8 +301,8 @@
    "tr": "Un peu de ce monde détourne de beaucoup de l'au-delà.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A little of this world turns one away from much of the hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -311,8 +311,8 @@
    "tr": "Abu Hazim Salamah ibn Dinar a dit",
    "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -321,8 +321,8 @@
    "tr": "« Hilyat al-Awliya' » de Abu Nu'aym al-Asbahani, t. 3, p. 230",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -332,8 +332,8 @@
    "quoteTr": "Car tu trouves l'homme qui s'occupe du souci d'autrui au point de s'en préoccuper davantage que celui qui en est touché ne se préoccupe du sien.",
    "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Abu Hazim, continuing his words said: “For you find the man who occupies himself with another's worry to the point of being more preoccupied with it than the one affected by it is with his own.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -342,8 +342,8 @@
    "tr": "Préserver sa langue",
    "glossaryTerms": ["topic.lisan"],
    "backTranslation": "Guarding the tongue",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -352,8 +352,8 @@
    "tr": "Je me suis exercé au silence pendant vingt ans, sans parvenir à ce que je voulais.",
    "glossaryTerms": [],
    "backTranslation": "I trained myself in silence for twenty years without reaching what I wanted.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -362,8 +362,8 @@
    "tr": "Abdullah ibn Abi Zakariyya a dit",
    "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Abi Zakariyya said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -372,8 +372,8 @@
    "tr": "« Hilyat al-Awliya' » de Abu Nu'aym al-Asbahani, t. 5, p. 149",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -382,8 +382,8 @@
    "tr": "Profiter de sa vie",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -392,8 +392,8 @@
    "tr": "Qu'Allah nous préserve, nous et toi, de tout mal. Mon frère, la tristesse de ce monde ne s'épuise pas, sa joie ne dure pas, et ses soucis ne finissent pas. Œuvre donc pour toi-même afin d'être sauvé, et ne te relâche pas, de peur de périr. Paix sur toi.",
    "glossaryTerms": ["w.allah","w.dunya"],
    "backTranslation": "May Allah preserve us and you from all evil. My brother, the sadness of this world does not run out, its joy does not last, and its worries do not end. So work for yourself in order to be saved, and do not slacken, for fear of perishing. Peace upon you.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -402,8 +402,8 @@
    "tr": "Sufyan al-Thawri a dit",
    "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
    "backTranslation": "Sufyan al-Thawri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -412,8 +412,8 @@
    "tr": "« Hilyat al-Awliya' » de Abu Nu'aym al-Asbahani, t. 7, p. 5",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -422,8 +422,8 @@
    "tr": "Le bon comportement",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -432,8 +432,8 @@
    "tr": "On disait : parmi les qualités des prophètes et des élus vertueux, aux cœurs purs, il en est trois : la mansuétude, la patience sans précipitation, et une part de prière nocturne.",
    "glossaryTerms": [],
    "backTranslation": "It used to be said: among the qualities of the prophets and the virtuous chosen ones, with pure hearts, there are three: gentleness, patience without haste, and a share of night prayer.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -442,8 +442,8 @@
    "tr": "al-Fudayl ibn Iyad a dit",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -452,8 +452,8 @@
    "tr": "« Hilyat al-Awliya' » de Abu Nu'aym al-Asbahani, t. 8, p. 95",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -462,8 +462,8 @@
    "tr": "La prière",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -472,8 +472,8 @@
    "tr": "Tant que tu es en prière, tu frappes à la porte du Roi, et celui qui frappe à la porte du Roi, elle lui est ouverte.",
    "glossaryTerms": [],
    "backTranslation": "As long as you are in prayer, you are knocking at the door of the King, and whoever knocks at the door of the King, it is opened to him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -482,8 +482,8 @@
    "tr": "Abdullah ibn Mas'ud a dit",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -492,8 +492,8 @@
    "tr": "« Sifat al-Safwah » de Ibn al-Jawzi, t. 1, p. 156",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -502,8 +502,8 @@
    "tr": "La détermination",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -512,8 +512,8 @@
    "tr": "Allah le Puissant et Majestueux a fait du Paradis le prix de vos âmes ; ne les vendez donc pour rien d'autre.",
    "glossaryTerms": ["w.allah","w.jannah"],
    "backTranslation": "Allah the Mighty and Majestic has made Paradise the price of your souls; so do not sell them for anything else.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -522,8 +522,8 @@
    "tr": "Muhammad ibn al-Hanafiyyah a dit",
    "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn al-Hanafiyyah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -532,8 +532,8 @@
    "tr": "« Sifat al-Safwah » de Ibn al-Jawzi, t. 1, p. 344",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -542,8 +542,8 @@
    "tr": "La sincérité",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -552,8 +552,8 @@
    "tr": "Tout ce qui n'est pas fait pour le Visage d'Allah le Puissant et Majestueux s'évanouit.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Everything that is not done for the Face of Allah the Mighty and Majestic fades away.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -562,8 +562,8 @@
    "tr": "al-Rabi' ibn Khuthaym a dit",
    "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
    "backTranslation": "al-Rabi' ibn Khuthaym said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -572,8 +572,8 @@
    "tr": "« Sifat al-Safwah » de Ibn al-Jawzi, t. 2, p. 35",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -582,8 +582,8 @@
    "tr": "Connaître Allah",
    "glossaryTerms": ["topic.marifah"],
    "backTranslation": "Knowing Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -592,8 +592,8 @@
    "tr": "Les gens de ce monde l'ont quitté sans goûter la meilleure chose qui s'y trouve. On demanda : « Et quelle est-elle ? » Il répondit : « La connaissance d'Allah le Puissant et Majestueux. »",
    "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
    "backTranslation": "The people of this world left it without tasting the best thing that is in it. It was asked: “And what is it?” He answered: “The knowledge of Allah the Mighty and Majestic.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -602,8 +602,8 @@
    "tr": "Malik ibn Dinar a dit",
    "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
    "backTranslation": "Malik ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -612,8 +612,8 @@
    "tr": "« Sifat al-Safwah » de Ibn al-Jawzi, t. 2, p. 167",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -622,8 +622,8 @@
    "tr": "Mettre la science en pratique",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -632,8 +632,8 @@
    "tr": "Nous avons rendu notre langage correct, si bien que nous ne faisons plus de fautes ; mais nous avons fait des fautes dans nos actes, et nous ne les corrigeons pas.",
    "glossaryTerms": [],
    "backTranslation": "We made our language correct, so that we no longer make mistakes; but we made mistakes in our deeds, and we do not correct them.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -642,8 +642,8 @@
    "tr": "Ibrahim ibn Adham a dit",
    "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
    "backTranslation": "Ibrahim ibn Adham said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -652,8 +652,8 @@
    "tr": "« Sifat al-Safwah » de Ibn al-Jawzi, t. 2, p. 337",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -662,8 +662,8 @@
    "tr": "Mise en garde contre l'autosatisfaction",
    "glossaryTerms": ["topic.ujb"],
    "backTranslation": "A warning against self-admiration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -672,8 +672,8 @@
    "tr": "Il suffit comme science à un homme de craindre Allah le Puissant et Majestueux, et il suffit comme ignorance à un homme d'être émerveillé par sa propre science.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "It suffices as knowledge for a man to fear Allah the Mighty and Majestic, and it suffices as ignorance for a man to be amazed by his own knowledge.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -682,8 +682,8 @@
    "tr": "Masruq ibn al-Ajda' a dit",
    "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -692,8 +692,8 @@
    "tr": "« al-Zuhd » de Imam Ahmad ibn Hanbal, p. 282",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -702,8 +702,8 @@
    "tr": "Le bon comportement",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -712,8 +712,8 @@
    "tr": "Ceci dit : celui qui se rappelle souvent la mort se contente de peu de ce monde, et celui qui compte ses paroles parmi ses actes parle peu, sauf de ce qui lui est utile. Paix sur toi.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "That said: whoever often remembers death is content with little of this world, and whoever counts his words among his deeds speaks little, except about what is useful to him. Peace upon you.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -722,8 +722,8 @@
    "tr": "Umar ibn Abd al-Aziz a dit",
    "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -732,8 +732,8 @@
    "tr": "« Siyar A'lam al-Nubala' » de al-Dhahabi, t. 5, p. 133",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -742,8 +742,8 @@
    "tr": "La sincérité",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -752,8 +752,8 @@
    "tr": "Que d'œuvres petites l'intention rend grandes, et que d'œuvres grandes l'intention rend petites.",
    "glossaryTerms": [],
    "backTranslation": "How many small works the intention makes great, and how many great works the intention makes small.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -762,8 +762,8 @@
    "tr": "Abdullah ibn al-Mubarak a dit",
    "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn al-Mubarak said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -772,8 +772,8 @@
    "tr": "« Siyar A'lam al-Nubala' » de al-Dhahabi, t. 8, p. 400",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -782,8 +782,8 @@
    "tr": "L'invocation",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -792,8 +792,8 @@
    "tr": "Ne trouve pas la réponse lente à venir, alors que tu lui as barré la route par les péchés.",
    "glossaryTerms": [],
    "backTranslation": "Do not find the answer slow to come, when you have blocked its road with sins.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -802,8 +802,8 @@
    "tr": "Yahya ibn Mu'adh al-Razi a dit",
    "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
    "backTranslation": "Yahya ibn Mu'adh al-Razi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -812,8 +812,8 @@
    "tr": "« Siyar A'lam al-Nubala' » de al-Dhahabi, t. 13, p. 15",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -822,8 +822,8 @@
    "tr": "La sincérité",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -832,8 +832,8 @@
    "tr": "« voue-toi exclusivement à Son adoration » [Al-Muzzammil : 8] : il a dit : rends ton intention parfaitement sincère.",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“devote yourself exclusively to His worship” [Al-Muzzammil: 8]: he said: make your intention perfectly sincere.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "humanQuotes": [
     {
@@ -853,8 +853,8 @@
    "tr": "Mujahid ibn Jabr a dit",
    "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
    "backTranslation": "Mujahid ibn Jabr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -863,8 +863,8 @@
    "tr": "« al-Zuhd » de Imam Ahmad ibn Hanbal, p. 176",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -873,8 +873,8 @@
    "tr": "L'invocation",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -883,8 +883,8 @@
    "tr": "Ô Allah, agrée-nous ; et si Tu ne nous agrées pas, alors pardonne-nous.",
    "glossaryTerms": [],
    "backTranslation": "O Allah, be pleased with us; and if You are not pleased with us, then pardon us.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -893,8 +893,8 @@
    "tr": "Mutarrif ibn Abdullah a dit",
    "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -903,8 +903,8 @@
    "tr": "« Lata'if al-Ma'arif » de Ibn Rajab al-Hanbali, p. 206",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -914,8 +914,8 @@
    "quoteTr": "Celui dont les péchés sont grands à ses propres yeux n'espère pas l'agrément ; tout son espoir est d'obtenir le pardon. Et celui dont la connaissance (d'Allah) est parfaite ne se voit qu'à ce rang.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “He whose sins are great in his own eyes does not hope for approval; all his hope is to obtain pardon. And he whose knowledge (of Allah) is perfect sees himself only at this rank.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -924,18 +924,18 @@
    "tr": "La sincérité",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
    "id": "salaf-23.text",
    "ar": "وددت أن الناس تعلموا هذا العلم -يعني: كتبه- على أن لا ينسب إلي منه شيء",
-   "tr": "J'aurais aimé que les gens apprennent cette science – c'est-à-dire ses livres – sans que rien n'en me soit attribué.",
+   "tr": "J'aurais aimé que les gens apprennent cette science – c'est-à-dire ses livres – sans que rien m'en soit attribué.",
    "glossaryTerms": [],
    "backTranslation": "I would have liked people to learn this knowledge – that is, his books – without anything of it being attributed to me.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "glossTr": "– c'est-à-dire ses livres –"
   },
@@ -945,8 +945,8 @@
    "tr": "al-Shafi'i a dit",
    "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
    "backTranslation": "al-Shafi'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -955,8 +955,8 @@
    "tr": "« Siyar A'lam al-Nubala' » de al-Dhahabi, t. 10, p. 29",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -965,8 +965,8 @@
    "tr": "La détermination",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -975,8 +975,8 @@
    "tr": "Si tu peux faire en sorte que personne ne te devance auprès d'Allah, alors fais-le.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "If you can make it so that no one gets ahead of you to Allah, then do it.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -985,8 +985,8 @@
    "tr": "Wuhayb ibn al-Ward a dit",
    "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
    "backTranslation": "Wuhayb ibn al-Ward said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -995,8 +995,8 @@
    "tr": "« Lata'if al-Ma'arif » de Ibn Rajab al-Hanbali, p. 244",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1005,8 +1005,8 @@
    "tr": "La sincérité",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1015,8 +1015,8 @@
    "tr": "Je les ai vus s'efforcer dans les bonnes œuvres ; puis, une fois qu'ils les avaient accomplies, l'inquiétude les envahissait : seraient-elles acceptées d'eux ou non ?",
    "glossaryTerms": [],
    "backTranslation": "I saw them strive in good works; then, once they had accomplished them, worry would overwhelm them: would they be accepted from them or not?",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1025,8 +1025,8 @@
    "tr": "Abd al-Aziz ibn Abi Rawwad a dit",
    "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
    "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1035,8 +1035,8 @@
    "tr": "« Lata'if al-Ma'arif » de Ibn Rajab al-Hanbali, p. 209",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1046,8 +1046,8 @@
    "quoteTr": "Les pieux prédécesseurs s'efforçaient d'accomplir l'œuvre, de la parfaire et de la soigner, puis ils se souciaient de son acceptation et craignaient qu'elle soit rejetée.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “The pious predecessors strove to accomplish the work, to perfect it and to take care over it, then they were concerned about its acceptance and feared it would be rejected.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1056,8 +1056,8 @@
    "tr": "La prière",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1066,8 +1066,8 @@
    "tr": "Les gens de la nuit trouvent plus de délice dans leur nuit que les gens du divertissement dans leur divertissement.",
    "glossaryTerms": [],
    "backTranslation": "The people of the night find more delight in their night than the people of entertainment in their entertainment.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1076,8 +1076,8 @@
    "tr": "Abu Sulayman al-Darani a dit",
    "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
    "backTranslation": "Abu Sulayman al-Darani said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1086,8 +1086,8 @@
    "tr": "« Lata'if al-Ma'arif » de Ibn Rajab al-Hanbali, p. 324",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1097,8 +1097,8 @@
    "quoteTr": "Car Allah le Très-Haut accorde sans tarder à Ses alliés et à ceux qui Lui obéissent des souffles des délices du Paradis et de sa douceur, qu'ils trouvent et contemplent dans leurs cœurs, au-delà de ce que les mots peuvent embrasser et de ce qu'un signe peut cerner.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
    "backTranslation": "Ibn Rajab said: “For Allah the Most High grants without delay to His allies and to those who obey Him breaths of the delights of Paradise and its sweetness, which they find and contemplate in their hearts, beyond what words can embrace and what a sign can grasp.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1107,8 +1107,8 @@
    "tr": "Mettre la science en pratique",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1117,8 +1117,8 @@
    "tr": "Les savants sont nombreux, mais les sages sont peu nombreux.",
    "glossaryTerms": [],
    "backTranslation": "The scholars are numerous, but the wise are few.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1127,8 +1127,8 @@
    "tr": "al-Fudayl ibn Iyad a dit",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1137,8 +1137,8 @@
    "tr": "« Lata'if al-Ma'arif » de Ibn Rajab al-Hanbali, p. 84",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1148,8 +1148,8 @@
    "quoteTr": "La sagesse est la science utile suivie de l'œuvre vertueuse ; c'est une lumière jetée dans le cœur, par laquelle on comprend le sens de la science descendue du ciel, et qui incite à la suivre et à la mettre en pratique.",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Wisdom is useful knowledge followed by virtuous work; it is a light cast into the heart, by which one understands the meaning of the knowledge descended from the sky, and which urges one to follow it and put it into practice.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   }
  ]

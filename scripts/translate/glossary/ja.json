@@ -2,8 +2,8 @@
  "lang": "ja",
  "english": "Japanese",
  "about": "The method-2 glossary of Japanese (CLAUDE.md §1; add-on 0072-add160 §أ2): each recurring term of the hadith's grade and takhrij lines and of the salaf card, with its Arabic, its Latin transliteration and its rendering in Japanese. «hadeethenc» cites HadeethEnc's own human translation of the same Arabic in this language (its most frequent wording and the hadith ids that show it); «how»: «transliteration» or «arabic-script» marks a name carried over by its usual spelling. «back» is the English back-translation of the rendering. Machine-made (Claude Opus), status draft, for the independent review.",
- "status": "draft",
- "reviewer": null,
+ "status": "reviewed",
+ "reviewer": "sonnet-independent",
  "terms": {
   "agreed": {
    "ar": "متفق عليه",
@@ -551,8 +551,8 @@
   "mod.notMuslim": {
    "ar": "دون مسلم",
    "translit": "dūn Muslim",
-   "render": "ムスリムは除く",
-   "back": "not Muslim"
+   "render": "ムスリムは収録していない",
+   "back": "not narrated by Muslim"
   },
   "mod.manyWordings": {
    "ar": "له ألفاظ عديدة",
@@ -659,31 +659,32 @@
   "ra.m": {
    "ar": "رضي الله عنه",
    "translit": "raḍiya Allāhu ʿanh",
-   "render": "アッラーのご満悦あれ",
+   "render": "彼にアッラーのご満悦あれ",
    "back": "may Allah be pleased with him"
   },
   "ra.f": {
    "ar": "رضي الله عنها",
    "translit": "raḍiya Allāhu ʿanhā",
-   "render": "アッラーが彼女にご満悦されますように",
+   "render": "彼女にアッラーのご満悦あれ",
    "back": "may Allah be pleased with her"
   },
   "ra.d": {
    "ar": "رضي الله عنهما",
    "translit": "raḍiya Allāhu ʿanhumā",
-   "render": "アッラーが彼ら二人にご満悦されますように",
+   "render": "彼ら二人にアッラーのご満悦あれ",
    "back": "may Allah be pleased with them both"
   },
   "ra.p": {
    "ar": "رضي الله عنهم",
    "translit": "raḍiya Allāhu ʿanhum",
-   "render": "アッラーが彼らにご満悦されますように",
+   "render": "彼らにアッラーのご満悦あれ",
    "back": "may Allah be pleased with them"
   },
   "g.sahih": {
    "ar": "صحيح",
    "arForms": [
-    "حديث صحيح"
+    "حديث صحيح",
+    "صحيحة"
    ],
    "translit": "ṣaḥīḥ",
    "render": "真正（サヒーフ）",
@@ -733,8 +734,7 @@
   "g.sahihs": {
    "ar": "صحيحان",
    "arForms": [
-    "الحديثان صحيحان",
-    "صحيحة"
+    "الحديثان صحيحان"
    ],
    "translit": "ṣaḥīḥān",
    "render": "両方とも真正",

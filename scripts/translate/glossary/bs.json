@@ -2,8 +2,8 @@
  "lang": "bs",
  "english": "Bosnian",
  "about": "The method-2 glossary of Bosnian (CLAUDE.md §1; add-on 0072-add160 §أ2): each recurring term of the hadith's grade and takhrij lines and of the salaf card, with its Arabic, its Latin transliteration and its rendering in Bosnian. «hadeethenc» cites HadeethEnc's own human translation of the same Arabic in this language (its most frequent wording and the hadith ids that show it); «how»: «transliteration» or «arabic-script» marks a name carried over by its usual spelling. «back» is the English back-translation of the rendering. Machine-made (Claude Opus), status draft, for the independent review.",
- "status": "draft",
- "reviewer": null,
+ "status": "reviewed",
+ "reviewer": "sonnet-independent",
  "terms": {
   "agreed": {
    "ar": "متفق عليه",
@@ -703,8 +703,8 @@
   "mod.notMuslim": {
    "ar": "دون مسلم",
    "translit": "dūn Muslim",
-   "render": "ne i Muslim",
-   "back": "not Muslim"
+   "render": "Muslim ga ne bilježi",
+   "back": "not narrated by Muslim"
   },
   "mod.manyWordings": {
    "ar": "له ألفاظ عديدة",
@@ -835,7 +835,8 @@
   "g.sahih": {
    "ar": "صحيح",
    "arForms": [
-    "حديث صحيح"
+    "حديث صحيح",
+    "صحيحة"
    ],
    "translit": "ṣaḥīḥ",
    "render": "Vjerodostojan (sahih)",
@@ -885,8 +886,7 @@
   "g.sahihs": {
    "ar": "صحيحان",
    "arForms": [
-    "الحديثان صحيحان",
-    "صحيحة"
+    "الحديثان صحيحان"
    ],
    "translit": "ṣaḥīḥān",
    "render": "Oba su vjerodostojna (sahih)",
@@ -1976,7 +1976,7 @@
    "ar": [
     "وصله"
    ],
-   "t": "{list} ga bilježe s povezanim lancem prenosilaca",
+   "t": "s povezanim lancem prenosilaca ga bilježi {list}",
    "back": "{list} narrated it with a connected chain"
   },
   "basisIn": {

@@ -5,7 +5,7 @@
 //   - the Arabic of every row is the Arabic of our data now, byte for byte;
 //   - the checker (scripts/translate/check.mjs) passes: the glossary's renderings, no Latin in a language not written
 //     in it, the quoted words of a hadith kept, the quoted ayah given by its human translation;
-//   - every row is marked machine, a draft with no reviewer, with its back-translation;
+//   - every row is marked machine, a draft with no reviewer or reviewed by the independent model, with its back-translation;
 //   - no text of an ayah or a hadith is machine translated;
 //   - the count of barriers it closes is the audit's own (scripts/translate/closes.mjs against lang-barrier.mjs).
 import fs from 'node:fs'
@@ -47,8 +47,12 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
         expect(d.lang).toBe(l)
         for (const r of d.rows as Row[]) {
           expect(r.mark, `${l} ${set} ${r.id}`).toBe('machine')
-          expect(r.status).toBe('draft')
-          expect(r.reviewer).toBeNull()
+          // a draft has no reviewer; a row the independent model reviewed carries its name (the machine mark stays)
+          if (r.status === 'draft') expect(r.reviewer).toBeNull()
+          else {
+            expect(r.status).toBe('reviewed')
+            expect(r.reviewer).toBe('sonnet-independent')
+          }
           expect(r.tr.trim().length).toBeGreaterThan(0)
           expect(r.backTranslation.trim().length).toBeGreaterThan(0)
           // a term the language writes as Arabic does («حسن» in Urdu) may stand as it is; any other row says it anew

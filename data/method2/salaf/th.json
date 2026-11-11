@@ -11,8 +11,8 @@
    "tr": "จากคำกล่าวของชาวสะลัฟ",
    "glossaryTerms": ["label.title"],
    "backTranslation": "From the sayings of the Salaf",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -21,8 +21,8 @@
    "tr": "อัล-มักตะบะฮ์ อัช-ชามิละฮ์",
    "glossaryTerms": ["label.shamela"],
    "backTranslation": "al-Maktabah al-Shamilah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -31,8 +31,8 @@
    "tr": "สายรายงานมั่นคง",
    "glossaryTerms": ["label.proof"],
    "backTranslation": "The chain is established",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -41,8 +41,8 @@
    "tr": "คำอธิบาย",
    "glossaryTerms": ["label.explain"],
    "backTranslation": "Explanation",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -51,8 +51,8 @@
    "tr": "การกลับเนื้อกลับตัว (เตาบะฮ์)",
    "glossaryTerms": ["topic.tawbah"],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -61,8 +61,8 @@
    "tr": "“ไม่มีบาปใดเลยที่ฉันไม่รู้วิธีการเตาบะฮ์จากมัน” มีคนถามเขาว่า “โอ้ อบูอับดุรเราะห์มาน แล้วการเตาบะฮ์จากมันคืออะไร?” เขาตอบว่า “คือการที่ท่านละทิ้งมัน แล้วไม่หวนกลับไปหามันอีก”",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“There is no sin at all for which I do not know the way of repenting from it.” Someone asked him: “O Abu Abdur-Rahman, then what is the repentance from it?” He answered: “It is that you abandon it, then do not return to it again.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -71,8 +71,8 @@
    "tr": "เอาฟ์ บิน มาลิก กล่าวว่า",
    "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
    "backTranslation": "Awf ibn Malik said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -81,8 +81,8 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 165",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -91,8 +91,8 @@
    "tr": "การขอดุอาอ์",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -101,8 +101,8 @@
    "tr": "แท้จริงดุอาอ์ของพี่น้องที่ขอให้แก่พี่น้องของเขาเพื่ออัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่ จะได้รับการตอบรับ",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Indeed the supplication of a brother made for his brother for the sake of Allah, the Mighty and Great, will be answered.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -111,8 +111,8 @@
    "tr": "อบูบักร์ อัศ-ศิดดีก กล่าวว่า",
    "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
    "backTranslation": "Abu Bakr al-Siddiq said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -121,8 +121,8 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 92",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -131,8 +131,8 @@
    "tr": "มารยาทที่ดีงาม",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -141,8 +141,8 @@
    "tr": "เพียงพอแล้วที่คนหนึ่งจะถูกนับว่าโกหก เมื่อเขาเล่าทุกสิ่งที่เขาได้ยิน",
    "glossaryTerms": [],
    "backTranslation": "It is enough for a person to be counted as lying when he tells everything he hears.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -151,8 +151,8 @@
    "tr": "อับดุลลอฮ์ บิน มัสอูด กล่าวว่า",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -161,8 +161,8 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 134",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -171,8 +171,8 @@
    "tr": "การใช้ชีวิตให้คุ้มค่า",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -181,8 +181,8 @@
    "tr": "เมื่อท่านอยู่ในยามเช้า ก็อย่ารอยามเย็น และเมื่อท่านอยู่ในยามเย็น ก็อย่ารอยามเช้า จงเก็บเกี่ยวจากสุขภาพของท่านเพื่อยามเจ็บป่วย และจากชีวิตของท่านเพื่อความตายของท่าน",
    "glossaryTerms": [],
    "backTranslation": "When you are in the morning, do not wait for the evening, and when you are in the evening, do not wait for the morning. Harvest from your health for the time of illness, and from your life for your death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -191,8 +191,8 @@
    "tr": "อับดุลลอฮ์ บิน อุมัร กล่าวว่า",
    "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Umar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -201,8 +201,8 @@
    "tr": "“หิลยะตุลเอาลิยาอ์” โดย อบูนุอัยม์ อัล-อัศบะฮานีย์ เล่ม 3 หน้า 301",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -211,8 +211,8 @@
    "tr": "มารยาทที่ดีงาม",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -221,8 +221,8 @@
    "tr": "ฉันไม่เคยพูดสิ่งใดในขณะโกรธแล้วต้องเสียใจภายหลังเมื่อใจสงบ",
    "glossaryTerms": [],
    "backTranslation": "I have never said anything while angry and then had to regret it afterwards when my heart was calm.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -231,8 +231,8 @@
    "tr": "มุวัรริก อัล-อิจญ์ลีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
    "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -241,8 +241,8 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 247",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -251,8 +251,8 @@
    "tr": "การขอบคุณ",
    "glossaryTerms": ["topic.shukr"],
    "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -261,8 +261,8 @@
    "tr": "สิทธิของอัลลอฮ์ ผู้ทรงสูงส่ง ยิ่งใหญ่เกินกว่าที่บ่าวทั้งหลายจะปฏิบัติได้ครบ และความโปรดปรานของอัลลอฮ์ก็มากเกินกว่าจะนับได้ แต่พวกท่านจงเข้าสู่ยามเช้าด้วยการเตาบะฮ์ และเข้าสู่ยามเย็นด้วยการเตาบะฮ์",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The rights of Allah, the Most High, are greater than the servants can completely fulfil, and the favours of Allah are more than can be counted; but enter the morning repenting and enter the evening repenting.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -271,8 +271,8 @@
    "tr": "ฏ็อลก์ บิน หะบีบ กล่าวว่า",
    "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
    "backTranslation": "Talq ibn Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -281,8 +281,8 @@
    "tr": "“หิลยะตุลเอาลิยาอ์” โดย อบูนุอัยม์ อัล-อัศบะฮานีย์ เล่ม 3 หน้า 65",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -291,8 +291,8 @@
    "tr": "การสมถะต่อดุนยา",
    "glossaryTerms": ["topic.zuhd"],
    "backTranslation": "Detachment from the world",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -301,8 +301,8 @@
    "tr": "ดุนยาเพียงเล็กน้อย ทำให้คนหันเหจากอาคิเราะฮ์อันมากมาย",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "A small amount of the world makes a person turn away from the abundant hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -311,8 +311,8 @@
    "tr": "อบูหาซิม สะละมะฮ์ บิน ดีนาร กล่าวว่า",
    "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -321,8 +321,8 @@
    "tr": "“หิลยะตุลเอาลิยาอ์” โดย อบูนุอัยม์ อัล-อัศบะฮานีย์ เล่ม 3 หน้า 230",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -332,8 +332,8 @@
    "quoteTr": "เพราะท่านจะพบคนที่ทำให้ตัวเองวุ่นวายกับความกังวลของผู้อื่น จนกระทั่งเขากังวลมากยิ่งกว่าเจ้าของความกังวลนั้นเสียอีก",
    "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Abu Hazim, continuing his words said: “Because you will find a person who busies himself with another's worry, until he worries even more than the owner of that worry.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -342,8 +342,8 @@
    "tr": "การรักษาลิ้น",
    "glossaryTerms": ["topic.lisan"],
    "backTranslation": "Guarding the tongue",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -352,8 +352,8 @@
    "tr": "ฉันฝึกความเงียบมายี่สิบปี แต่ก็ยังไม่สามารถไปถึงสิ่งที่ฉันต้องการได้",
    "glossaryTerms": [],
    "backTranslation": "I practised silence for twenty years, but still could not reach what I wanted.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -362,8 +362,8 @@
    "tr": "อับดุลลอฮ์ บิน อบีซะกะริยา กล่าวว่า",
    "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Abi Zakariyya said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -372,8 +372,8 @@
    "tr": "“หิลยะตุลเอาลิยาอ์” โดย อบูนุอัยม์ อัล-อัศบะฮานีย์ เล่ม 5 หน้า 149",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -382,8 +382,8 @@
    "tr": "การใช้ชีวิตให้คุ้มค่า",
    "glossaryTerms": ["topic.umr"],
    "backTranslation": "Making the most of life",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -392,8 +392,8 @@
    "tr": "ขออัลลอฮ์ทรงปกป้องเราและท่านจากความชั่วทั้งปวง พี่น้องของฉัน ความทุกข์ของดุนยาไม่มีวันหมด ความสุขของมันไม่จีรัง และความกังวลของมันไม่มีวันสิ้นสุด ดังนั้นจงทำความดีเพื่อตัวท่านเองเพื่อจะได้รอดพ้น และอย่าเฉื่อยชาจนต้องพินาศ วัสสลาม",
    "glossaryTerms": ["w.allah","w.dunya"],
    "backTranslation": "May Allah protect us and you from all evil. My brother, the suffering of the world never runs out, its happiness is not lasting, and its worries never end. So do good for yourself in order to be saved, and do not be sluggish until you perish. Peace.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -402,8 +402,8 @@
    "tr": "สุฟยาน อัษ-เษารีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
    "backTranslation": "Sufyan al-Thawri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -412,8 +412,8 @@
    "tr": "“หิลยะตุลเอาลิยาอ์” โดย อบูนุอัยม์ อัล-อัศบะฮานีย์ เล่ม 7 หน้า 5",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -422,8 +422,8 @@
    "tr": "มารยาทที่ดีงาม",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -432,8 +432,8 @@
    "tr": "เคยมีคำกล่าวว่า ในบรรดามารยาทของบรรดานบีและผู้ถูกคัดเลือกที่ดีที่สุดซึ่งหัวใจของพวกเขาบริสุทธิ์ มีอยู่สามประการ คือ ความใจกว้างอดทน ความไม่รีบร้อน และการมีส่วนในการละหมาดยามค่ำคืน",
    "glossaryTerms": [],
    "backTranslation": "There used to be a saying that among the manners of the prophets and the best chosen ones whose hearts are pure there are three things: forbearing generosity, not hurrying, and having a share in night prayer.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -442,8 +442,8 @@
    "tr": "อัล-ฟุฎ็อยล์ บิน อิยาฎ กล่าวว่า",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -452,8 +452,8 @@
    "tr": "“หิลยะตุลเอาลิยาอ์” โดย อบูนุอัยม์ อัล-อัศบะฮานีย์ เล่ม 8 หน้า 95",
    "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -462,8 +462,8 @@
    "tr": "การละหมาด",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -472,8 +472,8 @@
    "tr": "ตราบใดที่ท่านอยู่ในละหมาด ท่านก็กำลังเคาะประตูของพระราชา และผู้ใดเคาะประตูพระราชา ประตูก็จะถูกเปิดให้แก่เขา",
    "glossaryTerms": [],
    "backTranslation": "As long as you are in prayer, you are knocking on the King's door, and whoever knocks on the King's door, the door will be opened for him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -482,8 +482,8 @@
    "tr": "อับดุลลอฮ์ บิน มัสอูด กล่าวว่า",
    "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -492,8 +492,8 @@
    "tr": "“ศิฟะตุศเศาะฟวะฮ์” โดย อิบนุลเญาซีย์ เล่ม 1 หน้า 156",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -502,8 +502,8 @@
    "tr": "ความมุ่งมั่น",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -512,8 +512,8 @@
    "tr": "แท้จริงอัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่ ทรงทำให้สวรรค์เป็นราคาของชีวิตพวกท่าน ดังนั้นอย่าขายมันด้วยสิ่งอื่น",
    "glossaryTerms": ["w.allah","w.jannah"],
    "backTranslation": "Indeed Allah, the Mighty and Great, made Paradise the price of your lives, so do not sell them for anything else.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -522,8 +522,8 @@
    "tr": "มุหัมมัด บิน อัล-หะนะฟิยะฮ์ กล่าวว่า",
    "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn al-Hanafiyyah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -532,8 +532,8 @@
    "tr": "“ศิฟะตุศเศาะฟวะฮ์” โดย อิบนุลเญาซีย์ เล่ม 1 หน้า 344",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -542,8 +542,8 @@
    "tr": "ความบริสุทธิ์ใจ (อิคลาศ)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -552,8 +552,8 @@
    "tr": "ทุกสิ่งที่ไม่ได้ทำเพื่อแสวงหาพระพักตร์ของอัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่ จะสูญสลายไป",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Everything not done seeking the Face of Allah, the Mighty and Great, will vanish away.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -562,8 +562,8 @@
    "tr": "อัร-เราะบีอ์ บิน คุษัยม์ กล่าวว่า",
    "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
    "backTranslation": "al-Rabi' ibn Khuthaym said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -572,8 +572,8 @@
    "tr": "“ศิฟะตุศเศาะฟวะฮ์” โดย อิบนุลเญาซีย์ เล่ม 2 หน้า 35",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -582,8 +582,8 @@
    "tr": "การรู้จักอัลลอฮ์",
    "glossaryTerms": ["topic.marifah"],
    "backTranslation": "Knowing Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -592,8 +592,8 @@
    "tr": "ชาวดุนยาได้ออกจากดุนยาไปโดยไม่ได้ลิ้มรสสิ่งที่หอมหวานที่สุดในนั้น พวกเขาถามว่า “สิ่งนั้นคืออะไร?” เขาตอบว่า “การรู้จักอัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่”",
    "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
    "backTranslation": "The people of the world left the world without tasting the sweetest thing in it. They asked: “What is that thing?” He answered: “Knowing Allah, the Mighty and Great.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -602,8 +602,8 @@
    "tr": "มาลิก บิน ดีนาร กล่าวว่า",
    "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
    "backTranslation": "Malik ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -612,8 +612,8 @@
    "tr": "“ศิฟะตุศเศาะฟวะฮ์” โดย อิบนุลเญาซีย์ เล่ม 2 หน้า 167",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -622,8 +622,8 @@
    "tr": "การปฏิบัติตามความรู้",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -632,8 +632,8 @@
    "tr": "เราทำให้คำพูดของเราถูกต้องตามหลักภาษาจนไม่ผิดพลาด แต่เรากลับผิดพลาดในการกระทำ และไม่แก้ไขมัน",
    "glossaryTerms": [],
    "backTranslation": "We made our speech correct by the rules of language until it had no mistakes, but we erred in our actions and did not correct them.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -642,8 +642,8 @@
    "tr": "อิบรอฮีม บิน อัดฮัม กล่าวว่า",
    "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
    "backTranslation": "Ibrahim ibn Adham said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -652,8 +652,8 @@
    "tr": "“ศิฟะตุศเศาะฟวะฮ์” โดย อิบนุลเญาซีย์ เล่ม 2 หน้า 337",
    "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -662,8 +662,8 @@
    "tr": "การเตือนให้ระวังความหลงตัวเอง",
    "glossaryTerms": ["topic.ujb"],
    "backTranslation": "A warning against self-admiration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -672,8 +672,8 @@
    "tr": "เพียงพอแล้วที่คนหนึ่งจะถูกนับว่ามีความรู้ เมื่อเขายำเกรงอัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่ และเพียงพอแล้วที่คนหนึ่งจะถูกนับว่าโง่เขลา เมื่อเขาหลงใหลในความรู้ของตนเอง",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "It is enough for a person to be counted as knowledgeable when he fears Allah, the Mighty and Great, and enough for a person to be counted as ignorant when he is infatuated with his own knowledge.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -682,8 +682,8 @@
    "tr": "มัสรูก บิน อัล-อัจญ์ดะอ์ กล่าวว่า",
    "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -692,8 +692,8 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 282",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -702,8 +702,8 @@
    "tr": "มารยาทที่ดีงาม",
    "glossaryTerms": ["topic.khuluq"],
    "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -712,8 +712,8 @@
    "tr": "อัมมาบะอ์ดุ: ผู้ใดรำลึกถึงความตายมาก เขาจะพอใจกับดุนยาเพียงเล็กน้อย และผู้ใดนับคำพูดของตนเป็นส่วนหนึ่งของการกระทำ เขาจะพูดน้อย เว้นแต่ในสิ่งที่เป็นประโยชน์แก่เขา วัสสลาม",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "As for what follows: whoever remembers death much will be satisfied with a little of the world, and whoever counts his speech as part of his actions will speak little, except in what benefits him. Peace.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -722,8 +722,8 @@
    "tr": "อุมัร บิน อับดุลอะซีซ กล่าวว่า",
    "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -732,8 +732,8 @@
    "tr": "“สิยัร อะอ์ลาม อัน-นุบะลาอ์” โดย อัซ-ซะฮะบีย์ เล่ม 5 หน้า 133",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -742,8 +742,8 @@
    "tr": "ความบริสุทธิ์ใจ (อิคลาศ)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -752,8 +752,8 @@
    "tr": "กี่มากน้อยแล้วที่การงานเล็กๆ ถูกทำให้ยิ่งใหญ่ด้วยเจตนา และกี่มากน้อยแล้วที่การงานใหญ่ถูกทำให้เล็กลงด้วยเจตนา",
    "glossaryTerms": [],
    "backTranslation": "How many small works have been made great by the intention, and how many great works have been made small by the intention.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -762,8 +762,8 @@
    "tr": "อับดุลลอฮ์ บิน อัล-มุบาร็อก กล่าวว่า",
    "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
    "backTranslation": "Abdullah ibn al-Mubarak said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -772,8 +772,8 @@
    "tr": "“สิยัร อะอ์ลาม อัน-นุบะลาอ์” โดย อัซ-ซะฮะบีย์ เล่ม 8 หน้า 400",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -782,8 +782,8 @@
    "tr": "การขอดุอาอ์",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -792,8 +792,8 @@
    "tr": "อย่าคิดว่าการตอบรับดุอาอ์นั้นล่าช้า ในขณะที่ท่านได้ปิดกั้นทางของมันด้วยบาปทั้งหลาย",
    "glossaryTerms": [],
    "backTranslation": "Do not think the answering of supplication is slow, while you have blocked its way with sins.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -802,8 +802,8 @@
    "tr": "ยะห์ยา บิน มุอาซ อัร-รอซีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
    "backTranslation": "Yahya ibn Mu'adh al-Razi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -812,8 +812,8 @@
    "tr": "“สิยัร อะอ์ลาม อัน-นุบะลาอ์” โดย อัซ-ซะฮะบีย์ เล่ม 13 หน้า 15",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -822,8 +822,8 @@
    "tr": "ความบริสุทธิ์ใจ (อิคลาศ)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -832,8 +832,8 @@
    "tr": "“จงตั้งจิตมั่นต่อพระองค์อย่างเคร่งครัด” [อัล-มุซซัมมิล: 8]: เขากล่าวว่า จงทำให้เจตนาบริสุทธิ์ใจอย่างสมบูรณ์",
    "glossaryTerms": ["tpl.saidGrade"],
    "backTranslation": "“set your mind firmly on Him strictly” [Al-Muzzammil: 8]: he said, make the intention completely sincere.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "humanQuotes": [
     {
@@ -853,8 +853,8 @@
    "tr": "มุญาฮิด บิน ญับร์ กล่าวว่า",
    "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
    "backTranslation": "Mujahid ibn Jabr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -863,8 +863,8 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 176",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -873,8 +873,8 @@
    "tr": "การขอดุอาอ์",
    "glossaryTerms": ["topic.dua"],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -883,8 +883,8 @@
    "tr": "โอ้ อัลลอฮ์ ขอพระองค์ทรงโปรดพอพระทัยต่อพวกเรา และหากพระองค์ไม่ทรงพอพระทัยต่อพวกเรา ก็ขอพระองค์ทรงอภัยให้แก่พวกเรา",
    "glossaryTerms": [],
    "backTranslation": "O Allah, may You be pleased with us, and if You are not pleased with us, then may You pardon us.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -893,8 +893,8 @@
    "tr": "มุเฏาะร็อฟ บิน อับดุลลอฮ์ กล่าวว่า",
    "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -903,8 +903,8 @@
    "tr": "“ละฏออิฟ อัล-มะอาริฟ” โดย อิบนุเราะญับ อัล-หัมบะลีย์ หน้า 206",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -914,8 +914,8 @@
    "quoteTr": "ผู้ใดที่บาปของเขาใหญ่หลวงในสายตาของตนเอง เขาจะไม่หวังการพอพระทัย แต่ความหวังสูงสุดของเขาคือการได้รับการอภัย และผู้ใดที่การรู้จัก (อัลลอฮ์) ของเขาสมบูรณ์ เขาจะไม่มองเห็นตนเองนอกจากอยู่ในฐานะนี้",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Whoever's sins are great in his own sight will not hope for pleasure, but his highest hope is to receive pardon; and whoever's knowing (of Allah) is complete will not see himself except in this position.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -924,8 +924,8 @@
    "tr": "ความบริสุทธิ์ใจ (อิคลาศ)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -934,8 +934,8 @@
    "tr": "ฉันอยากให้ผู้คนได้เรียนรู้ความรู้นี้ — หมายถึงหนังสือของเขา — โดยที่ไม่มีสิ่งใดจากมันถูกอ้างถึงฉันเลย",
    "glossaryTerms": [],
    "backTranslation": "I would like people to learn this knowledge — meaning his books — without anything of it being attributed to me at all.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "glossTr": "— หมายถึงหนังสือของเขา —"
   },
@@ -945,8 +945,8 @@
    "tr": "อัช-ชาฟิอีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
    "backTranslation": "al-Shafi'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -955,8 +955,8 @@
    "tr": "“สิยัร อะอ์ลาม อัน-นุบะลาอ์” โดย อัซ-ซะฮะบีย์ เล่ม 10 หน้า 29",
    "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -965,8 +965,8 @@
    "tr": "ความมุ่งมั่น",
    "glossaryTerms": ["topic.himmah"],
    "backTranslation": "Resolve",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -975,8 +975,8 @@
    "tr": "หากท่านสามารถทำให้ไม่มีใครแซงหน้าท่านไปสู่อัลลอฮ์ได้ ก็จงทำเถิด",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "If you can make it so that no one overtakes you on the way to Allah, then do it.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -985,8 +985,8 @@
    "tr": "วุฮัยบ์ บิน อัล-วัรด์ กล่าวว่า",
    "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
    "backTranslation": "Wuhayb ibn al-Ward said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -995,8 +995,8 @@
    "tr": "“ละฏออิฟ อัล-มะอาริฟ” โดย อิบนุเราะญับ อัล-หัมบะลีย์ หน้า 244",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1005,8 +1005,8 @@
    "tr": "ความบริสุทธิ์ใจ (อิคลาศ)",
    "glossaryTerms": ["topic.ikhlas"],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1015,8 +1015,8 @@
    "tr": "ฉันพบว่าพวกเขาพากเพียรในการทำความดี และเมื่อพวกเขาทำเสร็จแล้ว ความกังวลก็เข้าครอบงำพวกเขาว่า มันจะถูกตอบรับจากพวกเขาหรือไม่",
    "glossaryTerms": [],
    "backTranslation": "I found them persevering in doing good, and when they had finished, worry overcame them as to whether it would be accepted from them or not.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1025,8 +1025,8 @@
    "tr": "อับดุลอะซีซ บิน อบีร็อววาด กล่าวว่า",
    "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
    "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1035,8 +1035,8 @@
    "tr": "“ละฏออิฟ อัล-มะอาริฟ” โดย อิบนุเราะญับ อัล-หัมบะลีย์ หน้า 209",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1046,8 +1046,8 @@
    "quoteTr": "บรรพชนผู้ทรงคุณธรรมพากเพียรที่จะทำการงานให้ครบถ้วน สมบูรณ์ และประณีต หลังจากนั้นพวกเขาก็กังวลว่ามันจะถูกตอบรับหรือไม่ และกลัวว่ามันจะถูกปฏิเสธ",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “The virtuous forebears persevered to make the work complete, perfect and refined; after that they worried whether it would be accepted and feared that it would be rejected.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1056,8 +1056,8 @@
    "tr": "การละหมาด",
    "glossaryTerms": ["topic.salah"],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1066,8 +1066,8 @@
    "tr": "ชาวกลางคืนในค่ำคืนของพวกเขา มีความสุขยิ่งกว่าชาวผู้หลงในความบันเทิงในความบันเทิงของพวกเขา",
    "glossaryTerms": [],
    "backTranslation": "The people of the night in their nights have more delight than the people lost in entertainment in their entertainment.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1076,8 +1076,8 @@
    "tr": "อบูสุลัยมาน อัด-ดารอนีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
    "backTranslation": "Abu Sulayman al-Darani said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1086,8 +1086,8 @@
    "tr": "“ละฏออิฟ อัล-มะอาริฟ” โดย อิบนุเราะญับ อัล-หัมบะลีย์ หน้า 324",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1097,8 +1097,8 @@
    "quoteTr": "เพราะอัลลอฮ์ ผู้ทรงสูงส่ง ทรงประทานล่วงหน้าแก่บรรดาวะลีของพระองค์และผู้ที่ภักดีต่อพระองค์ ซึ่งสายลมแห่งความสุขของสวรรค์และความสดชื่นของมัน ที่พวกเขาสัมผัสและประจักษ์ด้วยหัวใจ ซึ่งถ้อยคำไม่อาจครอบคลุม และการบ่งชี้ไม่อาจจำกัดได้",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
    "backTranslation": "Ibn Rajab said: “Because Allah, the Most High, grants in advance to His friends and those devoted to Him the breezes of the happiness of Paradise and its freshness, which they feel and witness with their hearts, which words cannot cover and indication cannot limit.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1107,8 +1107,8 @@
    "tr": "การปฏิบัติตามความรู้",
    "glossaryTerms": ["topic.amal"],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1117,8 +1117,8 @@
    "tr": "ผู้มีความรู้มีมาก แต่ผู้มีปัญญามีน้อย",
    "glossaryTerms": [],
    "backTranslation": "Those who have knowledge are many, but those who have wisdom are few.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1127,8 +1127,8 @@
    "tr": "อัล-ฟุฎ็อยล์ บิน อิยาฎ กล่าวว่า",
    "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1137,8 +1137,8 @@
    "tr": "“ละฏออิฟ อัล-มะอาริฟ” โดย อิบนุเราะญับ อัล-หัมบะลีย์ หน้า 84",
    "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   },
   {
@@ -1148,8 +1148,8 @@
    "quoteTr": "ปัญญาคือความรู้ที่เป็นประโยชน์ซึ่งตามมาด้วยการกระทำที่ดี มันคือแสงสว่างที่ถูกใส่ลงในหัวใจ ซึ่งทำให้เข้าใจความหมายของความรู้ที่ถูกประทานลงมาจากฟากฟ้า และกระตุ้นให้ปฏิบัติตามและนำไปปฏิบัติ",
    "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
    "backTranslation": "Ibn Rajab said: “Wisdom is beneficial knowledge followed by good action; it is a light put into the heart, which makes one understand the meaning of the knowledge sent down from the sky, and urges one to follow it and put it into practice.”",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine"
   }
  ]
