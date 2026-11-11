@@ -17,6 +17,7 @@ import { LessonScreen } from '../../lessons/LessonScreen'
 import { ReminderPage } from './reminders/ReminderPage'
 import { RamadanPage } from './ramadan/RamadanPage'
 import { FiveMinutesScreen, FortyScreen, SelfTestScreen, WirdPlanScreen } from '../wird/wird-lazy'
+import { NewMuslimScreen } from '../../starter/new-muslim/lazy'
 
 export const TODAY_SCREENS: Record<string, ComponentType> = {
   times: PrayerTimes,
@@ -37,6 +38,7 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
   wirdfive: FiveMinutesScreen, // «جلسة خمس دقائق»
   selftest: SelfTestScreen, // «اختبر حفظك»
   forty: FortyScreen, // «أحاديث للحفظ: من الأربعين النووية»
+  newmuslim: NewMuslimScreen, // «المسلم الجديد» and «أول 30 يومًا» (add-on 0072-add160 §ج2; web/src/starter/new-muslim)
 }
 
 /** The mosques screen is not in the Android app: its tile opens Google Maps instead, and nothing is sent to our server

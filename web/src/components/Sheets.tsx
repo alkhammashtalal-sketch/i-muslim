@@ -12,7 +12,7 @@ import { BackupSettings } from '../storage/BackupSettings'
 import { FajrAlarmSettings } from '../native/FajrAlarmSettings'
 import type { FontSize, Settings } from '../settings'
 import { IconCheck, IconPlusSquare, IconShareIos } from './Icons'
-import { displayRef, fmt } from '../quran/format'
+import { displayRef, fmt, numFmt } from '../quran/format'
 import { ShurutNote } from '../trust/ShurutNote'
 import { isShurutPassage } from '../trust/shurut'
 import { MushafFrame } from './Ornaments'
@@ -31,6 +31,9 @@ import { downloadedBytes, formatBytes, useDownloads } from '../quran/downloads'
 import { SOURCES_UI } from '../v2/sources/strings'
 import { sitePage } from '../v2/site/links'
 import { SITE_LINKS } from '../v2/site/strings'
+import { NM_ENTRY } from '../starter/new-muslim/entry'
+import { NM_PATH } from '../starter/new-muslim/route'
+import { openToday } from '../v2/daily/Screen'
 
 type Base = { open: boolean; onClose: () => void }
 
@@ -197,6 +200,20 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
           </span>
         </div>
         <p className="small">{t.simpleModeHint}</p>
+        {/* «المسلم الجديد» (add-on 0072-add160 §ج2) for the reader who chose this: never shown to one who did not. */}
+        {settings.simple && (
+          <button
+            type="button"
+            className="text-link"
+            onClick={() => {
+              onClose()
+              openToday(NM_PATH)
+            }}
+            data-testid="nm-entry-settings"
+          >
+            {fmt(NM_ENTRY[lang].entry, { n: numFmt(lang)(30) })}
+          </button>
+        )}
       </div>
 
       {/* «التلاوة»: the reciter heard in the Mushaf, the answer card and voice conversation (command 20). One row with

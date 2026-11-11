@@ -2,6 +2,9 @@ import { Sheet } from '../components/Sheet'
 import { useI18n } from '../i18n'
 import { fmt, numFmt } from '../quran/format'
 import { STEPS, useProgress } from './progress'
+import { NM_ENTRY } from './new-muslim/entry'
+import { NM_PATH } from './new-muslim/route'
+import { openToday } from '../v2/daily/Screen'
 import './starter.css'
 
 export { STEPS }
@@ -16,6 +19,20 @@ export function StarterSheet({ open, onClose, onOpen }: { open: boolean; onClose
   return (
     <Sheet open={open} onClose={onClose} title={t.starterTitle}>
       <p className="card-body">{t.starterIntro}</p>
+      {/* «المسلم الجديد» (add-on 0072-add160 §ج2): its steps and «أول 30 يومًا», entered here and from the settings only. */}
+      <div className="starter-steps nm-entry">
+        <button
+          type="button"
+          className="nm-entry-btn"
+          onClick={() => {
+            onClose()
+            openToday(NM_PATH)
+          }}
+          data-testid="nm-entry"
+        >
+          {fmt(NM_ENTRY[lang].entry, { n: num(30) })}
+        </button>
+      </div>
       <ol className="starter-steps">
         {STEPS.map((s, i) => {
           const seen = read.includes(s.id) || done.includes(s.id)

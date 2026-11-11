@@ -1,0 +1,681 @@
+{
+ "_note": "«المسلم الجديد» (add-on 0072-add160 §ج2, merged with research idea #5 «أول 30 يومًا», add-on 0072-add163 §٥). Our own words only: ar and en written for the app; the other thirty are machine translations (marked «ترجمة آلية» in the app). No ayah or hadith text here: `texts` are ids, the texts themselves are copied from data/processed by scripts/new-muslim/build-texts.mjs into ./texts/ and checked byte for byte by worker/test/new-muslim-1.3.test.ts. The questions wait for the coordinator (review: «بانتظار مراجعة المنسّق»); the app shows them only behind ./flag.ts, off until reviewed. Each answer is the grounding text named by `answer`, shown verbatim; never a generated answer.",
+ "steps": [
+  {
+   "id": "shahada",
+   "title": {
+    "ar": "الشهادتان",
+    "en": "The Shahadah",
+    "ur": "شہادتین",
+    "id": "Syahadat",
+    "ms": "Syahadah",
+    "tr": "Kelime-i şehadet",
+    "fr": "La shahada",
+    "es": "La shahada",
+    "bn": "শাহাদাহ",
+    "hi": "शहादा"
+   },
+   "body": {
+    "ar": "يدخل الإنسان في الإسلام بأن يشهد أن لا إله إلا الله، وأن محمدًا رسول الله. ومعنى الأولى: لا معبود بحق إلا الله وحده. ومعنى الثانية: أن محمدًا ﷺ عبد الله ورسوله إلى الناس جميعًا، نتّبعه فيما جاء به.",
+    "en": "A person enters Islam by bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah. The first means that none is truly worshipped but Allah alone. The second means that Muhammad is the servant of Allah and His Messenger to all people, and that we follow what he brought.",
+    "ur": "انسان اس گواہی سے اسلام میں داخل ہوتا ہے کہ اللہ کے سوا کوئی معبود نہیں اور محمد اللہ کے رسول ہیں۔ پہلی گواہی کا مطلب ہے کہ اللہ اکیلے کے سوا کوئی سچا معبود نہیں۔ دوسری کا مطلب ہے کہ محمد ﷺ اللہ کے بندے اور تمام لوگوں کی طرف اس کے رسول ہیں، اور ہم ان کی لائی ہوئی تعلیمات کی پیروی کرتے ہیں۔",
+    "id": "Seseorang masuk Islam dengan bersaksi bahwa tidak ada sesembahan selain Allah dan bahwa Muhammad adalah utusan Allah. Makna yang pertama: tidak ada yang berhak disembah selain Allah semata. Makna yang kedua: Muhammad adalah hamba Allah dan utusan-Nya kepada seluruh manusia, dan kita mengikuti apa yang beliau bawa.",
+    "ms": "Seseorang memeluk Islam dengan bersaksi bahawa tiada tuhan melainkan Allah dan bahawa Muhammad ialah pesuruh Allah. Makna yang pertama: tiada yang berhak disembah melainkan Allah semata-mata. Makna yang kedua: Muhammad ialah hamba Allah dan rasul-Nya kepada seluruh manusia, dan kita mengikut apa yang dibawanya.",
+    "tr": "Kişi, Allah’tan başka ilah olmadığına ve Muhammed’in Allah’ın Rasûlü olduğuna şahitlik ederek İslam’a girer. Birincisinin anlamı: Allah’tan başka hak ile ibadet edilen yoktur. İkincisinin anlamı: Muhammed, Allah’ın kulu ve bütün insanlara gönderdiği Rasûlüdür; biz de onun getirdiğine uyarız.",
+    "fr": "On entre dans l’islam en attestant qu’il n’y a de divinité qu’Allah et que Muhammad est le Messager d’Allah. Le premier témoignage signifie que nul ne mérite d’être adoré en vérité sauf Allah seul. Le second signifie que Muhammad est le serviteur d’Allah et Son Messager envoyé à tous les hommes, et que nous suivons ce qu’il a apporté.",
+    "es": "Se entra en el islam atestiguando que no hay más divinidad que Al-lah y que Muhammad es el Mensajero de Al-lah. El primer testimonio significa que nadie merece ser adorado verdaderamente sino solo Al-lah. El segundo significa que Muhammad es siervo de Al-lah y Su Mensajero para toda la humanidad, y que seguimos lo que él trajo.",
+    "bn": "মানুষ এই সাক্ষ্য দিয়ে ইসলামে প্রবেশ করে যে আল্লাহ ছাড়া কোনো ইলাহ নেই এবং মুহাম্মাদ আল্লাহর রাসূল। প্রথমটির অর্থ: একমাত্র আল্লাহ ছাড়া সত্যিকারের কোনো উপাস্য নেই। দ্বিতীয়টির অর্থ: মুহাম্মাদ ﷺ আল্লাহর বান্দা এবং সমস্ত মানুষের প্রতি তাঁর রাসূল, আর তিনি যা নিয়ে এসেছেন আমরা তা অনুসরণ করি।",
+    "hi": "इंसान इस गवाही से इस्लाम में दाख़िल होता है कि अल्लाह के सिवा कोई पूज्य नहीं और मुहम्मद अल्लाह के रसूल हैं। पहली गवाही का अर्थ है: अकेले अल्लाह के सिवा कोई सच्चा पूज्य नहीं। दूसरी का अर्थ है: मुहम्मद अल्लाह के बंदे और सारे इंसानों की ओर उसके रसूल हैं, और हम उनकी लाई हुई बातों का पालन करते हैं।"
+   },
+   "texts": [
+    "quran:47:19",
+    "quran:7:158",
+    "hadith:3414"
+   ],
+   "links": [
+    {
+     "starter": "shahada"
+    },
+    {
+     "starter": "islam"
+    }
+   ]
+  },
+  {
+   "id": "taharah",
+   "title": {
+    "ar": "الطهارة",
+    "en": "Purification (taharah)",
+    "ur": "طہارت",
+    "id": "Taharah (bersuci)",
+    "ms": "Taharah (bersuci)",
+    "tr": "Temizlik (tahâret)",
+    "fr": "La purification (tahara)",
+    "es": "La purificación (tahara)",
+    "bn": "পবিত্রতা (তাহারাত)",
+    "hi": "पाकी (तहारत)"
+   },
+   "body": {
+    "ar": "الطهارة نظافة البدن والثوب والمكان، والصلاة تحتاج إليها. تبدأ بالماء الطاهر، وهي يسيرة، وتتعلمها خطوة خطوة.",
+    "en": "Purity is cleanliness of the body, the clothes and the place, and the prayer needs it. It begins with clean water, it is easy, and you learn it step by step.",
+    "ur": "طہارت جسم، کپڑوں اور جگہ کی پاکیزگی ہے، اور نماز کے لیے یہ ضروری ہے۔ یہ پاک پانی سے شروع ہوتی ہے، آسان ہے، اور آپ اسے قدم بہ قدم سیکھتے ہیں۔",
+    "id": "Bersuci adalah kebersihan badan, pakaian, dan tempat, dan salat membutuhkannya. Ia dimulai dengan air yang suci, mudah, dan Anda mempelajarinya langkah demi langkah.",
+    "ms": "Bersuci ialah kebersihan badan, pakaian dan tempat, dan solat memerlukannya. Ia bermula dengan air yang suci, mudah, dan anda mempelajarinya langkah demi langkah.",
+    "tr": "Temizlik; bedenin, elbisenin ve yerin temiz olmasıdır ve namaz buna ihtiyaç duyar. Temiz su ile başlar, kolaydır ve onu adım adım öğrenirsiniz.",
+    "fr": "La purification, c’est la propreté du corps, des vêtements et du lieu, et la prière en a besoin. Elle commence avec une eau pure, elle est facile, et on l’apprend pas à pas.",
+    "es": "La purificación es la limpieza del cuerpo, la ropa y el lugar, y la oración la necesita. Empieza con agua pura, es sencilla y se aprende paso a paso.",
+    "bn": "পবিত্রতা হলো শরীর, কাপড় ও স্থানের পরিচ্ছন্নতা, আর সালাতের জন্য তা প্রয়োজন। এটি পবিত্র পানি দিয়ে শুরু হয়, সহজ, এবং আপনি ধাপে ধাপে তা শিখবেন।",
+    "hi": "पाकी शरीर, कपड़ों और जगह की सफ़ाई है, और नमाज़ को इसकी ज़रूरत है। यह पाक पानी से शुरू होती है, आसान है, और आप इसे क़दम-ब-क़दम सीखते हैं।"
+   },
+   "texts": [
+    "quran:74:4",
+    "hadith:65004"
+   ],
+   "links": [
+    {
+     "lesson": "wudu"
+    },
+    {
+     "starter": "taharah"
+    }
+   ]
+  },
+  {
+   "id": "wudu",
+   "title": {
+    "ar": "الوضوء",
+    "en": "Ablution (wudu)",
+    "ur": "وضو",
+    "id": "Wudu",
+    "ms": "Wuduk",
+    "tr": "Abdest",
+    "fr": "Les ablutions (wudu)",
+    "es": "La ablución (wudu)",
+    "bn": "অজু",
+    "hi": "वुज़ू"
+   },
+   "body": {
+    "ar": "الوضوء غسل أعضاء معيّنة بالماء كما علّم النبي ﷺ، استعدادًا للصلاة. والدرس أدناه يريك إياه خطوة خطوة.",
+    "en": "Wudu is washing certain parts of the body with water, as the Prophet taught, to get ready for the prayer. The lesson below shows it step by step.",
+    "ur": "وضو نماز کی تیاری کے لیے جسم کے مخصوص اعضا کو پانی سے دھونا ہے، جیسے نبی ﷺ نے سکھایا۔ نیچے والا سبق اسے قدم بہ قدم دکھاتا ہے۔",
+    "id": "Wudu adalah membasuh anggota tubuh tertentu dengan air sebagaimana diajarkan Nabi, sebagai persiapan untuk salat. Pelajaran di bawah ini menunjukkannya langkah demi langkah.",
+    "ms": "Wuduk ialah membasuh anggota badan tertentu dengan air seperti yang diajar oleh Nabi, sebagai persediaan untuk solat. Pelajaran di bawah menunjukkannya langkah demi langkah.",
+    "tr": "Abdest, namaza hazırlanmak için belirli organları Peygamber’in öğrettiği şekilde suyla yıkamaktır. Aşağıdaki ders onu adım adım gösterir.",
+    "fr": "Les ablutions consistent à laver certaines parties du corps avec de l’eau, comme le Prophète l’a enseigné, pour se préparer à la prière. La leçon ci-dessous les montre pas à pas.",
+    "es": "La ablución es lavar ciertas partes del cuerpo con agua, como enseñó el Profeta, para prepararse para la oración. La lección de abajo la muestra paso a paso.",
+    "bn": "অজু হলো সালাতের প্রস্তুতির জন্য নবী ﷺ যেভাবে শিখিয়েছেন সেভাবে শরীরের নির্দিষ্ট অঙ্গগুলো পানি দিয়ে ধোয়া। নিচের পাঠটি তা ধাপে ধাপে দেখায়।",
+    "hi": "वुज़ू नमाज़ की तैयारी के लिए शरीर के कुछ अंगों को पानी से धोना है, जैसा नबी ने सिखाया। नीचे वाला पाठ इसे क़दम-ब-क़दम दिखाता है।"
+   },
+   "texts": [
+    "quran:5:6",
+    "hadith:3534"
+   ],
+   "links": [
+    {
+     "lesson": "wudu"
+    }
+   ]
+  },
+  {
+   "id": "salah",
+   "title": {
+    "ar": "الصلاة",
+    "en": "Prayer (salah)",
+    "ur": "نماز (الصلاة)",
+    "id": "Salat",
+    "ms": "Solat",
+    "tr": "Namaz (salât)",
+    "fr": "La prière (salat)",
+    "es": "La oración (salat)",
+    "bn": "নামাজ (সালাত)",
+    "hi": "नमाज़ (सलात)"
+   },
+   "body": {
+    "ar": "الصلاة لقاء العبد بربه: يقف بين يدي الله، فيقرأ ويركع ويسجد ويدعو. وهي الركن الثاني بعد الشهادتين، ودرس الصلاة يعلّمكها على مهل، خطوة خطوة.",
+    "en": "Prayer is the servant meeting his Lord: he stands before Allah, recites, bows, prostrates and supplicates. It is the second pillar after the two testimonies, and the prayer lesson teaches it calmly, step by step.",
+    "ur": "نماز بندے کی اپنے رب سے ملاقات ہے: وہ اللہ کے سامنے کھڑا ہوتا ہے، قراءت کرتا ہے، رکوع، سجدہ اور دعا کرتا ہے۔ یہ شہادتین کے بعد دوسرا رکن ہے، اور نماز کا سبق اسے آرام سے، قدم بہ قدم سکھاتا ہے۔",
+    "id": "Salat adalah pertemuan hamba dengan Tuhannya: ia berdiri di hadapan Allah, membaca, rukuk, sujud, dan berdoa. Salat adalah rukun kedua setelah dua kalimat syahadat, dan pelajaran salat mengajarkannya dengan tenang, langkah demi langkah.",
+    "ms": "Solat ialah pertemuan hamba dengan Tuhannya: dia berdiri di hadapan Allah, membaca, rukuk, sujud dan berdoa. Ia rukun kedua selepas dua kalimah syahadah, dan pelajaran solat mengajarkannya dengan tenang, langkah demi langkah.",
+    "tr": "Namaz, kulun Rabbiyle buluşmasıdır: Allah’ın huzurunda durur, okur, rükûya varır, secde eder ve dua eder. Kelime-i şehadetten sonra ikinci rükündür; namaz dersi onu sakin sakin, adım adım öğretir.",
+    "fr": "La prière est la rencontre du serviteur avec son Seigneur : il se tient devant Allah, récite, s’incline, se prosterne et invoque. C’est le deuxième pilier après les deux attestations, et la leçon sur la prière l’enseigne calmement, pas à pas.",
+    "es": "La oración es el encuentro del siervo con su Señor: se pone de pie ante Al-lah, recita, se inclina, se prosterna y suplica. Es el segundo pilar después de los dos testimonios, y la lección de la oración la enseña con calma, paso a paso.",
+    "bn": "সালাত হলো বান্দার তার রবের সাথে সাক্ষাৎ: সে আল্লাহর সামনে দাঁড়ায়, তিলাওয়াত করে, রুকু করে, সিজদা করে এবং দোয়া করে। এটি শাহাদাতের পরে দ্বিতীয় রুকন, আর সালাতের পাঠ তা ধীরে ধীরে, ধাপে ধাপে শেখায়।",
+    "hi": "नमाज़ बंदे की अपने रब से मुलाक़ात है: वह अल्लाह के सामने खड़ा होता है, पढ़ता है, रुकू करता है, सजदा करता है और दुआ करता है। यह शहादा के बाद दूसरा स्तंभ है, और नमाज़ का पाठ इसे आराम से, क़दम-ब-क़दम सिखाता है।"
+   },
+   "texts": [
+    "quran:20:14",
+    "hadith:4968"
+   ],
+   "links": [
+    {
+     "lesson": "prayer"
+    },
+    {
+     "starter": "salah"
+    }
+   ]
+  },
+  {
+   "id": "times",
+   "title": {
+    "ar": "الصلوات الخمس",
+    "en": "The five prayers",
+    "ur": "پانچ نمازیں",
+    "id": "Salat lima waktu",
+    "ms": "Solat lima waktu",
+    "tr": "Beş vakit namaz",
+    "fr": "Les cinq prières",
+    "es": "Las cinco oraciones",
+    "bn": "পাঁচ ওয়াক্ত সালাত",
+    "hi": "पाँच नमाज़ें"
+   },
+   "body": {
+    "ar": "فرض الله خمس صلوات في اليوم والليلة: الفجر والظهر والعصر والمغرب والعشاء، لكل صلاة وقتها. وشاشة مواقيت الصلاة تريك أوقاتها حيث أنت.",
+    "en": "Allah made five prayers obligatory every day and night: Fajr, Dhuhr, Asr, Maghrib and Isha, each in its own time. The prayer times screen shows their times where you are.",
+    "ur": "اللہ نے دن اور رات میں پانچ نمازیں فرض کی ہیں: فجر، ظہر، عصر، مغرب اور عشاء، ہر نماز اپنے وقت پر۔ نماز کے اوقات کی اسکرین آپ کے مقام کے مطابق ان کے اوقات دکھاتی ہے۔",
+    "id": "Allah mewajibkan lima salat dalam sehari semalam: Subuh, Zuhur, Asar, Magrib, dan Isya, masing-masing pada waktunya. Layar waktu salat menunjukkan waktunya di tempat Anda.",
+    "ms": "Allah mewajibkan lima solat sehari semalam: Subuh, Zohor, Asar, Maghrib dan Isyak, setiap satu pada waktunya. Skrin waktu solat menunjukkan waktunya di tempat anda.",
+    "tr": "Allah gece ve gündüzde beş vakit namazı farz kılmıştır: sabah, öğle, ikindi, akşam ve yatsı; her biri kendi vaktinde. Namaz vakitleri ekranı, bulunduğunuz yerdeki vakitleri gösterir.",
+    "fr": "Allah a prescrit cinq prières chaque jour et chaque nuit : Fajr, Dhuhr, Asr, Maghrib et Isha, chacune en son temps. L’écran des horaires de prière indique leurs heures là où vous êtes.",
+    "es": "Al-lah prescribió cinco oraciones cada día y cada noche: Fayr, Duhr, Asr, Magrib e Isha, cada una a su hora. La pantalla de horarios de oración muestra sus horas donde estés.",
+    "bn": "আল্লাহ দিনে ও রাতে পাঁচ ওয়াক্ত সালাত ফরজ করেছেন: ফজর, যোহর, আসর, মাগরিব ও এশা, প্রতিটি তার নিজের সময়ে। সালাতের সময়সূচির পর্দা আপনার অবস্থানে সেগুলোর সময় দেখায়।",
+    "hi": "अल्लाह ने दिन और रात में पाँच नमाज़ें फ़र्ज़ की हैं: फ़ज्र, ज़ुहर, अस्र, मग़रिब और इशा, हर एक अपने समय पर। नमाज़ के समय वाली स्क्रीन आपकी जगह के हिसाब से उनके समय दिखाती है।"
+   },
+   "texts": [
+    "quran:4:103",
+    "hadith:3365"
+   ],
+   "links": [
+    {
+     "screen": "times"
+    },
+    {
+     "lesson": "prayer"
+    }
+   ]
+  },
+  {
+   "id": "pillars",
+   "title": {
+    "ar": "أركان الإسلام",
+    "en": "Pillars of Islam",
+    "ur": "ارکانِ اسلام",
+    "id": "Rukun Islam",
+    "ms": "Rukun Islam",
+    "tr": "İslam’ın şartları",
+    "fr": "Les piliers de l’islam",
+    "es": "Los pilares del islam",
+    "bn": "ইসলামের রুকন",
+    "hi": "इस्लाम के स्तंभ"
+   },
+   "body": {
+    "ar": "بُني الإسلام على خمسة أركان: الشهادتين، والصلاة، والزكاة، وصوم رمضان، وحج البيت لمن استطاع. عرفتَ الركنين الأولين، والباقي هنا متى شئت.",
+    "en": "Islam is built on five pillars: the two testimonies, prayer, zakah, fasting Ramadan, and Hajj to the House for whoever is able. You have met the first two; the others are here whenever you wish.",
+    "ur": "اسلام کی بنیاد پانچ ارکان پر ہے: شہادتین، نماز، زکوٰۃ، رمضان کے روزے، اور استطاعت رکھنے والے کے لیے بیت اللہ کا حج۔ پہلے دو ارکان سے آپ واقف ہو چکے، باقی جب چاہیں یہاں موجود ہیں۔",
+    "id": "Islam dibangun di atas lima rukun: dua kalimat syahadat, salat, zakat, puasa Ramadan, dan haji ke Baitullah bagi yang mampu. Anda sudah mengenal dua yang pertama; yang lain ada di sini kapan pun Anda mau.",
+    "ms": "Islam dibina atas lima rukun: dua kalimah syahadah, solat, zakat, puasa Ramadan, dan haji ke Baitullah bagi yang mampu. Anda sudah mengenali dua yang pertama; yang lain ada di sini bila-bila masa anda mahu.",
+    "tr": "İslam beş temel üzerine kurulmuştur: kelime-i şehadet, namaz, zekât, Ramazan orucu ve gücü yetene Beytullah’ı haccetmek. İlk ikisini tanıdınız; diğerleri de istediğiniz zaman burada.",
+    "fr": "L’islam est bâti sur cinq piliers : les deux attestations, la prière, la zakat, le jeûne du Ramadan et le pèlerinage à la Maison pour qui en a les moyens. Vous connaissez déjà les deux premiers ; les autres sont ici quand vous le souhaitez.",
+    "es": "El islam se basa en cinco pilares: los dos testimonios, la oración, el zakat, el ayuno de Ramadán y la peregrinación a la Casa para quien pueda. Ya conoces los dos primeros; los demás están aquí cuando quieras.",
+    "bn": "ইসলাম পাঁচটি রুকনের উপর প্রতিষ্ঠিত: দুই সাক্ষ্য, সালাত, যাকাত, রমজানের সিয়াম এবং যার সামর্থ্য আছে তার জন্য বাইতুল্লাহর হজ। প্রথম দুটি আপনি জেনেছেন; বাকিগুলো যখন চান এখানে আছে।",
+    "hi": "इस्लाम पाँच स्तंभों पर बना है: दोनों गवाहियाँ, नमाज़, ज़कात, रमज़ान के रोज़े, और जो समर्थ हो उसके लिए अल्लाह के घर का हज। पहले दो से आप परिचित हो चुके; बाक़ी जब चाहें यहाँ मौजूद हैं।"
+   },
+   "texts": [
+    "hadith:65000",
+    "quran:2:183",
+    "quran:3:97"
+   ],
+   "links": [
+    {
+     "starter": "pillars"
+    },
+    {
+     "lesson": "hajj"
+    },
+    {
+     "starter": "sawm"
+    },
+    {
+     "starter": "zakah"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "shahada-1",
+   "step": "shahada",
+   "answer": "quran:7:158",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "إلى من أُرسل محمد ﷺ؟",
+    "en": "To whom was Muhammad sent as a Messenger?",
+    "ur": "محمد ﷺ کس کی طرف رسول بنا کر بھیجے گئے؟",
+    "id": "Kepada siapa Muhammad diutus sebagai rasul?",
+    "ms": "Kepada siapa Muhammad diutus sebagai rasul?",
+    "tr": "Muhammed kime rasûl olarak gönderildi?",
+    "fr": "À qui Muhammad a-t-il été envoyé comme Messager ?",
+    "es": "¿A quién fue enviado Muhammad como Mensajero?",
+    "bn": "মুহাম্মাদ ﷺ কাদের কাছে রাসূল হিসেবে প্রেরিত হয়েছেন?",
+    "hi": "मुहम्मद को किसकी ओर रसूल बनाकर भेजा गया?"
+   }
+  },
+  {
+   "id": "shahada-2",
+   "step": "shahada",
+   "answer": "hadith:3414",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "من أسعد الناس بشفاعة النبي ﷺ يوم القيامة؟",
+    "en": "Who will be happiest with the Prophet’s intercession on the Day of Resurrection?",
+    "ur": "قیامت کے دن نبی ﷺ کی شفاعت سے سب سے زیادہ سعادت مند کون ہوگا؟",
+    "id": "Siapa yang paling bahagia dengan syafaat Nabi pada hari Kiamat?",
+    "ms": "Siapakah yang paling bahagia dengan syafaat Nabi pada hari Kiamat?",
+    "tr": "Kıyamet günü Peygamber’in şefaatiyle en mutlu olacak kişi kimdir?",
+    "fr": "Qui sera le plus heureux de l’intercession du Prophète le Jour de la Résurrection ?",
+    "es": "¿Quién será el más feliz con la intercesión del Profeta el Día de la Resurrección?",
+    "bn": "কিয়ামতের দিন নবী ﷺ-এর শাফায়াত দ্বারা সবচেয়ে সৌভাগ্যবান কে হবে?",
+    "hi": "क़यामत के दिन नबी की सिफ़ारिश से सबसे ज़्यादा ख़ुशनसीब कौन होगा?"
+   }
+  },
+  {
+   "id": "taharah-1",
+   "step": "taharah",
+   "answer": "hadith:65004",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "ماذا قال النبي ﷺ عن الطُّهور؟",
+    "en": "What did the Prophet say about purity?",
+    "ur": "نبی ﷺ نے طہارت کے بارے میں کیا فرمایا؟",
+    "id": "Apa yang dikatakan Nabi tentang bersuci?",
+    "ms": "Apakah yang dikatakan Nabi tentang bersuci?",
+    "tr": "Peygamber temizlik hakkında ne buyurdu?",
+    "fr": "Qu’a dit le Prophète au sujet de la purification ?",
+    "es": "¿Qué dijo el Profeta sobre la purificación?",
+    "bn": "নবী ﷺ পবিত্রতা সম্পর্কে কী বলেছেন?",
+    "hi": "नबी ने पाकी के बारे में क्या फ़रमाया?"
+   }
+  },
+  {
+   "id": "taharah-2",
+   "step": "taharah",
+   "answer": "quran:74:4",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "ماذا تقول الآية في الثياب؟",
+    "en": "What does the ayah say about one’s clothes?",
+    "ur": "آیت کپڑوں کے بارے میں کیا کہتی ہے؟",
+    "id": "Apa yang dikatakan ayat tentang pakaian?",
+    "ms": "Apakah yang dikatakan ayat tentang pakaian?",
+    "tr": "Ayet elbise hakkında ne söylüyor?",
+    "fr": "Que dit le verset au sujet des vêtements ?",
+    "es": "¿Qué dice la aleya sobre la ropa?",
+    "bn": "আয়াতটি কাপড় সম্পর্কে কী বলে?",
+    "hi": "आयत कपड़ों के बारे में क्या कहती है?"
+   }
+  },
+  {
+   "id": "wudu-1",
+   "step": "wudu",
+   "answer": "hadith:3534",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "ماذا قال النبي ﷺ في صلاة من أحدث؟",
+    "en": "What did the Prophet say about the prayer of someone who has lost his wudu?",
+    "ur": "جس کا وضو ٹوٹ جائے اس کی نماز کے بارے میں نبی ﷺ نے کیا فرمایا؟",
+    "id": "Apa yang dikatakan Nabi tentang salat orang yang berhadas?",
+    "ms": "Apakah yang dikatakan Nabi tentang solat orang yang berhadas?",
+    "tr": "Peygamber abdesti bozulan kişinin namazı hakkında ne buyurdu?",
+    "fr": "Qu’a dit le Prophète de la prière de celui qui a perdu ses ablutions ?",
+    "es": "¿Qué dijo el Profeta sobre la oración de quien ha perdido la ablución?",
+    "bn": "যার অজু ভেঙে গেছে তার সালাত সম্পর্কে নবী ﷺ কী বলেছেন?",
+    "hi": "जिसका वुज़ू टूट जाए, उसकी नमाज़ के बारे में नबी ने क्या फ़रमाया?"
+   }
+  },
+  {
+   "id": "wudu-2",
+   "step": "wudu",
+   "answer": "quran:5:6",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "ما الأعضاء التي ذكرتها آية الوضوء؟",
+    "en": "Which parts of the body does the ayah of wudu mention?",
+    "ur": "وضو کی آیت میں جسم کے کون سے اعضا کا ذکر ہے؟",
+    "id": "Anggota tubuh mana saja yang disebut dalam ayat wudu?",
+    "ms": "Anggota badan manakah yang disebut dalam ayat wuduk?",
+    "tr": "Abdest ayetinde hangi organlar zikrediliyor?",
+    "fr": "Quelles parties du corps le verset des ablutions mentionne-t-il ?",
+    "es": "¿Qué partes del cuerpo menciona la aleya de la ablución?",
+    "bn": "অজুর আয়াতে শরীরের কোন অঙ্গগুলোর উল্লেখ আছে?",
+    "hi": "वुज़ू की आयत में शरीर के कौन-से अंगों का ज़िक्र है?"
+   }
+  },
+  {
+   "id": "salah-1",
+   "step": "salah",
+   "answer": "quran:20:14",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "لماذا نقيم الصلاة كما تقول الآية؟",
+    "en": "Why do we establish prayer, as the ayah says?",
+    "ur": "آیت کے مطابق ہم نماز کیوں قائم کرتے ہیں؟",
+    "id": "Mengapa kita mendirikan salat, sebagaimana kata ayat?",
+    "ms": "Mengapa kita mendirikan solat, seperti kata ayat?",
+    "tr": "Ayetin dediği gibi namazı neden kılarız?",
+    "fr": "Pourquoi accomplissons-nous la prière, selon le verset ?",
+    "es": "¿Por qué establecemos la oración, según la aleya?",
+    "bn": "আয়াত অনুযায়ী আমরা কেন সালাত কায়েম করি?",
+    "hi": "आयत के अनुसार हम नमाज़ क्यों क़ायम करते हैं?"
+   }
+  },
+  {
+   "id": "salah-2",
+   "step": "salah",
+   "answer": "hadith:4968",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "بماذا شبّه النبي ﷺ الصلوات الخمس؟",
+    "en": "What did the Prophet compare the five prayers to?",
+    "ur": "نبی ﷺ نے پانچ نمازوں کو کس چیز سے تشبیہ دی؟",
+    "id": "Dengan apa Nabi menyerupakan salat lima waktu?",
+    "ms": "Dengan apakah Nabi menyamakan solat lima waktu?",
+    "tr": "Peygamber beş vakit namazı neye benzetti?",
+    "fr": "À quoi le Prophète a-t-il comparé les cinq prières ?",
+    "es": "¿Con qué comparó el Profeta las cinco oraciones?",
+    "bn": "নবী ﷺ পাঁচ ওয়াক্ত সালাতকে কিসের সাথে তুলনা করেছেন?",
+    "hi": "नबी ने पाँच नमाज़ों की तुलना किससे की?"
+   }
+  },
+  {
+   "id": "times-1",
+   "step": "times",
+   "answer": "hadith:3365",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "ما أحب العمل إلى الله في هذا الحديث؟",
+    "en": "Which deed is dearest to Allah in this hadith?",
+    "ur": "اس حدیث میں اللہ کو سب سے زیادہ پسندیدہ عمل کون سا ہے؟",
+    "id": "Amal apa yang paling dicintai Allah dalam hadis ini?",
+    "ms": "Amalan apakah yang paling disukai Allah dalam hadis ini?",
+    "tr": "Bu hadiste Allah’a en sevimli amel hangisidir?",
+    "fr": "Quelle œuvre est la plus aimée d’Allah dans ce hadith ?",
+    "es": "¿Qué obra es la más amada por Al-lah en este hadiz?",
+    "bn": "এই হাদীসে আল্লাহর কাছে সবচেয়ে প্রিয় আমল কোনটি?",
+    "hi": "इस हदीस में अल्लाह को सबसे प्यारा अमल कौन-सा है?"
+   }
+  },
+  {
+   "id": "times-2",
+   "step": "times",
+   "answer": "quran:4:103",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "كيف وصفت الآية الصلاة على المؤمنين؟",
+    "en": "How does the ayah describe the prayer for the believers?",
+    "ur": "آیت مومنوں پر نماز کو کیسے بیان کرتی ہے؟",
+    "id": "Bagaimana ayat menggambarkan salat bagi orang-orang beriman?",
+    "ms": "Bagaimanakah ayat menggambarkan solat bagi orang beriman?",
+    "tr": "Ayet, müminler için namazı nasıl anlatıyor?",
+    "fr": "Comment le verset décrit-il la prière pour les croyants ?",
+    "es": "¿Cómo describe la aleya la oración para los creyentes?",
+    "bn": "আয়াতটি মুমিনদের জন্য সালাতকে কীভাবে বর্ণনা করেছে?",
+    "hi": "आयत ईमान वालों के लिए नमाज़ का वर्णन कैसे करती है?"
+   }
+  },
+  {
+   "id": "pillars-1",
+   "step": "pillars",
+   "answer": "hadith:65000",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "على كم بُني الإسلام؟",
+    "en": "On how many pillars is Islam built?",
+    "ur": "اسلام کی بنیاد کتنی چیزوں پر ہے؟",
+    "id": "Islam dibangun di atas berapa rukun?",
+    "ms": "Islam dibina atas berapa rukun?",
+    "tr": "İslam kaç temel üzerine kurulmuştur?",
+    "fr": "Sur combien de piliers l’islam est-il bâti ?",
+    "es": "¿Sobre cuántos pilares se basa el islam?",
+    "bn": "ইসলাম কয়টি রুকনের উপর প্রতিষ্ঠিত?",
+    "hi": "इस्लाम कितने स्तंभों पर बना है?"
+   }
+  },
+  {
+   "id": "pillars-2",
+   "step": "pillars",
+   "answer": "quran:2:183",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "لماذا كُتب علينا الصيام كما تقول الآية؟",
+    "en": "Why was fasting prescribed for us, as the ayah says?",
+    "ur": "آیت کے مطابق ہم پر روزے کیوں فرض کیے گئے؟",
+    "id": "Mengapa puasa diwajibkan atas kita, sebagaimana kata ayat?",
+    "ms": "Mengapa puasa diwajibkan ke atas kita, seperti kata ayat?",
+    "tr": "Ayetin dediği gibi oruç bize neden farz kılındı?",
+    "fr": "Pourquoi le jeûne nous a-t-il été prescrit, selon le verset ?",
+    "es": "¿Por qué se nos prescribió el ayuno, según la aleya?",
+    "bn": "আয়াত অনুযায়ী আমাদের উপর সিয়াম কেন ফরজ করা হয়েছে?",
+    "hi": "आयत के अनुसार हम पर रोज़े क्यों फ़र्ज़ किए गए?"
+   }
+  },
+  {
+   "id": "pillars-3",
+   "step": "pillars",
+   "answer": "quran:3:97",
+   "review": "بانتظار مراجعة المنسّق",
+   "q": {
+    "ar": "على من يجب حج البيت؟",
+    "en": "Who must make Hajj to the House?",
+    "ur": "بیت اللہ کا حج کس پر فرض ہے؟",
+    "id": "Siapa yang wajib berhaji ke Baitullah?",
+    "ms": "Siapakah yang wajib menunaikan haji ke Baitullah?",
+    "tr": "Beytullah’ı haccetmek kime farzdır?",
+    "fr": "Qui doit accomplir le pèlerinage à la Maison ?",
+    "es": "¿Quién debe peregrinar a la Casa?",
+    "bn": "বাইতুল্লাহর হজ কার উপর ফরজ?",
+    "hi": "अल्लाह के घर का हज किस पर फ़र्ज़ है?"
+   }
+  }
+ ],
+ "plan": [
+  {
+   "day": 1,
+   "do": [
+    "nm:shahada"
+   ]
+  },
+  {
+   "day": 2,
+   "do": [
+    "starter:islam"
+   ]
+  },
+  {
+   "day": 3,
+   "do": [
+    "starter:allah"
+   ]
+  },
+  {
+   "day": 4,
+   "do": [
+    "nm:taharah"
+   ]
+  },
+  {
+   "day": 5,
+   "do": [
+    "nm:wudu"
+   ]
+  },
+  {
+   "day": 6,
+   "do": [
+    "lesson:wudu"
+   ]
+  },
+  {
+   "day": 7,
+   "review": true,
+   "do": [
+    "nm:shahada",
+    "nm:taharah",
+    "nm:wudu"
+   ]
+  },
+  {
+   "day": 8,
+   "do": [
+    "nm:salah"
+   ]
+  },
+  {
+   "day": 9,
+   "do": [
+    "lesson:prayer"
+   ]
+  },
+  {
+   "day": 10,
+   "do": [
+    "nm:times"
+   ]
+  },
+  {
+   "day": 11,
+   "do": [
+    "screen:times"
+   ]
+  },
+  {
+   "day": 12,
+   "do": [
+    "screen:fatiha"
+   ]
+  },
+  {
+   "day": 13,
+   "do": [
+    "starter:salah"
+   ]
+  },
+  {
+   "day": 14,
+   "review": true,
+   "do": [
+    "nm:salah",
+    "nm:times",
+    "lesson:prayer"
+   ]
+  },
+  {
+   "day": 15,
+   "do": [
+    "nm:pillars"
+   ]
+  },
+  {
+   "day": 16,
+   "do": [
+    "starter:pillars"
+   ]
+  },
+  {
+   "day": 17,
+   "do": [
+    "starter:shahada"
+   ]
+  },
+  {
+   "day": 18,
+   "do": [
+    "starter:iman"
+   ]
+  },
+  {
+   "day": 19,
+   "do": [
+    "starter:sawm"
+   ]
+  },
+  {
+   "day": 20,
+   "do": [
+    "starter:zakah"
+   ]
+  },
+  {
+   "day": 21,
+   "review": true,
+   "do": [
+    "nm:pillars",
+    "nm:shahada"
+   ]
+  },
+  {
+   "day": 22,
+   "do": [
+    "starter:hajj"
+   ]
+  },
+  {
+   "day": 23,
+   "do": [
+    "lesson:hajj"
+   ]
+  },
+  {
+   "day": 24,
+   "do": [
+    "screen:names"
+   ]
+  },
+  {
+   "day": 25,
+   "do": [
+    "screen:adhkar"
+   ]
+  },
+  {
+   "day": 26,
+   "do": [
+    "lesson:wudu"
+   ]
+  },
+  {
+   "day": 27,
+   "do": [
+    "lesson:prayer"
+   ]
+  },
+  {
+   "day": 28,
+   "review": true,
+   "do": [
+    "nm:taharah",
+    "nm:wudu",
+    "nm:salah"
+   ]
+  },
+  {
+   "day": 29,
+   "review": true,
+   "do": [
+    "nm:times",
+    "nm:pillars"
+   ]
+  },
+  {
+   "day": 30,
+   "review": true,
+   "do": [
+    "nm:shahada",
+    "nm:taharah",
+    "nm:wudu",
+    "nm:salah",
+    "nm:times",
+    "nm:pillars"
+   ]
+  }
+ ]
+}

@@ -275,3 +275,23 @@ a.ss-prev:hover {
     transition: none;
   }
 }
+
+/* «المسلم الجديد»'s way in on the sheet (add-on 0072-add160 §ج2): one row above the ten steps. */
+.nm-entry {
+  margin-bottom: 14px;
+}
+/* its own class, so the steps below stay the sheet's only .starter-step rows */
+.nm-entry-btn {
+  width: 100%;
+  min-height: 56px;
+  padding: 10px 14px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text);
+  text-align: start;
+  cursor: pointer;
+}
