@@ -1,0 +1,78 @@
+// The cards' names, notes and whether this build can draw them (the arrange and add lists, the long press's sheet).
+import type { Lang } from '../../../../../shared/api'
+import { hasLesson, LESSONS } from '../../../lessons/registry'
+import { mawaqifShown } from '../../daily/mawaqif/mawaqif-model'
+import { MAWAQIF } from '../../daily/mawaqif/strings-mawaqif'
+import { NAME_DAY } from '../../daily/names/strings-name-day'
+import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
+import { salafShown } from '../../daily/salaf/salaf-model'
+import { shortcutPlace, shortcutStyle } from '../../daily/shortcuts/model'
+import { FAST } from '../../daily/strings-fasting'
+import { TODAY } from '../../daily/strings-today'
+import { creditText } from '../sky/weather-credit'
+import { HOME } from '../strings'
+import type { CardId } from './model'
+import { HOME_CARDS } from './strings'
+
+const SALAF_TITLE = 'من أقوال السلف'
+const shortcutsLook = () => shortcutStyle(location.search)
+
+export function cardName(id: CardId, lang: Lang): string {
+  const H = HOME_CARDS[lang]
+  switch (id) {
+    case 'wird':
+      return ''
+    case 'shortcuts':
+      return H.shortcuts
+    case 'ayah':
+      return HOME[lang].ayahDayTitle
+    case 'hadith':
+      return HOME[lang].hadithDayTitle
+    case 'mawaqif':
+      return MAWAQIF[lang].title
+    case 'ramadan':
+      return RAMADAN[lang].title
+    case 'name':
+      return NAME_DAY[lang].title
+    case 'salaf':
+      return SALAF_TITLE
+    case 'nextPrayer':
+      return H.nextPrayer
+    case 'prayerLesson':
+      return LESSONS.prayer?.title[lang] ?? ''
+    case 'wuduLesson':
+      return LESSONS.wudu?.title[lang] ?? ''
+    case 'fasting':
+      return FAST[lang].noticeTitle
+    case 'qibla':
+      return TODAY[lang].tools.qibla
+    case 'weather':
+      return creditText(lang).title
+  }
+}
+
+/** Whether this build, in this language and look, can draw the card at all (the arrange and add lists name only these).
+ *  «وِردي اليوم» has its place kept (add-on 0072-add154 §5) and shows once the reading plan of 1.3 is in the app. */
+export function cardAvailable(id: CardId, lang: Lang): boolean {
+  const look = shortcutsLook()
+  switch (id) {
+    case 'wird':
+      return false
+    case 'shortcuts':
+      return look === 'off' || shortcutPlace(location.search) === 'date'
+    case 'mawaqif':
+      return look !== 'off' && mawaqifShown()
+    case 'salaf':
+      return salafShown(lang)
+    case 'prayerLesson':
+      return hasLesson('prayer')
+    case 'wuduLesson':
+      return hasLesson('wudu')
+    default:
+      return true
+  }
+}
+
+/** A note under the card's name in the lists. */
+export const cardNote = (id: CardId, lang: Lang): string | undefined => (id === 'ramadan' ? HOME_CARDS[lang].season : undefined)
+

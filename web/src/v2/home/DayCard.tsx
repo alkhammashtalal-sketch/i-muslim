@@ -28,6 +28,7 @@ import { tomorrowLine } from '../daily/fasting-line'
 import { FastingSheet, FastMark } from '../daily/FastingSheet'
 import { FAST } from '../daily/strings-fasting'
 import { hijriWritten } from '../daily/format'
+import { CompactCard, isCompact, SealBook, SealQuote, useCardView } from './yourday/Card'
 import './home.css'
 
 // The ayah of the day (reply 0031-add16 §1): data/daily-ayat.json, a list made by a fixed rule (the Beautiful Names'
@@ -76,23 +77,19 @@ function IconBook() {
   )
 }
 
-/** The day's three cards (reply 0071 §3): the date, «آية اليوم», «حديث اليوم». Each is an article, not a link. The
- *  ayah and its reference open the ayah page, the hadith and its badge open the hadith page; «التفسير» and «استمع»
+/** The date card and the lines under it (the locked first screen, CLAUDE.md §8). «آية اليوم» and «حديث اليوم» are
+ *  AyahOfDay and HadithOfDay below, cards of «يومك» (add-on 0072-add161 §2). Of the day's three cards (reply 0071 §3)
+ *  each is an article, not a link. The ayah and its reference open the ayah page, the hadith and its badge open the hadith page; «التفسير» and «استمع»
  *  are separate buttons; no share button (reply 0043 ب: sharing stays in the ayah's panel and on the hadith page). */
 /** `afterDate`: what stands right under the date card and its occasion line (the quick-access grid, add-on 0072-add28 §3). */
 export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
-  const { t, lang, content } = useI18n()
-  const r = useReadingStrings()
+  const { lang } = useI18n()
   const s = HOME[lang]
-  const ayahTitle = useId()
-  const hadithTitle = useId()
   // One date per visit of the page, taken when the cards first render (the day changes rarely while it is open).
   const [now] = useState(() => new Date())
   // The Umm al-Qura date on the disc (reply 0031-add10 §5) and the occasion under the card, with the same offset.
   const offset = useHijriOffset()
   const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset), [lang, now, offset])
-  const [ayah, setAyah] = useState<PassageResponse | null>(null)
-  const [hadith, setHadith] = useState<HadithPair | null>(null)
   const dateCard = useRef<HTMLElement>(null)
   // The sky with the time of day (add-on 0071-add16): the same clock and adhan object as the next-prayer line.
   const sky = useDaySky()
@@ -105,26 +102,6 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   // The occasion line says no more than the «غدًا» line when both name tomorrow's same day: then the «غدًا» line alone.
   const occSaid = !!fastLine && !!occ && occ.days === 1 && sameDay(occ.occasion.key, fast)
 
-  useEffect(() => {
-    let alive = true
-    // HadeethEnc's row in the content language (reply 0033 §أ1); a language it has no rows in reads the Arabic alone.
-    getToday(content).then(
-      (r) => alive && setHadith(r.hadith),
-      () => undefined,
-    )
-    const day = dailyAyah(now.getTime())
-    if (day) {
-      // Outside Arabic the meaning in the reader's language comes with it, for «استمع للمعنى» (add-on 0072-add14 §4).
-      getAyah(day.sura, day.aya, content).then(
-        (p) => alive && setAyah(p),
-        () => undefined,
-      )
-    }
-    return () => {
-      alive = false
-    }
-  }, [content, now])
-
   const locale = numberLocale(lang, { ca: 'gregory' })
   // The weekday and the Gregorian date go to the sky's two lower corners: the weekday at the start, the date at the end.
   const weekday = new Intl.DateTimeFormat(locale, { weekday: 'long' }).format(now)
@@ -133,18 +110,6 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   // In the corners while the year's longest weekday and date fit there, else one line under the card (corner-fit.ts).
   const corners = useCornerMode(dateCard, locale, now.getFullYear())
   const dateLabel = [weekday, hijri?.full, gDate].filter(Boolean).join(' · ')
-  const a = ayah?.ayah
-  // The meaning the device voice may read outside Arabic: the reader's own (QuranEnc), else Sahih International.
-  const meaning = lang !== 'ar' && ayah ? (ayah.meaning ? { text: ayah.meaning.text, lang: ayah.meaning.lang, ayah: ayah.text } : ayah.text_en ? { text: ayah.text_en, lang: 'en', ayah: ayah.text } : null) : null
-  const h = hadith?.ar
-  const split = h ? splitIntro(h) : null
-  // The reference as on the board and in the ayah's panel: sura · number · Makki/Madani.
-  const num = numFmt(lang)
-  const type = a ? SURA_TYPE[a.sura] : null
-  const refLine = a
-    ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(' · ')
-    : ''
-
   return (
     <>
       <article ref={dateCard} className="day-date" data-sky={sky.state ?? undefined} data-corners={corners} aria-label={fmt(s.cardLabel, { title: WIDGET_STRINGS[lang].names.date.name, date: dateLabel })}>
@@ -221,62 +186,125 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
         </>
       )}
       {afterDate}
-      {a && ayah && (
-        <article className="dc-card dc-ayah-card" aria-labelledby={ayahTitle}>
-          <h2 className="dc-title" id={ayahTitle}>
-            {s.ayahDayTitle}
-          </h2>
-          <a
-            className="dc-zone"
-            href={quranPath(a.sura, a.aya)}
-            aria-label={fmt(s.ayahPage, { ref: displayRef(ayah.ref, lang) })}
-            onClick={(e) => (e.preventDefault(), navigate(quranPath(a.sura, a.aya)))}
-          >
-            <p className="dc-ayah" lang="ar" dir="rtl" data-ayah={ayah.id}>
-              <AyahEnd text={ayah.text}>
-                <Mkp n={arabicDigits(ayahOf(ayah.id))} size={26} />
-              </AyahEnd>
-            </p>
-            <span className="dc-ref">{refLine}</span>
-          </a>
-          {/* The listen button under the ayah, at its lines' start (add-on 0072-add14): the reciter's recording, and
-              outside Arabic the meaning in the reader's language beside it; «التفسير» at the other end. */}
-          <div className="dc-pills dc-foot" dir="rtl">
-            <ListenAyah id={ayah.id} meaning={meaning} className="dc-listen" />
-            <button type="button" className="dc-pill" dir={lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'} onClick={() => navigate(quranPath(a.sura, a.aya))}>
-              <span className="dc-pill-in">
-                <IconBook />
-                {s.tafsir}
-              </span>
-            </button>
-          </div>
-        </article>
-      )}
-      {h && split && (
-        <article className="dc-card dc-hadith-card" aria-labelledby={hadithTitle}>
-          <h2 className="dc-title" id={hadithTitle}>
-            {s.hadithDayTitle}
-          </h2>
-          <a className="dc-zone dc-hadith" href={hadithPath(h.id)} aria-label={s.hadithPage} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))}>
-            {split.intro && (
-              <span className="dc-intro" lang="ar" dir="rtl">
-                {split.intro}
-              </span>
-            )}
-            <p className="dc-hadith-text" lang="ar" dir="rtl" data-hadith={h.id}>
-              {split.body}
-            </p>
-            <span className="dc-end">
-              <GradeBadge h={h} />
-              {h.attribution && (
-                <span className="dc-attr" lang="ar" dir="rtl">
-                  {h.attribution}
-                </span>
-              )}
-            </span>
-          </a>
-        </article>
-      )}
     </>
+  )
+}
+
+/** «آية اليوم» (reply 0071 §3): the ayah whole (never clamped, CLAUDE.md §3 rule 4), its reference, «التفسير» and
+ *  «استمع». In «يومك» compact (add-on 0072-add161 §2): its title and its reference alone, the ayah whole once opened. */
+export function AyahOfDay() {
+  const { t, lang, content } = useI18n()
+  const r = useReadingStrings()
+  const s = HOME[lang]
+  const view = useCardView()
+  const ayahTitle = useId()
+  const [now] = useState(() => new Date())
+  const [ayah, setAyah] = useState<PassageResponse | null>(null)
+  useEffect(() => {
+    let alive = true
+    const day = dailyAyah(now.getTime())
+    if (day) {
+      // Outside Arabic the meaning in the reader's language comes with it, for «استمع للمعنى» (add-on 0072-add14 §4).
+      getAyah(day.sura, day.aya, content).then(
+        (p) => alive && setAyah(p),
+        () => undefined,
+      )
+    }
+    return () => {
+      alive = false
+    }
+  }, [content, now])
+  const a = ayah?.ayah
+  // The meaning the device voice may read outside Arabic: the reader's own (QuranEnc), else Sahih International.
+  const meaning = lang !== 'ar' && ayah ? (ayah.meaning ? { text: ayah.meaning.text, lang: ayah.meaning.lang, ayah: ayah.text } : ayah.text_en ? { text: ayah.text_en, lang: 'en', ayah: ayah.text } : null) : null
+  // The reference as on the board and in the ayah's panel: sura · number · Makki/Madani.
+  const num = numFmt(lang)
+  const type = a ? SURA_TYPE[a.sura] : null
+  const refLine = a
+    ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(' · ')
+    : ''
+  if (!a || !ayah) return null
+  if (isCompact(view)) return <CompactCard seal={<SealBook />} title={s.ayahDayTitle} line={refLine} />
+  return (
+    <article className="dc-card dc-ayah-card" aria-labelledby={ayahTitle}>
+      <h2 className="dc-title" id={ayahTitle}>
+        {s.ayahDayTitle}
+      </h2>
+      <a
+        className="dc-zone"
+        href={quranPath(a.sura, a.aya)}
+        aria-label={fmt(s.ayahPage, { ref: displayRef(ayah.ref, lang) })}
+        onClick={(e) => (e.preventDefault(), navigate(quranPath(a.sura, a.aya)))}
+      >
+        <p className="dc-ayah" lang="ar" dir="rtl" data-ayah={ayah.id}>
+          <AyahEnd text={ayah.text}>
+            <Mkp n={arabicDigits(ayahOf(ayah.id))} size={26} />
+          </AyahEnd>
+        </p>
+        <span className="dc-ref">{refLine}</span>
+      </a>
+      {/* The listen button under the ayah, at its lines' start (add-on 0072-add14): the reciter's recording, and
+          outside Arabic the meaning in the reader's language beside it; «التفسير» at the other end. */}
+      <div className="dc-pills dc-foot" dir="rtl">
+        <ListenAyah id={ayah.id} meaning={meaning} className="dc-listen" />
+        <button type="button" className="dc-pill" dir={lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'} onClick={() => navigate(quranPath(a.sura, a.aya))}>
+          <span className="dc-pill-in">
+            <IconBook />
+            {s.tafsir}
+          </span>
+        </button>
+      </div>
+    </article>
+  )
+}
+
+/** «حديث اليوم» (reply 0071 §3): the hadith (a part; the whole text on its page), its grade badge and attribution. In
+ *  «يومك» compact: its title as HadeethEnc gives it, its grade and takhrij as received. */
+export function HadithOfDay() {
+  const { lang, content } = useI18n()
+  const s = HOME[lang]
+  const view = useCardView()
+  const hadithTitle = useId()
+  const [hadith, setHadith] = useState<HadithPair | null>(null)
+  useEffect(() => {
+    let alive = true
+    // HadeethEnc's row in the content language (reply 0033 §أ1); a language it has no rows in reads the Arabic alone.
+    getToday(content).then(
+      (r) => alive && setHadith(r.hadith),
+      () => undefined,
+    )
+    return () => {
+      alive = false
+    }
+  }, [content])
+  const h = hadith?.ar
+  const split = h ? splitIntro(h) : null
+  if (!h || !split) return null
+  if (isCompact(view))
+    return <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} line={h.title ?? undefined} lineAr sub={[h.grade, h.attribution].filter(Boolean).join(' · ')} subAr />
+  return (
+    <article className="dc-card dc-hadith-card" aria-labelledby={hadithTitle}>
+      <h2 className="dc-title" id={hadithTitle}>
+        {s.hadithDayTitle}
+      </h2>
+      <a className="dc-zone dc-hadith" href={hadithPath(h.id)} aria-label={s.hadithPage} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))}>
+        {split.intro && (
+          <span className="dc-intro" lang="ar" dir="rtl">
+            {split.intro}
+          </span>
+        )}
+        <p className="dc-hadith-text" lang="ar" dir="rtl" data-hadith={h.id}>
+          {split.body}
+        </p>
+        <span className="dc-end">
+          <GradeBadge h={h} />
+          {h.attribution && (
+            <span className="dc-attr" lang="ar" dir="rtl">
+              {h.attribution}
+            </span>
+          )}
+        </span>
+      </a>
+    </article>
   )
 }

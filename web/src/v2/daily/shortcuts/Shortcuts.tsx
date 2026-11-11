@@ -5,7 +5,7 @@
 // the Names of Allah are «ﷲ» in gold in both. With ?shortcuts=off the «يومك» grid of eight shows (HomeSlots.tsx).
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
 import type { Lang } from '../../../../../shared/api'
-import { useI18n } from '../../../i18n'
+import { numberLocale, useI18n } from '../../../i18n'
 import { LESSONS, hasLesson } from '../../../lessons/registry'
 import { openMosqueSearch } from '../../../native/android/maps'
 import { ANDROID } from '../../../native/android/strings'
@@ -30,6 +30,13 @@ import {
 import { SHORTCUTS } from './strings-shortcuts'
 import './shortcuts.css'
 import { focusAsk } from '../../home/focus-ask'
+import { isCompact, useCardView } from '../../home/yourday/Card'
+import { setTile } from '../../home/yourday/model'
+import { setLayout, useLayout } from '../../home/yourday/store'
+import { HOME_CARDS } from '../../home/yourday/strings'
+
+/** «رتّب المربعات» from «رتّب يومك» (add-on 0072-add161 §2, board H7): the grid opens its own arranging list. */
+export const TILES_EVENT = 'yourday:tiles'
 
 /** The look in force now (the address's ?shortcuts=, else Talal's). */
 export const shortcutsLook = () => shortcutStyle(location.search)
@@ -72,6 +79,27 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
   const [say, setSay] = useState('')
   const [dragId, setDragId] = useState<ShortcutId | null>(null)
   const listRef = useRef<HTMLOListElement>(null)
+  // «يومك» as cards: the tiles the reader hid, and the compact grid (its first row, «كل الاختصارات» for the rest).
+  const view = useCardView()
+  const H = HOME_CARDS[lang]
+  const off = new Set(useLayout().tilesOff)
+  const shown = order.filter((id) => !off.has(id))
+  const [more, setMore] = useState(false)
+  const firstRow = isCompact(view) && !more
+  const sectionRef = useRef<HTMLElement>(null)
+  const doneRef = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    const go = () => {
+      setArranging(true)
+      requestAnimationFrame(() => {
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
+        sectionRef.current?.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' })
+        doneRef.current?.focus({ preventScroll: true })
+      })
+    }
+    addEventListener(TILES_EVENT, go)
+    return () => removeEventListener(TILES_EVENT, go)
+  }, [])
   const drag = useRef<{ id: ShortcutId; grabY: number; y: number; dy: number; raf: number; up: () => void } | null>(null)
   const orderRef = useRef(order)
   useLayoutEffect(() => {
@@ -200,6 +228,7 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
 
   const reset = () => {
     setOrder(all.slice())
+    setLayout((l) => ({ ...l, tilesOff: [] }))
     setSay(s.resetDone)
   }
 
@@ -215,17 +244,18 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
 
   const t = TODAY[lang]
   return (
-    <section className={`dt-today sc-shortcuts is-${look} at-${at}`} aria-labelledby="sc-h" data-testid="shortcuts" data-look={look}>
+    <section ref={sectionRef} className={`dt-today sc-shortcuts is-${look} at-${at}${isCompact(view) ? ' yd-kgrid' : ''}`} aria-labelledby="sc-h" data-testid="shortcuts" data-look={look}>
       <div className="sc-head">
         <h2 id="sc-h">{t.todayTitle}</h2>
-        <button type="button" className="sc-arrange" onClick={() => setArranging((a) => !a)} aria-controls="sc-body" data-testid="shortcuts-arrange">
+        <button ref={doneRef} type="button" className="sc-arrange" onClick={() => setArranging((a) => !a)} aria-controls="sc-body" data-testid="shortcuts-arrange">
           {arranging ? s.done : s.arrange}
         </button>
       </div>
       <div id="sc-body">
         {!arranging ? (
-          <div className="sc-grid">
-            {order.map((id) => {
+          <>
+          <div className={`sc-grid${firstRow ? ' is-first-row' : ''}`}>
+            {shown.map((id) => {
               const label = shortcutLabel(id, lang)
               const maps = id === 'mosques' && isAndroid()
               const inner = (
@@ -248,9 +278,29 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
               )
             })}
           </div>
+          {isCompact(view) && shown.length > 4 && (
+            <button type="button" className="yd-alltiles" aria-expanded={more} onClick={() => setMore((m) => !m)} data-testid="shortcuts-all">
+              {more ? fill(H.fold, { name: H.shortcuts }) : fill(H.allTiles, { n: new Intl.NumberFormat(numberLocale(lang)).format(shown.length) })}
+            </button>
+          )}
+          </>
         ) : (
           <div className="sc-arranging">
             <p className="sc-hint">{s.arrangeHint}</p>
+            {/* The preview of the grid as it will show (board H7), for sight only: the list below says the same. */}
+            <p className="yd-preview-h" aria-hidden="true">
+              {H.preview}
+            </p>
+            <div className="yd-mini-grid" aria-hidden="true" data-testid="shortcuts-preview">
+              {shown.map((id) => (
+                <span key={id} className="yd-mini" data-id={id}>
+                  <span className="sc-ic">
+                    <ShortcutMark id={id} look={look} />
+                  </span>
+                  <span className="yd-mini-label">{shortcutLabel(id, lang)}</span>
+                </span>
+              ))}
+            </div>
             <ol className="sc-list" ref={listRef}>
               {order.map((id, i) => {
                 const name = shortcutLabel(id, lang)
@@ -269,6 +319,16 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
                       <ShortcutMark id={id} look={look} />
                     </span>
                     <span className="sc-row-label">{name}</span>
+                    <button
+                      type="button"
+                      role="switch"
+                      className="yd-switch"
+                      aria-checked={!off.has(id)}
+                      aria-label={fill(H.showOf, { name })}
+                      onClick={() => setLayout((l) => setTile(l, id, off.has(id)))}
+                    >
+                      <span className="yd-switch-knob" aria-hidden="true" />
+                    </button>
                     <button type="button" className="sc-move sc-earlier" aria-label={fill(s.earlier, { name })} disabled={i === 0} onClick={() => onArrow(id, -1)}>
                       <IcUp />
                     </button>
@@ -279,7 +339,7 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
                 )
               })}
             </ol>
-            {!isDefaultOrder(order, all) && (
+            {(!isDefaultOrder(order, all) || off.size > 0) && (
               <button type="button" className="sc-reset" onClick={reset}>
                 {s.reset}
               </button>

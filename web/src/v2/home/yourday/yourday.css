@@ -1,0 +1,565 @@
+/* «يومك» as cards (add-on 0072-add161 §2, boards in relay/w1/0072-review-queue/home-cards-1.3/): the ivory compact card
+ * with its lazward seal, «+ أضف كرتًا», the long press's sheet and «رتّب يومك». Day only, as the app. Every target
+ * 44 px at least; motion 180 ms at most, none with reduced motion. */
+.v2-home,
+dialog.sheet {
+  --yd-ivory: #f8f1e2;
+  --yd-ivory-line: #d9bf83;
+  --yd-seal-ink: #f1d590;
+}
+
+/* The frame of a card: no box of its own, so an expanded card is the section exactly as before. */
+.yd-frame {
+  display: contents;
+  -webkit-touch-callout: none;
+}
+/* A compact card opened in place by a tap (H3): the full card, its fold arrow above it. */
+.yd-frame.yd-opened {
+  display: block;
+  animation: yd-open 0.18s ease-out;
+}
+@keyframes yd-open {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.yd-fold-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -6px 0 2px;
+}
+.yd-fold {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--primary);
+  cursor: pointer;
+}
+/* The long press lifts the card a little before its sheet opens (H6). */
+.yd-held {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 2px var(--primary),
+    0 16px 34px rgba(30, 58, 107, 0.18);
+  transition:
+    transform 0.18s ease-out,
+    box-shadow 0.18s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .yd-frame.yd-opened {
+    animation: none;
+  }
+  .yd-held {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---- the compact card (H2) */
+.yd-kc {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 80px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--yd-ivory-line);
+  border-radius: 22px;
+  background: var(--yd-ivory);
+  box-shadow:
+    0 1px 2px var(--sh1),
+    0 10px 26px var(--sh2);
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+div.yd-kc {
+  cursor: default;
+}
+.yd-kc:focus-visible,
+.yd-fold:focus-visible,
+.yd-add:focus-visible,
+.yd-btn:focus-visible,
+.yd-menu-item:focus-visible,
+.yd-handle:focus-visible,
+.yd-move:focus-visible,
+.yd-switch:focus-visible,
+.yd-seg button:focus-visible,
+.yd-alltiles:focus-visible,
+.yd-credit:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.yd-seal {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  margin-inline-end: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--yd-seal-ink);
+  box-shadow:
+    0 0 0 2px var(--yd-ivory),
+    0 0 0 3.5px var(--gold);
+}
+.yd-tx {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.yd-k1 {
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.yd-k2 {
+  font-size: 1.03125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+.yd-k2.is-ar {
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  line-height: 1.9;
+}
+.yd-k3 {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+  overflow-wrap: break-word;
+}
+.yd-go {
+  flex: none;
+  display: flex;
+  margin-inline-start: 8px;
+  color: #6f6452;
+}
+.yd-corner {
+  position: absolute;
+  top: 9px;
+  display: flex;
+  color: var(--yd-ivory-line);
+}
+[dir='rtl'] .yd-corner {
+  left: 12px;
+}
+[dir='ltr'] .yd-corner {
+  right: 12px;
+}
+.yd-kc.is-large {
+  min-height: 112px;
+  padding: 18px 16px;
+}
+.yd-kc.is-large .yd-seal {
+  width: 56px;
+  height: 56px;
+}
+.yd-kc.is-large .yd-k2 {
+  font-size: 1.25rem;
+}
+.yd-kc.is-large .yd-k3 {
+  font-size: 0.875rem;
+}
+.yd-credit {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ---- the quick-access grid as a compact card: its first row, then «كل الاختصارات» */
+.sc-shortcuts.yd-kgrid {
+  padding: 12px 12px 6px;
+  border: 1px solid var(--yd-ivory-line);
+  border-radius: 22px;
+  background: var(--yd-ivory);
+  box-shadow:
+    0 1px 2px var(--sh1),
+    0 10px 26px var(--sh2);
+}
+.sc-grid.is-first-row > :nth-child(n + 5) {
+  display: none;
+}
+@media (max-width: 359px) {
+  .sc-grid.is-first-row > :nth-child(n + 4) {
+    display: none;
+  }
+}
+.yd-alltiles {
+  display: block;
+  min-height: 44px;
+  margin: 4px auto 0;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+/* the grid's preview in its own arranging list (H7) */
+.yd-preview-h {
+  margin: 4px 4px 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.yd-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.yd-mini {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  padding: 6px 2px;
+  border-radius: 16px;
+  border: 1px solid var(--hairline);
+  background: var(--card);
+}
+.yd-mini .sc-ic {
+  width: 30px;
+  height: 30px;
+  border-radius: 11px;
+}
+.yd-mini .sc-emoji {
+  font-size: 16px;
+}
+.yd-mini-label {
+  font-size: 0.75rem;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* ---- «+ أضف كرتًا»: small and calm, at the end of the home page */
+.yd-add {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.yd-add svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---- the sheets */
+.yd-hint {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.yd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.yd-btn.is-wide {
+  width: 100%;
+}
+.yd-btn.is-primary {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.yd-btn svg {
+  flex: none;
+}
+.yd-addlist,
+.yd-arrange,
+.yd-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.yd-adds {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.yd-addrow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.yd-addrow .yd-btn {
+  align-self: flex-end;
+}
+.yd-preview {
+  pointer-events: none;
+}
+.yd-preview .yd-kc {
+  box-shadow: none;
+}
+.yd-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 4px;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+.yd-menu-item svg {
+  flex: none;
+  color: var(--primary);
+}
+.yd-fixed {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  min-height: 52px;
+  padding: 8px 14px;
+  border: 1.5px dashed #b9ab8e;
+  border-radius: 18px;
+  font-size: 0.84375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.yd-fixed svg {
+  flex: none;
+}
+.yd-alls {
+  display: flex;
+  gap: 8px;
+}
+.yd-alls .yd-btn {
+  flex: 1;
+}
+.yd-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.yd-group-h {
+  margin: 4px 4px 0;
+  font-size: 0.90625rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.yd-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.yd-row {
+  position: relative;
+  padding: 4px 6px 8px;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  box-shadow: 0 1px 2px var(--sh1);
+}
+.yd-row.is-drag {
+  z-index: 2;
+  box-shadow:
+    0 0 0 2px var(--primary),
+    0 18px 36px rgba(30, 58, 107, 0.22);
+}
+.yd-row-1,
+.yd-row-2 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.yd-row-2 {
+  margin-inline-start: 48px;
+}
+.yd-row-name {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.96875rem;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+.yd-row-name small {
+  font-size: 0.78125rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.yd-row.is-off .yd-row-name {
+  color: var(--muted);
+}
+.yd-handle,
+.yd-move {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--primary);
+  cursor: pointer;
+}
+.yd-move {
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+}
+.yd-move:disabled {
+  color: var(--faint);
+  opacity: 0.5;
+  cursor: default;
+}
+.yd-handle {
+  touch-action: none;
+  cursor: grab;
+  color: var(--muted);
+}
+.yd-row.is-drag .yd-handle {
+  cursor: grabbing;
+}
+/* the switch: a 44 px target around a small track */
+.yd-switch {
+  flex: none;
+  position: relative;
+  width: 52px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.yd-switch::before {
+  content: '';
+  position: absolute;
+  top: 9px;
+  left: 2px;
+  width: 48px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--track);
+  box-shadow: inset 0 0 0 1px rgba(40, 30, 15, 0.18);
+}
+.yd-switch[aria-checked='true']::before {
+  background: var(--primary);
+  box-shadow: none;
+}
+.yd-switch-knob {
+  position: absolute;
+  top: 12px;
+  left: 5px;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform 0.18s ease-out;
+}
+.yd-switch[aria-checked='true'] .yd-switch-knob {
+  transform: translateX(22px);
+}
+[dir='rtl'] .yd-switch-knob {
+  left: auto;
+  right: 5px;
+}
+[dir='rtl'] .yd-switch[aria-checked='true'] .yd-switch-knob {
+  transform: translateX(-22px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .yd-switch-knob {
+    transition: none;
+  }
+}
+.yd-seg {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--card);
+}
+.yd-seg button {
+  flex: 1;
+  min-width: 0;
+  min-height: 38px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.84375rem;
+  cursor: pointer;
+}
+.yd-seg button.is-on {
+  background: var(--tint-blue);
+  color: var(--primary);
+  font-weight: 600;
+  box-shadow: 0 0 0 1.5px var(--primary);
+}
+@media (max-width: 359px) {
+  .yd-row-2 {
+    margin-inline-start: 0;
+  }
+}

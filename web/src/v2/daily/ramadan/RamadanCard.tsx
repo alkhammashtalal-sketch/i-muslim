@@ -15,10 +15,12 @@ import { TODAY } from '../strings-today'
 import { daysText, RAMADAN_PATH } from './RamadanPage'
 import { cardShown, ramadanState } from './ramadan-model'
 import { RAMADAN } from './strings-ramadan'
+import { CompactCard, isCompact, SealMoon, useCardView } from '../../home/yourday/Card'
 import './ramadan.css'
 
 export function RamadanCard() {
   const { lang } = useI18n()
+  const view = useCardView()
   const R = RAMADAN[lang]
   const s = TODAY[lang]
   const offset = useHijriOffset()
@@ -35,6 +37,8 @@ export function RamadanCard() {
     line = fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })
     if (place) line += ` · ${s.iftar} ${timeOf(dayTimes(place, today, { ...prayerOptions(loadPrayerPrefs(place)), ramadan: true }).maghrib, lang, place.timeZone)}`
   }
+  // «يومك» compact (add-on 0072-add161 §2): the same title and line on the ivory card; it opens its page as before.
+  if (isCompact(view)) return <CompactCard seal={<SealMoon />} title={fill(R.yearTitle, { y: num(state.ramadan.year, lang) })} line={line} href={RAMADAN_PATH} testId="home-ramadan" />
   const go = (e: MouseEvent) => {
     e.preventDefault()
     openToday(RAMADAN_PATH)
