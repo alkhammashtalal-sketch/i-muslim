@@ -45,11 +45,47 @@ export function loadCities(): Promise<CityRow[]> {
   return cities
 }
 
-/** The city's name in the interface: the Arabic name GeoNames lists in the Arabic interface, else its own name. */
-export const cityName = (r: CityRow, lang: Lang) => (lang === 'ar' && r[1] ? r[1] : r[0])
+/** The languages with a file of city names in their own language (decision 13, decisions-1.3: GeoNames' alternate
+ *  names, CC BY 4.0, scripts/daily/city-names.mjs → public/geo/names/<lang>.json). Arabic keeps the Arabic name of the
+ *  list, English the list's own name. */
+export const CITY_NAME_LANGS: readonly string[] = ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
+type NamesFile = { of: string; count: number; names: Record<string, string> }
+const localNames = new Map<string, Map<CityRow, string>>()
+const namesLoading = new Map<string, Promise<void>>()
+/** The city names in a language, fetched with the list the first time they are needed (none for Arabic and English). */
+export function loadCityNames(lang: Lang): Promise<void> {
+  if (!CITY_NAME_LANGS.includes(lang)) return Promise.resolve()
+  let p = namesLoading.get(lang)
+  if (!p) {
+    p = Promise.all([
+      loadCities(),
+      fetch(`/geo/names/${lang}.json`).then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`)
+        return r.json() as Promise<NamesFile>
+      }),
+    ]).then(([rows, f]) => {
+      // the indexes are the list's rows only when the file was built from this list
+      if (f.count !== rows.length) return
+      const m = new Map<CityRow, string>()
+      for (const [i, n] of Object.entries(f.names)) if (rows[Number(i)]) m.set(rows[Number(i)], n)
+      localNames.set(lang, m)
+    })
+    p.catch(() => namesLoading.delete(lang))
+    namesLoading.set(lang, p)
+  }
+  return p
+}
+/** The city's name in the reader's language where GeoNames has one (loadCityNames), else as before. */
+export const localCityName = (r: CityRow, lang: Lang): string | undefined => localNames.get(lang)?.get(r)
 
-/** The nearest listed city within 30 km of a position (to name a located place), or null. */
-export async function nearestCity(p: { lat: number; lng: number }): Promise<CityRow | null> {
+/** The city's name in the interface: the Arabic name GeoNames lists in the Arabic interface; in the other languages its
+ *  name in that language where GeoNames has one (decision 13), else its own name. */
+export const cityName = (r: CityRow, lang: Lang) => (lang === 'ar' && r[1] ? r[1] : (localCityName(r, lang) ?? r[0]))
+
+/** The nearest listed city within 30 km of a position (to name a located place), or null; with a language, its names
+ *  in that language are loaded first, so cityName gives them. */
+export async function nearestCity(p: { lat: number; lng: number }, lang?: Lang): Promise<CityRow | null> {
+  if (lang) await loadCityNames(lang).catch(() => undefined)
   const rows = await loadCities().catch(() => [] as CityRow[])
   let best: CityRow | null = null
   let bestD = 30_000
@@ -67,7 +103,7 @@ export function usePlaceName(place: Place | null): string | null {
   const [near, setNear] = useState<string | null>(null)
   useEffect(() => {
     let alive = true
-    if (place?.source === 'gps') nearestCity(place).then((r) => alive && setNear(r ? cityName(r, lang) : null))
+    if (place?.source === 'gps') nearestCity(place, lang).then((r) => alive && setNear(r ? cityName(r, lang) : null))
     return () => {
       alive = false
     }
@@ -88,15 +124,16 @@ export function PlaceSheet({ open, onClose, onPick }: { open: boolean; onClose: 
   useEffect(() => {
     if (!open) return
     let alive = true
-    loadCities()
-      .then((r) => alive && setRows(r))
+    Promise.all([loadCities(), loadCityNames(lang).catch(() => undefined)])
+      .then(([r]) => alive && setRows(r))
       .catch(() => alive && setRows([]))
     return () => {
       alive = false
     }
-  }, [open])
+  }, [open, lang])
 
-  const found = useMemo(() => (rows && q.trim() ? searchCities(rows, q, 30) : []), [rows, q])
+  // searched by its name in the reader's language too (decision 13)
+  const found = useMemo(() => (rows && q.trim() ? searchCities(rows, q, 30, (r) => localCityName(r, lang)) : []), [rows, q, lang])
 
   const useMine = async () => {
     setBusy(true)

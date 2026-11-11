@@ -34,12 +34,15 @@ const KEPT = {
   // Add-on 0072-add158 §1.6: no mp3quran list in these languages, so mp3quran's English names; and the few names
   // mp3quran's own Bengali, Russian, Malayalam and Thai lists write in Latin letters (read ids); Russian 4 is
   // mp3quran's «Абу Бакр Aль Шатри», a Latin «A» inside the Cyrillic, as its list writes it.
-  recitersAll: ['hi', 'uz', 'am', 'ta', 'ja'],
+  recitersAll: ['hi', 'am', 'ta', 'ja'],
   // mp3quran writes these names in Latin letters in its own list of the language; with those added in 1.3 (add-on
   // 0072-add160 §ب3), as its lists of 11 November 2026 give them.
   recitersSome: {
     bn: [340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
     ru: [4, 136, 283, 297, 306, 307, 314, 316, 340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
+    // Uzbek (decision 14, decisions-1.3): mp3quran's Russian (Cyrillic) name; English where the Russian list writes
+    // Latin, and for 256 and 259, whose Russian rows are lists of keywords («Коран,Аудио,Библиотека,MP3,…»), not names.
+    uz: [4, 136, 256, 259, 283, 297, 306, 307, 314, 316, 340, 10904, 10905, 10906, 10908, 10913, 10917, 10918],
     ml: [10904, 10905, 10906, 10908, 10913, 10917, 10918],
     th: [10904, 10905, 10906, 10908, 10913, 10917, 10918],
   } as Record<string, number[]>,
@@ -135,9 +138,15 @@ describe('what stays in Latin letters, by name', () => {
     }
   })
 
-  it('the located city: GeoNames’ own name outside Arabic (its list has no name labelled by language)', () => {
+  it('the located city: its name in the reader’s language where GeoNames has one (decision 13), else GeoNames’ own name', () => {
     const place = read('web/src/v2/daily/place.tsx')
-    expect(place).toMatch(/export const cityName = \(r: CityRow, lang: Lang\) => \(lang === 'ar' && r\[1\] \? r\[1\] : r\[0\]\)/)
+    expect(place).toMatch(/export const cityName = \(r: CityRow, lang: Lang\) => \(lang === 'ar' && r\[1\] \? r\[1\] : \(localCityName\(r, lang\) \?\? r\[0\]\)\)/)
+    // Riyadh in each language not written in Latin letters: in its own letters, but Uzbek (GeoNames has no Cyrillic
+    // Uzbek name for it; the other names' letters are checked in worker/test/city-names-d13.test.ts)
+    const rows = JSON.parse(read('web/public/geo/cities.json')).rows as [string, string, number, number, string][]
+    const riyadh = rows.findIndex((r) => r[0] === 'Riyadh' && r[4] === 'SA')
+    const missing = NON_LATIN.filter((l) => l !== 'ar' && !(JSON.parse(read(`web/public/geo/names/${l}.json`)).names as Record<string, string>)[riyadh])
+    expect(missing).toEqual(['uz'])
   })
 
   it('the names of works and products the audit keeps, and nothing of ours', () => {

@@ -52,7 +52,6 @@
  ],
  "written": "2026-11-11",
  "skipped": [],
- "raised": "2026-11-11, reciters-1.3 (add-on 0072-add160 §ب3), for the coordinator to accept or refuse: ui latinLeak raised by exactly the names of the 75 reciters added, in Latin letters where mp3quran has no list of the language (hi, uz, am, ta, ja: +75 each, add-on 0072-add158 §1.6) or writes them in Latin in its own list (bn +6, ru +12, ml +6, th +6). No other count changed; none fell.",
  "counts": {
   "ar": {
    "ayah": {
@@ -227,7 +226,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -265,7 +264,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10178,
+    "arabicOnly": 10177,
     "absent": 1532,
     "latinLeak": 0
    },
@@ -313,7 +312,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 100,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -325,7 +324,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -333,7 +332,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 1
+    "latinLeak": 0
    },
    "notifications": {
     "englishOnly": 0,
@@ -363,7 +362,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10060,
+    "arabicOnly": 10059,
     "absent": 1400,
     "latinLeak": 0
    },
@@ -411,7 +410,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 100,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -423,7 +422,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -461,13 +460,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 16428,
+    "arabicOnly": 16383,
     "absent": 0,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 221,
+    "arabicOnly": 216,
     "absent": 0,
     "latinLeak": 0
    },
@@ -509,7 +508,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 144,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -521,7 +520,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -559,7 +558,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10381,
+    "arabicOnly": 10377,
     "absent": 1307,
     "latinLeak": 0
    },
@@ -607,7 +606,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 103,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -619,7 +618,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -657,7 +656,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 11459,
+    "arabicOnly": 11457,
     "absent": 1485,
     "latinLeak": 0
    },
@@ -705,7 +704,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 101,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -717,7 +716,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -755,7 +754,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10986,
+    "arabicOnly": 10981,
     "absent": 1510,
     "latinLeak": 0
    },
@@ -803,7 +802,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 104,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -815,7 +814,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -853,13 +852,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 11060,
+    "arabicOnly": 11049,
     "absent": 1071,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 78,
+    "arabicOnly": 76,
     "absent": 0,
     "latinLeak": 0
    },
@@ -901,7 +900,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 110,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -913,7 +912,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -921,7 +920,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 10
+    "latinLeak": 9
    },
    "notifications": {
     "englishOnly": 0,
@@ -1011,7 +1010,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1019,7 +1018,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 164
+    "latinLeak": 163
    },
    "notifications": {
     "englishOnly": 0,
@@ -1109,7 +1108,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1117,7 +1116,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 1
+    "latinLeak": 0
    },
    "notifications": {
     "englishOnly": 0,
@@ -1147,7 +1146,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10081,
+    "arabicOnly": 10080,
     "absent": 1450,
     "latinLeak": 0
    },
@@ -1195,7 +1194,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 100,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1207,7 +1206,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1215,7 +1214,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 17
+    "latinLeak": 16
    },
    "notifications": {
     "englishOnly": 0,
@@ -1305,7 +1304,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1313,7 +1312,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 1
+    "latinLeak": 0
    },
    "notifications": {
     "englishOnly": 0,
@@ -1336,20 +1335,20 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 6181,
+    "englishOnly": 632,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 14103,
+    "arabicOnly": 14067,
     "absent": 65,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 138,
+    "arabicOnly": 133,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1391,7 +1390,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 135,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1403,7 +1402,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1501,7 +1500,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1539,13 +1538,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 15002,
+    "arabicOnly": 14958,
     "absent": 0,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 153,
+    "arabicOnly": 148,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1587,7 +1586,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 143,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1599,7 +1598,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1697,7 +1696,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1705,7 +1704,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 2
+    "latinLeak": 1
    },
    "notifications": {
     "englishOnly": 0,
@@ -1735,13 +1734,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 15607,
+    "arabicOnly": 15564,
     "absent": 0,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 191,
+    "arabicOnly": 186,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1783,7 +1782,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 142,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1795,7 +1794,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1803,7 +1802,7 @@
     "englishOnly": 3,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 163
+    "latinLeak": 19
    },
    "notifications": {
     "englishOnly": 0,
@@ -1833,7 +1832,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 9850,
+    "arabicOnly": 9849,
     "absent": 1524,
     "latinLeak": 0
    },
@@ -1881,7 +1880,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 100,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1893,7 +1892,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1991,7 +1990,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2089,7 +2088,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2097,7 +2096,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 162
+    "latinLeak": 161
    },
    "notifications": {
     "englishOnly": 0,
@@ -2187,7 +2186,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2225,13 +2224,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10989,
+    "arabicOnly": 10979,
     "absent": 1107,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 78,
+    "arabicOnly": 76,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2273,7 +2272,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 109,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2285,7 +2284,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2383,7 +2382,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2391,7 +2390,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 163
+    "latinLeak": 162
    },
    "notifications": {
     "englishOnly": 0,
@@ -2481,7 +2480,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2489,7 +2488,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 8
+    "latinLeak": 7
    },
    "notifications": {
     "englishOnly": 0,
@@ -2579,7 +2578,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2587,7 +2586,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 1
+    "latinLeak": 0
    },
    "notifications": {
     "englishOnly": 0,
@@ -2617,13 +2616,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 14328,
+    "arabicOnly": 14286,
     "absent": 0,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 140,
+    "arabicOnly": 135,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2665,7 +2664,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 141,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2677,7 +2676,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2685,7 +2684,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 9
+    "latinLeak": 8
    },
    "notifications": {
     "englishOnly": 0,
@@ -2715,13 +2714,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 13247,
+    "arabicOnly": 13215,
     "absent": 349,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 120,
+    "arabicOnly": 117,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2763,7 +2762,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 131,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2775,7 +2774,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2813,13 +2812,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 16028,
+    "arabicOnly": 15981,
     "absent": 1,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 205,
+    "arabicOnly": 200,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2861,7 +2860,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 146,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2873,7 +2872,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2881,7 +2880,7 @@
     "englishOnly": 5,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 163
+    "latinLeak": 162
    },
    "notifications": {
     "englishOnly": 0,
@@ -2911,13 +2910,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 12706,
+    "arabicOnly": 12678,
     "absent": 529,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 127,
+    "arabicOnly": 122,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2959,7 +2958,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 127,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2971,7 +2970,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3009,13 +3008,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 16045,
+    "arabicOnly": 15999,
     "absent": 0,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 198,
+    "arabicOnly": 193,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3057,7 +3056,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 145,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3069,7 +3068,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3107,13 +3106,13 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 15443,
+    "arabicOnly": 15399,
     "absent": 0,
     "latinLeak": 0
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 182,
+    "arabicOnly": 177,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3155,7 +3154,7 @@
    },
    "cards": {
     "englishOnly": 0,
-    "arabicOnly": 143,
+    "arabicOnly": 99,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3167,7 +3166,7 @@
    },
    "widgets": {
     "englishOnly": 0,
-    "arabicOnly": 5,
+    "arabicOnly": 3,
     "absent": 0,
     "latinLeak": 0
    },

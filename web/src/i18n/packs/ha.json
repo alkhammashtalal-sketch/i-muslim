@@ -2322,7 +2322,7 @@
   "sources.wmm.terms": "Mallakar jama'a",
   "sources.osm.take": "Masallatai na kusa",
   "sources.osm.fetchedNote": "Idan ka buɗe allon; ana ajiye shi mako guda ga kowane murabba'i",
-  "sources.geonames.take": "Sunayen garuruwa, ga waɗanda ba sa raba wurinsu",
+  "sources.geonames.take": "Sunayen garuruwa, ga waɗanda ba sa raba wurinsu, da sunan gari a harshenku inda aka jera shi",
   "sources.ummalqura.name": "Kalandar Ummul Ƙura",
   "sources.ummalqura.take": "Kwanan watan Hijira, daga burauzar da kanta",
   "sources.ummalqura.fetchedNote": "Ana lissafa shi a burauzarka, ba tare da fayil ko sabar ba",
@@ -2630,7 +2630,10 @@
   "listenNote": "Karatuttukan mutane da wannan riwaya kamar yadda mp3quran.net ta yi musu alama, ana kunna su daga sabobinsu idan ka danna; ba mu ajiye su.",
   "playSura": "Saurari Surar {sura}",
   "notInMoshaf": "Wannan sura ba ta cikin wannan rikodin.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Riwayoyi da karatu kaɗai",
+  "audioIntro": "Riwayoyin da Cibiyar ba ta buga rubutunsu ba, waɗanda ke da karatun mutane a mp3quran.net, ana kunna su daga sabobinsu idan ka danna.",
+  "audioLabel": "Karatu da wannan riwaya; rubutun da aka nuna na {name} ne"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Wirdina na yau",

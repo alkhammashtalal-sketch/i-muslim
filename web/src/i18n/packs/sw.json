@@ -2313,7 +2313,7 @@
   "sources.wmm.terms": "Mali ya umma",
   "sources.osm.take": "Misikiti iliyo karibu",
   "sources.osm.fetchedNote": "Unapofungua skrini; huhifadhiwa wiki moja kwa kila kisanduku",
-  "sources.geonames.take": "Majina ya miji, kwa wasioshiriki mahali walipo",
+  "sources.geonames.take": "Majina ya miji, kwa wasioshiriki mahali walipo, na jina la mji kwa lugha yako pale lilipoorodheshwa",
   "sources.ummalqura.name": "Kalenda ya Ummul-Qura",
   "sources.ummalqura.take": "Tarehe ya Hijria, kutoka kivinjari chenyewe",
   "sources.ummalqura.fetchedNote": "Hukokotolewa katika kivinjari chako, bila faili wala seva",
@@ -2621,7 +2621,10 @@
   "listenNote": "Visomo vya binadamu kwa riwaya hii kama mp3quran.net ilivyoviwekea alama, huchezwa kutoka seva zao unapobonyeza; hatuvihifadhi.",
   "playSura": "Sikiliza Sura {sura}",
   "notInMoshaf": "Sura hii haimo katika rekodi hii.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Riwaya kwa kisomo tu",
+  "audioIntro": "Riwaya ambazo Jumba halijachapisha maandishi yake, zenye visomo vya binadamu kwenye mp3quran.net, huchezwa kutoka seva zao unapobonyeza.",
+  "audioLabel": "Kisomo kwa riwaya hii; maandishi yanayoonyeshwa ni ya {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Wirdi wangu wa leo",

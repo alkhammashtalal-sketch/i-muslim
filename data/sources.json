@@ -1042,20 +1042,20 @@
    "group": "tools",
    "name": "GeoNames",
    "take": {
-    "ar": "أسماء المدن لمن لا يشارك موقعه",
-    "en": "City names, for those who do not share their location",
-    "ur": "شہروں کے نام، ان کے لیے جو اپنا مقام شیئر نہیں کرتے",
-    "id": "Nama kota, bagi yang tidak membagikan lokasinya",
-    "ms": "Nama bandar, bagi yang tidak berkongsi lokasi",
-    "tr": "Konumunu paylaşmayanlar için şehir adları",
-    "fr": "Les noms de villes, pour qui ne partage pas sa position",
-    "es": "Nombres de ciudades, para quien no comparte su ubicación",
-    "bn": "যাঁরা অবস্থান শেয়ার করেন না তাঁদের জন্য শহরের নাম",
-    "hi": "शहरों के नाम, उनके लिए जो अपना स्थान साझा नहीं करते"
+    "ar": "أسماء المدن لمن لا يشارك موقعه، واسم المدينة بلغتك حيث ذكره",
+    "en": "City names, for those who do not share their location, and each city's name in your language where it lists one",
+    "ur": "شہروں کے نام، ان کے لیے جو اپنا مقام شیئر نہیں کرتے، اور جہاں درج ہو وہاں شہر کا نام آپ کی زبان میں",
+    "id": "Nama kota, bagi yang tidak membagikan lokasinya, dan nama kota dalam bahasa Anda jika tercantum di sana",
+    "ms": "Nama bandar, bagi yang tidak berkongsi lokasi, dan nama bandar dalam bahasa anda jika tersenarai di sana",
+    "tr": "Konumunu paylaşmayanlar için şehir adları ve listelendiği yerde şehrin sizin dilinizdeki adı",
+    "fr": "Les noms de villes, pour qui ne partage pas sa position, et le nom de la ville dans votre langue quand il y figure",
+    "es": "Nombres de ciudades, para quien no comparte su ubicación, y el nombre de la ciudad en su idioma cuando figura allí",
+    "bn": "যাঁরা অবস্থান শেয়ার করেন না তাঁদের জন্য শহরের নাম, এবং যেখানে তালিকাভুক্ত সেখানে আপনার ভাষায় শহরের নাম",
+    "hi": "शहरों के नाम, उनके लिए जो अपना स्थान साझा नहीं करते, और जहाँ दर्ज हो वहाँ आपकी भाषा में शहर का नाम"
    },
    "tail": "CC BY 4.0",
    "licence": { "name": "CC BY 4.0", "url": "https://download.geonames.org/export/dump/readme.txt" },
-   "fetched": ["2026-10-13"],
+   "fetched": ["2026-10-13", "2026-11-12"],
    "site": "https://www.geonames.org/"
   },
   {

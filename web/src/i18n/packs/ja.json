@@ -2247,7 +2247,7 @@
   "sources.wmm.terms": "パブリックドメイン",
   "sources.osm.take": "近くのモスク",
   "sources.osm.fetchedNote": "画面を開いたときに。区画ごとに 1 週間保存",
-  "sources.geonames.take": "位置情報を共有しない人のための都市名",
+  "sources.geonames.take": "位置情報を共有しない人のための都市名と、掲載がある場合はあなたの言語での都市名",
   "sources.ummalqura.name": "ウンム・アル＝クラー暦",
   "sources.ummalqura.take": "ブラウザ自体によるヒジュラ暦の日付",
   "sources.ummalqura.fetchedNote": "ファイルもサーバーも使わず、あなたのブラウザで計算",
@@ -2554,7 +2554,10 @@
   "listenNote": "この伝承による人の読誦で、mp3quran.net の表示どおりです。押すと先方のサーバーから再生され、当方では保管しません。",
   "playSura": "第{sura}章を聴く",
   "notInMoshaf": "この章はこの録音にありません。",
-  "hafs": "ハフス"
+  "hafs": "ハフス",
+  "audioTitle": "読誦のみの伝承",
+  "audioIntro": "印刷所が本文を公開していない伝承で、mp3quran.net に人による読誦があるもの。押すとそのサーバーから再生します。",
+  "audioLabel": "この伝承による読誦。表示される本文は{name}のものです"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "今日の私のウィルド",

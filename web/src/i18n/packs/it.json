@@ -2411,7 +2411,7 @@
   "sources.wmm.terms": "Pubblico dominio",
   "sources.osm.take": "Moschee vicine",
   "sources.osm.fetchedNote": "Quando apri la schermata; conservato una settimana per cella",
-  "sources.geonames.take": "Nomi delle città, per chi non condivide la propria posizione",
+  "sources.geonames.take": "Nomi delle città, per chi non condivide la propria posizione, e il nome della città nella tua lingua dove è elencato",
   "sources.ummalqura.name": "Calendario Umm al-Qura",
   "sources.ummalqura.take": "La data hijri, dal browser stesso",
   "sources.ummalqura.fetchedNote": "Calcolata nel tuo browser, senza file e senza server",
@@ -2720,7 +2720,10 @@
   "listenNote": "Recitazioni umane in questa trasmissione come le etichetta mp3quran.net, riprodotte dai suoi server quando premi; non le ospitiamo.",
   "playSura": "Ascolta la sura {sura}",
   "notInMoshaf": "Questa sura non è in questa registrazione.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Trasmissioni solo in recitazione",
+  "audioIntro": "Trasmissioni di cui il Complesso non ha pubblicato il testo, con recitazioni umane su mp3quran.net, riprodotte dai suoi server quando premi.",
+  "audioLabel": "Recitazione in questa trasmissione; il testo mostrato è quello di {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Il mio wird di oggi",

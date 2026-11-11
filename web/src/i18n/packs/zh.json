@@ -2234,7 +2234,7 @@
   "sources.wmm.terms": "公有领域",
   "sources.osm.take": "附近的清真寺",
   "sources.osm.fetchedNote": "在您打开该页面时；每个网格保存一周",
-  "sources.geonames.take": "城市名称，供不分享位置的用户使用",
+  "sources.geonames.take": "城市名称，供不分享位置的用户使用；有收录时并显示城市在您的语言中的名称",
   "sources.ummalqura.name": "乌姆古拉历",
   "sources.ummalqura.take": "伊斯兰历日期，由浏览器本身提供",
   "sources.ummalqura.fetchedNote": "在您的浏览器中计算，无需文件和服务器",
@@ -2541,7 +2541,10 @@
   "listenNote": "此传述的真人诵读，按 mp3quran.net 的标注；在您点按时从其服务器播放，我们不存储。",
   "playSura": "收听第{sura}章",
   "notInMoshaf": "此录音中没有这一章。",
-  "hafs": "哈夫斯"
+  "hafs": "哈夫斯",
+  "audioTitle": "仅有诵读的传述",
+  "audioIntro": "印刷中心未发布其经文、但在 mp3quran.net 上有真人诵读的传述，按下后从其服务器播放。",
+  "audioLabel": "此传述的诵读；显示的经文为{name}传述"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "我今天的功课",

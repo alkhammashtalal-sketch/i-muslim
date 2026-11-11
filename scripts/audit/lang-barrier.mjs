@@ -87,7 +87,7 @@ export const CLOSE = {
   'cards.hadithBy': 'تعديل كود: درجة صف HadeethEnc المترجم وتخريجه على الكرت؛ وإلا قاموس الدرجات',
   'cards.nameTitle': 'نص واجهة («اسم الله …») بلغة القارئ والاسم العربي بجانبه',
   'widgets.labels': 'نصوص واجهة الودجت بالطريقة 2 (native-later)',
-  'widgets.content': 'معنى الآية من QuranEnc، وترجمة الحديث من HadeethEnc، والباقي بالطريقة 2',
+  'widgets.content': 'معنى الآية وترجمة الحديث تحت العربي (أُنجز: القرار 17)؛ والباقي (القراءة، وقول السلف، وكلمات التسبيح) بالطريقة 2',
   'notifications.labels': 'نصوص التنبيه بالطريقة 2',
   'notifications.quote': 'HadeethEnc؛ وحديث الجمعة من sunnah.com بالعربية وحدها: ' + TALAL,
   'siri.labels': 'نصوص Siri بالطريقة 2',
@@ -317,14 +317,18 @@ export async function audit(opts = {}) {
   T.add('ar', 'tafsir', 'mukhtasar', 'human', AYAT)
   T.add('en', 'tafsir', 'mukhtasar', 'human', AYAT)
   const QE = P('data/raw/quranenc')
-  const footnoted = (key) => {
-    const dir = path.join(QE, key)
+  /** The ayat ("sura:aya") of a QuranEnc translation's folder that carry a footnote, or null when it is absent. */
+  const footnotedIn = (dir) => {
     if (!has(dir)) return null
-    let n = 0
+    const out = new Set()
     for (const f of fs.readdirSync(dir).filter((x) => /^\d{1,3}\.json$/.test(x)))
-      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.footnotes)) n++
-    return n
+      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.footnotes)) out.add(`${a.sura}:${a.aya}`)
+    return out
   }
+  // Decision 11 (decisions-1.3): another QuranEnc translation's footnotes after the shown one's, in the languages
+  // web/src/config/translator-notes.json names (Swahili: Al-Barwani's), read from their staged folder; counted with
+  // the shown translation's on the same ayah once (worker/src/translator-notes.ts serves them from D1).
+  const NOTES = has(P('web/src/config/translator-notes.json')) ? readJson(P('web/src/config/translator-notes.json')).langs : {}
   for (const l of NON_AR.filter((x) => x !== 'en')) {
     const key = servedOf[l]?.mukhtasar && entry[l].mokhtasar ? entry[l].mokhtasar : null
     let n = key ? (has(MOK) ? mokCount(key) : AYAT) : 0
@@ -332,8 +336,11 @@ export async function audit(opts = {}) {
     T.add(l, 'tafsir', 'mukhtasar', 'human', n)
     // no al-Mukhtasar: the translator's footnotes where the shown QuranEnc translation has one on the ayah
     const fkey = !key && entry[l].meanings === 'quranenc' ? entry[l].quranenc : null
-    const f = fkey ? Math.min(AYAT - n, footnoted(fkey) ?? 0) : 0
-    if (fkey && footnoted(fkey) === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
+    const own = fkey ? footnotedIn(path.join(QE, fkey)) : null
+    const other = !key && NOTES[l] ? footnotedIn(P(NOTES[l].staged)) : null
+    if (NOTES[l] && !key && other === null) T.notes.push(`tafsir: ${NOTES[l].staged} absent; ${NOTES[l].key}'s footnotes not counted`)
+    const f = Math.min(AYAT - n, new Set([...(own ?? []), ...(other ?? [])]).size)
+    if (fkey && own === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
     T.add(l, 'tafsir', 'footnotes', 'human', f)
     T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - f)
   }
@@ -664,10 +671,14 @@ export async function audit(opts = {}) {
     }
   }
 
-  // The widgets' content (web/src/native/widget-data.ts, widget-names.ts): the day's ayah (its text, no meaning), the
-  // day's hadith («Arabic as served»), the name's readings, the salaf saying, and the tasbih's words, Arabic in every
-  // language; the name widget's evidence ayah and hadith carry their meaning (counted under names).
-  each('widgets', 'content', 5, () => 'arabicOnly')
+  // The widgets' content (web/src/native/widget-data.ts, widget-names.ts): the name's readings, the salaf saying, and
+  // the tasbih's words, Arabic in every language; the name widget's evidence ayah and hadith carry their meaning
+  // (counted under names). Since decision 17 (decisions-1.3) the day's ayah carries its human meaning in the content
+  // language under the Arabic (the reader's own: QuranEnc or the Ayat archive, else Sahih International in English),
+  // and the day's hadith HadeethEnc's row in that language where the language has HadeethEnc.
+  each('widgets', 'content', 1, (l) => (entry[l].meanings ? 'human' : 'englishOnly'))
+  each('widgets', 'content', 1, (l) => (entry[l].hadeethenc ? 'human' : 'arabicOnly'))
+  each('widgets', 'content', 3, () => 'arabicOnly')
 
   // Notifications' own content (web/src/native/reminders.ts hadithLines): the three reminders' quotes with the
   // language's HadeethEnc title when data/reminders.json has it, then grade and takhrij in Arabic; Friday's quote in
@@ -790,8 +801,16 @@ export async function audit(opts = {}) {
       }
       T.leak(l, 'ui', 'reciters', n, ex)
     }
-    // the located city (web/src/v2/daily/place.tsx cityName): GeoNames' Arabic name in Arabic, its own name otherwise
-    for (const l of LANGS.filter((x) => nonLatin(x) && x !== 'ar')) T.leak(l, 'ui', 'city', 1, 'GeoNames ascii name (Riyadh)')
+    // the located city (web/src/v2/daily/place.tsx cityName): GeoNames' Arabic name in Arabic; since decision 13
+    // (decisions-1.3) its name in the reader's language where GeoNames has one (public/geo/names/<lang>.json, by the
+    // list's row index), else its own name. Riyadh stands for the list: a leak where the language has no name for it.
+    const cityFile = P('web/public/geo/cities.json')
+    const riyadh = has(cityFile) ? readJson(cityFile).rows.findIndex((r) => r[0] === 'Riyadh' && r[4] === 'SA') : -1
+    for (const l of LANGS.filter((x) => nonLatin(x) && x !== 'ar')) {
+      const f = P(`web/public/geo/names/${l}.json`)
+      const local = riyadh >= 0 && has(f) ? readJson(f).names?.[riyadh] : null
+      if (!local || latinLeft(local)) T.leak(l, 'ui', 'city', 1, 'GeoNames ascii name (Riyadh)')
+    }
     // Latin in the packs (web/src/i18n/packs/<code>.json) of the languages not written in Latin letters
     for (const l of LANGS.filter((x) => nonLatin(x) && entry[x].strings === 'pack')) {
       const f = P(`web/src/i18n/packs/${l}.json`)

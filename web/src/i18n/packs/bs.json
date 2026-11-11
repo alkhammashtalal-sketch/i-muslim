@@ -2304,7 +2304,7 @@
   "sources.wmm.terms": "Javno dobro",
   "sources.osm.take": "Obližnje džamije",
   "sources.osm.fetchedNote": "Kada otvorite ekran; čuva se sedmicu po ćeliji",
-  "sources.geonames.take": "Nazivi gradova, za one koji ne dijele svoju lokaciju",
+  "sources.geonames.take": "Nazivi gradova, za one koji ne dijele svoju lokaciju, i naziv grada na vašem jeziku gdje je naveden",
   "sources.ummalqura.name": "Kalendar Ummul-Kura",
   "sources.ummalqura.take": "Hidžretski datum, iz samog preglednika",
   "sources.ummalqura.fetchedNote": "Računa se u vašem pregledniku, bez datoteke i bez servera",
@@ -2613,7 +2613,10 @@
   "listenNote": "Ljudska učenja u ovom rivajetu kako ih označava mp3quran.net, puštaju se s njihovih servera kada pritisnete; mi ih ne čuvamo.",
   "playSura": "Slušaj suru {sura}",
   "notInMoshaf": "Ova sura nije u ovom snimku.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Rivajeti samo u učenju",
+  "audioIntro": "Rivajeti čiji tekst Kompleks nije objavio, s ljudskim učenjima na mp3quran.net, puštaju se s njegovih servera kad pritisnete.",
+  "audioLabel": "Učenje u ovom rivajetu; prikazani tekst je {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Moj današnji vird",

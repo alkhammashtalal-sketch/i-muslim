@@ -146,7 +146,9 @@ export function collectLinks(root = ROOT) {
     if (j.hadith && typeof j.hadith === 'object') for (const id of Object.keys(j.hadith)) if (/^\d{3,6}$/.test(id)) hadithIds.add(id)
   }
   // 3. links written in the app's code and the Worker's config
+  // (links-down.json is this check's own output, not a link the app shows)
   for (const f of [...listFiles(path.join(root, 'web/src'), /\.(tsx?|jsx?|json)$/), ...listFiles(path.join(root, 'worker/src/config'), /\.json$/)]) {
+    if (path.basename(f) === 'links-down.json') continue
     for (const m of fs.readFileSync(f, 'utf8').matchAll(URL_RE)) add(m[0], rel(f))
   }
   // 4. the HadeethEnc page of each hadith the data names (the app links /ar/browse/hadith/<id>, web/src/v2/daily/api.ts)
@@ -289,6 +291,21 @@ export function problemsAgainst(links, snapshot) {
   return out
 }
 
+/** The links the app hides while they fail (decision 5 of decisions-1.3: hidden, not replaced): every link of the
+ *  snapshot whose last check was not HTTP 200 and was not a bot wall (`blocked`). Written beside the snapshot on --write
+ *  to web/src/config/links-down.json, so a link comes back by itself on the first check that finds it open again. */
+export const LINKS_DOWN = path.join(ROOT, 'web/src/config/links-down.json')
+export function downOf(snapshot) {
+  return {
+    about: 'Written by scripts/links/check-links.mjs --live --write from data/link-snapshot.json: the links whose last check failed (not a bot wall). The app hides a link here and shows it again when a check finds it open (decision 5, relay/w1/0072-review-queue/decisions-1.3.md). Held equal to the snapshot by worker/test/links-down-d5.test.ts.',
+    checked: snapshot.checked ?? null,
+    down: Object.entries(snapshot.links ?? {})
+      .filter(([, r]) => !r.ok && !r.blocked)
+      .map(([u]) => u)
+      .sort(),
+  }
+}
+
 export function readSnapshot(file = SNAPSHOT) {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { links: {} }
 }
@@ -355,7 +372,9 @@ async function main() {
     snap.checked = new Date().toISOString().slice(0, 10)
     snap.links = only ? { ...snap.links, ...results } : results
     const sorted = Object.fromEntries(Object.entries(snap.links).sort(([a], [b]) => (a < b ? -1 : 1)))
-    fs.writeFileSync(SNAPSHOT, JSON.stringify({ about: snap.about, checked: snap.checked, held: snap.held ?? {}, links: sorted }, null, 1) + '\n')
+    const written = { about: snap.about, checked: snap.checked, held: snap.held ?? {}, links: sorted }
+    fs.writeFileSync(SNAPSHOT, JSON.stringify(written, null, 1) + '\n')
+    fs.writeFileSync(LINKS_DOWN, JSON.stringify(downOf(written), null, 1) + '\n')
   }
   if (args.includes('--report')) report(links, results, path.resolve(args[args.indexOf('--report') + 1]))
   const bad = Object.values(results).filter((r) => !r.ok && !r.blocked).length

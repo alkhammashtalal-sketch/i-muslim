@@ -2337,7 +2337,7 @@
   "sources.wmm.terms": "Ti gbogbo eniyan",
   "sources.osm.take": "Awọn mọṣalaaṣi to wa nitosi",
   "sources.osm.fetchedNote": "Nigba ti ẹ ba ṣi iboju naa; a n pa a mọ fun ọsẹ kan fun ẹka kọọkan",
-  "sources.geonames.take": "Orukọ awọn ilu, fun awọn ti ko pin ipo wọn",
+  "sources.geonames.take": "Orukọ awọn ilu, fun awọn ti ko pin ipo wọn, ati orukọ ilu ni ede rẹ nibiti o ti wa",
   "sources.ummalqura.name": "Kalẹnda Umm al-Qura",
   "sources.ummalqura.take": "Ọjọ Hijrah, lati inu aṣawakiri funra rẹ",
   "sources.ummalqura.fetchedNote": "A ṣe iṣiro rẹ ninu aṣawakiri yin, laisi faili ati laisi olupin",
@@ -2644,7 +2644,10 @@
   "listenNote": "Kíkà ènìyàn ní riwayah yìí bí mp3quran.net ṣe sàmì sí wọn, a ń gbé wọn jáde láti ọ̀dọ̀ sáfà wọn nígbà tí o bá tẹ̀; a kì í tọ́jú wọn.",
   "playSura": "Gbọ́ Sūrah {sura}",
   "notInMoshaf": "Sūrah yìí kò sí nínú gbígbasílẹ̀ yìí.",
-  "hafs": "Hafs"
+  "hafs": "Hafs",
+  "audioTitle": "Àwọn riwayah ní kíké nìkan",
+  "audioIntro": "Àwọn riwayah tí Ilé-iṣẹ́ kò tíì tẹ ọ̀rọ̀ wọn jáde, tí kíké ènìyàn wọn wà lórí mp3quran.net, tí a ń ṣe láti àwọn sáfà rẹ̀ nígbà tí o bá tẹ̀.",
+  "audioLabel": "Kíké ní riwayah yìí; ọ̀rọ̀ tí a fihàn jẹ́ ti {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Wiridi mi lónìí",

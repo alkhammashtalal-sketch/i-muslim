@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
+import type { Lang } from '../../../shared/api'
 import { Sheet } from '../components/Sheet'
 import { useI18n } from '../i18n'
 import { digitsIn } from '../i18n/digits'
@@ -8,7 +9,7 @@ import { RECITATION } from './recitation-strings'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { addMushafFont, mushafFamily, mushafInfo, useMushafKey, type MushafKey } from './uthmani'
 import { AboutSheet } from './mushaf/MushafSheets'
-import { diffInfo, hasSura, HAS_PAGES, LEVELS, moshafsOf, TEN_READINGS, playRiwaya, readers, riwayaParts, stopRiwaya, useRiwayaPlay, useSuraChanges, type Level } from './qiraat'
+import { AUDIO_ONLY, diffInfo, hasSura, HAS_PAGES, isDown, LEVELS, moshafsOf, TEN_READINGS, playRiwaya, readers, riwayaParts, stopRiwaya, useRiwayaPlay, useSuraChanges, type AudioOnlyRiwaya, type Level, type RiwayaMoshaf } from './qiraat'
 import './qiraat.css'
 
 // «القراءات» in the reader (add-on 0072-add160 §ب2): the riwayat of the King Fahd Complex by their reader, each one
@@ -17,7 +18,7 @@ import './qiraat.css'
 // The Quran's words here are the Complex's, in each riwaya's own font, never read by the machine voice (CLAUDE.md §11):
 // they are hidden from the screen reader, and each place is read by its riwaya and ayah numbers.
 
-type View = { v: 'list' } | { v: 'about'; key: MushafKey } | { v: 'pages'; key: MushafKey } | { v: 'diff'; key: MushafKey } | { v: 'listen'; key: MushafKey }
+type View = { v: 'list' } | { v: 'about'; key: MushafKey } | { v: 'pages'; key: MushafKey } | { v: 'diff'; key: MushafKey } | { v: 'listen'; key: MushafKey } | { v: 'audio'; id: number }
 
 const arName = (lang: string) => lang === 'ar' || lang === 'ur'
 
@@ -93,14 +94,70 @@ export default function QiraatSheets({ open, onClose, sura, suraName, onChoose }
             </section>
           ))}
           <p className="small ms-note">{s.tenNote}</p>
+          {AUDIO_ONLY.length > 0 && (
+            <section className="qr-group" data-testid="qiraat-audio-only">
+              <h3 className="ms-h">{s.audioTitle}</h3>
+              <p className="small ms-note">{s.audioIntro}</p>
+              {AUDIO_ONLY.map((x) => (
+                <div key={x.riwayaId} className="qr-riwaya" data-testid={`qiraa-audio-${x.riwayaId}`}>
+                  <div className="ms-row qr-audio-row">
+                    <AudioRiwayaName x={x} />
+                    <span className="ms-s">{audioLabel(lang, chosen)}</span>
+                  </div>
+                  <div className="qr-actions">
+                    <button type="button" className="btn btn-quiet" onClick={() => setView({ v: 'audio', id: x.riwayaId })} data-testid={`qiraa-audio-listen-${x.riwayaId}`}>
+                      {s.listen}
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </section>
+          )}
         </div>
       </Sheet>
       {view.v === 'about' && <AboutQiraa k={view.key} onClose={back} onPages={() => setView({ v: 'pages', key: view.key })} />}
       {view.v === 'pages' && <AboutSheet open onClose={() => setView({ v: 'about', key: view.key })} about={view.key} title={mushafInfo(view.key).riwaya.ar} />}
       {view.v === 'diff' && <DiffSheet k={view.key} sura={sura} suraName={suraName} onClose={back} />}
-      {view.v === 'listen' && <ListenSheet k={view.key} sura={sura} suraName={suraName} onClose={back} />}
+      {view.v === 'listen' && <ListenSheet name={<RiwayaName k={view.key} />} list={moshafsOf(view.key)} sura={sura} suraName={suraName} onClose={back} />}
+      {view.v === 'audio' &&
+        ((x) =>
+          x && (
+            <ListenSheet
+              name={<AudioRiwayaName x={x} />}
+              label={audioLabel(lang, chosen)}
+              list={x.moshafs}
+              sura={sura}
+              suraName={suraName}
+              onClose={back}
+            />
+          ))(AUDIO_ONLY.find((a) => a.riwayaId === view.id))}
     </>
   )
+}
+
+/** An audio-only riwaya's name as mp3quran gives it: its Arabic, and outside Arabic and Urdu its English label beside
+ *  it (no Latin line inside the Arabic interface, §8). */
+function AudioRiwayaName({ x }: { x: AudioOnlyRiwaya }) {
+  const { lang } = useI18n()
+  return (
+    <>
+      <span className="ms-t" lang="ar" dir="rtl">
+        {x.name.ar}
+      </span>
+      {x.name.en && !arName(lang) && (
+        <span className="ms-s qr-latn" lang="en-Latn" dir="ltr">
+          {x.name.en}
+        </span>
+      )}
+    </>
+  )
+}
+
+/** «تلاوة بهذه الرواية، والنص المعروض حفص»: the riwaya whose text the reader shows, Hafs unless the reader chose another. */
+function audioLabel(lang: Lang, chosen: MushafKey) {
+  const s = QIRAAT[lang]
+  const name = chosen === 'hafs' ? s.hafs : arName(lang) ? riwayaParts(chosen).narrator.ar : riwayaParts(chosen).narrator.latn
+  return fmt(s.audioLabel, { name })
 }
 
 /** «عن هذه القراءة»: the riwaya, its reader and his two narrators (the Complex's own names and pairs), its count and
@@ -155,11 +212,14 @@ function AboutQiraa({ k, onClose, onPages }: { k: MushafKey; onClose: () => void
             {s.pagesNone}
           </p>
         )}
-        <p>
-          <a className="text-link" href={TEN_READINGS} target="_blank" rel="noopener noreferrer">
-            {s.fontLink}
-          </a>
-        </p>
+        {/* hidden while the Complex's page fails its link check (decision 5), not replaced; back when it opens again */}
+        {!isDown(TEN_READINGS) && (
+          <p>
+            <a className="text-link" href={TEN_READINGS} target="_blank" rel="noopener noreferrer" data-testid="qiraa-font-link">
+              {s.fontLink}
+            </a>
+          </p>
+        )}
         <p className="small qr-licence" data-testid="qiraa-licence">
           {s.licence}
         </p>
@@ -255,12 +315,11 @@ function DiffSheet({ k, sura, suraName, onClose }: { k: MushafKey; sura: number;
 
 /** «استمع بها»: mp3quran's moshafs of this riwaya (source و), each by its reciter and mp3quran's own label; this sura on
  *  press, from their server. */
-function ListenSheet({ k, sura, suraName, onClose }: { k: MushafKey; sura: number; suraName: string; onClose: () => void }) {
+function ListenSheet({ name, label, list, sura, suraName, onClose }: { name: ReactNode; label?: string; list: RiwayaMoshaf[]; sura: number; suraName: string; onClose: () => void }) {
   const { lang } = useI18n()
   const s = QIRAAT[lang]
   const r = RECITATION[lang]
   const play = useRiwayaPlay()
-  const list = moshafsOf(k)
   return (
     <Sheet
       open
@@ -271,9 +330,12 @@ function ListenSheet({ k, sura, suraName, onClose }: { k: MushafKey; sura: numbe
       title={s.listen}
     >
       <div className="qr-listen" data-testid="qiraa-listen">
-        <p>
-          <RiwayaName k={k} />
-        </p>
+        <p>{name}</p>
+        {label && (
+          <p className="small" data-testid="qiraa-audio-label">
+            {label}
+          </p>
+        )}
         <p className="small ms-note">{s.listenNote}</p>
         <ul className="qr-moshafs">
           {list.map((m) => {

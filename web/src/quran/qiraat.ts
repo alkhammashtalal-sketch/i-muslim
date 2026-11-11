@@ -1,5 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import recitations from '../config/qiraat-recitations.json'
+import linksDown from '../config/links-down.json'
 import { loadMushaf, MUSHAFS, mushafInfo, type MushafData, type MushafKey } from './uthmani'
 import { onRecitation, stop as stopHafs, getRecitation } from './recitation'
 
@@ -34,6 +35,10 @@ export function readers(): { reader: { ar: string; latn: string }; riwayat: Mush
  *  November it redirects to the Complex's new site, which answers 404 (data/link-snapshot.json `held`); not replaced
  *  (CLAUDE.md §2), asked of Talal. The printed mushafs' PDFs are named under their pages (AboutSheet), not linked. */
 export const TEN_READINGS = 'https://fonts.qurancomplex.gov.sa/ten-readings'
+/** Whether a link failed its last check (web/src/config/links-down.json, written by scripts/links/check-links.mjs
+ *  --live --write from data/link-snapshot.json). Decision 5 (decisions-1.3): the sheet hides «القراءات العشر» while it
+ *  fails, never replacing it, and shows it again by itself when a check finds it open. */
+export const isDown = (url: string, down: readonly string[] = linksDown.down) => down.includes(url)
 /** The riwayat whose «هذا المصحف الكريم» pages are shown (scripts/qf/mushaf-assets.mjs ABOUT; Hafs's in the 1439 package). */
 export const HAS_PAGES = new Set<MushafKey>(['hafs', 'warsh', 'qalun', 'douri', 'susi', 'shubah'])
 
@@ -124,6 +129,10 @@ export type RiwayaMoshaf = {
 }
 const RECITATIONS = recitations.riwayat as Record<string, RiwayaMoshaf[]>
 export const moshafsOf = (key: MushafKey): RiwayaMoshaf[] => RECITATIONS[key] ?? []
+/** The riwayat mp3quran recites and the Complex publishes no text for (decision 7, decisions-1.3): audio alone, by
+ *  mp3quran's own riwaya id and its own name of it, labelled «تلاوة بهذه الرواية، والنص المعروض حفص»; no text claimed. */
+export type AudioOnlyRiwaya = { riwayaId: number; name: { ar: string; en: string | null }; moshafs: RiwayaMoshaf[] }
+export const AUDIO_ONLY = (recitations as { audioOnly?: AudioOnlyRiwaya[] }).audioOnly ?? []
 export const hasSura = (m: RiwayaMoshaf, sura: number) => !m.suras || m.suras.includes(sura)
 export const suraUrl = (m: RiwayaMoshaf, sura: number) => `${m.server}${String(sura).padStart(3, '0')}.mp3`
 

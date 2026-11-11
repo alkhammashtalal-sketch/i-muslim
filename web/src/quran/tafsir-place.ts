@@ -4,6 +4,9 @@
 //   2. else the footnotes of the language's QuranEnc translation of the meanings on that ayah, where the translator
 //      wrote one (source ط: QuranEnc's own text, verbatim, with its translator, version and link; never edited);
 //   3. the reviewed translation of al-Muyassar (command 21) stays where it was published, after the footnotes.
+// Decision 11 (decisions-1.3): where the language names another QuranEnc translation's footnotes (Swahili: Ali Mohsin
+// Al-Barwani's, web/src/config/translator-notes.json), they come after the shown translation's own footnotes and before
+// the reviewed al-Muyassar, credited to their own translator, version and link (quran/translator-notes.ts).
 // Ayat with none of these keep today's display. The Arabic al-Muyassar and al-Saʿdi above stay as they are.
 import type { Meaning } from '../../../shared/api'
 
@@ -16,11 +19,15 @@ export function translatorFootnotes(meaning: Meaning | null | undefined): Footno
   return { lang: meaning.lang, text: meaning.footnotes, translator: meaning.translator, version: meaning.version ?? null, source_key: meaning.source_key }
 }
 
-export type PlaceItem = 'mukhtasar' | 'footnotes' | 'reviewed'
+export type PlaceItem = 'mukhtasar' | 'footnotes' | 'otherNotes' | 'reviewed'
 
-/** The boxes shown, in order: al-Mukhtasar alone where it is (as before); else the footnotes, then the reviewed
- *  translation of al-Muyassar, each where there is one. */
-export function tafsirPlace(has: { mukhtasar: boolean; footnotes: boolean; reviewed: boolean }): PlaceItem[] {
+/** The boxes shown, in order: al-Mukhtasar alone where it is (as before); else the footnotes, then another
+ *  translation's footnotes (decision 11), then the reviewed translation of al-Muyassar, each where there is one. */
+export function tafsirPlace(has: { mukhtasar: boolean; footnotes: boolean; otherNotes?: boolean; reviewed: boolean }): PlaceItem[] {
   if (has.mukhtasar) return ['mukhtasar']
-  return [...(has.footnotes ? (['footnotes'] as const) : []), ...(has.reviewed ? (['reviewed'] as const) : [])]
+  return [
+    ...(has.footnotes ? (['footnotes'] as const) : []),
+    ...(has.otherNotes ? (['otherNotes'] as const) : []),
+    ...(has.reviewed ? (['reviewed'] as const) : []),
+  ]
 }

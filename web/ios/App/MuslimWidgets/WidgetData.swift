@@ -185,12 +185,18 @@ struct WidgetData: Codable {
         var text: String           // the ayah as the app shows it (D1's text, offline copy in the app)
         var ref: String            // «البقرة • ٣٢»
         var url: String            // imuslim://quran/2/32
+        /// Decision 17 (decisions-1.3): the ayah's human meaning in the reader's content language (QuranEnc or the
+        /// Ayat archive as the reader serves it, else Sahih International), under the Arabic while both fit whole;
+        /// never a machine translation. Absent in Arabic and in a file written before it.
+        var meaning: Meaning?
     }
     struct Hadith: Codable {
         var text: String           // HadeethEnc's Arabic text as served
         var grade: String          // «صحيح»
         var attribution: String    // «متفق عليه»
         var url: String            // imuslim://hadith/5503
+        /// Decision 17: HadeethEnc's own row in the reader's content language, under the Arabic while both fit whole.
+        var meaning: Meaning?
     }
 
     /// The tasbih as the app's Tasbih.tsx counts (web/src/v2/daily/tasbih/Tasbih.tsx `tap`), so «+١» in the widget

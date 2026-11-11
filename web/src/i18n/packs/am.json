@@ -2261,7 +2261,7 @@
   "sources.wmm.terms": "የሕዝብ ንብረት",
   "sources.osm.take": "በአቅራቢያ ያሉ መስጂዶች",
   "sources.osm.fetchedNote": "ማያ ገጹን ሲከፍቱ፤ ለእያንዳንዱ የፍርግርግ ሕዋስ ለአንድ ሳምንት ይቀመጣል",
-  "sources.geonames.take": "አካባቢያቸውን ለማያጋሩ የከተሞች ስሞች",
+  "sources.geonames.take": "አካባቢያቸውን ለማያጋሩ የከተሞች ስሞች፣ እና በተዘረዘረበት የከተማው ስም በቋንቋዎ",
   "sources.ummalqura.name": "የኡሙል ቁራ የቀን መቁጠሪያ",
   "sources.ummalqura.take": "የሂጅራ ቀን ከአሳሹ ራሱ",
   "sources.ummalqura.fetchedNote": "በአሳሽዎ ውስጥ ይሰላል፣ ያለ ፋይል ወይም አገልጋይ",
@@ -2569,7 +2569,10 @@
   "listenNote": "በዚህ ሪዋያ የሰው ቅራኣቶች፣ mp3quran.net እንደሰየማቸው፤ ሲጫኑ ከአገልጋዮቻቸው ይጫወታሉ፣ እኛ አናስቀምጣቸውም።",
   "playSura": "ሱራ {sura}ን ያዳምጡ",
   "notInMoshaf": "ይህ ሱራ በዚህ ቅጂ ውስጥ የለም።",
-  "hafs": "ሐፍስ"
+  "hafs": "ሐፍስ",
+  "audioTitle": "በንባብ ብቻ ያሉ ሪዋያዎች",
+  "audioIntro": "ኮምፕሌክሱ ጽሑፋቸውን ያላሳተማቸው ሪዋያዎች፤ የሰው ንባቦቻቸው mp3quran.net ላይ አሉ፣ ሲጫኑ ከአገልጋዮቹ ይጫወታሉ።",
+  "audioLabel": "በዚህ ሪዋያ የሚደረግ ንባብ፤ የሚታየው ጽሑፍ የ{name} ነው"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "የዛሬ ዊርዴ",

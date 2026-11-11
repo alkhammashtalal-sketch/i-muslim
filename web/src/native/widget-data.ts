@@ -35,7 +35,7 @@ import countsData from '../../../data/adhkar-counts.json'
 import { isAndroid, platform } from './platform'
 import { WIDGET_STRINGS, type WidgetKind } from './widget-strings'
 import { quoteNote } from '../v2/daily/arabic-marks'
-import { nameWidgetDays, salafWidgetDays, type WidgetNameDay, type WidgetSalafDay } from './widget-names'
+import { ayahMeaning, nameWidgetDays, salafWidgetDays, type WidgetMeaning, type WidgetNameDay, type WidgetSalafDay } from './widget-names'
 import { SKY_OF, type SkyState } from '../v2/home/sky-state'
 import { deviceStorage } from '../storage/device'
 import { isFridayYmd, sunanLine, sunanRowLabel, sunanRowName, type SunanPart } from '../v2/daily/sunan'
@@ -60,8 +60,12 @@ export type WidgetDay = {
   gregorianShort: string
   hijri: { day: string; month: string; year: string; text: string }
   times: WidgetTime[]
-  ayah: { text: string; ref: string; url: string } | null
-  hadith: { text: string; grade: string; attribution: string; url: string } | null
+  /** `meaning` (decision 17, decisions-1.3): the ayah's human meaning in the content language under the Arabic in the
+   *  medium widget (QuranEnc or the Ayat archive as the reader serves it, else Sahih International), never a machine
+   *  translation; absent in Arabic and when the app has none. */
+  ayah: { text: string; ref: string; url: string; meaning?: WidgetMeaning } | null
+  /** `meaning`: HadeethEnc's own row in the content language (decision 17); absent in Arabic and where it has none. */
+  hadith: { text: string; grade: string; attribution: string; url: string; meaning?: WidgetMeaning } | null
   /** The date card's sky through the day (add-on 0071-add16): each state from its moment on, night from midnight, then
    *  fajr, morning (sunrise), dhuhr, asr, maghrib, and night again at isha. Empty with no place. */
   sky: WidgetSky[]
@@ -135,25 +139,33 @@ function settings(): { lang: Lang; content: string } {
 
 async function placeName(place: Place, lang: Lang): Promise<string> {
   if (place.source === 'city' && place.name) return place.name
-  const near = await nearestCity(place).catch(() => null)
+  const near = await nearestCity(place, lang).catch(() => null)
   return near ? cityName(near, lang) : ''
 }
 
 /** The hadith of each day from the server's own rule; null for every day when it cannot be reached. Asked once per
  *  Riyadh day (the server's day) and kept for three hours, not at every tasbih press that rewrites the file. */
-let hadithMemo: { day: string; at: number; map: Map<string, WidgetDay['hadith']> } | null = null
-async function hadithDays(n: number, now: Date): Promise<Map<string, WidgetDay['hadith']>> {
+let hadithMemo: { day: string; lang: string; at: number; map: Map<string, WidgetDay['hadith']> } | null = null
+/** The hadith's meaning under it in the widget (decision 17): HadeethEnc's row in the content language as served. */
+export function hadithMeaningOf(tr: { lang: string; text: string } | null | undefined, content: string): WidgetMeaning | undefined {
+  if (content === 'ar' || !tr?.text?.trim() || tr.lang !== content) return undefined
+  return { text: tr.text, lang: tr.lang, source: 'HadeethEnc' }
+}
+async function hadithDays(n: number, now: Date, content = 'ar'): Promise<Map<string, WidgetDay['hadith']>> {
   const day = new Date(now.getTime() + 3 * 3600_000).toISOString().slice(0, 10)
   const age = now.getTime() - (hadithMemo?.at ?? 0)
-  if (hadithMemo && hadithMemo.day === day && age >= 0 && age < 3 * 3600_000) return hadithMemo.map
+  if (hadithMemo && hadithMemo.day === day && hadithMemo.lang === content && age >= 0 && age < 3 * 3600_000) return hadithMemo.map
   const out = new Map<string, WidgetDay['hadith']>()
   try {
-    const r = await fetch(api(`/api/today/days?n=${n}`))
+    // Arabic as before (the same request); another content language asks for HadeethEnc's row in it beside the Arabic
+    const r = await fetch(api(`/api/today/days?n=${n}${content !== 'ar' ? `&lang=${encodeURIComponent(content)}` : ''}`))
     if (!r.ok) return out
-    const j = (await r.json()) as { days: { day: string; hadith: { id: string; text: string; grade: string | null; attribution: string | null } | null }[] }
-    for (const d of j.days)
-      out.set(d.day, d.hadith ? { text: d.hadith.text, grade: d.hadith.grade ?? '', attribution: d.hadith.attribution ?? '', url: `imuslim://hadith/${d.hadith.id}` } : null)
-    hadithMemo = { day, at: now.getTime(), map: out }
+    const j = (await r.json()) as { days: { day: string; hadith: { id: string; text: string; grade: string | null; attribution: string | null; tr?: { lang: string; text: string } } | null }[] }
+    for (const d of j.days) {
+      const meaning = d.hadith ? hadithMeaningOf(d.hadith.tr, content) : undefined
+      out.set(d.day, d.hadith ? { text: d.hadith.text, grade: d.hadith.grade ?? '', attribution: d.hadith.attribution ?? '', url: `imuslim://hadith/${d.hadith.id}`, ...(meaning && { meaning }) } : null)
+    }
+    hadithMemo = { day, lang: content, at: now.getTime(), map: out }
   } catch {
     // Offline: the days keep the hadith they had (syncWidgets merges with the file already written).
   }
@@ -171,7 +183,7 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   // The method, Asr and the country's precaution minutes, as the times screen (add-on 0071-add15 §1).
   const popts = prayerOptions(loadPrayerPrefs(place))
-  const hadiths = await hadithDays(WIDGET_DAYS, now)
+  const hadiths = await hadithDays(WIDGET_DAYS, now, content)
   // The card's offset (DayCard.tsx useHijriOffset): the widgets, the card and its line never disagree by a day.
   const hijriOffset = totalOffset(loadHijriOffset(), await loadGlobalOffset())
   const before = new Map((opts.previous?.days ?? []).map((d) => [d.date, d]))
@@ -214,13 +226,15 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
     const index = days.length
     if (pick)
       ayahs.push(
-        getAyah(pick.sura, pick.aya).then(
+        // the meaning in the content language with it (decision 17): the same passage as the reader's, asked with `ml`
+        getAyah(pick.sura, pick.aya, lang === 'ar' ? undefined : content).then(
           (p) => {
             const a = p?.ayah
             if (!p || !a) return
             // As the day card writes it: the sura's name in Arabic, «Surah 2» otherwise (STRINGS.suraNum).
             const name = lang === 'ar' ? a.suraName : fill(STRINGS[lang].suraNum, { n: num(a.sura, lang) })
-            days[index].ayah = { text: p.text, ref: `${name} • ${num(a.aya, lang)}`, url: `imuslim://quran/${a.sura}/${a.aya}` }
+            const meaning = ayahMeaning(p, lang)
+            days[index].ayah = { text: p.text, ref: `${name} • ${num(a.aya, lang)}`, url: `imuslim://quran/${a.sura}/${a.aya}`, ...(meaning && { meaning }) }
           },
           () => undefined,
         ),

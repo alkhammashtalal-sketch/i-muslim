@@ -2305,7 +2305,7 @@
   "sources.wmm.terms": "Hanti guud",
   "sources.osm.take": "Masaajidda u dhow",
   "sources.osm.fetchedNote": "Markaad furto shaashadda; toddobaad ayaa la hayaa unug kasta",
-  "sources.geonames.take": "Magacyada magaalooyinka, kuwa aan la wadaagin goobtooda",
+  "sources.geonames.take": "Magacyada magaalooyinka, kuwa aan la wadaagin goobtooda, iyo magaca magaalada ee luqaddaada meesha lagu qoray",
   "sources.ummalqura.name": "Kalandarka Ummul Qura",
   "sources.ummalqura.take": "Taariikhda Hijriga, oo ka timid biraawsarka laftiisa",
   "sources.ummalqura.fetchedNote": "Waxaa lagu xisaabiyaa biraawsarkaaga, fayl iyo adeege la'aan",
@@ -2613,7 +2613,10 @@
   "listenNote": "Akhrinno dad oo riwaayaddan ah sida mp3quran.net u calaamadeysay, waxaa laga shiddaa server-kooda markaad riixdo; ma kaydino.",
   "playSura": "Dhegeyso Suuradda {sura}",
   "notInMoshaf": "Suuraddan kuma jirto duubistan.",
-  "hafs": "Xafs"
+  "hafs": "Xafs",
+  "audioTitle": "Riwaayado akhris keliya leh",
+  "audioIntro": "Riwaayado aan Xaruntu daabicin qoraalkooda, oo leh akhris dad ah oo ku jira mp3quran.net, kana shiddaa seerfarradiisa markaad riixdo.",
+  "audioLabel": "Akhris riwaayaddan ah; qoraalka la muujiyay waa kan {name}"
  },
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Wirdigayga maanta",

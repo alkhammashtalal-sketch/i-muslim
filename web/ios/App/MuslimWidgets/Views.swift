@@ -1417,6 +1417,9 @@ struct AyahFit: View {
     var body: some View {
         if #available(iOS 16.0, macOS 13.0, *) {
             ViewThatFits(in: .vertical) {
+                // Decision 17: outside Arabic, the ayah with its human meaning under it, both whole; else the ayah
+                // alone as before (its meaning in the app), else its place.
+                ForEach(MWTry.scales("am", ayah.meaning == nil ? [] : AyahFit.steps)) { t in side(t.k, meaning: true) }
                 side(AyahFit.steps[0])
                 side(AyahFit.steps[1])
                 side(AyahFit.steps[2])
@@ -1455,7 +1458,7 @@ struct AyahFit: View {
             .frame(height: size * 1.5)
     }
 
-    private func side(_ k: CGFloat) -> some View {
+    private func side(_ k: CGFloat, meaning: Bool = false) -> some View {
         let a = 17 * s * k
         let small = small(k)
         return VStack(spacing: 0) {
@@ -1467,6 +1470,7 @@ struct AyahFit: View {
                 .foregroundColor(MW.ink)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
+                .fixedSize(horizontal: false, vertical: meaning)
                 .environment(\.layoutDirection, MWScript.direction(ayah.text))
             Text(ayah.ref)
                 .font(MWFont.plex(small, .semibold))
@@ -1474,6 +1478,10 @@ struct AyahFit: View {
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
                 .padding(.top, 4 * s * min(1, k + 0.2))
+            if meaning, let m = ayah.meaning {
+                MeaningLine(meaning: m, k: k, s: s)
+                    .padding(.top, 3 * s)
+            }
             Spacer(minLength: 3 * s)
             Color.clear.frame(height: small * 1.5)       // balances the label, so the ayah sits in the middle
         }
@@ -1502,6 +1510,34 @@ struct AyahFit: View {
     }
 }
 
+/// Decision 17 (decisions-1.3): a quoted text's human meaning in the reader's language under its Arabic in the medium
+/// widgets (the ayah's from QuranEnc or the Ayat archive, the hadith's from HadeethEnc), whole or not at all (the
+/// caller tries it inside ViewThatFits), with its source in small letters; never a machine translation.
+struct MeaningLine: View {
+    var meaning: WidgetData.Meaning
+    var k: CGFloat
+    var s: CGFloat
+    var align: TextAlignment = .center
+
+    var body: some View {
+        VStack(spacing: 1 * s) {
+            Text(meaning.text)
+                .font(MWFont.plex(11.5 * s * max(0.85, k)))
+                .foregroundColor(MW.muted)
+                .multilineTextAlignment(align)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: align == .center ? .center : .leading)
+                .environment(\.layoutDirection, MWFallback.rtlLangs.contains(meaning.lang) ? .rightToLeft : .leftToRight)
+            Text(meaning.source)
+                .font(MWFont.plex(9.5 * s))
+                .foregroundColor(MW.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+                .frame(maxWidth: .infinity, alignment: align == .center ? .center : .leading)
+        }
+    }
+}
+
 // MARK: - 5. The hadith of the day (medium)
 
 struct HadithView: View {
@@ -1514,36 +1550,7 @@ struct HadithView: View {
                 ZStack {
                     PaperBackground(s: s)
                     if let hadith = day.hadith {
-                        VStack(alignment: .leading, spacing: 0) {
-                            HStack(alignment: .center, spacing: 8 * s) {
-                                Text(data.labels.hadithOfDay)
-                                    .font(MWFont.plex(12 * s, .semibold))
-                                    .foregroundColor(MW.goldDark)
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.6)
-                                Spacer(minLength: 0)
-                                GradeBadge(text: hadith.grade, s: s)
-                            }
-                            .layoutPriority(2)
-                            // The hadith may give up whole lines, as the day card does: its whole text is on its page.
-                            Text(hadith.text)
-                                .font(MWFont.amiri(18 * s))
-                                .foregroundColor(MW.hadithText)
-                                .multilineTextAlignment(.leading)
-                                .truncationMode(.tail)
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .environment(\.layoutDirection, MWScript.direction(hadith.text))
-                                .padding(.top, 8 * s)
-                            Spacer(minLength: 0)
-                            Text(hadith.attribution)
-                                .font(MWFont.plex(11.5 * s))
-                                .foregroundColor(MW.muted)
-                                .lineLimit(1)
-                                .minimumScaleFactor(0.6)
-                                .layoutPriority(2)
-                        }
-                        .padding(.vertical, 16 * s)
-                        .padding(.horizontal, 20 * s)
+                        HadithBody(hadith: hadith, header: data.labels.hadithOfDay, s: s)
                     } else {
                         VStack(spacing: 4 * s) {
                             Text(data.labels.hadithOfDay)
@@ -1564,6 +1571,66 @@ struct HadithView: View {
             QuietCard(text: data?.labels.openApp ?? MWFallback.openApp, ground: .paper, board: Board.medium,
                       rtl: data?.rtl ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
         }
+    }
+}
+
+/// The hadith of the day's text: outside Arabic first with its HadeethEnc meaning under it, both whole (decision 17),
+/// smaller down to 0.8; else as before, the Arabic giving up whole lines (its whole text is on its page).
+struct HadithBody: View {
+    var hadith: WidgetData.Hadith
+    var header: String
+    var s: CGFloat
+
+    static let steps: [CGFloat] = [1, 0.9, 0.8]
+
+    var body: some View {
+        if #available(iOS 16.0, macOS 13.0, *), hadith.meaning != nil {
+            ViewThatFits(in: .vertical) {
+                ForEach(MWTry.scales("hm", HadithBody.steps)) { t in block(t.k, meaning: true) }
+                block(1, meaning: false)
+            }
+        } else {
+            block(1, meaning: false)
+        }
+    }
+
+    private func block(_ k: CGFloat, meaning: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(alignment: .center, spacing: 8 * s) {
+                Text(header)
+                    .font(MWFont.plex(12 * s, .semibold))
+                    .foregroundColor(MW.goldDark)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Spacer(minLength: 0)
+                GradeBadge(text: hadith.grade, s: s)
+            }
+            .layoutPriority(2)
+            // The hadith may give up whole lines, as the day card does: its whole text is on its page. With its
+            // meaning (decision 17) both are whole, or this layout is not the one taken.
+            Text(hadith.text)
+                .font(MWFont.amiri(18 * s * k))
+                .foregroundColor(MW.hadithText)
+                .multilineTextAlignment(.leading)
+                .truncationMode(.tail)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .fixedSize(horizontal: false, vertical: meaning)
+                .environment(\.layoutDirection, MWScript.direction(hadith.text))
+                .padding(.top, 8 * s)
+            if meaning, let m = hadith.meaning {
+                MeaningLine(meaning: m, k: k, s: s, align: .leading)
+                    .padding(.top, 4 * s)
+            }
+            Spacer(minLength: 0)
+            Text(hadith.attribution)
+                .font(MWFont.plex(11.5 * s))
+                .foregroundColor(MW.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .layoutPriority(2)
+        }
+        .padding(.vertical, 16 * s)
+        .padding(.horizontal, 20 * s)
     }
 }
 
