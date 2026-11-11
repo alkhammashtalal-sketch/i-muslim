@@ -144,9 +144,12 @@ for (const { name, all } of [...ordered, ...rest]) {
   table.push({ name, read: r.id, result: `chosen: «${moshafAr.name}», 114/114, ${(bytes / 1024).toFixed(0)} KB, ${server}` })
 }
 
-// Folders of reciters no longer chosen are removed, so the app never offers a recitation that was not checked.
+// Folders of reciters no longer chosen are removed, so the app never offers a recitation that was not checked; those
+// of web/src/config/recitation-more.json (scripts/ingest/recitation-more.mjs, add-on 0072-add160 §ب3) are its own.
+const moreFile = path.join(ROOT, 'web/src/config/recitation-more.json')
+const more = new Set(fs.existsSync(moreFile) ? JSON.parse(fs.readFileSync(moreFile, 'utf8')).reciters.map((r) => String(r.read)) : [])
 for (const d of fs.readdirSync(path.join(ROOT, 'web/public/recitation'))) {
-  if (/^\d+$/.test(d) && !chosen.some((c) => String(c.read) === d)) fs.rmSync(path.join(ROOT, 'web/public/recitation', d), { recursive: true, force: true })
+  if (/^\d+$/.test(d) && !more.has(d) && !chosen.some((c) => String(c.read) === d)) fs.rmSync(path.join(ROOT, 'web/public/recitation', d), { recursive: true, force: true })
 }
 const origins = [...new Set(chosen.map((c) => new URL(c.server).origin))]
 fs.writeFileSync(
