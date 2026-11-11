@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig, loadEnv, type Plugin } from 'vite'
 import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
 import { css74, UA74 } from './android-css74.ts'
-import { checkApiBase, NATIVE_API_DEFAULT, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
+import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
 import manifest from './pwa-manifest.json' with { type: 'json' }
 import pkg from './package.json' with { type: 'json' }
@@ -110,6 +110,10 @@ export default defineConfig(({ mode }) => {
       // The Indo-Pak mushaf's package (add-on 0072-add147 §4, src/quran/mushaf/indopak.ts): downloaded from the server
       // on request, never in the app's own copy.
       fs.rmSync(path.resolve(here, 'dist/mushaf/indopak'), { recursive: true, force: true })
+      // The web page's large icons (final-1.2 decision 5, about 1.4 MB): the phones show their own app icon (AppIcon,
+      // mipmap), so these two leave the app's copy of public/. icon-512 stays (the lock screen's artwork,
+      // src/quran/media-session.ts), and icon-192 and apple-touch-icon stay (index.html).
+      for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(here, 'dist/icons', f), { force: true })
     },
   }
 

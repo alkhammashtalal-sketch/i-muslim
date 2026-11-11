@@ -90,6 +90,10 @@ export function withCspMeta(html: string, csp: string): string {
  *  needed but harmless. Paths are relative to the build's folder, with forward slashes. */
 export const serverOnly = (rel: string): boolean => /^sounds\/(?!manifest\.json$)[^/]+$/.test(rel)
 
+/** The web page's icons the phones never show (final-1.2 decision 5): out of the app's copy of public/icons. The app's
+ *  own icon is native (AppIcon, mipmap); icon-512 (the lock screen's artwork), icon-192 and apple-touch-icon stay. */
+export const NATIVE_DROPPED_ICONS = ['icon-1024.png', 'icon-maskable-512.png'] as const
+
 /** The native build's entry (add-on 0072-add25): src/main-native.tsx, which loads the device's storage (Preferences)
  *  into memory and then main.tsx, in place of main.tsx. Another entry (the shell tests' one-line module) is left. */
 export function nativeEntryHtml(html: string): string {
