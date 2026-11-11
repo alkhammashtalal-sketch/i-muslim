@@ -21,6 +21,7 @@ import { handleAppFiles } from './app-files'
 import { handleJob } from './queue'
 import { handleQf } from './qf'
 import { handleQfExtras } from './qf-extras'
+import { handleQfWbw } from './qf-wbw'
 
 // The Durable Object of «اسأل»'s queue (src/queue.ts), bound as ASK_JOBS in the environments that have it (env.v11).
 export { AskQueue } from './queue-do'
@@ -72,6 +73,8 @@ export interface Env {
   QF_EXTRAS?: string
   /** 'on' with QF_EXTRAS: Content Sync for listening offline to those reciters. Unset: off, and the app says so. */
   QF_SYNC?: string
+  /** 'on': the meaning word by word in Persian and Tamil from Quran Foundation (src/qf-wbw.ts). Unset: off. */
+  QF_WBW?: string
 }
 
 const json = (data: unknown, status = 200) =>
@@ -130,6 +133,8 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (job) return job
   const qfx = await handleQfExtras(request, env, url)
   if (qfx) return qfx
+  const qfw = await handleQfWbw(request, env, url)
+  if (qfw) return qfw
   const qf = await handleQf(request, env, url)
   if (qf) return qf
   if (url.pathname === '/api/report' && request.method === 'POST') return handleReport(request, env)
