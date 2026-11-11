@@ -27,14 +27,9 @@ export const floorPx = (role: TextRole, px: number, W = 1080): number => Math.ma
 export const MIN_CONTRAST = 4.5
 
 /** The story's bands where the apps draw their own buttons, names and reply bar, in card px on 1080 × 1920; no text
- *  of a card in them. The larger of the two platforms' guidance on each side:
- *  - Meta, Instagram Stories and Reels ads (the same numbers on both pages, read 11 November 2026): «leave roughly
- *    14% of the top, 35% of the bottom and 6% on each side of your asset free» of text, logos and key elements:
- *    https://www.facebook.com/business/ads-guide/update/video/instagram-story and
- *    https://www.facebook.com/business/ads-guide/update/image/instagram-reels → 269, 672 and 65 px.
- *  - Snap, Single Image or Video ads: the top 150 px and the bottom 330 px free of graphics and logos
- *    (https://businesshelp.snapchat.com/s/article/snap-ads-practices); 150 px top and bottom for frames
- *    (https://businesshelp.snapchat.com/s/article/dynamic-single-image-frame). Inside Meta's on every side. */
+ *  of a card in them. The larger of Meta's and Snap's guidance on each side (Meta's ads guide: 14% top, 35% bottom, 6%
+ *  each side → 269, 672 and 65 px; Snap inside it on every side). The quotes and the pages, read 11 November 2026:
+ *  docs/CARDS_SAFE_ZONES.md. */
 export const STORY_SAFE = { top: Math.ceil(1920 * 0.14), bottom: Math.ceil(1920 * 0.35), side: Math.ceil(1080 * 0.06) } as const
 
 /** Instagram's limit of photos in one carousel post (Meta, August 2024): a set over it is made as several posts, each
