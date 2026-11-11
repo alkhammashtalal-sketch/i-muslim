@@ -135,14 +135,16 @@ export default function QiraatSheets({ open, onClose, sura, suraName, onChoose }
   )
 }
 
-/** An audio-only riwaya's name as mp3quran gives it: its Arabic, and its English label beside it. */
+/** An audio-only riwaya's name as mp3quran gives it: its Arabic, and outside Arabic and Urdu its English label beside
+ *  it (no Latin line inside the Arabic interface, §8). */
 function AudioRiwayaName({ x }: { x: AudioOnlyRiwaya }) {
+  const { lang } = useI18n()
   return (
     <>
       <span className="ms-t" lang="ar" dir="rtl">
         {x.name.ar}
       </span>
-      {x.name.en && (
+      {x.name.en && !arName(lang) && (
         <span className="ms-s qr-latn" lang="en-Latn" dir="ltr">
           {x.name.en}
         </span>
