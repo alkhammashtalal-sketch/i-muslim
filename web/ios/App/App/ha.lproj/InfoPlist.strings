@@ -6,4 +6,4 @@
 "NSMicrophoneUsageDescription" = "Ana amfani da makirufo ne kawai lokacin da ka danna maɓallinsa don yin tambaya da murya. Ana aika rikodin don a mayar da shi rubutu, wanda zai bayyana a akwatin tambaya domin ka duba ka aika da kanka. Ba a adana sautin.";
 "NSPhotoLibraryAddUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka zaɓi adana hoton da ka yi a cikin manhajar (hoton aya ko «Yi katuna»), don a ƙara shi cikin Hotunanka.";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka zaɓi ƙara wani abu ko bukukuwa zuwa kalandarka. Manhajar na iya ƙara abubuwa, amma ba za ta iya karanta kalandarka ba.";
-"NSAlarmKitUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka kunna «Ƙararrawar Asuba» a Saituna, domin ta yi ƙara a lokacin Asuba ko da wayar tana shiru. Za ka iya kashe ta a kowane lokaci.";
+"NSAlarmKitUsageDescription" = "Ana amfani da shi ne kawai lokacin da ka kunna «Ƙararrawar Asuba» a Saituna, domin ta yi ƙara a lokacin Asuba ko da wayar tana shiru. Za ka iya kashe ta a kowane lokaci. Haka kuma idan ka zaɓi «Cikakken kiran sallah» ga wata sallah, domin a ji shi a lokacinsa.";

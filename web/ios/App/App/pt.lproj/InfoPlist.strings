@@ -6,4 +6,4 @@
 "NSMicrophoneUsageDescription" = "O microfone é usado apenas quando você toca no botão dele para perguntar por voz. A gravação é enviada para ser convertida em texto, que aparece na caixa da pergunta para você revisar e enviar. O áudio não é armazenado.";
 "NSPhotoLibraryAddUsageDescription" = "Usado apenas quando você escolhe salvar uma imagem que criou no app (a imagem de um versículo ou “Criar cartões”), para adicioná-la às suas Fotos.";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Usado apenas quando você escolhe adicionar um evento ou as ocasiões ao seu calendário. O app pode adicionar eventos, mas não pode ler o seu calendário.";
-"NSAlarmKitUsageDescription" = "Usado apenas quando você ativa o “Despertador do Fajr” em Configurações, para que ele toque na hora do Fajr mesmo com o telefone no silencioso. Você pode desativá-lo a qualquer momento.";
+"NSAlarmKitUsageDescription" = "Usado apenas quando você ativa o “Despertador do Fajr” em Configurações, para que ele toque na hora do Fajr mesmo com o telefone no silencioso. Você pode desativá-lo a qualquer momento. Também quando escolhe «Adhan completo» para uma oração, para que toque na sua hora.";

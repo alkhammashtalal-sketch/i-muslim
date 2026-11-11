@@ -86,7 +86,7 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSAlarmKitUsageDescription</key>
-	<string>Used only when you turn on the Fajr alarm in Settings, so it rings at Fajr time even when the phone is silent. You can turn it off at any time.</string>
+	<string>Used only when you turn on the Fajr alarm in Settings, so it rings at Fajr time even when the phone is silent. You can turn it off at any time. Also when you choose “Full adhan” for a prayer, so it plays at its time.</string>
 	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
 	<string>Used only when you choose to add an event or the occasions to your calendar. The app can add events but cannot read your calendar.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>

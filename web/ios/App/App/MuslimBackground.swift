@@ -34,7 +34,10 @@ enum MuslimBackground {
     /// The work itself: the alarms' days ahead, and the end of a countdown whose time has come; then the next refresh.
     static func refresh() async {
         #if canImport(AlarmKit)
-        if #available(iOS 26.0, *) { await FajrAlarmScheduler.renew() }
+        if #available(iOS 26.0, *) {
+            await FajrAlarmScheduler.renew()
+            await AdhanAlarmScheduler.renew()
+        }
         #endif
         if #available(iOS 16.2, *) { await PrayerCountdownRunner.endPast() }
         schedule()

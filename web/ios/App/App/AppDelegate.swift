@@ -17,6 +17,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         MuslimBackground.register()
         #if DEBUG && canImport(AlarmKit)
         if #available(iOS 26.0, *), ProcessInfo.processInfo.environment["MUSLIM_ALARM_PROBE"] != nil { Task { await FajrAlarmProbe.run() } }
+        if #available(iOS 26.0, *), let f = ProcessInfo.processInfo.environment["MUSLIM_ADHAN_PROBE"] { Task { await AdhanAlarmProbe.run(sound: f) } }
         #endif
         return true
     }

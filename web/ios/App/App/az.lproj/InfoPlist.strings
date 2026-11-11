@@ -6,4 +6,4 @@
 "NSMicrophoneUsageDescription" = "Mikrofon yalnız səslə soruşmaq üçün onun düyməsini basdığınız zaman istifadə olunur. Yazı mətnə çevrilmək üçün göndərilir; mətn sual qutusunda görünür ki, onu yoxlayıb özünüz göndərəsiniz. Səs saxlanılmır.";
 "NSPhotoLibraryAddUsageDescription" = "Yalnız tətbiqdə yaratdığınız şəkli (ayənin şəkli və ya “Kart yarat”) saxlamağı seçdiyiniz zaman, onu Şəkillərinizə əlavə etmək üçün istifadə olunur.";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Yalnız bir hadisəni və ya mərasimləri təqviminizə əlavə etməyi seçdiyiniz zaman istifadə olunur. Tətbiq hadisə əlavə edə bilər, lakin təqviminizi oxuya bilməz.";
-"NSAlarmKitUsageDescription" = "Yalnız Ayarlarda “Sübh zəngi”ni açdığınız zaman istifadə olunur ki, telefon səssiz olsa belə sübh vaxtı zəng çalsın. Onu istədiyiniz vaxt söndürə bilərsiniz.";
+"NSAlarmKitUsageDescription" = "Yalnız Ayarlarda “Sübh zəngi”ni açdığınız zaman istifadə olunur ki, telefon səssiz olsa belə sübh vaxtı zəng çalsın. Onu istədiyiniz vaxt söndürə bilərsiniz. Həmçinin bir namaz üçün “Tam azan” seçdiyiniz zaman, vaxtında səslənsin deyə.";
