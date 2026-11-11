@@ -93,7 +93,31 @@ static imports; in the apps, the entry and main.tsx's preload list. **1.3 before
 
 ### Cold start
 
-DEVICE_RESULTS
+Launch (the Mac's or the device's clock just before `simctl launch` / `am start`) to the page's first contentful
+paint (the welcome, which shows on every launch; «يومك» is drawn under it), read over Web Inspector / CDP. Median of
+12 cold launches per build, three rounds alternating the builds, a clean install each round, Arabic, Riyadh. The Mac
+was loaded by other agents' tests (load 9–20), so the numbers are for comparing builds, not a phone's.
+
+| | 1.2 (`9a44ce3f`) | 1.3 before (`e9c5b747`) | 1.3 after |
+| --- | --- | --- | --- |
+| iPhone SE (3rd gen.) simulator, iOS 18.1: launch → first paint | 2.15 s (2.12–2.96) | 3.70 s (2.29–4.80) | **2.22 s** (2.12–3.77) |
+| iPhone SE: memory of the page's process after 15 s on «يومك» (3 rounds) | 110–113 MB | 114–116 MB | 109–115 MB |
+| Android 10 emulator (im29, WebView 74): launch → first paint | 2.50 s (2.02–11.70) | — | **2.25 s** (2.10–2.62) |
+| Android 10: `am start -W` TotalTime | 4.54 s | — | **4.08 s** |
+| Android 10: the welcome's «ابدأ» answering (upper bound, probe attach) | 5.43 s | — | 5.13 s |
+| Android 10: app process PSS after 15 s (3 rounds) | 110–120 MB | — | 105–113 MB |
+
+The 1.3 before build is 72% slower to first paint than 1.2 on the SE (the twenty card designs, Hajj and 1.3's other
+work in the main chunk); after the splitting it is back to 1.2's time (+3%). The 1.3 before Android build was not
+measured (one APK build less); the after build is 10% faster than 1.2 to first paint.
+
+Web (Chrome, 4× CPU slowdown, mobile 390×844, a cold first visit with no service worker, median of 7):
+
+| | 1.3 before | 1.3 after |
+| --- | --- | --- |
+| First contentful paint | 1.76 s | **1.58 s** (−11%) |
+| «يومك»'s date card drawn | 1.88 s | **1.68 s** (−11%) |
+| Scripts transferred | 1,026 KB | 666 KB |
 
 ## The budget
 
