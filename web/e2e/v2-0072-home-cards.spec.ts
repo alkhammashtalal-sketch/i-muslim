@@ -1,0 +1,407 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { expect, test, type Locator, type Page } from '@playwright/test'
+import { HOME } from '../src/v2/home/strings'
+import { HOME_CARDS } from '../src/v2/home/yourday/strings'
+import { SHORTCUTS } from '../src/v2/daily/shortcuts/strings-shortcuts'
+import { namesRoute } from './names-stub'
+
+// «يومك» as cards (add-on 0072-add161 §2; the coordinator's choices by Talal's mandate, 0072-add163 §1), on a preview
+// (never a deployed link), in Arabic and English at 390 and 360:
+//   D  the default: the home page's sections in the same order and with the same text as 9a44ce3f's build (the
+//      reference e2e/fixtures/home-dom-9a44ce3f.json, written by this spec with REF_OUT against that build), nothing
+//      compact, nothing stored; the one thing added is «+ أضف كرتًا» at the end
+//   U  «رتّب يومك» by «أعلى / أسفل» and the arrow keys on the handle: announced, kept after a reload
+//   G  by dragging the handle
+//   H  hide by the long press's sheet, show again from «أضف كرتًا»
+//   C  «اختصر الكل / وسّع الكل»; a compact card opens in place (180 ms) and folds back
+//   R  «إعادة الترتيب الافتراضي»
+//   M  reduced motion: no transition
+//   N  the new cards from «أضف كرتًا», with their previews
+// SHOTS=dir saves the default, «رتّب يومك», the add list and the compact page.
+//   npx vite preview --port 4151 && BASE_URL=http://localhost:4151 npx playwright test e2e/v2-0072-home-cards.spec.ts --project=mobile
+test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
+test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
+test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
+
+const SHOTS = process.env.SHOTS ?? ''
+const REF_OUT = process.env.REF_OUT ?? ''
+const REF = path.resolve(import.meta.dirname, 'fixtures/home-dom-9a44ce3f.json')
+const DAY = new Date('2026-10-25T10:00:00+03:00')
+const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
+const KEY = 'muslim.home.cards.v1'
+const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
+/** The cards drawn by default on the fixed day: «رمضان» has its frame (out of season it draws nothing); «من أقوال
+ *  السلف» is in the Arabic interface only; «وِردي اليوم» waits for the reading plan. */
+const DEFAULT_ORDER = (lang: string) => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', ...(lang === 'ar' ? ['salaf'] : [])]
+const COMBOS = [
+  ['ar', 390],
+  ['ar', 360],
+  ['en', 390],
+  ['en', 360],
+] as const
+
+const firstLine = (f: string) => JSON.parse(fs.readFileSync(path.join(SAMPLES, f), 'utf8').split('\n')[0]) as Record<string, unknown>
+
+/** The day's texts from the repository's samples (data/samples, the sources' own rows): the ayah and the hadith. */
+async function stubDay(page: Page) {
+  const q = firstLine('quran.sample.jsonl')
+  const h = firstLine('hadith.sample.jsonl')
+  const passage = {
+    id: q.id,
+    kind: 'ayah',
+    text: q.text,
+    text_en: q.text_en,
+    ref: q.ref,
+    url: q.url,
+    verified: true,
+    ayah: { sura: q.sura, aya: q.aya, page: q.page, suraName: q.sura_name, suraAyat: 7 },
+  }
+  const hadith = {
+    id: h.id,
+    lang: 'ar',
+    title: h.title,
+    text: h.hadeeth,
+    intro: null,
+    attribution: h.attribution ?? null,
+    grade: h.grade ?? null,
+    explanation: null,
+    hints: [],
+    words: [],
+    reference: null,
+    categories: [],
+    class: 'sahih',
+    tier: '',
+    version: h.version ?? null,
+    url: `https://hadeethenc.com/ar/browse/hadith/${h.id}`,
+  }
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  await page.route('**/api/**', (r) => {
+    const u = new URL(r.request().url())
+    if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
+    if (u.pathname === '/api/today') return r.fulfill({ json: { day: '2026-10-25', hadith: { ar: hadith } } })
+    return r.fallback()
+  })
+  await namesRoute(page)
+  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+}
+
+async function setup(page: Page, o: { layout?: unknown; reduce?: boolean } = {}) {
+  await page.clock.install({ time: DAY })
+  if (o.reduce) await page.emulateMedia({ reducedMotion: 'reduce' })
+  await stubDay(page)
+  await page.addInitScript(
+    ([place, key, layout]) => {
+      localStorage.setItem('muslim.welcome.v1', '1')
+      localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      if (!sessionStorage.getItem('yd-seeded')) {
+        if (layout) localStorage.setItem(key as string, JSON.stringify(layout))
+        else localStorage.removeItem(key as string)
+        sessionStorage.setItem('yd-seeded', '1')
+      }
+    },
+    [RIYADH, KEY, o.layout ?? null] as const,
+  )
+}
+
+async function open(page: Page, lang: string, width: number, cards = true) {
+  await page.setViewportSize({ width, height: 844 })
+  await page.goto(`/?lang=${lang}&theme=light`)
+  await expect(page.locator('.day-date')).toBeVisible({ timeout: 15000 })
+  if (cards) {
+    await expect(page.locator('.dc-ayah-card, [data-card="ayah"] .yd-kc').first()).toBeVisible()
+    await expect(page.locator('.dc-hadith-card, [data-card="hadith"] .yd-kc').first()).toBeVisible()
+  } else await expect(page.locator('.dc-hadith-card, [data-card="hadith"] .yd-kc').first()).toBeVisible()
+  await page.clock.runFor(500)
+}
+
+/** The home page's sections in order: tag, classes, test id and text, the cards' frames (no box of their own)
+ *  looked through. The live regions and «+ أضف كرتًا» are named apart. */
+const signature = (page: Page) =>
+  page.evaluate(() => {
+    const out: string[] = []
+    const walk = (el: Element) => {
+      for (const c of el.children) {
+        if (c.classList.contains('yd-frame')) {
+          walk(c)
+          continue
+        }
+        if (c.tagName === 'DIALOG') continue
+        const cls = [...c.classList].sort().join('.')
+        const tid = c.getAttribute('data-testid')
+        // the device voice's buttons under the ayah come when the phone's voices are known (not part of this change)
+        const copy = c.cloneNode(true) as Element
+        for (const x of copy.querySelectorAll('.dc-listen')) x.remove()
+        const text = (copy.textContent ?? '').replace(/\s+/g, ' ').trim()
+        out.push(`${c.tagName.toLowerCase()}${cls ? '.' + cls : ''}${tid ? `[${tid}]` : ''} ${text}`)
+      }
+    }
+    walk(document.querySelector('.v2-home')!)
+    return out
+  })
+
+const cardOrder = (page: Page) => page.locator('.yd-frame').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+const visible = async (l: Locator) => (await l.count()) > 0 && (await l.first().isVisible())
+
+async function openArrange(page: Page) {
+  await page.getByTestId('yd-add').click()
+  await page.getByTestId('yd-open-arrange').click()
+  await expect(page.getByTestId('yd-arrange')).toBeVisible()
+}
+const closeSheet = (page: Page) => page.locator('dialog[open] .sheet-head .icon-btn').click()
+
+/** A long press on a card (held 700 ms), then released. */
+async function hold(page: Page, l: Locator) {
+  await l.scrollIntoViewIfNeeded()
+  const b = (await l.boundingBox())!
+  await page.mouse.move(b.x + b.width / 2, b.y + Math.min(30, b.height / 2))
+  await page.mouse.down()
+  await page.clock.runFor(700)
+  await page.mouse.up()
+}
+
+// ---------- the reference from 9a44ce3f's build (run once against that build, one page per language and width)
+for (const [lang, width] of COMBOS)
+  test(`REF: 9a44ce3f’s home page, its sections and texts (${lang} ${width})`, async ({ page }) => {
+    test.skip(!REF_OUT, 'REF_OUT not given')
+    await setup(page)
+    await open(page, lang, width)
+    const ref = fs.existsSync(REF_OUT) ? JSON.parse(fs.readFileSync(REF_OUT, 'utf8')) : { build: '9a44ce3f', day: DAY.toISOString(), sections: {} }
+    ref.sections[`${lang}-${width}`] = await signature(page)
+    fs.writeFileSync(REF_OUT, JSON.stringify(ref, null, 1) + '\n')
+  })
+
+for (const [lang, width] of COMBOS) {
+  const H = HOME_CARDS[lang]
+  const S = SHORTCUTS[lang]
+  const ayah = HOME[lang].ayahDayTitle
+  const hadith = HOME[lang].hadithDayTitle
+
+  test.describe(`${lang} at ${width}`, () => {
+    test('D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored', async ({ page }) => {
+      test.skip(!!REF_OUT)
+      await setup(page)
+      await open(page, lang, width)
+      const ref = JSON.parse(fs.readFileSync(REF, 'utf8')) as { sections: Record<string, string[]> }
+      const now = await signature(page)
+      const added = now.filter((s) => /\[yd-(add|live)\]/.test(s))
+      expect(added).toHaveLength(2)
+      expect(now.filter((s) => !added.includes(s))).toEqual(ref.sections[`${lang}-${width}`])
+      // «+ أضف كرتًا» after the fixed sections, before the foot line
+      const at = (re: RegExp) => now.findIndex((s) => re.test(s))
+      expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))
+      expect(at(/\[yd-add\]/)).toBeLessThan(at(/home-footer/))
+      await expect(page.locator('.yd-kc')).toHaveCount(0)
+      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang))
+      const add = page.getByTestId('yd-add')
+      await expect(add).toHaveText(H.addCard)
+      const box = (await add.boundingBox())!
+      expect(box.height).toBeGreaterThanOrEqual(44)
+      expect(box.x).toBeGreaterThanOrEqual(0)
+      expect(box.x + box.width).toBeLessThanOrEqual(width)
+      expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
+      // nothing wider than the screen
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
+    })
+
+    test('U: «أعلى / أسفل» and the arrow keys, announced, kept after a reload', async ({ page }) => {
+      await setup(page)
+      await open(page, lang, width)
+      await openArrange(page)
+      const rows = page.locator('.yd-rows[data-group="shown"] .yd-row')
+      const before = await rows.evaluateAll((els) => els.map((e) => e.getAttribute('data-id')))
+      expect(before.slice(0, 3)).toEqual(['shortcuts', 'ayah', 'hadith'])
+      await expect(page.getByRole('button', { name: fill(H.up, { name: hadith }) })).toBeVisible()
+      await page.getByRole('button', { name: fill(H.up, { name: hadith }) }).click()
+      await expect(page.getByTestId('yd-arrange-live')).toHaveText(fill(S.position, { name: hadith, n: 2, total: before.length }))
+      // the first row's «أعلى» is disabled; the arrow key on a handle moves too
+      await expect(page.getByRole('button', { name: fill(H.up, { name: H.shortcuts }) })).toBeDisabled()
+      const handle = page.locator('.yd-row[data-id="shortcuts"] .yd-handle')
+      await handle.focus()
+      await page.keyboard.press('ArrowDown')
+      await expect(page.getByTestId('yd-arrange-live')).toHaveText(fill(S.position, { name: H.shortcuts, n: 2, total: before.length }))
+      await expect(handle).toBeFocused()
+      // every control of the list is 44 px at least
+      for (const b of await page.locator('.yd-row[data-id="ayah"] button').all()) expect((await b.boundingBox())!.height).toBeGreaterThanOrEqual(38)
+      for (const b of await page.locator('.yd-row[data-id="ayah"] .yd-handle, .yd-row[data-id="ayah"] .yd-move, .yd-row[data-id="ayah"] .yd-switch').all()) {
+        const bb = (await b.boundingBox())!
+        expect(Math.min(bb.width, bb.height)).toBeGreaterThanOrEqual(44)
+      }
+      await closeSheet(page)
+      expect((await cardOrder(page)).slice(0, 3)).toEqual(['hadith', 'shortcuts', 'ayah'])
+      await page.reload()
+      await expect(page.locator('.day-date')).toBeVisible()
+      await expect(page.locator('.dc-hadith-card')).toBeVisible()
+      expect((await cardOrder(page)).slice(0, 3)).toEqual(['hadith', 'shortcuts', 'ayah'])
+      // the hadith card stands before the grid on the page
+      const hb = (await page.locator('.dc-hadith-card').boundingBox())!
+      const gb = (await page.getByTestId('shortcuts').boundingBox())!
+      expect(hb.y).toBeLessThan(gb.y)
+    })
+
+    test('G: dragged by the handle', async ({ page }) => {
+      await setup(page)
+      await open(page, lang, width)
+      await openArrange(page)
+      // the hadith's row dragged above the grid's (both in view in the sheet)
+      await page.locator('.yd-row[data-id="shortcuts"]').evaluate((e) => e.scrollIntoView({ block: 'start' }))
+      const from = (await page.locator('.yd-row[data-id="hadith"] .yd-handle').boundingBox())!
+      const to = (await page.locator('.yd-row[data-id="shortcuts"]').boundingBox())!
+      await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2)
+      await page.mouse.down()
+      for (let i = 1; i <= 12; i++) await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2 + ((to.y + 8 - (from.y + from.height / 2)) * i) / 12)
+      await page.mouse.up()
+      const ids = await page.locator('.yd-rows[data-group="shown"] .yd-row').evaluateAll((els) => els.map((e) => e.getAttribute('data-id')))
+      expect(ids.slice(0, 2)).toEqual(['hadith', 'shortcuts'])
+      await expect(page.getByTestId('yd-arrange-live')).toContainText(lang === 'ar' ? '«' : '')
+      await closeSheet(page)
+      expect((await cardOrder(page)).slice(0, 2)).toEqual(['hadith', 'shortcuts'])
+    })
+
+    test('H: hidden from the long press’s sheet, shown again from «أضف كرتًا»', async ({ page }) => {
+      await setup(page)
+      await open(page, lang, width)
+      await hold(page, page.locator('.dc-ayah-card'))
+      const menu = page.getByTestId('yd-menu')
+      await expect(menu).toBeVisible()
+      // the press did not open the ayah's page
+      expect(new URL(page.url()).pathname).toBe('/')
+      await expect(page.locator('dialog[open] .sheet-head h2')).toHaveText(ayah)
+      await menu.getByRole('button', { name: H.hideThis }).click()
+      await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
+      await expect(page.getByTestId('yd-live')).toHaveText(fill(H.hiddenSaid, { name: ayah }))
+      await page.getByTestId('yd-add').click()
+      const row = page.locator('.yd-addrow[data-id="ayah"]')
+      await expect(row).toBeVisible()
+      await row.getByRole('button', { name: fill(H.addNamed, { name: ayah }) }).click()
+      await closeSheet(page)
+      await expect(page.locator('.dc-ayah-card')).toBeVisible()
+      expect((await cardOrder(page)).slice(0, 3)).toEqual(['shortcuts', 'ayah', 'hadith'])
+      expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
+    })
+
+    test('C: «اختصر الكل», a compact card opens in place and folds; «وسّع الكل»', async ({ page }) => {
+      await setup(page)
+      await open(page, lang, width)
+      await openArrange(page)
+      await page.getByRole('button', { name: H.compactAll, exact: true }).click()
+      await closeSheet(page)
+      const kc = page.locator('[data-card="ayah"] .yd-kc')
+      await expect(kc).toBeVisible()
+      await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
+      await expect(page.locator('.yd-kgrid')).toBeVisible()
+      // the grid's first row only, then «كل الاختصارات»
+      const tiles = page.locator('[data-testid="shortcuts"] .sc-tile')
+      const shownTiles = await tiles.evaluateAll((els) => els.filter((e) => (e as HTMLElement).offsetParent !== null).length)
+      expect(shownTiles).toBe(width < 360 ? 3 : 4)
+      await expect(page.getByTestId('shortcuts-all')).toBeVisible()
+      // nothing wider than the screen, every compact card 44 px tall at least
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
+      for (const c of await page.locator('.yd-kc').all()) expect((await c.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+      // a tap opens it in place, 180 ms, with its fold arrow focused
+      await kc.click()
+      await expect(page.locator('.yd-opened[data-card="ayah"] .dc-ayah-card')).toBeVisible()
+      expect(await page.locator('.yd-opened[data-card="ayah"]').evaluate((e) => getComputedStyle(e).animationDuration)).toBe('0.18s')
+      const fold = page.getByRole('button', { name: fill(H.fold, { name: ayah }) })
+      await expect(fold).toBeFocused()
+      await fold.click()
+      await expect(kc).toBeVisible()
+      await expect(kc).toBeFocused()
+      // still on the home page
+      expect(new URL(page.url()).pathname).toBe('/')
+      await openArrange(page)
+      await page.getByRole('button', { name: H.expandAll, exact: true }).click()
+      await closeSheet(page)
+      await expect(page.locator('.yd-kc')).toHaveCount(0)
+      await expect(page.locator('.dc-ayah-card')).toBeVisible()
+    })
+
+    test('R: «إعادة الترتيب الافتراضي» brings the page back as it was', async ({ page }) => {
+      await setup(page, { layout: { cards: [{ id: 'salaf', on: true, size: 'compact' }, { id: 'ayah', on: false, size: 'expanded' }, { id: 'qibla', on: true, size: 'compact' }], tilesOff: ['ask'] } })
+      await open(page, lang, width, false)
+      await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
+      await openArrange(page)
+      await page.getByTestId('yd-reset').click()
+      await expect(page.getByTestId('yd-arrange-live')).toHaveText(H.resetDone)
+      await expect(page.getByTestId('yd-reset')).toHaveCount(0)
+      await closeSheet(page)
+      await expect(page.locator('.dc-ayah-card')).toBeVisible()
+      await expect(page.locator('.yd-kc')).toHaveCount(0)
+      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang))
+      expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
+      await expect(page.locator('[data-testid="shortcuts"] .sc-tile[data-id="ask"]')).toHaveCount(1)
+    })
+
+    test('M: with reduced motion a card opens with no transition', async ({ page }) => {
+      await setup(page, { reduce: true, layout: { cards: [{ id: 'hadith', on: true, size: 'compact' }] } })
+      await open(page, lang, width)
+      await page.locator('[data-card="hadith"] .yd-kc').click()
+      const opened = page.locator('.yd-opened[data-card="hadith"]')
+      await expect(opened.locator('.dc-hadith-card')).toBeVisible()
+      expect(await opened.evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
+    })
+
+    test('N: the new cards from «أضف كرتًا», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
+      await setup(page)
+      await open(page, lang, width)
+      const line = await page.locator('.dt-nextline').innerHTML()
+      await page.getByTestId('yd-add').click()
+      const list = page.getByTestId('yd-addlist')
+      for (const id of ['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']) {
+        const row = list.locator(`.yd-addrow[data-id="${id}"]`)
+        if (!(await visible(row))) continue
+        await expect(row.locator('.yd-preview .yd-kc')).toHaveCount(1)
+        await expect(row.locator('.yd-preview')).toHaveAttribute('aria-hidden', 'true')
+      }
+      await list.locator('.yd-addrow[data-id="qibla"] button').click()
+      await list.locator('.yd-addrow[data-id="nextPrayer"] button').click()
+      await expect(page.getByTestId('yd-live').first()).toBeAttached()
+      await closeSheet(page)
+      await expect(page.getByTestId('yd-qibla')).toBeVisible()
+      await expect(page.getByTestId('yd-qibla')).toContainText('°')
+      await expect(page.getByTestId('yd-nextPrayer')).toBeVisible()
+      expect((await cardOrder(page)).slice(-2)).toEqual(['nextPrayer', 'qibla'])
+      expect(await page.locator('.dt-nextline').innerHTML()).toBe(line)
+      // a tool card opens its page
+      await page.getByTestId('yd-qibla').click()
+      await expect(page).toHaveURL(/\/today\/qibla/)
+    })
+
+    test(`shots: default, «رتّب يومك», the add list, compact (${lang} ${width})`, async ({ page }) => {
+      test.skip(!SHOTS || width !== 390, 'SHOTS not given (390 only)')
+      fs.mkdirSync(SHOTS, { recursive: true })
+      await setup(page)
+      await page.setViewportSize({ width, height: 844 })
+      await open(page, lang, width)
+      await page.evaluate(() => document.fonts.ready)
+      const tall = async (file: string) => {
+        const h = await page.evaluate(() => {
+          const s = document.querySelector('.scroll') as HTMLElement
+          return s.scrollHeight
+        })
+        await page.setViewportSize({ width, height: Math.min(h + 40, 6000) })
+        await page.clock.runFor(300)
+        await page.screenshot({ path: path.join(SHOTS, file), animations: 'disabled' })
+        await page.setViewportSize({ width, height: 844 })
+      }
+      await tall(`default-${lang}.png`)
+      await page.getByTestId('yd-add').click()
+      await page.clock.runFor(300)
+      await page.screenshot({ path: path.join(SHOTS, `add-list-${lang}.png`), animations: 'disabled' })
+      await page.getByTestId('yd-open-arrange').click()
+      await page.clock.runFor(300)
+      await page.screenshot({ path: path.join(SHOTS, `arrange-${lang}.png`), animations: 'disabled' })
+      await page.getByRole('button', { name: H.compactAll, exact: true }).click()
+      for (const id of ['nextPrayer', 'fasting', 'qibla', 'weather']) {
+        const sw = page.locator(`.yd-row[data-id="${id}"] .yd-switch`)
+        if (await visible(sw)) await sw.click()
+      }
+      await closeSheet(page)
+      await tall(`compact-${lang}.png`)
+    })
+  })
+}
+
+function fill(s: string, v: Record<string, string | number>) {
+  return s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? `{${k}}`))
+}

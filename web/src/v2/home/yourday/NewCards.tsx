@@ -104,7 +104,8 @@ export function QiblaCard() {
   const { place } = useDayLine()
   const placeName = usePlaceName(place)
   const deg = useMemo(() => (place ? Math.round(qiblaBearing(place)) % 360 : null), [place])
-  const degText = deg == null ? null : `${new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(deg)}°`
+  // isolated left to right (U+2066 … U+2069), so the degree sign stays after the number inside Arabic and Urdu text
+  const degText = deg == null ? null : `⁦${new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(deg)}°⁩`
   return (
     <CompactCard
       seal={<IcQibla />}
@@ -121,7 +122,8 @@ export function QiblaCard() {
 /** The temperature in the reader's digits, rounded, °C (a true minus sign below zero), as in the sky (SkyTop.tsx). */
 const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
-  return (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
+  // isolated left to right like the qibla's degrees
+  return '⁦' + (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°⁩'
 }
 
 export function WeatherCard() {
