@@ -27,6 +27,7 @@ import { FastingCard, LessonCard, NextPrayerCard, QiblaCard, WeatherCard } from 
 import { setLayout, useLayout } from './store'
 import { HOME_CARDS } from './strings'
 import { cardAvailable, cardName } from './names'
+import { WirdCard } from '../../wird/WirdCard'
 import './yourday.css'
 
 const Ic = ({ children }: { children: ReactNode }) => (
@@ -59,7 +60,7 @@ const HOLD_MS = 550
 function renderCard(id: CardId): ReactNode {
   switch (id) {
     case 'wird':
-      return null
+      return <WirdCard />
     case 'shortcuts':
       // With ?shortcuts=off the «يومك» grid of eight (and «أذكار المواقف» inside it), as before.
       return shortcutsLook() === 'off' ? <TodayTools /> : <ShortcutsSlot at="date" />

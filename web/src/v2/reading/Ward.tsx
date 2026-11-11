@@ -4,7 +4,7 @@ import { getAyah } from '../../quran/api'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import { navigate, quranPath } from '../../quran/route'
 import { IcBook } from './icons'
-import { firstWords, portions } from './meta'
+import { firstWords, pageOf, portions } from './meta'
 import { savedPlace } from '../../daily/location'
 import { alertsAvailable, applyAlerts, deniedIn, loadPushPrefs } from '../daily/push'
 import { TODAY } from '../daily/strings-today'
@@ -14,8 +14,15 @@ import { reviewMoment } from '../../native/review'
 import { Chips, PageHead, useReadingStrings } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { toWesternDigits } from '../../i18n/digits'
+import { clampKhatmaDays, KHATMA_DEFAULT_DAYS, KHATMA_MIN_DAYS, KHATMA_SUGGESTED_DAYS } from '../wird/model'
+import { WIRD } from '../wird/strings'
+import { KhatmaHadiths } from '../wird/KhatmaHadiths'
 
-const PRESETS = [7, 15, 30, 60]
+// «ختمتي» (add-ons 0072-add154 §٢, 0072-add163 §٢.2; board E1): a month by default, seven days shown as suggested, any
+// length from three days up; three days at the least in every plan the app makes (../wird/model.ts KHATMA_MIN_DAYS). The
+// hadiths of the khatma's length wait for the coordinator's file (add-on 0072-add163 §٢.1): their place under the field
+// is ../wird/KhatmaHadiths.tsx, empty until the file's text is in the data.
+const PRESETS = [KHATMA_DEFAULT_DAYS, KHATMA_SUGGESTED_DAYS, 15, 60]
 
 /** «وردي» (reply 0032 C-5, boards WardAfter and WardAfterN): a khatma in a chosen number of days, today's portion,
  *  and how much is read. No day counter, no streak and no reproach: the next portion waits where the reader stopped
@@ -25,6 +32,7 @@ export function Ward() {
   const { lang } = useI18n()
   const r = useReadingStrings()
   const num = lang === 'ar' ? arabicDigits : numFmt(lang)
+  const W = WIRD[lang]
   const { ward } = useReading()
   const suras = useSuras()
   const name = (n: number) => isolate(suras?.find((s) => s.n === n)?.name ?? num(n))
@@ -60,6 +68,8 @@ export function Ward() {
   const [customValue, setCustomValue] = useState(String(ward.days))
   const inputId = useId()
   const key = today ? `${today.from[0]}:${today.from[1]}` : ''
+  // today's portion over the five prayers (board E1), in whole pages
+  const perPrayer = today ? Math.round((pageOf(...today.to) - pageOf(...today.from) + 1) / 5) : 0
 
   useEffect(() => {
     if (!key) return
@@ -77,7 +87,7 @@ export function Ward() {
   }, [key])
 
   const changeDays = (days: number) => {
-    const d = Math.max(1, Math.min(604, Math.round(days)))
+    const d = clampKhatmaDays(days)
     // The part already read keeps its share of the Quran in the new plan.
     setWard({ days: d, done: Math.min(d, Math.round((done / list.length) * portions(d).length)) })
   }
@@ -96,6 +106,11 @@ export function Ward() {
             </div>
             <div className="rd-ward-big">{fmt(r[portionTitle], { n: num(done + 1) })}</div>
             <div style={{ fontSize: '0.9375rem', marginTop: 2 }}>{fmt(r.wardFromTo, { from: label(today.from), to: label(today.to) })}</div>
+            {perPrayer >= 1 && (
+              <div className="rd-row-sub" data-testid="per-prayer">
+                {fmt(W.perPrayer, { n: num(perPrayer) })}
+              </div>
+            )}
             {first?.key === key && (
               <div className="rd-first rd-muted" style={{ margin: '10px 0 12px' }}>
                 <span lang="ar" dir="rtl">
@@ -169,19 +184,55 @@ export function Ward() {
             setCustom(false)
             changeDays(v)
           }}
-          options={[...PRESETS.map((d) => ({ value: d as number | 'custom', label: d === 7 ? r.days7 : fmt(r.daysN, { n: num(d) }) })), { value: 'custom', label: r.customDays }]}
+          options={[
+            ...PRESETS.map((d) => ({
+              value: d as number | 'custom',
+              label:
+                d === KHATMA_DEFAULT_DAYS ? (
+                  W.khatmaMonth
+                ) : d === KHATMA_SUGGESTED_DAYS ? (
+                  <>
+                    {W.khatmaSeven} <span className="wd-suggested">{W.suggested}</span>
+                  </>
+                ) : (
+                  fmt(r.daysN, { n: num(d) })
+                ),
+            })),
+            { value: 'custom', label: W.khatmaOwn },
+          ]}
         />
+        {(custom || !PRESETS.includes(ward.days)) && (
+          <div className="wd-stepper" data-testid="khatma-stepper">
+            <span className="wd-tx">
+              <span className="wd-t1">{W.khatmaOwn}</span>
+              <span className="wd-t2">{W.khatmaOwnSub}</span>
+            </span>
+            <button type="button" className="wd-round" aria-label={W.fewer} disabled={ward.days <= KHATMA_MIN_DAYS} onClick={() => (changeDays(ward.days - 1), setCustomValue(String(clampKhatmaDays(ward.days - 1))))} data-testid="khatma-fewer">
+              −
+            </button>
+            <span className="wd-big" aria-live="polite" data-testid="khatma-days">
+              {fmt(W.daysValue, { n: num(ward.days) })}
+            </span>
+            <button type="button" className="wd-round" aria-label={W.more} disabled={ward.days >= 604} onClick={() => (changeDays(ward.days + 1), setCustomValue(String(clampKhatmaDays(ward.days + 1))))} data-testid="khatma-more">
+              +
+            </button>
+          </div>
+        )}
+        <KhatmaHadiths />
         {(custom || !PRESETS.includes(ward.days)) && (
           <form
             className="rd-custom"
             onSubmit={(e) => {
               e.preventDefault()
               const n = Number(toWesternDigits(customValue))
-              if (Number.isFinite(n) && n >= 1) changeDays(n)
+              if (Number.isFinite(n) && n >= 1) {
+                changeDays(n)
+                setCustomValue(String(clampKhatmaDays(n)))
+              }
             }}
           >
             <label htmlFor={inputId}>
-              {r.customDaysLabel}
+              {W.khatmaDaysLabel}
               <input id={inputId} inputMode="numeric" value={customValue} onChange={(e) => setCustomValue(e.target.value)} />
             </label>
             <button type="submit" className="rd-secondary">

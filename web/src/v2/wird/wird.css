@@ -1,0 +1,474 @@
+/* «يومك وحفظك» (add-ons 0072-add154, 0072-add163 §٢; boards relay/w1/0072-review-queue/yomak-hifz/): the home card
+ * «وِردي اليوم», «حالي اليوم», the fasts to make up, «خطتي», «ختمتي», the five minutes, the self-test and the Forty.
+ * The «سماء» tokens only (styles/tokens.css); calm: no animation but the switch's, which follows reduced motion. */
+
+.wd-card,
+.wd-home {
+  padding: 12px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.wd-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+.wd-head h2 {
+  margin: 0;
+  color: var(--gold-dark);
+}
+.wd-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.wd-tx {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  text-align: start;
+}
+.wd-t1 {
+  font-size: 0.96875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.wd-t2,
+.wd-t3 {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.wd-t3 {
+  color: var(--gold-dark);
+  font-weight: 500;
+}
+.wd-big {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.wd-q {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
+.wd-note {
+  margin: 6px 0 0;
+}
+
+/* the round seal of a row (no figures) */
+.wd-seal {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: var(--tint-blue);
+  color: var(--primary);
+}
+.wd-seal.is-travel,
+.wd-seal.is-home {
+  background: var(--tint-gold);
+  color: var(--gold-dark);
+}
+.wd-seal.is-ill,
+.wd-seal.is-hayd {
+  background: var(--soft-box);
+  color: var(--gold-dark);
+  border: 1px solid var(--border);
+}
+.wd-seal.is-done {
+  background: var(--green);
+  color: var(--on-primary);
+}
+
+/* «حالي اليوم» */
+.wd-state-row,
+.wd-opt,
+.wd-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.wd-state-row > svg,
+.wd-row > svg {
+  flex: none;
+  color: var(--faint);
+}
+.wd-list {
+  display: flex;
+  flex-direction: column;
+}
+.wd-state-opt + .wd-state-opt {
+  border-top: 1px solid var(--border);
+}
+.wd-opt[aria-checked='true'] .wd-t1 {
+  color: var(--primary);
+}
+.wd-tick {
+  flex: none;
+  width: 24px;
+  color: var(--primary);
+  font-weight: 700;
+  text-align: center;
+}
+.wd-src {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  min-height: 44px;
+  padding: 0 0 6px;
+  margin-inline-start: 52px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+.wd-card > .wd-src,
+.wd-ramadan .wd-src {
+  margin-inline-start: 0;
+}
+.wd-src b {
+  color: var(--primary);
+  font-weight: 600;
+}
+.wd-how {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+.wd-how-l {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.wd-hayd,
+.wd-able {
+  margin: 6px 0 0;
+}
+.wd-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* the month's days (A4): the days with all five lit, the others plain */
+.wd-month {
+  margin-top: 6px;
+}
+.wd-month p {
+  margin: 0 0 6px;
+}
+.wd-month-days {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(2rem, 1fr));
+  gap: 6px;
+}
+.wd-month-days li {
+  display: grid;
+  place-items: center;
+  min-height: 2rem;
+  border-radius: 10px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.wd-month-days li.is-full {
+  background: var(--tint-blue);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* the switch (as the reader's) */
+.wd-switch-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+}
+.wd-switch {
+  flex: none;
+  position: relative;
+  width: 52px;
+  height: 44px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.wd-switch::before {
+  content: '';
+  position: absolute;
+  inset: 6px 0;
+  border-radius: 999px;
+  background: var(--track);
+}
+.wd-switch::after {
+  content: '';
+  position: absolute;
+  top: 9px;
+  inset-inline-start: 3px;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: 0 1px 3px var(--sh2);
+  transition: inset-inline-start 0.15s;
+}
+.wd-switch[aria-checked='true']::before {
+  background: var(--primary);
+}
+.wd-switch[aria-checked='true']::after {
+  inset-inline-start: 23px;
+  background: var(--on-primary);
+}
+@media (prefers-reduced-motion: reduce) {
+  .wd-switch::after {
+    transition: none;
+  }
+}
+
+/* chips */
+.wd-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.wd-suggested {
+  color: var(--gold-dark);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+/* the fasts to make up */
+.wd-ramadan {
+  background: var(--soft-box);
+  border-color: var(--gold);
+}
+.wd-qada-row,
+.wd-stepper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.wd-step {
+  display: flex;
+  gap: 8px;
+}
+.wd-round {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.375rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.wd-round:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.wd-stepper {
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.wd-stepper .wd-big {
+  min-width: 5.5em;
+  text-align: center;
+  font-size: 1.0625rem;
+}
+
+/* «وِردي اليوم» on the home page */
+.wd-home {
+  margin: 0 16px 14px;
+}
+.wd-rows,
+.wd-steps,
+.wd-days {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wd-rows li + li,
+.wd-steps li + li {
+  border-top: 1px solid var(--border);
+}
+.wd-five {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 10px;
+  min-height: 44px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+.wd-five b {
+  color: var(--primary);
+  font-size: 0.875rem;
+}
+.wd-linkrow {
+  text-decoration: none;
+}
+.wd-linkrow + .wd-linkrow {
+  border-top: 1px solid var(--border);
+}
+.wd-linkrow > .wd-seal {
+  flex: none;
+  width: 36px;
+  height: 36px;
+}
+
+/* «خطتي» */
+.wd-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.wd-field select {
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--field);
+  color: var(--text);
+  font: inherit;
+}
+.wd-finish {
+  background: var(--soft-box);
+}
+.wd-days li {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 0;
+}
+.wd-days li + li {
+  border-top: 1px solid var(--border);
+}
+.wd-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.wd-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* the hadith: the Arabic in Amiri, never written over */
+.wd-hadith {
+  margin: 0;
+}
+.wd-hadith-text {
+  margin: 0;
+  font-family: var(--font-text);
+  line-height: 2;
+}
+.wd-hadith-text.is-hidden {
+  color: transparent;
+  background: repeating-linear-gradient(var(--track) 0 1.2em, transparent 1.2em 2em);
+  user-select: none;
+}
+
+/* the self-test */
+.wd-ayah-box {
+  margin: 0;
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid var(--gold);
+  background: var(--soft-box);
+}
+.wd-ayah {
+  margin: 0 0 4px;
+  font-family: var(--font-text);
+  font-size: 1.375rem;
+  line-height: 2.1;
+  text-align: center;
+}
+
+/* the Forty */
+.wd-forty {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wd-forty-item + .wd-forty-item {
+  border-top: 1px solid var(--border);
+}
+.wd-forty-head {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  width: 100%;
+  padding: 10px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.wd-forty-title {
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  line-height: 1.9;
+}
+.wd-forty-head .dt-hadith-meta {
+  margin-top: 0;
+}
+.wd-forty-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 0 12px;
+}
+.wd-due {
+  color: var(--gold-dark);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.wd-grades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.wd-grades .wd-q {
+  width: 100%;
+  margin: 0;
+}
+
+/* the cards' own lines: the gap between them is the card's, not the paragraphs' */
+.wd-card > p,
+.wd-home > p,
+.wd-card .wd-q {
+  margin: 0;
+}

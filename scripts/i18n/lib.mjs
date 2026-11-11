@@ -54,6 +54,11 @@ export const NOT_TEXT_FILES = new Set([
   'android:strings.xml',
   'web/src/native/android/hijri-names.ts',
   'web/src/native/android/webview74-polyfills.js',
+  // «يومك وحفظك»'s hadiths (scripts/wird/build-hadiths.mjs): HadeethEnc's rows as they are, each language's own row
+  // where HadeethEnc has it, else its English by the sources' rule (CLAUDE.md §4); data, never translated here
+  'web/src/v2/wird/wird-hadiths.json',
+  'web/src/v2/wird/state-sources.json',
+  'web/src/v2/wird/forty.json',
 ])
 
 // Maps that hold the eight languages only, their Arabic and English being another map's (by its id): the lessons'

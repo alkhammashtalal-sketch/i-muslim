@@ -13,6 +13,13 @@ export type ReadingData = { bookmarks: Bookmark[]; notes: Note[]; ward: Ward; fa
 const KEY = 'muslim.reading.v1'
 const EMPTY: ReadingData = { bookmarks: [], notes: [], ward: { days: 30, done: 0, reminder: false }, favReciters: [] }
 
+/** The khatma as stored, with three days at the least (add-on 0072-add163 §٢.2: the bound in every plan the app makes;
+ *  a length of one or two days kept before 1.3 reads as three). */
+function wardOf(w: Partial<Ward> | undefined): Ward {
+  const v = { ...EMPTY.ward, ...(w ?? {}) }
+  return Number.isFinite(v.days) && v.days >= 3 ? v : { ...v, days: 3 }
+}
+
 function read(): ReadingData {
   try {
     const d = JSON.parse(deviceStorage.getItem(KEY) ?? 'null') as Partial<ReadingData> | null
@@ -20,7 +27,7 @@ function read(): ReadingData {
     return {
       bookmarks: Array.isArray(d.bookmarks) ? d.bookmarks.filter((b) => Number.isInteger(b?.sura) && Number.isInteger(b?.aya)) : [],
       notes: Array.isArray(d.notes) ? d.notes.filter((n) => Number.isInteger(n?.sura) && typeof n?.text === 'string') : [],
-      ward: { ...EMPTY.ward, ...(d.ward ?? {}) },
+      ward: wardOf(d.ward),
       favReciters: Array.isArray(d.favReciters) ? d.favReciters.filter(Number.isInteger) : [],
     }
   } catch {
