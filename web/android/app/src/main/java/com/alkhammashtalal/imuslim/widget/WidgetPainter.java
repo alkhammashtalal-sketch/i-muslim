@@ -883,23 +883,42 @@ final class WidgetPainter {
         String text = a.optString("text"), ref = a.optString("ref");
         float width = x1 - x0, room = bottom - top;
         TextDirectionHeuristic own = TextDirectionHeuristics.FIRSTSTRONG_RTL;
-        for (float k : new float[] { 1, 0.9f, 0.8f, 0.7f }) {
-            float as = 17 * u * k;
-            float small = Math.min(11.5f * u, 17 * u * k * 0.9f);
-            TextPaint ap = paint(amiri, as, INK);
-            // Amiri's own line is 1.758 em; the board's line-height is 1.8.
-            StaticLayout al = layout(text, ap, width, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
-            float head = small * 1.5f;
-            float refH = lineHeight(plexSB, small);
-            float refTop = 4 * u * Math.min(1, k + 0.2f);
-            float need = head * 2 + 6 * u + al.getHeight() + refTop + refH;
-            if (need > room) continue;
-            line(header, plexSB, small, GOLD_DARK, 0.7f, rtl ? x0 : x0 - 2 * u, rtl ? x1 + 2 * u : x1, top + (head - refH) / 2, START);
-            float mid = top + head + (room - head * 2 - al.getHeight() - refTop - refH) / 2;
-            draw(al, x0, mid, text);
-            line(ref, plexSB, small, GOLD_DARK, 0.7f, x0, x1, mid + al.getHeight() + refTop, CENTER);
-            insetFrame(FRAME_ON_PAPER);
-            return;
+        // Decision 17 (decisions-1.3): outside Arabic, first the ayah with its human meaning under it, both whole; else
+        // the ayah alone as before (its meaning in the app); else its place. The meaning is never a machine translation.
+        JSONObject mo = a.optJSONObject("meaning");
+        String mText = mo == null ? "" : mo.optString("text"), mLang = mo == null ? "" : mo.optString("lang"), mBy = mo == null ? "" : mo.optString("source");
+        for (int pass = mText.isEmpty() ? 1 : 0; pass < 2; pass++) {
+            for (float k : new float[] { 1, 0.9f, 0.8f, 0.7f }) {
+                float as = 17 * u * k;
+                float small = Math.min(11.5f * u, 17 * u * k * 0.9f);
+                TextPaint ap = paint(amiri, as, INK);
+                // Amiri's own line is 1.758 em; the board's line-height is 1.8.
+                StaticLayout al = layout(text, ap, width, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
+                float head = small * 1.5f;
+                float refH = lineHeight(plexSB, small);
+                float refTop = 4 * u * Math.min(1, k + 0.2f);
+                StaticLayout ml = null;
+                float mH = 0, byH = mBy.isEmpty() ? 0 : lineHeight(plexR, 9.5f * u);
+                if (pass == 0) {
+                    TextDirectionHeuristic md = ltr(mLang) ? TextDirectionHeuristics.FIRSTSTRONG_LTR : own;
+                    ml = layout(mText, paint(plexR, 11.5f * u * Math.max(k, 0.85f), MUTED), width, Layout.Alignment.ALIGN_CENTER, md, 0, 1.1f);
+                    mH = 3 * u + ml.getHeight() + byH;
+                }
+                float need = head * 2 + 6 * u + al.getHeight() + refTop + refH + mH;
+                if (need > room) continue;
+                line(header, plexSB, small, GOLD_DARK, 0.7f, rtl ? x0 : x0 - 2 * u, rtl ? x1 + 2 * u : x1, top + (head - refH) / 2, START);
+                float mid = top + head + (room - head * 2 - al.getHeight() - refTop - refH - mH) / 2;
+                draw(al, x0, mid, text);
+                float at = mid + al.getHeight() + refTop;
+                line(ref, plexSB, small, GOLD_DARK, 0.7f, x0, x1, at, CENTER);
+                if (ml != null) {
+                    at += refH + 3 * u;
+                    draw(ml, x0, at, mText);
+                    if (byH > 0) line(mBy, plexR, 9.5f * u, MUTED, 0.7f, x0, x1, at + ml.getHeight(), CENTER);
+                }
+                insetFrame(FRAME_ON_PAPER);
+                return;
+            }
         }
         // Even at 0.7 the ayah does not hold whole: its reference and an invitation to open it, and no part of it.
         float hh = 11.5f * u * 1.5f;
@@ -960,6 +979,26 @@ final class WidgetPainter {
         float aH = lineHeight(plexR, 11.5f * u);
         float tTop = top + headH + 8 * u, tBottom = bottom - aH;
         String text = hd.optString("text");
+        // Decision 17 (decisions-1.3): outside Arabic, first the hadith whole with HadeethEnc's own meaning under it,
+        // smaller down to 0.8; else as before (the Arabic gives up whole lines, the meaning is in the app).
+        JSONObject mo = hd.optJSONObject("meaning");
+        String mText = mo == null ? "" : mo.optString("text"), mLang = mo == null ? "" : mo.optString("lang"), mBy = mo == null ? "" : mo.optString("source");
+        if (!mText.isEmpty()) {
+            TextDirectionHeuristic md = ltr(mLang) ? TextDirectionHeuristics.FIRSTSTRONG_LTR : TextDirectionHeuristics.FIRSTSTRONG_RTL;
+            float byH = mBy.isEmpty() ? 0 : lineHeight(plexR, 9.5f * u);
+            for (float k : new float[] { 1, 0.9f, 0.8f }) {
+                StaticLayout whole = layout(text, paint(amiri, 18 * u * k, HADITH_TEXT), x1 - x0, Layout.Alignment.ALIGN_NORMAL, TextDirectionHeuristics.FIRSTSTRONG_RTL, 0, 1);
+                StaticLayout ml = layout(mText, paint(plexR, 11.5f * u * Math.max(k, 0.85f), MUTED), x1 - x0, absolute(mText, START, md), md, 0, 1.1f);
+                if (whole.getHeight() + 4 * u + ml.getHeight() + byH > tBottom - tTop) continue;
+                draw(whole, x0, tTop, text);
+                float at = tTop + whole.getHeight() + 4 * u;
+                draw(ml, x0, at, mText);
+                if (byH > 0) line(mBy, plexR, 9.5f * u, MUTED, 0.7f, x0, x1, at + ml.getHeight(), START);
+                line(hd.optString("attribution"), plexR, 11.5f * u, MUTED, 0.6f, x0, x1, bottom - aH, START);
+                insetFrame(FRAME_ON_PAPER);
+                return;
+            }
+        }
         TextPaint tp = paint(amiri, 18 * u, HADITH_TEXT);
         StaticLayout full = layout(text, tp, x1 - x0, Layout.Alignment.ALIGN_NORMAL, TextDirectionHeuristics.FIRSTSTRONG_RTL, 0, 1);
         int fit = Math.max(1, linesIn(full, tBottom - tTop));
