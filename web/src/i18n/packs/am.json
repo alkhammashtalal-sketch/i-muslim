@@ -24,7 +24,8 @@
    "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS/dir",
    "web/src/v2/daily/strings-tools.ts#TOOLS/tasbihUnit",
    "web/src/v2/hadith/strings.ts#HADITH/dorarName",
-   "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name"
+   "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2427,5 +2428,47 @@
   "g.ask": "በመልሶች ውስጥ ያሉ ክፍሎች",
   "g.cards": "ካርዶች",
   "g.extras": "ማሳወቂያዎችና ዊጀቶች"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "ለእያንዳንዱ ሶላት የራሱ ድምፅ",
+  "intro": "የእያንዳንዱ ሶላት ወቅት ሲገባ ምን እንደሚሰማ፣ ከየትኛው ቅጂም እንደሆነ ይምረጡ።",
+  "modes.system": "የሥርዓቱ ድምፅ",
+  "modes.full": "ሙሉ አዛን",
+  "modes.short": "የአዛኑ መክፈቻ",
+  "modes.calm": "የተረጋጋ ቃና",
+  "modes.spoken": "በድምፅ ማስታወሻ",
+  "modes.vibrate": "ንዝረት ብቻ",
+  "modes.silent": "ፀጥታ",
+  "muezzin": "አዛኑ ከ",
+  "places.doha": "ዶሃ",
+  "places.egypt": "ግብፅ",
+  "preview": "ያዳምጡ",
+  "stopPreview": "አቁም",
+  "previewFailed": "ድምፁ አሁን አልጀመረም፤ ትንሽ ቆይተው እንደገና ይሞክሩ",
+  "volume": "የአዛኑ ድምፅ መጠን",
+  "volumeHint": "በመተግበሪያው ውስጥ ላለው አዛንና እዚህ ለማዳመጥ፣ እንዲሁም በአንድሮይድ ላይ ለሙሉው አዛን። በአይፎን ላይ የማሳወቂያው ድምፅ የመሣሪያውን ድምፅ መጠን ይከተላል።",
+  "fullAlarm": "ሙሉው አዛን እንደ ሥርዓቱ ማንቂያ ይጮኻል፣ ስልኩ ፀጥ ቢልም እንኳ፣ የማቆሚያ ቁልፍም አለው።",
+  "fullFallback": "በማሳወቂያው ውስጥ የአዛኑ መክፈቻ ይሰማል፣ ሙሉው አዛን ደግሞ በመተግበሪያው ውስጥ።",
+  "fullAndroid": "ሙሉው አዛን ይሰማል፣ በማሳወቂያውም ውስጥ «አቁም» ቁልፍ አለ።",
+  "vibrateIos": "በድምፆችና ሃፕቲክስ ቅንብሮች ውስጥ ንዝረት ከበራ አይፎኑ ይንዘረዘራል።",
+  "spokenHint": "ድምፁ በመሣሪያዎ ላይ ከድምፆቹ በአንዱ አንድ ጊዜ ይሠራል፤ ምንም አይላክም።",
+  "voice": "ድምፅ",
+  "voiceDefault": "ነባሪ ድምፅ",
+  "voiceEnhanced": "የተሻሻለ",
+  "voiceMale": "ወንድ",
+  "voiceFemale": "ሴት",
+  "noVoice": "ይህ መሣሪያ ለዚህ ቋንቋ ድምፅ የለውም፤ ስለዚህ ማሳወቂያው ከጽሑፉና ከተረጋጋ ቃና ጋር ይመጣል።",
+  "exactTitle": "ማንቂያዎችና አስታዋሾች",
+  "exactWhy": "አዛኑ በትክክለኛው ሰዓት እንዲጀምር አንድሮይድ ለ«ማንቂያዎችና አስታዋሾች» ፈቃድዎን ይፈልጋል። ሙሉ አዛን ለመረጡባቸው ሶላቶች ብቻ እንጠቀምበታለን፤ በፈለጉት ጊዜም መልሰው ማንሳት ይችላሉ።",
+  "exactOpen": "ቅንብሩን ክፈት",
+  "exactLater": "አሁን አይደለም",
+  "alarmDenied": "በመሣሪያው ቅንብሮች ውስጥ ማንቂያ አልተፈቀደም፤ ስለዚህ በማሳወቂያው ውስጥ የአዛኑ መክፈቻ ይሰማል።",
+  "iqama": "የኢቃማ ማስታወሻ",
+  "iqamaWhen": "ከአዛን {n} ደቂቃ በኋላ",
+  "iqamaBody": "የ{p} ሶላት ኢቃማ ጊዜ ደርሷል",
+  "playing": "የ{p} አዛን",
+  "stop": "አቁም",
+  "channel": "{p}: {s}",
+  "sources": "የአዛን ቅጂዎች፣ ሁሉም በገጾቻቸው እንደተገለጸው በክፍት ፈቃድ የታተሙ፦"
  }
 }

@@ -6,4 +6,4 @@
 "NSMicrophoneUsageDescription" = "Mikrofon se koristi samo kada pritisnete njegovo dugme da biste pitali glasom. Snimak se šalje da bi se pretvorio u tekst, koji se pojavljuje u polju za pitanje da ga pregledate i pošaljete. Zvuk se ne čuva.";
 "NSPhotoLibraryAddUsageDescription" = "Koristi se samo kada odlučite sačuvati sliku koju ste napravili u aplikaciji (sliku ajeta ili „Napravi kartice“), da bi se dodala u Vaše Fotografije.";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Koristi se samo kada odlučite dodati događaj ili prilike u svoj kalendar. Aplikacija može dodavati događaje, ali ne može čitati Vaš kalendar.";
-"NSAlarmKitUsageDescription" = "Koristi se samo kada uključite „Alarm za sabah“ u Postavkama, da zvoni u vrijeme sabaha čak i kada je telefon utišan. Možete ga isključiti u bilo kojem trenutku.";
+"NSAlarmKitUsageDescription" = "Koristi se samo kada uključite „Alarm za sabah“ u Postavkama, da zvoni u vrijeme sabaha čak i kada je telefon utišan. Možete ga isključiti u bilo kojem trenutku. Također kada za neki namaz odaberete „Cijeli ezan“, da se čuje u njegovo vrijeme.";

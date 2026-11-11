@@ -85,7 +85,8 @@ describe('adhkar reminders (add-on 0072-add18 §2)', () => {
   })
 
   it('ids stay unique across the nine kinds and the days', () => {
-    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', 'friday', 'fastBid', 'fastMonThu', 'nameDay', 'preFajr', 'preDhuhr', 'preAsr', 'preMaghrib', 'preIsha'])
+    // The iqama reminders (add-on 0072-add163 §٣.7) come last, so no earlier kind's id moves.
+    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', 'friday', 'fastBid', 'fastMonThu', 'nameDay', 'preFajr', 'preDhuhr', 'preAsr', 'preMaghrib', 'preIsha', 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha'])
     const day = { y: 2026, m: 10, d: 13 }
     const ids = new Set<number>()
     for (let k = 0; k < 400; k++) for (const kind of ALL_KINDS) ids.add(alertId({ ...day, d: day.d + k }, kind))
@@ -178,11 +179,20 @@ describe('the sounds’ manifest (add-on 0072-add20 §1)', () => {
     expect(offeredChoices(shipped, 'ios')).toEqual(['system', 'calm', 'adhan'])
     expect(offeredChoices(shipped, 'android')).toEqual(['system', 'calm', 'adhan'])
     expect(offeredChoices(shipped, 'web')).toEqual([])
-    expect(shipped.sounds.map((s) => s.id).sort()).toEqual(['adhan-fajr-short', 'adhan-full-asr', 'adhan-full-dhuhr', 'adhan-full-fajr', 'adhan-full-isha', 'adhan-full-maghrib', 'adhan-short'])
+    // Doha's seven of 1.1–1.2; then (add-on 0072-add163 §٣) each prayer's alarm file for AlarmKit, and Egypt's
+    // recording, the one candidate that passed the wording check (relay/w1/0072-review-queue/adhan-1.3/build.md).
+    const doha = ['adhan-fajr-short', 'adhan-full-asr', 'adhan-full-dhuhr', 'adhan-full-fajr', 'adhan-full-isha', 'adhan-full-maghrib', 'adhan-short']
+    const alarms = ['adhan-alarm-asr', 'adhan-alarm-dhuhr', 'adhan-alarm-fajr', 'adhan-alarm-isha', 'adhan-alarm-maghrib']
+    const egypt = ['adhan-alarm--egypt', 'adhan-full--egypt', 'adhan-short--egypt']
+    expect(shipped.sounds.map((s) => s.id).sort()).toEqual([...doha, ...alarms, ...egypt].sort())
     const paths = new Set<string>()
     for (const e of shipped.sounds) {
       expect(e.approved, e.id).toBe(true)
-      expect(e.credit).toEqual({ source: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', license: 'Public Domain Mark 1.0' })
+      expect(e.credit).toEqual(
+        e.id.endsWith('--egypt')
+          ? { source: 'Adhan From Egypt Abdulnasser Harak', url: 'https://archive.org/details/adhan-from-egypt-abdulnasser-harak', license: 'Public Domain Mark 1.0' }
+          : { source: 'Adhan Recordings from Doha, Qatar', url: 'https://archive.org/details/adhan.recordings.from.doha.qatar', license: 'Public Domain Mark 1.0' },
+      )
       for (const f of Object.values(e.files)) {
         const b = fs.readFileSync(path.join(ROOT, 'web/public', f.path))
         expect(b.length, f.path).toBe(f.bytes)
@@ -191,7 +201,7 @@ describe('the sounds’ manifest (add-on 0072-add20 §1)', () => {
       }
     }
     // The alert clips are under Apple's 30 seconds; nothing in the folder that the manifest does not list.
-    for (const id of ['adhan-short', 'adhan-fajr-short']) expect(shipped.sounds.find((s) => s.id === id)!.files.ios!.seconds).toBeLessThan(MAX_ALERT_SECONDS)
+    for (const id of ['adhan-short', 'adhan-fajr-short', 'adhan-short--egypt']) expect(shipped.sounds.find((s) => s.id === id)!.files.ios!.seconds).toBeLessThan(MAX_ALERT_SECONDS)
     expect(fs.readdirSync(path.join(ROOT, 'web/public/sounds')).sort()).toEqual([...paths, 'manifest.json'].sort())
   })
 

@@ -23,7 +23,8 @@
    "web/src/v2/daily/strings-fasting.ts#FAST/join",
    "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
    "web/src/v2/reading/display-strings.ts#DISPLAY/sizeNow",
-   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue"
+   "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2426,5 +2427,47 @@
   "g.ask": "بخش‌هایی از پاسخ‌ها",
   "g.cards": "کارت‌ها",
   "g.extras": "اعلان‌ها و ابزارک‌ها"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "برای هر نماز صدای خودش",
+  "intro": "انتخاب کنید هنگام رسیدن وقت هر نماز چه شنیده شود و از کدام ضبط.",
+  "modes.system": "صدای سیستم",
+  "modes.full": "اذان کامل",
+  "modes.short": "آغاز اذان",
+  "modes.calm": "آوای آرام",
+  "modes.spoken": "یادآوری گفتاری",
+  "modes.vibrate": "فقط لرزش",
+  "modes.silent": "بی‌صدا",
+  "muezzin": "اذان از",
+  "places.doha": "دوحه",
+  "places.egypt": "مصر",
+  "preview": "گوش دادن",
+  "stopPreview": "توقف",
+  "previewFailed": "صدا اکنون آغاز نشد؛ کمی بعد دوباره امتحان کنید",
+  "volume": "بلندی صدای اذان",
+  "volumeHint": "برای اذان درون برنامه و گوش دادن در اینجا، و برای اذان کامل در اندروید. در آیفون صدای یادآوری از بلندی صدای دستگاه پیروی می‌کند.",
+  "fullAlarm": "اذان کامل با زنگ هشدار سیستم پخش می‌شود، حتی وقتی گوشی بی‌صداست، و دکمهٔ توقف دارد.",
+  "fullFallback": "آغاز اذان در یادآوری پخش می‌شود و اذان کامل درون برنامه.",
+  "fullAndroid": "اذان کامل پخش می‌شود و در اعلان آن دکمهٔ «توقف» هست.",
+  "vibrateIos": "اگر لرزش در تنظیمات صداها و لمس روشن باشد، آیفون می‌لرزد.",
+  "spokenHint": "صدا یک بار روی دستگاه شما با یکی از صداهای آن ساخته می‌شود و چیزی فرستاده نمی‌شود.",
+  "voice": "صدا",
+  "voiceDefault": "صدای پیش‌فرض",
+  "voiceEnhanced": "بهبودیافته",
+  "voiceMale": "مرد",
+  "voiceFemale": "زن",
+  "noVoice": "این دستگاه برای این زبان صدایی ندارد، پس یادآوری با متنش و آوایی آرام می‌رسد.",
+  "exactTitle": "زنگ‌ها و یادآوری‌ها",
+  "exactWhy": "برای اینکه اذان دقیقاً سر وقت آغاز شود، اندروید به اجازهٔ شما برای «زنگ‌ها و یادآوری‌ها» نیاز دارد. ما آن را فقط برای نمازهایی به کار می‌بریم که برایشان اذان کامل را برگزیده‌اید، و هر وقت بخواهید می‌توانید آن را پس بگیرید.",
+  "exactOpen": "باز کردن تنظیم",
+  "exactLater": "اکنون نه",
+  "alarmDenied": "زنگ هشدار در تنظیمات دستگاه اجازه داده نشده است، پس آغاز اذان در یادآوری پخش می‌شود.",
+  "iqama": "یادآوری اقامه",
+  "iqamaWhen": "{n} دقیقه پس از اذان",
+  "iqamaBody": "وقت اقامهٔ نماز {p} است",
+  "playing": "اذان {p}",
+  "stop": "توقف",
+  "channel": "{p}: {s}",
+  "sources": "ضبط‌های اذان، همه با پروانهٔ باز منتشر شده‌اند، چنان‌که در صفحه‌هایشان آمده است:"
  }
 }

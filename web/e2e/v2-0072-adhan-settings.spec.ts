@@ -1,0 +1,120 @@
+// Add-ons 0072-add161 §١ and 0072-add163 §٣: «لكل صلاة صوتها» in the settings, as the iPhone app shows it (the web app
+// with Capacitor's platform set to «ios» and the app's plugins answered here, as e2e/v2-0072-alerts.spec.ts does), in
+// Arabic, English and Urdu at 390 px. Shots in ADHAN_SHOTS when it is given.
+//   BASE_URL=http://localhost:4141 ADHAN_SHOTS=<dir> npx playwright test e2e/v2-0072-adhan-settings.spec.ts --project mobile
+import fs from 'node:fs'
+import path from 'node:path'
+import { expect, test, type Page } from '@playwright/test'
+import { pastWelcome } from './past-welcome'
+
+const SHOTS = process.env.ADHAN_SHOTS ?? ''
+const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
+
+async function asIosApp(page: Page, lang: string) {
+  await pastWelcome(page)
+  await page.addInitScript((l) => {
+    localStorage.setItem('muslim.welcome.v1', '1')
+    localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false }))
+    // A city chosen, as the iqama reminder (like every reminder) needs one.
+    localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
+    const calls: { plugin: string; method: string; options: unknown }[] = []
+    ;(window as unknown as { __calls: typeof calls }).__calls = calls
+    const answers: Record<string, Record<string, (o: unknown) => unknown>> = {
+      AlertSounds: {
+        status: () => ({ ready: {} }),
+        prepare: () => ({ ok: true }),
+        channels: () => ({ ready: {} }),
+        timeSensitive: () => ({ setting: 'notSupported' }),
+        voices: () => ({ voices: [{ id: 'v1', name: 'Maged', lang: 'ar-SA', gender: 'male', quality: 'default' }] }),
+        synthesize: () => ({ ok: true, name: 'muslim-spoken-dhuhr-ar-aaaaaaaaaaaa.caf' }),
+        preview: () => ({ ok: true }),
+        stopPreview: () => ({}),
+      },
+      AdhanAlarm: { available: () => ({ supported: false, auth: 'notDetermined', scheduled: 0 }), configure: () => ({ ok: false, error: 'unsupported', scheduled: 0 }) },
+      FajrAlarm: { available: () => ({ supported: false, auth: 'notDetermined', on: false, scheduled: 0 }) },
+      LocalNotifications: {
+        checkPermissions: () => ({ display: 'granted' }),
+        requestPermissions: () => ({ display: 'granted' }),
+        getPending: () => ({ notifications: [] }),
+        cancel: () => ({}),
+        schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
+        checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
+      },
+      WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
+    }
+    const w = window as unknown as Record<string, unknown>
+    w.CapacitorCustomPlatform = { name: 'ios', plugins: {} }
+    w.Capacitor = {
+      PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
+      nativePromise: async (plugin: string, method: string, options: unknown) => {
+        calls.push({ plugin, method, options })
+        return answers[plugin]?.[method]?.(options) ?? {}
+      },
+      nativeCallback: () => 'cb',
+    }
+  }, lang)
+  await page.route('**/sounds/manifest.json', (r) => r.fulfill({ json: MANIFEST }))
+}
+
+const L = {
+  ar: { settings: 'الإعدادات', section: 'لكل صلاة صوتها', dhuhr: 'الظهر', system: 'صوت النظام', full: 'الأذان كاملًا', doha: 'الدوحة', fallback: 'يُسمع مطلع الأذان في التنبيه، والأذان كاملًا داخل التطبيق.', iqama: 'تذكير الإقامة' },
+  en: { settings: 'Settings', section: 'A sound for each prayer', dhuhr: 'Dhuhr', system: 'System sound', full: 'Full adhan', doha: 'Doha', fallback: 'The opening of the adhan plays in the alert, and the full adhan inside the app.', iqama: 'Iqama reminder' },
+  ur: { settings: 'ترتیبات', section: 'ہر نماز کی اپنی آواز', dhuhr: 'ظہر', system: 'سسٹم کی آواز', full: 'مکمل اذان', doha: 'دوحہ', fallback: 'اطلاع میں اذان کا آغاز سنائی دیتا ہے، اور مکمل اذان ایپ کے اندر۔', iqama: 'اقامت کی یاد دہانی' },
+} as const
+
+for (const lang of ['ar', 'en', 'ur'] as const) {
+  const t = L[lang]
+  test(`«لكل صلاة صوتها»: defaults as before, a prayer’s own choice stored, the iqama reminder (${lang}, 390)`, async ({ page }) => {
+    await asIosApp(page, lang)
+    await page.goto('/')
+    await page.getByRole('button', { name: t.settings }).first().click()
+    const sec = page.getByTestId('adhan-settings')
+    await expect(sec).toBeVisible()
+    await expect(sec.getByText(t.section, { exact: true })).toBeVisible()
+    // The five prayers, each showing the setting above it: today's behaviour, nothing stored.
+    for (const p of ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']) {
+      await expect(sec.getByTestId(`adhan-${p}`)).toHaveAttribute('aria-expanded', 'false')
+      await expect(sec.getByTestId(`adhan-${p}`)).toContainText(t.system)
+    }
+    expect(await page.evaluate(() => localStorage.getItem('muslim.adhan.v1'))).toBeNull()
+    if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-settings-${lang}.png` })
+
+    // Dhuhr opened: the seven choices, the phone's sound checked; the full adhan chosen.
+    await sec.getByTestId('adhan-dhuhr').click()
+    const panel = sec.getByTestId('adhan-dhuhr-panel')
+    await expect(panel.getByRole('radio')).toHaveCount(7)
+    await expect(panel.getByRole('radio', { name: t.system })).toHaveAttribute('aria-checked', 'true')
+    await panel.getByRole('radio', { name: t.full }).click()
+    await expect(panel.getByRole('radio', { name: t.full })).toHaveAttribute('aria-checked', 'true')
+    await expect(panel.getByRole('radio', { name: t.doha })).toHaveAttribute('aria-checked', 'true')
+    await expect(panel.getByText(t.fallback)).toBeVisible()
+    await expect(panel.getByTestId('adhan-dhuhr-preview')).toBeVisible()
+    await expect.poll(() => page.evaluate(() => localStorage.getItem('muslim.adhan.v1'))).toBe(JSON.stringify({ modes: { dhuhr: 'full' } }))
+    // The other four untouched.
+    await expect(sec.getByTestId('adhan-asr')).toContainText(t.system)
+    if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-dhuhr-full-${lang}.png` })
+
+    // The iqama reminder: off, then on with each prayer's minutes.
+    const iq = sec.getByRole('switch', { name: t.iqama })
+    await expect(iq).toHaveAttribute('aria-checked', 'false')
+    await iq.click()
+    await expect(iq).toHaveAttribute('aria-checked', 'true')
+    await expect(sec.locator('select.adhan-select')).toHaveCount(5)
+    if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-iqama-${lang}.png` })
+
+    // Nothing wider than the screen, and every label and hint 12 px from the card's edges.
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    expect(wide).toBeLessThanOrEqual(0)
+    const tight = await sec.evaluate((g) => {
+      const box = g.getBoundingClientRect()
+      const out: string[] = []
+      for (const el of g.querySelectorAll<HTMLElement>('.row-label, .v2-set-hint')) {
+        const r = el.getBoundingClientRect()
+        if (r.width === 0) continue
+        if (r.left - box.left < 12 || box.right - r.right < 12) out.push(`${el.textContent?.slice(0, 30)}: ${Math.round(r.left - box.left)}/${Math.round(box.right - r.right)}`)
+      }
+      return out
+    })
+    expect(tight).toEqual([])
+  })
+}

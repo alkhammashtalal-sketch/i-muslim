@@ -127,7 +127,9 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
    "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir"
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2516,5 +2518,47 @@
   "g.ask": "Đoạn trích trong câu trả lời",
   "g.cards": "Thẻ",
   "g.extras": "Thông báo và tiện ích"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Mỗi lễ nguyện Salah một âm thanh",
+  "intro": "Chọn âm thanh khi đến giờ mỗi lễ nguyện Salah, và từ bản ghi nào.",
+  "modes.system": "Âm hệ thống",
+  "modes.full": "Adhan đầy đủ",
+  "modes.short": "Phần mở đầu của Adhan",
+  "modes.calm": "Âm nhẹ nhàng",
+  "modes.spoken": "Nhắc bằng giọng nói",
+  "modes.vibrate": "Chỉ rung",
+  "modes.silent": "Im lặng",
+  "muezzin": "Adhan từ",
+  "places.doha": "Doha",
+  "places.egypt": "Ai Cập",
+  "preview": "Nghe",
+  "stopPreview": "Dừng",
+  "previewFailed": "Âm thanh chưa phát được lúc này; vui lòng thử lại sau ít phút",
+  "volume": "Âm lượng Adhan",
+  "volumeHint": "Cho Adhan trong ứng dụng và nghe thử ở đây, và cho Adhan đầy đủ trên Android. Trên iPhone, âm thanh thông báo theo âm lượng của thiết bị.",
+  "fullAlarm": "Adhan đầy đủ vang lên như báo thức của hệ thống, kể cả khi điện thoại ở chế độ im lặng, có nút Dừng.",
+  "fullFallback": "Phần mở đầu của Adhan vang trong thông báo, còn Adhan đầy đủ trong ứng dụng.",
+  "fullAndroid": "Adhan đầy đủ vang lên, có nút «Dừng» trong thông báo của nó.",
+  "vibrateIos": "iPhone rung nếu bật rung trong cài đặt Âm thanh & cảm ứng.",
+  "spokenHint": "Âm thanh được tạo một lần trên thiết bị của bạn bằng một trong các giọng của nó; không có gì được gửi đi.",
+  "voice": "Giọng",
+  "voiceDefault": "Giọng mặc định",
+  "voiceEnhanced": "Nâng cao",
+  "voiceMale": "Nam",
+  "voiceFemale": "Nữ",
+  "noVoice": "Thiết bị này không có giọng cho ngôn ngữ này, nên thông báo đến cùng nội dung và âm nhẹ nhàng.",
+  "exactTitle": "Báo thức và lời nhắc",
+  "exactWhy": "Để Adhan bắt đầu đúng giờ, Android cần bạn cho phép «Báo thức và lời nhắc». Chúng tôi chỉ dùng quyền này cho các lễ nguyện Salah bạn chọn Adhan đầy đủ, và bạn có thể thu hồi bất cứ lúc nào.",
+  "exactOpen": "Mở cài đặt",
+  "exactLater": "Để sau",
+  "alarmDenied": "Báo thức không được cho phép trong cài đặt thiết bị, nên phần mở đầu của Adhan vang trong thông báo.",
+  "iqama": "Nhắc Iqamah",
+  "iqamaWhen": "{n} phút sau Adhan",
+  "iqamaBody": "Đã đến giờ Iqamah của lễ nguyện Salah {p}",
+  "playing": "Adhan giờ {p}",
+  "stop": "Dừng",
+  "channel": "{p}: {s}",
+  "sources": "Các bản ghi Adhan, tất cả được công bố theo giấy phép mở như ghi trên trang của chúng:"
  }
 }

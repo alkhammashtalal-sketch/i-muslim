@@ -9,6 +9,13 @@ import android.media.AudioAttributes;
 import android.media.MediaMetadataRetriever;
 import android.net.Uri;
 import android.provider.Settings;
+import android.media.MediaPlayer;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
+import android.speech.tts.Voice;
 import androidx.core.content.FileProvider;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
@@ -204,10 +211,14 @@ public class AlertSoundsPlugin extends Plugin {
                 String label = o.optString("name", key);
                 String raw = o.optString("raw", "");
                 String file = o.optString("file", "");
+                boolean silent = o.optBoolean("silent", false);
                 if (!key.matches("[a-z0-9-]+")) continue;
                 Uri sound;
                 String id = "alert-" + key;
-                if (!file.isEmpty()) {
+                if (silent) {
+                    // A prayer's «اهتزاز فقط» or «صامت» («لكل صلاة صوتها»): no sound; vibrating or not.
+                    sound = null;
+                } else if (!file.isEmpty()) {
                     Matcher m = NAME.matcher(file);
                     File f = new File(dir(), file);
                     if (!m.matches() || !f.exists()) continue;
@@ -231,13 +242,220 @@ public class AlertSoundsPlugin extends Plugin {
                     continue;
                 }
                 NotificationChannel ch = new NotificationChannel(id, label, NotificationManager.IMPORTANCE_HIGH);
-                ch.setSound(sound, attrs);
-                ch.enableVibration(true);
+                // «صامت»: the notification shows without popping over the screen.
+                if (silent && !o.optBoolean("vibrate", false)) ch.setImportance(NotificationManager.IMPORTANCE_DEFAULT);
+                ch.setSound(sound, sound == null ? null : attrs);
+                ch.enableVibration(!silent || o.optBoolean("vibrate", false));
+                if (silent && o.optBoolean("vibrate", false)) ch.setVibrationPattern(new long[] {0, 400, 200, 400});
                 nm.createNotificationChannel(ch);
             }
         }
         JSObject r = new JSObject();
         r.put("ready", ready());
         call.resolve(r);
+    }
+
+    // «لكل صلاة صوتها» (add-on 0072-add163 §٣.6; web/src/native/adhan-device.ts): the phone's own voices, the spoken
+    // reminder made on the phone, and the settings' «استمع».
+
+    static final Pattern SPOKEN = Pattern.compile("^spoken-(fajr|dhuhr|asr|maghrib|isha)-[a-z]{2,3}$");
+
+    /** The engine's voices for a language that need no network and are installed (as VoicesPlugin). */
+    @PluginMethod
+    public void voices(PluginCall call) {
+        final String lang = call.getString("lang", "ar").toLowerCase(Locale.ROOT);
+        withEngine(call, (tts) -> {
+            JSArray out = new JSArray();
+            try {
+                java.util.Set<Voice> voices = tts.getVoices();
+                if (voices != null)
+                    for (Voice v : voices) {
+                        java.util.Set<String> f = v.getFeatures();
+                        if (v.isNetworkConnectionRequired() || (f != null && f.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED))) continue;
+                        String l = v.getLocale().toLanguageTag().toLowerCase(Locale.ROOT);
+                        if (!l.equals(lang) && !l.startsWith(lang + "-")) continue;
+                        JSObject o = new JSObject();
+                        o.put("id", v.getName());
+                        o.put("name", v.getName());
+                        o.put("lang", v.getLocale().toLanguageTag());
+                        // The engine says no gender; a name that carries one («…-male», «#male_1») is read, else none.
+                        String n = v.getName().toLowerCase(Locale.ROOT);
+                        o.put("gender", n.contains("female") ? "female" : n.contains("male") ? "male" : "unspecified");
+                        o.put("quality", v.getQuality() >= Voice.QUALITY_VERY_HIGH ? "enhanced" : "default");
+                        out.put(o);
+                    }
+            } catch (RuntimeException ignored) {}
+            JSObject r = new JSObject();
+            r.put("voices", out);
+            call.resolve(r);
+            return true;
+        });
+    }
+
+    interface Use {
+        /** Return true when done with the engine (it is shut down then). */
+        boolean with(TextToSpeech tts);
+    }
+
+    private void withEngine(PluginCall call, Use use) {
+        final TextToSpeech[] engine = new TextToSpeech[1];
+        final Handler main = new Handler(Looper.getMainLooper());
+        main.post(() -> engine[0] = new TextToSpeech(getContext(), (status) -> main.post(() -> {
+            TextToSpeech tts = engine[0];
+            if (status != TextToSpeech.SUCCESS || tts == null) {
+                if (tts != null) tts.shutdown();
+                fail(call, "engine");
+                return;
+            }
+            if (use.with(tts)) tts.shutdown();
+        })));
+    }
+
+    /**
+     * The spoken reminder into files/sounds as WAV, by the phone's own engine:
+     *   public int synthesizeToFile (CharSequence text, Bundle params, File file, String utteranceId)  (API 21)
+     * «Synthesizes the given text to a file using the specified parameters. This method is asynchronous»
+     * (developer.android.com/reference/android/speech/tts/TextToSpeech#synthesizeToFile(java.lang.CharSequence,%20android.os.Bundle,%20java.io.File,%20java.lang.String)),
+     * its end told by UtteranceProgressListener.onDone. The file is named muslim-<id>-<hash>.wav (the hash of the words,
+     * the language and the voice); older editions go. No offline voice for the language: `noVoice`.
+     */
+    @PluginMethod
+    public void synthesize(PluginCall call) {
+        final String id = call.getString("id");
+        final String text = call.getString("text");
+        final String lang = call.getString("lang");
+        final String voiceName = call.getString("voice");
+        if (id == null || !SPOKEN.matcher(id).matches() || text == null || text.isEmpty() || text.length() > 200 || lang == null) {
+            fail(call, "input");
+            return;
+        }
+        withEngine(call, (tts) -> {
+            Voice chosen = null;
+            try {
+                java.util.Set<Voice> voices = tts.getVoices();
+                if (voices != null)
+                    for (Voice v : voices) {
+                        java.util.Set<String> f = v.getFeatures();
+                        boolean offline = !v.isNetworkConnectionRequired() && (f == null || !f.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED));
+                        String l = v.getLocale().toLanguageTag().toLowerCase(Locale.ROOT);
+                        if (!offline || !(l.equals(lang) || l.startsWith(lang + "-"))) continue;
+                        if (voiceName != null && v.getName().equals(voiceName)) {
+                            chosen = v;
+                            break;
+                        }
+                        if (chosen == null) chosen = v;
+                    }
+            } catch (RuntimeException ignored) {}
+            if (chosen == null) {
+                fail(call, "noVoice");
+                return true;
+            }
+            tts.setVoice(chosen);
+            final String name;
+            try {
+                MessageDigest md = MessageDigest.getInstance("SHA-256");
+                byte[] d = md.digest((text + "|" + lang + "|" + chosen.getName()).getBytes("UTF-8"));
+                StringBuilder sb = new StringBuilder();
+                for (int i = 0; i < 6; i++) sb.append(String.format(Locale.US, "%02x", d[i]));
+                name = "muslim-" + id + "-" + sb + ".wav";
+            } catch (Exception e) {
+                fail(call, "hash");
+                return true;
+            }
+            final File target = new File(dir(), name);
+            if (target.exists() && target.length() > 44) {
+                JSObject ok = new JSObject();
+                ok.put("ok", true);
+                ok.put("name", name);
+                call.resolve(ok);
+                return true;
+            }
+            final File tmp = new File(getContext().getCacheDir(), name);
+            tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+                @Override
+                public void onStart(String u) {}
+
+                @Override
+                public void onDone(String u) {
+                    String[] names = dir().list();
+                    if (names != null) for (String n : names) if (n.startsWith("muslim-" + id + "-") && NAME.matcher(n).matches()) new File(dir(), n).delete();
+                    boolean moved = tmp.length() > 44 && tmp.renameTo(target);
+                    if (moved) {
+                        JSObject ok = new JSObject();
+                        ok.put("ok", true);
+                        ok.put("name", name);
+                        call.resolve(ok);
+                    } else fail(call, "write");
+                    tts.shutdown();
+                }
+
+                @Override
+                public void onError(String u) {
+                    tmp.delete();
+                    fail(call, "engine");
+                    tts.shutdown();
+                }
+            });
+            if (tts.synthesizeToFile(text, new Bundle(), tmp, id) != TextToSpeech.SUCCESS) {
+                fail(call, "engine");
+                return true;
+            }
+            return false;
+        });
+    }
+
+    private static MediaPlayer player;
+
+    /** «استمع»: a kept file (`name`) or the calm tone in res/raw (`calm`), at `volume`, as media. */
+    @PluginMethod
+    public void preview(PluginCall call) {
+        final float volume = (float) Math.max(0, Math.min(1, call.getDouble("volume", 1.0)));
+        final String name = call.getString("name");
+        final boolean calm = Boolean.TRUE.equals(call.getBoolean("calm", false));
+        new Handler(Looper.getMainLooper()).post(() -> {
+            stopPlayer();
+            try {
+                MediaPlayer p;
+                if (calm) {
+                    int res = getContext().getResources().getIdentifier("muslim_calm", "raw", getContext().getPackageName());
+                    p = MediaPlayer.create(getContext(), res);
+                } else {
+                    if (name == null || !NAME.matcher(name).matches()) throw new Exception("name");
+                    p = new MediaPlayer();
+                    p.setDataSource(new File(dir(), name).getAbsolutePath());
+                    p.prepare();
+                }
+                if (p == null) throw new Exception("create");
+                p.setVolume(volume, volume);
+                p.setOnCompletionListener((mp) -> stopPlayer());
+                p.start();
+                player = p;
+                JSObject ok = new JSObject();
+                ok.put("ok", true);
+                call.resolve(ok);
+            } catch (Exception e) {
+                JSObject r = new JSObject();
+                r.put("ok", false);
+                call.resolve(r);
+            }
+        });
+    }
+
+    private static void stopPlayer() {
+        if (player != null) {
+            try {
+                player.stop();
+            } catch (Exception ignored) {}
+            player.release();
+            player = null;
+        }
+    }
+
+    @PluginMethod
+    public void stopPreview(PluginCall call) {
+        new Handler(Looper.getMainLooper()).post(() -> {
+            stopPlayer();
+            call.resolve();
+        });
     }
 }

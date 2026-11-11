@@ -46,6 +46,22 @@
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
 
+        <!-- «الأذان كاملًا» (add-on 0072-add163 §٣.3; adhan/): an exact alarm (AdhanReceiver) starts a foreground service
+             that plays the full adhan the person chose, with «إيقاف» in its notification. mediaPlayback, compared with
+             specialUse in AdhanService.java. The receiver also sets the kept alarms again after a restart, an update, or
+             the «Alarms & reminders» grant changing (it starts no service then). -->
+        <service
+            android:name=".adhan.AdhanService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+        <receiver android:name=".adhan.AdhanReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
         <!-- The eight widgets (reply 0067), the iPhone's eight (widget/MuslimWidget.java). -->
         <receiver android:name=".widget.MuslimWidget$Next" android:exported="false" android:label="@string/widget_next_name">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
@@ -142,9 +158,18 @@
          playback service in the foreground, only while a recitation plays or is paused. -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <!-- «الأذان كاملًا» at the prayer's exact time (add-on 0072-add163 §٣.3): «Alarms & reminders», granted by the person
+         in the system's settings after the app's explanation (not USE_EXACT_ALARM, which Play keeps for alarm-clock and
+         calendar apps); and the alarms set again after a restart. -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <!-- «المساجد القريبة» (add-on 0067-add1, web/src/native/android/maps.ts): Google Maps when it is on the phone, else any
          maps app (geo:), else the browser. -->
     <queries>
+        <!-- The phone's speech engine for the spoken reminder (TextToSpeech: apps targeting Android 11 declare it). -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
         <package android:name="com.google.android.apps.maps" />
         <intent>
             <action android:name="android.intent.action.VIEW" />

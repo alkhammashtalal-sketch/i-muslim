@@ -44,7 +44,9 @@
    "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE/",
    "web/src/v2/reading/strings.ts#READING/hizbN",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2447,5 +2449,47 @@
   "g.ask": "Cavablardakı parçalar",
   "g.cards": "Kartlar",
   "g.extras": "Bildirişlər və vidjetlər"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Hər namaz üçün öz səsi",
+  "intro": "Hər namazın vaxtı girəndə nə eşidiləcəyini və hansı yazıdan olacağını seçin.",
+  "modes.system": "Sistem səsi",
+  "modes.full": "Tam azan",
+  "modes.short": "Azanın başlanğıcı",
+  "modes.calm": "Sakit ton",
+  "modes.spoken": "Səsli xatırlatma",
+  "modes.vibrate": "Yalnız titrəmə",
+  "modes.silent": "Səssiz",
+  "muezzin": "Azan haradan",
+  "places.doha": "Doha",
+  "places.egypt": "Misir",
+  "preview": "Dinlə",
+  "stopPreview": "Dayandır",
+  "previewFailed": "Səs indi başlamadı; bir azdan yenidən cəhd edin",
+  "volume": "Azanın səs səviyyəsi",
+  "volumeHint": "Tətbiqin içindəki azan və burada dinləmək üçün, həmçinin Android-də tam azan üçün. iPhone-da bildiriş səsi cihazın səs səviyyəsinə uyğundur.",
+  "fullAlarm": "Tam azan sistem zəngi kimi səslənir, telefon səssiz olsa belə, və onda Dayandır düyməsi var.",
+  "fullFallback": "Bildirişdə azanın başlanğıcı, tətbiqin içində isə tam azan səslənir.",
+  "fullAndroid": "Tam azan səslənir və onun bildirişində «Dayandır» düyməsi var.",
+  "vibrateIos": "Səslər və Haptika ayarlarında titrəmə açıqdırsa, iPhone titrəyir.",
+  "spokenHint": "Səs cihazınızda onun səslərindən biri ilə bir dəfə yaradılır; heç nə göndərilmir.",
+  "voice": "Səs",
+  "voiceDefault": "Standart səs",
+  "voiceEnhanced": "Təkmilləşdirilmiş",
+  "voiceMale": "Kişi",
+  "voiceFemale": "Qadın",
+  "noVoice": "Bu cihazda bu dil üçün səs yoxdur, ona görə bildiriş mətni və sakit tonla gəlir.",
+  "exactTitle": "Zənglər və xatırlatmalar",
+  "exactWhy": "Azanın tam vaxtında başlaması üçün Android «Zənglər və xatırlatmalar» icazənizə ehtiyac duyur. Biz bunu yalnız tam azan seçdiyiniz namazlar üçün istifadə edirik və istədiyiniz vaxt geri ala bilərsiniz.",
+  "exactOpen": "Ayarı aç",
+  "exactLater": "İndi yox",
+  "alarmDenied": "Cihaz ayarlarında zəngə icazə verilməyib, ona görə bildirişdə azanın başlanğıcı səslənir.",
+  "iqama": "İqamə xatırlatması",
+  "iqamaWhen": "Azandan {n} dəqiqə sonra",
+  "iqamaBody": "{p} namazının iqaməsinin vaxtıdır",
+  "playing": "{p} azanı",
+  "stop": "Dayandır",
+  "channel": "{p}: {s}",
+  "sources": "Azan yazıları; hamısı səhifələrində göstərildiyi kimi açıq lisenziya ilə dərc olunub:"
  }
 }

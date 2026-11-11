@@ -63,7 +63,8 @@
    "web/src/v2/reading/strings.ts#READING/muyassar",
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2466,5 +2467,47 @@
   "g.ask": "Qaybo ku jira jawaabaha",
   "g.cards": "Kaararka",
   "g.extras": "Ogeysiisyada iyo qalabka shaashadda"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Cod u gaar ah salaad kasta",
+  "intro": "Dooro waxa la maqlo marka waqtiga salaad kasta galo, iyo duubista laga qaado.",
+  "modes.system": "Codka nidaamka",
+  "modes.full": "Aadaan dhammaystiran",
+  "modes.short": "Bilowga aadaanka",
+  "modes.calm": "Cod deggan",
+  "modes.spoken": "Xasuusin cod ah",
+  "modes.vibrate": "Gariir keliya",
+  "modes.silent": "Aamus",
+  "muezzin": "Aadaanka laga qaaday",
+  "places.doha": "Doxa",
+  "places.egypt": "Masar",
+  "preview": "Dhegeyso",
+  "stopPreview": "Jooji",
+  "previewFailed": "Codku hadda ma bilaabmin; mar kale isku day wax yar kadib",
+  "volume": "Mugga aadaanka",
+  "volumeHint": "Aadaanka gudaha app-ka iyo dhegeysiga halkan, iyo aadaanka dhammaystiran ee Android. iPhone-ka codka ogeysiisku wuxuu raacaa mugga qalabka.",
+  "fullAlarm": "Aadaanka dhammaystiran wuxuu u yeeraa sida saacad-toosiyaha nidaamka, xitaa haddii taleefanku aamusan yahay, wuxuuna leeyahay badhanka Jooji.",
+  "fullFallback": "Bilowga aadaanka ayaa ka yeera ogeysiiska, aadaanka dhammaystiranna gudaha app-ka.",
+  "fullAndroid": "Aadaanka dhammaystiran ayaa yeera, ogeysiiskiisana waxaa ku jira badhanka «Jooji».",
+  "vibrateIos": "iPhone-ku wuu gariiraa haddii gariirka laga shiday dejinta Codadka iyo Taabashada.",
+  "spokenHint": "Codka hal mar ayaa lagu sameeyaa qalabkaaga mid ka mid ah codadkiisa; waxba lama diro.",
+  "voice": "Cod",
+  "voiceDefault": "Codka caadiga ah",
+  "voiceEnhanced": "La hagaajiyay",
+  "voiceMale": "Nin",
+  "voiceFemale": "Naag",
+  "noVoice": "Qalabkani cod uma laha luqaddan, sidaas darteed ogeysiisku wuxuu la yimaadaa qoraalkiisa iyo cod deggan.",
+  "exactTitle": "Saacadaha iyo xasuusinta",
+  "exactWhy": "Si aadaanku ugu bilaabmo waqtigiisa saxda ah, Android wuxuu u baahan yahay oggolaanshahaaga «Saacadaha iyo xasuusinta». Waxaan u isticmaalnaa oo keliya salaadaha aad u dooratay aadaanka dhammaystiran, waadna ka noqon kartaa wakhti kasta.",
+  "exactOpen": "Fur dejinta",
+  "exactLater": "Hadda maya",
+  "alarmDenied": "Saacad-toosiyaha lagama oggolaan dejinta qalabka, sidaas darteed bilowga aadaanka ayaa ka yeera ogeysiiska.",
+  "iqama": "Xasuusinta iqaamada",
+  "iqamaWhen": "{n} daqiiqo kadib aadaanka",
+  "iqamaBody": "Waa waqtigii iqaamada salaadda {p}",
+  "playing": "Aadaanka {p}",
+  "stop": "Jooji",
+  "channel": "{p}: {s}",
+  "sources": "Duubisyada aadaanka, dhammaan waxaa lagu daabacay shati furan sida ku qoran boggooda:"
  }
 }

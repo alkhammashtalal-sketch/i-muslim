@@ -22,6 +22,10 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "prepare", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "channels", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "timeSensitive", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "voices", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "synthesize", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "preview", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "stopPreview", returnType: CAPPluginReturnPromise),
     ]
 
     static let maxBytes = 5_000_000
@@ -132,4 +136,155 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         task.resume()
     }
+
+    // MARK: - «لكل صلاة صوتها» (add-on 0072-add163 §٣.6; web/src/native/adhan-device.ts)
+
+    /// The phone's voices for a language: id, name (never shown: the settings call a voice by its kind, CLAUDE.md §14),
+    /// gender and quality (AVSpeechSynthesisVoice: developer.apple.com/documentation/avfaudio/avspeechsynthesisvoice).
+    @objc func voices(_ call: CAPPluginCall) {
+        let lang = (call.getString("lang") ?? "ar").lowercased()
+        let list = AVSpeechSynthesisVoice.speechVoices().filter { v in
+            let l = v.language.lowercased()
+            return l == lang || l.hasPrefix(lang + "-")
+        }
+        call.resolve(["voices": list.map { v -> [String: Any] in
+            let g: String
+            switch v.gender {
+            case .male: g = "male"
+            case .female: g = "female"
+            default: g = "unspecified"
+            }
+            let q: String
+            switch v.quality {
+            case .enhanced: q = "enhanced"
+            case .premium: q = "premium"
+            default: q = "default"
+            }
+            return ["id": v.identifier, "name": v.name, "lang": v.language, "gender": g, "quality": q]
+        }])
+    }
+
+    static let spokenID = try! NSRegularExpression(pattern: "^spoken-(fajr|dhuhr|asr|maghrib|isha)-[a-z]{2,3}$")
+    /// Kept while it writes: AVSpeechSynthesizer must outlive its callbacks.
+    static var synth: AVSpeechSynthesizer?
+
+    /// The spoken reminder made on the phone, by its own voice, into a sound file the notification plays (add-on
+    /// 0072-add163 §٣.6): AVSpeechSynthesizer
+    ///   func write(_ utterance: AVSpeechUtterance, toBufferCallback bufferCallback: @escaping AVSpeechSynthesizer.BufferCallback)
+    /// («Generates speech for the utterance and invokes the callback with the audio buffer», iOS 13.0+:
+    /// developer.apple.com/documentation/avfaudio/avspeechsynthesizer/write(_:tobuffercallback:)), written as 16-bit
+    /// Linear PCM in CAF (one of UNNotificationSound's formats), under 30 seconds, into Library/Sounds as
+    /// muslim-<id>-<hash>.caf; the hash is of the words, the language and the voice, so a change makes a new file and the
+    /// older editions go. A language with no voice on the phone answers `noVoice` (the calm tone stands in).
+    @objc func synthesize(_ call: CAPPluginCall) {
+        guard let id = call.getString("id"), Self.spokenID.firstMatch(in: id, range: NSRange(id.startIndex..., in: id)) != nil,
+              let text = call.getString("text"), !text.isEmpty, text.count < 200, let lang = call.getString("lang"), let dir = Self.dir
+        else {
+            call.resolve(["ok": false, "error": "input"])
+            return
+        }
+        let voiceId = call.getString("voice")
+        let voice = voiceId.flatMap { AVSpeechSynthesisVoice(identifier: $0) } ?? AVSpeechSynthesisVoice(language: lang)
+        guard let voice = voice, voice.language.lowercased().hasPrefix(lang.lowercased()) else {
+            call.resolve(["ok": false, "error": "noVoice"])
+            return
+        }
+        let digest = SHA256.hash(data: Data("\(text)|\(lang)|\(voice.identifier)".utf8)).map { String(format: "%02x", $0) }.joined()
+        let name = "muslim-\(id)-\(digest.prefix(12)).caf"
+        let target = dir.appendingPathComponent(name)
+        if FileManager.default.fileExists(atPath: target.path) {
+            call.resolve(["ok": true, "name": name])
+            return
+        }
+        let tmp = FileManager.default.temporaryDirectory.appendingPathComponent(name)
+        try? FileManager.default.removeItem(at: tmp)
+        let utterance = AVSpeechUtterance(string: text)
+        utterance.voice = voice
+        let synth = AVSpeechSynthesizer()
+        Self.synth = synth
+        var file: AVAudioFile?
+        var finished = false
+        let finish: (String?) -> Void = { error in
+            DispatchQueue.main.async {
+                guard !finished else { return }
+                finished = true
+                file = nil
+                Self.synth = nil
+                if let error = error {
+                    try? FileManager.default.removeItem(at: tmp)
+                    call.resolve(["ok": false, "error": error])
+                    return
+                }
+                guard let audio = try? AVAudioFile(forReading: tmp), audio.length > 0,
+                      Double(audio.length) / audio.fileFormat.sampleRate < Double(MAX_SPOKEN_SECONDS)
+                else {
+                    try? FileManager.default.removeItem(at: tmp)
+                    call.resolve(["ok": false, "error": "format"])
+                    return
+                }
+                for (k, old) in Self.ready() where k == id { try? FileManager.default.removeItem(at: dir.appendingPathComponent(old)) }
+                do { try FileManager.default.moveItem(at: tmp, to: target) } catch {
+                    call.resolve(["ok": false, "error": "move"])
+                    return
+                }
+                call.resolve(["ok": true, "name": name])
+            }
+        }
+        synth.write(utterance) { buffer in
+            guard let pcm = buffer as? AVAudioPCMBuffer else { return }
+            // The last buffer is empty: the utterance is written.
+            if pcm.frameLength == 0 {
+                finish(file == nil ? "empty" : nil)
+                return
+            }
+            do {
+                if file == nil {
+                    let settings: [String: Any] = [AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: pcm.format.sampleRate,
+                                                   AVNumberOfChannelsKey: Int(pcm.format.channelCount), AVLinearPCMBitDepthKey: 16,
+                                                   AVLinearPCMIsFloatKey: false, AVLinearPCMIsBigEndianKey: false]
+                    file = try AVAudioFile(forWriting: tmp, settings: settings, commonFormat: pcm.format.commonFormat, interleaved: pcm.format.isInterleaved)
+                }
+                try file?.write(from: pcm)
+            } catch {
+                finish("write")
+            }
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 20) { finish(file == nil ? "timeout" : nil) }
+    }
+
+    static var player: AVAudioPlayer?
+
+    /// «استمع» in the settings: a kept file of Library/Sounds (`name`) or the bundle's calm tone (`calm`), at `volume`.
+    @objc func preview(_ call: CAPPluginCall) {
+        let volume = Float(min(1, max(0, call.getDouble("volume") ?? 1)))
+        var url: URL?
+        if call.getBool("calm") == true {
+            url = Bundle.main.url(forResource: "muslim-calm", withExtension: "caf")
+        } else if let name = call.getString("name"), Self.pattern.firstMatch(in: name, range: NSRange(name.startIndex..., in: name)) != nil, let dir = Self.dir {
+            url = dir.appendingPathComponent(name)
+        }
+        DispatchQueue.main.async {
+            guard let url = url, let p = try? AVAudioPlayer(contentsOf: url) else {
+                call.resolve(["ok": false])
+                return
+            }
+            try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .default, options: [.duckOthers])
+            try? AVAudioSession.sharedInstance().setActive(true)
+            Self.player?.stop()
+            p.volume = volume
+            Self.player = p
+            call.resolve(["ok": p.play()])
+        }
+    }
+
+    @objc func stopPreview(_ call: CAPPluginCall) {
+        DispatchQueue.main.async {
+            Self.player?.stop()
+            Self.player = nil
+            call.resolve()
+        }
+    }
 }
+
+/// The spoken reminder is a notification's sound: under Apple's 30 seconds.
+let MAX_SPOKEN_SECONDS = 30

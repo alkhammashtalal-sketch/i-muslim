@@ -20,8 +20,17 @@ type Plugin = {
   channels(o: { channels: ChannelSpec[] }): Promise<{ ready: Ready }>
   /** iOS: UNNotificationSettings.timeSensitiveSetting (add-on 0072-add34 §ب5). */
   timeSensitive(): Promise<{ setting: TimeSensitiveSetting }>
+  /** «لكل صلاة صوتها» (adhan-device.ts): the phone's voices for a language (Android: offline ones only). */
+  voices(o: { lang: string }): Promise<{ voices: DeviceVoice[] }>
+  /** The text spoken by the phone's own voice into a sound file kept with the others (iOS: CAF Linear PCM in
+   *  Library/Sounds; Android: WAV in files/sounds), named muslim-<id>-<hash>.<ext>; older editions of `id` go. */
+  synthesize(o: { id: string; text: string; lang: string; voice?: string }): Promise<{ ok: boolean; name?: string; error?: string }>
+  /** Plays a kept file (`name`), or the app's calm tone (`calm`), inside the app at `volume`; stopPreview ends it. */
+  preview(o: { name?: string; calm?: boolean; volume: number }): Promise<{ ok: boolean }>
+  stopPreview(): Promise<void>
 }
-const AlertSounds = registerPlugin<Plugin>('AlertSounds')
+export type DeviceVoice = { id: string; name: string; lang: string; gender: 'male' | 'female' | 'unspecified'; quality: 'default' | 'enhanced' | 'premium' }
+export const AlertSounds = registerPlugin<Plugin>('AlertSounds')
 
 let memo: { at: number; m: SoundManifest } | null = null
 /** The server's manifest, asked at most once an hour; an empty one when it cannot be reached or read. */
@@ -45,7 +54,8 @@ export async function soundChoices(): Promise<SoundChoice[]> {
   return p ? offeredChoices(await serverManifest(), p) : []
 }
 
-/** Make sure what `choice` needs is on the phone, and say what is ready (soundFor reads it). Never throws. */
+/** Make sure what `choice` needs is on the phone, and what each prayer's own choice needs («لكل صلاة صوتها»,
+ *  adhan-device.ts), and say what is ready (soundFor and entrySound read it). Never throws. */
 export async function prepareSounds(choice: SoundChoice, lang: string): Promise<Ready> {
   const p = os()
   if (!p) return {}
@@ -68,10 +78,18 @@ export async function prepareSounds(choice: SoundChoice, lang: string): Promise<
       else delete ready[id]
     }
   }
-  // Android only (CLAUDE.md §14): the channels, from web/src/native/android/ (with the switch on, the five entries' own).
+  const adhan = await import('./adhan-device')
+  const prefs = adhan.loadAdhanPrefsNow()
+  ready = await adhan.prepareAdhan(ready, choice, lang, prefs)
+  // Android only (CLAUDE.md §14): the channels, from web/src/native/android/ (with the switch on, the five entries' own;
+  // and each prayer's own choice its own channel).
   if (isAndroid()) {
     const { alertChannels } = await import('./android/alert-channels')
-    ready = { ...ready, ...(await AlertSounds.channels({ channels: alertChannels(ready, lang, loadSoundPrefs().timeSensitive) }).then((r) => r.ready, () => ({}))) }
+    const { prayerChannelList } = await import('./android/adhan-alarm')
+    const { prayerChannelSpecs } = await import('./adhan-sound')
+    const own = adhan.prayerChoices(prefs, choice)
+    const channels = [...alertChannels(ready, lang, loadSoundPrefs().timeSensitive), ...prayerChannelList(prayerChannelSpecs(own, ready, lang), lang)]
+    ready = { ...ready, ...(await AlertSounds.channels({ channels }).then((r) => r.ready, () => ({}))) }
   }
   return ready
 }

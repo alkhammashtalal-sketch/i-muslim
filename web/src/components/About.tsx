@@ -1,4 +1,5 @@
 import { ADHAN_CREDIT, ALERT_TEXT } from '../native/alert-strings'
+import { ADHAN_SOURCES, ADHAN_TEXT } from '../native/adhan-strings'
 import { levelLabel, useI18n } from '../i18n'
 import { isNative } from '../native/platform'
 import { fmt, numFmt } from '../quran/format'
@@ -115,6 +116,19 @@ export function About() {
           </a>
           {` · ${ADHAN_CREDIT.mark}`}
         </p>
+        {/* «لكل صلاة صوتها» (add-on 0072-add163 §٣.4): each other recording by its place, then its page's own title. */}
+        <p data-testid="about-adhan-sources">{(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).sources}</p>
+        {ADHAN_SOURCES.map((x) => (
+          <p key={x.place}>
+            <span>{(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).places[x.place]}: </span>
+            <span dir="ltr" lang="en">
+              <a className="text-link" href={x.url} target="_blank" rel="noopener noreferrer">
+                {x.name}
+              </a>
+              {` · ${x.mark}`}
+            </span>
+          </p>
+        ))}
       </section>
 
       {/* The welcome page again (0048-add2 §4): it shows on the first run only. */}

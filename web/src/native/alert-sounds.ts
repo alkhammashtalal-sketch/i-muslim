@@ -33,6 +33,15 @@ export const SOUND_SLOTS = {
   'adhan-full-asr': 'inApp',
   'adhan-full-maghrib': 'inApp',
   'adhan-full-isha': 'inApp',
+  // The full adhan as an alarm's sound on the iPhone (add-on 0072-add163 §٣.1: AlarmKit for the five prayers): CAF IMA4,
+  // kept in Library/Sounds like the alert clips but longer than 30 seconds (MAX_ALARM_SECONDS); never a notification's.
+  'adhan-alarm-fajr': 'alarm',
+  'adhan-alarm-dhuhr': 'alarm',
+  'adhan-alarm-asr': 'alarm',
+  'adhan-alarm-maghrib': 'alarm',
+  'adhan-alarm-isha': 'alarm',
+  'adhan-alarm': 'alarm',
+  'adhan-fajr-alarm': 'alarm',
   'call-fajr': 'alert',
   'call-sunrise': 'alert',
   'call-dhuhr': 'alert',
@@ -45,11 +54,15 @@ export const SOUND_SLOTS = {
 } as const
 export type SoundSlot = keyof typeof SOUND_SLOTS
 /** A slot's id with its language: «call-fajr» is Arabic, «call-fajr-en» English (add-on 0072-add20 §2), and the other
- *  eight languages' recorded announcements (§3) take their code the same way. */
+ *  eight languages' recorded announcements (§3) take their code the same way. A recording other than Doha's takes its
+ *  muezzin after two hyphens (add-on 0072-add163 §٣.4): «adhan-full--egypt», «adhan-short--egypt»; an app from
+ *  before it drops such an entry (its slot test wants a language code), so it keeps the Doha files it knows. */
 export type SoundId = SoundSlot | `${SoundSlot}-${string}`
 
 /** The longest alert file, in seconds: Apple's limit is «less than 30 seconds». */
 export const MAX_ALERT_SECONDS = 30
+/** The longest full adhan kept for an alarm (AlarmKit on the iPhone, the adhan service on Android). */
+export const MAX_ALARM_SECONDS = 300
 /** The calm tone inside the app: web/ios/App/App/muslim-calm.caf, web/android/app/src/main/res/raw/muslim_calm.ogg. */
 export const CALM = { ios: 'muslim-calm.caf', android: 'muslim_calm' } as const
 /** The server's list of sounds: a static file of the Worker (web/public/sounds/manifest.json). */
@@ -73,19 +86,21 @@ const IOS_EXT = /\.(caf|wav|aiff?)$/i
 /** Listened to inside the app, never a notification sound: AAC is fine there. */
 const IOS_IN_APP_EXT = /\.(caf|wav|aiff?|m4a)$/i
 const ANDROID_EXT = /\.(ogg|m4a|wav)$/i
-const isSlotId = (id: string) => Object.keys(SOUND_SLOTS).some((s) => id === s || (id.startsWith(`${s}-`) && /^[a-z]{2}$/.test(id.slice(s.length + 1))))
+const isSlotId = (id: string) =>
+  Object.keys(SOUND_SLOTS).some((s) => id === s || (id.startsWith(`${s}-`) && (/^[a-z]{2}$/.test(id.slice(s.length + 1)) || /^-[a-z]{3,12}$/.test(id.slice(s.length + 1)))))
 export const slotOf = (id: string): SoundSlot | null => (Object.keys(SOUND_SLOTS) as SoundSlot[]).sort((a, b) => b.length - a.length).find((s) => id === s || id.startsWith(`${s}-`)) ?? null
 
 /** Why a file of the manifest is refused, or null when it may be used. */
-export function fileProblem(f: unknown, os: 'ios' | 'android', alert: boolean): string | null {
+export function fileProblem(f: unknown, os: 'ios' | 'android', alert: boolean, alarm = false): string | null {
   if (!f || typeof f !== 'object') return 'missing'
   const x = f as Partial<SoundFile>
   if (typeof x.path !== 'string' || !/^\/sounds\/[a-z0-9-]+\.[a-z0-9]+$/.test(x.path)) return 'path'
-  if (!(os === 'ios' ? (alert ? IOS_EXT : IOS_IN_APP_EXT) : ANDROID_EXT).test(x.path)) return 'format'
+  if (!(os === 'ios' ? (alert || alarm ? IOS_EXT : IOS_IN_APP_EXT) : ANDROID_EXT).test(x.path)) return 'format'
   if (typeof x.sha256 !== 'string' || !HEX64.test(x.sha256)) return 'sha256'
   if (typeof x.bytes !== 'number' || !(x.bytes > 0) || x.bytes > 5_000_000) return 'bytes'
   if (typeof x.seconds !== 'number' || !(x.seconds > 0)) return 'seconds'
   if (alert && x.seconds >= MAX_ALERT_SECONDS) return 'too_long'
+  if (alarm && x.seconds >= MAX_ALARM_SECONDS) return 'too_long'
   return null
 }
 
@@ -99,10 +114,12 @@ export function parseManifest(raw: unknown): SoundManifest {
     if (typeof e.id !== 'string' || !isSlotId(e.id) || typeof e.approved !== 'boolean' || !e.files || typeof e.files !== 'object') continue
     const c = e.credit as Partial<SoundEntry['credit']> | undefined
     if (!c || typeof c.source !== 'string' || typeof c.url !== 'string' || typeof c.license !== 'string') continue
-    const alert = SOUND_SLOTS[slotOf(e.id)!] === 'alert'
+    const kind = SOUND_SLOTS[slotOf(e.id)!]
+    const alert = kind === 'alert'
+    const alarm = kind === 'alarm'
     const files: SoundEntry['files'] = {}
-    if (!fileProblem(e.files.ios, 'ios', alert)) files.ios = e.files.ios
-    if (!fileProblem(e.files.android, 'android', alert)) files.android = e.files.android
+    if (!fileProblem(e.files.ios, 'ios', alert, alarm)) files.ios = e.files.ios
+    if (!fileProblem(e.files.android, 'android', alert, alarm)) files.android = e.files.android
     if (!files.ios && !files.android) continue
     sounds.push({ id: e.id as SoundId, approved: e.approved, files, credit: { source: c.source, url: c.url, license: c.license } })
   }

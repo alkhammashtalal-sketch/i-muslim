@@ -6,4 +6,4 @@
 "NSMicrophoneUsageDescription" = "Maikrofoni hutumika tu unapobonyeza kitufe chake ili kuuliza kwa sauti. Rekodi hutumwa ili igeuzwe kuwa maandishi, yanayotokea kwenye kisanduku cha swali ili uyakague na kuyatuma mwenyewe. Sauti haihifadhiwi.";
 "NSPhotoLibraryAddUsageDescription" = "Hutumika tu unapochagua kuhifadhi picha uliyotengeneza katika programu (picha ya aya au «Tengeneza kadi»), ili iongezwe kwenye Picha zako.";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Hutumika tu unapochagua kuongeza tukio fulani au matukio kwenye kalenda yako. Programu inaweza kuongeza matukio lakini haiwezi kusoma kalenda yako.";
-"NSAlarmKitUsageDescription" = "Hutumika tu unapowasha «Kengele ya Alfajiri» katika Mipangilio, ili ilie wakati wa Alfajiri hata simu ikiwa kimya. Unaweza kuizima wakati wowote.";
+"NSAlarmKitUsageDescription" = "Hutumika tu unapowasha «Kengele ya Alfajiri» katika Mipangilio, ili ilie wakati wa Alfajiri hata simu ikiwa kimya. Unaweza kuizima wakati wowote. Pia unapochagua «Adhana kamili» kwa Swala, ili isikike kwa wakati wake.";

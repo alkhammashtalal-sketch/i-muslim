@@ -11,9 +11,10 @@ export const PRE_KINDS: readonly PreKind[] = ['preFajr', 'preDhuhr', 'preAsr', '
 export const PRE_PRAYER: Record<PreKind, PrePrayer> = { preFajr: 'fajr', preDhuhr: 'dhuhr', preAsr: 'asr', preMaghrib: 'maghrib', preIsha: 'isha' }
 export const isPreKind = (k: unknown): k is PreKind => (PRE_KINDS as readonly unknown[]).includes(k)
 
-/** The choice: the switch, and how long before (add-on 0072-add68 §3: «15 أو 30 دقيقة، باختيار المستخدم»). */
+/** The choice: the switch, and how long before (add-on 0072-add68 §3: «15 أو 30 دقيقة، باختيار المستخدم»; widened by
+ *  add-on 0072-add163 §٣.7 to «قبل الأذان بـ5 أو 10 أو 15 أو 20 أو 30 دقيقة»). The default stays off at 15. */
 export type PreAlert = { on: boolean; min: number }
-export const PRE_MINUTES = [15, 30] as const
+export const PRE_MINUTES = [5, 10, 15, 20, 30] as const
 export const PRE_DEFAULTS: PreAlert = { on: false, min: 15 }
 export const preMinutes = (n: unknown) => ((PRE_MINUTES as readonly number[]).includes(n as number) ? (n as number) : PRE_DEFAULTS.min)
 export const readPre = (v: Partial<PreAlert> | null | undefined): PreAlert => ({ on: v?.on === true, min: preMinutes(v?.min) })

@@ -189,4 +189,76 @@ enum PrayerPlan {
         let add = wanted.filter { s in alarmID(day: s.day).map { !keep.contains($0) } ?? false }
         return Diff(cancel: cancel, add: add)
     }
+
+    // MARK: - The full adhan's alarms (add-on 0072-add163 §٣.1: AlarmKit for the five prayers, App/AdhanAlarm.swift)
+
+    static let adhanPrayers = ["fajr", "dhuhr", "asr", "maghrib", "isha"]
+
+    struct PrayerSlot: Equatable {
+        var day: String
+        var prayer: String
+        var at: Double          // ms
+        var name: String        // the prayer's name as the app writes it
+    }
+
+    /// The alarms all the chosen prayers share: AlarmKit's own limit has no number in Apple's documentation
+    /// (AlarmManager.AlarmError.maximumLimitReached), so the app keeps to 30 at once (with the Fajr alarm's 14, 44).
+    static let adhanBudget = 30
+
+    /// Days ahead per prayer for `count` chosen prayers: the budget shared, never fewer than 2 nor more than 14. The
+    /// alarms are renewed at every open, every stop and every background refresh, as the Fajr alarm's are.
+    static func adhanDays(count: Int) -> Int { count <= 0 ? 0 : min(14, max(2, adhanBudget / count)) }
+
+    /// Each chosen prayer's times of the days ahead, after `now` (+ alarmLeadMs), `days` per prayer, in time order.
+    static func prayerSlots(_ f: File?, prayers: [String], now: Double, days: Int) -> [PrayerSlot] {
+        guard let f = f, days > 0 else { return [] }
+        let chosen = Set(prayers.filter { adhanPrayers.contains($0) })
+        var count: [String: Int] = [:]
+        var seen = Set<String>()
+        var out: [PrayerSlot] = []
+        for day in f.days.sorted(by: { $0.start < $1.start }) {
+            for t in day.times where chosen.contains(t.key) && t.at > now + alarmLeadMs {
+                let key = "\(day.date)|\(t.key)"
+                guard !seen.contains(key), (count[t.key] ?? 0) < days else { continue }
+                seen.insert(key)
+                count[t.key, default: 0] += 1
+                out.append(PrayerSlot(day: day.date, prayer: t.key, at: t.at, name: t.name))
+            }
+        }
+        return out.sorted { $0.at < $1.at }
+    }
+
+    /// Each prayer's alarm of a day has its own id, apart from the Fajr alarm's: «MUSLIM AD», the date, the prayer.
+    ///   2026-11-11, asr → 4D55534C-494D-4144-8A52-202611110003
+    static let adhanPrefix = "4D55534C-494D-4144-8A52-"
+    static func adhanID(day: String, prayer: String) -> UUID? {
+        let digits = day.filter(\.isNumber)
+        guard digits.count == 8, let i = adhanPrayers.firstIndex(of: prayer) else { return nil }
+        return UUID(uuidString: adhanPrefix + digits + String(format: "%04d", i + 1))
+    }
+    static func isAdhan(_ id: UUID) -> Bool { id.uuidString.hasPrefix(adhanPrefix) }
+
+    struct AdhanDiff: Equatable {
+        var cancel: [UUID]
+        var add: [PrayerSlot]
+    }
+
+    /// As reconcile, for the adhan's alarms: one wanted at the same minute stays, any other of ours goes, a wanted one
+    /// not set is added; one ringing or about to ring stays while `keepDue`. The Fajr alarm's and others' never touched.
+    static func reconcileAdhan(existing: [Existing], wanted: [PrayerSlot], keepDue: Bool = false) -> AdhanDiff {
+        var keep = Set<UUID>()
+        var cancel: [UUID] = []
+        let want = Dictionary(wanted.compactMap { s in adhanID(day: s.day, prayer: s.prayer).map { ($0, s) } }, uniquingKeysWith: { a, _ in a })
+        for e in existing where isAdhan(e.id) {
+            if keepDue && e.due { keep.insert(e.id); continue }
+            if let s = want[e.id], let at = e.at, abs(at - s.at) < 1000 { keep.insert(e.id) } else { cancel.append(e.id) }
+        }
+        let add = wanted.filter { s in adhanID(day: s.day, prayer: s.prayer).map { !keep.contains($0) } ?? false }
+        return AdhanDiff(cancel: cancel, add: add)
+    }
+
+    /// What the set adhan alarms were made with: each prayer's file and whether it is on the phone, the stop word.
+    static func adhanSignature(sounds: [String: String], present: [String: Bool], stop: String) -> String {
+        adhanPrayers.map { p in "\(p)=\(sounds[p] ?? "")/\(present[p] == true ? "file" : "-")" }.joined(separator: ";") + "|\(stop)"
+    }
 }

@@ -1,0 +1,61 @@
+/* «لكل صلاة صوتها» (AdhanSettings.tsx): the five prayers as rows that open their choices, in the settings' own cards
+ * (.v2-set-group, .row, .segmented of answer.css). Nothing moves on opening but the panel itself. */
+.adhan-settings .adhan-row {
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 14px;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+  color: inherit;
+  font: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: start;
+  cursor: pointer;
+}
+.adhan-settings .adhan-now {
+  color: var(--faint);
+  text-align: end;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.adhan-settings .adhan-panel .row:not(.row-seg-only) {
+  min-height: 44px;
+  padding: 4px 14px;
+}
+.adhan-settings .adhan-panel > .v2-set-hint,
+.adhan-settings .adhan-explain > .v2-set-hint {
+  margin: 0 14px;
+  padding: 4px 0 10px;
+}
+.adhan-settings .adhan-hear button {
+  padding: 8px 0;
+  min-height: 44px;
+}
+.adhan-settings .adhan-explain {
+  margin: 8px 14px 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+}
+.adhan-settings .adhan-explain-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.adhan-settings .adhan-select {
+  font: inherit;
+  max-width: 60%;
+  min-height: 36px;
+}
+.adhan-settings > .row:not(.row-seg-only) {
+  min-height: 52px;
+  padding: 8px 14px;
+}
+.adhan-settings > .v2-set-hint {
+  margin: 0 14px;
+  padding: 8px 0 10px;
+}

@@ -68,8 +68,12 @@ function wire() {
   window.addEventListener('listen-start', giveWay)
 }
 
+let cut: ReturnType<typeof setTimeout> | null = null
+
 /** Stop the adhan, if it plays. */
 export function stopAdhan() {
+  if (cut) clearTimeout(cut)
+  cut = null
   if (!audio && !state) return
   if (audio) {
     audio.pause()
@@ -81,8 +85,9 @@ export function stopAdhan() {
 }
 
 /** The tap on a prayer's button: plays its adhan, or stops it when it is the one playing. Call it from the tap itself:
- *  iOS plays sound only inside one. */
-export function toggleAdhan(prayer: string, path: string) {
+ *  iOS plays sound only inside one. `volume` (0–1, «لكل صلاة صوتها»'s level) and `stopAfter` (seconds: the settings'
+ *  preview of the short adhan, which is the opening of the same recording) are the settings' own. */
+export function toggleAdhan(prayer: string, path: string, opts: { volume?: number; stopAfter?: number } = {}) {
   wire()
   if (state?.prayer === prayer && state.status !== 'error') return stopAdhan()
   stopAdhan()
@@ -105,7 +110,12 @@ export function toggleAdhan(prayer: string, path: string) {
     setAudioSession('auto')
     set({ prayer, status: 'error' })
   }
-  a.onplaying = () => state?.prayer === prayer && set({ prayer, status: 'playing' })
+  a.onplaying = () => {
+    if (state?.prayer !== prayer) return
+    set({ prayer, status: 'playing' })
+    if (opts.stopAfter && !cut) cut = setTimeout(() => state?.prayer === prayer && stopAdhan(), opts.stopAfter * 1000)
+  }
+  a.volume = Math.min(1, Math.max(0, opts.volume ?? 1))
   setAudioSession('playback')
   set({ prayer, status: 'loading' })
   a.src = API_BASE + path

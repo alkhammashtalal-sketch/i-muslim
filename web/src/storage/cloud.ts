@@ -60,6 +60,8 @@ export const CLOUD_KEYS = {
   'muslim.shortcuts.order.v1': 'newest',
   'muslim.prayer.v1': 'newest',
   'muslim.hijri.offset.v1': 'newest',
+  // «لكل صلاة صوتها» (add-on 0072-add163 §٣: «as other settings»): each prayer's choice, muezzin, volume, iqama.
+  'muslim.adhan.v1': 'newest',
 } as const satisfies Record<string, Kind>
 export type CloudKey = keyof typeof CLOUD_KEYS
 // Object.prototype.hasOwnProperty, not Object.hasOwn (Safari 15.4): the iOS target is 15.0 (add-on 0072-add152 §4).

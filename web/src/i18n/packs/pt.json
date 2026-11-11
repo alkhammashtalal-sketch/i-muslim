@@ -159,7 +159,9 @@
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/tafsir",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/hadithN",
    "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.adhkar",
-   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas"
+   "web/src/v2/sources/about-translations-strings.ts#ABOUT_TR/g.fatwas",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
+   "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2576,5 +2578,47 @@
   "g.ask": "Trechos nas respostas",
   "g.cards": "Cartões",
   "g.extras": "Notificações e widgets"
+ },
+ "web/src/native/adhan-strings.ts#ADHAN_TEXT": {
+  "section": "Um som para cada oração",
+  "intro": "Escolha o que se ouve quando começa cada oração, e de qual gravação.",
+  "modes.system": "Som do sistema",
+  "modes.full": "Adhan completo",
+  "modes.short": "Início do adhan",
+  "modes.calm": "Tom suave",
+  "modes.spoken": "Lembrete falado",
+  "modes.vibrate": "Só vibrar",
+  "modes.silent": "Silencioso",
+  "muezzin": "Adhan de",
+  "places.doha": "Doha",
+  "places.egypt": "Egito",
+  "preview": "Ouvir",
+  "stopPreview": "Parar",
+  "previewFailed": "O som não começou agora; tente novamente daqui a pouco",
+  "volume": "Volume do adhan",
+  "volumeHint": "Para o adhan dentro da app e para ouvir aqui, e para o adhan completo no Android. No iPhone, o som do aviso segue o volume do dispositivo.",
+  "fullAlarm": "O adhan completo toca como alarme do sistema, mesmo com o telefone em silêncio, com um botão Parar.",
+  "fullFallback": "O início do adhan toca no aviso, e o adhan completo dentro da app.",
+  "fullAndroid": "Toca o adhan completo, com um botão «Parar» na sua notificação.",
+  "vibrateIos": "O iPhone vibra se a vibração estiver ativada nos ajustes Sons e tátil.",
+  "spokenHint": "O som é criado uma vez no seu dispositivo com uma das vozes dele; nada é enviado.",
+  "voice": "Voz",
+  "voiceDefault": "Voz predefinida",
+  "voiceEnhanced": "Melhorada",
+  "voiceMale": "Homem",
+  "voiceFemale": "Mulher",
+  "noVoice": "Este dispositivo não tem voz para este idioma, por isso o aviso chega com o seu texto e um tom suave.",
+  "exactTitle": "Alarmes e lembretes",
+  "exactWhy": "Para que o adhan comece exatamente na hora, o Android precisa da sua permissão para «Alarmes e lembretes». Só a usamos para as orações em que escolheu o adhan completo, e pode retirá-la quando quiser.",
+  "exactOpen": "Abrir o ajuste",
+  "exactLater": "Agora não",
+  "alarmDenied": "Os alarmes não estão permitidos nos ajustes do dispositivo, por isso o início do adhan toca no aviso.",
+  "iqama": "Lembrete da iqama",
+  "iqamaWhen": "{n} minutos depois do adhan",
+  "iqamaBody": "Chegou a hora da iqama da oração de {p}",
+  "playing": "Adhan do {p}",
+  "stop": "Parar",
+  "channel": "{p}: {s}",
+  "sources": "As gravações do adhan, todas publicadas com licença aberta como consta nas suas páginas:"
  }
 }
