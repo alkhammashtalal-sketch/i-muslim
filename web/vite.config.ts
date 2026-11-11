@@ -134,6 +134,9 @@ export default defineConfig(({ mode }) => {
       // The «غدًا» line under the date card (add-on 0072-add156 §2; src/v2/home/fast-tomorrow-flag.ts): off unless
       // VITE_FAST_TOMORROW_CARD=1, until the coordinator approves the first screen with it (CLAUDE.md §8).
       __FAST_TOMORROW_CARD__: JSON.stringify((env.VITE_FAST_TOMORROW_CARD ?? process.env.VITE_FAST_TOMORROW_CARD) === '1'),
+      // «المسلم الجديد»'s questions (add-on 0072-add163 §٥ #5; src/starter/new-muslim/flag.ts): off unless
+      // VITE_NEW_MUSLIM_QUESTIONS=1, until the coordinator has reviewed them.
+      __NEW_MUSLIM_QUESTIONS__: JSON.stringify((env.VITE_NEW_MUSLIM_QUESTIONS ?? process.env.VITE_NEW_MUSLIM_QUESTIONS) === '1'),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {

@@ -1,0 +1,186 @@
+/* «المسلم الجديد» (add-on 0072-add160 §ج2): the daily screens' cards (today.css) and the starting path's list
+ * (starter.css), with these few additions. Calm: no counter, no progress bar, no motion beyond the app's own. */
+.nm-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.nm-h2 {
+  margin: 4px 4px 8px;
+  font-size: 0.90625rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.nm-body {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+.nm-mt {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nm-text {
+  margin: 0 0 12px;
+}
+.nm-ayah-box {
+  padding: 14px 12px 4px;
+  border-radius: 18px;
+  border: 1px solid var(--gold);
+  background: var(--soft-box);
+}
+/* The ayah is the largest text in its place (CLAUDE.md §11), in its frame, nothing written over it. */
+.nm-ayah {
+  margin: 0 0 6px;
+  font-family: var(--font-text);
+  font-size: 1.375rem;
+  line-height: 2.2;
+  text-align: center;
+}
+.nm-ref {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  text-align: center;
+}
+.nm-tafsir {
+  margin-top: 8px;
+}
+.nm-tafsir summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: var(--gold-dark);
+}
+.nm-tafsir p {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  line-height: 1.9;
+}
+.nm-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nm-links li + li {
+  border-top: 1px solid var(--border);
+}
+.nm-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 6px 0;
+  color: var(--text);
+  text-decoration: none;
+}
+.nm-link-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.nm-link-title {
+  font-size: 0.96875rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.nm-link-sub {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.nm-gap {
+  margin-top: 12px;
+}
+.nm-today {
+  margin-top: 12px;
+  padding: 10px 12px 2px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+.nm-day {
+  margin: 0;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.nm-days {
+  margin-top: 8px;
+}
+.nm-days summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+}
+.nm-day-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nm-day-list li + li {
+  border-top: 1px solid var(--border);
+}
+.nm-day-btn {
+  width: 100%;
+  min-height: 48px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--text);
+  text-align: start;
+  cursor: pointer;
+}
+.nm-day-n {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--gold-dark);
+}
+.nm-day-t {
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.nm-here,
+.nm-seen {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.nm-day-btn[aria-current='step'] .nm-day-t {
+  font-weight: 600;
+}
+.nm-qs {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.nm-q + .nm-q {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.nm-q-text {
+  margin: 0 0 10px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.nm-rate .dt-btn[aria-pressed='true'] {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.nm-screen a.starter-step {
+  color: var(--text);
+  text-decoration: none;
+}

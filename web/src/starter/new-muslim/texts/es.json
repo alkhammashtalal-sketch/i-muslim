@@ -1,0 +1,113 @@
+{
+ "lang": "es",
+ "ayat": {
+  "quran:47:19": {
+   "lang": "es",
+   "text": "19. Debes saber que no hay nada ni nadie con derecho a ser adorado salvo Dios, e implórale el perdón de tus faltas y las de los creyentes y las creyentes. Dios conoce bien lo que hacen dentro y fuera de sus hogares.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2"
+  },
+  "quran:7:158": {
+   "lang": "es",
+   "text": "158. Di [¡Oh, Mujámmad!]: “¡Oh, gente! Soy el Mensajero de Dios para todos ustedes. A Él pertenece el reino de los cielos y de la Tierra, nada ni nadie merece ser adorado salvo Él, da la vida y la muerte”. Crean en Dios y en Su Mensajero y Profeta iletrado que cree en Dios y en Sus palabras[1], síganlo, pues así estarán bien guiados.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2",
+   "footnotes": "[1] El Sagrado Corán."
+  },
+  "quran:74:4": {
+   "lang": "es",
+   "text": "4. purifica tus vestimentas,",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2"
+  },
+  "quran:5:6": {
+   "lang": "es",
+   "text": "6. ¡Oh, creyentes! Cuando se dispongan a hacer la oración lávense el rostro y los brazos hasta los codos, pasen las manos [húmedas] por la cabeza y [laven] los pies hasta los tobillos. Si están en estado de impureza mayor, tomen un baño [completo]. Si están enfermos o de viaje o han hecho sus necesidades [biológicas] o han cohabitado con su mujer, y no encuentran agua, usen [para la ablución virtual[1]] tierra limpia y pásenla por el rostro y las manos. Dios no quiere imponerles dificultades, solo quiere purificarlos y completar Su favor sobre ustedes para que sean agradecidos.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2",
+   "footnotes": "[1] Ver Corán 4:43 y su comentario."
+  },
+  "quran:20:14": {
+   "lang": "es",
+   "text": "14. Yo soy Al-lah, y no hay más divinidad que Yo. Adórame solo a Mí y haz la oración para recordarme.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2"
+  },
+  "quran:4:103": {
+   "lang": "es",
+   "text": "103. Cuando hayan terminado la oración recuerden a Dios de pie, sentados o recostados. Y cuando estén fuera de peligro hagan la oración [normalmente]. La oración ha sido prescrita a los creyentes para ser realizada en horarios específicos.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2"
+  },
+  "quran:2:183": {
+   "lang": "es",
+   "text": "183. ¡Oh, creyentes! Se les prescribe el ayuno al igual que les fue prescrito a quienes los precedieron, para que alcancen la piedad.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2"
+  },
+  "quran:3:97": {
+   "lang": "es",
+   "text": "97. Allí hay signos evidentes, como el sitial de Abraham. Quien ingrese en él estará a salvo. Es obligatorio para las personas peregrinar a este templo si se encuentran en condiciones [físicas y económicas] de hacerlo. Pero quien niegue lo que Dios ha prescrito, sepa que Dios no necesita de Sus criaturas.",
+   "translator": "Isa García",
+   "source_key": "spanish_garcia",
+   "version": "1.0.2"
+  }
+ },
+ "hadith": {
+  "3365": {
+   "lang": "es",
+   "text": "'Abdul-lah ibn Mas'ud —que Al-lah esté complacido con él— narró: «Le pregunté al Profeta —la paz y las bendiciones de Al-lah sean con él— qué acción es la que más ama Al-lah, y respondió: \"La oración en su debido tiempo\". Dije: \"Y después, ¿cuál?\". Dijo: \"Tratar bien a los padres\". Dije: \"¿Y después?\". Contestó: \"Luchar por la causa de Al-lah\"». Dijo Ibn (Mas'ud): «Me informó sobre ellas, y si le hubiera seguido preguntando, me habría dicho más».",
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim",
+   "version": "v1.23.0",
+   "url": "https://hadeethenc.com/es/browse/hadith/3365"
+  },
+  "3414": {
+   "lang": "es",
+   "text": "De Abu Huraira —que Al-lah esté complacido con él—, quien narró: «Alguien dijo: \"Mensajero de Al-lah, ¿qué gente será la más feliz con tu intercesión en el Día del Juicio?\". El Mensajero de Al-lah —la paz y las bendiciones de Al-lah sean con él— respondió: \"Sabía que nadie me preguntaría por este tema antes que tú, Abu Huraira, ya que veo que te esfuerzas mucho en la recopilación de mis hadices.  La gente más feliz con mi intercesión el Día del Juicio será quien haya dicho: 'no hay más dios que Al-lah' con sinceridad desde su corazón (o su interior)\"».",
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari",
+   "version": "v1.23.0",
+   "url": "https://hadeethenc.com/es/browse/hadith/3414"
+  },
+  "3534": {
+   "lang": "es",
+   "text": "Abu Huraira —que Al-lah esté complacido con él— narró que el Mensajero de Al-lah —la paz y las bendiciones de Al-lah sean con él— dijo: \"Al-lah no acepta la oración de ninguno de ustedes si se encuentra en estado de Hadaz (impureza ritual), hasta que realice la ablución (El wudú).\"",
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim",
+   "version": "v1.23.0",
+   "url": "https://hadeethenc.com/es/browse/hadith/3534"
+  },
+  "4968": {
+   "lang": "es",
+   "text": "De Abu Huraira —que Al-lah esté complacido con él—, quien dijo haber oído decir al Mensajero de Al-lah —la paz y las bendiciones de Al-lah sean con él—: «Si hubiera un río delante de la puerta de uno de ustedes y se lavase en él todos los días cinco veces, ¿creen que le quedaría algo de suciedad?». Dijeron: «No, no le quedaría nada de suciedad». Dijo: «Pues ello es similar a los cinco rezos a través de los cuales Al-lah borra las faltas».",
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim",
+   "version": "v1.23.0",
+   "url": "https://hadeethenc.com/es/browse/hadith/4968"
+  },
+  "65000": {
+   "lang": "es",
+   "text": "'Abdul-lah Ibn 'Umar —que Al-lah esté complacido con ambos— narró que el Mensajero de Al-lah —la paz y las bendiciones de Al-lah sean con él— dijo: «El islam ha sido edificado sobre cinco pilares: atestiguar que no hay divinidad que merezca ser adorada salvo Al-lah y que Muhammad es el Mensajero de Al-lah; realizar la oración; pagar el azaque; peregrinar a la Ka'ba; y ayunar en ramadán».",
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim",
+   "version": "v1.23.0",
+   "url": "https://hadeethenc.com/es/browse/hadith/65000"
+  },
+  "65004": {
+   "lang": "es",
+   "text": "Abu Malik Al Ash'ari —que Al-lah esté complacido con él—, dijo que el Profeta Muhámmad —que la paz y las bendiciones de Al-lah sean con él— dijo: “La purificación es la mitad de la fe y la alabanza ‘al hamdulil-láh’ llena la balanza; y las expresiones de ‘subhanal-láh’ y ‘al hamdulil-láh’, llenan lo que está entre los cielos y la tierra; la oración es luz; y la caridad es una prueba (de la fe de quien la da); y la paciencia es luminosidad; y el Corán será una prueba a favor o en contra; y cada uno está liberándose o condenándose a sí mismo (según sus obras)\".",
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Muslim",
+   "version": "v1.23.0",
+   "url": "https://hadeethenc.com/es/browse/hadith/65004"
+  }
+ }
+}

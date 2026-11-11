@@ -1,0 +1,112 @@
+{
+ "lang": "it",
+ "ayat": {
+  "quran:47:19": {
+   "lang": "it",
+   "text": "Sappi che non c’è divinità all’infuori di Allāh e chiedi perdono per i peccati tuoi, e per i credenti e per le credenti. E Allāh conosce il vostro comportamento e la vostra dimora.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  },
+  "quran:7:158": {
+   "lang": "it",
+   "text": "Di’: «O uomini! In verità io sono il Messaggero di Allāh a voi tutti[58], Colui che detiene il Regno dei cieli e della terra! Non c’è divinità all’infuori di Lui! È Lui che dà la vita e la morte: credete in Allāh e nel Suo Messaggero, il Profeta, illetterato, il quale crede in Allāh e nelle Sue parole, e seguitelo, perché possiate trovare la retta via”.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2",
+   "footnotes": "[58]- La persona che non sa leggere e scrivere."
+  },
+  "quran:74:4": {
+   "lang": "it",
+   "text": "e purifica i tuoi vestiti",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  },
+  "quran:5:6": {
+   "lang": "it",
+   "text": "O credenti, se vi alzate per la preghiera, lavatevi il viso e le mani fino al gomito, e passatevi le mani impregnate sopra la testa e i piedi fino alle caviglie; se siete impuri, purificatevi, e se siete malati o in viaggio, o se uno di voi dovesse defecare, o avere un contatto con le donne, e non doveste trovare dell’acqua, usate della sabbia pura o pietra pura, per fare l’abluzione, (Atteyemmem التَّيَمم), poi strofinatevi i palmi, poi passateli sul vostro volto e sulle mani, perché Allāh non vuole crearvi degli impedimenti, ma Lui vuole purificarvi e completare la Sua grazia su di voi perché possiate esserGli grati.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  },
+  "quran:20:14": {
+   "lang": "it",
+   "text": "in verità sono Io, Allāh, non c’è divinità all’infuori di Me. AdoraMi e pratica la preghiera con devozione in Mio nome.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  },
+  "quran:4:103": {
+   "lang": "it",
+   "text": "Quando finite di pregare, lodate Allāh in piedi, seduti e sui fianchi! Se vi sentite abbastanza sicuri, praticate la preghiera con devozione: in verità la preghiera, per i credenti, è stata sempre un obbligo in momenti stabiliti.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  },
+  "quran:2:183": {
+   "lang": "it",
+   "text": "O credenti, è imposto a voi il digiuno – come per quelli che sono venuti prima di voi – così che possiate essere devoti.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  },
+  "quran:3:97": {
+   "lang": "it",
+   "text": "In essa ci sono dei chiari Segni. Dimora di Ibrāhīm: chi ci entra sarà al sicuro! E, per Allāh, è dovere degli uomini fare il pellegrinaggio: per quelli che hanno la possibilità: per chi non crede, sappia che in verità Allāh è l’Autosufficiente.",
+   "translator": "Rowwad Translation Center",
+   "source_key": "italian_rwwad",
+   "version": "1.0.2"
+  }
+ },
+ "hadith": {
+  "3365": {
+   "lang": "en",
+   "text": "‘Abdullah ibn Mas‘ūd (may Allah be pleased with him) reported: I asked the Prophet (may Allah's peace and blessings be upon him): Which deed is dearest to Allah? He said: \"Offering prayer at its earliest appointed time.\" I said: Then, what comes next? He said: \"Dutifulness to one's parents.\" I said: Then, what comes next? He said: \"Jihad in the way of Allah.\"  He said: These were the things he said to me, and if I had asked him for more, he would have given me more.",
+   "grade": "Authentic",
+   "attribution": "Agreed upon",
+   "version": "v1.25.0",
+   "url": "https://hadeethenc.com/en/browse/hadith/3365"
+  },
+  "3414": {
+   "lang": "it",
+   "text": "Si tramanda che Àbū Hurayrah - che Allah Si compiaccia di lui e del padre - disse: \"Fu chiesto al Messaggero di Allah, che Allah conceda in suo favore la preghiera e la salute: «Tra le persone, quale sarà la più felice della tua intercessione nel Giorno del Resurrezione?». Il Messaggero di Allah - che Allah conceda in suo favore la preghiera e la salute - rispose: \"Oh Àbā Hurayrah, ero certo che nessuno prima di te mi avrebbe chiesto a proposito di questo argomento per la premura che ho notato in te verso il ĥadīṯ. La persona più felice della mia intercessione nel Giorno della Resurrezione sarà quella che dice 'Lā ilāha illa Allah' con sincerità, dal proprio cuore o dalla propria anima»\".",
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Riferito da Al-Buḵārƴ",
+   "version": "v1.14.0",
+   "url": "https://hadeethenc.com/it/browse/hadith/3414"
+  },
+  "3534": {
+   "lang": "en",
+   "text": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Allah does not accept the prayer of any of you who is in the state of Hadath (minor ritual impurity) until he performs ablution.\"",
+   "grade": "Authentic",
+   "attribution": "Agreed upon",
+   "version": "v1.25.0",
+   "url": "https://hadeethenc.com/en/browse/hadith/3534"
+  },
+  "4968": {
+   "lang": "it",
+   "text": "Abū Hurayra - che Allah si compiaccia di lui - riferì di aver sentito il Messaggero - che Allah conceda in suo favore la preghiera e la salute - dire: “«Che ne pensate se ci fosse un fiume alla porta di uno di voi, in cui si lavasse ogni giorno cinque volte: cosa pensate che resterebbe della sua sporcizia?». Risposero: «Non resterebbe nulla della sua sporcizia». Disse: «Ebbene, questo è simile alle cinque preghiere, con le quali Allah cancella i peccati»\".",
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Di comune accordo (Al-Buḵārƴ e Muslim)",
+   "version": "v1.14.0",
+   "url": "https://hadeethenc.com/it/browse/hadith/4968"
+  },
+  "65000": {
+   "lang": "en",
+   "text": "‘Abdullah ibn ‘Umar (may Allah be pleased with him and his father) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Islam is built on five: testifying that there is no god but Allah and that Muhammad is His slave and Messenger, establishing prayer, giving Zakah, performing Hajj to the (Sacred) House, and fasting Ramadān.\"",
+   "grade": "Authentic",
+   "attribution": "Agreed upon",
+   "version": "v1.25.0",
+   "url": "https://hadeethenc.com/en/browse/hadith/65000"
+  },
+  "65004": {
+   "lang": "it",
+   "text": "Si tramanda che Àbū Mālik Al-Ašʻarƴ - che Allah Si compiaccia di lui - disse: \"Il Messaggero di Allah - che Allah conceda in suo favore la preghiera e la salute - disse: «La purificazione è metà della fede, ‹Lode ad Allah› (Al-ĥamdu-li-Llah) colma la bilancia, e ‹Gloria ad Allah e lode ad Allah› (Subĥān-Allah, wa-l-ĥamdu-li-Llah) colmano – o colma - ciò che v’è tra i Cieli e la Terra. La preghiera è Luce, l’elemosina è Prova, la pazienza è Lume e il Corano è argomentazione in favor tuo o in tuo sfavore. Tutta la gente s’avvia al mattino negoziando la propria anima: affrancandola oppure mandandola in rovina»\".",
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Riferito da Muslim",
+   "version": "v1.14.0",
+   "url": "https://hadeethenc.com/it/browse/hadith/65004"
+  }
+ }
+}
