@@ -38,8 +38,6 @@ export type CardsStrings = {
   scanHint: string
   /** «{n} كروت» */
   count: string
-  /** Over Instagram's 20. */
-  tooMany: string
   none: string
   saveAll: string
   share: string
@@ -63,12 +61,6 @@ export type CardsStrings = {
   fromSources: string
   /** A section's title in the list when the screen gives none. */
   explanation: string
-  /** Under a section a card cannot hold at this size and design. */
-  tooLong: string
-  /** A section that alone takes more than one post (add-on 0072-add115 §1); {n} its cards. */
-  overPost: string
-  /** The button under «tooMany»: back to the sections one post holds. */
-  fitPost: string
   /** The heading of the translation's footnotes on their card (add-on 0072-add115 §3). */
   footnotes: string
   /** «الدرس كله»: the cover's line of the whole lesson's set. */
@@ -77,6 +69,19 @@ export type CardsStrings = {
   makeWhole: string
   /** A hadith's set (add-on 0072-add104 §2): the heading of HadeethEnc's explanation, «المعنى الإجمالي». */
   hadithMeaning: string
+  /** A set over Instagram's 20 photos a post, made as several posts (add-on 0072-add162 §2): «الجزء {i} من {n}» on each
+   *  post's cover; «المنشور {k} ({a}–{b})» in the builder's list of them, {a}–{b} its cards in the whole set; the line
+   *  over the list. */
+  partOf: string
+  postGroup: string
+  postsNote: string
+  /** The design chosen cannot hold a chosen section at the least sizes (add-on 0072-add162 §1): the set is drawn in
+   *  {other}; and the line when no design holds it at this size. */
+  styleTooSmall: string
+  noStyleHolds: string
+  /** Under a part of a text cut between two words, the last resort when it has no stop a card holds (add-on 0072-add162
+   *  §2, the three first designs): «يتبع…». */
+  continues: string
 }
 
 const CARDS_BASE: Record<BaseLang, CardsStrings> = {
@@ -104,7 +109,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'المعاينة: {name}',
     scanHint: 'امسح الرمز لتنزيل التطبيق',
     count: '{n} كروت',
-    tooMany: 'المنشور الواحد يحمل ٢٠ كرتًا على الأكثر: اترك قسمًا أو أكثر.',
     none: 'اختر قسمًا واحدًا على الأقل.',
     saveAll: 'احفظ الكل',
     share: 'شارك',
@@ -120,13 +124,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'إلغاء',
     fromSources: 'من المصادر المعتمدة',
     explanation: 'الشرح',
-    tooLong: 'أطول من أن يسعه كرت بهذا المقاس، فلا يدخل الكروت. وهو كاملًا في التطبيق.',
-    overPost: 'وحده {n} كرتًا بهذا المقاس، أكثر مما يحمله منشور واحد، فلا يُختار. اختر من الأقسام الأخرى ما تشاء، والنص كاملًا في التطبيق.',
-    fitPost: 'اكتفِ بما يحمله منشور واحد',
     footnotes: 'حواشي الترجمة',
     wholeLesson: 'الدرس كله',
     makeWhole: 'اصنع كروت للدرس كله',
     hadithMeaning: 'المعنى الإجمالي',
+    partOf: 'الجزء {i} من {n}',
+    postGroup: 'المنشور {k} ({a}–{b})',
+    postsNote: 'المنشور الواحد في إنستغرام يحمل ٢٠ صورة، فقُسمت الكروت على منشورات، لكل منشور غلافه وختامه. و«احفظ الكل» يحفظها كلها.',
+    styleTooSmall: 'إطار «{name}» لا يسع بعض الأقسام بخط مريح بهذا المقاس، فصُنعت الكروت في «{other}».',
+    noStyleHolds: 'بعض الأقسام لا يسعها أي شكل بهذا المقاس بخط مريح، فجرّب مقاسًا آخر.',
+    continues: 'يتبع…',
   },
   en: {
     make: 'Make cards',
@@ -152,7 +159,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'Preview: {name}',
     scanHint: 'Scan the code to get the app',
     count: '{n} cards',
-    tooMany: 'One post holds 20 cards at most: leave out a section or more.',
     none: 'Choose at least one section.',
     saveAll: 'Save all',
     share: 'Share',
@@ -168,13 +174,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'Cancel',
     fromSources: 'From the approved sources',
     explanation: 'Explanation',
-    tooLong: 'Too long for a card at this size, so it is left out of the cards. It is all in the app.',
-    overPost: 'On its own it takes {n} cards at this size, more than one post holds, so it is not chosen. Choose from the other sections; the full text is in the app.',
-    fitPost: 'Keep what one post holds',
     footnotes: 'The translation\'s footnotes',
     wholeLesson: 'The whole lesson',
     makeWhole: 'Make cards of the whole lesson',
     hadithMeaning: 'Overall meaning',
+    partOf: 'Part {i} of {n}',
+    postGroup: 'Post {k} ({a}–{b})',
+    postsNote: 'An Instagram post holds 20 photos, so the cards are made as several posts, each with its own cover and closing card. “Save all” saves them all.',
+    styleTooSmall: 'The frame of “{name}” cannot hold some sections in comfortable text at this size, so the cards are made in “{other}”.',
+    noStyleHolds: 'No design holds some sections in comfortable text at this size; try another size.',
+    continues: 'Continued…',
   },
   ur: {
     make: 'کارڈ بنائیں',
@@ -200,7 +209,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'پیش نظارہ: {name}',
     scanHint: 'ایپ حاصل کرنے کے لیے کوڈ اسکین کریں',
     count: '{n} کارڈ',
-    tooMany: 'ایک پوسٹ میں زیادہ سے زیادہ ۲۰ کارڈ: ایک یا زیادہ حصے چھوڑ دیں۔',
     none: 'کم از کم ایک حصہ منتخب کریں۔',
     saveAll: 'سب محفوظ کریں',
     share: 'شیئر کریں',
@@ -216,13 +224,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'منسوخ کریں',
     fromSources: 'معتمد مصادر سے',
     explanation: 'وضاحت',
-    tooLong: 'اس سائز کے کارڈ کے لیے بہت طویل ہے، اس لیے کارڈز میں شامل نہیں۔ یہ پورا ایپ میں موجود ہے۔',
-    overPost: 'یہ اکیلا اس سائز میں {n} کارڈ لیتا ہے، ایک پوسٹ کی حد سے زیادہ، اس لیے منتخب نہیں۔ باقی حصوں میں سے جو چاہیں چنیں؛ پورا متن ایپ میں ہے۔',
-    fitPost: 'ایک پوسٹ جتنا رکھیں',
     footnotes: 'ترجمے کے حواشی',
     wholeLesson: 'پورا سبق',
     makeWhole: 'پورے سبق کے کارڈ بنائیں',
     hadithMeaning: 'اجمالی مفہوم',
+    partOf: 'حصہ {i} از {n}',
+    postGroup: 'پوسٹ {k} ({a}–{b})',
+    postsNote: 'انسٹاگرام کی ایک پوسٹ میں ۲۰ تصاویر آتی ہیں، اس لیے کارڈز کئی پوسٹس میں تقسیم کیے گئے ہیں، ہر پوسٹ کا اپنا سرورق اور اختتامی کارڈ ہے۔ «سب محفوظ کریں» سب کو محفوظ کرتا ہے۔',
+    styleTooSmall: '«{name}» کا فریم اس سائز میں کچھ حصوں کو آرام دہ خط میں نہیں سما سکتا، اس لیے کارڈز «{other}» میں بنائے گئے ہیں۔',
+    noStyleHolds: 'کچھ حصے اس سائز میں کسی بھی ڈیزائن میں آرام دہ خط میں نہیں سماتے؛ کوئی اور سائز آزمائیں۔',
+    continues: 'جاری ہے…',
   },
   id: {
     make: 'Buat kartu',
@@ -248,7 +259,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'Pratinjau: {name}',
     scanHint: 'Pindai kode untuk mengunduh aplikasi',
     count: '{n} kartu',
-    tooMany: 'Satu postingan memuat paling banyak 20 kartu: tinggalkan satu bagian atau lebih.',
     none: 'Pilih setidaknya satu bagian.',
     saveAll: 'Simpan semua',
     share: 'Bagikan',
@@ -264,13 +274,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'Batal',
     fromSources: 'Dari sumber yang diakui',
     explanation: 'Penjelasan',
-    tooLong: 'Terlalu panjang untuk kartu ukuran ini, jadi tidak dimasukkan. Selengkapnya ada di aplikasi.',
-    overPost: 'Bagian ini sendiri memerlukan {n} kartu pada ukuran ini, melebihi satu postingan, jadi tidak dipilih. Pilih dari bagian lain sesuka Anda; teks lengkapnya ada di aplikasi.',
-    fitPost: 'Ambil yang muat dalam satu postingan',
     footnotes: 'Catatan kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',
     makeWhole: 'Buat kartu seluruh pelajaran',
     hadithMeaning: 'Makna umum',
+    partOf: 'Bagian {i} dari {n}',
+    postGroup: 'Postingan {k} ({a}–{b})',
+    postsNote: 'Satu postingan Instagram memuat 20 foto, jadi kartu dibuat sebagai beberapa postingan, masing-masing dengan sampul dan kartu penutupnya. “Simpan semua” menyimpan semuanya.',
+    styleTooSmall: 'Bingkai “{name}” tidak dapat memuat beberapa bagian dengan teks yang nyaman pada ukuran ini, jadi kartu dibuat dengan “{other}”.',
+    noStyleHolds: 'Tidak ada desain yang memuat beberapa bagian dengan teks yang nyaman pada ukuran ini; coba ukuran lain.',
+    continues: 'Bersambung…',
   },
   ms: {
     make: 'Buat kad',
@@ -296,7 +309,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'Pratonton: {name}',
     scanHint: 'Imbas kod untuk memuat turun aplikasi',
     count: '{n} kad',
-    tooMany: 'Satu hantaran memuatkan paling banyak 20 kad: tinggalkan satu bahagian atau lebih.',
     none: 'Pilih sekurang-kurangnya satu bahagian.',
     saveAll: 'Simpan semua',
     share: 'Kongsi',
@@ -312,13 +324,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'Batal',
     fromSources: 'Daripada sumber yang diiktiraf',
     explanation: 'Penjelasan',
-    tooLong: 'Terlalu panjang untuk kad saiz ini, jadi tidak dimasukkan. Selengkapnya ada dalam aplikasi.',
-    overPost: 'Bahagian ini sahaja memerlukan {n} kad pada saiz ini, lebih daripada satu hantaran, jadi tidak dipilih. Pilih daripada bahagian lain; teks penuh ada dalam aplikasi.',
-    fitPost: 'Ambil yang muat dalam satu hantaran',
     footnotes: 'Nota kaki terjemahan',
     wholeLesson: 'Seluruh pelajaran',
     makeWhole: 'Buat kad seluruh pelajaran',
     hadithMeaning: 'Makna keseluruhan',
+    partOf: 'Bahagian {i} daripada {n}',
+    postGroup: 'Hantaran {k} ({a}–{b})',
+    postsNote: 'Satu hantaran Instagram memuatkan 20 foto, jadi kad dibuat sebagai beberapa hantaran, setiap satu dengan kulit dan kad penutupnya sendiri. “Simpan semua” menyimpan kesemuanya.',
+    styleTooSmall: 'Bingkai “{name}” tidak dapat memuatkan beberapa bahagian dengan teks yang selesa pada saiz ini, jadi kad dibuat dalam “{other}”.',
+    noStyleHolds: 'Tiada reka bentuk yang memuatkan beberapa bahagian dengan teks yang selesa pada saiz ini; cuba saiz lain.',
+    continues: 'Bersambung…',
   },
   tr: {
     make: 'Kart yap',
@@ -344,7 +359,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'Önizleme: {name}',
     scanHint: 'Uygulamayı indirmek için kodu tarayın',
     count: '{n} kart',
-    tooMany: 'Bir gönderi en fazla 20 kart taşır: bir veya daha fazla bölümü çıkarın.',
     none: 'En az bir bölüm seçin.',
     saveAll: 'Tümünü kaydet',
     share: 'Paylaş',
@@ -360,13 +374,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'İptal',
     fromSources: 'Onaylı kaynaklardan',
     explanation: 'Açıklama',
-    tooLong: 'Bu boyuttaki bir karta sığmayacak kadar uzun, bu yüzden kartlara alınmadı. Tamamı uygulamada.',
-    overPost: 'Bu bölüm tek başına bu boyutta {n} kart tutuyor, bir gönderiden fazla; bu yüzden seçilmedi. Diğer bölümlerden seçin; metnin tamamı uygulamada.',
-    fitPost: 'Bir gönderiye sığanı tut',
     footnotes: 'Çevirinin dipnotları',
     wholeLesson: 'Dersin tamamı',
     makeWhole: 'Dersin tamamından kart yap',
     hadithMeaning: 'Genel anlam',
+    partOf: 'Bölüm {i} / {n}',
+    postGroup: 'Gönderi {k} ({a}–{b})',
+    postsNote: 'Bir Instagram gönderisi 20 fotoğraf alır; bu yüzden kartlar, her biri kendi kapağı ve kapanış kartıyla birkaç gönderi olarak hazırlandı. “Tümünü kaydet” hepsini kaydeder.',
+    styleTooSmall: '“{name}” çerçevesi bu boyutta bazı bölümleri rahat okunur yazıyla alamıyor; bu yüzden kartlar “{other}” ile hazırlandı.',
+    noStyleHolds: 'Bu boyutta hiçbir tasarım bazı bölümleri rahat okunur yazıyla almıyor; başka bir boyut deneyin.',
+    continues: 'Devamı var…',
   },
   fr: {
     make: 'Créer des cartes',
@@ -392,7 +409,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'Aperçu : {name}',
     scanHint: 'Scannez le code pour obtenir l’application',
     count: '{n} cartes',
-    tooMany: 'Une publication contient 20 cartes au plus : retirez une section ou plus.',
     none: 'Choisissez au moins une section.',
     saveAll: 'Tout enregistrer',
     share: 'Partager',
@@ -408,13 +424,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'Annuler',
     fromSources: 'Des sources reconnues',
     explanation: 'Explication',
-    tooLong: 'Trop long pour une carte de ce format : il n’entre pas dans les cartes. Il est en entier dans l’application.',
-    overPost: 'À elle seule, cette section prend {n} cartes à ce format, plus qu’une publication n’en contient : elle n’est pas choisie. Choisissez parmi les autres ; le texte entier est dans l’application.',
-    fitPost: 'Garder ce que contient une publication',
     footnotes: 'Notes de la traduction',
     wholeLesson: 'La leçon entière',
     makeWhole: 'Créer des cartes de toute la leçon',
     hadithMeaning: 'Sens général',
+    partOf: 'Partie {i} sur {n}',
+    postGroup: 'Publication {k} ({a}–{b})',
+    postsNote: 'Une publication Instagram contient 20 photos : les cartes sont donc réparties en plusieurs publications, chacune avec sa couverture et sa carte de fin. « Tout enregistrer » les enregistre toutes.',
+    styleTooSmall: 'Le cadre de « {name} » ne peut pas contenir certaines sections en texte confortable à cette taille : les cartes sont donc faites en « {other} ».',
+    noStyleHolds: 'Aucun style ne contient certaines sections en texte confortable à cette taille ; essayez une autre taille.',
+    continues: 'À suivre…',
   },
   es: {
     make: 'Crear tarjetas',
@@ -440,7 +459,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'Vista previa: {name}',
     scanHint: 'Escanea el código para descargar la app',
     count: '{n} tarjetas',
-    tooMany: 'Una publicación lleva 20 tarjetas como máximo: deja fuera una sección o más.',
     none: 'Elige al menos una sección.',
     saveAll: 'Guardar todo',
     share: 'Compartir',
@@ -456,13 +474,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'Cancelar',
     fromSources: 'De las fuentes reconocidas',
     explanation: 'Explicación',
-    tooLong: 'Demasiado largo para una tarjeta de este tamaño, así que no entra en las tarjetas. Está completo en la app.',
-    overPost: 'Por sí sola ocupa {n} tarjetas en este tamaño, más de lo que lleva una publicación, así que no se elige. Elige entre las otras secciones; el texto completo está en la app.',
-    fitPost: 'Quedarse con lo que cabe en una publicación',
     footnotes: 'Notas de la traducción',
     wholeLesson: 'La lección completa',
     makeWhole: 'Crear tarjetas de toda la lección',
     hadithMeaning: 'Significado general',
+    partOf: 'Parte {i} de {n}',
+    postGroup: 'Publicación {k} ({a}–{b})',
+    postsNote: 'Una publicación de Instagram admite 20 fotos, así que las tarjetas se hacen en varias publicaciones, cada una con su portada y su tarjeta final. «Guardar todo» las guarda todas.',
+    styleTooSmall: 'El marco de «{name}» no puede contener algunas secciones con texto cómodo en este tamaño, así que las tarjetas se hacen en «{other}».',
+    noStyleHolds: 'Ningún diseño contiene algunas secciones con texto cómodo en este tamaño; prueba otro tamaño.',
+    continues: 'Continúa…',
   },
   bn: {
     make: 'কার্ড তৈরি করুন',
@@ -488,7 +509,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'প্রিভিউ: {name}',
     scanHint: 'অ্যাপ পেতে কোডটি স্ক্যান করুন',
     count: '{n}টি কার্ড',
-    tooMany: 'একটি পোস্টে সর্বোচ্চ ২০টি কার্ড: এক বা একাধিক অংশ বাদ দিন।',
     none: 'অন্তত একটি অংশ বেছে নিন।',
     saveAll: 'সব সংরক্ষণ করুন',
     share: 'শেয়ার করুন',
@@ -504,13 +524,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'বাতিল',
     fromSources: 'স্বীকৃত উৎস থেকে',
     explanation: 'ব্যাখ্যা',
-    tooLong: 'এই আকারের কার্ডের জন্য খুব দীর্ঘ, তাই কার্ডে রাখা হয়নি। পুরোটা অ্যাপে আছে।',
-    overPost: 'এই অংশ একাই এই আকারে {n}টি কার্ড নেয়, এক পোস্টের সীমার বেশি, তাই বাছাই করা হয়নি। অন্য অংশ থেকে বেছে নিন; পুরো লেখা অ্যাপে আছে।',
-    fitPost: 'এক পোস্টে যতটা ধরে ততটা রাখুন',
     footnotes: 'অনুবাদের পাদটীকা',
     wholeLesson: 'পুরো পাঠ',
     makeWhole: 'পুরো পাঠের কার্ড তৈরি করুন',
     hadithMeaning: 'সামগ্রিক অর্থ',
+    partOf: '{n}-এর মধ্যে অংশ {i}',
+    postGroup: 'পোস্ট {k} ({a}–{b})',
+    postsNote: 'একটি ইনস্টাগ্রাম পোস্টে ২০টি ছবি ধরে, তাই কার্ডগুলো কয়েকটি পোস্টে ভাগ করা হয়েছে, প্রতিটির নিজস্ব প্রচ্ছদ ও সমাপ্তি কার্ড আছে। “সব সংরক্ষণ করুন” সবগুলো সংরক্ষণ করে।',
+    styleTooSmall: '“{name}”-এর ফ্রেমে এই আকারে কিছু অংশ আরামদায়ক লেখায় ধরে না, তাই কার্ডগুলো “{other}”-এ তৈরি হয়েছে।',
+    noStyleHolds: 'এই আকারে কোনো নকশায় কিছু অংশ আরামদায়ক লেখায় ধরে না; অন্য আকার চেষ্টা করুন।',
+    continues: 'চলবে…',
   },
   hi: {
     make: 'कार्ड बनाएँ',
@@ -536,7 +559,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     stylePreview: 'पूर्वावलोकन: {name}',
     scanHint: 'ऐप पाने के लिए कोड स्कैन करें',
     count: '{n} कार्ड',
-    tooMany: 'एक पोस्ट में अधिकतम 20 कार्ड: एक या अधिक भाग छोड़ दें।',
     none: 'कम से कम एक भाग चुनें।',
     saveAll: 'सब सहेजें',
     share: 'साझा करें',
@@ -552,13 +574,16 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     cancel: 'रद्द करें',
     fromSources: 'मान्य स्रोतों से',
     explanation: 'व्याख्या',
-    tooLong: 'इस आकार के कार्ड के लिए बहुत लंबा है, इसलिए कार्डों में नहीं लिया गया। पूरा ऐप में है।',
-    overPost: 'यह भाग अकेले इस आकार में {n} कार्ड लेता है, एक पोस्ट की सीमा से अधिक, इसलिए चुना नहीं गया। बाकी भागों में से चुनें; पूरा पाठ ऐप में है।',
-    fitPost: 'एक पोस्ट जितना रखें',
     footnotes: 'अनुवाद के फ़ुटनोट',
     wholeLesson: 'पूरा पाठ',
     makeWhole: 'पूरे पाठ के कार्ड बनाएँ',
     hadithMeaning: 'समग्र अर्थ',
+    partOf: '{n} में से भाग {i}',
+    postGroup: 'पोस्ट {k} ({a}–{b})',
+    postsNote: 'इंस्टाग्राम की एक पोस्ट में 20 फ़ोटो आती हैं, इसलिए कार्ड कई पोस्ट में बनाए गए हैं, हर पोस्ट का अपना कवर और समापन कार्ड है। «सब सहेजें» सबको सहेजता है।',
+    styleTooSmall: '«{name}» का फ़्रेम इस आकार में कुछ भागों को आरामदायक अक्षरों में नहीं समा सकता, इसलिए कार्ड «{other}» में बनाए गए हैं।',
+    noStyleHolds: 'इस आकार में कोई भी शैली कुछ भागों को आरामदायक अक्षरों में नहीं समाती; कोई दूसरा आकार आज़माएँ।',
+    continues: 'जारी है…',
   },
 }
 export const CARDS: Record<Lang, CardsStrings> = withPacks<CardsStrings>('web/src/v2/cards/strings.ts#CARDS', CARDS_BASE)

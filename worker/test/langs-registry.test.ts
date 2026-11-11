@@ -90,12 +90,13 @@ describe('the registry', () => {
       if (l.quranencUnlisted) for (const k of l.quranencUnlisted) expect(k, l.code).not.toBe(l.quranenc)
     }
     // add-on 0072-add158 §1.6 (Talal, 8 November): Russian and Italian by the Rowad keys QuranEnc's API serves outside
-    // the list; Russian's other key stays unshown, and Italian's al-Mukhtasar stays kept, not shown (CLAUDE.md §2 ط)
+    // the list; Russian's other key stays unshown. Italian's al-Mukhtasar, kept since reply 0031-add14, is shown since
+    // add-on 0072-add160 §أ1 (Talal, 11 November: al-Mukhtasar first in each language)
     const ru = LANG_REGISTRY.find((l) => l.code === 'ru')!
     expect([ru.meanings, ru.quranenc, ru.status]).toEqual(['quranenc', 'russian_rwwad', 'built'])
     expect(ru.quranencUnlisted).toEqual(['russian_aboadel'])
     const it_ = LANG_REGISTRY.find((l) => l.code === 'it')!
-    expect([it_.meanings, it_.quranenc, it_.mokhtasar, it_.status]).toEqual(['quranenc', 'italian_rwwad', null, 'built'])
+    expect([it_.meanings, it_.quranenc, it_.mokhtasar, it_.status]).toEqual(['quranenc', 'italian_rwwad', 'italian_mokhtasar', 'built'])
     expect(LANG_REGISTRY.filter((l) => l.status === 'waiting').map((l) => l.code)).toEqual([])
   })
 

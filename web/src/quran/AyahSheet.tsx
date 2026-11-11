@@ -536,7 +536,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                         {listenTafsir(muyassar)}
                         {sourceOf(muyassar)}
                         <ExplainBox id={id} sourceName={t.tafsirMuyassar} sourceUrl={muyassar.url} />
-                        <ReviewedBox id={id} sourceUrl={muyassar.url} />
+                        <ReviewedBox id={id} sourceUrl={muyassar.url} meaning={lang !== 'ar' ? p?.meaning : null} />
                       </div>
                     )
                   )}

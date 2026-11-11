@@ -1,0 +1,18 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "rw",
+ "meaning": {
+  "source": "quranenc",
+  "key": "kinyarwanda_assoc",
+  "version": "1.0.5",
+  "translator": "Rwanda Muslim Association"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 221
+ },
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

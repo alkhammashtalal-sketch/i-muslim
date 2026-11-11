@@ -63,19 +63,22 @@ async function longSet(page: Page) {
       await draw.loadFonts(deck)
       const problems: string[] = []
       const counts: Record<string, number> = {}
-      for (const style of ['mamluk', 'tashjir'])
+      const left: string[] = []
+      // «المخطوطة» too (add-on 0072-add162 §2): the design the builder draws a set in when the art's frame cannot hold
+      // it at the least sizes; there nothing is ever left out
+      for (const style of ['mamluk', 'tashjir', 'manuscript'])
         for (const shape of ['post', 'story', 'square']) {
           const pages = draw.layoutFor(deck, shape, deck.sections, style)
           for (const sec of deck.sections) {
             const pcs = pages.flatMap((pg: any) => (pg.kind === 'body' && pg.section.id === sec.id ? pg.pieces.map((x: any) => x.text) : []))
             counts[`${style} ${shape} ${sec.id}`] = pages.filter((pg: any) => pg.kind === 'body' && pg.section.id === sec.id).length
-            if (!pcs.length) problems.push(`${style} ${shape} ${sec.id}: left out`)
+            if (!pcs.length) (style === 'manuscript' ? problems : left).push(`${style} ${shape} ${sec.id}: left out`)
             else if (pcs.join('') !== sec.blocks[0].text) problems.push(`${style} ${shape} ${sec.id}: not whole`)
           }
           const first = pages.find((pg: any) => pg.kind === 'body' && pg.section.id === 'hadith')
           if (first && first.pieces[0].text.length <= model.isnadEnd(h.text)) problems.push(`${style} ${shape}: the isnad alone on its first card`)
         }
-      return { problems, counts, hadithLength: h.text.length, isnad: h.text.slice(0, model.isnadEnd(h.text)) }
+      return { problems, left, counts, hadithLength: h.text.length, isnad: h.text.slice(0, model.isnadEnd(h.text)) }
     },
     { deep: deepest.readings },
   )
@@ -86,7 +89,8 @@ test('the longest texts in «النجمة المملوكية» and «تشجير�
   const r = await longSet(page)
   expect(r.hadithLength).toBeGreaterThan(10_000)
   expect(r.problems).toEqual([])
-  test.info().annotations.push({ type: 'cards', description: JSON.stringify(r.counts) })
+  // what the art's frames cannot hold at the least sizes (add-on 0072-add162 §1), drawn in «المخطوطة» by the builder
+  test.info().annotations.push({ type: 'cards', description: JSON.stringify(r.counts) }, { type: 'left out', description: r.left.join('; ') || '-' })
   const m = await page.evaluate(illCheck, { styles: ['mamluk', 'tashjir'], shapes: [...SHAPES], all: true })
   const problems: string[] = []
   for (const f of m.forms)

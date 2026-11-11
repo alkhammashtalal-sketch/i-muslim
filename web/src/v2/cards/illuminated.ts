@@ -12,6 +12,7 @@
 // The three sizes take the same cartouche at the same scale, the crop taller or shorter around it (the story shows
 // more of the frames above and below it, the square fewer): the text room is the same in the three.
 import type { Shape, Style } from './model'
+import { STORY_SAFE } from './legible'
 
 /** The designs drawn from the art, every text inside the work's own frame: the two of r3, and the five of r7
  *  (add-on 0072-add107 §1, ./designs-r7.ts). */
@@ -71,9 +72,13 @@ export const ART: Record<'tadhhib' | 'goldleaf', Art> = {
     origin: [1530, 4388],
     scale: 1.68,
     shapes: { post: { sy: 154.857, dy: 0 }, story: { sy: 0, dy: 260 }, square: { sy: 249.571, dy: -159 } },
-    body: { x0: 96, x1: 741, top: 488, bottom: 896 },
+    // the body's foot above the leaf's lower dark speck (848–856): at the least sizes (add-on 0072-add162 §1) a block
+    // that fills the frame has no room to move off it, and a source line on it measured 3.4:1
+    body: { x0: 96, x1: 741, top: 488, bottom: 842 },
     crown: { cx: 307, y0: 428, y1: 464, w: 104 },
-    foot: { cx: 316, y0: 944, y1: 974, w: 111 },
+    // 4 px more above and below than r3's band (still the lobe's gold): «مسلم» at the app name's least size, 31 px
+    // (add-on 0072-add162 §1), is 36 px of ink
+    foot: { cx: 316, y0: 940, y1: 978, w: 111 },
     specks: [
       { x: 360, y: 848 },
       { x: 424, y: 528 },
@@ -117,7 +122,7 @@ export const R7: Partial<Record<IllStyle, (shape: Shape, W: number, H: number) =
 
 export function illShape(style: IllStyle, shape: Shape, W: number, H: number): IllShape {
   const r7 = R7[style]
-  if (r7) return r7(shape, W, H)
+  if (r7) return shape === 'story' ? storySafe(r7(shape, W, H), H) : r7(shape, W, H)
   const a = ART[style as 'tadhhib' | 'goldleaf']
   const { sy, dy } = a.shapes[shape]
   const r = (x: Rect): Rect => ({ x0: x.x0, x1: x.x1, top: x.top + dy, bottom: x.bottom + dy })
@@ -143,3 +148,28 @@ export const illSizes = (style: IllStyle): IllSizes => ILL_SIZES[style] ?? ILL_S
 /** Whether a line is written in Katibeh: Arabic script (Arabic, Urdu: Katibeh has their letters) with no Latin,
  *  Bengali or Devanagari letter in it; any other line in the interface's face (add-on 0072-add104 §1.3). */
 export const katibehFor = (t: string) => /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/.test(t) && !/[A-Za-zÀ-ɏऀ-ॿঀ-৿]/.test(t)
+
+/** The story's text kept out of the apps' bands (add-on 0072-add162 §1, ./legible.ts STORY_SAFE): the art as it is, its
+ *  text frame cut to the band between them, and a slot (the number, the app's name) that lies in a band moved inside
+ *  the frame, at its top or its foot, the frame shorter by it. The two designs of r3 lie inside the band already. */
+export function storySafe(x: IllShape, H: number): IllShape {
+  const top = STORY_SAFE.top + 6
+  const bottom = H - STORY_SAFE.bottom - 6
+  const body = { ...x.body, top: Math.max(x.body.top, top), bottom: Math.min(x.body.bottom, bottom) }
+  const out = (sl: Slot) => sl.y0 < top || sl.y1 > bottom
+  const SLOT = 40
+  const GAP = 14
+  const w = Math.min(body.x1 - body.x0, 340)
+  const cx = (body.x0 + body.x1) / 2
+  let crown = x.crown
+  let foot = x.foot
+  if (out(crown)) {
+    crown = { cx, y0: body.top, y1: body.top + SLOT, w }
+    body.top += SLOT + GAP
+  }
+  if (out(foot)) {
+    foot = { cx, y0: body.bottom - SLOT, y1: body.bottom, w }
+    body.bottom -= SLOT + GAP
+  }
+  return { ...x, body, crown, foot, specks: x.specks.filter((k) => k.y0 >= body.top && k.y1 <= body.bottom) }
+}

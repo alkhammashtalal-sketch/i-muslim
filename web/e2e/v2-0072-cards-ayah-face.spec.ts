@@ -111,10 +111,14 @@ test('the marks over the Mushaf: the 6,236 ayat in the ten designs, every line i
     left.push(...r.left)
   }
   test.info().annotations.push({ type: 'lines', description: String(lines) }, { type: 'left out', description: left.join('; ') || '-' })
-  console.log(`marks: ${lines} lines checked; left out (no card holds a part): ${left.join('; ') || 'none'}`)
+  const byStyle = left.reduce<Record<string, number>>((a, w) => ((a[w.split(' ')[0]] = (a[w.split(' ')[0]] ?? 0) + 1), a), {})
+  console.log(`marks: ${lines} lines checked; ayat no card of a design holds at the least sizes: ${JSON.stringify(byStyle)}`)
   expect(bad).toEqual([])
-  // an ayah no card holds is left out of its set with its line, never cut elsewhere: a handful in the smallest frames
-  expect(left.length).toBeLessThan(10)
+  // Add-on 0072-add162 §1: no text under its least size (45 px for the ayah), so in the seven designs drawn from the art
+  // (their frames from 422 × 327 px) an ayah whose part between two waqf marks is longer than the frame holds is never
+  // cut elsewhere: the builder draws its set in the first design that holds it (CardsSheet). The three first designs
+  // hold every ayah of the Mushaf.
+  expect(left.filter((w) => /^(manuscript|paper|geometry) /.test(w))).toEqual([])
 })
 
 // Add-on 0072-add158 §2.5: the marks over the Mushaf in the ten designs at the three sizes, each card at the size it is
@@ -298,7 +302,10 @@ for (const style of MARK_STYLES)
       if (process.env.MARKS_OUT) fs.appendFileSync(process.env.MARKS_OUT, `${JSON.stringify(part)}\n`)
       console.log(`marks drawn ${style} ${shape}: ${JSON.stringify(part)}`)
       expect(bad).toEqual([])
-      expect(left.length).toBeLessThan(10)
+      // add-on 0072-add162 §1: at the least sizes an ayah whose part between two waqf marks is longer than a frame holds
+      // is never cut elsewhere, and the builder draws its set in the first design that holds it (CardsSheet). The three
+      // first designs hold all but a handful (manuscript square: al-Nisa 23, which «الورق» holds); the art's frames fewer.
+      if (['manuscript', 'paper', 'geometry'].includes(style)) expect(left.length).toBeLessThan(10)
     })
 
 test('Ayat al-Kursi as drawn, the ten designs at the three sizes: Ver13, word for word, its lines 10 px apart (add-on 0072-add114 §3)', async ({ page }) => {

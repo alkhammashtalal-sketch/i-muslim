@@ -353,7 +353,7 @@
    },
    "termsUrl": "https://quranenc.com/ar/home/api",
    "versionFrom": "mukhtasar",
-   "langs": ["as", "az", "bn", "bs", "es", "fa", "ff", "fr", "hi", "id", "ja", "km", "ku", "ky", "ml", "ps", "si", "sr", "ta", "te", "th", "tl", "tr", "ug", "uz", "vi", "zh"],
+   "langs": ["as", "az", "bn", "bs", "es", "fa", "ff", "fr", "hi", "id", "it", "ja", "km", "ku", "ky", "ml", "ps", "si", "sr", "ta", "te", "th", "tl", "tr", "ug", "uz", "vi", "zh"],
    "fetched": ["2026-10-13"],
    "site": "https://quranenc.com/ar/home"
   },

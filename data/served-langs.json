@@ -1919,14 +1919,13 @@
    },
    "dir": "ltr",
    "badges": [
-    "no-tafsir",
     "some-hadith-ar"
    ],
    "meanings": {
     "rows": 6236,
     "source": "quranenc.com (ط): italian_rwwad v1.0.2"
    },
-   "mukhtasar": null,
+   "mukhtasar": "italian_mokhtasar",
    "hadith": {
     "rows": 275,
     "explained": 275,

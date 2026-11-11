@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
+import type { Meaning } from '../../../shared/api'
 import { Rose } from '../components/Ornaments'
 import { useI18n } from '../i18n'
 import { fmt } from '../quran/format'
-import { quranEncUrl } from '../quran/meaning-credit'
+import { namedTranslator, quranEncUrl } from '../quran/meaning-credit'
 import { getMukhtasar, type Mukhtasar } from '../quran/mukhtasar'
 import { getReviewed, type Reviewed } from '../quran/reviewed'
+import { tafsirPlace, translatorFootnotes, type Footnotes } from '../quran/tafsir-place'
 import { contentDir } from '../v2/lang/served'
 import './trust.css'
 import { numberLocale } from '../i18n/digits'
@@ -15,8 +17,13 @@ import { numberLocale } from '../i18n/digits'
  *  Al-Mukhtasar in the reader's language comes first when the server has it: from QuranEnc under its published terms
  *  (reply 0031-add14 §3), credited «المختصر في تفسير القرآن الكريم · مركز تفسير للدراسات القرآنية · موسوعة القرآن
  *  الكريم، الإصدار X» with its link, not labelled machine translation (the publisher's own translation); otherwise
- *  the reviewed translation of al-Muyassar. */
-export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string }) {
+ *  the reviewed translation of al-Muyassar.
+ *  Since add-on 0072-add160 §أ1 (Talal's order: al-Mukhtasar, else a QuranEnc translation's human footnotes, else
+ *  al-Muyassar translated): where the language has no al-Mukhtasar, the footnotes of its QuranEnc meaning on this ayah
+ *  (`meaning`, as the panel received it) come first, verbatim, credited «الحواشي · <translator>» with the
+ *  encyclopedia's version and the translation's link; the reviewed translation of al-Muyassar follows where there is
+ *  one (quran/tafsir-place.ts). */
+export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?: string; meaning?: Meaning | null }) {
   // Al-Mukhtasar in the content language (reply 0033 §أ1); the reviewed translation of al-Muyassar in the interface's.
   const { t, lang, content } = useI18n()
   const key = `${id}|${lang}|${content}`
@@ -33,7 +40,10 @@ export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string 
 
   const r = found?.key === key ? found.r : null
   const mx = found?.key === key ? found.mx : null
-  if (!r && !mx) return null
+  // The footnotes count once the server has answered for al-Mukhtasar, so the button never flickers.
+  const fn: Footnotes | null = found?.key === key && meaning?.lang === content ? translatorFootnotes(meaning) : null
+  const shown = tafsirPlace({ mukhtasar: !!mx, footnotes: !!fn, reviewed: !!r })
+  if (!shown.length) return null
   if (openKey !== key)
     return (
       <button type="button" className="btn explain-btn" onClick={() => setOpenKey(key)}>
@@ -41,7 +51,7 @@ export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string 
         {t.explainMine}
       </button>
     )
-  if (mx)
+  if (shown[0] === 'mukhtasar' && mx)
     return (
       <section className="explain-box" aria-label={t.mukhtasarTitle}>
         <p className="section-label explain-title">{t.mukhtasarTitle}</p>
@@ -59,10 +69,23 @@ export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string 
         )}
       </section>
     )
-  if (!r) return null
+  const notes = fn && shown.includes('footnotes') && (
+    <section className="explain-box translator-notes" aria-label={`${t.meaningFootnotes} · ${namedTranslator(fn) ?? fn.translator}`} data-testid="translator-footnotes">
+      <p className="section-label explain-title">
+        {t.meaningFootnotes} · <bdi>{namedTranslator(fn) ?? fn.translator}</bdi>
+      </p>
+      <p className="explanation" lang={fn.lang} dir={contentDir(fn.lang)}>
+        {fn.text}
+      </p>
+      <a className="text-link" href={quranEncUrl(fn.source_key, lang)} target="_blank" rel="noopener noreferrer">
+        {fmt(t.quranEncEdition, { v: fn.version ?? '' })}
+      </a>
+    </section>
+  )
+  if (!r) return notes || null
   // Gregorian named: Thai's own default is the Buddhist era (2569 for 2026)
   const date = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${r.reviewed_at}T12:00:00`))
-  return (
+  const reviewed = (
     <section className="explain-box" aria-label={t.reviewedTitle}>
       <p className="section-label explain-title">{t.reviewedTitle}</p>
       <div className="badges">
@@ -78,5 +101,13 @@ export function ReviewedBox({ id, sourceUrl }: { id: string; sourceUrl?: string 
         </a>
       )}
     </section>
+  )
+  return notes ? (
+    <>
+      {notes}
+      {reviewed}
+    </>
+  ) : (
+    reviewed
   )
 }

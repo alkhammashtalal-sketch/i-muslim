@@ -1,0 +1,121 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "yo",
+ "meaning": {
+  "source": "quranenc",
+  "key": "yoruba_mikail",
+  "version": "1.0.10",
+  "translator": "Abu Rahimah Mikael"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 894
+ },
+ "hadith": {
+  "rows": 406,
+  "explained": 406,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": {
+  "meaning": {
+   "human": 6236,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "wbw": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 6236,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "tafsir": {
+   "human": 894,
+   "machine": 0,
+   "englishOnly": 5342,
+   "arabicOnly": 0,
+   "absent": 0
+  },
+  "hadithText": {
+   "human": 406,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 3167,
+   "absent": 0
+  },
+  "hadithMore": {
+   "human": 1617,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 18780,
+   "absent": 0
+  },
+  "adhkar": {
+   "human": 77,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 351,
+   "absent": 0
+  },
+  "names": {
+   "human": 99,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 1222,
+   "absent": 0
+  },
+  "salaf": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 0,
+   "absent": 26
+  },
+  "lessons": {
+   "human": 0,
+   "machine": 355,
+   "englishOnly": 148,
+   "arabicOnly": 137,
+   "absent": 0
+  },
+  "fasting": {
+   "human": 4,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 43,
+   "absent": 0
+  },
+  "fatwas": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 16,
+   "absent": 0
+  },
+  "ask": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 411,
+   "absent": 0
+  },
+  "cards": {
+   "human": 0,
+   "machine": 0,
+   "englishOnly": 0,
+   "arabicOnly": 3670,
+   "absent": 0
+  },
+  "extras": {
+   "human": 2,
+   "machine": 107,
+   "englishOnly": 3,
+   "arabicOnly": 13,
+   "absent": 0
+  }
+ }
+}

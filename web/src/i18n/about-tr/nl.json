@@ -1,0 +1,18 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "nl",
+ "meaning": {
+  "source": "quranenc",
+  "key": "dutch_center",
+  "version": "2.0.10",
+  "translator": "Rowwad Translation Center"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 184
+ },
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}
