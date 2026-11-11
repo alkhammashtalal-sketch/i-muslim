@@ -17,6 +17,20 @@ public class WidgetBridgePlugin: CAPPlugin, CAPBridgedPlugin {
     static let group = "group.com.alkhammashtalal.imuslim"
     static let file = "widgets.json"
 
+    /// The clock, the time zone or the day changed (MuslimBackground.timeChanged; add-on 0072-add163 §٥, idea #2): the
+    /// page plans its notifications and writes the widgets' data again (web/src/native/time-watch.ts), as on Android.
+    private var clock: NSObjectProtocol?
+
+    override public func load() {
+        clock = NotificationCenter.default.addObserver(forName: MuslimBackground.timeChangedNotification, object: nil, queue: .main) { [weak self] _ in
+            self?.bridge?.triggerWindowJSEvent(eventName: "muslim:timechange")
+        }
+    }
+
+    deinit {
+        if let c = clock { NotificationCenter.default.removeObserver(c) }
+    }
+
     private var url: URL? {
         FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: Self.group)?.appendingPathComponent(Self.file)
     }

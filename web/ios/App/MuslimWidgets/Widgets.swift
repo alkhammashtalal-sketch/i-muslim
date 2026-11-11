@@ -130,6 +130,13 @@ struct MuslimProvider: TimelineProvider {
         switch schedule {
         case .tasbih:
             policy = .never                                         // the intent and the app reload it
+        case .prayer:
+            // Built again just after the next prayer (add-on 0072-add163 §٥, idea #2: never a stale time), from the file
+            // as it is then; the entries still run past it (Apple's «Keeping a widget up to date», WidgetKit's
+            // documentation: «generate a timeline for as many future dates as possible»), so a reload the system puts
+            // off never leaves a past prayer shown as the next. (No address here: the extension holds none.)
+            let prayers = data?.days.flatMap { $0.times.filter { $0.prayer }.map { $0.at } } ?? []
+            policy = .after(Date(ms: WidgetReload.after(prayers: prayers, entries: dates.map { $0.ms }, now: now.ms)))
         default:
             if let last = dates.last, last > now {
                 policy = .after(last)
@@ -194,6 +201,17 @@ struct MuslimProvider: TimelineProvider {
         }
         let sorted = Array(Set(out)).sorted()
         return sorted.prefix(120).map { Date(ms: $0) }
+    }
+}
+
+/// When a prayer widget's timeline is built again (add-on 0072-add163 §٥, idea #2): a second after the next of the five
+/// prayers; with none ahead in the file, after its last entry; else in six hours. In ms since 1970, plain numbers so it
+/// is checked on the Mac as it is (worker/test/widgets-stable-0072-add163.test.ts).
+enum WidgetReload {
+    static func after(prayers: [Double], entries: [Double], now: Double) -> Double {
+        if let next = prayers.filter({ $0 > now }).min() { return next + 1000 }
+        if let last = entries.max(), last > now { return last }
+        return now + 6 * 3_600_000
     }
 }
 

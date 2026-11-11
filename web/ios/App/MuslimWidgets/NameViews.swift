@@ -525,7 +525,7 @@ struct NamePageContent: View {
                 .foregroundColor(muted)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
-                .environment(\.layoutDirection, m.lang == "ur" ? .rightToLeft : .leftToRight)
+                .environment(\.layoutDirection, MWFallback.rtlLangs.contains(m.lang) ? .rightToLeft : .leftToRight)
             Text(m.source)
                 .font(MWFont.plex(9.5 * s))
                 .foregroundColor(muted)

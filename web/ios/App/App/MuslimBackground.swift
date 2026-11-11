@@ -1,6 +1,7 @@
 import BackgroundTasks
 import Foundation
 import UIKit
+import WidgetKit
 
 // Keeping «منبّه الفجر» and «عدّاد الصلاة القادمة» right while the app is closed (add-on 0072-add34 §ب6, §ب7): one
 // background app refresh (BGAppRefreshTask; Info.plist: UIBackgroundModes «fetch» and BGTaskSchedulerPermittedIdentifiers,
@@ -29,6 +30,42 @@ enum MuslimBackground {
         NotificationCenter.default.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in
             Task { await refresh() }
         }
+        // Never a stale time (add-on 0072-add163 §٥, idea #2): the clock, the time zone or the day changing, and the first
+        // launch of a new version, rebuild every widget's timeline and control, set the alarms again, and tell the page
+        // (WidgetBridgePlugin: «muslim:timechange»), which plans the notifications and writes the widgets' data again.
+        //   significantTimeChangeNotification: «a change to a new day (midnight), a carrier time update, or a change to,
+        //   or from, daylight savings time» (https://developer.apple.com/documentation/uikit/uiapplication/significanttimechangenotification);
+        //   one that comes while the app is suspended is delivered when it returns.
+        //   NSSystemTimeZoneDidChange: the phone's time zone changed, as after a flight
+        //   (https://developer.apple.com/documentation/foundation/nsnotification/name/1387547-nssystemtimezonedidchange).
+        // No location is read here: the place is the one the app keeps (a located one is read again only by the page,
+        // in the foreground, with the permission it already has; web/src/daily/location.ts).
+        for name in [UIApplication.significantTimeChangeNotification, Notification.Name.NSSystemTimeZoneDidChange] {
+            NotificationCenter.default.addObserver(forName: name, object: nil, queue: .main) { _ in timeChanged() }
+        }
+        if newBuild() { timeChanged() }
+    }
+
+    /// Posted for the page after the clock, the zone or the day changed (WidgetBridgePlugin hands it on).
+    static let timeChangedNotification = Notification.Name("MuslimTimeChanged")
+
+    /// The widgets, the controls and the alarms follow the new time at once; the page is told.
+    static func timeChanged() {
+        if #available(iOS 14.0, *) { WidgetCenter.shared.reloadAllTimelines() }
+        if #available(iOS 18.0, *) { ControlCenter.shared.reloadAllControls() }
+        Task { await refresh() }
+        NotificationCenter.default.post(name: timeChangedNotification, object: nil)
+    }
+
+    /// The first launch of a new version (or of the app): what an older version left (its timelines, its alarms) is
+    /// rebuilt once from this one's code. The version and build are kept on the device.
+    static func newBuild(_ defaults: UserDefaults = .standard) -> Bool {
+        let info = Bundle.main.infoDictionary
+        let now = "\(info?["CFBundleShortVersionString"] as? String ?? "") (\(info?["CFBundleVersion"] as? String ?? ""))"
+        let key = "muslim.build.v1"
+        if defaults.string(forKey: key) == now { return false }
+        defaults.set(now, forKey: key)
+        return true
     }
 
     /// The work itself: the alarms' days ahead, and the end of a countdown whose time has come; then the next refresh.
