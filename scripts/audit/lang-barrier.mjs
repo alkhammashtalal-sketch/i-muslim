@@ -686,8 +686,10 @@ export async function audit(opts = {}) {
         }
       }
     }
-    // reciters (web/src/config/recitation.json, reciter-names.json): the language's names, else English
-    const rec = readJson(P('web/src/config/recitation.json')).reciters
+    // reciters (web/src/config/recitation.json and recitation-more.json, the ones added in 1.3 by add-on 0072-add160 §ب3;
+    // reciter-names.json): the language's names, else English
+    const moreRec = has(P('web/src/config/recitation-more.json')) ? readJson(P('web/src/config/recitation-more.json')).reciters : []
+    const rec = [...readJson(P('web/src/config/recitation.json')).reciters, ...moreRec]
     const rn = readJson(P('web/src/config/reciter-names.json')).names
     for (const l of LANGS.filter(nonLatin)) {
       let n = 0

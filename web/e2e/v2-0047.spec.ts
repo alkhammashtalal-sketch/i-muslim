@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/recitation.json' with { type: 'json' }
+import { ALL_RECITERS } from './helpers/all-reciters'
 import { SOURCES_UI } from '../src/v2/sources/strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 
@@ -29,9 +30,10 @@ test.describe('§1 the reciters\' photos', () => {
   test('«القرّاء»: a photo for each reciter in PHOTOS, filling a 48 px circle; the initial for the others', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 1100 })
     await page.goto('/quran/reciters?lang=ar')
-    await expect(page.locator('.rd-reciter')).toHaveCount(config.reciters.length)
+    await expect(page.locator('.rd-reciter')).toHaveCount(ALL_RECITERS.length)
     for (const r of config.reciters) {
-      const avatar = page.locator('.rd-reciter', { hasText: r.name.ar }).locator('.rd-avatar')
+      // In «كل القرّاء»: another recording of the same name is in «تلاوة السورة كاملة» (add-on 0072-add160 §ب3).
+      const avatar = page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: r.name.ar }).locator('.rd-avatar')
       if (PHOTOS.includes(r.read)) {
         const img = avatar.locator('img')
         await expect(img).toHaveCount(1)

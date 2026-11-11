@@ -178,11 +178,11 @@ describe('the registry (data/sources.json)', () => {
     const files = fs.readdirSync(dir).sort()
     expect(files).toEqual([
       'abdulaziz-alahmad.jpg', 'abdulbasit-abdulsamad.jpg', 'abdulrahman-alsudais.jpg', 'ahmad-alajmi.jpg', 'ahmad-nauina.jpg', 'mishary-alafasy.jpg',
-      'nasser-alqatami.jpg', 'saber-abdulhakam.jpg', 'shirazad-taher.jpg', 'yasser-aldosari.jpg',
+      'muhammad-alminshawi.jpg', 'nasser-alqatami.jpg', 'saber-abdulhakam.jpg', 'shirazad-taher.jpg', 'yasser-aldosari.jpg',
     ])
     for (const f of files) expect(avatar).toContain(`'./photos/${f}'`)
     const map = avatar.match(/RECITER_PHOTOS[^=]*= \{([^}]*)\}/)![1].replace(/\s+/g, ' ').trim()
-    expect(map).toBe('86: qatami, 54: sudais, 123: afasy, 5: ajmi, 92: dosari, 53: basit, 9: nauina, 38: taher, 39: abdulhakam, 55: alahmad,')
+    expect(map).toBe('86: qatami, 54: sudais, 123: afasy, 5: ajmi, 92: dosari, 53: basit, 9: nauina, 38: taher, 39: abdulhakam, 55: alahmad, 112: minshawi,')
     const qatami = byId('photo-alqatami')
     expect(qatami.licence).toEqual({ name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' })
     expect((qatami.credit as Record<string, string>).ar).toBe('أيمن ذو الغنى، CC BY-SA 4.0، عبر ويكيميديا كومنز')

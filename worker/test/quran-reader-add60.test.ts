@@ -126,9 +126,10 @@ describe('§6 the reciters', () => {
       expect(sizes[String(r.read)], String(r.read)).toHaveLength(114)
       expect(r.name.ar.trim(), String(r.read)).not.toBe('')
     }
-    // No timing folder of a reciter not on the list.
+    // No timing folder of a reciter not on the list (with those added in 1.3 that have timed suras, add-on 0072-add160 §ب3).
+    const more = (JSON.parse(read('web/src/config/recitation-more.json')) as { reciters: { read: number; suras: number[] }[] }).reciters.filter((r) => r.suras.length)
     const dirs = fs.readdirSync(path.join(ROOT, 'web/public/recitation')).filter((d) => /^\d+$/.test(d)).map(Number).sort((a, b) => a - b)
-    expect(dirs).toEqual(config.reciters.map((r) => r.read).sort((a, b) => a - b))
+    expect(dirs).toEqual([...config.reciters, ...more].map((r) => r.read).sort((a, b) => a - b))
   })
   it('the audio stays mp3quran’s, from the one origin the CSP allows', () => {
     expect(config.origins).toEqual(['https://cdn.mp3quran.net'])

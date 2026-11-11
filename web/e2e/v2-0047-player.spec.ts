@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/recitation.json' with { type: 'json' }
+import { ALL_RECITERS } from './helpers/all-reciters'
 import { PLAYER } from '../src/v2/reading/player-strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 
@@ -181,7 +182,7 @@ test('«تغيير القارئ» in the sheet: the reciters with their photos; 
   await sheet.locator('.np-main').click()
   await sheet.getByRole('button', { name: ar.changeReciter }).click()
   const picker = page.locator('dialog.sheet[open]', { has: page.locator('.np-picker') })
-  await expect(picker.locator('.np-pick')).toHaveCount(config.reciters.length)
+  await expect(picker.locator('.np-pick')).toHaveCount(ALL_RECITERS.length)
   await expect(picker.locator('.np-pick .rd-avatar img')).toHaveCount(6) // 0054-add1 and 0055-add1: every reciter
   await picker.locator('.np-pick', { hasText: qatami.name.ar }).click()
   await expect(sheet.locator('.np-name')).toHaveText(qatami.name.ar)
