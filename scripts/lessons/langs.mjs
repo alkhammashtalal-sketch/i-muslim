@@ -30,6 +30,16 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const PROCESSED = path.join(ROOT, 'data/processed')
 const OUT = path.join(ROOT, 'web/src/lessons/langs')
 export const LESSON_IDS = ['wudu', 'prayer']
+// «علّمني الصلاة», batch 2 (add-on 0072-add160 §ب6): the other prayers' own steps and HadeethEnc rows, bundled with the
+// prayer lesson; their hadiths are shown in the reader's language by the same file
+export const BATCH2 = 'web/src/lessons/prayer/prayers-batch-2.json'
+/** The lessons' data and batch 2's set, each { id, d } with d.hadith, d.steps (and d.quran, d.feet where they have them). */
+export function lessonSources() {
+  const out = LESSON_IDS.map((id) => ({ id, d: JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/lessons/${id}-data.json`), 'utf8')) }))
+  const b2 = path.join(ROOT, BATCH2)
+  if (fs.existsSync(b2)) out.push({ id: 'prayer-batch-2', d: JSON.parse(fs.readFileSync(b2, 'utf8')) })
+  return out
+}
 
 const sha16 = (text) => crypto.createHash('sha256').update(text, 'utf8').digest('hex').slice(0, 16)
 
@@ -45,8 +55,7 @@ export function registry() {
 /** Every ayah and hadith id the lessons show, every non-hadeeth excerpt (a part), by lesson. */
 export function lessonItems() {
   const ayat = new Set(), hadith = new Set(), parts = []
-  for (const id of LESSON_IDS) {
-    const d = JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/lessons/${id}-data.json`), 'utf8'))
+  for (const { id, d } of lessonSources()) {
     for (const q of Object.keys(d.quran ?? {})) ayat.add(q)
     for (const h of Object.keys(d.hadith)) hadith.add(h)
     const walk = (o, where) => {
@@ -125,7 +134,7 @@ export function langFile(L, items, mrows, hrows, english) {
   }
   for (const p of items.parts) count.parts[p.en ? 'en' : 'ar']++
   return {
-    _generated: { by: 'scripts/lessons/langs.mjs', from: 'data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json', addon: '0072-add160 §أ6' },
+    _generated: { by: 'scripts/lessons/langs.mjs', from: 'data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json, web/src/lessons/prayer/prayers-batch-2.json', addon: '0072-add160 §أ6' },
     lang: L.code,
     ayat,
     hadith,
@@ -136,7 +145,7 @@ export function langFile(L, items, mrows, hrows, english) {
 async function main() {
   const items = lessonItems()
   const english = new Set()
-  for (const id of LESSON_IDS) for (const [h, H] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/lessons/${id}-data.json`), 'utf8')).hadith)) if (H.en) english.add(h)
+  for (const { d } of lessonSources()) for (const [h, H] of Object.entries(d.hadith)) if (H.en) english.add(h)
   const mrows = meaningRows(items.ayat)
   const hrows = await hadithRows(items.hadith)
   fs.mkdirSync(OUT, { recursive: true })

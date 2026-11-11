@@ -623,6 +623,8 @@
     "web/src/lessons/prayer-data.json#steps.16.title/",
     "web/src/lessons/prayer/lesson.js#T/kicker.4",
     "web/src/lessons/prayer/prayers-batch-1.json#words.pos.after/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.28.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ks_after.title/",
     "web/src/lessons/prayer/template.js#WORDS.pos.after/"
    ]
   },
@@ -1292,6 +1294,14 @@
    ]
   },
   {
+   "k": "8490ade6",
+   "en": "Ibn Uthaymeen’s words, not a hadith",
+   "ar": "من كلام ابن عثيمين، لا من حديث",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/fromIU"
+   ]
+  },
+  {
    "k": "bc981983",
    "en": "Next",
    "ar": "التالي",
@@ -1413,6 +1423,14 @@
    "ar": "اختر صلاة أخرى",
    "ids": [
     "web/src/lessons/prayer/lesson.js#PRAYER_T/other"
+   ]
+  },
+  {
+   "k": "4bb78851",
+   "en": "Other prayers",
+   "ar": "صلوات أخرى",
+   "ids": [
+    "web/src/lessons/prayer/lesson.js#PRAYER_T/otherH"
    ]
   },
   {
@@ -2120,6 +2138,51 @@
    ]
   },
   {
+   "k": "3278a9d4",
+   "en": "The words of ‘Abdullah ibn Abi Awfa (may Allah be pleased with him)",
+   "ar": "من كلام عبد الله بن أبي أوفى رضي الله عنهما",
+   "ids": [
+    "web/src/lessons/prayer/prayers-2-texts.json#hadith.jz_after4.speaker/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.25.how.0.speaker/"
+   ]
+  },
+  {
+   "k": "29531bbf",
+   "en": "The words of Talhah ibn ‘Abdullah ibn ‘Awf",
+   "ar": "من كلام طلحة بن عبد الله بن عوف",
+   "ids": [
+    "web/src/lessons/prayer/prayers-2-texts.json#hadith.jz_fatiha.speaker/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.23.how.0.speaker/"
+   ]
+  },
+  {
+   "k": "afc4b626",
+   "en": "The words of ‘Abdur-Rahmān ibn Abi Layla, of Zayd ibn Arqam (may Allah be pleased with him)",
+   "ar": "من كلام عبد الرحمن بن أبي ليلى، عن زيد بن أرقم رضي الله عنه",
+   "ids": [
+    "web/src/lessons/prayer/prayers-2-texts.json#hadith.jz_five.speaker/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.25.how.2.speaker/"
+   ]
+  },
+  {
+   "k": "0922ac14",
+   "en": "As Abu Ghālib reports Anas (may Allah be pleased with him)",
+   "ar": "من رواية أبي غالب عن أنس رضي الله عنه",
+   "ids": [
+    "web/src/lessons/prayer/prayers-2-texts.json#hadith.jz_stand.speaker/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.22.how.3.speaker/"
+   ]
+  },
+  {
+   "k": "5e81fdea",
+   "en": "The words of Ibn ‘Abbās (may Allah be pleased with him and his father)",
+   "ar": "من كلام ابن عباس رضي الله عنهما",
+   "ids": [
+    "web/src/lessons/prayer/prayers-2-texts.json#hadith.sf_19.speaker/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.hadith.sf_19.speaker/"
+   ]
+  },
+  {
    "k": "a4f11516",
    "en": "The batch’s texts",
    "ar": "نصوص الدفعة",
@@ -2518,6 +2581,1192 @@
    "ids": [
     "web/src/lessons/prayer/prayers-batch-1.json#words.topic.women/",
     "web/src/lessons/prayer/template.js#WORDS.topic.women/"
+   ]
+  },
+  {
+   "k": "c7e76749",
+   "en": "Regular sunnah",
+   "ar": "السنن الرواتب",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.0.name/"
+   ]
+  },
+  {
+   "k": "74ad0ba4",
+   "en": "Two by two, before and after the obligatory prayers",
+   "ar": "ركعتان ركعتان، قبل الفرائض وبعدها",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.0.recite/"
+   ]
+  },
+  {
+   "k": "955a06ef",
+   "en": "Witr",
+   "ar": "الوتر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.1.name/"
+   ]
+  },
+  {
+   "k": "e1d0fcf7",
+   "en": "One rakah, or more in an odd number",
+   "ar": "ركعة واحدة، أو أكثر وترًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.1.recite/"
+   ]
+  },
+  {
+   "k": "45dd2904",
+   "en": "Rain (Istisqa’)",
+   "ar": "الاستسقاء",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.10.name/"
+   ]
+  },
+  {
+   "k": "49823523",
+   "en": "Two rakahs aloud, with supplication",
+   "ar": "ركعتان جهرًا، مع الدعاء",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.10.recite/"
+   ]
+  },
+  {
+   "k": "0d8bea43",
+   "en": "Traveller’s",
+   "ar": "المسافر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.11.name/"
+   ]
+  },
+  {
+   "k": "e557d9d2",
+   "en": "Four-rakah prayers as two, and joining",
+   "ar": "الرباعية ركعتان، ولك الجمع",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.11.recite/"
+   ]
+  },
+  {
+   "k": "b564001a",
+   "en": "Missed",
+   "ar": "الفائتة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.12.name/",
+    "web/src/lessons/prayer/template-2.js#name/"
+   ]
+  },
+  {
+   "k": "4fb99013",
+   "en": "Prayed when you remember it, as it is",
+   "ar": "تصليها حين تذكرها، كما هي",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.12.recite/",
+    "web/src/lessons/prayer/template-2.js#recite/"
+   ]
+  },
+  {
+   "k": "e8520723",
+   "en": "Night (Qiyam and Tarawih)",
+   "ar": "قيام الليل والتراويح",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.2.name/"
+   ]
+  },
+  {
+   "k": "0f3f2c7b",
+   "en": "Two by two, then the witr",
+   "ar": "ركعتان ركعتان، ثم الوتر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.2.recite/"
+   ]
+  },
+  {
+   "k": "0d814d4c",
+   "en": "Duha",
+   "ar": "الضحى",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.3.name/"
+   ]
+  },
+  {
+   "k": "783112c4",
+   "en": "Two rakahs or more",
+   "ar": "ركعتان أو أكثر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.3.recite/"
+   ]
+  },
+  {
+   "k": "e63c6dd8",
+   "en": "Mosque-greeting (Tahiyyat al-Masjid)",
+   "ar": "تحية المسجد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.4.name/"
+   ]
+  },
+  {
+   "k": "066d2a0c",
+   "en": "Two rakahs before you sit",
+   "ar": "ركعتان قبل أن تجلس",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.4.recite/"
+   ]
+  },
+  {
+   "k": "7a372b62",
+   "en": "Istikhara",
+   "ar": "الاستخارة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.5.name/"
+   ]
+  },
+  {
+   "k": "74bd3561",
+   "en": "Two rakahs, then the supplication",
+   "ar": "ركعتان، ثم الدعاء",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.5.recite/"
+   ]
+  },
+  {
+   "k": "c5a4e5f6",
+   "en": "Jumu‘a",
+   "ar": "الجمعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.6.name/"
+   ]
+  },
+  {
+   "k": "86d9f259",
+   "en": "Two rakahs aloud, after two sermons",
+   "ar": "ركعتان جهرًا، بعد خطبتين",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.6.recite/"
+   ]
+  },
+  {
+   "k": "a66c2a0a",
+   "en": "Eid",
+   "ar": "العيد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.7.name/"
+   ]
+  },
+  {
+   "k": "173806c0",
+   "en": "Two rakahs aloud, before the sermon",
+   "ar": "ركعتان جهرًا، قبل الخطبة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.7.recite/"
+   ]
+  },
+  {
+   "k": "9dab0bc7",
+   "en": "Funeral (Janazah)",
+   "ar": "الجنازة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.8.name/"
+   ]
+  },
+  {
+   "k": "4fcb1bc1",
+   "en": "Four takbirs, standing",
+   "ar": "أربع تكبيرات وأنت قائم",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.8.recite/"
+   ]
+  },
+  {
+   "k": "1e395274",
+   "en": "Eclipse (Kusuf)",
+   "ar": "الكسوف",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.9.name/"
+   ]
+  },
+  {
+   "k": "a190173c",
+   "en": "Two rakahs, each with two bowings",
+   "ar": "ركعتان، في كل ركعة ركوعان",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#prayers.9.recite/"
+   ]
+  },
+  {
+   "k": "9f3a6290",
+   "en": "The second batch’s texts",
+   "ar": "نصوص الدفعة الثانية",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.title/",
+    "web/src/lessons/prayer/template-2.js#textsStep2.return.title/"
+   ]
+  },
+  {
+   "k": "892deea5",
+   "en": "Twelve rakahs a day: two before Fajr, four before Dhuhr and two after it, two after Maghrib and two after Isha. You pray them two by two.",
+   "ar": "اثنتا عشرة ركعة في اليوم: ركعتان قبل الفجر، وأربع قبل الظهر، وركعتان بعدها، وركعتان بعد المغرب، وركعتان بعد العشاء. تصليها ركعتين ركعتين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.1.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_rw_what.do/"
+   ]
+  },
+  {
+   "k": "9d9b78c2",
+   "en": "The regular sunnahs",
+   "ar": "السنن الرواتب",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.1.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_rw_what.title/"
+   ]
+  },
+  {
+   "k": "9b3ced49",
+   "en": "Two rakahs or more, after the sun has risen until a little before Dhuhr, and best when the forenoon heat is strong.",
+   "ar": "ركعتان أو أكثر، بعد ارتفاع الشمس إلى ما قبل الظهر، وأفضلها حين يشتد حرّ الضحى.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.10.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_dh_what.do/"
+   ]
+  },
+  {
+   "k": "8fb669d9",
+   "en": "The Duha prayer and its time",
+   "ar": "صلاة الضحى ووقتها",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.10.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_dh_what.title/"
+   ]
+  },
+  {
+   "k": "e837f7a4",
+   "en": "When you enter the mosque, do not sit until you have prayed two rakahs, even while the imam is giving the Friday sermon.",
+   "ar": "إذا دخلت المسجد فلا تجلس حتى تصلي ركعتين، ولو كان الإمام يخطب يوم الجمعة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.11.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_th_what.do/"
+   ]
+  },
+  {
+   "k": "37ad56a7",
+   "en": "When you enter the mosque",
+   "ar": "إذا دخلت المسجد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.11.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_th_what.title/"
+   ]
+  },
+  {
+   "k": "5be8bc63",
+   "en": "When you intend something and are unsure of it, you pray two rakahs other than the obligatory prayer, then make the istikhara supplication.",
+   "ar": "إذا هممت بأمر وترددت فيه، صليت ركعتين من غير الفريضة، ثم دعوت بدعاء الاستخارة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.12.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_is_what.do/"
+   ]
+  },
+  {
+   "k": "0942406c",
+   "en": "When to seek guidance",
+   "ar": "متى تستخير",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.12.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_is_what.title/"
+   ]
+  },
+  {
+   "k": "653515e6",
+   "en": "Then you make this supplication as he taught it to his Companions, naming your need where it says “this matter”.",
+   "ar": "ثم تدعو بهذا الدعاء كما علّمه أصحابه، وتسمّي حاجتك في موضع «هذا الأمر».",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.13.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_is_dua.do/"
+   ]
+  },
+  {
+   "k": "994d27e3",
+   "en": "The istikhara supplication",
+   "ar": "دعاء الاستخارة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.13.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_is_dua.title/"
+   ]
+  },
+  {
+   "k": "8d25a7d5",
+   "en": "Two rakahs with the imam on Friday at the time of Dhuhr, after two sermons. It is obligatory on men.",
+   "ar": "ركعتان مع الإمام يوم الجمعة في وقت الظهر، بعد خطبتين. وهي واجبة على الرجال.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.14.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_what.do/"
+   ]
+  },
+  {
+   "k": "58b05e38",
+   "en": "The Jumu‘a prayer",
+   "ar": "صلاة الجمعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.14.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_what.title/"
+   ]
+  },
+  {
+   "k": "a21e8cde",
+   "en": "You bathe, use the siwak, put on perfume and go to the mosque early.",
+   "ar": "تغتسل، وتتسوّك، وتتطيّب، وتبكّر إلى المسجد.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.15.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_ready.do/"
+   ]
+  },
+  {
+   "k": "223d820d",
+   "en": "Before Jumu‘a",
+   "ar": "قبل الجمعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.15.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_ready.title/"
+   ]
+  },
+  {
+   "k": "81854a49",
+   "en": "You listen to the two sermons in silence and do not speak while the imam is speaking. If you come in while he speaks, you pray two rakahs and then sit.",
+   "ar": "تستمع للخطبتين وتنصت، ولا تتكلم والإمام يخطب. وإن دخلت وهو يخطب صليت ركعتين ثم جلست.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.16.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_khutba.do/"
+   ]
+  },
+  {
+   "k": "86ca50f9",
+   "en": "The sermon",
+   "ar": "الخطبة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.16.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_khutba.title/"
+   ]
+  },
+  {
+   "k": "5ff5af82",
+   "en": "After Jumu‘a you pray four rakahs, or two.",
+   "ar": "وبعد الجمعة تصلي أربع ركعات، أو ركعتين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.17.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_after.do/"
+   ]
+  },
+  {
+   "k": "5f181e37",
+   "en": "After Jumu‘a",
+   "ar": "بعد الجمعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.17.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jm_after.title/"
+   ]
+  },
+  {
+   "k": "393ec2f5",
+   "en": "Two rakahs with the imam on the day of Eid, before the sermon, with no prayer before or after them.",
+   "ar": "ركعتان مع الإمام يوم العيد، قبل الخطبة، ولا صلاة قبلهما ولا بعدهما.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.18.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_what.do/"
+   ]
+  },
+  {
+   "k": "d80ddaef",
+   "en": "The Eid prayer",
+   "ar": "صلاة العيد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.18.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_what.title/"
+   ]
+  },
+  {
+   "k": "9300643a",
+   "en": "On Eid al-Fitr you eat an odd number of dates before you go out; on al-Adha you do not eat until you have prayed. Everyone goes out, women too.",
+   "ar": "في عيد الفطر تأكل تمرات وترًا قبل أن تخرج، وفي الأضحى لا تأكل حتى تصلي. ويخرج الجميع، حتى النساء.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.19.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_before.do/"
+   ]
+  },
+  {
+   "k": "c35fb246",
+   "en": "Before you go out",
+   "ar": "قبل الخروج",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.19.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_before.title/"
+   ]
+  },
+  {
+   "k": "10432411",
+   "en": "The most constant of them is the sunnah of Fajr: two light rakahs once dawn is clear, reciting in them the surahs al-Kafirun and al-Ikhlas.",
+   "ar": "أوكدها سنة الفجر: ركعتان خفيفتان بعد أن يتبيّن الفجر، تقرأ فيهما سورتي الكافرون والإخلاص.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.2.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_rw_fajr.do/"
+   ]
+  },
+  {
+   "k": "4ce096f0",
+   "en": "The sunnah of Fajr",
+   "ar": "سنة الفجر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.2.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_rw_fajr.title/"
+   ]
+  },
+  {
+   "k": "9ef6a62a",
+   "en": "You follow your imam in them. We have not yet found a text in our sources on their number or their place.",
+   "ar": "تتابع فيها إمامك. ولم نجد بعدُ في مصادرنا نصًّا في عددها ولا في موضعها.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.20.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_takbir.do/"
+   ]
+  },
+  {
+   "k": "f1d0740b",
+   "en": "The takbirs of the Eid prayer",
+   "ar": "تكبيرات صلاة العيد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.20.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_takbir.title/"
+   ]
+  },
+  {
+   "k": "cd5bf979",
+   "en": "Then you listen to the sermon after the prayer.",
+   "ar": "ثم تستمع للخطبة بعد الصلاة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.21.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_khutba.do/"
+   ]
+  },
+  {
+   "k": "867d415c",
+   "en": "The sermon after the prayer",
+   "ar": "الخطبة بعد الصلاة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.21.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ed_khutba.title/"
+   ]
+  },
+  {
+   "k": "33dee56a",
+   "en": "The funeral prayer is four takbirs, standing, with no bowing or prostration. The imam stands at the head of a man and at the middle of a woman.",
+   "ar": "صلاة الجنازة أربع تكبيرات وأنت قائم، بلا ركوع ولا سجود. يقف الإمام عند رأس الرجل، وعند وسط المرأة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.22.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_what.do/"
+   ]
+  },
+  {
+   "k": "cab5d889",
+   "en": "The prayer over the deceased",
+   "ar": "الصلاة على الميت",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.22.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_what.title/"
+   ]
+  },
+  {
+   "k": "4bb85cbb",
+   "en": "You say the takbir, then seek refuge, say the basmala and recite al-Fatiha.",
+   "ar": "تكبّر، ثم تتعوّذ وتبسمل وتقرأ الفاتحة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.23.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_t1.do/"
+   ]
+  },
+  {
+   "k": "05e877ee",
+   "en": "The first takbir, then al-Fatiha",
+   "ar": "التكبيرة الأولى، ثم الفاتحة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.23.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_t1.title/"
+   ]
+  },
+  {
+   "k": "5d95cef5",
+   "en": "You say the takbir, then supplicate for the deceased. This supplication is among what has come to us.",
+   "ar": "تكبّر، ثم تدعو للميت. ومما ورد هذا الدعاء.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.24.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_t3.do/"
+   ]
+  },
+  {
+   "k": "fd54d0d6",
+   "en": "The third takbir, then supplication for the deceased",
+   "ar": "التكبيرة الثالثة، ثم الدعاء للميت",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.24.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_t3.title/"
+   ]
+  },
+  {
+   "k": "b1a3da29",
+   "en": "You say the fourth takbir, stand a little while in supplication, then say the salam.",
+   "ar": "تكبّر الرابعة، وتقف قليلًا تدعو، ثم تسلّم.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.25.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_t4.do/"
+   ]
+  },
+  {
+   "k": "d2884631",
+   "en": "The fourth takbir, then the salam",
+   "ar": "التكبيرة الرابعة، ثم التسليم",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.25.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_jz_t4.title/"
+   ]
+  },
+  {
+   "k": "8f6f0ce8",
+   "en": "When the sun or the moon is eclipsed, the call is made: the prayer gathers us. It is two rakahs, each with two recitations and two bowings, and you remember Allah and supplicate much until it clears.",
+   "ar": "إذا كسفت الشمس أو خسف القمر، يُنادى لها: الصلاة جامعة. وهي ركعتان، في كل ركعة قراءتان وركوعان، وتكثر معها الذكر والدعاء حتى ينكشف.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.26.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ks_what.do/"
+   ]
+  },
+  {
+   "k": "babd7496",
+   "en": "The eclipse prayer",
+   "ar": "صلاة الكسوف",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.26.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ks_what.title/"
+   ]
+  },
+  {
+   "k": "c8f86881",
+   "en": "After rising from the bowing you recite al-Fatiha and a long surah, shorter than the first recitation, then bow the second time.",
+   "ar": "بعد الرفع من الركوع تقرأ الفاتحة وسورة طويلة، أقصر من القراءة الأولى، ثم تركع الركوع الثاني.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.27.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ks_read2.do/"
+   ]
+  },
+  {
+   "k": "253bbf1b",
+   "en": "Then the imam admonishes and reminds the people.",
+   "ar": "ثم يعظ الإمام الناس ويذكّرهم.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.28.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ks_after.do/"
+   ]
+  },
+  {
+   "k": "69da06d9",
+   "en": "When rain is late and people are harmed, they go out humbly with the imam. He supplicates facing the qibla with his hands raised, turns his cloak, and leads them in two rakahs, reciting aloud.",
+   "ar": "إذا تأخر المطر وتضرر الناس، خرجوا مع الإمام متذللين، فيدعو مستقبل القبلة رافعًا يديه، ويحوّل رداءه، ويصلي بهم ركعتين يجهر فيهما بالقراءة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.29.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sq_what.do/"
+   ]
+  },
+  {
+   "k": "8badb4d8",
+   "en": "The prayer for rain",
+   "ar": "صلاة الاستسقاء",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.29.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sq_what.title/"
+   ]
+  },
+  {
+   "k": "99aff01a",
+   "en": "It is better to pray the voluntary prayers at home.",
+   "ar": "والأفضل أن تصلي النوافل في بيتك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.3.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_rw_home.do/"
+   ]
+  },
+  {
+   "k": "37284557",
+   "en": "Better at home",
+   "ar": "في البيت أفضل",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.3.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_rw_home.title/"
+   ]
+  },
+  {
+   "k": "3a964258",
+   "en": "This supplication is among what has come to us in asking for rain.",
+   "ar": "ومما ورد في الدعاء بالسقيا هذا الدعاء.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.30.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sq_dua.do/"
+   ]
+  },
+  {
+   "k": "72872419",
+   "en": "From the supplication for rain",
+   "ar": "من دعاء الاستسقاء",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.30.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sq_dua.title/"
+   ]
+  },
+  {
+   "k": "78cbdc1a",
+   "en": "When you travel you pray Dhuhr, Asr and Isha as two rakahs each; Fajr stays two and Maghrib three.",
+   "ar": "إذا سافرت صليت الظهر والعصر والعشاء ركعتين ركعتين، وتبقى الفجر ركعتين والمغرب ثلاثًا.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.31.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sf_qasr.do/"
+   ]
+  },
+  {
+   "k": "1393d426",
+   "en": "Shortening in travel",
+   "ar": "القصر في السفر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.31.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sf_qasr.title/"
+   ]
+  },
+  {
+   "k": "0efa3e3d",
+   "en": "You shorten once you have left your town, until you return to it.",
+   "ar": "تقصر إذا خرجت من بلدك، حتى ترجع إليه.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.32.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sf_when.do/"
+   ]
+  },
+  {
+   "k": "fa06a32d",
+   "en": "When you shorten",
+   "ar": "متى تقصر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.32.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sf_when.title/"
+   ]
+  },
+  {
+   "k": "738e2c6b",
+   "en": "In travel you may join Dhuhr and Asr, and Maghrib and Isha, in the time of either one.",
+   "ar": "ولك في السفر أن تجمع الظهر والعصر، والمغرب والعشاء، في وقت إحداهما.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.33.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sf_jam.do/"
+   ]
+  },
+  {
+   "k": "39c81bec",
+   "en": "Joining prayers",
+   "ar": "الجمع",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.33.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_sf_jam.title/"
+   ]
+  },
+  {
+   "k": "8277022c",
+   "en": "If you slept through a prayer or forgot it, pray it when you remember it.",
+   "ar": "إذا نمت عن صلاة أو نسيتها، فصلّها حين تذكرها.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.34.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_when.do/"
+   ]
+  },
+  {
+   "k": "5640d5b1",
+   "en": "When you remember it",
+   "ar": "حين تذكرها",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.34.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_when.title/"
+   ]
+  },
+  {
+   "k": "07b5366e",
+   "en": "You pray it as you would have in its time: aloud if it is recited aloud, quietly if quietly, and Fajr with its sunnah.",
+   "ar": "تصليها كما كنت تصليها في وقتها: الجهرية جهرًا، والسرية سرًّا، والفجر مع سنتها.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.35.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_how.do/"
+   ]
+  },
+  {
+   "k": "e669c0dc",
+   "en": "As you would have prayed it",
+   "ar": "كما كنت تصليها",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.35.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_how.title/"
+   ]
+  },
+  {
+   "k": "796608cd",
+   "en": "If you missed several prayers, you pray them all when you remember, in their order, and do not leave them for their times.",
+   "ar": "وإن فاتتك صلوات صليتها كلها حين تذكرها، بترتيبها، ولا تؤخرها إلى أوقاتها.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.36.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_order.do/"
+   ]
+  },
+  {
+   "k": "32a183d4",
+   "en": "In order",
+   "ar": "بالترتيب",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.36.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_order.title/"
+   ]
+  },
+  {
+   "k": "0dcfd0cf",
+   "en": "This is a matter that needs a fatwa for your case. The scholars’ words on it are below.",
+   "ar": "هذه مسألة تحتاج فتوى في حالتك. وأقوال أهل العلم فيها أدناه.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.37.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_amd.do/"
+   ]
+  },
+  {
+   "k": "6baacae9",
+   "en": "Prayers left on purpose, then repentance",
+   "ar": "من ترك صلوات عمدًا ثم تاب",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.37.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qd_amd.title/"
+   ]
+  },
+  {
+   "k": "5237c85b",
+   "en": "The witr is an emphasised sunnah. Its time is between the Isha prayer and dawn, and you make it the last of your prayers at night. Whoever hopes to wake at the end of the night delays it until then.",
+   "ar": "الوتر سنة مؤكدة، وقته بين صلاة العشاء وطلوع الفجر، وتجعله آخر صلاتك بالليل. ومن رجا أن يقوم آخر الليل أخّره إليه.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.4.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_what.do/"
+   ]
+  },
+  {
+   "k": "49b10068",
+   "en": "The witr and its time",
+   "ar": "الوتر ووقته",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.4.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_what.title/"
+   ]
+  },
+  {
+   "k": "87cf6664",
+   "en": "The least witr is one rakah, and you may pray it as three, five or seven. This lesson goes with you through the single rakah.",
+   "ar": "أقل الوتر ركعة واحدة، ولك أن توتر بثلاث أو خمس أو سبع. وهذا الدرس يمرّ معك على الركعة الواحدة.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.5.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_count.do/"
+   ]
+  },
+  {
+   "k": "76c5514c",
+   "en": "How many rakahs",
+   "ar": "عدد ركعاته",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.5.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_count.title/"
+   ]
+  },
+  {
+   "k": "2d3bc437",
+   "en": "The qunut in the witr is recommended, and you may leave it at times. If you make it, you raise your hands in supplication, before the bowing or after it.",
+   "ar": "القنوت في الوتر مستحب، ولك أن تتركه أحيانًا. وإن قنتّ رفعت يديك تدعو، قبل الركوع أو بعده.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.6.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_qunut.do/"
+   ]
+  },
+  {
+   "k": "ee85834f",
+   "en": "The qunut in the witr",
+   "ar": "القنوت في الوتر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.6.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_qunut.title/"
+   ]
+  },
+  {
+   "k": "8349c5d4",
+   "en": "If you slept through it or forgot it, you pray it in the forenoon as an even number: whoever usually prays three prays four.",
+   "ar": "إن نمت عنه أو نسيته، صليته من الضحى شفعًا: من كانت عادته ثلاثًا صلى أربعًا.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.7.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_missed.do/"
+   ]
+  },
+  {
+   "k": "f6b78921",
+   "en": "If you miss the witr",
+   "ar": "إن فاتك الوتر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.7.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_wt_missed.title/"
+   ]
+  },
+  {
+   "k": "c9944663",
+   "en": "You pray what is easy at night, two rakahs at a time with a salam after each two, then end your prayer with the witr.",
+   "ar": "تصلي من الليل ما تيسر ركعتين ركعتين، وتسلّم من كل ركعتين، ثم تختم صلاتك بالوتر.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.8.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qy_what.do/"
+   ]
+  },
+  {
+   "k": "ecec737a",
+   "en": "The night prayer",
+   "ar": "قيام الليل",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.8.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qy_what.title/"
+   ]
+  },
+  {
+   "k": "3665d412",
+   "en": "In Ramadan you pray it with the imam in the mosque.",
+   "ar": "وفي رمضان تصليها مع الإمام في المسجد.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.9.do/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qy_tarawih.do/"
+   ]
+  },
+  {
+   "k": "6989e1cb",
+   "en": "Tarawih in Ramadan",
+   "ar": "التراويح في رمضان",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.9.title/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_qy_tarawih.title/"
+   ]
+  },
+  {
+   "k": "5ef74568",
+   "en": "The distance of travel for shortening the prayer",
+   "ar": "مسافة السفر التي تُقصر فيها الصلاة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.distance/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.distance.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.distance/"
+   ]
+  },
+  {
+   "k": "eb86f79b",
+   "en": "The ruling on the Eid prayer",
+   "ar": "حكم صلاة العيد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.eid/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.eid.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.eid/"
+   ]
+  },
+  {
+   "k": "2cb13ae3",
+   "en": "Two rakahs on entering the Eid prayer ground",
+   "ar": "الركعتان عند دخول مصلى العيد",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.eid_two/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.eid_two.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.eid_two/"
+   ]
+  },
+  {
+   "k": "a0d2b811",
+   "en": "The ruling on the bath for Jumu‘a",
+   "ar": "حكم غسل الجمعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.ghusl/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.ghusl.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.ghusl/"
+   ]
+  },
+  {
+   "k": "6cf38afe",
+   "en": "The opening supplication in the funeral prayer",
+   "ar": "الاستفتاح في صلاة الجنازة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.istiftah/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.istiftah.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.istiftah/"
+   ]
+  },
+  {
+   "k": "c7ab444d",
+   "en": "The sunnah after Jumu‘a",
+   "ar": "السنة بعد الجمعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.jumua_after/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.jumua_after.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.jumua_after/"
+   ]
+  },
+  {
+   "k": "fcb5bde1",
+   "en": "How many bowings in each rakah of the eclipse prayer",
+   "ar": "عدد الركوع في كل ركعة من صلاة الكسوف",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.kusuf/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.kusuf.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.kusuf/"
+   ]
+  },
+  {
+   "k": "7e3c8366",
+   "en": "Making up prayers left on purpose",
+   "ar": "قضاء الصلوات المتروكة عمدًا",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.qada/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.qada.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.qada/"
+   ]
+  },
+  {
+   "k": "d518c628",
+   "en": "Joining Dhuhr and Asr in rain",
+   "ar": "الجمع بين الظهر والعصر في المطر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.rain/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.rain.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.rain/"
+   ]
+  },
+  {
+   "k": "b4f122d6",
+   "en": "How long a traveller stays before praying in full",
+   "ar": "مدة الإقامة التي يُتمّ بعدها المسافر",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.stay/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.stay.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.stay/"
+   ]
+  },
+  {
+   "k": "3176b0ee",
+   "en": "Greeting the mosque at the times prayer is discouraged",
+   "ar": "تحية المسجد في أوقات النهي",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.box.tahiyya/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.0.boxes.tahiyya.topic/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.box.tahiyya/"
+   ]
+  },
+  {
+   "k": "c46ca0c3",
+   "en": "After the second prostration of the first rakah, do not stand up: raise your head saying the takbir and sit for the last tashahhud.",
+   "ar": "بعد السجدة الثانية من الركعة الأولى لا تقم، بل ارفع رأسك مكبّرًا واجلس للتشهد الأخير",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.cue.last1/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.cue.last1/"
+   ]
+  },
+  {
+   "k": "4caa6383",
+   "en": "Seek refuge and say the basmala quietly, then recite al-Fatiha and what is easy of the Quran.",
+   "ar": "تتعوّذ وتبسمل سرًّا، ثم تقرأ الفاتحة وما تيسر من القرآن",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.cue.nafl1/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.cue.nafl1/"
+   ]
+  },
+  {
+   "k": "33e2dd71",
+   "en": "Say the basmala quietly, then recite al-Fatiha and what is easy of the Quran.",
+   "ar": "تبسمل سرًّا، ثم تقرأ الفاتحة وما تيسر من القرآن",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.cue.nafl2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.cue.nafl2/"
+   ]
+  },
+  {
+   "k": "ed86698f",
+   "en": "You seek refuge and say the basmala quietly, in Ibn Baz’s words below, then recite al-Fatiha standing, then say: Amin.",
+   "ar": "تتعوّذ وتبسمل سرًّا، ثم تقرأ الفاتحة وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.fatiha.nafl1/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.fatiha.nafl1/"
+   ]
+  },
+  {
+   "k": "2eb9588d",
+   "en": "You say the basmala quietly, in Ibn Baz’s words below, then recite al-Fatiha standing, then say: Amin.",
+   "ar": "تبسمل سرًّا، ثم تقرأ الفاتحة وأنت قائم، ثم تقول: آمين.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.fatiha.nafl2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.fatiha.nafl2/"
+   ]
+  },
+  {
+   "k": "ea769841",
+   "en": "You make ablution, then stand with the people behind the imam facing the qibla, intending the {name} prayer in your heart.",
+   "ar": "تتوضأ، ثم تقف مع الناس خلف الإمام مستقبل القبلة، ناويًا صلاة {name} بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.intro.imam/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.intro.imam/"
+   ]
+  },
+  {
+   "k": "7a0735c2",
+   "en": "You make ablution, then stand with the people behind the imam facing the qibla, the deceased in front of him, intending the prayer over them in your heart.",
+   "ar": "تتوضأ، ثم تقف مع الناس خلف الإمام مستقبل القبلة، والجنازة أمامه، ناويًا الصلاة عليها بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.intro.janazah/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.intro.janazah/"
+   ]
+  },
+  {
+   "k": "93ecf876",
+   "en": "You make ablution, then stand facing the qibla, intending in your heart the very prayer you missed.",
+   "ar": "تتوضأ، ثم تقف مستقبل القبلة ناويًا الصلاة التي فاتتك بعينها، بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.intro.qada/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.intro.qada/"
+   ]
+  },
+  {
+   "k": "44c5df9b",
+   "en": "You make ablution, then stand facing the qibla, intending in your heart the Dhuhr prayer shortened to two rakahs.",
+   "ar": "تتوضأ، ثم تقف مستقبل القبلة ناويًا صلاة الظهر ركعتين قصرًا بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.intro.qasr/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.intro.qasr/"
+   ]
+  },
+  {
+   "k": "b720b7ec",
+   "en": "You make ablution, then stand facing the qibla, intending the night prayer in your heart.",
+   "ar": "تتوضأ، ثم تقف مستقبل القبلة ناويًا قيام الليل بقلبك.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.intro.qiyam/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.intro.qiyam/"
+   ]
+  },
+  {
+   "k": "e53afb2a",
+   "en": "You make ablution, then stand facing the qibla, intending in your heart the sunnah you are praying, such as the sunnah of Fajr.",
+   "ar": "تتوضأ، ثم تقف مستقبل القبلة ناويًا السنة التي تصليها بقلبك، كسنة الفجر.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.intro.rawatib/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.intro.rawatib/"
+   ]
+  },
+  {
+   "k": "1b77d0ab",
+   "en": "You say the takbir standing, then send blessings upon the Prophet with the Ibrahimi blessing.",
+   "ar": "تكبّر وأنت قائم، ثم تصلّي على النبي ﷺ بالصلاة الإبراهيمية.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.do.jan.t2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.do.jan.t2/"
+   ]
+  },
+  {
+   "k": "66da3209",
+   "en": "Welcome. This lesson goes with you through the {name} prayer step by step, each step with the text it rests on. Move on with “Next” when you are ready.",
+   "ar": "أهلًا بك. هذا الدرس يمرّ معك على صلاة {name} خطوةً خطوة، ومع كل خطوة النص الذي تقوم عليه. تقدّم بزر «التالي» حين تكون مستعدًا.",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.intro.b2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.intro.b2/"
+   ]
+  },
+  {
+   "k": "505f70b2",
+   "en": "The first takbir",
+   "ar": "التكبيرة الأولى",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.jan.t1/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.jan.t1/"
+   ]
+  },
+  {
+   "k": "eb74c97b",
+   "en": "The second takbir",
+   "ar": "التكبيرة الثانية",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.jan.t2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.jan.t2/"
+   ]
+  },
+  {
+   "k": "01979b49",
+   "en": "The third takbir",
+   "ar": "التكبيرة الثالثة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.jan.t3/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.jan.t3/"
+   ]
+  },
+  {
+   "k": "7fb47c00",
+   "en": "The fourth takbir",
+   "ar": "التكبيرة الرابعة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.jan.t4/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.jan.t4/"
+   ]
+  },
+  {
+   "k": "5e9d4fdd",
+   "en": "About this prayer",
+   "ar": "عن هذه الصلاة",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.pos.about/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.pos.about/"
+   ]
+  },
+  {
+   "k": "f442c09b",
+   "en": "The supplication",
+   "ar": "الدعاء",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.pos.dua/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.pos.dua/"
+   ]
+  },
+  {
+   "k": "9a7cc136",
+   "en": "The qunut",
+   "ar": "القنوت",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.pos.qunut/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.pos.qunut/"
+   ]
+  },
+  {
+   "k": "4fc10b3d",
+   "en": "The second recitation",
+   "ar": "القراءة الثانية",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.pos.read2/",
+    "web/src/lessons/prayer/prayers-batch-2.json#steps.27.title/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.pos.read2/",
+    "web/src/lessons/prayer/template-2.js#STEPS2.b2_ks_read2.title/"
+   ]
+  },
+  {
+   "k": "d44598d5",
+   "en": "The second bowing",
+   "ar": "الركوع الثاني",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.pos.ruku2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.pos.ruku2/"
+   ]
+  },
+  {
+   "k": "959d0cc4",
+   "en": "The second takbir, then blessings upon the Prophet",
+   "ar": "التكبيرة الثانية، ثم الصلاة على النبي ﷺ",
+   "ids": [
+    "web/src/lessons/prayer/prayers-batch-2.json#words.title.jan.t2/",
+    "web/src/lessons/prayer/template-2.js#WORDS2.title.jan.t2/"
    ]
   },
   {

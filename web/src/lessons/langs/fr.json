@@ -1,7 +1,7 @@
 {
  "_generated": {
   "by": "scripts/lessons/langs.mjs",
-  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json",
+  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json, web/src/lessons/prayer/prayers-batch-2.json",
   "addon": "0072-add160 §أ6"
  },
  "lang": "fr",
@@ -147,6 +147,14 @@
     "text": "be45e2ca4e7a1b59"
    }
   },
+  "3062": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "ae227e5c18a863bf"
+   }
+  },
   "3086": {
    "shown": "en"
   },
@@ -168,6 +176,22 @@
   },
   "3100": {
    "shown": "ar"
+  },
+  "3101": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "52ec302009c52e92"
+   }
+  },
+  "3102": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "07fc5ba485227fbc"
+   }
   },
   "3103": {
    "shown": "fr",
@@ -193,6 +217,9 @@
     "text": "c1e6863dcfbc84d7"
    }
   },
+  "3107": {
+   "shown": "en"
+  },
   "3177": {
    "shown": "fr",
    "src": "hadeethenc",
@@ -208,6 +235,9 @@
    "shown": "ar"
   },
   "3284": {
+   "shown": "en"
+  },
+  "3293": {
    "shown": "en"
   },
   "3313": {
@@ -226,12 +256,23 @@
     "text": "982ae7bc8448f137"
    }
   },
+  "3440": {
+   "shown": "en"
+  },
   "3444": {
    "shown": "fr",
    "src": "hadeethenc",
    "version": "v1.17.0",
    "sha": {
     "text": "d3c989f38c0cc88b"
+   }
+  },
+  "3450": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "53d442945c78b7b1"
    }
   },
   "3534": {
@@ -256,12 +297,55 @@
     "text": "1c4f47b0eb69991d"
    }
   },
+  "4538": {
+   "shown": "en"
+  },
   "4560": {
    "shown": "fr",
    "src": "hadeethenc",
    "version": "v1.17.0",
    "sha": {
     "text": "09e5270bfd26e65f"
+   }
+  },
+  "4829": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "5985bfa134becf56"
+   }
+  },
+  "5021": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "3b5ed4490af8f5dd"
+   }
+  },
+  "5205": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "4a7b1439abd79020"
+   }
+  },
+  "5207": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "f2b47c1a2b2a113a"
+   }
+  },
+  "5214": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "41cffef23f069503"
    }
   },
   "5215": {
@@ -272,12 +356,44 @@
     "text": "140760e49121c00c"
    }
   },
+  "5218": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "05e642915d1fc29a"
+   }
+  },
+  "5274": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "0bae31852845e61d"
+   }
+  },
   "5321": {
    "shown": "fr",
    "src": "hadeethenc",
    "version": "v1.17.0",
    "sha": {
     "text": "fea78341187962e1"
+   }
+  },
+  "5322": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "9188ce9fe8982e9e"
+   }
+  },
+  "5323": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "42dfaab708717330"
    }
   },
   "5377": {
@@ -307,6 +423,36 @@
     "text": "2b0b81b2d305063d"
    }
   },
+  "5393": {
+   "shown": "en"
+  },
+  "5396": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "09e33ea29d6694cc"
+   }
+  },
+  "5397": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "b5a48fe68b1ab1de"
+   }
+  },
+  "5399": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "1b2a8bbfe71eb068"
+   }
+  },
+  "5433": {
+   "shown": "en"
+  },
   "5844": {
    "shown": "fr",
    "src": "hadeethenc",
@@ -321,6 +467,22 @@
    "version": "v1.17.0",
    "sha": {
     "text": "8a5d38dd7f447354"
+   }
+  },
+  "6075": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "80902a14281e5d06"
+   }
+  },
+  "7200": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "f9c8edcdca50936c"
    }
   },
   "8375": {
@@ -376,6 +538,25 @@
   },
   "8388": {
    "shown": "en"
+  },
+  "8872": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "91a3318341e95d0f"
+   }
+  },
+  "10036": {
+   "shown": "en"
+  },
+  "10623": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "efaef61557ee2334"
+   }
   },
   "10883": {
    "shown": "en"
@@ -488,6 +669,111 @@
     "text": "2726269767b5bce5"
    }
   },
+  "11249": {
+   "shown": "en"
+  },
+  "11256": {
+   "shown": "en"
+  },
+  "11257": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "4accb36e18768547"
+   }
+  },
+  "11259": {
+   "shown": "en"
+  },
+  "11260": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "1b9f499112f170a2"
+   }
+  },
+  "11261": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "4b504462a737cea7"
+   }
+  },
+  "11262": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "0615eefbb2a25715"
+   }
+  },
+  "11263": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "71f8e5eb03362638"
+   }
+  },
+  "11264": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "15647ab75f233af2"
+   }
+  },
+  "11266": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "4617ca3dd822b022"
+   }
+  },
+  "11268": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "22887dc4ebd696a2"
+   }
+  },
+  "11278": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "2be5a97e6f2237e8"
+   }
+  },
+  "11280": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "21a6f274c5febff5"
+   }
+  },
+  "11283": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "2771bf1c43701607"
+   }
+  },
+  "11292": {
+   "shown": "fr",
+   "src": "hadeethenc",
+   "version": "v1.17.0",
+   "sha": {
+    "text": "0b962b5a37adde38"
+   }
+  },
   "65081": {
    "shown": "fr",
    "src": "hadeethenc",
@@ -503,6 +789,12 @@
    "sha": {
     "text": "9ca9fa20da5c7013"
    }
+  },
+  "65088": {
+   "shown": "en"
+  },
+  "65091": {
+   "shown": "en"
   },
   "65098": {
    "shown": "fr",
@@ -547,16 +839,97 @@
   "65463": {
    "shown": "en"
   },
+  "65480": {
+   "shown": "ar"
+  },
+  "65481": {
+   "shown": "ar"
+  },
+  "65482": {
+   "shown": "ar"
+  },
+  "65488": {
+   "shown": "ar"
+  },
+  "65490": {
+   "shown": "ar"
+  },
+  "65512": {
+   "shown": "ar"
+  },
+  "65513": {
+   "shown": "ar"
+  },
   "65532": {
    "shown": "ar"
   },
   "65533": {
    "shown": "ar"
   },
+  "65536": {
+   "shown": "ar"
+  },
+  "65537": {
+   "shown": "ar"
+  },
+  "65538": {
+   "shown": "ar"
+  },
+  "65541": {
+   "shown": "ar"
+  },
+  "65542": {
+   "shown": "ar"
+  },
+  "65556": {
+   "shown": "ar"
+  },
+  "65559": {
+   "shown": "ar"
+  },
+  "65560": {
+   "shown": "ar"
+  },
+  "65561": {
+   "shown": "ar"
+  },
+  "65715": {
+   "shown": "ar"
+  },
+  "65716": {
+   "shown": "ar"
+  },
+  "65723": {
+   "shown": "ar"
+  },
   "65731": {
    "shown": "ar"
   },
   "65732": {
+   "shown": "ar"
+  },
+  "65757": {
+   "shown": "ar"
+  },
+  "65761": {
+   "shown": "ar"
+  },
+  "65762": {
+   "shown": "ar"
+  },
+  "65763": {
+   "shown": "ar"
+  },
+  "65764": {
+   "shown": "ar"
+  },
+  "65769": {
+   "shown": "ar"
+  },
+  "65771": {
+   "shown": "ar"
+  },
+  "65873": {
    "shown": "ar"
   }
  },
@@ -566,13 +939,13 @@
    "en": 0
   },
   "hadith": {
-   "human": 42,
-   "en": 17,
-   "ar": 13
+   "human": 74,
+   "en": 29,
+   "ar": 40
   },
   "parts": {
    "en": 14,
-   "ar": 27
+   "ar": 38
   }
  }
 }

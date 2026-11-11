@@ -612,6 +612,363 @@
      "url": "https://binbaz.org.sa/fatwas/8104/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D8%A7%D8%B6"
     }
    ]
+  },
+  {
+   "key": "تحية المسجد في أوقات النهي",
+   "where": [
+    "prayers:tahiyya"
+   ],
+   "views": [
+    {
+     "ruling": "يجوز فعلها في الأوقات المنهي عنها، بل يستحب",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "وهذا القول هو الصواب؛ أن ذوات الأسباب يجوز فعلها في الأوقات المنهي عنها، بل يستحب؛ لأنها غير داخلة في النهي",
+     "site": "binbaz.org.sa",
+     "number": "2772",
+     "title": "حكم تحية المسجد وقت النهي وحكم الطهارة للمؤذن",
+     "url": "https://binbaz.org.sa/fatwas/2772/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D9%88%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%B0%D9%86"
+    },
+    {
+     "ruling": "منع الصلاة في هذين الوقت ولو تحية المسجد",
+     "by": "جمهور أهل العلم",
+     "by_en": "Most scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "ذهب جمهور أهل العلم إلى منع الصلاة في هذين الوقت ولو تحية المسجد",
+     "site": "binbaz.org.sa",
+     "number": "2772",
+     "title": "حكم تحية المسجد وقت النهي وحكم الطهارة للمؤذن",
+     "url": "https://binbaz.org.sa/fatwas/2772/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D9%88%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%B0%D9%86"
+    }
+   ]
+  },
+  {
+   "key": "حكم غسل الجمعة",
+   "where": [
+    "prayers:jumua"
+   ],
+   "views": [
+    {
+     "ruling": "سنة مؤكدة",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "الغسل يوم الجمعة سنة مؤكدة",
+     "site": "binbaz.org.sa",
+     "number": "3805",
+     "title": "الغسل يوم الجمعة سنة مؤكدة",
+     "url": "https://binbaz.org.sa/fatwas/3805/%D8%A7%D9%84%D8%BA%D8%B3%D9%84-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%B3%D9%86%D8%A9-%D9%85%D9%88%D9%83%D8%AF%D8%A9"
+    },
+    {
+     "ruling": "أنه واجب",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "هذا أمر واضح أنه واجب",
+     "site": "binothaimeen.net",
+     "id": "ca9aa7e7-d8ba-4eb1-914b-f9990d992113",
+     "title": "هل يلزم المريض غسل الجمعة؟",
+     "series": "اللقاء الشهري [69]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D9%87%D9%84%20%D9%8A%D9%84%D8%B2%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6%20%D8%BA%D8%B3%D9%84%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%D8%9F/ca9aa7e7-d8ba-4eb1-914b-f9990d992113?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "السنة بعد الجمعة",
+   "where": [
+    "prayers:jumua"
+   ],
+   "views": [
+    {
+     "ruling": "يصلي أربعاً سواء في بيته أم في المسجد",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "والذي يرجح عندي أنه يصلي أربعاً سواء في بيته أم في المسجد",
+     "site": "binothaimeen.net",
+     "id": "2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+     "title": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+     "series": "الشريط رقم [356]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%A7%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%B1%D9%83%D8%B9%D8%A7%D8%AA%D9%87%D8%A7/2db5c30b-5ad2-4e27-9d9c-7da849523a7e?CategoryTree=true"
+    },
+    {
+     "ruling": "يصلي أربعاً سواءٌ في بيته أو في المسجد",
+     "by": "من العلماء",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "فمن العلماء من قال: إنه يصلي أربعاً سواءٌ في بيته أو في المسجد",
+     "site": "binothaimeen.net",
+     "id": "2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+     "title": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+     "series": "الشريط رقم [356]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%A7%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%B1%D9%83%D8%B9%D8%A7%D8%AA%D9%87%D8%A7/2db5c30b-5ad2-4e27-9d9c-7da849523a7e?CategoryTree=true"
+    },
+    {
+     "ruling": "بل يصلي ستاً",
+     "by": "آخرون من أهل العلم",
+     "by_en": "Other scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "ومنهم من قال: بل يصلي ستاً؛ يصلي أربعاً بمقتضى قوله، ويصلي ركعتين بمقتضى فعله",
+     "site": "binothaimeen.net",
+     "id": "2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+     "title": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+     "series": "الشريط رقم [356]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%A7%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%B1%D9%83%D8%B9%D8%A7%D8%AA%D9%87%D8%A7/2db5c30b-5ad2-4e27-9d9c-7da849523a7e?CategoryTree=true"
+    },
+    {
+     "ruling": "إن صلى في بيته صلى ركعتين",
+     "by": "آخرون من أهل العلم",
+     "by_en": "Other scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "ومنهم من قال: إن صلى في بيته صلى ركعتين تأسياً بفعله، وإن صلى في المسجد صلى أربعاً تأسياً بقوله",
+     "site": "binothaimeen.net",
+     "id": "2db5c30b-5ad2-4e27-9d9c-7da849523a7e",
+     "title": "الصفة الأفضل في راتبة الجمعة وعدد ركعاتها",
+     "series": "الشريط رقم [356]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%A7%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%B1%D9%83%D8%B9%D8%A7%D8%AA%D9%87%D8%A7/2db5c30b-5ad2-4e27-9d9c-7da849523a7e?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "حكم صلاة العيد",
+   "where": [
+    "prayers:eid"
+   ],
+   "views": [
+    {
+     "ruling": "أنها فرض عين",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "وهذا القول أقرب الأقوال، وهو اختيار شيخ الإسلام ابن تيمية -رحمه الله- أنها فرض عين",
+     "site": "binothaimeen.net",
+     "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+     "title": "حكم صلاة العيد",
+     "series": "لقاء الباب المفتوح [37]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true"
+    },
+    {
+     "ruling": "أنها سنة",
+     "by": "من العلماء",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "أنها سنة؛ لأن الأعرابي سأل النبي -صلى الله عليه وسلم- لما أخبره عن الصلوات الخمس",
+     "site": "binothaimeen.net",
+     "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+     "title": "حكم صلاة العيد",
+     "series": "لقاء الباب المفتوح [37]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true"
+    },
+    {
+     "ruling": "إنها فرض كفاية",
+     "by": "آخرون من أهل العلم",
+     "by_en": "Other scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "ومنهم من قال: إنها فرض كفاية، وقال إنها من شعائر الإسلام الظاهرة",
+     "site": "binothaimeen.net",
+     "id": "e96e1736-ae52-4ad6-a972-9488455c07d3",
+     "title": "حكم صلاة العيد",
+     "series": "لقاء الباب المفتوح [37]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D8%AD%D9%83%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/e96e1736-ae52-4ad6-a972-9488455c07d3?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "الركعتان عند دخول مصلى العيد",
+   "where": [
+    "prayers:eid"
+   ],
+   "views": [
+    {
+     "ruling": "نرى أنه يصلي",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "لكن نرى أنه يصلي، سواء قبل طلوع الشمس، أو بعدها لا يجلس حتى يصلي ركعتين",
+     "site": "binothaimeen.net",
+     "id": "8ab7bc7a-dfff-423a-be3b-6fa0a161e246",
+     "title": "هل يصلي ركعتين عند دخوله مصلى العيد",
+     "series": "لقاء الباب المفتوح [47]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%8A%20%D8%B1%D9%83%D8%B9%D8%AA%D9%8A%D9%86%20%D8%B9%D9%86%D8%AF%20%D8%AF%D8%AE%D9%88%D9%84%D9%87%20%D9%85%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/8ab7bc7a-dfff-423a-be3b-6fa0a161e246?CategoryTree=true"
+    },
+    {
+     "ruling": "صل ركعتين",
+     "by": "من العلماء",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "وهناك من العلماء من يقول: صل ركعتين",
+     "site": "binothaimeen.net",
+     "id": "8ab7bc7a-dfff-423a-be3b-6fa0a161e246",
+     "title": "هل يصلي ركعتين عند دخوله مصلى العيد",
+     "series": "لقاء الباب المفتوح [47]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%8A%20%D8%B1%D9%83%D8%B9%D8%AA%D9%8A%D9%86%20%D8%B9%D9%86%D8%AF%20%D8%AF%D8%AE%D9%88%D9%84%D9%87%20%D9%85%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/8ab7bc7a-dfff-423a-be3b-6fa0a161e246?CategoryTree=true"
+    },
+    {
+     "ruling": "لا تصل",
+     "by": "آخرون من أهل العلم",
+     "by_en": "Other scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "وهناك من يقول: لا تصل",
+     "site": "binothaimeen.net",
+     "id": "8ab7bc7a-dfff-423a-be3b-6fa0a161e246",
+     "title": "هل يصلي ركعتين عند دخوله مصلى العيد",
+     "series": "لقاء الباب المفتوح [47]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D9%8A%D9%86/%D9%87%D9%84%20%D9%8A%D8%B5%D9%84%D9%8A%20%D8%B1%D9%83%D8%B9%D8%AA%D9%8A%D9%86%20%D8%B9%D9%86%D8%AF%20%D8%AF%D8%AE%D9%88%D9%84%D9%87%20%D9%85%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF/8ab7bc7a-dfff-423a-be3b-6fa0a161e246?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "الاستفتاح في صلاة الجنازة",
+   "where": [
+    "prayers:janazah"
+   ],
+   "views": [
+    {
+     "ruling": "الأقرب -والله أعلم- عدم ذلك",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "ولكن الأقرب -والله أعلم- عدم ذلك؛ لأنها صلاة مخففة، ليست ذات ركوع، ولا سجود",
+     "site": "binbaz.org.sa",
+     "number": "1159",
+     "title": "حكم دعاء الاستفتاح في صلاة الجنازة",
+     "url": "https://binbaz.org.sa/fatwas/1159/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9"
+    },
+    {
+     "ruling": "يرى فيها استفتاح",
+     "by": "بعض أهل العلم",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "وبعض أهل العلم يرى فيها استفتاح",
+     "site": "binbaz.org.sa",
+     "number": "1159",
+     "title": "حكم دعاء الاستفتاح في صلاة الجنازة",
+     "url": "https://binbaz.org.sa/fatwas/1159/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9"
+    }
+   ]
+  },
+  {
+   "key": "عدد الركوع في كل ركعة من صلاة الكسوف",
+   "where": [
+    "prayers:kusuf"
+   ],
+   "views": [
+    {
+     "ruling": "في كل ركعة قراءتان وركوعان وسجدتان",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "وأصح ما ورد في ذلك في صفتها أن يصلي الإمام بالناس ركعتين في كل ركعة قراءتان وركوعان وسجدتان",
+     "site": "binbaz.org.sa",
+     "number": "5213",
+     "title": "صفة صلاة الكسوف",
+     "url": "https://binbaz.org.sa/fatwas/5213/%D8%B5%D9%81%D8%A9-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81"
+    },
+    {
+     "ruling": "يجوز أن يزيد ركوعاً ثالثاً لكل ركعة",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "ولكن يجوز أن يزيد ركوعاً ثالثاً لكل ركعة؛ لأنه ورد عن بعض الصحابة، لكن الأفضل ما جاءت به السنة",
+     "site": "binothaimeen.net",
+     "id": "4e3504ab-e738-4f9f-82b6-2adc0a17f090",
+     "title": "كيفية صلاة الكسوف",
+     "series": "لقاء الباب المفتوح [160]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81/%D9%83%D9%8A%D9%81%D9%8A%D8%A9%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81/4e3504ab-e738-4f9f-82b6-2adc0a17f090?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "مسافة السفر التي تُقصر فيها الصلاة",
+   "where": [
+    "prayers:safar"
+   ],
+   "views": [
+    {
+     "ruling": "إن العبرة بالعرف",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "وأنا أقول لكم: إن الصواب مع من يقول: إن العبرة بالعرف",
+     "site": "binothaimeen.net",
+     "id": "d252dab2-24a5-42b1-9e82-67568f43af2d",
+     "title": "هل السفر مقدر بالمسافة أو العرف؟",
+     "series": "لقاء الباب المفتوح [99]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D9%88%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%85%D9%82%D8%AF%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D8%9F/d252dab2-24a5-42b1-9e82-67568f43af2d?CategoryTree=true"
+    },
+    {
+     "ruling": "مقدر بالمسافة",
+     "by": "جمهور العلماء",
+     "by_en": "Most scholars",
+     "via": "كما حكاه ابن عثيمين",
+     "via_en": "as Ibn Uthaymeen reports it",
+     "quote": "وجمهور العلماء: على أنه مقدر بالمسافة، فما بلغ نحو واحد وثمانين كيلو فهو سفر",
+     "site": "binothaimeen.net",
+     "id": "d252dab2-24a5-42b1-9e82-67568f43af2d",
+     "title": "هل السفر مقدر بالمسافة أو العرف؟",
+     "series": "لقاء الباب المفتوح [99]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D9%88%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%85%D9%82%D8%AF%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D8%9F/d252dab2-24a5-42b1-9e82-67568f43af2d?CategoryTree=true"
+    }
+   ]
+  },
+  {
+   "key": "الجمع بين الظهر والعصر في المطر",
+   "where": [
+    "prayers:safar"
+   ],
+   "views": [
+    {
+     "ruling": "جاز الجمع بين الظهر والعصر وبين المغرب والعشاء",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "يجوز إذا وجد السبب، والمطر يشق على الناس؛ جاز الجمع بين الظهر والعصر وبين المغرب والعشاء",
+     "site": "binbaz.org.sa",
+     "number": "1080",
+     "title": "جمع الصلاتين في المطر",
+     "url": "https://binbaz.org.sa/fatwas/1080/%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1"
+    },
+    {
+     "ruling": "يجوز المغرب والعشاء فقط",
+     "by": "بعض أهل العلم",
+     "by_en": "Some scholars",
+     "via": "كما حكاه ابن باز",
+     "via_en": "as Ibn Baz reports it",
+     "quote": "وقال بعض أهل العلم: يجوز المغرب والعشاء فقط؛ لأن الظهر والعصر نهار، ولا فيه مشقة",
+     "site": "binbaz.org.sa",
+     "number": "1080",
+     "title": "جمع الصلاتين في المطر",
+     "url": "https://binbaz.org.sa/fatwas/1080/%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1"
+    }
+   ]
+  },
+  {
+   "key": "قضاء الصلوات المتروكة عمدًا",
+   "where": [
+    "prayers:qada"
+   ],
+   "views": [
+    {
+     "ruling": "لا يلزمه القضاء",
+     "by": "ابن باز",
+     "by_en": "Ibn Baz",
+     "quote": "لا يلزمه القضاء إذا تركها عمدًا في أصح قولي العلماء",
+     "site": "binbaz.org.sa",
+     "number": "3904",
+     "title": "هل يقضي الصلاة من تركها عمدًا إذا تاب؟",
+     "url": "https://binbaz.org.sa/fatwas/3904/%D9%87%D9%84-%D9%8A%D9%82%D8%B6%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%86-%D8%AA%D8%B1%D9%83%D9%87%D8%A7-%D8%B9%D9%85%D8%AF%D8%A7-%D8%A7%D8%B0%D8%A7-%D8%AA%D8%A7%D8%A8"
+    },
+    {
+     "ruling": "ليس عليه قضاء للصلوات الفائتة",
+     "by": "ابن عثيمين",
+     "by_en": "Ibn Uthaymeen",
+     "quote": "ليس عليه قضاء للصلوات الفائتة بعد بلوغه؛ ولكن عليه أن يصلح عمله، ويكثر من الاستغفار ومن صلاة النافلة",
+     "site": "binothaimeen.net",
+     "id": "e3172d70-7e6a-4d1a-81a7-48acdf38f475",
+     "title": "هل يلزم تارك الصلاة قضاء ما فات ؟",
+     "series": "الشريط رقم [256]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D9%88%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AA/%D9%87%D9%84%20%D9%8A%D9%84%D8%B2%D9%85%20%D8%AA%D8%A7%D8%B1%D9%83%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D9%82%D8%B6%D8%A7%D8%A1%20%D9%85%D8%A7%20%D9%81%D8%A7%D8%AA%20%D8%9F/e3172d70-7e6a-4d1a-81a7-48acdf38f475?CategoryTree=true"
+    }
+   ]
   }
  ]
 }
