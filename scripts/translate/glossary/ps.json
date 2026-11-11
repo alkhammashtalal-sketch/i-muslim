@@ -1,0 +1,1968 @@
+{
+ "lang": "ps",
+ "english": "Pashto",
+ "about": "The method-2 glossary of Pashto (CLAUDE.md §1; add-on 0072-add160 §أ2): each recurring term of the hadith's grade and takhrij lines and of the salaf card, with its Arabic, its Latin transliteration and its rendering in Pashto. «hadeethenc» cites HadeethEnc's own human translation of the same Arabic in this language (its most frequent wording and the hadith ids that show it); «how»: «transliteration» or «arabic-script» marks a name carried over by its usual spelling. «back» is the English back-translation of the rendering. Machine-made (Claude Opus), status draft, for the independent review.",
+ "status": "draft",
+ "reviewer": null,
+ "terms": {
+  "agreed": {
+   "ar": "متفق عليه",
+   "arForms": [
+    "متفق عليها"
+   ],
+   "translit": "muttafaq ʿalayh",
+   "render": "متفق علیه دی (بخاري او مسلم)",
+   "back": "Agreed upon (by al-Bukhari and Muslim)",
+   "hadeethenc": {
+    "arabic": "متفق عليه",
+    "usage": "متفق علیه دی",
+    "n": 317,
+    "ids": [
+     "2753",
+     "2758",
+     "2936",
+     "2941",
+     "2944"
+    ],
+    "matches": false
+   }
+  },
+  "c.bukhari": {
+   "ar": "البخاري",
+   "arForms": [
+    "الإمام البخاري"
+   ],
+   "translit": "al-Bukhārī",
+   "render": "بخاري",
+   "back": "al-Bukhari",
+   "hadeethenc": {
+    "arabic": "رواه البخاري",
+    "usage": "بخاري روايت کړی دی",
+    "n": 56,
+    "ids": [
+     "2759",
+     "3044",
+     "3285",
+     "3293",
+     "3316"
+    ],
+    "matches": true
+   }
+  },
+  "c.muslim": {
+   "ar": "مسلم",
+   "arForms": [
+    "الإمام مسلم"
+   ],
+   "translit": "Muslim",
+   "render": "مسلم",
+   "back": "Muslim",
+   "how": "arabic-script",
+   "hadeethenc": {
+    "arabic": "رواه مسلم",
+    "usage": "مسلم روايت کړی دی",
+    "n": 195,
+    "ids": [
+     "3007",
+     "3037",
+     "3053",
+     "3071",
+     "3088"
+    ],
+    "matches": true
+   }
+  },
+  "c.abudawud": {
+   "ar": "أبو داود",
+   "arForms": [
+    "أبي داود"
+   ],
+   "translit": "Abū Dāwūd",
+   "render": "ابو داود",
+   "back": "Abu Dawud",
+   "hadeethenc": {
+    "arabic": "رواه أبو داود",
+    "usage": "ابو داود روايت کړی دی",
+    "n": 12,
+    "ids": [
+     "3350",
+     "3552",
+     "3910",
+     "4229",
+     "5272"
+    ],
+    "matches": true
+   }
+  },
+  "c.tirmidhi": {
+   "ar": "الترمذي",
+   "translit": "al-Tirmidhī",
+   "render": "ترمذي",
+   "back": "al-Tirmidhi",
+   "hadeethenc": {
+    "arabic": "رواه الترمذي",
+    "usage": "الترمذي روایت کړی دی",
+    "n": 20,
+    "ids": [
+     "3791",
+     "4201",
+     "4302",
+     "4811",
+     "4950"
+    ],
+    "matches": true
+   }
+  },
+  "c.nasai": {
+   "ar": "النسائي",
+   "translit": "al-Nasāʾī",
+   "render": "نسائي",
+   "back": "al-Nasa'i",
+   "hadeethenc": {
+    "arabic": "رواه النسائي",
+    "usage": "النسائي روايت کړی دی",
+    "n": 1,
+    "ids": [
+     "65107"
+    ],
+    "matches": true
+   }
+  },
+  "c.ibnmajah": {
+   "ar": "ابن ماجه",
+   "translit": "Ibn Mājah",
+   "render": "ابن ماجه",
+   "back": "Ibn Majah",
+   "hadeethenc": {
+    "arabic": "رواه ابن ماجه",
+    "usage": "ابن ماجه روايت کړی دی",
+    "n": 2,
+    "ids": [
+     "65045",
+     "65047"
+    ],
+    "matches": true
+   }
+  },
+  "c.ahmad": {
+   "ar": "أحمد",
+   "arForms": [
+    "الإمام أحمد"
+   ],
+   "translit": "Aḥmad",
+   "render": "احمد",
+   "back": "Ahmad",
+   "hadeethenc": {
+    "arabic": "رواه أحمد",
+    "usage": "احمد روايت کړی دی",
+    "n": 13,
+    "ids": [
+     "3336",
+     "3375",
+     "3381",
+     "3416",
+     "5100"
+    ],
+    "matches": true
+   }
+  },
+  "c.malik": {
+   "ar": "مالك",
+   "translit": "Mālik",
+   "render": "مالک",
+   "back": "Malik"
+  },
+  "c.darimi": {
+   "ar": "الدارمي",
+   "translit": "al-Dārimī",
+   "render": "دارمي",
+   "back": "al-Darimi"
+  },
+  "c.ibnhibban": {
+   "ar": "ابن حبان",
+   "translit": "Ibn Ḥibbān",
+   "render": "ابن حبان",
+   "back": "Ibn Hibban",
+   "how": "arabic-script",
+   "hadeethenc": {
+    "arabic": "رواه ابن حبان",
+    "usage": "ابن حبان روايت کړی دی",
+    "n": 2,
+    "ids": [
+     "65017",
+     "65100"
+    ],
+    "matches": true
+   }
+  },
+  "c.hakim": {
+   "ar": "الحاكم",
+   "translit": "al-Ḥākim",
+   "render": "حاکم",
+   "back": "al-Hakim"
+  },
+  "c.bayhaqi": {
+   "ar": "البيهقي",
+   "translit": "al-Bayhaqī",
+   "render": "بيهقي",
+   "back": "al-Bayhaqi",
+   "hadeethenc": {
+    "arabic": "رواه البيهقي",
+    "usage": "البيهقي روايت کړی دی",
+    "n": 1,
+    "ids": [
+     "4722"
+    ],
+    "matches": true
+   }
+  },
+  "c.daraqutni": {
+   "ar": "الدارقطني",
+   "arForms": [
+    "الدراقطني"
+   ],
+   "translit": "al-Dāraquṭnī",
+   "render": "دارقطني",
+   "back": "al-Daraqutni",
+   "hadeethenc": {
+    "arabic": "رواه الدارقطني",
+    "usage": "الدار قطني روايت کړی دی",
+    "n": 3,
+    "ids": [
+     "4711",
+     "8392",
+     "10045"
+    ],
+    "matches": false
+   }
+  },
+  "c.ibnkhuzaymah": {
+   "ar": "ابن خزيمة",
+   "translit": "Ibn Khuzaymah",
+   "render": "ابن خزيمه",
+   "back": "Ibn Khuzaymah",
+   "how": "arabic-script"
+  },
+  "c.tabarani": {
+   "ar": "الطبراني",
+   "translit": "al-Ṭabarānī",
+   "render": "طبراني",
+   "back": "al-Tabarani",
+   "hadeethenc": {
+    "arabic": "رواه الطبراني",
+    "usage": "الطبراني روايت کړی دی",
+    "n": 1,
+    "ids": [
+     "5952"
+    ],
+    "matches": true
+   }
+  },
+  "c.ibnabishaybah": {
+   "ar": "ابن أبي شيبة",
+   "arForms": [
+    "ابن ابي شيبة"
+   ],
+   "translit": "Ibn Abī Shaybah",
+   "render": "ابن ابي شيبه",
+   "back": "Ibn Abi Shaybah",
+   "how": "arabic-script"
+  },
+  "c.abdurrazzaq": {
+   "ar": "عبد الرزاق",
+   "translit": "ʿAbd al-Razzāq",
+   "render": "عبد الرزاق",
+   "back": "Abd al-Razzaq",
+   "how": "arabic-script",
+   "hadeethenc": {
+    "arabic": "رواه عبد الرزاق",
+    "usage": "عبدالرزاق روايت کړی دی",
+    "n": 1,
+    "ids": [
+     "6049"
+    ],
+    "matches": false
+   }
+  },
+  "c.ibnabiasim": {
+   "ar": "ابن أبي عاصم",
+   "translit": "Ibn Abī ʿĀṣim",
+   "render": "ابن ابي عاصم",
+   "back": "Ibn Abi Asim",
+   "how": "arabic-script"
+  },
+  "c.bazzar": {
+   "ar": "البزار",
+   "translit": "al-Bazzār",
+   "render": "البزار",
+   "back": "al-Bazzar",
+   "how": "arabic-script",
+   "hadeethenc": {
+    "arabic": "رواه البزار",
+    "usage": "البزار روايت کړی دی",
+    "n": 1,
+    "ids": [
+     "5981"
+    ],
+    "matches": true
+   }
+  },
+  "c.abuyala": {
+   "ar": "أبو يعلى",
+   "translit": "Abū Yaʿlā",
+   "render": "ابو يعلی",
+   "back": "Abu Ya'la",
+   "how": "arabic-script"
+  },
+  "c.diya": {
+   "ar": "الضياء المقدسي",
+   "translit": "al-Ḍiyāʾ al-Maqdisī",
+   "render": "الضياء المقدسي",
+   "back": "al-Diya al-Maqdisi",
+   "how": "arabic-script"
+  },
+  "c.abunuaym": {
+   "ar": "أبو نعيم",
+   "translit": "Abū Nuʿaym",
+   "render": "ابو نعيم",
+   "back": "Abu Nu'aym",
+   "how": "arabic-script"
+  },
+  "c.shafii": {
+   "ar": "الشافعي",
+   "translit": "al-Shāfiʿī",
+   "render": "الشافعي",
+   "back": "al-Shafi'i",
+   "how": "arabic-script"
+  },
+  "c.tayalisi": {
+   "ar": "أبو داود الطيالسي",
+   "translit": "Abū Dāwūd al-Ṭayālisī",
+   "render": "ابو داود الطيالسي",
+   "back": "Abu Dawud al-Tayalisi",
+   "how": "arabic-script"
+  },
+  "c.abdullahibnahmad": {
+   "ar": "عبد الله بن أحمد",
+   "arForms": [
+    "عبد الله بن الإمام أحمد"
+   ],
+   "translit": "ʿAbd Allāh ibn Aḥmad",
+   "render": "عبد الله بن احمد",
+   "back": "Abdullah ibn Ahmad",
+   "how": "arabic-script"
+  },
+  "c.ibnabihatim": {
+   "ar": "ابن أبي حاتم",
+   "translit": "Ibn Abī Ḥātim",
+   "render": "ابن ابي حاتم",
+   "back": "Ibn Abi Hatim",
+   "how": "arabic-script"
+  },
+  "c.ibnsad": {
+   "ar": "ابن سعد",
+   "translit": "Ibn Saʿd",
+   "render": "ابن سعد",
+   "back": "Ibn Sa'd",
+   "how": "arabic-script"
+  },
+  "c.khattabi": {
+   "ar": "الخطابي",
+   "translit": "al-Khaṭṭābī",
+   "render": "الخطابي",
+   "back": "al-Khattabi",
+   "how": "arabic-script"
+  },
+  "c.ibnmandah": {
+   "ar": "ابن منده",
+   "translit": "Ibn Mandah",
+   "render": "ابن منده",
+   "back": "Ibn Mandah",
+   "how": "arabic-script"
+  },
+  "c.ibnwahb": {
+   "ar": "ابن وهب",
+   "translit": "Ibn Wahb",
+   "render": "ابن وهب",
+   "back": "Ibn Wahb",
+   "how": "arabic-script"
+  },
+  "c.dhahabi": {
+   "ar": "الذهبي",
+   "translit": "al-Dhahabī",
+   "render": "الذهبي",
+   "back": "al-Dhahabi",
+   "how": "arabic-script"
+  },
+  "c.others": {
+   "ar": "غيره",
+   "arForms": [
+    "غيرهما"
+   ],
+   "translit": "ghayruh",
+   "render": "نور",
+   "back": "others"
+  },
+  "book.kubra": {
+   "ar": "في الكبرى",
+   "arForms": [
+    "في السنن الكبرى",
+    "الكبرى"
+   ],
+   "translit": "al-Sunan al-Kubrā",
+   "render": "الکبری",
+   "back": "al-Sunan al-Kubra",
+   "how": "arabic-script"
+  },
+  "book.adab": {
+   "ar": "في الأدب المفرد",
+   "translit": "al-Adab al-Mufrad",
+   "render": "الادب المفرد",
+   "back": "al-Adab al-Mufrad",
+   "how": "arabic-script"
+  },
+  "book.hisSahih": {
+   "ar": "في صحيحه",
+   "translit": "Ṣaḥīḥuh",
+   "render": "خپل صحيح",
+   "back": "his Sahih"
+  },
+  "book.hisSunan": {
+   "ar": "في سننه",
+   "translit": "Sunanuh",
+   "render": "خپل سنن",
+   "back": "his Sunan"
+  },
+  "book.sunnah": {
+   "ar": "في السنة",
+   "translit": "al-Sunnah",
+   "render": "السنه",
+   "back": "al-Sunnah",
+   "how": "arabic-script"
+  },
+  "book.tawhid": {
+   "ar": "في التوحيد",
+   "arForms": [
+    "في كتاب التوحيد"
+   ],
+   "translit": "al-Tawḥīd",
+   "render": "التوحيد",
+   "back": "al-Tawhid",
+   "how": "arabic-script"
+  },
+  "book.dua": {
+   "ar": "في الدعاء",
+   "translit": "al-Duʿāʾ",
+   "render": "الدعاء",
+   "back": "al-Du'a",
+   "how": "arabic-script"
+  },
+  "book.muwatta": {
+   "ar": "في «الموطأ»",
+   "arForms": [
+    "في الموطأ"
+   ],
+   "translit": "al-Muwaṭṭaʾ",
+   "render": "الموطا",
+   "back": "al-Muwatta",
+   "how": "arabic-script"
+  },
+  "book.tarikh": {
+   "ar": "في التاريخ الكبير",
+   "translit": "al-Tārīkh al-Kabīr",
+   "render": "التاريخ الکبير",
+   "back": "al-Tarikh al-Kabir",
+   "how": "arabic-script"
+  },
+  "book.khalq": {
+   "ar": "في خلق أفعال العباد",
+   "translit": "Khalq Afʿāl al-ʿIbād",
+   "render": "خلق افعال العباد",
+   "back": "Khalq Af'al al-'Ibad",
+   "how": "arabic-script"
+  },
+  "book.muqaddimah": {
+   "ar": "في مقدمته",
+   "translit": "muqaddimatuh",
+   "render": "د خپل صحيح سریزه",
+   "back": "the introduction of his Sahih"
+  },
+  "book.theirSahihs": {
+   "ar": "في صحيحيهما",
+   "translit": "Ṣaḥīḥayhimā",
+   "render": "خپل دواړه صحيحونه",
+   "back": "their two Sahihs"
+  },
+  "book.longHadith": {
+   "ar": "في جملة حديث طويل",
+   "translit": "fī jumlat ḥadīth ṭawīl",
+   "render": "یو اوږد حديث",
+   "back": "a long hadith"
+  },
+  "book.qadar": {
+   "ar": "في «القدر»",
+   "arForms": [
+    "في «القَدَر»"
+   ],
+   "translit": "al-Qadar",
+   "render": "القدر",
+   "back": "al-Qadar",
+   "how": "arabic-script"
+  },
+  "book.arsh": {
+   "ar": "في العرش",
+   "translit": "al-ʿArsh",
+   "render": "العرش",
+   "back": "al-'Arsh",
+   "how": "arabic-script"
+  },
+  "book.uluw": {
+   "ar": "في العلو",
+   "translit": "al-ʿUluww",
+   "render": "العلو",
+   "back": "al-'Uluww",
+   "how": "arabic-script"
+  },
+  "mod.abridged": {
+   "ar": "مختصرا",
+   "arForms": [
+    "مختصرًا",
+    "مختصراً"
+   ],
+   "translit": "mukhtaṣaran",
+   "render": "په لنډ ډول",
+   "back": "abridged"
+  },
+  "mod.muallaq": {
+   "ar": "معلقا",
+   "arForms": [
+    "معلقًا",
+    "معلقاً",
+    "تعليقا",
+    "تعليقًا",
+    "تعليقاً"
+   ],
+   "translit": "muʿallaqan",
+   "render": "بې سنده (معلق)",
+   "back": "without its chain (mu'allaq)"
+  },
+  "mod.similar": {
+   "ar": "بنحوه",
+   "translit": "bi-naḥwih",
+   "render": "په ورته الفاظو",
+   "back": "with similar wording"
+  },
+  "mod.meaning": {
+   "ar": "بمعناه",
+   "translit": "bi-maʿnāh",
+   "render": "په معنی",
+   "back": "with its meaning"
+  },
+  "mod.full": {
+   "ar": "بتمامه",
+   "translit": "bi-tamāmih",
+   "render": "په بشپړ ډول",
+   "back": "in full"
+  },
+  "mod.bothNarr": {
+   "ar": "بروايتيه",
+   "arForms": [
+    "بالروايتين"
+   ],
+   "translit": "bi-riwāyatayh",
+   "render": "له دواړو روايتونو سره",
+   "back": "with both its narrations"
+  },
+  "mod.allNarr": {
+   "ar": "بجميع رواياته",
+   "arForms": [
+    "بجميع روايتيه",
+    "بكل رواياته",
+    "بالروايات المذكورة"
+   ],
+   "translit": "bi-jamīʿ riwāyātih",
+   "render": "له ټولو روايتونو سره",
+   "back": "with all its narrations"
+  },
+  "mod.manyNarr": {
+   "ar": "بروايات متعددة",
+   "translit": "bi-riwāyāt mutaʿaddidah",
+   "render": "په ګڼو روايتونو",
+   "back": "with several narrations"
+  },
+  "mod.thisWording": {
+   "ar": "بهذا اللفظ",
+   "arForms": [
+    "بهذه الحروف"
+   ],
+   "translit": "bi-hādhā al-lafẓ",
+   "render": "په همدې الفاظو",
+   "back": "with this wording"
+  },
+  "mod.also": {
+   "ar": "أيضا",
+   "arForms": [
+    "أيضًا",
+    "أيضاً"
+   ],
+   "translit": "ayḍan",
+   "render": "هم",
+   "back": "also"
+  },
+  "mod.balagh": {
+   "ar": "بلاغا",
+   "arForms": [
+    "بلاغًا"
+   ],
+   "translit": "balāghan",
+   "render": "بې سنده (بلاغ)",
+   "back": "as a report without a chain (balagh)"
+  },
+  "mod.wordingHis": {
+   "ar": "واللفظ له",
+   "arForms": [
+    "ولفظه له"
+   ],
+   "translit": "wa-al-lafẓ lah",
+   "render": "الفاظ د هغه دي",
+   "back": "the wording is his"
+  },
+  "mod.musnad": {
+   "ar": "مسندا",
+   "arForms": [
+    "مسندًا",
+    "مسنداً"
+   ],
+   "translit": "musnadan",
+   "render": "په متصل سند",
+   "back": "with a connected chain"
+  },
+  "mod.goodChains": {
+   "ar": "بأسانيد حسنة",
+   "translit": "bi-asānīd ḥasanah",
+   "render": "په حسن سندونو",
+   "back": "with good (hasan) chains"
+  },
+  "mod.notMuslim": {
+   "ar": "دون مسلم",
+   "translit": "dūn Muslim",
+   "render": "مسلم نه",
+   "back": "not Muslim"
+  },
+  "mod.manyWordings": {
+   "ar": "له ألفاظ عديدة",
+   "translit": "lahu alfāẓ ʿadīdah",
+   "render": "ګڼ الفاظ لري",
+   "back": "it has many wordings"
+  },
+  "mod.jazm": {
+   "ar": "بصيغة الجزم",
+   "translit": "bi-ṣīghat al-jazm",
+   "render": "د جزم په صیغه",
+   "back": "in a definite form"
+  },
+  "part.some": {
+   "ar": "بعضه",
+   "translit": "baʿḍah",
+   "render": "یوه برخه",
+   "back": "part of it"
+  },
+  "part.first": {
+   "ar": "أوله",
+   "translit": "awwalah",
+   "render": "پیل",
+   "back": "its beginning"
+  },
+  "part.last": {
+   "ar": "آخره",
+   "translit": "ākhirah",
+   "render": "پای",
+   "back": "its end"
+  },
+  "part.lastSentence": {
+   "ar": "الجملة الأخيرة منه",
+   "translit": "al-jumlah al-akhīrah minh",
+   "render": "وروستۍ جمله",
+   "back": "its last sentence"
+  },
+  "basis.sahihMuslim": {
+   "ar": "صحيح مسلم",
+   "translit": "Ṣaḥīḥ Muslim",
+   "render": "صحيح مسلم",
+   "back": "Sahih Muslim"
+  },
+  "basis.sahihBukhari": {
+   "ar": "صحيح البخاري",
+   "translit": "Ṣaḥīḥ al-Bukhārī",
+   "render": "صحيح بخاري",
+   "back": "Sahih al-Bukhari"
+  },
+  "basis.sahihayn": {
+   "ar": "الصحيحين",
+   "translit": "al-Ṣaḥīḥayn",
+   "render": "صحيحين (بخاري او مسلم)",
+   "back": "the two Sahihs (al-Bukhari and Muslim)"
+  },
+  "basis.agreed": {
+   "ar": "أصله متفق عليه",
+   "translit": "aṣluh muttafaq ʿalayh",
+   "render": "د حديث اصل متفق علیه دی (بخاري او مسلم)",
+   "back": "its origin is agreed upon (by al-Bukhari and Muslim)"
+  },
+  "ord.1": {
+   "ar": "الأولى",
+   "arForms": [
+    "الأول"
+   ],
+   "translit": "al-ūlā",
+   "render": "لومړی",
+   "back": "first"
+  },
+  "ord.2": {
+   "ar": "الثانية",
+   "arForms": [
+    "الثاني"
+   ],
+   "translit": "al-thāniyah",
+   "render": "دویم",
+   "back": "second"
+  },
+  "ord.3": {
+   "ar": "الثالثة",
+   "arForms": [
+    "الثالث"
+   ],
+   "translit": "al-thālithah",
+   "render": "درېیم",
+   "back": "third"
+  },
+  "ord.4": {
+   "ar": "الرابعة",
+   "arForms": [
+    "الرابع"
+   ],
+   "translit": "al-rābiʿah",
+   "render": "څلورم",
+   "back": "fourth"
+  },
+  "ord.other": {
+   "ar": "الأخرى",
+   "translit": "al-ukhrā",
+   "render": "بل",
+   "back": "other"
+  },
+  "ra.m": {
+   "ar": "رضي الله عنه",
+   "translit": "raḍiya Allāhu ʿanh",
+   "render": "رضي الله عنه",
+   "back": "may Allah be pleased with him"
+  },
+  "ra.f": {
+   "ar": "رضي الله عنها",
+   "translit": "raḍiya Allāhu ʿanhā",
+   "render": "رضي الله عنها",
+   "back": "may Allah be pleased with her"
+  },
+  "ra.d": {
+   "ar": "رضي الله عنهما",
+   "translit": "raḍiya Allāhu ʿanhumā",
+   "render": "رضي الله عنهما",
+   "back": "may Allah be pleased with them both"
+  },
+  "ra.p": {
+   "ar": "رضي الله عنهم",
+   "translit": "raḍiya Allāhu ʿanhum",
+   "render": "رضي الله عنهم",
+   "back": "may Allah be pleased with them"
+  },
+  "g.sahih": {
+   "ar": "صحيح",
+   "arForms": [
+    "حديث صحيح"
+   ],
+   "translit": "ṣaḥīḥ",
+   "render": "صحيح دی",
+   "back": "Authentic (sahih)",
+   "hadeethenc": {
+    "arabic": "صحيح",
+    "usage": "صحيح دی",
+    "n": 715,
+    "ids": [
+     "2753",
+     "2758",
+     "2759",
+     "2936",
+     "2941"
+    ],
+    "matches": true
+   }
+  },
+  "g.hasan": {
+   "ar": "حسن",
+   "arForms": [
+    "حديث حسن"
+   ],
+   "translit": "ḥasan",
+   "render": "حسن دی",
+   "back": "Good (hasan)"
+  },
+  "g.daif": {
+   "ar": "ضعيف",
+   "translit": "ḍaʿīf",
+   "render": "ضعيف دی",
+   "back": "Weak (da'if)",
+   "hadeethenc": {
+    "arabic": "ضعيف",
+    "usage": "ضعیف دی",
+    "n": 1,
+    "ids": [
+     "65065"
+    ],
+    "matches": false
+   }
+  },
+  "g.sahihs": {
+   "ar": "صحيحان",
+   "arForms": [
+    "الحديثان صحيحان",
+    "صحيحة"
+   ],
+   "translit": "ṣaḥīḥān",
+   "render": "دواړه صحيح دي",
+   "back": "Both are authentic (sahih)"
+  },
+  "g.hasanLighayrihi": {
+   "ar": "حسن لغيره",
+   "translit": "ḥasan li-ghayrih",
+   "render": "حسن لغيره دی (د نورو روايتونو له امله حسن)",
+   "back": "Good (hasan) through other narrations",
+   "hadeethenc": {
+    "arabic": "حسن لغيره",
+    "usage": "حسن لغيره دی",
+    "n": 4,
+    "ids": [
+     "3045",
+     "6106",
+     "6614",
+     "66251"
+    ],
+    "matches": false
+   }
+  },
+  "g.sahihLighayrihi": {
+   "ar": "صحيح لغيره",
+   "translit": "ṣaḥīḥ li-ghayrih",
+   "render": "صحيح لغيره دی (د نورو روايتونو له امله صحيح)",
+   "back": "Authentic (sahih) through other narrations"
+  },
+  "g.sahihShawahid": {
+   "ar": "صحيح بشواهده",
+   "translit": "ṣaḥīḥ bi-shawāhidih",
+   "render": "د خپلو شواهدو له امله صحيح دی",
+   "back": "Authentic (sahih) through its supporting narrations",
+   "hadeethenc": {
+    "arabic": "صحيح بشواهده",
+    "usage": "د شواهدو په اعتبار صحيح دی",
+    "n": 3,
+    "ids": [
+     "4711",
+     "5799",
+     "8386"
+    ],
+    "matches": false
+   }
+  },
+  "g.hasanShawahid": {
+   "ar": "حسن بشواهده",
+   "arForms": [
+    "حسن لشواهده"
+   ],
+   "translit": "ḥasan bi-shawāhidih",
+   "render": "د خپلو شواهدو له امله حسن دی",
+   "back": "Good (hasan) through its supporting narrations",
+   "hadeethenc": {
+    "arabic": "حسن بشواهده",
+    "usage": "د شواهدو په اعتبار حسن دی",
+    "n": 2,
+    "ids": [
+     "3791",
+     "10930"
+    ],
+    "matches": false
+   }
+  },
+  "g.sahihTuruq": {
+   "ar": "صحيح بمجموع طرقه",
+   "arForms": [
+    "صحيح بطرقه وشواهده"
+   ],
+   "translit": "ṣaḥīḥ bi-majmūʿ ṭuruqih",
+   "render": "د ټولو طرقو په مجموعه صحيح دی",
+   "back": "Authentic (sahih) through all its chains together",
+   "hadeethenc": {
+    "arabic": "صحيح بمجموع طرقه",
+    "usage": "د ټولو روایتونو په اعتبار صحیح دی",
+    "n": 3,
+    "ids": [
+     "3352",
+     "4303",
+     "6257"
+    ],
+    "matches": false
+   }
+  },
+  "g.hasanTuruq": {
+   "ar": "حسن بمجموع طرقه",
+   "arForms": [
+    "حسن لطرقه"
+   ],
+   "translit": "ḥasan bi-majmūʿ ṭuruqih",
+   "render": "د ټولو طرقو په مجموعه حسن دی",
+   "back": "Good (hasan) through all its chains together",
+   "hadeethenc": {
+    "arabic": "حسن بمجموع طرقه",
+    "usage": "د ټولو روایتونو په اعتبار حسن دی",
+    "n": 1,
+    "ids": [
+     "65613"
+    ],
+    "matches": false
+   }
+  },
+  "g.isnadHasan": {
+   "ar": "إسناده حسن",
+   "arForms": [
+    "بإسناد حسن"
+   ],
+   "translit": "isnāduh ḥasan",
+   "render": "سند يې حسن دی",
+   "back": "Its chain of narrators is good (hasan)",
+   "hadeethenc": {
+    "arabic": "إسناده حسن",
+    "usage": "سند يې حسن دی",
+    "n": 2,
+    "ids": [
+     "5928",
+     "6222"
+    ],
+    "matches": true
+   }
+  },
+  "g.isnadSahih": {
+   "ar": "إسناده صحيح",
+   "arForms": [
+    "سنده صحيح",
+    "صحيح الإسناد"
+   ],
+   "translit": "isnāduh ṣaḥīḥ",
+   "render": "سند يې صحيح دی",
+   "back": "Its chain of narrators is authentic (sahih)",
+   "hadeethenc": {
+    "arabic": "إسناده صحيح",
+    "usage": "إسناد يې صحيح دی",
+    "n": 1,
+    "ids": [
+     "6049"
+    ],
+    "matches": false
+   }
+  },
+  "g.sahihShartBukhari": {
+   "ar": "صحيح على شرط البخاري",
+   "translit": "ṣaḥīḥ ʿalā sharṭ al-Bukhārī",
+   "render": "د بخاري پر شرط صحيح دی",
+   "back": "Authentic (sahih) by al-Bukhari's conditions"
+  },
+  "g.hasanGharib": {
+   "ar": "حسن غريب",
+   "translit": "ḥasan gharīb",
+   "render": "حسن غريب دی",
+   "back": "Good (hasan), with a single chain (gharib)"
+  },
+  "g.hasanSahih": {
+   "ar": "حسن صحيح",
+   "translit": "ḥasan ṣaḥīḥ",
+   "render": "حسن صحيح دی",
+   "back": "Good and authentic (hasan sahih)",
+   "hadeethenc": {
+    "arabic": "حسن صحيح",
+    "usage": "حديث حسن او صحيح دی",
+    "n": 1,
+    "ids": [
+     "5476"
+    ],
+    "matches": false
+   }
+  },
+  "g.sahihBothNarr": {
+   "ar": "صحيح بروايتيه",
+   "translit": "ṣaḥīḥ bi-riwāyatayh",
+   "render": "په دواړو روايتونو صحيح دی",
+   "back": "Authentic (sahih) in both its narrations"
+  },
+  "g.sahihAllNarr": {
+   "ar": "صحيح بكل رواياته",
+   "translit": "ṣaḥīḥ bi-kull riwāyātih",
+   "render": "په ټولو روايتونو صحيح دی",
+   "back": "Authentic (sahih) in all its narrations"
+  },
+  "g.atharSahih": {
+   "ar": "الآثار صحيحة",
+   "translit": "al-āthār ṣaḥīḥah",
+   "render": "دا آثار صحيح دي",
+   "back": "The reports are authentic (sahih)"
+  },
+  "g.albaniFromIbnTaymiyyah": {
+   "ar": "نقل الألباني تصحيحه عن ابن تيمية ولم يتعقبه",
+   "translit": "naqal al-Albānī taṣḥīḥah ʿan Ibn Taymiyyah",
+   "render": "الباني د ابن تیمیه تصحیح نقل کړې او اعتراض يې نه دی کړی",
+   "back": "Al-Albani cited Ibn Taymiyyah's grading of it as authentic, without objecting"
+  },
+  "g.marfu": {
+   "ar": "مرفوع",
+   "translit": "marfūʿ",
+   "render": "مرفوع (پیغمبر ته منسوب)",
+   "back": "attributed to the Prophet (marfu')"
+  },
+  "grader.nawawi": {
+   "ar": "النووي",
+   "translit": "al-Nawawī",
+   "render": "نووي",
+   "back": "al-Nawawi"
+  },
+  "grader.albani": {
+   "ar": "الألباني",
+   "translit": "al-Albānī",
+   "render": "الباني",
+   "back": "al-Albani"
+  },
+  "grader.ibnhajar": {
+   "ar": "ابن حجر",
+   "arForms": [
+    "الحافظ ابن حجر"
+   ],
+   "translit": "Ibn Ḥajar",
+   "render": "ابن حجر",
+   "back": "Ibn Hajar"
+  },
+  "ref.vol": {
+   "ar": "ج",
+   "translit": "j.",
+   "render": "ټوک",
+   "back": "vol."
+  },
+  "ref.page": {
+   "ar": "ص",
+   "translit": "ṣ.",
+   "render": "مخ",
+   "back": "p."
+  },
+  "ref.no": {
+   "ar": "ح",
+   "arForms": [
+    "رقم"
+   ],
+   "translit": "ḥ.",
+   "render": "شمېره",
+   "back": "no."
+  },
+  "name.abuhurayrah": {
+   "ar": "أبو هريرة",
+   "arForms": [
+    "أبي هريرة"
+   ],
+   "translit": "Abū Hurayrah",
+   "render": "ابو هريره",
+   "back": "Abu Hurayrah",
+   "how": "arabic-script"
+  },
+  "name.jabir": {
+   "ar": "جابر",
+   "arForms": [
+    "جابر بن عبد الله",
+    "جابر بن عبدالله"
+   ],
+   "translit": "Jābir",
+   "render": "جابر",
+   "back": "Jabir",
+   "how": "arabic-script"
+  },
+  "name.anas": {
+   "ar": "أنس",
+   "arForms": [
+    "أنس بن مالك"
+   ],
+   "translit": "Anas",
+   "render": "انس",
+   "back": "Anas",
+   "how": "arabic-script"
+  },
+  "name.ibnumar": {
+   "ar": "ابن عمر",
+   "translit": "Ibn ʿUmar",
+   "render": "ابن عمر",
+   "back": "Ibn Umar",
+   "how": "arabic-script"
+  },
+  "name.ibnabbas": {
+   "ar": "ابن عباس",
+   "translit": "Ibn ʿAbbās",
+   "render": "ابن عباس",
+   "back": "Ibn Abbas",
+   "how": "arabic-script"
+  },
+  "name.aishah": {
+   "ar": "عائشة",
+   "translit": "ʿĀʾishah",
+   "render": "عائشه",
+   "back": "Aishah",
+   "how": "arabic-script"
+  },
+  "name.ibnmasud": {
+   "ar": "ابن مسعود",
+   "translit": "Ibn Masʿūd",
+   "render": "ابن مسعود",
+   "back": "Ibn Mas'ud",
+   "how": "arabic-script"
+  },
+  "name.abuqatadah": {
+   "ar": "أبو قتادة",
+   "arForms": [
+    "أبي قتادة"
+   ],
+   "translit": "Abū Qatādah",
+   "render": "ابو قتاده",
+   "back": "Abu Qatadah",
+   "how": "arabic-script"
+  },
+  "name.abudharr": {
+   "ar": "أبو ذر",
+   "arForms": [
+    "أبي ذر"
+   ],
+   "translit": "Abū Dharr",
+   "render": "ابو ذر",
+   "back": "Abu Dharr",
+   "how": "arabic-script"
+  },
+  "name.ibnabiawfa": {
+   "ar": "ابن أبي أوفى",
+   "translit": "Ibn Abī Awfā",
+   "render": "ابن ابي اوفی",
+   "back": "Ibn Abi Awfa",
+   "how": "arabic-script"
+  },
+  "name.abumusa": {
+   "ar": "أبو موسى",
+   "arForms": [
+    "أبي موسى"
+   ],
+   "translit": "Abū Mūsā",
+   "render": "ابو موسی",
+   "back": "Abu Musa",
+   "how": "arabic-script"
+  },
+  "name.abubakr": {
+   "ar": "أبو بكر",
+   "arForms": [
+    "أبي بكر",
+    "أبي بكر الصديق"
+   ],
+   "translit": "Abū Bakr",
+   "render": "ابو بکر",
+   "back": "Abu Bakr",
+   "how": "arabic-script"
+  },
+  "name.abusaid": {
+   "ar": "أبو سعيد",
+   "arForms": [
+    "أبي سعيد"
+   ],
+   "translit": "Abū Saʿīd",
+   "render": "ابو سعيد",
+   "back": "Abu Sa'id",
+   "how": "arabic-script"
+  },
+  "name.ali": {
+   "ar": "علي",
+   "translit": "ʿAlī",
+   "render": "علي",
+   "back": "Ali",
+   "how": "arabic-script"
+  },
+  "name.nazzal": {
+   "ar": "النزال",
+   "translit": "al-Nazzāl",
+   "render": "النزال",
+   "back": "al-Nazzal",
+   "how": "arabic-script"
+  },
+  "name.abdullahibnamr": {
+   "ar": "عبد الله بن عمرو",
+   "arForms": [
+    "عبد الله بن عمرو بن العاص"
+   ],
+   "translit": "ʿAbd Allāh ibn ʿAmr",
+   "render": "عبد الله بن عمرو",
+   "back": "Abdullah ibn Amr",
+   "how": "arabic-script"
+  },
+  "name.umar": {
+   "ar": "عمر",
+   "translit": "ʿUmar",
+   "render": "عمر",
+   "back": "Umar",
+   "how": "arabic-script"
+  },
+  "name.muayqib": {
+   "ar": "معيقيب",
+   "translit": "Muʿayqīb",
+   "render": "معيقيب",
+   "back": "Mu'ayqib",
+   "how": "arabic-script"
+  },
+  "name.fadalah": {
+   "ar": "فضالة",
+   "translit": "Faḍālah",
+   "render": "فضاله",
+   "back": "Fadalah",
+   "how": "arabic-script"
+  },
+  "name.abuthalabah": {
+   "ar": "أبو ثعلبة",
+   "arForms": [
+    "أبي ثعلبة"
+   ],
+   "translit": "Abū Thaʿlabah",
+   "render": "ابو ثعلبه",
+   "back": "Abu Tha'labah",
+   "how": "arabic-script"
+  },
+  "name.abushurayh": {
+   "ar": "أبو شريح",
+   "arForms": [
+    "أبي شريح"
+   ],
+   "translit": "Abū Shurayḥ",
+   "render": "ابو شريح",
+   "back": "Abu Shurayh",
+   "how": "arabic-script"
+  },
+  "name.urwah": {
+   "ar": "عروة البارقي",
+   "translit": "ʿUrwah al-Bāriqī",
+   "render": "عروه البارقي",
+   "back": "Urwah al-Bariqi",
+   "how": "arabic-script"
+  },
+  "name.bilal": {
+   "ar": "بلال المزني",
+   "translit": "Bilāl al-Muzanī",
+   "render": "بلال المزني",
+   "back": "Bilal al-Muzani",
+   "how": "arabic-script"
+  },
+  "name.miqdad": {
+   "ar": "المقداد",
+   "translit": "al-Miqdād",
+   "render": "المقداد",
+   "back": "al-Miqdad",
+   "how": "arabic-script"
+  },
+  "name.salman": {
+   "ar": "سلمان",
+   "translit": "Salmān",
+   "render": "سلمان",
+   "back": "Salman",
+   "how": "arabic-script"
+  },
+  "name.usamah": {
+   "ar": "أسامة بن زيد",
+   "translit": "Usāmah ibn Zayd",
+   "render": "اسامه بن زيد",
+   "back": "Usamah ibn Zayd",
+   "how": "arabic-script"
+  },
+  "name.jundub": {
+   "ar": "جندب",
+   "translit": "Jundub",
+   "render": "جندب",
+   "back": "Jundub",
+   "how": "arabic-script"
+  },
+  "name.mughirah": {
+   "ar": "المغيرة",
+   "arForms": [
+    "المغيرة بن شعبة"
+   ],
+   "translit": "al-Mughīrah",
+   "render": "المغيره",
+   "back": "al-Mughirah",
+   "how": "arabic-script"
+  },
+  "name.ashhali": {
+   "ar": "الأشهلي",
+   "translit": "al-Ashhalī",
+   "render": "الاشهلي",
+   "back": "al-Ashhali",
+   "how": "arabic-script"
+  },
+  "name.hudhayfah": {
+   "ar": "حذيفة",
+   "translit": "Ḥudhayfah",
+   "render": "حذيفه",
+   "back": "Hudhayfah",
+   "how": "arabic-script"
+  },
+  "name.hafsah": {
+   "ar": "حفصة",
+   "translit": "Ḥafṣah",
+   "render": "حفصه",
+   "back": "Hafsah",
+   "how": "arabic-script"
+  },
+  "name.qatadah": {
+   "ar": "قتادة",
+   "arForms": [
+    "قتادة بن ملحان"
+   ],
+   "translit": "Qatādah",
+   "render": "قتاده",
+   "back": "Qatadah",
+   "how": "arabic-script"
+  },
+  "name.rabiah": {
+   "ar": "ربيعة بن عامر",
+   "translit": "Rabīʿah ibn ʿĀmir",
+   "render": "ربيعه بن عامر",
+   "back": "Rabi'ah ibn Amir",
+   "how": "arabic-script"
+  },
+  "topic.tawbah": {
+   "ar": "التوبة",
+   "translit": "al-tawbah",
+   "render": "توبه",
+   "back": "Repentance"
+  },
+  "topic.dua": {
+   "ar": "الدعاء",
+   "translit": "al-duʿāʾ",
+   "render": "دعا",
+   "back": "Supplication"
+  },
+  "topic.khuluq": {
+   "ar": "حسن الخلق",
+   "translit": "ḥusn al-khuluq",
+   "render": "ښه اخلاق",
+   "back": "Good character"
+  },
+  "topic.umr": {
+   "ar": "اغتنام العمر",
+   "translit": "ightinām al-ʿumr",
+   "render": "د عمر غنیمت ګڼل",
+   "back": "Making the most of life"
+  },
+  "topic.shukr": {
+   "ar": "الشكر",
+   "translit": "al-shukr",
+   "render": "شکر",
+   "back": "Gratitude"
+  },
+  "topic.zuhd": {
+   "ar": "الزهد",
+   "translit": "al-zuhd",
+   "render": "زهد",
+   "back": "Detachment from the world"
+  },
+  "topic.lisan": {
+   "ar": "حفظ اللسان",
+   "translit": "ḥifẓ al-lisān",
+   "render": "د ژبې ساتنه",
+   "back": "Guarding the tongue"
+  },
+  "topic.salah": {
+   "ar": "الصلاة",
+   "translit": "al-ṣalāh",
+   "render": "لمونځ",
+   "back": "Prayer"
+  },
+  "topic.himmah": {
+   "ar": "الهمة",
+   "translit": "al-himmah",
+   "render": "لوړ همت",
+   "back": "Resolve"
+  },
+  "topic.ikhlas": {
+   "ar": "الإخلاص",
+   "translit": "al-ikhlāṣ",
+   "render": "اخلاص",
+   "back": "Sincerity"
+  },
+  "topic.marifah": {
+   "ar": "معرفة الله",
+   "translit": "maʿrifat Allāh",
+   "render": "د الله پېژندنه",
+   "back": "Knowing Allah"
+  },
+  "topic.amal": {
+   "ar": "العمل بالعلم",
+   "translit": "al-ʿamal bi-al-ʿilm",
+   "render": "پر علم عمل",
+   "back": "Acting on knowledge"
+  },
+  "topic.ujb": {
+   "ar": "التحذير من العُجب",
+   "translit": "al-taḥdhīr min al-ʿujb",
+   "render": "له ځان خوښۍ څخه خبرداری",
+   "back": "A warning against self-admiration"
+  },
+  "label.title": {
+   "ar": "من أقوال السلف",
+   "translit": "min aqwāl al-salaf",
+   "render": "د سلفو له ویناوو",
+   "back": "From the sayings of the Salaf"
+  },
+  "label.shamela": {
+   "ar": "المكتبة الشاملة",
+   "translit": "al-Maktabah al-Shāmilah",
+   "render": "المکتبة الشاملة",
+   "back": "al-Maktabah al-Shamilah"
+  },
+  "label.proof": {
+   "ar": "ثبوت الإسناد",
+   "translit": "thubūt al-isnād",
+   "render": "سند ثابت دی",
+   "back": "The chain is established"
+  },
+  "label.explain": {
+   "ar": "التوضيح",
+   "translit": "al-tawḍīḥ",
+   "render": "وضاحت",
+   "back": "Explanation"
+  },
+  "s.book.zuhd": {
+   "ar": "الزهد",
+   "translit": "al-Zuhd",
+   "render": "الزهد",
+   "back": "al-Zuhd",
+   "how": "arabic-script"
+  },
+  "s.book.hilyah": {
+   "ar": "حلية الأولياء",
+   "translit": "Ḥilyat al-Awliyāʾ",
+   "render": "حليه الاولياء",
+   "back": "Hilyat al-Awliya'",
+   "how": "arabic-script"
+  },
+  "s.book.safwah": {
+   "ar": "صفة الصفوة",
+   "translit": "Ṣifat al-Ṣafwah",
+   "render": "صفه الصفوه",
+   "back": "Sifat al-Safwah",
+   "how": "arabic-script"
+  },
+  "s.book.siyar": {
+   "ar": "سير أعلام النبلاء",
+   "translit": "Siyar Aʿlām al-Nubalāʾ",
+   "render": "سير اعلام النبلاء",
+   "back": "Siyar A'lam al-Nubala'",
+   "how": "arabic-script"
+  },
+  "s.book.lataif": {
+   "ar": "لطائف المعارف",
+   "translit": "Laṭāʾif al-Maʿārif",
+   "render": "لطائف المعارف",
+   "back": "Lata'if al-Ma'arif",
+   "how": "arabic-script"
+  },
+  "s.author.ahmad": {
+   "ar": "للإمام أحمد بن حنبل",
+   "translit": "al-Imām Aḥmad ibn Ḥanbal",
+   "render": "امام احمد بن حنبل",
+   "back": "Imam Ahmad ibn Hanbal"
+  },
+  "s.author.abunuaym": {
+   "ar": "لأبي نعيم الأصبهاني",
+   "translit": "Abū Nuʿaym al-Aṣbahānī",
+   "render": "ابو نعیم اصبهاني",
+   "back": "Abu Nu'aym al-Asbahani"
+  },
+  "s.author.ibnjawzi": {
+   "ar": "لابن الجوزي",
+   "translit": "Ibn al-Jawzī",
+   "render": "ابن الجوزي",
+   "back": "Ibn al-Jawzi"
+  },
+  "s.author.dhahabi": {
+   "ar": "للذهبي",
+   "translit": "al-Dhahabī",
+   "render": "ذهبي",
+   "back": "al-Dhahabi"
+  },
+  "s.author.ibnrajab": {
+   "ar": "لابن رجب الحنبلي",
+   "translit": "Ibn Rajab al-Ḥanbalī",
+   "render": "ابن رجب حنبلي",
+   "back": "Ibn Rajab al-Hanbali"
+  },
+  "s.name.awf": {
+   "ar": "عوف بن مالك",
+   "translit": "ʿAwf ibn Mālik",
+   "render": "عوف بن مالک",
+   "back": "Awf ibn Malik",
+   "how": "arabic-script"
+  },
+  "s.name.abubakr": {
+   "ar": "أبو بكر الصديق",
+   "translit": "Abū Bakr al-Ṣiddīq",
+   "render": "ابو بکر الصديق",
+   "back": "Abu Bakr al-Siddiq",
+   "how": "arabic-script"
+  },
+  "s.name.ibnmasud": {
+   "ar": "عبد الله بن مسعود",
+   "translit": "ʿAbd Allāh ibn Masʿūd",
+   "render": "عبد الله بن مسعود",
+   "back": "Abdullah ibn Mas'ud",
+   "how": "arabic-script"
+  },
+  "s.name.ibnumar": {
+   "ar": "عبد الله بن عمر",
+   "translit": "ʿAbd Allāh ibn ʿUmar",
+   "render": "عبد الله بن عمر",
+   "back": "Abdullah ibn Umar",
+   "how": "arabic-script"
+  },
+  "s.name.muwarriq": {
+   "ar": "مورق العجلي",
+   "translit": "Muwarriq al-ʿIjlī",
+   "render": "مورق العجلي",
+   "back": "Muwarriq al-'Ijli",
+   "how": "arabic-script"
+  },
+  "s.name.talq": {
+   "ar": "طلق بن حبيب",
+   "translit": "Ṭalq ibn Ḥabīb",
+   "render": "طلق بن حبيب",
+   "back": "Talq ibn Habib",
+   "how": "arabic-script"
+  },
+  "s.name.abuhazim": {
+   "ar": "أبو حازم سلمة بن دينار",
+   "translit": "Abū Ḥāzim Salamah ibn Dīnār",
+   "render": "ابو حازم سلمه بن دينار",
+   "back": "Abu Hazim Salamah ibn Dinar",
+   "how": "arabic-script"
+  },
+  "s.name.ibnabizakariyya": {
+   "ar": "عبد الله بن أبي زكريا",
+   "translit": "ʿAbd Allāh ibn Abī Zakariyyā",
+   "render": "عبد الله بن ابي زکريا",
+   "back": "Abdullah ibn Abi Zakariyya",
+   "how": "arabic-script"
+  },
+  "s.name.thawri": {
+   "ar": "سفيان الثوري",
+   "translit": "Sufyān al-Thawrī",
+   "render": "سفيان الثوري",
+   "back": "Sufyan al-Thawri",
+   "how": "arabic-script"
+  },
+  "s.name.fudayl": {
+   "ar": "الفضيل بن عياض",
+   "translit": "al-Fuḍayl ibn ʿIyāḍ",
+   "render": "الفضيل بن عياض",
+   "back": "al-Fudayl ibn Iyad",
+   "how": "arabic-script"
+  },
+  "s.name.ibnhanafiyyah": {
+   "ar": "محمد بن الحنفية",
+   "translit": "Muḥammad ibn al-Ḥanafiyyah",
+   "render": "محمد بن الحنفيه",
+   "back": "Muhammad ibn al-Hanafiyyah",
+   "how": "arabic-script"
+  },
+  "s.name.rabi": {
+   "ar": "الربيع بن خثيم",
+   "translit": "al-Rabīʿ ibn Khuthaym",
+   "render": "الربيع بن خثيم",
+   "back": "al-Rabi' ibn Khuthaym",
+   "how": "arabic-script"
+  },
+  "s.name.malikdinar": {
+   "ar": "مالك بن دينار",
+   "translit": "Mālik ibn Dīnār",
+   "render": "مالک بن دينار",
+   "back": "Malik ibn Dinar",
+   "how": "arabic-script"
+  },
+  "s.name.ibrahimadham": {
+   "ar": "إبراهيم بن أدهم",
+   "translit": "Ibrāhīm ibn Adham",
+   "render": "ابراهيم بن ادهم",
+   "back": "Ibrahim ibn Adham",
+   "how": "arabic-script"
+  },
+  "s.name.masruq": {
+   "ar": "مسروق بن الأجدع",
+   "translit": "Masrūq ibn al-Ajdaʿ",
+   "render": "مسروق بن الاجدع",
+   "back": "Masruq ibn al-Ajda'",
+   "how": "arabic-script"
+  },
+  "s.name.umarabdulaziz": {
+   "ar": "عمر بن عبد العزيز",
+   "translit": "ʿUmar ibn ʿAbd al-ʿAzīz",
+   "render": "عمر بن عبد العزيز",
+   "back": "Umar ibn Abd al-Aziz",
+   "how": "arabic-script"
+  },
+  "s.name.ibnmubarak": {
+   "ar": "عبد الله بن المبارك",
+   "translit": "ʿAbd Allāh ibn al-Mubārak",
+   "render": "عبد الله بن المبارک",
+   "back": "Abdullah ibn al-Mubarak",
+   "how": "arabic-script"
+  },
+  "s.name.yahyamuadh": {
+   "ar": "يحيى بن معاذ الرازي",
+   "translit": "Yaḥyā ibn Muʿādh al-Rāzī",
+   "render": "يحيی بن معاذ الرازي",
+   "back": "Yahya ibn Mu'adh al-Razi",
+   "how": "arabic-script"
+  },
+  "s.name.mujahid": {
+   "ar": "مجاهد بن جبر",
+   "translit": "Mujāhid ibn Jabr",
+   "render": "مجاهد بن جبر",
+   "back": "Mujahid ibn Jabr",
+   "how": "arabic-script"
+  },
+  "s.name.mutarrif": {
+   "ar": "مطرف بن عبد الله",
+   "translit": "Muṭarrif ibn ʿAbd Allāh",
+   "render": "مطرف بن عبد الله",
+   "back": "Mutarrif ibn Abdullah",
+   "how": "arabic-script"
+  },
+  "s.name.shafii": {
+   "ar": "الشافعي",
+   "translit": "al-Shāfiʿī",
+   "render": "الشافعي",
+   "back": "al-Shafi'i",
+   "how": "arabic-script"
+  },
+  "s.name.wuhayb": {
+   "ar": "وهيب بن الورد",
+   "translit": "Wuhayb ibn al-Ward",
+   "render": "وهيب بن الورد",
+   "back": "Wuhayb ibn al-Ward",
+   "how": "arabic-script"
+  },
+  "s.name.ibnabirawwad": {
+   "ar": "عبد العزيز بن أبي رواد",
+   "translit": "ʿAbd al-ʿAzīz ibn Abī Rawwād",
+   "render": "عبد العزيز بن ابي رواد",
+   "back": "Abd al-Aziz ibn Abi Rawwad",
+   "how": "arabic-script"
+  },
+  "s.name.darani": {
+   "ar": "أبو سليمان الداراني",
+   "translit": "Abū Sulaymān al-Dārānī",
+   "render": "ابو سليمان الداراني",
+   "back": "Abu Sulayman al-Darani",
+   "how": "arabic-script"
+  },
+  "s.name.ibnrajab": {
+   "ar": "ابن رجب",
+   "translit": "Ibn Rajab",
+   "render": "ابن رجب",
+   "back": "Ibn Rajab",
+   "how": "arabic-script"
+  },
+  "s.name.abuhazimcont": {
+   "ar": "أبو حازم، في تمام قوله",
+   "translit": "Abū Ḥāzim, fī tamām qawlih",
+   "render": "ابو حازم، د خپلې وینا په دوام کې",
+   "back": "Abu Hazim, continuing his words"
+  },
+  "w.allah": {
+   "ar": "الله",
+   "translit": "Allāh",
+   "render": "الله",
+   "back": "Allah"
+  },
+  "w.jannah": {
+   "ar": "الجنة",
+   "translit": "al-jannah",
+   "render": "جنت",
+   "back": "Paradise"
+  },
+  "w.akhirah": {
+   "ar": "الآخرة",
+   "translit": "al-ākhirah",
+   "render": "آخرت",
+   "back": "the Hereafter"
+  },
+  "w.dunya": {
+   "ar": "الدنيا",
+   "translit": "al-dunyā",
+   "render": "دنیا",
+   "back": "this world"
+  }
+ },
+ "templates": {
+  "narrated": {
+   "ar": [
+    "رواه",
+    "رواها",
+    "رواهما",
+    "روه",
+    "راوه",
+    "أخرجه",
+    "أخرجها",
+    "رواه الإمام",
+    "رواها الإمام"
+   ],
+   "t": "{list} روايت کړی دی",
+   "back": "Narrated by {list}",
+   "hadeethenc": {
+    "arabic": "رواه مسلم",
+    "usage": "مسلم روايت کړی دی",
+    "n": 195,
+    "ids": [
+     "3007",
+     "3037",
+     "3053",
+     "3071",
+     "3088"
+    ]
+   }
+  },
+  "listSep": {
+   "t": "، ",
+   "back": ", "
+  },
+  "listLast": {
+   "t": " او ",
+   "back": " and "
+  },
+  "inBook": {
+   "t": "{c} (په {b} کې)",
+   "back": "{c} in {b}"
+  },
+  "withMods": {
+   "t": "{x} ({m})",
+   "back": "{x} ({m})"
+  },
+  "modSep": {
+   "t": "، ",
+   "back": ", "
+  },
+  "clauseSep": {
+   "t": "؛ ",
+   "back": "; "
+  },
+  "labelled": {
+   "t": "{label}: {x}",
+   "back": "{label}: {x}"
+  },
+  "labelNarr": {
+   "t": "{ord} روايت",
+   "back": "The {ord} narration"
+  },
+  "labelNarrs": {
+   "t": "{ord} روايتونه",
+   "back": "The {ord} narrations"
+  },
+  "labelNarrOfHadith": {
+   "t": "د {name} د حديث {ord} روايت",
+   "back": "The {ord} narration of the hadith of {name}"
+  },
+  "labelHadith": {
+   "t": "{ord} حديث",
+   "back": "The {ord} hadith"
+  },
+  "labelNth": {
+   "t": "{ord} حديث",
+   "back": "The {ord}"
+  },
+  "labelHadithOf": {
+   "t": "د {name} حديث",
+   "back": "The hadith of {name}"
+  },
+  "labelHadithOfNth": {
+   "t": "د {name} {ord} حديث",
+   "back": "The {ord} hadith of {name}"
+  },
+  "labelAtharOf": {
+   "t": "د {name} اثر",
+   "back": "The report of {name}"
+  },
+  "labelNarrOf": {
+   "t": "د {name} روايت",
+   "back": "The narration of {name}"
+  },
+  "withRA": {
+   "t": "{name} ({ra})",
+   "back": "{name} ({ra})"
+  },
+  "fromHadithOf": {
+   "t": "د {name} د حديث په توګه",
+   "back": "from the hadith of {name}"
+  },
+  "fromSayingOf": {
+   "t": "د {name} د وینا په توګه",
+   "back": "as the words of {name}"
+  },
+  "fromName": {
+   "t": "له {name} څخه",
+   "back": "from {name}"
+  },
+  "withFrom": {
+   "t": "{x}، {from}",
+   "back": "{x}, {from}"
+  },
+  "wordingOf": {
+   "ar": [
+    "اللفظ",
+    "لفظه",
+    "لفظ الروايتين",
+    "لفظ"
+   ],
+   "t": "الفاظ د {c} دي",
+   "back": "the wording is that of {c}"
+  },
+  "wordingNOf": {
+   "ar": [
+    "اللفظ",
+    "لفظه",
+    "لفظ الروايتين",
+    "لفظ"
+   ],
+   "t": "د {ord} روايت الفاظ د {c} دي",
+   "back": "the {ord} wording is that of {c}"
+  },
+  "isOf": {
+   "t": "د {c} روايت دی",
+   "back": "that of {c}"
+  },
+  "thisWordingOf": {
+   "ar": [
+    "هذا لفظ"
+   ],
+   "t": "دا د {c} الفاظ دي",
+   "back": "this is the wording of {c}"
+  },
+  "partBy": {
+   "t": "{c} يې {part} روايت کړی دی",
+   "back": "{c} narrated {part}"
+  },
+  "connectedBy": {
+   "ar": [
+    "وصله"
+   ],
+   "t": "{list} دا په متصل سند روايت کړی دی",
+   "back": "{list} narrated it with a connected chain"
+  },
+  "basisIn": {
+   "ar": [
+    "وأصله في",
+    "أصله في",
+    "وأصل الحديث في",
+    "وأصله عند",
+    "أصله عند"
+   ],
+   "t": "د حديث اصل په {x} کې دی",
+   "back": "its origin is in {x}"
+  },
+  "gradeBy": {
+   "t": "{g} ({name})",
+   "back": "{g} ({name})"
+  },
+  "gradeMawquf": {
+   "ar": [
+    "موقوفا على",
+    "موقوفًا على",
+    "موقوفاً على",
+    "وهو موقوف هلى",
+    "وهو موقوف على",
+    "موقوف على"
+   ],
+   "t": "{g}، د {name} د وینا په توګه (موقوف)",
+   "back": "{g}, as the words of {name} (mawquf)"
+  },
+  "gradeExcept": {
+   "t": "{g}، پرته له دې الفاظو: {q}",
+   "back": "{g}, except the words {q}"
+  },
+  "gradeExceptLast": {
+   "t": "{g}، پرته له وروستۍ جملې: {q}",
+   "back": "{g}, except the last sentence {q}"
+  },
+  "gradeExceptYears": {
+   "t": "{g}، پرته د کلونو له یادونې",
+   "back": "{g}, except the mention of the years"
+  },
+  "gradeMudraj": {
+   "ar": [
+    "مدرج من قول"
+   ],
+   "t": "{g}، خو د {q} الفاظ د {name} له وینا ورګډ شوي دي (مدرج)",
+   "back": "{g}, but the words {q} were inserted from the words of {name}"
+  },
+  "saidGrade": {
+   "ar": [
+    "قال"
+   ],
+   "t": "{name} ویلي دي: {g}",
+   "back": "{name} said: {g}"
+  },
+  "gradedBy": {
+   "ar": [
+    "صححه"
+   ],
+   "t": "{name} صحيح ګڼلی دی",
+   "back": "Graded authentic by {name}"
+  },
+  "additionGrade": {
+   "ar": [
+    "زيادة"
+   ],
+   "t": "د {c} په روايت کې زیاتوب: {g}",
+   "back": "the addition in {c}'s narration: {g}"
+  },
+  "mawqufOn": {
+   "ar": [
+    "موقوفا على",
+    "موقوفًا على",
+    "موقوفاً على",
+    "وهو موقوف هلى",
+    "وهو موقوف على",
+    "موقوف على"
+   ],
+   "t": "د {name} وینا (موقوف)",
+   "back": "the words of {name} (mawquf)"
+  },
+  "salafSaid": {
+   "t": "{name} ویلي دي",
+   "back": "{name} said"
+  },
+  "salafSource": {
+   "t": "«{book}»، {author}، {vp}",
+   "back": "“{book}” by {author}, {vp}"
+  },
+  "salafExplain": {
+   "t": "{name} ویلي دي: «{q}»",
+   "back": "{name} said: “{q}”"
+  },
+  "volPage": {
+   "t": "ټوک {v}، مخ {p}",
+   "back": "vol. {v}, p. {p}"
+  },
+  "page": {
+   "t": "مخ {p}",
+   "back": "p. {p}"
+  }
+ }
+}

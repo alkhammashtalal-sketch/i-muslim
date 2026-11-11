@@ -1,0 +1,146 @@
+// Method 2, set 2 (CLAUDE.md §1 «الطريقة 2»; add-on 0072-add160 §أ5): «من أقوال السلف» in each of the 31 languages
+// other than Arabic — the meaning of each saying, marked «ترجمة آلية», with the Arabic beside it always.
+//
+//   node scripts/translate/build-salaf.mjs [--from <dir>] [lang …]
+//
+// The card (web/src/v2/daily/salaf/SalafCard.tsx) shows: its title, the topic, the saying (the narrator's gloss in a
+// lighter ink), «قال فلان», the source line («الزهد» للإمام أحمد بن حنبل، ص99), the Shamela link, and «ثبوت الإسناد» /
+// «التوضيح» (with Ibn Rajab's or the sayer's own explanation quoted on five cards). One row per text it shows:
+//   salaf-<n>.text     the saying: our translation (Claude Opus), with its back-translation into English;
+//   salaf-<n>.explain  «قال …: «…»»: the explanation quoted on the card, translated the same way;
+//   salaf-<n>.topic, .sayer, .source, salaf.label.*: composed from the language's glossary (names by their usual
+//                      spelling, the books' titles transliterated, the topics and labels translated).
+// A saying that quotes an ayah (card 37, al-Muzzammil 8) gives the ayah by the human translation of its meaning the app
+// shows in that language (QuranEnc, or KSU for English, Malay and Bengali), taken from our data, never translated
+// (`humanQuotes`). The sayings and explanations are written once and stored here (`--from` reads the first drafts);
+// the composed rows are made again from the glossary. Checked by scripts/translate/check.mjs.
+import fs from 'node:fs'
+import path from 'node:path'
+import { glossaryOf } from './build-grade-takhrij.mjs'
+import { glossaryEntries, termsIn } from './check.mjs'
+import { P, salafAttribution, salafCards, salafSource, SALAF_LABELS, targetLangs } from './sources.mjs'
+
+export const OUT_DIR = P('data/method2/salaf')
+const fill = (t, vars) => t.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`)
+
+/** The glossary key whose Arabic is exactly `ar` among `prefix` keys. */
+function keyOf(gl, prefix, ar) {
+  const k = Object.keys(gl.terms).find((k) => k.startsWith(prefix) && (gl.terms[k].ar === ar || (gl.terms[k].arForms ?? []).includes(ar)))
+  if (!k) throw new Error(`${gl.lang}: no glossary term ${prefix}* for «${ar}»`)
+  return k
+}
+
+/** «ج3 - ص65» → vol. 3, p. 65; «ص99» → p. 99. */
+function volPage(gl, vp, back) {
+  const t = (k) => (back ? gl.templates[k].back : gl.templates[k].t)
+  const m = vp.match(/^ج\s*(\d+)\s*-\s*ص\s*(\d+)$/)
+  if (m) return fill(t('volPage'), { v: m[1], p: m[2] })
+  const p = vp.match(/^ص\s*(\d+)$/)
+  if (p) return fill(t('page'), { p: p[1] })
+  throw new Error(`vol_page «${vp}»`)
+}
+
+/** Reads a first-draft table: «n<TAB>text<TAB>back», «n.explain<TAB>…», «n.gloss<TAB>…», «n.ayah<TAB>source_key<TAB>text». */
+function readDraft(file) {
+  const d = {}
+  for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
+    if (!line.trim() || line.startsWith('#')) continue
+    const [k, a, b] = line.split('\t')
+    d[k] = { a, b }
+  }
+  return d
+}
+
+export function buildLang(lang, draft, old) {
+  const gl = glossaryOf(lang)
+  const entries = glossaryEntries(gl)
+  const tpl = (k, vars, back = false) => fill(back ? gl.templates[k].back : gl.templates[k].t, vars)
+  const term = (k, back = false) => (back ? gl.terms[k].back : gl.terms[k].render)
+  const oldRow = new Map((old?.rows ?? []).map((r) => [r.id, r]))
+  const used = (ar, extra = []) => [...new Set([...termsIn(ar, entries).map((e) => e.key), ...extra])].sort()
+  const mark = { status: 'draft', reviewer: null, mark: 'machine' }
+  const rows = []
+  const authored = (id, ar, fromDraft) => {
+    const o = oldRow.get(id)
+    if (o && o.ar === ar && o.status === 'reviewed') return o
+    if (fromDraft) return fromDraft
+    if (o && o.ar === ar) return o
+    throw new Error(`${lang}: no translation for ${id}`)
+  }
+  for (const key of Object.keys(SALAF_LABELS)) {
+    const ar = SALAF_LABELS[key]
+    rows.push({ id: `salaf.label.${key}`, ar, tr: term(`label.${key}`), glossaryTerms: [`label.${key}`], backTranslation: term(`label.${key}`, true), ...mark })
+  }
+  for (const c of salafCards()) {
+    const tk = keyOf(gl, 'topic.', c.topic)
+    rows.push({ id: `salaf-${c.n}.topic`, ar: c.topic, tr: term(tk), glossaryTerms: [tk], backTranslation: term(tk, true), ...mark })
+    // the saying
+    const d = draft?.[String(c.n)]
+    let fromDraft = null
+    if (d) {
+      fromDraft = { id: `salaf-${c.n}.text`, ar: c.text, tr: d.a, glossaryTerms: used(c.text), backTranslation: d.b, ...mark }
+      const g = draft[`${c.n}.gloss`]
+      if (c.gloss && g) fromDraft.glossTr = g.a
+      const ay = draft[`${c.n}.ayah`]
+      if (ay) {
+        const [sura, aya] = c.explain.id.replace('quran:', '').split(':').map(Number)
+        fromDraft.humanQuotes = [{ kind: 'ayah', ref: `${sura}:${aya}`, sura, aya, sourceKey: ay.a, source: ay.a === 'sahih_international' ? 'KSU (source أ): Sahih International' : `the ${ay.a} translation of the meanings in our data`, text: ay.b }]
+      }
+    }
+    const text = authored(`salaf-${c.n}.text`, c.text, fromDraft)
+    rows.push(text)
+    // «قال فلان»
+    const sk = keyOf(gl, 's.name.', c.sayer)
+    const sayerAr = salafAttribution(c)
+    rows.push({ id: `salaf-${c.n}.sayer`, ar: sayerAr, tr: tpl('salafSaid', { name: term(sk) }), glossaryTerms: [sk, 'tpl.salafSaid'], backTranslation: tpl('salafSaid', { name: term(sk, true) }, true), ...mark })
+    // the source line
+    const bk = keyOf(gl, 's.book.', c.book_title)
+    const ak = keyOf(gl, 's.author.', c.author_by)
+    rows.push({
+      id: `salaf-${c.n}.source`,
+      ar: salafSource(c),
+      tr: tpl('salafSource', { book: term(bk), author: term(ak), vp: volPage(gl, c.vol_page) }),
+      glossaryTerms: [ak, bk, 'tpl.salafSource', /^ج/.test(c.vol_page) ? 'tpl.volPage' : 'tpl.page'],
+      backTranslation: tpl('salafSource', { book: term(bk, true), author: term(ak, true), vp: volPage(gl, c.vol_page, true) }, true),
+      ...mark,
+    })
+    // the explanation quoted on the card
+    if (c.explain?.kind === 'quote' && c.explain.by && c.explain.text) {
+      const ar = `قال ${c.explain.by}: «${c.explain.text}»`
+      const q = draft?.[`${c.n}.explain`]
+      const bykey = keyOf(gl, 's.name.', c.explain.by)
+      const fd = q ? { id: `salaf-${c.n}.explain`, ar, tr: tpl('salafExplain', { name: term(bykey), q: q.a }), quoteTr: q.a, glossaryTerms: used(ar, [bykey, 'tpl.salafExplain']), backTranslation: tpl('salafExplain', { name: term(bykey, true), q: q.b }, true), ...mark } : null
+      rows.push(authored(`salaf-${c.n}.explain`, ar, fd))
+    }
+  }
+  return {
+    set: 'salaf',
+    lang,
+    method: 'method-2',
+    about:
+      '«من أقوال السلف» (CLAUDE.md §1 الطريقة 2; add-on 0072-add160 §أ5): the meaning of each saying in this language, our translation (Claude Opus) from the Arabic of data/salaf-daily.json, marked «ترجمة آلية» and always shown beside the Arabic. `.text` and `.explain` rows are written once and kept; `.topic`, `.sayer`, `.source` and the labels are composed from scripts/translate/glossary/' +
+      lang +
+      '.json. `glossTr`: the part of the translation that renders the narrator\'s gloss (lighter ink). `humanQuotes`: a quoted ayah given by the human translation of its meaning from our data, never translated. Draft, for the independent review.',
+    glossary: `scripts/translate/glossary/${lang}.json`,
+    rows,
+  }
+}
+
+async function main() {
+  const args = process.argv.slice(2)
+  const fi = args.indexOf('--from')
+  const from = fi >= 0 ? args.splice(fi, 2)[1] : null
+  const langs = args.length ? args : (await targetLangs()).map((l) => l.code)
+  fs.mkdirSync(OUT_DIR, { recursive: true })
+  for (const l of langs) {
+    const file = path.join(OUT_DIR, `${l}.json`)
+    const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null
+    const df = from ? path.join(from, `${l}.salaf.tsv`) : null
+    const draft = df && fs.existsSync(df) ? readDraft(df) : null
+    const out = buildLang(l, draft, old)
+    fs.writeFileSync(file, JSON.stringify(out, null, 1).replace(/\[\n\s*("(?:[^"\\\n]|\\.)*",?\s*)+\]/g, (m) => JSON.stringify(JSON.parse(m))) + '\n')
+    console.log(`${l}: ${out.rows.length} rows`)
+  }
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) await main()
