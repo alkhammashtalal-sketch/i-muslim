@@ -1,16 +1,49 @@
 // «صليت» in «أهدافي» (add-on 0071-add13 §5): the five prayers of the day, each marked by the user once prayed, and
 // the number of days all five were marked. On the device only (web/src/daily/prayed.ts). Nothing is shown for a
 // prayer not marked: no red, no streak, no reminder, no badge.
+// «حالي اليوم» (add-on 0072-add154 §١, boards A4 and A5; ../wird/TodayState.tsx): at home, travelling (the day's
+// prayers marked shortened or combined), ill (as I was able), or menstruation or postnatal bleeding (the five are not
+// asked, nothing counts against the user). No general «day of excuse», no fatwa text; on this device only.
 import { useEffect, useId, useMemo, useState } from 'react'
 import { type Place } from '../../daily/location'
 import { dayTimes } from '../../daily/prayer'
 import { FIVE, fullDays, marksOn, prayedDay, setPrayed, type PrayedLog } from '../../daily/prayed'
 import { useI18n } from '../../i18n'
-import { fill, plural } from './format'
+import { fill, num, plural } from './format'
 import { IcChecked, IcClose, IcUnchecked } from './icons'
 import { usePlace } from './place'
 import { loadPrayerPrefs } from './store'
 import { TODAY } from './strings-today'
+import { prayersAsked, setState, stateOn, toggleHow } from '../wird/model'
+import { todayStore } from '../wird/stores'
+import { HowChips, StateRow, StateSheet } from '../wird/TodayState'
+import { WIRD } from '../wird/strings'
+
+/** «أيام هذا الشهر التي أتممت فيها الخمس»: the month's days so far, those with all five marked lit; the others plain
+ *  (never marked as missed). Shown once the month has one. */
+function MonthDays({ log, day }: { log: PrayedLog; day: string }) {
+  const { lang } = useI18n()
+  const W = WIRD[lang]
+  const month = day.slice(0, 7)
+  const full = new Set(log.full.filter((d) => d.startsWith(month)))
+  if (!full.size) return null
+  const upTo = Number(day.slice(8, 10))
+  return (
+    <div className="wd-month">
+      <p className="dt-row-sub">{W.monthFull}</p>
+      <ol className="wd-month-days">
+        {Array.from({ length: upTo }, (_, i) => {
+          const d = `${month}-${String(i + 1).padStart(2, '0')}`
+          return (
+            <li key={d} className={full.has(d) ? 'is-full' : undefined}>
+              {num(i + 1, lang)}
+            </li>
+          )
+        })}
+      </ol>
+    </div>
+  )
+}
 
 /** The log's day now: from Fajr to Fajr at the saved place, else the device's calendar day. */
 function logDay(place: Place | null, now: Date): string {
@@ -44,6 +77,11 @@ export function PrayedCard({ log, onChange, editing }: { log: PrayedLog; onChang
   const day = useMemo(() => logDay(place, now), [place, now])
   const marks = marksOn(log, day)
   const n = fullDays(log)
+  const W = WIRD[lang]
+  const ts = todayStore.use()
+  const [sheet, setSheet] = useState(false)
+  const st = stateOn(ts, day)
+  const updateState = todayStore.set
   return (
     <section className="dt-card dt-prayed" aria-labelledby={id}>
       <div className="dt-prayed-head">
@@ -54,6 +92,8 @@ export function PrayedCard({ log, onChange, editing }: { log: PrayedLog; onChang
           </button>
         )}
       </div>
+      <StateRow state={st.state} onOpen={() => setSheet(true)} />
+      {prayersAsked(st.state) ? (
       <div className="dt-prayed-five">
         {FIVE.map((p) => {
           const done = marks.includes(p)
@@ -73,9 +113,25 @@ export function PrayedCard({ log, onChange, editing }: { log: PrayedLog; onChang
           )
         })}
       </div>
+      ) : (
+        <p className="dt-row-sub wd-hayd" data-testid="hayd-line">
+          {W.haydLine}
+        </p>
+      )}
+      {st.state === 'travel' && <HowChips how={st.how} onToggle={(h) => updateState(toggleHow(ts, day, h))} />}
+      {st.state === 'ill' && <p className="dt-row-sub wd-able">{W.asAble}</p>}
+      <MonthDays log={log} day={day} />
       <p className="dt-row-sub dt-prayed-count" aria-live="polite">
         {n ? plural(s.prayedDays, n, lang) : s.prayedNone}
       </p>
+      <StateSheet
+        open={sheet}
+        onClose={() => setSheet(false)}
+        state={st.state}
+        keep={ts.keep}
+        onState={(x) => updateState(setState(ts, day, x))}
+        onKeep={(k) => updateState({ ...ts, keep: k, day: ts.day || day })}
+      />
     </section>
   )
 }

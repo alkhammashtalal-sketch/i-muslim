@@ -2,6 +2,8 @@
 // of days done out of the days the user chose, and a bar. No streak, and missing a day never takes the count back.
 // Above them, «الصلوات الخمس» (add-on 0071-add13 §5, ./Prayed.tsx): a mark per prayer of the day and the days all five
 // were marked; the user can hide it in «عدّل الأهداف» and bring it back from «أضف هدفًا», its count kept.
+// «يومك وحفظك» (add-ons 0072-add154 §١, 0072-add163 §٢): in Ramadan «أفطرت اليوم؟», «قضاء الصيام» under the five
+// prayers, and the memorisation's entries (../wird).
 import { useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { daysDone, loadGoals, saveGoals, setDone, type Goal } from '../../daily/goals'
@@ -12,6 +14,10 @@ import { IcChecked, IcClose, IcPlus, IcUnchecked } from './icons'
 import { PrayedCard } from './Prayed'
 import { Privacy, Screen } from './Screen'
 import { TODAY } from './strings-today'
+import { QadaCard, RamadanFastCard } from '../wird/Qada'
+import { HifzLinks } from '../wird/HifzLinks'
+import { qadaStore } from '../wird/stores'
+import { WIRD } from '../wird/strings'
 
 /** Today's date on the device, YYYY-MM-DD. */
 export const localDay = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
@@ -23,6 +29,7 @@ export function Goals() {
   const [goals, setGoals] = useState<Goal[]>(loadGoals)
   const [prayed, setPrayedLog] = useState<PrayedLog>(loadPrayed)
   const [adding, setAdding] = useState(false)
+  const qada = qadaStore.use()
   const [editing, setEditing] = useState(false)
   const [title, setTitle] = useState('')
   const [target, setTarget] = useState(40)
@@ -50,7 +57,9 @@ export function Goals() {
       <p className="dt-intro">
         {s.goalsIntro} <b>{s.goalsIntroBold}</b>
       </p>
+      <RamadanFastCard />
       {!prayed.hidden && <PrayedCard log={prayed} onChange={updatePrayed} editing={editingNow} />}
+      <QadaCard />
       {goals.length > 0 && (
         <section className="dt-card dt-goals">
           {goals.map((g) => {
@@ -96,6 +105,7 @@ export function Goals() {
           {editingNow ? s.doneEditing : s.editGoals}
         </button>
       )}
+      <HifzLinks />
       <Privacy>{s.privacyGoals}</Privacy>
 
       <Sheet open={adding} onClose={() => setAdding(false)} title={s.addGoalTitle}>
@@ -110,6 +120,18 @@ export function Goals() {
               }}
             >
               {s.prayedTitle}
+            </button>
+          )}
+          {!qada.owed && !qada.shown && (
+            <button
+              type="button"
+              className="dt-chip"
+              onClick={() => {
+                qadaStore.set({ ...qada, shown: true })
+                setAdding(false)
+              }}
+            >
+              {WIRD[lang].qadaTitle}
             </button>
           )}
           {s.presets

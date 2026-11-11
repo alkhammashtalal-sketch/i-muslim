@@ -23,12 +23,17 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as co
  *  time of the Quran Foundation recitations downloaded, quran/downloads.ts, add-on 0072-add71 §1; muslim.preAlert.v1, the
  *  alert before the five prayers, native/alert-prefs.ts, add-on 0072-add68 §3; imuslim.hifz.v1, the memorisation plan's
  *  FSRS cards on this device only, quran/mushaf/hifz-store.ts, add-on 0072-add130 §1.1; muslim.home.cards.v1, «يومك» as cards, v2/home/yourday/model.ts,
- *  add-on 0072-add161 §2). */
+ *  add-on 0072-add161 §2; «يومك وحفظك», add-on 0072-add163 §٢: muslim.wird.v1 the memorisation plan, muslim.wird.cards.v1
+ *  the hadiths' review cards, muslim.qada.v1 the count of fasts to make up, muslim.today.state.v1 «حالي اليوم» on the
+ *  device only, v2/wird/model.ts and forty-store.ts; imuslim.hifz.j01.v1 … j30.v1 the pages' review cards one key a
+ *  juz for iCloud, quran/mushaf/hifz-keys.ts). */
+const JUZ_KEYS = Array.from({ length: 30 }, (_, i) => `imuslim.hifz.j${String(i + 1).padStart(2, '0')}.v1`)
 const INVENTORY = [
   'ask.pending',
   'imuslim.downloads.queue.v1',
   'imuslim.downloads.v1',
   'imuslim.hifz.v1',
+  ...JUZ_KEYS,
   'imuslim.qf.sync.v1',
   'imuslim.reader.v1',
   'imuslim.recitation.options.v1',
@@ -55,13 +60,17 @@ const INVENTORY = [
   'muslim.preAlert.v1',
   'muslim.prayer.v1',
   'muslim.prayer.minutes.v1',
+  'muslim.qada.v1',
   'muslim.push.v1',
   'muslim.reading.v1',
   'muslim.review.v1',
   'muslim.shortcuts.order.v1',
   'muslim.sources.v1',
   'muslim.tasbih.v1',
+  'muslim.today.state.v1',
   'muslim.welcome.v1',
+  'muslim.wird.cards.v1',
+  'muslim.wird.v1',
 ]
 
 class FakeLocal implements Storage {
@@ -175,12 +184,12 @@ describe('1. the inventory: one storage for every file', () => {
     expect(all.filter((f) => /\bindexedDB\b/.test(code(f)))).toEqual([])
   })
 
-  it('every key literal of web/src is in the inventory and is a user key (36: home cards and the adhan, add163); the session tab is not', () => {
+  it('every key literal of web/src is in the inventory and is a user key (70: home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢, 34 more); the session tab is not', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(36)
+    expect(INVENTORY).toHaveLength(70)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

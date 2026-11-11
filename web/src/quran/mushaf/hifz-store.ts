@@ -1,36 +1,76 @@
 import { useSyncExternalStore } from 'react'
 import { createEmptyCard, fsrs, Rating, type Card, type Grade } from 'ts-fsrs'
 import { deviceStorage } from '../../storage/device'
+import { JUZ_KEYS, pageJuz } from './hifz-keys'
 
 // Memorisation (add-on 0072-add130 §1.1): the person hides the words of a page (word, line or ayah at a time), recites
 // from memory, reveals a word with a tap, then says how it went; the next review of that page is scheduled by FSRS
 // (ts-fsrs 5.4.2, MIT, Open Spaced Repetition: a ready open-source library, not an algorithm of ours). Default
-// parameters, no fuzz, so the same answers give the same dates. Kept on this device only; no notification (CLAUDE.md
-// §11): a quiet line at the top of the mushaf on the day a review is due, and «خطتي».
+// parameters, no fuzz, so the same answers give the same dates. The cards go to the person's own iCloud, one key a juz
+// (1.3, add-on 0072-add163 §٢.8); the quiet line's day stays on this device. No notification (CLAUDE.md §11): a quiet
+// line at the top of the mushaf on the day a review is due, and «خطتي».
 
 export type HideLevel = 'word' | 'line' | 'ayah'
-type Stored = { v: 1; cards: Record<string, Omit<Card, 'due' | 'last_review'> & { due: string; last_review?: string }>; dismissed?: string }
+type StoredCard = Omit<Card, 'due' | 'last_review'> & { due: string; last_review?: string }
+type Stored = { v: 1; cards: Record<string, StoredCard>; dismissed?: string }
+/** On this device: the quiet line's day (and, from before 1.3, every card). */
 const KEY = 'imuslim.hifz.v1'
 const scheduler = fsrs({ enable_fuzz: false })
 
-function read(): Stored {
+const parse = (raw: string | null): Stored | null => {
   try {
-    const j = JSON.parse(deviceStorage.getItem(KEY) ?? 'null') as Stored | null
+    const j = JSON.parse(raw ?? 'null') as Stored | null
     if (j && j.v === 1 && j.cards && typeof j.cards === 'object') return j
   } catch {
-    // unreadable: start again
+    // unreadable
   }
-  return { v: 1, cards: {} }
+  return null
+}
+/** The cards of every juz key; while none is written yet, the cards kept before 1.3 in one key (moved on the next
+ *  write). */
+function read(): Stored {
+  const own = parse(deviceStorage.getItem(KEY)) ?? { v: 1, cards: {} }
+  const cards: Record<string, StoredCard> = {}
+  let any = false
+  for (const k of JUZ_KEYS) {
+    const j = parse(deviceStorage.getItem(k))
+    if (j) {
+      any = true
+      Object.assign(cards, j.cards)
+    }
+  }
+  return { v: 1, cards: any ? cards : own.cards, ...(own.dismissed ? { dismissed: own.dismissed } : {}) }
 }
 let data = read()
 const listeners = new Set<() => void>()
 function write(d: Stored) {
+  const before = data
   data = d
   try {
-    deviceStorage.setItem(KEY, JSON.stringify(d))
+    const byJuz = new Map<number, Record<string, StoredCard>>()
+    for (const [p, c] of Object.entries(d.cards)) {
+      const j = pageJuz(Number(p))
+      if (!byJuz.has(j)) byJuz.set(j, {})
+      byJuz.get(j)![p] = c
+    }
+    const moving = Object.keys(parse(deviceStorage.getItem(KEY))?.cards ?? {}).length > 0
+    JUZ_KEYS.forEach((k, i) => {
+      const cards = byJuz.get(i + 1)
+      const was = Object.entries(before.cards).filter(([p]) => pageJuz(Number(p)) === i + 1)
+      const same = !moving && JSON.stringify(Object.fromEntries(was)) === JSON.stringify(cards ?? {})
+      if (same) return
+      if (cards) deviceStorage.setItem(k, JSON.stringify({ v: 1, cards }))
+      else deviceStorage.removeItem(k)
+    })
+    deviceStorage.setItem(KEY, JSON.stringify({ v: 1, cards: {}, ...(d.dismissed ? { dismissed: d.dismissed } : {}) }))
   } catch {
     // storage unavailable: the plan lasts this visit
   }
+  for (const f of listeners) f()
+}
+/** Read again from storage (after iCloud's merge, or in tests). */
+export function reloadHifz() {
+  data = read()
   for (const f of listeners) f()
 }
 
@@ -56,6 +96,27 @@ export function rate(page: number, grade: Grade, now = new Date()): Date {
   write({ ...data, cards: { ...data.cards, [String(page)]: fromCard(next) } })
   return next.due
 }
+/** Pages memorised in «خطتي» (add-on 0072-add163 §٢): each page not yet in the plan enters it as recited well today,
+ *  so its first review comes by FSRS; a page already there keeps its own schedule. */
+export function addPages(pages: number[], now = new Date()) {
+  const cards = { ...data.cards }
+  let changed = false
+  for (const page of pages) {
+    if (cards[String(page)]) continue
+    cards[String(page)] = fromCard(scheduler.next(createEmptyCard(now), now, Rating.Good).card)
+    changed = true
+  }
+  if (changed) write({ ...data, cards })
+}
+/** «أوقف الخطة أيامًا»: the reviews move with the plan by the days it was paused. */
+export function shiftDue(days: number) {
+  if (!days) return
+  const cards = Object.fromEntries(Object.entries(data.cards).map(([p, c]) => [p, { ...c, due: new Date(new Date(c.due).getTime() + days * 86_400_000).toISOString() }]))
+  write({ ...data, cards })
+}
+/** A page brought back to review today (the self-test's «تحتاج مراجعة»): FSRS's «again» for it. */
+export const reviewAgain = (page: number, now = new Date()) => rate(page, Rating.Again, now)
+
 export function removeFromPlan(page: number) {
   const cards = { ...data.cards }
   delete cards[String(page)]

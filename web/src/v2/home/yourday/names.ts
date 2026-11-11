@@ -13,6 +13,8 @@ import { creditText } from '../sky/weather-credit'
 import { HOME } from '../strings'
 import type { CardId } from './model'
 import { HOME_CARDS } from './strings'
+import { hasWirdPlan } from '../../wird/stores'
+import { WIRD } from '../../wird/strings'
 
 const SALAF_TITLE = 'من أقوال السلف'
 const shortcutsLook = () => shortcutStyle(location.search)
@@ -21,7 +23,7 @@ export function cardName(id: CardId, lang: Lang): string {
   const H = HOME_CARDS[lang]
   switch (id) {
     case 'wird':
-      return ''
+      return WIRD[lang].cardTitle
     case 'shortcuts':
       return H.shortcuts
     case 'ayah':
@@ -52,12 +54,12 @@ export function cardName(id: CardId, lang: Lang): string {
 }
 
 /** Whether this build, in this language and look, can draw the card at all (the arrange and add lists name only these).
- *  «وِردي اليوم» has its place kept (add-on 0072-add154 §5) and shows once the reading plan of 1.3 is in the app. */
+ *  «وِردي اليوم» (add-on 0072-add154 §5) only when the reader has a memorisation plan (../../wird/WirdCard.tsx). */
 export function cardAvailable(id: CardId, lang: Lang): boolean {
   const look = shortcutsLook()
   switch (id) {
     case 'wird':
-      return false
+      return hasWirdPlan()
     case 'shortcuts':
       return look === 'off' || shortcutPlace(location.search) === 'date'
     case 'mawaqif':

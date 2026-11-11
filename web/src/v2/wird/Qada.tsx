@@ -1,0 +1,129 @@
+// The fasts to make up in «أهدافي» (add-on 0072-add154 §١; boards A4 and A7): in Ramadan, «أفطرت اليوم؟» with the
+// four reasons that allow not fasting with a make-up (travel, illness, menstruation, postnatal bleeding), each adding
+// the day to «قضاء الصيام», and the source as an ayah in the reader (Al-Baqarah 184); the count kept by the user, with
+// one more, one less and «صمت اليوم قضاءً». No fatwa text. The count goes to the user's own iCloud; the reason stays
+// on this device, for that day.
+import { useI18n } from '../../i18n'
+import { navigate, quranPath } from '../../quran/route'
+import { fill, num } from '../daily/format'
+import { hijriOf } from '../daily/ramadan/ramadan-model'
+import { useHijriOffset } from '../daily/hijri-offset'
+import { adjustOwed, FAST_REASONS, fastNotToday, localDay, madeUp, qadaLeft, type FastReason } from './model'
+import { qadaStore, todayStore } from './stores'
+import { WIRD, type WirdStrings } from './strings'
+import './wird.css'
+
+const reasonName = (r: FastReason, W: WirdStrings) => (r === 'travel' ? W.rTravel : r === 'ill' ? W.rIll : r === 'hayd' ? W.rHayd : W.rNifas)
+
+/** Today's Hijri date on this device (after the user's and the global offset). */
+export function useHijriToday() {
+  const offset = useHijriOffset()
+  const d = new Date()
+  return hijriOf({ y: d.getFullYear(), m: d.getMonth() + 1, d: d.getDate() }, offset)
+}
+
+/** «اليوم في رمضان · أفطرت اليوم؟» (A7), in Ramadan only. */
+export function RamadanFastCard() {
+  const { lang } = useI18n()
+  const W = WIRD[lang]
+  const h = useHijriToday()
+  const ts = todayStore.use()
+  const q = qadaStore.use()
+  if (!h || h.month !== 9) return null
+  const today = localDay()
+  const chosen = ts.fast?.day === today ? ts.fast.reason : null
+  const pick = (r: FastReason) => {
+    const out = fastNotToday(q, ts, today, r, h.year)
+    qadaStore.set(out.qada)
+    todayStore.set(out.state)
+  }
+  return (
+    <section className="dt-card wd-card wd-ramadan" aria-labelledby="wd-rmd" data-testid="ramadan-fast">
+      <div className="wd-head">
+        <h2 id="wd-rmd">{W.ramadanToday}</h2>
+        {chosen && <span className="dt-row-sub">{W.addedToday}</span>}
+      </div>
+      <p className="wd-q">{W.notFasting}</p>
+      <p className="dt-row-sub">{W.notFastingHint}</p>
+      <div className="dt-chips wd-chips">
+        {FAST_REASONS.map((r) => (
+          <button key={r} type="button" className="dt-chip wd-chip" aria-pressed={chosen === r} onClick={() => pick(r)} data-testid={`fast-${r}`}>
+            {reasonName(r, W)}
+          </button>
+        ))}
+      </div>
+      <a
+        className="wd-src"
+        href={quranPath(2, 184)}
+        onClick={(e) => {
+          e.preventDefault()
+          navigate(quranPath(2, 184))
+        }}
+        data-testid="src-baqarah-184"
+      >
+        <b>{W.source}</b>
+        <span>{W.ayahSource}</span>
+      </a>
+      <p className="dt-note">{W.reasonPrivate}</p>
+    </section>
+  )
+}
+
+/** «قضاء الصيام» (A4): shown when something is recorded, in Ramadan, or once the user added it. */
+export function QadaCard({ force = false }: { force?: boolean }) {
+  const { lang } = useI18n()
+  const W = WIRD[lang]
+  const q = qadaStore.use()
+  const ts = todayStore.use()
+  const h = useHijriToday()
+  const inRamadan = h?.month === 9
+  if (!force && !q.owed && !q.shown && !inRamadan) return null
+  const left = qadaLeft(q)
+  const today = localDay()
+  const madeToday = ts.made === today
+  return (
+    <section className="dt-card wd-card" aria-labelledby="wd-qada" data-testid="qada">
+      <div className="wd-head">
+        <h2 id="wd-qada">{W.qadaTitle}</h2>
+        <span className="dt-row-sub">{W.youKeep}</span>
+      </div>
+      <div className="wd-qada-row">
+        <div className="wd-tx">
+          <span className="wd-big" aria-live="polite" data-testid="qada-left">
+            {left || madeToday ? fill(W.qadaLeft, { n: num(left, lang) }) : W.qadaNone}
+          </span>
+          {q.owed > 0 && <span className="wd-t2">{q.year ? fill(W.qadaFrom, { year: num(q.year, lang), n: num(q.owed, lang) }) : fill(W.qadaOf, { n: num(q.owed, lang) })}</span>}
+        </div>
+        <div className="wd-step">
+          <button type="button" className="wd-round" aria-label={W.oneLess} disabled={left === 0} onClick={() => qadaStore.set(adjustOwed(q, -1))} data-testid="qada-less">
+            −
+          </button>
+          <button type="button" className="wd-round" aria-label={W.oneMore} onClick={() => qadaStore.set({ ...adjustOwed(q, 1), shown: true })} data-testid="qada-more">
+            +
+          </button>
+        </div>
+      </div>
+      {(left > 0 || madeToday) && (
+        <button
+          type="button"
+          className="dt-btn dt-btn-primary dt-btn-wide"
+          aria-pressed={madeToday}
+          onClick={() => {
+            if (madeToday) {
+              qadaStore.set(madeUp(q, true))
+              const { made: _, ...rest } = ts
+              todayStore.set(rest)
+            } else {
+              qadaStore.set(madeUp(q))
+              todayStore.set({ ...ts, made: today })
+            }
+          }}
+          data-testid="qada-made"
+        >
+          {madeToday ? W.fastedDone : W.fastedToday}
+        </button>
+      )}
+      <p className="dt-note">{W.qadaNote}</p>
+    </section>
+  )
+}

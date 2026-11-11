@@ -5,7 +5,7 @@
 //
 // What is copied: the keys of CLOUD_KEYS; of «muslim.reading.v1» everything but the notes (Apple asks that personal
 // text not be kept in the key-value store, which is stored unencrypted on disk): the notes stay on the device and in
-// the backup file. The place, the «صليت» log, the alerts and the rest stay on the device.
+// the backup file. The place, the «صليت» log, «حالي اليوم», the alerts and the rest stay on the device.
 //
 // How two copies become one (the reviews of 25–26 October: nothing a phone holds may be replaced by another's):
 // - Each key in iCloud is {v, c, t, d, x, a}: the value, a Lamport counter, the wall time, the device that wrote it,
@@ -64,6 +64,42 @@ export const CLOUD_KEYS = {
   'muslim.hijri.offset.v1': 'newest',
   // «لكل صلاة صوتها» (add-on 0072-add163 §٣: «as other settings»): each prayer's choice, muezzin, volume, iqama.
   'muslim.adhan.v1': 'newest',
+  // «يومك وحفظك» (add-on 0072-add163 §٢.8, iCloud as recommended): the memorisation plan, the review cards of the
+  // hadiths to memorise, the khatma (in «muslim.reading.v1» above), the count of fasts to make up, and the pages'
+  // review cards one key a juz (quran/mushaf/hifz-store.ts). «حالي اليوم» (muslim.today.state.v1) stays on the device.
+  'muslim.wird.v1': 'newest',
+  'muslim.wird.cards.v1': 'newest',
+  'muslim.qada.v1': 'newest',
+  'imuslim.hifz.j01.v1': 'newest',
+  'imuslim.hifz.j02.v1': 'newest',
+  'imuslim.hifz.j03.v1': 'newest',
+  'imuslim.hifz.j04.v1': 'newest',
+  'imuslim.hifz.j05.v1': 'newest',
+  'imuslim.hifz.j06.v1': 'newest',
+  'imuslim.hifz.j07.v1': 'newest',
+  'imuslim.hifz.j08.v1': 'newest',
+  'imuslim.hifz.j09.v1': 'newest',
+  'imuslim.hifz.j10.v1': 'newest',
+  'imuslim.hifz.j11.v1': 'newest',
+  'imuslim.hifz.j12.v1': 'newest',
+  'imuslim.hifz.j13.v1': 'newest',
+  'imuslim.hifz.j14.v1': 'newest',
+  'imuslim.hifz.j15.v1': 'newest',
+  'imuslim.hifz.j16.v1': 'newest',
+  'imuslim.hifz.j17.v1': 'newest',
+  'imuslim.hifz.j18.v1': 'newest',
+  'imuslim.hifz.j19.v1': 'newest',
+  'imuslim.hifz.j20.v1': 'newest',
+  'imuslim.hifz.j21.v1': 'newest',
+  'imuslim.hifz.j22.v1': 'newest',
+  'imuslim.hifz.j23.v1': 'newest',
+  'imuslim.hifz.j24.v1': 'newest',
+  'imuslim.hifz.j25.v1': 'newest',
+  'imuslim.hifz.j26.v1': 'newest',
+  'imuslim.hifz.j27.v1': 'newest',
+  'imuslim.hifz.j28.v1': 'newest',
+  'imuslim.hifz.j29.v1': 'newest',
+  'imuslim.hifz.j30.v1': 'newest',
 } as const satisfies Record<string, Kind>
 export type CloudKey = keyof typeof CLOUD_KEYS
 // Object.prototype.hasOwnProperty, not Object.hasOwn (Safari 15.4): the iOS target is 15.0 (add-on 0072-add152 §4).
