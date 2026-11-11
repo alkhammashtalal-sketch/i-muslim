@@ -1,0 +1,3143 @@
+{
+ "_about": "scripts/audit/lang-barrier.mjs --write-baseline: per language and kind, the counts the ratchet holds (englishOnly, arabicOnly, absent, latinLeak; add-on 0072-add160 §أ). --strict fails when a count rises above its line here; lower a line when its count falls. The target is zero.",
+ "written": "2026-11-11",
+ "skipped": [],
+ "counts": {
+  "ar": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 27
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "en": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 12335,
+    "absent": 1473,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 277,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 0,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ur": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 13531,
+    "absent": 1532,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 280,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 10
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "id": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 12687,
+    "absent": 1400,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 277,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ms": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 23376,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 425,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1226,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 47,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 5,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "tr": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 13225,
+    "absent": 1307,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 277,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 6,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "fr": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 15025,
+    "absent": 1485,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 338,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1189,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 32,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 3,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "es": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 1,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 14217,
+    "absent": 1510,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 280,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 6,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "bn": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 14345,
+    "absent": 1071,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 285,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 28
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 6,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "hi": {
+   "ayah": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 14381,
+    "absent": 547,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 279,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 1
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 113
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "fa": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 12600,
+    "absent": 1539,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 277,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 13
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 10,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ru": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 12730,
+    "absent": 1450,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 280,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 17
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "zh": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 15845,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 278,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 15
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "sw": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 19375,
+    "absent": 65,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 342,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1212,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 10,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ha": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 15813,
+    "absent": 607,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 311,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1191,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 33,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 7,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "de": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 20900,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 357,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1217,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ps": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 19996,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 344,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1212,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 14
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "uz": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 21870,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 395,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1221,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 1
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 44,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 3,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 100
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "bs": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 13138,
+    "absent": 1524,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 277,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1179,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "so": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 22150,
+    "absent": 1,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 395,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1222,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 44,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 3,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "am": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 20131,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 344,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1212,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 1
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 99
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 10,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "yo": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 21947,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 389,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1222,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 43,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 3,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "tl": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 14227,
+    "absent": 1107,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 285,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1180,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 25,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 6,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 10,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ta": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 20285,
+    "absent": 97,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 352,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1215,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 1
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 101
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ml": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 20336,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 342,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1210,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 15
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ku": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 14343,
+    "absent": 1084,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 282,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1183,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 26,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 13
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 6,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 11,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "th": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 19740,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 344,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1212,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 15
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "vi": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 18018,
+    "absent": 349,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 326,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1209,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 37,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "ja": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 22732,
+    "absent": 1,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 409,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1225,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 1
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 44,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 5,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 100
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "pt": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 17060,
+    "absent": 529,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 331,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1210,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 29,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 2,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 7,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "it": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 22597,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 402,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1222,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 44,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 5,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 9,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  },
+  "az": {
+   "ayah": {
+    "englishOnly": 6236,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "tafsir": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "hadith": {
+    "englishOnly": 0,
+    "arabicOnly": 21623,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "adhkar": {
+    "englishOnly": 0,
+    "arabicOnly": 386,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "names": {
+    "englishOnly": 0,
+    "arabicOnly": 1221,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "salaf": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 26,
+    "latinLeak": 0
+   },
+   "lessons": {
+    "englishOnly": 148,
+    "arabicOnly": 137,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fasting": {
+    "englishOnly": 0,
+    "arabicOnly": 44,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "fatwas": {
+    "englishOnly": 0,
+    "arabicOnly": 16,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ask": {
+    "englishOnly": 0,
+    "arabicOnly": 411,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "cards": {
+    "englishOnly": 0,
+    "arabicOnly": 3670,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "siri": {
+    "englishOnly": 0,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "widgets": {
+    "englishOnly": 0,
+    "arabicOnly": 5,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "ui": {
+    "englishOnly": 3,
+    "arabicOnly": 0,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "notifications": {
+    "englishOnly": 0,
+    "arabicOnly": 8,
+    "absent": 0,
+    "latinLeak": 0
+   },
+   "store": {
+    "englishOnly": 0,
+    "arabicOnly": 10,
+    "absent": 0,
+    "latinLeak": 0
+   }
+  }
+ }
+}
