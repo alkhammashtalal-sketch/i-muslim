@@ -1,0 +1,344 @@
+{
+ "_generated": {
+  "by": "scripts/lessons/langs.mjs",
+  "from": "data/processed (meanings*.jsonl, hadith.jsonl); web/src/lessons/{wudu,prayer}-data.json",
+  "addon": "0072-add160 §أ6"
+ },
+ "lang": "ms",
+ "ayat": {
+  "quran:1:1": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "3511680424b96816"
+   }
+  },
+  "quran:1:2": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "710fc6535f2534b0"
+   }
+  },
+  "quran:1:3": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "72cddcef0e7b0659"
+   }
+  },
+  "quran:1:4": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "b0755120a13ba423"
+   }
+  },
+  "quran:1:5": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "0eed348e581d4509"
+   }
+  },
+  "quran:1:6": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "7d625971cd5e3dae"
+   }
+  },
+  "quran:1:7": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "66a5d784c261019d"
+   }
+  },
+  "quran:5:6": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "f73600791f7ab015"
+   }
+  },
+  "quran:112:1": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "604bea3efd3a2559"
+   }
+  },
+  "quran:112:2": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "3dc9d01cc81c3430"
+   }
+  },
+  "quran:112:3": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "c127a68a20e920a1"
+   }
+  },
+  "quran:112:4": {
+   "shown": "ms",
+   "src": "ksu",
+   "translator": "Basmeih",
+   "sha": {
+    "text": "25a056a8c5b7df66"
+   }
+  }
+ },
+ "hadith": {
+  "3018": {
+   "shown": "en"
+  },
+  "3033": {
+   "shown": "en"
+  },
+  "3059": {
+   "shown": "en"
+  },
+  "3086": {
+   "shown": "en"
+  },
+  "3095": {
+   "shown": "en"
+  },
+  "3096": {
+   "shown": "en"
+  },
+  "3100": {
+   "shown": "ar"
+  },
+  "3103": {
+   "shown": "en"
+  },
+  "3104": {
+   "shown": "en"
+  },
+  "3105": {
+   "shown": "en"
+  },
+  "3177": {
+   "shown": "en"
+  },
+  "3185": {
+   "shown": "en"
+  },
+  "3230": {
+   "shown": "ar"
+  },
+  "3284": {
+   "shown": "en"
+  },
+  "3313": {
+   "shown": "en"
+  },
+  "3368": {
+   "shown": "en"
+  },
+  "3444": {
+   "shown": "en"
+  },
+  "3534": {
+   "shown": "en"
+  },
+  "3535": {
+   "shown": "en"
+  },
+  "3566": {
+   "shown": "en"
+  },
+  "3727": {
+   "shown": "en"
+  },
+  "4560": {
+   "shown": "ms",
+   "src": "hadeethenc",
+   "version": "v1.2.0",
+   "sha": {
+    "text": "7c50a8fbae5cbdc0"
+   }
+  },
+  "5215": {
+   "shown": "en"
+  },
+  "5321": {
+   "shown": "en"
+  },
+  "5377": {
+   "shown": "en"
+  },
+  "5378": {
+   "shown": "en"
+  },
+  "5382": {
+   "shown": "en"
+  },
+  "5391": {
+   "shown": "en"
+  },
+  "5844": {
+   "shown": "en"
+  },
+  "6050": {
+   "shown": "en"
+  },
+  "8375": {
+   "shown": "en"
+  },
+  "8378": {
+   "shown": "en"
+  },
+  "8380": {
+   "shown": "en"
+  },
+  "8381": {
+   "shown": "en"
+  },
+  "8383": {
+   "shown": "en"
+  },
+  "8384": {
+   "shown": "en"
+  },
+  "8386": {
+   "shown": "en"
+  },
+  "8388": {
+   "shown": "en"
+  },
+  "10883": {
+   "shown": "en"
+  },
+  "10901": {
+   "shown": "en"
+  },
+  "10902": {
+   "shown": "en"
+  },
+  "10906": {
+   "shown": "en"
+  },
+  "10908": {
+   "shown": "en"
+  },
+  "10909": {
+   "shown": "en"
+  },
+  "10915": {
+   "shown": "en"
+  },
+  "10916": {
+   "shown": "en"
+  },
+  "10922": {
+   "shown": "en"
+  },
+  "10925": {
+   "shown": "en"
+  },
+  "10927": {
+   "shown": "en"
+  },
+  "10928": {
+   "shown": "en"
+  },
+  "10931": {
+   "shown": "en"
+  },
+  "10941": {
+   "shown": "en"
+  },
+  "10945": {
+   "shown": "en"
+  },
+  "10947": {
+   "shown": "en"
+  },
+  "10951": {
+   "shown": "en"
+  },
+  "65081": {
+   "shown": "en"
+  },
+  "65082": {
+   "shown": "en"
+  },
+  "65098": {
+   "shown": "en"
+  },
+  "65100": {
+   "shown": "en"
+  },
+  "65104": {
+   "shown": "en"
+  },
+  "65349": {
+   "shown": "ar"
+  },
+  "65435": {
+   "shown": "ar"
+  },
+  "65440": {
+   "shown": "ar"
+  },
+  "65441": {
+   "shown": "ar"
+  },
+  "65442": {
+   "shown": "ar"
+  },
+  "65446": {
+   "shown": "ar"
+  },
+  "65459": {
+   "shown": "ar"
+  },
+  "65463": {
+   "shown": "en"
+  },
+  "65532": {
+   "shown": "ar"
+  },
+  "65533": {
+   "shown": "ar"
+  },
+  "65731": {
+   "shown": "ar"
+  },
+  "65732": {
+   "shown": "ar"
+  }
+ },
+ "count": {
+  "ayat": {
+   "human": 12,
+   "en": 0
+  },
+  "hadith": {
+   "human": 1,
+   "en": 58,
+   "ar": 13
+  },
+  "parts": {
+   "en": 14,
+   "ar": 27
+  }
+ }
+}
