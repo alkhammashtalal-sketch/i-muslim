@@ -26,10 +26,23 @@ const GPS_AT_KEY = 'muslim.place.gpsAt.v1'
 const PREVIOUS_KEY = 'muslim.place.previous.v1'
 /** What usePlace (web/src/v2/daily/place.tsx) and the app's device part listen to for a new place. */
 export const PLACE_EVENT = 'muslim:place'
+/** What the app's native part sends when the clock, the time zone or the day changed (web/src/native/time-watch.ts). */
+export const TIME_EVENT = 'muslim:timechange'
 /** A located place is read again on open at most this often. */
 export const GPS_REFRESH_EVERY_MS = 3 * 3600_000
 /** And replaced only when the new position is farther than this from it. */
 export const GPS_MOVE_M = 10_000
+/** After a flight (add-on 0072-add163 §٥, idea #2): the phone's time zone is no longer the located place's, so the place is
+ *  read again at the next open without waiting the hours, at most this often while the two differ. */
+export const GPS_ZONE_RETRY_MS = 15 * 60_000
+/** The time zone the phone is in now. */
+export const deviceZone = (): string | null => {
+  try {
+    return Intl.DateTimeFormat().resolvedOptions().timeZone ?? null
+  } catch {
+    return null
+  }
+}
 
 export function savedPlace(storage: Pick<Storage, 'getItem'> | undefined = deviceStorage): Place | null {
   try {
@@ -93,11 +106,15 @@ export function previousPlace(storage: Pick<Storage, 'getItem'> | undefined = de
 }
 
 /** A refresh is due: the place was located (a city never is), and it was last read GPS_REFRESH_EVERY_MS ago or more,
- *  never, or at a time after now (the clock moved back). */
-export function gpsRefreshDue(place: Place | null, lastAt: number | null, now: number): boolean {
+ *  never, or at a time after now (the clock moved back); or, given the phone's time zone (`zone`) and it is not the
+ *  place's (a flight), GPS_ZONE_RETRY_MS ago or more. Still in the foreground only, with the permission already granted
+ *  (refreshGpsPlace): nothing in the background. */
+export function gpsRefreshDue(place: Place | null, lastAt: number | null, now: number, zone?: string | null): boolean {
   if (place?.source !== 'gps') return false
   if (lastAt === null || !Number.isFinite(lastAt)) return true
-  return now - lastAt >= GPS_REFRESH_EVERY_MS || lastAt > now + 60_000
+  if (lastAt > now + 60_000) return true
+  if (zone && zone !== place.timeZone && now - lastAt >= GPS_ZONE_RETRY_MS) return true
+  return now - lastAt >= GPS_REFRESH_EVERY_MS
 }
 
 /** The new position is far enough from the saved one to replace it. */
@@ -128,6 +145,8 @@ type RefreshDeps = {
   granted?: () => Promise<boolean>
   read?: (timeoutMs: number) => Promise<Place>
   limitMs?: number
+  /** The phone's time zone now (deviceZone); none: the hours alone decide. */
+  zone?: () => string | null
 }
 
 /** The app's open: read a located place again when it is due and the permission is granted, and keep the new one only
@@ -143,7 +162,7 @@ export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result:
     const raw = storage?.getItem(GPS_AT_KEY)
     lastAt = raw == null ? null : Number(raw)
   } catch {}
-  if (!gpsRefreshDue(before, lastAt, now())) return { result: 'not-due', place: before }
+  if (!gpsRefreshDue(before, lastAt, now(), deps.zone?.())) return { result: 'not-due', place: before }
   if (!(await (deps.granted ?? locationGranted)())) return { result: 'not-granted', place: before }
   // the attempt counts, so a phone with no fix does not try at every open
   try {
@@ -176,14 +195,16 @@ export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result:
   return { result: 'moved', place }
 }
 
-/** refreshGpsPlace a moment after the app opens and each time it comes back to the screen (the throttle decides), and
- *  PLACE_EVENT when the place moved. Returns the cleanup (for a React effect). */
+/** refreshGpsPlace a moment after the app opens, each time it comes back to the screen (the throttle decides), and when
+ *  the app's native part says the clock or the time zone changed («muslim:timechange», web/src/native/time-watch.ts),
+ *  with the phone's time zone (a flight makes it due); PLACE_EVENT when the place moved. Returns the cleanup (for a
+ *  React effect). */
 export function startGpsRefresh(delayMs = 2000): () => void {
   let busy = false
   const run = () => {
     if (busy || globalThis.document?.visibilityState === 'hidden') return
     busy = true
-    void refreshGpsPlace()
+    void refreshGpsPlace({ zone: deviceZone })
       .then(({ result }) => {
         if (result === 'moved') window.dispatchEvent(new Event(PLACE_EVENT))
       })
@@ -193,9 +214,12 @@ export function startGpsRefresh(delayMs = 2000): () => void {
   const t = setTimeout(run, delayMs)
   const visible = () => document.visibilityState === 'visible' && run()
   document.addEventListener('visibilitychange', visible)
+  const w = globalThis.window as (Window & typeof globalThis) | undefined
+  w?.addEventListener?.(TIME_EVENT, run)
   return () => {
     clearTimeout(t)
     document.removeEventListener('visibilitychange', visible)
+    w?.removeEventListener?.(TIME_EVENT, run)
   }
 }
 

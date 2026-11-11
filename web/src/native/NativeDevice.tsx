@@ -8,6 +8,9 @@
 //   - the iOS widgets' data is written again at launch, at each return, and after a change they show (the place, the
 //     language, the prayer settings, the tasbih, the adhkar: «muslim:widgets»); a widget's link imuslim://… opens its
 //     page (reply 0046, web/src/native/widget-data.ts, @capacitor/app).
+//   - never a stale time (add-on 0072-add163 §٥, idea #2; time-watch.ts): the clock, the time zone or the day changing
+//     (the native parts' «muslim:timechange», the local midnight, a new zone on return) plans the alerts and writes
+//     the widgets' data again;
 //   - in the Android app, the back button goes one step back inside it (reply 0066, android/back.ts); a recitation
 //     shows on the lock screen through the app's media session (reply 0067, android/media.ts), and the app icon's
 //     shortcuts open «سبّح»، «اسأل»، «القبلة»، «أذكار الوقت» in the interface language (android/shortcuts.ts, add-on
@@ -23,6 +26,7 @@ import { onAlertTap, rescheduleAlerts } from './device'
 import { noteAlertTap, noteLaunch, reviewMoment } from './review'
 import { MeaningsStrip } from './MeaningsStrip'
 import { requestWidgetSync, syncWidgets } from './widget-data'
+import { watchTime } from './time-watch'
 import { installAndroidBack } from './android/back'
 import { installAndroidMedia } from './android/media'
 import { setIconShortcuts } from './android/shortcuts'
@@ -74,6 +78,16 @@ export function NativeDevice({ lang, content, go }: { lang: string; content: str
   useEffect(() => {
     requestWidgetSync()
   }, [lang, content])
+
+  // The time changed under the app: the alerts and the widgets follow it (time-watch.ts).
+  useEffect(
+    () =>
+      watchTime(() => {
+        void rescheduleAlerts(now.current.lang)
+        void syncWidgets()
+      }),
+    [],
+  )
 
   useEffect(() => {
     // iOS sends both «resume» and «visibilitychange» on the way back: one run for both.
