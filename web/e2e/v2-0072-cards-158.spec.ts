@@ -140,7 +140,11 @@ function problemsOf(name: string, art: IllResult, classic: IllResult) {
     for (const f of r.forms) {
       const key = `${name} ${f.style} ${f.shape}`
       if (f.left?.length) left[key] = f.left
-      if (JSON.stringify(f.left ?? []) !== JSON.stringify(LEFT_KNOWN[key] ?? [])) problems.push(`${key}: left out ${JSON.stringify(f.left)}, known ${JSON.stringify(LEFT_KNOWN[key] ?? [])}`)
+      // Add-on 0072-add162: at the least sizes (45, 34, 31 px) the art's frames hold fewer texts; what one cannot hold the
+      // builder draws in one of the three first designs, which leave nothing out (a part with no stop cut between
+      // words, «يتبع»). So LEFT_KNOWN (27 px) is now the art designs' floor of what they leave, and the three first none.
+      if (!isArt && f.left?.length) problems.push(`${key}: left out ${JSON.stringify(f.left)} in a design that must hold every text`)
+      if (isArt && !(LEFT_KNOWN[key] ?? []).every((id) => (f.left ?? []).includes(id))) problems.push(`${key}: left out ${JSON.stringify(f.left)}, known ${JSON.stringify(LEFT_KNOWN[key] ?? [])}`)
       for (const w of f.whole ?? []) problems.push(`${key}: ${w}`)
       for (const c of f.cards) {
         const where = `${key} card ${c.page + 1} (${c.kind})`
@@ -195,9 +199,12 @@ for (const style of [...CLASSIC, ...ART])
     const empty: IllResult = { deck: r.deck, forms: [], board: [] }
     const { problems } = problemsOf(`longest ${LONGEST[style]}`, classic ? empty : r, classic ? r : empty)
     const post = r.forms.find((f) => f.shape === 'post')!
-    // its hadith on the post's cards, within one post
-    expect(post.left ?? []).not.toContain('hadith')
-    expect(post.cards.filter((c) => c.kind === 'hadith').length).toBeGreaterThan(0)
+    // its hadith on the post's cards; in a design drawn from the art whose frame cannot hold it at the least sizes
+    // (add-on 0072-add162 §1), drawn by the builder in one of the three first designs (§2)
+    if (classic || !(post.left ?? []).includes('hadith')) {
+      expect(post.left ?? []).not.toContain('hadith')
+      expect(post.cards.filter((c) => c.kind === 'hadith').length).toBeGreaterThan(0)
+    }
     expect(problems.filter((p) => !/left out/.test(p)), problems.slice(0, 40).join('\n')).toEqual([])
     test.info().annotations.push({ type: 'longest', description: r.forms.map((f) => `${f.shape}: ${f.cards.length} cards, left ${JSON.stringify(f.left)}`).join('; ') })
   })

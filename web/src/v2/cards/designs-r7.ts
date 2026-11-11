@@ -636,9 +636,11 @@ R7.iznik = (shape, W) => {
   const hw = 0.78 * ia
   const hh = ib * Math.sqrt(1 - 0.78 * 0.78)
   const body: Rect = { x0: C[0] - hw, x1: C[0] + hw, top: C[1] - hh, bottom: C[1] + hh }
+  // the slot 42 px tall (r7: 34): the number and the app's name at their least size, 31 px (add-on 0072-add162 §1),
+  // are 38 px of ink; its width where the field's ellipse is that tall
   const slotAt = (y: number): Slot => {
-    const d = Math.abs(y - C[1]) + 17
-    return { cx: C[0], y0: y - 17, y1: y + 17, w: Math.min(260, 2 * ia * Math.sqrt(Math.max(0, 1 - (d / ib) ** 2)) - 24) }
+    const d = Math.abs(y - C[1]) + 21
+    return { cx: C[0], y0: y - 21, y1: y + 21, w: Math.min(260, 2 * ia * Math.sqrt(Math.max(0, 1 - (d / ib) ** 2)) - 24) }
   }
   return base('iznik', body, slotAt(C[1] - ib + 40), slotAt(C[1] + ib - 40), {
     ink: '#fdfdfb',

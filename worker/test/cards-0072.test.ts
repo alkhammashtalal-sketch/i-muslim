@@ -3,7 +3,7 @@
 //   - every card carries the source of every quoted text on it, and the app's explanation its title;
 //   - the cover first, the closing card last, at most 20 cards by default, and «١ من ٥» in the interface's digits.
 import { describe, expect, it } from 'vitest'
-import { clauses, cornerOf, defaultChoice, guarded, layoutSectionX, MIN_SCALE, sectionFits, spansOf, digitsOf, layoutDeck, layoutSection, MAX_CARDS, sentences, unitsOf, type Block, type Measure, type Section } from '../../web/src/v2/cards/model'
+import { clauses, cornerOf, defaultChoice, unfitIn, guarded, layoutSectionX, MIN_SCALE, sectionFits, spansOf, digitsOf, layoutDeck, layoutSection, POST_LIMIT, postRanges, sentences, unitsOf, type Block, type Measure, type Section } from '../../web/src/v2/cards/model'
 import { ayahDeck, answerDeck, salafDeck } from '../../web/src/v2/cards/decks'
 import { SALAF_CARDS } from '../../web/src/v2/daily/salaf/salaf-model'
 import type { AnswerResponse, PassageResponse } from '../../shared/api'
@@ -166,7 +166,10 @@ describe('layout: no mid-sentence cuts, the source on every card', () => {
     const sec: Section = { id: 'y', label: 'y', heading: 'y', blocks: [{ kind: 'quote', text: one, lang: 'ar', dir: 'rtl', source: 'المصدر' }] }
     expect(sectionFits(sec, measure(200))).toBe(false)
     expect(layoutDeck([sec], measure(200)).map((p) => p.kind)).toEqual(['cover', 'closing'])
-    expect(defaultChoice([sec], measure(200))).toEqual([])
+    // add-on 0072-add162 §2: the default choice keeps it (no section dropped silently); the builder draws the set in a
+    // design that holds it (CardsSheet, model.ts unfitIn)
+    expect(defaultChoice([sec], measure(200))).toEqual(['y'])
+    expect(unfitIn([sec], measure(200))).toEqual(['y'])
     // the same, a little shorter: drawn smaller on a card of its own
     const short = 'كلمة '.repeat(40).trim() + '.'
     const ok: Section = { ...sec, blocks: [{ kind: 'quote', text: short, lang: 'ar', dir: 'rtl', source: 'المصدر' }] }
@@ -183,7 +186,7 @@ describe('layout: no mid-sentence cuts, the source on every card', () => {
   })
 })
 
-describe('the set: cover first, closing last, 20 at most, the corner in the interface’s digits', () => {
+describe('the set: cover first, closing last, posts of 20 at most, the corner in the interface’s digits', () => {
   const many: Section[] = Array.from({ length: 12 }, (_, i) => ({
     id: `s${i}`,
     label: `قسم ${i}`,
@@ -196,16 +199,22 @@ describe('the set: cover first, closing last, 20 at most, the corner in the inte
     expect(pages.at(-1)!.kind).toBe('closing')
     expect(pages.filter((p) => p.kind === 'body').every((p) => p.kind === 'body' && p.pieces.length > 0)).toBe(true)
   })
-  it('the sections kept by default stay within 20 cards, in their order', () => {
+  // Add-on 0072-add162 §2: no longer «within 20 cards»; every section kept, and a set over 20 cards made as posts of 20
+  // at most, each its cover and closing card.
+  it('the sections kept by default are all of them, in their order; over 20 cards, posts of 20 at most', () => {
     const m = measure(200)
     const kept = defaultChoice(many, m)
-    const pages = layoutDeck(
-      many.filter((s) => kept.includes(s.id)),
-      m,
-    )
-    expect(pages.length).toBeLessThanOrEqual(MAX_CARDS)
-    expect(kept).toEqual(many.map((s) => s.id).filter((id) => kept.includes(id)))
-    expect(layoutDeck(many, m).length).toBeGreaterThan(MAX_CARDS)
+    expect(kept).toEqual(many.map((s) => s.id))
+    const one = layoutDeck(many, m)
+    expect(one.length).toBeGreaterThan(POST_LIMIT)
+    const posts = layoutDeck(many, m, true)
+    const runs = postRanges(posts)
+    expect(runs.length).toBeGreaterThan(1)
+    for (const r of runs) {
+      expect(r.to - r.from + 1).toBeLessThanOrEqual(POST_LIMIT)
+      expect([posts[r.from - 1].kind, posts[r.to - 1].kind]).toEqual(['cover', 'closing'])
+    }
+    expect(posts.filter((p) => p.kind === 'body')).toEqual(one.filter((p) => p.kind === 'body').map((p) => expect.objectContaining({ pieces: (p as { pieces: unknown }).pieces })))
   })
   it('«١ من ٥» in Arabic-Indic digits in Arabic, the language’s own elsewhere', () => {
     expect(cornerOf('ar', '{i} من {n}', 1, 5)).toBe('١ من ٥')

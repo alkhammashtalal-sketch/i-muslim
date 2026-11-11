@@ -1605,7 +1605,6 @@
   "stylePreview": "Pré-visualização: {name}",
   "scanHint": "Escaneie o código para obter o app",
   "count": "{n} cartões",
-  "tooMany": "Um post comporta no máximo 20 cartões: deixe de fora uma ou mais seções.",
   "none": "Escolha pelo menos uma seção.",
   "saveAll": "Salvar todos",
   "share": "Compartilhar",
@@ -1621,13 +1620,16 @@
   "cancel": "Cancelar",
   "fromSources": "Das fontes aprovadas",
   "explanation": "Explicação",
-  "tooLong": "Longo demais para um cartão neste tamanho, por isso fica fora dos cartões. Está completo no app.",
-  "overPost": "Sozinho ocupa {n} cartões neste tamanho, mais do que um post comporta, por isso não é escolhido. Escolha nas outras seções; o texto completo está no app.",
-  "fitPost": "Manter o que cabe em um post",
   "footnotes": "As notas de rodapé da tradução",
   "wholeLesson": "A lição inteira",
   "makeWhole": "Criar cartões da lição inteira",
-  "hadithMeaning": "Significado geral"
+  "hadithMeaning": "Significado geral",
+  "partOf": "Parte {i} de {n}",
+  "postGroup": "Publicação {k} ({a}–{b})",
+  "postsNote": "Uma publicação do Instagram comporta 20 fotos, por isso os cartões são feitos como várias publicações, cada uma com sua capa e seu cartão final. “Salvar todos” salva todos.",
+  "styleTooSmall": "A moldura de “{name}” não comporta algumas seções com texto confortável neste tamanho, por isso os cartões são feitos em “{other}”.",
+  "noStyleHolds": "Nenhum estilo comporta algumas seções com texto confortável neste tamanho; tente outro tamanho.",
+  "continues": "Continua…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Viagem",

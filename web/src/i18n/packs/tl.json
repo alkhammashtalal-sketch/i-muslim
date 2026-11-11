@@ -1551,7 +1551,6 @@
   "stylePreview": "Silip: {name}",
   "scanHint": "I-scan ang code para makuha ang app",
   "count": "{n} kard",
-  "tooMany": "Hanggang 20 kard lamang ang isang post: alisin ang isa o higit pang bahagi.",
   "none": "Pumili ng kahit isang bahagi.",
   "saveAll": "I-save lahat",
   "share": "Ibahagi",
@@ -1567,13 +1566,16 @@
   "cancel": "Kanselahin",
   "fromSources": "Mula sa mga aprubadong sanggunian",
   "explanation": "Paliwanag",
-  "tooLong": "Masyadong mahaba para sa isang kard sa laking ito, kaya hindi ito isinasama sa mga kard. Buo itong nasa app.",
-  "overPost": "Mag-isa itong kumukuha ng {n} kard sa laking ito, higit sa kayang hawakan ng isang post, kaya hindi ito pinipili. Pumili mula sa ibang mga bahagi; nasa app ang buong teksto.",
-  "fitPost": "Panatilihin ang kasya sa isang post",
   "footnotes": "Ang mga talababa ng salin",
   "wholeLesson": "Ang buong aralin",
   "makeWhole": "Gumawa ng mga kard ng buong aralin",
-  "hadithMeaning": "Pangkalahatang kahulugan"
+  "hadithMeaning": "Pangkalahatang kahulugan",
+  "partOf": "Bahagi {i} ng {n}",
+  "postGroup": "Ika-{k} na post ({a}–{b})",
+  "postsNote": "Ang isang post sa Instagram ay may 20 larawan, kaya ang mga card ay ginawang ilang post, bawat isa ay may sariling pabalat at pangwakas na card. Ang “I-save lahat” ay nagse-save sa lahat.",
+  "styleTooSmall": "Hindi kayang ilagay ng frame ng “{name}” ang ilang bahagi sa komportableng teksto sa laking ito, kaya ang mga card ay ginawa sa “{other}”.",
+  "noStyleHolds": "Walang disenyong kayang ilagay ang ilang bahagi sa komportableng teksto sa laking ito; subukan ang ibang laki.",
+  "continues": "Itutuloy…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Paglalakbay",

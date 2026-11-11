@@ -67,17 +67,18 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(STYLES.length)
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)
-      await expect(strip).toHaveAttribute('data-style', style)
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
+      // The design chosen, or (add-on 0072-add162 §2) the first that holds every chosen section at the least sizes,
+      // with the line that says so: no section is left out.
+      const unfitLine = page.getByTestId('cards-style-unfit')
+      const drawnStyle = (await unfitLine.count()) ? await unfitLine.getAttribute('data-drawn') : style
+      await expect(strip).toHaveAttribute('data-style', drawnStyle!)
       const n = Number(await strip.getAttribute('data-count'))
       expect(n).toBeGreaterThanOrEqual(3)
-      // More than one post holds (only after the person kept every section): the line says so and the buttons wait.
-      if (n > 20) {
-        await expect(page.getByTestId('cards-over')).toBeVisible()
-        await expect(page.getByTestId('cards-save')).toBeDisabled()
-        continue
-      }
-      await expect(page.getByTestId('cards-over')).toHaveCount(0)
+      // No limit (add-on 0072-add162 §2): over 20 cards a post or a square is made as posts of 20, listed; the buttons
+      // never wait.
+      await expect(page.getByTestId('cards-save')).toBeEnabled()
+      if (n > 20 && shape !== 'story') await expect(page.getByTestId('cards-posts')).toBeVisible()
       await expect(strip.locator('img')).toHaveCount(n)
       // Drawn at the base size, except where a card one text has alone (an ayah, one sentence or clause) needs it smaller:
       // never squeezed to fit more; and the other cards of its section at that one size (add-on 0072-add115 §2). On the
@@ -273,16 +274,19 @@ test.describe('the lessons', () => {
     await expect(page.getByTestId('cards-sheet')).toBeHidden()
     await step.getByTestId('lesson-cards-all').click()
     sheet = await builder(page)
-    // One section a step; the sections kept by default stay within 20 cards.
+    // One section a step, every one kept by default (add-on 0072-add162 §2: no limit): more than one post holds, so the
+    // set is made as posts of 20 at most, each its cover and closing card, listed; «احفظ الكل» saves them all.
     await expect(sheet.locator('.cd-row')).toHaveCount(14)
-    expect(Number(await page.getByTestId('cards-preview').getAttribute('data-count'))).toBeLessThanOrEqual(20)
+    await expect(sheet.locator('.cd-row input:not(:checked)')).toHaveCount(0)
+    await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 60_000 })
+    const total = Number(await page.getByTestId('cards-preview').getAttribute('data-count'))
+    expect(total).toBeGreaterThan(20)
+    const posts = page.getByTestId('cards-post')
+    await expect(posts).toHaveCount(Math.ceil((total) / 20) > 1 ? await posts.count() : 0)
+    expect(await posts.count()).toBeGreaterThan(1)
+    await expect(posts.first()).toHaveText(/^المنشور ١ \(١–٢٠\)$/)
+    await expect(page.getByTestId('cards-save')).toBeEnabled()
     await shotSheet(page, 'lesson-all-ar')
-    // Every section kept: more than one post holds, and the buttons wait for fewer.
-    // (the first unchecked each time: the set of unchecked boxes shrinks as they are checked)
-    const unchecked = sheet.locator('.cd-row input:not(:checked)')
-    while ((await unchecked.count()) > 0) await unchecked.first().check()
-    await expect(page.getByTestId('cards-over')).toBeVisible()
-    await expect(page.getByTestId('cards-save')).toBeDisabled()
     // The step on the page is as it was.
     await page.keyboard.press('Escape')
     await expect(step.locator('h1')).toBeVisible()
@@ -344,7 +348,9 @@ test.describe('the longest texts, in the real faces', () => {
     test.info().annotations.push({ type: 'left out', description: r.out.map((x) => `${x.form}: ${x.left.join(',') || '-'} (${x.cards})`).join('; ') })
   })
 
-  test('a section no card holds is shown, unchecked and disabled, with its line', async ({ page }) => {
+  // Add-on 0072-add162 §2: no section is left out. Ibn Kathir on 5:92 (20,000 letters, chains with no stop) was left out
+  // of every design; the three first now cut a part with no stop a card holds between two words, with «يتبع».
+  test('no section is left out: Ibn Kathir 5:92 kept, checked, on its cards at every size', async ({ page }) => {
     test.skip(B4, 'the default only')
     await page.goto('/quran/5/92?lang=ar&theme=light')
     const panel = page.locator('dialog.sheet[open]')
@@ -358,12 +364,10 @@ test.describe('the longest texts, in the real faces', () => {
     for (const shape of ['post', 'story', 'square'] as const) {
       await sheet.getByRole('tab', { name: SHAPE_AR[shape], exact: true }).click()
       await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
-      const rows = sheet.locator('.cd-row[data-fits="false"]')
-      for (const row of await rows.all()) {
-        await expect(row.locator('input')).toBeDisabled()
-        await expect(row.locator('input')).not.toBeChecked()
-        await expect(row.locator('.cd-long')).toHaveText('أطول من أن يسعه كرت بهذا المقاس، فلا يدخل الكروت. وهو كاملًا في التطبيق.')
-      }
+      await expect(sheet.locator('.cd-row[data-fits="false"]')).toHaveCount(0)
+      await expect(sheet.locator('.cd-row input:not(:checked)')).toHaveCount(0)
+      await expect(sheet.locator('.cd-row input:disabled')).toHaveCount(0)
+      await expect(page.getByTestId('cards-save')).toBeEnabled()
       const fits = await page.getByTestId('cards-preview').locator('img').evaluateAll((xs) => xs.map((x) => x.getAttribute('data-fits')))
       expect(fits.every((f) => f === 'true')).toBe(true)
     }

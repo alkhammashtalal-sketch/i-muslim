@@ -2,6 +2,10 @@
 // keeps or leaves out each section and moves it up or down, picks the size (an Instagram post 3:4, a story or snap
 // 9:16, a square) and the style (the five designs), sees every card, then «احفظ الكل» (Photos) or «شارك» (the
 // system sheet with all the cards at once). Made on the device by code (./model.ts, ./draw.ts): no network, no model.
+// No limit to the cards (add-on 0072-add162 §2): over Instagram's 20 a post (a post or a square), the set is made as
+// several posts, each with its cover and closing card, listed «المنشور ١ (١–٢٠)»; «احفظ الكل» saves them all; a story
+// is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
+// is shown with that line and not taken; the set is drawn in the first design that holds it.
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
@@ -11,7 +15,7 @@ import { saveImages, shareImages } from '../../native/photos'
 import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
-import { defaultChoice, layoutSectionX, MAX_CARDS, setReady, STYLES, type Deck, type Shape, type Style } from './model'
+import { defaultChoice, postRanges, setReady, STYLES, unfitIn, type Deck, type Shape, type Style } from './model'
 import { drawCards, drawCover, layoutFor, loadFonts, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import './cards.css'
@@ -95,8 +99,6 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     setStyleState(v)
     saveStyle(v)
   }
-  const now = useRef({ shape, style })
-  now.current = { shape, style }
   const [covers, setCovers] = useState<{ deck: Deck; shape: Shape; urls: Record<Style, string> } | null>(null)
   const [preview, setPreview] = useState<{ key: string; urls: string[]; scale: string[]; single: string[]; fits: string[] } | null>(null)
   const [busy, setBusy] = useState(false)
@@ -107,7 +109,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
 
-  // The set: when it comes, every section in its order, kept while the set stays within 20 cards.
+  // The set: when it comes, every section in its order, all kept (add-on 0072-add162 §2).
   useEffect(() => {
     if (!open) return
     let alive = true
@@ -119,10 +121,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       await loadFonts(d) // before any measure
       if (!alive) return
       setFontsFor(d)
-      setTouched(false)
       setOrder(d.sections.map((x) => x.id))
-      // At the size and design now chosen (the sheet keeps them from one set to the next).
-      setKept(new Set(defaultChoice(d.sections, measureFor(d, now.current.shape, now.current.style))))
+      setKept(new Set(defaultChoice(d.sections)))
     })
     return () => {
       alive = false
@@ -134,40 +134,26 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (import.meta.env.DEV && deck) (globalThis as { __cardsDeck?: Deck }).__cardsDeck = deck
   }, [deck])
 
-  // Until the person keeps or leaves out a section, the sections kept are the first ones that fit 20 cards at the size
-  // and the design now chosen: another size or design keeps the set within one post.
-  const [touched, setTouched] = useState(false)
-  useEffect(() => {
-    if (!deck || fontsFor !== deck || touched) return
-    const m = measureFor(deck, shape, style)
-    const next = defaultChoice(order.map((id) => deck.sections.find((x) => x.id === id)!).filter(Boolean), m)
-    // the same sections as before: the same set, so the cards are not laid out and drawn a second time
-    setKept((k) => (k.size === next.length && next.every((id) => k.has(id)) ? k : new Set(next)))
-  }, [deck, fontsFor, touched, shape, style, order])
-
-  // The sections no card holds at this size and design (a text too long even drawn smaller): left out, with a line.
-  // And those that alone take more cards than one post holds with its cover and closing card (add-on 0072-add115 §1:
-  // the longest hadith of «حديث اليوم» once made 76): not chosen, with their count, and nothing of the text is cut; the
-  // person chooses among the others.
-  const { unfit, overPost } = useMemo(() => {
-    const none = { unfit: new Set<string>(), overPost: new Map<string, number>() }
-    if (!deck || fontsFor !== deck) return none
-    const m = measureFor(deck, shape, style)
-    for (const x of deck.sections) {
-      const r = layoutSectionX(x, m)
-      if (!r.fits) none.unfit.add(x.id)
-      else if (r.cards.length + 2 > MAX_CARDS) none.overPost.set(x.id, r.cards.length)
-    }
-    return none
-  }, [deck, fontsFor, shape, style])
-  const chosen = useMemo(() => (deck ? order.map((id) => deck.sections.find((x) => x.id === id)!).filter((x) => x && kept.has(x.id) && !unfit.has(x.id) && !overPost.has(x.id)) : []), [deck, order, kept, unfit, overPost])
-  const pages = useMemo(() => (deck && fontsFor === deck && chosen.length ? layoutFor(deck, shape, chosen, style) : []), [deck, fontsFor, shape, chosen, style])
-  const over = pages.length > MAX_CARDS
+  const chosen = useMemo(() => (deck ? order.map((id) => deck.sections.find((x) => x.id === id)!).filter((x) => x && kept.has(x.id)) : []), [deck, order, kept])
+  // The chosen sections the person's design cannot hold at this size (a unit longer than its frame holds at the least
+  // sizes, with no cut the rules allow): never left out (add-on 0072-add162 §2). That design is shown with the line, and
+  // the set is drawn in the first design, in their order, that holds every chosen section; the person's own choice is
+  // kept for the next set. Measured only for the design chosen, and for the next ones only when it cannot.
+  const { drawn, unfit } = useMemo(() => {
+    const none = { drawn: style, unfit: [] as string[] }
+    if (!deck || fontsFor !== deck || !chosen.length) return none
+    const mine = unfitIn(chosen, measureFor(deck, shape, style))
+    if (!mine.length) return none
+    const other = STYLES.find((st) => st !== style && !unfitIn(chosen, measureFor(deck, shape, st)).length)
+    return { drawn: other ?? style, unfit: mine }
+  }, [deck, fontsFor, shape, style, chosen])
+  const pages = useMemo(() => (deck && fontsFor === deck && chosen.length ? layoutFor(deck, shape, chosen, drawn) : []), [deck, fontsFor, shape, chosen, drawn])
+  const posts = useMemo(() => postRanges(pages), [pages])
   const opts = useMemo(
-    () => (deck ? { deck, shape, style, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint } : null),
-    [deck, shape, style, pages, s.of, s.scanHint, lang],
+    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf } : null),
+    [deck, shape, drawn, pages, s.of, s.scanHint, s.partOf, lang],
   )
-  const key = `${shape}|${style}|${chosen.map((x) => x.id).join(',')}`
+  const key = `${shape}|${drawn}|${chosen.map((x) => x.id).join(',')}`
 
   useEffect(() => {
     if (!open || !opts || !pages.length) return
@@ -186,7 +172,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   useEffect(() => {
     if (!open || !deck || fontsFor !== deck) return
     let alive = true
-    const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint }
+    const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf }
     void Promise.all(STYLES.map((st) => drawCover({ ...base, style: st, pages: pages.length ? pages : undefined }, 0.16))).then(async (cs) => {
       if (!alive) return
       const urls = await Promise.all(cs.map(pictureOf))
@@ -195,7 +181,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, shape, pages, s.of, s.scanHint, lang])
+  }, [open, deck, fontsFor, shape, pages, s.of, s.scanHint, s.partOf, lang])
 
   const files = async (signal: AbortSignal) => {
     const blobs = await makeFiles(opts!, { signal, progress: (p) => {
@@ -203,11 +189,12 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         // The development server only: each stage's time, for the weights' measurement (cards-progress.md).
         if (import.meta.env.DEV) (globalThis as { __cardsMakeMs?: unknown }).__cardsMakeMs = p.ms
       } })
-    // Two digits (20 cards at most): the files sort in the set's order.
-    return blobs.map((blob, i) => ({ blob, name: `${deck!.fileBase}-${shape}-${style}-${String(i + 1).padStart(2, '0')}.png` }))
+    // As many digits as the set's count needs (no limit, add-on 0072-add162 §2): the files sort in the set's order.
+    const w = Math.max(2, String(blobs.length).length)
+    return blobs.map((blob, i) => ({ blob, name: `${deck!.fileBase}-${shape}-${drawn}-${String(i + 1).padStart(w, '0')}.png` }))
   }
   const run = async (what: 'save' | 'share') => {
-    if (!opts || over || busy) return
+    if (!opts || busy) return
     setBusy(true)
     setMade(0)
     const ctl = new AbortController()
@@ -235,7 +222,6 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       return n
     })
   const toggle = (id: string) => {
-    setTouched(true)
     setKept((k) => {
       const n = new Set(k)
       if (n.has(id)) n.delete(id)
@@ -307,7 +293,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   else
     body = (
       <>
-        <div ref={strip} onScroll={onStripScroll} onTouchStart={onStripTouch} onWheel={onStripTouch} className="cd-strip" role="list" data-testid="cards-preview" data-count={pages.length} data-shape={shape} data-style={style} data-ready={shown ? 'true' : 'false'}>
+        <div ref={strip} onScroll={onStripScroll} onTouchStart={onStripTouch} onWheel={onStripTouch} className="cd-strip" role="list" data-testid="cards-preview" data-count={pages.length} data-shape={shape} data-style={drawn} data-ready={shown ? 'true' : 'false'}>
           {shown
             ? shown.map((u, i) => (
                 <img key={i} role="listitem" className="cd-thumb" src={u} alt={fill(s.cardAlt, { i: i + 1, n: shown.length })} data-shape={shape} data-scale={preview!.scale[i]} data-single={preview!.single[i]} data-fits={preview!.fits[i]} />
@@ -336,14 +322,24 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         <p className="cd-count" role="status" data-testid="cards-count">
           {chosen.length ? countLine(lang, pages.length, new Intl.NumberFormat(numberLocale(lang)).format(pages.length)) : s.none}
         </p>
-        {over && (
-          <div className="cd-warn" role="alert" data-testid="cards-over">
-            <p>{s.tooMany}</p>
-            {/* the sections one post holds, as first chosen; or the person leaves out what they choose */}
-            <button type="button" className="cd-fit" onClick={() => setTouched(false)} data-testid="cards-fit-post">
-              {s.fitPost}
-            </button>
+        {/* Over 20 cards a post (add-on 0072-add162 §2): the posts it is made as, each its cover and closing card;
+            «احفظ الكل» saves them all. A story is posted card by card: one run. */}
+        {posts.length > 1 && (
+          <div className="cd-posts" role="note" data-testid="cards-posts" data-count={posts.length}>
+            <p>{fill(s.postsNote, { n: nf.format(posts.length) })}</p>
+            <ol>
+              {posts.map((x) => (
+                <li key={x.post} data-testid="cards-post" data-from={x.from} data-to={x.to}>
+                  {fill(s.postGroup, { k: nf.format(x.post), a: nf.format(x.from), b: nf.format(x.to) })}
+                </li>
+              ))}
+            </ol>
           </div>
+        )}
+        {unfit.length > 0 && (
+          <p className="cd-warn" role="note" data-testid="cards-style-unfit" data-drawn={drawn}>
+            {drawn !== style ? fill(s.styleTooSmall, { name: s[style], other: s[drawn] }) : s.noStyleHolds}
+          </p>
         )}
         <fieldset className="cd-sections">
           <legend>{s.sections}</legend>
@@ -351,22 +347,10 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {order.map((id, i) => {
               const sec = deck.sections.find((x) => x.id === id)!
               return (
-                <li key={id} className="cd-row" data-section={id} data-fits={unfit.has(id) ? 'false' : 'true'} data-over={overPost.has(id) ? 'true' : undefined}>
+                <li key={id} className="cd-row" data-section={id} data-fits={unfit.includes(id) ? 'false' : 'true'}>
                   <label>
-                    <input type="checkbox" checked={kept.has(id) && !unfit.has(id) && !overPost.has(id)} disabled={unfit.has(id) || overPost.has(id)} onChange={() => toggle(id)} aria-describedby={unfit.has(id) || overPost.has(id) ? `${id}-long` : undefined} />
-                    <span>
-                      {sec.label}
-                      {unfit.has(id) && (
-                        <span className="cd-long" id={`${id}-long`}>
-                          {s.tooLong}
-                        </span>
-                      )}
-                      {overPost.has(id) && (
-                        <span className="cd-long" id={`${id}-long`} data-testid="cards-over-post">
-                          {fill(s.overPost, { n: new Intl.NumberFormat(numberLocale(lang)).format(overPost.get(id)!) })}
-                        </span>
-                      )}
-                    </span>
+                    <input type="checkbox" checked={kept.has(id)} onChange={() => toggle(id)} />
+                    <span>{sec.label}</span>
                   </label>
                   <button type="button" className="cd-move" aria-label={fill(s.moveUp, { name: sec.label })} disabled={i === 0} onClick={() => move(id, -1)}>
                     <Arrow up />
@@ -394,24 +378,24 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
               one stop in the tab order, the arrows move the choice (and the focus) along the designs. */}
           <div className="cd-styles" role="radiogroup" aria-label={s.style} data-testid="cards-styles" data-count={STYLES.length} onKeyDown={onStyleKey}>
             {STYLES.map((st) => (
-              <button key={st} type="button" role="radio" aria-checked={style === st} tabIndex={style === st ? 0 : -1} className="cd-style" data-style={st} onClick={() => setStyle(st)}>
+              <button key={st} type="button" role="radio" aria-checked={style === st} tabIndex={style === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} onClick={() => setStyle(st)}>
                 {covers?.deck === deck && covers.shape === shape ? <img src={covers.urls[st]} alt="" data-shape={shape} /> : <span className="cd-style-wait" data-shape={shape} />}
                 <span className="cd-style-name">{s[st]}</span>
               </button>
             ))}
           </div>
           {/* The chosen design larger, the card now shown in the strip, before «احفظ الكل» or «شارك». */}
-          <figure className="cd-chosen" data-testid="cards-style-preview" data-style={style} data-shape={shape}>
+          <figure className="cd-chosen" data-testid="cards-style-preview" data-style={drawn} data-shape={shape}>
             {shown?.[cur] ? <img src={shown[cur]} alt={fill(s.cardAlt, { i: cur + 1, n: shown.length })} data-shape={shape} /> : <span className="cd-chosen-wait" data-shape={shape} />}
-            <figcaption>{fill(s.stylePreview, { name: s[style] })}</figcaption>
+            <figcaption>{fill(s.stylePreview, { name: s[drawn] })}</figcaption>
           </figure>
         </div>
         <div className="rd-share-buttons">
-          <button type="button" className="rd-primary" onClick={() => void run('save')} disabled={!pages.length || over || busy} data-testid="cards-save">
+          <button type="button" className="rd-primary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
             <IcDownload />
             {s.saveAll}
           </button>
-          <button type="button" className="rd-secondary" onClick={() => void run('share')} disabled={!pages.length || over || busy} data-testid="cards-share">
+          <button type="button" className="rd-secondary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
             <IcShare />
             {s.share}
           </button>

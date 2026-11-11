@@ -42,12 +42,14 @@ describe('§3 the footnote marks of a translation', () => {
 })
 
 describe('§1 and §3: the builder’s new words in the ten languages', () => {
-  it('a section over one post (its count), the button back to one post, the footnotes’ heading', () => {
+  // Add-on 0072-add162 §2 replaced «a section over one post is not chosen» and its button back to one post: no limit,
+  // a set over 20 cards is made as several posts (worker/test/cards-legible-0072-add162.test.ts); their words here.
+  it('the posts of a long set (part, group, note), the footnotes’ heading', () => {
     for (const [lang, s] of Object.entries(CARDS)) {
-      expect(s.overPost, lang).toContain('{n}')
-      expect(fill(s.overPost, { n: 24 }), lang).not.toContain('{n}')
-      expect(s.fitPost.trim(), lang).not.toBe('')
-      expect(s.footnotes.trim(), lang).not.toBe('')
+      for (const k of ['partOf', 'postGroup', 'postsNote', 'styleTooSmall', 'noStyleHolds', 'continues', 'footnotes'] as const) expect(s[k].trim(), `${lang} ${k}`).not.toBe('')
+      expect(fill(s.partOf, { i: 1, n: 3 }), lang).not.toMatch(/\{[in]\}/)
+      expect(fill(s.postGroup, { k: 2, a: 21, b: 40 }), lang).not.toMatch(/\{[kab]\}/)
+      expect(fill(s.styleTooSmall, { name: 'x', other: 'y' }), lang).not.toMatch(/\{(name|other)\}/)
     }
     expect(Object.keys(CARDS)).toHaveLength(10)
   })

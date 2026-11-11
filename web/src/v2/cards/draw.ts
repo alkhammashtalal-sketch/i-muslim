@@ -15,7 +15,9 @@
 // The two illuminated designs (add-on 0072-add104 §1, ./illuminated.ts) draw the approved r3: the crop of the museum's
 // frontispiece over the whole card, every text inside its gold cartouche in the work's dark ink, the ayah in the King
 // Fahd Complex's Hafs face, the source lines, the headings and «١ من ٢» in Katibeh.
-import { byLine, cornerOf, digitsOf, layoutDeck, MIN_SCALE, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
+import { byLine, continues, cornerOf, digitsOf, layoutDeck, numberIn, SIZES, type Block, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
+import { floorPx, minPx, STORY_SAFE, type TextRole } from './legible'
+import { cardsStrings } from './strings'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
 // The Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the reader's own copy (CLAUDE.md §8, add-on 0072-add62 §4): it draws
@@ -55,7 +57,7 @@ function useB4(): boolean {
   return !!import.meta.env.DEV && (globalThis as { __cardsB4?: boolean }).__cardsB4 === true
 }
 /** The painting's lapis as one colour: the mean of its plain ground under the flowers (LAPIS), sampled once. */
-const LAPIS_SOLID = '#1a2e56'
+export const LAPIS_SOLID = '#1a2e56'
 /** The ornament palette of the app (styles/tokens.css). */
 const ORN = { gold: '#c9a24a', goldDark: '#8c6d2a', azure: '#1e3a6b', white: '#fbf7ec', teal: '#3a8c84', coral: '#b5523a', ink: '#2a1e14' }
 
@@ -73,8 +75,16 @@ const SHAMSA_DISC = 150 / 660
 export const ICON_SRC = '/art/app-icon-256.png'
 
 /** «الهندسة»: the colour of each kind (add-on 0072-add39 §4), and the closing card's sand. */
-export const TONES: Record<Tone, string> = { name: '#0f5c4d', ayah: '#0b3f6b', hadith: '#a8462f', lesson: '#0f5c4d', answer: '#0b3f6b' }
-const SAND = '#ecdcb9'
+//  The brick of a hadith darkened from #a8462f to #963c28 (add-on 0072-add162 §1): white text on it, over the large
+//  star, was 3.7:1; now 4.9:1 at the least (worker/test/cards-legible-0072-add162.test.ts).
+export const TONES: Record<Tone, string> = { name: '#0f5c4d', ayah: '#0b3f6b', hadith: '#963c28', lesson: '#0f5c4d', answer: '#0b3f6b' }
+/** «الهندسة»'s cover: the name in the gold star in its tone's colour, darkened where the tone on the gold is under 4.5:1. */
+export const TONE_ON_GOLD: Record<Tone, string> = { name: '#0f5c4d', ayah: '#0b3f6b', hadith: '#7a2f1f', lesson: '#0f5c4d', answer: '#0b3f6b' }
+/** «الهندسة»'s large star over the card: 8% white (16% put the white text on the brick under 4.5:1). */
+export const GEO_STAR_ALPHA = 0.08
+/** «الورق»'s gold of the heading, the number and the labels: #8a6d2c was 4.2:1 on the paper; 5.1:1 now. */
+const PAPER_GOLD = '#765c22'
+export const SAND = '#ecdcb9'
 const STAR = 'M50 0 L61.2 22.9 L85.4 14.6 L77.1 38.8 L100 50 L77.1 61.2 L85.4 85.4 L61.2 77.1 L50 100 L38.8 77.1 L14.6 85.4 L22.9 61.2 L0 50 L22.9 38.8 L14.6 14.6 L38.8 22.9 Z'
 
 type Ink = { ink: string; big: string; ref: string; label: string }
@@ -104,13 +114,33 @@ type Spec = {
    *  has its card alone (r3's short ayah). */
   ill?: IllShape
   ayahMax?: number
+  /** The band of the card text may be written in, top to bottom: the story keeps out of the apps' bands (STORY_SAFE),
+   *  the other sizes the whole card. */
+  safe: { top: number; bottom: number }
+  /** The three first designs: the middle of the head's line (the number, the heading) and of the foot's (the app's name). */
+  headY: number
+  footY: number
+  /** «الهندسة»: the band's width and the middle of what is written in it, from the card's edge. */
+  band: number
+  bandMid: number
 }
 
-function spec(style: Style, shape: Shape): Spec {
+/** The scale a long text may be drawn down to in a design: where its largest body text reaches the body's least size;
+ *  under it every body text is at its least already (add-on 0072-add162 §1). 1 when none is larger than the least. */
+export const scaleFloor = (d: Pick<Spec, 'big' | 'bigQuote' | 'txt' | 'explain' | 'latin'>): number =>
+  Math.min(1, minPx('body') / Math.max(d.big, d.bigQuote, d.txt, d.explain, d.latin * URDU_UP))
+
+export function spec(style: Style, shape: Shape): Spec {
   const { w: W, h: H } = SIZES[shape]
   const story = shape === 'story'
   const square = shape === 'square'
   const k = square ? 0.88 : 1
+  // The story: every text between the apps' bands (add-on 0072-add162 §1), the head 30 px under the top band, the foot
+  // 30 px over the bottom one; the other sizes as they were.
+  const safe = story ? { top: STORY_SAFE.top, bottom: H - STORY_SAFE.bottom } : { top: 0, bottom: H }
+  const head = (post: number) => (story ? safe.top + 30 : post)
+  const foot = (post: number) => (story ? safe.bottom - 30 : post)
+  const chromeAt = { safe, band: 120, bandMid: 70 }
   if (isIlluminated(style)) {
     // The same cartouche at the same scale on the three sizes: the same sizes on the three.
     const ill = illShape(style, shape, W, H)
@@ -121,30 +151,45 @@ function spec(style: Style, shape: Shape): Spec {
       big: z.ayah, bigLh: z.ayahLh, bigQuote: z.bigQuote, txt: z.txt, txtLh: 1.6, explain: z.explain, latin: z.latin, ref: z.ref, refGap: z.refGap, label: z.label, gap: z.gap,
       ink: () => ({ ink: ill.ink, big: ill.ink, ref: ill.srcInk, label: ill.srcInk }),
       ill, ayahMax: z.ayahMax,
+      ...chromeAt, headY: 0, footY: 0,
     }
   }
-  if (style === 'manuscript')
+  if (style === 'manuscript') {
+    const headY = head(90)
+    const footY = foot(H - 72 - 17)
     return {
       style, W, H,
-      box: { x0: 130, x1: W - 130, top: story ? 300 : square ? 205 : 250, bottom: H - (story ? 280 : square ? 185 : 230) },
+      box: { x0: 130, x1: W - 130, top: story ? headY + 60 : square ? 205 : 250, bottom: story ? footY - 60 : H - (square ? 185 : 230) },
       center: true, headInFlow: true,
       big: 66 * k, bigLh: 1.7, bigQuote: 58 * k, txt: 52 * k, txtLh: 1.85, explain: 44 * k, latin: 38 * k, ref: 28 * k, refGap: 34 * k, label: 34 * k, gap: 62 * k,
       ink: () => ({ ink: '#f3e7c8', big: '#f6e3a8', ref: '#cdb98a', label: '#e2c271' }),
+      ...chromeAt, headY, footY,
     }
-  if (style === 'paper')
+  }
+  if (style === 'paper') {
+    const headY = head(97)
+    const footY = foot(H - 86 - 17)
     return {
       style, W, H,
-      box: { x0: 110, x1: W - 110, top: story ? 260 : square ? 190 : 220, bottom: H - (story ? 240 : square ? 170 : 200) },
+      box: { x0: 110, x1: W - 110, top: story ? headY + 90 : square ? 190 : 220, bottom: story ? footY - 70 : H - (square ? 170 : 200) },
       center: false, headInFlow: false,
       big: 72 * k, bigLh: 1.65, bigQuote: 62 * k, txt: 54 * k, txtLh: 1.8, explain: 44 * k, latin: 38 * k, ref: 27 * k, refGap: 22 * k, label: 26 * k, gap: 92 * k,
-      ink: () => ({ ink: '#1f1a14', big: '#1e3a6b', ref: '#6e5a3a', label: '#8a6d2c' }),
+      ink: () => ({ ink: '#1f1a14', big: '#1e3a6b', ref: '#6e5a3a', label: PAPER_GOLD }),
+      ...chromeAt, headY, footY,
     }
+  }
+  // «الهندسة»: on the story the band is wider and its number further in, clear of the apps' side band (6%).
+  const headY = head(92)
+  const footY = foot(H - 80 - 18)
+  const band = story ? 170 : 120
   return {
     style, W, H,
-    box: { x0: 90, x1: W - 190, top: story ? 240 : square ? 170 : 200, bottom: H - (story ? 240 : square ? 160 : 200) },
+    box: { x0: 90, x1: W - band - 70, top: story ? headY + 100 : square ? 170 : 200, bottom: story ? footY - 70 : H - (square ? 160 : 200) },
     center: false, headInFlow: false,
     big: 70 * k, bigLh: 1.6, bigQuote: 60 * k, txt: 54 * k, txtLh: 1.8, explain: 44 * k, latin: 38 * k, ref: 28 * k, refGap: 24 * k, label: 34 * k, gap: 50 * k,
-    ink: () => ({ ink: '#ffffff', big: '#ffffff', ref: 'rgba(255,255,255,0.85)', label: '#ffffff' }),
+    // every text full white (its 85% and 90% were under 4.5:1 on the brick)
+    ink: () => ({ ink: '#ffffff', big: '#ffffff', ref: '#ffffff', label: '#ffffff' }),
+    ...chromeAt, safe, headY, footY, band, bandMid: story ? 105 : 70,
   }
 }
 
@@ -212,7 +257,7 @@ export function balancedWrap(ctx: CanvasRenderingContext2D, text: string, width:
 }
 
 const isArabic = (lang: string) => lang === 'ar'
-type RowKind = 'head' | 'note' | 'label' | 'context' | 'lines' | 'chip' | 'ref' | 'source' | 'meaning' | 'meaningBy' | 'explainNote'
+type RowKind = 'head' | 'note' | 'label' | 'context' | 'lines' | 'chip' | 'ref' | 'source' | 'meaning' | 'meaningBy' | 'explainNote' | 'cont'
 /** `tag`: «١ من ٢» of a cut ayah, at the other end of its place's line (r3), in `tagFont`. `inkTop`, `inkBot` (the
  *  illuminated designs): how far the ink of its first line rises over its line box, and of its last line falls under it
  *  (the Hafs face's marks and the ornament of the ayah's number reach past a line of 1.5). */
@@ -368,23 +413,25 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     const srcRow = kind !== 'lines' && kind !== 'meaning' && kind !== 'context'
     rows.push({ kind, lines, font, lh, dir, color: srcRow ? d.ill!.srcInk : d.ill!.ink, before: prev && room < LINE_GAP + 2 ? before + LINE_GAP + 2 - room : before, ...extra, inkTop, inkBot })
   }
-  // the short lines (source, place, «١ من ٢», headings) never under the app's source line, 27 px (add-on 0072-add111 §4)
-  const dpx = (px: number) => Math.max(27, Math.round(px * s * 2) / 2)
-  const deco = (w: number, px: number, t: string) => `${w} ${dpx(px)}px ${katibehFor(t) ? d.ill!.deco : UI}`
-  const ui = (w: number, px: number) => `${w} ${Math.round(px * s * 2) / 2}px ${UI}`
-  const naskh = (w: number, px: number) => `${w} ${Math.round(px * s * 2) / 2}px ${NASKH}`
-  const decoLh = (px: number) => dpx(px) * 1.3
+  // Every line at its role's least size or larger (add-on 0072-add162 §1, ./legible.ts): the body 45 px, the source
+  // lines (source, place, grade, «النص بالعربية», the meaning and its translator) 34, the headings and labels 31.
+  // `up`: Urdu's letters larger by URDU_UP, its least size too (its body as tall as the Latin x-height, add-on 0072-add115 §3)
+  const dpx = (px: number, role: TextRole = 'source', up = 1) => Math.max(Math.ceil(minPx(role) * up), floorPx(role, px * s))
+  const deco = (w: number, px: number, t: string, role: TextRole = 'source') => `${w} ${dpx(px, role)}px ${katibehFor(t) ? d.ill!.deco : UI}`
+  const ui = (w: number, px: number, role: TextRole = 'body', up = 1) => `${w} ${dpx(px, role, up)}px ${UI}`
+  const naskh = (w: number, px: number, role: TextRole = 'body') => `${w} ${dpx(px, role)}px ${NASKH}`
+  const decoLh = (px: number, role: TextRole = 'source') => dpx(px, role) * 1.3
   const uiDir = deck.dir
   const before = () => (rows.length ? 10 * s : 0)
   const head = withHead && headingShown(b, heading)
-  if (head) add('head', heading, deco(400, d.label, heading), decoLh(d.label), uiDir, 0)
+  if (head) add('head', heading, deco(400, d.label, heading, 'chrome'), decoLh(d.label, 'chrome'), uiDir, 0)
   if (deck.quoteNote && b.kind !== 'explain' && (b.kind === 'ayah' || isArabic(b.lang))) add('note', deck.quoteNote, deco(400, d.ref * 0.8, deck.quoteNote), decoLh(d.ref * 0.8), uiDir, before())
-  if (b.kind === 'explain' && !(head && b.title === heading)) add('label', b.title, deco(400, d.label, b.title), decoLh(d.label), b.dir, before())
-  else if (b.kind !== 'explain' && b.label) add('label', b.label, deco(400, d.label, b.label), decoLh(d.label), uiDir, before())
-  if (b.kind === 'quote' && b.context && p.first) add('context', b.context, naskh(400, d.txt * 0.8), d.txt * 0.8 * 1.7 * s, 'rtl', before())
+  if (b.kind === 'explain' && !(head && b.title === heading)) add('label', b.title, deco(400, d.label, b.title, 'chrome'), decoLh(d.label, 'chrome'), b.dir, before())
+  else if (b.kind !== 'explain' && b.label) add('label', b.label, deco(400, d.label, b.label, 'chrome'), decoLh(d.label, 'chrome'), uiDir, before())
+  if (b.kind === 'quote' && b.context && p.first) add('context', b.context, naskh(400, d.txt * 0.8), dpx(d.txt * 0.8, 'body') * 1.7, 'rtl', before())
   const first = rows.length ? 14 * s : 0
   if (b.kind === 'ayah') {
-    const px = Math.round(d.big * s * grow * 2) / 2
+    const px = floorPx('body', d.big * s * grow)
     add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px}px ${HAFS}`, px * d.bigLh, 'rtl', first, { balance: true, cling: true })
     const tag = p.parts > 1 ? partTag(deck.lang, b.ref, p.part, p.parts) : undefined
     const refFont = deco(400, d.ref, b.ref)
@@ -396,7 +443,7 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     add('ref', b.ref, refFont, decoLh(d.ref), 'rtl', d.refGap * s, { tag, tagFont: refFont, less })
     add('source', b.source, deco(400, d.ref * 0.8, b.source), decoLh(d.ref * 0.8), uiDir, 2 * s)
     if (b.meaning) {
-      add('meaning', b.meaning.text, ui(400, latinOf(d, b.meaning.lang)), latinOf(d, b.meaning.lang) * 1.55 * s, b.meaning.dir, 24 * s)
+      add('meaning', b.meaning.text, ui(400, latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)), dpx(latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)) * 1.55, b.meaning.dir, 24 * s)
       add('meaningBy', b.meaning.by, deco(400, d.ref * 0.8, b.meaning.by), decoLh(d.ref * 0.8), b.meaning.dir, 4 * s)
     }
     return rows
@@ -404,9 +451,9 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
   const text = p.text.trim()
   if (b.kind === 'quote') {
     // `grow`: the text alone on its card drawn as large as the frame holds (add-on 0072-add111 §2)
-    if (!isArabic(b.lang)) add('lines', text, ui(400, latinOf(d, b.lang) * grow), latinOf(d, b.lang) * grow * 1.55 * s, b.dir, first)
-    else if (b.big) add('lines', text, naskh(700, d.bigQuote * grow), d.bigQuote * grow * 1.65 * s, 'rtl', first, { balance: true })
-    else add('lines', text, naskh(400, d.txt * grow), d.txt * grow * d.txtLh * s, 'rtl', first)
+    if (!isArabic(b.lang)) add('lines', text, ui(400, latinOf(d, b.lang) * grow, 'body', upOf(b.lang)), dpx(latinOf(d, b.lang) * grow, 'body', upOf(b.lang)) * 1.55, b.dir, first)
+    else if (b.big) add('lines', text, naskh(700, d.bigQuote * grow), dpx(d.bigQuote * grow, 'body') * 1.65, 'rtl', first, { balance: true })
+    else add('lines', text, naskh(400, d.txt * grow), dpx(d.txt * grow, 'body') * d.txtLh, 'rtl', first)
     const bdir = isArabic(b.lang) ? 'rtl' : b.dir
     // The grade and the takhrij one paragraph in the frame, their own line breaks (HadeethEnc's, one line a narration
     // of a hadith of several) taken as spaces, every letter as it is: at 27 px at the least their five lines of 10108
@@ -415,8 +462,8 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     add('source', b.source, deco(400, d.ref * 0.8, b.source), decoLh(d.ref * 0.8), bdir, b.by ? 2 * s : d.refGap * s)
     return rows
   }
-  if (isArabic(b.lang)) add('lines', text, naskh(400, d.explain * grow), d.explain * grow * 1.7 * s, 'rtl', first)
-  else add('lines', text, ui(400, latinOf(d, b.lang) * grow), latinOf(d, b.lang) * grow * 1.55 * s, b.dir, first)
+  if (isArabic(b.lang)) add('lines', text, naskh(400, d.explain * grow), dpx(d.explain * grow, 'body') * 1.7, 'rtl', first)
+  else add('lines', text, ui(400, latinOf(d, b.lang) * grow, 'body', upOf(b.lang)), dpx(latinOf(d, b.lang) * grow, 'body', upOf(b.lang)) * 1.55, b.dir, first)
   if (b.note) add('explainNote', b.note, deco(400, d.ref * 0.8, b.note), decoLh(d.ref * 0.8), b.dir, d.refGap * s)
   return rows
 }
@@ -456,51 +503,60 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     const inkBot = Math.max(0, ctx.measureText(lines[lines.length - 1]).actualBoundingBoxDescent - lh / 2)
     rows.push({ kind, lines, font, lh, dir, color, before: after + (prev ? inkTop : 0), ...extra, inkTop: prev ? 0 : inkTop, inkBot })
   }
-  const ui = (w: number, px: number) => `${w} ${Math.round(px * s)}px ${UI}`
-  const naskh = (w: number, px: number) => `${w} ${Math.round(px * s)}px ${NASKH}`
-  const refLh = d.ref * 1.5 * s
+  // Every text at its role's least size or larger (add-on 0072-add162 §1, ./legible.ts): a long text drawn smaller stops
+  // there, and its line height with it.
+  // `up`: Urdu's letters larger by URDU_UP, its least size too (its body as tall as the Latin x-height, add-on 0072-add115 §3)
+  const px = (base: number, role: TextRole, up = 1) => Math.max(Math.ceil(minPx(role) * up), floorPx(role, base * s))
+  const ui = (w: number, base: number, role: TextRole, up = 1) => `${w} ${px(base, role, up)}px ${UI}`
+  const naskh = (w: number, base: number, role: TextRole = 'body') => `${w} ${px(base, role)}px ${NASKH}`
+  const refLh = px(d.ref, 'source') * 1.5
   const uiDir = deck.dir
   const arabicText = b.kind === 'ayah' || (b.kind !== 'explain' && isArabic(b.lang)) || (b.kind === 'explain' && isArabic(b.lang))
   // «النص بالعربية» above an Arabic quoted text outside Arabic (add-on 0072-add23 §4.7), on every card it is on.
-  if (deck.quoteNote && b.kind !== 'explain' && (b.kind === 'ayah' || isArabic(b.lang))) add('note', deck.quoteNote, ui(400, d.ref * 0.95), refLh, uiDir, c.ref, 0)
+  if (deck.quoteNote && b.kind !== 'explain' && (b.kind === 'ayah' || isArabic(b.lang))) add('note', deck.quoteNote, ui(400, d.ref * 0.95, 'source'), refLh, uiDir, c.ref, 0)
   // The app's explanation under its title on every card: the section's heading, or a line of its own when that is another.
-  if (b.kind === 'explain' && b.title !== heading) add('label', b.title, ui(600, d.ref), refLh, b.dir, c.label, rows.length ? 10 * s : 0)
-  else if (b.kind !== 'explain' && b.label) add('label', b.label, ui(600, d.ref), refLh, uiDir, c.label, rows.length ? 10 * s : 0)
-  if (b.kind === 'quote' && b.context && p.first) add('context', b.context, naskh(400, d.txt * 0.8), d.txt * 0.8 * 1.7 * s, 'rtl', c.ref, rows.length ? 12 * s : 0)
+  if (b.kind === 'explain' && b.title !== heading) add('label', b.title, ui(600, d.ref, 'chrome'), px(d.ref, 'chrome') * 1.5, b.dir, c.label, rows.length ? 10 * s : 0)
+  else if (b.kind !== 'explain' && b.label) add('label', b.label, ui(600, d.ref, 'chrome'), px(d.ref, 'chrome') * 1.5, uiDir, c.label, rows.length ? 10 * s : 0)
+  if (b.kind === 'quote' && b.context && p.first) add('context', b.context, naskh(400, d.txt * 0.8), px(d.txt * 0.8, 'body') * 1.7, 'rtl', c.ref, rows.length ? 12 * s : 0)
   const first = rows.length ? 14 * s : 0
   if (b.kind === 'ayah') {
     // The ayah in the Complex's «KFGQPC HAFS Uthmanic Script» (Ver13), source (أ)'s text as it is, its number in the
     // face's end-of-ayah ornament on its last part, as the seven designs drawn from the art write it (add-on 0072-add114:
     // Amiri, which these three drew it in, displaced its marks and dotted its final yeh); its place, then its source.
-    add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${Math.round(d.big * s)}px ${HAFS}`, d.big * d.bigLh * s, 'rtl', c.big, first, { cling: true })
+    add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
     const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
-    if (d.style === 'geometry') add('chip', place, ui(600, d.ref * 0.93), (d.ref * 0.93 + 20) * s, 'rtl', c.ink, 34 * s)
-    else add('ref', place, ui(400, d.ref), refLh, 'rtl', c.ref, d.refGap * s)
-    add('source', d.style === 'paper' ? `— ${b.source}` : b.source, ui(400, d.ref * 0.9), d.ref * 0.9 * 1.5 * s, uiDir, c.ref, 6 * s)
+    if (d.style === 'geometry') add('chip', place, ui(600, d.ref * 0.93, 'source'), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
+    else add('ref', place, ui(400, d.ref, 'source'), refLh, 'rtl', c.ref, d.refGap * s)
+    add('source', d.style === 'paper' ? `— ${b.source}` : b.source, ui(400, d.ref * 0.9, 'source'), px(d.ref * 0.9, 'source') * 1.5, uiDir, c.ref, 6 * s)
     if (b.meaning) {
-      add('meaning', b.meaning.text, ui(400, latinOf(d, b.meaning.lang)), latinOf(d, b.meaning.lang) * 1.6 * s, b.meaning.dir, c.ink, 36 * s)
-      add('meaningBy', b.meaning.by, ui(400, d.ref * 0.9), d.ref * 0.9 * 1.5 * s, b.meaning.dir, c.ref, 8 * s)
+      add('meaning', b.meaning.text, ui(400, latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)), px(latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)) * 1.6, b.meaning.dir, c.ink, 36 * s)
+      add('meaningBy', b.meaning.by, ui(400, d.ref * 0.9, 'source'), px(d.ref * 0.9, 'source') * 1.5, b.meaning.dir, c.ref, 8 * s)
     }
     return rows
   }
   const text = p.text.trim()
   if (b.kind === 'quote') {
-    if (!isArabic(b.lang)) add('lines', text, ui(400, latinOf(d, b.lang)), latinOf(d, b.lang) * 1.6 * s, b.dir, c.ink, first)
-    else if (b.big) add('lines', text, naskh(700, d.bigQuote), d.bigQuote * d.bigLh * s, 'rtl', d.style === 'paper' ? c.ink : c.big, first)
-    else add('lines', text, naskh(400, d.txt), d.txt * d.txtLh * s, 'rtl', c.ink, first)
+    if (!isArabic(b.lang)) add('lines', text, ui(400, latinOf(d, b.lang), 'body', upOf(b.lang)), px(latinOf(d, b.lang), 'body', upOf(b.lang)) * 1.6, b.dir, c.ink, first)
+    else if (b.big) add('lines', text, naskh(700, d.bigQuote), px(d.bigQuote, 'body') * d.bigLh, 'rtl', d.style === 'paper' ? c.ink : c.big, first)
+    else add('lines', text, naskh(400, d.txt), px(d.txt, 'body') * d.txtLh, 'rtl', c.ink, first)
     const bdir = isArabic(b.lang) ? 'rtl' : b.dir
+    // a part cut between two words, the last resort (model.ts spansOf `words`): «يتبع» under it
+    if (continues(b, p.text)) add('cont', cardsStrings(deck.lang).continues, ui(600, d.ref, 'chrome'), px(d.ref, 'chrome') * 1.5, uiDir, c.label, 8 * s)
     if (b.by) {
-      if (d.style === 'geometry') add('chip', b.by, ui(600, d.ref * 0.93), (d.ref * 0.93 + 20) * s, bdir, c.ink, 34 * s)
-      else add('ref', b.by, ui(400, d.ref), refLh, bdir, c.ref, d.refGap * s)
+      // the grade and the takhrij one paragraph, as the art designs write them (add-on 0072-add158 §2.3): at 34 px their
+      // lines one under the other left no room for the hadith on «المخطوطة»'s square (add-on 0072-add162 §1)
+      if (d.style === 'geometry') add('chip', byLine(b.by), ui(600, d.ref * 0.93, 'source'), px(d.ref * 0.93, 'source') + 20 * s, bdir, c.ink, 34 * s)
+      else add('ref', byLine(b.by), ui(400, d.ref, 'source'), refLh, bdir, c.ref, d.refGap * s)
     }
-    add('source', d.style === 'paper' ? `— ${b.source}` : b.source, ui(400, d.ref * 0.9), d.ref * 0.9 * 1.5 * s, bdir, c.ref, b.by ? 6 * s : d.refGap * s)
+    add('source', d.style === 'paper' ? `— ${b.source}` : b.source, ui(400, d.ref * 0.9, 'source'), px(d.ref * 0.9, 'source') * 1.5, bdir, c.ref, b.by ? 6 * s : d.refGap * s)
     return rows
   }
   // Our own words: the text face smaller (Arabic) or the interface's (another language), a lapis bar beside it on paper.
-  if (arabicText) add('lines', text, naskh(400, d.explain), d.explain * 1.7 * s, 'rtl', c.ink, first, { bar: d.style === 'paper' })
-  else add('lines', text, ui(400, latinOf(d, b.lang)), latinOf(d, b.lang) * 1.6 * s, b.dir, c.ink, first, { bar: d.style === 'paper' })
-  if (b.note) add('explainNote', b.note, ui(400, d.ref * 0.85), d.ref * 0.85 * 1.5 * s, b.dir, c.ref, d.refGap * s)
+  if (arabicText) add('lines', text, naskh(400, d.explain), px(d.explain, 'body') * 1.7, 'rtl', c.ink, first, { bar: d.style === 'paper' })
+  else add('lines', text, ui(400, latinOf(d, b.lang), 'body', upOf(b.lang)), px(latinOf(d, b.lang), 'body', upOf(b.lang)) * 1.6, b.dir, c.ink, first, { bar: d.style === 'paper' })
+  if (continues(b, p.text)) add('cont', cardsStrings(deck.lang).continues, ui(600, d.ref, 'chrome'), px(d.ref, 'chrome') * 1.5, uiDir, c.label, 8 * s)
+  if (b.note) add('explainNote', b.note, ui(400, d.ref * 0.85, 'source'), px(d.ref * 0.85, 'source') * 1.5, b.dir, c.ref, d.refGap * s)
   return rows
 }
 
@@ -508,7 +564,8 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
  *  (add-on 0072-add115 §3), its letters' body (س م) as tall as the Latin letters' x-height at the least: measured in
  *  the interface's face, 37.5 against 51.6 at 100 px. */
 export const URDU_UP = 1.38
-const latinOf = (d: Spec, lang: string) => d.latin * (lang.split('-')[0] === 'ur' ? URDU_UP : 1)
+const upOf = (lang: string) => (lang.split('-')[0] === 'ur' ? URDU_UP : 1)
+const latinOf = (d: Spec, lang: string) => d.latin * upOf(lang)
 
 const rowsHeight = (rows: Row[]) => rows.reduce((h, r) => h + r.before + r.lines.length * r.lh, 0)
 /** The ink over the first row's box and under the last row's (the illuminated designs; 0 in the others). */
@@ -522,7 +579,7 @@ export const LINE_GAP = 10
 const CLASSIC_GAP = 4
 /** The space between two pieces on a card: the design's gap, and the ink the one lets fall and the next lets rise. */
 const pieceGap = (d: Spec, s: number, prev: Row[], next: Row[]) => d.gap * s + (prev.at(-1)?.inkBot ?? 0) + (next[0]?.inkTop ?? 0)
-const headHeight = (d: Spec) => (d.headInFlow ? d.label * 1.4 + 34 : 0)
+const headHeight = (d: Spec) => (d.headInFlow ? floorPx('chrome', d.label) * 1.4 + 34 : 0)
 
 const toneOf = (deck: Deck, sectionTone: Tone | undefined) => sectionTone ?? deck.tone
 
@@ -560,20 +617,22 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     gap: d.gap,
     // every design cuts a long ayah after its waqf marks only (add-on 0072-add114: the three first too)
     splitAyah: true,
+    // the three first designs: a text with no other cut a card holds, between two words with «يتبع» (add-on 0072-add162 §2)
+    words: !d.ill,
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
         const rows = rowsOf(ctx, deck, { block, text, part: 1, parts: 1, first, last: true, units: 1 }, d, 1, section.heading, toneOf(deck, section.tone))
         const [top, bot] = inkOver([rows])
         return rowsHeight(rows) + top + bot
       }),
-    // Drawn smaller, as drawPage would, down to MIN_SCALE: it fits when it fits at the smallest size scaleFor tries
-    // (scaleFor takes that size whatever the leaf's specks), else as scaleFor finds (add-on 0072-add134: one measure, not
-    // twenty, for a text that fits drawn smaller).
+    // Drawn smaller, as drawPage would, down to the design's scale floor (every text at its least size there, add-on
+    // 0072-add162 §1): it fits when it fits at the smallest size scaleFor tries (scaleFor takes that size whatever the
+    // leaf's specks), else as scaleFor finds (add-on 0072-add134: one measure, not twenty, for a text that fits drawn smaller).
     fits: (block, text, first, section) =>
       once(fitting, block, keyOf(text, first, section), () => {
         const piece: Piece = { block, text, part: 1, parts: 1, first, last: true, units: 1 }
         const tone = toneOf(deck, section.tone)
-        const rows = [rowsOf(ctx, deck, piece, d, SMALLEST, section.heading, tone, true)]
+        const rows = [rowsOf(ctx, deck, piece, d, smallestOf(d), section.heading, tone, true)]
         if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
         return scaleFor(ctx, deck, [piece], d, section.heading, tone).fits
       }),
@@ -582,7 +641,7 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
   return m
 }
 
-/** The largest scale from 1 down to MIN_SCALE at which the pieces fit the card's room, with their rows; `fits` false
+/** The largest scale from 1 down to the design's scale floor at which the pieces fit the card's room, with their rows; `fits` false
  *  when none does (such a card is never drawn: its section is left out, ./model.ts). */
 /** The illuminated designs: the block's first baseline, moved up or down within its room the least it must so no line
  *  lies on a dark speck of the leaf (its contrast measured after smoothing would fall under 4.5; ./illuminated.ts
@@ -605,13 +664,17 @@ function clearOfSpecks(ctx: CanvasRenderingContext2D, d: Spec, rows: Row[][], s:
   return null
 }
 
-/** The scales scaleFor tries, from `top` down to MIN_SCALE by 0.02; the smallest of them from 1, as it reaches it. */
+/** The scales scaleFor tries, from `top` down by 0.02 to the design's scale floor (scaleFloor: under it no text is drawn
+ *  smaller, add-on 0072-add162 §1), the floor itself the last. */
 const SCALE_STEP = 0.02
-const SMALLEST = (() => {
-  let last = 1
-  for (let s = 1; s >= MIN_SCALE - 1e-9; s -= SCALE_STEP) last = s
-  return last
-})()
+const scalesOf = (d: Spec, top = 1): number[] => {
+  const floor = scaleFloor(d)
+  const out: number[] = []
+  for (let s = top; s > floor + 1e-9; s -= SCALE_STEP) out.push(s)
+  out.push(Math.min(top, floor))
+  return out
+}
+const smallestOf = (d: Spec) => Math.min(1, scaleFloor(d))
 
 /** `top`: the largest scale tried (a section's one size, sectionFit); `grow`: whether a text alone on its card may be
  *  drawn larger (a section of one card only). */
@@ -620,11 +683,12 @@ function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d:
   let rows: Row[][] = []
   let total = 0
   const height = (rs: Row[][], s: number) => rs.reduce((h, r, k) => h + rowsHeight(r) + (k ? pieceGap(d, s, rs[k - 1], r) : 0), 0) + inkOver(rs)[0] + inkOver(rs)[1]
-  for (let s = opt.top ?? 1; s >= MIN_SCALE - 1e-9; s -= SCALE_STEP) {
+  const scales = scalesOf(d, opt.top ?? 1)
+  for (const s of scales) {
     rows = pieces.map((x, k) => rowsOf(ctx, deck, x, d, s, heading, tone, k === 0))
     total = height(rows, s)
     // on the leaf, a size at which the block has a place clear of its dark specks (else a smaller one)
-    if (total <= room && d.ill?.specks.length && s > MIN_SCALE + 1e-9 && clearOfSpecks(ctx, d, rows, s, room, total) === null) continue
+    if (total <= room && d.ill?.specks.length && s > scales[scales.length - 1] + 1e-9 && clearOfSpecks(ctx, d, rows, s, room, total) === null) continue
     if (total <= room) {
       // The illuminated designs: a text alone on its card as large as the frame holds: an ayah up to r3's short ayah,
       // any other text up to 72 px (add-on 0072-add111 §2: a short lesson's line no longer small in an empty frame).
@@ -672,7 +736,7 @@ function scaleFor(ctx: CanvasRenderingContext2D, deck: Deck, pieces: Piece[], d:
       return { s, rows, total, room, fits: true }
     }
   }
-  return { s: MIN_SCALE, rows, total, room, fits: false }
+  return { s: scales[scales.length - 1], rows, total, room, fits: false }
 }
 
 /** One size for every card of a section (add-on 0072-add115 §2): the smallest scale any of its cards needs, the same on
@@ -728,7 +792,9 @@ export function ayahLinesOf(deck: Deck, shape: Shape, style: Style = 'manuscript
  *  text box they are drawn in (add-on 0072-add158 §2.5: the gaps and the widths over the Mushaf). */
 export type AyahLines = { font: string; lines: string[]; lh: number; align: 'center' | 'right'; x0: number; x1: number }
 
-export const layoutFor = (deck: Deck, shape: Shape, sections = deck.sections, style: Style = 'manuscript'): Page[] => layoutDeck(sections, measureFor(deck, shape, style))
+/** The set at a size and design: a post or a square as posts of 20 cards at most, each with its cover and closing card;
+ *  a story as one run (add-on 0072-add162 §2). */
+export const layoutFor = (deck: Deck, shape: Shape, sections = deck.sections, style: Style = 'manuscript'): Page[] => layoutDeck(sections, measureFor(deck, shape, style), shape !== 'story')
 
 // MARK: - Drawing
 
@@ -1091,15 +1157,29 @@ function ground(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, tone: Tone, 
   if (!body) return
   // The large star toward the end of the reading, and the band on its start with the number.
   const big = starPath(ctx, rtl ? -260 : W + 260 - 760, H + 240 - 760, 760)
-  ctx.globalAlpha = 0.16
+  ctx.globalAlpha = GEO_STAR_ALPHA
   ctx.fillStyle = '#ffffff'
   ctx.fill(big.p)
   big.done()
   ctx.fillStyle = 'rgba(0,0,0,0.18)'
-  ctx.fillRect(rtl ? W - 120 : 0, 0, 120, H)
+  ctx.fillRect(rtl ? W - d.band : 0, 0, d.band, H)
 }
 
-type DrawOpts = { deck: Deck; shape: Shape; style: Style; pages: Page[]; corner: string; appName: string; storeLine: string; storeUrl: string; scanHint: string }
+/** `partOf`: «الجزء {i} من {n}» on the cover of each post of a set made as several (add-on 0072-add162 §2). */
+type DrawOpts = { deck: Deck; shape: Shape; style: Style; pages: Page[]; corner: string; appName: string; storeLine: string; storeUrl: string; scanHint: string; partOf?: string }
+
+/** The least size of the head's and foot's short lines (the number, the heading, the app's name): 31 px. */
+const CHROME = minPx('chrome')
+/** A size of a short line, never under its role's least (add-on 0072-add162 §1). */
+const cpx = (px: number, role: TextRole = 'chrome') => floorPx(role, px)
+/** «الجزء ٢ من ٣» of a post's cover, or nothing when the set is one post. */
+const partLine = (o: DrawOpts, p: Page): string => (p.pos && p.pos.posts > 1 && o.partOf ? o.partOf.replace('{i}', digitsOf(o.deck.lang, p.pos.post)).replace('{n}', digitsOf(o.deck.lang, p.pos.posts)) : '')
+
+/** Words stacked to fit `width` at a fixed size (never smaller): «من ٦» in «الهندسة»'s band. */
+function stack(ctx: CanvasRenderingContext2D, t: string, font: string, width: number): string[] {
+  ctx.font = font
+  return wrapText(ctx, t, width)
+}
 
 const text = (ctx: CanvasRenderingContext2D, t: string, x: number, y: number, font: string, color: string, align: CanvasTextAlign, dir: 'rtl' | 'ltr', alpha = 1) => {
   ctx.save()
@@ -1119,23 +1199,23 @@ const sideX = (d: Spec, dir: 'rtl' | 'ltr') => (dir === 'rtl' ? d.box.x1 : d.box
 /** A body card's head and foot: the number and the heading, «مسلم» small. */
 function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, heading: string, closing = false) {
   const { W, H } = d
-  const n = o.pages.length
+  const { i: at, n } = numberIn(o.pages, i)
   const lang = o.deck.lang
   const rtl = o.deck.dir === 'rtl'
   const dir = o.deck.dir
   if (d.style === 'manuscript') {
-    text(ctx, cornerOf(lang, o.corner, i + 1, n), W / 2, 90, `600 30px ${UI}`, '#e2c271', 'center', dir)
-    text(ctx, o.appName, W / 2, H - 72 - 17, `400 26px ${UI}`, '#cdb98a', 'center', dir)
+    text(ctx, cornerOf(lang, o.corner, at, n), W / 2, d.headY, `600 ${cpx(30)}px ${UI}`, '#e2c271', 'center', dir)
+    text(ctx, o.appName, W / 2, d.footY, `400 ${cpx(26)}px ${UI}`, '#cdb98a', 'center', dir)
     return
   }
   if (d.style === 'paper') {
     if (closing) return
     const start = rtl ? W - 96 : 96
     const end = rtl ? 96 : W - 96
-    text(ctx, heading, start, 97, `600 26px ${UI}`, '#8a6d2c', rtl ? 'right' : 'left', dir)
-    text(ctx, `${digitsOf(lang, i + 1)} / ${digitsOf(lang, n)}`, end, 97, `600 26px ${UI}`, '#8a6d2c', rtl ? 'left' : 'right', dir)
+    text(ctx, heading, start, d.headY, `600 ${cpx(26)}px ${UI}`, PAPER_GOLD, rtl ? 'right' : 'left', dir)
+    text(ctx, `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`, end, d.headY, `600 ${cpx(26)}px ${UI}`, PAPER_GOLD, rtl ? 'left' : 'right', dir)
     ctx.fillStyle = '#b08d3c'
-    ctx.fillRect(96, 132, W - 192, 1.5)
+    ctx.fillRect(96, d.headY + 35, W - 192, 1.5)
     // The card's number large and faint toward the end of the reading.
     ctx.save()
     ctx.font = `700 ${H <= 1080 ? 230 : 300}px ${NASKH}`
@@ -1143,23 +1223,29 @@ function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, 
     ctx.textAlign = rtl ? 'left' : 'right'
     ctx.textBaseline = 'alphabetic'
     ctx.direction = dir
-    ctx.fillText(digitsOf(lang, i + 1), rtl ? 70 : W - 70, H - 40 - (H <= 1080 ? 40 : 60))
+    // An ornament, not a text: the number again, large and faint, toward the end of the reading (over the story's band
+    // of the apps, which may cover it; the number is read in the head).
+    ctx.fillText(digitsOf(lang, at), rtl ? 70 : W - 70, d.safe.bottom < H ? d.safe.bottom : H - 40 - (H <= 1080 ? 40 : 60))
     ctx.restore()
-    text(ctx, o.appName, rtl ? W - 110 : 110, H - 86 - 17, `600 26px ${UI}`, '#1e3a6b', rtl ? 'right' : 'left', dir)
+    text(ctx, o.appName, rtl ? W - 110 : 110, d.footY, `600 ${cpx(26)}px ${UI}`, '#1e3a6b', rtl ? 'right' : 'left', dir)
     return
   }
   // «الهندسة»: the number in the band, «من ٦» under it, the heading beside it, «مسلم» at the foot.
-  // the number and «من ٦» centred 10 px in from the band's middle, so they stay inside the page's 30 px margin
-  const band = rtl ? W - 70 : 70
-  text(ctx, digitsOf(lang, i + 1), band, 92, `600 34px ${UI}`, '#ffffff', 'center', dir)
-  // «من ٦» inside the band, smaller where the language writes it longer (Urdu «16 میں سے» ran past the card's edge:
-  // add-on 0072-add108 §3, every text inside its frame)
+  // the number and «من ٦» centred in from the band's middle, so they stay inside the page's 30 px margin (and on the
+  // story the apps' 6% side band)
+  const band = rtl ? W - d.bandMid : d.bandMid
+  text(ctx, digitsOf(lang, at), band, d.headY, `600 34px ${UI}`, '#ffffff', 'center', dir)
+  // «من ٦» inside the band at 31 px (add-on 0072-add162 §1: it was drawn down to 12 px to fit one line), its words one
+  // under the other where the language writes it longer (Urdu «16 میں سے», add-on 0072-add108 §3)
   const of = o.corner.replace('{i}', '').replace('{n}', digitsOf(lang, n)).trim()
-  let ofPx = 24
-  for (ctx.font = `600 ${ofPx}px ${UI}`; ofPx > 12 && ctx.measureText(of).width > 76; ofPx--) ctx.font = `600 ${ofPx - 1}px ${UI}`
-  text(ctx, of, band, 136, `600 ${ofPx}px ${UI}`, '#ffffff', 'center', dir, 0.7)
-  text(ctx, heading, rtl ? W - 180 : 180, 92, `600 34px ${UI}`, '#ffffff', rtl ? 'right' : 'left', dir, 0.9)
-  text(ctx, o.appName, rtl ? W - 190 : 190, H - 80 - 18, `600 28px ${UI}`, '#ffffff', rtl ? 'right' : 'left', dir, 0.9)
+  const ofFont = `600 ${CHROME}px ${UI}`
+  const ofWidth = 2 * (d.bandMid - (d.safe.bottom < H ? STORY_SAFE.side : 30))
+  // a word of it wider than the band at 31 px (Malay «daripada»): «/ ٦», which every language reads
+  let ofLines = stack(ctx, of, ofFont, ofWidth)
+  if (ofLines.some((l) => ctx.measureText(l).width > ofWidth)) ofLines = [`/ ${digitsOf(lang, n)}`]
+  ofLines.forEach((l, k) => text(ctx, l, band, d.headY + 46 + k * CHROME * 1.25, ofFont, '#ffffff', 'center', dir))
+  text(ctx, heading, rtl ? W - d.band - 60 : d.band + 60, d.headY, `600 34px ${UI}`, '#ffffff', rtl ? 'right' : 'left', dir)
+  text(ctx, o.appName, rtl ? W - d.band - 70 : d.band + 70, d.footY, `600 ${cpx(28)}px ${UI}`, '#ffffff', rtl ? 'right' : 'left', dir)
 }
 
 // MARK: - The illuminated designs
@@ -1201,18 +1287,19 @@ function inkText(ctx: CanvasRenderingContext2D, role: string, t: string, x: numb
   ctx.restore()
 }
 
-/** A short line in a slot of the cartouche (its crown, its foot), as large as `px` or smaller to fit its width. */
+/** A short line in a slot of the cartouche (its crown, its foot), as large as `px` or smaller to fit its width, never
+ *  under the chrome's least size (31 px, add-on 0072-add162 §1; it was 27). */
 function slotText(ctx: CanvasRenderingContext2D, role: string, t: string, slot: { cx: number; y0: number; y1: number; w: number }, px: number, dir: 'rtl' | 'ltr') {
   const face = katibehFor(t) ? decoFace() : UI
   const w = katibehFor(t) ? 400 : 600
-  let size = px
+  let size = Math.max(px, CHROME)
   let m: TextMetrics
   for (; ; size -= 1) {
     ctx.font = `${w} ${size}px ${face}`
     ctx.direction = dir
     ctx.textBaseline = 'alphabetic'
     m = ctx.measureText(t)
-    if (size <= 27 || (m.width <= slot.w - 8 && m.actualBoundingBoxAscent + m.actualBoundingBoxDescent <= slot.y1 - slot.y0 - 2)) break
+    if (size <= CHROME || (m.width <= slot.w - 8 && m.actualBoundingBoxAscent + m.actualBoundingBoxDescent <= slot.y1 - slot.y0 - 2)) break
   }
   // The ink centred in the slot (not the face's line box: «مسلم» between guillemets reaches lower than it rises).
   const y = (slot.y0 + slot.y1) / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2
@@ -1224,7 +1311,8 @@ function chromeIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   const ill = d.ill!
   const z = illSizes(ill.style)
   const lang = o.deck.lang
-  slotText(ctx, 'corner', `${digitsOf(lang, i + 1)} / ${digitsOf(lang, o.pages.length)}`, ill.crown, z.chrome, o.deck.dir)
+  const { i: at, n } = numberIn(o.pages, i)
+  slotText(ctx, 'corner', `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`, ill.crown, z.chrome, o.deck.dir)
   if (foot) slotText(ctx, 'app', o.appName, ill.foot, z.chrome, o.deck.dir)
 }
 
@@ -1275,7 +1363,7 @@ function drawRowsIll(ctx: CanvasRenderingContext2D, rows: Row[], y: number, d: S
 
 /** The cover in the cartouche: the kicker, then the name of Allah large (a name's set) or the title, in the design's
  *  face; the block as large as the frame holds by its ink, centred by its ink, the lines LINE_GAP apart at the least. */
-function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec) {
+function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0) {
   const deck = o.deck
   const b = d.box
   const width = b.x1 - b.x0
@@ -1283,21 +1371,22 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec) {
   const big = deck.shamsaName ?? deck.title
   const face = (t: string, px: number) => (katibehFor(t) ? `400 ${px}px ${decoFace()}` : `600 ${px}px ${UI}`)
   const kick = deck.kicker ?? ''
-  // the kicker («اسم الله لليوم») over the name, and not the title («اسم الله الحفيظ») again under it (add111 §3)
-  const titleLine = ''
+  // the kicker («اسم الله لليوم») over the name, and not the title («اسم الله الحفيظ») again under it (add111 §3); under
+  // it «الجزء ٢ من ٣» when the set is made as several posts (add-on 0072-add162 §2)
+  const titleLine = partLine(o, o.pages[i] ?? { kind: 'cover' })
   const xOf = (dir: 'rtl' | 'ltr') => (d.center ? (b.x0 + b.x1) / 2 : dir === 'rtl' ? b.x1 : b.x0)
   const alignOf = (dir: 'rtl' | 'ltr'): CanvasTextAlign => (d.center ? 'center' : dir === 'rtl' ? 'right' : 'left')
   type Item = { role: string; text: string; font: string; dir: 'rtl' | 'ltr'; y: number; box: Box }
   /** The lines at a title size, each under the one before by LINE_GAP of ink. */
   const place = (from: number): Item[] => {
-    const t = fitTitle(ctx, big, (px) => face(big, px), from, 24, width, deck.shamsaName ? 1 : 3)
+    const t = fitTitle(ctx, big, (px) => face(big, px), from, CHROME, width, deck.shamsaName ? 1 : 3)
     const lines: Omit<Item, 'y' | 'box'>[] = []
     if (kick) {
-      const k = fitTitle(ctx, kick, (px) => face(kick, px), z.label, 18, width, 2)
+      const k = fitTitle(ctx, kick, (px) => face(kick, px), Math.max(z.label, CHROME), CHROME, width, 2)
       for (const l of k.lines) lines.push({ role: 'kicker', text: l, font: face(kick, k.px), dir: dirOfText(kick) })
     }
     for (const l of t.lines) lines.push({ role: 'title', text: l, font: face(big, t.px), dir: dirOfText(big) })
-    if (titleLine) lines.push({ role: 'subtitle', text: titleLine, font: face(titleLine, z.ref), dir: dirOfText(titleLine) })
+    if (titleLine) lines.push({ role: 'subtitle', text: titleLine, font: face(titleLine, cpx(z.ref)), dir: dirOfText(titleLine) })
     const out: Item[] = []
     let y = 0
     for (const l of lines) {
@@ -1308,14 +1397,14 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec) {
     return out
   }
   let items = place(deck.shamsaName ? 120 : 76)
-  for (let from = deck.shamsaName ? 116 : 72; from >= 24; from -= 4) {
+  for (let from = deck.shamsaName ? 116 : 72; from >= CHROME; from -= 4) {
     const h = items[items.length - 1].box.y1 - items[0].box.y0
     if (h <= b.bottom - b.top - 4) break
     items = place(from)
   }
   const off = b.top + (b.bottom - b.top - (items[items.length - 1].box.y1 - items[0].box.y0)) / 2 - items[0].box.y0
   for (const it of items) inkText(ctx, it.role, it.text, xOf(it.dir), it.y + off, it.font, alignOf(it.dir), it.dir, 'middle', it.role === 'title' ? undefined : curIll?.srcInk)
-  chromeIll(ctx, o, d, 0)
+  chromeIll(ctx, o, d, i)
 }
 
 /** The closing card in the cartouche: the code on a tile of the gold's own light at the end of the reading, and at its
@@ -1338,11 +1427,13 @@ function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pic
   const tx0 = rtl ? qx + tile + 24 : b.x0
   const tx1 = rtl ? b.x1 : qx - 24
   const tcx = (tx0 + tx1) / 2
-  const icon = 96
   // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut)
-  const line = fitTitle(ctx, o.storeLine, (px) => `600 ${px}px ${UI}`, 36, 20, tx1 - tx0, 2)
-  const hint = fitTitle(ctx, o.scanHint, (px) => `400 ${px}px ${UI}`, 24, 16, tx1 - tx0, 2)
-  const block = icon + 18 + line.lines.length * line.px * 1.5 + 6 + hint.lines.length * hint.px * 1.7
+  const line = fitTitle(ctx, o.storeLine, (px) => `600 ${px}px ${UI}`, 36, CHROME, tx1 - tx0, 2)
+  const hint = fitTitle(ctx, o.scanHint, (px) => `400 ${px}px ${UI}`, CHROME, CHROME, tx1 - tx0, 3)
+  const words = 18 + line.lines.length * line.px * 1.5 + 6 + hint.lines.length * hint.px * 1.7
+  // the icon smaller where the words at their least size (add-on 0072-add162 §1) leave it less of the frame
+  const icon = Math.max(40, Math.min(96, b.bottom - b.top - words))
+  const block = icon + words
   let y = b.top + (b.bottom - b.top - block) / 2
   ctx.save()
   roundRect(ctx, tcx - icon / 2, y, icon, icon, icon * 0.227)
@@ -1377,7 +1468,8 @@ function drawRows(ctx: CanvasRenderingContext2D, rows: Row[], y: number, d: Spec
         const h = r.lh
         const x = d.center ? d.W / 2 - w / 2 : r.dir === 'rtl' ? sideX(d, 'rtl') - w : sideX(d, 'ltr')
         ctx.save()
-        ctx.fillStyle = 'rgba(255,255,255,0.16)'
+        // a darker pill (a light one put the white reference under 4.5:1 on the brick, add-on 0072-add162 §1)
+        ctx.fillStyle = 'rgba(0,0,0,0.2)'
         roundRect(ctx, x, y, w, h, h / 2)
         ctx.fill()
         ctx.restore()
@@ -1506,46 +1598,52 @@ export async function drawCover(o: Omit<DrawOpts, 'pages'> & { pages?: Page[] },
   return drawPage({ ...o, pages }, { kind: 'cover' }, 0, scale, pics)
 }
 
-/** The largest face from `from` down whose lines (at most `max`) fit `width`. */
+/** The largest face from `from` down whose lines (at most `max`) fit `width`; at `min` at the least, in as many lines
+ *  as it takes there (add-on 0072-add162 §1: the loop ended 2 px under `min` when nothing fitted). */
 function fitTitle(ctx: CanvasRenderingContext2D, t: string, font: (px: number) => string, from: number, min: number, width: number, max: number) {
-  let px = from
-  let lines: string[] = []
-  for (; px >= min; px -= 2) {
+  for (let px = Math.max(from, min); px >= min; px -= 2) {
     ctx.font = font(px)
-    lines = wrapText(ctx, t, width)
-    if (lines.length <= max && lines.every((l) => ctx.measureText(l).width <= width)) break
+    const lines = wrapText(ctx, t, width)
+    if (lines.length <= max && lines.every((l) => ctx.measureText(l).width <= width)) return { px, lines }
   }
-  return { px, lines }
+  ctx.font = font(min)
+  return { px: min, lines: wrapText(ctx, t, width) }
 }
 
 const dirOfText = (t: string): 'rtl' | 'ltr' => (/[؀-ۿ]/.test(t) ? 'rtl' : 'ltr')
 
-function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: Pics) {
+function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: Pics, i = 0) {
   const { W, H } = d
   const deck = o.deck
   const name = deck.shamsaName
   const lang = deck.lang
-  const n = o.pages.length
+  const { n } = numberIn(o.pages, i)
   const tdir = dirOfText(deck.title)
+  // «الجزء ٢ من ٣» of a set made as several posts (add-on 0072-add162 §2)
+  const part = partLine(o, o.pages[i] ?? { kind: 'cover' })
+  // The story: the cover's block between the apps' bands (add-on 0072-add162 §1).
+  const top0 = d.safe.top
+  const room0 = d.safe.bottom - d.safe.top
   if (d.style === 'manuscript') {
     // The shamsa whole, faded at its rim into the lapis, the name in its disc; under it the title.
-    const size = H <= 1080 ? 480 : 640
+    const size = H <= 1080 ? 480 : room0 < H ? 520 : 640
     const titleFace = (px: number) => (name ? `600 ${px}px ${UI}` : `700 ${px}px ${NASKH}`)
     const kick = !name && deck.kicker ? 60 : 0
     // its lines never nearer than LINE_GAP of ink (a vocalized title: HadeethEnc 10108's), and the block inside the card
     // clear of «١ من ٨» over it and «مسلم» under it: a long title (10108's English one on the square ran over both) drawn
     // smaller, to 28 px at the least (add-on 0072-add158 §2.3)
     const fitAt = (from: number) => {
-      const f = fitTitle(ctx, deck.title, titleFace, from, 28, W - 300, name ? 2 : 4)
+      const f = fitTitle(ctx, deck.title, titleFace, from, CHROME, W - 300, name ? 2 : 4)
       return { ...f, lh: clearLh(titleFace(f.px), f.lines, f.px * (name ? 1.4 : 1.6), 'center') }
     }
+    const partH = part ? 56 : 0
     let titleFit = fitAt(name ? 40 : 64)
-    while (titleFit.px > 28 && size + 40 + titleFit.lines.length * titleFit.lh + kick > H - 240) titleFit = fitAt(titleFit.px - 2)
+    while (titleFit.px > CHROME && size + 40 + titleFit.lines.length * titleFit.lh + kick + partH > (room0 < H ? room0 - 120 : H - 240)) titleFit = fitAt(titleFit.px - 2)
     const titleLh = titleFit.lh
-    const block = size + 40 + titleFit.lines.length * titleLh + kick
-    let y = (H - block) / 2
+    const block = size + 40 + titleFit.lines.length * titleLh + kick + partH
+    let y = top0 + (room0 - block) / 2
     if (kick) {
-      text(ctx, deck.kicker!, W / 2, y + 20, `600 30px ${UI}`, '#e2c271', 'center', dirOfText(deck.kicker!))
+      text(ctx, deck.kicker!, W / 2, y + 20, `600 ${cpx(30)}px ${UI}`, '#e2c271', 'center', dirOfText(deck.kicker!))
       y += kick
     }
     const cx = W / 2
@@ -1589,7 +1687,8 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
       text(ctx, l, cx, y + titleLh / 2, name ? `600 ${titleFit.px}px ${UI}` : `700 ${titleFit.px}px ${NASKH}`, name ? '#e2c271' : '#f6e3a8', 'center', tdir)
       y += titleLh
     })
-    chrome(ctx, o, d, 0, '')
+    if (part) text(ctx, part, cx, y + 30, `600 ${cpx(30)}px ${UI}`, '#e2c271', 'center', deck.dir)
+    chrome(ctx, o, d, i, '')
     return
   }
   if (d.style === 'paper') {
@@ -1597,10 +1696,10 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     const big = name ? fitTitle(ctx, name, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 220 : 290, 60, W - 220, 1) : fitTitle(ctx, deck.title, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 84 : 110, 36, W - 220, 4)
     const lh = clearLh(`700 ${big.px}px ${NASKH}`, big.lines, big.px * (name ? 1.2 : 1.45), 'center')
     const kicker = deck.kicker ?? ''
-    const block = (kicker ? 30 * 1.4 : 0) + 81.5 + big.lines.length * lh + 81.5 + 42
-    let y = (H - block) / 2
+    const block = (kicker ? 30 * 1.4 : 0) + 81.5 + big.lines.length * lh + 81.5 + 42 + (part ? 50 : 0)
+    let y = top0 + (room0 - block) / 2
     if (kicker) {
-      text(ctx, kicker, W / 2, y + 21, `600 30px ${UI}`, '#8a6d2c', 'center', dirOfText(kicker))
+      text(ctx, kicker, W / 2, y + 21, `600 ${cpx(30)}px ${UI}`, PAPER_GOLD, 'center', dirOfText(kicker))
       y += 42
     }
     ctx.fillStyle = '#b08d3c'
@@ -1613,38 +1712,58 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     ctx.fillStyle = '#b08d3c'
     ctx.fillRect(W / 2 - 60, y + 40, 120, 1.5)
     y += 81.5
-    text(ctx, `${digitsOf(lang, 1)} / ${digitsOf(lang, n)}`, W / 2, y + 21, `400 30px ${UI}`, '#6e5a3a', 'center', deck.dir)
-    text(ctx, o.appName, W / 2, H - 86 - 17, `600 26px ${UI}`, '#1e3a6b', 'center', deck.dir)
+    text(ctx, `${digitsOf(lang, 1)} / ${digitsOf(lang, n)}`, W / 2, y + 21, `400 ${cpx(30)}px ${UI}`, '#6e5a3a', 'center', deck.dir)
+    if (part) text(ctx, part, W / 2, y + 21 + 50, `600 ${cpx(30)}px ${UI}`, PAPER_GOLD, 'center', deck.dir)
+    text(ctx, o.appName, W / 2, d.footY, `600 ${cpx(26)}px ${UI}`, '#1e3a6b', 'center', deck.dir)
     return
   }
   // «الهندسة»: the gold star large, the name in it in the tone's colour; the title under it, «١ من ٦» at the top.
-  const tone = TONES[deck.tone]
-  const size = H <= 1080 ? 640 : 900
-  const top = H <= 1080 ? 150 : H >= 1920 ? 330 : 200
+  const tone = TONE_ON_GOLD[deck.tone]
+  const story = room0 < H
+  const { size: size0, top } = coverStar(d)
+  // the cover's lowest line: over the apps' band on the story
+  const low = story ? d.safe.bottom - 40 : H - 150
+  const cx = W / 2
+  // The words under the star first: the star smaller where they need the room, so no white line lies on its gold
+  // (the kicker on the star's tip was 1.6:1, add-on 0072-add162 §1).
+  const t = name ? fitTitle(ctx, deck.title, (px) => `600 ${px}px ${UI}`, 46, CHROME, W - 180, 2) : fitTitle(ctx, deck.title, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 56 : 66, CHROME, W - 180, 3)
+  const tFont = name ? `600 ${t.px}px ${UI}` : `700 ${t.px}px ${NASKH}`
+  const tlh = clearLh(tFont, t.lines, t.px * (name ? 1.4 : 1.5), 'center')
+  const kick = !name && deck.kicker ? 56 : 0
+  const under = kick + t.lines.length * tlh + 40
+  const size = Math.max(320, Math.min(size0, low - under - top))
   const sx = (W - size) / 2
+  // where the star lies, for the checks (worker/test/cards-legible-0072-add162.test.ts)
+  const cv = ctx.canvas as HTMLCanvasElement
+  if (cv.dataset) cv.dataset.star = `${sx},${top},${size}`
   const s = starPath(ctx, sx, top, size)
   ctx.fillStyle = '#f2c14e'
   ctx.fill(s.p)
   s.done()
-  const cx = W / 2
   const cy = top + size / 2
   if (name) {
     const f = fitTitle(ctx, name, (px) => `700 ${px}px ${NASKH}`, Math.round(size * 0.222), 40, size * 0.52, 2)
     const nlh = clearLh(`700 ${f.px}px ${NASKH}`, f.lines, f.px * 1.2, 'center')
     f.lines.forEach((l, k) => text(ctx, l, cx, cy - size * 0.02 + (k - (f.lines.length - 1) / 2) * nlh, `700 ${f.px}px ${NASKH}`, tone, 'center', 'rtl'))
-    const t = fitTitle(ctx, deck.title, (px) => `600 ${px}px ${UI}`, 46, 28, W - 180, 2)
-    const tlh = clearLh(`600 ${t.px}px ${UI}`, t.lines, t.px * 1.4, 'center')
-    t.lines.forEach((l, k) => text(ctx, l, cx, H - 150 - 23 - (t.lines.length - 1 - k) * tlh, `600 ${t.px}px ${UI}`, '#ffffff', 'center', tdir))
+    t.lines.forEach((l, k) => text(ctx, l, cx, low - 23 - (t.lines.length - 1 - k) * tlh, tFont, '#ffffff', 'center', tdir))
   } else {
-    star(ctx, cx, cy, size * 0.16, tone)
-    const t = fitTitle(ctx, deck.title, (px) => `700 ${px}px ${NASKH}`, H <= 1080 ? 56 : 66, 30, W - 180, 3)
-    const lh = clearLh(`700 ${t.px}px ${NASKH}`, t.lines, t.px * 1.5, 'center')
-    const ty = Math.min(H - 150 - t.lines.length * lh, top + size + 40)
-    t.lines.forEach((l, k) => text(ctx, l, cx, ty + lh * (k + 0.5), `700 ${t.px}px ${NASKH}`, '#ffffff', 'center', tdir))
-    if (deck.kicker) text(ctx, deck.kicker, cx, ty - 40, `600 32px ${UI}`, '#ffffff', 'center', dirOfText(deck.kicker), 0.85)
+    star(ctx, cx, cy, size * 0.16, TONES[deck.tone])
+    const ty = Math.max(top + size + 40 + kick, Math.min(low - t.lines.length * tlh, top + size + 40 + kick))
+    t.lines.forEach((l, k) => text(ctx, l, cx, ty + tlh * (k + 0.5), tFont, '#ffffff', 'center', tdir))
+    if (deck.kicker) text(ctx, deck.kicker, cx, ty - 36, `600 32px ${UI}`, '#ffffff', 'center', dirOfText(deck.kicker))
   }
-  text(ctx, cornerOf(lang, o.corner, 1, n), cx, 90, `600 30px ${UI}`, '#ffffff', 'center', deck.dir, 0.85)
+  const cornerY = story ? d.headY : 90
+  text(ctx, cornerOf(lang, o.corner, 1, n), cx, cornerY, `600 ${cpx(30)}px ${UI}`, '#ffffff', 'center', deck.dir)
+  if (part) text(ctx, part, cx, cornerY + 40, `600 ${cpx(30)}px ${UI}`, '#ffffff', 'center', deck.dir)
 }
+
+/** «الهندسة»'s cover: the gold star's largest size and its top (its left centres it; drawCover2 draws it smaller where
+ *  the words under it need the room, and writes where on the canvas, dataset.star), and its outline's points. */
+export const coverStar = (d: Pick<Spec, 'H' | 'safe'>) => {
+  const story = d.safe.bottom < d.H
+  return { size: d.H <= 1080 ? 640 : story ? 640 : 900, top: d.H <= 1080 ? 150 : story ? d.safe.top + 110 : 200 }
+}
+export const STAR_POINTS: [number, number][] = (STAR.match(/-?\d+(?:\.\d+)?\s+-?\d+(?:\.\d+)?/g) ?? []).map((p) => p.split(/\s+/).map(Number) as [number, number])
 
 /** An eight-pointed star outlined, of radius `r`. */
 function star(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number, color: string) {
@@ -1664,7 +1783,7 @@ function star(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number, 
 function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: Pics, i: number) {
   const { W, H } = d
   const deck = o.deck
-  const n = o.pages.length
+  const { i: at, n } = numberIn(o.pages, i)
   const sq = H <= 1080
   const icon = d.style === 'paper' ? (sq ? 170 : 200) : sq ? 180 : 220
   const ink = d.style === 'manuscript' ? '#f3e7c8' : d.style === 'paper' ? '#1e3a6b' : '#3a2a14'
@@ -1676,7 +1795,8 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   const pad = 2 * module
   const lineFont = `600 ${d.style === 'paper' ? 52 : 54}px ${UI}`
   const block = icon + 34 + 70 + 8 + 40 + 40 + qr + 2 * pad + (d.style === 'paper' ? 50 + 42 : 0)
-  let y = (H - block) / 2
+  // the story: between the apps' bands (add-on 0072-add162 §1)
+  let y = d.safe.top + (d.safe.bottom - d.safe.top - block) / 2
   const cx = W / 2
   ctx.save()
   if (d.style === 'manuscript') {
@@ -1696,7 +1816,7 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   y += icon + 34
   text(ctx, o.storeLine, cx, y + 35, lineFont, ink, 'center', deck.dir)
   y += 70 + 8
-  text(ctx, o.scanHint, cx, y + 20, `400 28px ${UI}`, hint, 'center', deck.dir)
+  text(ctx, o.scanHint, cx, y + 20, `400 ${cpx(28)}px ${UI}`, hint, 'center', deck.dir)
   y += 40 + 40
   // The code on its light tile, its quiet zone the tile.
   ctx.fillStyle = qrLight
@@ -1704,8 +1824,8 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   ctx.fill()
   drawStoreQr(ctx, o.storeUrl, { x: Math.round(cx - qr / 2), y: Math.round(y + pad), module, dark: qrDark, light: null })
   y += qr + 2 * pad
-  if (d.style === 'paper') text(ctx, `${digitsOf(deck.lang, i + 1)} / ${digitsOf(deck.lang, n)}`, cx, y + 50 + 21, `400 30px ${UI}`, '#8a6d2c', 'center', deck.dir)
-  if (d.style === 'geometry') text(ctx, cornerOf(deck.lang, o.corner, i + 1, n), cx, 90, `600 30px ${UI}`, '#3a2a14', 'center', deck.dir)
+  if (d.style === 'paper') text(ctx, `${digitsOf(deck.lang, at)} / ${digitsOf(deck.lang, n)}`, cx, y + 50 + 21, `400 ${cpx(30)}px ${UI}`, PAPER_GOLD, 'center', deck.dir)
+  if (d.style === 'geometry') text(ctx, cornerOf(deck.lang, o.corner, at, n), cx, d.safe.bottom < H ? d.headY : 90, `600 ${cpx(30)}px ${UI}`, '#3a2a14', 'center', deck.dir)
   if (d.style === 'manuscript') chrome(ctx, o, d, i, '', true)
 }
 
@@ -1737,8 +1857,8 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
   }
   if (p.kind === 'cover') {
     ground(ctx, d, pics, o.deck.tone, rtl, false, scale)
-    if (d.ill) drawCoverIll(ctx, o, d)
-    else drawCover2(ctx, o, d, pics)
+    if (d.ill) drawCoverIll(ctx, o, d, i)
+    else drawCover2(ctx, o, d, pics, i)
     canvas.dataset.scale = '1.00'
     canvas.dataset.fits = 'true'
     canvas.dataset.single = 'false'
@@ -1768,7 +1888,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
   ground(ctx, d, pics, tone, rtl, true, scale)
   if (d.ill) chromeIll(ctx, o, d, i)
   else chrome(ctx, o, d, i, p.section.heading)
-  // The pieces at the base sizes, or smaller (to MIN_SCALE) when one long text has the card to itself: never cut, and
+  // The pieces at the base sizes, or smaller (to the design's scale floor, every text at its least size) when one long text has the card to itself: never cut, and
   // never past the card (a section with a text no card holds is not laid out, ./model.ts layoutDeck).
   const head = headHeight(d)
   const { s, rows, total, room, fits } = sectionFit(o, p)
@@ -1780,7 +1900,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
   if (!fits) return canvas
   let y = (d.ill?.specks.length ? clearOfSpecks(ctx, d, rows, s, room, total) : null) ?? d.box.top + Math.max(0, (room + head - total - head) / 2) + inkOver(rows)[0]
   if (d.headInFlow) {
-    text(ctx, p.section.heading, W / 2, y + d.label * 0.7, `600 ${d.label}px ${UI}`, '#e2c271', 'center', o.deck.dir)
+    text(ctx, p.section.heading, W / 2, y + cpx(d.label) * 0.7, `600 ${cpx(d.label)}px ${UI}`, '#e2c271', 'center', o.deck.dir)
     y += head
   }
   rows.forEach((r, k) => {
@@ -1850,18 +1970,23 @@ export async function makeFiles(o: DrawOpts, on: { progress?: (p: MakeProgress) 
   await nextFrame()
   const pics = await timed('pictures', () => loadPics(o.style))
   tell('pictures', 1, 1)
+  // Each card drawn, then made a file at once and its canvas let go: no limit to the cards (add-on 0072-add162 §2), and
+  // a hundred full-size canvases held together (6 MB each) would pass a phone's memory. The bar moves on through the
+  // drawing's and the export's shares together, never back.
   const n = o.pages.length
-  const canvases: HTMLCanvasElement[] = []
-  for (let i = 0; i < n; i++) {
-    await nextFrame()
-    canvases.push(await timed('drawing', () => drawPage(o, o.pages[i], i, 1, pics)))
-    tell('drawing', i + 1, n)
-  }
+  const k0 = MAKE_STAGES.indexOf('drawing')
+  const both = MAKE_WEIGHTS.drawing + MAKE_WEIGHTS.export
+  const step = (stage: MakeStage, done: number) =>
+    on.progress?.({ stage, done, of: n, fraction: Math.min(1, before(k0) + (n ? (stage === 'drawing' ? MAKE_WEIGHTS.drawing * done + MAKE_WEIGHTS.export * (done - 1) : both * done) / n : both)), ms: { ...ms } })
   const blobs: Blob[] = []
   for (let i = 0; i < n; i++) {
     await nextFrame()
-    blobs.push(await timed('export', () => toPng(canvases[i])))
-    tell('export', i + 1, n)
+    const canvas = await timed('drawing', () => drawPage(o, o.pages[i], i, 1, pics))
+    step('drawing', i + 1)
+    await nextFrame()
+    blobs.push(await timed('export', () => toPng(canvas)))
+    canvas.width = canvas.height = 0
+    step('export', i + 1)
   }
   return blobs
 }

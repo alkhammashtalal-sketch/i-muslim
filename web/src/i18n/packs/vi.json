@@ -1562,7 +1562,6 @@
   "stylePreview": "Xem trước: {name}",
   "scanHint": "Quét mã để tải ứng dụng",
   "count": "{n} thẻ",
-  "tooMany": "Một bài đăng chứa tối đa 20 thẻ: hãy bỏ bớt một hoặc vài phần.",
   "none": "Chọn ít nhất một phần.",
   "saveAll": "Lưu tất cả",
   "share": "Chia sẻ",
@@ -1578,13 +1577,16 @@
   "cancel": "Hủy",
   "fromSources": "Từ các nguồn được công nhận",
   "explanation": "Lời giải thích",
-  "tooLong": "Quá dài cho một thẻ ở kích thước này, nên không đưa vào thẻ. Toàn bộ có trong ứng dụng.",
-  "overPost": "Riêng phần này chiếm {n} thẻ ở kích thước này, nhiều hơn một bài đăng chứa được, nên không được chọn. Hãy chọn từ các phần khác; toàn văn có trong ứng dụng.",
-  "fitPost": "Giữ phần vừa một bài đăng",
   "footnotes": "Chú thích của bản dịch",
   "wholeLesson": "Toàn bộ bài học",
   "makeWhole": "Tạo thẻ cho toàn bộ bài học",
-  "hadithMeaning": "Ý nghĩa tổng quát"
+  "hadithMeaning": "Ý nghĩa tổng quát",
+  "partOf": "Phần {i}/{n}",
+  "postGroup": "Bài đăng {k} ({a}–{b})",
+  "postsNote": "Một bài đăng Instagram chứa được 20 ảnh, nên các thẻ được làm thành nhiều bài đăng, mỗi bài có bìa và thẻ kết riêng. “Lưu tất cả” lưu hết.",
+  "styleTooSmall": "Khung của “{name}” không chứa được một số phần với chữ dễ đọc ở kích thước này, nên các thẻ được làm theo “{other}”.",
+  "noStyleHolds": "Không có kiểu nào chứa được một số phần với chữ dễ đọc ở kích thước này; hãy thử kích thước khác.",
+  "continues": "Còn tiếp…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Đi xa",

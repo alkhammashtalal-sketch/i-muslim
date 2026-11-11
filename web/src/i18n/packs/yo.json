@@ -1539,7 +1539,6 @@
   "stylePreview": "Awotẹlẹ: {name}",
   "scanHint": "Ẹ ṣayẹwo koodu naa lati gba ohun elo naa",
   "count": "Kaadi {n}",
-  "tooMany": "Ifiranṣẹ kan le gba kaadi 20 ni pupọ julọ: ẹ fi abala kan tabi diẹ silẹ.",
   "none": "Ẹ yan abala kan o kere tan.",
   "saveAll": "Fi gbogbo rẹ pamọ",
   "share": "Pin",
@@ -1555,13 +1554,16 @@
   "cancel": "Fagile",
   "fromSources": "Lati inu awọn orisun ti a fọwọsi",
   "explanation": "Alaye",
-  "tooLong": "O gun ju fun kaadi kan ni iwọn yii, nitori naa a ko fi i sinu awọn kaadi. Gbogbo rẹ wa ninu ohun elo naa.",
-  "overPost": "Oun nikan gba kaadi {n} ni iwọn yii, o ju ohun ti ifiranṣẹ kan le gba lọ, nitori naa a ko yan an. Ẹ yan lati inu awọn abala miiran; gbogbo ọrọ naa wa ninu ohun elo naa.",
-  "fitPost": "Pa ohun ti ifiranṣẹ kan le gba mọ",
   "footnotes": "Awọn akọsilẹ isalẹ itumọ naa",
   "wholeLesson": "Gbogbo ẹkọ naa",
   "makeWhole": "Ṣe awọn kaadi fun gbogbo ẹkọ naa",
-  "hadithMeaning": "Itumọ apapọ"
+  "hadithMeaning": "Itumọ apapọ",
+  "partOf": "Apá {i} nínú {n}",
+  "postGroup": "Ìfiránṣẹ́ {k} ({a}–{b})",
+  "postsNote": "Ìfiránṣẹ́ Instagram kan máa ń gba àwòrán 20, nítorí náà a ṣe àwọn káàdì ní ìfiránṣẹ́ púpọ̀, ọ̀kọ̀ọ̀kan pẹ̀lú èèpo àti káàdì ìparí tirẹ̀. “Fi gbogbo rẹ pamọ” máa ń fi gbogbo wọn pamọ́.",
+  "styleTooSmall": "Fírémù “{name}” kò lè gba àwọn apá kan pẹ̀lú ìkọ̀wé tí ó rọrùn láti kà ní ìwọ̀n yìí, nítorí náà a ṣe àwọn káàdì ní “{other}”.",
+  "noStyleHolds": "Kò sí àpẹrẹ kankan tí ó gba àwọn apá kan pẹ̀lú ìkọ̀wé tí ó rọrùn láti kà ní ìwọ̀n yìí; gbìyànjú ìwọ̀n mìíràn.",
+  "continues": "Ó ń tẹ̀síwájú…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Irin-ajo",

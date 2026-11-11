@@ -1500,7 +1500,6 @@
   "stylePreview": "Pregled: {name}",
   "scanHint": "Skenirajte kod da preuzmete aplikaciju",
   "count": "Kartica: {n}",
-  "tooMany": "Jedna objava sadrži najviše 20 kartica: izostavite jedan dio ili više.",
   "none": "Izaberite barem jedan dio.",
   "saveAll": "Sačuvaj sve",
   "share": "Podijeli",
@@ -1516,13 +1515,16 @@
   "cancel": "Otkaži",
   "fromSources": "Iz priznatih izvora",
   "explanation": "Objašnjenje",
-  "tooLong": "Predugo za karticu ove veličine, pa je izostavljeno iz kartica. Sve je u aplikaciji.",
-  "overPost": "Samo za sebe zauzima kartica {n} u ovoj veličini, više nego što jedna objava sadrži, pa nije izabrano. Birajte iz drugih dijelova; cijeli tekst je u aplikaciji.",
-  "fitPost": "Zadrži ono što jedna objava sadrži",
   "footnotes": "Fusnote prijevoda",
   "wholeLesson": "Cijela lekcija",
   "makeWhole": "Napravi kartice cijele lekcije",
-  "hadithMeaning": "Opće značenje"
+  "hadithMeaning": "Opće značenje",
+  "partOf": "Dio {i} od {n}",
+  "postGroup": "Objava {k} ({a}–{b})",
+  "postsNote": "Jedna Instagram objava prima 20 fotografija, pa su kartice napravljene kao više objava, svaka sa svojom naslovnicom i završnom karticom. „Sačuvaj sve” ih sve čuva.",
+  "styleTooSmall": "Okvir „{name}” ne može primiti neke dijelove ugodnim tekstom u ovoj veličini, pa su kartice napravljene u „{other}”.",
+  "noStyleHolds": "Nijedan dizajn ne prima neke dijelove ugodnim tekstom u ovoj veličini; probajte drugu veličinu.",
+  "continues": "Nastavlja se…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Putovanje",

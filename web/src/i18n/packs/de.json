@@ -1566,7 +1566,6 @@
   "stylePreview": "Vorschau: {name}",
   "scanHint": "Scannen Sie den Code, um die App zu erhalten",
   "count": "{n} Karten",
-  "tooMany": "Ein Beitrag fasst höchstens 20 Karten: Lassen Sie einen Abschnitt oder mehr weg.",
   "none": "Wählen Sie mindestens einen Abschnitt.",
   "saveAll": "Alle speichern",
   "share": "Teilen",
@@ -1582,13 +1581,16 @@
   "cancel": "Abbrechen",
   "fromSources": "Aus den anerkannten Quellen",
   "explanation": "Erläuterung",
-  "tooLong": "Zu lang für eine Karte in diesem Format, daher nicht in den Karten. In der App ist alles enthalten.",
-  "overPost": "Allein braucht es in diesem Format {n} Karten, mehr als ein Beitrag fasst, daher ist es nicht gewählt. Wählen Sie aus den anderen Abschnitten; der volle Text ist in der App.",
-  "fitPost": "Bei dem bleiben, was ein Beitrag fasst",
   "footnotes": "Die Fußnoten der Übersetzung",
   "wholeLesson": "Die ganze Lektion",
   "makeWhole": "Karten der ganzen Lektion erstellen",
-  "hadithMeaning": "Gesamtbedeutung"
+  "hadithMeaning": "Gesamtbedeutung",
+  "partOf": "Teil {i} von {n}",
+  "postGroup": "Beitrag {k} ({a}–{b})",
+  "postsNote": "Ein Instagram-Beitrag fasst 20 Fotos, deshalb werden die Karten als mehrere Beiträge erstellt, jeder mit eigenem Titel- und Schlussbild. „Alle speichern“ speichert sie alle.",
+  "styleTooSmall": "Der Rahmen von „{name}“ fasst einige Abschnitte in dieser Größe nicht in bequem lesbarer Schrift, deshalb werden die Karten in „{other}“ erstellt.",
+  "noStyleHolds": "Kein Design fasst einige Abschnitte in dieser Größe in bequem lesbarer Schrift; versuchen Sie eine andere Größe.",
+  "continues": "Fortsetzung folgt…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Reise",

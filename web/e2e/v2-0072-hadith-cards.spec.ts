@@ -203,17 +203,11 @@ test.describe('§2 in the real faces', () => {
                 const pcs = pages.flatMap((pg: any) => (pg.kind === 'body' && pg.section.id === sec.id ? pg.pieces.filter((x: any) => x.block === b).map((x: any) => x.text) : []))
                 if (pcs.length && pcs.join('') !== b.text) bad.push(`join ${sec.id}`)
               }
-            if (pages.length > model.MAX_CARDS) bad.push(`over ${pages.length}`)
-            // Add-on 0072-add115 §1: a section over one post is not chosen by default (it stays in the sheet with its
-            // count). So the hadith may be left unchosen when it alone takes more cards than one post holds; or when no
-            // card of this design and size holds its first piece even drawn smaller (`left`, below).
-            let left = false
-            if (!chosen.has('hadith')) {
-              const sec = deck.sections.find((s: { id: string }) => s.id === 'hadith')
-              const x = model.layoutSectionX(sec, m)
-              if (!x.fits) left = true
-              else if (x.cards.length + 2 <= model.MAX_CARDS) bad.push(`no hadith (${x.cards.length} cards alone)`)
-            }
+            // Add-on 0072-add162 §2: every section chosen by default, no limit (a set over 20 cards is made as posts of
+            // 20 by layoutFor). The hadith is `left` only where no card of this design and size holds a piece of it at
+            // the least sizes: the builder then draws the set in a design that holds it (CardsSheet).
+            if (!chosen.has('hadith')) bad.push('hadith not chosen')
+            const left = !model.layoutSectionX(deck.sections.find((s: { id: string }) => s.id === 'hadith'), m).fits
             out.push({ form: `${name}-${shape}-${style}`, cards: pages.length, kept: chosen.size, bad, left })
           }
       }
@@ -226,7 +220,10 @@ test.describe('§2 in the real faces', () => {
     // sentence of it (it was left off «تذهيب» and «تشجير» at the three sizes, «زليج» and «إزنيق» square). One form is
     // left: in «زليج» square, «Text in Arabic» over the isnad («… قال: قال رسول الله ﷺ:») and the matn's first word
     // is taller than the frame at the smallest size, and the isnad is never alone on a card (add-on 0072-add111 §1).
-    expect(r.filter((x) => x.left).map((x) => x.form)).toEqual(['4560-en-square-zellige'])
+    // Add-on 0072-add162: at the least sizes the art's frames hold fewer: what they cannot hold the builder draws in one
+    // of the three first designs, which hold every text (a part with no stop a card holds cut between words, «يتبع»).
+    expect(r.filter((x) => x.left && /-(manuscript|paper|geometry)$/.test(x.form)).map((x) => x.form)).toEqual([])
+    test.info().annotations.push({ type: 'left in the art designs', description: r.filter((x) => x.left).map((x) => x.form).join('; ') || '-' })
     test.info().annotations.push({ type: 'cards', description: r.map((x) => `${x.form}: ${x.cards} cards, ${x.kept} sections`).join('; ') })
   })
 })

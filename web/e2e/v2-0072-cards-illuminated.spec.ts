@@ -49,11 +49,13 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
       await sheet.getByRole('radio', { name: NAME[lang][style], exact: true }).click()
       await expect(sheet.getByRole('radio', { name: NAME[lang][style], exact: true })).toHaveAttribute('aria-checked', 'true')
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(10, { timeout: 45_000 })
-      await expect(strip).toHaveAttribute('data-style', style)
+      // the design chosen, or, where its frame cannot hold a chosen section at the least sizes (add-on 0072-add162 §1),
+      // the first that holds them all, with the line that says so (§2: no section left out)
+      const unfitLine = page.getByTestId('cards-style-unfit')
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
+      await expect(strip).toHaveAttribute('data-style', (await unfitLine.count()) ? (await unfitLine.getAttribute('data-drawn'))! : style)
       const n = Number(await strip.getAttribute('data-count'))
       expect(n).toBeGreaterThanOrEqual(3)
-      if (n > 20) continue
       const fits = await strip.locator('img').evaluateAll((xs) => xs.map((x) => x.getAttribute('data-fits')))
       expect(fits.every((f) => f === 'true'), `${style} ${shape}`).toBe(true)
     }
