@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 124,
-  "reviewed": 120,
+  "reviewed": 124,
   "freeNotes": 3,
   "untranslated": 0,
   "humanGrade": 2149,
@@ -703,8 +703,8 @@
    "backTranslation": "The reports are authentic (sahih).\nNote:\nThe report of Umar was graded authentic by al-Albani (may Allah have mercy on him).\nThe report of Hafsah was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of Jundub was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by al-Albani",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -776,8 +776,8 @@
    "tr": "Tarikleri ve şahitleriyle sahihtir",
    "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
    "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -1210,8 +1210,8 @@
    "backTranslation": "Narrated by al-Bukhari.\nNote:\nThe beginning of the hadith in al-Tawhid differs from what is in Sahih al-Bukhari. The wording of al-Bukhari is (تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ). The sources of the takhrij do not mention «الخميلة»; but Ibn al-A'rabi in his Mu'jam (2/455, no. 890) and Abu al-Shaykh al-Asbahani in Amthal al-Hadith (p. 154, no. 116) have (عبد الحُلة)",
    "keptArabic": ["(تَعِسَ عَبْدُ الدِّينَارِ، وَعَبْدُ الدِّرْهَمِ، وَعَبْدُ الخَمِيصَةِ)","(عبد الحُلة)","الخميلة"],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -1488,8 +1488,8 @@
    "backTranslation": "Agreed upon (by al-Bukhari and Muslim); but in al-Bukhari it is the hadith of Abu Hurayrah, and in Muslim the hadith of Aishah",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },

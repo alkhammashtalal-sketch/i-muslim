@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 118,
-  "reviewed": 116,
+  "reviewed": 118,
   "freeNotes": 2,
   "untranslated": 0,
   "humanGrade": 1789,
@@ -860,8 +860,8 @@
    "backTranslation": "Narrated by Abu Dawud with this wording, and by al-Bukhari without the addition (بعد الطهر)",
    "keptArabic": ["(بعد الطهر)"],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },
@@ -1378,8 +1378,8 @@
    "backTranslation": "Sahih Muslim",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },

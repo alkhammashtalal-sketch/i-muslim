@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 108,
-  "reviewed": 107,
+  "reviewed": 108,
   "freeNotes": 0,
   "untranslated": 0,
   "humanGrade": 2259,
@@ -714,8 +714,8 @@
    "tr": "Sahih dengan jalur-jalurnya dan syahid-syahidnya",
    "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
    "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },

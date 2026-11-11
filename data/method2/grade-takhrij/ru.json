@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 101,
-  "reviewed": 100,
+  "reviewed": 101,
   "freeNotes": 1,
   "untranslated": 0,
   "humanGrade": 2248,
@@ -1173,8 +1173,8 @@
    "backTranslation": "Narrated by Muslim.\nNote: the wording of Muslim is «المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»; the author gave it by its meaning",
    "keptArabic": ["«المستبان ما قالا فعلى البادئ، ما لم يعتد المظلوم»"],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },

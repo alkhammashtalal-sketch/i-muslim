@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 134,
-  "reviewed": 133,
+  "reviewed": 134,
   "freeNotes": 0,
   "untranslated": 0,
   "humanGrade": 1556,
@@ -879,11 +879,11 @@
    "id": "grade:c591dd4fbc66",
    "field": "grade",
    "ar": "صحيح بطرقه وشواهده",
-   "tr": "یہ حدیث اپنی سندوں اور شواہد کی بنا پر صحیح ہے",
+   "tr": "اپنی سندوں اور شواہد کی بنا پر صحیح",
    "glossaryTerms": ["g.sahihTuruqShawahid","tpl.clauseSep"],
    "backTranslation": "Authentic (sahih) through its chains and its supporting narrations",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },

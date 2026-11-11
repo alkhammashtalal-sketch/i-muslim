@@ -623,13 +623,19 @@
    "ar": "بعضه",
    "translit": "baʿḍah",
    "render": "bir hissəsini",
-   "back": "part of it"
+   "back": "part of it",
+   "forms": [
+    "bir hissəsi"
+   ]
   },
   "part.first": {
    "ar": "أوله",
    "translit": "awwalah",
    "render": "əvvəlini",
-   "back": "its beginning"
+   "back": "its beginning",
+   "forms": [
+    "əvvəlində"
+   ]
   },
   "part.last": {
    "ar": "آخره",
@@ -674,7 +680,10 @@
    ],
    "translit": "al-ūlā",
    "render": "Birinci",
-   "back": "first"
+   "back": "first",
+   "forms": [
+    "birinci"
+   ]
   },
   "ord.2": {
    "ar": "الثانية",
@@ -880,7 +889,7 @@
    "translit": "ṣaḥīḥ bi-ṭuruqihi wa-shawāhidih",
    "render": "Rəvayət yolları və şahid rəvayətləri ilə səhihdir",
    "back": "Authentic (sahih) through its chains and its supporting narrations",
-   "note": "added after the independent review (review.md, notes for Salem): the supporting narrations (shawahid) were dropped when this was rendered as g.sahihTuruq. Draft until the next independent review."
+   "note": "added after the first independent review (the supporting narrations, shawahid, were dropped when this was rendered as g.sahihTuruq); reviewed in the second independent review (sonnet-independent)."
   },
   "g.hasanTuruq": {
    "ar": "حسن بمجموع طرقه",
