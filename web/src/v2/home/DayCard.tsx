@@ -26,14 +26,14 @@ import { FAST_TOMORROW_CARD } from './fast-tomorrow-flag'
 import { fastDayLocal, type FastDay } from '../daily/fasting-model'
 import { tomorrowLine } from '../daily/fasting-line'
 import { FastMark } from '../daily/FastMark'
-import { OnceOpened } from '../../lazy-screens'
+import { OnceOpened, whenOnline } from '../../lazy-screens'
 import { FAST } from '../daily/strings-fasting'
 import { hijriWritten } from '../daily/format'
 import { CompactCard, isCompact, SealBook, SealQuote, useCardView } from './yourday/Card'
 import './home.css'
 
 // The fasting day's evidence loads when first opened (its hadiths and method 2 lines; add-on 0072-add160 §ب12).
-const FastingSheet = lazy(() => import('../daily/FastingSheet').then((m) => ({ default: m.FastingSheet })))
+const FastingSheet = lazy(whenOnline(() => import('../daily/FastingSheet').then((m) => ({ default: m.FastingSheet }))))
 
 // The ayah of the day (reply 0031-add16 §1): data/daily-ayat.json, a list made by a fixed rule (the Beautiful Names'
 // Quran evidence and the ayat beginning with «رَبَّنَا»), one a day by the Riyadh date (./daily-ayah.ts).

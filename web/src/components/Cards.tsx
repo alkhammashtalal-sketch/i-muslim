@@ -1,5 +1,5 @@
-import { useState, type ReactNode } from 'react'
-import type { AnswerResponse, Cite, ErrorResponse, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
+import { useState } from 'react'
+import type { AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
 import { LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
 import { IconExternal, IconLock } from './Icons'
@@ -543,39 +543,5 @@ export function AbstainCard({ link }: { link: string }) {
   )
 }
 
-export function ErrorCard({
-  code,
-  onRetry,
-  suggestions,
-}: {
-  code: ErrorResponse['code'] | 'network'
-  onRetry?: () => void
-  suggestions?: ReactNode
-}) {
-  const { t } = useI18n()
-  const msg = {
-    network: t.errConnection,
-    rate_limited: t.errRateLimited,
-    answers_limited: t.errAnswersLimited,
-    burst: t.errBurst,
-    monthly_cap: t.errMonthlyCap,
-    bad_input: t.errBadInput,
-    server: t.errServer,
-  }[code]
-  return (
-    <article className="card" role="alert">
-      {USE_MOCK && (
-        <div className="badges">
-          <DemoBadge />
-        </div>
-      )}
-      <p className="card-body-strong">{msg}</p>
-      {(code === 'network' || code === 'server') && onRetry && (
-        <button type="button" className="btn" onClick={onRetry}>
-          {t.retry}
-        </button>
-      )}
-      {(code === 'monthly_cap' || code === 'answers_limited') && suggestions}
-    </article>
-  )
-}
+// The connection and limits card (ErrorCard.tsx): App.tsx shows it with no file to load, also with no connection.
+export { ErrorCard } from './ErrorCard'

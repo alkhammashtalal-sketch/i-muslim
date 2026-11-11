@@ -24,10 +24,10 @@ import { CardsSheet, MakeCardsButton } from '../../cards/CardsSheet'
 import { salafDeck } from '../../cards/decks'
 import { CompactCard, isCompact, SealQuote, useCardView } from '../../home/yourday/Card'
 import './salaf.css'
-import { OnceOpened } from '../../../lazy-screens'
+import { OnceOpened, whenOnline } from '../../../lazy-screens'
 
 // «شارك» as an image loads when first opened (its drawing code; add-on 0072-add160 §ب12).
-const SalafShareSheet = lazy(() => import('./SalafShare').then((m) => ({ default: m.SalafShareSheet })))
+const SalafShareSheet = lazy(whenOnline(() => import('./SalafShare').then((m) => ({ default: m.SalafShareSheet }))))
 
 const TITLE = 'من أقوال السلف'
 const SHAMELA = 'المكتبة الشاملة'

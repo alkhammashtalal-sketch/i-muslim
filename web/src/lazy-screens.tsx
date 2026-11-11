@@ -12,6 +12,17 @@ export function OnceOpened({ open, children }: { open: boolean; children: ReactN
   return seen ? <Suspense fallback={null}>{children}</Suspense> : null
 }
 
+/** A file's import that, with no connection, waits for it to come back instead of failing: on the web before the
+ *  service worker holds every file (a first visit), a screen opened offline then shows when the connection returns,
+ *  never an empty app. The phones read their own copy and never wait. */
+export function whenOnline<T>(load: () => Promise<T>): () => Promise<T> {
+  return () =>
+    load().catch((e: unknown) => {
+      if (typeof navigator === 'undefined' || navigator.onLine !== false) throw e
+      return new Promise<T>((resolve, reject) => window.addEventListener('online', () => void load().then(resolve, reject), { once: true }))
+    })
+}
+
 /** How long after the first screen the likeliest next screens' files are read ahead (none of it before). */
 export const WARM_AFTER_MS = 4000
 

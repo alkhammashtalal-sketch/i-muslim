@@ -6,6 +6,7 @@ import { prevTurnOf } from './api/followup'
 import { Composer, type Draft } from './components/Composer'
 import { IconChat, IconChevronBack, IconInfo, IconPen, IconShelf, IconSliders } from './components/Icons'
 import { Loading, type AskStage } from './components/Loading'
+import { ErrorCard } from './components/ErrorCard'
 import { OrnamentDefs, Rose } from './components/Ornaments'
 import { I18nContext, langMeta, STRINGS } from './i18n'
 import { hasPack, packGeneration } from './i18n/pack-core'
@@ -39,34 +40,33 @@ import { iosStatusBar } from './native/status-bar'
 import { launchReady } from './native/launch'
 import { installMediaSession } from './quran/media-session'
 import { useBarAutoHide } from './v2/nav/useBarAutoHide'
-import { OnceOpened, warmScreens } from './lazy-screens'
+import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
 // Everything not on the welcome or the first screen of «يومك» is loaded when first opened (add-on 0072-add160 §ب12;
 // docs/PERFORMANCE.md): the library, the daily screens, the hadith page, About, the starting path, the sheets and the
 // answer's cards. Each is a file of the app (the native build's own copy, or the service worker's precache on the web),
 // so nothing waits for the network; screens.ts warms the likeliest ones once the first screen is up.
-const About = lazy(() => import('./components/About').then((m) => ({ default: m.About })))
-const Books = lazy(() => import('./library/Books').then((m) => ({ default: m.Books })))
-const Quran = lazy(() => import('./quran/Quran').then((m) => ({ default: m.Quran })))
-const HadithPage = lazy(() => import('./v2/hadith/HadithPage').then((m) => ({ default: m.HadithPage })))
-const ToolsView = lazy(() => import('./v2/daily/ToolsView').then((m) => ({ default: m.ToolsView })))
-const TodayView = lazy(() => import('./v2/daily/TodayView').then((m) => ({ default: m.TodayView })))
-const StarterStep = lazy(() => import('./starter/StarterStep').then((m) => ({ default: m.StarterStep })))
-const SettingsSheet = lazy(() => import('./components/Sheets').then((m) => ({ default: m.SettingsSheet })))
-const InstallSheet = lazy(() => import('./components/Sheets').then((m) => ({ default: m.InstallSheet })))
-const FullTextSheet = lazy(() => import('./components/Sheets').then((m) => ({ default: m.FullTextSheet })))
-const ReportSheet = lazy(() => import('./components/Sheets').then((m) => ({ default: m.ReportSheet })))
-const SourceSheet = lazy(() => import('./v2/answer/SourceSheets').then((m) => ({ default: m.SourceSheet })))
-const HowFoundSheet = lazy(() => import('./trust/HowFound').then((m) => ({ default: m.HowFoundSheet })))
-const StarterSheet = lazy(() => import('./starter/StarterSheet').then((m) => ({ default: m.StarterSheet })))
-const AnswerCard = lazy(() => import('./components/Cards').then((m) => ({ default: m.AnswerCard })))
-const AbstainCard = lazy(() => import('./components/Cards').then((m) => ({ default: m.AbstainCard })))
-const DisputedCard = lazy(() => import('./components/Cards').then((m) => ({ default: m.DisputedCard })))
-const ErrorCard = lazy(() => import('./components/Cards').then((m) => ({ default: m.ErrorCard })))
-const ReferralCard = lazy(() => import('./components/Cards').then((m) => ({ default: m.ReferralCard })))
-const GradeCard = lazy(() => import('./v2/answer/HadithBox').then((m) => ({ default: m.GradeCard })))
-const OfflineCard = lazy(() => import('./offline-search/OfflineCard').then((m) => ({ default: m.OfflineCard })))
+const About = lazy(whenOnline(() => import('./components/About').then((m) => ({ default: m.About }))))
+const Books = lazy(whenOnline(() => import('./library/Books').then((m) => ({ default: m.Books }))))
+const Quran = lazy(whenOnline(() => import('./quran/Quran').then((m) => ({ default: m.Quran }))))
+const HadithPage = lazy(whenOnline(() => import('./v2/hadith/HadithPage').then((m) => ({ default: m.HadithPage }))))
+const ToolsView = lazy(whenOnline(() => import('./v2/daily/ToolsView').then((m) => ({ default: m.ToolsView }))))
+const TodayView = lazy(whenOnline(() => import('./v2/daily/TodayView').then((m) => ({ default: m.TodayView }))))
+const StarterStep = lazy(whenOnline(() => import('./starter/StarterStep').then((m) => ({ default: m.StarterStep }))))
+const SettingsSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.SettingsSheet }))))
+const InstallSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.InstallSheet }))))
+const FullTextSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.FullTextSheet }))))
+const ReportSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.ReportSheet }))))
+const SourceSheet = lazy(whenOnline(() => import('./v2/answer/SourceSheets').then((m) => ({ default: m.SourceSheet }))))
+const HowFoundSheet = lazy(whenOnline(() => import('./trust/HowFound').then((m) => ({ default: m.HowFoundSheet }))))
+const StarterSheet = lazy(whenOnline(() => import('./starter/StarterSheet').then((m) => ({ default: m.StarterSheet }))))
+const AnswerCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.AnswerCard }))))
+const AbstainCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.AbstainCard }))))
+const DisputedCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.DisputedCard }))))
+const ReferralCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.ReferralCard }))))
+const GradeCard = lazy(whenOnline(() => import('./v2/answer/HadithBox').then((m) => ({ default: m.GradeCard }))))
+const OfflineCard = lazy(whenOnline(() => import('./offline-search/OfflineCard').then((m) => ({ default: m.OfflineCard }))))
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
 // The judges' page (command 17) stays on the web build only: the store app (vite --mode native) does not carry it or
 // its data (reply 0042: no challenge leftovers in the app; its report links point to the repository).

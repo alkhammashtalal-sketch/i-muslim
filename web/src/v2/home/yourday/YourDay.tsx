@@ -28,10 +28,10 @@ import { HOME_CARDS } from './strings'
 import { cardAvailable, cardName } from './names'
 import { WirdCard } from '../../wird/WirdCard'
 import './yourday.css'
-import { OnceOpened } from '../../../lazy-screens'
+import { OnceOpened, whenOnline } from '../../../lazy-screens'
 
 // «رتّب يومك» loads when first opened (add-on 0072-add160 §ب12).
-const ArrangeSheet = lazy(() => import('./ArrangeSheet').then((m) => ({ default: m.ArrangeSheet })))
+const ArrangeSheet = lazy(whenOnline(() => import('./ArrangeSheet').then((m) => ({ default: m.ArrangeSheet }))))
 
 const Ic = ({ children }: { children: ReactNode }) => (
   <svg className="yd-menu-ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
