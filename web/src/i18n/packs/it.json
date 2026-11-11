@@ -1601,7 +1601,6 @@
   "stylePreview": "Anteprima: {name}",
   "scanHint": "Scansiona il codice per ottenere l’app",
   "count": "{n} schede",
-  "tooMany": "Un post contiene al massimo 20 schede: lascia fuori una o più sezioni.",
   "none": "Scegli almeno una sezione.",
   "saveAll": "Salva tutto",
   "share": "Condividi",
@@ -1617,13 +1616,16 @@
   "cancel": "Annulla",
   "fromSources": "Dalle fonti approvate",
   "explanation": "Spiegazione",
-  "tooLong": "Troppo lungo per una scheda di questo formato, quindi resta fuori dalle schede. È completo nell’app.",
-  "overPost": "Da solo occupa {n} schede in questo formato, più di quante ne contenga un post, quindi non viene scelto. Scegli dalle altre sezioni; il testo completo è nell’app.",
-  "fitPost": "Tieni ciò che sta in un post",
   "footnotes": "Le note della traduzione",
   "wholeLesson": "L’intera lezione",
   "makeWhole": "Crea schede dell’intera lezione",
-  "hadithMeaning": "Significato generale"
+  "hadithMeaning": "Significato generale",
+  "partOf": "Parte {i} di {n}",
+  "postGroup": "Pubblicazione {k} ({a}–{b})",
+  "postsNote": "Un post di Instagram contiene 20 foto, quindi le schede sono create come più post, ognuno con la sua copertina e la sua scheda finale. «Salva tutto» le salva tutte.",
+  "styleTooSmall": "La cornice di «{name}» non può contenere alcune sezioni con un testo comodo a questa dimensione, quindi le schede sono create in «{other}».",
+  "noStyleHolds": "Nessuno stile contiene alcune sezioni con un testo comodo a questa dimensione; prova un’altra dimensione.",
+  "continues": "Continua…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Viaggio",

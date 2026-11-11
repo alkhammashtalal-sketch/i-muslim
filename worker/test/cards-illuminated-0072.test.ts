@@ -242,7 +242,21 @@ describe('an ayah longer than the cartouche: cut after a waqf mark, in the art d
   it('never at ۛ (the paired marks) nor ۙ: al-Baqara 2 stays whole', () => {
     expect(spansOf(ayah(BAQARA_2), (t) => t.length <= 20, true)).toEqual([[0, BAQARA_2.length]])
   })
-  for (const style of ['tadhhib', 'goldleaf'] as const)
+  // Add-on 0072-add162 §1: «ورق الذهب»'s body ends above the leaf's lower dark speck (illuminated.ts), so r3's cut in
+  // two is asserted for «تذهيب» alone; in «ورق الذهب» the ayah is cut after waqf marks only, joined back letter for letter.
+  it('goldleaf: Ayat al-Kursi cut after waqf marks only, its parts joined the ayah', () => {
+    const x = layoutSectionX(sec([ayah(KURSI)]), illMeasure('goldleaf'))
+    expect(x.fits).toBe(true)
+    const parts = x.cards.flat().map((p) => p.text)
+    expect(parts.length).toBeGreaterThanOrEqual(2)
+    expect(parts.join('')).toBe(KURSI)
+    let at = 0
+    for (const p of parts.slice(0, -1)) {
+      at += p.length
+      expect(cutOk(KURSI, at)).toBe(true)
+    }
+  })
+  for (const style of ['tadhhib'] as const)
     it(`${style}: Ayat al-Kursi on two cards, cut after «بِإِذْنِهِ ۚ» as in r3; one card in «المخطوطة»’s rule`, () => {
       const x = layoutSectionX(sec([ayah(KURSI)]), illMeasure(style))
       expect(x.fits).toBe(true)

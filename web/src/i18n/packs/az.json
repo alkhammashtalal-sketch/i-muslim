@@ -1487,7 +1487,6 @@
   "stylePreview": "Önizləmə: {name}",
   "scanHint": "Tətbiqi əldə etmək üçün kodu skan edin",
   "count": "{n} kart",
-  "tooMany": "Bir paylaşım ən çoxu 20 kart tutur: bir və ya bir neçə bölməni çıxarın.",
   "none": "Ən azı bir bölmə seçin.",
   "saveAll": "Hamısını saxla",
   "share": "Paylaş",
@@ -1503,13 +1502,16 @@
   "cancel": "Ləğv et",
   "fromSources": "Təsdiqlənmiş mənbələrdən",
   "explanation": "İzah",
-  "tooLong": "Bu ölçüdə bir kart üçün çox uzundur, ona görə də kartlara daxil edilmir. Tam mətn tətbiqdədir.",
-  "overPost": "Təkcə o, bu ölçüdə {n} kart tutur, bir paylaşımın tuta biləcəyindən çox, ona görə də seçilmir. Digər bölmələrdən seçin; tam mətn tətbiqdədir.",
-  "fitPost": "Bir paylaşıma sığanı saxla",
   "footnotes": "Tərcümənin haşiyələri",
   "wholeLesson": "Bütün dərs",
   "makeWhole": "Bütün dərs üçün kart yarat",
-  "hadithMeaning": "Ümumi məna"
+  "hadithMeaning": "Ümumi məna",
+  "partOf": "Hissə {i} / {n}",
+  "postGroup": "Paylaşım {k} ({a}–{b})",
+  "postsNote": "Bir Instagram paylaşımı 20 şəkil götürür, ona görə kartlar hər birinin öz üz qabığı və son kartı olan bir neçə paylaşım kimi hazırlanıb. «Hamısını saxla» hamısını saxlayır.",
+  "styleTooSmall": "«{name}» çərçivəsi bu ölçüdə bəzi bölmələri rahat oxunan yazı ilə tuta bilmir, ona görə kartlar «{other}» ilə hazırlanıb.",
+  "noStyleHolds": "Bu ölçüdə heç bir dizayn bəzi bölmələri rahat oxunan yazı ilə tutmur; başqa ölçü sınayın.",
+  "continues": "Davamı var…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Səfər",

@@ -8,14 +8,20 @@
 //     two illuminated designs alone, an ayah longer than the cartouche is cut after a waqf mark, add-on 0072-add104 §1);
 //   - a hadith, a quoted saying, a tafsir and the app's own explanation are cut after a complete sentence; a sentence
 //     longer than a card after a joined clause («، و…»), then after a pause («،» «؛» «:»); never inside «…», {…}, ﴿…﴾,
-//     (…), […], “…” or "…"; a text that a card cannot hold even drawn smaller leaves its section out of the set, never off a card;
+//     (…), […], “…” or "…"; never drawn under its least size (./legible.ts, add-on 0072-add162 §1): what does not fit
+//     goes on more cards; in the three first designs a part with no stop a card holds is, as the very last resort, cut
+//     between two words with «يتبع» on its card; a design drawn from the art never cuts so, and a set its frame cannot
+//     hold is drawn in the first design that holds it (./CardsSheet.tsx): no section is ever left out;
 //   - every card carries the source of every text on it, and the app's explanation carries its title on every card
 //     it appears on;
 //   - the first card is the cover, the last the closing card («مسلم» ✦ App Store, the QR code, the icon);
-//   - at most 20 cards in a set (Instagram's carousel limit).
+//   - no limit to the cards of a set (add-on 0072-add162 §2): over Instagram's 20 photos a post, a set made for a post
+//     or a square is laid out as several posts, each with its own cover and closing card (postsOf); a story, posted
+//     card by card on Instagram and Snapchat, is one run.
 // No text is altered: the parts of a cut text, joined, are the text exactly (sentences(t).join('') === t).
 
 import { numberLocale } from '../../i18n/digits'
+import { minPx, POST_LIMIT } from './legible'
 
 export type Dir = 'rtl' | 'ltr'
 export type Shape = 'post' | 'story' | 'square'
@@ -35,8 +41,8 @@ export const SIZES: Record<Shape, { w: number; h: number }> = {
   story: { w: 1080, h: 1920 },
   square: { w: 1080, h: 1080 },
 }
-/** Instagram's limit of photos in one post. */
-export const MAX_CARDS = 20
+/** Instagram's limit of photos in one post: a longer set is made as several posts (postsOf, add-on 0072-add162 §2). */
+export { POST_LIMIT }
 
 /** The meaning of an ayah in the reader's language, from our sources (QuranEnc, the Ayat archive, Sahih International). */
 /** `footnotes`: the translation's own footnotes, given with it by its source, which its «[1]» marks refer to. */
@@ -80,7 +86,7 @@ export type Deck = {
 /** The quoting marks a text is never cut inside: «…» a quotation, {…} and ﴿…﴾ an ayah quoted in a tafsir, (…) an ayah
  *  or a quotation in Ibn Kathir («( … ) [سورة : رقم]») and the hadiths, […] its reference, “…” a quotation; and the
  *  straight "…" with which al-Saʿdi, Ibn Kathir and HadeethEnc quote a hadith (see guarded). */
-const PAIRS: Record<string, string> = { '«': '»', '{': '}', '﴿': '﴾', '(': ')', '[': ']', '“': '”' }
+const PAIRS: Record<string, string> = { '«': '»', '{': '}', '﴿': '﴾', '(': ')', '[': ']' }
 
 /** For each position p of the text (0..length), whether a cut there falls inside a quoting pair: some matched opener
  *  before p whose closer is at p or after. Computed over the whole text, so a sentence that starts inside a quotation
@@ -113,6 +119,17 @@ export function guarded(text: string): Uint8Array {
     const q: number[] = []
     for (let i = a; i < b; i++) if (text[i] === '"') q.push(i)
     if (q.length % 2 === 0) for (let k = 0; k < q.length; k += 2) mark(q[k], q[k + 1])
+    // “…” within its paragraph, either mark opening by where it stands (after a space, the paragraph's start or a
+    // colon, before a letter) and closing otherwise: HadeethEnc's Urdu writes ”…“ (10108: «فرمایا ”إذا صمت“ یعنی»), and
+    // read as “…” across paragraphs its quotations' outsides were guarded, so a sentence of 330 letters could not be cut
+    // (add-on 0072-add162: at the least sizes no card held it).
+    const st: number[] = []
+    for (let i = a; i < b; i++) {
+      if (text[i] !== '“' && text[i] !== '”') continue
+      const opens = (i === a || /[\s:،(«\[]/.test(text[i - 1])) && i + 1 < b && !/\s/.test(text[i + 1])
+      if (opens) st.push(i)
+      else if (st.length) mark(st.pop()!, i)
+    }
     a = b + 1
   }
   const inside = new Uint8Array(text.length + 1)
@@ -188,7 +205,7 @@ const WAQF_SALA = /\u06D6(?=\s)/g
  *  `splitAyah` and it is longer than a card, by its waqf marks); any other text by its sentences; a sentence longer than
  *  a card by its joined clauses; one still longer by its pauses («،» «؛» «:»). Never inside «…», {…}, ﴿…﴾, (…) or […],
  *  which are guarded over the whole text. */
-export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false, speech = false): Span[] {
+export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false, speech = false, words = false): Span[] {
   const t = block.text
   if (block.kind === 'ayah') {
     if (!splitAyah || fits(t, true)) return [[0, t.length]]
@@ -240,7 +257,24 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
     const g = hadith ? guarded(t.replace(LOOSE_MATN, ' ')) : (block.kind === 'quote' && block.speech) || block.kind === 'explain' ? guarded(t.replace(/[«»"“”]/g, ' ')) : inside
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, FOREIGN, a, b)))))
   }
+  // The very last resort, in the three first designs alone (Measure `words`, add-on 0072-add162 §2: no section is ever
+  // left out, and no text drawn under its least size): a part with no end, clause or pause a card holds (Ibn Kathir on
+  // 5:92, chains of narrators of 20,000 letters with no stop) is cut between two words, never inside a word nor inside an
+  // ayah quoted in it ({…}, ﴿…﴾), and its card says «يتبع» (draw.ts). An ayah itself is never cut so.
+  if (speech && words) {
+    const g = guarded(t.replace(/[«»"“”()[\]]/g, ' '))
+    spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, /\s+/g, a, b)))))
+  }
   return spans.filter(([a, b]) => b > a)
+}
+
+/** Whether a piece of a block stops inside a sentence (cut between two words, the last resort of spansOf `words`): its
+ *  card says «يتبع». Not the block's last piece, and not one that ends after a stop, a clause or a pause. */
+export const continues = (block: Block, text: string): boolean => {
+  if (block.kind === 'ayah') return false
+  const end = text.trimEnd()
+  if (!end || block.text.trimEnd().endsWith(end)) return false
+  return !/[.!?؟۔।…،؛:,;，；：、。！？»"”')\]）}﴾]$/.test(end)
 }
 
 /** Where a hadith's isnad ends: after the first «:» of its first 400 characters not followed by the chain going on
@@ -290,10 +324,13 @@ export function clauses(sentence: string): string[] {
 
 /** One piece of a block on a card: the whole block, or some of its units (`part` of `parts`); `units` how many. */
 export type Piece = { block: Block; text: string; part: number; parts: number; first: boolean; last: boolean; units: number }
+/** Where a card lies in its post (add-on 0072-add162 §2): post `post` of `posts` (1-based), the card `at` (0-based) of
+ *  the post's `size` cards, and `first` its first card's number in the whole set (1-based), for «المنشور ٢ (٢١–٤٠)». */
+export type PostPos = { post: number; posts: number; at: number; size: number; first: number }
 export type Page =
-  | { kind: 'cover' }
-  | { kind: 'body'; section: Section; pieces: Piece[]; /** the section's first card */ head: boolean }
-  | { kind: 'closing' }
+  | { kind: 'cover'; pos?: PostPos }
+  | { kind: 'body'; section: Section; pieces: Piece[]; /** the section's first card */ head: boolean; pos?: PostPos }
+  | { kind: 'closing'; pos?: PostPos }
 
 /** How much room a piece takes on a card, in pixels at the card's base sizes (./draw.ts measures with the canvas; the
  *  tests with a fixed width per character). */
@@ -309,10 +346,17 @@ export type Measure = {
   /** The illuminated designs (add-on 0072-add104 §1): an ayah longer than the cartouche holds at its size is cut after
    *  a waqf mark, as the approved r3 cut Ayat al-Kursi; every other design keeps an ayah whole. */
   splitAyah?: boolean
+  /** The three first designs (add-on 0072-add162 §2): a text with no other cut a card holds is cut between words as the
+   *  last resort (spansOf `words`), so no section is left out; the designs drawn from the art never cut so (the builder
+   *  draws such a set in one of the three). */
+  words?: boolean
 }
 
-/** The smallest a card's text is drawn (of its base size), when one text has the card alone. */
-export const MIN_SCALE = 0.6
+/** The smallest scale any card's text is drawn at (of its base size): no text is ever drawn under its role's least size
+ *  (./legible.ts minPx; draw.ts floors each text at it, add-on 0072-add162 §1), and a long text's scale stops where the
+ *  design's largest body text reaches 45 px: at the lowest, the paper's ayah of 72 px, 45 / 72. It was 0.6, which drew
+ *  a source line of 28 px at 17 px (6 points on a phone). Kept for the tests' measures by the letter. */
+export const MIN_SCALE = minPx('body') / 72
 
 /** The units of a block that may stand on a card apart (an ayah whole, any other text by its sentences). */
 export const unitsOf = (b: Block): string[] => (b.kind === 'ayah' ? [b.text] : sentences(b.text))
@@ -352,7 +396,7 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
       : [b],
   )
   for (const block of blocks) {
-    const cut = (speech: boolean) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah, speech).map(([a, b]) => block.text.slice(a, b))
+    const cut = (speech: boolean, words = false) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah, speech, words).map(([a, b]) => block.text.slice(a, b))
     /** Whether a card holds each unit, drawn smaller if it must. Once one is found that none does, the others are not
      *  tried at every smaller size (add-on 0072-add134). */
     const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
@@ -362,6 +406,7 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
     // any text at the pauses of another script (spansOf `speech`, add-on 0072-add158 §2.3).
     if (fits && !held(units)) {
       units = cut(true)
+      if (!held(units) && m.words) units = cut(true, true)
       if (!held(units)) fits = false
     }
     const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)
@@ -452,17 +497,57 @@ export const layoutSection = (section: Section, m: Measure): Piece[][] => layout
 /** Whether every text of the section fits a card at this size and design. */
 export const sectionFits = (section: Section, m: Measure): boolean => layoutSectionX(section, m).fits
 
-/** The whole set: the cover, each chosen section's cards in the chosen order (a section that does not fit is left out),
- *  the closing card. */
-export function layoutDeck(sections: Section[], m: Measure): Page[] {
-  const pages: Page[] = [{ kind: 'cover' }]
+/** The whole set: the cover, each chosen section's cards in the chosen order, the closing card; with `batch` (a post or
+ *  a square), as many posts of 20 cards at most as it needs, each with its cover and closing card (postsOf). A section
+ *  no card holds (sectionFits false) cannot be drawn: the builder never makes a set of it in that design (unfitIn). */
+export function layoutDeck(sections: Section[], m: Measure, batch = false): Page[] {
+  const body: Extract<Page, { kind: 'body' }>[] = []
   for (const s of sections) {
     const x = layoutSectionX(s, m)
-    if (x.fits) x.cards.forEach((pieces, i) => pages.push({ kind: 'body', section: s, pieces, head: i === 0 }))
+    if (x.fits) x.cards.forEach((pieces, i) => body.push({ kind: 'body', section: s, pieces, head: i === 0 }))
   }
-  pages.push({ kind: 'closing' })
-  return pages
+  return postsOf(body, batch ? POST_LIMIT : Infinity)
 }
+
+/** The body cards as posts of `limit` cards at most, each its cover, as many body cards as fit with the cover and the
+ *  closing card (18 for Instagram's 20), its closing card: «المنشور ١ (١–٢٠)», «المنشور ٢ (٢١–٤٠)» (add-on 0072-add162
+ *  §2). Nothing left out: the body cards, joined, are the cards given, in their order. One post when they fit one. */
+export function postsOf(body: Extract<Page, { kind: 'body' }>[], limit = POST_LIMIT): Page[] {
+  const per = Math.max(1, limit - 2)
+  const posts = Math.max(1, Math.ceil(body.length / per))
+  const out: Page[] = []
+  for (let k = 0; k < posts; k++) {
+    const run = body.slice(k * per, (k + 1) * per)
+    const size = run.length + 2
+    const first = out.length + 1
+    const pos = (at: number): PostPos => ({ post: k + 1, posts, at, size, first })
+    out.push({ kind: 'cover', pos: pos(0) })
+    run.forEach((p, i) => out.push({ ...p, pos: pos(i + 1) }))
+    out.push({ kind: 'closing', pos: pos(size - 1) })
+  }
+  return out
+}
+
+/** A card's number and its post's count, for «٣ من ٢٠»: within its post (each post stands alone on Instagram). */
+export const numberIn = (pages: Page[], i: number): { i: number; n: number } => {
+  const pos = pages[i]?.pos
+  return pos ? { i: pos.at + 1, n: pos.size } : { i: i + 1, n: pages.length }
+}
+
+/** The posts of a set: each its number, its first and last card in the whole set, for the builder's list. */
+export const postRanges = (pages: Page[]): { post: number; posts: number; from: number; to: number }[] => {
+  const out: { post: number; posts: number; from: number; to: number }[] = []
+  pages.forEach((p, i) => {
+    if (p.kind === 'cover') out.push({ post: p.pos?.post ?? 1, posts: p.pos?.posts ?? 1, from: i + 1, to: i + 1 })
+    if (out.length) out[out.length - 1].to = i + 1
+  })
+  return out
+}
+
+/** The sections of a choice that no card holds at this size and design (a unit longer than the frame holds at the
+ *  least sizes, with no cut the rules allow): never dropped from the set silently; the builder offers only the designs
+ *  that hold every section chosen (add-on 0072-add162 §2). */
+export const unfitIn = (sections: Section[], m: Measure): string[] => sections.filter((s) => !layoutSectionX(s, m).fits).map((s) => s.id)
 
 /** Whether the sheet can show its set (device pass add158 §2.2): only once the set has come AND its faces are loaded,
  *  since the sections are listed and chosen only then. Before that it says «تُصنع الكروت…»; on Android 10 the faces
@@ -470,19 +555,10 @@ export function layoutDeck(sections: Section[], m: Measure): Page[] {
  *  do something. */
 export const setReady = <D>(deck: D | null, fontsFor: D | null): deck is D => deck !== null && fontsFor === deck
 
-/** The sections kept by default: in their order, those that fit, while the set stays within 20 cards. */
-export function defaultChoice(sections: Section[], m: Measure): string[] {
-  let total = 2
-  const out: string[] = []
-  for (const s of sections) {
-    const x = layoutSectionX(s, m)
-    if (!x.fits) continue
-    const n = x.cards.length
-    if (total + n > MAX_CARDS) continue
-    total += n
-    out.push(s.id)
-  }
-  return out
+/** The sections kept by default: every one, in its order (add-on 0072-add162 §2: no limit, none dropped silently; a set
+ *  over 20 cards is made as several posts). `_m` kept for the callers: the measure no longer chooses. */
+export function defaultChoice(sections: Section[], _m?: Measure): string[] {
+  return sections.map((s) => s.id)
 }
 
 // MARK: - Numbering

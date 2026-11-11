@@ -1447,7 +1447,6 @@
   "stylePreview": "预览：{name}",
   "scanHint": "扫描二维码获取应用",
   "count": "{n} 张卡片",
-  "tooMany": "一个帖子最多容纳 20 张卡片：请去掉一个或几个板块。",
   "none": "请至少选择一个板块。",
   "saveAll": "全部保存",
   "share": "分享",
@@ -1463,13 +1462,16 @@
   "cancel": "取消",
   "fromSources": "来自权威来源",
   "explanation": "解释",
-  "tooLong": "在此尺寸下对一张卡片来说太长，因此未放入卡片。完整内容都在应用中。",
-  "overPost": "在此尺寸下它单独就需要 {n} 张卡片，超过一个帖子的容量，因此未被选中。请从其他板块中选择；全文在应用中。",
-  "fitPost": "只保留一个帖子能容纳的",
   "footnotes": "译文脚注",
   "wholeLesson": "整节课程",
   "makeWhole": "为整节课程制作卡片",
-  "hadithMeaning": "总体意思"
+  "hadithMeaning": "总体意思",
+  "partOf": "第 {i} 部分，共 {n} 部分",
+  "postGroup": "帖子 {k}（{a}–{b}）",
+  "postsNote": "一条 Instagram 帖子最多容纳 20 张照片，因此卡片分成多条帖子制作，每条都有自己的封面和结尾卡片。“全部保存”会全部保存。",
+  "styleTooSmall": "“{name}”的边框在此尺寸下无法以舒适的字号容纳某些部分，因此卡片以“{other}”制作。",
+  "noStyleHolds": "在此尺寸下，没有任何样式能以舒适的字号容纳某些部分；请尝试其他尺寸。",
+  "continues": "未完待续…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "旅行",

@@ -26,30 +26,24 @@ async function openBuilder(page: Page, path: string) {
   return sheet
 }
 
-test('§1 a section over one post is not chosen, with its count; a choice over 20 gets the button back to one post', async ({ page }) => {
+// Add-on 0072-add162 §2 replaced §1 (a section over one post not chosen; a choice over 20 back to one post): no limit,
+// every section kept, the set made as posts of 20 at most, each its cover and closing card, and the buttons never wait.
+test('§1 (add-on 0072-add162 §2) al-Saʿdi on Ayat al-Dayn kept with the rest: posts of 20, «احفظ الكل» ready', async ({ page }) => {
   const sheet = await openBuilder(page, '/quran/2/282?lang=ar&theme=light')
-  // «المخطوطة», the post: al-Saʿdi on Ayat al-Dayn takes 23 cards alone.
   const saadi = sheet.locator('.cd-row[data-section="saadi"]')
-  await expect(saadi).toHaveAttribute('data-over', 'true')
-  await expect(saadi.locator('input')).toBeDisabled()
-  await expect(saadi.locator('input')).not.toBeChecked()
-  await expect(saadi.getByTestId('cards-over-post')).toContainText('٢٣')
-  await expect(page.getByTestId('cards-over')).toHaveCount(0)
-  // «تذهيب»: the ayah (8 cards) alone by default; al-Muyassar (11) with it is 21 with the cover and closing card.
-  await sheet.getByRole('radio', { name: 'تذهيب', exact: true }).click()
-  await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-style', 'tadhhib')
-  const muyassar = sheet.locator('.cd-row[data-section="muyassar"] input')
-  await expect(muyassar).not.toBeChecked()
-  await muyassar.check()
-  const over = page.getByTestId('cards-over')
-  await expect(over).toBeVisible()
-  await expect(over.getByTestId('cards-fit-post')).toHaveText('اكتفِ بما يحمله منشور واحد')
-  // no file is made while over: the buttons wait
-  await over.getByTestId('cards-fit-post').click()
-  await expect(over).toHaveCount(0)
-  await expect(muyassar).not.toBeChecked()
-  await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
-  expect(Number(await page.getByTestId('cards-preview').getAttribute('data-count'))).toBeLessThanOrEqual(20)
+  await expect(saadi.locator('input')).toBeEnabled()
+  await expect(saadi.locator('input')).toBeChecked()
+  const n = Number(await page.getByTestId('cards-preview').getAttribute('data-count'))
+  expect(n).toBeGreaterThan(20)
+  const posts = page.getByTestId('cards-post')
+  expect(await posts.count()).toBeGreaterThan(1)
+  await expect(posts.nth(1)).toHaveText(/^المنشور ٢ \(٢١–/)
+  await expect(page.getByTestId('cards-save')).toBeEnabled()
+  await expect(page.getByTestId('cards-share')).toBeEnabled()
+  // the story: one run, no posts
+  await sheet.getByRole('tab', { name: 'قصة', exact: true }).click()
+  await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-shape', 'story')
+  await expect(page.getByTestId('cards-posts')).toHaveCount(0)
 })
 
 test('§2 one size a section: Ayat al-Kursi’s cards and al-Saʿdi’s at one size in the ten designs; al-Ikhlas alone grows', async ({ page }) => {
@@ -117,7 +111,9 @@ test('§3 Urdu: the footnotes of the translation on a card after the ayah, and i
     const ids = ur.sections.map((s: { id: string }) => s.id)
     const blocks = [...ur.sections[0].blocks, ...(ur.sections.find((s: { id: string }) => s.id === 'footnotes')?.blocks ?? [])]
     const out: { style: string; notes: boolean; urPx: number; enPx: number; body: number; xh: number }[] = []
-    for (const style of ['manuscript', 'iznik']) {
+    // a design drawn from the art: «كوفي» (add-on 0072-add162 §1: at the least sizes «إزنيق»'s frame no longer holds
+    // the Urdu footnotes, and the builder draws them in «المخطوطة»)
+    for (const style of ['manuscript', 'kufic']) {
       const pick = (deck: any) => deck.sections.filter((s: { id: string }) => s.id === 'ayah' || s.id === 'footnotes')
       const run = async (deck: any) => {
         const pages = draw.layoutFor(deck, 'post', pick(deck), style)

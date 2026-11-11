@@ -1520,7 +1520,6 @@
   "stylePreview": "Samfoti: {name}",
   "scanHint": "Duba lambar don samun manhajar",
   "count": "Katuna {n}",
-  "tooMany": "Wallafa ɗaya tana ɗaukar katuna 20 a mafi yawa: bar sashe ɗaya ko fiye.",
   "none": "Zaɓi aƙalla sashe ɗaya.",
   "saveAll": "Adana duka",
   "share": "Raba",
@@ -1536,13 +1535,16 @@
   "cancel": "Soke",
   "fromSources": "Daga majiyoyi amintattu",
   "explanation": "Bayani",
-  "tooLong": "Ya yi tsayi da yawa don kati a wannan girma, don haka an bar shi daga katunan. Yana nan duka a cikin manhajar.",
-  "overPost": "Shi kaɗai yana ɗaukar katuna {n} a wannan girma, fiye da abin da wallafa ɗaya ke ɗauka, don haka ba a zaɓe shi ba. Zaɓi daga sauran sassa; cikakken nassin yana cikin manhajar.",
-  "fitPost": "Ajiye abin da wallafa ɗaya ke ɗauka",
   "footnotes": "Bayanan ƙasan shafi na fassarar",
   "wholeLesson": "Darasin gaba ɗaya",
   "makeWhole": "Yi katunan darasin gaba ɗaya",
-  "hadithMeaning": "Ma'ana gaba ɗaya"
+  "hadithMeaning": "Ma'ana gaba ɗaya",
+  "partOf": "Kashi {i} cikin {n}",
+  "postGroup": "Wallafa {k} ({a}–{b})",
+  "postsNote": "Wallafa ɗaya ta Instagram tana ɗaukar hotuna 20, don haka an yi katunan a matsayin wallafa da yawa, kowacce da bangonta da katin rufewa. “Adana duka” yana adana su duka.",
+  "styleTooSmall": "Firam ɗin “{name}” ba ya iya ɗaukar wasu sassa da rubutu mai sauƙin karatu a wannan girma, don haka an yi katunan da “{other}”.",
+  "noStyleHolds": "Babu wani zane da yake ɗaukar wasu sassa da rubutu mai sauƙin karatu a wannan girma; gwada wani girma.",
+  "continues": "Za a ci gaba…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Tafiya",

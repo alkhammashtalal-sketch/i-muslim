@@ -1506,7 +1506,6 @@
   "stylePreview": "Horu-eeg: {name}",
   "scanHint": "Iskaan garee koodhka si aad u hesho barnaamijka",
   "count": "{n} kaar",
-  "tooMany": "Hal boost wuxuu qaadaa ugu badnaan 20 kaar: ka tag hal qayb ama ka badan.",
   "none": "Dooro ugu yaraan hal qayb.",
   "saveAll": "Kaydi dhammaan",
   "share": "La wadaag",
@@ -1522,13 +1521,16 @@
   "cancel": "Jooji",
   "fromSources": "Ilaha la isku halleyn karo",
   "explanation": "Sharaxaad",
-  "tooLong": "Aad buu ugu dheer yahay kaar cabbirkan ah, sidaas darteed waa laga reebay kaararka. Dhammaantiis wuxuu ku jiraa barnaamijka.",
-  "overPost": "Keligiis wuxuu qaadanayaa {n} kaar cabbirkan, wax ka badan inta hal boost qaado, sidaas darteed lama dooran. Ka dooro qaybaha kale; qoraalka oo dhan wuxuu ku jiraa barnaamijka.",
-  "fitPost": "Hay inta hal boost qaado",
   "footnotes": "Raadraacyada turjumaadda",
   "wholeLesson": "Casharka oo dhan",
   "makeWhole": "Samee kaararka casharka oo dhan",
-  "hadithMeaning": "Macnaha guud"
+  "hadithMeaning": "Macnaha guud",
+  "partOf": "Qaybta {i} ee {n}",
+  "postGroup": "Qoraal {k} ({a}–{b})",
+  "postsNote": "Hal qoraal oo Instagram ah wuxuu qaadaa 20 sawir, sidaas darteed kaararka waxaa loo sameeyay dhowr qoraal, mid kastaa wuxuu leeyahay jaldi iyo kaar xiritaan u gaar ah. “Kaydi dhammaan” wuu kaydiyaa dhammaantood.",
+  "styleTooSmall": "Qaabka “{name}” kuma qaadi karo qaybaha qaarkood qoraal fudud oo la akhriyo cabbirkan, sidaas darteed kaararka waxaa lagu sameeyay “{other}”.",
+  "noStyleHolds": "Ma jiro naqshad qaadda qaybaha qaarkood qoraal fudud oo la akhriyo cabbirkan; isku day cabbir kale.",
+  "continues": "Waa la sii wadaa…"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safarka",

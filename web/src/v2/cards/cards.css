@@ -131,21 +131,25 @@
 .cd-warn p {
   margin: 0;
 }
-/* Back to the sections one post holds (add-on 0072-add115 §1). */
-.cd-fit {
-  min-height: 44px;
-  margin-top: 6px;
-  padding: 0 16px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--card);
-  color: var(--primary);
-  font: inherit;
-  font-weight: 600;
+/* A set over 20 cards a post: its posts, each its cover and closing card (add-on 0072-add162 §2). */
+.cd-posts {
+  margin: 8px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.875rem;
 }
-.cd-fit:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 2px;
+.cd-posts p {
+  margin: 0;
+}
+.cd-posts ol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 12px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text);
 }
 .cd-sections {
   margin: 12px 0 0;
