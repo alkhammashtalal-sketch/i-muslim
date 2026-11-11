@@ -187,7 +187,9 @@ describe('the sounds’ manifest (add-on 0072-add20 §1)', () => {
     expect(shipped.sounds.map((s) => s.id).sort()).toEqual([...doha, ...alarms, ...egypt].sort())
     const paths = new Set<string>()
     for (const e of shipped.sounds) {
-      expect(e.approved, e.id).toBe(true)
+      // Egypt's stays unapproved (never offered) until the coordinator has listened: its whole-file transcript was
+      // borderline (add-on 0072-add163 §٣.5; adhan-1.3/transcripts/).
+      expect(e.approved, e.id).toBe(!e.id.endsWith('--egypt'))
       expect(e.credit).toEqual(
         e.id.endsWith('--egypt')
           ? { source: 'Adhan From Egypt Abdulnasser Harak', url: 'https://archive.org/details/adhan-from-egypt-abdulnasser-harak', license: 'Public Domain Mark 1.0' }
