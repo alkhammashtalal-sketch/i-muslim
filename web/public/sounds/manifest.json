@@ -2,6 +2,108 @@
  "v": 1,
  "sounds": [
   {
+   "id": "adhan-alarm--egypt",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm--egypt.caf",
+     "sha256": "957de32fb78593daeeafd4eef23fbf54180f41a1f6d22030d5bfae60e78ce76a",
+     "bytes": 2518532,
+     "seconds": 214.65
+    }
+   },
+   "credit": {
+    "source": "Adhan From Egypt Abdulnasser Harak",
+    "url": "https://archive.org/details/adhan-from-egypt-abdulnasser-harak",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-alarm-asr",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm-asr.caf",
+     "sha256": "ca4bea51e9c09f6750b56e3ae864e37fc5ac7c2aa7fbd61d913da26526c473d3",
+     "bytes": 1634770,
+     "seconds": 139.204
+    }
+   },
+   "credit": {
+    "source": "Adhan Recordings from Doha, Qatar",
+    "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-alarm-dhuhr",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm-dhuhr.caf",
+     "sha256": "11f37fde635eb64280d0e3a9c4a5da3754d085377de8d86666031c4dd72fdff9",
+     "bytes": 1640754,
+     "seconds": 139.715
+    }
+   },
+   "credit": {
+    "source": "Adhan Recordings from Doha, Qatar",
+    "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-alarm-fajr",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm-fajr.caf",
+     "sha256": "77c4aff1004381b217d5cc34c17e6b6cb87d7a4bc582c0312c7a0f72f38c87c3",
+     "bytes": 1902384,
+     "seconds": 162.052
+    }
+   },
+   "credit": {
+    "source": "Adhan Recordings from Doha, Qatar",
+    "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-alarm-isha",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm-isha.caf",
+     "sha256": "73d5baa7d387288b22fbe6e6ba45108353fa36c6840874441b256d772ec2c097",
+     "bytes": 1637728,
+     "seconds": 139.459
+    }
+   },
+   "credit": {
+    "source": "Adhan Recordings from Doha, Qatar",
+    "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-alarm-maghrib",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-alarm-maghrib.caf",
+     "sha256": "283f42f1ebb3abc81c6a2b73aa42e16428126cda7cfd8f857189e427f2156e59",
+     "bytes": 1644290,
+     "seconds": 140.017
+    }
+   },
+   "credit": {
+    "source": "Adhan Recordings from Doha, Qatar",
+    "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
    "id": "adhan-fajr-short",
    "approved": true,
    "files": {
@@ -21,6 +123,29 @@
    "credit": {
     "source": "Adhan Recordings from Doha, Qatar",
     "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-full--egypt",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-full--egypt.m4a",
+     "sha256": "0f84b1914f8dfa7f18b9b23d2f90f47867189c803b0466c95b46f685b79c58fd",
+     "bytes": 3386363,
+     "seconds": 214.65
+    },
+    "android": {
+     "path": "/sounds/adhan-full--egypt.m4a",
+     "sha256": "0f84b1914f8dfa7f18b9b23d2f90f47867189c803b0466c95b46f685b79c58fd",
+     "bytes": 3386363,
+     "seconds": 214.65
+    }
+   },
+   "credit": {
+    "source": "Adhan From Egypt Abdulnasser Harak",
+    "url": "https://archive.org/details/adhan-from-egypt-abdulnasser-harak",
     "license": "Public Domain Mark 1.0"
    }
   },
@@ -159,6 +284,29 @@
    "credit": {
     "source": "Adhan Recordings from Doha, Qatar",
     "url": "https://archive.org/details/adhan.recordings.from.doha.qatar",
+    "license": "Public Domain Mark 1.0"
+   }
+  },
+  {
+   "id": "adhan-short--egypt",
+   "approved": true,
+   "files": {
+    "ios": {
+     "path": "/sounds/adhan-short--egypt.caf",
+     "sha256": "cd50af4d5afd7083339338bf589a49122cac6ec9472b11ffaed9c297d2b7262e",
+     "bytes": 341478,
+     "seconds": 14.4
+    },
+    "android": {
+     "path": "/sounds/adhan-short--egypt.m4a",
+     "sha256": "5bb714db63ae9b575e012b0ac132f6a67f6a1fc0765034953f04074f45e0cc56",
+     "bytes": 227748,
+     "seconds": 14.4
+    }
+   },
+   "credit": {
+    "source": "Adhan From Egypt Abdulnasser Harak",
+    "url": "https://archive.org/details/adhan-from-egypt-abdulnasser-harak",
     "license": "Public Domain Mark 1.0"
    }
   }
