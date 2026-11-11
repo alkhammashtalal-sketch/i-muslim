@@ -8,7 +8,7 @@ import { RECITATION } from './recitation-strings'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { addMushafFont, mushafFamily, mushafInfo, useMushafKey, type MushafKey } from './uthmani'
 import { AboutSheet } from './mushaf/MushafSheets'
-import { diffInfo, hasSura, HAS_PAGES, LEVELS, moshafsOf, TEN_READINGS, playRiwaya, readers, riwayaParts, stopRiwaya, useRiwayaPlay, useSuraChanges, type Level } from './qiraat'
+import { diffInfo, hasSura, HAS_PAGES, isDown, LEVELS, moshafsOf, TEN_READINGS, playRiwaya, readers, riwayaParts, stopRiwaya, useRiwayaPlay, useSuraChanges, type Level } from './qiraat'
 import './qiraat.css'
 
 // «القراءات» in the reader (add-on 0072-add160 §ب2): the riwayat of the King Fahd Complex by their reader, each one
@@ -155,11 +155,14 @@ function AboutQiraa({ k, onClose, onPages }: { k: MushafKey; onClose: () => void
             {s.pagesNone}
           </p>
         )}
-        <p>
-          <a className="text-link" href={TEN_READINGS} target="_blank" rel="noopener noreferrer">
-            {s.fontLink}
-          </a>
-        </p>
+        {/* hidden while the Complex's page fails its link check (decision 5), not replaced; back when it opens again */}
+        {!isDown(TEN_READINGS) && (
+          <p>
+            <a className="text-link" href={TEN_READINGS} target="_blank" rel="noopener noreferrer" data-testid="qiraa-font-link">
+              {s.fontLink}
+            </a>
+          </p>
+        )}
         <p className="small qr-licence" data-testid="qiraa-licence">
           {s.licence}
         </p>
