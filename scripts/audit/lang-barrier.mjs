@@ -60,9 +60,9 @@ export const CLOSE = {
   'hadith.references': `أسماء الكتب بقاموس بالطريقة 2؛ ${TALAL} (ليست في add160)`,
   'hadith.words': 'غريب الحديث من HadeethEnc العربي بالطريقة 2 موسومًا',
   'adhkar.meaning': 'حصن المسلم المترجم (IslamHouse) ذكرًا ذكرًا؛ ثم HadeethEnc؛ وإلا الطريقة 2 (add160 §أ3)',
-  'adhkar.grade': 'تعديل كود: عرض درجة صف HadeethEnc المترجم حيث وُجد (HadithBlock يعرض العربي وحده)؛ وإلا قاموس الدرجات',
+  'adhkar.grade': 'درجة صف HadeethEnc وتخريجه بلغة القارئ بجانب العربي حيث وُجد الصف (أُنجز: tr-source.ts)؛ وإلا قاموس الدرجات بالطريقة 2',
   'adhkar.mawaqif': 'حصن المسلم المترجم (IslamHouse)؛ ثم HadeethEnc؛ وإلا الطريقة 2',
-  'adhkar.mawaqifGrade': 'تعديل كود: درجة صف HadeethEnc المترجم؛ وإلا قاموس الدرجات',
+  'adhkar.mawaqifGrade': 'درجة صف HadeethEnc وتخريجه بلغة القارئ (data/mawaqif-grades، أُنجز)؛ وإلا قاموس الدرجات بالطريقة 2',
   'adhkar.tasbih': 'حصن المسلم المترجم (IslamHouse)؛ وإلا معنى بالطريقة 2',
   'names.evidence': 'QuranEnc للآية، HadeethEnc للحديث',
   'names.dua': 'QuranEnc للآية، HadeethEnc للحديث',
@@ -313,8 +313,17 @@ export async function audit(opts = {}) {
   }
 
   // == adhkar: «الأذكار» (web/src/v2/daily/adhkar, ToolParts HadithBlock) and «أذكار المواقف» (mawaqif). ===========
-  // Each dhikr: the Arabic with HadeethEnc's translation under it when the language has the row; the grade and the
-  // attribution are the Arabic row's alone, in every language. The tasbih's words and steps: Arabic phrases.
+  // Each dhikr: the Arabic with HadeethEnc's translation under it when the language has the row. The grade and the
+  // attribution: the Arabic row's, with the language row's own beside them (web/src/v2/daily/tr-source.ts, add-on
+  // 0072-add160): from the Worker's row for the adhkar lists, from data/mawaqif-grades/<code>.json for «أذكار المواقف».
+  // One count per dhikr: human when each Arabic field shown has the language's own beside it, else Arabic alone.
+  // The tasbih's words and steps: Arabic phrases.
+  const shownF = (v) => typeof v === 'string' && v.trim() !== ''
+  const besideAll = (ar, tr) =>
+    !!tr &&
+    (shownF(ar.grade) || shownF(ar.attribution)) &&
+    (!shownF(ar.grade) || (shownF(tr.grade) && tr.grade.trim() !== ar.grade.trim())) &&
+    (!shownF(ar.attribution) || (shownF(tr.attribution) && tr.attribution.trim() !== ar.attribution.trim()))
   const catsSrc = fs.readFileSync(P('web/src/v2/daily/adhkar/adhkar-model.ts'), 'utf8').match(/export const CATS = \[([^\]]*)\]/)
   const CATS = new Set(catsSrc ? catsSrc[1].match(/\d+/g) : [])
   if (!hd) T.skip('adhkar', 'data/processed/hadith.jsonl absent')
@@ -322,15 +331,21 @@ export async function audit(opts = {}) {
     const dhikr = [...arRows].filter(([, a]) => a.cats.some((c) => CATS.has(c)) && !a.weak).map(([id]) => id)
     for (const id of dhikr) {
       each('adhkar', 'meaning', 1, (l) => (hasTr(l, id) ? 'human' : 'arabicOnly'))
-      each('adhkar', 'grade', 1, () => 'arabicOnly')
-      for (const l of NON_AR) if (hasTr(l, id)) T.viaAdd(l, 'adhkar.grade:hadeethenc-row-has-grade')
+      const a = arRows.get(id)
+      each('adhkar', 'grade', 1, (l) => (hasTr(l, id) && besideAll(a, trOf(l, id)) ? 'human' : 'arabicOnly'))
     }
     const mawaqif = readJson(P('data/mawaqif.json'))
+    const mqTr = Object.fromEntries(
+      NON_AR.map((l) => {
+        const f = P('data/mawaqif-grades', `${l}.json`)
+        return [l, has(f) ? readJson(f).rows : {}]
+      }),
+    )
     for (const s of mawaqif.situations)
       for (const st of s.stages)
         for (const it of st.items) {
           each('adhkar', 'mawaqif', 1, (l) => (hasTr(l, it.hadith) ? 'human' : 'arabicOnly'))
-          each('adhkar', 'mawaqifGrade', 1, () => 'arabicOnly')
+          each('adhkar', 'mawaqifGrade', 1, (l) => (besideAll(it, mqTr[l][String(it.hadith)]) ? 'human' : 'arabicOnly'))
           if (it.note) each('adhkar', 'mawaqif', 1, () => 'arabicOnly')
         }
     const tas = readJson(P('data/tasbih-after-prayer.json'))

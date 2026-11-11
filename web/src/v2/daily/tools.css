@@ -330,6 +330,40 @@
   font-size: 0.8125rem;
   color: var(--muted);
 }
+/* The grade and takhrij of the language's HadeethEnc row, right after the Arabic ones (add-on 0072-add160): the same
+   badge and muted text, in a line of their own, in the row's language and direction. */
+.tool-src-tr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 4px 6px;
+}
+.tool-badge-tr {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  border: 1px solid rgba(47, 107, 87, 0.4);
+  border: 1px solid color-mix(in srgb, var(--green) 40%, transparent);
+  background: var(--green-bg);
+  color: var(--green);
+}
+.tool-badge-tr.hasan {
+  border-color: rgba(121, 93, 36, 0.45);
+  border-color: color-mix(in srgb, var(--gold-dark) 45%, transparent);
+  background: var(--tint-gold);
+  color: var(--gold-dark);
+}
+.tool-muted-tr {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
 /* «من أذكار الليل» (0048-add4 أ): a small heading over the night's adhkar at the end of «أذكار المساء». */
 .tool-subhead {
   margin: 10px 4px 0;

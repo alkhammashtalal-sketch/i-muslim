@@ -1,0 +1,30 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "it",
+ "rows": {
+  "5932": {
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Riferito da Muslim"
+  },
+  "6272": {
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Riferito da Muslim"
+  },
+  "6274": {
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Di comune accordo (Al-Buḵārƴ e Muslim)"
+  },
+  "65010": {
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Di comune accordo (Al-Buḵārƴ e Muslim)"
+  },
+  "65060": {
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Riferito da Al-Buḵārƴ"
+  },
+  "65092": {
+   "grade": "Autentico (şaĥīĥ)",
+   "attribution": "Riferito da Muslim"
+  }
+ }
+}

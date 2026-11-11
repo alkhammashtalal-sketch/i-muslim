@@ -1,0 +1,178 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "es",
+ "rows": {
+  "3006": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por An-nsaa'i - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "3037": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "3058": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Ibn Mayah - Registrado por Al-Tirmidhi - Registrado por An-nsaa'i - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "3150": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "3285": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "3290": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "3293": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari"
+  },
+  "3504": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por Abu-Dawud"
+  },
+  "3546": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari - Registrado por Al-Bujari y Muslim"
+  },
+  "3578": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "4498": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "4828": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari"
+  },
+  "5141": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "5271": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "5431": {
+   "grade": "Hadiz aceptable (Hasan)",
+   "attribution": "Registrado por Ibn Mayah - Registrado por Al-Tirmidhi - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "5473": {
+   "grade": "Su cadena de transmisión es auténtica",
+   "attribution": "Registrado por An-nsaa'i - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "5542": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "5882": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "5884": {
+   "grade": "Hadiz aceptable (Hasan)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por Ahmad"
+  },
+  "5932": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "5976": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Tirmidhi"
+  },
+  "6003": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "6018": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Malik - Registrado por Muslim"
+  },
+  "6034": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "6076": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari - Registrado por Al-Bujari y Muslim"
+  },
+  "6102": {
+   "grade": "Hadiz aceptable (Hasan)",
+   "attribution": "Registrado por Ibn Mayah - Registrado por Al-Tirmidhi - Registrado por Ahmad"
+  },
+  "6167": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por An-nsaa'i - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "6177": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Ibn Abi Shaibah - Registrado por Al-Tirmidhi - Registrado por Ahmad - Registrado por Ad-darimi"
+  },
+  "6185": {
+   "grade": "Hadiz aceptable (Hasan)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "6206": {
+   "grade": "Hadiz verídico en las dos transmisiones",
+   "attribution": "Registrado por Al-Bujari - Registrado por Abu-Dawud"
+  },
+  "6270": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Tirmidhi - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "6272": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "6274": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "8294": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Abu-Dawud"
+  },
+  "8956": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "10046": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Ibn Mayah - Registrado por Al-Bujari - Registrado por Al-Tirmidhi - Registrado por Abu-Dawud - Registrado por Ahmad - Registrado por Ad-darimi"
+  },
+  "10110": {
+   "grade": "Su cadena de transmisión es auténtica",
+   "attribution": "Registrado por Ibn Mayah - Registrado por Abu-Dawud - Registrado por Ahmad - Registrado por Ad-darimi"
+  },
+  "10407": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Muslim"
+  },
+  "10571": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Ibn Mayah - Registrado por Abu-Dawud - Registrado por Ahmad"
+  },
+  "10635": {
+   "grade": "Hadiz auténtico (sahih)",
+   "attribution": "Registrado por Al-Bujari"
+  },
+  "65010": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari y Muslim"
+  },
+  "65060": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Al-Bujari"
+  },
+  "65092": {
+   "grade": "Verídico (sahih)",
+   "attribution": "Registrado por Muslim"
+  }
+ }
+}

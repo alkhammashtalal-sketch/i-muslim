@@ -1,0 +1,110 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "th",
+ "rows": {
+  "3037": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย มุสลิม"
+  },
+  "3150": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "3285": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์"
+  },
+  "3293": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์"
+  },
+  "3546": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "3578": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "4498": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "5141": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "5431": {
+   "grade": "หะซัน",
+   "attribution": "บันทึกโดย อบูดาวูด อัต-ติรมิซีย์ อิบนุมาญะฮ์ และอะห์มัด"
+  },
+  "5542": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "5884": {
+   "grade": "หะซัน",
+   "attribution": "บันทึกโดย อัต-ติรมีซีย์"
+  },
+  "5932": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย มุสลิม"
+  },
+  "5976": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัต-ติรมีซีย์"
+  },
+  "6018": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย มุสลิม"
+  },
+  "6076": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "6167": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัต-ติรมีซีย์"
+  },
+  "6270": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อบูดาวูด อัตติรมิซีย์ และอะห์มัด"
+  },
+  "6272": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย มุสลิม"
+  },
+  "6274": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "8294": {
+   "grade": "หะซัน",
+   "attribution": "บันทึกโดย อบูดาวูด"
+  },
+  "10046": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อบูดาวูด อัต-ติรมิซีย์ อิบนุมาญะฮ์ และอะห์มัด"
+  },
+  "10635": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์"
+  },
+  "65010": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์ และมุสลิม"
+  },
+  "65060": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย อัล-บุคอรีย์"
+  },
+  "65092": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย มุสลิม"
+  },
+  "65772": {
+   "grade": "เศาะฮีห์",
+   "attribution": "บันทึกโดย มุสลิม"
+  }
+ }
+}

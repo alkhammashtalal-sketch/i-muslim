@@ -1,0 +1,126 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "vi",
+ "rows": {
+  "3037": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Muslim ghi"
+  },
+  "3150": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "3285": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari ghi"
+  },
+  "3290": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "3293": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari ghi"
+  },
+  "3546": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "3578": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "4498": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "5141": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "5271": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Tirmizdi ghi - Do Abu Dawood ghi - Do Ahmad ghi"
+  },
+  "5431": {
+   "grade": "Hasan (tốt)",
+   "attribution": "Do Abu Dawood, At-Tirmizdi, Ibnu Majah và Ahmad ghi"
+  },
+  "5473": {
+   "grade": "Đường truyền Hadith Sahih (chính xác)",
+   "attribution": "Do Al-Nasaa-i&apos; ghi - Do Abu Dawood ghi - Do Ahmad ghi"
+  },
+  "5542": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "5884": {
+   "grade": "Hasan (tốt)",
+   "attribution": "Do At-Tirmizdi ghi"
+  },
+  "5932": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Muslim ghi"
+  },
+  "5976": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do At-Tirmizdi ghi"
+  },
+  "6018": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Muslim ghi"
+  },
+  "6076": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "6102": {
+   "grade": "Hasan (tốt)",
+   "attribution": "Do Ibnu Maajah ghi - Do Al-Tirmizdi ghi - Do Ahmad ghi"
+  },
+  "6167": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do At-Tirmizdi ghi"
+  },
+  "6270": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Abu Dawood, At-Tirmizdi và Ahmad ghi"
+  },
+  "6272": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Muslim ghi"
+  },
+  "6274": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "8294": {
+   "grade": "Hasan (tốt)",
+   "attribution": "Do Abu Dawood ghi"
+  },
+  "10046": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Abu Dawood, At-Tirmizdi, Ibnu Majah và Ahmad ghi"
+  },
+  "10635": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari ghi"
+  },
+  "65010": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari và Muslim ghi"
+  },
+  "65060": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Al-Bukhari ghi"
+  },
+  "65092": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Muslim ghi"
+  },
+  "65772": {
+   "grade": "Sahih (chính xác)",
+   "attribution": "Do Muslim ghi"
+  }
+ }
+}

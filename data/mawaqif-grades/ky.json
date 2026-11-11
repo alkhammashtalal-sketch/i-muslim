@@ -1,0 +1,62 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "ky",
+ "rows": {
+  "3037": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муслим жазып калтырган"
+  },
+  "3150": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муттафакун алайхи (хадистин ишенимдүүлүгүнө бир ооздон макулдашылган)"
+  },
+  "3546": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муттафакун алайхи (хадистин ишенимдүүлүгүнө бир ооздон макулдашылган)"
+  },
+  "5431": {
+   "grade": "Хасан (жакшы)",
+   "attribution": "Абу Дауд, ат-Тирмизи, Ибн Маажа жана Ахмад жазып калтырган"
+  },
+  "5932": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муслим жазып калтырган"
+  },
+  "6018": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муслим жазып калтырган"
+  },
+  "6076": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муттафакун алайхи (хадистин ишенимдүүлүгүнө бир ооздон макулдашылган)"
+  },
+  "6272": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муслим жазып калтырган"
+  },
+  "6274": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муттафакун алайхи (хадистин ишенимдүүлүгүнө бир ооздон макулдашылган)"
+  },
+  "8294": {
+   "grade": "Хасан (жакшы)",
+   "attribution": "Абу Дауд жазып калтырган"
+  },
+  "10046": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Абу Дауд, ат-Тирмизи, Ибн Маажа жана Ахмад жазып калтырган"
+  },
+  "65010": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муттафакун алайхи (хадистин ишенимдүүлүгүнө бир ооздон макулдашылган)"
+  },
+  "65060": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Бухари жазып калтырган"
+  },
+  "65092": {
+   "grade": "Сахих (ишенимдүү)",
+   "attribution": "Муслим жазып калтырган"
+  }
+ }
+}

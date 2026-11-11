@@ -10,7 +10,9 @@ import { numFmt } from '../../quran/format'
 import { navigate } from '../../quran/route'
 import type { ToolHadith } from './api'
 import { hadeethEncUrl } from './api'
+import { contentDir } from '../lang/served'
 import { fill, TOOLS } from './strings-tools'
+import { trSource, type TrSource } from './tr-source'
 import { highlightParts } from './verbatim'
 
 export function useTools() {
@@ -80,7 +82,29 @@ export function HadithTitle({ h, id }: { h: ToolHadith; id?: string }) {
   )
 }
 
-export function HadithBlock({ h, children, sep }: { h: ToolHadith; children?: ReactNode; sep?: string }) {
+/** The grade and the takhrij of the language's HadeethEnc row, verbatim, in a line of their own right after the Arabic
+ *  ones (add-on 0072-add160, tr-source.ts); nothing where the language has no row. Its own class names, so the Arabic
+ *  badge and takhrij stay the only `.tool-badge` and `.tool-muted` of their line. */
+export function TrSourceLine({ tr, tier }: { tr: TrSource | null; tier?: string }) {
+  if (!tr) return null
+  return (
+    <div className="tool-src-tr" lang={tr.lang} dir={contentDir(tr.lang)} data-testid="src-tr">
+      {tr.grade && (
+        <span className={`tool-badge-tr${tier === '3' ? ' hasan' : ''}`} data-tr="grade">
+          {tr.grade}
+        </span>
+      )}
+      {tr.attribution && (
+        <span className="tool-muted-tr" data-tr="attribution">
+          {tr.attribution}
+        </span>
+      )}
+    </div>
+  )
+}
+
+/** `trGrade`: the language row's grade and takhrij beside the Arabic (the adhkar, add-on 0072-add160). */
+export function HadithBlock({ h, children, sep, trGrade = false }: { h: ToolHadith; children?: ReactNode; sep?: string; trGrade?: boolean }) {
   const { lang, s, num } = useTools()
   const tr = lang !== 'ar' ? h.translation : undefined
   return (
@@ -109,6 +133,7 @@ export function HadithBlock({ h, children, sep }: { h: ToolHadith; children?: Re
           </span>
         )}
       </div>
+      {trGrade && <TrSourceLine tr={trSource(h, tr)} tier={h.tier} />}
       {children}
       <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)} sep={sep}>
         <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>

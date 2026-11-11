@@ -1,0 +1,170 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "tl",
+ "rows": {
+  "3006": {
+   "grade": "Tumpak",
+   "attribution": "Isinaysay ito ni At-Tirmidhīy - Isinaysay ito ni Imām An-Nasā’īy - Isinaysay ito ni Imām Abū Dāwud - Isinaysay ito ni Imām Aḥmad"
+  },
+  "3037": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "3058": {
+   "grade": "Tumpak",
+   "attribution": "Isinalaysay ito ni Imām Ibnu Mājah - Isinaysay ito ni At-Tirmidhīy - Isinaysay ito ni Imām An-Nasā’īy - Isinaysay ito ni Imām Abū Dāwud - Isinaysay ito ni Imām Aḥmad"
+  },
+  "3150": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "3285": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si  Imām Al-Bukhārīy"
+  },
+  "3290": {
+   "grade": "Tumpak",
+   "attribution": "Napagkaisahan ang katumpakan"
+  },
+  "3293": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si  Imām Al-Bukhārīy"
+  },
+  "3504": {
+   "grade": "Tumpak",
+   "attribution": "Isinaysay ito ni At-Tirmidhīy - Isinaysay ito ni Imām Abū Dāwud"
+  },
+  "3546": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "3578": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "4498": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "4828": {
+   "grade": "Tumpak",
+   "attribution": "Isinaysay ito ni Imām Al-Bukhārīy"
+  },
+  "5141": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "5271": {
+   "grade": "Tumpak",
+   "attribution": "Isinaysay ito ni At-Tirmidhīy - Isinaysay ito ni Imām Abū Dāwud - Isinaysay ito ni Imām Aḥmad"
+  },
+  "5431": {
+   "grade": "Maganda",
+   "attribution": "Nagsalaysay nito sina Imām Abū Dāwud, Imām At-Tirmidhīy, Imām Ibnu Mājah, at Imām Aḥmad"
+  },
+  "5473": {
+   "grade": "Ang kawing ng mananaysay nito ay tumpak",
+   "attribution": "Isinaysay ito ni Imām An-Nasā’īy - Isinaysay ito ni Imām Abū Dāwud - Isinaysay ito ni Imām Aḥmad"
+  },
+  "5542": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "5882": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "5884": {
+   "grade": "Maganda",
+   "attribution": "Nagsalaysay nito si  Imām At-Tirmidhīy"
+  },
+  "5932": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "5976": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si  Imām At-Tirmidhīy"
+  },
+  "6018": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "6034": {
+   "grade": "Tumpak",
+   "attribution": "Napagkaisahan ang katumpakan"
+  },
+  "6076": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "6102": {
+   "grade": "Maganda",
+   "attribution": "Isinalaysay ito ni Imām Ibnu Mājah - Isinaysay ito ni At-Tirmidhīy - Isinaysay ito ni Imām Aḥmad"
+  },
+  "6167": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si  Imām At-Tirmidhīy"
+  },
+  "6185": {
+   "grade": "Maganda",
+   "attribution": "Isinaysay ito ni At-Tirmidhīy - Isinaysay ito ni Imām Abū Dāwud - Isinaysay ito ni Imām Aḥmad"
+  },
+  "6206": {
+   "grade": "Tumpak sa dalawang salaysay nito",
+   "attribution": "Isinaysay ito ni Imām Al-Bukhārīy - Isinaysay ito ni Imām Abū Dāwud"
+  },
+  "6270": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito sina Imām Abū Dāwud, Imām At-Tirmidhīy, at Imām Aḥmad"
+  },
+  "6272": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "6274": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "8294": {
+   "grade": "Maganda",
+   "attribution": "Nagsalaysay nito si  Imām Abū Dāwud"
+  },
+  "8956": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "10046": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito sina Imām Abū Dāwud, Imām At-Tirmidhīy, Imām Ibnu Mājah, at Imām Aḥmad"
+  },
+  "10110": {
+   "grade": "Ang kawing ng mananaysay nito ay tumpak",
+   "attribution": "Isinalaysay ito ni Imām Ibnu Mājah - Isinaysay ito ni Imām Abū Dāwud - Isinaysay ito ni Imām Aḥmad - Nagsalaysay nito si Imām Ad-Dārimīy"
+  },
+  "10407": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "10635": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si  Imām Al-Bukhārīy"
+  },
+  "65010": {
+   "grade": "Tumpak",
+   "attribution": "Nagkasang-ayon sa katumpakan nito"
+  },
+  "65060": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si  Imām Al-Bukhārīy"
+  },
+  "65092": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  },
+  "65772": {
+   "grade": "Tumpak",
+   "attribution": "Nagsalaysay nito si Imām Muslim"
+  }
+ }
+}

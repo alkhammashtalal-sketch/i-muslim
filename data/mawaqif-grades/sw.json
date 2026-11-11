@@ -1,0 +1,114 @@
+{
+ "_about": "Add-on 0072-add160: the grade and takhrij of HadeethEnc’s row in this language for each hadith of data/mawaqif.json that has one, verbatim (`grade`, `attribution` as the row gives them). Shown beside the Arabic grade and takhrij, which stay as data/mawaqif.json has them. A hadith with no row in this language is not here. Built by scripts/daily/mawaqif-grades-build.mjs from data/processed; checked by worker/test/adhkar-grade-langs-0072-add160.test.ts.",
+ "lang": "sw",
+ "rows": {
+  "3037": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Muslim"
+  },
+  "3150": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "3285": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Al-Bukhaariy"
+  },
+  "3293": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Al-Bukhaariy"
+  },
+  "3504": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Imamu Tirmidhiy - Imepokelewa na Abuu Daud"
+  },
+  "3546": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "3578": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "4498": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "5141": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "5431": {
+   "grade": "Ni nzuri (Hasan)",
+   "attribution": "Imepokelewa na Abu Daud, Tirmidhiy, Ibn Majah na Ahmad"
+  },
+  "5542": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "5884": {
+   "grade": "Ni nzuri (Hasan)",
+   "attribution": "Imepokelewa Imamu Tirmidhiy"
+  },
+  "5932": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Muslim"
+  },
+  "5976": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Tirmidhiy"
+  },
+  "6018": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Muslim"
+  },
+  "6076": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "6167": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Tirmidhiy"
+  },
+  "6270": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Abu Daud, Tirmidhiy na Ahmad"
+  },
+  "6272": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Muslim"
+  },
+  "6274": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "8294": {
+   "grade": "Ni nzuri (Hasan)",
+   "attribution": "Imepokelewa na Abu Daud"
+  },
+  "10046": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Abu Daud, Tirmidhiy, Ibn Majah na Ahmad"
+  },
+  "10635": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Al-Bukhaariy"
+  },
+  "65010": {
+   "grade": "Sahihi",
+   "attribution": "Wamekubaliana Bukhari na Muslim juu ya usahihi wake"
+  },
+  "65060": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa na Al-Bukhaariy"
+  },
+  "65092": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Muslim"
+  },
+  "65772": {
+   "grade": "Sahihi",
+   "attribution": "Imepokelewa Imamu Muslim"
+  }
+ }
+}
