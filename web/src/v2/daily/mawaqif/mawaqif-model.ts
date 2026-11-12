@@ -4,6 +4,7 @@
 import data from '../../../../../data/mawaqif.json'
 import type { Lang } from '../../../../../shared/api'
 import { localizeData } from '../../../i18n/pack-core'
+import { mawaqifShown } from './mawaqif-shown'
 import type { QuranRange } from '../adhkar/adhkar-model'
 
 export type MawaqifItem = {
@@ -29,9 +30,8 @@ type Doc = { status: string; situations: Situation[] }
 // The situations' names and intro lines in the later languages from their packs (web/src/i18n/pack-core.ts).
 const DOC = localizeData('data/mawaqif.json', data) as unknown as Doc
 
-const preview = () => !!(globalThis as { __mawaqifPreview?: boolean }).__mawaqifPreview
-/** Shown once reviewed (or in a test's preview). */
-export const mawaqifShown = () => DOC.status === 'reviewed' || preview()
+// Shown once reviewed, or in a test's preview (mawaqif-shown.ts: the home page asks it without the situations' texts).
+export { mawaqifShown }
 export const situations = (): Situation[] => (mawaqifShown() ? DOC.situations : [])
 export const situation = (id: string) => situations().find((s) => s.id === id) ?? null
 

@@ -1,45 +1,30 @@
-import { resyncQf } from './quran/downloads'
 import { startGpsRefresh } from './daily/location'
-import { prefetchQcf } from './quran/qcf'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { AnswerResponse, AskResponse, Quote } from '../../shared/api'
 import { ask, awaitAnswer, NetworkError, pendingAsks, USE_MOCK, type DemoKind } from './api/client'
-import { About } from './components/About'
-import { AbstainCard, AnswerCard, DisputedCard, ErrorCard, ReferralCard } from './components/Cards'
 import { prevTurnOf } from './api/followup'
 import { Composer, type Draft } from './components/Composer'
 import { IconChat, IconChevronBack, IconInfo, IconPen, IconShelf, IconSliders } from './components/Icons'
 import { Loading, type AskStage } from './components/Loading'
+import { ErrorCard } from './components/ErrorCard'
 import { OrnamentDefs, Rose } from './components/Ornaments'
-import { FullTextSheet, InstallSheet, ReportSheet, SettingsSheet } from './components/Sheets'
 import { I18nContext, langMeta, STRINGS } from './i18n'
 import { hasPack, packGeneration } from './i18n/pack-core'
 import { loadPack } from './i18n/pack-load'
 import { langTag } from '../../shared/langs'
 import { useInstall } from './install'
 import { SUGGESTIONS } from './config/suggestions'
-import { Books } from './library/Books'
-import { Quran } from './quran/Quran'
 import { navigate, starterPath, useRoute } from './quran/route'
 import { useSettings } from './settings'
 import { homeLookOf, qiblaOf } from './v2/home/sky/look'
-import { HowFoundSheet } from './trust/HowFound'
 import { announceReply, announceStage } from './voice/bus'
-import { StarterSheet } from './starter/StarterSheet'
-import { StarterStep } from './starter/StarterStep'
-import { HadithPage } from './v2/hadith/HadithPage'
 import { NextPrayerLine } from './v2/daily/HomeSlots'
 import { ShortcutsSlot } from './v2/daily/shortcuts/Shortcuts'
 import { AskCard } from './v2/home/AskCard'
 import { Home } from './v2/home/Home'
-import { ToolsView } from './v2/daily/ToolsView'
-import { TodayView } from './v2/daily/TodayView'
-import { SourceSheet } from './v2/answer/SourceSheets'
 import type { SourceKey } from './v2/answer/sources'
 import { goBack, openToday } from './v2/daily/Screen'
-import { GradeCard } from './v2/answer/HadithBox'
 import { Welcome } from './v2/welcome/Welcome'
-import { OfflineCard } from './offline-search/OfflineCard'
 import type { OfflineFound } from './offline-search/client'
 import offlineSearch from './config/offline-search.json'
 import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen'
@@ -48,14 +33,40 @@ import { LangPicker } from './v2/lang/LangPicker'
 import { IcGlobeSmall } from './v2/lang/icons'
 import { shortNativeName, uiLangFor } from './v2/lang/served'
 import { rememberChoice } from './v2/lang/store'
-import { SOURCES_PATH, type ReportLoc } from './v2/sources/place'
+import type { ReportLoc } from './v2/sources/place'
+import { SOURCES_PATH } from './v2/sources/paths'
 import { isNative } from './native/platform'
 import { iosStatusBar } from './native/status-bar'
 import { launchReady } from './native/launch'
 import { installMediaSession } from './quran/media-session'
 import { useBarAutoHide } from './v2/nav/useBarAutoHide'
+import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
+// Everything not on the welcome or the first screen of «يومك» is loaded when first opened (add-on 0072-add160 §ب12;
+// docs/PERFORMANCE.md): the library, the daily screens, the hadith page, About, the starting path, the sheets and the
+// answer's cards. Each is a file of the app (the native build's own copy, or the service worker's precache on the web),
+// so nothing waits for the network; screens.ts warms the likeliest ones once the first screen is up.
+const About = lazy(whenOnline(() => import('./components/About').then((m) => ({ default: m.About }))))
+const Books = lazy(whenOnline(() => import('./library/Books').then((m) => ({ default: m.Books }))))
+const Quran = lazy(whenOnline(() => import('./quran/Quran').then((m) => ({ default: m.Quran }))))
+const HadithPage = lazy(whenOnline(() => import('./v2/hadith/HadithPage').then((m) => ({ default: m.HadithPage }))))
+const ToolsView = lazy(whenOnline(() => import('./v2/daily/ToolsView').then((m) => ({ default: m.ToolsView }))))
+const TodayView = lazy(whenOnline(() => import('./v2/daily/TodayView').then((m) => ({ default: m.TodayView }))))
+const StarterStep = lazy(whenOnline(() => import('./starter/StarterStep').then((m) => ({ default: m.StarterStep }))))
+const SettingsSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.SettingsSheet }))))
+const InstallSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.InstallSheet }))))
+const FullTextSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.FullTextSheet }))))
+const ReportSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.ReportSheet }))))
+const SourceSheet = lazy(whenOnline(() => import('./v2/answer/SourceSheets').then((m) => ({ default: m.SourceSheet }))))
+const HowFoundSheet = lazy(whenOnline(() => import('./trust/HowFound').then((m) => ({ default: m.HowFoundSheet }))))
+const StarterSheet = lazy(whenOnline(() => import('./starter/StarterSheet').then((m) => ({ default: m.StarterSheet }))))
+const AnswerCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.AnswerCard }))))
+const AbstainCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.AbstainCard }))))
+const DisputedCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.DisputedCard }))))
+const ReferralCard = lazy(whenOnline(() => import('./components/Cards').then((m) => ({ default: m.ReferralCard }))))
+const GradeCard = lazy(whenOnline(() => import('./v2/answer/HadithBox').then((m) => ({ default: m.GradeCard }))))
+const OfflineCard = lazy(whenOnline(() => import('./offline-search/OfflineCard').then((m) => ({ default: m.OfflineCard }))))
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
 // The judges' page (command 17) stays on the web build only: the store app (vite --mode native) does not carry it or
 // its data (reply 0042: no challenge leftovers in the app; its report links point to the repository).
@@ -118,11 +129,12 @@ export default function App() {
   // waited for) and when the connection returns (add-on 0072-add71 §1; downloads.ts resyncQf). Nothing is asked when
   // none is downloaded, which is always so with the flag off.
   useEffect(() => {
-    const run = () => void resyncQf().catch(() => undefined)
+    // Both modules are read then, not at start (add-on 0072-add160 §ب12).
+    const run = () => void import('./quran/downloads').then((m) => m.resyncQf()).catch(() => undefined)
     const t = window.setTimeout(() => {
       run()
       // And whether «صفحة» may draw the QCF pages (only when their fonts are in this build; never waited for).
-      prefetchQcf()
+      void import('./quran/qcf').then((m) => m.prefetchQcf(), () => undefined)
     }, 3000)
     window.addEventListener('online', run)
     return () => {
@@ -130,6 +142,8 @@ export default function App() {
       window.removeEventListener('online', run)
     }
   }, [])
+  // The library and the daily screens read ahead a few seconds after the first screen (lazy-screens.ts).
+  useEffect(() => warmScreens(), [])
   // «حسب إعداد الجوال» reads the phone's Text Size (reply 0047 §3).
   useEffect(followPhoneTextSize, [])
   // A located place read again on open, when the permission is already granted (web/src/daily/location.ts; a moment
@@ -521,23 +535,29 @@ export default function App() {
           {USE_MOCK && !inLibrary && <div className="banner banner-demo">{t.demoBanner}</div>}
 
           {view === 'about' ? (
-            <>
+            <Suspense fallback={null}>
               <About />
-            </>
+            </Suspense>
           ) : view === 'chat' && route.view === 'tools' ? (
-            <ToolsView tool={route.tool} />
+            <Suspense fallback={null}>
+              <ToolsView tool={route.tool} />
+            </Suspense>
           ) : inLang ? (
             <LangPicker content={content} onPick={pickLang} />
           ) : inToday && route.view === 'today' ? (
-            <TodayView tool={route.tool} />
+            <Suspense fallback={null}>
+              <TodayView tool={route.tool} />
+            </Suspense>
           ) : inStarter && route.view === 'starter' ? (
-            <StarterStep
-              id={route.step}
-              onAsk={(q) => {
-                navigate('/')
-                submit(q)
-              }}
-            />
+            <Suspense fallback={null}>
+              <StarterStep
+                id={route.step}
+                onAsk={(q) => {
+                  navigate('/')
+                  submit(q)
+                }}
+              />
+            </Suspense>
           ) : inVerify && Verify ? (
             <Suspense fallback={null}>
               <Verify
@@ -549,10 +569,13 @@ export default function App() {
             </Suspense>
           ) : inHadith && route.view === 'hadith' ? (
             <main id="main" className="scroll">
-              <HadithPage id={route.id} />
+              <Suspense fallback={null}>
+                <HadithPage id={route.id} />
+              </Suspense>
             </main>
           ) : inLibrary ? (
             <main id="main" className="scroll reader">
+              <Suspense fallback={null}>
               {route.view === 'books' ? (
                 <Books
                   book={route.book}
@@ -576,6 +599,7 @@ export default function App() {
                   }}
                 />
               )}
+              </Suspense>
             </main>
           ) : (
             <>
@@ -616,7 +640,8 @@ export default function App() {
                           <span className="sr-only">{t.you}: </span>
                           {turn.q}
                         </p>
-                        {renderRes(turn)}
+                        {/* The answer's card waits on its own file, the line «يبحث…» standing in (Loading). */}
+                        <Suspense fallback={<Loading stage={turn.stage ?? 'search'} />}>{renderRes(turn)}</Suspense>
                       </div>
                     ))}
                   </div>
@@ -658,6 +683,7 @@ export default function App() {
           onLanguage={openLang}
         />
       )}
+      <OnceOpened open={sheet === 'settings'}>
       <SettingsSheet
         open={sheet === 'settings'}
         onClose={() => setSheet(null)}
@@ -687,19 +713,32 @@ export default function App() {
         }}
         onDemo={runDemo}
       />
-      <SourceSheet open={aboutSource !== null} onClose={() => setAboutSource(null)} source={aboutSource?.key ?? null} name={aboutSource?.name} url={aboutSource?.url} loc={aboutSource?.loc} />
-      <InstallSheet open={sheet === 'install'} onClose={() => setSheet(null)} />
-      <FullTextSheet open={sheet === 'full'} onClose={() => setSheet(null)} quote={fullQuote} />
-      <ReportSheet open={sheet === 'report'} onClose={() => setSheet(null)} quotes={reportQuotes} />
-      <HowFoundSheet open={sheet === 'howfound'} onClose={() => setSheet(null)} res={howFound} />
-      <StarterSheet
-        open={sheet === 'starter'}
-        onClose={() => setSheet(null)}
-        onOpen={(step) => {
-          setSheet(null)
-          openToday(starterPath(step))
-        }}
-      />
+      </OnceOpened>
+      <OnceOpened open={aboutSource !== null}>
+        <SourceSheet open={aboutSource !== null} onClose={() => setAboutSource(null)} source={aboutSource?.key ?? null} name={aboutSource?.name} url={aboutSource?.url} loc={aboutSource?.loc} />
+      </OnceOpened>
+      <OnceOpened open={sheet === 'install'}>
+        <InstallSheet open={sheet === 'install'} onClose={() => setSheet(null)} />
+      </OnceOpened>
+      <OnceOpened open={sheet === 'full'}>
+        <FullTextSheet open={sheet === 'full'} onClose={() => setSheet(null)} quote={fullQuote} />
+      </OnceOpened>
+      <OnceOpened open={sheet === 'report'}>
+        <ReportSheet open={sheet === 'report'} onClose={() => setSheet(null)} quotes={reportQuotes} />
+      </OnceOpened>
+      <OnceOpened open={sheet === 'howfound'}>
+        <HowFoundSheet open={sheet === 'howfound'} onClose={() => setSheet(null)} res={howFound} />
+      </OnceOpened>
+      <OnceOpened open={sheet === 'starter'}>
+        <StarterSheet
+          open={sheet === 'starter'}
+          onClose={() => setSheet(null)}
+          onOpen={(step) => {
+            setSheet(null)
+            openToday(starterPath(step))
+          }}
+        />
+      </OnceOpened>
       {isNative() && (
         <Suspense fallback={null}>
           <NativeDevice lang={lang} content={content} go={goNative} />

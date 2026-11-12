@@ -1,7 +1,7 @@
 // The cards' names, notes and whether this build can draw them (the arrange and add lists, the long press's sheet).
 import type { Lang } from '../../../../../shared/api'
 import { hasLesson, LESSONS } from '../../../lessons/registry'
-import { mawaqifShown } from '../../daily/mawaqif/mawaqif-model'
+import { mawaqifShown } from '../../daily/mawaqif/mawaqif-shown'
 import { MAWAQIF } from '../../daily/mawaqif/strings-mawaqif'
 import { NAME_DAY } from '../../daily/names/strings-name-day'
 import { RAMADAN } from '../../daily/ramadan/strings-ramadan'

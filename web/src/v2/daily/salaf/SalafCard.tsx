@@ -10,7 +10,7 @@
 // (data/method2/web), the card shows too, in that language's words, with the Arabic saying always and its meaning
 // under it: HadeethEnc's own human words where it has the saying (card 35, attributed), else our translation marked
 // «ترجمة آلية». The Arabic card is unchanged, letter for letter.
-import { useMemo, useState } from 'react'
+import { lazy, useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { IcShare } from '../../reading/icons'
 import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafOfDay, salafParts, salafProofUrl, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
@@ -20,11 +20,14 @@ import { HADITH } from '../../hadith/strings'
 import { SALAF_LANGS, salafIn, useMethod2 } from '../../method2/m2-load'
 import type { Method2Salaf, Method2SalafCard } from '../../method2/m2-model'
 import { M2Mark } from '../../method2/M2Mark'
-import { SalafShareSheet } from './SalafShare'
 import { CardsSheet, MakeCardsButton } from '../../cards/CardsSheet'
 import { salafDeck } from '../../cards/decks'
 import { CompactCard, isCompact, SealQuote, useCardView } from '../../home/yourday/Card'
 import './salaf.css'
+import { OnceOpened, whenOnline } from '../../../lazy-screens'
+
+// «شارك» as an image loads when first opened (its drawing code; add-on 0072-add160 §ب12).
+const SalafShareSheet = lazy(whenOnline(() => import('./SalafShare').then((m) => ({ default: m.SalafShareSheet }))))
 
 const TITLE = 'من أقوال السلف'
 const SHAMELA = 'المكتبة الشاملة'
@@ -255,7 +258,9 @@ export function SalafCard() {
   return (
     <>
       <SalafCardView card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} tr={tr} />
-      <SalafShareSheet open={sharing} onClose={() => setSharing(false)} card={card} day={day} />
+      <OnceOpened open={sharing}>
+        <SalafShareSheet open={sharing} onClose={() => setSharing(false)} card={card} day={day} />
+      </OnceOpened>
       <CardsSheet open={cards} onClose={() => setCards(false)} deck={deck} />
     </>
   )

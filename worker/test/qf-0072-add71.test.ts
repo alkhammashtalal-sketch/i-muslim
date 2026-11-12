@@ -338,7 +338,7 @@ describe('the app side', () => {
     expect(read('web/.gitignore')).toMatch(/^public\/qcf\/$/m)
     const vite = read('web/vite.config.ts')
     expect(vite).toContain("globIgnores: ['**/qcf/**'")
-    expect(vite).toContain("fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })")
+    expect(vite).toContain("fs.rmSync(path.resolve(outDir, 'qcf'), { recursive: true, force: true })")
     expect(vite).toContain('noPageFonts,')
     expect(vite).not.toContain('QCF_IN_APP')
   })

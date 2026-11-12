@@ -7,7 +7,7 @@
 // - YourDayFoot: «+ أضف كرتًا» at the end of the home page, the one thing a reader who never arranges sees added; its
 //   sheet lists the hidden cards, each with its preview, and «رتّب يومك». Also the long press's sheet and the
 //   announcements for screen readers.
-import { useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
+import { lazy, useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { useI18n } from '../../../i18n'
 import { tapLight } from '../../../native/haptics'
@@ -20,7 +20,6 @@ import { SalafCard } from '../../daily/salaf/SalafCard'
 import { IcGrip, IcUp } from '../../daily/shortcuts/icons'
 import { shortcutsLook, ShortcutsSlot } from '../../daily/shortcuts/Shortcuts'
 import { AyahOfDay, HadithOfDay } from '../DayCard'
-import { ArrangeSheet } from './ArrangeSheet'
 import { CardViewCtx, type CardView } from './Card'
 import { knownCards, setOn, setSize, TOOL_CARDS, type CardId, type Entry } from './model'
 import { FastingCard, LessonCard, NextPrayerCard, QiblaCard, WeatherCard } from './NewCards'
@@ -29,6 +28,10 @@ import { HOME_CARDS } from './strings'
 import { cardAvailable, cardName } from './names'
 import { WirdCard } from '../../wird/WirdCard'
 import './yourday.css'
+import { OnceOpened, whenOnline } from '../../../lazy-screens'
+
+// «رتّب يومك» loads when first opened (add-on 0072-add160 §ب12).
+const ArrangeSheet = lazy(whenOnline(() => import('./ArrangeSheet').then((m) => ({ default: m.ArrangeSheet }))))
 
 const Ic = ({ children }: { children: ReactNode }) => (
   <svg className="yd-menu-ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -291,7 +294,9 @@ export function YourDayFoot() {
         </div>
       </Sheet>
 
-      <ArrangeSheet open={sheet === 'arrange'} onClose={() => setSheet(null)} />
+      <OnceOpened open={sheet === 'arrange'}>
+        <ArrangeSheet open={sheet === 'arrange'} onClose={() => setSheet(null)} />
+      </OnceOpened>
 
       <Sheet open={!!menu} onClose={() => setSheet(null)} title={menu ? cardName(menu, lang) : ''}>
         {menu && menuEntry && (

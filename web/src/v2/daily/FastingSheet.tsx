@@ -17,14 +17,10 @@ import { sepOf } from './arabic-marks'
 import { lineBeside, type Method2File } from '../method2/m2-model'
 import { useMethod2 } from '../method2/m2-load'
 import { M2Mark } from '../method2/M2Mark'
+import { FastMark } from './FastMark'
 
-/** The small mark of a day's kind, as in the calendar's cells and legend. */
-export function FastMark({ kind }: { kind: FastDay['kind'] }) {
-  if (kind === 'recommended') return <span className="dt-cal-dot is-legend" aria-hidden="true" />
-  if (kind === 'not') return <span className="dt-cal-mark is-not is-legend" aria-hidden="true" />
-  if (kind === 'single') return <span className="dt-cal-mark is-single is-legend" aria-hidden="true" />
-  return null
-}
+// The day's mark (FastMark.tsx: the date card shows it without this sheet's code; add-on 0072-add160 §ب12).
+export { FastMark }
 
 const quoteMarks = (lang: string, q: string) => (lang === 'ar' || lang === 'ur' ? `«${q}»` : lang === 'fr' ? `« ${q} »` : `“${q}”`)
 

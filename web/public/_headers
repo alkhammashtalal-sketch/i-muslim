@@ -26,3 +26,9 @@
 # credentials, nothing personal: open to any origin, as /sounds/* is.
 /mushaf/*
   Access-Control-Allow-Origin: *
+
+# The riwayat the Android app does not carry (add-on 0072-add160 §ب12; web/src/native/android/uthmani-paths.ts): the
+# texts, fonts and comparison files of /uthmani/, downloaded by the Android app (https://localhost) at the reader's
+# request and kept on the phone. Public files, no credentials, nothing personal: open to any origin, as /mushaf/* is.
+/uthmani/*
+  Access-Control-Allow-Origin: *

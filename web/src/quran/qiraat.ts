@@ -3,6 +3,7 @@ import recitations from '../config/qiraat-recitations.json'
 import linksDown from '../config/links-down.json'
 import { loadMushaf, MUSHAFS, mushafInfo, type MushafData, type MushafKey } from './uthmani'
 import { onRecitation, stop as stopHafs, getRecitation } from './recitation'
+import { uthmaniFetch } from './uthmani-fetch'
 
 // The qira'at in the reader (add-on 0072-add160 §ب2): the riwayat the King Fahd Complex publishes as text and font
 // (web/public/uthmani, scripts/ingest/qurancomplex-uthmani.mjs), grouped by their reader as the Complex's page «القراءات
@@ -56,7 +57,7 @@ function loadDiff(key: MushafKey, level: Level): Promise<DiffFile> {
   let p = diffs.get(id)
   if (!p) {
     const info = diffInfo(key, level)
-    p = fetch(`/uthmani/diff/${id}.json?v=${info?.v ?? ''}`).then(async (r) => {
+    p = uthmaniFetch(`/uthmani/diff/${id}.json?v=${info?.v ?? ''}`).then(async (r) => {
       // only JSON: a missing file is answered with the app's page (the Worker's single-page fallback)
       if (!r.ok || !/json/.test(r.headers.get('content-type') ?? '')) throw new Error(`diff ${id}: not here`)
       return (await r.json()) as DiffFile

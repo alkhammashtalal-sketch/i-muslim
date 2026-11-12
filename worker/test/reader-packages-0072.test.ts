@@ -391,8 +391,8 @@ describe('the packages\' files and their sources', () => {
   })
   it('the phone builds leave the 1439 package\'s files out of the app; no build carries page fonts', () => {
     const vite = read('web/vite.config.ts')
-    expect(vite).toContain("fs.rmSync(path.resolve(here, 'dist/mushaf/nashr')")
+    expect(vite).toContain("fs.rmSync(path.resolve(outDir, 'mushaf/nashr')")
     expect(vite).toContain('/^hafs-\\d+\\.jpg$/')
-    expect(vite).toContain("fs.rmSync(path.resolve(here, 'dist/qcf'), { recursive: true, force: true })")
+    expect(vite).toContain("fs.rmSync(path.resolve(outDir, 'qcf'), { recursive: true, force: true })")
   })
 })

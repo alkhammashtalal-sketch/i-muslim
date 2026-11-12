@@ -1,16 +1,17 @@
 // The place of a «أبلغ عن خطأ» report (reply 0033 §أ3), shared by the screens that open it: the reader's ayah sheet,
 // the answer's «عن المصدر», the hadith page; and the sources page's path.
-import type { Lang, Meaning, Quote, ReportPlace, SourceReportKind } from '../../../../shared/api'
+import type { Lang, Quote, ReportPlace, SourceReportKind } from '../../../../shared/api'
 import { displayRef } from '../../quran/format'
 import { REGISTRY_OF } from './registry'
+import { meaningSource, type ReportSource } from './meaning-source'
 
 export const NOTE_MAX = 500
-export const SOURCES_PATH = '/sources'
-/** «عن الترجمات» (add-on 0072-add160 §ج5), a daily screen (TodayView.tsx). */
-export const TRANSLATIONS_PATH = '/today/translations'
+// The two paths (paths.ts, read by App.tsx without the sources' registry; add-on 0072-add160 §ب12).
+export { SOURCES_PATH, TRANSLATIONS_PATH } from './paths'
 
-/** A source and its version, as a report names them. */
-export type ReportSource = { source: string; version?: string }
+// A source and its version, and an ayah's meaning's source (meaning-source.ts: the name card on the home page reads it
+// without the sources' registry; add-on 0072-add160 §ب12).
+export { meaningSource, type ReportSource }
 
 /** The place of a report, with what the form shows for it (the ayah's sura and number, the book's reference), and the
  *  source of a part that is not the place's own: an ayah's meaning outside Arabic is QuranEnc's translation with its
@@ -24,12 +25,6 @@ export function placeFor(loc: ReportLoc, kind: SourceReportKind | null): ReportP
   return { type: loc.type, id: loc.id, lang: loc.lang, source: s.source, ...(s.version ? { version: s.version } : {}) }
 }
 
-/** The source of an ayah's meaning in the reader's language, when it is not the ayah's own (KSU): QuranEnc's
- *  translation, with its version. The Ayat archive's Bengali and Malay and Sahih International are KSU's. */
-export function meaningSource(meaning: Meaning | null | undefined): Partial<Record<SourceReportKind, ReportSource>> | undefined {
-  if (!meaning?.source_key) return undefined
-  return { translation: { source: 'quranenc', ...(meaning.version ? { version: meaning.version } : {}) } }
-}
 
 /** The place of an answer's quoted text, for the «عن المصدر» sheet of `key` (an ayah or a book passage). */
 export function placeOfQuote(q: Pick<Quote, 'id' | 'ref' | 'meaning'>, key: string, lang: Lang): ReportLoc | undefined {
