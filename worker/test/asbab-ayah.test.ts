@@ -185,9 +185,9 @@ describe('offline: the app answers the section and its hadith pages as the Worke
     const r = (p: string) => offlineRoute(new URL(`https://x.test${p}`), [])
     expect(r('/api/asbab/93/3?lang=en')).toEqual({ kind: 'asbab', sura: 93, aya: 3, lang: 'en' })
     expect(r('/api/hadith/65351?lang=en')).toEqual({ kind: 'asbabHadith', id: '65351', lang: 'en' })
-    // Any other hadith page stays the network's, as before.
-    expect(r('/api/hadith/1751?lang=en')).toBeNull()
-    expect(r('/api/hadith/65351/quiz?lang=en')).toBeNull()
+    // Any other hadith page: the network's, and kept once read («بلا إنترنت», B11 of 1.3), its questions too.
+    expect(r('/api/hadith/1751?lang=en')).toEqual({ kind: 'kept' })
+    expect(r('/api/hadith/65351/quiz?lang=en')).toEqual({ kind: 'kept' })
   })
   it('rebuilt from one row per file: the same answers', async () => {
     const { env } = envWith(ROWS)

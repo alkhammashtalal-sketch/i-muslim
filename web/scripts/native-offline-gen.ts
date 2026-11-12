@@ -15,14 +15,18 @@ import { fileURLToPath } from 'node:url'
 import type { Env } from '../../worker/src/index'
 import { ADHKAR_CATEGORIES, ADHKAR_TRANSLATIONS, handleAdhkar, handleToolHadith } from '../../worker/src/adhkar'
 import { getAsbab } from '../../worker/src/asbab'
+import { getBook, listBooks } from '../../worker/src/library'
+import { nameEntry, namesList } from '../../worker/src/names-day'
 import { HADITH_LANGS } from '../../worker/src/hadith'
-import { ASBAB_INDEX } from '../../shared/asbab'
+import { ASBAB_ALL_IDS, ASBAB_INDEX } from '../../shared/asbab'
+import starterPath from '../src/config/starter-path.json'
 import { MEANING_LANGS, suraMeaningEntries } from '../../worker/src/meaning'
 import { getPassage } from '../../worker/src/passage'
 import { getQuarters } from '../../worker/src/quarters'
 import { getSura, listSuras } from '../../worker/src/reader'
 import { buildDb } from '../../worker/test/d1-sqlite'
 import names from '../../data/names.json'
+import namesDaily from '../../data/names-daily.json'
 import tasbih from '../../data/tasbih-after-prayer.json'
 import { reminderHadithIds } from '../src/native/reminders'
 import type { BundledAyah, BundledSura, OfflineManifest } from '../src/native/offline-data'
@@ -40,9 +44,45 @@ export function toolHadithIds(): string[] {
   for (const n of names.names as { sunnah?: { id: string } }[]) if (n.sunnah) ids.add(n.sunnah.id)
   ids.add(String(tasbih.id))
   for (const w of tasbih.words as { id: string | number }[]) ids.add(String(w.id))
+  // The lock screen's other narration of the tasbih (add-on 0072-add19 §3, hadith 6259), read by the tasbih page too.
+  if ((tasbih as { alt?: { id: string | number } }).alt) ids.add(String((tasbih as { alt: { id: string | number } }).alt.id))
   // The optional reminders' hadiths (add-on 0072-add30 §5), which their page reads by id.
   for (const id of reminderHadithIds()) ids.add(id)
   return [...ids].sort((a, b) => Number(a) - Number(b))
+}
+
+/** «بلا إنترنت» (B11 of 1.3): the reads the app's own screens make by fixed ids, which the app reads once in the
+ *  reader's languages with a connection and keeps (web/src/native/offline.ts ensureKept), `{lang}` for the language:
+ *  the hadith pages of «أذكار المواقف» (data/mawaqif.json), the calendar's occasions (data/calendar-events.json), the
+ *  lessons (web/src/lessons/*-data.json, their texts cut from these rows) and the reminders' pages, but those of «سبب
+ *  النزول» (in the app already); the hadiths of the names' cards (data/names-daily.json) not in the app; and the
+ *  stories of the starting path's steps (web/src/config/starter-path.json). */
+export function warmPaths(): string[] {
+  const ids = new Set<string>()
+  const grab = (rel: string, key: string) => {
+    for (const m of fs.readFileSync(path.join(ROOT, rel), 'utf8').matchAll(new RegExp(`"${key}"\\s*:\\s*"?(\\d{1,7})"?`, 'g'))) ids.add(m[1])
+  }
+  grab('data/mawaqif.json', 'hadith')
+  grab('data/calendar-events.json', 'hadith_id')
+  for (const f of fs.readdirSync(path.join(ROOT, 'web/src/lessons')).filter((f) => /-data\.json$/.test(f))) {
+    const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/lessons', f), 'utf8')) as { hadith?: Record<string, unknown> }
+    for (const id of Object.keys(d.hadith ?? {})) if (/^\d{1,7}$/.test(id)) ids.add(id)
+  }
+  for (const id of reminderHadithIds()) ids.add(id)
+  for (const id of ASBAB_ALL_IDS) ids.delete(id)
+  const steps = (starterPath.steps as { id: string }[]).map((s) => s.id)
+  // The names' cards read their evidence and duas from HadeethEnc by id (/api/adhkar/hadith), beside those in the app.
+  const tools = new Set(toolHadithIds())
+  const nameIds = new Set<string>()
+  for (const e of namesDaily.entries as { hadith?: string | null; duas?: { kind: string; id: string }[] }[]) {
+    if (e.hadith) nameIds.add(String(e.hadith))
+    for (const x of e.duas ?? []) if (x.kind === 'hadith') nameIds.add(String(x.id))
+  }
+  return [
+    ...[...ids].sort((a, b) => Number(a) - Number(b)).map((id) => `/api/hadith/${id}?lang={lang}`),
+    ...[...nameIds].filter((id) => !tools.has(id)).sort((a, b) => Number(a) - Number(b)).map((id) => `/api/adhkar/hadith/${id}?lang={lang}`),
+    ...steps.map((s) => `/api/starter/${s}/stories?lang={lang}`),
+  ]
 }
 
 /** The D1-shaped database: passages and suras (buildDb), then HadeethEnc's rows and categories, then the meanings'
@@ -137,7 +177,7 @@ export async function generate(out: string, log: (s: string) => void = console.l
   const env = offlineDb()
   log(`offline: database ready in ${((Date.now() - t0) / 1000).toFixed(1)} s`)
   fs.rmSync(out, { recursive: true, force: true })
-  for (const d of ['sura', 'adhkar', 'hadith', 'asbab']) fs.mkdirSync(path.join(out, d), { recursive: true })
+  for (const d of ['sura', 'adhkar', 'hadith', 'asbab', 'book', 'names/entry']) fs.mkdirSync(path.join(out, d), { recursive: true })
   const write = (rel: string, text: string) => fs.writeFileSync(path.join(out, rel), text)
 
   const suras = await listSuras(env)
@@ -145,6 +185,14 @@ export async function generate(out: string, log: (s: string) => void = console.l
   write('suras.json', JSON.stringify(suras))
   write('quarters.json', JSON.stringify(await getQuarters(env)))
   for (const s of suras) write(`sura/${s.n}.json`, JSON.stringify(await bundledSura(env, s.n, s.ayat)))
+  // The aqeedah books (B11 of 1.3): their list and each book's chapters, as /api/books and /api/book/:key return them.
+  const books = await listBooks(env)
+  write('books.json', JSON.stringify(books))
+  for (const b of books) {
+    const book = await getBook(env, b.key)
+    if (!book) throw new Error(`book ${b.key} is missing`)
+    write(`book/${b.key}.json`, JSON.stringify(book))
+  }
 
   const cats: string[] = []
   for (const c of ADHKAR_CATEGORIES) {
@@ -178,9 +226,19 @@ export async function generate(out: string, log: (s: string) => void = console.l
     asbabBytes += Buffer.byteLength(text)
   }
   const meanings = await meaningSizes(env, MEANING_LANGS)
-  const manifest: OfflineManifest = { built: new Date().toISOString(), suras: suras.length, adhkar: { categories: cats, langs: [...ADHKAR_LANGS] }, hadiths, langs: [...ADHKAR_LANGS], asbab: asbab.langs, meanings }
+  const manifest: OfflineManifest = { built: new Date().toISOString(), suras: suras.length, adhkar: { categories: cats, langs: [...ADHKAR_LANGS] }, hadiths, langs: [...ADHKAR_LANGS], asbab: asbab.langs, meanings, names: { epoch: namesDaily.epoch, cards: namesDaily.cards }, warm: warmPaths() }
   write('manifest.json', JSON.stringify(manifest))
   const largest = Object.entries(meanings).sort((a, b) => b[1] - a[1])[0]
+  // The names' cards and their list (B11), as the Worker returns them with the readings switched off: the readings
+  // reach the app from the server alone (web/src/v2/daily/names/name-day-api.ts), and are kept there once read.
+  const off = { NAMES_READINGS: 'off', NAMES_ENRICHED: 'off' } as unknown as Env
+  write('names/list.json', JSON.stringify(namesList(off)))
+  for (let n = 1; n <= namesDaily.cards; n++) {
+    const e = nameEntry(off, n)
+    if (!e) throw new Error(`name card ${n} is missing`)
+    write(`names/entry/${n}.json`, JSON.stringify(e))
+  }
+  log(`offline: ${books.length} aqeedah books, ${namesDaily.cards} name cards, ${manifest.warm?.length ?? 0} reads kept once online`)
   log(`offline: ${suras.length} suras, ${cats.length} adhkar categories × ${ADHKAR_LANGS.length} languages, ${hadiths.length} hadiths, in ${((Date.now() - t0) / 1000).toFixed(1)} s`)
   log(`offline: «سبب النزول» ${Object.keys(asbab.langs).length} hadiths, ${asbab.files.size} rows, ${(asbabBytes / 1024).toFixed(1)} KB`)
   log(`offline: meanings sizes for ${Object.keys(meanings).length} languages${largest ? `, the largest ${largest[0]} ${(largest[1] / 1e6).toFixed(1)} MB` : ''}`)

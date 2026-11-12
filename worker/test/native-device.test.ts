@@ -271,8 +271,9 @@ describe('offline: routes', () => {
     expect(r('/api/passage/quran:2:255?ml=fr')).toEqual({ kind: 'ayah', sura: 2, aya: 255, ml: 'fr' })
     expect(r('/api/passage/quran%3A2%3A255')).toEqual({ kind: 'ayah', sura: 2, aya: 255, ml: null })
     expect(r('/api/passage/aqeedah:usul:003')).toEqual({ kind: 'kept' })
-    expect(r('/api/books')).toEqual({ kind: 'kept' })
-    expect(r('/api/book/usul')).toEqual({ kind: 'kept' })
+    // The aqeedah books are in the app's copy since «بلا إنترنت» (B11 of 1.3).
+    expect(r('/api/books')).toEqual({ kind: 'bundled', rel: 'books.json' })
+    expect(r('/api/book/usul')).toEqual({ kind: 'bundled', rel: 'book/usul.json' })
     expect(r('/api/mukhtasar/2/255')).toEqual({ kind: 'kept' })
     expect(r('/api/adhkar/301?lang=fa')).toEqual({ kind: 'adhkar', cat: '301', lang: 'fa' })
     expect(r('/api/adhkar/hadith/10948?lang=en')).toEqual({ kind: 'hadith', id: '10948', lang: 'en' })

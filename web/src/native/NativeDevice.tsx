@@ -41,6 +41,12 @@ export const widgetPath = (url: string) => {
   return m ? `/${m[1].replace(/^\/+/, '')}${m[2] ?? ''}` : null
 }
 
+/** How long after start the kept reads are read (B11): after the first screen and its own reads. */
+const WARM_AFTER_MS = 20_000
+const warmKept = async (content: string) => {
+  for (const l of new Set([content, 'ar'])) if ((await offline?.ensureKept(l)) === 'partial') return
+}
+
 export function NativeDevice({ lang, content, go }: { lang: string; content: string; go: (path: string) => void }) {
   const now = useRef({ lang, content })
   useEffect(() => {
@@ -75,6 +81,14 @@ export function NativeDevice({ lang, content, go }: { lang: string; content: str
     void offline?.ensureMeanings(content)
   }, [content])
 
+  // «بلا إنترنت» (B11 of 1.3): the hadiths of «أذكار المواقف», the calendar, the lessons and the reminders, and the
+  // starting path's stories, read once in the content language and in Arabic (the lessons' own) and kept, a little
+  // after start so nothing at start waits for them (offline.ts ensureKept).
+  useEffect(() => {
+    const t = setTimeout(() => void warmKept(content), WARM_AFTER_MS)
+    return () => clearTimeout(t)
+  }, [content])
+
   useEffect(() => {
     requestWidgetSync()
   }, [lang, content])
@@ -98,6 +112,7 @@ export function NativeDevice({ lang, content, go }: { lang: string; content: str
       // Then «منبّه الفجر» with «الأذان مرة» takes a new edition of the short adhan, once (fajr-alarm.ts).
       void rescheduleAlerts(now.current.lang).then(() => refreshAlarmSoundNow(now.current.lang))
       void offline?.ensureMeanings(now.current.content)
+      void warmKept(now.current.content)
       void syncWidgets()
       noteLaunch()
       reviewMoment('days')

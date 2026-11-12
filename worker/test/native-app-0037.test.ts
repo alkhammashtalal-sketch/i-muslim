@@ -290,7 +290,8 @@ describe('6. the content language’s meanings: any network, size and progress, 
     expect(await routeBytes('tr')).toBe(0)
     const gen = read('web/scripts/native-offline-gen.ts')
     expect(gen).toContain('const meanings = await meaningSizes(env, MEANING_LANGS)')
-    expect(gen).toMatch(/langs: \[\.\.\.ADHKAR_LANGS\],( asbab: asbab\.langs,)? meanings \}/)
+    // (B11 of 1.3 adds the names' rotation and the kept reads after them.)
+    expect(gen).toMatch(/langs: \[\.\.\.ADHKAR_LANGS\],( asbab: asbab\.langs,)? meanings( \}|, names: )/)
   })
   it('the quiet line: mounted by NativeDevice in the app, its texts in the ten languages, no other figure', () => {
     for (const k of ['meaningsSaving', 'meaningsAsk', 'meaningsSaveNow', 'meaningsNotNow', 'meaningsSaved', 'meaningsLater', 'meaningsProgress'] as const) {

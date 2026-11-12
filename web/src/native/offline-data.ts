@@ -12,6 +12,10 @@
 //      (manifest.json `asbab`: id → languages), from which the section and the hadith page are answered.
 //   2. The reader's content language, downloaded once when it is chosen and kept (GET /api/meanings/:lang/:n): each
 //      ayah's meaning exactly as the ayah panel receives it (translator, version, footnotes, key).
+//   2b. Since «بلا إنترنت» (B11 of 1.3), in the app too: the aqeedah books' list and their chapters (250 KB), as
+//      /api/books and /api/book/:key return them (a segment's own sheet, /api/passage/aqeedah:…, is kept once read);
+//      and the names' 99 cards and their list, as /api/names/entry/:n and /api/names/list return them with the
+//      readings switched off: the readings reach the app from the server alone, and are kept once read.
 //   3. Whatever was read once with a connection, kept like the web's service worker keeps it (cache «reader-api»: the
 //      same routes, 800 entries, 60 days), plus the adhkar and their hadiths.
 //   4. Two kinds of web/public files the app carries and reads from the server first (reply 0037 §3.4;
@@ -41,6 +45,13 @@ export type OfflineManifest = {
   langs: string[]
   asbab?: Record<string, string[]>
   meanings?: Record<string, number>
+  /** The names' rotation (the daily names file's epoch and its number of cards), so the name of a day is known with
+   *  no connection (B11 of 1.3). */
+  names?: { epoch: string; cards: number }
+  /** The reads the app's own screens make by fixed ids (B11 of 1.3): the hadiths of «أذكار المواقف», the calendar's
+   *  occasions, the lessons and the reminders' pages, and the starting path's stories, each with `{lang}` for the
+   *  language. Read once in the reader's languages with a connection and kept (createOffline's ensureKept). */
+  warm?: string[]
 }
 /** One HadeethEnc row as /api/hadith/:id returns it (worker/src/hadith.ts toHadith); kept opaque here. */
 export type HadithRow = { id: string; lang: string } & Record<string, unknown>
@@ -59,8 +70,21 @@ export type OfflineRoute =
   /** «سبب النزول» under an ayah, and the page of one of its hadiths (reply 0036 §أ). */
   | { kind: 'asbab'; sura: number; aya: number; lang: string }
   | { kind: 'asbabHadith'; id: string; lang: string }
-  /** Kept when read, like the web's «reader-api» cache: other passages, the books, the mukhtasar. */
+  /** Kept when read, like the web's «reader-api» cache: other passages, the books, the mukhtasar; and since «بلا إنترنت»
+   *  (B11 of 1.3) the other static reads of the Worker: a hadith's page, its same-topic list and questions, the names'
+   *  cards and list, the starting path's stories, the prayer lesson's data, the translator's notes, al-Saʿdi's
+   *  translations, and the widgets' days. */
   | { kind: 'kept' }
+  /** The day's hadith (B11): the network, else what was kept for this same Riyadh day, else this day's row from the
+   *  widgets' days that were kept (GET /api/today/days, sixty days ahead). */
+  | { kind: 'today'; lang: string }
+  /** The aqeedah books' list and each book's chapters, and the names' cards and list (B11): the network, then what was
+   *  kept, then the app's copy (books.json, book/<key>.json, names/list.json, names/entry/<n>.json), as the Worker's
+   *  routes return them; the names' readings only from the server (kept once read), never in the app's copy. */
+  | { kind: 'bundled'; rel: string }
+  /** The name of the day (B11): the network, else what was kept for that day, else that day's card, kept or in the
+   *  app's copy (the rotation's rule, the manifest's `names`). */
+  | { kind: 'nameDay'; day: string }
   /** A file of web/public that the app carries (`rel`, its path there): the server's first, then kept, then the app's. */
   | { kind: 'file'; rel: string }
 
@@ -89,7 +113,22 @@ export function offlineRoute(url: URL, meaningLangs: readonly string[]): Offline
   m = p.match(/^\/api\/hadith\/(\d{1,7})$/)
   if (m && ASBAB_ALL_IDS.includes(m[1])) return { kind: 'asbabHadith', id: m[1], lang: q.get('lang') ?? 'ar' }
   // The service worker's own pattern (web/vite.config.ts «reader-api»), and the mukhtasar beside the ayah panel.
-  if (/^\/api\/(passage\/[^/]+|books|book\/[a-z]+|mukhtasar\/\d{1,3}\/\d{1,3})$/.test(p)) return { kind: 'kept' }
+  if (/^\/api\/books$/.test(p)) return { kind: 'bundled', rel: 'books.json' }
+  m = p.match(/^\/api\/book\/([a-z]{1,20})$/)
+  if (m) return { kind: 'bundled', rel: `book/${m[1]}.json` }
+  if (/^\/api\/(passage\/[^/]+|mukhtasar\/\d{1,3}\/\d{1,3})$/.test(p)) return { kind: 'kept' }
+  // «بلا إنترنت» (B11 of 1.3): the Worker's other static reads, kept when read: the page of any other hadith, its
+  // same-topic list and questions; the names; the starting path's stories; the prayer lesson; the translator's notes and
+  // al-Saʿdi's translations; the widgets' days. Never Quran Foundation's (/api/qf/*: six days at most, their terms).
+  if (/^\/api\/(hadith\/\d{1,7}(\/same-topic|\/quiz)?|starter\/[a-z]{2,20}\/stories|lessons\/prayers|translator-notes\/\d{1,3}\/\d{1,3}|saadi-tr\/\d{1,3}\/\d{1,3}|today\/days)$/.test(p)) return { kind: 'kept' }
+  if (/^\/api\/names\/list$/.test(p)) return { kind: 'bundled', rel: 'names/list.json' }
+  m = p.match(/^\/api\/names\/entry\/(\d{1,3})$/)
+  if (m) return { kind: 'bundled', rel: `names/entry/${Number(m[1])}.json` }
+  if (/^\/api\/today$/.test(p)) return { kind: 'today', lang: q.get('lang') ?? 'ar' }
+  if (/^\/api\/names\/day$/.test(p)) {
+    const day = q.get('day')
+    return day && /^\d{4}-\d{2}-\d{2}$/.test(day) ? { kind: 'nameDay', day } : { kind: 'kept' }
+  }
   const file = appFileOf(p)
   if (file) return { kind: 'file', rel: file }
   return null
@@ -202,3 +241,39 @@ export async function asbabFrom(sura: number, aya: number, lang: string, manifes
   }
   return { ayah: `quran:${sura}:${aya}`, items }
 }
+
+/** The Riyadh date (UTC+3, no daylight saving) of an instant, as the Worker's riyadhDay. */
+export const riyadhDayOf = (at: number) => new Date(at + 3 * 3600_000).toISOString().slice(0, 10)
+
+/** One day of GET /api/today/days (worker/src/hadith.ts): the hadith in brief, HadeethEnc's row in the language beside it. */
+export type DayBrief = { day: string; hadith: { id: string; text: string; grade: string | null; attribution: string | null; tr?: { lang: string; text: string } } | null }
+
+/** GET /api/today for `day` from the kept widgets' days (B11): the hadith the Worker gives that day, its Arabic text,
+ *  grade and attribution as served, and HadeethEnc's text in the reader's language beside it; null when that day is not
+ *  there. */
+export function todayFromDays(days: readonly DayBrief[] | undefined, day: string, lang: string): { day: string; hadith: HadithPairJson | null } | null {
+  const d = days?.find((x) => x.day === day)
+  if (!d) return null
+  if (!d.hadith) return { day, hadith: null }
+  const h = d.hadith
+  const ar: HadithRow = { id: h.id, lang: 'ar', text: h.text, grade: h.grade, attribution: h.attribution }
+  return { day, hadith: lang !== 'ar' && h.tr?.text && h.tr.lang === lang ? { ar, tr: { id: h.id, lang, text: h.tr.text } } : { ar } }
+}
+
+/** The card (1-based) of a Riyadh date by the names' rotation, as worker/src/names-day.ts nameDayIndex: days from the
+ *  epoch, mod the cards, never negative. */
+export function nameCardOfDay(day: string, epoch: string, cards: number): number {
+  const d = Math.round((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${epoch}T00:00:00Z`)) / 86_400_000)
+  return (((d % cards) + cards) % cards) + 1
+}
+
+/** GET /api/names/day?day= from a kept GET /api/names/entry/<n> of that day's card (worker/src/names-day.ts nameOfDay
+ *  and nameEntry): the same entry, readings and pair as the server sent with it, without its neighbours. */
+export function nameDayFromEntry(day: string, entry: Record<string, unknown>): Record<string, unknown> {
+  const { prev: _prev, next: _next, ...rest } = entry
+  return { day, ...rest }
+}
+
+/** The path of a kept read the app rebuilds an answer from (B11), as the Worker's route writes it. */
+export const apiPath = (rest: string) => `${API_PREFIX}${rest}`
+const API_PREFIX = '/api'
