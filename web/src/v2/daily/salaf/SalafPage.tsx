@@ -8,7 +8,7 @@ import { Screen } from '../Screen'
 import { SALAF_CARDS, salafDay, salafOfDay } from './salaf-model'
 import { SalafCardView } from './SalafCard'
 import { SALAF_TITLE, SalafShareSheet } from './SalafShare'
-import { CardsSheet } from '../../cards/CardsSheet'
+import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { salafDeck } from '../../cards/decks'
 
 export const salafOfPath = (path: string) => {
