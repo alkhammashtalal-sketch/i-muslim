@@ -29,6 +29,9 @@ export const foldArabic = (s: string) =>
  *  or Devanagari interface the Arabic reference keeps its digits, as quoted. Display only. */
 export const displayRef = (ref: string, lang: Lang) => (/^arab/.test(numberingSystem(lang)) ? digitsIn(ref, lang) : ref)
 
+/** 'ar' for a block of Arabic letters with no Latin in it (an ayah or a hadith quoted inside an English tafsir), so a
+ *  screen reader reads it in an Arabic voice (B8 of 1.3); nothing for any other text. */
+export const arabicBlockLang = (text: string) => (/[\u0621-\u064A]/.test(text) && !/[A-Za-z]/.test(text) ? 'ar' : undefined)
 /** «سورة البقرة» from a reference such as "البقرة: 255", for the cartouche on an ayah frame (Arabic in every language). */
 export const suraTitle = (ref: string) => `سورة ${ref.split(':')[0].trim()}`
 /** The ayah number of an id such as quran:2:255. */

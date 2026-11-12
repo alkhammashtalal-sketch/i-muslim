@@ -355,7 +355,7 @@ export function Cartouche({ children }: { children: ReactNode }) {
           <use href="#hf" transform="translate(178 18) scale(1.5)" />
         </g>
       </svg>
-      <span className="cartouche-name">{children}</span>
+      <span className="cartouche-name" lang="ar">{children}</span>
     </div>
   )
 }

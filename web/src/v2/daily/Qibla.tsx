@@ -94,6 +94,13 @@ export function Qibla() {
   const turn = heading != null && bearing != null ? turnBy(heading, bearing) : null
   const advice = turn == null ? null : Math.abs(turn) < 5 ? s.facing : turn > 0 ? s.turnRight : s.turnLeft
   const aligned = sensor === 'on' && turn != null && Math.abs(turn) < 5
+  // What a screen reader hears (B8 of 1.3: polite, not chatty): the advice once it has held for a second, so a hand
+  // trembling at the edge of 5° does not make it speak at every change; the line on the screen changes at once.
+  const [heard, setHeard] = useState<string | null>(null)
+  useEffect(() => {
+    const id = setTimeout(() => setHeard(sensor === 'on' ? advice : null), 1000)
+    return () => clearTimeout(id)
+  }, [advice, sensor])
   // One tap on entering the qibla; armed again only after more than 8° away.
   const armed = useRef(true)
   useEffect(() => {
@@ -134,8 +141,11 @@ export function Qibla() {
             <Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} />
             {sensor === 'on' && advice ? (
               <>
-                <p className={`dt-qibla-advice ${aligned ? 'dt-qibla-facing' : 'dt-qibla-turn'}`} aria-live="polite">
+                <p className={`dt-qibla-advice ${aligned ? 'dt-qibla-facing' : 'dt-qibla-turn'}`} aria-hidden="true">
                   {advice}
+                </p>
+                <p className="sr-only" aria-live="polite" data-testid="qibla-live">
+                  {heard}
                 </p>
                 <p className="dt-qibla-heading">{fill(s.headingNow, { d: num(Math.round(heading ?? 0) % 360, lang) })}</p>
                 {weakCalibration(accuracy) && (

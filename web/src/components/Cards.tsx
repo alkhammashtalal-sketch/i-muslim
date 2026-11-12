@@ -277,7 +277,7 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                 </MushafFrame>
                 {/* Rule 1 (CLAUDE.md §3): the reference under the text; then the light source line (V2 rule 1). */}
                 <div className="quote-meta">
-                  <span className="ref">{displayRef(q.ref, lang)}</span>
+                  <span className="ref" lang="ar">{displayRef(q.ref, lang)}</span>
                   <div className="quote-links">
                     <button type="button" className="text-link" onClick={() => onFullText(q)}>
                       {t.fullText}

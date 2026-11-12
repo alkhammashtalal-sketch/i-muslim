@@ -231,7 +231,11 @@ export function Names() {
                       <span className="nm-name" lang="ar" dir="rtl">
                         {e.name}
                       </span>
-                      <span className="nm-ref">{bookLabel(e.name)}</span>
+                      {/* A sura's Arabic name and its ayah, marked Arabic for the screen reader's voice; a line of the interface
+                          («في السنة», «ليس في …») keeps the page's language (B8 of 1.3). */}
+                      <span className="nm-ref" lang={((b) => (b.length && b.every((n) => n.quran && !n.sunnah) ? 'ar' : undefined))(bookNamesOf(e.name))}>
+                        {bookLabel(e.name)}
+                      </span>
                     </a>
                   </li>
                 ))}

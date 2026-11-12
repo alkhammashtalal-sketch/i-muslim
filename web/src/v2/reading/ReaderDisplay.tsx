@@ -1,4 +1,4 @@
-import { useEffect, useState, type KeyboardEvent } from 'react'
+import { createContext, useContext, useEffect, useState, type KeyboardEvent, type ReactNode } from 'react'
 import type { PassageResponse } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
 import { Mkp } from '../../components/Ornaments'
@@ -86,9 +86,9 @@ function MushafChoice() {
   }
   return (
     <section className="rd-section" aria-labelledby="rdd-mushaf-h">
-      <h3 className="rd-section-title" id="rdd-mushaf-h">
+      <SectionTitle id="rdd-mushaf-h">
         {s.mushafHeading}
-      </h3>
+      </SectionTitle>
       <p className="small rdd-hint">{s.mushafHint}</p>
       <div className="rdd-mushafs" role="radiogroup" aria-labelledby="rdd-mushaf-h" onKeyDown={move}>
         {MUSHAFS.map((m) => (
@@ -135,9 +135,9 @@ function TajweedSwitch() {
   return (
     <section className="rd-section" aria-labelledby="rdd-tajweed-h">
       <div className="rdd-switch-row">
-        <h3 className="rd-section-title" id="rdd-tajweed-h">
+        <SectionTitle id="rdd-tajweed-h">
           {s.switchLabel}
-        </h3>
+        </SectionTitle>
         <button type="button" role="switch" aria-checked={on} aria-labelledby="rdd-tajweed-h" className="rdd-switch" onClick={() => setTajweedColors(!on)} data-testid="tajweed-switch">
           <span className="rdd-switch-knob" aria-hidden="true" />
         </button>
@@ -145,7 +145,7 @@ function TajweedSwitch() {
       <p className="small rdd-hint">{s.switchHint}</p>
       {on && (
         <div className="rdd-tajweed-key" data-testid="tajweed-key">
-          <h4 className="rd-section-title">{s.keyTitle}</h4>
+          <SectionTitle sub>{s.keyTitle}</SectionTitle>
           <p className="small rdd-hint" data-testid="tajweed-riwaya">
             {s.keyRiwaya}
           </p>
@@ -186,9 +186,9 @@ function Preview({ sura, aya, d }: { sura: number; aya: number; d: ReaderDisplay
   const meaning = lang === 'ar' ? null : p.meaning ? { text: p.meaning.text, lang: p.meaning.lang } : p.text_en ? { text: p.text_en, lang: 'en' } : null
   return (
     <section className="rd-section rdd-preview ayah-sheet" aria-labelledby="rdd-preview-h" data-testid="display-preview">
-      <h3 className="rd-section-title" id="rdd-preview-h">
+      <SectionTitle id="rdd-preview-h">
         {s.preview}
-      </h3>
+      </SectionTitle>
       <p className="sacred sacred-reader rdd-preview-ayah" lang="ar" dir="rtl">
         <AyahEnd text={p.text}>
           <Mkp n={ayahDigits(ayahOf(p.id), d.digits)} size={Math.round(28 * d.quran)} />
@@ -208,6 +208,19 @@ function Preview({ sura, aya, d }: { sura: number; aya: number; d: ReaderDisplay
   )
 }
 
+/** The panel's section titles one level under its title: h2 on its own page (under the page's h1), h3 in the sheet
+ *  (under the sheet's h2), so the headings go down one step at a time (B8 of 1.3, axe's heading-order). */
+const TitleLevel = createContext<2 | 3>(3)
+function SectionTitle({ id, sub, children }: { id?: string; sub?: boolean; children: ReactNode }) {
+  const level = useContext(TitleLevel) + (sub ? 1 : 0)
+  const Tag = (level === 2 ? 'h2' : level === 3 ? 'h3' : 'h4') as 'h2' | 'h3' | 'h4'
+  return (
+    <Tag className="rd-section-title" id={id}>
+      {children}
+    </Tag>
+  )
+}
+
 /** «الخط والحجم»: the Mushaf's font (the Amiri family, or the King Fahd Complex's Uthmanic Hafs), the three sizes and the ayah markers' digits, each saved at
  *  once and seen at once on the page behind. `sura`/`aya`: the ayah of the preview (the one open, else al-Fatiha 2). */
 export function ReaderDisplayPanel({ sura = 1, aya = 2 }: { sura?: number; aya?: number }) {
@@ -219,9 +232,9 @@ export function ReaderDisplayPanel({ sura = 1, aya = 2 }: { sura?: number; aya?:
   return (
     <div className="rdd-panel" data-testid="reader-display">
       <section className="rd-section" aria-labelledby="rdd-font-h">
-        <h3 className="rd-section-title" id="rdd-font-h">
+        <SectionTitle id="rdd-font-h">
           {s.fontHeading}
-        </h3>
+        </SectionTitle>
         <p className="small rdd-hint">{s.fontHint}</p>
         <Chips<QuranFont>
           label={s.fontHeading}
@@ -243,9 +256,9 @@ export function ReaderDisplayPanel({ sura = 1, aya = 2 }: { sura?: number; aya?:
         <SizeRow id="rdd-tafsir" label={s.tafsirSize} steps={TEXT_STEPS} value={d.tafsir} onChange={(tafsir) => setDisplay({ tafsir })} />
       </section>
       <section className="rd-section" aria-labelledby="rdd-digits-h">
-        <h3 className="rd-section-title" id="rdd-digits-h">
+        <SectionTitle id="rdd-digits-h">
           {s.digitsHeading}
-        </h3>
+        </SectionTitle>
         <Chips<Digits>
           label={s.digitsHeading}
           value={d.digits}
@@ -294,7 +307,9 @@ export function ReaderDisplayPage() {
   return (
     <div className="rd-page">
       <PageHead title={DISPLAY[lang].title} onBack={() => (history.state?.muslimToday ? history.back() : navigate('/quran'))} />
-      <ReaderDisplayPanel />
+      <TitleLevel.Provider value={2}>
+        <ReaderDisplayPanel />
+      </TitleLevel.Provider>
     </div>
   )
 }

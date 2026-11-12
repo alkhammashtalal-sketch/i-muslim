@@ -322,7 +322,7 @@ let companion = null, lastPose = 'ready'
 let offscreen = false
 let gl = hasWebGL()
 // the canvas lives outside the re-rendered tree so the 3D scene is made once
-const canvasHost = h('div', { class: 'stage-canvas' }, h('canvas', { role: 'img', 'aria-label': 'رفيق الدرس' }))
+const canvasHost = h('div', { class: 'stage-canvas' }, h('canvas', { role: 'img' }))
 const app = h('div', { class: 'wrap' })
 // a swipe turns the steps both ways, as «السابق» and «التالي» do (add-on 0072-add54)
 const unswipe = attachSwipe(app, (k) => {
@@ -366,6 +366,8 @@ function render() {
   root.lang = state.lang
   root.dir = t.dir
 
+  // The companion's picture named in the reader's language (it was «رفيق الدرس» in every language: B8 of 1.3).
+  canvasHost.querySelector('canvas').setAttribute('aria-label', t.canvasAria(st.title[state.lang]))
   const stage = h('section', { class: gl ? 'stage' : 'stage no-gl', 'aria-label': t.canvasAria(st.title[state.lang]) },
     canvasHost,
     h('span', { class: 'cap', text: t.kicker[st.kicker] }),

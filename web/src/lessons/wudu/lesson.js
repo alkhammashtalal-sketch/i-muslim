@@ -624,7 +624,7 @@ let companion = null, lastPose = 'ready', reTexts = false
 let offscreen = false
 let gl = hasWebGL()
 // the canvas lives outside the re-rendered tree so the 3D scene is made once (as on the review page)
-const canvasHost = h('div', { class: 'stage-canvas' }, h('canvas', { role: 'img', 'aria-label': 'رفيق الدرس' }))
+const canvasHost = h('div', { class: 'stage-canvas' }, h('canvas', { role: 'img' }))
 const app = h('div', { class: 'wrap' })
 // a swipe turns the steps both ways, as «السابق» and «التالي» do (add-on 0072-add54): the next by the finger moving
 // right in Arabic, left in English; never past the first or the last step (go() keeps to them)
@@ -694,6 +694,8 @@ function render() {
   for (const v of Object.values(VIEW)) v.host.classList.toggle('no-gl', !gl)
   stopAudio()
 
+  // The companion's picture named in the reader's language (it was «رفيق الدرس» in every language: B8 of 1.3).
+  canvasHost.querySelector('canvas').setAttribute('aria-label', t.canvasAria(st.title[state.lang]))
   const stage = h('section', { class: gl ? 'stage' : 'stage no-gl', 'aria-label': t.canvasAria(st.title[state.lang]) },
     canvasHost,
     h('span', { class: 'cap', text: t.kicker[kickerOf(state.step)] }),
