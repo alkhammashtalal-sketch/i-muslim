@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import type { ErrorResponse } from '../../../shared/api'
 import { USE_MOCK } from '../api/client'
 import { useI18n } from '../i18n'
+import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 
 // From Cards.tsx (which re-exports it; add-on 0072-add160 §ب12): the answer's other cards load with their file when a
 // question is first answered, but this one, «تعذّر الاتصال» and the limits, is in the app's first code, so it shows
@@ -21,7 +22,10 @@ export function ErrorCard({
   onRetry?: () => void
   suggestions?: ReactNode
 }) {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
+  // «بلا إنترنت» (B11 of 1.3): with no connection, one calm line in place of «تعذّر الاتصال», and the button to ask
+  // again once it is back.
+  const away = code === 'network' && isOffline()
   const msg = {
     network: t.errConnection,
     rate_limited: t.errRateLimited,
@@ -32,13 +36,13 @@ export function ErrorCard({
     server: t.errServer,
   }[code]
   return (
-    <article className="card" role="alert">
+    <article className="card" role={away ? 'status' : 'alert'} data-testid={away ? 'offline-line' : undefined}>
       {USE_MOCK && (
         <div className="badges">
           <DemoBadge />
         </div>
       )}
-      <p className="card-body-strong">{msg}</p>
+      <p className="card-body-strong">{away ? OFFLINE_LINE[lang].connect : msg}</p>
       {(code === 'network' || code === 'server') && onRetry && (
         <button type="button" className="btn" onClick={onRetry}>
           {t.retry}

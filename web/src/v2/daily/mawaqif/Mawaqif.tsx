@@ -8,6 +8,7 @@ import { useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
 import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
+import { isOffline, OFFLINE_LINE } from '../../../offline-line/strings'
 import { TrSourceLine } from '../ToolParts'
 import { trSource, withMethod2 } from '../tr-source'
 import { useMethod2 } from '../../method2/m2-load'
@@ -83,7 +84,11 @@ function FullHadith({ item }: { item: MawaqifItem }) {
   return (
     <details className="mq-full" onToggle={(e) => setOpen((e.currentTarget as HTMLDetailsElement).open)} data-testid="mq-full">
       <summary>{s.full}</summary>
-      {h === 'failed' ? (
+      {h === 'failed' && isOffline() ? (
+        <p className="tool-note" data-testid="offline-line">
+          {OFFLINE_LINE[lang].connect}
+        </p>
+      ) : h === 'failed' ? (
         <p className="tool-note">
           {s.failed}{' '}
           <button type="button" className="text-link" onClick={() => setTries((n) => n + 1)}>

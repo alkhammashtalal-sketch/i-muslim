@@ -2801,5 +2801,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "نوی مسلمان: لنډ ګامونه او د لومړیو {n} ورځو پلان"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "دا به د انټرنېټ سره د نښلېدو پر مهال ښکاره شي."
  }
 }

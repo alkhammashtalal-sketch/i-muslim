@@ -2791,5 +2791,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "มุสลิมใหม่: ขั้นตอนสั้นๆ และแผนสำหรับ {n} วันแรก"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "ข้อมูลนี้จะแสดงเมื่อคุณเชื่อมต่ออินเทอร์เน็ต"
  }
 }

@@ -2900,5 +2900,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Người Muslim mới: những bước ngắn và kế hoạch cho {n} ngày đầu"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Nội dung này sẽ hiện khi bạn có kết nối mạng."
  }
 }

@@ -2802,5 +2802,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "موسڵمانی نوێ: هەنگاوی کورت و پلانێک بۆ {n} ڕۆژی یەکەم"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "ئەمە کاتێک پەیوەندیت بە ئینتەرنێتەوە هەبێت دەردەکەوێت."
  }
 }

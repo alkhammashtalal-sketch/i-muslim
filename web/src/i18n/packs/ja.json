@@ -2786,5 +2786,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "新しいムスリム：短いステップと最初の{n}日間のプラン"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "インターネットに接続すると表示されます。"
  }
 }

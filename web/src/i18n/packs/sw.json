@@ -2853,5 +2853,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muislamu mpya: hatua fupi na mpango wa siku {n} za kwanza"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Hii huonekana unapounganishwa na intaneti."
  }
 }

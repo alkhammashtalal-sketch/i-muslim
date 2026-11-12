@@ -2845,5 +2845,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Novi musliman: kratki koraci i plan za prvih {n} dana"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Ovo se prikazuje kada ste povezani na internet."
  }
 }
