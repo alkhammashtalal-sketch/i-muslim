@@ -62,6 +62,9 @@ public class WidgetRenderTest {
             save(p, "nameLarge", d, t, 364, 382, 1, "name-large-p2-" + lang);
             save(p, "salafMedium", d, t, 364, 170, 0, "salaf-medium-" + lang);
             save(p, "salafLarge", d, t, 364, 382, 0, "salaf-large-" + lang);
+            // Decision 30: the ayah and the hadith of the day, large.
+            save(p, "ayahLarge", d, t, 364, 382, 0, "ayah-large-" + lang);
+            save(p, "hadithLarge", d, t, 364, 382, 0, "hadith-large-" + lang);
             // The quiet card on the sky (no data yet).
             save(p, "next", null, t, 170, 170, 0, "quiet-small-" + lang);
             save(p, "times", null, t, 364, 382, 0, "quiet-large-" + lang);

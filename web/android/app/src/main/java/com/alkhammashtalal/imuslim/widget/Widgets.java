@@ -36,7 +36,7 @@ import org.json.JSONObject;
  */
 public final class Widgets {
 
-    static final String[] KINDS = { "next", "times", "date", "ayah", "hadith", "tasbih", "adhkar", "mawaqif", "nameSmall", "nameMedium", "nameLarge", "salafMedium", "salafLarge" };
+    static final String[] KINDS = { "next", "times", "date", "ayah", "hadith", "tasbih", "adhkar", "mawaqif", "nameSmall", "nameMedium", "nameLarge", "salafMedium", "salafLarge", "ayahLarge", "hadithLarge" };
     static final int[] TAPS = { R.id.tap0, R.id.tap1, R.id.tap2, R.id.tap3, R.id.tap4, R.id.tap5, R.id.tap6, R.id.tap7 };
     static final int[] BOXES = { R.id.tap_box0, R.id.tap_box1, R.id.tap_box2, R.id.tap_box3, R.id.tap_box4, R.id.tap_box5, R.id.tap_box6, R.id.tap_box7 };
 
@@ -54,6 +54,10 @@ public final class Widgets {
                 return MuslimWidget.Ayah.class;
             case "hadith":
                 return MuslimWidget.Hadith.class;
+            case "ayahLarge":
+                return MuslimWidget.AyahLarge.class;
+            case "hadithLarge":
+                return MuslimWidget.HadithLarge.class;
             case "tasbih":
                 return MuslimWidget.Tasbih.class;
             case "adhkar":
