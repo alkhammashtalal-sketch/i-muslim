@@ -1952,7 +1952,10 @@
   "wordsPending": "Čeka izvor",
   "wordsNote": "Ispod svake riječi njeno značenje na vašem jeziku, zatim značenje cijelog ajeta iz priznatog prijevoda.",
   "close": "Zatvori",
-  "tasbihUnit": "{n} tesbiha"
+  "tasbihUnit": "{n} tesbiha",
+  "hisnLabel": "Značenje zikra",
+  "hisnBook": "Hisnul-muslim",
+  "humanTr": "Preveli ljudi"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",
@@ -2345,7 +2348,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Fotografija: sedžda na sedam dijelova tijela",
   "sources.photo-lesson-prayer-sujud.take": "Stvarna fotografija ispod koraka „Sedžda“ u lekciji o namazu, izrezana na osobu na sedždi",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, preko Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, preko Wikimedia Commons",
+  "sources.islamhouse.take": "Hisnul-muslim na vašem jeziku, u prijevodu ljudi: značenje svakog zikra ispod arapskog teksta, gdje se njegove riječi poklapaju s našim",
+  "sources.islamhouse.terms": "Njihova pisana politika dozvoljava ponovno objavljivanje, i u aplikacijama, bez prethodne dozvole, uz uslove, među kojima: tekst se ne mijenja; izvor se navodi s prevodiocem ili izdavačem; verzija se čuva i ažurira; i nema neprikladnih reklama uz Kur’an i hadis."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Izvori i zahvale",

@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/ha.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/ha/ha_garkuwan_musulmi.docx.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2781708, https://islamhouse.com/ha/books/2781708/.",
+ "lang": "ha",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/ha/ha_garkuwan_musulmi.docx.txt",
+ "rows": [
+  {
+   "key": "3492",
+   "text": "Allah ya yi maka guziri da takawa, ya gafarta maka zunubanka, ya saukake alhari a gare ka a duk in da kake.",
+   "line": 909,
+   "arLine": 908
+  },
+  {
+   "key": "3504",
+   "text": "Da sunan Allah, ga Allah kadai na dogara, kuma babu wata dabara ko karfi sai ga Allah.",
+   "line": 166,
+   "arLine": 165
+  },
+  {
+   "key": "4828",
+   "text": "Dukkan godiya ta tabbata ga Allah godiya mai yawa tsarkakakka mecike da albarka a ciki ba ta da iyaka kuma ba yankewa, kuma ba mai barin Allah Ubangijin mu.",
+   "line": 783,
+   "arLine": 782
+  },
+  {
+   "key": "4949",
+   "text": "Allah ne mai isar mana, kuma madalla da shi abin dogaro.",
+   "line": 580,
+   "arLine": 579
+  },
+  {
+   "key": "5431",
+   "text": "Dukkan godiya ta tabbata ga Allah wanda ya ciyar da ni wannan kuma ya azurta ni shi ba tare da wata dabara ba, kuma ba da karfi ba.",
+   "line": 781,
+   "arLine": 780
+  },
+  {
+   "key": "5884",
+   "text": "YaAllah ka wadatar da ni da abin da ka halatta ga barin abin da ka haramta, kuma ka wadatar da ni da falalarka ga barin waninka.",
+   "line": 609,
+   "arLine": 608
+  },
+  {
+   "key": "6015",
+   "text": "Ubangiji abin tsarkakewa, mai kubuta daga dukkan abin da bai kamace da shi ba, Ubangijin mala’iku da jibirilu.",
+   "line": 240,
+   "arLine": 239
+  },
+  {
+   "key": "65511",
+   "text": "Kishi ya tafi, kuma jijiyoyi sun bude, lada kuma ya tabbata da izinin Allah.",
+   "line": 767,
+   "arLine": 766
+  },
+  {
+   "key": "8294",
+   "text": "ina neman tsarin Allah mai girma, da fuskarsa mai alfarma, da na mulkin sa dadadde daga shaitan la'ananne.",
+   "line": 184,
+   "arLine": 183
+  },
+  {
+   "key": "morning:3008",
+   "text": "Mun wayi gari, kuma mulki ya wayi gari yana mai tabbata ga Allah, dukkan yabo ya tabbata ga Allah babu abin bauta da cancanta sai shi, shi kadai ba shi da abokin tarayya agare shi, mulki na sane kuma yabo na sane kuma shi akan komai mai iko ne. Ya Ubangiji ina rokonka alherin da ke cikin wannan ranar, kuma da alherin dake bayan ta, kuma ina neman tsarinka daga sharrin dake cikin wannan ranar da sharrin dake bayan ta. Ubangiji ina neman tsarinka da ka kareni daga kasala da kuma mumunan tsufa.Ya Ubangiji ina neman tsarinka daga azabar wuta da kuma azabar kabari.",
+   "line": 407,
+   "arLine": 406
+  },
+  {
+   "key": "mq:calamity-0",
+   "text": "Lalle mu na Allah ne, kuma lalle mu gareshi za mu koma. Ya Allah Ubangiji! Ka sakanka mini a masifar nan ta wa, ka mayar min da mafi alherinta.",
+   "line": 672,
+   "arLine": 671
+  },
+  {
+   "key": "mq:debt-0",
+   "text": "YaAllah ka wadatar da ni da abin da ka halatta ga barin abin da ka haramta, kuma ka wadatar da ni da falalarka ga barin waninka.",
+   "line": 609,
+   "arLine": 608
+  },
+  {
+   "key": "mq:fasting-2",
+   "text": "Kishi ya tafi, kuma jijiyoyi sun bude, lada kuma ya tabbata da izinin Allah.",
+   "line": 767,
+   "arLine": 766
+  },
+  {
+   "key": "mq:fasting-3",
+   "text": "Ya Allah ka azurta su da masu azumi awajen buda baki, kuma ka azurta su da nagargun bayi da su ci abincinsu, kuma Allah ya sa mala’iku su yi muku atddu’a.",
+   "line": 796,
+   "arLine": 795
+  },
+  {
+   "key": "mq:food-2",
+   "text": "Dukkan godiya ta tabbata ga Allah wanda ya ciyar da ni wannan kuma ya azurta ni shi ba tare da wata dabara ba, kuma ba da karfi ba.",
+   "line": 781,
+   "arLine": 780
+  },
+  {
+   "key": "mq:food-3",
+   "text": "Dukkan godiya ta tabbata ga Allah godiya mai yawa tsarkakakka mecike da albarka a ciki ba ta da iyaka kuma ba yankewa, kuma ba mai barin Allah Ubangijin mu.",
+   "line": 783,
+   "arLine": 782
+  },
+  {
+   "key": "mq:food-6",
+   "text": "Ya Allah Ubangiji! Ka sanya mana albarka a cikinsa kuma ka kara mana shi.",
+   "line": 777,
+   "arLine": 776
+  },
+  {
+   "key": "mq:food-7",
+   "text": "Ya Allah Ubangijin mu! Ka sanya musu albarka a cikin duk abinda ka azurta su da shi, kuma ka gafarta musu ka yi musu rahama.",
+   "line": 788,
+   "arLine": 787
+  },
+  {
+   "key": "mq:home-1",
+   "text": "Da sunan Allah, ga Allah kadai na dogara, kuma babu wata dabara ko karfi sai ga Allah.",
+   "line": 166,
+   "arLine": 165
+  },
+  {
+   "key": "mq:iftar-0",
+   "text": "Kishi ya tafi, kuma jijiyoyi sun bude, lada kuma ya tabbata da izinin Allah.",
+   "line": 767,
+   "arLine": 766
+  }
+ ]
+}

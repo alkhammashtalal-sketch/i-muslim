@@ -1973,7 +1973,10 @@
   "wordsPending": "Ana jiran majiya",
   "wordsNote": "A ƙarƙashin kowace kalma ma'anarta da harshenka, sannan ma'anar ayar gaba ɗaya daga fassarar da aka amince da ita.",
   "close": "Rufe",
-  "tasbihUnit": "tasbihi {n}"
+  "tasbihUnit": "tasbihi {n}",
+  "hisnLabel": "Ma’anar zikiri",
+  "hisnBook": "Garkuwar Musulmi",
+  "humanTr": "Fassarar mutane"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",
@@ -2363,7 +2366,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Hoto: sujada a kan gaɓoɓi bakwai",
   "sources.photo-lesson-prayer-sujud.take": "Haƙiƙanin hoto a ƙarƙashin matakan «Sujada» a darasin sallah, an yanke shi zuwa mai sujada",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, ta hanyar Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, ta hanyar Wikimedia Commons",
+  "sources.islamhouse.take": "Garkuwar Musulmi da harshenka, fassarar mutane: ma’anar kowane zikiri a ƙarƙashin rubutunsa na Larabci, inda kalmominsa suka dace da namu",
+  "sources.islamhouse.terms": "Rubutacciyar manufarsu ta halatta sake wallafawa, har a manhajoji, ba tare da izini tun farko ba, bisa sharuɗɗa, daga ciki: ba a canza rubutun ba; ana ambaton tushe tare da mai fassara ko mawallafi; ana adana sigar kuma a sabunta ta; kuma babu tallace-tallacen da ba su dace ba kusa da Alƙur’ani da hadisi."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Majiyoyi da godiya",

@@ -1920,7 +1920,10 @@
   "pageN": "പേജ് {n}",
   "wordsPending": "സ്രോതസ്സിനായി കാത്തിരിക്കുന്നു",
   "wordsNote": "ഓരോ വാക്കിനും താഴെ നിങ്ങളുടെ ഭാഷയിൽ അതിന്റെ അർത്ഥം, പിന്നെ അംഗീകൃത വിവർത്തനത്തിൽ നിന്ന് ആയത്തിന്റെ മുഴുവൻ അർത്ഥം.",
-  "close": "അടയ്ക്കുക"
+  "close": "അടയ്ക്കുക",
+  "hisnLabel": "ദിക്റിന്റെ അർത്ഥം",
+  "hisnBook": "ഹിസ്നുൽ മുസ്‌ലിം",
+  "humanTr": "മനുഷ്യർ വിവർത്തനം ചെയ്തത്"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "നിങ്ങളുടെ ഗ്രാഹ്യം പരിശോധിക്കുക",
@@ -2310,7 +2313,9 @@
   "sources.photo-lesson-prayer-sujud.name": "ചിത്രം: ഏഴ് അവയവങ്ങളിൽ സുജൂദ്",
   "sources.photo-lesson-prayer-sujud.take": "നമസ്കാര പാഠത്തിൽ «സുജൂദ്» എന്ന ഘട്ടത്തിന് താഴെയുള്ള യഥാർത്ഥ ചിത്രം, സുജൂദ് ചെയ്യുന്നയാൾ വരെ മുറിച്ചത്",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons വഴി"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons വഴി",
+  "sources.islamhouse.take": "നിങ്ങളുടെ ഭാഷയിൽ ഹിസ്നുൽ മുസ്‌ലിം, മനുഷ്യർ വിവർത്തനം ചെയ്തത്: വാക്കുകൾ നമ്മുടേതുമായി ഒത്തുവരുന്ന ഓരോ ദിക്റിന്റെയും അർത്ഥം അതിന്റെ അറബി പാഠത്തിനു താഴെ",
+  "sources.islamhouse.terms": "അവരുടെ എഴുതപ്പെട്ട നയം മുൻകൂർ അനുമതിയില്ലാതെ, ആപ്പുകളിലുൾപ്പെടെ, പുനഃപ്രസിദ്ധീകരണം അനുവദിക്കുന്നു, ചില വ്യവസ്ഥകളോടെ: പാഠം മാറ്റരുത്; വിവർത്തകനോടോ പ്രസാധകനോടോ ഒപ്പം ഉറവിടം പരാമർശിക്കണം; പതിപ്പ് സൂക്ഷിക്കുകയും പുതുക്കുകയും വേണം; ഖുർആനിനും ഹദീസിനും അരികിൽ അനുചിതമായ പരസ്യങ്ങൾ പാടില്ല."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "സ്രോതസ്സുകളും നന്ദിയും",

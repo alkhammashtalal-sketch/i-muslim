@@ -1937,7 +1937,10 @@
   "wordsPending": "Ожидает источника",
   "wordsNote": "Под каждым словом — его смысл на вашем языке, затем смысл всего аята из одобренного перевода.",
   "close": "Закрыть",
-  "tasbihUnit": "тасбих: {n}"
+  "tasbihUnit": "тасбих: {n}",
+  "hisnLabel": "Смысл зикра",
+  "hisnBook": "Крепость мусульманина",
+  "humanTr": "Перевели люди"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Проверьте своё понимание",
@@ -2333,7 +2336,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Фотография: земной поклон на семи частях тела",
   "sources.photo-lesson-prayer-sujud.take": "Настоящая фотография под шагами «Земной поклон» в уроке молитвы, обрезанная до совершающего поклон",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, через Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, через Wikimedia Commons",
+  "sources.islamhouse.take": "«Крепость мусульманина» на вашем языке, в переводе людей: смысл каждого зикра под его арабским текстом, там, где его слова совпадают с нашими",
+  "sources.islamhouse.terms": "Их письменная политика разрешает перепубликацию, в том числе в приложениях, без предварительного разрешения, на условиях, среди которых: текст не изменяется; источник указывается вместе с переводчиком или издателем; версия сохраняется и обновляется; и рядом с Кораном и хадисами нет неподобающей рекламы."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Источники и благодарности",

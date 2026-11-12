@@ -421,9 +421,22 @@ export async function audit(opts = {}) {
   const CATS = new Set(catsSrc ? catsSrc[1].match(/\d+/g) : [])
   if (!hd) T.skip('adhkar', 'data/processed/hadith.jsonl absent')
   else {
+    // Decision 15 of 1.3: the dhikr's meaning from Hisn al-Muslim (IslamHouse) where its Arabic matched
+    // (data/hisn-meanings/<code>.json, web/src/v2/daily/adhkar/hisn.tsx): a dhikr of the two lists by its boxes
+    // («part:id», every box it has), one of the other categories by its id, an item of «أذكار المواقف» by
+    // «mq:<situation>-<index>».
+    const hisn = Object.fromEntries(
+      NON_AR.map((l) => {
+        const f = P('data/hisn-meanings', `${l}.json`)
+        return [l, has(f) ? readJson(f).rows : {}]
+      }),
+    )
+    const split = readJson(P('data/adhkar-split.json'))
+    const boxes = new Map(split.items.filter((x) => !x.quran).map((x) => [x.id, x.parts.map((p) => `${p}:${x.id}`)]))
+    const hisnHas = (l, id) => l !== 'ar' && (!!hisn[l][id] || (boxes.has(id) && boxes.get(id).every((k) => !!hisn[l][k])))
     const dhikr = [...arRows].filter(([, a]) => a.cats.some((c) => CATS.has(c)) && !a.weak).map(([id]) => id)
     for (const id of dhikr) {
-      each('adhkar', 'meaning', 1, (l) => (hasTr(l, id) ? 'human' : 'arabicOnly'))
+      each('adhkar', 'meaning', 1, (l) => (hasTr(l, id) || hisnHas(l, id) ? 'human' : 'arabicOnly'))
       const a = arRows.get(id)
       each('adhkar', 'grade', 1, (l) => lineCls(l, a, hasTr(l, id) ? trOf(l, id) : null) ?? 'arabicOnly')
     }
@@ -435,9 +448,8 @@ export async function audit(opts = {}) {
       }),
     )
     for (const s of mawaqif.situations)
-      for (const st of s.stages)
-        for (const it of st.items) {
-          each('adhkar', 'mawaqif', 1, (l) => (hasTr(l, it.hadith) ? 'human' : 'arabicOnly'))
+      for (const [i, it] of s.stages.flatMap((st) => st.items).entries()) {
+          each('adhkar', 'mawaqif', 1, (l) => (hasTr(l, it.hadith) || (l !== 'ar' && !!hisn[l][`mq:${s.id}-${i}`]) ? 'human' : 'arabicOnly'))
           each('adhkar', 'mawaqifGrade', 1, (l) => lineCls(l, it, mqTr[l][String(it.hadith)] ?? null) ?? 'arabicOnly')
           if (it.note) each('adhkar', 'mawaqif', 1, () => 'arabicOnly')
         }

@@ -2068,7 +2068,10 @@
   "pageN": "Página {n}",
   "wordsPending": "Aguardando a fonte",
   "wordsNote": "Abaixo de cada palavra o seu significado no seu idioma, depois o significado do versículo inteiro da tradução aprovada.",
-  "close": "Fechar"
+  "close": "Fechar",
+  "hisnLabel": "Significado do dhikr",
+  "hisnBook": "A fortificação do muçulmano",
+  "humanTr": "Traduzido por pessoas"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifique a sua compreensão",
@@ -2461,7 +2464,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Foto: a prostração sobre as sete partes",
   "sources.photo-lesson-prayer-sujud.take": "Uma foto real sob os passos «Prostração» na lição da oração, recortada no homem que se prostra",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
+  "sources.islamhouse.take": "A fortificação do muçulmano na sua língua, traduzida por pessoas: o significado de cada dhikr sob o seu texto árabe, onde as suas palavras coincidem com as nossas",
+  "sources.islamhouse.terms": "A sua política escrita permite republicar, também em aplicações, sem permissão prévia, sob condições, entre elas: o texto inalterado; a fonte citada com o tradutor ou o editor; a versão mantida e atualizada; e nenhum anúncio inadequado junto do Alcorão e do hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Fontes e agradecimentos",

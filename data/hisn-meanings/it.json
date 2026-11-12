@@ -1,0 +1,240 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2829400, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "it",
+ "source": {
+  "item": 2829400,
+  "url": "https://islamhouse.com/it/books/2829400/",
+  "title": "La fortezza del Musulmano-Raccolta di invocazioni tratte dal Qur'an e dalla Sunnahh",
+  "by": null,
+  "file": "it-fortezza-del-musulmano-finale.docx",
+  "fileUrl": "https://d1.islamhouse.com/data/it/ih_books/single/it-fortezza-del-musulmano-finale.docx",
+  "version": "2020-05-28",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "O Allāh, distanzia fra me e i miei peccati come hai distanziato fra l’Oriente e l’Occidente. O Allāh, purificami dai miei peccati così come la veste bianca viene purificata dalla sporcizia. O Allāh, lavami dai miei peccati con la neve, l'acqua e la grandine.",
+   "hisn": 27
+  },
+  "3104": {
+   "text": "O Allāh, distanzia fra me e i miei peccati come hai distanziato fra l’Oriente e l’Occidente. O Allāh, purificami dai miei peccati così come la veste bianca viene purificata dalla sporcizia. O Allāh, lavami dai miei peccati con la neve, l'acqua e la grandine.",
+   "hisn": 27
+  },
+  "3492": {
+   "text": "Possa Allah dotarti il timore [Suo] come provvista, [possa Egli] perdonare i tuoi peccati e facilitarti tutto il bene, ovunque tu sia.",
+   "hisn": 213
+  },
+  "3504": {
+   "text": "Nel nome di Allāh, mi affido ad Allāh, non c’è alcuna potenza nè forza se non quella [che proviene] da Allāh.",
+   "hisn": 16
+  },
+  "3518": {
+   "text": "O Allāh aiutami a ricordarTi, a ringraziarTi e a compiere il culto per Tenel modo migliore.",
+   "hisn": 59
+  },
+  "3578": {
+   "text": "Mi rifugio in Allāh da Satana [il ribelle], il lapidato.",
+   "hisn": 193
+  },
+  "4828": {
+   "text": "[Tutta la] lode è per Allāh, una lode immensa, buona, infinitamente abbondante ed in aumento; [una lode] che non basta mai, alla quale non faremo mai addio e [una lode] di cui non si può fare a meno, o nostro Signore!",
+   "hisn": 181
+  },
+  "4949": {
+   "text": "Ci basta Allāh ed Egli è il migliore fiduciario.",
+   "hisn": 128
+  },
+  "5431": {
+   "text": "[Tutta la] lode è per Allāh che mi ha nutrito di questo [alimento] e me lo ha fornito senza alcun movimento da parte mia né forza.",
+   "hisn": 180
+  },
+  "5473": {
+   "text": "O Allāh ti poniamo di fronte a loro [lett. alla loro gola] e ci rifugiamo in Te dalle loro cattive azioni.",
+   "hisn": 126
+  },
+  "5502": {
+   "text": "Signore nostro, concedici le cose buone in questo mondo e le cose buone nella vita ultima e salvaci dalla punizione del Fuoco.",
+   "hisn": 235
+  },
+  "5882": {
+   "text": "Lode ad Allāh che ci ha dato di cui nutrirci e dissetarci, che ci ha messo a disposizione ciò che è sufficiente per noi e ci ha dato dimora, nel momento in cui molti non hanno nessuno che doni loro di cui essere a sufficienza e una dimora [dove stare].",
+   "hisn": 108
+  },
+  "5884": {
+   "text": "O Allāh, donami la sufficienza dal guadagno lecito [allontanandomi] dal guadagno illecito e donami la sufficienza –per Tua generosità- [in modo che non abbia bisogno di chiedere] ad altri oltre a Te.",
+   "hisn": 136
+  },
+  "5932": {
+   "text": "Mi rifugio nelle Parole Pefette di Allāh dal male di ciò che ha creato.",
+   "hisn": 216
+  },
+  "6203": {
+   "text": "Non c'è divinità ad aver diritto di adorazione eccetto Allāh, Unico senza associare a Lui [nessuno], a Lui appartiene la Sovranità e a Lui appartiene la Lode ed Egli su ogni cosa è potente. Non c’è alcuna potenza nè forza se non quella [che proviene] da Allāh, Non c'è divinità ad aver diritto di adorazione eccetto Allāh, non rivolgiamo il culto se non a Lui, Sua è la grazia, Sua è la generosità e a Lui appartiene l’eccellente lode. Non c'è divinità ad aver diritto di adorazione eccetto Allāh, a Lui solo rivolgiamo [tutto il culto] con sincerità, a Lui appartiene tutta religione (l’Unicità di Dio), anche se i miscredenti detestano ciò.",
+   "hisn": 68
+  },
+  "65461": {
+   "text": "O Allāh ho agito ingiustamente nei confronti di me stesso di grande ingiustizia e nessuno può perdonare i peccati se non Te, perdonami dunque con un perdono da parte Tua e sii misericordioso nei miei confronti, in verità Tu sei il Perdonatore (Al-Ghafūru), il Misericordioso (Al-Rahīmu).",
+   "hisn": 57
+  },
+  "65511": {
+   "text": "La sete è sparita e le vene sono state inumidite; e la ricompensa è confermata, con la volontà di Allāh.",
+   "hisn": 176
+  },
+  "65527": {
+   "text": "O Allah, fai sì che sia un acquazzone benefico.",
+   "hisn": 172
+  },
+  "65873": {
+   "text": "O Allah, invia su di noi una pioggia alleviante, piacevole, feconda, utile, non dannosa, immediata non posticipata.",
+   "hisn": 169
+  },
+  "8956": {
+   "text": "O Allāh, ti chiedo il suo bene, il bene che vi è in esso ed il bene con cui è stato inviato; e mi rifugio con te dal suo male, dal male che vi è in esso e dal male con cui è stato mandato.",
+   "hisn": 167
+  },
+  "evening:6093": {
+   "text": "In nome di Allāh [ricerco protezione], col quale nulla [mi] può arrecare danno in terra e in cielo ed Egli è Colui che tutto Sente e tutto Conosce.",
+   "hisn": 86
+  },
+  "evening:66086": {
+   "text": "Mi rifugio nelle Parole Pefette di Allāh dal male di ciò che ha creato.",
+   "hisn": 216
+  },
+  "morning:3008": {
+   "text": "Eccoci giunti al mattino e così tutto il Regno è giunto al mattino col potere di Allāh. [E] Lode ad Allāh, Non c'è altra divinità ad aver diritto di adorazione oltre ad Allāh, unico senza associati, Suo è il regno, Sua è la lode ed Egli è capace di qualsiasi cosa. Signore! Ti chiedo il bene di questo giorno e il bene che verrà dopo di esso e ricerco la Tua protezione dal male di questo giorno e dal male che verrà dopo di esso. Signore! Ricerco la Tua protezione contro l'ozio ed i mali della vecchiaia. Signore! Chiedo la Tua protezione dalla punizione dell'Inferno e dal tormento della tomba.",
+   "hisn": 77
+  },
+  "morning:5490": {
+   "text": "O Signore! Sei Te che ci fai giungere al mattino [col Tuo sostegno ed i Tuoi doni] e Sei Te che ci fai giungere a sera [col Tuo sostegno ed i Tuoi doni]. Sei Te che ci fai vivere, Sei Te che ci fai morire ed è verso di Te che sarà la resurrezione.",
+   "hisn": 78
+  },
+  "morning:5508": {
+   "text": "Sia esalatata la Trascendenza di Allāh, [lo elogio] con la lode che Gli spetta: tante volte quanto conta la Sua creazione, quanto [basti perchè Egli ne] Sia soddisfatto e quanto è l’inchiostro [necessario] per scrivere le Sue parole.",
+   "hisn": 94
+  },
+  "morning:6093": {
+   "text": "In nome di Allāh [ricerco protezione], col quale nulla [mi] può arrecare danno in terra e in cielo ed Egli è Colui che tutto Sente e tutto Conosce.",
+   "hisn": 86
+  },
+  "mq:adhan-0": {
+   "text": "(Anch’io testimonio che nessuno ha il diritto di essere adorato oltre ad Allāh, Lui solo, senza alcun socio, e che Muhammad è il Suo servo e Messaggero. Sono soddisfatto di avere per signore Allāh (Rabb), per messaggero Muhammad e  per religione l’Islam).",
+   "hisn": 23
+  },
+  "mq:adhan-1": {
+   "text": "O Allāh, Signore di questo perfetto invito e Signore di questa salāħ perpetua (in esecuzione), concedi a Muhammad al-ūasīlaħ [il livello ravvicinato] e al-fadīlaħ, [la postazione d'onore] e resuscitalo nel Giorno del Giudizio mettendolo nella posizione di colui che merita l'elogio, che Tu gli hai promesso. [In verità non manchi mai alle Tue promesse].",
+   "hisn": 25
+  },
+  "mq:anger-0": {
+   "text": "Mi rifugio in Allāh da Satana [il ribelle], il lapidato.",
+   "hisn": 193
+  },
+  "mq:calamity-0": {
+   "text": "Ad Allāh apparteniamo e verso di Lui sarà il nostro ritorno. O Allāh, ricompensami per la mia afflizione e sostituiscila per me con qualcosa di meglio.",
+   "hisn": 154
+  },
+  "mq:clothes-0": {
+   "text": "Oh Allāh a Te appartiene la lode, tu mi hai vestito di questo [indumento], ti chiedo di farmi beneficiare di esso e [di concedermi] il beneficio per il quale è stato fabbricato, e mi rifugio in te dal suo male e dal male per il quale è stato fabbricato.",
+   "hisn": 6
+  },
+  "mq:debt-0": {
+   "text": "O Allāh, donami la sufficienza dal guadagno lecito [allontanandomi] dal guadagno illecito e donami la sufficienza –per Tua generosità- [in modo che non abbia bisogno di chiedere] ad altri oltre a Te.",
+   "hisn": 136
+  },
+  "mq:distress-1": {
+   "text": "Non c’è divinità ad aver diritto di adorazione eccetto Te [O Allāh], Sia esaltata la Tua Trascendenza! In verità sono stato fra gli ingiusti.",
+   "hisn": 124
+  },
+  "mq:fasting-2": {
+   "text": "La sete è sparita e le vene sono state inumidite; e la ricompensa è confermata, con la volontà di Allāh.",
+   "hisn": 176
+  },
+  "mq:fasting-3": {
+   "text": "Possano interrompere il digiuno presso di voi i digiunanti, [e che possano] i pietosi e devoti mangiare del vostro cibo e [possano] gli angeli invocare per voi le preghiere.",
+   "hisn": 184
+  },
+  "mq:fear-0": {
+   "text": "O Allāh ti poniamo di fronte a loro [lett. alla loro gola] e ci rifugiamo in Te dalle loro cattive azioni.",
+   "hisn": 126
+  },
+  "mq:food-2": {
+   "text": "[Tutta la] lode è per Allāh che mi ha nutrito di questo [alimento] e me lo ha fornito senza alcun movimento da parte mia né forza.",
+   "hisn": 180
+  },
+  "mq:food-3": {
+   "text": "[Tutta la] lode è per Allāh, una lode immensa, buona, infinitamente abbondante ed in aumento; [una lode] che non basta mai, alla quale non faremo mai addio e [una lode] di cui non si può fare a meno, o nostro Signore!",
+   "hisn": 181
+  },
+  "mq:food-7": {
+   "text": "O Allah, dona loro l’abbondanza in ciò che Tu hai loro fornito, perdonali e abbi pietà di loro.",
+   "hisn": 182
+  },
+  "mq:home-1": {
+   "text": "Nel nome di Allāh, mi affido ad Allāh, non c’è alcuna potenza nè forza se non quella [che proviene] da Allāh.",
+   "hisn": 16
+  },
+  "mq:iftar-0": {
+   "text": "La sete è sparita e le vene sono state inumidite; e la ricompensa è confermata, con la volontà di Allāh.",
+   "hisn": 176
+  },
+  "mq:marriage-0": {
+   "text": "Possa Allāh donarti l’abbondanza di bene [nella tua sposa, nei tuoi figli, nel tuo denaro e nella tua vita], possa Egli donarti sempre più [delle Sue grazie, della sua generosità e del suo buon agire nei tuoi confronti] e possa Egli riunirvi nel bene [in questa e nell’ultima Vita].",
+   "hisn": 190
+  },
+  "mq:rain-0": {
+   "text": "O Allah, fai sì che sia un acquazzone benefico.",
+   "hisn": 172
+  },
+  "mq:rain-1": {
+   "text": "Abbiamo ricevuto la pioggia per grazia di Allāh e per Sua misericordia.",
+   "hisn": 173
+  },
+  "mq:sick-0": {
+   "text": "Chiedo Allāh, il Supremo, Signore del magnifico Trono di donarti guarigione.",
+   "hisn": 148
+  },
+  "mq:sleep-0": {
+   "text": "È nel tuo nome, o Allāh, che io muoio e [ri]vivo.",
+   "hisn": 105
+  },
+  "mq:sleep-6": {
+   "text": "Lode ad Allāh che ci ha dato di cui nutrirci e dissetarci, che ci ha messo a disposizione ciò che è sufficiente per noi e ci ha dato dimora, nel momento in cui molti non hanno nessuno che doni loro di cui essere a sufficienza e una dimora [dove stare].",
+   "hisn": 108
+  },
+  "mq:sneeze-1": {
+   "text": "Possa Allāh guidarvi e aggiustare il vostro stato.",
+   "hisn": 189
+  },
+  "mq:toilet-0": {
+   "text": "[Nel nome di Allāh]. O Allāh, mi rifugio in te dai cattivi e dalle cattive.",
+   "hisn": 10
+  },
+  "mq:toilet-2": {
+   "text": "[O Allāh], ti chiedo il Tuo perdono.",
+   "hisn": 11
+  },
+  "mq:travel-0": {
+   "text": "Nel nome di Allāh.",
+   "hisn": 9
+  },
+  "mq:travel-3": {
+   "text": "Allāh è il più Grande!",
+   "hisn": 241
+  },
+  "mq:travel-7": {
+   "text": "Mi rifugio nelle Parole Pefette di Allāh dal male di ciò che ha creato.",
+   "hisn": 216
+  },
+  "mq:travel-8": {
+   "text": "Affido ad Allāh la tua religione, così come la tua sicurezza e le ultime tue azioni.",
+   "hisn": 212
+  },
+  "mq:waking-0": {
+   "text": "Ogni lode appartiene ad Allāh, Colui che ci ha fatti [ri]vivere dopo averci fatti morire e verso di Lui sarà la resurrezione.",
+   "hisn": 1
+  },
+  "mq:wind-0": {
+   "text": "O Allāh, ti chiedo il suo bene, il bene che vi è in esso ed il bene con cui è stato inviato; e mi rifugio con te dal suo male, dal male che vi è in esso e dal male con cui è stato mandato.",
+   "hisn": 167
+  }
+ }
+}

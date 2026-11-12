@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/az.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/az/az_Musalmanin_qalas2.doc.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 43365, https://islamhouse.com/az/books/43365/.",
+ "lang": "az",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/az/az_Musalmanin_qalas2.doc.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Allahım! Məğriblə məşriqin arasını uzaqlaşdırdığın kimi məni də günahlarımdan uzaqlaşdır! Allahım! Ağ paltar kirdən təmizləndiyi kimi məni də günahlarımdan təmizlə! Allahım! Mənim günahlarımı qar, su və dolu ilə yu!",
+   "line": 272,
+   "arLine": 268
+  },
+  {
+   "key": "3104",
+   "text": "Allahım! Məğriblə məşriqin arasını uzaqlaşdırdığın kimi məni də günahlarımdan uzaqlaşdır! Allahım! Ağ paltar kirdən təmizləndiyi kimi məni də günahlarımdan təmizlə! Allahım! Mənim günahlarımı qar, su və dolu ilə yu!",
+   "line": 272,
+   "arLine": 268
+  },
+  {
+   "key": "3492",
+   "text": "Allah sənə təqva nəsib etsin, günahını bağışlasın və harada olsan xeyirli olanı sənin üçün asanlaşdırsın!",
+   "line": 1546,
+   "arLine": 1542
+  },
+  {
+   "key": "3504",
+   "text": "Allahın adı ilə! Allaha təvəkkül etdim. Qüdrət və güc yalnız Allahdadir!",
+   "line": 196,
+   "arLine": 192
+  },
+  {
+   "key": "3518",
+   "text": "Allahım! Səni zikr etmək, Sənə şükür etmək və Sənə gözəl tərzdə ibadət etmək üçün mənə yardım et!",
+   "line": 480,
+   "arLine": 476
+  },
+  {
+   "key": "4828",
+   "text": "Rəbbimiz Allaha həmd olsun! (Özü də) çoxlu, xoş, mübarək, [sonsuz], ardı-arası kəsilməyən, onsuz keçinmək mümkün olmayan bir həmd!",
+   "line": 1300,
+   "arLine": 1296
+  },
+  {
+   "key": "4949",
+   "text": "Allah bizə bəs edər. O nə gözəl Vəkildir!",
+   "line": 919,
+   "arLine": 916
+  },
+  {
+   "key": "5431",
+   "text": "Bunu mənə yedirdən və özüm heç bir qüdrət və güc sərf etmədən onu mənə bəxş edən Allaha həmd olsun!",
+   "line": 1294,
+   "arLine": 1291
+  },
+  {
+   "key": "5473",
+   "text": "Allahım! Onların yaxasını Sənə tapşırırıq və onların şərindən Sənə sığınırıq!",
+   "line": 908,
+   "arLine": 905
+  },
+  {
+   "key": "5882",
+   "text": "Bizi yedirdən, içirdən, qoruyan və bizə sığınacaq verən Allaha həmd olsun! Neçə-neçə şəxslər vardır ki, onların nə bir qoruyanı, nə də bir sığınacaq verəni var!",
+   "line": 793,
+   "arLine": 789
+  },
+  {
+   "key": "5884",
+   "text": "Allahım! Məni Öz halalınla kifayətləndirib haramına möhtac etmə! Məni Öz lütfünlə Özündən başqasına möhtac etmə!",
+   "line": 973,
+   "arLine": 969
+  },
+  {
+   "key": "6015",
+   "text": "Pakdır, müqəddəsdir, mələklərin və Ruhun Rəbbidir!",
+   "line": 321,
+   "arLine": 317
+  },
+  {
+   "key": "6203",
+   "text": "Allahdan başqa məbud yoxdur, O təkdir, Onun şəriki yoxdur. Mülk Onundur və həmd Onadır! O hər şeyə Qadirdir! Qüdrət və güc yalnız Allahdadir! Allahdan başqa məbud yoxdur. Biz yalnız Ona ibadət edirik. Nemət Onundur, lütf Onundur və gözəl tərif Onadır. Allahdan başqa məbud yoxdur. Kafirlərə xoş gəlməsə də, biz dini yalnız Ona məxsus edirik!",
+   "line": 533,
+   "arLine": 529
+  },
+  {
+   "key": "65102",
+   "text": "Allahdan başqa məbud yoxdur, O təkdir, Onun şəriki yoxdur. Mülk Onundur və həmd Onadır! O hər şeyə Qadirdir! Allahım! Sənin verdiyinə mane olacaq, mane olduğunu da verəcək (bir kəs) yoxdur. Heç bir hörmət sahibinə Sənin yanında hörməti fayda verməz",
+   "line": 527,
+   "arLine": 523
+  },
+  {
+   "key": "65461",
+   "text": "Allahım! Mən özümə çoxlu zülm etdim. Günahları yalnız Sən bağışlayırsan. Özün günahımdan keçməklə məni bağışla və mənə rəhm et. Həqiqətən, Sən  Bağışlayansan, Rəhmlisən!",
+   "line": 469,
+   "arLine": 465
+  },
+  {
+   "key": "65511",
+   "text": "Susuzluq getdi və damarlar islandı. Allah istəsə, savab yazıldı!",
+   "line": 1258,
+   "arLine": 1254
+  },
+  {
+   "key": "65527",
+   "text": "Allahım! (Bu yağışı) bol, faydalı et!",
+   "line": 1226,
+   "arLine": 1223
+  },
+  {
+   "key": "8281",
+   "text": "Qüdrət, səltənət, böyüklük və əzəmət sahibi pak və müqəddəsdir!",
+   "line": 333,
+   "arLine": 329
+  },
+  {
+   "key": "8956",
+   "text": "Allahım! Səndən onun (küləyin) xeyrini, onda olanın xeyrini və onunla birlikdə göndərilənin xeyrini diləyirəm! Onun şərindən, onda olanın şərindən və onunla birlikdə göndərilənin şərindən Sənə sığınıram!",
+   "line": 1189,
+   "arLine": 1186
+  },
+  {
+   "key": "evening:6093",
+   "text": "«Allahın Adı ilə! Hansı ki, adı çəkildikdə yerdə və göydə heç bir şey zərər verə bilməz. O, Eşidəndir, Biləndir!» (üç dəfə)",
+   "line": 666,
+   "arLine": 662
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+# «حصن المسلم» from IslamHouse, dhikr by dhikr (decision 15 of 1.3; the first rule, add-on 0072-add160): each of our
+# adhkar entries gets the translation paragraph of the same dhikr in a language's Hisn al-Muslim, verbatim, where the
+# match is confident and one to one. Python standard library only; it reads the text files that
+# scripts/ingest/islamhouse-hisn-text.py wrote beside the book files in data/raw/staging-1.3/islamhouse-hisn/<lang>/.
+#
+# Our entries (the Arabic each one shows):
+#   part:id    a dhikr of «أذكار الصباح» / «أذكار المساء» (data/adhkar-split.json): its box, as adhkar-model.ts builds it;
+#   id         a dhikr of the other categories: its highlighted words (data/adhkar-highlights.json), when it has them;
+#   mq:<s>-<i> a «say» item of «أذكار المواقف» (data/mawaqif.json): its segments.
+# The match: the book's Arabic block of the dhikr (a run of lines in Arabic letters), compared with the entry's words with
+# the diacritics (harakat, tatweel) taken away on both sides, and punctuation and spaces; the entry's words inside the
+# block and at least 75% of it, or the block inside the entry's words and at least 80% of them. One block only, or
+# several whose Arabic and translation are the same. Where the book numbers its adhkar as the Arabic original does
+# (item 2522), the number is checked too. The translation: the paragraph the language's layout puts after the block
+# (below, LANGS), taken as it is; only the book's own numbering, a «Meaning:» label, the quotation marks or brackets
+# round the whole paragraph and a footnote mark at its end are left out, and a paragraph the PDF broke into lines is
+# joined with spaces.
+#
+#   python3 scripts/ingest/islamhouse-hisn-build.py [--dump <lang>]
+# Writes data/hisn-meanings/<lang>.json (what the app shows), data/samples/islamhouse-hisn/<lang>.json (up to 20 rows
+# with the staged file and line, for the unit test) and relay/w1/0072-review-queue/hisn-1.3/report.json.
+import json, os, re, sys
+from collections import Counter
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+STAGE = os.path.join(ROOT, 'data/raw/staging-1.3/islamhouse-hisn')
+J = lambda p: json.load(open(os.path.join(ROOT, p)))
+DIA = re.compile(r'[ؐ-ًؚ-ٰٟۖ-ۭـ]')
+
+
+def norm(s):
+    """Arabic letters only: no harakat or tatweel, no punctuation, digits, brackets or spaces."""
+    return re.sub(r'[^ء-غف-يٱ-ۓ]', '', DIA.sub('', s))
+
+
+AR = re.compile(r'[ء-ي]')
+LET = re.compile(r'[^\W\d_]')
+
+
+def is_arabic_line(l, harakat=False):
+    a = len(AR.findall(l)); t = len(LET.findall(l))
+    if not t or a < 3 or a / t < 0.6:
+        return False
+    # Persian, Urdu and Pashto are written in Arabic letters: their Arabic dhikr is the voweled line
+    return not harakat or len(DIA.findall(l)) >= 0.25 * a
+
+
+# ---------------------------------------------------------------- our entries
+def entries():
+    hl = {h['id']: h for h in J('data/adhkar-highlights.json')['highlights']}
+    split = J('data/adhkar-split.json')
+    cats = {'301', '465', '313', '302', '303', '306', '307', '308'}  # web/src/v2/daily/adhkar/adhkar-model.ts CATS
+    rows = {}
+    for f, weak in (('data/processed/hadith.jsonl', False), ('data/processed/hadith_weak.jsonl', True)):
+        for line in open(os.path.join(ROOT, f)):
+            r = json.loads(line)
+            if r['lang'] != 'ar':
+                continue
+            c = {str(x.get('id') if isinstance(x, dict) else x) for x in (r.get('categories') or [])}
+            rows[str(r['id'])] = (c, weak or r.get('class') in ('weak', 'mawdu', 'mixed'))
+
+    def box_text(segs):
+        acc = ''
+        for x in segs:
+            acc = x if not acc else acc + (' ' if acc[-1] in '،,.؛:' else '، ') + x
+        return acc
+
+    def compose(rules, segs):
+        out = []
+        for part in rules:
+            if part['segment'] >= len(segs):
+                return None
+            t = segs[part['segment']]
+            for r in part['replace']:
+                to = segs[r['toSegment']] if 'toSegment' in r else r.get('to')
+                if to is None or t.count(r['from']) != r['count']:
+                    return None
+                t = t.replace(r['from'], to)
+            out.append(t)
+        return out
+
+    E = []
+    in_lists = set()
+    for x in split['items']:
+        in_lists.add(x['id'])
+        segs = (hl.get(x['id']) or {}).get('segments') or []
+        for part in x['parts']:
+            if x.get('quran'):
+                continue
+            pick = x['segments'].get(part, [])
+            rules = (x.get('compose') or {}).get(part)
+            comp = compose(rules, segs) if rules and segs else None
+            box = comp if comp is not None else ([] if rules else [segs[i] for i in (x.get('box') or {}).get(part, pick) if i < len(segs)])
+            w = (x.get('wording') or {}).get(part)
+            if box and w:
+                box = [w['prefix'] + box[0]] + box[1:]
+            if box:
+                E.append({'key': f"{part}:{x['id']}", 'hadith': x['id'], 'where': 'list', 'ar': box_text(box)})
+    for hid, (c, weak) in rows.items():
+        mine = c & cats
+        if not mine or weak or mine == {'301'}:
+            continue
+        segs = (hl.get(hid) or {}).get('segments')
+        if segs:
+            E.append({'key': hid, 'hadith': hid, 'where': 'cat', 'ar': box_text(segs)})
+    for s in J('data/mawaqif.json')['situations']:
+        i = 0
+        for st in s['stages']:
+            for it in st['items']:
+                if it['kind'] == 'say' and it['segments']:
+                    E.append({'key': f"mq:{s['id']}-{i}", 'hadith': it['hadith'], 'where': 'mawaqif', 'ar': box_text(it['segments'])})
+                i += 1
+    return E
+
+
+# ---------------------------------------------------------------- the books
+def blocks_of(lines, harakat=False, join=True):
+    out, cur = [], None
+    for i, l in enumerate(lines):
+        if is_arabic_line(l, harakat):
+            if join and cur and cur['end'] == i - 1:
+                cur['end'] = i; cur['text'] += ' ' + l
+            else:
+                cur = {'start': i, 'end': i, 'text': l}; out.append(cur)
+    for b in out:
+        t = b['text']
+        if harakat:
+            # Persian: the dhikr is between « and » (or the line's start and »); the line goes on in Persian
+            t = re.sub(r'\[[^\]]*\]', '', t)
+            m = re.search(r'«(.*)»', t) or re.search(r'^(.*?)»', t)
+            t = m.group(1) if m else t
+        b['n'] = norm(t)
+    return out
+
+
+def matches(entry_n, b):
+    n = b['n']
+    if not n or len(entry_n) < 6:
+        return False
+    return (entry_n in n and len(entry_n) / len(n) >= 0.75) or (n in entry_n and len(n) / len(entry_n) >= 0.8)
+
+
+PAGE = re.compile(r'^\f?\[\[page \d+\]\]$')
+FOOT = re.compile(r'^\d{1,2}\s+(?!-)\S')
+
+
+def pdf_quote(after_lines):
+    """A PDF's paragraph in quotation marks: from the line that opens with « or “ or " to the line that closes it,
+    the lines joined with spaces; a page's footnotes and its number in between are left out."""
+    out, on, skip = [], False, False
+    for j, l in after_lines:
+        if PAGE.match(l):
+            skip = False
+            continue
+        if skip:
+            continue
+        if FOOT.match(l):
+            skip = True
+            continue
+        if re.fullmatch(r'\d{1,3}', l):
+            continue
+        if not on:
+            if l[:1] in '«“"':
+                on = True; start = j
+            else:
+                continue
+        out.append(l)
+        if re.search(r'[»”"]\s*\d{0,2}\.?$', l) and (len(out) > 1 or len(l) > 2):
+            return start, re.sub(r'(\w) -(\w)', r'\1-\2', ' '.join(out))
+    return None
+
+
+def following(lines, b, blocks_start, limit=12):
+    """The non-empty lines after a block, up to the next Arabic block."""
+    out, j = [], b['end'] + 1
+    while j < len(lines) and j not in blocks_start and len(out) < limit:
+        if lines[j].strip():
+            out.append((j, lines[j].strip()))
+        j += 1
+    return out
+
+
+TRANSLIT = re.compile(r"(?i)\b(all[aā]hu?mm?a|all[aā]humme|bismi?|bika|ilaha|il[aā]ha|ill[aā]|lahu|rabbi|subh[aā]na|wa|ūa|ve|va|al-|l-|innī|inni)\b|[āūīḥṣḍṭẓʿ°]|\w-[a-zšžđ]{1,2}-\w")
+
+
+def translit_score(l):
+    toks = re.findall(r"[^\s]+", l)
+    if not toks:
+        return 0
+    return sum(1 for t in toks if TRANSLIT.search(t)) / len(toks)
+
+
+def strip_wrap(t):
+    """The book's numbering and «Meaning:» label at the start, a footnote mark at the end, and quotation marks or
+    brackets round the whole paragraph: left out (layout, not wording)."""
+    t = t.strip()
+    t = re.sub(r'^\(?\d{1,3}\)?\s*[-.)]\s*(\d{1,3}\s*\.\s*)?(\(\d{1,3}(/\d{1,3})?\)\s*)?', '', t)
+    t = re.sub(r'\s*\((?:[A-Z]{1,3}(?:,\s*)?)+\)$', '', t)
+    t = re.sub(r"^Ma[’'`]?ana\s*:\s*", '', t)
+    t = re.sub(r'(\s*\(\d\))+$', '', t)
+    t = re.sub(r'(?<=[»”"\)\.!])\s*\d{1,2}\.?$', '', t).strip()
+    pairs = [('«', '»'), ('“', '”'), ('"', '"'), ('(', ')'), ('[', ']'), ('„', '“')]
+    for a, z in pairs:
+        if t.startswith(a) and t.endswith(z) and t.count(a) == 1 and t.count(z) == 1 and len(t) > 2:
+            t = t[1:-1].strip()
+        elif t.startswith(a) and (t.endswith(z + '.') or t.endswith(z + ',')) and t.count(a) == 1 and t.count(z) == 1:
+            t = t[1:-2].strip()
+    if t[:1] in '"“«' and t.rstrip('.')[-1:] in '"”»' and sum(t.count(c) for c in '"“”«»') == 2:
+        t = t[1:].rstrip('.')[:-1].strip()
+    return t
+
+
+# Each language: the edition (IslamHouse item and file) and how its translation paragraph sits after the Arabic.
+#   pick 'after-translit': the first line after the block that is not a transliteration and not a short lead-in;
+#   pick 'paren': the first line in brackets; pick 'prefix:<re>': the first line that starts so.
+LANGS = {
+    'it': {'item': 2829400, 'file': 'it-fortezza-del-musulmano-finale.docx', 'pick': 'after-translit', 'num': r'^(\d{1,3})-'},
+    'az': {'item': 43365, 'file': 'az_Musalmanin_qalas2.doc', 'pick': 'prefix:\\d{1,3}\\.\\s*«', 'num': r'^(\d{1,3}) -'},
+    'tr': {'item': 861, 'file': 'tr_Hisnul_Muslim.doc', 'pick': 'quoted', 'num': None},
+    'th': {'item': 2791322, 'file': 'th_hisnu_muslim.docx', 'pick': 'paren', 'num': None},
+    'fa': {'item': 647, 'file': 'fa_hisn_muslim.docx', 'pick': 'paren', 'num': r'^(\d{1,3})/\d', 'harakat': True, 'join': False},
+    'bs': {'item': 47933, 'file': 'bs_Hisnul_muslim.doc', 'pick': 'second', 'num': None},
+    'ha': {'item': 2781708, 'file': 'ha_garkuwan_musulmi.docx', 'pick': "prefix:Ma[’'`]?ana", 'num': None},
+    # the two editions of «Message of The Two Holy Mosques» (risala.prh.gov.sa): IslamHouse names the publisher on its
+    # English item (2846907) and not on these; the Russian file prints it on its last page
+    'fr': {'item': 2846930, 'file': 'risala_fr_hisnulmuslim.pdf', 'pick': 'pdf-quote', 'num': None, 'limit': 40, 'by': 'Message of The Two Holy Mosques'},
+    # the Russian edition writes the transliteration after the translation, between slashes: left out
+    'ru': {'item': 2846938, 'file': 'risala_ru-hisnul_muslim.pdf', 'pick': 'pdf-quote', 'num': None, 'limit': 40, 'tail': r'\s*/[^/]*/\s*\.?$', 'by': 'Послание Двух Святынь'},
+    'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
+}
+
+
+def pick_translation(cfg, after):
+    p = cfg['pick']
+    if p == 'after-translit':
+        for j, l in after:
+            if translit_score(l) >= 0.3:
+                continue
+            if l.endswith(':') and len(l) < 60:
+                continue
+            return j, l
+        return None
+    if p == 'pdf-quote':
+        return pdf_quote(after)
+    if p == 'second':
+        return after[1] if len(after) > 1 and re.match(r'^\d{1,3}\.\s', after[0][1]) else None
+    if p == 'quoted':
+        for j, l in after:
+            if re.search(r'["“]', l[:40]) and not l.endswith(':'):
+                return j, l
+        return None
+    if p == 'paren':
+        for j, l in after:
+            if l.startswith('('):
+                return j, l
+        return None
+    if p.startswith('prefix:'):
+        rx = re.compile(p[7:])
+        for j, l in after:
+            if rx.match(l):
+                return j, l
+        return None
+    raise ValueError(p)
+
+
+INTRUSION = re.compile(r'(?i)\b(n°|№|с\.\s*\d|p\.\s*\d|vol\.|rapporté par|рассказал|передал|хадис)\b|\d+/\d+')
+
+
+def arabic_original():
+    """The Arabic original (item 2522): each numbered dhikr's words, «N-(k) ((...))»."""
+    lines = open(os.path.join(STAGE, 'ar', 'ar_Hisn_Almuslim.docx.txt')).read().split('\n')
+    out, cur = {}, None
+    for l in lines:
+        m = re.match(r'^\s*(\d+)\s*-\s*(\(\d+\))?\s*(.*)$', l)
+        if m and int(m.group(1)) <= 267 and (cur is None or int(m.group(1)) == cur + 1):
+            cur = int(m.group(1)); out[cur] = m.group(3); continue
+        if re.match(r'^\s*\d+\s*ـ', l):
+            cur = None if cur is None else cur
+            continue
+        if cur is not None and l.strip():
+            out[cur] += ' ' + l
+    words = {}
+    for k, t in out.items():
+        parts = re.findall(r'\(\((.*?)\)\)', t, re.S)
+        words[k] = norm(' '.join(parts) if parts else t)
+    return words
+
+
+AR_MAP = {}
+
+
+def build(lang, cfg, E, dump=False):
+    src = os.path.join(STAGE, lang, cfg['file'] + '.txt')
+    lines = open(src).read().split('\n')
+    blocks = blocks_of(lines, cfg.get('harakat', False), cfg.get('join', True))
+    starts = {i for b in blocks for i in range(b['start'], b['end'] + 1)}
+    rows, misses = {}, Counter()
+    for e in E:
+        en = norm(e['ar'])
+        hits = [b for b in blocks if matches(en, b)]
+        if not hits:
+            misses['no Arabic block'] += 1
+            continue
+        got = []
+        for b in hits:
+            t = pick_translation(cfg, following(lines, b, starts, limit=cfg.get('limit', 12)))
+            got.append((b, t))
+        texts = {strip_wrap(t[1]) if t else None for _, t in got}
+        if None in texts:
+            misses['no translation paragraph'] += 1
+            continue
+        if len(texts) > 1 or len({b['n'] for b, _ in got}) > 1:
+            misses['more than one block'] += 1
+            if dump:
+                print('  AMBIG', e['key'], [(b['start'], t[0]) for b, t in got])
+            continue
+        b, (j, raw) = got[0]
+        text = strip_wrap(raw)
+        if len(text) < 3:
+            misses['empty'] += 1
+            continue
+        n = None
+        if cfg.get('num'):
+            m = re.match(cfg['num'], lines[b['start']].strip())
+            n = int(m.group(1)) if m else None
+            if n is not None and e['key'] in AR_MAP and n not in AR_MAP[e['key']]:
+                misses['number differs from the Arabic original'] += 1
+                continue
+        if cfg.get('tail'):
+            text = re.sub(cfg['tail'], '', text).strip()
+        # a transliteration taken for the translation, or a paragraph far longer or shorter than the dhikr (another
+        # dhikr's): not taken
+        ratio = len(text) / max(1, len(e['ar']))
+        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote') and translit_score(text) >= 0.3) or not 0.4 <= ratio <= 5:
+            misses['not the translation (length or transliteration)'] += 1
+            if dump:
+                print('  REJECT', e['key'], round(ratio, 1), text[:160])
+            continue
+        # a PDF's footnote or reference run into the paragraph: not taken
+        if INTRUSION.search(text) or (cfg['file'].endswith('.pdf') and re.search(r'\d{2,}', text)):
+            misses['a reference inside the paragraph'] += 1
+            if dump:
+                print('  INTRUSION', e['key'], text[:200])
+            continue
+        rows[e['key']] = {'text': text, 'hisn': n, 'line': j + 1, 'arLine': b['start'] + 1}
+        if dump:
+            print(f"== {e['key']} [{e['where']}] block {b['start'] + 1}–{b['end'] + 1} n={n} → line {j + 1}")
+            print('   AR:', e['ar'][:90])
+            print('   BK:', lines[b['start']][:90])
+            print('   TR:', text[:260])
+    return rows, misses
+
+
+if __name__ == '__main__':
+    E = entries()
+    W = arabic_original()
+    for e in E:
+        en = norm(e['ar'])
+        ns = {k for k, w in W.items() if len(en) >= 6 and ((en in w and len(en) / len(w) >= 0.75) or (w in en and len(w) / len(en) >= 0.8))}
+        if ns:
+            AR_MAP[e['key']] = ns
+    dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
+    manifest = json.load(open(os.path.join(STAGE, 'MANIFEST.json')))
+    items = {(i['lang'], i['id']): i for i in manifest['items']}
+    report = {'built': manifest['fetched'], 'entries': len(E), 'langs': {}}
+    for lang, cfg in LANGS.items():
+        if dump and lang != dump:
+            continue
+        rows, misses = build(lang, cfg, E, dump=bool(dump))
+        print(lang, len(rows), 'of', len(E), dict(misses))
+        if dump:
+            continue
+        it = items[(lang, cfg['item'])]
+        f = next(x for x in it['files'] if x['name'] == cfg['file'])
+        staged = open(os.path.join(STAGE, lang, cfg['file'] + '.txt')).read()
+        mark = re.search(r'\b([a-z]{2}\d+v[\d.]+\s*-\s*\d{2}/\d{2}/\d{4})', staged)
+        by = cfg.get('by') or (', '.join(it['translator']) if it['translator'] else next((x for x in it['publisher'] if x), None))
+        src = {
+            'item': it['id'],
+            'url': it['url'],
+            'title': it['title'],
+            'by': by,
+            'file': cfg['file'],
+            'fileUrl': f['url'],
+            # IslamHouse's version mark: the edition's own (risala «fr24v5.0 - 04/10/2026»), else the file's update date
+            'version': mark.group(1) if mark else f['updated_at'][:10],
+            'fetched': manifest['fetched'],
+        }
+        out = {
+            '_about': f'Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item {it["id"]}, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr\'s number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.',
+            'lang': lang,
+            'source': src,
+            'rows': {k: {'text': v['text'], **({'hisn': v['hisn']} if v['hisn'] else {})} for k, v in sorted(rows.items())},
+        }
+        os.makedirs(os.path.join(ROOT, 'data/hisn-meanings'), exist_ok=True)
+        with open(os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json'), 'w') as fh:
+            json.dump(out, fh, ensure_ascii=False, indent=1); fh.write('\n')
+        sample = {
+            '_about': f'Up to 20 rows of data/hisn-meanings/{lang}.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
+            'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}.txt',
+            'rows': [{'key': k, 'text': v['text'], 'line': v['line'], 'arLine': v['arLine']} for k, v in sorted(rows.items())[:20]],
+        }
+        os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-hisn'), exist_ok=True)
+        with open(os.path.join(ROOT, 'data/samples/islamhouse-hisn', f'{lang}.json'), 'w') as fh:
+            json.dump(sample, fh, ensure_ascii=False, indent=1); fh.write('\n')
+        report['langs'][lang] = {'item': it['id'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses),
+                                 'unmatched': sorted(e['key'] for e in E if e['key'] not in rows and e['key'] in AR_MAP)}
+    if not dump:
+        os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
+        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3/report.json'), 'w') as fh:
+            json.dump(report, fh, ensure_ascii=False, indent=1); fh.write('\n')

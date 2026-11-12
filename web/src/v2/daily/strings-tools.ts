@@ -49,6 +49,11 @@ export type ToolStrings = {
   retry: string
   empty: string
   translationLabel: string
+  /** Decision 15 of 1.3: the dhikr's meaning from Hisn al-Muslim on IslamHouse, a human translation in the reader's
+   *  language: its label, the book's name in the credit line («{book} · {by} · IslamHouse») and the human mark. */
+  hisnLabel: string
+  hisnBook: string
+  humanTr: string
   tapHint: string
   limitNone: string
   reset: string
@@ -120,6 +125,9 @@ const ar: ToolStrings = {
   retry: 'حاول مرة ثانية',
   empty: 'لا شيء في هذا القسم.',
   translationLabel: 'ترجمة الموسوعة',
+  hisnLabel: 'معنى الذكر',
+  hisnBook: 'حصن المسلم',
+  humanTr: 'ترجمة بشرية',
   tapHint: 'اضغط على الدائرة، أو على أي مكان في الشاشة',
   limitNone: 'بلا حد',
   reset: 'صفّر',
@@ -190,6 +198,9 @@ const en: ToolStrings = {
   retry: 'Try again',
   empty: 'Nothing in this section.',
   translationLabel: 'Encyclopedia translation',
+  hisnLabel: 'Meaning of the dhikr',
+  hisnBook: 'Hisn al-Muslim',
+  humanTr: 'Translated by people',
   tapHint: 'Tap the circle, or anywhere on the screen',
   limitNone: 'No limit',
   reset: 'Reset',
@@ -261,6 +272,9 @@ const ur: ToolStrings = {
   retry: 'دوبارہ کوشش کریں',
   empty: 'اس حصے میں کچھ نہیں۔',
   translationLabel: 'انسائیکلوپیڈیا کا ترجمہ',
+  hisnLabel: 'ذکر کا معنی',
+  hisnBook: 'حصن المسلم',
+  humanTr: 'انسانی ترجمہ',
   tapHint: 'دائرے پر یا اسکرین پر کہیں بھی دبائیں',
   limitNone: 'بغیر حد',
   reset: 'صفر کریں',
@@ -332,6 +346,9 @@ const id: ToolStrings = {
   retry: 'Coba lagi',
   empty: 'Tidak ada di bagian ini.',
   translationLabel: 'Terjemahan ensiklopedia',
+  hisnLabel: 'Makna zikir',
+  hisnBook: 'Hisnul Muslim',
+  humanTr: 'Diterjemahkan oleh manusia',
   tapHint: 'Tekan lingkaran, atau di mana saja di layar',
   limitNone: 'Tanpa batas',
   reset: 'Atur ulang',
@@ -428,6 +445,9 @@ const ms: ToolStrings = {
   customDhikr: 'Zikir saya',
   tasbihUnit: '{n} tasbih',
   translationLabel: 'Terjemahan ensiklopedia',
+  hisnLabel: 'Makna zikir',
+  hisnBook: 'Hisnul Muslim',
+  humanTr: 'Diterjemahkan oleh manusia',
   retry: 'Cuba lagi',
   loading: 'Memuatkan…',
   done: 'Selesai',
@@ -474,6 +494,9 @@ const tr: ToolStrings = {
   retry: 'Tekrar deneyin',
   empty: 'Bu bölümde bir şey yok.',
   translationLabel: 'Ansiklopedi tercümesi',
+  hisnLabel: 'Zikrin anlamı',
+  hisnBook: 'Hısnu’l-Müslim',
+  humanTr: 'İnsan çevirisi',
   tapHint: 'Daireye ya da ekranın herhangi bir yerine dokunun',
   limitNone: 'Sınırsız',
   reset: 'Sıfırla',
@@ -545,6 +568,9 @@ const fr: ToolStrings = {
   retry: 'Réessayer',
   empty: 'Rien dans cette rubrique.',
   translationLabel: 'Traduction de l’encyclopédie',
+  hisnLabel: 'Sens du dhikr',
+  hisnBook: 'La Citadelle du musulman',
+  humanTr: 'Traduit par des personnes',
   tapHint: 'Touchez le cercle, ou n’importe où sur l’écran',
   limitNone: 'Sans limite',
   reset: 'Remettre à zéro',
@@ -616,6 +642,9 @@ const es: ToolStrings = {
   retry: 'Intentar de nuevo',
   empty: 'Nada en esta sección.',
   translationLabel: 'Traducción de la enciclopedia',
+  hisnLabel: 'Significado del dhikr',
+  hisnBook: 'La fortaleza del musulmán',
+  humanTr: 'Traducido por personas',
   tapHint: 'Toca el círculo, o cualquier lugar de la pantalla',
   limitNone: 'Sin límite',
   reset: 'Poner a cero',
@@ -688,6 +717,9 @@ const bn: ToolStrings = {
   retry: 'আবার চেষ্টা করুন',
   empty: 'এই বিভাগে কিছু নেই।',
   translationLabel: 'বিশ্বকোষের অনুবাদ',
+  hisnLabel: 'যিকিরের অর্থ',
+  hisnBook: 'হিসনুল মুসলিম',
+  humanTr: 'মানুষের অনুবাদ',
   tapHint: 'বৃত্তে বা পর্দার যেকোনো স্থানে চাপুন',
   limitNone: 'সীমা নেই',
   reset: 'শূন্য করুন',
@@ -759,6 +791,9 @@ const hi: ToolStrings = {
   retry: 'फिर कोशिश करें',
   empty: 'इस खंड में कुछ नहीं।',
   translationLabel: 'विश्वकोश का अनुवाद',
+  hisnLabel: 'ज़िक्र का अर्थ',
+  hisnBook: 'हिस्नुल मुस्लिम',
+  humanTr: 'लोगों द्वारा अनुवाद',
   tapHint: 'वृत्त पर या स्क्रीन पर कहीं भी दबाएँ',
   limitNone: 'कोई सीमा नहीं',
   reset: 'शून्य करें',

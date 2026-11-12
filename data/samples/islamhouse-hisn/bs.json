@@ -1,0 +1,109 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/bs.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/bs/bs_Hisnul_muslim.doc.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 47933, https://islamhouse.com/bs/books/47933/.",
+ "lang": "bs",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/bs/bs_Hisnul_muslim.doc.txt",
+ "rows": [
+  {
+   "key": "3492",
+   "text": "Allah ti uvećao tvoju bogobojaznost, oprostio ti grijehe i olakšao ti činjenje dobrih djela gdje god da se nađeš.",
+   "line": 1345,
+   "arLine": 1342
+  },
+  {
+   "key": "4828",
+   "text": "Allahu pripada velika, lijepa i blagoslovljena zahvalnost na ovoj nafaki. Časti nas redovno i ne učini nam ovu nafaku posljednjom. Gospodaru naš, mi ne možemo opstati bez hrane.",
+   "line": 1071,
+   "arLine": 1068
+  },
+  {
+   "key": "5882",
+   "text": "Hvala Allahu, Koji nas nahrani i napoji, te Koji nas sačuva i Koji nam se smilova. Koliko je onih koji za sebe nemaju zaštitnika i skrbnika.",
+   "line": 641,
+   "arLine": 639
+  },
+  {
+   "key": "5932",
+   "text": "Pomoću Allahovih savršenih riječi, utječem se protiv zla svega što je stvorio.",
+   "line": 1368,
+   "arLine": 1365
+  },
+  {
+   "key": "65102",
+   "text": "Nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada sva vlast i On nad svakom stvari ima moć. Allahu, niko ne može spriječiti ono što si Ti dao, a niti dati ono što Ti ne daješ. Nikome ko posjeduje moć (bogatstvo, porijeklo) neće protiv Tebe koristi njegova moć.",
+   "line": 478,
+   "arLine": 475
+  },
+  {
+   "key": "65461",
+   "text": "Allahu, zaista sam sebi počinio mnogo nasilja, a grijehe ne oprašta niko drugi osim Tebe. Zato, daruj mi Svoj oprost i smiluj mi Se. Doista, jedino si Ti Oprostitelj Milostivi.",
+   "line": 423,
+   "arLine": 420
+  },
+  {
+   "key": "65873",
+   "text": "Allahu, spusti nam posvuda kišu, prijatnu, obilnu i plodnu, korisnu i neštetnu, što brže i bez odlaganja.",
+   "line": 1002,
+   "arLine": 999
+  },
+  {
+   "key": "8956",
+   "text": "Allahu, molim Te za dobro njegovo, za dobro onoga što u sebi nosi i za dobro onoga zbog čega je poslan, a zaštitu od Tebe tražim protiv zla vjetra te protiv zla onoga što on u sebi nosi i zla onoga zbog čega je poslan.",
+   "line": 985,
+   "arLine": 982
+  },
+  {
+   "key": "evening:66086",
+   "text": "Pomoću Allahovih savršenih riječi, utječem se protiv zla svega što je stvorio.",
+   "line": 1368,
+   "arLine": 1365
+  },
+  {
+   "key": "morning:5508",
+   "text": "Neka je slavljen i hvaljen Allah u razmjerama brojnosti Njegovih stvorenih bića, u razmjeri Njegovog zadovoljstva, težine Njegova prijestolja (Arša) i mnoštva osebujnosti Njegovih riječi.",
+   "line": 567,
+   "arLine": 564
+  },
+  {
+   "key": "mq:adhan-1",
+   "text": "Uči se: Allahu moj, Gospodaru ove cjelovite molbe i namaza koji se upravo uspostavlja, podari Muhammedu veliki stepen u Džennetu, posebno dobro i uzdigni ga na uzvišeno mjesto, koje si mu obećao.",
+   "line": 235,
+   "arLine": 233
+  },
+  {
+   "key": "mq:clothes-0",
+   "text": "Allahu moj, Tebi hvala. Ti si me ovim odjenuo. Molim Te da mi u tome daš dobro i dobro u onom zbog čega je spravljena, a utječem Ti se od protiv zla njegova i zla onoga zbog čega je spravljena. (D,T,BG,ŠTL)",
+   "line": 99,
+   "arLine": 96
+  },
+  {
+   "key": "mq:food-3",
+   "text": "Allahu pripada velika, lijepa i blagoslovljena zahvalnost na ovoj nafaki. Časti nas redovno i ne učini nam ovu nafaku posljednjom. Gospodaru naš, mi ne možemo opstati bez hrane.",
+   "line": 1071,
+   "arLine": 1068
+  },
+  {
+   "key": "mq:food-7",
+   "text": "Allahu, blagoslovi im ono čime si ih opskrbio, oprosti im i smiluj im se.",
+   "line": 1080,
+   "arLine": 1076
+  },
+  {
+   "key": "mq:sleep-6",
+   "text": "Hvala Allahu, Koji nas nahrani i napoji, te Koji nas sačuva i Koji nam se smilova. Koliko je onih koji za sebe nemaju zaštitnika i skrbnika.",
+   "line": 641,
+   "arLine": 639
+  },
+  {
+   "key": "mq:travel-7",
+   "text": "Pomoću Allahovih savršenih riječi, utječem se protiv zla svega što je stvorio.",
+   "line": 1368,
+   "arLine": 1365
+  },
+  {
+   "key": "mq:wind-0",
+   "text": "Allahu, molim Te za dobro njegovo, za dobro onoga što u sebi nosi i za dobro onoga zbog čega je poslan, a zaštitu od Tebe tražim protiv zla vjetra te protiv zla onoga što on u sebi nosi i zla onoga zbog čega je poslan.",
+   "line": 985,
+   "arLine": 982
+  }
+ ]
+}

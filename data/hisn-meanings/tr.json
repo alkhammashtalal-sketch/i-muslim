@@ -1,0 +1,181 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 861, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "tr",
+ "source": {
+  "item": 861,
+  "url": "https://islamhouse.com/tr/books/861/",
+  "title": "Hısnul-Müslim",
+  "by": "İsmail Yaşa",
+  "file": "tr_Hisnul_Muslim.doc",
+  "fileUrl": "https://d1.islamhouse.com/data/tr/ih_books/single/tr_Hisnul_Muslim.doc",
+  "version": "2019-02-05",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "Allahım! Doğu ve batının arasını uzaklaştırdığın gibi, beni de günahlarımdan uzaklaştır. Allahım! Beyaz elbisenin kirden temizlendiği gibi, beni de günahlarımdan temizle. Allahım! Beni günahlarımdan kar, su ve dolu ile arındır (temizle)."
+  },
+  "3104": {
+   "text": "Allahım! Doğu ve batının arasını uzaklaştırdığın gibi, beni de günahlarımdan uzaklaştır. Allahım! Beyaz elbisenin kirden temizlendiği gibi, beni de günahlarımdan temizle. Allahım! Beni günahlarımdan kar, su ve dolu ile arındır (temizle)."
+  },
+  "3492": {
+   "text": "Allah seni takva ile rızıklandırsın,günahını bağışlasın ve nerede olursan ol, senin için hayırlı olanını kolaylaştırsın."
+  },
+  "3504": {
+   "text": "Allah’ın adıyla (çıkarım). Allah’a tevekkül ettim. Güç ve kuvvet, ancak Allah’ındır."
+  },
+  "3518": {
+   "text": "Allahım! Seni zikretmek, sana şükretmek ve sana güzelce ibâdet etmekte bana yardım et."
+  },
+  "4828": {
+   "text": "Riyâdan uzak ve bereketi kesilmeyen çok, sonsuz ve terk olunmayan, kendisinden müstağni olunmayarak yapılan hamd, Rabbimiz Allah’adır."
+  },
+  "4949": {
+   "text": "Allah bize yeter! O ne güzel vekildir."
+  },
+  "5431": {
+   "text": "Benden hiçbir güç ve kuvvet harcamak-sızın bana bu yemeği yediren ve beni onunla rızıklandıran Allah’a hamd olsun."
+  },
+  "5473": {
+   "text": "Allahım! Biz, onları düşman ile baş başa bırakır ve onların şerlerinden sana sığınırız."
+  },
+  "5475": {
+   "text": "Allah’ı tüm noksanlıklardan tenzih ederim. Hamd Allah’adır. Allah’tan başka hak hiçbir ilah yoktur ve Allah en büyüktür’ demem,güneşin üzerine doğduğu her şeyden bana daha sevimlidir."
+  },
+  "5882": {
+   "text": "Bizi yediren, içiren,(başkasına) muhtaç kılmayan ve barındıran Allah’a hamdolsun. Nice koruyanı ve barındıranı olmayan vardır."
+  },
+  "5884": {
+   "text": "Allahım! Helâl rızkınla yetinmeyi ve haramından uzak durmayı bana nasip eyle. Beni başkalarına muhtaç kılmayıp lütfunla zengin kıl."
+  },
+  "6015": {
+   "text": "Rükû ve secdem, tüm noksanlıklardan, ortak edinmekten, ulûhiyete ve yaratana lâyık olmayan şeylerden uzak ve temiz olan, meleklerin ve Rûh'un (Cebrâil'in) Rabbi (Allah) içindir."
+  },
+  "6203": {
+   "text": "Allah’tan başka hak ilah yoktur. O, birdir ve ortağı yoktur. Mülk O’nundur, Hamd da O’nadır. O, herşeye gücü yetendir. Güç ve kuvvet ancak Allah’tandır. Allah’tan başka hak ilah yoktur. O'ndan başkasına asla ibâdet etmeyiz. Gizli ve açık her türlü nimet ve fazilet O’nundur. Bütün güzel övgüler  O’nadır. Allah’tan başka hak ilah yoktur. Kâfirler hoşlanmasa da dîni (ibâdeti), yalnızca O’na hâlis kılarız."
+  },
+  "6211": {
+   "text": "Allah’ı tüm noksanlıklardan tenzih ederim. Hamd Allah’adır. Allah’tan başka hak hiçbir ilah yoktur ve Allah en büyüktür’ demem,güneşin üzerine doğduğu her şeyden bana daha sevimlidir."
+  },
+  "65102": {
+   "text": "Allah’tan başka hak  ilah yoktur. O, birdir ve ortağı yoktur. Mülk O’nundur, her türlü hamd da O’nadır.O, her şeye gücü yetendir. Allahım! Senin verdiğine engel olacak kimse yoktur, senin engel olduğuna da verecek kimse yoktur. Makam sahibinin sahip olduğu şeyler, senin yanında kendisine hiçbir fayda vermez."
+  },
+  "65461": {
+   "text": "Allahım! Ben nefsime çok zulmettim. Günahları ancak sen bağışlarsın.Katından bir mağfiretle beni bağışla ve bana merhamet eyle. Şüphesiz sen, çok bağışlayan ve çok merhamet edensin."
+  },
+  "65511": {
+   "text": "(Kuruluğun gitmesiyle) susuzluk gitti; damarlar ıslandı, (yorgunluk ortadan kalktı ve) Allah’ın izniyle ecir sâbit oldu."
+  },
+  "65527": {
+   "text": "Allahım! Bunu faydalı çok yağmur eyle."
+  },
+  "8281": {
+   "text": "Kudret, hükümranlık, büyüklük ve yücelik sahibini tüm noksanlıklardan tenzih ederim."
+  },
+  "8311": {
+   "text": "Cebrâil, Mikâil ve İsrâfil’in Rabbi, göklerin ve yerin yaratanı, gizli ve âşikârı bilen Allahım! Ayrılığa düştükleri şeylerde kullarının arasında sen hüküm verirsin. İhtilafa düşüldüğünde beni izninle hakka ilet.Şüphesiz ki sen, dilediğini dosdoğru yola iletirsin."
+  },
+  "8956": {
+   "text": "Allahım! Senden bu rüzgarın hayrını, onda bulunanın hayrını ve onunla birlikte gönderilenin hayrını dilerim. Onun şerrinden, onda bulunan şeyin şerrinden ve onunla birlikte gönderilen şeyin şerrinden sana sığınırım."
+  },
+  "evening:6093": {
+   "text": "Üç kere: \"İsmiyle yerde ve gökte hiçbir şeyin zarar veremediği Allah’ın adıyla (sığınırım). O, hakkıyla işiten, her şeyi hakkıyla bilendir.\""
+  },
+  "morning:3008": {
+   "text": "Mülk, devamlı Allah’a âit bir halde sabahladık. Hamd Allah’adır. Allah’tan başka hak  ilah yoktur. O, tektir ve ortağı yoktur. Mülk O’nundur. Hamd da O’nadır. O, her şeye gücü yetendir. Rabbim! Senden bu günde  ve bu günden sonra iyiliklerini isterim; bu günün şerrinden ve bu günden sonra (meydana gelecek olan) şerden de sana sığınırım. Rabbim! Tembellikten ve (aklını yitirmek ve bunamak gibi)  kötü yaşlılıktan sana sığınırım. Rabbim! Cehennem ve kabir azabından sana sığınırım."
+  },
+  "morning:5490": {
+   "text": "Allahım! Senin (nimetin, koruman ve zikrin) ile sabahlarız ve senin (nimetin, koruman ve zikrin) ile akşamlarız. Senin yardımınla yaşar ve senin yardımınla ölürüz. Ve (kıyâmet günü) dönüş, yalnızca sanadır."
+  },
+  "morning:5508": {
+   "text": "Yarattıklarının sayısınca, kendisinin râzı olacağı kadar, arşının ağırlığı ve kelimelerinin çokluğunca hamd ederek Allah’ı tüm noksanlıklardan tenzih ederim."
+  },
+  "morning:6093": {
+   "text": "Üç kere: \"İsmiyle yerde ve gökte hiçbir şeyin zarar veremediği Allah’ın adıyla (sığınırım). O, hakkıyla işiten, her şeyi hakkıyla bilendir.\""
+  },
+  "mq:adhan-0": {
+   "text": "Ben de Allah’tan başka hak ilâh olmadığına, O’nun bir olduğuna ve ortağının bulunmadığına şehâdet ederim. Yine Muhammed           -sallallahu aleyhi ve sellem-’in Allah’ın kulu ve elçisi olduğuna şehâdet ederim. Rab olarak Allah’ı, Rasûl olarak Muhammed’i ve din olarak İslam’ı seçtim (râzı oldum)."
+  },
+  "mq:adhan-1": {
+   "text": "Bu eksiksiz dâvetin (tevhîd dâvetinin) ve devamlı kılınan namazın Rabbi olan Allahım! Muhammed’e vesile ve fazileti ihsan eyle. Ve O’nu vâdettiğin Makam-ı Mahmud’a eriştir. [Şüphesiz sen, vaadinden asla dönmezsin]."
+  },
+  "mq:calamity-0": {
+   "text": "Şüphesiz ki bizler, Allah'ın kullarıyız ve (âhirette) dönüşümüz de yalnızca O’nadır. Allah’ım! Başıma gelen musibet sebebiyle bana ecir ver ve bana ondan daha hayırlısını bağışla."
+  },
+  "mq:debt-0": {
+   "text": "Allahım! Helâl rızkınla yetinmeyi ve haramından uzak durmayı bana nasip eyle. Beni başkalarına muhtaç kılmayıp lütfunla zengin kıl."
+  },
+  "mq:distress-1": {
+   "text": "(Allahım!) Senden başka hak ilah yoktur. Seni tüm noksan sıfatlardan tenzih ederim. Gerçekten ben zâlimlerden oldum."
+  },
+  "mq:fasting-2": {
+   "text": "(Kuruluğun gitmesiyle) susuzluk gitti; damarlar ıslandı, (yorgunluk ortadan kalktı ve) Allah’ın izniyle ecir sâbit oldu."
+  },
+  "mq:fasting-3": {
+   "text": "Oruçlular yanınızda iftar etsin, yemeğinizi iyiler yesin ve melekler sizin için Allah'a istiğfarda bulunsun."
+  },
+  "mq:fear-0": {
+   "text": "Allahım! Biz, onları düşman ile baş başa bırakır ve onların şerlerinden sana sığınırız."
+  },
+  "mq:food-2": {
+   "text": "Benden hiçbir güç ve kuvvet harcamak-sızın bana bu yemeği yediren ve beni onunla rızıklandıran Allah’a hamd olsun."
+  },
+  "mq:food-3": {
+   "text": "Riyâdan uzak ve bereketi kesilmeyen çok, sonsuz ve terk olunmayan, kendisinden müstağni olunmayarak yapılan hamd, Rabbimiz Allah’adır."
+  },
+  "mq:food-6": {
+   "text": "Allahım! Bizim için bu içecekte bereket kıl ve bize bundan daha fazla ver."
+  },
+  "mq:food-7": {
+   "text": "Allahım!Onlara rızık olarak verdiklerine bereket ver, onları bağışla ve onlara merhamet et."
+  },
+  "mq:home-1": {
+   "text": "Allah’ın adıyla (çıkarım). Allah’a tevekkül ettim. Güç ve kuvvet, ancak Allah’ındır."
+  },
+  "mq:iftar-0": {
+   "text": "(Kuruluğun gitmesiyle) susuzluk gitti; damarlar ıslandı, (yorgunluk ortadan kalktı ve) Allah’ın izniyle ecir sâbit oldu."
+  },
+  "mq:marriage-0": {
+   "text": "Allah senin için bereketli kılsın ve bereketini dâim etsin.İkinizin arasını hayırda birleştirsin."
+  },
+  "mq:pain-1": {
+   "text": "Bulduğum ve korktuğum (acının) şerrinden, Allah’a ve O’nun kudretine sığınırım."
+  },
+  "mq:rain-0": {
+   "text": "Allahım! Bunu faydalı çok yağmur eyle."
+  },
+  "mq:rain-1": {
+   "text": "Allah’ın lütuf ve rahmetiyle bize yağmur yağdırıldı."
+  },
+  "mq:sick-0": {
+   "text": "Yedi kere: \"Yüce Arş’ın Rabbi olan Yüce Allah’tan sana şifâ vermesini dilerim.\""
+  },
+  "mq:sleep-0": {
+   "text": "Allahım! Senin adını anarak ölür ve senin adını anarak yaşarım."
+  },
+  "mq:sleep-6": {
+   "text": "Bizi yediren, içiren,(başkasına) muhtaç kılmayan ve barındıran Allah’a hamdolsun. Nice koruyanı ve barındıranı olmayan vardır."
+  },
+  "mq:toilet-0": {
+   "text": "[Allah’ın adıyla] Allahım! Erkek ve dişi şeytanlardan sana sığınırım."
+  },
+  "mq:toilet-2": {
+   "text": "(Allahım!) Senden beni bağışlamanı dilerim."
+  },
+  "mq:travel-10": {
+   "text": "Biz, (yolculuktan, vatanımıza selâmet içerisinde) dönenler, tevbe edenler, ibâdet edenler, Rabbimize hamd edenleriz."
+  },
+  "mq:travel-3": {
+   "text": "Allah en büyüktür."
+  },
+  "mq:travel-8": {
+   "text": "Dinini, emânetini ve işlerinin âkibetini Allah’a emânet ederim."
+  },
+  "mq:waking-0": {
+   "text": "Bizi öldürdükten (uykudan) sonra dirilten Allah’a hamd olsun. Dönüş (Kıyâmet günü yeniden diriliş), yalnızca O’nadır."
+  },
+  "mq:wind-0": {
+   "text": "Allahım! Senden bu rüzgarın hayrını, onda bulunanın hayrını ve onunla birlikte gönderilenin hayrını dilerim. Onun şerrinden, onda bulunan şeyin şerrinden ve onunla birlikte gönderilen şeyin şerrinden sana sığınırım."
+  }
+ }
+}

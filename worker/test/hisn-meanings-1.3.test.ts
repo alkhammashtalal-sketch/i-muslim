@@ -1,0 +1,157 @@
+// «حصن المسلم» from IslamHouse, dhikr by dhikr (decision 15 of 1.3; the first rule, add-on 0072-add160): each
+// language's data/hisn-meanings/<code>.json holds the translation paragraph of the dhikrs whose Arabic matched ours,
+// verbatim, and the screens show it with its credit; a dhikr with no row shows nothing new.
+//   verbatim: each fixture row (data/samples/islamhouse-hisn/<code>.json) is the file's row letter for letter, and
+//     where the staged book text is on this machine (data/raw/staging-1.3/islamhouse-hisn, outside git) every row of
+//     the file is found in it, spaces folded (a PDF's line breaks, and its page footers where a paragraph runs over a
+//     page, are layout, not wording);
+//   credit: the book's name in all 32 languages, the translator or publisher IslamHouse names, «IslamHouse», and the
+//     item's page on islamhouse.com; the source in data/sources.json with each language's version;
+//   nothing for the unmatched: every key is one of our entries, and a key with no row gives no row.
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { ALL_LANGS } from '../../shared/langs'
+import { hisnCredit, hisnRow, type HisnFile } from '../../web/src/v2/daily/adhkar/hisn-model'
+import { TOOLS } from '../../web/src/v2/daily/strings-tools'
+import { registerPack } from '../../web/src/i18n/pack-core'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const P = (...x: string[]) => path.join(ROOT, ...x)
+const read = (f: string) => fs.readFileSync(P(f), 'utf8')
+const json = <T>(f: string) => JSON.parse(read(f)) as T
+
+const DIR = 'data/hisn-meanings'
+const FILES = fs
+  .readdirSync(P(DIR))
+  .filter((f) => f.endsWith('.json'))
+  .map((f) => json<HisnFile>(`${DIR}/${f}`))
+type Sample = { lang: string; staged: string; rows: { key: string; text: string; line: number; arLine: number }[] }
+const SAMPLE = (lang: string) => json<Sample>(`data/samples/islamhouse-hisn/${lang}.json`)
+
+// Our entries, as scripts/ingest/islamhouse-hisn-build.py lists them
+const split = json<{ items: { id: string; parts: string[]; quran?: unknown }[] }>('data/adhkar-split.json')
+const highlights = json<{ highlights: { id: string; segments: string[] }[] }>('data/adhkar-highlights.json')
+const mawaqif = json<{ situations: { id: string; stages: { items: { kind: string; segments: string[] }[] }[] }[] }>('data/mawaqif.json')
+const KEYS = new Set<string>([
+  ...split.items.filter((x) => !x.quran).flatMap((x) => x.parts.map((p) => `${p}:${x.id}`)),
+  ...highlights.highlights.filter((h) => h.segments?.length).map((h) => h.id),
+  ...mawaqif.situations.flatMap((s) =>
+    s.stages
+      .flatMap((st) => st.items)
+      .flatMap((it, i) => (it.kind === 'say' && it.segments.length ? [`mq:${s.id}-${i}`] : [])),
+  ),
+])
+
+/** Spaces folded, and a hyphen the PDF set apart from its word joined again, as the build joins a PDF's lines. */
+const fold = (s: string) => s.replace(/\s+/g, ' ').replace(/(\p{L}) -(\p{L})/gu, '$1-$2')
+/** A PDF's text without its page footers: a footnote run (a line «1 …») to the page mark, and the page numbers. */
+function body(text: string) {
+  const out: string[] = []
+  let skip = false
+  for (const l of text.split('\n').map((x) => x.trim())) {
+    if (/^\f?\[\[page \d+\]\]$/.test(l)) {
+      skip = false
+      continue
+    }
+    if (skip) continue
+    if (/^\d{1,2}\s+(?!-)\S/.test(l)) {
+      skip = true
+      continue
+    }
+    if (/^\d{1,3}$/.test(l)) continue
+    out.push(l)
+  }
+  return out.join(' ')
+}
+
+describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
+  it('has languages, each of ours, with its IslamHouse item, page and version', () => {
+    expect(FILES.length).toBeGreaterThanOrEqual(10)
+    for (const f of FILES) {
+      expect(ALL_LANGS, f.lang).toContain(f.lang)
+      expect(f.lang).not.toBe('ar')
+      expect(f.source.url, f.lang).toBe(`https://islamhouse.com/${f.lang}/books/${f.source.item}/`)
+      expect(f.source.version, f.lang).toMatch(/^(\d{4}-\d{2}-\d{2}|[a-z]{2}\d+v[\d.]+ - \d{2}\/\d{2}\/\d{4})$/)
+      expect(Object.keys(f.rows).length, f.lang).toBeGreaterThan(10)
+    }
+  })
+
+  it('keys only our entries, each row a translation in the language (no Arabic, no book numbering left)', () => {
+    for (const f of FILES)
+      for (const [k, row] of Object.entries(f.rows)) {
+        expect(KEYS.has(k), `${f.lang} ${k}`).toBe(true)
+        expect(row.text.trim(), `${f.lang} ${k}`).toBe(row.text)
+        expect(row.text.length, `${f.lang} ${k}`).toBeGreaterThan(2)
+        expect(row.text, `${f.lang} ${k}`).not.toMatch(/^\(?\d{1,3}\)?\s*[-.)]/)
+        // Persian is written in Arabic letters; the others have no Arabic in the meaning
+        if (f.lang !== 'fa') expect((row.text.match(/[ء-ي]/g) ?? []).length, `${f.lang} ${k}`).toBeLessThan(4)
+      }
+  })
+
+  it('the fixture is the file letter for letter, and the file is the staged book text (spaces folded)', () => {
+    let staged = 0
+    for (const f of FILES) {
+      const s = SAMPLE(f.lang)
+      expect(s.rows.length, f.lang).toBeGreaterThan(0)
+      expect(s.rows.length, f.lang).toBeLessThanOrEqual(20)
+      expect(s.staged).toBe(`data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.txt`)
+      for (const r of s.rows) expect(f.rows[r.key]?.text, `${f.lang} ${r.key}`).toBe(r.text)
+      if (!fs.existsSync(P(s.staged))) continue
+      staged++
+      const text = read(s.staged)
+      const plain = fold(text)
+      const paged = fold(body(text))
+      const lines = text.split('\n')
+      for (const r of s.rows) expect(fold(lines.slice(r.line - 1).join(' ')), `${f.lang} ${r.key} at line ${r.line}`).toContain(fold(r.text).slice(0, 24))
+      for (const [k, row] of Object.entries(f.rows)) {
+        const t = fold(row.text)
+        expect(plain.includes(t) || paged.includes(t), `${f.lang} ${k}`).toBe(true)
+      }
+    }
+    // the books are outside git: on a clean tree only the fixture is held
+    expect(staged === 0 || staged === FILES.length).toBe(true)
+  })
+
+  it('credits the book, its translator or publisher and IslamHouse, in every language', () => {
+    for (const code of ALL_LANGS) if (!['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'].includes(code)) registerPack(code, json(`web/src/i18n/packs/${code}.json`))
+    for (const code of ALL_LANGS) {
+      const s = TOOLS[code]
+      for (const k of ['hisnLabel', 'hisnBook', 'humanTr'] as const) expect(s[k]?.trim(), `${code}.${k}`).toBeTruthy()
+    }
+    for (const f of FILES) {
+      const credit = hisnCredit(TOOLS[f.lang as keyof typeof TOOLS].hisnBook, f.source.by)
+      expect(credit, f.lang).toMatch(/ · IslamHouse$/)
+      if (f.source.by) expect(credit, f.lang).toContain(` · ${f.source.by} · `)
+    }
+    expect(hisnCredit('Hisn al-Muslim', null)).toBe('Hisn al-Muslim · IslamHouse')
+    const src = read('web/src/v2/daily/adhkar/hisn.tsx')
+    expect(src).toMatch(/href=\{file\.source\.url\}/)
+    expect(src).toMatch(/hisnCredit\(s\.hisnBook, file\.source\.by\)/)
+    expect(src).toMatch(/s\.humanTr/)
+    // the source and each language's version on the sources page
+    const sources = json<{ sources: { id: string; name: unknown; versions?: Record<string, string>; site?: string }[] }>('data/sources.json').sources
+    const ih = sources.find((x) => x.id === 'islamhouse')!
+    expect(ih.name).toBe('IslamHouse.com')
+    expect(ih.site).toBe('https://islamhouse.com/')
+    expect(ih.versions).toEqual(Object.fromEntries(FILES.map((f) => [f.lang, f.source.version]).sort()))
+  })
+
+  it('gives nothing for an entry with no confident match, and the screens ask by the same keys', () => {
+    for (const f of FILES) {
+      const missing = [...KEYS].filter((k) => !f.rows[k])
+      expect(missing.length, f.lang).toBeGreaterThan(0)
+      for (const k of missing) expect(hisnRow(f, k), `${f.lang} ${k}`).toBeNull()
+      for (const k of Object.keys(f.rows)) expect(hisnRow(f, k)?.text).toBe(f.rows[k].text)
+    }
+    expect(hisnRow(null, 'morning:3008')).toBeNull()
+    const adhkar = read('web/src/v2/daily/adhkar/Adhkar.tsx')
+    expect(adhkar).toMatch(/<HisnMeaning file=\{hisn\} k=\{`\$\{part\}:\$\{h\.id\}`\} \/>/)
+    expect(adhkar).toMatch(/<HisnMeaning file=\{hisn\} k=\{h\.id\} \/>/)
+    expect(adhkar).toMatch(/<HisnMeaning file=\{hisn\} k=\{`mq:\$\{id\}`\} \/>/)
+    expect(read('web/src/v2/daily/mawaqif/Mawaqif.tsx')).toMatch(/<HisnMeaning file=\{hisn\} k=\{`mq:\$\{sit\.id\}-\$\{cur\.index\}`\} \/>/)
+    // each language its own chunk, Arabic none
+    expect(read('web/src/v2/daily/adhkar/hisn.tsx')).toMatch(/import\.meta\.glob<HisnFile>\('\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/data\/hisn-meanings\/\*\.json', \{ import: 'default' \}\)/)
+    expect(fs.existsSync(P(DIR, 'ar.json'))).toBe(false)
+  })
+})

@@ -1,0 +1,112 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846930, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "fr",
+ "source": {
+  "item": 2846930,
+  "url": "https://islamhouse.com/fr/books/2846930/",
+  "title": "La Citadelle du Musulman, issue des invocations du Coran et de la Tradition Prophétique",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_fr_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/fr/ih_books/single/risala_fr_hisnulmuslim.pdf",
+  "version": "fr24v5.0 - 04/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "Ô Allah ! Éloigne de moi mes péchés comme Tu as éloigné l'Orient de l'Occident. Ô Allah ! Purifie-moi de mes péchés comme on purifie l'habit blanc de la saleté. Ô Allah ! Lave-moi de mes péchés par la neige, l'eau et la grêle."
+  },
+  "3104": {
+   "text": "Ô Allah ! Éloigne de moi mes péchés comme Tu as éloigné l'Orient de l'Occident. Ô Allah ! Purifie-moi de mes péchés comme on purifie l'habit blanc de la saleté. Ô Allah ! Lave-moi de mes péchés par la neige, l'eau et la grêle."
+  },
+  "3492": {
+   "text": "Qu’Allah t’accorde la provision de la piété, qu’Il te pardonne ton péché et qu’Il te facilite le bien où que tu sois."
+  },
+  "3518": {
+   "text": "Ô Allah ! Aide-moi à T'évoquer, Te remercier et à T'adorer de la meilleure manière."
+  },
+  "4949": {
+   "text": "Allah nous suffit et quel bon Garant."
+  },
+  "5473": {
+   "text": "Ô Allah ! Nous Te plaçons face à eux et nous cherchons refuge auprès de Toi contre leurs méfaits."
+  },
+  "65527": {
+   "text": "Ô Allah ! Rends cette pluie abondante et bénéfique."
+  },
+  "8281": {
+   "text": "Gloire au Détenteur du Pouvoir absolu, de la Royauté, de la Grandeur et de la Majesté."
+  },
+  "8294": {
+   "text": "Je me réfugie auprès d'Allah, le Majestueux, auprès de Son visage noble et Son autorité éternelle, contre Satan le lapidé."
+  },
+  "8956": {
+   "text": "Ô Allah, je Te demande son bien, le bien qu'il contient et le bien avec lequel il a été envoyé. Et je me refugie auprès de Toi contre son mal, le mal qu'il contient et le mal avec lequel il a été envoyé."
+  },
+  "morning:5490": {
+   "text": "Ô Allah ! C’est par Toi que nous entrons au matin, c’est par Toi que nous entrons au soir, c’est par Toi que nous vivons et c’est par Toi que nous mourons, et vers Toi sera la résurrection."
+  },
+  "morning:5508": {
+   "text": "Pureté à Allah et je Le loue du nombre de Sa création, de la satisfaction de Sa personne, du poids de Son Trône et de l'encre de Ses paroles."
+  },
+  "mq:calamity-0": {
+   "text": "Nous appartenons certes à Allah et c’est vers Lui que nous retournerons. Ô Allah, récompense-moi dans mon malheur et accorde - moi quelque chose de meilleur en échange."
+  },
+  "mq:clothes-0": {
+   "text": "Ô Allah ! Louange à Toi qui m’as habillé. Je Te demande le bien de cet habit et le bien pour lequel il a été fabriqué, et je me réfugie auprès de Toi contre son mal et le mal pour lequel il a été fabriqué."
+  },
+  "mq:fear-0": {
+   "text": "Ô Allah ! Nous Te plaçons face à eux et nous cherchons refuge auprès de Toi contre leurs méfaits."
+  },
+  "mq:food-6": {
+   "text": "Ô Allah ! Bénis-le pour nous et accorde - nous-en davantage."
+  },
+  "mq:food-7": {
+   "text": "Ô Allah ! Bénis-leur ce dont Tu les a pourvus, pardonne-leur et fais-leur miséricorde."
+  },
+  "mq:marriage-0": {
+   "text": "Qu’Allah te bénisse, qu’Il répande Ses bénédictions sur toi et qu’Il vous unisse tous les deux dans le bien."
+  },
+  "mq:mosque-0": {
+   "text": "Ô Allah ! Ouvre-moi les portes de Ta miséricorde."
+  },
+  "mq:mosque-1": {
+   "text": "Je me réfugie auprès d'Allah, le Majestueux, auprès de Son visage noble et Son autorité éternelle, contre Satan le lapidé."
+  },
+  "mq:pain-1": {
+   "text": "Je me réfugie auprès d'Allah et Son omnipotence contre le mal que je ressens et dont je me prémunis."
+  },
+  "mq:rain-0": {
+   "text": "Ô Allah ! Rends cette pluie abondante et bénéfique."
+  },
+  "mq:rain-1": {
+   "text": "Nous avons reçu la pluie par la grâce d'Allah et Sa miséricorde."
+  },
+  "mq:sick-0": {
+   "text": "Je demande à Allah, le Majestueux, le Seigneur du Trône immense qu'Il te guérisse."
+  },
+  "mq:sleep-0": {
+   "text": "En Ton nom, ô Allah, je meurs et je vis."
+  },
+  "mq:sneeze-1": {
+   "text": "Qu'Allah vous guide et réforme votre situation."
+  },
+  "mq:toilet-0": {
+   "text": "[Au nom d’Allah] Ô Allah ! Je me réfugie auprès de Toi contre les démons mâles et femelles."
+  },
+  "mq:toilet-2": {
+   "text": "[J'implore] Ton pardon."
+  },
+  "mq:travel-10": {
+   "text": "Nous sommes de retour, repentants, dévoués et louant notre Seigneur."
+  },
+  "mq:travel-8": {
+   "text": "Je confie à Allah ta religion, le dépôt dont tu es chargé et tes œuvres finales."
+  },
+  "mq:waking-0": {
+   "text": "Louange à Allah, Celui qui nous a fait revivre après nous avoir fait mourir, et vers Lui est le retour."
+  },
+  "mq:wind-0": {
+   "text": "Ô Allah, je Te demande son bien, le bien qu'il contient et le bien avec lequel il a été envoyé. Et je me refugie auprès de Toi contre son mal, le mal qu'il contient et le mal avec lequel il a été envoyé."
+  }
+ }
+}

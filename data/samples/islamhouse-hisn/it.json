@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/it.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/it/it-fortezza-del-musulmano-finale.docx.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2829400, https://islamhouse.com/it/books/2829400/.",
+ "lang": "it",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/it/it-fortezza-del-musulmano-finale.docx.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "O Allāh, distanzia fra me e i miei peccati come hai distanziato fra l’Oriente e l’Occidente. O Allāh, purificami dai miei peccati così come la veste bianca viene purificata dalla sporcizia. O Allāh, lavami dai miei peccati con la neve, l'acqua e la grandine.",
+   "line": 424,
+   "arLine": 422
+  },
+  {
+   "key": "3104",
+   "text": "O Allāh, distanzia fra me e i miei peccati come hai distanziato fra l’Oriente e l’Occidente. O Allāh, purificami dai miei peccati così come la veste bianca viene purificata dalla sporcizia. O Allāh, lavami dai miei peccati con la neve, l'acqua e la grandine.",
+   "line": 424,
+   "arLine": 422
+  },
+  {
+   "key": "3492",
+   "text": "Possa Allah dotarti il timore [Suo] come provvista, [possa Egli] perdonare i tuoi peccati e facilitarti tutto il bene, ovunque tu sia.",
+   "line": 1393,
+   "arLine": 1391
+  },
+  {
+   "key": "3504",
+   "text": "Nel nome di Allāh, mi affido ad Allāh, non c’è alcuna potenza nè forza se non quella [che proviene] da Allāh.",
+   "line": 355,
+   "arLine": 353
+  },
+  {
+   "key": "3518",
+   "text": "O Allāh aiutami a ricordarTi, a ringraziarTi e a compiere il culto per Tenel modo migliore.",
+   "line": 588,
+   "arLine": 586
+  },
+  {
+   "key": "3578",
+   "text": "Mi rifugio in Allāh da Satana [il ribelle], il lapidato.",
+   "line": 1289,
+   "arLine": 1287
+  },
+  {
+   "key": "4828",
+   "text": "[Tutta la] lode è per Allāh, una lode immensa, buona, infinitamente abbondante ed in aumento; [una lode] che non basta mai, alla quale non faremo mai addio e [una lode] di cui non si può fare a meno, o nostro Signore!",
+   "line": 1222,
+   "arLine": 1220
+  },
+  {
+   "key": "4949",
+   "text": "Ci basta Allāh ed Egli è il migliore fiduciario.",
+   "line": 961,
+   "arLine": 959
+  },
+  {
+   "key": "5431",
+   "text": "[Tutta la] lode è per Allāh che mi ha nutrito di questo [alimento] e me lo ha fornito senza alcun movimento da parte mia né forza.",
+   "line": 1219,
+   "arLine": 1217
+  },
+  {
+   "key": "5473",
+   "text": "O Allāh ti poniamo di fronte a loro [lett. alla loro gola] e ci rifugiamo in Te dalle loro cattive azioni.",
+   "line": 955,
+   "arLine": 952
+  },
+  {
+   "key": "5502",
+   "text": "Signore nostro, concedici le cose buone in questo mondo e le cose buone nella vita ultima e salvaci dalla punizione del Fuoco.",
+   "line": 1485,
+   "arLine": 1483
+  },
+  {
+   "key": "5882",
+   "text": "Lode ad Allāh che ci ha dato di cui nutrirci e dissetarci, che ci ha messo a disposizione ciò che è sufficiente per noi e ci ha dato dimora, nel momento in cui molti non hanno nessuno che doni loro di cui essere a sufficienza e una dimora [dove stare].",
+   "line": 861,
+   "arLine": 858
+  },
+  {
+   "key": "5884",
+   "text": "O Allāh, donami la sufficienza dal guadagno lecito [allontanandomi] dal guadagno illecito e donami la sufficienza –per Tua generosità- [in modo che non abbia bisogno di chiedere] ad altri oltre a Te.",
+   "line": 1006,
+   "arLine": 1004
+  },
+  {
+   "key": "5932",
+   "text": "Mi rifugio nelle Parole Pefette di Allāh dal male di ciò che ha creato.",
+   "line": 1407,
+   "arLine": 1405
+  },
+  {
+   "key": "6203",
+   "text": "Non c'è divinità ad aver diritto di adorazione eccetto Allāh, Unico senza associare a Lui [nessuno], a Lui appartiene la Sovranità e a Lui appartiene la Lode ed Egli su ogni cosa è potente. Non c’è alcuna potenza nè forza se non quella [che proviene] da Allāh, Non c'è divinità ad aver diritto di adorazione eccetto Allāh, non rivolgiamo il culto se non a Lui, Sua è la grazia, Sua è la generosità e a Lui appartiene l’eccellente lode. Non c'è divinità ad aver diritto di adorazione eccetto Allāh, a Lui solo rivolgiamo [tutto il culto] con sincerità, a Lui appartiene tutta religione (l’Unicità di Dio), anche se i miscredenti detestano ciò.",
+   "line": 630,
+   "arLine": 628
+  },
+  {
+   "key": "65461",
+   "text": "O Allāh ho agito ingiustamente nei confronti di me stesso di grande ingiustizia e nessuno può perdonare i peccati se non Te, perdonami dunque con un perdono da parte Tua e sii misericordioso nei miei confronti, in verità Tu sei il Perdonatore (Al-Ghafūru), il Misericordioso (Al-Rahīmu).",
+   "line": 580,
+   "arLine": 577
+  },
+  {
+   "key": "65511",
+   "text": "La sete è sparita e le vene sono state inumidite; e la ricompensa è confermata, con la volontà di Allāh.",
+   "line": 1204,
+   "arLine": 1202
+  },
+  {
+   "key": "65527",
+   "text": "O Allah, fai sì che sia un acquazzone benefico.",
+   "line": 1184,
+   "arLine": 1182
+  },
+  {
+   "key": "65873",
+   "text": "O Allah, invia su di noi una pioggia alleviante, piacevole, feconda, utile, non dannosa, immediata non posticipata.",
+   "line": 1173,
+   "arLine": 1171
+  },
+  {
+   "key": "8956",
+   "text": "O Allāh, ti chiedo il suo bene, il bene che vi è in esso ed il bene con cui è stato inviato; e mi rifugio con te dal suo male, dal male che vi è in esso e dal male con cui è stato mandato.",
+   "line": 1163,
+   "arLine": 1161
+  }
+ ]
+}

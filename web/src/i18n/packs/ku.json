@@ -1913,7 +1913,10 @@
   "pageN": "لاپەڕە {n}",
   "wordsPending": "چاوەڕێی سەرچاوەکەیە",
   "wordsNote": "لە ژێر هەر وشەیەکدا واتاکەی بە زمانی ئێوە، پاشان واتای هەموو ئایەتەکە لە وەرگێڕانە پەسەندکراوەکەوە.",
-  "close": "داخستن"
+  "close": "داخستن",
+  "hisnLabel": "واتای زیکر",
+  "hisnBook": "حصن المسلم",
+  "humanTr": "وەرگێڕانی مرۆڤ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "تێگەیشتنتان پشتڕاست بکەنەوە",
@@ -2303,7 +2306,9 @@
   "sources.photo-lesson-prayer-sujud.name": "وێنە: سوجدە لەسەر حەوت ئەندامەکە",
   "sources.photo-lesson-prayer-sujud.take": "وێنەیەکی ڕاستەقینە لە ژێر هەنگاوی «سوجدە» لە وانەی نوێژدا، بڕدراو بۆ سوجدەبەرەکە",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih، CC BY-SA 4.0، لە ڕێگەی Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih، CC BY-SA 4.0، لە ڕێگەی Wikimedia Commons",
+  "sources.islamhouse.take": "حصن المسلم بە زمانی تۆ، بە وەرگێڕانی مرۆڤ: واتای هەر زیکرێک لە ژێر دەقە عەرەبییەکەیدا، لە کوێ وشەکانی لەگەڵ هی ئێمە یەک بگرنەوە",
+  "sources.islamhouse.terms": "سیاسەتی نووسراوی ئەوان ڕێگە بە بڵاوکردنەوەی دووبارە و بەکارهێنان لە ئەپەکاندا دەدات بێ مۆڵەتی پێشوەختە، بە مەرجگەلێک، لەوانە: دەق نەگۆڕدرێت؛ سەرچاوە لەگەڵ وەرگێڕ یان بڵاوکەرەوە بنووسرێت؛ وەشان بپارێزرێت و نوێ بکرێتەوە؛ و ڕیکلامی نەشیاو لە تەنیشت قورئان و فەرموودەوە نەبێت."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "سەرچاوەکان و سوپاس",
