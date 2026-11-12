@@ -8,6 +8,7 @@
 // minute, 60 a day, shared with /api/ask) and the monthly budget (limits.ts). Mock results are cached under
 // "<lang>~mock" so they never reach live mode.
 import type { Lang } from '../../shared/api'
+import { EXPLAIN_LANGS, LANG_REGISTRY } from '../../shared/langs'
 import limits from './config/limits.json'
 import type { Env } from './index'
 import { bump, newCallRefusal } from './limits'
@@ -17,19 +18,9 @@ import { MUYASSAR_NAME, MUYASSAR_URL } from './passage'
 import { d1Lookup, guardFreeText, logGuard } from './fatwa-guard'
 import { quotedSacredTexts } from '../../web/src/trust/sacred'
 
-const EXPLAIN_LANGS: Lang[] = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
-const LANG_NAMES: Record<string, string> = {
-  ar: 'Arabic',
-  en: 'English',
-  ur: 'Urdu',
-  id: 'Indonesian',
-  ms: 'Malay',
-  tr: 'Turkish',
-  fr: 'French',
-  es: 'Spanish',
-  bn: 'Bengali',
-  hi: 'Hindi',
-}
+// Arabic and the 23 languages whose method-2 work is reviewed (decision 29 of 1.3, A9; shared/langs.ts); the eight drafts
+// are refused here and get no button in the web. The language's name for the prompt is the registry's English one.
+const LANG_NAMES: Record<string, string> = Object.fromEntries(LANG_REGISTRY.map((l) => [l.code, l.english]))
 const AYAH_ID = /^quran:\d{1,3}:\d{1,3}$/
 const PASSAGE_ID = /^aqeedah:[a-z]{1,20}:\d{3}$/
 export const MAX_CHARS = 1200
@@ -74,7 +65,9 @@ export async function loadSource(env: Env, id: string): Promise<ExplainSource | 
 }
 
 // Islamic terms as each language usually writes them, in its own script (reply 0020: Latin inside Urdu, Hindi or
-// Bengali, and Arabic-only forms elsewhere, were judged wrong).
+// Bengali, and Arabic-only forms elsewhere, were judged wrong). The later languages (decision 29 of 1.3, A9): the forms of
+// the method-2 glossary (scripts/translate/glossary/<lang>.json: topic.salah, book.tawhid) and of the interface's own
+// pillar titles in the language (web/src/i18n/packs/<lang>.json: «طريق البداية» and «المسلم الجديد»).
 const TERMS: Record<string, string> = {
   en: 'Keep Islamic terms in their usual English transliteration with a short meaning the first time (salah, zakah, tawhid, wudu, tayammum, hajj).',
   fr: 'Keep Islamic terms in their usual French transliteration with a short meaning the first time (salat, zakat, tawhid, ablutions (wudu), tayammum, hajj).',
@@ -85,6 +78,20 @@ const TERMS: Record<string, string> = {
   ur: 'Write in Urdu script only, never in Latin letters; use the usual Urdu terms: نماز، زکوٰۃ، توحید، وضو، تیمم، روزہ، حج.',
   hi: 'Write in Devanagari only, never in Latin letters; use the usual Hindi terms: नमाज़, ज़कात, तौहीद, वुज़ू, तयम्मुम, रोज़ा, हज.',
   bn: 'Write in Bengali script only, never in Latin letters; use the usual Bengali terms: নামাজ, যাকাত, তাওহিদ, অজু, তায়াম্মুম, রোজা, হজ.',
+  fa: 'Write in Persian script only, never in Latin letters; use the usual Persian terms: نماز، زکات، توحید، وضو، تیمم، روزه، حج.',
+  ru: 'Write in Cyrillic only, never in Latin letters; use the usual Russian Islamic terms: молитва (салят), закят, таухид, омовение (вуду), таяммум, пост (саум), хадж.',
+  zh: 'Write in simplified Chinese characters only, never in Latin letters, Japanese kana or Korean; use the usual Chinese Muslim terms: 礼拜, 天课, 认主独一, 小净, 土净, 斋戒, 朝觐.',
+  sw: 'Use the usual Swahili Islamic terms: swala, zaka, tawhidi, udhu, tayammamu, funga (saumu), hija.',
+  de: 'Keep Islamic terms in their usual German form with a short meaning the first time (Gebet (Salah), Zakah, Tauhid, Gebetswaschung (Wudu), Tayammum, Fasten (Saum), Hajj).',
+  uz: 'Write in Uzbek Cyrillic only, never in Latin letters; use the usual Uzbek terms: намоз, закот, тавҳид, таҳорат (вузу), таяммум, рўза, ҳаж.',
+  bs: 'Use the usual Bosnian Islamic terms: namaz, zekat, tevhid, abdest, tejemmum, post (savm), hadž.',
+  tl: 'Keep Islamic terms in their usual Filipino form with a short meaning the first time (pagdarasal (ṣalāh), zakāh, tawḥīd, wuḍū’, tayammum, pag-aayuno (ṣawm), ḥajj).',
+  th: 'Write in Thai script only, never in Latin letters; use the usual Thai Muslim terms: ละหมาด, ซะกาต, เตาฮีด, การอาบน้ำละหมาด (วุฎูอ์), ตะยัมมุม, การถือศีลอด, ฮัจญ์.',
+  vi: 'Keep Islamic terms in their usual Vietnamese form with a short meaning the first time (lễ nguyện (Salah), Zakah, Tawhid, tiểu thanh tẩy (Wudu), Tayammum, nhịn chay (Sawm), Hajj).',
+  ja: 'Write in Japanese (kanji and kana) only, never in Latin letters; use the usual Japanese Muslim terms: 礼拝（サラー）, ザカート, タウヒード, ウドゥー（小浄）, タヤンムム, 斎戒（サウム）, ハッジ.',
+  pt: 'Keep Islamic terms in their usual Portuguese form with a short meaning the first time (oração (salah), zakah, tawhid, ablução (wudu), tayammum, jejum (sawm), hajj).',
+  it: 'Keep Islamic terms in their usual Italian form with a short meaning the first time (preghiera (salah), zakat, tawhid, abluzione (wudu), tayammum, digiuno (sawm), hajj).',
+  az: 'Use the usual Azerbaijani Islamic terms: namaz, zəkat, tövhid, dəstəmaz, təyəmmüm, oruc, həcc.',
 }
 
 export function explainMessages(source: ExplainSource, lang: string): ChatMessage[] {
@@ -118,7 +125,8 @@ const enWords = (s: string) => s.toLowerCase().replace(/[[\]]/g, '').replace(/[^
 
 /** Why an explanation is refused, or null. Empty or over-long output; four consecutive words of a protected text
  *  (the ayah, or an ayah or hadith quoted in a passage); a text not in the language asked for (reply 0021: CJK letters
- *  anywhere, or under 80% of the letters in the language's script); and (reply 0020) Latin letters inside Urdu, Hindi or Bengali,
+ *  outside Chinese and Japanese, or under 80% of the letters in the language's script); and (reply 0020) Latin letters
+ *  inside Urdu, Hindi, Bengali or another non-Latin script (decision 29 of 1.3),
  *  the marks U+066A/U+066C in Arabic or Urdu, and, outside Arabic, six consecutive words of the ayah's Sahih
  *  International meaning (a translated ayah does not match its Arabic words, so the first check alone would miss it). */
 export function explainCheck(text: unknown, protectedTexts: string[], opts: { lang?: string; ayahEn?: string | null } = {}): string | null {
@@ -142,19 +150,49 @@ export function explainCheck(text: unknown, protectedTexts: string[], opts: { la
   return null
 }
 
-/** The text is in the language asked for and its script: no CJK letters; at least 80% of the letters in the
- *  language's script (Arabic: and at most 5% Latin); no Latin inside Urdu, Hindi or Bengali; no U+066A/U+066C. */
+// The script each language is written in (decision 29 of 1.3, A9, for the later languages): at least 80% of the
+// letters must be in it. Uzbek is the Cyrillic of the sources (uz-Cyrl); Kurdish is Central Kurdish in Arabic script.
+const SCRIPT_OF: Record<string, RegExp> = {
+  ar: /\p{Script=Arabic}/gu,
+  ur: /\p{Script=Arabic}/gu,
+  fa: /\p{Script=Arabic}/gu,
+  ps: /\p{Script=Arabic}/gu,
+  ku: /\p{Script=Arabic}/gu,
+  hi: /\p{Script=Devanagari}/gu,
+  bn: /\p{Script=Bengali}/gu,
+  ta: /\p{Script=Tamil}/gu,
+  ml: /\p{Script=Malayalam}/gu,
+  am: /\p{Script=Ethiopic}/gu,
+  th: /\p{Script=Thai}/gu,
+  ru: /\p{Script=Cyrillic}/gu,
+  uz: /\p{Script=Cyrillic}/gu,
+  zh: /\p{Script=Han}/gu,
+  // Kanji, hiragana and katakana, with the marks both kana share (ー, ゛).
+  ja: /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}]/gu,
+}
+const LATIN_LANGS = ['en', 'fr', 'es', 'id', 'ms', 'tr', 'sw', 'ha', 'de', 'bs', 'so', 'yo', 'tl', 'vi', 'pt', 'it', 'az']
+// Non-Latin scripts where Latin letters are refused (more than three): reply 0020 for Urdu, Hindi and Bengali, and the
+// later non-Latin languages alike.
+const NO_LATIN = ['ur', 'hi', 'bn', 'fa', 'ps', 'ku', 'ta', 'ml', 'am', 'th', 'ru', 'uz', 'zh', 'ja']
+
+/** The text is in the language asked for and its script: no Chinese, Japanese or Korean letters (Chinese: no kana or
+ *  Hangul; Japanese: no Hangul); at least 80% of the letters in the language's script (Arabic: and at most 5% Latin);
+ *  no Latin inside a non-Latin script; no U+066A/U+066C in Arabic or Urdu. */
 export function languageCheck(t: string, lang: string): string | null {
   // The text must be in the language asked for (reply 0021: English in the Arabic slot, Chinese inside Urdu).
-  if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(t)) return 'wrong_script'
+  const cjk =
+    lang === 'zh'
+      ? /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u
+      : lang === 'ja'
+        ? /\p{Script=Hangul}/u
+        : /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u
+  if (cjk.test(t)) return 'wrong_script'
   const letters = (t.match(/\p{L}/gu) ?? []).length || 1
   const share = (re: RegExp) => (t.match(re) ?? []).length / letters
   if (lang === 'ar' && (share(/\p{Script=Arabic}/gu) < 0.8 || share(/[A-Za-z]/g) > 0.05)) return 'not_target_language'
-  if (lang === 'ur' && share(/\p{Script=Arabic}/gu) < 0.8) return 'not_target_language'
-  if (lang === 'hi' && share(/\p{Script=Devanagari}/gu) < 0.8) return 'not_target_language'
-  if (lang === 'bn' && share(/\p{Script=Bengali}/gu) < 0.8) return 'not_target_language'
-  if (['en', 'fr', 'es', 'id', 'ms', 'tr'].includes(lang) && share(/\p{Script=Latin}/gu) < 0.8) return 'not_target_language'
-  if (['ur', 'hi', 'bn'].includes(lang) && (t.match(/[A-Za-z]/g) ?? []).length > 3) return 'latin_in_script'
+  if (lang !== 'ar' && SCRIPT_OF[lang] && share(SCRIPT_OF[lang]) < 0.8) return 'not_target_language'
+  if (LATIN_LANGS.includes(lang) && share(/\p{Script=Latin}/gu) < 0.8) return 'not_target_language'
+  if (NO_LATIN.includes(lang) && (t.match(/[A-Za-z]/g) ?? []).length > 3) return 'latin_in_script'
   if (['ar', 'ur'].includes(lang) && /[\u066A\u066C]/.test(t)) return 'odd_marks'
   return null
 }

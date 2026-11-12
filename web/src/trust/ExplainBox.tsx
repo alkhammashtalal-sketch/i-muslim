@@ -5,6 +5,7 @@ import { getExplainStatus, postExplain, type ExplainResult } from '../quran/api'
 import { fmt } from '../quran/format'
 import './trust.css'
 import { ListenText } from '../listen/Listen'
+import { explainOffered } from '../../../shared/langs'
 
 type Props = {
   /** Passage id: an ayah (explained from al-Muyassar) or a book passage (explained from its own text). */
@@ -17,7 +18,8 @@ type Props = {
 /**
  * Rule 12 (CLAUDE.md §3): the text first; a generated explanation only on request. The button reads «بسّط لي» in
  * Arabic and «اشرح لي بلغتي» in the other languages. The box is labelled «شرح آلي», plus «ترجمة آلية» outside
- * Arabic and English, plus «تجريبي» in mock mode, with a link to its source. Hidden when the server switch is off.
+ * Arabic and English, plus «تجريبي» in mock mode, with a link to its source. Hidden when the server switch is off, and
+ * in the languages it is not offered in (shared/langs.ts EXPLAIN_LANGS).
  */
 export function ExplainBox({ id, sourceName, sourceUrl }: Props) {
   const { t, lang } = useI18n()
@@ -33,7 +35,9 @@ export function ExplainBox({ id, sourceName, sourceUrl }: Props) {
     }
   }, [])
 
-  if (!enabled) return null
+  // Arabic and the 23 languages whose method-2 work is reviewed (decision 29 of 1.3, A9; shared/langs.ts): the eight
+  // drafts show no button until a speaker reviews a sample.
+  if (!enabled || !explainOffered(lang)) return null
   const cur = state?.key === key ? state.r : null
   const run = async () => {
     setState({ key, r: 'loading' })

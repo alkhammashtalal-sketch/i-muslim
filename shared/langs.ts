@@ -133,3 +133,13 @@ export const langDir = (code: string): 'rtl' | 'ltr' => BY_CODE.get(code)?.dir ?
 /** Whether the language is written in Latin letters (its own name is: «Türkçe», «Filipino»; not «اردو», «বাংলা», «Ўзбекча»).
  *  A Latin name of a source or a work stands in its own line only there (add-on 0072-add160 §أ10). */
 export const writtenInLatin = (code: string): boolean => /[A-Za-z]/.test(BY_CODE.get(code)?.native ?? '')
+
+/** Method 2's languages still in draft (decisions 8 and 29 of 1.3): no speaker has reviewed a sample of their machine
+ *  translations, so what method 2 makes in them stays out of the app (relay/w1/0072-review-queue/method2-1.3/README.md).
+ *  The other 23 (every language but Arabic and these) are reviewed. */
+export const METHOD2_DRAFT_LANGS = ['am', 'yo', 'so', 'ta', 'ml', 'ha', 'ps', 'ku'] as const satisfies readonly Lang[]
+/** «بسّط لي» / «اشرح لي بلغتي» (CLAUDE.md §3 rule 12; decision 29 of 1.3, item A9): Arabic, and the 23 languages whose
+ *  method-2 work is reviewed. The drafts show no button until a speaker reviews a sample. The Worker refuses the others
+ *  (worker/src/explain.ts) and the web shows the button only for these (web/src/trust/ExplainBox.tsx). */
+export const EXPLAIN_LANGS = ALL_LANGS.filter((l) => !(METHOD2_DRAFT_LANGS as readonly string[]).includes(l)) as readonly Lang[]
+export const explainOffered = (code: string): boolean => (EXPLAIN_LANGS as readonly string[]).includes(code)
