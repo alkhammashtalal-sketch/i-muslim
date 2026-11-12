@@ -21,8 +21,11 @@ const WEB = path.resolve(__dirname, '../../web')
  *  682,992 → 639,129. The style sheets and the folders kept their lines. */
 export const MEASURED = {
   web: { mainGzip: 360_710, bootGzip: 616_315, cssGzip: 41_048 },
-  ios: { mainGzip: 193_217, bootGzip: 633_631, cssGzip: 41_102, assets: 83_916_404 },
-  android: { mainGzip: 195_313, bootGzip: 639_129, cssGzip: 45_992, assets: 68_660_079 },
+  // The apps' main lines raised once after ب10 (one adhkar page, merge c37fd3c9): the bundler folded into the main chunk
+  // a shared file the first screen already read, so main grew (iPhone 193,217 → 200,210, Android 195,313 → 202,319) and
+  // the code before the first screen did not (docs/PERFORMANCE.md). Its own boot line stays the lower one.
+  ios: { mainGzip: 200_210, bootGzip: 633_631, cssGzip: 41_102, assets: 83_916_404 },
+  android: { mainGzip: 202_319, bootGzip: 639_129, cssGzip: 45_992, assets: 68_660_079 },
 } as const
 /** The budget: what was measured, plus 3%. */
 export const BUDGET_MARGIN = 0.03

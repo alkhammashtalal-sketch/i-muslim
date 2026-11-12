@@ -129,7 +129,7 @@ and fails when any of these is more than **3%** over what was measured after thi
 
 | | web | iPhone | Android |
 | --- | --- | --- | --- |
-| Main (gzip) | 360,710 → 371,532 | 193,217 → 199,014 | 195,313 → 201,173 |
+| Main (gzip) | 360,710 → 371,532 | 200,210 → 206,217 | 202,319 → 208,389 |
 | Before the first screen (gzip) | 616,315 → 634,805 | 633,631 → 652,640 | 639,129 → 658,303 |
 | First-screen CSS (gzip) | 41,048 → 42,280 | 41,102 → 42,336 | 45,992 → 47,372 |
 | App folder without the offline copy (bytes) | — | 83,916,404 → 86,433,897 | 68,660,079 → 70,719,882 |
@@ -144,3 +144,9 @@ here and in the test with its reason.
 
 
 Measure by hand: `cd web && node scripts/size-report.mjs --public` (about a minute; `--offline` adds the offline copy).
+
+**Raised once, for ب10 (one adhkar page, 12 November, merge `c37fd3c9`):** the adhkar page now carries the situations'
+grid (`v2/daily/mawaqif/MawaqifTiles.tsx`), and the bundler folded into the apps' main chunk a shared file the first
+screen already read. The apps' main grew (iPhone 193,217 → 200,210, Android 195,313 → 202,319 bytes gzip) while the code
+before the first screen stayed under its lower line (the share cards' one). Lazy-loading the grid did not undo it, and a
+named group for the calendar strings did not either; the two main lines were measured again. The web's are unchanged.
