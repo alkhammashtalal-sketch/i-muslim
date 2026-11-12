@@ -1,0 +1,200 @@
+// Item A1, batch 1 (decisions-1.3 #28 (ب)): al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1) into Malay,
+// German, Portuguese and Urdu, as a draft (data/method2/muyassar/<lang>.json), shown only after an independent review.
+//   - the checker (scripts/translate/check.mjs checkMuyassarRow): the Arabic of data/processed byte for byte, the batch's
+//     scope, the structural guard (sentences, length, script), the glossary's renderings, the human translation of a
+//     quoted ayah, no exclamation mark, the back-translation, the machine label;
+//   - the publish script (scripts/translate/publish-muyassar-m2.mjs) writes only what passed the review and the checker,
+//     with label reviewed-mt, and never deletes or replaces a file;
+//   - against the data: every draft passes the checker and the app's own guard (worker/src/explain.ts alignedCheck).
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+// @ts-expect-error a plain .mjs script
+import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, splitSentences } from '../../scripts/translate/check.mjs'
+// @ts-expect-error a plain .mjs script
+import { passedKeys, publishMuyassar } from '../../scripts/translate/publish-muyassar-m2.mjs'
+import { alignedCheck } from '../src/explain'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const DATA = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
+const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'))
+
+type Row = Record<string, unknown> & { id: string; ar: string; sentences: string[] }
+
+// A made-up Muyassar-like text (not a source text): three sentences, four glossary terms.
+const AR = 'قال الرسول لأصحابه: أقيموا الصلاة. وأخبرهم أن الجنة حق؛ وأن الله غفور رحيم.'
+const AYAH = 'نص آية مصطنع للاختبار وحده'
+const DE = ['Der Gesandte sagte zu seinen Gefährten: Verrichtet das Gebet.', 'Und er teilte ihnen mit, dass das Paradies wahr ist;', 'und dass Allah vergebend und barmherzig ist.']
+const BACK = ['The Messenger said to his companions: Perform the prayer.', 'And he told them that Paradise is true;', 'and that Allah is forgiving and merciful.']
+
+function ctxFor(lang: string, sources: Record<string, string>, meanings: Record<string, string> = {}) {
+  return {
+    gl: read(`scripts/translate/glossary/${lang}.json`),
+    source: (id: string) => sources[id] ?? null,
+    ayah: (id: string) => (sources[id] ? { ar: AYAH, en: null } : null),
+    scope: new Set(Object.keys(sources)),
+    meaning: (_l: string, q: { sura: number; aya: number }) => meanings[`${q.sura}:${q.aya}`] ?? '',
+  }
+}
+function row(lang: string, id: string, ar: string, sentences: string[], back: string[], extra: Record<string, unknown> = {}): Row {
+  const gl = read(`scripts/translate/glossary/${lang}.json`)
+  const text = sentences.join(' ')
+  return {
+    id,
+    ar,
+    sentences,
+    text,
+    backSentences: back,
+    backTranslation: back.join(' '),
+    glossaryTerms: muyassarGlossaryTerms(ar, text, muyassarEntries(gl)),
+    mark: 'machine',
+    label: 'ترجمة آلية',
+    status: 'draft',
+    reviewer: null,
+    ...extra,
+  }
+}
+const errorsOf = async (r: Row, lang: string, ctx: ReturnType<typeof ctxFor>) => ((await checkMuyassarRow(r, lang, ctx)) as { errors: string[] }).errors
+
+describe('A1 batch 1: the checker of the Muyassar drafts', () => {
+  const ctx = ctxFor('de', { 'quran:1:1': AR })
+
+  it('splits the Arabic as the app does, and passes a faithful row', async () => {
+    expect(splitSentences(AR)).toHaveLength(3)
+    const r = row('de', 'quran:1:1', AR, DE, BACK)
+    expect(r.glossaryTerms).toEqual(['m.allah', 'm.jannah', 'm.rasul', 'm.salah'])
+    expect(await errorsOf(r, 'de', ctx)).toEqual([])
+  })
+
+  it('refuses an Arabic that is not the data byte for byte, and an ayah outside the batch', async () => {
+    expect((await errorsOf(row('de', 'quran:1:1', AR.replace('حق', 'حقّ'), DE, BACK), 'de', ctx)).join()).toMatch(/byte for byte/)
+    expect((await errorsOf(row('de', 'quran:1:2', AR, DE, BACK), 'de', { ...ctx, source: () => AR })).join()).toMatch(/not in the batch/)
+  })
+
+  it('refuses a sentence count or a length out of the guard, and an exclamation mark', async () => {
+    expect((await errorsOf(row('de', 'quran:1:1', AR, DE.slice(0, 2), BACK.slice(0, 2)), 'de', ctx)).join()).toMatch(/count_mismatch/)
+    expect((await errorsOf(row('de', 'quran:1:1', AR, [DE[0], 'Ja;', DE[2]], BACK), 'de', ctx)).join()).toMatch(/length_ratio: sentence 2/)
+    expect((await errorsOf(row('de', 'quran:1:1', AR, [DE[0], DE[1], 'und dass Allah vergebend und barmherzig ist!'], BACK), 'de', ctx)).join()).toMatch(/exclamation/)
+  })
+
+  it('wants the glossary’s rendering of each term, or the reason it is not one here', async () => {
+    const garden = [DE[0], 'Und er teilte ihnen mit, dass der Garten wahr ist;', DE[2]]
+    expect((await errorsOf(row('de', 'quran:1:1', AR, garden, BACK), 'de', ctx)).join()).toMatch(/الجنة.*Paradies/)
+    expect(await errorsOf(row('de', 'quran:1:1', AR, garden, BACK, { termExceptions: { 'm.jannah': 'a garden of this world here' } }), 'de', ctx)).toEqual([])
+    const r = row('de', 'quran:1:1', AR, DE, BACK)
+    expect((await errorsOf({ ...r, glossaryTerms: ['m.allah'] }, 'de', ctx)).join()).toMatch(/glossaryTerms should be/)
+  })
+
+  it('wants a back-translation per sentence and the machine label', async () => {
+    expect((await errorsOf(row('de', 'quran:1:1', AR, DE, BACK.slice(0, 1)), 'de', ctx)).join()).toMatch(/backSentences/)
+    expect((await errorsOf({ ...row('de', 'quran:1:1', AR, DE, BACK), label: 'reviewed-mt' }, 'de', ctx)).join()).toMatch(/ترجمة آلية/)
+  })
+
+  it('refuses any Latin letter in Urdu', async () => {
+    const ar = 'وأن الله غفور رحيم.'
+    const c = ctxFor('ur', { 'quran:1:1': ar })
+    expect(await errorsOf(row('ur', 'quran:1:1', ar, ['اور اللہ بخشنے والا، رحم والا ہے۔'], ['And Allah is forgiving, merciful.']), 'ur', c)).toEqual([])
+    expect((await errorsOf(row('ur', 'quran:1:1', ar, ['اور Allah بخشنے والا، رحم والا ہے۔'], ['And Allah is forgiving, merciful.']), 'ur', c)).join()).toMatch(/Latin letters in Urdu/)
+  })
+
+  it('gives an ayah the Muyassar quotes by its human translation from our data, never translated', async () => {
+    const ar = 'ثم قال تعالى: {رَبَّنَا ظَلَمْنَا أَنْفُسَنَا (7:23)} فتاب الله عليه.'
+    const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt.'
+    const c = ctxFor('de', { 'quran:1:1': ar }, { '7:23': `Sie (beide) sagten: „${human} Und …“` })
+    const s = [`Dann sagte Er, erhaben ist Er: „${human}“ [7:23]; und Allah nahm seine Reue an.`]
+    const b = ['Then He, exalted is He, said: "Our Lord, we have wronged ourselves." [7:23]; and Allah accepted his repentance.']
+    const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human }
+    expect((await errorsOf(row('de', 'quran:1:1', ar, s, b), 'de', c)).join()).toMatch(/humanQuotes/)
+    expect(await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [q] }), 'de', c)).toEqual([])
+    expect((await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [{ ...q, text: 'Unser Herr, wir haben gesündigt.' }] }), 'de', c)).join()).toMatch(/not in german_rwwad 7:23|verbatim/)
+  })
+})
+
+describe('A1 batch 1: the publish script', () => {
+  const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'muyassar-m2-'))
+  const sources = { 'quran:1:1': AR, 'quran:1:2': AR, 'quran:1:3': AR }
+  const setup = () => {
+    const dataDir = tmp()
+    const outDir = tmp()
+    const rows = [
+      row('de', 'quran:1:1', AR, DE, BACK),
+      row('de', 'quran:1:2', AR, [DE[0], DE[1], 'und dass Allah vergebend und barmherzig ist!'], BACK),
+      row('de', 'quran:1:3', AR, DE, BACK),
+    ]
+    fs.writeFileSync(path.join(dataDir, 'de.json'), JSON.stringify({ lang: 'de', set: 'muyassar', rows }))
+    fs.mkdirSync(path.join(outDir, 'de'))
+    fs.writeFileSync(path.join(outDir, 'de/1_3.json'), 'OLD')
+    fs.writeFileSync(path.join(outDir, 'de/9_9.json'), 'KEEP')
+    return { dataDir, outDir }
+  }
+  const verdicts = [
+    { id: 'quran:1:1', lang: 'de', verdict: 'pass', reason: 'faithful' },
+    { id: 'quran:1:2', lang: 'de', verdict: 'pass', reason: 'ok' },
+    { id: 'quran:1:3', lang: 'de', verdict: 'pass', reason: 'ok' },
+    { id: 'quran:1:4', lang: 'de', verdict: 'fail', reason: 'adds a ruling' },
+    { id: 'quran:1:5', lang: 'de', verdict: 'pass', reason: 'ok' },
+  ]
+    .map((v) => JSON.stringify(v))
+    .join('\n')
+
+  it('reads the verdicts in their forms', () => {
+    expect([...passedKeys(verdicts)].sort()).toEqual(['quran:1:1|de', 'quran:1:2|de', 'quran:1:3|de', 'quran:1:5|de'])
+    expect([...passedKeys(JSON.stringify({ pass: ['quran:1:1|de'] }))]).toEqual(['quran:1:1|de'])
+    expect([...passedKeys(JSON.stringify([{ id: 'quran:1:1', lang: 'de', verdict: 'ناجح' }, { id: 'quran:1:2', lang: 'de', verdict: 'fail' }]))]).toEqual(['quran:1:1|de'])
+  })
+
+  it('writes only what passed the review and the checker, labelled reviewed-mt, and never deletes or replaces a file', async () => {
+    const { dataDir, outDir } = setup()
+    const r = await publishMuyassar({ verdicts, dataDir, outDir, reviewedAt: '2026-11-20', ctxOf: async () => ctxFor('de', sources) })
+    expect(r.written).toEqual([path.join('de', '1_1.json')])
+    expect(r.refused.map((x: { key: string }) => x.key)).toEqual(['quran:1:2|de'])
+    expect(r.exists).toEqual([path.join('de', '1_3.json')])
+    expect(r.notInData).toEqual(['quran:1:5|de'])
+    const out = JSON.parse(fs.readFileSync(path.join(outDir, 'de/1_1.json'), 'utf8'))
+    expect(out).toEqual({ id: 'quran:1:1', lang: 'de', text: DE.join(' '), sentences: DE, label: 'reviewed-mt', reviewed_at: '2026-11-20', reviewer: 'independent model review' })
+    expect(fs.readFileSync(path.join(outDir, 'de/1_3.json'), 'utf8')).toBe('OLD')
+    expect(fs.readFileSync(path.join(outDir, 'de/9_9.json'), 'utf8')).toBe('KEEP')
+    expect(fs.existsSync(path.join(outDir, 'de/1_2.json'))).toBe(false)
+    expect(fs.existsSync(path.join(outDir, 'de/1_4.json'))).toBe(false)
+  })
+
+  it('writes nothing on a dry run, and wants a date', async () => {
+    const { dataDir, outDir } = setup()
+    const r = await publishMuyassar({ verdicts, dataDir, outDir, reviewedAt: '2026-11-20', dryRun: true, ctxOf: async () => ctxFor('de', sources) })
+    expect(r.written).toHaveLength(1)
+    expect(fs.readdirSync(path.join(outDir, 'de')).sort()).toEqual(['1_3.json', '9_9.json'])
+    await expect(publishMuyassar({ verdicts, dataDir, outDir, reviewedAt: 'today' })).rejects.toThrow(/YYYY-MM-DD/)
+  })
+})
+
+describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
+  it('every draft passes the checker (the Arabic of data/processed, the batch, the guard, the glossary)', async () => {
+    const r = (await checkMuyassar({ quiet: true })) as { errors: string[]; stats: Record<string, { rows: number; planned: number }> }
+    expect(r.errors.slice(0, 20)).toEqual([])
+    expect(Object.keys(r.stats).length).toBeGreaterThan(0)
+    for (const [lang, s] of Object.entries(r.stats)) expect(s.rows, lang).toBeGreaterThan(0)
+  }, 120_000)
+
+  it('every draft passes the app’s own structural guard (alignedCheck), and is marked machine with no reviewer yet', () => {
+    const ayah = new Map<string, string>()
+    for (const l of fs.readFileSync(path.join(ROOT, 'data/processed/quran.jsonl'), 'utf8').split('\n')) {
+      if (!l.trim()) continue
+      const q = JSON.parse(l) as { id: string; text: string }
+      ayah.set(q.id, q.text)
+    }
+    let n = 0
+    for (const lang of ['ms', 'de', 'pt', 'ur']) {
+      const f = path.join(ROOT, `data/method2/muyassar/${lang}.json`)
+      if (!fs.existsSync(f)) continue
+      const d = JSON.parse(fs.readFileSync(f, 'utf8')) as { rows: (Row & { status: string; reviewer: null; label: string })[] }
+      for (const r of d.rows) {
+        n++
+        const g = alignedCheck({ sentences: r.sentences }, splitSentences(r.ar), lang, [ayah.get(r.id) ?? ''])
+        expect(g.rejected, `${lang} ${r.id}`).toBeNull()
+        expect([r.status, r.reviewer, r.label], `${lang} ${r.id}`).toEqual(['draft', null, 'ترجمة آلية'])
+      }
+    }
+    expect(n).toBeGreaterThan(0)
+  })
+})

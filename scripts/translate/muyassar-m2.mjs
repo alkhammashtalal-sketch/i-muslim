@@ -67,6 +67,7 @@ export function buildRow(id, ar, entry, gl) {
     backTranslation: backSentences.join(' '),
     glossaryTerms: muyassarGlossaryTerms(ar, text, muyassarEntries(gl)),
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
+    ...(entry.q?.length ? { humanQuotes: entry.q } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',

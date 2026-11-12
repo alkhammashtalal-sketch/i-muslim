@@ -269,7 +269,9 @@ function humanMeaning(lang, q) {
 //      the ayah's Arabic; sharing six words with its Sahih International meaning is a warning;
 //   3. every glossary term (the glossary's `muyassar` section) found in the Arabic is rendered by its form, unless the
 //      row names it in `termExceptions` with the reason; `glossaryTerms` lists exactly the terms rendered;
-//   4. no exclamation mark; a back-translation to English sentence by sentence; marked machine «ترجمة آلية», a draft
+//   4. an ayah the Muyassar quotes ({…}) is never translated: `humanQuotes` gives it by the human translation of its
+//      meaning in our data (the source the app shows for the language), verbatim and found there;
+//   5. no exclamation mark; a back-translation to English sentence by sentence; marked machine «ترجمة آلية», a draft
 //      with no reviewer (or reviewed with one).
 export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur']
 export const MUYASSAR_DIR = 'data/method2/muyassar'
@@ -336,15 +338,19 @@ export async function checkMuyassarRow(row, lang, ctx) {
   } else if (share(/\p{Script=Latin}/gu) < 0.8) err('not_target_language: under 80% Latin script')
   if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(text)) err('wrong_script')
   const ay = ctx.ayah?.(row.id)
-  if (ay?.ar) {
+  // the ayah, and any ayah the Muyassar quotes: no four consecutive words of them (the Arabic is never carried over)
+  const protectedTexts = [ay?.ar, ...[...(row.ar ?? '').matchAll(/\{([^}]*)\}|﴿([^﴾]*)﴾/g)].map((x) => x[1] ?? x[2])].filter(Boolean)
+  if (protectedTexts.length) {
     const norm = await normalizer()
     const out4 = ` ${norm(text)} `
-    const w = norm(ay.ar).split(' ').filter(Boolean)
-    for (let i = 0; i + 4 <= w.length; i++)
-      if (out4.includes(` ${w.slice(i, i + 4).join(' ')} `)) {
-        err('copies_protected_text: four words of the ayah')
-        break
-      }
+    outer: for (const p of protectedTexts) {
+      const w = norm(p).split(' ').filter(Boolean)
+      for (let i = 0; i + 4 <= w.length; i++)
+        if (out4.includes(` ${w.slice(i, i + 4).join(' ')} `)) {
+          err('copies_protected_text: four words of an ayah')
+          break outer
+        }
+    }
   }
   if (ay?.en) {
     const mine = ` ${words(text).join(' ')} `
@@ -366,6 +372,19 @@ export async function checkMuyassarRow(row, lang, ctx) {
   for (const k of Object.keys(exc)) if (!found.some((o) => o.keys.includes(k))) err(`termExceptions names ${k}, which the Arabic does not have`)
   const want = muyassarGlossaryTerms(row.ar ?? '', text, entries)
   if (JSON.stringify([...(row.glossaryTerms ?? [])].sort()) !== JSON.stringify(want)) err(`glossaryTerms should be ${JSON.stringify(want)}`)
+  // an ayah the Muyassar quotes ({…} or ﴿…﴾) is never translated: it is given by the human translation of its meaning
+  // in our data (the source the app shows for the language), verbatim, with its reference
+  const quoted = [...(row.ar ?? '').matchAll(/\{[^}]*\}|﴿[^﴾]*﴾/g)].map((x) => x[0])
+  const hq = row.humanQuotes ?? []
+  if (quoted.length && hq.filter((q) => q.kind === 'ayah').length < quoted.length) err(`the Muyassar quotes ${quoted.length} ayah(s); each is given by its human translation in humanQuotes`)
+  const meaning = ctx.meaning ?? humanMeaning
+  for (const q of hq) {
+    if (q.kind !== 'ayah' || !q.text || !q.sourceKey || !(q.sura > 0) || !(q.aya > 0)) err('a humanQuotes entry is { kind: "ayah", sura, aya, ref, sourceKey, source, text }')
+    else {
+      if (!text.includes(q.text)) err(`the human translation of ${q.ref} is not in the translation verbatim`)
+      if (!meaning(lang, q).includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+    }
+  }
   // 4. the rest
   if ([...list, ...(row.backSentences ?? [])].some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
   if (!Array.isArray(row.backSentences) || row.backSentences.length !== list.length || row.backSentences.some((s) => typeof s !== 'string' || !s.trim()))
