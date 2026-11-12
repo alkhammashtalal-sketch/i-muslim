@@ -2093,7 +2093,10 @@
     "ar": "يوم القيامة",
     "translit": "yawm al-qiyāmah",
     "render": "Tag der Auferstehung",
-    "back": "the Day of Resurrection"
+    "back": "the Day of Resurrection",
+    "forms": [
+     "Tages der Auferstehung"
+    ]
    },
    "m.akhirah": {
     "ar": "الآخرة",
