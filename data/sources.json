@@ -358,6 +358,41 @@
    "site": "https://quranenc.com/ar/home"
   },
   {
+   "id": "saadi-tr",
+   "group": "quran",
+   "name": { "ar": "تفسير السعدي مترجمًا", "en": "Tafsir al-Saʿdi in translation", "ur": "تفسیر السعدی کا ترجمہ", "id": "Terjemahan Tafsir as-Saʿdi", "ms": "Terjemahan Tafsir as-Saʿdi", "tr": "Sa‘dî Tefsiri çevirisi", "fr": "Traduction du Tafsir as-Saʿdi", "es": "Traducción del Tafsir as-Saʿdi", "bn": "তাফসীরে সা‘দীর অনুবাদ", "hi": "तफ़सीर अस-सादी का अनुवाद" },
+   "take": {
+    "ar": "ترجمة بشرية إلى {n} لغات، تظهر في «اشرح لي بلغتي» إن كانت لغتك منها",
+    "en": "Translated by people into {n} languages; shown in «Explain in my language» when yours is among them",
+    "ur": "{n} زبانوں میں انسانی ترجمہ؛ اگر آپ کی زبان ان میں ہو تو «میری زبان میں سمجھائیں» میں دکھایا جاتا ہے",
+    "id": "Diterjemahkan oleh manusia ke {n} bahasa; tampil di «Jelaskan dalam bahasaku» bila bahasa Anda termasuk",
+    "ms": "Diterjemahkan oleh manusia ke {n} bahasa; dipaparkan dalam «Terangkan dalam bahasa saya» jika bahasa anda termasuk",
+    "tr": "İnsanlar tarafından {n} dile çevrilmiş; diliniz aralarındaysa «Benim dilimde açıkla» içinde görünür",
+    "fr": "Traduit par des personnes en {n} langues ; affiché dans « Expliquer dans ma langue » si la vôtre en fait partie",
+    "es": "Traducido por personas a {n} idiomas; aparece en «Explícamelo en mi idioma» si el tuyo está entre ellos",
+    "bn": "মানুষের করা অনুবাদ, {n}টি ভাষায়; আপনার ভাষা তার মধ্যে থাকলে «আমার ভাষায় বুঝিয়ে দিন»-এ দেখানো হয়",
+    "hi": "लोगों द्वारा {n} भाषाओं में अनूदित; आपकी भाषा इनमें हो तो «मेरी भाषा में समझाएँ» में दिखता है"
+   },
+   "published": { "ar": "موسوعة القرآن الكريم", "en": "The Noble Quran Encyclopedia", "ur": "قرآن کریم انسائیکلوپیڈیا", "id": "Ensiklopedia Al-Qur'an Al-Karim", "ms": "Ensiklopedia Al-Quran Al-Karim", "tr": "Kur'ân-ı Kerîm Ansiklopedisi", "fr": "Encyclopédie du Noble Coran", "es": "Enciclopedia del Noble Corán", "bn": "আল-কুরআনুল কারীম বিশ্বকোষ", "hi": "क़ुरआन करीम विश्वकोश" },
+   "terms": {
+    "ar": "يتاح النقل بشروطهم السبعة، منها: بلا تعديل ولا إضافة ولا حذف، وذكر الناشر والمصدر ورقم الإصدار، والتحديث مع كل إصدار جديد.",
+    "en": "Republishing is allowed under their seven terms, among them: no change, addition or deletion; naming the publisher, the source and the version number; and updating with each new version.",
+    "ur": "ان کی سات شرائط کے ساتھ نقل کی اجازت ہے، جن میں: کوئی تبدیلی، اضافہ یا حذف نہیں؛ ناشر، ماخذ اور ورژن نمبر کا ذکر؛ اور ہر نئے ورژن کے ساتھ تازہ کاری۔",
+    "id": "Boleh diterbitkan ulang dengan tujuh syarat mereka, di antaranya: tanpa perubahan, penambahan, atau penghapusan; menyebut penerbit, sumber, dan nomor versi; serta memperbarui setiap ada versi baru.",
+    "ms": "Boleh diterbitkan semula dengan tujuh syarat mereka, antaranya: tanpa pindaan, tambahan atau pemadaman; menyebut penerbit, sumber dan nombor versi; serta mengemas kini setiap kali ada versi baharu.",
+    "tr": "Yedi şartlarıyla yeniden yayımlanabilir; bunlardan bazıları: değiştirmeden, eklemeden ve silmeden; yayıncı, kaynak ve sürüm numarası belirtilerek; her yeni sürümle güncellenerek.",
+    "fr": "La republication est permise selon leurs sept conditions, dont : aucune modification, aucun ajout ni suppression ; citer l'éditeur, la source et le numéro de version ; mettre à jour à chaque nouvelle version.",
+    "es": "Se permite volver a publicar con sus siete condiciones, entre ellas: sin cambios, añadidos ni supresiones; citar al editor, la fuente y el número de versión; y actualizar con cada nueva versión.",
+    "bn": "তাদের সাতটি শর্তে পুনঃপ্রকাশের অনুমতি আছে, যেমন: কোনো পরিবর্তন, সংযোজন বা বাদ না দেওয়া; প্রকাশক, উৎস ও সংস্করণ নম্বর উল্লেখ করা; এবং প্রতিটি নতুন সংস্করণে হালনাগাদ করা।",
+    "hi": "उनकी सात शर्तों के साथ पुनः प्रकाशन की अनुमति है, जिनमें: कोई बदलाव, जोड़ या हटाना नहीं; प्रकाशक, स्रोत और संस्करण संख्या का उल्लेख; और हर नए संस्करण के साथ अद्यतन।"
+   },
+   "termsUrl": "https://quranenc.com/ar/home/api",
+   "version": "1.0.0",
+   "langs": ["fa", "id", "ru", "sw", "tr"],
+   "fetched": ["2026-11-12"],
+   "site": "https://quranenc.com/ar/home"
+  },
+  {
    "id": "hadeethenc",
    "group": "hadith",
    "name": { "ar": "موسوعة الأحاديث النبوية المترجمة", "en": "Encyclopedia of Translated Prophetic Hadiths", "ur": "مترجم احادیثِ نبویہ کا انسائیکلوپیڈیا", "id": "Ensiklopedia Hadis Nabi Terjemahan", "ms": "Ensiklopedia Hadis Nabi Terjemahan", "tr": "Tercümeli Nebevî Hadisler Ansiklopedisi", "fr": "Encyclopédie des hadiths prophétiques traduits", "es": "Enciclopedia de hadices proféticos traducidos", "bn": "অনূদিত নববী হাদীস বিশ্বকোষ", "hi": "अनूदित नबवी हदीस विश्वकोश" },

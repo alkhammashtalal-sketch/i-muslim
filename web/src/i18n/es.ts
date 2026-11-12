@@ -255,6 +255,7 @@ const es: Strings = {
   meaningMine: 'Significado de la aleya en español', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Enciclopedia del Noble Corán, versión {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Notas",
+  humanTranslationTag: "Traducido por personas",
   meaningEnButton: 'Significado en inglés',
   speakMeaningMine: 'El significado de la aleya, en la traducción de {translator}',
   meaningArchive: 'Archivo del proyecto Ayat',

@@ -255,6 +255,7 @@ const hi: Strings = {
   meaningMine: 'आयत का हिंदी अर्थ', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "क़ुरआन करीम विश्वकोश, संस्करण {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "फ़ुटनोट",
+  humanTranslationTag: "लोगों द्वारा अनुवाद",
   meaningEnButton: 'अंग्रेज़ी में अर्थ',
   speakMeaningMine: 'आयत का अर्थ, {translator} के अनुवाद में',
   meaningArchive: 'आयात परियोजना का संग्रह',

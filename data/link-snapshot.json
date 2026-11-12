@@ -8677,6 +8677,30 @@
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/indonesian_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/persian_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/russian_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/swahili_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/turkish_saadi": {
+   "status": 200,
+   "ok": true
+  },
+  "https://quranenc.com/en/browse/urdu_saadi": {
+   "status": 200,
+   "ok": true
+  },
   "https://shamela.ws/": {
    "status": 200,
    "ok": true

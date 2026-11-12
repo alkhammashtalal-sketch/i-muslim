@@ -256,6 +256,7 @@ const ar: Strings = {
   meaningMine: 'معنى الآية بلغتك', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "موسوعة القرآن الكريم، الإصدار {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "الحواشي",
+  humanTranslationTag: "ترجمة بشرية", // decision 10 (decisions-1.3): the badge on al-Saʿdi in the reader's language, QuranEnc's human translation
   meaningEnButton: 'المعنى بالإنجليزية',
   speakMeaningMine: 'معنى الآية بترجمة {translator}',
   meaningArchive: 'أرشيف مشروع آيات',

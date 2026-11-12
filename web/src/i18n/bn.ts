@@ -255,6 +255,7 @@ const bn: Strings = {
   meaningMine: 'আয়াতের বাংলা অর্থ', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "আল-কুরআনুল কারীম বিশ্বকোষ, সংস্করণ {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "পাদটীকা",
+  humanTranslationTag: "মানুষের অনুবাদ",
   meaningEnButton: 'ইংরেজিতে অর্থ',
   speakMeaningMine: 'আয়াতের অর্থ, {translator}-এর অনুবাদে',
   meaningArchive: 'আয়াত প্রকল্পের সংরক্ষণাগার',

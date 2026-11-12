@@ -255,6 +255,7 @@ const ms: Strings = {
   meaningMine: 'Makna ayat dalam bahasa Melayu', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Ensiklopedia Al-Quran Al-Karim, versi {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Nota kaki",
+  humanTranslationTag: "Diterjemahkan oleh manusia",
   meaningEnButton: 'Makna dalam bahasa Inggeris',
   speakMeaningMine: 'Makna ayat menurut terjemahan {translator}',
   meaningArchive: 'Arkib projek Ayat',

@@ -259,6 +259,7 @@ const en = {
   meaningMine: 'Meaning in your language', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Encyclopedia of the Noble Quran, version {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Footnotes",
+  humanTranslationTag: "Translated by people", // decision 10 (decisions-1.3): the badge on al-Saʿdi in the reader's language, QuranEnc's human translation
   meaningEnButton: 'Meaning in English',
   speakMeaningMine: 'The meaning of the ayah, in the translation of {translator}',
   meaningArchive: 'Ayat project archive',

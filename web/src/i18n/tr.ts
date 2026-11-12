@@ -255,6 +255,7 @@ const tr: Strings = {
   meaningMine: 'Ayetin Türkçe meali', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Kur'ân-ı Kerîm Ansiklopedisi, sürüm {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Dipnotlar",
+  humanTranslationTag: "İnsan çevirisi",
   meaningEnButton: 'İngilizce anlamı',
   speakMeaningMine: 'Ayetin anlamı, {translator} mealine göre',
   meaningArchive: 'Ayat projesi arşivi',
