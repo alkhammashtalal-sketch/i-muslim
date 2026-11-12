@@ -7,6 +7,7 @@ import { bookPath } from '../quran/route'
 import { webOrigin } from '../api/base'
 import { ExplainBox } from '../trust/ExplainBox'
 import { getSegment } from './api'
+import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 import { isShurutPassage } from '../trust/shurut'
 import { ShurutNote } from '../trust/ShurutNote'
 import { shareLink } from '../native/share'
@@ -38,6 +39,11 @@ export function SegmentSheet({ open, id, bookName, onClose, onAsk }: Props) {
       alive = false
     }
   }, [open, id, attempt])
+  useEffect(() => {
+    const again = () => setAttempt((n) => n + 1)
+    window.addEventListener('online', again)
+    return () => window.removeEventListener('online', again)
+  }, [])
 
   const loaded = !!state && state !== 'error' && state.id === id
   const p = loaded ? state.p : null
@@ -81,7 +87,14 @@ export function SegmentSheet({ open, id, bookName, onClose, onAsk }: Props) {
 
   return (
     <Sheet open={open} onClose={onClose} title={title}>
-      {state === 'error' ? (
+      {state === 'error' && isOffline() ? (
+        // «بلا إنترنت» (B11 of 1.3): one calm line; the passage is read again when the connection comes back.
+        <div className="reader-state">
+          <p className="card-body" role="status" data-testid="offline-line">
+            {OFFLINE_LINE[lang].connect}
+          </p>
+        </div>
+      ) : state === 'error' ? (
         <div className="reader-state">
           <p className="card-body" role="alert">
             {t.errConnection}

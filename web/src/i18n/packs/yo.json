@@ -2876,5 +2876,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Mùsùlùmí tuntun: àwọn ìgbésẹ̀ kúkúrú àti ètò fún ọjọ́ {n} àkọ́kọ́"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Eyi yoo han nigba ti o ba ni asopọ intanẹẹti."
  }
 }

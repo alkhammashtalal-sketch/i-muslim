@@ -2800,5 +2800,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "مسلمان تازه: گام‌های کوتاه و برنامه‌ای برای {n} روز نخست"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "این با اتصال به اینترنت نمایش داده می‌شود."
  }
 }

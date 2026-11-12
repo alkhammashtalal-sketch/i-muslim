@@ -4,6 +4,7 @@ import { Sheet } from '../components/Sheet'
 import { Mkp } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
 import { useI18n } from '../i18n'
+import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 import { ExplainBox } from '../trust/ExplainBox'
 import { ReviewedBox } from '../trust/ReviewedBox'
 import { getAyah, getKatheer, getKatheerEn, type QfTafsir } from './api'
@@ -521,8 +522,8 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                         {sourceOf(katheerText)}
                       </div>
                     ) : (
-                      <p className="small" role={k === 'error' ? 'alert' : 'status'}>
-                        {k === 'error' ? t.errConnection : t.readerLoading}
+                      <p className="small" role={k === 'error' && !isOffline() ? 'alert' : 'status'}>
+                        {k === 'error' ? (isOffline() ? OFFLINE_LINE[lang].connect : t.errConnection) : t.readerLoading}
                       </p>
                     )
                   ) : shownChoice === 'saadi' && saadi ? (

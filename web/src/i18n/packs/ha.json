@@ -2862,5 +2862,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Sabon Musulmi: gajerun matakai da tsari na kwanaki {n} na farko"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Wannan zai bayyana idan kana da haɗin intanet."
  }
 }

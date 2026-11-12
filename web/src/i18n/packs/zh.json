@@ -2773,5 +2773,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "新穆斯林：简短步骤和最初 {n} 天的计划"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "联网后即可显示。"
  }
 }

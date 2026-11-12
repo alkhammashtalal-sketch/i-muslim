@@ -2801,5 +2801,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "አዲሱ ሙስሊም፦ አጫጭር ደረጃዎችና ለመጀመሪያዎቹ {n} ቀናት እቅድ"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "ይህ ከኢንተርኔት ጋር ሲገናኙ ይታያል።"
  }
 }

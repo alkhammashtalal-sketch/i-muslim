@@ -2807,5 +2807,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Янги мусулмон: қисқа қадамлар ва дастлабки {n} кун режаси"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Бу интернетга уланганингизда кўринади."
  }
 }

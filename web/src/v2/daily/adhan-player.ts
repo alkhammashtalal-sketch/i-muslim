@@ -30,11 +30,16 @@ export function fullAdhanPath(m: SoundManifest, prayer: string): string | null {
 export const adhanPrayers = (m: SoundManifest): AdhanPrayer[] => ADHAN_PRAYERS.filter((p) => fullAdhanPath(m, p))
 
 let memo: Promise<SoundManifest> | null = null
-/** The server's manifest, asked once per run of the app; empty when it cannot be read. */
+/** The server's manifest, asked once per run of the app; empty when it cannot be read, and then asked again at the
+ *  next page («بلا إنترنت», B11 of 1.3: the adhans stream from the server, so with no connection they are not shown,
+ *  and they come back with it). */
 export function adhanManifest(): Promise<SoundManifest> {
   memo ??= fetch(API_BASE + MANIFEST_PATH)
     .then((r) => (r.ok ? r.json() : null))
-    .then(parseManifest, () => EMPTY_MANIFEST)
+    .then(parseManifest, () => {
+      memo = null
+      return EMPTY_MANIFEST
+    })
   return memo
 }
 

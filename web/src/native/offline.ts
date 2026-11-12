@@ -11,6 +11,12 @@ import {
   keptName,
   keptToDrop,
   KEPT_MAX_AGE_MS,
+  nameCardOfDay,
+  nameDayFromEntry,
+  apiPath,
+  riyadhDayOf,
+  todayFromDays,
+  type DayBrief,
   offlineRoute,
   suraFrom,
   type BundledSura,
@@ -43,7 +49,10 @@ export type OfflineDeps = {
 }
 
 const SURAS = 114
-const WEEK = 7 * 24 * 3600 * 1000
+const DAY = 24 * 3600 * 1000
+const WEEK = 7 * DAY
+/** A warm read kept longer ago than this is read again (KEPT_MAX_AGE_MS, 60 days, drops it). */
+const WARM_AGAIN_MS = 30 * 24 * 3600 * 1000
 type Kept = { u: string; t: number; b: string }
 type MeaningMeta = { key: string; complete: boolean; checked: number }
 
@@ -146,21 +155,30 @@ export function createOffline(d: OfflineDeps) {
   async function keep(pq: string, res: Response) {
     try {
       const b = await res.text()
-      const name = keptName(pq)
-      await d.kv.put(`kept/${name}.json`, JSON.stringify({ u: pq, t: now(), b } satisfies Kept))
-      ;(await loadIndex())[name] = now()
-      saveIndex()
+      await keepText(pq, b)
+      // The widgets' days (B11) are kept by their language alone too, whatever their count: the day's hadith offline.
+      const days = pq.match(/^\/api\/today\/days\?(.*)$/)
+      if (days) await keepText(daysKey(new URLSearchParams(days[1]).get('lang') ?? 'ar'), b)
     } catch {
       // the store is full or refused: this read is simply not kept
     }
+  }
+  /** The widgets' days kept by their language alone (a key of the store, never requested). */
+  const daysKey = (lang: string) => `today-days#${lang}`
+  async function keepText(pq: string, b: string) {
+    const name = keptName(pq)
+    await d.kv.put(`kept/${name}.json`, JSON.stringify({ u: pq, t: now(), b } satisfies Kept))
+    ;(await loadIndex())[name] = now()
+    saveIndex()
   }
   async function kept(pq: string): Promise<string | null> {
     const k = parse<Kept>(await d.kv.get(`kept/${keptName(pq)}.json`).catch(() => null))
     return k && k.u === pq && now() - k.t <= KEPT_MAX_AGE_MS ? k.b : null
   }
 
-  /** The network first; when it fails, answers with an error, or is slow: what was kept, then the app's copy. */
-  async function networkFirst(href: string, pq: string, local: () => Promise<string | null>): Promise<Response> {
+  /** The network first; when it fails, answers with an error, or is slow: what was kept, then the app's copy.
+   *  `anyKept` false: what was kept for this URL may be out of date (the day's hadith), and `local` alone answers. */
+  async function networkFirst(href: string, pq: string, local: () => Promise<string | null>, anyKept = true): Promise<Response> {
     type Got = { r: Response } | { e: unknown }
     const netP: Promise<Got> = d.net(href).then(
       (r) => ({ r }),
@@ -171,7 +189,7 @@ export function createOffline(d: OfflineDeps) {
       if (first.r.ok) void keep(pq, first.r.clone())
       return first.r
     }
-    const here = (await kept(pq)) ?? (await local().catch(() => null))
+    const here = (anyKept ? await kept(pq) : null) ?? (await local().catch(() => null))
     if (here != null) {
       // Too slow: the device answers now, and the network goes on; its answer, if it comes, is kept for the next read.
       if (!first) void netP.then((g) => (('r' in g && g.r.ok) ? keep(pq, g.r) : undefined))
@@ -228,6 +246,33 @@ export function createOffline(d: OfflineDeps) {
         })
       case 'kept':
         return networkFirst(href, pq, async () => null)
+      case 'bundled':
+        return networkFirst(href, pq, async () => d.bundle(route.rel))
+      case 'today':
+        // What was kept only for the same Riyadh day (the Worker's day is in it), else that day from the kept widgets'
+        // days: an older day's hadith is never shown as today's.
+        return networkFirst(
+          href,
+          pq,
+          async () => {
+            const day = riyadhDayOf(now())
+            const k = parse<{ day?: string }>(await kept(pq))
+            if (k?.day === day) return JSON.stringify(k)
+            const r = todayFromDays(parse<{ days?: DayBrief[] }>(await kept(daysKey(route.lang)))?.days, day, route.lang)
+            return r ? JSON.stringify(r) : null
+          },
+          false,
+        )
+      case 'nameDay':
+        // What was kept for that day, else that day's card: kept from its page (with the server's readings), else the
+        // app's copy (without them).
+        return networkFirst(href, pq, async () => {
+          const names = (await manifest())?.names
+          if (!names) return null
+          const n = nameCardOfDay(route.day, names.epoch, names.cards)
+          const e = parse<Record<string, unknown>>((await kept(apiPath(`/names/entry/${n}`))) ?? (await d.bundle(`names/entry/${n}.json`).catch(() => null)))
+          return e && e.index === n - 1 ? JSON.stringify(nameDayFromEntry(route.day, e)) : null
+        })
       case 'file':
         // The server's file first (it may be newer than the app), then what was kept, then the app's own copy.
         return networkFirst(href, pq, async () => (d.appFile ? d.appFile(route.rel) : null))
@@ -332,6 +377,53 @@ export function createOffline(d: OfflineDeps) {
     return failed ? 'partial' : 'done'
   }
 
-  return { answer, ensureMeanings, onMeanings, meaningsStatus, meaningOf }
+  const warming = new Map<string, Promise<MeaningsResult>>()
+  /**
+   * «بلا إنترنت» (B11 of 1.3): the reads the app's own screens make by fixed ids (the manifest's `warm`: the hadiths of
+   * «أذكار المواقف», the calendar's occasions, the lessons and the reminders' pages, and the starting path's stories),
+   * read once in `lang` with a connection and kept like any read, so those screens open with no connection. A read
+   * kept less than 30 days ago is not asked again; the first failure (no connection) stops it until the next call. Two
+   * at a time, in the background: nothing waits for it.
+   */
+  function ensureKept(lang: string, { concurrency = 2 }: { concurrency?: number } = {}): Promise<MeaningsResult> {
+    if (!/^[a-z]{2,3}$/.test(lang)) return Promise.resolve('none')
+    let p = warming.get(lang)
+    if (!p) {
+      p = warm(lang, concurrency).finally(() => warming.delete(lang))
+      warming.set(lang, p)
+    }
+    return p
+  }
+  async function warm(lang: string, concurrency: number): Promise<MeaningsResult> {
+    const list = (await manifest())?.warm ?? []
+    if (!list.length) return 'none'
+    // Gone through completely less than a day ago: nothing to ask (a read the server has no more is asked once a day).
+    const meta = parse<{ checked: number }>(await d.kv.get(`warm/${lang}.json`).catch(() => null))
+    if (meta && now() - meta.checked < DAY) return 'done'
+    const todo: string[] = []
+    for (const t of list) {
+      const pq = t.replace('{lang}', lang)
+      const k = parse<Kept>(await d.kv.get(`kept/${keptName(pq)}.json`).catch(() => null))
+      if (!(k && k.u === pq && now() - k.t < WARM_AGAIN_MS)) todo.push(pq)
+    }
+    let failed = false
+    const worker = async () => {
+      while (!failed && todo.length) {
+        const pq = todo.shift()!
+        try {
+          const r = await d.net(`${d.apiBase}${pq}`)
+          if (r.ok) await keepText(pq, await r.text())
+          else if (r.status !== 404) failed = true
+        } catch {
+          failed = true
+        }
+      }
+    }
+    await Promise.all(Array.from({ length: Math.max(1, concurrency) }, worker))
+    if (!failed) await d.kv.put(`warm/${lang}.json`, JSON.stringify({ checked: now() })).catch(() => undefined)
+    return failed ? 'partial' : 'done'
+  }
+
+  return { answer, ensureMeanings, onMeanings, meaningsStatus, meaningOf, ensureKept }
 }
 export type Offline = ReturnType<typeof createOffline>

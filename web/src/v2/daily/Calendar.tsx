@@ -18,6 +18,7 @@ import { FastingSheet } from './FastingSheet'
 import { FAST } from './strings-fasting'
 import { fill, gregorianText, hijriWritten, num } from './format'
 import { getHadith, hadeethEncUrl, type HadithView } from './hadith-client'
+import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { contentDir } from '../lang/served'
 import { fatwa, mawlidExcerpt } from './fatwas'
 import { StoredText } from './StoredText'
@@ -302,7 +303,7 @@ function EventHadith({ event }: { event: CalEvent }) {
     }
   }, [event.hadith_id, content])
   if (h === 'loading') return <p className="dt-note">{s.hadithLoading}</p>
-  if (!h) return <p className="dt-note">{s.hadithMissing}</p>
+  if (!h) return <p className="dt-note">{isOffline() ? OFFLINE_LINE[lang].connect : s.hadithMissing}</p>
   return (
     <div className="dt-hadith">
       <p className="dt-hadith-text" lang="ar" dir="rtl">

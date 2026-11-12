@@ -13,6 +13,7 @@ import { loadMethod2, useMethod2 } from '../method2/m2-load'
 import { M2Mark } from '../method2/M2Mark'
 import { splitReferences } from './references'
 import { HADITH } from './strings'
+import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { SourceFoot } from '../sources/ReportError'
 import { contentDir } from '../lang/served'
 import { UNDERSTAND } from './strings-understand'
@@ -117,6 +118,12 @@ export function HadithPage({ id }: { id: string }) {
   // «اصنع كروت» (add-on 0072-add104 §2): the set made when the button is pressed, for the hadith shown.
   const [cards, setCards] = useState<Promise<Deck | null> | null>(null)
   const [n, setN] = useState(0)
+  // «بلا إنترنت» (B11 of 1.3): a page that could not be read with no connection is read again when it comes back.
+  useEffect(() => {
+    const again = () => setN((x) => x + 1)
+    window.addEventListener('online', again)
+    return () => window.removeEventListener('online', again)
+  }, [])
   // Results are kept with the request they answer, so a new id, language or retry reads as loading by itself.
   const key = `${id}|${content}|${n}`
   const [res, setRes] = useState<{ key: string; state: 'ok' | 'missing' | 'error'; pair?: HadithPair } | null>(null)
@@ -194,14 +201,16 @@ export function HadithPage({ id }: { id: string }) {
     </header>
   )
 
+  // With no connection, one calm line in place of the connection error, and no button (it is read again by itself).
+  const away = state === 'error' && isOffline()
   if (state !== 'ok' || !pair)
     return (
       <div className="hd-page">
         {header}
-        <p className="hd-status" role={state === 'loading' ? 'status' : 'alert'}>
-          {state === 'loading' ? s.loading : state === 'missing' ? s.notFound : s.networkError}
+        <p className="hd-status" role={state === 'loading' || away ? 'status' : 'alert'} data-testid={away ? 'offline-line' : undefined}>
+          {state === 'loading' ? s.loading : state === 'missing' ? s.notFound : away ? OFFLINE_LINE[lang].connect : s.networkError}
         </p>
-        {state === 'error' && (
+        {state === 'error' && !away && (
           <button type="button" className="hd-fold" onClick={() => setN((x) => x + 1)}>
             {s.retry}
           </button>

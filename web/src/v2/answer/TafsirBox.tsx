@@ -6,6 +6,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import type { PassageResponse, Quote, TafsirText as TafsirEntry } from '../../../../shared/api'
 import { numberLocale, useI18n } from '../../i18n'
+import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { getAyah, getKatheer } from '../../quran/api'
 import { fmt } from '../../quran/format'
 import { IconLayers, IconPin, IconStar } from './icons'
@@ -113,8 +114,8 @@ export function TafsirBox({ q, answerId, onSource }: { q: Quote; answerId: strin
         )}
       </>
     ) : (
-      <p className="v2-tbox-note" role={kat === 'error' ? 'alert' : 'status'}>
-        {kat === 'error' ? t.errConnection : t.readerLoading}
+      <p className="v2-tbox-note" role={kat === 'error' && !isOffline() ? 'alert' : 'status'}>
+        {kat === 'error' ? (isOffline() ? OFFLINE_LINE[lang].connect : t.errConnection) : t.readerLoading}
       </p>
     )
 

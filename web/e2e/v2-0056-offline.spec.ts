@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DOWNLOADS } from '../src/quran/download-strings'
 import { OFFLINE_SEARCH } from '../src/offline-search/strings'
+import { OFFLINE_LINE } from '../src/offline-line/strings'
 import offlineSearch from '../src/config/offline-search.json' with { type: 'json' }
 import AR from '../src/i18n/ar'
 import { fakeRecitation } from './helpers/fake-recitation'
@@ -110,8 +111,9 @@ test.describe('(أ) a downloaded recitation', () => {
 
 test.describe('(ب) «اسأل» with no connection', () => {
   // 0057-add1: the search by words is switched off for the first version (web/src/config/offline-search.json); with
-  // no connection «اسأل» says it is offline as before, and the voice buttons stay as before.
-  test('switched off: the connection card as before, no search line, the voice buttons as they were', async ({ page, context }) => {
+  // no connection «اسأل» says it is offline, and the voice buttons stay as before. Since «بلا إنترنت» (B11 of 1.3) the
+  // card says it in one calm line (web/src/offline-line/strings.ts), with its button to ask again.
+  test('switched off: the calm connection card, no search line, the voice buttons as they were', async ({ page, context }) => {
     expect(offlineSearch.enabled).toBe(false)
     await appFiles(page)
     await page.goto('/?lang=ar')
@@ -123,7 +125,8 @@ test.describe('(ب) «اسأل» with no connection', () => {
     await box.fill('آية الكرسي')
     await box.press('Enter')
     await expect(page.locator('.banner-offline')).toHaveText(AR.offline)
-    await expect(page.locator('.turn:last-child .card[role="alert"]')).toContainText(AR.errConnection)
+    await expect(page.locator('.turn:last-child [data-testid="offline-line"]')).toContainText(OFFLINE_LINE.ar.connect)
+    await expect(page.locator('.turn:last-child [data-testid="offline-line"] .btn')).toBeVisible()
     await expect(page.getByTestId('offline-results')).toHaveCount(0)
     await expect(page.getByText(OFFLINE_SEARCH.ar.line)).toHaveCount(0)
   })

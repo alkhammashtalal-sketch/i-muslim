@@ -2845,5 +2845,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muslinka cusub: tallaabooyin gaagaaban iyo qorshe {n}-ka maalmood ee ugu horreeya"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Tani waxay soo muuqanaysaa marka aad ku xiran tahay internetka."
  }
 }

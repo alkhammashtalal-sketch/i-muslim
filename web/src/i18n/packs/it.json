@@ -2952,5 +2952,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Il nuovo musulmano: brevi passi e un piano per i primi {n} giorni"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Questo appare quando sei connesso a internet."
  }
 }

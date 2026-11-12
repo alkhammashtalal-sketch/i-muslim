@@ -2,6 +2,7 @@ import { useEffect, useId, useState } from 'react'
 import type { PassageResponse, Quote, ReportReason } from '../../../shared/api'
 import { getPassage, sendReport, type DemoKind } from '../api/client'
 import { useI18n } from '../i18n'
+import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 import { useInstall } from '../install'
 import { isNative } from '../native/platform'
 import { AlertSettings } from '../native/AlertSettings'
@@ -455,8 +456,8 @@ function ReportForm({ quotes }: { quotes: Quote[] }) {
       </fieldset>
       <p className="small">{t.reportPrivacy}</p>
       {failed && (
-        <p className="card-body-strong" role="alert">
-          {t.errConnection}
+        <p className="card-body-strong" role={isOffline() ? 'status' : 'alert'}>
+          {isOffline() ? OFFLINE_LINE[lang].connect : t.errConnection}
         </p>
       )}
       <button type="button" className="btn btn-primary" disabled={!reason || busy} onClick={submit}>

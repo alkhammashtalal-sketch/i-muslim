@@ -2961,5 +2961,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "O novo muçulmano: passos curtos e um plano para os primeiros {n} dias"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Isto aparece quando você está conectado à internet."
  }
 }

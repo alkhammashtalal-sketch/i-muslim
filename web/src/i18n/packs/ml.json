@@ -2809,5 +2809,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "പുതിയ മുസ്‌ലിം: ചെറിയ പടികളും ആദ്യ {n} ദിവസത്തേക്കുള്ള പദ്ധതിയും"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "ഇന്റർനെറ്റുമായി ബന്ധിപ്പിക്കുമ്പോൾ ഇത് കാണാം."
  }
 }

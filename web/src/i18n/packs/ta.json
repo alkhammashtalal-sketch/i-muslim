@@ -2809,5 +2809,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "புதிய முஸ்லிம்: சிறிய படிகளும் முதல் {n} நாட்களுக்கான திட்டமும்"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "இணையத்துடன் இணைந்திருக்கும்போது இது தோன்றும்."
  }
 }

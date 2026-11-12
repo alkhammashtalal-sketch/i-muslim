@@ -2823,5 +2823,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Yeni müsəlman: qısa addımlar və ilk {n} gün üçün plan"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Bu, internetə qoşulduqda görünür."
  }
 }

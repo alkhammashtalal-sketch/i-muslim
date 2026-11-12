@@ -11,6 +11,7 @@ import { trSource, withMethod2, type TrSource } from '../tr-source'
 import { useMethod2 } from '../../method2/m2-load'
 import { mawaqifTrOf, useMawaqifTr } from '../mawaqif/mawaqif-langs'
 import { getHadith, hadeethEncUrl } from '../hadith-client'
+import { isOffline, OFFLINE_LINE } from '../../../offline-line/strings'
 import { Words } from '../mawaqif/Words'
 import { ADHKAR_SECTIONS, isSection, sectionItems, sectionsShown, situation, type AdhkarSection } from '../mawaqif/mawaqif-model'
 import { fill } from '../strings-tools'
@@ -188,7 +189,7 @@ function FoldBody({ h }: { h: ToolHadith }) {
 /** A dhikr of «أذكار المواقف» in the adhkar page's new sections (0050 ب): its hadith loaded when opened. */
 function SectionFold({ hadith, highlights }: { hadith: string; highlights: string[] }) {
   const { content } = useI18n()
-  const { s } = useTools()
+  const { s, lang } = useTools()
   const [h, setH] = useState<ToolHadith | null | 'failed'>(null)
   useEffect(() => {
     let alive = true
@@ -199,7 +200,7 @@ function SectionFold({ hadith, highlights }: { hadith: string; highlights: strin
       alive = false
     }
   }, [hadith, content, highlights])
-  if (h === 'failed') return <p className="tool-note">{s.failed}</p>
+  if (h === 'failed') return <p className="tool-note">{isOffline() ? OFFLINE_LINE[lang].connect : s.failed}</p>
   return h ? <FoldBody h={h} /> : <Loading />
 }
 

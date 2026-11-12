@@ -2894,5 +2894,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Ang bagong Muslim: maiikling hakbang at plano para sa unang {n} araw"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Lalabas ito kapag nakakonekta ka sa internet."
  }
 }

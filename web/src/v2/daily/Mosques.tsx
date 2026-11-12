@@ -17,6 +17,7 @@ import { IcDirections, IcMosque, IcPin } from './icons'
 import { PlaceSheet, usePlace } from './place'
 import { Privacy, Screen } from './Screen'
 import { TODAY } from './strings-today'
+import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { api } from '../../api/base'
 import { isNative, platform } from '../../native/platform'
 import { openAppleDirections, openGoogleDirections } from '../../native/maps'
@@ -197,11 +198,13 @@ export function Mosques() {
         )
       ) : (
         <section className="dt-card dt-pad" role="status">
-          <p className="dt-body">{state.kind === 'busy' ? s.mosquesBusy : s.mosquesError}</p>
+          <p className="dt-body">{state.kind === 'busy' ? s.mosquesBusy : isOffline() ? OFFLINE_LINE[lang].connect : s.mosquesError}</p>
           <div className="dt-btn-row">
-            <button type="button" className="dt-btn" onClick={() => void load()}>
-              {s.tryAgain}
-            </button>
+            {!(state.kind !== 'busy' && isOffline()) && (
+              <button type="button" className="dt-btn" onClick={() => void load()}>
+                {s.tryAgain}
+              </button>
+            )}
             {openMaps}
           </div>
         </section>

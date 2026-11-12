@@ -2834,5 +2834,8 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Новый мусульманин: короткие шаги и план на первые {n} дней"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Это появится, когда вы подключитесь к интернету."
  }
 }
