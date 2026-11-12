@@ -1,11 +1,14 @@
-// Item A1, batch 1 (decisions-1.3 #28 (ب)): the draft of al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1),
+// Item A1, batches 1 and 2 (decisions-1.3 #28 (ب)): the draft of al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1),
 // data/method2/muyassar/<lang>.json, written a chunk at a time and never left half-written.
 //
-//   node scripts/translate/muyassar-m2.mjs next <lang> [n=50]     the next n ayat of the batch with no row yet, their
-//                                                                  Arabic Muyassar numbered sentence by sentence
+//   node scripts/translate/muyassar-m2.mjs next <lang> [n=50] [S1-S2]  the next n ayat of the batch with no row yet
+//                                                                  (only suras S1 to S2 if given: batch 2 goes juz' by
+//                                                                  juz'), their Arabic Muyassar numbered by sentence
 //   node scripts/translate/muyassar-m2.mjs add <lang> <chunk.json> add a chunk: { "S:A": { "s": [sentences],
 //                                                                  "b": [English back-translation, one per sentence],
-//                                                                  "x": { "<term key>": "why the term is not rendered" } } }
+//                                                                  "x": { "<term key>": "why the term is not rendered" },
+//                                                                  "h": [a hadith kept in Arabic: { kind, ar, source,
+//                                                                  hadith, url }] (decisions-1.3 #31) } }
 //   node scripts/translate/muyassar-m2.mjs status
 //
 // `add` takes the Arabic from data/processed/quran.jsonl itself (byte for byte, by id), builds each row and checks it
@@ -16,7 +19,7 @@
 // meaning is rendered inside the commentary, not as a translation of the Quran. Translator: Claude Opus 5.5.
 import fs from 'node:fs'
 import path from 'node:path'
-import { checkMuyassarRow, muyassarContext, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences } from './check.mjs'
+import { checkMuyassarRow, muyassarContext, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences, withoutHadith } from './check.mjs'
 import { batchIds, scopeOf } from './muyassar-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -27,7 +30,7 @@ export function header(lang, planned) {
   return {
     lang,
     set: 'muyassar',
-    about: `Item A1, batch 1 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into ${NAMES[lang]} by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batch (al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself) that have no tafsir in ${NAMES[lang]} by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: \`ar\` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, \`sentences\` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), \`backSentences\` the translation back into English for the reviewer, \`glossaryTerms\` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.`,
+    about: `Item A1, batches 1 and 2 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into ${NAMES[lang]} by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28) that have no tafsir in ${NAMES[lang]} by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: \`ar\` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, \`sentences\` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), \`backSentences\` the translation back into English for the reviewer, \`glossaryTerms\` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.`,
     source: 'data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)',
     translator: 'Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/' + lang + '.json (muyassar)',
     label: 'ترجمة آلية',
@@ -58,6 +61,7 @@ export function buildRow(id, ar, entry, gl) {
   const sentences = entry.s.map((s) => s.trim())
   const backSentences = (entry.b ?? []).map((s) => s.trim())
   const text = sentences.join(' ')
+  const hq = entry.h?.length ? entry.h : []
   return {
     id,
     ar,
@@ -65,9 +69,10 @@ export function buildRow(id, ar, entry, gl) {
     text,
     backSentences,
     backTranslation: backSentences.join(' '),
-    glossaryTerms: muyassarGlossaryTerms(ar, text, muyassarEntries(gl)),
+    glossaryTerms: muyassarGlossaryTerms(withoutHadith(ar, hq), withoutHadith(text, hq), muyassarEntries(gl)),
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
     ...(entry.q?.length ? { humanQuotes: entry.q } : {}),
+    ...(hq.length ? { hadithQuotes: hq } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',
@@ -75,11 +80,15 @@ export function buildRow(id, ar, entry, gl) {
   }
 }
 
-async function next(lang, n) {
+async function next(lang, n, suras) {
   const s = await scopeOf(lang)
   const done = new Set((readFile(lang)?.rows ?? []).map((r) => r.id))
   const ctx = await muyassarContext(lang)
-  const pending = s.ids.filter((id) => !done.has(id))
+  const [lo, hi] = suras ? suras.split('-').map(Number) : [1, 114]
+  const pending = s.ids.filter((id) => !done.has(id)).filter((id) => {
+    const sura = Number(id.split(':')[1])
+    return sura >= lo && sura <= (hi ?? lo)
+  })
   // al-Muyassar often explains several ayat together in one text: each text once, with the ayat that share it
   const groups = new Map()
   for (const id of pending) {
@@ -95,7 +104,7 @@ async function next(lang, n) {
     out.push(`## ${ids[0].slice(6)}${ids.length > 1 ? ` (with ${ids.slice(1).map((x) => x.slice(6)).join(' ')}: the same text)` : ''}`)
     splitSentences(ar).forEach((x, i) => out.push(`${i + 1}. ${x}`))
   }
-  console.log(`${lang}: ${done.size}/${s.ids.length} done (${groups.size} texts left); next ${shown} ayat`)
+  console.log(`${lang}: ${s.ids.filter((id) => done.has(id)).length}/${s.ids.length} done (${groups.size} texts left); next ${shown} ayat`)
   console.log(out.join('\n'))
 }
 
@@ -104,6 +113,7 @@ async function add(lang, chunkFile) {
   const ctx = await muyassarContext(lang)
   const d = readFile(lang) ?? header(lang, ctx.scope.size)
   d.planned = ctx.scope.size
+  d.about = header(lang, d.planned).about
   const have = new Map(d.rows.map((r) => [r.id, r]))
   const errors = []
   const warnings = []
@@ -152,9 +162,9 @@ async function status() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const [cmd, lang, arg] = process.argv.slice(2)
-  if (cmd === 'next') await next(lang, Number(arg ?? 50))
+  const [cmd, lang, arg, arg2] = process.argv.slice(2)
+  if (cmd === 'next') await next(lang, Number(arg ?? 50), arg2)
   else if (cmd === 'add') await add(lang, arg)
   else if (cmd === 'status') await status()
-  else throw new Error('next <lang> [n] | add <lang> <chunk.json> | status')
+  else throw new Error('next <lang> [n] [S1-S2] | add <lang> <chunk.json> | status')
 }

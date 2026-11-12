@@ -2,7 +2,7 @@
 // only that, as the app's reviewed static files (web/src/quran/reviewed.ts reads /explain/{lang}/{S}_{A}.json).
 //
 //   node scripts/translate/publish-muyassar-m2.mjs --verdicts <file> [--reviewed-at YYYY-MM-DD] [--dry-run]
-//        [--data data/method2/muyassar] [--out web/public/explain]
+//        [--data data/method2/muyassar] [--out web/public/explain] [--replace <file>]
 //
 // Verdicts (relay/w1/0072-review-queue/muyassar-m2-1.3/review-brief.md): JSON or JSONL, one entry per (id, lang):
 //   { "id": "quran:78:1", "lang": "de", "verdict": "pass" | "fail", "reason": "…" }
@@ -10,7 +10,10 @@
 // A passing row is published only if it still passes the checker (scripts/translate/check.mjs checkMuyassarRow: the
 // Arabic of data/processed byte for byte, the structural guard, the glossary, the human translation of a quoted ayah).
 // Written: { id, lang, text, sentences, label: "reviewed-mt", reviewed_at, reviewer: "independent model review" }.
-// It never deletes a file and never replaces one: a file already there is left as it is and reported.
+// It never deletes a file and never replaces one: a file already there is left as it is and reported. The one exception
+// (decisions-1.3 #32): `--replace <file>` names, one "quran:S:A|lang" per line (or a JSON list of them), the published
+// files that may be overwritten by their corrected row; each is overwritten only if its row passed the review and the
+// checker, and only if the file there is our own reviewed Muyassar for that id and language. Nothing else is replaced.
 import fs from 'node:fs'
 import path from 'node:path'
 import { checkMuyassarRow, muyassarContext, MUYASSAR_DIR, MUYASSAR_LANGS } from './check.mjs'
@@ -35,11 +38,19 @@ export function passedKeys(raw) {
   return out
 }
 
-/** Publish. Returns what was written, refused and left; writes nothing on a dry run. */
-export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYASSAR_DIR), outDir = path.join(ROOT, 'web/public/explain'), reviewedAt, dryRun = false, ctxOf = muyassarContext }) {
+/** The "quran:S:A|lang" keys of a --replace list: one per line, or a JSON list. */
+export function replaceKeys(raw) {
+  const t = (raw ?? '').trim()
+  const list = t.startsWith('[') ? JSON.parse(t) : t.split('\n').map((l) => l.replace(/#.*/, '').trim()).filter(Boolean)
+  for (const k of list) if (typeof k !== 'string' || !/^quran:\d{1,3}:\d{1,3}\|[a-z]{2,3}$/.test(k)) throw new Error(`--replace: «${k}» is not quran:S:A|lang`)
+  return new Set(list)
+}
+
+/** Publish. Returns what was written, replaced, refused and left; writes nothing on a dry run. */
+export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYASSAR_DIR), outDir = path.join(ROOT, 'web/public/explain'), reviewedAt, dryRun = false, ctxOf = muyassarContext, replace = new Set() }) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(reviewedAt ?? '')) throw new Error('reviewedAt: YYYY-MM-DD')
   const passed = passedKeys(verdicts)
-  const res = { written: [], refused: [], exists: [], notInData: [] }
+  const res = { written: [], replaced: [], refused: [], exists: [], notInData: [], replaceNotPassed: [...replace].filter((k) => !passed.has(k)), replaceNotOurs: [] }
   const byLang = {}
   for (const k of passed) {
     const [id, lang] = k.split('|')
@@ -62,12 +73,28 @@ export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYA
       }
       const [, s, a] = id.split(':')
       const file = path.join(outDir, lang, `${s}_${a}.json`)
-      if (fs.existsSync(file)) {
-        res.exists.push(path.relative(outDir, file))
-        continue
-      }
       const sentences = row.sentences.map((x) => x.trim())
       const body = JSON.stringify({ id, lang, text: sentences.join(' '), sentences, label: 'reviewed-mt', reviewed_at: reviewedAt, reviewer: 'independent model review' }) + '\n'
+      if (fs.existsSync(file)) {
+        if (!replace.has(`${id}|${lang}`)) {
+          res.exists.push(path.relative(outDir, file))
+          continue
+        }
+        // named in --replace: only our own reviewed Muyassar file for this id and language is overwritten
+        let old = null
+        try {
+          old = JSON.parse(fs.readFileSync(file, 'utf8'))
+        } catch {
+          old = null
+        }
+        if (old?.label !== 'reviewed-mt' || old?.id !== id || old?.lang !== lang) {
+          res.replaceNotOurs.push(path.relative(outDir, file))
+          continue
+        }
+        if (!dryRun) fs.writeFileSync(file, body)
+        res.replaced.push(path.relative(outDir, file))
+        continue
+      }
       if (!dryRun) {
         fs.mkdirSync(path.dirname(file), { recursive: true })
         fs.writeFileSync(file, body, { flag: 'wx' }) // never over an existing file
@@ -89,9 +116,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     outDir: opt('out') ? path.resolve(ROOT, opt('out')) : undefined,
     reviewedAt: opt('reviewed-at') ?? new Date().toISOString().slice(0, 10),
     dryRun: argv.includes('--dry-run'),
+    replace: opt('replace') ? replaceKeys(fs.readFileSync(path.resolve(ROOT, opt('replace')), 'utf8')) : new Set(),
   })
-  console.log(`${argv.includes('--dry-run') ? '(dry run) ' : ''}written ${r.written.length}; refused by the checker ${r.refused.length}; already there (left as is) ${r.exists.length}; not in the data ${r.notInData.length}`)
+  console.log(`${argv.includes('--dry-run') ? '(dry run) ' : ''}written ${r.written.length}; replaced (named in --replace) ${r.replaced.length}; refused by the checker ${r.refused.length}; already there (left as is) ${r.exists.length}; not in the data ${r.notInData.length}`)
   for (const x of r.refused) console.log(`refused ${x.key}: ${x.errors.join('; ')}`)
   for (const x of r.exists) console.log(`already there, not replaced: ${x}`)
   for (const x of r.notInData) console.log(`not in the data: ${x}`)
+  for (const x of r.replaceNotPassed) console.log(`named in --replace but not passed by the review: ${x} (left as it is)`)
+  for (const x of r.replaceNotOurs) console.log(`named in --replace but the file there is not our reviewed Muyassar: ${x} (left as it is)`)
 }
