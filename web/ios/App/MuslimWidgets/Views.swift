@@ -1634,6 +1634,254 @@ struct HadithBody: View {
     }
 }
 
+// MARK: - 4b and 5b. The ayah and the hadith of the day, large (decision 30)
+
+/// Decision 30 (decisions-1.3): a large size of the ayah and the hadith widgets, so the Arabic and its human meaning in
+/// the reader's language fit together, both whole, far more often than in the medium (which stays as it is). The same
+/// rule as the medium's: both whole, smaller step by step down to the readable sizes the widgets already use; else the
+/// Arabic alone; never a cut meaning and never a cut ayah.
+enum LargeFit {
+    /// The ayah's size on the large board, and its steps down to 12 pt (the medium's floor, 0.7 of 17).
+    static let ayahBase: CGFloat = 22
+    static let ayahSteps: [CGFloat] = [1, 0.9, 0.8, 0.7, 0.6, 0.545]
+    /// The hadith's, down to 12.6 pt (the name widget's large hadith at 0.7 of 18).
+    static let hadithBase: CGFloat = 20
+    static let hadithSteps: [CGFloat] = [1, 0.9, 0.8, 0.7, 0.63]
+}
+
+/// The large board's top line: the widget's label at the start, the Hijri date at the end.
+private struct LargeHeader<Trailing: View>: View {
+    var label: String
+    var s: CGFloat
+    @ViewBuilder var trailing: () -> Trailing
+
+    var body: some View {
+        HStack(alignment: .center, spacing: 8 * s) {
+            Text(label)
+                .font(MWFont.plex(12.5 * s, .semibold))
+                .foregroundColor(MW.goldDark)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            Spacer(minLength: 0)
+            trailing()
+        }
+    }
+}
+
+struct AyahLargeView: View {
+    var data: WidgetData?
+    var date: Date
+
+    var body: some View {
+        if let data = data, let day = data.day(at: date) {
+            MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, _ in
+                ZStack {
+                    PaperBackground(s: s)
+                    Group {
+                        if let ayah = day.ayah {
+                            AyahLargeFit(ayah: ayah, header: data.labels.ayahOfDay, hijri: day.hijri.text,
+                                         invite: data.labels.readAyah ?? "اضغط لقراءتها", s: s)
+                        } else {
+                            VStack(spacing: 4 * s) {
+                                Text(day.hijri.text)
+                                    .font(MWFont.plex(19 * s, .bold))
+                                    .foregroundColor(MW.ink)
+                                Text(day.gregorian)
+                                    .font(MWFont.plex(13 * s))
+                                    .foregroundColor(MW.muted)
+                            }
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.6)
+                            .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        }
+                    }
+                    .padding(.vertical, 18 * s)
+                    .padding(.horizontal, 22 * s)
+                    InsetFrame(color: MW.frameOnPaper, s: s)
+                }
+            }
+        } else {
+            QuietCard(text: data?.labels.openApp ?? MWFallback.openApp, ground: .paper, board: Board.large,
+                      rtl: data?.rtl ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
+        }
+    }
+}
+
+/// The large ayah: in its own gold frame, the largest text of the widget, nothing over it; its meaning under the frame.
+struct AyahLargeFit: View {
+    var ayah: WidgetData.Ayah
+    var header: String
+    var hijri: String
+    var invite: String
+    var s: CGFloat
+
+    var body: some View {
+        if #available(iOS 16.0, macOS 13.0, *) {
+            ViewThatFits(in: .vertical) {
+                ForEach(MWTry.scales("lam", ayah.meaning == nil ? [] : LargeFit.ayahSteps)) { t in side(t.k, meaning: true) }
+                ForEach(MWTry.scales("la", LargeFit.ayahSteps)) { t in side(t.k, meaning: false) }
+                invitation
+            }
+        } else if let k = AyahFit.legacyScale(ayah.text) {
+            side(k, meaning: false)
+        } else {
+            invitation
+        }
+    }
+
+    private var head: some View {
+        LargeHeader(label: header, s: s) {
+            Text(hijri)
+                .font(MWFont.plex(11.5 * s))
+                .foregroundColor(MW.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+        }
+    }
+
+    private func side(_ k: CGFloat, meaning: Bool) -> some View {
+        let a = LargeFit.ayahBase * s * k
+        return VStack(spacing: 0) {
+            head
+            Spacer(minLength: 8 * s)
+            VStack(spacing: 6 * s) {
+                Text(ayah.text)
+                    .font(MWFont.amiri(a))
+                    .lineSpacing(MWFont.amiriLineSpacing(a, cssLineHeight: 1.8))
+                    .foregroundColor(MW.ink)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .environment(\.layoutDirection, MWScript.direction(ayah.text))
+                Text(ayah.ref)
+                    .font(MWFont.plex(11.5 * s, .semibold))
+                    .foregroundColor(MW.goldDark)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+            // Room above the first line for the marks over it (the pause signs ride above Amiri's ascent), so nothing
+            // of the ayah touches its frame.
+            .padding(.top, 10 * s + 0.45 * a)
+            .padding(.bottom, 10 * s)
+            .padding(.horizontal, 12 * s)
+            .overlay(RoundedRectangle(cornerRadius: 10 * s, style: .continuous)
+                .strokeBorder(MW.frameOnPaper, lineWidth: max(0.75, 1 * s)))
+            if meaning, let m = ayah.meaning {
+                MeaningLine(meaning: m, k: k, s: s)
+                    .padding(.top, 8 * s)
+            }
+            Spacer(minLength: 8 * s)
+        }
+    }
+
+    private var invitation: some View {
+        VStack(spacing: 0) {
+            head
+            Spacer(minLength: 0)
+            Text(ayah.ref)
+                .font(MWFont.plex(19 * s, .bold))
+                .foregroundColor(MW.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Text(invite)
+                .font(MWFont.plex(13 * s))
+                .foregroundColor(MW.muted)
+                .lineLimit(2)
+                .minimumScaleFactor(0.7)
+                .multilineTextAlignment(.center)
+                .padding(.top, 4 * s)
+            Spacer(minLength: 0)
+        }
+        .frame(maxWidth: .infinity)
+    }
+}
+
+struct HadithLargeView: View {
+    var data: WidgetData?
+    var date: Date
+
+    var body: some View {
+        if let data = data, let day = data.day(at: date) {
+            MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, _ in
+                ZStack {
+                    PaperBackground(s: s)
+                    if let hadith = day.hadith {
+                        HadithLargeBody(hadith: hadith, header: data.labels.hadithOfDay, s: s)
+                            .padding(.vertical, 18 * s)
+                            .padding(.horizontal, 22 * s)
+                    } else {
+                        VStack(spacing: 4 * s) {
+                            Text(data.labels.hadithOfDay)
+                                .font(MWFont.plex(17 * s, .semibold))
+                                .foregroundColor(MW.goldDark)
+                            Text(day.gregorian)
+                                .font(MWFont.plex(13 * s))
+                                .foregroundColor(MW.muted)
+                        }
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .padding(.horizontal, 22 * s)
+                    }
+                    InsetFrame(color: MW.frameOnPaper, s: s)
+                }
+            }
+        } else {
+            QuietCard(text: data?.labels.openApp ?? MWFallback.openApp, ground: .paper, board: Board.large,
+                      rtl: data?.rtl ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
+        }
+    }
+}
+
+/// The large hadith: whole with its HadeethEnc meaning under it; else whole alone; else, as the medium, the Arabic
+/// giving up whole lines (its whole text is on its page). The meaning is never cut.
+struct HadithLargeBody: View {
+    var hadith: WidgetData.Hadith
+    var header: String
+    var s: CGFloat
+
+    var body: some View {
+        if #available(iOS 16.0, macOS 13.0, *) {
+            ViewThatFits(in: .vertical) {
+                ForEach(MWTry.scales("lhm", hadith.meaning == nil ? [] : LargeFit.hadithSteps)) { t in block(t.k, meaning: true, whole: true) }
+                ForEach(MWTry.scales("lh", LargeFit.hadithSteps)) { t in block(t.k, meaning: false, whole: true) }
+                block(1, meaning: false, whole: false)
+            }
+        } else {
+            block(1, meaning: false, whole: false)
+        }
+    }
+
+    private func block(_ k: CGFloat, meaning: Bool, whole: Bool) -> some View {
+        let a = LargeFit.hadithBase * s * k
+        return VStack(alignment: .leading, spacing: 0) {
+            LargeHeader(label: header, s: s) { GradeBadge(text: hadith.grade, s: s) }
+                .layoutPriority(2)
+            Text(hadith.text)
+                .font(MWFont.amiri(a))
+                .lineSpacing(MWFont.amiriLineSpacing(a, cssLineHeight: 1.8))
+                .foregroundColor(MW.hadithText)
+                .multilineTextAlignment(.leading)
+                .truncationMode(.tail)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .fixedSize(horizontal: false, vertical: whole)
+                .environment(\.layoutDirection, MWScript.direction(hadith.text))
+                .padding(.top, 10 * s)
+            if meaning, let m = hadith.meaning {
+                MeaningLine(meaning: m, k: k, s: s, align: .leading)
+                    .padding(.top, 8 * s)
+            }
+            Spacer(minLength: 0)
+            Text(hadith.attribution)
+                .font(MWFont.plex(12 * s))
+                .foregroundColor(MW.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .padding(.top, 6 * s)
+                .layoutPriority(2)
+        }
+    }
+}
+
 // MARK: - 6. The tasbih (small)
 
 /// The «+١» button's face; the widget wraps it in the App Intent's button on iOS 17.

@@ -335,35 +335,62 @@ struct DateWidget: Widget {
     }
 }
 
-// MARK: - 4. The ayah of the day (medium)
+// MARK: - 4. The ayah of the day (medium; large, decision 30)
 
 struct AyahWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.ayah, provider: MuslimProvider(schedule: .daily)) { entry in
-            AyahView(data: entry.data, date: entry.date)
+            AyahEntryView(entry: entry)
                 .muslimBackground(MW.paperBase)
                 .muslimURL(entry.data?.day(at: entry.date)?.ayah?.url ?? "imuslim://today")
         }
         .configurationDisplayName(Gallery.name("ayah"))
         .description(Gallery.desc("ayah"))
-        .supportedFamilies([.systemMedium])
+        .supportedFamilies([.systemMedium, .systemLarge])
         .muslimNoMargins()
     }
 }
 
-// MARK: - 5. The hadith of the day (medium)
+/// The medium exactly as before; the large (decision 30) its own layout, the ayah and its meaning both whole.
+struct AyahEntryView: View {
+    var entry: MuslimEntry
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        if family == .systemLarge {
+            AyahLargeView(data: entry.data, date: entry.date)
+        } else {
+            AyahView(data: entry.data, date: entry.date)
+        }
+    }
+}
+
+// MARK: - 5. The hadith of the day (medium; large, decision 30)
 
 struct HadithWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: MuslimKind.hadith, provider: MuslimProvider(schedule: .daily)) { entry in
-            HadithView(data: entry.data, date: entry.date)
+            HadithEntryView(entry: entry)
                 .muslimBackground(MW.paperBase)
                 .muslimURL(entry.data?.day(at: entry.date)?.hadith?.url ?? "imuslim://today")
         }
         .configurationDisplayName(Gallery.name("hadith"))
         .description(Gallery.desc("hadith"))
-        .supportedFamilies([.systemMedium])
+        .supportedFamilies([.systemMedium, .systemLarge])
         .muslimNoMargins()
+    }
+}
+
+struct HadithEntryView: View {
+    var entry: MuslimEntry
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        if family == .systemLarge {
+            HadithLargeView(data: entry.data, date: entry.date)
+        } else {
+            HadithView(data: entry.data, date: entry.date)
+        }
     }
 }
 
