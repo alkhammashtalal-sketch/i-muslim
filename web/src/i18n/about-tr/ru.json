@@ -11,6 +11,11 @@
   "source": "footnotes",
   "ayat": 73
  },
+ "saadi": {
+  "key": "russian_saadi",
+  "version": "1.0.0",
+  "ayat": 6218
+ },
  "hadith": {
   "rows": 2248,
   "explained": 2248,
@@ -34,9 +39,9 @@
    "absent": 0
   },
   "tafsir": {
-   "human": 73,
+   "human": 6218,
    "machine": 0,
-   "englishOnly": 6163,
+   "englishOnly": 18,
    "arabicOnly": 0,
    "absent": 0
   },

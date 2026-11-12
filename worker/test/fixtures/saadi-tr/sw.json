@@ -1,0 +1,285 @@
+{
+ "about": "20 ayat of swahili_saadi v1.0.0 as built (data/processed/saadi-translations.jsonl; an ayah's text is its parts joined by a line break), byte-checked against QuranEnc live by scripts/ingest/quranenc-saadi-verify.py on 2026-11-12",
+ "rows": [
+  {
+   "sura": 4,
+   "aya": 54,
+   "from": 54,
+   "to": 54,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{54} “Au wanawahusudu watu kwa yale aliyowapa Mwenyezi Mungu katika fadhila yake?” Yani je, kilichowafanya kusema waliyoyasema ni kuwa wao ni washirika wa Mwenyezi Mungu, basi wanamboresha wamtakaye? Au kilichowafanya kutenda hivyo ni husuda kwa Mtume na kwa Waumini kwa yale aliyowapa Mwenyezi Mungu katika fadhila zake? Na hilo si jambo geni wala si la ajabu kwa fadhila ya Mwenyezi Mungu. “Basi hakika tuliwapa ukoo wa Ibrahim Kitabu na hekima, na tukawapa ufalme mkubwa.” Na hayo aliyompa Ibrahimu na kizazi chake miongoni mwa unabii, na Kitabu, na ufalme, ndiyo aliyowapa wale aliowapa miongoni mwa Manabii wake, kama vile Daudi na Sulemani. Kwa hivyo, neema yake haijaacha kuendelea juu ya waja wake Waumini. Basi vipi wanakanusha neema yake kwa utume, na nusura, na utawala kwa Muhammad -rehema na amani za Mwenyezi Mungu ziwe juu yake - mbora zaidi wa viumbe vyote, na mtukufu wao zaidi, mkubwa wao zaidi  katika kumjua Mwenyezi Mungu, na amnyenyekeaye wao zaidi?",
+     "from": 54,
+     "to": 54
+    }
+   ]
+  },
+  {
+   "sura": 7,
+   "aya": 164,
+   "from": 164,
+   "to": 164,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{164} Basi wakafanya hila ya kuwinda, na wakawa wanazichimbia mashimo na wanawawekea nyavu. Kwa hivyo, inapokuja siku ya Jumamosi na wakatumbukia katika mashimo hayo na nyavu hizo, hawazichukui katika siku hiyo. Basi inapokuja siku ya Jumapili, wakazichukua, na hilo likawa jingi miongoni mwao, na wakagawanyika makundi matatu: wengi wao wakaasi, na wakafanya ujasiri juu yake, na wakayafanya hayo wazi. Na kundi lingine likawakataza waziwazi na kuwapinga kwa hilo. Na kundi lingine likatosheka na kupinga kwa hao dhidi yao na kuwakataza kwao, na wakasema: \"Kwa nini mnawawaidhi watu ambao tangu hapo Mwenyezi Mungu atawaangamiza au atawaadhibu adhabu kali?\" Ni kana kwamba wanasema: Hakuna faida ya kumuwaidhi yule ambaye aliingia katika maharamisho ya Mwenyezi Mungu na hakuisikia nasiha, bali aliendelea na uasi wake na kuvuka kwake mipaka. Basi huo ni lazima mwenyezi Mungu atawaadhibu ima kwa kuwaangamiza au adhabu kali. Basi wale waliokuwa wakiwawaidhi wakasema: tunawawaidhi na kuwakataza, \"Ili uwe ni udhuru kwa Mola wenu Mlezi.\" Yaani, ili tuwe na udhuru kuhusiana nao, \"na huenda nao wakamcha Mungu.\" Yaani, wakaacha maasia waliyomo ndani yake. Kwa hivyo hatukati tamaa na uwongofu wao. Pengine mawaidha yakawaingia, na lawama ikawaathiri, na hili ndilo lengo kubwa la kukemea maovu, ili yawe ni udhuru na ili kusimamisha hoja juu ya yaliyoamrishwa na yaliyokatazwa, na pengine Mwenyezi Mungu akamwongoa na akatenda kwa mujibu wa amri hiyo na katazo hilo.",
+     "from": 164,
+     "to": 164
+    }
+   ]
+  },
+  {
+   "sura": 9,
+   "aya": 67,
+   "from": 67,
+   "to": 67,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{67} Anasema Mwenyezi Mungu Mtukufu: \"Wanaafiki wanaume na wanafiki wanawake wametoka kwa wao kwa wao.\" Kwa sababu walishiriki katika unafiki, kwa hivyo walishirikiana katika kuwa walinzi wao kwa wao, na katika hayo Waumini wamekataliwa na walinzi wao. Kisha akataja maelezo ya jumla ya wanafiki, ambayo hawaepuki vijana wala wakubwa, na akasema: \"Wanaamrisha maovu\" ambayo ni kufuru, uchafu na uasi, na \"wanaharamisha yaliyo haki\" nayo ni imani, maadili mema, na amali njema na tabia njema, \"na wanaizuia mikono yao,\" na sadaka na njia za wema. Aliwataja kuwa mabahili; \"Wakamsahau Mwenyezi Mungu.\" Basi hawakumkumbuka ila kidogo tu, na akawasahau. Na rehema yake. Hatawaongoza kwenye kheri wala hatawaingiza Peponi, bali atawaacha katika daraja la chini kabisa la Jahannamu, wadumu humo milele. \"Hakika wanaafiki ni mafasiki,\" kwa sababu uasherati wao ni mkubwa kuliko uasherati wa wengine. Kwa dalili ya kuwa adhabu yao ni kali zaidi kuliko adhabu ya wengine, na kwamba Waumini waliwapata wakiwa miongoni mwao, na ulinzi dhidi yao ni mkali.",
+     "from": 67,
+     "to": 67
+    }
+   ]
+  },
+  {
+   "sura": 11,
+   "aya": 48,
+   "from": 48,
+   "to": 48,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{48} \"Ikasemwa: Ewe Nuhu! Shuka kwa salama itokayo kwetu, na baraka nyingi juu yako na juu ya umma miongoni mwa wale walio pamoja nawe,\" miongoni mwa wanadamu na wasiokuwa wao katika zile jozi ambazo alizibeba pamoja naye. Basi Mwenyezi Mungu akawabariki wote mpaka wakajaza pande zote za ardhi. \"Na zitakuwapo umma tutakazozistarehesha\" katika duani hii \"kisha zitaguswa na adhabu chungu itokayo kwetu\" Yaani, ukombozi huu hautuzuii kwamba mwenye kukufuru baada ya hayo, tutamfikishia adhabu hata kama watastareheshwa kidogo, lakini wataadhibiwa baada ya hapo.",
+     "from": 48,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "sura": 17,
+   "aya": 37,
+   "from": 37,
+   "to": 37,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{37} Mwenyezi Mungu Mtukufu anasema, \"wala usitembee katika ardhi kwa maringo\" yaani, kwa kiburi, kuikataa haki kujiinua juu ya viumbe. \"Hakika wewe\" kwa kufanya hivyo, \"na kamwe huwezi kufikia urefu wa milima\" katika kufanya kwao kiburi, bali utadharauliwa kwa Mwenyezi Mungu, na pia utadharauliwa kwa waja wake, na kuchukiwa, kwa maana umeshakuwa na tabia mbaya zaidi, na ukavaa za chini zake zaidi tena bila ya kufikia hata baadhi ya yale unayotafuta.",
+     "from": 37,
+     "to": 37
+    }
+   ]
+  },
+  {
+   "sura": 17,
+   "aya": 66,
+   "from": 66,
+   "to": 66,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{66} Mwenyezi Mungu Mtukufu anataja neema zake juu ya waja wake kwa yale aliyowatiishia kama vile majahazi, safina na vipando vingine, na akawafunulia wahyi namna ya kuzitengeneza, na akazitiishia bahari iliyovurugika, na yenye kuwabeba juu ya mgongo wake, ili waja wake wanufaike nayo kwa kuyapanda na kubeba mizigo na biashara, na hii ni kutokana na rehema yake kwa waja wake. Kwa maana hajaacha kuwa mwingi rehema na mpole kwao, na huwapa katika kila kitu ambacho kinafungamana na utashi yao na manufaa yao.",
+     "from": 66,
+     "to": 66
+    }
+   ]
+  },
+  {
+   "sura": 18,
+   "aya": 20,
+   "from": 20,
+   "to": 20,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{20} Na wakataja yale yanayotahadhariwa katika wengine kuwajua na wao kuwadhihirikia wengine nayo ni kuwa wao wako baina ya vitu viwili: ima kupigwa mawe na kuwaua mauaji mabaya zaidi kwa sababu ya kuwaghadhibikia wao na dini yao, au kuwatia katika majaribio ili waiache Dini yao na kuwarejesha katika mila zao. Na katika hali hii hawatafaulu kamwe, bali watapata hasara katika Dini yao, dunia yao na Akhera yao. Na Aya hizi mbili ziliashiria manufaa kadhaa: Miongoni mwake ni kuhimiza kutafuta elimu na kuifanyia utafiti elimu hiyo, kwa sababu Mwenyezi Mungu aliwainua kutoka usingizini kwa ajili ya hayo. Na miongoni mwake ni kwamba adabu njema kwa yule ambaye amechanganyikiwa katika elimu yake ni kuirejesha kwa anayeijua, na kwamba asimamie kwenye kikomo chake. Na miongoni mwake ni kwamba kuwakilisha wengine kunaruhusika katika kuuza na kununua na kwamba kufanya ushirika katika hayo kunaruhusika. Na miongoni mwake ni kwamba inaruhusika kula vitu vizuri na vyakula vitamu ikiwa havijafikia kiwango cha kupitiliza mipaka ambako kulikatazwa, kwa sababu ya kauli yake, \"akatazame chakula chake kipi kilicho bora kabisa awaletee cha kula\" hasa ikiwa mtu huyo haimfailii kitu kingine isipokuwa hicho. Na huenda huu ndio msingi wa wafasiri wengi wanaosema kuwa hawa ni watoto wa wafalme. Kwa sababu walimwamuru aje na vyakula bora zaidi ambavyo kwa kawaida watu matajiri huvila. Na miongoni mwake ni kuhimiza kutahadhari, kujificha, na kujiweka mbali na maeneo ya majaribio katika dini, na kutumia usiri katika kumficha mtu na ndugu zake katika dini. N miongoni mwake ni kwamba utashi mkubwa mno wa vijana hao juu ya dini, na kukimbia kwao kila majaribio katika dini yao, na kuziacha nchi zao kwa ajili ya Mwenyezi Mungu. Na miongoni mwake ni kwamba kutaja madhara na uharibifu uliomo ndani ya uovu yanayomfanya mtu kuuchukia na kuuacha, na kwamba njia hii ndiyo njia ya Waumini wa mwanzo na wa baadaye, kama wanavyosema, “Na hapo hamtafaulu kamwe.\"",
+     "from": 20,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "sura": 20,
+   "aya": 88,
+   "from": 87,
+   "to": 88,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "87-88. Yaani wakamwambia: Hatukufanya yale tuliyoyafanya kwa kukusudia na uwezo wetu wenyewe, lakini sababu iliyoitia kufanya hivyo ni kwamba tuliona kwamba ni dhambi kukaa na mapambo ya watu tuliyonao. Na kama ilivyotaja ni kwamba walikuwa wameazima mapambo mengi kutoka kwa Wakopti. Kisha wakatoka huku wanayo. Kwa hivyo, wakayakusanya na kuyatupa (motoni) wakati Musa alipokwenda ili wamrai atakaporudi. Naye yule Msamaria alikuwa ameziona athari za unyao wa Mtume (Jibril), kwa hivyo nafsi yake ikamshawishi kuchukua mkono katika athari za nyayo zake, na kwamba akiitupa juu ya kitu, kinapata uhai, nayo ni majaribio na mtihani. Basi akamtupia ndama yule aliyemuunda kwa umbo la ndama kutoka kwa mapambo, kwa hivyo akasongasonga, na akawa anatoa sauti ya ng'ombe. Wakasema: Hakika Musa alikwenda kumtafuta Mola wake Mlezi, naye yuko papa hapa, alimsahau.",
+     "from": 87,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "sura": 27,
+   "aya": 88,
+   "from": 88,
+   "to": 88,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{88} Na katika dhiki yake ni kwamba \"utaiona milima utaidhania imetulia\" na yote itakuwapo, na  utadhani kwamba imebaki kama kawaida yake, ilhali itakuwa imefikiwa na shida na dhiki kubwa sana, na itagawanyika, kisha itaondoka na iwe mavumbi yaliyotawanyika. Na ndiyo sababu akasema, \"ilhali inakwenda kama mwendo wa mawingu,\" kwa sababu ya wepesi wake na ukubwa wa hofu hiyo, na huo \"ndio ufundi wa Mwenyezi Mungu aliyetengeneza sawasawa vilivyo kila kitu. Hakika Yeye anazo habari za yote myatendayo,\" na atawalipa kulingana na matendo yenu.",
+     "from": 88,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "sura": 28,
+   "aya": 15,
+   "from": 15,
+   "to": 17,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{15 - 17} \"Na akaingia mjini wakati wa kughafilika wenyeji wake\" Ama wakati wa kusema au nyakati zingine wakati hawajui kuenea, \"na akakuta humo wanaume wawili wanapigana\" [yaani,] wanangomba na wanazozana. \"Mmoja ni katika watu wake\" yaani, kutoka kwa Wana wa Israili, \"na mwengine katika maadui zake,\" Mkopti. \"Kwa hivyo, yule wa kutoka kwa watu wake akamtaka msaada kumpiga adui yake.\" Kwa sababu alikuwa maarufu na watu walijua kwamba alikuwa kutoka kwa Wana wa Israili, na wito wake kwa Musa ni ushahidi kwamba alimfikia Musa, amani iwe juu yake, na kiasi cha kuogopewa na kutarajiwa kutoka kwa nyumba ya ufalme na Sultani. \"Kwa hivyo, Musa akampiga ngumi\" yaani, alimdunga ambaye kutoka kwa adui yake kwa kuitikia wito wa Mwisraili, \"na akamuua.\" Yaani, kifo chake kutoka kwa poke hiyo kwa nguvu zake na nguvu ya Musa. Musa, amani iwe juu yake, alijuta kile kilichotokea kutoka kwake, na \"Akasema, \"Hiki ni katika kitendo cha Shetani.\" Yaani, kutokana na mapambo yake na uchu wake. \"Hakika yeye ni adui, mpotezaji dhahiri.\" Kwa hivyo, nilifanya kile nilichofanya kwa sababu ya uadui wake wazi na hamu yake ya kupotosha. Kisha Mola wake Mlezi akaomba msamaha, \"Akasema, \"Mola wangu Mlezi, hakika mimi nimejidhulumu mwenyewe. Basi nisamehe.\" Kwa hivyo, akamsamehe; hakika Yeye ni Mwingi wa kusamehe, Mwingi wa kurehemu.\"  Hasa kwa wale wanaojificha kutoka kwake, ambao huanzisha toba na toba, kama ilivyotokea kwa Musa. \"Akasema\" Musa \"Mola wangu Mlezi, kwa yale uliyonineemesha, basi mimi sitakuwa kabisa msaidizi wa wahalifu.\" Kwa toba, msamaha, na baraka nyingi, \"Sitakuwa msaidizi;\" yaani, msaidizi na msaidizi \"kwa wahalifu;\" yaani, sioni mtu yeyote juu ya uasi. Hii ni ahadi kutoka kwa Musa, amani iwe juu yake, kwa sababu ya neema ya Mwenyezi Mungu juu yake kutomteua mhalifu kama alivyofanya katika kumuua Mkopti, na hii inaonyesha kwamba baraka zinahitaji mtumwa kutenda mema na kuacha maovu.",
+     "from": 15,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "sura": 36,
+   "aya": 19,
+   "from": 19,
+   "to": 19,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{19} Basi Mitume wao hao wakawaambia: \"Ukorofi wenu mnao wenyewe!\" Nao ni ushirikina walionao, na uovu unaopelekea kutokea balaa, adhabu na kuondokewa na mambo wayapendayo na neema. \"Je, ni kwa kuwa mnakumbushwa mambo yenye kutengenea kwenu na bahati yenu nzuri, basi ndiyo mkatuambia hayo mliyosema? Ama nyinyi ni watu waliopindukia mipaka.\" Basi kuwalingania huko hakukuwazidisha isipokuwa kujitenga na kiburi.",
+     "from": 19,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "sura": 36,
+   "aya": 31,
+   "from": 31,
+   "to": 32,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{31 - 32} \"Je, hawaoni umma ngapi tulizoziangamiza kabla yao? Hakika hao hawarejei tena kwao.\" \"Na hapana mmoja ila wote watakusanywa waletwe mbele yetu.\" Mwenyezi Mungu anasema: \"Je, hawakuona hawa na kuzingatia ni kaumu ngapi tuliziangamiza kabla yao, na kwamba kwao hawatarejea katika dunia?\" Mwenyezi Mungu atawarudisha wote kwa umbo jipya, na atawafufua baada ya kufa kwao, na watahudhuria mbele yake Mtukufu; ili ahukumu baina yao kwa hukumu yake ya uadilifu, ambaye hadhulumu hata uzito wa chembe. Na ikiwa ni jambo jema, basi Yeye atalizidisha na atapeana malipo makubwa kutoka kwake.",
+     "from": 31,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "sura": 37,
+   "aya": 134,
+   "from": 133,
+   "to": 138,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{133 - 138} Hapa Mwenyezi Mungu Mtukufu anamsifu mja wake na Mtume wake Lut'i kwa unabii na utume, kuwalingania watu wake kwa Mwenyezi Mungu na kuwakataza wasishirikiane na kufanya uchafu. Lakini pindi hawakuacha, Mwenyezi Mungu akamuokoa yeye na wana familia yake wote. Walitoka usiku kwa hivyo wakaokolewa, \"Isipokuwa mwanamke mkongwe katika wale waliobakia nyuma.\" Na wakaadhibiwa. Naye alikuwa ni mke wa Lut'i ambaye hakuwa katika dini yake. \"Kisha tukawaangamiza wale wengine\" kwa kuwageuzia majumba yao juu chini, na tukawanyeshea mvua ya changarawe za udongo mgumu uliokamatana wa Motoni, mpaka wakaangamia na kupotelea mbali. \"Na hakika nyinyi mnawapitia wakati wa asubuhi. Na usiku,\" kwa hivyo hilo si shaka tena wala jambo la kusitasita juu yake. \"Basi je, hamyatii akilini\" ishara na mafunzo, mkaacha mambo ya kuwaletea maangamizo?",
+     "from": 133,
+     "to": 138
+    }
+   ]
+  },
+  {
+   "sura": 41,
+   "aya": 44,
+   "from": 44,
+   "to": 44,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{44} Mwenyezi Mungu Mtukufu anajulisha kuhusu fadhila zake na ukarimu wake; ambapo alikiteremsha kitabu chake hali ya kuwa ni cha Kiarabu kwa Mtume wa Kiarabu kwa lugha ya watu wake ili awabainishie. Hili ndilo linalowataka waitunze zaidi na kuipokea kwa kujisalimisha kwayo, na kwamba ikiwa angeifanya kuwa Qur-ani ya kigeni kwa lugha isiyokuwa ya Waarabu, basi wanaokadhibisha wangelipinga na kusema: \"'Kwa nini Aya zake hazikupambanuliwa'\" na kutafsiriwa wazi? \"'Yawaje lugha ya kigeni na Mtume Mwaarabu?'\" Yaani, iweje Muhammad ni Mwarabu ilhali kitabu ni cha kigeni? Hili haliwezekani. Basi Mwenyezi Mungu Mtukufu akakanusha kila jambo ambalo wana batili watakuwa na shaka nalo juu ya Kitabu chake, na akakieleza kwa kila sifa itakayowalazimu kukifuata. Lakini Waumini waliowezeshwa walinufaika nacho na wakanyanyuka juu, nao wasiokuwa wao wakawa kinyume na hali yao hiyo. Na ndiyo maana akasema: \"Sema: 'Hii Qur-ani ni uwongofu na poza kwa wenye kuamini.'\" Inawaongoza kwenye njia ya sawa kabisa na iliyonyooka, na inawafunza elimu zenye manufaa ambazo kwazo unapatikana uongofu kamili na poza kutokana na maradhi ya kimwili na maradhi ya kimoyo. Kwa sababu inakemea tabia mbaya na matendo maovu, na inahimiza juu ya toba ya kweli ambayo inaosha madhambi na kuponya moyo. \"Na wale wasioamini\" Qur-ani \"umo uziwi katika masikio yao,\" na hawawezi kuisikiliza kwa hivyo wanapeana mgongo. \"Nayo kwao imezibwa hawaioni\" yaliyo ya sawa wala hawaongoki kwayo, na wala haiwazidishii isipokuwa upotofu. Kwa maana wanapoikataa haki, wanaongeza kuwa vipofu juu ya upofu wao na upotofu juu ya upotofu wao. \"Hao wanaitwa nao wako pahala mbali.'\" Yaani wanaitwa kwenye imani, lakini hawaitikii, ni kama mtu anayeitwa hali ya kuwa yuko mahali mbali. Hawezi kusikia kitu wala kumjibu huyo anayemuita. Maana yake ni kwamba wale wasioiamini Qur-ani hawafaidiki na uongofu wake, wala hawaoni kwa nuru yake na wala hawapati heri kutokana nayo. Kwa sababu walijifungia wenyewe milango ya uwongofu kwa kupeana kwao migongo na ukafiri wao.",
+     "from": 44,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "sura": 43,
+   "aya": 65,
+   "from": 65,
+   "to": 65,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{65} Basi Isa, amani iwe juu yake, alipowajia na haya, \"makundi kwa makundi yao yalikhitalifiana wao kwa wao.\" Kila moja ya makundi hayo likadai madai batili kuhusu Isa, amani iwe juu yake, na likakataa yale aliyoleta; isipokuwa wale aliowaongoza Mwenyezi Mungu miongoni mwa Waumini, ambao walishuhudia kwamba yeye ni mja wa Mwenyezi Mungu na Mtume wake. \"Basi ole wao wale waliodhulumu kutokana na adhabu ya siku chungu.\" Watakuwa na huzuni kubwa namna gani, na watakuwa na hasara kubwa namna gani katika siku hiyo!",
+     "from": 65,
+     "to": 65
+    }
+   ]
+  },
+  {
+   "sura": 44,
+   "aya": 55,
+   "from": 55,
+   "to": 55,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{55} \"Humo watataka kila aina ya matunda\" miongoni mwa yale yaliyo na jina katika dunia na yasiyo na jina wala mfano wake katika dunia hii. Basi kwa namna yoyote ile watakavyoomba aina yoyote ile ya matunda, wataletewa mara hiyo hiyo bila juhudi yoyote wala kujisumbua, huku wakiwa wamesalimika kutokana na suala la kukatikiwa na hayo, na watakuwa salama kutokana na madhara yake, salama kutokana na kila cha kutia huzuni, na salama kutokana kuondoka humo, na kutokana na kifo.",
+     "from": 55,
+     "to": 55
+    }
+   ]
+  },
+  {
+   "sura": 45,
+   "aya": 9,
+   "from": 6,
+   "to": 10,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{6 - 10} Kisha Mwenyezi Mungu Mtukufu akawagawanya watu kulingana na kunufaika na Ishara zake au la katika makundi mawili. Kundi la watu wanaozitumia kama ushahidi na kuzitafakari, na kunufaika nazo na kuinuka juu. Na hawa ni wanaomwamini Mwenyezi Mungu, Malaika wake, vitabu vyake, Mitume wake, na Siku ya Mwisho kwa imani kamili, ambayo iliwafikisha katika kiwango cha yakini. Kwa hivyo imani hiyo ikawatakasa akili, ikawaongeza maarifa na ufahamu wao na elimu zao. Na kuna kundi ambalo linasikia ishara za Mwenyezi Mungu kusikia kwa kuwasimamishia tu hoja, kisha wanazipa mgongo na kufanya kiburi kana kwamba hawakuzisikia. Kwa sababu hazikuutakasa moyo wake wala kuusafisha. Bali kwa sababu ya kuzifanyia kwake kiburi, akazidi kupotoka, na kwamba anapojua chochote katika Ishara za Mwenyezi Mungu, anazifanyia mzaha, basi Mwenyezi Mungu Mtukufu akamtishia kwa adhabu kali. Akasema: \"'Ole wake kila mzushi mwenye dhambi!'\" Yaani, mwongo mkubwa katika anayoyasema, mwenye dhambi sana katika vitendo vyake, na akajulisha kuwa atapata adhabu chungu, na kwamba \"nyuma yao ipo Jahannamu,\" ambayo inatosha kuwaadhibu vikali mno, na kwamba \"waliyoyachuma hayatawafaa hata kidogo\" miongoni mwa mali \"wala walinzi waliowashika badala ya Mwenyezi Mungu.\" Kwa hivyo, wakawa wamewatupa katika wakati ambao waliwahitaji sana, ikiwa wangeweza kuwanufaisha.",
+     "from": 6,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "sura": 69,
+   "aya": 23,
+   "from": 21,
+   "to": 24,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{21 - 24} \"Basi yeye atakuwa katika maisha ya kupendeza.\" Yaani, yanayokusanya yale yanayotamaniwa na nafsi na yale ambayo macho yanayafurahia, na tayari waliridhika nayo na wala hawataki kuchagua chochote badala yake. \"Katika Bustani ya juu\" Yaani: nyumba na majumba yaliyoinuka juu sana. \"Matunda yake yakaribu.\" Yaani matunda yake ni miongoni mwa aina za matunda yaliyo karibu na yaliyo mepesi sana kwa watu wake kuyachuma huku wakiwa wamesimama, wamekaa, na wameegemea, na wataambiwa kwa heshima: \"Kuleni na mnywe\" kutoka katika kila chakula kitamu na kinywaji kitamu, \"kwa furaha\" kikamilifu bila ya kero wala usumbufu wowote. Na mlipewa malipo hayo \"kwa sababu ya mlivyotanguliza katika siku zilizopita\" miongoni mwa matendo mema - na kuacha matendo maovu - kama vile Swala, saumu, sadaka, Hijja, kuwafanyia mema viumbe, kumkumbuka Mwenyezi Mungu na kumgeukia. Kwa hivyo, Mwenyezi Mungu aliyafanya matendo kuwa ni sababu ya kuingia katika bustani za mbinguni, na kiini cha furaha yake, na msingi wa furaha yake.",
+     "from": 21,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "sura": 71,
+   "aya": 22,
+   "from": 21,
+   "to": 24,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{21 - 24} \"Nuhu akasema\" akimlalamikia Mola wake Mlezi kwamba kauli hii na mawaidha na ukumbusho hayakuwaingia wala hayakuwafaa. \"Hakika hao wameniasi\" katika niliyowaamrisha. \"na wamemfuata yule ambaye mali yake na wanawe hawakumzidishia ila khasara\" Yaani, walimuasi Mtume, mshauri wa kweli, aliyewaongoza watu kwenye heri, lakini wakafuata viongozi na watukufu, ambao mali zao na watoto wao havikuwazidishia ila hasara. Yaani, kuangamia na kukosa faida. Basi vipi wale waliowafuata na kuwatii? \"Na wakapanga vitimbi vikubwa\" katika kuupinga haki. Wakawaambia wakilingania ushirikina na kuupamba: \"Kamwe msiwaache miungu yenu.\" Hapo, wakawa wamewalingania kushikilia kwa nguvu ushirikina walio juu yake, na kwamba wasiyaache yale waliyo juu yake baba zao wa zamani, kisha wakaainisha miungu yao, wakasema: \"wala msimwache Wadda wala Suwaa' wala Yaghutha, wala Yau'qa, wala Nasra.\" Haya ni majina ya watu wema. Walipokufa, Shetani aliwapambia watu wao kwamba wawatengenezee masanamu ili kwa madai yao waweze kuwa wakakamavu katika kumtii Mwenyezi Mungu wanapoyaona. Kisha ukapita muda mrefu, na wakaja watu wengine, na Shetani akawaambia: 'Hakika wazee wenu walikuwa wakiyaabudu na kupitia kwa katika dua zao, na kupitia kwao wanapata mvua.' Basi wakawaabudu, na ndiyo maana wakuu wao wakausia wafuasi wao kwamba wasiache kuyaabudu masanamu hayo. \"Na hao walikwisha wapoteza wengi.\" Yaani, wakuu hao waliwapoteza watu wengi kwa wito wao huo. \"Wala usiwazidishie waliodhulumu ila kupotea.\" Yaani, ikiwa kupotoka kwao kungekuwa wakati wa kuwalingania kwangu kwenye haki, huenda kungekuwa na maana fulani. Lakini wanapotea kwa kulingania kwa viongozi wao tu, na hili linawazidishia upotofu. Kwa maneno mengine, hakuna tena uwezekano wa wokovu wao na kutengenea kwao.",
+     "from": 21,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "sura": 83,
+   "aya": 26,
+   "from": 22,
+   "to": 28,
+   "parts": [
+    {
+     "kind": "tafsir",
+     "text": "{22 - 28} Alipotaja kitabu chao; akataja kuwa watakuwa katika neema, inayojumuisha neema ya moyo, roho na mwili. \"Wakae juu ya viti vya enzi\" vilivyopambwa kwa mapambo mazuri, \"wakiangalia\" yale ambayo Mwenyezi Mungu amewaandalia ya neema, na pia wanautazama uso mtukufu wa Mola wao Mlezi, \"Utatambua\" ewe mwenye kutazama \"katika nyuso zao mng'aro wa neema.\" Kwa maana kufuatana mfululizo kwa raha na furaha - huufanya uso kuwa nuru, mzuri na uchangamfu. \"Watanyweshwa kinywaji safi\" ambacho ndicho kinywaji bora na kitamu zaidi \"kilichofunikwa sawasawa\" na \"kifuniko chake hicho ni miski.\" Inawezekana kwamba kinachokusudiwa ni kwamba kimefunikwa vyema ili kisiingiliwe na kitu ambacho kinaweza kupunguza raha yake au kuharibu ladha yake. Na inawezekana kwamba maana yake ni kuwa ni kile kinachokuwa mwishoni mwa chombo wanachokunywa kutoka humo. Basi uchafu huo kwa kawaida katika dunia ni kwamba huo humwagwa, lakini peponi unakuwa na hadhi hii. \"Na katika hayo\" ya neema ya milele, ambayo wema wake na kiwango chake hakijui isipokuwa Mwenyezi Mungu peke yake. \"Washindanie wenye kushindana\" kwa kufanya matendo ya kuwafikisha huko. Kwani hayo yanayofailia zaidi kutolewa vitu vya thamani kubwa zaidi kwa ajili yake, na yanayofailia zaidi kusongamana kwa ajili ya kuyawafikia na wanaume mafahali. Na mchanganyiko wa kinywaji hiki \"ni Tasniim.\" Nayo ni chemichemi \"watakayoinywa wale waliowekwa karibu\" na Mwenyezi Mungu kwa urahisi mno. Nacho nicho kinywaji cha juu kabisa cha Peponi, ndiyo maana kikawa cha wale walio karibu na Mwenyezi Mungu tu. Ambao ndio wenye hadhi ya juu kabisa miongoni mwa viumbe.",
+     "from": 22,
+     "to": 28
+    }
+   ]
+  }
+ ]
+}

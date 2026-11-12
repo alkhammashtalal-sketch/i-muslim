@@ -333,6 +333,21 @@ export async function audit(opts = {}) {
   // web/src/config/translator-notes.json names (Swahili: Al-Barwani's), read from their staged folder; counted with
   // the shown translation's on the same ayah once (worker/src/translator-notes.ts serves them from D1).
   const NOTES = has(P('web/src/config/translator-notes.json')) ? readJson(P('web/src/config/translator-notes.json')).langs : {}
+  // Decision 10 (decisions-1.3): al-Saʿdi's tafsir in the reader's language (QuranEnc's human translations, the
+  // languages web/src/config/saadi-translations.json names) first in the place where there is no al-Mukhtasar: human
+  // (`saadi`), the ayat with text in data/processed/saadi-translations.jsonl (scripts/ingest/quranenc-saadi-build.mjs;
+  // worker/src/saadi-translation.ts serves them from D1). The footnotes then count on the ayat it leaves. A language the
+  // config holds (`held`: an obvious defect, add-on 0072-add158 §1.6) is not shown, so not counted.
+  const SAADI_CFG = has(P('web/src/config/saadi-translations.json')) ? readJson(P('web/src/config/saadi-translations.json')).langs : {}
+  const SAADI_FILE = P('data/processed/saadi-translations.jsonl')
+  const saadiOf = {}
+  if (has(SAADI_FILE))
+    for (const line of fs.readFileSync(SAADI_FILE, 'utf8').split('\n')) {
+      if (!line.trim()) continue
+      const r = JSON.parse(line)
+      if (SAADI_CFG[r.lang]?.key === r.source_key && !SAADI_CFG[r.lang].held && nonEmpty(r.text)) (saadiOf[r.lang] ??= new Set()).add(`${r.sura}:${r.aya}`)
+    }
+  else if (Object.keys(SAADI_CFG).length) T.notes.push('tafsir: data/processed/saadi-translations.jsonl absent; al-Saʿdi in the languages not counted')
   for (const l of NON_AR.filter((x) => x !== 'en')) {
     const key = servedOf[l]?.mukhtasar && entry[l].mokhtasar ? entry[l].mokhtasar : null
     let n = key ? (has(MOK) ? mokCount(key) : AYAT) : 0
@@ -343,10 +358,13 @@ export async function audit(opts = {}) {
     const own = fkey ? footnotedIn(path.join(QE, fkey)) : null
     const other = !key && NOTES[l] ? footnotedIn(P(NOTES[l].staged)) : null
     if (NOTES[l] && !key && other === null) T.notes.push(`tafsir: ${NOTES[l].staged} absent; ${NOTES[l].key}'s footnotes not counted`)
-    const f = Math.min(AYAT - n, new Set([...(own ?? []), ...(other ?? [])]).size)
+    const sd = !key && saadiOf[l] ? saadiOf[l] : new Set()
+    const sa = Math.min(AYAT - n, sd.size)
+    const f = Math.min(AYAT - n - sa, [...new Set([...(own ?? []), ...(other ?? [])])].filter((x) => !sd.has(x)).length)
     if (fkey && own === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
+    T.add(l, 'tafsir', 'saadi', 'human', sa)
     T.add(l, 'tafsir', 'footnotes', 'human', f)
-    T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - f)
+    T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - sa - f)
   }
   if (!has(MOK)) T.notes.push('tafsir: data/raw/quranenc-mokhtasar absent; al-Mukhtasar counted whole where data/served-langs.json has it')
 

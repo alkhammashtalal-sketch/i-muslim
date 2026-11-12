@@ -8,11 +8,13 @@
 //   GET|POST /api/explain   → explain.ts («اشرح لي بلغتي», part B)
 //   GET /api/mukhtasar/:s/:a → mukhtasar.ts (behind MUKHTASAR_PUBLIC, reply 0031-add9)
 //   GET /api/translator-notes/:s/:a → translator-notes.ts (another QuranEnc translation's footnotes, decision 11)
+//   GET /api/saadi-tr/:s/:a → saadi-translation.ts (al-Saʿdi's tafsir in the reader's language, decision 10)
 import type { SuraAyah, SuraResponse, SuraSummary } from '../../shared/api'
 import type { Env } from './index'
 import { handleExplain } from './explain'
 import { handleMukhtasar } from './mukhtasar'
 import { handleTranslatorNotes } from './translator-notes'
+import { handleSaadiTranslation } from './saadi-translation'
 import { meaningLang, meaningsOf, suraMeaningEntries, suraMeanings } from './meaning'
 import { getPassage } from './passage'
 import { getQuarters } from './quarters'
@@ -89,6 +91,8 @@ export async function handleReader(request: Request, env: Env, url: URL): Promis
   if (mukhtasar) return mukhtasar
   const notes = await handleTranslatorNotes(request, env, url)
   if (notes) return notes
+  const saadiTr = await handleSaadiTranslation(request, env, url)
+  if (saadiTr) return saadiTr
   const p = url.pathname
 
   if (p === '/api/suras') return edgeCached(url, async () => json(await listSuras(env)))

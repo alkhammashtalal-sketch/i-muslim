@@ -255,6 +255,7 @@ const ur: Strings = {
   meaningMine: 'آیت کا مفہوم اردو میں', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "موسوعۃ القرآن الکریم، ورژن {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "حواشی",
+  humanTranslationTag: "انسانی ترجمہ",
   meaningEnButton: 'انگریزی میں مفہوم',
   speakMeaningMine: 'آیت کا مفہوم، {translator} کے ترجمے میں',
   meaningArchive: 'منصوبۂ آیات کا ذخیرہ',

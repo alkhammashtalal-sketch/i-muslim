@@ -12,6 +12,11 @@
   "key": "persian_mokhtasar",
   "ayat": 6236
  },
+ "saadi": {
+  "key": "persian_saadi",
+  "version": "1.0.0",
+  "ayat": 6233
+ },
  "hadith": {
   "rows": 2274,
   "explained": 2274,

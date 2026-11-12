@@ -255,6 +255,7 @@ const fr: Strings = {
   meaningMine: 'Sens du verset en français', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Encyclopédie du Noble Coran, version {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Notes",
+  humanTranslationTag: "Traduit par des personnes",
   meaningEnButton: 'Sens en anglais',
   speakMeaningMine: 'Le sens du verset, dans la traduction de {translator}',
   meaningArchive: 'Archive du projet Ayat',

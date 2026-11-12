@@ -255,6 +255,7 @@ const id: Strings = {
   meaningMine: 'Makna ayat dalam bahasa Indonesia', // command 22: the meaning in the reader's language (seven languages)
   quranEncEdition: "Ensiklopedia Al-Qur'an Al-Karim, versi {v}", // reply 0032 A: source ط, with its version
   meaningFootnotes: "Catatan kaki",
+  humanTranslationTag: "Diterjemahkan oleh manusia",
   meaningEnButton: 'Makna dalam bahasa Inggris',
   speakMeaningMine: 'Makna ayat menurut terjemahan {translator}',
   meaningArchive: 'Arsip proyek Ayat',

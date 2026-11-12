@@ -7,6 +7,10 @@
 // Decision 11 (decisions-1.3): where the language names another QuranEnc translation's footnotes (Swahili: Ali Mohsin
 // Al-Barwani's, web/src/config/translator-notes.json), they come after the shown translation's own footnotes and before
 // the reviewed al-Muyassar, credited to their own translator, version and link (quran/translator-notes.ts).
+// Decision 10 (decisions-1.3): al-Saʿdi's tafsir in the reader's language, QuranEnc's human translation of it
+// (web/src/config/saadi-translations.json: Urdu, Russian, Swahili, Turkish, Indonesian, Persian), verbatim with its
+// version and link (quran/saadi-translation.ts): after al-Mukhtasar where the language has it, else first, before the
+// footnotes; where an ayah has none, the place is as it was.
 // Ayat with none of these keep today's display. The Arabic al-Muyassar and al-Saʿdi above stay as they are.
 import type { Meaning } from '../../../shared/api'
 
@@ -19,13 +23,16 @@ export function translatorFootnotes(meaning: Meaning | null | undefined): Footno
   return { lang: meaning.lang, text: meaning.footnotes, translator: meaning.translator, version: meaning.version ?? null, source_key: meaning.source_key }
 }
 
-export type PlaceItem = 'mukhtasar' | 'footnotes' | 'otherNotes' | 'reviewed'
+export type PlaceItem = 'mukhtasar' | 'saadi' | 'footnotes' | 'otherNotes' | 'reviewed'
 
-/** The boxes shown, in order: al-Mukhtasar alone where it is (as before); else the footnotes, then another
- *  translation's footnotes (decision 11), then the reviewed translation of al-Muyassar, each where there is one. */
-export function tafsirPlace(has: { mukhtasar: boolean; footnotes: boolean; otherNotes?: boolean; reviewed: boolean }): PlaceItem[] {
-  if (has.mukhtasar) return ['mukhtasar']
+/** The boxes shown, in order: al-Mukhtasar where it is, then al-Saʿdi in the language (decision 10), and nothing else
+ *  (as before); else al-Saʿdi in the language, the footnotes, another translation's footnotes (decision 11), then the
+ *  reviewed translation of al-Muyassar, each where there is one. */
+export function tafsirPlace(has: { mukhtasar: boolean; saadi?: boolean; footnotes: boolean; otherNotes?: boolean; reviewed: boolean }): PlaceItem[] {
+  const saadi = has.saadi ? (['saadi'] as const) : []
+  if (has.mukhtasar) return ['mukhtasar', ...saadi]
   return [
+    ...saadi,
     ...(has.footnotes ? (['footnotes'] as const) : []),
     ...(has.otherNotes ? (['otherNotes'] as const) : []),
     ...(has.reviewed ? (['reviewed'] as const) : []),
