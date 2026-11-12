@@ -26,6 +26,8 @@ test('reviewed (0050-add1): the card under «يومك» and the grid with no tes
   await page.goto('/?lang=ar')
   await expect(page.getByTestId('home-mawaqif')).toBeVisible()
   await page.goto('/mawaqif?lang=ar')
+  // One adhkar page (add-on 0072-add160 §ب10): the grid is the adhkar page's tab «المواقف».
+  await expect(page).toHaveURL(/\/today\/adhkar\?lang=ar&part=mawaqif$/)
   await expect(page.locator('.mq-tile')).toHaveCount(SITS.length)
   // An unknown situation goes home.
   await page.goto('/mawaqif/nothing?lang=ar')
@@ -36,8 +38,9 @@ test('the grid: the situations in the table\'s order, the home card opens it; «
   await preview(page)
   await page.goto('/?lang=ar')
   await page.getByTestId('home-mawaqif').click()
-  await expect(page).toHaveURL(/\/mawaqif(\?|$)/)
-  await expect(page.locator('.dt-head h1')).toHaveText(MAWAQIF.ar.title)
+  await expect(page).toHaveURL(/\/today\/adhkar\?.*part=mawaqif/)
+  await expect(page.getByTestId('chip-mawaqif')).toHaveText(MAWAQIF.ar.grid)
+  await expect(page.getByTestId('chip-mawaqif')).toHaveAttribute('aria-pressed', 'true')
   // Siri, Shortcuts and NFC cannot open a web page by themselves (add-on 0072-add61 §2): no entry in a browser; the
   // app's grid has it first (below, and e2e/v2-0072-web-hidden.spec.ts).
   await expect(page.getByTestId('mawaqif-auto')).toHaveCount(0)
@@ -121,7 +124,7 @@ test('in the iPhone app: «افتحها تلقائيًا» first in the grid, an
 test('in a browser, the old address /mawaqif/auto opens the grid', async ({ page }) => {
   await preview(page)
   await page.goto('/mawaqif/auto?lang=ar')
-  await expect(page).toHaveURL(/\/mawaqif\?lang=ar$/)
+  await expect(page).toHaveURL(/\/today\/adhkar\?lang=ar&part=mawaqif$/)
   await expect(page.locator('.mq-tile')).toHaveCount(SITS.length)
 })
 

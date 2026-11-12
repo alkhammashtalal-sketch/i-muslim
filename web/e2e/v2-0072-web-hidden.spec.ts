@@ -123,7 +123,7 @@ for (const lang of ['ar', 'en'] as const) {
       expect(s.text).not.toMatch(WORDS[lang])
     })
 
-    test('«أذكار المواقف»: no «افتحها تلقائيًا», and its old address opens the grid', async ({ page }) => {
+    test('«أذكار المواقف»: no «افتحها تلقائيًا», and its old address opens the grid (the adhkar page’s tab since ب10)', async ({ page }) => {
       await setup(page)
       await page.goto(`/mawaqif?lang=${lang}`)
       await expect(page.locator('.mq-tile').first()).toBeVisible()
@@ -131,7 +131,7 @@ for (const lang of ['ar', 'en'] as const) {
       expect(s.ids).toEqual([])
       expect(s.text).not.toMatch(WORDS[lang])
       await page.goto(`/mawaqif/auto?lang=${lang}`)
-      await expect(page).toHaveURL(new RegExp(`/mawaqif\\?lang=${lang}$`))
+      await expect(page).toHaveURL(new RegExp(`/today/adhkar\\?lang=${lang}&part=mawaqif$`))
       await expect(page.locator('.mq-tile').first()).toBeVisible()
       s = await seen(page)
       expect(s.ids).toEqual([])

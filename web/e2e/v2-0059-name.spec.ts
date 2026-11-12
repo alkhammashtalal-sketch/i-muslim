@@ -36,11 +36,13 @@ for (const lang of LANGS) {
     await expect(card.locator('b')).toHaveText(MAWAQIF[lang].title)
     expect(await page.evaluate(cut, { root: '[data-testid="home-mawaqif"]', selectors: ['b', '.dt-mawaqif-text', '.dt-mawaqif-text span'] })).toEqual([])
     expect(await page.evaluate(cut, { root: '', selectors: ['[data-testid="home-mawaqif"]'] })).toEqual([])
+    // One adhkar page (add-on 0072-add160 §ب10): the card opens the adhkar page's tab «المواقف».
     await page.goto(`/mawaqif?lang=${lang}`)
+    await expect(page).toHaveURL(/\/today\/adhkar\?.*part=mawaqif/)
     await page.evaluate(() => (document.documentElement.style.fontSize = '135%'))
-    await expect(page.locator('.dt-head h1')).toHaveText(MAWAQIF[lang].title)
-    expect(await page.evaluate(cut, { root: '.dt-head', selectors: ['h1', 'button'] })).toEqual([])
-    const back = (await page.locator('.dt-head button').boundingBox())!
+    await expect(page.getByTestId('chip-mawaqif')).toHaveAttribute('aria-pressed', 'true')
+    expect(await page.evaluate(cut, { root: '.tool-head', selectors: ['h1', 'button'] })).toEqual([])
+    const back = (await page.locator('.tool-head button').boundingBox())!
     expect(back.width).toBeGreaterThanOrEqual(44)
     expect(back.height).toBeGreaterThanOrEqual(44)
   })
