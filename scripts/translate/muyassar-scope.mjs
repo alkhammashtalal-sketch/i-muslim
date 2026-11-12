@@ -1,4 +1,4 @@
-// Item A1, batches 1 and 2 (decisions-1.3 #28 (ب)): which ayat get al-Tafsir al-Muyassar translated by method 2
+// Item A1, batches 1, 2 and 3 (decisions-1.3 #28 (ب)): which ayat get al-Tafsir al-Muyassar translated by method 2
 // (CLAUDE.md §1), for Malay, German, Portuguese and Urdu.
 //
 //   node scripts/translate/muyassar-scope.mjs [--json]
@@ -10,6 +10,7 @@
 //     `quranLinks`: a link to a whole sura in the reader shows no ayah by itself);
 //   - the «المسلم الجديد» path (web/src/starter/new-muslim/path.json: its 8 ayat).
 // Batch 2 ("juz' by juz' from the queue", decision 28): Juz' 29 (67:1–77:50), then Juz' 28 (58:1–66:12).
+// Batch 3: Juz' 27 (51:31–57:29), then Juz' 26 (46:1–51:30): these juz' cut sura 51, so a range has ayah bounds.
 // Minus, per language, the ayat that already have a tafsir shown in that language by the language-barrier audit's own
 // rule (scripts/audit/lang-barrier.mjs, kind «tafsir»): al-Mukhtasar from QuranEnc where the language has one served;
 // else al-Saʿdi in the language (web/src/config/saadi-translations.json, not `held`); else the footnotes of the shown
@@ -32,6 +33,13 @@ export const BATCH2 = [
   { key: 'juz29', from: 67, to: 77, label: "Juz' 29 (67:1–77:50)" },
   { key: 'juz28', from: 58, to: 66, label: "Juz' 28 (58:1–66:12)" },
 ]
+/** Batch 3, in the order it is translated: from S:A to S:A, both included (Juz' 27 and 26 cut sura 51 at 51:30/51:31). */
+export const BATCH3 = [
+  { key: 'juz27', from: [51, 31], to: [57, 29], label: "Juz' 27 (51:31–57:29)" },
+  { key: 'juz26', from: [46, 1], to: [51, 30], label: "Juz' 26 (46:1–51:30)" },
+]
+/** Is ayah q within [from, to] (each [sura, aya])? */
+export const inAyahRange = (q, from, to) => (q.sura > from[0] || (q.sura === from[0] && q.aya >= from[1])) && (q.sura < to[0] || (q.sura === to[0] && q.aya <= to[1]))
 
 /** Every ayah of the Mushaf in order: { id, sura, aya, muyassar }. */
 let quranCache = null
@@ -76,6 +84,7 @@ export function batchSets() {
     adhkar: { from: 'data/adhkar-split.json, data/mawaqif.json (quran ranges, not quranLinks)', ids: adhkar },
     newMuslim: { from: 'web/src/starter/new-muslim/path.json', ids: [...new Set(newMuslim)] },
     ...Object.fromEntries(BATCH2.map((j) => [j.key, { from: `data/processed/quran.jsonl (batch 2: ${j.label})`, ids: quran().filter((q) => q.sura >= j.from && q.sura <= j.to).map((q) => q.id) }])),
+    ...Object.fromEntries(BATCH3.map((j) => [j.key, { from: `data/processed/quran.jsonl (batch 3: ${j.label})`, ids: quran().filter((q) => inAyahRange(q, j.from, j.to)).map((q) => q.id) }])),
   }
 }
 
