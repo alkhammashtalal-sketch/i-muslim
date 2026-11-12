@@ -10,7 +10,8 @@ import android.os.Bundle;
  * each its own provider, as Android lists them one by one when adding a widget. What they show and how is Widgets.java
  * and WidgetPainter.java; the sizes are the iPhone's (small, medium, large), and each can be resized.
  * Add-on 0072-add10 §4: «اسم الله لليوم» in the iPhone's three sizes and «من أقوال السلف» in its two, one provider a
- * size, as the iPhone's gallery offers each size of a widget apart.
+ * size, as the iPhone's gallery offers each size of a widget apart. Decision 30 (decisions-1.3): the ayah and the
+ * hadith of the day large too, the same way.
  */
 public abstract class MuslimWidget extends AppWidgetProvider {
 
@@ -133,6 +134,22 @@ public abstract class MuslimWidget extends AppWidgetProvider {
         @Override
         String kind() {
             return "salafLarge";
+        }
+    }
+
+    /** 4. The ayah of the day, large (decision 30): the ayah and its human meaning, both whole, far more often. */
+    public static final class AyahLarge extends MuslimWidget {
+        @Override
+        String kind() {
+            return "ayahLarge";
+        }
+    }
+
+    /** 5. The hadith of the day, large (decision 30). */
+    public static final class HadithLarge extends MuslimWidget {
+        @Override
+        String kind() {
+            return "hadithLarge";
         }
     }
 }

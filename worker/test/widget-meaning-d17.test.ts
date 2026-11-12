@@ -152,7 +152,8 @@ describe('the widgets draw it', () => {
   })
   it('Android: the same, read from the same file', () => {
     const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/widget/WidgetPainter.java')
-    expect(java.match(/optJSONObject\("meaning"\)/g)).toHaveLength(2)
+    // The medium's two, and the large's two (decision 30, widget-large-d30.test.ts).
+    expect(java.match(/optJSONObject\("meaning"\)/g)).toHaveLength(4)
     expect(java).toContain('for (int pass = mText.isEmpty() ? 1 : 0; pass < 2; pass++)')
   })
 })

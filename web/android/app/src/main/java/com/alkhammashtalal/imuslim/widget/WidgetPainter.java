@@ -109,6 +109,8 @@ final class WidgetPainter {
             case "mawaqif":
             case "nameLarge":
             case "salafLarge":
+            case "ayahLarge":
+            case "hadithLarge":
                 return "large";
             default:
                 return "small";
@@ -176,6 +178,12 @@ final class WidgetPainter {
                 break;
             case "hadith":
                 hadith(data, now);
+                break;
+            case "ayahLarge":
+                ayahLarge(data, now);
+                break;
+            case "hadithLarge":
+                hadithLarge(data, now);
                 break;
             case "tasbih":
                 tasbih(data);
@@ -1005,6 +1013,181 @@ final class WidgetPainter {
         StaticLayout tl = layout(text, tp, x1 - x0, Layout.Alignment.ALIGN_NORMAL, TextDirectionHeuristics.FIRSTSTRONG_RTL, fit, 1);
         draw(tl, x0, tTop, text);
         line(hd.optString("attribution"), plexR, 11.5f * u, MUTED, 0.6f, x0, x1, bottom - aH, START);
+        insetFrame(FRAME_ON_PAPER);
+    }
+
+    // MARK: - 4b and 5b. The ayah and the hadith of the day, large (decision 30)
+
+    // Decision 30 (decisions-1.3): a large size of the ayah and the hadith widgets (Views.swift AyahLargeView,
+    // HadithLargeView), so the Arabic and its human meaning fit together, both whole, far more often than in the medium,
+    // which stays as it is. The same rule: both whole, smaller step by step down to the readable sizes the widgets
+    // already use (the ayah 12, the medium's floor; the hadith 12.6, the name widget's); else the Arabic alone; never a
+    // cut meaning and never a cut ayah.
+    static final float[] LARGE_AYAH_STEPS = { 1, 0.9f, 0.8f, 0.7f, 0.6f, 0.545f };
+    static final float[] LARGE_HADITH_STEPS = { 1, 0.9f, 0.8f, 0.7f, 0.63f };
+
+    /** The large board's top line: the label at the start; returns its height. */
+    private float largeHead(String label, float x0, float x1, float top, float endW) {
+        float lh = lineHeight(plexSB, 12.5f * u);
+        float l0 = rtl ? x0 + endW : x0, l1 = rtl ? x1 : x1 - endW;
+        line(label, plexSB, 12.5f * u, GOLD_DARK, 0.7f, l0, l1, top, START);
+        return lh;
+    }
+
+    private void ayahLarge(JSONObject data, long now) {
+        JSONObject day = data == null ? null : dayAt(data, now);
+        if (day == null) {
+            quiet(openApp(data), "paper");
+            return;
+        }
+        JSONObject l = labels(data);
+        paper(new RectF(0, 0, W, H));
+        float x0 = 22 * u, x1 = W - 22 * u, top = 18 * u, bottom = H - 18 * u;
+        float width = x1 - x0, room = bottom - top;
+        JSONObject a = day.optJSONObject("ayah");
+        String hijri = str(day.optJSONObject("hijri"), "text");
+        if (a == null) {
+            out.url = "imuslim://today";
+            float h1 = lineHeight(plexB, 19 * u), h2 = lineHeight(plexR, 13 * u);
+            float y = top + (room - h1 - 4 * u - h2) / 2;
+            line(hijri, plexB, 19 * u, INK, 0.6f, x0, x1, y, CENTER);
+            line(day.optString("gregorian"), plexR, 13 * u, MUTED, 0.6f, x0, x1, y + h1 + 4 * u, CENTER);
+            insetFrame(FRAME_ON_PAPER);
+            return;
+        }
+        out.url = a.optString("url", "imuslim://today");
+        String header = l.optString("ayahOfDay");
+        String text = a.optString("text"), ref = a.optString("ref");
+        // The Hijri date at the end of the top line, its width kept to a third.
+        TextPaint hp = paint(plexR, 11.5f * u, MUTED);
+        float hijriW = Math.min(width / 3, hp.measureText(hijri));
+        float headH = lineHeight(plexSB, 12.5f * u);
+        TextDirectionHeuristic own = TextDirectionHeuristics.FIRSTSTRONG_RTL;
+        JSONObject mo = a.optJSONObject("meaning");
+        String mText = mo == null ? "" : mo.optString("text"), mLang = mo == null ? "" : mo.optString("lang"), mBy = mo == null ? "" : mo.optString("source");
+        float pad = 12 * u, inner = width - 2 * pad;
+        float refH = lineHeight(plexSB, 11.5f * u);
+        for (int pass = mText.isEmpty() ? 1 : 0; pass < 2; pass++) {
+            for (float k : LARGE_AYAH_STEPS) {
+                float as = 22 * u * k;
+                // Amiri's own line is 1.758 em; the board's line-height is 1.8.
+                StaticLayout al = layout(text, paint(amiri, as, INK), inner, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
+                // Room above the first line for the marks over it, so nothing of the ayah touches its frame.
+                float padTop = 10 * u + 0.45f * as;
+                float frameH = padTop + al.getHeight() + 6 * u + refH + 10 * u;
+                StaticLayout ml = null;
+                float mH = 0, byH = mBy.isEmpty() ? 0 : lineHeight(plexR, 9.5f * u);
+                if (pass == 0) {
+                    TextDirectionHeuristic md = ltr(mLang) ? TextDirectionHeuristics.FIRSTSTRONG_LTR : own;
+                    ml = layout(mText, paint(plexR, 11.5f * u * Math.max(k, 0.85f), MUTED), width, Layout.Alignment.ALIGN_CENTER, md, 0, 1.1f);
+                    mH = 8 * u + ml.getHeight() + byH;
+                }
+                if (headH + 16 * u + frameH + mH > room) continue;
+                largeHead(header, x0, x1, top, hijriW + 8 * u);
+                line(hijri, plexR, 11.5f * u, MUTED, 0.7f, rtl ? x0 : x1 - hijriW, rtl ? x0 + hijriW : x1, top + (headH - lineH(hp)) / 2, END);
+                float y = top + headH + (room - headH - frameH - mH) / 2;
+                Paint fp = new Paint(Paint.ANTI_ALIAS_FLAG);
+                fp.setStyle(Paint.Style.STROKE);
+                float sw = Math.max(0.75f, s) * density;
+                fp.setStrokeWidth(sw);
+                fp.setColor(FRAME_ON_PAPER);
+                c.drawRoundRect(new RectF(x0 + sw / 2, y + sw / 2, x1 - sw / 2, y + frameH - sw / 2), 10 * u, 10 * u, fp);
+                draw(al, x0 + pad, y + padTop, text);
+                line(ref, plexSB, 11.5f * u, GOLD_DARK, 0.7f, x0 + pad, x1 - pad, y + padTop + al.getHeight() + 6 * u, CENTER);
+                if (ml != null) {
+                    float at = y + frameH + 8 * u;
+                    draw(ml, x0, at, mText);
+                    if (byH > 0) line(mBy, plexR, 9.5f * u, MUTED, 0.7f, x0, x1, at + ml.getHeight(), CENTER);
+                }
+                insetFrame(FRAME_ON_PAPER);
+                return;
+            }
+        }
+        // Even at its smallest the ayah does not hold whole: its reference and an invitation to open it, no part of it.
+        largeHead(header, x0, x1, top, hijriW + 8 * u);
+        line(hijri, plexR, 11.5f * u, MUTED, 0.7f, rtl ? x0 : x1 - hijriW, rtl ? x0 + hijriW : x1, top + (headH - lineH(hp)) / 2, END);
+        String invite = l.optString("readAyah", ctx.getString(R.string.widget_read_ayah));
+        float rH = lineHeight(plexB, 19 * u);
+        StaticLayout il = block(invite, plexR, 13 * u, MUTED, 0.7f, width, 2, room / 2, CENTER, dir(), 1);
+        float y = top + headH + (room - headH - rH - 4 * u - il.getHeight()) / 2;
+        line(ref, plexB, 19 * u, INK, 0.6f, x0, x1, y, CENTER);
+        draw(il, x0, y + rH + 4 * u, invite);
+        insetFrame(FRAME_ON_PAPER);
+    }
+
+    private void hadithLarge(JSONObject data, long now) {
+        JSONObject day = data == null ? null : dayAt(data, now);
+        if (day == null) {
+            quiet(openApp(data), "paper");
+            return;
+        }
+        JSONObject l = labels(data);
+        paper(new RectF(0, 0, W, H));
+        JSONObject hd = day.optJSONObject("hadith");
+        float x0 = 22 * u, x1 = W - 22 * u, top = 18 * u, bottom = H - 18 * u;
+        if (hd == null) {
+            out.url = "imuslim://today";
+            float h1 = lineHeight(plexSB, 17 * u), h2 = lineHeight(plexR, 13 * u);
+            float y = (H - h1 - 4 * u - h2) / 2;
+            line(l.optString("hadithOfDay"), plexSB, 17 * u, GOLD_DARK, 0.6f, x0, x1, y, CENTER);
+            line(day.optString("gregorian"), plexR, 13 * u, MUTED, 0.6f, x0, x1, y + h1 + 4 * u, CENTER);
+            insetFrame(FRAME_ON_PAPER);
+            return;
+        }
+        out.url = hd.optString("url", "imuslim://today");
+        // The grade at the end of the top line, a pill (as the medium's).
+        String grade = hd.optString("grade");
+        TextPaint bp = paint(plexSB, 11 * u, 0xFF2F6B4A);
+        float bw = bp.measureText(grade) + 20 * u, bh = lineH(bp) + 4 * u;
+        float lh = lineHeight(plexSB, 12.5f * u);
+        float headH = Math.max(lh, bh);
+        if (!grade.isEmpty()) {
+            RectF pill = rtl ? new RectF(x0, top + (headH - bh) / 2, x0 + bw, top + (headH + bh) / 2) : new RectF(x1 - bw, top + (headH - bh) / 2, x1, top + (headH + bh) / 2);
+            Paint f = new Paint(Paint.ANTI_ALIAS_FLAG);
+            f.setColor(0xFFDCEFE3);
+            c.drawRoundRect(pill, bh / 2, bh / 2, f);
+            f.setStyle(Paint.Style.STROKE);
+            f.setStrokeWidth(Math.max(0.75f, s) * density);
+            f.setColor(0xFFA9D4B8);
+            c.drawRoundRect(pill, bh / 2, bh / 2, f);
+            line(grade, plexSB, 11 * u, 0xFF2F6B4A, 1, pill.left + 10 * u - 1, pill.right - 10 * u + 1, pill.top + 2 * u, CENTER);
+        }
+        float labelRight = grade.isEmpty() ? x1 : (rtl ? x1 : x1 - bw - 8 * u);
+        float labelLeft = grade.isEmpty() ? x0 : (rtl ? x0 + bw + 8 * u : x0);
+        line(l.optString("hadithOfDay"), plexSB, 12.5f * u, GOLD_DARK, 0.6f, labelLeft, labelRight, top + (headH - lh) / 2, START);
+        float aH = lineHeight(plexR, 12 * u);
+        float tTop = top + headH + 10 * u, tBottom = bottom - aH - 6 * u;
+        String text = hd.optString("text"), attribution = hd.optString("attribution");
+        TextDirectionHeuristic own = TextDirectionHeuristics.FIRSTSTRONG_RTL;
+        JSONObject mo = hd.optJSONObject("meaning");
+        String mText = mo == null ? "" : mo.optString("text"), mLang = mo == null ? "" : mo.optString("lang"), mBy = mo == null ? "" : mo.optString("source");
+        TextDirectionHeuristic md = ltr(mLang) ? TextDirectionHeuristics.FIRSTSTRONG_LTR : own;
+        float byH = mBy.isEmpty() ? 0 : lineHeight(plexR, 9.5f * u);
+        // First whole with its HadeethEnc meaning, then whole alone, smaller step by step.
+        for (int pass = mText.isEmpty() ? 1 : 0; pass < 2; pass++) {
+            for (float k : LARGE_HADITH_STEPS) {
+                float hs = 20 * u * k;
+                StaticLayout whole = layout(text, paint(amiri, hs, HADITH_TEXT), x1 - x0, Layout.Alignment.ALIGN_NORMAL, own, 0, 1.8f / 1.758f);
+                StaticLayout ml = pass == 0 ? layout(mText, paint(plexR, 11.5f * u * Math.max(k, 0.85f), MUTED), x1 - x0, absolute(mText, START, md), md, 0, 1.1f) : null;
+                float mH = ml == null ? 0 : 8 * u + ml.getHeight() + byH;
+                if (whole.getHeight() + mH > tBottom - tTop) continue;
+                draw(whole, x0, tTop, text);
+                if (ml != null) {
+                    float at = tTop + whole.getHeight() + 8 * u;
+                    draw(ml, x0, at, mText);
+                    if (byH > 0) line(mBy, plexR, 9.5f * u, MUTED, 0.7f, x0, x1, at + ml.getHeight(), START);
+                }
+                line(attribution, plexR, 12 * u, MUTED, 0.6f, x0, x1, bottom - aH, START);
+                insetFrame(FRAME_ON_PAPER);
+                return;
+            }
+        }
+        // As the medium: the Arabic gives up whole lines (its whole text is on its page).
+        TextPaint tp = paint(amiri, 20 * u, HADITH_TEXT);
+        StaticLayout full = layout(text, tp, x1 - x0, Layout.Alignment.ALIGN_NORMAL, own, 0, 1.8f / 1.758f);
+        int fit = Math.max(1, linesIn(full, tBottom - tTop));
+        draw(layout(text, tp, x1 - x0, Layout.Alignment.ALIGN_NORMAL, own, fit, 1.8f / 1.758f), x0, tTop, text);
+        line(attribution, plexR, 12 * u, MUTED, 0.6f, x0, x1, bottom - aH, START);
         insetFrame(FRAME_ON_PAPER);
     }
 

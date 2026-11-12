@@ -123,6 +123,16 @@
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_salaf_large" />
         </receiver>
+        <!-- Decision 30 (decisions-1.3): the ayah and the hadith of the day large too, one provider a size, their names
+             and descriptions the medium's. -->
+        <receiver android:name=".widget.MuslimWidget$AyahLarge" android:exported="false" android:label="@string/widget_ayah_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_ayah_large" />
+        </receiver>
+        <receiver android:name=".widget.MuslimWidget$HadithLarge" android:exported="false" android:label="@string/widget_hadith_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_hadith_large" />
+        </receiver>
         <!-- The widgets' own events: «+١», the next prayer time or day start, the clock or time zone changing; and, so a
              widget never keeps a stale time (add-on 0072-add163 §٥, idea #2), the phone's restart (alarms are cleared
              then: «Registered alarms … will be cleared if it is turned off and rebooted»,
