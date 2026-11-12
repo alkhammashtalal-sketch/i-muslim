@@ -2,6 +2,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { HAS_HADITH, hadithLinesOf } from '../../worker/test/hadith-data'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // Decision 15 of 1.3: the dhikr's meaning from Hisn al-Muslim (IslamHouse) in the reader's language, a human
 // translation, under the Arabic, which stays, with its credit «<book> · <translator or publisher> · IslamHouse» linking
@@ -11,6 +14,8 @@ import { HAS_HADITH, hadithLinesOf } from '../../worker/test/hadith-data'
 //   cd web && BASE_URL=http://localhost:5231 npx playwright test e2e/hisn-1.3.spec.ts --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAS_HADITH, 'data/processed/hadith.jsonl absent')
+// at 390 px, the mobile project (its header): on the desktop project the line ran past 390 by the window's width
+test.skip(({ isMobile }) => !isMobile, 'the mobile project: 390 px')
 test.use({ serviceWorkers: 'block' })
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -24,7 +29,7 @@ const SHOTS = path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3/shots')
 
 async function quiet(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(API, (r) => {
     const u = new URL(r.request().url())
     if (u.pathname !== '/api/adhkar/301') return r.abort()
     const lang = u.searchParams.get('lang') ?? 'ar'
