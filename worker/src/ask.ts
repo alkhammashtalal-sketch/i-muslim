@@ -30,7 +30,7 @@ import llmConfig from './config/llm.json'
 import messages from './config/messages.json'
 import uiLater from './config/ui-later.json'
 import { isRegistered } from '../../shared/langs'
-import { gate, type GateRule } from './gate'
+import { gate, type GateNeutral, type GateRule } from './gate'
 import { topicOf, type Topic } from './topics'
 import { isFollowUp, prevOf, searchTextOf, type Prev } from './followup'
 import type { Env } from './index'
@@ -578,7 +578,8 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   }
 
   // 3. Level gate (no model). C and D never reach the cache or the model.
-  const g = gate(q, gateConfig.rules as GateRule[], fixes.has('level'))
+  // Arabic and English phrases always, and the reader's language's own (decision 29 of 1.3, A8).
+  const g = gate(q, gateConfig.rules as GateRule[], fixes.has('level'), lang, gateConfig.neutral as GateNeutral)
   if (g) {
     // Fix «evidence» (reply 0071 §4.4): a personal case keeps its referral, with the text its general ruling rests on.
     // Fix «fatwa-ref» (reply 0072 item 13): and with a published fatwa on a general question of the same matter.
