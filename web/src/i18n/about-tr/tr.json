@@ -12,6 +12,11 @@
   "key": "turkish_mokhtasar",
   "ayat": 6236
  },
+ "saadi": {
+  "key": "turkish_saadi",
+  "version": "1.0.0",
+  "ayat": 6179
+ },
  "hadith": {
   "rows": 2149,
   "explained": 2149,

@@ -7,6 +7,8 @@
 //   tafsir    what the ayah panel shows in the tafsir's place (web/src/quran/tafsir-place.ts): al-Mukhtasar, else the
 //             translator's footnotes, counted as the audit counts them (data/raw/quranenc-mokhtasar, data/raw/quranenc);
 //             English: Ibn Kathir abridged (source ك); Arabic: the original;
+//   saadi     al-Saʿdi's tafsir in the language (decision 10, decisions-1.3): the key and version
+//             web/src/config/saadi-translations.json names and its ayat with text (data/processed/saadi-translations.jsonl);
 //   hadith    HadeethEnc's rows in the language (data/served-langs.json) and its version (data/sources.json);
 //   wbw       shared/langs.ts (`wbw: 'qul'`);
 //   muyassarMt the ayat of the reviewed machine translation of al-Muyassar published in the language (web/public/explain);
@@ -122,6 +124,15 @@ export async function build(auditResult) {
   const versions = sources.sources.find((s) => s.id === 'hadeethenc')?.versions ?? {}
   const names = translators()
   const AYAT = served.quran.ayat
+  const saadiCfg = readJson(path.join(ROOT, 'web/src/config/saadi-translations.json')).langs
+  const saadiN = {}
+  const saadiFile = path.join(PROCESSED, 'saadi-translations.jsonl')
+  if (fs.existsSync(saadiFile))
+    for (const line of fs.readFileSync(saadiFile, 'utf8').split('\n')) {
+      if (!line.trim()) continue
+      const r = JSON.parse(line)
+      if (saadiCfg[r.lang]?.key === r.source_key && !saadiCfg[r.lang].held && typeof r.text === 'string' && r.text.trim()) saadiN[r.lang] = (saadiN[r.lang] ?? 0) + 1
+    }
   const out = {}
   for (const l of served.langs) {
     const code = l.code
@@ -142,6 +153,8 @@ export async function build(auditResult) {
       const n = countRaw(`quranenc/${meaning.key}`, 'footnotes') ?? 0
       if (n) tafsir = { source: 'footnotes', ayat: Math.min(AYAT, n) }
     }
+    // al-Saʿdi in the language, in the same place (web/src/quran/tafsir-place.ts)
+    const saadi = saadiCfg[code] && saadiN[code] ? { key: saadiCfg[code].key, version: saadiCfg[code].version, ayat: Math.min(AYAT, saadiN[code]) } : null
     // HadeethEnc in the language
     const hadith = code !== 'ar' && l.hadith?.rows ? { rows: l.hadith.rows, explained: l.hadith.explained, version: versions[code] ?? null } : null
     const explainDir = path.join(ROOT, 'web/public/explain', code)
@@ -151,6 +164,7 @@ export async function build(auditResult) {
       code,
       meaning,
       tafsir,
+      saadi,
       hadith,
       wbw: e?.wbw ?? null,
       muyassarMt,

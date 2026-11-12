@@ -16,7 +16,7 @@ export const groupLabel = (s: AboutTrStrings, g: AuditGroup) => (g === 'meaning'
 
 export type Row = {
   kind: 'human' | 'machine'
-  /** what the row is about: 'meaning', 'mukhtasar', 'footnotes', 'ibn-kathir', 'hadeethenc', 'qul', 'interface',
+  /** what the row is about: 'meaning', 'mukhtasar', 'footnotes', 'ibn-kathir', 'saadi', 'hadeethenc', 'qul', 'interface',
    *  'muyassar', or an audit group */
   id: string
   name: string
@@ -53,6 +53,8 @@ export function aboutModel(o: { c: TranslationsSummary | null; l: TranslationsSu
     else if (tf?.source === 'footnotes' && m.source === 'quranenc')
       human.push({ kind: 'human', id: 'footnotes', name: s.footnotes, by: m.translator, link: qe(m.key, m.version), count: fmt(s.ayatN, { n: num(tf.ayat) }) })
     else if (tf?.source === 'ibn-kathir-en') human.push({ kind: 'human', id: 'ibn-kathir', name: s.tafsirEn, link: site('qf', text(src('qf').name, lang)), count: fmt(s.ayatN, { n: num(tf.ayat) }) })
+    // al-Saʿdi in the language (decision 10): its name and publisher as data/sources.json gives them (saadi-tr)
+    if (c.saadi) human.push({ kind: 'human', id: 'saadi', name: text(src('saadi-tr').name, lang), by: text(src('saadi-tr').published, lang), link: qe(c.saadi.key, c.saadi.version), count: fmt(s.ayatN, { n: num(c.saadi.ayat) }) })
     if (c.hadith) {
       const h = src('hadeethenc')
       human.push({ kind: 'human', id: 'hadeethenc', name: s.hadith, link: site('hadeethenc', c.hadith.version ? `${text(h.name, lang)} · ${versionLabel(c.hadith.version)}` : text(h.name, lang)), count: fmt(s.hadithN, { n: num(c.hadith.rows) }) })

@@ -17,6 +17,8 @@ export type TranslationsSummary = {
     | { source: 'mukhtasar'; key: string; ayat: number }
     | { source: 'footnotes'; ayat: number }
     | null
+  /** al-Saʿdi's tafsir in the language, QuranEnc's human translation (decision 10), in the same place; null where none. */
+  saadi?: { key: string; version: string; ayat: number } | null
   /** HadeethEnc's rows in the language, and its version where data/sources.json names it. */
   hadith: { rows: number; explained: number; version: string | null } | null
   wbw: 'qul' | null

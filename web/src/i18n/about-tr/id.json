@@ -12,6 +12,11 @@
   "key": "indonesian_mokhtasar",
   "ayat": 6236
  },
+ "saadi": {
+  "key": "indonesian_saadi",
+  "version": "1.0.0",
+  "ayat": 6217
+ },
  "hadith": {
   "rows": 2259,
   "explained": 2253,

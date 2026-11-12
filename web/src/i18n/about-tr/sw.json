@@ -11,6 +11,11 @@
   "source": "footnotes",
   "ayat": 55
  },
+ "saadi": {
+  "key": "swahili_saadi",
+  "version": "1.0.0",
+  "ayat": 6218
+ },
  "hadith": {
   "rows": 919,
   "explained": 919,
@@ -34,9 +39,9 @@
    "absent": 0
   },
   "tafsir": {
-   "human": 5604,
+   "human": 6234,
    "machine": 0,
-   "englishOnly": 632,
+   "englishOnly": 2,
    "arabicOnly": 0,
    "absent": 0
   },

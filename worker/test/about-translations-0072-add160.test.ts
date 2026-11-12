@@ -24,6 +24,7 @@ import { SOURCES_UI } from '../../web/src/v2/sources/strings'
 import { sourceById, text } from '../../web/src/v2/sources/registry'
 import served from '../../data/served-langs.json'
 import sources from '../../data/sources.json'
+import saadiTr from '../../web/src/config/saadi-translations.json'
 // @ts-expect-error a plain .mjs script
 import { build, groupRow, hasData, parseMeaningSource, serialize, fileOf } from '../../scripts/i18n/about-translations-build.mjs'
 // @ts-expect-error a plain .mjs script
@@ -104,6 +105,13 @@ describe('every human source named is the one the data names', () => {
         if (e) expect(sv.mukhtasar).toBe(e.mokhtasar)
       } else if (l === 'en') expect(s.tafsir?.source).toBe('ibn-kathir-en')
       else expect(s.tafsir === null || s.tafsir.source === 'footnotes', l).toBe(true)
+      // al-Saʿdi in the language (decision 10): the key and version the config names, in the registry's list
+      const sd = (saadiTr.langs as Record<string, { key: string; version: string; held?: string }>)[l]
+      if (s.saadi) {
+        expect(sd, l).toBeTruthy()
+        expect(s.saadi).toMatchObject({ key: sd.key, version: sd.version })
+        expect(SRC['saadi-tr'].langs, l).toContain(l)
+      } else expect(!sd || !!sd.held, l).toBe(true) // none, or held (an obvious defect, add-on 0072-add158 §1.6)
       // HadeethEnc: its rows in the language, its version as the registry names it
       if (sv.hadith.rows) expect(s.hadith).toEqual({ rows: sv.hadith.rows, explained: sv.hadith.explained, version: SRC.hadeethenc.versions?.[l] ?? null })
       else expect(s.hadith).toBeNull()
@@ -119,7 +127,7 @@ describe('every human source named is the one the data names', () => {
         expect(reg, r.link.source).toBeTruthy()
         // the source's own name (the Ayat archive's by its publisher line, «جامعة الملك سعود، مشروع آيات»)
         expect(r.link.label).toContain(text(r.link.source === 'ksu' ? reg.published : reg.name, lang))
-        if (r.link.source === 'quranenc') expect(r.link.href).toMatch(new RegExp(`^https://quranenc\\.com/[a-z]{2}/browse/(${s.meaning.source === 'quranenc' ? s.meaning.key : '-'}|${sv.mukhtasar ?? '-'})$`))
+        if (r.link.source === 'quranenc') expect(r.link.href).toMatch(new RegExp(`^https://quranenc\\.com/[a-z]{2}/browse/(${s.meaning.source === 'quranenc' ? s.meaning.key : '-'}|${sv.mukhtasar ?? '-'}|${s.saadi?.key ?? '-'})$`))
         else expect(r.link.href).toBe(reg.site)
       }
       const ids = model.human.map((r) => r.id)
