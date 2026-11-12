@@ -126,7 +126,7 @@ and fails when any of these is more than **3%** over what was measured after thi
 
 | | web | iPhone | Android |
 | --- | --- | --- | --- |
-| Main (gzip) | 396,290 → 408,179 | 193,669 → 199,480 | 195,807 → 201,682 |
+| Main (gzip) | 396,290 → 408,179 | 200,068 → 206,071 (was 193,669) | 202,112 → 208,176 (was 195,807) |
 | Before the first screen (gzip) | 662,665 → 682,545 | 676,711 → 697,013 | 682,992 → 703,482 |
 | First-screen CSS (gzip) | 41,048 → 42,280 | 41,102 → 42,336 | 45,992 → 47,372 |
 | App folder without the offline copy (bytes) | — | 83,916,404 → 86,433,897 | 68,660,079 → 70,719,882 |
@@ -136,5 +136,13 @@ The folders count what the checkout has (public/'s data built from data/raw); th
 data/processed after the build) is left out of the test, as making it takes minutes. Without the data the folders are
 smaller, never larger. A change past a line: split it (`lazy-screens.tsx`), or raise the line
 here and in the test with its reason.
+
+**Raised once, for ب10 (one adhkar page, 12 November, branch `adhkar-merge-1.3-0072`):** the adhkar page now carries
+the situations' grid (`v2/daily/mawaqif/MawaqifTiles.tsx`), and with it the bundler (rolldown) folded into the apps'
+main chunk a shared chunk that the first screen already loaded (the one named `strings-ramadan`). The apps' main grew
+(iPhone 193,701 → 200,068, Android 195,803 → 202,112 bytes gzip, measured on `6cd83caf` and after), while what is read
+before the first screen did not (iPhone 679,552 → 678,962, Android 685,826 → 685,132), one file fewer. Loading the grid
+with `lazy()` or reading its icons or Android's line on demand did not undo the fold, so the two main lines were measured
+again; the web's are unchanged.
 
 Measure by hand: `cd web && node scripts/size-report.mjs --public` (about a minute; `--offline` adds the offline copy).

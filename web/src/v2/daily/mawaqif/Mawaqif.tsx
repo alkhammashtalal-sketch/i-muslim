@@ -14,10 +14,10 @@ import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
 import { TrSourceLine } from '../ToolParts'
 import { trSource, withMethod2 } from '../tr-source'
 import { useMethod2 } from '../../method2/m2-load'
-import { openToday, Screen } from '../Screen'
+import { Screen } from '../Screen'
 import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
-import { IcCarAuto, IcMic, IcNfc, SituationIcon } from './icons'
+import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { HisnMeaning, useHisn } from '../adhkar/hisn'
 import { mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
 import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
@@ -25,49 +25,9 @@ import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
-import { ANDROID } from '../../../native/android/strings'
 import './mawaqif.css'
 
 const grade = (g: string) => (/حسن/.test(g) && !/صحيح/.test(g) ? ' hasan' : '')
-
-/** The situations' grid with «افتحها تلقائيًا» above it, inside the adhkar page's tab «المواقف» (add-on 0072-add160 §ب10). */
-export function MawaqifTiles() {
-  const { lang } = useI18n()
-  const s = MAWAQIF[lang]
-  const list = situations()
-  return (
-    <div data-testid="mawaqif-tab">
-      {/* «افتحها تلقائيًا» (Siri, Shortcuts, NFC) in the app only (add-on 0072-add61 §2): a browser cannot open the app
-          by voice, by the car or by a tag, so the web shows no entry to it. */}
-      {isNative() && (
-        <a className="mq-auto" href="/mawaqif/auto" onClick={(e) => (e.preventDefault(), openToday('/mawaqif/auto'))} data-testid="mawaqif-auto">
-          <span className="mq-auto-ic">
-            <IcCarAuto />
-          </span>
-          <span>
-            <b>{s.autoTitle}</b>
-            {/* Android's three ways (reply 0067, native/android/Mawaqif.tsx). */}
-            <span>{isAndroid() ? ANDROID[lang].autoSub : s.autoSub}</span>
-          </span>
-        </a>
-      )}
-      {list.length === 0 ? (
-        <p className="tool-note">{s.empty}</p>
-      ) : (
-        <ul className="mq-grid" aria-label={s.grid}>
-          {list.map((x) => (
-            <li key={x.id}>
-              <a className="mq-tile" href={`/mawaqif/${x.id}`} onClick={(e) => (e.preventDefault(), openToday(`/mawaqif/${x.id}`))} data-testid={`mq-${x.id}`}>
-                <SituationIcon name={x.icon} />
-                <span>{x.name[lang]}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
-    </div>
-  )
-}
 
 /** The whole hadith, folded under the box, loaded when opened; its translation in the content language when the source has it. */
 function FullHadith({ item }: { item: MawaqifItem }) {

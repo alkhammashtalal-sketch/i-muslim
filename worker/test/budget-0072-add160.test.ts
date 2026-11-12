@@ -18,8 +18,11 @@ const WEB = path.resolve(__dirname, '../../web')
 /** What was measured (bytes; gzip at level 9), 12 November 2026. */
 export const MEASURED = {
   web: { mainGzip: 396_290, bootGzip: 662_665, cssGzip: 41_048 },
-  ios: { mainGzip: 193_669, bootGzip: 676_711, cssGzip: 41_102, assets: 83_916_404 },
-  android: { mainGzip: 195_807, bootGzip: 682_992, cssGzip: 45_992, assets: 68_660_079 },
+  // The apps' main chunk re-measured after ب10 (one adhkar page, adhkar-merge-1.3-0072): the bundler folded a shared
+  // chunk the first screen already loaded into the main one, so main grew and the code before the first screen did not
+  // (iPhone 679,552 → 678,962, Android 685,826 → 685,132 bytes gzip); docs/PERFORMANCE.md.
+  ios: { mainGzip: 200_068, bootGzip: 676_711, cssGzip: 41_102, assets: 83_916_404 },
+  android: { mainGzip: 202_112, bootGzip: 682_992, cssGzip: 45_992, assets: 68_660_079 },
 } as const
 /** The budget: what was measured, plus 3%. */
 export const BUDGET_MARGIN = 0.03
