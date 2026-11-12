@@ -133,7 +133,8 @@ and fails when any of these is more than **3%** over what was measured after thi
 
 It also holds the first screen to one style sheet in the order of the two lists, and App.tsx's screens to `lazy()`.
 The folders count what the checkout has (public/'s data built from data/raw); the offline copy (15.0 MB, made from
-data/processed after the build) is left out of the test, as making it takes minutes. Without the data the folders are
+data/processed after the build; 15.3 MB since «بلا إنترنت», B11 of 1.3: the four aqeedah books with their chapters and
+the 99 name cards without the readings, +0.35 MB) is left out of the test, as making it takes minutes. Without the data the folders are
 smaller, never larger. A change past a line: split it (`lazy-screens.tsx`), or raise the line
 here and in the test with its reason.
 
