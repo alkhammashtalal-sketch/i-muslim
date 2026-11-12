@@ -86,7 +86,7 @@ describe('adhkar reminders (add-on 0072-add18 §2)', () => {
 
   it('ids stay unique across the nine kinds and the days', () => {
     // The iqama reminders (add-on 0072-add163 §٣.7) come last, so no earlier kind's id moves.
-    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', 'friday', 'fastBid', 'fastMonThu', 'nameDay', 'preFajr', 'preDhuhr', 'preAsr', 'preMaghrib', 'preIsha', 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha'])
+    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', 'friday', 'fastBid', 'fastMonThu', 'nameDay', 'preFajr', 'preDhuhr', 'preAsr', 'preMaghrib', 'preIsha', 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion'])
     const day = { y: 2026, m: 10, d: 13 }
     const ids = new Set<number>()
     for (let k = 0; k < 400; k++) for (const kind of ALL_KINDS) ids.add(alertId({ ...day, d: day.d + k }, kind))

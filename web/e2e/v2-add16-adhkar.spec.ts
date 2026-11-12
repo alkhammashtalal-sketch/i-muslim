@@ -87,8 +87,8 @@ test('English: in «الصلاة» the translation row’s title, or the Arabic 
 test('Prayer adhkar after the review (add17 §1): 10947 both parts, the istighfar after the «…» included; 10948 none', async ({ page }) => {
   await page.goto('/today/adhkar?lang=ar')
   // «أذكار الصباح» and «أذكار المساء» in place of one (0048-add4), then «أذكار المواقف»'s sections (0050 ب): four, and
-  // «الصيام» all year since add-on 0072-add38 §1 (8a850f7).
-  await expect(page.locator('.tool-chip')).toHaveCount(14)
+  // «الصيام» all year since add-on 0072-add38 §1 (8a850f7); and «المواقف», the grid, since add-on 0072-add160 §ب10.
+  await expect(page.locator('.tool-chip')).toHaveCount(15)
   await expect(page.locator('.tool-chip', { hasText: 'الصيام' })).toHaveCount(1)
   const api = page.waitForResponse((r) => r.url().includes('/api/adhkar/465?lang=ar'))
   await page.locator('.tool-chip', { hasText: 'الصلاة' }).click()

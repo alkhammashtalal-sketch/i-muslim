@@ -14,6 +14,10 @@ import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
 import { anyExtraOn, REMINDER_KINDS, remindersOfDay, type ExtraReminders, type ReminderHadiths, type ReminderKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
+import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
+import { OCCASION_TEXT } from './occasion-strings'
+import { TODAY } from '../v2/daily/strings-today'
+import type { Lang } from '../../../shared/api'
 import { addDays } from './add-days'
 import type { AdhanPrefs } from './adhan-prefs'
 
@@ -24,15 +28,17 @@ export type IqamaKind = 'iqFajr' | 'iqDhuhr' | 'iqAsr' | 'iqMaghrib' | 'iqIsha'
 export const IQAMA_KINDS: readonly IqamaKind[] = ['iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha']
 export const IQAMA_PRAYER = { iqFajr: 'fajr', iqDhuhr: 'dhuhr', iqAsr: 'asr', iqMaghrib: 'maghrib', iqIsha: 'isha' } as const
 export const isIqamaKind = (k: unknown): k is IqamaKind => (IQAMA_KINDS as readonly unknown[]).includes(k)
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind
+/** The gentle calendar reminder of a season (add-on 0072-add160 §ب10, occasions.ts): at most one an evening. */
+export type OccasionKind = 'occasion'
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening
  *  adhkar reminders (add-on 0072-add18 §2), then the optional reminders of add-on 0072-add30 §5 (reminders.ts: Friday,
  *  al-ayyam al-bid, Monday and Thursday, the Name of the day), then the alerts before the five prayers (add-on
- *  0072-add68 §3, pre-prayer.ts), then the iqama reminders (add-on 0072-add163 §٣.7), last so no earlier kind's id moves.
- *  23 kinds, within the id's DAY_SLOTS a day. */
-export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS]
+ *  0072-add68 §3, pre-prayer.ts), then the iqama reminders (add-on 0072-add163 §٣.7), then the calendar's seasons (add-on
+ *  0072-add160 §ب10), last so no earlier kind's id moves. 24 kinds, within the id's DAY_SLOTS a day. */
+export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion']
 /** The id's slots a day: 32 since 1.2 (16 before, when there were 13 kinds). Every plan replaces the whole pending set
  *  (notify.ts reschedule), so the ids of an older plan never meet these. */
 export const DAY_SLOTS = 32
@@ -65,7 +71,9 @@ export type PlanInput = {
   pre?: PreAlert
   /** The iqama reminder after each of the five (adhan-prefs.ts); none when absent or off. */
   iqama?: AdhanPrefs['iqama']
-  /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid. */
+  /** The gentle calendar reminders (add-on 0072-add160 §ب10, occasions.ts); none when absent or off. */
+  occasions?: OccasionPrefs
+  /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid and the seasons. */
   hijriOffset?: number
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
   reminderHadiths?: ReminderHadiths
@@ -91,6 +99,12 @@ export { addDays }
 /** A stable id for one alert of one civil day: the same alert keeps its id from one plan to the next (fits in 32 bits). */
 export const alertId = (day: Ymd, kind: AlertKind) => dayNumber(day) * DAY_SLOTS + ALL_KINDS.indexOf(kind) + 1
 
+/** A season's name (the calendar's own, TODAY.events) and its line in the interface language (Arabic for an unknown one). */
+export function occasionWords(lang: string, id: keyof (typeof OCCASION_TEXT)['ar']['line'], calendar: keyof (typeof TODAY)['ar']['events']) {
+  const L = ((OCCASION_TEXT as Record<string, unknown>)[lang] ? lang : 'ar') as Lang
+  return { name: TODAY[L].events[calendar], line: OCCASION_TEXT[L].line[id] }
+}
+
 /** The next alerts after `now`, at most `limit` (64), in time order. */
 export function planAlerts(input: PlanInput): PlannedAlert[] {
   const limit = Math.max(0, Math.min(input.limit ?? IOS_PENDING_LIMIT, IOS_PENDING_LIMIT))
@@ -104,7 +118,8 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   if (pre) for (const k of PRE_KINDS) on.add(k)
   if (input.iqama?.on) for (const k of IQAMA_KINDS) on.add(k)
   const ex = anyExtraOn(input.extra) ? input.extra : undefined
-  if ((!on.size && !ex) || !limit) return []
+  const occ = anyOccasionOn(input.occasions) ? input.occasions : undefined
+  if ((!on.size && !ex && !occ) || !limit) return []
   const now = input.now.getTime()
   const out: PlannedAlert[] = []
   // From yesterday (an Isha + 30 minutes may fall after midnight) until the limit is passed by whole days.
@@ -149,6 +164,11 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
     }
     // The optional reminders of the day (each on its own days: Fridays, the evenings before a fast, every morning).
     if (ex) for (const r of remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths)) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
+    // The calendar's season beginning the day after, the evening before at the fixed hour (add-on 0072-add160 §ب10).
+    if (occ) {
+      const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar))
+      if (o && o.at > now) out.push({ id: alertId(day, o.kind), ...o })
+    }
     // Every alert of a later day comes after all of this one's (a day is a day later), so once the limit is reached
     // with a whole day planned, nothing later can enter the first `limit`.
     if (out.length >= limit) break

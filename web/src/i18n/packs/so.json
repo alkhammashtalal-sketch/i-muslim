@@ -2848,5 +2848,17 @@
  },
  "web/src/offline-line/strings.ts#OFFLINE_LINE": {
   "connect": "Tani waxay soo muuqanaysaa marka aad ku xiran tahay internetka."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Xasuusinta xilliyada kalandarka",
+  "hint": "Fiidka ka horreeya xilli kasta, saacadda {t}, sida taariikhda kalandarka barnaamijka",
+  "others": "Maalmaha Cadcad iyo Isniinta iyo Khamiista waxay leeyihiin xasuusin u gaar ah oo kor ku taal",
+  "line.ramadan": "Berri waa maalinta koowaad ee Ramadaan, sida kalandarka",
+  "line.lastTen": "Caawa waa habeenka koowaad ee tobanka habeen ee ugu dambeeya Ramadaanka, sida kalandarka",
+  "line.shawwal": "Berri laga bilaabo waqtiga lixda maalmood ee Shawwaal ayaa bilaabmaya, sida kalandarka",
+  "line.dhulHijjah": "Berri waa maalinta koowaad ee tobanka maalmood ee Dul Xijja, sida kalandarka",
+  "line.arafah": "Berri waa Maalinta Carafo, sida kalandarka",
+  "line.tasua": "Berri waa Taasuucaa, sagaalka Muxarram, sida kalandarka",
+  "line.ashura": "Berri waa Caashuuraa, tobanka Muxarram, sida kalandarka"
  }
 }

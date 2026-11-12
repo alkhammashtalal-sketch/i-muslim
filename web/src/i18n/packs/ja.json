@@ -2789,5 +2789,17 @@
  },
  "web/src/offline-line/strings.ts#OFFLINE_LINE": {
   "connect": "インターネットに接続すると表示されます。"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "暦の季節のリマインダー",
+  "hint": "それぞれの前の晩の {t}、アプリの暦の日付による",
+  "others": "白い日々と月曜日・木曜日には上にそれぞれのリマインダーがあります",
+  "line.ramadan": "暦では明日がラマダーンの初日です",
+  "line.lastTen": "暦では今夜がラマダーンの最後の十夜の最初の夜です",
+  "line.shawwal": "暦では明日からシャウワールの六日の時期が始まります",
+  "line.dhulHijjah": "暦では明日がズー・アル＝ヒッジャの十日の初日です",
+  "line.arafah": "暦では明日がアラファの日です",
+  "line.tasua": "暦では明日がタースーアー、ムハッラム月九日です",
+  "line.ashura": "暦では明日がアーシューラー、ムハッラム月十日です"
  }
 }

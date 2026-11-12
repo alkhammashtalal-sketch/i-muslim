@@ -141,4 +141,6 @@ the 99 name cards without the readings, +0.35 MB) is left out of the test, as ma
 smaller, never larger. A change past a line: split it (`lazy-screens.tsx`), or raise the line
 here and in the test with its reason.
 
+
+
 Measure by hand: `cd web && node scripts/size-report.mjs --public` (about a minute; `--offline` adds the offline copy).

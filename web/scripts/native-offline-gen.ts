@@ -29,6 +29,7 @@ import names from '../../data/names.json'
 import namesDaily from '../../data/names-daily.json'
 import tasbih from '../../data/tasbih-after-prayer.json'
 import { reminderHadithIds } from '../src/native/reminders'
+import { occasionHadithIds } from '../src/native/occasions'
 import type { BundledAyah, BundledSura, OfflineManifest } from '../src/native/offline-data'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
@@ -37,8 +38,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 export const ADHKAR_LANGS: readonly string[] = ['ar', ...ADHKAR_TRANSLATIONS]
 const PROCESSED = path.join(ROOT, 'data/processed')
 
-/** The hadiths the names (their Sunnah evidence), the tasbih («بعد الصلاة» and its words) and the optional reminders'
- *  page read by id. */
+/** The hadiths the names (their Sunnah evidence), the tasbih («بعد الصلاة» and its words), the optional reminders'
+ *  page and the calendar's seasons' page read by id. */
 export function toolHadithIds(): string[] {
   const ids = new Set<string>()
   for (const n of names.names as { sunnah?: { id: string } }[]) if (n.sunnah) ids.add(n.sunnah.id)
@@ -48,6 +49,8 @@ export function toolHadithIds(): string[] {
   if ((tasbih as { alt?: { id: string | number } }).alt) ids.add(String((tasbih as { alt: { id: string | number } }).alt.id))
   // The optional reminders' hadiths (add-on 0072-add30 §5), which their page reads by id.
   for (const id of reminderHadithIds()) ids.add(id)
+  // The calendar's seasons' hadiths (add-on 0072-add160 §ب10), which their page reads by id.
+  for (const id of occasionHadithIds()) ids.add(id)
   return [...ids].sort((a, b) => Number(a) - Number(b))
 }
 

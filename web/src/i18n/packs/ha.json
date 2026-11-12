@@ -2865,5 +2865,17 @@
  },
  "web/src/offline-line/strings.ts#OFFLINE_LINE": {
   "connect": "Wannan zai bayyana idan kana da haɗin intanet."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Tunatarwar lokutan kalanda",
+  "hint": "Maraicen ranar da ke gabanin kowanne, ƙarfe {t}, bisa kwanan watan kalandar manhajar",
+  "others": "Farin Kwanaki da Litinin da Alhamis suna da tunatarwarsu a sama",
+  "line.ramadan": "Gobe ita ce ranar farko ta Ramadan, bisa kalanda",
+  "line.lastTen": "Daren yau shi ne na farko a darare goma na ƙarshe na Ramadan, bisa kalanda",
+  "line.shawwal": "Daga gobe lokacin kwanaki shida na Shawwal ya fara, bisa kalanda",
+  "line.dhulHijjah": "Gobe ita ce ta farko a kwanaki goma na Zul Hijja, bisa kalanda",
+  "line.arafah": "Gobe ita ce Ranar Arafa, bisa kalanda",
+  "line.tasua": "Gobe ita ce Tasu’a, tara ga Muharram, bisa kalanda",
+  "line.ashura": "Gobe ita ce Ashura, goma ga Muharram, bisa kalanda"
  }
 }

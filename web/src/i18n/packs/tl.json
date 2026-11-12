@@ -2897,5 +2897,17 @@
  },
  "web/src/offline-line/strings.ts#OFFLINE_LINE": {
   "connect": "Lalabas ito kapag nakakonekta ka sa internet."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Mga paalala sa mga panahon ng kalendaryo",
+  "hint": "Sa gabi bago ang bawat isa, sa {t}, ayon sa petsa ng kalendaryo ng app",
+  "others": "May sariling paalala sa itaas ang mga Puting Araw at ang Lunes at Huwebes",
+  "line.ramadan": "Bukas ang unang araw ng Ramaḍān, ayon sa kalendaryo",
+  "line.lastTen": "Ngayong gabi ang una sa huling sampung gabi ng Ramaḍān, ayon sa kalendaryo",
+  "line.shawwal": "Mula bukas nagsisimula ang panahon ng anim na araw ng Shawwāl, ayon sa kalendaryo",
+  "line.dhulHijjah": "Bukas ang una sa sampung araw ng Dhul-Ḥijjah, ayon sa kalendaryo",
+  "line.arafah": "Bukas ang araw ng ʿArafah, ayon sa kalendaryo",
+  "line.tasua": "Bukas ang Tāsūʿā’, ang ikasiyam ng Muḥarram, ayon sa kalendaryo",
+  "line.ashura": "Bukas ang ʿĀshūrā’, ang ikasampu ng Muḥarram, ayon sa kalendaryo"
  }
 }

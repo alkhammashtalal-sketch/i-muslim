@@ -3,6 +3,8 @@
 // (data/adhkar-highlights.json; reply 0031-add16 §2: all of a dhikr's segments or none, and none in a hadith with more
 // than one «…» pair until the coordinator's review, decided by the Worker), and a counter only where the hadith states
 // the number (data/adhkar-counts.json). Counts stay on the device and start again each day. No audio.
+// One adhkar page (add-on 0072-add160 §ب10): «أذكار المواقف»'s grid is the tab «المواقف» here (?part=mawaqif), after
+// the two lists; its situations still open whole at /mawaqif/<situation>, and the old /mawaqif comes here.
 import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../../i18n'
 import { getAdhkar, type ToolHadith } from '../api'
@@ -13,6 +15,9 @@ import { mawaqifTrOf, useMawaqifTr } from '../mawaqif/mawaqif-langs'
 import { getHadith, hadeethEncUrl } from '../hadith-client'
 import { isOffline, OFFLINE_LINE } from '../../../offline-line/strings'
 import { Words } from '../mawaqif/Words'
+import { MawaqifTiles } from '../mawaqif/MawaqifTiles'
+import { MAWAQIF } from '../mawaqif/strings-mawaqif'
+import { MAWAQIF_TAB } from '../mawaqif/mawaqif-tab'
 import { ADHKAR_SECTIONS, isSection, sectionItems, sectionsShown, situation, type AdhkarSection } from '../mawaqif/mawaqif-model'
 import { fill } from '../strings-tools'
 import { buzz } from '../../../native/haptics'
@@ -251,6 +256,8 @@ function SectionCards({ k }: { k: AdhkarSection }) {
   )
 }
 
+type Chip = AdhkarChip | AdhkarSection | typeof MAWAQIF_TAB
+
 export function Adhkar() {
   const { s, num, lang } = useTools()
   // HadeethEnc's translation in the content language (reply 0033 §أ1); none for a language it does not cover.
@@ -259,12 +266,27 @@ export function Adhkar() {
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
   const hisn = useHisn()
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
-  const [cat, setCat] = useState<AdhkarChip | AdhkarSection>(() => {
+  const [cat, setCatState] = useState<Chip>(() => {
     const asked = new URLSearchParams(location.search).get('part')
+    if (asked === MAWAQIF_TAB && sectionsShown().length) return MAWAQIF_TAB
     if (asked && isSection(asked) && sectionsShown().includes(asked)) return asked
     if (!ADHKAR_SPLIT) return MORNING_EVENING
     return asked && isPart(asked) ? asked : partNow()
   })
+  // The tab «المواقف» in the address (add-on 0072-add160 §ب10), so «back» from a situation opened from it comes back to
+  // it; leaving it, the address names the chip chosen where ?part= can name it, else none.
+  const setCat = (c: Chip) => {
+    setCatState(c)
+    const q = new URLSearchParams(location.search)
+    const was = q.get('part')
+    if (c === MAWAQIF_TAB) q.set('part', MAWAQIF_TAB)
+    else if (was === MAWAQIF_TAB) {
+      if (isPart(c) || isSection(c)) q.set('part', c)
+      else q.delete('part')
+    } else return
+    const qs = q.toString()
+    history.replaceState(history.state, '', `${location.pathname}${qs ? `?${qs}` : ''}`)
+  }
   const part = isPart(cat) ? cat : null
   const section = isSection(cat) ? cat : null
   const [state, setState] = useState<{ items?: (ToolHadith | AdhkarItem)[]; error?: boolean }>({})
@@ -273,7 +295,7 @@ export function Adhkar() {
   const load = useCallback(() => {
     let current = true
     setState({})
-    if (isSection(cat)) return
+    if (isSection(cat) || cat === MAWAQIF_TAB) return
     getAdhkar(isPart(cat) ? MORNING_EVENING : cat, content).then(
       (r) => current && setState({ items: isPart(cat) ? partItems(r.items, cat) : r.items }),
       () => current && setState({ error: true }),
@@ -283,13 +305,21 @@ export function Adhkar() {
     }
   }, [cat, content])
   useEffect(load, [load])
-  // The chips: the two lists, then «أذكار المواقف»'s four sections once its table is reviewed (0050 ب), then the rest.
+  // The chips: the two lists, then «المواقف» (the situations' grid, add-on 0072-add160 §ب10) and «أذكار المواقف»'s
+  // sections once its table is reviewed (0050 ب), then the rest.
   const chips = chipsOf()
   const sections = sectionsShown()
-  const allChips: (AdhkarChip | AdhkarSection)[] = ADHKAR_SPLIT ? [...chips.slice(0, 2), ...sections, ...chips.slice(2)] : [...chips, ...sections]
+  const mq: Chip[] = sections.length ? [MAWAQIF_TAB, ...sections] : []
+  const allChips: Chip[] = ADHKAR_SPLIT ? [...chips.slice(0, 2), ...mq, ...chips.slice(2)] : [...chips, ...mq]
   const opened = new URLSearchParams(location.search).get('hadith')
-  const chipName = (c: AdhkarChip | AdhkarSection) =>
-    isSection(c) ? (c === 'sleep' ? s.sleepWaking : (situation(ADHKAR_SECTIONS[c][0])?.name[lang] ?? c)) : s.cat[c]
+  const chipName = (c: Chip) =>
+    c === MAWAQIF_TAB
+      ? MAWAQIF[lang].grid
+      : isSection(c)
+        ? c === 'sleep'
+          ? s.sleepWaking
+          : (situation(ADHKAR_SECTIONS[c][0])?.name[lang] ?? c)
+        : s.cat[c]
 
   return (
     <>
@@ -297,12 +327,14 @@ export function Adhkar() {
       <main id="main" className="tool scroll">
         <div role="group" aria-label={s.categories} className="tool-chips">
           {allChips.map((c) => (
-            <button key={c} type="button" className="tool-chip" aria-pressed={cat === c} onClick={() => setCat(c)}>
+            <button key={c} type="button" className="tool-chip" aria-pressed={cat === c} onClick={() => setCat(c)} data-testid={c === MAWAQIF_TAB ? 'chip-mawaqif' : undefined}>
               {chipName(c)}
             </button>
           ))}
         </div>
-        {section ? (
+        {cat === MAWAQIF_TAB ? (
+          <MawaqifTiles />
+        ) : section ? (
           <SectionCards key={section} k={section} />
         ) : state.error ? (
           <Failed onRetry={load} />
@@ -354,7 +386,7 @@ export function Adhkar() {
             </Fragment>
           ))
         )}
-        <p className="tool-note">{s.adhkarNote}</p>
+        {cat !== MAWAQIF_TAB && <p className="tool-note">{s.adhkarNote}</p>}
       </main>
     </>
   )

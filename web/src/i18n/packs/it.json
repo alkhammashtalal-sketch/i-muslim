@@ -2955,5 +2955,17 @@
  },
  "web/src/offline-line/strings.ts#OFFLINE_LINE": {
   "connect": "Questo appare quando sei connesso a internet."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Promemoria delle stagioni del calendario",
+  "hint": "La sera prima di ciascuna, alle {t}, secondo la data del calendario dell’app",
+  "others": "I Giorni Bianchi e il lunedì e il giovedì hanno i loro promemoria qui sopra",
+  "line.ramadan": "Domani è il primo giorno del Ramadan, secondo il calendario",
+  "line.lastTen": "Stanotte è la prima delle ultime dieci notti del Ramadan, secondo il calendario",
+  "line.shawwal": "Da domani inizia il tempo dei sei giorni di Shawwal, secondo il calendario",
+  "line.dhulHijjah": "Domani è il primo dei dieci giorni di Dhu al-Hijja, secondo il calendario",
+  "line.arafah": "Domani è il giorno di Arafah, secondo il calendario",
+  "line.tasua": "Domani è Tasu’a, il nove di Muharram, secondo il calendario",
+  "line.ashura": "Domani è Ashura, il dieci di Muharram, secondo il calendario"
  }
 }

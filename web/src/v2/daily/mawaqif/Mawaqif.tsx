@@ -1,8 +1,11 @@
 // «أذكار المواقف» (reply 0050 ج, د; board out/design-v2/mawaqif): the grid of situations with «افتحها تلقائيًا» above
 // it, a situation opened whole (its stages, our line, the words to say in a large box, the source and grade, the whole
 // hadith folded, «التالي» and a swipe between the stages and adhkar), and the page that explains the three ways to open
-// it by itself. Reached at /mawaqif, /mawaqif/<situation>?step=<stage> (the app's link imuslim://mawaqif/…) and
-// /mawaqif/auto. The screen stays on while a situation is open. Nothing is shown before the table's review.
+// it by itself. Reached at /mawaqif/<situation>?step=<stage> (the app's link imuslim://mawaqif/…) and /mawaqif/auto.
+// The screen stays on while a situation is open. Nothing is shown before the table's review.
+// One adhkar page (add-on 0072-add160 §ب10): the grid is the tab «المواقف» of the adhkar page (adhkar/Adhkar.tsx,
+// /today/adhkar?part=mawaqif); the old address /mawaqif (the home card, the iPhone's control imuslim://mawaqif, old
+// links) and /mawaqif/auto in a browser go there, the address replaced.
 import { useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
@@ -12,9 +15,10 @@ import { isOffline, OFFLINE_LINE } from '../../../offline-line/strings'
 import { TrSourceLine } from '../ToolParts'
 import { trSource, withMethod2 } from '../tr-source'
 import { useMethod2 } from '../../method2/m2-load'
-import { openToday, Screen } from '../Screen'
+import { Screen } from '../Screen'
+import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
-import { IcCarAuto, IcMic, IcNfc, SituationIcon } from './icons'
+import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { HisnMeaning, useHisn } from '../adhkar/hisn'
 import { mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
 import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
@@ -22,48 +26,9 @@ import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
-import { ANDROID } from '../../../native/android/strings'
 import './mawaqif.css'
 
 const grade = (g: string) => (/حسن/.test(g) && !/صحيح/.test(g) ? ' hasan' : '')
-
-function Grid() {
-  const { lang } = useI18n()
-  const s = MAWAQIF[lang]
-  const list = situations()
-  return (
-    <Screen title={s.title}>
-      {/* «افتحها تلقائيًا» (Siri, Shortcuts, NFC) in the app only (add-on 0072-add61 §2): a browser cannot open the app
-          by voice, by the car or by a tag, so the web shows no entry to it. */}
-      {isNative() && (
-        <a className="mq-auto" href="/mawaqif/auto" onClick={(e) => (e.preventDefault(), openToday('/mawaqif/auto'))} data-testid="mawaqif-auto">
-          <span className="mq-auto-ic">
-            <IcCarAuto />
-          </span>
-          <span>
-            <b>{s.autoTitle}</b>
-            {/* Android's three ways (reply 0067, native/android/Mawaqif.tsx). */}
-            <span>{isAndroid() ? ANDROID[lang].autoSub : s.autoSub}</span>
-          </span>
-        </a>
-      )}
-      {list.length === 0 ? (
-        <p className="tool-note">{s.empty}</p>
-      ) : (
-        <ul className="mq-grid" aria-label={s.grid}>
-          {list.map((x) => (
-            <li key={x.id}>
-              <a className="mq-tile" href={`/mawaqif/${x.id}`} onClick={(e) => (e.preventDefault(), openToday(`/mawaqif/${x.id}`))} data-testid={`mq-${x.id}`}>
-                <SituationIcon name={x.icon} />
-                <span>{x.name[lang]}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
-    </Screen>
-  )
-}
 
 /** The whole hadith, folded under the box, loaded when opened; its translation in the content language when the source has it. */
 function FullHadith({ item }: { item: MawaqifItem }) {
@@ -277,16 +242,22 @@ function Auto() {
 export function Mawaqif() {
   const r = mawaqifRoute(location.pathname, location.search)
   const sit = r?.page === 'situation' ? situation(r.id) : null
+  // The grid's own address, and /mawaqif/auto in a browser (add-on 0072-add61 §2: the web has no «افتحها تلقائيًا»):
+  // the adhkar page's tab «المواقف» (add-on 0072-add160 §ب10).
+  const toTab = r?.page === 'grid' || (r?.page === 'auto' && !isNative())
   // Nothing before the review, and a situation not in the table: home (as an unknown daily screen).
   useEffect(() => {
     if (!situations().length || (r?.page === 'situation' && !sit)) navigate('/')
-    // /mawaqif/auto in a browser (an old link): the grid, as the web has no «افتحها تلقائيًا» (add-on 0072-add61 §2).
-    else if (r?.page === 'auto' && !isNative()) navigate('/mawaqif', { replace: true })
+    else if (toTab) {
+      // The tab in place of the old address, this entry's history state kept (so «back» still returns where it did).
+      const state = history.state
+      history.replaceState(state, '', mawaqifTabPath(location.search))
+      navigate(location.pathname, { replace: true })
+      history.replaceState(state, '', location.href)
+    }
   })
-  if (!situations().length || !r) return null
-  // The grid at once (the address is replaced above): the route's kind does not change, so nothing would render again.
-  if (r.page === 'auto' && !isNative()) return <Grid />
+  if (!situations().length || !r || toTab) return null
   if (r.page === 'auto') return isAndroid() ? <AutoAndroid /> : <Auto />
   if (r.page === 'situation') return sit ? <SituationPage key={sit.id} sit={sit} step={r.step} /> : null
-  return <Grid />
+  return null
 }
