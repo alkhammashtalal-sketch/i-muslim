@@ -24,6 +24,11 @@ function rootsSources(file: string): string[] {
   return Array.isArray(sources) ? sources.filter((x): x is string => typeof x === 'string') : []
 }
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
+/** The modules of the player's chunk and the daily lists' chunk as the build made them before the share cards' drawing
+ *  code left the first screen (docs/PERFORMANCE.md, «Measurements»). */
+const LISTEN_CHUNK =
+  /[\\/]src[\\/](?:components[\\/](?:Ornaments|Sheet)\.tsx|config[\\/](?:reciter-names|voice-guard|voice-mode)\.json|listen[\\/]|quran[\\/](?:AyahEnd\.tsx|Listen\.tsx|(?:download|qf|recitation|word)-strings\.ts|recitation\.ts)|trust[\\/]sacred\.ts|v2[\\/]reading[\\/](?:Downloads|NowPlaying|ReciterAvatar|RepeatSheet)\.tsx|v2[\\/]reading[\\/](?:display-strings|player-strings|repeat|store|strings)\.ts|v2[\\/]reading[\\/](?:icons|ui)\.tsx|v2[\\/]reading[\\/]photos[\\/]|voice[\\/](?:session|speaker)\.ts)/
+const DAILY_CHUNK = /[\\/]data[\\/](?:daily-ayat|salaf-daily)\.json$|[\\/]src[\\/](?:v2[\\/]daily[\\/]names[\\/]strings-name-day|v2[\\/]daily[\\/]salaf[\\/]salaf-model|v2[\\/]home[\\/]daily-ayah)\.ts$/
 // The FormatJS polyfill and its four languages' data (web/src/i18n/intl-polyfill.ts, add-on 0072-add159): named intl-*.
 const INTL_CHUNK = /[\\/]node_modules[\\/]@formatjs[\\/]|[\\/]src[\\/]i18n[\\/]intl-(?:polyfill-load|hijri-cldr)\./
 
@@ -173,7 +178,17 @@ export default defineConfig(({ mode }) => {
           // The first screen's style sheets as one file, in their order (src/styles/boot-css-web.ts and boot-css-native.ts;
           // add-on 0072-add160 §ب12): every style sheet the entry reaches statically, so a screen now loaded when first
           // opened keeps its style sheet at start and in its place, and the cascade stays the one it was.
-          codeSplitting: { groups: [{ name: 'first-screen', test: /\.css(?:$|\?)/, tags: ['$initial'], priority: 100 }] },
+          codeSplitting: {
+            groups: [
+              { name: 'first-screen', test: /\.css(?:$|\?)/, tags: ['$initial'], priority: 100 },
+              // The player and the recitation tables («استمع» on the home page), and the daily lists, stay files of
+              // their own beside the entry, as before the cards' drawing code left the first screen
+              // (src/v2/cards/LazyCardsSheet.tsx): without it the bundler folded them into the entry. Only the
+              // modules named (no dependencies pulled in), and only those read at start: nothing else loads for it.
+              { name: 'Listen', test: LISTEN_CHUNK, tags: ['$initial'], priority: 50, includeDependenciesRecursively: false },
+              { name: 'salaf-model', test: DAILY_CHUNK, tags: ['$initial'], priority: 50, includeDependenciesRecursively: false },
+            ],
+          },
           chunkFileNames: (chunk: { name: string; moduleIds: readonly string[] }) =>
             !chunk.name.startsWith('lesson-') && chunk.moduleIds.some((m) => LESSON_CHUNK.test(m))
               ? 'assets/lesson-[name]-[hash].js'

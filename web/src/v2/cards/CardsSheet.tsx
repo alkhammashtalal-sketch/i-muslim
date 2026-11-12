@@ -1,4 +1,5 @@
-// «اصنع كروت» (add-on 0072-add30 §1): the button under a text and the builder sheet it opens. Before saving, the person
+// «اصنع كروت» (add-on 0072-add30 §1): the builder sheet the button under a text opens (the button: ./MakeCardsButton.tsx;
+// this sheet is loaded when first opened, through ./LazyCardsSheet.tsx). Before saving, the person
 // keeps or leaves out each section and moves it up or down, picks the shape (an Instagram post 3:4, «قصة إنستغرام»,
 // «سناب», a square), the font size and, for Urdu, its face, and the design (twenty, each its kit: add-on 0072-add163
 // §٤), sees every card, then «احفظ الكل» (Photos) or «شارك» (the system sheet with all the cards at once). Made on the device by code (./model.ts, ./draw.ts): no network, no model.
@@ -24,26 +25,6 @@ import { numberLocale } from '../../i18n/digits'
 /** The app's name on the cards' foot, per interface language (CLAUDE.md §8: «مسلم», never the letter i), as the share
  *  images write it (../reading/store-mark.ts). */
 export const appNameOn = (lang: string) => APP_NAME_ON_IMAGE[lang as keyof typeof APP_NAME_ON_IMAGE] ?? APP_NAME_ON_IMAGE.ar
-
-/** Two cards one behind the other. */
-export const IcCards = ({ size = 18 }: { size?: number }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-    <rect x="7" y="3.5" width="13" height="15" rx="2.2" />
-    <path d="M4 7.5v11a2 2 0 0 0 2 2h9" />
-  </svg>
-)
-
-/** The button under a text: «اصنع كروت». */
-export function MakeCardsButton({ onClick, className = 'cd-make', testId = 'make-cards' }: { onClick: () => void; className?: string; testId?: string }) {
-  const { lang } = useI18n()
-  const s = cardsStrings(lang)
-  return (
-    <button type="button" className={className} onClick={onClick} aria-haspopup="dialog" data-testid={testId}>
-      <IcCards />
-      <span>{s.make}</span>
-    </button>
-  )
-}
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
