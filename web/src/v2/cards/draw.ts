@@ -1619,38 +1619,48 @@ function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pic
   const deck = o.deck
   const b = d.box
   const rtl = deck.dir === 'rtl'
-  const module = 7
-  const qr = qrCount(o.storeUrl) * module
+  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut)
+  const sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
+  const hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
+  /** The code's tile and the words beside it, the code's module `module` px. */
+  const layout = (module: number) => {
+    const tile = qrCount(o.storeUrl) * module + 4 * module
+    // RTL: the code at the left (the end of the reading); LTR at the right.
+    const qx = rtl ? b.x0 : b.x1 - tile
+    const tx0 = rtl ? qx + tile + 24 : b.x0
+    const tx1 = rtl ? b.x1 : qx - 24
+    const line = fitTitle(ctx, o.storeLine, sf, 36, CHROME, tx1 - tx0, 2)
+    const hint = fitTitle(ctx, o.scanHint, hf, CHROME, CHROME, tx1 - tx0, 3)
+    const lineLh = line.px * Math.max(1.5, faceLh(sf(line.px)))
+    const hintLh = hint.px * Math.max(1.7, faceLh(hf(hint.px)))
+    return { module, tile, qx, tcx: (tx0 + tx1) / 2, line, hint, lineLh, hintLh, words: 18 + line.lines.length * lineLh + 6 + hint.lines.length * hintLh }
+  }
+  // The code at 7 px a module; smaller (6, then 5: still read by a phone's camera from the screen) only where the words
+  // beside it, at their least size, are taller than the frame (Urdu's Nastaliq in «تشجير»'s shamsa, 440 × 349).
+  let L = layout(7)
+  for (const m of [6, 5]) if (L.words - 18 > b.bottom - b.top) L = layout(m)
+  const { module, tile, qx, tcx, line, hint, lineLh, hintLh, words } = L
   const pad = 2 * module
-  const tile = qr + 2 * pad
   const top = b.top + (b.bottom - b.top - tile) / 2
-  // RTL: the code at the left (the end of the reading); LTR at the right.
-  const qx = rtl ? b.x0 : b.x1 - tile
   ctx.fillStyle = d.ill!.qrTile
   roundRect(ctx, qx, top, tile, tile, 14)
   ctx.fill()
   drawStoreQr(ctx, o.storeUrl, { x: Math.round(qx + pad), y: Math.round(top + pad), module, dark: d.ill!.qrInk, light: null })
-  const tx0 = rtl ? qx + tile + 24 : b.x0
-  const tx1 = rtl ? b.x1 : qx - 24
-  const tcx = (tx0 + tx1) / 2
-  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut)
-  const sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
-  const hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
-  const line = fitTitle(ctx, o.storeLine, sf, 36, CHROME, tx1 - tx0, 2)
-  const hint = fitTitle(ctx, o.scanHint, hf, CHROME, CHROME, tx1 - tx0, 3)
-  const lineLh = line.px * Math.max(1.5, faceLh(sf(line.px)))
-  const hintLh = hint.px * Math.max(1.7, faceLh(hf(hint.px)))
-  const words = 18 + line.lines.length * lineLh + 6 + hint.lines.length * hintLh
-  // the icon smaller where the words at their least size (add-on 0072-add162 §1) leave it less of the frame
-  const icon = Math.max(40, Math.min(96, b.bottom - b.top - words))
-  const block = icon + words
+  // the icon smaller where the words at their least size (add-on 0072-add162 §1) leave it less of the frame, and left
+  // out where under 24 px would be left: the words stay inside the frame (in «زليج» square, 422 × 327, English's three
+  // lines of the hint and two of the store line left the icon 28 px; at 40 the hint's last line fell 12 px below it)
+  const room = b.bottom - b.top - words
+  const icon = room >= 24 ? Math.min(96, room) : 0
+  const block = icon ? icon + words : words - 18
   let y = b.top + (b.bottom - b.top - block) / 2
-  ctx.save()
-  roundRect(ctx, tcx - icon / 2, y, icon, icon, icon * 0.227)
-  ctx.clip()
-  if (pics.icon) ctx.drawImage(pics.icon, tcx - icon / 2, y, icon, icon)
-  ctx.restore()
-  y += icon + 18
+  if (icon) {
+    ctx.save()
+    roundRect(ctx, tcx - icon / 2, y, icon, icon, icon * 0.227)
+    ctx.clip()
+    if (pics.icon) ctx.drawImage(pics.icon, tcx - icon / 2, y, icon, icon)
+    ctx.restore()
+    y += icon + 18
+  }
   for (const l of line.lines) {
     inkText(ctx, 'store', l, tcx, y + lineLh / 2, sf(line.px), 'center', deck.dir)
     y += lineLh
