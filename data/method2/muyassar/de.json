@@ -6548,6 +6548,39 @@
    "reviewer": null
   },
   {
+   "id": "quran:68:42",
+   "ar": "يوم القيامة يشتد الأمر ويصعب هوله، ويأتي الله تعالى لفصل القضاء بين الخلائق، فيكشف عن ساقه الكريمة التي لا يشبهها شيء، قال صلى الله عليه وسلم: \"يكشف ربنا عن ساقه، فيسجد له كل مؤمن ومؤمنة، ويبقى مَن كان يسجد في الدنيا؛ رياء وسمعة، فيذهب ليسجد، فيعود ظهره طبقًا واحدًا\" رواه البخاري ومسلم.",
+   "sentences": [
+    "Am Tag der Auferstehung wird die Lage hart und ihr Schrecken schwer, und Allah, der Erhabene, kommt, um zwischen den Geschöpfen das Urteil zu fällen, und Er enthüllt Sein edles Schienbein, dem nichts gleicht; er ﷺ sagte: \"يكشف ربنا عن ساقه، فيسجد له كل مؤمن ومؤمنة، ويبقى مَن كان يسجد في الدنيا؛",
+    "رياء وسمعة، فيذهب ليسجد، فيعود ظهره طبقًا واحدًا\" — überliefert von al-Buchari und Muslim (HadeethEnc 8291: https://hadeethenc.com/ar/browse/hadith/8291)."
+   ],
+   "text": "Am Tag der Auferstehung wird die Lage hart und ihr Schrecken schwer, und Allah, der Erhabene, kommt, um zwischen den Geschöpfen das Urteil zu fällen, und Er enthüllt Sein edles Schienbein, dem nichts gleicht; er ﷺ sagte: \"يكشف ربنا عن ساقه، فيسجد له كل مؤمن ومؤمنة، ويبقى مَن كان يسجد في الدنيا؛ رياء وسمعة، فيذهب ليسجد، فيعود ظهره طبقًا واحدًا\" — überliefert von al-Buchari und Muslim (HadeethEnc 8291: https://hadeethenc.com/ar/browse/hadith/8291).",
+   "backSentences": [
+    "On the Day of Resurrection the matter becomes severe and its terror hard, and Allah the Exalted comes to settle the judgement between the creatures, and He uncovers His noble Shin, which nothing resembles; he ﷺ said: \"[the hadith, kept in Arabic as the Muyassar quotes it, not translated]",
+    "[the hadith, continued]\" — related by al-Bukhari and Muslim (HadeethEnc 8291: https://hadeethenc.com/ar/browse/hadith/8291)."
+   ],
+   "backTranslation": "On the Day of Resurrection the matter becomes severe and its terror hard, and Allah the Exalted comes to settle the judgement between the creatures, and He uncovers His noble Shin, which nothing resembles; he ﷺ said: \"[the hadith, kept in Arabic as the Muyassar quotes it, not translated] [the hadith, continued]\" — related by al-Bukhari and Muslim (HadeethEnc 8291: https://hadeethenc.com/ar/browse/hadith/8291).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "يكشف ربنا عن ساقه، فيسجد له كل مؤمن ومؤمنة، ويبقى مَن كان يسجد في الدنيا؛ رياء وسمعة، فيذهب ليسجد، فيعود ظهره طبقًا واحدًا",
+     "source": "HadeethEnc",
+     "hadith": "8291",
+     "url": "https://hadeethenc.com/ar/browse/hadith/8291",
+     "ref": "HadeethEnc 8291 (متفق عليه, صحيح), as the Muyassar quotes it"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:68:43",
    "ar": "منكسرة أبصارهم لا يرفعونها، تغشاهم ذلة شديدة مِن عذاب الله، وقد كانوا في الدنيا يُدْعَون إلى الصلاة لله وعبادته، وهم أصحَّاء قادرون عليها فلا يسجدون؛ تعظُّمًا واستكبارًا.",
    "sentences": [
