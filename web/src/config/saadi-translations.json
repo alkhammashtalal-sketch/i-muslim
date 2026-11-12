@@ -1,0 +1,60 @@
+{
+ "about": "Decision 10 (relay/w1/0072-review-queue/decisions-1.3.md): al-Saʿdi's tafsir in the reader's language, the human translations QuranEnc publishes (source ط, its seven conditions), shown verbatim in the tafsir's place with QuranEnc's version and the translation's page. Five are read from QuranEnc's pages (its API answers 404 for them) by scripts/ingest/quranenc-saadi-fetch.mjs; Persian from its API (staged by the translations' inventory). Built by scripts/ingest/quranenc-saadi-build.mjs into data/processed/saadi-translations.sql (tafsir_translations, source 'quranenc-saadi'), served by worker/src/saadi-translation.ts. title, version and date as QuranEnc's home page shows them. A language with `held` is built but not served (worker, app, audit, sources page): QuranEnc's text has an obvious defect, held under add-on 0072-add158 §1.6 until the coordinator or Talal releases it by removing `held`.",
+ "langs": {
+  "ur": {
+   "key": "urdu_saadi",
+   "title": "الترجمة الأردية - تفسير السعدي",
+   "version": "1.0.0",
+   "date": "27/07/2026",
+   "page": "https://quranenc.com/en/browse/urdu_saadi",
+   "via": "pages",
+   "staged": "data/raw/staging-1.3/quranenc-saadi/urdu_saadi",
+   "held": "2,110 of its 6,217 ayat carry stray Latin letters where the book's honorific ligatures were (e for ﷺ, u for عليه السلام, i, o, y …: «رسول اللہeسے», «موسیٰuکے»), as QuranEnc's pages show them; held under add-on 0072-add158 §1.6 («خلل ظاهر»), decisions-1.3 #10"
+  },
+  "ru": {
+   "key": "russian_saadi",
+   "title": "الترجمة الروسية - تفسير السعدي",
+   "version": "1.0.0",
+   "date": "27/07/2026",
+   "page": "https://quranenc.com/en/browse/russian_saadi",
+   "via": "pages",
+   "staged": "data/raw/staging-1.3/quranenc-saadi/russian_saadi"
+  },
+  "sw": {
+   "key": "swahili_saadi",
+   "title": "الترجمة السواحيلية - تفسير السعدي",
+   "version": "1.0.0",
+   "date": "27/07/2026",
+   "page": "https://quranenc.com/en/browse/swahili_saadi",
+   "via": "pages",
+   "staged": "data/raw/staging-1.3/quranenc-saadi/swahili_saadi"
+  },
+  "tr": {
+   "key": "turkish_saadi",
+   "title": "الترجمة التركية - تفسير السعدي",
+   "version": "1.0.0",
+   "date": "27/07/2026",
+   "page": "https://quranenc.com/en/browse/turkish_saadi",
+   "via": "pages",
+   "staged": "data/raw/staging-1.3/quranenc-saadi/turkish_saadi"
+  },
+  "id": {
+   "key": "indonesian_saadi",
+   "title": "الترجمة الإندونيسية - تفسير السعدي",
+   "version": "1.0.0",
+   "date": "27/07/2026",
+   "page": "https://quranenc.com/en/browse/indonesian_saadi",
+   "via": "pages",
+   "staged": "data/raw/staging-1.3/quranenc-saadi/indonesian_saadi"
+  },
+  "fa": {
+   "key": "persian_saadi",
+   "title": "Persian Translation - As-Saadi's Tafsir",
+   "version": "1.0.0",
+   "date": "27/07/2026",
+   "page": "https://quranenc.com/en/browse/persian_saadi",
+   "via": "api",
+   "staged": "data/raw/staging-1.3/quranenc/fa/persian_saadi"
+  }
+ }
+}
