@@ -137,6 +137,11 @@ export function collectLinks(root = ROOT) {
     // links in prose fields
     for (const m of fs.readFileSync(f, 'utf8').matchAll(URL_RE)) add(m[0], rel(f))
   }
+  // 1b. Hisn al-Muslim from IslamHouse (decision 15 of 1.3): the book's page each language's credit line links
+  for (const f of listFiles(path.join(root, 'data/hisn-meanings'), /\.json$/)) {
+    const j = JSON.parse(fs.readFileSync(f, 'utf8'))
+    if (typeof j.source?.url === 'string') add(j.source.url, rel(f))
+  }
   // 2. the lessons' data: Ibn Baz's words with their links, and the HadeethEnc rows each lesson shows
   for (const f of listFiles(path.join(root, 'web/src/lessons'), /\.json$/)) {
     const j = JSON.parse(fs.readFileSync(f, 'utf8'))
