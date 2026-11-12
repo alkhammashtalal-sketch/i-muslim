@@ -272,13 +272,37 @@ function humanMeaning(lang, q) {
 //   4. an ayah the Muyassar quotes ({…}) is never translated: `humanQuotes` gives it by the human translation of its
 //      meaning in our data (the source the app shows for the language), verbatim and found there;
 //   5. no exclamation mark; a back-translation to English sentence by sentence; marked machine «ترجمة آلية», a draft
-//      with no reviewer (or reviewed with one).
+//      with no reviewer (or reviewed with one);
+//   6. a hadith the Muyassar quotes by its words (decisions-1.3 #31: 68:42) is never translated: it stays in Arabic,
+//      byte for byte the Muyassar's own words, inside quotation marks, with its reference (`hadithQuotes`: { kind:
+//      "hadith", ar, source: "HadeethEnc", hadith, url }, the hadith in our data). That Arabic is the only Arabic a
+//      Latin-script row may carry (ﷺ aside); the script share and the glossary are read without it. A Muyassar that
+//      says «رواه البخاري / مسلم» with no hadithQuotes is an error.
 export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur']
 export const MUYASSAR_DIR = 'data/method2/muyassar'
 /** The whole translation against the whole Arabic, in characters (Arabic is written without its vowels). */
 export const MUYASSAR_RATIO = { ms: [0.8, 2.6], de: [0.8, 2.6], pt: [0.8, 2.6], ur: [0.7, 2.2] }
 /** al-Muyassar in sentences, as the app's guard splits it (worker/src/explain.ts splitSentences). */
 export const splitSentences = (text) => text.split(/(?<=[.؛؟!])\s+/u).map((s) => s.trim()).filter(Boolean)
+
+/** The hadith the Muyassar quotes and the row keeps in Arabic (decisions-1.3 #31), as the row names them. */
+export const hadithQuotesOf = (row) => (Array.isArray(row?.hadithQuotes) ? row.hadithQuotes.filter((q) => typeof q?.ar === 'string' && q.ar) : [])
+/** A text without the kept hadith: each quote, and each of its sentences where a sentence boundary cuts it. */
+export function withoutHadith(text, quotes) {
+  let t = text ?? ''
+  for (const q of quotes) for (const piece of [q.ar, ...splitSentences(q.ar)]) t = t.split(piece).join(' ')
+  return t
+}
+/** HadeethEnc's page of a hadith (as build-salaf.mjs writes it): the Arabic page, the quote being Arabic. */
+export const hadeethencUrl = (id) => `https://hadeethenc.com/ar/browse/hadith/${id}`
+let hadithIdsCache = null
+function hadithIdsInData() {
+  if (hadithIdsCache) return hadithIdsCache
+  const f = P('data/processed/hadith.jsonl')
+  hadithIdsCache = new Set()
+  if (fs.existsSync(f)) for (const m of fs.readFileSync(f, 'utf8').matchAll(/"lang":"ar","version":"[^"]*","id":"(\d+)"/g)) hadithIdsCache.add(m[1])
+  return hadithIdsCache
+}
 
 /** The glossary's Muyassar terms as termOccurrences reads them. */
 export const muyassarEntries = (gl) =>
@@ -325,11 +349,24 @@ export async function checkMuyassarRow(row, lang, ctx) {
     }
   const text = list.map((s) => s.trim()).join(' ')
   if (row.text !== text) err('text is not its sentences joined by a space')
+  // 6. a hadith quoted by its words: kept in Arabic, the Muyassar's own words, with its reference
+  const hq6 = hadithQuotesOf(row)
+  if (row.hadithQuotes !== undefined && (!Array.isArray(row.hadithQuotes) || hq6.length !== row.hadithQuotes.length)) err('hadithQuotes: [{ kind: "hadith", ar, source, hadith, url }]')
+  for (const q of hq6) {
+    if (q.kind !== 'hadith' || q.source !== 'HadeethEnc' || !/^\d+$/.test(String(q.hadith ?? ''))) err('a hadithQuotes entry is { kind: "hadith", ar, source: "HadeethEnc", hadith, url }')
+    if (!(row.ar ?? '').includes(q.ar)) err('the kept hadith is not the Muyassar\'s Arabic byte for byte')
+    if (!text.includes(`"${q.ar}"`)) err('the kept hadith is not in the translation byte for byte, inside quotation marks')
+    if (q.url !== hadeethencUrl(q.hadith) || !text.includes(q.url) || !text.includes(`HadeethEnc ${q.hadith}`)) err(`the kept hadith carries no reference «HadeethEnc ${q.hadith}» and ${hadeethencUrl(q.hadith)}`)
+    if (hadithIdsInData().size && !hadithIdsInData().has(String(q.hadith))) err(`HadeethEnc ${q.hadith} is not in data/processed/hadith.jsonl`)
+  }
+  if (/رواه (البخاري|مسلم)|متفق عليه/.test(row.ar ?? '') && !hq6.length) err('the Muyassar quotes a hadith: it stays in Arabic with its reference (hadithQuotes), never translated')
+  const arOut = withoutHadith(row.ar, hq6)
   const [lo, hi] = MUYASSAR_RATIO[lang] ?? [0.5, 3]
   const ratio = text.length / Math.max(1, (row.ar ?? '').length)
   if (ratio < lo || ratio > hi) err(`length ratio ${ratio.toFixed(2)} outside ${lo}–${hi}`)
-  const letters = (text.match(/\p{L}/gu) ?? []).length || 1
-  const share = (re) => (text.match(re) ?? []).length / letters
+  const textOut = withoutHadith(text, hq6)
+  const letters = (textOut.match(/\p{L}/gu) ?? []).length || 1
+  const share = (re) => (textOut.match(re) ?? []).length / letters
   if (lang === 'ur') {
     if (share(/\p{Script=Arabic}/gu) < 0.8) err('not_target_language: under 80% Arabic script')
     const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
@@ -365,12 +402,12 @@ export async function checkMuyassarRow(row, lang, ctx) {
   const entries = muyassarEntries(ctx.gl)
   if (!entries.length) err(`the glossary of ${lang} has no muyassar section`)
   const exc = row.termExceptions ?? {}
-  const found = muyassarTerms(row.ar ?? '', text, entries)
+  const found = muyassarTerms(arOut, textOut, entries)
   for (const o of found)
     if (!o.rendered.length && !o.keys.some((k) => typeof exc[k] === 'string' && exc[k].trim()))
       err(`«${ctx.gl.muyassar.terms[o.keys[0]].ar}» is not rendered by the glossary's «${o.keys.map((k) => ctx.gl.muyassar.terms[k].render).join('» or «')}» (${o.keys.join(', ')}); or name it in termExceptions with the reason`)
   for (const k of Object.keys(exc)) if (!found.some((o) => o.keys.includes(k))) err(`termExceptions names ${k}, which the Arabic does not have`)
-  const want = muyassarGlossaryTerms(row.ar ?? '', text, entries)
+  const want = muyassarGlossaryTerms(arOut, textOut, entries)
   if (JSON.stringify([...(row.glossaryTerms ?? [])].sort()) !== JSON.stringify(want)) err(`glossaryTerms should be ${JSON.stringify(want)}`)
   // an ayah the Muyassar quotes ({…} or ﴿…﴾) is never translated: it is given by the human translation of its meaning
   // in our data (the source the app shows for the language), verbatim, with its reference

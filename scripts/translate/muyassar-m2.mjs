@@ -6,7 +6,9 @@
 //                                                                  juz'), their Arabic Muyassar numbered by sentence
 //   node scripts/translate/muyassar-m2.mjs add <lang> <chunk.json> add a chunk: { "S:A": { "s": [sentences],
 //                                                                  "b": [English back-translation, one per sentence],
-//                                                                  "x": { "<term key>": "why the term is not rendered" } } }
+//                                                                  "x": { "<term key>": "why the term is not rendered" },
+//                                                                  "h": [a hadith kept in Arabic: { kind, ar, source,
+//                                                                  hadith, url }] (decisions-1.3 #31) } }
 //   node scripts/translate/muyassar-m2.mjs status
 //
 // `add` takes the Arabic from data/processed/quran.jsonl itself (byte for byte, by id), builds each row and checks it
@@ -17,7 +19,7 @@
 // meaning is rendered inside the commentary, not as a translation of the Quran. Translator: Claude Opus 5.5.
 import fs from 'node:fs'
 import path from 'node:path'
-import { checkMuyassarRow, muyassarContext, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences } from './check.mjs'
+import { checkMuyassarRow, muyassarContext, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences, withoutHadith } from './check.mjs'
 import { batchIds, scopeOf } from './muyassar-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -59,6 +61,7 @@ export function buildRow(id, ar, entry, gl) {
   const sentences = entry.s.map((s) => s.trim())
   const backSentences = (entry.b ?? []).map((s) => s.trim())
   const text = sentences.join(' ')
+  const hq = entry.h?.length ? entry.h : []
   return {
     id,
     ar,
@@ -66,9 +69,10 @@ export function buildRow(id, ar, entry, gl) {
     text,
     backSentences,
     backTranslation: backSentences.join(' '),
-    glossaryTerms: muyassarGlossaryTerms(ar, text, muyassarEntries(gl)),
+    glossaryTerms: muyassarGlossaryTerms(withoutHadith(ar, hq), withoutHadith(text, hq), muyassarEntries(gl)),
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
     ...(entry.q?.length ? { humanQuotes: entry.q } : {}),
+    ...(hq.length ? { hadithQuotes: hq } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',
