@@ -1,11 +1,12 @@
-// Item A1, batch 1 (decisions-1.3 #28 (ب)): al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1) into Malay,
+// Item A1, batches 1 and 2 (decisions-1.3 #28 (ب)): al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1) into Malay,
 // German, Portuguese and Urdu, as a draft (data/method2/muyassar/<lang>.json), shown only after an independent review.
 //   - the checker (scripts/translate/check.mjs checkMuyassarRow): the Arabic of data/processed byte for byte, the batch's
 //     scope, the structural guard (sentences, length, script), the glossary's renderings, the human translation of a
 //     quoted ayah, no exclamation mark, the back-translation, the machine label;
 //   - the publish script (scripts/translate/publish-muyassar-m2.mjs) writes only what passed the review and the checker,
 //     with label reviewed-mt, and never deletes or replaces a file;
-//   - against the data: every draft passes the checker and the app's own guard (worker/src/explain.ts alignedCheck).
+//   - against the data: every draft passes the checker and the app's own guard (worker/src/explain.ts alignedCheck);
+//     batch 2 is Juz' 29 and Juz' 28 whole, and one Muyassar text has one translation in a language.
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -14,6 +15,8 @@ import { describe, expect, it } from 'vitest'
 import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, splitSentences } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar } from '../../scripts/translate/publish-muyassar-m2.mjs'
+// @ts-expect-error a plain .mjs script
+import { batchSets } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck } from '../src/explain'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -196,5 +199,23 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
       }
     }
     expect(n).toBeGreaterThan(0)
+  })
+
+  it("batch 2 is Juz' 29 (67:1–77:50) and Juz' 28 (58:1–66:12) whole, and each Muyassar text has one translation", () => {
+    const sets = batchSets() as Record<string, { ids: string[] }>
+    expect(sets.juz29.ids.length).toBe(431)
+    expect([sets.juz29.ids[0], sets.juz29.ids.at(-1)]).toEqual(['quran:67:1', 'quran:77:50'])
+    expect(sets.juz28.ids.length).toBe(137)
+    expect([sets.juz28.ids[0], sets.juz28.ids.at(-1)]).toEqual(['quran:58:1', 'quran:66:12'])
+    for (const lang of ['ms', 'de', 'pt', 'ur']) {
+      const f = path.join(ROOT, `data/method2/muyassar/${lang}.json`)
+      if (!fs.existsSync(f)) continue
+      const byAr = new Map<string, string>()
+      for (const r of (JSON.parse(fs.readFileSync(f, 'utf8')) as { rows: Row[] }).rows) {
+        const t = r.sentences.join(' ')
+        expect(byAr.get(r.ar) ?? t, `${lang} ${r.id}`).toBe(t)
+        byAr.set(r.ar, t)
+      }
+    }
   })
 })
