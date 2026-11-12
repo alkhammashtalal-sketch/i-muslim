@@ -1,0 +1,152 @@
+// Item A1, batch 1 (decisions-1.3 #28 (ب)): which ayat get al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1),
+// for Malay, German, Portuguese and Urdu.
+//
+//   node scripts/translate/muyassar-scope.mjs [--json]
+//
+// The batch: al-Fatiha; Juz' 'Amma (78:1–114:6); and every ayah the app shows by itself:
+//   - the ayah of the day (data/daily-ayat.json, web/src/v2/home/daily-ayah.ts);
+//   - the lessons (web/src/lessons/{wudu,prayer,hajj}-data.json: every "quran:S:A" they hold);
+//   - the adhkar whose box is the ayat themselves (data/adhkar-split.json and data/mawaqif.json `quran` ranges, not
+//     `quranLinks`: a link to a whole sura in the reader shows no ayah by itself);
+//   - the «المسلم الجديد» path (web/src/starter/new-muslim/path.json: its 8 ayat).
+// Minus, per language, the ayat that already have a tafsir shown in that language by the language-barrier audit's own
+// rule (scripts/audit/lang-barrier.mjs, kind «tafsir»): al-Mukhtasar from QuranEnc where the language has one served;
+// else al-Saʿdi in the language (web/src/config/saadi-translations.json, not `held`); else the footnotes of the shown
+// QuranEnc translation of the meanings (or of the other translation web/src/config/translator-notes.json names).
+// Minus the ayat that already have a reviewed Muyassar file (web/public/explain/<lang>/<S>_<A>.json).
+import fs from 'node:fs'
+import path from 'node:path'
+import { pathToFileURL } from 'node:url'
+
+export const ROOT = path.resolve(import.meta.dirname, '../..')
+const P = (...x) => path.join(ROOT, ...x)
+const has = (f) => fs.existsSync(f)
+const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
+const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '' && v !== 'None'
+
+export const LANGS = ['ms', 'de', 'pt', 'ur']
+const AMMA_FIRST = 78
+
+/** Every ayah of the Mushaf in order: { id, sura, aya, muyassar }. */
+let quranCache = null
+export function quran() {
+  if (quranCache) return quranCache
+  quranCache = []
+  for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) {
+    if (!l.trim()) continue
+    const r = JSON.parse(l)
+    quranCache.push({ id: r.id, sura: r.sura, aya: r.aya, muyassar: r.muyassar })
+  }
+  return quranCache
+}
+export const muyassarOf = (id) => quran().find((r) => r.id === id)?.muyassar ?? null
+
+const idsIn = (file) => [...new Set(fs.readFileSync(P(file), 'utf8').match(/quran:\d{1,3}:\d{1,3}/g) ?? [])]
+const rangeIds = (ranges) =>
+  ranges.flatMap((r) => quran().filter((q) => q.sura === r.s && (r.from === undefined || q.aya >= r.from) && (r.to === undefined || q.aya <= r.to)).map((q) => q.id))
+
+/** The sets of the batch, each a list of ayah ids, and where it was read from. */
+export function batchSets() {
+  const fatiha = quran().filter((q) => q.sura === 1).map((q) => q.id)
+  const amma = quran().filter((q) => q.sura >= AMMA_FIRST).map((q) => q.id)
+  const daily = readJson(P('data/daily-ayat.json')).ayat.map((a) => a.id)
+  const lessons = ['wudu', 'prayer', 'hajj'].flatMap((n) => idsIn(`web/src/lessons/${n}-data.json`))
+  const adhkarRanges = []
+  for (const x of readJson(P('data/adhkar-split.json')).items) if (x.quran && !x.quranLinks) adhkarRanges.push(...x.quran)
+  const walk = (o) => {
+    if (Array.isArray(o)) return o.forEach(walk)
+    if (!o || typeof o !== 'object') return
+    if (Array.isArray(o.quran) && !o.quranLinks) adhkarRanges.push(...o.quran)
+    for (const v of Object.values(o)) walk(v)
+  }
+  walk(readJson(P('data/mawaqif.json')).situations)
+  const adhkar = [...new Set(rangeIds(adhkarRanges))]
+  const newMuslim = idsIn('web/src/starter/new-muslim/path.json')
+  return {
+    fatiha: { from: 'data/processed/quran.jsonl (sura 1)', ids: fatiha },
+    amma: { from: "data/processed/quran.jsonl (78:1–114:6, Juz' 'Amma)", ids: amma },
+    daily: { from: 'data/daily-ayat.json', ids: [...new Set(daily)] },
+    lessons: { from: 'web/src/lessons/{wudu,prayer,hajj}-data.json', ids: [...new Set(lessons)] },
+    adhkar: { from: 'data/adhkar-split.json, data/mawaqif.json (quran ranges, not quranLinks)', ids: adhkar },
+    newMuslim: { from: 'web/src/starter/new-muslim/path.json', ids: [...new Set(newMuslim)] },
+  }
+}
+
+/** The batch's ayat in Mushaf order, each once. */
+export function batchIds() {
+  const want = new Set(Object.values(batchSets()).flatMap((s) => s.ids))
+  return quran().filter((q) => want.has(q.id)).map((q) => q.id)
+}
+
+/** The ayat ("quran:S:A") that have a tafsir in the language by the audit's rule (lang-barrier.mjs, kind «tafsir»). */
+export async function coveredByAudit(lang) {
+  const { LANG_REGISTRY } = await import(pathToFileURL(P('shared/langs.ts')).href)
+  const entry = LANG_REGISTRY.find((l) => l.code === lang)
+  const served = readJson(P('data/served-langs.json')).langs.find((x) => x.code === lang)
+  const out = new Set()
+  const all = () => quran().forEach((q) => out.add(q.id))
+  // al-Mukhtasar served: every ayah with a translation in its folder (or all when the folder is absent, as the audit)
+  const key = served?.mukhtasar && entry.mokhtasar ? entry.mokhtasar : null
+  if (key) {
+    const dir = P('data/raw/quranenc-mokhtasar', key)
+    if (!has(dir)) return all(), out
+    for (const f of fs.readdirSync(dir).filter((x) => /^\d{1,3}\.json$/.test(x)))
+      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.translation)) out.add(`quran:${a.sura}:${a.aya}`)
+    return out
+  }
+  // al-Saʿdi in the language (not held)
+  const saadi = has(P('web/src/config/saadi-translations.json')) ? readJson(P('web/src/config/saadi-translations.json')).langs[lang] : null
+  if (saadi && !saadi.held && has(P('data/processed/saadi-translations.jsonl')))
+    for (const l of fs.readFileSync(P('data/processed/saadi-translations.jsonl'), 'utf8').split('\n')) {
+      if (!l.includes(`"lang":"${lang}"`)) continue
+      const r = JSON.parse(l)
+      if (r.lang === lang && r.source_key === saadi.key && nonEmpty(r.text)) out.add(`quran:${r.sura}:${r.aya}`)
+    }
+  // the footnotes of the shown QuranEnc translation, and of the one translator-notes.json names
+  const footnoted = (dir) => {
+    if (!has(dir)) throw new Error(`${path.relative(ROOT, dir)} absent: the footnotes cannot be read (the audit would not count them either)`)
+    for (const f of fs.readdirSync(dir).filter((x) => /^\d{1,3}\.json$/.test(x)))
+      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.footnotes)) out.add(`quran:${a.sura}:${a.aya}`)
+  }
+  if (entry.meanings === 'quranenc' && entry.quranenc) footnoted(P('data/raw/quranenc', entry.quranenc))
+  const notes = has(P('web/src/config/translator-notes.json')) ? readJson(P('web/src/config/translator-notes.json')).langs[lang] : null
+  if (notes) footnoted(P(notes.staged))
+  return out
+}
+
+/** The ayat with a reviewed Muyassar file already published in the language. */
+export function reviewedIds(lang) {
+  const dir = P('web/public/explain', lang)
+  if (!has(dir)) return new Set()
+  return new Set(fs.readdirSync(dir).map((f) => f.match(/^(\d+)_(\d+)\.json$/)).filter(Boolean).map((m) => `quran:${m[1]}:${m[2]}`))
+}
+
+/** The batch for one language: the ids to translate, and what was left out and why. */
+export async function scopeOf(lang) {
+  const covered = await coveredByAudit(lang)
+  const reviewed = reviewedIds(lang)
+  const ids = []
+  const tafsirShown = []
+  const alreadyReviewed = []
+  for (const id of batchIds()) {
+    if (covered.has(id)) tafsirShown.push(id)
+    else if (reviewed.has(id)) alreadyReviewed.push(id)
+    else ids.push(id)
+  }
+  return { lang, ids, tafsirShown, alreadyReviewed }
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  const sets = batchSets()
+  const out = { sets: Object.fromEntries(Object.entries(sets).map(([k, v]) => [k, { from: v.from, n: v.ids.length, ids: v.ids }])), batch: batchIds().length, langs: {} }
+  for (const l of LANGS) out.langs[l] = await scopeOf(l)
+  if (process.argv.includes('--json')) console.log(JSON.stringify(out, null, 1))
+  else {
+    for (const [k, v] of Object.entries(out.sets)) console.log(`${k}: ${v.n} (${v.from})`)
+    console.log(`batch: ${out.batch} ayat`)
+    for (const l of LANGS) {
+      const s = out.langs[l]
+      console.log(`${l}: ${s.ids.length} to translate; ${s.tafsirShown.length} have a tafsir shown; ${s.alreadyReviewed.length} already reviewed`)
+    }
+  }
+}
