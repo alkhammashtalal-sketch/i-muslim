@@ -92,7 +92,11 @@ let explainStatus: Promise<ExplainStatus> | null = null
 export function getExplainStatus(): Promise<ExplainStatus> {
   explainStatus ??= fetch(api('/api/explain')).then(
     async (r) => (r.ok ? ((await r.json()) as ExplainStatus) : { enabled: false }),
-    () => ({ enabled: false }),
+    () => {
+      // No connection («بلا إنترنت», B11 of 1.3): hidden now, and asked again at the next sheet, not for the whole run.
+      explainStatus = null
+      return { enabled: false }
+    },
   )
   return explainStatus
 }
