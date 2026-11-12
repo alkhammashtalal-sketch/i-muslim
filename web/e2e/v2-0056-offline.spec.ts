@@ -7,11 +7,14 @@ import { OFFLINE_LINE } from '../src/offline-line/strings'
 import offlineSearch from '../src/config/offline-search.json' with { type: 'json' }
 import AR from '../src/i18n/ar'
 import { fakeRecitation } from './helpers/fake-recitation'
+import { workerRoutes } from './helpers/worker-data'
 
 // Reply 0056 on a preview of next (never the live link): (أ) a sura downloaded from «استمع», played with no
 // connection, listed in «التنزيلات» with its size, and deleted; the whole Mushaf asked first, then paused; (ب) «اسأل»
 // with no connection: switched off for the first version (0057-add1), so the connection card as before. Nothing real is fetched from mp3quran (the local silent file).
 //   cd web && BASE_URL=… npx playwright test e2e/v2-0056-offline.spec.ts --workers=2
+// (أ)'s reader routes (/api/sura, /api/suras, /api/passage) are answered from the rows D1 is loaded from
+// (e2e/helpers/worker-data.ts), so no Worker is needed (release 1.3's e2e pass); without those rows, the server's.
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.use({ serviceWorkers: 'block' })
 
@@ -36,6 +39,7 @@ async function appFiles(page: Page) {
 }
 
 test.describe('(أ) a downloaded recitation', () => {
+  test.beforeEach(({ page }) => workerRoutes(page, ['sura', 'passage']))
   test('download a sura, play it with no connection, see it in «التنزيلات» with its size, delete it', async ({ page, context }) => {
     await fakeCdn(page)
     const t = DOWNLOADS.ar

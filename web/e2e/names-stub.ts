@@ -80,8 +80,10 @@ export async function namesRoute(page: Page, { readings = true, enriched = false
     const res = await route.fetch().catch(() => null)
     if (!res) return
     let r: { status: number; body: Record<string, unknown> } | null = null
-    // A 404 on one of these paths: the server has no such route (an entry out of range is a 404 in the data too).
-    if (res.status() === 404 && /^\/api\/names\/(day|list|entry\/\d+)$/.test(u.pathname)) {
+    // A 404 on one of these paths: the server has no such route (an entry out of range is a 404 in the data too). The
+    // same for a page in place of JSON: a vite server with no API behind it answers its index.html.
+    const noApi = res.status() === 404 || (res.ok() && !/json/.test(res.headers()['content-type'] ?? ''))
+    if (noApi && /^\/api\/names\/(day|list|entry\/\d+)$/.test(u.pathname)) {
       test.info().annotations.push({ type: 'stub', description: `${u.pathname} from data/names-daily.json of this branch (the server has no such route yet)` })
       r = fromData(u)
     } else if (res.ok()) {
