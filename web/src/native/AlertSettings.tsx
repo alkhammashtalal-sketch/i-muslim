@@ -1,12 +1,16 @@
 // «التنبيهات» in the settings of the iOS/Android app (add-on 0072-add18 §1, §2): the prayer alert's sound, and the
 // morning and evening adhkar reminders, and under them the optional reminders of add-on 0072-add30 §5 (Friday, the
-// fasting days, the Name of the day; all off by default, reminders.ts). Shown inside the app only (SettingsSheet, behind isNative()); its device code
+// fasting days, the Name of the day; all off by default, reminders.ts), and last the gentle reminders of the calendar's
+// seasons (add-on 0072-add160 §ب10, occasions.ts: one switch, off by default, and a switch for each season under it). Shown inside the app only (SettingsSheet, behind isNative()); its device code
 // is imported when used, so the web bundle never runs it. The permission is asked only from a tap that turns a
 // reminder on (notify.ts applyLocal), as the bells do.
 import { useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
-import { num } from '../v2/daily/format'
-import { loadAdhkarReminders, loadExtraReminders, loadPreAlert } from './alert-prefs'
+import { num, timeOf } from '../v2/daily/format'
+import { TODAY } from '../v2/daily/strings-today'
+import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert } from './alert-prefs'
+import { OCCASION_HOUR, OCCASIONS, type OccasionId, type OccasionPrefs } from './occasions'
+import { OCCASION_TEXT } from './occasion-strings'
 import { loadSoundPrefs, loadTimeSensitive, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { ALERT_TEXT, withN } from './alert-strings'
 import { ADHKAR_MINUTES, type AdhkarReminders } from './bells'
@@ -25,6 +29,8 @@ export function AlertSettings({ lang }: { lang: Lang }) {
   const [ad, setAd] = useState<AdhkarReminders>(loadAdhkarReminders)
   const [ex, setEx] = useState<ExtraReminders>(loadExtraReminders)
   const [pre, setPre] = useState<PreAlert>(loadPreAlert)
+  const [occ, setOcc] = useState<OccasionPrefs>(loadOccasions)
+  const ot = OCCASION_TEXT[lang] ?? OCCASION_TEXT.ar
   const rt = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
   const [msg, setMsg] = useState<string | null>(null)
   // «حساس للوقت» (add-on 0072-add34 §ب5): on the iPhone once the system reports the app able to (the entitlement); on
@@ -93,6 +99,16 @@ export function AlertSettings({ lang }: { lang: Lang }) {
       setMsg(null)
     } else setMsg(r === 'denied' ? t.denied : r === 'no_place' ? t.noPlace : t.error)
   }
+
+  const applyOcc = async (next: OccasionPrefs) => {
+    const d = await import('./device')
+    const r = await d.applyOccasions(next, lang).catch(() => 'error' as const)
+    if (r === 'ok') {
+      setOcc(next)
+      setMsg(null)
+    } else setMsg(r === 'denied' ? t.denied : r === 'no_place' ? t.noPlace : t.error)
+  }
+  const toggleSeason = (id: OccasionId) => applyOcc({ ...occ, off: occ.off.includes(id) ? occ.off.filter((x) => x !== id) : [...occ.off, id] })
 
   // One row per optional reminder: its switch, what it says of its time, and its minutes once on.
   const extra = (k: ReminderKind) => {
@@ -224,6 +240,33 @@ export function AlertSettings({ lang }: { lang: Lang }) {
         {rt.fastNote}
       </p>
       {extra('nameDay')}
+      {/* The calendar's seasons (add-on 0072-add160 §ب10): the one switch, then each season's own once it is on. */}
+      <div className="v2-set-group" data-testid="alert-occasions-group">
+        <div className="row">
+          <span className="row-label" id="alert-occasions">
+            {ot.title}
+          </span>
+          <span className="switch-wrap">
+            <button type="button" role="switch" className="switch" aria-checked={occ.on} aria-labelledby="alert-occasions" data-testid="alert-occasions" onClick={() => applyOcc({ ...occ, on: !occ.on })} />
+          </span>
+        </div>
+        <p className="v2-set-hint">{ot.hint.replace('{t}', timeOf(new Date(Date.UTC(2026, 0, 1, OCCASION_HOUR)), lang, 'UTC'))}</p>
+        {occ.on &&
+          OCCASIONS.map((o) => {
+            const id = `alert-occasion-${o.id}`
+            return (
+              <div className="row" key={o.id}>
+                <span className="row-label" id={id}>
+                  {TODAY[lang].events[o.calendar]}
+                </span>
+                <span className="switch-wrap">
+                  <button type="button" role="switch" className="switch" aria-checked={!occ.off.includes(o.id)} aria-labelledby={id} data-testid={id} onClick={() => toggleSeason(o.id)} />
+                </span>
+              </div>
+            )
+          })}
+        {occ.on && <p className="v2-set-hint">{ot.others}</p>}
+      </div>
       {msg && (
         <p className="v2-set-hint" role="status">
           {msg}

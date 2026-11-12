@@ -2845,5 +2845,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Novi musliman: kratki koraci i plan za prvih {n} dana"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Podsjetnici na razdoblja kalendara",
+  "hint": "Uveče prije svakog od njih, u {t}, prema datumu kalendara u aplikaciji",
+  "others": "Bijeli dani te ponedjeljak i četvrtak imaju svoje podsjetnike iznad",
+  "line.ramadan": "Sutra je prema kalendaru prvi dan ramazana",
+  "line.lastTen": "Noćas je prema kalendaru prva od posljednjih deset noći ramazana",
+  "line.shawwal": "Od sutra prema kalendaru počinje vrijeme šest dana ševvala",
+  "line.dhulHijjah": "Sutra je prema kalendaru prvi od deset dana zul-hidždžeta",
+  "line.arafah": "Sutra je prema kalendaru Dan Arefata",
+  "line.tasua": "Sutra je prema kalendaru Tasua, deveti muharrem",
+  "line.ashura": "Sutra je prema kalendaru Ašura, deseti muharrem"
  }
 }

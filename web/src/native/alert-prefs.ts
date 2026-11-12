@@ -5,6 +5,7 @@ import { ADHKAR_DEFAULTS, adhkarMinutes, type AdhkarReminders } from './bells'
 import { deviceStorage } from '../storage/device'
 import { readExtra, type ExtraReminders } from './reminders'
 import { readPre, type PreAlert } from './pre-prayer'
+import { readOccasions, type OccasionPrefs } from './occasions'
 
 const KEY = 'muslim.adhkarReminders.v1'
 
@@ -54,5 +55,23 @@ export function loadPreAlert(): PreAlert {
 export function savePreAlert(p: PreAlert) {
   try {
     deviceStorage.setItem(PRE_KEY, JSON.stringify(p))
+  } catch {}
+}
+
+// The gentle reminders of the calendar's seasons (add-on 0072-add160 §ب10, occasions.ts), on the device only, off by
+// default: the one switch and the seasons turned off under it.
+const OCCASIONS_KEY = 'muslim.occasions.v1'
+
+export function loadOccasions(): OccasionPrefs {
+  try {
+    return readOccasions(JSON.parse(deviceStorage.getItem(OCCASIONS_KEY) ?? '{}') as Partial<OccasionPrefs>)
+  } catch {
+    return readOccasions(null)
+  }
+}
+
+export function saveOccasions(p: OccasionPrefs) {
+  try {
+    deviceStorage.setItem(OCCASIONS_KEY, JSON.stringify(p))
   } catch {}
 }

@@ -2773,5 +2773,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "新穆斯林：简短步骤和最初 {n} 天的计划"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "历法季节提醒",
+  "hint": "每个季节的前一晚 {t}，按本应用的历法日期",
+  "others": "白日以及星期一和星期四有各自的提醒，见上方",
+  "line.ramadan": "按历法，明天是莱麦丹月第一天",
+  "line.lastTen": "按历法，今晚是莱麦丹月最后十夜的第一夜",
+  "line.shawwal": "按历法，从明天起是闪瓦鲁月六天斋的时间",
+  "line.dhulHijjah": "按历法，明天是都尔黑哲月前十天的第一天",
+  "line.arafah": "按历法，明天是阿拉法特日",
+  "line.tasua": "按历法，明天是塔苏阿日，即穆哈兰月初九",
+  "line.ashura": "按历法，明天是阿舒拉日，即穆哈兰月初十"
  }
 }

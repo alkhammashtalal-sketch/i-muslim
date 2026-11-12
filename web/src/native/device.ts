@@ -12,7 +12,8 @@ import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
 import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
 import { ADHKAR_SPLIT } from '../v2/daily/adhkar/adhkar-model'
-import { loadAdhkarReminders, loadExtraReminders, loadPreAlert, saveAdhkarReminders, saveExtraReminders, savePreAlert } from './alert-prefs'
+import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert } from './alert-prefs'
+import type { OccasionPrefs } from './occasions'
 import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type SoundChoice } from './alert-sounds'
 import { prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
 import type { AdhkarReminders, AdhkarTexts } from './bells'
@@ -44,7 +45,15 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const caps: Caps = await adhanCaps(adhanPrefs, choice, ready).catch(() => ({ alarm: {} }))
   return { place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
-const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert()): AlertPrefs => ({ bells: push.bells, ward: push.ward, adhkar, extra, pre, iqama: loadAdhanPrefs().iqama })
+const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions()): AlertPrefs => ({
+  bells: push.bells,
+  ward: push.ward,
+  adhkar,
+  extra,
+  pre,
+  iqama: loadAdhanPrefs().iqama,
+  occasions,
+})
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
 /** After the notifications: the full adhan's alarms from the same plan (Android: the adhan service; iOS 26: AlarmKit
@@ -87,6 +96,12 @@ export function applyExtraReminders(next: ExtraReminders, lang: string): Promise
  *  only when it is being turned on, as the bells do. */
 export function applyPreAlert(next: PreAlert, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), next), await ctxOf(savedPlace(), lang), (p) => savePreAlert(p.pre ?? next)))
+}
+
+/** A tap on the calendar's seasons (add-on 0072-add160 §ب10): the one switch or a season's; the permission is asked only
+ *  when the switch is being turned on, as the bells do. */
+export function applyOccasions(next: OccasionPrefs, lang: string): Promise<ApplyResult> {
+  return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), next), await ctxOf(savedPlace(), lang), (p) => saveOccasions(p.occasions ?? next)))
 }
 
 /** A new prayer alert sound: saved, its file made ready (the adhan from our server), and the alerts planned again. The

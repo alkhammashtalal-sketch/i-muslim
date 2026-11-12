@@ -2900,5 +2900,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Người Muslim mới: những bước ngắn và kế hoạch cho {n} ngày đầu"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Nhắc các mùa trong lịch",
+  "hint": "Buổi tối trước mỗi mùa, lúc {t}, theo ngày lịch của ứng dụng",
+  "others": "Những Ngày Trắng cùng thứ Hai và thứ Năm có lời nhắc riêng ở trên",
+  "line.ramadan": "Theo lịch, ngày mai là ngày đầu tiên của Ramadan",
+  "line.lastTen": "Theo lịch, đêm nay là đêm đầu tiên trong mười đêm cuối của Ramadan",
+  "line.shawwal": "Theo lịch, từ ngày mai bắt đầu thời gian của sáu ngày Shawwal",
+  "line.dhulHijjah": "Theo lịch, ngày mai là ngày đầu tiên trong mười ngày của Dhul Hijjah",
+  "line.arafah": "Theo lịch, ngày mai là Ngày Arafah",
+  "line.tasua": "Theo lịch, ngày mai là Tasu’a, ngày chín tháng Muharram",
+  "line.ashura": "Theo lịch, ngày mai là Ashura, ngày mười tháng Muharram"
  }
 }

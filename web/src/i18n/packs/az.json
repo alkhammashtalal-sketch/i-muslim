@@ -2823,5 +2823,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Yeni müsəlman: qısa addımlar və ilk {n} gün üçün plan"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Təqvim mövsümlərinin xatırlatması",
+  "hint": "Hər birindən əvvəlki axşam, saat {t}, tətbiqin təqvim tarixinə görə",
+  "others": "Ağ günlərin, bazar ertəsi və cümə axşamının öz xatırlatmaları yuxarıdadır",
+  "line.ramadan": "Təqvimə görə sabah Ramazanın ilk günüdür",
+  "line.lastTen": "Təqvimə görə bu gecə Ramazanın son on gecəsinin birincisidir",
+  "line.shawwal": "Təqvimə görə sabahdan Şəvvalın altı gününün vaxtı başlayır",
+  "line.dhulHijjah": "Təqvimə görə sabah Zilhiccənin on gününün birincisidir",
+  "line.arafah": "Təqvimə görə sabah Ərəfə günüdür",
+  "line.tasua": "Təqvimə görə sabah Tasua, Məhərrəmin doqquzudur",
+  "line.ashura": "Təqvimə görə sabah Aşura, Məhərrəmin onudur"
  }
 }

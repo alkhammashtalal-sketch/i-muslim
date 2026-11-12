@@ -2853,5 +2853,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muislamu mpya: hatua fupi na mpango wa siku {n} za kwanza"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Vikumbusho vya misimu ya kalenda",
+  "hint": "Jioni kabla ya kila msimu, saa {t}, kwa tarehe ya kalenda ya programu",
+  "others": "Siku Nyeupe na Jumatatu na Alhamisi zina vikumbusho vyake hapo juu",
+  "line.ramadan": "Kesho ni siku ya kwanza ya Ramadhani, kwa kalenda",
+  "line.lastTen": "Usiku huu ni wa kwanza kati ya siku kumi za mwisho za Ramadhani, kwa kalenda",
+  "line.shawwal": "Kuanzia kesho wakati wa siku sita za Shawwal unaanza, kwa kalenda",
+  "line.dhulHijjah": "Kesho ni siku ya kwanza ya siku kumi za Dhul Hijja, kwa kalenda",
+  "line.arafah": "Kesho ni Siku ya Arafa, kwa kalenda",
+  "line.tasua": "Kesho ni Tasua, tarehe tisa Muharram, kwa kalenda",
+  "line.ashura": "Kesho ni Ashura, tarehe kumi Muharram, kwa kalenda"
  }
 }

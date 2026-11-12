@@ -2912,5 +2912,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Der neue Muslim: kurze Schritte und ein Plan für die ersten {n} Tage"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Erinnerungen an die Zeiten des Kalenders",
+  "hint": "Am Abend vor jeder dieser Zeiten, um {t}, nach dem Kalenderdatum der App",
+  "others": "Die weißen Tage sowie Montag und Donnerstag haben oben ihre eigenen Erinnerungen",
+  "line.ramadan": "Morgen ist laut Kalender der erste Tag des Ramadan",
+  "line.lastTen": "Heute Nacht ist laut Kalender die erste der letzten zehn Nächte des Ramadan",
+  "line.shawwal": "Ab morgen beginnt laut Kalender die Zeit der sechs Tage des Schawwal",
+  "line.dhulHijjah": "Morgen ist laut Kalender der erste der zehn Tage des Dhu l-Hiddscha",
+  "line.arafah": "Morgen ist laut Kalender der Tag von Arafa",
+  "line.tasua": "Morgen ist laut Kalender Tasu‘a, der neunte Muharram",
+  "line.ashura": "Morgen ist laut Kalender ‘Aschura, der zehnte Muharram"
  }
 }

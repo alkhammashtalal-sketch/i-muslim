@@ -2876,5 +2876,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Mùsùlùmí tuntun: àwọn ìgbésẹ̀ kúkúrú àti ètò fún ọjọ́ {n} àkọ́kọ́"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Iranti awọn akoko kalẹnda",
+  "hint": "Ni irọlẹ ṣaaju ọkọọkan, ni {t}, gẹgẹ bi ọjọ kalẹnda inu ohun elo naa",
+  "others": "Awọn Ọjọ Funfun ati Ọjọ Aje ati Ọjọbọ ni iranti tiwọn loke",
+  "line.ramadan": "Ọla ni ọjọ kinni Ramadan, gẹgẹ bi kalẹnda",
+  "line.lastTen": "Oru oni ni akọkọ ninu oru mẹwaa ikẹyin Ramadan, gẹgẹ bi kalẹnda",
+  "line.shawwal": "Lati ọla ni akoko awẹ ọjọ mẹfa Shawwal bẹrẹ, gẹgẹ bi kalẹnda",
+  "line.dhulHijjah": "Ọla ni akọkọ ninu ọjọ mẹwaa Dhul Hijjah, gẹgẹ bi kalẹnda",
+  "line.arafah": "Ọla ni Ọjọ Arafah, gẹgẹ bi kalẹnda",
+  "line.tasua": "Ọla ni Tasu’a, ọjọ kẹsan Muharram, gẹgẹ bi kalẹnda",
+  "line.ashura": "Ọla ni Ashura, ọjọ kẹwaa Muharram, gẹgẹ bi kalẹnda"
  }
 }

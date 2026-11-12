@@ -2961,5 +2961,17 @@
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "O novo muçulmano: passos curtos e um plano para os primeiros {n} dias"
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Lembretes das estações do calendário",
+  "hint": "Na noite anterior a cada uma, às {t}, segundo a data do calendário do aplicativo",
+  "others": "Os Dias Brancos e a segunda e a quinta-feira têm os seus próprios lembretes acima",
+  "line.ramadan": "Amanhã é o primeiro dia do Ramadan, segundo o calendário",
+  "line.lastTen": "Esta noite é a primeira das últimas dez noites do Ramadan, segundo o calendário",
+  "line.shawwal": "A partir de amanhã começa o tempo dos seis dias de Shawwal, segundo o calendário",
+  "line.dhulHijjah": "Amanhã é o primeiro dos dez dias de Dhul-Hijjah, segundo o calendário",
+  "line.arafah": "Amanhã é o dia de Arafah, segundo o calendário",
+  "line.tasua": "Amanhã é Tasu’a, o nono de Muharram, segundo o calendário",
+  "line.ashura": "Amanhã é Ashura, o décimo de Muharram, segundo o calendário"
  }
 }

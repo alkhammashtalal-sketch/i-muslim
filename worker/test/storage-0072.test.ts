@@ -56,6 +56,8 @@ const INVENTORY = [
   'muslim.home.cards.v1',
   'muslim.hijri.offset.v1',
   'muslim.lang.v1',
+  // the gentle reminders of the calendar's seasons (add-on 0072-add160 §ب10, native/alert-prefs.ts)
+  'muslim.occasions.v1',
   'muslim.place.v1',
   // when a located place was last read, and the one a refresh replaced (the GPS refresh on open, sky-0072 v11)
   'muslim.place.gpsAt.v1',
@@ -188,12 +190,12 @@ describe('1. the inventory: one storage for every file', () => {
     expect(all.filter((f) => /\bindexedDB\b/.test(code(f)))).toEqual([])
   })
 
-  it('every key literal of web/src is in the inventory and is a user key (73: «المسلم الجديد», add160 §ج2; home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢; the cards’ font size and Urdu face, add163 §٤; 34 more); the session tab is not', () => {
+  it('every key literal of web/src is in the inventory and is a user key (74: the calendar’s seasons, add160 §ب10; «المسلم الجديد», add160 §ج2; home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢; the cards’ font size and Urdu face, add163 §٤; 34 more); the session tab is not', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(73)
+    expect(INVENTORY).toHaveLength(74)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
