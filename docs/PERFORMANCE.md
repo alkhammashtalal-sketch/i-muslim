@@ -45,10 +45,13 @@ memory in 1.2), research-1.3 idea 14 (a stated size and speed budget). Branch `p
 - **iPhone: the riwayat stay in the app.** Making them on request changes the iPhone's reading path (its files, its
   offline behaviour on first use), which this work does not touch. Trade-off: about 15 MB of the iPhone app's folder
   (the App Store compresses it to roughly 4–5 MB) against a download of about 1.9 MB per riwaya on first use.
-- **The share-cards' drawing code is still read at start** (the `draw` chunk, 137 KB, 49 KB gzip, and `decks`, 24 KB
-  gzip): `MakeCardsButton`, shown on the home page's name and salaf cards, lives in `web/src/v2/cards/CardsSheet.tsx`
-  with the sheet, its twenty designs and their kits. Splitting it needs moving that button (17 lines) to its own file
-  inside `web/src/v2/cards/`, which belongs to the cards agent; with it, both chunks leave the first screen.
+- ~~The share-cards' drawing code is still read at start~~ **Done (same day):** `MakeCardsButton` has its own file
+  (`web/src/v2/cards/MakeCardsButton.tsx`) and the builder sheet loads when first opened (`LazyCardsSheet.tsx`,
+  `OnceOpened` + `lazy`), wherever it is used. Before the first screen (gzip): web 665,076 → 616,315 (−48,761), iPhone
+  679,224 → 633,631 (−45,593), Android 685,456 → 639,129 (−46,327). Without it the bundler folded the player's chunk and
+  the daily lists' chunk into the web entry (+73 KB gzip there); two `codeSplitting` groups in `vite.config.ts`
+  (`LISTEN_CHUNK`, `DAILY_CHUNK`, initial modules only, no dependencies pulled in) keep both files as they were (same
+  hashes). `decks.ts` stays at start: the cards build their deck when «اصنع كروت» is pressed.
 - **The player and the recitation tables** (`Ornaments`/`Listen` chunk, 87 KB gzip; `downloads`, 49 KB gzip) are on
   the home page itself (the ayah of the day's «استمع») and are read at start.
 - **The ten interface languages' strings** (`i18n`, 54 KB gzip) are the first screen's strings and stay.
@@ -126,8 +129,8 @@ and fails when any of these is more than **3%** over what was measured after thi
 
 | | web | iPhone | Android |
 | --- | --- | --- | --- |
-| Main (gzip) | 396,290 → 408,179 | 193,669 → 199,480 | 195,807 → 201,682 |
-| Before the first screen (gzip) | 662,665 → 682,545 | 676,711 → 697,013 | 682,992 → 703,482 |
+| Main (gzip) | 360,710 → 371,532 | 193,217 → 199,014 | 195,313 → 201,173 |
+| Before the first screen (gzip) | 616,315 → 634,805 | 633,631 → 652,640 | 639,129 → 658,303 |
 | First-screen CSS (gzip) | 41,048 → 42,280 | 41,102 → 42,336 | 45,992 → 47,372 |
 | App folder without the offline copy (bytes) | — | 83,916,404 → 86,433,897 | 68,660,079 → 70,719,882 |
 

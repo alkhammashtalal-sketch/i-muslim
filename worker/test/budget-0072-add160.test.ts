@@ -15,11 +15,14 @@ import { onDemandOnAndroid } from '../../web/src/native/android/uthmani-paths'
 
 const WEB = path.resolve(__dirname, '../../web')
 
-/** What was measured (bytes; gzip at level 9), 12 November 2026. */
+/** What was measured (bytes; gzip at level 9), 12 November 2026. The main and before-the-first-screen lines lowered the
+ *  same day when the share cards' builder sheet left the first screen (v2/cards/LazyCardsSheet.tsx): web main 396,290 →
+ *  360,710 and boot 662,665 → 616,315; iPhone 193,669 → 193,217 and 676,711 → 633,631; Android 195,807 → 195,313 and
+ *  682,992 → 639,129. The style sheets and the folders kept their lines. */
 export const MEASURED = {
-  web: { mainGzip: 396_290, bootGzip: 662_665, cssGzip: 41_048 },
-  ios: { mainGzip: 193_669, bootGzip: 676_711, cssGzip: 41_102, assets: 83_916_404 },
-  android: { mainGzip: 195_807, bootGzip: 682_992, cssGzip: 45_992, assets: 68_660_079 },
+  web: { mainGzip: 360_710, bootGzip: 616_315, cssGzip: 41_048 },
+  ios: { mainGzip: 193_217, bootGzip: 633_631, cssGzip: 41_102, assets: 83_916_404 },
+  android: { mainGzip: 195_313, bootGzip: 639_129, cssGzip: 45_992, assets: 68_660_079 },
 } as const
 /** The budget: what was measured, plus 3%. */
 export const BUDGET_MARGIN = 0.03
