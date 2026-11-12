@@ -119,10 +119,10 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     expect(appFileOf('/api/config/hijri')).toBe('config/hijri.json')
     expect(appFileOf('/api/reviewed/en/2/255')).toBe('explain/en/2_255.json')
     expect(appFileOf('/api/reviewed/hi/114/6')).toBe('explain/hi/114_6.json')
-    for (const p of ['/api/config/hijri.json', '/api/config/other', '/api/reviewed/ar/2/255', '/api/reviewed/de/2/255', '/api/reviewed/en/0/1', '/api/reviewed/en/115/1', '/api/reviewed/en/2/287', '/api/reviewed/en/02/255', '/api/reviewed/en/2/255.json', '/api/reviewed/en/..%2F..%2Fx/1', '/api/reviewed/en/2', '/api/explain']) {
+    for (const p of ['/api/config/hijri.json', '/api/config/other', '/api/reviewed/ar/2/255', '/api/reviewed/ru/2/255', '/api/reviewed/en/0/1', '/api/reviewed/en/115/1', '/api/reviewed/en/2/287', '/api/reviewed/en/02/255', '/api/reviewed/en/2/255.json', '/api/reviewed/en/..%2F..%2Fx/1', '/api/reviewed/en/2', '/api/explain']) {
       expect(appFileOf(p), p).toBeNull()
     }
-    expect([...REVIEWED_LANGS].sort()).toEqual(LANGS.filter((l) => l !== 'ar').sort())
+    expect([...REVIEWED_LANGS].sort()).toEqual([...LANGS.filter((l) => l !== 'ar'), 'de', 'pt'].sort())
     // Every published file has its route.
     for (const [l, f] of published()) {
       const [s, a] = f.replace('.json', '').split('_')
@@ -151,7 +151,7 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     expect(fs.existsSync(path.join(PUBLIC, 'explain/en/1_1.json'))).toBe(false)
     expect(missing.status).toBe(404)
     expect(await missing.json()).toEqual({ ok: false, error: 'not_found' })
-    expect((await call('/api/reviewed/de/2/255')).status).toBe(404)
+    expect((await call('/api/reviewed/ru/2/255')).status).toBe(404)
     expect((await call('/api/config/hijri', { method: 'POST' })).status).toBe(404)
   })
   it('the web reads the static files as before; the app (API_BASE set) the routes through api()', () => {

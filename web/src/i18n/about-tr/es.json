@@ -37,8 +37,8 @@
   },
   "tafsir": {
    "human": 6235,
-   "machine": 0,
-   "englishOnly": 1,
+   "machine": 1,
+   "englishOnly": 0,
    "arabicOnly": 0,
    "absent": 0
   },
