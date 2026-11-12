@@ -62,7 +62,7 @@ export function SourceLine({ source, name, onOpen }: { source: SourceKey; name?:
   const info = SOURCES[source]
   const full = name ?? (info.name ? a[info.name] : '')
   return (
-    <button type="button" className="v2-srcline" aria-label={fmt(a.aboutSourceOf, { name: full })} onClick={() => onOpen(source, name)}>
+    <button type="button" className="v2-srcline" aria-label={fmt(a.aboutSourceOf, { name: info.via !== info.name ? `${full} · ${a[info.via]}` : full })} onClick={() => onOpen(source, name)}>
       <span className="v2-srcline-lead">
         <IconOpenBook />
       </span>

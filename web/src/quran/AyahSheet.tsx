@@ -8,7 +8,7 @@ import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 import { ExplainBox } from '../trust/ExplainBox'
 import { ReviewedBox } from '../trust/ReviewedBox'
 import { getAyah, getKatheer, getKatheerEn, type QfTafsir } from './api'
-import { arabicDigits, ayahOf, displayRef, fmt, numFmt } from './format'
+import { arabicBlockLang, arabicDigits, ayahOf, displayRef, fmt, numFmt } from './format'
 import { quranPath } from './route'
 import { webOrigin } from '../api/base'
 import { MeaningBlock } from './Meaning'
@@ -104,11 +104,11 @@ function QfTafsirBody({ tafsir, id }: { tafsir: QfTafsir; id: string }) {
       <div className={`rd-tafsir-text rd-qf${open ? '' : ' is-collapsed'}`} lang="en" dir="ltr" id={id}>
         {tafsir.blocks.map((b, i) =>
           b.type === 'h' ? (
-            <h5 key={i} dir="auto" className="rd-qf-h">
+            <h5 key={i} dir="auto" lang={arabicBlockLang(b.text)} className="rd-qf-h">
               {b.text}
             </h5>
           ) : (
-            <p key={i} dir="auto">
+            <p key={i} dir="auto" lang={arabicBlockLang(b.text)}>
               {b.text}
             </p>
           ),

@@ -341,7 +341,7 @@ export function FullTextSheet({ open, onClose, quote }: Base & { quote: Quote | 
                 {shown.text}
               </p>
             </MushafFrame>
-            <span className="ref">{displayRef(shown.ref, lang)}</span>
+            <span className="ref" lang="ar">{displayRef(shown.ref, lang)}</span>
             {isShurutPassage(shown.id) && <ShurutNote />}
           </div>
           {p?.after?.map((c) => (

@@ -150,15 +150,14 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
   const ready = useEditionReady(e)
   const [preview, setPreview] = useState(false)
   const downloaded = v.status === 'ready'
+  const line = `${s.riwayaHafs}${v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}`
   return (
     <div className="ms-print" aria-current={chosen} data-testid={`print-${e.key}`}>
-      <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded || ready === false} aria-pressed={chosen} aria-label={fmt(s.choose, { name: e.name(s) })}>
+      {/* The name holds the two lines shown (WCAG 2.5.3 «Label in Name»). */}
+      <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded || ready === false} aria-pressed={chosen} aria-label={fmt(s.choose, { name: `${e.name(s)} ${line}` })}>
         <span className="ms-pick-in">
-        <span className="ms-t">{e.name(s)}</span>
-        <span className="ms-s">
-          {s.riwayaHafs}
-          {v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}
-        </span>
+        <span className="ms-t">{e.name(s)}</span>{' '}
+        <span className="ms-s">{line}</span>
         <span className="ms-radio" aria-hidden="true">
           <i />
         </span>
@@ -227,14 +226,14 @@ function IndopakCard({ chosen, onChoose }: { chosen: boolean; onChoose: () => vo
   const [preview, setPreview] = useState(false)
   const downloaded = v.status === 'ready'
   const ops = { id: INDOPAK, name: ip.name, start: () => void indopak().download(), cancel: () => indopak().cancel(), remove: () => deleteIndopak() }
+  const line = `${ip.line} · ${fmt(p.size, { size: mb(IP_BYTES, lang) })}`
   return (
     <div className="ms-print" aria-current={chosen} data-testid="print-indopak">
-      <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded} aria-pressed={chosen} aria-label={fmt(s.choose, { name: ip.name })}>
+      <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded} aria-pressed={chosen} aria-label={fmt(s.choose, { name: `${ip.name} ${line}` })}>
         <span className="ms-pick-in">
-        <span className="ms-t">{ip.name}</span>
+        <span className="ms-t">{ip.name}</span>{' '}
         <span className="ms-s" data-testid="indopak-line">
-          {ip.line}
-          {` · ${fmt(p.size, { size: mb(IP_BYTES, lang) })}`}
+          {line}
         </span>
         <span className="ms-radio" aria-hidden="true">
           <i />

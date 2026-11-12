@@ -72,9 +72,10 @@ export function Part({ id, title, children, source }: { id: string; title: strin
 }
 
 /** The light source line (V2 rule 1): one line; a press opens «عن المصدر» in the app, the site's link is inside. */
-export function SourceLine({ name, detail, onOpen, label }: { name: string; detail?: string; onOpen: () => void; label: string }) {
+export function SourceLine({ name, detail, onOpen, label }: { name: string; detail?: string; onOpen: () => void; label: (name: string) => string }) {
+  // Named with the whole line shown (WCAG 2.5.3 «Label in Name»: Voice Control says what it sees).
   return (
-    <button type="button" className="hd-source" onClick={onOpen} aria-label={label} aria-haspopup="dialog">
+    <button type="button" className="hd-source" onClick={onOpen} aria-label={label(detail ? `${name} · ${detail}` : name)} aria-haspopup="dialog">
       <span className="hd-source-icon">
         <IconSource />
       </span>
@@ -235,7 +236,7 @@ export function HadithPage({ id }: { id: string }) {
   const long = (ex.explanation?.length ?? 0) > LONG
   const version = ar.version?.replace(/^v/, '')
   const sourceDetail = version ? fmt(s.sourceVersion, { v: version }) : undefined
-  const sourceLabel = fmt(s.aboutSource, { name: s.sourceName })
+  const sourceLabel = (name: string) => fmt(s.aboutSource, { name })
   const refs = splitReferences(ar.reference)
   // «تأكد من فهمك»: shown when the row in the quiz's language has benefits and kept questions; until they are known
   // the benefits wait, so they never show before the question.
@@ -448,7 +449,7 @@ export function HadithPage({ id }: { id: string }) {
               setMore(false)
             }}
             onReread={reread}
-            source={<SourceLine name={u.sourceName} detail={u.sourceDetail} label={fmt(s.aboutSource, { name: u.sourceName })} onOpen={() => setSheet(true)} />}
+            source={<SourceLine name={u.sourceName} detail={u.sourceDetail} label={(name) => fmt(s.aboutSource, { name })} onOpen={() => setSheet(true)} />}
           />
         )}
       </div>

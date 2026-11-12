@@ -405,7 +405,7 @@ function SunanSources() {
   const { hadiths, fatwa } = SUNAN_SOURCES
   return (
     <>
-      <button type="button" className="dt-source dt-sunan-source" onClick={() => setOpen(true)} aria-label={fill(s.aboutSource, { name: su.title })} data-testid="sunan-source">
+      <button type="button" className="dt-source dt-sunan-source" onClick={() => setOpen(true)} aria-label={fill(s.aboutSource, { name: `${su.title}${sepOf(lang)}${su.sources}` })} data-testid="sunan-source">
         <span className="dt-source-ic">
           <IcBook size={15} />
         </span>
@@ -519,7 +519,7 @@ function Forbidden({ today, now, t }: { today: DayTimes; now: Date; t: (d: Date)
       />
       <Row title={s.afterAsr} nowTag={tag('after_asr')} sub={s.afterAsrNote} value={fill(s.until, { b: t(c.to) })} />
       {(f10693 || f12348 || book) && (
-        <button type="button" className="dt-source" onClick={() => setSrc(true)} aria-label={fill(s.aboutSource, { name: s.fatwaSource })}>
+        <button type="button" className="dt-source" onClick={() => setSrc(true)} aria-label={fill(s.aboutSource, { name: `${s.fatwaSource} · ${s.fatwaSites}` })}>
           <span className="dt-source-ic">
             <IcBook size={15} />
           </span>

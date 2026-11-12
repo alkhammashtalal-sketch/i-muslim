@@ -63,7 +63,8 @@ export function NextPrayerLine() {
       className="dt-nextline"
       href={TODAY_PATHS.times}
       onClick={go(TODAY_PATHS.times)}
-      aria-label={fill(s.nextLineLabel, { prayer: `${s.prayers[state.next.name]} ${at}`, when })}
+      // Every word shown is in the name, the place too (WCAG 2.5.3 «Label in Name»: Voice Control says what it sees).
+      aria-label={fill(s.nextLineLabel, { prayer: `${s.prayers[state.next.name]} ${at}`, when: placeName ? `${when} · ${placeName}` : when })}
     >
       <span className="dt-nextline-ic">
         <IcClock size={20} />
@@ -71,7 +72,8 @@ export function NextPrayerLine() {
       <span className="dt-nextline-text">
         <span className="dt-nextline-main">
           {s.prayers[state.next.name]} {at}
-        </span>
+        </span>{' '}
+        {/* a space between the two lines (both blocks, so nothing on the screen): read as two words, not «AMin» */}
         <span className="dt-nextline-sub">
           {when}
           {placeName ? ` · ${placeName}` : ''}

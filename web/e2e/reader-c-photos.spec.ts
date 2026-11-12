@@ -36,7 +36,7 @@ test('the reciters page: a photo for each reciter who has one, drawn in full; th
   await expect(page.locator('.rd-reciter .rd-avatar[aria-hidden="true"]')).toHaveCount(ALL_RECITERS.length)
   // A reciter without a licensed photo keeps the initial of his name.
   const none = config.reciters.find((r) => !WITH_PHOTO.includes(r.read))!
-  await expect(page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: none.name.ar }).locator('.rd-avatar')).toHaveText(none.name.ar.trim().charAt(0))
+  await expect(page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: none.name.ar }).locator('.rd-avatar')).toHaveAttribute('data-initial', none.name.ar.trim().charAt(0))
   if (SHOTS) {
     const row = page.locator('.rd-reciter', { hasText: 'شيرزاد عبدالرحمن طاهر' })
     await row.scrollIntoViewIfNeeded()

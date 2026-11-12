@@ -42,7 +42,7 @@ export function SourceLine({ k, name, via, url, loc, end }: { k: SourceKey; name
   }
   return (
     <>
-      <button type="button" className="rd-source" aria-label={fmt(r.aboutSource, { name })} aria-expanded={open} aria-controls={id} onClick={press}>
+      <button type="button" className="rd-source" aria-label={fmt(r.aboutSource, { name: `${name} · ${via}` })} aria-expanded={open} aria-controls={id} onClick={press}>
         <span className="rd-source-icon">{end ? <IconOpenBook /> : <IcSource />}</span>
         <span>
           <b>{name}</b> · {via}

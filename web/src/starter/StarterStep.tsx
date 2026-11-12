@@ -109,6 +109,10 @@ function StoriesCard({ data, topic }: { data: StoriesResponse; topic: string }) 
   const num = numFmt(lang)
   const [about, setAbout] = useState(false)
   const names = data.chapters.map((c) => c.title)
+  // The same line as text, for the button's name (WCAG 2.5.3: every word shown is in it).
+  const chaptersText = names.length
+    ? fmt(names.length > 1 ? t.storiesChapters : t.storiesChapter, names.length > 1 ? { names: chapterList(names) } : { name: names[0] })
+    : ''
   const chapters = names.length ? (
     <Filled template={names.length > 1 ? t.storiesChapters : t.storiesChapter} name={names.length > 1 ? 'names' : 'name'} value={names.length > 1 ? chapterList(names) : names[0]} lang="ar" />
   ) : null
@@ -123,7 +127,7 @@ function StoriesCard({ data, topic }: { data: StoriesResponse; topic: string }) 
           <StoryRow key={s.id} s={s} n={num(i + 1)} first={i === 0} />
         ))}
       </ol>
-      <button type="button" className="v2-srcline" aria-label={fmt(a.aboutSourceOf, { name: a.srcHadith })} aria-haspopup="dialog" onClick={() => setAbout(true)}>
+      <button type="button" className="v2-srcline" aria-label={fmt(a.aboutSourceOf, { name: chaptersText ? `${a.srcHadith} · ${chaptersText}` : a.srcHadith })} aria-haspopup="dialog" onClick={() => setAbout(true)}>
         <span className="v2-srcline-lead">
           <IconOpenBook />
         </span>

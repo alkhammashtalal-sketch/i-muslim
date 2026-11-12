@@ -31,7 +31,7 @@ import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type Sky
 import { useI18n } from '../../../i18n'
 import { AyahEnd } from '../../../quran/AyahEnd'
 import { getKatheerEn, type QfTafsir } from '../../../quran/api'
-import { arabicDigits, fmt, numFmt } from '../../../quran/format'
+import { arabicBlockLang, arabicDigits, fmt, numFmt } from '../../../quran/format'
 import { navigate, quranPath } from '../../../quran/route'
 import { hijriDisc } from '../../home/hijri-disc'
 import { SURA_TYPE } from '../../reading/meta'
@@ -525,11 +525,11 @@ function TafsirFolds({ part }: { part: Extract<Loaded, { kind: 'ayah' }> }) {
           <div className="nc-qf" lang="en" dir="ltr">
             {en.blocks.map((b, i) =>
               b.type === 'h' ? (
-                <h4 key={i} dir="auto" className="nc-qf-h">
+                <h4 key={i} dir="auto" lang={arabicBlockLang(b.text)} className="nc-qf-h">
                   {b.text}
                 </h4>
               ) : (
-                <p key={i} dir="auto" className="nd-tafsir">
+                <p key={i} dir="auto" lang={arabicBlockLang(b.text)} className="nd-tafsir">
                   {b.text}
                 </p>
               ),
