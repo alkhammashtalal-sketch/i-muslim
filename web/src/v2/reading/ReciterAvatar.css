@@ -16,6 +16,10 @@
   font-size: 1.375rem;
   color: var(--gold-dark);
 }
+/* the initial, until a photo comes (ReciterAvatar.tsx: drawn here, not written in the page) */
+.rd-avatar[data-initial]::before {
+  content: attr(data-initial);
+}
 .rd-avatar.has-photo {
   overflow: hidden;
 }

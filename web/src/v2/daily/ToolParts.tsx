@@ -41,7 +41,7 @@ export function SourceLine({ name, detail, href, children, sep = '·' }: { name:
   const [open, setOpen] = useState(false)
   return (
     <>
-      <button type="button" className="tool-source" aria-label={fill(s.sourceAbout, { name })} aria-haspopup="dialog" onClick={() => setOpen(true)}>
+      <button type="button" className="tool-source" aria-label={fill(s.sourceAbout, { name: detail ? `${name} ${sep} ${detail}` : name })} aria-haspopup="dialog" onClick={() => setOpen(true)}>
         <span>
           <b>{name}</b>
           {detail ? ` ${sep} ${detail}` : ''}

@@ -45,8 +45,15 @@ export function ReciterAvatar({ reciter, small = false, large = false }: { recit
   // Another recording of the same reciter (add-on 0072-add160 §ب3) shows his photo too.
   const photo = RECITER_PHOTOS[reciter.read] ?? (reciter.like ? RECITER_PHOTOS[reciter.like] : undefined)
   return (
-    <span className={`rd-avatar${photo ? ' has-photo' : ''}${small ? ' is-small' : ''}${large ? ' is-large' : ''}`} aria-hidden="true" data-photo={photo ? reciter.read : undefined}>
-      {photo ? <img src={photo} alt="" width={48} height={48} decoding="async" draggable={false} /> : reciter.name.ar.trim().charAt(0)}
+    // The initial is drawn by CSS (data-initial), not written in the page: the row's name, beside it, is what a screen
+    // reader and Voice Control take as the row's label (WCAG 2.5.3), with no stray letter before it.
+    <span
+      className={`rd-avatar${photo ? ' has-photo' : ''}${small ? ' is-small' : ''}${large ? ' is-large' : ''}`}
+      aria-hidden="true"
+      data-photo={photo ? reciter.read : undefined}
+      data-initial={photo ? undefined : reciter.name.ar.trim().charAt(0)}
+    >
+      {photo ? <img src={photo} alt="" width={48} height={48} decoding="async" draggable={false} /> : null}
     </span>
   )
 }

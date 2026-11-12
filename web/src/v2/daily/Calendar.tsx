@@ -325,7 +325,7 @@ function EventHadith({ event }: { event: CalEvent }) {
           </span>
         )}
       </div>
-      <button type="button" className="dt-source" onClick={() => setSrc(true)} aria-label={fill(s.aboutSource, { name: s.hadithSource })}>
+      <button type="button" className="dt-source" onClick={() => setSrc(true)} aria-label={fill(s.aboutSource, { name: `${s.hadithSource} · ${fill(s.hadithNumber, { id: num(Number(h.id), lang) })}` })}>
         <span className="dt-source-ic">
           <IcBook size={15} />
         </span>

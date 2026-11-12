@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useI18n } from '../../i18n'
-import { foldArabic, fmt } from '../../quran/format'
+import { foldArabic } from '../../quran/format'
 import { navigate } from '../../quran/route'
 import { reciterLabel, setReciter, useAllReciters, useReciter, type Reciter } from '../../quran/recitation'
 import { QF_RECITERS_NOTE } from '../../quran/qf-strings'
@@ -46,9 +46,12 @@ export function Reciters() {
     const isChosen = x.read === chosen.read
     return (
       <div key={x.read} className="rd-reciter">
-        <button type="button" className="rd-reciter-pick" aria-pressed={isChosen} aria-label={isChosen ? `${r.chosenReciter}: ${name}` : fmt(r.chooseReciter, { name })} onClick={() => setReciter(x.read)}>
+        {/* Named by what the row shows (WCAG 2.5.3 «Label in Name»: Voice Control says the name it sees), the choice
+            by aria-pressed, and «القارئ المختار» before the chosen one's name for screen readers. */}
+        <button type="button" className="rd-reciter-pick" aria-pressed={isChosen} onClick={() => setReciter(x.read)}>
           <ReciterAvatar reciter={x} />
           <span>
+            {isChosen && <span className="sr-only">{r.chosenReciter}: </span>}
             <span className="rd-reciter-name">{name}</span>
             {RIWAYA[x.read] && (
               <span className="rd-row-sub" lang="ar">

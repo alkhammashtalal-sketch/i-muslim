@@ -5,7 +5,7 @@ import { numberLocale, useI18n } from '../../i18n'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { getAyah } from '../../quran/api'
 import { AyahEnd } from '../../quran/AyahEnd'
-import { arabicDigits, ayahOf, displayRef, fmt, numFmt } from '../../quran/format'
+import { arabicDigits, ayahOf, fmt, numFmt } from '../../quran/format'
 import { ListenAyah } from '../../listen/Listen'
 import { hadithPath, navigate, quranPath } from '../../quran/route'
 import { getToday, splitIntro, type HadithPair } from '../hadith/api'
@@ -239,10 +239,12 @@ export function AyahOfDay() {
       <a
         className="dc-zone"
         href={quranPath(a.sura, a.aya)}
-        aria-label={fmt(s.ayahPage, { ref: displayRef(ayah.ref, lang) })}
+        aria-label={fmt(s.ayahPage, { ref: refLine })}
         onClick={(e) => (e.preventDefault(), navigate(quranPath(a.sura, a.aya)))}
       >
-        <p className="dc-ayah" lang="ar" dir="rtl" data-ayah={ayah.id}>
+        {/* The ayah's words are not read by the machine voice (CLAUDE.md §11, add-on 0072-add150 §3): the link is named
+            by its reference, the line shown under the ayah (WCAG 2.5.3), and the recitation is under «استمع». */}
+        <p className="dc-ayah" lang="ar" dir="rtl" data-ayah={ayah.id} aria-hidden="true">
           <AyahEnd text={ayah.text}>
             <Mkp n={arabicDigits(ayahOf(ayah.id))} size={26} />
           </AyahEnd>
@@ -293,7 +295,12 @@ export function HadithOfDay() {
       <h2 className="dc-title" id={hadithTitle}>
         {s.hadithDayTitle}
       </h2>
-      <a className="dc-zone dc-hadith" href={hadithPath(h.id)} aria-label={s.hadithPage} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))}>
+      {/* Named by what it shows, after «صفحة الحديث» (WCAG 2.5.3): the hadith in Arabic (lang, so the reader's own
+          screen reader switches to an Arabic voice), its grade and its attribution. */}
+      <a className="dc-zone dc-hadith" href={hadithPath(h.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))}>
+        <span className="sr-only" data-sr="hadith-page">
+          {s.hadithPage}:{' '}
+        </span>
         {split.intro && (
           <span className="dc-intro" lang="ar" dir="rtl">
             {split.intro}

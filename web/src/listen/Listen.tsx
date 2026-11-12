@@ -39,6 +39,15 @@ function Wave() {
   )
 }
 
+/** Whether `name` holds the words of `label` in a row (WCAG 2.5.3 «Label in Name», as axe reads it: case, marks and
+ *  punctuation aside), so Voice Control finds the button by the word it shows. */
+const words = (x: string) => x.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f\u064B-\u065F]/g, '').match(/[\p{L}\p{N}]+/gu) ?? []
+const holdsLabel = (name: string, label: string) => {
+  const a = words(label)
+  const b = words(name)
+  return !a.length || b.some((_, i) => a.every((w, j) => b[i + j] === w))
+}
+
 type Look = { label: string; aria: string; on: boolean; busy: boolean; disabled?: boolean; describedBy?: string; onPress: () => void; uiDir: 'rtl' | 'ltr' }
 
 function Button({ label, aria, on, busy, disabled, describedBy, onPress, uiDir }: Look) {
@@ -51,7 +60,8 @@ function Button({ label, aria, on, busy, disabled, describedBy, onPress, uiDir }
       dir={uiDir}
       aria-pressed={on}
       aria-busy={busy || undefined}
-      aria-label={on ? s.stop : aria}
+      // The name says what the button shows first where the longer one does not hold it (Turkish, Azeri, Pashto…: B8).
+      aria-label={on ? s.stop : holdsLabel(aria, label) ? aria : `${label}${uiDir === 'rtl' ? '،' : ','} ${aria}`}
       aria-describedby={describedBy}
       disabled={disabled}
       onClick={onPress}

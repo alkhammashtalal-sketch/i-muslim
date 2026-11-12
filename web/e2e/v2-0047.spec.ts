@@ -46,7 +46,8 @@ test.describe('§1 the reciters\' photos', () => {
         expect(await avatar.evaluate((el) => getComputedStyle(el).borderRadius)).toBe('999px')
       } else {
         await expect(avatar.locator('img')).toHaveCount(0)
-        await expect(avatar).toHaveText(r.name.ar.trim().charAt(0))
+        // drawn by CSS from data-initial (B8 of 1.3: not a stray letter in the row's name)
+        await expect(avatar).toHaveAttribute('data-initial', r.name.ar.trim().charAt(0))
       }
       // 0054 أ4: the photo and the initial alike, a white circle of the same size and hairline.
       expect(await avatar.evaluate((el) => [getComputedStyle(el).backgroundColor, getComputedStyle(el).borderTopWidth, el.getBoundingClientRect().width])).toEqual(['rgb(255, 255, 255)', '1px', 48])

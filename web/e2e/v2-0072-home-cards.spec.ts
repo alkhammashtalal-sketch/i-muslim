@@ -132,6 +132,8 @@ const signature = (page: Page) =>
         // the device voice's buttons under the ayah come when the phone's voices are known (not part of this change)
         const copy = c.cloneNode(true) as Element
         for (const x of copy.querySelectorAll('.dc-listen')) x.remove()
+        // «صفحة الحديث:» before the day's hadith, for screen readers only, came after the reference build (B8 of 1.3)
+        for (const x of copy.querySelectorAll('[data-sr="hadith-page"]')) x.remove()
         const text = (copy.textContent ?? '').replace(/\s+/g, ' ').trim()
         out.push(`${c.tagName.toLowerCase()}${cls ? '.' + cls : ''}${tid ? `[${tid}]` : ''} ${text}`)
       }
