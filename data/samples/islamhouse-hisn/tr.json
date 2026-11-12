@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/tr.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/tr/tr_Hisnul_Muslim.doc.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 861, https://islamhouse.com/tr/books/861/.",
+ "lang": "tr",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/tr/tr_Hisnul_Muslim.doc.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Allahım! Doğu ve batının arasını uzaklaştırdığın gibi, beni de günahlarımdan uzaklaştır. Allahım! Beyaz elbisenin kirden temizlendiği gibi, beni de günahlarımdan temizle. Allahım! Beni günahlarımdan kar, su ve dolu ile arındır (temizle).",
+   "line": 295,
+   "arLine": 294
+  },
+  {
+   "key": "3104",
+   "text": "Allahım! Doğu ve batının arasını uzaklaştırdığın gibi, beni de günahlarımdan uzaklaştır. Allahım! Beyaz elbisenin kirden temizlendiği gibi, beni de günahlarımdan temizle. Allahım! Beni günahlarımdan kar, su ve dolu ile arındır (temizle).",
+   "line": 295,
+   "arLine": 294
+  },
+  {
+   "key": "3492",
+   "text": "Allah seni takva ile rızıklandırsın,günahını bağışlasın ve nerede olursan ol, senin için hayırlı olanını kolaylaştırsın.",
+   "line": 845,
+   "arLine": 844
+  },
+  {
+   "key": "3504",
+   "text": "Allah’ın adıyla (çıkarım). Allah’a tevekkül ettim. Güç ve kuvvet, ancak Allah’ındır.",
+   "line": 267,
+   "arLine": 266
+  },
+  {
+   "key": "3518",
+   "text": "Allahım! Seni zikretmek, sana şükretmek ve sana güzelce ibâdet etmekte bana yardım et.",
+   "line": 371,
+   "arLine": 370
+  },
+  {
+   "key": "4828",
+   "text": "Riyâdan uzak ve bereketi kesilmeyen çok, sonsuz ve terk olunmayan, kendisinden müstağni olunmayarak yapılan hamd, Rabbimiz Allah’adır.",
+   "line": 737,
+   "arLine": 736
+  },
+  {
+   "key": "4949",
+   "text": "Allah bize yeter! O ne güzel vekildir.",
+   "line": 579,
+   "arLine": 578
+  },
+  {
+   "key": "5431",
+   "text": "Benden hiçbir güç ve kuvvet harcamak-sızın bana bu yemeği yediren ve beni onunla rızıklandıran Allah’a hamd olsun.",
+   "line": 735,
+   "arLine": 734
+  },
+  {
+   "key": "5473",
+   "text": "Allahım! Biz, onları düşman ile baş başa bırakır ve onların şerlerinden sana sığınırız.",
+   "line": 575,
+   "arLine": 574
+  },
+  {
+   "key": "5475",
+   "text": "Allah’ı tüm noksanlıklardan tenzih ederim. Hamd Allah’adır. Allah’tan başka hak hiçbir ilah yoktur ve Allah en büyüktür’ demem,güneşin üzerine doğduğu her şeyden bana daha sevimlidir.",
+   "line": 1009,
+   "arLine": 1008
+  },
+  {
+   "key": "5882",
+   "text": "Bizi yediren, içiren,(başkasına) muhtaç kılmayan ve barındıran Allah’a hamdolsun. Nice koruyanı ve barındıranı olmayan vardır.",
+   "line": 528,
+   "arLine": 527
+  },
+  {
+   "key": "5884",
+   "text": "Allahım! Helâl rızkınla yetinmeyi ve haramından uzak durmayı bana nasip eyle. Beni başkalarına muhtaç kılmayıp lütfunla zengin kıl.",
+   "line": 602,
+   "arLine": 601
+  },
+  {
+   "key": "6015",
+   "text": "Rükû ve secdem, tüm noksanlıklardan, ortak edinmekten, ulûhiyete ve yaratana lâyık olmayan şeylerden uzak ve temiz olan, meleklerin ve Rûh'un (Cebrâil'in) Rabbi (Allah) içindir.",
+   "line": 315,
+   "arLine": 314
+  },
+  {
+   "key": "6203",
+   "text": "Allah’tan başka hak ilah yoktur. O, birdir ve ortağı yoktur. Mülk O’nundur, Hamd da O’nadır. O, herşeye gücü yetendir. Güç ve kuvvet ancak Allah’tandır. Allah’tan başka hak ilah yoktur. O'ndan başkasına asla ibâdet etmeyiz. Gizli ve açık her türlü nimet ve fazilet O’nundur. Bütün güzel övgüler  O’nadır. Allah’tan başka hak ilah yoktur. Kâfirler hoşlanmasa da dîni (ibâdeti), yalnızca O’na hâlis kılarız.",
+   "line": 392,
+   "arLine": 391
+  },
+  {
+   "key": "6211",
+   "text": "Allah’ı tüm noksanlıklardan tenzih ederim. Hamd Allah’adır. Allah’tan başka hak hiçbir ilah yoktur ve Allah en büyüktür’ demem,güneşin üzerine doğduğu her şeyden bana daha sevimlidir.",
+   "line": 1009,
+   "arLine": 1008
+  },
+  {
+   "key": "65102",
+   "text": "Allah’tan başka hak  ilah yoktur. O, birdir ve ortağı yoktur. Mülk O’nundur, her türlü hamd da O’nadır.O, her şeye gücü yetendir. Allahım! Senin verdiğine engel olacak kimse yoktur, senin engel olduğuna da verecek kimse yoktur. Makam sahibinin sahip olduğu şeyler, senin yanında kendisine hiçbir fayda vermez.",
+   "line": 390,
+   "arLine": 389
+  },
+  {
+   "key": "65461",
+   "text": "Allahım! Ben nefsime çok zulmettim. Günahları ancak sen bağışlarsın.Katından bir mağfiretle beni bağışla ve bana merhamet eyle. Şüphesiz sen, çok bağışlayan ve çok merhamet edensin.",
+   "line": 367,
+   "arLine": 366
+  },
+  {
+   "key": "65511",
+   "text": "(Kuruluğun gitmesiyle) susuzluk gitti; damarlar ıslandı, (yorgunluk ortadan kalktı ve) Allah’ın izniyle ecir sâbit oldu.",
+   "line": 718,
+   "arLine": 717
+  },
+  {
+   "key": "65527",
+   "text": "Allahım! Bunu faydalı çok yağmur eyle.",
+   "line": 706,
+   "arLine": 705
+  },
+  {
+   "key": "8281",
+   "text": "Kudret, hükümranlık, büyüklük ve yücelik sahibini tüm noksanlıklardan tenzih ederim.",
+   "line": 319,
+   "arLine": 318
+  }
+ ]
+}

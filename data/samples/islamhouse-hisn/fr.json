@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/fr.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/fr/risala_fr_hisnulmuslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846930, https://islamhouse.com/fr/books/2846930/.",
+ "lang": "fr",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/fr/risala_fr_hisnulmuslim.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Ô Allah ! Éloigne de moi mes péchés comme Tu as éloigné l'Orient de l'Occident. Ô Allah ! Purifie-moi de mes péchés comme on purifie l'habit blanc de la saleté. Ô Allah ! Lave-moi de mes péchés par la neige, l'eau et la grêle.",
+   "line": 730,
+   "arLine": 721
+  },
+  {
+   "key": "3104",
+   "text": "Ô Allah ! Éloigne de moi mes péchés comme Tu as éloigné l'Orient de l'Occident. Ô Allah ! Purifie-moi de mes péchés comme on purifie l'habit blanc de la saleté. Ô Allah ! Lave-moi de mes péchés par la neige, l'eau et la grêle.",
+   "line": 730,
+   "arLine": 721
+  },
+  {
+   "key": "3492",
+   "text": "Qu’Allah t’accorde la provision de la piété, qu’Il te pardonne ton péché et qu’Il te facilite le bien où que tu sois.",
+   "line": 4206,
+   "arLine": 4202
+  },
+  {
+   "key": "3518",
+   "text": "Ô Allah ! Aide-moi à T'évoquer, Te remercier et à T'adorer de la meilleure manière.",
+   "line": 1294,
+   "arLine": 1291
+  },
+  {
+   "key": "4949",
+   "text": "Allah nous suffit et quel bon Garant.",
+   "line": 2896,
+   "arLine": 2894
+  },
+  {
+   "key": "5473",
+   "text": "Ô Allah ! Nous Te plaçons face à eux et nous cherchons refuge auprès de Toi contre leurs méfaits.",
+   "line": 2873,
+   "arLine": 2870
+  },
+  {
+   "key": "65527",
+   "text": "Ô Allah ! Rends cette pluie abondante et bénéfique.",
+   "line": 3615,
+   "arLine": 3604
+  },
+  {
+   "key": "8281",
+   "text": "Gloire au Détenteur du Pouvoir absolu, de la Royauté, de la Grandeur et de la Majesté.",
+   "line": 979,
+   "arLine": 976
+  },
+  {
+   "key": "8294",
+   "text": "Je me réfugie auprès d'Allah, le Majestueux, auprès de Son visage noble et Son autorité éternelle, contre Satan le lapidé.",
+   "line": 613,
+   "arLine": 590
+  },
+  {
+   "key": "8956",
+   "text": "Ô Allah, je Te demande son bien, le bien qu'il contient et le bien avec lequel il a été envoyé. Et je me refugie auprès de Toi contre son mal, le mal qu'il contient et le mal avec lequel il a été envoyé.",
+   "line": 3548,
+   "arLine": 3542
+  },
+  {
+   "key": "morning:5490",
+   "text": "Ô Allah ! C’est par Toi que nous entrons au matin, c’est par Toi que nous entrons au soir, c’est par Toi que nous vivons et c’est par Toi que nous mourons, et vers Toi sera la résurrection.",
+   "line": 1874,
+   "arLine": 1870
+  },
+  {
+   "key": "morning:5508",
+   "text": "Pureté à Allah et je Le loue du nombre de Sa création, de la satisfaction de Sa personne, du poids de Son Trône et de l'encre de Ses paroles.",
+   "line": 2268,
+   "arLine": 2263
+  },
+  {
+   "key": "mq:calamity-0",
+   "text": "Nous appartenons certes à Allah et c’est vers Lui que nous retournerons. Ô Allah, récompense-moi dans mon malheur et accorde - moi quelque chose de meilleur en échange.",
+   "line": 3284,
+   "arLine": 3279
+  },
+  {
+   "key": "mq:clothes-0",
+   "text": "Ô Allah ! Louange à Toi qui m’as habillé. Je Te demande le bien de cet habit et le bien pour lequel il a été fabriqué, et je me réfugie auprès de Toi contre son mal et le mal pour lequel il a été fabriqué.",
+   "line": 395,
+   "arLine": 389
+  },
+  {
+   "key": "mq:fear-0",
+   "text": "Ô Allah ! Nous Te plaçons face à eux et nous cherchons refuge auprès de Toi contre leurs méfaits.",
+   "line": 2873,
+   "arLine": 2870
+  },
+  {
+   "key": "mq:food-6",
+   "text": "Ô Allah ! Bénis-le pour nous et accorde - nous-en davantage.",
+   "line": 3706,
+   "arLine": 3704
+  },
+  {
+   "key": "mq:food-7",
+   "text": "Ô Allah ! Bénis-leur ce dont Tu les a pourvus, pardonne-leur et fais-leur miséricorde.",
+   "line": 3739,
+   "arLine": 3736
+  },
+  {
+   "key": "mq:marriage-0",
+   "text": "Qu’Allah te bénisse, qu’Il répande Ses bénédictions sur toi et qu’Il vous unisse tous les deux dans le bien.",
+   "line": 3836,
+   "arLine": 3833
+  },
+  {
+   "key": "mq:mosque-0",
+   "text": "Ô Allah ! Ouvre-moi les portes de Ta miséricorde.",
+   "line": 623,
+   "arLine": 621
+  },
+  {
+   "key": "mq:mosque-1",
+   "text": "Je me réfugie auprès d'Allah, le Majestueux, auprès de Son visage noble et Son autorité éternelle, contre Satan le lapidé.",
+   "line": 613,
+   "arLine": 590
+  }
+ ]
+}

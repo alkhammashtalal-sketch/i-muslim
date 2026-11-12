@@ -1,0 +1,67 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 47933, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "bs",
+ "source": {
+  "item": 47933,
+  "url": "https://islamhouse.com/bs/books/47933/",
+  "title": "Hisnul-Muslimi ( zaštita svakog muslimana )",
+  "by": "Pomoćni ured za islamsko misionarstvo - Rebva",
+  "file": "bs_Hisnul_muslim.doc",
+  "fileUrl": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.doc",
+  "version": "2019-02-05",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "3492": {
+   "text": "Allah ti uvećao tvoju bogobojaznost, oprostio ti grijehe i olakšao ti činjenje dobrih djela gdje god da se nađeš."
+  },
+  "4828": {
+   "text": "Allahu pripada velika, lijepa i blagoslovljena zahvalnost na ovoj nafaki. Časti nas redovno i ne učini nam ovu nafaku posljednjom. Gospodaru naš, mi ne možemo opstati bez hrane."
+  },
+  "5882": {
+   "text": "Hvala Allahu, Koji nas nahrani i napoji, te Koji nas sačuva i Koji nam se smilova. Koliko je onih koji za sebe nemaju zaštitnika i skrbnika."
+  },
+  "5932": {
+   "text": "Pomoću Allahovih savršenih riječi, utječem se protiv zla svega što je stvorio."
+  },
+  "65102": {
+   "text": "Nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada sva vlast i On nad svakom stvari ima moć. Allahu, niko ne može spriječiti ono što si Ti dao, a niti dati ono što Ti ne daješ. Nikome ko posjeduje moć (bogatstvo, porijeklo) neće protiv Tebe koristi njegova moć."
+  },
+  "65461": {
+   "text": "Allahu, zaista sam sebi počinio mnogo nasilja, a grijehe ne oprašta niko drugi osim Tebe. Zato, daruj mi Svoj oprost i smiluj mi Se. Doista, jedino si Ti Oprostitelj Milostivi."
+  },
+  "65873": {
+   "text": "Allahu, spusti nam posvuda kišu, prijatnu, obilnu i plodnu, korisnu i neštetnu, što brže i bez odlaganja."
+  },
+  "8956": {
+   "text": "Allahu, molim Te za dobro njegovo, za dobro onoga što u sebi nosi i za dobro onoga zbog čega je poslan, a zaštitu od Tebe tražim protiv zla vjetra te protiv zla onoga što on u sebi nosi i zla onoga zbog čega je poslan."
+  },
+  "evening:66086": {
+   "text": "Pomoću Allahovih savršenih riječi, utječem se protiv zla svega što je stvorio."
+  },
+  "morning:5508": {
+   "text": "Neka je slavljen i hvaljen Allah u razmjerama brojnosti Njegovih stvorenih bića, u razmjeri Njegovog zadovoljstva, težine Njegova prijestolja (Arša) i mnoštva osebujnosti Njegovih riječi."
+  },
+  "mq:adhan-1": {
+   "text": "Uči se: Allahu moj, Gospodaru ove cjelovite molbe i namaza koji se upravo uspostavlja, podari Muhammedu veliki stepen u Džennetu, posebno dobro i uzdigni ga na uzvišeno mjesto, koje si mu obećao."
+  },
+  "mq:clothes-0": {
+   "text": "Allahu moj, Tebi hvala. Ti si me ovim odjenuo. Molim Te da mi u tome daš dobro i dobro u onom zbog čega je spravljena, a utječem Ti se od protiv zla njegova i zla onoga zbog čega je spravljena. (D,T,BG,ŠTL)"
+  },
+  "mq:food-3": {
+   "text": "Allahu pripada velika, lijepa i blagoslovljena zahvalnost na ovoj nafaki. Časti nas redovno i ne učini nam ovu nafaku posljednjom. Gospodaru naš, mi ne možemo opstati bez hrane."
+  },
+  "mq:food-7": {
+   "text": "Allahu, blagoslovi im ono čime si ih opskrbio, oprosti im i smiluj im se."
+  },
+  "mq:sleep-6": {
+   "text": "Hvala Allahu, Koji nas nahrani i napoji, te Koji nas sačuva i Koji nam se smilova. Koliko je onih koji za sebe nemaju zaštitnika i skrbnika."
+  },
+  "mq:travel-7": {
+   "text": "Pomoću Allahovih savršenih riječi, utječem se protiv zla svega što je stvorio."
+  },
+  "mq:wind-0": {
+   "text": "Allahu, molim Te za dobro njegovo, za dobro onoga što u sebi nosi i za dobro onoga zbog čega je poslan, a zaštitu od Tebe tražim protiv zla vjetra te protiv zla onoga što on u sebi nosi i zla onoga zbog čega je poslan."
+  }
+ }
+}
