@@ -7,7 +7,7 @@
  "label": "ترجمة آلية",
  "status": "draft",
  "reviewer": null,
- "planned": 639,
+ "planned": 646,
  "rows": [
   {
    "id": "quran:1:1",
@@ -1696,13 +1696,13 @@
    "id": "quran:57:3",
    "ar": "هو الأول الذي ليس قبله شيء، والآخر الذي ليس بعده شيء، والظاهر الذي ليس فوقه شيء، والباطن الذي ليس دونه شيء، ولا تخفى عليه خافية في الأرض ولا في السماء، وهو بكل شيء عليم.",
    "sentences": [
-    "Dialah Yang Awal, yang tiada sesuatu pun sebelum-Nya, dan Yang Akhir, yang tiada sesuatu pun selepas-Nya, dan Yang Zahir, yang tiada sesuatu pun di atas-Nya, dan Yang Batin, yang tiada sesuatu pun yang lebih dekat daripada-Nya; tiada yang tersembunyi daripada-Nya di bumi mahupun di langit, dan Dia Maha Mengetahui segala sesuatu."
+    "Dialah Yang Awal, yang tiada sesuatu pun sebelum-Nya, dan Yang Akhir, yang tiada sesuatu pun selepas-Nya, dan Yang Zahir, yang tiada sesuatu pun di atas-Nya, dan Yang Batin, yang tiada sesuatu pun di bawah-Nya; tiada yang tersembunyi daripada-Nya di bumi mahupun di langit, dan Dia Maha Mengetahui segala sesuatu."
    ],
-   "text": "Dialah Yang Awal, yang tiada sesuatu pun sebelum-Nya, dan Yang Akhir, yang tiada sesuatu pun selepas-Nya, dan Yang Zahir, yang tiada sesuatu pun di atas-Nya, dan Yang Batin, yang tiada sesuatu pun yang lebih dekat daripada-Nya; tiada yang tersembunyi daripada-Nya di bumi mahupun di langit, dan Dia Maha Mengetahui segala sesuatu.",
+   "text": "Dialah Yang Awal, yang tiada sesuatu pun sebelum-Nya, dan Yang Akhir, yang tiada sesuatu pun selepas-Nya, dan Yang Zahir, yang tiada sesuatu pun di atas-Nya, dan Yang Batin, yang tiada sesuatu pun di bawah-Nya; tiada yang tersembunyi daripada-Nya di bumi mahupun di langit, dan Dia Maha Mengetahui segala sesuatu.",
    "backSentences": [
-    "He is the First, before whom there is nothing, the Last, after whom there is nothing, the Manifest, above whom there is nothing, and the Hidden, nearer than whom there is nothing; nothing on earth or in heaven is hidden from Him, and He knows all things."
+    "He is the First, before whom there is nothing, the Last, after whom there is nothing, the Manifest, above whom there is nothing, and the Hidden, beneath whom there is nothing; nothing on earth or in heaven is hidden from Him, and He knows all things."
    ],
-   "backTranslation": "He is the First, before whom there is nothing, the Last, after whom there is nothing, the Manifest, above whom there is nothing, and the Hidden, nearer than whom there is nothing; nothing on earth or in heaven is hidden from Him, and He knows all things.",
+   "backTranslation": "He is the First, before whom there is nothing, the Last, after whom there is nothing, the Manifest, above whom there is nothing, and the Hidden, beneath whom there is nothing; nothing on earth or in heaven is hidden from Him, and He knows all things.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -2384,16 +2384,16 @@
    "ar": "إن للذين يخافون ربهم ويعملون صالحًا، فوزًا بدخولهم الجنة. إن لهم بساتين عظيمة وأعنابًا، ولهم زوجات حديثات السن، نواهد مستويات في سن واحدة، ولهم كأس مملوءة خمرًا. لا يسمعون في هذه الجنة باطلا من القول، ولا يكذب بعضهم بعضًا.",
    "sentences": [
     "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga.",
-    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
+    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
     "Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain."
    ],
-   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
+   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
    "backSentences": [
     "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise.",
-    "Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine.",
+    "Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine.",
     "They hear in this Paradise no false speech, nor do some of them belie others."
    ],
-   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
+   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
    "glossaryTerms": [
     "m.jannah",
     "m.rabb"
@@ -2408,16 +2408,16 @@
    "ar": "إن للذين يخافون ربهم ويعملون صالحًا، فوزًا بدخولهم الجنة. إن لهم بساتين عظيمة وأعنابًا، ولهم زوجات حديثات السن، نواهد مستويات في سن واحدة، ولهم كأس مملوءة خمرًا. لا يسمعون في هذه الجنة باطلا من القول، ولا يكذب بعضهم بعضًا.",
    "sentences": [
     "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga.",
-    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
+    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
     "Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain."
    ],
-   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
+   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
    "backSentences": [
     "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise.",
-    "Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine.",
+    "Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine.",
     "They hear in this Paradise no false speech, nor do some of them belie others."
    ],
-   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
+   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
    "glossaryTerms": [
     "m.jannah",
     "m.rabb"
@@ -2432,16 +2432,16 @@
    "ar": "إن للذين يخافون ربهم ويعملون صالحًا، فوزًا بدخولهم الجنة. إن لهم بساتين عظيمة وأعنابًا، ولهم زوجات حديثات السن، نواهد مستويات في سن واحدة، ولهم كأس مملوءة خمرًا. لا يسمعون في هذه الجنة باطلا من القول، ولا يكذب بعضهم بعضًا.",
    "sentences": [
     "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga.",
-    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
+    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
     "Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain."
    ],
-   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
+   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
    "backSentences": [
     "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise.",
-    "Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine.",
+    "Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine.",
     "They hear in this Paradise no false speech, nor do some of them belie others."
    ],
-   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
+   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
    "glossaryTerms": [
     "m.jannah",
     "m.rabb"
@@ -2456,16 +2456,16 @@
    "ar": "إن للذين يخافون ربهم ويعملون صالحًا، فوزًا بدخولهم الجنة. إن لهم بساتين عظيمة وأعنابًا، ولهم زوجات حديثات السن، نواهد مستويات في سن واحدة، ولهم كأس مملوءة خمرًا. لا يسمعون في هذه الجنة باطلا من القول، ولا يكذب بعضهم بعضًا.",
    "sentences": [
     "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga.",
-    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
+    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
     "Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain."
    ],
-   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
+   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
    "backSentences": [
     "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise.",
-    "Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine.",
+    "Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine.",
     "They hear in this Paradise no false speech, nor do some of them belie others."
    ],
-   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
+   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
    "glossaryTerms": [
     "m.jannah",
     "m.rabb"
@@ -2480,16 +2480,16 @@
    "ar": "إن للذين يخافون ربهم ويعملون صالحًا، فوزًا بدخولهم الجنة. إن لهم بساتين عظيمة وأعنابًا، ولهم زوجات حديثات السن، نواهد مستويات في سن واحدة، ولهم كأس مملوءة خمرًا. لا يسمعون في هذه الجنة باطلا من القول، ولا يكذب بعضهم بعضًا.",
    "sentences": [
     "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga.",
-    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
+    "Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak.",
     "Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain."
    ],
-   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang montok, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
+   "text": "Sesungguhnya bagi orang-orang yang takut kepada Tuhan mereka dan beramal soleh ada kemenangan dengan masuk ke dalam syurga. Sesungguhnya bagi mereka kebun-kebun yang besar dan anggur, dan bagi mereka isteri-isteri yang muda belia, yang buah dadanya baru mekar, sebaya umurnya, dan bagi mereka gelas yang penuh berisi arak. Mereka tidak mendengar di dalam syurga ini perkataan yang batil, dan tidak pula sebahagian mereka mendustakan sebahagian yang lain.",
    "backSentences": [
     "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise.",
-    "Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine.",
+    "Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine.",
     "They hear in this Paradise no false speech, nor do some of them belie others."
    ],
-   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, full-bosomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
+   "backTranslation": "Truly for those who fear their Lord and do righteous deeds there is triumph in entering Paradise. Truly for them are great gardens and grapes, and for them are young wives, whose breasts have newly blossomed, of equal age, and for them is a cup full of wine. They hear in this Paradise no false speech, nor do some of them belie others.",
    "glossaryTerms": [
     "m.jannah",
     "m.rabb"
