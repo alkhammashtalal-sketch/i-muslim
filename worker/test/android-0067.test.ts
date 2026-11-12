@@ -94,7 +94,8 @@ describe('2. «أذكار المواقف» opened by itself in Android', () => {
     const m = read('web/src/v2/daily/mawaqif/Mawaqif.tsx')
     expect(m).toContain("if (r.page === 'auto') return isAndroid() ? <AutoAndroid /> : <Auto />")
     expect(m).toContain('{isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}')
-    expect(m).toContain('<span>{isAndroid() ? ANDROID[lang].autoSub : s.autoSub}</span>')
+    // The situations' grid moved into the one adhkar page (ب10): web/src/v2/daily/mawaqif/MawaqifTiles.tsx.
+    expect(read('web/src/v2/daily/mawaqif/MawaqifTiles.tsx')).toContain('<span>{isAndroid() ? ANDROID[lang].autoSub : s.autoSub}</span>')
     const { ANDROID } = await import('../../web/src/native/android/strings')
     for (const l of LANGS) {
       const s = ANDROID[l]
