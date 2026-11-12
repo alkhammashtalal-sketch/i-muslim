@@ -406,7 +406,7 @@ export async function muyassarContext(lang) {
   }
   const { scopeOf } = await import('./muyassar-scope.mjs')
   const s = await scopeOf(lang)
-  return { gl: glossaryOf(lang), source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set(s.ids) }
+  return { gl: glossaryOf(lang), source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
 }
 
 /** Check data/method2/muyassar/<lang>.json for each language that has one. */

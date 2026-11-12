@@ -348,6 +348,34 @@ export async function audit(opts = {}) {
       if (SAADI_CFG[r.lang]?.key === r.source_key && !SAADI_CFG[r.lang].held && nonEmpty(r.text)) (saadiOf[r.lang] ??= new Set()).add(`${r.sura}:${r.aya}`)
     }
   else if (Object.keys(SAADI_CFG).length) T.notes.push('tafsir: data/processed/saadi-translations.jsonl absent; al-Saʿdi in the languages not counted')
+  /** The ayat ("sura:aya") of a QuranEnc al-Mukhtasar folder, or null when it is absent. */
+  const mokSet = (key) => {
+    const dir = path.join(MOK, key)
+    if (!has(dir)) return null
+    const out = new Set()
+    for (const f of fs.readdirSync(dir).filter((x) => /^\d{1,3}\.json$/.test(x)))
+      for (const a of readJson(path.join(dir, f)).result ?? []) if (nonEmpty(a.translation)) out.add(`${a.sura}:${a.aya}`)
+    return out
+  }
+  // Item A1 (decision 28): the reviewed translation of al-Muyassar by method 2 (web/public/explain/<lang>/<S>_<A>.json,
+  // label `reviewed-mt`, read by web/src/quran/reviewed.ts) shows in the tafsir's place after al-Saʿdi and the footnotes
+  // (web/src/quran/tafsir-place.ts), and not at all where al-Mukhtasar is: so it counts as a translated tafsir on the
+  // ayat that have none of the others, and only with text.
+  const EXPLAIN = P('web/public/explain')
+  const reviewedOf = (l) => {
+    const dir = path.join(EXPLAIN, l)
+    const out = new Set()
+    if (!has(dir)) return out
+    for (const f of fs.readdirSync(dir)) {
+      const m = /^(\d{1,3})_(\d{1,3})\.json$/.exec(f)
+      if (!m) continue
+      try {
+        const r = readJson(path.join(dir, f))
+        if (r.label === 'reviewed-mt' && nonEmpty(r.text)) out.add(`${+m[1]}:${+m[2]}`)
+      } catch {}
+    }
+    return out
+  }
   for (const l of NON_AR.filter((x) => x !== 'en')) {
     const key = servedOf[l]?.mukhtasar && entry[l].mokhtasar ? entry[l].mokhtasar : null
     let n = key ? (has(MOK) ? mokCount(key) : AYAT) : 0
@@ -362,9 +390,17 @@ export async function audit(opts = {}) {
     const sa = Math.min(AYAT - n, sd.size)
     const f = Math.min(AYAT - n - sa, [...new Set([...(own ?? []), ...(other ?? [])])].filter((x) => !sd.has(x)).length)
     if (fkey && own === null) T.notes.push(`tafsir: data/raw/quranenc/${fkey} absent; its footnotes not counted`)
+    // the reviewed al-Muyassar (method 2) on the ayat none of the others covers (its place is after the footnotes)
+    let rv = 0
+    if (!key || (has(MOK) && n < AYAT)) {
+      const covered = new Set([...sd, ...(own ?? []), ...(other ?? []), ...(key && has(MOK) ? (mokSet(key) ?? []) : [])])
+      for (const a of reviewedOf(l)) if (!covered.has(a)) rv++
+      rv = Math.min(AYAT - n - sa - f, rv)
+    }
     T.add(l, 'tafsir', 'saadi', 'human', sa)
     T.add(l, 'tafsir', 'footnotes', 'human', f)
-    T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - sa - f)
+    T.add(l, 'tafsir', 'reviewed', 'machine', rv)
+    T.add(l, 'tafsir', 'mukhtasar', 'englishOnly', AYAT - n - sa - f - rv)
   }
   if (!has(MOK)) T.notes.push('tafsir: data/raw/quranenc-mokhtasar absent; al-Mukhtasar counted whole where data/served-langs.json has it')
 
