@@ -2022,7 +2022,10 @@
   "wordsPending": "Wartet auf die Quelle",
   "wordsNote": "Unter jedem Wort seine Bedeutung in Ihrer Sprache, dann die Bedeutung des ganzen Verses aus der anerkannten Übersetzung.",
   "close": "Schließen",
-  "tasbihUnit": "{n} Tasbih"
+  "tasbihUnit": "{n} Tasbih",
+  "hisnLabel": "Bedeutung des Dhikr",
+  "hisnBook": "Die Festung des Muslims",
+  "humanTr": "Von Menschen übersetzt"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Prüfen Sie Ihr Verständnis",
@@ -2408,7 +2411,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Foto: die Niederwerfung auf den sieben Körperteilen",
   "sources.photo-lesson-prayer-sujud.take": "Ein echtes Foto unter den Schritten „Niederwerfung“ in der Lektion zum Gebet, auf den sich Niederwerfenden zugeschnitten",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, über Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, über Wikimedia Commons",
+  "sources.islamhouse.take": "Die Festung des Muslims in Ihrer Sprache, von Menschen übersetzt: die Bedeutung jedes Dhikr unter seinem arabischen Text, wo seine Worte mit unseren übereinstimmen",
+  "sources.islamhouse.terms": "Ihre schriftliche Richtlinie erlaubt die Weiterveröffentlichung, auch in Apps, ohne vorherige Erlaubnis, unter Bedingungen, darunter: der Text bleibt unverändert; die Quelle wird mit Übersetzer oder Verlag genannt; die Version wird bewahrt und aktualisiert; und keine unpassende Werbung neben Koran und Hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Quellen und Dank",

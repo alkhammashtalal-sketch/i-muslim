@@ -1910,7 +1910,10 @@
   "wordsPending": "در انتظار منبع",
   "wordsNote": "زیر هر واژه معنایش به زبان شما، سپس معنای کل آیه از ترجمهٔ معتبر.",
   "close": "بستن",
-  "tasbihUnit": "{n} تسبیح"
+  "tasbihUnit": "{n} تسبیح",
+  "hisnLabel": "معنای ذکر",
+  "hisnBook": "حصن المسلم",
+  "humanTr": "ترجمهٔ انسانی"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "فهم خود را بسنجید",
@@ -2296,7 +2299,9 @@
   "sources.photo-lesson-prayer-sujud.name": "عکس: سجده بر هفت عضو",
   "sources.photo-lesson-prayer-sujud.take": "عکسی واقعی زیر دو گام «سجده» در درس نماز، بریده‌شده تا سجده‌کننده",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih، CC BY-SA 4.0، از طریق Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih، CC BY-SA 4.0، از طریق Wikimedia Commons",
+  "sources.islamhouse.take": "حصن المسلم به زبان شما، با ترجمهٔ انسانی: معنای هر ذکر زیر متن عربی آن، هرجا که الفاظش با الفاظ ما یکی باشد",
+  "sources.islamhouse.terms": "سیاست مکتوب آنان بازنشر و استفاده در برنامه‌ها را بدون اجازهٔ پیشین روا می‌دارد، با شرایطی، از جمله: متن تغییر نکند؛ منبع همراه با مترجم یا ناشر ذکر شود؛ نسخه حفظ و به‌روز شود؛ و تبلیغ نامناسب کنار قرآن و حدیث نباشد."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "منابع و سپاس",

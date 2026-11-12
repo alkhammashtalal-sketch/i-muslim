@@ -2004,7 +2004,10 @@
   "pageN": "Pahina {n}",
   "wordsPending": "Naghihintay sa pinagmulan",
   "wordsNote": "Sa ilalim ng bawat salita ang kahulugan nito sa wika mo, saka ang kahulugan ng buong talata mula sa aprubadong salin.",
-  "close": "Isara"
+  "close": "Isara",
+  "hisnLabel": "Kahulugan ng dhikr",
+  "hisnBook": "Hisnul Muslim",
+  "humanTr": "Isinalin ng mga tao"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",
@@ -2390,7 +2393,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Larawan: pagpapatirapa sa pitong bahagi",
   "sources.photo-lesson-prayer-sujud.take": "Isang totoong larawan sa ilalim ng mga hakbang na «Pagpapatirapa» sa aralin sa ṣalāh, pinutol hanggang sa lalaking nagpapatirapa",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, sa pamamagitan ng Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, sa pamamagitan ng Wikimedia Commons",
+  "sources.islamhouse.take": "Ang Hisnul Muslim sa iyong wika, isinalin ng mga tao: ang kahulugan ng bawat dhikr sa ilalim ng tekstong Arabe nito, kung saan tumutugma ang mga salita nito sa amin",
+  "sources.islamhouse.terms": "Pinapayagan ng kanilang nakasulat na patakaran ang muling paglalathala, pati sa mga app, nang walang paunang pahintulot, sa ilang kondisyon, kabilang ang: hindi binabago ang teksto; binabanggit ang pinagmulan kasama ang tagasalin o tagapaglathala; iniingatan at ina-update ang bersyon; at walang di-angkop na patalastas sa tabi ng Qur’an at hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Mga sanggunian at pasasalamat",

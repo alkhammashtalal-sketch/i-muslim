@@ -66,6 +66,35 @@
   line-height: 2.1;
   color: var(--text);
 }
+/* Decision 15 of 1.3: the dhikr's meaning from Hisn al-Muslim (IslamHouse) under its Arabic: a small label with the
+ * human mark, the translation, and the credit line linking the book's page. */
+.dhikr-hisn {
+  margin: 0 4px 10px;
+}
+.dhikr-hisn .lbl {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.dhikr-hisn .txt {
+  margin: 2px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+.dhikr-hisn .src {
+  margin: 4px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.dhikr-hisn .src a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gold-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 /* Under the box (0049-add2): the source line that never folds, then «الحديث كاملًا», the hadith opening under it. */
 .dhikr-src {
   display: flex;

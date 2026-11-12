@@ -1911,7 +1911,10 @@
   "pageN": "ገጽ {n}",
   "wordsPending": "ምንጩን እየጠበቀ ነው",
   "wordsNote": "ከእያንዳንዱ ቃል ሥር ትርጉሙ በቋንቋዎ፣ ከዚያም ከተረጋገጠው ትርጉም የሙሉው አንቀጽ ትርጉም።",
-  "close": "ዝጋ"
+  "close": "ዝጋ",
+  "hisnLabel": "የዚክሩ ትርጉም",
+  "hisnBook": "ሒስኑል ሙስሊም",
+  "humanTr": "በሰዎች የተተረጎመ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",
@@ -2297,7 +2300,9 @@
   "sources.photo-lesson-prayer-sujud.name": "ምስል፦ በሰባቱ አካላት ላይ ሱጁድ",
   "sources.photo-lesson-prayer-sujud.take": "በሶላት ትምህርት ውስጥ ከ«ሱጁድ» ደረጃ ሥር ያለ እውነተኛ ምስል፣ እስከ ሰጋጁ ተቆርጦ",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih፣ CC BY-SA 4.0፣ Wikimedia Commons በኩል"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih፣ CC BY-SA 4.0፣ Wikimedia Commons በኩል",
+  "sources.islamhouse.take": "ሒስኑል ሙስሊም በቋንቋዎ፣ በሰዎች የተተረጎመ፦ የእያንዳንዱ ዚክር ትርጉም ከዐረብኛው በታች፣ ቃሉ ከእኛ ጋር በሚገጥምበት",
+  "sources.islamhouse.terms": "የጽሑፍ ፖሊሲያቸው ያለ ቅድመ ፈቃድ እንደገና ማተምንና በመተግበሪያዎች መጠቀምን ይፈቅዳል፤ በሁኔታዎች፦ ጽሑፉ አይቀየርም፤ ምንጩ ከተርጓሚው ወይም ከአሳታሚው ጋር ይጠቀሳል፤ እትሙ ይጠበቃል ይታደሳልም፤ ከቁርኣንና ከሐዲስ አጠገብ ያልተገቡ ማስታወቂያዎች አይቀመጡም።"
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "ምንጮችና ምስጋና",

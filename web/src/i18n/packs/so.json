@@ -1955,7 +1955,10 @@
   "wordsPending": "Isha ayaa la sugayaa",
   "wordsNote": "Eray kasta hoostiisa macnihiisa luqaddaada, kadib macnaha aayadda oo dhan ee turjumaadda la ansixiyay.",
   "close": "Xir",
-  "tasbihUnit": "{n} tasbiix"
+  "tasbihUnit": "{n} tasbiix",
+  "hisnLabel": "Macnaha dikriga",
+  "hisnBook": "Xisnul Muslim",
+  "humanTr": "Waxa dad tarjumay"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",
@@ -2341,7 +2344,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Sawir: sujuudda toddobada xubnood",
   "sources.photo-lesson-prayer-sujud.take": "Sawir dhab ah oo ku hoos jira tallaabooyinka «Sujuud» ee casharka salaadda, oo la jaray ilaa qofka sujuudaya",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, iyadoo loo marayo Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, iyadoo loo marayo Wikimedia Commons",
+  "sources.islamhouse.take": "Xisnul Muslim oo luqaddaada ah, oo dad tarjumeen: macnaha dikri kasta oo hoos yimaada qoraalkiisa Carabiga, meesha erayadiisu ay la mid yihiin kuwayaga",
+  "sources.islamhouse.terms": "Siyaasaddooda qoran waxay oggolaanaysaa dib-u-daabacaad, xataa barnaamijyada, iyada oo aan oggolaansho hore loo baahnayn, shuruudo la socda, oo ay ka mid yihiin: qoraalka lama beddelo; isha waxaa lagu xusaa turjumaha ama daabacaha; nuqulka waa la ilaaliyaa oo la cusboonaysiiyaa; xayaysiis aan habboonayna laguma dhejiyo Qur’aanka iyo xadiiska agtooda."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Ilaha iyo mahadnaqa",

@@ -1990,7 +1990,10 @@
   "pageN": "Oju-iwe {n}",
   "wordsPending": "A n duro de orisun naa",
   "wordsNote": "Labẹ ọrọ kọọkan itumọ rẹ ni ede yin, lẹyin naa itumọ gbogbo aaya naa lati inu itumọ ti a fọwọsi.",
-  "close": "Pa a de"
+  "close": "Pa a de",
+  "hisnLabel": "Ìtumọ̀ àdúà náà",
+  "hisnBook": "Hisnul Muslim",
+  "humanTr": "Ìtumọ̀ ènìyàn"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",
@@ -2373,7 +2376,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Aworan: iforikanlẹ lori awọn ẹya ara meje",
   "sources.photo-lesson-prayer-sujud.take": "Aworan gidi labẹ awọn igbesẹ «Iforikanlẹ» ninu ẹkọ irun, ti a ge ku si ọkunrin ti o n forikanlẹ",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, nipasẹ Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, nipasẹ Wikimedia Commons",
+  "sources.islamhouse.take": "Hisnul Muslim ní èdè rẹ, tí àwọn ènìyàn túmọ̀: ìtumọ̀ àdúà kọ̀ọ̀kan lábẹ́ ọ̀rọ̀ Lárúbáwá rẹ̀, níbi tí ọ̀rọ̀ rẹ̀ bá bá tiwa mu",
+  "sources.islamhouse.terms": "Ìlànà wọn tí wọ́n kọ sílẹ̀ fàyè gba títẹ̀jáde lẹ́ẹ̀kan sí i, títí kan nínú àwọn áàpù, láìsí ìyọ̀ǹda ṣáájú, pẹ̀lú àwọn májẹ̀mú, lára wọn: a kò ní yí ọ̀rọ̀ náà padà; a ó dárúkọ orísun pẹ̀lú olùtúmọ̀ tàbí olùtẹ̀jáde; a ó pa ẹ̀dà mọ́, a ó sì máa ṣe ìmúdójúìwọ̀n rẹ̀; kò sì ní sí ìpolówó tí kò yẹ lẹ́gbẹ̀ẹ́ Al-Ƙur’ān àti hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Awọn orisun ati ọpẹ",

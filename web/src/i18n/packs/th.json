@@ -1905,7 +1905,10 @@
   "pageN": "หน้า {n}",
   "wordsPending": "รอแหล่งที่มา",
   "wordsNote": "ใต้แต่ละคำมีความหมายในภาษาของคุณ ตามด้วยความหมายของทั้งอายะฮ์จากคำแปลที่ได้รับการรับรอง",
-  "close": "ปิด"
+  "close": "ปิด",
+  "hisnLabel": "ความหมายของซิกิร",
+  "hisnBook": "หิศนุลมุสลิม",
+  "humanTr": "แปลโดยคน"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",
@@ -2288,7 +2291,9 @@
   "sources.photo-lesson-prayer-sujud.name": "ภาพ: การสุญูดบนอวัยวะทั้งเจ็ด",
   "sources.photo-lesson-prayer-sujud.take": "ภาพจริงใต้ขั้นตอน «สุญูด» ในบทเรียนละหมาด ตัดเหลือผู้ที่กำลังสุญูด",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0 ผ่าน Wikimedia Commons"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0 ผ่าน Wikimedia Commons",
+  "sources.islamhouse.take": "หิศนุลมุสลิมในภาษาของคุณ แปลโดยคน: ความหมายของซิกิรแต่ละบทใต้ตัวบทภาษาอาหรับ ในที่ที่ถ้อยคำตรงกับของเรา",
+  "sources.islamhouse.terms": "นโยบายที่เป็นลายลักษณ์อักษรของพวกเขาอนุญาตให้เผยแพร่ซ้ำ รวมถึงในแอป โดยไม่ต้องขออนุญาตก่อน ภายใต้เงื่อนไข ได้แก่ ไม่เปลี่ยนแปลงตัวบท ระบุแหล่งที่มาพร้อมผู้แปลหรือผู้จัดพิมพ์ เก็บรักษาและปรับปรุงฉบับ และไม่มีโฆษณาที่ไม่เหมาะสมข้างอัลกุรอานและหะดีษ"
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "แหล่งที่มาและคำขอบคุณ",

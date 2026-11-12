@@ -1917,7 +1917,10 @@
   "wordsPending": "Манбани кутмоқда",
   "wordsNote": "Ҳар бир сўз остида унинг сизнинг тилингиздаги маъноси, сўнг ишончли таржимадан бутун оятнинг маъноси.",
   "close": "Ёпиш",
-  "tasbihUnit": "{n} тасбеҳ"
+  "tasbihUnit": "{n} тасбеҳ",
+  "hisnLabel": "Зикрнинг маъноси",
+  "hisnBook": "Мусулмон қўрғони",
+  "humanTr": "Одамлар таржимаси"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Тушунганингизни текширинг",
@@ -2303,7 +2306,9 @@
   "sources.photo-lesson-prayer-sujud.name": "Сурат: етти аъзо билан сажда",
   "sources.photo-lesson-prayer-sujud.take": "Намоз дарсидаги «Сажда» қадамлари остидаги ҳақиқий сурат, сажда қилаётган кишигача кесилган",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons орқали"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons орқали",
+  "sources.islamhouse.take": "Мусулмон қўрғони тилингизда, одамлар таржимасида: сўзлари бизникига мос келган ҳар бир зикрнинг маъноси унинг арабча матни остида",
+  "sources.islamhouse.terms": "Ёзма сиёсатлари олдиндан рухсатсиз, иловаларда ҳам, қайта нашр қилишга шартлар билан рухсат беради, жумладан: матн ўзгартирилмайди; манба таржимон ёки ноширга қўшиб кўрсатилади; нашр сақланади ва янгиланади; Қуръон ва ҳадис ёнида номуносиб реклама бўлмайди."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "Манбалар ва ташаккур",

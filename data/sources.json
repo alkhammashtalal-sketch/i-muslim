@@ -392,6 +392,39 @@
    "site": "https://hadeethenc.com/"
   },
   {
+   "id": "islamhouse",
+   "group": "hadith",
+   "name": "IslamHouse.com",
+   "take": {
+    "ar": "حصن المسلم بلغتك، بترجمة بشرية: معنى كل ذكر تحت نصه العربي، حيث طابق لفظه لفظنا",
+    "en": "Hisn al-Muslim in your language, translated by people: each dhikr’s meaning under its Arabic, where its words match ours",
+    "ur": "آپ کی زبان میں حصن المسلم، انسانی ترجمہ: ہر ذکر کا معنی اس کے عربی متن کے نیچے، جہاں اس کے الفاظ ہمارے الفاظ سے ملیں",
+    "id": "Hisnul Muslim dalam bahasa Anda, diterjemahkan oleh manusia: makna setiap zikir di bawah teks Arabnya, bila lafaznya sama dengan lafaz kami",
+    "ms": "Hisnul Muslim dalam bahasa anda, diterjemahkan oleh manusia: makna setiap zikir di bawah teks Arabnya, apabila lafaznya sama dengan lafaz kami",
+    "tr": "Kendi dilinizde, insan çevirisiyle Hısnu’l-Müslim: lafzı bizimkiyle örtüşen her zikrin anlamı, Arapça metninin altında",
+    "fr": "La Citadelle du musulman dans votre langue, traduite par des personnes : le sens de chaque dhikr sous son texte arabe, là où ses mots correspondent aux nôtres",
+    "es": "La fortaleza del musulmán en tu idioma, traducida por personas: el significado de cada dhikr bajo su texto árabe, donde sus palabras coinciden con las nuestras",
+    "bn": "আপনার ভাষায় হিসনুল মুসলিম, মানুষের অনুবাদ: প্রতিটি যিকিরের অর্থ তার আরবি পাঠের নিচে, যেখানে তার শব্দ আমাদের শব্দের সাথে মেলে",
+    "hi": "आपकी भाषा में हिस्नुल मुस्लिम, लोगों द्वारा अनुवादित: हर ज़िक्र का अर्थ उसके अरबी पाठ के नीचे, जहाँ उसके शब्द हमारे शब्दों से मिलें"
+   },
+   "terms": {
+    "ar": "سياستهم المكتوبة تبيح إعادة النشر والاستعمال في التطبيقات بلا إذن مسبق، بشروط، منها: لا يُغيَّر النص؛ ويُذكر المصدر مع المترجم أو الناشر؛ ويُحفظ الإصدار ويُحدَّث؛ ولا إعلانات لا تليق بجانب القرآن والحديث.",
+    "en": "Their written policy allows republishing, also in apps, without prior permission, on conditions, among them: the text unchanged; the source named with the translator or publisher; the version kept and updated; and no unfitting advertisements beside the Quran and hadith.",
+    "ur": "ان کی تحریری پالیسی پیشگی اجازت کے بغیر دوبارہ اشاعت اور ایپس میں استعمال کی اجازت دیتی ہے، شرائط کے ساتھ، جن میں: متن میں کوئی تبدیلی نہیں؛ ماخذ کا ذکر مترجم یا ناشر کے ساتھ؛ ورژن محفوظ اور تازہ رکھنا؛ اور قرآن و حدیث کے ساتھ نامناسب اشتہارات نہیں۔",
+    "id": "Kebijakan tertulis mereka membolehkan penerbitan ulang, juga di aplikasi, tanpa izin sebelumnya, dengan syarat, di antaranya: teks tidak diubah; sumber disebut bersama penerjemah atau penerbit; versi disimpan dan diperbarui; dan tanpa iklan yang tidak pantas di samping Al-Qur’an dan hadis.",
+    "ms": "Dasar bertulis mereka membenarkan penerbitan semula, juga dalam aplikasi, tanpa izin terlebih dahulu, dengan syarat, antaranya: teks tidak diubah; sumber disebut bersama penterjemah atau penerbit; versi disimpan dan dikemas kini; dan tiada iklan yang tidak sesuai di samping al-Quran dan hadis.",
+    "tr": "Yazılı politikaları, önceden izin almadan, uygulamalarda da yeniden yayımlamaya şartlarla izin verir; bunlardan bazıları: metin değiştirilmez; kaynak, mütercim veya yayıncıyla birlikte belirtilir; sürüm korunur ve güncellenir; Kur’an ve hadisin yanında uygunsuz reklam olmaz.",
+    "fr": "Leur politique écrite permet de republier, y compris dans des applications, sans autorisation préalable, à des conditions, dont : le texte inchangé ; la source citée avec le traducteur ou l’éditeur ; la version conservée et mise à jour ; et aucune publicité inconvenante à côté du Coran et du hadith.",
+    "es": "Su política escrita permite republicar, también en aplicaciones, sin permiso previo, con condiciones, entre ellas: el texto sin cambios; la fuente citada con el traductor o el editor; la versión conservada y actualizada; y ningún anuncio inapropiado junto al Corán y el hadiz.",
+    "bn": "তাদের লিখিত নীতি পূর্বানুমতি ছাড়াই পুনঃপ্রকাশ ও অ্যাপে ব্যবহারের অনুমতি দেয়, কিছু শর্তে, যেমন: পাঠে কোনো পরিবর্তন নয়; অনুবাদক বা প্রকাশকসহ উৎসের উল্লেখ; সংস্করণ সংরক্ষণ ও হালনাগাদ; এবং কুরআন ও হাদীসের পাশে অনুপযুক্ত বিজ্ঞাপন নয়।",
+    "hi": "उनकी लिखित नीति पूर्व अनुमति के बिना पुनः प्रकाशन और ऐप में उपयोग की अनुमति देती है, कुछ शर्तों पर, जैसे: पाठ में कोई बदलाव नहीं; अनुवादक या प्रकाशक के साथ स्रोत का उल्लेख; संस्करण सुरक्षित और अद्यतन; और क़ुरआन और हदीस के पास अनुचित विज्ञापन नहीं।"
+   },
+   "termsUrl": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+   "versions": { "az": "2019-02-05", "bs": "2019-02-05", "fa": "2019-02-05", "fr": "fr24v5.0 - 04/10/2026", "ha": "2019-02-05", "it": "2020-05-28", "ru": "ru24v5.0 - 08/09/2026", "th": "2019-02-05", "tr": "2019-02-05", "uz": "2026-11-07" },
+   "fetched": ["2026-11-12"],
+   "site": "https://islamhouse.com/"
+  },
+  {
    "id": "shamela",
    "group": "aqeedah",
    "name": { "ar": "المكتبة الشاملة", "en": "al-Maktaba al-Shamela", "ur": "المکتبۃ الشاملۃ", "id": "al-Maktabah asy-Syamilah", "ms": "al-Maktabah asy-Syamilah", "tr": "el-Mektebetü’ş-Şâmile", "fr": "al-Maktaba ash-Shamila", "es": "al-Maktaba ash-Shamila", "bn": "আল-মাকতাবা আশ-শামেলা", "hi": "अल-मकतबा अश-शामिला" },

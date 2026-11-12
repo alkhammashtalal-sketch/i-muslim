@@ -16,6 +16,7 @@ import { ADHKAR_SECTIONS, isSection, sectionItems, sectionsShown, situation, typ
 import { fill } from '../strings-tools'
 import { buzz } from '../../../native/haptics'
 import { QuranBox } from './QuranBox'
+import { HisnMeaning, useHisn, type HisnFile } from './hisn'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isNightDhikr, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 
 export { CATS }
@@ -50,7 +51,7 @@ function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
  *  a box, the list's segments of the hadith's own text in their order (3008's morning built from them by the
  *  replacements its text and explanation name, 0049-add1 أ), or the ayat when the dhikr is reading the Quran (0049-add1
  *  ب). The hadith follows whole. */
-function SayBox({ h, part }: { h: AdhkarItem; part: AdhkarPart }) {
+function SayBox({ h, part, hisn }: { h: AdhkarItem; part: AdhkarPart; hisn: HisnFile | null }) {
   const { s, num } = useTools()
   if (!h.box.length && !h.quran) return null
   const n = h.count?.n
@@ -76,6 +77,8 @@ function SayBox({ h, part }: { h: AdhkarItem; part: AdhkarPart }) {
           ({boxText(h.box)})
         </p>
       )}
+      {/* Decision 15 of 1.3: the box's meaning from Hisn al-Muslim, in the reader's language, where it matched. */}
+      {!h.quran && <HisnMeaning file={hisn} k={`${part}:${h.id}`} />}
       {/* 0072-add79 §1: the narration whose wording the box takes, with its page. */}
       {h.wording && (
         <p className="dhikr-wording" data-testid={`wording-${h.id}`}>
@@ -205,6 +208,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
   const { content } = useI18n()
   const trFile = useMawaqifTr(content)
   const m2 = useMethod2(content)
+  const hisn = useHisn()
   const opened = new URLSearchParams(location.search).get('hadith')
   return (
     <>
@@ -228,6 +232,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>
                   <Words item={it} id={`adhkar-${id}`} open="(" close=")" boxClass="dhikr-words" textClass="dhikr-box" />
+                  <HisnMeaning file={hisn} k={`mq:${id}`} />
                   {it.note && (
                     <p className="mq-note" lang="ar" dir="rtl">
                       {it.note}
@@ -251,6 +256,7 @@ export function Adhkar() {
   const { content } = useI18n()
   // the reviewed method 2 line where HadeethEnc's row gives no grade or takhrij (add-on 0072-add163 §ب)
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
+  const hisn = useHisn()
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCat] = useState<AdhkarChip | AdhkarSection>(() => {
     const asked = new URLSearchParams(location.search).get('part')
@@ -321,7 +327,7 @@ export function Adhkar() {
                   labelled={!!(h as AdhkarItem).box.length && !(h as AdhkarItem).quran}
                   label={fill(s.hadithNo, { n: num(Number(h.id)) })}
                   open={opened === h.id}
-                  head={<SayBox h={h as AdhkarItem} part={part} />}
+                  head={<SayBox h={h as AdhkarItem} part={part} hisn={hisn} />}
                   grade={h.grade}
                   tier={h.tier}
                   attribution={h.attribution}
@@ -338,7 +344,10 @@ export function Adhkar() {
               ) : (
                 <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
                   <HadithTitle h={h} id={`adhkar-${h.id}`} />
-                  <HadithBlock h={h} trGrade>{h.count && <Counter key={h.id} h={h} part={null} />}</HadithBlock>
+                  <HadithBlock h={h} trGrade>
+                    {(h.highlights?.length ?? 0) > 0 && <HisnMeaning file={hisn} k={h.id} />}
+                    {h.count && <Counter key={h.id} h={h} part={null} />}
+                  </HadithBlock>
                 </section>
               )}
             </Fragment>

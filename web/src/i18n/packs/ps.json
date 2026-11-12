@@ -1911,7 +1911,10 @@
   "wordsPending": "سرچینې ته په تمه",
   "wordsNote": "د هرې کلمې لاندې په ستاسو ژبه د هغې مانا، بیا له منل شوې ژباړې د ټول آیت مانا.",
   "close": "بندول",
-  "tasbihUnit": "{n} تسبیح"
+  "tasbihUnit": "{n} تسبیح",
+  "hisnLabel": "د ذکر مانا",
+  "hisnBook": "حصن المسلم",
+  "humanTr": "د خلکو ژباړه"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",
@@ -2297,7 +2300,9 @@
   "sources.photo-lesson-prayer-sujud.name": "انځور: پر اوو غړو سجده",
   "sources.photo-lesson-prayer-sujud.take": "یو ریښتینی انځور د لمانځه په درس کې د «سجده» د دوو ګامونو لاندې، تر سجده کوونکي پرې شوی",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
-  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih، CC BY-SA 4.0، د Wikimedia Commons له لارې"
+  "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih، CC BY-SA 4.0، د Wikimedia Commons له لارې",
+  "sources.islamhouse.take": "حصن المسلم ستاسو په ژبه، د خلکو ژباړه: د هر ذکر مانا د هغه د عربي متن لاندې، چېرې چې یې الفاظ زموږ له الفاظو سره سمون ولري",
+  "sources.islamhouse.terms": "د دوی لیکلې پالیسي له مخکینۍ اجازې پرته بیا خپرول او په اپلیکېشنونو کې کارول روا ګڼي، په شرطونو، له هغو: متن نه بدلېږي؛ سرچینه له ژباړونکي یا خپرونکي سره یادېږي؛ نسخه ساتل کېږي او تازه کېږي؛ او د قرآن او حدیث تر څنګ ناوړه اعلانونه نه وي."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
   "title": "سرچینې او مننه",
