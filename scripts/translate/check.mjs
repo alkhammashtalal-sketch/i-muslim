@@ -258,8 +258,199 @@ function humanMeaning(lang, q) {
   return meaningCache.get(`${lang}|${q.sourceKey ?? ''}|${q.sura}:${q.aya}`) ?? ''
 }
 
+// --- Item A1 (decisions-1.3 #28): al-Tafsir al-Muyassar translated by method 2, data/method2/muyassar/<lang>.json ---
+// Each row: { id, ar, sentences, text, backSentences, backTranslation, glossaryTerms, termExceptions?, mark, label,
+// status, reviewer }. Checked:
+//   1. `ar` is the Muyassar of the ayah in data/processed/quran.jsonl, byte for byte; the ayah is in the batch's scope;
+//   2. the structural guard of the reviewed Muyassar (worker/src/explain.ts alignedCheck): one sentence per Arabic
+//      sentence (split after . ؛ ؟ !), none empty, each between a third and three times its Arabic sentence's length;
+//      the whole text between MUYASSAR_RATIO times the Arabic; in the language's script (Urdu: at least 80% Arabic
+//      script and no Latin letter at all; Malay, German, Portuguese: at least 80% Latin); no four consecutive words of
+//      the ayah's Arabic; sharing six words with its Sahih International meaning is a warning;
+//   3. every glossary term (the glossary's `muyassar` section) found in the Arabic is rendered by its form, unless the
+//      row names it in `termExceptions` with the reason; `glossaryTerms` lists exactly the terms rendered;
+//   4. an ayah the Muyassar quotes ({…}) is never translated: `humanQuotes` gives it by the human translation of its
+//      meaning in our data (the source the app shows for the language), verbatim and found there;
+//   5. no exclamation mark; a back-translation to English sentence by sentence; marked machine «ترجمة آلية», a draft
+//      with no reviewer (or reviewed with one).
+export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur']
+export const MUYASSAR_DIR = 'data/method2/muyassar'
+/** The whole translation against the whole Arabic, in characters (Arabic is written without its vowels). */
+export const MUYASSAR_RATIO = { ms: [0.8, 2.6], de: [0.8, 2.6], pt: [0.8, 2.6], ur: [0.7, 2.2] }
+/** al-Muyassar in sentences, as the app's guard splits it (worker/src/explain.ts splitSentences). */
+export const splitSentences = (text) => text.split(/(?<=[.؛؟!])\s+/u).map((s) => s.trim()).filter(Boolean)
+
+/** The glossary's Muyassar terms as termOccurrences reads them. */
+export const muyassarEntries = (gl) =>
+  Object.entries(gl.muyassar?.terms ?? {})
+    .map(([key, t]) => ({ key, kind: 'term', forms: [t.ar, ...(t.arForms ?? [])], render: t.render, alt: t.forms ?? [] }))
+    .sort((a, b) => Math.max(...b.forms.map((f) => stripMarks(f).length)) - Math.max(...a.forms.map((f) => stripMarks(f).length)))
+
+/** The terms the Arabic calls for: [{ keys, rendered }] per occurrence, given the translation. */
+export function muyassarTerms(ar, text, entries) {
+  return termOccurrences(ar, entries).map((occ) => ({ keys: occ.map((e) => e.key), rendered: occ.filter((e) => hasRendering(text, e)).map((e) => e.key) }))
+}
+/** `glossaryTerms` of a row: the terms found in the Arabic and rendered in the translation, sorted. */
+export const muyassarGlossaryTerms = (ar, text, entries) => [...new Set(muyassarTerms(ar, text, entries).flatMap((o) => o.rendered))].sort()
+
+let normalizeArabicFn = null
+async function normalizer() {
+  normalizeArabicFn ??= (await import(new URL('../../worker/src/lib/normalize.ts', import.meta.url).href)).normalizeArabic
+  return normalizeArabicFn
+}
+const words = (s) => s.toLowerCase().replace(/[[\]]/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
+
+/** The errors (and warnings) of one row. ctx: { gl, source(id) → Arabic Muyassar, ayah(id) → { ar, en }, scope: Set | null }. */
+export async function checkMuyassarRow(row, lang, ctx) {
+  const errors = []
+  const warnings = []
+  const where = `${lang} muyassar ${row?.id}`
+  const err = (m) => errors.push(`${where}: ${m}`)
+  const m = /^quran:(\d{1,3}):(\d{1,3})$/.exec(row?.id ?? '')
+  if (!m) return { errors: [`${where}: not an ayah id`], warnings }
+  const src = ctx.source(row.id)
+  if (typeof src !== 'string') err('no Muyassar for this ayah in data/processed/quran.jsonl')
+  else if (row.ar !== src) err('the Arabic is not the Muyassar of data/processed/quran.jsonl byte for byte')
+  if (ctx.scope && !ctx.scope.has(row.id)) err('not in the batch for this language (scripts/translate/muyassar-scope.mjs)')
+  const arS = splitSentences(row.ar ?? '')
+  const list = row.sentences
+  if (!Array.isArray(list) || !list.every((s) => typeof s === 'string')) return { errors: [...errors, `${where}: no sentences`], warnings }
+  // 2. the structural guard
+  if (list.length !== arS.length) err(`count_mismatch: ${list.length} for ${arS.length} Arabic sentences`)
+  else
+    for (let i = 0; i < list.length; i++) {
+      const t = list[i].trim()
+      if (!t) err(`empty_sentence: ${i + 1}`)
+      else if (t.length > 3 * arS[i].length || t.length < arS[i].length / 3) err(`length_ratio: sentence ${i + 1} (${t.length} for ${arS[i].length})`)
+    }
+  const text = list.map((s) => s.trim()).join(' ')
+  if (row.text !== text) err('text is not its sentences joined by a space')
+  const [lo, hi] = MUYASSAR_RATIO[lang] ?? [0.5, 3]
+  const ratio = text.length / Math.max(1, (row.ar ?? '').length)
+  if (ratio < lo || ratio > hi) err(`length ratio ${ratio.toFixed(2)} outside ${lo}–${hi}`)
+  const letters = (text.match(/\p{L}/gu) ?? []).length || 1
+  const share = (re) => (text.match(re) ?? []).length / letters
+  if (lang === 'ur') {
+    if (share(/\p{Script=Arabic}/gu) < 0.8) err('not_target_language: under 80% Arabic script')
+    const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
+    if (latin) err(`Latin letters in Urdu: ${latin.slice(0, 5).join(' ')}`)
+    if (/[٪٬]/.test(text)) err('odd_marks U+066A/U+066C')
+  } else if (share(/\p{Script=Latin}/gu) < 0.8) err('not_target_language: under 80% Latin script')
+  if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(text)) err('wrong_script')
+  const ay = ctx.ayah?.(row.id)
+  // the ayah, and any ayah the Muyassar quotes: no four consecutive words of them (the Arabic is never carried over)
+  const protectedTexts = [ay?.ar, ...[...(row.ar ?? '').matchAll(/\{([^}]*)\}|﴿([^﴾]*)﴾/g)].map((x) => x[1] ?? x[2])].filter(Boolean)
+  if (protectedTexts.length) {
+    const norm = await normalizer()
+    const out4 = ` ${norm(text)} `
+    outer: for (const p of protectedTexts) {
+      const w = norm(p).split(' ').filter(Boolean)
+      for (let i = 0; i + 4 <= w.length; i++)
+        if (out4.includes(` ${w.slice(i, i + 4).join(' ')} `)) {
+          err('copies_protected_text: four words of an ayah')
+          break outer
+        }
+    }
+  }
+  if (ay?.en) {
+    const mine = ` ${words(text).join(' ')} `
+    const w = words(ay.en)
+    for (let i = 0; i + 6 <= w.length; i++)
+      if (mine.includes(` ${w.slice(i, i + 6).join(' ')} `)) {
+        warnings.push(`${where}: shares six words with the Sahih International meaning: «${w.slice(i, i + 6).join(' ')}»`)
+        break
+      }
+  }
+  // 3. the glossary
+  const entries = muyassarEntries(ctx.gl)
+  if (!entries.length) err(`the glossary of ${lang} has no muyassar section`)
+  const exc = row.termExceptions ?? {}
+  const found = muyassarTerms(row.ar ?? '', text, entries)
+  for (const o of found)
+    if (!o.rendered.length && !o.keys.some((k) => typeof exc[k] === 'string' && exc[k].trim()))
+      err(`«${ctx.gl.muyassar.terms[o.keys[0]].ar}» is not rendered by the glossary's «${o.keys.map((k) => ctx.gl.muyassar.terms[k].render).join('» or «')}» (${o.keys.join(', ')}); or name it in termExceptions with the reason`)
+  for (const k of Object.keys(exc)) if (!found.some((o) => o.keys.includes(k))) err(`termExceptions names ${k}, which the Arabic does not have`)
+  const want = muyassarGlossaryTerms(row.ar ?? '', text, entries)
+  if (JSON.stringify([...(row.glossaryTerms ?? [])].sort()) !== JSON.stringify(want)) err(`glossaryTerms should be ${JSON.stringify(want)}`)
+  // an ayah the Muyassar quotes ({…} or ﴿…﴾) is never translated: it is given by the human translation of its meaning
+  // in our data (the source the app shows for the language), verbatim, with its reference
+  const quoted = [...(row.ar ?? '').matchAll(/\{[^}]*\}|﴿[^﴾]*﴾/g)].map((x) => x[0])
+  const hq = row.humanQuotes ?? []
+  if (quoted.length && hq.filter((q) => q.kind === 'ayah').length < quoted.length) err(`the Muyassar quotes ${quoted.length} ayah(s); each is given by its human translation in humanQuotes`)
+  const meaning = ctx.meaning ?? humanMeaning
+  for (const q of hq) {
+    if (q.kind !== 'ayah' || !q.text || !q.sourceKey || !(q.sura > 0) || !(q.aya > 0)) err('a humanQuotes entry is { kind: "ayah", sura, aya, ref, sourceKey, source, text }')
+    else {
+      if (!text.includes(q.text)) err(`the human translation of ${q.ref} is not in the translation verbatim`)
+      if (!meaning(lang, q).includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+    }
+  }
+  // 4. the rest
+  if ([...list, ...(row.backSentences ?? [])].some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
+  if (!Array.isArray(row.backSentences) || row.backSentences.length !== list.length || row.backSentences.some((s) => typeof s !== 'string' || !s.trim()))
+    err('backSentences: one English back-translation per sentence')
+  else if (row.backTranslation !== row.backSentences.map((s) => s.trim()).join(' ')) err('backTranslation is not its backSentences joined')
+  else if (/[\p{Script=Arabic}]/u.test(row.backTranslation.replace(/ﷺ/g, ''))) err('the back-translation has Arabic letters (it is English; ﷺ aside)')
+  if (row.mark !== 'machine' || row.label !== 'ترجمة آلية') err('not marked machine «ترجمة آلية»')
+  if (row.status === 'draft' ? row.reviewer !== null : row.status === 'reviewed' ? !row.reviewer : true) err(`status ${row.status} with reviewer ${row.reviewer}`)
+  return { errors, warnings }
+}
+
+/** The context from our data: the Muyassar and the ayah of each id, the glossary, the batch. */
+export async function muyassarContext(lang) {
+  const byId = new Map()
+  for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) {
+    if (!l.trim()) continue
+    const r = JSON.parse(l)
+    byId.set(r.id, r)
+  }
+  const { scopeOf } = await import('./muyassar-scope.mjs')
+  const s = await scopeOf(lang)
+  return { gl: glossaryOf(lang), source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set(s.ids) }
+}
+
+/** Check data/method2/muyassar/<lang>.json for each language that has one. */
+export async function checkMuyassar({ quiet = false, only = null, dir = P(MUYASSAR_DIR) } = {}) {
+  const errors = []
+  const warnings = []
+  const stats = {}
+  for (const lang of MUYASSAR_LANGS.filter((l) => !only || only.includes(l))) {
+    const f = path.join(dir, `${lang}.json`)
+    if (!fs.existsSync(f)) continue
+    const d = JSON.parse(fs.readFileSync(f, 'utf8'))
+    if (d.lang !== lang || d.set !== 'muyassar') errors.push(`${lang} muyassar: file header`)
+    const ctx = await muyassarContext(lang)
+    const seen = new Set()
+    let last = [0, 0]
+    for (const row of d.rows) {
+      if (seen.has(row.id)) errors.push(`${lang} muyassar: duplicate ${row.id}`)
+      seen.add(row.id)
+      const at = (row.id.match(/\d+/g) ?? []).map(Number)
+      if (at[0] < last[0] || (at[0] === last[0] && at[1] <= last[1])) errors.push(`${lang} muyassar ${row.id}: not in Mushaf order`)
+      last = at
+      const r = await checkMuyassarRow(row, lang, ctx)
+      errors.push(...r.errors)
+      warnings.push(...r.warnings)
+    }
+    stats[lang] = { rows: d.rows.length, planned: ctx.scope.size }
+  }
+  if (!quiet) {
+    for (const e of errors.slice(0, 60)) console.log('ERROR', e)
+    if (errors.length > 60) console.log(`… and ${errors.length - 60} more`)
+    for (const w of warnings.slice(0, 20)) console.log('warning', w)
+    console.log(errors.length ? `muyassar: ${errors.length} errors` : `muyassar ok: ${Object.entries(stats).map(([l, s]) => `${l} ${s.rows}/${s.planned}`).join(', ') || 'no file yet'}${warnings.length ? ` (${warnings.length} warnings)` : ''}`)
+  }
+  return { errors, warnings, stats }
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const only = process.argv.slice(2).filter((a) => !a.startsWith('--'))
-  const { errors } = await check({ quiet: process.argv.includes('--quiet'), only: only.length ? only : null })
-  process.exit(errors.length ? 1 : 0)
+  const quiet = process.argv.includes('--quiet')
+  if (process.argv.includes('--muyassar')) {
+    const { errors } = await checkMuyassar({ quiet, only: only.length ? only : null })
+    process.exit(errors.length ? 1 : 0)
+  }
+  const { errors } = await check({ quiet, only: only.length ? only : null })
+  const mu = await checkMuyassar({ quiet, only: only.length ? only : null })
+  process.exit(errors.length || mu.errors.length ? 1 : 0)
 }
