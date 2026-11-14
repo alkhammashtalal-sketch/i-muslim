@@ -7,6 +7,7 @@ import salaf from '../../data/salaf-daily.json' with { type: 'json' }
 import { DATA, namesRoute } from './names-stub'
 import { illCheck, type IllResult } from './cards-ill-check'
 import { workerRoutes } from './helpers/worker-data'
+import { noTip } from './helpers/no-tip'
 
 // Add-on 0072-add104 §1: the two illuminated designs Talal approved (r3's trials 1 and 3, «تذهيب» and «ورق الذهب») in
 // every set that has «اصنع كروت»: the ayah (short, Ayat al-Kursi, its meaning in English and Urdu, al-Saʿdi), the
@@ -234,6 +235,8 @@ test.describe('the illuminated designs in every set', () => {
   })
 
   test('the answer of «اسأل» (al-Kaaba) and the hadith of the pillars', async ({ page }) => {
+    // The answer's first-time tip (V2 c20) dims the page and takes the tap on «اصنع كروت»: not what this test is about.
+    await noTip(page)
     for (const [fx, q, name, label] of [
       [kaaba, 'لماذا يعبد المسلمون الكعبة؟', 'answer-kaaba-ar', 'جواب «اسأل»'],
       [arkan, 'ما أركان الإسلام؟', 'answer-arkan-ar', 'حديث في جواب'],
