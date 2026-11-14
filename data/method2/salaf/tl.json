@@ -1158,6 +1158,646 @@
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
+  },
+  {
+   "id": "salaf-38.topic",
+   "ar": "الأخوة",
+   "tr": "Kapatiran",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.text",
+   "ar": "أخ لك لقيك ذكرك حظك من الله خير لك من أخ كلما لقيك وضع في فيك دينارا",
+   "tr": "Ang isang kapatid na kapag nakatagpo ka ay nagpapaalaala sa iyo ng bahagi mo sa ganang kay Allāh ay higit na mabuti para sa iyo kaysa sa isang kapatid na sa tuwing makatagpo ka ay naglalagay ng isang dinar sa bibig mo.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "A brother who, when he meets you, reminds you of your share with Allah is better for you than a brother who, every time he meets you, puts a dinar in your mouth.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.sayer",
+   "ar": "قال بلال بن سعد",
+   "tr": "Nagsabi si Bilal ibn Sa'd",
+   "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
+   "backTranslation": "Bilal ibn Sa'd said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص312",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 312",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 312",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.topic",
+   "ar": "العمل بالعلم",
+   "tr": "Paggawa ayon sa kaalaman",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.text",
+   "ar": "إذا سمعت شيئا من الخير فاعمل به تكن من أهله ولو مرة",
+   "tr": "Kapag nakarinig ka ng anumang kabutihan, gawin mo ito, kahit minsan lamang, at ikaw ay mapapabilang sa mga tao nito.",
+   "glossaryTerms": [],
+   "backTranslation": "When you hear of any good, do it, even only once, and you will be counted among its people.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.sayer",
+   "ar": "قال عمرو بن قيس الملائي",
+   "tr": "Nagsabi si Amr ibn Qays al-Mula'i",
+   "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Qays al-Mula'i said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص223",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 223",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 223",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.topic",
+   "ar": "الشكر",
+   "tr": "Pasasalamat",
+   "glossaryTerms": ["topic.shukr"],
+   "backTranslation": "Gratitude",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.text",
+   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
+   "tr": "Ang pagkalooban ako ng kagalingan at magpasalamat ay higit na kaibig-ibig sa akin kaysa sa subukin ako at magtiis.",
+   "glossaryTerms": [],
+   "backTranslation": "To be granted well-being and give thanks is more lovable to me than to be tested and endure patiently.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Nagsabi si Mutarrif ibn Abdullah",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 196",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.topic",
+   "ar": "التواضع",
+   "tr": "Kababaang-loob",
+   "glossaryTerms": ["topic.tawadu"],
+   "backTranslation": "Humility",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.text",
+   "ar": "لقد أدركت أقواما إن كان الرجل ليجلس مع القوم يرون أنه عيي وما به عي إنه لفقيه",
+   "tr": "Inabutan ko ang mga taong ang isang lalaki sa kanila ay uupo kasama ng ibang mga tao at aakalain nilang hindi siya marunong magsalita, gayong wala siyang ganoong kahinaan; tunay na siya ay isang may malalim na pag-unawa sa relihiyon.",
+   "glossaryTerms": [],
+   "backTranslation": "I came upon people among whom a man would sit with others and they would think he did not know how to speak, though he had no such weakness; truly he was one with deep understanding of the religion.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "Nagsabi si al-Hasan al-Basri",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص211",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 211",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.topic",
+   "ar": "محاسبة النفس",
+   "tr": "Pagtutuos sa sarili",
+   "glossaryTerms": ["topic.muhasabah"],
+   "backTranslation": "Taking account of oneself",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.text",
+   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
+   "tr": "Ang sinumang nagnanais na malaman kung ano ang mayroon siya sa ganang kay Allāh, tingnan niya kung ano ang mayroon siya para kay Allāh.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Whoever wishes to know what he has with Allah, let him look at what he has for Allah.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Nagsabi si Mutarrif ibn Abdullah",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 196",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "Ang lihim at ang hayag",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The secret and the open",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "O anak ni Adan, mayroon kang mga salita at mga gawa, ang lihim at ang hayag. Ang mga gawa mo ay higit na mahalaga para sa iyo kaysa sa mga salita mo, at ang lihim mo ay higit na mahalaga para sa iyo kaysa sa hayag mo.",
+   "glossaryTerms": [],
+   "backTranslation": "O son of Adam, you have words and deeds, the secret and the open. Your deeds are more important for you than your words, and your secret is more important for you than your open.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "Nagsabi si al-Hasan al-Basri",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "Pagdarasal",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "Sa loob ng tatlumpung taon, hindi nanawagan ang muezzin sa pagdarasal malibang ako ay nasa masjid na.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years, the muezzin has not called to prayer unless I was already in the mosque.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "Nagsabi si Sa'id ibn al-Musayyib",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 310",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.topic",
+   "ar": "الدعاء",
+   "tr": "Panalangin",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.text",
+   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
+   "tr": "Wala akong natagpuang paghahalintulad sa mananampalataya maliban sa isang lalaking nasa dagat sa ibabaw ng isang tabla, na nananalangin: O Panginoon, O Panginoon, sa pag-asang baka iligtas Niya siya.",
+   "glossaryTerms": [],
+   "backTranslation": "I found no likeness for the believer except a man in the sea on top of a plank, who is praying: O Lord, O Lord, in the hope that He may save him.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.sayer",
+   "ar": "قال مورق العجلي",
+   "tr": "Nagsabi si Muwarriq al-'Ijli",
+   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "backTranslation": "Muwarriq al-'Ijli said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 247",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.topic",
+   "ar": "التوكل",
+   "tr": "Pagsandal kay Allāh (tawakkul)",
+   "glossaryTerms": ["topic.tawakkul"],
+   "backTranslation": "Reliance on Allah (tawakkul)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.text",
+   "ar": "التوكل على الله عز وجل جماع الإيمان",
+   "tr": "Ang pagsandal kay Allāh, ang Makapangyarihan at Kapita-pitagan, ay siyang nagbubuklod sa kabuuan ng pananampalataya.",
+   "glossaryTerms": ["topic.tawakkul","w.allah"],
+   "backTranslation": "Reliance on Allah, the Mighty and Majestic, is what binds together the whole of faith.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.sayer",
+   "ar": "قال سعيد بن جبير",
+   "tr": "Nagsabi si Sa'id ibn Jubayr",
+   "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn Jubayr said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص19",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 19",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 19",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.topic",
+   "ar": "الأخوة",
+   "tr": "Kapatiran",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.text",
+   "ar": "لا تكرم أخاك بما يكره",
+   "tr": "Huwag mong parangalan ang kapatid mo sa pamamagitan ng bagay na kinasusuklaman niya.",
+   "glossaryTerms": [],
+   "backTranslation": "Do not honor your brother by means of something he detests.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.sayer",
+   "ar": "قال محمد بن سيرين",
+   "tr": "Nagsabi si Muhammad ibn Sirin",
+   "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
+   "backTranslation": "Muhammad ibn Sirin said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص248",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 248",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 248",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.topic",
+   "ar": "النية",
+   "tr": "Layunin (niyyah)",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention (niyyah)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.text",
+   "ar": "صلاح قلب بصلاح عمل وصلاح عمل بصلاح نية",
+   "tr": "Ang kaayusan ng puso ay nasa kaayusan ng gawa, at ang kaayusan ng gawa ay nasa kaayusan ng layunin.",
+   "glossaryTerms": [],
+   "backTranslation": "The soundness of the heart lies in the soundness of deeds, and the soundness of deeds lies in the soundness of intention.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Nagsabi si Mutarrif ibn Abdullah",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص193",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 193",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 193",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.topic",
+   "ar": "المساجد",
+   "tr": "Mga masjid",
+   "glossaryTerms": ["topic.masajid"],
+   "backTranslation": "Mosques",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.text",
+   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
+   "tr": "Ang mga masjid ay mga bahay ni Allāh, ang Makapangyarihan at Kapita-pitagan, at tungkulin ng dinadalaw na parangalan ang dumadalaw sa kanya.",
+   "glossaryTerms": ["topic.masajid","w.allah"],
+   "backTranslation": "The mosques are the houses of Allah, the Mighty and Majestic, and it is the duty of the one visited to honor the one who visits him.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.sayer",
+   "ar": "قال عمرو بن ميمون الأودي",
+   "tr": "Nagsabi si Amr ibn Maymun al-Awdi",
+   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Maymun al-Awdi said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 284",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.topic",
+   "ar": "اغتنام العمر",
+   "tr": "Pagsulit sa buhay",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.text",
+   "ar": "لينزل أحدكم نفسه أنه قد حضره الموت فاستقال ربه فأقاله فليعمل بطاعة الله عز وجل",
+   "tr": "Ituring ng bawat isa sa inyo ang sarili niya na para bang dumating na sa kanya ang kamatayan, humiling siya sa Panginoon niya ng isa pang pagkakataon at ibinigay Niya ito sa kanya; kaya gumawa siya nang may pagtalima kay Allāh, ang Makapangyarihan at Kapita-pitagan.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Let each of you regard himself as if death had come to him, he asked his Lord for one more chance and He gave it to him; so let him act with obedience to Allah, the Mighty and Majestic.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.sayer",
+   "ar": "قال العلاء بن زياد",
+   "tr": "Nagsabi si al-Ala' ibn Ziyad",
+   "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
+   "backTranslation": "al-Ala' ibn Ziyad said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص207",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 207",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.topic",
+   "ar": "الإخلاص",
+   "tr": "Kawagasan ng layunin (ikhlāṣ)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.text",
+   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
+   "tr": "Ang sinumang makakaya na magkaroon ng isang nakatagong mabuting gawa, gawin niya ito.",
+   "glossaryTerms": [],
+   "backTranslation": "Whoever is able to have a hidden good deed, let him do it.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.sayer",
+   "ar": "قال الزبير بن العوام",
+   "tr": "Nagsabi si al-Zubayr ibn al-Awwam",
+   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
+   "backTranslation": "al-Zubayr ibn al-Awwam said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 119",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.topic",
+   "ar": "الهمة",
+   "tr": "Mataas na mithiin",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.text",
+   "ar": "إذا رأيت الرجل ينافس في الدنيا فنافسه في الآخرة",
+   "tr": "Kapag nakakita ka ng isang lalaking nakikipagpaligsahan sa Mundo, makipagpaligsahan ka sa kanya sa Kabilang-buhay.",
+   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "backTranslation": "When you see a man competing in this world, compete with him in the Hereafter.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "Nagsabi si al-Hasan al-Basri",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص218",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 218",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 218",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.topic",
+   "ar": "الرحمة",
+   "tr": "Awa",
+   "glossaryTerms": ["topic.rahmah"],
+   "backTranslation": "Mercy",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.text",
+   "ar": "الله الله في يتاماكم، الله الله في أراملكم، الله الله فيمن لا أحد له إلا الله",
+   "tr": "Mangilag kayo kay Allāh, mangilag kayo kay Allāh hinggil sa mga ulila ninyo; mangilag kayo kay Allāh, mangilag kayo kay Allāh hinggil sa mga balo ninyo; mangilag kayo kay Allāh, mangilag kayo kay Allāh hinggil sa mga walang sinuman maliban kay Allāh.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Be wary of Allah, be wary of Allah, regarding your orphans; be wary of Allah, be wary of Allah, regarding your widows; be wary of Allah, be wary of Allah, regarding those who have no one except Allah.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.sayer",
+   "ar": "قال الضحاك بن عبد الرحمن",
+   "tr": "Nagsabi si al-Dahhak ibn Abd al-Rahman",
+   "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
+   "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص313",
+   "tr": "“al-Zuhd” ni Imam Ahmad ibn Hanbal, p. 313",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 313",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
   }
  ]
 }

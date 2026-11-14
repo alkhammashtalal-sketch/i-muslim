@@ -1158,6 +1158,646 @@
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
+  },
+  {
+   "id": "salaf-38.topic",
+   "ar": "الأخوة",
+   "tr": "'Yan'uwantaka",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.text",
+   "ar": "أخ لك لقيك ذكرك حظك من الله خير لك من أخ كلما لقيك وضع في فيك دينارا",
+   "tr": "Ɗan'uwa da ya haɗu da kai ya tunatar da kai rabonka a wurin Allah ya fi maka alheri a kan ɗan'uwa wanda duk lokacin da ya haɗu da kai yake sanya dinari a bakinka.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "A brother who meets you and reminds you of your share with Allah is better for you than a brother who, every time he meets you, puts a dinar in your mouth.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.sayer",
+   "ar": "قال بلال بن سعد",
+   "tr": "Bilal ibn Sa'd ya ce",
+   "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
+   "backTranslation": "Bilal ibn Sa'd said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص312",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 312",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 312",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.topic",
+   "ar": "العمل بالعلم",
+   "tr": "Aiki da ilimi",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.text",
+   "ar": "إذا سمعت شيئا من الخير فاعمل به تكن من أهله ولو مرة",
+   "tr": "Idan ka ji wani abu na alheri, ka yi aiki da shi, ko da sau ɗaya ne, za ka zama daga cikin mutanensa.",
+   "glossaryTerms": [],
+   "backTranslation": "If you hear something of good, act on it, even if only once; you will be among its people.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.sayer",
+   "ar": "قال عمرو بن قيس الملائي",
+   "tr": "Amr ibn Qays al-Mula'i ya ce",
+   "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Qays al-Mula'i said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص223",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 223",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 223",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.topic",
+   "ar": "الشكر",
+   "tr": "Godiya",
+   "glossaryTerms": ["topic.shukr"],
+   "backTranslation": "Gratitude",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.text",
+   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
+   "tr": "A ba ni lafiya in yi godiya ya fi soyuwa a gare ni da a jarrabe ni in yi haƙuri.",
+   "glossaryTerms": [],
+   "backTranslation": "That I be given well-being and give thanks is dearer to me than that I be tested and be patient.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Mutarrif ibn Abdullah ya ce",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-40.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 196",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.topic",
+   "ar": "التواضع",
+   "tr": "Tawali'u (ƙasƙantar da kai)",
+   "glossaryTerms": ["topic.tawadu"],
+   "backTranslation": "Humility (lowering oneself)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.text",
+   "ar": "لقد أدركت أقواما إن كان الرجل ليجلس مع القوم يرون أنه عيي وما به عي إنه لفقيه",
+   "tr": "Na riski wasu mutane da mutum daga cikinsu yakan zauna tare da jama'a, sai su ɗauka ba ya iya magana, alhali ba shi da wani gajiyawa; lallai shi mai zurfin fahimtar addini ne.",
+   "glossaryTerms": [],
+   "backTranslation": "I came upon people of whom a man would sit with a group, and they would assume he could not speak, while he had no such weakness; truly he was one with deep understanding of the religion.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "al-Hasan al-Basri ya ce",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص211",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 211",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.topic",
+   "ar": "محاسبة النفس",
+   "tr": "Yi wa kai hisabi",
+   "glossaryTerms": ["topic.muhasabah"],
+   "backTranslation": "Taking oneself to account",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.text",
+   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
+   "tr": "Wanda yake son ya san abin da yake da shi a wurin Allah, to ya duba abin da yake da shi domin Allah.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Whoever wants to know what he has with Allah, let him look at what he has for the sake of Allah.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Mutarrif ibn Abdullah ya ce",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-42.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 196",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "Ɓoye da bayyane",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The hidden and the open",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "Ya ɗan Adam, kana da magana da aiki, da ɓoye da bayyane. Aikinka ya fi muhimmanci a gare ka da maganarka, kuma ɓoyayyenka ya fi muhimmanci a gare ka da bayyanannenka.",
+   "glossaryTerms": [],
+   "backTranslation": "O son of Adam, you have words and deeds, the hidden and the open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "al-Hasan al-Basri ya ce",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "Sallah",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "Tsawon shekara talatin, ladani bai taɓa yin kiran sallah ba sai ina cikin masallaci.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years, the muezzin never called to prayer except that I was in the mosque.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "Sa'id ibn al-Musayyib ya ce",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 310",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.topic",
+   "ar": "الدعاء",
+   "tr": "Addu'a",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.text",
+   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
+   "tr": "Ban sami misali ga mumini ba sai mutumin da yake cikin teku a kan wani katako, yana addu'a: Ya Ubangiji, ya Ubangiji, yana fatan ko zai tseratar da shi.",
+   "glossaryTerms": [],
+   "backTranslation": "I found no example for the believer except a man who is in the sea on a plank, praying: O Lord, O Lord, hoping that perhaps He will save him.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.sayer",
+   "ar": "قال مورق العجلي",
+   "tr": "Muwarriq al-'Ijli ya ce",
+   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "backTranslation": "Muwarriq al-'Ijli said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 247",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.topic",
+   "ar": "التوكل",
+   "tr": "Dogaro ga Allah (tawakkali)",
+   "glossaryTerms": ["topic.tawakkul"],
+   "backTranslation": "Reliance on Allah (tawakkul)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.text",
+   "ar": "التوكل على الله عز وجل جماع الإيمان",
+   "tr": "Dogaro ga Allah Mabuwayi Maɗaukaki shi ne yake tattara imani duka.",
+   "glossaryTerms": ["topic.tawakkul","w.allah"],
+   "backTranslation": "Reliance on Allah the Mighty and Exalted is what gathers all of faith.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.sayer",
+   "ar": "قال سعيد بن جبير",
+   "tr": "Sa'id ibn Jubayr ya ce",
+   "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn Jubayr said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص19",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 19",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 19",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.topic",
+   "ar": "الأخوة",
+   "tr": "'Yan'uwantaka",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.text",
+   "ar": "لا تكرم أخاك بما يكره",
+   "tr": "Kada ka girmama ɗan'uwanka da abin da yake ƙi.",
+   "glossaryTerms": [],
+   "backTranslation": "Do not honor your brother with what he dislikes.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.sayer",
+   "ar": "قال محمد بن سيرين",
+   "tr": "Muhammad ibn Sirin ya ce",
+   "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
+   "backTranslation": "Muhammad ibn Sirin said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص248",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 248",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 248",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.topic",
+   "ar": "النية",
+   "tr": "Niyya",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.text",
+   "ar": "صلاح قلب بصلاح عمل وصلاح عمل بصلاح نية",
+   "tr": "Gyaruwar zuciya tana tare da gyaruwar aiki, kuma gyaruwar aiki tana tare da gyaruwar niyya.",
+   "glossaryTerms": [],
+   "backTranslation": "The soundness of the heart goes with the soundness of deeds, and the soundness of deeds goes with the soundness of intention.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Mutarrif ibn Abdullah ya ce",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص193",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 193",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 193",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.topic",
+   "ar": "المساجد",
+   "tr": "Masallatai",
+   "glossaryTerms": ["topic.masajid"],
+   "backTranslation": "Mosques",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.text",
+   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
+   "tr": "Masallatai gidajen Allah Mabuwayi Maɗaukaki ne, kuma haƙƙi ne a kan wanda aka ziyarta ya girmama mai ziyararsa.",
+   "glossaryTerms": ["topic.masajid","w.allah"],
+   "backTranslation": "Mosques are the houses of Allah the Mighty and Exalted, and it is a right upon the one visited to honor his visitor.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.sayer",
+   "ar": "قال عمرو بن ميمون الأودي",
+   "tr": "Amr ibn Maymun al-Awdi ya ce",
+   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Maymun al-Awdi said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-49.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 284",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.topic",
+   "ar": "اغتنام العمر",
+   "tr": "Amfani da rayuwa",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.text",
+   "ar": "لينزل أحدكم نفسه أنه قد حضره الموت فاستقال ربه فأقاله فليعمل بطاعة الله عز وجل",
+   "tr": "Kowannenku ya ɗauki kansa kamar mutumin da mutuwa ta riga ta zo masa, sai ya roƙi Ubangijinsa ya sake ba shi dama, kuma Ya ba shi; to ya yi aiki da biyayya ga Allah Mabuwayi Maɗaukaki.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Let each of you regard himself as a man to whom death has already come, then he asked his Lord to give him another chance, and He gave it; so let him act in obedience to Allah the Mighty and Exalted.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.sayer",
+   "ar": "قال العلاء بن زياد",
+   "tr": "al-Ala' ibn Ziyad ya ce",
+   "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
+   "backTranslation": "al-Ala' ibn Ziyad said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص207",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 207",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.topic",
+   "ar": "الإخلاص",
+   "tr": "Ikhlasi",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.text",
+   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
+   "tr": "Wanda zai iya samun wani kyakkyawan aiki na ɓoye, to ya aikata.",
+   "glossaryTerms": [],
+   "backTranslation": "Whoever can have some good deed in secret, let him do it.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.sayer",
+   "ar": "قال الزبير بن العوام",
+   "tr": "al-Zubayr ibn al-Awwam ya ce",
+   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
+   "backTranslation": "al-Zubayr ibn al-Awwam said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-51.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 119",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.topic",
+   "ar": "الهمة",
+   "tr": "Babban ƙuduri",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.text",
+   "ar": "إذا رأيت الرجل ينافس في الدنيا فنافسه في الآخرة",
+   "tr": "Idan ka ga mutum yana gasa a cikin duniya, to ka yi gasa da shi a cikin Lahira.",
+   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "backTranslation": "If you see a man competing in this world, then compete with him in the Hereafter.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "al-Hasan al-Basri ya ce",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص218",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 218",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 218",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.topic",
+   "ar": "الرحمة",
+   "tr": "Jinƙai",
+   "glossaryTerms": ["topic.rahmah"],
+   "backTranslation": "Mercy",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.text",
+   "ar": "الله الله في يتاماكم، الله الله في أراملكم، الله الله فيمن لا أحد له إلا الله",
+   "tr": "Ku ji tsoron Allah, ku ji tsoron Allah game da marayunku; ku ji tsoron Allah, ku ji tsoron Allah game da zawarawanku; ku ji tsoron Allah, ku ji tsoron Allah game da wanda ba shi da kowa sai Allah.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Fear Allah, fear Allah, concerning your orphans; fear Allah, fear Allah, concerning your widows; fear Allah, fear Allah, concerning whoever has no one but Allah.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.sayer",
+   "ar": "قال الضحاك بن عبد الرحمن",
+   "tr": "al-Dahhak ibn Abd al-Rahman ya ce",
+   "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
+   "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص313",
+   "tr": "“al-Zuhd” na Imam Ahmad ibn Hanbal, sh. 313",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 313",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   }
  ]
 }

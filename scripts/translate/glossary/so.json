@@ -1374,6 +1374,70 @@
    "render": "Ka digista isla weynida",
    "back": "A warning against self-admiration"
   },
+  "topic.ukhuwwah": {
+   "ar": "الأخوة",
+   "translit": "al-ukhuwwah",
+   "render": "Walaalnimo",
+   "back": "Brotherhood",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.tawadu": {
+   "ar": "التواضع",
+   "translit": "al-tawāḍuʿ",
+   "render": "Is-hoosaysiin (tawaaduc)",
+   "back": "Humility (tawadu)",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.muhasabah": {
+   "ar": "محاسبة النفس",
+   "translit": "muḥāsabat al-nafs",
+   "render": "Is-xisaabin",
+   "back": "Taking oneself to account",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.sirr": {
+   "ar": "السر والعلانية",
+   "translit": "al-sirr wa-al-ʿalāniyah",
+   "render": "Sirta iyo cadaanka",
+   "back": "The secret and the open",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.tawakkul": {
+   "ar": "التوكل",
+   "translit": "al-tawakkul",
+   "render": "Ku tala-saarashada Allaah (tawakkul)",
+   "back": "Relying on Allah (tawakkul)",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.niyyah": {
+   "ar": "النية",
+   "translit": "al-niyyah",
+   "render": "Niyadda",
+   "back": "Intention",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.masajid": {
+   "ar": "المساجد",
+   "translit": "al-masājid",
+   "render": "Masaajidda",
+   "back": "The mosques",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "topic.rahmah": {
+   "ar": "الرحمة",
+   "translit": "al-raḥmah",
+   "render": "Naxariista",
+   "back": "Mercy",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
   "label.title": {
    "ar": "من أقوال السلف",
    "translit": "min aqwāl al-salaf",
@@ -1649,6 +1713,96 @@
    "translit": "Abū Ḥāzim, fī tamām qawlih",
    "render": "Abuu Xaazim, isagoo hadalkiisa sii wada",
    "back": "Abu Hazim, continuing his words"
+  },
+  "s.name.bilal": {
+   "ar": "بلال بن سعد",
+   "translit": "Bilāl ibn Saʿd",
+   "render": "Bilal ibn Sa'd",
+   "back": "Bilal ibn Sa'd",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.amrqays": {
+   "ar": "عمرو بن قيس الملائي",
+   "translit": "ʿAmr ibn Qays al-Mulāʾī",
+   "render": "Amr ibn Qays al-Mula'i",
+   "back": "Amr ibn Qays al-Mula'i",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.hasanbasri": {
+   "ar": "الحسن البصري",
+   "translit": "al-Ḥasan al-Baṣrī",
+   "render": "al-Hasan al-Basri",
+   "back": "al-Hasan al-Basri",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.ibnmusayyib": {
+   "ar": "سعيد بن المسيب",
+   "translit": "Saʿīd ibn al-Musayyib",
+   "render": "Sa'id ibn al-Musayyib",
+   "back": "Sa'id ibn al-Musayyib",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.ibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.ibnsirin": {
+   "ar": "محمد بن سيرين",
+   "translit": "Muḥammad ibn Sīrīn",
+   "render": "Muhammad ibn Sirin",
+   "back": "Muhammad ibn Sirin",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.amrmaymun": {
+   "ar": "عمرو بن ميمون الأودي",
+   "translit": "ʿAmr ibn Maymūn al-Awdī",
+   "render": "Amr ibn Maymun al-Awdi",
+   "back": "Amr ibn Maymun al-Awdi",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.alaziyad": {
+   "ar": "العلاء بن زياد",
+   "translit": "al-ʿAlāʾ ibn Ziyād",
+   "render": "al-Ala' ibn Ziyad",
+   "back": "al-Ala' ibn Ziyad",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.zubayr": {
+   "ar": "الزبير بن العوام",
+   "translit": "al-Zubayr ibn al-ʿAwwām",
+   "render": "al-Zubayr ibn al-Awwam",
+   "back": "al-Zubayr ibn al-Awwam",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+  },
+  "s.name.dahhak": {
+   "ar": "الضحاك بن عبد الرحمن",
+   "translit": "al-Ḍaḥḥāk ibn ʿAbd al-Raḥmān",
+   "render": "al-Dahhak ibn Abd al-Rahman",
+   "back": "al-Dahhak ibn Abd al-Rahman",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
   },
   "w.allah": {
    "ar": "الله",

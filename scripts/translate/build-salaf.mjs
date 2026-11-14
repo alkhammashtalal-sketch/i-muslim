@@ -148,6 +148,9 @@ export function buildLang(lang, draft, old, hadeethenc = null) {
   // the rows composed from the glossary alone (labels, topic, «قال …», the source line) are as reviewed as the glossary
   const mark = gl.status === 'reviewed' && gl.reviewer ? { status: 'reviewed', reviewer: gl.reviewer, mark: 'machine' } : { status: 'draft', reviewer: null, mark: 'machine' }
   const draftMark = { status: 'draft', reviewer: null, mark: 'machine' }
+  // a term added after the review (`status: "draft"` on the term itself: the topics and sayers of salaf batch 1,
+  // decisions-1.3 #38) keeps every row it composes in draft until the independent review clears the term
+  const markOf = (keys) => (keys.some((k) => gl.terms[k]?.status === 'draft') ? draftMark : mark)
   const rows = []
   const authored = (id, ar, fromDraft) => {
     const o = oldRow.get(id)
@@ -162,7 +165,7 @@ export function buildLang(lang, draft, old, hadeethenc = null) {
   }
   for (const c of salafCards()) {
     const tk = keyOf(gl, 'topic.', c.topic)
-    rows.push({ id: `salaf-${c.n}.topic`, ar: c.topic, tr: term(tk), glossaryTerms: [tk], backTranslation: term(tk, true), ...mark })
+    rows.push({ id: `salaf-${c.n}.topic`, ar: c.topic, tr: term(tk), glossaryTerms: [tk], backTranslation: term(tk, true), ...markOf([tk]) })
     // the saying
     const d = draft?.[String(c.n)]
     let fromDraft = null
@@ -182,7 +185,7 @@ export function buildLang(lang, draft, old, hadeethenc = null) {
     // «قال فلان»
     const sk = keyOf(gl, 's.name.', c.sayer)
     const sayerAr = salafAttribution(c)
-    rows.push({ id: `salaf-${c.n}.sayer`, ar: sayerAr, tr: tpl('salafSaid', { name: term(sk) }), glossaryTerms: [sk, 'tpl.salafSaid'], backTranslation: tpl('salafSaid', { name: term(sk, true) }, true), ...mark })
+    rows.push({ id: `salaf-${c.n}.sayer`, ar: sayerAr, tr: tpl('salafSaid', { name: term(sk) }), glossaryTerms: [sk, 'tpl.salafSaid'], backTranslation: tpl('salafSaid', { name: term(sk, true) }, true), ...markOf([sk]) })
     // the source line
     const bk = keyOf(gl, 's.book.', c.book_title)
     const ak = keyOf(gl, 's.author.', c.author_by)
@@ -192,7 +195,7 @@ export function buildLang(lang, draft, old, hadeethenc = null) {
       tr: tpl('salafSource', { book: term(bk), author: term(ak), vp: volPage(gl, c.vol_page) }),
       glossaryTerms: [ak, bk, 'tpl.salafSource', /^ج/.test(c.vol_page) ? 'tpl.volPage' : 'tpl.page'],
       backTranslation: tpl('salafSource', { book: term(bk, true), author: term(ak, true), vp: volPage(gl, c.vol_page, true) }, true),
-      ...mark,
+      ...markOf([ak, bk]),
     })
     // the explanation quoted on the card
     if (c.explain?.kind === 'quote' && c.explain.by && c.explain.text) {
