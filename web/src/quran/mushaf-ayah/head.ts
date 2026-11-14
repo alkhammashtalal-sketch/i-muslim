@@ -17,7 +17,6 @@ import { frameUrl, loadNamesFont, loadQbsml, NAMES_FAMILY, QBSML_FAMILY } from '
 import { qcfTextOn } from '../qcf'
 
 export type HeadName = { family: string; kind: 'qbsml' | 'names' }
-export type HeadAssets = { frame: string | null; name: HeadName | null }
 
 const FRAME_SHA = extrasOf('v4').find((x) => x.path === FRAME_PATH)!.sha256
 
@@ -39,21 +38,32 @@ function servedFrame(): Promise<string | null> {
   return served
 }
 
-let asked: Promise<HeadAssets> | null = null
-export function headAssets(): Promise<HeadAssets> {
-  asked ??= (async (): Promise<HeadAssets> => {
+let frameAsked: Promise<string | null> | null = null
+/** The frame: the 1439 package's copy, else the web's own file; null where neither is here (asked again next time). */
+export function headFrame(): Promise<string | null> {
+  frameAsked ??= (async () => {
     const p = packages()
     await p.load().catch(() => undefined)
-    const v4 = p.view('v4').status === 'ready'
-    const frame = (v4 ? await frameUrl() : null) ?? (await servedFrame())
-    let name: HeadName | null = null
-    if (v4 && (await loadQbsml())) name = { family: QBSML_FAMILY, kind: 'qbsml' }
-    else if ((p.view('v2').status === 'ready' || p.view('v1').status === 'ready' || qcfTextOn()) && (await loadNamesFont())) name = { family: NAMES_FAMILY, kind: 'names' }
-    return { frame, name }
-  })().catch(() => ({ frame: null, name: null }))
-  void asked.then((a) => {
-    // Asked again on a later visit when nothing came (a package downloaded meanwhile, or the connection back).
-    if (!a.frame && !a.name) asked = null
+    return (p.view('v4').status === 'ready' ? await frameUrl() : null) ?? (await servedFrame())
+  })().catch(() => null)
+  void frameAsked.then((u) => {
+    if (!u) frameAsked = null
   })
-  return asked
+  return frameAsked
+}
+
+let nameAsked: Promise<HeadName | null> | null = null
+/** The names font: QCF4_QBSML from the 1439 package, else QF's surah-names font where the reader has it. */
+export function headName(): Promise<HeadName | null> {
+  nameAsked ??= (async (): Promise<HeadName | null> => {
+    const p = packages()
+    await p.load().catch(() => undefined)
+    if (p.view('v4').status === 'ready' && (await loadQbsml())) return { family: QBSML_FAMILY, kind: 'qbsml' }
+    if ((p.view('v2').status === 'ready' || p.view('v1').status === 'ready' || qcfTextOn()) && (await loadNamesFont())) return { family: NAMES_FAMILY, kind: 'names' }
+    return null
+  })().catch(() => null)
+  void nameAsked.then((n) => {
+    if (!n) nameAsked = null
+  })
+  return nameAsked
 }

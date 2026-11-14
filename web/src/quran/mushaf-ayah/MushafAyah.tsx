@@ -5,7 +5,7 @@ import { arabicDigits } from '../format'
 import { addMushafFont, mushafFamily, useUthmaniSura } from '../uthmani'
 import { complexText, copyText } from './glyphs'
 import type { QcfFace } from './face'
-import type { HeadAssets } from './head'
+import type { HeadName } from './head'
 import './mushaf-ayah.css'
 
 // An ayah drawn as its page of the Madinah mushaf draws it (add-on 0072-add167, decision 35 of decisions-1.3), in three
@@ -54,16 +54,19 @@ export function useQcfFace(sura: number, aya: number, on = true): QcfFace | null
   return v && v.k === k ? v.f : null
 }
 
-/** The sura frame and names font where this device has them (head.ts); null until asked. */
-export function useHeadAssets(on = true): HeadAssets | null {
-  const [v, setV] = useState<HeadAssets | null>(null)
+/** The sura frame and the names font where this device has them (head.ts), each as soon as it comes. */
+export function useHeadAssets(on = true): { frame: string | null; name: HeadName | null } {
+  const [frame, setFrame] = useState<string | null>(null)
+  const [name, setName] = useState<HeadName | null>(null)
   useEffect(() => {
     if (!on) return
     let alive = true
     const stop = later(() => {
       void lazyHead()
-        .then((m) => m.headAssets())
-        .then((a) => alive && setV(a))
+        .then((m) => {
+          void m.headFrame().then((u) => alive && setFrame(u))
+          void m.headName().then((n) => alive && setName(n))
+        })
         .catch(() => undefined)
     })
     return () => {
@@ -71,7 +74,7 @@ export function useHeadAssets(on = true): HeadAssets | null {
       stop()
     }
   }, [on])
-  return v
+  return { frame, name }
 }
 
 type AyahProps = {
@@ -110,35 +113,7 @@ export function MushafAyah({ sura, aya, fallback, srHidden, className = '', mark
   const n = arabicDigits(aya)
   const text = ua ? complexText(ua) : (fallback ?? '')
   const attrs = { ...(srHidden ? { 'aria-hidden': true as const } : {}), 'data-ayah': id }
-  if (face) {
-    const words = face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))
-    // The last word and the end mark never wrap apart (as AyahEnd keeps the ornament on the last word's line).
-    const tail = words.slice(-2)
-    const head = words.slice(0, -2)
-    const glyph = (x: (typeof words)[number]) => (
-      <span key={`${x.p.page}:${x.i}`} className={x.w.t === 'end' ? 'ma-end' : 'ma-w'} style={{ fontFamily: `'${x.p.family}'`, fontPalette: x.p.palette } as CSSProperties}>
-        {x.w.c}
-      </span>
-    )
-    const onCopy = (e: ClipboardEvent) => {
-      e.clipboardData.setData('text/plain', copyText(text, aya))
-      e.preventDefault()
-    }
-    return (
-      <p className={`ma ma-qcf ${className}`.trim()} lang="ar" dir="rtl" data-face="qcf" data-edition={face.edition} data-pages={face.parts.map((p) => p.page).join(',')} onCopy={onCopy} {...attrs}>
-        <span className="ma-glyphs" aria-hidden="true">
-          {head.flatMap((x) => [glyph(x), ' '])}
-          <span className="ma-tail">
-            {glyph(tail[0])} {glyph(tail[1])}
-          </span>
-        </span>
-        {/* The real text, for a screen reader where the place lets it read the ayah, and for a copy. */}
-        <span className="sr-only" lang="ar">
-          {text} {n}
-        </span>
-      </p>
-    )
-  }
+  if (face) return <QcfAyah face={face} text={text} aya={aya} className={className} srHidden={srHidden} id={id} />
   if (ua)
     return (
       <p className={`ma ma-hafs ${className}`.trim()} lang="ar" dir="rtl" data-face="hafs" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} {...attrs}>
@@ -152,6 +127,85 @@ export function MushafAyah({ sura, aya, fallback, srHidden, className = '', mark
       <AyahEnd text={text} hidden={srHidden}>
         {mark(n)}
       </AyahEnd>
+    </p>
+  )
+}
+
+type QcfProps = {
+  face: QcfFace
+  /** The ayah's real text (the Complex's): what a copy carries and what a screen reader may read. */
+  text: string
+  aya: number
+  className?: string
+  srHidden?: boolean
+  id?: string
+  /** Each word a button that opens its word sheet (the ayah panel, add-on 0072-add66), by its place in the Complex's
+   *  ayah from 0; the button is named by `wordLabel`, never by the word, as AyahWords names it. */
+  onWord?: (w: number) => void
+  wordLabel?: (w: number) => string
+  testId?: string
+}
+
+/** The ayah in its page's font (face 1 of MushafAyah), drawn from the face's words alone. */
+export function QcfAyah({ face, text, aya, className = '', srHidden, id, onWord, wordLabel, testId }: QcfProps) {
+  const n = arabicDigits(aya)
+  const words = face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))
+  // The last word and the end mark never wrap apart (as AyahEnd keeps the ornament on the last word's line).
+  const tail = words.slice(-2)
+  const head = words.slice(0, -2)
+  const glyph = (x: (typeof words)[number]) => {
+    const style = { fontFamily: `'${x.p.family}'`, fontPalette: x.p.palette } as CSSProperties
+    if (x.w.t !== 'word' || !onWord)
+      return (
+        <span key={`${x.p.page}:${x.i}`} className={x.w.t === 'end' ? 'ma-end' : 'ma-w'} style={style} aria-hidden="true">
+          {x.w.c}
+        </span>
+      )
+    const w = x.w.p - 1
+    return (
+      <span
+        key={`${x.p.page}:${x.i}`}
+        className="ma-w ayw"
+        style={style}
+        role="button"
+        tabIndex={0}
+        data-w={w}
+        aria-label={wordLabel?.(w)}
+        onClick={(e) => {
+          e.stopPropagation()
+          onWord(w)
+        }}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault()
+            onWord(w)
+          }
+        }}
+      >
+        {x.w.c}
+      </span>
+    )
+  }
+  const onCopy = (e: ClipboardEvent) => {
+    e.clipboardData.setData('text/plain', copyText(text, aya))
+    e.preventDefault()
+  }
+  const attrs = { ...(srHidden ? { 'aria-hidden': true as const } : {}), 'data-ayah': id, 'data-testid': testId }
+  return (
+    <p className={`ma ma-qcf ${className}`.trim()} lang="ar" dir="rtl" data-face="qcf" data-edition={face.edition} data-pages={face.parts.map((p) => p.page).join(',')} onCopy={onCopy} {...attrs}>
+      <span className="ma-glyphs" aria-hidden={onWord ? undefined : true}>
+        {head.flatMap((x) => [glyph(x), ' '])}
+        <span className="ma-tail">
+          {glyph(tail[0])} {glyph(tail[1])}
+        </span>
+      </span>
+      {/* The real text, for a screen reader where the place lets it read the ayah (not where its words are buttons
+          named by their place, as AyahWords), and what a copy carries. */}
+      {!onWord && (
+        <span className="sr-only" lang="ar">
+          {text} {n}
+        </span>
+      )}
     </p>
   )
 }
@@ -175,7 +229,7 @@ export function SuraFrameHead({ sura, label, order, count, title }: HeadProps) {
   useEffect(() => {
     if (title) addMushafFont('hafs')
   }, [title])
-  const nameFace = a?.name
+  const nameFace = a.name
   const name = nameFace ? (
     <span className={`ma-name is-${nameFace.kind}`} style={{ fontFamily: `'${nameFace.family}'` }} dir={nameFace.kind === 'names' ? 'ltr' : 'rtl'}>
       {nameFace.kind === 'qbsml' ? String.fromCodePoint(0xf100 + sura - 1) : `${String(sura).padStart(3, '0')} surah`}
@@ -190,8 +244,8 @@ export function SuraFrameHead({ sura, label, order, count, title }: HeadProps) {
     </span>
   )
   return (
-    <div className="ma-head" data-frame={a?.frame ? 'nashr' : 'app'} data-name={nameFace?.kind ?? (title ? 'title' : 'text')}>
-      <div className={a?.frame ? 'ma-frame' : 'ma-cartouche'} role="img" aria-label={label} style={a?.frame ? { backgroundImage: `url(${a.frame})` } : undefined}>
+    <div className="ma-head" data-frame={a.frame ? 'nashr' : 'app'} data-name={nameFace?.kind ?? (title ? 'title' : 'text')}>
+      <div className={a.frame ? 'ma-frame' : 'ma-cartouche'} role="img" aria-label={label} style={a.frame ? { backgroundImage: `url(${a.frame})` } : undefined}>
         <span aria-hidden="true">{name}</span>
       </div>
       {(order || count) && (

@@ -415,6 +415,21 @@
   margin: 0;
   text-align: center;
 }
+/* The panel's head as its page of the Madinah mushaf (add-on 0072-add167): the sura's frame (or the app's cartouche)
+ * with its order and count, then the ayah in its page's font where the reader has it, in the print's ink. */
+.rd-ayah-box .ma-head {
+  margin: 0 0 6px;
+}
+.rd-ayah-box .ma-fields {
+  color: var(--gold-dark);
+  font-weight: 500;
+}
+.ayah-sheet .sacred-reader.ayah-qcf {
+  font-family: var(--font-text);
+  font-size: calc(1.5rem * var(--rd-quran-scale, 1));
+  line-height: 2.1;
+  color: #1d1914;
+}
 .rd-ayah-ref {
   margin-top: 4px;
   text-align: center;

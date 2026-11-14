@@ -171,7 +171,8 @@ describe('the ayah of the day in its page font: its own words only (add-on 0072-
     // the glyphs come from the face's parts, never from a string in the code
     expect(src).toContain('face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))')
     expect(src).toContain('{x.w.c}')
-    expect(src).toMatch(/className="ma-glyphs" aria-hidden="true"/)
+    // the glyphs are hidden from the screen reader (a word is a button named by its place where it opens the word sheet)
+    expect(src).toContain('className="ma-glyphs" aria-hidden={onWord ? undefined : true}')
     expect(src).toContain("e.clipboardData.setData('text/plain', copyText(text, aya))")
     expect(src).toMatch(/<span className="sr-only" lang="ar">/)
     // «آية اليوم» keeps its ayah hidden from the screen reader, as before (CLAUDE.md §11, add150 §3; ledger row 269)

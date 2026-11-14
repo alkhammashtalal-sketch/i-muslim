@@ -6,9 +6,8 @@
   text-wrap: balance;
 }
 .ma-qcf {
-  /* The page fonts draw their words a little smaller than a text face at the same size, and their marks reach far
-     above and below: a larger size and a line pitch that keeps the ink of two lines apart. */
-  font-size: 1.3em;
+  /* The page fonts' marks reach far above and below: a line pitch that keeps the ink of two lines apart. Each place
+     sets the size, in rem, so the phone's text size scales it. */
   line-height: 2.05;
   color: var(--ma-ink, #1d1914);
 }
