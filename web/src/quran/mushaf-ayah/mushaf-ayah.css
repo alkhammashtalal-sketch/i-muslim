@@ -86,3 +86,28 @@
   font-size: 0.8125rem;
   line-height: 1.4;
 }
+
+/* Where a paragraph cannot stand (a lesson's ayah button): the same, as a block. */
+span.ma,
+.lsn-mushaf {
+  display: block;
+}
+/* The lessons' ayat (add-on 0072-add167): the size of the lesson's own Arabic text, in the print's ink. */
+.lsn-ayah.ma-qcf {
+  font-size: 1.5rem;
+  color: #1d1914;
+}
+.lsn-ayah.ma-hafs {
+  font-size: 1.35rem;
+  line-height: 2.1;
+  color: #1d1914;
+}
+/* The Complex's source line under an ayah drawn from its file, where the place's own source line names (أ). */
+.ma-source {
+  display: block;
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}

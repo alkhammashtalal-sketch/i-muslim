@@ -1,4 +1,6 @@
-import { useEffect, useState, type ClipboardEvent, type CSSProperties, type ReactNode } from 'react'
+import { useCallback, useEffect, useState, type ClipboardEvent, type CSSProperties, type ReactNode } from 'react'
+import { useI18n } from '../../i18n'
+import { WORD } from '../word-strings'
 import { Mkp } from '../../components/Ornaments'
 import { AyahEnd } from '../AyahEnd'
 import { arabicDigits } from '../format'
@@ -92,6 +94,14 @@ type AyahProps = {
   onFace?: (face: 'qcf' | 'hafs' | 'text') => void
   /** The passage id («quran:14:37»), kept on the paragraph as `data-ayah` as the places had it. */
   id?: string
+  /** What a screen reader reads where the place let it read the ayah: the text the place read before (source أ), in
+   *  place of the drawn words; left out, the drawn text itself. */
+  srText?: string
+  /** A span (shown as a block) where a paragraph cannot stand (inside a lesson's ayah button). */
+  as?: 'p' | 'span'
+  /** Under the ayah where it is drawn from the Complex's file (its Hafs text, or its page's glyphs matched to it): the
+   *  Complex's source line, where the place's own source line names (أ). */
+  complexSource?: boolean
 }
 
 const defaultMark = (n: string) => <Mkp n={n} size={26} />
@@ -102,7 +112,30 @@ export function useComplexAyah(sura: number, aya: number) {
   return u === undefined ? undefined : (u?.ayat[aya - 1] ?? null)
 }
 
-export function MushafAyah({ sura, aya, fallback, srHidden, className = '', mark = defaultMark, onFace, id }: AyahProps) {
+export function MushafAyah(props: AyahProps) {
+  const { lang } = useI18n()
+  const [kind, setKind] = useState<'qcf' | 'hafs' | 'text'>('text')
+  const { onFace, complexSource } = props
+  const face = useCallback(
+    (k: 'qcf' | 'hafs' | 'text') => {
+      setKind(k)
+      onFace?.(k)
+    },
+    [onFace],
+  )
+  const ayah = <AyahFace {...props} onFace={face} />
+  if (!complexSource || kind === 'text') return ayah
+  return (
+    <>
+      {ayah}
+      <span className="small word-source ma-source" lang={lang}>
+        {WORD[lang].source}
+      </span>
+    </>
+  )
+}
+
+function AyahFace({ sura, aya, fallback, srHidden, className = '', mark = defaultMark, onFace, id, srText, as: Tag = 'p' }: AyahProps) {
   const ua = useComplexAyah(sura, aya)
   const face = useQcfFace(sura, aya, !!ua)
   useEffect(() => {
@@ -113,21 +146,31 @@ export function MushafAyah({ sura, aya, fallback, srHidden, className = '', mark
   const n = arabicDigits(aya)
   const text = ua ? complexText(ua) : (fallback ?? '')
   const attrs = { ...(srHidden ? { 'aria-hidden': true as const } : {}), 'data-ayah': id }
-  if (face) return <QcfAyah face={face} text={text} aya={aya} className={className} srHidden={srHidden} id={id} />
+  if (!text.trim() && !face) return null
+  if (face) return <QcfAyah face={face} text={text} srText={srText} aya={aya} className={className} srHidden={srHidden} id={id} as={Tag} />
+  // The place's own reading for the screen reader: the drawn words hidden from it, that text beside them.
+  const own = srText && !srHidden
+  const sr = own ? (
+    <span className="sr-only" lang="ar">
+      {srText} {n}
+    </span>
+  ) : null
   if (ua)
     return (
-      <p className={`ma ma-hafs ${className}`.trim()} lang="ar" dir="rtl" data-face="hafs" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} {...attrs}>
-        <AyahEnd text={text} hidden={srHidden}>
-          {mark(n)}
+      <Tag className={`ma ma-hafs ${className}`.trim()} lang="ar" dir="rtl" data-face="hafs" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} {...attrs}>
+        <AyahEnd text={text} hidden={srHidden || !!own}>
+          {own ? <span aria-hidden="true">{mark(n)}</span> : mark(n)}
         </AyahEnd>
-      </p>
+        {sr}
+      </Tag>
     )
   return (
-    <p className={`ma ma-text ${className}`.trim()} lang="ar" dir="rtl" data-face="text" {...attrs}>
-      <AyahEnd text={text} hidden={srHidden}>
-        {mark(n)}
+    <Tag className={`ma ma-text ${className}`.trim()} lang="ar" dir="rtl" data-face="text" {...attrs}>
+      <AyahEnd text={text} hidden={srHidden || !!own}>
+        {own ? <span aria-hidden="true">{mark(n)}</span> : mark(n)}
       </AyahEnd>
-    </p>
+      {sr}
+    </Tag>
   )
 }
 
@@ -135,6 +178,8 @@ type QcfProps = {
   face: QcfFace
   /** The ayah's real text (the Complex's): what a copy carries and what a screen reader may read. */
   text: string
+  /** The place's own text for the screen reader (MushafAyah srText), in place of `text`. */
+  srText?: string
   aya: number
   className?: string
   srHidden?: boolean
@@ -144,10 +189,11 @@ type QcfProps = {
   onWord?: (w: number) => void
   wordLabel?: (w: number) => string
   testId?: string
+  as?: 'p' | 'span'
 }
 
 /** The ayah in its page's font (face 1 of MushafAyah), drawn from the face's words alone. */
-export function QcfAyah({ face, text, aya, className = '', srHidden, id, onWord, wordLabel, testId }: QcfProps) {
+export function QcfAyah({ face, text, srText, aya, className = '', srHidden, id, onWord, wordLabel, testId, as: Tag = 'p' }: QcfProps) {
   const n = arabicDigits(aya)
   const words = face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))
   // The last word and the end mark never wrap apart (as AyahEnd keeps the ornament on the last word's line).
@@ -192,7 +238,7 @@ export function QcfAyah({ face, text, aya, className = '', srHidden, id, onWord,
   }
   const attrs = { ...(srHidden ? { 'aria-hidden': true as const } : {}), 'data-ayah': id, 'data-testid': testId }
   return (
-    <p className={`ma ma-qcf ${className}`.trim()} lang="ar" dir="rtl" data-face="qcf" data-edition={face.edition} data-pages={face.parts.map((p) => p.page).join(',')} onCopy={onCopy} {...attrs}>
+    <Tag className={`ma ma-qcf ${className}`.trim()} lang="ar" dir="rtl" data-face="qcf" data-edition={face.edition} data-pages={face.parts.map((p) => p.page).join(',')} onCopy={onCopy} {...attrs}>
       <span className="ma-glyphs" aria-hidden={onWord ? undefined : true}>
         {head.flatMap((x) => [glyph(x), ' '])}
         <span className="ma-tail">
@@ -203,10 +249,10 @@ export function QcfAyah({ face, text, aya, className = '', srHidden, id, onWord,
           named by their place, as AyahWords), and what a copy carries. */}
       {!onWord && (
         <span className="sr-only" lang="ar">
-          {text} {n}
+          {srText ?? text} {n}
         </span>
       )}
-    </p>
+    </Tag>
   )
 }
 
@@ -255,5 +301,17 @@ export function SuraFrameHead({ sura, label, order, count, title }: HeadProps) {
         </div>
       )}
     </div>
+  )
+}
+
+/** The sura's head and the ayah under it, for a place that shows one ayah in a frame of its own (the answers). */
+export function AyahMushaf(props: AyahProps & { label: string; order?: string; count?: string }) {
+  const u = useUthmaniSura(props.sura, 'hafs')
+  const { label, order, count, ...ayah } = props
+  return (
+    <>
+      <SuraFrameHead sura={props.sura} label={label} order={order} count={count} title={u?.title ?? null} />
+      <MushafAyah {...ayah} />
+    </>
   )
 }
