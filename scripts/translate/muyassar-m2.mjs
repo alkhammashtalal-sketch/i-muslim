@@ -1,9 +1,11 @@
-// Item A1, batches 1 and 2 (decisions-1.3 #28 (ب)): the draft of al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1),
+// Item A1, batches 1, 2 and 3 (decisions-1.3 #28 (ب)): the draft of al-Tafsir al-Muyassar translated by method 2 (CLAUDE.md §1),
 // data/method2/muyassar/<lang>.json, written a chunk at a time and never left half-written.
 //
 //   node scripts/translate/muyassar-m2.mjs next <lang> [n=50] [S1-S2]  the next n ayat of the batch with no row yet
 //                                                                  (only suras S1 to S2 if given: batch 2 goes juz' by
-//                                                                  juz'), their Arabic Muyassar numbered by sentence
+//                                                                  juz'; or S1:A1-S2:A2, both included, for a juz'
+//                                                                  that cuts a sura, as batch 3), their Arabic Muyassar
+//                                                                  numbered by sentence
 //   node scripts/translate/muyassar-m2.mjs add <lang> <chunk.json> add a chunk: { "S:A": { "s": [sentences],
 //                                                                  "b": [English back-translation, one per sentence],
 //                                                                  "x": { "<term key>": "why the term is not rendered" },
@@ -20,7 +22,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { checkMuyassarRow, muyassarContext, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences, withoutHadith } from './check.mjs'
-import { batchIds, scopeOf } from './muyassar-scope.mjs'
+import { batchIds, inAyahRange, scopeOf } from './muyassar-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const fileOf = (lang) => path.join(ROOT, MUYASSAR_DIR, `${lang}.json`)
@@ -30,7 +32,7 @@ export function header(lang, planned) {
   return {
     lang,
     set: 'muyassar',
-    about: `Item A1, batches 1 and 2 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into ${NAMES[lang]} by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28) that have no tafsir in ${NAMES[lang]} by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: \`ar\` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, \`sentences\` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), \`backSentences\` the translation back into English for the reviewer, \`glossaryTerms\` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.`,
+    about: `Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into ${NAMES[lang]} by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in ${NAMES[lang]} by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: \`ar\` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, \`sentences\` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), \`backSentences\` the translation back into English for the reviewer, \`glossaryTerms\` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.`,
     source: 'data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)',
     translator: 'Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/' + lang + '.json (muyassar)',
     label: 'ترجمة آلية',
@@ -84,10 +86,15 @@ async function next(lang, n, suras) {
   const s = await scopeOf(lang)
   const done = new Set((readFile(lang)?.rows ?? []).map((r) => r.id))
   const ctx = await muyassarContext(lang)
-  const [lo, hi] = suras ? suras.split('-').map(Number) : [1, 114]
+  // S1-S2 (whole suras) or S1:A1-S2:A2 (both included)
+  const [a, b] = (suras ?? '1-114').split('-')
+  const lo = a.split(':').map(Number)
+  const hi = (b ?? a).split(':').map(Number)
+  const from = [lo[0], lo[1] ?? 1]
+  const to = [hi[0], hi[1] ?? 999]
   const pending = s.ids.filter((id) => !done.has(id)).filter((id) => {
-    const sura = Number(id.split(':')[1])
-    return sura >= lo && sura <= (hi ?? lo)
+    const [, sura, aya] = id.split(':').map(Number)
+    return inAyahRange({ sura, aya }, from, to)
   })
   // al-Muyassar often explains several ayat together in one text: each text once, with the ayat that share it
   const groups = new Map()
