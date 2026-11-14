@@ -1,6 +1,7 @@
 // Method 2: the checker of the stored translations (CLAUDE.md §1 «الطريقة 2»; add-on 0072-add160 §أ2, §أ5).
 //
-//   node scripts/translate/check.mjs [--quiet]
+//   node scripts/translate/check.mjs [--quiet] [--muyassar | --sharh] [lang …]
+//   (with no flag: the two sets below, the Muyassar (A1) and the sharh (A2, scripts/translate/sharh-check.mjs))
 //
 // For each language and each set (data/method2/grade-takhrij/<lang>.json, data/method2/salaf/<lang>.json):
 //   1. the Arabic of every row is byte for byte the Arabic in our data now (a grade or takhrij shown by the app; the
@@ -237,7 +238,7 @@ export async function check({ quiet = false, only = null } = {}) {
 // --- the human meanings our data holds for an ayah, by the source the app shows for the language -------------------
 const MEANING_FILES = ['data/processed/meanings.jsonl', 'data/processed/meanings-add60.jsonl', 'data/processed/meanings-add158.jsonl', 'data/processed/ayah_translations.jsonl']
 let meaningCache = null
-function humanMeaning(lang, q) {
+export function humanMeaning(lang, q) {
   if (q.kind !== 'ayah') return ''
   if (!meaningCache) {
     meaningCache = new Map()
@@ -256,6 +257,18 @@ function humanMeaning(lang, q) {
     }
   }
   return meaningCache.get(`${lang}|${q.sourceKey ?? ''}|${q.sura}:${q.aya}`) ?? ''
+}
+
+/** decisions-1.3 #47: the exclamation and sentence-length guards are on our own words, not on a verbatim human quote
+ *  (the translator's text, given with its reference): the text with each human quote taken out. One small function, so
+ *  every set of method 2 (the Muyassar's humanQuotes, the sharh's ayahQuotes) reads the exemption the same way. */
+export function withoutHumanQuotes(text, quotes) {
+  let t = String(text ?? '')
+  for (const q of quotes ?? []) {
+    const s = typeof q === 'string' ? q : q?.text
+    if (s) t = t.split(s).join(' ')
+  }
+  return t
 }
 
 // --- Item A1 (decisions-1.3 #28): al-Tafsir al-Muyassar translated by method 2, data/method2/muyassar/<lang>.json ---
@@ -480,14 +493,23 @@ export async function checkMuyassar({ quiet = false, only = null, dir = P(MUYASS
   return { errors, warnings, stats }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// The run is not awaited at the top level: scripts/translate/sharh-check.mjs imports this module, and a top-level await
+// here would hold its evaluation open while that import waits for it.
+async function main() {
   const only = process.argv.slice(2).filter((a) => !a.startsWith('--'))
   const quiet = process.argv.includes('--quiet')
+  if (process.argv.includes('--sharh')) {
+    const { checkSharh } = await import('./sharh-check.mjs')
+    const { errors } = await checkSharh({ quiet, only: only.length ? only : null })
+    return errors.length ? 1 : 0
+  }
   if (process.argv.includes('--muyassar')) {
     const { errors } = await checkMuyassar({ quiet, only: only.length ? only : null })
-    process.exit(errors.length ? 1 : 0)
+    return errors.length ? 1 : 0
   }
   const { errors } = await check({ quiet, only: only.length ? only : null })
   const mu = await checkMuyassar({ quiet, only: only.length ? only : null })
-  process.exit(errors.length || mu.errors.length ? 1 : 0)
+  const sh = await (await import('./sharh-check.mjs')).checkSharh({ quiet, only: only.length ? only : null })
+  return errors.length || mu.errors.length || sh.errors.length ? 1 : 0
 }
+if (import.meta.url === `file://${process.argv[1]}`) main().then((code) => process.exit(code), (e) => (console.error(e), process.exit(1)))
