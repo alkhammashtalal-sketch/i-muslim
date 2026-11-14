@@ -6088,15 +6088,22 @@
    "id": "quran:23:28",
    "ar": "فإذا علوت السفينة مستقرًا عليها أنت ومن معك آمنين من الغرق، فقل: الحمد لله الذي نجَّانا من القوم الكافرين.",
    "sentences": [
-    "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, so sprich: Lob sei Allah, der uns vor dem ungläubigen Volk gerettet hat."
+    "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, so sprich: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
    ],
-   "text": "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, so sprich: Lob sei Allah, der uns vor dem ungläubigen Volk gerettet hat.",
+   "text": "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, so sprich: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
    "backSentences": [
-    "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, then say: Praise be to Allah, who saved us from the disbelieving people."
+    "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, then say: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
    ],
-   "backTranslation": "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, then say: Praise be to Allah, who saved us from the disbelieving people.",
-   "glossaryTerms": [
-    "m.kuffar"
+   "backTranslation": "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, then say: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.kuffar": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
+   },
+   "partialQuotes": [
+    {
+     "ref": "23:28",
+     "ar": "الحمد لله الذي نجَّانا من القوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -6298,13 +6305,13 @@
    "id": "quran:23:39",
    "ar": "فدعا رسولهم ربه قائلا رب انصرني عليهم بسبب تكذيبهم لي.",
    "sentences": [
-    "Da rief ihr Gesandter seinen Herrn an und sagte: Mein Herr, hilf mir gegen sie wegen ihres Leugnens meiner."
+    "Da rief ihr Gesandter seinen Herrn an und sagte: Mein Herr, hilf mir gegen sie weil sie mich für einen Lügner erklärt haben."
    ],
-   "text": "Da rief ihr Gesandter seinen Herrn an und sagte: Mein Herr, hilf mir gegen sie wegen ihres Leugnens meiner.",
+   "text": "Da rief ihr Gesandter seinen Herrn an und sagte: Mein Herr, hilf mir gegen sie weil sie mich für einen Lügner erklärt haben.",
    "backSentences": [
-    "Then their messenger called upon his Lord and said: My Lord, help me against them because of their denial of me."
+    "Then their messenger called upon his Lord and said: My Lord, help me against them because they have declared me a liar."
    ],
-   "backTranslation": "Then their messenger called upon his Lord and said: My Lord, help me against them because of their denial of me.",
+   "backTranslation": "Then their messenger called upon his Lord and said: My Lord, help me against them because they have declared me a liar.",
    "glossaryTerms": [
     "m.rabb"
    ],
@@ -6317,15 +6324,21 @@
    "id": "quran:23:40",
    "ar": "وقال الله مجيبًا لدعوته: عمَّا قليل ليصبحُنَّ نادمين، أي: بعد زمن قريب سيصير هؤلاء المكذبون نادمين.",
    "sentences": [
-    "Und Allah sagte als Antwort auf seine Bitte: In kurzer Zeit werden sie gewiss reuevoll sein, das heißt: Nach kurzer Zeit werden diese Leugner reuevoll werden."
+    "Und Allah sagte als Antwort auf seine Bitte: (amma qalilin la-yusbihunna nadimin), das heißt: Nach kurzer Zeit werden diese Leugner reuevoll werden."
    ],
-   "text": "Und Allah sagte als Antwort auf seine Bitte: In kurzer Zeit werden sie gewiss reuevoll sein, das heißt: Nach kurzer Zeit werden diese Leugner reuevoll werden.",
+   "text": "Und Allah sagte als Antwort auf seine Bitte: (amma qalilin la-yusbihunna nadimin), das heißt: Nach kurzer Zeit werden diese Leugner reuevoll werden.",
    "backSentences": [
-    "And Allah said in answer to his request: In a short while they will surely be remorseful, that is: after a short time these deniers will become remorseful."
+    "And Allah said in answer to his request: (amma qalilin la-yusbihunna nadimin), that is: after a short time these deniers will become remorseful."
    ],
-   "backTranslation": "And Allah said in answer to his request: In a short while they will surely be remorseful, that is: after a short time these deniers will become remorseful.",
+   "backTranslation": "And Allah said in answer to his request: (amma qalilin la-yusbihunna nadimin), that is: after a short time these deniers will become remorseful.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "23:40",
+     "ar": "عمَّا قليل ليصبحُنَّ نادمين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -6654,9 +6667,9 @@
    "id": "quran:23:57",
    "ar": "إنَّ الذين هم من خشية ربهم مشفقون وَجِلون مما خوَّفهم الله تعالى به.",
    "sentences": [
-    "Gewiss sind diejenigen, die aus Furcht vor ihrem Herrn besorgt und bang sind vor dem, womit Allah, der Erhabene, sie in Furcht versetzt hat."
+    "Gewiss, diejenigen, die aus Furcht vor ihrem Herrn besorgt und bang sind vor dem, womit Allah, der Erhabene, sie in Furcht versetzt hat."
    ],
-   "text": "Gewiss sind diejenigen, die aus Furcht vor ihrem Herrn besorgt und bang sind vor dem, womit Allah, der Erhabene, sie in Furcht versetzt hat.",
+   "text": "Gewiss, diejenigen, die aus Furcht vor ihrem Herrn besorgt und bang sind vor dem, womit Allah, der Erhabene, sie in Furcht versetzt hat.",
    "backSentences": [
     "Surely those who, out of fear of their Lord, are anxious and trembling at what Allah, the Exalted, has put them in fear of."
    ],
@@ -6790,13 +6803,13 @@
    "id": "quran:23:64",
    "ar": "حتى إذا أخذنا المترفين وأهل البطر منهم بعذابنا، إذا هم يرفعون أصواتهم يتضرعون مستغيثين.",
    "sentences": [
-    "Bis Wir, wenn Wir die Wohlhabenden und die Übermütigen unter ihnen mit Unserer Strafe packen, da erheben sie ihre Stimmen, flehen und rufen um Hilfe."
+    "Bis sie, wenn Wir die Wohlhabenden und die Übermütigen unter ihnen mit Unserer Strafe packen, sogleich ihre Stimmen erheben, flehen und rufen um Hilfe."
    ],
-   "text": "Bis Wir, wenn Wir die Wohlhabenden und die Übermütigen unter ihnen mit Unserer Strafe packen, da erheben sie ihre Stimmen, flehen und rufen um Hilfe.",
+   "text": "Bis sie, wenn Wir die Wohlhabenden und die Übermütigen unter ihnen mit Unserer Strafe packen, sogleich ihre Stimmen erheben, flehen und rufen um Hilfe.",
    "backSentences": [
-    "Until, when We seize the affluent and the arrogant among them with Our punishment, they raise their voices, imploring and calling for help."
+    "Until they, when We seize the affluent and the arrogant among them with Our punishment, immediately raise their voices, imploring and calling for help."
    ],
-   "backTranslation": "Until, when We seize the affluent and the arrogant among them with Our punishment, they raise their voices, imploring and calling for help.",
+   "backTranslation": "Until they, when We seize the affluent and the arrogant among them with Our punishment, immediately raise their voices, imploring and calling for help.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -6827,9 +6840,9 @@
    "ar": "قد كانت آيات القرآن تُقرأ عليكم؛ لتؤمنوا بها، فكنتم تنفرون من سماعها والتصديق بها، والعمل بها كما يفعل الناكص على عقبيه برجوعه إلى الوراء.",
    "sentences": [
     "Die Verse des Korans wurden euch vorgetragen;",
-    "damit ihr an sie glaubt, doch ihr schreckte davor zurück, sie zu hören, ihnen zu glauben und nach ihnen zu handeln, wie es einer tut, der sich auf seinen Fersen zurückwendet, indem er nach hinten zurückgeht."
+    "damit ihr an sie glaubt, doch ihr schrecktet davor zurück, sie zu hören, ihnen zu glauben und nach ihnen zu handeln, wie es einer tut, der sich auf seinen Fersen zurückwendet, indem er nach hinten zurückgeht."
    ],
-   "text": "Die Verse des Korans wurden euch vorgetragen; damit ihr an sie glaubt, doch ihr schreckte davor zurück, sie zu hören, ihnen zu glauben und nach ihnen zu handeln, wie es einer tut, der sich auf seinen Fersen zurückwendet, indem er nach hinten zurückgeht.",
+   "text": "Die Verse des Korans wurden euch vorgetragen; damit ihr an sie glaubt, doch ihr schrecktet davor zurück, sie zu hören, ihnen zu glauben und nach ihnen zu handeln, wie es einer tut, der sich auf seinen Fersen zurückwendet, indem er nach hinten zurückgeht.",
    "backSentences": [
     "The verses of the Quran were recited to you;",
     "so that you would believe in them, but you shrank from hearing them, believing them and acting by them, as one does who turns back on his heels, going backwards."
@@ -6847,9 +6860,9 @@
    "id": "quran:23:67",
    "ar": "تفعلون ذلك مستكبرين على الناس بغير الحق بسبب بيت الله الحرام، تقولون: نحن أهله لا نُغْلَب فيه، وتتسامرون حوله بالسيِّئ من القول.",
    "sentences": [
-    "Ihr tut dies, indem ihr euch ohne Recht über die Menschen erhebt wegen des Heiligen Hauses Allahs, ihr sagt: Wir sind seine Leute, in ihm werden wir nicht besiegt, und ihr unterhaltet euch nachts darum mit schlechten Reden."
+    "Ihr tut dies, indem ihr euch ohne Recht über die Menschen erhebt wegen des Heiligen Hauses Allahs, ihr sagt: Wir sind seine Leute, in ihm werden wir nicht besiegt, und ihr unterhaltet euch nachts in seiner Umgebung mit schlechten Reden."
    ],
-   "text": "Ihr tut dies, indem ihr euch ohne Recht über die Menschen erhebt wegen des Heiligen Hauses Allahs, ihr sagt: Wir sind seine Leute, in ihm werden wir nicht besiegt, und ihr unterhaltet euch nachts darum mit schlechten Reden.",
+   "text": "Ihr tut dies, indem ihr euch ohne Recht über die Menschen erhebt wegen des Heiligen Hauses Allahs, ihr sagt: Wir sind seine Leute, in ihm werden wir nicht besiegt, und ihr unterhaltet euch nachts in seiner Umgebung mit schlechten Reden.",
    "backSentences": [
     "You do this by exalting yourselves over people without right because of the Sacred House of Allah, you say: We are its people, in it we are not defeated, and you converse around it at night with evil talk."
    ],
@@ -7048,13 +7061,13 @@
    "id": "quran:23:77",
    "ar": "حتى إذا فتحنا عليهم بابًا من العذاب الشديد في الآخرة، إذا هم فيه آيسون من كل خير، متحيرون لا يدرون ما يصنعون.",
    "sentences": [
-    "Bis Wir, wenn Wir ihnen im Jenseits ein Tor zu schwerer Strafe öffnen, da sind sie darin ohne Hoffnung auf alles Gute, ratlos, und wissen nicht, was sie tun sollen."
+    "Bis sie, wenn Wir ihnen im Jenseits ein Tor zu schwerer Strafe öffnen, darin sogleich ohne Hoffnung auf alles Gute sind, ratlos, und nicht wissen, was sie tun sollen."
    ],
-   "text": "Bis Wir, wenn Wir ihnen im Jenseits ein Tor zu schwerer Strafe öffnen, da sind sie darin ohne Hoffnung auf alles Gute, ratlos, und wissen nicht, was sie tun sollen.",
+   "text": "Bis sie, wenn Wir ihnen im Jenseits ein Tor zu schwerer Strafe öffnen, darin sogleich ohne Hoffnung auf alles Gute sind, ratlos, und nicht wissen, was sie tun sollen.",
    "backSentences": [
-    "Until, when We open for them in the Hereafter a gate of severe punishment, they are in it without hope of anything good, at a loss, and do not know what to do."
+    "Until they, when We open for them in the Hereafter a gate of severe punishment, are immediately in it without hope of anything good, at a loss, and do not know what to do."
    ],
-   "backTranslation": "Until, when We open for them in the Hereafter a gate of severe punishment, they are in it without hope of anything good, at a loss, and do not know what to do.",
+   "backTranslation": "Until they, when We open for them in the Hereafter a gate of severe punishment, are immediately in it without hope of anything good, at a loss, and do not know what to do.",
    "glossaryTerms": [
     "m.akhirah"
    ],
@@ -7246,13 +7259,13 @@
    "id": "quran:23:88",
    "ar": "قل: مَن مالك كل شيء ومَن بيده خزائن كل شيء، ومَن يجير مَنِ استجار به، ولا يقدر أحد أن يُجير ويحمي مَن أراد الله إهلاكه، ولا يدفع الشر الذي قدَّره الله، إن كنتم تعلمون ذلك؟",
    "sentences": [
-    "Sprich: Wer ist der Besitzer von allem und in wessen Hand sind die Schatzkammern von allem, und wer gewährt Schutz dem, der bei ihm Schutz sucht, und niemand vermag Schutz zu gewähren und denjenigen zu schützen, dessen Vernichtung Allah will, noch das Übel abzuwenden, das Allah bestimmt hat, wenn ihr dies wisst?"
+    "Sprich: Wer ist der Besitzer von allem und in wessen Hand sind die Schatzkammern von allem, und wer gewährt Schutz dem, der bei Ihm Schutz sucht, und niemand vermag Schutz zu gewähren und denjenigen zu schützen, dessen Vernichtung Allah will, noch das Übel abzuwenden, das Allah bestimmt hat, wenn ihr dies wisst?"
    ],
-   "text": "Sprich: Wer ist der Besitzer von allem und in wessen Hand sind die Schatzkammern von allem, und wer gewährt Schutz dem, der bei ihm Schutz sucht, und niemand vermag Schutz zu gewähren und denjenigen zu schützen, dessen Vernichtung Allah will, noch das Übel abzuwenden, das Allah bestimmt hat, wenn ihr dies wisst?",
+   "text": "Sprich: Wer ist der Besitzer von allem und in wessen Hand sind die Schatzkammern von allem, und wer gewährt Schutz dem, der bei Ihm Schutz sucht, und niemand vermag Schutz zu gewähren und denjenigen zu schützen, dessen Vernichtung Allah will, noch das Übel abzuwenden, das Allah bestimmt hat, wenn ihr dies wisst?",
    "backSentences": [
-    "Say: Who is the owner of everything and in whose hand are the treasuries of everything, and who grants protection to the one who seeks protection with him, while no one is able to grant protection and to shield the one whose destruction Allah wills, nor to ward off the evil that Allah has decreed, if you know this?"
+    "Say: Who is the owner of everything and in whose hand are the treasuries of everything, and who grants protection to the one who seeks protection with Him, while no one is able to grant protection and to shield the one whose destruction Allah wills, nor to ward off the evil that Allah has decreed, if you know this?"
    ],
-   "backTranslation": "Say: Who is the owner of everything and in whose hand are the treasuries of everything, and who grants protection to the one who seeks protection with him, while no one is able to grant protection and to shield the one whose destruction Allah wills, nor to ward off the evil that Allah has decreed, if you know this?",
+   "backTranslation": "Say: Who is the owner of everything and in whose hand are the treasuries of everything, and who grants protection to the one who seeks protection with Him, while no one is able to grant protection and to shield the one whose destruction Allah wills, nor to ward off the evil that Allah has decreed, if you know this?",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -7305,10 +7318,10 @@
    "id": "quran:23:91",
    "ar": "لم يجعل الله لنفسه ولدًا، ولم يكن معه من معبود آخر؛ لأنه لو كان ثمة أكثر مِن معبود لانفرد كل معبود بمخلوقاته، ولكان بينهم مغالبة كشأن ملوك الدنيا، فيختلُّ نظام الكون، تنزَّه الله سبحانه وتعالى وتقدَّس عن وصفهم له بأن له شريكًا أو ولدًا.",
    "sentences": [
-    "Allah hat sich kein Kind genommen, und es gab keinen anderen Angebeteten neben Ihm;",
+    "Allah hat Sich kein Kind genommen, und es gab keinen anderen Angebeteten neben Ihm;",
     "denn gäbe es mehr als einen Angebeteten, würde jeder Angebetete sich seiner Geschöpfe allein bemächtigen, und es gäbe unter ihnen Wetteifer um die Oberhand wie bei den Königen des Diesseits, und die Ordnung des Alls geriete in Unordnung; fern ist Allah, gepriesen und erhaben ist Er, und heilig, davon, dass sie Ihm einen Teilhaber oder ein Kind zuschreiben."
    ],
-   "text": "Allah hat sich kein Kind genommen, und es gab keinen anderen Angebeteten neben Ihm; denn gäbe es mehr als einen Angebeteten, würde jeder Angebetete sich seiner Geschöpfe allein bemächtigen, und es gäbe unter ihnen Wetteifer um die Oberhand wie bei den Königen des Diesseits, und die Ordnung des Alls geriete in Unordnung; fern ist Allah, gepriesen und erhaben ist Er, und heilig, davon, dass sie Ihm einen Teilhaber oder ein Kind zuschreiben.",
+   "text": "Allah hat Sich kein Kind genommen, und es gab keinen anderen Angebeteten neben Ihm; denn gäbe es mehr als einen Angebeteten, würde jeder Angebetete sich seiner Geschöpfe allein bemächtigen, und es gäbe unter ihnen Wetteifer um die Oberhand wie bei den Königen des Diesseits, und die Ordnung des Alls geriete in Unordnung; fern ist Allah, gepriesen und erhaben ist Er, und heilig, davon, dass sie Ihm einen Teilhaber oder ein Kind zuschreiben.",
    "backSentences": [
     "Allah has taken no child, and there was no other object of worship alongside Him;",
     "for if there were more than one object of worship, each object of worship would take his creatures alone, and there would be rivalry for the upper hand among them like the kings of this world, and the order of the universe would fall into disorder; Allah is far, glorified and exalted is He, and holy, from their ascribing to Him a partner or a child."
@@ -7713,10 +7726,10 @@
    "id": "quran:23:111",
    "ar": "إني جزيت هذا الفريق من عبادي المؤمنين الفوز بالجنة؛ بسبب صبرهم على الأذى وطاعة الله.",
    "sentences": [
-    "Ich habe dieser Gruppe von Meinen gläubigen Dienern den Gewinn des Paradieses vergolten;",
+    "Ich habe dieser Gruppe von Meinen gläubigen Dienern mit dem Gewinn des Paradieses vergolten;",
     "wegen ihrer Geduld bei der Kränkung und im Gehorsam gegen Allah."
    ],
-   "text": "Ich habe dieser Gruppe von Meinen gläubigen Dienern den Gewinn des Paradieses vergolten; wegen ihrer Geduld bei der Kränkung und im Gehorsam gegen Allah.",
+   "text": "Ich habe dieser Gruppe von Meinen gläubigen Dienern mit dem Gewinn des Paradieses vergolten; wegen ihrer Geduld bei der Kränkung und im Gehorsam gegen Allah.",
    "backSentences": [
     "I have rewarded this group of My believing servants with the winning of Paradise;",
     "because of their patience in the face of harm and in obedience to Allah."
@@ -7823,13 +7836,13 @@
    "id": "quran:23:116",
    "ar": "فتعالى الله الملك المتصرف في كل شيء، الذي هو حق، ووعده حق، ووعيده حق، وكل شيء منه حق، وتَقَدَّس عن أن يخلق شيئًا عبثًا أو سفهًا، لا إله غيره ربُّ العرشِ الكريمِ، الذي هو أعظم المخلوقات.",
    "sentences": [
-    "So erhaben ist Allah, der König, der über alles verfügt, der die Wahrheit ist, dessen Versprechen wahr ist, dessen Androhung wahr ist und von dem alles wahr ist, und Er ist heilig darüber, etwas zum Spiel oder aus Torheit zu erschaffen; kein Gott außer Ihm, der Herr des edlen Thrones, der die größte der Schöpfungen ist."
+    "So erhaben ist Allah, der König, der über alles verfügt, der die Wahrheit ist, dessen Versprechen wahr ist, dessen Androhung wahr ist und von dem alles wahr ist, und Er ist in Seiner Heiligkeit darüber erhaben, etwas zum Spiel oder aus Torheit zu erschaffen; kein Gott außer Ihm, der Herr des edlen Thrones, der die größte der Schöpfungen ist."
    ],
-   "text": "So erhaben ist Allah, der König, der über alles verfügt, der die Wahrheit ist, dessen Versprechen wahr ist, dessen Androhung wahr ist und von dem alles wahr ist, und Er ist heilig darüber, etwas zum Spiel oder aus Torheit zu erschaffen; kein Gott außer Ihm, der Herr des edlen Thrones, der die größte der Schöpfungen ist.",
+   "text": "So erhaben ist Allah, der König, der über alles verfügt, der die Wahrheit ist, dessen Versprechen wahr ist, dessen Androhung wahr ist und von dem alles wahr ist, und Er ist in Seiner Heiligkeit darüber erhaben, etwas zum Spiel oder aus Torheit zu erschaffen; kein Gott außer Ihm, der Herr des edlen Thrones, der die größte der Schöpfungen ist.",
    "backSentences": [
-    "So exalted is Allah, the King, who disposes of everything, who is the truth, whose promise is true, whose threat is true and from whom everything is true, and He is holy beyond creating anything in play or in folly; no god but Him, the Lord of the noble Throne, which is the greatest of the creations."
+    "So exalted is Allah, the King, who disposes of everything, who is the truth, whose promise is true, whose threat is true and from whom everything is true, and He is, in His holiness, above creating anything in play or in folly; no god but Him, the Lord of the noble Throne, which is the greatest of the creations."
    ],
-   "backTranslation": "So exalted is Allah, the King, who disposes of everything, who is the truth, whose promise is true, whose threat is true and from whom everything is true, and He is holy beyond creating anything in play or in folly; no god but Him, the Lord of the noble Throne, which is the greatest of the creations.",
+   "backTranslation": "So exalted is Allah, the King, who disposes of everything, who is the truth, whose promise is true, whose threat is true and from whom everything is true, and He is, in His holiness, above creating anything in play or in folly; no god but Him, the Lord of the noble Throne, which is the greatest of the creations.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -7936,10 +7949,10 @@
    "id": "quran:24:3",
    "ar": "الزاني لا يرضى إلا بنكاح زانية أو مشركة لا تُقِرُّ بحرمة الزنى، والزانية لا ترضى إلا بنكاح زان أو مشرك لا يُقِرُّ بحرمة الزنى، أما العفيفون والعفيفات فإنهم لا يرضون بذلك، وحُرِّم ذلك النكاح على المؤمنين. وهذا دليل صريح على تحريم نكاح الزانية حتى تتوب، وكذلك تحريم إنكاح الزاني حتى يتوب.",
    "sentences": [
-    "Der Unzucht Begehende gibt sich nur mit der Heirat einer Unzucht begehenden oder götzendienerischen Frau zufrieden, die das Verbot der Unzucht nicht anerkennt, und die Unzucht Begehende gibt sich nur mit der Heirat eines Unzucht begehenden oder götzendienerischen Mannes zufrieden, der das Verbot der Unzucht nicht anerkennt; die Keuschen und die keuschen Frauen aber geben sich damit nicht zufrieden, und diese Heirat wurde den Gläubigen verboten.",
+    "Der Unzucht Begehende gibt sich nur mit der Heirat einer Unzucht begehenden oder götzendienerischen Frau zufrieden, die das Verbot der Unzucht nicht anerkennt, und die Unzucht Begehende gibt sich nur mit der Heirat eines Unzucht begehenden oder götzendienerischen Mannes zufrieden, der das Verbot der Unzucht nicht anerkennt; die keuschen Männer und Frauen aber geben sich damit nicht zufrieden, und diese Heirat wurde den Gläubigen verboten.",
     "Und das ist ein klarer Beleg für das Verbot, eine Unzucht Begehende zu heiraten, bis sie bereut, und ebenso für das Verbot, einen Unzucht Begehenden zu verheiraten, bis er bereut."
    ],
-   "text": "Der Unzucht Begehende gibt sich nur mit der Heirat einer Unzucht begehenden oder götzendienerischen Frau zufrieden, die das Verbot der Unzucht nicht anerkennt, und die Unzucht Begehende gibt sich nur mit der Heirat eines Unzucht begehenden oder götzendienerischen Mannes zufrieden, der das Verbot der Unzucht nicht anerkennt; die Keuschen und die keuschen Frauen aber geben sich damit nicht zufrieden, und diese Heirat wurde den Gläubigen verboten. Und das ist ein klarer Beleg für das Verbot, eine Unzucht Begehende zu heiraten, bis sie bereut, und ebenso für das Verbot, einen Unzucht Begehenden zu verheiraten, bis er bereut.",
+   "text": "Der Unzucht Begehende gibt sich nur mit der Heirat einer Unzucht begehenden oder götzendienerischen Frau zufrieden, die das Verbot der Unzucht nicht anerkennt, und die Unzucht Begehende gibt sich nur mit der Heirat eines Unzucht begehenden oder götzendienerischen Mannes zufrieden, der das Verbot der Unzucht nicht anerkennt; die keuschen Männer und Frauen aber geben sich damit nicht zufrieden, und diese Heirat wurde den Gläubigen verboten. Und das ist ein klarer Beleg für das Verbot, eine Unzucht Begehende zu heiraten, bis sie bereut, und ebenso für das Verbot, einen Unzucht Begehenden zu verheiraten, bis er bereut.",
    "backSentences": [
     "The man who commits fornication is content only with marrying a woman who commits fornication or an idolatress who does not acknowledge the prohibition of fornication, and the woman who commits fornication is content only with marrying a man who commits fornication or an idolater who does not acknowledge the prohibition of fornication; but the chaste men and chaste women are not content with that, and this marriage was forbidden to the believers.",
     "And this is a clear proof of the prohibition of marrying a woman who commits fornication until she repents, and likewise of the prohibition of giving a man who commits fornication in marriage until he repents."
@@ -8194,13 +8207,13 @@
    "id": "quran:24:16",
    "ar": "وهلا قلتم عند سماعكم إياه: ما يَحِلُّ لنا الكلام بهذا الكذب، تنزيهًا لك - يارب - مِن قول ذلك على زوجة رسولك محمد صلى الله عليه وسلم، فهو كذب عظيم في الوزر واستحقاق الذنب.",
    "sentences": [
-    "Hättet ihr doch, als ihr sie hörtet, gesagt: Uns ist es nicht erlaubt, diese Lüge auszusprechen, fern bist Du, mein Herr, davon, dies über die Ehefrau Deines Gesandten Muhammad ﷺ zu sagen, denn es ist eine Lüge, gewaltig an Last und an verdienter Schuld."
+    "Hättet ihr doch, als ihr sie hörtet, gesagt: Uns ist es nicht erlaubt, diese Lüge auszusprechen, gepriesen seist Du, mein Herr, darüber erhaben, dass so etwas über die Ehefrau Deines Gesandten Muhammad ﷺ gesagt wird, denn es ist eine Lüge, gewaltig an Last und an verdienter Schuld."
    ],
-   "text": "Hättet ihr doch, als ihr sie hörtet, gesagt: Uns ist es nicht erlaubt, diese Lüge auszusprechen, fern bist Du, mein Herr, davon, dies über die Ehefrau Deines Gesandten Muhammad ﷺ zu sagen, denn es ist eine Lüge, gewaltig an Last und an verdienter Schuld.",
+   "text": "Hättet ihr doch, als ihr sie hörtet, gesagt: Uns ist es nicht erlaubt, diese Lüge auszusprechen, gepriesen seist Du, mein Herr, darüber erhaben, dass so etwas über die Ehefrau Deines Gesandten Muhammad ﷺ gesagt wird, denn es ist eine Lüge, gewaltig an Last und an verdienter Schuld.",
    "backSentences": [
-    "If only you had said, when you heard it: It is not permitted for us to utter this lie, far are You, my Lord, from saying this about the wife of Your Messenger Muhammad ﷺ, for it is a lie, mighty in burden and in deserved guilt."
+    "If only you had said, when you heard it: It is not permitted for us to utter this lie, glorified are You, my Lord, above such a thing being said about the wife of Your Messenger Muhammad ﷺ, for it is a lie, mighty in burden and in deserved guilt."
    ],
-   "backTranslation": "If only you had said, when you heard it: It is not permitted for us to utter this lie, far are You, my Lord, from saying this about the wife of Your Messenger Muhammad ﷺ, for it is a lie, mighty in burden and in deserved guilt.",
+   "backTranslation": "If only you had said, when you heard it: It is not permitted for us to utter this lie, glorified are You, my Lord, above such a thing being said about the wife of Your Messenger Muhammad ﷺ, for it is a lie, mighty in burden and in deserved guilt.",
    "glossaryTerms": [
     "m.saw"
    ],
@@ -8273,13 +8286,13 @@
    "id": "quran:24:20",
    "ar": "ولولا فَضْلُ الله على مَن وقع في حديث الإفك ورحمته بهم، وأن الله يرحم عباده المؤمنين رحمة واسعة في عاجلهم وآجلهم، لما بيَّن هذه الأحكام والمواعظ، ولَعاجل مَن خالف أمره بالعقوبة.",
    "sentences": [
-    "Und gäbe es nicht die Huld Allahs gegenüber dem, der in die Verleumdungsgeschichte geraten ist, und Seine Barmherzigkeit mit ihnen, und dass Allah Seinen gläubigen Dienern mit weiter Barmherzigkeit in ihrem Jetzt und ihrem Später erbarmend ist, hätte Er diese Bestimmungen und Ermahnungen nicht dargelegt und den, der Seinem Befehl zuwiderhandelte, sofort mit Strafe getroffen."
+    "Und gäbe es nicht die Huld Allahs gegenüber dem, der in die Verleumdungsgeschichte geraten ist, und Seine Barmherzigkeit mit ihnen, und dass Allah Sich Seiner gläubigen Diener jetzt und künftig mit weiter Barmherzigkeit erbarmt, hätte Er diese Bestimmungen und Ermahnungen nicht dargelegt und den, der Seinem Befehl zuwiderhandelte, sofort mit Strafe getroffen."
    ],
-   "text": "Und gäbe es nicht die Huld Allahs gegenüber dem, der in die Verleumdungsgeschichte geraten ist, und Seine Barmherzigkeit mit ihnen, und dass Allah Seinen gläubigen Dienern mit weiter Barmherzigkeit in ihrem Jetzt und ihrem Später erbarmend ist, hätte Er diese Bestimmungen und Ermahnungen nicht dargelegt und den, der Seinem Befehl zuwiderhandelte, sofort mit Strafe getroffen.",
+   "text": "Und gäbe es nicht die Huld Allahs gegenüber dem, der in die Verleumdungsgeschichte geraten ist, und Seine Barmherzigkeit mit ihnen, und dass Allah Sich Seiner gläubigen Diener jetzt und künftig mit weiter Barmherzigkeit erbarmt, hätte Er diese Bestimmungen und Ermahnungen nicht dargelegt und den, der Seinem Befehl zuwiderhandelte, sofort mit Strafe getroffen.",
    "backSentences": [
-    "And were it not for Allah's bounty toward whoever fell into the story of the slander, and His mercy toward them, and that Allah shows His believing servants wide mercy in their present and their later, He would not have set out these rulings and admonitions and would have struck whoever went against His command with punishment at once."
+    "And were it not for Allah's bounty toward whoever fell into the story of the slander, and His mercy toward them, and that Allah has mercy on His believing servants, now and in the future, with wide mercy, He would not have set out these rulings and admonitions and would have struck whoever went against His command with punishment at once."
    ],
-   "backTranslation": "And were it not for Allah's bounty toward whoever fell into the story of the slander, and His mercy toward them, and that Allah shows His believing servants wide mercy in their present and their later, He would not have set out these rulings and admonitions and would have struck whoever went against His command with punishment at once.",
+   "backTranslation": "And were it not for Allah's bounty toward whoever fell into the story of the slander, and His mercy toward them, and that Allah has mercy on His believing servants, now and in the future, with wide mercy, He would not have set out these rulings and admonitions and would have struck whoever went against His command with punishment at once.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
@@ -8346,15 +8359,15 @@
    "id": "quran:24:23",
    "ar": "إن الذين يقذفون بالزنى العفيفات الغافلات المؤمنات اللاتي لم يخطر ذلك بقلوبهن، مطرودون من رحمة الله في الدنيا والآخرة، ولهم عذاب عظيم في نار جهنم. وفي هذه الآية دليل على كفر من سبَّ، أو اتهم زوجة من زوجات النبي صلى الله عليه وسلم بسوء.",
    "sentences": [
-    "Gewiss sind diejenigen, die keusche, unbedachte gläubige Frauen, denen so etwas nie in den Sinn kam, der Unzucht beschuldigen, aus der Barmherzigkeit Allahs im Diesseits und im Jenseits verstoßen, und sie haben im Feuer der Hölle eine gewaltige Strafe.",
+    "Gewiss sind diejenigen, die keusche, ahnungslose gläubige Frauen, denen so etwas nie in den Sinn kam, der Unzucht beschuldigen, aus der Barmherzigkeit Allahs im Diesseits und im Jenseits verstoßen, und sie haben im Feuer der Hölle eine gewaltige Strafe.",
     "Und in diesem Vers liegt ein Beleg für den Unglauben dessen, der eine der Ehefrauen des Propheten ﷺ schmäht oder mit Schlechtem beschuldigt."
    ],
-   "text": "Gewiss sind diejenigen, die keusche, unbedachte gläubige Frauen, denen so etwas nie in den Sinn kam, der Unzucht beschuldigen, aus der Barmherzigkeit Allahs im Diesseits und im Jenseits verstoßen, und sie haben im Feuer der Hölle eine gewaltige Strafe. Und in diesem Vers liegt ein Beleg für den Unglauben dessen, der eine der Ehefrauen des Propheten ﷺ schmäht oder mit Schlechtem beschuldigt.",
+   "text": "Gewiss sind diejenigen, die keusche, ahnungslose gläubige Frauen, denen so etwas nie in den Sinn kam, der Unzucht beschuldigen, aus der Barmherzigkeit Allahs im Diesseits und im Jenseits verstoßen, und sie haben im Feuer der Hölle eine gewaltige Strafe. Und in diesem Vers liegt ein Beleg für den Unglauben dessen, der eine der Ehefrauen des Propheten ﷺ schmäht oder mit Schlechtem beschuldigt.",
    "backSentences": [
-    "Surely those who accuse chaste, unwary believing women, to whom such a thing never occurred, of fornication, are cast out from Allah's mercy in this world and the Hereafter, and they have in the Fire of Hell a mighty punishment.",
+    "Surely those who accuse chaste, unsuspecting believing women, to whom such a thing never occurred, of fornication, are cast out from Allah's mercy in this world and the Hereafter, and they have in the Fire of Hell a mighty punishment.",
     "And in this verse there is evidence of the disbelief of whoever reviles or accuses one of the wives of the Prophet ﷺ of evil."
    ],
-   "backTranslation": "Surely those who accuse chaste, unwary believing women, to whom such a thing never occurred, of fornication, are cast out from Allah's mercy in this world and the Hereafter, and they have in the Fire of Hell a mighty punishment. And in this verse there is evidence of the disbelief of whoever reviles or accuses one of the wives of the Prophet ﷺ of evil.",
+   "backTranslation": "Surely those who accuse chaste, unsuspecting believing women, to whom such a thing never occurred, of fornication, are cast out from Allah's mercy in this world and the Hereafter, and they have in the Fire of Hell a mighty punishment. And in this verse there is evidence of the disbelief of whoever reviles or accuses one of the wives of the Prophet ﷺ of evil.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -8431,16 +8444,16 @@
    "ar": "فإن لم تجدوا في بيوت الآخرين أحدًا فلا تدخلوها حتى يوجد مَن يأذن لكم، فإن لم يأذن، بل قال لكم: ارجعوا فارجعوا، ولا تُلحُّوا، فإن الرجوع عندئذ أطهر لكم؛ لأن للإنسان أحوالا يكره اطلاع أحد عليها. والله بما تعملون عليم، فيجازي كل عامل بعمله.",
    "sentences": [
     "Wenn ihr in den Häusern anderer niemanden findet, so betretet sie nicht, bis jemand da ist, der euch erlaubt, und wenn er nicht erlaubt, sondern zu euch sagt: Kehrt um, so kehrt um und dringt nicht weiter, denn die Umkehr ist dann reiner für euch;",
-    "denn der Mensch hat Verhältnisse, in die er nicht will, dass jemand Einblick nimmt.",
+    "denn der Mensch hat Umstände, in die er niemanden Einblick nehmen lassen will.",
     "Und Allah ist wissend um das, was ihr tut, und vergilt jedem Handelnden nach seiner Tat."
    ],
-   "text": "Wenn ihr in den Häusern anderer niemanden findet, so betretet sie nicht, bis jemand da ist, der euch erlaubt, und wenn er nicht erlaubt, sondern zu euch sagt: Kehrt um, so kehrt um und dringt nicht weiter, denn die Umkehr ist dann reiner für euch; denn der Mensch hat Verhältnisse, in die er nicht will, dass jemand Einblick nimmt. Und Allah ist wissend um das, was ihr tut, und vergilt jedem Handelnden nach seiner Tat.",
+   "text": "Wenn ihr in den Häusern anderer niemanden findet, so betretet sie nicht, bis jemand da ist, der euch erlaubt, und wenn er nicht erlaubt, sondern zu euch sagt: Kehrt um, so kehrt um und dringt nicht weiter, denn die Umkehr ist dann reiner für euch; denn der Mensch hat Umstände, in die er niemanden Einblick nehmen lassen will. Und Allah ist wissend um das, was ihr tut, und vergilt jedem Handelnden nach seiner Tat.",
    "backSentences": [
     "If you find no one in the houses of others, do not enter them until there is someone who permits you, and if he does not permit but says to you: Go back, then go back and do not insist, for going back is then purer for you;",
-    "for a person has circumstances into which he does not want anyone to look.",
+    "for a person has circumstances into which he does not want to let anyone look.",
     "And Allah is knowing of what you do, and repays every doer according to his deed."
    ],
-   "backTranslation": "If you find no one in the houses of others, do not enter them until there is someone who permits you, and if he does not permit but says to you: Go back, then go back and do not insist, for going back is then purer for you; for a person has circumstances into which he does not want anyone to look. And Allah is knowing of what you do, and repays every doer according to his deed.",
+   "backTranslation": "If you find no one in the houses of others, do not enter them until there is someone who permits you, and if he does not permit but says to you: Go back, then go back and do not insist, for going back is then purer for you; for a person has circumstances into which he does not want to let anyone look. And Allah is knowing of what you do, and repays every doer according to his deed.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -8497,21 +8510,21 @@
    "id": "quran:24:31",
    "ar": "وقل للمؤمنات يغضضن من أبصارهن عمَّا لا يحلُّ لهن من العورات، ويحفظن فروجهن عمَّا حَرَّم الله، ولا يُظهرن زينتهن للرجال، بل يجتهدن في إخفائها إلا الثياب الظاهرة التي جرت العادة بلُبْسها، إذا لم يكن في ذلك ما يدعو إلى الفتنة بها، وليلقين بأغطية رؤوسهن على فتحات صدورهن مغطيات وجوههن؛ ليكمل سترهن، ولا يُظْهِرْنَ الزينة الخفية إلا لأزواجهن؛ إذ يرون منهن ما لا يرى غيرهم. وبعضها، كالوجه، والعنق، واليدين، والساعدين يباح رؤيته لآبائهن أو آباء أزواجهن أو أبنائهن أو أبناء أزواجهن أو إخوانهن أو أبناء إخوانهن أو أبناء أخواتهن أو نسائهن المسلمات دون الكافرات، أو ما ملكن مِنَ العبيد، أو التابعين من الرجال الذين لا غرض ولا حاجة لهم في النساء، مثل البُلْه الذين يتبعون غيرهم للطعام والشراب فحسب، أو الأطفال الصغار الذين ليس لهم علم بأمور عورات النساء، ولم توجد فيهم الشهوة بعد، ولا يضرب النساء عند سَيْرهن بأرجلهن ليُسْمِعْن صوت ما خفي من زينتهن كالخلخال ونحوه، وارجعوا- أيها المؤمنون- إلى طاعة الله فيما أمركم به من هذه الصفات الجميلة والأخلاق الحميدة، واتركوا ما كان عليه أهل الجاهلية من الأخلاق والصفات الرذيلة؛ رجاء أن تفوزوا بخيري الدنيا والآخرة.",
    "sentences": [
-    "Und sprich zu den gläubigen Frauen, dass sie ihre Blicke senken von dem, was ihnen an Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, und ihren Schmuck den Männern nicht zeigen, sondern sich bemühen, ihn zu verbergen, außer den äußeren Kleidern, die man üblicherweise trägt, wenn darin nichts liegt, was zur Versuchung durch sie anreizt, und dass sie die Tücher ihrer Köpfe über die Öffnungen ihrer Brüste legen und ihre Gesichter bedecken;",
+    "Und sprich zu den gläubigen Frauen, dass sie ihre Blicke senken von dem, was ihnen an Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, und ihren Schmuck den Männern nicht zeigen, sondern sich bemühen, ihn zu verbergen, außer den äußeren Kleidern, die man üblicherweise trägt, wenn darin nichts liegt, was zur Versuchung durch sie anreizt, und dass sie ihre Kopftücher über ihre Halsausschnitte legen und ihre Gesichter bedecken;",
     "damit ihre Verhüllung vollkommen ist, und den verborgenen Schmuck nur ihren Ehemännern zeigen;",
     "da sie von ihnen sehen, was andere nicht sehen.",
     "Und einiges davon, wie das Gesicht, der Hals, die Hände und die Unterarme, darf von ihren Vätern oder den Vätern ihrer Ehemänner oder ihren Söhnen oder den Söhnen ihrer Ehemänner oder ihren Brüdern oder den Söhnen ihrer Brüder oder den Söhnen ihrer Schwestern oder ihren muslimischen Frauen, nicht den ungläubigen, oder den Sklaven, die sie besitzen, oder den männlichen Gefolgsleuten, die kein Verlangen und kein Bedürfnis nach Frauen haben, wie die Einfältigen, die anderen nur wegen Essen und Trinken folgen, oder den kleinen Kindern, die kein Wissen von den Dingen der Blößen der Frauen haben und in denen es noch kein Begehren gibt, gesehen werden, und die Frauen sollen beim Gehen nicht mit ihren Füßen aufstampfen, um den Klang dessen hörbar zu machen, was von ihrem Schmuck verborgen ist, wie Fußkettchen und Ähnliches, und kehrt, ihr Gläubigen, zum Gehorsam gegen Allah zurück in dem, was Er euch an diesen schönen Eigenschaften und lobenswerten Charakterzügen befohlen hat, und lasst, was die Leute der Dschahiliyya an üblen Charakterzügen und Eigenschaften hatten;",
     "in der Hoffnung, dass ihr das Gute des Diesseits und des Jenseits erlangt."
    ],
-   "text": "Und sprich zu den gläubigen Frauen, dass sie ihre Blicke senken von dem, was ihnen an Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, und ihren Schmuck den Männern nicht zeigen, sondern sich bemühen, ihn zu verbergen, außer den äußeren Kleidern, die man üblicherweise trägt, wenn darin nichts liegt, was zur Versuchung durch sie anreizt, und dass sie die Tücher ihrer Köpfe über die Öffnungen ihrer Brüste legen und ihre Gesichter bedecken; damit ihre Verhüllung vollkommen ist, und den verborgenen Schmuck nur ihren Ehemännern zeigen; da sie von ihnen sehen, was andere nicht sehen. Und einiges davon, wie das Gesicht, der Hals, die Hände und die Unterarme, darf von ihren Vätern oder den Vätern ihrer Ehemänner oder ihren Söhnen oder den Söhnen ihrer Ehemänner oder ihren Brüdern oder den Söhnen ihrer Brüder oder den Söhnen ihrer Schwestern oder ihren muslimischen Frauen, nicht den ungläubigen, oder den Sklaven, die sie besitzen, oder den männlichen Gefolgsleuten, die kein Verlangen und kein Bedürfnis nach Frauen haben, wie die Einfältigen, die anderen nur wegen Essen und Trinken folgen, oder den kleinen Kindern, die kein Wissen von den Dingen der Blößen der Frauen haben und in denen es noch kein Begehren gibt, gesehen werden, und die Frauen sollen beim Gehen nicht mit ihren Füßen aufstampfen, um den Klang dessen hörbar zu machen, was von ihrem Schmuck verborgen ist, wie Fußkettchen und Ähnliches, und kehrt, ihr Gläubigen, zum Gehorsam gegen Allah zurück in dem, was Er euch an diesen schönen Eigenschaften und lobenswerten Charakterzügen befohlen hat, und lasst, was die Leute der Dschahiliyya an üblen Charakterzügen und Eigenschaften hatten; in der Hoffnung, dass ihr das Gute des Diesseits und des Jenseits erlangt.",
+   "text": "Und sprich zu den gläubigen Frauen, dass sie ihre Blicke senken von dem, was ihnen an Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, und ihren Schmuck den Männern nicht zeigen, sondern sich bemühen, ihn zu verbergen, außer den äußeren Kleidern, die man üblicherweise trägt, wenn darin nichts liegt, was zur Versuchung durch sie anreizt, und dass sie ihre Kopftücher über ihre Halsausschnitte legen und ihre Gesichter bedecken; damit ihre Verhüllung vollkommen ist, und den verborgenen Schmuck nur ihren Ehemännern zeigen; da sie von ihnen sehen, was andere nicht sehen. Und einiges davon, wie das Gesicht, der Hals, die Hände und die Unterarme, darf von ihren Vätern oder den Vätern ihrer Ehemänner oder ihren Söhnen oder den Söhnen ihrer Ehemänner oder ihren Brüdern oder den Söhnen ihrer Brüder oder den Söhnen ihrer Schwestern oder ihren muslimischen Frauen, nicht den ungläubigen, oder den Sklaven, die sie besitzen, oder den männlichen Gefolgsleuten, die kein Verlangen und kein Bedürfnis nach Frauen haben, wie die Einfältigen, die anderen nur wegen Essen und Trinken folgen, oder den kleinen Kindern, die kein Wissen von den Dingen der Blößen der Frauen haben und in denen es noch kein Begehren gibt, gesehen werden, und die Frauen sollen beim Gehen nicht mit ihren Füßen aufstampfen, um den Klang dessen hörbar zu machen, was von ihrem Schmuck verborgen ist, wie Fußkettchen und Ähnliches, und kehrt, ihr Gläubigen, zum Gehorsam gegen Allah zurück in dem, was Er euch an diesen schönen Eigenschaften und lobenswerten Charakterzügen befohlen hat, und lasst, was die Leute der Dschahiliyya an üblen Charakterzügen und Eigenschaften hatten; in der Hoffnung, dass ihr das Gute des Diesseits und des Jenseits erlangt.",
    "backSentences": [
-    "And say to the believing women that they lower their gaze from what is not lawful for them of nakedness, and guard their chastity from what Allah has forbidden, and not show their adornment to men, but strive to conceal it, except the outer clothes that are customarily worn, if there is nothing in that which invites temptation by them, and that they lay the covers of their heads over the openings of their chests and cover their faces;",
+    "And say to the believing women that they lower their gaze from what is not lawful for them of nakedness, and guard their chastity from what Allah has forbidden, and not show their adornment to men, but strive to conceal it, except the outer clothes that are customarily worn, if there is nothing in that which invites temptation by them, and that they lay their head coverings over their necklines and cover their faces;",
     "so that their covering is complete, and show the hidden adornment only to their husbands;",
     "since they see of them what others do not see.",
     "And some of it, such as the face, the neck, the hands and the forearms, may be seen by their fathers or the fathers of their husbands or their sons or the sons of their husbands or their brothers or the sons of their brothers or the sons of their sisters or their Muslim women, not the disbelieving ones, or the slaves they own, or the male followers who have no desire and no need for women, such as the simple-minded who follow others only for food and drink, or small children who have no knowledge of the matters of women's nakedness and in whom there is yet no desire, and women should not stamp with their feet when walking to make audible the sound of what is hidden of their adornment, such as anklets and the like, and return, O believers, to obedience to Allah in what He has commanded you of these beautiful qualities and praiseworthy character traits, and leave what the people of the Jahiliyyah had of bad character traits and qualities;",
     "in the hope that you attain the good of this world and the Hereafter."
    ],
-   "backTranslation": "And say to the believing women that they lower their gaze from what is not lawful for them of nakedness, and guard their chastity from what Allah has forbidden, and not show their adornment to men, but strive to conceal it, except the outer clothes that are customarily worn, if there is nothing in that which invites temptation by them, and that they lay the covers of their heads over the openings of their chests and cover their faces; so that their covering is complete, and show the hidden adornment only to their husbands; since they see of them what others do not see. And some of it, such as the face, the neck, the hands and the forearms, may be seen by their fathers or the fathers of their husbands or their sons or the sons of their husbands or their brothers or the sons of their brothers or the sons of their sisters or their Muslim women, not the disbelieving ones, or the slaves they own, or the male followers who have no desire and no need for women, such as the simple-minded who follow others only for food and drink, or small children who have no knowledge of the matters of women's nakedness and in whom there is yet no desire, and women should not stamp with their feet when walking to make audible the sound of what is hidden of their adornment, such as anklets and the like, and return, O believers, to obedience to Allah in what He has commanded you of these beautiful qualities and praiseworthy character traits, and leave what the people of the Jahiliyyah had of bad character traits and qualities; in the hope that you attain the good of this world and the Hereafter.",
+   "backTranslation": "And say to the believing women that they lower their gaze from what is not lawful for them of nakedness, and guard their chastity from what Allah has forbidden, and not show their adornment to men, but strive to conceal it, except the outer clothes that are customarily worn, if there is nothing in that which invites temptation by them, and that they lay their head coverings over their necklines and cover their faces; so that their covering is complete, and show the hidden adornment only to their husbands; since they see of them what others do not see. And some of it, such as the face, the neck, the hands and the forearms, may be seen by their fathers or the fathers of their husbands or their sons or the sons of their husbands or their brothers or the sons of their brothers or the sons of their sisters or their Muslim women, not the disbelieving ones, or the slaves they own, or the male followers who have no desire and no need for women, such as the simple-minded who follow others only for food and drink, or small children who have no knowledge of the matters of women's nakedness and in whom there is yet no desire, and women should not stamp with their feet when walking to make audible the sound of what is hidden of their adornment, such as anklets and the like, and return, O believers, to obedience to Allah in what He has commanded you of these beautiful qualities and praiseworthy character traits, and leave what the people of the Jahiliyyah had of bad character traits and qualities; in the hope that you attain the good of this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -8549,21 +8562,21 @@
    "id": "quran:24:33",
    "ar": "والذين لا يستطيعون الزواج لفقرهم أو غيره فليطلبوا العفة عمَّا حَرَّمَ الله حتى يغنيهم الله من فضله، وييسر لهم الزواج. والذين يريدون أن يتحرروا من العبيد والإماء بمكاتبة أسيادهم على بعض المال يؤدونه إليهم، فعلى مالكيهم أن يكاتبوهم على ذلك إن علموا فيهم خيرًا: مِن رشد وقدرة على الكسب وصلاح في الدين، وعليهم أن يعطوهم شيئًا من المال أو أن يحطوا عنهم مما كُوتبوا عليه. ولا يجوز لكم إكراه جواريكم على الزنى طلبًا للمال، وكيف يقع منكم ذلك وهن يُرِدْن العفة وأنتم تأبونها؟ وفي هذا غاية التشنيع لفعلهم القبيح. ومن يكرههنَّ على الزنى فإن الله تعالى من بعد إكراههن غفور لهن رحيم بهن، والإثم على مَن أكْرههن.",
    "sentences": [
-    "Und diejenigen, die wegen ihrer Armut oder aus anderem Grund nicht heiraten können, sollen Keuschheit suchen vor dem, was Allah verboten hat, bis Allah sie aus Seiner Huld reich macht und ihnen die Heirat erleichtert.",
+    "Und diejenigen, die wegen ihrer Armut oder aus anderem Grund nicht heiraten können, sollen sich keusch von dem fernhalten, was Allah verboten hat, bis Allah sie aus Seiner Huld reich macht und ihnen die Heirat erleichtert.",
     "Und diejenigen unter den Sklaven und Sklavinnen, die sich freikaufen wollen, durch einen Vertrag mit ihren Herren über einen Geldbetrag, den sie ihnen zahlen, so obliegt es ihren Besitzern, den Vertrag mit ihnen darüber zu schließen, wenn sie an ihnen Gutes erkennen: an Besonnenheit, Erwerbsfähigkeit und Rechtschaffenheit in der Religion, und sie sollen ihnen etwas von dem Geld geben oder ihnen von dem erlassen, worauf der Vertrag geschlossen wurde.",
-    "Und es ist euch nicht erlaubt, eure Sklavinnen zur Unzucht zu zwingen, um Geld zu erlangen, und wie kann euch das geschehen, da sie Keuschheit wollen und ihr sie ablehnt?",
+    "Und es ist euch nicht erlaubt, eure Sklavinnen zur Unzucht zu zwingen, um Geld zu erlangen, und wie könnt ihr so etwas tun, da sie Keuschheit wollen und ihr sie ablehnt?",
     "Und darin liegt äußerste Anprangerung ihrer hässlichen Tat.",
     "Und wer sie zur Unzucht zwingt, so ist Allah, der Erhabene, nach ihrer Nötigung ihnen gegenüber vergebend und barmherzig, und die Sünde liegt bei dem, der sie gezwungen hat."
    ],
-   "text": "Und diejenigen, die wegen ihrer Armut oder aus anderem Grund nicht heiraten können, sollen Keuschheit suchen vor dem, was Allah verboten hat, bis Allah sie aus Seiner Huld reich macht und ihnen die Heirat erleichtert. Und diejenigen unter den Sklaven und Sklavinnen, die sich freikaufen wollen, durch einen Vertrag mit ihren Herren über einen Geldbetrag, den sie ihnen zahlen, so obliegt es ihren Besitzern, den Vertrag mit ihnen darüber zu schließen, wenn sie an ihnen Gutes erkennen: an Besonnenheit, Erwerbsfähigkeit und Rechtschaffenheit in der Religion, und sie sollen ihnen etwas von dem Geld geben oder ihnen von dem erlassen, worauf der Vertrag geschlossen wurde. Und es ist euch nicht erlaubt, eure Sklavinnen zur Unzucht zu zwingen, um Geld zu erlangen, und wie kann euch das geschehen, da sie Keuschheit wollen und ihr sie ablehnt? Und darin liegt äußerste Anprangerung ihrer hässlichen Tat. Und wer sie zur Unzucht zwingt, so ist Allah, der Erhabene, nach ihrer Nötigung ihnen gegenüber vergebend und barmherzig, und die Sünde liegt bei dem, der sie gezwungen hat.",
+   "text": "Und diejenigen, die wegen ihrer Armut oder aus anderem Grund nicht heiraten können, sollen sich keusch von dem fernhalten, was Allah verboten hat, bis Allah sie aus Seiner Huld reich macht und ihnen die Heirat erleichtert. Und diejenigen unter den Sklaven und Sklavinnen, die sich freikaufen wollen, durch einen Vertrag mit ihren Herren über einen Geldbetrag, den sie ihnen zahlen, so obliegt es ihren Besitzern, den Vertrag mit ihnen darüber zu schließen, wenn sie an ihnen Gutes erkennen: an Besonnenheit, Erwerbsfähigkeit und Rechtschaffenheit in der Religion, und sie sollen ihnen etwas von dem Geld geben oder ihnen von dem erlassen, worauf der Vertrag geschlossen wurde. Und es ist euch nicht erlaubt, eure Sklavinnen zur Unzucht zu zwingen, um Geld zu erlangen, und wie könnt ihr so etwas tun, da sie Keuschheit wollen und ihr sie ablehnt? Und darin liegt äußerste Anprangerung ihrer hässlichen Tat. Und wer sie zur Unzucht zwingt, so ist Allah, der Erhabene, nach ihrer Nötigung ihnen gegenüber vergebend und barmherzig, und die Sünde liegt bei dem, der sie gezwungen hat.",
    "backSentences": [
-    "And those who cannot marry because of their poverty or otherwise should seek chastity from what Allah has forbidden, until Allah enriches them from His bounty and makes marriage easy for them.",
+    "And those who cannot marry because of their poverty or otherwise should keep themselves chaste from what Allah has forbidden, until Allah enriches them from His bounty and makes marriage easy for them.",
     "And those among male and female slaves who wish to free themselves by a contract with their masters for a sum of money which they pay to them, it is for their owners to conclude the contract with them on that if they recognise good in them: of sound judgement, ability to earn and righteousness in religion, and they should give them something of the money or remit for them some of what the contract was concluded for.",
-    "And it is not permitted for you to force your female slaves to fornication to obtain money, and how can that happen from you, when they want chastity and you refuse it?",
+    "And it is not permitted for you to force your female slaves to fornication to obtain money, and how can you do such a thing, when they want chastity and you refuse it?",
     "And in this is the utmost denunciation of their ugly act.",
     "And whoever forces them to fornication, Allah, the Exalted, after their being forced, is forgiving to them and merciful to them, and the sin lies on the one who forced them."
    ],
-   "backTranslation": "And those who cannot marry because of their poverty or otherwise should seek chastity from what Allah has forbidden, until Allah enriches them from His bounty and makes marriage easy for them. And those among male and female slaves who wish to free themselves by a contract with their masters for a sum of money which they pay to them, it is for their owners to conclude the contract with them on that if they recognise good in them: of sound judgement, ability to earn and righteousness in religion, and they should give them something of the money or remit for them some of what the contract was concluded for. And it is not permitted for you to force your female slaves to fornication to obtain money, and how can that happen from you, when they want chastity and you refuse it? And in this is the utmost denunciation of their ugly act. And whoever forces them to fornication, Allah, the Exalted, after their being forced, is forgiving to them and merciful to them, and the sin lies on the one who forced them.",
+   "backTranslation": "And those who cannot marry because of their poverty or otherwise should keep themselves chaste from what Allah has forbidden, until Allah enriches them from His bounty and makes marriage easy for them. And those among male and female slaves who wish to free themselves by a contract with their masters for a sum of money which they pay to them, it is for their owners to conclude the contract with them on that if they recognise good in them: of sound judgement, ability to earn and righteousness in religion, and they should give them something of the money or remit for them some of what the contract was concluded for. And it is not permitted for you to force your female slaves to fornication to obtain money, and how can you do such a thing, when they want chastity and you refuse it? And in this is the utmost denunciation of their ugly act. And whoever forces them to fornication, Allah, the Exalted, after their being forced, is forgiving to them and merciful to them, and the sin lies on the one who forced them.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -8598,21 +8611,21 @@
    "id": "quran:24:35",
    "ar": "الله نور السموات والأرض يدبر الأمر فيهما ويهدي أهلهما، فهو- سبحانه- نور، وحجابه نور، به استنارت السموات والأرض وما فيهما، وكتاب الله وهدايته نور منه سبحانه، فلولا نوره تعالى لتراكمت الظلمات بعضها فوق بعض. مثل نوره الذي يهدي إليه، وهو الإيمان والقرآن في قلب المؤمن كمشكاة، وهي الكُوَّة في الحائط غير النافذة، فيها مصباح، حيث تجمع الكوَّة نور المصباح فلا يتفرق، وذلك المصباح في زجاجة، كأنها -لصفائها- كوكب مضيء كالدُّر، يوقَد المصباح من زيت شجرة مباركة، وهي شجرة الزيتون، لا شرقية فقط، فلا تصيبها الشمس آخر النهار، ولا غربية فقط فلا تصيبها الشمس أول النهار، بل هي متوسطة في مكان من الأرض لا إلى الشرق ولا إلى الغرب، يكاد زيتها -لصفائه- يضيء من نفسه قبل أن تمسه النار، فإذا مَسَّتْه النار أضاء إضاءة بليغة، نور على نور، فهو نور من إشراق الزيت على نور من إشعال النار، فذلك مثل الهدى يضيء في قلب المؤمن. والله يهدي ويوفق لاتباع القرآن مَن يشاء، ويضرب الأمثال للناس؛ ليعقلوا عنه أمثاله وحكمه. والله بكل شيء عليم، لا يخفى عليه شيء.",
    "sentences": [
-    "Allah ist das Licht der Himmel und der Erde, Er lenkt darin die Angelegenheit und leitet ihre Bewohner; Er, gepriesen sei Er, ist Licht, und Sein Schleier ist Licht, durch das die Himmel und die Erde und was darin ist erleuchtet wurden, und das Buch Allahs und Seine Rechtleitung sind ein Licht von Ihm, gepriesen sei Er; wäre nicht Sein Licht, der Erhabene, häuften sich die Finsternisse übereinander.",
+    "Allah ist das Licht der Himmel und der Erde, Er lenkt darin die Angelegenheit und leitet ihre Bewohner; Er, gepriesen sei Er, ist Licht, und Sein Schleier ist Licht, durch das die Himmel und die Erde und was darin ist erleuchtet wurden, und das Buch Allahs und Seine Rechtleitung sind ein Licht von Ihm, gepriesen sei Er; wäre nicht das Licht des Erhabenen, häuften sich die Finsternisse übereinander.",
     "Das Gleichnis Seines Lichts, zu dem Er rechtleitet, nämlich der Glaube und der Koran im Herzen des Gläubigen, ist wie eine Nische, das ist die Vertiefung in der Wand, die nicht durchgeht, in ihr eine Lampe, wobei die Nische das Licht der Lampe sammelt, sodass es sich nicht zerstreut, und diese Lampe ist in einem Glas, das wegen seiner Klarheit wie ein leuchtender Stern gleich einer Perle ist, die Lampe wird mit Öl eines gesegneten Baumes entzündet, das ist der Olivenbaum, nicht nur östlich, sodass die Sonne ihn am Ende des Tages nicht trifft, und nicht nur westlich, sodass die Sonne ihn am Anfang des Tages nicht trifft, sondern er steht in der Mitte an einem Ort der Erde, weder nach Osten noch nach Westen, sein Öl leuchtet fast von selbst wegen seiner Klarheit, bevor das Feuer es berührt, und wenn das Feuer es berührt, leuchtet es gewaltig, Licht über Licht, es ist ein Licht vom Strahlen des Öls über einem Licht vom Entzünden des Feuers, und das ist das Gleichnis der Rechtleitung, die im Herzen des Gläubigen leuchtet.",
     "Und Allah leitet recht und gewährt Erfolg, dem Koran zu folgen, wem Er will, und prägt den Menschen Gleichnisse;",
-    "damit sie von Ihm Seine Gleichnisse und Urteile begreifen.",
+    "damit sie von Ihm Seine Gleichnisse und Weisheiten begreifen.",
     "Und Allah ist über alles wissend, nichts bleibt Ihm verborgen."
    ],
-   "text": "Allah ist das Licht der Himmel und der Erde, Er lenkt darin die Angelegenheit und leitet ihre Bewohner; Er, gepriesen sei Er, ist Licht, und Sein Schleier ist Licht, durch das die Himmel und die Erde und was darin ist erleuchtet wurden, und das Buch Allahs und Seine Rechtleitung sind ein Licht von Ihm, gepriesen sei Er; wäre nicht Sein Licht, der Erhabene, häuften sich die Finsternisse übereinander. Das Gleichnis Seines Lichts, zu dem Er rechtleitet, nämlich der Glaube und der Koran im Herzen des Gläubigen, ist wie eine Nische, das ist die Vertiefung in der Wand, die nicht durchgeht, in ihr eine Lampe, wobei die Nische das Licht der Lampe sammelt, sodass es sich nicht zerstreut, und diese Lampe ist in einem Glas, das wegen seiner Klarheit wie ein leuchtender Stern gleich einer Perle ist, die Lampe wird mit Öl eines gesegneten Baumes entzündet, das ist der Olivenbaum, nicht nur östlich, sodass die Sonne ihn am Ende des Tages nicht trifft, und nicht nur westlich, sodass die Sonne ihn am Anfang des Tages nicht trifft, sondern er steht in der Mitte an einem Ort der Erde, weder nach Osten noch nach Westen, sein Öl leuchtet fast von selbst wegen seiner Klarheit, bevor das Feuer es berührt, und wenn das Feuer es berührt, leuchtet es gewaltig, Licht über Licht, es ist ein Licht vom Strahlen des Öls über einem Licht vom Entzünden des Feuers, und das ist das Gleichnis der Rechtleitung, die im Herzen des Gläubigen leuchtet. Und Allah leitet recht und gewährt Erfolg, dem Koran zu folgen, wem Er will, und prägt den Menschen Gleichnisse; damit sie von Ihm Seine Gleichnisse und Urteile begreifen. Und Allah ist über alles wissend, nichts bleibt Ihm verborgen.",
+   "text": "Allah ist das Licht der Himmel und der Erde, Er lenkt darin die Angelegenheit und leitet ihre Bewohner; Er, gepriesen sei Er, ist Licht, und Sein Schleier ist Licht, durch das die Himmel und die Erde und was darin ist erleuchtet wurden, und das Buch Allahs und Seine Rechtleitung sind ein Licht von Ihm, gepriesen sei Er; wäre nicht das Licht des Erhabenen, häuften sich die Finsternisse übereinander. Das Gleichnis Seines Lichts, zu dem Er rechtleitet, nämlich der Glaube und der Koran im Herzen des Gläubigen, ist wie eine Nische, das ist die Vertiefung in der Wand, die nicht durchgeht, in ihr eine Lampe, wobei die Nische das Licht der Lampe sammelt, sodass es sich nicht zerstreut, und diese Lampe ist in einem Glas, das wegen seiner Klarheit wie ein leuchtender Stern gleich einer Perle ist, die Lampe wird mit Öl eines gesegneten Baumes entzündet, das ist der Olivenbaum, nicht nur östlich, sodass die Sonne ihn am Ende des Tages nicht trifft, und nicht nur westlich, sodass die Sonne ihn am Anfang des Tages nicht trifft, sondern er steht in der Mitte an einem Ort der Erde, weder nach Osten noch nach Westen, sein Öl leuchtet fast von selbst wegen seiner Klarheit, bevor das Feuer es berührt, und wenn das Feuer es berührt, leuchtet es gewaltig, Licht über Licht, es ist ein Licht vom Strahlen des Öls über einem Licht vom Entzünden des Feuers, und das ist das Gleichnis der Rechtleitung, die im Herzen des Gläubigen leuchtet. Und Allah leitet recht und gewährt Erfolg, dem Koran zu folgen, wem Er will, und prägt den Menschen Gleichnisse; damit sie von Ihm Seine Gleichnisse und Weisheiten begreifen. Und Allah ist über alles wissend, nichts bleibt Ihm verborgen.",
    "backSentences": [
-    "Allah is the light of the heavens and the earth, He directs the affair in them and guides their inhabitants; He, glorified be He, is light, and His veil is light, by which the heavens and the earth and what is in them were illumined, and the Book of Allah and His guidance are a light from Him, glorified be He; were it not for His light, the Exalted, the darknesses would pile up one upon another.",
+    "Allah is the light of the heavens and the earth, He directs the affair in them and guides their inhabitants; He, glorified be He, is light, and His veil is light, by which the heavens and the earth and what is in them were illumined, and the Book of Allah and His guidance are a light from Him, glorified be He; were it not for the light of the Exalted, the darknesses would pile up one upon another.",
     "The parable of His light, to which He guides, namely faith and the Quran in the heart of the believer, is like a niche, which is the recess in the wall that does not go through, in it a lamp, the niche gathering the light of the lamp so that it does not disperse, and this lamp is in a glass, which because of its clarity is like a shining star like a pearl, the lamp is lit with oil of a blessed tree, which is the olive tree, not only eastern, so that the sun does not reach it at the end of the day, and not only western, so that the sun does not reach it at the beginning of the day, but it stands in the middle in a place of the earth, neither toward the east nor toward the west, its oil almost shines by itself because of its clarity before fire touches it, and when fire touches it, it shines mightily, light upon light, it is a light from the radiance of the oil over a light from the kindling of the fire, and that is the parable of guidance that shines in the heart of the believer.",
     "And Allah guides and grants success in following the Quran to whom He wills, and coins parables for people;",
-    "so that they grasp from Him His parables and judgements.",
+    "so that they grasp from Him His parables and wisdoms.",
     "And Allah is knowing of everything, nothing is hidden from Him."
    ],
-   "backTranslation": "Allah is the light of the heavens and the earth, He directs the affair in them and guides their inhabitants; He, glorified be He, is light, and His veil is light, by which the heavens and the earth and what is in them were illumined, and the Book of Allah and His guidance are a light from Him, glorified be He; were it not for His light, the Exalted, the darknesses would pile up one upon another. The parable of His light, to which He guides, namely faith and the Quran in the heart of the believer, is like a niche, which is the recess in the wall that does not go through, in it a lamp, the niche gathering the light of the lamp so that it does not disperse, and this lamp is in a glass, which because of its clarity is like a shining star like a pearl, the lamp is lit with oil of a blessed tree, which is the olive tree, not only eastern, so that the sun does not reach it at the end of the day, and not only western, so that the sun does not reach it at the beginning of the day, but it stands in the middle in a place of the earth, neither toward the east nor toward the west, its oil almost shines by itself because of its clarity before fire touches it, and when fire touches it, it shines mightily, light upon light, it is a light from the radiance of the oil over a light from the kindling of the fire, and that is the parable of guidance that shines in the heart of the believer. And Allah guides and grants success in following the Quran to whom He wills, and coins parables for people; so that they grasp from Him His parables and judgements. And Allah is knowing of everything, nothing is hidden from Him.",
+   "backTranslation": "Allah is the light of the heavens and the earth, He directs the affair in them and guides their inhabitants; He, glorified be He, is light, and His veil is light, by which the heavens and the earth and what is in them were illumined, and the Book of Allah and His guidance are a light from Him, glorified be He; were it not for the light of the Exalted, the darknesses would pile up one upon another. The parable of His light, to which He guides, namely faith and the Quran in the heart of the believer, is like a niche, which is the recess in the wall that does not go through, in it a lamp, the niche gathering the light of the lamp so that it does not disperse, and this lamp is in a glass, which because of its clarity is like a shining star like a pearl, the lamp is lit with oil of a blessed tree, which is the olive tree, not only eastern, so that the sun does not reach it at the end of the day, and not only western, so that the sun does not reach it at the beginning of the day, but it stands in the middle in a place of the earth, neither toward the east nor toward the west, its oil almost shines by itself because of its clarity before fire touches it, and when fire touches it, it shines mightily, light upon light, it is a light from the radiance of the oil over a light from the kindling of the fire, and that is the parable of guidance that shines in the heart of the believer. And Allah guides and grants success in following the Quran to whom He wills, and coins parables for people; so that they grasp from Him His parables and wisdoms. And Allah is knowing of everything, nothing is hidden from Him.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
@@ -8691,17 +8704,17 @@
    "id": "quran:24:39",
    "ar": "والذين كفروا بربهم وكذَّبوا رسله، أعمالهم التي ظنوها نافعة لهم في الآخرة، كصلة الأرحام وفك الأسرى وغيرها، كسراب، وهو ما يشاهَد كالماء على الأرض المستوية في الظهيرة، يظنه العطشان ماء، فإذا أتاه لم يجده ماء. فالكافر يظن أن أعماله تنفعه، فإذا كان يوم القيامة لم يجد لها ثوابًا، ووجد الله سبحانه وتعالى له بالمرصاد فوفَّاه جزاء عمله كاملا. والله سريع الحساب، فلا يستبطئ الجاهلون ذلك الوعد، فإنه لا بدَّ مِن إتيانه.",
    "sentences": [
-    "Und diejenigen, die an ihrem Herrn nicht glaubten und Seine Gesandten für Lügner erklärten, ihre Taten, die sie für sich im Jenseits nützlich hielten, wie das Pflegen der Verwandtschaftsbande und das Freikaufen von Gefangenen und anderes, sind wie eine Luftspiegelung, das ist das, was man mittags auf ebenem Boden wie Wasser sieht, der Durstige hält es für Wasser, doch wenn er dorthin kommt, findet er es nicht als Wasser.",
+    "Und diejenigen, die nicht an ihren Herrn glaubten und Seine Gesandten für Lügner erklärten, ihre Taten, die sie für sich im Jenseits nützlich hielten, wie das Pflegen der Verwandtschaftsbande und das Freikaufen von Gefangenen und anderes, sind wie eine Luftspiegelung, das ist das, was man mittags auf ebenem Boden wie Wasser sieht, der Durstige hält es für Wasser, doch wenn er dorthin kommt, findet er kein Wasser.",
     "So meint der Ungläubige, dass seine Taten ihm nützen, doch wenn der Tag der Auferstehung kommt, findet er dafür keinen Lohn, und er findet, dass Allah, gepriesen und erhaben ist Er, ihn im Blick hat, und Er gibt ihm die Vergeltung für seine Tat vollständig.",
     "Und Allah ist schnell in der Abrechnung, so sollen die Unwissenden dieses Versprechen nicht für langsam halten, denn sein Eintreffen ist unausweichlich."
    ],
-   "text": "Und diejenigen, die an ihrem Herrn nicht glaubten und Seine Gesandten für Lügner erklärten, ihre Taten, die sie für sich im Jenseits nützlich hielten, wie das Pflegen der Verwandtschaftsbande und das Freikaufen von Gefangenen und anderes, sind wie eine Luftspiegelung, das ist das, was man mittags auf ebenem Boden wie Wasser sieht, der Durstige hält es für Wasser, doch wenn er dorthin kommt, findet er es nicht als Wasser. So meint der Ungläubige, dass seine Taten ihm nützen, doch wenn der Tag der Auferstehung kommt, findet er dafür keinen Lohn, und er findet, dass Allah, gepriesen und erhaben ist Er, ihn im Blick hat, und Er gibt ihm die Vergeltung für seine Tat vollständig. Und Allah ist schnell in der Abrechnung, so sollen die Unwissenden dieses Versprechen nicht für langsam halten, denn sein Eintreffen ist unausweichlich.",
+   "text": "Und diejenigen, die nicht an ihren Herrn glaubten und Seine Gesandten für Lügner erklärten, ihre Taten, die sie für sich im Jenseits nützlich hielten, wie das Pflegen der Verwandtschaftsbande und das Freikaufen von Gefangenen und anderes, sind wie eine Luftspiegelung, das ist das, was man mittags auf ebenem Boden wie Wasser sieht, der Durstige hält es für Wasser, doch wenn er dorthin kommt, findet er kein Wasser. So meint der Ungläubige, dass seine Taten ihm nützen, doch wenn der Tag der Auferstehung kommt, findet er dafür keinen Lohn, und er findet, dass Allah, gepriesen und erhaben ist Er, ihn im Blick hat, und Er gibt ihm die Vergeltung für seine Tat vollständig. Und Allah ist schnell in der Abrechnung, so sollen die Unwissenden dieses Versprechen nicht für langsam halten, denn sein Eintreffen ist unausweichlich.",
    "backSentences": [
-    "And those who did not believe in their Lord and declared His messengers liars, their deeds which they thought beneficial to themselves in the Hereafter, such as maintaining kinship ties and freeing captives and other things, are like a mirage, which is what one sees at noon on level ground like water, the thirsty one thinks it water, but when he comes to it, he does not find it to be water.",
+    "And those who did not believe in their Lord and declared His messengers liars, their deeds which they thought beneficial to themselves in the Hereafter, such as maintaining kinship ties and freeing captives and other things, are like a mirage, which is what one sees at noon on level ground like water, the thirsty one thinks it water, but when he comes to it, he finds no water.",
     "So the disbeliever thinks that his deeds benefit him, but when the Day of Resurrection comes, he finds no reward for them, and he finds that Allah, glorified and exalted is He, has him in view, and He gives him the requital for his deed in full.",
     "And Allah is swift in the reckoning, so the ignorant should not consider this promise slow, for its arrival is inevitable."
    ],
-   "backTranslation": "And those who did not believe in their Lord and declared His messengers liars, their deeds which they thought beneficial to themselves in the Hereafter, such as maintaining kinship ties and freeing captives and other things, are like a mirage, which is what one sees at noon on level ground like water, the thirsty one thinks it water, but when he comes to it, he does not find it to be water. So the disbeliever thinks that his deeds benefit him, but when the Day of Resurrection comes, he finds no reward for them, and he finds that Allah, glorified and exalted is He, has him in view, and He gives him the requital for his deed in full. And Allah is swift in the reckoning, so the ignorant should not consider this promise slow, for its arrival is inevitable.",
+   "backTranslation": "And those who did not believe in their Lord and declared His messengers liars, their deeds which they thought beneficial to themselves in the Hereafter, such as maintaining kinship ties and freeing captives and other things, are like a mirage, which is what one sees at noon on level ground like water, the thirsty one thinks it water, but when he comes to it, he finds no water. So the disbeliever thinks that his deeds benefit him, but when the Day of Resurrection comes, he finds no reward for them, and he finds that Allah, glorified and exalted is He, has him in view, and He gives him the requital for his deed in full. And Allah is swift in the reckoning, so the ignorant should not consider this promise slow, for its arrival is inevitable.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -8742,17 +8755,17 @@
    "id": "quran:24:41",
    "ar": "ألم تعلم - أيها النبي - أن الله يُسَبِّح له مَن في السموات والأرض من المخلوقات، والطير صافات أجنحتها في السماء تسبح ربها؟ كل مخلوق قد أرشده الله كيف يصلي له ويسبحه. وهو سبحانه عليم، مُطَّلِع على ما يفعله كل عابد ومسبِّح، لا يخفى عليه منها شيء، وسيجازيهم بذلك.",
    "sentences": [
-    "Hast du nicht erkannt, o Prophet, dass Allah preisen, wer in den Himmeln und auf der Erde ist an Geschöpfen, und die Vögel, die ihre Flügel am Himmel ausbreiten, ihren Herrn preisen?",
+    "Hast du nicht erkannt, o Prophet, dass alle Geschöpfe in den Himmeln und auf der Erde Allah preisen und die Vögel, die ihre Flügel am Himmel ausbreiten, ihren Herrn preisen?",
     "Jedem Geschöpf hat Allah gewiesen, wie es für Ihn das Gebet verrichtet und Ihn preist.",
     "Und Er, gepriesen sei Er, ist wissend, Er weiß, was jeder Anbetende und Lobpreisende tut, nichts davon bleibt Ihm verborgen, und Er wird es ihnen vergelten."
    ],
-   "text": "Hast du nicht erkannt, o Prophet, dass Allah preisen, wer in den Himmeln und auf der Erde ist an Geschöpfen, und die Vögel, die ihre Flügel am Himmel ausbreiten, ihren Herrn preisen? Jedem Geschöpf hat Allah gewiesen, wie es für Ihn das Gebet verrichtet und Ihn preist. Und Er, gepriesen sei Er, ist wissend, Er weiß, was jeder Anbetende und Lobpreisende tut, nichts davon bleibt Ihm verborgen, und Er wird es ihnen vergelten.",
+   "text": "Hast du nicht erkannt, o Prophet, dass alle Geschöpfe in den Himmeln und auf der Erde Allah preisen und die Vögel, die ihre Flügel am Himmel ausbreiten, ihren Herrn preisen? Jedem Geschöpf hat Allah gewiesen, wie es für Ihn das Gebet verrichtet und Ihn preist. Und Er, gepriesen sei Er, ist wissend, Er weiß, was jeder Anbetende und Lobpreisende tut, nichts davon bleibt Ihm verborgen, und Er wird es ihnen vergelten.",
    "backSentences": [
-    "Have you not realised, O Prophet, that those in the heavens and on the earth of creatures glorify Allah, and the birds spreading their wings in the sky glorify their Lord?",
+    "Have you not realised, O Prophet, that all creatures in the heavens and on the earth glorify Allah, and the birds spreading their wings in the sky glorify their Lord?",
     "To every creature Allah has shown how it performs the prayer for Him and glorifies Him.",
     "And He, glorified be He, is knowing, He knows what every worshipper and glorifier does, nothing of it is hidden from Him, and He will repay them for it."
    ],
-   "backTranslation": "Have you not realised, O Prophet, that those in the heavens and on the earth of creatures glorify Allah, and the birds spreading their wings in the sky glorify their Lord? To every creature Allah has shown how it performs the prayer for Him and glorifies Him. And He, glorified be He, is knowing, He knows what every worshipper and glorifier does, nothing of it is hidden from Him, and He will repay them for it.",
+   "backTranslation": "Have you not realised, O Prophet, that all creatures in the heavens and on the earth glorify Allah, and the birds spreading their wings in the sky glorify their Lord? To every creature Allah has shown how it performs the prayer for Him and glorifies Him. And He, glorified be He, is knowing, He knows what every worshipper and glorifier does, nothing of it is hidden from Him, and He will repay them for it.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
