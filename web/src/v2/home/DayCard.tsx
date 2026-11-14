@@ -1,16 +1,16 @@
 import { lazy, useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { PassageResponse } from '../../../../shared/api'
-import { Mkp } from '../../components/Ornaments'
 import { numberLocale, useI18n } from '../../i18n'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { getAyah } from '../../quran/api'
-import { AyahEnd } from '../../quran/AyahEnd'
-import { arabicDigits, ayahOf, fmt, numFmt } from '../../quran/format'
+import { arabicDigits, fmt, numFmt } from '../../quran/format'
+import { MushafAyah, SuraFrameHead } from '../../quran/mushaf-ayah/MushafAyah'
+import { useUthmaniSura } from '../../quran/uthmani'
 import { ListenAyah } from '../../listen/Listen'
 import { hadithPath, navigate, quranPath } from '../../quran/route'
 import { getToday, splitIntro, type HadithPair } from '../hadith/api'
 import { GradeBadge } from '../hadith/GradeBadge'
-import { SURA_TYPE } from '../reading/meta'
+import { juzOf, pageOf, SURA_AYAT, SURA_TYPE } from '../reading/meta'
 import { useReadingStrings } from '../reading/ui'
 import { useDaySky } from '../daily/day-clock'
 import { useCornerMode } from './corner-fit'
@@ -196,8 +196,11 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   )
 }
 
-/** «آية اليوم» (reply 0071 §3): the ayah whole (never clamped, CLAUDE.md §3 rule 4), its reference, «التفسير» and
- *  «استمع». In «يومك» compact (add-on 0072-add161 §2): its title and its reference alone, the ayah whole once opened. */
+/** «آية اليوم» (reply 0071 §3), drawn as its page of the Madinah mushaf (add-on 0072-add167, decision 35): the sura's
+ *  frame with its order and count, the ayah whole in its page's font (never clamped, CLAUDE.md §3 rule 4; the
+ *  Complex's text in its Hafs font where the page font is not on this device), its page and juz, its reference,
+ *  «التفسير» and «استمع». In «يومك» compact (add-on 0072-add161 §2): its title and its reference alone, the ayah whole
+ *  once opened. */
 export function AyahOfDay() {
   const { t, lang, content } = useI18n()
   const r = useReadingStrings()
@@ -205,10 +208,13 @@ export function AyahOfDay() {
   const view = useCardView()
   const ayahTitle = useId()
   const [now] = useState(() => new Date())
+  const day = useMemo(() => dailyAyah(now.getTime()), [now])
   const [ayah, setAyah] = useState<PassageResponse | null>(null)
+  // The Complex's sura (its title and the ayah's Uthmanic words), read once the ayah has come, so nothing of it is read
+  // before the first screen: undefined while its file loads (four seconds at most), null where it is not here.
+  const complex = useUthmaniSura(day?.sura ?? 1, 'hafs', !!day && !!ayah)
   useEffect(() => {
     let alive = true
-    const day = dailyAyah(now.getTime())
     if (day) {
       // Outside Arabic the meaning in the reader's language comes with it, for «استمع للمعنى» (add-on 0072-add14 §4).
       getAyah(day.sura, day.aya, content).then(
@@ -219,7 +225,7 @@ export function AyahOfDay() {
     return () => {
       alive = false
     }
-  }, [content, now])
+  }, [content, day])
   const a = ayah?.ayah
   // The meaning the device voice may read outside Arabic: the reader's own (QuranEnc), else Sahih International.
   const meaning = lang !== 'ar' && ayah ? (ayah.meaning ? { text: ayah.meaning.text, lang: ayah.meaning.lang, ayah: ayah.text } : ayah.text_en ? { text: ayah.text_en, lang: 'en', ayah: ayah.text } : null) : null
@@ -229,13 +235,23 @@ export function AyahOfDay() {
   const refLine = a
     ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(' · ')
     : ''
-  if (!a || !ayah) return null
+  // The card waits for the Complex's file as it waits for the ayah, so the ayah never shows in one face and then another.
+  if (!a || !ayah || complex === undefined) return null
   if (isCompact(view)) return <CompactCard seal={<SealBook />} title={s.ayahDayTitle} line={refLine} />
+  const suraName = lang === 'ar' ? `سورة ${a.suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(a.sura) })
+  const page = pageOf(a.sura, a.aya)
   return (
-    <article className="dc-card dc-ayah-card" aria-labelledby={ayahTitle}>
+    <article className="dc-card dc-ayah-card dc-mushaf" aria-labelledby={ayahTitle}>
       <h2 className="dc-title" id={ayahTitle}>
         {s.ayahDayTitle}
       </h2>
+      <SuraFrameHead
+        sura={a.sura}
+        label={suraName}
+        title={complex?.title ?? null}
+        order={fmt(s.suraOrder, { n: num(a.sura) })}
+        count={fmt(t.ayatCount, { n: num(SURA_AYAT[a.sura] ?? 0) })}
+      />
       <a
         className="dc-zone"
         href={quranPath(a.sura, a.aya)}
@@ -244,11 +260,8 @@ export function AyahOfDay() {
       >
         {/* The ayah's words are not read by the machine voice (CLAUDE.md §11, add-on 0072-add150 §3): the link is named
             by its reference, the line shown under the ayah (WCAG 2.5.3), and the recitation is under «استمع». */}
-        <p className="dc-ayah" lang="ar" dir="rtl" data-ayah={ayah.id} aria-hidden="true">
-          <AyahEnd text={ayah.text}>
-            <Mkp n={arabicDigits(ayahOf(ayah.id))} size={26} />
-          </AyahEnd>
-        </p>
+        <MushafAyah sura={a.sura} aya={a.aya} id={ayah.id} fallback={ayah.text} srHidden className="dc-ayah" />
+        <span className="dc-place">{[fmt(t.pageMark, { n: num(page) }), fmt(r.juzN, { n: num(juzOf(a.sura, a.aya)) })].join(' · ')}</span>
         <span className="dc-ref">{refLine}</span>
       </a>
       {/* The listen button under the ayah, at its lines' start (add-on 0072-add14): the reciter's recording, and

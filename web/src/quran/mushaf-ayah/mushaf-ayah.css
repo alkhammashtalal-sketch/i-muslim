@@ -1,0 +1,89 @@
+/* An ayah drawn as its Madinah page (add-on 0072-add167): its page's QCF glyphs, else the Complex's text in its Hafs
+ * font; sizes in em of the place's own size (so the phone's text size scales them), lines that never touch. */
+.ma {
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+}
+.ma-qcf {
+  /* The page fonts draw their words a little smaller than a text face at the same size, and their marks reach far
+     above and below: a larger size and a line pitch that keeps the ink of two lines apart. */
+  font-size: 1.3em;
+  line-height: 2.05;
+  color: var(--ma-ink, #1d1914);
+}
+.ma-glyphs {
+  word-spacing: 0.06em;
+}
+.ma-w,
+.ma-end {
+  font-weight: normal;
+  font-style: normal;
+}
+.ma-tail {
+  white-space: nowrap;
+}
+.ma-hafs {
+  line-height: 2.1;
+}
+
+/* The sura's head: the Complex's frame (444 × 45) where it is here, else the app's own cartouche, the same height. */
+.ma-head {
+  margin: 4px 0 2px;
+}
+.ma-frame,
+.ma-cartouche {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 22.2rem);
+  margin-inline: auto;
+  aspect-ratio: 444 / 45;
+  min-height: 2rem;
+}
+.ma-frame {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+/* The app's cartouche (the answers' sura cartouche): lapis, a gold line, the name in light ink. */
+.ma-cartouche {
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2c4f8f, #1e3a6b);
+  border: 1px solid rgba(201, 162, 74, 0.9);
+  box-shadow: inset 0 0 0 2px #1e3a6b, inset 0 0 0 2.6px rgba(201, 162, 74, 0.55);
+}
+.ma-name {
+  display: block;
+  line-height: 1;
+  white-space: nowrap;
+  color: #1d1914;
+}
+.ma-cartouche .ma-name {
+  color: #fbf3df;
+}
+.ma-name.is-qbsml {
+  font-size: 1.55em;
+}
+.ma-name.is-names {
+  font-size: 1.7em;
+}
+.ma-name.is-title {
+  font-size: 1.12em;
+  line-height: 1.6;
+}
+.ma-name.is-text {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1em;
+  line-height: 1.6;
+}
+.ma-fields {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: min(100%, 22.2rem);
+  margin: 3px auto 0;
+  padding-inline: 6%;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
