@@ -38349,22 +38349,30 @@
    "id": "quran:35:39",
    "ar": "الله هو الذي جعلكم -أيها الناس- يَخْلُف بعضكم بعضًا في الأرض، فمن جحد وحدانية الله منكم فعلى نفسه ضرره وكفره ولا يزيد الكافرين كفرهم عند ربهم إلا بغضًا وغضبًا، ولا يزيدهم كفرهم بالله إلا ضلالا وهلاكًا.",
    "sentences": [
-    "Allah Dialah yang menjadikan kamu, wahai manusia, sebahagian kamu menggantikan sebahagian yang lain di bumi, maka sesiapa yang mengingkari keesaan Allah daripada kamu maka atas dirinya mudarat dan kekufurannya, dan tidak menambah orang-orang kafir kekufuran mereka di sisi Tuhan mereka melainkan kebencian dan kemurkaan, dan tidak menambah mereka kekufuran mereka kepada Allah melainkan kesesatan dan kebinasaan."
+    "Allah Dialah yang menjadikan kamu, wahai manusia, sebahagian kamu menggantikan sebahagian yang lain di bumi, maka sesiapa yang mengingkari keesaan Allah daripada kamu maka atas dirinya mudarat dan kekufurannya, (wala yazidu l-kafirina kufruhum 'inda rabbihim illa) kebencian dan kemurkaan, dan tidak menambah mereka kekufuran mereka kepada Allah melainkan kesesatan dan kebinasaan."
    ],
-   "text": "Allah Dialah yang menjadikan kamu, wahai manusia, sebahagian kamu menggantikan sebahagian yang lain di bumi, maka sesiapa yang mengingkari keesaan Allah daripada kamu maka atas dirinya mudarat dan kekufurannya, dan tidak menambah orang-orang kafir kekufuran mereka di sisi Tuhan mereka melainkan kebencian dan kemurkaan, dan tidak menambah mereka kekufuran mereka kepada Allah melainkan kesesatan dan kebinasaan.",
+   "text": "Allah Dialah yang menjadikan kamu, wahai manusia, sebahagian kamu menggantikan sebahagian yang lain di bumi, maka sesiapa yang mengingkari keesaan Allah daripada kamu maka atas dirinya mudarat dan kekufurannya, (wala yazidu l-kafirina kufruhum 'inda rabbihim illa) kebencian dan kemurkaan, dan tidak menambah mereka kekufuran mereka kepada Allah melainkan kesesatan dan kebinasaan.",
    "backSentences": [
-    "Allah is the One who made you, O people, succeed one another in the earth, so whoever of you denies Allah's oneness, upon himself is his harm and his disbelief, and the disbelievers' disbelief does not increase them with their Lord except loathing and wrath, and their disbelief in Allah does not increase them except misguidance and ruin."
+    "Allah is the One who made you, O people, succeed one another in the earth, so whoever of you denies Allah's oneness, upon himself is his harm and his disbelief, (wala yazidu l-kafirina kufruhum 'inda rabbihim illa) loathing and wrath, and their disbelief in Allah does not increase them except misguidance and ruin."
    ],
-   "backTranslation": "Allah is the One who made you, O people, succeed one another in the earth, so whoever of you denies Allah's oneness, upon himself is his harm and his disbelief, and the disbelievers' disbelief does not increase them with their Lord except loathing and wrath, and their disbelief in Allah does not increase them except misguidance and ruin.",
+   "backTranslation": "Allah is the One who made you, O people, succeed one another in the earth, so whoever of you denies Allah's oneness, upon himself is his harm and his disbelief, (wala yazidu l-kafirina kufruhum 'inda rabbihim illa) loathing and wrath, and their disbelief in Allah does not increase them except misguidance and ruin.",
    "glossaryTerms": [
     "m.allah",
-    "m.kuffar",
-    "m.rabb"
+    "m.kuffar"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "35:39",
+     "ar": "ولا يزيد الكافرين كفرهم عند ربهم إلا"
+    }
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:35:40",
@@ -38394,15 +38402,15 @@
    "id": "quran:35:41",
    "ar": "إن الله يمسك السماوات والأرض أن تزولا عن مكانهما، ولئن زالت السماوات والأرض عن مكانهما ما يمسكهما من أحد من بعده. إن الله كان حليمًا في تأخير العقوبة عن الكافرين والعصاة، غفورًا لمن تاب من ذنبه ورجع إليه.",
    "sentences": [
-    "Sesungguhnya Allah menahan langit dan bumi daripada berpindah dari tempatnya, dan sekiranya langit dan bumi berpindah dari tempatnya tiada seorang pun yang menahan keduanya selepas-Nya.",
+    "(inna Allaha yumsiku s-samawati wal'arda an tazula) dari tempatnya, dan sekiranya langit dan bumi berpindah dari tempatnya tiada seorang pun yang menahan keduanya selepas-Nya.",
     "Sesungguhnya Allah sentiasa Maha Penyabar dalam menangguhkan hukuman daripada orang-orang kafir dan orang-orang yang menderhaka, Maha Pengampun bagi sesiapa yang bertaubat daripada dosanya dan kembali kepada-Nya."
    ],
-   "text": "Sesungguhnya Allah menahan langit dan bumi daripada berpindah dari tempatnya, dan sekiranya langit dan bumi berpindah dari tempatnya tiada seorang pun yang menahan keduanya selepas-Nya. Sesungguhnya Allah sentiasa Maha Penyabar dalam menangguhkan hukuman daripada orang-orang kafir dan orang-orang yang menderhaka, Maha Pengampun bagi sesiapa yang bertaubat daripada dosanya dan kembali kepada-Nya.",
+   "text": "(inna Allaha yumsiku s-samawati wal'arda an tazula) dari tempatnya, dan sekiranya langit dan bumi berpindah dari tempatnya tiada seorang pun yang menahan keduanya selepas-Nya. Sesungguhnya Allah sentiasa Maha Penyabar dalam menangguhkan hukuman daripada orang-orang kafir dan orang-orang yang menderhaka, Maha Pengampun bagi sesiapa yang bertaubat daripada dosanya dan kembali kepada-Nya.",
    "backSentences": [
-    "Indeed Allah holds the heavens and the earth from moving from their place, and were the heavens and the earth to move from their place none could hold them after Him.",
+    "(inna Allaha yumsiku s-samawati wal'arda an tazula) from their place, and were the heavens and the earth to move from their place none could hold them after Him.",
     "Indeed Allah has always been Forbearing in delaying punishment from the disbelievers and the disobedient, Forgiving of whoever repents of his sin and returns to Him."
    ],
-   "backTranslation": "Indeed Allah holds the heavens and the earth from moving from their place, and were the heavens and the earth to move from their place none could hold them after Him. Indeed Allah has always been Forbearing in delaying punishment from the disbelievers and the disobedient, Forgiving of whoever repents of his sin and returns to Him.",
+   "backTranslation": "(inna Allaha yumsiku s-samawati wal'arda an tazula) from their place, and were the heavens and the earth to move from their place none could hold them after Him. Indeed Allah has always been Forbearing in delaying punishment from the disbelievers and the disobedient, Forgiving of whoever repents of his sin and returns to Him.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar"
@@ -38410,7 +38418,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "35:41",
+     "ar": "إن الله يمسك السماوات والأرض أن تزولا"
+    }
+   ]
   },
   {
    "id": "quran:35:42",
@@ -38437,36 +38451,41 @@
    "id": "quran:35:43",
    "ar": "ليس إقسامهم لقَصْد حسن وطلبًا للحق، وإنما هو استكبار في الأرض على الخلق، يريدون به المكر السيِّئ والخداع والباطل، ولا يحيق المكر السيِّئ إلا بأهله، فهل ينتظر المستكبرون الماكرون إلا العذاب الذي نزل بأمثالهم الذين سبقوهم، فلن تجد لطريقة الله تبديلا ولا تحويلا فلا يستطيع أحد أن يُبَدِّل، ولا أن يُحَوِّل العذاب عن نفسه أو غيره.",
    "sentences": [
-    "Sumpah mereka bukan dengan tujuan yang baik dan bukan untuk mencari kebenaran, tetapi ia kesombongan di bumi terhadap makhluk, mereka mahukan dengannya tipu daya yang buruk, penipuan dan kebatilan, dan tipu daya yang buruk tidak menimpa melainkan penciptanya, maka adakah orang-orang yang menyombong lagi memperdaya itu menunggu melainkan azab yang turun ke atas orang-orang seumpama mereka yang mendahului mereka, maka engkau tidak akan mendapati bagi jalan Allah sebarang pertukaran dan perubahan, maka tiada sesiapa yang mampu menukar dan tidak pula mengubah azab daripada dirinya atau orang lain."
+    "Sumpah mereka bukan dengan tujuan yang baik dan bukan untuk mencari kebenaran, tetapi ia kesombongan di bumi terhadap makhluk, mereka mahukan dengannya tipu daya yang buruk, penipuan dan kebatilan, (wala yahiqu l-makru s-sayyi'u illa bi'ahlihi fahal) orang-orang yang menyombong lagi memperdaya itu menunggu melainkan azab yang turun ke atas orang-orang seumpama mereka yang mendahului mereka, maka engkau tidak akan mendapati bagi jalan Allah sebarang pertukaran dan perubahan, maka tiada sesiapa yang mampu menukar dan tidak pula mengubah azab daripada dirinya atau orang lain."
    ],
-   "text": "Sumpah mereka bukan dengan tujuan yang baik dan bukan untuk mencari kebenaran, tetapi ia kesombongan di bumi terhadap makhluk, mereka mahukan dengannya tipu daya yang buruk, penipuan dan kebatilan, dan tipu daya yang buruk tidak menimpa melainkan penciptanya, maka adakah orang-orang yang menyombong lagi memperdaya itu menunggu melainkan azab yang turun ke atas orang-orang seumpama mereka yang mendahului mereka, maka engkau tidak akan mendapati bagi jalan Allah sebarang pertukaran dan perubahan, maka tiada sesiapa yang mampu menukar dan tidak pula mengubah azab daripada dirinya atau orang lain.",
+   "text": "Sumpah mereka bukan dengan tujuan yang baik dan bukan untuk mencari kebenaran, tetapi ia kesombongan di bumi terhadap makhluk, mereka mahukan dengannya tipu daya yang buruk, penipuan dan kebatilan, (wala yahiqu l-makru s-sayyi'u illa bi'ahlihi fahal) orang-orang yang menyombong lagi memperdaya itu menunggu melainkan azab yang turun ke atas orang-orang seumpama mereka yang mendahului mereka, maka engkau tidak akan mendapati bagi jalan Allah sebarang pertukaran dan perubahan, maka tiada sesiapa yang mampu menukar dan tidak pula mengubah azab daripada dirinya atau orang lain.",
    "backSentences": [
-    "Their oath is not with a good intention nor to seek the truth, but it is arrogance in the earth over creation, with which they want evil scheming, deception and falsehood, and evil scheming does not befall except its people, so are the arrogant schemers waiting for anything except the punishment that came upon their likes who preceded them, so you will not find any alteration or change in Allah's way, so no one is able to alter or change the punishment from himself or others."
+    "Their oath is not with a good intention nor to seek the truth, but it is arrogance in the earth over creation, with which they want evil scheming, deception and falsehood, (wala yahiqu l-makru s-sayyi'u illa bi'ahlihi fahal) the arrogant schemers waiting for anything except the punishment that came upon their likes who preceded them, so you will not find any alteration or change in Allah's way, so no one is able to alter or change the punishment from himself or others."
    ],
-   "backTranslation": "Their oath is not with a good intention nor to seek the truth, but it is arrogance in the earth over creation, with which they want evil scheming, deception and falsehood, and evil scheming does not befall except its people, so are the arrogant schemers waiting for anything except the punishment that came upon their likes who preceded them, so you will not find any alteration or change in Allah's way, so no one is able to alter or change the punishment from himself or others.",
+   "backTranslation": "Their oath is not with a good intention nor to seek the truth, but it is arrogance in the earth over creation, with which they want evil scheming, deception and falsehood, (wala yahiqu l-makru s-sayyi'u illa bi'ahlihi fahal) the arrogant schemers waiting for anything except the punishment that came upon their likes who preceded them, so you will not find any alteration or change in Allah's way, so no one is able to alter or change the punishment from himself or others.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "35:43",
+     "ar": "ولا يحيق المكر السيِّئ إلا بأهله، فهل"
+    }
+   ]
   },
   {
    "id": "quran:35:44",
    "ar": "أولم يَسِرْ كفار \"مكة\" في الأرض، فينظروا كيف كان عاقبة الذين من قبلهم كعاد وثمود وأمثالهم، وما حلَّ بهم من الدمار، وبديارهم من الخراب، حين كذبوا الرسل، وكان أولئك الكفرة أشد قوة وبطشًا من كفار \"مكة\"؟ وما كان الله تعالى ليعجزه ويفوته من شيء في السماوات ولا في الأرض، إنه كان عليمًا بأفعالهم، قديرًا على إهلاكهم.",
    "sentences": [
-    "Tidakkah orang-orang kafir Mekah berjalan di bumi lalu memerhatikan bagaimana akibat orang-orang sebelum mereka seperti Aad dan Thamud dan seumpama mereka, dan kebinasaan yang menimpa mereka, dan kerosakan yang menimpa kediaman mereka, apabila mereka mendustakan rasul-rasul, dan orang-orang kafir itu lebih kuat dan lebih hebat daripada orang-orang kafir Mekah?",
-    "Dan tiada sesuatu pun di langit dan di bumi yang dapat melemahkan Allah Taala atau terlepas daripada-Nya, sesungguhnya Dia sentiasa Maha Mengetahui perbuatan mereka, Maha Berkuasa membinasakan mereka."
+    "Tidakkah orang-orang kafir Mekah (fi l-'ardi fayanzuru kayfa kana 'aqibatu lladhina min qablihim) seperti Aad dan Thamud dan seumpama mereka, dan kebinasaan yang menimpa mereka, dan kerosakan yang menimpa kediaman mereka, apabila mereka mendustakan rasul-rasul, dan orang-orang kafir itu lebih kuat dan lebih hebat daripada orang-orang kafir Mekah?",
+    "Dan tiada (min shay'in fi s-samawati wala fi l-'ardi innahu kana 'aliman) perbuatan mereka, Maha Berkuasa membinasakan mereka."
    ],
-   "text": "Tidakkah orang-orang kafir Mekah berjalan di bumi lalu memerhatikan bagaimana akibat orang-orang sebelum mereka seperti Aad dan Thamud dan seumpama mereka, dan kebinasaan yang menimpa mereka, dan kerosakan yang menimpa kediaman mereka, apabila mereka mendustakan rasul-rasul, dan orang-orang kafir itu lebih kuat dan lebih hebat daripada orang-orang kafir Mekah? Dan tiada sesuatu pun di langit dan di bumi yang dapat melemahkan Allah Taala atau terlepas daripada-Nya, sesungguhnya Dia sentiasa Maha Mengetahui perbuatan mereka, Maha Berkuasa membinasakan mereka.",
+   "text": "Tidakkah orang-orang kafir Mekah (fi l-'ardi fayanzuru kayfa kana 'aqibatu lladhina min qablihim) seperti Aad dan Thamud dan seumpama mereka, dan kebinasaan yang menimpa mereka, dan kerosakan yang menimpa kediaman mereka, apabila mereka mendustakan rasul-rasul, dan orang-orang kafir itu lebih kuat dan lebih hebat daripada orang-orang kafir Mekah? Dan tiada (min shay'in fi s-samawati wala fi l-'ardi innahu kana 'aliman) perbuatan mereka, Maha Berkuasa membinasakan mereka.",
    "backSentences": [
-    "Have the disbelievers of Makkah not travelled in the earth to see how was the end of those before them like 'Ad and Thamud and their likes, and the destruction that befell them and the ruin of their homes, when they denied the messengers, and those disbelievers were stronger and mightier than the disbelievers of Makkah?",
-    "And nothing in the heavens or the earth can incapacitate Allah, the Exalted, or escape Him, indeed He has always been Knowing of their deeds, Powerful over destroying them."
+    "Have the disbelievers of Makkah not (fi l-'ardi fayanzuru kayfa kana 'aqibatu lladhina min qablihim) like 'Ad and Thamud and their likes, and the destruction that befell them and the ruin of their homes, when they denied the messengers, and those disbelievers were stronger and mightier than the disbelievers of Makkah?",
+    "And (min shay'in fi s-samawati wala fi l-'ardi innahu kana 'aliman) of their deeds, Powerful over destroying them."
    ],
-   "backTranslation": "Have the disbelievers of Makkah not travelled in the earth to see how was the end of those before them like 'Ad and Thamud and their likes, and the destruction that befell them and the ruin of their homes, when they denied the messengers, and those disbelievers were stronger and mightier than the disbelievers of Makkah? And nothing in the heavens or the earth can incapacitate Allah, the Exalted, or escape Him, indeed He has always been Knowing of their deeds, Powerful over destroying them.",
+   "backTranslation": "Have the disbelievers of Makkah not (fi l-'ardi fayanzuru kayfa kana 'aqibatu lladhina min qablihim) like 'Ad and Thamud and their likes, and the destruction that befell them and the ruin of their homes, when they denied the messengers, and those disbelievers were stronger and mightier than the disbelievers of Makkah? And (min shay'in fi s-samawati wala fi l-'ardi innahu kana 'aliman) of their deeds, Powerful over destroying them.",
    "glossaryTerms": [
-    "m.allah",
     "m.makkah",
     "m.rasul",
     "m.thamud"
@@ -38474,7 +38493,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "35:44",
+     "ar": "في الأرض، فينظروا كيف كان عاقبة الذين من قبلهم"
+    },
+    {
+     "ref": "35:44",
+     "ar": "من شيء في السماوات ولا في الأرض، إنه كان عليمًا"
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:35:45",
@@ -39201,18 +39233,24 @@
    "id": "quran:36:34",
    "ar": "وجعلنا في هذه الأرض بساتين من نخيل وأعناب، وفجَّرنا فيها من عيون المياه ما يسقيها.",
    "sentences": [
-    "Dan Kami jadikan di bumi ini kebun-kebun daripada kurma dan anggur, dan Kami pancarkan padanya mata-mata air yang menyiramnya."
+    "Dan Kami jadikan di bumi ini kebun-kebun (min nakhilin wa'a'nabin wafajjarna fiha mina) mata-mata air yang menyiramnya."
    ],
-   "text": "Dan Kami jadikan di bumi ini kebun-kebun daripada kurma dan anggur, dan Kami pancarkan padanya mata-mata air yang menyiramnya.",
+   "text": "Dan Kami jadikan di bumi ini kebun-kebun (min nakhilin wa'a'nabin wafajjarna fiha mina) mata-mata air yang menyiramnya.",
    "backSentences": [
-    "And We made in this earth orchards of date palms and grapes, and caused to gush in it springs of waters that water it."
+    "And We made in this earth orchards (min nakhilin wa'a'nabin wafajjarna fiha mina) springs of waters that water it."
    ],
-   "backTranslation": "And We made in this earth orchards of date palms and grapes, and caused to gush in it springs of waters that water it.",
+   "backTranslation": "And We made in this earth orchards (min nakhilin wa'a'nabin wafajjarna fiha mina) springs of waters that water it.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "36:34",
+     "ar": "من نخيل وأعناب، وفجَّرنا فيها من"
+    }
+   ]
   },
   {
    "id": "quran:36:35",
@@ -39779,13 +39817,13 @@
    "id": "quran:36:63",
    "ar": "هذه جهنم التي كنتم توعدون بها في الدنيا على كفركم بالله وتكذيبكم رسله.",
    "sentences": [
-    "Inilah Jahanam yang kamu dahulu diancam dengannya di dunia atas kekufuran kamu terhadap Allah dan pendustaan kamu terhadap rasul-rasul-Nya."
+    "(hadhihi jahannamu llati kuntum tu'aduna) di dunia atas kekufuran kamu terhadap Allah dan pendustaan kamu terhadap rasul-rasul-Nya."
    ],
-   "text": "Inilah Jahanam yang kamu dahulu diancam dengannya di dunia atas kekufuran kamu terhadap Allah dan pendustaan kamu terhadap rasul-rasul-Nya.",
+   "text": "(hadhihi jahannamu llati kuntum tu'aduna) di dunia atas kekufuran kamu terhadap Allah dan pendustaan kamu terhadap rasul-rasul-Nya.",
    "backSentences": [
-    "This is Hell with which you were threatened in the world for your disbelief in Allah and your denial of His messengers."
+    "(hadhihi jahannamu llati kuntum tu'aduna) in the world for your disbelief in Allah and your denial of His messengers."
    ],
-   "backTranslation": "This is Hell with which you were threatened in the world for your disbelief in Allah and your denial of His messengers.",
+   "backTranslation": "(hadhihi jahannamu llati kuntum tu'aduna) in the world for your disbelief in Allah and your denial of His messengers.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -40155,13 +40193,13 @@
    "id": "quran:36:82",
    "ar": "إنما أمره سبحانه وتعالى إذا أراد شيئًا أن يقول له: \"كن\" فيكون، ومن ذلك الإماتة والإحياء، والبعث والنشور.",
    "sentences": [
-    "Perintah-Nya Yang Maha Suci lagi Maha Tinggi apabila Dia menghendaki sesuatu hanyalah dengan berfirman kepadanya: (Kun), maka jadilah ia, dan antara itu ialah mematikan dan menghidupkan, kebangkitan dan penghimpunan."
+    "Perintah-Nya Yang Maha Suci lagi Maha Tinggi (idha arada shay'an an yaqula lahu kun fayakunu) dan antara itu ialah mematikan dan menghidupkan, kebangkitan dan penghimpunan."
    ],
-   "text": "Perintah-Nya Yang Maha Suci lagi Maha Tinggi apabila Dia menghendaki sesuatu hanyalah dengan berfirman kepadanya: (Kun), maka jadilah ia, dan antara itu ialah mematikan dan menghidupkan, kebangkitan dan penghimpunan.",
+   "text": "Perintah-Nya Yang Maha Suci lagi Maha Tinggi (idha arada shay'an an yaqula lahu kun fayakunu) dan antara itu ialah mematikan dan menghidupkan, kebangkitan dan penghimpunan.",
    "backSentences": [
-    "His command, the Glorified, the Exalted, when He wills something is only to say to it: (Kun), and it is, and among that are causing death and giving life, the resurrection and the gathering."
+    "His command, the Glorified, the Exalted, (idha arada shay'an an yaqula lahu kun fayakunu) and among that are causing death and giving life, the resurrection and the gathering."
    ],
-   "backTranslation": "His command, the Glorified, the Exalted, when He wills something is only to say to it: (Kun), and it is, and among that are causing death and giving life, the resurrection and the gathering.",
+   "backTranslation": "His command, the Glorified, the Exalted, (idha arada shay'an an yaqula lahu kun fayakunu) and among that are causing death and giving life, the resurrection and the gathering.",
    "glossaryTerms": [
     "m.bath",
     "m.subhanahu"
@@ -40169,7 +40207,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "36:82",
+     "ar": "إذا أراد شيئًا أن يقول له: \"كن\" فيكون"
+    }
+   ]
   },
   {
    "id": "quran:36:83",
@@ -40417,15 +40461,15 @@
    "id": "quran:37:11",
    "ar": "فاسأل -أيها الرسول- منكري البعث أَهُم أشد خلقًا أم من خلقنا من هذه المخلوقات؟ إنا خلقنا أباهم آدم من طين لزج، يلتصق بعضه ببعض.",
    "sentences": [
-    "Maka tanyalah, wahai Rasul, orang-orang yang mengingkari kebangkitan: Adakah mereka lebih sukar diciptakan atau makhluk-makhluk lain yang Kami ciptakan ini?",
+    "Maka tanyalah, wahai Rasul, orang-orang yang mengingkari kebangkitan: (ahum ashaddu khalqan am man khalaqna) ini?",
     "Sesungguhnya Kami menciptakan bapa mereka Adam daripada tanah liat yang melekit, yang sebahagiannya melekat pada sebahagian yang lain."
    ],
-   "text": "Maka tanyalah, wahai Rasul, orang-orang yang mengingkari kebangkitan: Adakah mereka lebih sukar diciptakan atau makhluk-makhluk lain yang Kami ciptakan ini? Sesungguhnya Kami menciptakan bapa mereka Adam daripada tanah liat yang melekit, yang sebahagiannya melekat pada sebahagian yang lain.",
+   "text": "Maka tanyalah, wahai Rasul, orang-orang yang mengingkari kebangkitan: (ahum ashaddu khalqan am man khalaqna) ini? Sesungguhnya Kami menciptakan bapa mereka Adam daripada tanah liat yang melekit, yang sebahagiannya melekat pada sebahagian yang lain.",
    "backSentences": [
-    "So ask, O Messenger, those who deny the resurrection: are they harder to create or these other creatures that We created?",
+    "So ask, O Messenger, those who deny the resurrection: (ahum ashaddu khalqan am man khalaqna)?",
     "Indeed We created their father Adam from sticky clay, part of which sticks to part."
    ],
-   "backTranslation": "So ask, O Messenger, those who deny the resurrection: are they harder to create or these other creatures that We created? Indeed We created their father Adam from sticky clay, part of which sticks to part.",
+   "backTranslation": "So ask, O Messenger, those who deny the resurrection: (ahum ashaddu khalqan am man khalaqna)? Indeed We created their father Adam from sticky clay, part of which sticks to part.",
    "glossaryTerms": [
     "m.bath",
     "m.rasul"
@@ -40433,7 +40477,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "37:11",
+     "ar": "أَهُم أشد خلقًا أم من خلقنا"
+    }
+   ]
   },
   {
    "id": "quran:37:12",
@@ -41006,13 +41056,13 @@
    "id": "quran:37:42",
    "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
    "sentences": [
-    "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka di taman-taman nikmat yang berpanjangan."
+    "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka (fi jannati n-na'imi), yang berpanjangan."
    ],
-   "text": "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka di taman-taman nikmat yang berpanjangan.",
+   "text": "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka (fi jannati n-na'imi), yang berpanjangan.",
    "backSentences": [
-    "That provision is various fruits, and they are honoured with Allah's honour toward them in the gardens of lasting bliss."
+    "That provision is various fruits, and they are honoured with Allah's honour toward them (fi jannati n-na'imi), lasting."
    ],
-   "backTranslation": "That provision is various fruits, and they are honoured with Allah's honour toward them in the gardens of lasting bliss.",
+   "backTranslation": "That provision is various fruits, and they are honoured with Allah's honour toward them (fi jannati n-na'imi), lasting.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -41025,13 +41075,13 @@
    "id": "quran:37:43",
    "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
    "sentences": [
-    "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka di taman-taman nikmat yang berpanjangan."
+    "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka (fi jannati n-na'imi), yang berpanjangan."
    ],
-   "text": "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka di taman-taman nikmat yang berpanjangan.",
+   "text": "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka (fi jannati n-na'imi), yang berpanjangan.",
    "backSentences": [
-    "That provision is various fruits, and they are honoured with Allah's honour toward them in the gardens of lasting bliss."
+    "That provision is various fruits, and they are honoured with Allah's honour toward them (fi jannati n-na'imi), lasting."
    ],
-   "backTranslation": "That provision is various fruits, and they are honoured with Allah's honour toward them in the gardens of lasting bliss.",
+   "backTranslation": "That provision is various fruits, and they are honoured with Allah's honour toward them (fi jannati n-na'imi), lasting.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -41044,13 +41094,13 @@
    "id": "quran:37:44",
    "ar": "ومن كرامتهم عند ربهم وإكرام بعضهم بعضًا أنهم على سرر متقابلين فيما بينهم.",
    "sentences": [
-    "Dan antara kemuliaan mereka di sisi Tuhan mereka dan saling memuliakan antara mereka ialah bahawa mereka berada di atas katil-katil yang saling berhadapan antara mereka."
+    "Dan antara kemuliaan mereka di sisi Tuhan mereka dan saling memuliakan antara mereka ialah bahawa mereka (ala sururin mutaqabilina) antara mereka."
    ],
-   "text": "Dan antara kemuliaan mereka di sisi Tuhan mereka dan saling memuliakan antara mereka ialah bahawa mereka berada di atas katil-katil yang saling berhadapan antara mereka.",
+   "text": "Dan antara kemuliaan mereka di sisi Tuhan mereka dan saling memuliakan antara mereka ialah bahawa mereka (ala sururin mutaqabilina) antara mereka.",
    "backSentences": [
-    "And among their honour with their Lord and their honouring one another is that they are on couches facing one another among themselves."
+    "And among their honour with their Lord and their honouring one another is that they are (ala sururin mutaqabilina) among themselves."
    ],
-   "backTranslation": "And among their honour with their Lord and their honouring one another is that they are on couches facing one another among themselves.",
+   "backTranslation": "And among their honour with their Lord and their honouring one another is that they are (ala sururin mutaqabilina) among themselves.",
    "glossaryTerms": [
     "m.rabb"
    ],
@@ -41148,13 +41198,13 @@
    "id": "quran:37:50",
    "ar": "فأقبل بعضهم على بعض يتساءلون عن أحوالهم في الدنيا وما كانوا يعانون فيها، وما أنعم الله به عليهم في الجنة، وهذا من تمام الأنس.",
    "sentences": [
-    "Maka sebahagian mereka menghadap sebahagian yang lain saling bertanya tentang keadaan mereka di dunia dan apa yang mereka tanggung padanya, dan apa yang Allah kurniakan kepada mereka di syurga, dan ini termasuk kesempurnaan keakraban."
+    "(fa'aqbala ba'duhum 'ala ba'din yatasa'aluna) tentang keadaan mereka di dunia dan apa yang mereka tanggung padanya, dan apa yang Allah kurniakan kepada mereka di syurga, dan ini termasuk kesempurnaan keakraban."
    ],
-   "text": "Maka sebahagian mereka menghadap sebahagian yang lain saling bertanya tentang keadaan mereka di dunia dan apa yang mereka tanggung padanya, dan apa yang Allah kurniakan kepada mereka di syurga, dan ini termasuk kesempurnaan keakraban.",
+   "text": "(fa'aqbala ba'duhum 'ala ba'din yatasa'aluna) tentang keadaan mereka di dunia dan apa yang mereka tanggung padanya, dan apa yang Allah kurniakan kepada mereka di syurga, dan ini termasuk kesempurnaan keakraban.",
    "backSentences": [
-    "So some of them turned to others asking one another about their conditions in the world and what they bore in it, and what Allah bestowed on them in Paradise, and this is among the perfection of intimacy."
+    "(fa'aqbala ba'duhum 'ala ba'din yatasa'aluna) about their conditions in the world and what they bore in it, and what Allah bestowed on them in Paradise, and this is among the perfection of intimacy."
    ],
-   "backTranslation": "So some of them turned to others asking one another about their conditions in the world and what they bore in it, and what Allah bestowed on them in Paradise, and this is among the perfection of intimacy.",
+   "backTranslation": "(fa'aqbala ba'duhum 'ala ba'din yatasa'aluna) about their conditions in the world and what they bore in it, and what Allah bestowed on them in Paradise, and this is among the perfection of intimacy.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -41809,13 +41859,13 @@
    "id": "quran:37:82",
    "ar": "ثم أغرقنا الآخرين المكذبين من قومه بالطوفان، فلم تبق منهم عين تَطْرِف.",
    "sentences": [
-    "Kemudian Kami menenggelamkan yang lain, orang-orang yang mendustakan daripada kaumnya, dengan banjir, maka tidak tinggal daripada mereka sebiji mata yang berkelip."
+    "(thumma aghraqna l-'akharina), iaitu orang-orang yang mendustakan daripada kaumnya, dengan banjir, maka tidak tinggal daripada mereka sebiji mata yang berkelip."
    ],
-   "text": "Kemudian Kami menenggelamkan yang lain, orang-orang yang mendustakan daripada kaumnya, dengan banjir, maka tidak tinggal daripada mereka sebiji mata yang berkelip.",
+   "text": "(thumma aghraqna l-'akharina), iaitu orang-orang yang mendustakan daripada kaumnya, dengan banjir, maka tidak tinggal daripada mereka sebiji mata yang berkelip.",
    "backSentences": [
-    "Then We drowned the others, the deniers of his people, with the flood, so not one eye that blinks of them remained."
+    "(thumma aghraqna l-'akharina), that is, the deniers of his people, with the flood, so not one eye that blinks of them remained."
    ],
-   "backTranslation": "Then We drowned the others, the deniers of his people, with the flood, so not one eye that blinks of them remained.",
+   "backTranslation": "(thumma aghraqna l-'akharina), that is, the deniers of his people, with the flood, so not one eye that blinks of them remained.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -41828,15 +41878,15 @@
    "sentences": [
     "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah?",
     "Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja?",
-    "Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
+    "(fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
    ],
-   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
+   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? (fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
    "backSentences": [
     "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah?",
     "Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship?",
-    "So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?"
+    "(fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?"
    ],
-   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?",
+   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? (fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -41854,15 +41904,15 @@
    "sentences": [
     "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah?",
     "Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja?",
-    "Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
+    "(fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
    ],
-   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
+   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? (fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
    "backSentences": [
     "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah?",
     "Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship?",
-    "So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?"
+    "(fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?"
    ],
-   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?",
+   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? (fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -41880,15 +41930,15 @@
    "sentences": [
     "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah?",
     "Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja?",
-    "Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
+    "(fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
    ],
-   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
+   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? (fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
    "backSentences": [
     "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah?",
     "Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship?",
-    "So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?"
+    "(fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?"
    ],
-   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?",
+   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? (fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -41906,15 +41956,15 @@
    "sentences": [
     "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah?",
     "Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja?",
-    "Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
+    "(fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
    ],
-   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
+   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? (fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
    "backSentences": [
     "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah?",
     "Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship?",
-    "So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?"
+    "(fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?"
    ],
-   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?",
+   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? (fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -41932,15 +41982,15 @@
    "sentences": [
     "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah?",
     "Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja?",
-    "Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
+    "(fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?"
    ],
-   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? Maka apakah sangkaan kamu terhadap Tuhan sekalian alam bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
+   "text": "Dan sesungguhnya antara pengikut Nuh yang menurut jalan dan agamanya ialah Nabi Allah Ibrahim, apabila dia datang kepada Tuhannya dengan hati yang bersih daripada setiap iktikad batil dan akhlak tercela, apabila dia berkata kepada bapanya dan kaumnya sambil membantah mereka: Apakah yang kamu sembah selain Allah? Adakah kamu mahukan tuhan-tuhan rekaan yang kamu sembah, dan kamu meninggalkan ibadah kepada Allah yang berhak menerima ibadah sahaja? (fama zannukum birabbi l-'alamina) bahawa Dia akan melakukan terhadap kamu jika kamu menyekutukan-Nya dan menyembah bersama-Nya yang lain?",
    "backSentences": [
     "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah?",
     "Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship?",
-    "So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?"
+    "(fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?"
    ],
-   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? So what is your thought about the Lord of the worlds, that He will do to you if you associated others with Him and worshipped others along with Him?",
+   "backTranslation": "And among the followers of Nuh, on his way and creed, was Allah's prophet Ibrahim, when he came to his Lord with a heart free of every false belief and blameworthy trait, when he said to his father and his people, objecting to them: what is it that you worship besides Allah? Do you want fabricated gods whom you worship, and leave the worship of Allah, who alone deserves to receive worship? (fama zannukum birabbi l-'alamina), that He will do to you if you associated others with Him and worshipped others along with Him?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -42026,14 +42076,14 @@
    "ar": "فمال مسرعًا إلى أصنام قومه فقال مستهزئًا بها: ألا تاكلون هذا الطعام الذي يقدمه لكم سدنتكم؟ ما لكم لا تنطقون ولا تجيبون مَن يسألكم؟",
    "sentences": [
     "Lalu dia pergi dengan segera kepada berhala-berhala kaumnya lalu berkata sambil memperolok-olokkannya: Tidakkah kamu makan makanan ini yang dihidangkan kepada kamu oleh penjaga-penjaga kamu?",
-    "Mengapa kamu tidak bercakap dan tidak menjawab orang yang bertanya kepada kamu?"
+    "(ma lakum la tantiquna) dan tidak menjawab orang yang bertanya kepada kamu?"
    ],
-   "text": "Lalu dia pergi dengan segera kepada berhala-berhala kaumnya lalu berkata sambil memperolok-olokkannya: Tidakkah kamu makan makanan ini yang dihidangkan kepada kamu oleh penjaga-penjaga kamu? Mengapa kamu tidak bercakap dan tidak menjawab orang yang bertanya kepada kamu?",
+   "text": "Lalu dia pergi dengan segera kepada berhala-berhala kaumnya lalu berkata sambil memperolok-olokkannya: Tidakkah kamu makan makanan ini yang dihidangkan kepada kamu oleh penjaga-penjaga kamu? (ma lakum la tantiquna) dan tidak menjawab orang yang bertanya kepada kamu?",
    "backSentences": [
     "Then he went quickly to the idols of his people and said, mocking them: will you not eat this food that your attendants present to you?",
-    "Why do you not speak and do not answer whoever asks you?"
+    "(ma lakum la tantiquna) and do not answer whoever asks you?"
    ],
-   "backTranslation": "Then he went quickly to the idols of his people and said, mocking them: will you not eat this food that your attendants present to you? Why do you not speak and do not answer whoever asks you?",
+   "backTranslation": "Then he went quickly to the idols of his people and said, mocking them: will you not eat this food that your attendants present to you? (ma lakum la tantiquna) and do not answer whoever asks you?",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42045,14 +42095,14 @@
    "ar": "فمال مسرعًا إلى أصنام قومه فقال مستهزئًا بها: ألا تاكلون هذا الطعام الذي يقدمه لكم سدنتكم؟ ما لكم لا تنطقون ولا تجيبون مَن يسألكم؟",
    "sentences": [
     "Lalu dia pergi dengan segera kepada berhala-berhala kaumnya lalu berkata sambil memperolok-olokkannya: Tidakkah kamu makan makanan ini yang dihidangkan kepada kamu oleh penjaga-penjaga kamu?",
-    "Mengapa kamu tidak bercakap dan tidak menjawab orang yang bertanya kepada kamu?"
+    "(ma lakum la tantiquna) dan tidak menjawab orang yang bertanya kepada kamu?"
    ],
-   "text": "Lalu dia pergi dengan segera kepada berhala-berhala kaumnya lalu berkata sambil memperolok-olokkannya: Tidakkah kamu makan makanan ini yang dihidangkan kepada kamu oleh penjaga-penjaga kamu? Mengapa kamu tidak bercakap dan tidak menjawab orang yang bertanya kepada kamu?",
+   "text": "Lalu dia pergi dengan segera kepada berhala-berhala kaumnya lalu berkata sambil memperolok-olokkannya: Tidakkah kamu makan makanan ini yang dihidangkan kepada kamu oleh penjaga-penjaga kamu? (ma lakum la tantiquna) dan tidak menjawab orang yang bertanya kepada kamu?",
    "backSentences": [
     "Then he went quickly to the idols of his people and said, mocking them: will you not eat this food that your attendants present to you?",
-    "Why do you not speak and do not answer whoever asks you?"
+    "(ma lakum la tantiquna) and do not answer whoever asks you?"
    ],
-   "backTranslation": "Then he went quickly to the idols of his people and said, mocking them: will you not eat this food that your attendants present to you? Why do you not speak and do not answer whoever asks you?",
+   "backTranslation": "Then he went quickly to the idols of his people and said, mocking them: will you not eat this food that your attendants present to you? (ma lakum la tantiquna) and do not answer whoever asks you?",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42242,15 +42292,15 @@
    "id": "quran:37:102",
    "ar": "فلما كَبِر إسماعيل ومشى مع أبيه قال له أبوه: إني أرى في المنام أني أذبحك، فما رأيك؟ (ورؤيا الأنبياء حق) فقال إسماعيل مُرْضيًا ربه، بارًّا بوالده، معينًا له على طاعة الله: أمض ما أمرك الله به مِن ذبحي، ستجدني -إن شاء الله- صابرًا طائعًا محتسبًا.",
    "sentences": [
-    "Maka apabila Ismail sudah besar dan berjalan bersama bapanya, bapanya berkata kepadanya: Sesungguhnya aku melihat dalam mimpi bahawa aku menyembelih engkau, maka apa pendapatmu?",
+    "Maka apabila Ismail sudah besar dan berjalan bersama bapanya, bapanya berkata kepadanya: (inni ara fi l-manami anni adhbahuka) maka apa pendapatmu?",
     "(Dan mimpi para nabi adalah benar) maka Ismail berkata dengan meredai Tuhannya, berbakti kepada bapanya, membantunya dalam mentaati Allah: Laksanakanlah apa yang Allah perintahkan kepadamu daripada menyembelih aku, engkau akan mendapati aku, insya-Allah, penyabar, taat dan mengharapkan pahala."
    ],
-   "text": "Maka apabila Ismail sudah besar dan berjalan bersama bapanya, bapanya berkata kepadanya: Sesungguhnya aku melihat dalam mimpi bahawa aku menyembelih engkau, maka apa pendapatmu? (Dan mimpi para nabi adalah benar) maka Ismail berkata dengan meredai Tuhannya, berbakti kepada bapanya, membantunya dalam mentaati Allah: Laksanakanlah apa yang Allah perintahkan kepadamu daripada menyembelih aku, engkau akan mendapati aku, insya-Allah, penyabar, taat dan mengharapkan pahala.",
+   "text": "Maka apabila Ismail sudah besar dan berjalan bersama bapanya, bapanya berkata kepadanya: (inni ara fi l-manami anni adhbahuka) maka apa pendapatmu? (Dan mimpi para nabi adalah benar) maka Ismail berkata dengan meredai Tuhannya, berbakti kepada bapanya, membantunya dalam mentaati Allah: Laksanakanlah apa yang Allah perintahkan kepadamu daripada menyembelih aku, engkau akan mendapati aku, insya-Allah, penyabar, taat dan mengharapkan pahala.",
    "backSentences": [
-    "So when Ismail grew up and walked with his father, his father said to him: indeed I see in a dream that I am slaughtering you, so what is your view?",
+    "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka) so what is your view?",
     "(And the dreams of the prophets are true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obeying Allah: carry out what Allah commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient and seeking reward."
    ],
-   "backTranslation": "So when Ismail grew up and walked with his father, his father said to him: indeed I see in a dream that I am slaughtering you, so what is your view? (And the dreams of the prophets are true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obeying Allah: carry out what Allah commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient and seeking reward.",
+   "backTranslation": "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka) so what is your view? (And the dreams of the prophets are true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obeying Allah: carry out what Allah commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient and seeking reward.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
@@ -42259,7 +42309,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "37:102",
+     "ar": "إني أرى في المنام أني أذبحك"
+    }
+   ]
   },
   {
    "id": "quran:37:103",
@@ -42421,20 +42477,21 @@
    "id": "quran:37:111",
    "ar": "إنه من عبادنا المؤمنين الذين أعطَوا العبودية حقها.",
    "sentences": [
-    "Sesungguhnya dia termasuk hamba-hamba Kami yang beriman yang memberikan penghambaan haknya."
+    "(innahu min 'ibadina l-mu'minina) yang memberikan penghambaan haknya."
    ],
-   "text": "Sesungguhnya dia termasuk hamba-hamba Kami yang beriman yang memberikan penghambaan haknya.",
+   "text": "(innahu min 'ibadina l-mu'minina) yang memberikan penghambaan haknya.",
    "backSentences": [
-    "Indeed he was among those believing servants of Ours who gave servitude its due."
+    "(innahu min 'ibadina l-mu'minina) who gave servitude its due."
    ],
-   "backTranslation": "Indeed he was among those believing servants of Ours who gave servitude its due.",
-   "glossaryTerms": [
-    "m.muminun"
-   ],
+   "backTranslation": "(innahu min 'ibadina l-mu'minina) who gave servitude its due.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "termExceptions": {
+    "m.muminun": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:37:112",
@@ -42483,13 +42540,13 @@
    "id": "quran:37:114",
    "ar": "ولقد مننَّا على موسى وهارون بالنبوة والرسالة، ونجيناهما وقومهما من الغرق، وما كانوا فيه من عبودية ومَذلَّة.",
    "sentences": [
-    "Dan sesungguhnya Kami telah mengurniakan nikmat kepada Musa dan Harun dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya."
+    "(walaqad mananna 'ala musa waharuna) dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya."
    ],
-   "text": "Dan sesungguhnya Kami telah mengurniakan nikmat kepada Musa dan Harun dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya.",
+   "text": "(walaqad mananna 'ala musa waharuna) dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya.",
    "backSentences": [
-    "And indeed We favoured Musa and Harun with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in."
+    "(walaqad mananna 'ala musa waharuna) with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in."
    ],
-   "backTranslation": "And indeed We favoured Musa and Harun with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in.",
+   "backTranslation": "(walaqad mananna 'ala musa waharuna) with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -42502,13 +42559,13 @@
    "id": "quran:37:115",
    "ar": "ولقد مننَّا على موسى وهارون بالنبوة والرسالة، ونجيناهما وقومهما من الغرق، وما كانوا فيه من عبودية ومَذلَّة.",
    "sentences": [
-    "Dan sesungguhnya Kami telah mengurniakan nikmat kepada Musa dan Harun dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya."
+    "(walaqad mananna 'ala musa waharuna) dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya."
    ],
-   "text": "Dan sesungguhnya Kami telah mengurniakan nikmat kepada Musa dan Harun dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya.",
+   "text": "(walaqad mananna 'ala musa waharuna) dengan kenabian dan risalah, dan Kami selamatkan mereka berdua dan kaum mereka daripada tenggelam dan daripada perhambaan dan kehinaan yang mereka berada padanya.",
    "backSentences": [
-    "And indeed We favoured Musa and Harun with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in."
+    "(walaqad mananna 'ala musa waharuna) with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in."
    ],
-   "backTranslation": "And indeed We favoured Musa and Harun with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in.",
+   "backTranslation": "(walaqad mananna 'ala musa waharuna) with prophethood and messengership, and saved the two of them and their people from drowning and from the servitude and humiliation they were in.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -42895,13 +42952,13 @@
    "id": "quran:37:133",
    "ar": "وإن عبدنا لوطًا اصطفيناه، فجعلناه من المرسلين، إذ نجيناه وأهله أجمعين من العذاب، إلا عجوزًا هَرِمة، هي زوجته، هلكت مع الذين هلكوا من قومها لكفرها.",
    "sentences": [
-    "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, apabila Kami menyelamatkannya dan keluarganya semuanya daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya."
+    "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, (idh najjaynahu wa'ahlahu ajma'ina) daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya."
    ],
-   "text": "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, apabila Kami menyelamatkannya dan keluarganya semuanya daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya.",
+   "text": "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, (idh najjaynahu wa'ahlahu ajma'ina) daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya.",
    "backSentences": [
-    "And indeed Our servant Lut We chose, and made him one of the messengers, when We saved him and his family all together from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief."
+    "And indeed Our servant Lut We chose, and made him one of the messengers, (idh najjaynahu wa'ahlahu ajma'ina) from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief."
    ],
-   "backTranslation": "And indeed Our servant Lut We chose, and made him one of the messengers, when We saved him and his family all together from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief.",
+   "backTranslation": "And indeed Our servant Lut We chose, and made him one of the messengers, (idh najjaynahu wa'ahlahu ajma'ina) from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42912,13 +42969,13 @@
    "id": "quran:37:134",
    "ar": "وإن عبدنا لوطًا اصطفيناه، فجعلناه من المرسلين، إذ نجيناه وأهله أجمعين من العذاب، إلا عجوزًا هَرِمة، هي زوجته، هلكت مع الذين هلكوا من قومها لكفرها.",
    "sentences": [
-    "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, apabila Kami menyelamatkannya dan keluarganya semuanya daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya."
+    "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, (idh najjaynahu wa'ahlahu ajma'ina) daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya."
    ],
-   "text": "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, apabila Kami menyelamatkannya dan keluarganya semuanya daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya.",
+   "text": "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, (idh najjaynahu wa'ahlahu ajma'ina) daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya.",
    "backSentences": [
-    "And indeed Our servant Lut We chose, and made him one of the messengers, when We saved him and his family all together from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief."
+    "And indeed Our servant Lut We chose, and made him one of the messengers, (idh najjaynahu wa'ahlahu ajma'ina) from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief."
    ],
-   "backTranslation": "And indeed Our servant Lut We chose, and made him one of the messengers, when We saved him and his family all together from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief.",
+   "backTranslation": "And indeed Our servant Lut We chose, and made him one of the messengers, (idh najjaynahu wa'ahlahu ajma'ina) from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42929,13 +42986,13 @@
    "id": "quran:37:135",
    "ar": "وإن عبدنا لوطًا اصطفيناه، فجعلناه من المرسلين، إذ نجيناه وأهله أجمعين من العذاب، إلا عجوزًا هَرِمة، هي زوجته، هلكت مع الذين هلكوا من قومها لكفرها.",
    "sentences": [
-    "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, apabila Kami menyelamatkannya dan keluarganya semuanya daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya."
+    "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, (idh najjaynahu wa'ahlahu ajma'ina) daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya."
    ],
-   "text": "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, apabila Kami menyelamatkannya dan keluarganya semuanya daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya.",
+   "text": "Dan sesungguhnya hamba Kami Lut Kami pilih, lalu Kami jadikan dia daripada rasul-rasul, (idh najjaynahu wa'ahlahu ajma'ina) daripada azab, kecuali seorang perempuan tua yang uzur, iaitu isterinya, dia binasa bersama orang-orang yang binasa daripada kaumnya disebabkan kekufurannya.",
    "backSentences": [
-    "And indeed Our servant Lut We chose, and made him one of the messengers, when We saved him and his family all together from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief."
+    "And indeed Our servant Lut We chose, and made him one of the messengers, (idh najjaynahu wa'ahlahu ajma'ina) from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief."
    ],
-   "backTranslation": "And indeed Our servant Lut We chose, and made him one of the messengers, when We saved him and his family all together from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief.",
+   "backTranslation": "And indeed Our servant Lut We chose, and made him one of the messengers, (idh najjaynahu wa'ahlahu ajma'ina) from the punishment, except a decrepit old woman, who was his wife, she perished with those who perished of her people because of her disbelief.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -43227,15 +43284,15 @@
    "id": "quran:37:151",
    "ar": "وإنَّ مِن كذبهم قولهم: ولَد الله، وإنهم لكاذبون؛ لأنهم يقولون ما لا يعلمون.",
    "sentences": [
-    "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: Allah mempunyai anak, dan sesungguhnya mereka pendusta;",
+    "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: (walada Allahu wa'innahum lakadhibuna);",
     "kerana mereka mengatakan apa yang mereka tidak ketahui."
    ],
-   "text": "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: Allah mempunyai anak, dan sesungguhnya mereka pendusta; kerana mereka mengatakan apa yang mereka tidak ketahui.",
+   "text": "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: (walada Allahu wa'innahum lakadhibuna); kerana mereka mengatakan apa yang mereka tidak ketahui.",
    "backSentences": [
-    "And indeed among their lies is their saying: Allah has offspring, and indeed they are liars;",
+    "And indeed among their lies is their saying: (walada Allahu wa'innahum lakadhibuna);",
     "because they say what they do not know."
    ],
-   "backTranslation": "And indeed among their lies is their saying: Allah has offspring, and indeed they are liars; because they say what they do not know.",
+   "backTranslation": "And indeed among their lies is their saying: (walada Allahu wa'innahum lakadhibuna); because they say what they do not know.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -43248,15 +43305,15 @@
    "id": "quran:37:152",
    "ar": "وإنَّ مِن كذبهم قولهم: ولَد الله، وإنهم لكاذبون؛ لأنهم يقولون ما لا يعلمون.",
    "sentences": [
-    "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: Allah mempunyai anak, dan sesungguhnya mereka pendusta;",
+    "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: (walada Allahu wa'innahum lakadhibuna);",
     "kerana mereka mengatakan apa yang mereka tidak ketahui."
    ],
-   "text": "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: Allah mempunyai anak, dan sesungguhnya mereka pendusta; kerana mereka mengatakan apa yang mereka tidak ketahui.",
+   "text": "Dan sesungguhnya antara dusta mereka ialah ucapan mereka: (walada Allahu wa'innahum lakadhibuna); kerana mereka mengatakan apa yang mereka tidak ketahui.",
    "backSentences": [
-    "And indeed among their lies is their saying: Allah has offspring, and indeed they are liars;",
+    "And indeed among their lies is their saying: (walada Allahu wa'innahum lakadhibuna);",
     "because they say what they do not know."
    ],
-   "backTranslation": "And indeed among their lies is their saying: Allah has offspring, and indeed they are liars; because they say what they do not know.",
+   "backTranslation": "And indeed among their lies is their saying: (walada Allahu wa'innahum lakadhibuna); because they say what they do not know.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -43855,13 +43912,13 @@
    "id": "quran:37:182",
    "ar": "والحمد لله رب العالمين في الأولى والآخرة، فهو المستحق لذلك وحده لا شريك له.",
    "sentences": [
-    "Dan segala puji bagi Allah Tuhan sekalian alam di dunia dan akhirat, maka Dialah yang berhak atas itu sahaja tanpa sekutu bagi-Nya."
+    "(walhamdu lillahi rabbi l-'alamina) di dunia dan akhirat, maka Dialah yang berhak atas itu sahaja tanpa sekutu bagi-Nya."
    ],
-   "text": "Dan segala puji bagi Allah Tuhan sekalian alam di dunia dan akhirat, maka Dialah yang berhak atas itu sahaja tanpa sekutu bagi-Nya.",
+   "text": "(walhamdu lillahi rabbi l-'alamina) di dunia dan akhirat, maka Dialah yang berhak atas itu sahaja tanpa sekutu bagi-Nya.",
    "backSentences": [
-    "And all praise belongs to Allah, Lord of the worlds, in the first life and the Hereafter, so He alone is entitled to that with no partner."
+    "(walhamdu lillahi rabbi l-'alamina), in the first life and the Hereafter, so He alone is entitled to that with no partner."
    ],
-   "backTranslation": "And all praise belongs to Allah, Lord of the worlds, in the first life and the Hereafter, so He alone is entitled to that with no partner.",
+   "backTranslation": "(walhamdu lillahi rabbi l-'alamina), in the first life and the Hereafter, so He alone is entitled to that with no partner.",
    "glossaryTerms": [
     "m.akhirah"
    ],
@@ -44089,105 +44146,137 @@
    "id": "quran:38:11",
    "ar": "هؤلاء الجند المكذِّبون جند مهزومون، كما هُزم غيرهم من الأحزاب قبلهم، كذَّبت قبلهم قوم نوح وعاد وفرعون صاحب القوة العظيمة، وثمود وقوم لوط وأصحاب الأشجار والبساتين وهم قوم شعيب. أولئك الأمم الذين تحزَّبوا على الكفر والتكذيب واجتمعوا عليه. إنْ كلٌّ مِن هؤلاء إلا كذَّب الرسل، فاستحقوا عذاب الله، وحلَّ بهم عقابه.",
    "sentences": [
-    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
+    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
     "Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya.",
     "Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya."
    ],
-   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
+   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
    "backSentences": [
-    "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
+    "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
     "Those nations are the ones who formed factions upon disbelief and denial and gathered upon it.",
     "Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them."
    ],
-   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
+   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
    "glossaryTerms": [
     "m.allah",
-    "m.firawn",
     "m.rasul",
     "m.thamud"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:12",
+     "ar": "كذَّبت قبلهم قوم نوح وعاد وفرعون"
+    }
+   ],
+   "termExceptions": {
+    "m.firawn": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:38:12",
    "ar": "هؤلاء الجند المكذِّبون جند مهزومون، كما هُزم غيرهم من الأحزاب قبلهم، كذَّبت قبلهم قوم نوح وعاد وفرعون صاحب القوة العظيمة، وثمود وقوم لوط وأصحاب الأشجار والبساتين وهم قوم شعيب. أولئك الأمم الذين تحزَّبوا على الكفر والتكذيب واجتمعوا عليه. إنْ كلٌّ مِن هؤلاء إلا كذَّب الرسل، فاستحقوا عذاب الله، وحلَّ بهم عقابه.",
    "sentences": [
-    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
+    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
     "Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya.",
     "Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya."
    ],
-   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
+   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
    "backSentences": [
-    "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
+    "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
     "Those nations are the ones who formed factions upon disbelief and denial and gathered upon it.",
     "Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them."
    ],
-   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
+   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
    "glossaryTerms": [
     "m.allah",
-    "m.firawn",
     "m.rasul",
     "m.thamud"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:12",
+     "ar": "كذَّبت قبلهم قوم نوح وعاد وفرعون"
+    }
+   ],
+   "termExceptions": {
+    "m.firawn": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:38:13",
    "ar": "هؤلاء الجند المكذِّبون جند مهزومون، كما هُزم غيرهم من الأحزاب قبلهم، كذَّبت قبلهم قوم نوح وعاد وفرعون صاحب القوة العظيمة، وثمود وقوم لوط وأصحاب الأشجار والبساتين وهم قوم شعيب. أولئك الأمم الذين تحزَّبوا على الكفر والتكذيب واجتمعوا عليه. إنْ كلٌّ مِن هؤلاء إلا كذَّب الرسل، فاستحقوا عذاب الله، وحلَّ بهم عقابه.",
    "sentences": [
-    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
+    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
     "Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya.",
     "Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya."
    ],
-   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
+   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
    "backSentences": [
-    "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
+    "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
     "Those nations are the ones who formed factions upon disbelief and denial and gathered upon it.",
     "Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them."
    ],
-   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
+   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
    "glossaryTerms": [
     "m.allah",
-    "m.firawn",
     "m.rasul",
     "m.thamud"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:12",
+     "ar": "كذَّبت قبلهم قوم نوح وعاد وفرعون"
+    }
+   ],
+   "termExceptions": {
+    "m.firawn": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:38:14",
    "ar": "هؤلاء الجند المكذِّبون جند مهزومون، كما هُزم غيرهم من الأحزاب قبلهم، كذَّبت قبلهم قوم نوح وعاد وفرعون صاحب القوة العظيمة، وثمود وقوم لوط وأصحاب الأشجار والبساتين وهم قوم شعيب. أولئك الأمم الذين تحزَّبوا على الكفر والتكذيب واجتمعوا عليه. إنْ كلٌّ مِن هؤلاء إلا كذَّب الرسل، فاستحقوا عذاب الله، وحلَّ بهم عقابه.",
    "sentences": [
-    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
+    "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib.",
     "Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya.",
     "Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya."
    ],
-   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, telah mendustakan sebelum mereka kaum Nuh, Aad, Firaun yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
+   "text": "Tentera yang mendustakan ini ialah tentera yang dikalahkan, sebagaimana golongan-golongan lain sebelum mereka dikalahkan, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) yang memiliki kekuatan yang besar, Thamud, kaum Lut dan penduduk pokok-pokok dan kebun-kebun iaitu kaum Syuaib. Umat-umat itulah yang berpuak-puak atas kekufuran dan pendustaan dan berhimpun padanya. Setiap seorang daripada mereka tidak lain melainkan mendustakan rasul-rasul, maka mereka layak menerima azab Allah, dan menimpa mereka hukuman-Nya.",
    "backSentences": [
-    "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
+    "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb.",
     "Those nations are the ones who formed factions upon disbelief and denial and gathered upon it.",
     "Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them."
    ],
-   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, before them there denied the people of Nuh, 'Ad, Pharaoh of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
+   "backTranslation": "These denying soldiers are defeated soldiers, as other factions before them were defeated, (kadhdhabat qablahum qawmu nuhin wa'adun wafir'awnu) of great power, Thamud, the people of Lut and the people of the trees and gardens, who are the people of Shuʿayb. Those nations are the ones who formed factions upon disbelief and denial and gathered upon it. Each one of them only denied the messengers, so they deserved Allah's punishment and His chastisement befell them.",
    "glossaryTerms": [
     "m.allah",
-    "m.firawn",
     "m.rasul",
     "m.thamud"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:12",
+     "ar": "كذَّبت قبلهم قوم نوح وعاد وفرعون"
+    }
+   ],
+   "termExceptions": {
+    "m.firawn": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:38:15",
@@ -44349,32 +44438,38 @@
    "id": "quran:38:23",
    "ar": "قال أحدهما: إن هذا أخي له تسع وتسعون من النعاج، وليس عندي إلا نعجة واحدة، فطمع فيها، وقال: أعطنيها، وغلبني بحجته.",
    "sentences": [
-    "Salah seorang daripada mereka berkata: Sesungguhnya ini saudaraku, dia mempunyai sembilan puluh sembilan ekor kambing betina, dan aku hanya ada seekor kambing betina, lalu dia menginginkannya dan berkata: Berikanlah ia kepadaku, dan dia mengalahkan aku dengan hujahnya."
+    "Salah seorang daripada mereka berkata: (inna hadha akhi lahu tis'un watis'una) ekor kambing betina, dan aku hanya ada seekor kambing betina, lalu dia menginginkannya dan berkata: Berikanlah ia kepadaku, dan dia mengalahkan aku dengan hujahnya."
    ],
-   "text": "Salah seorang daripada mereka berkata: Sesungguhnya ini saudaraku, dia mempunyai sembilan puluh sembilan ekor kambing betina, dan aku hanya ada seekor kambing betina, lalu dia menginginkannya dan berkata: Berikanlah ia kepadaku, dan dia mengalahkan aku dengan hujahnya.",
+   "text": "Salah seorang daripada mereka berkata: (inna hadha akhi lahu tis'un watis'una) ekor kambing betina, dan aku hanya ada seekor kambing betina, lalu dia menginginkannya dan berkata: Berikanlah ia kepadaku, dan dia mengalahkan aku dengan hujahnya.",
    "backSentences": [
-    "One of them said: indeed this is my brother, he has ninety-nine ewes, and I have only one ewe, so he coveted it and said: give it to me, and he overcame me with his argument."
+    "One of them said: (inna hadha akhi lahu tis'un watis'una) ewes, and I have only one ewe, so he coveted it and said: give it to me, and he overcame me with his argument."
    ],
-   "backTranslation": "One of them said: indeed this is my brother, he has ninety-nine ewes, and I have only one ewe, so he coveted it and said: give it to me, and he overcame me with his argument.",
+   "backTranslation": "One of them said: (inna hadha akhi lahu tis'un watis'una) ewes, and I have only one ewe, so he coveted it and said: give it to me, and he overcame me with his argument.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:23",
+     "ar": "إن هذا أخي له تسع وتسعون"
+    }
+   ]
   },
   {
    "id": "quran:38:24",
    "ar": "قال داود: لقد ظلمك أخوك بسؤاله ضم نعجتك إلى نعاجه، وإن كثيرًا من الشركاء ليعتدي بعضهم على بعض، ويظلمه بأخذ حقه وعدم إنصافه مِن نفسه إلا المؤمنين الصالحين، فلا يبغي بعضهم على بعض، وهم قليل. وأيقن داود أننا فتنَّاه بهذه الخصومة، فاستغفر ربه، وسجد تقربًا لله، ورجع إليه وتاب.",
    "sentences": [
-    "Daud berkata: Sesungguhnya saudaramu telah menzalimi engkau dengan permintaannya untuk menambah kambing betinamu kepada kambing-kambingnya, dan sesungguhnya ramai daripada orang yang berkongsi sebahagian mereka menceroboh sebahagian yang lain, dan menzaliminya dengan mengambil haknya dan tidak berlaku adil daripada dirinya kecuali orang-orang yang beriman lagi soleh, maka sebahagian mereka tidak menceroboh sebahagian yang lain, dan mereka sedikit.",
+    "Daud berkata: Sesungguhnya saudaramu telah menzalimi engkau dengan permintaannya untuk menambah (na'jatika ila ni'ajihi wa'inna kathiran mina) orang yang berkongsi sebahagian mereka menceroboh sebahagian yang lain, dan menzaliminya dengan mengambil haknya dan tidak berlaku adil daripada dirinya kecuali orang-orang yang beriman lagi soleh, maka sebahagian mereka tidak menceroboh sebahagian yang lain, dan mereka sedikit.",
     "Dan Daud yakin bahawa Kami menguji dia dengan pertikaian ini, lalu dia memohon ampun kepada Tuhannya, dan sujud mendekatkan diri kepada Allah, dan kembali kepada-Nya dan bertaubat."
    ],
-   "text": "Daud berkata: Sesungguhnya saudaramu telah menzalimi engkau dengan permintaannya untuk menambah kambing betinamu kepada kambing-kambingnya, dan sesungguhnya ramai daripada orang yang berkongsi sebahagian mereka menceroboh sebahagian yang lain, dan menzaliminya dengan mengambil haknya dan tidak berlaku adil daripada dirinya kecuali orang-orang yang beriman lagi soleh, maka sebahagian mereka tidak menceroboh sebahagian yang lain, dan mereka sedikit. Dan Daud yakin bahawa Kami menguji dia dengan pertikaian ini, lalu dia memohon ampun kepada Tuhannya, dan sujud mendekatkan diri kepada Allah, dan kembali kepada-Nya dan bertaubat.",
+   "text": "Daud berkata: Sesungguhnya saudaramu telah menzalimi engkau dengan permintaannya untuk menambah (na'jatika ila ni'ajihi wa'inna kathiran mina) orang yang berkongsi sebahagian mereka menceroboh sebahagian yang lain, dan menzaliminya dengan mengambil haknya dan tidak berlaku adil daripada dirinya kecuali orang-orang yang beriman lagi soleh, maka sebahagian mereka tidak menceroboh sebahagian yang lain, dan mereka sedikit. Dan Daud yakin bahawa Kami menguji dia dengan pertikaian ini, lalu dia memohon ampun kepada Tuhannya, dan sujud mendekatkan diri kepada Allah, dan kembali kepada-Nya dan bertaubat.",
    "backSentences": [
-    "Dawud said: your brother has wronged you by asking to add your ewe to his ewes, and indeed many of the partners, some of them transgress against others and wrong them by taking his right and not being fair from himself except the righteous believers, so some of them do not transgress against others, and they are few.",
+    "Dawud said: your brother has wronged you by asking to add (na'jatika ila ni'ajihi wa'inna kathiran mina) the partners, some of them transgress against others and wrong them by taking his right and not being fair from himself except the righteous believers, so some of them do not transgress against others, and they are few.",
     "And Dawud was certain that We tested him with this dispute, so he sought forgiveness from his Lord, and prostrated to draw near to Allah, and returned to Him and repented."
    ],
-   "backTranslation": "Dawud said: your brother has wronged you by asking to add your ewe to his ewes, and indeed many of the partners, some of them transgress against others and wrong them by taking his right and not being fair from himself except the righteous believers, so some of them do not transgress against others, and they are few. And Dawud was certain that We tested him with this dispute, so he sought forgiveness from his Lord, and prostrated to draw near to Allah, and returned to Him and repented.",
+   "backTranslation": "Dawud said: your brother has wronged you by asking to add (na'jatika ila ni'ajihi wa'inna kathiran mina) the partners, some of them transgress against others and wrong them by taking his right and not being fair from himself except the righteous believers, so some of them do not transgress against others, and they are few. And Dawud was certain that We tested him with this dispute, so he sought forgiveness from his Lord, and prostrated to draw near to Allah, and returned to Him and repented.",
    "glossaryTerms": [
     "m.muminun",
     "m.rabb"
@@ -44382,7 +44477,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:24",
+     "ar": "نعجتك إلى نعاجه، وإن كثيرًا من"
+    }
+   ]
   },
   {
    "id": "quran:38:25",
@@ -44407,17 +44508,17 @@
    "id": "quran:38:26",
    "ar": "يا داود إنا استخلفناك في الأرض وملَّكناك فيها، فاحكم بين الناس بالعدل والإنصاف، ولا تتبع الهوى في الأحكام، فيُضلك ذلك عن دين الله وشرعه، إن الذين يَضِلُّون عن سبيل الله لهم عذاب أليم في النار؛ بغفلتهم عن يوم الجزاء والحساب. وفي هذا توصية لولاة الأمر أن يحكموا بالحق المنزل من الله، تبارك وتعالى، ولا يعدلوا عنه، فيضلوا عن سبيله.",
    "sentences": [
-    "Wahai Daud, Kami telah menjadikan engkau khalifah di bumi dan memberi engkau kuasa padanya, maka hukumlah antara manusia dengan keadilan dan kesaksamaan, dan jangan ikut hawa nafsu dalam hukum-hukum, lalu ia menyesatkan engkau daripada agama Allah dan syariat-Nya, sesungguhnya orang-orang yang sesat daripada jalan Allah bagi mereka azab yang pedih dalam neraka;",
+    "Wahai Daud, Kami telah menjadikan engkau khalifah di bumi dan memberi engkau kuasa padanya, maka hukumlah antara manusia dengan keadilan dan kesaksamaan, dan jangan ikut hawa nafsu dalam hukum-hukum, lalu ia menyesatkan engkau daripada agama Allah dan syariat-Nya, (inna lladhina yadilluna 'an sabili Allahi lahum 'adhabun), yang pedih dalam neraka;",
     "kerana kelalaian mereka terhadap Hari Pembalasan dan Perhitungan.",
     "Dan pada ini terdapat wasiat kepada pemerintah supaya mereka menghukum dengan kebenaran yang diturunkan daripada Allah, Yang Maha Memberkati lagi Maha Tinggi, dan tidak berpaling daripadanya lalu sesat daripada jalan-Nya."
    ],
-   "text": "Wahai Daud, Kami telah menjadikan engkau khalifah di bumi dan memberi engkau kuasa padanya, maka hukumlah antara manusia dengan keadilan dan kesaksamaan, dan jangan ikut hawa nafsu dalam hukum-hukum, lalu ia menyesatkan engkau daripada agama Allah dan syariat-Nya, sesungguhnya orang-orang yang sesat daripada jalan Allah bagi mereka azab yang pedih dalam neraka; kerana kelalaian mereka terhadap Hari Pembalasan dan Perhitungan. Dan pada ini terdapat wasiat kepada pemerintah supaya mereka menghukum dengan kebenaran yang diturunkan daripada Allah, Yang Maha Memberkati lagi Maha Tinggi, dan tidak berpaling daripadanya lalu sesat daripada jalan-Nya.",
+   "text": "Wahai Daud, Kami telah menjadikan engkau khalifah di bumi dan memberi engkau kuasa padanya, maka hukumlah antara manusia dengan keadilan dan kesaksamaan, dan jangan ikut hawa nafsu dalam hukum-hukum, lalu ia menyesatkan engkau daripada agama Allah dan syariat-Nya, (inna lladhina yadilluna 'an sabili Allahi lahum 'adhabun), yang pedih dalam neraka; kerana kelalaian mereka terhadap Hari Pembalasan dan Perhitungan. Dan pada ini terdapat wasiat kepada pemerintah supaya mereka menghukum dengan kebenaran yang diturunkan daripada Allah, Yang Maha Memberkati lagi Maha Tinggi, dan tidak berpaling daripadanya lalu sesat daripada jalan-Nya.",
    "backSentences": [
-    "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law, indeed those who stray from Allah's path have a painful punishment in the Fire;",
+    "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law, (inna lladhina yadilluna 'an sabili Allahi lahum 'adhabun), painful in the Fire;",
     "because of their heedlessness of the Day of Recompense and Reckoning.",
     "And in this is an instruction to those in authority to judge by the truth sent down from Allah, the Blessed, the Exalted, and not to deviate from it and so stray from His path."
    ],
-   "backTranslation": "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law, indeed those who stray from Allah's path have a painful punishment in the Fire; because of their heedlessness of the Day of Recompense and Reckoning. And in this is an instruction to those in authority to judge by the truth sent down from Allah, the Blessed, the Exalted, and not to deviate from it and so stray from His path.",
+   "backTranslation": "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law, (inna lladhina yadilluna 'an sabili Allahi lahum 'adhabun), painful in the Fire; because of their heedlessness of the Day of Recompense and Reckoning. And in this is an instruction to those in authority to judge by the truth sent down from Allah, the Blessed, the Exalted, and not to deviate from it and so stray from His path.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab",
@@ -44427,21 +44528,27 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:26",
+     "ar": "إن الذين يَضِلُّون عن سبيل الله لهم عذاب"
+    }
+   ]
   },
   {
    "id": "quran:38:27",
    "ar": "وما خلقنا السماء والأرض وما بينهما عبثًا ولهوًا، ذلك ظنُّ الذين كفروا، فويل لهم من النار يوم القيامة؛ لظنهم الباطل، وكفرهم بالله.",
    "sentences": [
-    "Dan Kami tidak menciptakan langit dan bumi dan apa yang ada di antara keduanya secara sia-sia dan bermain-main, itu sangkaan orang-orang yang kafir, maka celaka bagi mereka daripada neraka pada Hari Kiamat;",
+    "(wama khalaqna s-sama'a wal'arda wama baynahuma) secara sia-sia dan bermain-main, itu sangkaan orang-orang yang kafir, maka celaka bagi mereka daripada neraka pada Hari Kiamat;",
     "kerana sangkaan batil mereka dan kekufuran mereka kepada Allah."
    ],
-   "text": "Dan Kami tidak menciptakan langit dan bumi dan apa yang ada di antara keduanya secara sia-sia dan bermain-main, itu sangkaan orang-orang yang kafir, maka celaka bagi mereka daripada neraka pada Hari Kiamat; kerana sangkaan batil mereka dan kekufuran mereka kepada Allah.",
+   "text": "(wama khalaqna s-sama'a wal'arda wama baynahuma) secara sia-sia dan bermain-main, itu sangkaan orang-orang yang kafir, maka celaka bagi mereka daripada neraka pada Hari Kiamat; kerana sangkaan batil mereka dan kekufuran mereka kepada Allah.",
    "backSentences": [
-    "And We did not create the heaven and the earth and what is between them in vain and in play, that is the thought of those who disbelieved, so woe to them from the Fire on the Day of Resurrection;",
+    "(wama khalaqna s-sama'a wal'arda wama baynahuma) in vain and in play, that is the thought of those who disbelieved, so woe to them from the Fire on the Day of Resurrection;",
     "because of their false thought and their disbelief in Allah."
    ],
-   "backTranslation": "And We did not create the heaven and the earth and what is between them in vain and in play, that is the thought of those who disbelieved, so woe to them from the Fire on the Day of Resurrection; because of their false thought and their disbelief in Allah.",
+   "backTranslation": "(wama khalaqna s-sama'a wal'arda wama baynahuma) in vain and in play, that is the thought of those who disbelieved, so woe to them from the Fire on the Day of Resurrection; because of their false thought and their disbelief in Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.nar",
@@ -44450,21 +44557,27 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:27",
+     "ar": "وما خلقنا السماء والأرض وما بينهما"
+    }
+   ]
   },
   {
    "id": "quran:38:28",
    "ar": "أنجعل الذين آمنوا وعملوا الصالحات كالمفسدين في الأرض، أم نجعل أهل التقوى المؤمنين كأصحاب الفجور الكافرين؟ هذه التسوية غير لائقة بحكمة الله وحُكْمه، فلا يستوون عند الله، بل يثيب الله المؤمنين الأتقياء، ويعاقب المفسدين الأشقياء.",
    "sentences": [
-    "Adakah Kami akan menjadikan orang-orang yang beriman dan beramal soleh seperti orang-orang yang membuat kerosakan di bumi, atau Kami jadikan ahli takwa yang beriman seperti pelaku kejahatan yang kafir?",
+    "Adakah (illadhina amanu wa'amilu s-salihati kalmufsidina fi l-'ardi am naj'alu) ahli takwa yang beriman seperti pelaku kejahatan yang kafir?",
     "Penyamaan ini tidak layak dengan hikmah Allah dan hukum-Nya, maka mereka tidak sama di sisi Allah, bahkan Allah memberi pahala orang-orang beriman yang bertakwa, dan menghukum orang-orang perosak yang celaka."
    ],
-   "text": "Adakah Kami akan menjadikan orang-orang yang beriman dan beramal soleh seperti orang-orang yang membuat kerosakan di bumi, atau Kami jadikan ahli takwa yang beriman seperti pelaku kejahatan yang kafir? Penyamaan ini tidak layak dengan hikmah Allah dan hukum-Nya, maka mereka tidak sama di sisi Allah, bahkan Allah memberi pahala orang-orang beriman yang bertakwa, dan menghukum orang-orang perosak yang celaka.",
+   "text": "Adakah (illadhina amanu wa'amilu s-salihati kalmufsidina fi l-'ardi am naj'alu) ahli takwa yang beriman seperti pelaku kejahatan yang kafir? Penyamaan ini tidak layak dengan hikmah Allah dan hukum-Nya, maka mereka tidak sama di sisi Allah, bahkan Allah memberi pahala orang-orang beriman yang bertakwa, dan menghukum orang-orang perosak yang celaka.",
    "backSentences": [
-    "Shall We make those who believed and did righteous deeds like those who spread corruption in the earth, or make the people of taqwa who believe like the wicked disbelievers?",
+    "Shall (illadhina amanu wa'amilu s-salihati kalmufsidina fi l-'ardi am naj'alu) the people of taqwa who believe like the wicked disbelievers?",
     "This equating is not fitting for Allah's wisdom and His judgment, so they are not equal with Allah, but Allah rewards the God-fearing believers and punishes the wretched corrupters."
    ],
-   "backTranslation": "Shall We make those who believed and did righteous deeds like those who spread corruption in the earth, or make the people of taqwa who believe like the wicked disbelievers? This equating is not fitting for Allah's wisdom and His judgment, so they are not equal with Allah, but Allah rewards the God-fearing believers and punishes the wretched corrupters.",
+   "backTranslation": "Shall (illadhina amanu wa'amilu s-salihati kalmufsidina fi l-'ardi am naj'alu) the people of taqwa who believe like the wicked disbelievers? This equating is not fitting for Allah's wisdom and His judgment, so they are not equal with Allah, but Allah rewards the God-fearing believers and punishes the wretched corrupters.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -44474,7 +44587,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:28",
+     "ar": "الذين آمنوا وعملوا الصالحات كالمفسدين في الأرض، أم نجعل"
+    }
+   ]
   },
   {
    "id": "quran:38:29",
@@ -45350,61 +45469,77 @@
    "id": "quran:38:71",
    "ar": "اذكر لهم -أيها الرسول-: حين قال ربك للملائكة: إني خالق بشرًا من طين. فإذا سوَّيت جسده وخلقه ونفخت فيه الروح، فدبت فيه الحياة، فاسجدوا له سجود تحية وإكرام، لا سجود عبادة وتعظيم؛ فالعبادة لا تكون إلا لله وحده. وقد حرَّم الله في شريعة الإسلام السجود للتحية.",
    "sentences": [
-    "Ingatkanlah mereka, wahai Rasul: ketika Tuhanmu berfirman kepada malaikat: Sesungguhnya Aku akan menciptakan manusia daripada tanah liat.",
+    "Ingatkanlah mereka, wahai Rasul: ketika (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin).",
     "Maka apabila Aku telah menyempurnakan jasadnya dan penciptaannya dan meniupkan roh padanya, lalu kehidupan bergerak padanya, maka sujudlah kepadanya dengan sujud penghormatan dan pemuliaan, bukan sujud ibadah dan pengagungan;",
     "kerana ibadah tidak dilakukan melainkan kepada Allah sahaja.",
     "Dan Allah telah mengharamkan dalam syariat Islam sujud sebagai penghormatan."
    ],
-   "text": "Ingatkanlah mereka, wahai Rasul: ketika Tuhanmu berfirman kepada malaikat: Sesungguhnya Aku akan menciptakan manusia daripada tanah liat. Maka apabila Aku telah menyempurnakan jasadnya dan penciptaannya dan meniupkan roh padanya, lalu kehidupan bergerak padanya, maka sujudlah kepadanya dengan sujud penghormatan dan pemuliaan, bukan sujud ibadah dan pengagungan; kerana ibadah tidak dilakukan melainkan kepada Allah sahaja. Dan Allah telah mengharamkan dalam syariat Islam sujud sebagai penghormatan.",
+   "text": "Ingatkanlah mereka, wahai Rasul: ketika (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin). Maka apabila Aku telah menyempurnakan jasadnya dan penciptaannya dan meniupkan roh padanya, lalu kehidupan bergerak padanya, maka sujudlah kepadanya dengan sujud penghormatan dan pemuliaan, bukan sujud ibadah dan pengagungan; kerana ibadah tidak dilakukan melainkan kepada Allah sahaja. Dan Allah telah mengharamkan dalam syariat Islam sujud sebagai penghormatan.",
    "backSentences": [
-    "Remind them, O Messenger: when your Lord said to the angels: indeed I am going to create a human from clay.",
+    "Remind them, O Messenger: when (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin).",
     "So when I have perfected his body and creation and breathed into him the soul, and life stirred in him, then prostrate to him with a prostration of greeting and honour, not a prostration of worship and veneration;",
     "for worship is not done except to Allah alone.",
     "And Allah has forbidden in the law of Islam prostration as greeting."
    ],
-   "backTranslation": "Remind them, O Messenger: when your Lord said to the angels: indeed I am going to create a human from clay. So when I have perfected his body and creation and breathed into him the soul, and life stirred in him, then prostrate to him with a prostration of greeting and honour, not a prostration of worship and veneration; for worship is not done except to Allah alone. And Allah has forbidden in the law of Islam prostration as greeting.",
+   "backTranslation": "Remind them, O Messenger: when (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin). So when I have perfected his body and creation and breathed into him the soul, and life stirred in him, then prostrate to him with a prostration of greeting and honour, not a prostration of worship and veneration; for worship is not done except to Allah alone. And Allah has forbidden in the law of Islam prostration as greeting.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.islam",
-    "m.malaikah",
-    "m.rabb",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:71",
+     "ar": "قال ربك للملائكة: إني خالق بشرًا من طين"
+    }
+   ],
+   "termExceptions": {
+    "m.malaikah": "inside the ayah words kept in transliteration (decision 64), not translated",
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:38:72",
    "ar": "اذكر لهم -أيها الرسول-: حين قال ربك للملائكة: إني خالق بشرًا من طين. فإذا سوَّيت جسده وخلقه ونفخت فيه الروح، فدبت فيه الحياة، فاسجدوا له سجود تحية وإكرام، لا سجود عبادة وتعظيم؛ فالعبادة لا تكون إلا لله وحده. وقد حرَّم الله في شريعة الإسلام السجود للتحية.",
    "sentences": [
-    "Ingatkanlah mereka, wahai Rasul: ketika Tuhanmu berfirman kepada malaikat: Sesungguhnya Aku akan menciptakan manusia daripada tanah liat.",
+    "Ingatkanlah mereka, wahai Rasul: ketika (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin).",
     "Maka apabila Aku telah menyempurnakan jasadnya dan penciptaannya dan meniupkan roh padanya, lalu kehidupan bergerak padanya, maka sujudlah kepadanya dengan sujud penghormatan dan pemuliaan, bukan sujud ibadah dan pengagungan;",
     "kerana ibadah tidak dilakukan melainkan kepada Allah sahaja.",
     "Dan Allah telah mengharamkan dalam syariat Islam sujud sebagai penghormatan."
    ],
-   "text": "Ingatkanlah mereka, wahai Rasul: ketika Tuhanmu berfirman kepada malaikat: Sesungguhnya Aku akan menciptakan manusia daripada tanah liat. Maka apabila Aku telah menyempurnakan jasadnya dan penciptaannya dan meniupkan roh padanya, lalu kehidupan bergerak padanya, maka sujudlah kepadanya dengan sujud penghormatan dan pemuliaan, bukan sujud ibadah dan pengagungan; kerana ibadah tidak dilakukan melainkan kepada Allah sahaja. Dan Allah telah mengharamkan dalam syariat Islam sujud sebagai penghormatan.",
+   "text": "Ingatkanlah mereka, wahai Rasul: ketika (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin). Maka apabila Aku telah menyempurnakan jasadnya dan penciptaannya dan meniupkan roh padanya, lalu kehidupan bergerak padanya, maka sujudlah kepadanya dengan sujud penghormatan dan pemuliaan, bukan sujud ibadah dan pengagungan; kerana ibadah tidak dilakukan melainkan kepada Allah sahaja. Dan Allah telah mengharamkan dalam syariat Islam sujud sebagai penghormatan.",
    "backSentences": [
-    "Remind them, O Messenger: when your Lord said to the angels: indeed I am going to create a human from clay.",
+    "Remind them, O Messenger: when (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin).",
     "So when I have perfected his body and creation and breathed into him the soul, and life stirred in him, then prostrate to him with a prostration of greeting and honour, not a prostration of worship and veneration;",
     "for worship is not done except to Allah alone.",
     "And Allah has forbidden in the law of Islam prostration as greeting."
    ],
-   "backTranslation": "Remind them, O Messenger: when your Lord said to the angels: indeed I am going to create a human from clay. So when I have perfected his body and creation and breathed into him the soul, and life stirred in him, then prostrate to him with a prostration of greeting and honour, not a prostration of worship and veneration; for worship is not done except to Allah alone. And Allah has forbidden in the law of Islam prostration as greeting.",
+   "backTranslation": "Remind them, O Messenger: when (qala rabbuka lilmala'ikati inni khaliqun basharan min tinin). So when I have perfected his body and creation and breathed into him the soul, and life stirred in him, then prostrate to him with a prostration of greeting and honour, not a prostration of worship and veneration; for worship is not done except to Allah alone. And Allah has forbidden in the law of Islam prostration as greeting.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.islam",
-    "m.malaikah",
-    "m.rabb",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "38:71",
+     "ar": "قال ربك للملائكة: إني خالق بشرًا من طين"
+    }
+   ],
+   "termExceptions": {
+    "m.malaikah": "inside the ayah words kept in transliteration (decision 64), not translated",
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:38:73",
