@@ -789,23 +789,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“Kí o sì da ọkàn kọ Ọ́ pátápátá” [Al-Muzzammil: 8]: ó sọ pé: ṣe èròǹgbà ní mímọ́ pátápátá.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: ó sọ pé: ṣe èròǹgbà ní mímọ́ pátápátá.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“and devote your heart to Him completely” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said: make the intention completely pure.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "yoruba_mikail",
-     "source": "the yoruba_mikail translation of the meanings in our data",
-     "text": "Kí o sì da ọkàn kọ Ọ́ pátápátá"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",

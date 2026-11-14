@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“একাগ্রচিত্তে তাতে মগ্ন হোন” [আল-মুযযাম্মিল: ৮]: তিনি বললেন: নিয়তকে পরিপূর্ণভাবে একনিষ্ঠ করো।",
+   "tr": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [আল-মুযযাম্মিল: ৮]: তিনি বললেন: নিয়তকে পরিপূর্ণভাবে একনিষ্ঠ করো।",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“be absorbed in it with single-minded devotion” [Al-Muzzammil: 8]: he said: make the intention completely sincere.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: make the intention completely sincere.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "bn_bengali",
-     "source": "the bn_bengali translation of the meanings in our data",
-     "text": "একাগ্রচিত্তে তাতে মগ্ন হোন"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[আল-মুযযাম্মিল: ৮]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1724,7 +1727,7 @@
    "ar": "محاسبة النفس",
    "tr": "আত্মসমালোচনা (মুহাসাবা)",
    "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Holding oneself to account",
+   "backTranslation": "Self-criticism (muhasabah)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1764,7 +1767,7 @@
    "ar": "تعظيم الله",
    "tr": "আল্লাহর মহিমা স্বীকার",
    "glossaryTerms": ["topic.tazim"],
-   "backTranslation": "Revering Allah",
+   "backTranslation": "Acknowledging Allah's majesty",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "দীনের গভীর বুঝ (ফিকহ)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding of the religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1974,7 +1977,7 @@
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
    "tr": "প্রকৃত ফকীহ (দীনের গভীর বুঝসম্পন্ন ব্যক্তি) কেবল সেই ব্যক্তি, যে দুনিয়ার প্রতি অনাসক্ত, নিজের দীনে অন্তর্দৃষ্টিসম্পন্ন এবং তার রবের ইবাদতে নিয়মিত।",
    "glossaryTerms": ["w.dunya"],
-   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "backTranslation": "The true faqih (a person with deep understanding of the religion) is only the one who is detached from the world, insightful in his own religion, and regular in the worship of his Lord.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«ወደእርሱም (መግገዛት) መቋረጥን ተቋረጥ» [አል-ሙዘሚል፦ 8]፦ እንዲህ አሉ፦ ኒያን ሙሉ በሙሉ ጥሩ (ኻሊስ) አድርግ።",
+   "tr": "«وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا» [አል-ሙዘሚል፦ 8]፦ እንዲህ አሉ፦ ኒያን ሙሉ በሙሉ ጥሩ (ኻሊስ) አድርግ።",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“and towards Him (in worship) cut yourself off completely” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "amharic_sadiq",
-     "source": "the amharic_sadiq translation of the meanings in our data",
-     "text": "ወደእርሱም (መግገዛት) መቋረጥን ተቋረጥ"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[አል-ሙዘሚል፦ 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",

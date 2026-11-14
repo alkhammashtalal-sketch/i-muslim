@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“ka yanke (ƙauna daga kowa ka koma) zuwa gare Shi, yankewa” [Al-Muzzammil: 8]: ya ce: ka tsarkake niyya tsarkakewa sosai.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: ya ce: ka tsarkake niyya tsarkakewa sosai.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“cut yourself off (from love of everyone and return) to Him, a cutting off” [Al-Muzzammil: 8]: he said: purify the intention thoroughly.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said: purify the intention thoroughly.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "hausa_gummi",
-     "source": "the hausa_gummi translation of the meanings in our data",
-     "text": "ka yanke (ƙauna daga kowa ka koma) zuwa gare Shi, yankewa"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",

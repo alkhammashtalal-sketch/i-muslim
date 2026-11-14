@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“consagra-te a Ele inteiramente” [Al-Muzzammil: 8]: ele disse: purifica a intenção com total sinceridade.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: ele disse: purifica a intenção com total sinceridade.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“consecrate yourself to Him entirely” [Al-Muzzammil: 8]: he said: purify the intention with total sincerity.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said: purify the intention with total sincerity.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "portuguese_nasr",
-     "source": "the portuguese_nasr translation of the meanings in our data",
-     "text": "consagra-te a Ele inteiramente"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1604,7 +1607,7 @@
    "ar": "المداومة",
    "tr": "A constância",
    "glossaryTerms": ["topic.mudawama"],
-   "backTranslation": "Constancy in deeds",
+   "backTranslation": "Constancy",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

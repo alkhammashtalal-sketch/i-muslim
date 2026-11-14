@@ -789,23 +789,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«dedica te stesso, completamente, a Lui» [Al-Muzzammil: 8]: disse: rendi l'intenzione pienamente sincera.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: disse: rendi l'intenzione pienamente sincera.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“dedicate yourself, completely, to Him” [Al-Muzzammil: 8]: he said: make the intention fully sincere.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said: make the intention fully sincere.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "italian_rwwad",
-     "source": "the italian_rwwad translation of the meanings in our data",
-     "text": "dedica te stesso, completamente, a Lui"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1597,7 +1600,7 @@
    "ar": "المداومة",
    "tr": "La costanza",
    "glossaryTerms": ["topic.mudawama"],
-   "backTranslation": "Constancy in deeds",
+   "backTranslation": "Constancy",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

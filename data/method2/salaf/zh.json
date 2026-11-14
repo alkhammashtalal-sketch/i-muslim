@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“你应当专心致志地敬事他” [披衣的人章：8]：他说：要使举意完全虔诚。",
+   "tr": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [披衣的人章：8]：他说：要使举意完全虔诚。",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“you should serve Him with full devotion” [Chapter of the Enwrapped One: 8]: he said: make the intention completely sincere.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Chapter of the Enwrapped One: 8]: he said: make the intention completely sincere.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "chinese_makin",
-     "source": "the chinese_makin translation of the meanings in our data",
-     "text": "你应当专心致志地敬事他"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[披衣的人章：8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1604,7 +1607,7 @@
    "ar": "المداومة",
    "tr": "持之以恒",
    "glossaryTerms": ["topic.mudawama"],
-   "backTranslation": "Constancy in deeds",
+   "backTranslation": "Persevering constantly",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1642,9 +1645,9 @@
   {
    "id": "salaf-56.topic",
    "ar": "الإنصات",
-   "tr": "静心聆听",
+   "tr": "静静聆听",
    "glossaryTerms": ["topic.insat"],
-   "backTranslation": "Listening in silence",
+   "backTranslation": "Listening quietly",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1932,9 +1935,9 @@
   {
    "id": "salaf-63.text",
    "ar": "ملاك هذه الأعمال النيات؛ فإن الرجل يبلغ بنيته ما لا يبلغ بعمله",
-   "tr": "这些功修的支柱是各种举意，因为一个人凭他的举意，能达到凭功修达不到的地方。",
+   "tr": "这些功修的支柱在于举意，因为一个人凭他的举意，能达到凭功修达不到的地方。",
    "glossaryTerms": [],
-   "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
+   "backTranslation": "The mainstay of these acts of worship lies in intention, for through his intention a person can reach a place that he cannot reach through his acts of worship.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1962,7 +1965,7 @@
   {
    "id": "salaf-64.topic",
    "ar": "الفقه",
-   "tr": "精通教义（法学）",
+   "tr": "理解宗教（菲格海）",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Understanding the religion (fiqh)",
    "status": "draft",

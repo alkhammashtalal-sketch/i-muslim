@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“จงตั้งจิตมั่นต่อพระองค์อย่างเคร่งครัด” [อัล-มุซซัมมิล: 8]: เขากล่าวว่า จงทำให้เจตนาบริสุทธิ์ใจอย่างสมบูรณ์",
+   "tr": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [อัล-มุซซัมมิล: 8]: เขากล่าวว่า จงทำให้เจตนาบริสุทธิ์ใจอย่างสมบูรณ์",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“set your mind firmly on Him strictly” [Al-Muzzammil: 8]: he said, make the intention completely sincere.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said, make the intention completely sincere.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "thai_rwwad",
-     "source": "the thai_rwwad translation of the meanings in our data",
-     "text": "จงตั้งจิตมั่นต่อพระองค์อย่างเคร่งครัด"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[อัล-มุซซัมมิล: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1724,7 +1727,7 @@
    "ar": "محاسبة النفس",
    "tr": "การพิจารณาตนเอง (มุหาสะบะฮ์)",
    "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Holding oneself to account",
+   "backTranslation": "Considering oneself (muhasabah)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1762,9 +1765,9 @@
   {
    "id": "salaf-59.topic",
    "ar": "تعظيم الله",
-   "tr": "การให้ความยิ่งใหญ่แด่อัลลอฮ์",
+   "tr": "การเทิดทูนอัลลอฮ์",
    "glossaryTerms": ["topic.tazim"],
-   "backTranslation": "Revering Allah",
+   "backTranslation": "Exalting Allah",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1892,9 +1895,9 @@
   {
    "id": "salaf-62.text",
    "ar": "عليك بالذي يبقى لك عند الله، فإن ما بقي عند الله بقي عند الناس، وما لم يبق عند الله لم يبق عند الناس",
-   "tr": "จงยึดสิ่งที่คงอยู่สำหรับท่านเมื่ออยู่กับอัลลอฮ์ เพราะสิ่งที่คงอยู่กับอัลลอฮ์ย่อมคงอยู่กับผู้คน และสิ่งที่ไม่คงอยู่กับอัลลอฮ์ก็ย่อมไม่คงอยู่กับผู้คน",
+   "tr": "จงยึดสิ่งที่คงอยู่สำหรับท่าน ณ อัลลอฮ์ เพราะสิ่งที่คงอยู่ ณ อัลลอฮ์ย่อมคงอยู่กับผู้คน และสิ่งที่ไม่คงอยู่ ณ อัลลอฮ์ก็ย่อมไม่คงอยู่กับผู้คน",
    "glossaryTerms": ["w.allah"],
-   "backTranslation": "Hold to what lasts for you with Allah, for what lasts with Allah lasts with people, and what does not last with Allah does not last with people.",
+   "backTranslation": "Hold fast to what remains for you with Allah, for what remains with Allah remains with people, and what does not remain with Allah does not remain with people.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "ความเข้าใจศาสนาอย่างลึกซึ้ง (ฟิกฮ์)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding of the religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1972,9 +1975,9 @@
   {
    "id": "salaf-64.text",
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
-   "tr": "ผู้เข้าใจศาสนาอย่างแท้จริง (ฟะกีฮ์) ก็คือผู้ที่ไม่ยึดติดกับดุนยา มีความเฉียบแหลมในศาสนาของตน และสม่ำเสมอในการเคารพภักดีต่อพระผู้เป็นเจ้าของตน",
+   "tr": "มีเพียงผู้ที่ไม่ยึดติดกับดุนยา มีความเฉียบแหลมในศาสนาของตน และสม่ำเสมอในการเคารพภักดีต่อพระผู้เป็นเจ้าของตนเท่านั้น ที่เป็นผู้เข้าใจศาสนาอย่างแท้จริง (ฟะกีฮ์)",
    "glossaryTerms": ["w.dunya"],
-   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "backTranslation": "Only the one who is not attached to the dunya, is sharp in his religion, and is constant in the worship of his Lord is the one who truly understands the religion (the faqih).",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

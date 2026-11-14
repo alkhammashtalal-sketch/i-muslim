@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“mag-ukol ka [ng sarili sa pagsamba] sa Kanya sa isang [tapat na] pag-uukol” [Al-Muzzammil: 8]: nagsabi siya: gawin mong wagas ang layunin nang lubusang kawagasan.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: nagsabi siya: gawin mong wagas ang layunin nang lubusang kawagasan.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“devote yourself [to worship] to Him with a [sincere] devotion” [Al-Muzzammil: 8]: he said: make the intention pure with complete purity.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said: make the intention pure with complete purity.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "tagalog_rwwad",
-     "source": "the tagalog_rwwad translation of the meanings in our data",
-     "text": "mag-ukol ka [ng sarili sa pagsamba] sa Kanya sa isang [tapat na] pag-uukol"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "Malalim na pag-unawa sa relihiyon (fiqh)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding of the religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

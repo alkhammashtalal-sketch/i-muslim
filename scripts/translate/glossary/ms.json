@@ -1589,10 +1589,10 @@
   "topic.mudawama": {
    "ar": "المداومة",
    "translit": "al-mudāwamah",
-   "render": "Istiqamah",
-   "back": "Constancy in deeds",
+   "render": "Berterusan dalam beramal",
+   "back": "Continuing in doing deeds",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl); render and back-translation rewritten from the term itself in the second round, draft for the second review"
   },
   "topic.insat": {
    "ar": "الإنصات",

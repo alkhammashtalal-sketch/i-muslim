@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“serta tumpukanlah (amal ibadatmu) kepadaNya dengan sebulat-bulat tumpuan” [al-Muzzammil: 8]: dia berkata, ikhlaskanlah niat dengan sepenuh keikhlasan.",
+   "tr": "(wa tabattal ilayhi tabtila) [al-Muzzammil: 8]: dia berkata, ikhlaskanlah niat dengan sepenuh keikhlasan.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“and devote (your acts of worship) to Him with complete devotion” [al-Muzzammil: 8]: he said, make the intention sincere with full sincerity.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [al-Muzzammil: 8]: he said, make the intention sincere with full sincerity.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "ms_basmeih",
-     "source": "the ms_basmeih translation of the meanings in our data",
-     "text": "serta tumpukanlah (amal ibadatmu) kepadaNya dengan sebulat-bulat tumpuan"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1602,9 +1605,9 @@
   {
    "id": "salaf-55.topic",
    "ar": "المداومة",
-   "tr": "Istiqamah",
+   "tr": "Berterusan dalam beramal",
    "glossaryTerms": ["topic.mudawama"],
-   "backTranslation": "Constancy in deeds",
+   "backTranslation": "Continuing in doing deeds",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1692,9 +1695,9 @@
   {
    "id": "salaf-57.text",
    "ar": "يسرني أن يكون لي في كل شيء نية حتى في الأكل والنوم",
-   "tr": "Aku gembira kerana ada niat dalam segala perkara, hingga dalam makan dan tidur.",
+   "tr": "Aku suka jika aku mempunyai niat dalam segala perkara, hingga dalam makan dan tidur.",
    "glossaryTerms": [],
-   "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
+   "backTranslation": "I like it if I have an intention in everything, even in eating and sleeping.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1814,7 +1817,7 @@
    "ar": "ما من الدنيا شيء آسى عليه إلا السجود لله",
    "tr": "Tiada sesuatu pun di dunia ini yang aku sesali kehilangannya kecuali sujud kepada Allah.",
    "glossaryTerms": ["topic.sujud","w.dunya"],
-   "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
+   "backTranslation": "There is nothing at all in this world whose loss I regret, except prostration to Allah.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1932,9 +1935,9 @@
   {
    "id": "salaf-63.text",
    "ar": "ملاك هذه الأعمال النيات؛ فإن الرجل يبلغ بنيته ما لا يبلغ بعمله",
-   "tr": "Tunjang amalan-amalan ini ialah niat, kerana seorang lelaki sampai dengan niatnya apa yang tidak dia sampai dengan amalannya.",
+   "tr": "Tunjang amalan-amalan ini ialah niat, kerana seseorang mencapai dengan niatnya apa yang tidak dicapainya dengan amalannya.",
    "glossaryTerms": [],
-   "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
+   "backTranslation": "The mainstay of these deeds is intention, for a person attains by his intention what he does not attain by his deed.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

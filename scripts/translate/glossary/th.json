@@ -1787,17 +1787,17 @@
    "ar": "محاسبة النفس",
    "translit": "muḥāsabat al-nafs",
    "render": "การพิจารณาตนเอง (มุหาสะบะฮ์)",
-   "back": "Holding oneself to account",
+   "back": "Considering oneself (muhasabah)",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl); back-translation rewritten from the term itself in the second round, draft for the second review"
   },
   "topic.tazim": {
    "ar": "تعظيم الله",
    "translit": "taʿẓīm Allāh",
-   "render": "การให้ความยิ่งใหญ่แด่อัลลอฮ์",
-   "back": "Revering Allah",
+   "render": "การเทิดทูนอัลลอฮ์",
+   "back": "Exalting Allah",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl); render and back-translation rewritten from the term itself in the second round, draft for the second review"
   },
   "topic.sujud": {
    "ar": "السجود",
@@ -1811,9 +1811,9 @@
    "ar": "الفقه",
    "translit": "al-fiqh",
    "render": "ความเข้าใจศาสนาอย่างลึกซึ้ง (ฟิกฮ์)",
-   "back": "Understanding the religion (fiqh)",
+   "back": "Deep understanding of the religion (fiqh)",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl); back-translation rewritten from the term itself in the second round, draft for the second review"
   },
   "topic.dhikr": {
    "ar": "ذكر الله",

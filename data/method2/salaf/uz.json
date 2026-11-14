@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«Унга бутунлай берилиб ибодат қилинг» [Муззаммил: 8]: у айтди: ниятни тўлиқ ихлос билан холис қил.",
+   "tr": "«وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا» [Муззаммил: 8]: у айтди: ниятни тўлиқ ихлос билан холис қил.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“worship Him, devoting yourself to Him completely” [Muzzammil: 8]: he said: make the intention pure with full sincerity.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Muzzammil: 8]: he said: make the intention pure with full sincerity.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "uzbek_rwwad",
-     "source": "the uzbek_rwwad translation of the meanings in our data",
-     "text": "Унга бутунлай берилиб ибодат қилинг"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[Муззаммил: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "Динни чуқур англаш (фиқҳ)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding of the religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1974,7 +1977,7 @@
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
    "tr": "Ҳақиқий фақиҳ (динни чуқур тушунадиган киши) фақат дунёга рағбат қилмайдиган, динида басират соҳиби бўлган ва Роббисига ибодатда доимий бўлган кишидир.",
    "glossaryTerms": ["w.dunya"],
-   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "backTranslation": "The true faqih (a person who understands the religion deeply) is only a person who has no desire for the world, who has insight in his religion, and who is constant in the worship of his Lord.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -2066,9 +2069,9 @@
   {
    "id": "salaf-66.text",
    "ar": "انظر الذي تحب أن يكون معك في الآخرة فقدمه اليوم، وانظر الذي تكره أن يكون معك ثَمَّ فاتركه اليوم",
-   "tr": "охиратда ёнингда бўлишини истаган нарсангга қара ва уни бугуноқ олдинга юбор; у ерда ёнингда бўлишини истамаган нарсангга қара ва уни бугуноқ ташла.",
+   "tr": "Охиратда ёнингда бўлишини истаган нарсангга қара ва уни бугуноқ олдинга юбор; у ерда ёнингда бўлишини истамаган нарсангга қара ва уни бугуноқ ташла.",
    "glossaryTerms": ["w.akhirah"],
-   "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
+   "backTranslation": "Look at the thing you want to be beside you in the Hereafter and send it ahead this very day; look at the thing you do not want to be beside you there and throw it away this very day.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

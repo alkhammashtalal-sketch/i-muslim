@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«özünü tamamilə Ona həsr et» [əl-Müzzəmmil: 8]: dedi: niyyəti tam ixlasla xalis et.",
+   "tr": "(wa tabattal ilayhi tabtila) [əl-Müzzəmmil: 8]: dedi: niyyəti tam ixlasla xalis et.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“devote yourself completely to Him” [al-Muzzammil: 8]: he said: make the intention pure with complete sincerity.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [al-Muzzammil: 8]: he said: make the intention pure with complete sincerity.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "azeri_musayev",
-     "source": "the azeri_musayev translation of the meanings in our data",
-     "text": "özünü tamamilə Ona həsr et"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[əl-Müzzəmmil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1604,7 +1607,7 @@
    "ar": "المداومة",
    "tr": "Davamlılıq",
    "glossaryTerms": ["topic.mudawama"],
-   "backTranslation": "Constancy in deeds",
+   "backTranslation": "Continuity",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "Dində dərin anlayış (fiqh)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding in religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1974,7 +1977,7 @@
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
    "tr": "Həqiqi fəqih (dində dərin anlayış sahibi) ancaq dünyaya qarşı zahid olan, dinində bəsirətli olan və Rəbbinə ibadətdə davamlı olan kimsədir.",
    "glossaryTerms": ["w.dunya"],
-   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "backTranslation": "The true faqih (one with deep understanding in religion) is only the one who is ascetic toward the world, insightful in his religion, and constant in worship of his Lord.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -2066,9 +2069,9 @@
   {
    "id": "salaf-66.text",
    "ar": "انظر الذي تحب أن يكون معك في الآخرة فقدمه اليوم، وانظر الذي تكره أن يكون معك ثَمَّ فاتركه اليوم",
-   "tr": "axirətdə yanında olmasını istədiyin şeyə bax və onu bu gün irəli göndər; orada yanında olmasını istəmədiyin şeyə bax və onu bu gün burax.",
+   "tr": "Axirətdə yanında olmasını istədiyin şeyə bax və onu bu gün irəli göndər; orada yanında olmasını istəmədiyin şeyə bax və onu bu gün burax.",
    "glossaryTerms": ["w.akhirah"],
-   "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
+   "backTranslation": "Look at the thing you want to have beside you in the Hereafter and send it ahead today; look at the thing you do not want to have beside you there and leave it today.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

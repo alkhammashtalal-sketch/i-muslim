@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“hãy toàn tâm thờ phượng Ngài” [Al-Muzzammil: 8]: ông nói: hãy làm cho định tâm thật sự thành tâm.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: ông nói: hãy làm cho định tâm thật sự thành tâm.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“worship Him wholeheartedly” [Al-Muzzammil: 8]: he said: make the intention truly sincere.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said: make the intention truly sincere.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "vietnamese_rwwad",
-     "source": "the vietnamese_rwwad translation of the meanings in our data",
-     "text": "hãy toàn tâm thờ phượng Ngài"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1604,7 +1607,7 @@
    "ar": "المداومة",
    "tr": "Sự bền bỉ",
    "glossaryTerms": ["topic.mudawama"],
-   "backTranslation": "Constancy in deeds",
+   "backTranslation": "Perseverance",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1652,9 +1655,9 @@
   {
    "id": "salaf-56.text",
    "ar": "إن المتكلم ينتظر الفتنة، والمنصت ينتظر الرحمة",
-   "tr": "Người nói thì chờ thử thách, còn người im lặng lắng nghe thì chờ lòng khoan dung.",
+   "tr": "Người nói thì chờ thử thách, còn người im lặng lắng nghe thì chờ lòng thương xót.",
    "glossaryTerms": ["topic.rahmah"],
-   "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
+   "backTranslation": "The one who speaks waits for a trial, and the one who is silent and listens waits for mercy.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "Hiểu biết sâu sắc về đạo (fiqh)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding of the religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

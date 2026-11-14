@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“dan beribadahlah kepada-Nya dengan sepenuh hati” [Al-Muzzammil: 8]: ia berkata, ikhlaskanlah niat dengan sepenuh keikhlasan.",
+   "tr": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: ia berkata, ikhlaskanlah niat dengan sepenuh keikhlasan.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“and worship Him with all your heart” [Al-Muzzammil: 8]: he said, make the intention sincere with full sincerity.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "(wa tabattal ilayhi tabtila) [Al-Muzzammil: 8]: he said, make the intention sincere with full sincerity.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "indonesian_affairs",
-     "source": "the indonesian_affairs translation of the meanings in our data",
-     "text": "beribadahlah kepada-Nya dengan sepenuh hati"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "transliteration",
+     "text": "wa tabattal ilayhi tabtila",
+     "refText": "[Al-Muzzammil: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1814,7 +1817,7 @@
    "ar": "ما من الدنيا شيء آسى عليه إلا السجود لله",
    "tr": "Tidak ada sesuatu pun di dunia ini yang kusesali kehilangannya kecuali sujud kepada Allah.",
    "glossaryTerms": ["topic.sujud","w.dunya"],
-   "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
+   "backTranslation": "There is nothing in this world whose loss I regret, except prostration to Allah.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

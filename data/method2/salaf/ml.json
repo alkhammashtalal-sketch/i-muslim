@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“അവങ്കലേക്കു മാത്രമായി മടങ്ങുകയും ചെയ്യുക” [അൽ-മുസ്സമ്മിൽ: 8]: അദ്ദേഹം പറഞ്ഞു: ഉദ്ദേശ്യത്തെ പൂർണ്ണമായി നിഷ്കളങ്കമാക്കുക.",
+   "tr": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [അൽ-മുസ്സമ്മിൽ: 8]: അദ്ദേഹം പറഞ്ഞു: ഉദ്ദേശ്യത്തെ പൂർണ്ണമായി നിഷ്കളങ്കമാക്കുക.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“return to Him alone” [Al-Muzzammil: 8]: he said: make the intention completely sincere.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: make the intention completely sincere.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "malayalam_kunhi",
-     "source": "the malayalam_kunhi translation of the meanings in our data",
-     "text": "അവങ്കലേക്കു മാത്രമായി മടങ്ങുകയും ചെയ്യുക"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[അൽ-മുസ്സമ്മിൽ: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",

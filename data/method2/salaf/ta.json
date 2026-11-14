@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“அவன் பக்கம் முற்றிலும் நீர் ஒதுங்கிவிடுவீராக” [அல்-முஸ்ஸம்மில்: 8]: அவர் கூறினார்: எண்ணத்தை முழுமையாகத் தூய்மைப்படுத்து.",
+   "tr": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [அல்-முஸ்ஸம்மில்: 8]: அவர் கூறினார்: எண்ணத்தை முழுமையாகத் தூய்மைப்படுத்து.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“turn away completely towards His side” [Al-Muzzammil: 8]: he said: purify the intention completely.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: purify the intention completely.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "tamil_omar",
-     "source": "the tamil_omar translation of the meanings in our data",
-     "text": "அவன் பக்கம் முற்றிலும் நீர் ஒதுங்கிவிடுவீராக"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[அல்-முஸ்ஸம்மில்: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",

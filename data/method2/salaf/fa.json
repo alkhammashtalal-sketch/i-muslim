@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«[با خالص نمودن عبادت] تنها به او دل ببند» [مزمل: 8]: گفت: نیت را به‌طور کامل خالص گردان.",
+   "tr": "«وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا» [مزمل: 8]: گفت: نیت را به‌طور کامل خالص گردان.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“[by making worship sincere] attach your heart to Him alone” [Muzzammil: 8]: he said: make the intention completely pure.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Muzzammil: 8]: he said: make the intention completely pure.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "persian_ih",
-     "source": "the persian_ih translation of the meanings in our data",
-     "text": "[با خالص نمودن عبادت] تنها به او دل ببند"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[مزمل: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "فقه (فهم عمیق دین)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Fiqh (deep understanding of the religion)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1974,7 +1977,7 @@
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
    "tr": "فقیه واقعی (کسی که در دین فهم عمیق دارد) تنها کسی است که از دنیا بی‌رغبت باشد، در دین خود بینش داشته باشد و بر عبادت پروردگارش مداومت ورزد.",
    "glossaryTerms": ["w.dunya"],
-   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "backTranslation": "The true faqih (one who has deep understanding in the religion) is only one who is without desire for the world, has insight in his religion, and perseveres in the worship of his Lord.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

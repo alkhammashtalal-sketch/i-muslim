@@ -1787,9 +1787,9 @@
    "ar": "المداومة",
    "translit": "al-mudāwamah",
    "render": "Davamlılıq",
-   "back": "Constancy in deeds",
+   "back": "Continuity",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl); back-translation rewritten from the term itself in the second round, draft for the second review"
   },
   "topic.insat": {
    "ar": "الإنصات",
@@ -1827,9 +1827,9 @@
    "ar": "الفقه",
    "translit": "al-fiqh",
    "render": "Dində dərin anlayış (fiqh)",
-   "back": "Understanding the religion (fiqh)",
+   "back": "Deep understanding in religion (fiqh)",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl); back-translation rewritten from the term itself in the second round, draft for the second review"
   },
   "topic.dhikr": {
    "ar": "ذكر الله",

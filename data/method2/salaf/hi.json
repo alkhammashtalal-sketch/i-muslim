@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "“सबसे अलग होकर उसी की ओर ध्यान आकर्षित कर लें” [अल-मुज़्ज़म्मिल: 8]: उन्होंने कहा: नीयत को पूरी तरह से ख़ालिस कर लो।",
+   "tr": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [अल-मुज़्ज़म्मिल: 8]: उन्होंने कहा: नीयत को पूरी तरह से ख़ालिस कर लो।",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“becoming separate from everything, turn your attention to Him alone” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "hindi_omari",
-     "source": "the hindi_omari translation of the meanings in our data",
-     "text": "सबसे अलग होकर उसी की ओर ध्यान आकर्षित कर लें"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[अल-मुज़्ज़म्मिल: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
@@ -1724,7 +1727,7 @@
    "ar": "محاسبة النفس",
    "tr": "आत्म-मूल्यांकन (मुहासबा)",
    "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Holding oneself to account",
+   "backTranslation": "Self-evaluation (muhasabah)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1764,7 +1767,7 @@
    "ar": "تعظيم الله",
    "tr": "अल्लाह की महिमा मानना",
    "glossaryTerms": ["topic.tazim"],
-   "backTranslation": "Revering Allah",
+   "backTranslation": "Acknowledging Allah's glory",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1964,7 +1967,7 @@
    "ar": "الفقه",
    "tr": "दीन की गहरी समझ (फ़िक़्ह)",
    "glossaryTerms": ["topic.fiqh"],
-   "backTranslation": "Understanding the religion (fiqh)",
+   "backTranslation": "Deep understanding of the religion (fiqh)",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1974,7 +1977,7 @@
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
    "tr": "सच्चा फ़क़ीह (दीन की गहरी समझ रखने वाला) वही है जो दुनिया से बेरग़बत हो, अपने दीन में सूझ-बूझ रखता हो और अपने रब की इबादत पर पाबंदी से लगा रहता हो।",
    "glossaryTerms": ["w.dunya"],
-   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "backTranslation": "The true faqih (one who has a deep understanding of the religion) is the one who is indifferent to the world, has insight in his religion, and keeps steadily to the worship of his Lord.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

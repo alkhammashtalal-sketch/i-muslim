@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«خۆت یەکلاکەرەوە بە یەکلایی کردنەوەیەکی تەواو» [المزمل: 8]: وتی: نیەت بە تەواوی پاک بکەرەوە.",
+   "tr": "«وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا» [المزمل: 8]: وتی: نیەت بە تەواوی پاک بکەرەوە.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“devote yourself with a complete devotion” [Al-Muzzammil: 8]: he said: purify the intention completely.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: purify the intention completely.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "kurdish_bamoki",
-     "source": "the kurdish_bamoki translation of the meanings in our data",
-     "text": "خۆت یەکلاکەرەوە بە یەکلایی کردنەوەیەکی تەواو"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[المزمل: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",

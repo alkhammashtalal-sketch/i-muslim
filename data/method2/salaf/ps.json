@@ -796,23 +796,26 @@
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
-   "tr": "«د هغه لور ته پوره ګوښى شه» [المزمل: 8]: ویې ویل: نیت بشپړ خالص کړه.",
+   "tr": "«وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا» [المزمل: 8]: ویې ویل: نیت بشپړ خالص کړه.",
    "glossaryTerms": ["tpl.saidGrade"],
-   "backTranslation": "“turn to Him fully, set apart” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "73:8",
      "sura": 73,
      "aya": 8,
-     "sourceKey": "pashto_rwwad",
-     "source": "the pashto_rwwad translation of the meanings in our data",
-     "text": "د هغه لور ته پوره ګوښى شه"
+     "ar": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "form": "arabic",
+     "text": "وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+     "refText": "[المزمل: 8]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-37.sayer",
