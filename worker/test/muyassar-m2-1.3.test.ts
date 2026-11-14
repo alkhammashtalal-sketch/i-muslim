@@ -237,6 +237,14 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(await errorsOf(row('ms', 'quran:1:1', ar, ms, msBack, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).toEqual([])
   })
 
+  it('decision 70: a transliteration may open with an apostrophe for an ayn or a hamza right after the parenthesis', async () => {
+    const msA = ['Lalu dia berkata: Ia dimulakan dengan (\'nassu ayatin mustana\'in lil-ikhtibar), maka ketahuilah.']
+    const backA = ['Then she said: it begins with (\'nassu ayatin mustana\'in lil-ikhtibar), so know it.']
+    expect(await errorsOf(row('ms', 'quran:1:1', ar, msA, backA, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).toEqual([])
+    const bare = ['Lalu dia berkata: Ia dimulakan dengan (\'), maka ketahuilah.']
+    expect((await errorsOf(row('ms', 'quran:1:1', ar, bare, backA, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).join()).toMatch(/in parentheses, in transliteration/)
+  })
+
   it('refuses the same span without the declaration: the four-word rule stands, a quotation mark does not hide the words', async () => {
     expect((await errorsOf(row('ur', 'quran:1:1', ar, ur(WORDS), urBack), 'ur', ctxD('ur', ar))).join()).toMatch(/copies_protected_text/)
   })

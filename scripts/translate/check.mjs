@@ -489,7 +489,7 @@ export async function partialQuotesOf(row, lang, ctx = {}) {
       const m = new RegExp(`[(“”«»"]${esc(words)}[)“”«»"]`).exec(where)
       if (!m) out.errors.push(`partialQuotes ${ref}: the ayah's Arabic words «${words}» are not in the translation byte for byte, in parentheses or quotation marks (decision 62)`)
       else out.exempt.push(words)
-    } else if (!/\([A-Za-z][A-Za-z' -]*\)/.test(where)) out.errors.push(`partialQuotes ${ref}: the quoted words are not in the translation in parentheses, in transliteration (decision 48)`)
+    } else if (!/\('?[A-Za-z][A-Za-z' -]*\)/.test(where)) out.errors.push(`partialQuotes ${ref}: the quoted words are not in the translation in parentheses, in transliteration (decision 48)`)
   }
   return out
 }
