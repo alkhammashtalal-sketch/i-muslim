@@ -23,8 +23,101 @@ export const minPx = (role: TextRole, W = 1080): number => Math.ceil((MIN_PT[rol
 /** A size floored at its role's least (and never a fraction finer than half a pixel). */
 export const floorPx = (role: TextRole, px: number, W = 1080): number => Math.max(minPx(role, W), Math.round(px * 2) / 2)
 
+// MARK: - A decorative face by its letters' real height (add-on 0072-add170 §٢)
+// A face's nominal size says little of how large its letters look: the same 31 px is a small Katibeh and a large Kufam.
+// So a decorative face is held to the least sizes by the height of its letters, measured against the plain naskh the
+// least sizes were set for: Noto Naskh Arabic (the kits' naskh, «Cards Naskh» 400) for Arabic script, Noto Serif
+// («Cards Noto Serif» 400) for every other script.
+//   - Arabic script: the mean height over the baseline of four medial letters joined by tatweel, «ـسـ ـمـ ـعـ ـصـ»
+//     (no ascender, no descender: the letters' body, as the x-height is the Latin letters'), at 100 px.
+//   - Other scripts: the height of «x» (the x-height), at 100 px.
+// Measured in Chrome on the faces as the cards load them (14 November 2026, relay/w1/0072-review-queue/
+// cards-1.3-fix170/report.md has every face). Noto Naskh 33.28 and Noto Serif 53.6 are 1. A decorative face whose
+// letters are under 0.95 of these is drawn larger by their ratio (`up`), so at its least size its letters are as tall
+// as the naskh's at the least size; one at 0.95 or more is as it was (the measure's own spread). Noto Nastaliq Urdu
+// measured larger than the naskh (1.17, and 1.47 in bold): its letters are not small; what made a name look out of its
+// circle was its tall line box, centred on instead of the ink (../draw.ts wellText).
+// The text faces (the naskhs, Amiri, Noto Serif and Sans, Lora, Montserrat) and the Complex's Hafs face of the ayah
+// keep the least sizes as they are.
+
+/** The plain faces the decorative ones are measured against: their letters' height at 100 px. */
+export const BODY_REF = { arabic: 33.28, latin: 53.6 } as const
+/** Each decorative face (its family as the cards register it, and its weight): its script and its letters' height at
+ *  100 px, measured as above. */
+export const DECORATIVE: Record<string, { script: 'arabic' | 'latin'; body: number }> = {
+  'Cards Nastaliq|400': { script: 'arabic', body: 38.8 },
+  'Cards Nastaliq|700': { script: 'arabic', body: 48.95 },
+  'Cards Katibeh|400': { script: 'arabic', body: 26.25 },
+  'Cards Bouazzi|400': { script: 'arabic', body: 23.28 },
+  'Cards Scheherazade|400': { script: 'arabic', body: 29.36 },
+  'Cards Ruqaa|700': { script: 'arabic', body: 34.15 },
+  'Cards Reem Kufi|400': { script: 'arabic', body: 38.75 },
+  'Cards Kufi Title|700': { script: 'arabic', body: 41.97 },
+  'Cards Kufam|400': { script: 'arabic', body: 48.65 },
+  'Cards Kufam|700': { script: 'arabic', body: 51.85 },
+  'Cards Messiri|700': { script: 'arabic', body: 48 },
+  'Cards Cormorant|600': { script: 'latin', body: 38.6 },
+  'Cards Cormorant|700': { script: 'latin', body: 38.6 },
+  'Cards Display Serif|400': { script: 'latin', body: 51.5 },
+  'Cards Display Serif|700': { script: 'latin', body: 51.7 },
+}
+/** Under this part of the plain face's height a decorative face is drawn larger. */
+export const BODY_TOLERANCE = 0.95
+
+/** The face a CSS font string is drawn in: its first family (not ﷺ's «Cards Salawat») and its weight. */
+export function faceKey(font: string): string {
+  const weight = /^\s*(\d{3})\s/.exec(font)?.[1] ?? '400'
+  const stack = font.replace(/^.*?\d+(?:\.\d+)?px\s*/, '')
+  const fam = stack
+    .split(',')
+    .map((x) => x.trim().replace(/^["']|["']$/g, ''))
+    .find((x) => x && x !== 'Cards Salawat')
+  return `${fam ?? ''}|${weight}`
+}
+
+/** How much larger a face is drawn to reach the least sizes (1 for every face but a decorative one with small letters). */
+export function faceUp(font: string): number {
+  const d = DECORATIVE[faceKey(font)]
+  if (!d) return 1
+  const r = d.body / BODY_REF[d.script]
+  return r >= BODY_TOLERANCE ? 1 : 1 / r
+}
+
+/** The least size in px of a role in a face (the role's, larger for a decorative face with small letters). */
+export const leastPx = (role: TextRole, font: string, W = 1080): number => Math.ceil(minPx(role, W) * faceUp(font) - 1e-9)
+
 /** The least contrast of a text on its ground (WCAG 2.x AA, normal text). */
 export const MIN_CONTRAST = 4.5
+/** Large text needs 3:1 (WCAG 2: 18 pt, or 14 pt bold, that is 24 and 18.67 CSS px, at its shown size: 67 and 52 px of
+ *  the 1080 px card shown 390 points wide). */
+export const MIN_CONTRAST_LARGE = 3
+export const isLarge = (px: number, bold: boolean, W = 1080): boolean => px >= Math.ceil(((bold ? 18.67 : 24) * W) / SCREEN_PT)
+
+// MARK: - A name or a number inside a shape (add-on 0072-add170 §١)
+
+/** The shape a name or a number is written in, for its centring and its margin: a circle (a disc, a medallion, a star by
+ *  its inscribed circle), a diamond (its vertices `r` from the centre), or a rectangle (a mihrab's niche, a cartouche's
+ *  text frame, a slot); `top` and `bottom` keep the ink off an ornament inside it (a crescent, palms). */
+export type Well = { kind: 'circle' | 'diamond' | 'rect'; cx: number; cy: number; r: number; w?: number; h?: number; top?: number; bottom?: number; margin?: number }
+/** Its diameter, the measure of its two rules: the ink's centre within 2% of it from the shape's centre, and the ink 8%
+ *  of it at the least from its ring (a circle, a diamond, a mihrab's niche: `margin`; a slot and a text frame, whose
+ *  art keeps its own margin round them, only hold their ink). */
+export const wellDiameter = (w: Well): number => (w.kind === 'rect' ? Math.min(w.w ?? 0, w.h ?? 0) : 2 * w.r)
+export const CENTRE_TOLERANCE = 0.02
+export const WELL_MARGIN = 0.08
+
+/** Whether an ink box lies inside a shape with its margin. */
+export function inWell(b: { x0: number; x1: number; y0: number; y1: number }, w: Well, margin = w.margin ?? (w.kind === 'rect' ? 0 : WELL_MARGIN)): boolean {
+  const m = margin * wellDiameter(w)
+  if (w.top !== undefined && b.y0 < w.top) return false
+  if (w.bottom !== undefined && b.y1 > w.bottom) return false
+  const xs = [b.x0 - w.cx, b.x1 - w.cx]
+  const ys = [b.y0 - w.cy, b.y1 - w.cy]
+  if (w.kind === 'rect') return Math.min(...xs) >= -(w.w! / 2) + m - 0.5 && Math.max(...xs) <= w.w! / 2 - m + 0.5 && Math.min(...ys) >= -(w.h! / 2) + m - 0.5 && Math.max(...ys) <= w.h! / 2 - m + 0.5
+  // every corner of the box inside the ring less the margin (a diamond's edges are √2 nearer by the margin)
+  const lim = w.kind === 'circle' ? w.r - m : w.r - m * Math.SQRT2
+  return xs.every((x) => ys.every((y) => (w.kind === 'circle' ? Math.hypot(x, y) : Math.abs(x) + Math.abs(y)) <= lim + 0.5))
+}
 
 /** The bands of a 9:16 card where each app draws its own buttons, names and reply bar, in card px on 1080 × 1920: no
  *  text of a card in them (add-on 0072-add163 §٤ الوضوح 2: two shapes, each its own app's numbers). The quotes, the
