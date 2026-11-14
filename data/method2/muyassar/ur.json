@@ -325,6 +325,350 @@
    "reviewer": null
   },
   {
+   "id": "quran:30:1",
+   "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(الف، لام، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔"
+   ],
+   "text": "(الف، لام، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔",
+   "backSentences": [
+    "(Alif, Lam, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif, Lam, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:2",
+   "ar": "غَلَبت فارسُ الرومَ في أدنى أرض \"الشام\" إلى \"فارس\"، وسوف يَغْلِب الرومُ الفرسَ في مدة من الزمن، لا تزيد على عشر سنوات ولا تنقص عن ثلاث. لله سبحانه وتعالى الأمر كله قبل انتصار الروم وبعده، ويوم ينتصر الروم على الفرس يفرح المؤمنون بنصر الله للروم على الفرس. والله سبحانه وتعالى ينصر من يشاء، ويخذل من يشاء، وهو العزيز الذي لا يغالَب، الرحيم بمن شاء من خلقه. وقد تحقق ذلك فغَلَبَت الرومُ الفرسَ بعد سبع سنين، وفرح المسلمون بذلك؛ لكون الروم أهل كتاب وإن حرَّفوه.",
+   "sentences": [
+    "اہلِ فارس نے رومیوں کو شام کی سرزمین کے اس حصے میں شکست دی جو فارس سے قریب تر ہے، اور رومی کچھ مدت میں فارسیوں پر غالب آئیں گے، جو دس سال سے زیادہ نہ ہوگی اور تین سال سے کم نہ ہوگی۔",
+    "رومیوں کی فتح سے پہلے اور اس کے بعد سارا اختیار پاک اور بلند اللہ ہی کا ہے، اور جس دن رومی فارسیوں پر غالب آئیں گے اس دن مومن اس بات پر خوش ہوں گے کہ اللہ نے رومیوں کو فارسیوں پر فتح دی۔",
+    "اور پاک اور بلند اللہ جسے چاہتا ہے مدد دیتا ہے اور جسے چاہتا ہے بے سہارا چھوڑ دیتا ہے، اور وہ غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنی مخلوق میں سے جس پر چاہے رحم کرنے والا ہے۔",
+    "اور یہ بات پوری ہوئی، چنانچہ سات سال کے بعد رومی فارسیوں پر غالب آئے اور مسلمان اس پر خوش ہوئے؛",
+    "اس لیے کہ رومی اہلِ کتاب ہیں اگرچہ انہوں نے اسے بدل ڈالا۔"
+   ],
+   "text": "اہلِ فارس نے رومیوں کو شام کی سرزمین کے اس حصے میں شکست دی جو فارس سے قریب تر ہے، اور رومی کچھ مدت میں فارسیوں پر غالب آئیں گے، جو دس سال سے زیادہ نہ ہوگی اور تین سال سے کم نہ ہوگی۔ رومیوں کی فتح سے پہلے اور اس کے بعد سارا اختیار پاک اور بلند اللہ ہی کا ہے، اور جس دن رومی فارسیوں پر غالب آئیں گے اس دن مومن اس بات پر خوش ہوں گے کہ اللہ نے رومیوں کو فارسیوں پر فتح دی۔ اور پاک اور بلند اللہ جسے چاہتا ہے مدد دیتا ہے اور جسے چاہتا ہے بے سہارا چھوڑ دیتا ہے، اور وہ غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنی مخلوق میں سے جس پر چاہے رحم کرنے والا ہے۔ اور یہ بات پوری ہوئی، چنانچہ سات سال کے بعد رومی فارسیوں پر غالب آئے اور مسلمان اس پر خوش ہوئے؛ اس لیے کہ رومی اہلِ کتاب ہیں اگرچہ انہوں نے اسے بدل ڈالا۔",
+   "backSentences": [
+    "The Persians defeated the Romans in the nearest part of the land of Sham to Persia, and the Romans will overcome the Persians within a period of time that will not be more than ten years and not less than three.",
+    "Before the Romans' victory and after it all authority belongs to Allah, glorified and exalted, and on the day the Romans overcome the Persians the believers will rejoice that Allah gave the Romans victory over the Persians.",
+    "And Allah, glorified and exalted, gives help to whom He wills and leaves without support whom He wills, and He is the Mighty who cannot be overcome, the Merciful to whom He wills among His creation.",
+    "And that came to pass, so after seven years the Romans overcame the Persians and the Muslims rejoiced at that;",
+    "because the Romans are People of the Book even though they altered it."
+   ],
+   "backTranslation": "The Persians defeated the Romans in the nearest part of the land of Sham to Persia, and the Romans will overcome the Persians within a period of time that will not be more than ten years and not less than three. Before the Romans' victory and after it all authority belongs to Allah, glorified and exalted, and on the day the Romans overcome the Persians the believers will rejoice that Allah gave the Romans victory over the Persians. And Allah, glorified and exalted, gives help to whom He wills and leaves without support whom He wills, and He is the Mighty who cannot be overcome, the Merciful to whom He wills among His creation. And that came to pass, so after seven years the Romans overcame the Persians and the Muslims rejoiced at that; because the Romans are People of the Book even though they altered it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:3",
+   "ar": "غَلَبت فارسُ الرومَ في أدنى أرض \"الشام\" إلى \"فارس\"، وسوف يَغْلِب الرومُ الفرسَ في مدة من الزمن، لا تزيد على عشر سنوات ولا تنقص عن ثلاث. لله سبحانه وتعالى الأمر كله قبل انتصار الروم وبعده، ويوم ينتصر الروم على الفرس يفرح المؤمنون بنصر الله للروم على الفرس. والله سبحانه وتعالى ينصر من يشاء، ويخذل من يشاء، وهو العزيز الذي لا يغالَب، الرحيم بمن شاء من خلقه. وقد تحقق ذلك فغَلَبَت الرومُ الفرسَ بعد سبع سنين، وفرح المسلمون بذلك؛ لكون الروم أهل كتاب وإن حرَّفوه.",
+   "sentences": [
+    "اہلِ فارس نے رومیوں کو شام کی سرزمین کے اس حصے میں شکست دی جو فارس سے قریب تر ہے، اور رومی کچھ مدت میں فارسیوں پر غالب آئیں گے، جو دس سال سے زیادہ نہ ہوگی اور تین سال سے کم نہ ہوگی۔",
+    "رومیوں کی فتح سے پہلے اور اس کے بعد سارا اختیار پاک اور بلند اللہ ہی کا ہے، اور جس دن رومی فارسیوں پر غالب آئیں گے اس دن مومن اس بات پر خوش ہوں گے کہ اللہ نے رومیوں کو فارسیوں پر فتح دی۔",
+    "اور پاک اور بلند اللہ جسے چاہتا ہے مدد دیتا ہے اور جسے چاہتا ہے بے سہارا چھوڑ دیتا ہے، اور وہ غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنی مخلوق میں سے جس پر چاہے رحم کرنے والا ہے۔",
+    "اور یہ بات پوری ہوئی، چنانچہ سات سال کے بعد رومی فارسیوں پر غالب آئے اور مسلمان اس پر خوش ہوئے؛",
+    "اس لیے کہ رومی اہلِ کتاب ہیں اگرچہ انہوں نے اسے بدل ڈالا۔"
+   ],
+   "text": "اہلِ فارس نے رومیوں کو شام کی سرزمین کے اس حصے میں شکست دی جو فارس سے قریب تر ہے، اور رومی کچھ مدت میں فارسیوں پر غالب آئیں گے، جو دس سال سے زیادہ نہ ہوگی اور تین سال سے کم نہ ہوگی۔ رومیوں کی فتح سے پہلے اور اس کے بعد سارا اختیار پاک اور بلند اللہ ہی کا ہے، اور جس دن رومی فارسیوں پر غالب آئیں گے اس دن مومن اس بات پر خوش ہوں گے کہ اللہ نے رومیوں کو فارسیوں پر فتح دی۔ اور پاک اور بلند اللہ جسے چاہتا ہے مدد دیتا ہے اور جسے چاہتا ہے بے سہارا چھوڑ دیتا ہے، اور وہ غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنی مخلوق میں سے جس پر چاہے رحم کرنے والا ہے۔ اور یہ بات پوری ہوئی، چنانچہ سات سال کے بعد رومی فارسیوں پر غالب آئے اور مسلمان اس پر خوش ہوئے؛ اس لیے کہ رومی اہلِ کتاب ہیں اگرچہ انہوں نے اسے بدل ڈالا۔",
+   "backSentences": [
+    "The Persians defeated the Romans in the nearest part of the land of Sham to Persia, and the Romans will overcome the Persians within a period of time that will not be more than ten years and not less than three.",
+    "Before the Romans' victory and after it all authority belongs to Allah, glorified and exalted, and on the day the Romans overcome the Persians the believers will rejoice that Allah gave the Romans victory over the Persians.",
+    "And Allah, glorified and exalted, gives help to whom He wills and leaves without support whom He wills, and He is the Mighty who cannot be overcome, the Merciful to whom He wills among His creation.",
+    "And that came to pass, so after seven years the Romans overcame the Persians and the Muslims rejoiced at that;",
+    "because the Romans are People of the Book even though they altered it."
+   ],
+   "backTranslation": "The Persians defeated the Romans in the nearest part of the land of Sham to Persia, and the Romans will overcome the Persians within a period of time that will not be more than ten years and not less than three. Before the Romans' victory and after it all authority belongs to Allah, glorified and exalted, and on the day the Romans overcome the Persians the believers will rejoice that Allah gave the Romans victory over the Persians. And Allah, glorified and exalted, gives help to whom He wills and leaves without support whom He wills, and He is the Mighty who cannot be overcome, the Merciful to whom He wills among His creation. And that came to pass, so after seven years the Romans overcame the Persians and the Muslims rejoiced at that; because the Romans are People of the Book even though they altered it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:4",
+   "ar": "غَلَبت فارسُ الرومَ في أدنى أرض \"الشام\" إلى \"فارس\"، وسوف يَغْلِب الرومُ الفرسَ في مدة من الزمن، لا تزيد على عشر سنوات ولا تنقص عن ثلاث. لله سبحانه وتعالى الأمر كله قبل انتصار الروم وبعده، ويوم ينتصر الروم على الفرس يفرح المؤمنون بنصر الله للروم على الفرس. والله سبحانه وتعالى ينصر من يشاء، ويخذل من يشاء، وهو العزيز الذي لا يغالَب، الرحيم بمن شاء من خلقه. وقد تحقق ذلك فغَلَبَت الرومُ الفرسَ بعد سبع سنين، وفرح المسلمون بذلك؛ لكون الروم أهل كتاب وإن حرَّفوه.",
+   "sentences": [
+    "اہلِ فارس نے رومیوں کو شام کی سرزمین کے اس حصے میں شکست دی جو فارس سے قریب تر ہے، اور رومی کچھ مدت میں فارسیوں پر غالب آئیں گے، جو دس سال سے زیادہ نہ ہوگی اور تین سال سے کم نہ ہوگی۔",
+    "رومیوں کی فتح سے پہلے اور اس کے بعد سارا اختیار پاک اور بلند اللہ ہی کا ہے، اور جس دن رومی فارسیوں پر غالب آئیں گے اس دن مومن اس بات پر خوش ہوں گے کہ اللہ نے رومیوں کو فارسیوں پر فتح دی۔",
+    "اور پاک اور بلند اللہ جسے چاہتا ہے مدد دیتا ہے اور جسے چاہتا ہے بے سہارا چھوڑ دیتا ہے، اور وہ غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنی مخلوق میں سے جس پر چاہے رحم کرنے والا ہے۔",
+    "اور یہ بات پوری ہوئی، چنانچہ سات سال کے بعد رومی فارسیوں پر غالب آئے اور مسلمان اس پر خوش ہوئے؛",
+    "اس لیے کہ رومی اہلِ کتاب ہیں اگرچہ انہوں نے اسے بدل ڈالا۔"
+   ],
+   "text": "اہلِ فارس نے رومیوں کو شام کی سرزمین کے اس حصے میں شکست دی جو فارس سے قریب تر ہے، اور رومی کچھ مدت میں فارسیوں پر غالب آئیں گے، جو دس سال سے زیادہ نہ ہوگی اور تین سال سے کم نہ ہوگی۔ رومیوں کی فتح سے پہلے اور اس کے بعد سارا اختیار پاک اور بلند اللہ ہی کا ہے، اور جس دن رومی فارسیوں پر غالب آئیں گے اس دن مومن اس بات پر خوش ہوں گے کہ اللہ نے رومیوں کو فارسیوں پر فتح دی۔ اور پاک اور بلند اللہ جسے چاہتا ہے مدد دیتا ہے اور جسے چاہتا ہے بے سہارا چھوڑ دیتا ہے، اور وہ غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنی مخلوق میں سے جس پر چاہے رحم کرنے والا ہے۔ اور یہ بات پوری ہوئی، چنانچہ سات سال کے بعد رومی فارسیوں پر غالب آئے اور مسلمان اس پر خوش ہوئے؛ اس لیے کہ رومی اہلِ کتاب ہیں اگرچہ انہوں نے اسے بدل ڈالا۔",
+   "backSentences": [
+    "The Persians defeated the Romans in the nearest part of the land of Sham to Persia, and the Romans will overcome the Persians within a period of time that will not be more than ten years and not less than three.",
+    "Before the Romans' victory and after it all authority belongs to Allah, glorified and exalted, and on the day the Romans overcome the Persians the believers will rejoice that Allah gave the Romans victory over the Persians.",
+    "And Allah, glorified and exalted, gives help to whom He wills and leaves without support whom He wills, and He is the Mighty who cannot be overcome, the Merciful to whom He wills among His creation.",
+    "And that came to pass, so after seven years the Romans overcame the Persians and the Muslims rejoiced at that;",
+    "because the Romans are People of the Book even though they altered it."
+   ],
+   "backTranslation": "The Persians defeated the Romans in the nearest part of the land of Sham to Persia, and the Romans will overcome the Persians within a period of time that will not be more than ten years and not less than three. Before the Romans' victory and after it all authority belongs to Allah, glorified and exalted, and on the day the Romans overcome the Persians the believers will rejoice that Allah gave the Romans victory over the Persians. And Allah, glorified and exalted, gives help to whom He wills and leaves without support whom He wills, and He is the Mighty who cannot be overcome, the Merciful to whom He wills among His creation. And that came to pass, so after seven years the Romans overcame the Persians and the Muslims rejoiced at that; because the Romans are People of the Book even though they altered it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:17",
+   "ar": "فيا أيها المؤمنون سبِّحوا الله ونزِّهوه عن الشريك والصاحبة والولد، وَصِفوه بصفات الكمال بألسنتكم، وحقِّقوا ذلك بجوارحكم كلها حين تمسون، وحين تصبحون، ووقت العشي، ووقت الظهيرة. وله -سبحانه- الحمد والثناء في السموات والأرض وفي الليل والنهار.",
+   "sentences": [
+    "تو اے مومنو، اللہ کی تسبیح کرو اور اسے شریک، بیوی اور اولاد سے پاک قرار دو، اور اپنی زبانوں سے اس کی کمال والی صفات بیان کرو، اور اپنے تمام اعضا سے اسے سچ کر دکھاؤ، جب تم شام کرو، اور جب صبح کرو، اور سہ پہر کے وقت، اور دوپہر کے وقت۔",
+    "اور اسی کے لیے، جو پاک ہے، آسمانوں اور زمین میں اور رات اور دن میں حمد اور ثنا ہے۔"
+   ],
+   "text": "تو اے مومنو، اللہ کی تسبیح کرو اور اسے شریک، بیوی اور اولاد سے پاک قرار دو، اور اپنی زبانوں سے اس کی کمال والی صفات بیان کرو، اور اپنے تمام اعضا سے اسے سچ کر دکھاؤ، جب تم شام کرو، اور جب صبح کرو، اور سہ پہر کے وقت، اور دوپہر کے وقت۔ اور اسی کے لیے، جو پاک ہے، آسمانوں اور زمین میں اور رات اور دن میں حمد اور ثنا ہے۔",
+   "backSentences": [
+    "So O believers, glorify Allah and declare Him free of partner, consort and child, and describe Him with the attributes of perfection with your tongues, and make that true with all your limbs, when you enter the evening, and when you enter the morning, and in the late afternoon, and at midday.",
+    "And to Him, who is glorified, belong praise and thanks in the heavens and the earth and in the night and the day."
+   ],
+   "backTranslation": "So O believers, glorify Allah and declare Him free of partner, consort and child, and describe Him with the attributes of perfection with your tongues, and make that true with all your limbs, when you enter the evening, and when you enter the morning, and in the late afternoon, and at midday. And to Him, who is glorified, belong praise and thanks in the heavens and the earth and in the night and the day.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:33",
+   "ar": "وإذا أصاب الناسَ شدة وبلاء دعَوا ربهم مخلصين له أن يكشف عنهم الضر، فإذا رحمهم وكشف عنهم ضرهم إذا فريق منهم يعودون إلى الشرك مرة أخرى، فيعبدون مع الله غيره.",
+   "sentences": [
+    "اور جب لوگوں کو سختی اور آزمائش پہنچتی ہے تو وہ اپنے رب کو خلوص کے ساتھ پکارتے ہیں کہ وہ ان سے تکلیف دور کر دے، پھر جب وہ ان پر رحم کرتا ہے اور ان کی تکلیف دور کر دیتا ہے تو ان میں سے ایک گروہ دوبارہ شرک کی طرف لوٹ جاتا ہے، چنانچہ وہ اللہ کے ساتھ اس کے سوا دوسروں کی عبادت کرنے لگتے ہیں۔"
+   ],
+   "text": "اور جب لوگوں کو سختی اور آزمائش پہنچتی ہے تو وہ اپنے رب کو خلوص کے ساتھ پکارتے ہیں کہ وہ ان سے تکلیف دور کر دے، پھر جب وہ ان پر رحم کرتا ہے اور ان کی تکلیف دور کر دیتا ہے تو ان میں سے ایک گروہ دوبارہ شرک کی طرف لوٹ جاتا ہے، چنانچہ وہ اللہ کے ساتھ اس کے سوا دوسروں کی عبادت کرنے لگتے ہیں۔",
+   "backSentences": [
+    "And when hardship and affliction reach people they call upon their Lord sincerely for Him to remove the harm from them, then when He has mercy on them and removes their harm, a group of them return to shirk once more, so they worship others along with Allah."
+   ],
+   "backTranslation": "And when hardship and affliction reach people they call upon their Lord sincerely for Him to remove the harm from them, then when He has mercy on them and removes their harm, a group of them return to shirk once more, so they worship others along with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:40",
+   "ar": "الله وحده هو الذي خلقكم -أيها الناس- ثم رزقكم في هذه الحياة، ثم يميتكم بانتهاء آجالكم، ثم يبعثكم من القبور أحياء للحساب والجزاء، هل من شركائكم مَن يفعل من ذلكم من شيء؟ تنزَّه الله وتقدَّس عن شرك هؤلاء المشركين به.",
+   "sentences": [
+    "اللہ اکیلا ہی وہ ہے جس نے تمہیں پیدا کیا، اے لوگو، پھر اس زندگی میں تمہیں رزق دیا، پھر تمہاری مدتیں پوری ہونے پر تمہیں موت دیتا ہے، پھر تمہیں قبروں سے زندہ کر کے اٹھائے گا تاکہ حساب اور جزا ہو، کیا تمہارے شریکوں میں سے کوئی ہے جو ان میں سے کچھ بھی کرتا ہو؟",
+    "اللہ پاک اور بلند ہے ان مشرکوں کے شرک سے۔"
+   ],
+   "text": "اللہ اکیلا ہی وہ ہے جس نے تمہیں پیدا کیا، اے لوگو، پھر اس زندگی میں تمہیں رزق دیا، پھر تمہاری مدتیں پوری ہونے پر تمہیں موت دیتا ہے، پھر تمہیں قبروں سے زندہ کر کے اٹھائے گا تاکہ حساب اور جزا ہو، کیا تمہارے شریکوں میں سے کوئی ہے جو ان میں سے کچھ بھی کرتا ہو؟ اللہ پاک اور بلند ہے ان مشرکوں کے شرک سے۔",
+   "backSentences": [
+    "Allah alone is the One who created you, O people, then provided for you in this life, then causes you to die when your terms end, then will raise you alive from the graves for reckoning and recompense; is there among your partners anyone who does any of that?",
+    "Allah is glorified and exalted above the shirk of these polytheists."
+   ],
+   "backTranslation": "Allah alone is the One who created you, O people, then provided for you in this life, then causes you to die when your terms end, then will raise you alive from the graves for reckoning and recompense; is there among your partners anyone who does any of that? Allah is glorified and exalted above the shirk of these polytheists.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:49",
+   "ar": "وإنْ كانوا من قبل نزول المطر لفي يأس وقنوط؛ بسبب احتباسه عنهم.",
+   "sentences": [
+    "اور بلا شبہ وہ بارش اترنے سے پہلے ناامیدی اور مایوسی میں تھے؛",
+    "اس کے ان سے رک جانے کی وجہ سے۔"
+   ],
+   "text": "اور بلا شبہ وہ بارش اترنے سے پہلے ناامیدی اور مایوسی میں تھے؛ اس کے ان سے رک جانے کی وجہ سے۔",
+   "backSentences": [
+    "And indeed they were, before the rain came down, in despair and hopelessness;",
+    "because it had been withheld from them."
+   ],
+   "backTranslation": "And indeed they were, before the rain came down, in despair and hopelessness; because it had been withheld from them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:30:59",
+   "ar": "ومثل ذلك الختم يختم الله على قلوب الذين لا يعلمون حقيقة ما تأتيهم به -أيها الرسول- من عند الله من هذه العبر والآيات البينات.",
+   "sentences": [
+    "اور اسی طرح اللہ ان لوگوں کے دلوں پر مہر لگا دیتا ہے جو اس حقیقت کو نہیں جانتے جو آپ، اے رسول، اللہ کی طرف سے ان عبرتوں اور روشن نشانیوں کی صورت میں ان کے پاس لاتے ہیں۔"
+   ],
+   "text": "اور اسی طرح اللہ ان لوگوں کے دلوں پر مہر لگا دیتا ہے جو اس حقیقت کو نہیں جانتے جو آپ، اے رسول، اللہ کی طرف سے ان عبرتوں اور روشن نشانیوں کی صورت میں ان کے پاس لاتے ہیں۔",
+   "backSentences": [
+    "And in the same way of sealing, Allah seals the hearts of those who do not know the reality of what you, O Messenger, bring to them from Allah of these lessons and clear signs."
+   ],
+   "backTranslation": "And in the same way of sealing, Allah seals the hearts of those who do not know the reality of what you, O Messenger, bring to them from Allah of these lessons and clear signs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:2",
+   "ar": "هذه الآيات آيات القرآن ذي الحكمة البالغة.",
+   "sentences": [
+    "یہ آیات اس قرآن کی آیات ہیں جو کامل حکمت والا ہے۔"
+   ],
+   "text": "یہ آیات اس قرآن کی آیات ہیں جو کامل حکمت والا ہے۔",
+   "backSentences": [
+    "These ayat are the ayat of the Quran, which has perfect wisdom."
+   ],
+   "backTranslation": "These ayat are the ayat of the Quran, which has perfect wisdom.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:8",
+   "ar": "إن الذين آمنوا بالله ورسوله وعملوا الصالحات التي أُمروا بها، أولئك لهم نعيم مقيم في الجنات.",
+   "sentences": [
+    "بے شک جو لوگ اللہ اور اس کے رسول پر ایمان لائے اور انہوں نے وہ نیک عمل کیے جن کا انہیں حکم دیا گیا، انہی کے لیے جنتوں میں دائمی نعمت ہے۔"
+   ],
+   "text": "بے شک جو لوگ اللہ اور اس کے رسول پر ایمان لائے اور انہوں نے وہ نیک عمل کیے جن کا انہیں حکم دیا گیا، انہی کے لیے جنتوں میں دائمی نعمت ہے۔",
+   "backSentences": [
+    "Indeed those who believed in Allah and His Messenger and did the righteous deeds they were commanded, for them is lasting bliss in the gardens."
+   ],
+   "backTranslation": "Indeed those who believed in Allah and His Messenger and did the righteous deeds they were commanded, for them is lasting bliss in the gardens.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:32:1",
+   "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(الف، لام، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔"
+   ],
+   "text": "(الف، لام، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔",
+   "backSentences": [
+    "(Alif, Lam, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif, Lam, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:32:6",
+   "ar": "ذلك الخالق المدبِّر لشؤون العالمين، عالم بكل ما يغيب عن الأبصار، مما تُكِنُّه الصدور وتخفيه النفوس، وعالم بما شاهدته الأبصار، وهو القويُّ الظاهر الذي لا يغالَب، الرحيم بعباده المؤمنين.",
+   "sentences": [
+    "وہی پیدا کرنے والا، جو جہانوں کے معاملات کی تدبیر کرتا ہے، ہر اس چیز کو جاننے والا ہے جو نگاہوں سے غائب ہے، یعنی جو سینے چھپائے رکھتے ہیں اور جو دل پوشیدہ رکھتے ہیں، اور اسے بھی جاننے والا ہے جو نگاہوں نے دیکھا، اور وہ قوت والا، غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنے مومن بندوں پر رحم کرنے والا ہے۔"
+   ],
+   "text": "وہی پیدا کرنے والا، جو جہانوں کے معاملات کی تدبیر کرتا ہے، ہر اس چیز کو جاننے والا ہے جو نگاہوں سے غائب ہے، یعنی جو سینے چھپائے رکھتے ہیں اور جو دل پوشیدہ رکھتے ہیں، اور اسے بھی جاننے والا ہے جو نگاہوں نے دیکھا، اور وہ قوت والا، غالب ہے جس پر کوئی غلبہ نہیں پا سکتا، اپنے مومن بندوں پر رحم کرنے والا ہے۔",
+   "backSentences": [
+    "That Creator, who manages the affairs of the worlds, knows everything that is hidden from sight, that which chests conceal and souls hide, and knows what eyes have witnessed, and He is the Strong, the Prevailing who cannot be overcome, the Merciful to His believing servants."
+   ],
+   "backTranslation": "That Creator, who manages the affairs of the worlds, knows everything that is hidden from sight, that which chests conceal and souls hide, and knows what eyes have witnessed, and He is the Strong, the Prevailing who cannot be overcome, the Merciful to His believing servants.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:32:19",
+   "ar": "أما الذين آمنوا بالله وعملوا بما أُمِروا به فجزاؤهم جنات يأوون إليها، ويقيمون في نعيمها ضيافة لهم؛ جزاءً لهم بما كانوا يعملون في الدنيا بطاعته.",
+   "sentences": [
+    "رہے وہ لوگ جو اللہ پر ایمان لائے اور اس کے حکم کے مطابق عمل کیا تو ان کا بدلہ وہ جنتیں ہیں جن میں وہ ٹھکانا پائیں گے اور ان کی نعمتوں میں مہمانی کے طور پر رہیں گے؛",
+    "یہ ان کے اس عمل کا بدلہ ہے جو وہ دنیا میں اس کی اطاعت کے ساتھ کرتے تھے۔"
+   ],
+   "text": "رہے وہ لوگ جو اللہ پر ایمان لائے اور اس کے حکم کے مطابق عمل کیا تو ان کا بدلہ وہ جنتیں ہیں جن میں وہ ٹھکانا پائیں گے اور ان کی نعمتوں میں مہمانی کے طور پر رہیں گے؛ یہ ان کے اس عمل کا بدلہ ہے جو وہ دنیا میں اس کی اطاعت کے ساتھ کرتے تھے۔",
+   "backSentences": [
+    "As for those who believed in Allah and acted as they were commanded, their reward is gardens in which they will take shelter and will dwell in their bliss as guests;",
+    "a reward for what they used to do in the world in obedience to Him."
+   ],
+   "backTranslation": "As for those who believed in Allah and acted as they were commanded, their reward is gardens in which they will take shelter and will dwell in their bliss as guests; a reward for what they used to do in the world in obedience to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:26",
+   "ar": "وأنزل الله يهود بني قريظة من حصونهم؛ لإعانتهم الأحزاب في قتال المسلمين، وألقى في قلوبهم الخوف فهُزموا، تقتلون منهم فريقًا، وتأسرون فريقًا آخر.",
+   "sentences": [
+    "اور اللہ نے بنو قریظہ کے یہودیوں کو ان کے قلعوں سے اتار لیا؛",
+    "اس لیے کہ انہوں نے مسلمانوں سے جنگ میں گروہوں کی مدد کی تھی، اور اس نے ان کے دلوں میں خوف ڈال دیا تو وہ شکست کھا گئے، تم ان میں سے ایک گروہ کو قتل کرتے ہو اور دوسرے گروہ کو قید کرتے ہو۔"
+   ],
+   "text": "اور اللہ نے بنو قریظہ کے یہودیوں کو ان کے قلعوں سے اتار لیا؛ اس لیے کہ انہوں نے مسلمانوں سے جنگ میں گروہوں کی مدد کی تھی، اور اس نے ان کے دلوں میں خوف ڈال دیا تو وہ شکست کھا گئے، تم ان میں سے ایک گروہ کو قتل کرتے ہو اور دوسرے گروہ کو قید کرتے ہو۔",
+   "backSentences": [
+    "And Allah brought down the Jews of Banu Qurayzah from their fortresses;",
+    "because of their helping the confederates in fighting the Muslims, and He cast fear into their hearts so they were defeated, you kill one group of them and take another group captive."
+   ],
+   "backTranslation": "And Allah brought down the Jews of Banu Qurayzah from their fortresses; because of their helping the confederates in fighting the Muslims, and He cast fear into their hearts so they were defeated, you kill one group of them and take another group captive.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:28",
+   "ar": "يا أيها النبي قل لأزواجك اللاتي اجتمعن عليك، يطلبن منك زيادة النفقة: إن كنتنَّ تردن الحياة الدنيا وزينتها فأقبِلْنَ أمتعكنَّ شيئًا مما عندي من الدنيا، وأفارقكنَّ دون ضرر أو إيذاء.",
+   "sentences": [
+    "اے نبی، اپنی ان بیویوں سے کہہ دیجیے جو آپ کے پاس جمع ہو گئیں اور آپ سے نفقے میں اضافہ مانگتی ہیں: اگر تم دنیا کی زندگی اور اس کی زینت چاہتی ہو تو آؤ، میں تمہیں اپنے پاس موجود دنیا کے سامان میں سے کچھ دے دیتا ہوں اور کسی نقصان یا اذیت کے بغیر تمہیں جدا کر دیتا ہوں۔"
+   ],
+   "text": "اے نبی، اپنی ان بیویوں سے کہہ دیجیے جو آپ کے پاس جمع ہو گئیں اور آپ سے نفقے میں اضافہ مانگتی ہیں: اگر تم دنیا کی زندگی اور اس کی زینت چاہتی ہو تو آؤ، میں تمہیں اپنے پاس موجود دنیا کے سامان میں سے کچھ دے دیتا ہوں اور کسی نقصان یا اذیت کے بغیر تمہیں جدا کر دیتا ہوں۔",
+   "backSentences": [
+    "O Prophet, say to your wives who gathered around you asking you for an increase in maintenance: if you want the life of the world and its adornment, then come, I will give you something of the goods of the world that I have and part from you without harm or injury."
+   ],
+   "backTranslation": "O Prophet, say to your wives who gathered around you asking you for an increase in maintenance: if you want the life of the world and its adornment, then come, I will give you something of the goods of the world that I have and part from you without harm or injury.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:33:41",
    "ar": "يا أيها الذين صَدَّقوا الله ورسوله وعملوا بشرعه، اذكروا الله بقلوبكم وألسنتكم وجوارحكم ذِكْرًا كثيرًا، واشغلوا أوقاتكم بذكر الله تعالى عند الصباح والمساء، وأدبار الصلوات المفروضات، وعند العوارض والأسباب، فإن ذلك عبادة مشروعة، تدعو إلى محبة الله، وكف اللسان عن الآثام، وتعين على كل خير.",
    "sentences": [
