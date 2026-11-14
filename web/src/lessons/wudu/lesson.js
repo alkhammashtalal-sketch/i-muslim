@@ -50,6 +50,10 @@ const N = STEPS.length
 // an ayah by the reciter's recording, a text of ours or a translation in the device's voice; never an Arabic hadith
 const listen = (spec) => (opts.listen && !offscreen ? opts.listen(spec) : null)
 const okText = (got) => (got && got.s === 'ok' ? got.text : null)
+// the ayah as its page of the Madinah mushaf, drawn by the app into an element it gives (../lesson-host.tsx; add-on
+// 0072-add167); the lesson's own text stays beside it out of sight, for the screen reader, the texts' check and the cards
+const mushaf = (A) => { const g = TX.ayah(A.id, 'text'); return opts.mushaf && !offscreen && g && g.s === 'ok' ? opts.mushaf({ sura: A.sura, aya: A.aya, id: A.id, text: g.text }) : null }
+const withMushaf = (A, el, tag = 'div') => { const m = el ? mushaf(A) : null; return m ? [m, h(tag, { class: 'sr-only' }, el)] : [el] }
 // the ayat and hadiths in the reader's language where our data has them (../reader-lang.js, add-on 0072-add160 §أ6):
 // on the English page of another language only; elsewhere, and wherever it gives FALLBACK, the page is as it was
 const RLO = opts.lang === 'en' ? opts.readerLang ?? null : null
@@ -324,6 +328,8 @@ function quranEvidence(ex) {
   const kids = []
   if (ex.topic) kids.push(h('p', { class: 'topic', text: ex.topic[state.lang] }))
   if (TX.ayah(A.id, 'text').s !== 'none') kids.push(h('p', { class: 'ar', lang: 'ar', dir: 'rtl' }, ayahPart(A, 'text', 'span', {}), '⁠', ayahMark(A.aya)))
+  // drawn as its page of the Madinah mushaf, the line above kept as it was (add-on 0072-add167)
+  if (kids.at(-1)?.matches?.('p.ar')) kids.push(...withMushaf(A, kids.pop()))
   // under the ayah: its recitation, and on the English page its meaning beside it (add-on 0072-add14 §4)
   const ayahText = okText(TX.ayah(A.id, 'text'))
   // in the reader's language its meaning as the Mushaf reader shows it, in place of Sahih International (add-on 0072-add160 §أ6)
@@ -572,6 +578,7 @@ function quranBlock(say, withAudio) {
   for (const A of ayat) {
     if (TX.ayah(A.id, 'text').s === 'none') continue // no text from the server: the tafsir's source line has the link
     const kids = [h('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, ayahPart(A, 'text', 'span', {}), '⁠', ayahMark(A.aya))]
+    kids.splice(0, 1, ...withMushaf(A, kids[0], 'span')) // as its page of the Madinah mushaf (add-on 0072-add167)
     // al-Fatiha's transliteration under its ayah, as Quran Foundation gives it through our server (add-on 0071-add14 §4)
     if (A.translit) kids.push(h('span', { class: 'translit' }, h('span', { class: 'tl-label', text: t.translitH }),
       h('span', { class: 'tl-text', lang: 'en', dir: 'ltr', 'data-ref': A.id, 'data-field': 'translit', 'data-kind': 'full', text: A.translit })))

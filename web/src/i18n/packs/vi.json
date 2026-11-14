@@ -138,7 +138,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/v2/home/strings.ts#HOME/suraOrder"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2152,6 +2153,7 @@
   "tafsir": "Tafsir",
   "listen": "Nghe",
   "ayahPage": "Trang câu Kinh: {ref}",
+  "suraOrder": "Surah {n}",
   "hadithPage": "Trang Hadith",
   "starterSub": "Lộ trình bắt đầu · mười bước",
   "starterTitle": "Mới đến với Islam?\nBắt đầu tại đây",

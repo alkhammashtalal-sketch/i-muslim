@@ -42,6 +42,24 @@
   font-size: 1.3125rem;
   line-height: 2;
 }
+/* An ayah of the answer as its page of the Madinah mushaf (add-on 0072-add167): the sura's frame (or the app's
+ * cartouche) with its order and count at the frame's top, then the ayah in the print's ink. */
+.v2-answer .frame .ma-head {
+  margin: -8px 0 6px;
+}
+.v2-answer .ma-fields {
+  color: var(--gold-dark);
+  font-weight: 500;
+}
+.v2-answer .sacred.ma-qcf {
+  font-size: 1.45rem;
+  line-height: 2.1;
+  color: #1d1914;
+}
+.v2-answer .sacred.ma-hafs {
+  line-height: 2.1;
+  color: #1d1914;
+}
 
 /* The microphone and the voice-conversation button inside the conversation's field (AnsAfter): plain icons. */
 .composer:not(.is-home) .mic-btn,

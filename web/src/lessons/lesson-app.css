@@ -188,3 +188,49 @@
   line-height: 1.7;
   text-align: start;
 }
+/* The ayat as their pages of the Madinah mushaf (add-on 0072-add167; lesson-host.tsx draws them into the lesson's
+   elements): under the same ids, so the page's reset does not undo them. The lesson's own text of the ayah stays beside
+   it out of sight (.sr-only), for the screen reader, the texts' check and the cards. */
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .lsn-mushaf {
+  display: block;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .lsn-ayah {
+  display: block;
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.4rem;
+  line-height: 2.1;
+  text-align: center;
+  text-wrap: balance;
+  color: #1d1914;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .lsn-ayah.ma-qcf {
+  font-size: 1.5rem;
+  line-height: 2.05;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .lsn-ayah :is(.ma-tail, .ayah-end) {
+  white-space: nowrap;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .lsn-ayah .ma-glyphs {
+  word-spacing: 0.06em;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .lsn-mushaf .ma-source {
+  display: block;
+  margin: 2px 0 6px;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}

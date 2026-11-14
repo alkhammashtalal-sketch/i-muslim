@@ -6,7 +6,8 @@ import { AyahEnd } from '../AyahEnd'
 import { mushafFamily, addMushafFont, useUthmaniSura, ayahText } from '../uthmani'
 import { PAGES, SURA_AYAT } from '../../v2/reading/meta'
 import type { QcfWord } from '../qcf-match'
-import { v4Palette, type Edition, type Paper, type TajweedMode } from './editions'
+import type { Edition, Paper, TajweedMode } from './editions'
+import { hiddenPalette, paletteName } from './palettes'
 import { familyOf, loadNamesFont, loadQbsml, NAMES_FAMILY, QBSML_FAMILY, qbsmlName, useDrawnPage, useFrameUrl, type DrawnPage } from './pages'
 import { isOpening, OPENING, pageSlots, slotCount, type Slot } from './layout'
 import { MUSHAF } from './strings'
@@ -54,38 +55,6 @@ type Props = PageHandlers & {
 const HEAD = 24
 const FOOT = 24
 const SIDE = 12
-
-// One <style> holds every page's @font-palette-values rule for the 1439 print: the font's own palettes by name.
-const paletteRules = new Map<string, string>()
-function paletteName(family: string, mode: TajweedMode, paper: Paper): string {
-  const name = `--mp-${family.replace(/\W+/g, '')}-${mode}-${paper}`
-  if (!paletteRules.has(name)) {
-    const p = v4Palette(mode, paper)
-    paletteRules.set(name, `@font-palette-values ${name} { font-family: '${family}'; base-palette: ${p.base};${p.override ? ` override-colors: ${p.override};` : ''} }`)
-    if (typeof document !== 'undefined') {
-      let el = document.getElementById('mushaf-palettes')
-      if (!el) {
-        el = document.createElement('style')
-        el.id = 'mushaf-palettes'
-        document.head.append(el)
-      }
-      el.textContent = [...paletteRules.values()].join('\n')
-    }
-  }
-  return name
-}
-
-/** A palette with every colour entry transparent: a hidden word keeps its place and its tap (memorisation). */
-function hiddenPalette(family: string): string {
-  const name = `--mp-${family.replace(/\W+/g, '')}-hidden`
-  if (!paletteRules.has(name)) {
-    const all = Array.from({ length: 16 }, (_, i) => `${i} transparent`).join(', ')
-    paletteRules.set(name, `@font-palette-values ${name} { font-family: '${family}'; base-palette: 0; override-colors: ${all}; }`)
-    const el = typeof document === 'undefined' ? null : document.getElementById('mushaf-palettes')
-    if (el) el.textContent = [...paletteRules.values()].join('\n')
-  }
-  return name
-}
 
 /** Each word's natural width and ink at 100 px in its page font (canvas; the font is loaded before a page draws). */
 function measure(family: string, words: QcfWord[]) {

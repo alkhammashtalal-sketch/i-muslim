@@ -37,7 +37,10 @@ import { WordSheet } from './WordSheet'
 import { alignWords } from './align'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { useWordMeanings } from './word-meanings'
-import { addMushafFont, mushafFamily, READER_MUSHAF, uthmaniAyah, type UthmaniAyah } from './uthmani'
+import { addMushafFont, mushafFamily, READER_MUSHAF, useUthmaniSura, uthmaniAyah, type UthmaniAyah } from './uthmani'
+import { QcfAyah, SuraFrameHead, useQcfFace } from './mushaf-ayah/MushafAyah'
+import { complexText } from './mushaf-ayah/glyphs'
+import { HOME } from '../v2/home/strings'
 import { loadPrefs, savePrefs } from './prefs'
 import { WORD } from './word-strings'
 import { WORD_AUDIO } from './word-audio'
@@ -168,6 +171,11 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   }, [open, sura, aya, id])
   useEffect(() => setWord(null), [id])
   const complex = uth?.id === id ? uth.a : null
+  // The panel's head as its page of the Madinah mushaf (add-on 0072-add167): the sura's frame, and the ayah in its page's
+  // font where the reader has it (a print on this device, or the 1422 glyphs chosen); otherwise the ayah as the reader's
+  // own display draws it, as before.
+  const usura = useUthmaniSura(sura, READER_MUSHAF, open)
+  const qcf = useQcfFace(sura, aya, open && !!complex)
   const meanings = useWordMeanings(sura, aya, content, complex?.words.length ?? null, open)
 
   // Ibn Kathir when chosen (or with «all»), once per ayah.
@@ -386,7 +394,25 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   {r.ayahHeading}
                 </h3>
                 <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}`}>
-                  {uthmaniOn && complex ? (
+                  <SuraFrameHead
+                    sura={sura}
+                    label={lang === 'ar' ? `سورة ${suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(sura) })}
+                    title={usura?.title ?? null}
+                    order={fmt(HOME[lang].suraOrder, { n: num(sura) })}
+                    count={fmt(t.ayatCount, { n: num(suraAyat) })}
+                  />
+                  {qcf && complex ? (
+                    <QcfAyah
+                      face={qcf}
+                      text={complexText(complex)}
+                      aya={aya}
+                      id={p.id}
+                      className="sacred sacred-reader ayah-qcf"
+                      testId="ayah-words"
+                      onWord={setWord}
+                      wordLabel={(w) => fmt(ws.wordLabel, { n: num(w + 1), m: num(complex.words.length) })}
+                    />
+                  ) : uthmaniOn && complex ? (
                     <p className="sacred sacred-reader ayah-uthmani" lang="ar" dir="rtl" data-ayah={p.id} style={fontVar} data-testid="ayah-words">
                       <AyahWords words={complex.words} spans={spans} hizb={complex.hizb} onWord={setWord}>
                         <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
@@ -414,14 +440,15 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   )}
                   {isSajda(sura, aya) && <SajdaBadge />}
                   {/* «مطابق للمصدر» is (أ)'s text matched against D1 (rule 6): not over the Complex's text. */}
-                  {p.verified && !uthmaniOn && (
+                  {p.verified && !uthmaniOn && !qcf && (
                     <div className="quote-meta">
                       <span className="badge badge-verified">✓ {t.badgeVerified}</span>
                     </div>
                   )}
                 </div>
-                {uthmaniOn ? (
-                  // The ayah drawn here is the Complex's Uthmanic text (add66 §1), so its source is the Complex's.
+                {uthmaniOn || (qcf && complex) ? (
+                  // The ayah drawn here is the Complex's Uthmanic text (add66 §1), or its page's glyphs matched to it
+                  // letter for letter (add167), so its source is the Complex's.
                   <p className="small word-source" data-testid="ayah-uthmani-source">
                     {ws.source}
                   </p>
