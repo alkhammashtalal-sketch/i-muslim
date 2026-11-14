@@ -34,10 +34,11 @@ export const isStory = (s: Shape) => s === 'story' || s === 'snap'
  *  other text in proportion, none ever under its least (./legible.ts). */
 export type FontSize = 'normal' | 'large' | 'larger'
 export const BODY_PX: Record<FontSize, number> = { normal: 52, large: 60, larger: 68 }
-/** «خط الأردو» (add-on 0072-add163 §٤ الخطوط 6): Urdu in Nastaliq by default in every design, or in the design's naskh. */
+/** «خط الأردو: نسخ / نستعليق» (add-on 0072-add163 §٤ الخطوط 6; add-on 0072-add165 §٣, Talal's word): Urdu in the
+ *  design's naskh by default in every design, or in Nastaliq when the person chooses it. */
 export type UrduFace = 'nastaliq' | 'naskh'
 export type CardOpts = { size: FontSize; urdu: UrduFace }
-export const DEFAULT_OPTS: CardOpts = { size: 'normal', urdu: 'nastaliq' }
+export const DEFAULT_OPTS: CardOpts = { size: 'normal', urdu: 'naskh' }
 /** The three designs (add-on 0072-add39): «المخطوطة» (the default), «الورق», «الهندسة»; the two illuminated ones
  *  (add-ons 0072-add103 §1, 0072-add104 §1, ./illuminated.ts): «تذهيب» and «ورق الذهب»; the five of r7 (add-on
  *  0072-add107 §1, ./designs-r7.ts): «تشجير», «النجمة المملوكية», «زليج», «إزنيق», «كوفي»; and the ten of add-on

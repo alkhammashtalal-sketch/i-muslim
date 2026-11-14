@@ -28,11 +28,12 @@ export const appNameOn = (lang: string) => APP_NAME_ON_IMAGE[lang as keyof typeo
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
-/** «حجم الخط في الكروت» and «خط الأردو» (add-on 0072-add163 §٤), kept the same way (without them: «عادي», «نستعليق»). */
+/** «حجم الخط في الكروت» and «خط الأردو» (add-ons 0072-add163 §٤, 0072-add165 §٣), kept the same way (without them:
+ *  «عادي», «نسخ»). */
 const SIZE_KEY = 'muslim.cards.size.v1'
 const URDU_KEY = 'muslim.cards.urdu.v1'
 const SIZES_OF: FontSize[] = ['normal', 'large', 'larger']
-const URDU_OF: UrduFace[] = ['nastaliq', 'naskh']
+const URDU_OF: UrduFace[] = ['naskh', 'nastaliq']
 function saved<T extends string>(key: string, all: T[], fallback: T): T {
   try {
     const v = deviceStorage.getItem(key)
@@ -436,8 +437,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
                 value={urdu}
                 onChange={setUrdu}
                 options={[
-                  { value: 'nastaliq', label: s.urduNastaliq },
                   { value: 'naskh', label: s.urduNaskh },
+                  { value: 'nastaliq', label: s.urduNastaliq },
                 ]}
               />
             </div>
