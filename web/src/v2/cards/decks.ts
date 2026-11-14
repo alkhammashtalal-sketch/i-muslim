@@ -30,6 +30,10 @@ const RTL = new Set(['ar', 'ur', 'fa', 'he'])
 export const dirOf = (lang: string): Dir => (RTL.has(lang.split('-')[0]) ? 'rtl' : 'ltr')
 const L = <T>(table: Record<Lang, T>, lang: string): T => table[lang as Lang] ?? table.ar
 const AR_SEP = sepOf('ar')
+/** The places «افتحه في التطبيق» opens (add-on 0072-add169 §١), as ../../quran/route.ts writes them (not imported: the
+ *  worker's tests read this file without the router). */
+const quranPath = (sura: number, aya: number) => `/quran/${sura}/${aya}`
+const hadithPath = (id: string) => `/hadith/${id}`
 
 function base(lang: string, title: string, fileBase: string, sections: Section[], extra: Partial<Deck> & { tone: Deck['tone'] }): Deck {
   return { title, lang, dir: dirOf(lang), quoteNote: quoteNote(lang), sections: sections.filter((s) => s.blocks.length), fileBase, ...extra }
@@ -123,7 +127,7 @@ export function ayahDeck(p: PassageResponse, lang: string, extra: { katheer?: Ta
     const b = x && tafsirBlock(x, name, lang)
     if (b) sections.push({ id, label: name, heading: name, blocks: [b], tone: 'ayah' })
   }
-  return base(lang, ref, `muslim-cards-${a.sura}-${a.aya}`, sections, { tone: 'ayah' })
+  return base(lang, ref, `muslim-cards-${a.sura}-${a.aya}`, sections, { tone: 'ayah', href: quranPath(a.sura, a.aya) })
 }
 
 // MARK: - «اسأل»
@@ -154,7 +158,10 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
       const book = src === 'book239' || src === 'tawhid' ? bookTitle(q.ref) : ''
       blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${a.viaShamela}` : a.srcHadith })
     }
-    sections.push({ id: `q${i}`, label, heading: label, blocks, tone: q.kind === 'ayah' ? 'ayah' : 'hadith' })
+    // its place in the app (add-on 0072-add169 §١): the ayah in the Mushaf, the hadith on its page
+    const at = blocks[0]?.kind === 'ayah' ? blocks[0].at : undefined
+    const href = at ? quranPath(at[0], at[1]) : q.hadith?.id && /^\d{1,7}$/.test(q.hadith.id) ? hadithPath(q.hadith.id) : undefined
+    sections.push({ id: `q${i}`, label, heading: label, blocks, tone: q.kind === 'ayah' ? 'ayah' : 'hadith', ...(href ? { href } : {}) })
     if (q.kind === 'ayah') sections.push(...footnotesSection(blocks[0], lang, `n${i}`, 'ayah'))
     if (q.kind === 'ayah' && q.tafsirExcerpt?.trim()) {
       const name = r.srcMuyassar
@@ -220,7 +227,7 @@ export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: 
     if (sb && sb.kind === 'quote') sec('tafsir', `${c.tafsir}${sepOf(lang)}${r.srcSaadi}`, [{ ...sb, by }], 'ayah')
     if (kb && kb.kind === 'quote') sec('katheer', `${c.tafsir}${sepOf(lang)}${r.srcKatheer}`, [{ ...kb, by }], 'ayah')
   }
-  return base(lang, `اسم الله ${e.name}`, `muslim-cards-name-${e.n}`, sections, { kicker: today ? c.today : c.other, shamsaName: e.name, tone: 'name' })
+  return base(lang, `اسم الله ${e.name}`, `muslim-cards-name-${e.n}`, sections, { kicker: today ? c.today : c.other, shamsaName: e.name, tone: 'name', href: `/today/name/${e.n}` })
 }
 
 // MARK: - «من أقوال السلف»
@@ -284,5 +291,5 @@ export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boole
   sec('benefits', h.benefits, benefits(ar, false), arTag(h.benefits, trBenefits.length > 0))
   // The cover: HadeethEnc's own title of the hadith (the translated row's outside Arabic, when it has one).
   const title = (tr?.title?.trim() || ar.title?.trim() || h.hadith) as string
-  return base(lang, title, `muslim-cards-hadith-${ar.id}`, sections, { kicker: opts.today ? L(HOME, lang).hadithDayTitle : h.sourceName, tone: 'hadith' })
+  return base(lang, title, `muslim-cards-hadith-${ar.id}`, sections, { kicker: opts.today ? L(HOME, lang).hadithDayTitle : h.sourceName, tone: 'hadith', ...(/^\d{1,7}$/.test(ar.id) ? { href: hadithPath(ar.id) } : {}) })
 }

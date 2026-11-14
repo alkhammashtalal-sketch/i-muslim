@@ -25,7 +25,7 @@ import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, 
 import { floorPx, minPx, SAFE, type TextRole } from './legible'
 import { cardsStrings } from './strings'
 import { drawStoreQr, qrCount } from './qr'
-import { drawPanel, ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, panelShape, type IllShape, type Panel, type Rect } from './illuminated'
+import { drawPanel, ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, PANELS, panelShape, type IllShape, type IllStyle, type Panel, type Rect } from './illuminated'
 import { kitOf, KITS } from './styles'
 import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look } from './styles/kit'
 import { loadFamilies } from './styles/fonts'
@@ -2182,7 +2182,19 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
 /** A design drawn from the art at its own frame (its cartouche, shamsa, arch): its cover and its closing card. */
 const artSpec = (d: Spec): Spec => (d.illCover && d.panel ? { ...d, ill: d.illCover, panel: undefined, box: { ...d.illCover.body, x0: d.illCover.body.x0 + 6, x1: d.illCover.body.x1 - 6 }, center: d.illCover.center } : d)
 
+/** A card of the set, and over it the corner diamonds of its design (add-on 0072-add169 §١): in the preview and the
+ *  files alike. */
 function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
+  const canvas = drawCard(o, p, i, scale, pics)
+  const ctx = canvas.getContext('2d')!
+  ctx.save()
+  ctx.setTransform(scale, 0, 0, scale, 0, 0)
+  drawDiamonds(ctx, o.style, o.shape, p.kind, p.kind === 'body' ? toneOf(o.deck, p.section.tone) : o.deck.tone)
+  ctx.restore()
+  return canvas
+}
+
+function drawCard(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
   const d = p.kind === 'body' ? d0 : artSpec(d0)
@@ -2283,6 +2295,114 @@ export function writingFrame(style: Style, shape: Shape): { rects: { x0: number;
   // a design of ./styles: inside the page's 40 px margin
   const m = style === 'manuscript' ? 50.75 : style === 'paper' || d.look ? 40 : 30
   return { rects: [{ x0: m, x1: d.W - m, top: m, bottom: d.H - m }] }
+}
+
+// MARK: - The corner diamonds (add-on 0072-add169 §١)
+
+/** The approved board's diamond (relay/w1/0072-review-queue/cards-fan-1.3/fan-mockup.dc.html): a 9 px square turned
+ *  45°, 4 px from two edges of its 214 px card: its middle 8.5 px in (4% of the card's width), its half diagonal 6.4 px. */
+const DIAMOND = { at: 8.5 / 214, half: (9 * Math.SQRT1_2) / 214 }
+/** The least room between a diamond and the card's edge, and between it and the writing frame. */
+const DIAMOND_EDGE = 4
+const DIAMOND_GAP = 2
+export type Diamond = { x: number; y: number; half: number; color: string }
+
+/** A design's own colour for its diamonds: its label's (the ten of ./styles), its panel's inner rule (the art designs),
+ *  the gold of «المخطوطة»'s frame and of «الورق»'s rule, «الهندسة»'s gold star (its brick lattice on the sand of its
+ *  closing card). */
+export function diamondColor(style: Style, kind: Page['kind']): string {
+  const kit = kitOf(style)
+  if (kit.look) return kit.look.pal.label
+  if (isIlluminated(style)) return PANELS[style as IllStyle]?.inner ?? ILL_GOLD
+  if (style === 'manuscript') return ORN.gold
+  if (style === 'paper') return PAPER_GOLD
+  return kind === 'closing' ? '#a8462f' : '#f2c14e'
+}
+
+/** The four corner diamonds of a card in a design at a shape: the board's size, made smaller (the same in the four
+ *  corners) where the design's writing frame comes nearer the edge, so a diamond never reaches into the frame its text
+ *  is written in (writingFrame, add-on 0072-add108 §3), nor past the card's edge. */
+export function cornerDiamonds(style: Style, shape: Shape, kind: Page['kind'] = 'body'): Diamond[] {
+  const { w: W, h: H } = SIZES[shape]
+  const rects = writingFrame(style, shape).rects
+  const c0 = W * DIAMOND.at
+  const h0 = W * DIAMOND.half
+  const at = (k: number) => {
+    const half = h0 * k
+    const c = Math.max(DIAMOND_EDGE + half, c0 * k)
+    return { c, half }
+  }
+  const clear = (c: number, half: number) =>
+    [
+      [c, c],
+      [W - c, c],
+      [c, H - c],
+      [W - c, H - c],
+    ].every(([x, y]) => rects.every((r) => x + half + DIAMOND_GAP <= r.x0 || x - half - DIAMOND_GAP >= r.x1 || y + half + DIAMOND_GAP <= r.top || y - half - DIAMOND_GAP >= r.bottom))
+  let k = 1
+  while (k > 0.2 && !clear(at(k).c, at(k).half)) k -= 0.02
+  const { c, half } = at(k)
+  const color = diamondColor(style, kind)
+  return [
+    { x: c, y: c, half, color },
+    { x: W - c, y: c, half, color },
+    { x: c, y: H - c, half, color },
+    { x: W - c, y: H - c, half, color },
+  ]
+}
+
+function drawDiamonds(ctx: CanvasRenderingContext2D, style: Style, shape: Shape, kind: Page['kind'], _tone: Tone) {
+  ctx.save()
+  ctx.globalAlpha = 1
+  for (const g of cornerDiamonds(style, shape, kind)) {
+    ctx.fillStyle = g.color
+    ctx.beginPath()
+    ctx.moveTo(g.x, g.y - g.half)
+    ctx.lineTo(g.x + g.half, g.y)
+    ctx.lineTo(g.x, g.y + g.half)
+    ctx.lineTo(g.x - g.half, g.y)
+    ctx.closePath()
+    ctx.fill()
+  }
+  ctx.restore()
+}
+
+// MARK: - A design's small card for «اختر تصميمك» (add-on 0072-add169 §١)
+
+/** The board's word on the middle card of a design's small fan: 17 px on its 64 px card. */
+const SWATCH_WORD = 17 / 64
+
+/** A design's small card: its text card's ground and frame, its corner diamonds, and, when given, one word in its
+ *  title face (its Latin title face for a word in another script) in the middle of its text frame, in its ink: the
+ *  colours, frame and face of the design as its cards draw them. */
+export async function drawSwatch(o: { style: Style; shape: Shape; deck: Deck; word?: string; opt?: CardOpts }, scale: number): Promise<HTMLCanvasElement> {
+  await loadKit(o.style, o.deck, o.opt ?? DEFAULT_OPTS, o.word ?? '', true)
+  const pics = await loadPics(o.style)
+  const d = spec(o.style, o.shape, o.opt ?? DEFAULT_OPTS)
+  const canvas = document.createElement('canvas')
+  canvas.width = Math.round(d.W * scale)
+  canvas.height = Math.round(d.H * scale)
+  const ctx = canvas.getContext('2d')!
+  ctx.scale(scale, scale)
+  ctx.textBaseline = 'middle'
+  curIll = d.ill ?? null
+  ground(ctx, d, pics, o.deck.tone, o.deck.dir === 'rtl', true, scale, 'body')
+  const word = o.word?.trim()
+  if (word) {
+    const face = faceFor(d, 'title', word)
+    const width = (d.box.x1 - d.box.x0) * 0.9
+    let px = Math.round(d.W * SWATCH_WORD)
+    ctx.font = fontOf(face, px)
+    const w = ctx.measureText(word).width
+    if (w > width) px = Math.max(1, Math.floor((px * width) / w))
+    ctx.font = fontOf(face, px)
+    ctx.fillStyle = d.ink(o.deck.tone).big
+    ctx.textAlign = 'center'
+    ctx.direction = dirOfText(word)
+    ctx.fillText(word, (d.box.x0 + d.box.x1) / 2, (d.box.top + d.box.bottom) / 2)
+  }
+  drawDiamonds(ctx, o.style, o.shape, 'body', o.deck.tone)
+  return canvas
 }
 
 export const toPng = (canvas: HTMLCanvasElement) =>
