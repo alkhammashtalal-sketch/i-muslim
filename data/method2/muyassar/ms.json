@@ -18381,15 +18381,15 @@
    "id": "quran:24:30",
    "ar": "قل - أيها النبي - للمؤمنين يَغُضُّوا مِن أبصارهم عمَّا لا يحلُّ لهم من النساء والعورات، ويحفظوا فروجهم عمَّا حَرَّم الله من الزنى واللواط، وكشف العورات، ونحو ذلك، ذلك أطهر لهم. إن الله خبير بما يصنعون فيما يأمرهم به وينهاهم عنه.",
    "sentences": [
-    "Katakanlah, wahai Nabi, kepada orang-orang beriman supaya menundukkan pandangan mereka daripada apa yang tidak halal bagi mereka daripada perempuan dan aurat, dan memelihara kemaluan mereka daripada apa yang Allah haramkan daripada zina, liwat, mendedahkan aurat dan seumpamanya, itu lebih bersih bagi mereka.",
-    "Sesungguhnya Allah Maha Mengetahui apa yang mereka lakukan dalam apa yang Dia perintahkan dan larang mereka."
+    "Katakanlah, wahai Nabi, kepada orang-orang beriman supaya menundukkan pandangan mereka daripada apa yang tidak halal bagi mereka daripada perempuan dan aurat, dan memelihara kemaluan mereka daripada apa yang Allah haramkan daripada zina, liwat, mendedahkan aurat dan seumpamanya, itu lebih bersih (lahum).",
+    "(inna Allaha khabirun bima yasna'una) dalam apa yang Dia perintahkan dan larang mereka."
    ],
-   "text": "Katakanlah, wahai Nabi, kepada orang-orang beriman supaya menundukkan pandangan mereka daripada apa yang tidak halal bagi mereka daripada perempuan dan aurat, dan memelihara kemaluan mereka daripada apa yang Allah haramkan daripada zina, liwat, mendedahkan aurat dan seumpamanya, itu lebih bersih bagi mereka. Sesungguhnya Allah Maha Mengetahui apa yang mereka lakukan dalam apa yang Dia perintahkan dan larang mereka.",
+   "text": "Katakanlah, wahai Nabi, kepada orang-orang beriman supaya menundukkan pandangan mereka daripada apa yang tidak halal bagi mereka daripada perempuan dan aurat, dan memelihara kemaluan mereka daripada apa yang Allah haramkan daripada zina, liwat, mendedahkan aurat dan seumpamanya, itu lebih bersih (lahum). (inna Allaha khabirun bima yasna'una) dalam apa yang Dia perintahkan dan larang mereka.",
    "backSentences": [
-    "Say, O Prophet, to the believers to lower their gaze from what is not lawful for them of women and private parts, and guard their private parts from what Allah forbade of adultery, sodomy, exposing private parts and the like; that is purer for them.",
-    "Allah is Aware of what they do in what He commands and forbids them."
+    "Say, O Prophet, to the believers to lower their gaze from what is not lawful for them of women and private parts, and guard their private parts from what Allah forbade of adultery, sodomy, exposing private parts and the like; that is purer (lahum).",
+    "(inna Allaha khabirun bima yasna'una) in what He commands and forbids them."
    ],
-   "backTranslation": "Say, O Prophet, to the believers to lower their gaze from what is not lawful for them of women and private parts, and guard their private parts from what Allah forbade of adultery, sodomy, exposing private parts and the like; that is purer for them. Allah is Aware of what they do in what He commands and forbids them.",
+   "backTranslation": "Say, O Prophet, to the believers to lower their gaze from what is not lawful for them of women and private parts, and guard their private parts from what Allah forbade of adultery, sodomy, exposing private parts and the like; that is purer (lahum). (inna Allaha khabirun bima yasna'una) in what He commands and forbids them.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -18398,7 +18398,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "24:30",
+     "ar": "لهم"
+    },
+    {
+     "ref": "24:30",
+     "ar": "إن الله خبير بما يصنعون"
+    }
+   ]
   },
   {
    "id": "quran:24:31",
@@ -19627,17 +19637,17 @@
    "id": "quran:25:20",
    "ar": "وما أرسلنا قبلك - أيها الرسول - أحدًا مِن رسلنا إلا كانوا بشرًا، يأكلون الطعام، ويمشون في الأسواق. وجعلنا بعضكم- أيها الناس- لبعض ابتلاء واختبارًا بالهدى والضلال، والغنى والفقر، والصحة والمرض، هل تصبرون، فتقوموا بما أوجبه الله عليكم، وتشكروا له، فيثيبكم مولاكم، أو لا تصبرون فتستحقوا العقوبة؟ وكان ربك - أيها الرسول - بصيرًا بمن يجزع أو يصبر، وبمن يكفر أو يشكر.",
    "sentences": [
-    "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan makanan dan berjalan di pasar-pasar.",
-    "Dan Kami menjadikan sebahagian kamu, wahai manusia, ujian dan cubaan bagi sebahagian yang lain dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman?",
+    "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan (at-ta'ama wayamshuna fi l-'aswaqi).",
+    "(waja'alna ba'dakum), wahai manusia, ujian dan cubaan bagi sebahagian yang lain dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman?",
     "Dan Tuhanmu, wahai Rasul, Maha Melihat siapa yang berkeluh kesah atau bersabar, dan siapa yang kufur atau bersyukur."
    ],
-   "text": "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan makanan dan berjalan di pasar-pasar. Dan Kami menjadikan sebahagian kamu, wahai manusia, ujian dan cubaan bagi sebahagian yang lain dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman? Dan Tuhanmu, wahai Rasul, Maha Melihat siapa yang berkeluh kesah atau bersabar, dan siapa yang kufur atau bersyukur.",
+   "text": "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan (at-ta'ama wayamshuna fi l-'aswaqi). (waja'alna ba'dakum), wahai manusia, ujian dan cubaan bagi sebahagian yang lain dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman? Dan Tuhanmu, wahai Rasul, Maha Melihat siapa yang berkeluh kesah atau bersabar, dan siapa yang kufur atau bersyukur.",
    "backSentences": [
-    "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate food and walked in the markets.",
-    "And We made some of you, O people, a trial and test for others with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment?",
+    "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate (at-ta'ama wayamshuna fi l-'aswaqi).",
+    "(waja'alna ba'dakum), O people, a trial and test for others with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment?",
     "And your Lord, O Messenger, is Ever Seeing of who is impatient or patient, and who disbelieves or gives thanks."
    ],
-   "backTranslation": "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate food and walked in the markets. And We made some of you, O people, a trial and test for others with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment? And your Lord, O Messenger, is Ever Seeing of who is impatient or patient, and who disbelieves or gives thanks.",
+   "backTranslation": "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate (at-ta'ama wayamshuna fi l-'aswaqi). (waja'alna ba'dakum), O people, a trial and test for others with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment? And your Lord, O Messenger, is Ever Seeing of who is impatient or patient, and who disbelieves or gives thanks.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
@@ -19647,7 +19657,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "25:20",
+     "ar": "الطعام، ويمشون في الأسواق"
+    },
+    {
+     "ref": "25:20",
+     "ar": "وجعلنا بعضكم"
+    }
+   ]
   },
   {
    "id": "quran:25:21",
@@ -29780,16 +29800,16 @@
    "ar": "فلما جاء محمد هؤلاء القوم نذيرًا لهم، قالوا: هلا أوتي هذا الذي أُرسل إلينا مثل ما أوتي موسى من معجزات حسية، وكتابٍ نزل جملة واحدة! قل -أيها الرسول- لهم: أولم يكفر اليهود بما أوتي موسى من قبل؟ قالوا: في التوراة والقرآن سحران تعاونا في سحرهما، وقالوا: نحن بكل منهما كافرون.",
    "sentences": [
     "Maka apabila Muhammad datang kepada kaum ini sebagai pemberi amaran kepada mereka, mereka berkata: Mengapa orang yang diutus kepada kami ini tidak diberi seperti apa yang diberikan kepada Musa daripada mukjizat yang boleh dirasai dan sebuah kitab yang turun sekali gus.",
-    "Katakanlah kepada mereka, wahai Rasul: Tidakkah orang Yahudi telah kufur kepada apa yang diberikan kepada Musa sebelum ini?",
+    "Katakanlah kepada mereka, wahai Rasul: Tidakkah orang Yahudi telah kufur (bima utiya musa min qablu)?",
     "Mereka berkata: Dalam Taurat dan al-Quran ada dua sihir yang saling membantu dalam sihir mereka, dan mereka berkata: Kami kufur kepada kedua-duanya."
    ],
-   "text": "Maka apabila Muhammad datang kepada kaum ini sebagai pemberi amaran kepada mereka, mereka berkata: Mengapa orang yang diutus kepada kami ini tidak diberi seperti apa yang diberikan kepada Musa daripada mukjizat yang boleh dirasai dan sebuah kitab yang turun sekali gus. Katakanlah kepada mereka, wahai Rasul: Tidakkah orang Yahudi telah kufur kepada apa yang diberikan kepada Musa sebelum ini? Mereka berkata: Dalam Taurat dan al-Quran ada dua sihir yang saling membantu dalam sihir mereka, dan mereka berkata: Kami kufur kepada kedua-duanya.",
+   "text": "Maka apabila Muhammad datang kepada kaum ini sebagai pemberi amaran kepada mereka, mereka berkata: Mengapa orang yang diutus kepada kami ini tidak diberi seperti apa yang diberikan kepada Musa daripada mukjizat yang boleh dirasai dan sebuah kitab yang turun sekali gus. Katakanlah kepada mereka, wahai Rasul: Tidakkah orang Yahudi telah kufur (bima utiya musa min qablu)? Mereka berkata: Dalam Taurat dan al-Quran ada dua sihir yang saling membantu dalam sihir mereka, dan mereka berkata: Kami kufur kepada kedua-duanya.",
    "backSentences": [
     "So when Muhammad came to this people as a warner to them, they said: Why was this one sent to us not given the like of what Musa was given of tangible miracles and a book that came down all at once.",
-    "Say to them, O Messenger: Did the Jews not disbelieve in what Musa was given before?",
+    "Say to them, O Messenger: Did the Jews not disbelieve (bima utiya musa min qablu)?",
     "They said: In the Torah and the Quran are two magics that supported one another in their magic, and they said: We disbelieve in both."
    ],
-   "backTranslation": "So when Muhammad came to this people as a warner to them, they said: Why was this one sent to us not given the like of what Musa was given of tangible miracles and a book that came down all at once. Say to them, O Messenger: Did the Jews not disbelieve in what Musa was given before? They said: In the Torah and the Quran are two magics that supported one another in their magic, and they said: We disbelieve in both.",
+   "backTranslation": "So when Muhammad came to this people as a warner to them, they said: Why was this one sent to us not given the like of what Musa was given of tangible miracles and a book that came down all at once. Say to them, O Messenger: Did the Jews not disbelieve (bima utiya musa min qablu)? They said: In the Torah and the Quran are two magics that supported one another in their magic, and they said: We disbelieve in both.",
    "glossaryTerms": [
     "m.musa",
     "m.quran",
@@ -29798,7 +29818,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "28:48",
+     "ar": "بما أوتي موسى من قبل"
+    }
+   ]
   },
   {
    "id": "quran:28:49",
@@ -37587,22 +37613,33 @@
    "id": "quran:34:32",
    "ar": "قال الرؤساء للذين استُضعِفوا: أنحن منعناكم من الهدى بعد إذ جاءكم؟ بل كنتم مجرمين إذ دخلتم في الكفر بإرادتكم مختارين.",
    "sentences": [
-    "Para pemimpin berkata kepada orang-orang yang dianggap lemah: Adakah kami yang menghalang kamu daripada petunjuk selepas ia datang kepada kamu?",
-    "Bahkan kamu orang-orang yang berdosa apabila kamu memasuki kekufuran dengan kehendak kamu sendiri secara memilih."
+    "Para pemimpin berkata kepada orang-orang yang dianggap lemah: Adakah kami yang menghalang kamu daripada (al-huda ba'da idh ja'akum)?",
+    "(bal kuntum mujrimina) apabila kamu memasuki kekufuran dengan kehendak kamu sendiri secara memilih."
    ],
-   "text": "Para pemimpin berkata kepada orang-orang yang dianggap lemah: Adakah kami yang menghalang kamu daripada petunjuk selepas ia datang kepada kamu? Bahkan kamu orang-orang yang berdosa apabila kamu memasuki kekufuran dengan kehendak kamu sendiri secara memilih.",
+   "text": "Para pemimpin berkata kepada orang-orang yang dianggap lemah: Adakah kami yang menghalang kamu daripada (al-huda ba'da idh ja'akum)? (bal kuntum mujrimina) apabila kamu memasuki kekufuran dengan kehendak kamu sendiri secara memilih.",
    "backSentences": [
-    "The leaders said to those regarded as weak: did we bar you from guidance after it came to you?",
-    "Rather you were criminals when you entered into disbelief by your own will, choosing."
+    "The leaders said to those regarded as weak: did we bar you from (al-huda ba'da idh ja'akum)?",
+    "(bal kuntum mujrimina) when you entered into disbelief by your own will, choosing."
    ],
-   "backTranslation": "The leaders said to those regarded as weak: did we bar you from guidance after it came to you? Rather you were criminals when you entered into disbelief by your own will, choosing.",
-   "glossaryTerms": [
-    "m.huda"
-   ],
+   "backTranslation": "The leaders said to those regarded as weak: did we bar you from (al-huda ba'da idh ja'akum)? (bal kuntum mujrimina) when you entered into disbelief by your own will, choosing.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "34:32",
+     "ar": "الهدى بعد إذ جاءكم"
+    },
+    {
+     "ref": "34:32",
+     "ar": "بل كنتم مجرمين"
+    }
+   ],
+   "termExceptions": {
+    "m.huda": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:34:33",
@@ -50154,19 +50191,19 @@
    "id": "quran:40:61",
    "ar": "الله وحده هو الذي جعل لكم الليل؛ لتسكنوا فيه، وتحققوا راحتكم، والنهار مضيئًا؛ لتُصَرِّفوا فيه أمور معاشكم. إن الله لذو فضل عظيم على الناس، ولكن أكثرهم لا يشكرون له بالطاعة وإخلاص العبادة.",
    "sentences": [
-    "Allah sahajalah yang menjadikan malam untuk kamu;",
-    "supaya kamu berehat padanya dan memperoleh ketenangan kamu, dan siang yang terang;",
+    "Allah sahajalah (alladhi ja'ala lakumu l-layla);",
+    "(litaskunu fihi) dan memperoleh ketenangan kamu, dan siang yang terang;",
     "supaya kamu menguruskan padanya urusan kehidupan kamu.",
     "Sesungguhnya Allah benar-benar memiliki kurnia yang besar ke atas manusia, tetapi kebanyakan mereka tidak bersyukur kepada-Nya dengan ketaatan dan mengikhlaskan ibadah."
    ],
-   "text": "Allah sahajalah yang menjadikan malam untuk kamu; supaya kamu berehat padanya dan memperoleh ketenangan kamu, dan siang yang terang; supaya kamu menguruskan padanya urusan kehidupan kamu. Sesungguhnya Allah benar-benar memiliki kurnia yang besar ke atas manusia, tetapi kebanyakan mereka tidak bersyukur kepada-Nya dengan ketaatan dan mengikhlaskan ibadah.",
+   "text": "Allah sahajalah (alladhi ja'ala lakumu l-layla); (litaskunu fihi) dan memperoleh ketenangan kamu, dan siang yang terang; supaya kamu menguruskan padanya urusan kehidupan kamu. Sesungguhnya Allah benar-benar memiliki kurnia yang besar ke atas manusia, tetapi kebanyakan mereka tidak bersyukur kepada-Nya dengan ketaatan dan mengikhlaskan ibadah.",
    "backSentences": [
-    "Allah alone is the One who made the night for you;",
-    "so that you rest in it and attain your repose, and the day bright;",
+    "Allah alone is (alladhi ja'ala lakumu l-layla);",
+    "(litaskunu fihi) and attain your repose, and the day bright;",
     "so that you manage in it the affairs of your livelihood.",
     "Indeed Allah has great bounty upon people, but most of them do not thank Him with obedience and sincerity of worship."
    ],
-   "backTranslation": "Allah alone is the One who made the night for you; so that you rest in it and attain your repose, and the day bright; so that you manage in it the affairs of your livelihood. Indeed Allah has great bounty upon people, but most of them do not thank Him with obedience and sincerity of worship.",
+   "backTranslation": "Allah alone is (alladhi ja'ala lakumu l-layla); (litaskunu fihi) and attain your repose, and the day bright; so that you manage in it the affairs of your livelihood. Indeed Allah has great bounty upon people, but most of them do not thank Him with obedience and sincerity of worship.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -50174,7 +50211,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "40:61",
+     "ar": "الذي جعل لكم الليل"
+    },
+    {
+     "ref": "40:61",
+     "ar": "لتسكنوا فيه"
+    }
+   ]
   },
   {
    "id": "quran:40:62",
@@ -52453,17 +52500,17 @@
    "id": "quran:42:21",
    "ar": "بل ألهؤلاء المشركين بالله شركاء في شركهم وضلالتهم، ابتدعوا لهم من الدين والشرك ما لم يأذن به الله؟ ولولا قضاء الله وقدره بإمهالهم، وأن لا يعجل لهم العذاب في الدنيا، لقضي بينهم بتعجيل العذاب لهم. وإن الكافرين بالله لهم يوم القيامة عذاب مؤلم موجع.",
    "sentences": [
-    "Bahkan adakah bagi orang-orang musyrik ini sekutu-sekutu dalam syirik dan kesesatan mereka, yang mengada-adakan untuk mereka agama dan syirik yang tidak diizinkan oleh Allah?",
-    "Dan kalaulah tidak kerana ketetapan dan takdir Allah untuk memberi mereka tempoh, dan tidak menyegerakan azab untuk mereka di dunia, nescaya diputuskan di antara mereka dengan menyegerakan azab untuk mereka.",
+    "Bahkan adakah bagi orang-orang musyrik ini sekutu-sekutu dalam syirik dan kesesatan mereka, yang mengada-adakan untuk mereka agama dan syirik (ma lam ya'dhan bihi Allahu)?",
+    "(walawla) ketetapan dan takdir Allah untuk memberi mereka tempoh, dan tidak menyegerakan azab untuk mereka di dunia, nescaya diputuskan di antara mereka dengan menyegerakan azab untuk mereka.",
     "Dan sesungguhnya orang-orang kafir kepada Allah, bagi mereka pada Hari Kiamat azab yang pedih lagi menyakitkan."
    ],
-   "text": "Bahkan adakah bagi orang-orang musyrik ini sekutu-sekutu dalam syirik dan kesesatan mereka, yang mengada-adakan untuk mereka agama dan syirik yang tidak diizinkan oleh Allah? Dan kalaulah tidak kerana ketetapan dan takdir Allah untuk memberi mereka tempoh, dan tidak menyegerakan azab untuk mereka di dunia, nescaya diputuskan di antara mereka dengan menyegerakan azab untuk mereka. Dan sesungguhnya orang-orang kafir kepada Allah, bagi mereka pada Hari Kiamat azab yang pedih lagi menyakitkan.",
+   "text": "Bahkan adakah bagi orang-orang musyrik ini sekutu-sekutu dalam syirik dan kesesatan mereka, yang mengada-adakan untuk mereka agama dan syirik (ma lam ya'dhan bihi Allahu)? (walawla) ketetapan dan takdir Allah untuk memberi mereka tempoh, dan tidak menyegerakan azab untuk mereka di dunia, nescaya diputuskan di antara mereka dengan menyegerakan azab untuk mereka. Dan sesungguhnya orang-orang kafir kepada Allah, bagi mereka pada Hari Kiamat azab yang pedih lagi menyakitkan.",
    "backSentences": [
-    "Rather, do these polytheists have partners in their associating others with Allah and their misguidance, who invented for them of religion and shirk what Allah did not permit?",
-    "And had it not been for Allah's decree and destiny to give them respite, and not to hasten the punishment for them in the world, it would have been decided between them by hastening the punishment for them.",
+    "Rather, do these polytheists have partners in their associating others with Allah and their misguidance, who invented for them of religion and shirk (ma lam ya'dhan bihi Allahu)?",
+    "(walawla) Allah's decree and destiny to give them respite, and not to hasten the punishment for them in the world, it would have been decided between them by hastening the punishment for them.",
     "And indeed the disbelievers in Allah, for them on the Day of Resurrection is a painful, afflicting punishment."
    ],
-   "backTranslation": "Rather, do these polytheists have partners in their associating others with Allah and their misguidance, who invented for them of religion and shirk what Allah did not permit? And had it not been for Allah's decree and destiny to give them respite, and not to hasten the punishment for them in the world, it would have been decided between them by hastening the punishment for them. And indeed the disbelievers in Allah, for them on the Day of Resurrection is a painful, afflicting punishment.",
+   "backTranslation": "Rather, do these polytheists have partners in their associating others with Allah and their misguidance, who invented for them of religion and shirk (ma lam ya'dhan bihi Allahu)? (walawla) Allah's decree and destiny to give them respite, and not to hasten the punishment for them in the world, it would have been decided between them by hastening the punishment for them. And indeed the disbelievers in Allah, for them on the Day of Resurrection is a painful, afflicting punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -52475,7 +52522,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "42:21",
+     "ar": "ما لم يأذن به الله"
+    },
+    {
+     "ref": "42:21",
+     "ar": "ولولا"
+    }
+   ]
   },
   {
    "id": "quran:42:22",
@@ -60230,15 +60287,15 @@
    "id": "quran:49:16",
    "ar": "قل -أيها النبي- لهؤلاء الأعراب: أتُخَبِّرون الله بدينكم وبما في ضمائركم، والله يعلم ما في السموات وما في الأرض؟ والله بكل شيء عليم، لا يخفى عليه ما في قلوبكم من الإيمان أو الكفر، والبر أو الفجور.",
    "sentences": [
-    "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan Allah mengetahui apa yang ada di langit dan apa yang ada di bumi?",
-    "Dan Allah Maha Mengetahui segala sesuatu, tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan."
+    "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan Allah mengetahui apa yang ada di langit (wama fi l-'ardi)?",
+    "(wallahu bikulli shay'in 'alimun), tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan."
    ],
-   "text": "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan Allah mengetahui apa yang ada di langit dan apa yang ada di bumi? Dan Allah Maha Mengetahui segala sesuatu, tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan.",
+   "text": "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan Allah mengetahui apa yang ada di langit (wama fi l-'ardi)? (wallahu bikulli shay'in 'alimun), tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan.",
    "backSentences": [
-    "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens and what is in the earth?",
-    "And Allah knows everything; there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness."
+    "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens (wama fi l-'ardi)?",
+    "(wallahu bikulli shay'in 'alimun); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness."
    ],
-   "backTranslation": "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens and what is in the earth? And Allah knows everything; there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness.",
+   "backTranslation": "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens (wama fi l-'ardi)? (wallahu bikulli shay'in 'alimun); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60247,7 +60304,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "49:16",
+     "ar": "وما في الأرض"
+    },
+    {
+     "ref": "49:16",
+     "ar": "والله بكل شيء عليم"
+    }
+   ]
   },
   {
    "id": "quran:49:17",
@@ -64476,15 +64543,15 @@
    "id": "quran:53:31",
    "ar": "ولله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
    "sentences": [
-    "Dan milik Allah Subhanahu wa Ta'ala kerajaan apa yang ada di langit dan apa yang ada di bumi;",
-    "supaya Dia membalas orang-orang yang berbuat jahat dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; sesungguhnya Tuhanmu Maha Luas keampunan-Nya; Dia lebih mengetahui keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika kamu masih janin di dalam perut ibu-ibu kamu; maka janganlah kamu menyucikan diri kamu dengan memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya."
+    "Dan milik Allah Subhanahu wa Ta'ala kerajaan apa yang ada di langit (wama fi l-'ardi);",
+    "(liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; sesungguhnya Tuhanmu Maha Luas keampunan-Nya; Dia lebih mengetahui keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika kamu masih janin di dalam perut ibu-ibu kamu; maka janganlah kamu menyucikan diri kamu dengan memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya."
    ],
-   "text": "Dan milik Allah Subhanahu wa Ta'ala kerajaan apa yang ada di langit dan apa yang ada di bumi; supaya Dia membalas orang-orang yang berbuat jahat dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; sesungguhnya Tuhanmu Maha Luas keampunan-Nya; Dia lebih mengetahui keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika kamu masih janin di dalam perut ibu-ibu kamu; maka janganlah kamu menyucikan diri kamu dengan memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya.",
+   "text": "Dan milik Allah Subhanahu wa Ta'ala kerajaan apa yang ada di langit (wama fi l-'ardi); (liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; sesungguhnya Tuhanmu Maha Luas keampunan-Nya; Dia lebih mengetahui keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika kamu masih janin di dalam perut ibu-ibu kamu; maka janganlah kamu menyucikan diri kamu dengan memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya.",
    "backSentences": [
-    "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens and what is in the earth;",
-    "so that He may recompense those who did evil with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; indeed your Lord is vast in forgiveness; He knows best your states when He created your father Adam from dust, and when you were embryos in the wombs of your mothers; so do not claim purity for yourselves, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
+    "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wama fi l-'ardi);",
+    "(liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; indeed your Lord is vast in forgiveness; He knows best your states when He created your father Adam from dust, and when you were embryos in the wombs of your mothers; so do not claim purity for yourselves, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
    ],
-   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens and what is in the earth; so that He may recompense those who did evil with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; indeed your Lord is vast in forgiveness; He knows best your states when He created your father Adam from dust, and when you were embryos in the wombs of your mothers; so do not claim purity for yourselves, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wama fi l-'ardi); (liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; indeed your Lord is vast in forgiveness; He knows best your states when He created your father Adam from dust, and when you were embryos in the wombs of your mothers; so do not claim purity for yourselves, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -64495,7 +64562,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "53:31",
+     "ar": "وما في الأرض"
+    },
+    {
+     "ref": "53:31",
+     "ar": "ليجزي الذين أساءوا"
+    }
+   ]
   },
   {
    "id": "quran:53:32",
@@ -71781,19 +71858,19 @@
    "id": "quran:61:5",
    "ar": "واذكر لقومك -أيها الرسول- حين قال نبي الله موسى عليه السلام لقومه: لِمَ تؤذونني بالقول والفعل، وأنتم تعلمون أني رسول الله إليكم؟ فلما عدلوا عن الحق مع علمهم به، وأصرُّوا على ذلك، صرف الله قلوبهم عن قَبول الهداية؛ عقوبة لهم على زيغهم الذي اختاروه لأنفسهم. والله لا يهدي القوم الخارجين عن الطاعة ومنهاج الحق.",
    "sentences": [
-    "Dan ingatkanlah kepada kaummu, wahai Rasul, ketika Nabi Allah Musa alaihissalam berkata kepada kaumnya: Mengapa kamu menyakitiku dengan perkataan dan perbuatan, sedangkan kamu mengetahui bahawa sesungguhnya aku Rasul Allah kepada kamu?",
-    "Maka apabila mereka berpaling daripada kebenaran walaupun mereka mengetahuinya, dan berkeras di atasnya, Allah memalingkan hati mereka daripada menerima hidayah;",
+    "Dan ingatkanlah kepada kaummu, wahai Rasul, ketika Nabi Allah Musa alaihissalam berkata kepada kaumnya: Mengapa kamu menyakitiku dengan perkataan dan perbuatan, sedangkan kamu (ta'lamuna anni rasulu Allahi ilaykum)?",
+    "(falamma) mereka berpaling daripada kebenaran walaupun mereka mengetahuinya, dan berkeras di atasnya, Allah memalingkan hati mereka daripada menerima hidayah;",
     "sebagai hukuman bagi mereka atas penyelewengan yang mereka pilih untuk diri mereka sendiri.",
     "Dan Allah tidak memberi hidayah kepada kaum yang keluar daripada ketaatan dan jalan kebenaran."
    ],
-   "text": "Dan ingatkanlah kepada kaummu, wahai Rasul, ketika Nabi Allah Musa alaihissalam berkata kepada kaumnya: Mengapa kamu menyakitiku dengan perkataan dan perbuatan, sedangkan kamu mengetahui bahawa sesungguhnya aku Rasul Allah kepada kamu? Maka apabila mereka berpaling daripada kebenaran walaupun mereka mengetahuinya, dan berkeras di atasnya, Allah memalingkan hati mereka daripada menerima hidayah; sebagai hukuman bagi mereka atas penyelewengan yang mereka pilih untuk diri mereka sendiri. Dan Allah tidak memberi hidayah kepada kaum yang keluar daripada ketaatan dan jalan kebenaran.",
+   "text": "Dan ingatkanlah kepada kaummu, wahai Rasul, ketika Nabi Allah Musa alaihissalam berkata kepada kaumnya: Mengapa kamu menyakitiku dengan perkataan dan perbuatan, sedangkan kamu (ta'lamuna anni rasulu Allahi ilaykum)? (falamma) mereka berpaling daripada kebenaran walaupun mereka mengetahuinya, dan berkeras di atasnya, Allah memalingkan hati mereka daripada menerima hidayah; sebagai hukuman bagi mereka atas penyelewengan yang mereka pilih untuk diri mereka sendiri. Dan Allah tidak memberi hidayah kepada kaum yang keluar daripada ketaatan dan jalan kebenaran.",
    "backSentences": [
-    "And mention to your people, O Messenger, when the Prophet of Allah Musa, peace be upon him, said to his people: Why do you harm me by word and deed, when you know that I am the Messenger of Allah to you?",
-    "So when they turned from the truth despite knowing it and persisted in that, Allah turned their hearts away from accepting guidance;",
+    "And mention to your people, O Messenger, when the Prophet of Allah Musa, peace be upon him, said to his people: Why do you harm me by word and deed, when (ta'lamuna anni rasulu Allahi ilaykum)?",
+    "(falamma) they turned from the truth despite knowing it and persisted in that, Allah turned their hearts away from accepting guidance;",
     "as a punishment for them for their deviation, which they chose for themselves.",
     "And Allah does not guide the people who depart from obedience and the way of truth."
    ],
-   "backTranslation": "And mention to your people, O Messenger, when the Prophet of Allah Musa, peace be upon him, said to his people: Why do you harm me by word and deed, when you know that I am the Messenger of Allah to you? So when they turned from the truth despite knowing it and persisted in that, Allah turned their hearts away from accepting guidance; as a punishment for them for their deviation, which they chose for themselves. And Allah does not guide the people who depart from obedience and the way of truth.",
+   "backTranslation": "And mention to your people, O Messenger, when the Prophet of Allah Musa, peace be upon him, said to his people: Why do you harm me by word and deed, when (ta'lamuna anni rasulu Allahi ilaykum)? (falamma) they turned from the truth despite knowing it and persisted in that, Allah turned their hearts away from accepting guidance; as a punishment for them for their deviation, which they chose for themselves. And Allah does not guide the people who depart from obedience and the way of truth.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -71803,7 +71880,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "61:5",
+     "ar": "تعلمون أني رسول الله إليكم"
+    },
+    {
+     "ref": "61:5",
+     "ar": "فلما"
+    }
+   ]
   },
   {
    "id": "quran:61:6",
@@ -73895,24 +73982,24 @@
    "ar": "أغَفَل هؤلاء الكافرون، ولم ينظروا إلى الطير فوقهم، باسطات أجنحتها عند طيرانها في الهواء، ويضممنها إلى جُنوبها أحيانًا؟ ما يحفظها من الوقوع عند ذلك إلا الرحمن. إنه بكل شيء بصير لا يُرى في خلقه نقص ولا تفاوت. بل مَن هذا الذي هو في زعمكم- أيها الكافرون- حزب لكم ينصركم من غير الرحمن، إن أراد بكم سوءًا؟ ما الكافرون في زعمهم هذا إلا في خداع وضلال من الشيطان. بل مَن هذا الرازق المزعوم الذي يرزقكم إن أمسك الله رزقه ومنعه عنكم؟ بل استمر الكافرون في طغيانهم وضلالهم في معاندة واستكبار ونفور عن الحق، لا يسمعون له، ولا يتبعونه.",
    "sentences": [
     "Adakah orang-orang kafir itu lalai dan tidak memerhatikan burung-burung di atas mereka, yang mengembangkan sayapnya ketika terbang di udara, dan kadang-kadang menguncupkannya ke rusuknya?",
-    "Tiada yang menahannya daripada jatuh ketika itu melainkan Yang Maha Pemurah.",
-    "Sesungguhnya Dia Maha Melihat segala sesuatu; tidak terlihat dalam ciptaan-Nya sebarang kekurangan atau ketidakseimbangan.",
+    "Tiada yang menahannya daripada jatuh ketika itu (illa r-rahmanu).",
+    "(innahu bikulli shay'in basirun); tidak terlihat dalam ciptaan-Nya sebarang kekurangan atau ketidakseimbangan.",
     "Bahkan siapakah dia ini yang pada sangkaan kamu, wahai orang-orang kafir, merupakan pasukan bagi kamu yang menolong kamu selain Yang Maha Pemurah, jika Dia menghendaki keburukan menimpa kamu?",
     "Orang-orang kafir itu dalam sangkaan mereka ini tidak lain hanyalah berada dalam tipu daya dan kesesatan daripada syaitan.",
     "Bahkan siapakah pemberi rezeki yang didakwa ini, yang memberi rezeki kepada kamu jika Allah menahan dan menghalang rezeki-Nya daripada kamu?",
     "Bahkan orang-orang kafir itu terus-menerus dalam kezaliman dan kesesatan mereka, dalam penentangan, kesombongan dan keengganan terhadap kebenaran; mereka tidak mendengarnya dan tidak mengikutinya."
    ],
-   "text": "Adakah orang-orang kafir itu lalai dan tidak memerhatikan burung-burung di atas mereka, yang mengembangkan sayapnya ketika terbang di udara, dan kadang-kadang menguncupkannya ke rusuknya? Tiada yang menahannya daripada jatuh ketika itu melainkan Yang Maha Pemurah. Sesungguhnya Dia Maha Melihat segala sesuatu; tidak terlihat dalam ciptaan-Nya sebarang kekurangan atau ketidakseimbangan. Bahkan siapakah dia ini yang pada sangkaan kamu, wahai orang-orang kafir, merupakan pasukan bagi kamu yang menolong kamu selain Yang Maha Pemurah, jika Dia menghendaki keburukan menimpa kamu? Orang-orang kafir itu dalam sangkaan mereka ini tidak lain hanyalah berada dalam tipu daya dan kesesatan daripada syaitan. Bahkan siapakah pemberi rezeki yang didakwa ini, yang memberi rezeki kepada kamu jika Allah menahan dan menghalang rezeki-Nya daripada kamu? Bahkan orang-orang kafir itu terus-menerus dalam kezaliman dan kesesatan mereka, dalam penentangan, kesombongan dan keengganan terhadap kebenaran; mereka tidak mendengarnya dan tidak mengikutinya.",
+   "text": "Adakah orang-orang kafir itu lalai dan tidak memerhatikan burung-burung di atas mereka, yang mengembangkan sayapnya ketika terbang di udara, dan kadang-kadang menguncupkannya ke rusuknya? Tiada yang menahannya daripada jatuh ketika itu (illa r-rahmanu). (innahu bikulli shay'in basirun); tidak terlihat dalam ciptaan-Nya sebarang kekurangan atau ketidakseimbangan. Bahkan siapakah dia ini yang pada sangkaan kamu, wahai orang-orang kafir, merupakan pasukan bagi kamu yang menolong kamu selain Yang Maha Pemurah, jika Dia menghendaki keburukan menimpa kamu? Orang-orang kafir itu dalam sangkaan mereka ini tidak lain hanyalah berada dalam tipu daya dan kesesatan daripada syaitan. Bahkan siapakah pemberi rezeki yang didakwa ini, yang memberi rezeki kepada kamu jika Allah menahan dan menghalang rezeki-Nya daripada kamu? Bahkan orang-orang kafir itu terus-menerus dalam kezaliman dan kesesatan mereka, dalam penentangan, kesombongan dan keengganan terhadap kebenaran; mereka tidak mendengarnya dan tidak mengikutinya.",
    "backSentences": [
     "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides?",
-    "Nothing holds them from falling then except the Most Merciful.",
-    "He sees all things; no flaw or discrepancy is seen in His creation.",
+    "Nothing holds them from falling then (illa r-rahmanu).",
+    "(innahu bikulli shay'in basirun); no flaw or discrepancy is seen in His creation.",
     "Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you?",
     "The disbelievers in this claim of theirs are only in delusion and misguidance from Satan.",
     "Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you?",
     "Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it."
    ],
-   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then except the Most Merciful. He sees all things; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
+   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then (illa r-rahmanu). (innahu bikulli shay'in basirun); no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -73921,7 +74008,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "67:19",
+     "ar": "إلا الرحمن"
+    },
+    {
+     "ref": "67:19",
+     "ar": "إنه بكل شيء بصير"
+    }
+   ]
   },
   {
    "id": "quran:67:20",
