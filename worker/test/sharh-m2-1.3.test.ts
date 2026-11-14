@@ -1,0 +1,284 @@
+// Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49 (ب)): the tools of «معناه», HadeethEnc's Arabic explanation
+// and benefits translated by method 2 (CLAUDE.md §1) for the hadiths the app shows by itself, in the 23 reviewed
+// languages. No translation here: the scope, the row, the checker and the glossary.
+//   - the scope (scripts/translate/sharh-scope.mjs): each set read from the app's own file; the 23 languages, never the
+//     eight drafts nor Arabic; a hadith with a human explanation in a language is never in its scope; no weak hadith;
+//   - the checker (scripts/translate/sharh-check.mjs checkSharhRow), every rule with a case that must fail: the Arabic
+//     byte for byte and in scope; sentences, breaks and length; the script; the glossary; the hadith's own words kept in
+//     Arabic in quotation marks (quoted, and an unquoted run); a quoted ayah by its human translation (whole) or its
+//     transliteration (part); another hadith kept with its HadeethEnc number; any other long quote declared; the
+//     exclamation mark (a verbatim human quote exempt, decisions-1.3 #47); the back-translation; the machine label;
+//   - the file (checkSharh): order, duplicates, a row left out only with a reason (decision 37);
+//   - the glossaries: a sharh section in the 23, every term a draft, every witness true of HadeethEnc's rows.
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+// @ts-expect-error a plain .mjs script
+import { withoutHumanQuotes } from '../../scripts/translate/check.mjs'
+// @ts-expect-error a plain .mjs script
+import { analyse, checkSharh, checkSharhRow, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
+// @ts-expect-error a plain .mjs script
+import { hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
+// @ts-expect-error a plain .mjs script
+import { buildRow } from '../../scripts/translate/sharh-m2.mjs'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const DATA = fs.existsSync(path.join(ROOT, 'data/processed/hadith.jsonl')) && fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
+const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'))
+type Any = Record<string, any>
+const T = 900_000
+
+// A made-up hadith and explanation (not source texts), with a real ayah (112:1) and the real words of HadeethEnc 3018.
+const ID = '999999'
+const HADITH = 'عن رجل قال: قال النبي صلى الله عليه وسلم: «من صلى الصبح في جماعة كان في حفظ الله حتى يمسي».'
+const SHARH = [
+  'يخبر النبي صلى الله عليه وسلم أن من صلى الصبح في جماعة كان في حفظ الله حتى يمسي.',
+  'وقوله: «في حفظ الله» أي: في رعايته وعنايته.',
+  'والصلاة في الجماعة لها أجر عظيم، قال تعالى: {قُلْ هُوَ اللَّهُ أَحَدٌ}.',
+].join(' ')
+const KEPT1 = 'من صلى الصبح في جماعة كان في حفظ الله حتى يمسي'
+const KEPT2 = 'في حفظ الله'
+const HUMAN = 'Say, He is Allah, One.'
+const EN = [`The Prophet ﷺ tells that «${KEPT1}».`, `His words «${KEPT2}» mean: in His care and protection.`, `Prayer in congregation has a great reward; the Almighty said: “${HUMAN}” [112:1].`]
+const BACK = [`The Prophet ﷺ tells that «${KEPT1}» (kept in Arabic).`, `His words «${KEPT2}» (kept in Arabic) mean: in His care and protection.`, `Prayer in congregation has a great reward; the Almighty said: "${HUMAN}" [112:1].`]
+const AYAH_WHOLE = { ar: 'قُلْ هُوَ اللَّهُ أَحَدٌ', sura: 112, aya: 1, whole: true, sourceKey: 'sahih_international', source: 'test', text: HUMAN }
+
+function ctxFor(lang: string, ar: Any = { explanation: SHARH, hints: ['فضل صلاة الصبح في جماعة.'] }, meanings: Record<string, string> = { '112:1': `${HUMAN} And …` }) {
+  const row = { id: ID, lang: 'ar', version: 'v1.7.0', hadeeth: HADITH, ...ar }
+  return {
+    gl: read(`scripts/translate/glossary/${lang}.json`),
+    ar: (id: string) => (id === ID ? row : null),
+    scope: new Map([[ID, ['sharh', 'benefits']]]),
+    items: [{ id: ID, fields: ['sharh', 'benefits'], textShown: false }],
+    meaning: (_l: string, q: { sura: number; aya: number }) => meanings[`${q.sura}:${q.aya}`] ?? '',
+  }
+}
+async function rowFor(lang: string, field: 'sharh' | 'benefits', s: string[], b: string[], extra: Any = {}, ctx = ctxFor(lang)) {
+  const a = ctx.ar(ID)!
+  const A = await analyse(field === 'sharh' ? a.explanation : a.hints, ID, HADITH)
+  return { ...buildRow(ID, field, a, { s, b, ...extra }, A, ctx.gl), ...(extra.raw ?? {}) } as Any
+}
+const errorsOf = async (r: Any, lang: string, ctx = ctxFor(lang)) => ((await checkSharhRow(r, lang, ctx)) as { errors: string[] }).errors
+const joined = async (r: Any, lang: string, ctx = ctxFor(lang)) => (await errorsOf(r, lang, ctx)).join('\n')
+
+describe.skipIf(!DATA)('A2: the scope, read from the app’s own files', () => {
+  it('reads each set from its file, never typed', { timeout: T }, async () => {
+    const sets = await scopeSets()
+    expect(sets.wird.ids).toEqual(expect.arrayContaining(read('web/src/v2/wird/forty.json').forty.map((x: Any) => x.id)))
+    for (const n of ['wudu', 'prayer', 'hajj']) expect(sets.lessons.ids).toEqual(expect.arrayContaining(Object.keys(read(`web/src/lessons/${n}-data.json`).hadith)))
+    expect(sets.newMuslim.ids.sort()).toEqual([...new Set([...fs.readFileSync(path.join(ROOT, 'web/src/starter/new-muslim/path.json'), 'utf8').matchAll(/hadith:(\d+)/g)].map((m) => m[1]))].sort())
+    expect(sets.starter.ids.length).toBe(new Set(Object.values(read('data/starter-stories.json').steps).flatMap((s: any) => s.stories)).size)
+    expect(sets.mawaqif.ids.length).toBe(new Set(read('data/mawaqif.json').situations.flatMap((s: Any) => s.stages.flatMap((st: Any) => st.items.map((i: Any) => i.hadith)))).size)
+    expect(sets.fasting.ids).toEqual(expect.arrayContaining(Object.values(read('data/fasting-days.json').reasons).map((r: any) => r.id)))
+    expect(sets.reminders.ids).toEqual(expect.arrayContaining(Object.values(read('data/reminders.json').hadiths).map((r: any) => r.id)))
+    expect(sets.seasons.ids).toEqual(expect.arrayContaining(read('data/calendar-events.json').events.map((e: Any) => e.hadith_id)))
+    // the day's pool: the Worker's own count, less the excluded and the long ones
+    const day = read('worker/src/config/hadith-day.json')
+    expect(sets.daily.ids.length).toBeGreaterThan(day.tier1_ar - day.exclude_seq.length - day.long_seq.length - 1)
+    expect(sets.daily.ids.length).toBeLessThanOrEqual(day.tier1_ar)
+    for (const x of read('worker/src/config/hadith-day-exclude.json').ids) expect(sets.daily.ids).not.toContain(x.id)
+  })
+
+  it('is the 23 reviewed languages: never Arabic nor the eight drafts of decision 8', { timeout: T }, async () => {
+    const langs = await sharhLangs()
+    expect(langs).toHaveLength(23)
+    for (const l of ['ar', 'am', 'yo', 'so', 'ta', 'ml', 'ha', 'ps', 'ku']) expect(langs).not.toContain(l)
+  })
+
+  it('never takes a hadith with a human explanation in the language, nor a weak one', { timeout: T }, async () => {
+    const { ar, tr } = await hadithRows()
+    for (const lang of ['en', 'fr', 'ms', 'ja']) {
+      const s = await scopeOf(lang)
+      expect(s.items.length).toBeGreaterThan(0)
+      for (const it of s.items) {
+        const t = tr.get(lang)?.get(it.id)
+        expect(Boolean(t?.text && t?.explanation), `${lang} ${it.id}`).toBe(false)
+        expect(['sahih', 'hasan', 'accepted']).toContain(ar.get(it.id).class)
+      }
+      for (const id of s.human) expect(tr.get(lang).get(id).explanation).toBe(true)
+    }
+  })
+})
+
+describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
+  it('finds the hadith’s own words (an unquoted run, a quoted span) and a whole ayah, and passes a faithful row', { timeout: T }, async () => {
+    const A = await analyse(SHARH, ID, HADITH)
+    expect(A.map((x: Any) => x.kept)).toEqual([[KEPT1], [KEPT2], []])
+    expect(A[2].ayah).toEqual([{ ar: 'قُلْ هُوَ اللَّهُ أَحَدٌ', located: true, sura: 112, aya: 1, whole: true }])
+    const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
+    expect(r.keptArabic).toEqual([KEPT1, KEPT2])
+    expect(r.glossaryTerms).toEqual(['s.nabi', 's.salah', 's.saw', 's.taala'])
+    expect(await errorsOf(r, 'en')).toEqual([])
+  })
+
+  it('refuses an Arabic that is not the data byte for byte, and a hadith out of scope', { timeout: T }, async () => {
+    const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
+    expect(await joined({ ...r, ar: r.ar.replace('عظيم', 'عظيمٌ') }, 'en')).toMatch(/byte for byte/)
+    expect(await joined(r, 'en', { ...ctxFor('en'), scope: new Map() })).toMatch(/not in the scope/)
+  })
+
+  it('wants one sentence per Arabic sentence, the breaks and the text rebuilt, and a length in the guard', { timeout: T }, async () => {
+    expect(await joined(await rowFor('en', 'sharh', EN.slice(0, 2), BACK.slice(0, 2), { q: [AYAH_WHOLE] }), 'en')).toMatch(/count_mismatch/)
+    expect(await joined(await rowFor('en', 'sharh', [EN[0], `«${KEPT2}».`, EN[2]], BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/length_ratio: sentence 2/)
+    const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
+    expect(await joined({ ...r, breaks: [0, 1] }, 'en')).toMatch(/breaks should be/)
+    expect(await joined({ ...r, text: EN.join(' ') + ' More.' }, 'en')).toMatch(/text is not/)
+    // the benefits: one paragraph per benefit, the text a list
+    const ctx = ctxFor('en', { explanation: SHARH, hints: ['فضل صلاة الصبح في جماعة.', 'الحرص على الصلاة.'] })
+    expect(sentencesOf(['فضل صلاة الصبح في جماعة.', 'الحرص على الصلاة.'])).toEqual({ sentences: ['فضل صلاة الصبح في جماعة.', 'الحرص على الصلاة.'], breaks: [0, 1] })
+    const b = await rowFor('en', 'benefits', ['The merit of the dawn prayer in congregation.', 'Keenness on the prayer.'], ['The merit of the dawn prayer in congregation.', 'Keenness on the prayer.'], {}, ctx)
+    expect(b.text).toEqual(rebuildText('benefits', b.sentences, [0, 1]))
+    expect(await errorsOf(b, 'en', ctx)).toEqual([])
+  })
+
+  it('keeps the hadith’s own words in Arabic, byte for byte, inside quotation marks: never translated', { timeout: T }, async () => {
+    // the unquoted run translated
+    const tr1 = ['The Prophet ﷺ tells that whoever prays the dawn prayer in congregation is under the protection of Allah until evening.', EN[1], EN[2]]
+    expect(await joined(await rowFor('en', 'sharh', tr1, BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/sentence 1: the hadith's own words/)
+    // kept, but with no quotation marks
+    const tr2 = [`The Prophet ﷺ tells that ${KEPT1}.`, EN[1], EN[2]]
+    expect(await joined(await rowFor('en', 'sharh', tr2, BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/sentence 1: the hadith's own words/)
+    // in brackets, not quotation marks
+    const tr2b = [`The Prophet ﷺ tells that (${KEPT1}).`, EN[1], EN[2]]
+    expect(await joined(await rowFor('en', 'sharh', tr2b, BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/sentence 1: the hadith's own words/)
+    // the quoted span translated
+    const tr3 = [EN[0], 'His words “under the protection of Allah” mean: in His care and protection.', EN[2]]
+    expect(await joined(await rowFor('en', 'sharh', tr3, BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/sentence 2: the hadith's own words «في حفظ الله»/)
+    // the row's list must be the checker's
+    const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
+    expect(await joined({ ...r, keptArabic: [KEPT1] }, 'en')).toMatch(/keptArabic should be/)
+    expect(QUOTED_RUN).toBe(3)
+    expect(UNQUOTED_RUN).toBe(6)
+  })
+
+  it('gives a whole ayah by its human translation from our data with its reference; a part by its transliteration (decision 48)', { timeout: T }, async () => {
+    expect(await joined(await rowFor('en', 'sharh', EN, BACK), 'en')).toMatch(/has no ayahQuotes entry/)
+    expect(await joined(await rowFor('en', 'sharh', EN, BACK, { q: [{ ...AYAH_WHOLE, text: 'Say, He is God, One.' }] }), 'en')).toMatch(/not in the sentence verbatim|not in sahih_international/)
+    expect(await joined(await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] }), 'en', ctxFor('en', undefined, {}))).toMatch(/is not in sahih_international 112:1 in our data/)
+    expect(await joined(await rowFor('en', 'sharh', [EN[0], EN[1], `Prayer in congregation has a great reward; the Almighty said: “${HUMAN}”.`], BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/no reference 112:1/)
+    expect(await joined(await rowFor('en', 'sharh', [EN[0], EN[1], 'Prayer in congregation has a great reward; the Almighty said (qul huwa Allāhu aḥad) [112:1].'], BACK, { q: [{ ar: AYAH_WHOLE.ar, sura: 112, aya: 1, whole: false, translit: 'qul huwa Allāhu aḥad' }] }), 'en')).toMatch(/quoted whole: give its human translation/)
+    // a part of 1:2: its transliteration in brackets, with its reference
+    const ar = 'وفيه الثناء على الله، كما في قوله: {الْحَمْدُ لِلَّهِ رَبِّ}.'
+    const ctx = ctxFor('en', { explanation: ar })
+    const part = { ar: 'الْحَمْدُ لِلَّهِ رَبِّ', sura: 1, aya: 2, whole: false, translit: 'al-ḥamdu lillāhi rabbi' }
+    const s = ['It holds praise of Allah, as in His words (al-ḥamdu lillāhi rabbi) [1:2].']
+    expect(await errorsOf(await rowFor('en', 'sharh', s, s, { q: [part] }, ctx), 'en', ctx)).toEqual([])
+    expect(await joined(await rowFor('en', 'sharh', ['It holds praise of Allah, as in His words: all praise is due to Allah, Lord [1:2].'], s, { q: [part] }, ctx), 'en', ctx)).toMatch(/transliteration/)
+  })
+
+  it('keeps another hadith quoted by its words in Arabic with its HadeethEnc number and link (decision 31)', { timeout: T }, async () => {
+    const quote = 'يعجبه التيمن في تنعله وترجله وطهوره'
+    const ar = `وكان من هديه التيامن، وفي حديث آخر: «${quote}».`
+    const ctx = ctxFor('en', { explanation: ar })
+    const A = await analyse(ar, ID, HADITH)
+    expect(A[0].hadith[0].ids).toContain('3018')
+    const ok = [`Starting with the right was his way; and in another hadith: «${quote}» (HadeethEnc 3018, https://hadeethenc.com/ar/browse/hadith/3018).`]
+    const h = { kind: 'hadith', ar: quote, source: 'HadeethEnc', hadith: '3018', url: 'https://hadeethenc.com/ar/browse/hadith/3018' }
+    expect(await errorsOf(await rowFor('en', 'sharh', ok, ok, { h: [h] }, ctx), 'en', ctx)).toEqual([])
+    expect(await joined(await rowFor('en', 'sharh', ok, ok, {}, ctx), 'en', ctx)).toMatch(/is the text of HadeethEnc/)
+    const tr = ['Starting with the right was his way; and in another hadith: “he liked to start with the right in putting on his sandals, combing and purifying” (HadeethEnc 3018, https://hadeethenc.com/ar/browse/hadith/3018).']
+    expect(await joined(await rowFor('en', 'sharh', tr, tr, { h: [h] }, ctx), 'en', ctx)).toMatch(/not kept in Arabic/)
+    expect(await joined(await rowFor('en', 'sharh', [`Starting with the right was his way; and in another hadith: «${quote}».`], ok, { h: [h] }, ctx), 'en', ctx)).toMatch(/carries no «HadeethEnc 3018»/)
+  })
+
+  it('wants any other long quote declared for what it is; a hadith with no number in our data leaves the row out (decision 37)', { timeout: T }, async () => {
+    const q = 'العلم قبل القول والعمل في كل الأمور'
+    const ar = `قال بعض أهل العلم: «${q}».`
+    const ctx = ctxFor('en', { explanation: ar })
+    const A = await analyse(ar, ID, HADITH)
+    expect(A[0].other.map((x: Any) => x.ar)).toEqual([q])
+    expect(q.split(' ').length).toBeGreaterThanOrEqual(OTHER_MIN)
+    const s = ['Some scholars said: “Knowledge comes before speech and deed in all matters.”']
+    expect(await joined(await rowFor('en', 'sharh', s, s, {}, ctx), 'en', ctx)).toMatch(/name what it is in otherQuotes/)
+    expect(await joined(await rowFor('en', 'sharh', s, s, { o: [{ ar: q, kind: 'hadith', why: 'a narration' }] }, ctx), 'en', ctx)).toMatch(/name what it is in otherQuotes/)
+    expect(await errorsOf(await rowFor('en', 'sharh', s, s, { o: [{ ar: q, kind: 'scholar', why: 'a saying of the scholars the explanation reports, not a hadith' }] }, ctx), 'en', ctx)).toEqual([])
+  })
+
+  it('holds each language to its script: no Latin in Urdu or Russian, no Arabic left untranslated, no four Arabic words carried over', { timeout: T }, async () => {
+    const ar = 'والصلاة في الجماعة لها أجر عظيم.'
+    const ctxU = ctxFor('ur', { explanation: ar })
+    const ur = ['اور جماعت کے ساتھ نماز کا بڑا اجر ہے۔']
+    const back = ['And prayer in congregation has a great reward.']
+    expect(await errorsOf(await rowFor('ur', 'sharh', ur, back, {}, ctxU), 'ur', ctxU)).toEqual([])
+    expect(await joined(await rowFor('ur', 'sharh', ['اور جماعت کے ساتھ نماز کا بڑا reward ہے۔'], back, {}, ctxU), 'ur', ctxU)).toMatch(/Latin letters in ur/)
+    expect(await joined(await rowFor('ur', 'sharh', ['والصلاة في الجماعة لها اجر ہے۔'], back, {}, ctxU), 'ur', ctxU)).toMatch(/four words of the Arabic carried over/)
+    const ctxR = ctxFor('ru', { explanation: ar })
+    expect(await errorsOf(await rowFor('ru', 'sharh', ['Молитва в общине имеет великую награду.'], back, {}, ctxR), 'ru', ctxR)).toEqual([])
+    expect(await joined(await rowFor('ru', 'sharh', ['Молитва в общине имеет великую reward награду.'], back, {}, ctxR), 'ru', ctxR)).toMatch(/Latin letters in ru/)
+    const ctxE = ctxFor('en', { explanation: ar })
+    expect(await joined(await rowFor('en', 'sharh', ['Prayer in congregation has a great reward (أجر عظيم).'], back, {}, ctxE), 'en', ctxE)).toMatch(/Arabic letters outside the kept Arabic/)
+  })
+
+  it('wants each glossary term in the glossary’s form, or its reason; glossaryTerms exactly the terms rendered', { timeout: T }, async () => {
+    const ar = 'والصلاة في الجماعة لها أجر عظيم.'
+    const ctx = ctxFor('en', { explanation: ar })
+    const back = ['And prayer in congregation has a great reward.']
+    expect(await joined(await rowFor('en', 'sharh', ['Worship in congregation has a great reward.'], back, {}, ctx), 'en', ctx)).toMatch(/«الصلاة» is not rendered by the glossary's «prayer»/)
+    expect(await errorsOf(await rowFor('en', 'sharh', ['Worship in congregation has a great reward.'], back, { x: { 's.salah': 'test: the word is meant generally here' } }, ctx), 'en', ctx)).toEqual([])
+    expect(await joined(await rowFor('en', 'sharh', ['Prayer in congregation has a great reward.'], back, { x: { 's.zakah': 'not here' } }, ctx), 'en', ctx)).toMatch(/termExceptions names s.zakah/)
+    const r = await rowFor('en', 'sharh', ['Prayer in congregation has a great reward.'], back, {}, ctx)
+    expect(await joined({ ...r, glossaryTerms: [] }, 'en', ctx)).toMatch(/glossaryTerms should be \["s.salah"\]/)
+    expect(sharhGlossaryTerms('الصلاة', 'prayer', sharhEntries(ctx.gl))).toEqual(['s.salah'])
+  })
+
+  it('refuses an exclamation mark in our words, never in a verbatim human quote (decisions-1.3 #47)', { timeout: T }, async () => {
+    expect(withoutHumanQuotes('He said: “Be patient!” and left.', [{ text: '“Be patient!”' }])).toBe('He said:   and left.')
+    const loud = [EN[0], EN[1], `Prayer in congregation has a great reward! The Almighty said: “${HUMAN}” [112:1].`]
+    expect(await joined(await rowFor('en', 'sharh', loud, BACK, { q: [AYAH_WHOLE] }), 'en')).toMatch(/an exclamation mark/)
+    const human = 'Say, He is Allah, One!'
+    const ctx = ctxFor('en', undefined, { '112:1': human })
+    const ok = [EN[0], EN[1], `Prayer in congregation has a great reward; the Almighty said: “${human}” [112:1].`]
+    expect(await errorsOf(await rowFor('en', 'sharh', ok, BACK, { q: [{ ...AYAH_WHOLE, text: human }] }, ctx), 'en', ctx)).toEqual([])
+  })
+
+  it('wants an English back-translation per sentence, the machine mark, and a draft with no reviewer', { timeout: T }, async () => {
+    expect(await joined(await rowFor('en', 'sharh', EN, BACK.slice(0, 2), { q: [AYAH_WHOLE] }), 'en')).toMatch(/backSentences/)
+    expect(await joined(await rowFor('en', 'sharh', EN, [BACK[0], 'His words mean: في رعايته.', BACK[2]], { q: [AYAH_WHOLE] }), 'en')).toMatch(/back-translation has Arabic/)
+    const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
+    expect(await joined({ ...r, label: 'reviewed-mt' }, 'en')).toMatch(/ترجمة آلية/)
+    expect(await joined({ ...r, reviewer: 'someone' }, 'en')).toMatch(/status draft with reviewer/)
+  })
+})
+
+describe.skipIf(!DATA)('A2: the file and the real data', () => {
+  it('checks a file: order, duplicates, and a row left out only with a reason', { timeout: T }, async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sharh-'))
+    const s = await scopeOf('en')
+    const id = s.items[0].id
+    fs.writeFileSync(path.join(dir, 'en.json'), JSON.stringify({ lang: 'en', set: 'sharh', rows: [], left: [{ id: `${id}:sharh`, reason: '' }, { id: '1:sharh', reason: 'x' }] }))
+    const r = (await checkSharh({ quiet: true, only: ['en'], dir })) as { errors: string[] }
+    expect(r.errors.join('\n')).toMatch(/left out with no reason/)
+    expect(r.errors.join('\n')).toMatch(/1:sharh: left out but not in scope/)
+    fs.writeFileSync(path.join(dir, 'en.json'), JSON.stringify({ lang: 'en', set: 'sharh', rows: [], left: [{ id: `${id}:sharh`, reason: 'it quotes a hadith our data does not hold (decision 37)' }] }))
+    expect(((await checkSharh({ quiet: true, only: ['en'], dir })) as { errors: string[] }).errors).toEqual([])
+    fs.rmSync(dir, { recursive: true })
+  })
+
+  it('keeps the hadith’s words in a real explanation that retells it (HadeethEnc 3024)', { timeout: T }, async () => {
+    const { ar } = await hadithRows()
+    const A = await analyse(ar.get('3024').explanation, '3024')
+    expect(A[0].kept[0]).toMatch(/^فقبله، فقال: إني أعلم أنك حجر/)
+  })
+
+  it('has a sharh section in the 23 glossaries, every term a draft, every witness true of HadeethEnc’s rows', { timeout: T }, async () => {
+    const rows = new Map<string, string>()
+    for (const l of fs.readFileSync(path.join(ROOT, 'data/processed/hadith.jsonl'), 'utf8').split('\n')) {
+      if (!l.includes('"lang":"fr"') && !l.includes('"lang":"ur"')) continue
+      const r = JSON.parse(l)
+      if (r.explanation) rows.set(`${r.lang}|${r.id}`, [r.explanation, ...(r.hints ?? [])].join('\n').toLocaleLowerCase())
+    }
+    for (const lang of await sharhLangs()) {
+      const gl = read(`scripts/translate/glossary/${lang}.json`)
+      expect(gl.sharh?.status, lang).toBe('draft')
+      const terms = Object.entries(gl.sharh.terms) as [string, Any][]
+      expect(terms.length, lang).toBe(42)
+      for (const [k, t] of terms) {
+        expect(t.status, `${lang} ${k}`).toBe('draft')
+        expect(typeof t.render === 'string' && t.render.length > 0).toBe(true)
+        if (t.hadeethenc && (lang === 'fr' || lang === 'ur'))
+          for (const id of t.hadeethenc.ids) expect(rows.get(`${lang}|${id}`), `${lang} ${k} ${id}`).toContain(t.hadeethenc.usage.toLocaleLowerCase())
+      }
+    }
+  })
+})
