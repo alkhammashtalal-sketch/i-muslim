@@ -12164,6 +12164,12 @@
     "m.nar",
     "m.rasul"
    ],
+   "partialQuotes": [
+    {
+     "ref": "21:69",
+     "ar": "كوني بردًا وسلامًا على إبراهيم"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -12189,6 +12195,12 @@
     "m.ibrahim",
     "m.nar",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "21:69",
+     "ar": "كوني بردًا وسلامًا على إبراهيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -12555,6 +12567,12 @@
     "m.allah",
     "m.as",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "21:87",
+     "ar": "لا إله إلا أنت سبحانك، إني كنت من الظالمين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -25872,6 +25890,9 @@
    "glossaryTerms": [
     "m.allah"
    ],
+   "partialQuotes": [
+    "27:30"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -25890,6 +25911,9 @@
    "backTranslation": "Then she explained what was in it and said: it is from Sulaiman, and it opens with \"Bismillahir-Rahmanir-Rahim\"; that you not be arrogant and not exalt yourselves above what I called you to, and come to me submissive to Allah in oneness and obedience, surrendering to Him.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    "27:30"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
