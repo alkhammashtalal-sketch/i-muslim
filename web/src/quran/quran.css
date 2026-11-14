@@ -589,3 +589,118 @@
   min-height: 44px;
   cursor: pointer;
 }
+
+/* An ayah drawn as its Madinah page (add-on 0072-add167, quran/mushaf-ayah/): its page's QCF glyphs, else the Complex's
+ * text in its Hafs font; sizes in rem set by each place (so the phone's text size scales them), lines that never touch.
+ * Here, in a style sheet of the first screen (styles/boot-css-*.ts), so the first screen keeps one style sheet. */
+.ma {
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+}
+.ma-qcf {
+  /* The page fonts' marks reach far above and below: a line pitch that keeps the ink of two lines apart. Each place
+     sets the size, in rem, so the phone's text size scales it. */
+  line-height: 2.05;
+  color: var(--ma-ink, #1d1914);
+}
+.ma-glyphs {
+  word-spacing: 0.06em;
+}
+.ma-w,
+.ma-end {
+  font-weight: normal;
+  font-style: normal;
+}
+.ma-tail {
+  white-space: nowrap;
+}
+.ma-hafs {
+  line-height: 2.1;
+}
+
+/* The sura's head: the Complex's frame (444 × 45) where it is here, else the app's own cartouche, the same height. */
+.ma-head {
+  margin: 4px 0 2px;
+}
+.ma-frame,
+.ma-cartouche {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 22.2rem);
+  margin-inline: auto;
+  aspect-ratio: 444 / 45;
+  min-height: 2rem;
+}
+.ma-frame {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+/* The app's cartouche (the answers' sura cartouche): lapis, a gold line, the name in light ink. */
+.ma-cartouche {
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2c4f8f, #1e3a6b);
+  border: 1px solid rgba(201, 162, 74, 0.9);
+  box-shadow: inset 0 0 0 2px #1e3a6b, inset 0 0 0 2.6px rgba(201, 162, 74, 0.55);
+}
+.ma-name {
+  display: block;
+  line-height: 1;
+  white-space: nowrap;
+  color: #1d1914;
+}
+.ma-cartouche .ma-name {
+  color: #fbf3df;
+}
+.ma-name.is-qbsml {
+  font-size: 1.55em;
+}
+.ma-name.is-names {
+  font-size: 1.7em;
+}
+.ma-name.is-title {
+  font-size: 1.12em;
+  line-height: 1.6;
+}
+.ma-name.is-text {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1em;
+  line-height: 1.6;
+}
+.ma-fields {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: min(100%, 22.2rem);
+  margin: 3px auto 0;
+  padding-inline: 6%;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+/* Where a paragraph cannot stand (a lesson's ayah button): the same, as a block. */
+span.ma,
+.lsn-mushaf {
+  display: block;
+}
+/* The lessons' ayat (add-on 0072-add167): the size of the lesson's own Arabic text, in the print's ink. */
+.lsn-ayah.ma-qcf {
+  font-size: 1.5rem;
+  color: #1d1914;
+}
+.lsn-ayah.ma-hafs {
+  font-size: 1.35rem;
+  line-height: 2.1;
+  color: #1d1914;
+}
+/* The Complex's source line under an ayah drawn from its file, where the place's own source line names (أ). */
+.ma-source {
+  display: block;
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}

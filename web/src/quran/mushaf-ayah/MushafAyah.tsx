@@ -8,7 +8,6 @@ import { addMushafFont, mushafFamily, useUthmaniSura } from '../uthmani'
 import { complexText, copyText } from './glyphs'
 import type { QcfFace } from './face'
 import type { HeadName } from './head'
-import './mushaf-ayah.css'
 
 // An ayah drawn as its page of the Madinah mushaf draws it (add-on 0072-add167, decision 35 of decisions-1.3), in three
 // faces, the best this device has, and never blank:
