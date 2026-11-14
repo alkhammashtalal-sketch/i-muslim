@@ -779,9 +779,11 @@ export function leastFor(line: string, roles: { body: string[]; source: string[]
   return L.minPx(roleFor(line, roles, page))
 }
 
-export async function drawn(deck: Deck, shape: Shape, style: Style, opt?: CardOpts) {
+/** `chrome`: the short lines as a screen gives them (the corner, the app's name, the store's line and the hint in the
+ *  set's language), instead of the stand-ins of optsOf. */
+export async function drawn(deck: Deck, shape: Shape, style: Style, opt?: CardOpts, chrome?: Partial<ReturnType<typeof optsOf>>) {
   const pages = draw.layoutFor(deck, shape, deck.sections, style, opt)
-  const cs = (await draw.drawCards(optsOf(deck, shape, style, pages, opt), 1)) as unknown as FakeCanvas[]
+  const cs = (await draw.drawCards({ ...optsOf(deck, shape, style, pages, opt), ...chrome }, 1)) as unknown as FakeCanvas[]
   return { pages, cards: cs.map((c, i) => ({ page: pages[i], star: c.dataset.star, emblem: c.dataset.emblem, wells: c.dataset.wells, canvas: c, recs: c.recs.filter((r) => r.text.trim() && (L.parseColor(r.fill)[3] * r.alpha >= 0.3)) })) }
 }
 
