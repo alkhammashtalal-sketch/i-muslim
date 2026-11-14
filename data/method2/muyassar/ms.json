@@ -4638,6 +4638,28 @@
    "reviewer": null
   },
   {
+   "id": "quran:24:48",
+   "ar": "وإذا دُعوا في خصوماتهم إلى ما في كتاب الله وإلى رسوله؛ ليَحكُم بينهم، إذا فريق منهم معرض لا يقبل حكم الله وحكم رسوله، مع أنه الحق الذي لا شك فيه.",
+   "sentences": [
+    "Dan apabila mereka diseru dalam pertikaian mereka kepada apa yang ada dalam kitab Allah dan kepada Rasul-Nya;",
+    "supaya dia memutuskan antara mereka, tiba-tiba sekumpulan daripada mereka berpaling, tidak menerima hukum Allah dan hukum Rasul-Nya, sedangkan ia kebenaran yang tiada keraguan padanya."
+   ],
+   "text": "Dan apabila mereka diseru dalam pertikaian mereka kepada apa yang ada dalam kitab Allah dan kepada Rasul-Nya; supaya dia memutuskan antara mereka, tiba-tiba sekumpulan daripada mereka berpaling, tidak menerima hukum Allah dan hukum Rasul-Nya, sedangkan ia kebenaran yang tiada keraguan padanya.",
+   "backSentences": [
+    "And when they are called, in their disputes, to what is in Allah's Book and to His Messenger;",
+    "that he may judge between them, a party of them turns away, not accepting the ruling of Allah and the ruling of His Messenger, although it is the truth in which there is no doubt."
+   ],
+   "backTranslation": "And when they are called, in their disputes, to what is in Allah's Book and to His Messenger; that he may judge between them, a party of them turns away, not accepting the ruling of Allah and the ruling of His Messenger, although it is the truth in which there is no doubt.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:24:49",
    "ar": "وإن يكن الحق في جانبهم فإنهم يأتون إلى النبي عليه الصلاة والسلام طائعين منقادين لحكمه؛ لعلمهم أنه يقضي بالحق.",
    "sentences": [
@@ -5087,6 +5109,25 @@
    "reviewer": null
   },
   {
+   "id": "quran:25:5",
+   "ar": "وقالوا عن القرآن: هو أحاديث الأولين المسطرة في كتبهم، استنسخها محمد، فهي تُقْرَأ عليه صباحًا ومساء.",
+   "sentences": [
+    "Dan mereka berkata tentang al-Quran: Ia dongeng-dongeng orang dahulu yang ditulis dalam kitab-kitab mereka, Muhammad menyalinnya, maka ia dibacakan kepadanya pada waktu pagi dan petang."
+   ],
+   "text": "Dan mereka berkata tentang al-Quran: Ia dongeng-dongeng orang dahulu yang ditulis dalam kitab-kitab mereka, Muhammad menyalinnya, maka ia dibacakan kepadanya pada waktu pagi dan petang.",
+   "backSentences": [
+    "And they said of the Quran: these are tales of the earlier people written in their books; Muhammad had them copied, so they are recited to him morning and evening."
+   ],
+   "backTranslation": "And they said of the Quran: these are tales of the earlier people written in their books; Muhammad had them copied, so they are recited to him morning and evening.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:25:6",
    "ar": "قل - أيها الرسول - لهؤلاء الكفار: إن الذي أنزل القرآن هو الله الذي أحاط علمه بما في السموات والأرض، إنه كان غفورًا لمن تاب من الذنوب والمعاصي، رحيمًا بهم حيث لم يعاجلهم بالعقوبة.",
    "sentences": [
@@ -5239,6 +5280,25 @@
    "glossaryTerms": [
     "m.nar",
     "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:13",
+   "ar": "وإذا أُلقوا في مكان شديد الضيق من جهنم- وقد قُرِنت أيديهم بالسلاسل إلى أعناقهم- دَعَوْا على أنفسهم بالهلاك للخلاص منها.",
+   "sentences": [
+    "Dan apabila mereka dicampakkan ke tempat yang sangat sempit dalam Jahanam, sedang tangan mereka diikat dengan rantai ke leher mereka, mereka berdoa kebinasaan ke atas diri mereka untuk terlepas daripadanya."
+   ],
+   "text": "Dan apabila mereka dicampakkan ke tempat yang sangat sempit dalam Jahanam, sedang tangan mereka diikat dengan rantai ke leher mereka, mereka berdoa kebinasaan ke atas diri mereka untuk terlepas daripadanya.",
+   "backSentences": [
+    "And when they are thrown into a very narrow place in Hell, their hands bound in chains to their necks, they will call for destruction upon themselves to be free of it."
+   ],
+   "backTranslation": "And when they are thrown into a very narrow place in Hell, their hands bound in chains to their necks, they will call for destruction upon themselves to be free of it.",
+   "glossaryTerms": [
+    "m.jahannam"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
