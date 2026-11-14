@@ -8,10 +8,42 @@ name: gate-web
 on:
   push:
     branches: ['*-0072', 'candidate-18']
+  # a change to the share cards checked before it merges (add-on 0072-add170 §٣): the job «cards» below
+  pull_request:
+    paths: ['web/src/v2/cards/**', 'worker/test/cards-*', '.github/workflows/gate-web.yml']
   workflow_dispatch:
+    inputs:
+      cards_full:
+        description: 'the cards check on its full matrix (the sizes «كبير» and «أكبر», Urdu in Nastaliq, a name of two words)'
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
+  # The share cards (add-on 0072-add170 §٣): every text of every card at its least size and contrast on the ground it
+  # lies on, inside its frame and out of a story's bands, every name and number centred in its shape, in the twenty
+  # designs × six kinds × four shapes × ar, en, ur (about 2.5 minutes); with the other checks of the cards' drawing.
+  # Its own job so its red is seen apart: a cards change does not merge while it is red. The full matrix (some 15
+  # minutes) on a manual run with cards_full, and on every push that touches the cards' drawing.
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '24' }
+      - run: cd web && npm ci
+      - run: cd worker && npm ci
+      - name: The cards' legibility, centring and frames (add170), and the cards' other checks
+        run: cd worker && npx vitest run test/cards-legible-0072-add170.test.ts test/cards-158.test.ts test/cards-illuminated-0072.test.ts
+      - name: The full matrix, when the cards' drawing changed or on request
+        run: |
+          if [ "${{ inputs.cards_full }}" = "true" ] || git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^web/src/v2/cards/'; then
+            cd worker && CARDS_FULL=1 npx vitest run test/cards-legible-0072-add170.test.ts
+          else
+            echo "the cards' drawing did not change in this commit: the default matrix above is the check"
+          fi
   units:
     runs-on: ubuntu-latest
     timeout-minutes: 30
