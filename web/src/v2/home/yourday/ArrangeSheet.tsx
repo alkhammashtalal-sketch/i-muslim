@@ -19,7 +19,7 @@ import { cardAvailable, cardName, cardNote } from './names'
 type Group = 'shown' | 'hidden'
 
 export function ArrangeSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
-  const { lang } = useI18n()
+  const { lang, content } = useI18n()
   const H = HOME_CARDS[lang]
   const S = SHORTCUTS[lang]
   const layout = useLayout()
@@ -28,12 +28,12 @@ export function ArrangeSheet({ open, onClose }: { open: boolean; onClose: () => 
   const bodyRef = useRef<HTMLDivElement>(null)
   const drag = useRef<{ id: CardId; group: Group; grabY: number; y: number; dy: number; raf: number; up: () => void } | null>(null)
 
-  const cards = knownCards(layout).filter((c) => cardAvailable(c.id, lang))
+  const cards = knownCards(layout).filter((c) => cardAvailable(c.id, lang, content))
   const groupOf = (on: boolean): Group => (on ? 'shown' : 'hidden')
   /** The ids of one list as the layout stands now (read afresh: a drag moves the rows while it runs). */
   const viewOf = (g: Group) =>
     knownCards(getLayout())
-      .filter((c) => cardAvailable(c.id, lang) && groupOf(c.on) === g)
+      .filter((c) => cardAvailable(c.id, lang, content) && groupOf(c.on) === g)
       .map((c) => c.id)
 
   const announce = (id: CardId, g: Group) => {
