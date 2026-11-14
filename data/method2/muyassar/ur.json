@@ -355,6 +355,114 @@
    "reviewer": null
   },
   {
+   "id": "quran:39:35",
+   "ar": "ليكفِّر الله عنهم أسوأ الذي عملوا في الدنيا من الأعمال؛ بسبب ما كان منهم مِن توبة وإنابة مما اجترحوا من السيئات فيها، ويثيبهم الله على طاعتهم في الدنيا بأحسن ما كانوا يعملون، وهو الجنة.",
+   "sentences": [
+    "تاکہ اللہ ان سے ان کے دنیا میں کیے ہوئے اعمال میں سے بدترین عمل مٹا دے؛",
+    "اس لیے کہ ان سے اس پر توبہ اور رجوع ہوا جو انہوں نے دنیا میں برائیوں کا ارتکاب کیا، اور اللہ انہیں دنیا میں ان کی اطاعت پر ان کے بہترین اعمال کے بدلے ثواب دے گا، اور وہ جنت ہے۔"
+   ],
+   "text": "تاکہ اللہ ان سے ان کے دنیا میں کیے ہوئے اعمال میں سے بدترین عمل مٹا دے؛ اس لیے کہ ان سے اس پر توبہ اور رجوع ہوا جو انہوں نے دنیا میں برائیوں کا ارتکاب کیا، اور اللہ انہیں دنیا میں ان کی اطاعت پر ان کے بہترین اعمال کے بدلے ثواب دے گا، اور وہ جنت ہے۔",
+   "backSentences": [
+    "so that Allah may expiate from them the worst of the deeds they did in the world;",
+    "because of the repentance and return that came from them for the evils they committed in it, and Allah will reward them for their obedience in the world according to the best of what they used to do, and that is Paradise."
+   ],
+   "backTranslation": "so that Allah may expiate from them the worst of the deeds they did in the world; because of the repentance and return that came from them for the evils they committed in it, and Allah will reward them for their obedience in the world according to the best of what they used to do, and that is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:39:54",
+   "ar": "وارجعوا إلى ربكم- أيها الناس- بالطاعة والتوبة، واخضعوا له من قبل أن يقع بكم عقابه، ثم لا ينصركم أحد من دون الله.",
+   "sentences": [
+    "اے لوگو، اپنے رب کی طرف اطاعت اور توبہ کے ساتھ لوٹ آؤ، اور اس کے آگے جھک جاؤ اس سے پہلے کہ تم پر اس کی سزا آ پڑے، پھر اللہ کے سوا کوئی تمہاری مدد نہ کرے گا۔"
+   ],
+   "text": "اے لوگو، اپنے رب کی طرف اطاعت اور توبہ کے ساتھ لوٹ آؤ، اور اس کے آگے جھک جاؤ اس سے پہلے کہ تم پر اس کی سزا آ پڑے، پھر اللہ کے سوا کوئی تمہاری مدد نہ کرے گا۔",
+   "backSentences": [
+    "O people, return to your Lord with obedience and repentance, and submit to Him before His punishment falls upon you, then no one besides Allah will help you."
+   ],
+   "backTranslation": "O people, return to your Lord with obedience and repentance, and submit to Him before His punishment falls upon you, then no one besides Allah will help you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:39:58",
+   "ar": "أو تقول حين ترى عقاب الله قد أحاط بها يوم الحساب: ليت لي رجعة إلى الحياة الدنيا، فأكون فيها من الذين أحسنوا بطاعة ربهم، والعمل بما أمَرَتْهم به الرسل.",
+   "sentences": [
+    "یا وہ کہے جب وہ حساب کے دن اللہ کی سزا کو اپنے آپ کو گھیرے ہوئے دیکھے: کاش میرے لیے دنیا کی زندگی کی طرف لوٹنا ہو، تو میں ان لوگوں میں ہو جاؤں جنہوں نے اپنے رب کی اطاعت اور رسولوں کے دیے ہوئے حکموں پر عمل کے ذریعے نیکی کی۔"
+   ],
+   "text": "یا وہ کہے جب وہ حساب کے دن اللہ کی سزا کو اپنے آپ کو گھیرے ہوئے دیکھے: کاش میرے لیے دنیا کی زندگی کی طرف لوٹنا ہو، تو میں ان لوگوں میں ہو جاؤں جنہوں نے اپنے رب کی اطاعت اور رسولوں کے دیے ہوئے حکموں پر عمل کے ذریعے نیکی کی۔",
+   "backSentences": [
+    "Or it says, when it sees Allah's punishment surrounding it on the Day of Reckoning: if only I had a return to worldly life, so that I would be among those who did good by obeying their Lord and acting on what the messengers commanded them."
+   ],
+   "backTranslation": "Or it says, when it sees Allah's punishment surrounding it on the Day of Reckoning: if only I had a return to worldly life, so that I would be among those who did good by obeying their Lord and acting on what the messengers commanded them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:39:72",
+   "ar": "قيل للجاحدين أن الله هو الإله الحق إهانة لهم وإذلالا: ادخلوا أبواب جهنم ماكثين فيها أبدًا، فقَبُح مصير المتعالين على الإيمان بالله والعمل بشرعه.",
+   "sentences": [
+    "ان لوگوں سے جو اس بات کا انکار کرتے تھے کہ اللہ ہی سچا معبود ہے، ان کی توہین اور ذلت کے لیے کہا جائے گا: جہنم کے دروازوں میں داخل ہو جاؤ، اس میں ہمیشہ رہتے ہوئے؛ پس برا ہے ان لوگوں کا ٹھکانا جو اللہ پر ایمان لانے اور اس کی شریعت پر عمل کرنے سے تکبر کرتے تھے۔"
+   ],
+   "text": "ان لوگوں سے جو اس بات کا انکار کرتے تھے کہ اللہ ہی سچا معبود ہے، ان کی توہین اور ذلت کے لیے کہا جائے گا: جہنم کے دروازوں میں داخل ہو جاؤ، اس میں ہمیشہ رہتے ہوئے؛ پس برا ہے ان لوگوں کا ٹھکانا جو اللہ پر ایمان لانے اور اس کی شریعت پر عمل کرنے سے تکبر کرتے تھے۔",
+   "backSentences": [
+    "To those who deny that Allah is the true god it will be said, to humiliate and abase them: enter the gates of Hell, abiding in it forever; so evil is the destination of those who were arrogant toward believing in Allah and acting on His law."
+   ],
+   "backTranslation": "To those who deny that Allah is the true god it will be said, to humiliate and abase them: enter the gates of Hell, abiding in it forever; so evil is the destination of those who were arrogant toward believing in Allah and acting on His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:39:74",
+   "ar": "وقال المؤمنون: الحمد لله الذي صدَقنا وعده الذي وعدَنا إياه على ألسنة رسله، وأورثَنا أرض الجنة نَنْزِل منها في أيِّ مكان شئنا، فنِعم ثواب المحسنين الذين اجتهدوا في طاعة ربهم.",
+   "sentences": [
+    "اور مومنوں نے کہا: ساری تعریف اللہ کے لیے ہے جس نے ہمارے لیے اپنا وہ وعدہ سچا کر دکھایا جو اس نے اپنے رسولوں کی زبانوں پر ہم سے کیا تھا، اور ہمیں جنت کی زمین کا وارث بنایا، ہم اس میں جہاں چاہیں اتریں؛ پس بہت اچھا ہے ان نیکی کرنے والوں کا ثواب جنہوں نے اپنے رب کی اطاعت میں کوشش کی۔"
+   ],
+   "text": "اور مومنوں نے کہا: ساری تعریف اللہ کے لیے ہے جس نے ہمارے لیے اپنا وہ وعدہ سچا کر دکھایا جو اس نے اپنے رسولوں کی زبانوں پر ہم سے کیا تھا، اور ہمیں جنت کی زمین کا وارث بنایا، ہم اس میں جہاں چاہیں اتریں؛ پس بہت اچھا ہے ان نیکی کرنے والوں کا ثواب جنہوں نے اپنے رب کی اطاعت میں کوشش کی۔",
+   "backSentences": [
+    "And the believers said: all praise is for Allah who made true for us His promise that He made to us on the tongues of His messengers, and made us inherit the land of Paradise, we settle in it wherever we wish; so excellent is the reward of the doers of good who strove in obeying their Lord."
+   ],
+   "backTranslation": "And the believers said: all praise is for Allah who made true for us His promise that He made to us on the tongues of His messengers, and made us inherit the land of Paradise, we settle in it wherever we wish; so excellent is the reward of the doers of good who strove in obeying their Lord.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:40:1",
    "ar": "(حم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
@@ -372,6 +480,197 @@
    "reviewer": null
   },
   {
+   "id": "quran:40:30",
+   "ar": "وقال الرجل المؤمن من آل فرعون لفرعون وملئه واعظًا ومحذرًا: إني أخاف عليكم إن قتلتم موسى، مثل يوم الأحزاب الذين تحزَّبوا على أنبيائهم.",
+   "sentences": [
+    "اور فرعون کی آل میں سے مومن آدمی نے فرعون اور اس کے سرداروں سے نصیحت کرتے اور ڈراتے ہوئے کہا: مجھے تم پر ڈر ہے اگر تم نے موسیٰ کو قتل کیا، ان گروہوں کے دن جیسے دن کا جنہوں نے اپنے نبیوں کے خلاف جتھے بنائے۔"
+   ],
+   "text": "اور فرعون کی آل میں سے مومن آدمی نے فرعون اور اس کے سرداروں سے نصیحت کرتے اور ڈراتے ہوئے کہا: مجھے تم پر ڈر ہے اگر تم نے موسیٰ کو قتل کیا، ان گروہوں کے دن جیسے دن کا جنہوں نے اپنے نبیوں کے خلاف جتھے بنائے۔",
+   "backSentences": [
+    "And the believing man from the family of Pharaoh said to Pharaoh and his chiefs, admonishing and warning: I fear for you, if you kill Musa, a day like the day of the factions who banded together against their prophets."
+   ],
+   "backTranslation": "And the believing man from the family of Pharaoh said to Pharaoh and his chiefs, admonishing and warning: I fear for you, if you kill Musa, a day like the day of the factions who banded together against their prophets.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:47",
+   "ar": "وإذ يتخاصم أهل النار، ويعاتب بعضهم بعضًا، فيحتجُّ الأتباع المقلدون على رؤسائهم المستكبرين الذين أضلُّوهم، وزيَّنوا لهم طريق الشقاء، قائلين لهم: هل أنتم مغنون عنا نصيبًا من النار بتحملكم قسطًا من عذابنا؟",
+   "sentences": [
+    "اور جب آگ والے آپس میں جھگڑیں گے اور ایک دوسرے کو ملامت کریں گے، تو اندھی تقلید کرنے والے پیروکار اپنے ان متکبر سرداروں سے بحث کریں گے جنہوں نے انہیں گمراہ کیا اور انہیں بدبختی کی راہ خوشنما بنا کر دکھائی، ان سے کہیں گے: کیا تم ہمارے عذاب کا ایک حصہ اٹھا کر آگ کے حصے میں سے ہمارے کچھ حصے کو ہم سے دور کرنے والے ہو؟"
+   ],
+   "text": "اور جب آگ والے آپس میں جھگڑیں گے اور ایک دوسرے کو ملامت کریں گے، تو اندھی تقلید کرنے والے پیروکار اپنے ان متکبر سرداروں سے بحث کریں گے جنہوں نے انہیں گمراہ کیا اور انہیں بدبختی کی راہ خوشنما بنا کر دکھائی، ان سے کہیں گے: کیا تم ہمارے عذاب کا ایک حصہ اٹھا کر آگ کے حصے میں سے ہمارے کچھ حصے کو ہم سے دور کرنے والے ہو؟",
+   "backSentences": [
+    "And when the people of the Fire quarrel with one another and blame one another, the blindly following followers will argue with their arrogant chiefs who led them astray and made the path of wretchedness look attractive to them, saying to them: are you going to remove from us some share of the Fire by bearing a portion of our punishment?"
+   ],
+   "backTranslation": "And when the people of the Fire quarrel with one another and blame one another, the blindly following followers will argue with their arrogant chiefs who led them astray and made the path of wretchedness look attractive to them, saying to them: are you going to remove from us some share of the Fire by bearing a portion of our punishment?",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:48",
+   "ar": "قال الرؤساء المستكبرون مبيِّنين عجزهم: لا نتحمل عنكم شيئًا من عذاب النار، وكلُّنا فيها، لا خلاصَ لنا منها، إن الله قد قسم بيننا العذاب بقَدْر ما يستحق كلٌّ منا بقضائه العادل.",
+   "sentences": [
+    "متکبر سرداروں نے اپنی بے بسی واضح کرتے ہوئے کہا: ہم تم سے آگ کے عذاب میں سے کچھ بھی نہیں اٹھائیں گے، ہم سب اسی میں ہیں، ہمارے لیے اس سے کوئی نجات نہیں؛ بے شک اللہ نے ہمارے درمیان عذاب اپنے عادلانہ فیصلے سے اتنا بانٹ دیا ہے جتنا ہم میں سے ہر ایک کا حق بنتا ہے۔"
+   ],
+   "text": "متکبر سرداروں نے اپنی بے بسی واضح کرتے ہوئے کہا: ہم تم سے آگ کے عذاب میں سے کچھ بھی نہیں اٹھائیں گے، ہم سب اسی میں ہیں، ہمارے لیے اس سے کوئی نجات نہیں؛ بے شک اللہ نے ہمارے درمیان عذاب اپنے عادلانہ فیصلے سے اتنا بانٹ دیا ہے جتنا ہم میں سے ہر ایک کا حق بنتا ہے۔",
+   "backSentences": [
+    "The arrogant chiefs said, making clear their helplessness: we will not bear anything of the punishment of the Fire for you, we are all in it, there is no escape for us from it; indeed Allah has divided the punishment among us by His just decree as much as each of us deserves."
+   ],
+   "backTranslation": "The arrogant chiefs said, making clear their helplessness: we will not bear anything of the punishment of the Fire for you, we are all in it, there is no escape for us from it; indeed Allah has divided the punishment among us by His just decree as much as each of us deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:49",
+   "ar": "وقال الذين في النار من المستكبرين والضعفاء لخزنة جهنم: ادعوا ربكم يُخَفِّفْ عنا يومًا واحدًا من العذاب؛ كي تحصل لنا بعض الراحة.",
+   "sentences": [
+    "اور آگ میں رہنے والے متکبروں اور کمزوروں نے جہنم کے داروغوں سے کہا: اپنے رب سے دعا کرو کہ ہم سے ایک دن عذاب ہلکا کر دے؛",
+    "تاکہ ہمیں کچھ آرام مل جائے۔"
+   ],
+   "text": "اور آگ میں رہنے والے متکبروں اور کمزوروں نے جہنم کے داروغوں سے کہا: اپنے رب سے دعا کرو کہ ہم سے ایک دن عذاب ہلکا کر دے؛ تاکہ ہمیں کچھ آرام مل جائے۔",
+   "backSentences": [
+    "And the arrogant and the weak in the Fire said to the keepers of Hell: pray to your Lord to lighten the punishment for us for one day;",
+    "so that we may get some rest."
+   ],
+   "backTranslation": "And the arrogant and the weak in the Fire said to the keepers of Hell: pray to your Lord to lighten the punishment for us for one day; so that we may get some rest.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.nar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:59",
+   "ar": "إن الساعة لآتية لا شك فيها، فأيقنوا بمجيئها، كما أخبرتْ بذلك الرسل، ولكن أكثر الناس لا يُصَدِّقون بمجيئها، ولا يعملون لها.",
+   "sentences": [
+    "بے شک قیامت کی گھڑی ضرور آنے والی ہے، اس میں کوئی شک نہیں، پس اس کے آنے پر یقین کرو جیسا کہ رسولوں نے اس کی خبر دی، لیکن اکثر لوگ اس کے آنے کی تصدیق نہیں کرتے اور اس کے لیے عمل نہیں کرتے۔"
+   ],
+   "text": "بے شک قیامت کی گھڑی ضرور آنے والی ہے، اس میں کوئی شک نہیں، پس اس کے آنے پر یقین کرو جیسا کہ رسولوں نے اس کی خبر دی، لیکن اکثر لوگ اس کے آنے کی تصدیق نہیں کرتے اور اس کے لیے عمل نہیں کرتے۔",
+   "backSentences": [
+    "Indeed the Hour is coming, there is no doubt in it, so be certain of its coming as the messengers informed of it, but most people do not believe in its coming and do not act for it."
+   ],
+   "backTranslation": "Indeed the Hour is coming, there is no doubt in it, so be certain of its coming as the messengers informed of it, but most people do not believe in its coming and do not act for it.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:63",
+   "ar": "كما كذَّبتم بالحق -يا كفار قريش- وأعرضتم عنه إلى الباطل، يُصرف عن الحق والإيمان به الذين كانوا بحجج الله وأدلته يجحدون.",
+   "sentences": [
+    "جس طرح تم نے، اے قریش کے کافرو، حق کو جھٹلایا اور اس سے منہ موڑ کر باطل کی طرف چلے گئے، اسی طرح ان لوگوں کو حق اور اس پر ایمان لانے سے پھیر دیا جاتا ہے جو اللہ کی حجتوں اور دلیلوں کا انکار کیا کرتے تھے۔"
+   ],
+   "text": "جس طرح تم نے، اے قریش کے کافرو، حق کو جھٹلایا اور اس سے منہ موڑ کر باطل کی طرف چلے گئے، اسی طرح ان لوگوں کو حق اور اس پر ایمان لانے سے پھیر دیا جاتا ہے جو اللہ کی حجتوں اور دلیلوں کا انکار کیا کرتے تھے۔",
+   "backSentences": [
+    "Just as you, O disbelievers of Quraysh, denied the truth and turned away from it to falsehood, so are turned away from the truth and believing in it those who used to deny Allah's proofs and evidences."
+   ],
+   "backTranslation": "Just as you, O disbelievers of Quraysh, denied the truth and turned away from it to falsehood, so are turned away from the truth and believing in it those who used to deny Allah's proofs and evidences.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.quraysh"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:70",
+   "ar": "هؤلاء المشركون الذين كذَّبوا بالقرآن والكتب السماوية التي أنزلها الله على رسله لهداية الناس، فسوف يعلم هؤلاء المكذبون عاقبة تكذيبهم حين تُجعل الأغلال في أعناقهم، والسلاسل في أرجلهم، وتسحبهم زبانية العذاب في الماء الحار الذي اشتدَّ غليانه وحرُّه، ثم في نار جهنم يوقد بهم.",
+   "sentences": [
+    "یہ وہ مشرک ہیں جنہوں نے قرآن کو اور ان آسمانی کتابوں کو جھٹلایا جو اللہ نے اپنے رسولوں پر لوگوں کی ہدایت کے لیے نازل کیں، پس عنقریب یہ جھٹلانے والے اپنے جھٹلانے کا انجام جان لیں گے جب ان کی گردنوں میں طوق ڈالے جائیں گے اور ان کے پاؤں میں زنجیریں، اور عذاب کے فرشتے انہیں اس کھولتے ہوئے گرم پانی میں گھسیٹیں گے جس کی کھولن اور گرمی بہت شدید ہو چکی، پھر جہنم کی آگ میں ان کے ذریعے آگ بھڑکائی جائے گی۔"
+   ],
+   "text": "یہ وہ مشرک ہیں جنہوں نے قرآن کو اور ان آسمانی کتابوں کو جھٹلایا جو اللہ نے اپنے رسولوں پر لوگوں کی ہدایت کے لیے نازل کیں، پس عنقریب یہ جھٹلانے والے اپنے جھٹلانے کا انجام جان لیں گے جب ان کی گردنوں میں طوق ڈالے جائیں گے اور ان کے پاؤں میں زنجیریں، اور عذاب کے فرشتے انہیں اس کھولتے ہوئے گرم پانی میں گھسیٹیں گے جس کی کھولن اور گرمی بہت شدید ہو چکی، پھر جہنم کی آگ میں ان کے ذریعے آگ بھڑکائی جائے گی۔",
+   "backSentences": [
+    "These are the polytheists who denied the Quran and the heavenly books that Allah sent down upon His messengers for the guidance of people, so soon these deniers will know the outcome of their denial when collars are placed on their necks and chains on their feet, and the angels of punishment drag them in the boiling hot water whose boiling and heat have become intense, then in the Fire of Hell the fire will be kindled with them."
+   ],
+   "backTranslation": "These are the polytheists who denied the Quran and the heavenly books that Allah sent down upon His messengers for the guidance of people, so soon these deniers will know the outcome of their denial when collars are placed on their necks and chains on their feet, and the angels of punishment drag them in the boiling hot water whose boiling and heat have become intense, then in the Fire of Hell the fire will be kindled with them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.mushrikun",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:73",
+   "ar": "ثم قيل لهم توبيخًا، وهم في هذه الحال التعيسة: أين الآلهة التي كنتم تعبدونها من دون الله؟ هل ينصرونكم اليوم؟ فادعوهم؛ لينقذوكم من هذا البلاء الذي حلَّ بكم إن استطاعوا، قال المكذبون: غابوا عن عيوننا، فلم ينفعونا بشيء، ويعترفون بأنهم كانوا في جهالة من أمرهم، وأن عبادتهم لهم كانت باطلة لا تساوي شيئًا، كما أضل الله هؤلاء الذين ضلَّ عنهم في جهنم ما كانوا يعبدون في الدنيا من دون الله، يضل الله الكافرين به.",
+   "sentences": [
+    "پھر ان سے، ملامت کے طور پر، جبکہ وہ اس بدحال کیفیت میں ہوں گے، کہا جائے گا: وہ معبود کہاں ہیں جن کی تم اللہ کے سوا عبادت کرتے تھے؟",
+    "کیا وہ آج تمہاری مدد کریں گے؟",
+    "پس انہیں پکارو؛",
+    "تاکہ وہ تمہیں اس مصیبت سے بچا لیں جو تم پر آ پڑی ہے، اگر وہ کر سکیں؛ جھٹلانے والے کہیں گے: وہ ہماری نظروں سے غائب ہو گئے، پس انہوں نے ہمیں کچھ فائدہ نہ دیا، اور وہ اعتراف کریں گے کہ وہ اپنے معاملے میں جہالت میں تھے، اور یہ کہ ان کی ان کی عبادت باطل تھی جس کی کوئی حیثیت نہیں تھی؛ جس طرح اللہ نے ان لوگوں کو گمراہ کیا جن سے وہ سب کچھ جہنم میں گم ہو گیا جس کی وہ دنیا میں اللہ کے سوا عبادت کرتے تھے، اسی طرح اللہ کافروں کو گمراہ کرتا ہے۔"
+   ],
+   "text": "پھر ان سے، ملامت کے طور پر، جبکہ وہ اس بدحال کیفیت میں ہوں گے، کہا جائے گا: وہ معبود کہاں ہیں جن کی تم اللہ کے سوا عبادت کرتے تھے؟ کیا وہ آج تمہاری مدد کریں گے؟ پس انہیں پکارو؛ تاکہ وہ تمہیں اس مصیبت سے بچا لیں جو تم پر آ پڑی ہے، اگر وہ کر سکیں؛ جھٹلانے والے کہیں گے: وہ ہماری نظروں سے غائب ہو گئے، پس انہوں نے ہمیں کچھ فائدہ نہ دیا، اور وہ اعتراف کریں گے کہ وہ اپنے معاملے میں جہالت میں تھے، اور یہ کہ ان کی ان کی عبادت باطل تھی جس کی کوئی حیثیت نہیں تھی؛ جس طرح اللہ نے ان لوگوں کو گمراہ کیا جن سے وہ سب کچھ جہنم میں گم ہو گیا جس کی وہ دنیا میں اللہ کے سوا عبادت کرتے تھے، اسی طرح اللہ کافروں کو گمراہ کرتا ہے۔",
+   "backSentences": [
+    "Then it will be said to them, as a rebuke, while they are in this wretched state: where are the gods you used to worship besides Allah?",
+    "Will they help you today?",
+    "So call them;",
+    "so that they may save you from this affliction that has befallen you, if they can; the deniers will say: they have vanished from our sight, so they did not benefit us at all, and they will admit that they were in ignorance of their affair, and that their worship of them was false and worth nothing; just as Allah led astray these people from whom there was lost in Hell what they used to worship in the world besides Allah, so Allah leads the disbelievers astray."
+   ],
+   "backTranslation": "Then it will be said to them, as a rebuke, while they are in this wretched state: where are the gods you used to worship besides Allah? Will they help you today? So call them; so that they may save you from this affliction that has befallen you, if they can; the deniers will say: they have vanished from our sight, so they did not benefit us at all, and they will admit that they were in ignorance of their affair, and that their worship of them was false and worth nothing; just as Allah led astray these people from whom there was lost in Hell what they used to worship in the world besides Allah, so Allah leads the disbelievers astray.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jahannam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:40:84",
+   "ar": "فلما رأوا عذابنا أقرُّوا حين لا ينفع الإقرار، وقالوا: آمنا بالله وحده، وكفرنا بما كنا به مشركين في عبادة الله.",
+   "sentences": [
+    "پھر جب انہوں نے ہمارا عذاب دیکھا تو اس وقت اقرار کیا جب اقرار فائدہ نہیں دیتا، اور کہنے لگے: ہم اکیلے اللہ پر ایمان لائے، اور ہم نے ان سے انکار کیا جن کے ساتھ ہم اللہ کی عبادت میں شرک کرتے تھے۔"
+   ],
+   "text": "پھر جب انہوں نے ہمارا عذاب دیکھا تو اس وقت اقرار کیا جب اقرار فائدہ نہیں دیتا، اور کہنے لگے: ہم اکیلے اللہ پر ایمان لائے، اور ہم نے ان سے انکار کیا جن کے ساتھ ہم اللہ کی عبادت میں شرک کرتے تھے۔",
+   "backSentences": [
+    "Then when they saw Our punishment they admitted at a time when admitting does not benefit, and they said: we believed in Allah alone, and we rejected those with whom we used to associate others in the worship of Allah."
+   ],
+   "backTranslation": "Then when they saw Our punishment they admitted at a time when admitting does not benefit, and they said: we believed in Allah alone, and we rejected those with whom we used to associate others in the worship of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:41:1",
    "ar": "(حم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
@@ -383,6 +682,113 @@
    ],
    "backTranslation": "(Ha Mim) the discussion of the disjoined letters has already passed at the beginning of Surah al-Baqarah.",
    "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:41:2",
+   "ar": "هذا القرآن الكريم تنزيل من الرحمن الرحيم، نزَّله على نبيه محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "یہ قرآن کریم رحمان و رحیم کی طرف سے نازل کردہ ہے، اس نے اسے اپنے نبی محمد ﷺ پر نازل کیا۔"
+   ],
+   "text": "یہ قرآن کریم رحمان و رحیم کی طرف سے نازل کردہ ہے، اس نے اسے اپنے نبی محمد ﷺ پر نازل کیا۔",
+   "backSentences": [
+    "This noble Quran is a revelation from the Most Merciful, the Especially Merciful; He sent it down upon His Prophet Muhammad ﷺ."
+   ],
+   "backTranslation": "This noble Quran is a revelation from the Most Merciful, the Especially Merciful; He sent it down upon His Prophet Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:41:13",
+   "ar": "فإن أعرض هؤلاء المكذبون بعدما بُيَّن لهم من أوصاف القرآن الحميدة، ومن صفات الله العظيم، فقل لهم: قد أنذرتكم عذابًا يستأصلكم مثل عذاب عاد وثمود حين كفروا بربهم وعصوا رسله.",
+   "sentences": [
+    "پھر اگر یہ جھٹلانے والے منہ موڑیں، اس کے بعد کہ ان کے سامنے قرآن کی قابلِ تعریف صفات اور عظیم اللہ کی صفات بیان کر دی گئیں، تو ان سے کہہ دیجیے: میں نے تمہیں ایسے عذاب سے ڈرایا ہے جو تمہیں جڑ سے اکھاڑ دے گا، جیسے عاد اور ثمود کا عذاب جب انہوں نے اپنے رب کا انکار کیا اور اس کے رسولوں کی نافرمانی کی۔"
+   ],
+   "text": "پھر اگر یہ جھٹلانے والے منہ موڑیں، اس کے بعد کہ ان کے سامنے قرآن کی قابلِ تعریف صفات اور عظیم اللہ کی صفات بیان کر دی گئیں، تو ان سے کہہ دیجیے: میں نے تمہیں ایسے عذاب سے ڈرایا ہے جو تمہیں جڑ سے اکھاڑ دے گا، جیسے عاد اور ثمود کا عذاب جب انہوں نے اپنے رب کا انکار کیا اور اس کے رسولوں کی نافرمانی کی۔",
+   "backSentences": [
+    "Then if these deniers turn away, after the praiseworthy attributes of the Quran and the attributes of Allah the Great were made clear to them, say to them: I have warned you of a punishment that will uproot you, like the punishment of 'Ad and Thamud when they disbelieved in their Lord and disobeyed His messengers."
+   ],
+   "backTranslation": "Then if these deniers turn away, after the praiseworthy attributes of the Quran and the attributes of Allah the Great were made clear to them, say to them: I have warned you of a punishment that will uproot you, like the punishment of 'Ad and Thamud when they disbelieved in their Lord and disobeyed His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:41:18",
+   "ar": "ونجَّينا الذين آمنوا من العذاب الذي أخذ عادًا وثمود، وكان هؤلاء الناجون يخافون الله ويتقونه.",
+   "sentences": [
+    "اور ہم نے ان لوگوں کو جو ایمان لائے اس عذاب سے نجات دی جس نے عاد اور ثمود کو پکڑا، اور یہ نجات پانے والے اللہ سے ڈرتے اور اس کا تقویٰ اختیار کرتے تھے۔"
+   ],
+   "text": "اور ہم نے ان لوگوں کو جو ایمان لائے اس عذاب سے نجات دی جس نے عاد اور ثمود کو پکڑا، اور یہ نجات پانے والے اللہ سے ڈرتے اور اس کا تقویٰ اختیار کرتے تھے۔",
+   "backSentences": [
+    "And We saved those who believed from the punishment that seized 'Ad and Thamud, and these saved ones used to fear Allah and have taqwa of Him."
+   ],
+   "backTranslation": "And We saved those who believed from the punishment that seized 'Ad and Thamud, and these saved ones used to fear Allah and have taqwa of Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:41:32",
+   "ar": "وتقول لهم الملائكة: نحن أنصاركم في الحياة الدنيا، نسددكم ونحفظكم بأمر الله، وكذلك نكون معكم في الآخرة، ولكم في الجنة كل ما تشتهيه أنفسكم مما تختارونه، وتَقَرُّ به أعينكم، ومهما طلبتم من شيء وجدتموه بين أيديكم ضيافة وإنعامًا لكم مِن غفور لذنوبكم، رحيم بكم.",
+   "sentences": [
+    "اور فرشتے ان سے کہتے ہیں: ہم دنیا کی زندگی میں تمہارے مددگار ہیں، اللہ کے حکم سے تمہیں سیدھی راہ پر رکھتے اور تمہاری حفاظت کرتے ہیں، اور اسی طرح آخرت میں بھی تمہارے ساتھ ہوں گے، اور تمہارے لیے جنت میں وہ سب کچھ ہے جس کی تمہارے دل خواہش کریں، جسے تم چن لو اور جس سے تمہاری آنکھیں ٹھنڈی ہوں، اور تم جو چیز بھی مانگو گے اسے اپنے سامنے پاؤ گے، تمہاری مہمانی اور انعام کے طور پر، اس کی طرف سے جو تمہارے گناہوں کو بخشنے والا اور تم پر رحم کرنے والا ہے۔"
+   ],
+   "text": "اور فرشتے ان سے کہتے ہیں: ہم دنیا کی زندگی میں تمہارے مددگار ہیں، اللہ کے حکم سے تمہیں سیدھی راہ پر رکھتے اور تمہاری حفاظت کرتے ہیں، اور اسی طرح آخرت میں بھی تمہارے ساتھ ہوں گے، اور تمہارے لیے جنت میں وہ سب کچھ ہے جس کی تمہارے دل خواہش کریں، جسے تم چن لو اور جس سے تمہاری آنکھیں ٹھنڈی ہوں، اور تم جو چیز بھی مانگو گے اسے اپنے سامنے پاؤ گے، تمہاری مہمانی اور انعام کے طور پر، اس کی طرف سے جو تمہارے گناہوں کو بخشنے والا اور تم پر رحم کرنے والا ہے۔",
+   "backSentences": [
+    "And the angels say to them: we are your helpers in worldly life, we guide you aright and protect you by Allah's command, and likewise we will be with you in the Hereafter, and for you in Paradise is everything your souls desire, which you choose and with which your eyes are cooled, and whatever you ask for you will find before you, as hospitality and bounty for you, from the One who forgives your sins and is merciful to you."
+   ],
+   "backTranslation": "And the angels say to them: we are your helpers in worldly life, we guide you aright and protect you by Allah's command, and likewise we will be with you in the Hereafter, and for you in Paradise is everything your souls desire, which you choose and with which your eyes are cooled, and whatever you ask for you will find before you, as hospitality and bounty for you, from the One who forgives your sins and is merciful to you.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.jannah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:41:38",
+   "ar": "فإن استكبر هؤلاء المشركون عن السجود لله، فإن الملائكة الذين عند ربك لا يستكبرون عن ذلك، بل يسبحون له، وينزِّهونه عن كل نقص بالليل والنهار، وهم لا يَفْتُرون عن ذلك، ولا يملون.",
+   "sentences": [
+    "پھر اگر یہ مشرک اللہ کو سجدہ کرنے سے تکبر کریں تو بے شک وہ فرشتے جو آپ کے رب کے پاس ہیں اس سے تکبر نہیں کرتے، بلکہ رات اور دن اس کی تسبیح کرتے ہیں اور اسے ہر نقص سے پاک ٹھہراتے ہیں، اور وہ اس سے نہ سست پڑتے ہیں نہ اکتاتے ہیں۔"
+   ],
+   "text": "پھر اگر یہ مشرک اللہ کو سجدہ کرنے سے تکبر کریں تو بے شک وہ فرشتے جو آپ کے رب کے پاس ہیں اس سے تکبر نہیں کرتے، بلکہ رات اور دن اس کی تسبیح کرتے ہیں اور اسے ہر نقص سے پاک ٹھہراتے ہیں، اور وہ اس سے نہ سست پڑتے ہیں نہ اکتاتے ہیں۔",
+   "backSentences": [
+    "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels who are with your Lord are not arrogant about that, but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary."
+   ],
+   "backTranslation": "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels who are with your Lord are not arrogant about that, but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.mushrikun",
+    "m.rabb"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
