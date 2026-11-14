@@ -1905,6 +1905,134 @@
    "translit": "al-dunyā",
    "render": "今世",
    "back": "this world"
+  },
+  "topic.mudawama": {
+   "ar": "المداومة",
+   "translit": "al-mudāwamah",
+   "render": "持之以恒",
+   "back": "Constancy in deeds",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.insat": {
+   "ar": "الإنصات",
+   "translit": "al-inṣāt",
+   "render": "静心聆听",
+   "back": "Listening in silence",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.muhasabah": {
+   "ar": "محاسبة النفس",
+   "translit": "muḥāsabat al-nafs",
+   "render": "自我反省",
+   "back": "Holding oneself to account",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.tazim": {
+   "ar": "تعظيم الله",
+   "translit": "taʿẓīm Allāh",
+   "render": "尊崇安拉",
+   "back": "Revering Allah",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.sujud": {
+   "ar": "السجود",
+   "translit": "al-sujūd",
+   "render": "叩头",
+   "back": "Prostration",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.fiqh": {
+   "ar": "الفقه",
+   "translit": "al-fiqh",
+   "render": "精通教义（法学）",
+   "back": "Understanding the religion (fiqh)",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.dhikr": {
+   "ar": "ذكر الله",
+   "translit": "dhikr Allāh",
+   "render": "记念安拉",
+   "back": "Remembering Allah",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.amalsalih": {
+   "ar": "العمل الصالح",
+   "translit": "al-ʿamal al-ṣāliḥ",
+   "render": "善功",
+   "back": "Righteous deeds",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.yazid": {
+   "ar": "يزيد بن أبي حبيب",
+   "translit": "Yazīd ibn Abī Ḥabīb",
+   "render": "耶齐德·本·艾比·哈比卜",
+   "back": "Yazid ibn Abi Habib",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.zubayd": {
+   "ar": "زبيد اليامي",
+   "translit": "Zubayd al-Yāmī",
+   "render": "祖拜德·亚米",
+   "back": "Zubayd al-Yami",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.jafar": {
+   "ar": "جعفر بن حيان أبو الأشهب",
+   "translit": "Jaʿfar ibn Ḥayyān Abū al-Ashʿab",
+   "render": "贾法尔·本·海杨·艾布·艾什阿卜",
+   "back": "Ja'far ibn Hayyan Abu al-Ash'ab",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.abuuthman": {
+   "ar": "أبو عثمان النهدي",
+   "translit": "Abū ʿUthmān al-Nahdī",
+   "render": "艾布·奥斯曼·纳赫迪",
+   "back": "Abu Uthman al-Nahdi",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.book.zuhdraqaiq": {
+   "ar": "الزهد والرقائق",
+   "translit": "al-Zuhd wa-al-Raqāʾiq",
+   "render": "淡泊今世与心灵柔软",
+   "back": "al-Zuhd wa-l-Raqa'iq",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.book.musannaf": {
+   "ar": "المصنف",
+   "translit": "al-Muṣannaf",
+   "render": "穆萨奈夫",
+   "back": "al-Musannaf",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.author.ibnmubarak": {
+   "ar": "لعبد الله بن المبارك",
+   "translit": "ʿAbd Allāh ibn al-Mubārak",
+   "render": "阿卜杜拉·本·穆巴拉克",
+   "back": "Abdullah ibn al-Mubarak",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.author.ibnabishaybah": {
+   "ar": "لابن أبي شيبة",
+   "translit": "Ibn Abī Shaybah",
+   "render": "伊本·艾比·舍白",
+   "back": "Ibn Abi Shaybah",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
   }
  },
  "templates": {

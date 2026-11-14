@@ -1558,6 +1558,546 @@
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
+  },
+  {
+   "id": "salaf-54.topic",
+   "ar": "الدعاء",
+   "tr": "दुआ",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-54.text",
+   "ar": "نظرت في بدء هذا الأمر ممن كان، فإذا هو من الله، ونظرت على من تمامه فإذا تمامه على الله، ونظرت ما ملاكه فإذا ملاكه الدعاء",
+   "tr": "मैंने देखा कि यह बात कैसे शुरू होती है और किससे है, तो पाया कि यह अल्लाह की ओर से है। मैंने देखा कि इसकी पूर्णता किस पर निर्भर है, तो पाया कि इसकी पूर्णता अल्लाह पर निर्भर है। और मैंने देखा कि इसका सहारा क्या है, तो पाया कि इसका सहारा दुआ है।",
+   "glossaryTerms": ["topic.dua","w.allah"],
+   "backTranslation": "I considered how this matter begins and from whom it comes, and found that it is from Allah. I considered upon whom its completion rests, and found that its completion rests on Allah. And I considered what its mainstay is, and found that its mainstay is supplication.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-54.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "मुतर्रिफ़ बिन अब्दुल्लाह ने कहा",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-54.source",
+   "ar": "«المصنف» لابن أبي شيبة، ج7، ص179",
+   "tr": "“अल-मुसन्नफ़”, इब्न अबी शैबा, खंड 7, पृ. 179",
+   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-55.topic",
+   "ar": "المداومة",
+   "tr": "कर्म में निरंतरता",
+   "glossaryTerms": ["topic.mudawama"],
+   "backTranslation": "Constancy in deeds",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-55.text",
+   "ar": "أي قوم، المداومة المداومة؛ فإن الله لم يجعل لعمل المؤمن أجلا دون الموت",
+   "tr": "लोगो, निरंतर लगे रहो, निरंतर लगे रहो। अल्लाह ने ईमान वाले के कर्म के लिए मृत्यु के सिवा कोई अवधि नहीं रखी।",
+   "glossaryTerms": ["topic.mudawama","w.allah"],
+   "backTranslation": "O people, keep at it, keep at it. Allah has set no term for a believer's deeds other than death.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-55.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "हसन बसरी ने कहा",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-55.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص7",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 7",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 7",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-56.topic",
+   "ar": "الإنصات",
+   "tr": "चुपचाप सुनना",
+   "glossaryTerms": ["topic.insat"],
+   "backTranslation": "Listening in silence",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-56.text",
+   "ar": "إن المتكلم ينتظر الفتنة، والمنصت ينتظر الرحمة",
+   "tr": "बोलने वाला आज़माइश की प्रतीक्षा में है, और चुपचाप सुनने वाला दया की प्रतीक्षा में है।",
+   "glossaryTerms": ["topic.rahmah"],
+   "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-56.sayer",
+   "ar": "قال يزيد بن أبي حبيب",
+   "tr": "यज़ीद बिन अबी हबीब ने कहा",
+   "glossaryTerms": ["s.name.yazid","tpl.salafSaid"],
+   "backTranslation": "Yazid ibn Abi Habib said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-56.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص18",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 18",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 18",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-57.topic",
+   "ar": "النية",
+   "tr": "नीयत",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-57.text",
+   "ar": "يسرني أن يكون لي في كل شيء نية حتى في الأكل والنوم",
+   "tr": "मुझे यह बात प्रसन्न करती है कि हर चीज़ में मेरी कोई नीयत हो, यहाँ तक कि खाने और सोने में भी।",
+   "glossaryTerms": [],
+   "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-57.sayer",
+   "ar": "قال زبيد اليامي",
+   "tr": "ज़ुबैद अल-यामी ने कहा",
+   "glossaryTerms": ["s.name.zubayd","tpl.salafSaid"],
+   "backTranslation": "Zubayd al-Yami said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-57.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص64",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 64",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 64",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-58.topic",
+   "ar": "محاسبة النفس",
+   "tr": "आत्म-मूल्यांकन (मुहासबा)",
+   "glossaryTerms": ["topic.muhasabah"],
+   "backTranslation": "Holding oneself to account",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-58.text",
+   "ar": "لا يزال العبد بخير ما علم ما الذي يفسد عليه عمله",
+   "tr": "बंदा तब तक भलाई पर रहता है जब तक वह जानता है कि क्या चीज़ उसके कर्म को बिगाड़ती है।",
+   "glossaryTerms": [],
+   "backTranslation": "A servant remains in good so long as he knows what spoils his deeds.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-58.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "हसन बसरी ने कहा",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-58.source",
+   "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
+   "tr": "“अल-मुसन्नफ़”, इब्न अबी शैबा, खंड 19, पृ. 535",
+   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-59.topic",
+   "ar": "تعظيم الله",
+   "tr": "अल्लाह की महिमा मानना",
+   "glossaryTerms": ["topic.tazim"],
+   "backTranslation": "Revering Allah",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-59.text",
+   "ar": "ليعظم جلال الله في صدوركم، فلا تذكروه عند مثل هذا: قول أحدكم للكلب، اللهم أخزه، وللحمار والشاة",
+   "tr": "अल्लाह की महानता तुम्हारे दिलों में बड़ी हो, इसलिए उसे ऐसे मौकों पर याद न करो: तुम में से कोई कुत्ते से कहे “ऐ अल्लाह, इसे रुसवा कर”, या गधे और बकरी से।",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Let the majesty of Allah be great in your hearts, and do not mention Him in the like of this: one of you saying to a dog, “O Allah, disgrace it,” or to a donkey or a sheep.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-59.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "मुतर्रिफ़ बिन अब्दुल्लाह ने कहा",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-59.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص71",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 71",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 71",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-60.topic",
+   "ar": "السجود",
+   "tr": "सज्दा",
+   "glossaryTerms": ["topic.sujud"],
+   "backTranslation": "Prostration",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-60.text",
+   "ar": "ما من الدنيا شيء آسى عليه إلا السجود لله",
+   "tr": "इस दुनिया में मुझे किसी चीज़ का अफ़सोस नहीं, सिवाय अल्लाह के लिए सज्दा करने के।",
+   "glossaryTerms": ["topic.sujud","w.dunya"],
+   "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-60.sayer",
+   "ar": "قال مسروق بن الأجدع",
+   "tr": "मसरूक़ बिन अजदा ने कहा",
+   "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
+   "backTranslation": "Masruq ibn al-Ajda' said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-60.source",
+   "ar": "«المصنف» لابن أبي شيبة، ج7، ص148",
+   "tr": "“अल-मुसन्नफ़”, इब्न अबी शैबा, खंड 7, पृ. 148",
+   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-61.topic",
+   "ar": "التوبة",
+   "tr": "तौबा",
+   "glossaryTerms": ["topic.tawbah"],
+   "backTranslation": "Repentance",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-61.text",
+   "ar": "إن الرجل ليذنب الذنب، فما يزال به كئيبا حتى يدخل الجنة",
+   "tr": "आदमी कोई गुनाह कर बैठता है, फिर वह गुनाह उसे उदास रखता है, यहाँ तक कि वह जन्नत में दाख़िल हो जाता है।",
+   "glossaryTerms": ["w.jannah"],
+   "backTranslation": "A man commits a sin, and it keeps him sorrowful until he enters Paradise.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-61.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "हसन बसरी ने कहा",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-61.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص53",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 53",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 53",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-62.topic",
+   "ar": "الإخلاص",
+   "tr": "निष्ठा (इख़लास)",
+   "glossaryTerms": ["topic.ikhlas"],
+   "backTranslation": "Sincerity",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-62.text",
+   "ar": "عليك بالذي يبقى لك عند الله، فإن ما بقي عند الله بقي عند الناس، وما لم يبق عند الله لم يبق عند الناس",
+   "tr": "उसे थामे रखो जो अल्लाह के यहाँ तुम्हारे लिए बाक़ी रहता है, क्योंकि जो अल्लाह के यहाँ बाक़ी रहता है वह लोगों के यहाँ भी बाक़ी रहता है, और जो अल्लाह के यहाँ बाक़ी नहीं रहता वह लोगों के यहाँ भी बाक़ी नहीं रहता।",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Hold to what lasts for you with Allah, for what lasts with Allah lasts with people, and what does not last with Allah does not last with people.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-62.sayer",
+   "ar": "قال عمر بن عبد العزيز",
+   "tr": "उमर बिन अब्दुल अज़ीज़ ने कहा",
+   "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
+   "backTranslation": "Umar ibn Abd al-Aziz said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-62.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص63",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 63",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-63.topic",
+   "ar": "النية",
+   "tr": "नीयत",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-63.text",
+   "ar": "ملاك هذه الأعمال النيات؛ فإن الرجل يبلغ بنيته ما لا يبلغ بعمله",
+   "tr": "इन कर्मों का सहारा नीयतें हैं, क्योंकि आदमी अपनी नीयत से वह पा लेता है जो अपने कर्म से नहीं पाता।",
+   "glossaryTerms": [],
+   "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-63.sayer",
+   "ar": "قال جعفر بن حيان أبو الأشهب",
+   "tr": "जाफ़र बिन हय्यान अबुल-अशहब ने कहा",
+   "glossaryTerms": ["s.name.jafar","tpl.salafSaid"],
+   "backTranslation": "Ja'far ibn Hayyan Abu al-Ash'ab said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-63.source",
+   "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص63",
+   "tr": "“अज़-ज़ुह्द वर-रक़ाइक़”, अब्दुल्लाह बिन मुबारक, पृ. 63",
+   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-64.topic",
+   "ar": "الفقه",
+   "tr": "दीन की गहरी समझ (फ़िक़्ह)",
+   "glossaryTerms": ["topic.fiqh"],
+   "backTranslation": "Understanding the religion (fiqh)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-64.text",
+   "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
+   "tr": "सच्चा फ़क़ीह (दीन की गहरी समझ रखने वाला) वही है जो दुनिया से बेरग़बत हो, अपने दीन में सूझ-बूझ रखता हो और अपने रब की इबादत पर पाबंदी से लगा रहता हो।",
+   "glossaryTerms": ["w.dunya"],
+   "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-64.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "हसन बसरी ने कहा",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-64.source",
+   "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
+   "tr": "“अल-मुसन्नफ़”, इब्न अबी शैबा, खंड 19, पृ. 535",
+   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-65.topic",
+   "ar": "ذكر الله",
+   "tr": "अल्लाह का ज़िक्र",
+   "glossaryTerms": ["topic.dhikr"],
+   "backTranslation": "Remembering Allah",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-65.text",
+   "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
+   "tr": "मैं जानता हूँ कि मेरा रब मुझे कब याद करता है। लोगों ने पूछा: यह कैसे? उन्होंने कहा: अल्लाह कहता है: “तुम मुझे याद करो” ... “मैं तुम्हें याद करूँगा” [अल-बक़रा: 152]। तो जब मैं अल्लाह को याद करता हूँ, तो वह मुझे याद करता है।",
+   "glossaryTerms": ["tpl.saidGrade","w.allah"],
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me” ... “I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine",
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:152",
+     "sura": 2,
+     "aya": 152,
+     "sourceKey": "hindi_omari",
+     "source": "the hindi_omari translation of the meanings in our data",
+     "text": "तुम मुझे याद करो"
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:152",
+     "sura": 2,
+     "aya": 152,
+     "sourceKey": "hindi_omari",
+     "source": "the hindi_omari translation of the meanings in our data",
+     "text": "मैं तुम्हें याद करूँगा"
+    }
+   ]
+  },
+  {
+   "id": "salaf-65.sayer",
+   "ar": "قال أبو عثمان النهدي",
+   "tr": "अबू उस्मान अन-नहदी ने कहा",
+   "glossaryTerms": ["s.name.abuuthman","tpl.salafSaid"],
+   "backTranslation": "Abu Uthman al-Nahdi said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-65.source",
+   "ar": "«المصنف» لابن أبي شيبة، ج7، ص206",
+   "tr": "“अल-मुसन्नफ़”, इब्न अबी शैबा, खंड 7, पृ. 206",
+   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-66.topic",
+   "ar": "العمل الصالح",
+   "tr": "नेक अमल",
+   "glossaryTerms": ["topic.amalsalih"],
+   "backTranslation": "Righteous deeds",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-66.text",
+   "ar": "انظر الذي تحب أن يكون معك في الآخرة فقدمه اليوم، وانظر الذي تكره أن يكون معك ثَمَّ فاتركه اليوم",
+   "tr": "देखो कि तुम आख़िरत में अपने साथ क्या चाहते हो, तो उसे आज ही आगे भेज दो; और देखो कि वहाँ अपने साथ क्या नहीं चाहते, तो उसे आज ही छोड़ दो।",
+   "glossaryTerms": ["w.akhirah"],
+   "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-66.sayer",
+   "ar": "قال أبو حازم سلمة بن دينار",
+   "tr": "अबू ह़ाज़िम सलमा बिन दीनार ने कहा",
+   "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
+   "backTranslation": "Abu Hazim Salamah ibn Dinar said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-66.source",
+   "ar": "«المصنف» لابن أبي شيبة، ج7، ص193",
+   "tr": "“अल-मुसन्नफ़”, इब्न अबी शैबा, खंड 7, पृ. 193",
+   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   }
  ]
 }
