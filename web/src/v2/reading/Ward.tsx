@@ -20,8 +20,8 @@ import { KhatmaHadiths } from '../wird/KhatmaHadiths'
 
 // «ختمتي» (add-ons 0072-add154 §٢, 0072-add163 §٢.2; board E1): a month by default, seven days shown as suggested, any
 // length from three days up; three days at the least in every plan the app makes (../wird/model.ts KHATMA_MIN_DAYS). The
-// hadiths of the khatma's length wait for the coordinator's file (add-on 0072-add163 §٢.1): their place under the field
-// is ../wird/KhatmaHadiths.tsx, empty until the file's text is in the data.
+// hadiths of the khatma's length (from Talal's file of sunnah.com pages, add-on 0072-add165 §١) and Ibn Rajab's words on
+// the virtuous times are under the field: ../wird/KhatmaHadiths.tsx.
 const PRESETS = [KHATMA_DEFAULT_DAYS, KHATMA_SUGGESTED_DAYS, 15, 60]
 
 /** «وردي» (reply 0032 C-5, boards WardAfter and WardAfterN): a khatma in a chosen number of days, today's portion,

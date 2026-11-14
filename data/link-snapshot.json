@@ -7922,6 +7922,10 @@
    "ok": true,
    "final": "https://islamhouse.com/ar"
   },
+  "https://islamhouse.com/ar/books/5271/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/az/books/43365/": {
    "status": 200,
    "ok": true
@@ -10588,6 +10592,11 @@
     "a415f50074a77375": true
    }
   },
+  "https://shamela.ws/book/10443/1096#p2": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/10443/1096"
+  },
   "https://shamela.ws/book/10495/1069#p6": {
    "status": 200,
    "ok": true,
@@ -10702,6 +10711,11 @@
   "https://shamela.ws/book/11318": {
    "status": 200,
    "ok": true
+  },
+  "https://shamela.ws/book/11363/169#p3": {
+   "status": 200,
+   "ok": true,
+   "final": "https://shamela.ws/book/11363/169"
   },
   "https://shamela.ws/book/11363/206#p6": {
    "status": 200,
@@ -11863,6 +11877,12 @@
    "blocked": true,
    "error": "the site answers automated clients with 403: opened by hand"
   },
+  "https://sunnah.com/abudawud:1394": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
   "https://sunnah.com/abudawud:175": {
    "status": 403,
    "ok": false,
@@ -11882,6 +11902,12 @@
    "error": "the site answers automated clients with 403: opened by hand"
   },
   "https://sunnah.com/abudawud:990": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/bukhari:5054": {
    "status": 403,
    "ok": false,
    "blocked": true,
@@ -11930,6 +11956,12 @@
    "error": "the site answers automated clients with 403: opened by hand"
   },
   "https://sunnah.com/tirmidhi:240": {
+   "status": 403,
+   "ok": false,
+   "blocked": true,
+   "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://sunnah.com/tirmidhi:2949": {
    "status": 403,
    "ok": false,
    "blocked": true,
