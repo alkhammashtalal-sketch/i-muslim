@@ -22,7 +22,7 @@
 // from the art with a larger text frame, a panel over the art on their text cards, their cover and closing card the
 // art's own composition.
 import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, layoutDeck, numberIn, SIZES, type Block, type CardOpts, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
-import { floorPx, minPx, SAFE, type TextRole } from './legible'
+import { faceUp, floorPx, inWell, leastPx, minPx, SAFE, WELL_MARGIN, type TextRole, type Well } from './legible'
 import { cardsStrings } from './strings'
 import { drawStoreQr, qrCount } from './qr'
 import { drawPanel, ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, panelShape, type IllShape, type Panel, type Rect } from './illuminated'
@@ -140,7 +140,16 @@ type Spec = {
   /** The person's options (add-on 0072-add163 §٤): the body's size and Urdu's face. */
   opt: CardOpts
   shape: Shape
+  /** The short lines of a text (the source, the takhrij, the headings) in the design's naskh (a plain Latin face for
+   *  other scripts) instead of its decorative face, for a section its frame holds only so (decision 63). */
+  plainShort?: boolean
 }
+
+/** Whether a design writes its short lines in a decorative face its least sizes make larger (add-on 0072-add170 §٢:
+ *  Katibeh, Bouazzi Maghribi, Scheherazade's medium; Cormorant for other scripts). */
+const decoUp = (d: Spec) => [d.kit.meta, d.kit.latinTitle, d.kit.latin].some((f) => faceUp(fontOf(f, 10)) > 1)
+/** The same design with its short lines in its naskh (and a plain Latin face): for a section its frame holds only so. */
+const plainOf = (d: Spec): Spec => ({ ...d, plainShort: true })
 
 /** The scale a long text may be drawn down to in a design: where its largest body text reaches the body's least size;
  *  under it every body text is at its least already (add-on 0072-add162 §1). 1 when none is larger than the least. */
@@ -267,14 +276,24 @@ type FaceRole = 'title' | 'meta' | 'body' | 'bold'
 /** The face a text is drawn in: Arabic script in the kit's face of its role (Urdu in Nastaliq, or the kit's naskh when the
  *  person chose it; add-on 0072-add163 §٤ الخطوط 6), every other script in the kit's Latin face (bold for the titles
  *  and the short lines). */
-export function faceFor(d: Pick<Spec, 'kit' | 'opt'>, role: FaceRole, t: string, urdu = false): Face {
+export function faceFor(d: Pick<Spec, 'kit' | 'opt' | 'plainShort'>, role: FaceRole, t: string, urdu = false): Face {
   const k = d.kit
   const strong = role === 'title' || role === 'meta' || role === 'bold'
+  // a section a design drawn from the art holds only with its short lines in its naskh (decision 63)
+  if (d.plainShort && (role === 'meta' || role === 'title')) return katibehFor(t) ? k.body : FACES.serifB
   if (!katibehFor(t)) return strong ? k.latinTitle : k.latin
   if (urdu) return d.opt.urdu === 'nastaliq' ? (strong ? FACES.nastaliqB : FACES.nastaliq) : strong ? k.bold : k.body
   return role === 'title' ? k.title : role === 'meta' ? k.meta : role === 'bold' ? k.bold : k.body
 }
 const fontOf = (f: Face, px: number) => `${f.weight} ${px}px ${f.stack}`
+/** A size of a role in a face: never under the role's least, and a decorative face whose letters are small larger by
+ *  their measured height (add-on 0072-add170 §٢, ./legible.ts faceUp: Katibeh, Bouazzi Maghribi, Scheherazade's medium,
+ *  Cormorant). */
+const sizeIn = (f: Face, px: number, role: TextRole) => Math.max(leastPx(role, fontOf(f, 10)), Math.round(px * 2) / 2)
+/** The font of a role's text in a face, at `px` or its least. */
+const fontIn = (f: Face, px: number, role: TextRole) => fontOf(f, sizeIn(f, px, role))
+/** The size in px a font string draws at. */
+const pxIn = (font: string) => parseFloat(/(\d+(?:\.\d+)?)px/.exec(font)?.[1] ?? '0')
 /** A row's least line height: its face's (Face.lh), so no two of its lines touch, nor its line and the next row's. */
 const rowLh = (font: string) => {
   const px = parseFloat(/(\d+(?:\.\d+)?)px/.exec(font)?.[1] ?? '0')
@@ -284,8 +303,8 @@ const rowLh = (font: string) => {
 /** A short line's font: the kit's meta face (or its Latin bold), `lang` the set's (an Urdu line in Nastaliq). */
 // An Urdu short line (a heading, a source, the number) in the kit's own face, which has Urdu's letters: Nastaliq is for
 // Urdu's texts (its line of 3.35 made each short line a third of a card); «النستعليق» writes its short lines in it.
-const metaFont = (d: Spec, t: string, px: number, _lang?: string) => fontOf(faceFor(d, 'meta', t), px)
-const titleFont = (d: Spec, t: string, px: number, _lang?: string) => fontOf(faceFor(d, 'title', t), px)
+const metaFont = (d: Spec, t: string, px: number, _lang?: string) => fontIn(faceFor(d, 'meta', t), px, 'chrome')
+const titleFont = (d: Spec, t: string, px: number, _lang?: string) => fontIn(faceFor(d, 'title', t), px, 'chrome')
 /** The least line height of a font string's face (Face.lh), by its stack. */
 const faceLh = (font: string): number => {
   for (const f of Object.values(FACES)) if (font.endsWith(f.stack) && font.startsWith(`${f.weight} `)) return f.lh
@@ -523,13 +542,13 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
   // (an Urdu short line in the kit's naskh as an Arabic one, at its size: URDU_UP was for Urdu in the interface's
   // face, whose Urdu letters are small; Urdu's texts keep it, in Nastaliq)
   const deco = (px: number, t: string, role: TextRole = 'source') => {
-    const f = katibehFor(t) ? faceFor(d, 'meta', t) : role === 'chrome' ? d.kit.latinTitle : d.kit.latin
-    return fontOf(f, dpx(px, role))
+    const f = katibehFor(t) ? faceFor(d, 'meta', t) : d.plainShort ? (role === 'chrome' ? FACES.serifB : FACES.serif) : role === 'chrome' ? d.kit.latinTitle : d.kit.latin
+    return fontIn(f, dpx(px, role), role)
   }
   // a text: Arabic in the kit's body face (bold for a hadith), another script in its Latin face, Urdu in its own
   const textFont = (px: number, t: string, lang: string, bold = false) => {
     const ur = isUrduText(lang, t, true)
-    return fontOf(faceFor(d, bold ? 'bold' : 'body', t, ur), dpx(px, 'body', ur ? URDU_UP : 1))
+    return fontIn(faceFor(d, bold ? 'bold' : 'body', t, ur), dpx(px, 'body', ur ? URDU_UP : 1), 'body')
   }
   const decoLh = (px: number, role: TextRole = 'source') => dpx(px, role) * 1.3
   const uiDir = deck.dir
@@ -555,7 +574,7 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
     add('source', b.source, deco(d.ref * 0.8, b.source), decoLh(d.ref * 0.8), uiDir, 2 * s)
     if (b.meaning) {
       const ur = isUrduText(b.meaning.lang, b.meaning.text, true)
-      add('meaning', b.meaning.text, fontOf(faceFor(d, 'body', b.meaning.text, ur), dpx(latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang))), dpx(latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)) * 1.55, b.meaning.dir, 24 * s)
+      add('meaning', b.meaning.text, fontIn(faceFor(d, 'body', b.meaning.text, ur), dpx(latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)), 'source'), dpx(latinOf(d, b.meaning.lang), 'source', upOf(b.meaning.lang)) * 1.55, b.meaning.dir, 24 * s)
       add('meaningBy', b.meaning.by, deco(d.ref * 0.8, b.meaning.by), decoLh(d.ref * 0.8), b.meaning.dir, 4 * s)
     }
     return rows
@@ -629,13 +648,13 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
   // (an Urdu short line in the kit's naskh as an Arabic one, at its size: URDU_UP was for Urdu in the interface's
   // face, whose Urdu letters are small; Urdu's texts keep it, in Nastaliq)
   const line = (t: string, base: number, role: TextRole, strong = false, _lang = deck.lang) => {
-    const f = katibehFor(t) ? faceFor(d, strong ? 'meta' : 'body', t) : strong ? d.kit.latinTitle : d.kit.latin
-    return fontOf(f, px(base, role))
+    const f = katibehFor(t) ? faceFor(d, strong ? 'meta' : 'body', t) : d.plainShort ? (strong ? FACES.serifB : FACES.serif) : strong ? d.kit.latinTitle : d.kit.latin
+    return fontIn(f, px(base, role), role)
   }
   // a text: Arabic in the kit's body face (bold for a hadith), another script in its Latin face, Urdu in its own
   const textFont = (base: number, t: string, lang: string, bold = false, role: TextRole = 'body') => {
     const ur = isUrduText(lang, t, true)
-    return fontOf(faceFor(d, bold ? 'bold' : 'body', t, ur), px(base, role, ur ? URDU_UP : 1))
+    return fontIn(faceFor(d, bold ? 'bold' : 'body', t, ur), px(base, role, ur ? URDU_UP : 1), role)
   }
   const refLh = px(d.ref, 'source') * 1.5
   const uiDir = deck.dir
@@ -741,6 +760,9 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
   const got = kept.byForm.get(form)
   if (got) return got
   const d = spec(style, shape, opt)
+  // a design drawn from the art whose decorative short lines are larger by their letters: a section it holds only with
+  // them in its naskh is held so (decision 63)
+  const dp = decoUp(d) ? plainOf(d) : null
   const ctx = measureCtx()
   const heights = new WeakMap<Block, Map<string, number>>()
   const fitting = new WeakMap<Block, Map<string, boolean>>()
@@ -763,9 +785,12 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     words: true,
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
-        const rows = rowsOf(ctx, deck, pieceOf(block, text, first), d, 1, section.heading, toneOf(deck, section.tone))
-        const [top, bot] = inkOver([rows])
-        return rowsHeight(rows) + top + bot
+        const h = (dd: Spec) => {
+          const rows = rowsOf(ctx, deck, pieceOf(block, text, first), dd, 1, section.heading, toneOf(deck, section.tone))
+          const [top, bot] = inkOver([rows])
+          return rowsHeight(rows) + top + bot
+        }
+        return dp ? Math.min(h(d), h(dp)) : h(d)
       }),
     // Drawn smaller, as drawPage would, down to the design's scale floor (every text at its least size there, add-on
     // 0072-add162 §1): it fits when it fits at the smallest size scaleFor tries (scaleFor takes that size whatever the
@@ -774,9 +799,12 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
       once(fitting, block, keyOf(text, first, section), () => {
         const piece = pieceOf(block, text, first)
         const tone = toneOf(deck, section.tone)
-        const rows = [rowsOf(ctx, deck, piece, d, smallestOf(d), section.heading, tone, true)]
-        if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
-        return scaleFor(ctx, deck, [piece], d, section.heading, tone).fits
+        const fitsIn = (dd: Spec) => {
+          const rows = [rowsOf(ctx, deck, piece, dd, smallestOf(dd), section.heading, tone, true)]
+          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
+          return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
+        }
+        return fitsIn(d) || (!!dp && fitsIn(dp))
       }),
   }
   kept.byForm.set(form, m)
@@ -895,24 +923,31 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
   if (!m) byForm.set(form, (m = new Map()))
   const got = m.get(p)
   if (got) return got
-  const d = spec(o.style, o.shape, opt)
+  const d0 = spec(o.style, o.shape, opt)
   const ctx = measureCtx()
   const tone = toneOf(o.deck, p.section.tone)
   const mine = o.pages.filter((x): x is Extract<Page, { kind: 'body' }> => x.kind === 'body' && x.section === p.section)
-  if (mine.length <= 1) {
-    const f = scaleFor(ctx, o.deck, p.pieces, d, p.section.heading, tone)
-    m.set(p, f)
-    return f
+  /** Every card of the section at one size in a design (its variant). */
+  const fitAll = (d: Spec): Fit[] => {
+    if (mine.length <= 1) return [scaleFor(ctx, o.deck, p.pieces, d, p.section.heading, tone)]
+    let each = mine.map((x) => scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { grow: false }))
+    // the smallest size any card needs; again from there until every card takes it (on the leaf a card may need a
+    // smaller one still to be clear of its specks)
+    for (let k = 0; k < 40; k++) {
+      const top = Math.min(...each.map((e) => e.s))
+      if (each.every((e) => Math.abs(e.s - top) < 1e-9)) break
+      each = mine.map((x, i) => (Math.abs(each[i].s - top) < 1e-9 ? each[i] : scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { top, grow: false })))
+    }
+    return each
   }
-  let each = mine.map((x) => scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { grow: false }))
-  // the smallest size any card needs; again from there until every card takes it (on the leaf a card may need a
-  // smaller one still to be clear of its specks)
-  for (let k = 0; k < 40; k++) {
-    const top = Math.min(...each.map((e) => e.s))
-    if (each.every((e) => Math.abs(e.s - top) < 1e-9)) break
-    each = mine.map((x, i) => (Math.abs(each[i].s - top) < 1e-9 ? each[i] : scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { top, grow: false })))
+  let each = fitAll(d0)
+  // a section the design drawn from the art holds only with its short lines in its naskh (decision 63)
+  if (each.some((e) => !e.fits) && decoUp(d0)) {
+    const plain = fitAll(plainOf(d0))
+    if (plain.every((e) => e.fits)) each = plain
   }
-  mine.forEach((x, k) => m!.set(x, each[k]))
+  if (mine.length <= 1) m.set(p, each[0])
+  else mine.forEach((x, k) => m!.set(x, each[k]))
   return m.get(p)!
 }
 
@@ -1343,17 +1378,132 @@ const cpx = (px: number, role: TextRole = 'chrome') => floorPx(role, px)
 /** «الجزء ٢ من ٣» of a post's cover, or nothing when the set is one post. */
 const partLine = (o: DrawOpts, p: Page): string => (p.pos && p.pos.posts > 1 && o.partOf ? o.partOf.replace('{i}', digitsOf(o.deck.lang, p.pos.post)).replace('{n}', digitsOf(o.deck.lang, p.pos.posts)) : '')
 
+/** A short line, its ink's middle on `y` (add-on 0072-add170 §١): by the line's measured ink, not the face's line box,
+ *  whose middle lies far from the ink of a Nastaliq, a Katibeh or a Kufi word (a Nastaliq name rose half its size). */
 const text = (ctx: CanvasRenderingContext2D, t: string, x: number, y: number, font: string, color: string, align: CanvasTextAlign, dir: 'rtl' | 'ltr', alpha = 1) => {
   ctx.save()
   ctx.font = font
   ctx.fillStyle = color
   ctx.textAlign = align
   ctx.direction = dir
-  ctx.textBaseline = 'middle'
+  ctx.textBaseline = 'alphabetic'
   ctx.globalAlpha = alpha
-  ctx.fillText(t, x, y)
+  const m = ctx.measureText(t)
+  ctx.fillText(t, x, y + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2)
   ctx.restore()
 }
+/** The lines of a block, `lh` apart, the first's middle at `y`: one baseline step for all (a paragraph's lines as one),
+ *  the block's ink (its first line's top to its last's foot) centred on its lines' middles. */
+function textLines(ctx: CanvasRenderingContext2D, lines: string[], x: number, y: number, lh: number, font: string, color: string, align: CanvasTextAlign, dir: 'rtl' | 'ltr') {
+  if (!lines.length) return
+  ctx.save()
+  ctx.font = font
+  ctx.fillStyle = color
+  ctx.textAlign = align
+  ctx.direction = dir
+  ctx.textBaseline = 'alphabetic'
+  const off = (ctx.measureText(lines[0]).actualBoundingBoxAscent - ctx.measureText(lines[lines.length - 1]).actualBoundingBoxDescent) / 2
+  lines.forEach((l, k) => ctx.fillText(l, x, y + k * lh + off))
+  ctx.restore()
+}
+
+// MARK: - A name or a number inside a shape (add-on 0072-add170 §١)
+
+/** Each name or number written in a shape on the card being drawn, for the checks (drawPage writes them on the canvas:
+ *  dataset.wells; worker/test/cards-legible-0072-add170.test.ts). */
+let wells: (Well & { lines: string[]; fonts: string[]; role: string })[] = []
+
+/** The ways a text may be cut into `n` lines between its words, each line's words in order (one way for one line). */
+function splitsOf(t: string, n: number): string[][] {
+  const w = t.split(/\s+/).filter(Boolean)
+  if (n <= 1 || w.length < 2) return [[w.join(' ')]]
+  if (n === 2) return w.slice(1).map((_, i) => [w.slice(0, i + 1).join(' '), w.slice(i + 1).join(' ')])
+  return []
+}
+
+/** A name or a number written in its shape: centred on the shape's centre by its measured ink (the box of its letters,
+ *  measureText's actualBoundingBox*), never by its baseline or its face's line box, across and down; its ink 8% of the
+ *  shape's diameter inside its ring (./legible.ts inWell). From `from` px down to its least (`font` floors it there:
+ *  the labels' 31 px, larger for a decorative face with small letters), on one line; then on two, again from `from`;
+ *  where none fits, at its least on as many lines as the shape's width takes, never cut. */
+function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (px: number) => string, from: number, color: string, dir: 'rtl' | 'ltr', role: string, dry = false): { px: number; lines: string[]; fits: boolean } {
+  type At = { lines: string[]; xs: number[]; ys: number[]; box: Box }
+  const place = (px: number, lines: string[]): At => {
+    const f0 = font(px)
+    ctx.font = f0
+    ctx.direction = dir
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'alphabetic'
+    const real = pxIn(f0)
+    const ms = lines.map((l) => ctx.measureText(l))
+    // each line under the one before by their ink and LINE_GAP, and never nearer than its face's own least line height
+    // (./styles/kit.ts Face.lh)
+    const ys = [0]
+    for (let k = 1; k < lines.length; k++) ys.push(ys[k - 1] + Math.max(ms[k - 1].actualBoundingBoxDescent + ms[k].actualBoundingBoxAscent + LINE_GAP, real * Math.max(1.15, faceLh(f0))))
+    const top = -ms[0].actualBoundingBoxAscent
+    const bottom = ys[ys.length - 1] + ms[ms.length - 1].actualBoundingBoxDescent
+    const off = well.cy - (top + bottom) / 2
+    const xs = ms.map((m) => well.cx - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2)
+    const box = { x0: Math.min(...ms.map((m, k) => xs[k] - m.actualBoundingBoxLeft)), x1: Math.max(...ms.map((m, k) => xs[k] + m.actualBoundingBoxRight)), y0: top + off, y1: bottom + off }
+    return { lines, xs, ys: ys.map((y) => y + off), box }
+  }
+  const least = pxIn(font(0))
+  let got: At | null = null
+  let px = Math.max(from, least)
+  for (const n of [1, 2]) {
+    for (px = Math.max(from, least); !got && px >= least; px -= 2) {
+      // the most even cut into n lines at this size (the narrowest widest line)
+      let best: At | null = null
+      for (const ls of splitsOf(t, n)) {
+        const at = place(px, ls)
+        if (!best || at.box.x1 - at.box.x0 < best.box.x1 - best.box.x0) best = at
+      }
+      if (best && inWell(best.box, well)) got = best
+    }
+    if (got) {
+      px += 2
+      break
+    }
+  }
+  const fits = !!got
+  if (dry) return { px: pxIn(font(px)), lines: got?.lines ?? [], fits }
+  if (!got) {
+    // at its least, its words over as many lines as the shape's inner width takes: past the margin, never cut
+    px = least
+    ctx.font = font(px)
+    ctx.direction = dir
+    const inner = (well.kind === 'rect' ? well.w! : 2 * well.r) * (1 - 2 * (well.margin ?? (well.kind === 'rect' ? 0 : WELL_MARGIN)))
+    got = place(px, wrapText(ctx, t, inner))
+  }
+  ctx.save()
+  ctx.font = font(px)
+  ctx.fillStyle = color
+  ctx.direction = dir
+  ctx.textAlign = 'center'
+  ctx.textBaseline = 'alphabetic'
+  got.lines.forEach((l, k) => ctx.fillText(l, got!.xs[k], got!.ys[k]))
+  ctx.restore()
+  wells.push({ ...well, lines: got.lines, fonts: got.lines.map(() => font(px)), role })
+  return { px: pxIn(font(px)), lines: got.lines, fits }
+}
+
+/** The middle of a short line's ink at `y`, moved the least it must so its ink lies between `lo` and `hi`: a tall
+ *  face's line (Nastaliq's «مسلم» is twice its size tall) set on the line meant for a naskh's, kept out of a story's
+ *  bands and inside the writing frame (add-on 0072-add170 §٣). */
+function inkWithin(ctx: CanvasRenderingContext2D, t: string, font: string, dir: 'rtl' | 'ltr', y: number, lo: number, hi: number): number {
+  ctx.save()
+  ctx.font = font
+  ctx.direction = dir
+  ctx.textBaseline = 'alphabetic'
+  const m = ctx.measureText(t)
+  ctx.restore()
+  const h = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+  return Math.min(Math.max(y, lo + h / 2), hi - h / 2)
+}
+/** Where the head's and the foot's lines of a design of ./styles may lie: inside its writing frame (40 px in), on a
+ *  story between its app's bands; on a cover, whose foot's line is in the middle where a frame may set an ornament (the
+ *  diamond of «الرقعة» on the square), the foot 20 px further in. */
+const lookBand = (d: Spec, cover = false) => (isStory(d.shape) ? { lo: d.safe.top + 2, hi: d.safe.bottom - 2 } : { lo: 42, hi: d.H - (cover ? 62 : 42) })
 
 /** The text's side: right for right-to-left. */
 const sideX = (d: Spec, dir: 'rtl' | 'ltr') => (dir === 'rtl' ? d.box.x1 : d.box.x0)
@@ -1422,34 +1572,42 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
   const num = cornerOf(lang, o.corner, at, n)
   const mf = (t: string, px: number) => metaFont(d, t, cpx(px), lang)
   const cx = (L.x0 + L.x1) / 2
+  const band = lookBand(d)
+  const headY = inkWithin(ctx, num, mf(num, 32), dir, L.headY, band.lo, band.hi)
   if (look.head === 'col') {
-    text(ctx, num, cx, L.headY, mf(num, 32), P.num, 'center', dir)
+    text(ctx, num, cx, headY, mf(num, 32), P.num, 'center', dir)
     // the heading under the number, their lines apart by both faces' half line (./styles/kit.ts Face.lh)
-    const hy = L.headY + Math.max(62, (faceLh(mf(num, 32)) * 32 + faceLh(mf(heading, 34)) * 34) / 2)
+    const hy = headY + Math.max(62, (faceLh(mf(num, 32)) * 32 + faceLh(mf(heading, 34)) * 34) / 2)
     if (heading && !closing) chipText(ctx, d, heading, cx, hy, mf(heading, 34), P.label, 'center', dir)
   } else {
     if (heading && !closing) chipText(ctx, d, heading, rtl ? L.x1 : L.x0, L.headY, mf(heading, 34), P.label, rtl ? 'right' : 'left', dir)
-    text(ctx, num, rtl ? L.x0 : L.x1, L.headY, mf(num, 32), P.num, rtl ? 'left' : 'right', dir)
+    text(ctx, num, rtl ? L.x0 : L.x1, headY, mf(num, 32), P.num, rtl ? 'left' : 'right', dir)
   }
-  if (!closing) text(ctx, o.appName, look.align === 'center' ? cx : rtl ? L.x1 : L.x0, L.footY, mf(o.appName, 32), P.app, look.align === 'center' ? 'center' : rtl ? 'right' : 'left', dir)
+  if (!closing) text(ctx, o.appName, look.align === 'center' ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, mf(o.appName, 32), dir, L.footY, band.lo, band.hi), mf(o.appName, 32), P.app, look.align === 'center' ? 'center' : rtl ? 'right' : 'left', dir)
 }
 
-/** A heading on the look's chip (a lapis cartouche in «النستعليق»), or as a plain line. */
+/** A heading on the look's chip (a lapis cartouche in «النستعليق»), or as a plain line. The chip as large as the
+ *  heading's ink and 40 px each side, 14 px over and under it at the least, the heading centred in it by its ink
+ *  (add-on 0072-add170 §١: by the face's line box, a Nastaliq heading rose out of its cartouche's middle). */
 function chipText(ctx: CanvasRenderingContext2D, d: Spec, t: string, x: number, y: number, font: string, color: string, align: CanvasTextAlign, dir: 'rtl' | 'ltr') {
   const chip = d.look?.chip
   if (!chip) return text(ctx, t, x, y, font, color, align, dir)
   ctx.save()
   ctx.font = font
   ctx.direction = dir
-  const w = ctx.measureText(t).width + 80
-  const px = parseFloat(/(\d+(?:\.\d+)?)px/.exec(font)?.[1] ?? '34')
-  const h = px * Math.max(1.5, faceLh(font) * 0.75)
+  ctx.textAlign = 'center'
+  ctx.textBaseline = 'alphabetic'
+  const m = ctx.measureText(t)
+  const ink = m.actualBoundingBoxLeft + m.actualBoundingBoxRight
+  const w = Math.max(m.width, ink) + 80
+  const px = pxIn(font)
+  const h = Math.max(px * Math.max(1.5, faceLh(font) * 0.75), m.actualBoundingBoxAscent + m.actualBoundingBoxDescent + 28)
   const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x
   ctx.fillStyle = chip.fill
   roundRect(ctx, x0, y - h / 2, w, h, 14)
   ctx.fill()
   ctx.restore()
-  text(ctx, t, align === 'center' ? x : align === 'right' ? x - 40 : x + 40, y, font, chip.ink, align, dir)
+  wellText(ctx, t, { kind: 'rect', cx: x0 + w / 2, cy: y, r: 0, w, h }, () => font, 0, chip.ink, dir, 'chip')
 }
 
 // MARK: - The illuminated designs
@@ -1494,19 +1652,40 @@ function inkText(ctx: CanvasRenderingContext2D, role: string, t: string, x: numb
 /** A short line in a slot of the cartouche (its crown, its foot), as large as `px` or smaller to fit its width, never
  *  under the chrome's least size (31 px, add-on 0072-add162 §1; it was 27). */
 function slotText(ctx: CanvasRenderingContext2D, d: Spec, role: string, t: string, slot: { cx: number; y0: number; y1: number; w: number }, px: number, dir: 'rtl' | 'ltr') {
-  const f = faceFor(d, 'meta', t)
-  let size = Math.max(px, CHROME)
-  let m: TextMetrics
-  for (; ; size -= 1) {
-    ctx.font = fontOf(f, size)
-    ctx.direction = dir
-    ctx.textBaseline = 'alphabetic'
-    m = ctx.measureText(t)
-    if (size <= CHROME || (m.width <= slot.w - 8 && m.actualBoundingBoxAscent + m.actualBoundingBoxDescent <= slot.y1 - slot.y0 - 2)) break
+  /** The largest size from `px` down to the face's least at which the line's ink fits the slot. */
+  const fit = (f: Face) => {
+    // the least of the labels, larger for a decorative face with small letters (add-on 0072-add170 §٢)
+    const least = leastPx('chrome', fontOf(f, 10))
+    let size = Math.max(px, least)
+    let m: TextMetrics
+    for (; ; size -= 1) {
+      ctx.font = fontOf(f, size)
+      ctx.direction = dir
+      ctx.textAlign = 'center'
+      ctx.textBaseline = 'alphabetic'
+      m = ctx.measureText(t)
+      if (size <= least || holds(m)) break
+    }
+    return { f, size, m, fits: holds(m) }
   }
-  // The ink centred in the slot (not the face's line box: «مسلم» between guillemets reaches lower than it rises).
+  // its ink 2 px inside the slot each way
+  const holds = (m: TextMetrics) => m.actualBoundingBoxLeft + m.actualBoundingBoxRight <= slot.w - 4 && m.actualBoundingBoxAscent + m.actualBoundingBoxDescent <= slot.y1 - slot.y0 - 2
+  // The design's short-line face; where a slot of the art is too small for it at its legible size (Katibeh's «مسلم» at
+  // 40 px in «تذهيب»'s 36 px lobe), the design's own naskh (or a plain Latin face) at the labels' 31 px, inside the
+  // slot (decision 63).
+  let r = fit(faceFor(d, 'meta', t))
+  for (const alt of katibehFor(t) ? [d.kit.body, FACES.naskh] : [FACES.serifB, FACES.lora, FACES.sans]) {
+    if (r.fits) break
+    const x = fit(alt)
+    if (x.fits) r = x
+  }
+  const { f, size, m } = r
+  // The ink centred in the slot, down and across (not the face's line box: «مسلم» between guillemets reaches lower
+  // than it rises; add-on 0072-add170 §١: the card's number in the crown's medallion).
   const y = (slot.y0 + slot.y1) / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2
-  inkText(ctx, role, t, slot.cx, y, fontOf(f, size), 'center', dir, 'alphabetic', curIll?.srcInk)
+  const x = slot.cx - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2
+  inkText(ctx, role, t, x, y, fontOf(f, size), 'center', dir, 'alphabetic', curIll?.srcInk)
+  wells.push({ kind: 'rect', cx: slot.cx, cy: (slot.y0 + slot.y1) / 2, r: 0, w: slot.w, h: slot.y1 - slot.y0, lines: [t], fonts: [fontOf(f, size)], role })
 }
 
 /** The cartouche's crown and foot: the card's number «٣ / ٨» over the text, the app's name under it. */
@@ -1574,7 +1753,9 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
   const width = b.x1 - b.x0
   const z = illSizes(d.ill!.style)
   const big = deck.shamsaName ?? deck.title
-  const face = (t: string, px: number) => titleFont(d, t, px, deck.lang)
+  // the design's title face; where the block does not fit the art's frame in it at its legible least (a long Urdu
+  // title of a hadith in «تشجير»'s shamsa), the design's naskh (decision 63)
+  let face = (t: string, px: number) => titleFont(d, t, px, deck.lang)
   const kick = deck.kicker ?? ''
   // the kicker («اسم الله لليوم») over the name, and not the title («اسم الله الحفيظ») again under it (add111 §3); under
   // it «الجزء ٢ من ٣» when the set is made as several posts (add-on 0072-add162 §2)
@@ -1606,14 +1787,24 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
     }
     return out
   }
-  let items = place(deck.shamsaName ? 120 : 76)
-  for (let from = deck.shamsaName ? 116 : 72; from >= CHROME; from -= 4) {
-    const h = items[items.length - 1].box.y1 - items[0].box.y0
-    if (h <= b.bottom - b.top - 4) break
-    items = place(from)
+  const holds = (its: Item[]) => its[its.length - 1].box.y1 - its[0].box.y0 <= b.bottom - b.top - 4
+  const sized = () => {
+    let its = place(deck.shamsaName ? 120 : 76)
+    for (let from = deck.shamsaName ? 116 : 72; from >= CHROME && !holds(its); from -= 4) its = place(from)
+    return its
+  }
+  let items = sized()
+  if (!holds(items)) {
+    face = (t: string, px: number) => fontIn(faceFor(d, 'body', t), px, 'chrome')
+    const plain = sized()
+    if (holds(plain)) items = plain
   }
   const off = b.top + (b.bottom - b.top - (items[items.length - 1].box.y1 - items[0].box.y0)) / 2 - items[0].box.y0
-  for (const it of items) inkText(ctx, it.role, it.text, xOf(it.dir), it.y + off, it.font, alignOf(it.dir), it.dir, 'middle', it.role === 'title' ? undefined : curIll?.srcInk)
+  // each line centred across by its ink too, in a frame that centres (add-on 0072-add170 §١); the block in the
+  // frame's middle, for the checks
+  const across = (it: Item) => (d.center ? (b.x0 + b.x1) / 2 - (it.box.x0 + it.box.x1) / 2 : 0)
+  for (const it of items) inkText(ctx, it.role, it.text, xOf(it.dir) + across(it), it.y + off, it.font, alignOf(it.dir), it.dir, 'middle', it.role === 'title' ? undefined : curIll?.srcInk)
+  if (d.center) wells.push({ kind: 'rect', cx: (b.x0 + b.x1) / 2, cy: (b.top + b.bottom) / 2, r: 0, w: b.x1 - b.x0, h: b.bottom - b.top, lines: items.map((it) => it.text), fonts: items.map((it) => it.font), role: 'title' })
   chromeIll(ctx, o, d, i)
 }
 
@@ -1856,13 +2047,16 @@ export async function drawCover(o: Omit<DrawOpts, 'pages'> & { pages?: Page[] },
 /** The largest face from `from` down whose lines (at most `max`) fit `width`; at `min` at the least, in as many lines
  *  as it takes there (add-on 0072-add162 §1: the loop ended 2 px under `min` when nothing fitted). */
 function fitTitle(ctx: CanvasRenderingContext2D, t: string, font: (px: number) => string, from: number, min: number, width: number, max: number) {
+  // the sizes as `font` draws them: a role's font floors a size at its least, larger for a decorative face with small
+  // letters (add-on 0072-add170 §٢)
+  min = Math.max(min, pxIn(font(min)))
   for (let px = Math.max(from, min); px >= min; px -= 2) {
     ctx.font = font(px)
     const lines = wrapText(ctx, t, width)
-    if (lines.length <= max && lines.every((l) => ctx.measureText(l).width <= width)) return { px, lines }
+    if (lines.length <= max && lines.every((l) => ctx.measureText(l).width <= width)) return { px: pxIn(ctx.font), lines }
   }
   ctx.font = font(min)
-  return { px: min, lines: wrapText(ctx, t, width) }
+  return { px: pxIn(ctx.font), lines: wrapText(ctx, t, width) }
 }
 
 const dirOfText = (t: string): 'rtl' | 'ltr' => (/[؀-ۿ]/.test(t) ? 'rtl' : 'ltr')
@@ -1900,7 +2094,11 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     }
     const partH = part ? 56 : 0
     let titleFit = fitAt(name ? 40 : 64)
-    while (titleFit.px > CHROME && size + 40 + titleFit.lines.length * titleFit.lh + kick + partH > (room0 < H ? room0 - 120 : H - 240)) titleFit = fitAt(titleFit.px - 2)
+    while (titleFit.px > CHROME && size + 40 + titleFit.lines.length * titleFit.lh + kick + partH > (room0 < H ? room0 - 120 : H - 240)) {
+      const next = fitAt(titleFit.px - 2)
+      if (next.px >= titleFit.px) break
+      titleFit = next
+    }
     const titleLh = titleFit.lh
     const block = size + 40 + titleFit.lines.length * titleLh + kick + partH
     let y = top0 + (room0 - block) / 2
@@ -1939,16 +2137,12 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
       ctx.drawImage(off, cx - size / 2, y)
     }
     const r = (useB4() ? size : Math.round(size * 0.86)) * SHAMSA_DISC
-    if (name) {
-      const f = fitTitle(ctx, name, (px) => TF(name, px), Math.round(r * 1.03), 40, r * 1.75, 2)
-      const nlh = clearLh(TF(name, f.px), f.lines, f.px * 1.2, 'center')
-      f.lines.forEach((l, k) => text(ctx, l, cx, y + size / 2 - 30 * (size / 640) * 0.5 + (k - (f.lines.length - 1) / 2) * nlh, TF(name, f.px), '#1e3a6b', 'center', 'rtl'))
-    } else star(ctx, cx, y + size / 2, r * 0.75, '#94712c')
+    // the name in the medallion's disc, centred on it by its ink (add-on 0072-add170 §١; it was 15 px over its centre)
+    if (name) wellText(ctx, name, { kind: 'circle', cx, cy: y + size / 2, r }, (px) => TF(name, px), Math.round(r * 1.03), '#1e3a6b', 'rtl', 'name')
+    else star(ctx, cx, y + size / 2, r * 0.75, '#94712c')
     y += size + 40
-    titleFit.lines.forEach((l) => {
-      text(ctx, l, cx, y + titleLh / 2, titleFace(titleFit.px), name ? '#e8c97c' : '#f6e3a8', 'center', tdir)
-      y += titleLh
-    })
+    textLines(ctx, titleFit.lines, cx, y + titleLh / 2, titleLh, titleFace(titleFit.px), name ? '#e8c97c' : '#f6e3a8', 'center', tdir)
+    y += titleFit.lines.length * titleLh
     if (part) text(ctx, part, cx, y + 30, MF(part, cpx(32)), '#e8c97c', 'center', deck.dir)
     chrome(ctx, o, d, i, '')
     return
@@ -1966,7 +2160,11 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     let big = fitBig(name ? (H <= 1080 ? 220 : 290) : H <= 1080 ? 84 : 110)
     // clear of the foot's «مسلم» (and a story's bands): the block is centred in the band
     const roomBig = room0 < H ? room0 - 160 : H - 300
-    while (blockOf(big) > roomBig && big.px > (name ? 60 : CHROME)) big = fitBig(big.px - 4)
+    while (blockOf(big) > roomBig && big.px > (name ? 60 : CHROME)) {
+      const next = fitBig(big.px - 4)
+      if (next.px >= big.px) break
+      big = next
+    }
     const lh = lhOf(big)
     const block = blockOf(big)
     let y = top0 + (room0 - block) / 2
@@ -1977,10 +2175,8 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     ctx.fillStyle = '#b08d3c'
     ctx.fillRect(W / 2 - 60, y + 40, 120, 1.5)
     y += 81.5
-    big.lines.forEach((l) => {
-      text(ctx, l, W / 2, y + lh / 2, TF(bigT, big.px), '#1e3a6b', 'center', dirOfText(l))
-      y += lh
-    })
+    textLines(ctx, big.lines, W / 2, y + lh / 2, lh, TF(bigT, big.px), '#1e3a6b', 'center', dirOfText(bigT))
+    y += big.lines.length * lh
     ctx.fillStyle = '#b08d3c'
     ctx.fillRect(W / 2 - 60, y + 40, 120, 1.5)
     y += 81.5
@@ -2009,7 +2205,11 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   const underOf = (x: { px: number; lines: string[] }) => kick + x.lines.length * clearLh(tf(x.px), x.lines, x.px * Math.max(name ? 1.4 : 1.5, faceLh(tf(x.px))), 'center') + 40
   let t = fitT(name ? 46 : H <= 1080 ? 56 : 66)
   // the title under the smallest star between it and the foot (a long Urdu title in Nastaliq passed a story's band)
-  while (top + 320 + underOf(t) > low && t.px > CHROME) t = fitT(t.px - 2)
+  while (top + 320 + underOf(t) > low && t.px > CHROME) {
+    const next = fitT(t.px - 2)
+    if (next.px >= t.px) break
+    t = next
+  }
   const tFont = tf(t.px)
   const tlh = clearLh(tFont, t.lines, t.px * Math.max(name ? 1.4 : 1.5, faceLh(tFont)), 'center')
   const under = underOf(t)
@@ -2024,14 +2224,14 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   s.done()
   const cy = top + size / 2
   if (name) {
-    const f = fitTitle(ctx, name, (px) => TF(name, px), Math.round(size * 0.222), 40, size * 0.52, 2)
-    const nlh = clearLh(TF(name, f.px), f.lines, f.px * 1.2, 'center')
-    f.lines.forEach((l, k) => text(ctx, l, cx, cy - size * 0.02 + (k - (f.lines.length - 1) / 2) * nlh, TF(name, f.px), tone, 'center', 'rtl'))
-    t.lines.forEach((l, k) => text(ctx, l, cx, low - 23 - (t.lines.length - 1 - k) * tlh, tFont, '#ffffff', 'center', tdir))
+    // the name in the star, centred on its centre by its ink, inside the circle through its eight notches (add-on
+    // 0072-add170 §١; it was 2% of the star over its centre, by its line box)
+    wellText(ctx, name, { kind: 'circle', cx, cy, r: STAR_NOTCH * size }, (px) => TF(name, px), Math.round(size * 0.222), tone, 'rtl', 'name')
+    textLines(ctx, t.lines, cx, low - 23 - (t.lines.length - 1) * tlh, tlh, tFont, '#ffffff', 'center', tdir)
   } else {
     star(ctx, cx, cy, size * 0.16, TONES[deck.tone])
     const ty = Math.max(top + size + 40 + kick, Math.min(low - t.lines.length * tlh, top + size + 40 + kick))
-    t.lines.forEach((l, k) => text(ctx, l, cx, ty + tlh * (k + 0.5), tFont, '#ffffff', 'center', tdir))
+    textLines(ctx, t.lines, cx, ty + tlh / 2, tlh, tFont, '#ffffff', 'center', tdir)
     if (deck.kicker) text(ctx, deck.kicker, cx, ty - 36, MF(deck.kicker, 32), '#ffffff', 'center', dirOfText(deck.kicker))
   }
   text(ctx, cornerOf(lang, o.corner, 1, n), cx, cornerY, MF(cornerOf(lang, o.corner, 1, n), cpx(32)), '#ffffff', 'center', deck.dir)
@@ -2045,6 +2245,8 @@ export const coverStar = (d: Pick<Spec, 'H' | 'safe'>) => {
   return { size: d.H <= 1080 ? 640 : story ? 640 : 900, top: d.H <= 1080 ? 150 : story ? d.safe.top + 110 : 200 }
 }
 export const STAR_POINTS: [number, number][] = (STAR.match(/-?\d+(?:\.\d+)?\s+-?\d+(?:\.\d+)?/g) ?? []).map((p) => p.split(/\s+/).map(Number) as [number, number])
+/** The star's inscribed circle, through its eight notches, as a part of its size (its notch (61.2, 22.9) from (50, 50)). */
+const STAR_NOTCH = Math.hypot(61.2 - 50, 22.9 - 50) / 100
 
 /** An eight-pointed star outlined, of radius `r`. */
 function star(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number, color: string) {
@@ -2131,58 +2333,88 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   const MF = (t: string, px: number) => metaFont(d, t, px, lang)
   const TF = (t: string, px: number) => titleFont(d, t, px, lang)
   const num = cornerOf(lang, o.corner, 1, n)
-  text(ctx, num, cx, L.headY, MF(num, cpx(32)), P.num, 'center', deck.dir)
+  const band = lookBand(d, true)
+  text(ctx, num, cx, inkWithin(ctx, num, MF(num, cpx(32)), deck.dir, L.headY, band.lo, band.hi), MF(num, cpx(32)), P.num, 'center', deck.dir)
   const partY = L.headY + Math.max(48, faceLh(MF(part, 32)) * 32)
   if (part) text(ctx, part, cx, partY, MF(part, cpx(32)), P.kicker, 'center', deck.dir)
-  text(ctx, o.appName, cx, L.footY, MF(o.appName, cpx(32)), P.app, 'center', deck.dir)
+  const footY = inkWithin(ctx, o.appName, MF(o.appName, cpx(32)), deck.dir, L.footY, band.lo, band.hi)
+  text(ctx, o.appName, cx, footY, MF(o.appName, cpx(32)), P.app, 'center', deck.dir)
   const top = (part ? partY : L.headY) + 70
-  const bottom = L.footY - 50
+  const bottom = Math.min(L.footY, footY) - 50
   const room = bottom - top
-  // the title under the emblem, as large as its lines allow (at most four), never under the chrome's least
+  // A set with no name of Allah: its kicker («حديث اليوم», «آية اليوم») inside the emblem's shape, centred by its ink,
+  // where the name is on a name's cover (add-on 0072-add170 §١, decision 61: the emblem of «حديث اليوم»'s story in
+  // «النستعليق» held nothing but a faint star); not over the emblem again. Where it does not fit the shape at its least
+  // size on two lines (a long title left the emblem small), over the emblem as before, the star in it. «البسيط» draws
+  // no shape: its kicker as before.
   const tf = (px: number) => (name ? MF(deck.title, px) : TF(deck.title, px))
-  const kick = deck.kicker ? fitTitle(ctx, deck.kicker, (px) => MF(deck.kicker!, px), 34, CHROME, width, 2) : null
-  const kickLh = kick ? kick.px * Math.max(1.5, faceLh(MF(deck.kicker!, kick.px))) : 0
-  let size = d.H <= 1080 ? 380 : isStory(d.shape) ? 600 : 520
-  let t = fitTitle(ctx, deck.title, tf, name ? 52 : d.H <= 1080 ? 70 : 80, CHROME, width, name ? 2 : 4)
-  let tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
-  const total = () => (kick ? kick.lines.length * kickLh + 24 : 0) + size + 40 + t.lines.length * tlh
-  while (total() > room && size > 260) size -= 20
-  while (total() > room && t.px > CHROME) {
-    t = fitTitle(ctx, deck.title, tf, t.px - 2, CHROME, width, name ? 2 : 4)
-    tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
+  const kickFont = (px: number) => TF(deck.kicker!, px)
+  // whether the name fits its shape (one line or two, its least size at the smallest) in an emblem of this size: the
+  // emblem is made smaller for a long title only while it does
+  const nameFits = (sz: number) => {
+    const w = name ? look.emblem(measureCtx(), 0, 0, sz, fr, true).well : undefined
+    return !w || wellText(ctx, name!, w, (px) => TF(name!, px), Math.round(sz * (look.nameK ?? 0.2)), '', 'rtl', 'name', true).fits
   }
-  let y = top + Math.max(0, (room - total()) / 2)
-  if (kick) {
-    for (const l of kick.lines) {
-      text(ctx, l, cx, y + kickLh / 2, MF(deck.kicker!, kick.px), P.kicker, 'center', dirOfText(deck.kicker!))
-      y += kickLh
+  const lay = (kickIn: boolean) => {
+    // the title under the emblem, as large as its lines allow (at most four), never under the chrome's least
+    const kick = deck.kicker && !kickIn ? fitTitle(ctx, deck.kicker, (px) => MF(deck.kicker!, px), 34, CHROME, width, 2) : null
+    const kickLh = kick ? kick.px * Math.max(1.5, faceLh(MF(deck.kicker!, kick.px))) : 0
+    let size = d.H <= 1080 ? 380 : isStory(d.shape) ? 600 : 520
+    let t = fitTitle(ctx, deck.title, tf, name ? 52 : d.H <= 1080 ? 70 : 80, CHROME, width, name ? 2 : 4)
+    let tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
+    const total = () => (kick ? kick.lines.length * kickLh + 24 : 0) + size + 40 + t.lines.length * tlh
+    while (total() > room && size > 260 && nameFits(size - 20)) size -= 20
+    while (total() > room && t.px > CHROME) {
+      const next = fitTitle(ctx, deck.title, tf, t.px - 2, CHROME, width, name ? 2 : 4)
+      // at its face's least already (a decorative face's is larger than the labels' 31 px)
+      if (next.px >= t.px) break
+      t = next
+      tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
     }
-    y += 24
+    return { kick, kickLh, size, t, tlh, y: top + Math.max(0, (room - total()) / 2) }
+  }
+  let kickIn = !name && !!deck.kicker && !look.nameK
+  let L0 = lay(kickIn)
+  if (kickIn) {
+    // the emblem's shape at this size and place, drawn on the measures' canvas only
+    const probe = look.emblem(measureCtx(), cx - L0.size / 2, L0.y, L0.size, fr, false).well
+    if (!probe || !wellText(ctx, deck.kicker!, probe, kickFont, Math.round(L0.size * 0.12), '', dirOfText(deck.kicker!), 'kicker', true).fits) {
+      kickIn = false
+      L0 = lay(false)
+    }
+  }
+  const { kick, kickLh, size, t, tlh } = L0
+  let y = L0.y
+  if (kick) {
+    textLines(ctx, kick.lines, cx, y + kickLh / 2, kickLh, MF(deck.kicker!, kick.px), P.kicker, 'center', dirOfText(deck.kicker!))
+    y += kick.lines.length * kickLh + 24
   }
   const e = look.emblem(ctx, cx - size / 2, y, size, fr, !!name)
   // for the checks: the name's ink and the emblem's ground under it
   const cv = ctx.canvas as HTMLCanvasElement
   if (cv.dataset) cv.dataset.emblem = `${e.color}|${e.ground}`
-  if (!name && !look.nameK) {
-    // a set with no name of Allah: an eight-pointed star in the emblem's heart, in the name's ink
-    star(ctx, cx, e.at, size * 0.13, e.color)
-  }
-  if (name) {
-    const f = fitTitle(ctx, name, (px) => TF(name, px), Math.round(size * (look.nameK ?? 0.2)), CHROME, e.width, 2)
-    const nlh = clearLh(TF(name, f.px), f.lines, f.px * Math.max(1.2, faceLh(TF(name, f.px)) * 0.8), 'center')
-    f.lines.forEach((l, k) => text(ctx, l, cx, e.at + (k - (f.lines.length - 1) / 2) * nlh, TF(name, f.px), e.color, 'center', 'rtl'))
-  }
+  // the shape the name is written in; «البسيط»: the band it may take, its ink's middle at `at`
+  const well: Well = e.well ?? { kind: 'rect', cx, cy: e.at, r: 0, w: e.width, h: size * 0.62 }
+  if (name) wellText(ctx, name, well, (px) => TF(name, px), Math.round(size * (look.nameK ?? 0.2)), e.color, 'rtl', 'name')
+  else if (kickIn) wellText(ctx, deck.kicker!, well, kickFont, Math.round(size * 0.12), e.color, dirOfText(deck.kicker!), 'kicker')
+  // a set with no name and no kicker: an eight-pointed star in the shape's heart, in the name's ink
+  else if (!look.nameK) star(ctx, well.cx, well.cy, size * 0.13, e.color)
   y += size + 40
-  for (const l of t.lines) {
-    text(ctx, l, cx, y + tlh / 2, tf(t.px), P.title, 'center', dirOfText(deck.title))
-    y += tlh
-  }
+  textLines(ctx, t.lines, cx, y + tlh / 2, tlh, tf(t.px), P.title, 'center', dirOfText(deck.title))
 }
 
 /** A design drawn from the art at its own frame (its cartouche, shamsa, arch): its cover and its closing card. */
 const artSpec = (d: Spec): Spec => (d.illCover && d.panel ? { ...d, ill: d.illCover, panel: undefined, box: { ...d.illCover.body, x0: d.illCover.body.x0 + 6, x1: d.illCover.body.x1 - 6 }, center: d.illCover.center } : d)
 
+/** A card drawn; on its canvas, for the checks, each name and number it writes in a shape with that shape (in the
+ *  card's pixels: dataset.wells, add-on 0072-add170 §٣). */
 function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
+  const canvas = drawPageOn(o, p, i, scale, pics)
+  if (wells.length && canvas.dataset) canvas.dataset.wells = JSON.stringify(wells)
+  return canvas
+}
+
+function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
   const d = p.kind === 'body' ? d0 : artSpec(d0)
@@ -2196,6 +2428,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
   const rtl = o.deck.dir === 'rtl'
   const log = devGlobal()?.__cardsLog
   curIll = d.ill ?? null
+  wells = []
   inkLog = log ? [] : null
   if (inkLog) {
     log!.push(inkLog)

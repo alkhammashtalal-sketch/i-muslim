@@ -47,7 +47,8 @@ export const night: Kit = {
       // the crescent in the disc, over the name: a gold disc, the disc's own blue over most of it
       circle(ctx, cx, cy - 245 * k, 62 * k, C.light)
       circle(ctx, cx + 26 * k, cy - 262 * k, 56 * k, C.disc)
-      return { color: '#f6e2a6', ground: C.disc, width: 560 * k, at: cy }
+      // the disc, the crescent over the name kept clear (its foot 183 of 1000 over the centre)
+      return { color: '#f6e2a6', ground: C.disc, width: 560 * k, at: cy, well: { kind: 'circle', cx, cy, r: 350 * k, top: cy - 175 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       ctx.fillStyle = C.gold

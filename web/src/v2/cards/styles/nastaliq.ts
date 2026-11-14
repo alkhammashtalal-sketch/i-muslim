@@ -57,7 +57,9 @@ export const nastaliq: Kit = {
       circle(ctx, cx, cy, 380 * k, C.turq)
       fillPoly(ctx, starPts(24, cx, cy, 360 * k, 330 * k), C.gold)
       circle(ctx, cx, cy, 318 * k, C.cream)
-      return { color: C.lapis, ground: C.cream, width: 520 * k, at: y + 460 * k }
+      // the cream disc inside the gold star (add-on 0072-add170: the name was written 40 px of 1000 over its centre, and
+      // Nastaliq's line box put its ink higher still, over the ring)
+      return { color: C.lapis, ground: C.cream, width: 520 * k, at: cy, well: { kind: 'circle', cx, cy, r: 318 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       ctx.fillStyle = C.turq

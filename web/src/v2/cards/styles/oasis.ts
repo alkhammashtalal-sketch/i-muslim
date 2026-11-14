@@ -87,16 +87,19 @@ export const oasis: Kit = {
       circle(ctx, cx, cy, 470 * k, null, C.green, 10 * k)
       circle(ctx, cx, cy, 440 * k, null, C.brown, 3 * k)
       circle(ctx, cx, cy, 420 * k, C.disc)
-      // two small palms under the name, inside the disc
+      // two small palms under the name, inside the disc, low in it: the name is centred in the disc (add-on
+      // 0072-add170 §١), and the palms' fronds (300 and 250 of 1000 tall from 900, they reached over the centre to 476)
+      // stay under it, to 636
       ctx.save()
       ctx.beginPath()
       ctx.arc(cx, cy, 420 * k, 0, Math.PI * 2)
       ctx.clip()
-      rect(ctx, x, y + 760 * k, s, 300 * k, C.dune)
-      palm(ctx, cx - 120 * k, y + 900 * k, 300 * k, 0.06)
-      palm(ctx, cx + 130 * k, y + 900 * k, 250 * k, -0.06)
+      rect(ctx, x, y + 800 * k, s, 300 * k, C.dune)
+      palm(ctx, cx - 110 * k, y + 905 * k, 190 * k, 0.06)
+      palm(ctx, cx + 120 * k, y + 905 * k, 160 * k, -0.06)
       ctx.restore()
-      return { color: '#2a4419', ground: C.disc, width: 560 * k, at: y + 420 * k }
+      // the disc, the dune and its palms under the name kept clear (from 636 of 1000)
+      return { color: '#2a4419', ground: C.disc, width: 560 * k, at: cy, well: { kind: 'circle', cx, cy, r: 420 * k, bottom: y + 620 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       ctx.fillStyle = C.green
