@@ -5,7 +5,7 @@
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterAll, afterEach, describe, expect, it, vi } from 'vitest'
 import fixture from './fixtures/shamela-mcp-1.3.json'
 import {
   CONDITION,
@@ -39,8 +39,14 @@ const CARD = {
 // the source's words for it, its fix undone, as on the page once the edition's diacritics are dropped
 const WORDS = 'ما من ذنب إلا وأنا أعرف، توبته قال: قيل يا أبا عبد الرحمن وما توبته؟ قال: أن تتركه ثم لا تعود إليه'
 
+const made: string[] = []
+const tmp = () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'shamela-mcp-'))
+  made.push(d)
+  return d
+}
 /** A clock that moves only when the client sleeps or the test says so, and a fetch that answers from the recording. */
-function harness({ cacheDir = fs.mkdtempSync(path.join(os.tmpdir(), 'shamela-mcp-')), start = Date.UTC(2026, 10, 14, 20), sse = false, fail = 0 } = {}) {
+function harness({ cacheDir = tmp(), start = Date.UTC(2026, 10, 14, 20), sse = false, fail = 0 } = {}) {
   const clock = { t: start }
   const posts: { at: number; method: string; headers: Record<string, string> }[] = []
   const sleeps: number[] = []
@@ -69,6 +75,7 @@ function harness({ cacheDir = fs.mkdtempSync(path.join(os.tmpdir(), 'shamela-mcp
 }
 
 afterEach(() => vi.restoreAllMocks())
+afterAll(() => made.forEach((d) => fs.rmSync(d, { recursive: true, force: true })))
 
 describe('Shamela MCP quote check (add-on 0072-add168 §1.4)', () => {
   it('the recording is the service as it answered: four tools, no verification tool by name, so the check opens the page', () => {
