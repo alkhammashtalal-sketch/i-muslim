@@ -1,6 +1,6 @@
 // «من أقوال السلف» (reply 0072 item 11; add-on 0072-add4): data/salaf-daily.json and the home card's model
 // (web/src/v2/daily/salaf). The rotation: one card a day for everyone by the Riyadh date, (days since 2026-01-01) mod
-// 26, in the pre-set order; no two consecutive days share a sayer or a topic, the wrap included (§5 ب). The fields the
+// the count (26, then 42 with batch 1 of B7), in the pre-set order; no two consecutive days share a sayer or a topic, the wrap included (§5 ب). The fields the
 // card needs, each text as reviewed (relay/w1/0072-salaf/samples.json, read when present), and the card in the Arabic
 // interface only (§5 أ).
 import fs from 'node:fs'
@@ -17,9 +17,9 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
 const noon = (d: number) => Date.parse('2026-01-01T09:00:00Z') + d * 86_400_000
 
 describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
-  it('26 cards, the epoch 2026-01-01, Arabic only, and an _about with the source and the decision', () => {
-    expect(data.count).toBe(26)
-    expect(SALAF_CARDS).toHaveLength(26)
+  it('42 cards (26 + batch 1 of B7, decision 33), the epoch 2026-01-01, Arabic only, and an _about with the source and the decision', () => {
+    expect(data.count).toBe(42)
+    expect(SALAF_CARDS).toHaveLength(42)
     expect(data.epoch).toBe('2026-01-01')
     expect(data.show_when_interface_lang).toBe('ar')
     expect(data._about).toContain('0072-add4')
@@ -102,7 +102,7 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
       samples: { n: number; display_text: string; gloss_display?: string; attribution: string; topic: string; sayer_display: string; url: string; vol_page: string; rotation_day: number; book: string }[]
     }
     expect(s.rotation.epoch).toBe(data.epoch)
-    expect(s.samples).toHaveLength(SALAF_CARDS.length)
+    expect(s.samples.length).toBeLessThanOrEqual(SALAF_CARDS.length) // the 26 of the first collection; batch 1 (B7) is checked by salaf-batch.mjs
     const replaced = new Set((data as unknown as { replaced: { n: number }[] }).replaced.map((r) => r.n))
     for (const x of s.samples) {
       // the six replaced by 0072-add157 §5.1 are in `replaced`, no longer in the cards
@@ -118,19 +118,19 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
 })
 
 describe('«من أقوال السلف»: the rotation (§5 ب)', () => {
-  it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 27th day wraps to the first', () => {
+  it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 43rd day wraps to the first', () => {
     expect(salafIndex(noon(0))).toBe(0)
     expect(salafOfDay(noon(0))!.n).toBe(32)
-    for (let d = 0; d < 26; d++) expect(salafIndex(noon(d))).toBe(d)
-    expect(salafIndex(noon(26))).toBe(0)
-    expect(salafIndex(noon(27))).toBe(1)
+    for (let d = 0; d < 42; d++) expect(salafIndex(noon(d))).toBe(d)
+    expect(salafIndex(noon(42))).toBe(0)
+    expect(salafIndex(noon(43))).toBe(1)
     // Before the epoch: never negative.
-    expect(salafIndex(noon(-1))).toBe(25)
+    expect(salafIndex(noon(-1))).toBe(41)
     // The Riyadh date: 23:30 on 31 December in Riyadh is still the day before; 00:30 on 1 January is day 0.
-    expect(salafIndex(Date.parse('2025-12-31T20:30:00Z'))).toBe(25)
+    expect(salafIndex(Date.parse('2025-12-31T20:30:00Z'))).toBe(41)
     expect(salafIndex(Date.parse('2025-12-31T21:30:00Z'))).toBe(0)
-    // Today in the decision's week: 24 October 2026 is day 296, 296 mod 26 = 10, card 13.
-    expect(salafOfDay(Date.parse('2026-10-24T09:00:00Z'))!.n).toBe(13)
+    // Today in the decision's week: 24 October 2026 is day 296, 296 mod 42 = 2, card 34 (the replacement of the third).
+    expect(salafOfDay(Date.parse('2026-10-24T09:00:00Z'))!.n).toBe(34)
   })
 
   it('no two consecutive days share a sayer or a topic, across a whole year and the wrap', () => {
