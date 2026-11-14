@@ -4,6 +4,7 @@
 //   GET /api/passage/quran:S:A[?with=katheer] PassageResponse   worker/src/passage.ts getPassage (its ayahTafsir; Ibn
 //                                                               Kathir from data/processed/tafsir-katheer.sql, D1's load)
 //   GET /api/sura/:n, GET /api/suras  SuraResponse, SuraSummary worker/src/reader.ts getSura, listSuras
+//   GET /api/quarters                 Quarter[] (240)           worker/src/quarters.ts getQuarters (its positions, its cut)
 //   GET /api/adhkar/:category?lang=xx { category, items }       worker/src/adhkar.ts handleAdhkar (its rules and data)
 //   GET /api/starter/:step/stories    StoriesResponse           worker/src/starter.ts (buildStories over the rows)
 // Every text is the row's as stored (no text is written here); a route the rows cannot answer gets the Worker's 404.
@@ -13,6 +14,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import type { Page, Route } from '@playwright/test'
 import { ayahTafsir, htmlParagraphs, KATHEER_NAME, katheerUrl } from '../../../worker/src/passage'
+import type { Quarter } from '../../../worker/src/quarters'
+import meta from '../../src/v2/reading/quran-meta.json' with { type: 'json' }
 import { ADHKAR_CATEGORIES, highlightFor, MAX, strip, type HighlightEntry } from '../../../worker/src/adhkar-rules'
 import { buildStories, entryFor, type StoryRow } from '../../../worker/src/starter-rules'
 import categories from '../../../worker/src/config/hadith-categories.json' with { type: 'json' }
@@ -95,6 +98,22 @@ export function suraOut(n: number, withEn = false) {
     n, name: String(rows[0].sura_name), basmala: hasBasmala(n) ? String(ayah(1, 1)!.text) : null,
     ayat: rows.map((r) => ({ aya: Number(r.aya), id: r.id, text: r.text, page: Number(r.page), ...(withEn ? { text_en: r.text_en } : {}) })),
   }
+}
+// web/src/v2/reading/meta.ts firstWords, which the Worker's quarters use: that module imports its JSON without the
+// attribute Node asks for, so the specs cannot load it; the same four lines here (four words, ۞ counted apart).
+function firstWords(text: string, words = 4): { cut: string; more: boolean } {
+  const tokens = text.trim().split(/\s+/)
+  const n = tokens[0] === '۞' ? words + 1 : words
+  return { cut: tokens.slice(0, n).join(' '), more: tokens.length > n }
+}
+/** GET /api/quarters: each quarter's opening words cut from its ayah's row, as worker/src/quarters.ts cuts them. */
+export function quartersOut(): Quarter[] {
+  return (meta.quarters as [number, number][]).flatMap(([sura, aya], q) => {
+    const r = ayah(sura, aya)
+    if (!r) return []
+    const w = firstWords(String(r.text))
+    return [{ q, sura, aya, page: Number(r.page), first: w.cut, more: w.more }]
+  })
 }
 // Ibn Kathir as tafsir_books holds it: data/processed/tafsir-katheer.sql, one row a line ('katheer', S, A, '<p>…</p>').
 let katheer: Map<string, string> | null = null
@@ -209,6 +228,7 @@ export async function workerRoutes(page: Page, only: ('hadith' | 'passage' | 'su
     })
   if (want.has('sura')) {
     await page.route(/\/api\/suras(\?|$)/, (r) => r.fulfill({ json: surasOut() }))
+    await page.route(/\/api\/quarters(\?|$)/, (r) => r.fulfill({ json: quartersOut() }))
     await page.route(/\/api\/sura\/\d{1,3}(\?|$)/, (r) => {
       const u = new URL(r.request().url())
       return send(r, suraOut(Number(u.pathname.split('/').pop()), u.searchParams.get('en') === '1'))
