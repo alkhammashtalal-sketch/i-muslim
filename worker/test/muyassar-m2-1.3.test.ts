@@ -8,7 +8,8 @@
 //   - the publish script (scripts/translate/publish-muyassar-m2.mjs) writes only what passed the review and the checker,
 //     with label reviewed-mt, and never deletes or replaces a file, except our own files named in --replace (#32);
 //   - against the data: every draft passes the checker and the app's own guard (worker/src/explain.ts alignedCheck);
-//     batch 2 is Juz' 29 and Juz' 28 whole, and one Muyassar text has one translation in a language.
+//     batch 2 is Juz' 29 and Juz' 28 whole, batch 3 Juz' 27 and Juz' 26 (but 55:13 in ms and de), and one Muyassar
+//     text has one translation in a language.
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -18,7 +19,7 @@ import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
-import { batchSets } from '../../scripts/translate/muyassar-scope.mjs'
+import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -274,6 +275,18 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
         expect(byAr.get(r.ar) ?? t, `${lang} ${r.id}`).toBe(t)
         byAr.set(r.ar, t)
       }
+    }
+  })
+
+  it("batch 3 is Juz' 27 (51:31–57:29) and Juz' 26 (46:1–51:30) whole, but 55:13 in ms and de (a quoted saying with no source in our data)", async () => {
+    const sets = batchSets() as Record<string, { ids: string[] }>
+    expect([sets.juz27.ids.length, sets.juz27.ids[0], sets.juz27.ids.at(-1)]).toEqual([399, 'quran:51:31', 'quran:57:29'])
+    expect([sets.juz26.ids.length, sets.juz26.ids[0], sets.juz26.ids.at(-1)]).toEqual([195, 'quran:46:1', 'quran:51:30'])
+    const batch3 = new Set([...sets.juz27.ids, ...sets.juz26.ids])
+    for (const lang of ['ms', 'de', 'pt', 'ur']) {
+      const done = new Set((read(`data/method2/muyassar/${lang}.json`) as { rows: Row[] }).rows.map((r) => r.id))
+      const missing = ((await scopeOf(lang)) as { ids: string[] }).ids.filter((id) => batch3.has(id) && !done.has(id))
+      expect(missing, lang).toEqual(lang === 'ms' || lang === 'de' ? ['quran:55:13'] : [])
     }
   })
 })
