@@ -1,11 +1,10 @@
-// «أحاديث للحفظ: من الأربعين النووية» (board D6; add-ons 0072-add154 §٤, 0072-add163 §٢.4, 0072-add165 §١): the 42 of
-// the Forty in two parts, each in the Forty's order: the comprehensive hadiths of the two Sahihs, agreed upon (both
-// al-Bukhari's and Muslim's numbers), then the others. HadeethEnc's where it has the hadith, with its grade as written
-// and who graded it («قال النووي: حديث حسن») and its translation of the title; else IslamHouse.com's edition, verbatim:
-// its takhrij line as the edition prints it (no grade of our own), «من الأربعين النووية» with the edition's credit and
-// link, and no translation. No weak hadith. Hadith 41 («حتى يكون هواه تبعًا») with Ibn Rajab's words on its grade, from
-// «جامع العلوم والحكم» with the page's link (add-on 0072-add163 §٢.5; ./pending.ts).
-// Each hadith: its text hidden or shown, added to the reader's review (FSRS), and opened (in the app, or the edition).
+// «أحاديث للحفظ: من الأربعين النووية» (board D6; add-ons 0072-add154 §٤, 0072-add163 §٢.4, 0072-add165 §١; decision 44
+// of 1.3): the 42 of the Forty, all from HadeethEnc, in two parts, each in the Forty's order: the comprehensive hadiths
+// of the two Sahihs, agreed upon (both al-Bukhari's and Muslim's numbers in their references), then the others, each
+// with its grade as written and who graded it («قال النووي: حديث حسن») and HadeethEnc's translation of its title. No
+// weak hadith. Hadith 41 («حتى يكون هواه تبعًا») with Ibn Rajab's words on its grade, from «جامع العلوم والحكم» with
+// the page's link (add-on 0072-add163 §٢.5; ./pending.ts).
+// Each hadith: its text hidden or shown, added to the reader's review (FSRS), and opened in the app.
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { MORE } from '../../quran/mushaf/strings'
@@ -46,28 +45,17 @@ function Item({ h }: { h: FortyItem }) {
           </span>
         )}
         <span className="dt-hadith-meta">
-          {h.source ? (
-            <>
-              <span className="dt-muted" lang="ar" dir="rtl">
-                {h.attribution}
-              </span>
-              <span className="dt-muted">{P.fortyEdition}</span>
-            </>
-          ) : (
-            <>
-              <span className="dt-grade" lang="ar" dir="rtl">
-                <IcCheckBadge />
-                {h.grade}
-              </span>
-              <span className="dt-muted" lang="ar" dir="rtl">
-                {h.attribution}
-              </span>
-              {t && t.tr.grade !== h.grade && (
-                <span className="dt-muted" lang={t.lang} dir={contentDir(t.lang)}>
-                  {t.tr.grade} · {t.tr.attribution}
-                </span>
-              )}
-            </>
+          <span className="dt-grade" lang="ar" dir="rtl">
+            <IcCheckBadge />
+            {h.grade}
+          </span>
+          <span className="dt-muted" lang="ar" dir="rtl">
+            {h.attribution}
+          </span>
+          {t && t.tr.grade !== h.grade && (
+            <span className="dt-muted" lang={t.lang} dir={contentDir(t.lang)}>
+              {t.tr.grade} · {t.tr.attribution}
+            </span>
           )}
           {sahih && <span className="dt-muted">{sahih}</span>}
           {/* hadith 41: its grade as HadeethEnc writes it, and Ibn Rajab's view of it named here, his words in the body */}
@@ -116,22 +104,16 @@ function Item({ h }: { h: FortyItem }) {
               </a>
             </figure>
           )}
-          {h.source ? (
-            <a className="dt-source" href={h.source.url} target="_blank" rel="noopener noreferrer">
-              <span className="dt-source-text">{P.fortyEdition}</span>
-            </a>
-          ) : (
-            <a
-              className="dt-source"
-              href={hadithPath(h.id)}
-              onClick={(e) => {
-                e.preventDefault()
-                navigate(hadithPath(h.id))
-              }}
-            >
-              <span className="dt-source-text">{fill(P.hadeethEncNo, { id: num(Number(h.id), lang) })}</span>
-            </a>
-          )}
+          <a
+            className="dt-source"
+            href={hadithPath(h.id)}
+            onClick={(e) => {
+              e.preventDefault()
+              navigate(hadithPath(h.id))
+            }}
+          >
+            <span className="dt-source-text">{fill(P.hadeethEncNo, { id: num(Number(h.id), lang) })}</span>
+          </a>
         </div>
       )}
     </li>

@@ -5,16 +5,14 @@
 //     HadeethEnc has them in (data/processed/hadith.jsonl, HadeethEnc v1.7.0; a row whose text is the Arabic's is not
 //     a translation and is left out);
 //   - sources (65532, 10951, 3449): «المصدر» links of «حالي اليوم», the grade and attribution only (no text on screen);
-//   - forty: an-Nawawi's Forty (42), each with its number in the Forty, in two parts (those with both al-Bukhari's and
-//     Muslim's numbers, agreed upon, then the rest), each part in the Forty's order:
-//       · from HadeethEnc where it has the hadith (FORTY_NUMBER: the series 66510–66541 less Ibn Rajab's additions, and
-//         four outside it; matched hadith by hadith with IslamHouse's edition in
-//         relay/w1/0072-review-queue/yomak-hifz/verify.md §٧), HadeethEnc's wording winning;
-//       · the rest from IslamHouse's Arabic edition (item 5271, its Word file as text by macOS textutil:
-//         data/raw/staging-1.3/islamhouse-forty/ar/ar_Forty_Nawawi_Hadith.doc.txt, outside git; fetched by
-//         scripts/ingest/islamhouse-forty-fetch.mjs), verbatim and credited: its title, text and takhrij line as the
-//         file has them. The file writes two honorifics in the «AGA Arabesque» font, whose glyphs Word's text gives as
-//         «τ» and «ρ»: they are written out as the words they draw (HONORIFIC; verify.md §٧);
+//   - forty: an-Nawawi's Forty (42), all from HadeethEnc, each with its number in the Forty, in two parts (those with
+//     both al-Bukhari's and Muslim's numbers, agreed upon, then the rest), each part in the Forty's order. FORTY_NUMBER
+//     names each row: the series 66510–66541 less Ibn Rajab's additions, and sixteen rows outside it (decision 44 of
+//     1.3), each matched hadith by hadith with IslamHouse's Arabic edition (item 5271, its Word file as text by macOS
+//     textutil: data/raw/staging-1.3/islamhouse-forty/ar/ar_Forty_Nawawi_Hadith.doc.txt, outside git; fetched by
+//     scripts/ingest/islamhouse-forty-fetch.mjs): same Companion, same matn, letter-level differences only
+//     (relay/w1/0072-review-queue/yomak-hifz/verify.md §٧). The edition writes two honorifics in the «AGA Arabesque»
+//     font, whose glyphs Word's text gives as «τ» and «ρ»; ihHadiths writes them out (HONORIFIC) for the comparison;
 //   - pending (./pending.json): the khatma's three hadiths and al-Bukhari's number for «تعاهدوا» from Talal's file
 //     (data/sources/sunnah-0072/khatma-taahud.json, sunnah.com pages he copied, add-on 0072-add165 §١), and Ibn Rajab's
 //     words on hadith 41 («جامع العلوم والحكم») and on the virtuous times («لطائف المعارف»), sliced from the shamela.ws
@@ -48,14 +46,16 @@ export const FORTY_NUMBER = {
   '66511': 1, '66512': 3, '66513': 4, '66514': 5, '66515': 6, '66516': 7, '66517': 9, '66518': 10, '66519': 11, '65255': 12,
   '66520': 13, '66521': 17, '4302': 18, '66522': 19, '66523': 20, '66524': 21, '66525': 22, '66526': 23, '66527': 26, '66540': 27,
   '66529': 28, '66530': 29, '66510': 30, '4307': 31, '66531': 32, '66532': 33, '66533': 37, '66534': 38, '4216': 39, '66535': 41,
+  // outside the series, each the same hadith as the edition's (same Companion, same matn, letter-level differences;
+  // verify.md §٧.٢): decision 44 of 1.3
+  '4563': 2, '4211': 8, '4714': 14, '5437': 15, '4709': 16, '4810': 24, '4558': 25, '65001': 34, '4706': 35, '4801': 36, '4704': 40, '5456': 42,
 }
 export const FORTY = Object.keys(FORTY_NUMBER)
 /** Out of the plan: none, since Ibn Rajab's words on 41 are copied from shamela.ws (add-on 0072-add165 §١). */
 export const OUT_OF_PLAN = []
-/** IslamHouse's edition of the Forty (item 5271): the numbers HadeethEnc does not have are taken from it. */
+/** IslamHouse's edition of the Forty (item 5271): read to number and match HadeethEnc's hadiths (the test, verify.md §٧);
+ *  none of its text is shown, since HadeethEnc has all 42 (decision 44 of 1.3). */
 export const IH_FORTY = { item: 5271, url: 'https://islamhouse.com/ar/books/5271/' }
-const IH_TXT = path.join(ROOT, 'data/raw/staging-1.3/islamhouse-forty/ar/ar_Forty_Nawawi_Hadith.doc.txt')
-const IH_MANIFEST = path.join(ROOT, 'data/raw/staging-1.3/islamhouse-forty/MANIFEST.json')
 /** The «AGA Arabesque» glyphs of the edition's Word file and the words they draw (verify.md §٧: at each of them in the
  *  thirty hadiths the edition shares with HadeethEnc, HadeethEnc writes these words). */
 export const HONORIFIC = { 'τ': 'رضي الله عنه', 'ρ': 'صلى الله عليه وسلم' }
@@ -151,16 +151,6 @@ export function ihHadiths(txt) {
     return { n: k + 1, title: glyphs(title), text: glyphs(rest.join('\n')), takhrij: glyphs(takhrij) }
   })
 }
-/** The al-Bukhari and Muslim numbers the edition's takhrij gives («الْبُخَارِيُّ [رقم:N]», «مُسْلِمٌ [رقم:N]»). */
-export function ihNumbers(takhrij) {
-  const bare = takhrij.replace(/[ً-ْٰ]/g, '')
-  const pick = (w) => {
-    const m = bare.match(new RegExp(`${w}\\s*\\[رقم:\\s*(\\d+)\\]`))
-    return m ? Number(m[1]) : null
-  }
-  return { bukhari: pick('البخاري'), muslim: pick('مسلم') }
-}
-
 async function main() {
   const langs = builtLangs()
   const want = new Set([TAAHADU, ADWAMUHA, ...Object.values(SOURCES), ...FORTY, ...OUT_OF_PLAN])
@@ -202,35 +192,7 @@ async function main() {
     const n = sahihNumbers(r.reference)
     return { id, n: FORTY_NUMBER[id], part: n.bukhari && n.muslim ? 'agreed' : 'others', title: r.title, text: r.hadeeth, grade: r.grade, attribution: r.attribution, ...n, tr: translated(id, ['title', 'grade', 'attribution']) }
   })
-  // the numbers HadeethEnc does not have, from IslamHouse's edition (or, without its file here, as written before)
-  const taken = new Set(Object.values(FORTY_NUMBER))
-  let fromIh
-  if (fs.existsSync(IH_TXT)) {
-    const all = ihHadiths(fs.readFileSync(IH_TXT, 'utf8'))
-    if (all.length < 42) throw new Error(`${IH_TXT}: ${all.length} hadiths, fewer than 42`)
-    const file = committed(IH_MANIFEST)?.files.find((f) => f.type === 'DOC')
-    fromIh = all
-      .filter((h) => h.n <= 42 && !taken.has(h.n))
-      .map((h) => {
-        const n = ihNumbers(h.takhrij)
-        return {
-          id: `ih${IH_FORTY.item}-${h.n}`,
-          n: h.n,
-          part: n.bukhari && n.muslim ? 'agreed' : 'others',
-          title: h.title,
-          text: h.text,
-          // the edition prints no grade of its own: its takhrij line is shown as written (with a grade where it has one)
-          grade: '',
-          attribution: h.takhrij,
-          ...n,
-          tr: {},
-          source: { name: 'IslamHouse.com', url: IH_FORTY.url, file: file ? path.basename(new URL(file.url).pathname) : null, updated: file?.updated_at ?? null, sha256: file?.sha256 ?? null },
-        }
-      })
-  } else {
-    fromIh = (committed(OUT_FORTY)?.forty ?? []).filter((f) => f.source)
-  }
-  const forty = [...fromHe, ...fromIh]
+  const forty = fromHe
   forty.sort((a, b) => (a.part === b.part ? a.n - b.n : a.part === 'agreed' ? -1 : 1))
   if (forty.length !== 42 || new Set(forty.map((f) => f.n)).size !== 42) throw new Error(`the Forty: ${forty.length} hadiths`)
 
@@ -259,7 +221,7 @@ async function main() {
 
   const out = {
     _about:
-      "scripts/wird/build-hadiths.mjs: the hadiths of «يومك وحفظك» copied as they are from data/processed/hadith.jsonl (HadeethEnc v1.7.0) and, for the numbers of an-Nawawi's Forty HadeethEnc does not have, from IslamHouse.com's edition (item 5271); checked by worker/test/wird-0072.test.ts. The khatma's hadiths and Ibn Rajab's words are in ./pending.json.",
+      "scripts/wird/build-hadiths.mjs: the hadiths of «يومك وحفظك» copied as they are from data/processed/hadith.jsonl (HadeethEnc v1.7.0), an-Nawawi's Forty numbered and matched by IslamHouse.com's edition (item 5271); checked by worker/test/wird-0072.test.ts. The khatma's hadiths and Ibn Rajab's words are in ./pending.json.",
     version: ar(TAAHADU).version,
     taahadu: quote(TAAHADU),
     adwamuha: (() => {
@@ -280,7 +242,7 @@ async function main() {
   // The Forty in a file of its own, read only when its screen opens.
   fs.writeFileSync(OUT_FORTY, JSON.stringify({ _about: out._about, version: out.version, forty }) + '\n')
   for (const f of [OUT, OUT_SOURCES, OUT_FORTY, OUT_PENDING]) console.log(`${path.relative(ROOT, f)}: ${fs.statSync(f).size} bytes`)
-  console.log(`${forty.length} of the Forty: ${fromHe.length} from HadeethEnc, ${fromIh.length} from IslamHouse (${forty.filter((f) => f.part === 'agreed').length} agreed upon)`)
+  console.log(`${forty.length} of the Forty, all from HadeethEnc (${forty.filter((f) => f.part === 'agreed').length} agreed upon)`)
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main()

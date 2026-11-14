@@ -1,7 +1,7 @@
 // «يومك وحفظك» (add-ons 0072-add153, 0072-add154, 0072-add163 §٢, 0072-add165 §١; boards relay/w1/0072-review-queue/yomak-hifz/):
 // - every hadith the screens show is copied byte for byte from its fixed file, wherever the file is: HadeethEnc's rows
 //   (data/processed/hadith.jsonl) with their grade, attribution and the al-Bukhari and Muslim numbers of their
-//   references; the Forty's numbers HadeethEnc lacks from IslamHouse's edition (its Word file's text); the khatma's
+//   references; the Forty all from HadeethEnc, numbered and matched by IslamHouse's edition (decision 44); the khatma's
 //   hadiths from Talal's file of sunnah.com pages; Ibn Rajab's words from shamela.ws's pages; none typed in the code;
 //   no weak hadith in a plan; «حتى يكون هواه تبعًا» in the plan with Ibn Rajab's words on its grade;
 // - the khatma: three days at the least in every plan the app makes, a month by default, seven suggested;
@@ -53,11 +53,11 @@ const WIRD_HADITHS = json('web/src/v2/wird/wird-hadiths.json')
 const FORTY = json('web/src/v2/wird/forty.json').forty as import('../../web/src/v2/wird/hadiths').FortyItem[]
 const SOURCES = json('web/src/v2/wird/state-sources.json').sources as Record<string, import('../../web/src/v2/wird/state-sources').SourceRef>
 
-// verify.md §٣ and §٧ (relay/w1/0072-review-queue/yomak-hifz/verify.md): the 42, in their two parts, each in the
-// Forty's order; HadeethEnc's by its number, IslamHouse's edition (item 5271) as «ih5271-<number in the Forty>»
-const AGREED = ['66511', '66512', '66513', '66514', '66515', 'ih5271-8', '66517', '66520', 'ih5271-14', 'ih5271-15', '66527', '66533']
-const OTHERS = ['ih5271-2', '66516', '66518', '66519', '65255', 'ih5271-16', '66521', '4302', '66522', '66523', '66524', '66525', '66526', 'ih5271-24', 'ih5271-25', '66540', '66529', '66530', '66510', '4307', '66531', '66532', 'ih5271-34', 'ih5271-35', 'ih5271-36', '66534', '4216', 'ih5271-40', '66535', 'ih5271-42']
-const HE_IDS = [...AGREED, ...OTHERS].filter((id) => !id.startsWith('ih'))
+// verify.md §٣ and §٧ (relay/w1/0072-review-queue/yomak-hifz/verify.md): the 42, all HadeethEnc's, in their two
+// parts, each in the Forty's order (decision 44 of 1.3)
+const AGREED = ['66511', '66512', '66513', '66514', '66515', '4211', '66517', '66520', '4714', '5437', '66527', '66533']
+const OTHERS = ['4563', '66516', '66518', '66519', '65255', '4709', '66521', '4302', '66522', '66523', '66524', '66525', '66526', '4810', '4558', '66540', '66529', '66530', '66510', '4307', '66531', '66532', '65001', '4706', '4801', '66534', '4216', '4704', '66535', '5456']
+const HE_IDS = [...AGREED, ...OTHERS]
 const IH_TXT = path.join(ROOT, 'data/raw/staging-1.3/islamhouse-forty/ar/ar_Forty_Nawawi_Hadith.doc.txt')
 const TALAL = path.join(ROOT, 'data/sources/sunnah-0072/khatma-taahud.json')
 const SHAMELA = path.join(ROOT, 'data/raw/staging-1.3/shamela-ibn-rajab')
@@ -78,7 +78,7 @@ describe('the hadiths: our rows, byte for byte (verify.md)', () => {
       const ns = FORTY.filter((f) => f.part === part).map((f) => f.n)
       expect(ns).toEqual([...ns].sort((a, b) => a - b))
     }
-    for (const f of FORTY) expect(f.source ? f.id : BUILD.FORTY_NUMBER[f.id]).toBe(f.source ? `ih5271-${f.n}` : f.n)
+    for (const f of FORTY) expect(BUILD.FORTY_NUMBER[f.id]).toBe(f.n)
     // Ibn Rajab's additions in HadeethEnc's series are not an-Nawawi's 42
     for (const id of ['66536', '66537', '66538', '66541']) expect(H.FORTY_IDS).not.toContain(id)
   })
@@ -87,7 +87,7 @@ describe('the hadiths: our rows, byte for byte (verify.md)', () => {
     expect([H.TAAHADU.bukhari, H.TAAHADU.muslim, H.TAAHADU.attribution, H.TAAHADU.grade]).toEqual([null, 791, 'متفق عليه', 'صحيح'])
     expect([H.ADWAMUHA.bukhari, H.ADWAMUHA.muslim, H.ADWAMUHA.attribution]).toEqual([6465, 783, 'متفق عليه'])
     expect(Object.fromEntries(FORTY.filter((f) => f.part === 'agreed').map((f) => [f.id, [f.bukhari, f.muslim]]))).toEqual({
-      '66511': [6953, 1907], '66512': [8, 16], '66513': [7454, 2643], '66514': [2697, 1718], '66515': [52, 1599], 'ih5271-8': [25, 22], '66517': [7288, 1337], '66520': [13, 45], 'ih5271-14': [6878, 1676], 'ih5271-15': [6018, 47], '66527': [2989, 720], '66533': [6491, 131],
+      '66511': [6953, 1907], '66512': [8, 16], '66513': [7454, 2643], '66514': [2697, 1718], '66515': [52, 1599], '4211': [25, 22], '66517': [7288, 1337], '66520': [13, 45], '4714': [6878, 1676], '5437': [6018, 47], '66527': [2989, 720], '66533': [6491, 131],
     })
     // «تعاهدوا»: al-Bukhari's number from Talal's file (5033) beside Muslim's from HadeethEnc, as add163 §٢.3 has them
     expect(PENDING.taahaduBukhari).toBe(5033)
@@ -98,20 +98,11 @@ describe('the hadiths: our rows, byte for byte (verify.md)', () => {
     expect(H.ADWAMUHA.cut).toContain('أَدْوَمُهَا')
   })
 
-  it('no weak hadith in any plan: HadeethEnc’s are sahih or hasan, their grades as written (who graded them kept); the edition’s have no grade of ours', () => {
-    for (const f of FORTY.filter((x) => !x.source)) {
+  it('no weak hadith in any plan: the Forty are sahih or hasan by HadeethEnc, their grades as written (who graded them kept)', () => {
+    for (const f of FORTY) {
       expect(f.grade).not.toMatch(/ضعيف|موضوع|منكر|باطل|لا أصل/)
       expect(f.grade === 'صحيح' || f.grade === 'حسن' || /^قال (النووي|الترمذي): حديث (حسن|صحيح)$/.test(f.grade), `${f.id} ${f.grade}`).toBe(true)
     }
-    // IslamHouse's: no grade written by us (empty), its takhrij line as the edition prints it, credited with its link
-    for (const f of FORTY.filter((x) => x.source)) {
-      expect(f.grade, f.id).toBe('')
-      expect(f.attribution, f.id).toMatch(/^رَوَاهُ /)
-      expect(f.attribution).not.toMatch(/ضعيف|موضوع|منكر/)
-      expect(f.source).toMatchObject({ name: 'IslamHouse.com', url: 'https://islamhouse.com/ar/books/5271/' })
-      expect(f.tr).toEqual({})
-    }
-    expect(FORTY.filter((f) => f.source)).toHaveLength(12)
     expect(FORTY.find((f) => f.id === '66535')!.grade).toBe('قال النووي: حديث صحيح')
     expect(FORTY.find((f) => f.id === '4216')!.grade).toBe('قال النووي: حديث حسن')
     expect(FORTY.find((f) => f.id === '4302')!.grade).toBe('قال الترمذي: حديث حسن')
@@ -161,19 +152,25 @@ describe('the hadiths: our rows, byte for byte (verify.md)', () => {
     expect(PENDING.hadith41.ibnRajab!.text.length).toBeLessThan(60)
   })
 
-  it.skipIf(!fs.existsSync(IH_TXT))('IslamHouse’s twelve are the edition’s text, line for line (honorifics written out), with its numbers', () => {
-    const all = BUILD.ihHadiths(fs.readFileSync(IH_TXT, 'utf8')) as { n: number; title: string; text: string; takhrij: string }[]
-    expect(all.length).toBe(50) // an-Nawawi's 42 and Ibn Rajab's eight additions
-    const raw = fs.readFileSync(IH_TXT, 'utf8')
-    for (const f of FORTY.filter((x) => x.source)) {
-      const h = all.find((x) => x.n === f.n)!
-      expect([f.title, f.text, f.attribution]).toEqual([h.title, h.text, h.takhrij])
-      // every line, with the two glyphs back, is in the file as it is
-      for (const line of [f.title, ...f.text.split('\n'), f.attribution]) {
-        const back = line.replaceAll('رضي الله عنه', 'τ').replaceAll('صلى الله عليه وسلم', 'ρ')
-        expect(raw.includes(back), `${f.id}: ${line.slice(0, 40)}`).toBe(true)
+  it.skipIf(!fs.existsSync(IH_TXT))('each of the 42 is the edition’s hadith at its number: the closest of its 42 by words, and close (verify.md §٧)', () => {
+    const ih = BUILD.ihHadiths(fs.readFileSync(IH_TXT, 'utf8')) as { n: number; title: string; text: string; takhrij: string }[]
+    expect(ih.length).toBe(50) // an-Nawawi's 42 and Ibn Rajab's eight additions
+    const words = (t: string) => t.replace(/[\u064B-\u0652\u0670\u0640\u200c-\u200f]/g, '').replace(/[^\u0621-\u064A\s]/g, ' ').split(/\s+/).filter(Boolean)
+    const lcs = (a: string[], b: string[]) => {
+      let prev = new Int32Array(b.length + 1)
+      for (let i = 1; i <= a.length; i++) {
+        const cur = new Int32Array(b.length + 1)
+        for (let j = 1; j <= b.length; j++) cur[j] = a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : Math.max(prev[j], cur[j - 1])
+        prev = cur
       }
-      expect([f.bukhari, f.muslim]).toEqual(Object.values(BUILD.ihNumbers(h.takhrij)))
+      return prev[b.length]
+    }
+    const near = (a: string, b: string) => lcs(words(a), words(b)) / Math.max(words(a).length, words(b).length)
+    for (const f of FORTY) {
+      const scores = ih.slice(0, 42).map((h) => near(f.text, h.text))
+      // 0.64 at the lowest (19 and 5: the edition writes a second narration after its takhrij line); a wrong pair ≤ 0.53
+      expect(scores[f.n - 1], `${f.id} ↔ ${f.n}`).toBeGreaterThan(0.6)
+      expect(Math.max(...scores), f.id).toBe(scores[f.n - 1])
     }
   })
 
@@ -250,8 +247,8 @@ describe('the hadiths: our rows, byte for byte (verify.md)', () => {
       expect([SOURCES.travel.bukhari, SOURCES.travel.muslim, SOURCES.ill.bukhari, SOURCES.ill.muslim, SOURCES.hayd.bukhari, SOURCES.hayd.muslim]).toEqual([350, 685, 1117, null, 321, 335])
     })
 
-    it('HadeethEnc’s 30 of the Forty: text, title, grade, attribution, numbers and each language’s title, grade and attribution are the rows’; all sahih or hasan by class', () => {
-      for (const f of FORTY.filter((x) => !x.source)) {
+    it('the 42 of the Forty: text, title, grade, attribution, numbers and each language’s title, grade and attribution are the rows’; all sahih or hasan by class', () => {
+      for (const f of FORTY) {
         const ar = rows.get(f.id)!.ar
         expect(f.text).toBe(ar.hadeeth)
         expect(f.title).toBe(ar.title)
