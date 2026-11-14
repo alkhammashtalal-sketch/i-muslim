@@ -115,9 +115,11 @@ for (const [lang, w] of [
         if (own && parseFloat(getComputedStyle(e).fontSize) < 12.99) out.push(`text ${getComputedStyle(e).fontSize}`)
         const b = e.getBoundingClientRect()
         if (e.tagName === 'BUTTON' && (b.width < 43.5 || b.height < 43.5)) out.push(`target ${Math.round(b.width)}x${Math.round(b.height)}`)
-        // A label inside its button: nothing spills out of the card.
+        // A label inside its button: nothing spills out of the card. What is not drawn has no box to spill (the prayer
+        // state's sheet, closed, inside the card since add-on 0072-add154: a <dialog> with a 0×0 box at the page's corner).
         const c = document.querySelector('.dt-prayed')!.getBoundingClientRect()
-        if (b.left < c.left - 0.5 || b.right > c.right + 0.5) out.push(`outside the card «${e.textContent}»`)
+        const drawn = b.width > 0 || b.height > 0
+        if (drawn && (b.left < c.left - 0.5 || b.right > c.right + 0.5)) out.push(`outside the card «${e.textContent}»`)
       }
       // The five in one row at 390 px.
       const tops = new Set([...document.querySelectorAll('.dt-prayed-tick')].map((e) => Math.round(e.getBoundingClientRect().top)))

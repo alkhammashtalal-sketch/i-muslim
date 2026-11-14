@@ -19,6 +19,9 @@ import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
+// @ts-expect-error a plain .mjs script
+import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
+// @ts-expect-error a plain .mjs script
 import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 
@@ -116,6 +119,13 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [{ ...q, text: 'Unser Herr, wir haben gesündigt.' }] }), 'de', c)).join()).toMatch(/not in german_rwwad 7:23|verbatim/)
   })
 
+  it('add carries partialQuotes from the chunk into the row (decision 48)', () => {
+    const gl = read('scripts/translate/glossary/ms.json')
+    const r = buildRow('quran:1:1', AR, { s: ['a'], b: ['a'], partialQuotes: ['7:23'] }, gl)
+    expect(r.partialQuotes).toEqual(['7:23'])
+    expect('partialQuotes' in buildRow('quran:1:1', AR, { s: ['a'], b: ['a'] }, gl)).toBe(false)
+  })
+
   it('keeps a hadith the Muyassar quotes in Arabic, its bytes in quotation marks, with its reference; never translated', async () => {
     // a made-up Muyassar-like sentence quoting a made-up hadith (not a source text)
     const quote = 'نص حديث مصطنع للاختبار وحده'
@@ -137,6 +147,43 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(mk(good.replace(` (HadeethEnc 8291: ${url})`, ''), hq), 'de', c)).join()).toMatch(/no reference/)
     const other = 'نص آخر لم يقتبسه الميسر'
     expect((await errorsOf(mk(good.replace(quote, other), [{ ...hq[0], ar: other }]), 'de', c)).join()).toMatch(/not the Muyassar's Arabic/)
+  })
+})
+
+describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted ayah is exempt from the exclamation and length guards', () => {
+  // made-up Muyassar-like text with a made-up quoted ayah (not a source text)
+  const ar = 'فقال الله تعالى: {نص آية مصطنع قصير (7:23)} فاستجاب له.'
+  // the human text: long, with an exclamation mark, as a human translator may write it
+  const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt und wenn Du uns nicht vergibst und Dich unser nicht erbarmst, so werden wir gewiss zu den Verlierern gehören! ' + 'Und so weiter. '.repeat(20).trim()
+  const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human }
+  const c = ctxFor('de', { 'quran:1:1': ar }, { '7:23': human })
+  const back = ['And Allah said: "[the human translation of the ayah]" [7:23], and He answered him.']
+  const mk = (sent: string, quote: Record<string, unknown> | null = q) => row('de', 'quran:1:1', ar, [sent], back, quote ? { humanQuotes: [quote] } : {})
+  const good = `Und Allah, erhaben ist Er, sagte: „${human}“ [7:23]; und Er erhörte ihn.`
+
+  it('passes an exempt quote that is long and has an exclamation mark', async () => {
+    expect(human.length).toBeGreaterThan(300)
+    expect(await errorsOf(mk(good), 'de', c)).toEqual([])
+  })
+
+  it('still refuses the same marks outside a quote', async () => {
+    expect((await errorsOf(mk(good.replace('und Er erhörte ihn.', 'und Er erhörte ihn!')), 'de', c)).join()).toMatch(/exclamation/)
+    const long = `Und Allah, erhaben ist Er, sagte: „${human}“ [7:23]; und Er erhörte ihn. ${'Dies ist ein sehr langer Satz, den wir selbst geschrieben haben. '.repeat(12)}`
+    expect((await errorsOf(mk(long.trim()), 'de', c)).join()).toMatch(/length_ratio: sentence 1/)
+    // the same long and exclamatory text with no quote entry: not exempt at all
+    expect((await errorsOf(mk(good, null), 'de', c)).join()).toMatch(/exclamation|length_ratio|humanQuotes/)
+  })
+
+  it('does not exempt a quote that differs from the data by one character, or one with no reference in the text', async () => {
+    const off = human.replace('Unser', 'Unsre')
+    const c2 = ctxFor('de', { 'quran:1:1': ar }, { '7:23': off + ' ' })
+    const e = (await errorsOf(mk(good), 'de', c2)).join()
+    expect(e).toMatch(/exclamation/)
+    expect(e).toMatch(/length_ratio/)
+    // an excerpt of the data's translation (included in it, but not equal to it) is not exempt either
+    const c3 = ctxFor('de', { 'quran:1:1': ar }, { '7:23': human + ' Mehr.' })
+    expect((await errorsOf(mk(good), 'de', c3)).join()).toMatch(/exclamation/)
+    expect((await errorsOf(mk(good.replace(' [7:23]', '')), 'de', c)).join()).toMatch(/exclamation/)
   })
 })
 
@@ -244,7 +291,7 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
     for (const lang of ['ms', 'de', 'pt', 'ur']) {
       const f = path.join(ROOT, `data/method2/muyassar/${lang}.json`)
       if (!fs.existsSync(f)) continue
-      const d = JSON.parse(fs.readFileSync(f, 'utf8')) as { rows: (Row & { status: string; reviewer: null; label: string; hadithQuotes?: { ar: string }[] })[] }
+      const d = JSON.parse(fs.readFileSync(f, 'utf8')) as { rows: (Row & { status: string; reviewer: null; label: string; hadithQuotes?: { ar: string }[]; humanQuotes?: { text: string }[] })[] }
       for (const r of d.rows) {
         n++
         const g = alignedCheck({ sentences: r.sentences }, splitSentences(r.ar), lang, [ayah.get(r.id) ?? ''])
@@ -253,6 +300,11 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
         if (hq.length) {
           expect([null, 'not_target_language'], `${lang} ${r.id}`).toContain(g.rejected)
           expect(languageCheck(withoutHadith(r.sentences.join(' '), hq), lang), `${lang} ${r.id}`).toBeNull()
+        } else if ((r.humanQuotes ?? []).length) {
+          // decision 47: the sentence-length guard is read without an exempt human quote (the checker does that); the rest of the guard stands
+          const cut = r.sentences.map((x) => (r.humanQuotes ?? []).reduce((a, q) => a.split(q.text).join(' '), x))
+          expect([null, ...(g.rejected?.startsWith('length_ratio') ? [g.rejected] : [])], `${lang} ${r.id}`).toContain(g.rejected)
+          if (g.rejected) expect(languageCheck(cut.join(' '), lang), `${lang} ${r.id}`).toBeNull()
         } else expect(g.rejected, `${lang} ${r.id}`).toBeNull()
         expect([r.status, r.reviewer, r.label], `${lang} ${r.id}`).toEqual(['draft', null, 'ترجمة آلية'])
       }

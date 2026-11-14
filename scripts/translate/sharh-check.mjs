@@ -1,0 +1,620 @@
+// Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49 (ب)): the checker of «معناه», HadeethEnc's Arabic
+// explanation (`sharh`) and benefits (`benefits`) translated by method 2, data/method2/sharh/<lang>.json.
+//
+//   node scripts/translate/check.mjs --sharh [lang …]
+//
+// Each row: { id: "<hadith>:<field>", hadith, field, ar, version, url, sentences, breaks, text, backSentences,
+// backTranslation, glossaryTerms, keptArabic, ayahQuotes?, hadithQuotes?, otherQuotes?, termExceptions?, mark, label,
+// status, reviewer }. Checked (every rule has a failing case in worker/test/sharh-m2-1.3.test.ts):
+//   1. `ar` is the field of the Arabic row of data/processed/hadith.jsonl byte for byte (the explanation as a string,
+//      the benefits as their list); the hadith and the field are in the language's scope (sharh-scope.mjs);
+//   2. one sentence per Arabic sentence (each paragraph, or each benefit, split after . ؛ ؟ ! as splitSentences),
+//      `breaks` the first sentence of each paragraph or benefit, `text` rebuilt from them; each sentence between a third
+//      and three times its Arabic sentence (CJK: a sixth and twice), the kept Arabic aside; the whole within
+//      SHARH_RATIO; a sentence carrying a verbatim human quote is exempt from the length guard (decisions-1.3 #47);
+//   3. the language's script: Latin languages at least 80% Latin letters; the others at least 80% letters of their
+//      script and no Latin letter but a glossary rendering, a declared transliteration, «HadeethEnc», a link or a
+//      reference; no Arabic letter outside the kept Arabic in a language not written in it; and no four consecutive
+//      words of the Arabic sentence carried over outside the kept Arabic;
+//   4. every term of the glossary's `sharh` section found in the Arabic (outside the kept Arabic) is rendered by its
+//      form, or named in `termExceptions` with the reason; `glossaryTerms` lists exactly the terms rendered;
+//   5. THE HADITH'S OWN WORDS ARE NEVER TRANSLATED (CLAUDE.md §1, ثابت 3). Per sentence, from the Arabic itself:
+//      a. a span inside quotation marks or brackets (« », " ", “ ”, (( )), ( )) whose words all stand, in order, in the
+//         explained hadith's Arabic text, or that shares a run of QUOTED_RUN or more of its words with it;
+//      b. a run of UNQUOTED_RUN or more consecutive words of the hadith's text with no quotation marks around it
+//         (the formulas ﷺ, رضي الله عنه, تعالى, عز وجل … count for nothing in a run);
+//      each stays in Arabic, byte for byte, inside quotation marks, in the same sentence of the translation; the row
+//      lists them in `keptArabic`, exactly as the checker finds them;
+//   6. a quoted ayah ({ }, ﴿ ﴾, or a quoted or unquoted run of the Quran's words: three quoted, UNQUOTED_RUN unquoted)
+//      is never translated: the whole ayah by its human translation in our data, verbatim, with its reference S:A;
+//      a part of an ayah by its transliteration in brackets with its reference (decision 48); `ayahQuotes`;
+//   7. another hadith quoted by its words (a quoted span of OTHER_MIN words or more found in another HadeethEnc
+//      Arabic text): kept in Arabic, byte for byte, in quotation marks, with «HadeethEnc N» and its link (decision
+//      31); `hadithQuotes`. A quoted span of OTHER_MIN words or more that is none of these is declared by the row in
+//      `otherQuotes` with what it is (a scholar's words, a phrase of the explainer) and is translated; a hadith with no
+//      number in our data is never declared so: the row is left out (decision 37, the file's `left`);
+//   8. no exclamation mark in our words (a verbatim human quote is exempt: decisions-1.3 #47); a back-translation in
+//      English for every sentence (no Arabic in it but the kept Arabic); marked machine «ترجمة آلية», a draft with no
+//      reviewer, or reviewed with one.
+import fs from 'node:fs'
+import path from 'node:path'
+import { NON_LATIN, termOccurrences, splitSentences, hadeethencUrl, humanMeaning, withoutHumanQuotes } from './check.mjs'
+import { glossaryOf } from './build-grade-takhrij.mjs'
+import { P } from './sources.mjs'
+import { arabicOf, hadithRows, scopeOf, sharhLangs } from './sharh-scope.mjs'
+
+export const SHARH_DIR = 'data/method2/sharh'
+/** A quoted span sharing this many consecutive words with the hadith is the hadith's words (measured: README). */
+export const QUOTED_RUN = 3
+/** An unquoted run of this many consecutive words of the hadith is the hadith's words (measured: README). */
+export const UNQUOTED_RUN = 6
+/** A quoted span of this many words or more that is not the explained hadith must be accounted for. */
+export const OTHER_MIN = 4
+/** An unquoted run of this many words of another hadith is shown to the reviewer (a warning, not an error). */
+export const WARN_RUN = 8
+/** What a declared quote may be (otherQuotes): a scholar's words, the explainer's own phrase, an Arabic usage or verse
+ *  of poetry. Never a hadith or a Companion's report: one with no number in our data leaves the row out (decision 37). */
+export const OTHER_KINDS = ['scholar', 'phrase', 'arabic']
+/** The whole translation against the whole Arabic, in characters. */
+export const SHARH_RATIO = { ja: [0.3, 1.6], zh: [0.2, 1.2], ur: [0.7, 2.2], fa: [0.7, 2.2], th: [0.6, 2.6], hi: [0.7, 2.6], bn: [0.7, 2.6] }
+const RATIO_DEFAULT = [0.8, 2.6]
+const CJK = new Set(['ja', 'zh'])
+/** The script of a language not written in Latin letters, as a Unicode property test. */
+const SCRIPT = {
+  ur: /\p{Script=Arabic}/gu,
+  fa: /\p{Script=Arabic}/gu,
+  ru: /\p{Script=Cyrillic}/gu,
+  uz: /\p{Script=Cyrillic}/gu,
+  hi: /\p{Script=Devanagari}/gu,
+  bn: /\p{Script=Bengali}/gu,
+  th: /\p{Script=Thai}/gu,
+  ja: /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/gu,
+  zh: /\p{Script=Han}/gu,
+}
+const ARABIC_SCRIPT_LANGS = new Set(['ur', 'fa'])
+/** Quotation marks (the hadith's words and another hadith are kept inside these), and the brackets a transliteration
+ *  may take instead (decision 48). */
+const OPEN_Q = '«"“„‘「『‹'
+const CLOSE_Q = '»"”“’」』›'
+const OPEN_B = OPEN_Q + '(['
+const CLOSE_B = CLOSE_Q + ')]'
+
+// --- Arabic words ------------------------------------------------------------------------------------------------
+const MARKS = /[ؐ-ًؚ-ٰٟۖ-ۭـ]/g
+export const normWord = (w) => w.replace(MARKS, '').replace(/[إأآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+const TOKEN = /[ء-غف-يٱ-ۓؐ-ًؚ-ٰٟۖ-ۭـ]+/g
+/** The Arabic words of s, normalised (no marks, one alef, ya, ha), with their offsets in s. */
+export function tokens(s) {
+  const out = []
+  for (const m of String(s ?? '').matchAll(TOKEN)) {
+    const w = normWord(m[0])
+    if (/[ء-ي]/.test(w)) out.push({ w, start: m.index, end: m.index + m[0].length })
+  }
+  return out
+}
+/** The formulas that count for nothing in a run of the hadith's words. */
+const FORMULAS = ['صلي الله عليه وسلم', 'رضي الله عنه', 'رضي الله عنها', 'رضي الله عنهما', 'رضي الله عنهم', 'عليه السلام', 'عليهم السلام', 'عز وجل', 'سبحانه وتعالي', 'تبارك وتعالي', 'تعالي', 'رحمه الله'].map((f) => f.split(' '))
+function weights(toks) {
+  const w = toks.map(() => 1)
+  for (let i = 0; i < toks.length; i++)
+    for (const f of FORMULAS) if (f.every((x, k) => toks[i + k]?.w === x)) for (let k = 0; k < f.length; k++) w[i + k] = 0
+  return w
+}
+const padded = (ws) => ` ${ws.join(' ')} `
+
+// --- the indexes: the Quran, and every HadeethEnc Arabic text ----------------------------------------------------
+let quranIdx = null
+/** The Quran's words in order with their ayah, and a map from three words to where they start. */
+export function quranIndex() {
+  if (quranIdx) return quranIdx
+  const words = []
+  const ayat = new Map()
+  for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) {
+    if (!l.trim()) continue
+    const r = JSON.parse(l)
+    const ws = tokens(r.text).map((t) => t.w)
+    ayat.set(`${r.sura}:${r.aya}`, { ws, text: r.text, en: r.text_en })
+    for (const w of ws) words.push({ w, sura: r.sura, aya: r.aya })
+  }
+  const tri = new Map()
+  for (let i = 0; i + 3 <= words.length; i++) {
+    const k = `${words[i].w} ${words[i + 1].w} ${words[i + 2].w}`
+    if (!tri.has(k)) tri.set(k, [])
+    tri.get(k).push(i)
+  }
+  quranIdx = { words, ayat, tri }
+  return quranIdx
+}
+/** Where the words ws (three or more) stand together in the Quran: { sura, aya, suraTo, ayaTo } of the first place. */
+export function findInQuran(ws) {
+  if (ws.length < 3) return null
+  const { words, tri } = quranIndex()
+  for (const i of tri.get(ws.slice(0, 3).join(' ')) ?? []) {
+    if (ws.every((w, k) => words[i + k]?.w === w)) {
+      const a = words[i]
+      const b = words[i + ws.length - 1]
+      return { sura: a.sura, aya: a.aya, suraTo: b.sura, ayaTo: b.aya }
+    }
+  }
+  return null
+}
+
+let hadithIdx = null
+/** Every Arabic hadith text of data/processed/hadith.jsonl as words: a map from three words to the hadiths that have
+ *  them, and from six words to the first hadiths that have them. */
+export async function hadithIndex() {
+  if (hadithIdx) return hadithIdx
+  const { ar } = await hadithRows()
+  const texts = new Map()
+  const tri = new Map()
+  const six = new Map()
+  for (const [id, r] of ar) {
+    const ws = tokens(r.hadeeth).map((t) => t.w)
+    texts.set(id, { ws, s: padded(ws) })
+    for (let i = 0; i + 3 <= ws.length; i++) {
+      const k = `${ws[i]} ${ws[i + 1]} ${ws[i + 2]}`
+      if (!tri.has(k)) tri.set(k, new Set())
+      tri.get(k).add(id)
+      if (i + 6 <= ws.length) {
+        const k6 = ws.slice(i, i + 6).join(' ')
+        const l = six.get(k6) ?? []
+        if (l.length < 5 && !l.includes(id)) l.push(id)
+        six.set(k6, l)
+      }
+    }
+  }
+  hadithIdx = { texts, tri, six }
+  return hadithIdx
+}
+/** The HadeethEnc hadiths (other than `but`) whose Arabic text holds the words ws together. */
+export function findInHadith(idx, ws, but) {
+  if (ws.length < 3) return []
+  // start from the rarest three words of the span
+  let cand = null
+  for (let i = 0; i + 3 <= ws.length; i++) {
+    const c = idx.tri.get(`${ws[i]} ${ws[i + 1]} ${ws[i + 2]}`)
+    if (!c) return []
+    if (!cand || c.size < cand.size) cand = c
+  }
+  const want = padded(ws)
+  const out = []
+  for (const id of cand) if (id !== but && idx.texts.get(id).s.includes(want)) out.push(id)
+  return out.sort((a, b) => Number(a) - Number(b))
+}
+/** The HadeethEnc hadiths (other than `but`) sharing a run of `min` words or more with ws: candidates, not a match. */
+export function nearHadith(idx, ws, but, min = OTHER_MIN) {
+  const hits = new Map()
+  for (let i = 0; i + 3 <= ws.length; i++)
+    for (const id of idx.tri.get(`${ws[i]} ${ws[i + 1]} ${ws[i + 2]}`) ?? []) if (id !== but) hits.set(id, (hits.get(id) ?? 0) + 1)
+  return [...hits.keys()].filter((id) => runIn(ws, idx.texts.get(id).s) >= min).sort((a, b) => Number(a) - Number(b))
+}
+/** The longest run of the words ws found together in the padded string S. */
+function runIn(ws, S) {
+  let best = 0
+  for (let i = 0; i < ws.length; i++) {
+    let L = best
+    if (i + L >= ws.length) break
+    if (!S.includes(padded(ws.slice(i, i + L + 1)))) continue
+    while (i + L < ws.length && S.includes(padded(ws.slice(i, i + L + 1)))) L++
+    best = L
+  }
+  return best
+}
+
+// --- the Arabic in sentences ---------------------------------------------------------------------------------------
+/** The paragraphs of a field: the explanation's lines, or the benefits one by one. */
+export const paragraphsOf = (ar) => (Array.isArray(ar) ? ar.map((h) => h.trim()).filter(Boolean) : String(ar ?? '').split(/\n+/).map((p) => p.trim()).filter(Boolean))
+/** A paragraph's sentences with their offsets, exactly as splitSentences splits it. */
+function sentencesWithOffsets(p) {
+  const out = []
+  let at = 0
+  for (const m of p.matchAll(/(?<=[.؛؟!])\s+/gu)) {
+    out.push([at, m.index])
+    at = m.index + m[0].length
+  }
+  out.push([at, p.length])
+  return out.map(([a, b]) => {
+    const raw = p.slice(a, b)
+    const lead = raw.length - raw.trimStart().length
+    const s = raw.trim()
+    return { s, start: a + lead, end: a + lead + s.length }
+  }).filter((x) => x.s)
+}
+/** The sentences of a field (flat) and the index of the first sentence of each paragraph. */
+export function sentencesOf(ar) {
+  const sentences = []
+  const breaks = []
+  for (const p of paragraphsOf(ar)) {
+    breaks.push(sentences.length)
+    sentences.push(...splitSentences(p))
+  }
+  return { sentences, breaks }
+}
+/** The translation's text as the display shows it: paragraphs of sentences (the explanation), or one per benefit. */
+export function rebuildText(field, sentences, breaks) {
+  const paras = breaks.map((b, i) => sentences.slice(b, breaks[i + 1] ?? sentences.length).map((s) => s.trim()).join(' '))
+  return field === 'benefits' ? paras : paras.join('\n\n')
+}
+
+const QUOTE = /﴿([^﴾]+)﴾|\{([^}]+)\}|«([^»]+)»|“([^”]+)”|"([^"\n]+)"|\(\(([^)]+)\)\)|\(([^()]+)\)/g
+const AYAH_DELIM = new Set(['﴿', '{'])
+
+/**
+ * What the checker requires of each sentence of a field, from the Arabic alone:
+ *   kept:    the hadith's own words (rule 5), each a substring of the sentence to keep byte for byte in quotation marks;
+ *   ayah:    a quoted ayah (rule 6): { ar, sura, aya, suraTo, ayaTo, whole, located };
+ *   hadith:  another hadith quoted (rule 7): { ar, ids };
+ *   other:   a quoted span of OTHER_MIN words or more that is none of these: { ar } (declared in otherQuotes);
+ *   warn:    an unquoted run of WARN_RUN words of another hadith (for the reviewer's eyes).
+ * `ownText` is the explained hadith's Arabic text (by default the one data/processed holds for hadithId).
+ */
+export async function analyse(ar, hadithId, ownText = null) {
+  const idx = await hadithIndex()
+  const HS = ownText != null ? padded(tokens(ownText).map((t) => t.w)) : (idx.texts.get(String(hadithId))?.s ?? '  ')
+  const inOwn = (ws) => ws.length > 0 && HS.includes(padded(ws))
+  const out = []
+  for (const p of paragraphsOf(ar)) {
+    const sents = sentencesWithOffsets(p)
+    const res = sents.map(() => ({ kept: [], ayah: [], hadith: [], other: [], warn: [] }))
+    const masked = new Array(p.length).fill(false)
+    // the quoted spans, cut at the sentence bounds
+    for (const m of p.matchAll(QUOTE)) {
+      const g = m.slice(1).findIndex((x) => x !== undefined)
+      const inner = m[g + 1]
+      const delim = m[0][0]
+      const innerStart = m.index + m[0].indexOf(inner)
+      for (let i = m.index; i < m.index + m[0].length; i++) masked[i] = true
+      const toks = tokens(inner)
+      if (!toks.length) continue
+      const ws = toks.map((t) => t.w)
+      const wt = weights(toks)
+      const W = wt.reduce((a, b) => a + b, 0)
+      const pieces = sents.map((s, si) => {
+        const a = Math.max(s.start, innerStart)
+        const b = Math.min(s.end, innerStart + inner.length)
+        if (a >= b) return null
+        const raw = p.slice(a, b)
+        const lead = raw.length - raw.trimStart().length
+        const piece = raw.trim().replace(/^[.،,؛:]+|[.،,؛:]+$/g, '').trim()
+        return piece && tokens(piece).length ? { si, piece, at: a + lead } : null
+      }).filter(Boolean)
+      const located = findInQuran(ws)
+      let kind = 'free'
+      let ids = []
+      if (AYAH_DELIM.has(delim)) kind = 'ayah'
+      else if (inOwn(ws) || maxRun(ws, wt, HS) >= QUOTED_RUN) kind = 'kept'
+      else if (located) kind = 'ayah'
+      else if (W >= OTHER_MIN && (ids = findInHadith(idx, ws, String(hadithId))).length) kind = 'hadith'
+      else if (W >= OTHER_MIN && delim !== '(') kind = 'other'
+      if (kind === 'free') continue
+      for (const { si, piece } of pieces) {
+        const r = res[si]
+        if (kind === 'kept') r.kept.push(piece)
+        else if (kind === 'ayah') r.ayah.push(ayahOf(piece, located))
+        else if (kind === 'hadith') r.hadith.push({ ar: piece, ids })
+        else r.other.push({ ar: piece, near: nearHadith(idx, tokens(piece).map((t) => t.w), String(hadithId)).slice(0, 5) })
+      }
+    }
+    // the unquoted runs, sentence by sentence, between the quoted spans
+    sents.forEach((s, si) => {
+      const segs = []
+      let cur = []
+      for (const t of tokens(s.s)) {
+        const at = s.start + t.start
+        if (masked[at]) {
+          if (cur.length) segs.push(cur)
+          cur = []
+        } else cur.push(t)
+      }
+      if (cur.length) segs.push(cur)
+      for (const seg of segs) {
+        const wt = weights(seg)
+        let i = 0
+        while (i < seg.length) {
+          let L = 0
+          while (i + L < seg.length && HS.includes(padded(seg.slice(i, i + L + 1).map((t) => t.w)))) L++
+          let a = i
+          let b = i + L - 1
+          while (a <= b && wt[a] === 0) a++
+          while (b >= a && wt[b] === 0) b--
+          const W = L ? wt.slice(i, i + L).reduce((x, y) => x + y, 0) : 0
+          if (L && W >= UNQUOTED_RUN) {
+            res[si].kept.push(s.s.slice(seg[a].start, seg[b].end))
+            i += L
+            continue
+          }
+          // an unquoted run of the Quran (three words to start, then as long as it stays in the Quran)
+          let Q = 0
+          if (i + 3 <= seg.length && findInQuran(seg.slice(i, i + 3).map((t) => t.w))) {
+            Q = 3
+            while (i + Q < seg.length && findInQuran(seg.slice(i, i + Q + 1).map((t) => t.w))) Q++
+          }
+          if (Q >= UNQUOTED_RUN) {
+            const piece = s.s.slice(seg[i].start, seg[i + Q - 1].end)
+            res[si].ayah.push(ayahOf(piece, findInQuran(seg.slice(i, i + Q).map((t) => t.w))))
+            i += Q
+            continue
+          }
+          if (i + WARN_RUN <= seg.length) {
+            const others = idx.six.get(seg.slice(i, i + 6).map((t) => t.w).join(' ')) ?? []
+            let R = 6
+            while (others.length && i + R < seg.length && others.some((id) => idx.texts.get(id).s.includes(padded(seg.slice(i, i + R + 1).map((t) => t.w))))) R++
+            if (others.length && R >= WARN_RUN && weights(seg.slice(i, i + R)).filter((x) => x).length >= WARN_RUN) {
+              res[si].warn.push(`${R} words of HadeethEnc ${others.filter((id) => id !== String(hadithId)).slice(0, 3).join(', ')} unquoted: «${s.s.slice(seg[i].start, seg[i + R - 1].end)}»`)
+              i += R
+              continue
+            }
+          }
+          i++
+        }
+      }
+    })
+    for (const [si, s] of sents.entries()) out.push({ ar: s.s, ...res[si] })
+  }
+  return out
+}
+/** The longest run of the words ws found together in the hadith string HS, counted by weight. */
+function maxRun(ws, wt, HS) {
+  let best = 0
+  for (let i = 0; i < ws.length; i++) {
+    let L = 0
+    while (i + L < ws.length && HS.includes(padded(ws.slice(i, i + L + 1)))) L++
+    best = Math.max(best, wt.slice(i, i + L).reduce((a, b) => a + b, 0))
+  }
+  return best
+}
+/** A quoted ayah: where it is, and whether it is a whole ayah (or whole ayat). */
+function ayahOf(piece, located) {
+  const ws = tokens(piece).map((t) => t.w)
+  const loc = located ?? findInQuran(ws)
+  if (!loc) return { ar: piece, located: false, whole: false }
+  const q = { sura: loc.sura, aya: loc.aya, ...(loc.suraTo !== loc.sura ? { suraTo: loc.suraTo, ayaTo: loc.ayaTo } : loc.ayaTo !== loc.aya ? { ayaTo: loc.ayaTo } : {}) }
+  return { ar: piece, located: true, ...q, whole: (ayahWords(q) ?? []).join(' ') === ws.join(' ') }
+}
+/** The words of the ayat a quote names, from { sura, aya } to { suraTo, ayaTo } (null when there is none). */
+function ayahWords(q) {
+  const { ayat } = quranIndex()
+  if (!(q?.sura > 0) || !(q?.aya > 0)) return null
+  const s2 = q.suraTo ?? q.sura
+  const a2 = q.ayaTo ?? q.aya
+  let out = []
+  for (let s = q.sura, a = q.aya, k = 0; k < 400 && (s < s2 || (s === s2 && a <= a2)); k++) {
+    const x = ayat.get(`${s}:${a}`)
+    if (!x) ((s += 1), (a = 1))
+    else ((out = out.concat(x.ws)), (a += 1))
+  }
+  return out.length ? out : null
+}
+const refOf = (q) => (q.ayaTo && (q.suraTo ?? q.sura) === q.sura ? `${q.sura}:${q.aya}-${q.ayaTo}` : q.suraTo ? `${q.sura}:${q.aya}-${q.suraTo}:${q.ayaTo}` : `${q.sura}:${q.aya}`)
+export { refOf as ayahRef }
+
+// --- the glossary --------------------------------------------------------------------------------------------------
+/** The glossary's sharh terms as termOccurrences reads them, the longest Arabic first. */
+export const sharhEntries = (gl) =>
+  Object.entries(gl.sharh?.terms ?? {})
+    .map(([key, t]) => ({ key, kind: 'term', forms: [t.ar, ...(t.arForms ?? [])], render: t.render, alt: t.forms ?? [] }))
+    .sort((a, b) => Math.max(...b.forms.map((f) => normWord(f).length)) - Math.max(...a.forms.map((f) => normWord(f).length)))
+const lc = (s) => s.toLocaleLowerCase()
+const hasRendering = (tr, e) => [e.render, ...e.alt].some((r) => lc(tr).includes(lc(r)))
+export function sharhTerms(ar, text, entries) {
+  return termOccurrences(ar, entries).map((occ) => ({ keys: occ.map((e) => e.key), rendered: occ.filter((e) => hasRendering(text, e)).map((e) => e.key) }))
+}
+export const sharhGlossaryTerms = (ar, text, entries) => [...new Set(sharhTerms(ar, text, entries).flatMap((o) => o.rendered))].sort()
+
+/** A text with each of the parts taken out (each replaced by a space). */
+const without = (s, parts) => {
+  let t = String(s ?? '')
+  for (const x of parts) if (x) t = t.split(x).join(' ')
+  return t
+}
+/** Is `piece` in `s` inside quotation marks (or, with brackets: true, quotation marks or brackets), byte for byte? */
+export function quotedIn(s, piece, brackets = false) {
+  const OPEN = brackets ? OPEN_B : OPEN_Q
+  const CLOSE = brackets ? CLOSE_B : CLOSE_Q
+  let at = s.indexOf(piece)
+  while (at >= 0) {
+    let a = at - 1
+    let b = at + piece.length
+    while (a >= 0 && s[a] === ' ') a--
+    while (b < s.length && /[\s.،,؛:]/.test(s[b]) && !CLOSE.includes(s[b])) b++
+    if (a >= 0 && OPEN.includes(s[a]) && b < s.length && CLOSE.includes(s[b])) return true
+    at = s.indexOf(piece, at + 1)
+  }
+  return false
+}
+
+/** A text without the references a kept quote carries (HadeethEnc's number and link, an ayah's S:A): not our words. */
+const noRefs = (s) => s.replace(/https?:\/\/\S+/g, ' ').replace(/HadeethEnc \d+/g, ' ').replace(/\[?\d{1,3}:\d{1,3}(-\d{1,3}(:\d{1,3})?)?\]?/g, ' ')
+
+// --- the row -------------------------------------------------------------------------------------------------------
+/** The errors and warnings of one row. ctx: { gl, ar(hadith) → Arabic row, scope: Map(hadith → fields) | null,
+ *  meaning?(lang, q) → the human translation of an ayah in our data }. */
+export async function checkSharhRow(row, lang, ctx) {
+  const errors = []
+  const warnings = []
+  const where = `${lang} sharh ${row?.id}`
+  const err = (m) => errors.push(`${where}: ${m}`)
+  const m = /^(\d+):(sharh|benefits)$/.exec(row?.id ?? '')
+  if (!m) return { errors: [`${where}: not a «<hadith>:sharh|benefits» id`], warnings }
+  const [, hadith, field] = m
+  if (row.hadith !== hadith || row.field !== field) err('hadith and field do not match the id')
+  const a = ctx.ar(hadith)
+  const src = arabicOf(a, field)
+  if (!src) err(`no ${field} for this hadith in data/processed/hadith.jsonl`)
+  else if (JSON.stringify(row.ar) !== JSON.stringify(src)) err('the Arabic is not the HadeethEnc row of data/processed/hadith.jsonl byte for byte')
+  if (ctx.scope && !ctx.scope.get(hadith)?.includes(field)) err('not in the scope for this language (scripts/translate/sharh-scope.mjs): a human explanation, a weak hadith, or not shown by the app')
+  if (a && (row.version !== a.version || row.url !== hadeethencUrl(hadith))) err(`version and url: HadeethEnc ${a.version}, ${hadeethencUrl(hadith)}`)
+  const list = row.sentences
+  if (!Array.isArray(list) || !list.every((s) => typeof s === 'string')) return { errors: [...errors, `${where}: no sentences`], warnings }
+  const { sentences: arS, breaks } = sentencesOf(row.ar ?? '')
+  // 2. structure
+  if (list.length !== arS.length) err(`count_mismatch: ${list.length} for ${arS.length} Arabic sentences`)
+  if (JSON.stringify(row.breaks) !== JSON.stringify(breaks)) err(`breaks should be ${JSON.stringify(breaks)}`)
+  if (JSON.stringify(row.text) !== JSON.stringify(rebuildText(field, list, breaks))) err('text is not its sentences rebuilt by paragraph')
+  const A = await analyse(row.ar ?? '', hadith, a?.hadeeth ?? null)
+  const hq = Array.isArray(row.hadithQuotes) ? row.hadithQuotes : []
+  const aq = Array.isArray(row.ayahQuotes) ? row.ayahQuotes : []
+  const oq = Array.isArray(row.otherQuotes) ? row.otherQuotes : []
+  const humanTexts = aq.filter((q) => q.whole && typeof q.text === 'string').map((q) => q.text)
+  const translits = aq.filter((q) => !q.whole && typeof q.translit === 'string').map((q) => q.translit)
+  // 5. the hadith's own words, kept
+  const kept = A.flatMap((x) => x.kept)
+  if (JSON.stringify(row.keptArabic ?? []) !== JSON.stringify(kept)) err(`keptArabic should be ${JSON.stringify(kept)}`)
+  const n = Math.min(list.length, A.length)
+  const [rlo, rhi] = CJK.has(lang) ? [1 / 6, 2] : [1 / 3, 3]
+  for (let i = 0; i < n; i++) {
+    const t = list[i].trim()
+    const x = A[i]
+    if (!t) {
+      err(`empty_sentence: ${i + 1}`)
+      continue
+    }
+    for (const k of x.kept) if (!quotedIn(t, k)) err(`sentence ${i + 1}: the hadith's own words «${k.slice(0, 50)}» are not kept in Arabic, byte for byte, inside quotation marks`)
+    // 6. ayat
+    for (const y of x.ayah) {
+      const q = aq.find((q) => q.ar === y.ar)
+      if (!q) {
+        err(`sentence ${i + 1}: the quoted ayah «${y.ar.slice(0, 40)}»${y.located ? ` (${refOf(y)})` : ''} has no ayahQuotes entry`)
+        continue
+      }
+      const range = ayahWords(q)
+      const ws = tokens(y.ar).map((t) => t.w)
+      if (!range) err(`sentence ${i + 1}: ayahQuotes «${y.ar.slice(0, 30)}» names no ayah of the Mushaf ({ sura, aya[, suraTo, ayaTo] })`)
+      else if (!padded(range).includes(padded(ws))) {
+        if (y.located) err(`sentence ${i + 1}: «${y.ar.slice(0, 30)}» is not in ${refOf(q)} (it is in ${refOf(y)})`)
+        else warnings.push(`${where}: sentence ${i + 1}: «${y.ar.slice(0, 30)}» is not found word for word in ${refOf(q)}: the reviewer checks the reference`)
+      } else if (Boolean(q.whole) !== (range.join(' ') === ws.join(' '))) err(`sentence ${i + 1}: ${refOf(q)} is quoted ${q.whole ? 'in part: give its transliteration (decision 48)' : 'whole: give its human translation'}`)
+      if (!t.includes(refOf(q))) err(`sentence ${i + 1}: no reference ${refOf(q)} for the quoted ayah`)
+      if (q.whole) {
+        if (!q.text || !q.sourceKey || !t.includes(q.text)) err(`sentence ${i + 1}: the human translation of ${refOf(q)} is not in the sentence verbatim`)
+        else if (!(ctx.meaning ?? humanMeaning)(lang, { kind: 'ayah', sura: q.sura, aya: q.aya, sourceKey: q.sourceKey }).includes(q.text)) err(`sentence ${i + 1}: «${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      } else if (!q.translit || !quotedIn(t, q.translit, true)) err(`sentence ${i + 1}: the part of ${refOf(q)} is not given by its transliteration in brackets or quotation marks`)
+    }
+    // 7. another hadith, and the other quotes
+    for (const y of x.hadith) {
+      const q = hq.find((q) => q.ar === y.ar)
+      if (!q) err(`sentence ${i + 1}: «${y.ar.slice(0, 40)}» is the text of HadeethEnc ${y.ids.join(' or ')}: keep it in Arabic with its reference (hadithQuotes)`)
+      else {
+        if (q.kind !== 'hadith' || q.source !== 'HadeethEnc' || !y.ids.includes(String(q.hadith))) err(`sentence ${i + 1}: hadithQuotes for «${y.ar.slice(0, 30)}» is { kind: "hadith", source: "HadeethEnc", hadith: ${y.ids.join(' | ')}, url }`)
+        if (!quotedIn(t, q.ar)) err(`sentence ${i + 1}: the quoted hadith is not kept in Arabic, byte for byte, inside quotation marks`)
+        if (q.url !== hadeethencUrl(q.hadith) || !t.includes(q.url) || !t.includes(`HadeethEnc ${q.hadith}`)) err(`sentence ${i + 1}: the quoted hadith carries no «HadeethEnc ${q.hadith}» and ${hadeethencUrl(q.hadith)}`)
+      }
+    }
+    for (const y of x.other) {
+      const q = oq.find((q) => q.ar === y.ar)
+      if (!q || !OTHER_KINDS.includes(q.kind) || typeof q.why !== 'string' || !q.why.trim())
+        err(`sentence ${i + 1}: the quote «${y.ar.slice(0, 40)}» is not the explained hadith, an ayah or a hadith in our data: name what it is in otherQuotes ({ ar, kind: ${OTHER_KINDS.join(' | ')}, why }); a hadith or a Companion's report with no number in our data leaves the row out (decision 37)`)
+    }
+    for (const w of x.warn) warnings.push(`${where}: sentence ${i + 1}: ${w}`)
+    // 2. length, the kept Arabic and the human quotes aside (decisions-1.3 #47)
+    const humanHere = humanTexts.some((h) => t.includes(h))
+    if (!humanHere) {
+      const arOut = without(x.ar, [...x.kept, ...x.ayah.map((y) => y.ar), ...x.hadith.map((y) => y.ar)]).replace(/\s+/g, ' ').trim()
+      const trOut = noRefs(without(t, [...x.kept, ...x.hadith.map((y) => y.ar), ...translits])).replace(/\s+/g, ' ').trim()
+      if (arOut.length >= 12 && (trOut.length > rhi * arOut.length || trOut.length < rlo * arOut.length)) err(`length_ratio: sentence ${i + 1} (${trOut.length} for ${arOut.length})`)
+    }
+  }
+  for (const q of aq) if (!A.some((x) => x.ayah.some((y) => y.ar === q.ar))) err(`ayahQuotes names «${String(q.ar).slice(0, 30)}», which the Arabic does not quote`)
+  for (const q of hq) if (!A.some((x) => x.hadith.some((y) => y.ar === q.ar))) err(`hadithQuotes names «${String(q.ar).slice(0, 30)}», which is not another hadith quoted here`)
+  for (const q of oq) if (!A.some((x) => x.other.some((y) => y.ar === q.ar))) err(`otherQuotes names «${String(q.ar).slice(0, 30)}», which the checker does not ask for`)
+  // the whole
+  const keptAll = [...kept, ...hq.map((q) => q.ar)]
+  const textAll = list.map((s) => s.trim()).join(' ')
+  const arAll = sentencesOf(row.ar ?? '').sentences.join(' ')
+  const [lo, hi] = SHARH_RATIO[lang] ?? RATIO_DEFAULT
+  const ratio = noRefs(without(textAll, keptAll)).length / Math.max(1, without(arAll, keptAll).length)
+  if (!humanTexts.length && (ratio < lo || ratio > hi)) err(`length ratio ${ratio.toFixed(2)} outside ${lo}–${hi}`)
+  // 3. script
+  const allowedLatin = new Set([...Object.values(ctx.gl.terms ?? {}), ...Object.values(ctx.gl.sharh?.terms ?? {})].flatMap((t) => [t.render, ...(t.forms ?? [])]).flatMap((r) => String(r).match(/[A-Za-zÀ-ɏ]+/g) ?? []))
+  const ours = without(textAll, [...keptAll, ...humanTexts, ...translits]).replace(/https?:\/\/\S+/g, ' ').replace(/HadeethEnc \d+/g, ' ').replace(/ﷺ/g, ' ')
+  const letters = (ours.match(/\p{L}/gu) ?? []).length || 1
+  if (NON_LATIN.has(lang)) {
+    const re = SCRIPT[lang]
+    if (re && (ours.match(re) ?? []).length / letters < 0.8) err(`not_target_language: under 80% ${lang} script`)
+    const bad = (ours.match(/[A-Za-zÀ-ɏ]+/g) ?? []).filter((w) => !allowedLatin.has(w))
+    if (bad.length) err(`Latin letters in ${lang}: ${bad.slice(0, 5).join(' ')}`)
+  } else if ((ours.match(/\p{Script=Latin}/gu) ?? []).length / letters < 0.8) err('not_target_language: under 80% Latin script')
+  if (!ARABIC_SCRIPT_LANGS.has(lang)) {
+    const glossArabic = [...Object.values(ctx.gl.sharh?.terms ?? {})].flatMap((t) => [t.render, ...(t.forms ?? [])]).filter((r) => /\p{Script=Arabic}/u.test(r))
+    if (/[ء-ي]/.test(without(ours, glossArabic))) err('Arabic letters outside the kept Arabic: an untranslated part, or a quote the checker does not ask to keep')
+  }
+  if (lang !== 'ja' && lang !== 'zh' && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(ours)) err('wrong_script')
+  for (let i = 0; i < n; i++) {
+    const xs = tokens(without(A[i].ar, [...A[i].kept, ...A[i].hadith.map((y) => y.ar)])).map((t) => t.w)
+    const ts = padded(tokens(without(list[i], [...A[i].kept, ...A[i].hadith.map((y) => y.ar)])).map((t) => t.w))
+    for (let k = 0; k + 4 <= xs.length; k++)
+      if (ts.includes(padded(xs.slice(k, k + 4)))) {
+        err(`sentence ${i + 1}: four words of the Arabic carried over untranslated outside the kept Arabic: «${xs.slice(k, k + 4).join(' ')}»`)
+        break
+      }
+  }
+  // 4. the glossary
+  const entries = sharhEntries(ctx.gl)
+  if (!entries.length) err(`the glossary of ${lang} has no sharh section`)
+  const notTranslated = [...kept, ...A.flatMap((x) => [...x.ayah.map((y) => y.ar), ...x.hadith.map((y) => y.ar)])]
+  const arOut = without(arS.join(' '), notTranslated)
+  const textOut = without(textAll, [...keptAll, ...humanTexts])
+  const exc = row.termExceptions ?? {}
+  const found = sharhTerms(arOut, textOut, entries)
+  for (const o of found)
+    if (!o.rendered.length && !o.keys.some((k) => typeof exc[k] === 'string' && exc[k].trim()))
+      err(`«${ctx.gl.sharh.terms[o.keys[0]].ar}» is not rendered by the glossary's «${o.keys.map((k) => ctx.gl.sharh.terms[k].render).join('» or «')}» (${o.keys.join(', ')}); or name it in termExceptions with the reason`)
+  for (const k of Object.keys(exc)) if (!found.some((o) => o.keys.includes(k))) err(`termExceptions names ${k}, which the Arabic does not have`)
+  const want = sharhGlossaryTerms(arOut, textOut, entries)
+  if (JSON.stringify([...(row.glossaryTerms ?? [])].sort()) !== JSON.stringify(want)) err(`glossaryTerms should be ${JSON.stringify(want)}`)
+  // 8. the rest
+  if ([...list.map((s) => withoutHumanQuotes(s, humanTexts)), ...(row.backSentences ?? []).map((s) => withoutHumanQuotes(String(s), humanTexts))].some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
+  if (!Array.isArray(row.backSentences) || row.backSentences.length !== list.length || row.backSentences.some((s) => typeof s !== 'string' || !s.trim())) err('backSentences: one English back-translation per sentence')
+  else if (row.backTranslation !== row.backSentences.map((s) => s.trim()).join(' ')) err('backTranslation is not its backSentences joined')
+  else if (/[ء-ي]/.test(without(row.backTranslation, keptAll).replace(/ﷺ/g, ''))) err('the back-translation has Arabic letters other than the kept Arabic (it is English)')
+  if (row.mark !== 'machine' || row.label !== 'ترجمة آلية') err('not marked machine «ترجمة آلية»')
+  if (row.status === 'draft' ? row.reviewer !== null : row.status === 'reviewed' ? !row.reviewer : true) err(`status ${row.status} with reviewer ${row.reviewer}`)
+  return { errors, warnings }
+}
+
+/** The context from our data for a language: the Arabic rows, the glossary, the scope. */
+export async function sharhContext(lang) {
+  const { ar } = await hadithRows()
+  const s = await scopeOf(lang)
+  return { gl: glossaryOf(lang), ar: (id) => ar.get(String(id)) ?? null, scope: new Map(s.items.map((it) => [it.id, it.fields])), items: s.items }
+}
+
+/** Check data/method2/sharh/<lang>.json for each language that has one. */
+export async function checkSharh({ quiet = false, only = null, dir = P(SHARH_DIR) } = {}) {
+  const errors = []
+  const warnings = []
+  const stats = {}
+  for (const lang of (await sharhLangs()).filter((l) => !only || only.includes(l))) {
+    const f = path.join(dir, `${lang}.json`)
+    if (!fs.existsSync(f)) continue
+    const d = JSON.parse(fs.readFileSync(f, 'utf8'))
+    if (d.lang !== lang || d.set !== 'sharh') errors.push(`${lang} sharh: file header`)
+    const ctx = await sharhContext(lang)
+    const seen = new Set()
+    let last = [0, 0]
+    for (const row of d.rows) {
+      if (seen.has(row.id)) errors.push(`${lang} sharh: duplicate ${row.id}`)
+      seen.add(row.id)
+      const at = [Number(row.hadith), row.field === 'sharh' ? 0 : 1]
+      if (at[0] < last[0] || (at[0] === last[0] && at[1] <= last[1])) errors.push(`${lang} sharh ${row.id}: not in order (hadith, then sharh before benefits)`)
+      last = at
+      const r = await checkSharhRow(row, lang, ctx)
+      errors.push(...r.errors)
+      warnings.push(...r.warnings)
+    }
+    for (const x of d.left ?? []) {
+      if (seen.has(x.id)) errors.push(`${lang} sharh ${x.id}: both a row and left out`)
+      const h = String(x.id).split(':')[0]
+      if (!ctx.scope.has(h)) errors.push(`${lang} sharh ${x.id}: left out but not in scope`)
+      if (typeof x.reason !== 'string' || !x.reason.trim()) errors.push(`${lang} sharh ${x.id}: left out with no reason`)
+    }
+    stats[lang] = { rows: d.rows.length, left: (d.left ?? []).length, planned: ctx.items.reduce((k, it) => k + it.fields.length, 0) }
+  }
+  if (!quiet) {
+    for (const e of errors.slice(0, 60)) console.log('ERROR', e)
+    if (errors.length > 60) console.log(`… and ${errors.length - 60} more`)
+    for (const w of warnings.slice(0, 20)) console.log('warning', w)
+    console.log(errors.length ? `sharh: ${errors.length} errors` : `sharh ok: ${Object.entries(stats).map(([l, s]) => `${l} ${s.rows}/${s.planned}${s.left ? ` (${s.left} left)` : ''}`).join(', ') || 'no file yet'}${warnings.length ? ` (${warnings.length} warnings)` : ''}`)
+  }
+  return { errors, warnings, stats }
+}

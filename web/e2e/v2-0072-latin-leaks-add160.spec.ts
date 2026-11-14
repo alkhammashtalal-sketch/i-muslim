@@ -7,6 +7,9 @@
 //   BASE_URL=http://localhost:4111 LATIN_SHOTS=<dir> npx playwright test e2e/v2-0072-latin-leaks-add160.spec.ts --project mobile
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 const SHOTS = process.env.LATIN_SHOTS ?? ''
 const TAG = process.env.LATIN_TAG ?? 'after'
@@ -18,7 +21,7 @@ const LATIN = /[A-Za-z]/
 
 async function setUp(page: Page) {
   await page.clock.install({ time: AT })
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(API, (r) => r.abort())
   await pastWelcome(page)
   await page.addInitScript((place) => localStorage.setItem('muslim.place.v1', place), RIYADH)
 }

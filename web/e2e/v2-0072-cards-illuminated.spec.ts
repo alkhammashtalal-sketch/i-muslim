@@ -6,6 +6,8 @@ import arkan from './fixtures/answer-hadith-arkan.json' with { type: 'json' }
 import salaf from '../../data/salaf-daily.json' with { type: 'json' }
 import { DATA, namesRoute } from './names-stub'
 import { illCheck, type IllResult } from './cards-ill-check'
+import { workerRoutes } from './helpers/worker-data'
+import { noTip } from './helpers/no-tip'
 
 // Add-on 0072-add104 §1: the two illuminated designs Talal approved (r3's trials 1 and 3, «تذهيب» and «ورق الذهب») in
 // every set that has «اصنع كروت»: the ayah (short, Ayat al-Kursi, its meaning in English and Urdu, al-Saʿdi), the
@@ -15,6 +17,8 @@ import { illCheck, type IllResult } from './cards-ill-check'
 // largest text on its card, every line inside the cartouche; Ayat al-Kursi on two cards in Arabic, cut after a waqf
 // mark as r3 cut it.
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-illuminated --project=mobile   (vite dev, its API)
+// Our Worker's read routes (the ayah's panel, the lesson's texts) are answered from the rows D1 is loaded from
+// (e2e/helpers/worker-data.ts), or, with no data/processed, by the server under test.
 // CARDS_ILL_BOARD=<dir>: the two boards (one card of each kind, a design each) and the measures as JSON.
 test.use({ serviceWorkers: 'block' })
 test.skip(({ isMobile }) => !isMobile, 'the builder is checked on the phone')
@@ -48,7 +52,9 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
     for (const style of STYLES) {
       await sheet.getByRole('radio', { name: NAME[lang][style], exact: true }).click()
       await expect(sheet.getByRole('radio', { name: NAME[lang][style], exact: true })).toHaveAttribute('aria-checked', 'true')
-      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(10, { timeout: 45_000 })
+      // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten)
+      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
+      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(20)
       // the design chosen, or, where its frame cannot hold a chosen section at the least sizes (add-on 0072-add162 §1),
       // the first that holds them all, with the line that says so (§2: no section left out)
       const unfitLine = page.getByTestId('cards-style-unfit')
@@ -175,6 +181,7 @@ test.describe('«تشجير» (r8 spec §4)', () => {
 })
 
 test.describe('the illuminated designs in every set', () => {
+  test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'sura', 'hadith']))
   test('a short ayah (al-Ikhlas 1): one card, the ayah large, its number in the Complex’s ornament', async ({ page }) => {
     await openAyah(page, 112, 1, 'ar')
     await throughBuilder(page, 'ar')
@@ -190,7 +197,10 @@ test.describe('the illuminated designs in every set', () => {
     // r3 hold it in three, the same at the three sizes (the same cartouche); the designs of r7 in one to three, the story
     // a little more room (r7 spec §0.6). Where it is cut, only after a waqf mark (worker/test/cards-illuminated-0072).
     for (const f of r.forms) expect(f.cards.filter((c) => c.kind === 'ayah').length, `${f.style} ${f.shape}`).toBeGreaterThanOrEqual(1)
-    for (const st of STYLES.filter((x) => x === 'tadhhib' || x === 'goldleaf')) expect(new Set(r.forms.filter((f) => f.style === st).map((f) => f.cards.filter((c) => c.kind === 'ayah').length)).size, st).toBe(1)
+    // Since add-on 0072-add163 §4 a text card of the seven is drawn in its panel, the larger frame of its own size, not in
+    // r3's one cartouche: so «تذهيب» and «ورق الذهب» no longer cut it the same at the three sizes (the count by size kept
+    // in the annotations). Each card still fits, inside its frame, its lines 10 px apart (measured above).
+    test.info().annotations.push({ type: 'kursi cards', description: JSON.stringify(r.forms.map((f) => `${f.style} ${f.shape}: ${f.cards.filter((c) => c.kind === 'ayah').length}`)) })
     // The other two sizes on the boards: Ayat al-Kursi 1 of 2 as a story and a square.
     if (BOARD) {
       const again = await page.evaluate(illCheck, { styles: [...STYLES], shapes: ['story', 'square'], board: STYLES.flatMap((style) => (['story', 'square'] as const).map((shape) => ({ style, shape, pages: [r.forms.find((x) => x.style === style && x.shape === shape)!.cards.find((c) => c.kind === 'ayah')!.page] }))) })
@@ -225,11 +235,14 @@ test.describe('the illuminated designs in every set', () => {
   })
 
   test('the answer of «اسأل» (al-Kaaba) and the hadith of the pillars', async ({ page }) => {
+    // The answer's first-time tip (V2 c20) dims the page and takes the tap on «اصنع كروت»: not what this test is about.
+    await noTip(page)
     for (const [fx, q, name, label] of [
       [kaaba, 'لماذا يعبد المسلمون الكعبة؟', 'answer-kaaba-ar', 'جواب «اسأل»'],
       [arkan, 'ما أركان الإسلام؟', 'answer-arkan-ar', 'حديث في جواب'],
     ] as const) {
       await page.unrouteAll()
+      await workerRoutes(page, ['passage', 'sura', 'hadith'])
       await page.route('**/api/ask', (r) => r.fulfill({ json: { ...fx, answer_lang: 'ar' } }))
       await page.route('**/api/explain', (r) => r.fulfill({ status: 404, json: { error: 'not_found' } }))
       await page.goto('/?lang=ar')

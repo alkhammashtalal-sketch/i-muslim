@@ -1,6 +1,7 @@
 // Method 2: the checker of the stored translations (CLAUDE.md §1 «الطريقة 2»; add-on 0072-add160 §أ2, §أ5).
 //
-//   node scripts/translate/check.mjs [--quiet]
+//   node scripts/translate/check.mjs [--quiet] [--muyassar | --sharh] [lang …]
+//   (with no flag: the two sets below, the Muyassar (A1) and the sharh (A2, scripts/translate/sharh-check.mjs))
 //
 // For each language and each set (data/method2/grade-takhrij/<lang>.json, data/method2/salaf/<lang>.json):
 //   1. the Arabic of every row is byte for byte the Arabic in our data now (a grade or takhrij shown by the app; the
@@ -281,7 +282,7 @@ export async function check({ quiet = false, only = null } = {}) {
 // --- the human meanings our data holds for an ayah, by the source the app shows for the language -------------------
 const MEANING_FILES = ['data/processed/meanings.jsonl', 'data/processed/meanings-add60.jsonl', 'data/processed/meanings-add158.jsonl', 'data/processed/ayah_translations.jsonl']
 let meaningCache = null
-function humanMeaning(lang, q) {
+export function humanMeaning(lang, q) {
   if (q.kind !== 'ayah') return ''
   if (!meaningCache) {
     meaningCache = new Map()
@@ -300,6 +301,18 @@ function humanMeaning(lang, q) {
     }
   }
   return meaningCache.get(`${lang}|${q.sourceKey ?? ''}|${q.sura}:${q.aya}`) ?? ''
+}
+
+/** decisions-1.3 #47: the exclamation and sentence-length guards are on our own words, not on a verbatim human quote
+ *  (the translator's text, given with its reference): the text with each human quote taken out. One small function, so
+ *  every set of method 2 (the Muyassar's humanQuotes, the sharh's ayahQuotes) reads the exemption the same way. */
+export function withoutHumanQuotes(text, quotes) {
+  let t = String(text ?? '')
+  for (const q of quotes ?? []) {
+    const s = typeof q === 'string' ? q : q?.text
+    if (s) t = t.split(s).join(' ')
+  }
+  return t
 }
 
 // --- Item A1 (decisions-1.3 #28): al-Tafsir al-Muyassar translated by method 2, data/method2/muyassar/<lang>.json ---
@@ -368,6 +381,42 @@ async function normalizer() {
 }
 const words = (s) => s.toLowerCase().replace(/[[\]]/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
 
+/** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry, not an
+ *  excerpt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
+ *  sentence-length guards, which are about our own writing. */
+export function exemptQuoteSpans(row, lang, ctx) {
+  const meaning = ctx.meaning ?? humanMeaning
+  const text = Array.isArray(row?.sentences) ? row.sentences.map((s) => String(s).trim()).join(' ') : ''
+  return (Array.isArray(row?.humanQuotes) ? row.humanQuotes : []).filter(
+    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && meaning(lang, q) === q.text && text.includes(q.text) && text.includes(q.ref),
+  )
+}
+
+let quranCache = null
+/** How many of the named refs ("S:A") are a quoted span of the Muyassar that is a strict part of that ayah's text. */
+async function partialQuoteCount(quoted, refs) {
+  if (!Array.isArray(refs) || !refs.length) return 0
+  if (!quranCache) {
+    quranCache = new Map()
+    for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) if (l.trim()) { const r = JSON.parse(l); quranCache.set(`${r.sura}:${r.aya}`, r.text) }
+  }
+  const norm = await normalizer()
+  let n = 0
+  for (const ref of refs) {
+    const ayah = quranCache.get(ref)
+    if (!ayah) continue
+    const a = norm(ayah)
+    const hit = quoted.some((qt) => {
+      const m = /\((\d+:\d+)\)/.exec(qt)
+      if (!m || m[1] !== ref) return false
+      const body = norm(qt.replace(/\(\d+:\d+\)/, '').replace(/[{}﴿﴾]/g, ''))
+      return body.length > 0 && body.length < a.length && a.includes(body)
+    })
+    if (hit) n++
+  }
+  return n
+}
+
 /** The errors (and warnings) of one row. ctx: { gl, source(id) → Arabic Muyassar, ayah(id) → { ar, en }, scope: Set | null }. */
 export async function checkMuyassarRow(row, lang, ctx) {
   const errors = []
@@ -389,7 +438,15 @@ export async function checkMuyassarRow(row, lang, ctx) {
     for (let i = 0; i < list.length; i++) {
       const t = list[i].trim()
       if (!t) err(`empty_sentence: ${i + 1}`)
-      else if (t.length > 3 * arS[i].length || t.length < arS[i].length / 3) err(`length_ratio: sentence ${i + 1} (${t.length} for ${arS[i].length})`)
+      else {
+        // decision 47: a verbatim human translation of a quoted ayah with its reference is not our writing: it is cut
+        // from the sentence (and the quoted ayah from the Arabic sentence) before the length guard reads them
+        const cut = exemptQuoteSpans(row, lang, ctx).filter((q) => t.includes(q.text))
+        const tt = cut.length ? cut.reduce((a, q) => a.split(q.text).join(' '), t).trim() : t
+        const aa = cut.length ? arS[i].replace(/\{[^}]*\}|﴿[^﴾]*﴾/g, ' ').trim() : arS[i]
+        if (cut.length && !aa) continue
+        if (tt.length > 3 * aa.length || tt.length < aa.length / 3) err(`length_ratio: sentence ${i + 1} (${tt.length} for ${aa.length})`)
+      }
     }
   const text = list.map((s) => s.trim()).join(' ')
   if (row.text !== text) err('text is not its sentences joined by a space')
@@ -406,7 +463,11 @@ export async function checkMuyassarRow(row, lang, ctx) {
   if (/رواه (البخاري|مسلم)|متفق عليه/.test(row.ar ?? '') && !hq6.length) err('the Muyassar quotes a hadith: it stays in Arabic with its reference (hadithQuotes), never translated')
   const arOut = withoutHadith(row.ar, hq6)
   const [lo, hi] = MUYASSAR_RATIO[lang] ?? [0.5, 3]
-  const ratio = text.length / Math.max(1, (row.ar ?? '').length)
+  // decision 47: the whole-text length ratio is the same length guard, read without the exempt quotes (and the quoted Arabic)
+  const exemptRatio = exemptQuoteSpans(row, lang, ctx)
+  const ratioText = exemptRatio.reduce((a, q) => a.split(q.text).join(' '), text).trim()
+  const ratioAr = exemptRatio.length ? (row.ar ?? '').replace(/\{[^}]*\}|﴿[^﴾]*﴾/g, ' ').trim() : (row.ar ?? '')
+  const ratio = (exemptRatio.length ? ratioText.length : text.length) / Math.max(1, ratioAr.length)
   if (ratio < lo || ratio > hi) err(`length ratio ${ratio.toFixed(2)} outside ${lo}–${hi}`)
   const textOut = withoutHadith(text, hq6)
   const letters = (textOut.match(/\p{L}/gu) ?? []).length || 1
@@ -457,7 +518,11 @@ export async function checkMuyassarRow(row, lang, ctx) {
   // in our data (the source the app shows for the language), verbatim, with its reference
   const quoted = [...(row.ar ?? '').matchAll(/\{[^}]*\}|﴿[^﴾]*﴾/g)].map((x) => x[0])
   const hq = row.humanQuotes ?? []
-  if (quoted.length && hq.filter((q) => q.kind === 'ayah').length < quoted.length) err(`the Muyassar quotes ${quoted.length} ayah(s); each is given by its human translation in humanQuotes`)
+  // decision 48: a quote of only PART of an ayah is written by its transliteration in parentheses (no human translation is cut,
+  // no ayah word is translated); the checker verifies each named ref is a strict part of the ayah it names
+  const partialOk = await partialQuoteCount(quoted, row.partialQuotes)
+  if (row.partialQuotes !== undefined && partialOk !== (row.partialQuotes ?? []).length) err('partialQuotes: each must be the "S:A" of a quote that is a strict part of that ayah')
+  if (quoted.length && hq.filter((q) => q.kind === 'ayah').length + partialOk < quoted.length) err(`the Muyassar quotes ${quoted.length} ayah(s); each is given by its human translation in humanQuotes`)
   const meaning = ctx.meaning ?? humanMeaning
   for (const q of hq) {
     if (q.kind !== 'ayah' || !q.text || !q.sourceKey || !(q.sura > 0) || !(q.aya > 0)) err('a humanQuotes entry is { kind: "ayah", sura, aya, ref, sourceKey, source, text }')
@@ -467,7 +532,10 @@ export async function checkMuyassarRow(row, lang, ctx) {
     }
   }
   // 4. the rest
-  if ([...list, ...(row.backSentences ?? [])].some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
+  // decision 47: the exempt quote's own marks are the human translator's, not ours; everything outside it is checked
+  const exempt = exemptQuoteSpans(row, lang, ctx)
+  const ownWords = (s) => exempt.reduce((a, q) => a.split(q.text).join(' '), s)
+  if (list.some((s) => /[!¡！]/.test(ownWords(s))) || (row.backSentences ?? []).some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
   if (!Array.isArray(row.backSentences) || row.backSentences.length !== list.length || row.backSentences.some((s) => typeof s !== 'string' || !s.trim()))
     err('backSentences: one English back-translation per sentence')
   else if (row.backTranslation !== row.backSentences.map((s) => s.trim()).join(' ')) err('backTranslation is not its backSentences joined')
@@ -524,14 +592,23 @@ export async function checkMuyassar({ quiet = false, only = null, dir = P(MUYASS
   return { errors, warnings, stats }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// The run is not awaited at the top level: scripts/translate/sharh-check.mjs imports this module, and a top-level await
+// here would hold its evaluation open while that import waits for it.
+async function main() {
   const only = process.argv.slice(2).filter((a) => !a.startsWith('--'))
   const quiet = process.argv.includes('--quiet')
+  if (process.argv.includes('--sharh')) {
+    const { checkSharh } = await import('./sharh-check.mjs')
+    const { errors } = await checkSharh({ quiet, only: only.length ? only : null })
+    return errors.length ? 1 : 0
+  }
   if (process.argv.includes('--muyassar')) {
     const { errors } = await checkMuyassar({ quiet, only: only.length ? only : null })
-    process.exit(errors.length ? 1 : 0)
+    return errors.length ? 1 : 0
   }
   const { errors } = await check({ quiet, only: only.length ? only : null })
   const mu = await checkMuyassar({ quiet, only: only.length ? only : null })
-  process.exit(errors.length || mu.errors.length ? 1 : 0)
+  const sh = await (await import('./sharh-check.mjs')).checkSharh({ quiet, only: only.length ? only : null })
+  return errors.length || mu.errors.length || sh.errors.length ? 1 : 0
 }
+if (import.meta.url === `file://${process.argv[1]}`) main().then((code) => process.exit(code), (e) => (console.error(e), process.exit(1)))

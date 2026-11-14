@@ -9,6 +9,7 @@ import { REVIEWED } from '../src/trust/reviewed-strings'
 import flag from '../src/config/voice-mode.json' with { type: 'json' }
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
+import { workerRoutes } from './helpers/worker-data'
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 test.beforeEach(({ page }) => noTip(page))
 
@@ -17,7 +18,9 @@ test.beforeEach(({ page }) => noTip(page))
 // in the ayah sheet and under an ayah source on the card; no file (404) shows none; Arabic never asks. The voice
 // reads the translation after the English meaning, under its label, only when the file exists. No model is called.
 // Test sentences only (not a real translation); the published files are checked in the screenshots.
-//   BASE_URL=http://localhost:8787 npx playwright test e2e/reviewed.spec.ts --project=mobile
+//   BASE_URL=http://localhost:5241 npx playwright test e2e/reviewed.spec.ts --project=mobile
+// The ayah sheet's routes (/api/sura, /api/passage) are answered from the rows D1 is loaded from
+// (e2e/helpers/worker-data.ts), so no Worker is needed (release 1.3's e2e pass); without those rows, the server's.
 
 const WAV = path.resolve(import.meta.dirname, 'fixtures/voice-question.wav')
 test.use({
@@ -39,6 +42,7 @@ const SAMPLE: Record<L, string[]> = {
 async function setup(page: Page, lang: L, published: string[]) {
   const asked: string[] = []
   const posted: string[] = []
+  await workerRoutes(page, ['passage', 'sura', 'hadith'])
   await page.route('**/explain/**', (r) => {
     const m = new URL(r.request().url()).pathname.match(/^\/explain\/([a-z]{2})\/(\d+)_(\d+)\.json$/)
     if (!m) return r.continue()

@@ -24,8 +24,10 @@ test('two chips first; at 06:30 in Riyadh the morning list, at 16:30 the evening
   await page.goto('/today/adhkar?lang=ar')
   await openFolds(page)
   const chips = page.locator('.tool-chip')
-  // the two lists, «أذكار المواقف»'s five sections (0050 ب, and «الصيام» all year since add-on 0072-add38 §1), the seven others
-  await expect(chips).toHaveCount(14)
+  // the two lists, «المواقف» as a tab of this page since release 1.3 (add-on 0072-add160 §ب10, e2e/adhkar-merge-1.3), «أذكار
+  // المواقف»'s five sections (0050 ب, and «الصيام» all year since add-on 0072-add38 §1), the seven others
+  await expect(chips).toHaveCount(15)
+  await expect(chips.nth(2)).toHaveAttribute('data-testid', 'chip-mawaqif')
   await expect(chip(page, 'الصيام')).toHaveCount(1)
   await expect(chips.nth(0)).toHaveText(TOOLS.ar.cat.morning)
   await expect(chips.nth(1)).toHaveText(TOOLS.ar.cat.evening)

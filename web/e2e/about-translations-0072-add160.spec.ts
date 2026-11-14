@@ -3,6 +3,9 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { numberLocale } from '../src/i18n/digits'
 import { ABOUT_TR as INLINE } from '../src/v2/sources/about-translations-strings'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // «عن الترجمات» (add-on 0072-add160 §ج5) at 390 wide, in Arabic, English, Urdu, Swahili and Japanese: opened from
 // «المصادر والشكر», it says in the reader's language which texts people translated and who (the source's link), which a
@@ -31,7 +34,7 @@ const summaryOf = (lang: string) => JSON.parse(fs.readFileSync(path.resolve(impo
 
 async function open(page: Page, lang: string, errors: string[]) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false } }))
+  await page.route(API, (r) => r.fulfill({ status: 404, json: { ok: false } }))
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto(`/sources?lang=${lang}&theme=light`)
   const entry = page.getByTestId('about-translations-entry')

@@ -140,7 +140,14 @@ test.describe('0072-add30 §5: the optional reminders in the settings', () => {
     const ns = await lastSchedule(page)
     const bid = ns.find((n) => n.extra.kind === 'fastBid')!
     expect(bid.title).toBe('Fasting the White Days')
-    expect(bid.body.split('\n')).toHaveLength(VIRTUE ? 4 : 1)
+    // The line, the Arabic hadith, HadeethEnc's English, the Arabic grade and takhrij as received, and since add-on
+    // 0072-add163 §ب their reviewed method 2 English beside them, marked «(Machine translation)».
+    const lines = bid.body.split('\n')
+    expect(lines).toHaveLength(VIRTUE ? 5 : 1)
+    if (VIRTUE) {
+      expect(lines[3]).toMatch(/^حديث أبي ذر حسن · /)
+      expect(lines[4]).toMatch(/\(Machine translation\)$/)
+    }
     if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'scheduled-en.json'), JSON.stringify(ns, null, 1))
   })
 })

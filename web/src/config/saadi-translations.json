@@ -55,6 +55,15 @@
    "page": "https://quranenc.com/en/browse/persian_saadi",
    "via": "api",
    "staged": "data/raw/staging-1.3/quranenc/fa/persian_saadi"
+  },
+  "zh": {
+   "key": "chinese_saadi",
+   "title": "الترجمة الصينية - تفسير السعدي",
+   "version": "1.0.0",
+   "date": "12/11/2026",
+   "page": "https://quranenc.com/en/browse/chinese_saadi",
+   "via": "pages",
+   "staged": "data/raw/staging-1.3/quranenc-saadi/chinese_saadi"
   }
  }
 }

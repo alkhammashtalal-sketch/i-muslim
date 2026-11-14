@@ -12,12 +12,12 @@ import { LANG_REGISTRY } from '../../shared/langs'
 import sources from '../../data/sources.json'
 
 // Decision 10 (relay/w1/0072-review-queue/decisions-1.3.md): al-Saʿdi's tafsir in the reader's language, QuranEnc's
-// human translations (urdu_saadi, russian_saadi, swahili_saadi, turkish_saadi, indonesian_saadi read from its pages;
+// human translations (urdu_saadi, russian_saadi, swahili_saadi, turkish_saadi, indonesian_saadi, chinese_saadi (12 Nov 2026) read from its pages;
 // persian_saadi from its API), verbatim, in the tafsir's place with the version and link. The fixtures are 20 ayat a
 // language as built, byte-checked against the live site (scripts/ingest/quranenc-saadi-verify.py).
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const MIG = (f: string) => fs.readFileSync(path.join(ROOT, 'worker/migrations', f), 'utf8')
-const LANGS = ['ur', 'ru', 'sw', 'tr', 'id', 'fa'] as const
+const LANGS = ['ur', 'ru', 'sw', 'tr', 'id', 'fa', 'zh'] as const
 // Urdu is built and held (its text carries stray Latin letters for the honorifics: add-on 0072-add158 §1.6)
 const SHOWN = LANGS.filter((l) => !CONFIG.langs[l].held)
 type Part = { kind: 'lead-in' | 'tafsir' | 'end'; text: string; from: number; to: number }
@@ -90,20 +90,20 @@ describe('the tafsir place', () => {
 })
 
 describe('the languages and the credit', () => {
-  it('six languages of the app, each key QuranEnc’s «<language>_saadi», v1.0.0 of 27/07/2026, with its page', () => {
+  it('seven languages of the app, each key QuranEnc’s «<language>_saadi», v1.0.0 (27/07/2026; Chinese 12/11/2026), with its page', () => {
     expect(Object.keys(CONFIG.langs).sort()).toEqual([...LANGS].sort())
     for (const l of LANGS) {
       const c = CONFIG.langs[l]
       expect(LANG_REGISTRY.some((x) => x.code === l), l).toBe(true)
       expect(c.key).toMatch(/^[a-z]+_saadi$/)
-      expect([c.version, c.date]).toEqual(['1.0.0', '27/07/2026'])
+      expect([c.version, c.date]).toEqual(['1.0.0', l === 'zh' ? '12/11/2026' : '27/07/2026'])
       expect(c.page).toBe(`https://quranenc.com/en/browse/${c.key}`)
       expect(c.via).toBe(l === 'fa' ? 'api' : 'pages')
     }
   })
-  it('Urdu is held, with its reason; the five others are shown', () => {
+  it('Urdu is held, with its reason; the six others are shown', () => {
     expect(CONFIG.langs.ur.held).toMatch(/Latin letters/)
-    expect(SHOWN).toEqual(['ru', 'sw', 'tr', 'id', 'fa'])
+    expect(SHOWN).toEqual(['ru', 'sw', 'tr', 'id', 'fa', 'zh'])
   })
   it('the sources page names it, with the languages shown and the version', () => {
     const s = (sources.sources as { id: string; langs?: string[]; version?: string; name: Record<string, string> }[]).find((x) => x.id === 'saadi-tr')

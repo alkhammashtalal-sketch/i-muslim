@@ -4,6 +4,9 @@ import { expect, test, type Page } from '@playwright/test'
 import data from '../src/lessons/wudu-data.json' with { type: 'json' }
 import prayer from '../src/lessons/prayer-data.json' with { type: 'json' }
 import { HAVE_DATA, loadRows, noSideScroll, pageErrors, rowText } from './lesson-helpers'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // The wudu lesson in Urdu, Turkish and Swahili with its ayah and hadiths in the reader's language (add-on 0072-add160
 // §أ6; CLAUDE.md §1, the first rule): every step, our server's routes answered from data/processed in the Worker's
@@ -14,7 +17,9 @@ import { HAVE_DATA, loadRows, noSideScroll, pageErrors, rowText } from './lesson
 //     its own source line and link, and the English cut of its text is gone; a hadith without one keeps today's English
 //     (web/src/lessons/langs/<code>.json counts it, a barrier);
 //   - every Arabic excerpt, grade and takhrij is its row's own bytes, cut where the review page cut it.
-//   BASE_URL=http://localhost:<port> npx playwright test e2e/lessons-langs-0072-add160.spec.ts --project=mobile
+//   npx vite preview --port <port> && BASE_URL=http://localhost:<port> npx playwright test e2e/lessons-langs-0072-add160.spec.ts --project=mobile
+// On a preview of the build, as the other lesson specs: the lesson page is served under the app's CSP, which refuses the
+// dev server's inline scripts (gate-web.yml runs a spec on vite preview when its header names it).
 // SHOTS=<dir> also saves the cards of steps 1 and 2.
 test.use({ serviceWorkers: 'block' })
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
@@ -66,7 +71,7 @@ const CSP = (fs.readFileSync(path.resolve(import.meta.dirname, '../public/_heade
 async function open(page: Page, lang: string, step: number, w: { errors: string[]; outside: string[] }, lesson = 'wudu', more = '') {
   // nothing leaves the page: our server's routes are answered here, any other address is refused
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => (w.outside.push(r.request().url()), r.abort()))
-  await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false } }))
+  await page.route(API, (r) => r.fulfill({ status: 404, json: { ok: false } }))
   await page.route('**/api/hadith/*', (r) => {
     const u = new URL(r.request().url())
     const id = u.pathname.split('/').pop()!
