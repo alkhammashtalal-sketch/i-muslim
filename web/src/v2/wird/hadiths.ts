@@ -5,15 +5,20 @@
 // when it has one, else its English (CLAUDE.md §4), else a line saying that the Arabic is shown.
 //
 // Two hadiths only on the plan's screens (add-on 0072-add154 §٣): «تعاهدوا» once when the plan is set, and «أدومها
-// وإن قل» on the five-minute session. What waits for the coordinator's file (add-on 0072-add163 §٢.1: the two
-// khatma hadiths, al-Bukhari's number for «تعاهدوا», the rest of the Forty, hadith 41 and Ibn Rajab's words) has its
-// slot in ./pending.ts, with no text: when the file comes, its text goes into the data and these screens show it.
+// وإن قل» on the five-minute session. The Forty: HadeethEnc's where it has the hadith, else IslamHouse.com's edition
+// (add-on 0072-add165 §١), each with its number in the Forty. The khatma's hadiths, al-Bukhari's number for «تعاهدوا»
+// and Ibn Rajab's words are in ./pending.ts.
 import data from './wird-hadiths.json'
 
 import type { Tr } from './state-sources'
 export { trFor, type Tr } from './state-sources'
 export type Quote = { id: string; text: string; grade: string; attribution: string; bukhari: number | null; muslim: number | null; tr: Record<string, Tr>; cut?: string }
-export type FortyItem = { id: string; part: 'agreed' | 'others'; title: string; text: string; grade: string; attribution: string; bukhari: number | null; muslim: number | null; tr: Record<string, Tr> }
+/** The edition a hadith of the Forty was taken from when HadeethEnc does not have it (IslamHouse.com, item 5271): its
+ *  page, the Word file's name, IslamHouse's update time of it and its SHA-256. */
+export type FortySource = { name: string; url: string; file: string | null; updated: string | null; sha256: string | null }
+/** A hadith of the Forty: `n` its number in the Forty. From IslamHouse (`source`): no grade of the edition's own
+ *  (`grade` empty), its takhrij line as written in `attribution`, no translation. */
+export type FortyItem = { id: string; n: number; part: 'agreed' | 'others'; title: string; text: string; grade: string; attribution: string; bukhari: number | null; muslim: number | null; tr: Record<string, Tr>; source?: FortySource }
 
 export const TAAHADU = data.taahadu as Quote
 export const ADWAMUHA = data.adwamuha as Quote
