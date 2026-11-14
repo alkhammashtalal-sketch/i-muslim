@@ -3381,6 +3381,26 @@
    "reviewer": null
   },
   {
+   "id": "quran:31:8",
+   "ar": "إن الذين آمنوا بالله ورسوله وعملوا الصالحات التي أُمروا بها، أولئك لهم نعيم مقيم في الجنات.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang beriman kepada Allah dan Rasul-Nya serta melakukan amalan soleh yang diperintahkan kepada mereka, merekalah yang mendapat nikmat yang kekal dalam syurga-syurga."
+   ],
+   "text": "Sesungguhnya orang-orang yang beriman kepada Allah dan Rasul-Nya serta melakukan amalan soleh yang diperintahkan kepada mereka, merekalah yang mendapat nikmat yang kekal dalam syurga-syurga.",
+   "backSentences": [
+    "Indeed those who believed in Allah and His Messenger and did the righteous deeds they were commanded, they will have lasting bliss in the gardens."
+   ],
+   "backTranslation": "Indeed those who believed in Allah and His Messenger and did the righteous deeds they were commanded, they will have lasting bliss in the gardens.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:31:9",
    "ar": "وحياتهم في تلك الجنات حياة أبديةٌ لا تنقطع ولا تزول، وعدهم الله بذلك وعدًا حقًا. وهو سبحانه لا يُخلف وعده، وهو العزيز في أمره، الحكيم في تدبيره.",
    "sentences": [

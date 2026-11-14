@@ -325,6 +325,346 @@
    "reviewer": null
   },
   {
+   "id": "quran:27:67",
+   "ar": "وقال الذين جحدوا وحدانية الله: أنحن وآباؤنا مبعوثون أحياء كهيئتنا من بعد مماتنا بعد أن صرنا ترابًا؟",
+   "sentences": [
+    "اور ان لوگوں نے کہا جنہوں نے اللہ کی وحدانیت کا انکار کیا: کیا ہم اور ہمارے باپ دادا مٹی ہو جانے کے بعد اپنی موجودہ صورت میں زندہ کر کے اٹھائے جائیں گے؟"
+   ],
+   "text": "اور ان لوگوں نے کہا جنہوں نے اللہ کی وحدانیت کا انکار کیا: کیا ہم اور ہمارے باپ دادا مٹی ہو جانے کے بعد اپنی موجودہ صورت میں زندہ کر کے اٹھائے جائیں گے؟",
+   "backSentences": [
+    "And those who denied Allah's oneness said: will we and our forefathers, after we have become dust, be raised alive in our present form?"
+   ],
+   "backTranslation": "And those who denied Allah's oneness said: will we and our forefathers, after we have become dust, be raised alive in our present form?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:70",
+   "ar": "ولا تحزن على إعراض المشركين عنك وتكذيبهم لك، ولا يَضِقْ صدرك مِن مكرهم بك، فإن الله ناصرك عليهم.",
+   "sentences": [
+    "اور آپ مشرکوں کے آپ سے منہ موڑنے اور آپ کو جھٹلانے پر غم نہ کریں، اور ان کی آپ کے خلاف چال سے آپ کا سینہ تنگ نہ ہو، کیونکہ اللہ ان کے مقابلے میں آپ کا مددگار ہے۔"
+   ],
+   "text": "اور آپ مشرکوں کے آپ سے منہ موڑنے اور آپ کو جھٹلانے پر غم نہ کریں، اور ان کی آپ کے خلاف چال سے آپ کا سینہ تنگ نہ ہو، کیونکہ اللہ ان کے مقابلے میں آپ کا مددگار ہے۔",
+   "backSentences": [
+    "And do not grieve over the polytheists' turning away from you and denying you, and let your chest not be constricted by their scheming against you, for Allah is your helper against them."
+   ],
+   "backTranslation": "And do not grieve over the polytheists' turning away from you and denying you, and let your chest not be constricted by their scheming against you, for Allah is your helper against them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:71",
+   "ar": "ويقول مشركو قومك -أيها الرسول-: متى يكون هذا الوعد بالعذاب الذي تَعِدُنا به أنت وأتباعك إن كنتم صادقين فيما تعدوننا به؟",
+   "sentences": [
+    "اور آپ کی قوم کے مشرک کہتے ہیں، اے رسول: یہ عذاب کا وعدہ کب پورا ہوگا جس کا وعدہ آپ اور آپ کے پیروکار ہم سے کرتے ہیں، اگر آپ اس بات میں سچے ہیں جس کا وعدہ آپ ہم سے کرتے ہیں؟"
+   ],
+   "text": "اور آپ کی قوم کے مشرک کہتے ہیں، اے رسول: یہ عذاب کا وعدہ کب پورا ہوگا جس کا وعدہ آپ اور آپ کے پیروکار ہم سے کرتے ہیں، اگر آپ اس بات میں سچے ہیں جس کا وعدہ آپ ہم سے کرتے ہیں؟",
+   "backSentences": [
+    "And the polytheists of your people say, O Messenger: when will this promise of punishment be fulfilled which you and your followers promise us, if you are truthful in what you promise us?"
+   ],
+   "backTranslation": "And the polytheists of your people say, O Messenger: when will this promise of punishment be fulfilled which you and your followers promise us, if you are truthful in what you promise us?",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:74",
+   "ar": "وإن ربك لَيعلم ما تخفيه صدور خلقه وما يظهرونه.",
+   "sentences": [
+    "اور بے شک آپ کا رب وہ سب جانتا ہے جو اس کی مخلوق کے سینے چھپاتے ہیں اور جو وہ ظاہر کرتے ہیں۔"
+   ],
+   "text": "اور بے شک آپ کا رب وہ سب جانتا ہے جو اس کی مخلوق کے سینے چھپاتے ہیں اور جو وہ ظاہر کرتے ہیں۔",
+   "backSentences": [
+    "And indeed your Lord knows all that the chests of His creation conceal and what they make manifest."
+   ],
+   "backTranslation": "And indeed your Lord knows all that the chests of His creation conceal and what they make manifest.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:90",
+   "ar": "ومن جاء بالشرك والأعمال السيئة المنكرة، فجزاؤهم أن يكبَّهم الله على وجوههم في النار يوم القيامة، ويقال لهم توبيخًا: هل تجزون إلا ما كنتم تعملون في الدنيا؟",
+   "sentences": [
+    "اور جو شرک اور بری، ناپسندیدہ باتوں کے اعمال لے کر آیا تو ان کا بدلہ یہ ہے کہ اللہ قیامت کے دن انہیں منہ کے بل آگ میں ڈال دے گا، اور ملامت کے طور پر ان سے کہا جائے گا: کیا تمہیں اسی کا بدلہ دیا جا رہا ہے جو تم دنیا میں کرتے تھے؟"
+   ],
+   "text": "اور جو شرک اور بری، ناپسندیدہ باتوں کے اعمال لے کر آیا تو ان کا بدلہ یہ ہے کہ اللہ قیامت کے دن انہیں منہ کے بل آگ میں ڈال دے گا، اور ملامت کے طور پر ان سے کہا جائے گا: کیا تمہیں اسی کا بدلہ دیا جا رہا ہے جو تم دنیا میں کرتے تھے؟",
+   "backSentences": [
+    "And whoever came with shirk and evil, objectionable deeds, their recompense is that Allah will cast them on their faces into the Fire on the Day of Resurrection, and it will be said to them in rebuke: are you being recompensed except for what you used to do in the world?"
+   ],
+   "backTranslation": "And whoever came with shirk and evil, objectionable deeds, their recompense is that Allah will cast them on their faces into the Fire on the Day of Resurrection, and it will be said to them in rebuke: are you being recompensed except for what you used to do in the world?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:1",
+   "ar": "(طسم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(طا، سین، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔"
+   ],
+   "text": "(طا، سین، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔",
+   "backSentences": [
+    "(Ta, Sin, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Ta, Sin, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:2",
+   "ar": "هذه آيات القرآن الذي أنزلته إليك -أيها الرسول-، مبينًا لكل ما يحتاج إليه العباد في دنياهم وأخراهم.",
+   "sentences": [
+    "یہ اس قرآن کی آیات ہیں جو میں نے آپ پر نازل کیا، اے رسول، جو ان تمام باتوں کو واضح کرتا ہے جن کی بندوں کو ان کی دنیا اور آخرت میں ضرورت ہے۔"
+   ],
+   "text": "یہ اس قرآن کی آیات ہیں جو میں نے آپ پر نازل کیا، اے رسول، جو ان تمام باتوں کو واضح کرتا ہے جن کی بندوں کو ان کی دنیا اور آخرت میں ضرورت ہے۔",
+   "backSentences": [
+    "These are the ayat of the Quran which I sent down to you, O Messenger, making clear everything the servants need in their world and their Hereafter."
+   ],
+   "backTranslation": "These are the ayat of the Quran which I sent down to you, O Messenger, making clear everything the servants need in their world and their Hereafter.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:67",
+   "ar": "فأما من تاب من المشركين، وأخلص لله العبادة، وعمل بما أمره الله به ورسوله، فهو من الفائزين في الدارين.",
+   "sentences": [
+    "پھر جس نے مشرکوں میں سے توبہ کی، اللہ کے لیے عبادت کو خالص کیا، اور اس پر عمل کیا جس کا اللہ اور اس کے رسول نے اسے حکم دیا، تو وہ دونوں جہانوں میں کامیاب لوگوں میں سے ہے۔"
+   ],
+   "text": "پھر جس نے مشرکوں میں سے توبہ کی، اللہ کے لیے عبادت کو خالص کیا، اور اس پر عمل کیا جس کا اللہ اور اس کے رسول نے اسے حکم دیا، تو وہ دونوں جہانوں میں کامیاب لوگوں میں سے ہے۔",
+   "backSentences": [
+    "Then whoever among the polytheists repented, made worship sincere for Allah, and acted on what Allah and His Messenger commanded him, is among the successful in both abodes."
+   ],
+   "backTranslation": "Then whoever among the polytheists repented, made worship sincere for Allah, and acted on what Allah and His Messenger commanded him, is among the successful in both abodes.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:69",
+   "ar": "وربك يعلم ما تُخفي صدور خلقه وما يظهرونه.",
+   "sentences": [
+    "اور آپ کا رب وہ جانتا ہے جو اس کی مخلوق کے سینے چھپاتے ہیں اور جو وہ ظاہر کرتے ہیں۔"
+   ],
+   "text": "اور آپ کا رب وہ جانتا ہے جو اس کی مخلوق کے سینے چھپاتے ہیں اور جو وہ ظاہر کرتے ہیں۔",
+   "backSentences": [
+    "And your Lord knows what the chests of His creation conceal and what they make manifest."
+   ],
+   "backTranslation": "And your Lord knows what the chests of His creation conceal and what they make manifest.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:71",
+   "ar": "قل -أيها الرسول-: أخبروني -أيها الناس- إن جعل الله عليكم الليل دائمًا إلى يوم القيامة، مَن إله غير الله يأتيكم بضياء تستضيئون به؟ أفلا تسمعون سماع فهم وقَبول؟",
+   "sentences": [
+    "آپ کہہ دیجیے، اے رسول: اے لوگو، مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر رات کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس روشنی لے آئے جس سے تم روشنی حاصل کرو؟",
+    "تو کیا تم سمجھنے اور قبول کرنے کی سماعت کے ساتھ سنتے نہیں؟"
+   ],
+   "text": "آپ کہہ دیجیے، اے رسول: اے لوگو، مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر رات کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس روشنی لے آئے جس سے تم روشنی حاصل کرو؟ تو کیا تم سمجھنے اور قبول کرنے کی سماعت کے ساتھ سنتے نہیں؟",
+   "backSentences": [
+    "Say, O Messenger: O people, tell me, if Allah made the night perpetual over you until the Day of Resurrection, which god other than Allah would bring you light by which you could be illuminated?",
+    "So do you not hear with a hearing of understanding and acceptance?"
+   ],
+   "backTranslation": "Say, O Messenger: O people, tell me, if Allah made the night perpetual over you until the Day of Resurrection, which god other than Allah would bring you light by which you could be illuminated? So do you not hear with a hearing of understanding and acceptance?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:72",
+   "ar": "قل لهم: أخبروني إن جعل الله عليكم النهار دائمًا إلى يوم القيامة، مَن إله غير الله يأتيكم بليل تستقرون وتهدؤون فيه؟ أفلا ترون بأبصاركم اختلاف الليل والنهار؟",
+   "sentences": [
+    "ان سے کہہ دیجیے: مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر دن کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس رات لے آئے جس میں تم ٹھہرو اور سکون پاؤ؟",
+    "تو کیا تم اپنی آنکھوں سے رات اور دن کا بدلنا نہیں دیکھتے؟"
+   ],
+   "text": "ان سے کہہ دیجیے: مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر دن کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس رات لے آئے جس میں تم ٹھہرو اور سکون پاؤ؟ تو کیا تم اپنی آنکھوں سے رات اور دن کا بدلنا نہیں دیکھتے؟",
+   "backSentences": [
+    "Say to them: tell me, if Allah made the day perpetual over you until the Day of Resurrection, which god other than Allah would bring you a night in which you could rest and be calm?",
+    "So do you not see with your eyes the alternation of night and day?"
+   ],
+   "backTranslation": "Say to them: tell me, if Allah made the day perpetual over you until the Day of Resurrection, which god other than Allah would bring you a night in which you could rest and be calm? So do you not see with your eyes the alternation of night and day?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:74",
+   "ar": "ويوم ينادي الله هؤلاء المشركين، فيقول لهم: أين شركائي الذين كنتم تزعمون في الدنيا أنهم شركائي؟",
+   "sentences": [
+    "اور جس دن اللہ ان مشرکوں کو پکارے گا اور ان سے کہے گا: میرے وہ شریک کہاں ہیں جنہیں تم دنیا میں میرا شریک سمجھتے تھے؟"
+   ],
+   "text": "اور جس دن اللہ ان مشرکوں کو پکارے گا اور ان سے کہے گا: میرے وہ شریک کہاں ہیں جنہیں تم دنیا میں میرا شریک سمجھتے تھے؟",
+   "backSentences": [
+    "And on the day Allah calls these polytheists and says to them: where are My partners whom you used to claim in the world were My partners?"
+   ],
+   "backTranslation": "And on the day Allah calls these polytheists and says to them: where are My partners whom you used to claim in the world were My partners?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:1",
+   "ar": "الم: سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(الف، لام، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔"
+   ],
+   "text": "(الف، لام، میم) حروفِ مقطعات کا بیان سورت البقرہ کے آغاز میں گزر چکا ہے۔",
+   "backSentences": [
+    "(Alif, Lam, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif, Lam, Mim) the discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:15",
+   "ar": "فأنجينا نوحًا ومَن تبعه ممن كان معه في السفينة، وجعلنا ذلك عبرة وعظة للعالمين.",
+   "sentences": [
+    "پس ہم نے نوح کو اور ان لوگوں کو بچا لیا جنہوں نے ان کی پیروی کی اور جو ان کے ساتھ کشتی میں تھے، اور ہم نے اسے جہان والوں کے لیے عبرت اور نصیحت بنا دیا۔"
+   ],
+   "text": "پس ہم نے نوح کو اور ان لوگوں کو بچا لیا جنہوں نے ان کی پیروی کی اور جو ان کے ساتھ کشتی میں تھے، اور ہم نے اسے جہان والوں کے لیے عبرت اور نصیحت بنا دیا۔",
+   "backSentences": [
+    "So We saved Nuh and those who followed him who were with him in the ship, and We made that a lesson and admonition for the worlds."
+   ],
+   "backTranslation": "So We saved Nuh and those who followed him who were with him in the ship, and We made that a lesson and admonition for the worlds.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:16",
+   "ar": "واذكر -أيها الرسول- إبراهيم عليه السلام حين دعا قومه: أن أخلصوا العبادة لله وحده، واتقوا سخطه بأداء فرائضه واجتناب معاصيه، ذلكم خير لكم، إن كنتم تعلمون ما هو خير لكم مما هو شر لكم.",
+   "sentences": [
+    "اور یاد کریں، اے رسول، ابراہیم علیہ السلام کو جب انہوں نے اپنی قوم کو پکارا کہ اللہ کے لیے اکیلے عبادت کو خالص کرو، اور اس کی فرائض ادا کر کے اور اس کی نافرمانیوں سے بچ کر اس کی ناراضی سے ڈرو، یہ تمہارے لیے بہتر ہے اگر تم جانتے ہو کہ تمہارے لیے کیا بہتر ہے اور کیا برا۔"
+   ],
+   "text": "اور یاد کریں، اے رسول، ابراہیم علیہ السلام کو جب انہوں نے اپنی قوم کو پکارا کہ اللہ کے لیے اکیلے عبادت کو خالص کرو، اور اس کی فرائض ادا کر کے اور اس کی نافرمانیوں سے بچ کر اس کی ناراضی سے ڈرو، یہ تمہارے لیے بہتر ہے اگر تم جانتے ہو کہ تمہارے لیے کیا بہتر ہے اور کیا برا۔",
+   "backSentences": [
+    "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, that is better for you, if you know what is better for you from what is bad for you."
+   ],
+   "backTranslation": "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, that is better for you, if you know what is better for you from what is bad for you.",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:22",
+   "ar": "وما أنتم -أيها الناس- بمعجزي الله في الأرض ولا في السماء إن عصيتموه، وما كان لكم من دون الله مِن وليٍّ يلي أموركم، ولا نصير ينصركم من الله إن أراد بكم سوءًا.",
+   "sentences": [
+    "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور اللہ کے سوا تمہارا نہ کوئی کارساز ہے جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کی طرف سے تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔"
+   ],
+   "text": "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور اللہ کے سوا تمہارا نہ کوئی کارساز ہے جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کی طرف سے تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔",
+   "backSentences": [
+    "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and you have besides Allah no guardian to manage your affairs, nor helper to help you against Allah if He intends evil for you."
+   ],
+   "backTranslation": "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and you have besides Allah no guardian to manage your affairs, nor helper to help you against Allah if He intends evil for you.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:42",
+   "ar": "إن الله يعلم ما يشركون به من الأنداد، وأنها ليست بشيء في الحقيقة، بل هي مجرد أسماء سَمَّوها، لا تنفع ولا تضر. وهو العزيز في انتقامه ممن كفر به، الحكيم في تدبيره وصنعه.",
+   "sentences": [
+    "بے شک اللہ جانتا ہے کہ وہ اس کے ساتھ کن شریکوں کو ملاتے ہیں، اور یہ کہ حقیقت میں وہ کچھ بھی نہیں، بلکہ وہ محض نام ہیں جو انہوں نے رکھ لیے، نہ نفع دیتے ہیں نہ نقصان۔",
+    "اور وہ اس کا انکار کرنے والوں سے بدلہ لینے میں غالب ہے، اپنی تدبیر اور تخلیق میں حکمت والا ہے۔"
+   ],
+   "text": "بے شک اللہ جانتا ہے کہ وہ اس کے ساتھ کن شریکوں کو ملاتے ہیں، اور یہ کہ حقیقت میں وہ کچھ بھی نہیں، بلکہ وہ محض نام ہیں جو انہوں نے رکھ لیے، نہ نفع دیتے ہیں نہ نقصان۔ اور وہ اس کا انکار کرنے والوں سے بدلہ لینے میں غالب ہے، اپنی تدبیر اور تخلیق میں حکمت والا ہے۔",
+   "backSentences": [
+    "Indeed Allah knows what rivals they associate with Him, and that in reality they are nothing, rather they are mere names they named, neither benefiting nor harming.",
+    "And He is Mighty in taking recompense from those who disbelieve in Him, Wise in His management and making."
+   ],
+   "backTranslation": "Indeed Allah knows what rivals they associate with Him, and that in reality they are nothing, rather they are mere names they named, neither benefiting nor harming. And He is Mighty in taking recompense from those who disbelieve in Him, Wise in His management and making.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:30:1",
    "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
