@@ -8,6 +8,7 @@
 // is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
 // is shown with that line and not taken; the set is drawn in the first design that holds it.
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { withPageFaces } from './page-face'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { isNative } from '../../native/platform'
@@ -128,7 +129,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (!open) return
     let alive = true
     setPreview(null)
-    void Promise.resolve(given).then(async (d) => {
+    void Promise.resolve(given).then(async (g) => {
+      // its ayat in their pages' font where the reader has it (add-on 0072-add167), not waited for long
+      const d = g ? await withPageFaces(g) : g
       if (!alive) return
       setDeck(d ?? null)
       if (!d) return

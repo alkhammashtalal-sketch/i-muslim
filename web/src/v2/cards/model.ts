@@ -64,8 +64,10 @@ export { POST_LIMIT }
 export type Meaning = { text: string; lang: string; dir: Dir; by: string; footnotes?: string }
 
 export type Block =
-  /** An ayah from D1: its text, its number for the marker, its place, and its source line; never cut. */
-  | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string }
+  /** An ayah from D1: its text, its number for the marker, its place, and its source line; never cut. `at`: its sura
+   *  and ayah; `glyphs`: the ayah in its page's font where the reader has it (add-on 0072-add167, ./page-face.ts), its
+   *  own glyphs joined, its end mark with them, drawn in place of the text on a card that holds the ayah whole. */
+  | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string; at?: [number, number]; glyphs?: { family: string; text: string } }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
   | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean }

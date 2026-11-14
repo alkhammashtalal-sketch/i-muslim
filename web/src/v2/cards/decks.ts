@@ -85,7 +85,7 @@ function ayahBlock(p: PassageResponse, lang: string, label?: string): Block | nu
   const a = p.ayah
   if (!a) return null
   const r = L(READING, lang)
-  return { kind: 'ayah', text: p.text, num: arabicDigits(a.aya), ref: ayahRef(a.suraName, a.aya), source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`, meaning: meaningOf(p, lang), label }
+  return { kind: 'ayah', text: p.text, num: arabicDigits(a.aya), ref: ayahRef(a.suraName, a.aya), source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`, meaning: meaningOf(p, lang), label, at: [a.sura, a.aya] }
 }
 
 /** A tafsir's text as stored, its name and the electronic Mushaf as its source line. */
@@ -143,7 +143,7 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
     if (q.kind === 'ayah') {
       const m = q.id.match(/^quran:(\d{1,3}):(\d{1,3})$/)
       const aya = m ? Number(m[2]) : 0
-      blocks.push({ kind: 'ayah', text: q.text, num: arabicDigits(aya), ref: label, source: `${a.srcMushaf}${sepOf(lang)}${a.viaKsuShort}`, meaning: meaningOf(q, lang) })
+      blocks.push({ kind: 'ayah', text: q.text, num: arabicDigits(aya), ref: label, source: `${a.srcMushaf}${sepOf(lang)}${a.viaKsuShort}`, meaning: meaningOf(q, lang), ...(m ? { at: [Number(m[1]), aya] as [number, number] } : {}) })
     } else if (q.hadith) {
       const by = [q.grade, q.hadith.attribution && q.hadith.attribution.trim() !== q.ref.trim() ? q.hadith.attribution : q.ref].filter(Boolean).join(AR_SEP)
       blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by, source: a.srcHadith, big: true })
