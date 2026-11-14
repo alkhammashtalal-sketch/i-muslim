@@ -2375,6 +2375,18 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
     let t = fitTitle(ctx, deck.title, tf, name ? 52 : d.H <= 1080 ? 70 : 80, CHROME, width, name ? 2 : 4)
     let tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
     const total = () => (kick ? kick.lines.length * kickLh + 24 : 0) + size + 40 + t.lines.length * tlh
+    // a name its shape does not hold at the default size (a name of two words in «السدو»'s diamond on the square): the
+    // emblem larger, up to a third more, the title under it smaller to make the room
+    for (const most = size * 1.34; name && !nameFits(size) && size + 20 <= most; ) {
+      if (total() + 20 <= room) {
+        size += 20
+        continue
+      }
+      const next = fitTitle(ctx, deck.title, tf, t.px - 2, CHROME, width, 2)
+      if (next.px >= t.px) break
+      t = next
+      tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
+    }
     while (total() > room && size > 260 && nameFits(size - 20)) size -= 20
     while (total() > room && t.px > CHROME) {
       const next = fitTitle(ctx, deck.title, tf, t.px - 2, CHROME, width, name ? 2 : 4)
