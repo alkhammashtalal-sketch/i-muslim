@@ -1057,6 +1057,278 @@
    "reviewer": null
   },
   {
+   "id": "quran:18:92",
+   "ar": "ثم سار ذو القرنين آخذًا بالطرق والأسباب التي منحناها إياه.",
+   "sentences": [
+    "Depois, Dhul-Qarnain prosseguiu, tomando os caminhos e os meios que lhe concedemos."
+   ],
+   "text": "Depois, Dhul-Qarnain prosseguiu, tomando os caminhos e os meios que lhe concedemos.",
+   "backSentences": [
+    "Then Dhul-Qarnain went on, taking the paths and means that We granted him."
+   ],
+   "backTranslation": "Then Dhul-Qarnain went on, taking the paths and means that We granted him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:95",
+   "ar": "قال ذو القرنين: ما أعطانيه ربي من الملك والتمكين خير لي مِن مالكم، فأعينوني بقوة منكم أجعل بينكم وبينهم سدًا.",
+   "sentences": [
+    "Dhul-Qarnain disse: O que o meu Senhor me concedeu de domínio e consolidação é melhor para mim do que o vosso dinheiro; ajudai-me, pois, com força vossa, e erguerei entre vós e eles um dique."
+   ],
+   "text": "Dhul-Qarnain disse: O que o meu Senhor me concedeu de domínio e consolidação é melhor para mim do que o vosso dinheiro; ajudai-me, pois, com força vossa, e erguerei entre vós e eles um dique.",
+   "backSentences": [
+    "Dhul-Qarnain said: What my Lord has granted me of dominion and establishment is better for me than your money; so help me with strength from you, and I will raise between you and them a dam."
+   ],
+   "backTranslation": "Dhul-Qarnain said: What my Lord has granted me of dominion and establishment is better for me than your money; so help me with strength from you, and I will raise between you and them a dam.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:96",
+   "ar": "أعطوني قطع الحديد، حتى إذا جاؤوا به ووضعوه وحاذوا به جانبي الجبلين، قال للعمال: أجِّجوا النار، حتى إذا صار الحديد كله نارًا، قال: أعطوني نحاسًا أُفرغه عليه.",
+   "sentences": [
+    "Dai-me pedaços de ferro; quando os trouxeram, os colocaram e os nivelaram com os dois lados das montanhas, disse aos trabalhadores: Atiçai o fogo; quando todo o ferro se tornou fogo, disse: Dai-me cobre para que o derrame sobre ele."
+   ],
+   "text": "Dai-me pedaços de ferro; quando os trouxeram, os colocaram e os nivelaram com os dois lados das montanhas, disse aos trabalhadores: Atiçai o fogo; quando todo o ferro se tornou fogo, disse: Dai-me cobre para que o derrame sobre ele.",
+   "backSentences": [
+    "Give me pieces of iron; when they brought it, placed it and leveled it with the two sides of the mountains, he said to the workers: Stoke the fire; when all the iron had become fire, he said: Give me copper so that I may pour it over it."
+   ],
+   "backTranslation": "Give me pieces of iron; when they brought it, placed it and leveled it with the two sides of the mountains, he said to the workers: Stoke the fire; when all the iron had become fire, he said: Give me copper so that I may pour it over it.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:99",
+   "ar": "وتركنا يأجوج ومأجوج -يوم يأتيهم وَعْدُنا- يموج بعضهم في بعض مختلطين؛ لكثرتهم، ونفخ في \"القرن\" للبعث، فجمعنا الخلق جميعًا للحساب والجزاء.",
+   "sentences": [
+    "E deixámos Yajuj e Majuj – no dia em que a Nossa promessa lhes chegar – a ondularem uns sobre os outros, misturados;",
+    "pela sua multidão; e soprou-se na «Trombeta» para a ressurreição, e reunimos a criação inteira para o ajuste de contas e a retribuição."
+   ],
+   "text": "E deixámos Yajuj e Majuj – no dia em que a Nossa promessa lhes chegar – a ondularem uns sobre os outros, misturados; pela sua multidão; e soprou-se na «Trombeta» para a ressurreição, e reunimos a criação inteira para o ajuste de contas e a retribuição.",
+   "backSentences": [
+    "And We left Yajuj and Majuj – on the day when Our promise comes to them – surging upon one another, mixed together;",
+    "because of their multitude; and the \"Trumpet\" was blown for the resurrection, and We gathered the whole of creation for the reckoning and the recompense."
+   ],
+   "backTranslation": "And We left Yajuj and Majuj – on the day when Our promise comes to them – surging upon one another, mixed together; because of their multitude; and the \"Trumpet\" was blown for the resurrection, and We gathered the whole of creation for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:100",
+   "ar": "وعرضنا جهنم للكافرين، وأبرزناها لهم لنريهم سوء عاقبتهم.",
+   "sentences": [
+    "E expusemos o Inferno aos descrentes e fizemo-lo surgir diante deles para lhes mostrarmos o mau fim que os espera."
+   ],
+   "text": "E expusemos o Inferno aos descrentes e fizemo-lo surgir diante deles para lhes mostrarmos o mau fim que os espera.",
+   "backSentences": [
+    "And We displayed Hell to the disbelievers and made it appear before them in order to show them the evil end that awaits them."
+   ],
+   "backTranslation": "And We displayed Hell to the disbelievers and made it appear before them in order to show them the evil end that awaits them.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:101",
+   "ar": "الذين كانت أعينهم في الدنيا في غطاء عن ذكري فلا تبصر آياتي، وكانوا لا يطيقون سماع حججي الموصلة إلى الإيمان بي وبرسولي.",
+   "sentences": [
+    "Aqueles cujos olhos, neste mundo, estavam cobertos contra a Minha evocação, de modo que não viam os Meus sinais, e que não suportavam ouvir as Minhas provas que conduzem à fé em Mim e no Meu Mensageiro."
+   ],
+   "text": "Aqueles cujos olhos, neste mundo, estavam cobertos contra a Minha evocação, de modo que não viam os Meus sinais, e que não suportavam ouvir as Minhas provas que conduzem à fé em Mim e no Meu Mensageiro.",
+   "backSentences": [
+    "Those whose eyes, in this world, were covered against My remembrance, so that they did not see My signs, and who could not bear to hear My proofs that lead to faith in Me and in My Messenger."
+   ],
+   "backTranslation": "Those whose eyes, in this world, were covered against My remembrance, so that they did not see My signs, and who could not bear to hear My proofs that lead to faith in Me and in My Messenger.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:103",
+   "ar": "قل -أيها الرسول- للناس محذرًا: هل نُخبركم بأخسر الناس أعمالا؟",
+   "sentences": [
+    "Diz, ó Mensageiro, às pessoas, advertindo-as: Informar-vos-emos dos que mais perdem em obras?"
+   ],
+   "text": "Diz, ó Mensageiro, às pessoas, advertindo-as: Informar-vos-emos dos que mais perdem em obras?",
+   "backSentences": [
+    "Say, O Messenger, to the people, warning them: Shall we inform you of those who lose the most in deeds?"
+   ],
+   "backTranslation": "Say, O Messenger, to the people, warning them: Shall we inform you of those who lose the most in deeds?",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:104",
+   "ar": "إنهم الذين ضلَّ عملهم في الحياة الدنيا -وهم مشركو قومك وغيرهم ممن ضلَّ سواء السبيل، فلم يكن على هدى ولا صواب- وهم يظنون أنهم محسنون في أعمالهم.",
+   "sentences": [
+    "São aqueles cujo esforço se extraviou na vida mundana – são os idólatras do teu povo e outros que se desviaram do caminho reto, não estando na guia nem no acerto –, e julgam que fazem o bem nas suas obras."
+   ],
+   "text": "São aqueles cujo esforço se extraviou na vida mundana – são os idólatras do teu povo e outros que se desviaram do caminho reto, não estando na guia nem no acerto –, e julgam que fazem o bem nas suas obras.",
+   "backSentences": [
+    "They are those whose effort went astray in worldly life – they are the idolaters of your people and others who strayed from the straight path, not being on guidance or on what is right – and they think that they do good in their deeds."
+   ],
+   "backTranslation": "They are those whose effort went astray in worldly life – they are the idolaters of your people and others who strayed from the straight path, not being on guidance or on what is right – and they think that they do good in their deeds.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:105",
+   "ar": "أولئك الأخسرون أعمالا هم الذين جحدوا بآيات ربهم وكذَّبوا بها، وأنكروا لقاءه يوم القيامة، فبطلت أعمالهم؛ بسبب كفرهم، فلا نقيم لهم يوم القيامة قدرًا.",
+   "sentences": [
+    "Esses, os que mais perdem em obras, são os que renegaram os sinais do seu Senhor e os desmentiram, e negaram o encontro com Ele no Dia da Ressurreição, pelo que as suas obras se tornaram vãs;",
+    "por causa da sua descrença; pelo que não lhes daremos, no Dia da Ressurreição, valor algum."
+   ],
+   "text": "Esses, os que mais perdem em obras, são os que renegaram os sinais do seu Senhor e os desmentiram, e negaram o encontro com Ele no Dia da Ressurreição, pelo que as suas obras se tornaram vãs; por causa da sua descrença; pelo que não lhes daremos, no Dia da Ressurreição, valor algum.",
+   "backSentences": [
+    "Those who lose the most in deeds are those who rejected the signs of their Lord and denied them, and denied meeting Him on the Day of Resurrection, so that their deeds became void;",
+    "because of their disbelief; so We will give them no weight on the Day of Resurrection."
+   ],
+   "backTranslation": "Those who lose the most in deeds are those who rejected the signs of their Lord and denied them, and denied meeting Him on the Day of Resurrection, so that their deeds became void; because of their disbelief; so We will give them no weight on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:106",
+   "ar": "ذلك المذكور مِن حبوط أعمالهم جزاؤهم نار جهنم؛ بسبب كفرهم بالله واتخاذهم آياته وحجج رسله استهزاءً وسخرية.",
+   "sentences": [
+    "Isso mencionado, o tornarem-se vãs as suas obras: a sua retribuição é o Fogo do Inferno;",
+    "por causa da sua descrença em Allah e de terem tomado os Seus sinais e as provas dos Seus mensageiros por troça e escárnio."
+   ],
+   "text": "Isso mencionado, o tornarem-se vãs as suas obras: a sua retribuição é o Fogo do Inferno; por causa da sua descrença em Allah e de terem tomado os Seus sinais e as provas dos Seus mensageiros por troça e escárnio.",
+   "backSentences": [
+    "That which was mentioned, the voiding of their deeds: their recompense is the Fire of Hell;",
+    "because of their disbelief in Allah and because they took His signs and the proofs of His messengers as mockery and ridicule."
+   ],
+   "backTranslation": "That which was mentioned, the voiding of their deeds: their recompense is the Fire of Hell; because of their disbelief in Allah and because they took His signs and the proofs of His messengers as mockery and ridicule.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:108",
+   "ar": "خالدين فيها أبدًا، لا يريدون عنها تحوُّلا؛ لرغبتهم فيها وحبهم لها.",
+   "sentences": [
+    "Nela permanecem para sempre e não desejam dela mudança;",
+    "pelo seu desejo por ela e pelo seu amor por ela."
+   ],
+   "text": "Nela permanecem para sempre e não desejam dela mudança; pelo seu desejo por ela e pelo seu amor por ela.",
+   "backSentences": [
+    "In it they remain forever and desire no change from it;",
+    "because of their desire for it and their love for it."
+   ],
+   "backTranslation": "In it they remain forever and desire no change from it; because of their desire for it and their love for it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:109",
+   "ar": "قل -أيها الرسول-: لو كان ماء البحر حبرًا للأقلام التي يكتب بها كلام الله، لنفِد ماء البحر قبل أن تنفد كلمات الله، ولو جئنا بمثل البحر بحارًا أخرى مددًا له. وفي الآية إثبات صفة الكلام لله -تعالى- حقيقة كما يليق بجلاله وكماله.",
+   "sentences": [
+    "Diz, ó Mensageiro: Se a água do mar fosse tinta para as penas com que se escreve a Palavra de Allah, a água do mar esgotar-se-ia antes de se esgotarem as palavras de Allah, ainda que trouxéssemos outros mares semelhantes ao mar como reforço.",
+    "E neste versículo há a afirmação do atributo da Palavra para Allah, o Altíssimo, em verdade, como convém à Sua majestade e perfeição."
+   ],
+   "text": "Diz, ó Mensageiro: Se a água do mar fosse tinta para as penas com que se escreve a Palavra de Allah, a água do mar esgotar-se-ia antes de se esgotarem as palavras de Allah, ainda que trouxéssemos outros mares semelhantes ao mar como reforço. E neste versículo há a afirmação do atributo da Palavra para Allah, o Altíssimo, em verdade, como convém à Sua majestade e perfeição.",
+   "backSentences": [
+    "Say, O Messenger: If the water of the sea were ink for the pens with which the Word of Allah is written, the water of the sea would be exhausted before the words of Allah were exhausted, even if We brought other seas like the sea as reinforcement.",
+    "And in this verse there is the affirmation of the attribute of the Word for Allah, the Exalted, in truth, as befits His majesty and perfection."
+   ],
+   "backTranslation": "Say, O Messenger: If the water of the sea were ink for the pens with which the Word of Allah is written, the water of the sea would be exhausted before the words of Allah were exhausted, even if We brought other seas like the sea as reinforcement. And in this verse there is the affirmation of the attribute of the Word for Allah, the Exalted, in truth, as befits His majesty and perfection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:110",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إنما أنا بشر مثلكم يوحى إليَّ من ربي أنما إلهكم إله واحد، فمَن كان يخاف عذاب ربه ويرجو ثوابه يوم لقائه، فليعمل عملا صالحًا لربه موافقًا لشرعه، ولا يشرك في العبادة معه أحدًا غيره.",
+   "sentences": [
+    "Diz, ó Mensageiro, a estes idólatras: (innama ana basharun mithlukum yuha ilayya) da parte do meu Senhor, (annama ilahukum ilahun wahidun faman kana) temer o castigo do seu Senhor e esperar a Sua recompensa no dia do encontro com Ele, que pratique uma boa obra para o seu Senhor, conforme à Sua lei, e não associe na adoração ninguém mais a Ele."
+   ],
+   "text": "Diz, ó Mensageiro, a estes idólatras: (innama ana basharun mithlukum yuha ilayya) da parte do meu Senhor, (annama ilahukum ilahun wahidun faman kana) temer o castigo do seu Senhor e esperar a Sua recompensa no dia do encontro com Ele, que pratique uma boa obra para o seu Senhor, conforme à Sua lei, e não associe na adoração ninguém mais a Ele.",
+   "backSentences": [
+    "Say, O Messenger, to these idolaters: (innama ana basharun mithlukum yuha ilayya) from my Lord, (annama ilahukum ilahun wahidun faman kana) fear the punishment of his Lord and hope for His reward on the day of meeting Him, let him do a good deed for his Lord that accords with His law, and associate with Him in worship no one else."
+   ],
+   "backTranslation": "Say, O Messenger, to these idolaters: (innama ana basharun mithlukum yuha ilayya) from my Lord, (annama ilahukum ilahun wahidun faman kana) fear the punishment of his Lord and hope for His reward on the day of meeting Him, let him do a good deed for his Lord that accords with His law, and associate with Him in worship no one else.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:110",
+     "ar": "إنما أنا بشر مثلكم يوحى إليَّ"
+    },
+    {
+     "ref": "18:110",
+     "ar": "أنما إلهكم إله واحد، فمَن كان"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:19:47",
    "ar": "قال إبراهيم لأبيه: سلام عليك مني فلا ينالك مني ما تكره، وسوف أدعو الله لك بالهداية والمغفرة. إن ربي كان رحيمًا رؤوفًا بحالي يجيبني إذا دعوته.",
    "sentences": [
