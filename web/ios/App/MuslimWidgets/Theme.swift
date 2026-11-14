@@ -67,6 +67,13 @@ enum MWFont {
         Font.custom(bold ? "Amiri-Bold" : "Amiri-Regular", fixedSize: size)
     }
 
+    /// The King Fahd Complex's «KFGQPC HAFS Uthmanic Script» (KFGQPC-Hafs-V30.ttf, the app's own copy, unchanged), for the
+    /// Complex's Uthmanic text of the ayah of the day (add-on 0072-add167). Its line is 1.758 em too (ascent 2400 +
+    /// descent 1200 of 2048), so amiriLineSpacing serves it as well.
+    static func hafs(_ size: CGFloat) -> Font {
+        Font.custom("KFGQPCHAFSUthmanicScript-Regula", fixedSize: size)
+    }
+
     /// Amiri's own line is 1.758 em (ascent 1.124 + descent 0.634); the board's CSS line-height L needs this much more.
     static func amiriLineSpacing(_ size: CGFloat, cssLineHeight: CGFloat) -> CGFloat {
         max(0, (cssLineHeight - 1.758) * size)

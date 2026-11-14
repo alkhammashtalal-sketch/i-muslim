@@ -34,6 +34,7 @@
 		7A1C0EA32F8D4A0100C0FFEE /* IBMPlexSansArabic-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E952F8D4A0100C0FFEE /* IBMPlexSansArabic-Bold.ttf */; };
 		7A1C0EA42F8D4A0100C0FFEE /* Amiri-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E962F8D4A0100C0FFEE /* Amiri-Regular.ttf */; };
 		7A1C0EA52F8D4A0100C0FFEE /* Amiri-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E972F8D4A0100C0FFEE /* Amiri-Bold.ttf */; };
+		7A1C0EBA2F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB92F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf */; };
 		7A1C0EB22F8D4A0100C0FFEE /* OFL-Amiri.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB02F8D4A0100C0FFEE /* OFL-Amiri.txt */; };
 		7A1C0EB32F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB12F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt */; };
 		7A1C0E9D2F8D4A0100C0FFEE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E902F8D4A0100C0FFEE /* Assets.xcassets */; };
@@ -141,6 +142,7 @@
 		7A1C0E952F8D4A0100C0FFEE /* IBMPlexSansArabic-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/IBMPlexSansArabic-Bold.ttf; sourceTree = "<group>"; };
 		7A1C0E962F8D4A0100C0FFEE /* Amiri-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/Amiri-Regular.ttf; sourceTree = "<group>"; };
 		7A1C0E972F8D4A0100C0FFEE /* Amiri-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fonts/Amiri-Bold.ttf; sourceTree = "<group>"; };
+		7A1C0EB92F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/KFGQPC-Hafs-V30.ttf"; sourceTree = "<group>"; };
 		7A1C0EB02F8D4A0100C0FFEE /* OFL-Amiri.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fonts/OFL-Amiri.txt"; sourceTree = "<group>"; };
 		7A1C0EB12F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fonts/OFL-IBMPlexSansArabic.txt"; sourceTree = "<group>"; };
 		7A1C0E8E2F8D4A0100C0FFEE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -412,6 +414,7 @@
 				7A1C0E952F8D4A0100C0FFEE /* IBMPlexSansArabic-Bold.ttf */,
 				7A1C0E962F8D4A0100C0FFEE /* Amiri-Regular.ttf */,
 				7A1C0E972F8D4A0100C0FFEE /* Amiri-Bold.ttf */,
+				7A1C0EB92F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf */,
 				7A1C0EB02F8D4A0100C0FFEE /* OFL-Amiri.txt */,
 				7A1C0EB12F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt */,
 				7A1C0E8E2F8D4A0100C0FFEE /* Info.plist */,
@@ -580,6 +583,7 @@
 				7A1C0EA32F8D4A0100C0FFEE /* IBMPlexSansArabic-Bold.ttf in Resources */,
 				7A1C0EA42F8D4A0100C0FFEE /* Amiri-Regular.ttf in Resources */,
 				7A1C0EA52F8D4A0100C0FFEE /* Amiri-Bold.ttf in Resources */,
+				7A1C0EBA2F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf in Resources */,
 				7A1C0EB22F8D4A0100C0FFEE /* OFL-Amiri.txt in Resources */,
 				7A1C0EB32F8D4A0100C0FFEE /* OFL-IBMPlexSansArabic.txt in Resources */,
 				0072F1A00000000000000002 /* PrivacyInfo.xcprivacy in Resources */,
