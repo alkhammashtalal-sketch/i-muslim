@@ -1575,8 +1575,8 @@
    "tr": "ฉันพิจารณาว่าเรื่องนี้เริ่มต้นอย่างไรและมาจากผู้ใด ก็พบว่ามาจากอัลลอฮ์ ฉันพิจารณาว่าความสมบูรณ์ของมันขึ้นอยู่กับผู้ใด ก็พบว่าความสมบูรณ์ของมันขึ้นอยู่กับอัลลอฮ์ และฉันพิจารณาว่าสิ่งที่ค้ำจุนมันคืออะไร ก็พบว่าสิ่งที่ค้ำจุนมันคือการขอดุอาอ์",
    "glossaryTerms": ["topic.dua","w.allah"],
    "backTranslation": "I considered how this matter begins and from whom it comes, and found that it is from Allah. I considered upon whom its completion rests, and found that its completion rests on Allah. And I considered what its mainstay is, and found that its mainstay is supplication.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1592,11 +1592,11 @@
   {
    "id": "salaf-54.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص179",
-   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบน์ อบี ชัยบะฮ์ เล่ม 7 หน้า 179",
+   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบนุอบีชัยบะฮ์ เล่ม 7 หน้า 179",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1605,8 +1605,8 @@
    "tr": "ความสม่ำเสมอในการงาน",
    "glossaryTerms": ["topic.mudawama"],
    "backTranslation": "Constancy in deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1615,8 +1615,8 @@
    "tr": "โอ้ผู้คนทั้งหลาย จงทำต่อเนื่อง จงทำต่อเนื่อง อัลลอฮ์มิได้กำหนดเวลาสิ้นสุดแก่การงานของผู้ศรัทธานอกจากความตาย",
    "glossaryTerms": ["topic.mudawama","w.allah"],
    "backTranslation": "O people, keep at it, keep at it. Allah has set no term for a believer's deeds other than death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1635,8 +1635,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 7",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 7",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1645,8 +1645,8 @@
    "tr": "การฟังอย่างเงียบ ๆ",
    "glossaryTerms": ["topic.insat"],
    "backTranslation": "Listening in silence",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1655,8 +1655,8 @@
    "tr": "ผู้ที่พูดย่อมรอคอยการทดสอบ ส่วนผู้ที่นิ่งฟังย่อมรอคอยความเมตตา",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1665,8 @@
    "tr": "ยะซีด บิน อบี หะบีบ กล่าวว่า",
    "glossaryTerms": ["s.name.yazid","tpl.salafSaid"],
    "backTranslation": "Yazid ibn Abi Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,8 +1675,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 18",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 18",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1695,8 +1695,8 @@
    "tr": "ฉันยินดีที่มีเจตนาในทุกสิ่ง แม้ในการกินและการนอน",
    "glossaryTerms": [],
    "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1705,8 +1705,8 @@
    "tr": "ซุบัยด์ อัล-ยามี กล่าวว่า",
    "glossaryTerms": ["s.name.zubayd","tpl.salafSaid"],
    "backTranslation": "Zubayd al-Yami said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1715,8 +1715,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 64",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 64",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1735,8 +1735,8 @@
    "tr": "บ่าวจะอยู่ในความดีตราบเท่าที่เขารู้ว่าสิ่งใดทำลายการงานของเขา",
    "glossaryTerms": [],
    "backTranslation": "A servant remains in good so long as he knows what spoils his deeds.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1752,11 +1752,11 @@
   {
    "id": "salaf-58.source",
    "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
-   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบน์ อบี ชัยบะฮ์ เล่ม 19 หน้า 535",
+   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบนุอบีชัยบะฮ์ เล่ม 19 หน้า 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1775,8 @@
    "tr": "ขอให้ความยิ่งใหญ่ของอัลลอฮ์ยิ่งใหญ่ในหัวใจของพวกท่าน และอย่ากล่าวถึงอัลลอฮ์ในเรื่องทำนองนี้ คือที่คนหนึ่งในพวกท่านพูดกับสุนัขว่า “โอ้อัลลอฮ์ ขอทรงทำให้มันอัปยศ” หรือพูดกับลาและแกะ",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let the majesty of Allah be great in your hearts, and do not mention Him in the like of this: one of you saying to a dog, “O Allah, disgrace it,” or to a donkey or a sheep.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1795,8 +1795,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 71",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 71",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1805,8 +1805,8 @@
    "tr": "การสุญูด",
    "glossaryTerms": ["topic.sujud"],
    "backTranslation": "Prostration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1815,8 +1815,8 @@
    "tr": "ในดุนยานี้ ไม่มีสิ่งใดที่ฉันเสียดาย นอกจากการสุญูดต่ออัลลอฮ์",
    "glossaryTerms": ["topic.sujud","w.dunya"],
    "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1832,11 +1832,11 @@
   {
    "id": "salaf-60.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص148",
-   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบน์ อบี ชัยบะฮ์ เล่ม 7 หน้า 148",
+   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบนุอบีชัยบะฮ์ เล่ม 7 หน้า 148",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1855,8 +1855,8 @@
    "tr": "ชายคนหนึ่งทำบาป แล้วบาปนั้นก็ทำให้เขาเศร้าหมองอยู่เสมอจนกว่าเขาจะเข้าสวรรค์",
    "glossaryTerms": ["w.jannah"],
    "backTranslation": "A man commits a sin, and it keeps him sorrowful until he enters Paradise.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1875,8 +1875,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 53",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 53",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1915,8 +1915,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 63",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1935,8 +1935,8 @@
    "tr": "เสาหลักของการงานเหล่านี้คือเจตนา เพราะบุรุษหนึ่งย่อมไปถึงด้วยเจตนาในสิ่งที่เขาไปไม่ถึงด้วยการงานของเขา",
    "glossaryTerms": [],
    "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1945,8 +1945,8 @@
    "tr": "ญะอ์ฟัร บิน หัยยาน อบุลอัชอับ กล่าวว่า",
    "glossaryTerms": ["s.name.jafar","tpl.salafSaid"],
    "backTranslation": "Ja'far ibn Hayyan Abu al-Ash'ab said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1955,8 +1955,8 @@
    "tr": "“อัซ-ซุฮด์ วะอัร-เราะกออิก” โดย อับดุลลอฮ์ บิน อัล-มุบาร็อก หน้า 63",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1992,11 +1992,11 @@
   {
    "id": "salaf-64.source",
    "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
-   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบน์ อบี ชัยบะฮ์ เล่ม 19 หน้า 535",
+   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบนุอบีชัยบะฮ์ เล่ม 19 หน้า 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2005,30 +2005,33 @@
    "tr": "การรำลึกถึงอัลลอฮ์",
    "glossaryTerms": ["topic.dhikr"],
    "backTranslation": "Remembering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "ฉันรู้ว่าเมื่อใดที่พระเจ้าของฉันทรงระลึกถึงฉัน พวกเขาถามว่า เป็นอย่างไร เขาตอบว่า อัลลอฮ์ตรัสว่า “พวกเจ้าจงรำลึกถึงข้า แล้วข้าจะรำลึกถึงพวกเจ้า” [อัล-บะเกาะเราะฮ์: 152] ดังนั้นเมื่อฉันระลึกถึงอัลลอฮ์ พระองค์ก็ทรงระลึกถึงฉัน",
+   "tr": "ฉันรู้ว่าเมื่อใดที่พระเจ้าของฉันทรงระลึกถึงฉัน พวกเขาถามว่า เป็นอย่างไร เขาตอบว่า อัลลอฮ์ตรัสว่า “فَاذْكُرُونِي أَذْكُرْكُمْ” [อัล-บะเกาะเราะฮ์: 152] ดังนั้นเมื่อฉันระลึกถึงอัลลอฮ์ พระองค์ก็ทรงระลึกถึงฉัน",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "thai_rwwad",
-     "source": "the thai_rwwad translation of the meanings in our data",
-     "text": "พวกเจ้าจงรำลึกถึงข้า แล้วข้าจะรำลึกถึงพวกเจ้า"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "arabic",
+     "text": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "refText": "[อัล-บะเกาะเราะฮ์: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",
@@ -2036,18 +2039,18 @@
    "tr": "อบู อุษมาน อัน-นะฮ์ดี กล่าวว่า",
    "glossaryTerms": ["s.name.abuuthman","tpl.salafSaid"],
    "backTranslation": "Abu Uthman al-Nahdi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
    "id": "salaf-65.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص206",
-   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบน์ อบี ชัยบะฮ์ เล่ม 7 หน้า 206",
+   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบนุอบีชัยบะฮ์ เล่ม 7 หน้า 206",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2056,8 +2059,8 @@
    "tr": "การทำความดี",
    "glossaryTerms": ["topic.amalsalih"],
    "backTranslation": "Righteous deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2066,8 +2069,8 @@
    "tr": "จงพิจารณาสิ่งที่ท่านอยากให้อยู่กับท่านในอาคิเราะฮ์ แล้วส่งมันไปล่วงหน้าตั้งแต่วันนี้ และจงพิจารณาสิ่งที่ท่านไม่อยากให้อยู่กับท่านที่นั่น แล้วละทิ้งมันตั้งแต่วันนี้",
    "glossaryTerms": ["w.akhirah"],
    "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2083,11 +2086,11 @@
   {
    "id": "salaf-66.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص193",
-   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบน์ อบี ชัยบะฮ์ เล่ม 7 หน้า 193",
+   "tr": "“อัล-มุศ็อนนัฟ” โดย อิบนุอบีชัยบะฮ์ เล่ม 7 หน้า 193",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   }
  ]

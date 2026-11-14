@@ -1575,8 +1575,8 @@
    "tr": "私はこの事がどのように始まり、誰からのものかを考え、それがアッラーからのものだと知った。その完成が誰にかかっているかを考え、その完成がアッラーにかかっていると知った。そしてその支えが何かを考え、その支えが祈願であると知った。",
    "glossaryTerms": ["topic.dua","w.allah"],
    "backTranslation": "I considered how this matter begins and from whom it comes, and found that it is from Allah. I considered upon whom its completion rests, and found that its completion rests on Allah. And I considered what its mainstay is, and found that its mainstay is supplication.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1595,8 +1595,8 @@
    "tr": "『アル＝ムサンナフ』イブン・アビー・シャイバ著、第7巻、179頁",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1605,8 +1605,8 @@
    "tr": "行いの継続",
    "glossaryTerms": ["topic.mudawama"],
    "backTranslation": "Constancy in deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1615,8 +1615,8 @@
    "tr": "人々よ、続けなさい、続けなさい。アッラーは信仰者の行いに、死のほかには期限を設けなかった。",
    "glossaryTerms": ["topic.mudawama","w.allah"],
    "backTranslation": "O people, keep at it, keep at it. Allah has set no term for a believer's deeds other than death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1635,8 +1635,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、7頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 7",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1645,8 +1645,8 @@
    "tr": "黙って聞くこと",
    "glossaryTerms": ["topic.insat"],
    "backTranslation": "Listening in silence",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1655,8 +1655,8 @@
    "tr": "語る者は試練を待ち、黙って耳を傾ける者は慈悲を待っている。",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1665,8 @@
    "tr": "ヤズィード・ブン・アビー・ハビーブは言った",
    "glossaryTerms": ["s.name.yazid","tpl.salafSaid"],
    "backTranslation": "Yazid ibn Abi Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,8 +1675,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、18頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 18",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1695,8 +1695,8 @@
    "tr": "あらゆることに、食べることや眠ることにまで、意図があるのは私にとって喜びである。",
    "glossaryTerms": [],
    "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1705,8 +1705,8 @@
    "tr": "ズバイド・アル＝ヤーミーは言った",
    "glossaryTerms": ["s.name.zubayd","tpl.salafSaid"],
    "backTranslation": "Zubayd al-Yami said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1715,8 +1715,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、64頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 64",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1735,8 +1735,8 @@
    "tr": "しもべは、自らの行いを損なうものが何かを知っている限り、善の中にとどまる。",
    "glossaryTerms": [],
    "backTranslation": "A servant remains in good so long as he knows what spoils his deeds.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1755,8 +1755,8 @@
    "tr": "『アル＝ムサンナフ』イブン・アビー・シャイバ著、第19巻、535頁",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1765,8 @@
    "tr": "アッラーの偉大さを敬うこと",
    "glossaryTerms": ["topic.tazim"],
    "backTranslation": "Revering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1775,8 @@
    "tr": "アッラーの偉大さがあなた方の心の中で大きくなるように。このような場面でアッラーを口にしてはならない。あなた方の誰かが犬に「アッラーよ、これを辱めたまえ」と言い、あるいはロバや羊に言うようなことである。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let the majesty of Allah be great in your hearts, and do not mention Him in the like of this: one of you saying to a dog, “O Allah, disgrace it,” or to a donkey or a sheep.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1795,8 +1795,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、71頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 71",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1815,8 +1815,8 @@
    "tr": "この現世において、私が惜しむものは、アッラーへの平伏のほかに何もない。",
    "glossaryTerms": ["topic.sujud","w.dunya"],
    "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1835,8 +1835,8 @@
    "tr": "『アル＝ムサンナフ』イブン・アビー・シャイバ著、第7巻、148頁",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1855,8 +1855,8 @@
    "tr": "人は罪を犯し、その罪は、彼が楽園に入るまで彼を悲しませ続ける。",
    "glossaryTerms": ["w.jannah"],
    "backTranslation": "A man commits a sin, and it keeps him sorrowful until he enters Paradise.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1875,8 +1875,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、53頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 53",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1915,8 +1915,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、63頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1935,8 +1935,8 @@
    "tr": "これらの行いの支えは意図である。人は、行いでは到達しないところに、意図によって到達するからである。",
    "glossaryTerms": [],
    "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1945,8 +1945,8 @@
    "tr": "ジャアファル・ブン・ハイヤーン・アブー・アル＝アシュアブは言った",
    "glossaryTerms": ["s.name.jafar","tpl.salafSaid"],
    "backTranslation": "Ja'far ibn Hayyan Abu al-Ash'ab said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1955,8 +1955,8 @@
    "tr": "『アッ＝ズフド・ワ・アッ＝ラカーイク』アブドッラー・ブン・アル＝ムバーラク著、63頁",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1995,8 +1995,8 @@
    "tr": "『アル＝ムサンナフ』イブン・アビー・シャイバ著、第19巻、535頁",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2005,30 +2005,33 @@
    "tr": "アッラーを思い起こすこと",
    "glossaryTerms": ["topic.dhikr"],
    "backTranslation": "Remembering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "私は、私の主がいつ私を思い起こされるかを知っている。人々は尋ねた。それはどういうことか。彼は言った。アッラーは言われる。「われを思い起すのだ。（そうすれば）われも、あなた方を思い起そう」［雌牛章：152］。だから私がアッラーを思い起こすとき、主も私を思い起こされる。",
+   "tr": "私は、私の主がいつ私を思い起こされるかを知っている。人々は尋ねた。それはどういうことか。彼は言った。アッラーは言われる。「فَاذْكُرُونِي أَذْكُرْكُمْ」［雌牛章：152］。だから私がアッラーを思い起こすとき、主も私を思い起こされる。",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "japanese_saeedsato",
-     "source": "the japanese_saeedsato translation of the meanings in our data",
-     "text": "われを思い起すのだ。（そうすれば）われも、あなた方を思い起そう"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "arabic",
+     "text": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "refText": "［雌牛章：152］",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",
@@ -2036,8 +2039,8 @@
    "tr": "アブー・ウスマーン・アン＝ナフディーは言った",
    "glossaryTerms": ["s.name.abuuthman","tpl.salafSaid"],
    "backTranslation": "Abu Uthman al-Nahdi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2046,8 +2049,8 @@
    "tr": "『アル＝ムサンナフ』イブン・アビー・シャイバ著、第7巻、206頁",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2056,8 +2059,8 @@
    "tr": "善行",
    "glossaryTerms": ["topic.amalsalih"],
    "backTranslation": "Righteous deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2066,8 +2069,8 @@
    "tr": "来世であなたと共にあってほしいものを考え、それを今日のうちに先に送りなさい。そして、そこであなたと共にあってほしくないものを考え、それを今日のうちに捨てなさい。",
    "glossaryTerms": ["w.akhirah"],
    "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2086,8 +2089,8 @@
    "tr": "『アル＝ムサンナフ』イブン・アビー・シャイバ著、第7巻、193頁",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   }
  ]

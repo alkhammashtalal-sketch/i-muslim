@@ -1592,7 +1592,7 @@
   {
    "id": "salaf-54.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص179",
-   "tr": "«المصنف»، ابن ابی شیبة، بەرگی 7، لاپەڕە 179",
+   "tr": "«المصنف»، ابن ابی شیبه، بەرگی 7، لاپەڕە 179",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
    "status": "draft",
@@ -1752,7 +1752,7 @@
   {
    "id": "salaf-58.source",
    "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
-   "tr": "«المصنف»، ابن ابی شیبة، بەرگی 19، لاپەڕە 535",
+   "tr": "«المصنف»، ابن ابی شیبه، بەرگی 19، لاپەڕە 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
    "status": "draft",
@@ -1832,7 +1832,7 @@
   {
    "id": "salaf-60.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص148",
-   "tr": "«المصنف»، ابن ابی شیبة، بەرگی 7، لاپەڕە 148",
+   "tr": "«المصنف»، ابن ابی شیبه، بەرگی 7، لاپەڕە 148",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
    "status": "draft",
@@ -1992,7 +1992,7 @@
   {
    "id": "salaf-64.source",
    "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
-   "tr": "«المصنف»، ابن ابی شیبة، بەرگی 19، لاپەڕە 535",
+   "tr": "«المصنف»، ابن ابی شیبه، بەرگی 19، لاپەڕە 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
    "status": "draft",
@@ -2012,23 +2012,26 @@
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "من دەزانم پەروەردگارم کەی یادم دەکات. وتیان: ئەوە چۆن؟ وتی: خوا دەفەرموێت: «یادم بکەن تامنیش یادتان بکەم» [البقرة: 152]. جا کاتێک یادی خوا دەکەم، ئەویش یادم دەکات.",
+   "tr": "من دەزانم پەروەردگارم کەی یادم دەکات. وتیان: ئەوە چۆن؟ وتی: خوا دەفەرموێت: «فَاذْكُرُونِي أَذْكُرْكُمْ» [البقرة: 152]. جا کاتێک یادی خوا دەکەم، ئەویش یادم دەکات.",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "kurdish_bamoki",
-     "source": "the kurdish_bamoki translation of the meanings in our data",
-     "text": "یادم بکەن تامنیش یادتان بکەم"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "arabic",
+     "text": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "refText": "[البقرة: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",
@@ -2043,7 +2046,7 @@
   {
    "id": "salaf-65.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص206",
-   "tr": "«المصنف»، ابن ابی شیبة، بەرگی 7، لاپەڕە 206",
+   "tr": "«المصنف»، ابن ابی شیبه، بەرگی 7، لاپەڕە 206",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
    "status": "draft",
@@ -2083,7 +2086,7 @@
   {
    "id": "salaf-66.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص193",
-   "tr": "«المصنف»، ابن ابی شیبة، بەرگی 7، لاپەڕە 193",
+   "tr": "«المصنف»، ابن ابی شیبه، بەرگی 7، لاپەڕە 193",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
    "status": "draft",

@@ -2012,23 +2012,26 @@
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "എന്റെ റബ്ബ് എപ്പോഴാണ് എന്നെ സ്മരിക്കുന്നതെന്ന് ഞാൻ അറിയുന്നു. അവർ ചോദിച്ചു: അത് എങ്ങനെ? അദ്ദേഹം പറഞ്ഞു: അല്ലാഹു പറയുന്നു: “എന്നെ നിങ്ങള്‍ ഓര്‍ക്കുക. എങ്കിൽ നിങ്ങളെ ഞാനും ഓര്‍ക്കുന്നതാണ്‌” [അൽ-ബഖറ: 152]. ഞാൻ അല്ലാഹുവിനെ സ്മരിക്കുമ്പോൾ അവനും എന്നെ സ്മരിക്കുന്നു.",
+   "tr": "എന്റെ റബ്ബ് എപ്പോഴാണ് എന്നെ സ്മരിക്കുന്നതെന്ന് ഞാൻ അറിയുന്നു. അവർ ചോദിച്ചു: അത് എങ്ങനെ? അദ്ദേഹം പറഞ്ഞു: അല്ലാഹു പറയുന്നു: “فَاذْكُرُونِي أَذْكُرْكُمْ” [അൽ-ബഖറ: 152]. ഞാൻ അല്ലാഹുവിനെ സ്മരിക്കുമ്പോൾ അവനും എന്നെ സ്മരിക്കുന്നു.",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "malayalam_kunhi",
-     "source": "the malayalam_kunhi translation of the meanings in our data",
-     "text": "എന്നെ നിങ്ങള്‍ ഓര്‍ക്കുക. എങ്കിൽ നിങ്ങളെ ഞാനും ഓര്‍ക്കുന്നതാണ്‌"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "arabic",
+     "text": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "refText": "[അൽ-ബഖറ: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",

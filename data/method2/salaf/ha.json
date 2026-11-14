@@ -2012,23 +2012,26 @@
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "Na san lokacin da Ubangijina yake ambatona. Suka ce: Yaya haka? Ya ce: Allah yana cewa, “ku tuna Ni, In tunã ku” [Al-Baqarah: 152]. To idan na ambaci Allah, Shi ma yana ambatona.",
+   "tr": "Na san lokacin da Ubangijina yake ambatona. Suka ce: Yaya haka? Ya ce: Allah yana cewa, (fadhkuruni adhkurkum) [Al-Baqarah: 152]. To idan na ambaci Allah, Shi ma yana ambatona.",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, (fadhkuruni adhkurkum) [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "hausa_gummi",
-     "source": "the hausa_gummi translation of the meanings in our data",
-     "text": "ku tuna Ni, In tunã ku"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "transliteration",
+     "text": "fadhkuruni adhkurkum",
+     "refText": "[Al-Baqarah: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",

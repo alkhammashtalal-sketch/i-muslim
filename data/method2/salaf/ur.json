@@ -1575,8 +1575,8 @@
    "tr": "میں نے غور کیا کہ یہ کام کیسے شروع ہوتا ہے اور کس کی طرف سے ہے، تو دیکھا کہ یہ اللہ کی طرف سے ہے۔ میں نے غور کیا کہ اس کی تکمیل کس پر موقوف ہے، تو دیکھا کہ اس کی تکمیل اللہ پر موقوف ہے۔ اور میں نے غور کیا کہ اس کا سہارا کیا ہے، تو دیکھا کہ اس کا سہارا دعا ہے۔",
    "glossaryTerms": ["topic.dua","w.allah"],
    "backTranslation": "I considered how this matter begins and from whom it comes, and found that it is from Allah. I considered upon whom its completion rests, and found that its completion rests on Allah. And I considered what its mainstay is, and found that its mainstay is supplication.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1595,8 +1595,8 @@
    "tr": "«المصنف»، ابن ابی شیبہ، جلد 7، صفحہ 179",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1605,8 +1605,8 @@
    "tr": "عمل پر ہمیشگی",
    "glossaryTerms": ["topic.mudawama"],
    "backTranslation": "Constancy in deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1635,8 +1635,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 7",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 7",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1645,8 +1645,8 @@
    "tr": "خاموشی سے سننا",
    "glossaryTerms": ["topic.insat"],
    "backTranslation": "Listening in silence",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1655,8 +1655,8 @@
    "tr": "بولنے والا آزمائش کا منتظر ہے، اور خاموشی سے سننے والا رحمت کا منتظر ہے۔",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1665,8 @@
    "tr": "یزید بن ابی حبیب نے فرمایا",
    "glossaryTerms": ["s.name.yazid","tpl.salafSaid"],
    "backTranslation": "Yazid ibn Abi Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,8 +1675,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 18",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 18",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1695,8 +1695,8 @@
    "tr": "مجھے یہ بات خوش کرتی ہے کہ ہر چیز میں میری کوئی نیت ہو، یہاں تک کہ کھانے اور سونے میں بھی۔",
    "glossaryTerms": [],
    "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1705,8 +1705,8 @@
    "tr": "زبید الیامی نے فرمایا",
    "glossaryTerms": ["s.name.zubayd","tpl.salafSaid"],
    "backTranslation": "Zubayd al-Yami said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1715,8 +1715,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 64",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 64",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1725,8 +1725,8 @@
    "tr": "نفس کا محاسبہ",
    "glossaryTerms": ["topic.muhasabah"],
    "backTranslation": "Holding oneself to account",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1735,8 +1735,8 @@
    "tr": "بندہ اس وقت تک خیر پر رہتا ہے جب تک وہ جانتا ہے کہ کیا چیز اس کے عمل کو خراب کرتی ہے۔",
    "glossaryTerms": [],
    "backTranslation": "A servant remains in good so long as he knows what spoils his deeds.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1755,8 +1755,8 @@
    "tr": "«المصنف»، ابن ابی شیبہ، جلد 19، صفحہ 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1765,8 @@
    "tr": "اللہ کی تعظیم",
    "glossaryTerms": ["topic.tazim"],
    "backTranslation": "Revering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1775,8 @@
    "tr": "اللہ کی عظمت تمہارے دلوں میں بڑی رہے، اس لیے اسے ایسے موقعوں پر یاد نہ کرو: تم میں سے کوئی کتے سے کہے ”اے اللہ، اسے رسوا کر“، یا گدھے اور بکری سے کہے۔",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let the majesty of Allah be great in your hearts, and do not mention Him in the like of this: one of you saying to a dog, “O Allah, disgrace it,” or to a donkey or a sheep.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1795,8 +1795,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 71",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 71",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1805,8 +1805,8 @@
    "tr": "سجدہ",
    "glossaryTerms": ["topic.sujud"],
    "backTranslation": "Prostration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1815,8 +1815,8 @@
    "tr": "اس دنیا میں مجھے کسی چیز کا افسوس نہیں سوائے اللہ کے لیے سجدہ کرنے کے۔",
    "glossaryTerms": ["topic.sujud","w.dunya"],
    "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1835,8 +1835,8 @@
    "tr": "«المصنف»، ابن ابی شیبہ، جلد 7، صفحہ 148",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1855,8 +1855,8 @@
    "tr": "آدمی کوئی گناہ کر بیٹھتا ہے، پھر وہ گناہ اسے غمگین رکھتا ہے یہاں تک کہ وہ جنت میں داخل ہو جاتا ہے۔",
    "glossaryTerms": ["w.jannah"],
    "backTranslation": "A man commits a sin, and it keeps him sorrowful until he enters Paradise.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1875,8 +1875,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 53",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 53",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1895,8 +1895,8 @@
    "tr": "اس چیز کو تھامے رکھو جو اللہ کے ہاں تمہارے لیے باقی رہتی ہے، کیونکہ جو اللہ کے ہاں باقی رہے وہ لوگوں کے ہاں بھی باقی رہتا ہے، اور جو اللہ کے ہاں باقی نہ رہے وہ لوگوں کے ہاں بھی باقی نہیں رہتا۔",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Hold to what lasts for you with Allah, for what lasts with Allah lasts with people, and what does not last with Allah does not last with people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1915,8 +1915,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 63",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1935,8 +1935,8 @@
    "tr": "ان اعمال کا سہارا نیتیں ہیں، کیونکہ آدمی اپنی نیت سے وہ مقام پا لیتا ہے جو اپنے عمل سے نہیں پاتا۔",
    "glossaryTerms": [],
    "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1945,8 +1945,8 @@
    "tr": "جعفر بن حیان ابو الاشہب نے فرمایا",
    "glossaryTerms": ["s.name.jafar","tpl.salafSaid"],
    "backTranslation": "Ja'far ibn Hayyan Abu al-Ash'ab said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1955,8 +1955,8 @@
    "tr": "«الزهد والرقائق»، عبد اللہ بن المبارک، صفحہ 63",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1995,8 +1995,8 @@
    "tr": "«المصنف»، ابن ابی شیبہ، جلد 19، صفحہ 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2005,30 +2005,33 @@
    "tr": "اللہ کا ذکر",
    "glossaryTerms": ["topic.dhikr"],
    "backTranslation": "Remembering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "میں جانتا ہوں کہ میرا رب مجھے کب یاد کرتا ہے۔ لوگوں نے پوچھا: یہ کیسے؟ انہوں نے کہا: اللہ فرماتا ہے: ”تم میرا ذکر کرو، میں بھی تمہیں یاد کروں گا“ [البقرۃ: 152]۔ تو جب میں اللہ کو یاد کرتا ہوں تو وہ مجھے یاد کرتا ہے۔",
+   "tr": "میں جانتا ہوں کہ میرا رب مجھے کب یاد کرتا ہے۔ لوگوں نے پوچھا: یہ کیسے؟ انہوں نے کہا: اللہ فرماتا ہے: ”فَاذْكُرُونِي أَذْكُرْكُمْ“ [البقرۃ: 152]۔ تو جب میں اللہ کو یاد کرتا ہوں تو وہ مجھے یاد کرتا ہے۔",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "urdu_junagarhi",
-     "source": "the urdu_junagarhi translation of the meanings in our data",
-     "text": "تم میرا ذکر کرو، میں بھی تمہیں یاد کروں گا"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "arabic",
+     "text": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "refText": "[البقرۃ: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",
@@ -2036,8 +2039,8 @@
    "tr": "ابو عثمان النہدی نے فرمایا",
    "glossaryTerms": ["s.name.abuuthman","tpl.salafSaid"],
    "backTranslation": "Abu Uthman al-Nahdi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2046,8 +2049,8 @@
    "tr": "«المصنف»، ابن ابی شیبہ، جلد 7، صفحہ 206",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2056,8 +2059,8 @@
    "tr": "نیک عمل",
    "glossaryTerms": ["topic.amalsalih"],
    "backTranslation": "Righteous deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2066,8 +2069,8 @@
    "tr": "دیکھ لو کہ تم آخرت میں اپنے ساتھ کیا رکھنا چاہتے ہو، تو اسے آج ہی آگے بھیج دو؛ اور دیکھ لو کہ وہاں اپنے ساتھ کیا رکھنا ناپسند کرتے ہو، تو اسے آج ہی چھوڑ دو۔",
    "glossaryTerms": ["w.akhirah"],
    "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2086,8 +2089,8 @@
    "tr": "«المصنف»، ابن ابی شیبہ، جلد 7، صفحہ 193",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   }
  ]

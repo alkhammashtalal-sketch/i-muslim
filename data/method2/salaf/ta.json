@@ -2012,23 +2012,26 @@
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "என் இறைவன் என்னை எப்போது நினைவுகூர்கிறான் என்பதை நான் அறிவேன். அது எப்படி என்று கேட்டார்கள். அவர் கூறினார்: அல்லாஹ் கூறுகிறான்: “என்னை நினைவு கூருங்கள்; நான் உங்களை நினைவு கூருவேன்” [அல்-பகரா: 152]. நான் அல்லாஹ்வை நினைவுகூரும்போது, அவனும் என்னை நினைவுகூர்கிறான்.",
+   "tr": "என் இறைவன் என்னை எப்போது நினைவுகூர்கிறான் என்பதை நான் அறிவேன். அது எப்படி என்று கேட்டார்கள். அவர் கூறினார்: அல்லாஹ் கூறுகிறான்: “فَاذْكُرُونِي أَذْكُرْكُمْ” [அல்-பகரா: 152]. நான் அல்லாஹ்வை நினைவுகூரும்போது, அவனும் என்னை நினைவுகூர்கிறான்.",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "tamil_omar",
-     "source": "the tamil_omar translation of the meanings in our data",
-     "text": "என்னை நினைவு கூருங்கள்; நான் உங்களை நினைவு கூருவேன்"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "arabic",
+     "text": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "refText": "[அல்-பகரா: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",

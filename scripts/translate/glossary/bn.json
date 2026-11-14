@@ -1876,16 +1876,16 @@
    "translit": "al-mudāwamah",
    "render": "নিয়মিত আমল",
    "back": "Constancy in deeds",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "topic.insat": {
    "ar": "الإنصات",
    "translit": "al-inṣāt",
    "render": "নীরবে শোনা",
    "back": "Listening in silence",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "topic.muhasabah": {
    "ar": "محاسبة النفس",
@@ -1893,7 +1893,7 @@
    "render": "আত্মসমালোচনা (মুহাসাবা)",
    "back": "Holding oneself to account",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
   },
   "topic.tazim": {
    "ar": "تعظيم الله",
@@ -1901,15 +1901,15 @@
    "render": "আল্লাহর মহিমা স্বীকার",
    "back": "Revering Allah",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
   },
   "topic.sujud": {
    "ar": "السجود",
    "translit": "al-sujūd",
    "render": "সিজদা",
    "back": "Prostration",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "topic.fiqh": {
    "ar": "الفقه",
@@ -1917,87 +1917,87 @@
    "render": "দীনের গভীর বুঝ (ফিকহ)",
    "back": "Understanding the religion (fiqh)",
    "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the independent Opus review (2026-11-14; salaf-tr-verdicts-2.jsonl), draft until fixed and reviewed again"
   },
   "topic.dhikr": {
    "ar": "ذكر الله",
    "translit": "dhikr Allāh",
    "render": "আল্লাহর স্মরণ",
    "back": "Remembering Allah",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "topic.amalsalih": {
    "ar": "العمل الصالح",
    "translit": "al-ʿamal al-ṣāliḥ",
    "render": "নেক আমল",
    "back": "Righteous deeds",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.name.yazid": {
    "ar": "يزيد بن أبي حبيب",
    "translit": "Yazīd ibn Abī Ḥabīb",
    "render": "ইয়াযীদ ইবনে আবী হাবীব",
    "back": "Yazid ibn Abi Habib",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.name.zubayd": {
    "ar": "زبيد اليامي",
    "translit": "Zubayd al-Yāmī",
    "render": "যুবাইদ আল-ইয়ামী",
    "back": "Zubayd al-Yami",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.name.jafar": {
    "ar": "جعفر بن حيان أبو الأشهب",
    "translit": "Jaʿfar ibn Ḥayyān Abū al-Ashʿab",
    "render": "জা‘ফর ইবনে হাইয়ান আবুল আশহাব",
    "back": "Ja'far ibn Hayyan Abu al-Ash'ab",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.name.abuuthman": {
    "ar": "أبو عثمان النهدي",
    "translit": "Abū ʿUthmān al-Nahdī",
    "render": "আবু উসমান আন-নাহদী",
    "back": "Abu Uthman al-Nahdi",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.book.zuhdraqaiq": {
    "ar": "الزهد والرقائق",
    "translit": "al-Zuhd wa-al-Raqāʾiq",
    "render": "আয-যুহদ ওয়ার-রাকাইক",
    "back": "al-Zuhd wa-l-Raqa'iq",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.book.musannaf": {
    "ar": "المصنف",
    "translit": "al-Muṣannaf",
    "render": "আল-মুসান্নাফ",
    "back": "al-Musannaf",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.author.ibnmubarak": {
    "ar": "لعبد الله بن المبارك",
    "translit": "ʿAbd Allāh ibn al-Mubārak",
    "render": "আব্দুল্লাহ ইবনুল মুবারক",
    "back": "Abdullah ibn al-Mubarak",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
   "s.author.ibnabishaybah": {
    "ar": "لابن أبي شيبة",
    "translit": "Ibn Abī Shaybah",
-   "render": "ইবনু আবী শাইবাহ",
+   "render": "ইবনে আবী শাইবাহ",
    "back": "Ibn Abi Shaybah",
-   "status": "draft",
-   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
   }
  },
  "templates": {

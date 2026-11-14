@@ -1575,8 +1575,8 @@
    "tr": "Considerei como este assunto começa e de quem provém, e vi que provém de ALLAH. Considerei em quem repousa a sua conclusão, e vi que a sua conclusão repousa em ALLAH. E considerei qual é o seu sustento, e vi que o seu sustento é a súplica.",
    "glossaryTerms": ["topic.dua","w.allah"],
    "backTranslation": "I considered how this matter begins and from whom it comes, and found that it is from Allah. I considered upon whom its completion rests, and found that its completion rests on Allah. And I considered what its mainstay is, and found that its mainstay is supplication.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1595,8 +1595,8 @@
    "tr": "“al-Musannaf”, de Ibn Abi Shaybah, v. 7, p. 179",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1615,8 +1615,8 @@
    "tr": "Ó gente, sede constantes, sede constantes. ALLAH não fixou prazo algum para as obras do crente, exceto a morte.",
    "glossaryTerms": ["topic.mudawama","w.allah"],
    "backTranslation": "O people, keep at it, keep at it. Allah has set no term for a believer's deeds other than death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1635,8 +1635,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 7",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 7",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1645,8 +1645,8 @@
    "tr": "A escuta em silêncio",
    "glossaryTerms": ["topic.insat"],
    "backTranslation": "Listening in silence",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1655,8 +1655,8 @@
    "tr": "Quem fala espera uma provação, e quem escuta em silêncio espera a misericórdia.",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1665,8 @@
    "tr": "Yazid ibn Abi Habib disse",
    "glossaryTerms": ["s.name.yazid","tpl.salafSaid"],
    "backTranslation": "Yazid ibn Abi Habib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,8 +1675,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 18",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 18",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1695,8 +1695,8 @@
    "tr": "Agrada-me ter uma intenção em tudo, até no comer e no dormir.",
    "glossaryTerms": [],
    "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1705,8 +1705,8 @@
    "tr": "Zubayd al-Yami disse",
    "glossaryTerms": ["s.name.zubayd","tpl.salafSaid"],
    "backTranslation": "Zubayd al-Yami said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1715,8 +1715,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 64",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 64",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1725,8 +1725,8 @@
    "tr": "O exame de si mesmo",
    "glossaryTerms": ["topic.muhasabah"],
    "backTranslation": "Holding oneself to account",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1735,8 +1735,8 @@
    "tr": "O servo permanece no bem enquanto souber o que lhe estraga as obras.",
    "glossaryTerms": [],
    "backTranslation": "A servant remains in good so long as he knows what spoils his deeds.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1755,8 +1755,8 @@
    "tr": "“al-Musannaf”, de Ibn Abi Shaybah, v. 19, p. 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1765,8 @@
    "tr": "A veneração de ALLAH",
    "glossaryTerms": ["topic.tazim"],
    "backTranslation": "Revering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1775,8 @@
    "tr": "Que a majestade de ALLAH seja grande em vossos corações, e não O mencioneis em casos como este: quando um de vós diz a um cão “Ó ALLAH, humilha-o”, ou a um burro ou a uma ovelha.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let the majesty of Allah be great in your hearts, and do not mention Him in the like of this: one of you saying to a dog, “O Allah, disgrace it,” or to a donkey or a sheep.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1795,8 +1795,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 71",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 71",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1805,8 +1805,8 @@
    "tr": "A prostração",
    "glossaryTerms": ["topic.sujud"],
    "backTranslation": "Prostration",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1815,8 +1815,8 @@
    "tr": "Não há nada neste mundo por que eu me aflija, exceto a prostração diante de ALLAH.",
    "glossaryTerms": ["topic.sujud","w.dunya"],
    "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1835,8 +1835,8 @@
    "tr": "“al-Musannaf”, de Ibn Abi Shaybah, v. 7, p. 148",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1855,8 +1855,8 @@
    "tr": "Um homem comete um pecado e fica aflito por causa dele até entrar no Paraíso.",
    "glossaryTerms": ["w.jannah"],
    "backTranslation": "A man commits a sin, and it keeps him sorrowful until he enters Paradise.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1875,8 +1875,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 53",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 53",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1895,8 +1895,8 @@
    "tr": "Agarra-te ao que te permanece junto de ALLAH: o que permanece junto de ALLAH permanece junto das pessoas, e o que não permanece junto de ALLAH não permanece junto das pessoas.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Hold to what lasts for you with Allah, for what lasts with Allah lasts with people, and what does not last with Allah does not last with people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1915,8 +1915,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 63",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1935,8 +1935,8 @@
    "tr": "O sustento destas obras são as intenções: um homem alcança com a sua intenção o que não alcança com a sua obra.",
    "glossaryTerms": [],
    "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1945,8 +1945,8 @@
    "tr": "Ja'far ibn Hayyan Abu al-Ash'ab disse",
    "glossaryTerms": ["s.name.jafar","tpl.salafSaid"],
    "backTranslation": "Ja'far ibn Hayyan Abu al-Ash'ab said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1955,8 +1955,8 @@
    "tr": "“al-Zuhd wa-l-Raqa'iq”, de Abdullah ibn al-Mubarak, p. 63",
    "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1965,8 +1965,8 @@
    "tr": "A compreensão da religião (fiqh)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Understanding the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1975,8 +1975,8 @@
    "tr": "O verdadeiro entendido na religião (faqih) é apenas aquele que se desapega deste mundo, tem discernimento na sua religião e é constante na adoração do seu Senhor.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1995,8 +1995,8 @@
    "tr": "“al-Musannaf”, de Ibn Abi Shaybah, v. 19, p. 535",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2005,30 +2005,33 @@
    "tr": "A lembrança de ALLAH",
    "glossaryTerms": ["topic.dhikr"],
    "backTranslation": "Remembering Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
-   "tr": "Eu sei quando o meu Senhor se lembra de mim. Perguntaram-lhe: E como é isso? Respondeu: ALLAH diz: “lembrai-vos de Mim, Eu Me lembrarei de vós” [Al-Baqarah: 152]. Assim, quando me lembro de ALLAH, Ele Se lembra de mim.",
+   "tr": "Eu sei quando o meu Senhor se lembra de mim. Perguntaram-lhe: E como é isso? Respondeu: ALLAH diz: (fadhkuruni adhkurkum) [Al-Baqarah: 152]. Assim, quando me lembro de ALLAH, Ele Se lembra de mim.",
    "glossaryTerms": ["tpl.saidGrade","w.allah"],
-   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “Remember Me; I will remember you” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine",
-   "humanQuotes": [
+   "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, (fadhkuruni adhkurkum) [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
+   "partialAyahQuotes": [
     {
      "kind": "ayah",
      "ref": "2:152",
      "sura": 2,
      "aya": 152,
-     "sourceKey": "portuguese_nasr",
-     "source": "the portuguese_nasr translation of the meanings in our data",
-     "text": "lembrai-vos de Mim, Eu Me lembrarei de vós"
+     "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+     "form": "transliteration",
+     "text": "fadhkuruni adhkurkum",
+     "refText": "[Al-Baqarah: 152]",
+     "source": "data/processed/quran.jsonl (KSU, source أ)",
+     "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
-   ]
+   ],
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
   },
   {
    "id": "salaf-65.sayer",
@@ -2036,8 +2039,8 @@
    "tr": "Abu Uthman al-Nahdi disse",
    "glossaryTerms": ["s.name.abuuthman","tpl.salafSaid"],
    "backTranslation": "Abu Uthman al-Nahdi said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2046,8 +2049,8 @@
    "tr": "“al-Musannaf”, de Ibn Abi Shaybah, v. 7, p. 206",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2056,8 +2059,8 @@
    "tr": "As boas obras",
    "glossaryTerms": ["topic.amalsalih"],
    "backTranslation": "Righteous deeds",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2066,8 +2069,8 @@
    "tr": "Considera o que gostarias de ter contigo na Outra Vida e envia-o adiante hoje; considera o que não gostarias de ter contigo lá e deixa-o hoje.",
    "glossaryTerms": ["w.akhirah"],
    "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2086,8 +2089,8 @@
    "tr": "“al-Musannaf”, de Ibn Abi Shaybah, v. 7, p. 193",
    "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   }
  ]

@@ -111,6 +111,49 @@ function checkRow(lang, set, row, gl, entries, err) {
 /** Letters only, for the «is this a hadith's text» check. */
 const letters = (s) => stripMarks(s).replace(/[إأآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^ء-ي]/g, '')
 
+let quranTextCache = null
+/** The ayah's text in data/processed/quran.jsonl (KSU, source أ), or null. */
+function quranText(sura, aya) {
+  if (!quranTextCache) {
+    quranTextCache = new Map()
+    for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) if (l.trim()) { const r = JSON.parse(l); quranTextCache.set(`${r.sura}:${r.aya}`, r.text) }
+  }
+  return quranTextCache.get(`${sura}:${aya}`) ?? null
+}
+
+/** decisions-1.3 #48 and #62: a saying that quotes part of an ayah gives it neither by a cut of a human translation nor
+ *  by a translation of ours. In a language written in Latin letters: the quoted words in transliteration, in
+ *  parentheses. In any other: the quoted words in Arabic, byte for byte a part of the ayah's text in
+ *  data/processed/quran.jsonl (whole words), inside quotation marks. Either way with its reference in the same
+ *  sentence. The errors of a row's `partialAyahQuotes` ({ sura, aya, ar, form, text, refText }). */
+export function partialAyahQuoteErrors(lang, row, ayahText = quranText) {
+  const out = []
+  const END = /[.!?。！？।۔؟።]/
+  const asciiDigits = (s) => s.replace(/\p{Nd}/gu, (d) => { let cp = d.codePointAt(0), n = 0; while (n < 9 && /\p{Nd}/u.test(String.fromCodePoint(cp - 1))) cp--, n++; return String(n) })
+  const quoted = [...(row.ar ?? '').matchAll(/﴿([^﴾]*)﴾/g)].map((m) => letters(m[1]))
+  for (const q of row.partialAyahQuotes ?? []) {
+    const ayah = ayahText(q.sura, q.aya) ?? ''
+    const at = q.ar ? ayah.indexOf(q.ar) : -1
+    const edge = (i) => i < 0 || i >= ayah.length || /\s/.test(ayah[i])
+    if (at < 0 || q.ar.length >= ayah.length || !edge(at - 1) || !edge(at + q.ar.length)) out.push(`«${q.ar}» is not a part of ${q.sura}:${q.aya} in data/processed/quran.jsonl, whole words, byte for byte`)
+    if (!quoted.includes(letters(q.ar ?? ''))) out.push(`«${q.ar}» is not the ayah the Arabic quotes`)
+    const arabic = NON_LATIN.has(lang)
+    if (q.form !== (arabic ? 'arabic' : 'transliteration')) out.push(`the quoted words of ${q.sura}:${q.aya} are ${arabic ? 'in Arabic' : 'in transliteration'} in ${lang} (form ${q.form})`)
+    if (!arabic && !/^[A-Za-z][A-Za-z' -]*$/.test(q.text ?? '')) out.push(`the transliteration of ${q.sura}:${q.aya} is not in plain Latin letters`)
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    const m = arabic ? new RegExp(`[“”«»"„「『]${esc(q.ar ?? '')}[“”«»"」』]`).exec(row.tr) : new RegExp(esc(`(${q.text})`)).exec(row.tr)
+    if (!m) {
+      out.push(arabic ? `the Arabic of ${q.sura}:${q.aya} is not in the translation inside quotation marks` : `(${q.text}) is not in the translation`)
+      continue
+    }
+    const from = row.tr.slice(0, m.index).search(new RegExp(`${END.source}[^${END.source.slice(1, -1)}]*$`))
+    const tail = row.tr.slice(m.index + m[0].length).search(END)
+    const sentence = row.tr.slice(from < 0 ? 0 : from + 1, tail < 0 ? row.tr.length : m.index + m[0].length + tail)
+    if (!q.refText || !sentence.includes(q.refText) || !asciiDigits(q.refText).includes(String(q.aya))) out.push(`the reference of ${q.sura}:${q.aya} is not in the sentence of its quoted words`)
+  }
+  return out
+}
+
 export async function check({ quiet = false, only = null } = {}) {
   const errors = []
   const err = (m) => errors.push(m)
@@ -215,7 +258,8 @@ export async function check({ quiet = false, only = null } = {}) {
           if (!row.tr.includes(q.text)) err(`${lang} set 2 ${row.id}: the human translation of ${q.ref} is not in the translation`)
           if (!humanMeaning(lang, q).includes(q.text)) err(`${lang} set 2 ${row.id}: «${q.text.slice(0, 40)}» is not in ${q.source} ${q.ref} in our data`)
         }
-        if (/﴿/.test(row.ar) && !(row.humanQuotes ?? []).some((q) => q.kind === 'ayah') && !(row.arabicKeptQuotes ?? []).length) err(`${lang} set 2 ${row.id}: a quoted ayah with no human translation and not kept in Arabic`)
+        if (/﴿/.test(row.ar) && !(row.humanQuotes ?? []).some((q) => q.kind === 'ayah') && !(row.arabicKeptQuotes ?? []).length && !(row.partialAyahQuotes ?? []).length) err(`${lang} set 2 ${row.id}: a quoted ayah with no human translation and not kept in Arabic`)
+        for (const e of partialAyahQuoteErrors(lang, row)) err(`${lang} set 2 ${row.id}: ${e}`)
         for (const q of row.arabicKeptQuotes ?? []) if (!row.tr.includes(q)) err(`${lang} set 2 ${row.id}: the quote kept in Arabic is not there`)
         // 6. not a hadith's text
         if (row.id.endsWith('.text') || row.id.endsWith('.explain')) {
