@@ -651,7 +651,11 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // The ayah in the Complex's «KFGQPC HAFS Uthmanic Script» (Ver13), source (أ)'s text as it is, its number in the
     // face's end-of-ayah ornament on its last part, as the seven designs drawn from the art write it (add-on 0072-add114:
     // Amiri, which these three drew it in, displaced its marks and dotted its final yeh); its place, then its source.
-    add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
+    // Where the reader has its page's font (add-on 0072-add167, ./page-face.ts): the ayah whole on its card, in its own
+    // glyphs from the reader's page data, the print's end mark with them; a cut ayah stays in the Complex's face.
+    const g = b.glyphs && p.parts === 1 && p.text.trim() === b.text.trim() ? b.glyphs : null
+    if (g) add('lines', g.text, `400 ${px(d.big, 'body')}px '${g.family}'`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
+    else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
     const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
     if (d.style === 'geometry') add('chip', place, line(place, d.ref * 0.93, 'source', true), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
@@ -1554,7 +1558,7 @@ function drawRowsIll(ctx: CanvasRenderingContext2D, rows: Row[], y: number, d: S
         put('part', r.tag, x0, y + r.lh / 2, r.tagFont, 'left', 'rtl')
       } else {
         const x = d.center ? (d.box.x0 + d.box.x1) / 2 : r.dir === 'rtl' ? d.box.x1 : d.box.x0
-        put(r.kind === 'lines' && /Cards Hafs/.test(r.font) ? 'ayah' : role, l, x, y + r.lh / 2, r.font, d.center ? 'center' : r.dir === 'rtl' ? 'right' : 'left', r.dir)
+        put(r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font) ? 'ayah' : role, l, x, y + r.lh / 2, r.font, d.center ? 'center' : r.dir === 'rtl' ? 'right' : 'left', r.dir)
       }
       y += r.lh
     }

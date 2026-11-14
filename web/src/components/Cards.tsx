@@ -10,7 +10,10 @@ import { ReviewedBox } from '../trust/ReviewedBox'
 import { HowFoundButton } from '../trust/HowFound'
 import { ShurutNote } from '../trust/ShurutNote'
 import { isShurutPassage } from '../trust/shurut'
-import { arabicDigits, ayahOf, displayRef, suraTitle } from '../quran/format'
+import { arabicDigits, ayahOf, displayRef, fmt, numFmt, suraTitle } from '../quran/format'
+import { AyahMushaf } from '../quran/mushaf-ayah/MushafAyah'
+import { HOME } from '../v2/home/strings'
+import { SURA_AYAT } from '../v2/reading/meta'
 import { Mkp, MushafFrame } from './Ornaments'
 import { AyahEnd } from '../quran/AyahEnd'
 import { ReaderLink } from '../quran/QuranIndex'
@@ -34,6 +37,12 @@ import { answerDeck } from '../v2/cards/decks'
 import type { Deck } from '../v2/cards/model'
 import { getHadith } from '../v2/hadith/api'
 import { MoreHelp } from '../v2/answer/MoreHelp'
+
+/** The sura and ayah of an ayah's id («quran:14:37»), or null. */
+const ayahPos = (id: string): [number, number] | null => {
+  const m = id.match(/^quran:(\d{1,3}):(\d{1,3})$/)
+  return m ? [Number(m[1]), Number(m[2])] : null
+}
 
 // Right-to-left scripts an answer may come back in (any language can be asked).
 const RTL_LANGS = new Set(['ar', 'ur', 'fa', 'he', 'yi', 'ps', 'sd', 'ug', 'dv', 'ckb'])
@@ -122,6 +131,7 @@ async function answerCards(res: AnswerResponse, question: string, lang: string, 
 
 export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowFound }: AnswerProps) {
   const { t, lang, content } = useI18n()
+  const num = numFmt(lang)
   const [cards, setCards] = useState<Promise<Deck> | null>(null)
   const a = ANSWER[lang]
   const [copied, setCopied] = useState(false)
@@ -249,7 +259,7 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                 {/* A HadeethEnc hadith's grade is in its box under the text, as its badge (reply 0048). */}
                 {q.grade && !q.hadith && <span className="small">{q.grade}</span>}
                 <MushafFrame
-                  title={q.kind === 'ayah' ? suraTitle(q.ref) : undefined}
+                  title={undefined}
                   ayah={q.kind === 'ayah' ? q.id : undefined}
                   meaning={
                     q.kind === 'ayah' && showEnglish
@@ -263,6 +273,23 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                 >
                   {q.hadith ? (
                     <HadithText text={q.text} />
+                  ) : q.kind === 'ayah' && ayahPos(q.id) ? (
+                    // As its page of the Madinah mushaf (add-on 0072-add167): the sura's frame with its order and count in
+                    // place of the cartouche on the frame's edge, and the ayah in its page's font where the reader has
+                    // it, else the Complex's text in its Hafs font; the screen reader reads the text it read before.
+                    <AyahMushaf
+                      sura={ayahPos(q.id)![0]}
+                      aya={ayahPos(q.id)![1]}
+                      id={q.id}
+                      fallback={q.text}
+                      srText={q.text}
+                      complexSource
+                      className="sacred"
+                      mark={(n) => <Mkp n={n} size={30} />}
+                      label={suraTitle(q.ref)}
+                      order={fmt(HOME[lang].suraOrder, { n: num(ayahPos(q.id)![0]) })}
+                      count={fmt(t.ayatCount, { n: num(SURA_AYAT[ayahPos(q.id)![0]] ?? 0) })}
+                    />
                   ) : (
                     <p className="sacred" lang="ar" dir="rtl">
                       {q.kind === 'ayah' ? (

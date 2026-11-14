@@ -138,7 +138,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/v2/home/strings.ts#HOME/suraOrder"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2152,6 +2153,7 @@
   "tafsir": "Tafsir",
   "listen": "Nghe",
   "ayahPage": "Trang câu Kinh: {ref}",
+  "suraOrder": "Surah {n}",
   "hadithPage": "Trang Hadith",
   "starterSub": "Lộ trình bắt đầu · mười bước",
   "starterTitle": "Mới đến với Islam?\nBắt đầu tại đây",
@@ -2825,6 +2827,8 @@
   "agreedUpon": "Do Al-Bukhari và Muslim ghi",
   "partOthers": "Những hadith khác trong đó",
   "othersNote": "Mỗi hadith với mức độ như Bách khoa toàn thư ghi, và người đã đánh giá.",
+  "ibnRajab41": "Ibn Rajab về mức độ của nó, trong Jami‘ al-‘Ulum wal-Hikam",
+  "ibnRajabTimes": "Ibn Rajab, trong Lata’if al-Ma‘arif, về việc đọc nhiều hơn vào những thời điểm ân phúc",
   "hideText": "Ẩn văn bản",
   "showText": "Hiện văn bản",
   "addReview": "Thêm vào phần ôn của tôi",

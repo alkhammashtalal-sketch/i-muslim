@@ -1,8 +1,9 @@
-// «أحاديث للحفظ: من الأربعين النووية» (board D6; add-ons 0072-add154 §٤, 0072-add163 §٢.4): the hadiths of the Forty
-// found in our data (HadeethEnc), in two parts: the comprehensive hadiths of the two Sahihs, agreed upon (both al-Bukhari's
-// and Muslim's numbers in their references), then the others, each with its grade as written and who graded it
-// («قال النووي: حديث حسن»). No weak hadith; «حتى يكون هواه تبعًا» stays out of the plan until Ibn Rajab's words are
-// copied from a fixed source. The rest of the Forty waits for the coordinator's file (./hadiths.ts `pending`).
+// «أحاديث للحفظ: من الأربعين النووية» (board D6; add-ons 0072-add154 §٤, 0072-add163 §٢.4, 0072-add165 §١; decision 44
+// of 1.3): the 42 of the Forty, all from HadeethEnc, in two parts, each in the Forty's order: the comprehensive hadiths
+// of the two Sahihs, agreed upon (both al-Bukhari's and Muslim's numbers in their references), then the others, each
+// with its grade as written and who graded it («قال النووي: حديث حسن») and HadeethEnc's translation of its title. No
+// weak hadith. Hadith 41 («حتى يكون هواه تبعًا») with Ibn Rajab's words on its grade, from «جامع العلوم والحكم» with
+// the page's link (add-on 0072-add163 §٢.5; ./pending.ts).
 // Each hadith: its text hidden or shown, added to the reader's review (FSRS), and opened in the app.
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
@@ -15,6 +16,7 @@ import { fill, num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
 import { addHadith, inReview, isDue, rateHadith, useFortyCards } from './forty-store'
 import { loadForty, trFor, type FortyItem } from './hadiths'
+import { PENDING } from './pending'
 import { sahihLine } from './sahih'
 import { WIRD_PLAN } from './strings-plan'
 import './wird.css'
@@ -29,6 +31,7 @@ function Item({ h }: { h: FortyItem }) {
   const t = trFor(h.tr, lang)
   const sahih = sahihLine(h, lang)
   const due = isDue(h.id)
+  const rajab = h.id === PENDING.hadith41.id ? PENDING.hadith41.ibnRajab : null
   const labels: Record<number, string> = { 1: m.again, 2: m.hard, 3: m.good, 4: m.easy }
   return (
     <li className="wd-forty-item" data-hadith={h.id} data-part={h.part}>
@@ -55,6 +58,8 @@ function Item({ h }: { h: FortyItem }) {
             </span>
           )}
           {sahih && <span className="dt-muted">{sahih}</span>}
+          {/* hadith 41: its grade as HadeethEnc writes it, and Ibn Rajab's view of it named here, his words in the body */}
+          {rajab && <span className="dt-muted">{P.ibnRajab41}</span>}
           {due && <span className="wd-due">{P.dueToday}</span>}
         </span>
       </button>
@@ -84,6 +89,20 @@ function Item({ h }: { h: FortyItem }) {
                 </button>
               ))}
             </div>
+          )}
+          {rajab && (
+            <figure className="dt-hadith wd-ibn-rajab" data-testid="forty-ibn-rajab">
+              <figcaption className="dt-row-sub">{P.ibnRajab41}</figcaption>
+              <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
+                {rajab.text}
+              </blockquote>
+              <a className="dt-source" href={rajab.url} target="_blank" rel="noopener noreferrer">
+                <span className="dt-source-text" lang="ar" dir="rtl">
+                  {rajab.author} · {rajab.book} {rajab.volume ? `${num(rajab.volume, 'ar')}/` : ''}
+                  {num(rajab.page, 'ar')}
+                </span>
+              </a>
+            </figure>
           )}
           <a
             className="dt-source"

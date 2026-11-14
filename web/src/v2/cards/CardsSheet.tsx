@@ -8,6 +8,7 @@
 // is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
 // is shown with that line and not taken; the set is drawn in the first design that holds it.
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { withPageFaces } from './page-face'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { isNative } from '../../native/platform'
@@ -28,11 +29,12 @@ export const appNameOn = (lang: string) => APP_NAME_ON_IMAGE[lang as keyof typeo
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
-/** «حجم الخط في الكروت» and «خط الأردو» (add-on 0072-add163 §٤), kept the same way (without them: «عادي», «نستعليق»). */
+/** «حجم الخط في الكروت» and «خط الأردو» (add-ons 0072-add163 §٤, 0072-add165 §٣), kept the same way (without them:
+ *  «عادي», «نسخ»). */
 const SIZE_KEY = 'muslim.cards.size.v1'
 const URDU_KEY = 'muslim.cards.urdu.v1'
 const SIZES_OF: FontSize[] = ['normal', 'large', 'larger']
-const URDU_OF: UrduFace[] = ['nastaliq', 'naskh']
+const URDU_OF: UrduFace[] = ['naskh', 'nastaliq']
 function saved<T extends string>(key: string, all: T[], fallback: T): T {
   try {
     const v = deviceStorage.getItem(key)
@@ -128,7 +130,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     if (!open) return
     let alive = true
     setPreview(null)
-    void Promise.resolve(given).then(async (d) => {
+    void Promise.resolve(given).then(async (g) => {
+      // its ayat in their pages' font where the reader has it (add-on 0072-add167), not waited for long
+      const d = g ? await withPageFaces(g) : g
       if (!alive) return
       setDeck(d ?? null)
       if (!d) return
@@ -436,8 +440,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
                 value={urdu}
                 onChange={setUrdu}
                 options={[
-                  { value: 'nastaliq', label: s.urduNastaliq },
                   { value: 'naskh', label: s.urduNaskh },
+                  { value: 'nastaliq', label: s.urduNastaliq },
                 ]}
               />
             </div>

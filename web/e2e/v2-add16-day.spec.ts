@@ -32,8 +32,17 @@ async function stubToday(page: Page, lang: string, none = false) {
   await page.route('**/api/today*', (r) => r.fulfill({ json: { day: '2026-10-13', hadith: h } }))
 }
 
-/** D1's text of an ayah, as /api/passage serves it. */
-const passageText = async (page: Page, id: string) => ((await (await page.request.get(`/api/passage/${id}`)).json()) as { text: string }).text
+/** The text the card draws for an ayah (add-on 0072-add167): the King Fahd Complex's Uthmanic text where the server
+ *  has its file (web/public/uthmani/hafs.json, built from data/raw), else D1's, as /api/passage serves it. */
+const passageText = async (page: Page, id: string) => {
+  const [, s, a] = id.split(':').map(Number)
+  const r = await page.request.get('/uthmani/hafs.json')
+  if (r.ok() && /json/.test(r.headers()['content-type'] ?? '')) {
+    const x = ((await r.json()) as { suras: { ayat: { words: string[]; hizb?: boolean }[] }[] }).suras[s - 1].ayat[a - 1]
+    return (x.hizb ? '۞ ' : '') + x.words.join(' ')
+  }
+  return ((await (await page.request.get(`/api/passage/${id}`)).json()) as { text: string }).text
+}
 
 /** The ayah as its card shows it (reply 0071 §3: the date, «آية اليوم» and «حديث اليوم», three cards). The ayah is never
  *  cut (reply 0031-add16 §1, CLAUDE.md §3 rule 4): no line clamp (which drops the last letters of its last line for its
@@ -99,12 +108,12 @@ test.describe('the ayah of the day (reply 0031-add16 §1)', () => {
     page.on('request', (r) => /mp3quran\.net/.test(r.url()) && media.push(r.url()))
     const i = at('quran:2:32')
     const { card, hadith } = await open(page, 'ar', i)
-    const passage = (await (await page.request.get('/api/passage/quran:2:32')).json()) as { text: string }
+    const passage = { text: await passageText(page, 'quran:2:32') }
     await expect(card.locator('.dc-title')).toHaveText('آية اليوم')
     await expect(hadith.locator('.dc-title')).toHaveText('حديث اليوم')
     const ayah = card.locator('.dc-ayah')
     await expect(ayah).toHaveAttribute('data-ayah', DAILY.ayat[i].id)
-    // The text is D1's, verbatim (the ayah-end mark after it is ornament).
+    // The text is the Complex's (or D1's where its file is not served), verbatim (the ayah-end mark after it is ornament).
     expect(await ayah.textContent()).toContain(passage.text.split(' ').slice(0, 4).join(' '))
     await expect(card.locator('.dc-ref')).toHaveText('البقرة · ٣٢ · مدنية')
     // «التفسير», and the one listen button under the ayah (add-on 0072-add14); nothing from mp3quran before a press.

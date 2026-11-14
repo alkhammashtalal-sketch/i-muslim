@@ -202,7 +202,11 @@ test.describe('reply 0071 §3: the day in three cards (the prototype)', () => {
   })
 
   test('the ayah card: the ayah whole, the largest text in its card; its links and its two buttons as before', async ({ page }) => {
-    const want = ((await (await page.request.get(`/api/passage/${AYAH}`)).json()) as { text: string }).text
+    // The Complex's Uthmanic text where the server has its file (add-on 0072-add167), else D1's.
+    const hafs = await page.request.get('/uthmani/hafs.json')
+    const [, su, ay] = AYAH.split(':').map(Number)
+    const x = hafs.ok() && /json/.test(hafs.headers()['content-type'] ?? '') ? ((await hafs.json()) as { suras: { ayat: { words: string[]; hizb?: boolean }[] }[] }).suras[su - 1].ayat[ay - 1] : null
+    const want = x ? (x.hizb ? '۞ ' : '') + x.words.join(' ') : ((await (await page.request.get(`/api/passage/${AYAH}`)).json()) as { text: string }).text
     const card = page.locator('.dc-ayah-card')
     const r = await card.evaluate((el) => {
       const a = el.querySelector<HTMLElement>('.dc-ayah')!

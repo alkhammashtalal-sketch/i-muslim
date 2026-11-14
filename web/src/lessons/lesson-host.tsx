@@ -19,6 +19,7 @@ import { quranEncUrl } from '../quran/meaning-credit'
 import { langEntry } from '../../../shared/langs'
 import { hasRoute } from './registry'
 import { ListenAyah, ListenText } from '../listen/Listen'
+import { MushafAyah } from '../quran/mushaf-ayah/MushafAyah'
 import type { SpeakGuard, SpeakRole } from '../listen/guard'
 import { LESSONS } from './registry'
 import { CardsSheet } from '../v2/cards/LazyCardsSheet'
@@ -50,6 +51,9 @@ export type MountOptions = {
   /** The app's listen button (add-on 0072-add14) in an element the lesson places under the text: the app draws it there.
    *  Absent on the review page. */
   listen?: (spec: ListenSpec) => HTMLElement
+  /** An ayah drawn as its page of the Madinah mushaf (add-on 0072-add167), into an element the app gives; the lesson
+   *  keeps its own text beside it for the screen reader, the texts' check and the cards. */
+  mushaf?: (spec: MushafSpec) => HTMLElement
   /** «اصنع كروت» (add-on 0072-add30 §1): an element at the foot of each step's card where the app draws its two buttons
    *  (this step, and the whole lesson). Absent on the review page. */
   cards?: (spec: CardsSpec) => HTMLElement
@@ -66,6 +70,8 @@ export type ListenSpec =
   | { kind: 'ayah'; id: string; meaning?: { text: string; lang: string; ayah?: string } | null }
   | { kind: 'speak'; text: string; lang: string; role: SpeakRole; guard?: SpeakGuard }
 export type CardsSpec = { kind: 'step'; step: number; count: number }
+/** An ayah by its place, and the lesson's own text of it (source أ) for a device without the Complex's file. */
+export type MushafSpec = { sura: number; aya: number; id: string; text: string }
 export type ReaderLangOpts = {
   data: LessonLangData
   tag: string
@@ -133,6 +139,7 @@ async function fetchTranslit(sura: number): Promise<Record<string, string> | nul
 
 type Slot = { n: number; el: HTMLElement; spec: ListenSpec }
 type CardSlot = { n: number; el: HTMLElement; spec: CardsSpec }
+type MushafSlot = { n: number; el: HTMLElement; spec: MushafSpec }
 
 /** The two buttons at a step's foot: this step's cards, and the whole lesson's. */
 function CardsButtons({ onStep, onWhole, lang }: { onStep: () => void; onWhole: () => void; lang: Lang }) {
@@ -149,6 +156,23 @@ function CardsButtons({ onStep, onWhole, lang }: { onStep: () => void; onWhole: 
 
 /** Our server's JSON at a URL made by api(…), or null; for a lesson's own data (the prayers' definitions). */
 export const getOurs = (url: string) => getJson(url)
+
+/** The lessons' own end-of-ayah mark (the lesson pages' ayahMark: eight lobes around the number), so an ayah drawn by the
+ *  app inside a lesson keeps the lesson's look (add-on 0072-add167). */
+const lessonMark = (n: string) => (
+  <span className="mark" aria-hidden="true">
+    <svg viewBox="0 0 32 32">
+      <g fill="none" stroke="var(--gold-dark)" strokeWidth="1.3">
+        <rect x="7" y="7" width="18" height="18" rx="2" />
+        <rect x="7" y="7" width="18" height="18" rx="2" transform="rotate(45 16 16)" />
+      </g>
+      <circle cx="16" cy="16" r="7.2" fill="var(--soft-box)" stroke="var(--gold)" strokeWidth="0.9" />
+      <text x="16" y="20" textAnchor="middle">
+        {n}
+      </text>
+    </svg>
+  </span>
+)
 
 export function LessonHost({
   id,
@@ -182,6 +206,19 @@ export function LessonHost({
     queueMicrotask(() => {
       const add = fresh.current.splice(0)
       setSlots((prev) => (add.length || prev.some((x) => !x.el.isConnected) ? [...prev, ...add].filter((x) => x.el.isConnected) : prev))
+    })
+    return el
+  }, [])
+  // The ayat as their pages of the Madinah mushaf (add-on 0072-add167), drawn by the app as the listen slots.
+  const [mushafSlots, setMushafSlots] = useState<MushafSlot[]>([])
+  const freshMushaf = useRef<MushafSlot[]>([])
+  const mushaf = useCallback((spec: MushafSpec) => {
+    const el = document.createElement('span')
+    el.className = 'lsn-mushaf'
+    freshMushaf.current.push({ n: ++count.current, el, spec })
+    queueMicrotask(() => {
+      const add = freshMushaf.current.splice(0)
+      setMushafSlots((prev) => (add.length || prev.some((x) => !x.el.isConnected) ? [...prev, ...add].filter((x) => x.el.isConnected) : prev))
     })
     return el
   }, [])
@@ -256,6 +293,7 @@ export function LessonHost({
       fetchAyah,
       fetchMeaning,
       listen,
+      mushaf,
       cards,
       ...more,
     })
@@ -272,14 +310,18 @@ export function LessonHost({
       mounted.current = null
       setSlots([])
       setCardSlots([])
+      setMushafSlots([])
     }
-  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, cards, more, onMounted])
+  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, more, onMounted])
   // the page's stylesheet is scoped to #lsn-<id> (scripts/lessons/build.mjs): an id, so the app's classes do not reach in
   return (
     <div className="lsn-frame">
       <div ref={ref} id={`lsn-${id}`} className="lsn" data-lesson={id} />
       {slots.map((x) =>
         createPortal(x.spec.kind === 'ayah' ? <ListenAyah id={x.spec.id} meaning={x.spec.meaning} /> : <ListenText text={x.spec.text} lang={x.spec.lang} role={x.spec.role} guard={x.spec.guard} />, x.el, String(x.n)),
+      )}
+      {mushafSlots.map((x) =>
+        createPortal(<MushafAyah sura={x.spec.sura} aya={x.spec.aya} id={x.spec.id} fallback={x.spec.text} srHidden as="span" className="lsn-ayah" mark={lessonMark} complexSource />, x.el, `m${x.n}`),
       )}
       {cardSlots.map((x) => createPortal(<CardsButtons lang={lang} onStep={() => openStep(x.el)} onWhole={openWhole} />, x.el, `c${x.n}`))}
       <CardsSheet open={!!deck} onClose={() => setDeck(null)} deck={deck} />

@@ -32,6 +32,9 @@ export type HomeStrings = {
   tafsir: string
   listen: string
   ayahPage: string
+  /** The sura's place in the mushaf under its frame on «آية اليوم» (add-on 0072-add167): «ترتيبها {n}» in Arabic, the
+   *  language's own «Surah {n}» elsewhere (the same words as the reader's sura number). */
+  suraOrder: string
   hadithPage: string
   starterSub: string
   starterTitle: string
@@ -51,6 +54,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'التفسير',
     listen: 'استمع',
     ayahPage: 'صفحة الآية: {ref}',
+    suraOrder: 'ترتيبها {n}',
     hadithPage: 'صفحة الحديث',
     starterSub: 'مسار البداية · عشر خطوات',
     starterTitle: 'جديد على الإسلام؟\nابدأ من هنا',
@@ -87,6 +91,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'Tafsir',
     listen: 'Listen',
     ayahPage: 'Ayah page: {ref}',
+    suraOrder: 'Surah {n}',
     hadithPage: 'Hadith page',
     starterSub: 'Starting path · ten steps',
     starterTitle: 'New to Islam?\nStart here',
@@ -123,6 +128,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'تفسیر',
     listen: 'سنیں',
     ayahPage: 'آیت کا صفحہ: {ref}',
+    suraOrder: 'سورت {n}',
     hadithPage: 'حدیث کا صفحہ',
     starterSub: 'آغاز کا راستہ · دس قدم',
     starterTitle: 'اسلام میں نئے ہیں؟\nیہاں سے شروع کریں',
@@ -159,6 +165,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'Tafsir',
     listen: 'Dengarkan',
     ayahPage: 'Halaman ayat: {ref}',
+    suraOrder: 'Surah {n}',
     hadithPage: 'Halaman hadis',
     starterSub: 'Jalur awal · sepuluh langkah',
     starterTitle: 'Baru mengenal Islam?\nMulai di sini',
@@ -195,6 +202,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'Tafsir',
     listen: 'Dengar',
     ayahPage: 'Halaman ayat: {ref}',
+    suraOrder: 'Surah {n}',
     hadithPage: 'Halaman hadis',
     starterSub: 'Laluan permulaan · sepuluh langkah',
     starterTitle: 'Baru mengenali Islam?\nMula di sini',
@@ -231,6 +239,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'Tefsir',
     listen: 'Dinle',
     ayahPage: 'Ayet sayfası: {ref}',
+    suraOrder: '{n}. sure',
     hadithPage: 'Hadis sayfası',
     starterSub: 'Başlangıç yolu · on adım',
     starterTitle: 'İslam’da yeni misiniz?\nBuradan başlayın',
@@ -267,6 +276,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'Tafsir',
     listen: 'Écouter',
     ayahPage: 'Page du verset : {ref}',
+    suraOrder: 'Sourate {n}',
     hadithPage: 'Page du hadith',
     starterSub: 'Parcours de départ · dix étapes',
     starterTitle: 'Nouveau dans l’islam ?\nCommencez ici',
@@ -303,6 +313,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'Tafsir',
     listen: 'Escuchar',
     ayahPage: 'Página de la aleya: {ref}',
+    suraOrder: 'Sura {n}',
     hadithPage: 'Página del hadiz',
     starterSub: 'Camino de inicio · diez pasos',
     starterTitle: '¿Nuevo en el islam?\nEmpieza aquí',
@@ -339,6 +350,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'তাফসীর',
     listen: 'শুনুন',
     ayahPage: 'আয়াতের পাতা: {ref}',
+    suraOrder: 'সূরা {n}',
     hadithPage: 'হাদীসের পাতা',
     starterSub: 'শুরুর পথ · দশটি ধাপ',
     starterTitle: 'ইসলামে নতুন?\nএখান থেকে শুরু করুন',
@@ -375,6 +387,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     tafsir: 'तफ़सीर',
     listen: 'सुनें',
     ayahPage: 'आयत का पृष्ठ: {ref}',
+    suraOrder: 'सूरह {n}',
     hadithPage: 'हदीस का पृष्ठ',
     starterSub: 'शुरुआत का रास्ता · दस क़दम',
     starterTitle: 'इस्लाम में नए हैं?\nयहाँ से शुरू करें',

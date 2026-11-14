@@ -126,6 +126,10 @@ const RLO = opts.lang === 'en' ? opts.readerLang ?? null : null
 const RL = createReaderLang({ langData: RLO?.data ?? null, fetchHadith: opts.fetchHadith, fetchMeaning: opts.fetchMeaning ?? (async () => null) })
 const RV = RLO ? readerLangViews({ RL, h, tag: RLO.tag, dir: RLO.dir, labels: RLO.labels, creditUrl: RLO.creditUrl, listen: null }) : null
 const need = (x) => needBoth(TX.need(x), RL.need(x))
+// the ayah as its page of the Madinah mushaf, drawn by the app into an element it gives (../lesson-host.tsx; add-on
+// 0072-add167); the lesson's own text stays beside it out of sight, for the screen reader, the texts' check and the cards
+const mushaf = (A) => { const g = TX.ayah(A.id, 'text'); return opts.mushaf && !offscreen && g && g.s === 'ok' ? opts.mushaf({ sura: A.sura, aya: A.aya, id: A.id, text: g.text }) : null }
+const withMushaf = (A, el, tag = 'div') => { const m = el ? mushaf(A) : null; return m ? [m, h(tag, { class: 'sr-only' }, el)] : [el] }
 const arOf = (id) => { const g = TX.hadith(id, 'ar', 'hadeeth'); return g.s === 'ok' ? g.text : '' }
 // a hadith's translation in the reader's language, whole, once in the step (or FALLBACK: the English of today)
 const rlHadith = (id, o = {}) => (RV ? RV.hadith(id, T[state.lang], DATA.hadith[id], { arText: arOf(id), ...o }) : FALLBACK)
@@ -654,6 +658,7 @@ function quranBlock(say, withAudio) {
   for (const A of ayat) {
     if (TX.ayah(A.id, 'text').s === 'none') continue // no text from the server: the tafsir's source line has the link
     const kids = [h('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, ayahPart(A, 'text', 'span', {}), '⁠', ayahMark(A.aya))]
+    kids.splice(0, 1, ...withMushaf(A, kids[0], 'span')) // as its page of the Madinah mushaf (add-on 0072-add167)
     // al-Fatiha's transliteration under its ayah, as Quran Foundation gives it through our server (add-on 0071-add14 §4)
     if (A.translit) kids.push(h('span', { class: 'translit' }, h('span', { class: 'tl-label', text: t.translitH }),
       h('span', { class: 'tl-text', lang: 'en', dir: 'ltr', 'data-ref': A.id, 'data-field': 'translit', 'data-kind': 'full', text: A.translit })))
