@@ -187,6 +187,52 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
   })
 })
 
+describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes in «…» or "…" with no reference, or names with no mark', () => {
+  // a made-up ayah and a made-up Muyassar-like text quoting four of its words (not source texts)
+  const AYAH_D = 'قَالَ إِنَّهُ نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ وَحْدَهُ'
+  const WORDS = 'نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ'
+  const ar = 'فقالت: إنه مبدوء بـ "نص آية مصطنع للاختبار" فاعلموا.'
+  const plain = 'وقال لهم: نص آية مصطنع للاختبار، فسمعوا.'
+  const ctxD = (lang: string, src: string) => ({ ...ctxFor(lang, { 'quran:1:1': src }), ayah: () => ({ ar: AYAH_D, en: null }), ayahText: (ref: string) => (ref === '9:9' ? AYAH_D : null) })
+  const urBack = ['Then she said: it begins with "[the ayah\'s Arabic words, kept as they are]", so know it.']
+  const ur = (words: string) => [`تو اس نے کہا: یہ "${words}" سے شروع ہوتا ہے، تو جان لو۔`]
+  const msBack = ['Then she said: it begins with (nassu ayatin mustana\'in lil-ikhtibar), so know it.']
+  const ms = ['Lalu dia berkata: Ia dimulakan dengan (nassu ayatin mustana\'in lil-ikhtibar), maka ketahuilah.']
+
+  it('passes such a quote when partialQuotes names the ayah: the ayah’s Arabic bytes in Urdu, a transliteration in parentheses in Malay', async () => {
+    expect(await errorsOf(row('ur', 'quran:1:1', ar, ur(WORDS), urBack, { partialQuotes: ['9:9'] }), 'ur', ctxD('ur', ar))).toEqual([])
+    expect(await errorsOf(row('ms', 'quran:1:1', ar, ms, msBack, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).toEqual([])
+  })
+
+  it('refuses the same span without the declaration: the four-word rule stands, a quotation mark does not hide the words', async () => {
+    expect((await errorsOf(row('ur', 'quran:1:1', ar, ur(WORDS), urBack), 'ur', ctxD('ur', ar))).join()).toMatch(/copies_protected_text/)
+  })
+
+  it('refuses Urdu that spells the words in its own letters, not the ayah’s bytes; and Malay without the transliteration in parentheses', async () => {
+    expect((await errorsOf(row('ur', 'quran:1:1', ar, ur('نص آیت مصطنع للاختبار'), urBack, { partialQuotes: ['9:9'] }), 'ur', ctxD('ur', ar))).join()).toMatch(/byte for byte/)
+    expect((await errorsOf(row('ur', 'quran:1:1', ar, ur(WORDS.replace('نَصُّ', 'نَصِّ')), urBack, { partialQuotes: ['9:9'] }), 'ur', ctxD('ur', ar))).join()).toMatch(/byte for byte/)
+    const noParens = ['Lalu dia berkata: Ia dimulakan dengan teks ayat yang direka untuk ujian, maka ketahuilah.']
+    expect((await errorsOf(row('ms', 'quran:1:1', ar, noParens, ['Then she said: it begins with a text of an ayah made up for a test, so know it.'], { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).join()).toMatch(/in parentheses, in transliteration/)
+  })
+
+  it('refuses a declaration whose span is not whole words of the named ayah, or names another ayah', async () => {
+    const other = 'فقالت: إنه مبدوء بـ "نص آخر مصطنع" فاعلموا.'
+    expect((await errorsOf(row('ms', 'quran:1:1', other, ms, msBack, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', other))).join()).toMatch(/strict part of that ayah/)
+    expect((await errorsOf(row('ms', 'quran:1:1', ar, ms, msBack, { partialQuotes: ['9:8'] }), 'ms', ctxD('ms', ar))).join()).toMatch(/names no ayah/)
+  })
+
+  it('takes { ref, ar } for the ayah’s words the Muyassar gives with no mark: ar must be its own words byte for byte, whole words', async () => {
+    const msPlain = ['Dan dia berkata kepada mereka: (nassu ayatin mustana\'in lil-ikhtibar), lalu mereka mendengar.']
+    const back = ['And he said to them: (nassu ayatin mustana\'in lil-ikhtibar), and they heard.']
+    const c = ctxD('ms', plain)
+    expect(await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: [{ ref: '9:9', ar: 'نص آية مصطنع للاختبار' }] }), 'ms', c)).toEqual([])
+    // "S:A" alone finds no marked span here
+    expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: ['9:9'] }), 'ms', c)).join()).toMatch(/strict part of that ayah/)
+    expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: [{ ref: '9:9', ar: 'نص آية مصطنع للتجربة' }] }), 'ms', c)).join()).toMatch(/not the Muyassar's own words/)
+    expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: [{ ref: '9:9', ar: 'وقال لهم' }] }), 'ms', c)).join()).toMatch(/strict part of that ayah/)
+  })
+})
+
 describe('A1 batch 1: the publish script', () => {
   const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'muyassar-m2-'))
   const sources = { 'quran:1:1': AR, 'quran:1:2': AR, 'quran:1:3': AR }
