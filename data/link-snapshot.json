@@ -8730,6 +8730,10 @@
    "status": 200,
    "ok": true
   },
+  "https://quranenc.com/en/browse/chinese_saadi": {
+   "status": 200,
+   "ok": true
+  },
   "https://quranenc.com/en/browse/indonesian_saadi": {
    "status": 200,
    "ok": true
