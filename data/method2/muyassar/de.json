@@ -8839,15 +8839,15 @@
    "id": "quran:24:45",
    "ar": "والله تعالى خلق كل ما يدِب على الأرض مِن ماء، فالماء أصل خلقه، فمن هذه الدواب: مَن يمشي زحفًا على بطنه كالحيَّات ونحوها، ومنهم مَن يمشي على رجلين كالإنسان، ومنهم من يمشي على أربع كالبهائم ونحوها. والله سبحانه وتعالى يخلق ما يشاء، وهو قادر على كل شيء.",
    "sentences": [
-    "Und Allah, der Erhabene, hat alles, was auf der Erde kriecht, aus Wasser erschaffen, so ist das Wasser der Ursprung seiner Erschaffung; unter diesen Tieren sind solche, die auf ihrem Bauch kriechen, wie die Schlangen und Ähnliches, und solche, die auf zwei Beinen gehen, wie der Mensch, und solche, die auf vier gehen, wie das Vieh und Ähnliches.",
+    "Und Allah, der Erhabene, hat alles, was sich auf der Erde fortbewegt, aus Wasser erschaffen, so ist das Wasser der Ursprung seiner Erschaffung; unter diesen Tieren sind solche, die auf ihrem Bauch kriechen, wie die Schlangen und Ähnliches, und solche, die auf zwei Beinen gehen, wie der Mensch, und solche, die auf vier gehen, wie das Vieh und Ähnliches.",
     "Und Allah, gepriesen und erhaben ist Er, erschafft, was Er will, und Er hat zu allem die Macht."
    ],
-   "text": "Und Allah, der Erhabene, hat alles, was auf der Erde kriecht, aus Wasser erschaffen, so ist das Wasser der Ursprung seiner Erschaffung; unter diesen Tieren sind solche, die auf ihrem Bauch kriechen, wie die Schlangen und Ähnliches, und solche, die auf zwei Beinen gehen, wie der Mensch, und solche, die auf vier gehen, wie das Vieh und Ähnliches. Und Allah, gepriesen und erhaben ist Er, erschafft, was Er will, und Er hat zu allem die Macht.",
+   "text": "Und Allah, der Erhabene, hat alles, was sich auf der Erde fortbewegt, aus Wasser erschaffen, so ist das Wasser der Ursprung seiner Erschaffung; unter diesen Tieren sind solche, die auf ihrem Bauch kriechen, wie die Schlangen und Ähnliches, und solche, die auf zwei Beinen gehen, wie der Mensch, und solche, die auf vier gehen, wie das Vieh und Ähnliches. Und Allah, gepriesen und erhaben ist Er, erschafft, was Er will, und Er hat zu allem die Macht.",
    "backSentences": [
-    "And Allah, the Exalted, created everything that creeps on the earth from water, so water is the origin of its creation; among these animals are those that crawl on their belly, like snakes and the like, and those that walk on two legs, like human beings, and those that walk on four, like cattle and the like.",
+    "And Allah, the Exalted, created everything that moves about on the earth from water, so water is the origin of its creation; among these animals are those that crawl on their belly, like snakes and the like, and those that walk on two legs, like human beings, and those that walk on four, like cattle and the like.",
     "And Allah, glorified and exalted is He, creates what He wills, and He has power over everything."
    ],
-   "backTranslation": "And Allah, the Exalted, created everything that creeps on the earth from water, so water is the origin of its creation; among these animals are those that crawl on their belly, like snakes and the like, and those that walk on two legs, like human beings, and those that walk on four, like cattle and the like. And Allah, glorified and exalted is He, creates what He wills, and He has power over everything.",
+   "backTranslation": "And Allah, the Exalted, created everything that moves about on the earth from water, so water is the origin of its creation; among these animals are those that crawl on their belly, like snakes and the like, and those that walk on two legs, like human beings, and those that walk on four, like cattle and the like. And Allah, glorified and exalted is He, creates what He wills, and He has power over everything.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -8926,15 +8926,15 @@
    "id": "quran:24:49",
    "ar": "وإن يكن الحق في جانبهم فإنهم يأتون إلى النبي عليه الصلاة والسلام طائعين منقادين لحكمه؛ لعلمهم أنه يقضي بالحق.",
    "sentences": [
-    "Wäre aber die Wahrheit auf ihrer Seite, kämen sie zum Propheten, Segen und Friede auf ihm, gehorsam und seinem Urteil gefügig;",
+    "Ist aber die Wahrheit auf ihrer Seite, so kommen sie zum Propheten, Segen und Friede auf ihm, gehorsam und seinem Urteil gefügig;",
     "weil sie wissen, dass er nach der Wahrheit urteilt."
    ],
-   "text": "Wäre aber die Wahrheit auf ihrer Seite, kämen sie zum Propheten, Segen und Friede auf ihm, gehorsam und seinem Urteil gefügig; weil sie wissen, dass er nach der Wahrheit urteilt.",
+   "text": "Ist aber die Wahrheit auf ihrer Seite, so kommen sie zum Propheten, Segen und Friede auf ihm, gehorsam und seinem Urteil gefügig; weil sie wissen, dass er nach der Wahrheit urteilt.",
    "backSentences": [
-    "But if the truth were on their side, they would come to the Prophet, blessings and peace upon him, obedient and compliant to his judgement;",
+    "But if the truth is on their side, they come to the Prophet, blessings and peace upon him, obedient and compliant to his judgement;",
     "because they know that he judges by the truth."
    ],
-   "backTranslation": "But if the truth were on their side, they would come to the Prophet, blessings and peace upon him, obedient and compliant to his judgement; because they know that he judges by the truth.",
+   "backTranslation": "But if the truth is on their side, they come to the Prophet, blessings and peace upon him, obedient and compliant to his judgement; because they know that he judges by the truth.",
    "glossaryTerms": [
     "m.nabi"
    ],
@@ -8973,13 +8973,13 @@
    "id": "quran:24:51",
    "ar": "أما المؤمنون حقا فدأبهم إذا دعوا إلى التحاكم في خصوماتهم إلى كتاب الله وحكم رسوله، أن يقبلوا الحكم ويقولوا: سمعنا ما قيل لنا وأطعنا مَن دعانا إلى ذلك، وأولئك هم المفلحون الفائزون بمطلوبهم في جنات النعيم.",
    "sentences": [
-    "Die wahren Gläubigen aber pflegen, wenn sie in ihren Streitigkeiten zur Rechtsprechung nach dem Buch Allahs und dem Urteil Seines Gesandten gerufen werden, das Urteil anzunehmen und zu sagen: Wir haben gehört, was uns gesagt wurde, und gehorchen dem, der uns dazu aufgerufen hat, und sie sind es, die Erfolg haben, die Erreichung ihres Ziels in den Gärten der Wonne."
+    "Die wahren Gläubigen aber pflegen, wenn sie in ihren Streitigkeiten zur Rechtsprechung nach dem Buch Allahs und dem Urteil Seines Gesandten gerufen werden, das Urteil anzunehmen und zu sagen: Wir haben gehört, was uns gesagt wurde, und gehorchen dem, der uns dazu aufgerufen hat, und sie sind es, die Erfolg haben und ihr Ziel in den Gärten der Wonne erreichen."
    ],
-   "text": "Die wahren Gläubigen aber pflegen, wenn sie in ihren Streitigkeiten zur Rechtsprechung nach dem Buch Allahs und dem Urteil Seines Gesandten gerufen werden, das Urteil anzunehmen und zu sagen: Wir haben gehört, was uns gesagt wurde, und gehorchen dem, der uns dazu aufgerufen hat, und sie sind es, die Erfolg haben, die Erreichung ihres Ziels in den Gärten der Wonne.",
+   "text": "Die wahren Gläubigen aber pflegen, wenn sie in ihren Streitigkeiten zur Rechtsprechung nach dem Buch Allahs und dem Urteil Seines Gesandten gerufen werden, das Urteil anzunehmen und zu sagen: Wir haben gehört, was uns gesagt wurde, und gehorchen dem, der uns dazu aufgerufen hat, und sie sind es, die Erfolg haben und ihr Ziel in den Gärten der Wonne erreichen.",
    "backSentences": [
-    "But the true believers are accustomed, when they are called in their disputes to adjudication by the Book of Allah and the judgement of His Messenger, to accept the judgement and to say: We have heard what was said to us and obey the one who called us to that, and they are the ones who succeed, the attainment of their goal in the gardens of bliss."
+    "But the true believers are accustomed, when they are called in their disputes to adjudication by the Book of Allah and the judgement of His Messenger, to accept the judgement and to say: We have heard what was said to us and obey the one who called us to that, and they are the ones who succeed and attain their goal in the gardens of bliss."
    ],
-   "backTranslation": "But the true believers are accustomed, when they are called in their disputes to adjudication by the Book of Allah and the judgement of His Messenger, to accept the judgement and to say: We have heard what was said to us and obey the one who called us to that, and they are the ones who succeed, the attainment of their goal in the gardens of bliss.",
+   "backTranslation": "But the true believers are accustomed, when they are called in their disputes to adjudication by the Book of Allah and the judgement of His Messenger, to accept the judgement and to say: We have heard what was said to us and obey the one who called us to that, and they are the ones who succeed and attain their goal in the gardens of bliss.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -9015,13 +9015,13 @@
    "id": "quran:24:53",
    "ar": "وأقسم المنافقون بالله تعالى غاية اجتهادهم في الأيمان المغلَّظة: لئن أمرتنا - أيها الرسول - بالخروج للجهاد معك لنخرجن، قل لهم: لا تحلفوا كذبًا، فطاعتكم معروفة بأنها باللسان فحسب، إن الله خبير بما تعملونه، وسيجازيكم عليه.",
    "sentences": [
-    "Und die Heuchler schworen bei Allah, dem Erhabenen, mit größter Anstrengung in feierlichen Eiden: Wenn du uns, o Gesandter, befiehlst, mit dir zum Kampf auszuziehen, werden wir gewiss ausziehen; sprich zu ihnen: Schwört nicht lügnerisch, euer Gehorsam ist bekannt als nur mit der Zunge, gewiss ist Allah kundig dessen, was ihr tut, und Er wird es euch vergelten."
+    "Und die Heuchler schworen bei Allah, dem Erhabenen, mit größter Anstrengung in feierlichen Eiden: Wenn du uns, o Gesandter, befiehlst, mit dir zum Kampf auszuziehen, werden wir gewiss ausziehen; sprich zu ihnen: Schwört nicht lügnerisch, es ist bekannt, dass euer Gehorsam nur mit der Zunge geschieht, gewiss ist Allah kundig dessen, was ihr tut, und Er wird es euch vergelten."
    ],
-   "text": "Und die Heuchler schworen bei Allah, dem Erhabenen, mit größter Anstrengung in feierlichen Eiden: Wenn du uns, o Gesandter, befiehlst, mit dir zum Kampf auszuziehen, werden wir gewiss ausziehen; sprich zu ihnen: Schwört nicht lügnerisch, euer Gehorsam ist bekannt als nur mit der Zunge, gewiss ist Allah kundig dessen, was ihr tut, und Er wird es euch vergelten.",
+   "text": "Und die Heuchler schworen bei Allah, dem Erhabenen, mit größter Anstrengung in feierlichen Eiden: Wenn du uns, o Gesandter, befiehlst, mit dir zum Kampf auszuziehen, werden wir gewiss ausziehen; sprich zu ihnen: Schwört nicht lügnerisch, es ist bekannt, dass euer Gehorsam nur mit der Zunge geschieht, gewiss ist Allah kundig dessen, was ihr tut, und Er wird es euch vergelten.",
    "backSentences": [
-    "And the hypocrites swore by Allah, the Exalted, with their utmost effort in solemn oaths: If you command us, O Messenger, to go out with you to fight, we will surely go out; say to them: Do not swear falsely, your obedience is known to be only with the tongue, surely Allah is aware of what you do, and He will repay you for it."
+    "And the hypocrites swore by Allah, the Exalted, with their utmost effort in solemn oaths: If you command us, O Messenger, to go out with you to fight, we will surely go out; say to them: Do not swear falsely, it is known that your obedience is only with the tongue, surely Allah is aware of what you do, and He will repay you for it."
    ],
-   "backTranslation": "And the hypocrites swore by Allah, the Exalted, with their utmost effort in solemn oaths: If you command us, O Messenger, to go out with you to fight, we will surely go out; say to them: Do not swear falsely, your obedience is known to be only with the tongue, surely Allah is aware of what you do, and He will repay you for it.",
+   "backTranslation": "And the hypocrites swore by Allah, the Exalted, with their utmost effort in solemn oaths: If you command us, O Messenger, to go out with you to fight, we will surely go out; say to them: Do not swear falsely, it is known that your obedience is only with the tongue, surely Allah is aware of what you do, and He will repay you for it.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -9103,15 +9103,15 @@
    "id": "quran:24:57",
    "ar": "لا تظننَّ الذين كفروا معجزين الله في الأرض، بل هو قادر على إهلاكهم، ومرجعهم في الآخرة إلى النار، وقبُح هذا المرجع والمصير. وهو توجيه عام للأمّة، وإن كان الخطاب فيه للرسول صلى الله عليه وسلم.",
    "sentences": [
-    "Halte die, die ungläubig waren, nicht für solche, die Allah auf der Erde zunichtemachen, vielmehr hat Er die Macht, sie zu vernichten, und ihre Rückkehr im Jenseits ist das Feuer, und wie hässlich ist diese Rückkehr und dieser Ausgang.",
+    "Halte die, die ungläubig waren, nicht für solche, die sich Allah auf der Erde entziehen können, vielmehr hat Er die Macht, sie zu vernichten, und ihre Rückkehr im Jenseits ist das Feuer, und wie hässlich ist diese Rückkehr und dieser Ausgang.",
     "Und das ist eine allgemeine Weisung an die Gemeinschaft, auch wenn die Anrede darin an den Gesandten ﷺ gerichtet ist."
    ],
-   "text": "Halte die, die ungläubig waren, nicht für solche, die Allah auf der Erde zunichtemachen, vielmehr hat Er die Macht, sie zu vernichten, und ihre Rückkehr im Jenseits ist das Feuer, und wie hässlich ist diese Rückkehr und dieser Ausgang. Und das ist eine allgemeine Weisung an die Gemeinschaft, auch wenn die Anrede darin an den Gesandten ﷺ gerichtet ist.",
+   "text": "Halte die, die ungläubig waren, nicht für solche, die sich Allah auf der Erde entziehen können, vielmehr hat Er die Macht, sie zu vernichten, und ihre Rückkehr im Jenseits ist das Feuer, und wie hässlich ist diese Rückkehr und dieser Ausgang. Und das ist eine allgemeine Weisung an die Gemeinschaft, auch wenn die Anrede darin an den Gesandten ﷺ gerichtet ist.",
    "backSentences": [
-    "Do not regard those who were disbelievers as those who frustrate Allah on the earth, rather He has the power to destroy them, and their return in the Hereafter is the Fire, and how ugly is this return and this outcome.",
+    "Do not regard those who were disbelievers as those who can escape Allah on the earth, rather He has the power to destroy them, and their return in the Hereafter is the Fire, and how ugly is this return and this outcome.",
     "And this is a general direction for the community, even if the address in it is to the Messenger ﷺ."
    ],
-   "backTranslation": "Do not regard those who were disbelievers as those who frustrate Allah on the earth, rather He has the power to destroy them, and their return in the Hereafter is the Fire, and how ugly is this return and this outcome. And this is a general direction for the community, even if the address in it is to the Messenger ﷺ.",
+   "backTranslation": "Do not regard those who were disbelievers as those who can escape Allah on the earth, rather He has the power to destroy them, and their return in the Hereafter is the Fire, and how ugly is this return and this outcome. And this is a general direction for the community, even if the address in it is to the Messenger ﷺ.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -9332,13 +9332,13 @@
    "id": "quran:25:3",
    "ar": "واتخذ مشركو العرب معبودات من دون الله لا تستطيع خَلْق شيء، والله خلقها وخلقهم، ولا تملك لنفسها دَفْعَ ضر أو جلب نفع، ولا تستطيع إماتة حي أو إحياء ميت، أو بعث أحد من الأموات حيًا من قبره.",
    "sentences": [
-    "Und die Götzendiener der Araber nahmen sich Angebetete außer Allah, die nichts zu erschaffen vermögen, während Allah sie und sie selbst erschaffen hat, und die für sich weder Schaden abwenden noch Nutzen bringen können, und weder einen Lebenden sterben noch einen Toten lebendig machen oder jemanden von den Toten lebendig aus seinem Grab erwecken können."
+    "Und die Götzendiener der Araber nahmen sich Angebetete außer Allah, die nichts zu erschaffen vermögen, während Allah sie und ihre Anbeter erschaffen hat, und die für sich weder Schaden abwenden noch Nutzen bringen können, und weder einen Lebenden sterben noch einen Toten lebendig machen oder jemanden von den Toten lebendig aus seinem Grab erwecken können."
    ],
-   "text": "Und die Götzendiener der Araber nahmen sich Angebetete außer Allah, die nichts zu erschaffen vermögen, während Allah sie und sie selbst erschaffen hat, und die für sich weder Schaden abwenden noch Nutzen bringen können, und weder einen Lebenden sterben noch einen Toten lebendig machen oder jemanden von den Toten lebendig aus seinem Grab erwecken können.",
+   "text": "Und die Götzendiener der Araber nahmen sich Angebetete außer Allah, die nichts zu erschaffen vermögen, während Allah sie und ihre Anbeter erschaffen hat, und die für sich weder Schaden abwenden noch Nutzen bringen können, und weder einen Lebenden sterben noch einen Toten lebendig machen oder jemanden von den Toten lebendig aus seinem Grab erwecken können.",
    "backSentences": [
-    "And the idolaters of the Arabs took for themselves objects of worship besides Allah, which are not able to create anything, while Allah created them and created them, and which can neither ward off harm nor bring benefit for themselves, and can neither make a living one die nor make a dead one live or raise any of the dead alive from his grave."
+    "And the idolaters of the Arabs took for themselves objects of worship besides Allah, which are not able to create anything, while Allah created them and their worshippers, and which can neither ward off harm nor bring benefit for themselves, and can neither make a living one die nor make a dead one live or raise any of the dead alive from his grave."
    ],
-   "backTranslation": "And the idolaters of the Arabs took for themselves objects of worship besides Allah, which are not able to create anything, while Allah created them and created them, and which can neither ward off harm nor bring benefit for themselves, and can neither make a living one die nor make a dead one live or raise any of the dead alive from his grave.",
+   "backTranslation": "And the idolaters of the Arabs took for themselves objects of worship besides Allah, which are not able to create anything, while Allah created them and their worshippers, and which can neither ward off harm nor bring benefit for themselves, and can neither make a living one die nor make a dead one live or raise any of the dead alive from his grave.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -9468,16 +9468,16 @@
     "Sieh, o Gesandter, wie die Leugner über dich jene erstaunlichen Reden führten, die wegen ihrer Seltsamkeit Gleichnissen ähneln;",
     "um dazu zu gelangen, dich für einen Lügner zu erklären?",
     "Damit entfernten sie sich von der Wahrheit, sodass sie keinen Weg dorthin finden;",
-    "um das richtigzustellen, was sie an Lüge und Erfindung über dich gesagt haben."
+    "um das zu belegen, was sie an Lüge und Erfindung über dich gesagt haben."
    ],
-   "text": "Sieh, o Gesandter, wie die Leugner über dich jene erstaunlichen Reden führten, die wegen ihrer Seltsamkeit Gleichnissen ähneln; um dazu zu gelangen, dich für einen Lügner zu erklären? Damit entfernten sie sich von der Wahrheit, sodass sie keinen Weg dorthin finden; um das richtigzustellen, was sie an Lüge und Erfindung über dich gesagt haben.",
+   "text": "Sieh, o Gesandter, wie die Leugner über dich jene erstaunlichen Reden führten, die wegen ihrer Seltsamkeit Gleichnissen ähneln; um dazu zu gelangen, dich für einen Lügner zu erklären? Damit entfernten sie sich von der Wahrheit, sodass sie keinen Weg dorthin finden; um das zu belegen, was sie an Lüge und Erfindung über dich gesagt haben.",
    "backSentences": [
     "See, O Messenger, how the deniers made those astonishing statements about you, which because of their strangeness resemble parables;",
     "in order to reach the declaring of you a liar?",
     "Thereby they moved away from the truth, so that they find no way to it;",
-    "to set right what they said of lie and invention about you."
+    "to substantiate what they said of lie and invention about you."
    ],
-   "backTranslation": "See, O Messenger, how the deniers made those astonishing statements about you, which because of their strangeness resemble parables; in order to reach the declaring of you a liar? Thereby they moved away from the truth, so that they find no way to it; to set right what they said of lie and invention about you.",
+   "backTranslation": "See, O Messenger, how the deniers made those astonishing statements about you, which because of their strangeness resemble parables; in order to reach the declaring of you a liar? Thereby they moved away from the truth, so that they find no way to it; to substantiate what they said of lie and invention about you.",
    "glossaryTerms": [
     "m.rasul"
    ],
@@ -9654,13 +9654,13 @@
    "id": "quran:25:18",
    "ar": "قال المعبودون من دون الله: تنزيهًا لك- يا ربنا- عَمَّا فعل هؤلاء، فما يصحُّ أن نَتَّخِذ سواك أولياء نواليهم، ولكن متعتَ هؤلاء المشركين وآباءهم بالمال والعافية في الدنيا، حتى نسوا ذكرك فأشركوا بك، وكانوا قومًا هلكى غلب عليهم الشقاء والخِذْلان.",
    "sentences": [
-    "Die Angebeteten außer Allah sagten: Fern bist Du, unser Herr, von dem, was diese getan haben, es ziemt sich nicht, dass wir außer Dir Schutzherren nehmen, die wir unterstützen, vielmehr ließest Du diese Götzendiener und ihre Väter im Diesseits an Besitz und Wohlergehen genießen, bis sie Dein Gedenken vergaßen und Dir Götzendienst beigesellten, und sie waren ein dem Untergang geweihtes Volk, über das Elend und Verlassenheit überwältigend kamen."
+    "Die Angebeteten außer Allah sagten: Fern bist Du, unser Herr, von dem, was diese getan haben, es ziemt sich nicht, dass wir außer Dir Schutzherren nehmen, die wir unterstützen, vielmehr ließest Du diese Götzendiener und ihre Väter im Diesseits an Besitz und Wohlergehen genießen, bis sie Dein Gedenken vergaßen und Dir Teilhaber beigesellten, und sie waren ein dem Untergang geweihtes Volk, über das Elend und Verlassenheit überwältigend kamen."
    ],
-   "text": "Die Angebeteten außer Allah sagten: Fern bist Du, unser Herr, von dem, was diese getan haben, es ziemt sich nicht, dass wir außer Dir Schutzherren nehmen, die wir unterstützen, vielmehr ließest Du diese Götzendiener und ihre Väter im Diesseits an Besitz und Wohlergehen genießen, bis sie Dein Gedenken vergaßen und Dir Götzendienst beigesellten, und sie waren ein dem Untergang geweihtes Volk, über das Elend und Verlassenheit überwältigend kamen.",
+   "text": "Die Angebeteten außer Allah sagten: Fern bist Du, unser Herr, von dem, was diese getan haben, es ziemt sich nicht, dass wir außer Dir Schutzherren nehmen, die wir unterstützen, vielmehr ließest Du diese Götzendiener und ihre Väter im Diesseits an Besitz und Wohlergehen genießen, bis sie Dein Gedenken vergaßen und Dir Teilhaber beigesellten, und sie waren ein dem Untergang geweihtes Volk, über das Elend und Verlassenheit überwältigend kamen.",
    "backSentences": [
-    "Those worshipped besides Allah said: Far are You, our Lord, from what these did, it does not befit us to take besides You protectors whom we support, rather You let these idolaters and their fathers enjoy wealth and well-being in this world, until they forgot Your remembrance and associated others with You, and they were a people doomed to perish, over whom misery and abandonment came overwhelmingly."
+    "Those worshipped besides Allah said: Far are You, our Lord, from what these did, it does not befit us to take besides You protectors whom we support, rather You let these idolaters and their fathers enjoy wealth and well-being in this world, until they forgot Your remembrance and associated partners with You, and they were a people doomed to perish, over whom misery and abandonment came overwhelmingly."
    ],
-   "backTranslation": "Those worshipped besides Allah said: Far are You, our Lord, from what these did, it does not befit us to take besides You protectors whom we support, rather You let these idolaters and their fathers enjoy wealth and well-being in this world, until they forgot Your remembrance and associated others with You, and they were a people doomed to perish, over whom misery and abandonment came overwhelmingly.",
+   "backTranslation": "Those worshipped besides Allah said: Far are You, our Lord, from what these did, it does not befit us to take besides You protectors whom we support, rather You let these idolaters and their fathers enjoy wealth and well-being in this world, until they forgot Your remembrance and associated partners with You, and they were a people doomed to perish, over whom misery and abandonment came overwhelmingly.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -9676,13 +9676,13 @@
    "id": "quran:25:19",
    "ar": "فيقال للمشركين: لقد كذَّبكم هؤلاء الذين عبدتموهم في ادِّعائكم عليهم، فها أنتم أولاء لا تستطيعون دَفْعًا للعذاب عن أنفسكم، ولا نصرًا لها، ومَن يشرك بالله فيظلم نفسه ويعبد غير الله، ويمت على ذلك، يعذبه الله عذابًا شديدًا.",
    "sentences": [
-    "Dann wird zu den Götzendienern gesagt: Diese, die ihr angebetet habt, haben euch in eurer Behauptung über sie für Lügner erklärt; seht, ihr könnt weder die Strafe von euch abwehren noch euch helfen, und wer Allah Götzendienst beigesellt, sich selbst Unrecht tut, einen anderen als Allah anbetet und darüber stirbt, den straft Allah mit schwerer Strafe."
+    "Dann wird zu den Götzendienern gesagt: Diese, die ihr angebetet habt, haben euch in eurer Behauptung über sie für Lügner erklärt; seht, ihr könnt weder die Strafe von euch abwehren noch euch helfen, und wer Allah Teilhaber beigesellt, sich selbst Unrecht tut, einen anderen als Allah anbetet und darüber stirbt, den straft Allah mit schwerer Strafe."
    ],
-   "text": "Dann wird zu den Götzendienern gesagt: Diese, die ihr angebetet habt, haben euch in eurer Behauptung über sie für Lügner erklärt; seht, ihr könnt weder die Strafe von euch abwehren noch euch helfen, und wer Allah Götzendienst beigesellt, sich selbst Unrecht tut, einen anderen als Allah anbetet und darüber stirbt, den straft Allah mit schwerer Strafe.",
+   "text": "Dann wird zu den Götzendienern gesagt: Diese, die ihr angebetet habt, haben euch in eurer Behauptung über sie für Lügner erklärt; seht, ihr könnt weder die Strafe von euch abwehren noch euch helfen, und wer Allah Teilhaber beigesellt, sich selbst Unrecht tut, einen anderen als Allah anbetet und darüber stirbt, den straft Allah mit schwerer Strafe.",
    "backSentences": [
-    "Then it is said to the idolaters: These whom you worshipped have declared you liars in your claim about them; see, you can neither ward the punishment off from yourselves nor help yourselves, and whoever associates others with Allah, wrongs himself, worships another than Allah and dies in that, Allah punishes him with a severe punishment."
+    "Then it is said to the idolaters: These whom you worshipped have declared you liars in your claim about them; see, you can neither ward the punishment off from yourselves nor help yourselves, and whoever associates partners with Allah, wrongs himself, worships another than Allah and dies in that, Allah punishes him with a severe punishment."
    ],
-   "backTranslation": "Then it is said to the idolaters: These whom you worshipped have declared you liars in your claim about them; see, you can neither ward the punishment off from yourselves nor help yourselves, and whoever associates others with Allah, wrongs himself, worships another than Allah and dies in that, Allah punishes him with a severe punishment.",
+   "backTranslation": "Then it is said to the idolaters: These whom you worshipped have declared you liars in your claim about them; see, you can neither ward the punishment off from yourselves nor help yourselves, and whoever associates partners with Allah, wrongs himself, worships another than Allah and dies in that, Allah punishes him with a severe punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
