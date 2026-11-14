@@ -7,7 +7,7 @@
  "label": "ترجمة آلية",
  "status": "draft",
  "reviewer": null,
- "planned": 1797,
+ "planned": 6236,
  "rows": [
   {
    "id": "quran:1:1",
@@ -7208,9 +7208,9 @@
    "id": "quran:52:34",
    "ar": "فليأتوا بكلام مثل القرآن، إن كانوا صادقين- في زعمهم- أن محمدًا اختلقه.",
    "sentences": [
-    "Maka hendaklah mereka mendatangkan perkataan yang seperti al-Quran, jika mereka benar dalam dakwaan mereka bahawa Muhammad yang mereka-rekanya."
+    "Maka hendaklah mereka mendatangkan perkataan yang seperti al-Quran, jika mereka benar dalam dakwaan mereka bahawa Muhammad telah mereka-rekanya."
    ],
-   "text": "Maka hendaklah mereka mendatangkan perkataan yang seperti al-Quran, jika mereka benar dalam dakwaan mereka bahawa Muhammad yang mereka-rekanya.",
+   "text": "Maka hendaklah mereka mendatangkan perkataan yang seperti al-Quran, jika mereka benar dalam dakwaan mereka bahawa Muhammad telah mereka-rekanya.",
    "backSentences": [
     "Then let them bring speech like the Quran, if they are truthful in their claim that Muhammad fabricated it."
    ],
@@ -7229,15 +7229,15 @@
    "sentences": [
     "Adakah orang-orang musyrik ini diciptakan tanpa pencipta dan yang mengadakan mereka, ataukah merekalah yang mencipta diri mereka sendiri?",
     "Kedua-dua perkara itu batil dan mustahil.",
-    "Dengan ini nyatalah bahawa Allah Yang Maha Suci ialah Yang menciptakan mereka, dan Dia sahajalah yang ibadah tidak patut dan tidak layak melainkan untuk-Nya."
+    "Dengan ini nyatalah bahawa Allah Yang Maha Suci ialah Yang menciptakan mereka, dan hanya Dialah yang berhak menerima ibadah; ibadah tidak patut dan tidak layak melainkan kepada-Nya."
    ],
-   "text": "Adakah orang-orang musyrik ini diciptakan tanpa pencipta dan yang mengadakan mereka, ataukah merekalah yang mencipta diri mereka sendiri? Kedua-dua perkara itu batil dan mustahil. Dengan ini nyatalah bahawa Allah Yang Maha Suci ialah Yang menciptakan mereka, dan Dia sahajalah yang ibadah tidak patut dan tidak layak melainkan untuk-Nya.",
+   "text": "Adakah orang-orang musyrik ini diciptakan tanpa pencipta dan yang mengadakan mereka, ataukah merekalah yang mencipta diri mereka sendiri? Kedua-dua perkara itu batil dan mustahil. Dengan ini nyatalah bahawa Allah Yang Maha Suci ialah Yang menciptakan mereka, dan hanya Dialah yang berhak menerima ibadah; ibadah tidak patut dan tidak layak melainkan kepada-Nya.",
    "backSentences": [
     "Were these polytheists created without a creator and originator for them, or are they the creators of themselves?",
     "Both matters are false and impossible.",
-    "By this it is established that Allah, glorified is He, is the One who created them, and He alone is the One to whom alone worship is fitting and proper."
+    "By this it is established that Allah, glorified is He, is the One who created them, and He alone is entitled to receive worship; worship is not fitting and not proper except to Him."
    ],
-   "backTranslation": "Were these polytheists created without a creator and originator for them, or are they the creators of themselves? Both matters are false and impossible. By this it is established that Allah, glorified is He, is the One who created them, and He alone is the One to whom alone worship is fitting and proper.",
+   "backTranslation": "Were these polytheists created without a creator and originator for them, or are they the creators of themselves? Both matters are false and impossible. By this it is established that Allah, glorified is He, is the One who created them, and He alone is entitled to receive worship; worship is not fitting and not proper except to Him.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -8474,13 +8474,13 @@
    "id": "quran:53:36",
    "ar": "أم لم يُخَبَّر بما جاء في أسفار التوراة وصحف إبراهيم الذي وفَّى ما أُمر به وبلَّغه؟",
    "sentences": [
-    "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim yang menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?"
+    "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim, iaitu Ibrahim yang telah menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?"
    ],
-   "text": "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim yang menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?",
+   "text": "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim, iaitu Ibrahim yang telah menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?",
    "backSentences": [
-    "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, who fulfilled what he was commanded and conveyed it?"
+    "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, that is, Ibrahim who fulfilled what he was commanded and conveyed it?"
    ],
-   "backTranslation": "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, who fulfilled what he was commanded and conveyed it?",
+   "backTranslation": "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, that is, Ibrahim who fulfilled what he was commanded and conveyed it?",
    "glossaryTerms": [
     "m.ibrahim"
    ],
@@ -8493,13 +8493,13 @@
    "id": "quran:53:37",
    "ar": "أم لم يُخَبَّر بما جاء في أسفار التوراة وصحف إبراهيم الذي وفَّى ما أُمر به وبلَّغه؟",
    "sentences": [
-    "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim yang menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?"
+    "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim, iaitu Ibrahim yang telah menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?"
    ],
-   "text": "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim yang menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?",
+   "text": "Atau adakah dia tidak diberitahu tentang apa yang terdapat dalam kitab-kitab Taurat dan lembaran-lembaran Ibrahim, iaitu Ibrahim yang telah menyempurnakan apa yang diperintahkan kepadanya dan menyampaikannya?",
    "backSentences": [
-    "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, who fulfilled what he was commanded and conveyed it?"
+    "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, that is, Ibrahim who fulfilled what he was commanded and conveyed it?"
    ],
-   "backTranslation": "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, who fulfilled what he was commanded and conveyed it?",
+   "backTranslation": "Or has he not been informed of what came in the books of the Torah and the scriptures of Ibrahim, that is, Ibrahim who fulfilled what he was commanded and conveyed it?",
    "glossaryTerms": [
     "m.ibrahim"
    ],
@@ -8700,9 +8700,9 @@
    "id": "quran:53:48",
    "ar": "وأنه هو أغنى مَن شاء مِن خلقه بالمال، وملَّكه لهم وأرضاهم به.",
    "sentences": [
-    "Dan bahawa Dialah yang mengayakan sesiapa yang Dia kehendaki daripada makhluk-Nya dengan harta, memberikan pemilikannya dan meredakan mereka dengannya."
+    "Dan bahawa Dialah yang mengayakan sesiapa yang Dia kehendaki daripada makhluk-Nya dengan harta, memberikan pemilikannya dan menjadikan mereka puas dengannya."
    ],
-   "text": "Dan bahawa Dialah yang mengayakan sesiapa yang Dia kehendaki daripada makhluk-Nya dengan harta, memberikan pemilikannya dan meredakan mereka dengannya.",
+   "text": "Dan bahawa Dialah yang mengayakan sesiapa yang Dia kehendaki daripada makhluk-Nya dengan harta, memberikan pemilikannya dan menjadikan mereka puas dengannya.",
    "backSentences": [
     "And that it is He who enriched whom He willed of His creation with wealth, gave them ownership of it, and contented them with it."
    ],
@@ -9026,13 +9026,13 @@
    "id": "quran:54:1",
    "ar": "دنت القيامة، وانفلق القمر فلقتين، حين سأل كفار \"مكة\" النبي صلى الله عليه وسلم أن يريهم آية، فدعا الله، فأراهم تلك الآية.",
    "sentences": [
-    "Kiamat telah dekat, dan bulan terbelah menjadi dua bahagian, ketika orang-orang kafir Mekah meminta Nabi ﷺ memperlihatkan kepada mereka suatu tanda; lalu baginda berdoa kepada Allah, maka baginda memperlihatkan kepada mereka tanda itu."
+    "Kiamat telah dekat, dan bulan terbelah menjadi dua bahagian, ketika orang-orang kafir Mekah meminta Nabi ﷺ memperlihatkan kepada mereka suatu tanda; lalu baginda berdoa kepada Allah, maka Allah memperlihatkan kepada mereka tanda itu."
    ],
-   "text": "Kiamat telah dekat, dan bulan terbelah menjadi dua bahagian, ketika orang-orang kafir Mekah meminta Nabi ﷺ memperlihatkan kepada mereka suatu tanda; lalu baginda berdoa kepada Allah, maka baginda memperlihatkan kepada mereka tanda itu.",
+   "text": "Kiamat telah dekat, dan bulan terbelah menjadi dua bahagian, ketika orang-orang kafir Mekah meminta Nabi ﷺ memperlihatkan kepada mereka suatu tanda; lalu baginda berdoa kepada Allah, maka Allah memperlihatkan kepada mereka tanda itu.",
    "backSentences": [
-    "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and he showed them that sign."
+    "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and Allah showed them that sign."
    ],
-   "backTranslation": "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and he showed them that sign.",
+   "backTranslation": "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and Allah showed them that sign.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",
