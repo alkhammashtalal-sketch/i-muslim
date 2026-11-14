@@ -38,7 +38,7 @@ export const dawn: Kit = {
         ctx.stroke()
       }
       circle(ctx, cx, cy, 310 * k, C.disc, C.ring, 4 * k)
-      return { color: '#1c2645', ground: C.disc, width: 520 * k, at: cy }
+      return { color: '#1c2645', ground: C.disc, width: 520 * k, at: cy, well: { kind: 'circle', cx, cy, r: 310 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       ctx.fillStyle = C.ring

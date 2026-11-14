@@ -58,7 +58,8 @@ export const mihrab: Kit = {
       ctx.fillStyle = C.emerald
       ctx.fill()
       fillPoly(ctx, khatam(x + 500 * k, y + 280 * k, 40 * k), C.star)
-      return { color: C.ivory, ground: C.emerald, width: 400 * k, at: y + 640 * k }
+      // the niche under the arch's spring (x 260–740, y 440–900 of 1000), the star in the arch over it
+      return { color: C.ivory, ground: C.emerald, width: 400 * k, at: y + 670 * k, well: { kind: 'rect', cx: x + 500 * k, cy: y + 670 * k, r: 0, w: 480 * k, h: 460 * k, margin: 0.08 } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       ctx.fillStyle = C.gold
