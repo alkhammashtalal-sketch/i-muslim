@@ -59,7 +59,9 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
           if (r.status === 'draft') expect(r.reviewer).toBeNull()
           else {
             expect(r.status).toBe('reviewed')
-            expect(r.reviewer).toBe('sonnet-independent')
+            // sonnet-independent for the first reviews; opus-independent for salaf batch 1 (decision 39: Opus reviews
+            // what the session model translated)
+            expect(['sonnet-independent', 'opus-independent']).toContain(r.reviewer)
           }
           expect(r.tr.trim().length).toBeGreaterThan(0)
           expect(r.backTranslation.trim().length).toBeGreaterThan(0)

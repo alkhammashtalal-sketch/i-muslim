@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { defineConfig, loadEnv, type Plugin } from 'vite'
+import { defineConfig, loadEnv, searchForWorkspaceRoot, type Plugin } from 'vite'
 import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
 import { css74, UA74 } from './android-css74.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
@@ -199,7 +199,13 @@ export default defineConfig(({ mode }) => {
       },
     },
     // `VITE_API_PROXY=https://… npm run dev` reads /api from a running Worker.
-    server: process.env.VITE_API_PROXY ? { proxy: { '/api': { target: process.env.VITE_API_PROXY, changeOrigin: true } } } : undefined,
+    // The dev server's files: the workspace (Vite's default), and node_modules where it is a link to another checkout's
+    // (a git worktree's): without it Vite refused @fontsource's files there (403), the cards' kits failed to load, and
+    // the ayah was measured in the faces after «Cards Hafs» (e2e/v2-0072-cards-ayah-face, «a glyph not Ver13's»).
+    server: {
+      fs: { allow: [searchForWorkspaceRoot(here), ...(fs.existsSync(path.resolve(here, 'node_modules')) ? [fs.realpathSync(path.resolve(here, 'node_modules'))] : [])] },
+      ...(process.env.VITE_API_PROXY ? { proxy: { '/api': { target: process.env.VITE_API_PROXY, changeOrigin: true } } } : {}),
+    },
     plugins: [
       outDirOf,
       react(),

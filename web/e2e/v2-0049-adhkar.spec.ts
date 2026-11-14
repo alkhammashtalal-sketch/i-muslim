@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { TOOLS } from '../src/v2/daily/strings-tools'
 import { openFolds } from './fold'
+import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
 
 // «أذكار الصباح» and «أذكار المساء» ready to say (0049 د) on a preview of next (never the live link): each dhikr our
 // line «تقول في الصباح:» (with the hadith's count), then the words in a box, the list's highlighted segments of the
@@ -11,8 +12,12 @@ import { openFolds } from './fold'
 // boxes from the Mushaf data (0049-add1 ب).
 //   cd web && BASE_URL=… npx playwright test e2e/v2-0049-adhkar.spec.ts --project=mobile --workers=2
 // SHOTS=dir saves both lists in Arabic and English there.
+// Our Worker's routes (/api/adhkar/:category, /api/sura/:n) are answered from the rows D1 is loaded from, by the
+// Worker's own rules (e2e/helpers/worker-data.ts), so no Worker is needed (release 1.3's e2e pass).
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
+test.skip(!HAVE_ROWS, 'data/processed (the rows D1 is loaded from) is not in this tree')
 test.use({ serviceWorkers: 'block' })
+test.beforeEach(({ page }) => workerRoutes(page))
 const SHOTS = process.env.SHOTS
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const open = async (page: Page, lang: string, part: 'morning' | 'evening') => {
@@ -37,7 +42,7 @@ const join = (segs: string[]) => segs.reduce((acc, x) => (acc ? `${acc}${/[،,.�
 /** A recitation's box: each sura's ayat in range as GET /api/sura/:n has them, in order, the basmala before a whole sura. */
 async function quranIsTheMushaf(page: Page, id: string, ranges: { s: number; from?: number; to?: number }[]) {
   for (const r of ranges) {
-    const sura = (await (await page.request.get(`/api/sura/${r.s}`)).json()) as { basmala: string | null; ayat: { aya: number; text: string }[] }
+    const sura = suraOut(r.s) as { basmala: string | null; ayat: { aya: number; text: string }[] }
     const want = sura.ayat.filter((a) => a.aya >= (r.from ?? 1) && a.aya <= (r.to ?? 999)).map((a) => a.text.trim())
     const sec = page.locator(`[data-testid="box-${id}"] [data-sura="${r.s}"]`)
     await expect(sec.locator('[data-aya]')).toHaveCount(want.length)

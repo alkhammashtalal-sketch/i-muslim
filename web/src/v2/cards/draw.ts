@@ -651,7 +651,11 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // The ayah in the Complex's «KFGQPC HAFS Uthmanic Script» (Ver13), source (أ)'s text as it is, its number in the
     // face's end-of-ayah ornament on its last part, as the seven designs drawn from the art write it (add-on 0072-add114:
     // Amiri, which these three drew it in, displaced its marks and dotted its final yeh); its place, then its source.
-    add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
+    // Where the reader has its page's font (add-on 0072-add167, ./page-face.ts): the ayah whole on its card, in its own
+    // glyphs from the reader's page data, the print's end mark with them; a cut ayah stays in the Complex's face.
+    const g = b.glyphs && p.parts === 1 && p.text.trim() === b.text.trim() ? b.glyphs : null
+    if (g) add('lines', g.text, `400 ${px(d.big, 'body')}px '${g.family}'`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
+    else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
     const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
     if (d.style === 'geometry') add('chip', place, line(place, d.ref * 0.93, 'source', true), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
@@ -1554,7 +1558,7 @@ function drawRowsIll(ctx: CanvasRenderingContext2D, rows: Row[], y: number, d: S
         put('part', r.tag, x0, y + r.lh / 2, r.tagFont, 'left', 'rtl')
       } else {
         const x = d.center ? (d.box.x0 + d.box.x1) / 2 : r.dir === 'rtl' ? d.box.x1 : d.box.x0
-        put(r.kind === 'lines' && /Cards Hafs/.test(r.font) ? 'ayah' : role, l, x, y + r.lh / 2, r.font, d.center ? 'center' : r.dir === 'rtl' ? 'right' : 'left', r.dir)
+        put(r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font) ? 'ayah' : role, l, x, y + r.lh / 2, r.font, d.center ? 'center' : r.dir === 'rtl' ? 'right' : 'left', r.dir)
       }
       y += r.lh
     }
@@ -1619,38 +1623,48 @@ function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pic
   const deck = o.deck
   const b = d.box
   const rtl = deck.dir === 'rtl'
-  const module = 7
-  const qr = qrCount(o.storeUrl) * module
+  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut)
+  const sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
+  const hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
+  /** The code's tile and the words beside it, the code's module `module` px. */
+  const layout = (module: number) => {
+    const tile = qrCount(o.storeUrl) * module + 4 * module
+    // RTL: the code at the left (the end of the reading); LTR at the right.
+    const qx = rtl ? b.x0 : b.x1 - tile
+    const tx0 = rtl ? qx + tile + 24 : b.x0
+    const tx1 = rtl ? b.x1 : qx - 24
+    const line = fitTitle(ctx, o.storeLine, sf, 36, CHROME, tx1 - tx0, 2)
+    const hint = fitTitle(ctx, o.scanHint, hf, CHROME, CHROME, tx1 - tx0, 3)
+    const lineLh = line.px * Math.max(1.5, faceLh(sf(line.px)))
+    const hintLh = hint.px * Math.max(1.7, faceLh(hf(hint.px)))
+    return { module, tile, qx, tcx: (tx0 + tx1) / 2, line, hint, lineLh, hintLh, words: 18 + line.lines.length * lineLh + 6 + hint.lines.length * hintLh }
+  }
+  // The code at 7 px a module; smaller (6, then 5: still read by a phone's camera from the screen) only where the words
+  // beside it, at their least size, are taller than the frame (Urdu's Nastaliq in «تشجير»'s shamsa, 440 × 349).
+  let L = layout(7)
+  for (const m of [6, 5]) if (L.words - 18 > b.bottom - b.top) L = layout(m)
+  const { module, tile, qx, tcx, line, hint, lineLh, hintLh, words } = L
   const pad = 2 * module
-  const tile = qr + 2 * pad
   const top = b.top + (b.bottom - b.top - tile) / 2
-  // RTL: the code at the left (the end of the reading); LTR at the right.
-  const qx = rtl ? b.x0 : b.x1 - tile
   ctx.fillStyle = d.ill!.qrTile
   roundRect(ctx, qx, top, tile, tile, 14)
   ctx.fill()
   drawStoreQr(ctx, o.storeUrl, { x: Math.round(qx + pad), y: Math.round(top + pad), module, dark: d.ill!.qrInk, light: null })
-  const tx0 = rtl ? qx + tile + 24 : b.x0
-  const tx1 = rtl ? b.x1 : qx - 24
-  const tcx = (tx0 + tx1) / 2
-  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut)
-  const sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
-  const hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
-  const line = fitTitle(ctx, o.storeLine, sf, 36, CHROME, tx1 - tx0, 2)
-  const hint = fitTitle(ctx, o.scanHint, hf, CHROME, CHROME, tx1 - tx0, 3)
-  const lineLh = line.px * Math.max(1.5, faceLh(sf(line.px)))
-  const hintLh = hint.px * Math.max(1.7, faceLh(hf(hint.px)))
-  const words = 18 + line.lines.length * lineLh + 6 + hint.lines.length * hintLh
-  // the icon smaller where the words at their least size (add-on 0072-add162 §1) leave it less of the frame
-  const icon = Math.max(40, Math.min(96, b.bottom - b.top - words))
-  const block = icon + words
+  // the icon smaller where the words at their least size (add-on 0072-add162 §1) leave it less of the frame, and left
+  // out where under 24 px would be left: the words stay inside the frame (in «زليج» square, 422 × 327, English's three
+  // lines of the hint and two of the store line left the icon 28 px; at 40 the hint's last line fell 12 px below it)
+  const room = b.bottom - b.top - words
+  const icon = room >= 24 ? Math.min(96, room) : 0
+  const block = icon ? icon + words : words - 18
   let y = b.top + (b.bottom - b.top - block) / 2
-  ctx.save()
-  roundRect(ctx, tcx - icon / 2, y, icon, icon, icon * 0.227)
-  ctx.clip()
-  if (pics.icon) ctx.drawImage(pics.icon, tcx - icon / 2, y, icon, icon)
-  ctx.restore()
-  y += icon + 18
+  if (icon) {
+    ctx.save()
+    roundRect(ctx, tcx - icon / 2, y, icon, icon, icon * 0.227)
+    ctx.clip()
+    if (pics.icon) ctx.drawImage(pics.icon, tcx - icon / 2, y, icon, icon)
+    ctx.restore()
+    y += icon + 18
+  }
   for (const l of line.lines) {
     inkText(ctx, 'store', l, tcx, y + lineLh / 2, sf(line.px), 'center', deck.dir)
     y += lineLh

@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import registry from '../../data/sources.json' with { type: 'json' }
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
+import { noTip } from './helpers/no-tip'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { SOURCES_UI } from '../src/v2/sources/strings'
 
@@ -326,6 +327,8 @@ test.describe('«أبلغ عن خطأ»', () => {
   })
 
   test('from the answer card (fr): «عن المصدر» of an ayah gives its place, and its meaning is reported as QuranEnc\'s', async ({ page }) => {
+    // The answer's first-time tip (V2 c20) dims the page and takes the tap on «عن المصدر»: not what this test is about.
+    await noTip(page)
     // The fixture's answer with each ayah's French meaning as the preview's D1 serves it, so no model is called.
     const quotes = []
     for (const q of kaaba.quotes) quotes.push({ ...q, meaning: (await (await page.request.get(`/api/passage/${encodeURIComponent(q.id)}?ml=fr`)).json()).meaning })

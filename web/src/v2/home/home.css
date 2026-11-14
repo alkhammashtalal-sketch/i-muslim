@@ -396,6 +396,42 @@
   font-weight: 500;
   color: var(--dc-gold-text);
 }
+/* «آية اليوم» as its page of the Madinah mushaf (add-on 0072-add167): the sura's frame and its two fields, the ayah in
+ * the print's ink (its page's font, or the Complex's Hafs font), its page and juz under it, then the reference. The
+ * ayah stays the largest text of the card; the paper stays the day card's at night too. */
+.dc-mushaf .ma-head {
+  margin: 8px 0 4px;
+}
+.dc-mushaf .ma-fields {
+  color: var(--dc-gold-text);
+  font-weight: 500;
+}
+.dc-mushaf .dc-zone {
+  margin-top: 4px;
+  padding-block: 4px 6px;
+}
+.dc-mushaf .dc-ayah.ma-qcf {
+  font-family: inherit;
+  font-size: 1.5rem;
+  line-height: 2.05;
+  color: #1d1914;
+}
+.dc-mushaf .dc-ayah.ma-hafs {
+  font-size: 1.4rem;
+  line-height: 2.1;
+  color: #1d1914;
+}
+.dc-place {
+  display: block;
+  margin-top: 6px;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--dc-muted-text);
+}
+.dc-mushaf .dc-place + .dc-ref {
+  margin-top: 0;
+}
 .dc-pills {
   display: flex;
   justify-content: center;

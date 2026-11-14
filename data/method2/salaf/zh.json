@@ -1158,6 +1158,486 @@
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
+  },
+  {
+   "id": "salaf-38.topic",
+   "ar": "الأخوة",
+   "tr": "兄弟情谊",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.text",
+   "ar": "أخ لك لقيك ذكرك حظك من الله خير لك من أخ كلما لقيك وضع في فيك دينارا",
+   "tr": "一位兄弟见到你时提醒你在安拉那里的份额，对你来说，胜过一位每次见到你都往你嘴里放一个第纳尔的兄弟。",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "A brother who, when he sees you, reminds you of your share with Allah is, for you, better than a brother who every time he sees you puts a dinar in your mouth.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.sayer",
+   "ar": "قال بلال بن سعد",
+   "tr": "比拉勒·本·赛阿德说",
+   "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
+   "backTranslation": "Bilal ibn Sa'd said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص312",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第312页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 312",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.topic",
+   "ar": "العمل بالعلم",
+   "tr": "依所学而行",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.text",
+   "ar": "إذا سمعت شيئا من الخير فاعمل به تكن من أهله ولو مرة",
+   "tr": "当你听到一件善事，就去实践它，哪怕只有一次，你便会成为行善之人中的一员。",
+   "glossaryTerms": [],
+   "backTranslation": "When you hear of a good deed, go and practice it, even if only once, and you will become one among the people of good.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.sayer",
+   "ar": "قال عمرو بن قيس الملائي",
+   "tr": "阿慕尔·本·盖斯·穆拉伊说",
+   "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Qays al-Mula'i said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص223",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第223页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 223",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.topic",
+   "ar": "التواضع",
+   "tr": "谦逊",
+   "glossaryTerms": ["topic.tawadu"],
+   "backTranslation": "Humility",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.text",
+   "ar": "لقد أدركت أقواما إن كان الرجل ليجلس مع القوم يرون أنه عيي وما به عي إنه لفقيه",
+   "tr": "我见过这样一些人：他们中有人与众人同坐，众人以为他不善言辞，其实他并无此缺陷，他确是一位深明教义的人。",
+   "glossaryTerms": [],
+   "backTranslation": "I have seen such people: one of them would sit with others, and the others thought he was not good with words, but in fact he had no such defect; he truly was a person with deep understanding of the religion.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "哈桑·巴士里说",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص211",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第211页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "礼拜",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "三十年来，每当宣礼员宣礼时，我都已经在清真寺里了。",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years, whenever the muezzin called the adhan, I was already in the mosque.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "赛义德·本·穆散伊布说",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第310页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "隐秘与公开",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The hidden and the open",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "阿丹的子孙啊，你有言语和行为，有私下的举动，也有公开的举动。对你来说，行为比言语更重要，私下的举动比公开的举动更重要。",
+   "glossaryTerms": [],
+   "backTranslation": "O descendant of Adam, you have words and deeds, private conduct and public conduct. For you, deeds matter more than words, and your private conduct matters more than your public conduct.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "哈桑·巴士里说",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第228页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.topic",
+   "ar": "الدعاء",
+   "tr": "祈祷",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.text",
+   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
+   "tr": "我找不到可以比喻信士的例子，只有一个在海上一块木板上的人，他祈求着：“主啊，主啊”，希望祂能拯救他。",
+   "glossaryTerms": [],
+   "backTranslation": "I cannot find an example to compare the believer to, except a man at sea on a plank of wood, who is praying: 'Lord, Lord,' hoping that He can save him.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.sayer",
+   "ar": "قال مورق العجلي",
+   "tr": "穆沃里格·阿吉里说",
+   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "backTranslation": "Muwarriq al-'Ijli said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第247页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.topic",
+   "ar": "التوكل",
+   "tr": "托靠安拉",
+   "glossaryTerms": ["topic.tawakkul"],
+   "backTranslation": "Relying on Allah",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.text",
+   "ar": "التوكل على الله عز وجل جماع الإيمان",
+   "tr": "托靠伟大的安拉，是信仰的总汇。",
+   "glossaryTerms": ["topic.tawakkul","w.allah"],
+   "backTranslation": "Relying on the great Allah is the sum of faith.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.sayer",
+   "ar": "قال سعيد بن جبير",
+   "tr": "赛义德·本·朱拜尔说",
+   "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn Jubayr said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص19",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第19页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 19",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.topic",
+   "ar": "الأخوة",
+   "tr": "兄弟情谊",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.text",
+   "ar": "لا تكرم أخاك بما يكره",
+   "tr": "不要用你兄弟厌恶的方式去尊重他。",
+   "glossaryTerms": [],
+   "backTranslation": "Do not honor your brother in a way he dislikes.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.sayer",
+   "ar": "قال محمد بن سيرين",
+   "tr": "穆罕默德·本·西林说",
+   "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
+   "backTranslation": "Muhammad ibn Sirin said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص248",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第248页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 248",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.topic",
+   "ar": "النية",
+   "tr": "举意",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.text",
+   "ar": "صلاح قلب بصلاح عمل وصلاح عمل بصلاح نية",
+   "tr": "心的端正在于行为的端正，行为的端正在于举意的端正。",
+   "glossaryTerms": [],
+   "backTranslation": "The uprightness of the heart lies in the uprightness of deeds, and the uprightness of deeds lies in the uprightness of intention.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "穆泰里夫·本·阿卜杜拉说",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص193",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第193页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 193",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.topic",
+   "ar": "اغتنام العمر",
+   "tr": "珍惜生命",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.text",
+   "ar": "لينزل أحدكم نفسه أنه قد حضره الموت فاستقال ربه فأقاله فليعمل بطاعة الله عز وجل",
+   "tr": "你们每个人都应把自己看作死亡已经降临、向他的主请求再给一次机会、而主也答应了他的人；那么，就让他以顺从伟大的安拉来行事吧。",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Each of you should regard himself as a person to whom death has already come, who asked his Lord to give him one more chance, and the Lord agreed; so let him act in obedience to the great Allah.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.sayer",
+   "ar": "قال العلاء بن زياد",
+   "tr": "阿拉·本·齐亚德说",
+   "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
+   "backTranslation": "al-Ala' ibn Ziyad said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص207",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第207页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.topic",
+   "ar": "الهمة",
+   "tr": "远大志向",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.text",
+   "ar": "إذا رأيت الرجل ينافس في الدنيا فنافسه في الآخرة",
+   "tr": "当你看到一个人在今世上竞争时，你就在后世上与他竞争。",
+   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "backTranslation": "When you see a man competing in this world, then compete with him in the hereafter.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "哈桑·巴士里说",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص218",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第218页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 218",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.topic",
+   "ar": "الرحمة",
+   "tr": "慈悯",
+   "glossaryTerms": ["topic.rahmah"],
+   "backTranslation": "Mercy",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.text",
+   "ar": "الله الله في يتاماكم، الله الله في أراملكم، الله الله فيمن لا أحد له إلا الله",
+   "tr": "你们要在你们的孤儿的事上敬畏安拉，敬畏安拉；要在你们的寡妇的事上敬畏安拉，敬畏安拉；要在那些除安拉外别无依靠的人的事上敬畏安拉，敬畏安拉。",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "In the matter of your orphans, fear Allah, fear Allah; in the matter of your widows, fear Allah, fear Allah; in the matter of those who have no support other than Allah, fear Allah, fear Allah.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.sayer",
+   "ar": "قال الضحاك بن عبد الرحمن",
+   "tr": "端哈克·本·阿卜杜·拉赫曼说",
+   "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
+   "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص313",
+   "tr": "《淡泊今世》，伊玛目艾哈迈德·本·罕百里著，第313页",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 313",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
   }
  ]
 }

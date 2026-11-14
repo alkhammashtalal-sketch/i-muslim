@@ -34,10 +34,11 @@ export const isStory = (s: Shape) => s === 'story' || s === 'snap'
  *  other text in proportion, none ever under its least (./legible.ts). */
 export type FontSize = 'normal' | 'large' | 'larger'
 export const BODY_PX: Record<FontSize, number> = { normal: 52, large: 60, larger: 68 }
-/** «خط الأردو» (add-on 0072-add163 §٤ الخطوط 6): Urdu in Nastaliq by default in every design, or in the design's naskh. */
+/** «خط الأردو: نسخ / نستعليق» (add-on 0072-add163 §٤ الخطوط 6; add-on 0072-add165 §٣, Talal's word): Urdu in the
+ *  design's naskh by default in every design, or in Nastaliq when the person chooses it. */
 export type UrduFace = 'nastaliq' | 'naskh'
 export type CardOpts = { size: FontSize; urdu: UrduFace }
-export const DEFAULT_OPTS: CardOpts = { size: 'normal', urdu: 'nastaliq' }
+export const DEFAULT_OPTS: CardOpts = { size: 'normal', urdu: 'naskh' }
 /** The three designs (add-on 0072-add39): «المخطوطة» (the default), «الورق», «الهندسة»; the two illuminated ones
  *  (add-ons 0072-add103 §1, 0072-add104 §1, ./illuminated.ts): «تذهيب» and «ورق الذهب»; the five of r7 (add-on
  *  0072-add107 §1, ./designs-r7.ts): «تشجير», «النجمة المملوكية», «زليج», «إزنيق», «كوفي»; and the ten of add-on
@@ -64,8 +65,10 @@ export { POST_LIMIT }
 export type Meaning = { text: string; lang: string; dir: Dir; by: string; footnotes?: string }
 
 export type Block =
-  /** An ayah from D1: its text, its number for the marker, its place, and its source line; never cut. */
-  | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string }
+  /** An ayah from D1: its text, its number for the marker, its place, and its source line; never cut. `at`: its sura
+   *  and ayah; `glyphs`: the ayah in its page's font where the reader has it (add-on 0072-add167, ./page-face.ts), its
+   *  own glyphs joined, its end mark with them, drawn in place of the text on a card that holds the ayah whole. */
+  | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string; at?: [number, number]; glyphs?: { family: string; text: string } }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
   | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean }

@@ -7,19 +7,22 @@ import { buildStories, type StoryRow } from '../../worker/src/starter-rules'
 import stories from '../../data/starter-stories.json' with { type: 'json' }
 import { STRINGS } from '../src/i18n'
 import { ANSWER } from '../src/v2/answer/strings'
+import { HAVE_ROWS, hadithPair, starterOut, workerRoutes } from './helpers/worker-data'
 
 // A step of the starting path as a page, and «قصص من السنة» (reply 0036 part ب; boards StarterSalah, StarterSalahN),
-// on a LOCAL preview of next only (never the live link):
-//   cd worker && bash ../scripts/wr.sh dev --remote --env next --port 8861
-//   cd web && BASE_URL=http://localhost:8861 npx playwright test e2e/v2-0036-starter.spec.ts --project=mobile
-// data/starter-stories.json names no stories yet (Talal writes it), so the preview's own route answers none and the
-// steps show no card. The prayer step's card is built from the test fixture (worker/test/fixtures/starter-stories.json):
-// its route is answered here by the Worker's own rules (worker/src/starter-rules.ts) applied to the rows the preview
-// serves from D1 for those ids (/api/hadith/:id), so every title, grade and takhrij on the screen is D1's.
+// on a local vite server or preview (never the live link), with no Worker:
+//   cd web && BASE_URL=http://localhost:5241 npx playwright test e2e/v2-0036-starter.spec.ts --project=mobile
+// The Worker's routes are answered from the rows its D1 is loaded from (e2e/helpers/worker-data.ts: /api/hadith/:id from
+// data/processed/hadith.jsonl, /api/starter/:step/stories by the Worker's own rules over data/starter-stories.json and
+// those rows; release 1.3's e2e pass: these tests used to need a Worker preview of next, now frozen). The prayer step's
+// card is built from the test fixture (worker/test/fixtures/starter-stories.json) by the Worker's own rules
+// (worker/src/starter-rules.ts) applied to those rows, so every title, grade and takhrij on the screen is D1's rows'.
 // SHOTS=dir saves our screens; COMPARE=dir with BOARDS=dir also writes board | ours side by side.
 test.skip(!/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?\/?$/.test(process.env.BASE_URL ?? ''), 'a local preview only (BASE_URL=http://localhost:…), never the live link')
 test.skip(({ isMobile }) => !isMobile, 'mobile project only')
+test.skip(!HAVE_ROWS, 'data/processed (the rows D1 is loaded from) is not in this tree')
 test.use({ serviceWorkers: 'block' })
+test.beforeEach(({ page }) => workerRoutes(page, ['hadith', 'starter']))
 // A fixture route may still be reading D1's rows when a test ends.
 test.afterEach(async ({ page }) => page.unrouteAll({ behavior: 'ignoreErrors' }))
 
@@ -65,25 +68,22 @@ async function shot(page: Page, name: string, board?: string) {
 }
 
 type Api = { ar: StoryRow & { categories: string[] }; tr?: StoryRow & { categories: string[] } }
-/** The prayer step's card from the fixture: the preview's D1 rows by id, through the Worker's own rules. */
+/** The prayer step's card from the fixture: D1's rows by id (as /api/hadith/:id sends them), through the Worker's own rules. */
 async function withFixture(page: Page) {
   const served: string[] = []
   await page.route(/\/api\/starter\/salah\/stories(\?|$)/, async (route) => {
     const lang = new URL(route.request().url()).searchParams.get('lang') ?? 'ar'
-    const pairs = []
-    for (const id of ENTRY.stories) {
-      const r = await page.request.get(`/api/hadith/${id}?lang=${lang}`)
-      const p = r.ok() ? ((await r.json()) as Api) : null
-      pairs.push({ ar: p?.ar, tr: lang === 'ar' ? undefined : p?.tr })
-    }
+    const pairs = ENTRY.stories.map((id) => {
+      const p = hadithPair(id, lang) as Api | null
+      return { ar: p?.ar, tr: lang === 'ar' ? undefined : p?.tr }
+    })
     const body = buildStories('salah', ENTRY, pairs, TITLES)
     served.push(lang)
     await route.fulfill({ json: body, headers: { 'cache-control': 'no-store' } })
   })
   return served
 }
-const rowsOf = async (page: Page, lang: string) =>
-  Promise.all(ENTRY.stories.map(async (id) => (await (await page.request.get(`/api/hadith/${id}?lang=${lang}`)).json()) as Api))
+const rowsOf = async (_page: Page, lang: string) => ENTRY.stories.map((id) => hadithPair(id, lang) as Api)
 
 /** V2 rules 4 and 5 on the screen: no horizontal scroll, text ≥ 13 px, targets ≥ 44 px, nothing interactive nested. */
 async function pageCheck(page: Page) {
@@ -217,7 +217,7 @@ test.describe('the prayer step (StarterSalah, StarterSalahN)', () => {
     await first.getByRole('link').click()
     await expect(page).toHaveURL(/\/hadith\/3185/)
     await expect(page.locator('[data-hadith="3185"]')).toBeVisible()
-    const api = (await (await page.request.get('/api/hadith/3185?lang=en')).json()) as { tr: { explanation: string } }
+    const api = hadithPair('3185', 'en') as unknown as { tr: { explanation: string } }
     await expect(page.locator('#hd-ex')).toHaveAttribute('lang', 'en')
     await expect(page.locator('#hd-ex')).toContainText(api.tr.explanation.trim().slice(0, 40))
     await page.goBack()
@@ -267,12 +267,11 @@ test.describe('the prayer step (StarterSalah, StarterSalahN)', () => {
 })
 
 test.describe('without stories', () => {
-  test('Talal\'s file (reply 0037 §1): the preview\'s own route serves each step\'s stories from D1 in the file\'s order, with the computed chapters', async ({ page }) => {
+  test('Talal\'s file (reply 0037 §1): the Worker\'s route serves each step\'s stories from D1 in the file\'s order, with the computed chapters', async () => {
     const file = stories as { steps: Record<string, { stories: string[]; chapters: string[] }> }
     for (const step of ['salah', 'taharah']) {
-      const r = await page.request.get(`/api/starter/${step}/stories?lang=ar`)
-      expect(r.status()).toBe(200)
-      const body = (await r.json()) as { stories: { id: string; title: string }[]; chapters: { id: string }[] }
+      // the Worker's handler (worker/src/starter.ts starterStories) over D1's rows: buildStories on the file's ids
+      const body = starterOut(step, 'ar') as { stories: { id: string; title: string }[]; chapters: { id: string }[] }
       expect(body.stories.map((x) => x.id)).toEqual(file.steps[step].stories)
       for (const x of body.stories) expect(x.title.length).toBeGreaterThan(0)
       expect(body.chapters.map((c) => c.id)).toEqual(file.steps[step].chapters)

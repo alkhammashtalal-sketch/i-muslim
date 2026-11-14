@@ -16,7 +16,11 @@ test('the home page loads no lesson chunk', async ({ page }) => {
   await expect(page.locator('.dt-today')).toBeVisible()
   await page.waitForTimeout(1500)
   expect(scripts.length).toBeGreaterThan(0)
-  expect(scripts.filter((s) => /\/assets\/lesson-|three/.test(s))).toEqual([])
+  // The registry (src/lessons/registry.ts: each lesson's meta.ts, read at start for the starter path's card and the
+  // route) is not a lesson: the web build keeps it in the entry, the native build (main-native.tsx loads main.tsx) in a
+  // small chunk of its own, named «lesson-registry» because the metas sit in the lessons' folders (vite.config.ts
+  // LESSON_CHUNK). No lesson page, no lesson data, no three.js either way.
+  expect(scripts.filter((s) => /\/assets\/lesson-|three/.test(s) && !/\/assets\/lesson-registry-[\w-]+\.js$/.test(s))).toEqual([])
 })
 
 test('an unknown lesson goes home', async ({ page }) => {

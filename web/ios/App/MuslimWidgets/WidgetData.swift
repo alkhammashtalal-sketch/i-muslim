@@ -189,6 +189,14 @@ struct WidgetData: Codable {
         /// Ayat archive as the reader serves it, else Sahih International), under the Arabic while both fit whole;
         /// never a machine translation. Absent in Arabic and in a file written before it.
         var meaning: Meaning?
+        /// Add-on 0072-add167 (decision 35): the King Fahd Complex's Uthmanic text of the ayah and its sura's title, from
+        /// the Complex's file the app carries, drawn in the Complex's Hafs font the widget carries (MWFont.hafs). Absent
+        /// in a file written before it, or where the app had no such file: the ayah is then `text` in Amiri, as before.
+        var uthmani: String?
+        var title: String?
+
+        /// What the widget draws: the Complex's text where it came, else as before (its face: Views.swift `font`).
+        var shown: String { uthmani ?? text }
     }
     struct Hadith: Codable {
         var text: String           // HadeethEnc's Arabic text as served

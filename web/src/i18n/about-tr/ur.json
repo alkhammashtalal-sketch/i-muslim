@@ -18,7 +18,7 @@
   "version": "v1.36.0"
  },
  "wbw": "qul",
- "muyassarMt": 465,
+ "muyassarMt": 727,
  "audit": {
   "meaning": {
    "human": 6236,
@@ -36,8 +36,8 @@
   },
   "tafsir": {
    "human": 4813,
-   "machine": 432,
-   "englishOnly": 991,
+   "machine": 694,
+   "englishOnly": 729,
    "arabicOnly": 0,
    "absent": 0
   },
@@ -71,7 +71,7 @@
   },
   "salaf": {
    "human": 1,
-   "machine": 25,
+   "machine": 37,
    "englishOnly": 0,
    "arabicOnly": 0,
    "absent": 0

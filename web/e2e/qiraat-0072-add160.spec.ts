@@ -6,10 +6,14 @@ import { expect, test, type Page } from '@playwright/test'
 // button; the sheet lists the Complex's eight riwayat by their reader; «عن هذه القراءة» with the licence and the
 // Complex's own pages; «الفروق عن حفص» equal to a recomputation from the comparison file and the two texts; a riwaya
 // chosen shows its own text in its font; mp3quran's recitations by riwaya listed (no audio is requested here).
-// Runs on a plain web build (vite build + preview), at 390 px, in Arabic and English.
+// Runs on a plain web build (vite build + preview), at 390 px, in Arabic and English. The Arabic half opens the
+// Complex's own «هذا المصحف الكريم» pages, rendered from its PDFs outside git (data/sources/qurancomplex-tarif) into
+// web/public/mushaf/about by scripts/qf/mushaf-assets.mjs, which no build runs:
+//   node scripts/qf/mushaf-assets.mjs --only=about        (macOS; from the repository's root, before the build)
 //   cd web && BASE_URL=http://localhost:4171 npx playwright test e2e/qiraat-0072-add160.spec.ts --project=mobile
 const QURAN = path.resolve(import.meta.dirname, '../../data/processed/quran.jsonl')
 const UTH = path.resolve(import.meta.dirname, '../public/uthmani')
+const ABOUT = path.resolve(import.meta.dirname, '../public/mushaf/about/index.json')
 test.skip(!fs.existsSync(QURAN) || !fs.existsSync(path.join(UTH, 'diff/warsh-letters.json')), 'needs data/processed/quran.jsonl and the Uthmanic layer with its comparison files (built from data/raw, outside git)')
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS
@@ -55,6 +59,7 @@ test.describe('«القراءات»', () => {
   test.beforeEach(({ isMobile }) => test.skip(!isMobile, '390 px only'))
 
   test('Arabic: Hafs as before, the sheet, about, the comparison, a riwaya chosen, and back to Hafs', async ({ page }) => {
+    expect(fs.existsSync(ABOUT), 'the Complex\'s about pages: node scripts/qf/mushaf-assets.mjs --only=about, then build').toBe(true)
     await readerApi(page)
     await page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
     await page.goto('/quran/1?lang=ar')

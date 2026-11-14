@@ -2,6 +2,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import ur from '../src/i18n/ur'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // The tafsir in the reader's language on the Mushaf's ayah sheet (add-on 0072-add160 §أ1; CLAUDE.md §1, the first
 // rule), at 390 wide, in Italian, Urdu, Swahili and Portuguese. Our server's routes are answered here in the Worker's
@@ -75,7 +78,7 @@ const stringsOf = (lang: string) =>
 
 async function open(page: Page, c: (typeof CASES)[number], errors: string[]) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false } }))
+  await page.route(API, (r) => r.fulfill({ status: 404, json: { ok: false } }))
   await page.route('**/api/sura/*', (r) => {
     const n = Number(new URL(r.request().url()).pathname.split('/').pop())
     const ayat = [...Array(n === 1 ? 7 : 286)].map((_, i) => quranRow(`quran:${n}:${i + 1}`)!).map((q) => ({ aya: Number(q.aya), id: q.id, text: q.text, page: Number(q.page) }))

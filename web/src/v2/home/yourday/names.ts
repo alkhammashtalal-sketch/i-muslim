@@ -6,6 +6,7 @@ import { MAWAQIF } from '../../daily/mawaqif/strings-mawaqif'
 import { NAME_DAY } from '../../daily/names/strings-name-day'
 import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { salafShown } from '../../daily/salaf/salaf-model'
+import { SALAF_LANGS } from '../../method2/m2-cache'
 import { shortcutPlace, shortcutStyle } from '../../daily/shortcuts/model'
 import { FAST } from '../../daily/strings-fasting'
 import { TODAY } from '../../daily/strings-today'
@@ -54,8 +55,10 @@ export function cardName(id: CardId, lang: Lang): string {
 }
 
 /** Whether this build, in this language and look, can draw the card at all (the arrange and add lists name only these).
- *  «وِردي اليوم» (add-on 0072-add154 §5) only when the reader has a memorisation plan (../../wird/WirdCard.tsx). */
-export function cardAvailable(id: CardId, lang: Lang): boolean {
+ *  «وِردي اليوم» (add-on 0072-add154 §5) only when the reader has a memorisation plan (../../wird/WirdCard.tsx).
+ *  «من أقوال السلف»: the Arabic interface, and since add-on 0072-add163 §ب each language whose method 2 rows are
+ *  reviewed, by the sources' language (`content`), as ../../daily/salaf/SalafCard.tsx decides. */
+export function cardAvailable(id: CardId, lang: Lang, content: string = lang): boolean {
   const look = shortcutsLook()
   switch (id) {
     case 'wird':
@@ -65,7 +68,7 @@ export function cardAvailable(id: CardId, lang: Lang): boolean {
     case 'mawaqif':
       return look !== 'off' && mawaqifShown()
     case 'salaf':
-      return salafShown(lang)
+      return salafShown(lang) || (lang !== 'ar' && SALAF_LANGS.has(content))
     case 'prayerLesson':
       return hasLesson('prayer')
     case 'wuduLesson':

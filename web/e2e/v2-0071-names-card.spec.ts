@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DATA, namesRoute, shown, type Day } from './names-stub'
 import { letters } from '../src/quran/mushaf/letters'
+import { HAVE_ROWS, hadithPair, passageOut, toolHadithOut, workerRoutes } from './helpers/worker-data'
 
 // «اسم من أسماء الله» (reply 0071 §4.2; add-ons 0071-add1 §2–4, 0071-add2 §2, 0071-add5 §2, 0071-add7): the entry in
 // the approved look, on the name's own page since add-on 0072-add1 (/today/name/<n>; the home card is its short form,
@@ -16,7 +17,12 @@ import { letters } from '../src/quran/mushaf/letters'
 // they cite by number is a link to its page (add-on 0071-add5 §2). When the route sends no readings (the switch off,
 // mocked here) the entry shows the quoted texts alone.
 // Screenshots at 390, by day, go to SHOTS_DIR (default out/shots/0071-names).
+// Release 1.3's e2e pass: the server's other texts (/api/passage, /api/hadith, /api/adhkar/hadith, /api/sura) are
+// answered from the rows its D1 is loaded from (e2e/helpers/worker-data.ts, the Worker's own shapes), and compared with
+// those rows, so no server is needed; the names routes from data/names-daily.json where none answers (names-stub.ts).
+test.skip(!HAVE_ROWS, 'data/processed (the rows D1 is loaded from) is not in this tree')
 test.use({ serviceWorkers: 'block' })
+test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'hadith', 'adhkar', 'sura']))
 const SHOTS = process.env.SHOTS_DIR ?? path.resolve(import.meta.dirname, '../../out/shots/0071-names')
 const HEADING = 'شرح تعليمي أعدّه التطبيق، وليس نقلًا عن العلماء'
 // The rotation's first day (data/names-daily.json): entry 1, الصمد; entry n falls on the (n − 1)th day after it.
@@ -52,7 +58,7 @@ async function shoot(page: Page, card: ReturnType<Page['getByTestId']>, name: st
 /** An ayah part's text without its end marker: the passage's text as served. */
 const ayahText = (s: string) => s.replace(/ [\s\S]*$/, '')
 
-test('ar: the quoted texts first, letter for letter, then the readings under their heading', async ({ page, request }) => {
+test('ar: the quoted texts first, letter for letter, then the readings under their heading', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 1)
   expect(body.entry.name).toBe('الصمد')
   await expect(card.locator('.nd-name')).toHaveText('الصمد')
@@ -64,13 +70,13 @@ test('ar: the quoted texts first, letter for letter, then the readings under the
   await expect(card.locator('[data-part="tafsir"][data-key="saadi"]')).toBeVisible()
   await expect(card.locator('[data-part="tafsir"][data-key="katheer"]')).toBeVisible()
   await expect(card.locator('.nd-part[data-part="ayah"]')).toHaveCount(1)
-  const p = (await (await request.get('/api/passage/quran:112:2')).json()) as { text: string }
+  const p = passageOut('quran:112:2') as { text: string }
   expect(ayahText((await card.locator('.nd-part[data-id="quran:112:2"] .nd-ayah').textContent()) ?? '')).toBe(p.text.trimEnd())
   const dua = card.locator('[data-sec="dua"] .nd-part[data-part="hadith"]')
   await expect(dua).toHaveAttribute('data-id', '5486')
-  const h = (await (await request.get('/api/adhkar/hadith/5486?lang=ar')).json()) as { text: string }
+  const h = toolHadithOut('5486', 'ar') as { text: string }
   await expect(dua.locator('.tool-text p')).toHaveText(h.text)
-  const katheer = (await (await request.get('/api/passage/quran:112:2?with=katheer')).json()) as { tafsir: { key: string; paragraphs: string[] }[] }
+  const katheer = passageOut('quran:112:2', { katheer: true }) as { tafsir: { key: string; paragraphs: string[] }[] }
   await expect(card.locator('[data-part="tafsir"][data-key="katheer"] .nd-tafsir').first()).toHaveText(katheer.tafsir.find((t) => t.key === 'katheer')!.paragraphs[0])
   // Ibn Kathir folded whole under his name (twelve paragraphs on al-Ikhlas 2), as al-Saʿdi.
   for (const k of ['saadi', 'katheer']) expect(await card.locator(`details[data-key="${k}"]`).evaluate((d: HTMLDetailsElement) => d.open)).toBe(false)
@@ -121,24 +127,24 @@ test('ar: المعطي, no evidence and no dua that names it (add-ons 0072-add79
   await shoot(page, card, 'app-ar-390-quran-only.png')
 })
 
-test('ar: a hadith as evidence, with its grade and attribution as stored (الجميل)', async ({ page, request }) => {
+test('ar: a hadith as evidence, with its grade and attribution as stored (الجميل)', async ({ page }) => {
   const { card } = await open(page, 'ar', 82)
   const part = card.locator('.nd-part[data-part="hadith"]').first()
   await expect(part).toHaveAttribute('data-id', '6209')
-  const h = (await (await request.get('/api/adhkar/hadith/6209?lang=ar')).json()) as { text: string; grade: string; attribution: string }
+  const h = toolHadithOut('6209', 'ar') as { text: string; grade: string; attribution: string }
   await expect(part.locator('.tool-text p')).toHaveText(h.text)
   await expect(part.locator('.tool-badge')).toHaveText(h.grade)
   await expect(part.locator('.tool-meta')).toContainText(h.attribution)
   await shoot(page, card, 'app-ar-390-hadith.png')
 })
 
-test('ar: السيد with its HadeethEnc evidence (add-on 0071-add7 §2): 3389 from D1 with its grade and takhrij, quoted as stored', async ({ page, request }) => {
+test('ar: السيد with its HadeethEnc evidence (add-on 0071-add7 §2): 3389 from D1 with its grade and takhrij, quoted as stored', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 89)
   expect(body.entry).toMatchObject({ name: 'السيد', hadith: '3389', quranOnly: false })
   const part = card.locator('.nd-part[data-part="hadith"]').first()
   await expect(part).toHaveAttribute('data-id', '3389')
   await expect(card.locator('[data-sec="evidence"] .nc-h')).toHaveText('الدليل')
-  const h = (await (await request.get('/api/adhkar/hadith/3389?lang=ar')).json()) as { text: string; grade: string; attribution: string }
+  const h = toolHadithOut('3389', 'ar') as { text: string; grade: string; attribution: string }
   await expect(part.locator('.tool-text p')).toHaveText(h.text)
   await expect(part.locator('.tool-badge')).toHaveText(h.grade)
   await expect(part.locator('.tool-meta')).toContainText(h.attribution)
@@ -227,7 +233,7 @@ test('the readings in the other eight languages: the line in that language, the 
   }
 })
 
-test('ar: an ayah the readings cite by number is a link to its page in the reader (الحفيظ: هود 57)', async ({ page, request }) => {
+test('ar: an ayah the readings cite by number is a link to its page in the reader (الحفيظ: هود 57)', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 2)
   expect(body.entry.name).toBe('الحفيظ')
   const made = card.getByTestId('name-day-readings')
@@ -235,12 +241,13 @@ test('ar: an ayah the readings cite by number is a link to its page in the reade
   await expect(link).toHaveText('هود 57')
   await expect(link).toHaveAttribute('href', '/quran/11/57')
   await expect(made.locator('a.nd-cite[data-cite="quran:12:64"]')).toHaveText('يوسف 64')
-  // The reading's own words around it, letter for letter.
-  await expect(made).toContainText('إثبات الاسم من هود 57. وفي تفسير يوسف 64 يبين السعدي')
+  // The reading's own words around it, letter for letter (rewritten from al-Saʿdi's quoted words, add-on 0072-add157 §1.2–1.3).
+  await expect(made).toContainText('إثبات الاسم من هود 57. وقال السعدي في قول يعقوب عليه السلام في يوسف 64')
+  await expect(made).toContainText(shown(DATA.entries.find((e) => e.n === 2)!.readings.meaning))
   await shoot(page, card, 'app-ar-390-links.png')
   await link.click()
   await expect(page).toHaveURL(/\/quran\/11\/57(\?|$)/)
-  const p = (await (await request.get('/api/passage/quran:11:57')).json()) as { text: string }
+  const p = passageOut('quran:11:57') as { text: string }
   await expect(page.locator('#a-57')).toBeVisible()
   // The reader shows the Complex's Uthmani text (CLAUDE.md §2 أ٢) and the passage is the everyday spelling (أ): the same
   // words, compared by their letters.
@@ -260,7 +267,7 @@ test('en: the same links in the Arabic readings, under the line in English (ال
   await expect(page.locator('#a-57')).toBeVisible()
 })
 
-test('ar: a hadith the readings cite by number, matched to HadeethEnc, is a link to its page (الأول: صحيح مسلم 2713)', async ({ page, request }) => {
+test('ar: a hadith the readings cite by number, matched to HadeethEnc, is a link to its page (الأول: صحيح مسلم 2713)', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 15)
   expect(body.entry.name).toBe('الأول')
   const link = card.getByTestId('name-day-readings').locator('a.nd-cite[data-cite="hadith:6335"]')
@@ -268,7 +275,7 @@ test('ar: a hadith the readings cite by number, matched to HadeethEnc, is a link
   await expect(link).toHaveAttribute('href', '/hadith/6335')
   await link.click()
   await expect(page).toHaveURL(/\/hadith\/6335(\?|$)/)
-  const h = (await (await request.get('/api/hadith/6335?lang=ar')).json()) as { ar: { attribution: string; grade: string } }
+  const h = hadithPair('6335', 'ar') as unknown as { ar: { attribution: string; grade: string } }
   await expect(page.locator('.hd-text')).toBeVisible()
   await expect(page.locator('.hd-page')).toContainText(h.ar.attribution)
   await expect(page.locator('.hd-page')).toContainText(h.ar.grade)

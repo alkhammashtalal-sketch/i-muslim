@@ -1426,7 +1426,7 @@ struct AyahFit: View {
                 side(AyahFit.steps[3])
                 invitation
             }
-        } else if let k = AyahFit.legacyScale(ayah.text) {
+        } else if let k = AyahFit.legacyScale(ayah.shown) {
             side(k)
         } else {
             invitation
@@ -1464,14 +1464,15 @@ struct AyahFit: View {
         return VStack(spacing: 0) {
             headerLine(small)
             Spacer(minLength: 3 * s)
-            Text(ayah.text)
-                .font(MWFont.amiri(a))
+            Text(ayah.shown)
+                .font(ayah.font(a))
                 .lineSpacing(MWFont.amiriLineSpacing(a, cssLineHeight: 1.8))
                 .foregroundColor(MW.ink)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
                 .fixedSize(horizontal: false, vertical: meaning)
-                .environment(\.layoutDirection, MWScript.direction(ayah.text))
+                .environment(\.layoutDirection, MWScript.direction(ayah.shown))
+                .accessibilityLabel(ayah.text)               // VoiceOver reads what it read before (add-on 0072-add167)
             Text(ayah.ref)
                 .font(MWFont.plex(small, .semibold))
                 .foregroundColor(MW.goldDark)
@@ -1722,7 +1723,7 @@ struct AyahLargeFit: View {
                 ForEach(MWTry.scales("la", LargeFit.ayahSteps)) { t in side(t.k, meaning: false) }
                 invitation
             }
-        } else if let k = AyahFit.legacyScale(ayah.text) {
+        } else if let k = AyahFit.legacyScale(ayah.shown) {
             side(k, meaning: false)
         } else {
             invitation
@@ -1745,14 +1746,20 @@ struct AyahLargeFit: View {
             head
             Spacer(minLength: 8 * s)
             VStack(spacing: 6 * s) {
-                Text(ayah.text)
-                    .font(MWFont.amiri(a))
+                // The sura's head (add-on 0072-add167) where it fits, the large size: the app's own cartouche with the
+                // Complex's title of the sura in its Hafs font (the Complex's frame is in the 1439 package, not here).
+                if let title = ayah.title, ayah.uthmani != nil {
+                    SuraCartouche(title: title, s: s)
+                }
+                Text(ayah.shown)
+                    .font(ayah.font(a))
                     .lineSpacing(MWFont.amiriLineSpacing(a, cssLineHeight: 1.8))
                     .foregroundColor(MW.ink)
                     .multilineTextAlignment(.center)
                     .frame(maxWidth: .infinity)
                     .fixedSize(horizontal: false, vertical: true)
-                    .environment(\.layoutDirection, MWScript.direction(ayah.text))
+                    .environment(\.layoutDirection, MWScript.direction(ayah.shown))
+                    .accessibilityLabel(ayah.text)           // VoiceOver reads what it read before (add-on 0072-add167)
                 Text(ayah.ref)
                     .font(MWFont.plex(11.5 * s, .semibold))
                     .foregroundColor(MW.goldDark)
@@ -1793,6 +1800,37 @@ struct AyahLargeFit: View {
             Spacer(minLength: 0)
         }
         .frame(maxWidth: .infinity)
+    }
+}
+
+extension WidgetData.Ayah {
+    /// The face of what the widget draws: the Complex's Hafs font for its text, Amiri for the text as before.
+    func font(_ size: CGFloat) -> Font { uthmani != nil ? MWFont.hafs(size) : MWFont.amiri(size) }
+}
+
+/// The app's sura cartouche (the answers' «خرطوشة»: lapis, a gold line, the name in light ink; add-on 0072-add167) with
+/// the Complex's own title of the sura in the Complex's Hafs font.
+struct SuraCartouche: View {
+    var title: String
+    var s: CGFloat
+
+    var body: some View {
+        Text(title)
+            .font(MWFont.hafs(13 * s))
+            .foregroundColor(Color(red: 0xfb / 255, green: 0xf3 / 255, blue: 0xdf / 255))
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
+            .padding(.horizontal, 18 * s)
+            .padding(.vertical, 1 * s)
+            .frame(minWidth: 150 * s)
+            .background(
+                Capsule().fill(LinearGradient(colors: [Color(red: 0x2c / 255, green: 0x4f / 255, blue: 0x8f / 255),
+                                                       Color(red: 0x1e / 255, green: 0x3a / 255, blue: 0x6b / 255)],
+                                              startPoint: .top, endPoint: .bottom))
+            )
+            .overlay(Capsule().strokeBorder(Color(red: 0xc9 / 255, green: 0xa2 / 255, blue: 0x4a / 255).opacity(0.9), lineWidth: max(0.75, 1 * s)))
+            .environment(\.layoutDirection, .rightToLeft)
+            .accessibilityHidden(true)
     }
 }
 

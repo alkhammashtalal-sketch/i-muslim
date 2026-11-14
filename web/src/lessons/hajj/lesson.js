@@ -39,6 +39,10 @@ const N = STEPS.length
 // ayah by the reciter's recording; never an Arabic hadith
 const listen = (spec) => (opts.listen && !offscreen ? opts.listen(spec) : null)
 const okText = (got) => (got && got.s === 'ok' ? got.text : null)
+// the ayah as its page of the Madinah mushaf, drawn by the app into an element it gives (../lesson-host.tsx; add-on
+// 0072-add167); the lesson's own text stays beside it out of sight, for the screen reader, the texts' check and the cards
+const mushaf = (A) => { const g = TX.ayah(A.id, 'text'); return opts.mushaf && !offscreen && g && g.s === 'ok' ? opts.mushaf({ sura: A.sura, aya: A.aya, id: A.id, text: g.text }) : null }
+const withMushaf = (A, el, tag = 'div') => { const m = el ? mushaf(A) : null; return m ? [m, h(tag, { class: 'sr-only' }, el)] : [el] }
 // the ayat and hadiths in the reader's language where our data has them (../reader-lang.js, add-on 0072-add160 §أ6)
 const RLO = opts.lang === 'en' ? opts.readerLang ?? null : null
 const RL = createReaderLang({ langData: RLO?.data ?? null, fetchHadith: opts.fetchHadith, fetchMeaning: opts.fetchMeaning ?? (async () => null) })
@@ -247,6 +251,8 @@ function quranEvidence(ex) {
   const kids = []
   if (ex.topic) kids.push(h('p', { class: 'topic', text: ex.topic[state.lang] }))
   if (TX.ayah(A.id, 'text').s !== 'none') kids.push(h('p', { class: 'ar', lang: 'ar', dir: 'rtl' }, ayahPart(A, 'text', 'span', {}), '⁠', ayahMark(A.aya)))
+  // drawn as its page of the Madinah mushaf, the line above kept as it was (add-on 0072-add167)
+  if (kids.at(-1)?.matches?.('p.ar')) kids.push(...withMushaf(A, kids.pop()))
   const ayahText = okText(TX.ayah(A.id, 'text'))
   const rlBlock = state.lang === 'en' && RV ? RV.ayahBlock(A) : FALLBACK
   const enMeaning = state.lang === 'en' ? (rlBlock !== FALLBACK ? RV.ayahText(A) : okText(TX.ayah(A.id, 'text_en'))) : null

@@ -3,6 +3,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import mawaqif from '../../data/mawaqif.json' with { type: 'json' }
 import { HAS_HADITH, hadithLinesOf } from '../../worker/test/hadith-data'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // The grade and the takhrij in the reader's language (add-on 0072-add160; CLAUDE.md §1, §3.10), in Urdu, Turkish and
 // French: one dhikr of «أذكار الصباح» (3008) and one of «أذكار المواقف» (travel, 5271) show the Arabic grade and
@@ -34,7 +37,7 @@ const fileRow = (lang: string, id: string) =>
 /** Nothing leaves the page; the adhkar list answers as the Worker would, from the hadith's Arabic row and the language's. */
 async function quiet(page: Page, lang: string) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(API, (r) => {
     const u = new URL(r.request().url())
     if (u.pathname !== '/api/adhkar/301') return r.abort()
     const ar = ROWS.get('ar')!

@@ -248,7 +248,7 @@
   max-width: 100%;
   padding-inline: 14px 18px;
 }
-html[dir='rtl'] .hd-quiz-back {
+html[dir='rtl'] svg.hd-quiz-back {
   transform: scaleX(-1);
 }
 .hd-quiz-primary:focus-visible,
