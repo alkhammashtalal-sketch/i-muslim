@@ -794,6 +794,269 @@
    "reviewer": null
   },
   {
+   "id": "quran:18:75",
+   "ar": "قال الخَضِر لموسى معاتبًا ومذكرًا: ألم أقل لك إنك لن تستطيع معي صبرًا على ما ترى من أفعالي مما لم تحط به خُبْرًا؟",
+   "sentences": [
+    "Al-Khidr disse a Moisés, repreendendo-o e lembrando-o: (alam aqul laka innaka lan tastati'a ma'iya sabran) quanto ao que vês das minhas ações, de que não tiveste conhecimento?"
+   ],
+   "text": "Al-Khidr disse a Moisés, repreendendo-o e lembrando-o: (alam aqul laka innaka lan tastati'a ma'iya sabran) quanto ao que vês das minhas ações, de que não tiveste conhecimento?",
+   "backSentences": [
+    "Al-Khidr said to Moses, rebuking and reminding him: (alam aqul laka innaka lan tastati'a ma'iya sabran) regarding what you see of my actions, of which you have not gained knowledge?"
+   ],
+   "backTranslation": "Al-Khidr said to Moses, rebuking and reminding him: (alam aqul laka innaka lan tastati'a ma'iya sabran) regarding what you see of my actions, of which you have not gained knowledge?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:75",
+     "ar": "ألم أقل لك إنك لن تستطيع معي صبرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:76",
+   "ar": "قال موسى له: إن سألتك عن شيء بعد هذه المرة فاتركني ولا تصاحبني، قد بلغتَ العذر في شأني ولم تقصر؛ حيث أخبرتَني أني لن أستطيع معك صبرًا.",
+   "sentences": [
+    "Moisés disse-lhe: Se te perguntar sobre alguma coisa depois desta vez, deixa-me e não me acompanhes; já alcançaste a desculpa a meu respeito e não foste negligente;",
+    "uma vez que me informaste de que não poderei ter paciência contigo."
+   ],
+   "text": "Moisés disse-lhe: Se te perguntar sobre alguma coisa depois desta vez, deixa-me e não me acompanhes; já alcançaste a desculpa a meu respeito e não foste negligente; uma vez que me informaste de que não poderei ter paciência contigo.",
+   "backSentences": [
+    "Moses said to him: If I ask you about anything after this time, leave me and do not accompany me; you have already reached the point of excuse regarding me and have not been negligent;",
+    "since you informed me that I would not be able to be patient with you."
+   ],
+   "backTranslation": "Moses said to him: If I ask you about anything after this time, leave me and do not accompany me; you have already reached the point of excuse regarding me and have not been negligent; since you informed me that I would not be able to be patient with you.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:78",
+   "ar": "قال الخَضِر لموسى: هذا وقت الفراق بيني وبينك، سأخبرك بما أنكرت عليَّ من أفعالي التي فعلتها، والتي لم تستطع صبرًا على ترك السؤال عنها والإنكار عليَّ فيها.",
+   "sentences": [
+    "Al-Khidr disse a Moisés: Este é o momento da separação entre mim e ti; informar-te-ei sobre aquilo que reprovaste nas minhas ações, que realizei e a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas."
+   ],
+   "text": "Al-Khidr disse a Moisés: Este é o momento da separação entre mim e ti; informar-te-ei sobre aquilo que reprovaste nas minhas ações, que realizei e a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas.",
+   "backSentences": [
+    "Al-Khidr said to Moses: This is the moment of separation between me and you; I will inform you about what you objected to in my actions, which I carried out and about which you did not have the patience to refrain from asking and from reproaching me for them."
+   ],
+   "backTranslation": "Al-Khidr said to Moses: This is the moment of separation between me and you; I will inform you about what you objected to in my actions, which I carried out and about which you did not have the patience to refrain from asking and from reproaching me for them.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:79",
+   "ar": "أما السفينة التي خرقتها فإنها كانت لأناس مساكين يعملون في البحر عليها سعيًا وراء الرزق، فأردت أن أعيبها بذلك الخرق؛ لأن أمامهم ملكًا يأخذ كل سفينة صالحة غصبًا من أصحابها.",
+   "sentences": [
+    "Quanto ao barco que furei, pertencia a pessoas pobres que trabalhavam com ele no mar em busca de sustento; quis, então, danificá-lo com esse furo;",
+    "pois adiante deles havia um rei que tomava à força de seus donos todo barco bom."
+   ],
+   "text": "Quanto ao barco que furei, pertencia a pessoas pobres que trabalhavam com ele no mar em busca de sustento; quis, então, danificá-lo com esse furo; pois adiante deles havia um rei que tomava à força de seus donos todo barco bom.",
+   "backSentences": [
+    "As for the boat that I pierced, it belonged to poor people who worked with it at sea in search of a livelihood; so I wished to damage it with that hole;",
+    "for ahead of them was a king who took by force from their owners every good boat."
+   ],
+   "backTranslation": "As for the boat that I pierced, it belonged to poor people who worked with it at sea in search of a livelihood; so I wished to damage it with that hole; for ahead of them was a king who took by force from their owners every good boat.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:80",
+   "ar": "وأما الغلام الذي قتلته فكان في علم الله كافرًا، وكان أبوه وأمه مؤمِنَيْن، فخشينا لو بقي الغلام حيًا لَحمل والديه على الكفر والطغيان؛ لأجل محبتهما إياه أو للحاجة إليه.",
+   "sentences": [
+    "Quanto ao rapaz que matei, era, no conhecimento de Allah, descrente, e o seu pai e a sua mãe eram crentes; receámos, pois, que, se o rapaz continuasse vivo, levaria os pais à descrença e à transgressão;",
+    "por causa do amor que lhe tinham ou da necessidade que tinham dele."
+   ],
+   "text": "Quanto ao rapaz que matei, era, no conhecimento de Allah, descrente, e o seu pai e a sua mãe eram crentes; receámos, pois, que, se o rapaz continuasse vivo, levaria os pais à descrença e à transgressão; por causa do amor que lhe tinham ou da necessidade que tinham dele.",
+   "backSentences": [
+    "As for the boy whom I killed, he was, in Allah's knowledge, an unbeliever, and his father and his mother were believers; so we feared that, if the boy remained alive, he would lead his parents to disbelief and transgression;",
+    "because of the love they had for him or the need they had of him."
+   ],
+   "backTranslation": "As for the boy whom I killed, he was, in Allah's knowledge, an unbeliever, and his father and his mother were believers; so we feared that, if the boy remained alive, he would lead his parents to disbelief and transgression; because of the love they had for him or the need they had of him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:81",
+   "ar": "فأردنا أن يُبْدِل الله أبويه بمن هو خير منه صلاحًا ودينًا وبرًا بهما.",
+   "sentences": [
+    "Quisemos, pois, que Allah desse aos seus pais, em troca, alguém melhor do que ele em retidão, religião e bondade para com eles."
+   ],
+   "text": "Quisemos, pois, que Allah desse aos seus pais, em troca, alguém melhor do que ele em retidão, religião e bondade para com eles.",
+   "backSentences": [
+    "So we wished that Allah give his parents, in exchange, someone better than he in righteousness, religion and kindness toward them."
+   ],
+   "backTranslation": "So we wished that Allah give his parents, in exchange, someone better than he in righteousness, religion and kindness toward them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:82",
+   "ar": "وأما الحائط الذي عدَّلتُ مَيْلَه حتى استوى فإنه كان لغلامين يتيمين في القرية التي فيها الجدار، وكان تحته كنز لهما من الذهب والفضة، وكان أبوهما رجلا صالحًا، فأراد ربك أن يكبَرا ويبلغا قوتهما، ويستخرجا كنزهما رحمة من ربك بهما، وما فعلتُ يا موسى جميع الذي رأيتَني فعلتُه عن أمري ومن تلقاء نفسي، وإنما فعلته عن أمر الله، ذلك الذي بَيَّنْتُ لك أسبابه هو عاقبة الأمور التي لم تستطع صبرًا على ترك السؤال عنها والإنكار عليَّ فيها.",
+   "sentences": [
+    "Quanto ao muro cuja inclinação endireitei até ficar direito, pertencia a dois rapazes órfãos na povoação onde estava a parede, e debaixo dele havia um tesouro para eles, de ouro e prata, e o pai deles era um homem justo; quis, pois, o teu Senhor que atingissem a maturidade e a sua força e retirassem o seu tesouro, como misericórdia do teu Senhor para com eles; e não fiz, ó Moisés, nada daquilo que me viste fazer por minha vontade e de mim mesmo, mas fi-lo por ordem de Allah; isto cujas razões te expliquei é o desfecho das coisas a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas."
+   ],
+   "text": "Quanto ao muro cuja inclinação endireitei até ficar direito, pertencia a dois rapazes órfãos na povoação onde estava a parede, e debaixo dele havia um tesouro para eles, de ouro e prata, e o pai deles era um homem justo; quis, pois, o teu Senhor que atingissem a maturidade e a sua força e retirassem o seu tesouro, como misericórdia do teu Senhor para com eles; e não fiz, ó Moisés, nada daquilo que me viste fazer por minha vontade e de mim mesmo, mas fi-lo por ordem de Allah; isto cujas razões te expliquei é o desfecho das coisas a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas.",
+   "backSentences": [
+    "As for the wall whose lean I straightened until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it there was a treasure for them, of gold and silver, and their father was a righteous man; so your Lord wished that they reach maturity and their strength and take out their treasure, as a mercy from your Lord toward them; and I did not, O Moses, do any of what you saw me do of my own will and from myself, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from reproaching me for them."
+   ],
+   "backTranslation": "As for the wall whose lean I straightened until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it there was a treasure for them, of gold and silver, and their father was a righteous man; so your Lord wished that they reach maturity and their strength and take out their treasure, as a mercy from your Lord toward them; and I did not, O Moses, do any of what you saw me do of my own will and from myself, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from reproaching me for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:84",
+   "ar": "إنا مكَّنَّا له في الأرض، وآتيناه من كل شيء أسبابًا وطرقًا، يتوصل بها إلى ما يريد مِن فَتْح المدائن وقهر الأعداء وغير ذلك.",
+   "sentences": [
+    "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) meios e caminhos, pelos quais alcança o que deseja: a conquista de cidades, a subjugação dos inimigos e outras coisas."
+   ],
+   "text": "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) meios e caminhos, pelos quais alcança o que deseja: a conquista de cidades, a subjugação dos inimigos e outras coisas.",
+   "backSentences": [
+    "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) means and ways, by which he reaches what he desires: the conquest of cities, the subjugation of enemies and other things."
+   ],
+   "backTranslation": "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) means and ways, by which he reaches what he desires: the conquest of cities, the subjugation of enemies and other things.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "18:84",
+     "ar": "إنا مكَّنَّا له في الأرض، وآتيناه من كل شيء"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:85",
+   "ar": "فأخذ بتلك الأسباب والطرق بجد واجتهاد.",
+   "sentences": [
+    "Tomou, pois, esses meios e caminhos com seriedade e esforço."
+   ],
+   "text": "Tomou, pois, esses meios e caminhos com seriedade e esforço.",
+   "backSentences": [
+    "So he took up those means and ways with seriousness and effort."
+   ],
+   "backTranslation": "So he took up those means and ways with seriousness and effort.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:87",
+   "ar": "قال ذو القرنين: أمَّا مَن ظلم نفسه منهم فكفر بربه، فسوف نعذبه في الدنيا، ثم يرجع إلى ربه، فيعذبه عذابًا عظيمًا في نار جهنم.",
+   "sentences": [
+    "Dhul-Qarnain disse: Quanto àquele deles que foi injusto para consigo mesmo e descreu do seu Senhor, castigá-lo-emos neste mundo; depois regressa ao seu Senhor, e Ele castiga-o com um castigo grandioso no Fogo do Inferno."
+   ],
+   "text": "Dhul-Qarnain disse: Quanto àquele deles que foi injusto para consigo mesmo e descreu do seu Senhor, castigá-lo-emos neste mundo; depois regressa ao seu Senhor, e Ele castiga-o com um castigo grandioso no Fogo do Inferno.",
+   "backSentences": [
+    "Dhul-Qarnain said: As for the one of them who wronged himself and disbelieved in his Lord, we will punish him in this world; then he returns to his Lord, and He punishes him with a mighty punishment in the Fire of Hell."
+   ],
+   "backTranslation": "Dhul-Qarnain said: As for the one of them who wronged himself and disbelieved in his Lord, we will punish him in this world; then he returns to his Lord, and He punishes him with a mighty punishment in the Fire of Hell.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:88",
+   "ar": "وأما مَن آمن منهم بربه فصدَّق به ووحَّده وعمل بطاعته فله الجنة ثوابًا من الله، وسنحسن إليه، ونلين له في القول ونيسِّر له المعاملة.",
+   "sentences": [
+    "Quanto àquele deles que creu no seu Senhor, acreditou n'Ele, afirmou a Sua unicidade e agiu em obediência a Ele, terá o Paraíso como recompensa de Allah, e tratá-lo-emos bem, seremos brandos para com ele nas palavras e facilitar-lhe-emos o trato."
+   ],
+   "text": "Quanto àquele deles que creu no seu Senhor, acreditou n'Ele, afirmou a Sua unicidade e agiu em obediência a Ele, terá o Paraíso como recompensa de Allah, e tratá-lo-emos bem, seremos brandos para com ele nas palavras e facilitar-lhe-emos o trato.",
+   "backSentences": [
+    "As for the one of them who believed in his Lord, trusted in Him, affirmed His oneness and acted in obedience to Him, he will have Paradise as a reward from Allah, and we will treat him well, be gentle with him in words and make dealings easy for him."
+   ],
+   "backTranslation": "As for the one of them who believed in his Lord, trusted in Him, affirmed His oneness and acted in obedience to Him, he will have Paradise as a reward from Allah, and we will treat him well, be gentle with him in words and make dealings easy for him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:89",
+   "ar": "ثم رجع ذو القرنين إلى المشرق متبعًا الأسباب التي أعطاه الله إياها.",
+   "sentences": [
+    "Depois, Dhul-Qarnain voltou-se para o nascente, seguindo os meios que Allah lhe tinha dado."
+   ],
+   "text": "Depois, Dhul-Qarnain voltou-se para o nascente, seguindo os meios que Allah lhe tinha dado.",
+   "backSentences": [
+    "Then Dhul-Qarnain turned to the east, following the means that Allah had given him."
+   ],
+   "backTranslation": "Then Dhul-Qarnain turned to the east, following the means that Allah had given him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:91",
+   "ar": "كذلك وقد أحاط عِلْمُنا بما عنده من الخير والأسباب العظيمة، حيثما توجَّه وسار.",
+   "sentences": [
+    "Assim foi, e o Nosso conhecimento abrangeu o que ele tinha de bem e de grandes meios, para onde quer que se dirigisse e caminhasse."
+   ],
+   "text": "Assim foi, e o Nosso conhecimento abrangeu o que ele tinha de bem e de grandes meios, para onde quer que se dirigisse e caminhasse.",
+   "backSentences": [
+    "So it was, and Our knowledge encompassed what he had of good and of great means, wherever he turned and walked."
+   ],
+   "backTranslation": "So it was, and Our knowledge encompassed what he had of good and of great means, wherever he turned and walked.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:19:47",
    "ar": "قال إبراهيم لأبيه: سلام عليك مني فلا ينالك مني ما تكره، وسوف أدعو الله لك بالهداية والمغفرة. إن ربي كان رحيمًا رؤوفًا بحالي يجيبني إذا دعوته.",
    "sentences": [

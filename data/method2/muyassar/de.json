@@ -1362,6 +1362,359 @@
    "reviewer": null
   },
   {
+   "id": "quran:18:75",
+   "ar": "قال الخَضِر لموسى معاتبًا ومذكرًا: ألم أقل لك إنك لن تستطيع معي صبرًا على ما ترى من أفعالي مما لم تحط به خُبْرًا؟",
+   "sentences": [
+    "Al-Khidr sagte zu Musa, ihn tadelnd und erinnernd: (alam aqul laka innaka lan tastati'a ma'iya sabran) bei dem, was du von meinen Taten siehst, wovon du keine Kenntnis erlangt hast?"
+   ],
+   "text": "Al-Khidr sagte zu Musa, ihn tadelnd und erinnernd: (alam aqul laka innaka lan tastati'a ma'iya sabran) bei dem, was du von meinen Taten siehst, wovon du keine Kenntnis erlangt hast?",
+   "backSentences": [
+    "Al-Khidr said to Musa, rebuking and reminding him: (alam aqul laka innaka lan tastati'a ma'iya sabran) regarding what you see of my deeds, of which you have not gained knowledge?"
+   ],
+   "backTranslation": "Al-Khidr said to Musa, rebuking and reminding him: (alam aqul laka innaka lan tastati'a ma'iya sabran) regarding what you see of my deeds, of which you have not gained knowledge?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:75",
+     "ar": "ألم أقل لك إنك لن تستطيع معي صبرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:76",
+   "ar": "قال موسى له: إن سألتك عن شيء بعد هذه المرة فاتركني ولا تصاحبني، قد بلغتَ العذر في شأني ولم تقصر؛ حيث أخبرتَني أني لن أستطيع معك صبرًا.",
+   "sentences": [
+    "Musa sagte zu ihm: Wenn ich dich nach diesem Mal noch nach irgendetwas frage, so lass mich und begleite mich nicht; du hast mir gegenüber die Entschuldigung erreicht und nichts versäumt;",
+    "da du mir mitgeteilt hast, dass ich bei dir keine Geduld aufbringen kann."
+   ],
+   "text": "Musa sagte zu ihm: Wenn ich dich nach diesem Mal noch nach irgendetwas frage, so lass mich und begleite mich nicht; du hast mir gegenüber die Entschuldigung erreicht und nichts versäumt; da du mir mitgeteilt hast, dass ich bei dir keine Geduld aufbringen kann.",
+   "backSentences": [
+    "Musa said to him: If I ask you about anything after this time, then leave me and do not accompany me; you have reached the point of excuse with me and have not fallen short;",
+    "since you told me that I would not be able to be patient with you."
+   ],
+   "backTranslation": "Musa said to him: If I ask you about anything after this time, then leave me and do not accompany me; you have reached the point of excuse with me and have not fallen short; since you told me that I would not be able to be patient with you.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:77",
+   "ar": "فذهب موسى والخَضِر حتى أتيا أهل قرية، فطلبا منهم طعامًا على سبيل الضيافة، فامتنع أهل القرية عن ضيافتهما، فوجدا فيها حائطًا مائلا يوشك أن يسقط، فعدَّل الخَضِر مَيْلَه حتى صار مستويًا، قال له موسى: لو شئت لأخذت على هذا العمل أجرًا تصرفه في تحصيل طعامنا حيث لم يضيفونا.",
+   "sentences": [
+    "Da gingen Musa und al-Khidr, bis sie zu den Leuten einer Ortschaft kamen und von ihnen Speise als Gastfreundschaft erbaten; da weigerten sich die Leute der Ortschaft, sie zu bewirten; da fanden sie darin eine geneigte Mauer, die fast einstürzte, und al-Khidr richtete ihre Neigung auf, bis sie gerade war; Musa sagte zu ihm: Wenn du wolltest, hättest du für diese Arbeit einen Lohn nehmen können, den du dafür verwendest, unsere Nahrung zu beschaffen, da sie uns nicht bewirtet haben."
+   ],
+   "text": "Da gingen Musa und al-Khidr, bis sie zu den Leuten einer Ortschaft kamen und von ihnen Speise als Gastfreundschaft erbaten; da weigerten sich die Leute der Ortschaft, sie zu bewirten; da fanden sie darin eine geneigte Mauer, die fast einstürzte, und al-Khidr richtete ihre Neigung auf, bis sie gerade war; Musa sagte zu ihm: Wenn du wolltest, hättest du für diese Arbeit einen Lohn nehmen können, den du dafür verwendest, unsere Nahrung zu beschaffen, da sie uns nicht bewirtet haben.",
+   "backSentences": [
+    "So Musa and al-Khidr went until they came to the people of a town and asked them for food as hospitality; but the people of the town refused to host them; then they found in it a leaning wall that was about to fall, and al-Khidr set its lean upright until it was straight; Musa said to him: If you wished, you could have taken a wage for this work, to spend on getting our food, since they did not host us."
+   ],
+   "backTranslation": "So Musa and al-Khidr went until they came to the people of a town and asked them for food as hospitality; but the people of the town refused to host them; then they found in it a leaning wall that was about to fall, and al-Khidr set its lean upright until it was straight; Musa said to him: If you wished, you could have taken a wage for this work, to spend on getting our food, since they did not host us.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:78",
+   "ar": "قال الخَضِر لموسى: هذا وقت الفراق بيني وبينك، سأخبرك بما أنكرت عليَّ من أفعالي التي فعلتها، والتي لم تستطع صبرًا على ترك السؤال عنها والإنكار عليَّ فيها.",
+   "sentences": [
+    "Al-Khidr sagte zu Musa: Dies ist die Zeit der Trennung zwischen mir und dir; ich werde dich über das unterrichten, was du an meinen Taten beanstandet hast, die ich getan habe und bei denen du nicht die Geduld hattest, davon abzusehen, danach zu fragen und mich dafür zu tadeln."
+   ],
+   "text": "Al-Khidr sagte zu Musa: Dies ist die Zeit der Trennung zwischen mir und dir; ich werde dich über das unterrichten, was du an meinen Taten beanstandet hast, die ich getan habe und bei denen du nicht die Geduld hattest, davon abzusehen, danach zu fragen und mich dafür zu tadeln.",
+   "backSentences": [
+    "Al-Khidr said to Musa: This is the time of separation between me and you; I will inform you of what you objected to in my deeds that I did, and about which you did not have the patience to refrain from asking and from rebuking me for them."
+   ],
+   "backTranslation": "Al-Khidr said to Musa: This is the time of separation between me and you; I will inform you of what you objected to in my deeds that I did, and about which you did not have the patience to refrain from asking and from rebuking me for them.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:79",
+   "ar": "أما السفينة التي خرقتها فإنها كانت لأناس مساكين يعملون في البحر عليها سعيًا وراء الرزق، فأردت أن أعيبها بذلك الخرق؛ لأن أمامهم ملكًا يأخذ كل سفينة صالحة غصبًا من أصحابها.",
+   "sentences": [
+    "Was das Schiff betrifft, das ich durchlöchert habe, so gehörte es armen Leuten, die damit auf dem Meer arbeiteten, um ihren Lebensunterhalt zu suchen; so wollte ich es durch dieses Loch mangelhaft machen;",
+    "denn vor ihnen war ein König, der jedes taugliche Schiff seinen Besitzern gewaltsam wegnahm."
+   ],
+   "text": "Was das Schiff betrifft, das ich durchlöchert habe, so gehörte es armen Leuten, die damit auf dem Meer arbeiteten, um ihren Lebensunterhalt zu suchen; so wollte ich es durch dieses Loch mangelhaft machen; denn vor ihnen war ein König, der jedes taugliche Schiff seinen Besitzern gewaltsam wegnahm.",
+   "backSentences": [
+    "As for the ship that I pierced, it belonged to poor people who worked with it on the sea, seeking their livelihood; so I wished to make it defective by that hole;",
+    "for ahead of them was a king who took every sound ship by force from its owners."
+   ],
+   "backTranslation": "As for the ship that I pierced, it belonged to poor people who worked with it on the sea, seeking their livelihood; so I wished to make it defective by that hole; for ahead of them was a king who took every sound ship by force from its owners.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:80",
+   "ar": "وأما الغلام الذي قتلته فكان في علم الله كافرًا، وكان أبوه وأمه مؤمِنَيْن، فخشينا لو بقي الغلام حيًا لَحمل والديه على الكفر والطغيان؛ لأجل محبتهما إياه أو للحاجة إليه.",
+   "sentences": [
+    "Was den Jungen betrifft, den ich getötet habe, so war er nach dem Wissen Allahs ungläubig, und sein Vater und seine Mutter waren gläubig; da fürchteten wir, wenn der Junge am Leben bliebe, würde er seine Eltern zu Unglauben und Übergriff bringen;",
+    "wegen ihrer Liebe zu ihm oder weil sie ihn brauchten."
+   ],
+   "text": "Was den Jungen betrifft, den ich getötet habe, so war er nach dem Wissen Allahs ungläubig, und sein Vater und seine Mutter waren gläubig; da fürchteten wir, wenn der Junge am Leben bliebe, würde er seine Eltern zu Unglauben und Übergriff bringen; wegen ihrer Liebe zu ihm oder weil sie ihn brauchten.",
+   "backSentences": [
+    "As for the boy whom I killed, he was, in Allah's knowledge, an unbeliever, and his father and mother were believers; so we feared that, if the boy stayed alive, he would lead his parents to disbelief and transgression;",
+    "because of their love for him or because they needed him."
+   ],
+   "backTranslation": "As for the boy whom I killed, he was, in Allah's knowledge, an unbeliever, and his father and mother were believers; so we feared that, if the boy stayed alive, he would lead his parents to disbelief and transgression; because of their love for him or because they needed him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:81",
+   "ar": "فأردنا أن يُبْدِل الله أبويه بمن هو خير منه صلاحًا ودينًا وبرًا بهما.",
+   "sentences": [
+    "So wollten wir, dass Allah seinen Eltern an seiner Stelle einen schenkt, der besser ist als er an Rechtschaffenheit, Religion und Güte gegenüber ihnen."
+   ],
+   "text": "So wollten wir, dass Allah seinen Eltern an seiner Stelle einen schenkt, der besser ist als er an Rechtschaffenheit, Religion und Güte gegenüber ihnen.",
+   "backSentences": [
+    "So we wished that Allah give his parents in his place one who is better than he in righteousness, religion and kindness toward them."
+   ],
+   "backTranslation": "So we wished that Allah give his parents in his place one who is better than he in righteousness, religion and kindness toward them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:82",
+   "ar": "وأما الحائط الذي عدَّلتُ مَيْلَه حتى استوى فإنه كان لغلامين يتيمين في القرية التي فيها الجدار، وكان تحته كنز لهما من الذهب والفضة، وكان أبوهما رجلا صالحًا، فأراد ربك أن يكبَرا ويبلغا قوتهما، ويستخرجا كنزهما رحمة من ربك بهما، وما فعلتُ يا موسى جميع الذي رأيتَني فعلتُه عن أمري ومن تلقاء نفسي، وإنما فعلته عن أمر الله، ذلك الذي بَيَّنْتُ لك أسبابه هو عاقبة الأمور التي لم تستطع صبرًا على ترك السؤال عنها والإنكار عليَّ فيها.",
+   "sentences": [
+    "Was die Mauer betrifft, deren Neigung ich aufgerichtet habe, bis sie gerade war, so gehörte sie zwei Waisenjungen in der Ortschaft, in der die Mauer stand, und unter ihr lag ein Schatz für sie beide aus Gold und Silber, und ihr Vater war ein rechtschaffener Mann; so wollte dein Herr, dass sie erwachsen werden, ihre Kraft erreichen und ihren Schatz hervorholen, als Barmherzigkeit von deinem Herrn mit ihnen; und ich habe, Musa, nichts von allem, was du mich hast tun sehen, aus eigener Entscheidung und von mir aus getan, sondern ich habe es auf Befehl Allahs getan; dies, dessen Gründe ich dir dargelegt habe, ist das Ende der Dinge, bei denen du nicht die Geduld hattest, davon abzusehen, danach zu fragen und mich dafür zu tadeln."
+   ],
+   "text": "Was die Mauer betrifft, deren Neigung ich aufgerichtet habe, bis sie gerade war, so gehörte sie zwei Waisenjungen in der Ortschaft, in der die Mauer stand, und unter ihr lag ein Schatz für sie beide aus Gold und Silber, und ihr Vater war ein rechtschaffener Mann; so wollte dein Herr, dass sie erwachsen werden, ihre Kraft erreichen und ihren Schatz hervorholen, als Barmherzigkeit von deinem Herrn mit ihnen; und ich habe, Musa, nichts von allem, was du mich hast tun sehen, aus eigener Entscheidung und von mir aus getan, sondern ich habe es auf Befehl Allahs getan; dies, dessen Gründe ich dir dargelegt habe, ist das Ende der Dinge, bei denen du nicht die Geduld hattest, davon abzusehen, danach zu fragen und mich dafür zu tadeln.",
+   "backSentences": [
+    "As for the wall whose lean I set upright until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it was a treasure for them of gold and silver, and their father was a righteous man; so your Lord wished that they come of age, reach their strength and extract their treasure, as a mercy from your Lord to them; and I did not, Musa, do any of what you saw me do on my own account and of my own accord, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from rebuking me for them."
+   ],
+   "backTranslation": "As for the wall whose lean I set upright until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it was a treasure for them of gold and silver, and their father was a righteous man; so your Lord wished that they come of age, reach their strength and extract their treasure, as a mercy from your Lord to them; and I did not, Musa, do any of what you saw me do on my own account and of my own accord, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from rebuking me for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:83",
+   "ar": "ويسألك -أيها الرسول- هؤلاء المشركون من قومك عن خبر ذي القرنين الملك الصالح، قل لهم: سأقصُّ عليكم منه ذِكْرًا تتذكرونه، وتعتبرون به.",
+   "sentences": [
+    "Diese Götzendiener aus deinem Volk fragen dich, o Gesandter, nach der Nachricht von Dhu l-Qarnain, dem rechtschaffenen König; sprich zu ihnen: Ich werde euch davon eine Erwähnung erzählen, an die ihr euch erinnert und aus der ihr Lehre zieht."
+   ],
+   "text": "Diese Götzendiener aus deinem Volk fragen dich, o Gesandter, nach der Nachricht von Dhu l-Qarnain, dem rechtschaffenen König; sprich zu ihnen: Ich werde euch davon eine Erwähnung erzählen, an die ihr euch erinnert und aus der ihr Lehre zieht.",
+   "backSentences": [
+    "These polytheists of your people ask you, O Messenger, about the account of Dhu l-Qarnain, the righteous king; say to them: I will relate to you a mention of him that you will remember and take a lesson from."
+   ],
+   "backTranslation": "These polytheists of your people ask you, O Messenger, about the account of Dhu l-Qarnain, the righteous king; say to them: I will relate to you a mention of him that you will remember and take a lesson from.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:84",
+   "ar": "إنا مكَّنَّا له في الأرض، وآتيناه من كل شيء أسبابًا وطرقًا، يتوصل بها إلى ما يريد مِن فَتْح المدائن وقهر الأعداء وغير ذلك.",
+   "sentences": [
+    "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) Mittel und Wege, durch die er zu dem gelangt, was er will: die Eroberung von Städten, die Bezwingung der Feinde und anderes."
+   ],
+   "text": "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) Mittel und Wege, durch die er zu dem gelangt, was er will: die Eroberung von Städten, die Bezwingung der Feinde und anderes.",
+   "backSentences": [
+    "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) means and ways, by which he reaches what he wants: the conquest of cities, the subjugation of enemies and other things."
+   ],
+   "backTranslation": "(inna makkanna lahu fi l-ardi wa-ataynahu min kulli shay'in) means and ways, by which he reaches what he wants: the conquest of cities, the subjugation of enemies and other things.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "18:84",
+     "ar": "إنا مكَّنَّا له في الأرض، وآتيناه من كل شيء"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:85",
+   "ar": "فأخذ بتلك الأسباب والطرق بجد واجتهاد.",
+   "sentences": [
+    "Da ging er diese Mittel und Wege mit Ernst und Eifer an."
+   ],
+   "text": "Da ging er diese Mittel und Wege mit Ernst und Eifer an.",
+   "backSentences": [
+    "So he took up those means and ways with seriousness and effort."
+   ],
+   "backTranslation": "So he took up those means and ways with seriousness and effort.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:86",
+   "ar": "حتى إذا وصل ذو القرنين إلى مغرب الشمس وجدها في مرأى العين كأنها تغرب في عين حارة ذات طين أسود، ووجد عند مغربها قومًا. قلنا: يا ذا القرنين إما أن تعذبهم بالقتل أو غيره، إن لم يقروا بتوحيد الله، وإما أن تحسن إليهم، فتعلمهم الهدى وتبصرهم الرشاد.",
+   "sentences": [
+    "Als Dhu l-Qarnain schließlich den Ort des Sonnenuntergangs erreichte, fand er sie dem Auge nach so, als ginge sie in einer heißen Quelle mit schwarzem Schlamm unter, und er fand bei ihrem Untergangsort ein Volk.",
+    "(qulna ya dha l-qarnayni imma an) du sie durch Tötung oder anderes bestrafst, wenn sie die Einheit Allahs nicht bekennen, oder dass du ihnen Gutes tust, sodass du sie die Rechtleitung lehrst und ihnen den rechten Weg zeigst."
+   ],
+   "text": "Als Dhu l-Qarnain schließlich den Ort des Sonnenuntergangs erreichte, fand er sie dem Auge nach so, als ginge sie in einer heißen Quelle mit schwarzem Schlamm unter, und er fand bei ihrem Untergangsort ein Volk. (qulna ya dha l-qarnayni imma an) du sie durch Tötung oder anderes bestrafst, wenn sie die Einheit Allahs nicht bekennen, oder dass du ihnen Gutes tust, sodass du sie die Rechtleitung lehrst und ihnen den rechten Weg zeigst.",
+   "backSentences": [
+    "When Dhu l-Qarnain finally reached the place where the sun sets, he found it, to the eye, as if it were setting in a hot spring of black mud, and he found a people at its setting place.",
+    "(qulna ya dha l-qarnayni imma an) you punish them by killing or otherwise, if they do not acknowledge the oneness of Allah, or that you treat them well, so that you teach them the guidance and show them the right way."
+   ],
+   "backTranslation": "When Dhu l-Qarnain finally reached the place where the sun sets, he found it, to the eye, as if it were setting in a hot spring of black mud, and he found a people at its setting place. (qulna ya dha l-qarnayni imma an) you punish them by killing or otherwise, if they do not acknowledge the oneness of Allah, or that you treat them well, so that you teach them the guidance and show them the right way.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:86",
+     "ar": "قلنا: يا ذا القرنين إما أن"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:87",
+   "ar": "قال ذو القرنين: أمَّا مَن ظلم نفسه منهم فكفر بربه، فسوف نعذبه في الدنيا، ثم يرجع إلى ربه، فيعذبه عذابًا عظيمًا في نار جهنم.",
+   "sentences": [
+    "Dhu l-Qarnain sagte: Was den betrifft, der von ihnen sich selbst Unrecht tat und seinem Herrn gegenüber ungläubig war, so werden wir ihn im Diesseits bestrafen, dann kehrt er zu seinem Herrn zurück, und Er bestraft ihn mit einer gewaltigen Strafe im Feuer der Hölle."
+   ],
+   "text": "Dhu l-Qarnain sagte: Was den betrifft, der von ihnen sich selbst Unrecht tat und seinem Herrn gegenüber ungläubig war, so werden wir ihn im Diesseits bestrafen, dann kehrt er zu seinem Herrn zurück, und Er bestraft ihn mit einer gewaltigen Strafe im Feuer der Hölle.",
+   "backSentences": [
+    "Dhu l-Qarnain said: As for the one of them who wronged himself and disbelieved in his Lord, we will punish him in this world, then he returns to his Lord, and He punishes him with a mighty punishment in the Fire of Hell."
+   ],
+   "backTranslation": "Dhu l-Qarnain said: As for the one of them who wronged himself and disbelieved in his Lord, we will punish him in this world, then he returns to his Lord, and He punishes him with a mighty punishment in the Fire of Hell.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:88",
+   "ar": "وأما مَن آمن منهم بربه فصدَّق به ووحَّده وعمل بطاعته فله الجنة ثوابًا من الله، وسنحسن إليه، ونلين له في القول ونيسِّر له المعاملة.",
+   "sentences": [
+    "Was aber den betrifft, der von ihnen an seinen Herrn geglaubt hat, Ihn für wahr hielt, Ihn als den Einen bekannte und im Gehorsam gegen Ihn handelte, so hat er das Paradies als Lohn von Allah, und wir werden ihm Gutes tun, ihm in der Rede sanft begegnen und ihm den Umgang erleichtern."
+   ],
+   "text": "Was aber den betrifft, der von ihnen an seinen Herrn geglaubt hat, Ihn für wahr hielt, Ihn als den Einen bekannte und im Gehorsam gegen Ihn handelte, so hat er das Paradies als Lohn von Allah, und wir werden ihm Gutes tun, ihm in der Rede sanft begegnen und ihm den Umgang erleichtern.",
+   "backSentences": [
+    "As for the one of them who believed in his Lord, held Him true, acknowledged Him as One and acted in obedience to Him, he has Paradise as a reward from Allah, and we will do good to him, be gentle with him in speech and make dealings easy for him."
+   ],
+   "backTranslation": "As for the one of them who believed in his Lord, held Him true, acknowledged Him as One and acted in obedience to Him, he has Paradise as a reward from Allah, and we will do good to him, be gentle with him in speech and make dealings easy for him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:89",
+   "ar": "ثم رجع ذو القرنين إلى المشرق متبعًا الأسباب التي أعطاه الله إياها.",
+   "sentences": [
+    "Dann kehrte Dhu l-Qarnain nach Osten zurück, indem er den Mitteln folgte, die Allah ihm gegeben hatte."
+   ],
+   "text": "Dann kehrte Dhu l-Qarnain nach Osten zurück, indem er den Mitteln folgte, die Allah ihm gegeben hatte.",
+   "backSentences": [
+    "Then Dhu l-Qarnain returned to the east, following the means that Allah had given him."
+   ],
+   "backTranslation": "Then Dhu l-Qarnain returned to the east, following the means that Allah had given him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:90",
+   "ar": "حتى إذا وصل إلى مطلع الشمس وجدها تطلع على قوم ليس لهم بناء يسترهم، ولا شجر يظلهم من الشمس.",
+   "sentences": [
+    "Als er schließlich zu (matli'a sh-shamsi wajadaha tatlu'u 'ala qawmin) gelangte, hatten sie kein Gebäude, das sie verbarg, und keinen Baum, der sie vor der Sonne beschattete."
+   ],
+   "text": "Als er schließlich zu (matli'a sh-shamsi wajadaha tatlu'u 'ala qawmin) gelangte, hatten sie kein Gebäude, das sie verbarg, und keinen Baum, der sie vor der Sonne beschattete.",
+   "backSentences": [
+    "When he finally reached (matli'a sh-shamsi wajadaha tatlu'u 'ala qawmin), they had no building to shelter them and no tree to shade them from the sun."
+   ],
+   "backTranslation": "When he finally reached (matli'a sh-shamsi wajadaha tatlu'u 'ala qawmin), they had no building to shelter them and no tree to shade them from the sun.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "18:90",
+     "ar": "مطلع الشمس وجدها تطلع على قوم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:18:91",
+   "ar": "كذلك وقد أحاط عِلْمُنا بما عنده من الخير والأسباب العظيمة، حيثما توجَّه وسار.",
+   "sentences": [
+    "So war es, und Unser Wissen hat umfasst, was er an Gutem und gewaltigen Mitteln besaß, wohin er sich auch wandte und zog."
+   ],
+   "text": "So war es, und Unser Wissen hat umfasst, was er an Gutem und gewaltigen Mitteln besaß, wohin er sich auch wandte und zog.",
+   "backSentences": [
+    "So it was, and Our knowledge encompassed what he had of good and great means, wherever he turned and went."
+   ],
+   "backTranslation": "So it was, and Our knowledge encompassed what he had of good and great means, wherever he turned and went.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:19:47",
    "ar": "قال إبراهيم لأبيه: سلام عليك مني فلا ينالك مني ما تكره، وسوف أدعو الله لك بالهداية والمغفرة. إن ربي كان رحيمًا رؤوفًا بحالي يجيبني إذا دعوته.",
    "sentences": [
