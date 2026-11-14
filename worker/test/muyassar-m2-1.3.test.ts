@@ -273,6 +273,20 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: [{ ref: '9:9', ar: 'وقال لهم' }] }), 'ms', c)).join()).toMatch(/strict part of that ayah/)
   })
 
+  it('decision 71: «ة» and «ه» are one letter when the Muyassar’s words are matched to the ayah (ur 9:20 «درجه» for «درجة»); the quote stays the ayah’s bytes', async () => {
+    const AYAH_T = 'قَالَ إِنَّ لَهُ دَرَجَةً عَظِيمَةً عِندَ اللَّهِ'
+    const arT = 'فقال: له درجه عظيمه عند الله، فاعلموا.'
+    const c = { ...ctxFor('ur', { 'quran:1:1': arT }), ayah: () => ({ ar: AYAH_T, en: null }), ayahText: (ref: string) => (ref === '9:9' ? AYAH_T : null) }
+    const quoted = ['تو اس نے کہا: (لَهُ دَرَجَةً عَظِيمَةً عِندَ اللَّهِ)، تو جان لو۔']
+    const r = row('ur', 'quran:1:1', arT, quoted, ['Then he said: (the ayah\'s Arabic words, kept as they are), so know it.'], { partialQuotes: [{ ref: '9:9', ar: 'له درجه عظيمه عند الله' }] })
+    const found = (await partialQuotesOf(r, 'ur', c)) as { errors: string[]; exempt: string[] }
+    expect(found.errors).toEqual([])
+    expect(found.exempt).toEqual(['لَهُ دَرَجَةً عَظِيمَةً عِندَ اللَّهِ'])
+    // the quote written in the translation must still be the ayah's own bytes, not the Muyassar's «ه»
+    const bad = ['تو اس نے کہا: (لَهُ دَرَجَهً عَظِيمَهً عِندَ اللَّهِ)، تو جان لو۔']
+    expect(((await partialQuotesOf({ ...r, sentences: bad }, 'ur', c)) as { errors: string[] }).errors.join()).toMatch(/byte for byte/)
+  })
+
   it('decision 65: the app’s guard is read without the declared quote, and an undeclared copy still fails', async () => {
     // six of the made-up ayah's seven words: the guard sees four of them between the quotation marks
     const six = 'إِنَّهُ نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ وَحْدَهُ'
