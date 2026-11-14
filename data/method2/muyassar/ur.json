@@ -226,6 +226,491 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:59",
+   "ar": "ولا يظنن الذين جحدوا آيات الله أنهم فاتوا ونجَوْا، وأن الله لا يقدر عليهم، إنهم لن يُفْلِتوا من عذاب الله.",
+   "sentences": [
+    "اور وہ لوگ جنہوں نے اللہ کی آیتوں کا انکار کیا یہ ہرگز گمان نہ کریں کہ وہ آگے نکل گئے اور بچ گئے، اور یہ کہ اللہ ان پر قدرت نہیں رکھتا، بے شک وہ اللہ کے عذاب سے ہرگز بچ کر نہیں نکل سکیں گے۔"
+   ],
+   "text": "اور وہ لوگ جنہوں نے اللہ کی آیتوں کا انکار کیا یہ ہرگز گمان نہ کریں کہ وہ آگے نکل گئے اور بچ گئے، اور یہ کہ اللہ ان پر قدرت نہیں رکھتا، بے شک وہ اللہ کے عذاب سے ہرگز بچ کر نہیں نکل سکیں گے۔",
+   "backSentences": [
+    "And let those who rejected Allah's signs not think that they have gotten ahead and escaped, and that Allah has no power over them, indeed they will never slip away from Allah's punishment."
+   ],
+   "backTranslation": "And let those who rejected Allah's signs not think that they have gotten ahead and escaped, and that Allah has no power over them, indeed they will never slip away from Allah's punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:62",
+   "ar": "وإن أراد الذين عاهدوك المكر بك فإن الله سيكفيك خداعهم؛ إنه هو الذي أنزل عليك نصره وقوَّاك بالمؤمنين من المهاجرين والأنصار، وجَمَع بين قلوبهم بعد التفرق، لو أنفقت مال الدنيا على جمع قلوبهم ما استطعت إلى ذلك سبيلا ولكن الله جمع بينها على الإيمان فأصبحوا إخوانًا متحابين، إنه عزيز في مُلْكه، حكيم في أمره وتدبيره.",
+   "sentences": [
+    "اور اگر وہ لوگ جنہوں نے آپ سے عہد کیا آپ کے ساتھ فریب کرنا چاہیں تو اللہ ان کے فریب سے آپ کو کافی ہو جائے گا؛",
+    "وہی ہے جس نے آپ پر اپنی مدد نازل کی اور مہاجرین اور انصار میں سے مومنوں کے ذریعے آپ کو قوت دی، اور ان کے دلوں کو ان کے بکھرنے کے بعد جوڑ دیا، اگر آپ دنیا کا مال ان کے دل جوڑنے پر خرچ کر دیتے تو اس کی طاقت نہ پاتے لیکن اللہ نے ایمان پر ان کے دل جوڑ دیے تو وہ باہم محبت کرنے والے بھائی بن گئے، بے شک وہ اپنی سلطنت میں غالب ہے، اپنے حکم اور تدبیر میں حکمت والا ہے۔"
+   ],
+   "text": "اور اگر وہ لوگ جنہوں نے آپ سے عہد کیا آپ کے ساتھ فریب کرنا چاہیں تو اللہ ان کے فریب سے آپ کو کافی ہو جائے گا؛ وہی ہے جس نے آپ پر اپنی مدد نازل کی اور مہاجرین اور انصار میں سے مومنوں کے ذریعے آپ کو قوت دی، اور ان کے دلوں کو ان کے بکھرنے کے بعد جوڑ دیا، اگر آپ دنیا کا مال ان کے دل جوڑنے پر خرچ کر دیتے تو اس کی طاقت نہ پاتے لیکن اللہ نے ایمان پر ان کے دل جوڑ دیے تو وہ باہم محبت کرنے والے بھائی بن گئے، بے شک وہ اپنی سلطنت میں غالب ہے، اپنے حکم اور تدبیر میں حکمت والا ہے۔",
+   "backSentences": [
+    "And if those who made a covenant with you want to deceive you, Allah will suffice you against their deception;",
+    "He is the One who sent down His help upon you and strengthened you with the believers of the Emigrants and the Helpers, and joined their hearts after their dispersion, had you spent the wealth of the world to join their hearts you could not have done so, but Allah joined them upon faith so they became brothers who love one another, indeed He is Mighty in His dominion, Wise in His command and management."
+   ],
+   "backTranslation": "And if those who made a covenant with you want to deceive you, Allah will suffice you against their deception; He is the One who sent down His help upon you and strengthened you with the believers of the Emigrants and the Helpers, and joined their hearts after their dispersion, had you spent the wealth of the world to join their hearts you could not have done so, but Allah joined them upon faith so they became brothers who love one another, indeed He is Mighty in His dominion, Wise in His command and management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:64",
+   "ar": "يا أيها النبي إن الله كافيك، وكافي الذين معك من المؤمنين شرَّ أعدائكم.",
+   "sentences": [
+    "اے نبی، بے شک اللہ آپ کے لیے کافی ہے، اور آپ کے ساتھ والے مومنوں کے لیے بھی آپ کے دشمنوں کے شر سے کافی ہے۔"
+   ],
+   "text": "اے نبی، بے شک اللہ آپ کے لیے کافی ہے، اور آپ کے ساتھ والے مومنوں کے لیے بھی آپ کے دشمنوں کے شر سے کافی ہے۔",
+   "backSentences": [
+    "O Prophet, Allah is sufficient for you, and sufficient for the believers with you against the evil of your enemies."
+   ],
+   "backTranslation": "O Prophet, Allah is sufficient for you, and sufficient for the believers with you against the evil of your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:9",
+   "ar": "استبدلوا بآيات الله عرض الدنيا التافه، فأعرضوا عن الحق ومنعوا الراغبين في الإسلام عن الدخول فيه، لقد قَبُح فعلهم، وساء صنيعهم.",
+   "sentences": [
+    "انہوں نے اللہ کی آیتوں کے بدلے دنیا کا حقیر سا سامان لے لیا، پھر حق سے منہ موڑ لیا اور اسلام میں داخل ہونے کے خواہش مندوں کو اس میں داخل ہونے سے روکا، ان کا عمل بہت برا ہوا اور ان کا کیا ہوا بہت برا ہے۔"
+   ],
+   "text": "انہوں نے اللہ کی آیتوں کے بدلے دنیا کا حقیر سا سامان لے لیا، پھر حق سے منہ موڑ لیا اور اسلام میں داخل ہونے کے خواہش مندوں کو اس میں داخل ہونے سے روکا، ان کا عمل بہت برا ہوا اور ان کا کیا ہوا بہت برا ہے۔",
+   "backSentences": [
+    "They exchanged Allah's signs for the paltry goods of this world, then turned away from the truth and prevented those desiring Islam from entering it, their deed was very evil and what they did is very bad."
+   ],
+   "backTranslation": "They exchanged Allah's signs for the paltry goods of this world, then turned away from the truth and prevented those desiring Islam from entering it, their deed was very evil and what they did is very bad.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:14",
+   "ar": "يا معشر المؤمنين قاتلوا أعداء الله يعذبهم عز وجل بأيديكم، ويذلهم بالهزيمة والخزي، وينصركم عليهم، ويُعْلِ كلمته، ويشف بهزيمتهم صدوركم التي طالما لحق بها الحزن والغم من كيد هؤلاء المشركين، ويُذْهِب عن قلوب المؤمنين الغيظ. ومن تاب من هؤلاء المعاندين فإن الله يتوب على من يشاء. والله عليم بصدق توبة التائب، حكيم في تدبيره وصنعه ووَضْع تشريعاته لعباده.",
+   "sentences": [
+    "اے مومنو کی جماعت، اللہ کے دشمنوں سے لڑو، وہ عز و جل انہیں تمہارے ہاتھوں سے عذاب دے گا، شکست اور رسوائی سے انہیں ذلیل کرے گا، تمہیں ان پر فتح دے گا، اپنا کلمہ بلند کرے گا، اور ان کی شکست سے تمہارے ان سینوں کو شفا دے گا جنہیں ان مشرکوں کی چال سے طویل عرصے تک غم اور رنج پہنچتا رہا، اور مومنوں کے دلوں سے غصہ دور کر دے گا۔",
+    "اور ان ضدی لوگوں میں سے جو توبہ کرے تو اللہ جس کی چاہے توبہ قبول کرتا ہے۔",
+    "اور اللہ توبہ کرنے والے کی توبہ کی سچائی کو جاننے والا ہے، اپنی تدبیر اور تخلیق اور اپنے بندوں کے لیے احکام مقرر کرنے میں حکمت والا ہے۔"
+   ],
+   "text": "اے مومنو کی جماعت، اللہ کے دشمنوں سے لڑو، وہ عز و جل انہیں تمہارے ہاتھوں سے عذاب دے گا، شکست اور رسوائی سے انہیں ذلیل کرے گا، تمہیں ان پر فتح دے گا، اپنا کلمہ بلند کرے گا، اور ان کی شکست سے تمہارے ان سینوں کو شفا دے گا جنہیں ان مشرکوں کی چال سے طویل عرصے تک غم اور رنج پہنچتا رہا، اور مومنوں کے دلوں سے غصہ دور کر دے گا۔ اور ان ضدی لوگوں میں سے جو توبہ کرے تو اللہ جس کی چاہے توبہ قبول کرتا ہے۔ اور اللہ توبہ کرنے والے کی توبہ کی سچائی کو جاننے والا ہے، اپنی تدبیر اور تخلیق اور اپنے بندوں کے لیے احکام مقرر کرنے میں حکمت والا ہے۔",
+   "backSentences": [
+    "O company of believers, fight Allah's enemies, He, the Mighty and Majestic, will punish them by your hands, humble them with defeat and disgrace, give you victory over them, raise His word, and heal with their defeat your chests that were long afflicted with grief and distress by the scheming of these polytheists, and remove rage from the hearts of the believers.",
+    "And whoever of these obstinate ones repents, Allah accepts the repentance of whom He wills.",
+    "And Allah is Knowing of the sincerity of the repenter's repentance, Wise in His management and creation and in laying down His laws for His servants."
+   ],
+   "backTranslation": "O company of believers, fight Allah's enemies, He, the Mighty and Majestic, will punish them by your hands, humble them with defeat and disgrace, give you victory over them, raise His word, and heal with their defeat your chests that were long afflicted with grief and distress by the scheming of these polytheists, and remove rage from the hearts of the believers. And whoever of these obstinate ones repents, Allah accepts the repentance of whom He wills. And Allah is Knowing of the sincerity of the repenter's repentance, Wise in His management and creation and in laying down His laws for His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:20",
+   "ar": "الذين آمنوا بالله وتركوا دار الكفر قاصدين دار الإسلام، وبذلوا أموالهم وأنفسهم في الجهاد لإعلاء كلمة الله، هؤلاء أعظم درجه عند الله، وأولئك هم الفائزون برضوانه.",
+   "sentences": [
+    "جنہوں نے اللہ پر ایمان لایا اور کفر کا گھر چھوڑ کر اسلام کے گھر کا قصد کیا اور اللہ کے کلمے کی بلندی کے لیے جہاد میں اپنے مال اور جانیں خرچ کیں، یہ لوگ اللہ کے نزدیک درجے میں سب سے بڑے ہیں، اور یہی لوگ اس کی رضامندی کے ساتھ کامیاب ہونے والے ہیں۔"
+   ],
+   "text": "جنہوں نے اللہ پر ایمان لایا اور کفر کا گھر چھوڑ کر اسلام کے گھر کا قصد کیا اور اللہ کے کلمے کی بلندی کے لیے جہاد میں اپنے مال اور جانیں خرچ کیں، یہ لوگ اللہ کے نزدیک درجے میں سب سے بڑے ہیں، اور یہی لوگ اس کی رضامندی کے ساتھ کامیاب ہونے والے ہیں۔",
+   "backSentences": [
+    "Those who believed in Allah and left the land of disbelief intending the land of Islam, and spent their wealth and lives in jihad to raise Allah's word, these are the greatest in rank with Allah, and they are the ones who succeed with His good pleasure."
+   ],
+   "backTranslation": "Those who believed in Allah and left the land of disbelief intending the land of Islam, and spent their wealth and lives in jihad to raise Allah's word, these are the greatest in rank with Allah, and they are the ones who succeed with His good pleasure.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:21",
+   "ar": "إن هؤلاء المؤمنين المهاجرين لهم البشرى من ربهم بالرحمة الواسعة والرضوان الذي لا سخط بعده، ومصيرهم إلى جنات الخلد والنعيم الدائم.",
+   "sentences": [
+    "بے شک یہ مہاجر مومن ان کے لیے ان کے رب کی طرف سے وسیع رحمت اور ایسی رضامندی کی خوشخبری ہے جس کے بعد کوئی ناراضی نہیں، اور ان کا ٹھکانا ہمیشگی کی جنتیں اور دائمی نعمتیں ہیں۔"
+   ],
+   "text": "بے شک یہ مہاجر مومن ان کے لیے ان کے رب کی طرف سے وسیع رحمت اور ایسی رضامندی کی خوشخبری ہے جس کے بعد کوئی ناراضی نہیں، اور ان کا ٹھکانا ہمیشگی کی جنتیں اور دائمی نعمتیں ہیں۔",
+   "backSentences": [
+    "Indeed these emigrant believers have glad tidings from their Lord of vast mercy and a good pleasure after which there is no anger, and their destination is the gardens of eternity and lasting bliss."
+   ],
+   "backTranslation": "Indeed these emigrant believers have glad tidings from their Lord of vast mercy and a good pleasure after which there is no anger, and their destination is the gardens of eternity and lasting bliss.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:25",
+   "ar": "لقد أنزل الله نَصْرَه عليكم في مواقع كثيرة عندما أخذتم بالأسباب وتوكلتم على الله. ويوم غزوة (حنين) قلتم: لن نُغْلَبَ اليوم0 من قلة، فغرَّتكم الكثرة فلم تنفعكم، وظهر عليكم العدو فلم تجدوا ملجأً في الأرض الواسعة ففررتم منهزمين.",
+   "sentences": [
+    "اللہ نے بہت سے مقامات پر تم پر اپنی مدد نازل کی جب تم نے اسباب اختیار کیے اور اللہ پر بھروسا کیا۔",
+    "اور غزوۂ حنین کے دن تم نے کہا: آج ہم کمی کی وجہ سے ہرگز مغلوب نہیں ہوں گے، تو کثرت نے تمہیں فریب میں ڈال دیا اور وہ تمہارے کام نہ آئی، اور دشمن تم پر غالب آ گیا اور تمہیں کشادہ زمین میں کوئی پناہ نہ ملی تو تم شکست کھا کر بھاگ گئے۔"
+   ],
+   "text": "اللہ نے بہت سے مقامات پر تم پر اپنی مدد نازل کی جب تم نے اسباب اختیار کیے اور اللہ پر بھروسا کیا۔ اور غزوۂ حنین کے دن تم نے کہا: آج ہم کمی کی وجہ سے ہرگز مغلوب نہیں ہوں گے، تو کثرت نے تمہیں فریب میں ڈال دیا اور وہ تمہارے کام نہ آئی، اور دشمن تم پر غالب آ گیا اور تمہیں کشادہ زمین میں کوئی پناہ نہ ملی تو تم شکست کھا کر بھاگ گئے۔",
+   "backSentences": [
+    "Allah sent down His help upon you in many places when you took the means and put your trust in Allah.",
+    "And on the day of the expedition of Hunayn you said: Today we will never be defeated because of fewness, so numbers deluded you and did not benefit you, and the enemy prevailed over you and you found no refuge in the wide earth, so you fled defeated."
+   ],
+   "backTranslation": "Allah sent down His help upon you in many places when you took the means and put your trust in Allah. And on the day of the expedition of Hunayn you said: Today we will never be defeated because of fewness, so numbers deluded you and did not benefit you, and the enemy prevailed over you and you found no refuge in the wide earth, so you fled defeated.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:26",
+   "ar": "ثم أنزل الله الطمأنينة على رسوله وعلى المؤمنين فثبتوا، وأمدَّهم بجنود من الملائكة لم يروها، فنصرهم على عدوهم، وعذَّب الذين كفروا. وتلك عقوبة الله للصادِّين عن دينه، المكذِّبين لرسوله.",
+   "sentences": [
+    "پھر اللہ نے اپنے رسول اور مومنوں پر سکون نازل کیا تو وہ ثابت قدم رہے، اور ایسے فرشتوں کے لشکروں سے ان کی مدد کی جنہیں انہوں نے نہیں دیکھا، تو انہیں ان کے دشمن پر فتح دی، اور کافروں کو عذاب دیا۔",
+    "اور یہ اللہ کی سزا ہے ان لوگوں کے لیے جو اس کے دین سے روکنے والے اور اس کے رسول کو جھٹلانے والے ہیں۔"
+   ],
+   "text": "پھر اللہ نے اپنے رسول اور مومنوں پر سکون نازل کیا تو وہ ثابت قدم رہے، اور ایسے فرشتوں کے لشکروں سے ان کی مدد کی جنہیں انہوں نے نہیں دیکھا، تو انہیں ان کے دشمن پر فتح دی، اور کافروں کو عذاب دیا۔ اور یہ اللہ کی سزا ہے ان لوگوں کے لیے جو اس کے دین سے روکنے والے اور اس کے رسول کو جھٹلانے والے ہیں۔",
+   "backSentences": [
+    "Then Allah sent down tranquillity upon His Messenger and the believers so they stood firm, and aided them with armies of angels they did not see, so He gave them victory over their enemy, and punished those who disbelieved.",
+    "And that is Allah's punishment for those who bar from His religion and deny His Messenger."
+   ],
+   "backTranslation": "Then Allah sent down tranquillity upon His Messenger and the believers so they stood firm, and aided them with armies of angels they did not see, so He gave them victory over their enemy, and punished those who disbelieved. And that is Allah's punishment for those who bar from His religion and deny His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:30",
+   "ar": "لقد أشرك اليهود بالله عندما زعموا أن عزيرًا ابن الله. وأشرك النصارى بالله عندما ادَّعوا أن المسيح ابن الله. وهذا القول اختلقوه من عند أنفسهم، وهم بذلك يشابهون قول المشركين من قبلهم. قَاتَلَ الله المشركين جميعًا كيف يعدلون عن الحق إلى الباطل؟",
+   "sentences": [
+    "یہودیوں نے اللہ کے ساتھ شرک کیا جب انہوں نے گمان کیا کہ عزیر اللہ کے بیٹے ہیں۔",
+    "اور نصاریٰ نے اللہ کے ساتھ شرک کیا جب انہوں نے دعویٰ کیا کہ مسیح اللہ کے بیٹے ہیں۔",
+    "اور یہ بات انہوں نے اپنے پاس سے گھڑی، اور وہ اس میں اپنے سے پہلے کے مشرکوں کی بات سے مشابہت رکھتے ہیں۔",
+    "اللہ ان سب مشرکوں کو ہلاک کرے، وہ حق سے باطل کی طرف کیسے پھرتے ہیں؟"
+   ],
+   "text": "یہودیوں نے اللہ کے ساتھ شرک کیا جب انہوں نے گمان کیا کہ عزیر اللہ کے بیٹے ہیں۔ اور نصاریٰ نے اللہ کے ساتھ شرک کیا جب انہوں نے دعویٰ کیا کہ مسیح اللہ کے بیٹے ہیں۔ اور یہ بات انہوں نے اپنے پاس سے گھڑی، اور وہ اس میں اپنے سے پہلے کے مشرکوں کی بات سے مشابہت رکھتے ہیں۔ اللہ ان سب مشرکوں کو ہلاک کرے، وہ حق سے باطل کی طرف کیسے پھرتے ہیں؟",
+   "backSentences": [
+    "The Jews associated others with Allah when they claimed that Uzair is the son of Allah.",
+    "And the Christians associated others with Allah when they claimed that the Messiah is the son of Allah.",
+    "And this saying they invented from themselves, and in it they resemble the saying of the polytheists before them.",
+    "May Allah destroy all the polytheists, how are they turned from the truth to falsehood?"
+   ],
+   "backTranslation": "The Jews associated others with Allah when they claimed that Uzair is the son of Allah. And the Christians associated others with Allah when they claimed that the Messiah is the son of Allah. And this saying they invented from themselves, and in it they resemble the saying of the polytheists before them. May Allah destroy all the polytheists, how are they turned from the truth to falsehood?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:35",
+   "ar": "يوم القيامة توضع قطع الذهب والفضة في النار، فإذا اشتدت حرارتها أُحرقت بها جباه أصحابها وجنوبهم وظهورهم. وقيل لهم توبيخًا: هذا مالكم الذي أمسكتموه ومنعتم منه حقوق الله، فذوقوا العذاب الموجع؛ بسبب كنزكم وإمساككم.",
+   "sentences": [
+    "قیامت کے دن سونے اور چاندی کے ٹکڑے آگ میں رکھے جائیں گے، پھر جب ان کی حرارت شدید ہو جائے گی تو ان سے ان کے مالکوں کی پیشانیاں، پہلو اور پیٹھیں داغی جائیں گی۔",
+    "اور ان سے ملامت کے طور پر کہا جائے گا: یہ تمہارا مال ہے جسے تم نے روکے رکھا اور اس میں سے اللہ کے حقوق ادا نہ کیے، تو درد ناک عذاب چکھو؛",
+    "اس سبب سے کہ تم نے اسے جمع کر کے رکھا اور روکے رکھا۔"
+   ],
+   "text": "قیامت کے دن سونے اور چاندی کے ٹکڑے آگ میں رکھے جائیں گے، پھر جب ان کی حرارت شدید ہو جائے گی تو ان سے ان کے مالکوں کی پیشانیاں، پہلو اور پیٹھیں داغی جائیں گی۔ اور ان سے ملامت کے طور پر کہا جائے گا: یہ تمہارا مال ہے جسے تم نے روکے رکھا اور اس میں سے اللہ کے حقوق ادا نہ کیے، تو درد ناک عذاب چکھو؛ اس سبب سے کہ تم نے اسے جمع کر کے رکھا اور روکے رکھا۔",
+   "backSentences": [
+    "On the Day of Resurrection pieces of gold and silver will be placed in the fire, then when their heat becomes intense, the foreheads, sides and backs of their owners will be branded with them.",
+    "And it will be said to them in rebuke: This is your wealth which you held back and from which you withheld Allah's rights, so taste the painful punishment;",
+    "because you hoarded it and held it back."
+   ],
+   "backTranslation": "On the Day of Resurrection pieces of gold and silver will be placed in the fire, then when their heat becomes intense, the foreheads, sides and backs of their owners will be branded with them. And it will be said to them in rebuke: This is your wealth which you held back and from which you withheld Allah's rights, so taste the painful punishment; because you hoarded it and held it back.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:38",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، ما بالكم إذا قيل لكم: اخرجوا إلى الجهاد في سبيل الله لقتال أعدائكم تكاسلتم ولزمتم مساكنكم؟ هل آثرتم حظوظكم الدنيوية على نعيم الآخرة؟ فما تستمتعون به في الدنيا قليل زائل، أما نعيم الآخرة الذي أعده الله للمؤمنين المجاهدين فكثير دائم.",
+   "sentences": [
+    "اے ان لوگوں، جنہوں نے اللہ اور اس کے رسول کی تصدیق کی اور اس کی شریعت پر عمل کیا، تمہیں کیا ہوا کہ جب تم سے کہا جاتا ہے: اللہ کی راہ میں اپنے دشمنوں سے لڑنے کے لیے جہاد کی طرف نکلو تو تم سستی کرتے ہو اور اپنے گھروں سے چمٹ جاتے ہو؟",
+    "کیا تم نے آخرت کی نعمتوں پر اپنے دنیوی فائدوں کو ترجیح دی؟",
+    "تو دنیا میں جس سے تم لطف اٹھاتے ہو وہ تھوڑا اور فنا ہونے والا ہے، اور آخرت کی نعمت جو اللہ نے مجاہد مومنوں کے لیے تیار کی ہے وہ بہت اور ہمیشہ رہنے والی ہے۔"
+   ],
+   "text": "اے ان لوگوں، جنہوں نے اللہ اور اس کے رسول کی تصدیق کی اور اس کی شریعت پر عمل کیا، تمہیں کیا ہوا کہ جب تم سے کہا جاتا ہے: اللہ کی راہ میں اپنے دشمنوں سے لڑنے کے لیے جہاد کی طرف نکلو تو تم سستی کرتے ہو اور اپنے گھروں سے چمٹ جاتے ہو؟ کیا تم نے آخرت کی نعمتوں پر اپنے دنیوی فائدوں کو ترجیح دی؟ تو دنیا میں جس سے تم لطف اٹھاتے ہو وہ تھوڑا اور فنا ہونے والا ہے، اور آخرت کی نعمت جو اللہ نے مجاہد مومنوں کے لیے تیار کی ہے وہ بہت اور ہمیشہ رہنے والی ہے۔",
+   "backSentences": [
+    "O you who affirmed Allah and His Messenger and acted by His law, what is the matter with you that when it is said to you: Go out to jihad in the way of Allah to fight your enemies, you become sluggish and cling to your homes?",
+    "Have you preferred your worldly gains over the bliss of the Hereafter?",
+    "What you enjoy in this world is little and fleeting, but the bliss of the Hereafter that Allah has prepared for the striving believers is abundant and lasting."
+   ],
+   "backTranslation": "O you who affirmed Allah and His Messenger and acted by His law, what is the matter with you that when it is said to you: Go out to jihad in the way of Allah to fight your enemies, you become sluggish and cling to your homes? Have you preferred your worldly gains over the bliss of the Hereafter? What you enjoy in this world is little and fleeting, but the bliss of the Hereafter that Allah has prepared for the striving believers is abundant and lasting.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:59",
+   "ar": "ولو أن هؤلاء الذين يعيبونك في قسمة الصدقات رضوا بما قسم الله ورسوله لهم، وقالوا: حسبنا الله، سيؤتينا الله من فضله، ويعطينا رسوله مما آتاه الله، إنا نرغب أن يوسع الله علينا، فيغنينا عن الصدقة وعن صدقات الناس. لو فعلوا ذلك لكان خيرًا لهم وأجدى.",
+   "sentences": [
+    "اور اگر یہ لوگ جو صدقات کی تقسیم میں آپ پر عیب لگاتے ہیں اس پر راضی ہو جاتے جو اللہ اور اس کے رسول نے ان کے لیے تقسیم کیا، (وَقَالُوا حَسْبُنَا اللَّهُ سَيُؤْتِينَا اللَّهُ مِن فَضْلِهِ) اور اس کا رسول ہمیں اس میں سے دے گا جو اللہ نے اسے دیا ہے، ہم اس کی رغبت رکھتے ہیں کہ اللہ ہم پر وسعت کرے تو ہمیں صدقے سے اور لوگوں کے صدقات سے بے نیاز کر دے۔",
+    "اگر وہ ایسا کرتے تو یہ ان کے لیے بہتر اور زیادہ مفید ہوتا۔"
+   ],
+   "text": "اور اگر یہ لوگ جو صدقات کی تقسیم میں آپ پر عیب لگاتے ہیں اس پر راضی ہو جاتے جو اللہ اور اس کے رسول نے ان کے لیے تقسیم کیا، (وَقَالُوا حَسْبُنَا اللَّهُ سَيُؤْتِينَا اللَّهُ مِن فَضْلِهِ) اور اس کا رسول ہمیں اس میں سے دے گا جو اللہ نے اسے دیا ہے، ہم اس کی رغبت رکھتے ہیں کہ اللہ ہم پر وسعت کرے تو ہمیں صدقے سے اور لوگوں کے صدقات سے بے نیاز کر دے۔ اگر وہ ایسا کرتے تو یہ ان کے لیے بہتر اور زیادہ مفید ہوتا۔",
+   "backSentences": [
+    "And if these who find fault with you in the distribution of charity had been satisfied with what Allah and His Messenger apportioned for them, (waqalu hasbuna Allahu sayu'tina Allahu min fadlihi) and His Messenger will give us of what Allah has given him, we desire that Allah expand for us and make us independent of charity and of people's charity.",
+    "Had they done that, it would have been better and more beneficial for them."
+   ],
+   "backTranslation": "And if these who find fault with you in the distribution of charity had been satisfied with what Allah and His Messenger apportioned for them, (waqalu hasbuna Allahu sayu'tina Allahu min fadlihi) and His Messenger will give us of what Allah has given him, we desire that Allah expand for us and make us independent of charity and of people's charity. Had they done that, it would have been better and more beneficial for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:59",
+     "ar": "وقالوا: حسبنا الله، سيؤتينا الله من فضله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:62",
+   "ar": "يحلف المنافقون الأيمان الكاذبة، ويقدمون الأعذار الملفقة؛ ليُرضُوا المؤمنين، والله ورسوله أحق وأولى أن يُرضُوهما بالإيمان بهما وطاعتهما، إن كانوا مؤمنين حقًا.",
+   "sentences": [
+    "منافق جھوٹی قسمیں کھاتے ہیں اور گھڑے ہوئے عذر پیش کرتے ہیں؛",
+    "تاکہ مومنوں کو راضی کر دیں، حالانکہ اللہ اور اس کا رسول اس بات کے زیادہ حق دار اور زیادہ لائق ہیں کہ انہیں ان پر ایمان لا کر اور ان کی اطاعت کر کے راضی کیا جائے، اگر وہ واقعی مومن ہیں۔"
+   ],
+   "text": "منافق جھوٹی قسمیں کھاتے ہیں اور گھڑے ہوئے عذر پیش کرتے ہیں؛ تاکہ مومنوں کو راضی کر دیں، حالانکہ اللہ اور اس کا رسول اس بات کے زیادہ حق دار اور زیادہ لائق ہیں کہ انہیں ان پر ایمان لا کر اور ان کی اطاعت کر کے راضی کیا جائے، اگر وہ واقعی مومن ہیں۔",
+   "backSentences": [
+    "The hypocrites swear false oaths and offer fabricated excuses;",
+    "so as to please the believers, whereas Allah and His Messenger are more deserving and more fitting to be pleased by faith in them and obedience to them, if they are truly believers."
+   ],
+   "backTranslation": "The hypocrites swear false oaths and offer fabricated excuses; so as to please the believers, whereas Allah and His Messenger are more deserving and more fitting to be pleased by faith in them and obedience to them, if they are truly believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:63",
+   "ar": "ألم يعلم هؤلاء المنافقون أن مصير الذين يحاربون الله ورسوله نارُ جهنم لهم العذاب الدائم فيها؟ ذلك المصير هو الهوان والذل العظيم، ومن المحاربة أذِيَّة رسول الله صلى الله عليه وسلم بسبه والقدح فيه، عياذًا بالله من ذلك.",
+   "sentences": [
+    "کیا ان منافقوں کو معلوم نہیں کہ جو لوگ اللہ اور اس کے رسول سے لڑتے ہیں ان کا ٹھکانا جہنم کی آگ ہے جس میں ان کے لیے دائمی عذاب ہے؟",
+    "وہ ٹھکانا ذلت اور بڑی رسوائی ہے، اور لڑائی میں سے رسول اللہ ﷺ کو گالی دے کر اور ان پر عیب لگا کر اذیت دینا بھی ہے، اللہ کی پناہ اس سے۔"
+   ],
+   "text": "کیا ان منافقوں کو معلوم نہیں کہ جو لوگ اللہ اور اس کے رسول سے لڑتے ہیں ان کا ٹھکانا جہنم کی آگ ہے جس میں ان کے لیے دائمی عذاب ہے؟ وہ ٹھکانا ذلت اور بڑی رسوائی ہے، اور لڑائی میں سے رسول اللہ ﷺ کو گالی دے کر اور ان پر عیب لگا کر اذیت دینا بھی ہے، اللہ کی پناہ اس سے۔",
+   "backSentences": [
+    "Do these hypocrites not know that the destination of those who fight Allah and His Messenger is the fire of Hell in which they have lasting punishment?",
+    "That destination is humiliation and great disgrace, and part of fighting is harming the Messenger of Allah ﷺ by reviling him and finding fault with him, we seek refuge in Allah from that."
+   ],
+   "backTranslation": "Do these hypocrites not know that the destination of those who fight Allah and His Messenger is the fire of Hell in which they have lasting punishment? That destination is humiliation and great disgrace, and part of fighting is harming the Messenger of Allah ﷺ by reviling him and finding fault with him, we seek refuge in Allah from that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:64",
+   "ar": "يخاف المنافقون أن تنزل في شأنهم سورة تخبرهم بما يضمرونه في قلوبهم من الكفر، قل لهم -أيها النبي-: استمروا على ما أنتم عليه من الاستهزاء والسخرية، إن الله مخرج حقيقة ما تحذرون.",
+   "sentences": [
+    "منافق ڈرتے ہیں کہ ان کے بارے میں کوئی سورت نازل ہو جائے جو انہیں اس کی خبر دے جو وہ اپنے دلوں میں کفر چھپائے ہوئے ہیں، آپ ان سے کہہ دیں، اے نبی: جس مذاق اور تمسخر پر تم ہو اسی پر قائم رہو، بے شک اللہ اس کی حقیقت ظاہر کرنے والا ہے جس سے تم ڈرتے ہو۔"
+   ],
+   "text": "منافق ڈرتے ہیں کہ ان کے بارے میں کوئی سورت نازل ہو جائے جو انہیں اس کی خبر دے جو وہ اپنے دلوں میں کفر چھپائے ہوئے ہیں، آپ ان سے کہہ دیں، اے نبی: جس مذاق اور تمسخر پر تم ہو اسی پر قائم رہو، بے شک اللہ اس کی حقیقت ظاہر کرنے والا ہے جس سے تم ڈرتے ہو۔",
+   "backSentences": [
+    "The hypocrites fear that a surah may be sent down about them telling them what they conceal in their hearts of disbelief, say to them, O Prophet: Continue in the mockery and ridicule you are in, indeed Allah will bring out the reality of what you fear."
+   ],
+   "backTranslation": "The hypocrites fear that a surah may be sent down about them telling them what they conceal in their hearts of disbelief, say to them, O Prophet: Continue in the mockery and ridicule you are in, indeed Allah will bring out the reality of what you fear.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:68",
+   "ar": "وعد الله المنافقين والمنافقات والكفار بأن مصيرهم إلى نار جهنم خالدين فيها أبدًا، هي كافيتهم؛ عقابًا على كفرهم بالله، وطردهم الله مِن رحمته، ولهم عذاب دائم.",
+   "sentences": [
+    "اللہ نے منافق مردوں اور عورتوں اور کافروں سے وعدہ کیا ہے کہ ان کا ٹھکانا جہنم کی آگ ہے جس میں وہ ہمیشہ رہیں گے، وہی ان کے لیے کافی ہے؛",
+    "یہ ان کے اللہ کے ساتھ کفر کی سزا اور اللہ کے ان کو اپنی رحمت سے دور کرنے کی وجہ سے ہے، اور ان کے لیے دائمی عذاب ہے۔"
+   ],
+   "text": "اللہ نے منافق مردوں اور عورتوں اور کافروں سے وعدہ کیا ہے کہ ان کا ٹھکانا جہنم کی آگ ہے جس میں وہ ہمیشہ رہیں گے، وہی ان کے لیے کافی ہے؛ یہ ان کے اللہ کے ساتھ کفر کی سزا اور اللہ کے ان کو اپنی رحمت سے دور کرنے کی وجہ سے ہے، اور ان کے لیے دائمی عذاب ہے۔",
+   "backSentences": [
+    "Allah has promised the hypocrite men and women and the disbelievers that their destination is the fire of Hell in which they will remain forever, it is sufficient for them;",
+    "this is a punishment for their disbelief in Allah and Allah's driving them away from His mercy, and for them is a lasting punishment."
+   ],
+   "backTranslation": "Allah has promised the hypocrite men and women and the disbelievers that their destination is the fire of Hell in which they will remain forever, it is sufficient for them; this is a punishment for their disbelief in Allah and Allah's driving them away from His mercy, and for them is a lasting punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:75",
+   "ar": "ومن فقراء المنافقين مَن يقطع العهد على نفسه: لئن أعطاه الله المال ليصدَّقنَّ منه، وليعمَلنَّ ما يعمل الصالحون في أموالهم، وليسيرَنَّ في طريق الصلاح.",
+   "sentences": [
+    "اور فقیر منافقوں میں سے کوئی ایسا ہے جو اپنے اوپر عہد باندھ لیتا ہے: اگر اللہ نے اسے مال دیا تو وہ ضرور اس میں سے صدقہ دے گا، اور ضرور وہی کرے گا جو نیک لوگ اپنے مالوں میں کرتے ہیں، اور ضرور نیکی کے راستے پر چلے گا۔"
+   ],
+   "text": "اور فقیر منافقوں میں سے کوئی ایسا ہے جو اپنے اوپر عہد باندھ لیتا ہے: اگر اللہ نے اسے مال دیا تو وہ ضرور اس میں سے صدقہ دے گا، اور ضرور وہی کرے گا جو نیک لوگ اپنے مالوں میں کرتے ہیں، اور ضرور نیکی کے راستے پر چلے گا۔",
+   "backSentences": [
+    "And among the poor hypocrites is one who binds himself by a covenant: if Allah gives him wealth he will surely give charity from it, and will surely do what the righteous do with their wealth, and will surely walk on the path of righteousness."
+   ],
+   "backTranslation": "And among the poor hypocrites is one who binds himself by a covenant: if Allah gives him wealth he will surely give charity from it, and will surely do what the righteous do with their wealth, and will surely walk on the path of righteousness.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:77",
+   "ar": "فكان جزاء صنيعهم وعاقبتهم أَنْ زادهم نفاقًا على نفاقهم، لا يستطيعون التخلص منه إلى يوم الحساب؛ وذلك بسبب إخلافهم الوعد الذي قطعوه على أنفسهم، وبسبب نفاقهم وكذبهم.",
+   "sentences": [
+    "تو ان کے کیے اور ان کے انجام کا بدلہ یہ ہوا کہ اللہ نے ان کے نفاق پر نفاق بڑھا دیا، وہ حساب کے دن تک اس سے چھٹکارا نہیں پا سکتے؛",
+    "اور یہ اس وجہ سے ہے کہ انہوں نے اپنے آپ سے کیا ہوا وعدہ توڑا، اور ان کے نفاق اور جھوٹ کی وجہ سے۔"
+   ],
+   "text": "تو ان کے کیے اور ان کے انجام کا بدلہ یہ ہوا کہ اللہ نے ان کے نفاق پر نفاق بڑھا دیا، وہ حساب کے دن تک اس سے چھٹکارا نہیں پا سکتے؛ اور یہ اس وجہ سے ہے کہ انہوں نے اپنے آپ سے کیا ہوا وعدہ توڑا، اور ان کے نفاق اور جھوٹ کی وجہ سے۔",
+   "backSentences": [
+    "So the recompense for their deed and their end was that Allah increased them in hypocrisy upon their hypocrisy, they cannot be rid of it until the day of reckoning;",
+    "and that is because they broke the promise they made to themselves, and because of their hypocrisy and lying."
+   ],
+   "backTranslation": "So the recompense for their deed and their end was that Allah increased them in hypocrisy upon their hypocrisy, they cannot be rid of it until the day of reckoning; and that is because they broke the promise they made to themselves, and because of their hypocrisy and lying.",
+   "glossaryTerms": [
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:85",
+   "ar": "ولا تعجبك -أيها الرسول- أموال هؤلاء المنافقين وأولادهم، إنما يريد الله أن يعذبهم بها في الدنيا بمكابدتهم الشدائد في شأنها، وبموتهم على كفرهم بالله ورسوله.",
+   "sentences": [
+    "اور اے رسول، آپ کو ان منافقوں کے مال بھلے معلوم نہ ہوں (وَأَوْلَادُهُمْ ۚ إِنَّمَا يُرِيدُ اللَّهُ أَن يُعَذِّبَهُم بِهَا فِي الدُّنْيَا) ان میں سختیاں برداشت کرنے کے سبب، اور اللہ اور اس کے رسول کے ساتھ اپنے کفر پر مرنے کے سبب۔"
+   ],
+   "text": "اور اے رسول، آپ کو ان منافقوں کے مال بھلے معلوم نہ ہوں (وَأَوْلَادُهُمْ ۚ إِنَّمَا يُرِيدُ اللَّهُ أَن يُعَذِّبَهُم بِهَا فِي الدُّنْيَا) ان میں سختیاں برداشت کرنے کے سبب، اور اللہ اور اس کے رسول کے ساتھ اپنے کفر پر مرنے کے سبب۔",
+   "backSentences": [
+    "And, O Messenger, let the wealth of these hypocrites not please you (wa'awladuhum innama yuridu Allahu an yu'adhdhibahum biha fi d-dunya) through their bearing hardships over it, and through their dying upon their disbelief in Allah and His Messenger."
+   ],
+   "backTranslation": "And, O Messenger, let the wealth of these hypocrites not please you (wa'awladuhum innama yuridu Allahu an yu'adhdhibahum biha fi d-dunya) through their bearing hardships over it, and through their dying upon their disbelief in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.dunya": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "9:85",
+     "ar": "وأولادهم، إنما يريد الله أن يعذبهم بها في الدنيا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:88",
+   "ar": "إنْ تخلَّف هؤلاء المنافقون عن الغزو، فقد جاهد رسول الله صلى الله عليه وسلم والمؤمنون معه بأموالهم وأنفسهم، وأولئك لهم النصر والغنيمة في الدنيا، والجنة والكرامة في الآخرة، وأولئك هم الفائزون.",
+   "sentences": [
+    "اگر یہ منافق جنگ سے پیچھے رہ گئے تو رسول اللہ ﷺ اور آپ کے ساتھ مومنوں نے اپنے مالوں اور جانوں سے جہاد کیا، اور انہی کے لیے دنیا میں فتح اور مالِ غنیمت ہے اور آخرت میں جنت اور عزت ہے، اور یہی لوگ کامیاب ہیں۔"
+   ],
+   "text": "اگر یہ منافق جنگ سے پیچھے رہ گئے تو رسول اللہ ﷺ اور آپ کے ساتھ مومنوں نے اپنے مالوں اور جانوں سے جہاد کیا، اور انہی کے لیے دنیا میں فتح اور مالِ غنیمت ہے اور آخرت میں جنت اور عزت ہے، اور یہی لوگ کامیاب ہیں۔",
+   "backSentences": [
+    "If these hypocrites stayed behind from the campaign, then the Messenger of Allah ﷺ and the believers with him strove with their wealth and lives, and for them is victory and spoils in this world, and Paradise and honour in the Hereafter, and they are the successful."
+   ],
+   "backTranslation": "If these hypocrites stayed behind from the campaign, then the Messenger of Allah ﷺ and the believers with him strove with their wealth and lives, and for them is victory and spoils in this world, and Paradise and honour in the Hereafter, and they are the successful.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.jannah",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:9:94",
    "ar": "يعتذر إليكم -أيها المؤمنون- هؤلاء المتخلفون عن جهاد المشركين بالأكاذيب عندما تعودون مِن جهادكم من غزوة (تبوك)، قل لهم -أيها الرسول-: لا تعتذروا لن نصدقكم فيما تقولون، قد نبأنا الله من أمركم ما حقق لدينا كذبكم، وسيرى الله عملكم ورسوله، إن كنتم تتوبون من نفاقكم، أو تقيمون عليه، وسيُظهر للناس أعمالكم في الدنيا، ثم ترجعون بعد مماتكم إلى الذي لا تخفى عليه بواطن أموركم وظواهرها، فيخبركم بأعمالكم كلها، ويجازيكم عليها.",
    "sentences": [
