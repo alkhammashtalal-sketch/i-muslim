@@ -126,46 +126,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-34.topic",
-   "ar": "حسن الخلق",
-   "tr": "நற்குணம்",
-   "glossaryTerms": ["topic.khuluq"],
-   "backTranslation": "Good character",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-34.text",
-   "ar": "بحسب المرء من الكذب أن يحدث بكل ما سمع",
-   "tr": "ஒருவர் தாம் கேட்பதையெல்லாம் பேசுவதே அவர் பொய்யராவதற்குப் போதுமானது.",
-   "glossaryTerms": [],
-   "backTranslation": "A person speaking everything he hears is enough for him to become a liar.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-34.sayer",
-   "ar": "قال عبد الله بن مسعود",
-   "tr": "அப்துல்லாஹ் இப்னு மஸ்ஊத் கூறினார்",
-   "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
-   "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-34.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص134",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 134",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-35.topic",
    "ar": "اغتنام العمر",
    "tr": "வாழ்நாளைப் பயன்படுத்துதல்",
@@ -1355,46 +1315,6 @@
    "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 228",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.topic",
-   "ar": "الدعاء",
-   "tr": "பிரார்த்தனை (துஆ)",
-   "glossaryTerms": ["topic.dua"],
-   "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.text",
-   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
-   "tr": "கடலில் ஒரு மரப்பலகையின் மீது இருந்துகொண்டு, இறைவா, இறைவா என்று, அவன் தன்னைக் காப்பாற்றக்கூடும் என்ற நம்பிக்கையில் பிரார்த்திக்கும் ஒரு மனிதனைத் தவிர, இறைநம்பிக்கையாளருக்கு வேறு உவமையை நான் காணவில்லை.",
-   "glossaryTerms": [],
-   "backTranslation": "Other than a man on a wooden plank in the sea, praying, O Lord, O Lord, in the hope that He may save him, I found no other likeness for the believer.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.sayer",
-   "ar": "قال مورق العجلي",
-   "tr": "முவர்ரிக் அல்-இஜ்லீ கூறினார்",
-   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
-   "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 247",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

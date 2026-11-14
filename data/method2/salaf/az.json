@@ -126,46 +126,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-34.topic",
-   "ar": "حسن الخلق",
-   "tr": "Gözəl əxlaq",
-   "glossaryTerms": ["topic.khuluq"],
-   "backTranslation": "Good character",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-34.text",
-   "ar": "بحسب المرء من الكذب أن يحدث بكل ما سمع",
-   "tr": "İnsana yalan olaraq eşitdiyi hər şeyi danışması kifayətdir.",
-   "glossaryTerms": [],
-   "backTranslation": "It is enough as a lie for a person to tell everything he hears.",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-34.sayer",
-   "ar": "قال عبد الله بن مسعود",
-   "tr": "Abdullah ibn Məsud demişdir",
-   "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
-   "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-34.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص134",
-   "tr": "«al-Zuhd», İmam Əhməd ibn Hənbəl, s. 134",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 134",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-35.topic",
    "ar": "اغتنام العمر",
    "tr": "Ömrü dəyərləndirmək",
@@ -1355,46 +1315,6 @@
    "tr": "«al-Zuhd», İmam Əhməd ibn Hənbəl, s. 228",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.topic",
-   "ar": "الدعاء",
-   "tr": "Dua",
-   "glossaryTerms": ["topic.dua"],
-   "backTranslation": "Supplication",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.text",
-   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
-   "tr": "Mömin üçün dənizdə bir taxta parçasının üstündə 'Ya Rəbbim, ya Rəbbim' deyə dua edən və bəlkə Onun özünü xilas edəcəyinə ümid bəsləyən bir kişidən başqa misal tapmadım.",
-   "glossaryTerms": [],
-   "backTranslation": "For the believer, I found no likeness other than a man on a piece of wood in the sea, praying 'O my Lord, O my Lord,' and hoping that perhaps He will save him.",
-   "status": "reviewed",
-   "reviewer": "opus-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.sayer",
-   "ar": "قال مورق العجلي",
-   "tr": "Muwarriq al-'Ijli demişdir",
-   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
-   "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-45.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
-   "tr": "«al-Zuhd», İmam Əhməd ibn Hənbəl, s. 247",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"

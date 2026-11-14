@@ -42,6 +42,11 @@ export const BOOKS = {
 export const ADD166_BOOKS = [13028, 21545, 13027, 333, 9944]
 /** «تقريب التهذيب» for Ibn Hajar, the book every narrator's grade is quoted from. */
 export const TAQRIB = 8609
+/** Ibn Hajar's «تعريف أهل التقديس بمراتب الموصوفين بالتدليس» (decision 51): a narrator described with tadlis who
+ *  narrates with «عن» or «أنّ» passes when the book puts him in a tier whose concealing the imams tolerated (the first
+ *  two), and fails, unless hearing is stated, in a tier they took only with stated hearing (the third on). */
+export const TADLIS = 1186
+export const TADLIS_TIERS = { الأولى: 'accepted', الثانية: 'accepted', الثالثة: 'hearing', الرابعة: 'hearing', الخامسة: 'hearing' }
 const PAGE_URL = /^https:\/\/shamela\.ws\/book\/(\d+)\/(\d+)(?:#(p\d+))?$/
 /** The edition's diacritics (fathatan to sukun, and the dagger alif): not shown, and not part of the comparison. */
 const DIACRITICS = /[\u064B-\u0652\u0670]/g
@@ -162,6 +167,9 @@ export function checkCandidate(c, cache = CACHE) {
       else if (!/^(\([٠-٩]+\) )?(إسناده )?(صحيح|حسن)/.test(en.text)) err.push('editor note does not grade the report «صحيح/حسن»')
       else if (pg && !stripDiacritics(pg.hamesh ?? '').includes(en.text)) err.push('editor note: not in the page footnotes letter for letter')
     }
+    // decision 51: each narrator described with tadlis who narrates with «عن» or «أنّ», by his entry and tier in Ibn
+    // Hajar's book, both quoted letter for letter from their cached pages
+    for (const d of ch.tadlis ?? []) err.push(...tadlisErrors(d, cache))
   } else if (way === 'editor') {
     const g = ch.editor_grade
     if (!g?.text || !g.url || !g.ref || !g.by) err.push('editor grade: missing field')
@@ -172,6 +180,26 @@ export function checkCandidate(c, cache = CACHE) {
       else if (!stripDiacritics(gp.hamesh).includes(g.text)) err.push('editor grade: not in the page footnotes letter for letter')
     }
   } else err.push(`chain.way ${way} is neither «taqrib» nor «editor»`)
+  return err
+}
+
+/** What is wrong with one tadlis entry (decision 51): { who, text, url, ref, tier, tier_text, tier_url, heard? }. */
+export function tadlisErrors(d, cache = CACHE) {
+  const err = []
+  if (!d.who || !d.text || !d.url || !d.ref || !d.tier || !d.tier_text || !d.tier_url) return [`tadlis ${d.who}: missing field`]
+  const m = d.url.match(PAGE_URL)
+  if (!m || Number(m[1]) !== TADLIS) err.push(`tadlis ${d.who}: not a page of «تعريف أهل التقديس»`)
+  const pg = cachedPage(d.url, cache)
+  if (!pg) return [...err, `tadlis ${d.who}: page not cached`]
+  if (!stripDiacritics(pg.paras[pg.anchor] ?? '').includes(d.text)) err.push(`tadlis ${d.who}: entry not on its page letter for letter`)
+  if (d.ref !== `ص ${toArabicDigits(pg.pageNum)}`) err.push(`tadlis ${d.who}: ref ${d.ref} ≠ ص ${toArabicDigits(pg.pageNum)}`)
+  // the tier the page sits in (the book's running head, «المرتبة الثانية»), and the book's own words for that tier
+  if (!stripDiacritics(pg.hamesh ?? '').includes(`المرتبة ${d.tier}`)) err.push(`tadlis ${d.who}: the page is not in tier ${d.tier}`)
+  const tp = cachedPage(d.tier_url, cache)
+  if (!tp || !Object.values(tp.paras).some((p) => stripDiacritics(p).includes(d.tier_text))) err.push(`tadlis ${d.who}: tier text not on its page letter for letter`)
+  const rule = TADLIS_TIERS[d.tier]
+  if (!rule) err.push(`tadlis ${d.who}: unknown tier ${d.tier}`)
+  else if (rule === 'hearing' && !d.heard) err.push(`tadlis ${d.who}: tier ${d.tier} is taken only with stated hearing`)
   return err
 }
 

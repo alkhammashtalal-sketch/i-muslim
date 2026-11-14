@@ -1,6 +1,6 @@
 // «من أقوال السلف» (reply 0072 item 11; add-on 0072-add4): data/salaf-daily.json and the home card's model
 // (web/src/v2/daily/salaf). The rotation: one card a day for everyone by the Riyadh date, (days since 2026-01-01) mod
-// the count (26, then 38 with the 12 of batch 1 of B7 that stand after decision 41, then 47 with the 9 of batch 2 that passed the Opus review of decision 50), in the pre-set order; no two consecutive days share a sayer or a topic, the wrap included (§5 ب). The fields the
+// the count (26, then 38 with the 12 of batch 1 of B7 that stand after decision 41, then 49: the 13 of batch 2 that passed the Opus review of decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51), in the pre-set order; no two consecutive days share a sayer or a topic, the wrap included (§5 ب). The fields the
 // card needs, each text as reviewed (relay/w1/0072-salaf/samples.json, read when present), and the card in the Arabic
 // interface only (§5 أ).
 import fs from 'node:fs'
@@ -17,9 +17,9 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
 const noon = (d: number) => Date.parse('2026-01-01T09:00:00Z') + d * 86_400_000
 
 describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
-  it('47 cards (26 + 12 of batch 1 + 9 of batch 2 of B7, decisions 33, 41 and 50), the epoch 2026-01-01, Arabic only, and an _about with the source and the decision', () => {
-    expect(data.count).toBe(47)
-    expect(SALAF_CARDS).toHaveLength(47)
+  it('49 cards (25 of the first 26 + 11 of batch 1 + 13 of batch 2 of B7, decisions 33, 41, 50 and 51), the epoch 2026-01-01, Arabic only, and an _about with the source and the decision', () => {
+    expect(data.count).toBe(49)
+    expect(SALAF_CARDS).toHaveLength(49)
     expect(data.epoch).toBe('2026-01-01')
     expect(data.show_when_interface_lang).toBe('ar')
     expect(data._about).toContain('0072-add4')
@@ -52,9 +52,16 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
     expect(SALAF_CARDS.filter((c) => c.attribution === 'yurwa')).toHaveLength(0)
     const replaced = (data as unknown as { replaced: { n: number; day: number; topic: string; replaced_by: number }[] }).replaced
     expect(replaced.map((r) => r.n).sort((a, b) => a - b)).toEqual([1, 2, 3, 5, 19, 22])
+    // card 34 (the replacement of 3) was withdrawn by decision 51, and the days after it moved up one, the order kept
+    const gone = (r: object) => 'replacement_withdrawn' in r
+    const shift = (day: number) => replaced.filter((r) => gone(r) && r.day < day).length
     for (const r of replaced) {
+      if (gone(r)) {
+        expect(SALAF_CARDS.some((c) => c.n === r.replaced_by), `${r.n}`).toBe(false)
+        continue
+      }
       const c = by(r.replaced_by)
-      expect([c.day, c.topic], `${r.n}`).toEqual([r.day, r.topic])
+      expect([c.day, c.topic], `${r.n}`).toEqual([r.day - shift(r.day), r.topic])
     }
     expect(by(10).topic).toBe('حفظ اللسان')
     expect(by(17).topic).toBe('معرفة الله')
@@ -69,6 +76,9 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
     // Withdrawn by decision 41 (the Opus review of batch 1): their wording is reported as a hadith of the Prophet ﷺ, or
     // spoken inside a marfu report (relay/w1/0072-review-queue/salaf365-1.3/review1-opus.json).
     for (const n of [40, 42, 49, 51]) expect(SALAF_CARDS.some((c) => c.n === n), `${n}`).toBe(false)
+    // Withdrawn by decision 51: a narrator in the third tier of Ibn Hajar's «تعريف أهل التقديس» narrates with «عن» or
+    // «أنّ» and no hearing is stated (34: Abu Ishaq al-Sabi'i; 45: Qatada)
+    for (const n of [34, 45]) expect(SALAF_CARDS.some((c) => c.n === n), `${n}`).toBe(false)
     expect(by(31).text).toBe('يسير الدنيا يشغل عن كثير الآخرة')
   })
 
@@ -85,7 +95,7 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
       9944: ['ابن أبي شيبة', 'لابن أبي شيبة'],
     }
     for (const c of data.cards) expect([c.author, c.author_by], `${c.n}`).toEqual(AUTHORS[c.book_id])
-    expect(new Set(data.cards.map((c) => c.book_id)).size).toBe(7) // the five, Ibn al-Mubarak, and al-Musannaf in al-Hut's edition (no saying from al-Shithri's passed the review of batch 2)
+    expect(new Set(data.cards.map((c) => c.book_id)).size).toBe(8) // the five, Ibn al-Mubarak, and al-Musannaf in its two editions
   })
 
   it('the gloss of card 23 apart, and the parts joined are the text exactly', () => {
@@ -111,6 +121,7 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
     expect(s.rotation.epoch).toBe(data.epoch)
     expect(s.samples.length).toBeLessThanOrEqual(SALAF_CARDS.length) // the 26 of the first collection; batch 1 (B7) is checked by salaf-batch.mjs
     const replaced = new Set((data as unknown as { replaced: { n: number }[] }).replaced.map((r) => r.n))
+    const withdrawnDays = (data as unknown as { replaced: { day: number; replacement_withdrawn?: unknown }[] }).replaced.filter((r) => r.replacement_withdrawn).map((r) => r.day)
     for (const x of s.samples) {
       // the six replaced by 0072-add157 §5.1 are in `replaced`, no longer in the cards
       if (replaced.has(x.n)) continue
@@ -118,26 +129,27 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
       expect(c, `${x.n}`).toBeTruthy()
       expect(c.text, `${x.n}`).toBe(x.display_text)
       expect(c.gloss, `${x.n}`).toBe(x.gloss_display)
-      expect(c.day, `${x.n}`).toBe(x.rotation_day)
+      // the order of the first collection is kept; a card withdrawn before (34, decision 51) moves the later days up one
+      expect(c.day, `${x.n}`).toBe(x.rotation_day - withdrawnDays.filter((d) => d < x.rotation_day).length)
       expect([c.attribution, c.topic, c.sayer, c.url, c.vol_page, c.book], `${x.n}`).toEqual([x.attribution, x.topic, x.sayer_display, x.url, x.vol_page, x.book])
     }
   })
 })
 
 describe('«من أقوال السلف»: the rotation (§5 ب)', () => {
-  it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 48th day wraps to the first', () => {
+  it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 50th day wraps to the first', () => {
     expect(salafIndex(noon(0))).toBe(0)
     expect(salafOfDay(noon(0))!.n).toBe(32)
-    for (let d = 0; d < 47; d++) expect(salafIndex(noon(d))).toBe(d)
-    expect(salafIndex(noon(47))).toBe(0)
-    expect(salafIndex(noon(48))).toBe(1)
+    for (let d = 0; d < 49; d++) expect(salafIndex(noon(d))).toBe(d)
+    expect(salafIndex(noon(49))).toBe(0)
+    expect(salafIndex(noon(50))).toBe(1)
     // Before the epoch: never negative.
-    expect(salafIndex(noon(-1))).toBe(46)
+    expect(salafIndex(noon(-1))).toBe(48)
     // The Riyadh date: 23:30 on 31 December in Riyadh is still the day before; 00:30 on 1 January is day 0.
-    expect(salafIndex(Date.parse('2025-12-31T20:30:00Z'))).toBe(46)
+    expect(salafIndex(Date.parse('2025-12-31T20:30:00Z'))).toBe(48)
     expect(salafIndex(Date.parse('2025-12-31T21:30:00Z'))).toBe(0)
-    // 24 October 2026 is day 296, 296 mod 47 = 14, card 18 (Ibrahim ibn Adham, «العمل بالعلم»).
-    expect(salafOfDay(Date.parse('2026-10-24T09:00:00Z'))!.n).toBe(18)
+    // 24 October 2026 is day 296, 296 mod 49 = 2, card 35 (Ibn 'Umar, «اغتنام العمر»).
+    expect(salafOfDay(Date.parse('2026-10-24T09:00:00Z'))!.n).toBe(35)
   })
 
   it('no two consecutive days share a sayer or a topic, across a whole year and the wrap', () => {

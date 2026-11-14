@@ -9,7 +9,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import data from '../../data/salaf-daily.json'
-import { ADD166_BOOKS, appended, BOOKS, CACHE, cachedPage, checkCandidate, rotationClashes, stripDiacritics, TAQRIB, unfixed } from '../../scripts/salaf/salaf-batch.mjs'
+import { ADD166_BOOKS, appended, BOOKS, CACHE, cachedPage, checkCandidate, rotationClashes, stripDiacritics, TADLIS, tadlisErrors, TAQRIB, unfixed } from '../../scripts/salaf/salaf-batch.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const BATCH = path.join(ROOT, 'relay/w1/0072-review-queue/salaf365-1.3/batch2.json')
@@ -36,7 +36,7 @@ const batch = present ? (JSON.parse(fs.readFileSync(BATCH, 'utf8')) as { batch: 
 const REVIEWED = path.join(ROOT, 'relay/w1/0072-review-queue/salaf365-1.3/batch2-reviewed.json')
 const REVIEW = path.join(ROOT, 'relay/w1/0072-review-queue/salaf365-1.3/review2-opus.json')
 /** The list as it was before batch 2 was appended (its passes taken out), so the checks of the candidates stay true after the append. */
-const inBatch = (c: { url: string; text: string }) => (batch?.candidates ?? []).some((x) => x.url === c.url && x.text === c.text)
+const inBatch = (c: { url: string; text: string }) => (batch?.candidates ?? []).some((x) => x.url === c.url && stripDiacritics(x.text) === stripDiacritics(c.text))
 const before = { ...data, cards: data.cards.filter((c) => !inBatch(c)), count: data.cards.filter((c) => !inBatch(c)).length }
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x))
 
@@ -167,7 +167,7 @@ describe.skipIf(!present)('«من أقوال السلف»: batch 2 of 1.3 (decis
   })
 })
 
-describe.skipIf(!present || !fs.existsSync(REVIEWED) || !fs.existsSync(REVIEW))('«من أقوال السلف»: batch 2 after its independent Opus review (decision 50)', () => {
+describe.skipIf(!present || !fs.existsSync(REVIEWED) || !fs.existsSync(REVIEW))('«من أقوال السلف»: batch 2 after its independent Opus review (decisions 50 and 51)', () => {
   const rb = fs.existsSync(REVIEWED) ? (JSON.parse(fs.readFileSync(REVIEWED, 'utf8')) as { reviewed: { date: string; by: string; passed: number; of: number }; candidates: Candidate[] }) : null
   const review = fs.existsSync(REVIEW) ? (JSON.parse(fs.readFileSync(REVIEW, 'utf8')) as { passed: number[]; failed: number[]; order: number[]; candidates: { n: number; verdict: string; reason: string }[] }) : null
 
@@ -183,10 +183,11 @@ describe.skipIf(!present || !fs.existsSync(REVIEWED) || !fs.existsSync(REVIEW))(
     expect([...review!.order].sort()).toEqual([...review!.passed].sort())
   })
 
-  it('no text changed by the review, and every pass passes the full check', () => {
+  it('no text changed by the review but the edition\'s vowel on «ثَمَّ» (2016, decision 51), and every pass passes the full check', () => {
     for (const c of rb!.candidates) {
       const o = batch!.candidates.find((x) => x.n === c.n)!
-      expect([c.text, c.url, c.sayer, c.topic], `${c.n}`).toEqual([o.text, o.url, o.sayer, o.topic])
+      expect([unfixed(c), c.url, c.sayer, c.topic], `${c.n}`).toEqual([unfixed(o), o.url, o.sayer, o.topic])
+      expect(stripDiacritics(c.text), `${c.n}`).toBe(stripDiacritics(o.text))
       expect(checkCandidate(c), `${c.n}`).toEqual([])
     }
   })
@@ -194,10 +195,34 @@ describe.skipIf(!present || !fs.existsSync(REVIEWED) || !fs.existsSync(REVIEW))(
   it('the passes are the last days of the list, in the review\'s order; the failed are not in it', () => {
     const tail = data.cards.slice(data.cards.length - rb!.candidates.length)
     rb!.candidates.forEach((c, i) => expect([tail[i].url, tail[i].text], `${c.n}`).toEqual([c.url, c.text]))
+    expect((tail.find((c) => c.text.includes('ثَمَّ')) as { app_diacritics?: unknown } | undefined)?.app_diacritics).toEqual([expect.objectContaining({ word: 'ثم', as: 'ثَمَّ' })])
     for (const n of review!.failed) {
       const o = batch!.candidates.find((x) => x.n === n)!
       expect(data.cards.some((c) => c.url === o.url && c.text === o.text), `${n}`).toBe(false)
     }
     expect(rotationClashes(data.cards)).toEqual([])
+  })
+})
+
+// Decision 51: a narrator described with tadlis who narrates with «عن» or «أنّ» is judged by his tier in Ibn Hajar's
+// «تعريف أهل التقديس» (shamela.ws/book/1186), his entry and the book's words for the tier quoted from their pages.
+type Tadlis = { who: string; text: string; url: string; ref: string; tier: string; tier_text: string; tier_url: string; heard?: boolean }
+describe('«من أقوال السلف»: the tiers of «تعريف أهل التقديس» (decision 51)', () => {
+  const cards = data.cards as unknown as { n: number; chain?: { tadlis?: Tadlis[]; tadlis_note?: string } }[]
+  it('cards 34 and 45 are withdrawn (Abu Ishaq al-Sabi\'i and Qatada, third tier, «عن» / «أنّ» with no hearing)', () => {
+    for (const n of [34, 45]) expect(cards.some((c) => c.n === n), `${n}`).toBe(false)
+  })
+  it('card 36 carries al-Thawri and al-A\'mash, both in the second tier; card 37 says none of its men is described with tadlis', () => {
+    const c36 = cards.find((c) => c.n === 36)!
+    expect(c36.chain!.tadlis!.map((d) => [d.who, d.tier])).toEqual([['سفيان الثوري', 'الثانية'], ['الأعمش', 'الثانية']])
+    for (const d of c36.chain!.tadlis!) expect(d.url).toMatch(new RegExp(`^https://shamela\\.ws/book/${TADLIS}/\\d+#p\\d+$`))
+    expect(cards.find((c) => c.n === 37)!.chain!.tadlis_note).toContain('القرار 51')
+  })
+  it.skipIf(!present)('every tier entry is on its cached page letter for letter, in the tier it names, and the tier accepts «عن»', () => {
+    const all = cards.flatMap((c) => c.chain?.tadlis ?? [])
+    expect(all.length).toBeGreaterThan(0)
+    for (const d of all) expect(tadlisErrors(d), d.who).toEqual([])
+    const third = { ...all[0], tier: 'الثالثة' }
+    expect(tadlisErrors(third).join(';')).toMatch(/not in tier|only with stated hearing/)
   })
 })
