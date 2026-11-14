@@ -930,17 +930,25 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
   const ctx = measureCtx()
   const tone = toneOf(o.deck, p.section.tone)
   const mine = o.pages.filter((x): x is Extract<Page, { kind: 'body' }> => x.kind === 'body' && x.section === p.section)
+  /** In a design drawn from the art, a card whose ayah is not its largest text (r3): a decorative short line made larger
+   *  by its letters (Bouazzi Maghribi's source line at 49 px) as large as an ayah drawn smaller. */
+  const ayahSmall = (f: Fit) => {
+    if (!d0.ill || !f.fits) return false
+    const rows = f.rows.flat()
+    const ayah = rows.filter((r) => r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font)).map((r) => pxIn(r.font))
+    return ayah.length > 0 && rows.some((r) => !(r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font)) && pxIn(r.font) >= Math.min(...ayah))
+  }
   /** Every card of the section at one size in a design (its variant), and whether a card of it is amiss: one it does
-   *  not hold, or one of several texts it holds only drawn smaller (only a text alone on its card is, add-on
-   *  0072-add162 §1). */
+   *  not hold, one of several texts it holds only drawn smaller (only a text alone on its card is, add-on 0072-add162
+   *  §1), or one whose ayah is not its largest text. */
   const fitAll = (d: Spec): { each: Fit[]; amiss: boolean } => {
     const one = (x: Extract<Page, { kind: 'body' }>) => x.pieces.length === 1 && x.pieces[0].units === 1
     if (mine.length <= 1) {
       const f = scaleFor(ctx, o.deck, p.pieces, d, p.section.heading, tone)
-      return { each: [f], amiss: !f.fits || (f.s < 1 - 1e-9 && !one(p)) }
+      return { each: [f], amiss: !f.fits || (f.s < 1 - 1e-9 && !one(p)) || ayahSmall(f) }
     }
     let each = mine.map((x) => scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { grow: false }))
-    const amiss = each.some((e, k) => !e.fits || (e.s < 1 - 1e-9 && !one(mine[k])))
+    const amiss = each.some((e, k) => !e.fits || (e.s < 1 - 1e-9 && !one(mine[k])) || ayahSmall(e))
     // the smallest size any card needs; again from there until every card takes it (on the leaf a card may need a
     // smaller one still to be clear of its specks)
     for (let k = 0; k < 40; k++) {
@@ -1826,9 +1834,10 @@ function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pic
   const deck = o.deck
   const b = d.box
   const rtl = deck.dir === 'rtl'
-  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut)
-  const sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
-  const hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
+  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut); in the design's naskh where the frame
+  // does not hold the words in its decorative face at their legible least (decision 63: «زليج» on the square, in Urdu)
+  let sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
+  let hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
   /** The code's tile and the words beside it, the code's module `module` px. */
   const layout = (module: number) => {
     const tile = qrCount(o.storeUrl) * module + 4 * module
@@ -1844,8 +1853,18 @@ function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pic
   }
   // The code at 7 px a module; smaller (6, then 5: still read by a phone's camera from the screen) only where the words
   // beside it, at their least size, are taller than the frame (Urdu's Nastaliq in «تشجير»'s shamsa, 440 × 349).
-  let L = layout(7)
-  for (const m of [6, 5]) if (L.words - 18 > b.bottom - b.top) L = layout(m)
+  const sized = () => {
+    let x = layout(7)
+    for (const m of [6, 5]) if (x.words - 18 > b.bottom - b.top) x = layout(m)
+    return x
+  }
+  let L = sized()
+  if (L.words - 18 > b.bottom - b.top && decoUp(d)) {
+    const plain = plainOf(d)
+    sf = (px: number) => metaFont(plain, o.storeLine, px, deck.lang)
+    hf = (px: number) => metaFont(plain, o.scanHint, px, deck.lang)
+    L = sized()
+  }
   const { module, tile, qx, tcx, line, hint, lineLh, hintLh, words } = L
   const pad = 2 * module
   const top = b.top + (b.bottom - b.top - tile) / 2
