@@ -195,6 +195,31 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
   })
 })
 
+describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no mark', () => {
+  // a made-up Muyassar-like sentence repeating the made-up AYAH whole, then explaining it (not source texts)
+  const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
+  const human = { ms: 'Teks ayat rekaan untuk ujian sahaja', ur: 'صرف آزمائش کے لیے بنائی گئی آیت کا متن' }
+  const quote = (lang: 'ms' | 'ur') => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: lang === 'ms' ? 'ms_basmeih' : 'ur_jalandhry', source: 'test', text: human[lang] })
+  const s = {
+    ms: [`“${human.ms}” [al-Fatihah 1:1, terjemahan makna Basmeih], iaitu kata-kata yang kami tulis untuk ujian sahaja, bukan untuk tujuan lain.`],
+    ur: [`[${human.ur}] (سورہ فاتحہ 1:1)، یعنی وہ بات جو ہم نے صرف تجربے کے لیے لکھی، کسی اور مقصد کے لیے نہیں۔`],
+  }
+  const b = ['"[the human translation of 1:1]" [1:1], that is, words we wrote for the test alone, not for any other purpose.']
+  it('takes the ayah’s human translation from our data, verbatim with its reference, in Malay and in Urdu', async () => {
+    for (const lang of ['ms', 'ur'] as const) {
+      const c = ctxFor(lang, { 'quran:1:1': ar }, { '1:1': human[lang] })
+      expect(await errorsOf(row(lang, 'quran:1:1', ar, s[lang], b, { humanQuotes: [quote(lang)] }), lang, c), lang).toEqual([])
+      // a text that is not the data's translation is refused
+      expect((await errorsOf(row(lang, 'quran:1:1', ar, s[lang], b, { humanQuotes: [{ ...quote(lang), text: human[lang].slice(1) + 'x' }] }), lang, c)).join(), lang).toMatch(/not in the translation verbatim|is not in/)
+    }
+  })
+  it('refuses the whole ayah kept as its Arabic in Urdu: four of its words', async () => {
+    const c = ctxFor('ur', { 'quran:1:1': ar })
+    const kept = [`(${AYAH})، یعنی وہ بات جو ہم نے صرف تجربے کے لیے لکھی، کسی اور مقصد کے لیے نہیں۔`]
+    expect((await errorsOf(row('ur', 'quran:1:1', ar, kept, b), 'ur', c)).join()).toMatch(/copies_protected_text/)
+  })
+})
+
 describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes in «…» or "…" with no reference, or names with no mark', () => {
   // a made-up ayah and a made-up Muyassar-like text quoting four of its words (not source texts)
   const AYAH_D = 'قَالَ إِنَّهُ نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ وَحْدَهُ'
