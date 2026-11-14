@@ -37,6 +37,7 @@ describe('§3 «السابق» in «تأكد من فهمك»', () => {
     expect(src.match(/<\/button>\s*\{prevButton\}\s*<\/div>/g)).toHaveLength(2)
     const css = read('web/src/v2/hadith/understand.css')
     expect(css).toMatch(/\.hd-quiz-pn \{\s*display: flex;\s*flex-direction: row-reverse;/)
-    expect(css).toMatch(/html\[dir='rtl'\] \.hd-quiz-back \{\s*transform: scaleX\(-1\);/)
+    // The flip names its svg, as every flip in the stylesheets does (c17ce44f).
+    expect(css).toMatch(/html\[dir='rtl'\] svg\.hd-quiz-back \{\s*transform: scaleX\(-1\);/)
   })
 })
