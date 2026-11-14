@@ -1165,8 +1165,8 @@
    "tr": "Биродарлик",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1175,8 +1175,8 @@
    "tr": "Сен билан учрашганда Аллоҳ ҳузуридаги насибангни эслатадиган биродар, ҳар учрашганда оғзингга бир динор солиб қўядиган биродардан сен учун яхшироқдир.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "A brother who, when he meets you, reminds you of your portion with Allah is better for you than a brother who, every time he meets you, puts a dinar in your mouth.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1185,8 +1185,8 @@
    "tr": "Билол ибн Саъд айтган",
    "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
    "backTranslation": "Bilal ibn Sa'd said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1215,8 +1215,8 @@
    "tr": "Яхшиликдан бирор нарса эшитсанг, бир марта бўлса ҳам унга амал қил, унинг аҳлидан бўласан.",
    "glossaryTerms": [],
    "backTranslation": "If you hear something of good, act on it even if once; you will be among its people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1225,8 +1225,8 @@
    "tr": "Амр ибн Қайс Мулоий айтган",
    "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
    "backTranslation": "Amr ibn Qays al-Mula'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1240,53 +1240,13 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "Шукр",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "Офиятда бўлиб шукр қилишим мен учун синалиб сабр қилишимдан маҳбуброқдир.",
-   "glossaryTerms": [],
-   "backTranslation": "My being in well-being and giving thanks is dearer to me than my being tested and being patient.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "Мутарриф ибн Абдуллоҳ айтган",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 196-бет",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "Тавозе",
    "glossaryTerms": ["topic.tawadu"],
    "backTranslation": "Humility",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1295,8 +1255,8 @@
    "tr": "Мен шундай одамларни кўрганманки, улардан бири одамлар билан ўтирса, улар уни гапиришга ожиз деб ўйлашарди, ҳолбуки унда ҳеч қандай ожизлик йўқ эди; у ҳақиқатан динни чуқур тушунган фақиҳ эди.",
    "glossaryTerms": [],
    "backTranslation": "I have seen such people that when one of them sat with others, they would think he was unable to speak, whereas there was no inability in him; he truly was a faqih who understood the religion deeply.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1305,8 +1265,8 @@
    "tr": "Ҳасан Басрий айтган",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1315,86 +1275,6 @@
    "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 211-бет",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "Нафсни ҳисобга тортиш",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Taking oneself to account",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "Ким Аллоҳ ҳузурида ўзининг нимаси борлигини билишни истаса, ўз ҳузурида Аллоҳ учун нима борлигига боқсин.",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever wishes to know what he has with Allah, let him look at what there is with himself for Allah.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "Мутарриф ибн Абдуллоҳ айтган",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 196-бет",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.topic",
-   "ar": "السر والعلانية",
-   "tr": "Махфий ва ошкора",
-   "glossaryTerms": ["topic.sirr"],
-   "backTranslation": "The hidden and the open",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.text",
-   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
-   "tr": "Эй Одам боласи, сенинг сўзинг ва амалинг, махфийинг ва ошкоранг бор. Амалинг сен учун сўзингдан муҳимроқ, махфийинг эса сен учун ошкорангдан муҳимроқдир.",
-   "glossaryTerms": [],
-   "backTranslation": "O child of Adam, you have your words and your deeds, your hidden and your open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.sayer",
-   "ar": "قال الحسن البصري",
-   "tr": "Ҳасан Басрий айтган",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
-   "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
-   "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 228-бет",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1415,8 +1295,8 @@
    "tr": "Ўттиз йилдан бери муаззин қачон азон айтса, мен масжидда бўлганман.",
    "glossaryTerms": [],
    "backTranslation": "For thirty years, whenever the muezzin called the adhan, I have been in the mosque.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1425,8 +1305,8 @@
    "tr": "Саид ибн Мусайяб айтган",
    "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1435,6 +1315,46 @@
    "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 310-бет",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "Махфий ва ошкора",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The hidden and the open",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "Эй Одам боласи, сенинг сўзинг ва амалинг, махфийинг ва ошкоранг бор. Амалинг сен учун сўзингдан муҳимроқ, махфийинг эса сен учун ошкорангдан муҳимроқдир.",
+   "glossaryTerms": [],
+   "backTranslation": "O child of Adam, you have your words and your deeds, your hidden and your open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "Ҳасан Басрий айтган",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 228-бет",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1455,8 +1375,8 @@
    "tr": "Мўмин учун денгизда бир тахта устида: Эй Роббим, эй Роббим, деб дуо қилаётган, балки У мени қутқарар, деб умид қилаётган кишидан бошқа мисол топмадим.",
    "glossaryTerms": [],
    "backTranslation": "For the believer I found no example other than a man on a plank in the sea praying: O my Lord, O my Lord, and hoping, perhaps He will save me.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1485,8 +1405,8 @@
    "tr": "Таваккул",
    "glossaryTerms": ["topic.tawakkul"],
    "backTranslation": "Reliance (on Allah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1495,8 +1415,8 @@
    "tr": "Аллоҳ азза ва жаллага таваккул қилиш иймоннинг жамловчисидир.",
    "glossaryTerms": ["topic.tawakkul","w.allah"],
    "backTranslation": "Relying on Allah the Mighty and Majestic is what gathers faith together.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1505,8 +1425,8 @@
    "tr": "Саид ибн Жубайр айтган",
    "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn Jubayr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1525,8 +1445,8 @@
    "tr": "Биродарлик",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1535,8 +1455,8 @@
    "tr": "Биродарингни у ёқтирмайдиган нарса билан икром қилма.",
    "glossaryTerms": [],
    "backTranslation": "Do not honor your brother with something he does not like.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1545,8 +1465,8 @@
    "tr": "Муҳаммад ибн Сирин айтган",
    "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn Sirin said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1565,8 +1485,8 @@
    "tr": "Ният",
    "glossaryTerms": ["topic.niyyah"],
    "backTranslation": "Intention",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1575,8 +1495,8 @@
    "tr": "Қалбнинг солиҳлиги амалнинг солиҳлиги билан, амалнинг солиҳлиги эса ниятнинг солиҳлиги биландир.",
    "glossaryTerms": [],
    "backTranslation": "The soundness of the heart is through the soundness of deeds, and the soundness of deeds is through the soundness of intention.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1600,46 +1520,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "Масжидлар",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "Mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "Масжидлар Аллоҳ азза ва жалланинг уйларидир, зиёрат қилинувчи ўз зиёратчисини икром қилиши ҳақдир.",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "Mosques are the houses of Allah the Mighty and Majestic; it is a right that the one visited honors his visitor.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "Амр ибн Маймун Авдий айтган",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 284-бет",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "Умрни ғанимат билиш",
@@ -1655,8 +1535,8 @@
    "tr": "Ҳар бирингиз ўзини ўлими келган, Роббидан яна бир имконият сўраган ва У унга бу имкониятни берган одам ўрнида кўрсин; бас, Аллоҳ азза ва жаллага итоат билан амал қилсин.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let each of you see himself in the place of a person whose death had come, who asked his Lord for one more chance and He gave him this chance; so let him act in obedience to Allah the Mighty and Majestic.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1545,8 @@
    "tr": "Алоъ ибн Зиёд айтган",
    "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
    "backTranslation": "al-Ala' ibn Ziyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,46 +1555,6 @@
    "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 207-бет",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "Ихлос",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "Ким махфий бир солиҳ амалга эга бўлишга қодир бўлса, шундай қилсин.",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to have a hidden righteous deed, let him do so.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "Зубайр ибн Аввом айтган",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "«Аз-Зуҳд», Имом Аҳмад ибн Ҳанбал, 119-бет",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1735,8 +1575,8 @@
    "tr": "Бирор кишининг дунёда мусобақалашаётганини кўрсанг, у билан охиратда мусобақалаш.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "If you see a man competing in this world, compete with him in the hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1745,8 +1585,8 @@
    "tr": "Ҳасан Басрий айтган",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1605,8 @@
    "tr": "Раҳм-шафқат",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "Mercy and compassion",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1615,8 @@
    "tr": "Етимларингиз ҳақида Аллоҳдан қўрқинглар, Аллоҳдан қўрқинглар; бева аёлларингиз ҳақида Аллоҳдан қўрқинглар, Аллоҳдан қўрқинглар; Аллоҳдан бошқа ҳеч кими йўқлар ҳақида Аллоҳдан қўрқинглар, Аллоҳдан қўрқинглар.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Fear Allah, fear Allah, regarding your orphans; fear Allah, fear Allah, regarding your widowed women; fear Allah, fear Allah, regarding those who have no one but Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1785,8 +1625,8 @@
    "tr": "Заҳҳок ибн Абдурраҳмон айтган",
    "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
    "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

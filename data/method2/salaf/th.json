@@ -1165,8 +1165,8 @@
    "tr": "ภราดรภาพ",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1175,8 +1175,8 @@
    "tr": "พี่น้องที่เมื่อพบท่านแล้วเตือนให้ท่านระลึกถึงส่วนของท่าน ณ อัลลอฮ์ ย่อมดีสำหรับท่านยิ่งกว่าพี่น้องที่ทุกครั้งที่พบท่านจะใส่เงินหนึ่งดีนารไว้ในปากของท่าน",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "A brother who, when he meets you, reminds you of your share with Allah is better for you than a brother who, every time he meets you, puts one dinar in your mouth.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1185,8 +1185,8 @@
    "tr": "บิลาล บิน สะอ์ด กล่าวว่า",
    "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
    "backTranslation": "Bilal ibn Sa'd said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1215,8 +1215,8 @@
    "tr": "เมื่อท่านได้ยินสิ่งใดที่เป็นความดี จงปฏิบัติตามมัน แม้เพียงครั้งเดียว แล้วท่านจะเป็นหนึ่งในผู้คนของมัน",
    "glossaryTerms": [],
    "backTranslation": "When you hear anything that is good, act on it, even only once, and you will be one of its people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1225,8 +1225,8 @@
    "tr": "อัมร์ บิน ก็อยส์ อัล-มุลาอีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
    "backTranslation": "Amr ibn Qays al-Mula'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1240,53 +1240,13 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "การขอบคุณ",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "การที่ฉันได้รับความปลอดภัยแล้วขอบคุณ เป็นที่รักสำหรับฉันยิ่งกว่าการที่ฉันถูกทดสอบแล้วอดทน",
-   "glossaryTerms": [],
-   "backTranslation": "That I receive safety and give thanks is dearer to me than that I am tested and am patient.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "มุเฏาะร็อฟ บิน อับดุลลอฮ์ กล่าวว่า",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "ความถ่อมตน",
    "glossaryTerms": ["topic.tawadu"],
    "backTranslation": "Humility",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1295,8 +1255,8 @@
    "tr": "ฉันได้พบผู้คนกลุ่มหนึ่ง ซึ่งชายคนหนึ่งในหมู่พวกเขาจะนั่งร่วมกับผู้คน แล้วพวกเขาคิดว่าเขาพูดไม่เป็น ทั้งที่เขาไม่ได้มีความบกพร่องใด ๆ เลย แท้จริงเขาเป็นผู้มีความเข้าใจลึกซึ้งในศาสนา",
    "glossaryTerms": [],
    "backTranslation": "I have met a group of people, a man among whom would sit with others, and they thought he could not speak, though he had no deficiency at all; in truth he was one with deep understanding of the religion.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1305,8 +1265,8 @@
    "tr": "อัล-หะสัน อัล-บัศรีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1315,86 +1275,6 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 211",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "การตรวจสอบตนเอง",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Examining oneself",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "ผู้ใดปรารถนาจะรู้ว่าเขามีอะไร ณ อัลลอฮ์ ก็จงดูว่าเขามีอะไรเพื่ออัลลอฮ์อยู่ที่ตัวเขา",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever wishes to know what he has with Allah, let him look at what he has for Allah within himself.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "มุเฏาะร็อฟ บิน อับดุลลอฮ์ กล่าวว่า",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.topic",
-   "ar": "السر والعلانية",
-   "tr": "สิ่งที่ซ่อนเร้นและสิ่งที่เปิดเผย",
-   "glossaryTerms": ["topic.sirr"],
-   "backTranslation": "The hidden and the open",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.text",
-   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
-   "tr": "ลูกหลานของอาดัมเอ๋ย ท่านมีทั้งคำพูดและการกระทำ ทั้งสิ่งที่ซ่อนเร้นและสิ่งที่เปิดเผย การกระทำของท่านสำคัญสำหรับท่านยิ่งกว่าคำพูดของท่าน และสิ่งที่ซ่อนเร้นของท่านสำคัญสำหรับท่านยิ่งกว่าสิ่งที่เปิดเผยของท่าน",
-   "glossaryTerms": [],
-   "backTranslation": "O descendant of Adam, you have both words and deeds, both the hidden and the open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.sayer",
-   "ar": "قال الحسن البصري",
-   "tr": "อัล-หะสัน อัล-บัศรีย์ กล่าวว่า",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
-   "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
-   "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 228",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1415,8 +1295,8 @@
    "tr": "ตลอดสามสิบปี ไม่เคยมีครั้งใดที่มุอัซซินอะซาน เว้นแต่ฉันอยู่ในมัสยิดแล้ว",
    "glossaryTerms": [],
    "backTranslation": "Throughout thirty years, there was never a time the muezzin called the adhan, except that I was already in the mosque.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1425,8 +1305,8 @@
    "tr": "ซะอีด บิน อัลมุซัยยับ กล่าวว่า",
    "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1435,6 +1315,46 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 310",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "สิ่งที่ซ่อนเร้นและสิ่งที่เปิดเผย",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The hidden and the open",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "ลูกหลานของอาดัมเอ๋ย ท่านมีทั้งคำพูดและการกระทำ ทั้งสิ่งที่ซ่อนเร้นและสิ่งที่เปิดเผย การกระทำของท่านสำคัญสำหรับท่านยิ่งกว่าคำพูดของท่าน และสิ่งที่ซ่อนเร้นของท่านสำคัญสำหรับท่านยิ่งกว่าสิ่งที่เปิดเผยของท่าน",
+   "glossaryTerms": [],
+   "backTranslation": "O descendant of Adam, you have both words and deeds, both the hidden and the open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "อัล-หะสัน อัล-บัศรีย์ กล่าวว่า",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1455,8 +1375,8 @@
    "tr": "ฉันไม่พบอุปมาสำหรับผู้ศรัทธา นอกจากชายคนหนึ่งที่อยู่ในทะเลบนแผ่นไม้ เขาวิงวอนว่า โอ้พระผู้อภิบาล โอ้พระผู้อภิบาล ด้วยหวังว่าพระองค์อาจทรงช่วยเขาให้รอด",
    "glossaryTerms": [],
    "backTranslation": "I found no likeness for the believer except a man in the sea on a plank of wood; he pleads: O Lord, O Lord, hoping that He may save him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1485,8 +1405,8 @@
    "tr": "การมอบหมายต่ออัลลอฮ์ (ตะวักกุล)",
    "glossaryTerms": ["topic.tawakkul"],
    "backTranslation": "Entrusting to Allah (tawakkul)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1495,8 +1415,8 @@
    "tr": "การมอบหมายต่ออัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่ คือสิ่งที่รวบรวมการศรัทธาทั้งหมดไว้",
    "glossaryTerms": ["topic.tawakkul","w.allah"],
    "backTranslation": "Entrusting to Allah, the Mighty and Great, is what gathers all of faith.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1505,8 +1425,8 @@
    "tr": "ซะอีด บิน ญุบัยร์ กล่าวว่า",
    "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn Jubayr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1525,8 +1445,8 @@
    "tr": "ภราดรภาพ",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1535,8 +1455,8 @@
    "tr": "อย่าให้เกียรติพี่น้องของท่านด้วยสิ่งที่เขารังเกียจ",
    "glossaryTerms": [],
    "backTranslation": "Do not honor your brother with what he dislikes.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1545,8 +1465,8 @@
    "tr": "มุหัมมัด บิน ซีรีน กล่าวว่า",
    "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn Sirin said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1565,8 +1485,8 @@
    "tr": "การตั้งเจตนา (เนียต)",
    "glossaryTerms": ["topic.niyyah"],
    "backTranslation": "Setting the intention (niyyah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1575,8 +1495,8 @@
    "tr": "ความดีงามของหัวใจอยู่ที่ความดีงามของการกระทำ และความดีงามของการกระทำอยู่ที่ความดีงามของเจตนา",
    "glossaryTerms": [],
    "backTranslation": "The goodness of the heart lies in the goodness of deeds, and the goodness of deeds lies in the goodness of intention.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1600,46 +1520,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "มัสยิด",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "Mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "มัสยิดทั้งหลายคือบ้านของอัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่ และเป็นสิทธิที่ผู้ถูกเยี่ยมเยือนจะต้องให้เกียรติแก่ผู้มาเยือนของเขา",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "The mosques are the houses of Allah, the Mighty and Great, and it is a right that the one visited must honor his visitor.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "อัมร์ บิน มัยมูน อัล-เอาดีย์ กล่าวว่า",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 284",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "การใช้ชีวิตให้คุ้มค่า",
@@ -1655,8 +1535,8 @@
    "tr": "ให้แต่ละคนในหมู่พวกท่านถือว่าตนเองเป็นผู้ที่ความตายได้มาถึงแล้ว เขาได้ขอโอกาสอีกครั้งจากพระผู้อภิบาลของเขา และพระองค์ทรงให้แก่เขา ดังนั้นเขาจงปฏิบัติด้วยการภักดีต่ออัลลอฮ์ ผู้ทรงเกรียงไกรและทรงยิ่งใหญ่",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let each of you regard himself as one to whom death has already come, who asked his Lord for one more chance, and He gave it to him; so let him act with obedience to Allah, the Mighty and Great.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1545,8 @@
    "tr": "อัล-อะลาอ์ บิน ซิยาด กล่าวว่า",
    "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
    "backTranslation": "al-Ala' ibn Ziyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,46 +1555,6 @@
    "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 207",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "ความบริสุทธิ์ใจ (อิคลาศ)",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "ผู้ใดสามารถมีการงานที่ดีที่ซ่อนเร้นไว้ได้ ก็จงทำเถิด",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to have a good deed kept hidden, let him do it.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "อัซ-ซุบัยร์ บิน อัล-เอาวาม กล่าวว่า",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "“อัซ-ซุฮด์” โดย อิมามอะห์มัด บิน หัมบัล หน้า 119",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1735,8 +1575,8 @@
    "tr": "เมื่อท่านเห็นชายคนหนึ่งแข่งขันในเรื่องดุนยา ท่านจงแข่งขันกับเขาในเรื่องอาคิเราะฮ์",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "When you see a man competing in matters of this world, compete with him in matters of the Hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1745,8 +1585,8 @@
    "tr": "อัล-หะสัน อัล-บัศรีย์ กล่าวว่า",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1605,8 @@
    "tr": "ความเมตตา",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "Mercy",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1615,8 @@
    "tr": "จงยำเกรงอัลลอฮ์ จงยำเกรงอัลลอฮ์ ในเรื่องเด็กกำพร้าของพวกท่าน จงยำเกรงอัลลอฮ์ จงยำเกรงอัลลอฮ์ ในเรื่องหญิงหม้ายของพวกท่าน จงยำเกรงอัลลอฮ์ จงยำเกรงอัลลอฮ์ ในเรื่องผู้ที่ไม่มีใครเลยนอกจากอัลลอฮ์",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Be in awe of Allah, be in awe of Allah, in the matter of your orphans; be in awe of Allah, be in awe of Allah, in the matter of your widows; be in awe of Allah, be in awe of Allah, in the matter of those who have no one at all except Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1785,8 +1625,8 @@
    "tr": "อัฎ-ฎ็อห์ฮาก บิน อับดุรเราะห์มาน กล่าวว่า",
    "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
    "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

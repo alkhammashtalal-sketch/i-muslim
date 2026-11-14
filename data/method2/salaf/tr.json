@@ -1165,8 +1165,8 @@
    "tr": "Kardeşlik",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1175,8 +1175,8 @@
    "tr": "Seninle karşılaştığında sana Allah katındaki payını hatırlatan bir kardeş, her karşılaştığında ağzına bir dinar koyan kardeşten senin için daha hayırlıdır.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "A brother who, when he meets you, reminds you of your share with Allah is better for you than a brother who puts a dinar in your mouth every time he meets you.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1185,8 +1185,8 @@
    "tr": "Bilal ibn Sa'd şöyle demiştir",
    "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
    "backTranslation": "Bilal ibn Sa'd said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1215,8 +1215,8 @@
    "tr": "Hayırdan bir şey işittiğinde, bir kez de olsa onunla amel et; onun ehlinden olursun.",
    "glossaryTerms": [],
    "backTranslation": "When you hear something of good, act on it even if only once; you will be among its people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1225,8 +1225,8 @@
    "tr": "Amr ibn Qays al-Mula'i şöyle demiştir",
    "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
    "backTranslation": "Amr ibn Qays al-Mula'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1240,53 +1240,13 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "Şükür",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "Afiyet verilip şükretmem, belaya uğratılıp sabretmemden bana daha sevimlidir.",
-   "glossaryTerms": [],
-   "backTranslation": "Being given well-being and giving thanks is dearer to me than being afflicted and being patient.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "Mutarrif ibn Abdullah şöyle demiştir",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "Tevazu",
    "glossaryTerms": ["topic.tawadu"],
    "backTranslation": "Humility",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1295,8 +1255,8 @@
    "tr": "Öyle insanlara yetiştim ki, onlardan biri bir toplulukla otururdu da onlar onu konuşmaktan aciz sanırlardı; oysa onda hiçbir acizlik yoktu, o gerçekten dinde derin anlayış sahibi bir fakihti.",
    "glossaryTerms": [],
    "backTranslation": "I reached such people that one of them would sit with a group and they would think him incapable of speaking; yet there was no incapacity in him, he truly was a faqih with deep understanding of the religion.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1305,8 +1265,8 @@
    "tr": "Hasan-ı Basrî şöyle demiştir",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1315,86 +1275,6 @@
    "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 211",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "Nefis muhasebesi",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Taking oneself to account",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "Allah katında kendisi için ne olduğunu bilmek isteyen, kendi yanında Allah için ne olduğuna baksın.",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever wishes to know what there is for him with Allah, let him look at what there is for Allah with him.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "Mutarrif ibn Abdullah şöyle demiştir",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.topic",
-   "ar": "السر والعلانية",
-   "tr": "Gizli ve açık",
-   "glossaryTerms": ["topic.sirr"],
-   "backTranslation": "The hidden and the open",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.text",
-   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
-   "tr": "Ey Âdemoğlu, senin sözün ve amelin, gizlin ve açığın vardır. Amelin senin için sözünden, gizlin de açığından daha önemlidir.",
-   "glossaryTerms": [],
-   "backTranslation": "O son of Adam, you have your words and your deeds, your hidden and your open. Your deeds are more important for you than your words, and your hidden more than your open.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.sayer",
-   "ar": "قال الحسن البصري",
-   "tr": "Hasan-ı Basrî şöyle demiştir",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
-   "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
-   "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 228",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1415,8 +1295,8 @@
    "tr": "Otuz yıldır müezzin ne zaman ezan okuduysa ben mescitteydim.",
    "glossaryTerms": [],
    "backTranslation": "For thirty years, whenever the muezzin called the adhan, I was in the mosque.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1425,8 +1305,8 @@
    "tr": "Saîd b. Müseyyeb şöyle demiştir",
    "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1435,6 +1315,46 @@
    "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 310",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "Gizli ve açık",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The hidden and the open",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "Ey Âdemoğlu, senin sözün ve amelin, gizlin ve açığın vardır. Amelin senin için sözünden, gizlin de açığından daha önemlidir.",
+   "glossaryTerms": [],
+   "backTranslation": "O son of Adam, you have your words and your deeds, your hidden and your open. Your deeds are more important for you than your words, and your hidden more than your open.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "Hasan-ı Basrî şöyle demiştir",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1455,8 +1375,8 @@
    "tr": "Mümin için, denizde bir tahta parçası üzerinde 'Ya Rabbi, ya Rabbi' diye dua eden ve belki kendisini kurtarır diye umut eden bir adamdan başka bir misal bulamadım.",
    "glossaryTerms": [],
    "backTranslation": "For the believer, I found no likeness other than a man on a piece of wood in the sea, praying 'O my Lord, O my Lord,' and hoping that perhaps He will save him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1485,8 +1405,8 @@
    "tr": "Tevekkül",
    "glossaryTerms": ["topic.tawakkul"],
    "backTranslation": "Reliance on Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1495,8 +1415,8 @@
    "tr": "Allah azze ve celle'ye tevekkül, imanın bütününü toplayandır.",
    "glossaryTerms": ["topic.tawakkul","w.allah"],
    "backTranslation": "Reliance on Allah the Mighty and Majestic is what gathers the whole of faith.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1505,8 +1425,8 @@
    "tr": "Saîd b. Cübeyr şöyle demiştir",
    "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn Jubayr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1525,8 +1445,8 @@
    "tr": "Kardeşlik",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1535,8 +1455,8 @@
    "tr": "Kardeşine, hoşlanmadığı bir şeyle ikramda bulunma.",
    "glossaryTerms": [],
    "backTranslation": "Do not show generosity to your brother with something he does not like.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1545,8 +1465,8 @@
    "tr": "Muhammed b. Sîrîn şöyle demiştir",
    "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn Sirin said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1565,8 +1485,8 @@
    "tr": "Niyet",
    "glossaryTerms": ["topic.niyyah"],
    "backTranslation": "Intention",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1575,8 +1495,8 @@
    "tr": "Kalbin salahı amelin salahıyla, amelin salahı da niyetin salahıyladır.",
    "glossaryTerms": [],
    "backTranslation": "The soundness of the heart is through the soundness of deeds, and the soundness of deeds through the soundness of intention.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1600,46 +1520,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "Mescitler",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "Mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "Mescitler Allah azze ve celle'nin evleridir; ziyaret edilenin ziyaretçisine ikram etmesi bir haktır.",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "Mosques are the houses of Allah the Mighty and Majestic; it is a right that the one visited honors his visitor.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "Amr ibn Maymun al-Awdi şöyle demiştir",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 284",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "Ömrü değerlendirmek",
@@ -1655,8 +1535,8 @@
    "tr": "Her biriniz kendini, ölümü gelmiş, Rabbinden bir fırsat daha istemiş ve Rabbi de ona bu fırsatı vermiş biri yerine koysun; artık Allah azze ve celle'ye itaat ederek amel etsin.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let each of you put himself in the place of one whose death has come, who asked his Lord for one more chance and his Lord granted him this chance; so now let him act in obedience to Allah the Mighty and Majestic.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1545,8 @@
    "tr": "al-Ala' ibn Ziyad şöyle demiştir",
    "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
    "backTranslation": "al-Ala' ibn Ziyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,46 +1555,6 @@
    "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 207",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "İhlas",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "Kim gizli bir salih amele sahip olabilecekse, bunu yapsın.",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to have a hidden righteous deed, let him do it.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "Zübeyr b. Avvâm şöyle demiştir",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "“al-Zuhd”, İmam Ahmed b. Hanbel, s. 119",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1735,8 +1575,8 @@
    "tr": "Bir adamın dünya hususunda yarıştığını gördüğünde, sen de onunla ahiret hususunda yarış.",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "When you see a man competing in matters of this world, you too compete with him in matters of the hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1745,8 +1585,8 @@
    "tr": "Hasan-ı Basrî şöyle demiştir",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1605,8 @@
    "tr": "Merhamet",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "Mercy",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1615,8 @@
    "tr": "Yetimleriniz hakkında Allah'tan korkun, Allah'tan korkun; dul kadınlarınız hakkında Allah'tan korkun, Allah'tan korkun; Allah'tan başka kimsesi olmayanlar hakkında Allah'tan korkun, Allah'tan korkun.",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Fear Allah, fear Allah, regarding your orphans; fear Allah, fear Allah, regarding your widowed women; fear Allah, fear Allah, regarding those who have no one but Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1785,8 +1625,8 @@
    "tr": "al-Dahhak ibn Abd al-Rahman şöyle demiştir",
    "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
    "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

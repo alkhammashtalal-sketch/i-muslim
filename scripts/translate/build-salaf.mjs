@@ -150,7 +150,13 @@ export function buildLang(lang, draft, old, hadeethenc = null) {
   const draftMark = { status: 'draft', reviewer: null, mark: 'machine' }
   // a term added after the review (`status: "draft"` on the term itself: the topics and sayers of salaf batch 1,
   // decisions-1.3 #38) keeps every row it composes in draft until the independent review clears the term
-  const markOf = (keys) => (keys.some((k) => gl.terms[k]?.status === 'draft') ? draftMark : mark)
+  // and a term cleared by a later review names its reviewer (`reviewer` on the term: opus-independent for that batch,
+  // decisions-1.3 #39), so the rows it composes carry that name rather than the glossary's first reviewer
+  const markOf = (keys) => {
+    if (keys.some((k) => gl.terms[k]?.status === 'draft')) return draftMark
+    const by = keys.map((k) => gl.terms[k]?.reviewer).find(Boolean)
+    return by && mark.status === 'reviewed' ? { ...mark, reviewer: by } : mark
+  }
   const rows = []
   const authored = (id, ar, fromDraft) => {
     const o = oldRow.get(id)

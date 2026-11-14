@@ -1165,8 +1165,8 @@
    "tr": "اخوت",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1175,8 +1175,8 @@
    "tr": "وہ بھائی جو تم سے ملے اور تمہیں اللہ کے ہاں تمہارا حصہ یاد دلائے، تمہارے لیے اس بھائی سے بہتر ہے جو جب بھی تم سے ملے، تمہارے منہ میں ایک دینار رکھ دے۔",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "The brother who meets you and reminds you of your share with Allah is better for you than the brother who, whenever he meets you, puts a dinar in your mouth.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1185,8 +1185,8 @@
    "tr": "بلال بن سعد نے فرمایا",
    "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
    "backTranslation": "Bilal ibn Sa'd said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1215,8 +1215,8 @@
    "tr": "جب تم بھلائی کی کوئی بات سنو تو اس پر عمل کرو، چاہے ایک ہی بار، تم اس کے اہل میں سے ہو جاؤ گے۔",
    "glossaryTerms": [],
    "backTranslation": "When you hear something of good, act on it, even if only once; you will become one of its people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1225,8 +1225,8 @@
    "tr": "عمرو بن قیس الملائی نے فرمایا",
    "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
    "backTranslation": "Amr ibn Qays al-Mula'i said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1240,53 +1240,13 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "شکر",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "مجھے عافیت دی جائے اور میں شکر کروں، یہ مجھے اس سے زیادہ محبوب ہے کہ مجھے آزمایا جائے اور میں صبر کروں۔",
-   "glossaryTerms": [],
-   "backTranslation": "That I be given well-being and give thanks is dearer to me than that I be tried and be patient.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "مطرف بن عبد اللہ نے فرمایا",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "تواضع",
    "glossaryTerms": ["topic.tawadu"],
    "backTranslation": "Humility",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1295,8 +1255,8 @@
    "tr": "میں نے ایسے لوگ پائے ہیں کہ ان میں سے کوئی آدمی لوگوں کے ساتھ بیٹھتا تو وہ سمجھتے کہ وہ بات کرنے سے عاجز ہے، حالانکہ اس میں کوئی عجز نہ ہوتا؛ وہ تو دین کی گہری سمجھ رکھنے والا فقیہ ہوتا۔",
    "glossaryTerms": [],
    "backTranslation": "I have found people such that a man among them would sit with others and they would think he was unable to speak, though there was no inability in him; he was in fact a faqih with deep understanding of the religion.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1305,8 +1265,8 @@
    "tr": "حسن بصری نے فرمایا",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1315,86 +1275,6 @@
    "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 211",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "محاسبۂ نفس",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Taking oneself to account",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "جو یہ جاننا پسند کرے کہ اللہ کے ہاں اس کے لیے کیا ہے، وہ دیکھے کہ اس کے پاس اللہ کے لیے کیا ہے۔",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever would like to know what there is for him with Allah, let him look at what there is with him for Allah.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "مطرف بن عبد اللہ نے فرمایا",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.topic",
-   "ar": "السر والعلانية",
-   "tr": "پوشیدہ اور علانیہ",
-   "glossaryTerms": ["topic.sirr"],
-   "backTranslation": "The hidden and the open",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.text",
-   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
-   "tr": "اے ابنِ آدم، تیرے لیے قول بھی ہے اور عمل بھی، پوشیدہ بھی اور علانیہ بھی۔ تیرا عمل تیرے لیے تیرے قول سے زیادہ اہم ہے، اور تیرا پوشیدہ تیرے لیے تیرے علانیہ سے زیادہ اہم ہے۔",
-   "glossaryTerms": [],
-   "backTranslation": "O son of Adam, you have words and also deeds, the hidden and also the open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.sayer",
-   "ar": "قال الحسن البصري",
-   "tr": "حسن بصری نے فرمایا",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
-   "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-43.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
-   "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 228",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1415,8 +1295,8 @@
    "tr": "تیس برس سے مؤذن نے جب بھی اذان دی، میں مسجد میں موجود تھا۔",
    "glossaryTerms": [],
    "backTranslation": "For thirty years, whenever the muezzin called the adhan, I was present in the mosque.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1425,8 +1305,8 @@
    "tr": "سعید بن مسیب نے فرمایا",
    "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1435,6 +1315,46 @@
    "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 310",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "پوشیدہ اور علانیہ",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The hidden and the open",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "اے ابنِ آدم، تیرے لیے قول بھی ہے اور عمل بھی، پوشیدہ بھی اور علانیہ بھی۔ تیرا عمل تیرے لیے تیرے قول سے زیادہ اہم ہے، اور تیرا پوشیدہ تیرے لیے تیرے علانیہ سے زیادہ اہم ہے۔",
+   "glossaryTerms": [],
+   "backTranslation": "O son of Adam, you have words and also deeds, the hidden and also the open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "حسن بصری نے فرمایا",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1455,8 +1375,8 @@
    "tr": "میں نے مومن کی مثال اس آدمی کے سوا کوئی نہیں پائی جو سمندر میں لکڑی کے ایک تختے پر ہو اور پکار رہا ہو: اے رب، اے رب، اس امید پر کہ شاید وہ اسے نجات دے دے۔",
    "glossaryTerms": [],
    "backTranslation": "I found no example for the believer except a man who is in the sea on a plank of wood and is calling out: O Lord, O Lord, in the hope that perhaps He will save him.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1485,8 +1405,8 @@
    "tr": "توکل",
    "glossaryTerms": ["topic.tawakkul"],
    "backTranslation": "Reliance (on Allah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1495,8 +1415,8 @@
    "tr": "اللہ عز وجل پر توکل پورے ایمان کو جمع کرنے والا ہے۔",
    "glossaryTerms": ["topic.tawakkul","w.allah"],
    "backTranslation": "Reliance on Allah the Mighty and Majestic is what gathers the whole of faith.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1505,8 +1425,8 @@
    "tr": "سعید بن جبیر نے فرمایا",
    "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
    "backTranslation": "Sa'id ibn Jubayr said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1525,8 +1445,8 @@
    "tr": "اخوت",
    "glossaryTerms": ["topic.ukhuwwah"],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1535,8 +1455,8 @@
    "tr": "اپنے بھائی کی عزت اس چیز سے نہ کرو جسے وہ ناپسند کرتا ہو۔",
    "glossaryTerms": [],
    "backTranslation": "Do not honor your brother with something he dislikes.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1545,8 +1465,8 @@
    "tr": "محمد بن سیرین نے فرمایا",
    "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
    "backTranslation": "Muhammad ibn Sirin said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1565,8 +1485,8 @@
    "tr": "نیت",
    "glossaryTerms": ["topic.niyyah"],
    "backTranslation": "Intention",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1575,8 +1495,8 @@
    "tr": "دل کی درستی عمل کی درستی سے ہے، اور عمل کی درستی نیت کی درستی سے ہے۔",
    "glossaryTerms": [],
    "backTranslation": "The soundness of the heart is through the soundness of deeds, and the soundness of deeds is through the soundness of intention.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1600,46 +1520,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "مساجد",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "Mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "مساجد اللہ عز وجل کے گھر ہیں، اور جس سے ملاقات کی جائے اس پر حق ہے کہ وہ اپنے ملنے والے کی عزت کرے۔",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "Mosques are the houses of Allah the Mighty and Majestic, and it is a duty upon the one visited to honor his visitor.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "عمرو بن میمون الاودی نے فرمایا",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 284",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "عمر کو غنیمت جاننا",
@@ -1655,8 +1535,8 @@
    "tr": "تم میں سے ہر ایک اپنے آپ کو یوں سمجھے کہ اس کی موت آ چکی تھی، اس نے اپنے رب سے مہلت مانگی اور رب نے اسے مہلت دے دی؛ تو اب وہ اللہ عز وجل کی اطاعت کے کام کرے۔",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Let each of you consider himself as if his death had come, he asked his Lord for respite and the Lord granted him respite; so now let him do the works of obedience to Allah the Mighty and Majestic.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1665,8 +1545,8 @@
    "tr": "العلاء بن زیاد نے فرمایا",
    "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
    "backTranslation": "al-Ala' ibn Ziyad said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1675,46 +1555,6 @@
    "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 207",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "reviewed",
-   "reviewer": "sonnet-independent",
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "جو یہ کر سکے کہ اس کا کوئی نیک عمل چھپا ہوا ہو، تو وہ ضرور ایسا کرے۔",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to have some righteous deed of his kept hidden, let him surely do so.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "زبیر بن عوام نے فرمایا",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "«الزهد»، امام احمد بن حنبل، صفحہ 119",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
@@ -1735,8 +1575,8 @@
    "tr": "جب تم کسی آدمی کو دنیا میں مقابلہ کرتے دیکھو تو آخرت میں اس سے مقابلہ کرو۔",
    "glossaryTerms": ["w.akhirah","w.dunya"],
    "backTranslation": "When you see a man competing in this world, compete with him in the hereafter.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1745,8 +1585,8 @@
    "tr": "حسن بصری نے فرمایا",
    "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1765,8 +1605,8 @@
    "tr": "رحمت",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "Mercy",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1775,8 +1615,8 @@
    "tr": "اپنے یتیموں کے بارے میں اللہ سے ڈرو، اللہ سے ڈرو؛ اپنی بیواؤں کے بارے میں اللہ سے ڈرو، اللہ سے ڈرو؛ اور ان کے بارے میں اللہ سے ڈرو، اللہ سے ڈرو جن کا اللہ کے سوا کوئی نہیں۔",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Fear Allah, fear Allah, regarding your orphans; fear Allah, fear Allah, regarding your widows; and fear Allah, fear Allah, regarding those who have no one except Allah.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1785,8 +1625,8 @@
    "tr": "الضحاک بن عبد الرحمٰن نے فرمایا",
    "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
    "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

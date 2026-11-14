@@ -1240,46 +1240,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "سوپاسگوزاری",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "ئەوەی لەشساغیم پێ ببەخشرێت و سوپاس بکەم، لام خۆشەویستترە لەوەی تاقی بکرێمەوە و ئارام بگرم.",
-   "glossaryTerms": [],
-   "backTranslation": "That I be granted well-being and give thanks is dearer to me than that I be tested and be patient.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "مطرف بن عبد الله دەڵێت",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "خۆبەکەمزانین",
@@ -1320,41 +1280,41 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "لێپرسینەوە لە خۆ",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Calling oneself to account",
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "نوێژ",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "ئەوەی دەیەوێت بزانێت چی لای خوا هەیە، با سەیر بکات چی لای خۆی بۆ خوا هەیە.",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever wants to know what he has with Allah, let him look at what he has with himself for Allah.",
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "سی ساڵە بانگبێژ بانگی نەداوە مەگەر من لە مزگەوتدا بووبم.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years the muezzin has not called the adhan unless I was in the mosque.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "مطرف بن عبد الله دەڵێت",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "سعید بن المسیب دەڵێت",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 196",
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 310",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1395,46 +1355,6 @@
    "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 228",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.topic",
-   "ar": "الصلاة",
-   "tr": "نوێژ",
-   "glossaryTerms": ["topic.salah"],
-   "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.text",
-   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
-   "tr": "سی ساڵە بانگبێژ بانگی نەداوە مەگەر من لە مزگەوتدا بووبم.",
-   "glossaryTerms": [],
-   "backTranslation": "For thirty years the muezzin has not called the adhan unless I was in the mosque.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.sayer",
-   "ar": "قال سعيد بن المسيب",
-   "tr": "سعید بن المسیب دەڵێت",
-   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
-   "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
-   "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 310",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1600,46 +1520,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "مزگەوتەکان",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "The mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "مزگەوتەکان ماڵی خوای بەدەسەڵات و بەشکۆن، و مافە لەسەر ئەو کەسەی سەردانی دەکرێت کە ڕێز لە سەردانکەرەکەی بگرێت.",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "The mosques are the houses of Allah, the Mighty and Glorious, and it is a right upon the one who is visited to honor his visitor.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "عمرو بن میمون الاودی دەڵێت",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 284",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "قۆستنەوەی تەمەن",
@@ -1675,46 +1555,6 @@
    "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 207",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "ئیخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "ئەوەی بتوانێت کردەوەیەکی چاکی شاراوەی هەبێت، با بیکات.",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to have a hidden good deed, let him do it.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "الزبیر بن العوام دەڵێت",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "«الزهد»، ئیمام ئەحمەدی کوڕی حەنبەل، لاپەڕە 119",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

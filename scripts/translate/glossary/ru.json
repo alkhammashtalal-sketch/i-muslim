@@ -1553,64 +1553,48 @@
    "translit": "al-ukhuwwah",
    "render": "Братство",
    "back": "Brotherhood",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "topic.tawadu": {
    "ar": "التواضع",
    "translit": "al-tawāḍuʿ",
    "render": "Скромность",
    "back": "Humility",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
-  "topic.muhasabah": {
-   "ar": "محاسبة النفس",
-   "translit": "muḥāsabat al-nafs",
-   "render": "Спрос с самого себя (мухасаба)",
-   "back": "Calling oneself to account (muhasabah)",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "topic.sirr": {
    "ar": "السر والعلانية",
    "translit": "al-sirr wa-al-ʿalāniyah",
    "render": "Тайное и явное",
    "back": "The hidden and the open",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "topic.tawakkul": {
    "ar": "التوكل",
    "translit": "al-tawakkul",
    "render": "Упование на Аллаха (таваккуль)",
    "back": "Reliance on Allah (tawakkul)",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "topic.niyyah": {
    "ar": "النية",
    "translit": "al-niyyah",
    "render": "Намерение",
    "back": "Intention",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
-  "topic.masajid": {
-   "ar": "المساجد",
-   "translit": "al-masājid",
-   "render": "Мечети",
-   "back": "Mosques",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "topic.rahmah": {
    "ar": "الرحمة",
    "translit": "al-raḥmah",
    "render": "Милосердие",
    "back": "Mercy",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "label.title": {
    "ar": "من أقوال السلف",
@@ -1857,24 +1841,24 @@
    "translit": "Bilāl ibn Saʿd",
    "render": "Билял ибн Са‘д",
    "back": "Bilal ibn Sa'd",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.amrqays": {
    "ar": "عمرو بن قيس الملائي",
    "translit": "ʿAmr ibn Qays al-Mulāʾī",
    "render": "Амр ибн Кайс аль-Мулаи",
    "back": "Amr ibn Qays al-Mula'i",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.hasanbasri": {
    "ar": "الحسن البصري",
    "translit": "al-Ḥasan al-Baṣrī",
    "render": "аль-Хасан аль-Басри",
    "back": "al-Hasan al-Basri",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.ibnmusayyib": {
    "ar": "سعيد بن المسيب",
@@ -1889,64 +1873,40 @@
     ],
     "matches": true
    },
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.ibnjubayr": {
    "ar": "سعيد بن جبير",
    "translit": "Saʿīd ibn Jubayr",
    "render": "Са‘ид ибн Джубайр",
    "back": "Sa'id ibn Jubayr",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.ibnsirin": {
    "ar": "محمد بن سيرين",
    "translit": "Muḥammad ibn Sīrīn",
    "render": "Мухаммад ибн Сирин",
    "back": "Muhammad ibn Sirin",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
-  "s.name.amrmaymun": {
-   "ar": "عمرو بن ميمون الأودي",
-   "translit": "ʿAmr ibn Maymūn al-Awdī",
-   "render": "Амр ибн Маймун аль-Ауди",
-   "back": "Amr ibn Maymun al-Awdi",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.alaziyad": {
    "ar": "العلاء بن زياد",
    "translit": "al-ʿAlāʾ ibn Ziyād",
    "render": "аль-‘Аля ибн Зияд",
    "back": "al-Ala' ibn Ziyad",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
-  "s.name.zubayr": {
-   "ar": "الزبير بن العوام",
-   "translit": "al-Zubayr ibn al-ʿAwwām",
-   "render": "аз-Зубайр ибн аль-‘Аввам",
-   "back": "al-Zubayr ibn al-Awwam",
-   "hadeethenc": {
-    "arabic": "الزبير بن العوام",
-    "usage": "Аз-Зубайр ибн аль-‘Аввам",
-    "ids": [
-     "8286"
-    ],
-    "matches": false
-   },
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "s.name.dahhak": {
    "ar": "الضحاك بن عبد الرحمن",
    "translit": "al-Ḍaḥḥāk ibn ʿAbd al-Raḥmān",
    "render": "ад-Даххак ибн ‘Абд ар-Рахман",
    "back": "al-Dahhak ibn Abd al-Rahman",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 1 (decisions-1.3 #38), Claude Opus; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts.jsonl)"
   },
   "w.allah": {
    "ar": "الله",

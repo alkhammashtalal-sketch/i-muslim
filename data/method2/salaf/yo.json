@@ -1233,46 +1233,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "Ìdúpẹ́",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "Kí wọ́n fún mi ní àlàáfíà kí n sì dúpẹ́ wù mí ju kí wọ́n dán mi wò kí n sì ṣe sùúrù.",
-   "glossaryTerms": [],
-   "backTranslation": "That they give me well-being and I give thanks pleases me more than that they test me and I am patient.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "Mutarrif ibn Abdullah sọ pé",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "Ìrẹ̀lẹ̀",
@@ -1313,41 +1273,41 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "Ṣíṣe ìṣirò ara ẹni",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Taking account of oneself",
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "Ìrun",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "Ẹni tí ó bá fẹ́ mọ ohun tí ó ní lọ́dọ̀ Ọlọ́hun, kí ó wo ohun tí ó ní fún Ọlọ́hun lọ́dọ̀ ara rẹ̀.",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever wants to know what he has with Allah, let him look at what he has for Allah with himself.",
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "Fún ọgbọ̀n ọdún, aládhān kò pe ìrun rí àyàfi tí mo ti wà nínú mọ́sálásí.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years, the muezzin has never called to prayer except that I was already in the mosque.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "Mutarrif ibn Abdullah sọ pé",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "Sa'id ibn al-Musayyib sọ pé",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 196",
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 310",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1388,46 +1348,6 @@
    "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 228",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.topic",
-   "ar": "الصلاة",
-   "tr": "Ìrun",
-   "glossaryTerms": ["topic.salah"],
-   "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.text",
-   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
-   "tr": "Fún ọgbọ̀n ọdún, aládhān kò pe ìrun rí àyàfi tí mo ti wà nínú mọ́sálásí.",
-   "glossaryTerms": [],
-   "backTranslation": "For thirty years, the muezzin has never called to prayer except that I was already in the mosque.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.sayer",
-   "ar": "قال سعيد بن المسيب",
-   "tr": "Sa'id ibn al-Musayyib sọ pé",
-   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
-   "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
-   "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 310",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1593,46 +1513,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "Àwọn mọ́sálásí",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "The mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "Àwọn mọ́sálásí ni ilé Ọlọ́hun, Alágbára, Ẹni Gíga, ẹ̀tọ́ sì ni fún ẹni tí a bẹ̀wò láti bọ̀wọ̀ fún ẹni tí ó bẹ̀ ẹ́ wò.",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "The mosques are the houses of Allah, the Mighty, the Exalted, and it is a right that the one visited honors the one who visits him.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "Amr ibn Maymun al-Awdi sọ pé",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 284",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "Lílo ọjọ́ orí dáadáa",
@@ -1668,46 +1548,6 @@
    "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 207",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "Òtítọ́ inú (ikhlas)",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "Ẹni tí ó bá lè ní iṣẹ́ rere kan tí ó farapamọ́, kí ó ṣe é.",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to have a hidden good deed, let him do it.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "al-Zubayr ibn al-Awwam sọ pé",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "“al-Zuhd” ti Imam Ahmad ibn Hanbal, ojú-ìwé 119",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

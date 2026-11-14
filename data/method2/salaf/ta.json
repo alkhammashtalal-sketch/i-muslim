@@ -1240,46 +1240,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-40.topic",
-   "ar": "الشكر",
-   "tr": "நன்றி செலுத்துதல்",
-   "glossaryTerms": ["topic.shukr"],
-   "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.text",
-   "ar": "لأن أعافى فأشكر أحب إلي من أن أبتلى فأصبر",
-   "tr": "நலம் வழங்கப்பட்டு நன்றி செலுத்துவது, சோதிக்கப்பட்டுப் பொறுமை காப்பதைவிட எனக்கு விருப்பமானது.",
-   "glossaryTerms": [],
-   "backTranslation": "Being granted well-being and giving thanks is dearer to me than being tested and keeping patience.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "முதர்ரிஃப் இப்னு அப்துல்லாஹ் கூறினார்",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-40.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 196",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "பணிவு",
@@ -1320,41 +1280,41 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-42.topic",
-   "ar": "محاسبة النفس",
-   "tr": "தன்னைத் தானே கணக்கிடுதல்",
-   "glossaryTerms": ["topic.muhasabah"],
-   "backTranslation": "Taking account of oneself",
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "தொழுகை",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.text",
-   "ar": "من أحب أن يعلم ما له عند الله فلينظر ما لله عنده",
-   "tr": "அல்லாஹ்விடம் தனக்கு என்ன இருக்கிறது என்பதை அறிய விரும்புபவர், தன்னிடம் அல்லாஹ்வுக்காக என்ன இருக்கிறது என்பதைப் பார்க்கட்டும்.",
-   "glossaryTerms": ["w.allah"],
-   "backTranslation": "Whoever wishes to know what there is for him with Allah, let him look at what there is with him for Allah.",
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "முப்பது ஆண்டுகளாக, நான் பள்ளிவாசலில் இருக்கும் நிலையிலன்றி முஅத்தின் பாங்கு சொன்னதில்லை.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years, the muezzin has not called the adhan except while I was in the mosque.",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.sayer",
-   "ar": "قال مطرف بن عبد الله",
-   "tr": "முதர்ரிஃப் இப்னு அப்துல்லாஹ் கூறினார்",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
-   "backTranslation": "Mutarrif ibn Abdullah said",
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "ஸஈத் இப்னுல் முஸய்யிப் கூறினார்",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
   },
   {
-   "id": "salaf-42.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص196",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 196",
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 310",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 196",
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1395,46 +1355,6 @@
    "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 228",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.topic",
-   "ar": "الصلاة",
-   "tr": "தொழுகை",
-   "glossaryTerms": ["topic.salah"],
-   "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.text",
-   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
-   "tr": "முப்பது ஆண்டுகளாக, நான் பள்ளிவாசலில் இருக்கும் நிலையிலன்றி முஅத்தின் பாங்கு சொன்னதில்லை.",
-   "glossaryTerms": [],
-   "backTranslation": "For thirty years, the muezzin has not called the adhan except while I was in the mosque.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.sayer",
-   "ar": "قال سعيد بن المسيب",
-   "tr": "ஸஈத் இப்னுல் முஸய்யிப் கூறினார்",
-   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
-   "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-44.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 310",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
@@ -1600,46 +1520,6 @@
    "mark": "machine"
   },
   {
-   "id": "salaf-49.topic",
-   "ar": "المساجد",
-   "tr": "பள்ளிவாசல்கள்",
-   "glossaryTerms": ["topic.masajid"],
-   "backTranslation": "Mosques",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.text",
-   "ar": "المساجد بيوت الله عز وجل وحق على المزور أن يكرم زائره",
-   "tr": "பள்ளிவாசல்கள் கண்ணியமும் மகத்துவமும் மிக்க அல்லாஹ்வின் இல்லங்கள்; சந்திக்கப்படுபவர் தம்மைச் சந்திக்க வருபவரைக் கண்ணியப்படுத்துவது கடமையாகும்.",
-   "glossaryTerms": ["topic.masajid","w.allah"],
-   "backTranslation": "Mosques are the houses of Allah, Mighty and Majestic; it is a duty for the one visited to honor whoever comes to visit him.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.sayer",
-   "ar": "قال عمرو بن ميمون الأودي",
-   "tr": "அம்ர் இப்னு மைமூன் அல்-அவ்தீ கூறினார்",
-   "glossaryTerms": ["s.name.amrmaymun","tpl.salafSaid"],
-   "backTranslation": "Amr ibn Maymun al-Awdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-49.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص284",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 284",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 284",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "வாழ்நாளைப் பயன்படுத்துதல்",
@@ -1675,46 +1555,6 @@
    "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 207",
    "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.topic",
-   "ar": "الإخلاص",
-   "tr": "உளத்தூய்மை (இக்லாஸ்)",
-   "glossaryTerms": ["topic.ikhlas"],
-   "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.text",
-   "ar": "من استطاع أن تكون له خبيئة من عمل صالح فليفعل",
-   "tr": "மறைவான ஒரு நற்செயல் தனக்கு இருக்கச் செய்ய இயன்றவர், அவ்வாறு செய்யட்டும்.",
-   "glossaryTerms": [],
-   "backTranslation": "Whoever is able to make sure he has a hidden good deed, let him do so.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.sayer",
-   "ar": "قال الزبير بن العوام",
-   "tr": "ஸுபைர் இப்னுல் அவ்வாம் கூறினார்",
-   "glossaryTerms": ["s.name.zubayr","tpl.salafSaid"],
-   "backTranslation": "al-Zubayr ibn al-Awwam said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
-  },
-  {
-   "id": "salaf-51.source",
-   "ar": "«الزهد» للإمام أحمد بن حنبل، ص119",
-   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 119",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
-   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 119",
    "status": "draft",
    "reviewer": null,
    "mark": "machine"

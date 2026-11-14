@@ -1390,14 +1390,6 @@
    "status": "draft",
    "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
   },
-  "topic.muhasabah": {
-   "ar": "محاسبة النفس",
-   "translit": "muḥāsabat al-nafs",
-   "render": "தன்னைத் தானே கணக்கிடுதல்",
-   "back": "Taking account of oneself",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
   "topic.sirr": {
    "ar": "السر والعلانية",
    "translit": "al-sirr wa-al-ʿalāniyah",
@@ -1419,14 +1411,6 @@
    "translit": "al-niyyah",
    "render": "எண்ணம் (நிய்யத்)",
    "back": "Intention (niyyah)",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
-  "topic.masajid": {
-   "ar": "المساجد",
-   "translit": "al-masājid",
-   "render": "பள்ளிவாசல்கள்",
-   "back": "Mosques",
    "status": "draft",
    "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
   },
@@ -1734,27 +1718,11 @@
    "status": "draft",
    "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
   },
-  "s.name.amrmaymun": {
-   "ar": "عمرو بن ميمون الأودي",
-   "translit": "ʿAmr ibn Maymūn al-Awdī",
-   "render": "அம்ர் இப்னு மைமூன் அல்-அவ்தீ",
-   "back": "Amr ibn Maymun al-Awdi",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
   "s.name.alaziyad": {
    "ar": "العلاء بن زياد",
    "translit": "al-ʿAlāʾ ibn Ziyād",
    "render": "அல்-அலா இப்னு ஸியாத்",
    "back": "al-Ala' ibn Ziyad",
-   "status": "draft",
-   "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
-  },
-  "s.name.zubayr": {
-   "ar": "الزبير بن العوام",
-   "translit": "al-Zubayr ibn al-ʿAwwām",
-   "render": "ஸுபைர் இப்னுல் அவ்வாம்",
-   "back": "al-Zubayr ibn al-Awwam",
    "status": "draft",
    "note": "added for salaf batch 1 (cards 38-53; decisions-1.3 #38), Claude Opus; draft until the independent review clears it (then remove \"status\")"
   },
