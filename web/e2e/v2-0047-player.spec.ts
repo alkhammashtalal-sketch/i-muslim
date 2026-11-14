@@ -6,6 +6,11 @@ import { ALL_RECITERS } from './helpers/all-reciters'
 import { PLAYER } from '../src/v2/reading/player-strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 
+const PHOTO_IDS = new Set(
+  [...fs.readFileSync(path.resolve(import.meta.dirname, '../src/v2/reading/ReciterAvatar.tsx'), 'utf8').match(/RECITER_PHOTOS[^{]*\{([^}]*)\}/)![1].matchAll(/(\d+):/g)].map((m) => Number(m[1])),
+)
+const WITH_PHOTO = ALL_RECITERS.filter((r) => PHOTO_IDS.has(r.read) || (r.like !== undefined && PHOTO_IDS.has(r.like))).length
+
 // «تُتلى الآن» (reply 0047 §4, board RepeatAfter) on a preview of next (never the live link): from the sura page,
 // «خيارات التلاوة» and «تغيير القارئ» under «استمع»; in the sheet the reciter and «تغيير القارئ», the sura, the ayah
 // being recited as stored, «الآية ٥ من ٨» over a bar, the previous and next ayah, and the four options: the repeat,
@@ -183,7 +188,9 @@ test('«تغيير القارئ» in the sheet: the reciters with their photos; 
   await sheet.getByRole('button', { name: ar.changeReciter }).click()
   const picker = page.locator('dialog.sheet[open]', { has: page.locator('.np-picker') })
   await expect(picker.locator('.np-pick')).toHaveCount(ALL_RECITERS.length)
-  await expect(picker.locator('.np-pick .rd-avatar img')).toHaveCount(6) // 0054-add1 and 0055-add1: every reciter
+  // A photo for each reciter RECITER_PHOTOS has (0054-add1, 0055-add1, add-on 0072-add62 §3, 0072-add160 §ب3), his other
+  // recordings showing it too («like»): six before 1.3, more since; the ids read from the component's own map.
+  await expect(picker.locator('.np-pick .rd-avatar img')).toHaveCount(WITH_PHOTO)
   await picker.locator('.np-pick', { hasText: qatami.name.ar }).click()
   await expect(sheet.locator('.np-name')).toHaveText(qatami.name.ar)
   await expect(sheet.locator('.rd-avatar.is-large img')).toHaveCount(1)
