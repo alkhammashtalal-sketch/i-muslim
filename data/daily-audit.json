@@ -218,15 +218,15 @@
    }
   },
   "salaf": {
-   "items": 38,
+   "items": 47,
    "complete": 0,
    "missing": {
     "source": 0,
     "ref": 0,
     "link": 0,
     "grade": 0,
-    "explain": 30,
-    "translation": 38
+    "explain": 39,
+    "translation": 47
    },
    "gaps": [
     {
@@ -524,6 +524,78 @@
       "translation"
      ],
      "note": "chain: 3 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "54",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 4 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "55",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 2 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "56",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 2 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "57",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 3 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "58",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 3 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "59",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 3 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "60",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 1 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "61",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 4 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
+    },
+    {
+     "key": "62",
+     "missing": [
+      "explain",
+      "translation"
+     ],
+     "note": "chain: 3 narrators quoted from «تقريب التهذيب», 0 more proof pages; no quoted explanation in our sources yet; translation: Arabic card only (0072-add4 §5 أ)"
     }
    ]
   },
@@ -560,5 +632,5 @@
    ]
   }
  },
- "checked_links_at": "2026-11-14T14:18:23.317Z"
+ "checked_links_at": "2026-11-14T18:28:08.912Z"
 }

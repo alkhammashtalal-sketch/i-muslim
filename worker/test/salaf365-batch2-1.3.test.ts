@@ -33,6 +33,11 @@ type Candidate = {
   marfu_check: { key_phrase: string; result: string; dorar_search_url: string; dorar_result: string; shamela: { books: string; request: string; result: string }[]; hadith_jsonl: string }
 }
 const batch = present ? (JSON.parse(fs.readFileSync(BATCH, 'utf8')) as { batch: number; decision: number; reviewed: unknown; candidates: Candidate[] }) : null
+const REVIEWED = path.join(ROOT, 'relay/w1/0072-review-queue/salaf365-1.3/batch2-reviewed.json')
+const REVIEW = path.join(ROOT, 'relay/w1/0072-review-queue/salaf365-1.3/review2-opus.json')
+/** The list as it was before batch 2 was appended (its passes taken out), so the checks of the candidates stay true after the append. */
+const inBatch = (c: { url: string; text: string }) => (batch?.candidates ?? []).some((x) => x.url === c.url && x.text === c.text)
+const before = { ...data, cards: data.cards.filter((c) => !inBatch(c)), count: data.cards.filter((c) => !inBatch(c)).length }
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x))
 
 describe('«من أقوال السلف»: the books of add166 §3 in the batch check', () => {
@@ -77,7 +82,7 @@ describe.skipIf(!present)('«من أقوال السلف»: batch 2 of 1.3 (decis
 
   it('no saying of the 26 or of batch 1 again (one text by one sayer)', () => {
     const norm = (s: string) => stripDiacritics(s).replace(/[^ء-ي]/g, '')
-    const seen = new Set(data.cards.map((c) => `${c.sayer}|${norm(c.text)}`))
+    const seen = new Set(before.cards.map((c) => `${c.sayer}|${norm(c.text)}`))
     if (fs.existsSync(BATCH1)) for (const c of JSON.parse(fs.readFileSync(BATCH1, 'utf8')).candidates as Candidate[]) seen.add(`${c.sayer}|${norm(c.text)}`)
     for (const c of cands) expect(seen.has(`${c.sayer}|${norm(c.text)}`), `${c.n} ${c.text}`).toBe(false)
   })
@@ -144,9 +149,9 @@ describe.skipIf(!present)('«من أقوال السلف»: batch 2 of 1.3 (decis
     for (const c of cands) expect(checkCandidate(c), `${c.n} ${c.sayer}`).toEqual([])
   })
 
-  it('appended after today\'s list, the rotation holds (the join with the final list is checked again at append time)', () => {
-    const next = appended(data, batch)
-    expect(next.count).toBe(data.cards.length + cands.length)
+  it('appended after the list as it was before batch 2, the rotation holds (the join with the final list is checked again at append time)', () => {
+    const next = appended(before, batch)
+    expect(next.count).toBe(before.cards.length + cands.length)
     expect(rotationClashes(next.cards)).toEqual([])
   })
 
@@ -159,5 +164,40 @@ describe.skipIf(!present)('«من أقوال السلف»: batch 2 of 1.3 (decis
     const words = clone(c)
     words.text = words.text.replace(/\S+$/, 'كلمة')
     expect(checkCandidate(words).join(';')).toMatch(/letter for letter/)
+  })
+})
+
+describe.skipIf(!present || !fs.existsSync(REVIEWED) || !fs.existsSync(REVIEW))('«من أقوال السلف»: batch 2 after its independent Opus review (decision 50)', () => {
+  const rb = fs.existsSync(REVIEWED) ? (JSON.parse(fs.readFileSync(REVIEWED, 'utf8')) as { reviewed: { date: string; by: string; passed: number; of: number }; candidates: Candidate[] }) : null
+  const review = fs.existsSync(REVIEW) ? (JSON.parse(fs.readFileSync(REVIEW, 'utf8')) as { passed: number[]; failed: number[]; order: number[]; candidates: { n: number; verdict: string; reason: string }[] }) : null
+
+  it('a verdict with its reason for each of the 16; the reviewed copy holds the passes alone, in the review\'s order, marked reviewed', () => {
+    expect(review!.candidates.map((c) => c.n).sort()).toEqual(batch!.candidates.map((c) => c.n).sort())
+    for (const c of review!.candidates) {
+      expect(['pass', 'fail'], `${c.n}`).toContain(c.verdict)
+      expect(c.reason.trim(), `${c.n}`).not.toBe('')
+    }
+    expect([...review!.passed, ...review!.failed].sort()).toEqual(batch!.candidates.map((c) => c.n).sort())
+    expect(rb!.reviewed).toMatchObject({ date: '2026-11-14', by: 'independent Opus review', passed: review!.passed.length, of: 16 })
+    expect(rb!.candidates.map((c) => c.n)).toEqual(review!.order)
+    expect([...review!.order].sort()).toEqual([...review!.passed].sort())
+  })
+
+  it('no text changed by the review, and every pass passes the full check', () => {
+    for (const c of rb!.candidates) {
+      const o = batch!.candidates.find((x) => x.n === c.n)!
+      expect([c.text, c.url, c.sayer, c.topic], `${c.n}`).toEqual([o.text, o.url, o.sayer, o.topic])
+      expect(checkCandidate(c), `${c.n}`).toEqual([])
+    }
+  })
+
+  it('the passes are the last days of the list, in the review\'s order; the failed are not in it', () => {
+    const tail = data.cards.slice(data.cards.length - rb!.candidates.length)
+    rb!.candidates.forEach((c, i) => expect([tail[i].url, tail[i].text], `${c.n}`).toEqual([c.url, c.text]))
+    for (const n of review!.failed) {
+      const o = batch!.candidates.find((x) => x.n === n)!
+      expect(data.cards.some((c) => c.url === o.url && c.text === o.text), `${n}`).toBe(false)
+    }
+    expect(rotationClashes(data.cards)).toEqual([])
   })
 })

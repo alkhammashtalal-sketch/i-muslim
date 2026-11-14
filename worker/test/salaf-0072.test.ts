@@ -1,6 +1,6 @@
 // «من أقوال السلف» (reply 0072 item 11; add-on 0072-add4): data/salaf-daily.json and the home card's model
 // (web/src/v2/daily/salaf). The rotation: one card a day for everyone by the Riyadh date, (days since 2026-01-01) mod
-// the count (26, then 38 with the 12 of batch 1 of B7 that stand after decision 41), in the pre-set order; no two consecutive days share a sayer or a topic, the wrap included (§5 ب). The fields the
+// the count (26, then 38 with the 12 of batch 1 of B7 that stand after decision 41, then 47 with the 9 of batch 2 that passed the Opus review of decision 50), in the pre-set order; no two consecutive days share a sayer or a topic, the wrap included (§5 ب). The fields the
 // card needs, each text as reviewed (relay/w1/0072-salaf/samples.json, read when present), and the card in the Arabic
 // interface only (§5 أ).
 import fs from 'node:fs'
@@ -17,9 +17,9 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
 const noon = (d: number) => Date.parse('2026-01-01T09:00:00Z') + d * 86_400_000
 
 describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
-  it('38 cards (26 + 12 of batch 1 of B7, decisions 33 and 41), the epoch 2026-01-01, Arabic only, and an _about with the source and the decision', () => {
-    expect(data.count).toBe(38)
-    expect(SALAF_CARDS).toHaveLength(38)
+  it('47 cards (26 + 12 of batch 1 + 9 of batch 2 of B7, decisions 33, 41 and 50), the epoch 2026-01-01, Arabic only, and an _about with the source and the decision', () => {
+    expect(data.count).toBe(47)
+    expect(SALAF_CARDS).toHaveLength(47)
     expect(data.epoch).toBe('2026-01-01')
     expect(data.show_when_interface_lang).toBe('ar')
     expect(data._about).toContain('0072-add4')
@@ -79,9 +79,13 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
       12031: ['ابن الجوزي', 'لابن الجوزي'],
       10906: ['الذهبي', 'للذهبي'],
       11363: ['ابن رجب الحنبلي', 'لابن رجب الحنبلي'],
+      // batch 2 (add-on 0072-add166 §3): Ibn al-Mubarak's al-Zuhd, and Ibn Abi Shayba's al-Musannaf in its two editions
+      13028: ['عبد الله بن المبارك', 'لعبد الله بن المبارك'],
+      333: ['ابن أبي شيبة', 'لابن أبي شيبة'],
+      9944: ['ابن أبي شيبة', 'لابن أبي شيبة'],
     }
     for (const c of data.cards) expect([c.author, c.author_by], `${c.n}`).toEqual(AUTHORS[c.book_id])
-    expect(new Set(data.cards.map((c) => c.book_id)).size).toBe(5)
+    expect(new Set(data.cards.map((c) => c.book_id)).size).toBe(7) // the five, Ibn al-Mubarak, and al-Musannaf in al-Hut's edition (no saying from al-Shithri's passed the review of batch 2)
   })
 
   it('the gloss of card 23 apart, and the parts joined are the text exactly', () => {
@@ -121,19 +125,19 @@ describe('«من أقوال السلف»: the data (add-on 0072-add4)', () => {
 })
 
 describe('«من أقوال السلف»: the rotation (§5 ب)', () => {
-  it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 39th day wraps to the first', () => {
+  it('day 0 is 2026-01-01 in Riyadh, then one card a day, and the 48th day wraps to the first', () => {
     expect(salafIndex(noon(0))).toBe(0)
     expect(salafOfDay(noon(0))!.n).toBe(32)
-    for (let d = 0; d < 38; d++) expect(salafIndex(noon(d))).toBe(d)
-    expect(salafIndex(noon(38))).toBe(0)
-    expect(salafIndex(noon(39))).toBe(1)
+    for (let d = 0; d < 47; d++) expect(salafIndex(noon(d))).toBe(d)
+    expect(salafIndex(noon(47))).toBe(0)
+    expect(salafIndex(noon(48))).toBe(1)
     // Before the epoch: never negative.
-    expect(salafIndex(noon(-1))).toBe(37)
+    expect(salafIndex(noon(-1))).toBe(46)
     // The Riyadh date: 23:30 on 31 December in Riyadh is still the day before; 00:30 on 1 January is day 0.
-    expect(salafIndex(Date.parse('2025-12-31T20:30:00Z'))).toBe(37)
+    expect(salafIndex(Date.parse('2025-12-31T20:30:00Z'))).toBe(46)
     expect(salafIndex(Date.parse('2025-12-31T21:30:00Z'))).toBe(0)
-    // 24 October 2026 is day 296, 296 mod 38 = 30, card 43 (al-Hasan, «السر والعلانية»).
-    expect(salafOfDay(Date.parse('2026-10-24T09:00:00Z'))!.n).toBe(43)
+    // 24 October 2026 is day 296, 296 mod 47 = 14, card 18 (Ibrahim ibn Adham, «العمل بالعلم»).
+    expect(salafOfDay(Date.parse('2026-10-24T09:00:00Z'))!.n).toBe(18)
   })
 
   it('no two consecutive days share a sayer or a topic, across a whole year and the wrap', () => {

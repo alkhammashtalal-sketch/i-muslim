@@ -197,7 +197,8 @@ export function appended(data, batch) {
   const cards = [...data.cards]
   batch.candidates.forEach((x, i) => {
     if (seen.has(`${x.url}|${x.text}`)) throw new Error(`candidate ${x.n} is already in the list`)
-    const { source_note, cut_note, ...card } = x
+    // the marfu' check (decisions 41, 42) stays in the batch and its review: its search requests are not links the card shows
+    const { source_note, cut_note, marfu_check, ...card } = x
     cards.push({ ...card, n: used + 1 + i, day: data.cards.length + i, ...(cut_note ? { cut_note } : {}) })
   })
   return { ...data, count: cards.length, cards }
