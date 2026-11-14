@@ -101,7 +101,10 @@ for (const [lang, width] of [
       await expect(h).toHaveAttribute('data-hadith', '4527')
       // The quote letter for letter as data/fasting-days.json holds it from HadeethEnc.
       await expect(h.locator('.dt-fast-quote')).toHaveText(`«${fasting.reasons.eid_adha.quote.ar}»`)
-      await expect(h.locator('.dt-fast-meta')).toHaveText('صحيح · متفق عليه')
+      // The Arabic grade and takhrij as received; outside Arabic their reviewed method 2 line beside them, marked (add-on
+      // 0072-add163 §ب: «fast-m2»), never in place of them.
+      await expect(h.locator('.dt-fast-meta[lang="ar"]')).toHaveText('صحيح · متفق عليه')
+      await expect(h.getByTestId('fast-m2')).toHaveCount(lang === 'ar' ? 0 : 1)
       // HadeethEnc's own English, never a machine one; the Arabic sheet has none.
       if (lang === 'en') await expect(h.locator('.dt-fast-tr')).toHaveText(`“${fasting.reasons.eid_adha.quote.en}”`)
       else await expect(h.locator('.dt-fast-tr')).toHaveCount(0)
@@ -120,7 +123,7 @@ for (const [lang, width] of [
       await expect(sheet.locator('.dt-fast-hadith')).toHaveCount(2)
       await expect(sheet.locator('.dt-fast-hadith').first()).toHaveAttribute('data-hadith', '65874')
       await expect(sheet.locator('.dt-fast-hadith').first().locator('.dt-fast-quote')).toContainText('صِيَامُ يَوْمِ عَرَفَةَ')
-      await expect(sheet.locator('.dt-fast-hadith').first().locator('.dt-fast-meta')).toHaveText('صحيح · رواه مسلم')
+      await expect(sheet.locator('.dt-fast-hadith').first().locator('.dt-fast-meta[lang="ar"]')).toHaveText('صحيح · رواه مسلم')
       // 65874 has no translation in HadeethEnc: the Arabic alone in every language.
       await expect(sheet.locator('.dt-fast-hadith').first().locator('.dt-fast-tr')).toHaveCount(0)
       await shot(page, `sheet-arafah-${lang}-${width}.png`)
@@ -136,7 +139,7 @@ for (const [lang, width] of [
       const sheet = page.locator('dialog.sheet[open]')
       await expect(sheet.locator('.dt-fast-hadith')).toHaveCount(2)
       await expect(sheet.locator('.dt-fast-hadith').nth(0)).toHaveAttribute('data-hadith', '65509')
-      await expect(sheet.locator('.dt-fast-hadith').nth(0).locator('.dt-fast-meta')).toHaveText('صحيح · رواه أبو داود والترمذي والنسائي وابن ماجه')
+      await expect(sheet.locator('.dt-fast-hadith').nth(0).locator('.dt-fast-meta[lang="ar"]')).toHaveText('صحيح · رواه أبو داود والترمذي والنسائي وابن ماجه')
       await expect(sheet.locator('.dt-fast-hadith').nth(1)).toHaveAttribute('data-hadith', '4508')
       await shot(page, `sheet-doubt-${lang}-${width}.png`)
       await sheet.getByRole('button', { name: /إغلاق|Close/ }).click()
