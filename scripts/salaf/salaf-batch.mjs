@@ -13,6 +13,8 @@
 //
 //   node scripts/salaf/salaf-batch.mjs <batch.json> --check   check the batch against the list and the cached pages
 //   node scripts/salaf/salaf-batch.mjs <batch.json> --append  append it (only after its independent review)
+//   node scripts/salaf/salaf-batch.mjs <batch.json> --check --mcp   then each candidate through Shamela's MCP service too, both
+//        results side by side (scripts/salaf/shamela-verify.mjs; add-on 0072-add168 §1.4): an extra check, never a replacement
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -233,13 +235,16 @@ export function appended(data, batch) {
 }
 
 function main() {
-  const [file, mode] = process.argv.slice(2)
-  if (!file || !['--check', '--append'].includes(mode)) throw new Error('usage: node scripts/salaf/salaf-batch.mjs <batch.json> --check|--append')
+  const mcp = process.argv.includes('--mcp')
+  const [file, mode] = process.argv.slice(2).filter((a) => a !== '--mcp')
+  if (!file || !['--check', '--append'].includes(mode) || (mcp && mode !== '--check')) throw new Error('usage: node scripts/salaf/salaf-batch.mjs <batch.json> --check [--mcp]|--append')
   const batch = JSON.parse(fs.readFileSync(file, 'utf8'))
   const data = JSON.parse(fs.readFileSync(DATA, 'utf8'))
   let bad = 0
+  const cached = []
   for (const c of batch.candidates) {
     const e = checkCandidate(c)
+    cached.push(e)
     if (e.length) {
       bad++
       console.log(`✗ ${c.n} ${c.sayer}: ${e.join('; ')}`)
@@ -249,6 +254,9 @@ function main() {
   const clashes = rotationClashes(next.cards)
   for (const x of clashes) console.log(`✗ rotation: ${x}`)
   console.log(`${batch.candidates.length - bad} of ${batch.candidates.length} candidates pass; rotation of ${next.count} days: ${clashes.length ? 'broken' : 'sound'}`)
+  // --mcp (add-on 0072-add168 §1.4): the service asked after the cached pages, the two results side by side; a
+  // disagreement between them fails the check like any other failure
+  if (mcp) return import('./shamela-verify.mjs').then((m) => m.mcpAfterCheck(batch.candidates, cached)).then((ok) => process.exit(bad || clashes.length || !ok ? 1 : 0))
   if (bad || clashes.length) process.exit(1)
   if (mode === '--append') {
     if (!batch.reviewed) throw new Error('the batch has no `reviewed` line: append only after the independent review (decision 33)')
