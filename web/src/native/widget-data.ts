@@ -17,6 +17,8 @@ import { localizeData } from '../i18n/pack-core'
 import { registerPlugin } from '@capacitor/core'
 import type { Lang } from '../../../shared/api'
 import { getAyah } from '../quran/api'
+import { uthmaniSura } from '../quran/uthmani'
+import { complexText } from '../quran/mushaf-ayah/glyphs'
 import { api } from '../api/base'
 import { dayTimes, ymdIn, type DayTimes, type Ymd } from '../daily/prayer'
 import { savedPlace, type Place } from '../daily/location'
@@ -39,6 +41,19 @@ import { ayahMeaning, nameWidgetDays, salafWidgetDays, type WidgetMeaning, type 
 import { SKY_OF, type SkyState } from '../v2/home/sky-state'
 import { deviceStorage } from '../storage/device'
 import { isFridayYmd, sunanLine, sunanRowLabel, sunanRowName, type SunanPart } from '../v2/daily/sunan'
+
+
+/** The Complex's Uthmanic text of an ayah and its sura's title, from the Complex's file the app carries (add-on
+ *  0072-add167; the same text as «آية اليوم» draws, mushaf-ayah/glyphs.ts complexText), or null. */
+async function complexOf(sura: number, aya: number): Promise<{ text: string; title: string | null } | null> {
+  try {
+    const s = await uthmaniSura(sura, 'hafs')
+    const a = s?.ayat[aya - 1]
+    return a && a.aya === aya ? { text: complexText(a), title: s?.title ?? null } : null
+  } catch {
+    return null
+  }
+}
 
 export const WIDGET_DAYS = 60
 const DAY = 86_400_000
@@ -63,7 +78,10 @@ export type WidgetDay = {
   /** `meaning` (decision 17, decisions-1.3): the ayah's human meaning in the content language under the Arabic in the
    *  medium widget (QuranEnc or the Ayat archive as the reader serves it, else Sahih International), never a machine
    *  translation; absent in Arabic and when the app has none. */
-  ayah: { text: string; ref: string; url: string; meaning?: WidgetMeaning } | null
+  /** `uthmani` and `title` (add-on 0072-add167, decision 35): the King Fahd Complex's Uthmanic text of the ayah and its
+   *  sura's title from the Complex's file the app carries (quran/uthmani.ts), which the widgets draw in the Complex's
+   *  Hafs font they carry; absent where the file is not here (the widgets then draw `text`, as before). */
+  ayah: { text: string; ref: string; url: string; meaning?: WidgetMeaning; uthmani?: string; title?: string } | null
   /** `meaning`: HadeethEnc's own row in the content language (decision 17); absent in Arabic and where it has none. */
   hadith: { text: string; grade: string; attribution: string; url: string; meaning?: WidgetMeaning } | null
   /** The date card's sky through the day (add-on 0071-add16): each state from its moment on, night from midnight, then
@@ -227,14 +245,14 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
     if (pick)
       ayahs.push(
         // the meaning in the content language with it (decision 17): the same passage as the reader's, asked with `ml`
-        getAyah(pick.sura, pick.aya, lang === 'ar' ? undefined : content).then(
-          (p) => {
+        Promise.all([getAyah(pick.sura, pick.aya, lang === 'ar' ? undefined : content), complexOf(pick.sura, pick.aya)]).then(
+          ([p, cx]) => {
             const a = p?.ayah
             if (!p || !a) return
             // As the day card writes it: the sura's name in Arabic, «Surah 2» otherwise (STRINGS.suraNum).
             const name = lang === 'ar' ? a.suraName : fill(STRINGS[lang].suraNum, { n: num(a.sura, lang) })
             const meaning = ayahMeaning(p, lang)
-            days[index].ayah = { text: p.text, ref: `${name} • ${num(a.aya, lang)}`, url: `imuslim://quran/${a.sura}/${a.aya}`, ...(meaning && { meaning }) }
+            days[index].ayah = { text: p.text, ref: `${name} • ${num(a.aya, lang)}`, url: `imuslim://quran/${a.sura}/${a.aya}`, ...(meaning && { meaning }), ...(cx && { uthmani: cx.text, ...(cx.title && { title: cx.title }) }) }
           },
           () => undefined,
         ),
