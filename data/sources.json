@@ -389,8 +389,8 @@
    },
    "termsUrl": "https://quranenc.com/ar/home/api",
    "version": "1.0.0",
-   "langs": ["fa", "id", "ru", "sw", "tr"],
-   "fetched": ["2026-11-12"],
+   "langs": ["fa", "id", "ru", "sw", "tr", "zh"],
+   "fetched": ["2026-11-12", "2026-11-14"],
    "site": "https://quranenc.com/ar/home"
   },
   {
