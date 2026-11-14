@@ -1329,6 +1329,278 @@
    "reviewer": null
   },
   {
+   "id": "quran:19:2",
+   "ar": "هذا ذِكْر رحمة ربك عبده زكريا، سنقصه عليك، فإن في ذلك عبرة للمعتبرين.",
+   "sentences": [
+    "Esta é a menção da misericórdia do teu Senhor para com o Seu servo Zacarias; contá-la-emos a ti, pois nisso há uma lição para os que tiram lição."
+   ],
+   "text": "Esta é a menção da misericórdia do teu Senhor para com o Seu servo Zacarias; contá-la-emos a ti, pois nisso há uma lição para os que tiram lição.",
+   "backSentences": [
+    "This is the mention of your Lord's mercy toward His servant Zechariah; We will relate it to you, for in that there is a lesson for those who take lessons."
+   ],
+   "backTranslation": "This is the mention of your Lord's mercy toward His servant Zechariah; We will relate it to you, for in that there is a lesson for those who take lessons.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:3",
+   "ar": "إذ دعا ربه سرًا؛ ليكون أكمل وأتم إخلاصًا لله، وأرجى للإجابة.",
+   "sentences": [
+    "quando invocou o seu Senhor em segredo;",
+    "para que fosse mais perfeito e completo em sinceridade para com Allah e mais propício à resposta."
+   ],
+   "text": "quando invocou o seu Senhor em segredo; para que fosse mais perfeito e completo em sinceridade para com Allah e mais propício à resposta.",
+   "backSentences": [
+    "when he called upon his Lord in secret;",
+    "so that it would be more perfect and complete in sincerity toward Allah and more conducive to an answer."
+   ],
+   "backTranslation": "when he called upon his Lord in secret; so that it would be more perfect and complete in sincerity toward Allah and more conducive to an answer.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:4",
+   "ar": "قال: رب إني كَبِرْتُ، وضعف عظمي، وانتشر الشيب في رأسي، ولم أكن من قبل محرومًا من إجابة الدعاء.",
+   "sentences": [
+    "Disse: Senhor meu, envelheci, os meus ossos enfraqueceram, a brancura dos cabelos espalhou-se pela minha cabeça, e nunca antes fui privado da resposta à súplica."
+   ],
+   "text": "Disse: Senhor meu, envelheci, os meus ossos enfraqueceram, a brancura dos cabelos espalhou-se pela minha cabeça, e nunca antes fui privado da resposta à súplica.",
+   "backSentences": [
+    "He said: My Lord, I have grown old, my bones have weakened, the whiteness of hair has spread over my head, and I was never before deprived of the answer to supplication."
+   ],
+   "backTranslation": "He said: My Lord, I have grown old, my bones have weakened, the whiteness of hair has spread over my head, and I was never before deprived of the answer to supplication.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:6",
+   "ar": "يرث نبوَّتي ونبوة آل يعقوب، واجعل هذا الولد مرضيًا منك ومن عبادك.",
+   "sentences": [
+    "que herde a minha profecia e a profecia da família de Jacó; e faz deste filho alguém de quem Tu e os Teus servos se agradem."
+   ],
+   "text": "que herde a minha profecia e a profecia da família de Jacó; e faz deste filho alguém de quem Tu e os Teus servos se agradem.",
+   "backSentences": [
+    "who will inherit my prophethood and the prophethood of the family of Jacob; and make this son one with whom You and Your servants are pleased."
+   ],
+   "backTranslation": "who will inherit my prophethood and the prophethood of the family of Jacob; and make this son one with whom You and Your servants are pleased.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:7",
+   "ar": "يا زكريا إنَّا نبشرك بإجابة دعائك، قد وهبنا لك غلامًا اسمه يحيى، لم نُسَمِّ أحدًا قبله بهذا الاسم.",
+   "sentences": [
+    "Ó Zacarias, anunciamos-te a resposta à tua súplica; concedemos-te um rapaz cujo nome é Yahya; não demos a ninguém antes dele este nome."
+   ],
+   "text": "Ó Zacarias, anunciamos-te a resposta à tua súplica; concedemos-te um rapaz cujo nome é Yahya; não demos a ninguém antes dele este nome.",
+   "backSentences": [
+    "O Zechariah, we announce to you the answer to your supplication; we have granted you a boy whose name is Yahya; we have not given anyone before him this name."
+   ],
+   "backTranslation": "O Zechariah, we announce to you the answer to your supplication; we have granted you a boy whose name is Yahya; we have not given anyone before him this name.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:8",
+   "ar": "قال زكريا متعجبًا: ربِّ كيف يكون لي غلام، وكانت امرأتي عاقرًا لا تلد، وأنا قد بلغت النهاية في الكبر ورقة العظم؟",
+   "sentences": [
+    "Zacarias disse, admirado: Senhor meu, como (yakunu li ghulamun wakanati mra'ati 'aqiran), que não dá à luz, quando eu atingi o limite da velhice e da fragilidade dos ossos?"
+   ],
+   "text": "Zacarias disse, admirado: Senhor meu, como (yakunu li ghulamun wakanati mra'ati 'aqiran), que não dá à luz, quando eu atingi o limite da velhice e da fragilidade dos ossos?",
+   "backSentences": [
+    "Zechariah said, in wonder: My Lord, how (yakunu li ghulamun wakanati mra'ati 'aqiran), who does not give birth, when I have reached the limit of old age and frailty of bones?"
+   ],
+   "backTranslation": "Zechariah said, in wonder: My Lord, how (yakunu li ghulamun wakanati mra'ati 'aqiran), who does not give birth, when I have reached the limit of old age and frailty of bones?",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "19:8",
+     "ar": "يكون لي غلام، وكانت امرأتي عاقرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:10",
+   "ar": "قال زكريا زيادة في اطمئنانه: ربِّ اجعل لي علامة على تحقُّق ما بَشَّرَتْني به الملائكة، قال: علامتك أن لا تقدر على كلام الناس مدة ثلاث ليال وأيامها، وأنت صحيح معافى.",
+   "sentences": [
+    "Zacarias disse, para maior tranquilidade: Senhor meu, dá-me um sinal da realização daquilo que os anjos me anunciaram; disse: O teu sinal é que não poderás falar com as pessoas durante três noites e os seus dias, estando tu saudável e sem mal."
+   ],
+   "text": "Zacarias disse, para maior tranquilidade: Senhor meu, dá-me um sinal da realização daquilo que os anjos me anunciaram; disse: O teu sinal é que não poderás falar com as pessoas durante três noites e os seus dias, estando tu saudável e sem mal.",
+   "backSentences": [
+    "Zechariah said, for greater reassurance: My Lord, give me a sign of the realization of what the angels announced to me; He said: Your sign is that you will not be able to speak to people for three nights and their days, while you are healthy and unharmed."
+   ],
+   "backTranslation": "Zechariah said, for greater reassurance: My Lord, give me a sign of the realization of what the angels announced to me; He said: Your sign is that you will not be able to speak to people for three nights and their days, while you are healthy and unharmed.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:11",
+   "ar": "فخرج زكريا على قومه مِن مصلاه، وهو المكان الذي بُشِّر فيه بالولد، فأشار إليهم: أن سَبِّحوا الله صباحًا ومساءً شكرًا له تعالى.",
+   "sentences": [
+    "Então Zacarias saiu do seu local de oração ao encontro do seu povo – o lugar onde lhe foi anunciado o filho – e fez-lhes sinal: Glorificai Allah de manhã e à tarde, em agradecimento a Ele, o Altíssimo."
+   ],
+   "text": "Então Zacarias saiu do seu local de oração ao encontro do seu povo – o lugar onde lhe foi anunciado o filho – e fez-lhes sinal: Glorificai Allah de manhã e à tarde, em agradecimento a Ele, o Altíssimo.",
+   "backSentences": [
+    "Then Zechariah came out to his people from his place of prayer – the place where the son was announced to him – and signalled to them: Glorify Allah morning and evening, in thanks to Him, the Most High."
+   ],
+   "backTranslation": "Then Zechariah came out to his people from his place of prayer – the place where the son was announced to him – and signalled to them: Glorify Allah morning and evening, in thanks to Him, the Most High.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:13",
+   "ar": "وآتيناه رحمة ومحبة من عندنا وطهارة من الذنوب، وكان خائفًا مطيعًا لله تعالى، مؤديًا فرائضه، مجتنبًا محارمه.",
+   "sentences": [
+    "E concedemos-lhe misericórdia e afeto da Nossa parte e pureza de pecados, e era temente e obediente a Allah, o Altíssimo, cumprindo os Seus deveres e evitando as Suas proibições."
+   ],
+   "text": "E concedemos-lhe misericórdia e afeto da Nossa parte e pureza de pecados, e era temente e obediente a Allah, o Altíssimo, cumprindo os Seus deveres e evitando as Suas proibições.",
+   "backSentences": [
+    "And We granted him mercy and affection from Us and purity from sins, and he was God-fearing and obedient to Allah, the Most High, fulfilling His obligations and avoiding His prohibitions."
+   ],
+   "backTranslation": "And We granted him mercy and affection from Us and purity from sins, and he was God-fearing and obedient to Allah, the Most High, fulfilling His obligations and avoiding His prohibitions.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:14",
+   "ar": "وكان بارًّا بوالديه مطيعًا لهما، ولم يكن متكبرًا عن طاعة ربه، ولا عن طاعة والديه، ولا عاصيًا لربه، ولا لوالديه.",
+   "sentences": [
+    "E era bondoso para com os seus pais e obediente a eles, e não era soberbo em relação à obediência ao seu Senhor nem em relação à obediência aos seus pais, nem desobediente ao seu Senhor nem aos seus pais."
+   ],
+   "text": "E era bondoso para com os seus pais e obediente a eles, e não era soberbo em relação à obediência ao seu Senhor nem em relação à obediência aos seus pais, nem desobediente ao seu Senhor nem aos seus pais.",
+   "backSentences": [
+    "And he was kind to his parents and obedient to them, and he was not arrogant toward obedience to his Lord nor toward obedience to his parents, nor disobedient to his Lord nor to his parents."
+   ],
+   "backTranslation": "And he was kind to his parents and obedient to them, and he was not arrogant toward obedience to his Lord nor toward obedience to his parents, nor disobedient to his Lord nor to his parents.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:15",
+   "ar": "وسلام من الله على يحيى وأمان له يوم وُلِد، ويوم يموت، ويوم يُبعث مِن قبره حيًا.",
+   "sentences": [
+    "E a paz de Allah está sobre Yahya e segurança para ele (yawma wulida wayawma yamutu wayawma yub'athu), vivo, do seu túmulo."
+   ],
+   "text": "E a paz de Allah está sobre Yahya e segurança para ele (yawma wulida wayawma yamutu wayawma yub'athu), vivo, do seu túmulo.",
+   "backSentences": [
+    "And the peace of Allah is upon Yahya and safety for him (yawma wulida wayawma yamutu wayawma yub'athu), alive, from his grave."
+   ],
+   "backTranslation": "And the peace of Allah is upon Yahya and safety for him (yawma wulida wayawma yamutu wayawma yub'athu), alive, from his grave.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "19:15",
+     "ar": "يوم وُلِد، ويوم يموت، ويوم يُبعث"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:18",
+   "ar": "قالت مريم له: إني أستجير بالرحمن منك أن تنالني بسوء إن كنت ممن يتقي الله.",
+   "sentences": [
+    "Maria disse-lhe: Procuro refúgio no Misericordioso contra ti, para que não me atinjas com mal, se és dos que temem Allah."
+   ],
+   "text": "Maria disse-lhe: Procuro refúgio no Misericordioso contra ti, para que não me atinjas com mal, se és dos que temem Allah.",
+   "backSentences": [
+    "Mary said to him: I seek refuge in the Most Merciful from you, lest you strike me with evil, if you are one of those who fear Allah."
+   ],
+   "backTranslation": "Mary said to him: I seek refuge in the Most Merciful from you, lest you strike me with evil, if you are one of those who fear Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:20",
+   "ar": "قالت مريم للمَلَك: كيف يكون لي غلام، ولم يمسسني بشر بنكاحٍ حلال، ولم أكُ زانية؟",
+   "sentences": [
+    "Maria disse ao anjo: Como (yakunu li ghulamun walam yamsasni basharun) – não – em casamento lícito, e eu não era uma adúltera?"
+   ],
+   "text": "Maria disse ao anjo: Como (yakunu li ghulamun walam yamsasni basharun) – não – em casamento lícito, e eu não era uma adúltera?",
+   "backSentences": [
+    "Mary said to the angel: How (yakunu li ghulamun walam yamsasni basharun) – not – in lawful marriage, and I was not an adulteress?"
+   ],
+   "backTranslation": "Mary said to the angel: How (yakunu li ghulamun walam yamsasni basharun) – not – in lawful marriage, and I was not an adulteress?",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "19:20",
+     "ar": "يكون لي غلام، ولم يمسسني بشر"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:23",
+   "ar": "فألجأها طَلْقُ الحمل إلى جذع النخلة فقالت: يا ليتني متُّ قبل هذا اليوم، وكنت شيئًا لا يُعْرَف، ولا يُذْكَر، ولا يُدْرَى مَن أنا؟",
+   "sentences": [
+    "A dor do parto levou-a ao tronco da palmeira e ela disse: Quem me dera ter morrido antes deste dia e ter sido algo que não se conhece, não se menciona e de que não se sabe quem sou eu."
+   ],
+   "text": "A dor do parto levou-a ao tronco da palmeira e ela disse: Quem me dera ter morrido antes deste dia e ter sido algo que não se conhece, não se menciona e de que não se sabe quem sou eu.",
+   "backSentences": [
+    "The pain of childbirth brought her to the trunk of the palm tree and she said: Would that I had died before this day and had been something unknown, unmentioned and of which one does not know who I am."
+   ],
+   "backTranslation": "The pain of childbirth brought her to the trunk of the palm tree and she said: Would that I had died before this day and had been something unknown, unmentioned and of which one does not know who I am.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:19:47",
    "ar": "قال إبراهيم لأبيه: سلام عليك مني فلا ينالك مني ما تكره، وسوف أدعو الله لك بالهداية والمغفرة. إن ربي كان رحيمًا رؤوفًا بحالي يجيبني إذا دعوته.",
    "sentences": [
