@@ -120,7 +120,7 @@ final class WidgetPainter {
     private final Context ctx;
     private final Resources res;
     private final float density;
-    private final Typeface plexR, plexM, plexSB, plexB, amiri, amiriB;
+    private final Typeface plexR, plexM, plexSB, plexB, amiri, amiriB, hafs;
 
     // The picture being drawn.
     private Canvas c;
@@ -139,6 +139,9 @@ final class WidgetPainter {
         plexB = font(R.font.plex_bold);
         amiri = font(R.font.amiri_regular);
         amiriB = font(R.font.amiri_bold);
+        // The King Fahd Complex's «KFGQPC HAFS Uthmanic Script» (the app's own copy, unchanged), for the Complex's text
+        // of the ayah of the day (add-on 0072-add167). Its line is 1.758 em, as Amiri's.
+        hafs = font(R.font.kfgqpc_hafs);
     }
 
     private Typeface font(int id) {
@@ -855,6 +858,30 @@ final class WidgetPainter {
         insetFrame(FRAME_ON_SKY);
     }
 
+    /** The app's sura cartouche (the answers' «خرطوشة»: lapis, a gold line, light ink; add-on 0072-add167), centred at
+     *  cx from top, with the Complex's title of the sura in its Hafs font. */
+    private void cartouche(String title, float cx, float top, float h) {
+        TextPaint tp = paint(hafs, 13 * u, 0xFFFBF3DF);
+        float w = Math.max(150 * u, tp.measureText(title) + 36 * u);
+        RectF r = new RectF(cx - w / 2, top, cx + w / 2, top + h);
+        Paint bg = new Paint(Paint.ANTI_ALIAS_FLAG);
+        bg.setShader(new android.graphics.LinearGradient(0, r.top, 0, r.bottom, 0xFF2C4F8F, 0xFF1E3A6B, android.graphics.Shader.TileMode.CLAMP));
+        c.drawRoundRect(r, h / 2, h / 2, bg);
+        Paint st = new Paint(Paint.ANTI_ALIAS_FLAG);
+        st.setStyle(Paint.Style.STROKE);
+        st.setStrokeWidth(Math.max(0.75f, s) * density);
+        st.setColor(0xE6C9A24A);
+        c.drawRoundRect(r, h / 2, h / 2, st);
+        // Drawn without adding it to what TalkBack hears: the reference line under the ayah names the sura.
+        float iw = r.width() - 36 * u;
+        if (tp.measureText(title) > iw) tp.setTextSize(Math.max(13 * u * 0.7f, 13 * u * iw / tp.measureText(title) * 0.99f));
+        StaticLayout l = layout(title, tp, iw, Layout.Alignment.ALIGN_CENTER, TextDirectionHeuristics.RTL, 1, 1);
+        c.save();
+        c.translate(r.left + 18 * u, top + (h - l.getHeight()) / 2);
+        l.draw(c);
+        c.restore();
+    }
+
     // MARK: - 4. The ayah of the day (medium)
 
     private void ayah(JSONObject data, long now) {
@@ -889,6 +916,10 @@ final class WidgetPainter {
         out.url = a.optString("url", "imuslim://today");
         String header = l.optString("ayahOfDay");
         String text = a.optString("text"), ref = a.optString("ref");
+        // Add-on 0072-add167 (decision 35): the Complex's Uthmanic text in its Hafs font where the app wrote it; the text
+        // as before otherwise. What TalkBack hears stays the text it heard before.
+        String shown = a.optString("uthmani", "").isEmpty() ? text : a.optString("uthmani");
+        Typeface face = shown.equals(text) ? amiri : hafs;
         float width = x1 - x0, room = bottom - top;
         TextDirectionHeuristic own = TextDirectionHeuristics.FIRSTSTRONG_RTL;
         // Decision 17 (decisions-1.3): outside Arabic, first the ayah with its human meaning under it, both whole; else
@@ -899,9 +930,9 @@ final class WidgetPainter {
             for (float k : new float[] { 1, 0.9f, 0.8f, 0.7f }) {
                 float as = 17 * u * k;
                 float small = Math.min(11.5f * u, 17 * u * k * 0.9f);
-                TextPaint ap = paint(amiri, as, INK);
-                // Amiri's own line is 1.758 em; the board's line-height is 1.8.
-                StaticLayout al = layout(text, ap, width, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
+                TextPaint ap = paint(face, as, INK);
+                // Amiri's own line is 1.758 em (the Complex's Hafs too); the board's line-height is 1.8.
+                StaticLayout al = layout(shown, ap, width, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
                 float head = small * 1.5f;
                 float refH = lineHeight(plexSB, small);
                 float refTop = 4 * u * Math.min(1, k + 0.2f);
@@ -1058,6 +1089,11 @@ final class WidgetPainter {
         out.url = a.optString("url", "imuslim://today");
         String header = l.optString("ayahOfDay");
         String text = a.optString("text"), ref = a.optString("ref");
+        // Add-on 0072-add167: the Complex's text in its Hafs font, and over it in the frame the app's sura cartouche with
+        // the Complex's title of the sura; as before where the app wrote neither.
+        String shown = a.optString("uthmani", "").isEmpty() ? text : a.optString("uthmani");
+        Typeface face = shown.equals(text) ? amiri : hafs;
+        String title = shown.equals(text) ? "" : a.optString("title", "");
         // The Hijri date at the end of the top line, its width kept to a third.
         TextPaint hp = paint(plexR, 11.5f * u, MUTED);
         float hijriW = Math.min(width / 3, hp.measureText(hijri));
@@ -1071,9 +1107,12 @@ final class WidgetPainter {
             for (float k : LARGE_AYAH_STEPS) {
                 float as = 22 * u * k;
                 // Amiri's own line is 1.758 em; the board's line-height is 1.8.
-                StaticLayout al = layout(text, paint(amiri, as, INK), inner, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
+                StaticLayout al = layout(shown, paint(face, as, INK), inner, Layout.Alignment.ALIGN_CENTER, own, 0, 1.8f / 1.758f);
+                // The cartouche over the ayah (add-on 0072-add167), where its title came.
+                float cartH = title.isEmpty() ? 0 : 13 * u * 1.758f + 2 * u;
+                float cartGap = title.isEmpty() ? 0 : 6 * u;
                 // Room above the first line for the marks over it, so nothing of the ayah touches its frame.
-                float padTop = 10 * u + 0.45f * as;
+                float padTop = 10 * u + cartH + cartGap + 0.45f * as;
                 float frameH = padTop + al.getHeight() + 6 * u + refH + 10 * u;
                 StaticLayout ml = null;
                 float mH = 0, byH = mBy.isEmpty() ? 0 : lineHeight(plexR, 9.5f * u);
@@ -1092,6 +1131,7 @@ final class WidgetPainter {
                 fp.setStrokeWidth(sw);
                 fp.setColor(FRAME_ON_PAPER);
                 c.drawRoundRect(new RectF(x0 + sw / 2, y + sw / 2, x1 - sw / 2, y + frameH - sw / 2), 10 * u, 10 * u, fp);
+                if (!title.isEmpty()) cartouche(title, (x0 + x1) / 2, y + 10 * u, cartH);
                 draw(al, x0 + pad, y + padTop, text);
                 line(ref, plexSB, 11.5f * u, GOLD_DARK, 0.7f, x0 + pad, x1 - pad, y + padTop + al.getHeight() + 6 * u, CENTER);
                 if (ml != null) {
