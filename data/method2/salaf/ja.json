@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1728,8 +1728,8 @@
    "tr": "自己省察（ムハーサバ）",
    "glossaryTerms": ["topic.muhasabah"],
    "backTranslation": "Self-reflection (muhasabah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1808,8 +1808,8 @@
    "tr": "平伏（サジダ）",
    "glossaryTerms": ["topic.sujud"],
    "backTranslation": "Prostration (sajdah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1898,8 +1898,8 @@
    "tr": "アッラーのみもとであなたに残るものをしっかりと守りなさい。アッラーのみもとに残るものは人々のもとにも残り、アッラーのみもとに残らないものは人々のもとにも残らないからである。",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Firmly hold on to what remains for you with Allah. For what remains with Allah remains with people, and what does not remain with Allah does not remain with people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "宗教の深い理解（フィクフ）",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "真のファキーフ（宗教を深く理解する者）とは、現世に執着せず、自らの宗教に洞察を持ち、主への崇拝を絶やさない者にほかならない。",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "A true faqih (one who understands the religion deeply) is none other than one who is not attached to this world, has insight into his own religion, and does not cease the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

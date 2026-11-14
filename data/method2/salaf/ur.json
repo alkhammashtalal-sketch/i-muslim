@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1618,8 +1618,8 @@
    "tr": "لوگو، عمل پر ہمیشگی اختیار کرو، ہمیشگی اختیار کرو۔ اللہ نے مومن کے عمل کے لیے موت کے سوا کوئی مدت مقرر نہیں کی۔",
    "glossaryTerms": ["topic.mudawama","w.allah"],
    "backTranslation": "O people, adopt constancy in deeds, adopt constancy. Allah has not set any term for a believer's deed other than death.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "دین کی گہری سمجھ (فقہ)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "حقیقی فقیہ (دین کی گہری سمجھ رکھنے والا) وہی ہے جو دنیا سے بے رغبت ہو، اپنے دین میں بصیرت رکھتا ہو اور اپنے رب کی عبادت پر ہمیشگی کرتا ہو۔",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The true faqih (one who has deep understanding of the religion) is the one who is indifferent to the world, has insight in his religion, and keeps constant in the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

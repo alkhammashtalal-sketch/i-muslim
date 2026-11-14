@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1728,8 +1728,8 @@
    "tr": "การพิจารณาตนเอง (มุหาสะบะฮ์)",
    "glossaryTerms": ["topic.muhasabah"],
    "backTranslation": "Considering oneself (muhasabah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1768,8 +1768,8 @@
    "tr": "การเทิดทูนอัลลอฮ์",
    "glossaryTerms": ["topic.tazim"],
    "backTranslation": "Exalting Allah",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1898,8 +1898,8 @@
    "tr": "จงยึดสิ่งที่คงอยู่สำหรับท่าน ณ อัลลอฮ์ เพราะสิ่งที่คงอยู่ ณ อัลลอฮ์ย่อมคงอยู่กับผู้คน และสิ่งที่ไม่คงอยู่ ณ อัลลอฮ์ก็ย่อมไม่คงอยู่กับผู้คน",
    "glossaryTerms": ["w.allah"],
    "backTranslation": "Hold fast to what remains for you with Allah, for what remains with Allah remains with people, and what does not remain with Allah does not remain with people.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "ความเข้าใจศาสนาอย่างลึกซึ้ง (ฟิกฮ์)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "มีเพียงผู้ที่ไม่ยึดติดกับดุนยา มีความเฉียบแหลมในศาสนาของตน และสม่ำเสมอในการเคารพภักดีต่อพระผู้เป็นเจ้าของตนเท่านั้น ที่เป็นผู้เข้าใจศาสนาอย่างแท้จริง (ฟะกีฮ์)",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "Only the one who is not attached to the dunya, is sharp in his religion, and is constant in the worship of his Lord is the one who truly understands the religion (the faqih).",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

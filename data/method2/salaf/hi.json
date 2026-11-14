@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1728,8 +1728,8 @@
    "tr": "आत्म-मूल्यांकन (मुहासबा)",
    "glossaryTerms": ["topic.muhasabah"],
    "backTranslation": "Self-evaluation (muhasabah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1768,8 +1768,8 @@
    "tr": "अल्लाह की महिमा मानना",
    "glossaryTerms": ["topic.tazim"],
    "backTranslation": "Acknowledging Allah's glory",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "दीन की गहरी समझ (फ़िक़्ह)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "सच्चा फ़क़ीह (दीन की गहरी समझ रखने वाला) वही है जो दुनिया से बेरग़बत हो, अपने दीन में सूझ-बूझ रखता हो और अपने रब की इबादत पर पाबंदी से लगा रहता हो।",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The true faqih (one who has a deep understanding of the religion) is the one who is indifferent to the world, has insight in his religion, and keeps steadily to the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

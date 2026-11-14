@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "Динни чуқур англаш (фиқҳ)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "Ҳақиқий фақиҳ (динни чуқур тушунадиган киши) фақат дунёга рағбат қилмайдиган, динида басират соҳиби бўлган ва Роббисига ибодатда доимий бўлган кишидир.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The true faqih (a person who understands the religion deeply) is only a person who has no desire for the world, who has insight in his religion, and who is constant in the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2072,8 +2072,8 @@
    "tr": "Охиратда ёнингда бўлишини истаган нарсангга қара ва уни бугуноқ олдинга юбор; у ерда ёнингда бўлишини истамаган нарсангга қара ва уни бугуноқ ташла.",
    "glossaryTerms": ["w.akhirah"],
    "backTranslation": "Look at the thing you want to be beside you in the Hereafter and send it ahead this very day; look at the thing you do not want to be beside you there and throw it away this very day.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

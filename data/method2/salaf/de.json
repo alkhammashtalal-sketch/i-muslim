@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1578,8 +1578,8 @@
    "tr": "Ich habe betrachtet, wie diese Sache beginnt und von wem sie ausgeht, und fand, dass sie von Allah ausgeht. Ich habe betrachtet, auf wem ihre Vollendung beruht, und fand, dass ihre Vollendung auf Allah beruht. Und ich habe betrachtet, was ihr Halt ist, und fand, dass ihr Halt das Bittgebet ist.",
    "glossaryTerms": ["topic.dua","w.allah"],
    "backTranslation": "I have considered how this matter begins and from whom it proceeds, and found that it proceeds from Allah. I have considered on whom its completion rests, and found that its completion rests on Allah. And I have considered what its support is, and found that its support is the supplication.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1608,8 +1608,8 @@
    "tr": "Die Beständigkeit",
    "glossaryTerms": ["topic.mudawama"],
    "backTranslation": "Constancy",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

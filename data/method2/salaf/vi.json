@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1608,8 +1608,8 @@
    "tr": "Sự bền bỉ",
    "glossaryTerms": ["topic.mudawama"],
    "backTranslation": "Perseverance",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1658,8 +1658,8 @@
    "tr": "Người nói thì chờ thử thách, còn người im lặng lắng nghe thì chờ lòng thương xót.",
    "glossaryTerms": ["topic.rahmah"],
    "backTranslation": "The one who speaks waits for a trial, and the one who is silent and listens waits for mercy.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "Hiểu biết sâu sắc về đạo (fiqh)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

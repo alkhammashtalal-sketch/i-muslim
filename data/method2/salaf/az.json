@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1608,8 +1608,8 @@
    "tr": "Davamlılıq",
    "glossaryTerms": ["topic.mudawama"],
    "backTranslation": "Continuity",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "Dində dərin anlayış (fiqh)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding in religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "Həqiqi fəqih (dində dərin anlayış sahibi) ancaq dünyaya qarşı zahid olan, dinində bəsirətli olan və Rəbbinə ibadətdə davamlı olan kimsədir.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The true faqih (one with deep understanding in religion) is only the one who is ascetic toward the world, insightful in his religion, and constant in worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -2072,8 +2072,8 @@
    "tr": "Axirətdə yanında olmasını istədiyin şeyə bax və onu bu gün irəli göndər; orada yanında olmasını istəmədiyin şeyə bax və onu bu gün burax.",
    "glossaryTerms": ["w.akhirah"],
    "backTranslation": "Look at the thing you want to have beside you in the Hereafter and send it ahead today; look at the thing you do not want to have beside you there and leave it today.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

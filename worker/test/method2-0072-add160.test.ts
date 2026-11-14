@@ -85,22 +85,40 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
   it('never machine translates an ayah: the quoted ayah of the salaf card is its human translation from our data, or its words (decision 62)', () => {
     const withAyah = (salafCards() as { n: number; text: string }[]).filter((c) => c.text.includes('﴿'))
     expect(withAyah.length).toBeGreaterThan(0)
+    // the real text of each ayah a row quotes part of, from data/processed/quran.jsonl (outside git: skipped without it)
+    const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
+    let ayat: Map<string, string> | null = null
+    if (fs.existsSync(QURAN)) {
+      ayat = new Map()
+      for (const l of fs.readFileSync(QURAN, 'utf8').split('\n')) if (l.trim()) { const a = JSON.parse(l) as { sura: number; aya: number; text: string }; ayat.set(`${a.sura}:${a.aya}`, a.text) }
+    }
+    const ayahText = (s: number, a: number) => ayat?.get(`${s}:${a}`) ?? null
+    type Quote = { sura: number; aya: number; ar: string; text: string; form: string }
     for (const l of LANGS) {
       const rows = new Map((read(`data/method2/salaf/${l}.json`).rows as Row[]).map((r) => [r.id, r]))
       for (const c of withAyah) {
         const r = rows.get(`salaf-${c.n}.text`)!
-        // card 65 quotes part of al-Baqarah 152: no cut of a human translation (decision 48) but the quoted words, in
-        // transliteration in a Latin-script language, in the ayah's own Arabic in any other (decision 62)
+        // cards 65 (al-Baqarah 152) and 37 (al-Muzzammil 8) quote part of an ayah: no cut of a human translation
+        // (decision 48) but the quoted words, in transliteration in a Latin-script language, in the ayah's own Arabic in
+        // any other (decision 62)
         if (r.partialAyahQuotes?.length) {
           expect(r.humanQuotes, `${l} ${c.n}`).toBeUndefined()
-          expect(partialAyahQuoteErrors(l, r, () => 'فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ'), `${l} ${c.n}`).toEqual([])
+          if (ayat) {
+            expect(partialAyahQuoteErrors(l, r, ayahText), `${l} ${c.n}`).toEqual([])
+            // a span that is not the ayah's own words (its marks dropped) is still refused
+            const qs = r.partialAyahQuotes as unknown as Quote[]
+            const bare = qs.map((q) => ({ ...q, ar: q.ar.replace(/[ً-ْٰ]/g, ''), text: q.form === 'arabic' ? q.ar.replace(/[ً-ْٰ]/g, '') : q.text }))
+            const tr = qs.reduce((s, q, i) => (q.form === 'arabic' ? s.split(q.ar).join(bare[i].ar) : s), r.tr)
+            expect(partialAyahQuoteErrors(l, { ...r, tr, partialAyahQuotes: bare }, ayahText).join(' '), `${l} ${c.n}`).toMatch(/byte for byte/)
+          }
           continue
         }
         expect(r.humanQuotes?.[0]?.kind, `${l} ${c.n}`).toBe('ayah')
         expect(r.tr).toContain(r.humanQuotes![0].text)
       }
     }
-    for (const l of LANGS) expect((read(`data/method2/salaf/${l}.json`).rows as Row[]).find((r) => r.id === 'salaf-65.text')?.partialAyahQuotes?.[0]?.form, l).toBe(NON_LATIN.has(l) ? 'arabic' : 'transliteration')
+    for (const l of LANGS)
+      for (const n of [65, 37]) expect((read(`data/method2/salaf/${l}.json`).rows as Row[]).find((r) => r.id === `salaf-${n}.text`)?.partialAyahQuotes?.[0]?.form, `${l} ${n}`).toBe(NON_LATIN.has(l) ? 'arabic' : 'transliteration')
   })
 
   it('decision 62: part of an ayah in Arabic byte for byte (non-Latin) or in transliteration (Latin), with its reference in the sentence', () => {

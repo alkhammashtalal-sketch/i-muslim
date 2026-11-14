@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1728,8 +1728,8 @@
    "tr": "আত্মসমালোচনা (মুহাসাবা)",
    "glossaryTerms": ["topic.muhasabah"],
    "backTranslation": "Self-criticism (muhasabah)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1768,8 +1768,8 @@
    "tr": "আল্লাহর মহিমা স্বীকার",
    "glossaryTerms": ["topic.tazim"],
    "backTranslation": "Acknowledging Allah's majesty",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "দীনের গভীর বুঝ (ফিকহ)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Deep understanding of the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "প্রকৃত ফকীহ (দীনের গভীর বুঝসম্পন্ন ব্যক্তি) কেবল সেই ব্যক্তি, যে দুনিয়ার প্রতি অনাসক্ত, নিজের দীনে অন্তর্দৃষ্টিসম্পন্ন এবং তার রবের ইবাদতে নিয়মিত।",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The true faqih (a person with deep understanding of the religion) is only the one who is detached from the world, insightful in his own religion, and regular in the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

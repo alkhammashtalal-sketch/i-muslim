@@ -813,8 +813,8 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1968,8 +1968,8 @@
    "tr": "فقه (فهم عمیق دین)",
    "glossaryTerms": ["topic.fiqh"],
    "backTranslation": "Fiqh (deep understanding of the religion)",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {
@@ -1978,8 +1978,8 @@
    "tr": "فقیه واقعی (کسی که در دین فهم عمیق دارد) تنها کسی است که از دنیا بی‌رغبت باشد، در دین خود بینش داشته باشد و بر عبادت پروردگارش مداومت ورزد.",
    "glossaryTerms": ["w.dunya"],
    "backTranslation": "The true faqih (one who has deep understanding in the religion) is only one who is without desire for the world, has insight in his religion, and perseveres in the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine"
   },
   {

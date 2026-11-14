@@ -66,9 +66,9 @@
   },
   "salaf": {
    "human": 1,
-   "machine": 45,
+   "machine": 48,
    "englishOnly": 0,
-   "arabicOnly": 3,
+   "arabicOnly": 0,
    "absent": 0
   },
   "lessons": {
