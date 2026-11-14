@@ -28,7 +28,7 @@ export const simple: Kit = {
     emblem(ctx, x, y, s) {
       // no shape: the name large, an emerald bar under it
       rect(ctx, x + s / 2 - 80, y + s * 0.78, 160, 18, C.emerald)
-      return { color: C.black, ground: C.white, width: s * 1.6, at: y + s * 0.45 }
+      return { color: C.black, ground: C.white, width: s * 1.6, at: y + s * 0.45, well: { kind: 'rect', cx: x + s / 2, cy: y + s * 0.45, r: 0, w: s * 1.6, h: s * 0.62 } }
     },
     grounds: { body: [C.white], cover: [C.white], closing: [C.white] },
   },

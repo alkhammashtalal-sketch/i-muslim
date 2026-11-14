@@ -6,6 +6,7 @@
 // The Quran is never in a kit's face: the ayah is always the King Fahd Complex's Hafs face (../draw.ts HAFS), in every
 // design. The decorative faces are for titles, names, headings and the other short lines.
 import type { Shape, Style, Tone } from '../model'
+import type { Well } from '../legible'
 import { AFTER_AR, stackOf } from './fonts'
 
 /** A face as a card draws it: its CSS stack, its weight, and the least line height (a multiple of the size) at which
@@ -100,8 +101,10 @@ export type Look = {
   layout?: (f: Frame) => Partial<Layout>
   /** the ground and its ornament, drawn by code (no picture) */
   ground: (ctx: CanvasRenderingContext2D, f: Frame, box: Layout) => void
-  /** the cover's emblem, `size` square from (x, y); with a name inside it, where the name is written and on what */
-  emblem: (ctx: CanvasRenderingContext2D, x: number, y: number, size: number, f: Frame, named: boolean) => { color: string; ground: string; width: number; at: number }
+  /** the cover's emblem, `size` square from (x, y); the name's ink and the ground it is written on, and the shape it is
+   *  written in (`well`: its centre, its ring, an ornament inside it kept clear; add-on 0072-add170 §١), or, with no
+   *  shape («البسيط»), the width it may take and the middle of its ink (`at`) */
+  emblem: (ctx: CanvasRenderingContext2D, x: number, y: number, size: number, f: Frame, named: boolean) => { color: string; ground: string; width: number; at: number; well?: Well }
   /** the name's starting size on the cover, a part of the emblem's side (0.2; «البسيط» writes it large with no shape) */
   nameK?: number
   /** the mark between two texts on a card, `w` wide around `cx` at `y` */

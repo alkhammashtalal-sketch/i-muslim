@@ -73,7 +73,7 @@ export const sadu: Kit = {
       }
       fillPoly(ctx, dia(s * 0.36), C.black)
       fillPoly(ctx, dia(s * 0.33), C.beige)
-      return { color: C.black, ground: C.beige, width: s * 0.42, at: cy }
+      return { color: C.black, ground: C.beige, width: s * 0.42, at: cy, well: { kind: 'diamond', cx, cy, r: s * 0.33 } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       for (let k = -2; k <= 2; k++) fillPoly(ctx, [[cx + k * 34, y - 9], [cx + k * 34 + 9, y], [cx + k * 34, y + 9], [cx + k * 34 - 9, y]], k % 2 ? C.black : C.red)

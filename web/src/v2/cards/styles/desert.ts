@@ -85,7 +85,7 @@ export const desert: Kit = {
       ctx.closePath()
       ctx.fillStyle = C.d3
       ctx.fill()
-      return { color: '#4a2412', ground: C.disc, width: 520 * k, at: y + 470 * k }
+      return { color: '#4a2412', ground: C.disc, width: 520 * k, at: y + 470 * k, well: { kind: 'circle', cx, cy: y + 470 * k, r: 330 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       for (let k = -3; k <= 3; k++) circle(ctx, cx + k * 28, y, 3, C.d3)
