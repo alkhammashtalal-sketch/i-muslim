@@ -2140,6 +2140,25 @@
     "translit": "Makkah",
     "render": "Mekah",
     "back": "Makkah"
+   },
+   "m.tabaraka": {
+    "ar": "تبارك وتعالى",
+    "translit": "tabāraka wa taʿālā",
+    "render": "Maha Memberkati lagi Maha Tinggi",
+    "back": "the Blessed, the Exalted",
+    "forms": [
+     "Maha Memberkati",
+     "Tabaraka wa Ta'ala"
+    ]
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "Maha Suci lagi Maha Tinggi",
+    "back": "the Glorified, the Exalted",
+    "forms": [
+     "Subhanahu wa Ta'ala"
+    ]
    }
   }
  }
