@@ -7,7 +7,7 @@
  "label": "ترجمة آلية",
  "status": "draft",
  "reviewer": null,
- "planned": 1275,
+ "planned": 4264,
  "rows": [
   {
    "id": "quran:1:5",
@@ -5582,13 +5582,13 @@
    "id": "quran:53:48",
    "ar": "وأنه هو أغنى مَن شاء مِن خلقه بالمال، وملَّكه لهم وأرضاهم به.",
    "sentences": [
-    "E que é Ele Quem enriqueceu a quem quis da Sua criação com riqueza, deu-lhes a posse dela e satisfê-los com ela."
+    "E que é Ele Quem enriqueceu a quem quis da Sua criação com riqueza, deu-lhes a posse dela e os satisfez com ela."
    ],
-   "text": "E que é Ele Quem enriqueceu a quem quis da Sua criação com riqueza, deu-lhes a posse dela e satisfê-los com ela.",
+   "text": "E que é Ele Quem enriqueceu a quem quis da Sua criação com riqueza, deu-lhes a posse dela e os satisfez com ela.",
    "backSentences": [
-    "And that it is He who enriched whom He willed of His creation with wealth, gave them ownership of it, and contented them with it."
+    "And that it is He who enriched whom He willed of His creation with wealth, gave them ownership of it, and satisfied them with it."
    ],
-   "backTranslation": "And that it is He who enriched whom He willed of His creation with wealth, gave them ownership of it, and contented them with it.",
+   "backTranslation": "And that it is He who enriched whom He willed of His creation with wealth, gave them ownership of it, and satisfied them with it.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5841,13 +5841,13 @@
    "id": "quran:54:1",
    "ar": "دنت القيامة، وانفلق القمر فلقتين، حين سأل كفار \"مكة\" النبي صلى الله عليه وسلم أن يريهم آية، فدعا الله، فأراهم تلك الآية.",
    "sentences": [
-    "A Ressurreição aproximou-se, e a lua fendeu-se em duas metades, quando os descrentes de Makkah pediram ao Profeta ﷺ que lhes mostrasse um sinal; então ele invocou Allah, e mostrou-lhes esse sinal."
+    "A Ressurreição aproximou-se, e a lua fendeu-se em duas metades, quando os descrentes de Makkah pediram ao Profeta ﷺ que lhes mostrasse um sinal; então ele invocou Allah, e Allah lhes mostrou esse sinal."
    ],
-   "text": "A Ressurreição aproximou-se, e a lua fendeu-se em duas metades, quando os descrentes de Makkah pediram ao Profeta ﷺ que lhes mostrasse um sinal; então ele invocou Allah, e mostrou-lhes esse sinal.",
+   "text": "A Ressurreição aproximou-se, e a lua fendeu-se em duas metades, quando os descrentes de Makkah pediram ao Profeta ﷺ que lhes mostrasse um sinal; então ele invocou Allah, e Allah lhes mostrou esse sinal.",
    "backSentences": [
-    "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and he showed them that sign."
+    "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he invoked Allah, and Allah showed them that sign."
    ],
-   "backTranslation": "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and he showed them that sign.",
+   "backTranslation": "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he invoked Allah, and Allah showed them that sign.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",

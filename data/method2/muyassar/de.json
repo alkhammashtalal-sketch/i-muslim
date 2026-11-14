@@ -7,7 +7,7 @@
  "label": "ترجمة آلية",
  "status": "draft",
  "reviewer": null,
- "planned": 1795,
+ "planned": 6208,
  "rows": [
   {
    "id": "quran:1:1",
@@ -9171,13 +9171,13 @@
    "id": "quran:54:1",
    "ar": "دنت القيامة، وانفلق القمر فلقتين، حين سأل كفار \"مكة\" النبي صلى الله عليه وسلم أن يريهم آية، فدعا الله، فأراهم تلك الآية.",
    "sentences": [
-    "Die Auferstehung ist nahegerückt, und der Mond hat sich in zwei Hälften gespalten, als die Ungläubigen von Mekka den Propheten ﷺ baten, ihnen ein Zeichen zu zeigen; da rief er Allah an, und er zeigte ihnen dieses Zeichen."
+    "Die Auferstehung ist nahegerückt, und der Mond hat sich in zwei Hälften gespalten, als die Ungläubigen von Mekka den Propheten ﷺ baten, ihnen ein Zeichen zu zeigen; da rief er Allah an, und Allah zeigte ihnen dieses Zeichen."
    ],
-   "text": "Die Auferstehung ist nahegerückt, und der Mond hat sich in zwei Hälften gespalten, als die Ungläubigen von Mekka den Propheten ﷺ baten, ihnen ein Zeichen zu zeigen; da rief er Allah an, und er zeigte ihnen dieses Zeichen.",
+   "text": "Die Auferstehung ist nahegerückt, und der Mond hat sich in zwei Hälften gespalten, als die Ungläubigen von Mekka den Propheten ﷺ baten, ihnen ein Zeichen zu zeigen; da rief er Allah an, und Allah zeigte ihnen dieses Zeichen.",
    "backSentences": [
-    "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and he showed them that sign."
+    "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he called upon Allah, and Allah showed them that sign."
    ],
-   "backTranslation": "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he supplicated to Allah, and he showed them that sign.",
+   "backTranslation": "The Resurrection has drawn near, and the moon split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign; so he called upon Allah, and Allah showed them that sign.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",
