@@ -1367,13 +1367,13 @@
    "id": "quran:23:2",
    "ar": "الذين من صفاتهم أنهم في صلاتهم خاشعون، تَفْرُغُ لها قلوبهم، وتسكن جوارحهم.",
    "sentences": [
-    "Orang-orang yang antara sifat mereka ialah khusyuk dalam solat mereka, hati mereka kosong untuknya dan anggota mereka tenang."
+    "Orang-orang yang antara sifat mereka ialah khusyuk dalam solat mereka, hati mereka tertumpu sepenuhnya kepadanya dan anggota mereka tenang."
    ],
-   "text": "Orang-orang yang antara sifat mereka ialah khusyuk dalam solat mereka, hati mereka kosong untuknya dan anggota mereka tenang.",
+   "text": "Orang-orang yang antara sifat mereka ialah khusyuk dalam solat mereka, hati mereka tertumpu sepenuhnya kepadanya dan anggota mereka tenang.",
    "backSentences": [
-    "Those among whose attributes is being humble in their prayer, their hearts free for it and their limbs still."
+    "Those among whose attributes is being humble in their prayer, their hearts wholly focused on it and their limbs still."
    ],
-   "backTranslation": "Those among whose attributes is being humble in their prayer, their hearts free for it and their limbs still.",
+   "backTranslation": "Those among whose attributes is being humble in their prayer, their hearts wholly focused on it and their limbs still.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -1437,10 +1437,10 @@
    "id": "quran:23:6",
    "ar": "إلا على زوجاتهم أو ما ملكت أيمانهم من الإماء، فلا لوم عليهم ولا حرج في جماعهن والاستمتاع بهن؛ لأن الله تعالى أحلَّهن.",
    "sentences": [
-    "Kecuali terhadap isteri-isteri mereka atau hamba perempuan yang dimiliki mereka, maka tiada tohmahan dan tiada dosa atas mereka dalam bersetubuh dan bersenang-senang dengan mereka;",
+    "Kecuali terhadap isteri-isteri mereka atau hamba perempuan yang dimiliki mereka, maka tiada celaan dan tiada dosa atas mereka dalam bersetubuh dan bersenang-senang dengan mereka;",
     "kerana Allah Taala telah menghalalkan mereka."
    ],
-   "text": "Kecuali terhadap isteri-isteri mereka atau hamba perempuan yang dimiliki mereka, maka tiada tohmahan dan tiada dosa atas mereka dalam bersetubuh dan bersenang-senang dengan mereka; kerana Allah Taala telah menghalalkan mereka.",
+   "text": "Kecuali terhadap isteri-isteri mereka atau hamba perempuan yang dimiliki mereka, maka tiada celaan dan tiada dosa atas mereka dalam bersetubuh dan bersenang-senang dengan mereka; kerana Allah Taala telah menghalalkan mereka.",
    "backSentences": [
     "Except with their wives or those slave women in their possession, for there is no blame or sin on them in relations with them and enjoying them;",
     "because Allah the Exalted made them lawful."
@@ -2812,13 +2812,13 @@
    "id": "quran:23:78",
    "ar": "وهو الذي أنشأ لكم السمع لإدراك المسموعات، والأبصار لإدراك المرئيات، والأفئدة لتفقهوا بها، ومع ذلك فشكركم لهذه النعم المتوالية عليكم قليل لا يُذْكَر.",
    "sentences": [
-    "Dan Dialah yang menciptakan untuk kamu pendengaran untuk menangkap perkara yang didengar, dan penglihatan untuk menangkap perkara yang dilihat, dan hati untuk kamu memahami dengannya, dan walaupun begitu kesyukuran kamu terhadap nikmat-nikmat yang berturut-turut ke atas kamu ini sedikit yang tidak disebut."
+    "Dan Dialah yang menciptakan untuk kamu pendengaran untuk menangkap perkara yang didengar, dan penglihatan untuk menangkap perkara yang dilihat, dan hati untuk kamu memahami dengannya, dan walaupun begitu kesyukuran kamu terhadap nikmat-nikmat yang berturut-turut ke atas kamu ini sangat sedikit dan tidak seberapa."
    ],
-   "text": "Dan Dialah yang menciptakan untuk kamu pendengaran untuk menangkap perkara yang didengar, dan penglihatan untuk menangkap perkara yang dilihat, dan hati untuk kamu memahami dengannya, dan walaupun begitu kesyukuran kamu terhadap nikmat-nikmat yang berturut-turut ke atas kamu ini sedikit yang tidak disebut.",
+   "text": "Dan Dialah yang menciptakan untuk kamu pendengaran untuk menangkap perkara yang didengar, dan penglihatan untuk menangkap perkara yang dilihat, dan hati untuk kamu memahami dengannya, dan walaupun begitu kesyukuran kamu terhadap nikmat-nikmat yang berturut-turut ke atas kamu ini sangat sedikit dan tidak seberapa.",
    "backSentences": [
-    "He is the One who produced for you hearing to perceive what is heard, sight to perceive what is seen, and hearts to understand with them, and despite that your thanks for these successive favours upon you is little, not worth mention."
+    "He is the One who produced for you hearing to perceive what is heard, sight to perceive what is seen, and hearts to understand with them, and despite that your thanks for these successive favours upon you is very little and amounts to nothing much."
    ],
-   "backTranslation": "He is the One who produced for you hearing to perceive what is heard, sight to perceive what is seen, and hearts to understand with them, and despite that your thanks for these successive favours upon you is little, not worth mention.",
+   "backTranslation": "He is the One who produced for you hearing to perceive what is heard, sight to perceive what is seen, and hearts to understand with them, and despite that your thanks for these successive favours upon you is very little and amounts to nothing much.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -3233,15 +3233,15 @@
    "sentences": [
     "Mudah-mudahan aku dapat menebus apa yang aku sia-siakan daripada iman dan ketaatan.",
     "Tiada baginya yang demikian, maka dia tidak diperkenankan apa yang dimintanya dan tidak diberi tempoh.",
-    "Sesungguhnya ia hanyalah perkataan yang dia ucapkannya dengan ucapan yang tidak memberi manfaat kepadanya, dan dia tidak jujur padanya, maka sekiranya dia dikembalikan ke dunia nescaya dia kembali kepada apa yang dilarang, dan orang-orang yang telah meninggal akan kekal dalam penghalang dan barzakh yang antara dunia dan akhirat hingga hari kebangkitan dan penghimpunan."
+    "Sesungguhnya ia hanyalah perkataan yang diucapkannya, ucapan yang tidak memberi manfaat kepadanya, dan dia tidak jujur padanya, maka sekiranya dia dikembalikan ke dunia nescaya dia kembali kepada apa yang dilarang, dan orang-orang yang telah meninggal akan kekal dalam penghalang dan barzakh yang antara dunia dan akhirat hingga hari kebangkitan dan penghimpunan."
    ],
-   "text": "Mudah-mudahan aku dapat menebus apa yang aku sia-siakan daripada iman dan ketaatan. Tiada baginya yang demikian, maka dia tidak diperkenankan apa yang dimintanya dan tidak diberi tempoh. Sesungguhnya ia hanyalah perkataan yang dia ucapkannya dengan ucapan yang tidak memberi manfaat kepadanya, dan dia tidak jujur padanya, maka sekiranya dia dikembalikan ke dunia nescaya dia kembali kepada apa yang dilarang, dan orang-orang yang telah meninggal akan kekal dalam penghalang dan barzakh yang antara dunia dan akhirat hingga hari kebangkitan dan penghimpunan.",
+   "text": "Mudah-mudahan aku dapat menebus apa yang aku sia-siakan daripada iman dan ketaatan. Tiada baginya yang demikian, maka dia tidak diperkenankan apa yang dimintanya dan tidak diberi tempoh. Sesungguhnya ia hanyalah perkataan yang diucapkannya, ucapan yang tidak memberi manfaat kepadanya, dan dia tidak jujur padanya, maka sekiranya dia dikembalikan ke dunia nescaya dia kembali kepada apa yang dilarang, dan orang-orang yang telah meninggal akan kekal dalam penghalang dan barzakh yang antara dunia dan akhirat hingga hari kebangkitan dan penghimpunan.",
    "backSentences": [
     "Perhaps I may make up for what I neglected of faith and obedience.",
     "That is not for him, so he is not granted what he asked and is not given respite.",
-    "It is only a word he utters, a saying that does not benefit him, and he is not sincere in it; were he returned to the world he would return to what he was forbidden, and the deceased will remain in the barrier and barzakh between this world and the Hereafter until the day of resurrection and gathering."
+    "It is only a word that is uttered, a saying that does not benefit him, and he is not sincere in it; were he returned to the world he would return to what he was forbidden, and the deceased will remain in the barrier and barzakh between this world and the Hereafter until the day of resurrection and gathering."
    ],
-   "backTranslation": "Perhaps I may make up for what I neglected of faith and obedience. That is not for him, so he is not granted what he asked and is not given respite. It is only a word he utters, a saying that does not benefit him, and he is not sincere in it; were he returned to the world he would return to what he was forbidden, and the deceased will remain in the barrier and barzakh between this world and the Hereafter until the day of resurrection and gathering.",
+   "backTranslation": "Perhaps I may make up for what I neglected of faith and obedience. That is not for him, so he is not granted what he asked and is not given respite. It is only a word that is uttered, a saying that does not benefit him, and he is not sincere in it; were he returned to the world he would return to what he was forbidden, and the deceased will remain in the barrier and barzakh between this world and the Hereafter until the day of resurrection and gathering.",
    "glossaryTerms": [
     "m.akhirah",
     "m.bath",
@@ -3682,15 +3682,15 @@
    "id": "quran:24:3",
    "ar": "الزاني لا يرضى إلا بنكاح زانية أو مشركة لا تُقِرُّ بحرمة الزنى، والزانية لا ترضى إلا بنكاح زان أو مشرك لا يُقِرُّ بحرمة الزنى، أما العفيفون والعفيفات فإنهم لا يرضون بذلك، وحُرِّم ذلك النكاح على المؤمنين. وهذا دليل صريح على تحريم نكاح الزانية حتى تتوب، وكذلك تحريم إنكاح الزاني حتى يتوب.",
    "sentences": [
-    "Lelaki yang berzina tidak redha melainkan berkahwin dengan perempuan yang berzina atau perempuan musyrik yang tidak mengakui keharaman zina, dan perempuan yang berzina tidak redha melainkan berkahwin dengan lelaki yang berzina atau lelaki musyrik yang tidak mengakui keharaman zina, adapun orang-orang yang menjaga kehormatan lelaki dan perempuan mereka tidak redha dengan demikian, dan perkahwinan itu diharamkan ke atas orang-orang beriman.",
+    "Lelaki yang berzina tidak redha melainkan berkahwin dengan perempuan yang berzina atau perempuan musyrik yang tidak mengakui keharaman zina, dan perempuan yang berzina tidak redha melainkan berkahwin dengan lelaki yang berzina atau lelaki musyrik yang tidak mengakui keharaman zina, adapun lelaki dan perempuan yang menjaga kehormatan, mereka tidak redha dengan demikian, dan perkahwinan itu diharamkan ke atas orang-orang beriman.",
     "Dan ini dalil yang jelas tentang pengharaman berkahwin dengan perempuan yang berzina sehingga dia bertaubat, dan begitu juga pengharaman mengahwinkan lelaki yang berzina sehingga dia bertaubat."
    ],
-   "text": "Lelaki yang berzina tidak redha melainkan berkahwin dengan perempuan yang berzina atau perempuan musyrik yang tidak mengakui keharaman zina, dan perempuan yang berzina tidak redha melainkan berkahwin dengan lelaki yang berzina atau lelaki musyrik yang tidak mengakui keharaman zina, adapun orang-orang yang menjaga kehormatan lelaki dan perempuan mereka tidak redha dengan demikian, dan perkahwinan itu diharamkan ke atas orang-orang beriman. Dan ini dalil yang jelas tentang pengharaman berkahwin dengan perempuan yang berzina sehingga dia bertaubat, dan begitu juga pengharaman mengahwinkan lelaki yang berzina sehingga dia bertaubat.",
+   "text": "Lelaki yang berzina tidak redha melainkan berkahwin dengan perempuan yang berzina atau perempuan musyrik yang tidak mengakui keharaman zina, dan perempuan yang berzina tidak redha melainkan berkahwin dengan lelaki yang berzina atau lelaki musyrik yang tidak mengakui keharaman zina, adapun lelaki dan perempuan yang menjaga kehormatan, mereka tidak redha dengan demikian, dan perkahwinan itu diharamkan ke atas orang-orang beriman. Dan ini dalil yang jelas tentang pengharaman berkahwin dengan perempuan yang berzina sehingga dia bertaubat, dan begitu juga pengharaman mengahwinkan lelaki yang berzina sehingga dia bertaubat.",
    "backSentences": [
-    "The adulterer is not content except to marry an adulteress or a polytheist woman who does not acknowledge the prohibition of adultery, and the adulteress is not content except to marry an adulterer or a polytheist man who does not acknowledge the prohibition of adultery; as for chaste men and women, they are not content with that, and that marriage is forbidden to the believers.",
+    "The adulterer is not content except to marry an adulteress or a polytheist woman who does not acknowledge the prohibition of adultery, and the adulteress is not content except to marry an adulterer or a polytheist man who does not acknowledge the prohibition of adultery; as for the men and women who guard their chastity, they are not content with that, and that marriage is forbidden to the believers.",
     "And this is explicit evidence of the prohibition of marrying an adulteress until she repents, and likewise the prohibition of marrying a woman to an adulterer until he repents."
    ],
-   "backTranslation": "The adulterer is not content except to marry an adulteress or a polytheist woman who does not acknowledge the prohibition of adultery, and the adulteress is not content except to marry an adulterer or a polytheist man who does not acknowledge the prohibition of adultery; as for chaste men and women, they are not content with that, and that marriage is forbidden to the believers. And this is explicit evidence of the prohibition of marrying an adulteress until she repents, and likewise the prohibition of marrying a woman to an adulterer until he repents.",
+   "backTranslation": "The adulterer is not content except to marry an adulteress or a polytheist woman who does not acknowledge the prohibition of adultery, and the adulteress is not content except to marry an adulterer or a polytheist man who does not acknowledge the prohibition of adultery; as for the men and women who guard their chastity, they are not content with that, and that marriage is forbidden to the believers. And this is explicit evidence of the prohibition of marrying an adulteress until she repents, and likewise the prohibition of marrying a woman to an adulterer until he repents.",
    "glossaryTerms": [
     "m.muminun"
    ],
@@ -3900,13 +3900,13 @@
    "id": "quran:24:14",
    "ar": "ولولا فَضْلُ الله عليكم ورحمته لكم بحيث شملكم إحسانه في دينكم ودنياكم فلم يعجِّل عقوبتكم، وتاب على مَن تاب منكم، لأصابكم بسبب ما خضتم فيه عذاب عظيم.",
    "sentences": [
-    "Dan sekiranya bukan kerana kurnia Allah ke atas kamu dan rahmat-Nya kepada kamu sehingga kebaikan-Nya meliputi kamu dalam agama dan dunia kamu lalu Dia tidak menyegerakan hukuman kamu dan menerima taubat sesiapa yang bertaubat daripada kamu, nescaya menimpa kamu disebabkan apa yang kamu bincangkan azab yang besar."
+    "Dan sekiranya bukan kerana kurnia Allah ke atas kamu dan rahmat-Nya kepada kamu sehingga kebaikan-Nya meliputi kamu dalam agama dan dunia kamu lalu Dia tidak menyegerakan hukuman kamu dan menerima taubat sesiapa yang bertaubat daripada kamu, nescaya menimpa kamu disebabkan apa yang kamu ceburi (perkatakan) azab yang besar."
    ],
-   "text": "Dan sekiranya bukan kerana kurnia Allah ke atas kamu dan rahmat-Nya kepada kamu sehingga kebaikan-Nya meliputi kamu dalam agama dan dunia kamu lalu Dia tidak menyegerakan hukuman kamu dan menerima taubat sesiapa yang bertaubat daripada kamu, nescaya menimpa kamu disebabkan apa yang kamu bincangkan azab yang besar.",
+   "text": "Dan sekiranya bukan kerana kurnia Allah ke atas kamu dan rahmat-Nya kepada kamu sehingga kebaikan-Nya meliputi kamu dalam agama dan dunia kamu lalu Dia tidak menyegerakan hukuman kamu dan menerima taubat sesiapa yang bertaubat daripada kamu, nescaya menimpa kamu disebabkan apa yang kamu ceburi (perkatakan) azab yang besar.",
    "backSentences": [
-    "Were it not for Allah's favour upon you and His mercy to you, in that His benevolence covered you in your religion and this world, so He did not hasten your punishment and accepted the repentance of whoever of you repented, a great punishment would have struck you because of what you plunged into."
+    "Were it not for Allah's favour upon you and His mercy to you, in that His benevolence covered you in your religion and this world, so He did not hasten your punishment and accepted the repentance of whoever of you repented, a great punishment would have struck you because of what you waded into (talked about)."
    ],
-   "backTranslation": "Were it not for Allah's favour upon you and His mercy to you, in that His benevolence covered you in your religion and this world, so He did not hasten your punishment and accepted the repentance of whoever of you repented, a great punishment would have struck you because of what you plunged into.",
+   "backTranslation": "Were it not for Allah's favour upon you and His mercy to you, in that His benevolence covered you in your religion and this world, so He did not hasten your punishment and accepted the repentance of whoever of you repented, a great punishment would have struck you because of what you waded into (talked about).",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -4092,15 +4092,15 @@
    "id": "quran:24:23",
    "ar": "إن الذين يقذفون بالزنى العفيفات الغافلات المؤمنات اللاتي لم يخطر ذلك بقلوبهن، مطرودون من رحمة الله في الدنيا والآخرة، ولهم عذاب عظيم في نار جهنم. وفي هذه الآية دليل على كفر من سبَّ، أو اتهم زوجة من زوجات النبي صلى الله عليه وسلم بسوء.",
    "sentences": [
-    "Sesungguhnya orang-orang yang menuduh berzina perempuan-perempuan yang menjaga kehormatan lagi lalai lagi beriman yang tidak terlintas perkara itu dalam hati mereka, dihalau daripada rahmat Allah di dunia dan akhirat, dan bagi mereka azab yang besar dalam api neraka Jahanam.",
+    "Sesungguhnya orang-orang yang menuduh berzina perempuan-perempuan yang menjaga kehormatan, yang tidak tahu-menahu tentang kejahatan, lagi beriman, yang tidak terlintas perkara itu dalam hati mereka, dihalau daripada rahmat Allah di dunia dan akhirat, dan bagi mereka azab yang besar dalam api neraka Jahanam.",
     "Dan dalam ayat ini terdapat dalil tentang kekufuran sesiapa yang mencaci atau menuduh seorang isteri daripada isteri-isteri Nabi ﷺ dengan keburukan."
    ],
-   "text": "Sesungguhnya orang-orang yang menuduh berzina perempuan-perempuan yang menjaga kehormatan lagi lalai lagi beriman yang tidak terlintas perkara itu dalam hati mereka, dihalau daripada rahmat Allah di dunia dan akhirat, dan bagi mereka azab yang besar dalam api neraka Jahanam. Dan dalam ayat ini terdapat dalil tentang kekufuran sesiapa yang mencaci atau menuduh seorang isteri daripada isteri-isteri Nabi ﷺ dengan keburukan.",
+   "text": "Sesungguhnya orang-orang yang menuduh berzina perempuan-perempuan yang menjaga kehormatan, yang tidak tahu-menahu tentang kejahatan, lagi beriman, yang tidak terlintas perkara itu dalam hati mereka, dihalau daripada rahmat Allah di dunia dan akhirat, dan bagi mereka azab yang besar dalam api neraka Jahanam. Dan dalam ayat ini terdapat dalil tentang kekufuran sesiapa yang mencaci atau menuduh seorang isteri daripada isteri-isteri Nabi ﷺ dengan keburukan.",
    "backSentences": [
-    "Those who accuse of adultery chaste, unaware, believing women, in whose hearts that never crossed, are expelled from Allah's mercy in this world and the Hereafter, and have a great punishment in the fire of Hell.",
+    "Those who accuse of adultery chaste women, who know nothing of evil, and believing, in whose hearts that never crossed, are expelled from Allah's mercy in this world and the Hereafter, and have a great punishment in the fire of Hell.",
     "And in this verse is evidence of the disbelief of whoever reviles or accuses one of the wives of the Prophet ﷺ of evil."
    ],
-   "backTranslation": "Those who accuse of adultery chaste, unaware, believing women, in whose hearts that never crossed, are expelled from Allah's mercy in this world and the Hereafter, and have a great punishment in the fire of Hell. And in this verse is evidence of the disbelief of whoever reviles or accuses one of the wives of the Prophet ﷺ of evil.",
+   "backTranslation": "Those who accuse of adultery chaste women, who know nothing of evil, and believing, in whose hearts that never crossed, are expelled from Allah's mercy in this world and the Hereafter, and have a great punishment in the fire of Hell. And in this verse is evidence of the disbelief of whoever reviles or accuses one of the wives of the Prophet ﷺ of evil.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -4246,10 +4246,10 @@
     "Dan katakanlah kepada perempuan-perempuan beriman supaya menundukkan pandangan mereka daripada aurat yang tidak halal bagi mereka, dan memelihara kemaluan mereka daripada apa yang Allah haramkan, dan tidak menzahirkan perhiasan mereka kepada lelaki, bahkan bersungguh-sungguh menyembunyikannya kecuali pakaian zahir yang lazimnya dipakai, jika padanya tiada perkara yang mengajak kepada fitnah dengannya, dan hendaklah mereka melabuhkan penutup kepala mereka ke atas bukaan dada mereka sambil menutup muka mereka;",
     "supaya sempurna penutupan mereka, dan tidak menzahirkan perhiasan yang tersembunyi kecuali kepada suami-suami mereka;",
     "kerana mereka melihat daripada mereka apa yang tidak dilihat oleh selain mereka.",
-    "Dan sebahagiannya, seperti muka, leher, dua tangan dan dua lengan, harus dilihat oleh bapa-bapa mereka atau bapa-bapa suami mereka atau anak-anak mereka atau anak-anak suami mereka atau saudara-saudara mereka atau anak-anak saudara lelaki mereka atau anak-anak saudara perempuan mereka atau perempuan-perempuan mereka yang Muslimah bukan yang kafir, atau hamba-hamba yang mereka miliki, atau pengikut-pengikut daripada lelaki yang tiada keperluan dan tiada hajat kepada perempuan, seperti orang-orang yang kurang akal yang mengikut orang lain untuk makanan dan minuman sahaja, atau kanak-kanak kecil yang tidak mempunyai ilmu tentang urusan aurat perempuan dan belum ada syahwat padanya, dan janganlah perempuan menghentakkan kaki mereka ketika berjalan supaya memperdengarkan bunyi perhiasan mereka yang tersembunyi seperti gelang kaki dan seumpamanya, dan kembalilah, wahai orang-orang beriman, kepada ketaatan kepada Allah dalam apa yang Dia perintahkan kepada kamu daripada sifat-sifat yang indah dan akhlak yang terpuji ini, dan tinggalkanlah apa yang ada pada ahli jahiliah daripada akhlak dan sifat yang keji;",
+    "Dan sebahagiannya, seperti muka, leher, dua tangan dan dua lengan, harus dilihat oleh bapa-bapa mereka atau bapa-bapa suami mereka atau anak-anak mereka atau anak-anak suami mereka atau saudara-saudara mereka atau anak-anak lelaki bagi saudara lelaki mereka atau anak-anak lelaki bagi saudara perempuan mereka atau perempuan-perempuan mereka yang Muslimah bukan yang kafir, atau hamba-hamba yang mereka miliki, atau pengikut-pengikut daripada lelaki yang tiada keperluan dan tiada hajat kepada perempuan, seperti orang-orang yang kurang akal yang mengikut orang lain untuk makanan dan minuman sahaja, atau kanak-kanak kecil yang tidak mempunyai ilmu tentang urusan aurat perempuan dan belum ada syahwat padanya, dan janganlah perempuan menghentakkan kaki mereka ketika berjalan supaya memperdengarkan bunyi perhiasan mereka yang tersembunyi seperti gelang kaki dan seumpamanya, dan kembalilah, wahai orang-orang beriman, kepada ketaatan kepada Allah dalam apa yang Dia perintahkan kepada kamu daripada sifat-sifat yang indah dan akhlak yang terpuji ini, dan tinggalkanlah apa yang ada pada ahli jahiliah daripada akhlak dan sifat yang keji;",
     "dengan harapan kamu berjaya mendapat dua kebaikan, dunia dan akhirat."
    ],
-   "text": "Dan katakanlah kepada perempuan-perempuan beriman supaya menundukkan pandangan mereka daripada aurat yang tidak halal bagi mereka, dan memelihara kemaluan mereka daripada apa yang Allah haramkan, dan tidak menzahirkan perhiasan mereka kepada lelaki, bahkan bersungguh-sungguh menyembunyikannya kecuali pakaian zahir yang lazimnya dipakai, jika padanya tiada perkara yang mengajak kepada fitnah dengannya, dan hendaklah mereka melabuhkan penutup kepala mereka ke atas bukaan dada mereka sambil menutup muka mereka; supaya sempurna penutupan mereka, dan tidak menzahirkan perhiasan yang tersembunyi kecuali kepada suami-suami mereka; kerana mereka melihat daripada mereka apa yang tidak dilihat oleh selain mereka. Dan sebahagiannya, seperti muka, leher, dua tangan dan dua lengan, harus dilihat oleh bapa-bapa mereka atau bapa-bapa suami mereka atau anak-anak mereka atau anak-anak suami mereka atau saudara-saudara mereka atau anak-anak saudara lelaki mereka atau anak-anak saudara perempuan mereka atau perempuan-perempuan mereka yang Muslimah bukan yang kafir, atau hamba-hamba yang mereka miliki, atau pengikut-pengikut daripada lelaki yang tiada keperluan dan tiada hajat kepada perempuan, seperti orang-orang yang kurang akal yang mengikut orang lain untuk makanan dan minuman sahaja, atau kanak-kanak kecil yang tidak mempunyai ilmu tentang urusan aurat perempuan dan belum ada syahwat padanya, dan janganlah perempuan menghentakkan kaki mereka ketika berjalan supaya memperdengarkan bunyi perhiasan mereka yang tersembunyi seperti gelang kaki dan seumpamanya, dan kembalilah, wahai orang-orang beriman, kepada ketaatan kepada Allah dalam apa yang Dia perintahkan kepada kamu daripada sifat-sifat yang indah dan akhlak yang terpuji ini, dan tinggalkanlah apa yang ada pada ahli jahiliah daripada akhlak dan sifat yang keji; dengan harapan kamu berjaya mendapat dua kebaikan, dunia dan akhirat.",
+   "text": "Dan katakanlah kepada perempuan-perempuan beriman supaya menundukkan pandangan mereka daripada aurat yang tidak halal bagi mereka, dan memelihara kemaluan mereka daripada apa yang Allah haramkan, dan tidak menzahirkan perhiasan mereka kepada lelaki, bahkan bersungguh-sungguh menyembunyikannya kecuali pakaian zahir yang lazimnya dipakai, jika padanya tiada perkara yang mengajak kepada fitnah dengannya, dan hendaklah mereka melabuhkan penutup kepala mereka ke atas bukaan dada mereka sambil menutup muka mereka; supaya sempurna penutupan mereka, dan tidak menzahirkan perhiasan yang tersembunyi kecuali kepada suami-suami mereka; kerana mereka melihat daripada mereka apa yang tidak dilihat oleh selain mereka. Dan sebahagiannya, seperti muka, leher, dua tangan dan dua lengan, harus dilihat oleh bapa-bapa mereka atau bapa-bapa suami mereka atau anak-anak mereka atau anak-anak suami mereka atau saudara-saudara mereka atau anak-anak lelaki bagi saudara lelaki mereka atau anak-anak lelaki bagi saudara perempuan mereka atau perempuan-perempuan mereka yang Muslimah bukan yang kafir, atau hamba-hamba yang mereka miliki, atau pengikut-pengikut daripada lelaki yang tiada keperluan dan tiada hajat kepada perempuan, seperti orang-orang yang kurang akal yang mengikut orang lain untuk makanan dan minuman sahaja, atau kanak-kanak kecil yang tidak mempunyai ilmu tentang urusan aurat perempuan dan belum ada syahwat padanya, dan janganlah perempuan menghentakkan kaki mereka ketika berjalan supaya memperdengarkan bunyi perhiasan mereka yang tersembunyi seperti gelang kaki dan seumpamanya, dan kembalilah, wahai orang-orang beriman, kepada ketaatan kepada Allah dalam apa yang Dia perintahkan kepada kamu daripada sifat-sifat yang indah dan akhlak yang terpuji ini, dan tinggalkanlah apa yang ada pada ahli jahiliah daripada akhlak dan sifat yang keji; dengan harapan kamu berjaya mendapat dua kebaikan, dunia dan akhirat.",
    "backSentences": [
     "And say to the believing women to lower their gaze from the private parts that are not lawful for them, guard their private parts from what Allah forbade, and not display their adornment to men, but strive to conceal it, except the outer garments customarily worn, if there is nothing in that which calls to temptation by it, and let them draw their head-coverings over the openings of their chests, covering their faces;",
     "so that their covering is complete, and not display the hidden adornment except to their husbands;",
@@ -4296,12 +4296,12 @@
    "ar": "والذين لا يستطيعون الزواج لفقرهم أو غيره فليطلبوا العفة عمَّا حَرَّمَ الله حتى يغنيهم الله من فضله، وييسر لهم الزواج. والذين يريدون أن يتحرروا من العبيد والإماء بمكاتبة أسيادهم على بعض المال يؤدونه إليهم، فعلى مالكيهم أن يكاتبوهم على ذلك إن علموا فيهم خيرًا: مِن رشد وقدرة على الكسب وصلاح في الدين، وعليهم أن يعطوهم شيئًا من المال أو أن يحطوا عنهم مما كُوتبوا عليه. ولا يجوز لكم إكراه جواريكم على الزنى طلبًا للمال، وكيف يقع منكم ذلك وهن يُرِدْن العفة وأنتم تأبونها؟ وفي هذا غاية التشنيع لفعلهم القبيح. ومن يكرههنَّ على الزنى فإن الله تعالى من بعد إكراههن غفور لهن رحيم بهن، والإثم على مَن أكْرههن.",
    "sentences": [
     "Dan orang-orang yang tidak mampu berkahwin kerana kemiskinan mereka atau selainnya hendaklah mereka memelihara kehormatan daripada apa yang Allah haramkan sehingga Allah memberi mereka kekayaan daripada kurnia-Nya, dan memudahkan bagi mereka perkahwinan.",
-    "Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan.",
+    "Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka wajib ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan wajib ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan.",
     "Dan tidak harus bagi kamu memaksa hamba-hamba perempuan kamu berzina kerana mahu wang, dan bagaimana itu boleh berlaku daripada kamu sedang mereka mahu memelihara kehormatan dan kamu enggan?",
     "Dan dalam ini terdapat celaan yang amat sangat terhadap perbuatan keji mereka.",
     "Dan sesiapa yang memaksa mereka berzina maka sesungguhnya Allah Taala selepas paksaan terhadap mereka Maha Pengampun kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka."
    ],
-   "text": "Dan orang-orang yang tidak mampu berkahwin kerana kemiskinan mereka atau selainnya hendaklah mereka memelihara kehormatan daripada apa yang Allah haramkan sehingga Allah memberi mereka kekayaan daripada kurnia-Nya, dan memudahkan bagi mereka perkahwinan. Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan. Dan tidak harus bagi kamu memaksa hamba-hamba perempuan kamu berzina kerana mahu wang, dan bagaimana itu boleh berlaku daripada kamu sedang mereka mahu memelihara kehormatan dan kamu enggan? Dan dalam ini terdapat celaan yang amat sangat terhadap perbuatan keji mereka. Dan sesiapa yang memaksa mereka berzina maka sesungguhnya Allah Taala selepas paksaan terhadap mereka Maha Pengampun kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka.",
+   "text": "Dan orang-orang yang tidak mampu berkahwin kerana kemiskinan mereka atau selainnya hendaklah mereka memelihara kehormatan daripada apa yang Allah haramkan sehingga Allah memberi mereka kekayaan daripada kurnia-Nya, dan memudahkan bagi mereka perkahwinan. Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka wajib ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan wajib ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan. Dan tidak harus bagi kamu memaksa hamba-hamba perempuan kamu berzina kerana mahu wang, dan bagaimana itu boleh berlaku daripada kamu sedang mereka mahu memelihara kehormatan dan kamu enggan? Dan dalam ini terdapat celaan yang amat sangat terhadap perbuatan keji mereka. Dan sesiapa yang memaksa mereka berzina maka sesungguhnya Allah Taala selepas paksaan terhadap mereka Maha Pengampun kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka.",
    "backSentences": [
     "Those who cannot marry because of poverty or otherwise should seek chastity from what Allah forbade until Allah enriches them from His bounty and eases marriage for them.",
     "And those who wish to free themselves from slavery by a contract of manumission with their masters for some money they pay, then their owners must contract with them on that if they know good in them: of sound judgement, ability to earn and righteousness in religion, and they must give them something of wealth or deduct from them part of what they contracted for.",
@@ -4620,9 +4620,9 @@
    "id": "quran:24:47",
    "ar": "ويقول المنافقون: صَدَّقنا بالله وبما جاء به الرسول، وأطعنا أمرهما، ثم تُعْرِضُ طوائف منهم من بعد ذلك فلا تقبل حكم الرسول، وما أولئك بالمؤمنين.",
    "sentences": [
-    "Dan orang-orang munafik berkata: Kami membenarkan Allah dan apa yang dibawa oleh Rasul, dan kami mentaati perintah kedua-duanya, kemudian beberapa kumpulan daripada mereka berpaling selepas itu lalu tidak menerima hukuman Rasul, dan mereka itu bukan orang-orang beriman."
+    "Dan orang-orang munafik berkata: Kami membenarkan Allah dan apa yang dibawa oleh Rasul, dan kami mentaati perintah kedua-duanya, kemudian beberapa kumpulan daripada mereka berpaling selepas itu lalu tidak menerima hukum (keputusan) Rasul, dan mereka itu bukan orang-orang beriman."
    ],
-   "text": "Dan orang-orang munafik berkata: Kami membenarkan Allah dan apa yang dibawa oleh Rasul, dan kami mentaati perintah kedua-duanya, kemudian beberapa kumpulan daripada mereka berpaling selepas itu lalu tidak menerima hukuman Rasul, dan mereka itu bukan orang-orang beriman.",
+   "text": "Dan orang-orang munafik berkata: Kami membenarkan Allah dan apa yang dibawa oleh Rasul, dan kami mentaati perintah kedua-duanya, kemudian beberapa kumpulan daripada mereka berpaling selepas itu lalu tidak menerima hukum (keputusan) Rasul, dan mereka itu bukan orang-orang beriman.",
    "backSentences": [
     "The hypocrites say: we believe Allah and what the Messenger brought, and we obey their command; then groups of them turn away after that and do not accept the Messenger's ruling, and those are not believers."
    ],
@@ -4663,10 +4663,10 @@
    "id": "quran:24:49",
    "ar": "وإن يكن الحق في جانبهم فإنهم يأتون إلى النبي عليه الصلاة والسلام طائعين منقادين لحكمه؛ لعلمهم أنه يقضي بالحق.",
    "sentences": [
-    "Dan jika kebenaran berada di pihak mereka maka mereka datang kepada Nabi ﷺ dengan taat lagi tunduk kepada hukumannya;",
+    "Dan jika kebenaran berada di pihak mereka maka mereka datang kepada Nabi ﷺ dengan taat lagi tunduk kepada keputusannya;",
     "kerana mereka mengetahui bahawa dia memutuskan dengan kebenaran."
    ],
-   "text": "Dan jika kebenaran berada di pihak mereka maka mereka datang kepada Nabi ﷺ dengan taat lagi tunduk kepada hukumannya; kerana mereka mengetahui bahawa dia memutuskan dengan kebenaran.",
+   "text": "Dan jika kebenaran berada di pihak mereka maka mereka datang kepada Nabi ﷺ dengan taat lagi tunduk kepada keputusannya; kerana mereka mengetahui bahawa dia memutuskan dengan kebenaran.",
    "backSentences": [
     "And if the truth is on their side they come to the Prophet ﷺ obedient and submissive to his ruling;",
     "because they know that he judges with the truth."
@@ -4687,10 +4687,10 @@
    "id": "quran:24:50",
    "ar": "أسَبَبُ الإعراض ما في قلوبهم من مرض النفاق، أم شكُّوا في نبوة محمد صلى الله عليه وسلم، أم السبب خوفهم أن يكون حكم الله ورسوله جائرًا؟ كلا إنهم لا يخافون جورًا، بل السبب أنهم هم الظالمون الفجرة.",
    "sentences": [
-    "Adakah sebab berpaling itu penyakit nifak dalam hati mereka, atau mereka ragu tentang kenabian Muhammad ﷺ, atau sebabnya takut hukuman Allah dan Rasul-Nya itu zalim?",
+    "Adakah sebab berpaling itu penyakit nifak dalam hati mereka, atau mereka ragu tentang kenabian Muhammad ﷺ, atau sebabnya takut keputusan Allah dan Rasul-Nya itu zalim?",
     "Sekali-kali tidak, mereka tidak takut kezaliman, bahkan sebabnya ialah mereka orang-orang yang zalim lagi fasik."
    ],
-   "text": "Adakah sebab berpaling itu penyakit nifak dalam hati mereka, atau mereka ragu tentang kenabian Muhammad ﷺ, atau sebabnya takut hukuman Allah dan Rasul-Nya itu zalim? Sekali-kali tidak, mereka tidak takut kezaliman, bahkan sebabnya ialah mereka orang-orang yang zalim lagi fasik.",
+   "text": "Adakah sebab berpaling itu penyakit nifak dalam hati mereka, atau mereka ragu tentang kenabian Muhammad ﷺ, atau sebabnya takut keputusan Allah dan Rasul-Nya itu zalim? Sekali-kali tidak, mereka tidak takut kezaliman, bahkan sebabnya ialah mereka orang-orang yang zalim lagi fasik.",
    "backSentences": [
     "Is the cause of turning away the disease of hypocrisy in their hearts, or did they doubt the prophethood of Muhammad ﷺ, or is the cause their fear that the ruling of Allah and His Messenger will be unjust?",
     "No, they do not fear injustice; rather the cause is that they are the wrongdoers, the wicked."
@@ -4710,9 +4710,9 @@
    "id": "quran:24:51",
    "ar": "أما المؤمنون حقا فدأبهم إذا دعوا إلى التحاكم في خصوماتهم إلى كتاب الله وحكم رسوله، أن يقبلوا الحكم ويقولوا: سمعنا ما قيل لنا وأطعنا مَن دعانا إلى ذلك، وأولئك هم المفلحون الفائزون بمطلوبهم في جنات النعيم.",
    "sentences": [
-    "Adapun orang-orang beriman yang sebenar-benarnya, maka kebiasaan mereka apabila diseru untuk berhukum dalam pertikaian mereka kepada kitab Allah dan hukuman Rasul-Nya ialah menerima hukuman dan berkata: Kami mendengar apa yang dikatakan kepada kami dan kami taat kepada orang yang menyeru kami kepada itu, dan mereka itulah orang-orang yang berjaya yang beroleh apa yang dihajati mereka dalam syurga-syurga kenikmatan."
+    "Adapun orang-orang beriman yang sebenar-benarnya, maka kebiasaan mereka apabila diseru untuk berhukum dalam pertikaian mereka kepada kitab Allah dan keputusan Rasul-Nya ialah menerima keputusan itu dan berkata: Kami mendengar apa yang dikatakan kepada kami dan kami taat kepada orang yang menyeru kami kepada itu, dan mereka itulah orang-orang yang berjaya yang beroleh apa yang dihajati mereka dalam syurga-syurga kenikmatan."
    ],
-   "text": "Adapun orang-orang beriman yang sebenar-benarnya, maka kebiasaan mereka apabila diseru untuk berhukum dalam pertikaian mereka kepada kitab Allah dan hukuman Rasul-Nya ialah menerima hukuman dan berkata: Kami mendengar apa yang dikatakan kepada kami dan kami taat kepada orang yang menyeru kami kepada itu, dan mereka itulah orang-orang yang berjaya yang beroleh apa yang dihajati mereka dalam syurga-syurga kenikmatan.",
+   "text": "Adapun orang-orang beriman yang sebenar-benarnya, maka kebiasaan mereka apabila diseru untuk berhukum dalam pertikaian mereka kepada kitab Allah dan keputusan Rasul-Nya ialah menerima keputusan itu dan berkata: Kami mendengar apa yang dikatakan kepada kami dan kami taat kepada orang yang menyeru kami kepada itu, dan mereka itulah orang-orang yang berjaya yang beroleh apa yang dihajati mereka dalam syurga-syurga kenikmatan.",
    "backSentences": [
     "As for the true believers, their habit when called to seek judgement in their disputes by Allah's Book and the ruling of His Messenger is to accept the ruling and say: we heard what was said to us and obeyed the one who called us to it; and those are the successful, who attain what they seek in the gardens of bliss."
    ],
@@ -4893,15 +4893,15 @@
    "id": "quran:24:59",
    "ar": "وإذا بلغ الأطفال منكم سن الاحتلام والتكليف بالأحكام الشرعية، فعليهم أن يستأذنوا إذا أرادوا الدخول في كل الأوقات كما يستأذن الكبار، وكما يبيِّن الله آداب الاستئذان يبيِّن الله تعالى لكم آياته. والله عليم بما يصلح عباده، حكيم في تشريعه.",
    "sentences": [
-    "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, Allah Taala menjelaskan kepada kamu ayat-ayat-Nya.",
+    "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka wajib ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, Allah Taala menjelaskan kepada kamu ayat-ayat-Nya.",
     "Dan Allah Maha Mengetahui apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya."
    ],
-   "text": "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, Allah Taala menjelaskan kepada kamu ayat-ayat-Nya. Dan Allah Maha Mengetahui apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya.",
+   "text": "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka wajib ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, Allah Taala menjelaskan kepada kamu ayat-ayat-Nya. Dan Allah Maha Mengetahui apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya.",
    "backSentences": [
-    "And when the children among you reach puberty and the charge of the legal rulings, they must ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, Allah the Exalted makes clear to you His verses.",
+    "And when the children among you reach puberty and the charge of the legal rulings, it is obligatory upon them to ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, Allah the Exalted makes clear to you His verses.",
     "And Allah is Knowing of what sets right His servants, Wise in His legislation."
    ],
-   "backTranslation": "And when the children among you reach puberty and the charge of the legal rulings, they must ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, Allah the Exalted makes clear to you His verses. And Allah is Knowing of what sets right His servants, Wise in His legislation.",
+   "backTranslation": "And when the children among you reach puberty and the charge of the legal rulings, it is obligatory upon them to ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, Allah the Exalted makes clear to you His verses. And Allah is Knowing of what sets right His servants, Wise in His legislation.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -5112,9 +5112,9 @@
    "id": "quran:25:5",
    "ar": "وقالوا عن القرآن: هو أحاديث الأولين المسطرة في كتبهم، استنسخها محمد، فهي تُقْرَأ عليه صباحًا ومساء.",
    "sentences": [
-    "Dan mereka berkata tentang al-Quran: Ia dongeng-dongeng orang dahulu yang ditulis dalam kitab-kitab mereka, Muhammad menyalinnya, maka ia dibacakan kepadanya pada waktu pagi dan petang."
+    "Dan mereka berkata tentang al-Quran: Ia dongeng-dongeng orang dahulu yang ditulis dalam kitab-kitab mereka, Muhammad meminta supaya ia disalin untuknya, maka ia dibacakan kepadanya pada waktu pagi dan petang."
    ],
-   "text": "Dan mereka berkata tentang al-Quran: Ia dongeng-dongeng orang dahulu yang ditulis dalam kitab-kitab mereka, Muhammad menyalinnya, maka ia dibacakan kepadanya pada waktu pagi dan petang.",
+   "text": "Dan mereka berkata tentang al-Quran: Ia dongeng-dongeng orang dahulu yang ditulis dalam kitab-kitab mereka, Muhammad meminta supaya ia disalin untuknya, maka ia dibacakan kepadanya pada waktu pagi dan petang.",
    "backSentences": [
     "And they said of the Quran: these are tales of the earlier people written in their books; Muhammad had them copied, so they are recited to him morning and evening."
    ],
@@ -5228,13 +5228,13 @@
    "id": "quran:25:10",
    "ar": "عَظُمَتْ بركات الله، وكَثُرَتْ خيراته، الذي إن شاء جعل لك - أيها الرسول - خيرًا مما تمنَّوه لك، فجعل لك في الدنيا حدائق كثيرة تتخللها الأنهار، وجعل لك فيها قصورًا عظيمة.",
    "sentences": [
-    "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, yang jika Dia mahu menjadikan bagimu, wahai Rasul, kebaikan yang lebih baik daripada apa yang mereka inginkan untukmu, lalu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar."
+    "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, yang jika Dia kehendaki, nescaya Dia menjadikan bagimu, wahai Rasul, kebaikan yang lebih baik daripada apa yang mereka inginkan untukmu, iaitu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar."
    ],
-   "text": "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, yang jika Dia mahu menjadikan bagimu, wahai Rasul, kebaikan yang lebih baik daripada apa yang mereka inginkan untukmu, lalu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar.",
+   "text": "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, yang jika Dia kehendaki, nescaya Dia menjadikan bagimu, wahai Rasul, kebaikan yang lebih baik daripada apa yang mereka inginkan untukmu, iaitu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar.",
    "backSentences": [
-    "Great is the blessing of Allah and abundant His goodness, who, if He willed, would make for you, O Messenger, better than what they wished for you, so He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces."
+    "Great is the blessing of Allah and abundant His goodness, who, if He willed, would make for you, O Messenger, better than what they wished for you, that is, He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces."
    ],
-   "backTranslation": "Great is the blessing of Allah and abundant His goodness, who, if He willed, would make for you, O Messenger, better than what they wished for you, so He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces.",
+   "backTranslation": "Great is the blessing of Allah and abundant His goodness, who, if He willed, would make for you, O Messenger, better than what they wished for you, that is, He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -5250,14 +5250,14 @@
    "ar": "وما كذبوك؛ لأنك تأكل الطعام، وتمشي في الأسواق، بل كذَّبوا بيوم القيامة وما فيه من جزاء، وأعتدنا لمن كذب بالساعة نارًا حارة تُسَعَّر بهم.",
    "sentences": [
     "Mereka tidak mendustakanmu;",
-    "kerana engkau makan makanan dan berjalan di pasar-pasar, bahkan mereka mendustakan Hari Kiamat dan balasan yang ada padanya, dan Kami menyediakan bagi sesiapa yang mendustakan saat itu api yang panas yang dinyalakan untuk mereka."
+    "kerana engkau makan makanan dan berjalan di pasar-pasar, bahkan mereka mendustakan Hari Kiamat dan balasan yang ada padanya, dan Kami menyediakan bagi sesiapa yang mendustakan Saat (Kiamat) api yang panas yang dinyalakan dengan mereka."
    ],
-   "text": "Mereka tidak mendustakanmu; kerana engkau makan makanan dan berjalan di pasar-pasar, bahkan mereka mendustakan Hari Kiamat dan balasan yang ada padanya, dan Kami menyediakan bagi sesiapa yang mendustakan saat itu api yang panas yang dinyalakan untuk mereka.",
+   "text": "Mereka tidak mendustakanmu; kerana engkau makan makanan dan berjalan di pasar-pasar, bahkan mereka mendustakan Hari Kiamat dan balasan yang ada padanya, dan Kami menyediakan bagi sesiapa yang mendustakan Saat (Kiamat) api yang panas yang dinyalakan dengan mereka.",
    "backSentences": [
     "They did not deny you;",
-    "because you eat food and walk in the markets; rather they denied the Day of Resurrection and the recompense in it, and We have prepared for whoever denies the Hour a hot fire that is kindled for them."
+    "because you eat food and walk in the markets; rather they denied the Day of Resurrection and the recompense in it, and We have prepared for whoever denies the Hour (of the Resurrection) a hot fire that is kindled with them."
    ],
-   "backTranslation": "They did not deny you; because you eat food and walk in the markets; rather they denied the Day of Resurrection and the recompense in it, and We have prepared for whoever denies the Hour a hot fire that is kindled for them.",
+   "backTranslation": "They did not deny you; because you eat food and walk in the markets; rather they denied the Day of Resurrection and the recompense in it, and We have prepared for whoever denies the Hour (of the Resurrection) a hot fire that is kindled with them.",
    "glossaryTerms": [
     "m.qiyamah"
    ],
@@ -5392,13 +5392,13 @@
    "id": "quran:25:18",
    "ar": "قال المعبودون من دون الله: تنزيهًا لك- يا ربنا- عَمَّا فعل هؤلاء، فما يصحُّ أن نَتَّخِذ سواك أولياء نواليهم، ولكن متعتَ هؤلاء المشركين وآباءهم بالمال والعافية في الدنيا، حتى نسوا ذكرك فأشركوا بك، وكانوا قومًا هلكى غلب عليهم الشقاء والخِذْلان.",
    "sentences": [
-    "Sembahan-sembahan selain Allah berkata: Maha Suci Engkau, wahai Tuhan kami, daripada apa yang dilakukan oleh mereka ini, tidak patut bagi kami menjadikan selain-Mu wali-wali yang kami berwala' kepadanya, tetapi Engkau telah memberi kesenangan kepada orang-orang musyrik ini dan bapa-bapa mereka dengan harta dan kesihatan di dunia, sehingga mereka lupa zikir kepada-Mu lalu mempersekutukan-Mu, dan mereka kaum yang binasa yang dikuasai oleh kecelakaan dan kehinaan."
+    "Sembahan-sembahan selain Allah berkata: Maha Suci Engkau, wahai Tuhan kami, daripada apa yang dilakukan oleh mereka ini, tidak patut bagi kami menjadikan selain-Mu wali-wali yang kami berwala' kepadanya, tetapi Engkau telah memberi kesenangan kepada orang-orang musyrik ini dan bapa-bapa mereka dengan harta dan kesihatan di dunia, sehingga mereka lupa zikir kepada-Mu lalu mempersekutukan-Mu, dan mereka kaum yang binasa yang dikuasai oleh kecelakaan dan keadaan dibiarkan tanpa pertolongan."
    ],
-   "text": "Sembahan-sembahan selain Allah berkata: Maha Suci Engkau, wahai Tuhan kami, daripada apa yang dilakukan oleh mereka ini, tidak patut bagi kami menjadikan selain-Mu wali-wali yang kami berwala' kepadanya, tetapi Engkau telah memberi kesenangan kepada orang-orang musyrik ini dan bapa-bapa mereka dengan harta dan kesihatan di dunia, sehingga mereka lupa zikir kepada-Mu lalu mempersekutukan-Mu, dan mereka kaum yang binasa yang dikuasai oleh kecelakaan dan kehinaan.",
+   "text": "Sembahan-sembahan selain Allah berkata: Maha Suci Engkau, wahai Tuhan kami, daripada apa yang dilakukan oleh mereka ini, tidak patut bagi kami menjadikan selain-Mu wali-wali yang kami berwala' kepadanya, tetapi Engkau telah memberi kesenangan kepada orang-orang musyrik ini dan bapa-bapa mereka dengan harta dan kesihatan di dunia, sehingga mereka lupa zikir kepada-Mu lalu mempersekutukan-Mu, dan mereka kaum yang binasa yang dikuasai oleh kecelakaan dan keadaan dibiarkan tanpa pertolongan.",
    "backSentences": [
-    "Those worshipped besides Allah said: glory be to You, our Lord, above what these did; it is not right for us to take others than You as patrons whom we befriend; but You gave these polytheists and their fathers enjoyment with wealth and well-being in this world, until they forgot Your remembrance and associated others with You, and they were a ruined people overcome by wretchedness and abandonment."
+    "Those worshipped besides Allah said: glory be to You, our Lord, above what these did; it is not right for us to take others than You as patrons whom we befriend; but You gave these polytheists and their fathers enjoyment with wealth and well-being in this world, until they forgot Your remembrance and associated others with You, and they were a ruined people overcome by wretchedness and being left without help."
    ],
-   "backTranslation": "Those worshipped besides Allah said: glory be to You, our Lord, above what these did; it is not right for us to take others than You as patrons whom we befriend; but You gave these polytheists and their fathers enjoyment with wealth and well-being in this world, until they forgot Your remembrance and associated others with You, and they were a ruined people overcome by wretchedness and abandonment.",
+   "backTranslation": "Those worshipped besides Allah said: glory be to You, our Lord, above what these did; it is not right for us to take others than You as patrons whom we befriend; but You gave these polytheists and their fathers enjoyment with wealth and well-being in this world, until they forgot Your remembrance and associated others with You, and they were a ruined people overcome by wretchedness and being left without help.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -5460,15 +5460,15 @@
    "id": "quran:25:21",
    "ar": "وقال الذين لا يؤمِّلون لقاء ربهم بعد موتهم لإنكارهم له: هلا أُنزل علينا الملائكة، فتُخْبِرنا بأن محمدًا صادق، أو نرى ربنا عِيانًا، فيخبرنا بصدقه في رسالته. لقد أُعجِبوا بأنفسهم واستعلَوْا حيث اجترؤوا على هذا القول، وتجاوزوا الحدَّ في طغيانهم وكفرهم.",
    "sentences": [
-    "Dan berkata orang-orang yang tidak mengharapkan pertemuan dengan Tuhan mereka selepas kematian mereka kerana mereka mengingkari-Nya: Mengapa tidak diturunkan malaikat kepada kami lalu mereka memberitahu kami bahawa Muhammad itu benar, atau kami melihat Tuhan kami dengan mata kepala, lalu Dia memberitahu kami tentang kebenarannya dalam risalahnya?",
+    "Dan berkata orang-orang yang tidak mengharapkan pertemuan dengan Tuhan mereka selepas kematian mereka kerana mereka mengingkari pertemuan itu: Mengapa tidak diturunkan malaikat kepada kami lalu mereka memberitahu kami bahawa Muhammad itu benar, atau kami melihat Tuhan kami dengan mata kepala, lalu Dia memberitahu kami tentang kebenarannya dalam risalahnya?",
     "Sesungguhnya mereka telah kagum dengan diri mereka dan berasa tinggi kerana berani mengatakan ucapan ini, dan melampaui batas dalam keangkuhan dan kekufuran mereka."
    ],
-   "text": "Dan berkata orang-orang yang tidak mengharapkan pertemuan dengan Tuhan mereka selepas kematian mereka kerana mereka mengingkari-Nya: Mengapa tidak diturunkan malaikat kepada kami lalu mereka memberitahu kami bahawa Muhammad itu benar, atau kami melihat Tuhan kami dengan mata kepala, lalu Dia memberitahu kami tentang kebenarannya dalam risalahnya? Sesungguhnya mereka telah kagum dengan diri mereka dan berasa tinggi kerana berani mengatakan ucapan ini, dan melampaui batas dalam keangkuhan dan kekufuran mereka.",
+   "text": "Dan berkata orang-orang yang tidak mengharapkan pertemuan dengan Tuhan mereka selepas kematian mereka kerana mereka mengingkari pertemuan itu: Mengapa tidak diturunkan malaikat kepada kami lalu mereka memberitahu kami bahawa Muhammad itu benar, atau kami melihat Tuhan kami dengan mata kepala, lalu Dia memberitahu kami tentang kebenarannya dalam risalahnya? Sesungguhnya mereka telah kagum dengan diri mereka dan berasa tinggi kerana berani mengatakan ucapan ini, dan melampaui batas dalam keangkuhan dan kekufuran mereka.",
    "backSentences": [
-    "Those who do not hope to meet their Lord after their death, because they deny Him, said: why were the angels not sent down to us so that they tell us that Muhammad is truthful, or why do we not see our Lord openly so that He tells us of his truthfulness in his message?",
+    "Those who do not hope to meet their Lord after their death, because they deny that meeting, said: why were the angels not sent down to us so that they tell us that Muhammad is truthful, or why do we not see our Lord openly so that He tells us of his truthfulness in his message?",
     "They have become vain about themselves and acted high and mighty in daring to say this, and exceeded the limit in their arrogance and disbelief."
    ],
-   "backTranslation": "Those who do not hope to meet their Lord after their death, because they deny Him, said: why were the angels not sent down to us so that they tell us that Muhammad is truthful, or why do we not see our Lord openly so that He tells us of his truthfulness in his message? They have become vain about themselves and acted high and mighty in daring to say this, and exceeded the limit in their arrogance and disbelief.",
+   "backTranslation": "Those who do not hope to meet their Lord after their death, because they deny that meeting, said: why were the angels not sent down to us so that they tell us that Muhammad is truthful, or why do we not see our Lord openly so that He tells us of his truthfulness in his message? They have become vain about themselves and acted high and mighty in daring to say this, and exceeded the limit in their arrogance and disbelief.",
    "glossaryTerms": [
     "m.malaikah",
     "m.rabb"
@@ -5870,13 +5870,13 @@
    "id": "quran:25:38",
    "ar": "وأهلكنا عادًا قوم هود، وثمود قوم صالح، وأصحاب البئر وأممًا كثيرة بين قوم نوح وعاد وثمود وأصحاب الرسِّ، لا يعلمهم إلا الله.",
    "sentences": [
-    "Dan Kami membinasakan kaum Ad iaitu kaum Hud, dan kaum Thamud iaitu kaum Salih, dan penghuni perigi, dan banyak umat antara kaum Nuh, Ad, Thamud dan penduduk Ar-Rass, yang tidak diketahui jumlah mereka melainkan Allah."
+    "Dan Kami membinasakan kaum Ad iaitu kaum Hud, dan kaum Thamud iaitu kaum Salih, dan penghuni perigi, dan banyak umat antara kaum Nuh, Ad, Thamud dan penduduk Ar-Rass, yang tidak diketahui oleh sesiapa melainkan Allah."
    ],
-   "text": "Dan Kami membinasakan kaum Ad iaitu kaum Hud, dan kaum Thamud iaitu kaum Salih, dan penghuni perigi, dan banyak umat antara kaum Nuh, Ad, Thamud dan penduduk Ar-Rass, yang tidak diketahui jumlah mereka melainkan Allah.",
+   "text": "Dan Kami membinasakan kaum Ad iaitu kaum Hud, dan kaum Thamud iaitu kaum Salih, dan penghuni perigi, dan banyak umat antara kaum Nuh, Ad, Thamud dan penduduk Ar-Rass, yang tidak diketahui oleh sesiapa melainkan Allah.",
    "backSentences": [
-    "We destroyed Ad, the people of Hud, and Thamud, the people of Salih, and the people of the well, and many nations between the people of Nuh, Ad, Thamud and the people of ar-Rass, whom none knows but Allah."
+    "We destroyed Ad, the people of Hud, and Thamud, the people of Salih, and the people of the well, and many nations between the people of Nuh, Ad, Thamud and the people of ar-Rass, whom no one knows except Allah."
    ],
-   "backTranslation": "We destroyed Ad, the people of Hud, and Thamud, the people of Salih, and the people of the well, and many nations between the people of Nuh, Ad, Thamud and the people of ar-Rass, whom none knows but Allah.",
+   "backTranslation": "We destroyed Ad, the people of Hud, and Thamud, the people of Salih, and the people of the well, and many nations between the people of Nuh, Ad, Thamud and the people of ar-Rass, whom no one knows except Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.thamud"
@@ -6725,13 +6725,13 @@
    "id": "quran:25:77",
    "ar": "أخبر الله تعالى أنه لا يبالي ولا يعبأ بالناس، لولا دعاؤهم إياه دعاء العبادة ودعاء المسألة، فقد كَذَّبتم-أيها الكافرون- فسوف يكون تكذيبكم مُفْضِيًا لعذاب يلزمكم لزوم الغريم لغريمه، ويهلككم في الدنيا والآخرة.",
    "sentences": [
-    "Allah Taala memberitahu bahawa Dia tidak peduli dan tidak mengambil berat tentang manusia kalaulah tidak kerana doa mereka kepada-Nya, doa ibadah dan doa permohonan, maka kamu, wahai orang-orang kafir, telah mendustakan, maka pendustaan kamu akan membawa kepada azab yang melekat pada kamu seperti penghutang melekat pada pemiutangnya, dan membinasakan kamu di dunia dan akhirat."
+    "Allah Taala memberitahu bahawa Dia tidak peduli dan tidak mengambil berat tentang manusia kalaulah tidak kerana doa mereka kepada-Nya, doa ibadah dan doa permohonan, maka kamu, wahai orang-orang kafir, telah mendustakan, maka pendustaan kamu akan membawa kepada azab yang melekat pada kamu seperti pemiutang melekat pada penghutangnya, dan membinasakan kamu di dunia dan akhirat."
    ],
-   "text": "Allah Taala memberitahu bahawa Dia tidak peduli dan tidak mengambil berat tentang manusia kalaulah tidak kerana doa mereka kepada-Nya, doa ibadah dan doa permohonan, maka kamu, wahai orang-orang kafir, telah mendustakan, maka pendustaan kamu akan membawa kepada azab yang melekat pada kamu seperti penghutang melekat pada pemiutangnya, dan membinasakan kamu di dunia dan akhirat.",
+   "text": "Allah Taala memberitahu bahawa Dia tidak peduli dan tidak mengambil berat tentang manusia kalaulah tidak kerana doa mereka kepada-Nya, doa ibadah dan doa permohonan, maka kamu, wahai orang-orang kafir, telah mendustakan, maka pendustaan kamu akan membawa kepada azab yang melekat pada kamu seperti pemiutang melekat pada penghutangnya, dan membinasakan kamu di dunia dan akhirat.",
    "backSentences": [
-    "Allah the Exalted informed that He does not care or pay heed to people were it not for their calling on Him, the supplication of worship and the supplication of request; you, O disbelievers, have denied, so your denial will lead to a punishment that will cling to you as a debtor clings to his creditor, and will destroy you in this world and the Hereafter."
+    "Allah the Exalted informed that He does not care or pay heed to people were it not for their calling on Him, the supplication of worship and the supplication of request; you, O disbelievers, have denied, so your denial will lead to a punishment that will cling to you as a creditor clings to his debtor, and will destroy you in this world and the Hereafter."
    ],
-   "backTranslation": "Allah the Exalted informed that He does not care or pay heed to people were it not for their calling on Him, the supplication of worship and the supplication of request; you, O disbelievers, have denied, so your denial will lead to a punishment that will cling to you as a debtor clings to his creditor, and will destroy you in this world and the Hereafter.",
+   "backTranslation": "Allah the Exalted informed that He does not care or pay heed to people were it not for their calling on Him, the supplication of worship and the supplication of request; you, O disbelievers, have denied, so your denial will lead to a punishment that will cling to you as a creditor clings to his debtor, and will destroy you in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -6846,13 +6846,13 @@
    "id": "quran:26:6",
    "ar": "فقد كذَّبوا بالقرآن واستهزؤوا به، فسيأتيهم أخبار الأمر الذي كانوا يستهزئون به ويسخرون منه، وسيحلُّ بهم العذاب جزاء تمردهم على ربهم.",
    "sentences": [
-    "Sesungguhnya mereka telah mendustakan al-Quran dan memperolok-olokkannya, maka akan datang kepada mereka khabar tentang perkara yang mereka perolok-olokkan dan ejek, dan azab akan menimpa mereka sebagai balasan keengganan mereka terhadap Tuhan mereka."
+    "Sesungguhnya mereka telah mendustakan al-Quran dan memperolok-olokkannya, maka akan datang kepada mereka khabar tentang perkara yang mereka perolok-olokkan dan ejek, dan azab akan menimpa mereka sebagai balasan penderhakaan mereka terhadap Tuhan mereka."
    ],
-   "text": "Sesungguhnya mereka telah mendustakan al-Quran dan memperolok-olokkannya, maka akan datang kepada mereka khabar tentang perkara yang mereka perolok-olokkan dan ejek, dan azab akan menimpa mereka sebagai balasan keengganan mereka terhadap Tuhan mereka.",
+   "text": "Sesungguhnya mereka telah mendustakan al-Quran dan memperolok-olokkannya, maka akan datang kepada mereka khabar tentang perkara yang mereka perolok-olokkan dan ejek, dan azab akan menimpa mereka sebagai balasan penderhakaan mereka terhadap Tuhan mereka.",
    "backSentences": [
-    "They have denied the Quran and mocked it, so there will come to them news of the matter they used to mock and ridicule, and punishment will befall them as recompense for their rebelling against their Lord."
+    "They have denied the Quran and mocked it, so there will come to them news of the matter they used to mock and ridicule, and punishment will befall them as recompense for their rebellion against their Lord."
    ],
-   "backTranslation": "They have denied the Quran and mocked it, so there will come to them news of the matter they used to mock and ridicule, and punishment will befall them as recompense for their rebelling against their Lord.",
+   "backTranslation": "They have denied the Quran and mocked it, so there will come to them news of the matter they used to mock and ridicule, and punishment will befall them as recompense for their rebellion against their Lord.",
    "glossaryTerms": [
     "m.quran",
     "m.rabb"
@@ -7404,13 +7404,13 @@
    "id": "quran:26:31",
    "ar": "قال فرعون: فأت به إن كنت من الصادقين في دعواك.",
    "sentences": [
-    "Firaun berkata: Maka bawalah dia jika engkau termasuk orang-orang yang benar dalam dakwaanmu."
+    "Firaun berkata: Maka bawalah bukti itu jika engkau termasuk orang-orang yang benar dalam dakwaanmu."
    ],
-   "text": "Firaun berkata: Maka bawalah dia jika engkau termasuk orang-orang yang benar dalam dakwaanmu.",
+   "text": "Firaun berkata: Maka bawalah bukti itu jika engkau termasuk orang-orang yang benar dalam dakwaanmu.",
    "backSentences": [
-    "Pharaoh said: then bring it, if you are among the truthful in your claim."
+    "Pharaoh said: then bring that proof, if you are among the truthful in your claim."
    ],
-   "backTranslation": "Pharaoh said: then bring it, if you are among the truthful in your claim.",
+   "backTranslation": "Pharaoh said: then bring that proof, if you are among the truthful in your claim.",
    "glossaryTerms": [
     "m.firawn"
    ],
@@ -7664,13 +7664,13 @@
    "id": "quran:26:44",
    "ar": "فألقَوا حبالهم وعصيَّهم، وخُيِّل للناس أنها حيَّات تسعى، وأقسموا بعزة فرعون قائلين: إننا لنحن الغالبون.",
    "sentences": [
-    "Lalu mereka mencampakkan tali-tali dan tongkat-tongkat mereka, dan manusia dibayangkan bahawa ia ular-ular yang bergerak, dan mereka bersumpah dengan kemuliaan Firaun sambil berkata: Sesungguhnya kamilah yang menang."
+    "Lalu mereka mencampakkan tali-tali dan tongkat-tongkat mereka, dan terbayang kepada manusia bahawa ia ular-ular yang bergerak, dan mereka bersumpah dengan kemuliaan Firaun sambil berkata: Sesungguhnya kamilah yang menang."
    ],
-   "text": "Lalu mereka mencampakkan tali-tali dan tongkat-tongkat mereka, dan manusia dibayangkan bahawa ia ular-ular yang bergerak, dan mereka bersumpah dengan kemuliaan Firaun sambil berkata: Sesungguhnya kamilah yang menang.",
+   "text": "Lalu mereka mencampakkan tali-tali dan tongkat-tongkat mereka, dan terbayang kepada manusia bahawa ia ular-ular yang bergerak, dan mereka bersumpah dengan kemuliaan Firaun sambil berkata: Sesungguhnya kamilah yang menang.",
    "backSentences": [
-    "So they threw their ropes and staffs, and people were made to imagine that they were running serpents, and they swore by Pharaoh's might, saying: we are the victors."
+    "So they threw their ropes and staffs, and it appeared to the people that they were running serpents, and they swore by Pharaoh's might, saying: we are the victors."
    ],
-   "backTranslation": "So they threw their ropes and staffs, and people were made to imagine that they were running serpents, and they swore by Pharaoh's might, saying: we are the victors.",
+   "backTranslation": "So they threw their ropes and staffs, and it appeared to the people that they were running serpents, and they swore by Pharaoh's might, saying: we are the victors.",
    "glossaryTerms": [
     "m.firawn"
    ],
@@ -8759,13 +8759,13 @@
    "id": "quran:26:94",
    "ar": "فجُمِعوا وألقُوا في جهنم، هم والذين أضلوهم وأعوان إبليس الذين زيَّنوا لهم الشر، لم يُفْلِت منهم أحد.",
    "sentences": [
-    "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang mereka sesatkan serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas."
+    "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang menyesatkan mereka serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas."
    ],
-   "text": "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang mereka sesatkan serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas.",
+   "text": "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang menyesatkan mereka serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas.",
    "backSentences": [
-    "So they were gathered and thrown into Hell, they and those they misled and the helpers of Iblis who made evil attractive to them; none of them escaped."
+    "So they were gathered and thrown into Hell, they and those who misled them and the helpers of Iblis who made evil attractive to them; none of them escaped."
    ],
-   "backTranslation": "So they were gathered and thrown into Hell, they and those they misled and the helpers of Iblis who made evil attractive to them; none of them escaped.",
+   "backTranslation": "So they were gathered and thrown into Hell, they and those who misled them and the helpers of Iblis who made evil attractive to them; none of them escaped.",
    "glossaryTerms": [
     "m.jahannam"
    ],
@@ -8778,13 +8778,13 @@
    "id": "quran:26:95",
    "ar": "فجُمِعوا وألقُوا في جهنم، هم والذين أضلوهم وأعوان إبليس الذين زيَّنوا لهم الشر، لم يُفْلِت منهم أحد.",
    "sentences": [
-    "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang mereka sesatkan serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas."
+    "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang menyesatkan mereka serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas."
    ],
-   "text": "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang mereka sesatkan serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas.",
+   "text": "Maka mereka dihimpunkan dan dicampakkan ke dalam Jahanam, mereka dan orang-orang yang menyesatkan mereka serta pembantu-pembantu Iblis yang menghias kejahatan bagi mereka, tiada seorang pun daripada mereka terlepas.",
    "backSentences": [
-    "So they were gathered and thrown into Hell, they and those they misled and the helpers of Iblis who made evil attractive to them; none of them escaped."
+    "So they were gathered and thrown into Hell, they and those who misled them and the helpers of Iblis who made evil attractive to them; none of them escaped."
    ],
-   "backTranslation": "So they were gathered and thrown into Hell, they and those they misled and the helpers of Iblis who made evil attractive to them; none of them escaped.",
+   "backTranslation": "So they were gathered and thrown into Hell, they and those who misled them and the helpers of Iblis who made evil attractive to them; none of them escaped.",
    "glossaryTerms": [
     "m.jahannam"
    ],
@@ -8798,16 +8798,16 @@
    "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
    "sentences": [
     "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya;",
-    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri.",
+    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja.",
     "Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka."
    ],
-   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
+   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
    "backSentences": [
     "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity;",
-    "since we made you equal to the Lord of the worlds, who alone deserves worship.",
+    "since we made you equal to the Lord of the worlds, who deserves worship, He alone.",
     "And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them."
    ],
-   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who alone deserves worship. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
+   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who deserves worship, He alone. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -8824,16 +8824,16 @@
    "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
    "sentences": [
     "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya;",
-    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri.",
+    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja.",
     "Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka."
    ],
-   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
+   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
    "backSentences": [
     "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity;",
-    "since we made you equal to the Lord of the worlds, who alone deserves worship.",
+    "since we made you equal to the Lord of the worlds, who deserves worship, He alone.",
     "And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them."
    ],
-   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who alone deserves worship. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
+   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who deserves worship, He alone. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -8850,16 +8850,16 @@
    "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
    "sentences": [
     "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya;",
-    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri.",
+    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja.",
     "Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka."
    ],
-   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
+   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
    "backSentences": [
     "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity;",
-    "since we made you equal to the Lord of the worlds, who alone deserves worship.",
+    "since we made you equal to the Lord of the worlds, who deserves worship, He alone.",
     "And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them."
    ],
-   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who alone deserves worship. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
+   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who deserves worship, He alone. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -8876,16 +8876,16 @@
    "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
    "sentences": [
     "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya;",
-    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri.",
+    "kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja.",
     "Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka."
    ],
-   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah seorang diri. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
+   "text": "Mereka berkata sambil mengakui kesalahan mereka, ketika mereka bertengkar di Jahanam dengan orang-orang yang menyesatkan mereka: Demi Allah, sesungguhnya kami di dunia berada dalam kesesatan yang nyata yang tiada kesamaran padanya; kerana kami menyamakan kamu dengan Tuhan sekalian alam yang berhak menerima ibadah, Dia sahaja. Dan tidak ada yang menjerumuskan kami ke dalam kesudahan yang buruk ini melainkan orang-orang jahat yang menyeru kami kepada ibadah kepada selain Allah lalu kami mengikuti mereka.",
    "backSentences": [
     "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity;",
-    "since we made you equal to the Lord of the worlds, who alone deserves worship.",
+    "since we made you equal to the Lord of the worlds, who deserves worship, He alone.",
     "And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them."
    ],
-   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who alone deserves worship. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
+   "backTranslation": "They said, admitting their error, while disputing in Hell with those who misled them: by Allah, we were in this world in clear misguidance with no obscurity; since we made you equal to the Lord of the worlds, who deserves worship, He alone. And none cast us into this bad fate except the criminals who called us to worship other than Allah, so we followed them.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -9353,13 +9353,13 @@
    "id": "quran:26:120",
    "ar": "ثم أغرقنا بعد إنجاء نوح ومن معه الباقين، الذين لم يؤمنوا مِن قومه وردُّوا عليه النصيحة.",
    "sentences": [
-    "Kemudian Kami menenggelamkan, selepas menyelamatkan Nuh dan orang-orang yang bersamanya, orang-orang yang tinggal, yang tidak beriman daripada kaumnya dan menolak nasihat kepadanya."
+    "Kemudian Kami menenggelamkan, selepas menyelamatkan Nuh dan orang-orang yang bersamanya, orang-orang yang tinggal, yang tidak beriman daripada kaumnya dan menolak nasihatnya."
    ],
-   "text": "Kemudian Kami menenggelamkan, selepas menyelamatkan Nuh dan orang-orang yang bersamanya, orang-orang yang tinggal, yang tidak beriman daripada kaumnya dan menolak nasihat kepadanya.",
+   "text": "Kemudian Kami menenggelamkan, selepas menyelamatkan Nuh dan orang-orang yang bersamanya, orang-orang yang tinggal, yang tidak beriman daripada kaumnya dan menolak nasihatnya.",
    "backSentences": [
-    "Then, after saving Nuh and those with him, We drowned the rest, those of his people who did not believe and rejected the advice to them."
+    "Then, after saving Nuh and those with him, We drowned the rest, those of his people who did not believe and rejected his advice."
    ],
-   "backTranslation": "Then, after saving Nuh and those with him, We drowned the rest, those of his people who did not believe and rejected the advice to them.",
+   "backTranslation": "Then, after saving Nuh and those with him, We drowned the rest, those of his people who did not believe and rejected his advice.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -9370,13 +9370,13 @@
    "id": "quran:26:121",
    "ar": "إن في نبأ نوح وما كان من إنجاء المؤمنين وإهلاك المكذبين لَعلامة وعبرةً عظيمة لمن بعدهم، وما كان أكثر الذين سمعوا هذه القصة مؤمنين بالله وبرسوله وشرعه.",
    "sentences": [
-    "Sesungguhnya dalam khabar Nuh dan apa yang berlaku daripada penyelamatan orang-orang beriman dan pembinasaan orang-orang yang mendustakan terdapat tanda dan pengajaran yang besar bagi mereka selepas mereka, dan kebanyakan orang yang mendengar kisah ini bukan orang-orang yang beriman kepada Allah dan kepada Rasul-Nya dan kepada syariat-Nya."
+    "Sesungguhnya dalam khabar Nuh dan apa yang berlaku daripada penyelamatan orang-orang beriman dan pembinasaan orang-orang yang mendustakan terdapat tanda dan pengajaran yang besar bagi orang-orang yang datang selepas mereka, dan kebanyakan orang yang mendengar kisah ini bukan orang-orang yang beriman kepada Allah dan kepada Rasul-Nya dan kepada syariat-Nya."
    ],
-   "text": "Sesungguhnya dalam khabar Nuh dan apa yang berlaku daripada penyelamatan orang-orang beriman dan pembinasaan orang-orang yang mendustakan terdapat tanda dan pengajaran yang besar bagi mereka selepas mereka, dan kebanyakan orang yang mendengar kisah ini bukan orang-orang yang beriman kepada Allah dan kepada Rasul-Nya dan kepada syariat-Nya.",
+   "text": "Sesungguhnya dalam khabar Nuh dan apa yang berlaku daripada penyelamatan orang-orang beriman dan pembinasaan orang-orang yang mendustakan terdapat tanda dan pengajaran yang besar bagi orang-orang yang datang selepas mereka, dan kebanyakan orang yang mendengar kisah ini bukan orang-orang yang beriman kepada Allah dan kepada Rasul-Nya dan kepada syariat-Nya.",
    "backSentences": [
-    "In the account of Nuh, and what happened of saving the believers and destroying the deniers, there is surely a great sign and lesson for those after them, and most of those who heard this story did not believe in Allah, His messenger and His law."
+    "In the account of Nuh, and what happened of saving the believers and destroying the deniers, there is surely a great sign and lesson for those who came after them, and most of those who heard this story did not believe in Allah, His messenger and His law."
    ],
-   "backTranslation": "In the account of Nuh, and what happened of saving the believers and destroying the deniers, there is surely a great sign and lesson for those after them, and most of those who heard this story did not believe in Allah, His messenger and His law.",
+   "backTranslation": "In the account of Nuh, and what happened of saving the believers and destroying the deniers, there is surely a great sign and lesson for those who came after them, and most of those who heard this story did not believe in Allah, His messenger and His law.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -9713,9 +9713,9 @@
    "id": "quran:26:137",
    "ar": "وقالوا: ما هذا الذي نحن عليه إلا دين الأولين وعاداتهم، وما نحن بمعذبين على ما نفعل مما حَذَّرْتنا منه من العذاب.",
    "sentences": [
-    "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau amaran kepada kami tentangnya."
+    "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau beri amaran kepada kami tentangnya."
    ],
-   "text": "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau amaran kepada kami tentangnya.",
+   "text": "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau beri amaran kepada kami tentangnya.",
    "backSentences": [
     "They said: what we are on is only the religion and customs of the earlier people, and we will not be punished for what we do, from the punishment you warned us of."
    ],
@@ -9730,9 +9730,9 @@
    "id": "quran:26:138",
    "ar": "وقالوا: ما هذا الذي نحن عليه إلا دين الأولين وعاداتهم، وما نحن بمعذبين على ما نفعل مما حَذَّرْتنا منه من العذاب.",
    "sentences": [
-    "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau amaran kepada kami tentangnya."
+    "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau beri amaran kepada kami tentangnya."
    ],
-   "text": "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau amaran kepada kami tentangnya.",
+   "text": "Dan mereka berkata: Apa yang kami berada di atasnya ini tidak lain agama orang-orang dahulu dan adat mereka, dan kami tidak akan diazab atas apa yang kami lakukan daripada azab yang engkau beri amaran kepada kami tentangnya.",
    "backSentences": [
     "They said: what we are on is only the religion and customs of the earlier people, and we will not be punished for what we do, from the punishment you warned us of."
    ],
@@ -10110,16 +10110,16 @@
    "ar": "قال لهم صالح- وقد أتاهم بناقة أخرجها الله له من الصخرة-: هذه ناقة الله لها نصيب من الماء في يوم معلوم، ولكم نصيب منه في يوم آخر. ليس لكم أن تشربوا في اليوم الذي هو نصيبها، ولا هي تشرب في اليوم الذي هو نصيبكم، ولا تنالوها بشيء مما يسوءها كضَرْبٍ أو قتل أو نحو ذلك، فيهلككم الله بعذابِ يومٍ تعظم شدته؛ بسبب ما يقع فيه من الهول والشدة.",
    "sentences": [
     "Salih berkata kepada mereka, dan dia telah datang kepada mereka dengan seekor unta betina yang Allah keluarkan untuknya daripada batu: Inilah unta betina Allah, ia mempunyai bahagian air pada hari yang diketahui dan kamu mempunyai bahagian daripadanya pada hari yang lain.",
-    "Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakannya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, lalu Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar;",
+    "Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakan ke atasnya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, nanti Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar;",
     "kerana apa yang berlaku padanya daripada kengerian dan kesukaran."
    ],
-   "text": "Salih berkata kepada mereka, dan dia telah datang kepada mereka dengan seekor unta betina yang Allah keluarkan untuknya daripada batu: Inilah unta betina Allah, ia mempunyai bahagian air pada hari yang diketahui dan kamu mempunyai bahagian daripadanya pada hari yang lain. Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakannya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, lalu Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar; kerana apa yang berlaku padanya daripada kengerian dan kesukaran.",
+   "text": "Salih berkata kepada mereka, dan dia telah datang kepada mereka dengan seekor unta betina yang Allah keluarkan untuknya daripada batu: Inilah unta betina Allah, ia mempunyai bahagian air pada hari yang diketahui dan kamu mempunyai bahagian daripadanya pada hari yang lain. Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakan ke atasnya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, nanti Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar; kerana apa yang berlaku padanya daripada kengerian dan kesukaran.",
    "backSentences": [
     "Salih said to them, having come to them with a she-camel that Allah brought out for him from the rock: this is Allah's she-camel; she has a share of water on a known day and you have a share of it on another day.",
-    "You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, or Allah will destroy you with the punishment of a day whose severity is great;",
+    "You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, lest Allah destroy you with the punishment of a day whose severity is great;",
     "because of the terror and hardship that occurs in it."
    ],
-   "backTranslation": "Salih said to them, having come to them with a she-camel that Allah brought out for him from the rock: this is Allah's she-camel; she has a share of water on a known day and you have a share of it on another day. You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, or Allah will destroy you with the punishment of a day whose severity is great; because of the terror and hardship that occurs in it.",
+   "backTranslation": "Salih said to them, having come to them with a she-camel that Allah brought out for him from the rock: this is Allah's she-camel; she has a share of water on a known day and you have a share of it on another day. You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, lest Allah destroy you with the punishment of a day whose severity is great; because of the terror and hardship that occurs in it.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -10133,16 +10133,16 @@
    "ar": "قال لهم صالح- وقد أتاهم بناقة أخرجها الله له من الصخرة-: هذه ناقة الله لها نصيب من الماء في يوم معلوم، ولكم نصيب منه في يوم آخر. ليس لكم أن تشربوا في اليوم الذي هو نصيبها، ولا هي تشرب في اليوم الذي هو نصيبكم، ولا تنالوها بشيء مما يسوءها كضَرْبٍ أو قتل أو نحو ذلك، فيهلككم الله بعذابِ يومٍ تعظم شدته؛ بسبب ما يقع فيه من الهول والشدة.",
    "sentences": [
     "Salih berkata kepada mereka, dan dia telah datang kepada mereka dengan seekor unta betina yang Allah keluarkan untuknya daripada batu: Inilah unta betina Allah, ia mempunyai bahagian air pada hari yang diketahui dan kamu mempunyai bahagian daripadanya pada hari yang lain.",
-    "Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakannya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, lalu Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar;",
+    "Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakan ke atasnya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, nanti Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar;",
     "kerana apa yang berlaku padanya daripada kengerian dan kesukaran."
    ],
-   "text": "Salih berkata kepada mereka, dan dia telah datang kepada mereka dengan seekor unta betina yang Allah keluarkan untuknya daripada batu: Inilah unta betina Allah, ia mempunyai bahagian air pada hari yang diketahui dan kamu mempunyai bahagian daripadanya pada hari yang lain. Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakannya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, lalu Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar; kerana apa yang berlaku padanya daripada kengerian dan kesukaran.",
+   "text": "Salih berkata kepada mereka, dan dia telah datang kepada mereka dengan seekor unta betina yang Allah keluarkan untuknya daripada batu: Inilah unta betina Allah, ia mempunyai bahagian air pada hari yang diketahui dan kamu mempunyai bahagian daripadanya pada hari yang lain. Kamu tidak boleh minum pada hari yang menjadi bahagiannya, dan ia tidak minum pada hari yang menjadi bahagian kamu, dan janganlah kamu menimpakan ke atasnya sesuatu yang menyusahkannya seperti memukul atau membunuh atau seumpamanya, nanti Allah membinasakan kamu dengan azab suatu hari yang kedahsyatannya besar; kerana apa yang berlaku padanya daripada kengerian dan kesukaran.",
    "backSentences": [
     "Salih said to them, having come to them with a she-camel that Allah brought out for him from the rock: this is Allah's she-camel; she has a share of water on a known day and you have a share of it on another day.",
-    "You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, or Allah will destroy you with the punishment of a day whose severity is great;",
+    "You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, lest Allah destroy you with the punishment of a day whose severity is great;",
     "because of the terror and hardship that occurs in it."
    ],
-   "backTranslation": "Salih said to them, having come to them with a she-camel that Allah brought out for him from the rock: this is Allah's she-camel; she has a share of water on a known day and you have a share of it on another day. You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, or Allah will destroy you with the punishment of a day whose severity is great; because of the terror and hardship that occurs in it.",
+   "backTranslation": "Salih said to them, having come to them with a she-camel that Allah brought out for him from the rock: this is Allah's she-camel; she has a share of water on a known day and you have a share of it on another day. You may not drink on the day that is her share, and she does not drink on the day that is your share, and do not touch her with anything that harms her such as striking or killing or the like, lest Allah destroy you with the punishment of a day whose severity is great; because of the terror and hardship that occurs in it.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -11250,13 +11250,13 @@
    "id": "quran:26:208",
    "ar": "وما أهلكنا مِن قرية من القرى في الأمم جميعًا، إلا بعد أن نرسل إليهم رسلا ينذرونهم، تذكرة لهم وتنبيهًا على ما فيه نجاتهم، وما كنا ظالمين فنعذب أمة قبل أن نرسل إليها رسولا.",
    "sentences": [
-    "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami bukan orang yang zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul."
+    "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami tidak sekali-kali zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul."
    ],
-   "text": "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami bukan orang yang zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul.",
+   "text": "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami tidak sekali-kali zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul.",
    "backSentences": [
-    "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were not unjust that We would punish a nation before sending a messenger to it."
+    "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were never unjust such that We would punish a nation before sending a messenger to it."
    ],
-   "backTranslation": "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were not unjust that We would punish a nation before sending a messenger to it.",
+   "backTranslation": "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were never unjust such that We would punish a nation before sending a messenger to it.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -11267,13 +11267,13 @@
    "id": "quran:26:209",
    "ar": "وما أهلكنا مِن قرية من القرى في الأمم جميعًا، إلا بعد أن نرسل إليهم رسلا ينذرونهم، تذكرة لهم وتنبيهًا على ما فيه نجاتهم، وما كنا ظالمين فنعذب أمة قبل أن نرسل إليها رسولا.",
    "sentences": [
-    "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami bukan orang yang zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul."
+    "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami tidak sekali-kali zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul."
    ],
-   "text": "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami bukan orang yang zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul.",
+   "text": "Dan Kami tidak membinasakan sebuah negeri daripada negeri-negeri dalam semua umat melainkan setelah Kami mengutus kepada mereka rasul-rasul yang memberi amaran kepada mereka, sebagai peringatan bagi mereka dan petunjuk tentang apa yang padanya keselamatan mereka, dan Kami tidak sekali-kali zalim sehingga mengazab suatu umat sebelum Kami mengutus kepadanya seorang rasul.",
    "backSentences": [
-    "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were not unjust that We would punish a nation before sending a messenger to it."
+    "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were never unjust such that We would punish a nation before sending a messenger to it."
    ],
-   "backTranslation": "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were not unjust that We would punish a nation before sending a messenger to it.",
+   "backTranslation": "We did not destroy any town among all the nations except after We sent to them messengers who warned them, as a reminder and a notice of what holds their salvation, and We were never unjust such that We would punish a nation before sending a messenger to it.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -11284,15 +11284,15 @@
    "id": "quran:26:210",
    "ar": "وما تَنَزَّلَتْ بالقرآن على محمد الشياطين- كما يزعم الكفرة- ولا يصح منهم ذلك، وما يستطيعونه؛ لأنهم عن استماع القرآن من السماء محجوبون مرجومون بالشهب.",
    "sentences": [
-    "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak sah bagi mereka dan mereka tidak mampu melakukannya;",
+    "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak layak bagi mereka dan mereka tidak mampu melakukannya;",
     "kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api."
    ],
-   "text": "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak sah bagi mereka dan mereka tidak mampu melakukannya; kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api.",
+   "text": "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak layak bagi mereka dan mereka tidak mampu melakukannya; kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api.",
    "backSentences": [
-    "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not right for them and they are not able to do it;",
+    "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not fitting for them and they are not able to do it;",
     "because they are barred from hearing the Quran from the sky and are pelted with meteors."
    ],
-   "backTranslation": "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not right for them and they are not able to do it; because they are barred from hearing the Quran from the sky and are pelted with meteors.",
+   "backTranslation": "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not fitting for them and they are not able to do it; because they are barred from hearing the Quran from the sky and are pelted with meteors.",
    "glossaryTerms": [
     "m.quran",
     "m.shaytan"
@@ -11306,15 +11306,15 @@
    "id": "quran:26:211",
    "ar": "وما تَنَزَّلَتْ بالقرآن على محمد الشياطين- كما يزعم الكفرة- ولا يصح منهم ذلك، وما يستطيعونه؛ لأنهم عن استماع القرآن من السماء محجوبون مرجومون بالشهب.",
    "sentences": [
-    "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak sah bagi mereka dan mereka tidak mampu melakukannya;",
+    "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak layak bagi mereka dan mereka tidak mampu melakukannya;",
     "kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api."
    ],
-   "text": "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak sah bagi mereka dan mereka tidak mampu melakukannya; kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api.",
+   "text": "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak layak bagi mereka dan mereka tidak mampu melakukannya; kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api.",
    "backSentences": [
-    "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not right for them and they are not able to do it;",
+    "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not fitting for them and they are not able to do it;",
     "because they are barred from hearing the Quran from the sky and are pelted with meteors."
    ],
-   "backTranslation": "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not right for them and they are not able to do it; because they are barred from hearing the Quran from the sky and are pelted with meteors.",
+   "backTranslation": "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not fitting for them and they are not able to do it; because they are barred from hearing the Quran from the sky and are pelted with meteors.",
    "glossaryTerms": [
     "m.quran",
     "m.shaytan"
@@ -11328,15 +11328,15 @@
    "id": "quran:26:212",
    "ar": "وما تَنَزَّلَتْ بالقرآن على محمد الشياطين- كما يزعم الكفرة- ولا يصح منهم ذلك، وما يستطيعونه؛ لأنهم عن استماع القرآن من السماء محجوبون مرجومون بالشهب.",
    "sentences": [
-    "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak sah bagi mereka dan mereka tidak mampu melakukannya;",
+    "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak layak bagi mereka dan mereka tidak mampu melakukannya;",
     "kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api."
    ],
-   "text": "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak sah bagi mereka dan mereka tidak mampu melakukannya; kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api.",
+   "text": "Dan syaitan-syaitan tidak turun membawa al-Quran kepada Muhammad, seperti yang didakwa oleh orang-orang kafir, dan itu tidak layak bagi mereka dan mereka tidak mampu melakukannya; kerana mereka terhalang daripada mendengar al-Quran dari langit dan direjam dengan bintang-bintang api.",
    "backSentences": [
-    "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not right for them and they are not able to do it;",
+    "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not fitting for them and they are not able to do it;",
     "because they are barred from hearing the Quran from the sky and are pelted with meteors."
    ],
-   "backTranslation": "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not right for them and they are not able to do it; because they are barred from hearing the Quran from the sky and are pelted with meteors.",
+   "backTranslation": "The devils did not come down with the Quran upon Muhammad, as the disbelievers claim; that is not fitting for them and they are not able to do it; because they are barred from hearing the Quran from the sky and are pelted with meteors.",
    "glossaryTerms": [
     "m.quran",
     "m.shaytan"
@@ -11567,15 +11567,15 @@
    "id": "quran:26:224",
    "ar": "والشعراء يقوم شعرهم على الباطل والكذب، ويجاريهم الضالون الزائغون مِن أمثالهم. ألم تر - أيها النبي - أنهم يذهبون كالهائم على وجهه، يخوضون في كل فن مِن فنون الكذب والزور وتمزيق الأعراض والطعن في الأنساب وتجريح النساء العفائف، وأنهم يقولون ما لا يفعلون، يبالغون في مدح أهل الباطل، وينتقصون أهل الحق؟",
    "sentences": [
-    "Dan para penyair, syair mereka berdiri atas kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka.",
-    "Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, menikam keturunan dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?"
+    "Dan para penyair, syair mereka berasaskan kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka.",
+    "Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, mencela keturunan (nasab) dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?"
    ],
-   "text": "Dan para penyair, syair mereka berdiri atas kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka. Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, menikam keturunan dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?",
+   "text": "Dan para penyair, syair mereka berasaskan kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka. Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, mencela keturunan (nasab) dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?",
    "backSentences": [
-    "The poets' poetry is built on falsehood and lying, and misguided, deviating people like them go along with them.",
+    "The poets' poetry is founded on falsehood and lying, and misguided, deviating people like them go along with them.",
     "Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?"
    ],
-   "backTranslation": "The poets' poetry is built on falsehood and lying, and misguided, deviating people like them go along with them. Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?",
+   "backTranslation": "The poets' poetry is founded on falsehood and lying, and misguided, deviating people like them go along with them. Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?",
    "glossaryTerms": [
     "m.nabi"
    ],
@@ -11588,15 +11588,15 @@
    "id": "quran:26:225",
    "ar": "والشعراء يقوم شعرهم على الباطل والكذب، ويجاريهم الضالون الزائغون مِن أمثالهم. ألم تر - أيها النبي - أنهم يذهبون كالهائم على وجهه، يخوضون في كل فن مِن فنون الكذب والزور وتمزيق الأعراض والطعن في الأنساب وتجريح النساء العفائف، وأنهم يقولون ما لا يفعلون، يبالغون في مدح أهل الباطل، وينتقصون أهل الحق؟",
    "sentences": [
-    "Dan para penyair, syair mereka berdiri atas kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka.",
-    "Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, menikam keturunan dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?"
+    "Dan para penyair, syair mereka berasaskan kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka.",
+    "Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, mencela keturunan (nasab) dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?"
    ],
-   "text": "Dan para penyair, syair mereka berdiri atas kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka. Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, menikam keturunan dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?",
+   "text": "Dan para penyair, syair mereka berasaskan kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka. Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, mencela keturunan (nasab) dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?",
    "backSentences": [
-    "The poets' poetry is built on falsehood and lying, and misguided, deviating people like them go along with them.",
+    "The poets' poetry is founded on falsehood and lying, and misguided, deviating people like them go along with them.",
     "Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?"
    ],
-   "backTranslation": "The poets' poetry is built on falsehood and lying, and misguided, deviating people like them go along with them. Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?",
+   "backTranslation": "The poets' poetry is founded on falsehood and lying, and misguided, deviating people like them go along with them. Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?",
    "glossaryTerms": [
     "m.nabi"
    ],
@@ -11609,15 +11609,15 @@
    "id": "quran:26:226",
    "ar": "والشعراء يقوم شعرهم على الباطل والكذب، ويجاريهم الضالون الزائغون مِن أمثالهم. ألم تر - أيها النبي - أنهم يذهبون كالهائم على وجهه، يخوضون في كل فن مِن فنون الكذب والزور وتمزيق الأعراض والطعن في الأنساب وتجريح النساء العفائف، وأنهم يقولون ما لا يفعلون، يبالغون في مدح أهل الباطل، وينتقصون أهل الحق؟",
    "sentences": [
-    "Dan para penyair, syair mereka berdiri atas kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka.",
-    "Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, menikam keturunan dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?"
+    "Dan para penyair, syair mereka berasaskan kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka.",
+    "Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, mencela keturunan (nasab) dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?"
    ],
-   "text": "Dan para penyair, syair mereka berdiri atas kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka. Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, menikam keturunan dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?",
+   "text": "Dan para penyair, syair mereka berasaskan kebatilan dan dusta, dan orang-orang sesat lagi menyimpang seperti mereka mengikuti mereka. Tidakkah engkau melihat, wahai Nabi, bahawa mereka pergi seperti orang yang bingung ke sana sini, menyelami setiap jenis kedustaan, pemalsuan, mencarik maruah, mencela keturunan (nasab) dan memburukkan wanita-wanita yang menjaga kehormatan, dan bahawa mereka mengatakan apa yang tidak mereka lakukan, berlebih-lebihan memuji ahli kebatilan dan merendahkan ahli kebenaran?",
    "backSentences": [
-    "The poets' poetry is built on falsehood and lying, and misguided, deviating people like them go along with them.",
+    "The poets' poetry is founded on falsehood and lying, and misguided, deviating people like them go along with them.",
     "Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?"
    ],
-   "backTranslation": "The poets' poetry is built on falsehood and lying, and misguided, deviating people like them go along with them. Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?",
+   "backTranslation": "The poets' poetry is founded on falsehood and lying, and misguided, deviating people like them go along with them. Have you not seen, O Prophet, that they wander like one distracted, plunging into every art of lying, falsehood, tearing at honour, attacking lineages and defaming chaste women, and that they say what they do not do, exaggerating in praising the people of falsehood and belittling the people of truth?",
    "glossaryTerms": [
     "m.nabi"
    ],
@@ -11807,20 +11807,20 @@
    "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
    "sentences": [
     "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya.",
-    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
+    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
     "Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya.",
     "Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah;",
     "untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya."
    ],
-   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
+   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
    "backSentences": [
     "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him.",
-    "O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
+    "O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
     "And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness.",
     "And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood;",
     "to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him."
    ],
-   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
+   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -11839,20 +11839,20 @@
    "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
    "sentences": [
     "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya.",
-    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
+    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
     "Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya.",
     "Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah;",
     "untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya."
    ],
-   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
+   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
    "backSentences": [
     "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him.",
-    "O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
+    "O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
     "And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness.",
     "And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood;",
     "to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him."
    ],
-   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
+   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -11871,20 +11871,20 @@
    "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
    "sentences": [
     "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya.",
-    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
+    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
     "Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya.",
     "Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah;",
     "untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya."
    ],
-   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
+   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
    "backSentences": [
     "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him.",
-    "O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
+    "O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
     "And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness.",
     "And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood;",
     "to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him."
    ],
-   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
+   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -11903,20 +11903,20 @@
    "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
    "sentences": [
     "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya.",
-    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
+    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
     "Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya.",
     "Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah;",
     "untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya."
    ],
-   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
+   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
    "backSentences": [
     "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him.",
-    "O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
+    "O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
     "And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness.",
     "And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood;",
     "to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him."
    ],
-   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
+   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -11935,20 +11935,20 @@
    "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
    "sentences": [
     "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya.",
-    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
+    "Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku.",
     "Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya.",
     "Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah;",
     "untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya."
    ],
-   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah seorang diri, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
+   "text": "Maka apabila Musa tiba di api itu, Allah menyerunya dan memberitahunya bahawa ini ialah tempat yang Allah sucikan dan berkati lalu Dia menjadikannya tempat Musa diajak bercakap dan diutus, dan bahawa Allah memberkati sesiapa yang di dalam api dan di sekelilingnya daripada malaikat, dan pensucian Allah Tuhan sekalian makhluk daripada apa yang tidak layak bagi-Nya. Wahai Musa, sesungguhnya Akulah Allah yang berhak menerima ibadah, Aku sahaja, Yang Maha Perkasa lagi menang dalam menghukum musuh-musuh-Ku, Maha Bijaksana dalam mengatur makhluk-Ku. Dan campakkanlah tongkatmu, lalu dia mencampakkannya maka ia menjadi ular, maka apabila dia melihatnya bergerak dengan ringan seperti gerakan ular yang pantas dia berpaling melarikan diri dan tidak kembali kepadanya, lalu Allah menenangkannya dengan firman-Nya: Wahai Musa, jangan takut, sesungguhnya tidak takut di sisi-Ku orang yang Aku utus dengan risalah-Ku, tetapi sesiapa yang melampaui batas dengan dosa, kemudian bertaubat lalu menukar keburukan dosa dengan kebaikan taubat, maka Aku Maha Pengampun kepadanya, Maha Penyayang kepadanya, maka janganlah sesiapa berputus asa daripada rahmat Allah dan keampunan-Nya. Dan masukkanlah tanganmu ke dalam saku bajumu, ia keluar putih seperti salji tanpa sopak, dalam sembilan mukjizat, iaitu bersama tangan: tongkat, tahun-tahun kemarau, kekurangan buah-buahan, banjir, belalang, kutu, katak dan darah; untuk menyokongmu dalam risalahmu kepada Firaun dan kaumnya, sesungguhnya mereka kaum yang keluar daripada perintah Allah lagi kufur kepada-Nya.",
    "backSentences": [
     "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him.",
-    "O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
+    "O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation.",
     "And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness.",
     "And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood;",
     "to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him."
    ],
-   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, alone worthy of worship, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
+   "backTranslation": "When Musa came to the fire, Allah called him and told him that this is a place Allah sanctified and blessed, making it the place of Musa's being spoken to and sent, and that Allah blessed whoever is in the fire and around it of the angels, and glorification of Allah, Lord of creation, above what is not fitting for Him. O Musa, I am Allah, worthy of worship, I alone, the Almighty, the Prevailing in punishing My enemies, the Wise in managing My creation. And throw your staff; he threw it and it became a serpent, and when he saw it moving lightly as a swift serpent moves he turned fleeing and did not return to it, so Allah reassured him by saying: O Musa, do not fear; none of those I send with My message fear in My presence; but whoever transgressed with sin, then repented, replacing the ugliness of sin with the goodness of repentance, then I am Forgiving to him, Merciful to him; so let none despair of Allah's mercy and forgiveness. And put your hand into your pocket; it will come out white as snow without leprosy, among nine miracles, which with the hand are: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs and the blood; to support you in your message to Pharaoh and his people; they were a people departed from Allah's command, disbelieving in Him.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -12149,13 +12149,13 @@
    "id": "quran:27:22",
    "ar": "فمكث الهدهد زمنًا غير بعيد ثم حضر فعاتبه سليمان على مغيبه وتخلُّفه، فقال له الهدهد: علمت ما لم تعلمه من الأمر على وجه الإحاطة، وجئتك من مدينة \"سبأ\" بـ \"اليمن\" بخبر خطير الشأن، وأنا على يقين منه.",
    "sentences": [
-    "Maka burung hud-hud itu menetap sebentar tidak lama kemudian hadir lalu Sulaiman menegurnya atas ketiadaan dan keengganannya, lalu burung hud-hud berkata kepadanya: aku mengetahui apa yang engkau tidak ketahui daripada perkara itu secara meliputi, dan aku datang kepadamu dari kota Saba' di Yaman dengan khabar yang besar kepentingannya, dan aku yakin akannya."
+    "Maka burung hud-hud itu menetap seketika yang tidak lama, kemudian hadir lalu Sulaiman menegurnya atas ketiadaan dan ketinggalannya, lalu burung hud-hud berkata kepadanya: aku mengetahui apa yang engkau tidak ketahui daripada perkara itu secara meliputi, dan aku datang kepadamu dari kota Saba' di Yaman dengan khabar yang besar kepentingannya, dan aku yakin akannya."
    ],
-   "text": "Maka burung hud-hud itu menetap sebentar tidak lama kemudian hadir lalu Sulaiman menegurnya atas ketiadaan dan keengganannya, lalu burung hud-hud berkata kepadanya: aku mengetahui apa yang engkau tidak ketahui daripada perkara itu secara meliputi, dan aku datang kepadamu dari kota Saba' di Yaman dengan khabar yang besar kepentingannya, dan aku yakin akannya.",
+   "text": "Maka burung hud-hud itu menetap seketika yang tidak lama, kemudian hadir lalu Sulaiman menegurnya atas ketiadaan dan ketinggalannya, lalu burung hud-hud berkata kepadanya: aku mengetahui apa yang engkau tidak ketahui daripada perkara itu secara meliputi, dan aku datang kepadamu dari kota Saba' di Yaman dengan khabar yang besar kepentingannya, dan aku yakin akannya.",
    "backSentences": [
-    "The hoopoe stayed a short while then came, and Sulaiman rebuked it for its absence and lagging behind, so the hoopoe said to him: I learned what you did not learn of the matter in an encompassing way, and I have come to you from the city of Saba in Yemen with news of grave importance, of which I am certain."
+    "The hoopoe stayed for a short time, then came, and Sulaiman rebuked it for its absence and lagging behind, so the hoopoe said to him: I learned what you did not learn of the matter in an encompassing way, and I have come to you from the city of Saba in Yemen with news of grave importance, of which I am certain."
    ],
-   "backTranslation": "The hoopoe stayed a short while then came, and Sulaiman rebuked it for its absence and lagging behind, so the hoopoe said to him: I learned what you did not learn of the matter in an encompassing way, and I have come to you from the city of Saba in Yemen with news of grave importance, of which I am certain.",
+   "backTranslation": "The hoopoe stayed for a short time, then came, and Sulaiman rebuked it for its absence and lagging behind, so the hoopoe said to him: I learned what you did not learn of the matter in an encompassing way, and I have come to you from the city of Saba in Yemen with news of grave importance, of which I am certain.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -12311,9 +12311,9 @@
    "id": "quran:27:30",
    "ar": "ثم بيَّنت ما فيه فقالت: إنه من سليمان، وإنه مفتتح بـ \"بسم الله الرحمن الرحيم\" ألا تتكبروا ولا تتعاظموا عما دعوتكم إليه، وأقْبِلوا إليَّ منقادين لله بالوحدانية والطاعة مسلمين له.",
    "sentences": [
-    "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan «Bismillahir-Rahmanir-Rahim», supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya."
+    "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan (Bismillahir-Rahmanir-Rahim), supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya."
    ],
-   "text": "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan «Bismillahir-Rahmanir-Rahim», supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya.",
+   "text": "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan (Bismillahir-Rahmanir-Rahim), supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya.",
    "backSentences": [
     "Then she explained what was in it and said: it is from Sulaiman, and it opens with \"Bismillahir-Rahmanir-Rahim\"; that you not be arrogant and not exalt yourselves above what I called you to, and come to me submissive to Allah in oneness and obedience, surrendering to Him."
    ],
@@ -12330,9 +12330,9 @@
    "id": "quran:27:31",
    "ar": "ثم بيَّنت ما فيه فقالت: إنه من سليمان، وإنه مفتتح بـ \"بسم الله الرحمن الرحيم\" ألا تتكبروا ولا تتعاظموا عما دعوتكم إليه، وأقْبِلوا إليَّ منقادين لله بالوحدانية والطاعة مسلمين له.",
    "sentences": [
-    "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan «Bismillahir-Rahmanir-Rahim», supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya."
+    "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan (Bismillahir-Rahmanir-Rahim), supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya."
    ],
-   "text": "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan «Bismillahir-Rahmanir-Rahim», supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya.",
+   "text": "Kemudian dia menjelaskan apa yang ada di dalamnya lalu berkata: Sesungguhnya ia daripada Sulaiman, dan ia bermula dengan (Bismillahir-Rahmanir-Rahim), supaya kamu tidak menyombong dan tidak berasa besar daripada apa yang aku seru kamu kepadanya, dan datanglah kepadaku dalam keadaan tunduk kepada Allah dengan keesaan dan ketaatan sebagai orang-orang yang berserah diri kepada-Nya.",
    "backSentences": [
     "Then she explained what was in it and said: it is from Sulaiman, and it opens with \"Bismillahir-Rahmanir-Rahim\"; that you not be arrogant and not exalt yourselves above what I called you to, and come to me submissive to Allah in oneness and obedience, surrendering to Him."
    ],
@@ -12492,13 +12492,13 @@
    "id": "quran:27:39",
    "ar": "قال مارد قويٌّ شديد من الجن: أنا آتيك به قبل أن تقوم من مجلسك هذا، وإني لقويٌّ على حَمْله، أمين على ما فيه، آتي به كما هو لا أُنقِص منه شيئًا ولا أبدله.",
    "sentences": [
-    "Seorang afrit yang kuat lagi keras daripada jin berkata: aku membawanya kepadamu sebelum engkau bangun daripada majlismu ini, dan sesungguhnya aku kuat untuk membawanya, amanah terhadap apa yang ada di dalamnya, aku membawanya sebagaimana adanya, tidak mengurangkan sesuatu pun daripadanya dan tidak menukarnya."
+    "Seorang jin yang derhaka, kuat lagi keras, berkata: aku membawanya kepadamu sebelum engkau bangun daripada majlismu ini, dan sesungguhnya aku kuat untuk membawanya, amanah terhadap apa yang ada di dalamnya, aku membawanya sebagaimana adanya, tidak mengurangkan sesuatu pun daripadanya dan tidak menukarnya."
    ],
-   "text": "Seorang afrit yang kuat lagi keras daripada jin berkata: aku membawanya kepadamu sebelum engkau bangun daripada majlismu ini, dan sesungguhnya aku kuat untuk membawanya, amanah terhadap apa yang ada di dalamnya, aku membawanya sebagaimana adanya, tidak mengurangkan sesuatu pun daripadanya dan tidak menukarnya.",
+   "text": "Seorang jin yang derhaka, kuat lagi keras, berkata: aku membawanya kepadamu sebelum engkau bangun daripada majlismu ini, dan sesungguhnya aku kuat untuk membawanya, amanah terhadap apa yang ada di dalamnya, aku membawanya sebagaimana adanya, tidak mengurangkan sesuatu pun daripadanya dan tidak menukarnya.",
    "backSentences": [
-    "A strong, powerful rebellious one of the jinn said: I will bring it to you before you rise from this seat of yours, and I am strong enough to carry it, trustworthy over what is in it; I bring it as it is, not diminishing anything of it or changing it."
+    "A rebellious jinn, strong and fierce, said: I will bring it to you before you rise from this seat of yours, and I am strong enough to carry it, trustworthy over what is in it; I bring it as it is, not diminishing anything of it or changing it."
    ],
-   "backTranslation": "A strong, powerful rebellious one of the jinn said: I will bring it to you before you rise from this seat of yours, and I am strong enough to carry it, trustworthy over what is in it; I bring it as it is, not diminishing anything of it or changing it.",
+   "backTranslation": "A rebellious jinn, strong and fierce, said: I will bring it to you before you rise from this seat of yours, and I am strong enough to carry it, trustworthy over what is in it; I bring it as it is, not diminishing anything of it or changing it.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",

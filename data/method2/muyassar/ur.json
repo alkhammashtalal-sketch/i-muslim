@@ -326,13 +326,13 @@
    "id": "quran:18:81",
    "ar": "فأردنا أن يُبْدِل الله أبويه بمن هو خير منه صلاحًا ودينًا وبرًا بهما.",
    "sentences": [
-    "تو ہم نے چاہا کہ اللہ ان کے والدین کو اس سے بہتر بدلے میں دے جو نیکی، دین اور ان کے ساتھ حسن سلوک میں اس سے بہتر ہو۔"
+    "تو ہم نے چاہا کہ اللہ ان کے والدین کو اس کے بدلے کوئی ایسا دے جو نیکی، دین اور ان کے ساتھ حسن سلوک میں اس سے بہتر ہو۔"
    ],
-   "text": "تو ہم نے چاہا کہ اللہ ان کے والدین کو اس سے بہتر بدلے میں دے جو نیکی، دین اور ان کے ساتھ حسن سلوک میں اس سے بہتر ہو۔",
+   "text": "تو ہم نے چاہا کہ اللہ ان کے والدین کو اس کے بدلے کوئی ایسا دے جو نیکی، دین اور ان کے ساتھ حسن سلوک میں اس سے بہتر ہو۔",
    "backSentences": [
-    "So we wanted Allah to give his parents in exchange one better than him in righteousness, religion and dutifulness to them."
+    "So we wanted Allah to give his parents in his place one who is better than him in righteousness, religion and dutifulness to them."
    ],
-   "backTranslation": "So we wanted Allah to give his parents in exchange one better than him in righteousness, religion and dutifulness to them.",
+   "backTranslation": "So we wanted Allah to give his parents in his place one who is better than him in righteousness, religion and dutifulness to them.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -656,13 +656,13 @@
    "id": "quran:19:29",
    "ar": "فأشارت مريم إلى مولودها عيسى ليسألوه ويكلموه، فقالوا منكرين عليها: كيف نكلم مَن لا يزال في مهده طفلا رضيعًا؟",
    "sentences": [
-    "تو مریم نے اپنے نومولود عیسیٰ کی طرف اشارہ کیا کہ وہ اس سے پوچھیں اور اس سے بات کریں، تو انہوں نے ان پر اعتراض کرتے ہوئے کہا: ہم اس سے کیسے بات کریں جو ابھی تک گہوارے میں دودھ پیتا بچہ ہے؟"
+    "تو مریم نے اپنے نومولود عیسیٰ کی طرف اشارہ کیا کہ وہ ان سے پوچھیں اور ان سے بات کریں، تو انہوں نے ان پر اعتراض کرتے ہوئے کہا: ہم اس سے کیسے بات کریں جو ابھی تک گہوارے میں دودھ پیتا بچہ ہے؟"
    ],
-   "text": "تو مریم نے اپنے نومولود عیسیٰ کی طرف اشارہ کیا کہ وہ اس سے پوچھیں اور اس سے بات کریں، تو انہوں نے ان پر اعتراض کرتے ہوئے کہا: ہم اس سے کیسے بات کریں جو ابھی تک گہوارے میں دودھ پیتا بچہ ہے؟",
+   "text": "تو مریم نے اپنے نومولود عیسیٰ کی طرف اشارہ کیا کہ وہ ان سے پوچھیں اور ان سے بات کریں، تو انہوں نے ان پر اعتراض کرتے ہوئے کہا: ہم اس سے کیسے بات کریں جو ابھی تک گہوارے میں دودھ پیتا بچہ ہے؟",
    "backSentences": [
-    "So Maryam pointed to her newborn Isa so that they would ask him and speak to him, and they said, objecting to her: how can we speak to one who is still in the cradle, a nursing infant?"
+    "So Maryam pointed to her newborn Isa so that they would ask them and speak to them, and they said, objecting to her: how can we speak to one who is still in the cradle, a nursing infant?"
    ],
-   "backTranslation": "So Maryam pointed to her newborn Isa so that they would ask him and speak to him, and they said, objecting to her: how can we speak to one who is still in the cradle, a nursing infant?",
+   "backTranslation": "So Maryam pointed to her newborn Isa so that they would ask them and speak to them, and they said, objecting to her: how can we speak to one who is still in the cradle, a nursing infant?",
    "glossaryTerms": [
     "m.isa"
    ],
@@ -1044,13 +1044,13 @@
    "id": "quran:19:89",
    "ar": "لقد جئتم - أيها القائلون - بهذه المقالة شيئا عظيمًا منكرًا.",
    "sentences": [
-    "تم، اے یہ بات کہنے والو، ایک بڑی نکارت والی چیز لے آئے ہو۔"
+    "اے یہ بات کہنے والو، تم ایک بڑی سنگین اور بری بات لے آئے ہو۔"
    ],
-   "text": "تم، اے یہ بات کہنے والو، ایک بڑی نکارت والی چیز لے آئے ہو۔",
+   "text": "اے یہ بات کہنے والو، تم ایک بڑی سنگین اور بری بات لے آئے ہو۔",
    "backSentences": [
-    "You, O sayers of this statement, have come with something grave and objectionable."
+    "O you who say this statement, you have come with a grave and evil thing."
    ],
-   "backTranslation": "You, O sayers of this statement, have come with something grave and objectionable.",
+   "backTranslation": "O you who say this statement, you have come with a grave and evil thing.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -1709,15 +1709,15 @@
    "id": "quran:20:64",
    "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
    "sentences": [
-    "تو جادوگروں نے اپنا معاملہ آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، انہوں نے کہا: موسیٰ اور ہارون دو جادوگر ہیں جو چاہتے ہیں کہ تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛",
+    "تو جادوگروں نے اپنے معاملے میں آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، انہوں نے کہا: موسیٰ اور ہارون دو جادوگر ہیں جو چاہتے ہیں کہ تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛",
     "تاکہ تم نگاہوں کو خیرہ کر دو اور موسیٰ اور ان کے بھائی کے جادو پر غالب آؤ، اور آج وہی مراد کو پہنچا جو اپنے ساتھی پر بلند ہو گیا، تو اس پر غالب آ گیا اور اسے مغلوب کر دیا۔"
    ],
-   "text": "تو جادوگروں نے اپنا معاملہ آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، انہوں نے کہا: موسیٰ اور ہارون دو جادوگر ہیں جو چاہتے ہیں کہ تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛ تاکہ تم نگاہوں کو خیرہ کر دو اور موسیٰ اور ان کے بھائی کے جادو پر غالب آؤ، اور آج وہی مراد کو پہنچا جو اپنے ساتھی پر بلند ہو گیا، تو اس پر غالب آ گیا اور اسے مغلوب کر دیا۔",
+   "text": "تو جادوگروں نے اپنے معاملے میں آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، انہوں نے کہا: موسیٰ اور ہارون دو جادوگر ہیں جو چاہتے ہیں کہ تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛ تاکہ تم نگاہوں کو خیرہ کر دو اور موسیٰ اور ان کے بھائی کے جادو پر غالب آؤ، اور آج وہی مراد کو پہنچا جو اپنے ساتھی پر بلند ہو گیا، تو اس پر غالب آ گیا اور اسے مغلوب کر دیا۔",
    "backSentences": [
-    "The magicians pulled their matter among themselves and conferred secretly; they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once;",
+    "The magicians tugged at one another among themselves over their affair and conferred secretly; they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once;",
     "so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he who has risen above his companion, overcoming and subduing him, has attained his need."
    ],
-   "backTranslation": "The magicians pulled their matter among themselves and conferred secretly; they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he who has risen above his companion, overcoming and subduing him, has attained his need.",
+   "backTranslation": "The magicians tugged at one another among themselves over their affair and conferred secretly; they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he who has risen above his companion, overcoming and subduing him, has attained his need.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -2332,13 +2332,13 @@
    "id": "quran:21:73",
    "ar": "وجعلنا إبراهيم وإسحاق ويعقوب قدوة للناس يدعونهم إلى عبادته وطاعته بإذنه تعالى، وأوحينا إليهم فِعْلَ الخيرات من العمل بشرائع الأنبياء، وإقام الصلاة على وجهها، وإيتاء الزكاة، فامتثلوا لذلك، وكانوا منقادين مطيعين لله وحده دون سواه.",
    "sentences": [
-    "اور ہم نے ابراہیم، اسحاق اور یعقوب کو لوگوں کے لیے رہنما بنایا جو انہیں اس تعالیٰ کی اجازت سے اس کی عبادت اور اطاعت کی طرف بلاتے تھے، اور ہم نے ان کی طرف نیکیاں کرنے کی وحی کی، یعنی انبیاء کی شریعتوں پر عمل، نماز کو اس کے صحیح طریقے سے قائم کرنا اور زکوٰۃ دینا، تو انہوں نے اس پر عمل کیا اور وہ صرف اللہ کے، اس کے سوا کسی کے نہیں، فرماں بردار اور مطیع تھے۔"
+    "اور ہم نے ابراہیم، اسحاق اور یعقوب کو لوگوں کے لیے رہنما بنایا جو انہیں اللہ تعالیٰ کی اجازت سے اس کی عبادت اور اطاعت کی طرف بلاتے تھے، اور ہم نے ان کی طرف نیکیاں کرنے کی وحی کی، یعنی انبیاء کی شریعتوں پر عمل، نماز کو اس کے صحیح طریقے سے قائم کرنا اور زکوٰۃ دینا، تو انہوں نے اس پر عمل کیا اور وہ صرف اللہ کے، اس کے سوا کسی کے نہیں، فرماں بردار اور مطیع تھے۔"
    ],
-   "text": "اور ہم نے ابراہیم، اسحاق اور یعقوب کو لوگوں کے لیے رہنما بنایا جو انہیں اس تعالیٰ کی اجازت سے اس کی عبادت اور اطاعت کی طرف بلاتے تھے، اور ہم نے ان کی طرف نیکیاں کرنے کی وحی کی، یعنی انبیاء کی شریعتوں پر عمل، نماز کو اس کے صحیح طریقے سے قائم کرنا اور زکوٰۃ دینا، تو انہوں نے اس پر عمل کیا اور وہ صرف اللہ کے، اس کے سوا کسی کے نہیں، فرماں بردار اور مطیع تھے۔",
+   "text": "اور ہم نے ابراہیم، اسحاق اور یعقوب کو لوگوں کے لیے رہنما بنایا جو انہیں اللہ تعالیٰ کی اجازت سے اس کی عبادت اور اطاعت کی طرف بلاتے تھے، اور ہم نے ان کی طرف نیکیاں کرنے کی وحی کی، یعنی انبیاء کی شریعتوں پر عمل، نماز کو اس کے صحیح طریقے سے قائم کرنا اور زکوٰۃ دینا، تو انہوں نے اس پر عمل کیا اور وہ صرف اللہ کے، اس کے سوا کسی کے نہیں، فرماں بردار اور مطیع تھے۔",
    "backSentences": [
-    "We made Ibrahim, Ishaq and Yaqub models for people who call them to His worship and obedience by His, the Exalted's, permission, and We revealed to them the doing of good deeds, acting by the laws of the prophets, establishing prayer properly and giving zakah; so they did so and were submissive and obedient to Allah alone and none other."
+    "We made Ibrahim, Ishaq and Yaqub models for people who call them to His worship and obedience by Allah the Exalted's permission, and We revealed to them the doing of good deeds, acting by the laws of the prophets, establishing prayer properly and giving zakah; so they did so and were submissive and obedient to Allah alone and none other."
    ],
-   "backTranslation": "We made Ibrahim, Ishaq and Yaqub models for people who call them to His worship and obedience by His, the Exalted's, permission, and We revealed to them the doing of good deeds, acting by the laws of the prophets, establishing prayer properly and giving zakah; so they did so and were submissive and obedient to Allah alone and none other.",
+   "backTranslation": "We made Ibrahim, Ishaq and Yaqub models for people who call them to His worship and obedience by Allah the Exalted's permission, and We revealed to them the doing of good deeds, acting by the laws of the prophets, establishing prayer properly and giving zakah; so they did so and were submissive and obedient to Allah alone and none other.",
    "glossaryTerms": [
     "m.ibrahim",
     "m.nabi",
@@ -2355,14 +2355,14 @@
    "ar": "وآتينا لوطًا النبوة وفصل القضاء بين الخصوم وعلمًا بأمر الله ودينه، ونجيناه من قريته \"سدوم\" التي كان يعمل أهلها الخبائث. إنهم كانوا بسبب الخبائث والمنكرات التي يأتونها أهل سوء وقُبْح، خارجين عن طاعة الله.",
    "sentences": [
     "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، اور انہیں ان کی بستی «سدوم» سے نجات دی جس کے باشندے گندے کام کرتے تھے۔",
-    "وہ ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے برے اور بدصورت لوگ تھے، اللہ کی اطاعت سے نکلے ہوئے۔"
+    "وہ ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے برے اور بدکار لوگ تھے، اللہ کی اطاعت سے نکلے ہوئے۔"
    ],
-   "text": "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، اور انہیں ان کی بستی «سدوم» سے نجات دی جس کے باشندے گندے کام کرتے تھے۔ وہ ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے برے اور بدصورت لوگ تھے، اللہ کی اطاعت سے نکلے ہوئے۔",
+   "text": "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، اور انہیں ان کی بستی «سدوم» سے نجات دی جس کے باشندے گندے کام کرتے تھے۔ وہ ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے برے اور بدکار لوگ تھے، اللہ کی اطاعت سے نکلے ہوئے۔",
    "backSentences": [
     "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, and saved him from his town \"Sodom\" whose people did foul deeds.",
-    "Because of the foul and evil deeds they committed, they were evil, ugly people, departed from obedience to Allah."
+    "Because of the foul and evil deeds they committed, they were evil, wicked people, departed from obedience to Allah."
    ],
-   "backTranslation": "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, and saved him from his town \"Sodom\" whose people did foul deeds. Because of the foul and evil deeds they committed, they were evil, ugly people, departed from obedience to Allah.",
+   "backTranslation": "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, and saved him from his town \"Sodom\" whose people did foul deeds. Because of the foul and evil deeds they committed, they were evil, wicked people, departed from obedience to Allah.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -2375,9 +2375,9 @@
    "id": "quran:21:76",
    "ar": "واذكر - أيها الرسول - نوحا حين نادى ربه مِن قبلك ومِن قبل إبراهيم ولوط، فاستجبنا له دعاءه، فنجيناه وأهله المؤمنين به من الغم الشديد.",
    "sentences": [
-    "اور اے رسول، نوح کو یاد کیجیے جب انہوں نے آپ سے پہلے اور ابراہیم اور لوط سے پہلے اپنے رب کو پکارا، تو ہم نے ان کی دعا قبول کی اور انہیں اور اپنے مومن گھر والوں کو سخت غم سے نجات دی۔"
+    "اور اے رسول، نوح کو یاد کیجیے جب انہوں نے آپ سے پہلے اور ابراہیم اور لوط سے پہلے اپنے رب کو پکارا، تو ہم نے ان کی دعا قبول کی اور انہیں اور ان کے مومن گھر والوں کو سخت غم سے نجات دی۔"
    ],
-   "text": "اور اے رسول، نوح کو یاد کیجیے جب انہوں نے آپ سے پہلے اور ابراہیم اور لوط سے پہلے اپنے رب کو پکارا، تو ہم نے ان کی دعا قبول کی اور انہیں اور اپنے مومن گھر والوں کو سخت غم سے نجات دی۔",
+   "text": "اور اے رسول، نوح کو یاد کیجیے جب انہوں نے آپ سے پہلے اور ابراہیم اور لوط سے پہلے اپنے رب کو پکارا، تو ہم نے ان کی دعا قبول کی اور انہیں اور ان کے مومن گھر والوں کو سخت غم سے نجات دی۔",
    "backSentences": [
     "And remember, O Messenger, Nuh when he called on his Lord before you and before Ibrahim and Lut, so We answered his prayer and saved him and his believing family from the severe distress."
    ],
@@ -2397,13 +2397,13 @@
    "id": "quran:21:77",
    "ar": "ونصرناه مِن كيد القوم الذين كذَّبوا بآياتنا الدالة على صدقه، إنهم كانوا أهل قُبْح، فأغرقناهم بالطوفان أجمعين.",
    "sentences": [
-    "اور ہم نے ان کی ان لوگوں کی چال سے مدد کی جنہوں نے ان کی سچائی پر دلالت کرنے والی ہماری آیات کو جھٹلایا، وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔"
+    "اور ہم نے ان لوگوں کی چال کے مقابلے میں ان کی مدد کی جنہوں نے ان کی سچائی پر دلالت کرنے والی ہماری آیات کو جھٹلایا، وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔"
    ],
-   "text": "اور ہم نے ان کی ان لوگوں کی چال سے مدد کی جنہوں نے ان کی سچائی پر دلالت کرنے والی ہماری آیات کو جھٹلایا، وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔",
+   "text": "اور ہم نے ان لوگوں کی چال کے مقابلے میں ان کی مدد کی جنہوں نے ان کی سچائی پر دلالت کرنے والی ہماری آیات کو جھٹلایا، وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔",
    "backSentences": [
-    "We helped him against the plot of the people who denied Our verses that indicate his truthfulness; they were evil people, so We drowned them all with the flood."
+    "We helped him in the face of the plot of the people who denied Our verses that indicate his truthfulness; they were evil people, so We drowned them all with the flood."
    ],
-   "backTranslation": "We helped him against the plot of the people who denied Our verses that indicate his truthfulness; they were evil people, so We drowned them all with the flood.",
+   "backTranslation": "We helped him in the face of the plot of the people who denied Our verses that indicate his truthfulness; they were evil people, so We drowned them all with the flood.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -2434,13 +2434,13 @@
    "id": "quran:21:83",
    "ar": "واذكر - أيها الرسول - عبدنا أيوب، إذ ابتليناه بضر وسقم عظيم في جسده، وفقد أهله وماله وولده، فصبر واحتسب، ونادى ربه عز وجل أني قد أصابني الضر، وأنت أرحم الراحمين، فاكشفه عني.",
    "sentences": [
-    "اور اے رسول، ہمارے بندے ایوب کو یاد کیجیے جب ہم نے انہیں ان کے جسم میں سخت تکلیف اور بیماری سے آزمایا، اور اپنے گھر والوں، مال اور اولاد کو کھو دیا، تو انہوں نے صبر کیا اور ثواب کی امید رکھی، اور اپنے رب عز و جل کو پکارا: مجھے تکلیف پہنچی ہے، اور تو سب رحم کرنے والوں سے زیادہ رحم کرنے والا ہے، تو اسے مجھ سے دور کر دے۔"
+    "اور اے رسول، ہمارے بندے ایوب کو یاد کیجیے جب ہم نے انہیں ان کے جسم میں سخت تکلیف اور بیماری سے اور ان کے گھر والوں، مال اور اولاد کے کھو جانے سے آزمایا، تو انہوں نے صبر کیا اور ثواب کی امید رکھی، اور اپنے رب عز و جل کو پکارا: مجھے تکلیف پہنچی ہے، اور تو سب رحم کرنے والوں سے زیادہ رحم کرنے والا ہے، تو اسے مجھ سے دور کر دے۔"
    ],
-   "text": "اور اے رسول، ہمارے بندے ایوب کو یاد کیجیے جب ہم نے انہیں ان کے جسم میں سخت تکلیف اور بیماری سے آزمایا، اور اپنے گھر والوں، مال اور اولاد کو کھو دیا، تو انہوں نے صبر کیا اور ثواب کی امید رکھی، اور اپنے رب عز و جل کو پکارا: مجھے تکلیف پہنچی ہے، اور تو سب رحم کرنے والوں سے زیادہ رحم کرنے والا ہے، تو اسے مجھ سے دور کر دے۔",
+   "text": "اور اے رسول، ہمارے بندے ایوب کو یاد کیجیے جب ہم نے انہیں ان کے جسم میں سخت تکلیف اور بیماری سے اور ان کے گھر والوں، مال اور اولاد کے کھو جانے سے آزمایا، تو انہوں نے صبر کیا اور ثواب کی امید رکھی، اور اپنے رب عز و جل کو پکارا: مجھے تکلیف پہنچی ہے، اور تو سب رحم کرنے والوں سے زیادہ رحم کرنے والا ہے، تو اسے مجھ سے دور کر دے۔",
    "backSentences": [
-    "And remember, O Messenger, Our servant Ayyub when We tested him with great hardship and illness in his body, and the loss of his family, wealth and children, so he was patient and sought reward, and called on his Lord, mighty and majestic: harm has afflicted me, and You are the most merciful of the merciful, so remove it from me."
+    "And remember, O Messenger, Our servant Ayyub when We tested him with great hardship and illness in his body and with the loss of his family, wealth and children, so he was patient and sought reward, and called on his Lord, mighty and majestic: harm has afflicted me, and You are the most merciful of the merciful, so remove it from me."
    ],
-   "backTranslation": "And remember, O Messenger, Our servant Ayyub when We tested him with great hardship and illness in his body, and the loss of his family, wealth and children, so he was patient and sought reward, and called on his Lord, mighty and majestic: harm has afflicted me, and You are the most merciful of the merciful, so remove it from me.",
+   "backTranslation": "And remember, O Messenger, Our servant Ayyub when We tested him with great hardship and illness in his body and with the loss of his family, wealth and children, so he was patient and sought reward, and called on his Lord, mighty and majestic: harm has afflicted me, and You are the most merciful of the merciful, so remove it from me.",
    "glossaryTerms": [
     "m.rabb",
     "m.rasul"
@@ -2680,19 +2680,19 @@
    "id": "quran:22:12",
    "ar": "ومن الناس مَن يدخل في الإسلام على ضعف وشكٍّ، فيعبد الله على تردده، كالذي يقف على طرف جبل أو حائط لا يتماسك في وقفته، ويربط إيمانه بدنياه، فإن عاش في صحة وسَعَة استمر على عبادته، وإن حصل له ابتلاء بمكروه وشدة عزا شؤم ذلك إلى دينه، فرجع عنه كمن ينقلب على وجهه بعد استقامة، فهو بذلك قد خسر الدنيا؛ إذ لا يغيِّر كفرُه ما قُدِّر له في دنياه، وخسر الآخرة بدخوله النار، وذلك خسران بيِّن واضح. يعبد ذلك الخاسر من دون الله ما لا يضره إن تركه، ولا ينفعه إذا عبده، ذلك هو الضلال البعيد عن الحق. يدعو مَن ضررُه المحقق أقرب من نفعه، قبح ذلك المعبود نصيرًا، وقبح عشيرًا.",
    "sentences": [
-    "اور لوگوں میں سے کچھ ہیں جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتے ہیں، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتے ہیں، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛",
+    "اور لوگوں میں سے کوئی ایسا ہے جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتا ہے، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتا ہے، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور وہ اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛",
     "کیونکہ اس کا کفر اس کے لیے اس کی دنیا میں مقرر کردہ چیز کو نہیں بدلتا، اور آگ میں داخل ہو کر آخرت کھو دی، اور یہ واضح کھلا خسارہ ہے۔",
     "وہ خسارے والا اللہ کے سوا اس کی عبادت کرتا ہے جو اسے چھوڑ دے تو اسے نقصان نہیں دیتا اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔",
     "وہ اسے پکارتا ہے جس کا یقینی نقصان اس کے نفع سے زیادہ قریب ہے، کتنا برا ہے وہ معبود مددگار ہو کر، اور کتنا برا ہے ساتھی ہو کر۔"
    ],
-   "text": "اور لوگوں میں سے کچھ ہیں جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتے ہیں، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتے ہیں، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛ کیونکہ اس کا کفر اس کے لیے اس کی دنیا میں مقرر کردہ چیز کو نہیں بدلتا، اور آگ میں داخل ہو کر آخرت کھو دی، اور یہ واضح کھلا خسارہ ہے۔ وہ خسارے والا اللہ کے سوا اس کی عبادت کرتا ہے جو اسے چھوڑ دے تو اسے نقصان نہیں دیتا اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔ وہ اسے پکارتا ہے جس کا یقینی نقصان اس کے نفع سے زیادہ قریب ہے، کتنا برا ہے وہ معبود مددگار ہو کر، اور کتنا برا ہے ساتھی ہو کر۔",
+   "text": "اور لوگوں میں سے کوئی ایسا ہے جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتا ہے، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتا ہے، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور وہ اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛ کیونکہ اس کا کفر اس کے لیے اس کی دنیا میں مقرر کردہ چیز کو نہیں بدلتا، اور آگ میں داخل ہو کر آخرت کھو دی، اور یہ واضح کھلا خسارہ ہے۔ وہ خسارے والا اللہ کے سوا اس کی عبادت کرتا ہے جو اسے چھوڑ دے تو اسے نقصان نہیں دیتا اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔ وہ اسے پکارتا ہے جس کا یقینی نقصان اس کے نفع سے زیادہ قریب ہے، کتنا برا ہے وہ معبود مددگار ہو کر، اور کتنا برا ہے ساتھی ہو کر۔",
    "backSentences": [
-    "Among people are those who enter Islam with weakness and doubt, so they worship Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world;",
+    "Among people is one who enters Islam with weakness and doubt, so he worships Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and he ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world;",
     "for his disbelief does not change what was decreed for him in his worldly life, and he lost the Hereafter by entering the Fire, and that is a clear, evident loss.",
     "That loser worships besides Allah what does not harm him if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth.",
     "He calls on one whose sure harm is nearer than his benefit; how evil is that object of worship as a helper, and how evil as a companion."
    ],
-   "backTranslation": "Among people are those who enter Islam with weakness and doubt, so they worship Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world; for his disbelief does not change what was decreed for him in his worldly life, and he lost the Hereafter by entering the Fire, and that is a clear, evident loss. That loser worships besides Allah what does not harm him if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth. He calls on one whose sure harm is nearer than his benefit; how evil is that object of worship as a helper, and how evil as a companion.",
+   "backTranslation": "Among people is one who enters Islam with weakness and doubt, so he worships Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and he ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world; for his disbelief does not change what was decreed for him in his worldly life, and he lost the Hereafter by entering the Fire, and that is a clear, evident loss. That loser worships besides Allah what does not harm him if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth. He calls on one whose sure harm is nearer than his benefit; how evil is that object of worship as a helper, and how evil as a companion.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -2753,10 +2753,10 @@
    "id": "quran:22:20",
    "ar": "هذان فريقان اختلفوا في ربهم: أهل الإيمان وأهل الكفر، كل يدَّعي أنه محقٌّ، فالذين كفروا يحيط بهم العذاب في هيئة ثياب جُعلت لهم من نار يَلْبَسونها، فتشوي أجسادهم، ويُصبُّ على رؤوسهم الماء المتناهي في حره، ويَنزِل إلى أجوافهم فيذيب ما فيها، حتى ينفُذ إلى جلودهم فيشويها فتسقط، وتضربهم الملائكة على رؤوسهم بمطارق من حديد. كلما حاولوا الخروج من النار -لشدة غمِّهم وكربهم- أعيدوا للعذاب فيها، وقيل لهم: ذوقوا عذاب النار المحرق.",
    "sentences": [
-    "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر اتنا گرم پانی انتہا کو پہنچی ہوئی گرمی کے ساتھ انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔",
+    "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔",
     "جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔"
    ],
-   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر اتنا گرم پانی انتہا کو پہنچی ہوئی گرمی کے ساتھ انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔",
+   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔",
    "backSentences": [
     "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces.",
     "Whenever they try to leave the Fire, from their intense distress and anguish, they will be returned to the punishment in it, and it will be said to them: taste the punishment of the burning Fire."
@@ -2777,10 +2777,10 @@
    "id": "quran:22:21",
    "ar": "هذان فريقان اختلفوا في ربهم: أهل الإيمان وأهل الكفر، كل يدَّعي أنه محقٌّ، فالذين كفروا يحيط بهم العذاب في هيئة ثياب جُعلت لهم من نار يَلْبَسونها، فتشوي أجسادهم، ويُصبُّ على رؤوسهم الماء المتناهي في حره، ويَنزِل إلى أجوافهم فيذيب ما فيها، حتى ينفُذ إلى جلودهم فيشويها فتسقط، وتضربهم الملائكة على رؤوسهم بمطارق من حديد. كلما حاولوا الخروج من النار -لشدة غمِّهم وكربهم- أعيدوا للعذاب فيها، وقيل لهم: ذوقوا عذاب النار المحرق.",
    "sentences": [
-    "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر اتنا گرم پانی انتہا کو پہنچی ہوئی گرمی کے ساتھ انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔",
+    "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔",
     "جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔"
    ],
-   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر اتنا گرم پانی انتہا کو پہنچی ہوئی گرمی کے ساتھ انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔",
+   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔",
    "backSentences": [
     "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces.",
     "Whenever they try to leave the Fire, from their intense distress and anguish, they will be returned to the punishment in it, and it will be said to them: taste the punishment of the burning Fire."
@@ -2821,17 +2821,17 @@
    "id": "quran:22:37",
    "ar": "لن ينال اللهَ مِن لحوم هذه الذبائح ولا من دمائها شيء، ولكن يناله الإخلاص فيها، وأن يكون القصد بها وجه الله وحده، كذلك ذللها لكم -أيها المتقربون-؛ لتعظموا الله، وتشكروا له على ما هداكم من الحق، فإنه أهلٌ لذلك. وبشِّر- أيها النبي- المحسنين بعبادة الله وحده والمحسنين إلى خلقه بكل خير وفلاح.",
    "sentences": [
-    "اللہ تک ان قربانیوں کے گوشت اور ان کے خون میں سے کچھ نہیں پہنچتا، لیکن اس تک اس میں اخلاص پہنچتا ہے اور یہ کہ اس سے مقصد اکیلے اللہ کی رضا ہو، اسی طرح اس نے انہیں تمہارے لیے مسخر کیا، اے قربت چاہنے والو؛",
+    "اللہ تک ان قربانیوں کے گوشت اور ان کے خون میں سے کچھ نہیں پہنچتا، لیکن اس تک اس میں اخلاص پہنچتا ہے اور یہ کہ اس سے مقصد صرف اللہ کا چہرہ ہو، اسی طرح اس نے انہیں تمہارے لیے مسخر کیا، اے قربت چاہنے والو؛",
     "تاکہ تم اللہ کی بڑائی بیان کرو اور اس پر اس کا شکر ادا کرو کہ اس نے تمہیں حق کی ہدایت دی، کیونکہ وہ اس کا اہل ہے۔",
-    "اور اے نبی، بشارت دیں ان نیکی کرنے والوں کو جو اکیلے اللہ کی عبادت میں احسان کرتے ہیں اور اس کی مخلوق کے ساتھ ہر بھلائی اور فلاح کے ساتھ احسان کرتے ہیں۔"
+    "اور اے نبی، ان نیکی کرنے والوں کو جو اکیلے اللہ کی عبادت میں احسان کرتے ہیں اور اس کی مخلوق کے ساتھ احسان کرتے ہیں ہر بھلائی اور فلاح کی بشارت دیں۔"
    ],
-   "text": "اللہ تک ان قربانیوں کے گوشت اور ان کے خون میں سے کچھ نہیں پہنچتا، لیکن اس تک اس میں اخلاص پہنچتا ہے اور یہ کہ اس سے مقصد اکیلے اللہ کی رضا ہو، اسی طرح اس نے انہیں تمہارے لیے مسخر کیا، اے قربت چاہنے والو؛ تاکہ تم اللہ کی بڑائی بیان کرو اور اس پر اس کا شکر ادا کرو کہ اس نے تمہیں حق کی ہدایت دی، کیونکہ وہ اس کا اہل ہے۔ اور اے نبی، بشارت دیں ان نیکی کرنے والوں کو جو اکیلے اللہ کی عبادت میں احسان کرتے ہیں اور اس کی مخلوق کے ساتھ ہر بھلائی اور فلاح کے ساتھ احسان کرتے ہیں۔",
+   "text": "اللہ تک ان قربانیوں کے گوشت اور ان کے خون میں سے کچھ نہیں پہنچتا، لیکن اس تک اس میں اخلاص پہنچتا ہے اور یہ کہ اس سے مقصد صرف اللہ کا چہرہ ہو، اسی طرح اس نے انہیں تمہارے لیے مسخر کیا، اے قربت چاہنے والو؛ تاکہ تم اللہ کی بڑائی بیان کرو اور اس پر اس کا شکر ادا کرو کہ اس نے تمہیں حق کی ہدایت دی، کیونکہ وہ اس کا اہل ہے۔ اور اے نبی، ان نیکی کرنے والوں کو جو اکیلے اللہ کی عبادت میں احسان کرتے ہیں اور اس کی مخلوق کے ساتھ احسان کرتے ہیں ہر بھلائی اور فلاح کی بشارت دیں۔",
    "backSentences": [
-    "Nothing of the flesh of these sacrifices or their blood reaches Allah, but sincerity in them reaches Him, and that the aim by them be Allah's countenance alone; thus He subjected them to you, O you who seek nearness;",
+    "Nothing of the flesh of these sacrifices or their blood reaches Allah, but sincerity in them reaches Him, and that the aim by them be Allah's Face alone; thus He subjected them to you, O you who seek nearness;",
     "so that you glorify Allah and thank Him for guiding you to the truth, for He is deserving of that.",
-    "And give glad tidings, O Prophet, to those who do good in worshipping Allah alone and do good to His creation with every good and success."
+    "And, O Prophet, give glad tidings of every good and success to those who do good in worshipping Allah alone and do good to His creation."
    ],
-   "backTranslation": "Nothing of the flesh of these sacrifices or their blood reaches Allah, but sincerity in them reaches Him, and that the aim by them be Allah's countenance alone; thus He subjected them to you, O you who seek nearness; so that you glorify Allah and thank Him for guiding you to the truth, for He is deserving of that. And give glad tidings, O Prophet, to those who do good in worshipping Allah alone and do good to His creation with every good and success.",
+   "backTranslation": "Nothing of the flesh of these sacrifices or their blood reaches Allah, but sincerity in them reaches Him, and that the aim by them be Allah's Face alone; thus He subjected them to you, O you who seek nearness; so that you glorify Allah and thank Him for guiding you to the truth, for He is deserving of that. And, O Prophet, give glad tidings of every good and success to those who do good in worshipping Allah alone and do good to His creation.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
@@ -5439,13 +5439,13 @@
    "id": "quran:26:136",
    "ar": "قالوا له: يستوي عندنا تذكيرك وتخويفك لنا وتركه، فلن نؤمن لك.",
    "sentences": [
-    "انہوں نے اس سے کہا: ہمارے نزدیک تیرا ہمیں نصیحت کرنا اور ڈرانا اور اسے چھوڑ دینا برابر ہے، ہم تجھ پر ہرگز ایمان نہیں لائیں گے۔"
+    "انہوں نے ان سے کہا: ہمارے نزدیک تیرا ہمیں نصیحت کرنا اور ڈرانا اور اسے چھوڑ دینا برابر ہے، ہم تجھ پر ہرگز ایمان نہیں لائیں گے۔"
    ],
-   "text": "انہوں نے اس سے کہا: ہمارے نزدیک تیرا ہمیں نصیحت کرنا اور ڈرانا اور اسے چھوڑ دینا برابر ہے، ہم تجھ پر ہرگز ایمان نہیں لائیں گے۔",
+   "text": "انہوں نے ان سے کہا: ہمارے نزدیک تیرا ہمیں نصیحت کرنا اور ڈرانا اور اسے چھوڑ دینا برابر ہے، ہم تجھ پر ہرگز ایمان نہیں لائیں گے۔",
    "backSentences": [
-    "They said to him: your reminding and warning us and leaving it are the same to us; we will never believe in you."
+    "They said to them: your reminding and warning us and leaving it are the same to us; we will never believe in you."
    ],
-   "backTranslation": "They said to him: your reminding and warning us and leaving it are the same to us; we will never believe in you.",
+   "backTranslation": "They said to them: your reminding and warning us and leaving it are the same to us; we will never believe in you.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5456,17 +5456,17 @@
    "id": "quran:26:140",
    "ar": "فاستمَرُّوا على تكذيبه، فأهلكهم الله بريح باردة شديدة. إن في ذلك الإهلاك لَعبرة لمن بعدهم، وما كان أكثر الذين سمعوا قصتهم مؤمنين بك. وإن ربك لهو العزيز الغالب على ما يريده من إهلاك المكذبين، الرحيم بالمؤمنين.",
    "sentences": [
-    "وہ اس کو جھٹلانے پر قائم رہے، تو اللہ نے انہیں سخت ٹھنڈی ہوا سے ہلاک کر دیا۔",
+    "وہ ان کو جھٹلانے پر قائم رہے، تو اللہ نے انہیں سخت ٹھنڈی ہوا سے ہلاک کر دیا۔",
     "اس ہلاکت میں ان کے بعد والوں کے لیے ضرور عبرت ہے، اور ان میں سے جنہوں نے ان کا قصہ سنا ان کی اکثریت آپ پر ایمان لانے والی نہ تھی۔",
     "اور بے شک آپ کا رب ہی غالب ہے، جھٹلانے والوں کو ہلاک کرنے میں جو وہ چاہے اس پر قابو رکھنے والا، مومنوں پر رحم کرنے والا ہے۔"
    ],
-   "text": "وہ اس کو جھٹلانے پر قائم رہے، تو اللہ نے انہیں سخت ٹھنڈی ہوا سے ہلاک کر دیا۔ اس ہلاکت میں ان کے بعد والوں کے لیے ضرور عبرت ہے، اور ان میں سے جنہوں نے ان کا قصہ سنا ان کی اکثریت آپ پر ایمان لانے والی نہ تھی۔ اور بے شک آپ کا رب ہی غالب ہے، جھٹلانے والوں کو ہلاک کرنے میں جو وہ چاہے اس پر قابو رکھنے والا، مومنوں پر رحم کرنے والا ہے۔",
+   "text": "وہ ان کو جھٹلانے پر قائم رہے، تو اللہ نے انہیں سخت ٹھنڈی ہوا سے ہلاک کر دیا۔ اس ہلاکت میں ان کے بعد والوں کے لیے ضرور عبرت ہے، اور ان میں سے جنہوں نے ان کا قصہ سنا ان کی اکثریت آپ پر ایمان لانے والی نہ تھی۔ اور بے شک آپ کا رب ہی غالب ہے، جھٹلانے والوں کو ہلاک کرنے میں جو وہ چاہے اس پر قابو رکھنے والا، مومنوں پر رحم کرنے والا ہے۔",
    "backSentences": [
-    "They persisted in denying him, so Allah destroyed them with a fierce cold wind.",
+    "They persisted in denying them, so Allah destroyed them with a fierce cold wind.",
     "In that destruction there is surely a lesson for those after them, and most of those who heard their story did not believe in you.",
     "And your Lord is the Almighty, who prevails over what He wills of destroying the deniers, the Merciful to the believers."
    ],
-   "backTranslation": "They persisted in denying him, so Allah destroyed them with a fierce cold wind. In that destruction there is surely a lesson for those after them, and most of those who heard their story did not believe in you. And your Lord is the Almighty, who prevails over what He wills of destroying the deniers, the Merciful to the believers.",
+   "backTranslation": "They persisted in denying them, so Allah destroyed them with a fierce cold wind. In that destruction there is surely a lesson for those after them, and most of those who heard their story did not believe in you. And your Lord is the Almighty, who prevails over what He wills of destroying the deniers, the Merciful to the believers.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -5482,16 +5482,16 @@
    "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
    "sentences": [
     "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟",
-    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
+    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
     "اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔"
    ],
-   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
+   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
    "backSentences": [
     "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship?",
-    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to.",
+    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to.",
     "And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds."
    ],
-   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
+   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -5506,16 +5506,16 @@
    "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
    "sentences": [
     "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟",
-    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
+    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
     "اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔"
    ],
-   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
+   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
    "backSentences": [
     "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship?",
-    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to.",
+    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to.",
     "And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds."
    ],
-   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
+   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -5530,16 +5530,16 @@
    "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
    "sentences": [
     "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟",
-    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
+    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
     "اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔"
    ],
-   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
+   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
    "backSentences": [
     "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship?",
-    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to.",
+    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to.",
     "And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds."
    ],
-   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
+   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -5554,16 +5554,16 @@
    "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
    "sentences": [
     "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟",
-    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
+    "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
     "اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔"
    ],
-   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اس تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
+   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
    "backSentences": [
     "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship?",
-    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to.",
+    "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to.",
     "And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds."
    ],
-   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of His, the Exalted's, punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
+   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -5685,13 +5685,13 @@
    "id": "quran:26:159",
    "ar": "وإن ربك لهو العزيز القاهر المنتقم من أعدائه المكذبين، الرحيم بمن آمن من خلقه.",
    "sentences": [
-    "اور بے شک آپ کا رب ہی غالب، اپنے جھٹلانے والے دشمنوں کو سزا دینے والا ہے، اپنی مخلوق میں سے ایمان لانے والوں پر رحم کرنے والا ہے۔"
+    "اور بے شک آپ کا رب ہی غالب، قاہر، اپنے جھٹلانے والے دشمنوں کو سزا دینے والا ہے، اپنی مخلوق میں سے ایمان لانے والوں پر رحم کرنے والا ہے۔"
    ],
-   "text": "اور بے شک آپ کا رب ہی غالب، اپنے جھٹلانے والے دشمنوں کو سزا دینے والا ہے، اپنی مخلوق میں سے ایمان لانے والوں پر رحم کرنے والا ہے۔",
+   "text": "اور بے شک آپ کا رب ہی غالب، قاہر، اپنے جھٹلانے والے دشمنوں کو سزا دینے والا ہے، اپنی مخلوق میں سے ایمان لانے والوں پر رحم کرنے والا ہے۔",
    "backSentences": [
-    "And your Lord is the Almighty, the Subduer, who punishes His denying enemies, the Merciful to those of His creation who believe."
+    "And your Lord is the Almighty, the Overpowering, who punishes His denying enemies, the Merciful to those of His creation who believe."
    ],
-   "backTranslation": "And your Lord is the Almighty, the Subduer, who punishes His denying enemies, the Merciful to those of His creation who believe.",
+   "backTranslation": "And your Lord is the Almighty, the Overpowering, who punishes His denying enemies, the Merciful to those of His creation who believe.",
    "glossaryTerms": [
     "m.rabb"
    ],
@@ -6623,9 +6623,9 @@
    "id": "quran:27:30",
    "ar": "ثم بيَّنت ما فيه فقالت: إنه من سليمان، وإنه مفتتح بـ \"بسم الله الرحمن الرحيم\" ألا تتكبروا ولا تتعاظموا عما دعوتكم إليه، وأقْبِلوا إليَّ منقادين لله بالوحدانية والطاعة مسلمين له.",
    "sentences": [
-    "پھر اس نے اس میں جو کچھ تھا بیان کیا، تو کہا: یہ سلیمان کی طرف سے ہے، اور اس کا آغاز «بسم اللہ الرحمن الرحیم» سے ہے، کہ تم تکبر نہ کرو اور جس کی طرف میں نے تمہیں بلایا اس سے بڑائی نہ دکھاؤ، اور اللہ کے لیے وحدانیت اور اطاعت کے ساتھ فرماں بردار ہو کر اور اس کے مسلم بن کر میرے پاس آؤ۔"
+    "پھر اس نے اس میں جو کچھ تھا بیان کیا، تو کہا: یہ سلیمان کی طرف سے ہے، اور اس کا آغاز (بسم اللہ الرحمن الرحیم) سے ہے، کہ تم تکبر نہ کرو اور جس کی طرف میں نے تمہیں بلایا اس سے بڑائی نہ دکھاؤ، اور اللہ کے لیے وحدانیت اور اطاعت کے ساتھ فرماں بردار ہو کر اور اس کے مسلم بن کر میرے پاس آؤ۔"
    ],
-   "text": "پھر اس نے اس میں جو کچھ تھا بیان کیا، تو کہا: یہ سلیمان کی طرف سے ہے، اور اس کا آغاز «بسم اللہ الرحمن الرحیم» سے ہے، کہ تم تکبر نہ کرو اور جس کی طرف میں نے تمہیں بلایا اس سے بڑائی نہ دکھاؤ، اور اللہ کے لیے وحدانیت اور اطاعت کے ساتھ فرماں بردار ہو کر اور اس کے مسلم بن کر میرے پاس آؤ۔",
+   "text": "پھر اس نے اس میں جو کچھ تھا بیان کیا، تو کہا: یہ سلیمان کی طرف سے ہے، اور اس کا آغاز (بسم اللہ الرحمن الرحیم) سے ہے، کہ تم تکبر نہ کرو اور جس کی طرف میں نے تمہیں بلایا اس سے بڑائی نہ دکھاؤ، اور اللہ کے لیے وحدانیت اور اطاعت کے ساتھ فرماں بردار ہو کر اور اس کے مسلم بن کر میرے پاس آؤ۔",
    "backSentences": [
     "Then she explained what was in it and said: it is from Sulaiman, and it opens with \"In the name of Allah, the Most Gracious, the Most Merciful\"; that you be not arrogant and not exalt yourselves above what I called you to, and come to me submissive to Allah in oneness and obedience, as Muslims to Him."
    ],
@@ -6678,9 +6678,9 @@
    "sentences": [
     "تو یہ ان کے گھر ہیں جو خالی ہیں، ان میں ان میں سے کوئی نہیں، اللہ نے انہیں ہلاک کر دیا؛",
     "ان کے شرک کے ذریعے اپنے آپ پر ظلم کرنے اور اپنے نبی کو جھٹلانے کی وجہ سے۔",
-    "اس تباہی اور ہلاکت میں ان لوگوں کے لیے ضرور نصیحت ہے جو جانتے ہیں کہ ہم نے ان کے ساتھ کیا کیا، اور یہی ہمارا طریقہ ہے ان کے بارے میں جو رسولوں کو جھٹلاتا ہے۔"
+    "اس تباہی اور ہلاکت میں ان لوگوں کے لیے ضرور نصیحت ہے جو جانتے ہیں کہ ہم نے ان کے ساتھ کیا کیا، اور یہی ہمارا طریقہ ہے ان کے بارے میں جو رسولوں کو جھٹلاتے ہیں۔"
    ],
-   "text": "تو یہ ان کے گھر ہیں جو خالی ہیں، ان میں ان میں سے کوئی نہیں، اللہ نے انہیں ہلاک کر دیا؛ ان کے شرک کے ذریعے اپنے آپ پر ظلم کرنے اور اپنے نبی کو جھٹلانے کی وجہ سے۔ اس تباہی اور ہلاکت میں ان لوگوں کے لیے ضرور نصیحت ہے جو جانتے ہیں کہ ہم نے ان کے ساتھ کیا کیا، اور یہی ہمارا طریقہ ہے ان کے بارے میں جو رسولوں کو جھٹلاتا ہے۔",
+   "text": "تو یہ ان کے گھر ہیں جو خالی ہیں، ان میں ان میں سے کوئی نہیں، اللہ نے انہیں ہلاک کر دیا؛ ان کے شرک کے ذریعے اپنے آپ پر ظلم کرنے اور اپنے نبی کو جھٹلانے کی وجہ سے۔ اس تباہی اور ہلاکت میں ان لوگوں کے لیے ضرور نصیحت ہے جو جانتے ہیں کہ ہم نے ان کے ساتھ کیا کیا، اور یہی ہمارا طریقہ ہے ان کے بارے میں جو رسولوں کو جھٹلاتے ہیں۔",
    "backSentences": [
     "These are their dwellings, empty, with none of them in them; Allah destroyed them;",
     "because of their wronging themselves by shirk and denying their prophet.",
