@@ -4742,13 +4742,13 @@
    "id": "quran:23:28",
    "ar": "فإذا علوت السفينة مستقرًا عليها أنت ومن معك آمنين من الغرق، فقل: الحمد لله الذي نجَّانا من القوم الكافرين.",
    "sentences": [
-    "Quando tiveres subido ao barco, instalado nele, tu e os que estão contigo, a salvo do afogamento, diz: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
+    "Quando tiveres subido ao barco, instalado nele, tu e os que estão contigo, a salvo do afogamento, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
    ],
-   "text": "Quando tiveres subido ao barco, instalado nele, tu e os que estão contigo, a salvo do afogamento, diz: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
+   "text": "Quando tiveres subido ao barco, instalado nele, tu e os que estão contigo, a salvo do afogamento, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
    "backSentences": [
-    "When you have boarded the boat, settled in it, you and those with you, safe from drowning, say: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
+    "When you have boarded the boat, settled in it, you and those with you, safe from drowning, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
    ],
-   "backTranslation": "When you have boarded the boat, settled in it, you and those with you, safe from drowning, say: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
+   "backTranslation": "When you have boarded the boat, settled in it, you and those with you, safe from drowning, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
    "glossaryTerms": [],
    "termExceptions": {
     "m.kuffar": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
@@ -4757,6 +4757,10 @@
     {
      "ref": "23:28",
      "ar": "الحمد لله الذي نجَّانا من القوم"
+    },
+    {
+     "ref": "23:28",
+     "ar": "فقل: الحمد لله الذي نجَّانا من القوم"
     }
    ],
    "mark": "machine",
@@ -7464,17 +7468,17 @@
    "id": "quran:25:20",
    "ar": "وما أرسلنا قبلك - أيها الرسول - أحدًا مِن رسلنا إلا كانوا بشرًا، يأكلون الطعام، ويمشون في الأسواق. وجعلنا بعضكم- أيها الناس- لبعض ابتلاء واختبارًا بالهدى والضلال، والغنى والفقر، والصحة والمرض، هل تصبرون، فتقوموا بما أوجبه الله عليكم، وتشكروا له، فيثيبكم مولاكم، أو لا تصبرون فتستحقوا العقوبة؟ وكان ربك - أيها الرسول - بصيرًا بمن يجزع أو يصبر، وبمن يكفر أو يشكر.",
    "sentences": [
-    "E não enviámos antes de ti, ó Mensageiro, nenhum dos Nossos Mensageiros que não fosse um ser humano, que come comida e anda pelos mercados.",
-    "E fizemos de uns de vós, ó pessoas, para os outros uma provação e um teste, com orientação e extravio, riqueza e pobreza, saúde e doença: sois pacientes, de modo a cumprirdes o que Allah vos impôs e a agradecerdes-Lhe, para que o vosso Protetor vos recompense, ou não sois pacientes, de modo a merecerdes o castigo?",
+    "E não enviámos antes de ti, ó Mensageiro, nenhum dos Nossos Mensageiros que não fosse um ser humano, que come (at-ta'ama wa-yamshuna fi l-aswaqi).",
+    "(wa-ja'alna ba'dakum) – ó pessoas – para os outros uma provação e um teste, com orientação e extravio, riqueza e pobreza, saúde e doença: sois pacientes, de modo a cumprirdes o que Allah vos impôs e a agradecerdes-Lhe, para que o vosso Protetor vos recompense, ou não sois pacientes, de modo a merecerdes o castigo?",
     "E o teu Senhor, ó Mensageiro, vê bem quem se impacienta ou é paciente, e quem é ingrato ou agradece."
    ],
-   "text": "E não enviámos antes de ti, ó Mensageiro, nenhum dos Nossos Mensageiros que não fosse um ser humano, que come comida e anda pelos mercados. E fizemos de uns de vós, ó pessoas, para os outros uma provação e um teste, com orientação e extravio, riqueza e pobreza, saúde e doença: sois pacientes, de modo a cumprirdes o que Allah vos impôs e a agradecerdes-Lhe, para que o vosso Protetor vos recompense, ou não sois pacientes, de modo a merecerdes o castigo? E o teu Senhor, ó Mensageiro, vê bem quem se impacienta ou é paciente, e quem é ingrato ou agradece.",
+   "text": "E não enviámos antes de ti, ó Mensageiro, nenhum dos Nossos Mensageiros que não fosse um ser humano, que come (at-ta'ama wa-yamshuna fi l-aswaqi). (wa-ja'alna ba'dakum) – ó pessoas – para os outros uma provação e um teste, com orientação e extravio, riqueza e pobreza, saúde e doença: sois pacientes, de modo a cumprirdes o que Allah vos impôs e a agradecerdes-Lhe, para que o vosso Protetor vos recompense, ou não sois pacientes, de modo a merecerdes o castigo? E o teu Senhor, ó Mensageiro, vê bem quem se impacienta ou é paciente, e quem é ingrato ou agradece.",
    "backSentences": [
-    "And We did not send before you, O Messenger, any of Our Messengers who was not a human being, who eats food and walks in the markets.",
-    "And We made some of you, O people, for others a trial and a test, with guidance and error, wealth and poverty, health and illness: are you patient, so as to fulfil what Allah imposed on you and to thank Him, so that your Protector rewards you, or are you not patient, so as to deserve the punishment?",
+    "And We did not send before you, O Messenger, any of Our Messengers who was not a human being, who eats (at-ta'ama wa-yamshuna fi l-aswaqi).",
+    "(wa-ja'alna ba'dakum) – O people – for others a trial and a test, with guidance and error, wealth and poverty, health and illness: are you patient, so as to fulfil what Allah imposed on you and to thank Him, so that your Protector rewards you, or are you not patient, so as to deserve the punishment?",
     "And your Lord, O Messenger, sees well who is impatient or patient, and who is ungrateful or thanks."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, any of Our Messengers who was not a human being, who eats food and walks in the markets. And We made some of you, O people, for others a trial and a test, with guidance and error, wealth and poverty, health and illness: are you patient, so as to fulfil what Allah imposed on you and to thank Him, so that your Protector rewards you, or are you not patient, so as to deserve the punishment? And your Lord, O Messenger, sees well who is impatient or patient, and who is ungrateful or thanks.",
+   "backTranslation": "And We did not send before you, O Messenger, any of Our Messengers who was not a human being, who eats (at-ta'ama wa-yamshuna fi l-aswaqi). (wa-ja'alna ba'dakum) – O people – for others a trial and a test, with guidance and error, wealth and poverty, health and illness: are you patient, so as to fulfil what Allah imposed on you and to thank Him, so that your Protector rewards you, or are you not patient, so as to deserve the punishment? And your Lord, O Messenger, sees well who is impatient or patient, and who is ungrateful or thanks.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
@@ -7484,7 +7488,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "25:20",
+     "ar": "الطعام، ويمشون في الأسواق"
+    },
+    {
+     "ref": "25:20",
+     "ar": "وجعلنا بعضكم"
+    }
+   ]
   },
   {
    "id": "quran:25:21",

@@ -7415,13 +7415,13 @@
    "id": "quran:23:28",
    "ar": "فإذا علوت السفينة مستقرًا عليها أنت ومن معك آمنين من الغرق، فقل: الحمد لله الذي نجَّانا من القوم الكافرين.",
    "sentences": [
-    "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, so sprich: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
+    "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
    ],
-   "text": "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, so sprich: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
+   "text": "Wenn du dann auf dem Schiff aufgestiegen bist, fest darauf, du und die, die bei dir sind, sicher vor dem Ertrinken, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
    "backSentences": [
-    "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, then say: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
+    "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin)."
    ],
-   "backTranslation": "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, then say: (al-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
+   "backTranslation": "When you have then ascended the ship, settled upon it, you and those with you, safe from drowning, (fa-quli l-hamdu li-llahi lladhi najjana mina l-qawmi l-kafirin).",
    "glossaryTerms": [],
    "termExceptions": {
     "m.kuffar": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
@@ -7430,6 +7430,10 @@
     {
      "ref": "23:28",
      "ar": "الحمد لله الذي نجَّانا من القوم"
+    },
+    {
+     "ref": "23:28",
+     "ar": "فقل: الحمد لله الذي نجَّانا من القوم"
     }
    ],
    "mark": "machine",
@@ -9857,15 +9861,15 @@
    "id": "quran:24:30",
    "ar": "قل - أيها النبي - للمؤمنين يَغُضُّوا مِن أبصارهم عمَّا لا يحلُّ لهم من النساء والعورات، ويحفظوا فروجهم عمَّا حَرَّم الله من الزنى واللواط، وكشف العورات، ونحو ذلك، ذلك أطهر لهم. إن الله خبير بما يصنعون فيما يأمرهم به وينهاهم عنه.",
    "sentences": [
-    "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner für sie.",
-    "Gewiss ist Allah kundig dessen, was sie in dem tun, was Er ihnen befiehlt und verbietet."
+    "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner (lahum).",
+    "(inna llaha khabirun bi-ma yasna'un) in dem, was Er ihnen befiehlt und verbietet."
    ],
-   "text": "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner für sie. Gewiss ist Allah kundig dessen, was sie in dem tun, was Er ihnen befiehlt und verbietet.",
+   "text": "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner (lahum). (inna llaha khabirun bi-ma yasna'un) in dem, was Er ihnen befiehlt und verbietet.",
    "backSentences": [
-    "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer for them.",
-    "Surely Allah is aware of what they do in what He commands and forbids them."
+    "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer (lahum).",
+    "(inna llaha khabirun bi-ma yasna'un) in what He commands and forbids them."
    ],
-   "backTranslation": "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer for them. Surely Allah is aware of what they do in what He commands and forbids them.",
+   "backTranslation": "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer (lahum). (inna llaha khabirun bi-ma yasna'un) in what He commands and forbids them.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -9874,7 +9878,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "24:30",
+     "ar": "لهم"
+    },
+    {
+     "ref": "24:30",
+     "ar": "إن الله خبير بما يصنعون"
+    }
+   ]
   },
   {
    "id": "quran:24:31",
@@ -11100,17 +11114,17 @@
    "id": "quran:25:20",
    "ar": "وما أرسلنا قبلك - أيها الرسول - أحدًا مِن رسلنا إلا كانوا بشرًا، يأكلون الطعام، ويمشون في الأسواق. وجعلنا بعضكم- أيها الناس- لبعض ابتلاء واختبارًا بالهدى والضلال، والغنى والفقر، والصحة والمرض، هل تصبرون، فتقوموا بما أوجبه الله عليكم، وتشكروا له، فيثيبكم مولاكم، أو لا تصبرون فتستحقوا العقوبة؟ وكان ربك - أيها الرسول - بصيرًا بمن يجزع أو يصبر، وبمن يكفر أو يشكر.",
    "sentences": [
-    "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der Speise isst und auf den Märkten geht.",
-    "Und Wir haben die einen von euch, ihr Menschen, für die anderen zur Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient?",
+    "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der isst (at-ta'ama wa-yamshuna fi l-aswaqi).",
+    "(wa-ja'alna ba'dakum) – ihr Menschen – für die anderen zur Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient?",
     "Und dein Herr, o Gesandter, ist sehend darüber, wer ungeduldig ist oder geduldig, und wer undankbar ist oder dankt."
    ],
-   "text": "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der Speise isst und auf den Märkten geht. Und Wir haben die einen von euch, ihr Menschen, für die anderen zur Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient? Und dein Herr, o Gesandter, ist sehend darüber, wer ungeduldig ist oder geduldig, und wer undankbar ist oder dankt.",
+   "text": "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der isst (at-ta'ama wa-yamshuna fi l-aswaqi). (wa-ja'alna ba'dakum) – ihr Menschen – für die anderen zur Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient? Und dein Herr, o Gesandter, ist sehend darüber, wer ungeduldig ist oder geduldig, und wer undankbar ist oder dankt.",
    "backSentences": [
-    "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats food and walks in the markets.",
-    "And We made some of you, O people, a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment?",
+    "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats (at-ta'ama wa-yamshuna fi l-aswaqi).",
+    "(wa-ja'alna ba'dakum) – O people – a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment?",
     "And your Lord, O Messenger, is seeing of who is impatient or patient, and who is ungrateful or thankful."
    ],
-   "backTranslation": "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats food and walks in the markets. And We made some of you, O people, a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment? And your Lord, O Messenger, is seeing of who is impatient or patient, and who is ungrateful or thankful.",
+   "backTranslation": "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats (at-ta'ama wa-yamshuna fi l-aswaqi). (wa-ja'alna ba'dakum) – O people – a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment? And your Lord, O Messenger, is seeing of who is impatient or patient, and who is ungrateful or thankful.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
@@ -11120,7 +11134,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "25:20",
+     "ar": "الطعام، ويمشون في الأسواق"
+    },
+    {
+     "ref": "25:20",
+     "ar": "وجعلنا بعضكم"
+    }
+   ]
   },
   {
    "id": "quran:25:21",
@@ -21216,16 +21240,16 @@
    "ar": "فلما جاء محمد هؤلاء القوم نذيرًا لهم، قالوا: هلا أوتي هذا الذي أُرسل إلينا مثل ما أوتي موسى من معجزات حسية، وكتابٍ نزل جملة واحدة! قل -أيها الرسول- لهم: أولم يكفر اليهود بما أوتي موسى من قبل؟ قالوا: في التوراة والقرآن سحران تعاونا في سحرهما، وقالوا: نحن بكل منهما كافرون.",
    "sentences": [
     "Als nun Muhammad zu diesen Leuten als Warner kam, sagten sie: Wäre doch diesem, der zu uns gesandt wurde, das Gleiche gegeben worden wie Musa an sinnlich wahrnehmbaren Wundern und an einem Buch, das auf einmal herabkam.",
-    "Sprich, o Gesandter, zu ihnen: Haben die Juden nicht schon früher das verleugnet, was Musa gegeben wurde?",
+    "Sprich, o Gesandter, zu ihnen: Haben die Juden nicht verleugnet (bi-ma utiya musa min qablu)?",
     "Sie sagten: In der Tora und im Koran sind zwei Zauber, die sich in ihrem Zauber gegenseitig unterstützen, und sie sagten: Wir glauben an keines von beiden."
    ],
-   "text": "Als nun Muhammad zu diesen Leuten als Warner kam, sagten sie: Wäre doch diesem, der zu uns gesandt wurde, das Gleiche gegeben worden wie Musa an sinnlich wahrnehmbaren Wundern und an einem Buch, das auf einmal herabkam. Sprich, o Gesandter, zu ihnen: Haben die Juden nicht schon früher das verleugnet, was Musa gegeben wurde? Sie sagten: In der Tora und im Koran sind zwei Zauber, die sich in ihrem Zauber gegenseitig unterstützen, und sie sagten: Wir glauben an keines von beiden.",
+   "text": "Als nun Muhammad zu diesen Leuten als Warner kam, sagten sie: Wäre doch diesem, der zu uns gesandt wurde, das Gleiche gegeben worden wie Musa an sinnlich wahrnehmbaren Wundern und an einem Buch, das auf einmal herabkam. Sprich, o Gesandter, zu ihnen: Haben die Juden nicht verleugnet (bi-ma utiya musa min qablu)? Sie sagten: In der Tora und im Koran sind zwei Zauber, die sich in ihrem Zauber gegenseitig unterstützen, und sie sagten: Wir glauben an keines von beiden.",
    "backSentences": [
     "So when Muhammad came to these people as a warner to them, they said: If only this one who was sent to us had been given the like of what Musa was given of tangible miracles and a book that came down all at once.",
-    "Say, O Messenger, to them: Did the Jews not already earlier deny what was given to Musa?",
+    "Say, O Messenger, to them: Did the Jews not deny (bi-ma utiya musa min qablu)?",
     "They said: In the Torah and the Quran are two magics that supported each other in their magic, and they said: We disbelieve in each of them."
    ],
-   "backTranslation": "So when Muhammad came to these people as a warner to them, they said: If only this one who was sent to us had been given the like of what Musa was given of tangible miracles and a book that came down all at once. Say, O Messenger, to them: Did the Jews not already earlier deny what was given to Musa? They said: In the Torah and the Quran are two magics that supported each other in their magic, and they said: We disbelieve in each of them.",
+   "backTranslation": "So when Muhammad came to these people as a warner to them, they said: If only this one who was sent to us had been given the like of what Musa was given of tangible miracles and a book that came down all at once. Say, O Messenger, to them: Did the Jews not deny (bi-ma utiya musa min qablu)? They said: In the Torah and the Quran are two magics that supported each other in their magic, and they said: We disbelieve in each of them.",
    "glossaryTerms": [
     "m.musa",
     "m.quran",
@@ -21234,7 +21258,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "28:48",
+     "ar": "بما أوتي موسى من قبل"
+    }
+   ]
   },
   {
    "id": "quran:28:49",
