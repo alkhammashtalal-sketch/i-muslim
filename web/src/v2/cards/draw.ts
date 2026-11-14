@@ -19,13 +19,14 @@
 // faces, its Latin faces, and for the ten of add-on 0072-add162 §٤ its palette and its ornament drawn by code); the ayah
 // always in the Complex's Hafs face; four shapes (the post, «قصة إنستغرام», «سناب», the square), each story its own
 // app's bands; «حجم الخط في الكروت» (the body 52, 60 or 68 px) and Urdu in Nastaliq or the kit's naskh; the seven drawn
-// from the art with a larger text frame, a panel over the art on their text cards, their cover and closing card the
-// art's own composition.
+// from the art with their cover and closing card the art's own composition, and their text cards the cover's own shape
+// grown, the ornament a band round it at its own scale (add-on 0072-add171, ./templates.ts).
 import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, layoutDeck, numberIn, SIZES, type Block, type CardOpts, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { faceUp, floorPx, inWell, leastPx, minPx, SAFE, WELL_MARGIN, type TextRole, type Well } from './legible'
 import { cardsStrings } from './strings'
 import { drawStoreQr, qrCount } from './qr'
-import { drawPanel, ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, panelShape, type IllShape, type Panel, type Rect } from './illuminated'
+import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
+import { textShape, type TextShape } from './templates'
 import { kitOf, KITS } from './styles'
 import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look } from './styles/kit'
 import { loadFamilies } from './styles/fonts'
@@ -42,11 +43,14 @@ import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 import { BOUAZZI, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
 import { sepOf } from '../daily/arabic-marks'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
-export { illShape, panelShape } from './illuminated'
+export { illShape } from './illuminated'
+export { textShape } from './templates'
 
 const NASKH = '"Amiri Arabic", "Amiri", serif'
 /** The illuminated designs' two faces, registered by loadFonts under names of their own. */
 export const HAFS = '"Cards Hafs", "Amiri Arabic", "Amiri", serif'
+/** The ayah's least size: the body's, held by the Hafs face's letters (decision 67: 64 px; ./legible.ts BODY_FACES). */
+export const AYAH_LEAST = leastPx('body', `400 10px ${HAFS}`)
 const KATIBEH = '"Cards Katibeh", "IBM Plex Sans Arabic", serif'
 // The two Noto faces first, limited to their scripts (styles/fonts-bnhi.css): a Bengali or Hindi line is not drawn
 // as boxes by system-ui on iOS 26 (add-on 0072-add58 §2); Arabic and Latin are drawn by IBM Plex Sans Arabic as before.
@@ -118,11 +122,11 @@ type Spec = {
   gap: number
   ink: (tone: Tone) => Ink
   /** The illuminated designs: the crop and the cartouche at this size (./illuminated.ts); the ayah's largest size when it
-   *  has its card alone (r3's short ayah). Its text cards' frame: the larger panel over the art (add-on 0072-add163 §٤
-   *  الوضوح 1, `panel`), and the art's own frame for the cover and the closing card (`illCover`). */
+   *  has its card alone (r3's short ayah). Its text cards' frame: the cover's own shape grown (add-on 0072-add171,
+   *  ./templates.ts, `text`), and the art's own frame for the cover and the closing card (`illCover`). */
   ill?: IllShape
   illCover?: IllShape
-  panel?: { p: Panel; r: Rect }
+  text?: TextShape
   ayahMax?: number
   /** The band of the card text may be written in, top to bottom: a story keeps out of its app's bands (SAFE), the other
    *  sizes the whole card; and the app's side band. */
@@ -194,9 +198,11 @@ export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): 
   const foot = (post: number) => (story ? safe.bottom - 30 : post)
   const chromeAt = { safe, band: 120, bandMid: 70, kit, opt, shape }
   if (isIlluminated(style)) {
-    // The text cards: the panel over the art (or «كوفي»'s page), at the sizes of the designs drawn by code; the cover
-    // and the closing card in the art's own frame, at the art's own sizes (drawCoverIll, drawClosingIll).
-    const ill = panelShape(style, shape, W, H)
+    // The text cards: the cover's own shape grown (add-on 0072-add171, ./templates.ts; «كوفي»'s page as it is), at the
+    // sizes of the designs drawn by code; the cover and the closing card in the art's own frame, at the art's own sizes
+    // (drawCoverIll, drawClosingIll).
+    const text = textShape(style, shape, W, H) ?? undefined
+    const ill = text ?? illShape(style, shape, W, H)
     const z = illSizes(style)
     const kq = square ? 0.92 : 1
     return {
@@ -204,7 +210,7 @@ export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): 
       style, W, H, box: { ...ill.body, x0: ill.body.x0 + 6, x1: ill.body.x1 - 6 }, center: ill.center, headInFlow: false,
       big: 58 * f * kq, bigLh: z.ayahLh, bigQuote: 50 * f * kq, txt: 50 * f * kq, txtLh: 1.6, explain: 46 * f * kq, latin: 44 * f * kq, ref: 34 * f, refGap: 16, label: 32 * f, gap: 36,
       ink: () => ({ ink: ill.ink, big: ill.ink, ref: ill.srcInk, label: ill.srcInk }),
-      ill, illCover: illShape(style, shape, W, H), panel: ill.panel && ill.panelRect ? { p: ill.panel, r: ill.panelRect } : undefined, ayahMax: z.ayahMax,
+      ill, illCover: illShape(style, shape, W, H), text, ayahMax: z.ayahMax,
       ...chromeAt, headY: 0, footY: 0,
     }
   }
@@ -564,7 +570,7 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
   if (b.kind === 'quote' && b.context && p.first) add('context', b.context, textFont(d.txt * 0.8, b.context, 'ar'), dpx(d.txt * 0.8, 'body') * 1.7, 'rtl', before())
   const first = rows.length ? 14 * s : 0
   if (b.kind === 'ayah') {
-    const px = floorPx('body', d.big * s * grow)
+    const px = Math.max(AYAH_LEAST, floorPx('body', d.big * s * grow))
     add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px}px ${HAFS}`, px * d.bigLh, 'rtl', first, { balance: true, cling: true })
     const tag = p.parts > 1 ? partTag(deck.lang, b.ref, p.part, p.parts) : undefined
     const refFont = deco(d.ref, b.ref)
@@ -676,8 +682,10 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // Where the reader has its page's font (add-on 0072-add167, ./page-face.ts): the ayah whole on its card, in its own
     // glyphs from the reader's page data, the print's end mark with them; a cut ayah stays in the Complex's face.
     const g = b.glyphs && p.parts === 1 && p.text.trim() === b.text.trim() ? b.glyphs : null
-    if (g) add('lines', g.text, `400 ${px(d.big, 'body')}px '${g.family}'`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
-    else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
+    // at the Hafs face's least (decision 67), the page's font as the Hafs face it is
+    const ap = Math.max(AYAH_LEAST, px(d.big, 'body'))
+    if (g) add('lines', g.text, `400 ${ap}px '${g.family}'`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
+    else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${ap}px ${HAFS}`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
     const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
     if (d.style === 'geometry') add('chip', place, line(place, d.ref * 0.93, 'source', true), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
@@ -786,6 +794,8 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     // a text with no other cut a card holds, between two words with «يتبع» (add-on 0072-add162 §2), outside its
     // quotations; in every design now that the seven drawn from the art have their larger frame (add-on 0072-add163 §٤)
     words: true,
+    // a window's text card of a word or two is no card (add-on 0072-add171, decision 72)
+    minWords: d.text ? 6 : undefined,
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
         const h = (dd: Spec) => {
@@ -1267,7 +1277,8 @@ function codeGround(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, scale: n
   const { W, H } = d
   const art = pics.art ?? null
   const art2 = pics.art2 ?? null
-  const key = `${d.style}|${W}x${H}|${scale}|${art?.src ?? ''}|${art2?.src ?? ''}`
+  // a text card's ground apart from its cover's (add-on 0072-add171)
+  const key = `${d.style}|${W}x${H}|${scale}|${art?.src ?? ''}|${art2?.src ?? ''}|${(d.ill as TextShape | undefined)?.key ?? ''}`
   let g = codeGrounds.get(key)
   if (g) codeGrounds.delete(key)
   else {
@@ -1307,12 +1318,7 @@ function ground(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, tone: Tone, 
     d.look.ground(ctx, frameOf(d, kind, tone, rtl), d.lay!)
     return
   }
-  // the larger frame of a design drawn from the art (add-on 0072-add163 §٤): the panel over the art on a text card
-  if (d.ill && body && d.panel) {
-    groundIll(ctx, d, pics, scale)
-    drawPanel(ctx, d.panel.p, d.panel.r)
-    return
-  }
+  // a design drawn from the art: its cover's ground, or its text card's (the cover's shape grown, add-on 0072-add171)
   if (d.ill) {
     groundIll(ctx, d, pics, scale)
     return
@@ -1714,8 +1720,8 @@ function chromeIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   const z = illSizes(ill.style)
   const lang = o.deck.lang
   const { i: at, n } = numberIn(o.pages, i)
-  // on a text card's panel the short lines at 32 (add-on 0072-add163 §٤), in the art's own slots at its size
-  const px = d.panel ? 32 : z.chrome
+  // on a text card the short lines at 32 (add-on 0072-add163 §٤), in the art's own slots at its size
+  const px = d.text ? 32 : z.chrome
   slotText(ctx, d, 'corner', `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`, ill.crown, px, o.deck.dir)
   if (foot) slotText(ctx, d, 'app', o.appName, ill.foot, px, o.deck.dir)
 }
@@ -1951,7 +1957,7 @@ function between(ctx: CanvasRenderingContext2D, d: Spec, y: number, s: number, d
     d.look.sep?.(ctx, cx, d.box.x0, d.box.x1, y + d.gap * s * 0.5, frameOf(d, 'body', 'ayah', dir === 'rtl'))
   } else if (d.ill) {
     // A hairline of the ink between two texts in the cartouche.
-    ctx.fillStyle = d.panel ? d.panel.p.inner : 'rgba(10,12,34,0.55)'
+    ctx.fillStyle = d.text ? d.text.rule : 'rgba(10,12,34,0.55)'
     const w = 90
     const x = d.center ? (d.box.x0 + d.box.x1) / 2 - w / 2 : dir === 'rtl' ? d.box.x1 - w : d.box.x0
     ctx.fillRect(x, y + d.gap * s * 0.5 - 1, w, 2)
@@ -2447,7 +2453,7 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
 }
 
 /** A design drawn from the art at its own frame (its cartouche, shamsa, arch): its cover and its closing card. */
-const artSpec = (d: Spec): Spec => (d.illCover && d.panel ? { ...d, ill: d.illCover, panel: undefined, box: { ...d.illCover.body, x0: d.illCover.body.x0 + 6, x1: d.illCover.body.x1 - 6 }, center: d.illCover.center } : d)
+const artSpec = (d: Spec): Spec => (d.illCover && d.text ? { ...d, ill: d.illCover, text: undefined, box: { ...d.illCover.body, x0: d.illCover.body.x0 + 6, x1: d.illCover.body.x1 - 6 }, center: d.illCover.center } : d)
 
 /** A card drawn; on its canvas, for the checks, each name and number it writes in a shape with that shape (in the
  *  card's pixels: dataset.wells, add-on 0072-add170 §٣). */
@@ -2553,8 +2559,8 @@ export function writingFrame(style: Style, shape: Shape): { rects: { x0: number;
   if (d.ill) {
     const sl = (x: { cx: number; y0: number; y1: number; w: number }) => ({ x0: x.cx - x.w / 2, x1: x.cx + x.w / 2, top: x.y0, bottom: x.y1 })
     const own = (x: IllShape) => [x.body, sl(x.crown), sl(x.foot)]
-    // the text cards' panel and the art's own frame (the cover, the closing card)
-    return { rects: [...own(d.ill), ...(d.illCover && d.panel ? own(d.illCover) : [])] }
+    // the text cards' window (add-on 0072-add171) and the art's own frame (the cover, the closing card)
+    return { rects: [...own(d.ill), ...(d.illCover && d.text ? own(d.illCover) : [])] }
   }
   // a design of ./styles: inside the page's 40 px margin
   const m = style === 'manuscript' ? 50.75 : style === 'paper' || d.look ? 40 : 30

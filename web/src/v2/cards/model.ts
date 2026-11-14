@@ -374,6 +374,10 @@ export type Measure = {
    *  §2), so no section is left out: every design since the seven drawn from the art have their larger frames
    *  (add-on 0072-add163 §٤). */
   words?: boolean
+  /** A design whose text cards are its cover's window grown (add-on 0072-add171): a text cut between words only where
+   *  each of its cards but the last holds this many words at the least. A card of a word or two is no card: the set is
+   *  drawn in the design that holds it (the builder's last resort, with its line), decision 72. */
+  minWords?: number
 }
 
 /** The smallest scale any card's text is drawn at (of its base size): no text is ever drawn under its role's least size
@@ -425,12 +429,16 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
      *  tried at every smaller size (add-on 0072-add134). */
     const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
     let units = cut(false)
+    let byWords = false
     // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card);
     // a hadith's translation is cut inside its quoted speech first (Block speech), a hadith inside its matn's "…", and
     // any text at the pauses of another script (spansOf `speech`, add-on 0072-add158 §2.3).
     if (fits && !held(units)) {
       units = cut(true)
-      if (!held(units) && m.words) units = cut(true, true)
+      if (!held(units) && m.words) {
+        units = cut(true, true)
+        byWords = true
+      }
       if (!held(units)) fits = false
     }
     const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)
@@ -476,6 +484,7 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
       if (block.kind === 'ayah' && m.splitAyah && fill.length > 1) best = evenRuns(i, fill.length, h, (from, n) => units.slice(from, from + n).join('').length, units.length, m.room) ?? best
       runs.push(...best)
     }
+    if (byWords && m.minWords && runs.slice(0, -1).some(([from, n]) => units.slice(from, from + n).join('').trim().split(/\s+/).length < m.minWords!)) fits = false
     runs.forEach(([from, n], k) => {
       if (k > 0) close()
       const text = units.slice(from, from + n).join('')

@@ -17,8 +17,8 @@ export const BOUAZZI = '"Cards Bouazzi", "IBM Plex Sans Arabic", serif'
 
 // MARK: - Geometry (r7 engine.js G)
 
-type P = [number, number]
-const G = {
+export type P = [number, number]
+export const G = {
   rng(seed: number) {
     let s = seed >>> 0
     return () => {
@@ -104,7 +104,7 @@ const base = (style: IllStyle, body: Rect, crown: Slot, foot: Slot, x: Partial<I
 /** CMA 1924.746.1.a, full px (1291, 1550)–(3391, 5300.8) at the cards' one scale 1080/2100, in web/public: the post
  *  shows its rows 360–1800, the square 324–1404, the story 0–1920 (r7: post (1291, 2250)–(3391, 5050); the story's and
  *  the square's tops moved by a few source px so the three fall on whole card pixels). */
-const TASHJIR_TOP: Record<Shape, number> = { post: 360, story: 0, snap: 0, square: 324 }
+export const TASHJIR_TOP: Record<Shape, number> = { post: 360, story: 0, snap: 0, square: 324 }
 
 /** The page and its border as r7 drew them (the crop 1:1 from the shipped file, the rules by code): what the card
  *  shows outside the shamsa, byte for byte (r8 spec §4; e2e/v2-0072-cards-illuminated). */
@@ -188,6 +188,35 @@ export function darkenShamsa(ctx: CanvasRenderingContext2D, H: number, mask: HTM
   ctx.putImageData(im, x0, y0)
 }
 
+/** A canvas of the shamsa's gold darkened whole by the same curve (the text card's window, add-on 0072-add171: its
+ *  material the cover's own darkened gold). */
+export function darkenCanvas(c: HTMLCanvasElement) {
+  const g = c.getContext('2d', { willReadFrequently: true })!
+  const im = g.getImageData(0, 0, c.width, c.height)
+  const d = im.data
+  for (let i = 0; i < c.width * c.height; i++) {
+    const r = LIN[d[i * 4]]
+    const gg = LIN[d[i * 4 + 1]]
+    const b = LIN[d[i * 4 + 2]]
+    const Y = 0.2126 * r + 0.7152 * gg + 0.0722 * b
+    const Yn = tone(Y)
+    const f = Y > 0 ? Yn / Y : 1
+    let nr = Math.max(0, Yn + TSAT * (r * f - Yn))
+    let ng = Math.max(0, Yn + TSAT * (gg * f - Yn))
+    let nb = Math.max(0, Yn + TSAT * (b * f - Yn))
+    const Y2 = 0.2126 * nr + 0.7152 * ng + 0.0722 * nb
+    if (Y2 > 0) {
+      nr *= Yn / Y2
+      ng *= Yn / Y2
+      nb *= Yn / Y2
+    }
+    d[i * 4] = enc(nr)
+    d[i * 4 + 1] = enc(ng)
+    d[i * 4 + 2] = enc(nb)
+  }
+  g.putImageData(im, 0, 0)
+}
+
 /** Each size's page with its shamsa darkened, made once (the same for every card of that size). */
 const tashjirGround = new Map<string, HTMLCanvasElement>()
 
@@ -233,7 +262,7 @@ R7.tashjir = (shape, W, H) => {
 
 // MARK: - B. «النجمة المملوكية»
 
-const MP = { burg: '#5b2926', burgDark: '#451a1c', gold: '#ccb062', goldDark: '#a78040', goldLight: '#f6e497', green: '#607665', slate: '#535a63', slateDark: '#343841', ivory: '#ebdfc7' }
+export const MP = { burg: '#5b2926', burgDark: '#451a1c', gold: '#ccb062', goldDark: '#a78040', goldLight: '#f6e497', green: '#607665', slate: '#535a63', slateDark: '#343841', ivory: '#ebdfc7' }
 
 R7.mamluk = (shape, W, H) => {
   const FH = H - 190
@@ -398,8 +427,8 @@ R7.mamluk = (shape, W, H) => {
 
 // MARK: - C. «زليج»
 
-const Z = { paper: '#e7e0b1', paperLight: '#f2f3cd', field: '#d7d0a7', navy: '#031418', brown: '#523b31', orange: '#d98d12' }
-const BETA = (24 * Math.PI) / 180
+export const Z = { paper: '#e7e0b1', paperLight: '#f2f3cd', field: '#d7d0a7', navy: '#031418', brown: '#523b31', orange: '#d98d12' }
+export const BETA = (24 * Math.PI) / 180
 
 R7.zellige = (shape, W, H) => {
   const kk = shape === 'square' ? 0.8 : 1
@@ -622,14 +651,15 @@ R7.zellige = (shape, W, H) => {
 
 // MARK: - D. «إزنيق»
 
-const I = { cobalt: '#0b285c', cobaltMid: '#14497d', turq: '#44a0ae', turqLight: '#88c1c1', green: '#5f985e', greenDark: '#29572d', red: '#5e3c48', redLight: '#8c6b76', white: '#dcdfd6', black: '#0e1819' }
-const IZNIK: Record<Shape, { cy: number; eb: number }> = { post: { cy: 712, eb: 500 }, story: { cy: 949, eb: 666 }, snap: { cy: 949, eb: 666 }, square: { cy: 534, eb: 375 } }
+export const I = { cobalt: '#0b285c', cobaltMid: '#14497d', turq: '#44a0ae', turqLight: '#88c1c1', green: '#5f985e', greenDark: '#29572d', red: '#5e3c48', redLight: '#8c6b76', white: '#dcdfd6', black: '#0e1819' }
+/** The tile's border, cobalt with its running scroll. */
+const BORDER = 46
+export const IZNIK: Record<Shape, { cy: number; eb: number }> = { post: { cy: 712, eb: 500 }, story: { cy: 949, eb: 666 }, snap: { cy: 949, eb: 666 }, square: { cy: 534, eb: 375 } }
 
 R7.iznik = (shape, W) => {
   const C: P = [W / 2, IZNIK[shape].cy]
   const EA = 352
   const EB = IZNIK[shape].eb
-  const BORDER = 46
   // the cartouche's field (a−26, b−26), eroded 22 (r7); a rectangle in it 0.78 of its width, as tall as that allows
   const ia = EA - 48
   const ib = EB - 48
@@ -649,340 +679,349 @@ R7.iznik = (shape, W) => {
     qrInk: I.cobalt,
     qrTile: '#fdfdfb',
     draw(ctx, W, H) {
-      const lobed = (a: number, b: number, n: number, depth: number) => {
-        ctx.beginPath()
-        for (let i = 0; i < n; i++) {
-          const t0 = (i / n) * 2 * Math.PI - Math.PI / 2
-          const t1 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2
-          const tm = (t0 + t1) / 2
-          const p0: P = [C[0] + a * Math.cos(t0), C[1] + b * Math.sin(t0)]
-          const p1: P = [C[0] + a * Math.cos(t1), C[1] + b * Math.sin(t1)]
-          const pm: P = [C[0] + (a + depth) * Math.cos(tm), C[1] + (b + depth) * Math.sin(tm)]
-          if (i === 0) ctx.moveTo(...p0)
-          ctx.quadraticCurveTo(2 * pm[0] - (p0[0] + p1[0]) / 2, 2 * pm[1] - (p0[1] + p1[1]) / 2, ...p1)
-        }
-        ctx.closePath()
-      }
-      const ink = (fill: string, lw = 3) => {
-        ctx.fillStyle = fill
+      iznikGround(ctx, W, H, shape, C, (ctx, ink, lobed) => {
+        lobed(EA + 18, EB + 18, 30, 16)
+        ink(I.turq, 3)
+        lobed(EA + 2, EB + 2, 30, 12)
+        ink(I.redLight, 2.5)
+        lobed(EA - 8, EB - 8, 30, 10)
+        ctx.fillStyle = I.cobalt
         ctx.fill()
-        ctx.lineWidth = lw
-        ctx.strokeStyle = I.black
-        ctx.lineJoin = 'round'
-        ctx.stroke()
-      }
-      const at = (x: number, y: number, s: number, rot: number, f: () => void) => {
-        ctx.save()
-        ctx.translate(x, y)
-        ctx.rotate(rot)
-        ctx.scale(s, s)
-        f()
-        ctx.restore()
-      }
-      const stem = (pts: P[], w = 4) => {
         ctx.beginPath()
-        ctx.moveTo(...pts[0])
-        ctx.bezierCurveTo(...pts[1], ...pts[2], ...pts[3])
-        ctx.lineWidth = w + 2.5
-        ctx.strokeStyle = I.black
-        ctx.lineCap = 'round'
-        ctx.stroke()
-        ctx.lineWidth = w
-        ctx.strokeStyle = I.green
-        ctx.stroke()
-      }
-      const tulip = () => {
-        ctx.beginPath()
-        ctx.moveTo(-0.12, 0)
-        ctx.bezierCurveTo(-0.46, -0.18, -0.5, -0.7, -0.33, -1.02)
-        ctx.bezierCurveTo(-0.27, -0.74, -0.17, -0.58, -0.06, -0.5)
-        ctx.bezierCurveTo(-0.11, -0.76, -0.06, -0.97, 0, -1.14)
-        ctx.bezierCurveTo(0.06, -0.97, 0.11, -0.76, 0.06, -0.5)
-        ctx.bezierCurveTo(0.17, -0.58, 0.27, -0.74, 0.33, -1.02)
-        ctx.bezierCurveTo(0.5, -0.7, 0.46, -0.18, 0.12, 0)
-        ctx.closePath()
-        ink(I.cobalt, 0.035)
-        ctx.beginPath()
-        ctx.moveTo(-0.08, -0.12)
-        ctx.bezierCurveTo(-0.28, -0.3, -0.3, -0.6, -0.24, -0.78)
-        ctx.moveTo(0.08, -0.12)
-        ctx.bezierCurveTo(0.28, -0.3, 0.3, -0.6, 0.24, -0.78)
-        ctx.moveTo(0, -0.2)
-        ctx.lineTo(0, -0.9)
-        ctx.lineWidth = 0.05
-        ctx.strokeStyle = I.turq
-        ctx.stroke()
-      }
-      const carnation = () => {
-        ctx.beginPath()
-        ctx.moveTo(-0.1, 0)
-        ctx.lineTo(-0.15, -0.34)
-        ctx.lineTo(0.15, -0.34)
-        ctx.lineTo(0.1, 0)
-        ctx.closePath()
-        ink(I.green, 0.035)
-        ctx.beginPath()
-        const n = 11
-        ctx.moveTo(-0.16, -0.32)
-        for (let i = 0; i <= 2 * n; i++) {
-          const a = Math.PI + 0.25 + ((Math.PI - 0.5) * i) / (2 * n)
-          const r = i % 2 ? 0.5 : 0.62
-          ctx.lineTo(r * Math.cos(a), -0.34 + r * Math.sin(a))
-        }
-        ctx.lineTo(0.16, -0.32)
-        ctx.closePath()
-        ink(I.redLight, 0.035)
-        ctx.beginPath()
-        for (let i = 1; i < 6; i++) {
-          const a = Math.PI + 0.25 + ((Math.PI - 0.5) * i) / 6
-          ctx.moveTo(0, -0.36)
-          ctx.lineTo(0.45 * Math.cos(a), -0.34 + 0.45 * Math.sin(a))
-        }
-        ctx.lineWidth = 0.035
+        ctx.ellipse(C[0], C[1], EA - 26, EB - 26, 0, 0, 2 * Math.PI)
+        ctx.lineWidth = 2.5
         ctx.strokeStyle = I.white
         ctx.stroke()
-        ctx.beginPath()
-        ctx.arc(0, -0.34, 0.2, Math.PI + 0.1, -0.1)
-        ctx.lineWidth = 0.05
-        ctx.strokeStyle = I.red
-        ctx.stroke()
-      }
-      const saz = () => {
-        ctx.beginPath()
-        ctx.moveTo(0, 0)
-        ctx.bezierCurveTo(0.3, -0.22, 0.7, -0.2, 1, 0.05)
-        ctx.bezierCurveTo(0.7, 0.02, 0.35, 0.08, 0, 0)
-        ctx.closePath()
-        ink(I.green, 0.025)
-        ctx.beginPath()
-        ctx.moveTo(0.06, -0.01)
-        ctx.bezierCurveTo(0.35, -0.08, 0.7, -0.08, 0.95, 0.04)
-        ctx.lineWidth = 0.02
-        ctx.strokeStyle = I.greenDark
-        ctx.stroke()
-      }
-      const cintemani = () => {
-        for (const [x, y] of [
-          [-0.2, -0.12],
-          [0.2, -0.12],
-          [0, 0.2],
-        ]) {
-          ctx.beginPath()
-          ctx.arc(x, y, 0.17, 0, 2 * Math.PI)
-          ink(I.cobalt, 0.03)
-          ctx.beginPath()
-          ctx.arc(x - 0.04, y - 0.04, 0.07, 0, 2 * Math.PI)
-          ctx.fillStyle = I.turqLight
-          ctx.fill()
-        }
-        for (const dy of [0.5, 0.66]) {
-          ctx.beginPath()
-          ctx.moveTo(-0.5, dy)
-          for (let x = -0.5; x <= 0.5; x += 0.02) ctx.lineTo(x, dy + 0.06 * Math.sin((x + 0.5) * Math.PI * 4))
-          ctx.lineWidth = 0.075
-          ctx.strokeStyle = I.black
-          ctx.lineCap = 'round'
-          ctx.stroke()
-          ctx.lineWidth = 0.045
-          ctx.strokeStyle = I.red
-          ctx.stroke()
-        }
-      }
-      const cloud = () => {
-        const path = () => {
-          ctx.beginPath()
-          ctx.moveTo(0, 0)
-          ctx.bezierCurveTo(0.15, -0.25, 0.35, -0.2, 0.42, -0.02)
-          ctx.bezierCurveTo(0.48, 0.14, 0.36, 0.2, 0.3, 0.08)
-          ctx.bezierCurveTo(0.24, -0.06, 0.5, -0.12, 0.6, 0.02)
-          ctx.bezierCurveTo(0.72, 0.18, 0.88, 0.16, 1, 0)
-        }
-        ctx.lineCap = 'round'
-        ctx.lineJoin = 'round'
-        path()
-        ctx.lineWidth = 0.1
-        ctx.strokeStyle = I.black
-        ctx.stroke()
-        path()
-        ctx.lineWidth = 0.066
-        ctx.strokeStyle = I.turq
-        ctx.stroke()
-        path()
-        ctx.lineWidth = 0.012
-        ctx.strokeStyle = I.white
-        ctx.stroke()
-      }
-      ctx.fillStyle = I.white
-      ctx.fillRect(0, 0, W, H)
-      ctx.strokeStyle = G.mix(I.white, I.black, 0.13)
-      ctx.lineWidth = 2
-      for (let x = 270; x < W; x += 270) {
-        ctx.beginPath()
-        ctx.moveTo(x, 0)
-        ctx.lineTo(x, H)
-        ctx.stroke()
-      }
-      for (let y = 360; y < H; y += 360) {
-        ctx.beginPath()
-        ctx.moveTo(0, y)
-        ctx.lineTo(W, y)
-        ctx.stroke()
-      }
-      const corner = (cx: number, cy: number, sx: number, sy: number) => {
-        ctx.save()
-        ctx.translate(cx, cy)
-        ctx.scale(sx, sy)
-        stem([
-          [18, 18],
-          [70, 80],
-          [100, 120],
-          [122, 176],
-        ])
-        stem(
-          [
-            [60, 64],
-            [120, 70],
-            [190, 60],
-            [262, 76],
-          ],
-          3.5,
-        )
-        stem(
-          [
-            [54, 70],
-            [50, 140],
-            [40, 220],
-            [56, 300],
-          ],
-          3.5,
-        )
-        at(96, 120, 150, 0.35, saz)
-        at(124, 180, 96, Math.PI - 0.62, tulip)
-        at(266, 78, 92, Math.PI / 2 + 0.1, carnation)
-        at(58, 304, 92, Math.PI + 0.05, carnation)
-        at(196, 120, 58, Math.PI - 0.9, tulip)
-        ctx.restore()
-      }
-      corner(BORDER, BORDER, 1, 1)
-      corner(W - BORDER, BORDER, -1, 1)
-      corner(BORDER, H - BORDER, 1, -1)
-      corner(W - BORDER, H - BORDER, -1, -1)
-      at(C[0], 104, 72, 0, cintemani)
-      at(C[0], H - 128, 72, 0, cintemani)
-      for (const sx of [-1, 1]) {
-        at(C[0] + sx * 66, 96, 190, sx < 0 ? Math.PI : 0, () => {
-          ctx.scale(1, sx)
-          cloud()
-        })
-        at(C[0] + sx * 66, H - 96, 190, sx < 0 ? Math.PI : 0, () => {
-          ctx.scale(1, -sx)
-          cloud()
-        })
-        if (shape === 'square') continue
-        const xs = C[0] + sx * 456
-        const cy = C[1]
-        stem(
-          [
-            [xs, cy],
-            [xs + sx * 14, cy - 72],
-            [xs - sx * 10, cy - 112],
-            [xs, cy - 164],
-          ],
-          3.5,
-        )
-        stem(
-          [
-            [xs, cy],
-            [xs + sx * 14, cy + 72],
-            [xs - sx * 10, cy + 112],
-            [xs, cy + 164],
-          ],
-          3.5,
-        )
-        at(xs, cy - 22, 128, -Math.PI / 2 - sx * 0.25, () => {
-          ctx.scale(1, sx)
-          saz()
-        })
-        at(xs, cy + 22, 128, Math.PI / 2 + sx * 0.25, () => {
-          ctx.scale(1, -sx)
-          saz()
-        })
-        at(xs, cy - 160, 80, 0, tulip)
-        at(xs, cy + 160, 80, Math.PI, tulip)
-        at(xs, cy, 48, 0, () => {
-          ctx.beginPath()
-          ctx.arc(0, 0, 0.5, 0, 2 * Math.PI)
-          ink(I.cobaltMid, 0.06)
-          for (let q = 0; q < 6; q++) {
-            const a = (q * Math.PI) / 3
-            ctx.beginPath()
-            ctx.arc(0.3 * Math.cos(a), 0.3 * Math.sin(a), 0.11, 0, 2 * Math.PI)
-            ctx.fillStyle = I.white
-            ctx.fill()
-          }
-          ctx.beginPath()
-          ctx.arc(0, 0, 0.12, 0, 2 * Math.PI)
-          ctx.fillStyle = I.turqLight
-          ctx.fill()
-        })
-      }
-      lobed(EA + 18, EB + 18, 30, 16)
-      ink(I.turq, 3)
-      lobed(EA + 2, EB + 2, 30, 12)
-      ink(I.redLight, 2.5)
-      lobed(EA - 8, EB - 8, 30, 10)
-      ctx.fillStyle = I.cobalt
-      ctx.fill()
-      ctx.beginPath()
-      ctx.ellipse(C[0], C[1], EA - 26, EB - 26, 0, 0, 2 * Math.PI)
-      ctx.lineWidth = 2.5
-      ctx.strokeStyle = I.white
-      ctx.stroke()
-      // the border: cobalt, a white running scroll, black and turquoise rules
-      ctx.save()
-      ctx.beginPath()
-      ctx.rect(0, 0, W, H)
-      ctx.rect(BORDER, BORDER, W - 2 * BORDER, H - 2 * BORDER)
-      ctx.clip('evenodd')
-      ctx.fillStyle = I.cobalt
-      ctx.fillRect(0, 0, W, H)
-      ctx.strokeStyle = I.white
-      ctx.lineWidth = 3
-      const wave = (x0: number, y0: number, x1: number, y1: number) => {
-        const L = Math.hypot(x1 - x0, y1 - y0)
-        const n = Math.round(L / 60)
-        const ux = (x1 - x0) / L
-        const uy = (y1 - y0) / L
-        ctx.beginPath()
-        for (let i = 0; i <= L; i += 3) {
-          const o = 9 * Math.sin((i / L) * n * 2 * Math.PI)
-          const px = x0 + ux * i - uy * o
-          const py = y0 + uy * i + ux * o
-          if (i) ctx.lineTo(px, py)
-          else ctx.moveTo(px, py)
-        }
-        ctx.stroke()
-        for (let q = 0; q < n; q++) {
-          const i = ((q + 0.25) / n) * L
-          ctx.beginPath()
-          ctx.arc(x0 + ux * i - uy * 15, y0 + uy * i + ux * 15, 4, 0, 2 * Math.PI)
-          ctx.fillStyle = I.turqLight
-          ctx.fill()
-        }
-      }
-      wave(0, BORDER / 2, W, BORDER / 2)
-      wave(0, H - BORDER / 2, W, H - BORDER / 2)
-      wave(BORDER / 2, 0, BORDER / 2, H)
-      wave(W - BORDER / 2, 0, W - BORDER / 2, H)
-      ctx.restore()
-      ctx.strokeStyle = I.black
-      ctx.lineWidth = 3
-      ctx.strokeRect(BORDER, BORDER, W - 2 * BORDER, H - 2 * BORDER)
-      ctx.strokeStyle = I.turq
-      ctx.lineWidth = 4
-      ctx.strokeRect(BORDER + 4.5, BORDER + 4.5, W - 2 * BORDER - 9, H - 2 * BORDER - 9)
+      })
     },
   })
+}
+
+/** The tile of «إزنيق» (the cover's drawing, by code): its ground and grid, its corner sprays of tulips, carnations and
+ *  saz leaves, its cintemani and cloud bands, its side sprays, its cartouche (`cartouche`, given the ink and the lobed
+ *  ellipse it draws with: the cover's lobed oval, a text card's lobed frame, add-on 0072-add171) and its border. */
+export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number, shape: Shape, C: P, cartouche: (ctx: CanvasRenderingContext2D, ink: (fill: string, lw?: number) => void, lobed: (a: number, b: number, n: number, depth: number) => void) => void) {
+  const lobed = (a: number, b: number, n: number, depth: number) => {
+    ctx.beginPath()
+    for (let i = 0; i < n; i++) {
+      const t0 = (i / n) * 2 * Math.PI - Math.PI / 2
+      const t1 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2
+      const tm = (t0 + t1) / 2
+      const p0: P = [C[0] + a * Math.cos(t0), C[1] + b * Math.sin(t0)]
+      const p1: P = [C[0] + a * Math.cos(t1), C[1] + b * Math.sin(t1)]
+      const pm: P = [C[0] + (a + depth) * Math.cos(tm), C[1] + (b + depth) * Math.sin(tm)]
+      if (i === 0) ctx.moveTo(...p0)
+      ctx.quadraticCurveTo(2 * pm[0] - (p0[0] + p1[0]) / 2, 2 * pm[1] - (p0[1] + p1[1]) / 2, ...p1)
+    }
+    ctx.closePath()
+  }
+  const ink = (fill: string, lw = 3) => {
+    ctx.fillStyle = fill
+    ctx.fill()
+    ctx.lineWidth = lw
+    ctx.strokeStyle = I.black
+    ctx.lineJoin = 'round'
+    ctx.stroke()
+  }
+  const at = (x: number, y: number, s: number, rot: number, f: () => void) => {
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.rotate(rot)
+    ctx.scale(s, s)
+    f()
+    ctx.restore()
+  }
+  const stem = (pts: P[], w = 4) => {
+    ctx.beginPath()
+    ctx.moveTo(...pts[0])
+    ctx.bezierCurveTo(...pts[1], ...pts[2], ...pts[3])
+    ctx.lineWidth = w + 2.5
+    ctx.strokeStyle = I.black
+    ctx.lineCap = 'round'
+    ctx.stroke()
+    ctx.lineWidth = w
+    ctx.strokeStyle = I.green
+    ctx.stroke()
+  }
+  const tulip = () => {
+    ctx.beginPath()
+    ctx.moveTo(-0.12, 0)
+    ctx.bezierCurveTo(-0.46, -0.18, -0.5, -0.7, -0.33, -1.02)
+    ctx.bezierCurveTo(-0.27, -0.74, -0.17, -0.58, -0.06, -0.5)
+    ctx.bezierCurveTo(-0.11, -0.76, -0.06, -0.97, 0, -1.14)
+    ctx.bezierCurveTo(0.06, -0.97, 0.11, -0.76, 0.06, -0.5)
+    ctx.bezierCurveTo(0.17, -0.58, 0.27, -0.74, 0.33, -1.02)
+    ctx.bezierCurveTo(0.5, -0.7, 0.46, -0.18, 0.12, 0)
+    ctx.closePath()
+    ink(I.cobalt, 0.035)
+    ctx.beginPath()
+    ctx.moveTo(-0.08, -0.12)
+    ctx.bezierCurveTo(-0.28, -0.3, -0.3, -0.6, -0.24, -0.78)
+    ctx.moveTo(0.08, -0.12)
+    ctx.bezierCurveTo(0.28, -0.3, 0.3, -0.6, 0.24, -0.78)
+    ctx.moveTo(0, -0.2)
+    ctx.lineTo(0, -0.9)
+    ctx.lineWidth = 0.05
+    ctx.strokeStyle = I.turq
+    ctx.stroke()
+  }
+  const carnation = () => {
+    ctx.beginPath()
+    ctx.moveTo(-0.1, 0)
+    ctx.lineTo(-0.15, -0.34)
+    ctx.lineTo(0.15, -0.34)
+    ctx.lineTo(0.1, 0)
+    ctx.closePath()
+    ink(I.green, 0.035)
+    ctx.beginPath()
+    const n = 11
+    ctx.moveTo(-0.16, -0.32)
+    for (let i = 0; i <= 2 * n; i++) {
+      const a = Math.PI + 0.25 + ((Math.PI - 0.5) * i) / (2 * n)
+      const r = i % 2 ? 0.5 : 0.62
+      ctx.lineTo(r * Math.cos(a), -0.34 + r * Math.sin(a))
+    }
+    ctx.lineTo(0.16, -0.32)
+    ctx.closePath()
+    ink(I.redLight, 0.035)
+    ctx.beginPath()
+    for (let i = 1; i < 6; i++) {
+      const a = Math.PI + 0.25 + ((Math.PI - 0.5) * i) / 6
+      ctx.moveTo(0, -0.36)
+      ctx.lineTo(0.45 * Math.cos(a), -0.34 + 0.45 * Math.sin(a))
+    }
+    ctx.lineWidth = 0.035
+    ctx.strokeStyle = I.white
+    ctx.stroke()
+    ctx.beginPath()
+    ctx.arc(0, -0.34, 0.2, Math.PI + 0.1, -0.1)
+    ctx.lineWidth = 0.05
+    ctx.strokeStyle = I.red
+    ctx.stroke()
+  }
+  const saz = () => {
+    ctx.beginPath()
+    ctx.moveTo(0, 0)
+    ctx.bezierCurveTo(0.3, -0.22, 0.7, -0.2, 1, 0.05)
+    ctx.bezierCurveTo(0.7, 0.02, 0.35, 0.08, 0, 0)
+    ctx.closePath()
+    ink(I.green, 0.025)
+    ctx.beginPath()
+    ctx.moveTo(0.06, -0.01)
+    ctx.bezierCurveTo(0.35, -0.08, 0.7, -0.08, 0.95, 0.04)
+    ctx.lineWidth = 0.02
+    ctx.strokeStyle = I.greenDark
+    ctx.stroke()
+  }
+  const cintemani = () => {
+    for (const [x, y] of [
+      [-0.2, -0.12],
+      [0.2, -0.12],
+      [0, 0.2],
+    ]) {
+      ctx.beginPath()
+      ctx.arc(x, y, 0.17, 0, 2 * Math.PI)
+      ink(I.cobalt, 0.03)
+      ctx.beginPath()
+      ctx.arc(x - 0.04, y - 0.04, 0.07, 0, 2 * Math.PI)
+      ctx.fillStyle = I.turqLight
+      ctx.fill()
+    }
+    for (const dy of [0.5, 0.66]) {
+      ctx.beginPath()
+      ctx.moveTo(-0.5, dy)
+      for (let x = -0.5; x <= 0.5; x += 0.02) ctx.lineTo(x, dy + 0.06 * Math.sin((x + 0.5) * Math.PI * 4))
+      ctx.lineWidth = 0.075
+      ctx.strokeStyle = I.black
+      ctx.lineCap = 'round'
+      ctx.stroke()
+      ctx.lineWidth = 0.045
+      ctx.strokeStyle = I.red
+      ctx.stroke()
+    }
+  }
+  const cloud = () => {
+    const path = () => {
+      ctx.beginPath()
+      ctx.moveTo(0, 0)
+      ctx.bezierCurveTo(0.15, -0.25, 0.35, -0.2, 0.42, -0.02)
+      ctx.bezierCurveTo(0.48, 0.14, 0.36, 0.2, 0.3, 0.08)
+      ctx.bezierCurveTo(0.24, -0.06, 0.5, -0.12, 0.6, 0.02)
+      ctx.bezierCurveTo(0.72, 0.18, 0.88, 0.16, 1, 0)
+    }
+    ctx.lineCap = 'round'
+    ctx.lineJoin = 'round'
+    path()
+    ctx.lineWidth = 0.1
+    ctx.strokeStyle = I.black
+    ctx.stroke()
+    path()
+    ctx.lineWidth = 0.066
+    ctx.strokeStyle = I.turq
+    ctx.stroke()
+    path()
+    ctx.lineWidth = 0.012
+    ctx.strokeStyle = I.white
+    ctx.stroke()
+  }
+  ctx.fillStyle = I.white
+  ctx.fillRect(0, 0, W, H)
+  ctx.strokeStyle = G.mix(I.white, I.black, 0.13)
+  ctx.lineWidth = 2
+  for (let x = 270; x < W; x += 270) {
+    ctx.beginPath()
+    ctx.moveTo(x, 0)
+    ctx.lineTo(x, H)
+    ctx.stroke()
+  }
+  for (let y = 360; y < H; y += 360) {
+    ctx.beginPath()
+    ctx.moveTo(0, y)
+    ctx.lineTo(W, y)
+    ctx.stroke()
+  }
+  const corner = (cx: number, cy: number, sx: number, sy: number) => {
+    ctx.save()
+    ctx.translate(cx, cy)
+    ctx.scale(sx, sy)
+    stem([
+      [18, 18],
+      [70, 80],
+      [100, 120],
+      [122, 176],
+    ])
+    stem(
+      [
+        [60, 64],
+        [120, 70],
+        [190, 60],
+        [262, 76],
+      ],
+      3.5,
+    )
+    stem(
+      [
+        [54, 70],
+        [50, 140],
+        [40, 220],
+        [56, 300],
+      ],
+      3.5,
+    )
+    at(96, 120, 150, 0.35, saz)
+    at(124, 180, 96, Math.PI - 0.62, tulip)
+    at(266, 78, 92, Math.PI / 2 + 0.1, carnation)
+    at(58, 304, 92, Math.PI + 0.05, carnation)
+    at(196, 120, 58, Math.PI - 0.9, tulip)
+    ctx.restore()
+  }
+  corner(BORDER, BORDER, 1, 1)
+  corner(W - BORDER, BORDER, -1, 1)
+  corner(BORDER, H - BORDER, 1, -1)
+  corner(W - BORDER, H - BORDER, -1, -1)
+  at(C[0], 104, 72, 0, cintemani)
+  at(C[0], H - 128, 72, 0, cintemani)
+  for (const sx of [-1, 1]) {
+    at(C[0] + sx * 66, 96, 190, sx < 0 ? Math.PI : 0, () => {
+      ctx.scale(1, sx)
+      cloud()
+    })
+    at(C[0] + sx * 66, H - 96, 190, sx < 0 ? Math.PI : 0, () => {
+      ctx.scale(1, -sx)
+      cloud()
+    })
+    if (shape === 'square') continue
+    const xs = C[0] + sx * 456
+    const cy = C[1]
+    stem(
+      [
+        [xs, cy],
+        [xs + sx * 14, cy - 72],
+        [xs - sx * 10, cy - 112],
+        [xs, cy - 164],
+      ],
+      3.5,
+    )
+    stem(
+      [
+        [xs, cy],
+        [xs + sx * 14, cy + 72],
+        [xs - sx * 10, cy + 112],
+        [xs, cy + 164],
+      ],
+      3.5,
+    )
+    at(xs, cy - 22, 128, -Math.PI / 2 - sx * 0.25, () => {
+      ctx.scale(1, sx)
+      saz()
+    })
+    at(xs, cy + 22, 128, Math.PI / 2 + sx * 0.25, () => {
+      ctx.scale(1, -sx)
+      saz()
+    })
+    at(xs, cy - 160, 80, 0, tulip)
+    at(xs, cy + 160, 80, Math.PI, tulip)
+    at(xs, cy, 48, 0, () => {
+      ctx.beginPath()
+      ctx.arc(0, 0, 0.5, 0, 2 * Math.PI)
+      ink(I.cobaltMid, 0.06)
+      for (let q = 0; q < 6; q++) {
+        const a = (q * Math.PI) / 3
+        ctx.beginPath()
+        ctx.arc(0.3 * Math.cos(a), 0.3 * Math.sin(a), 0.11, 0, 2 * Math.PI)
+        ctx.fillStyle = I.white
+        ctx.fill()
+      }
+      ctx.beginPath()
+      ctx.arc(0, 0, 0.12, 0, 2 * Math.PI)
+      ctx.fillStyle = I.turqLight
+      ctx.fill()
+    })
+  }
+  cartouche(ctx, ink, lobed)
+  // the border: cobalt, a white running scroll, black and turquoise rules
+  ctx.save()
+  ctx.beginPath()
+  ctx.rect(0, 0, W, H)
+  ctx.rect(BORDER, BORDER, W - 2 * BORDER, H - 2 * BORDER)
+  ctx.clip('evenodd')
+  ctx.fillStyle = I.cobalt
+  ctx.fillRect(0, 0, W, H)
+  ctx.strokeStyle = I.white
+  ctx.lineWidth = 3
+  const wave = (x0: number, y0: number, x1: number, y1: number) => {
+    const L = Math.hypot(x1 - x0, y1 - y0)
+    const n = Math.round(L / 60)
+    const ux = (x1 - x0) / L
+    const uy = (y1 - y0) / L
+    ctx.beginPath()
+    for (let i = 0; i <= L; i += 3) {
+      const o = 9 * Math.sin((i / L) * n * 2 * Math.PI)
+      const px = x0 + ux * i - uy * o
+      const py = y0 + uy * i + ux * o
+      if (i) ctx.lineTo(px, py)
+      else ctx.moveTo(px, py)
+    }
+    ctx.stroke()
+    for (let q = 0; q < n; q++) {
+      const i = ((q + 0.25) / n) * L
+      ctx.beginPath()
+      ctx.arc(x0 + ux * i - uy * 15, y0 + uy * i + ux * 15, 4, 0, 2 * Math.PI)
+      ctx.fillStyle = I.turqLight
+      ctx.fill()
+    }
+  }
+  wave(0, BORDER / 2, W, BORDER / 2)
+  wave(0, H - BORDER / 2, W, H - BORDER / 2)
+  wave(BORDER / 2, 0, BORDER / 2, H)
+  wave(W - BORDER / 2, 0, W - BORDER / 2, H)
+  ctx.restore()
+  ctx.strokeStyle = I.black
+  ctx.lineWidth = 3
+  ctx.strokeRect(BORDER, BORDER, W - 2 * BORDER, H - 2 * BORDER)
+  ctx.strokeStyle = I.turq
+  ctx.lineWidth = 4
+  ctx.strokeRect(BORDER + 4.5, BORDER + 4.5, W - 2 * BORDER - 9, H - 2 * BORDER - 9)
 }
 
 // MARK: - E. «كوفي»

@@ -4,11 +4,13 @@
 // lies on; the short lines as the builder writes them in each language (CardsSheet.tsx). For each line written:
 //   - its size at its role's least or larger (the body 45, the source lines 34, the labels, the number and «مسلم» 31 px
 //     of the 1080 px card; a story's and a Snap's the same in their own 1080 × 1920), a decorative face with small
-//     letters larger by their measured height (../../web/src/v2/cards/legible.ts faceUp);
+//     letters larger by their measured height (../../web/src/v2/cards/legible.ts faceUp), and the body in the ayah's Hafs
+//     face or in Scheherazade New 400 by theirs too (decision 67: the ayah 64 px, those bodies 55; legible.ts bodyUp);
 //   - its contrast on its ground, every point of its ink's box, the ground smoothed by 6% of its size as the e2e does
 //     (r3's method): 4.5:1, or 3:1 for large text (WCAG 2), its halo the ground where it has one;
 //   - its ink inside the design's writing frame (draw.ts writingFrame: in the seven drawn from the art, a text card's
-//     panel, the cover's and closing card's own frame) and the card, and on a story out of its app's bands;
+//     window, the cover's shape grown (add-on 0072-add171), the cover's and closing card's own frame) and the card, and
+//     on a story out of its app's bands;
 //   - in the seven drawn from the art, the ayah the largest text on its card (r3);
 // and for each name or number in a shape (canvas.dataset.wells, written by draw.ts wellText): its ink's centre within
 // 2% of the shape's diameter from the shape's centre, across and down, and its ink 8% of the diameter inside the ring.
@@ -90,7 +92,7 @@ async function check(kind: Kind, lang: L3, style: Style, shape: Shape, opt: Card
   const band = L.SAFE[shape]
   const frames = draw.writingFrame(style, shape).rects
   const art = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(style)
-  // the designs drawn from the art: a text card inside its panel (its body, crown and foot), the cover and the closing
+  // the designs drawn from the art: a text card inside its window (its body, crown and foot), the cover and the closing
   // card inside the art's own frame (as web/e2e/cards-ill-check.ts holds them)
   const frameOf = (kind: Page['kind']) => (art && frames.length === 6 ? (kind === 'body' ? frames.slice(0, 3) : frames.slice(3)) : frames)
   const n = (counts[style] ??= { lines: 0, cards: 0, wells: 0, unknownGround: 0 })
@@ -173,6 +175,10 @@ describe(`every card legible, every name and number centred (add-on 0072-add170)
     expect(L.faceUp('700 31px "Cards Salawat", "Cards Nastaliq", serif')).toBe(1)
     expect(L.faceUp('400 31px "Cards Salawat", "Cards Naskh", serif')).toBe(1)
     expect(L.leastPx('chrome', '400 31px "Cards Salawat", "Cards Katibeh", serif')).toBe(40)
+    // decision 67: the ayah's Hafs face (0.71 of the naskh) and Scheherazade New 400 as a body (0.82), held as the body
+    expect(L.leastPx('body', '400 62px "Cards Hafs", "Amiri Arabic", "Amiri", serif')).toBe(64)
+    expect(L.leastPx('body', '400 52px "Cards Salawat", "Cards Naskh Wide", serif')).toBe(55)
+    expect(L.leastPx('source', '400 34px "Cards Salawat", "Cards Naskh Wide", serif')).toBe(34)
     expect(L.isLarge(67, false)).toBe(true)
     expect(L.isLarge(66, false)).toBe(false)
     expect(L.isLarge(52, true)).toBe(true)
