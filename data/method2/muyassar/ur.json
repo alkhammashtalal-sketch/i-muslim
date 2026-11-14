@@ -594,24 +594,18 @@
    "id": "quran:12:13",
    "ar": "قال يعقوب: إني لَيؤلم نفسي مفارقته لي إذا ذهبتم به إلى المراعي، وأخشى أن يأكله الذئب، وأنتم عنه غافلون منشغلون.",
    "sentences": [
-    "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، اور مجھے ڈر ہے (أَن يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ)، یعنی مشغول۔"
+    "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، اور مجھے ڈر ہے کہ اسے بھیڑیا کھا جائے اور تم اس سے غافل اور مشغول ہو۔"
    ],
-   "text": "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، اور مجھے ڈر ہے (أَن يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ)، یعنی مشغول۔",
+   "text": "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، اور مجھے ڈر ہے کہ اسے بھیڑیا کھا جائے اور تم اس سے غافل اور مشغول ہو۔",
    "backSentences": [
-    "Yaqub said: it pains me that he be separated from me when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), that is, occupied."
+    "Yaqub said: it pains me that he be separated from me when you take him to the pastures, and I fear that the wolf will eat him while you are heedless of him and occupied."
    ],
-   "backTranslation": "Yaqub said: it pains me that he be separated from me when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), that is, occupied.",
+   "backTranslation": "Yaqub said: it pains me that he be separated from me when you take him to the pastures, and I fear that the wolf will eat him while you are heedless of him and occupied.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "12:13",
-     "ar": "أن يأكله الذئب، وأنتم عنه غافلون"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:12:16",
@@ -1837,13 +1831,13 @@
    "id": "quran:15:96",
    "ar": "إنَّا كَفَيْناك المستهزئين الساخرين من زعماء قريش، الذين اتخذوا شريكًا مع الله من الأوثان وغيرها، فسوف يعلمون عاقبة عملهم في الدنيا والآخرة.",
    "sentences": [
-    "ہم نے قریش کے سرداروں میں سے مذاق اڑانے والوں سے آپ کے لیے کفایت کر دی، جنہوں نے اللہ کے ساتھ بتوں وغیرہ میں سے شریک بنا رکھا ہے، تو وہ جلد جان لیں گے دنیا اور آخرت میں اپنے عمل کا انجام۔"
+    "(إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ)، یعنی قریش کے سرداروں میں سے مذاق اڑانے والے، جنہوں نے اللہ کے ساتھ بتوں وغیرہ میں سے شریک بنا رکھا ہے، تو وہ جلد جان لیں گے دنیا اور آخرت میں اپنے عمل کا انجام۔"
    ],
-   "text": "ہم نے قریش کے سرداروں میں سے مذاق اڑانے والوں سے آپ کے لیے کفایت کر دی، جنہوں نے اللہ کے ساتھ بتوں وغیرہ میں سے شریک بنا رکھا ہے، تو وہ جلد جان لیں گے دنیا اور آخرت میں اپنے عمل کا انجام۔",
+   "text": "(إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ)، یعنی قریش کے سرداروں میں سے مذاق اڑانے والے، جنہوں نے اللہ کے ساتھ بتوں وغیرہ میں سے شریک بنا رکھا ہے، تو وہ جلد جان لیں گے دنیا اور آخرت میں اپنے عمل کا انجام۔",
    "backSentences": [
-    "We have sufficed you against the mockers among the leaders of Quraysh, who have set up a partner with Allah from idols and others, so they will soon know the outcome of their deeds in this world and the Hereafter."
+    "(inna kafaynaka l-mustahzi'ina), that is, the mockers among the leaders of Quraysh, who have set up a partner with Allah from idols and others, so they will soon know the outcome of their deeds in this world and the Hereafter."
    ],
-   "backTranslation": "We have sufficed you against the mockers among the leaders of Quraysh, who have set up a partner with Allah from idols and others, so they will soon know the outcome of their deeds in this world and the Hereafter.",
+   "backTranslation": "(inna kafaynaka l-mustahzi'ina), that is, the mockers among the leaders of Quraysh, who have set up a partner with Allah from idols and others, so they will soon know the outcome of their deeds in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -2099,29 +2093,22 @@
    "id": "quran:16:49",
    "ar": "ولله وحده يسجد كل ما في السموات وما في الأرض مِن دابة، والملائكة يسجدون لله، وهم لا يستكبرون عن عبادته. وخصَّهم بالذكر بعد العموم لفَضْلهم وشرفهم وكثرة عبادتهم.",
    "sentences": [
-    "اور اکیلے اللہ ہی کو وہ سب سجدہ کرتا ہے جو آسمانوں میں ہے اور (وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ) اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔",
+    "اور اکیلے اللہ ہی کو وہ سب سجدہ کرتا ہے جو آسمانوں میں ہے اور جو زمین میں ہے، ہر جاندار، اور فرشتے اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔",
     "اور عمومی ذکر کے بعد انہیں خاص طور پر ذکر کیا ان کی فضیلت، شرف اور کثرتِ عبادت کی وجہ سے۔"
    ],
-   "text": "اور اکیلے اللہ ہی کو وہ سب سجدہ کرتا ہے جو آسمانوں میں ہے اور (وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ) اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔ اور عمومی ذکر کے بعد انہیں خاص طور پر ذکر کیا ان کی فضیلت، شرف اور کثرتِ عبادت کی وجہ سے۔",
+   "text": "اور اکیلے اللہ ہی کو وہ سب سجدہ کرتا ہے جو آسمانوں میں ہے اور جو زمین میں ہے، ہر جاندار، اور فرشتے اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔ اور عمومی ذکر کے بعد انہیں خاص طور پر ذکر کیا ان کی فضیلت، شرف اور کثرتِ عبادت کی وجہ سے۔",
    "backSentences": [
-    "And to Allah alone prostrates everything in the heavens and (wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah and are not arrogant toward worshipping Him.",
+    "And to Allah alone prostrates everything in the heavens and on the earth, every creature, and the angels prostrate to Allah and are not arrogant toward worshipping Him.",
     "And He mentioned them specifically after the general mention because of their merit, honour and abundant worship."
    ],
-   "backTranslation": "And to Allah alone prostrates everything in the heavens and (wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah and are not arrogant toward worshipping Him. And He mentioned them specifically after the general mention because of their merit, honour and abundant worship.",
-   "glossaryTerms": [],
+   "backTranslation": "And to Allah alone prostrates everything in the heavens and on the earth, every creature, and the angels prostrate to Allah and are not arrogant toward worshipping Him. And He mentioned them specifically after the general mention because of their merit, honour and abundant worship.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "16:49",
-     "ar": "وما في الأرض مِن دابة، والملائكة"
-    }
-   ],
-   "termExceptions": {
-    "m.malaikah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:16:54",
@@ -3034,26 +3021,20 @@
    "id": "quran:18:62",
    "ar": "فلما فارقا المكان الذي نسيا فيه الحوت وشعر موسى بالجوع، قال لخادمه: أحضر إلينا غداءنا، لقد لقينا من سفرنا هذا تعبًا.",
    "sentences": [
-    "تو جب وہ دونوں اس جگہ سے آگے بڑھ گئے جہاں مچھلی کو بھولے تھے اور موسیٰ کو بھوک محسوس ہوئی، تو انہوں نے اپنے خادم سے کہا: لاؤ (غَدَاءَنَا لَقَدْ لَقِينَا مِن سَفَرِنَا هَٰذَا)، یعنی بڑی تھکن۔"
+    "تو جب وہ دونوں اس جگہ سے آگے بڑھ گئے جہاں مچھلی کو بھولے تھے اور موسیٰ کو بھوک محسوس ہوئی، تو انہوں نے اپنے خادم سے کہا: ہمارا کھانا ہمارے پاس لاؤ، ہمیں اپنے اس سفر سے بڑی تھکن پہنچی ہے۔"
    ],
-   "text": "تو جب وہ دونوں اس جگہ سے آگے بڑھ گئے جہاں مچھلی کو بھولے تھے اور موسیٰ کو بھوک محسوس ہوئی، تو انہوں نے اپنے خادم سے کہا: لاؤ (غَدَاءَنَا لَقَدْ لَقِينَا مِن سَفَرِنَا هَٰذَا)، یعنی بڑی تھکن۔",
+   "text": "تو جب وہ دونوں اس جگہ سے آگے بڑھ گئے جہاں مچھلی کو بھولے تھے اور موسیٰ کو بھوک محسوس ہوئی، تو انہوں نے اپنے خادم سے کہا: ہمارا کھانا ہمارے پاس لاؤ، ہمیں اپنے اس سفر سے بڑی تھکن پہنچی ہے۔",
    "backSentences": [
-    "So when the two had moved on from the place where they forgot the fish and Musa felt hungry, he said to his servant: bring (ghada'ana laqad laqina min safarina hadha), that is, great fatigue."
+    "So when the two had moved on from the place where they forgot the fish and Musa felt hungry, he said to his servant: bring us our meal, we have met with great fatigue from this journey of ours."
    ],
-   "backTranslation": "So when the two had moved on from the place where they forgot the fish and Musa felt hungry, he said to his servant: bring (ghada'ana laqad laqina min safarina hadha), that is, great fatigue.",
+   "backTranslation": "So when the two had moved on from the place where they forgot the fish and Musa felt hungry, he said to his servant: bring us our meal, we have met with great fatigue from this journey of ours.",
    "glossaryTerms": [
     "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "18:62",
-     "ar": "غداءنا، لقد لقينا من سفرنا هذا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:18:66",
@@ -3154,26 +3135,20 @@
    "id": "quran:18:75",
    "ar": "قال الخَضِر لموسى معاتبًا ومذكرًا: ألم أقل لك إنك لن تستطيع معي صبرًا على ما ترى من أفعالي مما لم تحط به خُبْرًا؟",
    "sentences": [
-    "خضر نے موسیٰ سے ملامت کرتے اور یاد دلاتے ہوئے کہا: (أَلَمْ أَقُل لَّكَ إِنَّكَ لَن تَسْتَطِيعَ مَعِيَ صَبْرًا) اس پر جو تم میرے کاموں میں سے دیکھو گے جس کا تمہیں علم کے لحاظ سے احاطہ نہیں؟"
+    "خضر نے موسیٰ سے ملامت کرتے اور یاد دلاتے ہوئے کہا: کیا میں نے تم سے نہیں کہا تھا کہ تم میرے ساتھ ہرگز صبر نہیں کر سکو گے اس پر جو تم میرے کاموں میں سے دیکھو گے جس کا تمہیں علم کے لحاظ سے احاطہ نہیں؟"
    ],
-   "text": "خضر نے موسیٰ سے ملامت کرتے اور یاد دلاتے ہوئے کہا: (أَلَمْ أَقُل لَّكَ إِنَّكَ لَن تَسْتَطِيعَ مَعِيَ صَبْرًا) اس پر جو تم میرے کاموں میں سے دیکھو گے جس کا تمہیں علم کے لحاظ سے احاطہ نہیں؟",
+   "text": "خضر نے موسیٰ سے ملامت کرتے اور یاد دلاتے ہوئے کہا: کیا میں نے تم سے نہیں کہا تھا کہ تم میرے ساتھ ہرگز صبر نہیں کر سکو گے اس پر جو تم میرے کاموں میں سے دیکھو گے جس کا تمہیں علم کے لحاظ سے احاطہ نہیں؟",
    "backSentences": [
-    "Al-Khidr said to Musa, rebuking and reminding: (alam aqul laka innaka lan tastati'a ma'iya sabran) over what you see of my actions, of which you have no encompassing knowledge?"
+    "Al-Khidr said to Musa, rebuking and reminding: did I not tell you that you would never be able to be patient with me over what you see of my actions, of which you have no encompassing knowledge?"
    ],
-   "backTranslation": "Al-Khidr said to Musa, rebuking and reminding: (alam aqul laka innaka lan tastati'a ma'iya sabran) over what you see of my actions, of which you have no encompassing knowledge?",
+   "backTranslation": "Al-Khidr said to Musa, rebuking and reminding: did I not tell you that you would never be able to be patient with me over what you see of my actions, of which you have no encompassing knowledge?",
    "glossaryTerms": [
     "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "18:75",
-     "ar": "ألم أقل لك إنك لن تستطيع معي صبرًا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:18:79",
@@ -3475,24 +3450,18 @@
    "id": "quran:19:20",
    "ar": "قالت مريم للمَلَك: كيف يكون لي غلام، ولم يمسسني بشر بنكاحٍ حلال، ولم أكُ زانية؟",
    "sentences": [
-    "مریم نے فرشتے سے کہا: کیسے (يَكُونُ لِي غُلَامٌ وَلَمْ يَمْسَسْنِي بَشَرٌ) حلال نکاح کے ساتھ اور میں بدکار نہ تھی؟"
+    "مریم نے فرشتے سے کہا: میرے ہاں لڑکا کیسے ہو سکتا ہے جبکہ کسی انسان نے مجھے حلال نکاح کے ساتھ ہاتھ نہیں لگایا اور میں بدکار نہ تھی؟"
    ],
-   "text": "مریم نے فرشتے سے کہا: کیسے (يَكُونُ لِي غُلَامٌ وَلَمْ يَمْسَسْنِي بَشَرٌ) حلال نکاح کے ساتھ اور میں بدکار نہ تھی؟",
+   "text": "مریم نے فرشتے سے کہا: میرے ہاں لڑکا کیسے ہو سکتا ہے جبکہ کسی انسان نے مجھے حلال نکاح کے ساتھ ہاتھ نہیں لگایا اور میں بدکار نہ تھی؟",
    "backSentences": [
-    "Maryam said to the angel: how (yakunu li ghulamun walam yamsasni basharun) in lawful marriage and I was not unchaste?"
+    "Maryam said to the angel: how can I have a boy when no human has touched me in lawful marriage and I was not unchaste?"
    ],
-   "backTranslation": "Maryam said to the angel: how (yakunu li ghulamun walam yamsasni basharun) in lawful marriage and I was not unchaste?",
+   "backTranslation": "Maryam said to the angel: how can I have a boy when no human has touched me in lawful marriage and I was not unchaste?",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "19:20",
-     "ar": "يكون لي غلام، ولم يمسسني بشر"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:19:22",
@@ -3574,13 +3543,13 @@
    "id": "quran:19:33",
    "ar": "والسلامة والأمان عليَّ من الله يوم وُلِدْتُ، ويوم أموت، ويوم أُبعث حيًا يوم القيامة.",
    "sentences": [
-    "اور مجھ پر اللہ کی طرف سے سلامتی اور امن ہے (يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا)، قیامت کے دن۔"
+    "اور مجھ پر اللہ کی طرف سے سلامتی اور امن ہے جس دن میں پیدا ہوا اور جس دن میں مروں گا اور جس دن قیامت کے دن زندہ اٹھایا جاؤں گا۔"
    ],
-   "text": "اور مجھ پر اللہ کی طرف سے سلامتی اور امن ہے (يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا)، قیامت کے دن۔",
+   "text": "اور مجھ پر اللہ کی طرف سے سلامتی اور امن ہے جس دن میں پیدا ہوا اور جس دن میں مروں گا اور جس دن قیامت کے دن زندہ اٹھایا جاؤں گا۔",
    "backSentences": [
-    "And safety and security from Allah are upon me on (yawma wulidttu wayawma amutu wayawma ub'athu hayyan), on the Day of Resurrection."
+    "And safety and security from Allah are upon me on the day I was born, the day I die and the day I am raised alive on the Day of Resurrection."
    ],
-   "backTranslation": "And safety and security from Allah are upon me on (yawma wulidttu wayawma amutu wayawma ub'athu hayyan), on the Day of Resurrection.",
+   "backTranslation": "And safety and security from Allah are upon me on the day I was born, the day I die and the day I am raised alive on the Day of Resurrection.",
    "glossaryTerms": [
     "m.allah",
     "m.qiyamah"
@@ -3588,13 +3557,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "19:33",
-     "ar": "يوم وُلِدْتُ، ويوم أموت، ويوم أُبعث حيًا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:19:36",
@@ -3638,26 +3601,20 @@
    "id": "quran:19:42",
    "ar": "إذ قال لأبيه آزر: يا أبت لأي شيء تعبد من الأصنام ما لا يسمع ولا يبصر، ولا يدفع عنك شيئًا من دون الله؟",
    "sentences": [
-    "جب انہوں نے اپنے باپ آزر سے کہا: ابا جان، آپ بتوں میں سے ایسے کی عبادت کیوں کرتے ہیں (مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا) آپ سے کچھ دور نہیں کرتا، اللہ کے سوا؟"
+    "جب انہوں نے اپنے باپ آزر سے کہا: ابا جان، آپ بتوں میں سے ایسے کی عبادت کیوں کرتے ہیں جو نہ سنتا ہے نہ دیکھتا ہے اور اللہ کے سوا آپ سے کچھ دور نہیں کرتا؟"
    ],
-   "text": "جب انہوں نے اپنے باپ آزر سے کہا: ابا جان، آپ بتوں میں سے ایسے کی عبادت کیوں کرتے ہیں (مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا) آپ سے کچھ دور نہیں کرتا، اللہ کے سوا؟",
+   "text": "جب انہوں نے اپنے باپ آزر سے کہا: ابا جان، آپ بتوں میں سے ایسے کی عبادت کیوں کرتے ہیں جو نہ سنتا ہے نہ دیکھتا ہے اور اللہ کے سوا آپ سے کچھ دور نہیں کرتا؟",
    "backSentences": [
-    "When he said to his father Azar: O my father, why do you worship, of the idols, (ma la yasma'u wala yubsiru wala) ward off anything from you, besides Allah?"
+    "When he said to his father Azar: O my father, why do you worship, of the idols, what neither hears nor sees and does not ward off anything from you besides Allah?"
    ],
-   "backTranslation": "When he said to his father Azar: O my father, why do you worship, of the idols, (ma la yasma'u wala yubsiru wala) ward off anything from you, besides Allah?",
+   "backTranslation": "When he said to his father Azar: O my father, why do you worship, of the idols, what neither hears nor sees and does not ward off anything from you besides Allah?",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "19:42",
-     "ar": "ما لا يسمع ولا يبصر، ولا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:19:48",
@@ -4953,13 +4910,13 @@
    "id": "quran:20:125",
    "ar": "قال المعرِض عن ذكر الله: ربِّ لِمَ حَشَرْتني أعمى، وقد كنت بصيرًا في الدنيا؟",
    "sentences": [
-    "اللہ کے ذکر سے منہ پھیرنے والا کہے گا: (رَبِّ لِمَ حَشَرْتَنِي أَعْمَىٰ وَقَدْ كُنتُ بَصِيرًا) دنیا میں؟"
+    "اللہ کے ذکر سے منہ پھیرنے والا کہے گا: اے میرے رب، تو نے مجھے اندھا کیوں اٹھایا جبکہ میں دنیا میں دیکھنے والا تھا؟"
    ],
-   "text": "اللہ کے ذکر سے منہ پھیرنے والا کہے گا: (رَبِّ لِمَ حَشَرْتَنِي أَعْمَىٰ وَقَدْ كُنتُ بَصِيرًا) دنیا میں؟",
+   "text": "اللہ کے ذکر سے منہ پھیرنے والا کہے گا: اے میرے رب، تو نے مجھے اندھا کیوں اٹھایا جبکہ میں دنیا میں دیکھنے والا تھا؟",
    "backSentences": [
-    "The one who turned away from the remembrance of Allah will say: (rabbi lima hashartani a'ma waqad kuntu basiran) in this world?"
+    "The one who turned away from the remembrance of Allah will say: my Lord, why did You raise me blind while I was sighted in this world?"
    ],
-   "backTranslation": "The one who turned away from the remembrance of Allah will say: (rabbi lima hashartani a'ma waqad kuntu basiran) in this world?",
+   "backTranslation": "The one who turned away from the remembrance of Allah will say: my Lord, why did You raise me blind while I was sighted in this world?",
    "glossaryTerms": [
     "m.allah",
     "m.dunya"
@@ -4967,13 +4924,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "20:125",
-     "ar": "ربِّ لِمَ حَشَرْتني أعمى، وقد كنت بصيرًا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:20:126",
@@ -5605,17 +5556,17 @@
    "sentences": [
     "اور لوگوں میں سے کوئی ایسا ہے جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتا ہے، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتا ہے، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور وہ اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛",
     "کیونکہ اس کا کفر اس کے لیے اس کی دنیا میں مقرر کردہ چیز کو نہیں بدلتا، اور آگ میں داخل ہو کر آخرت کھو دی، اور یہ واضح کھلا خسارہ ہے۔",
-    "وہ خسارے والا عبادت کرتا ہے (مِن دُونِ اللَّهِ مَا لَا يَضُرُّهُ)، اگر وہ اسے چھوڑ دے اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔",
+    "وہ خسارے والا اللہ کے سوا اس کی عبادت کرتا ہے جو اسے چھوڑ دے تو اسے نقصان نہیں دیتا اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔",
     "وہ اسے پکارتا ہے جس کا یقینی نقصان اس کے نفع سے زیادہ قریب ہے، کتنا برا ہے وہ معبود مددگار ہو کر، اور کتنا برا ہے ساتھی ہو کر۔"
    ],
-   "text": "اور لوگوں میں سے کوئی ایسا ہے جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتا ہے، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتا ہے، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور وہ اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛ کیونکہ اس کا کفر اس کے لیے اس کی دنیا میں مقرر کردہ چیز کو نہیں بدلتا، اور آگ میں داخل ہو کر آخرت کھو دی، اور یہ واضح کھلا خسارہ ہے۔ وہ خسارے والا عبادت کرتا ہے (مِن دُونِ اللَّهِ مَا لَا يَضُرُّهُ)، اگر وہ اسے چھوڑ دے اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔ وہ اسے پکارتا ہے جس کا یقینی نقصان اس کے نفع سے زیادہ قریب ہے، کتنا برا ہے وہ معبود مددگار ہو کر، اور کتنا برا ہے ساتھی ہو کر۔",
+   "text": "اور لوگوں میں سے کوئی ایسا ہے جو کمزوری اور شک کے ساتھ اسلام میں داخل ہوتا ہے، تو وہ اللہ کی عبادت تذبذب کے ساتھ کرتا ہے، اس شخص کی طرح جو پہاڑ یا دیوار کے کنارے پر کھڑا ہو اور اپنے کھڑے ہونے میں جما نہ رہے، اور وہ اپنے ایمان کو اپنی دنیا سے باندھ دیتا ہے، تو اگر وہ صحت اور کشادگی میں جیے تو اپنی عبادت پر قائم رہتا ہے، اور اگر اسے کسی ناپسندیدہ بات اور سختی کی آزمائش پہنچے تو اس کی نحوست اپنے دین کی طرف منسوب کرتا ہے، چنانچہ اس سے پلٹ جاتا ہے جیسے کوئی سیدھے رہنے کے بعد اپنے چہرے کے بل الٹ جائے، تو اس نے اس کے ذریعے دنیا کھو دی؛ کیونکہ اس کا کفر اس کے لیے اس کی دنیا میں مقرر کردہ چیز کو نہیں بدلتا، اور آگ میں داخل ہو کر آخرت کھو دی، اور یہ واضح کھلا خسارہ ہے۔ وہ خسارے والا اللہ کے سوا اس کی عبادت کرتا ہے جو اسے چھوڑ دے تو اسے نقصان نہیں دیتا اور اس کی عبادت کرے تو نفع نہیں دیتا، یہی حق سے دور گمراہی ہے۔ وہ اسے پکارتا ہے جس کا یقینی نقصان اس کے نفع سے زیادہ قریب ہے، کتنا برا ہے وہ معبود مددگار ہو کر، اور کتنا برا ہے ساتھی ہو کر۔",
    "backSentences": [
     "Among people is one who enters Islam with weakness and doubt, so he worships Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and he ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world;",
     "for his disbelief does not change what was decreed for him in his worldly life, and he lost the Hereafter by entering the Fire, and that is a clear, evident loss.",
-    "That loser worships (min duni Allahi ma la yadurruhu), if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth.",
+    "That loser worships besides Allah what does not harm him if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth.",
     "He calls on one whose sure harm is nearer than his benefit; how evil is that object of worship as a helper, and how evil as a companion."
    ],
-   "backTranslation": "Among people is one who enters Islam with weakness and doubt, so he worships Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and he ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world; for his disbelief does not change what was decreed for him in his worldly life, and he lost the Hereafter by entering the Fire, and that is a clear, evident loss. That loser worships (min duni Allahi ma la yadurruhu), if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth. He calls on one whose sure harm is nearer than his benefit; how evil is that object of worship as a helper, and how evil as a companion.",
+   "backTranslation": "Among people is one who enters Islam with weakness and doubt, so he worships Allah wavering, like one who stands at the edge of a mountain or wall, not steady in his standing, and he ties his faith to his worldly life; so if he lives in health and ease he continues his worship, and if a trial of something unpleasant and hardship befalls him he attributes its ill omen to his religion and turns back from it like one who falls on his face after being upright; thereby he has lost this world; for his disbelief does not change what was decreed for him in his worldly life, and he lost the Hereafter by entering the Fire, and that is a clear, evident loss. That loser worships besides Allah what does not harm him if he leaves it and does not benefit him if he worships it; that is the misguidance far from the truth. He calls on one whose sure harm is nearer than his benefit; how evil is that object of worship as a helper, and how evil as a companion.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -5626,25 +5577,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "22:12",
-     "ar": "من دون الله ما لا يضره"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:22:14",
    "ar": "إن الله يدخل الذين آمنوا بالله ورسوله، وثبتوا على ذلك، وعملوا الصالحات، جنات تجري من تحت أشجارها الأنهار، إن الله يفعل ما يريد من ثواب أهل طاعته تفضلا وعقاب أهل معصيته عدلا.",
    "sentences": [
-    "بے شک اللہ ان لوگوں کو جو اللہ اور اس کے رسول پر ایمان لائے اور اس پر ثابت رہے اور نیک عمل کیے ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے بہتی ہیں (الْأَنْهَارُ ۚ إِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ)، اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔"
+    "بے شک اللہ ان لوگوں کو جو اللہ اور اس کے رسول پر ایمان لائے اور اس پر ثابت رہے اور نیک عمل کیے ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے نہریں بہتی ہیں، بے شک اللہ جو چاہتا ہے کرتا ہے، اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔"
    ],
-   "text": "بے شک اللہ ان لوگوں کو جو اللہ اور اس کے رسول پر ایمان لائے اور اس پر ثابت رہے اور نیک عمل کیے ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے بہتی ہیں (الْأَنْهَارُ ۚ إِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ)، اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔",
+   "text": "بے شک اللہ ان لوگوں کو جو اللہ اور اس کے رسول پر ایمان لائے اور اس پر ثابت رہے اور نیک عمل کیے ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے نہریں بہتی ہیں، بے شک اللہ جو چاہتا ہے کرتا ہے، اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔",
    "backSentences": [
-    "Allah will admit those who believed in Allah and His Messenger, remained firm on that and did righteous deeds, into gardens beneath whose trees flow (al-'anharu inna Allaha yaf'alu ma yuridu), rewarding the people of His obedience by grace and punishing the people of His disobedience with justice."
+    "Allah will admit those who believed in Allah and His Messenger, remained firm on that and did righteous deeds, into gardens beneath whose trees rivers flow; Allah does what He wills, rewarding the people of His obedience by grace and punishing the people of His disobedience with justice."
    ],
-   "backTranslation": "Allah will admit those who believed in Allah and His Messenger, remained firm on that and did righteous deeds, into gardens beneath whose trees flow (al-'anharu inna Allaha yaf'alu ma yuridu), rewarding the people of His obedience by grace and punishing the people of His disobedience with justice.",
+   "backTranslation": "Allah will admit those who believed in Allah and His Messenger, remained firm on that and did righteous deeds, into gardens beneath whose trees rivers flow; Allah does what He wills, rewarding the people of His obedience by grace and punishing the people of His disobedience with justice.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -5652,13 +5597,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "22:14",
-     "ar": "الأنهار، إن الله يفعل ما يريد"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:22:16",
@@ -6080,26 +6019,20 @@
    "id": "quran:23:28",
    "ar": "فإذا علوت السفينة مستقرًا عليها أنت ومن معك آمنين من الغرق، فقل: الحمد لله الذي نجَّانا من القوم الكافرين.",
    "sentences": [
-    "پھر جب تم اور تمہارے ساتھ والے کشتی پر چڑھ کر اس پر ٹھہر جاؤ، ڈوبنے سے بے خوف، (فَقُلِ الْحَمْدُ لِلَّهِ الَّذِي نَجَّانَا مِنَ الْقَوْمِ) کافروں۔"
+    "پھر جب تم اور تمہارے ساتھ والے کشتی پر چڑھ کر اس پر ٹھہر جاؤ، ڈوبنے سے بے خوف، تو کہو: تمام تعریف اس اللہ کے لیے ہے جس نے ہمیں کافروں کی قوم سے نجات دی۔"
    ],
-   "text": "پھر جب تم اور تمہارے ساتھ والے کشتی پر چڑھ کر اس پر ٹھہر جاؤ، ڈوبنے سے بے خوف، (فَقُلِ الْحَمْدُ لِلَّهِ الَّذِي نَجَّانَا مِنَ الْقَوْمِ) کافروں۔",
+   "text": "پھر جب تم اور تمہارے ساتھ والے کشتی پر چڑھ کر اس پر ٹھہر جاؤ، ڈوبنے سے بے خوف، تو کہو: تمام تعریف اس اللہ کے لیے ہے جس نے ہمیں کافروں کی قوم سے نجات دی۔",
    "backSentences": [
-    "Then when you and those with you have boarded the ship and settled on it, safe from drowning, (faquli l-hamdu lillahi ladhi najjana mina l-qawmi) of the disbelievers."
+    "Then when you and those with you have boarded the ship and settled on it, safe from drowning, say: all praise is for Allah who saved us from the people of the disbelievers."
    ],
-   "backTranslation": "Then when you and those with you have boarded the ship and settled on it, safe from drowning, (faquli l-hamdu lillahi ladhi najjana mina l-qawmi) of the disbelievers.",
+   "backTranslation": "Then when you and those with you have boarded the ship and settled on it, safe from drowning, say: all praise is for Allah who saved us from the people of the disbelievers.",
    "glossaryTerms": [
     "m.kuffar"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "23:28",
-     "ar": "فقل: الحمد لله الذي نجَّانا من القوم"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:23:35",
@@ -7208,13 +7141,13 @@
    "id": "quran:25:55",
    "ar": "ومع كل هذه الدلائل على قدرة الله وإنعامه على خلقه يَعبدُ الكفار مِن دون الله ما لا ينفعهم إن عبدوه، ولا يضرهم إن تركوا عبادته، وكان الكافر عونًا للشيطان على ربه بالشرك في عبادة الله، مُظَاهِرًا له على معصيته.",
    "sentences": [
-    "اور اللہ کی قدرت اور مخلوق پر اس کے انعام کی ان تمام دلیلوں کے باوجود کافر عبادت کرتے ہیں (مِن دُونِ اللَّهِ مَا لَا يَنفَعُهُمْ) اگر وہ ان کی عبادت کریں اور اگر وہ ان کی عبادت چھوڑ دیں تو انہیں نقصان نہیں پہنچاتے، اور کافر اللہ کی عبادت میں شرک کر کے اپنے رب کے خلاف شیطان کا مددگار ہے، اس کی نافرمانی میں اس کا پشت پناہ بنا ہوا ہے۔"
+    "اور اللہ کی قدرت اور مخلوق پر اس کے انعام کی ان تمام دلیلوں کے باوجود کافر اللہ کے سوا ان کی عبادت کرتے ہیں جو اگر وہ ان کی عبادت کریں تو انہیں نفع نہیں دیتے اور اگر وہ ان کی عبادت چھوڑ دیں تو انہیں نقصان نہیں پہنچاتے، اور کافر اللہ کی عبادت میں شرک کر کے اپنے رب کے خلاف شیطان کا مددگار ہے، اس کی نافرمانی میں اس کا پشت پناہ بنا ہوا ہے۔"
    ],
-   "text": "اور اللہ کی قدرت اور مخلوق پر اس کے انعام کی ان تمام دلیلوں کے باوجود کافر عبادت کرتے ہیں (مِن دُونِ اللَّهِ مَا لَا يَنفَعُهُمْ) اگر وہ ان کی عبادت کریں اور اگر وہ ان کی عبادت چھوڑ دیں تو انہیں نقصان نہیں پہنچاتے، اور کافر اللہ کی عبادت میں شرک کر کے اپنے رب کے خلاف شیطان کا مددگار ہے، اس کی نافرمانی میں اس کا پشت پناہ بنا ہوا ہے۔",
+   "text": "اور اللہ کی قدرت اور مخلوق پر اس کے انعام کی ان تمام دلیلوں کے باوجود کافر اللہ کے سوا ان کی عبادت کرتے ہیں جو اگر وہ ان کی عبادت کریں تو انہیں نفع نہیں دیتے اور اگر وہ ان کی عبادت چھوڑ دیں تو انہیں نقصان نہیں پہنچاتے، اور کافر اللہ کی عبادت میں شرک کر کے اپنے رب کے خلاف شیطان کا مددگار ہے، اس کی نافرمانی میں اس کا پشت پناہ بنا ہوا ہے۔",
    "backSentences": [
-    "Despite all these proofs of Allah's power and His favour upon His creation, the disbelievers worship (min duni Allahi ma la yanfa'uhum) if they worship it and does not harm them if they leave its worship; and the disbeliever is a helper of Satan against his Lord by associating others in the worship of Allah, backing him in disobeying Him."
+    "Despite all these proofs of Allah's power and His favour upon His creation, the disbelievers worship besides Allah what does not benefit them if they worship it and does not harm them if they leave its worship; and the disbeliever is a helper of Satan against his Lord by associating others in the worship of Allah, backing him in disobeying Him."
    ],
-   "backTranslation": "Despite all these proofs of Allah's power and His favour upon His creation, the disbelievers worship (min duni Allahi ma la yanfa'uhum) if they worship it and does not harm them if they leave its worship; and the disbeliever is a helper of Satan against his Lord by associating others in the worship of Allah, backing him in disobeying Him.",
+   "backTranslation": "Despite all these proofs of Allah's power and His favour upon His creation, the disbelievers worship besides Allah what does not benefit them if they worship it and does not harm them if they leave its worship; and the disbeliever is a helper of Satan against his Lord by associating others in the worship of Allah, backing him in disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -7225,13 +7158,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "25:55",
-     "ar": "مِن دون الله ما لا ينفعهم"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:25:56",
@@ -7281,15 +7208,15 @@
    "id": "quran:25:59",
    "ar": "الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى على العرش- أي علا وارتفع- استواءً يليق بجلاله، هو الرحمن، فاسأل - أيها النبي - به خبيرًا، يعني بذلك سبحانه نفسه الكريمة، فهو الذي يعلم صفاته وعظمته وجلاله. ولا أحد من البشر أعلم بالله ولا أخبر به من عبده ورسوله محمد صلى الله عليه وسلم.",
    "sentences": [
-    "جس نے آسمانوں (وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ) یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔",
+    "جس نے آسمانوں اور زمین کو اور جو کچھ ان کے درمیان ہے چھ دن میں پیدا کیا، پھر وہ عرش پر مستوی ہوا، یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔",
     "اور انسانوں میں سے کوئی بھی اللہ کو اس کے بندے اور رسول محمد ﷺ سے زیادہ نہیں جانتا اور نہ ان سے زیادہ اس سے باخبر ہے۔"
    ],
-   "text": "جس نے آسمانوں (وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ) یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔ اور انسانوں میں سے کوئی بھی اللہ کو اس کے بندے اور رسول محمد ﷺ سے زیادہ نہیں جانتا اور نہ ان سے زیادہ اس سے باخبر ہے۔",
+   "text": "جس نے آسمانوں اور زمین کو اور جو کچھ ان کے درمیان ہے چھ دن میں پیدا کیا، پھر وہ عرش پر مستوی ہوا، یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔ اور انسانوں میں سے کوئی بھی اللہ کو اس کے بندے اور رسول محمد ﷺ سے زیادہ نہیں جانتا اور نہ ان سے زیادہ اس سے باخبر ہے۔",
    "backSentences": [
-    "He who created the heavens (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty.",
+    "He who created the heavens and the earth and what is between them in six days, then rose over the Throne, that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty.",
     "And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ."
    ],
-   "backTranslation": "He who created the heavens (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty. And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ.",
+   "backTranslation": "He who created the heavens and the earth and what is between them in six days, then rose over the Throne, that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty. And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
@@ -7299,13 +7226,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "25:59",
-     "ar": "والأرض وما بينهما في ستة أيام، ثم استوى على العرش"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:25:64",
@@ -7354,41 +7275,33 @@
    "ar": "والذين يوحدون الله، ولا يدعون ولا يعبدون إلهًا غيره، ولا يقتلون النفس التي حرَّم الله قتلها إلا بما يحق قتلها به: من كفر بعد إيمان، أو زنى بعد زواج، أو قتل نفس عدوانًا، ولا يزنون، بل يحفظون فروجهم، إلا على أزواجهم أو ما ملكت أيمانهم، ومن يفعل شيئًا من هذه الكبائر يَلْقَ في الآخرة عقابًا. يُضاعَفْ له العذاب يوم القيامة، ويَخْلُدْ فيه ذليلا حقيرًا. (والوعيد بالخلود لمن فعلها كلَّها، أو لمن أشرك بالله). لكن مَن تاب مِن هذه الذنوب توبة نصوحًا وآمن إيمانًا جازمًا مقرونًا بالعمل الصالح، فأولئك يمحو الله عنهم سيئاتهم ويجعل مكانها حسنات؛ بسبب توبتهم وندمهم. وكان الله غفورًا لمن تاب، رحيمًا بعباده حيث دعاهم إلى التوبة بعد مبارزته بأكبر المعاصي. ومن تاب عمَّا ارتكب من الذنوب، وعمل عملا صالحا فإنه بذلك يرجع إلى الله رجوعًا صحيحًا، فيقبل الله توبته ويكفر ذنوبه.",
    "sentences": [
     "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور اس جان کو قتل نہیں کرتے جسے اللہ نے قتل کرنا حرام کیا ہے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، سوائے اپنی بیویوں یا اپنی ملکیت میں آئی ہوئی عورتوں کے، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔",
-    "(يُضَاعَفْ لَهُ الْعَذَابُ يَوْمَ الْقِيَامَةِ وَيَخْلُدْ فِيهِ)، ذلیل اور حقیر ہو کر۔",
+    "قیامت کے دن اس کا عذاب دوگنا کر دیا جائے گا، اور وہ اس میں ذلیل اور حقیر ہو کر ہمیشہ رہے گا۔",
     "(اور ہمیشہ رہنے کی وعید اس کے لیے ہے جو ان سب کا ارتکاب کرے، یا جو اللہ کے ساتھ شرک کرے)۔",
     "لیکن جس نے ان گناہوں سے سچی توبہ کی اور ایسے پختہ ایمان کے ساتھ ایمان لایا جو نیک عمل کے ساتھ ملا ہوا ہو، تو یہی لوگ ہیں جن کی برائیاں اللہ مٹا دیتا ہے اور ان کی جگہ نیکیاں رکھ دیتا ہے؛",
     "ان کی توبہ اور ندامت کی وجہ سے۔",
     "اور اللہ توبہ کرنے والے کے لیے بخشنے والا ہے، اپنے بندوں پر مہربان ہے کہ اس نے انہیں توبہ کی طرف بلایا، حالانکہ وہ سب سے بڑے گناہوں کے ذریعے اس کے مقابل آ چکے تھے۔",
     "اور جس نے اپنے کیے ہوئے گناہوں سے توبہ کی اور نیک عمل کیا تو وہ اس کے ذریعے اللہ کی طرف صحیح طور پر لوٹتا ہے، چنانچہ اللہ اس کی توبہ قبول کرتا ہے اور اس کے گناہ مٹا دیتا ہے۔"
    ],
-   "text": "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور اس جان کو قتل نہیں کرتے جسے اللہ نے قتل کرنا حرام کیا ہے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، سوائے اپنی بیویوں یا اپنی ملکیت میں آئی ہوئی عورتوں کے، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔ (يُضَاعَفْ لَهُ الْعَذَابُ يَوْمَ الْقِيَامَةِ وَيَخْلُدْ فِيهِ)، ذلیل اور حقیر ہو کر۔ (اور ہمیشہ رہنے کی وعید اس کے لیے ہے جو ان سب کا ارتکاب کرے، یا جو اللہ کے ساتھ شرک کرے)۔ لیکن جس نے ان گناہوں سے سچی توبہ کی اور ایسے پختہ ایمان کے ساتھ ایمان لایا جو نیک عمل کے ساتھ ملا ہوا ہو، تو یہی لوگ ہیں جن کی برائیاں اللہ مٹا دیتا ہے اور ان کی جگہ نیکیاں رکھ دیتا ہے؛ ان کی توبہ اور ندامت کی وجہ سے۔ اور اللہ توبہ کرنے والے کے لیے بخشنے والا ہے، اپنے بندوں پر مہربان ہے کہ اس نے انہیں توبہ کی طرف بلایا، حالانکہ وہ سب سے بڑے گناہوں کے ذریعے اس کے مقابل آ چکے تھے۔ اور جس نے اپنے کیے ہوئے گناہوں سے توبہ کی اور نیک عمل کیا تو وہ اس کے ذریعے اللہ کی طرف صحیح طور پر لوٹتا ہے، چنانچہ اللہ اس کی توبہ قبول کرتا ہے اور اس کے گناہ مٹا دیتا ہے۔",
+   "text": "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور اس جان کو قتل نہیں کرتے جسے اللہ نے قتل کرنا حرام کیا ہے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، سوائے اپنی بیویوں یا اپنی ملکیت میں آئی ہوئی عورتوں کے، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔ قیامت کے دن اس کا عذاب دوگنا کر دیا جائے گا، اور وہ اس میں ذلیل اور حقیر ہو کر ہمیشہ رہے گا۔ (اور ہمیشہ رہنے کی وعید اس کے لیے ہے جو ان سب کا ارتکاب کرے، یا جو اللہ کے ساتھ شرک کرے)۔ لیکن جس نے ان گناہوں سے سچی توبہ کی اور ایسے پختہ ایمان کے ساتھ ایمان لایا جو نیک عمل کے ساتھ ملا ہوا ہو، تو یہی لوگ ہیں جن کی برائیاں اللہ مٹا دیتا ہے اور ان کی جگہ نیکیاں رکھ دیتا ہے؛ ان کی توبہ اور ندامت کی وجہ سے۔ اور اللہ توبہ کرنے والے کے لیے بخشنے والا ہے، اپنے بندوں پر مہربان ہے کہ اس نے انہیں توبہ کی طرف بلایا، حالانکہ وہ سب سے بڑے گناہوں کے ذریعے اس کے مقابل آ چکے تھے۔ اور جس نے اپنے کیے ہوئے گناہوں سے توبہ کی اور نیک عمل کیا تو وہ اس کے ذریعے اللہ کی طرف صحیح طور پر لوٹتا ہے، چنانچہ اللہ اس کی توبہ قبول کرتا ہے اور اس کے گناہ مٹا دیتا ہے۔",
    "backSentences": [
     "Those who believe in Allah's oneness, do not call on or worship any god other than Him, do not kill the soul that Allah has forbidden to kill except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, except with their wives or those women who have come into their possession; and whoever does any of these major sins will meet a punishment in the Hereafter.",
-    "(yuda'af lahu l-'adhabu yawma l-qiyamati wayakhlud fihi), humiliated and despised.",
+    "His punishment will be doubled on the Day of Resurrection, and he will remain in it forever, humiliated and despised.",
     "(The threat of remaining forever is for whoever does all of them, or whoever associates others with Allah.)",
     "But whoever repents of these sins with sincere repentance and believes with firm faith joined with righteous action, those are the ones whose evil deeds Allah erases and puts good deeds in their place;",
     "because of their repentance and regret.",
     "And Allah is forgiving to the one who repents and merciful to His servants in that He called them to repentance even after they had stood against Him with the greatest sins.",
     "And whoever repents of the sins he committed and does a righteous deed, by that he returns to Allah rightly, so Allah accepts his repentance and expiates his sins."
    ],
-   "backTranslation": "Those who believe in Allah's oneness, do not call on or worship any god other than Him, do not kill the soul that Allah has forbidden to kill except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, except with their wives or those women who have come into their possession; and whoever does any of these major sins will meet a punishment in the Hereafter. (yuda'af lahu l-'adhabu yawma l-qiyamati wayakhlud fihi), humiliated and despised. (The threat of remaining forever is for whoever does all of them, or whoever associates others with Allah.) But whoever repents of these sins with sincere repentance and believes with firm faith joined with righteous action, those are the ones whose evil deeds Allah erases and puts good deeds in their place; because of their repentance and regret. And Allah is forgiving to the one who repents and merciful to His servants in that He called them to repentance even after they had stood against Him with the greatest sins. And whoever repents of the sins he committed and does a righteous deed, by that he returns to Allah rightly, so Allah accepts his repentance and expiates his sins.",
+   "backTranslation": "Those who believe in Allah's oneness, do not call on or worship any god other than Him, do not kill the soul that Allah has forbidden to kill except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, except with their wives or those women who have come into their possession; and whoever does any of these major sins will meet a punishment in the Hereafter. His punishment will be doubled on the Day of Resurrection, and he will remain in it forever, humiliated and despised. (The threat of remaining forever is for whoever does all of them, or whoever associates others with Allah.) But whoever repents of these sins with sincere repentance and believes with firm faith joined with righteous action, those are the ones whose evil deeds Allah erases and puts good deeds in their place; because of their repentance and regret. And Allah is forgiving to the one who repents and merciful to His servants in that He called them to repentance even after they had stood against Him with the greatest sins. And whoever repents of the sins he committed and does a righteous deed, by that he returns to Allah rightly, so Allah accepts his repentance and expiates his sins.",
    "glossaryTerms": [
     "m.akhirah",
-    "m.allah"
+    "m.allah",
+    "m.qiyamah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "25:69",
-     "ar": "يُضاعَفْ له العذاب يوم القيامة، ويَخْلُدْ فيه"
-    }
-   ],
-   "termExceptions": {
-    "m.qiyamah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:25:75",
@@ -7568,26 +7481,20 @@
    "id": "quran:26:24",
    "ar": "قال موسى: هو مالك ومدبر السموات والأرض وما بينهما، إن كنتم موقنين بذلك، فآمِنوا.",
    "sentences": [
-    "موسیٰ نے کہا: وہ آسمانوں کا مالک اور تدبیر کرنے والا ہے (وَالْأَرْضِ وَمَا بَيْنَهُمَا ۖ إِن كُنتُم مُّوقِنِينَ)، اس پر تو ایمان لے آؤ۔"
+    "موسیٰ نے کہا: وہ آسمانوں اور زمین اور ان کے درمیان کی ہر چیز کا مالک اور تدبیر کرنے والا ہے، اگر تم اس پر یقین رکھتے ہو تو ایمان لے آؤ۔"
    ],
-   "text": "موسیٰ نے کہا: وہ آسمانوں کا مالک اور تدبیر کرنے والا ہے (وَالْأَرْضِ وَمَا بَيْنَهُمَا ۖ إِن كُنتُم مُّوقِنِينَ)، اس پر تو ایمان لے آؤ۔",
+   "text": "موسیٰ نے کہا: وہ آسمانوں اور زمین اور ان کے درمیان کی ہر چیز کا مالک اور تدبیر کرنے والا ہے، اگر تم اس پر یقین رکھتے ہو تو ایمان لے آؤ۔",
    "backSentences": [
-    "Musa said: He is the owner and manager of the heavens (wal'ardi wama baynahuma in kuntum muqinina), of that, believe."
+    "Musa said: He is the owner and manager of the heavens and the earth and what is between them; if you are certain of that, believe."
    ],
-   "backTranslation": "Musa said: He is the owner and manager of the heavens (wal'ardi wama baynahuma in kuntum muqinina), of that, believe.",
+   "backTranslation": "Musa said: He is the owner and manager of the heavens and the earth and what is between them; if you are certain of that, believe.",
    "glossaryTerms": [
     "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "26:24",
-     "ar": "والأرض وما بينهما، إن كنتم موقنين"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:26:26",
@@ -7614,14 +7521,14 @@
    "ar": "قال فرعون لخاصته يستثير غضبهم؛ لتكذيب موسى إياه: إن رسولكم الذي أرسل إليكم لمجنون، يتكلم كلامًا لا يُعْقَل!",
    "sentences": [
     "فرعون نے اپنے خاص لوگوں سے کہا، ان کا غصہ بھڑکاتے ہوئے؛",
-    "اس لیے کہ موسیٰ نے اسے جھٹلایا تھا: (إِنَّ رَسُولَكُمُ الَّذِي أُرْسِلَ إِلَيْكُمْ لَمَجْنُونٌ)، ایسی بات کرتا ہے جو سمجھ میں نہیں آتی۔"
+    "اس لیے کہ موسیٰ نے اسے جھٹلایا تھا: بے شک تمہارا وہ رسول جو تمہاری طرف بھیجا گیا ہے ضرور دیوانہ ہے، ایسی بات کرتا ہے جو سمجھ میں نہیں آتی۔"
    ],
-   "text": "فرعون نے اپنے خاص لوگوں سے کہا، ان کا غصہ بھڑکاتے ہوئے؛ اس لیے کہ موسیٰ نے اسے جھٹلایا تھا: (إِنَّ رَسُولَكُمُ الَّذِي أُرْسِلَ إِلَيْكُمْ لَمَجْنُونٌ)، ایسی بات کرتا ہے جو سمجھ میں نہیں آتی۔",
+   "text": "فرعون نے اپنے خاص لوگوں سے کہا، ان کا غصہ بھڑکاتے ہوئے؛ اس لیے کہ موسیٰ نے اسے جھٹلایا تھا: بے شک تمہارا وہ رسول جو تمہاری طرف بھیجا گیا ہے ضرور دیوانہ ہے، ایسی بات کرتا ہے جو سمجھ میں نہیں آتی۔",
    "backSentences": [
     "Pharaoh said to his inner circle, stirring up their anger;",
-    "because Musa had denied him: (inna rasulakumu ladhi ursila ilaykum lamajnunun); he speaks words that cannot be understood."
+    "because Musa had denied him: indeed your messenger who was sent to you is surely mad; he speaks words that cannot be understood."
    ],
-   "backTranslation": "Pharaoh said to his inner circle, stirring up their anger; because Musa had denied him: (inna rasulakumu ladhi ursila ilaykum lamajnunun); he speaks words that cannot be understood.",
+   "backTranslation": "Pharaoh said to his inner circle, stirring up their anger; because Musa had denied him: indeed your messenger who was sent to you is surely mad; he speaks words that cannot be understood.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
@@ -7629,38 +7536,26 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "26:27",
-     "ar": "إن رسولكم الذي أرسل إليكم لمجنون"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:26:31",
    "ar": "قال فرعون: فأت به إن كنت من الصادقين في دعواك.",
    "sentences": [
-    "فرعون نے کہا: (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ)، اپنے دعوے میں۔"
+    "فرعون نے کہا: تو اسے لے آ اگر تو اپنے دعوے میں سچوں میں سے ہے۔"
    ],
-   "text": "فرعون نے کہا: (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ)، اپنے دعوے میں۔",
+   "text": "فرعون نے کہا: تو اسے لے آ اگر تو اپنے دعوے میں سچوں میں سے ہے۔",
    "backSentences": [
-    "Pharaoh said: (fa'ti bihi in kunta mina s-sadiqina), in your claim."
+    "Pharaoh said: then bring it, if you are among the truthful in your claim."
    ],
-   "backTranslation": "Pharaoh said: (fa'ti bihi in kunta mina s-sadiqina), in your claim.",
+   "backTranslation": "Pharaoh said: then bring it, if you are among the truthful in your claim.",
    "glossaryTerms": [
     "m.firawn"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "26:31",
-     "ar": "فأت به إن كنت من الصادقين"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:26:36",
@@ -7760,41 +7655,45 @@
    "id": "quran:26:46",
    "ar": "فلما شاهدوا ذلك، وعلموا أنه ليس من تمويه السحرة، آمنوا بالله وسجدوا له، وقالوا: آمنَّا برب العالمين رب موسى وهارون.",
    "sentences": [
-    "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، موسیٰ اور ہارون کے رب پر۔"
+    "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، (رَبِّ مُوسَىٰ وَهَارُونَ)۔"
    ],
-   "text": "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، موسیٰ اور ہارون کے رب پر۔",
+   "text": "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، (رَبِّ مُوسَىٰ وَهَارُونَ)۔",
    "backSentences": [
-    "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, the Lord of Musa and Harun."
+    "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, (rabbi musa waharuna)."
    ],
-   "backTranslation": "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, the Lord of Musa and Harun.",
+   "backTranslation": "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, (rabbi musa waharuna).",
    "glossaryTerms": [
-    "m.allah",
-    "m.musa"
+    "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "termExceptions": {
+    "m.musa": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   }
   },
   {
    "id": "quran:26:47",
    "ar": "فلما شاهدوا ذلك، وعلموا أنه ليس من تمويه السحرة، آمنوا بالله وسجدوا له، وقالوا: آمنَّا برب العالمين رب موسى وهارون.",
    "sentences": [
-    "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، موسیٰ اور ہارون کے رب پر۔"
+    "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، (رَبِّ مُوسَىٰ وَهَارُونَ)۔"
    ],
-   "text": "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، موسیٰ اور ہارون کے رب پر۔",
+   "text": "پھر جب انہوں نے یہ دیکھا اور جان لیا کہ یہ جادوگروں کی شعبدہ بازی نہیں ہے تو وہ اللہ پر ایمان لے آئے اور اس کے لیے سجدے میں گر گئے، اور بولے: ہم رب العالمین پر ایمان لائے، (رَبِّ مُوسَىٰ وَهَارُونَ)۔",
    "backSentences": [
-    "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, the Lord of Musa and Harun."
+    "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, (rabbi musa waharuna)."
    ],
-   "backTranslation": "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, the Lord of Musa and Harun.",
+   "backTranslation": "When they saw this and knew that it was not the trickery of magicians, they believed in Allah and prostrated to Him, and said: we believe in the Lord of the worlds, (rabbi musa waharuna).",
    "glossaryTerms": [
-    "m.allah",
-    "m.musa"
+    "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "termExceptions": {
+    "m.musa": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   }
   },
   {
    "id": "quran:26:48",
@@ -8462,17 +8361,17 @@
    "id": "quran:26:142",
    "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
    "sentences": [
-    "(إِذْ قَالَ لَهُمْ أَخُوهُمْ صَالِحٌ أَلَا) تم اللہ کے عذاب سے ڈرتے ہو اور اسے اکیلا عبادت کے لیے خاص کرتے ہو؟",
+    "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟",
     "میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔",
     "اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔"
    ],
-   "text": "(إِذْ قَالَ لَهُمْ أَخُوهُمْ صَالِحٌ أَلَا) تم اللہ کے عذاب سے ڈرتے ہو اور اسے اکیلا عبادت کے لیے خاص کرتے ہو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
+   "text": "جب ان سے ان کے بھائی صالح نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے کہ اسے اکیلا عبادت کے لیے خاص کرو؟ میں اللہ کی طرف سے تمہاری طرف بھیجا گیا ہوں، اس پیغام کا نگہبان ہوں جیسا میں نے اسے اللہ سے پایا ہے، تو اللہ تعالیٰ کے عذاب سے بچو، اور جس کی طرف میں نے تمہیں بلایا اس پر عمل کرو۔ اور میں تم سے اپنی نصیحت اور رہنمائی پر کوئی بدلہ نہیں مانگتا، میرا بدلہ تو صرف رب العالمین کے ذمے ہے۔",
    "backSentences": [
-    "(idh qala lahum akhuhum salihun ala) you fear the punishment of Allah and single Him out for worship?",
+    "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship?",
     "I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to.",
     "And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds."
    ],
-   "backTranslation": "(idh qala lahum akhuhum salihun ala) you fear the punishment of Allah and single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
+   "backTranslation": "When their brother Salih said to them: do you not fear the punishment of Allah, so that you single Him out for worship? I am sent from Allah to you, a guardian of this message as I received it from Allah; so beware of Allah the Exalted's punishment and act on what I called you to. And I do not ask you for any recompense for my advice and guidance to you; my recompense is only with the Lord of the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -8480,13 +8379,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "26:142",
-     "ar": "إذ قال لهم أخوهم صالح: ألا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:26:143",
@@ -8691,15 +8584,15 @@
    "id": "quran:26:161",
    "ar": "إذ قال لهم أخوهم لوط: ألا تخشون عذاب الله؟ إني رسول من ربكم، أمين على تبليغ رسالته إليكم، فاحذروا عقاب الله على تكذيبكم رسوله، واتبعوني فيما دعوتكم إليه، وما أسألكم على دعوتي لهدايتكم أيَّ أجر، ما أجري إلا على رب العالمين.",
    "sentences": [
-    "(إِذْ قَالَ لَهُمْ أَخُوهُمْ لُوطٌ أَلَا) تم اللہ کے عذاب سے ڈرتے ہو؟",
+    "جب ان سے ان کے بھائی لوط نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے؟",
     "میں تمہارے رب کی طرف سے رسول ہوں، اس کا پیغام تم تک پہنچانے میں امانت دار ہوں، تو اس کے رسول کو جھٹلانے پر اللہ کی سزا سے ڈرو، اور جس کی طرف میں نے تمہیں بلایا اس میں میری پیروی کرو، اور میں تمہاری ہدایت کے لیے اپنی دعوت پر تم سے کوئی اجر نہیں مانگتا، میرا اجر تو صرف رب العالمین کے ذمے ہے۔"
    ],
-   "text": "(إِذْ قَالَ لَهُمْ أَخُوهُمْ لُوطٌ أَلَا) تم اللہ کے عذاب سے ڈرتے ہو؟ میں تمہارے رب کی طرف سے رسول ہوں، اس کا پیغام تم تک پہنچانے میں امانت دار ہوں، تو اس کے رسول کو جھٹلانے پر اللہ کی سزا سے ڈرو، اور جس کی طرف میں نے تمہیں بلایا اس میں میری پیروی کرو، اور میں تمہاری ہدایت کے لیے اپنی دعوت پر تم سے کوئی اجر نہیں مانگتا، میرا اجر تو صرف رب العالمین کے ذمے ہے۔",
+   "text": "جب ان سے ان کے بھائی لوط نے کہا: کیا تم اللہ کے عذاب سے نہیں ڈرتے؟ میں تمہارے رب کی طرف سے رسول ہوں، اس کا پیغام تم تک پہنچانے میں امانت دار ہوں، تو اس کے رسول کو جھٹلانے پر اللہ کی سزا سے ڈرو، اور جس کی طرف میں نے تمہیں بلایا اس میں میری پیروی کرو، اور میں تمہاری ہدایت کے لیے اپنی دعوت پر تم سے کوئی اجر نہیں مانگتا، میرا اجر تو صرف رب العالمین کے ذمے ہے۔",
    "backSentences": [
-    "(idh qala lahum akhuhum lutun ala) you fear Allah's punishment?",
+    "When their brother Lut said to them: do you not fear Allah's punishment?",
     "I am a messenger from your Lord, trustworthy in conveying His message to you; so fear Allah's punishment for denying His messenger, and follow me in what I called you to, and I do not ask you for any reward for my call for your guidance; my reward is only with the Lord of the worlds."
    ],
-   "backTranslation": "(idh qala lahum akhuhum lutun ala) you fear Allah's punishment? I am a messenger from your Lord, trustworthy in conveying His message to you; so fear Allah's punishment for denying His messenger, and follow me in what I called you to, and I do not ask you for any reward for my call for your guidance; my reward is only with the Lord of the worlds.",
+   "backTranslation": "When their brother Lut said to them: do you not fear Allah's punishment? I am a messenger from your Lord, trustworthy in conveying His message to you; so fear Allah's punishment for denying His messenger, and follow me in what I called you to, and I do not ask you for any reward for my call for your guidance; my reward is only with the Lord of the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
@@ -8708,13 +8601,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "26:161",
-     "ar": "إذ قال لهم أخوهم لوط: ألا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:26:162",
@@ -9794,13 +9681,13 @@
    "id": "quran:27:90",
    "ar": "ومن جاء بالشرك والأعمال السيئة المنكرة، فجزاؤهم أن يكبَّهم الله على وجوههم في النار يوم القيامة، ويقال لهم توبيخًا: هل تجزون إلا ما كنتم تعملون في الدنيا؟",
    "sentences": [
-    "اور جو شرک اور برے اور ناپسندیدہ اعمال لے کر آیا تو ان کا بدلہ یہ ہے کہ اللہ قیامت کے دن انہیں منہ کے بل آگ میں ڈال دے گا، اور ملامت کے طور پر ان سے کہا جائے گا: (هَلْ تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ) دنیا میں؟"
+    "اور جو شرک اور برے اور ناپسندیدہ اعمال لے کر آیا تو ان کا بدلہ یہ ہے کہ اللہ قیامت کے دن انہیں منہ کے بل آگ میں ڈال دے گا، اور ملامت کے طور پر ان سے کہا جائے گا: کیا تمہیں اسی کا بدلہ دیا جا رہا ہے جو تم دنیا میں کرتے تھے؟"
    ],
-   "text": "اور جو شرک اور برے اور ناپسندیدہ اعمال لے کر آیا تو ان کا بدلہ یہ ہے کہ اللہ قیامت کے دن انہیں منہ کے بل آگ میں ڈال دے گا، اور ملامت کے طور پر ان سے کہا جائے گا: (هَلْ تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ) دنیا میں؟",
+   "text": "اور جو شرک اور برے اور ناپسندیدہ اعمال لے کر آیا تو ان کا بدلہ یہ ہے کہ اللہ قیامت کے دن انہیں منہ کے بل آگ میں ڈال دے گا، اور ملامت کے طور پر ان سے کہا جائے گا: کیا تمہیں اسی کا بدلہ دیا جا رہا ہے جو تم دنیا میں کرتے تھے؟",
    "backSentences": [
-    "And whoever came with shirk and evil, objectionable deeds, their recompense is that Allah will cast them on their faces into the Fire on the Day of Resurrection, and it will be said to them in rebuke: (hal tujzawna illa ma kuntum ta'maluna) in the world?"
+    "And whoever came with shirk and evil, objectionable deeds, their recompense is that Allah will cast them on their faces into the Fire on the Day of Resurrection, and it will be said to them in rebuke: are you being recompensed except for what you used to do in the world?"
    ],
-   "backTranslation": "And whoever came with shirk and evil, objectionable deeds, their recompense is that Allah will cast them on their faces into the Fire on the Day of Resurrection, and it will be said to them in rebuke: (hal tujzawna illa ma kuntum ta'maluna) in the world?",
+   "backTranslation": "And whoever came with shirk and evil, objectionable deeds, their recompense is that Allah will cast them on their faces into the Fire on the Day of Resurrection, and it will be said to them in rebuke: are you being recompensed except for what you used to do in the world?",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -9811,13 +9698,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "27:90",
-     "ar": "هل تجزون إلا ما كنتم تعملون"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:28:1",
@@ -9901,62 +9782,46 @@
    "id": "quran:28:71",
    "ar": "قل -أيها الرسول-: أخبروني -أيها الناس- إن جعل الله عليكم الليل دائمًا إلى يوم القيامة، مَن إله غير الله يأتيكم بضياء تستضيئون به؟ أفلا تسمعون سماع فهم وقَبول؟",
    "sentences": [
-    "آپ کہہ دیجیے، اے رسول: اے لوگو، مجھے بتاؤ اگر اللہ تم پر رات کو ہمیشہ کے لیے مسلط کر دے (إِلَىٰ يَوْمِ الْقِيَامَةِ مَنْ إِلَٰهٌ غَيْرُ اللَّهِ يَأْتِيكُم بِضِيَاءٍ) جس سے تم روشنی حاصل کرو؟",
+    "آپ کہہ دیجیے، اے رسول: اے لوگو، مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر رات کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس روشنی لے آئے جس سے تم روشنی حاصل کرو؟",
     "تو کیا تم سمجھنے اور قبول کرنے کی سماعت کے ساتھ سنتے نہیں؟"
    ],
-   "text": "آپ کہہ دیجیے، اے رسول: اے لوگو، مجھے بتاؤ اگر اللہ تم پر رات کو ہمیشہ کے لیے مسلط کر دے (إِلَىٰ يَوْمِ الْقِيَامَةِ مَنْ إِلَٰهٌ غَيْرُ اللَّهِ يَأْتِيكُم بِضِيَاءٍ) جس سے تم روشنی حاصل کرو؟ تو کیا تم سمجھنے اور قبول کرنے کی سماعت کے ساتھ سنتے نہیں؟",
+   "text": "آپ کہہ دیجیے، اے رسول: اے لوگو، مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر رات کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس روشنی لے آئے جس سے تم روشنی حاصل کرو؟ تو کیا تم سمجھنے اور قبول کرنے کی سماعت کے ساتھ سنتے نہیں؟",
    "backSentences": [
-    "Say, O Messenger: O people, tell me, if Allah made the night perpetual over you (ila yawmi l-qiyamati man ilahun ghayru Allahi ya'tikum bidiya'in), by which you could be illuminated?",
+    "Say, O Messenger: O people, tell me, if Allah made the night perpetual over you until the Day of Resurrection, which god other than Allah would bring you light by which you could be illuminated?",
     "So do you not hear with a hearing of understanding and acceptance?"
    ],
-   "backTranslation": "Say, O Messenger: O people, tell me, if Allah made the night perpetual over you (ila yawmi l-qiyamati man ilahun ghayru Allahi ya'tikum bidiya'in), by which you could be illuminated? So do you not hear with a hearing of understanding and acceptance?",
+   "backTranslation": "Say, O Messenger: O people, tell me, if Allah made the night perpetual over you until the Day of Resurrection, which god other than Allah would bring you light by which you could be illuminated? So do you not hear with a hearing of understanding and acceptance?",
    "glossaryTerms": [
     "m.allah",
+    "m.qiyamah",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "28:71",
-     "ar": "إلى يوم القيامة، مَن إله غير الله يأتيكم بضياء"
-    }
-   ],
-   "termExceptions": {
-    "m.qiyamah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:28:72",
    "ar": "قل لهم: أخبروني إن جعل الله عليكم النهار دائمًا إلى يوم القيامة، مَن إله غير الله يأتيكم بليل تستقرون وتهدؤون فيه؟ أفلا ترون بأبصاركم اختلاف الليل والنهار؟",
    "sentences": [
-    "ان سے کہہ دیجیے: مجھے بتاؤ اگر اللہ تم پر دن کو ہمیشہ کے لیے مسلط کر دے (إِلَىٰ يَوْمِ الْقِيَامَةِ مَنْ إِلَٰهٌ غَيْرُ اللَّهِ يَأْتِيكُم بِلَيْلٍ) جس میں تم ٹھہرو اور سکون پاؤ؟",
+    "ان سے کہہ دیجیے: مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر دن کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس رات لے آئے جس میں تم ٹھہرو اور سکون پاؤ؟",
     "تو کیا تم اپنی آنکھوں سے رات اور دن کا بدلنا نہیں دیکھتے؟"
    ],
-   "text": "ان سے کہہ دیجیے: مجھے بتاؤ اگر اللہ تم پر دن کو ہمیشہ کے لیے مسلط کر دے (إِلَىٰ يَوْمِ الْقِيَامَةِ مَنْ إِلَٰهٌ غَيْرُ اللَّهِ يَأْتِيكُم بِلَيْلٍ) جس میں تم ٹھہرو اور سکون پاؤ؟ تو کیا تم اپنی آنکھوں سے رات اور دن کا بدلنا نہیں دیکھتے؟",
+   "text": "ان سے کہہ دیجیے: مجھے بتاؤ اگر اللہ قیامت کے دن تک تم پر دن کو ہمیشہ کے لیے مسلط کر دے تو اللہ کے سوا کون معبود ہے جو تمہارے پاس رات لے آئے جس میں تم ٹھہرو اور سکون پاؤ؟ تو کیا تم اپنی آنکھوں سے رات اور دن کا بدلنا نہیں دیکھتے؟",
    "backSentences": [
-    "Say to them: tell me, if Allah made the day perpetual over you (ila yawmi l-qiyamati man ilahun ghayru Allahi ya'tikum bilaylin), in which you could rest and be calm?",
+    "Say to them: tell me, if Allah made the day perpetual over you until the Day of Resurrection, which god other than Allah would bring you a night in which you could rest and be calm?",
     "So do you not see with your eyes the alternation of night and day?"
    ],
-   "backTranslation": "Say to them: tell me, if Allah made the day perpetual over you (ila yawmi l-qiyamati man ilahun ghayru Allahi ya'tikum bilaylin), in which you could rest and be calm? So do you not see with your eyes the alternation of night and day?",
+   "backTranslation": "Say to them: tell me, if Allah made the day perpetual over you until the Day of Resurrection, which god other than Allah would bring you a night in which you could rest and be calm? So do you not see with your eyes the alternation of night and day?",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.qiyamah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "28:72",
-     "ar": "إلى يوم القيامة، مَن إله غير الله يأتيكم بليل"
-    }
-   ],
-   "termExceptions": {
-    "m.qiyamah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:28:74",
@@ -10017,13 +9882,13 @@
    "id": "quran:29:16",
    "ar": "واذكر -أيها الرسول- إبراهيم عليه السلام حين دعا قومه: أن أخلصوا العبادة لله وحده، واتقوا سخطه بأداء فرائضه واجتناب معاصيه، ذلكم خير لكم، إن كنتم تعلمون ما هو خير لكم مما هو شر لكم.",
    "sentences": [
-    "اور یاد کریں، اے رسول، ابراہیم علیہ السلام کو جب انہوں نے اپنی قوم کو پکارا کہ اللہ اکیلے کے لیے عبادت کو خالص کرو، اور اس کے فرائض ادا کر کے اور اس کی نافرمانیوں سے بچ کر اس کی ناراضی سے ڈرو، (ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ) کہ تمہارے لیے کیا بہتر ہے اور کیا برا۔"
+    "اور یاد کریں، اے رسول، ابراہیم علیہ السلام کو جب انہوں نے اپنی قوم کو پکارا کہ اللہ اکیلے کے لیے عبادت کو خالص کرو، اور اس کے فرائض ادا کر کے اور اس کی نافرمانیوں سے بچ کر اس کی ناراضی سے ڈرو، یہ تمہارے لیے بہتر ہے اگر تم جانتے ہو کہ تمہارے لیے کیا بہتر ہے اور کیا برا۔"
    ],
-   "text": "اور یاد کریں، اے رسول، ابراہیم علیہ السلام کو جب انہوں نے اپنی قوم کو پکارا کہ اللہ اکیلے کے لیے عبادت کو خالص کرو، اور اس کے فرائض ادا کر کے اور اس کی نافرمانیوں سے بچ کر اس کی ناراضی سے ڈرو، (ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ) کہ تمہارے لیے کیا بہتر ہے اور کیا برا۔",
+   "text": "اور یاد کریں، اے رسول، ابراہیم علیہ السلام کو جب انہوں نے اپنی قوم کو پکارا کہ اللہ اکیلے کے لیے عبادت کو خالص کرو، اور اس کے فرائض ادا کر کے اور اس کی نافرمانیوں سے بچ کر اس کی ناراضی سے ڈرو، یہ تمہارے لیے بہتر ہے اگر تم جانتے ہو کہ تمہارے لیے کیا بہتر ہے اور کیا برا۔",
    "backSentences": [
-    "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, (dhalikum khayrun lakum in kuntum ta'lamuna) what is better for you from what is bad for you."
+    "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, that is better for you, if you know what is better for you from what is bad for you."
    ],
-   "backTranslation": "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, (dhalikum khayrun lakum in kuntum ta'lamuna) what is better for you from what is bad for you.",
+   "backTranslation": "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, that is better for you, if you know what is better for you from what is bad for you.",
    "glossaryTerms": [
     "m.as",
     "m.ibadah",
@@ -10033,38 +9898,26 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "29:16",
-     "ar": "ذلكم خير لكم، إن كنتم تعلمون"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:29:22",
    "ar": "وما أنتم -أيها الناس- بمعجزي الله في الأرض ولا في السماء إن عصيتموه، وما كان لكم من دون الله مِن وليٍّ يلي أموركم، ولا نصير ينصركم من الله إن أراد بكم سوءًا.",
    "sentences": [
-    "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور (لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ) جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔"
+    "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور اللہ کے سوا تمہارا نہ کوئی کارساز ہے جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔"
    ],
-   "text": "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور (لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ) جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔",
+   "text": "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور اللہ کے سوا تمہارا نہ کوئی کارساز ہے جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔",
    "backSentences": [
-    "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and (lakum min duni Allahi min waliyyin) to manage your affairs, nor helper to help you against Allah if He intends evil for you."
+    "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and you have besides Allah no guardian to manage your affairs, nor helper to help you against Allah if He intends evil for you."
    ],
-   "backTranslation": "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and (lakum min duni Allahi min waliyyin) to manage your affairs, nor helper to help you against Allah if He intends evil for you.",
+   "backTranslation": "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and you have besides Allah no guardian to manage your affairs, nor helper to help you against Allah if He intends evil for you.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "29:22",
-     "ar": "لكم من دون الله مِن وليٍّ"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:29:42",
@@ -10235,15 +10088,15 @@
    "id": "quran:30:40",
    "ar": "الله وحده هو الذي خلقكم -أيها الناس- ثم رزقكم في هذه الحياة، ثم يميتكم بانتهاء آجالكم، ثم يبعثكم من القبور أحياء للحساب والجزاء، هل من شركائكم مَن يفعل من ذلكم من شيء؟ تنزَّه الله وتقدَّس عن شرك هؤلاء المشركين به.",
    "sentences": [
-    "اللہ اکیلا ہی وہ ہے جس نے تمہیں پیدا کیا، اے لوگو، پھر اس زندگی میں تمہیں رزق دیا، پھر تمہاری مدتیں پوری ہونے پر تمہیں موت دیتا ہے، پھر تمہیں قبروں سے زندہ کر کے اٹھائے گا تاکہ حساب اور جزا ہو، (هَلْ مِن شُرَكَائِكُم مَّن يَفْعَلُ مِن ذَٰلِكُم مِّن شَيْءٍ)",
+    "اللہ اکیلا ہی وہ ہے جس نے تمہیں پیدا کیا، اے لوگو، پھر اس زندگی میں تمہیں رزق دیا، پھر تمہاری مدتیں پوری ہونے پر تمہیں موت دیتا ہے، پھر تمہیں قبروں سے زندہ کر کے اٹھائے گا تاکہ حساب اور جزا ہو، کیا تمہارے شریکوں میں سے کوئی ہے جو ان میں سے کچھ بھی کرتا ہو؟",
     "اللہ پاک اور بلند ہے ان مشرکوں کے شرک سے۔"
    ],
-   "text": "اللہ اکیلا ہی وہ ہے جس نے تمہیں پیدا کیا، اے لوگو، پھر اس زندگی میں تمہیں رزق دیا، پھر تمہاری مدتیں پوری ہونے پر تمہیں موت دیتا ہے، پھر تمہیں قبروں سے زندہ کر کے اٹھائے گا تاکہ حساب اور جزا ہو، (هَلْ مِن شُرَكَائِكُم مَّن يَفْعَلُ مِن ذَٰلِكُم مِّن شَيْءٍ) اللہ پاک اور بلند ہے ان مشرکوں کے شرک سے۔",
+   "text": "اللہ اکیلا ہی وہ ہے جس نے تمہیں پیدا کیا، اے لوگو، پھر اس زندگی میں تمہیں رزق دیا، پھر تمہاری مدتیں پوری ہونے پر تمہیں موت دیتا ہے، پھر تمہیں قبروں سے زندہ کر کے اٹھائے گا تاکہ حساب اور جزا ہو، کیا تمہارے شریکوں میں سے کوئی ہے جو ان میں سے کچھ بھی کرتا ہو؟ اللہ پاک اور بلند ہے ان مشرکوں کے شرک سے۔",
    "backSentences": [
-    "Allah alone is the One who created you, O people, then provided for you in this life, then causes you to die when your terms end, then will raise you alive from the graves for reckoning and recompense; (hal min shuraka'ikum man yaf'alu min dhalikum min shay'in)",
+    "Allah alone is the One who created you, O people, then provided for you in this life, then causes you to die when your terms end, then will raise you alive from the graves for reckoning and recompense; is there among your partners anyone who does any of that?",
     "Allah is glorified and exalted above the shirk of these polytheists."
    ],
-   "backTranslation": "Allah alone is the One who created you, O people, then provided for you in this life, then causes you to die when your terms end, then will raise you alive from the graves for reckoning and recompense; (hal min shuraka'ikum man yaf'alu min dhalikum min shay'in) Allah is glorified and exalted above the shirk of these polytheists.",
+   "backTranslation": "Allah alone is the One who created you, O people, then provided for you in this life, then causes you to die when your terms end, then will raise you alive from the graves for reckoning and recompense; is there among your partners anyone who does any of that? Allah is glorified and exalted above the shirk of these polytheists.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab",
@@ -10252,13 +10105,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "30:40",
-     "ar": "هل من شركائكم مَن يفعل من ذلكم من شيء"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:30:49",
@@ -10283,13 +10130,13 @@
    "id": "quran:30:59",
    "ar": "ومثل ذلك الختم يختم الله على قلوب الذين لا يعلمون حقيقة ما تأتيهم به -أيها الرسول- من عند الله من هذه العبر والآيات البينات.",
    "sentences": [
-    "اور اسی طرح مہر لگاتا ہے (اللَّهُ عَلَىٰ قُلُوبِ الَّذِينَ لَا يَعْلَمُونَ) اس حقیقت کو جو آپ، اے رسول، اللہ کی طرف سے ان عبرتوں اور روشن نشانیوں کی صورت میں ان کے پاس لاتے ہیں۔"
+    "اور اسی طرح اللہ ان لوگوں کے دلوں پر مہر لگا دیتا ہے جو اس حقیقت کو نہیں جانتے جو آپ، اے رسول، اللہ کی طرف سے ان عبرتوں اور روشن نشانیوں کی صورت میں ان کے پاس لاتے ہیں۔"
    ],
-   "text": "اور اسی طرح مہر لگاتا ہے (اللَّهُ عَلَىٰ قُلُوبِ الَّذِينَ لَا يَعْلَمُونَ) اس حقیقت کو جو آپ، اے رسول، اللہ کی طرف سے ان عبرتوں اور روشن نشانیوں کی صورت میں ان کے پاس لاتے ہیں۔",
+   "text": "اور اسی طرح اللہ ان لوگوں کے دلوں پر مہر لگا دیتا ہے جو اس حقیقت کو نہیں جانتے جو آپ، اے رسول، اللہ کی طرف سے ان عبرتوں اور روشن نشانیوں کی صورت میں ان کے پاس لاتے ہیں۔",
    "backSentences": [
-    "And in the same way of sealing, seals (Allahu 'ala qulubi ladhina la ya'lamuna) the reality of what you, O Messenger, bring to them from Allah of these lessons and clear signs."
+    "And in the same way of sealing, Allah seals the hearts of those who do not know the reality of what you, O Messenger, bring to them from Allah of these lessons and clear signs."
    ],
-   "backTranslation": "And in the same way of sealing, seals (Allahu 'ala qulubi ladhina la ya'lamuna) the reality of what you, O Messenger, bring to them from Allah of these lessons and clear signs.",
+   "backTranslation": "And in the same way of sealing, Allah seals the hearts of those who do not know the reality of what you, O Messenger, bring to them from Allah of these lessons and clear signs.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -10297,13 +10144,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "30:59",
-     "ar": "الله على قلوب الذين لا يعلمون"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:31:2",
@@ -10427,13 +10268,13 @@
    "id": "quran:33:28",
    "ar": "يا أيها النبي قل لأزواجك اللاتي اجتمعن عليك، يطلبن منك زيادة النفقة: إن كنتنَّ تردن الحياة الدنيا وزينتها فأقبِلْنَ أمتعكنَّ شيئًا مما عندي من الدنيا، وأفارقكنَّ دون ضرر أو إيذاء.",
    "sentences": [
-    "اے نبی، اپنی ان بیویوں سے کہہ دیجیے جو آپ کے پاس جمع ہو گئیں اور آپ سے نفقے میں اضافہ مانگتی ہیں: (إِن كُنتُنَّ تُرِدْنَ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا) تو آؤ، میں تمہیں اپنے پاس موجود دنیا کے سامان میں سے کچھ دے دیتا ہوں اور کسی نقصان یا اذیت کے بغیر تمہیں جدا کر دیتا ہوں۔"
+    "اے نبی، اپنی ان بیویوں سے کہہ دیجیے جو آپ کے پاس جمع ہو گئیں اور آپ سے نفقے میں اضافہ مانگتی ہیں: اگر تم دنیا کی زندگی اور اس کی زینت چاہتی ہو تو آؤ، میں تمہیں اپنے پاس موجود دنیا کے سامان میں سے کچھ دے دیتا ہوں اور کسی نقصان یا اذیت کے بغیر تمہیں جدا کر دیتا ہوں۔"
    ],
-   "text": "اے نبی، اپنی ان بیویوں سے کہہ دیجیے جو آپ کے پاس جمع ہو گئیں اور آپ سے نفقے میں اضافہ مانگتی ہیں: (إِن كُنتُنَّ تُرِدْنَ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا) تو آؤ، میں تمہیں اپنے پاس موجود دنیا کے سامان میں سے کچھ دے دیتا ہوں اور کسی نقصان یا اذیت کے بغیر تمہیں جدا کر دیتا ہوں۔",
+   "text": "اے نبی، اپنی ان بیویوں سے کہہ دیجیے جو آپ کے پاس جمع ہو گئیں اور آپ سے نفقے میں اضافہ مانگتی ہیں: اگر تم دنیا کی زندگی اور اس کی زینت چاہتی ہو تو آؤ، میں تمہیں اپنے پاس موجود دنیا کے سامان میں سے کچھ دے دیتا ہوں اور کسی نقصان یا اذیت کے بغیر تمہیں جدا کر دیتا ہوں۔",
    "backSentences": [
-    "O Prophet, say to your wives who gathered around you asking you for an increase in maintenance: (in kuntunna turidna l-hayata d-dunya wazinataha), then come, I will give you something of the goods of the world that I have and part from you without harm or injury."
+    "O Prophet, say to your wives who gathered around you asking you for an increase in maintenance: if you want the life of the world and its adornment, then come, I will give you something of the goods of the world that I have and part from you without harm or injury."
    ],
-   "backTranslation": "O Prophet, say to your wives who gathered around you asking you for an increase in maintenance: (in kuntunna turidna l-hayata d-dunya wazinataha), then come, I will give you something of the goods of the world that I have and part from you without harm or injury.",
+   "backTranslation": "O Prophet, say to your wives who gathered around you asking you for an increase in maintenance: if you want the life of the world and its adornment, then come, I will give you something of the goods of the world that I have and part from you without harm or injury.",
    "glossaryTerms": [
     "m.dunya",
     "m.nabi"
@@ -10441,13 +10282,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "33:28",
-     "ar": "إن كنتنَّ تردن الحياة الدنيا وزينتها"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:33:41",
@@ -11002,15 +10837,15 @@
    "id": "quran:35:44",
    "ar": "أولم يَسِرْ كفار \"مكة\" في الأرض، فينظروا كيف كان عاقبة الذين من قبلهم كعاد وثمود وأمثالهم، وما حلَّ بهم من الدمار، وبديارهم من الخراب، حين كذبوا الرسل، وكان أولئك الكفرة أشد قوة وبطشًا من كفار \"مكة\"؟ وما كان الله تعالى ليعجزه ويفوته من شيء في السماوات ولا في الأرض، إنه كان عليمًا بأفعالهم، قديرًا على إهلاكهم.",
    "sentences": [
-    "کیا مکہ کے کافروں نے (فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ)، جیسے عاد اور ثمود اور ان جیسے، اور ان پر کیسی تباہی آئی اور ان کے گھروں پر کیسی ویرانی، جب انہوں نے رسولوں کو جھٹلایا، حالانکہ وہ کافر مکہ کے کافروں سے قوت اور پکڑ میں زیادہ سخت تھے؟",
-    "اور اللہ تعالیٰ ایسا نہیں کہ کوئی چیز اسے عاجز کر دے یا اس کے ہاتھ سے نکل جائے (مِن شَيْءٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ ۚ إِنَّهُ كَانَ عَلِيمًا) ان کے اعمال کو جاننے والا اور انہیں ہلاک کرنے پر قدرت رکھنے والا ہے۔"
+    "کیا مکہ کے کافروں نے زمین میں سیر نہیں کی کہ دیکھتے ان لوگوں کا انجام کیسا ہوا جو ان سے پہلے تھے، جیسے عاد اور ثمود اور ان جیسے، اور ان پر کیسی تباہی آئی اور ان کے گھروں پر کیسی ویرانی، جب انہوں نے رسولوں کو جھٹلایا، حالانکہ وہ کافر مکہ کے کافروں سے قوت اور پکڑ میں زیادہ سخت تھے؟",
+    "اور اللہ تعالیٰ ایسا نہیں کہ آسمانوں اور زمین میں کوئی چیز اسے عاجز کر دے یا اس کے ہاتھ سے نکل جائے، بے شک وہ ان کے اعمال کو جاننے والا اور انہیں ہلاک کرنے پر قدرت رکھنے والا ہے۔"
    ],
-   "text": "کیا مکہ کے کافروں نے (فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ)، جیسے عاد اور ثمود اور ان جیسے، اور ان پر کیسی تباہی آئی اور ان کے گھروں پر کیسی ویرانی، جب انہوں نے رسولوں کو جھٹلایا، حالانکہ وہ کافر مکہ کے کافروں سے قوت اور پکڑ میں زیادہ سخت تھے؟ اور اللہ تعالیٰ ایسا نہیں کہ کوئی چیز اسے عاجز کر دے یا اس کے ہاتھ سے نکل جائے (مِن شَيْءٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ ۚ إِنَّهُ كَانَ عَلِيمًا) ان کے اعمال کو جاننے والا اور انہیں ہلاک کرنے پر قدرت رکھنے والا ہے۔",
+   "text": "کیا مکہ کے کافروں نے زمین میں سیر نہیں کی کہ دیکھتے ان لوگوں کا انجام کیسا ہوا جو ان سے پہلے تھے، جیسے عاد اور ثمود اور ان جیسے، اور ان پر کیسی تباہی آئی اور ان کے گھروں پر کیسی ویرانی، جب انہوں نے رسولوں کو جھٹلایا، حالانکہ وہ کافر مکہ کے کافروں سے قوت اور پکڑ میں زیادہ سخت تھے؟ اور اللہ تعالیٰ ایسا نہیں کہ آسمانوں اور زمین میں کوئی چیز اسے عاجز کر دے یا اس کے ہاتھ سے نکل جائے، بے شک وہ ان کے اعمال کو جاننے والا اور انہیں ہلاک کرنے پر قدرت رکھنے والا ہے۔",
    "backSentences": [
-    "Have the disbelievers of Makkah not (fi l-'ardi fayanzuru kayfa kana 'aqibatu ladhina min qablihim), like 'Ad and Thamud and their likes, and what destruction befell them and what ruin befell their homes, when they denied the messengers, while those disbelievers were stronger in power and grip than the disbelievers of Makkah?",
-    "And Allah, the Exalted, is not such that anything could incapacitate Him or escape Him (min shay'in fi s-samawati wala fi l-'ardi innahu kana 'aliman) Knowing of their deeds and Powerful over destroying them."
+    "Have the disbelievers of Makkah not travelled in the earth to see how was the end of those before them, like 'Ad and Thamud and their likes, and what destruction befell them and what ruin befell their homes, when they denied the messengers, while those disbelievers were stronger in power and grip than the disbelievers of Makkah?",
+    "And Allah, the Exalted, is not such that anything in the heavens or the earth could incapacitate Him or escape Him; indeed He is Knowing of their deeds and Powerful over destroying them."
    ],
-   "backTranslation": "Have the disbelievers of Makkah not (fi l-'ardi fayanzuru kayfa kana 'aqibatu ladhina min qablihim), like 'Ad and Thamud and their likes, and what destruction befell them and what ruin befell their homes, when they denied the messengers, while those disbelievers were stronger in power and grip than the disbelievers of Makkah? And Allah, the Exalted, is not such that anything could incapacitate Him or escape Him (min shay'in fi s-samawati wala fi l-'ardi innahu kana 'aliman) Knowing of their deeds and Powerful over destroying them.",
+   "backTranslation": "Have the disbelievers of Makkah not travelled in the earth to see how was the end of those before them, like 'Ad and Thamud and their likes, and what destruction befell them and what ruin befell their homes, when they denied the messengers, while those disbelievers were stronger in power and grip than the disbelievers of Makkah? And Allah, the Exalted, is not such that anything in the heavens or the earth could incapacitate Him or escape Him; indeed He is Knowing of their deeds and Powerful over destroying them.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",
@@ -11020,17 +10855,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "35:44",
-     "ar": "في الأرض، فينظروا كيف كان عاقبة الذين من قبلهم"
-    },
-    {
-     "ref": "35:44",
-     "ar": "من شيء في السماوات ولا في الأرض، إنه كان عليمًا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:36:15",
@@ -11779,13 +11604,13 @@
    "id": "quran:37:42",
    "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
    "sentences": [
-    "وہ رزق طرح طرح کے پھل ہیں، اور ان کی عزت کی جاتی ہے اللہ کی اس عزت کے ساتھ جو وہ ان کو دیتا ہے، دائمی نعمت کے باغوں میں۔"
+    "وہ رزق طرح طرح کے پھل ہیں، اور ان کی عزت کی جاتی ہے اللہ کی اس عزت کے ساتھ جو وہ ان کو دیتا ہے، (فِي جَنَّاتِ النَّعِيمِ)، یعنی ہمیشہ رہنے والی۔"
    ],
-   "text": "وہ رزق طرح طرح کے پھل ہیں، اور ان کی عزت کی جاتی ہے اللہ کی اس عزت کے ساتھ جو وہ ان کو دیتا ہے، دائمی نعمت کے باغوں میں۔",
+   "text": "وہ رزق طرح طرح کے پھل ہیں، اور ان کی عزت کی جاتی ہے اللہ کی اس عزت کے ساتھ جو وہ ان کو دیتا ہے، (فِي جَنَّاتِ النَّعِيمِ)، یعنی ہمیشہ رہنے والی۔",
    "backSentences": [
-    "That provision is various kinds of fruit, and they are honoured with the honour Allah gives them, in the gardens of lasting bliss."
+    "That provision is various kinds of fruit, and they are honoured with the honour Allah gives them, (fi jannati n-na'imi), that is, lasting."
    ],
-   "backTranslation": "That provision is various kinds of fruit, and they are honoured with the honour Allah gives them, in the gardens of lasting bliss.",
+   "backTranslation": "That provision is various kinds of fruit, and they are honoured with the honour Allah gives them, (fi jannati n-na'imi), that is, lasting.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -13016,17 +12841,17 @@
    "id": "quran:38:26",
    "ar": "يا داود إنا استخلفناك في الأرض وملَّكناك فيها، فاحكم بين الناس بالعدل والإنصاف، ولا تتبع الهوى في الأحكام، فيُضلك ذلك عن دين الله وشرعه، إن الذين يَضِلُّون عن سبيل الله لهم عذاب أليم في النار؛ بغفلتهم عن يوم الجزاء والحساب. وفي هذا توصية لولاة الأمر أن يحكموا بالحق المنزل من الله، تبارك وتعالى، ولا يعدلوا عنه، فيضلوا عن سبيله.",
    "sentences": [
-    "اے داؤد، ہم نے تمہیں زمین میں خلیفہ بنایا اور اس میں تمہیں اقتدار دیا، پس لوگوں کے درمیان عدل اور انصاف کے ساتھ فیصلہ کرو، اور فیصلوں میں خواہش کی پیروی نہ کرو، ورنہ وہ تمہیں اللہ کے دین اور اس کی شریعت سے گمراہ کر دے گی؛ (إِنَّ الَّذِينَ يَضِلُّونَ عَن سَبِيلِ اللَّهِ لَهُمْ عَذَابٌ) دردناک، آگ میں؛",
+    "اے داؤد، ہم نے تمہیں زمین میں خلیفہ بنایا اور اس میں تمہیں اقتدار دیا، پس لوگوں کے درمیان عدل اور انصاف کے ساتھ فیصلہ کرو، اور فیصلوں میں خواہش کی پیروی نہ کرو، ورنہ وہ تمہیں اللہ کے دین اور اس کی شریعت سے گمراہ کر دے گی؛ بے شک جو لوگ اللہ کی راہ سے بھٹکتے ہیں ان کے لیے آگ میں دردناک عذاب ہے؛",
     "اس لیے کہ وہ جزا اور حساب کے دن سے غافل رہے۔",
     "اور اس میں حکمرانوں کے لیے وصیت ہے کہ وہ اس حق کے مطابق فیصلہ کریں جو اللہ کی طرف سے نازل ہوا، جو بابرکت اور بلند ہے، اور اس سے نہ ہٹیں ورنہ اس کی راہ سے بھٹک جائیں گے۔"
    ],
-   "text": "اے داؤد، ہم نے تمہیں زمین میں خلیفہ بنایا اور اس میں تمہیں اقتدار دیا، پس لوگوں کے درمیان عدل اور انصاف کے ساتھ فیصلہ کرو، اور فیصلوں میں خواہش کی پیروی نہ کرو، ورنہ وہ تمہیں اللہ کے دین اور اس کی شریعت سے گمراہ کر دے گی؛ (إِنَّ الَّذِينَ يَضِلُّونَ عَن سَبِيلِ اللَّهِ لَهُمْ عَذَابٌ) دردناک، آگ میں؛ اس لیے کہ وہ جزا اور حساب کے دن سے غافل رہے۔ اور اس میں حکمرانوں کے لیے وصیت ہے کہ وہ اس حق کے مطابق فیصلہ کریں جو اللہ کی طرف سے نازل ہوا، جو بابرکت اور بلند ہے، اور اس سے نہ ہٹیں ورنہ اس کی راہ سے بھٹک جائیں گے۔",
+   "text": "اے داؤد، ہم نے تمہیں زمین میں خلیفہ بنایا اور اس میں تمہیں اقتدار دیا، پس لوگوں کے درمیان عدل اور انصاف کے ساتھ فیصلہ کرو، اور فیصلوں میں خواہش کی پیروی نہ کرو، ورنہ وہ تمہیں اللہ کے دین اور اس کی شریعت سے گمراہ کر دے گی؛ بے شک جو لوگ اللہ کی راہ سے بھٹکتے ہیں ان کے لیے آگ میں دردناک عذاب ہے؛ اس لیے کہ وہ جزا اور حساب کے دن سے غافل رہے۔ اور اس میں حکمرانوں کے لیے وصیت ہے کہ وہ اس حق کے مطابق فیصلہ کریں جو اللہ کی طرف سے نازل ہوا، جو بابرکت اور بلند ہے، اور اس سے نہ ہٹیں ورنہ اس کی راہ سے بھٹک جائیں گے۔",
    "backSentences": [
-    "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law; (inna ladhina yadilluna 'an sabili Allahi lahum 'adhabun) painful, in the Fire;",
+    "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law; indeed those who stray from Allah's path have a painful punishment in the Fire;",
     "because they were heedless of the Day of Recompense and Reckoning.",
     "And in this is an instruction to those in authority to judge by the truth sent down from Allah, the Blessed, the Exalted, and not to deviate from it, or they will stray from His path."
    ],
-   "backTranslation": "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law; (inna ladhina yadilluna 'an sabili Allahi lahum 'adhabun) painful, in the Fire; because they were heedless of the Day of Recompense and Reckoning. And in this is an instruction to those in authority to judge by the truth sent down from Allah, the Blessed, the Exalted, and not to deviate from it, or they will stray from His path.",
+   "backTranslation": "O Dawud, We made you a successor on the earth and gave you dominion in it, so judge between people with justice and fairness, and do not follow desire in judgments, or it will lead you astray from Allah's religion and law; indeed those who stray from Allah's path have a painful punishment in the Fire; because they were heedless of the Day of Recompense and Reckoning. And in this is an instruction to those in authority to judge by the truth sent down from Allah, the Blessed, the Exalted, and not to deviate from it, or they will stray from His path.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab",
@@ -13035,27 +12860,21 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "38:26",
-     "ar": "إن الذين يَضِلُّون عن سبيل الله لهم عذاب"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:38:28",
    "ar": "أنجعل الذين آمنوا وعملوا الصالحات كالمفسدين في الأرض، أم نجعل أهل التقوى المؤمنين كأصحاب الفجور الكافرين؟ هذه التسوية غير لائقة بحكمة الله وحُكْمه، فلا يستوون عند الله، بل يثيب الله المؤمنين الأتقياء، ويعاقب المفسدين الأشقياء.",
    "sentences": [
-    "کیا ہم (الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ كَالْمُفْسِدِينَ فِي الْأَرْضِ أَمْ نَجْعَلُ) تقویٰ والے مومنوں کو بدکار کافروں جیسا کر دیں؟",
+    "کیا ہم ان لوگوں کو جو ایمان لائے اور نیک عمل کیے زمین میں فساد کرنے والوں جیسا کر دیں، یا تقویٰ والے مومنوں کو بدکار کافروں جیسا کر دیں؟",
     "یہ برابری اللہ کی حکمت اور اس کے حکم کے لائق نہیں، پس وہ اللہ کے نزدیک برابر نہیں، بلکہ اللہ پرہیزگار مومنوں کو ثواب دیتا ہے اور بدبخت فساد کرنے والوں کو سزا دیتا ہے۔"
    ],
-   "text": "کیا ہم (الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ كَالْمُفْسِدِينَ فِي الْأَرْضِ أَمْ نَجْعَلُ) تقویٰ والے مومنوں کو بدکار کافروں جیسا کر دیں؟ یہ برابری اللہ کی حکمت اور اس کے حکم کے لائق نہیں، پس وہ اللہ کے نزدیک برابر نہیں، بلکہ اللہ پرہیزگار مومنوں کو ثواب دیتا ہے اور بدبخت فساد کرنے والوں کو سزا دیتا ہے۔",
+   "text": "کیا ہم ان لوگوں کو جو ایمان لائے اور نیک عمل کیے زمین میں فساد کرنے والوں جیسا کر دیں، یا تقویٰ والے مومنوں کو بدکار کافروں جیسا کر دیں؟ یہ برابری اللہ کی حکمت اور اس کے حکم کے لائق نہیں، پس وہ اللہ کے نزدیک برابر نہیں، بلکہ اللہ پرہیزگار مومنوں کو ثواب دیتا ہے اور بدبخت فساد کرنے والوں کو سزا دیتا ہے۔",
    "backSentences": [
-    "Shall We make (illadhina amanu wa'amilu s-salihati kalmufsidina fi l-'ardi am naj'alu) the believers of taqwa like the wicked disbelievers?",
+    "Shall We make those who believed and did righteous deeds like those who spread corruption in the earth, or make the believers of taqwa like the wicked disbelievers?",
     "This equating is not fitting for Allah's wisdom and His judgment, so they are not equal with Allah, but Allah rewards the God-fearing believers and punishes the wretched corrupters."
    ],
-   "backTranslation": "Shall We make (illadhina amanu wa'amilu s-salihati kalmufsidina fi l-'ardi am naj'alu) the believers of taqwa like the wicked disbelievers? This equating is not fitting for Allah's wisdom and His judgment, so they are not equal with Allah, but Allah rewards the God-fearing believers and punishes the wretched corrupters.",
+   "backTranslation": "Shall We make those who believed and did righteous deeds like those who spread corruption in the earth, or make the believers of taqwa like the wicked disbelievers? This equating is not fitting for Allah's wisdom and His judgment, so they are not equal with Allah, but Allah rewards the God-fearing believers and punishes the wretched corrupters.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -13065,13 +12884,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "38:28",
-     "ar": "الذين آمنوا وعملوا الصالحات كالمفسدين في الأرض، أم نجعل"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:38:29",
@@ -13595,17 +13408,17 @@
    "sentences": [
     "اے رسول، کہہ دیجیے: میں اکیلے اللہ کی عبادت کرتا ہوں جس کا کوئی شریک نہیں، اپنی عبادت اور اطاعت کو اسی کے لیے خالص کرتے ہوئے، پس تم، اے مشرکو، اللہ کے سوا جس کی چاہو عبادت کرو، بتوں اور مورتیوں اور اس کی مخلوقات میں سے دوسری چیزوں کی، تو یہ مجھے کچھ نقصان نہیں دے گا۔",
     "اور یہ اس کے لیے دھمکی اور وعید ہے جس نے اللہ کے سوا کسی کی عبادت کی اور اس کے ساتھ کسی اور کو شریک ٹھہرایا۔",
-    "اے رسول، کہہ دیجیے: بے شک حقیقی خسارے والے وہ ہیں (الَّذِينَ خَسِرُوا أَنفُسَهُمْ وَأَهْلِيهِمْ يَوْمَ الْقِيَامَةِ)، اور یہ اس طرح کہ انہوں نے دنیا میں انہیں بہکایا اور ایمان سے گمراہ کیا۔",
+    "اے رسول، کہہ دیجیے: بے شک حقیقی خسارے والے وہ ہیں جنہوں نے قیامت کے دن اپنے آپ کو اور اپنے گھر والوں کو خسارے میں ڈالا، اور یہ اس طرح کہ انہوں نے دنیا میں انہیں بہکایا اور ایمان سے گمراہ کیا۔",
     "سن لو کہ ان مشرکوں کا قیامت کے دن اپنے آپ اور اپنے گھر والوں کو خسارے میں ڈالنا ہی کھلا اور واضح خسارہ ہے۔"
    ],
-   "text": "اے رسول، کہہ دیجیے: میں اکیلے اللہ کی عبادت کرتا ہوں جس کا کوئی شریک نہیں، اپنی عبادت اور اطاعت کو اسی کے لیے خالص کرتے ہوئے، پس تم، اے مشرکو، اللہ کے سوا جس کی چاہو عبادت کرو، بتوں اور مورتیوں اور اس کی مخلوقات میں سے دوسری چیزوں کی، تو یہ مجھے کچھ نقصان نہیں دے گا۔ اور یہ اس کے لیے دھمکی اور وعید ہے جس نے اللہ کے سوا کسی کی عبادت کی اور اس کے ساتھ کسی اور کو شریک ٹھہرایا۔ اے رسول، کہہ دیجیے: بے شک حقیقی خسارے والے وہ ہیں (الَّذِينَ خَسِرُوا أَنفُسَهُمْ وَأَهْلِيهِمْ يَوْمَ الْقِيَامَةِ)، اور یہ اس طرح کہ انہوں نے دنیا میں انہیں بہکایا اور ایمان سے گمراہ کیا۔ سن لو کہ ان مشرکوں کا قیامت کے دن اپنے آپ اور اپنے گھر والوں کو خسارے میں ڈالنا ہی کھلا اور واضح خسارہ ہے۔",
+   "text": "اے رسول، کہہ دیجیے: میں اکیلے اللہ کی عبادت کرتا ہوں جس کا کوئی شریک نہیں، اپنی عبادت اور اطاعت کو اسی کے لیے خالص کرتے ہوئے، پس تم، اے مشرکو، اللہ کے سوا جس کی چاہو عبادت کرو، بتوں اور مورتیوں اور اس کی مخلوقات میں سے دوسری چیزوں کی، تو یہ مجھے کچھ نقصان نہیں دے گا۔ اور یہ اس کے لیے دھمکی اور وعید ہے جس نے اللہ کے سوا کسی کی عبادت کی اور اس کے ساتھ کسی اور کو شریک ٹھہرایا۔ اے رسول، کہہ دیجیے: بے شک حقیقی خسارے والے وہ ہیں جنہوں نے قیامت کے دن اپنے آپ کو اور اپنے گھر والوں کو خسارے میں ڈالا، اور یہ اس طرح کہ انہوں نے دنیا میں انہیں بہکایا اور ایمان سے گمراہ کیا۔ سن لو کہ ان مشرکوں کا قیامت کے دن اپنے آپ اور اپنے گھر والوں کو خسارے میں ڈالنا ہی کھلا اور واضح خسارہ ہے۔",
    "backSentences": [
     "Say, O Messenger: I worship Allah alone, who has no partner, making my worship and obedience sincere for Him, so you, O polytheists, worship whatever you wish besides Allah, of idols and statues and other things among His creatures, and that will not harm me at all.",
     "And this is a threat and warning to whoever worshipped other than Allah and associated another with Him.",
-    "Say, O Messenger: indeed the true losers are (illadhina khasiru anfusahum wa'ahlihim yawma l-qiyamati), and that is through their having seduced them in the world and led them astray from faith.",
+    "Say, O Messenger: indeed the true losers are those who lost themselves and their families on the Day of Resurrection, and that is through their having seduced them in the world and led them astray from faith.",
     "Know that these polytheists' losing themselves and their families on the Day of Resurrection is the manifest, clear loss."
    ],
-   "backTranslation": "Say, O Messenger: I worship Allah alone, who has no partner, making my worship and obedience sincere for Him, so you, O polytheists, worship whatever you wish besides Allah, of idols and statues and other things among His creatures, and that will not harm me at all. And this is a threat and warning to whoever worshipped other than Allah and associated another with Him. Say, O Messenger: indeed the true losers are (illadhina khasiru anfusahum wa'ahlihim yawma l-qiyamati), and that is through their having seduced them in the world and led them astray from faith. Know that these polytheists' losing themselves and their families on the Day of Resurrection is the manifest, clear loss.",
+   "backTranslation": "Say, O Messenger: I worship Allah alone, who has no partner, making my worship and obedience sincere for Him, so you, O polytheists, worship whatever you wish besides Allah, of idols and statues and other things among His creatures, and that will not harm me at all. And this is a threat and warning to whoever worshipped other than Allah and associated another with Him. Say, O Messenger: indeed the true losers are those who lost themselves and their families on the Day of Resurrection, and that is through their having seduced them in the world and led them astray from faith. Know that these polytheists' losing themselves and their families on the Day of Resurrection is the manifest, clear loss.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -13617,13 +13430,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "39:15",
-     "ar": "الذين خسروا أنفسهم وأهليهم يوم القيامة"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:39:17",
@@ -13681,15 +13488,15 @@
    "id": "quran:39:35",
    "ar": "ليكفِّر الله عنهم أسوأ الذي عملوا في الدنيا من الأعمال؛ بسبب ما كان منهم مِن توبة وإنابة مما اجترحوا من السيئات فيها، ويثيبهم الله على طاعتهم في الدنيا بأحسن ما كانوا يعملون، وهو الجنة.",
    "sentences": [
-    "(لِيُكَفِّرَ اللَّهُ عَنْهُمْ أَسْوَأَ الَّذِي عَمِلُوا)، دنیا میں کیے ہوئے اعمال میں سے؛",
+    "تاکہ اللہ ان سے ان کے دنیا میں کیے ہوئے اعمال میں سے بدترین عمل مٹا دے؛",
     "اس لیے کہ انہوں نے دنیا میں جن برائیوں کا ارتکاب کیا ان سے توبہ اور رجوع کیا، اور اللہ انہیں دنیا میں ان کی اطاعت پر ان کے بہترین اعمال کے بدلے ثواب دے گا، اور وہ جنت ہے۔"
    ],
-   "text": "(لِيُكَفِّرَ اللَّهُ عَنْهُمْ أَسْوَأَ الَّذِي عَمِلُوا)، دنیا میں کیے ہوئے اعمال میں سے؛ اس لیے کہ انہوں نے دنیا میں جن برائیوں کا ارتکاب کیا ان سے توبہ اور رجوع کیا، اور اللہ انہیں دنیا میں ان کی اطاعت پر ان کے بہترین اعمال کے بدلے ثواب دے گا، اور وہ جنت ہے۔",
+   "text": "تاکہ اللہ ان سے ان کے دنیا میں کیے ہوئے اعمال میں سے بدترین عمل مٹا دے؛ اس لیے کہ انہوں نے دنیا میں جن برائیوں کا ارتکاب کیا ان سے توبہ اور رجوع کیا، اور اللہ انہیں دنیا میں ان کی اطاعت پر ان کے بہترین اعمال کے بدلے ثواب دے گا، اور وہ جنت ہے۔",
    "backSentences": [
-    "(liyukaffira Allahu 'anhum aswa'a ladhi 'amilu), of the deeds in the world;",
+    "so that Allah may expiate from them the worst of the deeds they did in the world;",
     "because of the repentance and return that came from them for the evils they committed in it, and Allah will reward them for their obedience in the world according to the best of what they used to do, and that is Paradise."
    ],
-   "backTranslation": "(liyukaffira Allahu 'anhum aswa'a ladhi 'amilu), of the deeds in the world; because of the repentance and return that came from them for the evils they committed in it, and Allah will reward them for their obedience in the world according to the best of what they used to do, and that is Paradise.",
+   "backTranslation": "so that Allah may expiate from them the worst of the deeds they did in the world; because of the repentance and return that came from them for the evils they committed in it, and Allah will reward them for their obedience in the world according to the best of what they used to do, and that is Paradise.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -13698,13 +13505,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "39:35",
-     "ar": "ليكفِّر الله عنهم أسوأ الذي عملوا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:39:54",
@@ -13832,26 +13633,20 @@
    "id": "quran:40:47",
    "ar": "وإذ يتخاصم أهل النار، ويعاتب بعضهم بعضًا، فيحتجُّ الأتباع المقلدون على رؤسائهم المستكبرين الذين أضلُّوهم، وزيَّنوا لهم طريق الشقاء، قائلين لهم: هل أنتم مغنون عنا نصيبًا من النار بتحملكم قسطًا من عذابنا؟",
    "sentences": [
-    "اور جب آگ والے آپس میں جھگڑیں گے اور ایک دوسرے کو ملامت کریں گے، تو اندھی تقلید کرنے والے پیروکار اپنے ان متکبر سرداروں سے بحث کریں گے جنہوں نے انہیں گمراہ کیا اور انہیں بدبختی کی راہ خوشنما بنا کر دکھائی، ان سے کہیں گے: کیا (أَنتُم مُّغْنُونَ عَنَّا نَصِيبًا مِّنَ النَّارِ)، اس طرح کہ تم ہمارے عذاب کا ایک حصہ اٹھا لو؟"
+    "اور جب آگ والے آپس میں جھگڑیں گے اور ایک دوسرے کو ملامت کریں گے، تو اندھی تقلید کرنے والے پیروکار اپنے ان متکبر سرداروں سے بحث کریں گے جنہوں نے انہیں گمراہ کیا اور انہیں بدبختی کی راہ خوشنما بنا کر دکھائی، ان سے کہیں گے: کیا تم ہمارے عذاب کا ایک حصہ اٹھا کر آگ کے حصے میں سے ہمارے کچھ حصے کو ہم سے دور کرنے والے ہو؟"
    ],
-   "text": "اور جب آگ والے آپس میں جھگڑیں گے اور ایک دوسرے کو ملامت کریں گے، تو اندھی تقلید کرنے والے پیروکار اپنے ان متکبر سرداروں سے بحث کریں گے جنہوں نے انہیں گمراہ کیا اور انہیں بدبختی کی راہ خوشنما بنا کر دکھائی، ان سے کہیں گے: کیا (أَنتُم مُّغْنُونَ عَنَّا نَصِيبًا مِّنَ النَّارِ)، اس طرح کہ تم ہمارے عذاب کا ایک حصہ اٹھا لو؟",
+   "text": "اور جب آگ والے آپس میں جھگڑیں گے اور ایک دوسرے کو ملامت کریں گے، تو اندھی تقلید کرنے والے پیروکار اپنے ان متکبر سرداروں سے بحث کریں گے جنہوں نے انہیں گمراہ کیا اور انہیں بدبختی کی راہ خوشنما بنا کر دکھائی، ان سے کہیں گے: کیا تم ہمارے عذاب کا ایک حصہ اٹھا کر آگ کے حصے میں سے ہمارے کچھ حصے کو ہم سے دور کرنے والے ہو؟",
    "backSentences": [
-    "And when the people of the Fire quarrel with one another and blame one another, the blindly following followers will argue with their arrogant chiefs who led them astray and made the path of wretchedness look attractive to them, saying to them: is it that (antum mughnuna 'anna nasiban mina n-nari), by your bearing a portion of our punishment?"
+    "And when the people of the Fire quarrel with one another and blame one another, the blindly following followers will argue with their arrogant chiefs who led them astray and made the path of wretchedness look attractive to them, saying to them: are you going to remove from us some share of the Fire by bearing a portion of our punishment?"
    ],
-   "backTranslation": "And when the people of the Fire quarrel with one another and blame one another, the blindly following followers will argue with their arrogant chiefs who led them astray and made the path of wretchedness look attractive to them, saying to them: is it that (antum mughnuna 'anna nasiban mina n-nari), by your bearing a portion of our punishment?",
+   "backTranslation": "And when the people of the Fire quarrel with one another and blame one another, the blindly following followers will argue with their arrogant chiefs who led them astray and made the path of wretchedness look attractive to them, saying to them: are you going to remove from us some share of the Fire by bearing a portion of our punishment?",
    "glossaryTerms": [
     "m.nar"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "40:47",
-     "ar": "أنتم مغنون عنا نصيبًا من النار"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:40:48",
@@ -13877,32 +13672,24 @@
    "id": "quran:40:49",
    "ar": "وقال الذين في النار من المستكبرين والضعفاء لخزنة جهنم: ادعوا ربكم يُخَفِّفْ عنا يومًا واحدًا من العذاب؛ كي تحصل لنا بعض الراحة.",
    "sentences": [
-    "اور آگ میں رہنے والے متکبروں اور کمزوروں نے کہا: (لِخَزَنَةِ جَهَنَّمَ ادْعُوا رَبَّكُمْ يُخَفِّفْ عَنَّا يَوْمًا)، ایک ہی دن عذاب سے؛",
+    "اور آگ میں رہنے والے متکبروں اور کمزوروں نے جہنم کے داروغوں سے کہا: اپنے رب سے دعا کرو کہ ہم سے ایک دن عذاب ہلکا کر دے؛",
     "تاکہ ہمیں کچھ آرام مل جائے۔"
    ],
-   "text": "اور آگ میں رہنے والے متکبروں اور کمزوروں نے کہا: (لِخَزَنَةِ جَهَنَّمَ ادْعُوا رَبَّكُمْ يُخَفِّفْ عَنَّا يَوْمًا)، ایک ہی دن عذاب سے؛ تاکہ ہمیں کچھ آرام مل جائے۔",
+   "text": "اور آگ میں رہنے والے متکبروں اور کمزوروں نے جہنم کے داروغوں سے کہا: اپنے رب سے دعا کرو کہ ہم سے ایک دن عذاب ہلکا کر دے؛ تاکہ ہمیں کچھ آرام مل جائے۔",
    "backSentences": [
-    "And the arrogant and the weak in the Fire said: (likhazanati jahannama d'u rabbakum yukhaffif 'anna yawman), one only, of the punishment;",
+    "And the arrogant and the weak in the Fire said to the keepers of Hell: pray to your Lord to lighten the punishment for us for one day;",
     "so that we may get some rest."
    ],
-   "backTranslation": "And the arrogant and the weak in the Fire said: (likhazanati jahannama d'u rabbakum yukhaffif 'anna yawman), one only, of the punishment; so that we may get some rest.",
+   "backTranslation": "And the arrogant and the weak in the Fire said to the keepers of Hell: pray to your Lord to lighten the punishment for us for one day; so that we may get some rest.",
    "glossaryTerms": [
-    "m.nar"
+    "m.jahannam",
+    "m.nar",
+    "m.rabb"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "40:49",
-     "ar": "لخزنة جهنم: ادعوا ربكم يُخَفِّفْ عنا يومًا"
-    }
-   ],
-   "termExceptions": {
-    "m.rabb": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated",
-    "m.jahannam": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:40:59",
@@ -13998,26 +13785,20 @@
    "id": "quran:40:84",
    "ar": "فلما رأوا عذابنا أقرُّوا حين لا ينفع الإقرار، وقالوا: آمنا بالله وحده، وكفرنا بما كنا به مشركين في عبادة الله.",
    "sentences": [
-    "پھر جب انہوں نے ہمارا عذاب دیکھا تو اس وقت اقرار کیا جب اقرار فائدہ نہیں دیتا، اور کہنے لگے: (آمَنَّا بِاللَّهِ وَحْدَهُ وَكَفَرْنَا بِمَا كُنَّا بِهِ مُشْرِكِينَ) اللہ کی عبادت میں۔"
+    "پھر جب انہوں نے ہمارا عذاب دیکھا تو اس وقت اقرار کیا جب اقرار فائدہ نہیں دیتا، اور کہنے لگے: ہم اکیلے اللہ پر ایمان لائے، اور ہم نے ان سے انکار کیا جن کے ساتھ ہم اللہ کی عبادت میں شرک کرتے تھے۔"
    ],
-   "text": "پھر جب انہوں نے ہمارا عذاب دیکھا تو اس وقت اقرار کیا جب اقرار فائدہ نہیں دیتا، اور کہنے لگے: (آمَنَّا بِاللَّهِ وَحْدَهُ وَكَفَرْنَا بِمَا كُنَّا بِهِ مُشْرِكِينَ) اللہ کی عبادت میں۔",
+   "text": "پھر جب انہوں نے ہمارا عذاب دیکھا تو اس وقت اقرار کیا جب اقرار فائدہ نہیں دیتا، اور کہنے لگے: ہم اکیلے اللہ پر ایمان لائے، اور ہم نے ان سے انکار کیا جن کے ساتھ ہم اللہ کی عبادت میں شرک کرتے تھے۔",
    "backSentences": [
-    "Then when they saw Our punishment they admitted at a time when admitting does not benefit, and they said: (amanna billahi wahdahu wakafarna bima kunna bihi mushrikina) in the worship of Allah."
+    "Then when they saw Our punishment they admitted at a time when admitting does not benefit, and they said: we believed in Allah alone, and we rejected those with whom we used to associate others in the worship of Allah."
    ],
-   "backTranslation": "Then when they saw Our punishment they admitted at a time when admitting does not benefit, and they said: (amanna billahi wahdahu wakafarna bima kunna bihi mushrikina) in the worship of Allah.",
+   "backTranslation": "Then when they saw Our punishment they admitted at a time when admitting does not benefit, and they said: we believed in Allah alone, and we rejected those with whom we used to associate others in the worship of Allah.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "40:84",
-     "ar": "آمنا بالله وحده، وكفرنا بما كنا به مشركين"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:41:1",
@@ -14181,24 +13962,18 @@
    "id": "quran:42:4",
    "ar": "لله وحده ما في السماوات وما في الأرض، وهو العليُّ بذاته وقدره وقهره، العظيم الذي له العظمة والكبرياء.",
    "sentences": [
-    "صرف اللہ ہی کا ہے (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَلِيُّ) اپنی ذات، اپنی شان اور اپنے غلبے کے اعتبار سے، عظمت والا جس کے لیے عظمت اور بڑائی ہے۔"
+    "صرف اللہ ہی کا ہے جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے، اور وہی اپنی ذات، اپنی شان اور اپنے غلبے کے اعتبار سے بلند ہے، عظمت والا جس کے لیے عظمت اور بڑائی ہے۔"
    ],
-   "text": "صرف اللہ ہی کا ہے (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَلِيُّ) اپنی ذات، اپنی شان اور اپنے غلبے کے اعتبار سے، عظمت والا جس کے لیے عظمت اور بڑائی ہے۔",
+   "text": "صرف اللہ ہی کا ہے جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے، اور وہی اپنی ذات، اپنی شان اور اپنے غلبے کے اعتبار سے بلند ہے، عظمت والا جس کے لیے عظمت اور بڑائی ہے۔",
    "backSentences": [
-    "To Allah alone belongs (ma fi s-samawati wama fi l-'ardi wahuwa l-'aliyyu) in His essence, His station and His overpowering, the Great, to whom belong greatness and grandeur."
+    "To Allah alone belongs what is in the heavens and what is in the earth, and He alone is High in His essence, His station and His overpowering, the Great, to whom belong greatness and grandeur."
    ],
-   "backTranslation": "To Allah alone belongs (ma fi s-samawati wama fi l-'ardi wahuwa l-'aliyyu) in His essence, His station and His overpowering, the Great, to whom belong greatness and grandeur.",
+   "backTranslation": "To Allah alone belongs what is in the heavens and what is in the earth, and He alone is High in His essence, His station and His overpowering, the Great, to whom belong greatness and grandeur.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "42:4",
-     "ar": "ما في السماوات وما في الأرض، وهو العليُّ"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:42:19",
@@ -14261,13 +14036,13 @@
    "id": "quran:42:42",
    "ar": "إنما المؤاخذة على الذين يتعدَّون على الناس ظلمًا وعدوانًا، ويتجاوزون الحدَّ الذي أباحه لهم ربهم إلى ما لم يأذن لهم فيه، فيفسدون في الأرض بغير الحق، أولئك لهم يوم القيامة عذاب مؤلم موجع.",
    "sentences": [
-    "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ فساد کرتے ہیں (فِي الْأَرْضِ بِغَيْرِ الْحَقِّ ۚ أُولَٰئِكَ لَهُمْ) قیامت کے دن دردناک اور تکلیف دینے والا عذاب ہے۔"
+    "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ زمین میں ناحق فساد کرتے ہیں؛ ایسے لوگوں کے لیے قیامت کے دن دردناک اور تکلیف دینے والا عذاب ہے۔"
    ],
-   "text": "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ فساد کرتے ہیں (فِي الْأَرْضِ بِغَيْرِ الْحَقِّ ۚ أُولَٰئِكَ لَهُمْ) قیامت کے دن دردناک اور تکلیف دینے والا عذاب ہے۔",
+   "text": "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ زمین میں ناحق فساد کرتے ہیں؛ ایسے لوگوں کے لیے قیامت کے دن دردناک اور تکلیف دینے والا عذاب ہے۔",
    "backSentences": [
-    "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they spread corruption (fi l-'ardi bighayri l-haqqi ula'ika lahum) on the Day of Resurrection there is a painful, afflicting punishment."
+    "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they spread corruption in the earth without right; for those on the Day of Resurrection there is a painful, afflicting punishment."
    ],
-   "backTranslation": "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they spread corruption (fi l-'ardi bighayri l-haqqi ula'ika lahum) on the Day of Resurrection there is a painful, afflicting punishment.",
+   "backTranslation": "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they spread corruption in the earth without right; for those on the Day of Resurrection there is a painful, afflicting punishment.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb"
@@ -14275,13 +14050,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "42:42",
-     "ar": "في الأرض بغير الحق، أولئك لهم"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:42:43",
@@ -14453,24 +14222,18 @@
    "id": "quran:43:22",
    "ar": "بل قالوا: إنا وجدنا آباءنا على طريقة ومذهب ودين، وإنا على آثار آبائنا فيما كانوا عليه متبعون لهم، ومقتدون بهم.",
    "sentences": [
-    "(بَلْ قَالُوا إِنَّا وَجَدْنَا آبَاءَنَا عَلَىٰ) ایک طریقے، مسلک اور دین، اور ہم اپنے باپ دادا کے نقش قدم پر، ان باتوں میں جن پر وہ تھے، ان کی پیروی کرنے والے اور ان کی اقتدا کرنے والے ہیں۔"
+    "بلکہ انہوں نے کہا: ہم نے اپنے باپ دادا کو ایک طریقے، مسلک اور دین پر پایا، اور ہم اپنے باپ دادا کے نقش قدم پر، ان باتوں میں جن پر وہ تھے، ان کی پیروی کرنے والے اور ان کی اقتدا کرنے والے ہیں۔"
    ],
-   "text": "(بَلْ قَالُوا إِنَّا وَجَدْنَا آبَاءَنَا عَلَىٰ) ایک طریقے، مسلک اور دین، اور ہم اپنے باپ دادا کے نقش قدم پر، ان باتوں میں جن پر وہ تھے، ان کی پیروی کرنے والے اور ان کی اقتدا کرنے والے ہیں۔",
+   "text": "بلکہ انہوں نے کہا: ہم نے اپنے باپ دادا کو ایک طریقے، مسلک اور دین پر پایا، اور ہم اپنے باپ دادا کے نقش قدم پر، ان باتوں میں جن پر وہ تھے، ان کی پیروی کرنے والے اور ان کی اقتدا کرنے والے ہیں۔",
    "backSentences": [
-    "(bal qalu inna wajadna aba'ana 'ala) a way, a creed and a religion, and we follow in our fathers' footsteps in what they were upon, following them and imitating them."
+    "Rather they said: we found our fathers on a way, a creed and a religion, and we follow in our fathers' footsteps in what they were upon, following them and imitating them."
    ],
-   "backTranslation": "(bal qalu inna wajadna aba'ana 'ala) a way, a creed and a religion, and we follow in our fathers' footsteps in what they were upon, following them and imitating them.",
+   "backTranslation": "Rather they said: we found our fathers on a way, a creed and a religion, and we follow in our fathers' footsteps in what they were upon, following them and imitating them.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "43:22",
-     "ar": "بل قالوا: إنا وجدنا آباءنا على"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:43:23",
@@ -15076,24 +14839,18 @@
    "id": "quran:44:30",
    "ar": "ولقد نجَّينا بني إسرائيل من العذاب المُذلِّ لهم بقتل أبنائهم واستخدام نسائهم.",
    "sentences": [
-    "(وَلَقَدْ نَجَّيْنَا بَنِي إِسْرَائِيلَ مِنَ الْعَذَابِ)، اس ذلیل کرنے والے عذاب کی صورت میں جو ان کے بیٹوں کو قتل کرنے اور ان کی عورتوں سے خدمت لینے کی صورت میں تھا۔"
+    "اور ہم نے بنی اسرائیل کو اس ذلیل کرنے والے عذاب سے نجات دی جو ان کے بیٹوں کو قتل کرنے اور ان کی عورتوں سے خدمت لینے کی صورت میں تھا۔"
    ],
-   "text": "(وَلَقَدْ نَجَّيْنَا بَنِي إِسْرَائِيلَ مِنَ الْعَذَابِ)، اس ذلیل کرنے والے عذاب کی صورت میں جو ان کے بیٹوں کو قتل کرنے اور ان کی عورتوں سے خدمت لینے کی صورت میں تھا۔",
+   "text": "اور ہم نے بنی اسرائیل کو اس ذلیل کرنے والے عذاب سے نجات دی جو ان کے بیٹوں کو قتل کرنے اور ان کی عورتوں سے خدمت لینے کی صورت میں تھا۔",
    "backSentences": [
-    "(walaqad najjayna bani isra'ila mina l-'adhabi), namely the humiliating punishment of the killing of their sons and the employing of their women in service."
+    "And We saved the Children of Israel from the humiliating punishment of the killing of their sons and the employing of their women in service."
    ],
-   "backTranslation": "(walaqad najjayna bani isra'ila mina l-'adhabi), namely the humiliating punishment of the killing of their sons and the employing of their women in service.",
+   "backTranslation": "And We saved the Children of Israel from the humiliating punishment of the killing of their sons and the employing of their women in service.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "44:30",
-     "ar": "ولقد نجَّينا بني إسرائيل من العذاب"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:44:31",
@@ -15386,13 +15143,13 @@
    "id": "quran:45:26",
    "ar": "قل -أيها الرسول- لهؤلاء المشركين المكذبين بالبعث: الله سبحانه وتعالى يحييكم في الدنيا ما شاء لكم الحياة، ثم يميتكم فيها، ثم يجمعكم جميعا أحياء إلى يوم القيامة لا شك فيه، ولكن أكثر الناس لا يعلمون قدرة الله على إماتتهم ثم بعثهم يوم القيامة.",
    "sentences": [
-    "اے رسول، ان مشرکوں سے کہہ دیجیے جو دوبارہ اٹھائے جانے کو جھٹلاتے ہیں: پاک اور بلند اللہ تمہیں دنیا میں زندہ رکھتا ہے جب تک تمہارے لیے زندگی چاہے، پھر تمہیں اس میں مارتا ہے، پھر تم سب کو زندہ حالت میں قیامت کے دن جمع کرے گا جس میں کوئی شک نہیں (فِيهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ) اللہ کی قدرت کہ وہ انہیں مارے پھر قیامت کے دن اٹھائے۔"
+    "اے رسول، ان مشرکوں سے کہہ دیجیے جو دوبارہ اٹھائے جانے کو جھٹلاتے ہیں: پاک اور بلند اللہ تمہیں دنیا میں زندہ رکھتا ہے جب تک تمہارے لیے زندگی چاہے، پھر تمہیں اس میں مارتا ہے، پھر تم سب کو زندہ حالت میں قیامت کے دن جمع کرے گا جس میں کوئی شک نہیں، لیکن اکثر لوگ اس بات میں اللہ کی قدرت کو نہیں جانتے کہ وہ انہیں مارے پھر قیامت کے دن اٹھائے۔"
    ],
-   "text": "اے رسول، ان مشرکوں سے کہہ دیجیے جو دوبارہ اٹھائے جانے کو جھٹلاتے ہیں: پاک اور بلند اللہ تمہیں دنیا میں زندہ رکھتا ہے جب تک تمہارے لیے زندگی چاہے، پھر تمہیں اس میں مارتا ہے، پھر تم سب کو زندہ حالت میں قیامت کے دن جمع کرے گا جس میں کوئی شک نہیں (فِيهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ) اللہ کی قدرت کہ وہ انہیں مارے پھر قیامت کے دن اٹھائے۔",
+   "text": "اے رسول، ان مشرکوں سے کہہ دیجیے جو دوبارہ اٹھائے جانے کو جھٹلاتے ہیں: پاک اور بلند اللہ تمہیں دنیا میں زندہ رکھتا ہے جب تک تمہارے لیے زندگی چاہے، پھر تمہیں اس میں مارتا ہے، پھر تم سب کو زندہ حالت میں قیامت کے دن جمع کرے گا جس میں کوئی شک نہیں، لیکن اکثر لوگ اس بات میں اللہ کی قدرت کو نہیں جانتے کہ وہ انہیں مارے پھر قیامت کے دن اٹھائے۔",
    "backSentences": [
-    "O Messenger, say to these polytheists who deny the raising of the dead: Allah, the Glorified, the Exalted, keeps you alive in the world as long as He wills life for you, then causes you to die in it, then will gather you all alive to the Day of Resurrection in which there is no doubt (fihi walakinna akthara n-nasi la ya'lamuna) Allah's power to cause them to die and then raise them on the Day of Resurrection."
+    "O Messenger, say to these polytheists who deny the raising of the dead: Allah, the Glorified, the Exalted, keeps you alive in the world as long as He wills life for you, then causes you to die in it, then will gather you all alive to the Day of Resurrection about which there is no doubt, but most people do not know Allah's power to cause them to die and then raise them on the Day of Resurrection."
    ],
-   "backTranslation": "O Messenger, say to these polytheists who deny the raising of the dead: Allah, the Glorified, the Exalted, keeps you alive in the world as long as He wills life for you, then causes you to die in it, then will gather you all alive to the Day of Resurrection in which there is no doubt (fihi walakinna akthara n-nasi la ya'lamuna) Allah's power to cause them to die and then raise them on the Day of Resurrection.",
+   "backTranslation": "O Messenger, say to these polytheists who deny the raising of the dead: Allah, the Glorified, the Exalted, keeps you alive in the world as long as He wills life for you, then causes you to die in it, then will gather you all alive to the Day of Resurrection about which there is no doubt, but most people do not know Allah's power to cause them to die and then raise them on the Day of Resurrection.",
    "glossaryTerms": [
     "m.allah",
     "m.bath",
@@ -15404,13 +15161,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "45:26",
-     "ar": "فيه، ولكن أكثر الناس لا يعلمون"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:45:27",
@@ -15519,32 +15270,24 @@
    "id": "quran:46:13",
    "ar": "إن الذين قالوا: ربنا الله، ثم استقاموا على الإيمان به، فلا خوف عليهم من فزع يوم القيامة وأهواله، ولا هم يحزنون على ما خلَّفوا وراءهم بعد مماتهم من حظوظ الدنيا.",
    "sentences": [
-    "(إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا) اس پر ایمان لانے پر، تو ان پر قیامت کے دن کی گھبراہٹ اور اس کی ہولناکیوں کا کوئی خوف نہیں، اور نہ وہ اس پر غمگین ہوں گے جو اپنی موت کے بعد دنیا کے حصوں میں سے پیچھے چھوڑ گئے۔"
+    "بے شک جن لوگوں نے کہا: ہمارا رب اللہ ہے، پھر اس پر ایمان پر ثابت قدم رہے، تو ان پر قیامت کے دن کی گھبراہٹ اور اس کی ہولناکیوں کا کوئی خوف نہیں، اور نہ وہ اس پر غمگین ہوں گے جو اپنی موت کے بعد دنیا کے حصوں میں سے پیچھے چھوڑ گئے۔"
    ],
-   "text": "(إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا) اس پر ایمان لانے پر، تو ان پر قیامت کے دن کی گھبراہٹ اور اس کی ہولناکیوں کا کوئی خوف نہیں، اور نہ وہ اس پر غمگین ہوں گے جو اپنی موت کے بعد دنیا کے حصوں میں سے پیچھے چھوڑ گئے۔",
+   "text": "بے شک جن لوگوں نے کہا: ہمارا رب اللہ ہے، پھر اس پر ایمان پر ثابت قدم رہے، تو ان پر قیامت کے دن کی گھبراہٹ اور اس کی ہولناکیوں کا کوئی خوف نہیں، اور نہ وہ اس پر غمگین ہوں گے جو اپنی موت کے بعد دنیا کے حصوں میں سے پیچھے چھوڑ گئے۔",
    "backSentences": [
-    "(inna ladhina qalu rabbuna Allahu thumma staqamu) in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world."
+    "Indeed those who said: Our Lord is Allah, then remained upright in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world."
    ],
-   "backTranslation": "(inna ladhina qalu rabbuna Allahu thumma staqamu) in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world.",
+   "backTranslation": "Indeed those who said: Our Lord is Allah, then remained upright in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world.",
    "glossaryTerms": [
+    "m.allah",
     "m.dunya",
     "m.iman",
-    "m.qiyamah"
+    "m.qiyamah",
+    "m.rabb"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "46:13",
-     "ar": "إن الذين قالوا: ربنا الله، ثم استقاموا"
-    }
-   ],
-   "termExceptions": {
-    "m.rabb": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated",
-    "m.allah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:46:14",
@@ -15589,29 +15332,21 @@
    "id": "quran:46:30",
    "ar": "قالوا: يا قومنا إنا سمعنا كتابًا أنزل من بعد موسى، مصدقًا لما قبله من كتب الله التي أنزلها على رسله، يهدي إلى الحق والصواب، وإلى طريق صحيح مستقيم.",
    "sentences": [
-    "(قَالُوا يَا قَوْمَنَا إِنَّا سَمِعْنَا كِتَابًا أُنزِلَ مِن بَعْدِ مُوسَىٰ مُصَدِّقًا لِّمَا) اپنے سے پہلے کی اللہ کی ان کتابوں کی جو اس نے اپنے رسولوں پر نازل کیں، جو حق اور درستی کی طرف اور ایک صحیح سیدھے راستے کی طرف رہنمائی کرتی ہے۔"
+    "انہوں نے کہا: اے ہماری قوم، ہم نے ایک کتاب سنی ہے جو موسیٰ کے بعد نازل کی گئی، جو اپنے سے پہلے کی اللہ کی ان کتابوں کی تصدیق کرتی ہے جو اس نے اپنے رسولوں پر نازل کیں، جو حق اور درستی کی طرف اور ایک صحیح سیدھے راستے کی طرف رہنمائی کرتی ہے۔"
    ],
-   "text": "(قَالُوا يَا قَوْمَنَا إِنَّا سَمِعْنَا كِتَابًا أُنزِلَ مِن بَعْدِ مُوسَىٰ مُصَدِّقًا لِّمَا) اپنے سے پہلے کی اللہ کی ان کتابوں کی جو اس نے اپنے رسولوں پر نازل کیں، جو حق اور درستی کی طرف اور ایک صحیح سیدھے راستے کی طرف رہنمائی کرتی ہے۔",
+   "text": "انہوں نے کہا: اے ہماری قوم، ہم نے ایک کتاب سنی ہے جو موسیٰ کے بعد نازل کی گئی، جو اپنے سے پہلے کی اللہ کی ان کتابوں کی تصدیق کرتی ہے جو اس نے اپنے رسولوں پر نازل کیں، جو حق اور درستی کی طرف اور ایک صحیح سیدھے راستے کی طرف رہنمائی کرتی ہے۔",
    "backSentences": [
-    "(qalu ya qawmana inna sami'na kitaban unzila min ba'di musa musaddiqan lima) the Books of Allah before it which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path."
+    "They said: O our people, we have heard a Book sent down after Musa, confirming the Books of Allah before it which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path."
    ],
-   "backTranslation": "(qalu ya qawmana inna sami'na kitaban unzila min ba'di musa musaddiqan lima) the Books of Allah before it which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path.",
+   "backTranslation": "They said: O our people, we have heard a Book sent down after Musa, confirming the Books of Allah before it which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "46:30",
-     "ar": "قالوا: يا قومنا إنا سمعنا كتابًا أنزل من بعد موسى، مصدقًا لما"
-    }
-   ],
-   "termExceptions": {
-    "m.musa": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:47:8",
@@ -15904,24 +15639,18 @@
    "id": "quran:50:22",
    "ar": "لقد كنت في غفلة من هذا الذي عاينت اليوم أيها الإنسان، فكشفنا عنك غطاءك الذي غطَّى قلبك، فزالت الغفلة عنك، فبصرك اليوم فيما تشهد قوي شديد.",
    "sentences": [
-    "اے انسان، (لَّقَدْ كُنتَ فِي غَفْلَةٍ مِّنْ هَٰذَا)، یعنی اس سے جو تو آج دیکھ رہا ہے، تو ہم نے تجھ سے وہ پردہ ہٹا دیا جس نے تیرے دل کو ڈھانپ رکھا تھا، تو تیری غفلت دور ہو گئی، پس آج جو کچھ تو دیکھ رہا ہے اس میں تیری نگاہ بہت تیز اور مضبوط ہے۔"
+    "اے انسان، تو آج جو دیکھ رہا ہے اس سے غفلت میں تھا، تو ہم نے تجھ سے وہ پردہ ہٹا دیا جس نے تیرے دل کو ڈھانپ رکھا تھا، تو تیری غفلت دور ہو گئی، پس آج جو کچھ تو دیکھ رہا ہے اس میں تیری نگاہ بہت تیز اور مضبوط ہے۔"
    ],
-   "text": "اے انسان، (لَّقَدْ كُنتَ فِي غَفْلَةٍ مِّنْ هَٰذَا)، یعنی اس سے جو تو آج دیکھ رہا ہے، تو ہم نے تجھ سے وہ پردہ ہٹا دیا جس نے تیرے دل کو ڈھانپ رکھا تھا، تو تیری غفلت دور ہو گئی، پس آج جو کچھ تو دیکھ رہا ہے اس میں تیری نگاہ بہت تیز اور مضبوط ہے۔",
+   "text": "اے انسان، تو آج جو دیکھ رہا ہے اس سے غفلت میں تھا، تو ہم نے تجھ سے وہ پردہ ہٹا دیا جس نے تیرے دل کو ڈھانپ رکھا تھا، تو تیری غفلت دور ہو گئی، پس آج جو کچھ تو دیکھ رہا ہے اس میں تیری نگاہ بہت تیز اور مضبوط ہے۔",
    "backSentences": [
-    "(laqad kunta fi ghaflatin min hadha), that is, of what you have witnessed today, O man, so We removed from you your covering that covered your heart, and the heedlessness left you, so your sight today, in what you witness, is strong and keen."
+    "You were in heedlessness of this which you have witnessed today, O man, so We removed from you your covering that covered your heart, and the heedlessness left you, so your sight today, in what you witness, is strong and keen."
    ],
-   "backTranslation": "(laqad kunta fi ghaflatin min hadha), that is, of what you have witnessed today, O man, so We removed from you your covering that covered your heart, and the heedlessness left you, so your sight today, in what you witness, is strong and keen.",
+   "backTranslation": "You were in heedlessness of this which you have witnessed today, O man, so We removed from you your covering that covered your heart, and the heedlessness left you, so your sight today, in what you witness, is strong and keen.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "50:22",
-     "ar": "لقد كنت في غفلة من هذا"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:50:24",
@@ -18003,13 +17732,13 @@
    "id": "quran:56:11",
    "ar": "والسابقون إلى الخيرات في الدنيا هم السابقون إلى الدرجات في الآخرة، أولئك هم المقربون عند الله، يُدْخلهم ربهم في جنات النعيم.",
    "sentences": [
-    "اور دنیا میں نیکیوں کی طرف سبقت کرنے والے ہی آخرت میں درجات کی طرف سبقت کرنے والے ہیں، یہی لوگ اللہ کے مقرب ہیں، جنہیں ان کا رب نعمتوں والی جنتوں میں داخل کرے گا۔"
+    "اور دنیا میں نیکیوں کی طرف سبقت کرنے والے ہی آخرت میں درجات کی طرف سبقت کرنے والے ہیں، یہی لوگ اللہ کے مقرب ہیں، جنہیں ان کا رب (فِي جَنَّاتِ النَّعِيمِ) داخل کرے گا۔"
    ],
-   "text": "اور دنیا میں نیکیوں کی طرف سبقت کرنے والے ہی آخرت میں درجات کی طرف سبقت کرنے والے ہیں، یہی لوگ اللہ کے مقرب ہیں، جنہیں ان کا رب نعمتوں والی جنتوں میں داخل کرے گا۔",
+   "text": "اور دنیا میں نیکیوں کی طرف سبقت کرنے والے ہی آخرت میں درجات کی طرف سبقت کرنے والے ہیں، یہی لوگ اللہ کے مقرب ہیں، جنہیں ان کا رب (فِي جَنَّاتِ النَّعِيمِ) داخل کرے گا۔",
    "backSentences": [
-    "Those foremost in good deeds in this world are the foremost to the ranks in the Hereafter; they are the ones brought near to Allah, whom their Lord admits into the Gardens of Bliss."
+    "Those foremost in good deeds in this world are the foremost to the ranks in the Hereafter; they are the ones brought near to Allah, whom their Lord admits (fi jannati n-na'imi)."
    ],
-   "backTranslation": "Those foremost in good deeds in this world are the foremost to the ranks in the Hereafter; they are the ones brought near to Allah, whom their Lord admits into the Gardens of Bliss.",
+   "backTranslation": "Those foremost in good deeds in this world are the foremost to the ranks in the Hereafter; they are the ones brought near to Allah, whom their Lord admits (fi jannati n-na'imi).",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -18513,15 +18242,15 @@
    "sentences": [
     "کیا تم نے اس کھیتی پر غور کیا جو تم بوتے ہو، کیا تم اسے زمین میں اگاتے ہو؟",
     "بلکہ ہم ہی اسے اس کی جگہ ٹھہراتے اور زمین میں اگاتے ہیں۔",
-    "اگر ہم چاہیں تو اس کھیتی کو چورا چورا بھوسا بنا دیں، جو کھانے کے کام نہ آئے، پھر تم اپنی کھیتی پر آنے والی آفت پر حیران رہ جاؤ، اور کہو: ہم تو نقصان میں پڑ گئے اور عذاب میں مبتلا ہو گئے، بلکہ ہم رزق سے محروم ہیں۔"
+    "اگر ہم چاہیں تو اس کھیتی کو چورا چورا بھوسا بنا دیں، جو کھانے کے کام نہ آئے، پھر تم اپنی کھیتی پر آنے والی آفت پر حیران رہ جاؤ، اور کہو: ہم تو نقصان میں پڑ گئے اور عذاب میں مبتلا ہو گئے، (بَلْ نَحْنُ مَحْرُومُونَ) رزق سے۔"
    ],
-   "text": "کیا تم نے اس کھیتی پر غور کیا جو تم بوتے ہو، کیا تم اسے زمین میں اگاتے ہو؟ بلکہ ہم ہی اسے اس کی جگہ ٹھہراتے اور زمین میں اگاتے ہیں۔ اگر ہم چاہیں تو اس کھیتی کو چورا چورا بھوسا بنا دیں، جو کھانے کے کام نہ آئے، پھر تم اپنی کھیتی پر آنے والی آفت پر حیران رہ جاؤ، اور کہو: ہم تو نقصان میں پڑ گئے اور عذاب میں مبتلا ہو گئے، بلکہ ہم رزق سے محروم ہیں۔",
+   "text": "کیا تم نے اس کھیتی پر غور کیا جو تم بوتے ہو، کیا تم اسے زمین میں اگاتے ہو؟ بلکہ ہم ہی اسے اس کی جگہ ٹھہراتے اور زمین میں اگاتے ہیں۔ اگر ہم چاہیں تو اس کھیتی کو چورا چورا بھوسا بنا دیں، جو کھانے کے کام نہ آئے، پھر تم اپنی کھیتی پر آنے والی آفت پر حیران رہ جاؤ، اور کہو: ہم تو نقصان میں پڑ گئے اور عذاب میں مبتلا ہو گئے، (بَلْ نَحْنُ مَحْرُومُونَ) رزق سے۔",
    "backSentences": [
     "Have you considered the seed you sow: is it you who make it grow in the earth?",
     "Rather, it is We who settle it in its place and make it grow in the earth.",
-    "If We willed, We would make that crop broken stubble, of no use for food, and you would remain wondering at what befell your crops, saying: We are indeed losers, punished; rather we are deprived of provision."
+    "If We willed, We would make that crop broken stubble, of no use for food, and you would remain wondering at what befell your crops, saying: We are indeed losers, punished; (bal nahnu mahrumuna) of provision."
    ],
-   "backTranslation": "Have you considered the seed you sow: is it you who make it grow in the earth? Rather, it is We who settle it in its place and make it grow in the earth. If We willed, We would make that crop broken stubble, of no use for food, and you would remain wondering at what befell your crops, saying: We are indeed losers, punished; rather we are deprived of provision.",
+   "backTranslation": "Have you considered the seed you sow: is it you who make it grow in the earth? Rather, it is We who settle it in its place and make it grow in the earth. If We willed, We would make that crop broken stubble, of no use for food, and you would remain wondering at what befell your crops, saying: We are indeed losers, punished; (bal nahnu mahrumuna) of provision.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -19048,32 +18777,24 @@
    "id": "quran:61:11",
    "ar": "تداومون على إيمانكم بالله ورسوله، وتجاهدون في سبيل الله؛ لنصرة دينه بما تملكون من الأموال والأنفس، ذلك خير لكم من تجارة الدنيا، إن كنتم تعلمون مضارَّ الأشياء ومنافعها، فامتثلوا ذلك.",
    "sentences": [
-    "تم اپنے ایمان پر قائم رہو (بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ)؛",
+    "تم اللہ اور اس کے رسول پر اپنے ایمان پر قائم رہو، اور اللہ کی راہ میں جہاد کرو؛",
     "اپنے مال اور جان سے، جو تمہارے پاس ہے، اس کے دین کی مدد کے لیے، یہ تمہارے لیے دنیا کی تجارت سے بہتر ہے، اگر تم چیزوں کے نقصان اور فائدے کو جانتے ہو، تو اس پر عمل کرو۔"
    ],
-   "text": "تم اپنے ایمان پر قائم رہو (بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ)؛ اپنے مال اور جان سے، جو تمہارے پاس ہے، اس کے دین کی مدد کے لیے، یہ تمہارے لیے دنیا کی تجارت سے بہتر ہے، اگر تم چیزوں کے نقصان اور فائدے کو جانتے ہو، تو اس پر عمل کرو۔",
+   "text": "تم اللہ اور اس کے رسول پر اپنے ایمان پر قائم رہو، اور اللہ کی راہ میں جہاد کرو؛ اپنے مال اور جان سے، جو تمہارے پاس ہے، اس کے دین کی مدد کے لیے، یہ تمہارے لیے دنیا کی تجارت سے بہتر ہے، اگر تم چیزوں کے نقصان اور فائدے کو جانتے ہو، تو اس پر عمل کرو۔",
    "backSentences": [
-    "You remain firm on your faith (billahi warasulihi watujahiduna fi sabili Allahi);",
+    "You remain firm on your faith in Allah and His Messenger, and strive in the way of Allah;",
     "with your wealth and lives, what you have, for the support of His religion; this is better for you than the trade of the world, if you know the harm and benefit of things; so act on it."
    ],
-   "backTranslation": "You remain firm on your faith (billahi warasulihi watujahiduna fi sabili Allahi); with your wealth and lives, what you have, for the support of His religion; this is better for you than the trade of the world, if you know the harm and benefit of things; so act on it.",
+   "backTranslation": "You remain firm on your faith in Allah and His Messenger, and strive in the way of Allah; with your wealth and lives, what you have, for the support of His religion; this is better for you than the trade of the world, if you know the harm and benefit of things; so act on it.",
    "glossaryTerms": [
-    "m.dunya"
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "61:11",
-     "ar": "بالله ورسوله، وتجاهدون في سبيل الله"
-    }
-   ],
-   "termExceptions": {
-    "m.rasul": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated",
-    "m.allah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "reviewer": null
   },
   {
    "id": "quran:61:12",
@@ -19146,26 +18867,20 @@
    "id": "quran:63:11",
    "ar": "ولن يؤخر الله نفسًا إذا جاء وقت موتها، وانقضى عمرها، والله سبحانه خبير بالذي تعملونه من خير وشر، وسيجازيكم على ذلك.",
    "sentences": [
-    "(وَلَن يُؤَخِّرَ اللَّهُ نَفْسًا إِذَا جَاءَ) اس کی موت کا وقت اور اس کی عمر پوری ہو جائے، اور اللہ پاک تمہارے اچھے اور برے اعمال سے خوب باخبر ہے، اور وہ تمہیں ان کا بدلہ دے گا۔"
+    "اور جب کسی جان کی موت کا وقت آ جائے اور اس کی عمر پوری ہو جائے تو اللہ اسے ہرگز مہلت نہیں دیتا، اور اللہ پاک تمہارے اچھے اور برے اعمال سے خوب باخبر ہے، اور وہ تمہیں ان کا بدلہ دے گا۔"
    ],
-   "text": "(وَلَن يُؤَخِّرَ اللَّهُ نَفْسًا إِذَا جَاءَ) اس کی موت کا وقت اور اس کی عمر پوری ہو جائے، اور اللہ پاک تمہارے اچھے اور برے اعمال سے خوب باخبر ہے، اور وہ تمہیں ان کا بدلہ دے گا۔",
+   "text": "اور جب کسی جان کی موت کا وقت آ جائے اور اس کی عمر پوری ہو جائے تو اللہ اسے ہرگز مہلت نہیں دیتا، اور اللہ پاک تمہارے اچھے اور برے اعمال سے خوب باخبر ہے، اور وہ تمہیں ان کا بدلہ دے گا۔",
    "backSentences": [
-    "(walan yu'akhkhira Allahu nafsan idha ja'a) the time of its death and its life is complete; and Allah, the Pure, is well aware of your good and bad deeds, and He will recompense you for them."
+    "And when the time of death of any soul comes and its life is complete, Allah never gives it respite; and Allah, the Pure, is well aware of your good and bad deeds, and He will recompense you for them."
    ],
-   "backTranslation": "(walan yu'akhkhira Allahu nafsan idha ja'a) the time of its death and its life is complete; and Allah, the Pure, is well aware of your good and bad deeds, and He will recompense you for them.",
+   "backTranslation": "And when the time of death of any soul comes and its life is complete, Allah never gives it respite; and Allah, the Pure, is well aware of your good and bad deeds, and He will recompense you for them.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "63:11",
-     "ar": "ولن يؤخر الله نفسًا إذا جاء"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:64:10",
@@ -21850,14 +21565,14 @@
    "ar": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا، ثم شققناها بما أخرجنا منها من نبات شتى، فأنبتنا فيها حبًا، وعنبًا وعلفًا للدواب، وزيتونًا ونخلا وحدائق عظيمة الأشجار، وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم.",
    "sentences": [
     "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟",
-    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
+    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
    ],
-   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
+   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
    "backSentences": [
     "So let man reflect: how did Allah create his food, which sustains his life?",
-    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
+    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
    ],
-   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
+   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -21871,14 +21586,14 @@
    "ar": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا، ثم شققناها بما أخرجنا منها من نبات شتى، فأنبتنا فيها حبًا، وعنبًا وعلفًا للدواب، وزيتونًا ونخلا وحدائق عظيمة الأشجار، وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم.",
    "sentences": [
     "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟",
-    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
+    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
    ],
-   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
+   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
    "backSentences": [
     "So let man reflect: how did Allah create his food, which sustains his life?",
-    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
+    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
    ],
-   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
+   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -21913,14 +21628,14 @@
    "ar": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا، ثم شققناها بما أخرجنا منها من نبات شتى، فأنبتنا فيها حبًا، وعنبًا وعلفًا للدواب، وزيتونًا ونخلا وحدائق عظيمة الأشجار، وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم.",
    "sentences": [
     "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟",
-    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
+    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
    ],
-   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
+   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
    "backSentences": [
     "So let man reflect: how did Allah create his food, which sustains his life?",
-    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
+    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
    ],
-   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
+   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -21934,14 +21649,14 @@
    "ar": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا، ثم شققناها بما أخرجنا منها من نبات شتى، فأنبتنا فيها حبًا، وعنبًا وعلفًا للدواب، وزيتونًا ونخلا وحدائق عظيمة الأشجار، وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم.",
    "sentences": [
     "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟",
-    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
+    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
    ],
-   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
+   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
    "backSentences": [
     "So let man reflect: how did Allah create his food, which sustains his life?",
-    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
+    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
    ],
-   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
+   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -21955,14 +21670,14 @@
    "ar": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا، ثم شققناها بما أخرجنا منها من نبات شتى، فأنبتنا فيها حبًا، وعنبًا وعلفًا للدواب، وزيتونًا ونخلا وحدائق عظيمة الأشجار، وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم.",
    "sentences": [
     "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟",
-    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
+    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
    ],
-   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
+   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
    "backSentences": [
     "So let man reflect: how did Allah create his food, which sustains his life?",
-    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
+    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
    ],
-   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
+   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -21976,14 +21691,14 @@
    "ar": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا، ثم شققناها بما أخرجنا منها من نبات شتى، فأنبتنا فيها حبًا، وعنبًا وعلفًا للدواب، وزيتونًا ونخلا وحدائق عظيمة الأشجار، وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم.",
    "sentences": [
     "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟",
-    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
+    "ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔"
    ],
-   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، تو ہم نے اس میں غلہ اگایا، اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
+   "text": "پس انسان غور کرے: اللہ نے اس کا کھانا کیسے پیدا کیا جو اس کی زندگی کا سہارا ہے؟ ہم نے زمین پر خوب پانی برسایا، پھر اس سے طرح طرح کی نباتات نکال کر اسے پھاڑا، (فَأَنبَتْنَا فِيهَا حَبًّا) اور انگور اور جانوروں کا چارہ، اور زیتون اور کھجور کے درخت، اور بڑے بڑے درختوں والے باغ، اور پھل اور گھاس، جن سے تم اور تمہارے مویشی فائدہ اٹھاتے ہیں۔",
    "backSentences": [
     "So let man reflect: how did Allah create his food, which sustains his life?",
-    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
+    "We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy."
    ],
-   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, and made grow in it grain, grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
+   "backTranslation": "So let man reflect: how did Allah create his food, which sustains his life? We poured down water on the earth abundantly, then split it with the many kinds of plants We brought out of it, (fa'anbatna fiha habban) and grapes and fodder for animals, olives and palms, gardens of great trees, and fruits and pasture, which you and your livestock enjoy.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -23316,23 +23031,25 @@
    "id": "quran:87:18",
    "ar": "إن ما أخبرتم به في هذه السورة هو مما ثبت معناه في الصُّحف التي أنزلت قبل القرآن، وهي صُحف إبراهيم وموسى عليهما السلام.",
    "sentences": [
-    "اس سورت میں تمہیں جو خبر دی گئی ہے وہ ان باتوں میں سے ہے جن کا مفہوم قرآن سے پہلے نازل ہونے والے صحیفوں میں ثابت ہے، اور وہ ابراہیم اور موسیٰ علیہما السلام کے صحیفے ہیں۔"
+    "اس سورت میں تمہیں جو خبر دی گئی ہے وہ ان باتوں میں سے ہے جن کا مفہوم قرآن سے پہلے نازل ہونے والے صحیفوں میں ثابت ہے، اور وہ (صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ) علیہما السلام ہیں۔"
    ],
-   "text": "اس سورت میں تمہیں جو خبر دی گئی ہے وہ ان باتوں میں سے ہے جن کا مفہوم قرآن سے پہلے نازل ہونے والے صحیفوں میں ثابت ہے، اور وہ ابراہیم اور موسیٰ علیہما السلام کے صحیفے ہیں۔",
+   "text": "اس سورت میں تمہیں جو خبر دی گئی ہے وہ ان باتوں میں سے ہے جن کا مفہوم قرآن سے پہلے نازل ہونے والے صحیفوں میں ثابت ہے، اور وہ (صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ) علیہما السلام ہیں۔",
    "backSentences": [
-    "What you have been told in this sura is among what is established in meaning in the scriptures sent down before the Quran, the scriptures of Ibrahim and Musa, peace be upon them both."
+    "What you have been told in this sura is among what is established in meaning in the scriptures sent down before the Quran, (suhufi ibrahima wamusa), peace be upon them both."
    ],
-   "backTranslation": "What you have been told in this sura is among what is established in meaning in the scriptures sent down before the Quran, the scriptures of Ibrahim and Musa, peace be upon them both.",
+   "backTranslation": "What you have been told in this sura is among what is established in meaning in the scriptures sent down before the Quran, (suhufi ibrahima wamusa), peace be upon them both.",
    "glossaryTerms": [
-    "m.ibrahim",
-    "m.musa",
     "m.quran",
     "m.surah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "termExceptions": {
+    "m.ibrahim": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated",
+    "m.musa": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   }
   },
   {
    "id": "quran:87:19",
