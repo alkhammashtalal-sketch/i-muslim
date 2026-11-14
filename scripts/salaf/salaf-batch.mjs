@@ -4,8 +4,9 @@
 // last old card and the first new one, the last new card and the first card of the list).
 //
 // Every candidate is checked here before it can be appended:
-//   - its text is cut from the Shamela page of one of the five books, letter for letter once the edition's diacritics
-//     are dropped and the logged fixes (hamza_fixes, app_diacritics, punct_fixes, spelling_fixes) are undone;
+//   - its text is cut from the Shamela page of one of the five books (or, from batch 2, of the four of add166 §3),
+//     letter for letter once the edition's diacritics are dropped and the logged fixes (hamza_fixes, app_diacritics,
+//     punct_fixes, spelling_fixes) are undone;
 //   - its chain is established (decision 33): either every narrator quoted from «تقريب التهذيب» (shamela.ws/book/8609)
 //     with his page, or the edition's editor grading that chain in a footnote «إسناده صحيح/حسن», quoted with its page;
 //   - no two consecutive days share a sayer or a topic, the joins and the wrap included.
@@ -28,7 +29,17 @@ export const BOOKS = {
   12031: { book: 'صفة الصفوة', title: 'صفة الصفوة', author: 'ابن الجوزي', by: 'لابن الجوزي', died: '597هـ' },
   10906: { book: 'سير أعلام النبلاء', title: 'سير أعلام النبلاء', author: 'الذهبي', by: 'للذهبي', died: '748هـ' },
   11363: { book: 'لطائف المعارف', title: 'لطائف المعارف', author: 'ابن رجب الحنبلي', by: 'لابن رجب الحنبلي', died: '795هـ' },
+  // add-on 0072-add166 §3 (decision 34): «الزهد» of Ibn al-Mubarak is a fixed source with the same chain rule, and the
+  // three like it are studied and enter only what is established. Editions as their Shamela cards state them.
+  13028: { book: 'الزهد والرقائق', title: 'الزهد والرقائق', author: 'عبد الله بن المبارك', by: 'لعبد الله بن المبارك', died: '181هـ' },
+  21545: { book: 'الزهد', title: 'الزهد', author: 'وكيع بن الجراح', by: 'لوكيع بن الجراح', died: '197هـ' },
+  13027: { book: 'الزهد', title: 'الزهد', author: 'هناد بن السري', by: 'لهناد بن السري', died: '243هـ' },
+  333: { book: 'المصنف', title: 'المصنف', author: 'ابن أبي شيبة', by: 'لابن أبي شيبة', died: '235هـ' },
+  // the same «المصنف» in al-Hut's edition, for a saying whose words al-Shithri's edition breaks with variant marks
+  9944: { book: 'المصنف', title: 'المصنف', author: 'ابن أبي شيبة', by: 'لابن أبي شيبة', died: '235هـ' },
 }
+/** The books of add166 §3, added after the five (their ids, for the batches from batch 2 on). */
+export const ADD166_BOOKS = [13028, 21545, 13027, 333, 9944]
 /** «تقريب التهذيب» for Ibn Hajar, the book every narrator's grade is quoted from. */
 export const TAQRIB = 8609
 const PAGE_URL = /^https:\/\/shamela\.ws\/book\/(\d+)\/(\d+)(?:#(p\d+))?$/
@@ -92,7 +103,7 @@ export function unfixed(c) {
 export function checkCandidate(c, cache = CACHE) {
   const err = []
   const b = BOOKS[c.book_id]
-  if (!b) err.push(`book ${c.book_id} is not one of the five`)
+  if (!b) err.push(`book ${c.book_id} is not one of the five or of add166 §3`)
   for (const k of ['n', 'topic', 'text', 'attribution', 'attribution_reason', 'sayer', 'book', 'book_title', 'book_id', 'author', 'author_by', 'author_died', 'vol_page', 'url', 'chain'])
     if (c[k] === undefined || c[k] === '') err.push(`no ${k}`)
   if (b && (c.book_title !== b.title || c.author !== b.author || c.author_by !== b.by || c.author_died !== b.died)) err.push('book fields differ from the book')
@@ -142,6 +153,14 @@ export function checkCandidate(c, cache = CACHE) {
       if (!tp) err.push(`narrator ${r.who}: page not cached`)
       else if (!Object.values(tp.paras).some((p) => stripDiacritics(p).includes(r.text))) err.push(`narrator ${r.who}: entry not on its page letter for letter`)
       else if (r.ref !== `ص ${toArabicDigits(tp.pageNum)}`) err.push(`narrator ${r.who}: ref ${r.ref} ≠ ص ${toArabicDigits(tp.pageNum)}`)
+    }
+    // from batch 2: where the edition's editor also grades the report in a footnote of its page (al-Shithri's
+    // «المصنف»), his words are quoted beside the Taqrib chain, letter for letter, and only a «صحيح/حسن» grade
+    const en = ch.editor_note
+    if (en) {
+      if (!en.text || !en.by || !en.ref) err.push('editor note: missing field')
+      else if (!/^(\([٠-٩]+\) )?(إسناده )?(صحيح|حسن)/.test(en.text)) err.push('editor note does not grade the report «صحيح/حسن»')
+      else if (pg && !stripDiacritics(pg.hamesh ?? '').includes(en.text)) err.push('editor note: not in the page footnotes letter for letter')
     }
   } else if (way === 'editor') {
     const g = ch.editor_grade
