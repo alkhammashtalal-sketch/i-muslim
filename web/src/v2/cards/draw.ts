@@ -213,7 +213,10 @@ export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): 
     const lay = lookLayout(look, { W, H, shape, story, safe: { ...band0 }, kind: 'body', tone: 'ayah', rtl: true })
     // the text under the head: under the heading's line by its face's half line and 24 px
     const hm = kit.meta.lh
-    lay.top = Math.max(lay.top, look.head === 'col' ? lay.headY + Math.max(62, hm * 33) + (hm * 34) / 2 + 24 : lay.headY + (hm * 34) / 2 + 40)
+    // the head's lines at their size in the short lines' faces (a decorative face with small letters larger, add-on
+    // 0072-add170 §٢: Cormorant's heading of «الليل» and «الرخام» is 47 px)
+    const hu = Math.max(faceUp(fontOf(kit.meta, 10)), faceUp(fontOf(kit.latinTitle, 10)))
+    lay.top = Math.max(lay.top, look.head === 'col' ? lay.headY + Math.max(62, hm * 33 * hu) + (hm * 34 * hu) / 2 + 24 : lay.headY + (hm * 34 * hu) / 2 + 40)
     const kq = square ? 0.92 : 1
     return {
       style, W, H,
@@ -927,10 +930,17 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
   const ctx = measureCtx()
   const tone = toneOf(o.deck, p.section.tone)
   const mine = o.pages.filter((x): x is Extract<Page, { kind: 'body' }> => x.kind === 'body' && x.section === p.section)
-  /** Every card of the section at one size in a design (its variant). */
-  const fitAll = (d: Spec): Fit[] => {
-    if (mine.length <= 1) return [scaleFor(ctx, o.deck, p.pieces, d, p.section.heading, tone)]
+  /** Every card of the section at one size in a design (its variant), and whether a card of it is amiss: one it does
+   *  not hold, or one of several texts it holds only drawn smaller (only a text alone on its card is, add-on
+   *  0072-add162 §1). */
+  const fitAll = (d: Spec): { each: Fit[]; amiss: boolean } => {
+    const one = (x: Extract<Page, { kind: 'body' }>) => x.pieces.length === 1 && x.pieces[0].units === 1
+    if (mine.length <= 1) {
+      const f = scaleFor(ctx, o.deck, p.pieces, d, p.section.heading, tone)
+      return { each: [f], amiss: !f.fits || (f.s < 1 - 1e-9 && !one(p)) }
+    }
     let each = mine.map((x) => scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { grow: false }))
+    const amiss = each.some((e, k) => !e.fits || (e.s < 1 - 1e-9 && !one(mine[k])))
     // the smallest size any card needs; again from there until every card takes it (on the leaf a card may need a
     // smaller one still to be clear of its specks)
     for (let k = 0; k < 40; k++) {
@@ -938,13 +948,15 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
       if (each.every((e) => Math.abs(e.s - top) < 1e-9)) break
       each = mine.map((x, i) => (Math.abs(each[i].s - top) < 1e-9 ? each[i] : scaleFor(ctx, o.deck, x.pieces, d, x.section.heading, tone, { top, grow: false })))
     }
-    return each
+    return { each, amiss }
   }
-  let each = fitAll(d0)
-  // a section the design drawn from the art holds only with its short lines in its naskh (decision 63)
-  if (each.some((e) => !e.fits) && decoUp(d0)) {
+  const deco = fitAll(d0)
+  let each = deco.each
+  // a section the design's frame holds only with its short lines in its naskh (decision 63): the layout measured its
+  // texts so (measureFor: the lower of the two heights), and it is drawn so
+  if (deco.amiss && decoUp(d0)) {
     const plain = fitAll(plainOf(d0))
-    if (plain.every((e) => e.fits)) each = plain
+    if (!plain.amiss || (plain.each.every((e) => e.fits) && deco.each.some((e) => !e.fits))) each = plain.each
   }
   if (mine.length <= 1) m.set(p, each[0])
   else mine.forEach((x, k) => m!.set(x, each[k]))
@@ -1577,7 +1589,7 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
   if (look.head === 'col') {
     text(ctx, num, cx, headY, mf(num, 32), P.num, 'center', dir)
     // the heading under the number, their lines apart by both faces' half line (./styles/kit.ts Face.lh)
-    const hy = headY + Math.max(62, (faceLh(mf(num, 32)) * 32 + faceLh(mf(heading, 34)) * 34) / 2)
+    const hy = headY + Math.max(62, (faceLh(mf(num, 32)) * pxIn(mf(num, 32)) + faceLh(mf(heading, 34)) * pxIn(mf(heading, 34))) / 2)
     if (heading && !closing) chipText(ctx, d, heading, cx, hy, mf(heading, 34), P.label, 'center', dir)
   } else {
     if (heading && !closing) chipText(ctx, d, heading, rtl ? L.x1 : L.x0, L.headY, mf(heading, 34), P.label, rtl ? 'right' : 'left', dir)
@@ -2155,7 +2167,7 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     // in Nastaliq, three lines and a half of its height each, ran over both
     const fitBig = (from: number) => (name ? fitTitle(ctx, name, (px) => TF(name, px), from, 60, W - 220, 1) : fitTitle(ctx, deck.title, (px) => TF(deck.title, px), from, CHROME, W - 220, 4))
     const lhOf = (b: { px: number; lines: string[] }) => clearLh(TF(bigT, b.px), b.lines, b.px * (name ? 1.2 : Math.max(1.45, faceLh(TF(bigT, b.px)))), 'center')
-    const partGap = Math.max(50, faceLh(MF(part || '١', 32)) * 32)
+    const partGap = Math.max(50, faceLh(MF(part || '١', cpx(32))) * pxIn(MF(part || '١', cpx(32))))
     const blockOf = (b: { px: number; lines: string[] }) => (kicker ? 42 : 0) + 81.5 + b.lines.length * lhOf(b) + 81.5 + 42 + (part ? partGap : 0)
     let big = fitBig(name ? (H <= 1080 ? 220 : 290) : H <= 1080 ? 84 : 110)
     // clear of the foot's «مسلم» (and a story's bands): the block is centred in the band
@@ -2192,7 +2204,7 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   const size0 = star0.size
   // «الجزء ٢ من ٣» under the number: the star under it (on the square it lay on the star's tip, white on gold)
   const cornerY = story ? d.headY : 90
-  const partY = cornerY + Math.max(44, faceLh(MF(part || '١', 32)) * 32)
+  const partY = cornerY + Math.max(44, faceLh(MF(part || '١', cpx(32))) * pxIn(MF(part || '١', cpx(32))))
   const top = part ? Math.max(star0.top, partY + 40) : star0.top
   // the cover's lowest line: over the apps' band on the story
   const low = story ? d.safe.bottom - 40 : H - 150
@@ -2335,7 +2347,7 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   const num = cornerOf(lang, o.corner, 1, n)
   const band = lookBand(d, true)
   text(ctx, num, cx, inkWithin(ctx, num, MF(num, cpx(32)), deck.dir, L.headY, band.lo, band.hi), MF(num, cpx(32)), P.num, 'center', deck.dir)
-  const partY = L.headY + Math.max(48, faceLh(MF(part, 32)) * 32)
+  const partY = L.headY + Math.max(48, faceLh(MF(part, cpx(32))) * pxIn(MF(part, cpx(32))))
   if (part) text(ctx, part, cx, partY, MF(part, cpx(32)), P.kicker, 'center', deck.dir)
   const footY = inkWithin(ctx, o.appName, MF(o.appName, cpx(32)), deck.dir, L.footY, band.lo, band.hi)
   text(ctx, o.appName, cx, footY, MF(o.appName, cpx(32)), P.app, 'center', deck.dir)
