@@ -1158,6 +1158,486 @@
    "status": "draft",
    "reviewer": null,
    "mark": "machine"
+  },
+  {
+   "id": "salaf-38.topic",
+   "ar": "الأخوة",
+   "tr": "சகோதரத்துவம்",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.text",
+   "ar": "أخ لك لقيك ذكرك حظك من الله خير لك من أخ كلما لقيك وضع في فيك دينارا",
+   "tr": "உன்னைச் சந்திக்கும்போது அல்லாஹ்விடம் உனக்குள்ள பங்கை உனக்கு நினைவூட்டும் சகோதரர், உன்னைச் சந்திக்கும் ஒவ்வொரு முறையும் உன் வாயில் ஒரு தீனாரை வைக்கும் சகோதரரைவிட உனக்குச் சிறந்தவர்.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "A brother who, when he meets you, reminds you of your share with Allah is better for you than a brother who, every time he meets you, puts a dinar in your mouth.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.sayer",
+   "ar": "قال بلال بن سعد",
+   "tr": "பிலால் இப்னு ஸஃத் கூறினார்",
+   "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
+   "backTranslation": "Bilal ibn Sa'd said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص312",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 312",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 312",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.topic",
+   "ar": "العمل بالعلم",
+   "tr": "கல்வியின்படி செயல்படுதல்",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.text",
+   "ar": "إذا سمعت شيئا من الخير فاعمل به تكن من أهله ولو مرة",
+   "tr": "நன்மையில் ஏதேனும் ஒன்றை நீ கேட்டால், ஒரு முறையேனும் அதன்படி செயல்படு; நீ அதற்குரியவர்களில் ஒருவனாவாய்.",
+   "glossaryTerms": [],
+   "backTranslation": "If you hear anything of good, act on it at least once; you will become one of its people.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.sayer",
+   "ar": "قال عمرو بن قيس الملائي",
+   "tr": "அம்ர் இப்னு கைஸ் அல்-முலாயீ கூறினார்",
+   "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Qays al-Mula'i said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص223",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 223",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 223",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.topic",
+   "ar": "التواضع",
+   "tr": "பணிவு",
+   "glossaryTerms": ["topic.tawadu"],
+   "backTranslation": "Humility",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.text",
+   "ar": "لقد أدركت أقواما إن كان الرجل ليجلس مع القوم يرون أنه عيي وما به عي إنه لفقيه",
+   "tr": "நான் சில மக்களைக் கண்டிருக்கிறேன்; அவர்களில் ஒருவர் மக்களுடன் அமர்ந்தால், அவர் பேசத் திறனற்றவர் என்று அவர்கள் எண்ணுவார்கள்; ஆனால் அவரிடம் எந்தக் குறையும் இருக்கவில்லை; உண்மையில் அவர் மார்க்கத்தை ஆழமாக விளங்கியவராக இருந்தார்.",
+   "glossaryTerms": [],
+   "backTranslation": "I have seen some people; when one of them sat with others, they would think he was incapable of speaking; but there was no defect in him; in truth he was one who understood the religion deeply.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "அல்-ஹஸன் அல்-பஸரீ கூறினார்",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص211",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 211",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "தொழுகை",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "முப்பது ஆண்டுகளாக, நான் பள்ளிவாசலில் இருக்கும் நிலையிலன்றி முஅத்தின் பாங்கு சொன்னதில்லை.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years, the muezzin has not called the adhan except while I was in the mosque.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "ஸஈத் இப்னுல் முஸய்யிப் கூறினார்",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 310",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "இரகசியமும் வெளிப்படையும்",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The secret and the open",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "ஆதமின் மகனே, உனக்குச் சொல்லும் செயலும், இரகசியமும் வெளிப்படையும் உள்ளன. உன் சொல்லைவிட உன் செயல் உனக்கு முக்கியமானது; உன் வெளிப்படையைவிட உன் இரகசியம் உனக்கு முக்கியமானது.",
+   "glossaryTerms": [],
+   "backTranslation": "O son of Adam, you have words and deeds, the secret and the open. Your deeds are more important for you than your words; your secret is more important for you than your open.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "அல்-ஹஸன் அல்-பஸரீ கூறினார்",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.topic",
+   "ar": "الدعاء",
+   "tr": "பிரார்த்தனை (துஆ)",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.text",
+   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
+   "tr": "கடலில் ஒரு மரப்பலகையின் மீது இருந்துகொண்டு, இறைவா, இறைவா என்று, அவன் தன்னைக் காப்பாற்றக்கூடும் என்ற நம்பிக்கையில் பிரார்த்திக்கும் ஒரு மனிதனைத் தவிர, இறைநம்பிக்கையாளருக்கு வேறு உவமையை நான் காணவில்லை.",
+   "glossaryTerms": [],
+   "backTranslation": "Other than a man on a wooden plank in the sea, praying, O Lord, O Lord, in the hope that He may save him, I found no other likeness for the believer.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.sayer",
+   "ar": "قال مورق العجلي",
+   "tr": "முவர்ரிக் அல்-இஜ்லீ கூறினார்",
+   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "backTranslation": "Muwarriq al-'Ijli said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 247",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.topic",
+   "ar": "التوكل",
+   "tr": "அல்லாஹ்வின் மீது முழு நம்பிக்கை (தவக்குல்)",
+   "glossaryTerms": ["topic.tawakkul"],
+   "backTranslation": "Complete reliance on Allah (tawakkul)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.text",
+   "ar": "التوكل على الله عز وجل جماع الإيمان",
+   "tr": "கண்ணியமும் மகத்துவமும் மிக்க அல்லாஹ்வின் மீது முழு நம்பிக்கை வைப்பதே ஈமான் முழுவதையும் ஒன்றிணைப்பதாகும்.",
+   "glossaryTerms": ["topic.tawakkul","w.allah"],
+   "backTranslation": "Placing complete reliance on Allah, Mighty and Majestic, is what unites the whole of faith.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.sayer",
+   "ar": "قال سعيد بن جبير",
+   "tr": "ஸஈத் இப்னு ஜுபைர் கூறினார்",
+   "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn Jubayr said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص19",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 19",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 19",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.topic",
+   "ar": "الأخوة",
+   "tr": "சகோதரத்துவம்",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.text",
+   "ar": "لا تكرم أخاك بما يكره",
+   "tr": "உன் சகோதரர் வெறுக்கும் ஒன்றைக் கொண்டு அவரைக் கண்ணியப்படுத்தாதே.",
+   "glossaryTerms": [],
+   "backTranslation": "Do not honor your brother with something he dislikes.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.sayer",
+   "ar": "قال محمد بن سيرين",
+   "tr": "முஹம்மத் இப்னு ஸீரீன் கூறினார்",
+   "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
+   "backTranslation": "Muhammad ibn Sirin said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص248",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 248",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 248",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.topic",
+   "ar": "النية",
+   "tr": "எண்ணம் (நிய்யத்)",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention (niyyah)",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.text",
+   "ar": "صلاح قلب بصلاح عمل وصلاح عمل بصلاح نية",
+   "tr": "உள்ளத்தின் சீர்மை செயலின் சீர்மையால் ஆகும்; செயலின் சீர்மை எண்ணத்தின் சீர்மையால் ஆகும்.",
+   "glossaryTerms": [],
+   "backTranslation": "The soundness of the heart comes by the soundness of deeds; the soundness of deeds comes by the soundness of intention.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "முதர்ரிஃப் இப்னு அப்துல்லாஹ் கூறினார்",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص193",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 193",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 193",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.topic",
+   "ar": "اغتنام العمر",
+   "tr": "வாழ்நாளைப் பயன்படுத்துதல்",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.text",
+   "ar": "لينزل أحدكم نفسه أنه قد حضره الموت فاستقال ربه فأقاله فليعمل بطاعة الله عز وجل",
+   "tr": "உங்களில் ஒவ்வொருவரும் தன்னை, மரணம் வந்துவிட்ட, தன் இறைவனிடம் இன்னொரு வாய்ப்புக் கேட்டு அவன் அதை வழங்கிய ஒருவராகக் கருதட்டும்; ஆகவே அவர் கண்ணியமும் மகத்துவமும் மிக்க அல்லாஹ்வுக்குக் கீழ்ப்படிந்து செயல்படட்டும்.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Let each of you regard himself as one to whom death had come, who asked his Lord for another chance and He granted it; therefore let him act in obedience to Allah, Mighty and Majestic.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.sayer",
+   "ar": "قال العلاء بن زياد",
+   "tr": "அல்-அலா இப்னு ஸியாத் கூறினார்",
+   "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
+   "backTranslation": "al-Ala' ibn Ziyad said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص207",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 207",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.topic",
+   "ar": "الهمة",
+   "tr": "உயர்ந்த மனவுறுதி",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.text",
+   "ar": "إذا رأيت الرجل ينافس في الدنيا فنافسه في الآخرة",
+   "tr": "ஒரு மனிதர் உலக விஷயத்தில் போட்டியிடுவதை நீ கண்டால், மறுமை விஷயத்தில் அவருடன் போட்டியிடு.",
+   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "backTranslation": "If you see a man competing in worldly matters, compete with him in matters of the Hereafter.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "அல்-ஹஸன் அல்-பஸரீ கூறினார்",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص218",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 218",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 218",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.topic",
+   "ar": "الرحمة",
+   "tr": "கருணை",
+   "glossaryTerms": ["topic.rahmah"],
+   "backTranslation": "Mercy",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.text",
+   "ar": "الله الله في يتاماكم، الله الله في أراملكم، الله الله فيمن لا أحد له إلا الله",
+   "tr": "உங்கள் அநாதைகள் விஷயத்தில் அல்லாஹ்வை அஞ்சுங்கள், அல்லாஹ்வை அஞ்சுங்கள்; உங்கள் விதவைகள் விஷயத்தில் அல்லாஹ்வை அஞ்சுங்கள், அல்லாஹ்வை அஞ்சுங்கள்; அல்லாஹ்வைத் தவிர வேறு யாரும் இல்லாதவர்கள் விஷயத்தில் அல்லாஹ்வை அஞ்சுங்கள், அல்லாஹ்வை அஞ்சுங்கள்.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "In the matter of your orphans, fear Allah, fear Allah; in the matter of your widows, fear Allah, fear Allah; in the matter of those who have no one other than Allah, fear Allah, fear Allah.",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.sayer",
+   "ar": "قال الضحاك بن عبد الرحمن",
+   "tr": "ளஹ்ஹாக் இப்னு அப்துர் ரஹ்மான் கூறினார்",
+   "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
+   "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص313",
+   "tr": "“அஸ்-ஸுஹ்த்”, இமாம் அஹ்மத் இப்னு ஹன்பல், பக். 313",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 313",
+   "status": "draft",
+   "reviewer": null,
+   "mark": "machine"
   }
  ]
 }

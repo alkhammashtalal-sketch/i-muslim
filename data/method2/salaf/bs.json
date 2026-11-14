@@ -1158,6 +1158,486 @@
    "status": "reviewed",
    "reviewer": "sonnet-independent",
    "mark": "machine"
+  },
+  {
+   "id": "salaf-38.topic",
+   "ar": "الأخوة",
+   "tr": "Bratstvo",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.text",
+   "ar": "أخ لك لقيك ذكرك حظك من الله خير لك من أخ كلما لقيك وضع في فيك دينارا",
+   "tr": "Brat koji te, kada te sretne, podsjeti na tvoj udio kod Allaha bolji ti je od brata koji ti, svaki put kada te sretne, stavi dinar u usta.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "A brother who, when he meets you, reminds you of your share with Allah is better for you than a brother who, every time he meets you, puts a dinar in your mouth.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.sayer",
+   "ar": "قال بلال بن سعد",
+   "tr": "Bilal ibn Sa'd je rekao",
+   "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
+   "backTranslation": "Bilal ibn Sa'd said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-38.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص312",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 312",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 312",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.topic",
+   "ar": "العمل بالعلم",
+   "tr": "Rad po znanju",
+   "glossaryTerms": ["topic.amal"],
+   "backTranslation": "Acting on knowledge",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.text",
+   "ar": "إذا سمعت شيئا من الخير فاعمل به تكن من أهله ولو مرة",
+   "tr": "Kada čuješ nešto od dobra, postupi po tome, makar jednom, i bit ćeš od njegovih ljudi.",
+   "glossaryTerms": [],
+   "backTranslation": "When you hear something of good, act on it, if only once, and you will be among its people.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.sayer",
+   "ar": "قال عمرو بن قيس الملائي",
+   "tr": "Amr ibn Qays al-Mula'i je rekao",
+   "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
+   "backTranslation": "Amr ibn Qays al-Mula'i said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-39.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص223",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 223",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 223",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.topic",
+   "ar": "التواضع",
+   "tr": "Poniznost",
+   "glossaryTerms": ["topic.tawadu"],
+   "backTranslation": "Humility",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.text",
+   "ar": "لقد أدركت أقواما إن كان الرجل ليجلس مع القوم يرون أنه عيي وما به عي إنه لفقيه",
+   "tr": "Zatekao sam ljude među kojima bi neki čovjek sjedio s drugima, a oni bi mislili da se ne zna izraziti, iako mu ništa od toga nije nedostajalo: on je uistinu bio čovjek dubokog razumijevanja vjere.",
+   "glossaryTerms": [],
+   "backTranslation": "I found people among whom a man would sit with others, and they would think that he could not express himself, though he lacked nothing of the kind: he truly was a man of deep understanding of the religion.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "al-Hasan al-Basri je rekao",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-41.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص211",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 211",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.topic",
+   "ar": "الصلاة",
+   "tr": "Namaz",
+   "glossaryTerms": ["topic.salah"],
+   "backTranslation": "Prayer",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.text",
+   "ar": "ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد",
+   "tr": "Već trideset godina mujezin nije proučio ezan, a da ja već nisam bio u džamiji.",
+   "glossaryTerms": [],
+   "backTranslation": "For thirty years now, the muezzin has not called the adhan without my already being in the mosque.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.sayer",
+   "ar": "قال سعيد بن المسيب",
+   "tr": "Sa'id ibn al-Musayyib je rekao",
+   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn al-Musayyib said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-44.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 310",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.topic",
+   "ar": "السر والعلانية",
+   "tr": "Tajno i javno",
+   "glossaryTerms": ["topic.sirr"],
+   "backTranslation": "The secret and the public",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.text",
+   "ar": "يا ابن آدم إن لك قولا وعملا وسرا وعلانية، وعملك أولى بك من قولك، وسرك أولى بك من علانيتك",
+   "tr": "Sine Ademov, ti imaš riječi i djela, skriveno i javno. Tvoja djela su ti važnija od tvojih riječi, a tvoje skriveno ti je važnije od tvog javnog.",
+   "glossaryTerms": [],
+   "backTranslation": "Son of Adam, you have words and deeds, the hidden and the public. Your deeds are more important to you than your words, and your hidden is more important to you than your public.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "al-Hasan al-Basri je rekao",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-43.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 228",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.topic",
+   "ar": "الدعاء",
+   "tr": "Dova",
+   "glossaryTerms": ["topic.dua"],
+   "backTranslation": "Supplication",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.text",
+   "ar": "ما وجدت للمؤمن مثلا إلا رجلا في البحر على خشبة فهو يدعو يا رب يا رب لعله أن ينجيه",
+   "tr": "Nisam našao primjer za vjernika osim čovjeka na moru, na dasci, koji doziva: Gospodaru, Gospodaru, nadajući se da će ga On spasiti.",
+   "glossaryTerms": [],
+   "backTranslation": "I found no example for the believer except a man at sea, on a plank, who calls out: O Lord, O Lord, hoping that He will save him.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.sayer",
+   "ar": "قال مورق العجلي",
+   "tr": "Muwarriq al-'Ijli je rekao",
+   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "backTranslation": "Muwarriq al-'Ijli said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-45.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 247",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.topic",
+   "ar": "التوكل",
+   "tr": "Oslanjanje na Allaha (tevekkul)",
+   "glossaryTerms": ["topic.tawakkul"],
+   "backTranslation": "Reliance on Allah (tawakkul)",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.text",
+   "ar": "التوكل على الله عز وجل جماع الإيمان",
+   "tr": "Oslanjanje na Allaha, Silnog i Veličanstvenog, jeste ono što objedinjuje sav iman.",
+   "glossaryTerms": ["topic.tawakkul","w.allah"],
+   "backTranslation": "Reliance on Allah, the Mighty and Majestic, is what unites all of faith.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.sayer",
+   "ar": "قال سعيد بن جبير",
+   "tr": "Sa'id ibn Jubayr je rekao",
+   "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
+   "backTranslation": "Sa'id ibn Jubayr said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-46.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص19",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 19",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 19",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.topic",
+   "ar": "الأخوة",
+   "tr": "Bratstvo",
+   "glossaryTerms": ["topic.ukhuwwah"],
+   "backTranslation": "Brotherhood",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.text",
+   "ar": "لا تكرم أخاك بما يكره",
+   "tr": "Ne počasti svog brata onim što mu je mrsko.",
+   "glossaryTerms": [],
+   "backTranslation": "Do not honor your brother with what is hateful to him.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.sayer",
+   "ar": "قال محمد بن سيرين",
+   "tr": "Muhammad ibn Sirin je rekao",
+   "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
+   "backTranslation": "Muhammad ibn Sirin said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-47.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص248",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 248",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 248",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.topic",
+   "ar": "النية",
+   "tr": "Nijjet",
+   "glossaryTerms": ["topic.niyyah"],
+   "backTranslation": "Intention",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.text",
+   "ar": "صلاح قلب بصلاح عمل وصلاح عمل بصلاح نية",
+   "tr": "Ispravnost srca je ispravnošću djela, a ispravnost djela je ispravnošću nijjeta.",
+   "glossaryTerms": [],
+   "backTranslation": "The soundness of the heart is through the soundness of deeds, and the soundness of deeds is through the soundness of intention.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.sayer",
+   "ar": "قال مطرف بن عبد الله",
+   "tr": "Mutarrif ibn Abdullah je rekao",
+   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "backTranslation": "Mutarrif ibn Abdullah said",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-48.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص193",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 193",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 193",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.topic",
+   "ar": "اغتنام العمر",
+   "tr": "Iskorištavanje života",
+   "glossaryTerms": ["topic.umr"],
+   "backTranslation": "Making the most of life",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.text",
+   "ar": "لينزل أحدكم نفسه أنه قد حضره الموت فاستقال ربه فأقاله فليعمل بطاعة الله عز وجل",
+   "tr": "Neka svako od vas sebe smatra onim kome je smrt već došla, pa je zamolio svog Gospodara za još jednu priliku i On mu ju je dao; neka, dakle, radi u pokornosti Allahu, Silnom i Veličanstvenom.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Let each of you consider himself one to whom death has already come, who asked his Lord for one more chance and He gave it to him; so let him work in obedience to Allah, the Mighty and Majestic.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.sayer",
+   "ar": "قال العلاء بن زياد",
+   "tr": "al-Ala' ibn Ziyad je rekao",
+   "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
+   "backTranslation": "al-Ala' ibn Ziyad said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-50.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص207",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 207",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.topic",
+   "ar": "الهمة",
+   "tr": "Odlučnost",
+   "glossaryTerms": ["topic.himmah"],
+   "backTranslation": "Resolve",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.text",
+   "ar": "إذا رأيت الرجل ينافس في الدنيا فنافسه في الآخرة",
+   "tr": "Kada vidiš čovjeka da se natječe za dunjaluk, natječi se s njim za ahiret.",
+   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "backTranslation": "When you see a man competing for this world, compete with him for the hereafter.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.sayer",
+   "ar": "قال الحسن البصري",
+   "tr": "al-Hasan al-Basri je rekao",
+   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "backTranslation": "al-Hasan al-Basri said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-52.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص218",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 218",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 218",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.topic",
+   "ar": "الرحمة",
+   "tr": "Milosrđe",
+   "glossaryTerms": ["topic.rahmah"],
+   "backTranslation": "Mercy",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.text",
+   "ar": "الله الله في يتاماكم، الله الله في أراملكم، الله الله فيمن لا أحد له إلا الله",
+   "tr": "Bojte se Allaha, bojte se Allaha kada su u pitanju vaša siročad; bojte se Allaha, bojte se Allaha kada su u pitanju vaše udovice; bojte se Allaha, bojte se Allaha kada su u pitanju oni koji nemaju nikoga osim Allaha.",
+   "glossaryTerms": ["w.allah"],
+   "backTranslation": "Fear Allah, fear Allah, when it comes to your orphans; fear Allah, fear Allah, when it comes to your widows; fear Allah, fear Allah, when it comes to those who have no one but Allah.",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.sayer",
+   "ar": "قال الضحاك بن عبد الرحمن",
+   "tr": "al-Dahhak ibn Abd al-Rahman je rekao",
+   "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
+   "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
+   "status": "reviewed",
+   "reviewer": "opus-independent",
+   "mark": "machine"
+  },
+  {
+   "id": "salaf-53.source",
+   "ar": "«الزهد» للإمام أحمد بن حنبل، ص313",
+   "tr": "„al-Zuhd“, autor: imam Ahmed b. Hanbel, str. 313",
+   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 313",
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
+   "mark": "machine"
   }
  ]
 }

@@ -48,6 +48,70 @@
    "was": 14343,
    "now": 14350,
    "why": "The audit kept the Arabic grade as a flag (`grade: nonEmpty(…)`), so a language row whose grade is the Arabic again counted as a human translation. Compared as text now (add-on 0072-add163 §أ5): HadeethEnc's Kurdish rows give the grade in Arabic for 7 hadiths; the screens show nothing beside those (GradeBadge's `alt`), a true barrier the old count missed. A language still in draft for method 2: its reviewed lines will close them."
+  },
+  {
+   "lang": "am",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "yo",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "so",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ta",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ml",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ha",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ps",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ku",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 26,
+   "now": 38,
+   "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
   }
  ],
  "written": "2026-11-11",
@@ -1459,7 +1523,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -1655,7 +1719,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -1949,7 +2013,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -2047,7 +2111,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -2145,7 +2209,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -2341,7 +2405,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -2439,7 +2503,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {
@@ -2537,7 +2601,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 26,
+    "absent": 38,
     "latinLeak": 0
    },
    "lessons": {

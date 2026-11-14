@@ -38,11 +38,11 @@ describe('the matching', () => {
 })
 
 describe.runIf(HAVE)('every daily link opens and its page holds the text the card shows (0072-add157 §5.2)', () => {
-  it('the list: the 67 ayat, the hadith pool of the day, the 26 sayings with their proofs, the names', () => {
+  it('the list: the 67 ayat, the hadith pool of the day, the 38 sayings with their proofs, the names', () => {
     const n = (k: string) => items.filter((x) => x.kind === k).length
     expect(n('ayah-of-day')).toBe(read('data/daily-ayat.json').ayat.length)
     expect(n('hadith-of-day')).toBeGreaterThan(1000)
-    expect(n('salaf')).toBe(26)
+    expect(n('salaf')).toBe(38)
     expect(n('salaf-chain')).toBeGreaterThanOrEqual(30)
     expect(items.filter((x) => x.missing)).toEqual([])
   })
@@ -64,9 +64,9 @@ describe.runIf(HAVE)('every daily link opens and its page holds the text the car
 
 describe('«من أقوال السلف»: the six replaced, the count unchanged (0072-add157 §5.1)', () => {
   const replaced = (salaf as unknown as { replaced: { n: number; day: number; topic: string; replaced_by: number; attribution: string }[] }).replaced
-  it('26 cards, none «يُروى… ولا يثبت»; each of the six old ones kept aside with its replacement on its day and topic', () => {
-    expect(SALAF_CARDS).toHaveLength(26)
-    expect(salaf.count).toBe(26)
+  it('38 cards, none «يُروى… ولا يثبت»; each of the six old ones kept aside with its replacement on its day and topic', () => {
+    expect(SALAF_CARDS).toHaveLength(38)
+    expect(salaf.count).toBe(38)
     expect(SALAF_CARDS.filter((c) => c.attribution !== 'qala')).toEqual([])
     expect(replaced).toHaveLength(6)
     for (const r of replaced) {
@@ -137,12 +137,12 @@ describe('the audit of every daily card (0072-add157 §5.3)', () => {
   })
   it('«من أقوال السلف»: source, page, link and chain for all; explanations and translations: no gap grows', () => {
     const k = audit.kinds.salaf
-    expect(k.items).toBe(26)
+    expect(k.items).toBe(38)
     for (const f of ['source', 'ref', 'link', 'grade']) expect(k.missing[f], f).toBe(0)
     // 8 of 26 carry an explanation from our sources today (Ibn Rajab on the page, the sayer's own words, the ayah or
     // HadeethEnc's hadith the saying points to); the rest wait for a source Talal approves
-    expect(k.missing.explain).toBeLessThanOrEqual(18)
+    expect(k.missing.explain).toBeLessThanOrEqual(30) // 26 first + the 12 of batch 1 (B7) kept after decision 41, which carry no explanation yet
     // the card is Arabic only (0072-add4 §5 أ) until §7's translation pipeline
-    expect(k.missing.translation).toBeLessThanOrEqual(26)
+    expect(k.missing.translation).toBeLessThanOrEqual(38)
   })
 })
