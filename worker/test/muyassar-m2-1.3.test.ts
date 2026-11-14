@@ -19,6 +19,9 @@ import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
+// @ts-expect-error a plain .mjs script
+import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
+// @ts-expect-error a plain .mjs script
 import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 
@@ -114,6 +117,13 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b), 'de', c)).join()).toMatch(/humanQuotes/)
     expect(await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [q] }), 'de', c)).toEqual([])
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [{ ...q, text: 'Unser Herr, wir haben gesündigt.' }] }), 'de', c)).join()).toMatch(/not in german_rwwad 7:23|verbatim/)
+  })
+
+  it('add carries partialQuotes from the chunk into the row (decision 48)', () => {
+    const gl = read('scripts/translate/glossary/ms.json')
+    const r = buildRow('quran:1:1', AR, { s: ['a'], b: ['a'], partialQuotes: ['7:23'] }, gl)
+    expect(r.partialQuotes).toEqual(['7:23'])
+    expect('partialQuotes' in buildRow('quran:1:1', AR, { s: ['a'], b: ['a'] }, gl)).toBe(false)
   })
 
   it('keeps a hadith the Muyassar quotes in Arabic, its bytes in quotation marks, with its reference; never translated', async () => {
