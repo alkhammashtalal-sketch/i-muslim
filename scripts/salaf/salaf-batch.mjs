@@ -4,8 +4,9 @@
 // last old card and the first new one, the last new card and the first card of the list).
 //
 // Every candidate is checked here before it can be appended:
-//   - its text is cut from the Shamela page of one of the five books, letter for letter once the edition's diacritics
-//     are dropped and the logged fixes (hamza_fixes, app_diacritics, punct_fixes, spelling_fixes) are undone;
+//   - its text is cut from the Shamela page of one of the five books (or, from batch 2, of the four of add166 §3),
+//     letter for letter once the edition's diacritics are dropped and the logged fixes (hamza_fixes, app_diacritics,
+//     punct_fixes, spelling_fixes) are undone;
 //   - its chain is established (decision 33): either every narrator quoted from «تقريب التهذيب» (shamela.ws/book/8609)
 //     with his page, or the edition's editor grading that chain in a footnote «إسناده صحيح/حسن», quoted with its page;
 //   - no two consecutive days share a sayer or a topic, the joins and the wrap included.
@@ -28,9 +29,24 @@ export const BOOKS = {
   12031: { book: 'صفة الصفوة', title: 'صفة الصفوة', author: 'ابن الجوزي', by: 'لابن الجوزي', died: '597هـ' },
   10906: { book: 'سير أعلام النبلاء', title: 'سير أعلام النبلاء', author: 'الذهبي', by: 'للذهبي', died: '748هـ' },
   11363: { book: 'لطائف المعارف', title: 'لطائف المعارف', author: 'ابن رجب الحنبلي', by: 'لابن رجب الحنبلي', died: '795هـ' },
+  // add-on 0072-add166 §3 (decision 34): «الزهد» of Ibn al-Mubarak is a fixed source with the same chain rule, and the
+  // three like it are studied and enter only what is established. Editions as their Shamela cards state them.
+  13028: { book: 'الزهد والرقائق', title: 'الزهد والرقائق', author: 'عبد الله بن المبارك', by: 'لعبد الله بن المبارك', died: '181هـ' },
+  21545: { book: 'الزهد', title: 'الزهد', author: 'وكيع بن الجراح', by: 'لوكيع بن الجراح', died: '197هـ' },
+  13027: { book: 'الزهد', title: 'الزهد', author: 'هناد بن السري', by: 'لهناد بن السري', died: '243هـ' },
+  333: { book: 'المصنف', title: 'المصنف', author: 'ابن أبي شيبة', by: 'لابن أبي شيبة', died: '235هـ' },
+  // the same «المصنف» in al-Hut's edition, for a saying whose words al-Shithri's edition breaks with variant marks
+  9944: { book: 'المصنف', title: 'المصنف', author: 'ابن أبي شيبة', by: 'لابن أبي شيبة', died: '235هـ' },
 }
+/** The books of add166 §3, added after the five (their ids, for the batches from batch 2 on). */
+export const ADD166_BOOKS = [13028, 21545, 13027, 333, 9944]
 /** «تقريب التهذيب» for Ibn Hajar, the book every narrator's grade is quoted from. */
 export const TAQRIB = 8609
+/** Ibn Hajar's «تعريف أهل التقديس بمراتب الموصوفين بالتدليس» (decision 51): a narrator described with tadlis who
+ *  narrates with «عن» or «أنّ» passes when the book puts him in a tier whose concealing the imams tolerated (the first
+ *  two), and fails, unless hearing is stated, in a tier they took only with stated hearing (the third on). */
+export const TADLIS = 1186
+export const TADLIS_TIERS = { الأولى: 'accepted', الثانية: 'accepted', الثالثة: 'hearing', الرابعة: 'hearing', الخامسة: 'hearing' }
 const PAGE_URL = /^https:\/\/shamela\.ws\/book\/(\d+)\/(\d+)(?:#(p\d+))?$/
 /** The edition's diacritics (fathatan to sukun, and the dagger alif): not shown, and not part of the comparison. */
 const DIACRITICS = /[\u064B-\u0652\u0670]/g
@@ -92,7 +108,7 @@ export function unfixed(c) {
 export function checkCandidate(c, cache = CACHE) {
   const err = []
   const b = BOOKS[c.book_id]
-  if (!b) err.push(`book ${c.book_id} is not one of the five`)
+  if (!b) err.push(`book ${c.book_id} is not one of the five or of add166 §3`)
   for (const k of ['n', 'topic', 'text', 'attribution', 'attribution_reason', 'sayer', 'book', 'book_title', 'book_id', 'author', 'author_by', 'author_died', 'vol_page', 'url', 'chain'])
     if (c[k] === undefined || c[k] === '') err.push(`no ${k}`)
   if (b && (c.book_title !== b.title || c.author !== b.author || c.author_by !== b.by || c.author_died !== b.died)) err.push('book fields differ from the book')
@@ -143,6 +159,17 @@ export function checkCandidate(c, cache = CACHE) {
       else if (!Object.values(tp.paras).some((p) => stripDiacritics(p).includes(r.text))) err.push(`narrator ${r.who}: entry not on its page letter for letter`)
       else if (r.ref !== `ص ${toArabicDigits(tp.pageNum)}`) err.push(`narrator ${r.who}: ref ${r.ref} ≠ ص ${toArabicDigits(tp.pageNum)}`)
     }
+    // from batch 2: where the edition's editor also grades the report in a footnote of its page (al-Shithri's
+    // «المصنف»), his words are quoted beside the Taqrib chain, letter for letter, and only a «صحيح/حسن» grade
+    const en = ch.editor_note
+    if (en) {
+      if (!en.text || !en.by || !en.ref) err.push('editor note: missing field')
+      else if (!/^(\([٠-٩]+\) )?(إسناده )?(صحيح|حسن)/.test(en.text)) err.push('editor note does not grade the report «صحيح/حسن»')
+      else if (pg && !stripDiacritics(pg.hamesh ?? '').includes(en.text)) err.push('editor note: not in the page footnotes letter for letter')
+    }
+    // decision 51: each narrator described with tadlis who narrates with «عن» or «أنّ», by his entry and tier in Ibn
+    // Hajar's book, both quoted letter for letter from their cached pages
+    for (const d of ch.tadlis ?? []) err.push(...tadlisErrors(d, cache))
   } else if (way === 'editor') {
     const g = ch.editor_grade
     if (!g?.text || !g.url || !g.ref || !g.by) err.push('editor grade: missing field')
@@ -153,6 +180,26 @@ export function checkCandidate(c, cache = CACHE) {
       else if (!stripDiacritics(gp.hamesh).includes(g.text)) err.push('editor grade: not in the page footnotes letter for letter')
     }
   } else err.push(`chain.way ${way} is neither «taqrib» nor «editor»`)
+  return err
+}
+
+/** What is wrong with one tadlis entry (decision 51): { who, text, url, ref, tier, tier_text, tier_url, heard? }. */
+export function tadlisErrors(d, cache = CACHE) {
+  const err = []
+  if (!d.who || !d.text || !d.url || !d.ref || !d.tier || !d.tier_text || !d.tier_url) return [`tadlis ${d.who}: missing field`]
+  const m = d.url.match(PAGE_URL)
+  if (!m || Number(m[1]) !== TADLIS) err.push(`tadlis ${d.who}: not a page of «تعريف أهل التقديس»`)
+  const pg = cachedPage(d.url, cache)
+  if (!pg) return [...err, `tadlis ${d.who}: page not cached`]
+  if (!stripDiacritics(pg.paras[pg.anchor] ?? '').includes(d.text)) err.push(`tadlis ${d.who}: entry not on its page letter for letter`)
+  if (d.ref !== `ص ${toArabicDigits(pg.pageNum)}`) err.push(`tadlis ${d.who}: ref ${d.ref} ≠ ص ${toArabicDigits(pg.pageNum)}`)
+  // the tier the page sits in (the book's running head, «المرتبة الثانية»), and the book's own words for that tier
+  if (!stripDiacritics(pg.hamesh ?? '').includes(`المرتبة ${d.tier}`)) err.push(`tadlis ${d.who}: the page is not in tier ${d.tier}`)
+  const tp = cachedPage(d.tier_url, cache)
+  if (!tp || !Object.values(tp.paras).some((p) => stripDiacritics(p).includes(d.tier_text))) err.push(`tadlis ${d.who}: tier text not on its page letter for letter`)
+  const rule = TADLIS_TIERS[d.tier]
+  if (!rule) err.push(`tadlis ${d.who}: unknown tier ${d.tier}`)
+  else if (rule === 'hearing' && !d.heard) err.push(`tadlis ${d.who}: tier ${d.tier} is taken only with stated hearing`)
   return err
 }
 
@@ -178,7 +225,8 @@ export function appended(data, batch) {
   const cards = [...data.cards]
   batch.candidates.forEach((x, i) => {
     if (seen.has(`${x.url}|${x.text}`)) throw new Error(`candidate ${x.n} is already in the list`)
-    const { source_note, cut_note, ...card } = x
+    // the marfu' check (decisions 41, 42) stays in the batch and its review: its search requests are not links the card shows
+    const { source_note, cut_note, marfu_check, ...card } = x
     cards.push({ ...card, n: used + 1 + i, day: data.cards.length + i, ...(cut_note ? { cut_note } : {}) })
   })
   return { ...data, count: cards.length, cards }

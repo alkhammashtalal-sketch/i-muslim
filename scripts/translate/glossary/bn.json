@@ -1870,6 +1870,134 @@
    "translit": "al-dunyā",
    "render": "দুনিয়া",
    "back": "this world"
+  },
+  "topic.mudawama": {
+   "ar": "المداومة",
+   "translit": "al-mudāwamah",
+   "render": "নিয়মিত আমল",
+   "back": "Constancy in deeds",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.insat": {
+   "ar": "الإنصات",
+   "translit": "al-inṣāt",
+   "render": "নীরবে শোনা",
+   "back": "Listening in silence",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.muhasabah": {
+   "ar": "محاسبة النفس",
+   "translit": "muḥāsabat al-nafs",
+   "render": "আত্মসমালোচনা (মুহাসাবা)",
+   "back": "Self-criticism (muhasabah)",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the first independent Opus review (salaf-tr-verdicts-2.jsonl) and fixed in the second round; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-3.jsonl)"
+  },
+  "topic.tazim": {
+   "ar": "تعظيم الله",
+   "translit": "taʿẓīm Allāh",
+   "render": "আল্লাহর মহিমা স্বীকার",
+   "back": "Acknowledging Allah's majesty",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the first independent Opus review (salaf-tr-verdicts-2.jsonl) and fixed in the second round; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-3.jsonl)"
+  },
+  "topic.sujud": {
+   "ar": "السجود",
+   "translit": "al-sujūd",
+   "render": "সিজদা",
+   "back": "Prostration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.fiqh": {
+   "ar": "الفقه",
+   "translit": "al-fiqh",
+   "render": "দীনের গভীর বুঝ (ফিকহ)",
+   "back": "Deep understanding of the religion (fiqh)",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the first independent Opus review (salaf-tr-verdicts-2.jsonl) and fixed in the second round; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-3.jsonl)"
+  },
+  "topic.dhikr": {
+   "ar": "ذكر الله",
+   "translit": "dhikr Allāh",
+   "render": "আল্লাহর স্মরণ",
+   "back": "Remembering Allah",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.amalsalih": {
+   "ar": "العمل الصالح",
+   "translit": "al-ʿamal al-ṣāliḥ",
+   "render": "নেক আমল",
+   "back": "Righteous deeds",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.yazid": {
+   "ar": "يزيد بن أبي حبيب",
+   "translit": "Yazīd ibn Abī Ḥabīb",
+   "render": "ইয়াযীদ ইবনে আবী হাবীব",
+   "back": "Yazid ibn Abi Habib",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.zubayd": {
+   "ar": "زبيد اليامي",
+   "translit": "Zubayd al-Yāmī",
+   "render": "যুবাইদ আল-ইয়ামী",
+   "back": "Zubayd al-Yami",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.jafar": {
+   "ar": "جعفر بن حيان أبو الأشهب",
+   "translit": "Jaʿfar ibn Ḥayyān Abū al-Ashʿab",
+   "render": "জা‘ফর ইবনে হাইয়ান আবুল আশহাব",
+   "back": "Ja'far ibn Hayyan Abu al-Ash'ab",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.abuuthman": {
+   "ar": "أبو عثمان النهدي",
+   "translit": "Abū ʿUthmān al-Nahdī",
+   "render": "আবু উসমান আন-নাহদী",
+   "back": "Abu Uthman al-Nahdi",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.book.zuhdraqaiq": {
+   "ar": "الزهد والرقائق",
+   "translit": "al-Zuhd wa-al-Raqāʾiq",
+   "render": "আয-যুহদ ওয়ার-রাকাইক",
+   "back": "al-Zuhd wa-l-Raqa'iq",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.book.musannaf": {
+   "ar": "المصنف",
+   "translit": "al-Muṣannaf",
+   "render": "আল-মুসান্নাফ",
+   "back": "al-Musannaf",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.author.ibnmubarak": {
+   "ar": "لعبد الله بن المبارك",
+   "translit": "ʿAbd Allāh ibn al-Mubārak",
+   "render": "আব্দুল্লাহ ইবনুল মুবারক",
+   "back": "Abdullah ibn al-Mubarak",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.author.ibnabishaybah": {
+   "ar": "لابن أبي شيبة",
+   "translit": "Ibn Abī Shaybah",
+   "render": "ইবনে আবী শাইবাহ",
+   "back": "Ibn Abi Shaybah",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
   }
  },
  "templates": {

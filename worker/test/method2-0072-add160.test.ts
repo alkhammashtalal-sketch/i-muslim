@@ -13,7 +13,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { check } from '../../scripts/translate/check.mjs'
+import { check, partialAyahQuoteErrors, NON_LATIN } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { salafCards } from '../../scripts/translate/sources.mjs'
 import { LANG_REGISTRY } from '../../shared/langs'
@@ -23,7 +23,7 @@ const DATA = fs.existsSync(path.join(ROOT, 'data/processed/hadith.jsonl'))
 const LANGS = LANG_REGISTRY.map((l) => l.code).filter((c) => c !== 'ar')
 const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'))
 
-type Row = { id: string; ar: string; tr: string; backTranslation: string; status: string; reviewer: string | null; mark: string; glossaryTerms: string[]; keptArabic?: string[]; humanQuotes?: { kind: string; text: string }[]; humanSource?: { kind: string; hadith: string } }
+type Row = { id: string; ar: string; tr: string; backTranslation: string; status: string; reviewer: string | null; mark: string; glossaryTerms: string[]; keptArabic?: string[]; humanQuotes?: { kind: string; text: string }[]; partialAyahQuotes?: { form: string }[]; humanSource?: { kind: string; hadith: string } }
 
 describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', () => {
   it('has a glossary, a grade-and-takhrij file and a salaf file for each of the 31 languages', () => {
@@ -82,17 +82,71 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
     }
   })
 
-  it('never machine translates an ayah: the quoted ayah of the salaf card is its human translation from our data', () => {
+  it('never machine translates an ayah: the quoted ayah of the salaf card is its human translation from our data, or its words (decision 62)', () => {
     const withAyah = (salafCards() as { n: number; text: string }[]).filter((c) => c.text.includes('﴿'))
     expect(withAyah.length).toBeGreaterThan(0)
+    // the real text of each ayah a row quotes part of, from data/processed/quran.jsonl (outside git: skipped without it)
+    const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
+    let ayat: Map<string, string> | null = null
+    if (fs.existsSync(QURAN)) {
+      ayat = new Map()
+      for (const l of fs.readFileSync(QURAN, 'utf8').split('\n')) if (l.trim()) { const a = JSON.parse(l) as { sura: number; aya: number; text: string }; ayat.set(`${a.sura}:${a.aya}`, a.text) }
+    }
+    const ayahText = (s: number, a: number) => ayat?.get(`${s}:${a}`) ?? null
+    type Quote = { sura: number; aya: number; ar: string; text: string; form: string }
     for (const l of LANGS) {
       const rows = new Map((read(`data/method2/salaf/${l}.json`).rows as Row[]).map((r) => [r.id, r]))
       for (const c of withAyah) {
         const r = rows.get(`salaf-${c.n}.text`)!
+        // cards 65 (al-Baqarah 152) and 37 (al-Muzzammil 8) quote part of an ayah: no cut of a human translation
+        // (decision 48) but the quoted words, in transliteration in a Latin-script language, in the ayah's own Arabic in
+        // any other (decision 62)
+        if (r.partialAyahQuotes?.length) {
+          expect(r.humanQuotes, `${l} ${c.n}`).toBeUndefined()
+          if (ayat) {
+            expect(partialAyahQuoteErrors(l, r, ayahText), `${l} ${c.n}`).toEqual([])
+            // a span that is not the ayah's own words (its marks dropped) is still refused
+            const qs = r.partialAyahQuotes as unknown as Quote[]
+            const bare = qs.map((q) => ({ ...q, ar: q.ar.replace(/[ً-ْٰ]/g, ''), text: q.form === 'arabic' ? q.ar.replace(/[ً-ْٰ]/g, '') : q.text }))
+            const tr = qs.reduce((s, q, i) => (q.form === 'arabic' ? s.split(q.ar).join(bare[i].ar) : s), r.tr)
+            expect(partialAyahQuoteErrors(l, { ...r, tr, partialAyahQuotes: bare }, ayahText).join(' '), `${l} ${c.n}`).toMatch(/byte for byte/)
+          }
+          continue
+        }
         expect(r.humanQuotes?.[0]?.kind, `${l} ${c.n}`).toBe('ayah')
         expect(r.tr).toContain(r.humanQuotes![0].text)
       }
     }
+    for (const l of LANGS)
+      for (const n of [65, 37]) expect((read(`data/method2/salaf/${l}.json`).rows as Row[]).find((r) => r.id === `salaf-${n}.text`)?.partialAyahQuotes?.[0]?.form, `${l} ${n}`).toBe(NON_LATIN.has(l) ? 'arabic' : 'transliteration')
+  })
+
+  it('decision 62: part of an ayah in Arabic byte for byte (non-Latin) or in transliteration (Latin), with its reference in the sentence', () => {
+    const AYAH = 'فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ'
+    const ayahText = (s: number, a: number) => (s === 2 && a === 152 ? AYAH : null)
+    const ar = 'إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني'
+    const q = { kind: 'ayah', ref: '2:152', sura: 2, aya: 152, ar: 'فَاذْكُرُونِي أَذْكُرْكُمْ', form: 'arabic', text: 'فَاذْكُرُونِي أَذْكُرْكُمْ', refText: '[अल-बक़रा: 152]' }
+    const hi = { ar, tr: 'अल्लाह कहता है: “फ़ाज़्कुरूनी”', partialAyahQuotes: [q] }
+    // the ayah's own Arabic, byte for byte, in quotation marks, the reference in the same sentence: accepted
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: “فَاذْكُرُونِي أَذْكُرْكُمْ” [अल-बक़रा: 152]। तो जब मैं…' }, ayahText)).toEqual([])
+    // the same words without their marks are not the ayah's text byte for byte
+    const bare = { ...q, ar: 'فاذكروني أذكركم', text: 'فاذكروني أذكركم' }
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: “فاذكروني أذكركم” [अल-बक़रा: 152]।', partialAyahQuotes: [bare] }, ayahText).join(' ')).toMatch(/byte for byte/)
+    // a word cut short, or a span that is not the ayah the saying quotes
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: “فَاذْكُرُونِي أَذْكُرْ” [अल-बक़रा: 152]।', partialAyahQuotes: [{ ...q, ar: 'فَاذْكُرُونِي أَذْكُرْ' }] }, ayahText).length).toBeGreaterThan(0)
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: “وَاشْكُرُوا لِي” [अल-बक़रा: 152]।', partialAyahQuotes: [{ ...q, ar: 'وَاشْكُرُوا لِي' }] }, ayahText).join(' ')).toMatch(/not the ayah the Arabic quotes/)
+    // the reference in another sentence, or none; the Arabic outside quotation marks
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: “فَاذْكُرُونِي أَذْكُرْكُمْ”। [अल-बक़रा: 152]' }, ayahText).join(' ')).toMatch(/reference/)
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: “فَاذْكُرُونِي أَذْكُرْكُمْ”।', partialAyahQuotes: [{ ...q, refText: '' }] }, ayahText).join(' ')).toMatch(/reference/)
+    expect(partialAyahQuoteErrors('hi', { ...hi, tr: 'अल्लाह कहता है: فَاذْكُرُونِي أَذْكُرْكُمْ [अल-बक़रा: 152]।' }, ayahText).join(' ')).toMatch(/quotation marks/)
+    // a Latin-script language: the words in transliteration, in parentheses; Arabic there is the wrong form
+    const t = { ...q, form: 'transliteration', text: 'fadhkuruni adhkurkum', refText: '[al-Baqarah: 152]' }
+    const en = { ar, tr: 'Allah says, (fadhkuruni adhkurkum) [al-Baqarah: 152]. So when I remember Allah, He remembers me.', partialAyahQuotes: [t] }
+    expect(partialAyahQuoteErrors('en', en, ayahText)).toEqual([])
+    expect(partialAyahQuoteErrors('en', { ...en, partialAyahQuotes: [{ ...t, form: 'arabic' }] }, ayahText).join(' ')).toMatch(/in transliteration in en/)
+    expect(partialAyahQuoteErrors('hi', { ...en, partialAyahQuotes: [{ ...t, refText: '[al-Baqarah: 152]' }] }, ayahText).join(' ')).toMatch(/in Arabic in hi/)
+    // the reference in the language's own digits (Bengali) names the same ayah
+    expect(partialAyahQuoteErrors('bn', { ar, tr: 'আল্লাহ বলেন, “فَاذْكُرُونِي أَذْكُرْكُمْ” [আল-বাকারা: ১৫২]।', partialAyahQuotes: [{ ...q, refText: '[আল-বাকারা: ১৫২]' }] }, ayahText)).toEqual([])
   })
 
   it('never translates the quoted words of a hadith inside a grade or a takhrij: they stay Arabic, as they are', () => {

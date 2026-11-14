@@ -38,11 +38,11 @@ describe('the matching', () => {
 })
 
 describe.runIf(HAVE)('every daily link opens and its page holds the text the card shows (0072-add157 §5.2)', () => {
-  it('the list: the 67 ayat, the hadith pool of the day, the 38 sayings with their proofs, the names', () => {
+  it('the list: the 67 ayat, the hadith pool of the day, the 49 sayings with their proofs, the names', () => {
     const n = (k: string) => items.filter((x) => x.kind === k).length
     expect(n('ayah-of-day')).toBe(read('data/daily-ayat.json').ayat.length)
     expect(n('hadith-of-day')).toBeGreaterThan(1000)
-    expect(n('salaf')).toBe(38)
+    expect(n('salaf')).toBe(49)
     expect(n('salaf-chain')).toBeGreaterThanOrEqual(30)
     expect(items.filter((x) => x.missing)).toEqual([])
   })
@@ -64,19 +64,30 @@ describe.runIf(HAVE)('every daily link opens and its page holds the text the car
 
 describe('«من أقوال السلف»: the six replaced, the count unchanged (0072-add157 §5.1)', () => {
   const replaced = (salaf as unknown as { replaced: { n: number; day: number; topic: string; replaced_by: number; attribution: string }[] }).replaced
-  it('38 cards, none «يُروى… ولا يثبت»; each of the six old ones kept aside with its replacement on its day and topic', () => {
-    expect(SALAF_CARDS).toHaveLength(38)
-    expect(salaf.count).toBe(38)
+  it('49 cards, none «يُروى… ولا يثبت»; each of the six old ones kept aside with its replacement on its day and topic, or with the replacement\'s withdrawal (decision 51)', () => {
+    expect(SALAF_CARDS).toHaveLength(49)
+    expect(salaf.count).toBe(49)
     expect(SALAF_CARDS.filter((c) => c.attribution !== 'qala')).toEqual([])
     expect(replaced).toHaveLength(6)
     for (const r of replaced) {
       expect(r.attribution).toBe('yurwa')
+      // card 34 (Ibn Mas'ud) was withdrawn by decision 51 (Abu Ishaq al-Sabi'i, third tier, «عن»): the old saying stays
+      // aside, and its day passed to the cards after it
+      const w = (r as { replacement_withdrawn?: { n: number; decision: number; why: string } }).replacement_withdrawn
+      if (w) {
+        expect([w.n, w.decision], `${r.n}`).toEqual([r.replaced_by, 51])
+        expect(SALAF_CARDS.some((x) => x.n === r.replaced_by)).toBe(false)
+        continue
+      }
       const c = SALAF_CARDS.find((x) => x.n === r.replaced_by)!
-      expect([c.day, c.topic], `${r.n} → ${r.replaced_by}`).toEqual([r.day, r.topic])
+      // the days after a withdrawn card moved up one, the order kept
+      const shift = replaced.filter((x) => (x as { replacement_withdrawn?: unknown }).replacement_withdrawn && x.day < r.day).length
+      expect([c.day, c.topic], `${r.n} → ${r.replaced_by}`).toEqual([r.day - shift, r.topic])
     }
+    expect(replaced.filter((r) => (r as { replacement_withdrawn?: unknown }).replacement_withdrawn).map((r) => r.replaced_by)).toEqual([34])
   })
   it('each new card: its chain as the page gives it, every narrator’s grade quoted from «تقريب التهذيب», or the author’s own grading', () => {
-    for (const r of replaced) {
+    for (const r of replaced.filter((x) => !(x as { replacement_withdrawn?: unknown }).replacement_withdrawn)) {
       const c = SALAF_CARDS.find((x) => x.n === r.replaced_by)!
       expect(c.chain, `${c.n}`).toBeTruthy()
       const ch = c.chain!
@@ -137,12 +148,12 @@ describe('the audit of every daily card (0072-add157 §5.3)', () => {
   })
   it('«من أقوال السلف»: source, page, link and chain for all; explanations and translations: no gap grows', () => {
     const k = audit.kinds.salaf
-    expect(k.items).toBe(38)
+    expect(k.items).toBe(49)
     for (const f of ['source', 'ref', 'link', 'grade']) expect(k.missing[f], f).toBe(0)
     // 8 of 26 carry an explanation from our sources today (Ibn Rajab on the page, the sayer's own words, the ayah or
     // HadeethEnc's hadith the saying points to); the rest wait for a source Talal approves
-    expect(k.missing.explain).toBeLessThanOrEqual(30) // 26 first + the 12 of batch 1 (B7) kept after decision 41, which carry no explanation yet
+    expect(k.missing.explain).toBeLessThanOrEqual(41) // the first 26 and the 12 of batch 1 less 34 and 45 (decision 51), and the 13 of batch 2 (decisions 50, 51), which carry no explanation yet
     // the card is Arabic only (0072-add4 §5 أ) until §7's translation pipeline
-    expect(k.missing.translation).toBeLessThanOrEqual(38)
+    expect(k.missing.translation).toBeLessThanOrEqual(49)
   })
 })
