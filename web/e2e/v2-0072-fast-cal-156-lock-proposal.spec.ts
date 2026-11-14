@@ -1,6 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // The first screen of «يومك» with the date card's «غدًا» line on (add-on 0072-add156 §2), for the coordinator's approval
 // line (CLAUDE.md §8): the same day, sizes, clip and quiet network as e2e/v2-0072-first-screen-lock.spec.ts's «today»
@@ -20,7 +23,7 @@ const DAY = new Date('2026-10-25T10:00:00+03:00')
 async function quiet(page: Page) {
   await page.clock.install({ time: DAY })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(API, (r) => r.abort())
   await page.addInitScript(() => localStorage.setItem('muslim.welcome.v1', '1'))
 }
 

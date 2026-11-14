@@ -14,6 +14,8 @@ import data from '../../data/mawaqif.json' with { type: 'json' }
 import { MAWAQIF } from '../src/v2/daily/mawaqif/strings-mawaqif'
 import { pastWelcome } from './past-welcome'
 
+// At 390 px (item ب10): the phone project, as the run line above says.
+test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 const SHOTS = process.env.SHOTS ?? ''
 const shot = async (page: Page, name: string) => {
   if (!SHOTS) return

@@ -195,12 +195,12 @@ function Frame({ entry }: { entry: Entry & { id: CardId } }) {
 
 /** The cards in the reader's order (the hidden ones and a later build's are not drawn). */
 export function YourDay() {
-  const { lang } = useI18n()
+  const { lang, content } = useI18n()
   const layout = useLayout()
   return (
     <>
       {knownCards(layout)
-        .filter((c) => c.on && cardAvailable(c.id, lang))
+        .filter((c) => c.on && cardAvailable(c.id, lang, content))
         .map((c) => (
           // keyed by the size too: a card set to another size starts closed
           <Frame key={`${c.id}:${c.size}`} entry={c} />
@@ -216,7 +216,7 @@ const cardBox = (id: string) => {
 }
 
 export function YourDayFoot() {
-  const { lang } = useI18n()
+  const { lang, content } = useI18n()
   const H = HOME_CARDS[lang]
   const layout = useLayout()
   const [sheet, setSheet] = useState<null | 'add' | 'arrange' | { menu: CardId }>(null)
@@ -230,7 +230,7 @@ export function YourDayFoot() {
     return () => removeEventListener(MENU_EVENT, on)
   }, [])
 
-  const hidden = knownCards(layout).filter((c) => !c.on && cardAvailable(c.id, lang))
+  const hidden = knownCards(layout).filter((c) => !c.on && cardAvailable(c.id, lang, content))
   const closeAdd = () => {
     setSheet(null)
     const first = added.current[0]

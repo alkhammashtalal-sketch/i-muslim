@@ -4,6 +4,7 @@ import { expect, test, type Page } from '@playwright/test'
 import salaf from '../../data/salaf-daily.json' with { type: 'json' }
 import { DATA, namesRoute } from './names-stub'
 import { illCheck, type IllResult } from './cards-ill-check'
+import { workerRoutes } from './helpers/worker-data'
 
 // Add-on 0072-add158 §2.3: the ten designs with every kind of content, in Arabic and in two languages written in other
 // scripts (English, Hindi in Devanagari; CARDS_LANGS=ar,en,hi,ru,zh for more), each set as its screen makes it
@@ -21,7 +22,8 @@ import { illCheck, type IllResult } from './cards-ill-check'
 // and for every section of the set: laid out whole (the pieces joined, the text), a hadith's first card past its isnad,
 // and none left out of the cards but those of LEFT_KNOWN (the lines each card must carry at 27 px at the least taller
 // than the design's frame), each named with its reason in relay/w1/0072-review-queue/cards-158/README.md.
-// The ayah's panel reads the reader's API: VITE_API_PROXY=<next> on the vite server.
+// The ayah's panel reads the reader's API: answered from the rows D1 is loaded from (e2e/helpers/worker-data.ts), or, with
+// no data/processed, by the server (VITE_API_PROXY=<next> on the vite server).
 //   BASE_URL=http://localhost:5231 npx playwright test v2-0072-cards-158 --project=mobile
 // CARDS_158=<dir>: each section's first card in each design (post), a board a language and kind, the measures as JSON.
 test.use({ serviceWorkers: 'block' })
@@ -39,21 +41,16 @@ const HADITH = path.resolve(import.meta.dirname, '../../data/processed/hadith.js
 const HADITH_ID = '10108'
 /** The sections no card of a design holds at a size, known and reported (README «ما بقي»): `<kind> <lang> <style>
  *  <shape>` → the section ids.
- *  - HadeethEnc 10108 has three narrations: its grade and takhrij (at 27 px at the least, add-on 0072-add111 §4) and its
- *    source line on each of its cards leave no room for its text in «تشجير»'s shamsa, in «زليج» and «إزنيق» square, and
- *    with «Text in Arabic» over it in English in «تذهيب» and «النجمة المملوكية» square too.
- *  - The name's «أثره في قلبك» and al-Saʿdi's and Ibn Kathir's tafsir in English (al-Saʿdi's in Hindi) in «زليج» square, the smallest frame
- *    (422 × 327) with «Text in Arabic» over them: an evidence in […] (a quotation with its reference) or an ayah in {…}
- *    longer than the frame holds even drawn smaller, and neither is ever cut. */
+ *  Since the larger text frame of the seven drawn from the art (add-on 0072-add163 §4), measured 12 November:
+ *  - HadeethEnc 10108 (three narrations, its grade and takhrij on each card, add-on 0072-add111 §4) is left out in English
+ *    only, of the square of «تشجير», «إزنيق» and «كوفي», with «Text in Arabic» over it; the builder draws it in a design
+ *    that holds it, with its line (add-on 0072-add162 §2). Arabic and Hindi: held by every design at every size (it was
+ *    left out of «تشجير»'s shamsa and «زليج» and «إزنيق» square before, and in English of «تذهيب» and «النجمة المملوكية»).
+ *  - The name's «أثره في قلبك» and al-Saʿdi's and Ibn Kathir's tafsir in English (al-Saʿdi's in Hindi), left out of «زليج»
+ *    square before: held now.
+ *  Exactly these, so a section newly left out, or one now held, shows here. */
 const LEFT_KNOWN: Record<string, string[]> = {}
-for (const lang of ['ar', 'en', 'hi']) {
-  for (const shape of SHAPES) LEFT_KNOWN[`hadith ${lang} tashjir ${shape}`] = ['hadith']
-  for (const style of ['zellige', 'iznik']) LEFT_KNOWN[`hadith ${lang} ${style} square`] = ['hadith']
-}
-for (const shape of SHAPES) LEFT_KNOWN[`hadith en tadhhib ${shape}`] = ['hadith']
-LEFT_KNOWN['hadith en mamluk square'] = ['hadith']
-LEFT_KNOWN['name en zellige square'] = ['heart', 'tafsir', 'katheer']
-LEFT_KNOWN['name hi zellige square'] = ['tafsir']
+for (const style of ['tashjir', 'iznik', 'kufic']) LEFT_KNOWN[`hadith en ${style} square`] = ['hadith']
 
 type Kind = 'ayah' | 'daily' | 'hadith' | 'name' | 'salaf'
 const KINDS: Kind[] = ['ayah', 'daily', 'hadith', 'name', 'salaf']
@@ -84,6 +81,7 @@ async function openPanel(page: Page) {
 
 /** The screen of each kind, its builder open. */
 async function open(page: Page, kind: Kind, lang: string, id = HADITH_ID) {
+  await workerRoutes(page, ['passage', 'sura'])
   if (kind === 'ayah') {
     await page.goto(`/quran/2/255?lang=${lang}&theme=light`)
     await expect(page.locator('dialog.sheet[open]').locator('[data-ayah="quran:2:255"]')).toBeVisible({ timeout: 30_000 })
@@ -140,11 +138,12 @@ function problemsOf(name: string, art: IllResult, classic: IllResult) {
     for (const f of r.forms) {
       const key = `${name} ${f.style} ${f.shape}`
       if (f.left?.length) left[key] = f.left
-      // Add-on 0072-add162: at the least sizes (45, 34, 31 px) the art's frames hold fewer texts; what one cannot hold the
+      // Add-on 0072-add162: at the least sizes (45, 34, 31 px) the art's frames held fewer texts; what one cannot hold the
       // builder draws in one of the three first designs, which leave nothing out (a part with no stop cut between
-      // words, «يتبع»). So LEFT_KNOWN (27 px) is now the art designs' floor of what they leave, and the three first none.
+      // words, «يتبع»). Since the seven's larger text frame (add-on 0072-add163 §4) they leave out exactly LEFT_KNOWN,
+      // checked whole again as before add-on 0072-add162; the three first none.
       if (!isArt && f.left?.length) problems.push(`${key}: left out ${JSON.stringify(f.left)} in a design that must hold every text`)
-      if (isArt && !(LEFT_KNOWN[key] ?? []).every((id) => (f.left ?? []).includes(id))) problems.push(`${key}: left out ${JSON.stringify(f.left)}, known ${JSON.stringify(LEFT_KNOWN[key] ?? [])}`)
+      if (isArt && JSON.stringify(f.left ?? []) !== JSON.stringify(LEFT_KNOWN[key] ?? [])) problems.push(`${key}: left out ${JSON.stringify(f.left)}, known ${JSON.stringify(LEFT_KNOWN[key] ?? [])}`)
       for (const w of f.whole ?? []) problems.push(`${key}: ${w}`)
       for (const c of f.cards) {
         const where = `${key} card ${c.page + 1} (${c.kind})`

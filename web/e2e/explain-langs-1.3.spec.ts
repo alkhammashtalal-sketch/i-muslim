@@ -1,6 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // Decision 29 of 1.3, item A9 (relay/w1/0072-review-queue/decisions-1.3.md): «اشرح لي بلغتي» in the ayah sheet for the
 // 23 languages whose method-2 work is reviewed, none for the eight drafts. At 390 wide on a plain web build, our
@@ -43,7 +46,7 @@ async function serve(page: Page) {
   const posted: string[] = []
   let status = 0
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false } }))
+  await page.route(API, (r) => r.fulfill({ status: 404, json: { ok: false } }))
   // the reviewed translation of al-Muyassar (static files): none here, so the only button is the machine explanation's
   await page.route('**/explain/**', (r) => r.fulfill({ status: 404, contentType: 'text/plain', body: 'Not Found' }))
   await page.route(/\/api\/suras$/, (r) =>

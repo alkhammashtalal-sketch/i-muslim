@@ -3,6 +3,9 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/saadi-translations.json' with { type: 'json' }
 import TR from '../src/i18n/tr'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // Decision 10 (relay/w1/0072-review-queue/decisions-1.3.md): al-Saʿdi's tafsir in the reader's language in the
 // tafsir's place, at 390 wide on a plain web build, our server's routes answered here (no Worker, nothing from the
@@ -56,7 +59,7 @@ const shot = async (page: Page, name: string) => {
 
 async function serve(page: Page, opts: { lang: string; meaning: Record<string, unknown>; mukhtasar?: { key: string; version: string } }) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false } }))
+  await page.route(API, (r) => r.fulfill({ status: 404, json: { ok: false } }))
   await page.route(/\/api\/suras$/, (r) =>
     r.fulfill({ json: [1, 2].map((n) => ({ n, name: quranRow(`quran:${n}:1`)!.sura_name, ayat: n === 1 ? 7 : 286, page: Number(quranRow(`quran:${n}:1`)!.page) })) }),
   )

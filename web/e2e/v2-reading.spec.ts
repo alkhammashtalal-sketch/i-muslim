@@ -1,9 +1,13 @@
 import { expect, test, type Page } from '@playwright/test'
 import { fakeRecitation } from './helpers/fake-recitation'
+import { HAVE_ROWS, passageOut, workerRoutes } from './helpers/worker-data'
 
 // Reply 0032 part C (the eight reading additions) and part B's ayah page (c16, c17), on a preview of next:
 //   BASE_URL=http://localhost:8813 npx playwright test e2e/v2-reading.spec.ts --project=mobile
 // Never the live link. No question is sent to the model; recitations go through the fake (nothing from mp3quran).
+// The reader's routes (/api/suras, /api/sura, /api/passage) are answered from the rows D1 is loaded from
+// (e2e/helpers/worker-data.ts), so vite dev serves this spec with no Worker (release 1.3's e2e pass); without those
+// rows, the server's.
 
 const KEY = 'muslim.reading.v1'
 const sheet = (page: Page) => page.locator('dialog.sheet[open]').last()
@@ -35,6 +39,7 @@ test.describe('reading additions (0032 C)', () => {
   test.use({ serviceWorkers: 'block' })
   test.beforeEach(async ({ page }) => {
     await page.route(/cdn\.mp3quran\.net/, (r) => r.abort())
+    await workerRoutes(page, ['passage', 'sura'])
   })
 
   test('C1 index by juz and quarters: first words cut from the ayah text, hizb numbers, the page', async ({ page }) => {
@@ -47,7 +52,7 @@ test.describe('reading additions (0032 C)', () => {
     await expect(rows.first()).toHaveAttribute('aria-label', /الحزب ١/)
     await expect(rows.nth(1)).toHaveAttribute('aria-label', /ربع الحزب/)
     // The words are the ayah's own: a prefix of its text from D1.
-    const p = await (await page.request.get('/api/passage/quran:2:26')).json()
+    const p = HAVE_ROWS ? passageOut('quran:2:26')! : await (await page.request.get('/api/passage/quran:2:26')).json()
     const shown = (await rows.nth(1).locator('.rd-first [lang=ar]').textContent())!.replace(/ …$/, '')
     expect(p.text.startsWith(shown)).toBe(true)
     await expect(rows.nth(1)).toContainText('صفحة ٥')
@@ -148,7 +153,9 @@ test.describe('reading additions (0032 C)', () => {
     await page.getByRole('button', { name: 'أتممت ورد اليوم' }).click()
     await expect(page.locator('.rd-ward-big')).toHaveText('الجزء ٢')
     await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '1')
-    await page.getByRole('button', { name: '٧ أيام' }).click()
+    // The seven-day plan is written out and marked suggested, «سبعة أيام مقترحة» (add-on 0072-add154 §2: «واقتراح السبع
+    // ظاهر»; web/src/v2/wird/strings.ts khatmaSeven), no longer the digit chip «٧ أيام».
+    await page.getByRole('button', { name: /^سبعة أيام/ }).click()
     await expect(page.locator('.rd-ward-big')).toHaveText('الورد ١')
     // The reminder inside the app, on the reader's index.
     await page.getByRole('switch', { name: 'تذكير بالورد' }).click()

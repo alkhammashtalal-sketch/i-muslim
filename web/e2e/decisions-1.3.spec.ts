@@ -6,6 +6,9 @@ import linksDown from '../src/config/links-down.json' with { type: 'json' }
 import notesConfig from '../src/config/translator-notes.json' with { type: 'json' }
 import { QIRAAT } from '../src/quran/qiraat-strings'
 import { TODAY } from '../src/v2/daily/strings-today'
+// Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
+// under /src/api/ and the page never started (release 1.3's e2e pass).
+const API = /^https?:\/\/[^/]+\/api\//
 
 // The decisions of relay/w1/0072-review-queue/decisions-1.3.md built in decisions-batch-1.3, at 390 wide on a plain
 // web build (vite build + preview), our server's routes answered here (no Worker, nothing from the network):
@@ -40,7 +43,7 @@ function quranRow(id: string): Row | undefined {
 
 async function readerApi(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false } }))
+  await page.route(API, (r) => r.fulfill({ status: 404, json: { ok: false } }))
   await page.route(/\/api\/suras$/, (r) =>
     r.fulfill({ json: [1, 2].map((n) => ({ n, name: quranRow(`quran:${n}:1`)!.sura_name, ayat: n === 1 ? 7 : 286, page: Number(quranRow(`quran:${n}:1`)!.page) })) }),
   )
