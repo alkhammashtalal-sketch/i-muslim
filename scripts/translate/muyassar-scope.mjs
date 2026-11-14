@@ -38,6 +38,12 @@ export const BATCH3 = [
   { key: 'juz27', from: [51, 31], to: [57, 29], label: "Juz' 27 (51:31–57:29)" },
   { key: 'juz26', from: [46, 1], to: [51, 30], label: "Juz' 26 (46:1–51:30)" },
 ]
+/** Batch 4 and after ("juz' by juz' until it is whole", decision 28): Juz' 25 down to Juz' 1, each from its first ayah
+ *  to the ayah before the next juz' (web/src/v2/reading/quran-meta.json, the app's own table: never typed here). */
+const JUZ_STARTS = JSON.parse(fs.readFileSync(P('web/src/v2/reading/quran-meta.json'), 'utf8')).juz
+export const BATCH4 = Array.from({ length: 25 }, (_, i) => 25 - i).map((n) => ({ key: `juz${n}`, n, from: JUZ_STARTS[n - 1], next: JUZ_STARTS[n] }))
+/** Is ayah q at or after `from` and before `next` (each [sura, aya])? */
+export const inJuz = (q, from, next) => (q.sura > from[0] || (q.sura === from[0] && q.aya >= from[1])) && (q.sura < next[0] || (q.sura === next[0] && q.aya < next[1]))
 /** Is ayah q within [from, to] (each [sura, aya])? */
 export const inAyahRange = (q, from, to) => (q.sura > from[0] || (q.sura === from[0] && q.aya >= from[1])) && (q.sura < to[0] || (q.sura === to[0] && q.aya <= to[1]))
 
@@ -85,6 +91,7 @@ export function batchSets() {
     newMuslim: { from: 'web/src/starter/new-muslim/path.json', ids: [...new Set(newMuslim)] },
     ...Object.fromEntries(BATCH2.map((j) => [j.key, { from: `data/processed/quran.jsonl (batch 2: ${j.label})`, ids: quran().filter((q) => q.sura >= j.from && q.sura <= j.to).map((q) => q.id) }])),
     ...Object.fromEntries(BATCH3.map((j) => [j.key, { from: `data/processed/quran.jsonl (batch 3: ${j.label})`, ids: quran().filter((q) => inAyahRange(q, j.from, j.to)).map((q) => q.id) }])),
+    ...Object.fromEntries(BATCH4.map((j) => [j.key, { from: `data/processed/quran.jsonl (batch 4 and after: Juz' ${j.n}, from ${j.from.join(':')})`, ids: quran().filter((q) => inJuz(q, j.from, j.next)).map((q) => q.id) }])),
   }
 }
 
