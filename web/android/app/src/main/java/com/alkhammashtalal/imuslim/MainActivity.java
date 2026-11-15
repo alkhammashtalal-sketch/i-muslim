@@ -46,6 +46,8 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(AlertSoundsPlugin.class);
         // «الأذان كاملًا» (add-on 0072-add163 §٣.3): exact alarms and the adhan service (adhan/).
         registerPlugin(com.alkhammashtalal.imuslim.adhan.AdhanAlarmPlugin.class);
+        // «حفظ فيديو» of «شارك العلم» (add-on 0072-add169 §٢; video/): MediaCodec and MediaMuxer, to the gallery.
+        registerPlugin(com.alkhammashtalal.imuslim.video.CardsVideoPlugin.class);
         asLink(getIntent());
         super.onCreate(savedInstanceState);
         // Transparent bars with no scrim of the system's, in the light app's style (dark icons; the welcome page turns them

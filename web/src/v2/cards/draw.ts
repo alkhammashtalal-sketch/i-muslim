@@ -2125,6 +2125,15 @@ export async function drawCards(o: DrawOpts, scale = 1): Promise<HTMLCanvasEleme
   return o.pages.map((p, i) => drawPage(o, p, i, scale, pics))
 }
 
+/** The set's cards drawn one at a time by their place in it, at `scale`, as drawCards draws them (the same pages, faces,
+ *  pictures and corner diamonds): for «حفظ فيديو» (./video), which holds only the few the fan shows at once. */
+export async function cardDrawer(o: DrawOpts, scale = 1): Promise<(i: number) => HTMLCanvasElement> {
+  await loadFonts(o.deck, [o.corner, o.appName, o.storeLine, o.scanHint].join(' '), o.style, o.opt)
+  const pics = await loadPics(o.style)
+  return (i) => drawPage(o, o.pages[i], i, scale, pics)
+}
+export type { DrawOpts }
+
 const loadPics = async (style?: Style): Promise<Pics> => {
   const shp = style && isIlluminated(style) ? illShape(style, 'post', 1080, 1440) : null
   const [painting, shamsa, icon, artImg, art2] = await Promise.all([
