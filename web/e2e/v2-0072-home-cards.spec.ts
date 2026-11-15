@@ -87,7 +87,10 @@ async function stubDay(page: Page) {
   await page.route('**/api/**', (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
-    if (u.pathname === '/api/today') return r.fulfill({ json: { day: '2026-10-25', hadith: { ar: hadith } } })
+    // outside Arabic the Worker gives only a hadith the reader understands (add-on 0072-add177 §2): with its row in the
+    // language, the sample's own text standing in for it here
+    if (u.pathname === '/api/today')
+      return r.fulfill({ json: { day: '2026-10-25', hadith: u.searchParams.get('lang') === 'ar' ? { ar: hadith } : { ar: hadith, tr: { ...hadith, lang: u.searchParams.get('lang') } } } })
     return r.fallback()
   })
   await namesRoute(page)
