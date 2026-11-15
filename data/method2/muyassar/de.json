@@ -211,27 +211,21 @@
    "id": "quran:2:37",
    "ar": "فتلقى آدمُ بالقبول كلماتٍ، ألهمه الله إياها توبة واستغفارًا، وهي قوله تعالى: {رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ (7:23)} فتاب الله عليه، وغفر له ذنبه إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
    "sentences": [
-    "Da nahm Adam Worte an, die Allah ihm als Reue und Bitte um Vergebung eingab, nämlich Sein Wort, erhaben ist Er: „Unser Herr, wir haben uns selbst Unrecht zugefügt. Und wenn Du uns nicht vergibst und Dich unser erbarmst, werden wir ganz gewiss zu den Verlorenen gehören.“ [al-A'raf 7:23, Übersetzung der Bedeutungen von Rowwad]; so nahm Allah seine Reue an und vergab ihm seine Sünde; Er, der Erhabene, ist der die Reue Annehmende für jeden Seiner Diener, der bereut, der Barmherzige zu ihnen."
+    "Da nahm Adam Worte an, die Allah ihm als Reue und Bitte um Vergebung eingab, nämlich Sein Wort, erhaben ist Er: (rabbana zalamna anfusana wa-in lam taghfir lana wa-tarhamna la-nakunanna mina l-khasirina) (Sure al-A'raf 7:23); so nahm Allah seine Reue an und vergab ihm seine Sünde; Er, der Erhabene, ist der die Reue Annehmende für jeden Seiner Diener, der bereut, der Barmherzige zu ihnen."
    ],
-   "text": "Da nahm Adam Worte an, die Allah ihm als Reue und Bitte um Vergebung eingab, nämlich Sein Wort, erhaben ist Er: „Unser Herr, wir haben uns selbst Unrecht zugefügt. Und wenn Du uns nicht vergibst und Dich unser erbarmst, werden wir ganz gewiss zu den Verlorenen gehören.“ [al-A'raf 7:23, Übersetzung der Bedeutungen von Rowwad]; so nahm Allah seine Reue an und vergab ihm seine Sünde; Er, der Erhabene, ist der die Reue Annehmende für jeden Seiner Diener, der bereut, der Barmherzige zu ihnen.",
+   "text": "Da nahm Adam Worte an, die Allah ihm als Reue und Bitte um Vergebung eingab, nämlich Sein Wort, erhaben ist Er: (rabbana zalamna anfusana wa-in lam taghfir lana wa-tarhamna la-nakunanna mina l-khasirina) (Sure al-A'raf 7:23); so nahm Allah seine Reue an und vergab ihm seine Sünde; Er, der Erhabene, ist der die Reue Annehmende für jeden Seiner Diener, der bereut, der Barmherzige zu ihnen.",
    "backSentences": [
-    "Then Adam accepted words which Allah inspired him with as repentance and a request for forgiveness, namely His saying, exalted is He: \"Our Lord, we have wronged ourselves. And if You do not forgive us and have mercy on us, we will surely be among the losers.\" [al-A'raf 7:23, in the Rowwad translation of the meanings]; so Allah accepted his repentance and forgave him his sin; He, the Exalted, is the Accepter of repentance for every one of His servants who repents, the Merciful to them."
+    "Then Adam accepted words which Allah inspired him with as repentance and a request for forgiveness, namely His saying, exalted is He: (rabbana zalamna anfusana wa-in lam taghfir lana wa-tarhamna la-nakunanna mina l-khasirina) (Surah al-A'raf 7:23); so Allah accepted his repentance and forgave him his sin; He, the Exalted, is the Accepter of repentance for every one of His servants who repents, the Merciful to them."
    ],
-   "backTranslation": "Then Adam accepted words which Allah inspired him with as repentance and a request for forgiveness, namely His saying, exalted is He: \"Our Lord, we have wronged ourselves. And if You do not forgive us and have mercy on us, we will surely be among the losers.\" [al-A'raf 7:23, in the Rowwad translation of the meanings]; so Allah accepted his repentance and forgave him his sin; He, the Exalted, is the Accepter of repentance for every one of His servants who repents, the Merciful to them.",
+   "backTranslation": "Then Adam accepted words which Allah inspired him with as repentance and a request for forgiveness, namely His saying, exalted is He: (rabbana zalamna anfusana wa-in lam taghfir lana wa-tarhamna la-nakunanna mina l-khasirina) (Surah al-A'raf 7:23); so Allah accepted his repentance and forgave him his sin; He, the Exalted, is the Accepter of repentance for every one of His servants who repents, the Merciful to them.",
    "glossaryTerms": [
-    "m.allah",
-    "m.rabb"
+    "m.allah"
    ],
-   "humanQuotes": [
-    {
-     "kind": "ayah",
-     "ref": "7:23",
-     "sura": 7,
-     "aya": 23,
-     "sourceKey": "german_rwwad",
-     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Unser Herr, wir haben uns selbst Unrecht zugefügt. Und wenn Du uns nicht vergibst und Dich unser erbarmst, werden wir ganz gewiss zu den Verlorenen gehören."
-    }
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    "7:23"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
