@@ -1,0 +1,632 @@
+{
+ "lang": "vi",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Vietnamese by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Vietnamese has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 729,
+  "rows": 1458
+ },
+ "rows": [
+  {
+   "id": "3005:sharh",
+   "hadith": "3005",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ رسول الله صلى الله عليه وسلم كان جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ رجال، فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد؛ فوقفا عند حلقة رسول الله صلى الله عليه وسلم ، فأما أحدهما فرأى مكاناً فارغاً في الْحَلْقَةِ فجلس فيها، والحلقة رجال جالسون على شكل دائرة أمام النبي صلى الله عليه وسلم وأما الآخر فجلس خلفهم، وأما الثالث فرجع وانصرف، فلما فرغ وانتهى رسول الله صلى الله عليه وسلم من حديثه الذي كان فيه، قال للصحابة ألا أُخْبِرُكُم عن الرجال الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه أي جلس في المكان الفارغ يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك، وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه أي امتنع من المزاحمة؛ فجلس خلف الحلقة فلم يُمنع من بركة المجلس، وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه أي ذهب بلا عذر فمُنع بركة المجلس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Trong Hadith, Thiên Sứ của Allah ﷺ đang ngồi, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» người đàn ông, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "Hai người đứng lại ở vòng tròn của Thiên Sứ của Allah ﷺ; một người thấy chỗ trống trong vòng tròn nên ngồi vào đó (vòng tròn là những người đàn ông ngồi theo hình tròn trước Nabi ﷺ), «وأما الآخر فجلس خلفهم، وأما الثالث» thì quay đi và rời khỏi. Khi Thiên Sứ của Allah ﷺ nói xong điều Người đang nói, Người nói với các Sahabah: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» nghĩa là: anh ta ngồi vào chỗ trống để nghe lời tụng niệm Allah, nên Allah ban cho anh ta ân đức của buổi tụ họp phúc lành ấy; «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» nghĩa là: anh ta tránh chen lấn;",
+    "nên anh ta ngồi sau vòng tròn và không bị ngăn khỏi phúc lành của buổi tụ họp; «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» nghĩa là: anh ta bỏ đi không có lý do nên bị ngăn khỏi phúc lành của buổi tụ họp."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Trong Hadith, Thiên Sứ của Allah ﷺ đang ngồi, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» người đàn ông, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; Hai người đứng lại ở vòng tròn của Thiên Sứ của Allah ﷺ; một người thấy chỗ trống trong vòng tròn nên ngồi vào đó (vòng tròn là những người đàn ông ngồi theo hình tròn trước Nabi ﷺ), «وأما الآخر فجلس خلفهم، وأما الثالث» thì quay đi và rời khỏi. Khi Thiên Sứ của Allah ﷺ nói xong điều Người đang nói, Người nói với các Sahabah: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» nghĩa là: anh ta ngồi vào chỗ trống để nghe lời tụng niệm Allah, nên Allah ban cho anh ta ân đức của buổi tụ họp phúc lành ấy; «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» nghĩa là: anh ta tránh chen lấn; nên anh ta ngồi sau vòng tròn và không bị ngăn khỏi phúc lành của buổi tụ họp; «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» nghĩa là: anh ta bỏ đi không có lý do nên bị ngăn khỏi phúc lành của buổi tụ họp.",
+   "backSentences": [
+    "In the hadith, the Messenger of Allah ﷺ was sitting, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "The two stopped at the circle of the Messenger of Allah ﷺ; one saw an empty place in the circle and sat in it (the circle being men sitting in a circular shape before the Prophet ﷺ), «وأما الآخر فجلس خلفهم، وأما الثالث» turned away and left. When the Messenger of Allah ﷺ finished what he was saying, he said to the Companions: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» meaning: he sat in the empty place to hear the remembrance of Allah, so Allah gave him the merit of that blessed gathering; «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» meaning: he avoided crowding;",
+    "so he sat behind the circle and was not prevented from the blessing of the gathering; «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» meaning: he left without an excuse, so he was prevented from the blessing of the gathering."
+   ],
+   "backTranslation": "In the hadith, the Messenger of Allah ﷺ was sitting, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; The two stopped at the circle of the Messenger of Allah ﷺ; one saw an empty place in the circle and sat in it (the circle being men sitting in a circular shape before the Prophet ﷺ), «وأما الآخر فجلس خلفهم، وأما الثالث» turned away and left. When the Messenger of Allah ﷺ finished what he was saying, he said to the Companions: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» meaning: he sat in the empty place to hear the remembrance of Allah, so Allah gave him the merit of that blessed gathering; «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» meaning: he avoided crowding; so he sat behind the circle and was not prevented from the blessing of the gathering; «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» meaning: he left without an excuse, so he was prevented from the blessing of the gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+    "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+    "وأما الآخر فجلس خلفهم، وأما الثالث",
+    "ألا أُخْبِرُكُم عن الرجال",
+    "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+    "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+    "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه"
+   ],
+   "keptMore": [
+    {
+     "ar": "ألا أُخْبِرُكُم عن الرجال",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3005:benefits",
+   "hadith": "3005",
+   "field": "benefits",
+   "ar": [
+    "استحباب الجلوس في مجالس العلم.",
+    "استحباب الجلوس في المكان الفارغ لسد الخلل.",
+    "استحباب التحلق في مجالس العلم.",
+    "بيان فضيلة الحياء وعدم مضايقة الناس إذا لم يجد مكانًا فارغًا.",
+    "إثبات صفة الحياء لله -تعالى- بما يليق به سبحانه وليست كحياء المخلوقين.",
+    "الإعراض عن مجالس العلم بغير عذر سبب في إعراض الله عن العبد.",
+    "يستحب لطالب العلم أن يجلس حيث ينتهي به المجلس إذا لم يجد فراغاً.",
+    "جواز الإخبار عن أهل المعاصي وأحوالهم للزجر عنها، وأن ذلك لا يعد من الغيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Việc ngồi trong các buổi học hỏi là điều được khuyến khích.",
+    "Việc ngồi vào chỗ trống để lấp chỗ hở là điều được khuyến khích.",
+    "Việc ngồi thành vòng tròn trong các buổi học hỏi là điều được khuyến khích.",
+    "Làm rõ đức tính e thẹn là cao quý, và việc không làm chật chội người khác khi không tìm thấy chỗ trống.",
+    "Khẳng định thuộc tính e thẹn dành cho Allah Tối Cao theo cách xứng đáng với Ngài, Đấng Toàn Năng, không giống sự e thẹn của các tạo vật.",
+    "Quay lưng với các buổi học hỏi mà không có lý do là nguyên nhân khiến Allah không đoái hoài đến người bề tôi.",
+    "Người học nên ngồi ở nơi buổi họp dừng lại cho mình nếu không tìm thấy chỗ trống.",
+    "Được phép nhắc đến những kẻ phạm tội và hoàn cảnh của họ để ngăn họ khỏi điều đó, và việc ấy không bị tính là nói xấu sau lưng."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Việc ngồi trong các buổi học hỏi là điều được khuyến khích.",
+    "Việc ngồi vào chỗ trống để lấp chỗ hở là điều được khuyến khích.",
+    "Việc ngồi thành vòng tròn trong các buổi học hỏi là điều được khuyến khích.",
+    "Làm rõ đức tính e thẹn là cao quý, và việc không làm chật chội người khác khi không tìm thấy chỗ trống.",
+    "Khẳng định thuộc tính e thẹn dành cho Allah Tối Cao theo cách xứng đáng với Ngài, Đấng Toàn Năng, không giống sự e thẹn của các tạo vật.",
+    "Quay lưng với các buổi học hỏi mà không có lý do là nguyên nhân khiến Allah không đoái hoài đến người bề tôi.",
+    "Người học nên ngồi ở nơi buổi họp dừng lại cho mình nếu không tìm thấy chỗ trống.",
+    "Được phép nhắc đến những kẻ phạm tội và hoàn cảnh của họ để ngăn họ khỏi điều đó, và việc ấy không bị tính là nói xấu sau lưng."
+   ],
+   "backSentences": [
+    "Sitting in gatherings of knowledge is recommended.",
+    "Sitting in an empty place to fill the gap is recommended.",
+    "Sitting in a circle in gatherings of knowledge is recommended.",
+    "Making clear that the quality of modesty is noble, and of not crowding others when one does not find an empty place.",
+    "Affirming the attribute of modesty for Allah the Most High in the way that befits Him, the Almighty, not like the modesty of creatures.",
+    "Turning one's back on gatherings of knowledge without an excuse is a cause for Allah not turning to the servant.",
+    "The student should sit where the gathering ends for him if he does not find an empty place.",
+    "It is permitted to mention the sinners and their circumstances in order to deter them from it, and this is not counted as backbiting."
+   ],
+   "backTranslation": "Sitting in gatherings of knowledge is recommended. Sitting in an empty place to fill the gap is recommended. Sitting in a circle in gatherings of knowledge is recommended. Making clear that the quality of modesty is noble, and of not crowding others when one does not find an empty place. Affirming the attribute of modesty for Allah the Most High in the way that befits Him, the Almighty, not like the modesty of creatures. Turning one's back on gatherings of knowledge without an excuse is a cause for Allah not turning to the servant. The student should sit where the gathering ends for him if he does not find an empty place. It is permitted to mention the sinners and their circumstances in order to deter them from it, and this is not counted as backbiting.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Một người trong các Sahabah đang đứng ở Arafah trên con vật cưỡi của mình trong Hajj cáo biệt, đang mặc ihram, thì ngã khỏi nó, gãy cổ và chết;",
+    "Nabi ﷺ liền ra lệnh cho họ tắm cho ông như tắm cho mọi người chết khác, bằng nước và lá táo gai (sidr), và liệm ông trong tấm khố (izar) và tấm áo choàng (rida) mà ông đã mặc khi vào ihram.",
+    "Vì ông đang trong trạng thái ihram của Hajj và dấu vết của việc thờ phượng vẫn còn trên ông, Nabi ﷺ cấm họ xức hương cho ông và che đầu ông,",
+    "và Người nêu cho họ hiền triết trong điều đó;",
+    "đó là Allah sẽ làm ông sống lại trong trạng thái ông đã chết, tức là lời đáp «Labbayk» (talbiyah), vốn là dấu hiệu của Hajj."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Một người trong các Sahabah đang đứng ở Arafah trên con vật cưỡi của mình trong Hajj cáo biệt, đang mặc ihram, thì ngã khỏi nó, gãy cổ và chết; Nabi ﷺ liền ra lệnh cho họ tắm cho ông như tắm cho mọi người chết khác, bằng nước và lá táo gai (sidr), và liệm ông trong tấm khố (izar) và tấm áo choàng (rida) mà ông đã mặc khi vào ihram.\n\nVì ông đang trong trạng thái ihram của Hajj và dấu vết của việc thờ phượng vẫn còn trên ông, Nabi ﷺ cấm họ xức hương cho ông và che đầu ông,\n\nvà Người nêu cho họ hiền triết trong điều đó; đó là Allah sẽ làm ông sống lại trong trạng thái ông đã chết, tức là lời đáp «Labbayk» (talbiyah), vốn là dấu hiệu của Hajj.",
+   "backSentences": [
+    "A man among the Companions was standing at Arafah on his mount in the farewell Hajj, wearing ihram, when he fell from it, broke his neck and died;",
+    "So the Prophet ﷺ ordered them to wash him like all the other dead, with water and lote leaves (sidr), and to shroud him in his waist-cloth (izar) and his cloak (rida) which he had worn when entering ihram.",
+    "Since he was in the ihram of Hajj and the traces of worship remained on him, the Prophet ﷺ forbade them to perfume him and to cover his head,",
+    "and he mentioned to them the wisdom in that;",
+    "which is that Allah will raise him in the state in which he died, namely the response «Labbayk» (talbiyah), which is the sign of Hajj."
+   ],
+   "backTranslation": "A man among the Companions was standing at Arafah on his mount in the farewell Hajj, wearing ihram, when he fell from it, broke his neck and died; So the Prophet ﷺ ordered them to wash him like all the other dead, with water and lote leaves (sidr), and to shroud him in his waist-cloth (izar) and his cloak (rida) which he had worn when entering ihram. Since he was in the ihram of Hajj and the traces of worship remained on him, the Prophet ﷺ forbade them to perfume him and to cover his head, and he mentioned to them the wisdom in that; which is that Allah will raise him in the state in which he died, namely the response «Labbayk» (talbiyah), which is the sign of Hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Bắt buộc phải tắm cho người chết, và đó là nghĩa vụ tập thể (fard kifaya).",
+    "Người đang ihram được phép tắm, như cũng đã được xác lập trong Hadith của Abu Ayyub.",
+    "Chăm lo sự sạch sẽ và thanh tẩy cho người chết, vì Người ra lệnh cho họ cho lá táo gai vào nước.",
+    "Nước bị đổi do những vật sạch thì không mất khả năng làm sạch cho vật khác.",
+    "Bắt buộc phải liệm người chết, và tấm vải liệm được ưu tiên hơn quyền của chủ nợ, người được di chúc và người thừa kế.",
+    "Được quy định cho phép liệm người đang ihram bằng hai tấm vải ihram của ông.",
+    "Được phép chỉ dùng khố và áo choàng để liệm, và từ đó biết rằng một tấm vải quấn là đủ cho người chết.",
+    "Cấm dùng hương liệu đối với người đang ihram: dù sống hay chết, nam hay nữ.",
+    "Được quy định ướp hương cho người chết không trong ihram.",
+    "Người đang ihram không bị cấm tiếp xúc những vật không có hương, như lá táo gai, cỏ xà phòng, xà phòng không hương và các thứ tương tự.",
+    "Cấm che đầu người chết đang ihram, và che mặt đối với người nữ miễn là không có đàn ông xa lạ với nàng hiện diện.",
+    "Phẩm hạnh của người chết trong ihram, và việc làm của ông không bị cắt đứt cho đến Ngày Phục Sinh, khi ông được dựng sống lại trong trạng thái ấy.",
+    "Ai bắt đầu một việc thiện, như tìm học hay chiến đấu trên con đường của Allah hoặc việc khác, với ý định hoàn tất nó rồi chết trước đó, thì ý định tốt của ông được đạt, và thành quả của nó tiếp tục đến với ông cho đến Ngày Phục Sinh.",
+    "Người đang ihram nếu chết thì phần còn lại của nghi lễ không được hoàn tất thay cho ông, dù là bắt buộc.",
+    "Cách dạy tốt đẹp của Nabi ﷺ khi gắn phán quyết với lý do của nó;",
+    "để sự yên tâm đối với nó tăng thêm, và nhờ đó biết được sự cao cả của giáo luật và sự phù hợp của nó với trí tuệ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Bắt buộc phải tắm cho người chết, và đó là nghĩa vụ tập thể (fard kifaya).",
+    "Người đang ihram được phép tắm, như cũng đã được xác lập trong Hadith của Abu Ayyub.",
+    "Chăm lo sự sạch sẽ và thanh tẩy cho người chết, vì Người ra lệnh cho họ cho lá táo gai vào nước.",
+    "Nước bị đổi do những vật sạch thì không mất khả năng làm sạch cho vật khác.",
+    "Bắt buộc phải liệm người chết, và tấm vải liệm được ưu tiên hơn quyền của chủ nợ, người được di chúc và người thừa kế.",
+    "Được quy định cho phép liệm người đang ihram bằng hai tấm vải ihram của ông.",
+    "Được phép chỉ dùng khố và áo choàng để liệm, và từ đó biết rằng một tấm vải quấn là đủ cho người chết.",
+    "Cấm dùng hương liệu đối với người đang ihram: dù sống hay chết, nam hay nữ.",
+    "Được quy định ướp hương cho người chết không trong ihram.",
+    "Người đang ihram không bị cấm tiếp xúc những vật không có hương, như lá táo gai, cỏ xà phòng, xà phòng không hương và các thứ tương tự.",
+    "Cấm che đầu người chết đang ihram, và che mặt đối với người nữ miễn là không có đàn ông xa lạ với nàng hiện diện.",
+    "Phẩm hạnh của người chết trong ihram, và việc làm của ông không bị cắt đứt cho đến Ngày Phục Sinh, khi ông được dựng sống lại trong trạng thái ấy.",
+    "Ai bắt đầu một việc thiện, như tìm học hay chiến đấu trên con đường của Allah hoặc việc khác, với ý định hoàn tất nó rồi chết trước đó, thì ý định tốt của ông được đạt, và thành quả của nó tiếp tục đến với ông cho đến Ngày Phục Sinh.",
+    "Người đang ihram nếu chết thì phần còn lại của nghi lễ không được hoàn tất thay cho ông, dù là bắt buộc.",
+    "Cách dạy tốt đẹp của Nabi ﷺ khi gắn phán quyết với lý do của nó; để sự yên tâm đối với nó tăng thêm, và nhờ đó biết được sự cao cả của giáo luật và sự phù hợp của nó với trí tuệ."
+   ],
+   "backSentences": [
+    "The obligation to wash the dead, and that it is a collective obligation (fard kifaya).",
+    "One in ihram is permitted to bathe, as is also established in the hadith of Abu Ayyub.",
+    "Caring for the cleanliness and purification of the dead, since he ordered them to put lote leaves with the water.",
+    "Water changed by clean things does not lose its ability to purify other things.",
+    "The obligation to shroud the dead, and that the shroud takes precedence over the right of the creditor, the one given a bequest and the heir.",
+    "It is prescribed to shroud one in ihram in the two cloths of his ihram.",
+    "It is permitted to be content with only the waist-cloth and the cloak for the shroud, and from this it is known that one wrapping cloth is enough for the dead.",
+    "The prohibition of perfume for one in ihram: alive or dead, male or female.",
+    "It is prescribed to embalm with perfume the dead who is not in ihram.",
+    "One in ihram is not forbidden to handle things that have no perfume, such as lote leaves, soapwort, unscented soap and the like.",
+    "The prohibition of covering the head of the dead one in ihram, and the face for a woman as long as there are no men unrelated to her present.",
+    "The merit of one who died in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised in that state.",
+    "Whoever begins a good deed, such as seeking knowledge or fighting in the way of Allah or something else, intending to complete it and dies before that, his good intention is attained, and its fruit continues to reach him until the Day of Resurrection.",
+    "If one in ihram dies, the rest of his rites is not completed for him, even if obligatory.",
+    "The excellent teaching of the Prophet ﷺ in attaching the ruling to its reason;",
+    "so that reassurance toward it increases, and by that the loftiness of the law and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation to wash the dead, and that it is a collective obligation (fard kifaya). One in ihram is permitted to bathe, as is also established in the hadith of Abu Ayyub. Caring for the cleanliness and purification of the dead, since he ordered them to put lote leaves with the water. Water changed by clean things does not lose its ability to purify other things. The obligation to shroud the dead, and that the shroud takes precedence over the right of the creditor, the one given a bequest and the heir. It is prescribed to shroud one in ihram in the two cloths of his ihram. It is permitted to be content with only the waist-cloth and the cloak for the shroud, and from this it is known that one wrapping cloth is enough for the dead. The prohibition of perfume for one in ihram: alive or dead, male or female. It is prescribed to embalm with perfume the dead who is not in ihram. One in ihram is not forbidden to handle things that have no perfume, such as lote leaves, soapwort, unscented soap and the like. The prohibition of covering the head of the dead one in ihram, and the face for a woman as long as there are no men unrelated to her present. The merit of one who died in ihram, and that his deed is not cut off until the Day of Resurrection, when he is raised in that state. Whoever begins a good deed, such as seeking knowledge or fighting in the way of Allah or something else, intending to complete it and dies before that, his good intention is attained, and its fruit continues to reach him until the Day of Resurrection. If one in ihram dies, the rest of his rites is not completed for him, even if obligatory. The excellent teaching of the Prophet ﷺ in attaching the ruling to its reason; so that reassurance toward it increases, and by that the loftiness of the law and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Một người đến gặp Nabi ﷺ hỏi Người về việc từ thiện tốt nhất, Người nói với anh ta: là con từ thiện khi thân thể khỏe mạnh, tâm hồn bủn xỉn, sợ nghèo nếu cuộc sống con kéo dài, và mong muốn giàu có;",
+    "và đừng trì hoãn việc từ thiện cho đến khi cái chết đến với con và con biết mình sắp rời trần gian, rồi con nói: số tiền này cho người này là từ thiện hoặc di chúc, và số tiền này cho người kia là từ thiện hoặc di chúc;",
+    "trong khi của cải ấy vốn đã thuộc về người khác, người thừa kế con."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Một người đến gặp Nabi ﷺ hỏi Người về việc từ thiện tốt nhất, Người nói với anh ta: là con từ thiện khi thân thể khỏe mạnh, tâm hồn bủn xỉn, sợ nghèo nếu cuộc sống con kéo dài, và mong muốn giàu có; và đừng trì hoãn việc từ thiện cho đến khi cái chết đến với con và con biết mình sắp rời trần gian, rồi con nói: số tiền này cho người này là từ thiện hoặc di chúc, và số tiền này cho người kia là từ thiện hoặc di chúc; trong khi của cải ấy vốn đã thuộc về người khác, người thừa kế con.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ asking him about the best charity, and he said to him: that you give charity while your body is healthy, your soul stingy, fearing poverty if your life is long, and desiring wealth;",
+    "and do not delay charity until death comes to you and you know you are leaving the world, and you say: this amount of money for so-and-so is charity or a bequest, and this amount of money for so-and-so is charity or a bequest;",
+    "while that wealth already belonged to another, who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ asking him about the best charity, and he said to him: that you give charity while your body is healthy, your soul stingy, fearing poverty if your life is long, and desiring wealth; and do not delay charity until death comes to you and you know you are leaving the world, and you say: this amount of money for so-and-so is charity or a bequest, and this amount of money for so-and-so is charity or a bequest; while that wealth already belonged to another, who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Từ thiện khi khỏe mạnh tốt hơn từ thiện khi bệnh;",
+    "vì lúc khỏe mạnh sự bủn xỉn chi phối con người, nên khi người ấy rộng rãi và từ thiện thì điều đó chứng tỏ ý định chân thành và tình yêu lớn lao đối với Allah Tối Cao.",
+    "Khuyến khích nhanh chóng làm việc thiện và thực hiện việc từ thiện trước khi những dấu hiệu của cái chết đến với con người."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Từ thiện khi khỏe mạnh tốt hơn từ thiện khi bệnh; vì lúc khỏe mạnh sự bủn xỉn chi phối con người, nên khi người ấy rộng rãi và từ thiện thì điều đó chứng tỏ ý định chân thành và tình yêu lớn lao đối với Allah Tối Cao.",
+    "Khuyến khích nhanh chóng làm việc thiện và thực hiện việc từ thiện trước khi những dấu hiệu của cái chết đến với con người."
+   ],
+   "backSentences": [
+    "Charity in health is better than charity in sickness;",
+    "because stinginess dominates a person in health, so when he is generous and gives charity it shows sincerity of intention and great love for Allah the Most High.",
+    "Encouraging hastening to good deeds and giving charity before the signs of death come to a person."
+   ],
+   "backTranslation": "Charity in health is better than charity in sickness; because stinginess dominates a person in health, so when he is generous and gives charity it shows sincerity of intention and great love for Allah the Most High. Encouraging hastening to good deeds and giving charity before the signs of death come to a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4439:sharh",
+   "hadith": "4439",
+   "field": "sharh",
+   "ar": "كان الصحابة مع النبي صلى الله عليه وسلم في أحد أسفاره، ويحتمل أنها غزوة الفتح، فكان بعضهم مفطرًا، وبعضهم صائمًا، والنبي صلى الله عليه وسلم يُقر كلًّا منهم على حاله.\nفنزلوا في يوم حار ليستريحوا من عناء السفر وحر الهاجرة، فلما نزلوا في هذه الهاجرة، سقط الصائمون من الحر والظمأ، فلم يستطيعوا العمل، وقام المفطرون، فضربوا الأبنية، بنصب الخيام والأخبية، وسقوا الإبل، وخدموا إخوانهم الصائمين، فلما رأى النبي صلى الله عليه وسلم فعلهم وما قاموا به من خدمة الجيش شجعهم، وبين فضلهم وزيادة أجرهم وقال: \"ذهب المفطرون اليوم بالأجر\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "Các Sahabah cùng Nabi ﷺ trong một chuyến đi, có thể là cuộc chinh phục (Makkah), có người không nhịn chay, có người nhịn chay, và Nabi ﷺ chấp nhận mỗi người theo tình trạng của họ.",
+    "Họ dừng chân vào một ngày nóng để nghỉ khỏi nhọc nhằn của chuyến đi và cái nóng giữa trưa; khi họ dừng giữa trưa nóng ấy, những người nhịn chay ngã xuống vì nóng và khát, không làm việc được, còn những người không nhịn chay đứng dậy dựng các công trình, bằng cách dựng lều và chòi, cho lạc đà uống nước, và phục vụ anh em đang nhịn chay của họ; khi Nabi ﷺ thấy việc họ làm và sự phục vụ quân đội mà họ đảm đương thì Người khích lệ họ, nêu rõ phẩm hạnh của họ và phần thưởng tăng thêm, và nói: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Các Sahabah cùng Nabi ﷺ trong một chuyến đi, có thể là cuộc chinh phục (Makkah), có người không nhịn chay, có người nhịn chay, và Nabi ﷺ chấp nhận mỗi người theo tình trạng của họ.\n\nHọ dừng chân vào một ngày nóng để nghỉ khỏi nhọc nhằn của chuyến đi và cái nóng giữa trưa; khi họ dừng giữa trưa nóng ấy, những người nhịn chay ngã xuống vì nóng và khát, không làm việc được, còn những người không nhịn chay đứng dậy dựng các công trình, bằng cách dựng lều và chòi, cho lạc đà uống nước, và phục vụ anh em đang nhịn chay của họ; khi Nabi ﷺ thấy việc họ làm và sự phục vụ quân đội mà họ đảm đương thì Người khích lệ họ, nêu rõ phẩm hạnh của họ và phần thưởng tăng thêm, và nói: «ذهب المفطرون اليوم بالأجر».",
+   "backSentences": [
+    "The Companions were with the Prophet ﷺ on one of his journeys, possibly the conquest (of Makkah), some of them not fasting and some fasting, and the Prophet ﷺ approved each of them in his state.",
+    "They stopped on a hot day to rest from the hardship of the journey and the midday heat; when they stopped in that midday heat, those fasting fell from the heat and thirst and could not work, while those not fasting got up and set up the structures, by pitching tents and shelters, watered the camels, and served their fasting brothers; when the Prophet ﷺ saw what they did and the service to the army that they undertook, he encouraged them, made clear their merit and their increased reward, and said: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "backTranslation": "The Companions were with the Prophet ﷺ on one of his journeys, possibly the conquest (of Makkah), some of them not fasting and some fasting, and the Prophet ﷺ approved each of them in his state. They stopped on a hot day to rest from the hardship of the journey and the midday heat; when they stopped in that midday heat, those fasting fell from the heat and thirst and could not work, while those not fasting got up and set up the structures, by pitching tents and shelters, watered the camels, and served their fasting brothers; when the Prophet ﷺ saw what they did and the service to the army that they undertook, he encouraged them, made clear their merit and their increased reward, and said: «ذهب المفطرون اليوم بالأجر».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ذهب المفطرون اليوم بالأجر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4439:benefits",
+   "hadith": "4439",
+   "field": "benefits",
+   "ar": [
+    "جواز الإفطار والصيام في السفر؛ لأن النبي -صلى الله عليه وسلم- أقر كلًّا على ما هو عليه.",
+    "ما كان عليه الصحابة -رضي الله عنهم- من رقة الحال في الدنيا، ومع ذلك لم تمنعهم رقة الحال من ارتكاب الصعاب في الجهاد في سبيل الله -تعالى-.",
+    "فضل خدمة الإخوان والأهل، وأنها من الدين ومن الرجولة التي سبقنا فيها صفوة هذه الأمة، خلافًا لفعل كثير من المترفعين المتكبرين.",
+    "أن الفطر في السفر أفضل لا سيما إذا اقترن بذلك مصلحة من التقوي على الأعداء ونحوه، فإن فائدة الصوم تلزم صاحبها، أما فائدة الإفطار في مثل ذلك اليوم فإنها تتعدى المفطر إلى غيره.",
+    "حث الإسلام على العمل وترك الكسل، فقد جعل للعامل نصيبًا كبيرًا من الأجر، وفضله على المنقطع للعبادة، وأين هذه من الناعقين الذين يرونه دِينا عائقا عن العمل والتقدم والرقي؟",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-.",
+    "أن الثواب على الأعمال بحسب مصالحها.",
+    "مشروعية التشجيع على العمل الصالح والترغيب فيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "Được phép không nhịn chay và nhịn chay khi đi đường;",
+    "vì Nabi ﷺ chấp nhận mỗi người theo tình trạng của họ.",
+    "Tình trạng của các Sahabah, cầu xin Allah hài lòng về họ, về sự thiếu thốn đời sống ở trần gian, vậy mà sự thiếu thốn ấy không ngăn họ gánh chịu khó khăn khi chiến đấu trên con đường của Allah Tối Cao.",
+    "Phẩm hạnh của việc phục vụ anh em và gia đình, và đó là một phần của tôn giáo và của khí phách nam nhi mà những người ưu tú của cộng đồng này đã đi trước chúng ta, khác với việc làm của nhiều kẻ kiêu căng tự cao.",
+    "Việc không nhịn chay khi đi đường tốt hơn, nhất là khi kèm theo đó có lợi ích như tăng sức trước kẻ thù và tương tự, vì lợi ích của việc nhịn chay chỉ ở nơi người làm nó, còn lợi ích của việc không nhịn chay vào ngày như thế thì vượt qua người không nhịn chay đến những người khác.",
+    "Islam khuyến khích làm việc và bỏ lười biếng, vì đã dành cho người làm việc một phần thưởng lớn, và đặt người ấy cao hơn người chuyên tâm thờ phượng; vậy điều này ở đâu so với những kẻ la ó coi tôn giáo là trở ngại cho công việc, tiến bộ và phát triển?",
+    "Việc đề phòng các nguyên nhân gây hại không trái với sự hoàn hảo của việc phó thác (tawakkul) nơi Allah Tối Cao.",
+    "Phần thưởng cho các việc làm tùy theo lợi ích của chúng.",
+    "Được quy định việc khích lệ và thúc đẩy làm việc thiện."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Được phép không nhịn chay và nhịn chay khi đi đường; vì Nabi ﷺ chấp nhận mỗi người theo tình trạng của họ.",
+    "Tình trạng của các Sahabah, cầu xin Allah hài lòng về họ, về sự thiếu thốn đời sống ở trần gian, vậy mà sự thiếu thốn ấy không ngăn họ gánh chịu khó khăn khi chiến đấu trên con đường của Allah Tối Cao.",
+    "Phẩm hạnh của việc phục vụ anh em và gia đình, và đó là một phần của tôn giáo và của khí phách nam nhi mà những người ưu tú của cộng đồng này đã đi trước chúng ta, khác với việc làm của nhiều kẻ kiêu căng tự cao.",
+    "Việc không nhịn chay khi đi đường tốt hơn, nhất là khi kèm theo đó có lợi ích như tăng sức trước kẻ thù và tương tự, vì lợi ích của việc nhịn chay chỉ ở nơi người làm nó, còn lợi ích của việc không nhịn chay vào ngày như thế thì vượt qua người không nhịn chay đến những người khác.",
+    "Islam khuyến khích làm việc và bỏ lười biếng, vì đã dành cho người làm việc một phần thưởng lớn, và đặt người ấy cao hơn người chuyên tâm thờ phượng; vậy điều này ở đâu so với những kẻ la ó coi tôn giáo là trở ngại cho công việc, tiến bộ và phát triển?",
+    "Việc đề phòng các nguyên nhân gây hại không trái với sự hoàn hảo của việc phó thác (tawakkul) nơi Allah Tối Cao.",
+    "Phần thưởng cho các việc làm tùy theo lợi ích của chúng.",
+    "Được quy định việc khích lệ và thúc đẩy làm việc thiện."
+   ],
+   "backSentences": [
+    "It is permitted to not fast and to fast on a journey;",
+    "because the Prophet ﷺ approved each in his state.",
+    "The state of the Companions, may Allah be pleased with them, of the scarcity of living in the world, and yet that scarcity did not prevent them from taking on hardships in fighting in the way of Allah the Most High.",
+    "The merit of serving brothers and family, and that it is part of the religion and of the manly spirit in which the elite of this community preceded us, unlike the action of many who are arrogant and haughty.",
+    "Not fasting on a journey is better, especially when it comes with a benefit such as gaining strength against enemies and the like, because the benefit of fasting stays only with the one doing it, while the benefit of not fasting on such a day goes beyond the one not fasting to others.",
+    "Islam encourages work and leaving laziness, since it gave the worker a great reward and placed him above the one devoted to worship; so where is this compared with the shouters who regard the religion as an obstacle to work, progress and development?",
+    "Guarding against causes of harm does not contradict the perfection of relying (tawakkul) on Allah the Most High.",
+    "The reward for deeds is according to their benefits.",
+    "It is prescribed to encourage and motivate good deeds."
+   ],
+   "backTranslation": "It is permitted to not fast and to fast on a journey; because the Prophet ﷺ approved each in his state. The state of the Companions, may Allah be pleased with them, of the scarcity of living in the world, and yet that scarcity did not prevent them from taking on hardships in fighting in the way of Allah the Most High. The merit of serving brothers and family, and that it is part of the religion and of the manly spirit in which the elite of this community preceded us, unlike the action of many who are arrogant and haughty. Not fasting on a journey is better, especially when it comes with a benefit such as gaining strength against enemies and the like, because the benefit of fasting stays only with the one doing it, while the benefit of not fasting on such a day goes beyond the one not fasting to others. Islam encourages work and leaving laziness, since it gave the worker a great reward and placed him above the one devoted to worship; so where is this compared with the shouters who regard the religion as an obstacle to work, progress and development? Guarding against causes of harm does not contradict the perfection of relying (tawakkul) on Allah the Most High. The reward for deeds is according to their benefits. It is prescribed to encourage and motivate good deeds.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.dunya",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Aisha, cầu xin Allah hài lòng về bà, nói: Allah Tối Cao đã ra lệnh các lễ nguyện «حين فرضها ركعتين ركعتين», và bà lặp lại từ «ركعتين» để nói rõ tính chung của việc thành đôi cho mọi lễ nguyện, «في الحضر والسفر»,",
+    "do đó lễ nguyện của chuyến đi được giữ nguyên như cũ, còn số đơn vị lễ nguyện (rak'ah) trong lễ nguyện khi cư trú được tăng thêm khi Người ﷺ đến Madinah; lễ nguyện bình minh (Subh) được giữ nguyên vì phần đọc kinh dài trong đó; và trong một số lời thuật có ngoại lệ là lễ nguyện hoàng hôn (Maghrib), vì nó được quy định từ đầu là ba rak'ah;",
+    "vì nó là lễ nguyện lẻ (witr) của ban ngày."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Aisha, cầu xin Allah hài lòng về bà, nói: Allah Tối Cao đã ra lệnh các lễ nguyện «حين فرضها ركعتين ركعتين», và bà lặp lại từ «ركعتين» để nói rõ tính chung của việc thành đôi cho mọi lễ nguyện, «في الحضر والسفر»,\n\ndo đó lễ nguyện của chuyến đi được giữ nguyên như cũ, còn số đơn vị lễ nguyện (rak'ah) trong lễ nguyện khi cư trú được tăng thêm khi Người ﷺ đến Madinah; lễ nguyện bình minh (Subh) được giữ nguyên vì phần đọc kinh dài trong đó; và trong một số lời thuật có ngoại lệ là lễ nguyện hoàng hôn (Maghrib), vì nó được quy định từ đầu là ba rak'ah; vì nó là lễ nguyện lẻ (witr) của ban ngày.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah the Most High ordered the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to make clear the generality of being in pairs for every prayer, «في الحضر والسفر»,",
+    "so the prayer of the journey was kept as it was, while the number of prayer units (rak'ah) in the prayer when residing was increased when he ﷺ came to Madinah; the dawn prayer (Subh) was kept as it was because of the long recitation in it; and in some narrations the sunset prayer (Maghrib) is an exception, because it was prescribed from the beginning as three rak'ah;",
+    "because it is the odd prayer (witr) of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Most High ordered the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to make clear the generality of being in pairs for every prayer, «في الحضر والسفر», so the prayer of the journey was kept as it was, while the number of prayer units (rak'ah) in the prayer when residing was increased when he ﷺ came to Madinah; the dawn prayer (Subh) was kept as it was because of the long recitation in it; and in some narrations the sunset prayer (Maghrib) is an exception, because it was prescribed from the beginning as three rak'ah; because it is the odd prayer (witr) of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Làm rõ số lượng các lễ nguyện đã từng như thế nào.",
+    "Việc rút ngắn trong lễ nguyện khi đi đường."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Làm rõ số lượng các lễ nguyện đã từng như thế nào.",
+    "Việc rút ngắn trong lễ nguyện khi đi đường."
+   ],
+   "backSentences": [
+    "Making clear what the number of the prayers was.",
+    "The shortening in the prayer on a journey."
+   ],
+   "backTranslation": "Making clear what the number of the prayers was. The shortening in the prayer on a journey.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Nabi ﷺ được hỏi: việc làm nào được Allah yêu thích nhất?",
+    "Người nói: việc mà người làm nó bền bỉ và kiên trì hơn, dù việc ấy ít; vì duy trì một việc thiện, dù là việc kém hơn, được Allah yêu thích hơn một việc có phần thưởng lớn hơn nhưng không được duy trì; và Người ﷺ nói: hãy gắng gánh và làm việc được khuyến khích mà các bạn có khả năng làm;",
+    "để các bạn giữ được sự bền bỉ ấy trong tương lai mà không bị gián đoạn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ được hỏi: việc làm nào được Allah yêu thích nhất? Người nói: việc mà người làm nó bền bỉ và kiên trì hơn, dù việc ấy ít; vì duy trì một việc thiện, dù là việc kém hơn, được Allah yêu thích hơn một việc có phần thưởng lớn hơn nhưng không được duy trì; và Người ﷺ nói: hãy gắng gánh và làm việc được khuyến khích mà các bạn có khả năng làm; để các bạn giữ được sự bền bỉ ấy trong tương lai mà không bị gián đoạn.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: which deed is most beloved to Allah?",
+    "He said: the deed whose doer is more constant and steadfast in it, even if the deed is little; because keeping up one of the good deeds, even if it is the lesser one, is more beloved to Allah than a deed with a greater reward but without being kept up; and he ﷺ said: bear and strive with the recommended deed that you are able to do;",
+    "so that you attain that steadfastness in the future without interruption."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: which deed is most beloved to Allah? He said: the deed whose doer is more constant and steadfast in it, even if the deed is little; because keeping up one of the good deeds, even if it is the lesser one, is more beloved to Allah than a deed with a greater reward but without being kept up; and he ﷺ said: bear and strive with the recommended deed that you are able to do; so that you attain that steadfastness in the future without interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Khuyến khích bền bỉ trong việc làm, và việc ít mà đều đặn tốt hơn việc nhiều mà bị đứt đoạn; việc ít mà đều đặn tốt hơn việc nhiều đứt đoạn chỉ vì",
+    "nhờ sự đều đặn của việc ít mà sự vâng lời, sự tụng niệm và sự ý thức rằng Allah luôn giám sát (muraqaba) được duy trì.",
+    "Cấm tự ép mình làm những việc vượt quá sức.",
+    "Điều Hadith muốn nói là việc làm tự nguyện và việc làm thêm (nafilah)."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Khuyến khích bền bỉ trong việc làm, và việc ít mà đều đặn tốt hơn việc nhiều mà bị đứt đoạn; việc ít mà đều đặn tốt hơn việc nhiều đứt đoạn chỉ vì nhờ sự đều đặn của việc ít mà sự vâng lời, sự tụng niệm và sự ý thức rằng Allah luôn giám sát (muraqaba) được duy trì.",
+    "Cấm tự ép mình làm những việc vượt quá sức.",
+    "Điều Hadith muốn nói là việc làm tự nguyện và việc làm thêm (nafilah)."
+   ],
+   "backSentences": [
+    "Encouraging steadfastness in the deed, and that the little that is regular is better than the much that is cut off; the little that is regular is better than the much that is cut off only because",
+    "through the regularity of the little, obedience, remembrance and the awareness that Allah is always watching (muraqaba) are kept up.",
+    "The prohibition of forcing oneself to do deeds beyond one's ability.",
+    "What the hadith means is the voluntary deed and the additional deed (nafilah)."
+   ],
+   "backTranslation": "Encouraging steadfastness in the deed, and that the little that is regular is better than the much that is cut off; the little that is regular is better than the much that is cut off only because through the regularity of the little, obedience, remembrance and the awareness that Allah is always watching (muraqaba) are kept up. The prohibition of forcing oneself to do deeds beyond one's ability. What the hadith means is the voluntary deed and the additional deed (nafilah).",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
