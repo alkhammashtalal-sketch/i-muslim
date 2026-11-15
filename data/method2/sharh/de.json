@@ -1,0 +1,291 @@
+{
+ "lang": "de",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into German by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in German has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 971,
+  "rows": 1942
+ },
+ "rows": [
+  {
+   "id": "5908:sharh",
+   "hadith": "5908",
+   "field": "sharh",
+   "ar": "\"تعرض الأعمال\" أي: على الله تعالى ، \"يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم\"، أي: طلباً لزيادة رفعة الدرجة، وحصول الأجر.\nواللفظ الآخر: \"تفتح أبواب الجنة في كل يوم اثنين وخميس\" حقيقة؛ لأن الجنة مخلوقة، قوله: \"فيغفر فيهما لكل عبد لا يشرك بالله شيئاً\" أي: تغفر ذنوبه الصغائر، وأما الكبائر فلابد لها من توبة، قوله: \"إلا رجل\" أي: إنسان، \"كان بينه وبين أخيه\" أي: في الإسلام، \"شحناء\" أي عداوة وبغضاء \"فيقال: انظروا\" يعني: يقول الله للملائكة: أخروا وأمهلوا، \"هذين\" أي: الرجلين الذي بينهما عداوة، زجراً لهما أو من ذنب الهجران \"حتى\" ترتفع الشحناء و\"يصطلحا\" أي: يتصالحا ويزول عنهما الشحناء، فدل ذلك على أنه يجب على الإنسان أن يبادر بإزالة الشحناء والعداوة والبغضاء بينه وبين إخوانه، حتى وإن رأى في نفسه غضاضة وثقلاً في طلب إزالة الشحناء فليصبر وليحتسب؛ لأن العاقبة في ذلك حميدة، والإنسان إذا رأى ما في العمل من الخير والأجر والثواب سهل عليه، وكذلك إذا رأى الوعيد على تركه سهل عليه فعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "«تعرض الأعمال» das heißt: vor Allah, dem Erhabenen, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» das heißt: im Streben nach der Erhöhung des Ranges und der Erlangung des Lohnes.",
+    "Und die andere Formulierung: «تفتح أبواب الجنة في كل يوم اثنين وخميس» ist wörtlich zu verstehen;",
+    "denn das Paradies ist erschaffen. Seine Worte: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» das heißt: seine kleinen Sünden werden vergeben, die großen Sünden aber erfordern unbedingt Reue. Seine Worte: «إلا رجل» das heißt: ein Mensch, «كان بينه وبين أخيه» das heißt: im Islam, «شحناء» das heißt: Feindschaft und Hass, «فيقال: انظروا» das heißt: Allah sagt zu den Engeln: Schiebt auf und gewährt Aufschub, «هذين» das heißt: die beiden Männer, zwischen denen Feindschaft besteht, als Mahnung an sie beide oder wegen der Sünde der Abkehr voneinander, «حتى» der Groll weicht und «يصطلحا» das heißt: sie sich versöhnen und der Groll von ihnen verschwindet. Das weist darauf hin, dass es für den Menschen verpflichtend ist, sich zu beeilen, den Groll, die Feindschaft und den Hass zwischen sich und seinen Brüdern zu beseitigen; selbst wenn er in sich eine Kränkung und Schwere beim Streben nach der Beseitigung des Grolls sieht, so soll er geduldig sein und auf Allahs Lohn hoffen;",
+    "denn das Ende darin ist lobenswert, und wenn der Mensch sieht, was die Tat an Gutem, Lohn und Belohnung enthält, fällt sie ihm leicht, und ebenso fällt sie ihm leicht, wenn er die Androhung für ihr Unterlassen sieht."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "«تعرض الأعمال» das heißt: vor Allah, dem Erhabenen, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» das heißt: im Streben nach der Erhöhung des Ranges und der Erlangung des Lohnes.\n\nUnd die andere Formulierung: «تفتح أبواب الجنة في كل يوم اثنين وخميس» ist wörtlich zu verstehen; denn das Paradies ist erschaffen. Seine Worte: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» das heißt: seine kleinen Sünden werden vergeben, die großen Sünden aber erfordern unbedingt Reue. Seine Worte: «إلا رجل» das heißt: ein Mensch, «كان بينه وبين أخيه» das heißt: im Islam, «شحناء» das heißt: Feindschaft und Hass, «فيقال: انظروا» das heißt: Allah sagt zu den Engeln: Schiebt auf und gewährt Aufschub, «هذين» das heißt: die beiden Männer, zwischen denen Feindschaft besteht, als Mahnung an sie beide oder wegen der Sünde der Abkehr voneinander, «حتى» der Groll weicht und «يصطلحا» das heißt: sie sich versöhnen und der Groll von ihnen verschwindet. Das weist darauf hin, dass es für den Menschen verpflichtend ist, sich zu beeilen, den Groll, die Feindschaft und den Hass zwischen sich und seinen Brüdern zu beseitigen; selbst wenn er in sich eine Kränkung und Schwere beim Streben nach der Beseitigung des Grolls sieht, so soll er geduldig sein und auf Allahs Lohn hoffen; denn das Ende darin ist lobenswert, und wenn der Mensch sieht, was die Tat an Gutem, Lohn und Belohnung enthält, fällt sie ihm leicht, und ebenso fällt sie ihm leicht, wenn er die Androhung für ihr Unterlassen sieht.",
+   "backSentences": [
+    "«تعرض الأعمال» that is: before Allah, the Exalted, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» that is: in seeking the raising of rank and the attainment of the reward.",
+    "And the other wording: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is to be understood literally;",
+    "for Paradise is created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» that is: his minor sins are forgiven, but major sins absolutely require repentance. His words: «إلا رجل» that is: a person, «كان بينه وبين أخيه» that is: in Islam, «شحناء» that is: enmity and hatred, «فيقال: انظروا» that is: Allah says to the angels: postpone and grant respite, «هذين» that is: the two men between whom there is enmity, as a warning to both of them or because of the sin of turning away from one another, «حتى» the grudge gives way and «يصطلحا» that is: they reconcile and the grudge disappears from them. This points to the fact that it is obligatory for a person to hasten to remove the grudge, the enmity and the hatred between himself and his brothers; even if he sees in himself a resentment and a heaviness in seeking to remove the grudge, he should be patient and hope for Allah's reward;",
+    "for the end in that is praiseworthy, and when a person sees what the deed contains of good, reward and recompense, it becomes easy for him, and likewise it becomes easy for him when he sees the threat for abandoning it."
+   ],
+   "backTranslation": "«تعرض الأعمال» that is: before Allah, the Exalted, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» that is: in seeking the raising of rank and the attainment of the reward. And the other wording: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is to be understood literally; for Paradise is created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» that is: his minor sins are forgiven, but major sins absolutely require repentance. His words: «إلا رجل» that is: a person, «كان بينه وبين أخيه» that is: in Islam, «شحناء» that is: enmity and hatred, «فيقال: انظروا» that is: Allah says to the angels: postpone and grant respite, «هذين» that is: the two men between whom there is enmity, as a warning to both of them or because of the sin of turning away from one another, «حتى» the grudge gives way and «يصطلحا» that is: they reconcile and the grudge disappears from them. This points to the fact that it is obligatory for a person to hasten to remove the grudge, the enmity and the hatred between himself and his brothers; even if he sees in himself a resentment and a heaviness in seeking to remove the grudge, he should be patient and hope for Allah's reward; for the end in that is praiseworthy, and when a person sees what the deed contains of good, reward and recompense, it becomes easy for him, and likewise it becomes easy for him when he sees the threat for abandoning it.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.jannah",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "تعرض الأعمال",
+    "يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم",
+    "تفتح أبواب الجنة في كل يوم اثنين وخميس",
+    "فيغفر فيهما لكل عبد لا يشرك بالله شيئاً",
+    "إلا رجل",
+    "كان بينه وبين أخيه",
+    "شحناء",
+    "فيقال: انظروا",
+    "هذين",
+    "حتى",
+    "يصطلحا"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا رجل",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:benefits",
+   "hadith": "5908",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم الاثنين والخميس؛ لأن فيهما تعرض الأعمال.",
+    "النهي عن التقاطع لغير سبب يسمح به الشرع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "Die Empfehlung, am Montag und Donnerstag zu fasten;",
+    "weil an ihnen die Taten vorgelegt werden.",
+    "Das Verbot, die Beziehung ohne einen vom Recht erlaubten Grund abzubrechen."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Die Empfehlung, am Montag und Donnerstag zu fasten; weil an ihnen die Taten vorgelegt werden.",
+    "Das Verbot, die Beziehung ohne einen vom Recht erlaubten Grund abzubrechen."
+   ],
+   "backSentences": [
+    "The recommendation to fast on Monday and Thursday;",
+    "because on them the deeds are presented.",
+    "The prohibition of cutting off relations without a reason that the law permits."
+   ],
+   "backTranslation": "The recommendation to fast on Monday and Thursday; because on them the deeds are presented. The prohibition of cutting off relations without a reason that the law permits.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:sharh",
+   "hadith": "10108",
+   "field": "sharh",
+   "ar": "عن أبي ذر قال: قال رسول الله –صلى الله عليه وسلم-: \"إذا صمت\"، يا أبا ذر، قوله: \"من الشهر\"، أي: شهر كان، \"ثلاثا\"، أي: أردت صوم ذلك تطوعاً، \"فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة\"، أي: صم الثالث عشر من الشهر واليومين بعده، وسميت هذه الثلاثة الأيام البيض أي أيام الليالي البيض؛ لإضاءتها بالقمر، وصومها من كل شهر مندوب.\nعن ابن عباس قال: \"كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض\"، أي: أيام الليالي البيض، وهي الثالث عشر والرابع عشر والخامس عشر؛ لأنها المقمرات من أوائلها إلى أواخرها، فناسب صيامها شكراً لله تعالى، قوله: \"في حضر ولا سفر\"، أي أنه لازم عليها فيهما، فصيامها سنة مؤكدة، ويترجح صيام أيام البيض بكونها وسط الشهر، ووسط الشيء أعدله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Von Abu Dharr: Der Gesandte Allahs ﷺ sagte: «إذا صمت» o Abu Dharr. Seine Worte: «من الشهر» das heißt: in welchem Monat auch immer, «ثلاثا» das heißt: wenn du dies freiwillig fasten wolltest, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» das heißt: Faste den dreizehnten des Monats und die zwei Tage danach, und diese drei Tage wurden die weißen Tage genannt, das heißt die Tage der weißen Nächte;",
+    "weil sie vom Mond erhellt sind, und das Fasten an ihnen in jedem Monat ist empfohlen.",
+    "Von Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» das heißt: an den Tagen der weißen Nächte, und das sind der dreizehnte, der vierzehnte und der fünfzehnte;",
+    "denn es sind die mondhellen Nächte von ihrem Anfang bis zu ihrem Ende, und so passt es, sie aus Dankbarkeit gegenüber Allah, dem Erhabenen, zu fasten. Seine Worte: «في حضر ولا سفر» das heißt: dass er sie in beiden beibehielt, und so ist das Fasten an ihnen eine bekräftigte Sunna, und das Fasten der weißen Tage wird bevorzugt, weil sie in der Mitte des Monats liegen, und die Mitte einer Sache ist ihr ausgewogenster Teil."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Von Abu Dharr: Der Gesandte Allahs ﷺ sagte: «إذا صمت» o Abu Dharr. Seine Worte: «من الشهر» das heißt: in welchem Monat auch immer, «ثلاثا» das heißt: wenn du dies freiwillig fasten wolltest, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» das heißt: Faste den dreizehnten des Monats und die zwei Tage danach, und diese drei Tage wurden die weißen Tage genannt, das heißt die Tage der weißen Nächte; weil sie vom Mond erhellt sind, und das Fasten an ihnen in jedem Monat ist empfohlen.\n\nVon Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» das heißt: an den Tagen der weißen Nächte, und das sind der dreizehnte, der vierzehnte und der fünfzehnte; denn es sind die mondhellen Nächte von ihrem Anfang bis zu ihrem Ende, und so passt es, sie aus Dankbarkeit gegenüber Allah, dem Erhabenen, zu fasten. Seine Worte: «في حضر ولا سفر» das heißt: dass er sie in beiden beibehielt, und so ist das Fasten an ihnen eine bekräftigte Sunna, und das Fasten der weißen Tage wird bevorzugt, weil sie in der Mitte des Monats liegen, und die Mitte einer Sache ist ihr ausgewogenster Teil.",
+   "backSentences": [
+    "From Abu Dharr: The Messenger of Allah ﷺ said: «إذا صمت» O Abu Dharr. His words: «من الشهر» that is: in whichever month, «ثلاثا» that is: if you wanted to fast this voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» that is: Fast the thirteenth of the month and the two days after it, and these three days were called the white days, that is the days of the white nights;",
+    "because they are lit by the moon, and fasting on them in every month is recommended.",
+    "From Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» that is: on the days of the white nights, and these are the thirteenth, the fourteenth and the fifteenth;",
+    "for they are the moonlit nights from their beginning to their end, and so it is fitting to fast them out of gratitude to Allah, the Exalted. His words: «في حضر ولا سفر» that is: that he kept to them in both, and so fasting on them is an emphasized sunnah, and fasting the white days is preferred because they lie in the middle of the month, and the middle of a thing is its most balanced part."
+   ],
+   "backTranslation": "From Abu Dharr: The Messenger of Allah ﷺ said: «إذا صمت» O Abu Dharr. His words: «من الشهر» that is: in whichever month, «ثلاثا» that is: if you wanted to fast this voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» that is: Fast the thirteenth of the month and the two days after it, and these three days were called the white days, that is the days of the white nights; because they are lit by the moon, and fasting on them in every month is recommended. From Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» that is: on the days of the white nights, and these are the thirteenth, the fourteenth and the fifteenth; for they are the moonlit nights from their beginning to their end, and so it is fitting to fast them out of gratitude to Allah, the Exalted. His words: «في حضر ولا سفر» that is: that he kept to them in both, and so fasting on them is an emphasized sunnah, and fasting the white days is preferred because they lie in the middle of the month, and the middle of a thing is its most balanced part.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا صمت",
+    "من الشهر",
+    "ثلاثا",
+    "فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة",
+    "كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض",
+    "في حضر ولا سفر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:benefits",
+   "hadith": "10108",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام هذه الأيام الثلاثة.",
+    "استحباب المداومة على صيام البيض في الحضر والسفر.",
+    "بيان رفق النبي -صلى الله عليه وسلم- بأمته، وإرشاده إياهم إلى ما يصلحهم، وحضهم على ما يطيقون المداومة عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Die Empfehlung, an diesen drei Tagen zu fasten.",
+    "Die Empfehlung, das Fasten der weißen Tage beständig beizubehalten, am Wohnort wie auf Reisen.",
+    "Die Darlegung der Milde des Propheten ﷺ gegenüber seiner Gemeinschaft, seiner Anleitung zu dem, was ihnen nützt, und seiner Aufforderung zu dem, was sie dauerhaft durchhalten können."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Die Empfehlung, an diesen drei Tagen zu fasten.",
+    "Die Empfehlung, das Fasten der weißen Tage beständig beizubehalten, am Wohnort wie auf Reisen.",
+    "Die Darlegung der Milde des Propheten ﷺ gegenüber seiner Gemeinschaft, seiner Anleitung zu dem, was ihnen nützt, und seiner Aufforderung zu dem, was sie dauerhaft durchhalten können."
+   ],
+   "backSentences": [
+    "The recommendation to fast on these three days.",
+    "The recommendation to keep up the fasting of the white days constantly, at home as well as on journeys.",
+    "The explanation of the gentleness of the Prophet ﷺ toward his community, his guidance to what benefits them, and his urging to what they can keep up permanently."
+   ],
+   "backTranslation": "The recommendation to fast on these three days. The recommendation to keep up the fasting of the white days constantly, at home as well as on journeys. The explanation of the gentleness of the Prophet ﷺ toward his community, his guidance to what benefits them, and his urging to what they can keep up permanently.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "In diesem Hadith wird erklärt, dass unter den schönsten Namen Allahs 99 Namen sind, für den, der sie bewahrt, an sie glaubt und nach ihrer Bedeutung handelt, soweit sie nicht Ihm, dem Gepriesenen, vorbehalten ist, ihm gehört das Paradies; und es ist erlaubt, bei jedem von ihnen zu schwören, und der Schwur wird durch sie gültig. Der Eid, für den eine Sühneleistung (Kaffāra) fällig wird, wenn man ihn bricht, ist der Eid bei Allah, dem Erhabenen, und beim Allerbarmer, dem Barmherzigen, oder bei einer Eigenschaft von Seinen Eigenschaften, dem Erhabenen;",
+    "wie das Antlitz Allahs, des Erhabenen, Seine Größe, Seine Erhabenheit und Seine Macht."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "In diesem Hadith wird erklärt, dass unter den schönsten Namen Allahs 99 Namen sind, für den, der sie bewahrt, an sie glaubt und nach ihrer Bedeutung handelt, soweit sie nicht Ihm, dem Gepriesenen, vorbehalten ist, ihm gehört das Paradies; und es ist erlaubt, bei jedem von ihnen zu schwören, und der Schwur wird durch sie gültig. Der Eid, für den eine Sühneleistung (Kaffāra) fällig wird, wenn man ihn bricht, ist der Eid bei Allah, dem Erhabenen, und beim Allerbarmer, dem Barmherzigen, oder bei einer Eigenschaft von Seinen Eigenschaften, dem Erhabenen; wie das Antlitz Allahs, des Erhabenen, Seine Größe, Seine Erhabenheit und Seine Macht.",
+   "backSentences": [
+    "In this hadith it is explained that among the most beautiful names of Allah there are 99 names, for whoever preserves them, believes in them and acts according to their meaning, as far as it is not reserved for Him, the Glorified, Paradise is his; and it is permitted to swear by any one of them, and the oath becomes valid through them. The oath for which an expiation (kaffara) becomes due when one breaks it is the oath by Allah, the Exalted, and by the All-Merciful, the Merciful, or by an attribute of His attributes, the Exalted;",
+    "like the countenance of Allah, the Exalted, His greatness, His majesty and His might."
+   ],
+   "backTranslation": "In this hadith it is explained that among the most beautiful names of Allah there are 99 names, for whoever preserves them, believes in them and acts according to their meaning, as far as it is not reserved for Him, the Glorified, Paradise is his; and it is permitted to swear by any one of them, and the oath becomes valid through them. The oath for which an expiation (kaffara) becomes due when one breaks it is the oath by Allah, the Exalted, and by the All-Merciful, the Merciful, or by an attribute of His attributes, the Exalted; like the countenance of Allah, the Exalted, His greatness, His majesty and His might.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Der Eid bei Allah, dem Erhabenen, ist mit den schönsten Namen Allahs gültig, wie dem Allerbarmer, dem Barmherzigen und dem Lebendigen und anderen, in Übereinstimmung.",
+    "Der Hadith enthält in Übereinstimmung keine Beschränkung der Namen Allahs, des Erhabenen, darauf; gemeint ist vielmehr, dass für diese neunundneunzig Namen gilt: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Darin liegt die Größe Allahs, des Erhabenen, denn die Vielzahl der Namen weist auf die Größe dessen hin, der benannt wird.",
+    "Darin liegt die Ermutigung, sich beim Erlernen der schönsten Namen zu bemühen;",
+    "denn sie blieben unbestimmt.",
+    "Zum Erfassen (iḥṣāʾ) der schönsten Namen gehört das Bittgebet mit ihnen."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Der Eid bei Allah, dem Erhabenen, ist mit den schönsten Namen Allahs gültig, wie dem Allerbarmer, dem Barmherzigen und dem Lebendigen und anderen, in Übereinstimmung.",
+    "Der Hadith enthält in Übereinstimmung keine Beschränkung der Namen Allahs, des Erhabenen, darauf; gemeint ist vielmehr, dass für diese neunundneunzig Namen gilt: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Darin liegt die Größe Allahs, des Erhabenen, denn die Vielzahl der Namen weist auf die Größe dessen hin, der benannt wird.",
+    "Darin liegt die Ermutigung, sich beim Erlernen der schönsten Namen zu bemühen; denn sie blieben unbestimmt.",
+    "Zum Erfassen (iḥṣāʾ) der schönsten Namen gehört das Bittgebet mit ihnen."
+   ],
+   "backSentences": [
+    "The oath by Allah, the Exalted, is valid with the most beautiful names of Allah, such as the All-Merciful, the Merciful and the Living and others, by agreement.",
+    "The hadith contains, by agreement, no restriction of the names of Allah, the Exalted, to these; what is meant rather is that for these ninety-nine names it holds: «مَنْ أَحْصاها دخل الجنَّة».",
+    "In it lies the greatness of Allah, the Exalted, for the multitude of names points to the greatness of the one who is named.",
+    "In it lies the encouragement to strive in learning the most beautiful names;",
+    "for they remained unspecified.",
+    "Part of grasping (ihsa') the most beautiful names is the supplication with them."
+   ],
+   "backTranslation": "The oath by Allah, the Exalted, is valid with the most beautiful names of Allah, such as the All-Merciful, the Merciful and the Living and others, by agreement. The hadith contains, by agreement, no restriction of the names of Allah, the Exalted, to these; what is meant rather is that for these ninety-nine names it holds: «مَنْ أَحْصاها دخل الجنَّة». In it lies the greatness of Allah, the Exalted, for the multitude of names points to the greatness of the one who is named. In it lies the encouragement to strive in learning the most beautiful names; for they remained unspecified. Part of grasping (ihsa') the most beautiful names is the supplication with them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
