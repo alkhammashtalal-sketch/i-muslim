@@ -786,15 +786,15 @@
    "sentences": [
     "اور جس جگہ سے بھی آپ، اے نبی، سفر پر نکلیں اور نماز کا ارادہ کریں تو اپنا چہرہ مسجد حرام کی طرف کر لیں۔",
     "اور بے شک آپ کا اس کی طرف رخ کرنا وہی ثابت حق ہے (مِن رَّبِّكَ)۔",
-    "(وَمَا اللَّهُ بِغَافِلٍ عَمَّا)، یعنی اس سے جو تم کرتے ہو، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔"
+    "(وَمَا اللَّهُ بِغَافِلٍ عَمَّا)، یعنی وہ اس سے غافل نہیں جو تم کرتے ہو، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔"
    ],
-   "text": "اور جس جگہ سے بھی آپ، اے نبی، سفر پر نکلیں اور نماز کا ارادہ کریں تو اپنا چہرہ مسجد حرام کی طرف کر لیں۔ اور بے شک آپ کا اس کی طرف رخ کرنا وہی ثابت حق ہے (مِن رَّبِّكَ)۔ (وَمَا اللَّهُ بِغَافِلٍ عَمَّا)، یعنی اس سے جو تم کرتے ہو، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔",
+   "text": "اور جس جگہ سے بھی آپ، اے نبی، سفر پر نکلیں اور نماز کا ارادہ کریں تو اپنا چہرہ مسجد حرام کی طرف کر لیں۔ اور بے شک آپ کا اس کی طرف رخ کرنا وہی ثابت حق ہے (مِن رَّبِّكَ)۔ (وَمَا اللَّهُ بِغَافِلٍ عَمَّا)، یعنی وہ اس سے غافل نہیں جو تم کرتے ہو، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔",
    "backSentences": [
     "And from whatever place you, O Prophet, set out travelling and wish to pray, turn your face toward the Sacred Mosque.",
     "And indeed your turning toward it is the established truth (min rabbika).",
-    "(wama Allahu bighafilin 'amma), meaning of what you do, and He will soon recompense you for that."
+    "(wama Allahu bighafilin 'amma), meaning He is not unaware of what you do, and He will soon recompense you for that."
    ],
-   "backTranslation": "And from whatever place you, O Prophet, set out travelling and wish to pray, turn your face toward the Sacred Mosque. And indeed your turning toward it is the established truth (min rabbika). (wama Allahu bighafilin 'amma), meaning of what you do, and He will soon recompense you for that.",
+   "backTranslation": "And from whatever place you, O Prophet, set out travelling and wish to pray, turn your face toward the Sacred Mosque. And indeed your turning toward it is the established truth (min rabbika). (wama Allahu bighafilin 'amma), meaning He is not unaware of what you do, and He will soon recompense you for that.",
    "glossaryTerms": [
     "m.nabi",
     "m.salah"
@@ -854,6 +854,7 @@
    ],
    "backTranslation": "One of the attributes of these patient ones is that when something they dislike befalls them they say: We are servants owned by Allah, managed by His command and disposal, He does with us what He wills, and to Him we are returning through death, then through being brought back to life for reckoning and recompense.",
    "glossaryTerms": [
+    "m.allah",
     "m.bath",
     "m.hisab"
    ],
@@ -1645,15 +1646,16 @@
    "ar": "يا مريم داومي على الطاعة لربك، وقومي في خشوع وتواضع، واسجدي واركعي مع الراكعين؛ شكرًا لله على ما أولاكِ من نعمه.",
    "sentences": [
     "اے مریم، اپنے رب کی اطاعت پر مداومت کرو، اور عاجزی اور انکساری کے ساتھ قیام کرو، اور سجدہ کرو اور رکوع کرنے والوں کے ساتھ رکوع کرو؛",
-    "اس لیے کہ تم پر اس کی جو نعمتیں ہیں ان کا شکر ادا ہو۔"
+    "اللہ کا شکر ادا کرنے کے لیے ان نعمتوں پر جو اس نے تمہیں عطا کیں۔"
    ],
-   "text": "اے مریم، اپنے رب کی اطاعت پر مداومت کرو، اور عاجزی اور انکساری کے ساتھ قیام کرو، اور سجدہ کرو اور رکوع کرنے والوں کے ساتھ رکوع کرو؛ اس لیے کہ تم پر اس کی جو نعمتیں ہیں ان کا شکر ادا ہو۔",
+   "text": "اے مریم، اپنے رب کی اطاعت پر مداومت کرو، اور عاجزی اور انکساری کے ساتھ قیام کرو، اور سجدہ کرو اور رکوع کرنے والوں کے ساتھ رکوع کرو؛ اللہ کا شکر ادا کرنے کے لیے ان نعمتوں پر جو اس نے تمہیں عطا کیں۔",
    "backSentences": [
     "O Maryam, persist in obedience to your Lord, and stand in humility and lowliness, and prostrate and bow with those who bow;",
-    "so that thanks is given to Allah for the blessings He has bestowed upon you."
+    "in thanks to Allah for the blessings He bestowed upon you."
    ],
-   "backTranslation": "O Maryam, persist in obedience to your Lord, and stand in humility and lowliness, and prostrate and bow with those who bow; so that thanks is given to Allah for the blessings He has bestowed upon you.",
+   "backTranslation": "O Maryam, persist in obedience to your Lord, and stand in humility and lowliness, and prostrate and bow with those who bow; in thanks to Allah for the blessings He bestowed upon you.",
    "glossaryTerms": [
+    "m.allah",
     "m.rabb"
    ],
    "mark": "machine",
@@ -3303,7 +3305,9 @@
     "And to Allah belongs the dominion over whatever is in this universe of beings, and He, glorified be He, suffices as one who oversees the affairs of His creation and guards them."
    ],
    "backTranslation": "And to Allah belongs the dominion over whatever is in this universe of beings, and He, glorified be He, suffices as one who oversees the affairs of His creation and guards them.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -4005,7 +4009,9 @@
     "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa), that is, He, glorified be He, is able to do all things, nothing makes Him helpless."
    ],
    "backTranslation": "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa), that is, He, glorified be He, is able to do all things, nothing makes Him helpless.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "partialQuotes": [
     {
      "ref": "5:120",
@@ -4099,7 +4105,9 @@
     "And to Allah belongs the ownership of everything in the heavens and the earth, whether still or moving, hidden or manifest, all are His servants and His creation, and under His overpowering, disposal and management, and He is the Hearer of His servants' words, the Knower of their movements and secrets."
    ],
    "backTranslation": "And to Allah belongs the ownership of everything in the heavens and the earth, whether still or moving, hidden or manifest, all are His servants and His creation, and under His overpowering, disposal and management, and He is the Hearer of His servants' words, the Knower of their movements and secrets.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -4522,6 +4530,7 @@
    "text": "اے رسول، ان سے کہہ دیجیے: تو اللہ جل و علا ہی کے لیے وہ قطعی حجت ہے جس سے تمہارے گمان کٹ جاتے ہیں، پس اگر وہ چاہتا تو تم سب کو سیدھے راستے کی توفیق دے دیتا۔",
    "backTranslation": "Say to them, O Messenger: To Allah, mighty and majestic, belongs the conclusive argument by which your conjectures are cut off, so had He willed He would have granted all of you success to the path of uprightness.",
    "glossaryTerms": [
+    "m.allah",
     "m.rasul"
    ]
   },
@@ -4647,6 +4656,7 @@
    "text": "ابلیس نے اللہ جل و علا سے، جب وہ اس کی رحمت سے مایوس ہو گیا، کہا: مجھے لوگوں کے اٹھائے جانے کے دن تک مہلت دے؛ اور یہ اس لیے کہ میں اولاد آدم میں سے جس پر قادر ہوں اسے گمراہ کر سکوں۔",
    "backTranslation": "Iblis said to Allah, mighty and majestic, when he despaired of His mercy: Grant me respite until the day of the resurrection; and that is so that I may be able to lead astray whomever of the children of Adam I am able to.",
    "glossaryTerms": [
+    "m.allah",
     "m.bath"
    ]
   },
@@ -6734,6 +6744,7 @@
    ],
    "backTranslation": "And ask your Lord for forgiveness of your sins, then return to obeying Him and persist in it. My Lord is surely Merciful and abounding in affection and love for whoever repents to Him and turns back, He has mercy on him and accepts his repentance. And in the verse is the affirmation of the attribute of mercy and affection for Allah the Exalted, as befits that Pure One.",
    "glossaryTerms": [
+    "m.allah",
     "m.rabb"
    ],
    "mark": "machine",
@@ -6915,6 +6926,7 @@
    ],
    "backTranslation": "And to Allah, the Pure and Exalted, belongs the knowledge of everything that is hidden, (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, on the Day of Resurrection it will be returned, so worship Him, O Prophet, and entrust your affair to Him; your Lord is not unaware of what you do of good and evil, and He will repay each according to his deeds.",
    "glossaryTerms": [
+    "m.allah",
     "m.nabi",
     "m.qiyamah",
     "m.rabb"
@@ -8515,7 +8527,9 @@
     "And He mentioned them specifically after the general mention because of their merit, honour and abundant worship."
    ],
    "backTranslation": "And to Allah alone prostrates each one (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), that is, they prostrate to Allah and are not arrogant toward worshipping Him. And He mentioned them specifically after the general mention because of their merit, honour and abundant worship.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "termExceptions": {
     "m.malaikah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
    },
@@ -8619,6 +8633,7 @@
    ],
    "backTranslation": "And the polytheists showed submission and humility to Allah on the Day of Resurrection, and the lies they used to invent vanished from them, namely that their deities would intercede for them.",
    "glossaryTerms": [
+    "m.allah",
     "m.mushrikun",
     "m.qiyamah"
    ],
@@ -9267,6 +9282,7 @@
    ],
    "backTranslation": "And say, O Messenger: all praise is for Allah, to whom belong perfection and praise, who is free of child and partner in His divinity, and that Pure One has no helper from among His creation, for He is Self-sufficient and Strong while they are the poor and needy toward Him; and glorify Him with complete glorification by praising Him and worshipping Him alone, who has no partner, and devoting all religion purely to Him.",
    "glossaryTerms": [
+    "m.allah",
     "m.rasul"
    ],
    "mark": "machine",
@@ -10106,6 +10122,7 @@
    ],
    "backTranslation": "We called Musa from the right side of Mount Tur \"Sinai\", with respect to Musa, and We brought him near, honouring him by Our private conversation with him. And in this is the affirmation of the attribute of speech for Allah, the Exalted, as befits His majesty and perfection.",
    "glossaryTerms": [
+    "m.allah",
     "m.musa"
    ],
    "mark": "machine",
@@ -10960,6 +10977,7 @@
    ],
    "backTranslation": "That was when We inspired your mother: place your son Musa after his birth in the chest, then cast him into the Nile; the Nile will throw him onto the bank, and Pharaoh, My enemy and his enemy, will take him. And I cast love from Me upon you, so you became beloved among the servants, and so that you be raised under My eye and in My protection. And in the verse is the affirmation of the attribute of the eye for Allah, glorified and exalted, as befits His majesty and perfection.",
    "glossaryTerms": [
+    "m.allah",
     "m.firawn",
     "m.musa"
    ],
@@ -11764,6 +11782,7 @@
    ],
    "backTranslation": "We made Ibrahim, Ishaq and Yaqub models for people who call them to His worship and obedience by Allah the Exalted's permission, and We revealed to them the doing of good deeds, acting by the laws of the prophets, establishing prayer properly and giving zakah; so they did so and were submissive and obedient to Allah alone and none other.",
    "glossaryTerms": [
+    "m.allah",
     "m.ibrahim",
     "m.nabi",
     "m.salah",
@@ -12814,6 +12833,7 @@
    ],
    "backTranslation": "And those who make worship sincere for Allah alone and do not associate anyone else with Him.",
    "glossaryTerms": [
+    "m.allah",
     "m.ibadah"
    ],
    "mark": "machine",
@@ -12949,6 +12969,7 @@
    ],
    "backTranslation": "They will surely admit that it belongs to Allah, He is its Creator and Owner; say to them: is there not in that a reminder for you that He is able to raise and resurrect?",
    "glossaryTerms": [
+    "m.allah",
     "m.bath"
    ],
    "mark": "machine",
@@ -16807,6 +16828,7 @@
    ],
    "backTranslation": "And remember, O Messenger, Ibrahim, peace be upon him, when he called his people: make worship sincere for Allah alone, and fear His displeasure by performing His obligations and avoiding His disobediences, (dhalikum khayrun lakum in kuntum ta'lamuna) what is better for you from what is bad for you.",
    "glossaryTerms": [
+    "m.allah",
     "m.as",
     "m.ibadah",
     "m.ibrahim",
@@ -19605,6 +19627,7 @@
    ],
    "backTranslation": "So ask your people, O Messenger: how did they assign to Allah daughters whom they dislike, and to themselves sons whom they want?",
    "glossaryTerms": [
+    "m.allah",
     "m.rasul"
    ],
    "mark": "machine",
@@ -19689,7 +19712,9 @@
     "O people, how evil is your judgment that Allah should have daughters and you sons, while you do not accept daughters for yourselves."
    ],
    "backTranslation": "O people, how evil is your judgment that Allah should have daughters and you sons, while you do not accept daughters for yourselves.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -20765,6 +20790,7 @@
    ],
    "backTranslation": "And the believers said: all praise is for Allah who made true for us His promise that He made to us on the tongues of His messengers, and made us inherit the land of Paradise, we settle in it wherever we wish; so excellent is the reward of the doers of good who strove in obeying their Lord.",
    "glossaryTerms": [
+    "m.allah",
     "m.jannah",
     "m.muminun",
     "m.rabb"
@@ -21128,6 +21154,7 @@
    ],
    "backTranslation": "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels who are with your Lord are not arrogant about that, but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary.",
    "glossaryTerms": [
+    "m.allah",
     "m.malaikah",
     "m.mushrikun",
     "m.rabb"
@@ -21182,7 +21209,9 @@
     "To Allah alone belongs (ma fi s-samawati wama fi l-'ardi wahuwa l-'aliyyu) in His essence, His station and His overpowering, the Great, to whom belong greatness and grandeur."
    ],
    "backTranslation": "To Allah alone belongs (ma fi s-samawati wama fi l-'ardi wahuwa l-'aliyyu) in His essence, His station and His overpowering, the Great, to whom belong greatness and grandeur.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -21746,6 +21775,7 @@
    ],
    "backTranslation": "Those who believed in Our signs and acted on what their messengers brought them, and were obedient to Allah, Lord of the worlds, with their hearts and their limbs, it will be said to them: enter Paradise, you and your believing companions; you will be given bliss and you will be made glad.",
    "glossaryTerms": [
+    "m.allah",
     "m.jannah",
     "m.muminun"
    ],
@@ -22485,7 +22515,9 @@
     "So all praise belongs to Allah alone, the Glorified, the Exalted, for His countless blessings upon His creation, the Lord of the heavens and the earth, their Creator and the One who manages them, the Lord of all creatures."
    ],
    "backTranslation": "So all praise belongs to Allah alone, the Glorified, the Exalted, for His countless blessings upon His creation, the Lord of the heavens and the earth, their Creator and the One who manages them, the Lord of all creatures.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.allah"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -23670,6 +23702,7 @@
    ],
    "backTranslation": "Have you considered, O polytheists, these gods that you worship: al-Lat and al-'Uzza, \"And Manat, the third - the other one?\" [53:20, in the Sahih International translation]; have they benefited or harmed, so that they should be partners to Allah?",
    "glossaryTerms": [
+    "m.allah",
     "m.mushrikun"
    ],
    "mark": "machine",
@@ -24184,6 +24217,7 @@
    ],
    "backTranslation": "Do you then wonder at this Quran, O polytheists, that it should be true, and laugh at it in ridicule and mockery, and not weep in fear of its threat, while you are heedless, turning away from it? So prostrate to Allah, devote worship sincerely to Him alone, and submit your affairs to Him.",
    "glossaryTerms": [
+    "m.allah",
     "m.ibadah",
     "m.mushrikun",
     "m.quran"
@@ -24207,6 +24241,7 @@
    ],
    "backTranslation": "Do you then wonder at this Quran, O polytheists, that it should be true, and laugh at it in ridicule and mockery, and not weep in fear of its threat, while you are heedless, turning away from it? So prostrate to Allah, devote worship sincerely to Him alone, and submit your affairs to Him.",
    "glossaryTerms": [
+    "m.allah",
     "m.ibadah",
     "m.mushrikun",
     "m.quran"
@@ -24251,6 +24286,7 @@
    ],
    "backTranslation": "And We carried Nuh and those with him on a ship of planks and nails with which it was fastened, sailing in Our sight and protection; and We drowned the deniers; as a recompense for their disbelief and as help for Nuh, peace be upon him. In this is evidence affirming the attribute of the two Eyes for Allah, glorified and exalted is He, as befits Him.",
    "glossaryTerms": [
+    "m.allah",
     "m.as"
    ],
    "mark": "machine",
@@ -24633,6 +24669,7 @@
    ],
    "backTranslation": "Everyone of the creation on the face of the earth will perish, and there remains the Face of your Lord, Owner of greatness, majesty, bounty and generosity. In the ayah is the affirmation of the attribute of the Face for Allah the Exalted as befits Him, glorified is He, without likening and without describing modality.",
    "glossaryTerms": [
+    "m.allah",
     "m.rabb"
    ],
    "mark": "machine",
@@ -24654,6 +24691,7 @@
    ],
    "backTranslation": "Everyone of the creation on the face of the earth will perish, and there remains the Face of your Lord, Owner of greatness, majesty, bounty and generosity. In the ayah is the affirmation of the attribute of the Face for Allah the Exalted as befits Him, glorified is He, without likening and without describing modality.",
    "glossaryTerms": [
+    "m.allah",
     "m.rabb"
    ],
    "mark": "machine",
@@ -26938,6 +26976,7 @@
    ],
    "backTranslation": "Shall We make those who bow to Allah in obedience like the disbelievers? What has happened to you, how do you make this unjust judgement, making both equal in reward?",
    "glossaryTerms": [
+    "m.allah",
     "m.kuffar"
    ],
    "mark": "machine",
@@ -28354,6 +28393,7 @@
    ],
    "backTranslation": "So the disbeliever neither believed in the Messenger and the Quran, nor performed the obligatory prayers for Allah the Exalted, but denied the Quran and turned from faith, then went off to his family strutting and swaggering in his walk. Destruction for you, then destruction; then destruction for you, then destruction.",
    "glossaryTerms": [
+    "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul",
@@ -29917,6 +29957,7 @@
    ],
    "backTranslation": "And what makes you know the greatness of the Day of Reckoning; then what makes you know the greatness of the Day of Reckoning? On the Day of Reckoning no one can benefit anyone, and the matter that Day belongs to Allah alone, whom no victor overcomes, no subduer subdues, and no one contends with.",
    "glossaryTerms": [
+    "m.allah",
     "m.hisab"
    ],
    "mark": "machine",
