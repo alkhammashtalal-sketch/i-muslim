@@ -1750,6 +1750,172 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:82",
+   "ar": "ويثبِّت الله الحق الذي جئتكم به من عنده فيُعليه على باطلكم بكلماته وأمره، ولو كره المجرمون أصحاب المعاصي مِن آل فرعون.",
+   "sentences": [
+    "E Allah consolida a verdade que vos trouxe da parte d'Ele, elevando-a sobre a vossa falsidade, pelas Suas palavras e pela Sua ordem, ainda que o detestem os criminosos, os desobedientes, de entre a gente de Faraó."
+   ],
+   "text": "E Allah consolida a verdade que vos trouxe da parte d'Ele, elevando-a sobre a vossa falsidade, pelas Suas palavras e pela Sua ordem, ainda que o detestem os criminosos, os desobedientes, de entre a gente de Faraó.",
+   "backSentences": [
+    "And Allah consolidates the truth that I brought you from Him, raising it above your falsehood, by His words and by His command, even if the criminals, the disobedient ones, from among the people of Pharaoh detest it."
+   ],
+   "backTranslation": "And Allah consolidates the truth that I brought you from Him, raising it above your falsehood, by His words and by His command, even if the criminals, the disobedient ones, from among the people of Pharaoh detest it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:83",
+   "ar": "فما آمن لموسى عليه السلام مع ما أتاهم به من الحجج والأدلة إلا ذرية من قومه من بني إسرائيل، وهم خائفون من فرعون وملئه أن يفتنوهم بالعذاب، فيصدُّوهم عن دينهم، وإن فرعون لَجبار مستكبر في الأرض، وإنه لمن المتجاوزين الحد في الكفر والفساد.",
+   "sentences": [
+    "Então, não creu em Moisés – que a paz esteja com ele – apesar das provas e dos argumentos que lhes trouxe, senão uma descendência do seu povo, dos filhos de Israel, e eles temiam Faraó e os seus nobres, que os submetessem à tentação com o castigo e os afastassem da sua religião; e por certo Faraó era um tirano arrogante na terra, e era dos que excedem o limite na descrença e na corrupção."
+   ],
+   "text": "Então, não creu em Moisés – que a paz esteja com ele – apesar das provas e dos argumentos que lhes trouxe, senão uma descendência do seu povo, dos filhos de Israel, e eles temiam Faraó e os seus nobres, que os submetessem à tentação com o castigo e os afastassem da sua religião; e por certo Faraó era um tirano arrogante na terra, e era dos que excedem o limite na descrença e na corrupção.",
+   "backSentences": [
+    "Then, none believed in Moses – may peace be upon him – despite the proofs and the arguments he brought them, except a descendance of his people, of the children of Israel, and they feared Pharaoh and his nobles, that they would subject them to temptation with punishment and turn them away from their religion; and surely Pharaoh was an arrogant tyrant on the earth, and was among those who exceed the limit in disbelief and in corruption."
+   ],
+   "backTranslation": "Then, none believed in Moses – may peace be upon him – despite the proofs and the arguments he brought them, except a descendance of his people, of the children of Israel, and they feared Pharaoh and his nobles, that they would subject them to temptation with punishment and turn them away from their religion; and surely Pharaoh was an arrogant tyrant on the earth, and was among those who exceed the limit in disbelief and in corruption.",
+   "glossaryTerms": [
+    "m.as",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:84",
+   "ar": "وقال موسى: يا قومي إن صدقتم بالله -جلَّ وعلا- وامتثلتم شرعه فثقوا به، وسلِّموا لأمره، وعلى الله توكلوا إن كنتم مذعنين له بالطاعة.",
+   "sentences": [
+    "E Moisés disse: Ó meu povo, se acreditais em Allah – exaltado e sublime seja Ele – e vos conformais com a Sua lei, então confiai n'Ele e submetei-vos à Sua ordem, e em Allah depositai a vossa confiança, se sois submissos a Ele em obediência."
+   ],
+   "text": "E Moisés disse: Ó meu povo, se acreditais em Allah – exaltado e sublime seja Ele – e vos conformais com a Sua lei, então confiai n'Ele e submetei-vos à Sua ordem, e em Allah depositai a vossa confiança, se sois submissos a Ele em obediência.",
+   "backSentences": [
+    "And Moses said: O my people, if you believe in Allah – exalted and sublime be He – and conform to His law, then trust in Him and submit to His command, and in Allah place your trust, if you are submissive to Him in obedience."
+   ],
+   "backTranslation": "And Moses said: O my people, if you believe in Allah – exalted and sublime be He – and conform to His law, then trust in Him and submit to His command, and in Allah place your trust, if you are submissive to Him in obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:86",
+   "ar": "ونجِّنا برحمتك من القوم الكافرين فرعون وملئه؛ لأنهم كانوا يأخذونهم بالأعمال الشاقة.",
+   "sentences": [
+    "E salva-nos, com Tua misericórdia, do povo renegador da Fé [10:86, tradução do significado, Nasr] – Faraó e os seus nobres;",
+    "porque eles os submetiam a trabalhos penosos."
+   ],
+   "text": "E salva-nos, com Tua misericórdia, do povo renegador da Fé [10:86, tradução do significado, Nasr] – Faraó e os seus nobres; porque eles os submetiam a trabalhos penosos.",
+   "backSentences": [
+    "And save us by Your mercy from the disbelieving people [10:86, in the Sahih International translation] – Pharaoh and his nobles;",
+    "because they subjected them to hard labours."
+   ],
+   "backTranslation": "And save us by Your mercy from the disbelieving people [10:86, in the Sahih International translation] – Pharaoh and his nobles; because they subjected them to hard labours.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "termExceptions": {
+    "m.kuffar": "inside the human translation of the whole ayah (Nasr), kept byte for byte (decision 47), not translated by us"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "10:86",
+     "sura": 10,
+     "aya": 86,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E salva-nos, com Tua misericórdia, do povo renegador da Fé"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:87",
+   "ar": "وأوحينا إلى موسى وأخيه هارون أن اتخذا لقومكما بيوتًا في \"مصر\" تكون مساكن وملاجئ تعتصمون بها، واجعلوا بيوتكم أماكن تصلُّون فيها عند الخوف، وأدُّوا الصلاة المفروضة في أوقاتها. وبشِّر المؤمنين المطيعين لله بالنصر المؤزر، والثواب الجزيل منه سبحانه وتعالى.",
+   "sentences": [
+    "E inspirámos a Moisés e a seu irmão Aarão: Tomai para o vosso povo casas no \"Egito\", que sejam moradas e refúgios a que vos abrigueis, e fazei das vossas casas lugares onde orais em tempo de medo, e cumpri a oração prescrita nos seus tempos.",
+    "E anuncia as boas-novas aos crentes obedientes a Allah, com uma vitória poderosa e a recompensa abundante da parte d'Ele, glorificado e exaltado seja."
+   ],
+   "text": "E inspirámos a Moisés e a seu irmão Aarão: Tomai para o vosso povo casas no \"Egito\", que sejam moradas e refúgios a que vos abrigueis, e fazei das vossas casas lugares onde orais em tempo de medo, e cumpri a oração prescrita nos seus tempos. E anuncia as boas-novas aos crentes obedientes a Allah, com uma vitória poderosa e a recompensa abundante da parte d'Ele, glorificado e exaltado seja.",
+   "backSentences": [
+    "And We inspired Moses and his brother Aaron: Take for your people houses in \"Egypt\", which may be dwellings and refuges in which you shelter, and make of your houses places where you pray in time of fear, and perform the prescribed prayer in its times.",
+    "And announce the good tidings to the believers obedient to Allah, with a mighty victory and the abundant reward from Him, glorified and exalted be He."
+   ],
+   "backTranslation": "And We inspired Moses and his brother Aaron: Take for your people houses in \"Egypt\", which may be dwellings and refuges in which you shelter, and make of your houses places where you pray in time of fear, and perform the prescribed prayer in its times. And announce the good tidings to the believers obedient to Allah, with a mighty victory and the abundant reward from Him, glorified and exalted be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.musa",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:88",
+   "ar": "وقال موسى: ربنا إنك أعطيت فرعون وأشراف قومه زينة من متاع الدنيا؛ فلم يشكروا لك، وإنما استعانوا بها على الإضلال عن سبيلك، ربنا اطمس على أموالهم، فلا ينتفعوا بها، واختم على قلوبهم حتى لا تنشرح للإيمان، فلا يؤمنوا حتى يروا العذاب الشديد الموجع.",
+   "sentences": [
+    "E Moisés disse: Senhor nosso, Tu deste a Faraó e aos nobres do seu povo um ornamento dos gozos do mundo;",
+    "então não Te agradeceram, e valeram-se disso apenas para desencaminhar do Teu caminho; Senhor nosso, apaga as suas riquezas, para que não tirem proveito delas, e sela os seus corações, para que não se abram à fé, e assim não creiam até verem o castigo severo e doloroso."
+   ],
+   "text": "E Moisés disse: Senhor nosso, Tu deste a Faraó e aos nobres do seu povo um ornamento dos gozos do mundo; então não Te agradeceram, e valeram-se disso apenas para desencaminhar do Teu caminho; Senhor nosso, apaga as suas riquezas, para que não tirem proveito delas, e sela os seus corações, para que não se abram à fé, e assim não creiam até verem o castigo severo e doloroso.",
+   "backSentences": [
+    "And Moses said: Our Lord, You gave Pharaoh and the nobles of his people an ornament of the enjoyments of the world;",
+    "then they did not thank You, and they used it only to lead astray from Your way; our Lord, wipe out their riches, so that they do not benefit from them, and seal their hearts, so that they do not open to faith, and so do not believe until they see the severe and painful punishment."
+   ],
+   "backTranslation": "And Moses said: Our Lord, You gave Pharaoh and the nobles of his people an ornament of the enjoyments of the world; then they did not thank You, and they used it only to lead astray from Your way; our Lord, wipe out their riches, so that they do not benefit from them, and seal their hearts, so that they do not open to faith, and so do not believe until they see the severe and painful punishment.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.firawn",
+    "m.iman",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:89",
+   "ar": "قال الله تعالى لهما: قد أجيبت دعوتكما في فرعون وملئه وأموالهم -وكان موسى يدعو، وهارون يؤمِّن على دعائه، فمن هنا نسبت الدعوة إلى الاثنين- فاستقيما على دينكما، واستمرَّا على دعوتكما فرعون وقومه إلى توحيد الله وطاعته، ولا تسلكا طريق مَن لا يعلم حقيقة وعدي ووعيدي.",
+   "sentences": [
+    "Allah, o Exaltado, disse a ambos: Foi atendido o vosso apelo contra Faraó, os seus nobres e as suas riquezas – e Moisés fazia a súplica e Aarão dizia amém à sua súplica, e daí foi atribuído o apelo aos dois – por isso permanecei firmes na vossa religião e continuai o vosso apelo a Faraó e ao seu povo para a unicidade de Allah e a obediência a Ele, e não sigais o caminho de quem não conhece a verdade da Minha promessa e da Minha ameaça."
+   ],
+   "text": "Allah, o Exaltado, disse a ambos: Foi atendido o vosso apelo contra Faraó, os seus nobres e as suas riquezas – e Moisés fazia a súplica e Aarão dizia amém à sua súplica, e daí foi atribuído o apelo aos dois – por isso permanecei firmes na vossa religião e continuai o vosso apelo a Faraó e ao seu povo para a unicidade de Allah e a obediência a Ele, e não sigais o caminho de quem não conhece a verdade da Minha promessa e da Minha ameaça.",
+   "backSentences": [
+    "Allah, the Exalted, said to both of them: Your call has been answered against Pharaoh, his nobles and their riches – and Moses made the supplication and Aaron said amen to his supplication, and from there the call was attributed to the two – therefore remain firm in your religion and continue your call to Pharaoh and his people to the oneness of Allah and obedience to Him, and do not follow the way of the one who does not know the truth of My promise and of My threat."
+   ],
+   "backTranslation": "Allah, the Exalted, said to both of them: Your call has been answered against Pharaoh, his nobles and their riches – and Moses made the supplication and Aaron said amen to his supplication, and from there the call was attributed to the two – therefore remain firm in your religion and continue your call to Pharaoh and his people to the oneness of Allah and obedience to Him, and do not follow the way of the one who does not know the truth of My promise and of My threat.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:107",
    "ar": "وإن يصبك الله -أيها الرسول- بشدة أو بلاء فلا كاشف لذلك إلا هو جلَّ وعلا وإن يُرِدْك برخاء أو نعمة لا يمنعه عنك أحد، يصيب الله عز وجل بالسراء والضراء من يشاء من عباده، وهو الغفور لذنوب مَن تاب، الرحيم بمن آمن به وأطاعه.",
    "sentences": [
