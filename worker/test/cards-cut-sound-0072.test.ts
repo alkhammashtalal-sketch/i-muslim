@@ -6,8 +6,10 @@
 // «زليج» and «إزنيق»: the first card ended «يقول: «مَنْ», and the next, «حَجَّ لِلهِ فَلَمْ يَرْفُثْ…», read as a
 // statement; now «…يقول: «مَنْ حَجَّ لِلهِ» | «فَلَمْ يَرْفُثْ…». For every design (../../web/src/v2/cards/model.ts
 // soundCut, spansOf `sound`, layoutOf): a layout whose cards all end well is kept as it was, so no set gets a card more.
+import fs from 'node:fs'
+import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
-import { draw, load, model } from './cards-harness'
+import { deckOf as setOf, draw, load, model, ROOT } from './cards-harness'
 import { HAS_HADITH, hadithLines, hadithLinesOf } from './hadith-data'
 import type { Deck, Section, Shape, Style } from '../../web/src/v2/cards/model'
 
@@ -50,7 +52,7 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
     for (const w of ['رَجَعَ', 'الصَّلَاةَ', 'prayer', 'نماز']) expect(model.soundCut(`كلمة ${w} كلمة`, `كلمة ${w} `.length), w).toBe(true)
   })
 
-  it.skipIf(!HAS_HADITH)('HadeethEnc 2758 (Arabic and Urdu): no card ends on «مَنْ», the isnad never alone; in «زليج» and «إزنيق» the first card «…يقول: «مَنْ حَجَّ لِلهِ», the next «فَلَمْ يَرْفُثْ…», in two cards as before', async () => {
+  it.skipIf(!HAS_HADITH)('HadeethEnc 2758 (Arabic and Urdu): no card ends on «مَنْ», the isnad never alone; its matn never cut (add-on 0072-add172 §٤), where the first cut ended «…يقول: «مَنْ»', async () => {
     for (const lang of ['ar', 'ur'] as const) {
       const deck = await deckOf('2758', lang)
       const sec = deck.sections.find((s) => s.id === 'hadith')!
@@ -63,26 +65,22 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
           if (!x.fits) continue
           const pieces = x.cards.flat().filter((p) => p.block === block)
           expect(pieces.map((p) => p.text).join('')).toBe(block.text)
-          expect(pieces[0].text.length, `${lang} ${style} ${shape}: the isnad alone`).toBeGreaterThan(lock)
+          // the isnad alone only with the matn whole on the next card (add-on 0072-add172 §٤ step 3)
+          if (pieces[0].text.length <= lock) expect(pieces.slice(1).map((p) => p.text), `${lang} ${style} ${shape}: the isnad alone`).toEqual([block.text.slice(lock)])
           for (const p of ends(x, block)) expect(model.soundCut(block.text, p), `${lang} ${style} ${shape}: …${block.text.slice(p - 24, p)}`).toBe(true)
         }
-      // the review's cards (before-after-*.png): the post of «تشجير», «زليج» and «إزنيق», and «إزنيق»'s story. «تشجير»'s
-      // post, its window clear of the pendant now (decision 75 §4), holds this set no more: drawn in «المخطوطة» (decision 72)
+      // the review's cards (before-after-*.png): the post of «تشجير», «زليج» and «إزنيق», and «إزنيق»'s story, where the
+      // first cut ended «…يقول: «مَنْ». A matn one card holds is not cut (add-on 0072-add172 §٤, decision 83): the
+      // hadith whole on one card (drawn smaller if it must), else its isnad on one and the matn whole on the next
       for (const [style, shape] of [['tashjir', 'post'], ['zellige', 'post'], ['iznik', 'post'], ['iznik', 'story']] as [Style, Shape][]) {
         const m = draw.measureFor(deck, shape, style)
         const x = model.layoutSectionX(sec, m)
         const pieces = x.cards.flat().filter((p) => p.block === block)
-        if (lang === 'ar' && style !== 'tashjir') expect(x.fits, `${style} ${shape}`).toBe(true)
-        if (!x.fits) continue
-        expect(pieces.length).toBe(2)
-        // HadeethEnc's text has no mark inside the matn («… وَلَمْ يَفْسُقْ رَجَعَ …»): the latest word the first card holds
-        // and may end on, the condition's verb and its «لِلهِ» with it
-        expect(plain(pieces[0].text).trim().endsWith('يقول: «من حج لله'), pieces[0].text).toBe(true)
-        expect(plain(pieces[1].text).startsWith('فلم يرفث'), pieces[1].text).toBe(true)
-        // the cut before it ended after «مَنْ», in as many cards
         const was = model.layoutOf(sec, m, false).cards.flat().filter((p) => p.block === block)
-        expect(plain(was[0].text).trim().endsWith('«من')).toBe(true)
-        expect(was.length).toBe(pieces.length)
+        expect(plain(was[0].text).trim().endsWith('«من'), `${lang} ${style} ${shape}`).toBe(true)
+        if (!x.fits) continue
+        if (pieces.length === 2) expect(pieces[1].text).toBe(block.text.slice(lock))
+        else expect(pieces.length).toBe(1)
       }
     }
   }, 300_000)
@@ -144,14 +142,14 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
         for (const shape of SHAPES) {
           const m = draw.measureFor(deck, shape, style)
           const x = model.layoutSectionX(sec, m)
+          const old = model.layoutOf(sec, m, false)
+          if (old.fits && ends(old, block).some((p) => !model.soundCut(block.text, p))) was++
           if (!x.fits) continue
           expect(x.cards.flat().filter((p) => p.block === block).map((p) => p.text).join('')).toBe(block.text)
           for (const p of ends(x, block)) {
             cuts++
             expect(model.soundCut(block.text, p), `${id} ${style} ${shape}: …${block.text.slice(p - 24, p)}`).toBe(true)
           }
-          const old = model.layoutOf(sec, m, false)
-          if (ends(old, block).some((p) => !model.soundCut(block.text, p))) was++
         }
       // each of them was cut badly somewhere before
       expect(was, id).toBeGreaterThan(0)
@@ -180,6 +178,11 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
           const old = model.layoutOf(sec, m, false)
           const now = model.layoutOf(sec, m)
           const texts = (x: typeof old) => x.cards.map((c) => c.map((p) => p.text))
+          // a matn §٤ draws whole (on one card, or after its isnad) is §٤'s; the rest as decision 75 has it
+          const ps = now.cards.flat().filter((p) => p.block === block)
+          const matn = model.isnadEnd(block.text)
+          // and a design that cannot so hold it gives the set to its last resort (decision 83)
+          if (!now.fits || ps.length === 1 || (ps.length === 2 && ps[1].text === block.text.slice(matn))) continue
           if (ends(old, block).every((p) => model.soundCut(block.text, p))) {
             same++
             expect(texts(now), `${r.id} ${style} ${shape}`).toEqual(texts(old))
@@ -190,8 +193,10 @@ describe('a card cut between words ends where it reads, the isnad never alone (d
           }
         }
     }
-    expect(same).toBeGreaterThan(1000)
-    expect(changed).toBeGreaterThan(50)
+    // most of these matns one card holds: add-on 0072-add172 §٤ draws them whole; the rest are cut as decision 75 has it
+    console.log(`cut as before ${same}, cut again ${changed}`)
+    expect(same).toBeGreaterThan(100)
+    expect(changed).toBeGreaterThan(5)
   }, 600_000)
 })
 
@@ -203,3 +208,78 @@ it.skipIf(!HAS_HADITH)('the Urdu set of 2758 in «إزنيق»\'s story: no card
   expect(firsts.length).toBeGreaterThan(0)
   for (const t of firsts) expect(t.startsWith('حَجَّ')).toBe(false)
 }, 300_000)
+
+// The second review of add-on 0072-add171: Urdu cards ended on a word that needs what follows (the spaced «و» of
+// «بوس و کنار», the demonstrative «اس» of «اس دوران»): Urdu's conjunctions, demonstratives, determiners and postpositions.
+describe('Urdu: no card ends on a word that needs what follows (the second review)', () => {
+  it('soundCut: «…جیسے بوس و», «…حج کیا اور اس», and the like', () => {
+    const t1 = 'اس کے مقدمات جیسے بوس و کنار سے پرہیز کیا'
+    expect(model.soundCut(t1, t1.indexOf(' کنار'))).toBe(false)
+    const t2 = 'جس نے اللہ تعالی کے لیے حج کیا اور اس دوران جماع سے پرہیز کیا'
+    expect(model.soundCut(t2, t2.indexOf(' دوران'))).toBe(false)
+    expect(model.soundCut(t2, t2.indexOf(' اس دوران'))).toBe(false) // after «اور»
+    for (const w of ['ان', 'یہ', 'وہ', 'کے', 'کی', 'کا', 'میں', 'سے', 'پر', 'کو', 'اور', 'ہر', 'ایک', 'اپنے']) expect(model.soundCut(`لفظ ${w} لفظ`, `لفظ ${w} `.length), w).toBe(false)
+    for (const w of ['کیا', 'تھا', 'ہے', 'جماع', 'نماز']) if (w !== 'کیا') expect(model.soundCut(`لفظ ${w} لفظ`, `لفظ ${w} `.length), w).toBe(true)
+  })
+
+  it.skipIf(!HAS_HADITH)('2758 in Urdu: every card of the meaning ends where it reads, in «تشجير»\'s snap, «النجمة المملوكية» and «كوفي»', async () => {
+    const deck = await deckOf('2758', 'ur')
+    let n = 0
+    for (const [style, shapes] of [['tashjir', ['snap']], ['mamluk', ['post', 'story']], ['kufic', ['post', 'story']]] as [Style, Shape[]][])
+      for (const shape of shapes) {
+        const m = draw.measureFor(deck, shape, style)
+        for (const sec of deck.sections) {
+          const x = model.layoutSectionX(sec, m)
+          if (!x.fits) continue
+          for (const b of sec.blocks) for (const p of ends(x, b)) {
+            n++
+            expect(model.soundCut(b.text, p), `${style} ${shape} ${sec.id}: …${b.text.slice(p - 24, p)}`).toBe(true)
+          }
+        }
+      }
+    expect(n).toBeGreaterThan(10)
+  }, 300_000)
+})
+
+// Add-on 0072-add172 §٤ (decision 83): a matn one card holds (at the least sizes, 45 px, if it must) is never cut: the whole
+// text on one card in the design chosen at its size, else smaller, else its isnad on one card and the matn whole on the
+// next, else the set in «المخطوطة». HadeethEnc 2758, «إنما الأعمال بالنيات» (66511), Ayat al-Kursi and the saying 35: in
+// the twenty designs, post and story, the design the builder draws the set in, and the matn on one card there.
+describe('a short matn is never cut (add-on 0072-add172 §٤, decision 83)', () => {
+  const FALLBACK: Style[] = ['manuscript', 'paper', 'geometry']
+  async function sets(): Promise<{ name: string; deck: Deck }[]> {
+    const { salafDeck } = await import('../../web/src/v2/cards/decks')
+    const card = (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/salaf-daily.json'), 'utf8')) as { cards: { n: number }[] }).cards.find((c) => c.n === 35)!
+    return [
+      { name: '2758', deck: await deckOf('2758') },
+      { name: '66511', deck: await deckOf('66511') },
+      { name: 'Ayat al-Kursi', deck: setOf('ayah', 'ar') },
+      { name: 'saying 35', deck: salafDeck(card as never, 'ar', 'قول السلف') },
+    ]
+  }
+  it.skipIf(!HAS_HADITH)('each matn on one card in the design the builder draws the set in, in the twenty designs, post and story', async () => {
+    const all = await sets()
+    const drawnIn: Record<string, Record<string, number>> = {}
+    for (const { name, deck } of all)
+      for (const style of model.STYLES)
+        for (const shape of ['post', 'story'] as Shape[]) {
+          const holds = (st: Style) => !model.unfitIn(deck.sections, draw.measureFor(deck, shape, st)).length
+          const st = holds(style) ? style : FALLBACK.find(holds)
+          expect(st, `${name} ${style} ${shape}: no design holds the set`).toBeTruthy()
+          ;(drawnIn[name] ??= {})[st === style ? 'own' : st!] = ((drawnIn[name] ??= {})[st === style ? 'own' : st!] ?? 0) + 1
+          const m = draw.measureFor(deck, shape, st!)
+          for (const sec of deck.sections)
+            for (const b of sec.blocks) {
+              const matnAt = b.kind === 'ayah' ? 0 : b.kind === 'quote' && b.big ? model.isnadEnd(b.text) : -1
+              if (matnAt < 0) continue
+              const pieces = model.layoutSectionX(sec, m).cards.flat().filter((p) => p.block === b)
+              const where = `${name} ${style}→${st} ${shape}`
+              expect(pieces.map((p) => p.text).join(''), where).toBe(b.text)
+              // the whole text on one card, or its isnad alone and the matn whole on the next
+              if (pieces.length === 2) expect(pieces[1].text, where).toBe(b.text.slice(matnAt))
+              else expect(pieces.length, where).toBe(1)
+            }
+        }
+    console.log('drawn in:', JSON.stringify(drawnIn))
+  }, 600_000)
+})

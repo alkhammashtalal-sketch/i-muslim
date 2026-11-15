@@ -269,7 +269,7 @@ test.describe('the illuminated designs in every set', () => {
       await throughBuilder(page, 'ar')
       await measured(page, name, [[label, 1]])
       // Add-on 0072-add111 §1: in every design at every size, a hadith's first card holds its isnad and its matn's
-      // first words, never the isnad alone; the text joined back whole.
+      // first words, never the isnad alone but before its whole matn (add-on 0072-add172 §٤); the text joined back whole.
       const iss = await page.evaluate(async () => {
         const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
         const draw = await load('/src/v2/cards/draw.ts')
@@ -285,7 +285,8 @@ test.describe('the illuminated designs in every set', () => {
                 const pcs = pages.flatMap((pg: any) => (pg.kind === 'body' ? pg.pieces.filter((x: any) => x.block === b) : []))
                 if (!pcs.length) continue
                 if (pcs.map((x: any) => x.text).join('') !== b.text) out.push(`${style} ${shape} ${sec.id}: not whole`)
-                if (pcs[0].text.length <= model.isnadEnd(b.text)) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
+                // the isnad alone only with the whole matn on the next card (add-on 0072-add172 §٤ step 3, decision 83)
+                if (pcs[0].text.length <= model.isnadEnd(b.text) && !(pcs.length === 2 && pcs[1].text === b.text.slice(model.isnadEnd(b.text)))) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
               }
         return out
       })

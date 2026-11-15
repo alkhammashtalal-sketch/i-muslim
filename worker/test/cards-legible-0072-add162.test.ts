@@ -106,7 +106,11 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // 29 (was 30): decision 75 §4 gave it room (its window's tips as near the border as its side lobes, its post's foot
     // over the pendant), and decision 81 takes three back, where its cards could end well only with the isnad alone
     // (10108's story in three languages: «…وسلم: «إِذَا» before; the set drawn in «المخطوطة», decision 72)
-    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 22, goldleaf: 22, tashjir: 29, mamluk: 26, zellige: 39, iznik: 37 }
+    // Add-on 0072-add172 §٤ (decision 83) raises them, as it orders: a matn one card holds (Ayat al-Kursi, 10108's matn,
+    // the longest saying) is never cut, and a design that cannot hold it whole on one card, drawn smaller to the least
+    // sizes or after its isnad, gives the set to «المخطوطة» (or, where «المخطوطة» cannot either, «الورق» or «الهندسة»:
+    // Ayat al-Kursi in the square, 10108 in the post). Before §٤: the six as above, the rest 12 at the most.
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 74, goldleaf: 41, tashjir: 68, mamluk: 60, zellige: 69, iznik: 74, manuscript: 19, kufic: 19, mihrab: 26, desert: 17, oasis: 25 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
   }, 600_000)
 })

@@ -236,8 +236,12 @@ const OPENERS = new Set(
     'لم لن كي لكي قد سوف لكن ليت لعل الا اما ثم او ام بل لا',
     // English
     'a an the and or but nor if whoever whomever whatever whichever wherever whenever who whom whose which that what when where whether while because although though unless until till since as than not of in on at to for from with by about into onto upon over under between among through during before after without within against toward towards like his her its their our your my',
-    // Urdu
-    'اگر جو جس جن جنہوں جنہیں جسے جب جہاں جیسے کیا کون کیوں کیسے کہاں کب کہ اور یا لیکن مگر بلکہ تاکہ چونکہ کیونکہ کا کی کے اے',
+    // Urdu: conditional, relative and interrogative words, conjunctions (the spaced «و» of «بوس و کنار» too), the
+    // demonstratives and determiners that take the noun after them («اس دوران», «یہ بات», «ہر», «ایک», «اپنے»), and the
+    // postpositions and the genitive's «کا/کی/کے», which the next word completes (the review of decision 75: «…جیسے بوس و»,
+    // «…حج کیا اور اس»)
+    'اگر جو جس جن جنہوں جنہیں جسے جب جہاں جیسے کیا کون کیوں کیسے کہاں کب کہ اور و یا لیکن مگر بلکہ تاکہ چونکہ کیونکہ کا کی کے اے',
+    'اس ان اسی انہی یہ وہ یہی وہی ایسے ایسی ایسا ویسے ہر ایک کوئی کسی کچھ اپنے اپنی اپنا میں سے پر کو نے تک',
   ].flatMap((x) => x.split(' ').map((w) => bare(w))),
 )
 /** A word as OPENERS lists it: no quoting mark before it, no Arabic mark, its alif's hamza and its yā's dots as one. */
@@ -440,6 +444,10 @@ export type Measure = {
    *  each of its cards but the last holds this many words at the least. A card of a word or two is no card: the set is
    *  drawn in the design that holds it (the builder's last resort, with its line), decision 72. */
   minWords?: number
+  /** Whether another of the set's last resorts («المخطوطة», «الورق», «الهندسة», add-on 0072-add172 §٤) holds a matn
+   *  whole on one card, at its least sizes if it must: a design that cannot does not hold the section, and the set is
+   *  drawn in the first that does (decision 83). Where none does, the matn is cut inside it in every design. */
+  wholeElsewhere?: (block: Block, text: string, section: Section) => boolean
 }
 
 /** The smallest scale any card's text is drawn at (of its base size): no text is ever drawn under its role's least size
@@ -465,8 +473,8 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
   return got
 }
 
-/** A section's layout, not kept (layoutSectionX keeps it); `sound` false lays it out as before decision 75, for the
- *  tests that compare the two. */
+/** A section's layout, not kept (layoutSectionX keeps it); `sound` false lays it out as before decisions 75, 81 and
+ *  83 (add-on 0072-add172 §٤), for the tests that compare the two. */
 export function layoutOf(section: Section, m: Measure, sound = true): { cards: Piece[][]; fits: boolean } {
   const cards: Piece[][] = []
   let cur: Piece[] = []
@@ -492,13 +500,27 @@ export function layoutOf(section: Section, m: Measure, sound = true): { cards: P
     /** Whether a card holds each unit, drawn smaller if it must. Once one is found that none does, the others are not
      *  tried at every smaller size (add-on 0072-add134). */
     const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
-    let units = cut(false)
+    // A short matn is never cut (add-on 0072-add172 §٤, decision 83): a hadith's or a saying's (a quote in the large face,
+    // after its isnad) or an ayah that one card holds, at the least sizes if it must (45 px), goes whole on one card: the
+    // whole text on one card; else the isnad on one card and the matn whole on the next; else, where «المخطوطة» holds it
+    // so, this design does not hold the section (the set drawn there). Only a matn no card holds is cut inside it, at
+    // its stops (decision 75), the isnad then never alone (add-on 0072-add111 §1, decision 81).
+    const matnAt = block.kind === 'ayah' ? 0 : block.kind === 'quote' && block.big ? isnadEnd(block.text) : -1
+    let whole: string[] | null = null
+    if (sound && fits && matnAt >= 0) {
+      const t = block.text
+      const holds = (x: string, first: boolean) => m.piece(block, x, first, section) <= m.room || m.fits(block, x, first, section)
+      if (holds(t, true)) whole = [t]
+      else if (matnAt > 0 && holds(t.slice(matnAt), false)) whole = [t.slice(0, matnAt), t.slice(matnAt)]
+      else if (m.wholeElsewhere?.(block, t.slice(matnAt), section)) return { cards: [], fits: false }
+    }
+    let units = whole ?? cut(false)
     let speech = false
     let byWords = false
     // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card);
     // a hadith's translation is cut inside its quoted speech first (Block speech), a hadith inside its matn's "…", and
     // any text at the pauses of another script (spansOf `speech`, add-on 0072-add158 §2.3).
-    if (fits && !held(units)) {
+    if (fits && !whole && !held(units)) {
       units = cut(true)
       speech = true
       if (!held(units) && m.words) {
@@ -574,7 +596,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): { cards: P
     // latest word it may end on (decision 81), if a card holds each of its units. Where every card of the first cut ends
     // well, it is kept as it was: no set gets a card more for this. A window design whose cards cannot so end does not
     // hold the section (its set drawn in «المخطوطة», decision 72); the designs it falls back to keep the first cut.
-    if (sound && block.kind !== 'ayah' && runs.slice(0, -1).some(([from, n]) => !soundCut(block.text, units.slice(0, from + n).join('').length))) {
+    if (sound && !whole && block.kind !== 'ayah' && runs.slice(0, -1).some(([from, n]) => !soundCut(block.text, units.slice(0, from + n).join('').length))) {
       const again = cut(speech, byWords, true)
       if (held(again)) {
         units = again

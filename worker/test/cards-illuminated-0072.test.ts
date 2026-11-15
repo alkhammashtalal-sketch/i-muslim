@@ -244,8 +244,11 @@ describe('an ayah longer than the cartouche: cut after a waqf mark, in the art d
   })
   // Add-on 0072-add162 §1: «ورق الذهب»'s body ends above the leaf's lower dark speck (illuminated.ts), so r3's cut in
   // two is asserted for «تذهيب» alone; in «ورق الذهب» the ayah is cut after waqf marks only, joined back letter for letter.
+  // Add-on 0072-add172 §٤ (decision 83): an ayah one card holds, drawn smaller to the least sizes if it must, is never cut;
+  // the cut after waqf marks is for an ayah no card holds (`fits` false here).
   it('goldleaf: Ayat al-Kursi cut after waqf marks only, its parts joined the ayah', () => {
-    const x = layoutSectionX(sec([ayah(KURSI)]), illMeasure('goldleaf'))
+    expect(layoutSectionX(sec([ayah(KURSI)]), illMeasure('goldleaf')).cards.flat().map((p) => p.text)).toEqual([KURSI])
+    const x = layoutSectionX(sec([ayah(KURSI)]), { ...illMeasure('goldleaf'), fits: () => false })
     expect(x.fits).toBe(true)
     const parts = x.cards.flat().map((p) => p.text)
     expect(parts.length).toBeGreaterThanOrEqual(2)
@@ -258,7 +261,9 @@ describe('an ayah longer than the cartouche: cut after a waqf mark, in the art d
   })
   for (const style of ['tadhhib'] as const)
     it(`${style}: Ayat al-Kursi on two cards, cut after «بِإِذْنِهِ ۚ» as in r3; one card in «المخطوطة»’s rule`, () => {
-      const x = layoutSectionX(sec([ayah(KURSI)]), illMeasure(style))
+      // where no card holds it (add-on 0072-add172 §٤: one that holds it, drawn smaller, has it whole)
+      expect(layoutSectionX(sec([ayah(KURSI)]), illMeasure(style)).cards.flat().map((p) => p.text)).toEqual([KURSI])
+      const x = layoutSectionX(sec([ayah(KURSI)]), { ...illMeasure(style), fits: () => false })
       expect(x.fits).toBe(true)
       expect(x.cards).toHaveLength(2)
       const [p1, p2] = x.cards.map((c) => c[0])
@@ -383,7 +388,8 @@ describe('a hadith: its isnad never alone on a card, the matn from the same card
       const pieces = x.cards.flat()
       expect(pieces.map((p) => p.text).join('')).toBe(h.hadeeth)
       const lock = isnadEnd(h.hadeeth)
-      if (lock) expect(pieces[0].text.length, h.hadeeth.slice(0, 80)).toBeGreaterThan(lock)
+      // add-on 0072-add172 §٤ (decision 83): the isnad alone only with the whole matn on the next card
+      if (lock && !(pieces.length === 2 && pieces[1].text === h.hadeeth.slice(lock))) expect(pieces[0].text.length, h.hadeeth.slice(0, 80)).toBeGreaterThan(lock)
     }
     expect(n).toBeGreaterThan(1000)
     // a hadith no card holds is left out of its set, never cut off: under 2% here

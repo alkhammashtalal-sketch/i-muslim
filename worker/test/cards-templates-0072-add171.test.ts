@@ -121,6 +121,23 @@ describe('decision 75: the review\'s fixes', () => {
     expect(draw.wrapText(ctx, src, 1000)).toEqual([src])
     expect(draw.wrapText(ctx, src, 340)).toEqual(['موسوعة الأحاديث النبوية المترجمة', '✦ الإصدار 1.7.0'])
   })
+
+  it('the closing card\'s store line: «App Store» never parts, whatever the width (the second review: «App ✦ «مسلم»» over «Store»)', () => {
+    const ctx = { font: '10px test', direction: 'rtl', measureText: (t: string) => ({ width: [...t].length * 10 }) } as unknown as CanvasRenderingContext2D
+    let wrapped = 0
+    for (const line of ['«مسلم» ✦ App Store', 'Muslim · App Store', '«مسلم» ✦ Google Play', 'Muslim · Google Play'])
+      for (let w = 40; w <= 220; w += 10) {
+        const lines = draw.wrapText(ctx, line, w)
+        expect(lines.join(' ')).toBe(line)
+        if (lines.length > 1) wrapped++
+        for (let i = 0; i + 1 < lines.length; i++) {
+          expect(/(^|\s)App$/.test(lines[i]) && /^Store/.test(lines[i + 1]), `${w}: ${JSON.stringify(lines)}`).toBe(false)
+          expect(/(^|\s)Google$/.test(lines[i]) && /^Play/.test(lines[i + 1]), `${w}: ${JSON.stringify(lines)}`).toBe(false)
+        }
+        for (const l of lines) expect(l.endsWith('App') || l.endsWith('Google') || l.endsWith('✦') || l.endsWith('·'), `${w}: ${JSON.stringify(lines)}`).toBe(false)
+      }
+    expect(wrapped).toBeGreaterThan(10)
+  })
   it('decision 72: the swatch\'s «لا يسع هذه المجموعة» in the 32 languages (the ten beside the cards\' other words, the 22 in their packs)', async () => {
     const { CARDS } = await import('../../web/src/v2/cards/strings')
     expect(CARDS.ar.styleNoFit).toBe('لا يسع هذه المجموعة')

@@ -361,10 +361,16 @@ const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
  *  ✦» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
 const SEPARATOR = /^[✦·•|]$/
 const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
+/** The two words of a store's name never part («App Store», «Google Play»: the second goes with the first; the review of
+ *  decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
+const PAIRS: [RegExp, RegExp][] = [
+  [/^App$/, /^Store\b/],
+  [/^Google$/, /^Play\b/],
+]
 
 /** Lines that fit `width`, breaking between words only; a line break in the text stays one. `cling`: a waqf mark or
  *  the ayah's number never starts a line (the illuminated designs' ayah). A separator never ends a line, a version never
- *  starts one (SEPARATOR, VERSION). */
+ *  starts one (SEPARATOR, VERSION), and a store's name stays whole (PAIRS). */
 export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: number, cling = false): string[] {
   const out: string[] = []
   for (const para of text.split(/\n+/)) {
@@ -373,7 +379,8 @@ export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: num
       .filter(Boolean)
       .reduce<string[]>((ws, w) => {
         const prev = ws[ws.length - 1]
-        if (prev !== undefined && (SEPARATOR.test(prev.slice(prev.lastIndexOf(' ') + 1)) || VERSION.test(w) || (cling && CLINGS.test(w)))) ws[ws.length - 1] = `${prev} ${w}`
+        const last = prev?.slice(prev.lastIndexOf(' ') + 1) ?? ''
+        if (prev !== undefined && (SEPARATOR.test(last) || VERSION.test(w) || PAIRS.some(([a, b]) => a.test(last) && b.test(w)) || (cling && CLINGS.test(w)))) ws[ws.length - 1] = `${prev} ${w}`
         else ws.push(w)
         return ws
       }, [])
@@ -783,6 +790,9 @@ const measures = new WeakMap<Deck, { gen: number; byForm: Map<string, Measure> }
 
 /** The room and the pieces' heights for a design and a size, for ./model.ts layoutDeck. Each piece measured once (by
  *  its block, its text, whether it is the block's first, and its section's heading and tone). */
+/** The designs a set falls back to when its own cannot hold it, in the builder's order (./CardsSheet.tsx FALLBACK). */
+const LAST_RESORT: Style[] = ['manuscript', 'paper', 'geometry']
+
 export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript', opt: CardOpts = DEFAULT_OPTS): Measure {
   let kept = measures.get(deck)
   if (!kept || kept.gen !== fontGen) measures.set(deck, (kept = { gen: fontGen, byForm: new Map() }))
@@ -818,6 +828,14 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     words: true,
     // a window's text card of a word or two is no card (add-on 0072-add171, decision 72)
     minWords: d.text ? 6 : undefined,
+    // a short matn is drawn whole in the set's last resort where this design cannot hold it on one card (add-on 0072-add172
+    // §٤): «المخطوطة», else «الورق» or «الهندسة», the builder's own order (CardsSheet FALLBACK)
+    wholeElsewhere: (block, text, section) =>
+      LAST_RESORT.some((st) => {
+        if (st === style) return false
+        const x = measureFor(deck, shape, st, opt)
+        return x.piece(block, text, false, section) <= x.room || x.fits(block, text, false, section)
+      }),
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
         const h = (dd: Spec) => {
