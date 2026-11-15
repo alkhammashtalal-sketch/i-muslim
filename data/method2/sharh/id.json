@@ -747,7 +747,7 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65532",
    "sentences": [
-    "Aisyah radhiyallahu 'anha berkata: Allah Ta'ala memerintahkan salat «حين فرضها ركعتين ركعتين», dan beliau mengulang kata \"dua rakaat\" untuk menunjukkan keumuman pasangan dua itu bagi setiap salat, «في الحضر والسفر»,",
+    "Aisyah radhiyallahu 'anha berkata: Allah Ta'ala memerintahkan salat «حين فرضها ركعتين ركعتين», dan beliau mengulang kata «ركعتين» untuk menunjukkan keumuman pasangan dua itu bagi setiap salat, «في الحضر والسفر»,",
     "maka salat safar tetap seperti semula, dan jumlah rakaat ditambah pada salat saat mukim ketika beliau ﷺ tiba di Madinah, dan salat Subuh dibiarkan karena panjangnya bacaan di dalamnya, dan dalam sebagian riwayat salat Magrib dikecualikan, karena ia diwajibkan sejak awal tiga rakaat;",
     "karena ia adalah witirnya siang hari."
    ],
@@ -755,13 +755,13 @@
     0,
     1
    ],
-   "text": "Aisyah radhiyallahu 'anha berkata: Allah Ta'ala memerintahkan salat «حين فرضها ركعتين ركعتين», dan beliau mengulang kata \"dua rakaat\" untuk menunjukkan keumuman pasangan dua itu bagi setiap salat, «في الحضر والسفر»,\n\nmaka salat safar tetap seperti semula, dan jumlah rakaat ditambah pada salat saat mukim ketika beliau ﷺ tiba di Madinah, dan salat Subuh dibiarkan karena panjangnya bacaan di dalamnya, dan dalam sebagian riwayat salat Magrib dikecualikan, karena ia diwajibkan sejak awal tiga rakaat; karena ia adalah witirnya siang hari.",
+   "text": "Aisyah radhiyallahu 'anha berkata: Allah Ta'ala memerintahkan salat «حين فرضها ركعتين ركعتين», dan beliau mengulang kata «ركعتين» untuk menunjukkan keumuman pasangan dua itu bagi setiap salat, «في الحضر والسفر»,\n\nmaka salat safar tetap seperti semula, dan jumlah rakaat ditambah pada salat saat mukim ketika beliau ﷺ tiba di Madinah, dan salat Subuh dibiarkan karena panjangnya bacaan di dalamnya, dan dalam sebagian riwayat salat Magrib dikecualikan, karena ia diwajibkan sejak awal tiga rakaat; karena ia adalah witirnya siang hari.",
    "backSentences": [
-    "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the words \"two rakʿahs\" to show the generality of that pairing for every prayer, «في الحضر والسفر»,",
+    "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to show the generality of that pairing for every prayer, «في الحضر والسفر»,",
     "so the travel prayer remained as it was, and the number of rakʿahs was increased in the prayer while resident when he ﷺ arrived in Medina, and the dawn prayer was left because of the length of recitation in it, and in some narrations the sunset prayer is excepted, because it was made obligatory from the beginning as three rakʿahs;",
     "because it is the witr of the daytime."
    ],
-   "backTranslation": "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the words \"two rakʿahs\" to show the generality of that pairing for every prayer, «في الحضر والسفر», so the travel prayer remained as it was, and the number of rakʿahs was increased in the prayer while resident when he ﷺ arrived in Medina, and the dawn prayer was left because of the length of recitation in it, and in some narrations the sunset prayer is excepted, because it was made obligatory from the beginning as three rakʿahs; because it is the witr of the daytime.",
+   "backTranslation": "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to show the generality of that pairing for every prayer, «في الحضر والسفر», so the travel prayer remained as it was, and the number of rakʿahs was increased in the prayer while resident when he ﷺ arrived in Medina, and the dawn prayer was left because of the length of recitation in it, and in some narrations the sunset prayer is excepted, because it was made obligatory from the beginning as three rakʿahs; because it is the witr of the daytime.",
    "glossaryTerms": [
     "s.allah",
     "s.ra",
@@ -771,6 +771,7 @@
    ],
    "keptArabic": [
     "حين فرضها ركعتين ركعتين",
+    "ركعتين",
     "في الحضر والسفر"
    ],
    "keptMore": [
@@ -781,6 +782,10 @@
     {
      "ar": "في الحضر والسفر",
      "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
     }
    ],
    "mark": "machine",

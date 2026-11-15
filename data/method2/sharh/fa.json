@@ -1,0 +1,1004 @@
+{
+ "lang": "fa",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Persian by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Persian has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 413,
+  "rows": 826
+ },
+ "rows": [
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "مهاجر بن قنفذ نزد پیامبر ﷺ آمد در حالی که ایشان ادرار می‌کردند، مهاجر بر ایشان سلام کرد، اما پیامبر ﷺ جواب سلام آن مرد را ندادند؛ سپس پس از آنکه پیامبر ﷺ فارغ شدند، وضو گرفتند و از ندادن پاسخ عذرخواهی کردند: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»؛ و پیامبر ﷺ پاسخ را تا هنگام پاک شدن به تأخیر انداختند؛",
+    "برای بزرگداشت نام الله تعالی؛ و این نشان می‌دهد که هنگام قضای حاجت الله یاد نمی‌شود، هرچند واجب باشد مانند پاسخ سلام، و سلام‌کننده در آن حال سزاوار پاسخ نیست؛ و در آن این نکته نیز هست که شایسته است کسی که در آن حال بر او سلام شده است پاسخ را وانهد تا وضو بگیرد یا تیمم کند، سپس پاسخ دهد؛ و احتمال دارد این منع حتی در صورت بیم از دست رفتن سلام‌کننده نیز باشد."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "مهاجر بن قنفذ نزد پیامبر ﷺ آمد در حالی که ایشان ادرار می‌کردند، مهاجر بر ایشان سلام کرد، اما پیامبر ﷺ جواب سلام آن مرد را ندادند؛ سپس پس از آنکه پیامبر ﷺ فارغ شدند، وضو گرفتند و از ندادن پاسخ عذرخواهی کردند: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»؛ و پیامبر ﷺ پاسخ را تا هنگام پاک شدن به تأخیر انداختند؛ برای بزرگداشت نام الله تعالی؛ و این نشان می‌دهد که هنگام قضای حاجت الله یاد نمی‌شود، هرچند واجب باشد مانند پاسخ سلام، و سلام‌کننده در آن حال سزاوار پاسخ نیست؛ و در آن این نکته نیز هست که شایسته است کسی که در آن حال بر او سلام شده است پاسخ را وانهد تا وضو بگیرد یا تیمم کند، سپس پاسخ دهد؛ و احتمال دارد این منع حتی در صورت بیم از دست رفتن سلام‌کننده نیز باشد.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting; then after the Prophet ﷺ had finished, he performed ablution and apologized for not replying: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; and the Prophet ﷺ delayed the reply until he had purified himself;",
+    "out of veneration for the name of Allah the Exalted; and this shows that Allah is not remembered while relieving oneself, even if it is obligatory like the reply to a greeting, and the one who gives the greeting in that state is not deserving of a reply; and in it there is also this point, that it is fitting that one who has been greeted in that state leave the reply until he performs ablution or tayammum, then replies; and it is possible that this prohibition applies even in case of fear of losing the one who greeted."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting; then after the Prophet ﷺ had finished, he performed ablution and apologized for not replying: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; and the Prophet ﷺ delayed the reply until he had purified himself; out of veneration for the name of Allah the Exalted; and this shows that Allah is not remembered while relieving oneself, even if it is obligatory like the reply to a greeting, and the one who gives the greeting in that state is not deserving of a reply; and in it there is also this point, that it is fitting that one who has been greeted in that state leave the reply until he performs ablution or tayammum, then replies; and it is possible that this prohibition applies even in case of fear of losing the one who greeted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "یاد نکردن الله هنگام قضای حاجت، هرچند واجب باشد مانند پاسخ سلام؛ و کسی که بر شخصی در آن حال سلام کند سزاوار پاسخ نیست.",
+    "نیکویی و بلندی اخلاق ایشان ﷺ، چراکه پس از وضو گرفتن از صحابی عذرخواهی کرد و علت پاسخ ندادن را برایش بیان کرد.",
+    "شایسته است کسی که در آن حال بر او سلام شده است، پاسخ را وانهد تا وضو بگیرد یا تیمم کند، سپس پاسخ دهد."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "یاد نکردن الله هنگام قضای حاجت، هرچند واجب باشد مانند پاسخ سلام؛ و کسی که بر شخصی در آن حال سلام کند سزاوار پاسخ نیست.",
+    "نیکویی و بلندی اخلاق ایشان ﷺ، چراکه پس از وضو گرفتن از صحابی عذرخواهی کرد و علت پاسخ ندادن را برایش بیان کرد.",
+    "شایسته است کسی که در آن حال بر او سلام شده است، پاسخ را وانهد تا وضو بگیرد یا تیمم کند، سپس پاسخ دهد."
+   ],
+   "backSentences": [
+    "Not remembering Allah while relieving oneself, even if it is obligatory like the reply to a greeting; and one who greets a person in that state is not deserving of a reply.",
+    "The goodness and loftiness of his character ﷺ, since after performing ablution he apologized to the Companion and explained to him the reason for not replying.",
+    "It is fitting that one who has been greeted in that state leave the reply until he performs ablution or tayammum, then replies."
+   ],
+   "backTranslation": "Not remembering Allah while relieving oneself, even if it is obligatory like the reply to a greeting; and one who greets a person in that state is not deserving of a reply. The goodness and loftiness of his character ﷺ, since after performing ablution he apologized to the Companion and explained to him the reason for not replying. It is fitting that one who has been greeted in that state leave the reply until he performs ablution or tayammum, then replies.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "ابوهریره رضی الله عنه گفت: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ، با تردید یکی از راویان در آنچه ابوهریره گفت: نیت روزه کنید و شب آن را قصد کنید، یا روزه بگیرید هرگاه وقت روزه درآید که از طلوع فجر فردا است، چون هلال رمضان را دیدید، و افطار کنید چون هلال شوال را دیدید؛ و اگر دیدن هلال به سبب ابر یا مانند آن بر شما پوشیده ماند، ماه شعبان را سی روز کامل کنید؛ پس روز شک، که سی‌ام شعبان است، جز با دیدن هلال از رمضان نیست.",
+    "و مقصود این نیست که هر کس باید خود آن را ببیند، بلکه هلال‌جویی از واجبات کفایی است، پس چون خبر ثابت شود که دیده شده است، در حکم حدیث درآمده است، چنان‌که در حدیث‌های دیگر آمده است."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "ابوهریره رضی الله عنه گفت: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ، با تردید یکی از راویان در آنچه ابوهریره گفت: نیت روزه کنید و شب آن را قصد کنید، یا روزه بگیرید هرگاه وقت روزه درآید که از طلوع فجر فردا است، چون هلال رمضان را دیدید، و افطار کنید چون هلال شوال را دیدید؛ و اگر دیدن هلال به سبب ابر یا مانند آن بر شما پوشیده ماند، ماه شعبان را سی روز کامل کنید؛ پس روز شک، که سی‌ام شعبان است، جز با دیدن هلال از رمضان نیست.\n\nو مقصود این نیست که هر کس باید خود آن را ببیند، بلکه هلال‌جویی از واجبات کفایی است، پس چون خبر ثابت شود که دیده شده است، در حکم حدیث درآمده است، چنان‌که در حدیث‌های دیگر آمده است.",
+   "backSentences": [
+    "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt on the part of one of the narrators about what Abu Hurayrah said: Make the intention of fasting and resolve on it at night, or fast when the time of fasting begins, which is from the dawn of tomorrow, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwal; and if seeing the new moon is hidden from you because of clouds or the like, complete the month of Shaban as thirty days; so the day of doubt, which is the thirtieth of Shaban, is not of Ramadan except by seeing the new moon.",
+    "And what is meant is not that everyone must see it himself, but rather looking for the new moon is a collective obligation, so when the report is established that it was seen, he has come under the ruling of the hadith, as has come in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt on the part of one of the narrators about what Abu Hurayrah said: Make the intention of fasting and resolve on it at night, or fast when the time of fasting begins, which is from the dawn of tomorrow, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwal; and if seeing the new moon is hidden from you because of clouds or the like, complete the month of Shaban as thirty days; so the day of doubt, which is the thirtieth of Shaban, is not of Ramadan except by seeing the new moon. And what is meant is not that everyone must see it himself, but rather looking for the new moon is a collective obligation, so when the report is established that it was seen, he has come under the ruling of the hadith, as has come in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "آغاز و پایان ماه به دیدن هلال بستگی دارد، پس اگر دیده نشد، ماه کامل شمرده می‌شود.",
+    "روزه واجب نمی‌شود و ثابت نمی‌شود که روزی از رمضان باشد، بی‌دیدن هلال؛",
+    "نه با اندازه‌گیریِ هلال در پس ابر در هوای ابری، و نه با بازگشت به حساب نجومی.",
+    "دقت راویان حدیث."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "آغاز و پایان ماه به دیدن هلال بستگی دارد، پس اگر دیده نشد، ماه کامل شمرده می‌شود.",
+    "روزه واجب نمی‌شود و ثابت نمی‌شود که روزی از رمضان باشد، بی‌دیدن هلال؛ نه با اندازه‌گیریِ هلال در پس ابر در هوای ابری، و نه با بازگشت به حساب نجومی.",
+    "دقت راویان حدیث."
+   ],
+   "backSentences": [
+    "The beginning and end of the month depend on seeing the new moon, so if it is not seen, the month is counted complete.",
+    "The fast is not obligatory and it is not established that a day is of Ramadan, without seeing the new moon;",
+    "not by estimating the new moon behind the cloud in cloudy weather, nor by returning to astronomical calculation.",
+    "The precision of the narrators of the hadith."
+   ],
+   "backTranslation": "The beginning and end of the month depend on seeing the new moon, so if it is not seen, the month is counted complete. The fast is not obligatory and it is not established that a day is of Ramadan, without seeing the new moon; not by estimating the new moon behind the cloud in cloudy weather, nor by returning to astronomical calculation. The precision of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "صله بن زفر تابعی، که الله بر او رحمت کند، روایت کرد که روز سی‌ام شعبان نزد عمار بن یاسر رضی الله عنه بودند، و آن روزی است که ممکن است از رمضان باشد و ممکن است از شعبان باشد، و هلال دیده نشد، پس از شعبان بود؛ پس گوشت گوسفندی آورده شد و برخی از حاضران به سبب روزه‌داشتن آن روز کناره گرفتند و نخوردند، پس «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»؛",
+    "زیرا ایشان ﷺ از روزه‌گرفتن این روز نهی کرده است؛ پس این روز، اگر هلال دیده نشود، از شعبان است؛",
+    "بر پایهٔ آنچه رسول الله ﷺ دربارهٔ کامل کردن شمار فرموده است؛ پس حکم همین است، چه آسمان صاف باشد و هلال را نبینند، چه ابری باشد و راهی برای دیدن هلال نباشد، شمار را کامل می‌کنند، و «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "اما اگر روزه‌اش به سبب عادتی باشد که پیش‌تر داشته است، مانند کسی که روزهٔ دوشنبه و پنجشنبه را عادت کرده و یکی از آن دو با آن روز تصادف کند، یا روزهٔ یک روز و افطار یک روز، و با روز روزه‌اش برابر شود، پس او در این حکم داخل نیست، زیرا کسی که عادتی دارد از آن استثنا شده است، چراکه این بر روزهٔ عادت اثر نمی‌گذارد؛ آنچه ممنوع است روزه‌گرفتن برای احتیاط رمضان است."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "صله بن زفر تابعی، که الله بر او رحمت کند، روایت کرد که روز سی‌ام شعبان نزد عمار بن یاسر رضی الله عنه بودند، و آن روزی است که ممکن است از رمضان باشد و ممکن است از شعبان باشد، و هلال دیده نشد، پس از شعبان بود؛ پس گوشت گوسفندی آورده شد و برخی از حاضران به سبب روزه‌داشتن آن روز کناره گرفتند و نخوردند، پس «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»؛ زیرا ایشان ﷺ از روزه‌گرفتن این روز نهی کرده است؛ پس این روز، اگر هلال دیده نشود، از شعبان است؛ بر پایهٔ آنچه رسول الله ﷺ دربارهٔ کامل کردن شمار فرموده است؛ پس حکم همین است، چه آسمان صاف باشد و هلال را نبینند، چه ابری باشد و راهی برای دیدن هلال نباشد، شمار را کامل می‌کنند، و «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.\n\nاما اگر روزه‌اش به سبب عادتی باشد که پیش‌تر داشته است، مانند کسی که روزهٔ دوشنبه و پنجشنبه را عادت کرده و یکی از آن دو با آن روز تصادف کند، یا روزهٔ یک روز و افطار یک روز، و با روز روزه‌اش برابر شود، پس او در این حکم داخل نیست، زیرا کسی که عادتی دارد از آن استثنا شده است، چراکه این بر روزهٔ عادت اثر نمی‌گذارد؛ آنچه ممنوع است روزه‌گرفتن برای احتیاط رمضان است.",
+   "backSentences": [
+    "Silah ibn Zufar the Tabi'i, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and it was a day that might be of Ramadan and might be of Shaban, and the new moon was not seen, so it was of Shaban; then the meat of a sheep was brought and some of those present, because they were fasting that day, kept aside and did not eat, so «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he ﷺ forbade fasting on this day; so this day, if the new moon is not seen, is of Shaban;",
+    "based on what the Messenger of Allah ﷺ said about completing the count; so the ruling is this, whether the sky is clear and they do not see the new moon, or it is cloudy and there is no way to see the new moon, they complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "But if his fast is because of a habit he had before, like one who has made a habit of fasting Monday and Thursday and one of them coincides with that day, or fasting one day and breaking the fast one day, and it equals the day of his fast, then he is not included in this ruling, because one who has a habit is excepted from it, since this does not affect the fast of habit; what is prohibited is fasting as a precaution for Ramadan."
+   ],
+   "backTranslation": "Silah ibn Zufar the Tabi'i, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and it was a day that might be of Ramadan and might be of Shaban, and the new moon was not seen, so it was of Shaban; then the meat of a sheep was brought and some of those present, because they were fasting that day, kept aside and did not eat, so «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he ﷺ forbade fasting on this day; so this day, if the new moon is not seen, is of Shaban; based on what the Messenger of Allah ﷺ said about completing the count; so the ruling is this, whether the sky is clear and they do not see the new moon, or it is cloudy and there is no way to see the new moon, they complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ. But if his fast is because of a habit he had before, like one who has made a habit of fasting Monday and Thursday and one of them coincides with that day, or fasting one day and breaking the fast one day, and it equals the day of his fast, then he is not included in this ruling, because one who has a habit is excepted from it, since this does not affect the fast of habit; what is prohibited is fasting as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "حرام بودن روزهٔ روز شک.",
+    "جواز روزهٔ روز شک برای کسی که روزه‌اش با عادتی از او تصادف کند و برای احتیاط رمضان نباشد."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "حرام بودن روزهٔ روز شک.",
+    "جواز روزهٔ روز شک برای کسی که روزه‌اش با عادتی از او تصادف کند و برای احتیاط رمضان نباشد."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of doubt.",
+    "The permissibility of fasting on the day of doubt for one whose fast coincides with a habit of his and is not as a precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of doubt. The permissibility of fasting on the day of doubt for one whose fast coincides with a habit of his and is not as a precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "رسول الله ﷺ حرام بودن روزه در ایام تشریق را بیان فرمود، و آن سه روز پس از روز قربانی است، و ایام تشریق نامیده شد؛",
+    "زیرا در این روزها گوشت قربانی‌ها در آفتاب پهن می‌شد، یا زیرا هدی نحر نمی‌شود تا خورشید بتابد، پس «فهي أيام للأكل والشرب» لذا روزه‌شان مشروع نیست، مگر برای کسی که در حج تمتع سه روز را روزه نگرفته باشد؛",
+    "زیرا آن در حدیث صحیح دیگری استثنا شده است."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "رسول الله ﷺ حرام بودن روزه در ایام تشریق را بیان فرمود، و آن سه روز پس از روز قربانی است، و ایام تشریق نامیده شد؛ زیرا در این روزها گوشت قربانی‌ها در آفتاب پهن می‌شد، یا زیرا هدی نحر نمی‌شود تا خورشید بتابد، پس «فهي أيام للأكل والشرب» لذا روزه‌شان مشروع نیست، مگر برای کسی که در حج تمتع سه روز را روزه نگرفته باشد؛ زیرا آن در حدیث صحیح دیگری استثنا شده است.",
+   "backSentences": [
+    "The Messenger of Allah ﷺ made clear that fasting is forbidden on the days of tashriq, which are the three days after the day of sacrifice, and they were called the days of tashriq;",
+    "because on these days the meat of the sacrifices used to be spread out in the sun, or because the hadi is not slaughtered until the sun shines, so «فهي أيام للأكل والشرب» therefore fasting them is not prescribed, except for one who did not fast the three days in the hajj of tamattu';",
+    "because it is made an exception in another authentic hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ made clear that fasting is forbidden on the days of tashriq, which are the three days after the day of sacrifice, and they were called the days of tashriq; because on these days the meat of the sacrifices used to be spread out in the sun, or because the hadi is not slaughtered until the sun shines, so «فهي أيام للأكل والشرب» therefore fasting them is not prescribed, except for one who did not fast the three days in the hajj of tamattu'; because it is made an exception in another authentic hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "بیان حرام بودن روزه در ایام تشریق به‌طور مطلق جز آنچه استثنا شده است، و آن روزهٔ محرمِ متمتعی است که سه روز از او فوت شده است.",
+    "استحباب ذکر الله عز و جل در این روزها."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "بیان حرام بودن روزه در ایام تشریق به‌طور مطلق جز آنچه استثنا شده است، و آن روزهٔ محرمِ متمتعی است که سه روز از او فوت شده است.",
+    "استحباب ذکر الله عز و جل در این روزها."
+   ],
+   "backSentences": [
+    "An explanation that fasting on the days of tashriq is forbidden absolutely except what is excepted, which is the fast of the muhrim performing tamattu' who missed the three days.",
+    "The remembrance of Allah, mighty and majestic, on these days is recommended."
+   ],
+   "backTranslation": "An explanation that fasting on the days of tashriq is forbidden absolutely except what is excepted, which is the fast of the muhrim performing tamattu' who missed the three days. The remembrance of Allah, mighty and majestic, on these days is recommended.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "استحباب روزهٔ شش روز از شوال.",
+    "فضیلت روزهٔ شش روز از شوال.",
+    "وجوب تمام کردن رمضان برای کسی که قضا بر ذمهٔ اوست، سپس روزهٔ شش روز از شوال پس از آن، به سبب سخن ایشان: «أتبعه».",
+    "پاداش روزهٔ شش روز از شوال برای روزه‌گیرندهٔ آن حاصل می‌شود، چه پیوسته باشد چه پراکنده."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "استحباب روزهٔ شش روز از شوال.",
+    "فضیلت روزهٔ شش روز از شوال.",
+    "وجوب تمام کردن رمضان برای کسی که قضا بر ذمهٔ اوست، سپس روزهٔ شش روز از شوال پس از آن، به سبب سخن ایشان: «أتبعه».",
+    "پاداش روزهٔ شش روز از شوال برای روزه‌گیرندهٔ آن حاصل می‌شود، چه پیوسته باشد چه پراکنده."
+   ],
+   "backSentences": [
+    "The fast of the six days of Shawwal is recommended.",
+    "The merit of the fast of the six days of Shawwal.",
+    "The obligation to complete Ramadan for one who has make-up fasts owed, then the fast of six days of Shawwal after it, because of his words: «أتبعه».",
+    "The reward of the fast of the six days of Shawwal is attained by the one who fasts it, whether consecutive or scattered."
+   ],
+   "backTranslation": "The fast of the six days of Shawwal is recommended. The merit of the fast of the six days of Shawwal. The obligation to complete Ramadan for one who has make-up fasts owed, then the fast of six days of Shawwal after it, because of his words: «أتبعه». The reward of the fast of the six days of Shawwal is attained by the one who fasts it, whether consecutive or scattered.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "عایشه رضی الله عنها فرمود: الله تعالی نمازها را فرمان داد «حين فرضها ركعتين ركعتين»؛ و واژهٔ «ركعتين» را تکرار کرد تا حکم دو رکعتی برای هر نماز فراگیر باشد، «في الحضر والسفر»،",
+    "پس نماز سفر بر همان حال خود باقی ماند، و چون ایشان ﷺ به مدینه آمدند، شمار رکعات نماز اقامت افزوده شد، و نماز صبح به سبب طولانی بودن قرائت در آن بر حال خود واگذاشته شد، و در برخی روایت‌ها نماز مغرب استثنا شده است، زیرا از آغاز سه رکعت فرض شد؛",
+    "چون آن وتر روز است."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "عایشه رضی الله عنها فرمود: الله تعالی نمازها را فرمان داد «حين فرضها ركعتين ركعتين»؛ و واژهٔ «ركعتين» را تکرار کرد تا حکم دو رکعتی برای هر نماز فراگیر باشد، «في الحضر والسفر»،\n\nپس نماز سفر بر همان حال خود باقی ماند، و چون ایشان ﷺ به مدینه آمدند، شمار رکعات نماز اقامت افزوده شد، و نماز صبح به سبب طولانی بودن قرائت در آن بر حال خود واگذاشته شد، و در برخی روایت‌ها نماز مغرب استثنا شده است، زیرا از آغاز سه رکعت فرض شد؛ چون آن وتر روز است.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين»; and she repeated the word «ركعتين» so that the ruling of two rak'ahs would be general for every prayer, «في الحضر والسفر»,",
+    "so the travel prayer remained in its former state, and when he ﷺ came to Medina, the number of rak'ahs in the prayer of residence was increased, and the dawn prayer was left in its former state because of the length of the recitation in it, and in some narrations the sunset prayer is excepted, because from the beginning it was made obligatory as three rak'ahs;",
+    "because it is the witr of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين»; and she repeated the word «ركعتين» so that the ruling of two rak'ahs would be general for every prayer, «في الحضر والسفر», so the travel prayer remained in its former state, and when he ﷺ came to Medina, the number of rak'ahs in the prayer of residence was increased, and the dawn prayer was left in its former state because of the length of the recitation in it, and in some narrations the sunset prayer is excepted, because from the beginning it was made obligatory as three rak'ahs; because it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "بیان حالتی که شمار نمازها بر آن بود.",
+    "قصر در نماز سفر."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "بیان حالتی که شمار نمازها بر آن بود.",
+    "قصر در نماز سفر."
+   ],
+   "backSentences": [
+    "An explanation of the state in which the number of prayers was.",
+    "Shortening in the travel prayer."
+   ],
+   "backTranslation": "An explanation of the state in which the number of prayers was. Shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "عرب‌ها چون میان دو قبیله فتنه‌ای در می‌گرفت و به سبب آن در هر دو طرف کشته‌هایی می‌شد، یکی از آنان برمی‌خاست و داوطلبانه پرداخت دیه‌های هر دو طرف را بر عهده می‌گرفت تا آن فتنه فروبنشیند، و این را حماله می‌نامیدند؛ و بی‌تردید این از اخلاق والاست، و مانند آن جز از بزرگان مردم و برگزیدگان‌شان سر نمی‌زند؛ و عرب‌ها به سبب بخشندگی‌شان چون می‌دانستند کسی حماله‌ای بر دوش گرفته است، به یاری‌اش می‌شتافتند و به او چندان می‌دادند که از آنچه به سبب صلح بر عهده گرفته بود بری‌الذمه شود، و اگر کسی که حماله را بر دوش گرفته بود در آن حماله درخواست می‌کرد، این نقصی شمرده نمی‌شد، بلکه شرف و افتخار بود؛ از این‌رو این صحابی رضی الله عنه طبق عادت‌شان دربارهٔ حماله‌ای که بر دوش گرفته بود از رسول الله ﷺ درخواست کرد، و ایشان ﷺ به حکم یاری بر کار بزرگوارانه به او پاسخ مثبت دادند، و پیامبر ﷺ به او وعدهٔ مالی از صدقه دادند؛",
+    "زیرا او یکی از وام‌داران یادشده در آیهٔ صدقات است.",
+    "سپس پیامبر ﷺ برای آنان روشن کرد که «المسألة لا تحل إلا لثلاثة» گونه است:",
+    "نخست: مردی که حماله‌ای بر دوش گرفته است؛ پس درخواست از مردم برایش رواست تا آن اندازه مال به دست آورد که آن حماله را با آن ادا کند، سپس از درخواست از مردم دست بکشد؛",
+    "زیرا سبب روا بودن درخواست از آنان، که همان بر دوش گرفتن حماله بود، پایان یافته است؛ چون به نیاز خود رسید، اباحه برداشته شد، پس باید از آن دست بکشد.",
+    "دوم: مردی که آفتی به او رسیده و مالش را ریشه‌کن کرده و آشکارا نابود ساخته است، مانند سیل و باران و آتش‌سوزی و دزدی و چیرگی دشمن و جز اینها که تلف شدن مال در آن آشکار است؛ پس درخواست برایش رواست تا آنچه را زندگی‌اش با آن برپا می‌ماند به دست آورد.",
+    "سوم: مردی که فقر به او رسیده است، پس سه تن از خردمندان قومش برمی‌خیزند و می‌گویند: «لقد أصابت فلانًا فاقة»؛ و شاید آن را برای بیان آنچه در خبردهنده و گواه شرط است آورده است، از اموری که به گفته‌شان اطمینان می‌آورد، و آنکه با این وصف توصیف می‌شود باید عادل و پسندیده باشد.",
+    "و سخن ایشان: «من قومه»؛",
+    "زیرا آنان به حقیقت حال او داناترند، و در مورد کسی که آفت به او رسیده به مانند این نیازی نبود؛",
+    "چون امر آفت آشکار است، اما فقر پنهان می‌ماند.",
+    "جز این سه مورد، هر درخواستی حرام است؛ کسی که آن را می‌خورد، آن را در حالی می‌خورد که بر او حرام است."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "عرب‌ها چون میان دو قبیله فتنه‌ای در می‌گرفت و به سبب آن در هر دو طرف کشته‌هایی می‌شد، یکی از آنان برمی‌خاست و داوطلبانه پرداخت دیه‌های هر دو طرف را بر عهده می‌گرفت تا آن فتنه فروبنشیند، و این را حماله می‌نامیدند؛ و بی‌تردید این از اخلاق والاست، و مانند آن جز از بزرگان مردم و برگزیدگان‌شان سر نمی‌زند؛ و عرب‌ها به سبب بخشندگی‌شان چون می‌دانستند کسی حماله‌ای بر دوش گرفته است، به یاری‌اش می‌شتافتند و به او چندان می‌دادند که از آنچه به سبب صلح بر عهده گرفته بود بری‌الذمه شود، و اگر کسی که حماله را بر دوش گرفته بود در آن حماله درخواست می‌کرد، این نقصی شمرده نمی‌شد، بلکه شرف و افتخار بود؛ از این‌رو این صحابی رضی الله عنه طبق عادت‌شان دربارهٔ حماله‌ای که بر دوش گرفته بود از رسول الله ﷺ درخواست کرد، و ایشان ﷺ به حکم یاری بر کار بزرگوارانه به او پاسخ مثبت دادند، و پیامبر ﷺ به او وعدهٔ مالی از صدقه دادند؛ زیرا او یکی از وام‌داران یادشده در آیهٔ صدقات است.\n\nسپس پیامبر ﷺ برای آنان روشن کرد که «المسألة لا تحل إلا لثلاثة» گونه است:\n\nنخست: مردی که حماله‌ای بر دوش گرفته است؛ پس درخواست از مردم برایش رواست تا آن اندازه مال به دست آورد که آن حماله را با آن ادا کند، سپس از درخواست از مردم دست بکشد؛ زیرا سبب روا بودن درخواست از آنان، که همان بر دوش گرفتن حماله بود، پایان یافته است؛ چون به نیاز خود رسید، اباحه برداشته شد، پس باید از آن دست بکشد.\n\nدوم: مردی که آفتی به او رسیده و مالش را ریشه‌کن کرده و آشکارا نابود ساخته است، مانند سیل و باران و آتش‌سوزی و دزدی و چیرگی دشمن و جز اینها که تلف شدن مال در آن آشکار است؛ پس درخواست برایش رواست تا آنچه را زندگی‌اش با آن برپا می‌ماند به دست آورد.\n\nسوم: مردی که فقر به او رسیده است، پس سه تن از خردمندان قومش برمی‌خیزند و می‌گویند: «لقد أصابت فلانًا فاقة»؛ و شاید آن را برای بیان آنچه در خبردهنده و گواه شرط است آورده است، از اموری که به گفته‌شان اطمینان می‌آورد، و آنکه با این وصف توصیف می‌شود باید عادل و پسندیده باشد.\n\nو سخن ایشان: «من قومه»؛ زیرا آنان به حقیقت حال او داناترند، و در مورد کسی که آفت به او رسیده به مانند این نیازی نبود؛ چون امر آفت آشکار است، اما فقر پنهان می‌ماند.\n\nجز این سه مورد، هر درخواستی حرام است؛ کسی که آن را می‌خورد، آن را در حالی می‌خورد که بر او حرام است.",
+   "backSentences": [
+    "When a turmoil broke out between two tribes among the Arabs and people were killed on both sides because of it, one of them would stand up and voluntarily take on the payment of the blood-money of both sides so that that turmoil would subside, and they called this hamalah; and without doubt this is among noble character, and the like of it comes only from the leaders of the people and their chosen ones; and the Arabs, because of their generosity, when they knew that someone had taken a hamalah upon himself, would hasten to his help and would give him so much that he would be free of liability for what he had taken on because of the settlement, and if one who had taken on the hamalah asked concerning that hamalah, this was not counted a deficiency, but honor and pride; for this reason this Companion, may Allah be pleased with him, according to their custom, asked the Messenger of Allah ﷺ about the hamalah he had taken upon himself, and he ﷺ gave him a positive answer by the ruling of help in a noble deed, and the Prophet ﷺ gave him a promise of money from the sadaqah;",
+    "because he is one of the debtors mentioned in the verse of the sadaqat.",
+    "Then the Prophet ﷺ made clear to them that «المسألة لا تحل إلا لثلاثة» kinds:",
+    "First: a man who has taken on a hamalah; so asking people is permitted for him until he obtains so much money that he pays that hamalah with it, then he stops asking people;",
+    "because the reason for the permissibility of asking them, which was taking on the hamalah, has ended; when he reached his need, the permission was lifted, so he must stop it.",
+    "Second: a man to whom a calamity has come that has uprooted his wealth and visibly destroyed it, such as flood, rain, fire, theft and the domination of an enemy and other things in which the loss of wealth is visible; so asking is permitted for him until he obtains that by which his life is sustained.",
+    "Third: a man to whom poverty has come, so three of the intelligent men of his people stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he brought it to explain what is a condition in the informant and the witness, of matters that bring confidence in their words, and the one described with this description must be just and acceptable.",
+    "And his words: «من قومه»;",
+    "because they know best the reality of his state, and in the case of one to whom a calamity has come there was no need for the like of this;",
+    "because the matter of a calamity is visible, but poverty remains hidden.",
+    "Apart from these three cases, every asking is forbidden; the one who eats it eats it while it is forbidden to him."
+   ],
+   "backTranslation": "When a turmoil broke out between two tribes among the Arabs and people were killed on both sides because of it, one of them would stand up and voluntarily take on the payment of the blood-money of both sides so that that turmoil would subside, and they called this hamalah; and without doubt this is among noble character, and the like of it comes only from the leaders of the people and their chosen ones; and the Arabs, because of their generosity, when they knew that someone had taken a hamalah upon himself, would hasten to his help and would give him so much that he would be free of liability for what he had taken on because of the settlement, and if one who had taken on the hamalah asked concerning that hamalah, this was not counted a deficiency, but honor and pride; for this reason this Companion, may Allah be pleased with him, according to their custom, asked the Messenger of Allah ﷺ about the hamalah he had taken upon himself, and he ﷺ gave him a positive answer by the ruling of help in a noble deed, and the Prophet ﷺ gave him a promise of money from the sadaqah; because he is one of the debtors mentioned in the verse of the sadaqat. Then the Prophet ﷺ made clear to them that «المسألة لا تحل إلا لثلاثة» kinds: First: a man who has taken on a hamalah; so asking people is permitted for him until he obtains so much money that he pays that hamalah with it, then he stops asking people; because the reason for the permissibility of asking them, which was taking on the hamalah, has ended; when he reached his need, the permission was lifted, so he must stop it. Second: a man to whom a calamity has come that has uprooted his wealth and visibly destroyed it, such as flood, rain, fire, theft and the domination of an enemy and other things in which the loss of wealth is visible; so asking is permitted for him until he obtains that by which his life is sustained. Third: a man to whom poverty has come, so three of the intelligent men of his people stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he brought it to explain what is a condition in the informant and the witness, of matters that bring confidence in their words, and the one described with this description must be just and acceptable. And his words: «من قومه»; because they know best the reality of his state, and in the case of one to whom a calamity has come there was no need for the like of this; because the matter of a calamity is visible, but poverty remains hidden. Apart from these three cases, every asking is forbidden; the one who eats it eats it while it is forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "حدِّ رواییِ درخواست با از میان رفتن سببِ آن است، سپس بازگشت آن به اصل پیشینِ ممنوع.",
+    "بیان حرام بودن درخواست از مردم برای غیرِ این افراد یادشده در این حدیث.",
+    "بیان برخی از اخلاق والا در دوران جاهلیت.",
+    "بیان اینکه هر که حماله‌ای بر دوش گرفته مستحق صدقه است، و این همان معنای وام‌دار یادشده در آیهٔ صدقه است.",
+    "جواز انتقال صدقهٔ مال از شهری به شهر دیگر، با وجود اختلاف در آن.",
+    "حدی که بخشش در صدقه به آن می‌رسد، همان کفایتی است که زندگی با آن برپا می‌ماند و نیاز برطرف می‌شود؛ و این درباره هر انسان به اندازهٔ حال و زندگی او سنجیده می‌شود، و در آن حدّ معلومی نیست که همهٔ مردم با وجود اختلاف حال‌هاشان بر آن واداشته شوند.",
+    "کسی که توان کسب ندارد، درخواست به اندازهٔ خوراکش برایش رواست."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "حدِّ رواییِ درخواست با از میان رفتن سببِ آن است، سپس بازگشت آن به اصل پیشینِ ممنوع.",
+    "بیان حرام بودن درخواست از مردم برای غیرِ این افراد یادشده در این حدیث.",
+    "بیان برخی از اخلاق والا در دوران جاهلیت.",
+    "بیان اینکه هر که حماله‌ای بر دوش گرفته مستحق صدقه است، و این همان معنای وام‌دار یادشده در آیهٔ صدقه است.",
+    "جواز انتقال صدقهٔ مال از شهری به شهر دیگر، با وجود اختلاف در آن.",
+    "حدی که بخشش در صدقه به آن می‌رسد، همان کفایتی است که زندگی با آن برپا می‌ماند و نیاز برطرف می‌شود؛ و این درباره هر انسان به اندازهٔ حال و زندگی او سنجیده می‌شود، و در آن حدّ معلومی نیست که همهٔ مردم با وجود اختلاف حال‌هاشان بر آن واداشته شوند.",
+    "کسی که توان کسب ندارد، درخواست به اندازهٔ خوراکش برایش رواست."
+   ],
+   "backSentences": [
+    "The limit of the permissibility of asking is the removal of its cause, then its return to the earlier forbidden original rule.",
+    "An explanation of the prohibition of asking people for anyone other than these persons mentioned in this hadith.",
+    "An explanation of some noble character in the pre-Islamic period.",
+    "An explanation that whoever has taken on a hamalah is deserving of sadaqah, and this is the meaning of the debtor mentioned in the verse of sadaqah.",
+    "The permissibility of transferring the sadaqah of wealth from one city to another, despite disagreement about it.",
+    "The limit to which giving in sadaqah reaches is that sufficiency by which life is sustained and need is met; and this is measured for every human according to his condition and life, and in it there is no known limit to which all people would be compelled despite the difference of their conditions.",
+    "One who has no ability to earn, asking to the extent of his food is permitted for him."
+   ],
+   "backTranslation": "The limit of the permissibility of asking is the removal of its cause, then its return to the earlier forbidden original rule. An explanation of the prohibition of asking people for anyone other than these persons mentioned in this hadith. An explanation of some noble character in the pre-Islamic period. An explanation that whoever has taken on a hamalah is deserving of sadaqah, and this is the meaning of the debtor mentioned in the verse of sadaqah. The permissibility of transferring the sadaqah of wealth from one city to another, despite disagreement about it. The limit to which giving in sadaqah reaches is that sufficiency by which life is sustained and need is met; and this is measured for every human according to his condition and life, and in it there is no known limit to which all people would be compelled despite the difference of their conditions. One who has no ability to earn, asking to the extent of his food is permitted for him.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "زنی آمد «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»، آیا برای من درست است که نایب او باشم و از جانب او حج بگزارم؟",
+    "پاسخ پیامبر ﷺ این بود: «نعم حجي عنها»؛ به من بگو، «لو كان على أمك دين» برای مخلوقی، آیا آن را از جانب او ادا می‌کردی؟",
+    "گفت: آری، فرمود: پس ای مسلمانان، حقی را که از آنِ اوست سبحانه و تعالی ادا کنید، و آن زن در این خطاب به قصد نخست داخل بود، «فإن الله تعالى أحق بالوفاء» از هر کس دیگر."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "زنی آمد «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»، آیا برای من درست است که نایب او باشم و از جانب او حج بگزارم؟ پاسخ پیامبر ﷺ این بود: «نعم حجي عنها»؛ به من بگو، «لو كان على أمك دين» برای مخلوقی، آیا آن را از جانب او ادا می‌کردی؟ گفت: آری، فرمود: پس ای مسلمانان، حقی را که از آنِ اوست سبحانه و تعالی ادا کنید، و آن زن در این خطاب به قصد نخست داخل بود، «فإن الله تعالى أحق بالوفاء» از هر کس دیگر.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it valid for me to be her deputy and perform the hajj on her behalf?",
+    "The Prophet's ﷺ answer was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» owed to a creature, would you pay it on her behalf?",
+    "She said: Yes, he said: Then, O Muslims, pay the right that is His, glorified and exalted is He, and that woman was included in this address by the primary intention, «فإن الله تعالى أحق بالوفاء» than any other person."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it valid for me to be her deputy and perform the hajj on her behalf? The Prophet's ﷺ answer was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» owed to a creature, would you pay it on her behalf? She said: Yes, he said: Then, O Muslims, pay the right that is His, glorified and exalted is He, and that woman was included in this address by the primary intention, «فإن الله تعالى أحق بالوفاء» than any other person.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "دلیلی بر وقوع قیاس از جانب ایشان ﷺ.",
+    "درستی قیاس.",
+    "داخل بودن زنان در خطاب به مردان، به‌ویژه آنجا که قرینهٔ واردکننده باشد."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "دلیلی بر وقوع قیاس از جانب ایشان ﷺ.",
+    "درستی قیاس.",
+    "داخل بودن زنان در خطاب به مردان، به‌ویژه آنجا که قرینهٔ واردکننده باشد."
+   ],
+   "backSentences": [
+    "Evidence of the occurrence of analogy from him ﷺ.",
+    "The validity of analogy.",
+    "The inclusion of women in the address to men, especially where there is an including indication."
+   ],
+   "backTranslation": "Evidence of the occurrence of analogy from him ﷺ. The validity of analogy. The inclusion of women in the address to men, especially where there is an including indication.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "مردی نزد پیامبر ﷺ آمد و از ایشان پرسید: چگونه روزه می‌گیری؟",
+    "ایشان ﷺ از سخن او خشمگین شد و نخواست به او پاسخ دهد، از بیم آنکه از آوردن مانند آن ناتوان شود یا به سبب پرسش او بر امتش واجب گردد؛ پس چون عمر رضی الله عنه خشم پیامبر ﷺ را بر آن پرسشگر دید، ترسید که الله عز و جل به سبب خشم پیامبرش خشمگین شود، پس از سر عذرخواهی و جلب رضایت او گفت: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ؛ و عمر پیوسته این سخن را تکرار می‌کرد تا خشم پیامبر ﷺ فرونشست، سپس عمر گفت: ای رسول الله، کسی که تمام سال را روزه می‌گیرد، روزه‌اش نکوهیده است یا ستوده؟",
+    "ایشان ﷺ فرمود: روزه‌ای که کمال فضیلت در آن باشد نگرفته است و افطاری که گرسنگی و تشنگی‌اش را باز دارد نکرده است، و این نشان می‌دهد که نکوهیده است؛ عمر گفت: «ومن يصوم يومين ويفطر يومًا»، روزه‌اش نکوهیده است یا ستوده؟",
+    "ایشان ﷺ فرمود: و آیا کسی توان این کار را دارد؟",
+    "عمر گفت: «ومن يصوم يومًا ويفطر يومًا»، روزه‌اش نکوهیده است یا ستوده؟",
+    "ایشان ﷺ فرمود: آن مانند روزهٔ داود علیه السلام است، و آن در نهایت اعتدال است و رعایت هر دو جانب، عبادت و حق نفس، به بهترین حالت؛ عمر گفت: «ومن يصوم يومًا ويفطر يومين»، روزه‌اش چگونه است؟",
+    "ایشان ﷺ فرمود: دوست داشتم الله مرا توان این روزه ببخشد و حقوق مرا از آن بازنمی‌داشت؛ سپس پیامبر ﷺ فرمود: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»؛ و مقصود، پوشاندن گناهان صغیره است نه کبیره."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "مردی نزد پیامبر ﷺ آمد و از ایشان پرسید: چگونه روزه می‌گیری؟ ایشان ﷺ از سخن او خشمگین شد و نخواست به او پاسخ دهد، از بیم آنکه از آوردن مانند آن ناتوان شود یا به سبب پرسش او بر امتش واجب گردد؛ پس چون عمر رضی الله عنه خشم پیامبر ﷺ را بر آن پرسشگر دید، ترسید که الله عز و جل به سبب خشم پیامبرش خشمگین شود، پس از سر عذرخواهی و جلب رضایت او گفت: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ؛ و عمر پیوسته این سخن را تکرار می‌کرد تا خشم پیامبر ﷺ فرونشست، سپس عمر گفت: ای رسول الله، کسی که تمام سال را روزه می‌گیرد، روزه‌اش نکوهیده است یا ستوده؟ ایشان ﷺ فرمود: روزه‌ای که کمال فضیلت در آن باشد نگرفته است و افطاری که گرسنگی و تشنگی‌اش را باز دارد نکرده است، و این نشان می‌دهد که نکوهیده است؛ عمر گفت: «ومن يصوم يومين ويفطر يومًا»، روزه‌اش نکوهیده است یا ستوده؟ ایشان ﷺ فرمود: و آیا کسی توان این کار را دارد؟ عمر گفت: «ومن يصوم يومًا ويفطر يومًا»، روزه‌اش نکوهیده است یا ستوده؟ ایشان ﷺ فرمود: آن مانند روزهٔ داود علیه السلام است، و آن در نهایت اعتدال است و رعایت هر دو جانب، عبادت و حق نفس، به بهترین حالت؛ عمر گفت: «ومن يصوم يومًا ويفطر يومين»، روزه‌اش چگونه است؟ ایشان ﷺ فرمود: دوست داشتم الله مرا توان این روزه ببخشد و حقوق مرا از آن بازنمی‌داشت؛ سپس پیامبر ﷺ فرمود: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»؛ و مقصود، پوشاندن گناهان صغیره است نه کبیره.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: How do you fast?",
+    "He ﷺ became angry at his words and did not want to answer him, fearing that he might be unable to bring the like of it or that it might be made obligatory on his ummah because of his question; so when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the questioner, he feared that Allah, mighty and majestic, would be angry because of the anger of His Prophet, so, out of apology and seeking his pleasure, he said: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ; and Umar kept repeating these words until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, one who fasts the whole year, is his fast condemned or praised?",
+    "He ﷺ said: He has not fasted a fast in which there is perfection of merit, and has not broken the fast with a breaking that holds back his hunger and thirst, and this shows that it is condemned; Umar said: «ومن يصوم يومين ويفطر يومًا», is his fast condemned or praised?",
+    "He ﷺ said: And is anyone able to do this?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast condemned or praised?",
+    "He ﷺ said: That is like the fast of Dawud, peace be upon him, and it is at the utmost of moderation and the observance of both sides, worship and the right of the self, in the best state; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast?",
+    "He ﷺ said: I wished that Allah would grant me the ability for this fast and that the rights would not keep me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the covering of minor sins, not major ones."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: How do you fast? He ﷺ became angry at his words and did not want to answer him, fearing that he might be unable to bring the like of it or that it might be made obligatory on his ummah because of his question; so when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the questioner, he feared that Allah, mighty and majestic, would be angry because of the anger of His Prophet, so, out of apology and seeking his pleasure, he said: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ; and Umar kept repeating these words until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, one who fasts the whole year, is his fast condemned or praised? He ﷺ said: He has not fasted a fast in which there is perfection of merit, and has not broken the fast with a breaking that holds back his hunger and thirst, and this shows that it is condemned; Umar said: «ومن يصوم يومين ويفطر يومًا», is his fast condemned or praised? He ﷺ said: And is anyone able to do this? Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast condemned or praised? He ﷺ said: That is like the fast of Dawud, peace be upon him, and it is at the utmost of moderation and the observance of both sides, worship and the right of the self, in the best state; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast? He ﷺ said: I wished that Allah would grant me the ability for this fast and that the rights would not keep me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the covering of minor sins, not major ones.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "جواز خشم برای امام یا مفتی، هرگاه پرسشگر شیوهٔ پرسش را بد کند.",
+    "بیان استحباب روزهٔ سه روز از هر ماه، و آن از نظر پاداش مانند روزهٔ همیشگی است.",
+    "بیان آنچه عمر در بزرگداشت پیامبر ﷺ بود و شدت بیم او از اینکه خشمگین شود و الله عز و جل به خشم او خشمگین شود.",
+    "نهی از روزهٔ همیشگی.",
+    "بیان فضیلت روزهٔ عرفه، و اینکه سال گذشته و آینده را می‌پوشاند، و این برای غیر حاجی است؛ اما برای حاجی، روزه‌گرفتنش مکروه است.",
+    "بیان فضیلت روزهٔ عاشورا، و اینکه سال گذشته را می‌پوشاند."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "جواز خشم برای امام یا مفتی، هرگاه پرسشگر شیوهٔ پرسش را بد کند.",
+    "بیان استحباب روزهٔ سه روز از هر ماه، و آن از نظر پاداش مانند روزهٔ همیشگی است.",
+    "بیان آنچه عمر در بزرگداشت پیامبر ﷺ بود و شدت بیم او از اینکه خشمگین شود و الله عز و جل به خشم او خشمگین شود.",
+    "نهی از روزهٔ همیشگی.",
+    "بیان فضیلت روزهٔ عرفه، و اینکه سال گذشته و آینده را می‌پوشاند، و این برای غیر حاجی است؛ اما برای حاجی، روزه‌گرفتنش مکروه است.",
+    "بیان فضیلت روزهٔ عاشورا، و اینکه سال گذشته را می‌پوشاند."
+   ],
+   "backSentences": [
+    "The permissibility of anger for the imam or the mufti when the questioner makes the manner of the question bad.",
+    "An explanation that fasting three days of every month is recommended, and in terms of reward it is like perpetual fasting.",
+    "An explanation of what Umar had in veneration of the Prophet ﷺ, and the intensity of his fear that he would become angry and Allah, mighty and majestic, would become angry at his anger.",
+    "Prohibition of perpetual fasting.",
+    "An explanation of the merit of fasting on Arafah, and that it covers the past and coming year, and this is for one who is not a pilgrim; but for the pilgrim, fasting it is disliked.",
+    "An explanation of the merit of fasting on Ashura, and that it covers the past year."
+   ],
+   "backTranslation": "The permissibility of anger for the imam or the mufti when the questioner makes the manner of the question bad. An explanation that fasting three days of every month is recommended, and in terms of reward it is like perpetual fasting. An explanation of what Umar had in veneration of the Prophet ﷺ, and the intensity of his fear that he would become angry and Allah, mighty and majestic, would become angry at his anger. Prohibition of perpetual fasting. An explanation of the merit of fasting on Arafah, and that it covers the past and coming year, and this is for one who is not a pilgrim; but for the pilgrim, fasting it is disliked. An explanation of the merit of fasting on Ashura, and that it covers the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "از پیامبر ﷺ پرسیده شد: محبوب‌ترین کارها نزد الله کدام است؟",
+    "فرمود: کاری که انجام‌دهنده‌اش بر آن پایدارتر و استوارتر باشد، هرچند کار اندک باشد؛ زیرا مداومت بر کاری از کارهای نیک، هرچند از نظر فضیلت کمتر باشد، نزد الله محبوب‌تر است از کاری که پاداش آن بزرگ‌تر است اما در آن مداومت نیست؛ و ایشان ﷺ فرمود: کار مستحبی را که توان آن را دارید بر دوش گیرید و برای انجامش بکوشید؛",
+    "تا در آینده بدون وقفه بر آن مداومت برایتان حاصل شود."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "از پیامبر ﷺ پرسیده شد: محبوب‌ترین کارها نزد الله کدام است؟ فرمود: کاری که انجام‌دهنده‌اش بر آن پایدارتر و استوارتر باشد، هرچند کار اندک باشد؛ زیرا مداومت بر کاری از کارهای نیک، هرچند از نظر فضیلت کمتر باشد، نزد الله محبوب‌تر است از کاری که پاداش آن بزرگ‌تر است اما در آن مداومت نیست؛ و ایشان ﷺ فرمود: کار مستحبی را که توان آن را دارید بر دوش گیرید و برای انجامش بکوشید؛ تا در آینده بدون وقفه بر آن مداومت برایتان حاصل شود.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: Which deeds are the most beloved to Allah?",
+    "He said: the deed in which its doer is more steadfast and firm, even if the deed is little; for persisting in one of the good deeds, even if it is less in merit, is more beloved to Allah than a deed whose reward is greater but in which there is no persistence; and he ﷺ said: Take on the recommended deed that you are able to do and strive to perform it;",
+    "so that persistence in it is achieved for you in the future without interruption."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: Which deeds are the most beloved to Allah? He said: the deed in which its doer is more steadfast and firm, even if the deed is little; for persisting in one of the good deeds, even if it is less in merit, is more beloved to Allah than a deed whose reward is greater but in which there is no persistence; and he ﷺ said: Take on the recommended deed that you are able to do and strive to perform it; so that persistence in it is achieved for you in the future without interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "تشویق به مداومت بر عمل، و اینکه عمل اندکِ پیوسته از عمل بسیارِ گسسته بهتر است؛ و اینکه عمل اندکِ پیوسته از عمل بسیارِ گسسته بهتر است از آن‌روست که،",
+    "با مداومت بر عمل اندک، طاعت و ذکر و مراقبه ادامه می‌یابد.",
+    "نهی از بر دوش نهادن کارهایی بر خود که توانش را ندارد.",
+    "مقصود از حدیث، عمل تطوع و نافله است."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "تشویق به مداومت بر عمل، و اینکه عمل اندکِ پیوسته از عمل بسیارِ گسسته بهتر است؛ و اینکه عمل اندکِ پیوسته از عمل بسیارِ گسسته بهتر است از آن‌روست که، با مداومت بر عمل اندک، طاعت و ذکر و مراقبه ادامه می‌یابد.",
+    "نهی از بر دوش نهادن کارهایی بر خود که توانش را ندارد.",
+    "مقصود از حدیث، عمل تطوع و نافله است."
+   ],
+   "backSentences": [
+    "Encouragement to persist in deeds, and that the little yet continuous deed is better than the much yet interrupted one; and that the little yet continuous deed is better than the much yet interrupted one is because,",
+    "with persistence in the little deed, obedience, remembrance and muraqabah continue.",
+    "Prohibition of burdening oneself with deeds one has no capacity for.",
+    "What is meant by the hadith is the voluntary and supererogatory deed."
+   ],
+   "backTranslation": "Encouragement to persist in deeds, and that the little yet continuous deed is better than the much yet interrupted one; and that the little yet continuous deed is better than the much yet interrupted one is because, with persistence in the little deed, obedience, remembrance and muraqabah continue. Prohibition of burdening oneself with deeds one has no capacity for. What is meant by the hadith is the voluntary and supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "حکمت شکافتن قلب پیامبر ﷺ با آنکه توان آن بود که قلبش بدون شکافتن از ایمان و حکمت پر شود، افزودن بر نیروی یقین بود؛",
+    "زیرا با دیدن شکافته‌شدن شکمش و اثر نپذیرفتن از آن، چیزی به او داده شد که با آن از همهٔ ترس‌های معمول ایمن شد.",
+    "ریشهٔ نیل و فرات از بهشت است، و از این لازم نمی‌آید که آب موجود کنونی آن‌ها از بهشت باشد.",
+    "حکمت اختصاص موسی علیه السلام به رفت‌وآمد با پیامبر ﷺ در امر نماز، شاید این باشد که امت موسی به نمازهایی مکلف شده بودند که هیچ امت دیگری به آن مکلف نشده بود، پس بر آنان سنگین شد، و موسی از بابت امت محمد ﷺ از مانند آن نگران شد.",
+    "اختصاص فرض شدن نماز به شب اسراء اشاره‌ای است به بزرگی شأن آن، و از این‌رو فرض شدن آن به بی‌واسطه بودن ویژگی یافت.",
+    "الله سبحانه و تعالی در شب اسراء با پیامبرش محمد ﷺ بدون واسطه سخن گفت.",
+    "تجربه در به دست آوردن مطلوب از دانش بسیار نیرومندتر است؛ این از سخن موسی علیه السلام به پیامبر ﷺ دانسته می‌شود: او پیش از ایشان با مردم سروکار داشته و آنان را آزموده است."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "حکمت شکافتن قلب پیامبر ﷺ با آنکه توان آن بود که قلبش بدون شکافتن از ایمان و حکمت پر شود، افزودن بر نیروی یقین بود؛ زیرا با دیدن شکافته‌شدن شکمش و اثر نپذیرفتن از آن، چیزی به او داده شد که با آن از همهٔ ترس‌های معمول ایمن شد.",
+    "ریشهٔ نیل و فرات از بهشت است، و از این لازم نمی‌آید که آب موجود کنونی آن‌ها از بهشت باشد.",
+    "حکمت اختصاص موسی علیه السلام به رفت‌وآمد با پیامبر ﷺ در امر نماز، شاید این باشد که امت موسی به نمازهایی مکلف شده بودند که هیچ امت دیگری به آن مکلف نشده بود، پس بر آنان سنگین شد، و موسی از بابت امت محمد ﷺ از مانند آن نگران شد.",
+    "اختصاص فرض شدن نماز به شب اسراء اشاره‌ای است به بزرگی شأن آن، و از این‌رو فرض شدن آن به بی‌واسطه بودن ویژگی یافت.",
+    "الله سبحانه و تعالی در شب اسراء با پیامبرش محمد ﷺ بدون واسطه سخن گفت.",
+    "تجربه در به دست آوردن مطلوب از دانش بسیار نیرومندتر است؛ این از سخن موسی علیه السلام به پیامبر ﷺ دانسته می‌شود: او پیش از ایشان با مردم سروکار داشته و آنان را آزموده است."
+   ],
+   "backSentences": [
+    "The wisdom of splitting open the heart of the Prophet ﷺ, although it was within power for his heart to be filled with faith and wisdom without splitting, was an increase in the strength of certainty;",
+    "because by seeing his belly split open and not being affected by it, he was given something by which he became safe from all ordinary fears.",
+    "The origin of the Nile and the Euphrates is from Paradise, and it does not follow from this that their water as it exists now is from Paradise.",
+    "The wisdom of singling out Moses, peace be upon him, for going back and forth with the Prophet ﷺ in the matter of prayer is perhaps that the ummah of Moses was charged with prayers that no other ummah was charged with, so it was heavy on them, and Moses was concerned for the ummah of Muhammad ﷺ about the like of that.",
+    "The specification of the obligation of prayer to the night of the Isra is a pointer to the greatness of its standing, and for this reason its obligation acquired the characteristic of being without an intermediary.",
+    "Allah, glorified and exalted is He, spoke to His Prophet Muhammad ﷺ on the night of the Isra without an intermediary.",
+    "Experience is much stronger than knowledge in attaining what is sought; this is understood from the words of Moses, peace be upon him, to the Prophet ﷺ: he had dealt with people before him and had tested them."
+   ],
+   "backTranslation": "The wisdom of splitting open the heart of the Prophet ﷺ, although it was within power for his heart to be filled with faith and wisdom without splitting, was an increase in the strength of certainty; because by seeing his belly split open and not being affected by it, he was given something by which he became safe from all ordinary fears. The origin of the Nile and the Euphrates is from Paradise, and it does not follow from this that their water as it exists now is from Paradise. The wisdom of singling out Moses, peace be upon him, for going back and forth with the Prophet ﷺ in the matter of prayer is perhaps that the ummah of Moses was charged with prayers that no other ummah was charged with, so it was heavy on them, and Moses was concerned for the ummah of Muhammad ﷺ about the like of that. The specification of the obligation of prayer to the night of the Isra is a pointer to the greatness of its standing, and for this reason its obligation acquired the characteristic of being without an intermediary. Allah, glorified and exalted is He, spoke to His Prophet Muhammad ﷺ on the night of the Isra without an intermediary. Experience is much stronger than knowledge in attaining what is sought; this is understood from the words of Moses, peace be upon him, to the Prophet ﷺ: he had dealt with people before him and had tested them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "the sentence quotes the hadith of Thawban («صيام شهر رمضان بعشرة أشهر…», Ibn Majah and al-Nasa'i) which has no HadeethEnc number in our data (decision 37)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه"
+  }
+ ]
+}

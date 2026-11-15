@@ -397,7 +397,7 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65532",
    "sentences": [
-    "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word \"two rak'ahs\" to indicate that the pairing applies to every prayer, «في الحضر والسفر»,",
+    "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word «ركعتين» to indicate that the pairing applies to every prayer, «في الحضر والسفر»,",
     "so the travel prayer remained as it was, and the number of rak'ahs was increased in the prayer at home when he, peace and blessings be upon him, came to Medina; and the dawn prayer was left as it was because of the length of its recitation, and in some narrations the sunset prayer is excepted, for it was made obligatory at the outset as three rak'ahs;",
     "because it is the day's odd-numbered prayer."
    ],
@@ -405,13 +405,13 @@
     0,
     1
    ],
-   "text": "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word \"two rak'ahs\" to indicate that the pairing applies to every prayer, «في الحضر والسفر»,\n\nso the travel prayer remained as it was, and the number of rak'ahs was increased in the prayer at home when he, peace and blessings be upon him, came to Medina; and the dawn prayer was left as it was because of the length of its recitation, and in some narrations the sunset prayer is excepted, for it was made obligatory at the outset as three rak'ahs; because it is the day's odd-numbered prayer.",
+   "text": "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word «ركعتين» to indicate that the pairing applies to every prayer, «في الحضر والسفر»,\n\nso the travel prayer remained as it was, and the number of rak'ahs was increased in the prayer at home when he, peace and blessings be upon him, came to Medina; and the dawn prayer was left as it was because of the length of its recitation, and in some narrations the sunset prayer is excepted, for it was made obligatory at the outset as three rak'ahs; because it is the day's odd-numbered prayer.",
    "backSentences": [
-    "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word \"two rak'ahs\" to indicate that the pairing applies to every prayer, «في الحضر والسفر»,",
+    "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word «ركعتين» to indicate that the pairing applies to every prayer, «في الحضر والسفر»,",
     "so the travel prayer remained as it was, and the number of rak'ahs was increased in the prayer at home when he, peace and blessings be upon him, came to Medina; and the dawn prayer was left as it was because of the length of its recitation, and in some narrations the sunset prayer is excepted, for it was made obligatory at the outset as three rak'ahs;",
     "because it is the day's odd-numbered prayer."
    ],
-   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word \"two rak'ahs\" to indicate that the pairing applies to every prayer, «في الحضر والسفر», so the travel prayer remained as it was, and the number of rak'ahs was increased in the prayer at home when he, peace and blessings be upon him, came to Medina; and the dawn prayer was left as it was because of the length of its recitation, and in some narrations the sunset prayer is excepted, for it was made obligatory at the outset as three rak'ahs; because it is the day's odd-numbered prayer.",
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Almighty commanded the prayers «حين فرضها ركعتين ركعتين»; she repeated the word «ركعتين» to indicate that the pairing applies to every prayer, «في الحضر والسفر», so the travel prayer remained as it was, and the number of rak'ahs was increased in the prayer at home when he, peace and blessings be upon him, came to Medina; and the dawn prayer was left as it was because of the length of its recitation, and in some narrations the sunset prayer is excepted, for it was made obligatory at the outset as three rak'ahs; because it is the day's odd-numbered prayer.",
    "glossaryTerms": [
     "s.allah",
     "s.ra",
@@ -421,6 +421,7 @@
    ],
    "keptArabic": [
     "حين فرضها ركعتين ركعتين",
+    "ركعتين",
     "في الحضر والسفر"
    ],
    "keptMore": [
@@ -431,6 +432,10 @@
     {
      "ar": "في الحضر والسفر",
      "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
     }
    ],
    "mark": "machine",

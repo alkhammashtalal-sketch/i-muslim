@@ -2571,11 +2571,8 @@
    "s.azza": {
     "ar": "عز وجل",
     "translit": "ʿazza wa-jall",
-    "render": "Exaltado",
-    "forms": [
-     "Poderoso y Majestuoso",
-     "Altísimo"
-    ],
+    "render": "Poderoso y Majestuoso",
+    "forms": [],
     "back": "the Mighty and Majestic",
     "hadeethenc": {
      "usage": "Exaltado",
@@ -2597,9 +2594,8 @@
      "سبحانه"
     ],
     "translit": "subḥānahu wa-taʿālā",
-    "render": "Alabado",
+    "render": "Glorificado y Exaltado",
     "forms": [
-     "Glorificado y Exaltado",
      "Glorificado"
     ],
     "back": "Glorified and Exalted is He",
