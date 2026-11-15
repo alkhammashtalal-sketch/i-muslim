@@ -268,6 +268,87 @@
    "reviewer": null
   },
   {
+   "id": "4302:sharh",
+   "hadith": "4302",
+   "field": "sharh",
+   "ar": "يأمر النبي صلى الله عليه وسلم بثلاثة أمور:\n\nالأول: تقوى الله وذلك بفعل الواجبات، وترك المحرمات، في كل مكان وزمان وحال، في السر والعلانية، وفي العافية والبلاء وغير ذلك.\n\nالثاني: إذا وقعت في سيئة، فافعل بعدها حسنة من صلاة وصدقة وبر وصلة وتوبة وغير ذلك، فإن ذلك يمحو السيئة. \n\nالثالث: عامل الناس بأخلاق حسنة، مِنْ تبسم في وجوههم، ورفق ولين وبذل معروف وكف أذى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "Peyğəmbər ﷺ üç şeyi əmr edir:",
+    "Birincisi: Allaha təqva — vacibləri yerinə yetirmək və haramları tərk etməklə, hər yerdə, hər zaman və hər halda, gizlində və aşkarda, sağlıqda və bəlada və s.",
+    "İkincisi: Əgər bir günaha düşsən, ondan sonra namaz, sədəqə, yaxşılıq, qohumluq əlaqəsi, tövbə və s. kimi bir yaxşı iş et, çünki bu günahı silir.",
+    "Üçüncüsü: İnsanlarla gözəl əxlaqla rəftar et: üzlərinə təbəssüm, mülayimlik və yumşaqlıq, yaxşılıq göstərmək və əziyyətdən çəkinmək."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Peyğəmbər ﷺ üç şeyi əmr edir:\n\nBirincisi: Allaha təqva — vacibləri yerinə yetirmək və haramları tərk etməklə, hər yerdə, hər zaman və hər halda, gizlində və aşkarda, sağlıqda və bəlada və s.\n\nİkincisi: Əgər bir günaha düşsən, ondan sonra namaz, sədəqə, yaxşılıq, qohumluq əlaqəsi, tövbə və s. kimi bir yaxşı iş et, çünki bu günahı silir.\n\nÜçüncüsü: İnsanlarla gözəl əxlaqla rəftar et: üzlərinə təbəssüm, mülayimlik və yumşaqlıq, yaxşılıq göstərmək və əziyyətdən çəkinmək.",
+   "backSentences": [
+    "The Prophet ﷺ commands three things:",
+    "The first: piety towards Allah — by doing the obligatory and leaving the forbidden, in every place, time and state, in secret and in public, in well-being and in affliction and so on.",
+    "The second: if you fall into a sin, do a good deed after it, such as prayer, charity, kindness, keeping family ties, repentance and so on, for that wipes out the sin.",
+    "The third: treat people with good character: smiling in their faces, gentleness and softness, giving what is good and holding back harm."
+   ],
+   "backTranslation": "The Prophet ﷺ commands three things: The first: piety towards Allah — by doing the obligatory and leaving the forbidden, in every place, time and state, in secret and in public, in well-being and in affliction and so on. The second: if you fall into a sin, do a good deed after it, such as prayer, charity, kindness, keeping family ties, repentance and so on, for that wipes out the sin. The third: treat people with good character: smiling in their faces, gentleness and softness, giving what is good and holding back harm.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4302:benefits",
+   "hadith": "4302",
+   "field": "benefits",
+   "ar": [
+    "فضل الله عزّ وجل على العباد في رحمته ومغفرته وعفوه.",
+    "اشتمل الحديث على الحقوق الثالثة: حق الله بالتقوى، وحق النفس بفعل الحسنات بعد السيئات، وحق الناس بالمعاملة بالأخلاق الحسنة.",
+    "الترغيب في فعل الحسنات بعد السيئات، وحسن الخلق من خصال التقوى، وإنما أفرد بالذكر للحاجة إلى بيانها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "Allahın, Qüdrət və Cəlal sahibinin, bəndələrə rəhməti, məğfirəti və əfvi ilə fəzli.",
+    "Hədis üç haqqı əhatə edir: Allahın haqqı təqva ilə, nəfsin haqqı günahlardan sonra yaxşılıq etməklə, insanların haqqı gözəl əxlaqla rəftarla.",
+    "Günahlardan sonra yaxşılıq etməyə təşviq, və gözəl əxlaq təqva xüsusiyyətlərindəndir, yalnız izahına ehtiyac olduğu üçün xüsusi olaraq zikr edilmişdir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Allahın, Qüdrət və Cəlal sahibinin, bəndələrə rəhməti, məğfirəti və əfvi ilə fəzli.",
+    "Hədis üç haqqı əhatə edir: Allahın haqqı təqva ilə, nəfsin haqqı günahlardan sonra yaxşılıq etməklə, insanların haqqı gözəl əxlaqla rəftarla.",
+    "Günahlardan sonra yaxşılıq etməyə təşviq, və gözəl əxlaq təqva xüsusiyyətlərindəndir, yalnız izahına ehtiyac olduğu üçün xüsusi olaraq zikr edilmişdir."
+   ],
+   "backSentences": [
+    "The bounty of Allah, Owner of Might and Majesty, towards the servants in His mercy, forgiveness and pardon.",
+    "The hadith includes three rights: the right of Allah through piety, the right of the soul through doing good deeds after bad ones, and the right of people through dealing with good character.",
+    "Encouragement to do good deeds after sins, and good character is among the traits of piety, and it was mentioned separately only because of the need to explain it."
+   ],
+   "backTranslation": "The bounty of Allah, Owner of Might and Majesty, towards the servants in His mercy, forgiveness and pardon. The hadith includes three rights: the right of Allah through piety, the right of the soul through doing good deeds after bad ones, and the right of people through dealing with good character. Encouragement to do good deeds after sins, and good character is among the traits of piety, and it was mentioned separately only because of the need to explain it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -683,6 +764,123 @@
    "termExceptions": {
     "s.sunnah": "«السنة» here is the year, not the Sunnah"
    },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:sharh",
+   "hadith": "4714",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ دمَ المسلم حرام، إلا إنْ فعل واحدة من خصال ثلاث: \n\nالأولى: مَن وقع في فاحشة الزنا، وقد تزوج بعقد صحيح؛ فيحل قتله بالرجم. \n\nالثانية: من قَتل نفسًا معصومة عمدًا بغير حق، قُتل بشروطه. \n\nالثالثة: الخارج عن جماعة المسلمين؛ إما بترك دينه الإسلام كله بالردة، أو المفارق بغير ردة بترك بعضه كأهل البغي، وقطاع الطريق، والمحاربين من الخوارج وغيرهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "Peyğəmbər ﷺ bəyan etdi ki, müsəlmanın qanı haramdır, yalnız üç xüsusiyyətdən birini etsə:",
+    "Birincisi: zina fahişəsinə düşən, və səhih nikahla evlənmiş olan;",
+    "onun qətli daşqalaq ilə halal olur.",
+    "İkincisi: haqsız yerə qəsdən qorunan bir cana qıyan, şərtlərinə görə öldürülür.",
+    "Üçüncüsü: müsəlmanların cəmaatından çıxan;",
+    "ya İslam dinini bütövlükdə tərk etməklə irtidad edərək, ya da irtidadsız, onun bir qismini tərk etməklə ayrılan, üsyançılar, yol kəsənlər və xaricilərdən və başqalarından döyüşənlər kimi."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": "Peyğəmbər ﷺ bəyan etdi ki, müsəlmanın qanı haramdır, yalnız üç xüsusiyyətdən birini etsə:\n\nBirincisi: zina fahişəsinə düşən, və səhih nikahla evlənmiş olan; onun qətli daşqalaq ilə halal olur.\n\nİkincisi: haqsız yerə qəsdən qorunan bir cana qıyan, şərtlərinə görə öldürülür.\n\nÜçüncüsü: müsəlmanların cəmaatından çıxan; ya İslam dinini bütövlükdə tərk etməklə irtidad edərək, ya da irtidadsız, onun bir qismini tərk etməklə ayrılan, üsyançılar, yol kəsənlər və xaricilərdən və başqalarından döyüşənlər kimi.",
+   "backSentences": [
+    "The Prophet ﷺ explained that the blood of a Muslim is forbidden, unless he does one of three things:",
+    "The first: one who falls into the indecency of fornication, and who has married by a valid contract;",
+    "so it becomes lawful to kill him by stoning.",
+    "The second: one who kills a protected soul intentionally without right, he is killed, with its conditions.",
+    "The third: one who leaves the community of the Muslims;",
+    "either by leaving his religion Islam entirely through apostasy, or one who separates without apostasy by leaving some of it, like the rebels, highway robbers, and fighters among the Kharijites and others."
+   ],
+   "backTranslation": "The Prophet ﷺ explained that the blood of a Muslim is forbidden, unless he does one of three things: The first: one who falls into the indecency of fornication, and who has married by a valid contract; so it becomes lawful to kill him by stoning. The second: one who kills a protected soul intentionally without right, he is killed, with its conditions. The third: one who leaves the community of the Muslims; either by leaving his religion Islam entirely through apostasy, or one who separates without apostasy by leaving some of it, like the rebels, highway robbers, and fighters among the Kharijites and others.",
+   "glossaryTerms": [
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:benefits",
+   "hadith": "4714",
+   "field": "benefits",
+   "ar": [
+    "تحريم فعل هذه الخصال الثلاث، وأن من فعل واحدة منها استحق عقوبة القتل: إما كفرًا، وهو المرتد عن الإسلام، وإما حدًّا، وهما: الثيب الزاني، والقاتل عمدًا.",
+    "وجوب حفظ الأعراض ونقائها.",
+    "وجوب احترام المسلم، وأنه معصوم الدم.",
+    "الحث على التزام جماعة المسلمين وعدم مفارقتهم.",
+    "حسن تعليم النبي صلى الله عليه وسلم حيث يَرِدُ كلامُه أحيانًا بالتقسيم؛ لأن التقسيم يحصر المسائل ويجمعها وهو أسرع حفظًا.",
+    "شرع الله الحدودَ؛ لردع الجناة، ولحماية المجتمع ووقايتِه من الجرائم.",
+    "تطبيق هذه الحدود هو من اختصاص ولي الأمر.",
+    "أسباب القتل أكثر من ثلاثة، ولكنها لا تخرج عنها، قال ابن العربي المالكي: ولا تخرج عن هذه الثلاثة بحال، فإنَّ مَن سَحَرَ أو سب نبيَّ الله كفر، فهو داخل في التارك لدينه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "Bu üç xüsusiyyəti etməyin haramlığı, və onlardan birini edənin qətl cəzasına layiq olduğu: ya küfrə görə — o İslamdan dönəndir, ya hədd olaraq — onlar: evli zinakar və qəsdən öldürəndir.",
+    "Namusu qorumağın və onun təmiz olmasının vacibliyi.",
+    "Müsəlmana hörmət etməyin vacibliyi, və onun qanının toxunulmaz olması.",
+    "Müsəlmanların cəmaatına bağlı qalmağa və onlardan ayrılmamağa təşviq.",
+    "Peyğəmbərin ﷺ təlimi gözəldir, çünki onun sözü bəzən bölgü ilə gəlir;",
+    "çünki bölgü məsələləri məhdudlaşdırır və toplayır, və daha tez əzbərlənir.",
+    "Allah hədləri şəriət etdi;",
+    "cinayətkarları çəkindirmək üçün, və cəmiyyəti qorumaq və cinayətlərdən sığortalamaq üçün.",
+    "Bu hədlərin tətbiqi dövlət başçısının səlahiyyətindədir.",
+    "Qətl səbəbləri üçdən çoxdur, lakin onlardan kənara çıxmır, İbn əl-Ərəbi əl-Maliki dedi: və heç bir halda bu üçdən kənara çıxmır, çünki kim sehr etsə və ya Allahın peyğəmbərini söysə, kafir olur, deməli o dinini tərk edənə daxildir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ],
+   "text": [
+    "Bu üç xüsusiyyəti etməyin haramlığı, və onlardan birini edənin qətl cəzasına layiq olduğu: ya küfrə görə — o İslamdan dönəndir, ya hədd olaraq — onlar: evli zinakar və qəsdən öldürəndir.",
+    "Namusu qorumağın və onun təmiz olmasının vacibliyi.",
+    "Müsəlmana hörmət etməyin vacibliyi, və onun qanının toxunulmaz olması.",
+    "Müsəlmanların cəmaatına bağlı qalmağa və onlardan ayrılmamağa təşviq.",
+    "Peyğəmbərin ﷺ təlimi gözəldir, çünki onun sözü bəzən bölgü ilə gəlir; çünki bölgü məsələləri məhdudlaşdırır və toplayır, və daha tez əzbərlənir.",
+    "Allah hədləri şəriət etdi; cinayətkarları çəkindirmək üçün, və cəmiyyəti qorumaq və cinayətlərdən sığortalamaq üçün.",
+    "Bu hədlərin tətbiqi dövlət başçısının səlahiyyətindədir.",
+    "Qətl səbəbləri üçdən çoxdur, lakin onlardan kənara çıxmır, İbn əl-Ərəbi əl-Maliki dedi: və heç bir halda bu üçdən kənara çıxmır, çünki kim sehr etsə və ya Allahın peyğəmbərini söysə, kafir olur, deməli o dinini tərk edənə daxildir."
+   ],
+   "backSentences": [
+    "The prohibition of doing these three things, and that whoever does one of them deserves the punishment of killing: either for disbelief — he is the one who turns away from Islam, or as a fixed penalty — and they are: the married fornicator and the intentional killer.",
+    "The obligation of protecting honour and its purity.",
+    "The obligation of respecting the Muslim, and that his blood is inviolable.",
+    "Encouragement to adhere to the community of the Muslims and not to separate from them.",
+    "The beauty of the Prophet's ﷺ teaching, as his speech sometimes comes in divisions;",
+    "because division limits and gathers the matters, and is memorized faster.",
+    "Allah legislated the fixed penalties;",
+    "to deter the offenders, and to protect society and shield it from crimes.",
+    "Applying these penalties is the authority of the head of state.",
+    "The causes of killing are more than three, but they do not go beyond them, Ibn al-Arabi al-Maliki said: and in no case does it go beyond these three, because whoever practices sorcery or insults the prophet of Allah becomes a disbeliever, so he is included among the one who leaves his religion."
+   ],
+   "backTranslation": "The prohibition of doing these three things, and that whoever does one of them deserves the punishment of killing: either for disbelief — he is the one who turns away from Islam, or as a fixed penalty — and they are: the married fornicator and the intentional killer. The obligation of protecting honour and its purity. The obligation of respecting the Muslim, and that his blood is inviolable. Encouragement to adhere to the community of the Muslims and not to separate from them. The beauty of the Prophet's ﷺ teaching, as his speech sometimes comes in divisions; because division limits and gathers the matters, and is memorized faster. Allah legislated the fixed penalties; to deter the offenders, and to protect society and shield it from crimes. Applying these penalties is the authority of the head of state. The causes of killing are more than three, but they do not go beyond them, Ibn al-Arabi al-Maliki said: and in no case does it go beyond these three, because whoever practices sorcery or insults the prophet of Allah becomes a disbeliever, so he is included among the one who leaves his religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
