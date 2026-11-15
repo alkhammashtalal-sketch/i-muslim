@@ -18,6 +18,9 @@ import { SourceFoot } from '../sources/ReportError'
 import { contentDir } from '../lang/served'
 import { UNDERSTAND } from './strings-understand'
 import { Understand } from './Understand'
+import { getSharhM2, type SharhFile } from './sharh-m2'
+import { sharhShown } from './sharh-m2-model'
+import { SharhM2 } from './SharhM2'
 import './hadith.css'
 import { shareLink } from '../../native/share'
 import { CardsSheet } from '../cards/LazyCardsSheet'
@@ -129,6 +132,9 @@ export function HadithPage({ id }: { id: string }) {
   const key = `${id}|${content}|${n}`
   const [res, setRes] = useState<{ key: string; state: 'ok' | 'missing' | 'error'; pair?: HadithPair } | null>(null)
   const [sameRes, setSameRes] = useState<{ id: string; items: HadithBrief[] } | null>(null)
+  // «معناه» (item A2 of 1.3): the reviewed translation of the Arabic explanation and benefits in the content language,
+  // read from its static file once the page opens (null: Arabic, none published, offline).
+  const [sharhRes, setSharhRes] = useState<{ key: string; file: SharhFile | null } | null>(null)
   // «تأكد من فهمك» (reply 0033 §أ2): the questions of the row in the quiz's language, and whether an answer has folded
   // the explanation (for this hadith only: the page stays mounted between hadiths).
   const qLang = quizLang(content)
@@ -166,6 +172,13 @@ export function HadithPage({ id }: { id: string }) {
       alive = false
     }
   }, [id, content, key, qLang])
+  useEffect(() => {
+    let alive = true
+    if (content !== 'ar') void getSharhM2(id, content).then((file) => alive && setSharhRes({ key, file }))
+    return () => {
+      alive = false
+    }
+  }, [id, content, key])
 
   // After an answer the explanation folds to its first lines; «الشرح كاملًا» shows only if there is more to read.
   const folded = foldedFor === key
@@ -247,6 +260,12 @@ export function HadithPage({ id }: { id: string }) {
   const exCut = quizOn ? folded && !more : long && !more
   const exFold = quizOn ? !!ex.explanation && folded && (exOverflows || more) : long
   const u = UNDERSTAND[lang]
+  // «معناه» under the Arabic, where the page shows HadeethEnc's Arabic explanation and benefits (decisions-1.3 #82); a
+  // language row with its own explanation shows that instead, and nothing of ours. HadeethEnc named once, at the end.
+  const sharhFile = sharhRes?.key === key ? sharhRes.file : null
+  const benefitsShown = !!quiz && !quizOn && ex.hints.length > 0
+  const m2Sharh = sharhShown(content, ex === ar && !!ex.explanation, sharhFile, 'sharh')
+  const m2Benefits = sharhShown(content, ex === ar && benefitsShown, sharhFile, 'benefits')
   const reread = () => {
     setMore(true)
     requestAnimationFrame(() => {
@@ -403,8 +422,9 @@ export function HadithPage({ id }: { id: string }) {
                 <IconChevronOpen open={more} />
               </button>
             )}
+            {sharhFile && m2Sharh && <SharhM2 file={sharhFile} row={m2Sharh} field="sharh" withSource={!m2Benefits} />}
             {/* With the quiz, the benefits have their own part after it (folded until an answer); while it loads, none. */}
-            {quiz && !quizOn && ex.hints.length > 0 && (
+            {benefitsShown && (
               <>
                 <p className="hd-part-sub">{s.benefits}</p>
                 <ol className="hd-hints" lang={exLang} dir={RTL.has(exLang) ? 'rtl' : 'ltr'}>
@@ -417,6 +437,7 @@ export function HadithPage({ id }: { id: string }) {
                     </li>
                   ))}
                 </ol>
+                {sharhFile && m2Benefits && <SharhM2 file={sharhFile} row={m2Benefits} field="benefits" withSource />}
               </>
             )}
             {ar.words.length > 0 && (

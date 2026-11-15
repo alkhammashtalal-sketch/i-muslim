@@ -294,7 +294,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 9843,
+    "arabicOnly": 9816,
     "absent": 1473,
     "latinLeak": 0
    },
@@ -385,14 +385,14 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 189,
+    "englishOnly": 79,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10177,
+    "arabicOnly": 10148,
     "absent": 1532,
     "latinLeak": 0
    },
@@ -490,7 +490,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10059,
+    "arabicOnly": 10029,
     "absent": 1400,
     "latinLeak": 0
    },
@@ -581,7 +581,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 1707,
+    "englishOnly": 1395,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -686,7 +686,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10377,
+    "arabicOnly": 10344,
     "absent": 1307,
     "latinLeak": 0
    },
@@ -784,7 +784,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 11457,
+    "arabicOnly": 11411,
     "absent": 1485,
     "latinLeak": 0
    },
@@ -882,7 +882,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10981,
+    "arabicOnly": 10955,
     "absent": 1510,
     "latinLeak": 0
    },
@@ -1659,7 +1659,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 2233,
+    "englishOnly": 1973,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -3031,7 +3031,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 1405,
+    "englishOnly": 1139,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0

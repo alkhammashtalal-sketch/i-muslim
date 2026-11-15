@@ -1,0 +1,1968 @@
+{
+ "lang": "fr",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into French by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in French has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 656,
+  "rows": 1312
+ },
+ "rows": [
+  {
+   "id": "3087:sharh",
+   "hadith": "3087",
+   "field": "sharh",
+   "ar": "سَألَ النبيَّ صلى الله عليه وسلم رجلٌ أعرابيٌّ مِمّن يَسكن الصحراء: عن وقت قيام الساعة؟ \n\nفقال له صلى الله عليه وسلم: وما أعددتَ لها من العمل الصالح؟ \n\nفقال السائل: ما أعددتُ لها كبيرَ عملٍ إلا أني أحبُّ اللهَ ورسولَه، ولم يذكر غيرَها من العبادات القلبية والبدنية والمالية؛ لأنها كلُّها فروع للمحبة مترتبة عليها، ولأن المحبة الصادقة باعثة للاجتهاد في العمل الصالح.\n\nفقال له صلى الله عليه وسلم: إنك مع مَن أحببتَ في الجنة. \n\nففرح أصحابُ النبيِّ صلى الله عليه وسلم بهذه البشرى فرحًا شديدًا.\n\nثم أَخبرَ أنسٌ رضي الله عنه أنه يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر، ويرجو أن يكون معهم، وإن كان عملُه ليس مثلَ عملِهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "Un homme, un Bédouin d'entre ceux qui habitent le désert, interrogea le Prophète, sur lui la paix et le salut, sur le moment où l'Heure se lèvera.",
+    "Il lui dit, sur lui la paix et le salut : et qu'as-tu préparé pour elle comme bonne œuvre ?",
+    "Alors le demandeur dit : je n'ai pas préparé pour elle beaucoup d'œuvre, «إلا أني أحبُّ اللهَ ورسولَه», et il n'a pas mentionné les autres adorations du cœur, du corps et des biens ;",
+    "car toutes sont des branches de l'amour, qui en découlent, et parce que l'amour sincère pousse à s'appliquer à la bonne œuvre.",
+    "Il lui dit, sur lui la paix et le salut : certes tu es «مع مَن أحببتَ» au Paradis.",
+    "Les Compagnons du Prophète, sur lui la paix et le salut, se réjouirent vivement de cette bonne nouvelle.",
+    "Puis Anas, qu'Allah l'agrée, informa qu'il aime le Prophète, sur lui la paix et le salut, Abû Bakr et 'Umar, et qu'il espère être avec eux, même si son œuvre n'est pas semblable à la leur."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": "Un homme, un Bédouin d'entre ceux qui habitent le désert, interrogea le Prophète, sur lui la paix et le salut, sur le moment où l'Heure se lèvera.\n\nIl lui dit, sur lui la paix et le salut : et qu'as-tu préparé pour elle comme bonne œuvre ?\n\nAlors le demandeur dit : je n'ai pas préparé pour elle beaucoup d'œuvre, «إلا أني أحبُّ اللهَ ورسولَه», et il n'a pas mentionné les autres adorations du cœur, du corps et des biens ; car toutes sont des branches de l'amour, qui en découlent, et parce que l'amour sincère pousse à s'appliquer à la bonne œuvre.\n\nIl lui dit, sur lui la paix et le salut : certes tu es «مع مَن أحببتَ» au Paradis.\n\nLes Compagnons du Prophète, sur lui la paix et le salut, se réjouirent vivement de cette bonne nouvelle.\n\nPuis Anas, qu'Allah l'agrée, informa qu'il aime le Prophète, sur lui la paix et le salut, Abû Bakr et 'Umar, et qu'il espère être avec eux, même si son œuvre n'est pas semblable à la leur.",
+   "backSentences": [
+    "A man, a Bedouin of those who live in the desert, questioned the Prophet, peace and blessings be upon him, about the time when the Hour will rise.",
+    "He said to him, peace and blessings be upon him: and what have you prepared for it as a good deed?",
+    "Then the questioner said: I have not prepared for it much deed, «إلا أني أحبُّ اللهَ ورسولَه», and he did not mention the other acts of worship of the heart, the body and wealth;",
+    "because all of them are branches of love, which result from it, and because sincere love drives one to strive in the good deed.",
+    "He said to him, peace and blessings be upon him: surely you are «مع مَن أحببتَ» in Paradise.",
+    "The Companions of the Prophet, peace and blessings be upon him, rejoiced greatly at this good news.",
+    "Then Anas, may Allah be pleased with him, reported that he loves the Prophet, peace and blessings be upon him, Abu Bakr and Umar, and that he hopes to be with them, even if his deed is not like theirs."
+   ],
+   "backTranslation": "A man, a Bedouin of those who live in the desert, questioned the Prophet, peace and blessings be upon him, about the time when the Hour will rise. He said to him, peace and blessings be upon him: and what have you prepared for it as a good deed? Then the questioner said: I have not prepared for it much deed, «إلا أني أحبُّ اللهَ ورسولَه», and he did not mention the other acts of worship of the heart, the body and wealth; because all of them are branches of love, which result from it, and because sincere love drives one to strive in the good deed. He said to him, peace and blessings be upon him: surely you are «مع مَن أحببتَ» in Paradise. The Companions of the Prophet, peace and blessings be upon him, rejoiced greatly at this good news. Then Anas, may Allah be pleased with him, reported that he loves the Prophet, peace and blessings be upon him, Abu Bakr and Umar, and that he hopes to be with them, even if his deed is not like theirs.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا أني أحبُّ اللهَ ورسولَه",
+    "مع مَن أحببتَ"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أني أحبُّ اللهَ ورسولَه",
+     "why": "speech"
+    },
+    {
+     "ar": "مع مَن أحببتَ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3087:benefits",
+   "hadith": "3087",
+   "field": "benefits",
+   "ar": [
+    "حكمة رسول الله صلى الله عليه وسلم في إجابة السائل، حيث دلَّه على الذي يهمه وينجيه، وهو: الاستعداد للآخرة بما ينفع والعمل الصالح.",
+    "أخفى اللهُ علمَ الساعة على العباد ليبقى المرء مستعدًّا متجهزًا للقاء الله.",
+    "فضل محبة الله ورسوله والصالحين من المؤمنين، والتحذير من محبة المشركين.",
+    "قوله صلى الله عليه وسلم: أنت مع من أحببت. ليس المراد التساوي في الدرجة والمنزلة، بل المراد كونهم في الجنة بحيث يتمكَّن كل واحد منهم من رؤية الآخر وإن بَعُد المكان.",
+    "توجيه المسلم للانشغال بالأصلح والأنفع له، وترك السؤال عما لا ينفعه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "La sagesse du Messager d'Allah, sur lui la paix et le salut, dans sa réponse au demandeur, puisqu'il l'a orienté vers ce qui lui importe et le sauve : se préparer à l'au-delà par ce qui est utile et par la bonne œuvre.",
+    "Allah a caché aux serviteurs la connaissance de l'Heure afin que l'homme reste préparé et équipé pour la rencontre d'Allah.",
+    "Le mérite d'aimer Allah, Son Messager et les gens de bien parmi les croyants, et la mise en garde contre l'amour des polythéistes.",
+    "Sa parole, sur lui la paix et le salut : «أنت مع من أحببت».",
+    "Ce qui est visé n'est pas l'égalité de degré et de rang, mais le fait qu'ils soient au Paradis de telle sorte que chacun d'eux puisse voir l'autre, même si le lieu est éloigné.",
+    "L'orientation du musulman vers l'occupation de ce qui est le plus convenable et le plus utile pour lui, et l'abandon de la question sur ce qui ne lui est pas utile."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "La sagesse du Messager d'Allah, sur lui la paix et le salut, dans sa réponse au demandeur, puisqu'il l'a orienté vers ce qui lui importe et le sauve : se préparer à l'au-delà par ce qui est utile et par la bonne œuvre.",
+    "Allah a caché aux serviteurs la connaissance de l'Heure afin que l'homme reste préparé et équipé pour la rencontre d'Allah.",
+    "Le mérite d'aimer Allah, Son Messager et les gens de bien parmi les croyants, et la mise en garde contre l'amour des polythéistes.",
+    "Sa parole, sur lui la paix et le salut : «أنت مع من أحببت». Ce qui est visé n'est pas l'égalité de degré et de rang, mais le fait qu'ils soient au Paradis de telle sorte que chacun d'eux puisse voir l'autre, même si le lieu est éloigné.",
+    "L'orientation du musulman vers l'occupation de ce qui est le plus convenable et le plus utile pour lui, et l'abandon de la question sur ce qui ne lui est pas utile."
+   ],
+   "backSentences": [
+    "The wisdom of the Messenger of Allah, peace and blessings be upon him, in his answer to the questioner, since he guided him to what matters to him and saves him: preparing for the afterlife by what is useful and by the good deed.",
+    "Allah has hidden from the servants the knowledge of the Hour so that a person remains prepared and equipped for the meeting with Allah.",
+    "The merit of loving Allah, His Messenger and the righteous among the believers, and the warning against loving the polytheists.",
+    "His saying, peace and blessings be upon him: «أنت مع من أحببت».",
+    "What is meant is not equality of degree and rank, but that they be in Paradise in such a way that each of them can see the other, even if the place is distant.",
+    "The guidance of the Muslim toward occupying himself with what is most fitting and most useful for him, and abandoning the question about what is not useful to him."
+   ],
+   "backTranslation": "The wisdom of the Messenger of Allah, peace and blessings be upon him, in his answer to the questioner, since he guided him to what matters to him and saves him: preparing for the afterlife by what is useful and by the good deed. Allah has hidden from the servants the knowledge of the Hour so that a person remains prepared and equipped for the meeting with Allah. The merit of loving Allah, His Messenger and the righteous among the believers, and the warning against loving the polytheists. His saying, peace and blessings be upon him: «أنت مع من أحببت». What is meant is not equality of degree and rank, but that they be in Paradise in such a way that each of them can see the other, even if the place is distant. The guidance of the Muslim toward occupying himself with what is most fitting and most useful for him, and abandoning the question about what is not useful to him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنت مع من أحببت"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنت مع من أحببت",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3185:sharh",
+   "hadith": "3185",
+   "field": "sharh",
+   "ar": "دخل النبي صلى الله عليه وسلم المسجد، فدخل بعده رجل فصلى ركعتين مسرعًا، ولم يطمئن في قيامه وركوعه وسجوده، وكان النبي صلى الله عليه وسلم يَرْمُقُه في صلاته، فجاء إلى النبي صلى الله عليه وسلم وهو جالس في ناحية المسجد فسلم عليه، فردَّ عليه السلام، وقال له: \n\nارجع فأعد صلاتك؛ فإنك لم تصل. \n\nفرجع يصلي مسرعًا كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال له: \n\nارجع فصل؛ فإنك لم تصل، فَعَل ذلك ثلاثًا. \n\nفقال الرجل: والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني، فقال له صلى الله عليه وسلم: \n\nإذا قُمتَ إلى الصلاة فكبّر تكبيرة الإحرام، ثم اقرأ بأم القرآن وبما شاء الله أن تقرأ، ثم اركع حتى تطمئن راكعًا بأن تجعل راحتيك على ركبتيك وامدد ظهرك وتمكَّن لركوعك، ثم ارفع وأقم صلبك حتى ترجع العظام إلى مفاصلها وتستوي قائمًا، ثم اسجد حتى تطمئن ساجدًا بأن تمكِّن الجبهة مع الأنف، واليدين والركبتين وأطراف أصابع القدمين على الأرض، ثم ارفع حتى تطمئن جالسًا بين السجدتين، ثم افعل ذلك في كل ركعة من صلاتك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Le Prophète, sur lui la paix et le salut, entra dans la mosquée, et après lui entra un homme qui pria deux rak'ahs en hâte, sans s'apaiser dans sa station debout, son inclinaison et sa prosternation, tandis que le Prophète, sur lui la paix et le salut, l'observait du coin de l'œil dans sa prière ; il vint auprès du Prophète, sur lui la paix et le salut, qui était assis dans un coin de la mosquée, le salua, et celui-ci lui rendit le salut et lui dit :",
+    "Retourne et refais ta prière ;",
+    "«فإنك لم تصل».",
+    "Il retourna prier en hâte «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» lui :",
+    "Retourne et prie ;",
+    "«فإنك لم تصل» ; il fit cela trois fois.",
+    "Alors l'homme dit : «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني», et il lui dit, sur lui la paix et le salut :",
+    "«إذا قُمتَ إلى الصلاة فكبّر» le takbîr d'ouverture, puis récite la Mère du Coran et ce qu'Allah veut que tu récites, puis «ثم اركع حتى تطمئن راكعًا» en posant tes paumes sur tes genoux, en étendant ton dos et en te stabilisant dans ton inclinaison, puis relève-toi et redresse ton dos jusqu'à ce que les os retournent à leurs articulations et que tu te redresses «قائمًا، ثم اسجد حتى تطمئن ساجدًا» en assurant au front avec le nez, aux deux mains, aux genoux et aux extrémités des orteils leur appui sur le sol, puis «ثم ارفع حتى تطمئن جالسًا» entre les deux prosternations, puis fais cela à chaque rak'ah de ta prière."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "Le Prophète, sur lui la paix et le salut, entra dans la mosquée, et après lui entra un homme qui pria deux rak'ahs en hâte, sans s'apaiser dans sa station debout, son inclinaison et sa prosternation, tandis que le Prophète, sur lui la paix et le salut, l'observait du coin de l'œil dans sa prière ; il vint auprès du Prophète, sur lui la paix et le salut, qui était assis dans un coin de la mosquée, le salua, et celui-ci lui rendit le salut et lui dit :\n\nRetourne et refais ta prière ; «فإنك لم تصل».\n\nIl retourna prier en hâte «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» lui :\n\nRetourne et prie ; «فإنك لم تصل» ; il fit cela trois fois.\n\nAlors l'homme dit : «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني», et il lui dit, sur lui la paix et le salut :\n\n«إذا قُمتَ إلى الصلاة فكبّر» le takbîr d'ouverture, puis récite la Mère du Coran et ce qu'Allah veut que tu récites, puis «ثم اركع حتى تطمئن راكعًا» en posant tes paumes sur tes genoux, en étendant ton dos et en te stabilisant dans ton inclinaison, puis relève-toi et redresse ton dos jusqu'à ce que les os retournent à leurs articulations et que tu te redresses «قائمًا، ثم اسجد حتى تطمئن ساجدًا» en assurant au front avec le nez, aux deux mains, aux genoux et aux extrémités des orteils leur appui sur le sol, puis «ثم ارفع حتى تطمئن جالسًا» entre les deux prosternations, puis fais cela à chaque rak'ah de ta prière.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, entered the mosque, and after him a man entered who prayed two rak'ahs in haste, without calming himself in his standing, his bowing and his prostration, while the Prophet, peace and blessings be upon him, was watching him out of the corner of his eye in his prayer; he came to the Prophet, peace and blessings be upon him, who was sitting in a corner of the mosque, greeted him, and he returned the greeting to him and said to him:",
+    "Go back and redo your prayer;",
+    "«فإنك لم تصل».",
+    "So he went back to pray in haste «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» him:",
+    "Go back and pray;",
+    "«فإنك لم تصل»; he did that three times.",
+    "Then the man said: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني», and he said to him, peace and blessings be upon him:",
+    "«إذا قُمتَ إلى الصلاة فكبّر» the opening takbir, then recite the Mother of the Quran and what Allah wills that you recite, then «ثم اركع حتى تطمئن راكعًا» placing your palms on your knees, stretching out your back and settling in your bowing, then rise and straighten your back until the bones return to their joints and you straighten up «قائمًا، ثم اسجد حتى تطمئن ساجدًا» making the forehead with the nose, the two hands, the knees and the tips of the toes rest on the ground, then «ثم ارفع حتى تطمئن جالسًا» between the two prostrations, then do that in every rak'ah of your prayer."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, entered the mosque, and after him a man entered who prayed two rak'ahs in haste, without calming himself in his standing, his bowing and his prostration, while the Prophet, peace and blessings be upon him, was watching him out of the corner of his eye in his prayer; he came to the Prophet, peace and blessings be upon him, who was sitting in a corner of the mosque, greeted him, and he returned the greeting to him and said to him: Go back and redo your prayer; «فإنك لم تصل». So he went back to pray in haste «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» him: Go back and pray; «فإنك لم تصل»; he did that three times. Then the man said: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني», and he said to him, peace and blessings be upon him: «إذا قُمتَ إلى الصلاة فكبّر» the opening takbir, then recite the Mother of the Quran and what Allah wills that you recite, then «ثم اركع حتى تطمئن راكعًا» placing your palms on your knees, stretching out your back and settling in your bowing, then rise and straighten your back until the bones return to their joints and you straighten up «قائمًا، ثم اسجد حتى تطمئن ساجدًا» making the forehead with the nose, the two hands, the knees and the tips of the toes rest on the ground, then «ثم ارفع حتى تطمئن جالسًا» between the two prostrations, then do that in every rak'ah of your prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.masjid",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فإنك لم تصل",
+    "كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال",
+    "فإنك لم تصل",
+    "والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني",
+    "إذا قُمتَ إلى الصلاة فكبّر",
+    "ثم اركع حتى تطمئن راكعًا",
+    "قائمًا، ثم اسجد حتى تطمئن ساجدًا",
+    "ثم ارفع حتى تطمئن جالسًا"
+   ],
+   "keptMore": [
+    {
+     "ar": "فإنك لم تصل",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنك لم تصل",
+     "why": "speech"
+    },
+    {
+     "ar": "والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا قُمتَ إلى الصلاة فكبّر",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم اركع حتى تطمئن راكعًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم ارفع حتى تطمئن جالسًا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3185:benefits",
+   "hadith": "3185",
+   "field": "benefits",
+   "ar": [
+    "هذه الأركان للصلاة، لا تسقط لا سهوًا ولا جهلًا، بدليل أمر المصلي بالإعادة، ولم يَكتفِ النبي عليه الصلاة والسلام بتعليمه.",
+    "الطمأنينة ركن من أركان الصلاة.",
+    "قال النووي: وفيه أن من أخلَّ ببعض واجبات الصلاة لا تصح صلاته.",
+    "قال النووي: وفيه الرفق بالمتعلم والجاهل وملاطفته، وإيضاح المسألة له وتلخيص المقاصد، والاقتصار في حقه على المهم دون المكملات التي لا يحتمل حاله حفظها والقيام بها.",
+    "قال النووي: وفيه أن المفتي إذا سئل عن شيء وكان هناك شيء آخر يحتاج إليه السائل ولم يسأله عنه يستحب له أن يذكره له، ويكون هذا من النصيحة لا من الكلام فيما لا يعني.",
+    "فضيلة الاعتراف بالتقصير لقوله: \"لا أحسن غيره فعلمني\".",
+    "قال ابن حجر: وفيه الأمر بالمعروف والنهي عن المنكر، وطلب المتعلم من العالم أن يعلمه.",
+    "استحباب السلام عند اللقاء، ووجوب رده، وأنه يستحب تكراره إذا تكرر اللقاء وإنْ قرُب العهد، وأنه يجب رده في كل مرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Ces piliers de la prière ne tombent ni par oubli ni par ignorance, la preuve en étant qu'il a ordonné à celui qui priait de refaire sa prière, et que le Prophète, sur lui la paix et le salut, ne s'est pas contenté de lui enseigner.",
+    "L'apaisement est l'un des piliers de la prière.",
+    "An-Nawawî a dit : il s'y trouve que celui qui manque à certaines des obligations de la prière, sa prière n'est pas valide.",
+    "An-Nawawî a dit : il s'y trouve la douceur envers l'apprenant et l'ignorant et la bienveillance à son égard, l'éclaircissement de la question pour lui et la synthèse des buts, et le fait de se limiter, pour lui, à l'essentiel, sans les compléments dont son état ne lui permet ni de les retenir ni de les accomplir.",
+    "An-Nawawî a dit : il s'y trouve que, lorsque le muftî est interrogé sur une chose et qu'il y a là une autre chose dont le demandeur a besoin et sur laquelle il ne l'a pas interrogé, il lui est recommandé de la lui mentionner, et cela relève du bon conseil, non de la parole sur ce qui ne concerne pas.",
+    "Le mérite de reconnaître son insuffisance, d'après sa parole : «لا أحسن غيره فعلمني».",
+    "Ibn Hajar a dit : il s'y trouve l'ordre du bien et l'interdiction du blâmable, et la demande de l'apprenant au savant de lui enseigner.",
+    "La recommandation du salut à la rencontre, l'obligation de le rendre, le fait qu'il est recommandé de le répéter lorsque la rencontre se répète même si le moment en est proche, et qu'il est obligatoire de le rendre chaque fois."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ces piliers de la prière ne tombent ni par oubli ni par ignorance, la preuve en étant qu'il a ordonné à celui qui priait de refaire sa prière, et que le Prophète, sur lui la paix et le salut, ne s'est pas contenté de lui enseigner.",
+    "L'apaisement est l'un des piliers de la prière.",
+    "An-Nawawî a dit : il s'y trouve que celui qui manque à certaines des obligations de la prière, sa prière n'est pas valide.",
+    "An-Nawawî a dit : il s'y trouve la douceur envers l'apprenant et l'ignorant et la bienveillance à son égard, l'éclaircissement de la question pour lui et la synthèse des buts, et le fait de se limiter, pour lui, à l'essentiel, sans les compléments dont son état ne lui permet ni de les retenir ni de les accomplir.",
+    "An-Nawawî a dit : il s'y trouve que, lorsque le muftî est interrogé sur une chose et qu'il y a là une autre chose dont le demandeur a besoin et sur laquelle il ne l'a pas interrogé, il lui est recommandé de la lui mentionner, et cela relève du bon conseil, non de la parole sur ce qui ne concerne pas.",
+    "Le mérite de reconnaître son insuffisance, d'après sa parole : «لا أحسن غيره فعلمني».",
+    "Ibn Hajar a dit : il s'y trouve l'ordre du bien et l'interdiction du blâmable, et la demande de l'apprenant au savant de lui enseigner.",
+    "La recommandation du salut à la rencontre, l'obligation de le rendre, le fait qu'il est recommandé de le répéter lorsque la rencontre se répète même si le moment en est proche, et qu'il est obligatoire de le rendre chaque fois."
+   ],
+   "backSentences": [
+    "These pillars of the prayer do not fall away either through forgetfulness or through ignorance, the proof being that he ordered the one who was praying to redo his prayer, and that the Prophet, peace and blessings be upon him, was not content with teaching him.",
+    "Calm is one of the pillars of the prayer.",
+    "An-Nawawi said: it contains that whoever neglects some of the obligations of the prayer, his prayer is not valid.",
+    "An-Nawawi said: it contains gentleness toward the learner and the ignorant and kindness to him, clarification of the question for him and a synthesis of the aims, and limiting oneself, for him, to the essential, without the complements that his state does not permit him either to retain or to carry out.",
+    "An-Nawawi said: it contains that, when the mufti is asked about one thing and there is another thing that the questioner needs and has not asked him about, it is recommended for him to mention it to him, and this is part of good advice, not of speech about what does not concern.",
+    "The merit of acknowledging one's shortcoming, according to his saying: «لا أحسن غيره فعلمني».",
+    "Ibn Hajar said: it contains the command of the good and the prohibition of the blameworthy, and the learner's request to the scholar to teach him.",
+    "The recommendation of the greeting upon meeting, the obligation to return it, that it is recommended to repeat it when the meeting is repeated even if the time is near, and that it is obligatory to return it every time."
+   ],
+   "backTranslation": "These pillars of the prayer do not fall away either through forgetfulness or through ignorance, the proof being that he ordered the one who was praying to redo his prayer, and that the Prophet, peace and blessings be upon him, was not content with teaching him. Calm is one of the pillars of the prayer. An-Nawawi said: it contains that whoever neglects some of the obligations of the prayer, his prayer is not valid. An-Nawawi said: it contains gentleness toward the learner and the ignorant and kindness to him, clarification of the question for him and a synthesis of the aims, and limiting oneself, for him, to the essential, without the complements that his state does not permit him either to retain or to carry out. An-Nawawi said: it contains that, when the mufti is asked about one thing and there is another thing that the questioner needs and has not asked him about, it is recommended for him to mention it to him, and this is part of good advice, not of speech about what does not concern. The merit of acknowledging one's shortcoming, according to his saying: «لا أحسن غيره فعلمني». Ibn Hajar said: it contains the command of the good and the prohibition of the blameworthy, and the learner's request to the scholar to teach him. The recommendation of the greeting upon meeting, the obligation to return it, that it is recommended to repeat it when the meeting is repeated even if the time is near, and that it is obligatory to return it every time.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا أحسن غيره فعلمني"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Mu'âdhah al-'Adawiyyah interrogea la Mère des croyants 'Â'ishah, qu'Allah l'agrée, en disant : «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "Elle lui dit : Es-tu des Khawârij, les Harûriyya, qui multiplient les questions par obstination et par rigueur excessive ?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» les règles, avec le Prophète, sur lui la paix et le salut, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Mu'âdhah al-'Adawiyyah interrogea la Mère des croyants 'Â'ishah, qu'Allah l'agrée, en disant : «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»\n\nElle lui dit : Es-tu des Khawârij, les Harûriyya, qui multiplient les questions par obstination et par rigueur excessive ?\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» les règles, avec le Prophète, sur lui la paix et le salut, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "backSentences": [
+    "Mu'adhah al-'Adawiyyah questioned the Mother of the Believers 'A'ishah, may Allah be pleased with her, saying: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "She said to her: Are you one of the Khawarij, the Haruriyyah, who multiply questions out of obstinacy and excessive strictness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» the periods, with the Prophet, peace and blessings be upon him, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "backTranslation": "Mu'adhah al-'Adawiyyah questioned the Mother of the Believers 'A'ishah, may Allah be pleased with her, saying: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» She said to her: Are you one of the Khawarij, the Haruriyyah, who multiply questions out of obstinacy and excessive strictness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» the periods, with the Prophet, peace and blessings be upon him, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Le blâme adressé à quiconque pose une question par obstination et par esprit de dispute.",
+    "Les Harûriyya : nom rattaché à une bourgade près de Kûfa, appelée « Harûrâ' » : une secte parmi les Khawârij ; elle l'a assimilée à eux en raison de leur rigueur excessive dans leur affaire, de la multitude de leurs questions et de leur obstination à les poser.",
+    "L'explication donnée par l'enseignant à celui qui la demande pour apprendre et chercher la guidance.",
+    "Répondre par le texte est préférable ;",
+    "car 'Â'ishah, qu'Allah l'agrée, n'a pas abordé le sens sur lequel la demandeuse l'interrogeait ;",
+    "et cela parce que répondre par le texte coupe plus nettement court à l'objection.",
+    "La soumission au jugement d'Allah et de Son Messager, sur lui la paix et le salut, même si le serviteur n'en connaît pas la sagesse.",
+    "An-Nawawî a dit : le sens de la parole de 'Â'ishah, qu'Allah l'agrée, est qu'une secte parmi les Khawârij obligent la femme en règles à rattraper la prière manquée durant la période des règles, ce qui est contraire au consensus des musulmans ; et cette interrogation que 'Â'ishah a posée est une interrogation de désapprobation, c'est-à-dire : telle est la voie des Harûriyya, et quelle mauvaise voie."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "Le blâme adressé à quiconque pose une question par obstination et par esprit de dispute.",
+    "Les Harûriyya : nom rattaché à une bourgade près de Kûfa, appelée « Harûrâ' » : une secte parmi les Khawârij ; elle l'a assimilée à eux en raison de leur rigueur excessive dans leur affaire, de la multitude de leurs questions et de leur obstination à les poser.",
+    "L'explication donnée par l'enseignant à celui qui la demande pour apprendre et chercher la guidance.",
+    "Répondre par le texte est préférable ; car 'Â'ishah, qu'Allah l'agrée, n'a pas abordé le sens sur lequel la demandeuse l'interrogeait ; et cela parce que répondre par le texte coupe plus nettement court à l'objection.",
+    "La soumission au jugement d'Allah et de Son Messager, sur lui la paix et le salut, même si le serviteur n'en connaît pas la sagesse.",
+    "An-Nawawî a dit : le sens de la parole de 'Â'ishah, qu'Allah l'agrée, est qu'une secte parmi les Khawârij obligent la femme en règles à rattraper la prière manquée durant la période des règles, ce qui est contraire au consensus des musulmans ; et cette interrogation que 'Â'ishah a posée est une interrogation de désapprobation, c'est-à-dire : telle est la voie des Harûriyya, et quelle mauvaise voie."
+   ],
+   "backSentences": [
+    "The blame directed at anyone who asks a question out of obstinacy and a spirit of dispute.",
+    "The Haruriyyah: a name attached to a small town near Kufa, called «Haruraʾ»: a sect among the Khawarij; she likened her to them because of their excessive strictness in their affair, the multitude of their questions and their obstinacy in asking them.",
+    "The explanation given by the teacher to the one who asks for it in order to learn and seek guidance.",
+    "Answering with the text is preferable;",
+    "because 'A'ishah, may Allah be pleased with her, did not address the meaning about which the questioner was asking her;",
+    "and that is because answering with the text cuts off the objection more sharply.",
+    "Submission to the judgment of Allah and of His Messenger, peace and blessings be upon him, even if the servant does not know the wisdom.",
+    "An-Nawawi said: the meaning of the saying of 'A'ishah, may Allah be pleased with her, is that a sect among the Khawarij oblige the menstruating woman to make up the prayer missed during the period of the periods, which is contrary to the consensus of the Muslims; and this question that 'A'ishah asked is a question of disapproval, that is: this is the way of the Haruriyyah, and what a bad way."
+   ],
+   "backTranslation": "The blame directed at anyone who asks a question out of obstinacy and a spirit of dispute. The Haruriyyah: a name attached to a small town near Kufa, called «Haruraʾ»: a sect among the Khawarij; she likened her to them because of their excessive strictness in their affair, the multitude of their questions and their obstinacy in asking them. The explanation given by the teacher to the one who asks for it in order to learn and seek guidance. Answering with the text is preferable; because 'A'ishah, may Allah be pleased with her, did not address the meaning about which the questioner was asking her; and that is because answering with the text cuts off the objection more sharply. Submission to the judgment of Allah and of His Messenger, peace and blessings be upon him, even if the servant does not know the wisdom. An-Nawawi said: the meaning of the saying of 'A'ishah, may Allah be pleased with her, is that a sect among the Khawarij oblige the menstruating woman to make up the prayer missed during the period of the periods, which is contrary to the consensus of the Muslims; and this question that 'A'ishah asked is a question of disapproval, that is: this is the way of the Haruriyyah, and what a bad way.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3534:sharh",
+   "hadith": "3534",
+   "field": "sharh",
+   "ar": "بَيّنَ النبيُّ صلى الله عليه وسلم أنَّ مِن شروط صِحةِ الصلاةِ: الطهارةُ، فيَجبُ على مَن أرادَ الصلاةَ أنْ يتوضأ إنْ كان قد حصل منه ناقِضٌ من نواقض الوضوء؛ كالغائط أو البول أو النوم أو غيرِها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3534",
+   "sentences": [
+    "Le Prophète, sur lui la paix et le salut, a exposé que parmi les conditions de validité de la prière il y a la purification ; il faut donc que celui qui veut prier fasse ses ablutions si lui est survenu l'un des annulatifs des ablutions ;",
+    "comme les selles, l'urine, le sommeil ou autres."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Le Prophète, sur lui la paix et le salut, a exposé que parmi les conditions de validité de la prière il y a la purification ; il faut donc que celui qui veut prier fasse ses ablutions si lui est survenu l'un des annulatifs des ablutions ; comme les selles, l'urine, le sommeil ou autres.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, set out that among the conditions of validity of the prayer there is purification; it is therefore necessary for the one who wants to pray to perform his ablutions if one of the nullifiers of the ablutions has occurred to him;",
+    "like stool, urine, sleep or others."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, set out that among the conditions of validity of the prayer there is purification; it is therefore necessary for the one who wants to pray to perform his ablutions if one of the nullifiers of the ablutions has occurred to him; like stool, urine, sleep or others.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3534:benefits",
+   "hadith": "3534",
+   "field": "benefits",
+   "ar": [
+    "صلاةُ المُحْدِثِ لا تُقبل حتى يتطهرَ بالغسل من الحَدَث الأكبر وبالوضوء من الأصغر.",
+    "الوضوء هو أَخْذُ ماءٍ وإدارته في الفم وإخراجه، ثم سحب الماء بنَفَسه إلى باطن أنفه، ثم إخراجه ونثره، ثم غسل وجهه ثلاث مرات، ثم غسل يديه مع المرفقين ثلاثًا، ثم مسح جميع رأسه مرة واحدة، ثم غسل رجليه مع الكعبين ثلاثًا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3534",
+   "sentences": [
+    "La prière de celui qui est en état d'impureté n'est pas acceptée tant qu'il ne s'est pas purifié, par le lavage complet pour l'impureté majeure et par les ablutions pour la mineure.",
+    "Les ablutions consistent à prendre de l'eau, la faire circuler dans la bouche et la rejeter, puis aspirer l'eau par son souffle jusqu'à l'intérieur du nez, puis la rejeter et la moucher, puis laver son visage trois fois, puis laver ses mains avec les coudes trois fois, puis essuyer toute sa tête une fois, puis laver ses pieds avec les chevilles trois fois."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "La prière de celui qui est en état d'impureté n'est pas acceptée tant qu'il ne s'est pas purifié, par le lavage complet pour l'impureté majeure et par les ablutions pour la mineure.",
+    "Les ablutions consistent à prendre de l'eau, la faire circuler dans la bouche et la rejeter, puis aspirer l'eau par son souffle jusqu'à l'intérieur du nez, puis la rejeter et la moucher, puis laver son visage trois fois, puis laver ses mains avec les coudes trois fois, puis essuyer toute sa tête une fois, puis laver ses pieds avec les chevilles trois fois."
+   ],
+   "backSentences": [
+    "The prayer of the one who is in a state of impurity is not accepted until he has purified himself, by the complete washing for the major impurity and by the ablutions for the minor.",
+    "The ablutions consist in taking water, making it circulate in the mouth and spitting it out, then drawing the water by his breath to the inside of his nose, then expelling it and blowing it out, then washing his face three times, then washing his hands with the elbows three times, then wiping his whole head once, then washing his feet with the ankles three times."
+   ],
+   "backTranslation": "The prayer of the one who is in a state of impurity is not accepted until he has purified himself, by the complete washing for the major impurity and by the ablutions for the minor. The ablutions consist in taking water, making it circulate in the mouth and spitting it out, then drawing the water by his breath to the inside of his nose, then expelling it and blowing it out, then washing his face three times, then washing his hands with the elbows three times, then wiping his whole head once, then washing his feet with the ankles three times.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3755:sharh",
+   "hadith": "3755",
+   "field": "sharh",
+   "ar": "كَانَ النبيُّ صلى الله عليه وسلم إذا جاء العَشر الأواخر من رمضان يَجتهد فيها بالعبادة والطاعة، ويُبالِغ في أنواع الخيرات وأصناف المَبَرَّات والعبادات أكثر مما يجتهد في غيره؛ وذلك لِعِظَم وفضل تلك الليالي، وطلبًا لليلة القدر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Lorsque venaient les dix derniers jours de Ramadan, le Prophète, sur lui la paix et le salut, s'y appliquait avec adoration et obéissance, et il redoublait d'efforts dans les sortes de bien, les espèces de bienfaits et d'adorations, plus que «يجتهد في غيره» ;",
+    "et cela en raison de la grandeur et du mérite de ces nuits, et en quête de la Nuit du Destin."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Lorsque venaient les dix derniers jours de Ramadan, le Prophète, sur lui la paix et le salut, s'y appliquait avec adoration et obéissance, et il redoublait d'efforts dans les sortes de bien, les espèces de bienfaits et d'adorations, plus que «يجتهد في غيره» ; et cela en raison de la grandeur et du mérite de ces nuits, et en quête de la Nuit du Destin.",
+   "backSentences": [
+    "When the last ten days of Ramadan came, the Prophet, peace and blessings be upon him, applied himself in them with worship and obedience, and he redoubled his efforts in the kinds of good, the species of good deeds and of acts of worship, more than «يجتهد في غيره»;",
+    "and that because of the greatness and merit of those nights, and in quest of the Night of Destiny."
+   ],
+   "backTranslation": "When the last ten days of Ramadan came, the Prophet, peace and blessings be upon him, applied himself in them with worship and obedience, and he redoubled his efforts in the kinds of good, the species of good deeds and of acts of worship, more than «يجتهد في غيره»; and that because of the greatness and merit of those nights, and in quest of the Night of Destiny.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يجتهد في غيره"
+   ],
+   "keptMore": [
+    {
+     "ar": "يجتهد في غيره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3755:benefits",
+   "hadith": "3755",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار مِن البِرِّ ووجوه الطاعات في شهر رمضان عامة والعشر الأخيرة منه خاصة.",
+    "العشر الأواخر من رمضان تبدأ من الليلة الحادية والعشرين إلى نهاية الشهر.",
+    "استحباب اغْتِنَام الأوقات الفاضلة بالطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "L'incitation à multiplier les bonnes actions et les formes d'obéissance durant le mois de Ramadan en général et ses dix derniers jours en particulier.",
+    "Les dix derniers jours de Ramadan commencent à partir de la vingt et unième nuit jusqu'à la fin du mois.",
+    "La recommandation de saisir les temps de mérite par des actes d'obéissance."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "L'incitation à multiplier les bonnes actions et les formes d'obéissance durant le mois de Ramadan en général et ses dix derniers jours en particulier.",
+    "Les dix derniers jours de Ramadan commencent à partir de la vingt et unième nuit jusqu'à la fin du mois.",
+    "La recommandation de saisir les temps de mérite par des actes d'obéissance."
+   ],
+   "backSentences": [
+    "The encouragement to multiply good deeds and forms of obedience during the month of Ramadan in general and its last ten days in particular.",
+    "The last ten days of Ramadan begin from the twenty-first night until the end of the month.",
+    "The recommendation to seize the times of merit through acts of obedience."
+   ],
+   "backTranslation": "The encouragement to multiply good deeds and forms of obedience during the month of Ramadan in general and its last ten days in particular. The last ten days of Ramadan begin from the twenty-first night until the end of the month. The recommendation to seize the times of merit through acts of obedience.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:sharh",
+   "hadith": "4508",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم أنْ يصوم المسلم قبل رمضان بيوم أو يومين على نية الاحتياط لرمضان؛ لأنّ وجوبَ صيام رمضان عُلِّق برؤية الهلال، ولا حاجة للتكلُّف، إلا أحد كان يصوم صومًا اعتاد عليه كصوم يوم وفطر يوم، أو يوم الاثنين أو الخميس فصادفه فليصمْه؛ وليس ذلك من استقبال رمضان في شيء، ويلحق بذلك ما كان صيامًا واجبًا كالقضاء والنَّذْر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Le Prophète, sur lui la paix et le salut, a interdit au musulman de jeûner un jour ou deux avant Ramadan avec l'intention de se prémunir pour Ramadan ;",
+    "car l'obligation de jeûner Ramadan est liée à l'observation du croissant, et il n'y a pas besoin de se forcer ; sauf quelqu'un qui «كان يصوم صومًا» auquel il s'était habitué, comme jeûner un jour et rompre un jour, ou le lundi ou le jeudi, et qui y tombe : «فليصمْه» ;",
+    "et cela n'est en rien une anticipation de Ramadan, et s'y rattache ce qui est un jeûne obligatoire comme le rattrapage et le vœu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Le Prophète, sur lui la paix et le salut, a interdit au musulman de jeûner un jour ou deux avant Ramadan avec l'intention de se prémunir pour Ramadan ; car l'obligation de jeûner Ramadan est liée à l'observation du croissant, et il n'y a pas besoin de se forcer ; sauf quelqu'un qui «كان يصوم صومًا» auquel il s'était habitué, comme jeûner un jour et rompre un jour, ou le lundi ou le jeudi, et qui y tombe : «فليصمْه» ; et cela n'est en rien une anticipation de Ramadan, et s'y rattache ce qui est un jeûne obligatoire comme le rattrapage et le vœu.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, forbade the Muslim to fast a day or two before Ramadan with the intention of taking precaution for Ramadan;",
+    "because the obligation to fast Ramadan is tied to the sighting of the crescent, and there is no need to force oneself; except someone who «كان يصوم صومًا» to which he had become accustomed, like fasting one day and breaking the fast one day, or Monday or Thursday, and it falls on it: «فليصمْه»;",
+    "and that is in no way an anticipation of Ramadan, and what is an obligatory fast, like the make-up and the vow, is attached to that."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, forbade the Muslim to fast a day or two before Ramadan with the intention of taking precaution for Ramadan; because the obligation to fast Ramadan is tied to the sighting of the crescent, and there is no need to force oneself; except someone who «كان يصوم صومًا» to which he had become accustomed, like fasting one day and breaking the fast one day, or Monday or Thursday, and it falls on it: «فليصمْه»; and that is in no way an anticipation of Ramadan, and what is an obligatory fast, like the make-up and the vow, is attached to that.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان يصوم صومًا",
+    "فليصمْه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يصوم صومًا",
+     "why": "sentence"
+    },
+    {
+     "ar": "فليصمْه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:benefits",
+   "hadith": "4508",
+   "field": "benefits",
+   "ar": [
+    "النهي عن التكلف، ووجوب المحافظة على العبادة كما شُرعت بدون زيادة أو نقص.",
+    "من حكمة ذلك -والله أعلم- تمييز فرائض العبادات من نوافلها، والاستعداد لرمضان بنشاط ورغبة، وليكون الصيام شعار ذلك الشهر الفاضل المميز به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "L'interdiction de se forcer, et l'obligation de veiller sur l'adoration telle qu'elle a été légiférée, sans ajout ni retrait.",
+    "Parmi la sagesse de cela, et Allah sait mieux, la distinction des obligations d'adoration d'avec leurs surérogatoires, la préparation à Ramadan avec vigueur et désir, et le fait que le jeûne soit l'emblème de ce mois éminent qu'il distingue."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "L'interdiction de se forcer, et l'obligation de veiller sur l'adoration telle qu'elle a été légiférée, sans ajout ni retrait.",
+    "Parmi la sagesse de cela, et Allah sait mieux, la distinction des obligations d'adoration d'avec leurs surérogatoires, la préparation à Ramadan avec vigueur et désir, et le fait que le jeûne soit l'emblème de ce mois éminent qu'il distingue."
+   ],
+   "backSentences": [
+    "The prohibition of forcing oneself, and the obligation to watch over worship as it was legislated, without addition or subtraction.",
+    "Among the wisdom of that, and Allah knows best, the distinction of the obligations of worship from their supererogatory ones, the preparation for Ramadan with vigor and desire, and that fasting be the emblem of that eminent month that it distinguishes."
+   ],
+   "backTranslation": "The prohibition of forcing oneself, and the obligation to watch over worship as it was legislated, without addition or subtraction. Among the wisdom of that, and Allah knows best, the distinction of the obligations of worship from their supererogatory ones, the preparation for Ramadan with vigor and desire, and that fasting be the emblem of that eminent month that it distinguishes.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:sharh",
+   "hadith": "4527",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم عن صيام يوم عيد الفطر وعيد الأضحى؛ فأما عيد الفطر فيوم الفطر من صيام شهر رمضان، وأما يوم عيد الأضحى فيوم الأكل من الأضاحي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Le Prophète, sur lui la paix et le salut, a interdit de jeûner le jour de la fête de la rupture du jeûne et celui de la fête du sacrifice ;",
+    "quant à la fête de la rupture du jeûne, c'est le jour de la rupture du jeûne du mois de Ramadan, et quant au jour de la fête du sacrifice, c'est le jour où l'on mange des bêtes sacrifiées."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Le Prophète, sur lui la paix et le salut, a interdit de jeûner le jour de la fête de la rupture du jeûne et celui de la fête du sacrifice ; quant à la fête de la rupture du jeûne, c'est le jour de la rupture du jeûne du mois de Ramadan, et quant au jour de la fête du sacrifice, c'est le jour où l'on mange des bêtes sacrifiées.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, forbade fasting on the day of the festival of the breaking of the fast and on that of the festival of the sacrifice;",
+    "as for the festival of the breaking of the fast, it is the day of the breaking of the fast of the month of Ramadan, and as for the day of the festival of the sacrifice, it is the day on which one eats of the sacrificed animals."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, forbade fasting on the day of the festival of the breaking of the fast and on that of the festival of the sacrifice; as for the festival of the breaking of the fast, it is the day of the breaking of the fast of the month of Ramadan, and as for the day of the festival of the sacrifice, it is the day on which one eats of the sacrificed animals.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:benefits",
+   "hadith": "4527",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يَوْمَيْ عيد الفطر والأضحى وأيام التشريق؛ لأنها تابعة ليوم الأضحى إلا مَن لم يجدِ الهديَ فيجوز له صيام أيام التشريق.",
+    "قال ابن حجر: قيل: وفائدة وصف اليومين الإشارة إلى العلة في وجوب فطرهما، وهو الفَصْل من الصوم، وإظهار تمامه وحده بفطر ما بعده، والآخر لأجل النسك المتقرب بذبحه ليؤكل منه.",
+    "يستحب للخطيب أن يذكر في خطبته ما يتعلق بوقته من الأحكام ويتحرى المناسبات.",
+    "مشروعية الأكل من النُّسك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "L'interdiction de jeûner les deux jours de la fête de la rupture du jeûne et du sacrifice, ainsi que les jours de at-Tachrîq ;",
+    "car ils sont rattachés au jour du sacrifice, sauf pour celui qui n'a pas trouvé la bête de sacrifice : il lui est permis de jeûner les jours de at-Tachrîq.",
+    "Ibn Hajar a dit : on a dit : l'utilité de la qualification des deux jours est d'indiquer la cause de l'obligation de ne pas les jeûner, qui est la séparation d'avec le jeûne et la manifestation de son accomplissement complet par la rupture de ce qui suit, et l'autre jour en raison du sacrifice, par lequel on se rapproche d'Allah en l'immolant, afin d'en manger.",
+    "Il est recommandé au prédicateur de mentionner dans son prêche ce qui se rapporte à son temps comme règles et de rechercher les occasions.",
+    "La légitimité de manger de la bête de sacrifice."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "L'interdiction de jeûner les deux jours de la fête de la rupture du jeûne et du sacrifice, ainsi que les jours de at-Tachrîq ; car ils sont rattachés au jour du sacrifice, sauf pour celui qui n'a pas trouvé la bête de sacrifice : il lui est permis de jeûner les jours de at-Tachrîq.",
+    "Ibn Hajar a dit : on a dit : l'utilité de la qualification des deux jours est d'indiquer la cause de l'obligation de ne pas les jeûner, qui est la séparation d'avec le jeûne et la manifestation de son accomplissement complet par la rupture de ce qui suit, et l'autre jour en raison du sacrifice, par lequel on se rapproche d'Allah en l'immolant, afin d'en manger.",
+    "Il est recommandé au prédicateur de mentionner dans son prêche ce qui se rapporte à son temps comme règles et de rechercher les occasions.",
+    "La légitimité de manger de la bête de sacrifice."
+   ],
+   "backSentences": [
+    "The prohibition of fasting the two days of the festival of the breaking of the fast and of the sacrifice, as well as the days of at-Tashriq;",
+    "because they are attached to the day of the sacrifice, except for the one who has not found the sacrificial animal: it is permitted for him to fast the days of at-Tashriq.",
+    "Ibn Hajar said: it was said: the usefulness of the qualification of the two days is to indicate the cause of the obligation not to fast them, which is the separation from fasting and the manifestation of its complete accomplishment by breaking what follows, and the other day because of the sacrifice, by which one draws near to Allah by immolating it, in order to eat from it.",
+    "It is recommended for the preacher to mention in his sermon what relates to its time as rules and to seek out the occasions.",
+    "The legitimacy of eating from the sacrificial animal."
+   ],
+   "backTranslation": "The prohibition of fasting the two days of the festival of the breaking of the fast and of the sacrifice, as well as the days of at-Tashriq; because they are attached to the day of the sacrifice, except for the one who has not found the sacrificial animal: it is permitted for him to fast the days of at-Tashriq. Ibn Hajar said: it was said: the usefulness of the qualification of the two days is to indicate the cause of the obligation not to fast them, which is the separation from fasting and the manifestation of its complete accomplishment by breaking what follows, and the other day because of the sacrifice, by which one draws near to Allah by immolating it, in order to eat from it. It is recommended for the preacher to mention in his sermon what relates to its time as rules and to seek out the occasions. The legitimacy of eating from the sacrificial animal.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4540:sharh",
+   "hadith": "4540",
+   "field": "sharh",
+   "ar": "حَثَّ النبيُّ صلى الله عليه وسلم على الاجتهاد في التماس وتَحرِّي وطلب ليلة القدر بالإكثار من العمل الصالح، وهي أرجى أن تكون في الليالي الوترية من العشر الأواخر من رمضان كل عام، وهي: الحادية والعشرون، والثالثة والعشرون، والخامسة والعشرون، والسابعة والعشرون، والتاسعة والعشرون.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Le Prophète, sur lui la paix et le salut, a incité à s'appliquer à rechercher, à chercher et à demander la Nuit du Destin en multipliant les bonnes œuvres ; il est plus probable qu'elle se trouve dans les nuits impaires des dix derniers jours de Ramadan chaque année, qui sont : la vingt et unième, la vingt-troisième, la vingt-cinquième, la vingt-septième et la vingt-neuvième."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Le Prophète, sur lui la paix et le salut, a incité à s'appliquer à rechercher, à chercher et à demander la Nuit du Destin en multipliant les bonnes œuvres ; il est plus probable qu'elle se trouve dans les nuits impaires des dix derniers jours de Ramadan chaque année, qui sont : la vingt et unième, la vingt-troisième, la vingt-cinquième, la vingt-septième et la vingt-neuvième.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, urged applying oneself to seeking, searching for and asking for the Night of Destiny by multiplying good works; it is more likely that it is in the odd nights of the last ten days of Ramadan each year, which are: the twenty-first, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, urged applying oneself to seeking, searching for and asking for the Night of Destiny by multiplying good works; it is more likely that it is in the odd nights of the last ten days of Ramadan each year, which are: the twenty-first, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4540:benefits",
+   "hadith": "4540",
+   "field": "benefits",
+   "ar": [
+    "فضل ليلة القَدْر والحثّ على تَحَرِّيها.",
+    "من حكمة الله ورحمته أخفى هذه الليلة لِيَجِدَّ الناس في العبادة، طلبًا لها، فيَكثُر ثوابُهم.",
+    "ليلة القَدْر في العشر الأواخر من رمضان، وفي الأوتار منه أرجى.",
+    "ليلة القدر هي إحدى ليالي العشر الأواخر من رمضان، وهي الليلة التي أنزل الله عز وجل فيها القرآن على النبي صلى الله عليه وسلم، وجعل هذه الليلة خيرًا من ألف شهر في بركتها، وعظيم قدرها، وأثر العمل الصالح فيها.",
+    "سميت (ليلة القدْر) بسكون الدال بذلك، إما من الشرف، فيُقال: فلان عظيم القدر، فتكون إضافة الليلة من باب إضافة الشيء إلى صفته، أي الليلة الشريفة، يعني أنها عظيمة القدر شرفًا وفخامة ومكانة إلى آخره، ﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ ﴾ [الدخان: 3]، وإما من التقدير: فتكون إضافتها إليه من إضافة الظرف إلى ما يحتويه، أي هذه الليلة التي يكون فيها تقدير ما يجري في السنة، ﴿ فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ ﴾ [الدخان: 4]."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Le mérite de la Nuit du Destin et l'incitation à la rechercher.",
+    "Parmi la sagesse d'Allah et Sa miséricorde, Il a caché cette nuit afin que les gens s'appliquent à l'adoration en la recherchant, et que leur récompense se multiplie.",
+    "La Nuit du Destin se trouve dans les dix derniers jours de Ramadan, et dans les nuits impaires de celui-ci elle est plus probable.",
+    "La Nuit du Destin est l'une des nuits des dix derniers jours de Ramadan, et c'est la nuit où Allah, l'Exalté, a fait descendre le Coran sur le Prophète, sur lui la paix et le salut, et Il a fait de cette nuit une nuit meilleure que mille mois par sa bénédiction, la grandeur de sa valeur et l'effet de la bonne œuvre en elle.",
+    "Elle a été appelée «ليلة القدْر» (avec un sukûn sur le dâl) ainsi, soit à partir de l'honneur, car on dit : un tel est de grande valeur, de sorte que l'annexion de la nuit relève de l'annexion de la chose à sa qualité, c'est-à-dire la nuit noble, ce qui signifie qu'elle est de grande valeur en honneur, en majesté, en rang, etc., (innâ anzalnâhu fî laylatin mubârakah) [44:3], soit à partir de la détermination : l'annexion se fait alors de l'annexion du contenant à son contenu, c'est-à-dire cette nuit dans laquelle se détermine ce qui se déroulera dans l'année, nuit où toute décision est arrêtée [44:4]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Le mérite de la Nuit du Destin et l'incitation à la rechercher.",
+    "Parmi la sagesse d'Allah et Sa miséricorde, Il a caché cette nuit afin que les gens s'appliquent à l'adoration en la recherchant, et que leur récompense se multiplie.",
+    "La Nuit du Destin se trouve dans les dix derniers jours de Ramadan, et dans les nuits impaires de celui-ci elle est plus probable.",
+    "La Nuit du Destin est l'une des nuits des dix derniers jours de Ramadan, et c'est la nuit où Allah, l'Exalté, a fait descendre le Coran sur le Prophète, sur lui la paix et le salut, et Il a fait de cette nuit une nuit meilleure que mille mois par sa bénédiction, la grandeur de sa valeur et l'effet de la bonne œuvre en elle.",
+    "Elle a été appelée «ليلة القدْر» (avec un sukûn sur le dâl) ainsi, soit à partir de l'honneur, car on dit : un tel est de grande valeur, de sorte que l'annexion de la nuit relève de l'annexion de la chose à sa qualité, c'est-à-dire la nuit noble, ce qui signifie qu'elle est de grande valeur en honneur, en majesté, en rang, etc., (innâ anzalnâhu fî laylatin mubârakah) [44:3], soit à partir de la détermination : l'annexion se fait alors de l'annexion du contenant à son contenu, c'est-à-dire cette nuit dans laquelle se détermine ce qui se déroulera dans l'année, nuit où toute décision est arrêtée [44:4]."
+   ],
+   "backSentences": [
+    "The virtue of the Night of Destiny and the encouragement to seek it.",
+    "Among the wisdom of Allah and His mercy, He hid this night so that people apply themselves to worship in seeking it, and their reward multiplies.",
+    "The Night of Destiny is in the last ten days of Ramadan, and in its odd nights it is more likely.",
+    "The Night of Destiny is one of the nights of the last ten days of Ramadan, and it is the night in which Allah, the Exalted, sent down the Quran upon the Prophet, peace and blessings be upon him, and He made this night better than a thousand months by its blessing, the greatness of its worth and the effect of the good work in it.",
+    "It was called «ليلة القدْر» (with a sukun on the dal) thus, either from honor, for one says: so-and-so is of great worth, so that the annexation of the night is a case of the annexation of a thing to its quality, that is the noble night, meaning that it is of great worth in honor, in majesty, in rank, etc., (inna anzalnahu fi laylatin mubarakah) [44:3], or from determination: the annexation is then of the container to its content, that is this night in which what will take place in the year is determined, night in which every decision is settled [44:4]."
+   ],
+   "backTranslation": "The virtue of the Night of Destiny and the encouragement to seek it. Among the wisdom of Allah and His mercy, He hid this night so that people apply themselves to worship in seeking it, and their reward multiplies. The Night of Destiny is in the last ten days of Ramadan, and in its odd nights it is more likely. The Night of Destiny is one of the nights of the last ten days of Ramadan, and it is the night in which Allah, the Exalted, sent down the Quran upon the Prophet, peace and blessings be upon him, and He made this night better than a thousand months by its blessing, the greatness of its worth and the effect of the good work in it. It was called «ليلة القدْر» (with a sukun on the dal) thus, either from honor, for one says: so-and-so is of great worth, so that the annexation of the night is a case of the annexation of a thing to its quality, that is the noble night, meaning that it is of great worth in honor, in majesty, in rank, etc., (inna anzalnahu fi laylatin mubarakah) [44:3], or from determination: the annexation is then of the container to its content, that is this night in which what will take place in the year is determined, night in which every decision is settled [44:4].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ليلة القدْر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ",
+     "sura": 44,
+     "aya": 3,
+     "whole": false,
+     "translit": "innâ anzalnâhu fî laylatin mubârakah"
+    },
+    {
+     "ar": "فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ",
+     "sura": 44,
+     "aya": 4,
+     "whole": true,
+     "sourceKey": "french_rashid",
+     "source": "QuranEnc french_rashid",
+     "text": "nuit où toute décision est arrêtée"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:sharh",
+   "hadith": "4968",
+   "field": "sharh",
+   "ar": "شَبَّهَ النبيُّ صلى الله عليه وسلم الصلواتِ الخمس في كلِّ يومٍ وليلةٍ في إزالتِها وتكفيرِها لصغائر الذنوب والخطايا بِنَهْرٍ على بابِ الإنسان يَغتسلُ منه كلَّ يومٍ خمسَ مرات، فلا يبقى مِن دَرَنِهِ ووَسَخِهِ شيءٌ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "Le Prophète, sur lui la paix et le salut, a assimilé les cinq prières de chaque jour et nuit, dans leur effacement et leur expiation des péchés mineurs et des fautes, à un fleuve à la porte d'un homme dans lequel il se lave chaque jour cinq fois, de sorte qu'il ne reste rien de sa crasse ni de sa saleté."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Le Prophète, sur lui la paix et le salut, a assimilé les cinq prières de chaque jour et nuit, dans leur effacement et leur expiation des péchés mineurs et des fautes, à un fleuve à la porte d'un homme dans lequel il se lave chaque jour cinq fois, de sorte qu'il ne reste rien de sa crasse ni de sa saleté.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, likened the five prayers of every day and night, in their effacing and expiating of minor sins and faults, to a river at a man's door in which he washes himself every day five times, so that nothing remains of his grime or of his dirt."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, likened the five prayers of every day and night, in their effacing and expiating of minor sins and faults, to a river at a man's door in which he washes himself every day five times, so that nothing remains of his grime or of his dirt.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:benefits",
+   "hadith": "4968",
+   "field": "benefits",
+   "ar": [
+    "هذا الفضلُ خاصٌّ بتكفير الصغائر، أما الكبائر فلا بُد من التوبة منها.",
+    "فضل أداء الصلوات الخمس والمحافظة عليها بشروطِها وأركانِها وواجباتِها وسننِها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "Ce mérite est propre à l'expiation des péchés mineurs ; quant aux grands péchés, il est indispensable de s'en repentir.",
+    "Le mérite d'accomplir les cinq prières et de veiller sur elles avec leurs conditions, leurs piliers, leurs obligations et leurs sunnas."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ce mérite est propre à l'expiation des péchés mineurs ; quant aux grands péchés, il est indispensable de s'en repentir.",
+    "Le mérite d'accomplir les cinq prières et de veiller sur elles avec leurs conditions, leurs piliers, leurs obligations et leurs sunnas."
+   ],
+   "backSentences": [
+    "This merit is specific to the expiation of minor sins; as for the major sins, it is indispensable to repent of them.",
+    "The merit of performing the five prayers and watching over them with their conditions, their pillars, their obligations and their sunnahs."
+   ],
+   "backTranslation": "This merit is specific to the expiation of minor sins; as for the major sins, it is indispensable to repent of them. The merit of performing the five prayers and watching over them with their conditions, their pillars, their obligations and their sunnahs.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:sharh",
+   "hadith": "5775",
+   "field": "sharh",
+   "ar": "كان المَلك جبريل عليه السلام قاعدًا عند النبي صلى الله عليه وسلم، فسمع صوتًا من السماء كصوت الباب إذا فُتح، فرفع جبريل رأسه وبصره إلى السماء، ثم أخبر النبي صلى الله عليه وسلم أن هذا باب من السماء فُتح اليوم، ولم يَسبق أنْ فُتح قط إلا هذا اليوم، فنزل منه ملك من الملائكة إلى الأرض، لم ينزل من قبل إلا هذا اليوم، فسلّم الملك على النبي صلى الله عليه وسلم، وقال له: \n\nأبشر بنورين أعطيتهما لم يعطهما نبي قبلك؛ وهما: سورة الفاتحة، وآخر آيتين من سورة البقرة. \n\nثم قال الملك: لن يقرأ أحد بحرف منهما إلا آتاه الله تعالى ما فيهما من الخير والدعاء والطلب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "L'ange Jibrîl, sur lui la paix, était assis auprès du Prophète, sur lui la paix et le salut, et il entendit un son venant du ciel comme le son d'une porte quand elle s'ouvre ; Jibrîl leva la tête et le regard vers le ciel, puis informa le Prophète, sur lui la paix et le salut, que «هذا باب من السماء فُتح اليوم», et que jamais auparavant elle n'avait été ouverte sinon aujourd'hui, et qu'un ange d'entre les anges en descendit sur terre, lui qui n'était jamais descendu auparavant sinon aujourd'hui ; l'ange salua le Prophète, sur lui la paix et le salut, et lui dit :",
+    "Réjouis-toi de deux lumières qui t'ont été données et qui n'ont été données à aucun prophète avant toi ;",
+    "ce sont la sourate al-Fâtihah et les deux derniers versets de la sourate al-Baqarah.",
+    "Puis l'ange dit : nul ne récitera «بحرف منهما إلا» qu'Allah Exalté soit-Il ne lui ait donné ce qui s'y trouve de bien, d'invocation et de demande."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "L'ange Jibrîl, sur lui la paix, était assis auprès du Prophète, sur lui la paix et le salut, et il entendit un son venant du ciel comme le son d'une porte quand elle s'ouvre ; Jibrîl leva la tête et le regard vers le ciel, puis informa le Prophète, sur lui la paix et le salut, que «هذا باب من السماء فُتح اليوم», et que jamais auparavant elle n'avait été ouverte sinon aujourd'hui, et qu'un ange d'entre les anges en descendit sur terre, lui qui n'était jamais descendu auparavant sinon aujourd'hui ; l'ange salua le Prophète, sur lui la paix et le salut, et lui dit :\n\nRéjouis-toi de deux lumières qui t'ont été données et qui n'ont été données à aucun prophète avant toi ; ce sont la sourate al-Fâtihah et les deux derniers versets de la sourate al-Baqarah.\n\nPuis l'ange dit : nul ne récitera «بحرف منهما إلا» qu'Allah Exalté soit-Il ne lui ait donné ce qui s'y trouve de bien, d'invocation et de demande.",
+   "backSentences": [
+    "The angel Jibril, peace be upon him, was sitting with the Prophet, peace and blessings be upon him, and he heard a sound from the sky like the sound of a door when it opens; Jibril raised his head and his gaze toward the sky, then informed the Prophet, peace and blessings be upon him, that «هذا باب من السماء فُتح اليوم», and that it had never been opened before except today, and that an angel from among the angels came down from it to the earth, who had never come down before except today; the angel greeted the Prophet, peace and blessings be upon him, and said to him:",
+    "Rejoice in two lights that have been given to you and that have not been given to any prophet before you;",
+    "they are the surah al-Fatihah and the last two verses of the surah al-Baqarah.",
+    "Then the angel said: no one will recite «بحرف منهما إلا» that Allah, Exalted be He, has given him what is in them of good, of invocation and of request."
+   ],
+   "backTranslation": "The angel Jibril, peace be upon him, was sitting with the Prophet, peace and blessings be upon him, and he heard a sound from the sky like the sound of a door when it opens; Jibril raised his head and his gaze toward the sky, then informed the Prophet, peace and blessings be upon him, that «هذا باب من السماء فُتح اليوم», and that it had never been opened before except today, and that an angel from among the angels came down from it to the earth, who had never come down before except today; the angel greeted the Prophet, peace and blessings be upon him, and said to him: Rejoice in two lights that have been given to you and that have not been given to any prophet before you; they are the surah al-Fatihah and the last two verses of the surah al-Baqarah. Then the angel said: no one will recite «بحرف منهما إلا» that Allah, Exalted be He, has given him what is in them of good, of invocation and of request.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.dua",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "هذا باب من السماء فُتح اليوم",
+    "بحرف منهما إلا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بحرف منهما إلا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:benefits",
+   "hadith": "5775",
+   "field": "benefits",
+   "ar": [
+    "فضل سورة الفاتحة وخواتيم سورة البقرة، والحث على قراءتهما والعمل بما فيهما.",
+    "السماء لها أبواب ينزل منها الأمر الإلهي، ولا تفتح إلا بأمر الله تعالى.",
+    "بيان كرامة النبي صلى الله عليه وسلم على ربه، حيث أكرمه بما لم يكرم الأنبياء الذين قبله، فأعطاه هذين النورين.",
+    "من أساليب الدعوة إلى الله البشارة بالخير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "Le mérite de la sourate al-Fâtihah et des derniers versets de la sourate al-Baqarah, et l'incitation à les réciter et à mettre en pratique ce qu'ils contiennent.",
+    "Le ciel a des portes par lesquelles descend l'ordre divin, et elles ne s'ouvrent que par l'ordre d'Allah Exalté soit-Il.",
+    "L'exposé de l'honneur du Prophète, sur lui la paix et le salut, auprès de son Seigneur, puisqu'Il l'a honoré par ce dont Il n'a pas honoré les prophètes avant lui, en lui donnant ces deux lumières.",
+    "Parmi les méthodes de l'appel à Allah : l'annonce de la bonne nouvelle."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Le mérite de la sourate al-Fâtihah et des derniers versets de la sourate al-Baqarah, et l'incitation à les réciter et à mettre en pratique ce qu'ils contiennent.",
+    "Le ciel a des portes par lesquelles descend l'ordre divin, et elles ne s'ouvrent que par l'ordre d'Allah Exalté soit-Il.",
+    "L'exposé de l'honneur du Prophète, sur lui la paix et le salut, auprès de son Seigneur, puisqu'Il l'a honoré par ce dont Il n'a pas honoré les prophètes avant lui, en lui donnant ces deux lumières.",
+    "Parmi les méthodes de l'appel à Allah : l'annonce de la bonne nouvelle."
+   ],
+   "backSentences": [
+    "The merit of the surah al-Fatihah and of the last verses of the surah al-Baqarah, and the encouragement to recite them and to put into practice what they contain.",
+    "The sky has doors through which the divine command comes down, and they open only by the command of Allah, Exalted be He.",
+    "The statement of the honor of the Prophet, peace and blessings be upon him, with his Lord, since He honored him with what He did not honor the prophets before him with, giving him these two lights.",
+    "Among the methods of calling to Allah: the announcement of good news."
+   ],
+   "backTranslation": "The merit of the surah al-Fatihah and of the last verses of the surah al-Baqarah, and the encouragement to recite them and to put into practice what they contain. The sky has doors through which the divine command comes down, and they open only by the command of Allah, Exalted be He. The statement of the honor of the Prophet, peace and blessings be upon him, with his Lord, since He honored him with what He did not honor the prophets before him with, giving him these two lights. Among the methods of calling to Allah: the announcement of good news.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Al-Muhâjir ibn Qunfudh vint auprès du Prophète, sur lui la paix et le salut, alors qu'il urinait, et al-Muhâjir le salua, mais le Prophète, sur lui la paix et le salut, ne rendit pas à l'homme son salut ; puis, après que le Prophète, sur lui la paix et le salut, eut terminé, il fit ses ablutions et s'excusa de n'avoir pas répondu : «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة» ; et le Prophète, sur lui la paix et le salut, retarda donc la réponse jusqu'à se purifier ;",
+    "par vénération du nom d'Allah Exalté soit-Il ; cela indique qu'on ne mentionne pas Allah pendant la satisfaction d'un besoin, même si c'était obligatoire comme rendre le salut, et que celui qui salue en cet état ne mérite pas de réponse ; il s'y trouve aussi que celui à qui l'on a donné le salut en cet état doit laisser la réponse jusqu'à ce qu'il fasse ses ablutions ou son tayammum, puis qu'il réponde ; et il est possible que cette interdiction vaille même s'il craint de manquer celui qui a salué."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Al-Muhâjir ibn Qunfudh vint auprès du Prophète, sur lui la paix et le salut, alors qu'il urinait, et al-Muhâjir le salua, mais le Prophète, sur lui la paix et le salut, ne rendit pas à l'homme son salut ; puis, après que le Prophète, sur lui la paix et le salut, eut terminé, il fit ses ablutions et s'excusa de n'avoir pas répondu : «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة» ; et le Prophète, sur lui la paix et le salut, retarda donc la réponse jusqu'à se purifier ; par vénération du nom d'Allah Exalté soit-Il ; cela indique qu'on ne mentionne pas Allah pendant la satisfaction d'un besoin, même si c'était obligatoire comme rendre le salut, et que celui qui salue en cet état ne mérite pas de réponse ; il s'y trouve aussi que celui à qui l'on a donné le salut en cet état doit laisser la réponse jusqu'à ce qu'il fasse ses ablutions ou son tayammum, puis qu'il réponde ; et il est possible que cette interdiction vaille même s'il craint de manquer celui qui a salué.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet, peace and blessings be upon him, while he was urinating, and al-Muhajir greeted him, but the Prophet, peace and blessings be upon him, did not return the man's greeting; then, after the Prophet, peace and blessings be upon him, had finished, he performed his ablutions and excused himself for not having answered: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; and the Prophet, peace and blessings be upon him, therefore delayed the reply until he purified himself;",
+    "out of veneration for the name of Allah, Exalted be He; this indicates that one does not mention Allah while relieving oneself, even if it were obligatory like returning the greeting, and that the one who greets in this state does not deserve a reply; it also contains that the one who has been greeted in this state must leave the reply until he performs his ablutions or his tayammum, then that he reply; and it is possible that this prohibition holds even if he fears missing the one who greeted."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet, peace and blessings be upon him, while he was urinating, and al-Muhajir greeted him, but the Prophet, peace and blessings be upon him, did not return the man's greeting; then, after the Prophet, peace and blessings be upon him, had finished, he performed his ablutions and excused himself for not having answered: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; and the Prophet, peace and blessings be upon him, therefore delayed the reply until he purified himself; out of veneration for the name of Allah, Exalted be He; this indicates that one does not mention Allah while relieving oneself, even if it were obligatory like returning the greeting, and that the one who greets in this state does not deserve a reply; it also contains that the one who has been greeted in this state must leave the reply until he performs his ablutions or his tayammum, then that he reply; and it is possible that this prohibition holds even if he fears missing the one who greeted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» هنا من يلقي السلام لا المسلم بوصفه ديناً"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Le fait de ne pas mentionner Allah pendant la satisfaction d'un besoin, même si c'était obligatoire comme rendre le salut ; et celui qui salue une personne se trouvant en cet état ne mérite pas de réponse.",
+    "La beauté et la hauteur de son caractère, sur lui la paix et le salut, puisqu'il s'est excusé auprès du Compagnon après avoir fait ses ablutions et lui a expliqué la raison de n'avoir pas répondu.",
+    "Celui à qui l'on a donné le salut en cet état doit laisser la réponse jusqu'à ce qu'il fasse ses ablutions ou son tayammum, puis répondre."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Le fait de ne pas mentionner Allah pendant la satisfaction d'un besoin, même si c'était obligatoire comme rendre le salut ; et celui qui salue une personne se trouvant en cet état ne mérite pas de réponse.",
+    "La beauté et la hauteur de son caractère, sur lui la paix et le salut, puisqu'il s'est excusé auprès du Compagnon après avoir fait ses ablutions et lui a expliqué la raison de n'avoir pas répondu.",
+    "Celui à qui l'on a donné le salut en cet état doit laisser la réponse jusqu'à ce qu'il fasse ses ablutions ou son tayammum, puis répondre."
+   ],
+   "backSentences": [
+    "Not mentioning Allah while relieving oneself, even if it were obligatory like returning the greeting; and the one who greets a person who is in this state does not deserve a reply.",
+    "The beauty and loftiness of his character, peace and blessings be upon him, since he excused himself to the Companion after performing his ablutions and explained to him the reason for not having replied.",
+    "The one who has been greeted in this state must leave the reply until he performs his ablutions or his tayammum, then reply."
+   ],
+   "backTranslation": "Not mentioning Allah while relieving oneself, even if it were obligatory like returning the greeting; and the one who greets a person who is in this state does not deserve a reply. The beauty and loftiness of his character, peace and blessings be upon him, since he excused himself to the Companion after performing his ablutions and explained to him the reason for not having replied. The one who has been greeted in this state must leave the reply until he performs his ablutions or his tayammum, then reply.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Abû Hurayrah, qu'Allah l'agrée, a dit : «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم», sur lui la paix et le salut, avec doute de l'un des rapporteurs sur ce qu'a dit Abû Hurayrah : formez l'intention de jeûner et passez la nuit dans cette intention, ou jeûnez lorsque vient le temps du jeûne, qui est depuis l'aube du lendemain, si vous voyez le croissant de Ramadan, et rompez si vous voyez le croissant de Chawwâl ; et s'il vous est caché de voir le croissant, par nuages ou semblable, alors complétez le mois de Cha'bân à trente jours ; le jour du doute, qui est le trentième de Cha'bân, ne devient de Ramadan que par l'observation.",
+    "Et ce qui est visé n'est pas qu'il faille que chacun le voie, mais l'observation est parmi les obligations de suffisance ; si la nouvelle est établie qu'il a été vu, il entre dans le jugement du hadith, comme cela est venu dans d'autres hadiths."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abû Hurayrah, qu'Allah l'agrée, a dit : «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم», sur lui la paix et le salut, avec doute de l'un des rapporteurs sur ce qu'a dit Abû Hurayrah : formez l'intention de jeûner et passez la nuit dans cette intention, ou jeûnez lorsque vient le temps du jeûne, qui est depuis l'aube du lendemain, si vous voyez le croissant de Ramadan, et rompez si vous voyez le croissant de Chawwâl ; et s'il vous est caché de voir le croissant, par nuages ou semblable, alors complétez le mois de Cha'bân à trente jours ; le jour du doute, qui est le trentième de Cha'bân, ne devient de Ramadan que par l'observation.\n\nEt ce qui est visé n'est pas qu'il faille que chacun le voie, mais l'observation est parmi les obligations de suffisance ; si la nouvelle est établie qu'il a été vu, il entre dans le jugement du hadith, comme cela est venu dans d'autres hadiths.",
+   "backSentences": [
+    "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم», peace and blessings be upon him, with doubt on the part of one of the narrators about what Abu Hurayrah said: form the intention to fast and spend the night in that intention, or fast when the time of fasting comes, which is from the dawn of the next day, if you see the crescent of Ramadan, and break the fast if you see the crescent of Shawwal; and if seeing the crescent is hidden from you, by clouds or the like, then complete the month of Shaban at thirty days; the day of doubt, which is the thirtieth of Shaban, does not become Ramadan except by sighting.",
+    "And what is meant is not that everyone must see it, but sighting is among the collective obligations; if the news is established that it has been seen, it enters into the ruling of the hadith, as has come in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم», peace and blessings be upon him, with doubt on the part of one of the narrators about what Abu Hurayrah said: form the intention to fast and spend the night in that intention, or fast when the time of fasting comes, which is from the dawn of the next day, if you see the crescent of Ramadan, and break the fast if you see the crescent of Shawwal; and if seeing the crescent is hidden from you, by clouds or the like, then complete the month of Shaban at thirty days; the day of doubt, which is the thirtieth of Shaban, does not become Ramadan except by sighting. And what is meant is not that everyone must see it, but sighting is among the collective obligations; if the news is established that it has been seen, it enters into the ruling of the hadith, as has come in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "L'entrée et la sortie du mois sont liées à l'observation du croissant ; s'il n'est pas vu, le mois est complété.",
+    "Le jeûne n'est pas obligatoire, et il n'est pas établi qu'un jour soit de Ramadan sans observation ;",
+    "ni par l'estimation du croissant sous les nuages en temps nuageux, ni par le recours au calcul astronomique.",
+    "La précision des rapporteurs du hadith."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "L'entrée et la sortie du mois sont liées à l'observation du croissant ; s'il n'est pas vu, le mois est complété.",
+    "Le jeûne n'est pas obligatoire, et il n'est pas établi qu'un jour soit de Ramadan sans observation ; ni par l'estimation du croissant sous les nuages en temps nuageux, ni par le recours au calcul astronomique.",
+    "La précision des rapporteurs du hadith."
+   ],
+   "backSentences": [
+    "The entry and the exit of the month are tied to the sighting of the crescent; if it is not seen, the month is completed.",
+    "Fasting is not obligatory, and it is not established that a day is of Ramadan without sighting;",
+    "neither by estimating the crescent under the clouds in cloudy weather, nor by recourse to astronomical calculation.",
+    "The precision of the narrators of the hadith."
+   ],
+   "backTranslation": "The entry and the exit of the month are tied to the sighting of the crescent; if it is not seen, the month is completed. Fasting is not obligatory, and it is not established that a day is of Ramadan without sighting; neither by estimating the crescent under the clouds in cloudy weather, nor by recourse to astronomical calculation. The precision of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Silah ibn Zufar, des Successeurs, qu'Allah lui fasse miséricorde, a rapporté qu'ils étaient auprès de 'Ammâr ibn Yâsir, qu'Allah l'agrée, le trentième jour de Cha'bân, jour qui peut être de Ramadan et peut être de Cha'bân, le croissant n'ayant pas été vu, de sorte qu'il fut de Cha'bân ; on apporta de la viande de mouton, et certains de ceux qui étaient présents s'éloignèrent et ne mangèrent pas parce qu'ils jeûnaient ce jour-là, de sorte que «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم» ;",
+    "car lui, sur lui la paix et le salut, a interdit de jeûner ce jour ; ainsi ce jour-là, si le croissant n'est pas vu, est de Cha'bân ;",
+    "en vertu de ce qu'a dit le Messager d'Allah, sur lui la paix et le salut, au sujet de l'achèvement du compte ; tel est le jugement, que le ciel soit dégagé et qu'ils n'aient pas vu le croissant, ou qu'il soit nuageux et sans moyen de voir le croissant : ils complètent le compte ; et «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», sur lui la paix et le salut.",
+    "Mais si son jeûne ce jour-là relève d'une habitude qu'il avait prise, comme celui qui avait l'habitude de jeûner le lundi et le jeudi et que l'un des deux coïncide, ou de jeûner un jour et rompre un jour et que cela coïncide avec son jour de jeûne, il n'entre pas dans cela, car on en a exclu celui qui a une habitude, et cela n'affecte pas le jeûne d'habitude ; ce qui est à éviter, c'est le jeûne par précaution pour Ramadan."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Silah ibn Zufar, des Successeurs, qu'Allah lui fasse miséricorde, a rapporté qu'ils étaient auprès de 'Ammâr ibn Yâsir, qu'Allah l'agrée, le trentième jour de Cha'bân, jour qui peut être de Ramadan et peut être de Cha'bân, le croissant n'ayant pas été vu, de sorte qu'il fut de Cha'bân ; on apporta de la viande de mouton, et certains de ceux qui étaient présents s'éloignèrent et ne mangèrent pas parce qu'ils jeûnaient ce jour-là, de sorte que «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم» ; car lui, sur lui la paix et le salut, a interdit de jeûner ce jour ; ainsi ce jour-là, si le croissant n'est pas vu, est de Cha'bân ; en vertu de ce qu'a dit le Messager d'Allah, sur lui la paix et le salut, au sujet de l'achèvement du compte ; tel est le jugement, que le ciel soit dégagé et qu'ils n'aient pas vu le croissant, ou qu'il soit nuageux et sans moyen de voir le croissant : ils complètent le compte ; et «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», sur lui la paix et le salut.\n\nMais si son jeûne ce jour-là relève d'une habitude qu'il avait prise, comme celui qui avait l'habitude de jeûner le lundi et le jeudi et que l'un des deux coïncide, ou de jeûner un jour et rompre un jour et que cela coïncide avec son jour de jeûne, il n'entre pas dans cela, car on en a exclu celui qui a une habitude, et cela n'affecte pas le jeûne d'habitude ; ce qui est à éviter, c'est le jeûne par précaution pour Ramadan.",
+   "backSentences": [
+    "Silah ibn Zufar, of the Successors, may Allah have mercy on him, reported that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, a day that may be of Ramadan and may be of Shaban, the crescent not having been seen, so that it was of Shaban; mutton meat was brought, and some of those who were present moved away and did not eat because they were fasting that day, so that «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he, peace and blessings be upon him, forbade fasting this day; thus that day, if the crescent is not seen, is of Shaban;",
+    "by virtue of what the Messenger of Allah, peace and blessings be upon him, said about completing the count; such is the ruling, whether the sky is clear and they have not seen the crescent, or it is cloudy and there is no means of seeing the crescent: they complete the count; and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», peace and blessings be upon him.",
+    "But if his fast that day stems from a habit he had taken, like someone who had the habit of fasting Monday and Thursday and one of the two coincides, or of fasting one day and breaking the fast one day and it coincides with his day of fasting, he does not enter into that, because the one who has a habit has been excluded from it, and that does not affect the habitual fast; what is to be avoided is the fast taken as a precaution for Ramadan."
+   ],
+   "backTranslation": "Silah ibn Zufar, of the Successors, may Allah have mercy on him, reported that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, a day that may be of Ramadan and may be of Shaban, the crescent not having been seen, so that it was of Shaban; mutton meat was brought, and some of those who were present moved away and did not eat because they were fasting that day, so that «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he, peace and blessings be upon him, forbade fasting this day; thus that day, if the crescent is not seen, is of Shaban; by virtue of what the Messenger of Allah, peace and blessings be upon him, said about completing the count; such is the ruling, whether the sky is clear and they have not seen the crescent, or it is cloudy and there is no means of seeing the crescent: they complete the count; and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», peace and blessings be upon him. But if his fast that day stems from a habit he had taken, like someone who had the habit of fasting Monday and Thursday and one of the two coincides, or of fasting one day and breaking the fast one day and it coincides with his day of fasting, he does not enter into that, because the one who has a habit has been excluded from it, and that does not affect the habitual fast; what is to be avoided is the fast taken as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "L'interdiction du jeûne du jour du doute.",
+    "La permission de jeûner le jour du doute pour celui dont le jeûne coïncide avec une habitude à lui, et qui n'est pas par précaution pour Ramadan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "L'interdiction du jeûne du jour du doute.",
+    "La permission de jeûner le jour du doute pour celui dont le jeûne coïncide avec une habitude à lui, et qui n'est pas par précaution pour Ramadan."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of doubt.",
+    "The permission to fast on the day of doubt for the one whose fast coincides with a habit of his, and which is not as a precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of doubt. The permission to fast on the day of doubt for the one whose fast coincides with a habit of his, and which is not as a precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Le Messager d'Allah, sur lui la paix et le salut, a exposé l'interdiction du jeûne les jours de at-Tachrîq, qui sont les trois jours après le jour du sacrifice, et ils ont été appelés jours de at-Tachrîq ;",
+    "car les viandes des sacrifices étaient étalées au soleil durant ces jours, ou parce que la bête de sacrifice n'est pas immolée avant que le soleil se lève ; «فهي أيام للأكل والشرب», de sorte que leur jeûne n'est pas légiféré, sauf pour celui qui n'a pas jeûné les trois jours dans le tamattu' ;",
+    "en raison de l'exception de cela dans un autre hadith authentique."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Le Messager d'Allah, sur lui la paix et le salut, a exposé l'interdiction du jeûne les jours de at-Tachrîq, qui sont les trois jours après le jour du sacrifice, et ils ont été appelés jours de at-Tachrîq ; car les viandes des sacrifices étaient étalées au soleil durant ces jours, ou parce que la bête de sacrifice n'est pas immolée avant que le soleil se lève ; «فهي أيام للأكل والشرب», de sorte que leur jeûne n'est pas légiféré, sauf pour celui qui n'a pas jeûné les trois jours dans le tamattu' ; en raison de l'exception de cela dans un autre hadith authentique.",
+   "backSentences": [
+    "The Messenger of Allah, peace and blessings be upon him, set out the prohibition of fasting on the days of at-Tashriq, which are the three days after the day of the sacrifice, and they were called the days of at-Tashriq;",
+    "because the meats of the sacrifices were spread out in the sun during those days, or because the sacrificial animal is not slaughtered before the sun rises; «فهي أيام للأكل والشرب», so that fasting them is not legislated, except for the one who has not fasted the three days in tamattu';",
+    "because of the exception of that in another authentic hadith."
+   ],
+   "backTranslation": "The Messenger of Allah, peace and blessings be upon him, set out the prohibition of fasting on the days of at-Tashriq, which are the three days after the day of the sacrifice, and they were called the days of at-Tashriq; because the meats of the sacrifices were spread out in the sun during those days, or because the sacrificial animal is not slaughtered before the sun rises; «فهي أيام للأكل والشرب», so that fasting them is not legislated, except for the one who has not fasted the three days in tamattu'; because of the exception of that in another authentic hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "L'exposé de l'interdiction du jeûne des jours de at-Tachrîq de façon absolue sauf ce qui est excepté, à savoir le jeûne de celui qui est en état de sacralisation en tamattu' et à qui les trois jours ont échappé.",
+    "La recommandation du rappel d'Allah, l'Exalté, durant ces jours."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "L'exposé de l'interdiction du jeûne des jours de at-Tachrîq de façon absolue sauf ce qui est excepté, à savoir le jeûne de celui qui est en état de sacralisation en tamattu' et à qui les trois jours ont échappé.",
+    "La recommandation du rappel d'Allah, l'Exalté, durant ces jours."
+   ],
+   "backSentences": [
+    "The statement of the prohibition of fasting on the days of at-Tashriq absolutely except what is excepted, namely the fast of the one who is in a state of consecration in tamattu' and for whom the three days have escaped.",
+    "The recommendation of the remembrance of Allah, the Exalted, during these days."
+   ],
+   "backTranslation": "The statement of the prohibition of fasting on the days of at-Tashriq absolutely except what is excepted, namely the fast of the one who is in a state of consecration in tamattu' and for whom the three days have escaped. The recommendation of the remembrance of Allah, the Exalted, during these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "La recommandation de jeûner les six jours de Chawwâl.",
+    "Le mérite de jeûner les six jours de Chawwâl.",
+    "L'obligation de compléter Ramadan pour celui qui a des jours à rattraper, puis de jeûner les six jours de Chawwâl après lui, d'après sa parole : «أتبعه».",
+    "La récompense du jeûne des six jours de Chawwâl est acquise à celui qui les jeûne, qu'ils soient groupés ou séparés."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "La recommandation de jeûner les six jours de Chawwâl.",
+    "Le mérite de jeûner les six jours de Chawwâl.",
+    "L'obligation de compléter Ramadan pour celui qui a des jours à rattraper, puis de jeûner les six jours de Chawwâl après lui, d'après sa parole : «أتبعه».",
+    "La récompense du jeûne des six jours de Chawwâl est acquise à celui qui les jeûne, qu'ils soient groupés ou séparés."
+   ],
+   "backSentences": [
+    "The recommendation of fasting the six days of Shawwal.",
+    "The merit of fasting the six days of Shawwal.",
+    "The obligation to complete Ramadan for the one who has days to make up, then to fast the six days of Shawwal after it, according to his saying: «أتبعه».",
+    "The reward of fasting the six days of Shawwal is acquired by the one who fasts them, whether they are grouped or separate."
+   ],
+   "backTranslation": "The recommendation of fasting the six days of Shawwal. The merit of fasting the six days of Shawwal. The obligation to complete Ramadan for the one who has days to make up, then to fast the six days of Shawwal after it, according to his saying: «أتبعه». The reward of fasting the six days of Shawwal is acquired by the one who fasts them, whether they are grouped or separate.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "'Â'ishah, qu'Allah l'agrée, a dit : Allah Exalté soit-Il a prescrit les prières «حين فرضها ركعتين ركعتين» ; elle a répété le mot « deux rak'ahs » pour indiquer que la dualité vaut pour chaque prière, «في الحضر والسفر»,",
+    "de sorte que la prière du voyage est restée telle qu'elle était, et que le nombre de rak'ahs a été augmenté dans la prière du séjour lorsqu'il, sur lui la paix et le salut, est arrivé à Médine ; elle a laissé de côté la prière de l'aube à cause de la longueur de la récitation qu'elle comporte, et dans certaines versions la prière du coucher du soleil est exceptée, car elle a été prescrite dès le début en trois rak'ahs ;",
+    "car elle est l'impaire du jour."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "'Â'ishah, qu'Allah l'agrée, a dit : Allah Exalté soit-Il a prescrit les prières «حين فرضها ركعتين ركعتين» ; elle a répété le mot « deux rak'ahs » pour indiquer que la dualité vaut pour chaque prière, «في الحضر والسفر»,\n\nde sorte que la prière du voyage est restée telle qu'elle était, et que le nombre de rak'ahs a été augmenté dans la prière du séjour lorsqu'il, sur lui la paix et le salut, est arrivé à Médine ; elle a laissé de côté la prière de l'aube à cause de la longueur de la récitation qu'elle comporte, et dans certaines versions la prière du coucher du soleil est exceptée, car elle a été prescrite dès le début en trois rak'ahs ; car elle est l'impaire du jour.",
+   "backSentences": [
+    "'A'ishah, may Allah be pleased with her, said: Allah, Exalted be He, prescribed the prayers «حين فرضها ركعتين ركعتين»; she repeated the word «two rak'ahs» to indicate that the pairing applies to every prayer, «في الحضر والسفر»,",
+    "so that the prayer of travel remained as it was, and the number of rak'ahs was increased in the prayer of residence when he, peace and blessings be upon him, arrived in Medina; she set aside the dawn prayer because of the length of the recitation it contains, and in some versions the sunset prayer is excepted, since it was prescribed from the start as three rak'ahs;",
+    "because it is the odd-numbered one of the day."
+   ],
+   "backTranslation": "'A'ishah, may Allah be pleased with her, said: Allah, Exalted be He, prescribed the prayers «حين فرضها ركعتين ركعتين»; she repeated the word «two rak'ahs» to indicate that the pairing applies to every prayer, «في الحضر والسفر», so that the prayer of travel remained as it was, and the number of rak'ahs was increased in the prayer of residence when he, peace and blessings be upon him, arrived in Medina; she set aside the dawn prayer because of the length of the recitation it contains, and in some versions the sunset prayer is excepted, since it was prescribed from the start as three rak'ahs; because it is the odd-numbered one of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "L'exposé du nombre initial des prières.",
+    "L'abrègement de la prière en voyage."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "L'exposé du nombre initial des prières.",
+    "L'abrègement de la prière en voyage."
+   ],
+   "backSentences": [
+    "The statement of the initial number of the prayers.",
+    "The shortening of the prayer when travelling."
+   ],
+   "backTranslation": "The statement of the initial number of the prayers. The shortening of the prayer when travelling.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Lorsqu'une discorde éclatait entre deux tribus chez les Arabes et que des morts en résultaient des deux côtés, l'un d'eux se levait et s'engageait bénévolement à prendre en charge les prix du sang pour les deux parties, jusqu'à ce que cette discorde s'apaise ; on l'appelle la hamâlah. Sans aucun doute, cela fait partie des nobles qualités de caractère, et seuls les maîtres des gens et leurs meilleurs en font de pareil ; et les Arabes, par leur générosité, lorsqu'ils apprenaient que quelqu'un avait assumé une hamâlah, s'empressaient de l'aider et lui donnaient jusqu'à ce que son engagement soit acquitté de ce qu'il avait assumé en raison de la réconciliation ; et si celui qui avait assumé une hamâlah demandait pour elle, cela n'était pas compté comme un défaut mais comme un honneur et une fierté ; c'est pourquoi ce Compagnon, qu'Allah l'agrée, demanda au Messager d'Allah, sur lui la paix et le salut, au sujet de sa hamâlah qu'il avait assumée selon leurs coutumes, et il lui accorda cela, sur lui la paix et le salut, en vertu de l'aide à une noble action, et le Prophète, sur lui la paix et le salut, lui promit un bien provenant de l'aumône ;",
+    "car il est un endetté parmi les endettés mentionnés dans le verset des aumônes.",
+    "Puis le Prophète, sur lui la paix et le salut, leur exposa que «المسألة لا تحل إلا لثلاثة» sortes :",
+    "Le premier : un homme qui a assumé une hamâlah ; il lui est permis de demander aux gens jusqu'à obtenir de l'argent de quoi acquitter cette hamâlah, puis il cesse de demander aux gens ;",
+    "car la cause qui rendait leur demande permise a pris fin, à savoir son assomption de la hamâlah ; lorsqu'il a obtenu ce dont il avait besoin, la permission s'est levée, et il doit s'abstenir d'en demander.",
+    "Le deuxième : un homme frappé d'un fléau qui a emporté ses biens et les a détruits d'une destruction manifeste, comme le torrent, la pluie, l'incendie, le vol et la victoire de l'ennemi, et d'autres choses dont la destruction des biens est manifeste ; la demande lui est alors permise jusqu'à ce qu'il trouve de quoi soutenir sa subsistance.",
+    "Le troisième : un homme frappé de pauvreté ; trois hommes sensés de son peuple se lèvent alors et disent : «لقد أصابت فلانًا فاقة» ; et peut-être a-t-il exprimé cela ainsi pour indiquer ce qui est exigé de celui qui informe et du témoin parmi les choses qui font naître la confiance en leurs paroles, de sorte que celui qu'elles décrivent soit intègre et agréé.",
+    "Quant à sa parole : «من قومه» ;",
+    "c'est parce qu'ils connaissent mieux la réalité de sa situation, et qu'il n'était pas nécessaire pour celui qu'un fléau avait frappé de recourir à quelque chose de semblable ;",
+    "en raison de l'évidence de l'affaire du fléau, tandis que la pauvreté, elle, est cachée.",
+    "Tout ce qui est demandé en dehors de ces trois est illicite ; celui qui le prend mange ce qui lui est illicite."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "Lorsqu'une discorde éclatait entre deux tribus chez les Arabes et que des morts en résultaient des deux côtés, l'un d'eux se levait et s'engageait bénévolement à prendre en charge les prix du sang pour les deux parties, jusqu'à ce que cette discorde s'apaise ; on l'appelle la hamâlah. Sans aucun doute, cela fait partie des nobles qualités de caractère, et seuls les maîtres des gens et leurs meilleurs en font de pareil ; et les Arabes, par leur générosité, lorsqu'ils apprenaient que quelqu'un avait assumé une hamâlah, s'empressaient de l'aider et lui donnaient jusqu'à ce que son engagement soit acquitté de ce qu'il avait assumé en raison de la réconciliation ; et si celui qui avait assumé une hamâlah demandait pour elle, cela n'était pas compté comme un défaut mais comme un honneur et une fierté ; c'est pourquoi ce Compagnon, qu'Allah l'agrée, demanda au Messager d'Allah, sur lui la paix et le salut, au sujet de sa hamâlah qu'il avait assumée selon leurs coutumes, et il lui accorda cela, sur lui la paix et le salut, en vertu de l'aide à une noble action, et le Prophète, sur lui la paix et le salut, lui promit un bien provenant de l'aumône ; car il est un endetté parmi les endettés mentionnés dans le verset des aumônes.\n\nPuis le Prophète, sur lui la paix et le salut, leur exposa que «المسألة لا تحل إلا لثلاثة» sortes :\n\nLe premier : un homme qui a assumé une hamâlah ; il lui est permis de demander aux gens jusqu'à obtenir de l'argent de quoi acquitter cette hamâlah, puis il cesse de demander aux gens ; car la cause qui rendait leur demande permise a pris fin, à savoir son assomption de la hamâlah ; lorsqu'il a obtenu ce dont il avait besoin, la permission s'est levée, et il doit s'abstenir d'en demander.\n\nLe deuxième : un homme frappé d'un fléau qui a emporté ses biens et les a détruits d'une destruction manifeste, comme le torrent, la pluie, l'incendie, le vol et la victoire de l'ennemi, et d'autres choses dont la destruction des biens est manifeste ; la demande lui est alors permise jusqu'à ce qu'il trouve de quoi soutenir sa subsistance.\n\nLe troisième : un homme frappé de pauvreté ; trois hommes sensés de son peuple se lèvent alors et disent : «لقد أصابت فلانًا فاقة» ; et peut-être a-t-il exprimé cela ainsi pour indiquer ce qui est exigé de celui qui informe et du témoin parmi les choses qui font naître la confiance en leurs paroles, de sorte que celui qu'elles décrivent soit intègre et agréé.\n\nQuant à sa parole : «من قومه» ; c'est parce qu'ils connaissent mieux la réalité de sa situation, et qu'il n'était pas nécessaire pour celui qu'un fléau avait frappé de recourir à quelque chose de semblable ; en raison de l'évidence de l'affaire du fléau, tandis que la pauvreté, elle, est cachée.\n\nTout ce qui est demandé en dehors de ces trois est illicite ; celui qui le prend mange ce qui lui est illicite.",
+   "backSentences": [
+    "When a feud broke out between two tribes among the Arabs and dead resulted on both sides, one of them would stand up and voluntarily commit himself to taking on the blood-prices for both parties, until that feud subsided; it is called the hamalah. Without any doubt, this is among the noble qualities of character, and only the masters of the people and their best do the like of it; and the Arabs, out of their generosity, when they learned that someone had taken on a hamalah, hurried to help him and gave him until his commitment was discharged of what he had taken on because of the reconciliation; and if the one who had taken on a hamalah asked for it, that was not counted as a defect but as an honor and a pride; that is why this Companion, may Allah be pleased with him, asked the Messenger of Allah, peace and blessings be upon him, about his hamalah that he had taken on according to their customs, and he granted him that, peace and blessings be upon him, by virtue of helping a noble action, and the Prophet, peace and blessings be upon him, promised him some property from the alms;",
+    "because he is an indebted one among the indebted mentioned in the verse of the alms.",
+    "Then the Prophet, peace and blessings be upon him, set out to them that «المسألة لا تحل إلا لثلاثة» kinds:",
+    "The first: a man who has taken on a hamalah; it is permitted for him to ask people until he obtains money enough to discharge that hamalah, then he stops asking people;",
+    "because the cause that made their asking permitted has ended, namely his taking on of the hamalah; when he has obtained what he needed, the permission has lifted, and he must refrain from asking for it.",
+    "The second: a man struck by a calamity that carried off his property and destroyed it with an evident destruction, such as the torrent, the rain, the fire, the theft and the victory of the enemy, and other things whose destruction of property is evident; asking is then permitted for him until he finds enough to support his livelihood.",
+    "The third: a man struck by poverty; three sensible men of his people then stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he expressed it thus to indicate what is required of the one who informs and of the witness among the things that give rise to confidence in their words, so that the one they describe be upright and accepted.",
+    "As for his saying: «من قومه»;",
+    "it is because they know the reality of his situation better, and that it was not necessary for the one whom a calamity had struck to resort to something similar;",
+    "because of the evidence of the matter of the calamity, whereas poverty, for its part, is hidden.",
+    "Everything that is asked apart from these three is unlawful; the one who takes it eats what is unlawful to him."
+   ],
+   "backTranslation": "When a feud broke out between two tribes among the Arabs and dead resulted on both sides, one of them would stand up and voluntarily commit himself to taking on the blood-prices for both parties, until that feud subsided; it is called the hamalah. Without any doubt, this is among the noble qualities of character, and only the masters of the people and their best do the like of it; and the Arabs, out of their generosity, when they learned that someone had taken on a hamalah, hurried to help him and gave him until his commitment was discharged of what he had taken on because of the reconciliation; and if the one who had taken on a hamalah asked for it, that was not counted as a defect but as an honor and a pride; that is why this Companion, may Allah be pleased with him, asked the Messenger of Allah, peace and blessings be upon him, about his hamalah that he had taken on according to their customs, and he granted him that, peace and blessings be upon him, by virtue of helping a noble action, and the Prophet, peace and blessings be upon him, promised him some property from the alms; because he is an indebted one among the indebted mentioned in the verse of the alms. Then the Prophet, peace and blessings be upon him, set out to them that «المسألة لا تحل إلا لثلاثة» kinds: The first: a man who has taken on a hamalah; it is permitted for him to ask people until he obtains money enough to discharge that hamalah, then he stops asking people; because the cause that made their asking permitted has ended, namely his taking on of the hamalah; when he has obtained what he needed, the permission has lifted, and he must refrain from asking for it. The second: a man struck by a calamity that carried off his property and destroyed it with an evident destruction, such as the torrent, the rain, the fire, the theft and the victory of the enemy, and other things whose destruction of property is evident; asking is then permitted for him until he finds enough to support his livelihood. The third: a man struck by poverty; three sensible men of his people then stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he expressed it thus to indicate what is required of the one who informs and of the witness among the things that give rise to confidence in their words, so that the one they describe be upright and accepted. As for his saying: «من قومه»; it is because they know the reality of his situation better, and that it was not necessary for the one whom a calamity had struck to resort to something similar; because of the evidence of the matter of the calamity, whereas poverty, for its part, is hidden. Everything that is asked apart from these three is unlawful; the one who takes it eats what is unlawful to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "La limite de la permission de demander est la disparition de ce qui l'imposait, puis son retour à la règle première antérieure, qui est interdite.",
+    "L'exposé de l'interdiction de demander aux gens pour d'autres que ceux mentionnés dans ce hadith.",
+    "L'exposé de certaines nobles qualités de caractère à l'époque préislamique.",
+    "L'exposé que celui qui a assumé une hamâlah mérite l'aumône, et c'est le sens de l'endetté mentionné dans le verset de l'aumône.",
+    "La permission de transférer l'aumône en argent d'une ville à une autre, avec divergence à ce sujet.",
+    "La limite à laquelle s'arrête le don sur l'aumône est la suffisance par laquelle se maintient la subsistance et se comble le besoin, et cela s'envisage pour chaque personne selon sa situation et son existence, et il n'y a pas de limite connue à laquelle tous les gens seraient astreints malgré la différence de leurs situations.",
+    "Celui qui ne peut gagner de quoi vivre a la permission de demander à hauteur de sa nourriture."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "La limite de la permission de demander est la disparition de ce qui l'imposait, puis son retour à la règle première antérieure, qui est interdite.",
+    "L'exposé de l'interdiction de demander aux gens pour d'autres que ceux mentionnés dans ce hadith.",
+    "L'exposé de certaines nobles qualités de caractère à l'époque préislamique.",
+    "L'exposé que celui qui a assumé une hamâlah mérite l'aumône, et c'est le sens de l'endetté mentionné dans le verset de l'aumône.",
+    "La permission de transférer l'aumône en argent d'une ville à une autre, avec divergence à ce sujet.",
+    "La limite à laquelle s'arrête le don sur l'aumône est la suffisance par laquelle se maintient la subsistance et se comble le besoin, et cela s'envisage pour chaque personne selon sa situation et son existence, et il n'y a pas de limite connue à laquelle tous les gens seraient astreints malgré la différence de leurs situations.",
+    "Celui qui ne peut gagner de quoi vivre a la permission de demander à hauteur de sa nourriture."
+   ],
+   "backSentences": [
+    "The limit of the permission to ask is the disappearance of what required it, then its return to the earlier first rule, which is forbidden.",
+    "The statement of the prohibition of asking people for others than those mentioned in this hadith.",
+    "The statement of some noble qualities of character in the pre-Islamic era.",
+    "The statement that the one who has taken on a hamalah deserves the alms, and this is the meaning of the indebted one mentioned in the verse of the alms.",
+    "The permission to transfer the alms in money from one town to another, with disagreement on this.",
+    "The limit at which giving from the alms stops is the sufficiency by which livelihood is maintained and need is filled, and this is considered for each person according to his situation and his existence, and there is no known limit to which all people would be bound despite the difference of their situations.",
+    "The one who cannot earn a living has permission to ask to the extent of his food."
+   ],
+   "backTranslation": "The limit of the permission to ask is the disappearance of what required it, then its return to the earlier first rule, which is forbidden. The statement of the prohibition of asking people for others than those mentioned in this hadith. The statement of some noble qualities of character in the pre-Islamic era. The statement that the one who has taken on a hamalah deserves the alms, and this is the meaning of the indebted one mentioned in the verse of the alms. The permission to transfer the alms in money from one town to another, with disagreement on this. The limit at which giving from the alms stops is the sufficiency by which livelihood is maintained and need is filled, and this is considered for each person according to his situation and his existence, and there is no known limit to which all people would be bound despite the difference of their situations. The one who cannot earn a living has permission to ask to the extent of his food.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Une femme vint «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», est-il donc valable pour moi d'être sa remplaçante et d'accomplir le pèlerinage pour elle ?",
+    "La réponse du Prophète, sur lui la paix et le salut, fut : «نعم حجي عنها», dis-moi, «لو كان على أمك دين» à une créature, l'aurais-tu acquittée pour elle ?",
+    "Elle dit : oui ; il dit : acquittez donc, ô musulmans, le droit qui Lui est dû, Gloire à Lui l'Exalté, et la femme est entrée dans cette adresse en premier lieu par intention, «فإن الله تعالى أحق بالوفاء» que d'autre."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Une femme vint «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», est-il donc valable pour moi d'être sa remplaçante et d'accomplir le pèlerinage pour elle ? La réponse du Prophète, sur lui la paix et le salut, fut : «نعم حجي عنها», dis-moi, «لو كان على أمك دين» à une créature, l'aurais-tu acquittée pour elle ? Elle dit : oui ; il dit : acquittez donc, ô musulmans, le droit qui Lui est dû, Gloire à Lui l'Exalté, et la femme est entrée dans cette adresse en premier lieu par intention, «فإن الله تعالى أحق بالوفاء» que d'autre.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it then valid for me to be her substitute and to perform the pilgrimage for her?",
+    "The answer of the Prophet, peace and blessings be upon him, was: «نعم حجي عنها», tell me, «لو كان على أمك دين» to a creature, would you have discharged it for her?",
+    "She said: yes; he said: discharge then, O Muslims, the right that is due to Him, Glory to Him the Exalted, and the woman entered into this address in the first place by intention, «فإن الله تعالى أحق بالوفاء» than any other."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it then valid for me to be her substitute and to perform the pilgrimage for her? The answer of the Prophet, peace and blessings be upon him, was: «نعم حجي عنها», tell me, «لو كان على أمك دين» to a creature, would you have discharged it for her? She said: yes; he said: discharge then, O Muslims, the right that is due to Him, Glory to Him the Exalted, and the woman entered into this address in the first place by intention, «فإن الله تعالى أحق بالوفاء» than any other.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Une preuve que le Prophète, sur lui la paix et le salut, a eu recours à l'analogie.",
+    "La validité de l'analogie.",
+    "L'entrée des femmes dans l'adresse aux hommes, surtout lorsqu'il y a un indice qui les y fait entrer."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Une preuve que le Prophète, sur lui la paix et le salut, a eu recours à l'analogie.",
+    "La validité de l'analogie.",
+    "L'entrée des femmes dans l'adresse aux hommes, surtout lorsqu'il y a un indice qui les y fait entrer."
+   ],
+   "backSentences": [
+    "A proof that the Prophet, peace and blessings be upon him, resorted to analogy.",
+    "The validity of analogy.",
+    "The entry of women into the address to men, especially when there is an indication that makes them enter it."
+   ],
+   "backTranslation": "A proof that the Prophet, peace and blessings be upon him, resorted to analogy. The validity of analogy. The entry of women into the address to men, especially when there is an indication that makes them enter it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Un homme vint auprès du Prophète, sur lui la paix et le salut, et lui demanda : comment jeûnes-tu ?",
+    "Il s'irrita, sur lui la paix et le salut, de sa parole, et n'aima pas lui répondre, craignant qu'il soit incapable de faire de même, ou que cela soit rendu obligatoire à sa communauté à cause de sa question ; lorsque 'Umar, qu'Allah l'agrée, vit l'irritation du Prophète, sur lui la paix et le salut, contre celui qui avait demandé, il craignit qu'Allah, l'Exalté, ne s'irrite de l'irritation de Son Prophète, et il dit, en s'excusant auprès de lui et en cherchant son contentement : «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله», sur lui la paix et le salut ; et 'Umar ne cessa de répéter ces paroles jusqu'à ce que l'irritation du Prophète, sur lui la paix et le salut, s'apaise, puis 'Umar dit : ô Messager d'Allah, celui qui jeûne l'année entière, son jeûne est-il blâmable ou louable ?",
+    "Il dit, sur lui la paix et le salut : il n'a pas jeûné d'un jeûne qui comporte la perfection du mérite, et il n'a pas rompu d'une rupture qui empêche sa faim et sa soif, et cela indique qu'il est blâmable ; 'Umar dit : «ومن يصوم يومين ويفطر يومًا», son jeûne est-il blâmable ou louable ?",
+    "Il dit, sur lui la paix et le salut : et quelqu'un est-il capable de faire cela ?",
+    "'Umar dit : «ومن يصوم يومًا ويفطر يومًا», son jeûne est-il blâmable ou louable ?",
+    "Il dit, sur lui la paix et le salut : cela est comme le jeûne de Dâwûd, sur lui la paix, qui est le comble de la modération et la prise en compte des deux côtés, l'adoration et le droit de l'âme, dans le meilleur des états ; 'Umar dit : «ومن يصوم يومًا ويفطر يومين», comment est son jeûne ?",
+    "Il dit, sur lui la paix et le salut : j'aurais aimé qu'Allah me rende capable de ce jeûne, et que les droits ne m'en aient pas détourné ; puis le Prophète, sur lui la paix et le salut, dit : «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله» ; et ce qui est visé est l'effacement des péchés mineurs, non des grands péchés."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Un homme vint auprès du Prophète, sur lui la paix et le salut, et lui demanda : comment jeûnes-tu ? Il s'irrita, sur lui la paix et le salut, de sa parole, et n'aima pas lui répondre, craignant qu'il soit incapable de faire de même, ou que cela soit rendu obligatoire à sa communauté à cause de sa question ; lorsque 'Umar, qu'Allah l'agrée, vit l'irritation du Prophète, sur lui la paix et le salut, contre celui qui avait demandé, il craignit qu'Allah, l'Exalté, ne s'irrite de l'irritation de Son Prophète, et il dit, en s'excusant auprès de lui et en cherchant son contentement : «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله», sur lui la paix et le salut ; et 'Umar ne cessa de répéter ces paroles jusqu'à ce que l'irritation du Prophète, sur lui la paix et le salut, s'apaise, puis 'Umar dit : ô Messager d'Allah, celui qui jeûne l'année entière, son jeûne est-il blâmable ou louable ? Il dit, sur lui la paix et le salut : il n'a pas jeûné d'un jeûne qui comporte la perfection du mérite, et il n'a pas rompu d'une rupture qui empêche sa faim et sa soif, et cela indique qu'il est blâmable ; 'Umar dit : «ومن يصوم يومين ويفطر يومًا», son jeûne est-il blâmable ou louable ? Il dit, sur lui la paix et le salut : et quelqu'un est-il capable de faire cela ? 'Umar dit : «ومن يصوم يومًا ويفطر يومًا», son jeûne est-il blâmable ou louable ? Il dit, sur lui la paix et le salut : cela est comme le jeûne de Dâwûd, sur lui la paix, qui est le comble de la modération et la prise en compte des deux côtés, l'adoration et le droit de l'âme, dans le meilleur des états ; 'Umar dit : «ومن يصوم يومًا ويفطر يومين», comment est son jeûne ? Il dit, sur lui la paix et le salut : j'aurais aimé qu'Allah me rende capable de ce jeûne, et que les droits ne m'en aient pas détourné ; puis le Prophète, sur lui la paix et le salut, dit : «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله» ; et ce qui est visé est l'effacement des péchés mineurs, non des grands péchés.",
+   "backSentences": [
+    "A man came to the Prophet, peace and blessings be upon him, and asked him: how do you fast?",
+    "He was angry, peace and blessings be upon him, at his words, and did not like to answer him, fearing that he would be unable to do the same, or that it would be made obligatory for his community because of his question; when Umar, may Allah be pleased with him, saw the anger of the Prophet, peace and blessings be upon him, against the one who had asked, he feared that Allah, the Exalted, would be angry at the anger of His Prophet, and he said, excusing himself to him and seeking his contentment: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله», peace and blessings be upon him; and Umar did not stop repeating these words until the anger of the Prophet, peace and blessings be upon him, subsided, then Umar said: O Messenger of Allah, the one who fasts the whole year, is his fast blameworthy or praiseworthy?",
+    "He said, peace and blessings be upon him: he has not fasted with a fast that comprises the perfection of merit, and he has not broken the fast with a breaking that prevents his hunger and his thirst, and that indicates that he is blameworthy; Umar said: «ومن يصوم يومين ويفطر يومًا», is his fast blameworthy or praiseworthy?",
+    "He said, peace and blessings be upon him: and is anyone able to do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast blameworthy or praiseworthy?",
+    "He said, peace and blessings be upon him: that is like the fast of Dawud, peace be upon him, which is the height of moderation and the taking into account of both sides, worship and the right of the soul, in the best of states; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast?",
+    "He said, peace and blessings be upon him: I would have liked Allah to make me capable of this fast, and that rights had not diverted me from it; then the Prophet, peace and blessings be upon him, said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the effacing of the minor sins, not of the major sins."
+   ],
+   "backTranslation": "A man came to the Prophet, peace and blessings be upon him, and asked him: how do you fast? He was angry, peace and blessings be upon him, at his words, and did not like to answer him, fearing that he would be unable to do the same, or that it would be made obligatory for his community because of his question; when Umar, may Allah be pleased with him, saw the anger of the Prophet, peace and blessings be upon him, against the one who had asked, he feared that Allah, the Exalted, would be angry at the anger of His Prophet, and he said, excusing himself to him and seeking his contentment: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله», peace and blessings be upon him; and Umar did not stop repeating these words until the anger of the Prophet, peace and blessings be upon him, subsided, then Umar said: O Messenger of Allah, the one who fasts the whole year, is his fast blameworthy or praiseworthy? He said, peace and blessings be upon him: he has not fasted with a fast that comprises the perfection of merit, and he has not broken the fast with a breaking that prevents his hunger and his thirst, and that indicates that he is blameworthy; Umar said: «ومن يصوم يومين ويفطر يومًا», is his fast blameworthy or praiseworthy? He said, peace and blessings be upon him: and is anyone able to do that? Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast blameworthy or praiseworthy? He said, peace and blessings be upon him: that is like the fast of Dawud, peace be upon him, which is the height of moderation and the taking into account of both sides, worship and the right of the soul, in the best of states; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast? He said, peace and blessings be upon him: I would have liked Allah to make me capable of this fast, and that rights had not diverted me from it; then the Prophet, peace and blessings be upon him, said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the effacing of the minor sins, not of the major sins.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "La permission de l'irritation pour l'imam ou le muftî si le demandeur pose mal sa question.",
+    "L'exposé de la recommandation de jeûner trois jours de chaque mois, et que cela équivaut au jeûne de toute la durée en récompense.",
+    "L'exposé de ce qu'était 'Umar dans l'exaltation du Prophète, sur lui la paix et le salut, et de la force de sa crainte qu'il s'irrite, de sorte qu'Allah, l'Exalté, s'irrite de son irritation.",
+    "L'interdiction du jeûne perpétuel.",
+    "L'exposé du mérite du jeûne de 'Arafah, et qu'il efface l'année passée et la prochaine, et cela pour un autre que le pèlerin, quant au pèlerin, il lui est détesté de le jeûner.",
+    "L'exposé du mérite du jeûne de 'Âchourâ', et qu'il efface l'année passée."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "La permission de l'irritation pour l'imam ou le muftî si le demandeur pose mal sa question.",
+    "L'exposé de la recommandation de jeûner trois jours de chaque mois, et que cela équivaut au jeûne de toute la durée en récompense.",
+    "L'exposé de ce qu'était 'Umar dans l'exaltation du Prophète, sur lui la paix et le salut, et de la force de sa crainte qu'il s'irrite, de sorte qu'Allah, l'Exalté, s'irrite de son irritation.",
+    "L'interdiction du jeûne perpétuel.",
+    "L'exposé du mérite du jeûne de 'Arafah, et qu'il efface l'année passée et la prochaine, et cela pour un autre que le pèlerin, quant au pèlerin, il lui est détesté de le jeûner.",
+    "L'exposé du mérite du jeûne de 'Âchourâ', et qu'il efface l'année passée."
+   ],
+   "backSentences": [
+    "The permission of anger for the imam or the mufti if the questioner asks his question badly.",
+    "The statement of the recommendation of fasting three days of every month, and that this equals fasting the whole duration in reward.",
+    "The statement of what Umar was in exalting the Prophet, peace and blessings be upon him, and the strength of his fear that he might become angry, so that Allah, the Exalted, would be angry at his anger.",
+    "The prohibition of perpetual fasting.",
+    "The statement of the merit of fasting on Arafah, and that it effaces the past year and the next, and this is for someone other than the pilgrim; as for the pilgrim, it is disliked for him to fast it.",
+    "The statement of the merit of fasting on Ashura, and that it effaces the past year."
+   ],
+   "backTranslation": "The permission of anger for the imam or the mufti if the questioner asks his question badly. The statement of the recommendation of fasting three days of every month, and that this equals fasting the whole duration in reward. The statement of what Umar was in exalting the Prophet, peace and blessings be upon him, and the strength of his fear that he might become angry, so that Allah, the Exalted, would be angry at his anger. The prohibition of perpetual fasting. The statement of the merit of fasting on Arafah, and that it effaces the past year and the next, and this is for someone other than the pilgrim; as for the pilgrim, it is disliked for him to fast it. The statement of the merit of fasting on Ashura, and that it effaces the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "On interrogea le Prophète, sur lui la paix et le salut : quelles sont les œuvres les plus aimées d'Allah ?",
+    "Il dit : celle dont l'auteur est le plus constant et le plus ferme, même si l'œuvre est minime ; car persévérer dans une œuvre de bien, fût-elle de moindre mérite, est plus aimé d'Allah qu'une œuvre de plus grande récompense mais sans persévérance ; et il, sur lui la paix et le salut, dit : prenez sur vous et traitez avec soin l'œuvre recommandée que vous pouvez supporter ;",
+    "afin que vous y persévériez à l'avenir sans interruption."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "On interrogea le Prophète, sur lui la paix et le salut : quelles sont les œuvres les plus aimées d'Allah ? Il dit : celle dont l'auteur est le plus constant et le plus ferme, même si l'œuvre est minime ; car persévérer dans une œuvre de bien, fût-elle de moindre mérite, est plus aimé d'Allah qu'une œuvre de plus grande récompense mais sans persévérance ; et il, sur lui la paix et le salut, dit : prenez sur vous et traitez avec soin l'œuvre recommandée que vous pouvez supporter ; afin que vous y persévériez à l'avenir sans interruption.",
+   "backSentences": [
+    "The Prophet, peace and blessings be upon him, was asked: which are the deeds most loved by Allah?",
+    "He said: the one whose doer is the most constant and the firmest, even if the deed is minimal; for persevering in a deed of goodness, be it of lesser merit, is more loved by Allah than a deed of greater reward but without perseverance; and he, peace and blessings be upon him, said: take upon yourselves and treat with care the recommended deed that you can bear;",
+    "so that you persevere in it in the future without interruption."
+   ],
+   "backTranslation": "The Prophet, peace and blessings be upon him, was asked: which are the deeds most loved by Allah? He said: the one whose doer is the most constant and the firmest, even if the deed is minimal; for persevering in a deed of goodness, be it of lesser merit, is more loved by Allah than a deed of greater reward but without perseverance; and he, peace and blessings be upon him, said: take upon yourselves and treat with care the recommended deed that you can bear; so that you persevere in it in the future without interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "L'encouragement à persévérer dans l'œuvre : le peu qui dure vaut mieux que le beaucoup qui s'interrompt, et si le peu qui dure vaut mieux que le beaucoup interrompu ;",
+    "c'est parce que, par la persévérance dans le peu, durent l'obéissance, l'évocation et la vigilance.",
+    "L'interdiction de s'imposer des œuvres que l'on ne peut supporter.",
+    "Ce que le hadith vise, c'est l'œuvre surérogatoire."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "L'encouragement à persévérer dans l'œuvre : le peu qui dure vaut mieux que le beaucoup qui s'interrompt, et si le peu qui dure vaut mieux que le beaucoup interrompu ; c'est parce que, par la persévérance dans le peu, durent l'obéissance, l'évocation et la vigilance.",
+    "L'interdiction de s'imposer des œuvres que l'on ne peut supporter.",
+    "Ce que le hadith vise, c'est l'œuvre surérogatoire."
+   ],
+   "backSentences": [
+    "The encouragement to persevere in deeds: the little that lasts is better than the much that is interrupted, and if the little that lasts is better than the much interrupted;",
+    "it is because, through perseverance in the little, obedience, remembrance and vigilance endure.",
+    "The prohibition of imposing on oneself deeds that one cannot bear.",
+    "What the hadith aims at is the supererogatory deed."
+   ],
+   "backTranslation": "The encouragement to persevere in deeds: the little that lasts is better than the much that is interrupted, and if the little that lasts is better than the much interrupted; it is because, through perseverance in the little, obedience, remembrance and vigilance endure. The prohibition of imposing on oneself deeds that one cannot bear. What the hadith aims at is the supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "La sagesse de l'ouverture du cœur du Prophète, sur lui la paix et le salut, alors qu'il était possible que son cœur soit rempli de foi et de sagesse sans ouverture, est l'augmentation de la force de la certitude ;",
+    "car, en voyant son ventre ouvert et en n'en étant pas affecté, il lui a été donné de quoi se trouver en sécurité de toutes les craintes ordinaires.",
+    "L'origine du Nil et de l'Euphrate est du Paradis, et il ne s'ensuit pas que leur eau existante aujourd'hui soit du Paradis.",
+    "La sagesse de la désignation de Moïse, sur lui la paix, pour faire le va-et-vient auprès du Prophète, sur lui la paix et le salut, au sujet de la prière, est peut-être que la communauté de Moïse avait été chargée de prières dont n'avaient pas été chargées les autres communautés, si bien qu'elles leur furent lourdes, et Moïse eut pitié de la communauté de Muhammad, sur lui la paix et le salut, d'une chose semblable.",
+    "La spécificité de l'obligation de la prière à la nuit du Voyage nocturne est une indication de sa grande importance, et c'est pourquoi son obligation fut particulière en ce qu'elle se fit sans intermédiaire.",
+    "Qu'Allah, Gloire à Lui l'Exalté, a parlé à Son Prophète Muhammad, sur lui la paix et le salut, la nuit du Voyage nocturne sans intermédiaire.",
+    "L'expérience est plus forte que beaucoup de connaissance pour obtenir ce qui est recherché ; on le tire de la parole de Moïse, sur lui la paix, au Prophète, sur lui la paix et le salut, qu'il avait traité les gens avant lui et les avait mis à l'épreuve."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "La sagesse de l'ouverture du cœur du Prophète, sur lui la paix et le salut, alors qu'il était possible que son cœur soit rempli de foi et de sagesse sans ouverture, est l'augmentation de la force de la certitude ; car, en voyant son ventre ouvert et en n'en étant pas affecté, il lui a été donné de quoi se trouver en sécurité de toutes les craintes ordinaires.",
+    "L'origine du Nil et de l'Euphrate est du Paradis, et il ne s'ensuit pas que leur eau existante aujourd'hui soit du Paradis.",
+    "La sagesse de la désignation de Moïse, sur lui la paix, pour faire le va-et-vient auprès du Prophète, sur lui la paix et le salut, au sujet de la prière, est peut-être que la communauté de Moïse avait été chargée de prières dont n'avaient pas été chargées les autres communautés, si bien qu'elles leur furent lourdes, et Moïse eut pitié de la communauté de Muhammad, sur lui la paix et le salut, d'une chose semblable.",
+    "La spécificité de l'obligation de la prière à la nuit du Voyage nocturne est une indication de sa grande importance, et c'est pourquoi son obligation fut particulière en ce qu'elle se fit sans intermédiaire.",
+    "Qu'Allah, Gloire à Lui l'Exalté, a parlé à Son Prophète Muhammad, sur lui la paix et le salut, la nuit du Voyage nocturne sans intermédiaire.",
+    "L'expérience est plus forte que beaucoup de connaissance pour obtenir ce qui est recherché ; on le tire de la parole de Moïse, sur lui la paix, au Prophète, sur lui la paix et le salut, qu'il avait traité les gens avant lui et les avait mis à l'épreuve."
+   ],
+   "backSentences": [
+    "The wisdom of the opening of the heart of the Prophet, peace and blessings be upon him, although it was possible for his heart to be filled with faith and wisdom without opening, is the increase of the strength of certainty;",
+    "because, by seeing his belly opened and by not being affected by it, he was given what put him in security from all ordinary fears.",
+    "The origin of the Nile and the Euphrates is from Paradise, and it does not follow that their water existing today is from Paradise.",
+    "The wisdom of the designation of Moses, peace be upon him, to go back and forth with the Prophet, peace and blessings be upon him, about the prayer, is perhaps that the community of Moses had been charged with prayers with which the other communities had not been charged, so that they were heavy on them, and Moses took pity on the community of Muhammad, peace and blessings be upon him, for something similar.",
+    "The specificity of the obligation of the prayer to the night of the Night Journey is an indication of its great importance, and that is why its obligation was particular in that it took place without an intermediary.",
+    "That Allah, Glory to Him the Exalted, spoke to His Prophet Muhammad, peace and blessings be upon him, on the night of the Night Journey without an intermediary.",
+    "Experience is stronger than much knowledge for obtaining what is sought; it is drawn from the saying of Moses, peace be upon him, to the Prophet, peace and blessings be upon him, that he had dealt with people before him and had put them to the test."
+   ],
+   "backTranslation": "The wisdom of the opening of the heart of the Prophet, peace and blessings be upon him, although it was possible for his heart to be filled with faith and wisdom without opening, is the increase of the strength of certainty; because, by seeing his belly opened and by not being affected by it, he was given what put him in security from all ordinary fears. The origin of the Nile and the Euphrates is from Paradise, and it does not follow that their water existing today is from Paradise. The wisdom of the designation of Moses, peace be upon him, to go back and forth with the Prophet, peace and blessings be upon him, about the prayer, is perhaps that the community of Moses had been charged with prayers with which the other communities had not been charged, so that they were heavy on them, and Moses took pity on the community of Muhammad, peace and blessings be upon him, for something similar. The specificity of the obligation of the prayer to the night of the Night Journey is an indication of its great importance, and that is why its obligation was particular in that it took place without an intermediary. That Allah, Glory to Him the Exalted, spoke to His Prophet Muhammad, peace and blessings be upon him, on the night of the Night Journey without an intermediary. Experience is stronger than much knowledge for obtaining what is sought; it is drawn from the saying of Moses, peace be upon him, to the Prophet, peace and blessings be upon him, that he had dealt with people before him and had put them to the test.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "الشرح يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» ولا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه"
+  }
+ ]
+}

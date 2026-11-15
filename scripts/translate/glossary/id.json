@@ -2418,7 +2418,10 @@
       "2935"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "arForms": [
+     "عليه الصلاة والسلام"
+    ]
    },
    "s.nabi": {
     "ar": "النبي",
@@ -2497,8 +2500,7 @@
     "translit": "taʿālā",
     "render": "Ta'ālā",
     "forms": [
-     "Ta'ala",
-     "ﷻ"
+     "Ta'ala"
     ],
     "back": "the Exalted",
     "hadeethenc": {
@@ -2518,9 +2520,8 @@
    "s.azza": {
     "ar": "عز وجل",
     "translit": "ʿazza wa-jall",
-    "render": "ﷻ",
+    "render": "'azza wa jalla",
     "forms": [
-     "'azza wa jalla",
      "jalla"
     ],
     "back": "the Mighty and Majestic",
@@ -2536,7 +2537,8 @@
       "3298"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "note": "«ﷻ» (U+FDFB) is «جل جلاله», not «عز وجل» and not «تعالى» (decision 79): never written for them"
    },
    "s.subhanahu": {
     "ar": "سبحانه وتعالى",

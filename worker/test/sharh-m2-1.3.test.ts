@@ -17,7 +17,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
 import { withoutHumanQuotes } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
-import { analyse, checkSharh, checkSharhRow, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
+import { analyse, applyKeptMore, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
 // @ts-expect-error a plain .mjs script
 import { hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
 // @ts-expect-error a plain .mjs script
@@ -238,6 +238,127 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
     expect(await joined({ ...r, label: 'reviewed-mt' }, 'en')).toMatch(/ترجمة آلية/)
     expect(await joined({ ...r, reviewer: 'someone' }, 'en')).toMatch(/status draft with reviewer/)
+  })
+})
+
+describe.skipIf(!DATA)('A2: what the row declares it keeps, ayah letters, and the leave threshold (decisions-1.3 #78, #79)', () => {
+  const back1 = (t: string) => [t]
+  it('accepts keptMore for each why (speech, citation, sentence) and counts it as kept Arabic in quotation marks', { timeout: T }, async () => {
+    // speech: a speaker's words in the hadith, three words that the unquoted rule (six) would not see
+    const ar1 = 'وقال النبي صلى الله عليه وسلم لأصحابه: الصبح نور للمؤمن في جماعة.'
+    const c1 = ctxFor('en', { explanation: ar1 })
+    const t1 = 'The Prophet ﷺ said to his companions: «الصبح نور للمؤمن» in congregation.'
+    const k1 = [{ ar: 'الصبح نور للمؤمن', why: 'speech' }]
+    expect((await analyse(ar1, ID, HADITH))[0].kept).toEqual([])
+    const r1 = await rowFor('en', 'sharh', [t1], back1(t1), { k: k1 }, c1)
+    expect(r1.keptArabic).toEqual(['الصبح نور للمؤمن'])
+    expect(r1.keptMore).toEqual(k1)
+    expect(await errorsOf(r1, 'en', c1)).toEqual([])
+    // not translated: the same span without quotation marks, or translated, is refused as the found spans are
+    const bad = 'The Prophet ﷺ said to his companions: dawn is light for the believer in congregation.'
+    expect(await joined(await rowFor('en', 'sharh', [bad], back1(bad), { k: k1 }, c1), 'en', c1)).toMatch(/sentence 1: the hadith's own words «الصبح نور للمؤمن»/)
+    // citation: no word of the hadith, but it follows «قوله»
+    const ar2 = 'ومعنى قوله بركة وفضل أي زيادة الخير.'
+    const c2 = ctxFor('en', { explanation: ar2 })
+    const t2 = 'The meaning of His words «بركة وفضل» is an increase of good.'
+    const r2 = await rowFor('en', 'sharh', [t2], back1(t2), { k: [{ ar: 'بركة وفضل', why: 'citation' }] }, c2)
+    expect(await errorsOf(r2, 'en', c2)).toEqual([])
+    // sentence: the hadith's own predicate restated, with a word of the hadith
+    const ar3 = 'ويكون المصلي الذي أدى فريضة الصبح مع إخوانه في حفظ من الله وفي جماعة المسلمين إلى المساء بإذن ربه.'
+    const c3 = ctxFor('en', { explanation: ar3 })
+    const t3 = 'The one who prayed the dawn obligation together with his brothers is «في حفظ من الله وفي جماعة المسلمين» until the evening, by the leave of his Lord.'
+    const r3 = await rowFor('en', 'sharh', [t3], back1(t3), { k: [{ ar: 'في حفظ من الله وفي جماعة المسلمين', why: 'sentence' }] }, c3)
+    expect(await errorsOf(r3, 'en', c3)).toEqual([])
+    // a keptMore that extends a span the checker found keeps one, longer span
+    const A = await analyse(SHARH, ID, HADITH)
+    const longer = 'يخبر النبي صلى الله عليه وسلم أن من صلى الصبح في جماعة كان في حفظ الله حتى يمسي'
+    const m = applyKeptMore(A, [{ ar: longer, why: 'sentence' }], HADITH)
+    expect(m.errors).toEqual([])
+    expect(m.A[0].kept).toEqual([longer])
+    expect(A[0].kept).toEqual([KEPT1])
+    // a quote of the hadith's words with one word changed («ربه» for «الله»), found as «other» by the checker, is asked
+    // for no otherQuotes once declared kept
+    const ar4 = 'وقال له مبشرًا بما يناله المصلي من خير عظيم في يومه كله: «في حفظ ربه حتى يمسي» أي في رعايته إلى المساء.'
+    const c4 = ctxFor('en', { explanation: ar4 })
+    expect((await analyse(ar4, ID, HADITH))[0].other.map((o: Any) => o.ar)).toEqual(['في حفظ ربه حتى يمسي'])
+    const t4 = 'And he said to him, giving him the good news of the great good the one who prays gains all his day: «في حفظ ربه حتى يمسي» meaning in His care until the evening.'
+    expect(await joined(await rowFor('en', 'sharh', [t4], back1(t4), {}, c4), 'en', c4)).toMatch(/name what it is in otherQuotes/)
+    const r4 = await rowFor('en', 'sharh', [t4], back1(t4), { k: [{ ar: 'في حفظ ربه حتى يمسي', why: 'speech' }] }, c4)
+    expect(await errorsOf(r4, 'en', c4)).toEqual([])
+  })
+
+  it('still asks otherQuotes for a quote inside keptMore that is not the hadith’s words, and takes no «كقوله» as a citation', { timeout: T }, async () => {
+    // one word of six is the hadith's («الصبح»): another text, maybe a report with no number in our data (decision 37)
+    const ar = 'وقال له معلمًا إياه ما ينفعه في دينه ودنياه: «أد يا ابن آدم الصبح مع الناس» أي أدِّ صلاتك كاملة في وقتها.'
+    const c = ctxFor('en', { explanation: ar })
+    const t = 'And he said to him, teaching him what benefits him in his religion and his worldly life: «أد يا ابن آدم الصبح مع الناس» meaning perform your prayer in full at its time.'
+    const r = await rowFor('en', 'sharh', [t], back1(t), { k: [{ ar: 'أد يا ابن آدم الصبح مع الناس', why: 'speech' }] }, c)
+    expect(await joined(r, 'en', c)).toMatch(/name what it is in otherQuotes/)
+    // «كقوله» brings in another text to compare: a span after it with no word of the hadith is not kept
+    const ar2 = 'وهذا كقوله في الحديث الآخر: «بركة وفضل» أي زيادة الخير.'
+    const c2 = ctxFor('en', { explanation: ar2 })
+    const t2 = 'This is like his saying in the other hadith: «بركة وفضل», meaning an increase of good.'
+    const r2 = await rowFor('en', 'sharh', [t2], back1(t2), { k: [{ ar: 'بركة وفضل', why: 'citation' }] }, c2)
+    expect(await joined(r2, 'en', c2)).toMatch(/shares no word with the hadith's text and does not follow «قوله\/لقوله»/)
+  })
+
+  it('refuses a keptMore that is not in the sentence, shares no word with the hadith, or has no known why', { timeout: T }, async () => {
+    const ar = 'وقال النبي صلى الله عليه وسلم لأصحابه: الصبح نور للمؤمن في جماعة.'
+    const c = ctxFor('en', { explanation: ar })
+    const t = 'The Prophet ﷺ said to his companions: «الصبح نور للمؤمن» in congregation.'
+    const ok = await rowFor('en', 'sharh', [t], back1(t), { k: [{ ar: 'الصبح نور للمؤمن', why: 'speech' }] }, c)
+    expect(await joined({ ...ok, keptMore: [{ ar: 'الصبح نور للمؤمنين', why: 'speech' }] }, 'en', c)).toMatch(/not in the Arabic sentences byte for byte/)
+    expect(await joined({ ...ok, keptMore: [{ ar: 'الصبح نور للمؤمن', why: 'because' }] }, 'en', c)).toMatch(/why is one of speech \| citation \| sentence/)
+    // shares no word with the hadith and does not follow «قوله»
+    const ar2 = 'ومعنى هذا بركة وفضل أي زيادة الخير.'
+    const c2 = ctxFor('en', { explanation: ar2 })
+    const t2 = 'The meaning of this is «بركة وفضل», an increase of good.'
+    const r2 = await rowFor('en', 'sharh', [t2], back1(t2), { k: [{ ar: 'بركة وفضل', why: 'citation' }] }, c2)
+    expect(await joined(r2, 'en', c2)).toMatch(/shares no word with the hadith's text and does not follow «قوله\/لقوله»/)
+    // a row that does not declare it still fails on the same Arabic letters
+    expect(await joined({ ...ok, keptMore: undefined, keptArabic: [] }, 'en', c)).toMatch(/Arabic letters outside the kept Arabic/)
+  })
+
+  it('exempts the declared ayah letters from the four-word rule only when they are the ayah’s own bytes in our data (decisions 62, 78)', { timeout: T }, async () => {
+    // six words of 2:158: the four-word rule would refuse them, the exemption takes them as the ayah's own letters
+    const q158 = fs.readFileSync(path.join(ROOT, 'data/processed/quran.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((r: Any) => r.sura === 2 && r.aya === 158).text
+    const own = q158.split(' ').slice(1, 7).join(' ') // «إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ», the ayah's bytes
+    const marks = own.replace('مِن ', 'مِنْ ') // the same words with the explanation's marks
+    expect(marks).not.toBe(own)
+    const arS = `وفيه أن السعي من الشعائر، كما في قوله: {${marks}}.`
+    const cS = ctxFor('ur', { explanation: arS })
+    const pS = { ar: marks, sura: 2, aya: 158, whole: false, translit: own }
+    const tS = (x: string) => `اس میں ہے کہ سعی شعائر میں سے ہے، جیسے اس کے فرمان «${x}» [2:158] میں۔`
+    const bS = ["It holds that the sa'y is among the rites, as in His words \"inna as-safa wal-marwata min sha'a'iri Allah\" [2:158]."]
+    expect(await errorsOf(await rowFor('ur', 'sharh', [tS(own)], bS, { q: [pS] }, cS), 'ur', cS)).toEqual([])
+    // the same words with the explanation's marks («مِنْ»), not the ayah's bytes («مِن»): not exempt
+    expect(await joined(await rowFor('ur', 'sharh', [tS(marks)], bS, { q: [{ ...pS, translit: marks }] }, cS), 'ur', cS)).toMatch(/four words of the Arabic carried over/)
+    const ar = 'وفيه الثناء على الله، كما في قوله: {الْحَمْدُ لِلَّهِ رَبِّ}.'
+    const c = ctxFor('ur', { explanation: ar })
+    const part = { ar: 'الْحَمْدُ لِلَّهِ رَبِّ', sura: 1, aya: 2, whole: false, translit: 'الْحَمْدُ لِلَّهِ رَبِّ' }
+    const t = 'اس میں اللہ کی ثنا ہے، جیسے اس کے فرمان «الْحَمْدُ لِلَّهِ رَبِّ» [1:2] میں۔'
+    const back = ['It holds praise of Allah, as in His words "al-hamdu lillahi rabbi" [1:2].']
+    const r = await rowFor('ur', 'sharh', [t], back, { q: [part] }, c)
+    expect(await errorsOf(r, 'ur', c)).toEqual([])
+    // four Arabic words that are not the ayah's: still refused
+    const wrong = { ...part, translit: 'قوله الْحَمْدُ لِلَّهِ رَبِّ' }
+    const t2 = 'اس میں اللہ کی ثنا ہے، جیسے اس کے فرمان «قوله الْحَمْدُ لِلَّهِ رَبِّ» [1:2] میں۔'
+    expect(await joined(await rowFor('ur', 'sharh', [t2], back, { q: [wrong] }, c), 'ur', c)).toMatch(/four words of the Arabic carried over/)
+  })
+
+  it('measures the share of kept Arabic words and refuses a row above half (decision 79)', { timeout: T }, async () => {
+    expect(KEPT_SHARE_MAX).toBe(0.5)
+    const A = await analyse(SHARH, ID, HADITH)
+    const share = keptShare(A)
+    expect(share).toBeGreaterThan(0.2)
+    expect(share).toBeLessThan(0.5)
+    // a sentence that is the hadith itself
+    const ar = `قال: ${KEPT1}. وفي هذا فضل.`
+    const c = ctxFor('en', { explanation: ar })
+    expect(keptShare(await analyse(ar, ID, HADITH))).toBeGreaterThan(0.5)
+    const t = [`He said: «${KEPT1}».`, 'In this is a merit.']
+    expect(await joined(await rowFor('en', 'sharh', t, t, {}, c), 'en', c)).toMatch(/kept_share 0\.\d+: more than half of the Arabic words stay in Arabic: leave the row out/)
+    expect(await errorsOf(await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] }), 'en')).toEqual([])
   })
 })
 

@@ -2,12 +2,18 @@
 // its own copy without it (reply 0037 §3.4): before, the app carried them unchanged until its next store update.
 //   GET /api/config/hijri               → config/hijri.json (the global Hijri offset, set after the announcement)
 //   GET /api/reviewed/:lang/:sura/:aya  → explain/:lang/:sura_:aya.json (the reviewed al-Muyassar translations)
+//   GET /api/sharh/:lang/:hadith        → sharh/:lang/:hadith.json («معناه»: HadeethEnc's explanation and benefits
+//                                          translated by method 2 and reviewed, scripts/translate/publish-sharh-m2.mjs)
 // The Worker answers these routes with the deployed files' own bytes (worker/src/app-files.ts); the app's offline layer
 // falls back to the same file inside the app (web/src/native/offline.ts). The web build keeps reading the static files
 // themselves, served without the Worker. One definition for both sides.
 
 /** The languages the reviewed translations are published in: the nine interface languages besides Arabic, and German and Portuguese (A1 batch 1). */
 export const REVIEWED_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'de', 'pt']
+
+/** The languages «معناه» is published in (item A2 of 1.3): the 23 reviewed languages of method 2 (shared/langs.ts
+ *  EXPLAIN_LANGS) but Arabic. Written out: this file is read by the Worker and the app alike, with no import. */
+export const SHARH_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'de', 'uz', 'bs', 'tl', 'th', 'vi', 'ja', 'pt', 'it', 'az']
 
 const n = (s: string, max: number) => {
   const v = Number(s)
@@ -19,5 +25,7 @@ export function appFileOf(pathname: string): string | null {
   if (pathname === '/api/config/hijri') return 'config/hijri.json'
   const m = pathname.match(/^\/api\/reviewed\/([a-z]{2})\/([1-9]\d{0,2})\/([1-9]\d{0,2})$/)
   if (m && REVIEWED_LANGS.includes(m[1]) && n(m[2], 114) && n(m[3], 286)) return `explain/${m[1]}/${m[2]}_${m[3]}.json`
+  const h = pathname.match(/^\/api\/sharh\/([a-z]{2})\/([1-9]\d{0,6})$/)
+  if (h && SHARH_LANGS.includes(h[1])) return `sharh/${h[1]}/${h[2]}.json`
   return null
 }

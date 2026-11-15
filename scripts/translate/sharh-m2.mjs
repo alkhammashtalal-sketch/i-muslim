@@ -15,7 +15,7 @@
 //                                                                  "s": [sentences], "b": [English back-translation, one
 //                                                                  per sentence], "x": { "<term key>": "why the term is
 //                                                                  not rendered" }, "q": [ayahQuotes], "h": [hadithQuotes],
-//                                                                  "o": [otherQuotes] } | { "leave": "why the row is
+//                                                                  "o": [otherQuotes], "k": [keptMore: { ar, why }] } | { "leave": "why the row is
 //                                                                  left out" (decision 37) }, "_translator": "<model>" }
 //
 // `add` takes the Arabic from data/processed/hadith.jsonl itself (byte for byte, by id), builds each row (keptArabic and
@@ -25,7 +25,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { hadeethencUrl, humanMeaning } from './check.mjs'
-import { analyse, ayahRef, checkSharhRow, rebuildText, sentencesOf, sharhContext, sharhEntries, sharhGlossaryTerms, SHARH_DIR } from './sharh-check.mjs'
+import { analyse, applyKeptMore, ayahRef, checkSharhRow, rebuildText, sentencesOf, sharhContext, sharhEntries, sharhGlossaryTerms, SHARH_DIR } from './sharh-check.mjs'
 import { arabicOf, scopeIds, sharhLangs, SETS } from './sharh-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -74,6 +74,8 @@ export function buildRow(hadith, field, a, entry, A, gl) {
   const { sentences: arS, breaks } = sentencesOf(ar)
   const sentences = entry.s.map((s) => s.trim())
   const backSentences = (entry.b ?? []).map((s) => s.trim())
+  const km = entry.k?.length ? applyKeptMore(A, entry.k, a.hadeeth) : { A } // decision 79: the row's own keptMore
+  if (entry.k?.length) A = km.A
   const keptArabic = A.flatMap((x) => x.kept)
   const aq = entry.q ?? []
   const hq = entry.h ?? []
@@ -97,6 +99,7 @@ export function buildRow(hadith, field, a, entry, A, gl) {
     ...(aq.length ? { ayahQuotes: aq } : {}),
     ...(hq.length ? { hadithQuotes: hq } : {}),
     ...(entry.o?.length ? { otherQuotes: entry.o } : {}),
+    ...(entry.k?.length ? { keptMore: entry.k } : {}),
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
