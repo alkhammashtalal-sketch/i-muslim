@@ -1019,6 +1019,604 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:41",
+   "ar": "واعلموا -أيها المؤمنون- أن ما ظَفِرتم به مِن عدوكم بالجهاد في سبيل الله فأربعة أخماسه للمقاتلين الذين حضروا المعركة، والخمس الباقي يجزَّأُ خمسة أقسام: الأول لله وللرسول، فيجعل في مصالح المسلمين العامة، والثاني لذوي قرابة رسول الله صلى الله عليه وسلم، وهم بنو هاشم وبنو المطلب، جُعِل لهم الخمس مكان الصدقة فإنها لا تحلُّ لهم، والثالث لليتامى، والرابع للمساكين، والخامس للمسافر الذي انقطعت به النفقة، إن كنتم مقرِّين بتوحيد الله مطيعين له، مؤمنين بما أنزل على عبده محمد صلى الله عليه وسلم من الآيات والمدد والنصر يوم فَرَق بين الحق والباطل بـ\"بدر\"، يوم التقى جَمْعُ المؤمنين وجَمْعُ المشركين. والله على كل شيء قدير لا يعجزه شيء.",
+   "sentences": [
+    "Dan ketahuilah, wahai orang-orang beriman, bahawa apa yang kamu perolehi daripada musuh kamu dengan berjihad pada jalan Allah, maka empat perlimanya untuk para pejuang yang hadir di medan pertempuran, dan seperlima yang berbaki dibahagikan kepada lima bahagian: yang pertama untuk Allah dan Rasul, lalu dijadikan untuk kepentingan umum kaum Muslimin, dan yang kedua untuk kaum kerabat Rasul Allah ﷺ, iaitu Bani Hasyim dan Bani Muttalib, seperlima itu dijadikan bagi mereka sebagai ganti sedekah kerana sedekah tidak halal bagi mereka, dan yang ketiga untuk anak-anak yatim, dan yang keempat untuk orang-orang miskin, dan yang kelima untuk musafir yang bekalannya telah terputus, jika kamu mengakui tauhid Allah lagi taat kepada-Nya, beriman kepada apa yang diturunkan kepada hamba-Nya Muhammad ﷺ daripada ayat-ayat, bantuan dan pertolongan pada hari Allah membezakan antara yang benar dengan yang batil di Badar, hari bertemunya himpunan orang-orang beriman dan himpunan orang-orang musyrik.",
+    "Dan Allah Maha Berkuasa atas segala sesuatu, tiada sesuatu pun yang melemahkan-Nya."
+   ],
+   "text": "Dan ketahuilah, wahai orang-orang beriman, bahawa apa yang kamu perolehi daripada musuh kamu dengan berjihad pada jalan Allah, maka empat perlimanya untuk para pejuang yang hadir di medan pertempuran, dan seperlima yang berbaki dibahagikan kepada lima bahagian: yang pertama untuk Allah dan Rasul, lalu dijadikan untuk kepentingan umum kaum Muslimin, dan yang kedua untuk kaum kerabat Rasul Allah ﷺ, iaitu Bani Hasyim dan Bani Muttalib, seperlima itu dijadikan bagi mereka sebagai ganti sedekah kerana sedekah tidak halal bagi mereka, dan yang ketiga untuk anak-anak yatim, dan yang keempat untuk orang-orang miskin, dan yang kelima untuk musafir yang bekalannya telah terputus, jika kamu mengakui tauhid Allah lagi taat kepada-Nya, beriman kepada apa yang diturunkan kepada hamba-Nya Muhammad ﷺ daripada ayat-ayat, bantuan dan pertolongan pada hari Allah membezakan antara yang benar dengan yang batil di Badar, hari bertemunya himpunan orang-orang beriman dan himpunan orang-orang musyrik. Dan Allah Maha Berkuasa atas segala sesuatu, tiada sesuatu pun yang melemahkan-Nya.",
+   "backSentences": [
+    "And know, O believers, that what you obtain from your enemy by jihad in the way of Allah, four fifths of it is for the fighters who were present at the battlefield, and the remaining fifth is divided into five parts: the first for Allah and the Messenger, which is then used for the general interests of the Muslims, and the second for the relatives of the Messenger of Allah ﷺ, who are Banu Hashim and Banu al-Muttalib, the fifth being made theirs in place of charity since charity is not lawful for them, and the third for the orphans, and the fourth for the poor, and the fifth for the traveller whose provision has been cut off, if you acknowledge the tawhid of Allah and are obedient to Him, believing in what was sent down to His servant Muhammad ﷺ of verses, reinforcement and victory on the day Allah distinguished between the true and the false at Badr, the day the gathering of the believers and the gathering of the polytheists met.",
+    "And Allah is Powerful over all things, nothing makes Him powerless."
+   ],
+   "backTranslation": "And know, O believers, that what you obtain from your enemy by jihad in the way of Allah, four fifths of it is for the fighters who were present at the battlefield, and the remaining fifth is divided into five parts: the first for Allah and the Messenger, which is then used for the general interests of the Muslims, and the second for the relatives of the Messenger of Allah ﷺ, who are Banu Hashim and Banu al-Muttalib, the fifth being made theirs in place of charity since charity is not lawful for them, and the third for the orphans, and the fourth for the poor, and the fifth for the traveller whose provision has been cut off, if you acknowledge the tawhid of Allah and are obedient to Him, believing in what was sent down to His servant Muhammad ﷺ of verses, reinforcement and victory on the day Allah distinguished between the true and the false at Badr, the day the gathering of the believers and the gathering of the polytheists met. And Allah is Powerful over all things, nothing makes Him powerless.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:42",
+   "ar": "واذكروا حينما كنتم على جانب الوادي الأقرب إلى \"المدينة\"، وعدوكم نازل بجانب الوادي الأقصى، وعِير التجارة في مكان أسفل منكم إلى ساحل \"البحر الأحمر\"، ولو حاولتم أن تضعوا موعدًا لهذا اللقاء لاختلفتم، ولكنَّ الله جمعكم على غير ميعاد؛ ليقضي أمرًا كان مفعولا بنصر أوليائه، وخِذْلان أعدائه بالقتل والأسر؛ وذلك ليهلك من هلك منهم عن حجة لله ثبتت له فعاينها وقطعت عذره، وليحيا مَن حيَّ عن حجة لله قد ثبتت وظهرت له. وإن الله لسميع لأقوال الفريقين، لا يخفى عليه شيء، عليم بنيَّاتهم.",
+   "sentences": [
+    "Dan ingatlah ketika kamu berada di sisi lembah yang lebih dekat dengan Madinah, sedang musuh kamu berada di sisi lembah yang lebih jauh, dan kafilah dagang berada di tempat yang lebih rendah daripada kamu ke arah pantai Laut Merah, dan sekiranya kamu cuba menetapkan masa untuk pertemuan ini nescaya kamu berselisih, tetapi Allah menghimpunkan kamu tanpa janji temu;",
+    "supaya Dia menetapkan suatu urusan yang telah pasti terlaksana dengan menolong wali-wali-Nya dan membiarkan musuh-musuh-Nya tanpa pertolongan melalui pembunuhan dan penawanan;",
+    "dan itu supaya binasa orang yang binasa daripada mereka selepas hujah Allah tertegak ke atasnya lalu dia menyaksikannya dan terputuslah alasannya, dan supaya hidup orang yang hidup selepas hujah Allah tertegak dan jelas kepadanya.",
+    "Dan sesungguhnya Allah Maha Mendengar perkataan kedua-dua golongan, tiada sesuatu pun tersembunyi daripada-Nya, Maha Mengetahui niat mereka."
+   ],
+   "text": "Dan ingatlah ketika kamu berada di sisi lembah yang lebih dekat dengan Madinah, sedang musuh kamu berada di sisi lembah yang lebih jauh, dan kafilah dagang berada di tempat yang lebih rendah daripada kamu ke arah pantai Laut Merah, dan sekiranya kamu cuba menetapkan masa untuk pertemuan ini nescaya kamu berselisih, tetapi Allah menghimpunkan kamu tanpa janji temu; supaya Dia menetapkan suatu urusan yang telah pasti terlaksana dengan menolong wali-wali-Nya dan membiarkan musuh-musuh-Nya tanpa pertolongan melalui pembunuhan dan penawanan; dan itu supaya binasa orang yang binasa daripada mereka selepas hujah Allah tertegak ke atasnya lalu dia menyaksikannya dan terputuslah alasannya, dan supaya hidup orang yang hidup selepas hujah Allah tertegak dan jelas kepadanya. Dan sesungguhnya Allah Maha Mendengar perkataan kedua-dua golongan, tiada sesuatu pun tersembunyi daripada-Nya, Maha Mengetahui niat mereka.",
+   "backSentences": [
+    "And remember when you were on the side of the valley nearer to Madinah, while your enemy was on the side of the valley farther away, and the trade caravan was in a place lower than you toward the shore of the Red Sea, and if you had tried to set an appointment for this meeting you would have differed, but Allah brought you together without an appointment;",
+    "so that He may decree a matter that was bound to be done by helping His allies and leaving His enemies without help through killing and capture;",
+    "and that is so that whoever perishes among them perishes after a proof of Allah has been established against him, he witnessed it and his excuse was cut off, and so that whoever lives lives after a proof of Allah has been established and has become clear to him.",
+    "And indeed Allah is All-Hearing of the words of both groups, nothing is hidden from Him, All-Knowing of their intentions."
+   ],
+   "backTranslation": "And remember when you were on the side of the valley nearer to Madinah, while your enemy was on the side of the valley farther away, and the trade caravan was in a place lower than you toward the shore of the Red Sea, and if you had tried to set an appointment for this meeting you would have differed, but Allah brought you together without an appointment; so that He may decree a matter that was bound to be done by helping His allies and leaving His enemies without help through killing and capture; and that is so that whoever perishes among them perishes after a proof of Allah has been established against him, he witnessed it and his excuse was cut off, and so that whoever lives lives after a proof of Allah has been established and has become clear to him. And indeed Allah is All-Hearing of the words of both groups, nothing is hidden from Him, All-Knowing of their intentions.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:43",
+   "ar": "واذكر -أيها النبي- حينما أراك الله قلة عدد عدوك في منامك، فأخبرت المؤمنين بذلك، فقوِيت قلوبهم، واجترؤوا على حربهم، ولو أراك ربك كثرة عددهم لتردد أصحابك في ملاقاتهم، وجَبُنتم واختلفتم في أمر القتال، ولكن الله سلَّم من الفشل، ونجَّى من عاقبة ذلك. إنه عليم بخفايا القلوب وطبائع النفوس.",
+   "sentences": [
+    "Dan ingatlah, wahai Nabi, ketika Allah memperlihatkan kepadamu sedikitnya bilangan musuhmu dalam tidurmu, lalu engkau memberitahu orang-orang beriman tentang itu, maka kuatlah hati mereka dan mereka berani memerangi mereka, dan sekiranya Tuhanmu memperlihatkan kepadamu banyaknya bilangan mereka nescaya sahabat-sahabatmu teragak-agak untuk menemui mereka, dan kamu menjadi pengecut dan berselisih tentang urusan peperangan, tetapi Allah menyelamatkan daripada kegagalan dan menyelamatkan daripada akibat itu.",
+    "Sesungguhnya Dia Maha Mengetahui apa yang tersembunyi dalam hati dan tabiat jiwa."
+   ],
+   "text": "Dan ingatlah, wahai Nabi, ketika Allah memperlihatkan kepadamu sedikitnya bilangan musuhmu dalam tidurmu, lalu engkau memberitahu orang-orang beriman tentang itu, maka kuatlah hati mereka dan mereka berani memerangi mereka, dan sekiranya Tuhanmu memperlihatkan kepadamu banyaknya bilangan mereka nescaya sahabat-sahabatmu teragak-agak untuk menemui mereka, dan kamu menjadi pengecut dan berselisih tentang urusan peperangan, tetapi Allah menyelamatkan daripada kegagalan dan menyelamatkan daripada akibat itu. Sesungguhnya Dia Maha Mengetahui apa yang tersembunyi dalam hati dan tabiat jiwa.",
+   "backSentences": [
+    "And remember, O Prophet, when Allah showed you the fewness of your enemy's number in your sleep, so you told the believers of that, and their hearts grew strong and they dared to fight them, and had your Lord shown you the great number of them, your companions would have hesitated to meet them, and you would have become cowardly and differed over the matter of fighting, but Allah saved from failure and saved from the consequence of that.",
+    "Indeed He is All-Knowing of what is hidden in the hearts and the natures of souls."
+   ],
+   "backTranslation": "And remember, O Prophet, when Allah showed you the fewness of your enemy's number in your sleep, so you told the believers of that, and their hearts grew strong and they dared to fight them, and had your Lord shown you the great number of them, your companions would have hesitated to meet them, and you would have become cowardly and differed over the matter of fighting, but Allah saved from failure and saved from the consequence of that. Indeed He is All-Knowing of what is hidden in the hearts and the natures of souls.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:44",
+   "ar": "واذكر أيضًا حينما برز الأعداء إلى أرض المعركة فرأيتموهم قليلا فاجترأتم عليهم، وقلَّلكم في أعينهم، ليتركوا الاستعداد لحربكم؛ ليقضي الله أمرًا كان مفعولا فيتحقق وَعْدُ الله لكم بالنصر والغلبة، فكانت كلمة الله هي العليا وكلمة الذين كفروا السفلى. وإلى الله مصير الأمور كلها، فيجازي كلا بما يستحق.",
+   "sentences": [
+    "Dan ingatlah juga ketika musuh tampil ke medan pertempuran lalu kamu melihat mereka sedikit maka kamu berani menyerang mereka, dan Dia menjadikan kamu sedikit pada pandangan mata mereka, supaya mereka meninggalkan persiapan untuk memerangi kamu;",
+    "supaya Allah menetapkan suatu urusan yang telah pasti terlaksana lalu terlaksanalah janji Allah kepada kamu dengan kemenangan dan kejayaan, maka kalimah Allah itulah yang tertinggi dan kalimah orang-orang yang kafir itu yang terendah.",
+    "Dan kepada Allah kembalinya segala urusan, lalu Dia membalas setiap orang menurut apa yang layak baginya."
+   ],
+   "text": "Dan ingatlah juga ketika musuh tampil ke medan pertempuran lalu kamu melihat mereka sedikit maka kamu berani menyerang mereka, dan Dia menjadikan kamu sedikit pada pandangan mata mereka, supaya mereka meninggalkan persiapan untuk memerangi kamu; supaya Allah menetapkan suatu urusan yang telah pasti terlaksana lalu terlaksanalah janji Allah kepada kamu dengan kemenangan dan kejayaan, maka kalimah Allah itulah yang tertinggi dan kalimah orang-orang yang kafir itu yang terendah. Dan kepada Allah kembalinya segala urusan, lalu Dia membalas setiap orang menurut apa yang layak baginya.",
+   "backSentences": [
+    "And remember also when the enemies came out into the battlefield and you saw them as few so you dared to attack them, and He made you few in their eyes, so that they would abandon preparing to fight you;",
+    "so that Allah may decree a matter that was bound to be done, and Allah's promise to you of victory and triumph is fulfilled, so Allah's word is the highest and the word of those who disbelieved is the lowest.",
+    "And to Allah is the return of all matters, so He repays each according to what he deserves."
+   ],
+   "backTranslation": "And remember also when the enemies came out into the battlefield and you saw them as few so you dared to attack them, and He made you few in their eyes, so that they would abandon preparing to fight you; so that Allah may decree a matter that was bound to be done, and Allah's promise to you of victory and triumph is fulfilled, so Allah's word is the highest and the word of those who disbelieved is the lowest. And to Allah is the return of all matters, so He repays each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:45",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إذا لقيتم جماعة من أهل الكفر قد استعدوا لقتالكم، فاثبتوا ولا تنهزموا عنهم، واذكروا الله كثيرًا داعين مبتهلين لإنزال النصر عليكم والظَّفَر بعدوكم؛ لكي تفوزوا.",
+   "sentences": [
+    "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya dan beramal dengan syariat-Nya, apabila kamu bertemu sekumpulan ahli kekufuran yang telah bersiap sedia memerangi kamu, maka teguhlah dan janganlah kamu berundur daripada mereka, dan ingatlah Allah dengan banyak sambil berdoa dan merayu agar diturunkan pertolongan ke atas kamu dan kemenangan ke atas musuh kamu;",
+    "supaya kamu berjaya."
+   ],
+   "text": "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya dan beramal dengan syariat-Nya, apabila kamu bertemu sekumpulan ahli kekufuran yang telah bersiap sedia memerangi kamu, maka teguhlah dan janganlah kamu berundur daripada mereka, dan ingatlah Allah dengan banyak sambil berdoa dan merayu agar diturunkan pertolongan ke atas kamu dan kemenangan ke atas musuh kamu; supaya kamu berjaya.",
+   "backSentences": [
+    "O you who have affirmed Allah and His Messenger and acted by His law, when you meet a group of the people of disbelief who have prepared to fight you, then stand firm and do not retreat from them, and remember Allah often, supplicating and imploring that victory be sent down upon you and triumph over your enemy;",
+    "so that you may succeed."
+   ],
+   "backTranslation": "O you who have affirmed Allah and His Messenger and acted by His law, when you meet a group of the people of disbelief who have prepared to fight you, then stand firm and do not retreat from them, and remember Allah often, supplicating and imploring that victory be sent down upon you and triumph over your enemy; so that you may succeed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:46",
+   "ar": "والتزموا طاعة الله وطاعة رسوله في كل أحوالكم، ولا تختلفوا فتتفرق كلمتكم وتختلف قلوبكم، فتضعفوا وتذهب قوتكم ونصركم، واصبروا عند لقاه العدو. إن الله مع الصابرين بالعون والنصر والتأييد، ولن يخذلهم.",
+   "sentences": [
+    "Dan berpegang teguhlah pada ketaatan kepada Allah dan ketaatan kepada Rasul-Nya dalam semua keadaan kamu, dan janganlah kamu berselisih sehingga kalimah kamu berpecah dan hati kamu berbeza, lalu kamu menjadi lemah dan hilanglah kekuatan dan kemenangan kamu, dan bersabarlah ketika bertemu musuh.",
+    "Sesungguhnya Allah bersama orang-orang yang bersabar dengan pertolongan, kemenangan dan sokongan, dan Dia tidak akan membiarkan mereka tanpa pertolongan."
+   ],
+   "text": "Dan berpegang teguhlah pada ketaatan kepada Allah dan ketaatan kepada Rasul-Nya dalam semua keadaan kamu, dan janganlah kamu berselisih sehingga kalimah kamu berpecah dan hati kamu berbeza, lalu kamu menjadi lemah dan hilanglah kekuatan dan kemenangan kamu, dan bersabarlah ketika bertemu musuh. Sesungguhnya Allah bersama orang-orang yang bersabar dengan pertolongan, kemenangan dan sokongan, dan Dia tidak akan membiarkan mereka tanpa pertolongan.",
+   "backSentences": [
+    "And hold fast to obedience to Allah and obedience to His Messenger in all your conditions, and do not differ so that your word is divided and your hearts diverge, and you become weak and your strength and victory go, and be patient when meeting the enemy.",
+    "Indeed Allah is with the patient with help, victory and support, and He will not leave them without help."
+   ],
+   "backTranslation": "And hold fast to obedience to Allah and obedience to His Messenger in all your conditions, and do not differ so that your word is divided and your hearts diverge, and you become weak and your strength and victory go, and be patient when meeting the enemy. Indeed Allah is with the patient with help, victory and support, and He will not leave them without help.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:47",
+   "ar": "ولا تكونوا مثل المشركين الذين خرجوا من بلدهم كبرًا ورياءً؛ ليمنعوا الناس عن الدخول في دين الله. والله بما يعملون محيط لا يغيب عنه شيء.",
+   "sentences": [
+    "Dan janganlah kamu seperti orang-orang musyrik yang keluar dari negeri mereka kerana sombong dan riak;",
+    "supaya mereka menghalang manusia daripada memasuki agama Allah.",
+    "Dan Allah Maha Meliputi apa yang mereka lakukan, tiada sesuatu pun yang tersembunyi daripada-Nya."
+   ],
+   "text": "Dan janganlah kamu seperti orang-orang musyrik yang keluar dari negeri mereka kerana sombong dan riak; supaya mereka menghalang manusia daripada memasuki agama Allah. Dan Allah Maha Meliputi apa yang mereka lakukan, tiada sesuatu pun yang tersembunyi daripada-Nya.",
+   "backSentences": [
+    "And do not be like the polytheists who went out from their land in arrogance and ostentation;",
+    "so that they may prevent people from entering the religion of Allah.",
+    "And Allah encompasses what they do, nothing is hidden from Him."
+   ],
+   "backTranslation": "And do not be like the polytheists who went out from their land in arrogance and ostentation; so that they may prevent people from entering the religion of Allah. And Allah encompasses what they do, nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:48",
+   "ar": "واذكروا حين حسَّن الشيطان للمشركين ما جاؤوا له وما همُّوا به، وقال لهم: لن يغلبكم أحد اليوم، فإني ناصركم، فلما تقابل الفريقان: المشركون ومعهم الشيطان، والمسلمون ومعهم الملائكة، رجع الشيطان مُدْبرًا، وقال للمشركين: إني بريء منكم، إني أرى ما لا ترون من الملائكة الذين جاؤوا مددًا للمسلمين، إني أخاف الله، فخذلهم وتبرأ منهم. والله شديد العقاب لمن عصاه ولم يتب توبة نصوحًا.",
+   "sentences": [
+    "Dan ingatlah ketika syaitan memperindahkan kepada orang-orang musyrik apa yang mereka datang untuknya dan apa yang mereka berazam melakukannya, dan dia berkata kepada mereka: Tiada seorang pun akan mengalahkan kamu hari ini, kerana aku penolong kamu, maka apabila kedua-dua golongan bertemu: orang-orang musyrik dan bersama mereka syaitan, dan kaum Muslimin dan bersama mereka malaikat, syaitan berpaling berundur, dan berkata kepada orang-orang musyrik: (inni bari'un minkum inni ara ma la tarawna), iaitu aku berlepas diri daripada kamu dan aku melihat apa yang kamu tidak lihat, daripada para malaikat yang datang sebagai bantuan kepada kaum Muslimin; aku takut kepada Allah, lalu dia meninggalkan mereka tanpa pertolongan dan berlepas diri daripada mereka.",
+    "Dan Allah amat keras hukuman-Nya bagi sesiapa yang menderhaka kepada-Nya dan tidak bertaubat dengan taubat yang tulus."
+   ],
+   "text": "Dan ingatlah ketika syaitan memperindahkan kepada orang-orang musyrik apa yang mereka datang untuknya dan apa yang mereka berazam melakukannya, dan dia berkata kepada mereka: Tiada seorang pun akan mengalahkan kamu hari ini, kerana aku penolong kamu, maka apabila kedua-dua golongan bertemu: orang-orang musyrik dan bersama mereka syaitan, dan kaum Muslimin dan bersama mereka malaikat, syaitan berpaling berundur, dan berkata kepada orang-orang musyrik: (inni bari'un minkum inni ara ma la tarawna), iaitu aku berlepas diri daripada kamu dan aku melihat apa yang kamu tidak lihat, daripada para malaikat yang datang sebagai bantuan kepada kaum Muslimin; aku takut kepada Allah, lalu dia meninggalkan mereka tanpa pertolongan dan berlepas diri daripada mereka. Dan Allah amat keras hukuman-Nya bagi sesiapa yang menderhaka kepada-Nya dan tidak bertaubat dengan taubat yang tulus.",
+   "backSentences": [
+    "And remember when Satan made attractive to the polytheists what they came for and what they resolved upon, and he said to them: No one will overcome you today, for I am your helper, so when the two groups met: the polytheists and with them Satan, and the Muslims and with them the angels, Satan turned back retreating, and said to the polytheists: (inni bari'un minkum inni ara ma la tarawna), that is, I disown you and I see what you do not see, of the angels who came as reinforcement for the Muslims; I fear Allah, so he left them without help and disowned them.",
+    "And Allah is severe in His punishment for whoever disobeys Him and does not repent with sincere repentance."
+   ],
+   "backTranslation": "And remember when Satan made attractive to the polytheists what they came for and what they resolved upon, and he said to them: No one will overcome you today, for I am your helper, so when the two groups met: the polytheists and with them Satan, and the Muslims and with them the angels, Satan turned back retreating, and said to the polytheists: (inni bari'un minkum inni ara ma la tarawna), that is, I disown you and I see what you do not see, of the angels who came as reinforcement for the Muslims; I fear Allah, so he left them without help and disowned them. And Allah is severe in His punishment for whoever disobeys Him and does not repent with sincere repentance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.mushrikun",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "8:48",
+     "ar": "إني بريء منكم، إني أرى ما لا ترون"
+    }
+   ]
+  },
+  {
+   "id": "quran:8:49",
+   "ar": "واذكروا حين يقول أهل الشرك والنفاق ومرضى القلوب، وهم يرون قلة المسلمين وكثرة عدوهم: غرَّ هؤلاء المسلمين دينُهم، فأوردهم هذه الموارد، ولم يدرك هؤلاء المنافقون أنه من يتوكل على الله ويثق بوعده فإن الله لن يخذله، فإن الله عزيز لا يعجزه شيء، حكيم في تدبيره وصنعه.",
+   "sentences": [
+    "Dan ingatlah ketika orang-orang syirik dan munafik dan mereka yang berpenyakit hatinya berkata, sedang mereka melihat sedikitnya kaum Muslimin dan banyaknya musuh mereka: Agama mereka telah memperdayakan kaum Muslimin ini sehingga membawa mereka ke tempat-tempat bahaya ini, dan orang-orang munafik ini tidak menyedari bahawa sesiapa yang bertawakal kepada Allah dan yakin dengan janji-Nya maka Allah tidak akan membiarkannya tanpa pertolongan, kerana Allah Maha Perkasa yang tidak ada sesuatu pun melemahkan-Nya, Maha Bijaksana dalam pentadbiran dan ciptaan-Nya."
+   ],
+   "text": "Dan ingatlah ketika orang-orang syirik dan munafik dan mereka yang berpenyakit hatinya berkata, sedang mereka melihat sedikitnya kaum Muslimin dan banyaknya musuh mereka: Agama mereka telah memperdayakan kaum Muslimin ini sehingga membawa mereka ke tempat-tempat bahaya ini, dan orang-orang munafik ini tidak menyedari bahawa sesiapa yang bertawakal kepada Allah dan yakin dengan janji-Nya maka Allah tidak akan membiarkannya tanpa pertolongan, kerana Allah Maha Perkasa yang tidak ada sesuatu pun melemahkan-Nya, Maha Bijaksana dalam pentadbiran dan ciptaan-Nya.",
+   "backSentences": [
+    "And remember when the people of shirk and hypocrisy and those with diseased hearts said, while they saw the fewness of the Muslims and the great number of their enemy: Their religion has deceived these Muslims so that it brought them to these places of danger, and these hypocrites did not realise that whoever relies on Allah and is sure of His promise, Allah will not leave him without help, for Allah is Almighty, nothing makes Him powerless, Wise in His management and creation."
+   ],
+   "backTranslation": "And remember when the people of shirk and hypocrisy and those with diseased hearts said, while they saw the fewness of the Muslims and the great number of their enemy: Their religion has deceived these Muslims so that it brought them to these places of danger, and these hypocrites did not realise that whoever relies on Allah and is sure of His promise, Allah will not leave him without help, for Allah is Almighty, nothing makes Him powerless, Wise in His management and creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:50",
+   "ar": "ولو تعاين -أيها الرسول- حال قبض الملائكة أرواح الكفار وانتزاعها، وهم يضربون وجوههم في حال إقبالهم، ويضربون ظهورهم في حال فرارهم، ويقولون لهم: ذوقوا العذاب المحرق، لرأيت أمرًا عظيمًا، وهذا السياق وإن كان سببه وقعة \"بدر\"، ولكنه عام في حق كلِّ كافر.",
+   "sentences": [
+    "Dan sekiranya engkau menyaksikan, wahai Rasul, keadaan malaikat mencabut roh orang-orang kafir dan merentapnya, sedang mereka memukul muka mereka ketika mereka menghadap, dan memukul belakang mereka ketika mereka melarikan diri, dan berkata kepada mereka: Rasailah azab yang membakar itu, nescaya engkau akan melihat perkara yang besar, dan konteks ini walaupun sebabnya peristiwa Badar, namun ia umum bagi setiap orang kafir."
+   ],
+   "text": "Dan sekiranya engkau menyaksikan, wahai Rasul, keadaan malaikat mencabut roh orang-orang kafir dan merentapnya, sedang mereka memukul muka mereka ketika mereka menghadap, dan memukul belakang mereka ketika mereka melarikan diri, dan berkata kepada mereka: Rasailah azab yang membakar itu, nescaya engkau akan melihat perkara yang besar, dan konteks ini walaupun sebabnya peristiwa Badar, namun ia umum bagi setiap orang kafir.",
+   "backSentences": [
+    "And if you witnessed, O Messenger, the state of the angels taking the souls of the disbelievers and tearing them out, while they strike their faces when they come forward, and strike their backs when they flee, and say to them: Taste the burning punishment, you would see a great matter, and this context, although its cause was the event of Badr, is general for every disbeliever."
+   ],
+   "backTranslation": "And if you witnessed, O Messenger, the state of the angels taking the souls of the disbelievers and tearing them out, while they strike their faces when they come forward, and strike their backs when they flee, and say to them: Taste the burning punishment, you would see a great matter, and this context, although its cause was the event of Badr, is general for every disbeliever.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:51",
+   "ar": "ذلك الجزاء الذي أصاب المشركين فبسبب أعمالهم السيئة في حياتهم الدنيا، ولا يظلم الله أحدًا من خَلْقه مثقال ذرة، بل هو الحَكَمُ العدل الذي لا يجور.",
+   "sentences": [
+    "Itulah balasan yang menimpa orang-orang musyrik, maka ia kerana amalan mereka yang buruk dalam kehidupan dunia mereka, dan Allah tidak menzalimi seorang pun daripada makhluk-Nya sekalipun seberat zarah, bahkan Dialah Hakim Yang Maha Adil yang tidak berlaku zalim."
+   ],
+   "text": "Itulah balasan yang menimpa orang-orang musyrik, maka ia kerana amalan mereka yang buruk dalam kehidupan dunia mereka, dan Allah tidak menzalimi seorang pun daripada makhluk-Nya sekalipun seberat zarah, bahkan Dialah Hakim Yang Maha Adil yang tidak berlaku zalim.",
+   "backSentences": [
+    "That is the recompense that befell the polytheists, so it is because of their evil deeds in their worldly life, and Allah does not wrong anyone of His creation even the weight of an atom, rather He is the Judge, the Just, who does not act unjustly."
+   ],
+   "backTranslation": "That is the recompense that befell the polytheists, so it is because of their evil deeds in their worldly life, and Allah does not wrong anyone of His creation even the weight of an atom, rather He is the Judge, the Just, who does not act unjustly.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:52",
+   "ar": "إنَّ ما نزل بالمشركين يومئذ سُنَّة الله في عقاب الطغاة من الأمم السابقة من أمثال فرعون والسابقين له، عندما كذَّبوا رسل الله وجحدوا آياته، فإن الله أنزل بهم عقابه بسبب ذنوبهم. إن الله قوي لا يُقْهر، شديد العقاب لمن عصاه ولم يتب من ذنبه.",
+   "sentences": [
+    "Sesungguhnya apa yang menimpa orang-orang musyrik pada hari itu ialah sunnah Allah dalam menghukum para pelampau daripada umat-umat terdahulu seperti Firaun dan orang-orang sebelumnya, apabila mereka mendustakan rasul-rasul Allah dan mengingkari ayat-ayat-Nya, maka Allah menimpakan hukuman-Nya ke atas mereka kerana dosa-dosa mereka.",
+    "Sesungguhnya Allah Maha Kuat yang tidak dapat dikalahkan, amat keras hukuman-Nya bagi sesiapa yang menderhaka kepada-Nya dan tidak bertaubat daripada dosanya."
+   ],
+   "text": "Sesungguhnya apa yang menimpa orang-orang musyrik pada hari itu ialah sunnah Allah dalam menghukum para pelampau daripada umat-umat terdahulu seperti Firaun dan orang-orang sebelumnya, apabila mereka mendustakan rasul-rasul Allah dan mengingkari ayat-ayat-Nya, maka Allah menimpakan hukuman-Nya ke atas mereka kerana dosa-dosa mereka. Sesungguhnya Allah Maha Kuat yang tidak dapat dikalahkan, amat keras hukuman-Nya bagi sesiapa yang menderhaka kepada-Nya dan tidak bertaubat daripada dosanya.",
+   "backSentences": [
+    "Indeed what befell the polytheists on that day is the way of Allah in punishing the tyrants of the earlier nations such as Pharaoh and those before him, when they denied the messengers of Allah and rejected His signs, so Allah sent down His punishment upon them because of their sins.",
+    "Indeed Allah is Strong, who cannot be overcome, severe in His punishment for whoever disobeys Him and does not repent of his sin."
+   ],
+   "backTranslation": "Indeed what befell the polytheists on that day is the way of Allah in punishing the tyrants of the earlier nations such as Pharaoh and those before him, when they denied the messengers of Allah and rejected His signs, so Allah sent down His punishment upon them because of their sins. Indeed Allah is Strong, who cannot be overcome, severe in His punishment for whoever disobeys Him and does not repent of his sin.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:53",
+   "ar": "ذلك الجزاء السيِّئ بأن الله إذا أنعم على قوم نعمة لم يسلبها منهم حتى يغيِّروا حالهم الطيبة إلى حال سيئة، وأن الله سميع لأقوال خلقه، عليم بأحوالهم، فيجري عليهم ما اقتضاه علمه ومشيئته.",
+   "sentences": [
+    "Itulah balasan yang buruk, kerana Allah apabila mengurniakan sesuatu nikmat kepada sesuatu kaum tidak merampasnya daripada mereka sehingga mereka mengubah keadaan mereka yang baik kepada keadaan yang buruk, dan kerana Allah Maha Mendengar kata-kata makhluk-Nya, Maha Mengetahui keadaan mereka, lalu berlaku ke atas mereka apa yang dikehendaki oleh ilmu dan kehendak-Nya."
+   ],
+   "text": "Itulah balasan yang buruk, kerana Allah apabila mengurniakan sesuatu nikmat kepada sesuatu kaum tidak merampasnya daripada mereka sehingga mereka mengubah keadaan mereka yang baik kepada keadaan yang buruk, dan kerana Allah Maha Mendengar kata-kata makhluk-Nya, Maha Mengetahui keadaan mereka, lalu berlaku ke atas mereka apa yang dikehendaki oleh ilmu dan kehendak-Nya.",
+   "backSentences": [
+    "That is the evil recompense, because Allah, when He bestows a favour on a people, does not take it away from them until they change their good state into an evil state, and because Allah is All-Hearing of the words of His creation, All-Knowing of their states, so there comes upon them what His knowledge and will require."
+   ],
+   "backTranslation": "That is the evil recompense, because Allah, when He bestows a favour on a people, does not take it away from them until they change their good state into an evil state, and because Allah is All-Hearing of the words of His creation, All-Knowing of their states, so there comes upon them what His knowledge and will require.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:54",
+   "ar": "شأن هؤلاء الكافرين في ذلك كشأن آل فرعون الذين كذبوا موسى، وشأن الذين كذبوا رسلهم من الأمم السابقة فأهلكهم الله بسبب ذنوبهم، وأغرق آل فرعون في البحر، وكل منهم كان فاعلا ما لم يكن له فِعْلُه من تكذيبهم رسل الله وجحودهم آياته، وإشراكهم في العبادة غيره.",
+   "sentences": [
+    "Keadaan orang-orang kafir ini dalam hal itu seperti keadaan kaum Firaun yang mendustakan Musa, dan keadaan orang-orang yang mendustakan rasul mereka daripada umat-umat terdahulu lalu Allah membinasakan mereka kerana dosa-dosa mereka, dan Dia menenggelamkan kaum Firaun di laut, dan setiap seorang daripada mereka telah melakukan apa yang tidak sepatutnya mereka lakukan daripada mendustakan rasul-rasul Allah, mengingkari ayat-ayat-Nya, dan mempersekutukan yang lain dengan-Nya dalam ibadah."
+   ],
+   "text": "Keadaan orang-orang kafir ini dalam hal itu seperti keadaan kaum Firaun yang mendustakan Musa, dan keadaan orang-orang yang mendustakan rasul mereka daripada umat-umat terdahulu lalu Allah membinasakan mereka kerana dosa-dosa mereka, dan Dia menenggelamkan kaum Firaun di laut, dan setiap seorang daripada mereka telah melakukan apa yang tidak sepatutnya mereka lakukan daripada mendustakan rasul-rasul Allah, mengingkari ayat-ayat-Nya, dan mempersekutukan yang lain dengan-Nya dalam ibadah.",
+   "backSentences": [
+    "The state of these disbelievers in that is like the state of the people of Pharaoh who denied Musa, and the state of those who denied their messenger among the earlier nations, so Allah destroyed them because of their sins, and He drowned the people of Pharaoh in the sea, and each of them had done what was not for them to do, of denying the messengers of Allah, rejecting His signs, and associating others with Him in worship."
+   ],
+   "backTranslation": "The state of these disbelievers in that is like the state of the people of Pharaoh who denied Musa, and the state of those who denied their messenger among the earlier nations, so Allah destroyed them because of their sins, and He drowned the people of Pharaoh in the sea, and each of them had done what was not for them to do, of denying the messengers of Allah, rejecting His signs, and associating others with Him in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.kuffar",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:55",
+   "ar": "إن شر ما دبَّ على الأرض عند الله الكفار المصرُّون على الكفر، فهم لا يصدقون رسل الله، ولا يُقرون بوحدانيته، ولا يتبعون شرعه.",
+   "sentences": [
+    "Sesungguhnya seburuk-buruk yang melata di bumi di sisi Allah ialah orang-orang kafir yang berkeras di atas kekufuran, maka mereka tidak membenarkan rasul-rasul Allah, tidak mengakui keesaan-Nya, dan tidak mengikuti syariat-Nya."
+   ],
+   "text": "Sesungguhnya seburuk-buruk yang melata di bumi di sisi Allah ialah orang-orang kafir yang berkeras di atas kekufuran, maka mereka tidak membenarkan rasul-rasul Allah, tidak mengakui keesaan-Nya, dan tidak mengikuti syariat-Nya.",
+   "backSentences": [
+    "Indeed the worst of what crawls on the earth with Allah are the disbelievers who persist in disbelief, so they do not believe the messengers of Allah, do not acknowledge His oneness, and do not follow His law."
+   ],
+   "backTranslation": "Indeed the worst of what crawls on the earth with Allah are the disbelievers who persist in disbelief, so they do not believe the messengers of Allah, do not acknowledge His oneness, and do not follow His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:56",
+   "ar": "مِن أولئك الأشرار اليهود الذين دخلوا معك في المعاهدات بأن لا يحاربوك ولا يظاهروا عليك أحدًا، ثم ينقضون عهدهم المرة تلو المرة، وهم لا يخافون الله.",
+   "sentences": [
+    "Antara orang-orang jahat itu ialah orang-orang Yahudi yang mengadakan perjanjian denganmu bahawa mereka tidak akan memerangimu dan tidak akan membantu sesiapa menentangmu, kemudian mereka melanggar perjanjian mereka berulang-ulang kali, dan mereka tidak takut kepada Allah."
+   ],
+   "text": "Antara orang-orang jahat itu ialah orang-orang Yahudi yang mengadakan perjanjian denganmu bahawa mereka tidak akan memerangimu dan tidak akan membantu sesiapa menentangmu, kemudian mereka melanggar perjanjian mereka berulang-ulang kali, dan mereka tidak takut kepada Allah.",
+   "backSentences": [
+    "Among those evildoers are the Jews who entered into treaties with you that they would not fight you and would not support anyone against you, then they break their covenant time after time, and they do not fear Allah."
+   ],
+   "backTranslation": "Among those evildoers are the Jews who entered into treaties with you that they would not fight you and would not support anyone against you, then they break their covenant time after time, and they do not fear Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:57",
+   "ar": "فإن واجهت هؤلاء الناقضين للعهود والمواثيق في المعركة، فأنزِلْ بهم من العذاب ما يُدْخل الرعب في قلوب الآخرين، ويشتت جموعهم؛ لعلهم يذّكرون، فلا يجترئون على مثل الذي أقدم عليه السابقون.",
+   "sentences": [
+    "Maka jika engkau menghadapi orang-orang yang melanggar perjanjian dan ikatan itu dalam pertempuran, timpakanlah ke atas mereka azab yang memasukkan rasa gentar ke dalam hati orang lain dan mencerai-beraikan himpunan mereka;",
+    "agar mereka mengambil peringatan, lalu mereka tidak berani melakukan seperti yang dilakukan oleh orang-orang terdahulu."
+   ],
+   "text": "Maka jika engkau menghadapi orang-orang yang melanggar perjanjian dan ikatan itu dalam pertempuran, timpakanlah ke atas mereka azab yang memasukkan rasa gentar ke dalam hati orang lain dan mencerai-beraikan himpunan mereka; agar mereka mengambil peringatan, lalu mereka tidak berani melakukan seperti yang dilakukan oleh orang-orang terdahulu.",
+   "backSentences": [
+    "So if you confront those who break covenants and pacts in battle, inflict upon them a punishment that puts terror into the hearts of others and scatters their gatherings;",
+    "so that they may take heed, and not dare to do the like of what those before them did."
+   ],
+   "backTranslation": "So if you confront those who break covenants and pacts in battle, inflict upon them a punishment that puts terror into the hearts of others and scatters their gatherings; so that they may take heed, and not dare to do the like of what those before them did.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:58",
+   "ar": "وإن خفت -أيها الرسول- من قومٍ خيانة ظهرت بوادرها فألق إليهم عهدهم، كي يكون الطرفان مستويين في العلم بأنه لا عهد بعد اليوم. إن الله لا يحب الخائنين في عهودهم الناقضين للعهد والميثاق.",
+   "sentences": [
+    "Dan jika engkau takut, wahai Rasul, daripada sesuatu kaum akan pengkhianatan yang tanda-tandanya telah muncul, maka campakkanlah kepada mereka perjanjian mereka, supaya kedua-dua pihak sama dalam pengetahuan bahawa tiada lagi perjanjian selepas hari ini.",
+    "Sesungguhnya Allah tidak menyukai orang-orang yang berkhianat dalam perjanjian mereka yang melanggar perjanjian dan ikatan."
+   ],
+   "text": "Dan jika engkau takut, wahai Rasul, daripada sesuatu kaum akan pengkhianatan yang tanda-tandanya telah muncul, maka campakkanlah kepada mereka perjanjian mereka, supaya kedua-dua pihak sama dalam pengetahuan bahawa tiada lagi perjanjian selepas hari ini. Sesungguhnya Allah tidak menyukai orang-orang yang berkhianat dalam perjanjian mereka yang melanggar perjanjian dan ikatan.",
+   "backSentences": [
+    "And if you fear, O Messenger, from a people a betrayal whose signs have appeared, then throw back to them their covenant, so that both sides are equal in knowing that there is no covenant after today.",
+    "Indeed Allah does not love those who betray in their covenants, who break the covenant and the pact."
+   ],
+   "backTranslation": "And if you fear, O Messenger, from a people a betrayal whose signs have appeared, then throw back to them their covenant, so that both sides are equal in knowing that there is no covenant after today. Indeed Allah does not love those who betray in their covenants, who break the covenant and the pact.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:59",
+   "ar": "ولا يظنن الذين جحدوا آيات الله أنهم فاتوا ونجَوْا، وأن الله لا يقدر عليهم، إنهم لن يُفْلِتوا من عذاب الله.",
+   "sentences": [
+    "Dan janganlah orang-orang yang mengingkari ayat-ayat Allah menyangka bahawa mereka telah terlepas dan selamat, dan bahawa Allah tidak berkuasa ke atas mereka, sesungguhnya mereka tidak akan terlepas daripada azab Allah."
+   ],
+   "text": "Dan janganlah orang-orang yang mengingkari ayat-ayat Allah menyangka bahawa mereka telah terlepas dan selamat, dan bahawa Allah tidak berkuasa ke atas mereka, sesungguhnya mereka tidak akan terlepas daripada azab Allah.",
+   "backSentences": [
+    "And let not those who rejected the signs of Allah think that they have escaped and been saved, and that Allah has no power over them, indeed they will not escape from the punishment of Allah."
+   ],
+   "backTranslation": "And let not those who rejected the signs of Allah think that they have escaped and been saved, and that Allah has no power over them, indeed they will not escape from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:60",
+   "ar": "وأعدُّوا - يا معشر المسلمين - لمواجهة أعدائكم كل ما تقدرون عليه مِن عدد وعدة، لتُدْخلوا بذلك الرهبة في قلوب أعداء الله وأعدائكم المتربصين بكم، وتخيفوا آخرين لا تظهر لكم عداوتهم الآن، لكن الله يعلمهم ويعلم ما يضمرونه. وما تبذلوا من مال وغيره في سبيل الله قليلا أو كثيرًا يخلفه الله عليكم في الدنيا، ويدخر لكم ثوابه إلى يوم القيامة، وأنتم لا تُنْقصون من أجر ذلك شيئًا.",
+   "sentences": [
+    "Dan sediakanlah, wahai kaum Muslimin, untuk menghadapi musuh-musuh kamu segala yang kamu mampu daripada bilangan dan peralatan, supaya dengan itu kamu memasukkan rasa gerun ke dalam hati musuh-musuh Allah dan musuh-musuh kamu yang menunggu-nunggu peluang terhadap kamu, dan menakutkan orang-orang lain yang permusuhan mereka tidak kelihatan kepada kamu sekarang, tetapi Allah mengenali mereka dan mengetahui apa yang mereka sembunyikan.",
+    "Dan apa yang kamu belanjakan daripada harta dan lain-lain pada jalan Allah, sedikit atau banyak, Allah menggantikannya kepada kamu di dunia dan menyimpan pahalanya untuk kamu hingga Hari Kiamat, dan kamu tidak dikurangkan sedikit pun daripada pahala itu."
+   ],
+   "text": "Dan sediakanlah, wahai kaum Muslimin, untuk menghadapi musuh-musuh kamu segala yang kamu mampu daripada bilangan dan peralatan, supaya dengan itu kamu memasukkan rasa gerun ke dalam hati musuh-musuh Allah dan musuh-musuh kamu yang menunggu-nunggu peluang terhadap kamu, dan menakutkan orang-orang lain yang permusuhan mereka tidak kelihatan kepada kamu sekarang, tetapi Allah mengenali mereka dan mengetahui apa yang mereka sembunyikan. Dan apa yang kamu belanjakan daripada harta dan lain-lain pada jalan Allah, sedikit atau banyak, Allah menggantikannya kepada kamu di dunia dan menyimpan pahalanya untuk kamu hingga Hari Kiamat, dan kamu tidak dikurangkan sedikit pun daripada pahala itu.",
+   "backSentences": [
+    "And prepare, O Muslims, to face your enemies all that you are able of numbers and equipment, so that by it you put awe into the hearts of the enemies of Allah and your enemies who lie in wait for you, and frighten others whose enmity does not appear to you now, but Allah knows them and knows what they conceal.",
+    "And whatever you spend of wealth and other things in the way of Allah, little or much, Allah replaces it for you in this world and stores its reward for you until the Day of Resurrection, and nothing of the reward for that is reduced for you."
+   ],
+   "backTranslation": "And prepare, O Muslims, to face your enemies all that you are able of numbers and equipment, so that by it you put awe into the hearts of the enemies of Allah and your enemies who lie in wait for you, and frighten others whose enmity does not appear to you now, but Allah knows them and knows what they conceal. And whatever you spend of wealth and other things in the way of Allah, little or much, Allah replaces it for you in this world and stores its reward for you until the Day of Resurrection, and nothing of the reward for that is reduced for you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:61",
+   "ar": "وإن مالوا إلى ترك الحرب ورغبوا في مسالمتكم فمِلْ إلى ذلك -أيها النبي- وفَوِّضْ أمرك إلى الله، وثق به. إنه هو السميع لأقوالهم، العليم بنيَّاتهم.",
+   "sentences": [
+    "Dan jika mereka cenderung untuk meninggalkan peperangan dan ingin berdamai dengan kamu maka cenderunglah kepada itu, wahai Nabi, dan serahkanlah urusanmu kepada Allah, dan percayalah kepada-Nya.",
+    "Sesungguhnya Dialah Yang Maha Mendengar kata-kata mereka, Maha Mengetahui niat mereka."
+   ],
+   "text": "Dan jika mereka cenderung untuk meninggalkan peperangan dan ingin berdamai dengan kamu maka cenderunglah kepada itu, wahai Nabi, dan serahkanlah urusanmu kepada Allah, dan percayalah kepada-Nya. Sesungguhnya Dialah Yang Maha Mendengar kata-kata mereka, Maha Mengetahui niat mereka.",
+   "backSentences": [
+    "And if they incline to abandoning war and desire to make peace with you, then incline to that, O Prophet, and entrust your affair to Allah, and trust in Him.",
+    "Indeed He is the All-Hearing of their words, the All-Knowing of their intentions."
+   ],
+   "backTranslation": "And if they incline to abandoning war and desire to make peace with you, then incline to that, O Prophet, and entrust your affair to Allah, and trust in Him. Indeed He is the All-Hearing of their words, the All-Knowing of their intentions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:62",
+   "ar": "وإن أراد الذين عاهدوك المكر بك فإن الله سيكفيك خداعهم؛ إنه هو الذي أنزل عليك نصره وقوَّاك بالمؤمنين من المهاجرين والأنصار، وجَمَع بين قلوبهم بعد التفرق، لو أنفقت مال الدنيا على جمع قلوبهم ما استطعت إلى ذلك سبيلا ولكن الله جمع بينها على الإيمان فأصبحوا إخوانًا متحابين، إنه عزيز في مُلْكه، حكيم في أمره وتدبيره.",
+   "sentences": [
+    "Dan jika mereka yang mengikat perjanjian denganmu ingin menipumu maka Allah akan mencukupkan engkau daripada tipu daya mereka;",
+    "sesungguhnya Dialah yang menurunkan pertolongan-Nya kepadamu dan menguatkan engkau dengan orang-orang beriman daripada kaum Muhajirin dan Ansar, dan menyatukan hati mereka selepas perpecahan, sekiranya engkau membelanjakan harta dunia untuk menyatukan hati mereka nescaya engkau tidak mampu melakukannya tetapi Allah menyatukannya di atas iman lalu mereka menjadi saudara yang saling mengasihi, sesungguhnya Dia Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam urusan dan pentadbiran-Nya."
+   ],
+   "text": "Dan jika mereka yang mengikat perjanjian denganmu ingin menipumu maka Allah akan mencukupkan engkau daripada tipu daya mereka; sesungguhnya Dialah yang menurunkan pertolongan-Nya kepadamu dan menguatkan engkau dengan orang-orang beriman daripada kaum Muhajirin dan Ansar, dan menyatukan hati mereka selepas perpecahan, sekiranya engkau membelanjakan harta dunia untuk menyatukan hati mereka nescaya engkau tidak mampu melakukannya tetapi Allah menyatukannya di atas iman lalu mereka menjadi saudara yang saling mengasihi, sesungguhnya Dia Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam urusan dan pentadbiran-Nya.",
+   "backSentences": [
+    "And if those who made a covenant with you wish to deceive you, then Allah will suffice you against their deceit;",
+    "indeed He is the One who sent down His victory to you and strengthened you with the believers of the Muhajirun and the Ansar, and joined their hearts after division, had you spent the wealth of the world to join their hearts you would not have been able to do so but Allah joined them upon faith so they became brothers who love one another, indeed He is Almighty in His dominion, Wise in His affair and management."
+   ],
+   "backTranslation": "And if those who made a covenant with you wish to deceive you, then Allah will suffice you against their deceit; indeed He is the One who sent down His victory to you and strengthened you with the believers of the Muhajirun and the Ansar, and joined their hearts after division, had you spent the wealth of the world to join their hearts you would not have been able to do so but Allah joined them upon faith so they became brothers who love one another, indeed He is Almighty in His dominion, Wise in His affair and management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:63",
+   "ar": "وإن أراد الذين عاهدوك المكر بك فإن الله سيكفيك خداعهم؛ إنه هو الذي أنزل عليك نصره وقوَّاك بالمؤمنين من المهاجرين والأنصار، وجَمَع بين قلوبهم بعد التفرق، لو أنفقت مال الدنيا على جمع قلوبهم ما استطعت إلى ذلك سبيلا ولكن الله جمع بينها على الإيمان فأصبحوا إخوانًا متحابين، إنه عزيز في مُلْكه، حكيم في أمره وتدبيره.",
+   "sentences": [
+    "Dan jika mereka yang mengikat perjanjian denganmu ingin menipumu maka Allah akan mencukupkan engkau daripada tipu daya mereka;",
+    "sesungguhnya Dialah yang menurunkan pertolongan-Nya kepadamu dan menguatkan engkau dengan orang-orang beriman daripada kaum Muhajirin dan Ansar, dan menyatukan hati mereka selepas perpecahan, sekiranya engkau membelanjakan harta dunia untuk menyatukan hati mereka nescaya engkau tidak mampu melakukannya tetapi Allah menyatukannya di atas iman lalu mereka menjadi saudara yang saling mengasihi, sesungguhnya Dia Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam urusan dan pentadbiran-Nya."
+   ],
+   "text": "Dan jika mereka yang mengikat perjanjian denganmu ingin menipumu maka Allah akan mencukupkan engkau daripada tipu daya mereka; sesungguhnya Dialah yang menurunkan pertolongan-Nya kepadamu dan menguatkan engkau dengan orang-orang beriman daripada kaum Muhajirin dan Ansar, dan menyatukan hati mereka selepas perpecahan, sekiranya engkau membelanjakan harta dunia untuk menyatukan hati mereka nescaya engkau tidak mampu melakukannya tetapi Allah menyatukannya di atas iman lalu mereka menjadi saudara yang saling mengasihi, sesungguhnya Dia Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam urusan dan pentadbiran-Nya.",
+   "backSentences": [
+    "And if those who made a covenant with you wish to deceive you, then Allah will suffice you against their deceit;",
+    "indeed He is the One who sent down His victory to you and strengthened you with the believers of the Muhajirun and the Ansar, and joined their hearts after division, had you spent the wealth of the world to join their hearts you would not have been able to do so but Allah joined them upon faith so they became brothers who love one another, indeed He is Almighty in His dominion, Wise in His affair and management."
+   ],
+   "backTranslation": "And if those who made a covenant with you wish to deceive you, then Allah will suffice you against their deceit; indeed He is the One who sent down His victory to you and strengthened you with the believers of the Muhajirun and the Ansar, and joined their hearts after division, had you spent the wealth of the world to join their hearts you would not have been able to do so but Allah joined them upon faith so they became brothers who love one another, indeed He is Almighty in His dominion, Wise in His affair and management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:64",
+   "ar": "يا أيها النبي إن الله كافيك، وكافي الذين معك من المؤمنين شرَّ أعدائكم.",
+   "sentences": [
+    "Wahai Nabi, sesungguhnya Allah mencukupkan engkau dan mencukupkan orang-orang beriman yang bersamamu daripada kejahatan musuh-musuh kamu."
+   ],
+   "text": "Wahai Nabi, sesungguhnya Allah mencukupkan engkau dan mencukupkan orang-orang beriman yang bersamamu daripada kejahatan musuh-musuh kamu.",
+   "backSentences": [
+    "O Prophet, indeed Allah suffices you, and suffices the believers who are with you against the evil of your enemies."
+   ],
+   "backTranslation": "O Prophet, indeed Allah suffices you, and suffices the believers who are with you against the evil of your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:65",
+   "ar": "يا أيها النبي حُثَّ المؤمنين بك على القتال، إن يكن منكم عشرون صابرون عند لقاء العدو يغلبوا مائتين منهم، فإن يكن منكم مائة مجاهدة صابرة يغلبوا ألفًا من الكفار؛ لأنهم قوم لا عِلْم ولا فهم عندهم لما أعدَّ الله للمجاهدين في سبيله، فهم يقاتلون من أجل العلو في الأرض والفساد فيها.",
+   "sentences": [
+    "Wahai Nabi, galakkanlah orang-orang yang beriman kepadamu ('ala l-qitali in yakun minkum 'ishruna sabiruna), iaitu untuk berperang, jika ada daripada kamu dua puluh orang yang sabar ketika bertemu musuh, mereka akan mengalahkan dua ratus orang daripada mereka, dan jika ada daripada kamu seratus orang yang berjihad lagi bersabar, mereka akan mengalahkan seribu orang daripada orang-orang kafir;",
+    "kerana mereka kaum yang tiada ilmu dan tiada kefahaman tentang apa yang disediakan Allah bagi para pejuang pada jalan-Nya, maka mereka berperang untuk mencari ketinggian di bumi dan kerosakan padanya."
+   ],
+   "text": "Wahai Nabi, galakkanlah orang-orang yang beriman kepadamu ('ala l-qitali in yakun minkum 'ishruna sabiruna), iaitu untuk berperang, jika ada daripada kamu dua puluh orang yang sabar ketika bertemu musuh, mereka akan mengalahkan dua ratus orang daripada mereka, dan jika ada daripada kamu seratus orang yang berjihad lagi bersabar, mereka akan mengalahkan seribu orang daripada orang-orang kafir; kerana mereka kaum yang tiada ilmu dan tiada kefahaman tentang apa yang disediakan Allah bagi para pejuang pada jalan-Nya, maka mereka berperang untuk mencari ketinggian di bumi dan kerosakan padanya.",
+   "backSentences": [
+    "O Prophet, urge those who believe in you ('ala l-qitali in yakun minkum 'ishruna sabiruna), that is, to fight, if there are among you twenty who are patient when meeting the enemy, they will overcome two hundred of them, and if there are among you a hundred who strive and are patient, they will overcome a thousand of the disbelievers;",
+    "because they are a people who have no knowledge and no understanding of what Allah has prepared for those who strive in His way, so they fight for superiority on the earth and corruption in it."
+   ],
+   "backTranslation": "O Prophet, urge those who believe in you ('ala l-qitali in yakun minkum 'ishruna sabiruna), that is, to fight, if there are among you twenty who are patient when meeting the enemy, they will overcome two hundred of them, and if there are among you a hundred who strive and are patient, they will overcome a thousand of the disbelievers; because they are a people who have no knowledge and no understanding of what Allah has prepared for those who strive in His way, so they fight for superiority on the earth and corruption in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "8:65",
+     "ar": "على القتال، إن يكن منكم عشرون صابرون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:66",
+   "ar": "الآن خفف الله عنكم أيها المؤمنون لما فيكم من الضعف، فإن يكن منكم مائة صابرة يغلبوا مائتين من الكافرين، وإن يكن منكم ألف يغلبوا ألفين منهم بإذن الله تعالى. والله مع الصابرين بتأييده ونصره.",
+   "sentences": [
+    "Sekarang Allah telah meringankan beban daripada kamu, wahai orang-orang beriman, kerana kelemahan kamu, (fa'in yakun minkum mi'atun sabiratun yaghlibu mi'atayni), iaitu jika ada seratus orang yang sabar, mereka mengalahkan dua ratus orang kafir, (wa'in yakun minkum alfun yaghlibu alfayni), iaitu jika ada seribu orang, mereka mengalahkan dua ribu daripada mereka dengan izin Allah Taala.",
+    "Dan Allah bersama orang-orang yang bersabar dengan sokongan dan pertolongan-Nya."
+   ],
+   "text": "Sekarang Allah telah meringankan beban daripada kamu, wahai orang-orang beriman, kerana kelemahan kamu, (fa'in yakun minkum mi'atun sabiratun yaghlibu mi'atayni), iaitu jika ada seratus orang yang sabar, mereka mengalahkan dua ratus orang kafir, (wa'in yakun minkum alfun yaghlibu alfayni), iaitu jika ada seribu orang, mereka mengalahkan dua ribu daripada mereka dengan izin Allah Taala. Dan Allah bersama orang-orang yang bersabar dengan sokongan dan pertolongan-Nya.",
+   "backSentences": [
+    "Now Allah has lightened the burden from you, O believers, because of your weakness, (fa'in yakun minkum mi'atun sabiratun yaghlibu mi'atayni), that is, if there are a hundred who are patient, they overcome two hundred disbelievers, (wa'in yakun minkum alfun yaghlibu alfayni), that is, if there are a thousand, they overcome two thousand of them by the permission of Allah the Exalted.",
+    "And Allah is with the patient with His support and help."
+   ],
+   "backTranslation": "Now Allah has lightened the burden from you, O believers, because of your weakness, (fa'in yakun minkum mi'atun sabiratun yaghlibu mi'atayni), that is, if there are a hundred who are patient, they overcome two hundred disbelievers, (wa'in yakun minkum alfun yaghlibu alfayni), that is, if there are a thousand, they overcome two thousand of them by the permission of Allah the Exalted. And Allah is with the patient with His support and help.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "8:66",
+     "ar": "فإن يكن منكم مائة صابرة يغلبوا مائتين"
+    },
+    {
+     "ref": "8:66",
+     "ar": "وإن يكن منكم ألف يغلبوا ألفين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:9:93",
    "ar": "إنما الإثم واللوم على الأغنياء الذين جاءوك -أيها الرسول- يطلبون الإذن بالتخلف، وهم المنافقون الأغنياء اختاروا لأنفسهم القعود مع النساء وأهل الأعذار، وختم الله على قلوبهم بالنفاق، فلا يدخلها إيمان، فهم لا يعلمون سوء عاقبتهم بتخلفهم عنك وتركهم الجهاد معك.",
    "sentences": [
