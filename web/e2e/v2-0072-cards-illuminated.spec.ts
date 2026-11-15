@@ -196,7 +196,10 @@ test.describe('the illuminated designs in every set', () => {
     // r3 cut it in two with lines 9–11 px apart; at 10 px apart at the least (add-on 0072-add107) the two cartouches of
     // r3 hold it in three, the same at the three sizes (the same cartouche); the designs of r7 in one to three, the story
     // a little more room (r7 spec §0.6). Where it is cut, only after a waqf mark (worker/test/cards-illuminated-0072).
-    for (const f of r.forms) expect(f.cards.filter((c) => c.kind === 'ayah').length, `${f.style} ${f.shape}`).toBeGreaterThanOrEqual(1)
+    // The six whose text cards are their cover's window (add-on 0072-add171): where its window holds no part of it
+    // («زليج»'s square), the builder draws the set in «المخطوطة» with its line (decision 72; throughBuilder checks it).
+    const WINDOWS = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
+    for (const f of r.forms) if (!WINDOWS.includes(f.style)) expect(f.cards.filter((c) => c.kind === 'ayah').length, `${f.style} ${f.shape}`).toBeGreaterThanOrEqual(1)
     // Since add-on 0072-add163 §4 a text card of the seven is drawn in its panel, the larger frame of its own size, not in
     // r3's one cartouche: so «تذهيب» and «ورق الذهب» no longer cut it the same at the three sizes (the count by size kept
     // in the annotations). Each card still fits, inside its frame, its lines 10 px apart (measured above).
