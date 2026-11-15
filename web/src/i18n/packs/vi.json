@@ -1606,6 +1606,7 @@
   "postsNote": "Một bài đăng Instagram chứa được 20 ảnh, nên các thẻ được làm thành nhiều bài đăng, mỗi bài có bìa và thẻ kết riêng. “Lưu tất cả” lưu hết.",
   "styleTooSmall": "Khung của “{name}” không chứa được một số phần với chữ dễ đọc ở kích thước này, nên các thẻ được làm theo “{other}”.",
   "noStyleHolds": "Không có kiểu nào chứa được một số phần với chữ dễ đọc ở kích thước này; hãy thử kích thước khác.",
+  "styleNoFit": "Không chứa được bộ này",
   "continues": "Còn tiếp…",
   "sadu": "Dệt Sadu",
   "ruqaa": "Ruqʿa",

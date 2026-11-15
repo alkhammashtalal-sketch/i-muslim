@@ -73,8 +73,10 @@ export function aboutModel(o: { c: TranslationsSummary | null; l: TranslationsSu
   if (c?.audit)
     for (const g of GROUP_ORDER) {
       const a = c.audit[g]
-      // the notifications' and widgets' labels are interface strings, said with the interface's row
-      if (a?.machine && g !== 'extras') machine.push({ kind: 'machine', id: g, name: groupLabel(s, g), count: fmt(s.textsN, { n: num(a.machine) }) })
+      // the notifications' and widgets' labels are interface strings, said with the interface's row; and a hadith's
+      // text is never machine translated (CLAUDE.md §1): the audit's «machine» there is a text understood from its
+      // translated explanation («معناه», decisions-1.3 #82), which is listed with the explanations (hadithMore)
+      if (a?.machine && g !== 'extras' && g !== 'hadithText') machine.push({ kind: 'machine', id: g, name: groupLabel(s, g), count: fmt(s.textsN, { n: num(a.machine) }) })
     }
 
   // Not yet in the reader's language: the audit's barriers, and what is not shown at all. null: not measured.

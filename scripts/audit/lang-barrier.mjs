@@ -194,6 +194,26 @@ export function latinLeft(text) {
   return m ? m : null
 }
 
+/**
+ * The hadith page's text, explanation and benefits for one hadith in a language other than Arabic
+ * (web/src/v2/hadith/HadithPage.tsx): `a` the Arabic row's flags, `tr` the language row or null, `pub` its published
+ * «معناه» ({ sharh, benefits }, web/public/sharh) or null. The language row's own explanation wins and ours is not
+ * shown; else the Arabic, with ours under it where published (decisions-1.3 #82). The text: the language row's, else
+ * understood from the published translated explanation, else Arabic alone.
+ */
+export function hadithPageClasses(a, tr, pub) {
+  const showTr = !!tr?.text
+  const exTr = showTr && !!tr.explanation
+  const mine = exTr ? null : pub
+  const viaSharh = !showTr && !!a.explanation && !!mine?.sharh
+  return {
+    text: showTr ? 'human' : viaSharh ? 'machine' : 'arabicOnly',
+    via: viaSharh ? 'hadith.text:understood-from-published-sharh' : !showTr && a.explanation ? 'hadith.text:arabic-sharh-for-method-2' : null,
+    sharh: a.explanation || exTr ? (exTr ? 'human' : mine?.sharh ? 'machine' : 'arabicOnly') : null,
+    benefits: exTr ? (tr.hints ? 'human' : a.hints ? 'absent' : null) : a.hints ? (mine?.benefits ? 'machine' : 'arabicOnly') : null,
+  }
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // The audit.
 
@@ -408,8 +428,33 @@ export async function audit(opts = {}) {
   // text: Arabic, and the language's HadeethEnc row under it when there is one; sharh and benefits: the row's when it
   // has an explanation, else the Arabic; grade: the Arabic with the row's own wording beside it; takhrij: the Arabic
   // attribution with the row's when it differs; references and غريب الحديث: the Arabic row's only, always.
+  // «معناه» (item A2 of 1.3; decisions-1.3 #82): where the page shows the Arabic explanation and benefits (no language
+  // row with its own explanation), our translation of each, reviewed and published (web/public/sharh/<lang>/<id>.json,
+  // scripts/translate/publish-sharh-m2.mjs, read by web/src/v2/hadith/sharh-m2.ts), shows under it, marked: `sharh` and
+  // `benefits` count machine there. And the hadith's text with no row of its own in the language is understood from its
+  // translated explanation (CLAUDE.md §1: «ما لا ترجمة بشرية له يُفهم من شرحه المترجم»): machine where the `sharh` row is
+  // published, the text itself staying Arabic, never translated (`via` hadith.text:understood-from-published-sharh).
+  const SHARH_PUB = P('web/public/sharh')
+  /** The published «معناه» of a language: hadith id → { sharh, benefits } (each true when its row has sentences). */
+  const sharhPublished = (l) => {
+    const out = new Map()
+    const dir = path.join(SHARH_PUB, l)
+    if (!has(dir)) return out
+    for (const f of fs.readdirSync(dir)) {
+      const m = /^(\d{1,7})\.json$/.exec(f)
+      if (!m) continue
+      try {
+        const r = readJson(path.join(dir, f))
+        if (r.label !== 'ترجمة آلية' || r.mark !== 'machine' || r.hadith !== m[1] || r.lang !== l) continue
+        const ok = (x) => Array.isArray(x?.sentences) && x.sentences.some((t) => nonEmpty(t))
+        out.set(m[1], { sharh: ok(r.rows?.sharh), benefits: ok(r.rows?.benefits) })
+      } catch {}
+    }
+    return out
+  }
   if (!hd) T.skip('hadith', 'data/processed/hadith.jsonl absent')
   else {
+    const sharhPub = Object.fromEntries(NON_AR.map((l) => [l, sharhPublished(l)]))
     for (const [id, a] of arRows) {
       for (const l of LANGS) {
         if (l === 'ar') {
@@ -424,14 +469,11 @@ export async function audit(opts = {}) {
         }
         const tr = trOf(l, id)
         const showTr = !!tr?.text
-        T.add(l, 'hadith', 'text', showTr ? 'human' : 'arabicOnly')
-        if (!showTr && a.explanation) T.viaAdd(l, 'hadith.text:arabic-sharh-for-method-2')
-        const exTr = showTr && tr.explanation
-        if (a.explanation || exTr) T.add(l, 'hadith', 'sharh', exTr ? 'human' : 'arabicOnly')
-        if (exTr) {
-          if (tr.hints) T.add(l, 'hadith', 'benefits', 'human')
-          else if (a.hints) T.add(l, 'hadith', 'benefits', 'absent')
-        } else if (a.hints) T.add(l, 'hadith', 'benefits', 'arabicOnly')
+        const c = hadithPageClasses(a, tr, sharhPub[l].get(id) ?? null)
+        T.add(l, 'hadith', 'text', c.text)
+        if (c.via) T.viaAdd(l, c.via)
+        if (c.sharh) T.add(l, 'hadith', 'sharh', c.sharh)
+        if (c.benefits) T.add(l, 'hadith', 'benefits', c.benefits)
         // GradeBadge's `alt`: the row's grade beside the Arabic when it is not the Arabic again; else the reviewed
         // method 2 line, marked; the same for the takhrij row
         if (a.grade) T.add(l, 'hadith', 'grade', lineCls(l, { grade: a.grade }, showTr ? tr : null))

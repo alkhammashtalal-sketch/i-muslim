@@ -53,8 +53,10 @@ describe('an ayah longer than a card in the three designs: cut after a waqf mark
     expect(spansOf(ayah(BAQARA_2), () => false, true)).toEqual([[0, BAQARA_2.length]])
   })
   it('Ayat al-Kursi on a small card: its parts end at a waqf mark and join back to it', () => {
+    // a card that cannot hold it even drawn smaller (add-on 0072-add172 §٤: one that can has it whole)
     const m = classicMeasure('paper')
-    const x = layoutSectionX(sec([ayah(KURSI)]), { ...m, room: m.room * 0.5 })
+    expect(layoutSectionX(sec([ayah(KURSI)]), m).cards.flat().map((p) => p.text)).toEqual([KURSI])
+    const x = layoutSectionX(sec([ayah(KURSI)]), { ...m, room: m.room * 0.5, fits: () => false })
     const pieces = x.cards.flat()
     expect(pieces.length).toBeGreaterThan(1)
     expect(pieces.map((p) => p.text).join('')).toBe(KURSI)
