@@ -812,15 +812,15 @@
    "id": "quran:10:21",
    "ar": "وإذا أذقنا المشركين يسرًا وفرجًا ورخاءً بعد عسر وشدة وكرب أصابهم، إذا هم يكذِّبون، ويستهزئون بآيات الله، قل -أيها الرسول- لهؤلاء المشركين المستهزئين: الله أسرع مكرًا واستدراجًا وعقوبة لكم. إن حَفَظَتَنا الذين نرسلهم إليكم يكتبون عليكم ما تمكرون في آياتنا، ثم نحاسبكم على ذلك.",
    "sentences": [
-    "E quando fazemos os idólatras provar a facilidade, o alívio e a prosperidade depois de uma dificuldade, um aperto e uma aflição que os atingiu, eis que eles desmentem e zombam dos versículos de Allah; diz – ó Mensageiro – a estes idólatras zombadores: Allah é mais rápido no ardil, no engodo gradual e no castigo contra vós.",
+    "E quando fazemos os idólatras provar a facilidade, o alívio e a prosperidade depois de uma dificuldade, um aperto e uma aflição que os atingiu, eis que eles desmentem e zombam dos versículos de Allah; diz – ó Mensageiro – a estes idólatras zombadores: Allah é mais rápido no ardil, em conduzir-vos gradualmente à perdição e no castigo contra vós.",
     "Por certo, os Nossos guardiões que vos enviamos escrevem contra vós o que tramais contra os Nossos versículos; depois, pedimo-vos contas disso."
    ],
-   "text": "E quando fazemos os idólatras provar a facilidade, o alívio e a prosperidade depois de uma dificuldade, um aperto e uma aflição que os atingiu, eis que eles desmentem e zombam dos versículos de Allah; diz – ó Mensageiro – a estes idólatras zombadores: Allah é mais rápido no ardil, no engodo gradual e no castigo contra vós. Por certo, os Nossos guardiões que vos enviamos escrevem contra vós o que tramais contra os Nossos versículos; depois, pedimo-vos contas disso.",
+   "text": "E quando fazemos os idólatras provar a facilidade, o alívio e a prosperidade depois de uma dificuldade, um aperto e uma aflição que os atingiu, eis que eles desmentem e zombam dos versículos de Allah; diz – ó Mensageiro – a estes idólatras zombadores: Allah é mais rápido no ardil, em conduzir-vos gradualmente à perdição e no castigo contra vós. Por certo, os Nossos guardiões que vos enviamos escrevem contra vós o que tramais contra os Nossos versículos; depois, pedimo-vos contas disso.",
    "backSentences": [
-    "And when We make the idolaters taste ease, relief and prosperity after a hardship, a tightness and a distress that afflicted them, behold, they call lies and mock the verses of Allah; say – o Messenger – to these mocking idolaters: Allah is quicker in the scheme, in the gradual luring and in the punishment against you.",
+    "And when We make the idolaters taste ease, relief and prosperity after a hardship, a tightness and a distress that afflicted them, behold, they call lies and mock the verses of Allah; say – o Messenger – to these mocking idolaters: Allah is quicker in the scheme, in leading you gradually to ruin and in the punishment against you.",
     "Surely, Our guardians whom We send to you write down against you what you plot against Our verses; then We ask you for accounts of that."
    ],
-   "backTranslation": "And when We make the idolaters taste ease, relief and prosperity after a hardship, a tightness and a distress that afflicted them, behold, they call lies and mock the verses of Allah; say – o Messenger – to these mocking idolaters: Allah is quicker in the scheme, in the gradual luring and in the punishment against you. Surely, Our guardians whom We send to you write down against you what you plot against Our verses; then We ask you for accounts of that.",
+   "backTranslation": "And when We make the idolaters taste ease, relief and prosperity after a hardship, a tightness and a distress that afflicted them, behold, they call lies and mock the verses of Allah; say – o Messenger – to these mocking idolaters: Allah is quicker in the scheme, in leading you gradually to ruin and in the punishment against you. Surely, Our guardians whom We send to you write down against you what you plot against Our verses; then We ask you for accounts of that.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
@@ -881,13 +881,13 @@
    "id": "quran:10:29",
    "ar": "فكفى بالله شهيدًا بيننا وبينكم، إننا لم نكن نعلم ما كنتم تقولون وتفعلون، ولقد كنَّا عن عبادتكم إيانا غافلين، لا نشعر بها.",
    "sentences": [
-    "Basta Allah como testemunha entre nós e vós; nós não sabíamos o que dizíeis e fazíeis, e éramos, na verdade, indiferentes à vossa adoração de nós, sem a sentir."
+    "Basta Allah como testemunha entre nós e vós; nós não sabíamos o que dizíeis e fazíeis, e éramos, na verdade, desatentos à vossa adoração de nós, sem a sentir."
    ],
-   "text": "Basta Allah como testemunha entre nós e vós; nós não sabíamos o que dizíeis e fazíeis, e éramos, na verdade, indiferentes à vossa adoração de nós, sem a sentir.",
+   "text": "Basta Allah como testemunha entre nós e vós; nós não sabíamos o que dizíeis e fazíeis, e éramos, na verdade, desatentos à vossa adoração de nós, sem a sentir.",
    "backSentences": [
-    "Allah suffices as a witness between us and you; we did not know what you said and did, and we were, in truth, indifferent to your worship of us, without feeling it."
+    "Allah suffices as a witness between us and you; we did not know what you said and did, and we were, in truth, heedless of your worship of us, without feeling it."
    ],
-   "backTranslation": "Allah suffices as a witness between us and you; we did not know what you said and did, and we were, in truth, indifferent to your worship of us, without feeling it.",
+   "backTranslation": "Allah suffices as a witness between us and you; we did not know what you said and did, and we were, in truth, heedless of your worship of us, without feeling it.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -1874,20 +1874,26 @@
    "ar": "وقال موسى: ربنا إنك أعطيت فرعون وأشراف قومه زينة من متاع الدنيا؛ فلم يشكروا لك، وإنما استعانوا بها على الإضلال عن سبيلك، ربنا اطمس على أموالهم، فلا ينتفعوا بها، واختم على قلوبهم حتى لا تنشرح للإيمان، فلا يؤمنوا حتى يروا العذاب الشديد الموجع.",
    "sentences": [
     "E Moisés disse: Senhor nosso, Tu deste a Faraó e aos nobres do seu povo um ornamento dos gozos do mundo;",
-    "então não Te agradeceram, e valeram-se disso apenas para desencaminhar do Teu caminho; Senhor nosso, apaga as suas riquezas, para que não tirem proveito delas, e sela os seus corações, para que não se abram à fé, e assim não creiam até verem o castigo severo e doloroso."
+    "então não Te agradeceram, e valeram-se disso apenas para desencaminhar ('an sabilika rabbana tmis 'ala amwalihim) – apaga-as, para que não tirem proveito delas, e sela os seus corações, para que não se abram à fé, e assim não creiam até verem o castigo severo e doloroso."
    ],
-   "text": "E Moisés disse: Senhor nosso, Tu deste a Faraó e aos nobres do seu povo um ornamento dos gozos do mundo; então não Te agradeceram, e valeram-se disso apenas para desencaminhar do Teu caminho; Senhor nosso, apaga as suas riquezas, para que não tirem proveito delas, e sela os seus corações, para que não se abram à fé, e assim não creiam até verem o castigo severo e doloroso.",
+   "text": "E Moisés disse: Senhor nosso, Tu deste a Faraó e aos nobres do seu povo um ornamento dos gozos do mundo; então não Te agradeceram, e valeram-se disso apenas para desencaminhar ('an sabilika rabbana tmis 'ala amwalihim) – apaga-as, para que não tirem proveito delas, e sela os seus corações, para que não se abram à fé, e assim não creiam até verem o castigo severo e doloroso.",
    "backSentences": [
     "And Moses said: Our Lord, You gave Pharaoh and the nobles of his people an ornament of the enjoyments of the world;",
-    "then they did not thank You, and they used it only to lead astray from Your way; our Lord, wipe out their riches, so that they do not benefit from them, and seal their hearts, so that they do not open to faith, and so do not believe until they see the severe and painful punishment."
+    "then they did not thank You, and they used it only to lead astray ('an sabilika rabbana tmis 'ala amwalihim) – erase them, so that they do not benefit from them, and seal their hearts, so that they do not open to faith, and so do not believe until they see the severe and painful punishment."
    ],
-   "backTranslation": "And Moses said: Our Lord, You gave Pharaoh and the nobles of his people an ornament of the enjoyments of the world; then they did not thank You, and they used it only to lead astray from Your way; our Lord, wipe out their riches, so that they do not benefit from them, and seal their hearts, so that they do not open to faith, and so do not believe until they see the severe and painful punishment.",
+   "backTranslation": "And Moses said: Our Lord, You gave Pharaoh and the nobles of his people an ornament of the enjoyments of the world; then they did not thank You, and they used it only to lead astray ('an sabilika rabbana tmis 'ala amwalihim) – erase them, so that they do not benefit from them, and seal their hearts, so that they do not open to faith, and so do not believe until they see the severe and painful punishment.",
    "glossaryTerms": [
     "m.dunya",
     "m.firawn",
     "m.iman",
     "m.musa",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:88",
+     "ar": "عن سبيلك، ربنا اطمس على أموالهم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
