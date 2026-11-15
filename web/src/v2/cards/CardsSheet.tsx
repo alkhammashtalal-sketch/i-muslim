@@ -274,8 +274,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
   const opts = useMemo(
-    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf, opt } : null),
-    [deck, shape, drawn, pages, s.of, s.scanHint, s.partOf, lang, opt],
+    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt } : null),
+    [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
   )
   const key = `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
 
@@ -744,7 +744,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       <Sheet open={card != null && !!page && !!deck} onClose={() => setCard(null)} title={page && deck ? titleOf(page, deck) : ''} sub={card != null ? fill(s.cardAlt, { i: nf.format(card + 1), n: nf.format(total) }) : undefined}>
         {page && deck && (
           <div className="cd-card-sheet" data-testid="cards-card-sheet" data-card={card ?? undefined} data-kind={page.kind}>
-            <CardText page={page} deck={deck} appName={appNameOn(lang)} scanHint={s.scanHint} />
+            <CardText page={page} deck={deck} appName={appNameOn(lang)} scanHint={f.scanHint} />
             <div className="cd-card-buttons">
               <button type="button" className="rd-primary" onClick={openInApp} data-testid="cards-open-in-app" data-href={place ?? ''}>
                 {f.openInApp}

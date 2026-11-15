@@ -17,6 +17,9 @@ export type CardsFanStrings = {
   chooseDesign: string
   /** The third button, behind its switch until the video is built (add-on 0072-add169 §٢). */
   saveVideo: string
+  /** Under the QR code on the closing card (add-on 0072-add169 §٣): «امسح الرمز، وحمّل ما تريد». Here, with the sheet,
+   *  not in ./strings.ts, whose table loads before the first screen. */
+  scanHint: string
   /** A short line under each design's name in the strip: what it looks like. */
   about: Record<Style, string>
 }
@@ -27,6 +30,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'تابع العرض',
     chooseDesign: 'اختر تصميمك',
     saveVideo: 'حفظ فيديو',
+    scanHint: 'امسح الرمز، وحمّل ما تريد',
     about: {
       manuscript: 'إطار ذهبي مزدوج',
       paper: 'ورق مكتوب بعناية',
@@ -55,6 +59,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Keep viewing',
     chooseDesign: 'Choose your design',
     saveVideo: 'Save video',
+    scanHint: 'Scan the code, and download what you like',
     about: {
       manuscript: 'A double gold frame',
       paper: 'Paper written with care',
@@ -83,6 +88,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'دیکھنا جاری رکھیں',
     chooseDesign: 'اپنا ڈیزائن چنیں',
     saveVideo: 'ویڈیو محفوظ کریں',
+    scanHint: 'کوڈ اسکین کریں، اور جو چاہیں ڈاؤن لوڈ کریں',
     about: {
       manuscript: 'دوہرا سنہری فریم',
       paper: 'احتیاط سے لکھا کاغذ',
@@ -111,6 +117,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Lanjutkan melihat',
     chooseDesign: 'Pilih desain Anda',
     saveVideo: 'Simpan video',
+    scanHint: 'Pindai kodenya, lalu unduh yang Anda inginkan',
     about: {
       manuscript: 'Bingkai emas ganda',
       paper: 'Kertas yang ditulis dengan cermat',
@@ -139,6 +146,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Teruskan melihat',
     chooseDesign: 'Pilih reka bentuk anda',
     saveVideo: 'Simpan video',
+    scanHint: 'Imbas kod, dan muat turun apa yang anda mahu',
     about: {
       manuscript: 'Bingkai emas berganda',
       paper: 'Kertas yang ditulis dengan teliti',
@@ -167,6 +175,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'İzlemeye devam et',
     chooseDesign: 'Tasarımını seç',
     saveVideo: 'Video kaydet',
+    scanHint: 'Kodu tara, istediğini indir',
     about: {
       manuscript: 'Çift altın çerçeve',
       paper: 'Özenle yazılmış kâğıt',
@@ -195,6 +204,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Continuer à regarder',
     chooseDesign: 'Choisissez votre modèle',
     saveVideo: 'Enregistrer la vidéo',
+    scanHint: 'Scannez le code, et téléchargez ce que vous voulez',
     about: {
       manuscript: 'Un double cadre doré',
       paper: 'Un papier écrit avec soin',
@@ -223,6 +233,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Seguir viendo',
     chooseDesign: 'Elige tu diseño',
     saveVideo: 'Guardar vídeo',
+    scanHint: 'Escanea el código y descarga lo que quieras',
     about: {
       manuscript: 'Un doble marco dorado',
       paper: 'Papel escrito con esmero',
@@ -251,6 +262,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'দেখা চালিয়ে যান',
     chooseDesign: 'আপনার ডিজাইন বেছে নিন',
     saveVideo: 'ভিডিও সংরক্ষণ করুন',
+    scanHint: 'কোডটি স্ক্যান করুন, আর যা চান ডাউনলোড করুন',
     about: {
       manuscript: 'দ্বিগুণ সোনালি ফ্রেম',
       paper: 'যত্নে লেখা কাগজ',
@@ -279,6 +291,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'देखना जारी रखें',
     chooseDesign: 'अपना डिज़ाइन चुनें',
     saveVideo: 'वीडियो सहेजें',
+    scanHint: 'कोड स्कैन करें, और जो चाहें डाउनलोड करें',
     about: {
       manuscript: 'दोहरा सुनहरा फ़्रेम',
       paper: 'सावधानी से लिखा काग़ज़',

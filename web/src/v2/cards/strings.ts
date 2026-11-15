@@ -36,8 +36,6 @@ export type CardsStrings = {
   kufic: string
   /** Over the larger picture of the chosen design, beside the buttons: «المعاينة: {name}». */
   stylePreview: string
-  /** Under «مسلم ✦ App Store» on the closing card. */
-  scanHint: string
   /** «{n} كروت» */
   count: string
   none: string
@@ -135,7 +133,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'إزنيق',
     kufic: 'كوفي',
     stylePreview: 'المعاينة: {name}',
-    scanHint: 'امسح الرمز، وحمّل ما تريد',
     count: '{n} كروت',
     none: 'اختر قسمًا واحدًا على الأقل.',
     saveAll: 'احفظ الكل',
@@ -205,7 +202,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Kufic',
     stylePreview: 'Preview: {name}',
-    scanHint: 'Scan the code, and download what you like',
     count: '{n} cards',
     none: 'Choose at least one section.',
     saveAll: 'Save all',
@@ -275,7 +271,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'ازنیق کاشی',
     kufic: 'کوفی خط',
     stylePreview: 'پیش نظارہ: {name}',
-    scanHint: 'کوڈ اسکین کریں، اور جو چاہیں ڈاؤن لوڈ کریں',
     count: '{n} کارڈ',
     none: 'کم از کم ایک حصہ منتخب کریں۔',
     saveAll: 'سب محفوظ کریں',
@@ -345,7 +340,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Kufi',
     stylePreview: 'Pratinjau: {name}',
-    scanHint: 'Pindai kodenya, lalu unduh yang Anda inginkan',
     count: '{n} kartu',
     none: 'Pilih setidaknya satu bagian.',
     saveAll: 'Simpan semua',
@@ -415,7 +409,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Kufi',
     stylePreview: 'Pratonton: {name}',
-    scanHint: 'Imbas kod, dan muat turun apa yang anda mahu',
     count: '{n} kad',
     none: 'Pilih sekurang-kurangnya satu bahagian.',
     saveAll: 'Simpan semua',
@@ -485,7 +478,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'İznik',
     kufic: 'Kûfî',
     stylePreview: 'Önizleme: {name}',
-    scanHint: 'Kodu tara, istediğini indir',
     count: '{n} kart',
     none: 'En az bir bölüm seçin.',
     saveAll: 'Tümünü kaydet',
@@ -555,7 +547,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Coufique',
     stylePreview: 'Aperçu : {name}',
-    scanHint: 'Scannez le code, et téléchargez ce que vous voulez',
     count: '{n} cartes',
     none: 'Choisissez au moins une section.',
     saveAll: 'Tout enregistrer',
@@ -625,7 +616,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'Iznik',
     kufic: 'Cúfico',
     stylePreview: 'Vista previa: {name}',
-    scanHint: 'Escanea el código y descarga lo que quieras',
     count: '{n} tarjetas',
     none: 'Elige al menos una sección.',
     saveAll: 'Guardar todo',
@@ -695,7 +685,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'ইজনিক টালি',
     kufic: 'কুফি লিপি',
     stylePreview: 'প্রিভিউ: {name}',
-    scanHint: 'কোডটি স্ক্যান করুন, আর যা চান ডাউনলোড করুন',
     count: '{n}টি কার্ড',
     none: 'অন্তত একটি অংশ বেছে নিন।',
     saveAll: 'সব সংরক্ষণ করুন',
@@ -765,7 +754,6 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'इज़निक टाइल',
     kufic: 'कूफ़ी लिपि',
     stylePreview: 'पूर्वावलोकन: {name}',
-    scanHint: 'कोड स्कैन करें, और जो चाहें डाउनलोड करें',
     count: '{n} कार्ड',
     none: 'कम से कम एक भाग चुनें।',
     saveAll: 'सब सहेजें',
