@@ -211,6 +211,400 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "4302:sharh",
+   "hadith": "4302",
+   "field": "sharh",
+   "ar": "يأمر النبي صلى الله عليه وسلم بثلاثة أمور:\n\nالأول: تقوى الله وذلك بفعل الواجبات، وترك المحرمات، في كل مكان وزمان وحال، في السر والعلانية، وفي العافية والبلاء وغير ذلك.\n\nالثاني: إذا وقعت في سيئة، فافعل بعدها حسنة من صلاة وصدقة وبر وصلة وتوبة وغير ذلك، فإن ذلك يمحو السيئة. \n\nالثالث: عامل الناس بأخلاق حسنة، مِنْ تبسم في وجوههم، ورفق ولين وبذل معروف وكف أذى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は三つのことを命じている。",
+    "一つ目は、アッラーに対するタクワー（畏れ）であり、それは義務を行い、禁じられたことを避けることによって、あらゆる場所、あらゆる時、あらゆる状況において、人知れずも公然とも、無事の時も試練の時も、その他の場合も行うことである。",
+    "二つ目は、悪事に陥ったなら、その後に、礼拝、施し（サダカ）、孝行、親族との絆を保つこと、悔悟などの善行を行いなさいということである。それは悪事を消し去るからである。",
+    "三つ目は、人々に良い品性で接しなさいということであり、それは、彼らに微笑みかけ、穏やかさと優しさをもって、善を施し、害を控えることである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は三つのことを命じている。\n\n一つ目は、アッラーに対するタクワー（畏れ）であり、それは義務を行い、禁じられたことを避けることによって、あらゆる場所、あらゆる時、あらゆる状況において、人知れずも公然とも、無事の時も試練の時も、その他の場合も行うことである。\n\n二つ目は、悪事に陥ったなら、その後に、礼拝、施し（サダカ）、孝行、親族との絆を保つこと、悔悟などの善行を行いなさいということである。それは悪事を消し去るからである。\n\n三つ目は、人々に良い品性で接しなさいということであり、それは、彼らに微笑みかけ、穏やかさと優しさをもって、善を施し、害を控えることである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) commands three things.",
+    "The first is taqwa (fear) toward Allah, which is to do the obligations and avoid the forbidden, in every place, every time and every situation, in secret and in public, in safety and in trial, and in other cases.",
+    "The second is that if you fall into a wrong, then after it do good deeds such as prayer, almsgiving (sadaqa), dutifulness, keeping ties with relatives, repentance and so on. That is because it wipes out the wrong.",
+    "The third is that you treat people with good character, which is to smile at them, with gentleness and kindness, to give good and to withhold harm."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) commands three things. The first is taqwa (fear) toward Allah, which is to do the obligations and avoid the forbidden, in every place, every time and every situation, in secret and in public, in safety and in trial, and in other cases. The second is that if you fall into a wrong, then after it do good deeds such as prayer, almsgiving (sadaqa), dutifulness, keeping ties with relatives, repentance and so on. That is because it wipes out the wrong. The third is that you treat people with good character, which is to smile at them, with gentleness and kindness, to give good and to withhold harm.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4302:benefits",
+   "hadith": "4302",
+   "field": "benefits",
+   "ar": [
+    "فضل الله عزّ وجل على العباد في رحمته ومغفرته وعفوه.",
+    "اشتمل الحديث على الحقوق الثالثة: حق الله بالتقوى، وحق النفس بفعل الحسنات بعد السيئات، وحق الناس بالمعاملة بالأخلاق الحسنة.",
+    "الترغيب في فعل الحسنات بعد السيئات، وحسن الخلق من خصال التقوى، وإنما أفرد بالذكر للحاجة إلى بيانها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "アッラー（偉大にして荘厳なる）がしもべたちに与える、慈悲と赦しと容赦における恩寵。",
+    "このハディースは三つの権利を含んでいる。タクワー（畏れ）によるアッラーの権利、悪事の後に善行を行うことによる自分自身の権利、そして良い品性で接することによる人々の権利である。",
+    "悪事の後に善行を行うことへの奨励。そして良い品性は、タクワー（畏れ）の特質の一つであるが、それを説明する必要があったために、特別に挙げられたのである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "アッラー（偉大にして荘厳なる）がしもべたちに与える、慈悲と赦しと容赦における恩寵。",
+    "このハディースは三つの権利を含んでいる。タクワー（畏れ）によるアッラーの権利、悪事の後に善行を行うことによる自分自身の権利、そして良い品性で接することによる人々の権利である。",
+    "悪事の後に善行を行うことへの奨励。そして良い品性は、タクワー（畏れ）の特質の一つであるが、それを説明する必要があったために、特別に挙げられたのである。"
+   ],
+   "backSentences": [
+    "The favor of Allah (great and majestic) upon the servants in His mercy, forgiveness and pardon.",
+    "This hadith contains three rights: the right of Allah by taqwa (fear), the right of oneself by doing good deeds after wrongs, and the right of people by treating them with good character.",
+    "Encouragement to do good deeds after wrongs. And good character is one of the qualities of taqwa (fear), but it was singled out for mention because of the need to explain it."
+   ],
+   "backTranslation": "The favor of Allah (great and majestic) upon the servants in His mercy, forgiveness and pardon. This hadith contains three rights: the right of Allah by taqwa (fear), the right of oneself by doing good deeds after wrongs, and the right of people by treating them with good character. Encouragement to do good deeds after wrongs. And good character is one of the qualities of taqwa (fear), but it was singled out for mention because of the need to explain it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.dhikr": "«بالذكر» here is plain mention (أفرد بالذكر: singled out for mention), not the remembrance of Allah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4307:sharh",
+   "hadith": "4307",
+   "field": "sharh",
+   "ar": "سَأل رجل النبي صلى الله عليه وسلم أن يرشده إلى عمل إذا عمله أحبه الله وأحبه الناس، فقال له صلى الله عليه وسلم: يحبك الله إذا تركت الفاضل من الدنيا، وما لا ينفعك في الآخرة، وتركت ما قد يكون فيه ضرر في دينك، ويحبك الناس إذا زهدت بما في أيديهم من الدنيا؛ لأنهم يحبونها بطبعهم، ومن زاحمهم عليها أبغضوه، ومن تركها لهم أحبوه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4307",
+   "sentences": [
+    "ある男が預言者（アッラーからの祝福と平安あれ）に、それを行えばアッラーが彼を愛し、人々も彼を愛するような行いを教えてくれるよう求めた。すると預言者は彼に、現世の余分なもの、来世で益とならないもの、そして宗教に害となりうるものを捨てるなら、アッラーはあなたを愛し、人々の手にある現世のものを求めないなら、人々はあなたを愛する、と告げた。",
+    "なぜなら、人々は生まれつきそれを愛しており、それをめぐって彼らと争う者を憎み、それを彼らに譲る者を愛するからである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ある男が預言者（アッラーからの祝福と平安あれ）に、それを行えばアッラーが彼を愛し、人々も彼を愛するような行いを教えてくれるよう求めた。すると預言者は彼に、現世の余分なもの、来世で益とならないもの、そして宗教に害となりうるものを捨てるなら、アッラーはあなたを愛し、人々の手にある現世のものを求めないなら、人々はあなたを愛する、と告げた。 なぜなら、人々は生まれつきそれを愛しており、それをめぐって彼らと争う者を憎み、それを彼らに譲る者を愛するからである。",
+   "backSentences": [
+    "A man asked the Prophet (blessings and peace of Allah be upon him) to direct him to a deed which, if he did it, Allah would love him and people would love him. Then the Prophet told him that if he gave up the surplus of this world, what does not benefit in the Hereafter, and what may harm the religion, Allah would love him, and if he did not seek what is in people's hands of this world, people would love him.",
+    "Because people love it by nature, hate the one who contends with them over it, and love the one who leaves it to them."
+   ],
+   "backTranslation": "A man asked the Prophet (blessings and peace of Allah be upon him) to direct him to a deed which, if he did it, Allah would love him and people would love him. Then the Prophet told him that if he gave up the surplus of this world, what does not benefit in the Hereafter, and what may harm the religion, Allah would love him, and if he did not seek what is in people's hands of this world, people would love him. Because people love it by nature, hate the one who contends with them over it, and love the one who leaves it to them.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4307:benefits",
+   "hadith": "4307",
+   "field": "benefits",
+   "ar": [
+    "فضيلة الزهد في الدنيا، وهو: أن يترك ما لا ينفع في الآخرة.",
+    "الزهد مرتبته أعلى من الورع؛ لأن الورع ترك ما قد يضر، والزهد ترك ما لا ينفع في الآخرة.",
+    "قال السندي: إن الدنيا محبوبة عند الناس فمن يزاحمهم فيها يصير مبغوضًا عندهم بقدر ذلك، ومن تركهم ومحبوبهم يكون محبوبًا في قلوبهم بقدر ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4307",
+   "sentences": [
+    "現世への無欲（ズフド）の徳。それは来世で益とならないものを捨てることである。",
+    "ズフド（無欲）は、慎み（ワラア）よりも位が高い。",
+    "なぜなら、ワラアは害となりうるものを捨てることであり、ズフドは来世で益とならないものを捨てることだからである。",
+    "アッサンディーは言った。現世は人々に愛されており、それをめぐって彼らと争う者は、その分だけ彼らに憎まれる者となり、彼らと彼らの愛するものを手放す者は、その分だけ彼らの心の中で愛される者となる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "現世への無欲（ズフド）の徳。それは来世で益とならないものを捨てることである。",
+    "ズフド（無欲）は、慎み（ワラア）よりも位が高い。 なぜなら、ワラアは害となりうるものを捨てることであり、ズフドは来世で益とならないものを捨てることだからである。",
+    "アッサンディーは言った。現世は人々に愛されており、それをめぐって彼らと争う者は、その分だけ彼らに憎まれる者となり、彼らと彼らの愛するものを手放す者は、その分だけ彼らの心の中で愛される者となる。"
+   ],
+   "backSentences": [
+    "The merit of zuhd (asceticism) toward this world. It is to leave what does not benefit in the Hereafter.",
+    "Zuhd (asceticism) is higher in rank than wara (scrupulousness).",
+    "Because wara is leaving what may harm, and zuhd is leaving what does not benefit in the Hereafter.",
+    "Al-Sindi said: this world is loved by people, so whoever contends with them over it becomes hated by them to that extent, and whoever leaves them and what they love becomes loved in their hearts to that extent."
+   ],
+   "backTranslation": "The merit of zuhd (asceticism) toward this world. It is to leave what does not benefit in the Hereafter. Zuhd (asceticism) is higher in rank than wara (scrupulousness). Because wara is leaving what may harm, and zuhd is leaving what does not benefit in the Hereafter. Al-Sindi said: this world is loved by people, so whoever contends with them over it becomes hated by them to that extent, and whoever leaves them and what they love becomes loved in their hearts to that extent.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:sharh",
+   "hadith": "4714",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ دمَ المسلم حرام، إلا إنْ فعل واحدة من خصال ثلاث: \n\nالأولى: مَن وقع في فاحشة الزنا، وقد تزوج بعقد صحيح؛ فيحل قتله بالرجم. \n\nالثانية: من قَتل نفسًا معصومة عمدًا بغير حق، قُتل بشروطه. \n\nالثالثة: الخارج عن جماعة المسلمين؛ إما بترك دينه الإسلام كله بالردة، أو المفارق بغير ردة بترك بعضه كأهل البغي، وقطاع الطريق، والمحاربين من الخوارج وغيرهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、ムスリムの血は不可侵であり、三つの特性のうち一つを行った場合を除く、と明らかにした。",
+    "一つ目は、姦淫の罪に陥った者で、有効な婚姻契約によって結婚していた者である。",
+    "そのため彼を殺すことが、石打ちによって許される。",
+    "二つ目は、不当に、故意に、保護された命を殺した者であり、その条件に従って殺される。",
+    "三つ目は、ムスリムの集団から離脱した者である。",
+    "それは、棄教によってイスラーム全体である自らの宗教を捨てる者か、あるいは、棄教ではなくその一部を捨てて離れる者であり、たとえば反逆者たち、追いはぎ、ハワーリジュ派などの戦う者たちがそうである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、ムスリムの血は不可侵であり、三つの特性のうち一つを行った場合を除く、と明らかにした。\n\n一つ目は、姦淫の罪に陥った者で、有効な婚姻契約によって結婚していた者である。 そのため彼を殺すことが、石打ちによって許される。\n\n二つ目は、不当に、故意に、保護された命を殺した者であり、その条件に従って殺される。\n\n三つ目は、ムスリムの集団から離脱した者である。 それは、棄教によってイスラーム全体である自らの宗教を捨てる者か、あるいは、棄教ではなくその一部を捨てて離れる者であり、たとえば反逆者たち、追いはぎ、ハワーリジュ派などの戦う者たちがそうである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that the blood of a Muslim is inviolable except if he does one of three traits.",
+    "The first is one who fell into the sin of fornication, and who had married by a valid marriage contract.",
+    "So killing him becomes permitted, by stoning.",
+    "The second is one who killed a protected soul unjustly and deliberately, and he is killed under its conditions.",
+    "The third is the one who has broken away from the group of Muslims.",
+    "That is, the one who abandons his religion which is all of Islam by apostasy, or the one who separates, not by apostasy, by abandoning a part of it, such as the rebels, highway robbers, and fighters such as the Kharijites and others."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that the blood of a Muslim is inviolable except if he does one of three traits. The first is one who fell into the sin of fornication, and who had married by a valid marriage contract. So killing him becomes permitted, by stoning. The second is one who killed a protected soul unjustly and deliberately, and he is killed under its conditions. The third is the one who has broken away from the group of Muslims. That is, the one who abandons his religion which is all of Islam by apostasy, or the one who separates, not by apostasy, by abandoning a part of it, such as the rebels, highway robbers, and fighters such as the Kharijites and others.",
+   "glossaryTerms": [
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:benefits",
+   "hadith": "4714",
+   "field": "benefits",
+   "ar": [
+    "تحريم فعل هذه الخصال الثلاث، وأن من فعل واحدة منها استحق عقوبة القتل: إما كفرًا، وهو المرتد عن الإسلام، وإما حدًّا، وهما: الثيب الزاني، والقاتل عمدًا.",
+    "وجوب حفظ الأعراض ونقائها.",
+    "وجوب احترام المسلم، وأنه معصوم الدم.",
+    "الحث على التزام جماعة المسلمين وعدم مفارقتهم.",
+    "حسن تعليم النبي صلى الله عليه وسلم حيث يَرِدُ كلامُه أحيانًا بالتقسيم؛ لأن التقسيم يحصر المسائل ويجمعها وهو أسرع حفظًا.",
+    "شرع الله الحدودَ؛ لردع الجناة، ولحماية المجتمع ووقايتِه من الجرائم.",
+    "تطبيق هذه الحدود هو من اختصاص ولي الأمر.",
+    "أسباب القتل أكثر من ثلاثة، ولكنها لا تخرج عنها، قال ابن العربي المالكي: ولا تخرج عن هذه الثلاثة بحال، فإنَّ مَن سَحَرَ أو سب نبيَّ الله كفر، فهو داخل في التارك لدينه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "これら三つの特性を行うことの禁止。そのうち一つを行った者は、殺害という刑罰に値する。それは不信仰によるもの、すなわちイスラームから背いた棄教者か、あるいは定められた刑罰（ハッド）によるもの、すなわち、既婚の姦淫者と故意の殺人者である。",
+    "名誉と、その清らかさを守る義務。",
+    "ムスリムを尊重する義務、そして彼の血が不可侵であること。",
+    "ムスリムの集団に従い、彼らから離れないことへの奨励。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の良さ。彼の言葉が、ときに分類の形で伝えられるのである。",
+    "なぜなら、分類は事柄を限定してまとめ、より早く覚えられるからである。",
+    "アッラーは定められた刑罰（ハッド）を定めた。",
+    "犯罪者を抑止し、社会を犯罪から守り、防ぐためである。",
+    "これらの刑罰の執行は、統治者の権限に属する。",
+    "殺害の原因は三つより多いが、それらはこの三つから外れない。マーリク派のイブン・アル＝アラビーは言った。いかなる場合もこの三つから外れない。魔術を行った者や、アッラーの預言者を罵った者は不信仰となり、自らの宗教を捨てる者に含まれるからである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ],
+   "text": [
+    "これら三つの特性を行うことの禁止。そのうち一つを行った者は、殺害という刑罰に値する。それは不信仰によるもの、すなわちイスラームから背いた棄教者か、あるいは定められた刑罰（ハッド）によるもの、すなわち、既婚の姦淫者と故意の殺人者である。",
+    "名誉と、その清らかさを守る義務。",
+    "ムスリムを尊重する義務、そして彼の血が不可侵であること。",
+    "ムスリムの集団に従い、彼らから離れないことへの奨励。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の良さ。彼の言葉が、ときに分類の形で伝えられるのである。 なぜなら、分類は事柄を限定してまとめ、より早く覚えられるからである。",
+    "アッラーは定められた刑罰（ハッド）を定めた。 犯罪者を抑止し、社会を犯罪から守り、防ぐためである。",
+    "これらの刑罰の執行は、統治者の権限に属する。",
+    "殺害の原因は三つより多いが、それらはこの三つから外れない。マーリク派のイブン・アル＝アラビーは言った。いかなる場合もこの三つから外れない。魔術を行った者や、アッラーの預言者を罵った者は不信仰となり、自らの宗教を捨てる者に含まれるからである。"
+   ],
+   "backSentences": [
+    "The prohibition of doing these three traits. Whoever does one of them deserves the punishment of killing, either for disbelief, namely the apostate who turned away from Islam, or by a fixed punishment (hadd), namely the married fornicator and the deliberate killer.",
+    "The duty of guarding honor and its purity.",
+    "The duty of respecting the Muslim, and that his blood is inviolable.",
+    "Encouragement to adhere to the group of Muslims and not to separate from them.",
+    "The goodness of the Prophet's (blessings and peace of Allah be upon him) teaching, in that his speech sometimes comes in the form of division.",
+    "Because division limits and gathers the matters, and is quicker to memorize.",
+    "Allah legislated the fixed punishments (hadd).",
+    "In order to deter criminals and to protect and shield society from crimes.",
+    "Carrying out these punishments belongs to the authority of the ruler.",
+    "The causes of killing are more than three, but they do not go beyond these three. Ibn al-Arabi the Maliki said: in no case do they go beyond these three. Whoever practices magic or insults the Prophet of Allah disbelieves, and is included among the one who abandons his religion."
+   ],
+   "backTranslation": "The prohibition of doing these three traits. Whoever does one of them deserves the punishment of killing, either for disbelief, namely the apostate who turned away from Islam, or by a fixed punishment (hadd), namely the married fornicator and the deliberate killer. The duty of guarding honor and its purity. The duty of respecting the Muslim, and that his blood is inviolable. Encouragement to adhere to the group of Muslims and not to separate from them. The goodness of the Prophet's (blessings and peace of Allah be upon him) teaching, in that his speech sometimes comes in the form of division. Because division limits and gathers the matters, and is quicker to memorize. Allah legislated the fixed punishments (hadd). In order to deter criminals and to protect and shield society from crimes. Carrying out these punishments belongs to the authority of the ruler. The causes of killing are more than three, but they do not go beyond these three. Ibn al-Arabi the Maliki said: in no case do they go beyond these three. Whoever practices magic or insults the Prophet of Allah disbelieves, and is included among the one who abandons his religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65255:sharh",
+   "hadith": "65255",
+   "field": "sharh",
+   "ar": "بين النبي صلى الله عليه وسلم: أن من كمال محاسن إسلام المسلم وتمام إيمانه، ابتعاده عما لا يعنيه ولا يخصه ولا يهمه وما لا يفيده من الأقوال والأفعال، أو مما لا يعنيه من أمور الدين والدنيا، فالاشتغال بما ليس للإنسان ربما شغله عما يعنيه، أو أداه إلى ما يلزمه اجتنابه؛ فإن الإنسان مسؤول عن أعماله يوم القيامة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65255",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、ムスリムのイスラームの美点の完成と信仰の成就とは、«ما لا يعنيه»、つまり自分に特に関わらず、自分にとって重要でなく、益とならない言葉や行いから遠ざかること、あるいは宗教と現世の事柄のうち自分に関わらないものから遠ざかることである、と明らかにした。人にとって関わりのないことに従事すれば、関わりのあることから気をそらすこともあれば、避けねばならないことへ導くこともある。",
+    "人は審判の日に自らの行いについて問われるからである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、ムスリムのイスラームの美点の完成と信仰の成就とは、«ما لا يعنيه»、つまり自分に特に関わらず、自分にとって重要でなく、益とならない言葉や行いから遠ざかること、あるいは宗教と現世の事柄のうち自分に関わらないものから遠ざかることである、と明らかにした。人にとって関わりのないことに従事すれば、関わりのあることから気をそらすこともあれば、避けねばならないことへ導くこともある。 人は審判の日に自らの行いについて問われるからである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that the perfection of the beauties of a Muslim's Islam and the completion of his faith is to keep away from «ما لا يعنيه», that is, words and deeds that do not specially concern him, are not important to him, and do not benefit him, or from matters of religion and this world that do not concern him. Engaging in what does not concern a person may distract him from what concerns him, and may lead him to what he must avoid.",
+    "Because a person is questioned about his deeds on the Day of Judgment."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that the perfection of the beauties of a Muslim's Islam and the completion of his faith is to keep away from «ما لا يعنيه», that is, words and deeds that do not specially concern him, are not important to him, and do not benefit him, or from matters of religion and this world that do not concern him. Engaging in what does not concern a person may distract him from what concerns him, and may lead him to what he must avoid. Because a person is questioned about his deeds on the Day of Judgment.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.muslim",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما لا يعنيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "ما لا يعنيه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65255:benefits",
+   "hadith": "65255",
+   "field": "benefits",
+   "ar": [
+    "الناس يتفاوتون في الإسلام، وأنه يزداد حسنًا ببعض الأعمال.",
+    "ترك اللغو والفضول من الأقول والأفعال دليل على كمال إسلام المرء.",
+    "الحث على الاشتغال فيما يعني المرءَ من شؤون دِينه ودنياه، فإذا كان مِن حُسن إسلام المرء تركه ما لا يعنيه، فمِن حُسنه إذًا اشتغالُه فيما يعنيه.",
+    "قال ابن القيم رحمه الله : وقد جمع النبي صلى الله عليه وسلم الورع كله في كلمة واحدة، فقال: «من حسن إسلام المرء: تركُه ما لا يعنيه»، فهذا يعم الترك لما لا يعني: من الكلام، والنظر، والاستماع، والبطش، والمشي، والفكر، وسائر الحركات الظاهرة والباطنة، فهذه كلمة شافية في الورع.",
+    "قال ابن رجب: هذا الحديث أصل من أصول الأدب.",
+    "الحث على طلب العلم؛ لأن به بعرف الإنسان ما يعنيه مما لا يعنيه.",
+    "الأمر بالمعروف والنهي عن المنكر والنصيحة مما تعني الإنسان؛ لأنه مأمور بها.",
+    "يدخل في عموم معنى الحديث: الابتعاد عما لا يعني مما حرم الله عزوجل وما كرهه النبي صلى الله عليه وسلم، وكذلك ما لا يحتاج إليه من أمور أخروية كحقائق الغيب وتفاصيل الحكم في الخلق والأمر، ومنها السؤال والبحث عن مسائل مقدرة ومفترضة لم تقع، أو لا تكاد تقع، أو لا يتصور وقوعها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65255",
+   "sentences": [
+    "人々はイスラームにおいて差があり、いくつかの行いによってイスラームはより美しくなる。",
+    "言葉や行いのうちの無益なことや余計なことを捨てることは、その者のイスラームの完成の証である。",
+    "宗教と現世の事柄のうち、自分に関わることに従事するよう促すこと。もし «مِن حُسن إسلام المرء تركه ما لا يعنيه» であるなら、自分に関わることに従事することもまた、その美しさの一つである。",
+    "イブヌ・アル＝カイイムは言った（アッラーの慈悲あれ）。預言者（アッラーからの祝福と平安あれ）は、慎み（ワラア）のすべてを一つの言葉にまとめ、«من حسن إسلام المرء: تركُه ما لا يعنيه» と言った。これは、言葉、視線、聞くこと、掴むこと、歩くこと、思考、そしてその他の外面的・内面的なあらゆる動きのうち、関わりのないものを捨てることを含んでいる。これは慎みについて十分な言葉である。",
+    "イブン・ラジャブは言った。このハディースは、礼節（アダブ）の基礎の一つである。",
+    "知識を求めるよう促すこと。",
+    "なぜなら、それによって人は、自分に関わることと関わらないことを知るからである。",
+    "善の勧めと悪の禁止、そして助言は、人に関わることに含まれる。",
+    "なぜなら、彼はそれらを命じられているからである。",
+    "このハディースの意味の一般性には、アッラー（偉大にして荘厳なる）が禁じたことや、預言者（アッラーからの祝福と平安あれ）が嫌ったもののうち、関わりのないものから遠ざかることが含まれる。同様に、来世に関する事柄のうち必要でないもの、たとえば幽玄界の実相や、創造と命令における英知の詳細なども含まれる。その中には、まだ起こっておらず、ほとんど起こらないか、起こりえないと考えられる、想定された問題について尋ね、調べることも含まれる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": [
+    "人々はイスラームにおいて差があり、いくつかの行いによってイスラームはより美しくなる。",
+    "言葉や行いのうちの無益なことや余計なことを捨てることは、その者のイスラームの完成の証である。",
+    "宗教と現世の事柄のうち、自分に関わることに従事するよう促すこと。もし «مِن حُسن إسلام المرء تركه ما لا يعنيه» であるなら、自分に関わることに従事することもまた、その美しさの一つである。",
+    "イブヌ・アル＝カイイムは言った（アッラーの慈悲あれ）。預言者（アッラーからの祝福と平安あれ）は、慎み（ワラア）のすべてを一つの言葉にまとめ、«من حسن إسلام المرء: تركُه ما لا يعنيه» と言った。これは、言葉、視線、聞くこと、掴むこと、歩くこと、思考、そしてその他の外面的・内面的なあらゆる動きのうち、関わりのないものを捨てることを含んでいる。これは慎みについて十分な言葉である。",
+    "イブン・ラジャブは言った。このハディースは、礼節（アダブ）の基礎の一つである。",
+    "知識を求めるよう促すこと。 なぜなら、それによって人は、自分に関わることと関わらないことを知るからである。",
+    "善の勧めと悪の禁止、そして助言は、人に関わることに含まれる。 なぜなら、彼はそれらを命じられているからである。",
+    "このハディースの意味の一般性には、アッラー（偉大にして荘厳なる）が禁じたことや、預言者（アッラーからの祝福と平安あれ）が嫌ったもののうち、関わりのないものから遠ざかることが含まれる。同様に、来世に関する事柄のうち必要でないもの、たとえば幽玄界の実相や、創造と命令における英知の詳細なども含まれる。その中には、まだ起こっておらず、ほとんど起こらないか、起こりえないと考えられる、想定された問題について尋ね、調べることも含まれる。"
+   ],
+   "backSentences": [
+    "People differ in Islam, and it becomes more beautiful by some deeds.",
+    "Leaving idle and superfluous words and deeds is a proof of the perfection of a person's Islam.",
+    "Encouragement to engage in what concerns a person of matters of his religion and his world. If «مِن حُسن إسلام المرء تركه ما لا يعنيه», then engaging in what concerns him is also one of its beauty.",
+    "Ibn al-Qayyim said (may Allah have mercy on him): the Prophet (blessings and peace of Allah be upon him) gathered all scrupulousness (wara) in one word, and said «من حسن إسلام المرء: تركُه ما لا يعنيه». This includes leaving what does not concern one of speech, sight, hearing, seizing, walking, thought, and all other outward and inward movements. This is a sufficient word on scrupulousness.",
+    "Ibn Rajab said: this hadith is one of the foundations of manners (adab).",
+    "Encouragement to seek knowledge.",
+    "Because by it a person knows what concerns him from what does not concern him.",
+    "Enjoining good, forbidding evil and advice are among what concerns a person.",
+    "Because he is commanded with them.",
+    "In the generality of the meaning of this hadith is included keeping away from what does not concern one of what Allah (great and majestic) forbade and what the Prophet (blessings and peace of Allah be upon him) disliked. Likewise what is not needed of matters of the Hereafter, such as the realities of the unseen and the details of wisdom in creation and command, are also included. Included among them is asking and researching about supposed issues that have not occurred, hardly occur, or are not conceivable to occur."
+   ],
+   "backTranslation": "People differ in Islam, and it becomes more beautiful by some deeds. Leaving idle and superfluous words and deeds is a proof of the perfection of a person's Islam. Encouragement to engage in what concerns a person of matters of his religion and his world. If «مِن حُسن إسلام المرء تركه ما لا يعنيه», then engaging in what concerns him is also one of its beauty. Ibn al-Qayyim said (may Allah have mercy on him): the Prophet (blessings and peace of Allah be upon him) gathered all scrupulousness (wara) in one word, and said «من حسن إسلام المرء: تركُه ما لا يعنيه». This includes leaving what does not concern one of speech, sight, hearing, seizing, walking, thought, and all other outward and inward movements. This is a sufficient word on scrupulousness. Ibn Rajab said: this hadith is one of the foundations of manners (adab). Encouragement to seek knowledge. Because by it a person knows what concerns him from what does not concern him. Enjoining good, forbidding evil and advice are among what concerns a person. Because he is commanded with them. In the generality of the meaning of this hadith is included keeping away from what does not concern one of what Allah (great and majestic) forbade and what the Prophet (blessings and peace of Allah be upon him) disliked. Likewise what is not needed of matters of the Hereafter, such as the realities of the unseen and the details of wisdom in creation and command, are also included. Included among them is asking and researching about supposed issues that have not occurred, hardly occur, or are not conceivable to occur.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "مِن حُسن إسلام المرء تركه ما لا يعنيه",
+    "من حسن إسلام المرء: تركُه ما لا يعنيه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": []
