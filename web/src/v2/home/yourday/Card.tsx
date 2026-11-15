@@ -1,13 +1,22 @@
 // The compact card of «يومك» (add-on 0072-add161 §2, board H2): ivory, a lazward seal with a gold ring, one title, one
 // line (and a quieter one), a calm arrow, and a small eight-point star in the corner. A section asks useCardView()
 // whether it is drawn compact; outside «يومك» (or expanded) it draws itself as it always did.
+// Add-on 0072-add177 §0 (Talal, 15 November 20:44): a card that opens in place is one line, its title and a short
+// glimpse of what it shows (glimpse.ts), and it is the card's header: a button with aria-expanded and the state said in
+// the reader's language («مطوي» / «موسّع»); a tap opens the card under it, a second folds it, the focus staying on it.
 import { createContext, useContext, type MouseEvent, type ReactNode } from 'react'
+import { useI18n } from '../../../i18n'
 import { IcChevron } from '../../daily/icons'
 import { openToday } from '../../daily/Screen'
+import { IcUp } from '../../daily/shortcuts/icons'
 import { navigate } from '../../../quran/route'
 import type { CardId } from './model'
+import { glimpse, glimpseRoom } from './glimpse'
+import { HOME_CARDS } from './strings'
 
-export type CardView = { id: CardId; compact: boolean; open: () => void; preview?: boolean }
+/** `open`: a tap on the compact card (opens it in place, or folds it when `expanded`); `expanded`: the header of a card
+ *  opened in place (its body drawn under it). */
+export type CardView = { id: CardId; compact: boolean; open: () => void; preview?: boolean; expanded?: boolean }
 export const CardViewCtx = createContext<CardView | null>(null)
 /** null: not inside «يومك»'s cards (the section draws itself as before). */
 export const useCardView = () => useContext(CardViewCtx)
@@ -37,10 +46,20 @@ type Props = {
   testId?: string
   /** A card with a link of its own inside (the weather's credit): an article, not a control. */
   still?: boolean
+  /** What a screen reader says in place of the line (the ayah's reference: the ayah's words are not read by the
+   *  machine voice, CLAUDE.md §11); the line is then hidden from it. */
+  lineSay?: string
+  /** The text whose first words are the line of a folded card that opens in place (glimpse.ts), as many as fit beside
+   *  the title on one line. */
+  glimpseOf?: string
 }
 
-export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily = true, large, testId, still }: Props) {
+export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily = true, large, testId, still, lineSay, glimpseOf }: Props) {
   const view = useCardView()
+  const { lang } = useI18n()
+  // A card that opens in place (not a link, not still): one line, the header of the card (add-on 0072-add177 §0).
+  if (!href && !still)
+    return <HeaderCard seal={seal} title={title} line={glimpseOf ? glimpse(glimpseOf, glimpseRoom(title)) : line} lineAr={lineAr} lineSay={lineSay} large={large} testId={testId} view={view} lang={lang} />
   const cls = `yd-kc${large ? ' is-large' : ''}`
   const body = (
     <>
@@ -76,22 +95,58 @@ export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily
         {body}
       </div>
     )
-  if (href) {
-    const go = (e: MouseEvent) => {
-      e.preventDefault()
-      if (view?.preview) return
-      if (daily) openToday(href)
-      else navigate(href)
-    }
-    return (
-      <a className={cls} href={href} onClick={go} data-testid={testId}>
-        {body}
-      </a>
-    )
+  const go = (e: MouseEvent) => {
+    e.preventDefault()
+    if (view?.preview || !href) return
+    if (daily) openToday(href)
+    else navigate(href)
   }
   return (
-    <button type="button" className={cls} aria-expanded="false" onClick={() => view?.open()} data-testid={testId}>
+    <a className={cls} href={href} onClick={go} data-testid={testId}>
       {body}
+    </a>
+  )
+}
+
+/** The comma before a word said to screen readers only: the Arabic one in a language written in Arabic letters. */
+const SAY_SEP = (lang: string) => (['ar', 'ur', 'fa', 'ps', 'ku'].includes(lang) ? '، ' : ', ')
+
+/** The one-line header of a card that opens in place: the title and the glimpse on one line (wrapping only when the
+ *  reader's text size needs it), the state for screen readers, and the arrow that turns. */
+function HeaderCard({ seal, title, line, lineAr, lineSay, large, testId, view, lang }: Pick<Props, 'seal' | 'title' | 'line' | 'lineAr' | 'lineSay' | 'large' | 'testId'> & { view: CardView | null; lang: string }) {
+  const H = HOME_CARDS[lang as keyof typeof HOME_CARDS] ?? HOME_CARDS.ar
+  const expanded = !!view?.expanded
+  return (
+    <button
+      type="button"
+      className={`yd-kc is-line${large ? ' is-large' : ''}`}
+      aria-expanded={expanded}
+      data-state={expanded ? 'open' : 'folded'}
+      onClick={() => view?.open()}
+      data-testid={testId}
+      data-yd-head=""
+    >
+      <span className="yd-seal" aria-hidden="true">
+        {seal}
+      </span>
+      <span className="yd-tx">
+        <span className="yd-k1">{title}</span>
+        {line != null && line !== '' && (
+          <span className={`yd-k2${lineAr ? ' is-ar' : ''}`} lang={lineAr ? 'ar' : undefined} dir={lineAr ? 'rtl' : undefined} aria-hidden={lineSay ? true : undefined}>
+            {line}
+          </span>
+        )}
+        {lineSay && <span className="sr-only">{`${SAY_SEP(lang)}${lineSay}`}</span>}
+        <span className="sr-only" data-testid="yd-state">
+          {`${SAY_SEP(lang)}${expanded ? H.unfolded : H.folded}`}
+        </span>
+      </span>
+      <span className="yd-go yd-turn" aria-hidden="true">
+        <IcUp />
+      </span>
+      <span className="yd-corner" aria-hidden="true">
+        <Star8 />
+      </span>
     </button>
   )
 }

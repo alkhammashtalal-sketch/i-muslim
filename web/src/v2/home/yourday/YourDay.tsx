@@ -4,6 +4,9 @@
 //   exactly as before, in a frame with no box of its own (display: contents), so a reader who never arranges sees the
 //   same page. A compact card is the ivory card of Card.tsx; a tap opens it in place (180 ms, none with reduced
 //   motion), or opens its page for a tool card. A long press on any card opens its small sheet (H6).
+//   Add-on 0072-add177 §0 (Talal, 15 November 20:44): every card compact by default (model.ts); the compact line stays
+//   as the opened card's header (aria-expanded, «مطوي / موسّع»), the card drawn under it, a second tap folds it, and
+//   the focus never leaves the header.
 // - YourDayFoot: «+ أضف كرتًا» at the end of the home page, the one thing a reader who never arranges sees added; its
 //   sheet lists the hidden cards, each with its preview, and «رتّب يومك». Also the long press's sheet and the
 //   announcements for screen readers.
@@ -17,7 +20,7 @@ import { IcPlus } from '../../daily/icons'
 import { NameOfDay } from '../../daily/names/NameOfDay'
 import { RamadanCard } from '../../daily/ramadan/RamadanCard'
 import { SalafCard } from '../../daily/salaf/SalafCard'
-import { IcGrip, IcUp } from '../../daily/shortcuts/icons'
+import { IcGrip } from '../../daily/shortcuts/icons'
 import { shortcutsLook, ShortcutsSlot } from '../../daily/shortcuts/Shortcuts'
 import { AyahOfDay, HadithOfDay } from '../DayCard'
 import { CardViewCtx, type CardView } from './Card'
@@ -158,37 +161,23 @@ function useHold(id: CardId) {
 }
 
 function Frame({ entry }: { entry: Entry & { id: CardId } }) {
-  const { lang } = useI18n()
-  const H = HOME_CARDS[lang]
   const id = entry.id
   const [opened, setOpened] = useState(false)
-  const foldRef = useRef<HTMLButtonElement>(null)
-  const frameRef = useRef<HTMLDivElement>(null)
-  const inPlace = entry.size === 'compact' && opened && !TOOL_CARDS.includes(id)
-  useEffect(() => {
-    if (inPlace) foldRef.current?.focus({ preventScroll: true })
-  }, [inPlace])
-  const view = useMemo<CardView>(() => ({ id, compact: entry.size === 'compact' && !opened, open: () => setOpened(true) }), [id, entry.size, opened])
+  const compact = entry.size === 'compact'
+  // A compact card opens in place under its own line, which stays as its header (add-on 0072-add177 §0): a tool card
+  // opens its page instead (its compact card is a link), so it is never opened here.
+  const inPlace = compact && opened && !TOOL_CARDS.includes(id)
+  const head = useMemo<CardView>(() => ({ id, compact, open: () => setOpened((o) => !o), expanded: inPlace }), [id, compact, inPlace])
+  const full = useMemo<CardView>(() => ({ id, compact: false, open: () => undefined }), [id])
   const hold = useHold(id)
-  const body = <CardViewCtx.Provider value={view}>{renderCard(id)}</CardViewCtx.Provider>
-  const fold = () => {
-    setOpened(false)
-    requestAnimationFrame(() => frameRef.current?.querySelector<HTMLElement>('.yd-kc')?.focus())
-  }
-  if (inPlace)
-    return (
-      <div ref={frameRef} className="yd-frame yd-opened" data-card={id} data-size={entry.size} data-open="" {...hold}>
-        <div className="yd-fold-row">
-          <button ref={foldRef} type="button" className="yd-fold" aria-expanded="true" aria-label={fill(H.fold, { name: cardName(id, lang) })} onClick={fold}>
-            <IcUp />
-          </button>
-        </div>
-        {body}
-      </div>
-    )
   return (
-    <div ref={frameRef} className="yd-frame" data-card={id} data-size={entry.size} {...hold}>
-      {body}
+    <div className={`yd-frame${compact ? ' is-compact' : ''}${inPlace ? ' yd-opened' : ''}`} data-card={id} data-size={entry.size} data-open={inPlace ? '' : undefined} {...hold}>
+      <CardViewCtx.Provider value={head}>{renderCard(id)}</CardViewCtx.Provider>
+      {inPlace && (
+        <div className="yd-body" data-testid="yd-body">
+          <CardViewCtx.Provider value={full}>{renderCard(id)}</CardViewCtx.Provider>
+        </div>
+      )}
     </div>
   )
 }

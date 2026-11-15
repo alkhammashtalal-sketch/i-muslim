@@ -3,9 +3,12 @@
 //
 // - Every section of «يومك» under the locked first screen is a card, in one order kept on this device and in iCloud
 //   (storage/cloud.ts): shown or hidden, compact or expanded.
-// - The default is the page as it was: the cards that were there, in their order, expanded; the six new cards hidden
-//   and compact; «وِردي اليوم» first after the date card (add-on 0072-add154 §5), shown only with a plan. A reader who
-//   never arranges has nothing stored: the key is removed whenever the layout equals the default.
+// - The default: the cards that were there, in their order, shown; the six new cards hidden; «وِردي اليوم» first after
+//   the date card (add-on 0072-add154 §5), shown only with a plan. Every card compact (Talal's decision of 15 November
+//   20:44, add-on 0072-add177 §0: «كل كروت يومك مختصرة», for new readers and existing ones alike): a layout stored by an
+//   earlier build (no `v`, or `v` below LAYOUT_VERSION) comes back with every card compact, once; after that the
+//   reader's own «وسّع الكل» or «اجعله موسّعًا» is kept. A reader who never arranges has nothing stored: the key is
+//   removed whenever the layout equals the default.
 // - The quick-access grid is one card; the tiles inside keep their own order (shortcuts/model.ts) and hide here.
 // - A stored layout from a later build may name cards this build does not know: they are kept as they are (in their
 //   place, written back on save) and never drawn. A card this build adds that the stored layout lacks goes in at its
@@ -32,7 +35,8 @@ export type CardId = (typeof CARD_IDS)[number]
 export type Size = 'compact' | 'expanded'
 export const isCardId = (x: unknown): x is CardId => (CARD_IDS as readonly unknown[]).includes(x)
 
-/** The cards that were on the page before (shown and expanded by default) and the new ones (hidden and compact). */
+/** The cards that were on the page before (shown by default) and the new ones (hidden). Every card is compact by
+ *  default (add-on 0072-add177 §0). */
 export const NEW_CARDS: readonly CardId[] = ['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
 /** Cards that open their own page on a tap (a tap on the others opens them in place). */
 export const TOOL_CARDS: readonly CardId[] = ['mawaqif', 'ramadan', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla']
@@ -40,13 +44,13 @@ export const TOOL_CARDS: readonly CardId[] = ['mawaqif', 'ramadan', 'nextPrayer'
 const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
   // «وِردي اليوم» shows only with a plan (the card itself says whether there is one): «on» here is the reader's switch.
   wird: { on: true, size: 'compact' },
-  shortcuts: { on: true, size: 'expanded' },
-  ayah: { on: true, size: 'expanded' },
-  hadith: { on: true, size: 'expanded' },
-  mawaqif: { on: true, size: 'expanded' },
-  ramadan: { on: true, size: 'expanded' },
-  name: { on: true, size: 'expanded' },
-  salaf: { on: true, size: 'expanded' },
+  shortcuts: { on: true, size: 'compact' },
+  ayah: { on: true, size: 'compact' },
+  hadith: { on: true, size: 'compact' },
+  mawaqif: { on: true, size: 'compact' },
+  ramadan: { on: true, size: 'compact' },
+  name: { on: true, size: 'compact' },
+  salaf: { on: true, size: 'compact' },
   nextPrayer: { on: false, size: 'compact' },
   prayerLesson: { on: false, size: 'compact' },
   wuduLesson: { on: false, size: 'compact' },
@@ -57,11 +61,14 @@ const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
 
 /** One card's place: `id` is a string, so that a later build's card survives here. */
 export type Entry = { id: string; on: boolean; size: Size }
-export type Layout = { cards: Entry[]; tilesOff: string[] }
+/** `v`: the layout's version. 2 since add-on 0072-add177 §0 (every card compact by default); a stored layout without it
+ *  is an earlier build's, whose sizes give way to compact once. */
+export type Layout = { cards: Entry[]; tilesOff: string[]; v: number }
 
 export const LAYOUT_KEY = 'muslim.home.cards.v1'
+export const LAYOUT_VERSION = 2
 
-export const defaultLayout = (): Layout => ({ cards: CARD_IDS.map((id) => ({ id, ...DEFAULTS[id] })), tilesOff: [] })
+export const defaultLayout = (): Layout => ({ cards: CARD_IDS.map((id) => ({ id, ...DEFAULTS[id] })), tilesOff: [], v: LAYOUT_VERSION })
 
 const isSize = (x: unknown): x is Size => x === 'compact' || x === 'expanded'
 const ID = /^[A-Za-z][A-Za-z0-9_-]{0,39}$/
@@ -70,6 +77,8 @@ const ID = /^[A-Za-z][A-Za-z0-9_-]{0,39}$/
  *  default place (after the nearest default neighbour before them that is present; else first). */
 export function normalizeLayout(raw: unknown): Layout {
   const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? (raw as Record<string, unknown>) : {}
+  // an earlier build's layout (add-on 0072-add177 §0): its order, switches and tiles kept, every card compact
+  const earlier = !(typeof o.v === 'number' && o.v >= LAYOUT_VERSION)
   const seen = new Set<string>()
   const cards: Entry[] = []
   if (Array.isArray(o.cards))
@@ -79,7 +88,7 @@ export function normalizeLayout(raw: unknown): Layout {
       if (typeof id !== 'string' || !ID.test(id) || seen.has(id)) continue
       seen.add(id)
       const d = isCardId(id) ? DEFAULTS[id] : { on: false, size: 'compact' as Size }
-      cards.push({ id, on: typeof e!.on === 'boolean' ? e!.on : d.on, size: isSize(e!.size) ? e!.size : d.size })
+      cards.push({ id, on: typeof e!.on === 'boolean' ? e!.on : d.on, size: !earlier && isSize(e!.size) ? e!.size : d.size })
     }
   CARD_IDS.forEach((id, k) => {
     if (seen.has(id)) return
@@ -91,7 +100,7 @@ export function normalizeLayout(raw: unknown): Layout {
     seen.add(id)
   })
   const tilesOff = Array.isArray(o.tilesOff) ? [...new Set(o.tilesOff.filter((t): t is string => typeof t === 'string' && ID.test(t)))] : []
-  return { cards, tilesOff }
+  return { cards, tilesOff, v: LAYOUT_VERSION }
 }
 
 export const sameLayout = (a: Layout, b: Layout) => JSON.stringify(a) === JSON.stringify(b)
@@ -143,7 +152,7 @@ export const setTile = (l: Layout, tile: string, on: boolean): Layout => ({
  *  later build's cards are kept (at the end), so that this build does not erase what that one stored. */
 export function resetLayout(l: Layout): Layout {
   const d = defaultLayout()
-  return { cards: [...d.cards, ...l.cards.filter((c) => !isCardId(c.id))], tilesOff: [] }
+  return { cards: [...d.cards, ...l.cards.filter((c) => !isCardId(c.id))], tilesOff: [], v: LAYOUT_VERSION }
 }
 
 /** The layout kept on this device; the default when there is none, or storage is missing or refuses. */
