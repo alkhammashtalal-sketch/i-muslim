@@ -3017,5 +3017,34 @@
   "line.arafah": "Amanhã é o dia de Arafah, segundo o calendário",
   "line.tasua": "Amanhã é Tasu’a, o nono de Muharram, segundo o calendário",
   "line.ashura": "Amanhã é Ashura, o décimo de Muharram, segundo o calendário"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Nossa promessa",
+  "ads": "Sem anúncios.",
+  "tracking": "Sem rastreamento: sem conta e sem nenhuma biblioteca de análise ou rastreamento no aplicativo.",
+  "paid": "Sem pacotes pagos: todo recitador e todo tafsir são gratuitos, sem compras no aplicativo.",
+  "device": "Seus marcadores, notas e progresso ficam no seu dispositivo e não chegam ao nosso servidor.",
+  "limit": "Para o limite de uso diário, nosso servidor cria, a partir do endereço do seu dispositivo, um código que muda todo dia e é apagado depois de uma semana; o endereço em si não é guardado.",
+  "crash": "O aplicativo não envia relatórios de falhas. É o sistema do seu celular que os envia à Apple ou ao Google, se você permitiu isso nas configurações dele."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Apagar minha atividade",
+  "hint": "Apaga o que o aplicativo guardou da sua atividade neste dispositivo.",
+  "button": "Apagar minha atividade",
+  "confirmTitle": "Será apagado deste dispositivo:",
+  "items.0": "Marcadores, notas e seu último ponto de leitura",
+  "items.1": "Sua porção diária, a khatma, o plano de memorização e suas revisões",
+  "items.2": "Seu progresso nas lições, as metas, as orações marcadas, o tasbih, os adhkar e os dias de jejum a repor",
+  "items.3": "A organização de «Seu dia» e seu estado hoje",
+  "items.4": "Suas configurações e alertas, que voltam a como eram no início",
+  "icloud": "E da sua cópia no iCloud, então pode ser apagado também dos seus outros dispositivos que a usam.",
+  "withLangPlace": "Apagar também o idioma e a cidade",
+  "keptLangPlace": "O idioma e a cidade ficam, a menos que você os escolha.",
+  "keptDownloads": "As recitações e os mushafs baixados ficam.",
+  "noUndo": "O que é apagado não pode ser recuperado, a não ser de um backup que você salvou antes.",
+  "confirmYes": "Apagar",
+  "cancel": "Cancelar",
+  "failed": "Não foi possível concluir a exclusão agora. Tente de novo.",
+  "later": "Não foi possível carregar seus dados nesta abertura, então apagar fica disponível quando você abrir o aplicativo de novo."
  }
 }

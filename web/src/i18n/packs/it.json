@@ -3008,5 +3008,34 @@
   "line.arafah": "Domani è il giorno di Arafah, secondo il calendario",
   "line.tasua": "Domani è Tasu’a, il nove di Muharram, secondo il calendario",
   "line.ashura": "Domani è Ashura, il dieci di Muharram, secondo il calendario"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "La nostra promessa",
+  "ads": "Nessuna pubblicità.",
+  "tracking": "Nessun tracciamento: nessun account e nessuna libreria di analisi o tracciamento nell’app.",
+  "paid": "Nessun pacchetto a pagamento: ogni recitatore e ogni tafsir sono gratuiti, senza acquisti in-app.",
+  "device": "I tuoi segnalibri, le note e i progressi restano sul tuo dispositivo e non arrivano al nostro server.",
+  "limit": "Per il limite d’uso giornaliero, il nostro server ricava dall’indirizzo del tuo dispositivo un codice che cambia ogni giorno e viene cancellato dopo una settimana; l’indirizzo stesso non viene conservato.",
+  "crash": "L’app non invia segnalazioni di arresto anomalo. È il sistema del tuo telefono a inviarle ad Apple o a Google, se lo hai permesso nelle sue impostazioni."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Elimina la mia attività",
+  "hint": "Cancella ciò che l’app ha conservato della tua attività su questo dispositivo.",
+  "button": "Elimina la mia attività",
+  "confirmTitle": "Da questo dispositivo verrà cancellato:",
+  "items.0": "Segnalibri, note e l’ultimo punto di lettura",
+  "items.1": "La porzione quotidiana, la khatma, il piano di memorizzazione e i suoi ripassi",
+  "items.2": "I progressi nelle lezioni, gli obiettivi, le preghiere segnate, il tasbih, gli adhkar e i giorni di digiuno da recuperare",
+  "items.3": "La disposizione di «La tua giornata» e il tuo stato di oggi",
+  "items.4": "Le tue impostazioni e i promemoria, che tornano come all’inizio",
+  "icloud": "E dalla tua copia in iCloud, quindi può essere cancellato anche dagli altri dispositivi che la usano.",
+  "withLangPlace": "Cancella anche la lingua e la città",
+  "keptLangPlace": "La lingua e la città restano, a meno che tu non le scelga.",
+  "keptDownloads": "Le recitazioni e i mushaf scaricati restano.",
+  "noUndo": "Ciò che viene cancellato non si può recuperare, se non da un backup salvato prima.",
+  "confirmYes": "Cancella",
+  "cancel": "Annulla",
+  "failed": "Non è stato possibile completare la cancellazione ora. Riprova.",
+  "later": "Non è stato possibile caricare i tuoi dati in questo avvio, quindi la cancellazione sarà disponibile quando riaprirai l’app."
  }
 }

@@ -2957,5 +2957,34 @@
   "line.arafah": "Theo lịch, ngày mai là Ngày Arafah",
   "line.tasua": "Theo lịch, ngày mai là Tasu’a, ngày chín tháng Muharram",
   "line.ashura": "Theo lịch, ngày mai là Ashura, ngày mười tháng Muharram"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Lời hứa của chúng tôi",
+  "ads": "Không quảng cáo.",
+  "tracking": "Không theo dõi: không tài khoản, và không có thư viện phân tích hay theo dõi nào trong ứng dụng.",
+  "paid": "Không có gói trả phí: mọi Qari và mọi Tafsir đều miễn phí, không có mua hàng trong ứng dụng.",
+  "device": "Dấu trang, ghi chú và tiến độ của bạn được giữ trên thiết bị của bạn và không đến máy chủ của chúng tôi.",
+  "limit": "Để giới hạn mức dùng mỗi ngày, máy chủ của chúng tôi tạo từ địa chỉ thiết bị của bạn một mã đổi mỗi ngày và bị xóa sau một tuần; bản thân địa chỉ không được lưu.",
+  "crash": "Ứng dụng không gửi báo cáo sự cố. Hệ thống điện thoại của bạn gửi chúng cho Apple hoặc Google nếu bạn đã cho phép trong phần cài đặt."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Xóa hoạt động của tôi",
+  "hint": "Xóa những gì ứng dụng đã lưu về hoạt động của bạn trên thiết bị này.",
+  "button": "Xóa hoạt động của tôi",
+  "confirmTitle": "Sẽ bị xóa khỏi thiết bị này:",
+  "items.0": "Dấu trang, ghi chú và chỗ đọc gần nhất",
+  "items.1": "Wird hằng ngày, khatma, kế hoạch học thuộc và các lần ôn",
+  "items.2": "Tiến độ trong các bài học, mục tiêu, các lần Salah đã đánh dấu, tasbih, adhkar và số ngày nhịn chay cần bù",
+  "items.3": "Cách sắp xếp «Ngày của bạn» và tình trạng hôm nay của bạn",
+  "items.4": "Cài đặt và nhắc nhở của bạn, trở về như ban đầu",
+  "icloud": "Và khỏi bản sao của bạn trong iCloud, nên có thể cũng bị xóa trên các thiết bị khác của bạn dùng nó.",
+  "withLangPlace": "Xóa cả ngôn ngữ và thành phố",
+  "keptLangPlace": "Ngôn ngữ và thành phố được giữ lại trừ khi bạn chọn.",
+  "keptDownloads": "Các bài đọc và Mushaf đã tải xuống được giữ lại.",
+  "noUndo": "Những gì đã xóa không thể khôi phục, trừ khi từ bản sao lưu bạn đã lưu trước đó.",
+  "confirmYes": "Xóa",
+  "cancel": "Hủy",
+  "failed": "Chưa thể hoàn tất việc xóa lúc này. Vui lòng thử lại.",
+  "later": "Không thể tải dữ liệu của bạn trong lần mở này, nên bạn có thể xóa khi mở lại ứng dụng."
  }
 }

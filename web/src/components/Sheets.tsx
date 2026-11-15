@@ -10,6 +10,8 @@ import { AppIconSettings } from '../native/AppIconSettings'
 import { LookSettings } from '../v2/home/sky/LookSettings'
 import { homeLookOf, qiblaOf } from '../v2/home/sky/look'
 import { BackupSettings } from '../storage/BackupSettings'
+import { EraseSettings } from '../storage/EraseSettings'
+import { OurPromise } from '../trust/OurPromise'
 import { FajrAlarmSettings } from '../native/FajrAlarmSettings'
 import type { FontSize, Settings } from '../settings'
 import { IconCheck, IconPlusSquare, IconShareIos } from './Icons'
@@ -161,6 +163,9 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
       {/* «بياناتك» (add-on 0072-add25 §5): a backup file of what the app keeps on this device, and restoring one. */}
       {isNative() && <BackupSettings lang={lang} />}
 
+      {/* «احذف نشاطي» (add-on 0072-add174 §1, idea #12): erases what the app keeps on this device, after a confirmation. */}
+      {isNative() && <EraseSettings lang={lang} />}
+
       {/* «القراءة»: the middle step is the phone's own Text Size on the iPhone, 100%–200% (src/text-size.ts, reply 0047
           §3); «صغير» and «كبير» are fixed steps. Sizes are rem throughout (c21). */}
       <section className="v2-set-section" aria-labelledby="set-reading">
@@ -244,6 +249,9 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
           </div>
         </section>
       )}
+
+      {/* «وعدنا» (add-on 0072-add174 §1, idea #1): each line literally true (trust/promise-strings.ts). */}
+      <OurPromise lang={lang} place="settings" />
 
       <div className="actions">
         {/* «المصادر والشكر» (reply 0033 §أ3): its own page, at /sources. */}

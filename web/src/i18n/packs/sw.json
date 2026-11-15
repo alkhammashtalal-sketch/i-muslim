@@ -2909,5 +2909,34 @@
   "line.arafah": "Kesho ni Siku ya Arafa, kwa kalenda",
   "line.tasua": "Kesho ni Tasua, tarehe tisa Muharram, kwa kalenda",
   "line.ashura": "Kesho ni Ashura, tarehe kumi Muharram, kwa kalenda"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Ahadi yetu",
+  "ads": "Hakuna matangazo.",
+  "tracking": "Hakuna ufuatiliaji: hakuna akaunti, na hakuna maktaba ya uchanganuzi au ufuatiliaji ndani ya programu.",
+  "paid": "Hakuna vifurushi vya kulipia: kila msomaji na kila tafsiri ni bure, bila ununuzi ndani ya programu.",
+  "device": "Alamisho, maelezo na maendeleo yako huhifadhiwa kwenye kifaa chako na hayafiki kwenye seva yetu.",
+  "limit": "Kwa kikomo cha matumizi ya kila siku, seva yetu hutengeneza kutoka anwani ya kifaa chako msimbo unaobadilika kila siku na kufutwa baada ya wiki moja; anwani yenyewe haihifadhiwi.",
+  "crash": "Programu haitumi ripoti za hitilafu. Mfumo wa simu yako ndio huzituma kwa Apple au Google ikiwa uliruhusu hilo katika mipangilio yake."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Futa shughuli zangu",
+  "hint": "Hufuta kile ambacho programu imehifadhi kuhusu shughuli zako kwenye kifaa hiki.",
+  "button": "Futa shughuli zangu",
+  "confirmTitle": "Haya yatafutwa kwenye kifaa hiki:",
+  "items.0": "Alamisho, maelezo na mahali pa mwisho pa kusoma",
+  "items.1": "Wirdi ya kila siku, khitma, mpango wa kuhifadhi na marudio yake",
+  "items.2": "Maendeleo katika masomo, malengo, swala zilizowekwa alama, tasbihi, adhkari na siku za kulipa saumu",
+  "items.3": "Mpangilio wa «Siku yako» na hali yako ya leo",
+  "items.4": "Mipangilio na vikumbusho vyako, vitarudi kama mwanzo",
+  "icloud": "Na kutoka nakala yako katika iCloud, hivyo huenda yakafutwa pia kwenye vifaa vyako vingine vinavyoitumia.",
+  "withLangPlace": "Futa pia lugha na mji",
+  "keptLangPlace": "Lugha na mji vitabaki usipovichagua.",
+  "keptDownloads": "Visomo na misahafu iliyopakuliwa itabaki.",
+  "noUndo": "Kilichofutwa hakiwezi kurejeshwa, isipokuwa kutoka nakala rudufu uliyohifadhi awali.",
+  "confirmYes": "Futa",
+  "cancel": "Ghairi",
+  "failed": "Kufuta hakukuweza kukamilika sasa. Tafadhali jaribu tena.",
+  "later": "Data yako haikuweza kupakiwa katika uzinduzi huu, hivyo kufuta kunawezekana utakapofungua programu tena."
  }
 }

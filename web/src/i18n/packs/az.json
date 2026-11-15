@@ -2879,5 +2879,34 @@
   "line.arafah": "Təqvimə görə sabah Ərəfə günüdür",
   "line.tasua": "Təqvimə görə sabah Tasua, Məhərrəmin doqquzudur",
   "line.ashura": "Təqvimə görə sabah Aşura, Məhərrəmin onudur"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Vədimiz",
+  "ads": "Reklam yoxdur.",
+  "tracking": "İzləmə yoxdur: hesab yoxdur, tətbiqdə analitika və ya izləmə kitabxanası yoxdur.",
+  "paid": "Ödənişli paket yoxdur: hər qari və hər təfsir pulsuzdur, tətbiqdaxili alış yoxdur.",
+  "device": "Əlfəcinləriniz, qeydləriniz və irəliləyişiniz cihazınızda saxlanılır və serverimizə çatmır.",
+  "limit": "Gündəlik istifadə limiti üçün serverimiz cihazınızın ünvanından hər gün dəyişən və bir həftə sonra silinən bir kod düzəldir; ünvanın özü saxlanılmır.",
+  "crash": "Tətbiq qəza hesabatı göndərmir. Telefonunuzun ayarlarında icazə vermisinizsə, telefonunuzun sistemi onları Apple və ya Google-a göndərir."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Fəaliyyətimi sil",
+  "hint": "Tətbiqin bu cihazda saxladığı fəaliyyətinizi silir.",
+  "button": "Fəaliyyətimi sil",
+  "confirmTitle": "Bu cihazdan silinəcək:",
+  "items.0": "Əlfəcinlər, qeydlər və son oxu yeri",
+  "items.1": "Gündəlik vird, xətm, hifz planı və təkrarları",
+  "items.2": "Dərslərdəki irəliləyiş, hədəflər, qeyd olunan namazlar, təsbeh, zikrlər və qəza orucları",
+  "items.3": "«Gününüz» düzümü və bu günkü vəziyyətiniz",
+  "items.4": "Ayarlarınız və bildirişləriniz, ilk halına qayıdır",
+  "icloud": "Həm də iCloud-dakı nüsxənizdən; ona görə onu istifadə edən digər cihazlarınızdan da silinə bilər.",
+  "withLangPlace": "Dili və şəhəri də sil",
+  "keptLangPlace": "Siz seçməsəniz, dil və şəhər qalır.",
+  "keptDownloads": "Yüklənmiş tilavətlər və mushaflar qalır.",
+  "noUndo": "Silinən geri qaytarıla bilməz, yalnız əvvəl saxladığınız ehtiyat nüsxədən qaytarıla bilər.",
+  "confirmYes": "Sil",
+  "cancel": "Ləğv et",
+  "failed": "Silmə indi tamamlana bilmədi. Yenidən cəhd edin.",
+  "later": "Məlumatlarınız bu açılışda yüklənə bilmədi, ona görə silmə tətbiqi yenidən açanda mümkün olacaq."
  }
 }

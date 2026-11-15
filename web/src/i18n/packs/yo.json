@@ -2932,5 +2932,34 @@
   "line.arafah": "Ọla ni Ọjọ Arafah, gẹgẹ bi kalẹnda",
   "line.tasua": "Ọla ni Tasu’a, ọjọ kẹsan Muharram, gẹgẹ bi kalẹnda",
   "line.ashura": "Ọla ni Ashura, ọjọ kẹwaa Muharram, gẹgẹ bi kalẹnda"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Ileri wa",
+  "ads": "Ko si ipolowo.",
+  "tracking": "Ko si itopinpin: ko si akanti, ko si si ile-ikawe itupale tabi itopinpin kankan ninu app naa.",
+  "paid": "Ko si apo ti a n sanwo fun: gbogbo oluka ati gbogbo tafsiri jẹ ọfẹ, ko si rira ninu app naa.",
+  "device": "Awọn ami-iwe, akọsilẹ ati ilọsiwaju yin wa lori ẹrọ yin, wọn ko si de ọdọ olupin wa.",
+  "limit": "Fun opin lilo ojoojumọ, olupin wa n ṣe koodu kan lati adirẹsi ẹrọ yin ti o n yipada lojoojumọ ti a si n pa a rẹ lẹyin ọsẹ kan; a ko tọju adirẹsi naa funrararẹ.",
+  "crash": "App naa ko fi iroyin jamba ranṣẹ. Eto foonu yin ni o n fi wọn ranṣẹ si Apple tabi Google ti ẹ ba gba laaye ninu awọn eto rẹ."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Pa iṣẹ mi rẹ",
+  "hint": "O n pa ohun ti app naa ti tọju nipa iṣẹ yin lori ẹrọ yii rẹ.",
+  "button": "Pa iṣẹ mi rẹ",
+  "confirmTitle": "Ohun ti a o pa rẹ lori ẹrọ yii:",
+  "items.0": "Awọn ami-iwe, akọsilẹ ati ibi kika to kẹyin",
+  "items.1": "Wirdi ojoojumọ, khatma, eto hifz ati atunyẹwo rẹ",
+  "items.2": "Ilọsiwaju ninu awọn ẹkọ, awọn afojusun, awọn irun ti a samisi, tasbihi, adhkar ati awọn ọjọ aawẹ lati san pada",
+  "items.3": "Eto «Ọjọ yin» ati ipo yin loni",
+  "items.4": "Awọn eto ati awọn olurannileti yin, ti yoo pada si bi wọn ṣe wa ni ibẹrẹ",
+  "icloud": "Ati lati inu ẹda yin ninu iCloud, nitorinaa o le pa rẹ lori awọn ẹrọ yin miiran ti o n lo o pẹlu.",
+  "withLangPlace": "Pa ede ati ilu rẹ pẹlu",
+  "keptLangPlace": "Ede ati ilu yoo wa titi ayafi ti ẹ ba yan wọn.",
+  "keptDownloads": "Awọn kika ati mushafu ti a gba silẹ yoo wa.",
+  "noUndo": "Ohun ti a pa rẹ ko le pada, ayafi lati inu ẹda ipamọ ti ẹ ti fi pamọ tẹlẹ.",
+  "confirmYes": "Pa a rẹ",
+  "cancel": "Fagilee",
+  "failed": "A ko le pari piparẹ naa bayii. Jọwọ tun gbiyanju.",
+  "later": "A ko le gbe data yin wọle ni ṣiṣi yii, nitorinaa piparẹ yoo ṣee ṣe nigba ti ẹ ba tun ṣi app naa."
  }
 }
