@@ -408,7 +408,8 @@ function cartoucheShape(style: 'tadhhib' | 'goldleaf', shape: Shape, W: number, 
     ...piece(br, bl).map((p) => at(p, iA + iB + down)),
     ...piece(bl, tl).map((p) => at(p, iA)),
   ]
-  const fit = fitText(win, { cx: a.axis * s, x0: a.x0, crownX: a.crestX * s, footX: a.crestX * s, slotW: a.slotW, band })
+  // «تذهيب»: the number and «مسلم» side by side under the text (its cartouche's height on the post holds a hadith so)
+  const fit = fitText(win, { cx: a.axis * s, x0: a.x0, crownX: a.crestX * s, footX: a.crestX * s, slotW: a.slotW, band, pair: style === 'tadhhib' })
   // the rows drawn, top to bottom: [first row, rows, mirrored]
   const runs: [number, number, boolean][] = [[top, ra - top, false]]
   if (hA) runs.push([ra - hA, hA, true], [ra - hA, hA, false])
