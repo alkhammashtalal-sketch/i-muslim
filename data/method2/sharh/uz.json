@@ -13,6 +13,123 @@
  },
  "rows": [
   {
+   "id": "3005:sharh",
+   "hadith": "3005",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ رسول الله صلى الله عليه وسلم كان جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ رجال، فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد؛ فوقفا عند حلقة رسول الله صلى الله عليه وسلم ، فأما أحدهما فرأى مكاناً فارغاً في الْحَلْقَةِ فجلس فيها، والحلقة رجال جالسون على شكل دائرة أمام النبي صلى الله عليه وسلم وأما الآخر فجلس خلفهم، وأما الثالث فرجع وانصرف، فلما فرغ وانتهى رسول الله صلى الله عليه وسلم من حديثه الذي كان فيه، قال للصحابة ألا أُخْبِرُكُم عن الرجال الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه أي جلس في المكان الفارغ يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك، وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه أي امتنع من المزاحمة؛ فجلس خلف الحلقة فلم يُمنع من بركة المجلس، وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه أي ذهب بلا عذر فمُنع بركة المجلس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Ҳадисда Расулуллоҳ ﷺ ўтирганлиги келган, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» нафар киши, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "Икковлари Расулуллоҳ ﷺ нинг ҳалқаси олдида тўхташди, улардан бири ҳалқада бўш жойни кўриб, шунда ўтирди — ҳалқа Набий ﷺ рўбарўсида доира шаклида ўтирган кишилардир, «وأما الآخر فجلس خلفهم، وأما الثالث» у қайтиб кетди. Расулуллоҳ ﷺ ўз суҳбатларидан фориғ бўлгач, саҳобаларга деди: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» яъни: у бўш жойда ўтириб Аллоҳнинг зикрини тинглади, шунда Аллоҳ уни у муборак мажлиснинг фазилати билан икром қилди, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» яъни: у ўзини сиқишдан тийилди;",
+    "Ҳалқа ортида ўтирди ва мажлис баракасидан манъ қилинмади, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» яъни: у узрсиз кетди ва мажлис баракасидан маҳрум қилинди."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ҳадисда Расулуллоҳ ﷺ ўтирганлиги келган, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» нафар киши, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; Икковлари Расулуллоҳ ﷺ нинг ҳалқаси олдида тўхташди, улардан бири ҳалқада бўш жойни кўриб, шунда ўтирди — ҳалқа Набий ﷺ рўбарўсида доира шаклида ўтирган кишилардир, «وأما الآخر فجلس خلفهم، وأما الثالث» у қайтиб кетди. Расулуллоҳ ﷺ ўз суҳбатларидан фориғ бўлгач, саҳобаларга деди: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» яъни: у бўш жойда ўтириб Аллоҳнинг зикрини тинглади, шунда Аллоҳ уни у муборак мажлиснинг фазилати билан икром қилди, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» яъни: у ўзини сиқишдан тийилди; Ҳалқа ортида ўтирди ва мажлис баракасидан манъ қилинмади, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» яъни: у узрсиз кетди ва мажлис баракасидан маҳрум қилинди.",
+   "backSentences": [
+    "In the hadith it is mentioned that the Messenger of Allah ﷺ was sitting, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» persons, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "The two stopped at the circle of the Messenger of Allah ﷺ, one of them saw an empty place in the circle and sat in it — the circle being men sitting in the shape of a ring in front of the Prophet ﷺ, «وأما الآخر فجلس خلفهم، وأما الثالث» he turned back and left. When the Messenger of Allah ﷺ had finished his talk, he said to the companions: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» that is: he sat in the empty place and listened to the remembrance of Allah, and Allah honoured him with the virtue of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» that is: he held back from crowding;",
+    "He sat behind the circle and was not prevented from the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» that is: he left without an excuse and was deprived of the blessing of the gathering."
+   ],
+   "backTranslation": "In the hadith it is mentioned that the Messenger of Allah ﷺ was sitting, «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» persons, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; The two stopped at the circle of the Messenger of Allah ﷺ, one of them saw an empty place in the circle and sat in it — the circle being men sitting in the shape of a ring in front of the Prophet ﷺ, «وأما الآخر فجلس خلفهم، وأما الثالث» he turned back and left. When the Messenger of Allah ﷺ had finished his talk, he said to the companions: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» that is: he sat in the empty place and listened to the remembrance of Allah, and Allah honoured him with the virtue of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» that is: he held back from crowding; He sat behind the circle and was not prevented from the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» that is: he left without an excuse and was deprived of the blessing of the gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+    "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+    "وأما الآخر فجلس خلفهم، وأما الثالث",
+    "ألا أُخْبِرُكُم عن الرجال",
+    "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+    "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+    "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه"
+   ],
+   "keptMore": [
+    {
+     "ar": "ألا أُخْبِرُكُم عن الرجال",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3005:benefits",
+   "hadith": "3005",
+   "field": "benefits",
+   "ar": [
+    "استحباب الجلوس في مجالس العلم.",
+    "استحباب الجلوس في المكان الفارغ لسد الخلل.",
+    "استحباب التحلق في مجالس العلم.",
+    "بيان فضيلة الحياء وعدم مضايقة الناس إذا لم يجد مكانًا فارغًا.",
+    "إثبات صفة الحياء لله -تعالى- بما يليق به سبحانه وليست كحياء المخلوقين.",
+    "الإعراض عن مجالس العلم بغير عذر سبب في إعراض الله عن العبد.",
+    "يستحب لطالب العلم أن يجلس حيث ينتهي به المجلس إذا لم يجد فراغاً.",
+    "جواز الإخبار عن أهل المعاصي وأحوالهم للزجر عنها، وأن ذلك لا يعد من الغيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Илм мажлисларида ўтиришнинг мустаҳаблиги.",
+    "Бўшлиқни тўлдириш учун бўш жойда ўтиришнинг мустаҳаблиги.",
+    "Илм мажлисларида ҳалқа бўлиб ўтиришнинг мустаҳаблиги.",
+    "Ҳаё фазилати ва бўш жой топмаса одамларни сиқмасликнинг баёни.",
+    "Аллоҳ таолога Унга лойиқ тарзда ҳаё сифатини собит қилиш — У пок Зот учун, ва у махлуқларнинг ҳаёсига ўхшамайди.",
+    "Узрсиз илм мажлисларидан юз ўгириш Аллоҳнинг бандадан юз ўгиришига сабабдир.",
+    "Илм толибига, агар бўш жой топмаса, мажлис ўзини етказган жойда ўтириши мустаҳабдир.",
+    "Гуноҳкорлар ва уларнинг ҳолларидан улардан қайтариш учун хабар бериш жоизлиги, ва бу ғийбатдан ҳисобланмайди."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Илм мажлисларида ўтиришнинг мустаҳаблиги.",
+    "Бўшлиқни тўлдириш учун бўш жойда ўтиришнинг мустаҳаблиги.",
+    "Илм мажлисларида ҳалқа бўлиб ўтиришнинг мустаҳаблиги.",
+    "Ҳаё фазилати ва бўш жой топмаса одамларни сиқмасликнинг баёни.",
+    "Аллоҳ таолога Унга лойиқ тарзда ҳаё сифатини собит қилиш — У пок Зот учун, ва у махлуқларнинг ҳаёсига ўхшамайди.",
+    "Узрсиз илм мажлисларидан юз ўгириш Аллоҳнинг бандадан юз ўгиришига сабабдир.",
+    "Илм толибига, агар бўш жой топмаса, мажлис ўзини етказган жойда ўтириши мустаҳабдир.",
+    "Гуноҳкорлар ва уларнинг ҳолларидан улардан қайтариш учун хабар бериш жоизлиги, ва бу ғийбатдан ҳисобланмайди."
+   ],
+   "backSentences": [
+    "The recommendation of sitting in gatherings of knowledge.",
+    "The recommendation of sitting in an empty place to fill a gap.",
+    "The recommendation of sitting in a circle in gatherings of knowledge.",
+    "The explanation of the virtue of modesty and of not crowding people if one does not find an empty place.",
+    "Affirming the attribute of modesty for Allah the Exalted in a manner that befits Him — for Him, the Pure — and it is not like the modesty of created beings.",
+    "Turning away from gatherings of knowledge without an excuse is a cause of Allah's turning away from the servant.",
+    "It is recommended for the seeker of knowledge, if he does not find an empty place, to sit where the gathering has brought him.",
+    "The permissibility of reporting about the sinners and their states in order to deter from it, and that this is not counted as backbiting."
+   ],
+   "backTranslation": "The recommendation of sitting in gatherings of knowledge. The recommendation of sitting in an empty place to fill a gap. The recommendation of sitting in a circle in gatherings of knowledge. The explanation of the virtue of modesty and of not crowding people if one does not find an empty place. Affirming the attribute of modesty for Allah the Exalted in a manner that befits Him — for Him, the Pure — and it is not like the modesty of created beings. Turning away from gatherings of knowledge without an excuse is a cause of Allah's turning away from the servant. It is recommended for the seeker of knowledge, if he does not find an empty place, to sit where the gathering has brought him. The permissibility of reporting about the sinners and their states in order to deter from it, and that this is not counted as backbiting.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "3087:sharh",
    "hadith": "3087",
    "field": "sharh",
@@ -1398,6 +1515,60 @@
    "reviewer": null
   },
   {
+   "id": "5776:benefits",
+   "hadith": "5776",
+   "field": "benefits",
+   "ar": [
+    "فضل الصدقة والإحسان إلى المساكين وأبناء السبيل.",
+    "الصدقة تنتج بالبركة والمعونة من الله -تعالى-.",
+    "فضل أكل الإنسان من كسبه والإنفاق على العيال.",
+    "من الملائكة من هو موكل بالأرزاق أو السحاب.",
+    "إثبات كرامات الأولياء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5776",
+   "sentences": [
+    "Садақа ва мискинлар ва йўловчиларга эҳсон қилишнинг фазли.",
+    "Садақа Аллоҳ таолодан барака ва мадад билан натижа беради.",
+    "Инсоннинг ўз касбидан ейиши ва оилага инфоқ қилишнинг фазли.",
+    "Фаришталардан баъзилари ризқлар ёки булутга вакил қилинган.",
+    "Авлиёларнинг каромотларини (мўъжизаларини) тасдиқлаш."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Садақа ва мискинлар ва йўловчиларга эҳсон қилишнинг фазли.",
+    "Садақа Аллоҳ таолодан барака ва мадад билан натижа беради.",
+    "Инсоннинг ўз касбидан ейиши ва оилага инфоқ қилишнинг фазли.",
+    "Фаришталардан баъзилари ризқлар ёки булутга вакил қилинган.",
+    "Авлиёларнинг каромотларини (мўъжизаларини) тасдиқлаш."
+   ],
+   "backSentences": [
+    "The virtue of charity and of doing good to the poor and to the wayfarers.",
+    "Charity brings results through blessing and help from Allah the Exalted.",
+    "The virtue of a person's eating from his own earnings and spending on his family.",
+    "Some of the angels are put in charge of provisions or of the cloud.",
+    "Affirming the karamat (miracles) of the saints."
+   ],
+   "backTranslation": "The virtue of charity and of doing good to the poor and to the wayfarers. Charity brings results through blessing and help from Allah the Exalted. The virtue of a person's eating from his own earnings and spending on his family. Some of the angels are put in charge of provisions or of the cloud. Affirming the karamat (miracles) of the saints.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.malaikah",
+    "s.sadaqah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5906:sharh",
    "hadith": "5906",
    "field": "sharh",
@@ -1632,6 +1803,58 @@
    "backTranslation": "The recommendation of fasting Monday and Thursday because of the greatness of the virtue of the two. It is recommended to watch for the times of response and acceptance and to fill them with obedience and worship.",
    "glossaryTerms": [
     "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6207:benefits",
+   "hadith": "6207",
+   "field": "benefits",
+   "ar": [
+    "كراهية رفع الصوت بالذكر والدعاء.",
+    "إثبات السمع والبصر والقرب لله تعالى بلا تحريف ولا تمثيل، ولا تكييف ولا تعطيل.",
+    "تفسير معية الله، وأنها معية علم بكافة الخلق، ورعاية وقرب للمؤمنين.",
+    "إشفاق النبي -صلى الله عليه وسلم- على أصحابه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6207",
+   "sentences": [
+    "Зикр ва дуода овозни кўтариш ёқимсиз (макруҳ) эканлиги.",
+    "Аллоҳ таолога эшитиш, кўриш ва яқинлик сифатларини, маъносини ўзгартирмасдан (таҳрифсиз), ўхшатмасдан (ташбеҳсиз), кайфиятини белгиламасдан (такйифсиз) ва сифатни инкор қилмасдан (таътилсиз), собит қилиш.",
+    "Аллоҳнинг ҳамроҳлигининг тафсири: у барча халққа нисбатан илм билан ҳамроҳлик, мўминларга нисбатан эса ғамхўрлик ва яқинликдир.",
+    "Набий ﷺ нинг саҳобаларига шафқати."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Зикр ва дуода овозни кўтариш ёқимсиз (макруҳ) эканлиги.",
+    "Аллоҳ таолога эшитиш, кўриш ва яқинлик сифатларини, маъносини ўзгартирмасдан (таҳрифсиз), ўхшатмасдан (ташбеҳсиз), кайфиятини белгиламасдан (такйифсиз) ва сифатни инкор қилмасдан (таътилсиз), собит қилиш.",
+    "Аллоҳнинг ҳамроҳлигининг тафсири: у барча халққа нисбатан илм билан ҳамроҳлик, мўминларга нисбатан эса ғамхўрлик ва яқинликдир.",
+    "Набий ﷺ нинг саҳобаларига шафқати."
+   ],
+   "backSentences": [
+    "It is disliked (makruh) to raise the voice in remembrance and supplication.",
+    "Affirming hearing, seeing and nearness for Allah the Exalted, without altering their meaning, without likening, without fixing the manner and without denying the attribute.",
+    "The explanation of Allah's being with: that it is being with all creation by knowledge, and care and nearness for the believers.",
+    "The compassion of the Prophet ﷺ for his companions."
+   ],
+   "backTranslation": "It is disliked (makruh) to raise the voice in remembrance and supplication. Affirming hearing, seeing and nearness for Allah the Exalted, without altering their meaning, without likening, without fixing the manner and without denying the attribute. The explanation of Allah's being with: that it is being with all creation by knowledge, and care and nearness for the believers. The compassion of the Prophet ﷺ for his companions.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -1939,6 +2162,97 @@
    "backTranslation": "The recommendation of fasting on the day of Ashura, and that it is a sunnah. It is a sunnah to fast a day before it together with it, and to increase fasting in Allah's month of Muharram.",
    "glossaryTerms": [
     "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:sharh",
+   "hadith": "10656",
+   "field": "sharh",
+   "ar": "يبين الحديث الشريف أن النبي صلى الله عليه وسلم كان يصلي بالناس وهو حامل أمامة بنت العاص بنت ابنته زينب رضي الله عنهما حتى إنه حال ركوعه وسجوده يضعها فإذا قام حملها وهكذا، ويدل ذلك على أنه لا حرج في حمل الأطفال حال الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "Шарафли ҳадис шуни баён қиладики, Набий ﷺ одамларга намоз ўқиб берар эди ва қизи Зайнабнинг қизи Умома бинт ал-Осни, иккови ҳам разияллоҳу анҳумо, кўтариб юрарди, шундайки, руку ва сажда пайтида уни қўяр, туриб кетганда эса уни кўтарар эди ва ҳоказо; бу болаларни намозда кўтаришда ҳеч бир қийинчилик йўқлигига далолат қилади."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Шарафли ҳадис шуни баён қиладики, Набий ﷺ одамларга намоз ўқиб берар эди ва қизи Зайнабнинг қизи Умома бинт ал-Осни, иккови ҳам разияллоҳу анҳумо, кўтариб юрарди, шундайки, руку ва сажда пайтида уни қўяр, туриб кетганда эса уни кўтарар эди ва ҳоказо; бу болаларни намозда кўтаришда ҳеч бир қийинчилик йўқлигига далолат қилади.",
+   "backSentences": [
+    "The noble hadith explains that the Prophet ﷺ used to lead people in prayer while carrying Umama bint al-As, the daughter of his daughter Zaynab, both of them may Allah be pleased with them, so that during his bowing and prostration he would put her down, and when he stood he would carry her, and so on; and that indicates that there is no harm in carrying children during prayer."
+   ],
+   "backTranslation": "The noble hadith explains that the Prophet ﷺ used to lead people in prayer while carrying Umama bint al-As, the daughter of his daughter Zaynab, both of them may Allah be pleased with them, so that during his bowing and prostration he would put her down, and when he stood he would carry her, and so on; and that indicates that there is no harm in carrying children during prayer.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:benefits",
+   "hadith": "10656",
+   "field": "benefits",
+   "ar": [
+    "تواضع النبي -صلى الله عليه وسلم-، وحسن خلقه، ورحمته بالكبير والصغير، فصلوات الله وسلامه عليه، فهو -صلى الله عليه وسلم- قدوة في حسن الخلق، وفي الرأفة، والرحمة، والحنان، ولا سيَّما على الصغار والضعفاء، كما أنَّ في الحديث بيان سماحة ويسر الشريعة.",
+    "جواز مثل هذه الحركة في الصلاة فرضًا أو نفلًا، من الإمام والمأموم والمنفرد، ولو بلا ضرورة إليها.",
+    "جواز ملامسة وحمل من تُخشى نجاسته، تغليبًا للأصل، وهو الطهارة على غلبة الظن، فاليقين لا يزول بالشك، فاليقين هو أصل طهارة الأشياء، والشك هو مظنة نجاسة ثياب الأطفال وأبدانهم، وأمامة وقت حمله لها بنت ثلاث سنين.",
+    "جواز دخول الأطفال المساجد إذا لم يحصل منهم أذية للمصلين، وإشغال لهم عن صلاتهم، وحُفِظوا من توسيخ المسجد وتنجيسه.",
+    "ترك مستحبات الصلاة عند الحاجة إلى تركها، فالحامل لهذه الطفلة لن يتمكن من وضع اليدين مقبوضتين على الصدر، ولا يتمكن من وضع الراحتين على الركبتين في الركوع، وغير ذلك من فضائل الصلاة.",
+    "في الحديث دليل على يسر الشريعة الإسلامية وسماحتها، حيث إن العمل القليل لا يبطل الصلاة، وكذا الكثير المتفرق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "Набий ﷺ нинг камтарлиги, гўзал хулқи ва катта-кичикка раҳмати — Аллоҳнинг саловоти ва саломи унга бўлсин — у зот ﷺ гўзал хулқда, шафқатда, раҳмда ва меҳрибонликда, айниқса кичиклар ва заифларга нисбатан, ўрнакдир; шунингдек ҳадисда шариатнинг осонлиги ва кенгфеълли эканини баён бор.",
+    "Фарз бўладими, нафл бўладими, имом, маъмум ва ёлғиз намоз ўқувчидан, зарурат бўлмаса ҳам, шундай ҳаракатнинг намозда жоизлиги.",
+    "Нажосатидан қўрқилган кишига тегиш ва уни кўтаришнинг жоизлиги: асл — яъни поклик — гумондан устун қўйилади, чунки яқин шак билан зойил бўлмайди; яқин — нарсалар покчилигининг асли, шак эса болалар кийими ва баданининг нажосати гумони; Умома уни кўтарган пайтда уч ёшда эди.",
+    "Болаларнинг масжидларга кириши жоизлиги, агар улардан намоз ўқувчиларга озор етмаса ва уларни намозидан машғул қилмаса, ва масжидни ифлос қилиш ва нажосатлашдан сақланган бўлса.",
+    "Намознинг мустаҳабларини, уларни тарк этишга эҳтиёж бўлганда, тарк этиш: бу қизчани кўтарган киши қўлларни кўкракка қовуштириб қўя олмайди, рукуда кафтларни тиззага қўя олмайди, ва намознинг бошқа фазилатларини ҳам.",
+    "Ҳадисда Ислом шариатининг осонлиги ва кенгфеълли эканига далил бор, чунки оз амал намозни бузмайди, ажратилган кўп амал ҳам шундай."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Набий ﷺ нинг камтарлиги, гўзал хулқи ва катта-кичикка раҳмати — Аллоҳнинг саловоти ва саломи унга бўлсин — у зот ﷺ гўзал хулқда, шафқатда, раҳмда ва меҳрибонликда, айниқса кичиклар ва заифларга нисбатан, ўрнакдир; шунингдек ҳадисда шариатнинг осонлиги ва кенгфеълли эканини баён бор.",
+    "Фарз бўладими, нафл бўладими, имом, маъмум ва ёлғиз намоз ўқувчидан, зарурат бўлмаса ҳам, шундай ҳаракатнинг намозда жоизлиги.",
+    "Нажосатидан қўрқилган кишига тегиш ва уни кўтаришнинг жоизлиги: асл — яъни поклик — гумондан устун қўйилади, чунки яқин шак билан зойил бўлмайди; яқин — нарсалар покчилигининг асли, шак эса болалар кийими ва баданининг нажосати гумони; Умома уни кўтарган пайтда уч ёшда эди.",
+    "Болаларнинг масжидларга кириши жоизлиги, агар улардан намоз ўқувчиларга озор етмаса ва уларни намозидан машғул қилмаса, ва масжидни ифлос қилиш ва нажосатлашдан сақланган бўлса.",
+    "Намознинг мустаҳабларини, уларни тарк этишга эҳтиёж бўлганда, тарк этиш: бу қизчани кўтарган киши қўлларни кўкракка қовуштириб қўя олмайди, рукуда кафтларни тиззага қўя олмайди, ва намознинг бошқа фазилатларини ҳам.",
+    "Ҳадисда Ислом шариатининг осонлиги ва кенгфеълли эканига далил бор, чунки оз амал намозни бузмайди, ажратилган кўп амал ҳам шундай."
+   ],
+   "backSentences": [
+    "The humility of the Prophet ﷺ, his good character, and his mercy towards the old and the young — Allah's blessings and peace be upon him — he ﷺ is an example in good character, in compassion, mercy and tenderness, especially towards the young and the weak; and the hadith also has an explanation of the ease and leniency of the law.",
+    "The permissibility of such movement in prayer, obligatory or voluntary, from the imam, the follower and the one praying alone, even without need for it.",
+    "The permissibility of touching and carrying one whose impurity is feared: the original — that is, purity — is given precedence over probability, because certainty does not vanish through doubt; certainty is the original state of purity of things, and doubt is the supposed impurity of children's clothes and bodies; Umama at the time of his carrying her was three years old.",
+    "The permissibility of children entering mosques, if no harm comes from them to those praying and they do not distract them from their prayer, and they are kept from soiling the mosque and making it impure.",
+    "Leaving the recommended acts of prayer when there is need to leave them: the one carrying this girl cannot place the hands folded on the chest, cannot place the palms on the knees in bowing, and other virtues of prayer as well.",
+    "In the hadith is a proof of the ease and leniency of the Islamic law, in that a little action does not invalidate the prayer, nor does a lot that is spread out."
+   ],
+   "backTranslation": "The humility of the Prophet ﷺ, his good character, and his mercy towards the old and the young — Allah's blessings and peace be upon him — he ﷺ is an example in good character, in compassion, mercy and tenderness, especially towards the young and the weak; and the hadith also has an explanation of the ease and leniency of the law. The permissibility of such movement in prayer, obligatory or voluntary, from the imam, the follower and the one praying alone, even without need for it. The permissibility of touching and carrying one whose impurity is feared: the original — that is, purity — is given precedence over probability, because certainty does not vanish through doubt; certainty is the original state of purity of things, and doubt is the supposed impurity of children's clothes and bodies; Umama at the time of his carrying her was three years old. The permissibility of children entering mosques, if no harm comes from them to those praying and they do not distract them from their prayer, and they are kept from soiling the mosque and making it impure. Leaving the recommended acts of prayer when there is need to leave them: the one carrying this girl cannot place the hands folded on the chest, cannot place the palms on the knees in bowing, and other virtues of prayer as well. In the hadith is a proof of the ease and leniency of the Islamic law, in that a little action does not invalidate the prayer, nor does a lot that is spread out.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.ruku",
+    "s.salah",
+    "s.saw"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -2792,6 +3106,14 @@
   }
  ],
  "left": [
+  {
+   "id": "5776:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79): نحو 50٪ من كلماته محفوظة بالعربية بقاعدة المدقق، وفوق النصف بتتبع أطول"
+  },
+  {
+   "id": "6207:sharh",
+   "reason": "يقتبس «تدعون سميعاً بصيراً قريباً» من رواية أخرى للحديث بلا رقم في بياناتنا (القرار 37)"
+  },
   {
    "id": "10121:sharh",
    "reason": "الجملة 1 تقتبس حديث عائشة «من شاء فليصمه ومن شاء أفطر» ولا رقم له في بياناتنا (القرار 37)"
