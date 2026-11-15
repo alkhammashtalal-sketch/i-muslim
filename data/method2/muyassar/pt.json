@@ -9147,17 +9147,29 @@
    "id": "quran:17:54",
    "ar": "ربكم أعلم بكم -أيها الناس- إن يشأ يرحمكم، فيوفقكم للإيمان، أو إن يشأ يمتكم على الكفر، فيعذبكم، وما أرسلناك -أيها الرسول- عليهم وكيلا تدبِّر أمرهم وتجازيهم على أفعالهم، وإنما مهمتك تبليغ ما أُرْسلتَ به، وبيان الصراط المستقيم.",
    "sentences": [
-    "O vosso Senhor sabe melhor de vós, ó pessoas; se quiser, tem misericórdia de vós, concedendo-vos a fé, ou, se quiser, fá-vos morrer na descrença e castiga-vos; e não te enviámos, ó Mensageiro, como procurador sobre eles, para gerires o seu assunto e os retribuíres pelos seus atos, mas a tua missão é apenas transmitir aquilo com que foste enviado e esclarecer o caminho reto."
+    "(rabbukum a'lamu bikum) – ó pessoas – (in yasha' yarhamkum) – e concede-vos a fé, ou, se quiser, fá-vos morrer na descrença e castiga-vos; e não te enviámos, ó Mensageiro, como procurador sobre eles, para gerires o seu assunto e os retribuíres pelos seus atos, mas a tua missão é apenas transmitir aquilo com que foste enviado e esclarecer o caminho reto."
    ],
-   "text": "O vosso Senhor sabe melhor de vós, ó pessoas; se quiser, tem misericórdia de vós, concedendo-vos a fé, ou, se quiser, fá-vos morrer na descrença e castiga-vos; e não te enviámos, ó Mensageiro, como procurador sobre eles, para gerires o seu assunto e os retribuíres pelos seus atos, mas a tua missão é apenas transmitir aquilo com que foste enviado e esclarecer o caminho reto.",
+   "text": "(rabbukum a'lamu bikum) – ó pessoas – (in yasha' yarhamkum) – e concede-vos a fé, ou, se quiser, fá-vos morrer na descrença e castiga-vos; e não te enviámos, ó Mensageiro, como procurador sobre eles, para gerires o seu assunto e os retribuíres pelos seus atos, mas a tua missão é apenas transmitir aquilo com que foste enviado e esclarecer o caminho reto.",
    "backSentences": [
-    "Your Lord knows you better, O people; if He wills, He has mercy on you, granting you faith, or, if He wills, He makes you die in disbelief and punishes you; and We did not send you, O Messenger, as a guardian over them, to manage their affair and repay them for their deeds, but your mission is only to convey what you were sent with and to clarify the straight path."
+    "(rabbukum a'lamu bikum) – O people – (in yasha' yarhamkum) – and He grants you faith, or, if He wills, He makes you die in disbelief and punishes you; and We did not send you, O Messenger, as a guardian over them, to manage their affair and repay them for their deeds, but your mission is only to convey what you were sent with and to clarify the straight path."
    ],
-   "backTranslation": "Your Lord knows you better, O people; if He wills, He has mercy on you, granting you faith, or, if He wills, He makes you die in disbelief and punishes you; and We did not send you, O Messenger, as a guardian over them, to manage their affair and repay them for their deeds, but your mission is only to convey what you were sent with and to clarify the straight path.",
+   "backTranslation": "(rabbukum a'lamu bikum) – O people – (in yasha' yarhamkum) – and He grants you faith, or, if He wills, He makes you die in disbelief and punishes you; and We did not send you, O Messenger, as a guardian over them, to manage their affair and repay them for their deeds, but your mission is only to convey what you were sent with and to clarify the straight path.",
    "glossaryTerms": [
     "m.iman",
-    "m.rabb",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 101), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "17:54",
+     "ar": "ربكم أعلم بكم"
+    },
+    {
+     "ref": "17:54",
+     "ar": "إن يشأ يرحمكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -9168,19 +9180,21 @@
    "id": "quran:17:55",
    "ar": "وربك -أيها النبي- أعلم بمَن في السموات والأرض. ولقد فَضَّلْنا بعض النبيين على بعض بالفضائل وكثرة الأتباع وإنزال الكتب، وأعطينا داود الزبور.",
    "sentences": [
-    "E o teu Senhor, ó Profeta, (a'lamu bi-man fi s-samawati wa-l-ardi).",
+    "(wa-rabbuka) – ó Profeta – (a'lamu bi-man fi s-samawati wa-l-ardi).",
     "(walaqad faddalna ba'da n-nabiyyina 'ala ba'din) – favorecemos alguns com virtudes, com grande número de seguidores e com a revelação de livros, e demos a David o Livro dos Salmos."
    ],
-   "text": "E o teu Senhor, ó Profeta, (a'lamu bi-man fi s-samawati wa-l-ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) – favorecemos alguns com virtudes, com grande número de seguidores e com a revelação de livros, e demos a David o Livro dos Salmos.",
+   "text": "(wa-rabbuka) – ó Profeta – (a'lamu bi-man fi s-samawati wa-l-ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) – favorecemos alguns com virtudes, com grande número de seguidores e com a revelação de livros, e demos a David o Livro dos Salmos.",
    "backSentences": [
-    "And your Lord, O Prophet, (a'lamu bi-man fi s-samawati wa-l-ardi).",
+    "(wa-rabbuka) – O Prophet – (a'lamu bi-man fi s-samawati wa-l-ardi).",
     "(walaqad faddalna ba'da n-nabiyyina 'ala ba'din) – we favoured some with virtues, with a great number of followers and with the sending down of books, and We gave David the Book of Psalms."
    ],
-   "backTranslation": "And your Lord, O Prophet, (a'lamu bi-man fi s-samawati wa-l-ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) – we favoured some with virtues, with a great number of followers and with the sending down of books, and We gave David the Book of Psalms.",
+   "backTranslation": "(wa-rabbuka) – O Prophet – (a'lamu bi-man fi s-samawati wa-l-ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) – we favoured some with virtues, with a great number of followers and with the sending down of books, and We gave David the Book of Psalms.",
    "glossaryTerms": [
-    "m.nabi",
-    "m.rabb"
+    "m.nabi"
    ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 101), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "17:55",
@@ -9189,6 +9203,10 @@
     {
      "ref": "17:55",
      "ar": "ولقد فَضَّلْنا بعض النبيين على بعض"
+    },
+    {
+     "ref": "17:55",
+     "ar": "وربك"
     }
    ],
    "mark": "machine",
@@ -15586,28 +15604,32 @@
    "id": "quran:21:25",
    "ar": "وما أرسلنا من قبلك - أيها الرسول - من رسول إلا نوحي إليه أنه لا معبود بحق إلا الله، فأخْلصوا العبادة له وحده.",
    "sentences": [
-    "E não enviámos antes de ti, ó Mensageiro, (min rasulin illa nuhi ilayhi annahu la) – nenhum – adorado com direito senão Allah; dedicai-Lhe, pois, sinceramente a adoração só a Ele."
+    "(wa-ma arsalna min qablika) – ó Mensageiro – (min rasulin illa nuhi ilayhi annahu la) – nenhum adorado com direito senão Allah; dedicai-Lhe, pois, sinceramente a adoração só a Ele."
    ],
-   "text": "E não enviámos antes de ti, ó Mensageiro, (min rasulin illa nuhi ilayhi annahu la) – nenhum – adorado com direito senão Allah; dedicai-Lhe, pois, sinceramente a adoração só a Ele.",
+   "text": "(wa-ma arsalna min qablika) – ó Mensageiro – (min rasulin illa nuhi ilayhi annahu la) – nenhum adorado com direito senão Allah; dedicai-Lhe, pois, sinceramente a adoração só a Ele.",
    "backSentences": [
-    "And We did not send before you, O Messenger, (min rasulin illa nuhi ilayhi annahu la) – no – rightful object of worship but Allah; devote worship to Him, then, sincerely, to Him alone."
+    "(wa-ma arsalna min qablika) – O Messenger – (min rasulin illa nuhi ilayhi annahu la) – no rightful object of worship but Allah; devote worship to Him, then, sincerely, to Him alone."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, (min rasulin illa nuhi ilayhi annahu la) – no – rightful object of worship but Allah; devote worship to Him, then, sincerely, to Him alone.",
+   "backTranslation": "(wa-ma arsalna min qablika) – O Messenger – (min rasulin illa nuhi ilayhi annahu la) – no rightful object of worship but Allah; devote worship to Him, then, sincerely, to Him alone.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "21:25",
      "ar": "من رسول إلا نوحي إليه أنه لا"
+    },
+    {
+     "ref": "21:25",
+     "ar": "وما أرسلنا من قبلك"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:21:27",
@@ -21019,17 +21041,27 @@
    "id": "quran:25:10",
    "ar": "عَظُمَتْ بركات الله، وكَثُرَتْ خيراته، الذي إن شاء جعل لك - أيها الرسول - خيرًا مما تمنَّوه لك، فجعل لك في الدنيا حدائق كثيرة تتخللها الأنهار، وجعل لك فيها قصورًا عظيمة.",
    "sentences": [
-    "Grandes são as bênçãos de Allah, abundantes as Suas dádivas de bem, Que, se quiser, te dá, ó Mensageiro, melhor do que o que desejaram para ti, e dá-te neste mundo muitos jardins por entre os quais correm rios, e dá-te neles grandes palácios."
+    "Grandes são as bênçãos de Allah, abundantes as Suas dádivas de bem, (alladhi in sha'a ja'ala laka) – ó Mensageiro – (khayran) – mais do que o que desejaram para ti: dá-te neste mundo muitos jardins por entre os quais correm rios, e dá-te neles grandes palácios."
    ],
-   "text": "Grandes são as bênçãos de Allah, abundantes as Suas dádivas de bem, Que, se quiser, te dá, ó Mensageiro, melhor do que o que desejaram para ti, e dá-te neste mundo muitos jardins por entre os quais correm rios, e dá-te neles grandes palácios.",
+   "text": "Grandes são as bênçãos de Allah, abundantes as Suas dádivas de bem, (alladhi in sha'a ja'ala laka) – ó Mensageiro – (khayran) – mais do que o que desejaram para ti: dá-te neste mundo muitos jardins por entre os quais correm rios, e dá-te neles grandes palácios.",
    "backSentences": [
-    "Great are the blessings of Allah, abundant His gifts of good, who, if He wishes, gives you, O Messenger, better than what they desired for you, and gives you in this world many gardens through which rivers run, and gives you in them great palaces."
+    "Great are the blessings of Allah, abundant His gifts of good, (alladhi in sha'a ja'ala laka) – O Messenger – (khayran) – more than what they desired for you: He gives you in this world many gardens through which rivers run, and gives you in them great palaces."
    ],
-   "backTranslation": "Great are the blessings of Allah, abundant His gifts of good, who, if He wishes, gives you, O Messenger, better than what they desired for you, and gives you in this world many gardens through which rivers run, and gives you in them great palaces.",
+   "backTranslation": "Great are the blessings of Allah, abundant His gifts of good, (alladhi in sha'a ja'ala laka) – O Messenger – (khayran) – more than what they desired for you: He gives you in this world many gardens through which rivers run, and gives you in them great palaces.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "25:10",
+     "ar": "الذي إن شاء جعل لك"
+    },
+    {
+     "ref": "25:10",
+     "ar": "خيرًا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -30938,19 +30970,29 @@
    "ar": "قل: كفى بالله بيني وبينكم شاهدًا على صدقي أني رسوله، وعلى تكذيبكم لي وردكم الحق الذي جئتُ به من عند الله، يعلم ما في السموات والأرض، فلا يخفى عليه شيء فيهما. والذين آمنوا بالباطل وكفروا بالله -مع هذه الدلائل الواضحة- أولئك هم الخاسرون في الدنيا والآخرة.",
    "sentences": [
     "Diz: Basta Allah como testemunha entre mim e vós da minha veracidade, de que sou o Seu Mensageiro, e do vosso desmentido de mim e da vossa rejeição da verdade que trouxe da parte de Allah; Ele sabe o que há nos céus e na terra, e nada neles Lhe é oculto.",
-    "E os que creram no falso e descreram de Allah - apesar destas provas claras -, esses são os perdedores neste mundo e na Outra Vida."
+    "(wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – apesar destas provas claras – (ula'ika humu l-khasirun) – os perdedores neste mundo e na Outra Vida."
    ],
-   "text": "Diz: Basta Allah como testemunha entre mim e vós da minha veracidade, de que sou o Seu Mensageiro, e do vosso desmentido de mim e da vossa rejeição da verdade que trouxe da parte de Allah; Ele sabe o que há nos céus e na terra, e nada neles Lhe é oculto. E os que creram no falso e descreram de Allah - apesar destas provas claras -, esses são os perdedores neste mundo e na Outra Vida.",
+   "text": "Diz: Basta Allah como testemunha entre mim e vós da minha veracidade, de que sou o Seu Mensageiro, e do vosso desmentido de mim e da vossa rejeição da verdade que trouxe da parte de Allah; Ele sabe o que há nos céus e na terra, e nada neles Lhe é oculto. (wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – apesar destas provas claras – (ula'ika humu l-khasirun) – os perdedores neste mundo e na Outra Vida.",
    "backSentences": [
     "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth that I brought from Allah; He knows what is in the heavens and the earth, and nothing in them is hidden from Him.",
-    "And those who believed in falsehood and disbelieved in Allah - despite these clear proofs - they are the losers in this world and the Hereafter."
+    "(wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – despite these clear proofs – (ula'ika humu l-khasirun) – the losers in this world and the Hereafter."
    ],
-   "backTranslation": "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth that I brought from Allah; He knows what is in the heavens and the earth, and nothing in them is hidden from Him. And those who believed in falsehood and disbelieved in Allah - despite these clear proofs - they are the losers in this world and the Hereafter.",
+   "backTranslation": "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth that I brought from Allah; He knows what is in the heavens and the earth, and nothing in them is hidden from Him. (wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – despite these clear proofs – (ula'ika humu l-khasirun) – the losers in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.dunya",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "29:52",
+     "ar": "والذين آمنوا بالباطل وكفروا بالله"
+    },
+    {
+     "ref": "29:52",
+     "ar": "أولئك هم الخاسرون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -32027,19 +32069,29 @@
    "id": "quran:30:47",
    "ar": "ولقد أرسلنا مِن قبلك -أيها الرسول- رسلا إلى قومهم مبشرين ومنذرين يدعونهم إلى التوحيد، ويحذرونهم من الشرك، فجاؤوهم بالمعجزات والبراهين الساطعة، فكفر أكثرهم بربهم، فانتقمنا من الذين اكتسبوا السيئات منهم، فأهلكناهم، ونصرنا المؤمنين أتباع الرسل، وكذلك نفعل بالمكذبين بك إن استمروا على تكذيبك، ولم يؤمنوا.",
    "sentences": [
-    "E enviámos antes de ti, ó Mensageiro, mensageiros aos seus povos como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então exercemos retribuição sobre os que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem."
+    "(wa-laqad arsalna min qablika) – ó Mensageiro – (rusulan ila qawmihim) como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então exercemos retribuição sobre os que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem."
    ],
-   "text": "E enviámos antes de ti, ó Mensageiro, mensageiros aos seus povos como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então exercemos retribuição sobre os que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem.",
+   "text": "(wa-laqad arsalna min qablika) – ó Mensageiro – (rusulan ila qawmihim) como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então exercemos retribuição sobre os que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem.",
    "backSentences": [
-    "And We sent before you, O Messenger, messengers to their people as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took retribution on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe."
+    "(wa-laqad arsalna min qablika) – O Messenger – (rusulan ila qawmihim) as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took retribution on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe."
    ],
-   "backTranslation": "And We sent before you, O Messenger, messengers to their people as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took retribution on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe.",
+   "backTranslation": "(wa-laqad arsalna min qablika) – O Messenger – (rusulan ila qawmihim) as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took retribution on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe.",
    "glossaryTerms": [
     "m.muminun",
     "m.rabb",
     "m.rasul",
     "m.shirk",
     "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "30:47",
+     "ar": "ولقد أرسلنا مِن قبلك"
+    },
+    {
+     "ref": "30:47",
+     "ar": "رسلا إلى قومهم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -35219,18 +35271,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença.",
-    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
+    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
     "Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu.",
     "E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio."
    ],
-   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
+   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
    "backSentences": [
     "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief.",
-    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
+    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
     "We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you.",
     "And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error."
    ],
-   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
+   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -35248,6 +35300,16 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Tu não és senão admoestador."
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
     }
    ],
    "mark": "machine",
@@ -35260,18 +35322,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença.",
-    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
+    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
     "Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu.",
     "E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio."
    ],
-   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
+   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
    "backSentences": [
     "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief.",
-    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
+    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
     "We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you.",
     "And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error."
    ],
-   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
+   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -35289,6 +35351,16 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Tu não és senão admoestador."
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
     }
    ],
    "mark": "machine",
@@ -35301,18 +35373,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença.",
-    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
+    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
     "Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu.",
     "E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio."
    ],
-   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
+   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
    "backSentences": [
     "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief.",
-    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
+    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
     "We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you.",
     "And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error."
    ],
-   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
+   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -35330,6 +35402,16 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Tu não és senão admoestador."
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
     }
    ],
    "mark": "machine",
@@ -35342,18 +35424,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença.",
-    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
+    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
     "Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu.",
     "E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio."
    ],
-   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
+   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
    "backSentences": [
     "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief.",
-    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
+    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
     "We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you.",
     "And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error."
    ],
-   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
+   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -35371,6 +35453,16 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Tu não és senão admoestador."
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
     }
    ],
    "mark": "machine",
@@ -35383,18 +35475,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença.",
-    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
+    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
     "Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu.",
     "E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio."
    ],
-   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
+   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
    "backSentences": [
     "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief.",
-    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation] for them of Allah's wrath and His punishment.",
+    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
     "We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you.",
     "And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error."
    ],
-   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
+   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -35414,6 +35506,16 @@
      "text": "Tu não és senão admoestador."
     }
    ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -35424,18 +35526,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença.",
-    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
+    "Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo.",
     "Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu.",
     "E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio."
    ],
-   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, e tu, ó Mensageiro, não fazes ouvir os que estão nos túmulos, tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
+   "text": "E não são iguais o cego para a religião de Allah e o que vê, que viu o caminho da verdade e o seguiu, e não são iguais as trevas da descrença e a luz da fé, nem a sombra e o vento quente, e não são iguais os vivos dos corações pela fé e os mortos dos corações pela descrença. Allah faz ouvir quem quer, na audição da compreensão e da aceitação, (wa-ma anta) – ó Mensageiro – (bi-musmi'in man fi l-quburi), tal como não fazes ouvir os mortos nos seus túmulos, assim não fazes ouvir estes descrentes, pela morte dos seus corações, “Tu não és senão admoestador.” [35:23, tradução do significado, Nasr] para eles da ira de Allah e do Seu castigo. Enviámo-te com a verdade, que é a fé em Allah e as leis da religião, como anunciador do Paraíso a quem te deu crédito e agiu segundo a tua orientação, e como admoestador do Fogo a quem te desmentiu e te desobedeceu. E não houve comunidade alguma das comunidades a que não viesse um admoestador que a advertisse do fim da sua descrença e extravio.",
    "backSentences": [
     "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief.",
-    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
+    "Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment.",
     "We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you.",
     "And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error."
    ],
-   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, and you, O Messenger, do not make those in the graves hear, just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
+   "backTranslation": "And not equal are the one blind to Allah's religion and the seeing one who saw the path of truth and followed it, and not equal are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and not equal are those alive in their hearts through faith and those dead in their hearts through disbelief. Allah makes hear whom He wills, in the hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), just as you do not make the dead in their graves hear, so you do not make these disbelievers hear because of the death of their hearts, \"You, [O Muhammad], are not but a warner.\" [35:23, in the Nasr translation of the meanings] for them of Allah's wrath and His punishment. We have sent you with the truth, which is faith in Allah and the laws of the religion, as a bearer of good news of Paradise to the one who believed you and acted on your guidance, and as a warner of the Fire to the one who called you a liar and disobeyed you. And there was no community of the communities to which there did not come a warner who warned it of the end of its disbelief and error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -35453,6 +35555,16 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Tu não és senão admoestador."
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
     }
    ],
    "mark": "machine",
@@ -35825,18 +35937,28 @@
    "id": "quran:36:2",
    "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
    "sentences": [
-    "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: Tu, ó Mensageiro, és certamente dos Mensageiros com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam."
+    "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: (innaka) – ó Mensageiro – (la-mina l-mursalina) – enviados com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam."
    ],
-   "text": "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: Tu, ó Mensageiro, és certamente dos Mensageiros com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam.",
+   "text": "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: (innaka) – ó Mensageiro – (la-mina l-mursalina) – enviados com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam.",
    "backSentences": [
-    "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: You, O Messenger, are surely among the messengers with Allah's revelation to His servants, on a straight, balanced path, and that is Islam."
+    "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: (innaka) – O Messenger – (la-mina l-mursalina) – sent with Allah's revelation to His servants, on a straight, balanced path, and that is Islam."
    ],
-   "backTranslation": "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: You, O Messenger, are surely among the messengers with Allah's revelation to His servants, on a straight, balanced path, and that is Islam.",
+   "backTranslation": "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: (innaka) – O Messenger – (la-mina l-mursalina) – sent with Allah's revelation to His servants, on a straight, balanced path, and that is Islam.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:3",
+     "ar": "إنك"
+    },
+    {
+     "ref": "36:3",
+     "ar": "لمن المرسلين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -35847,18 +35969,28 @@
    "id": "quran:36:4",
    "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
    "sentences": [
-    "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: Tu, ó Mensageiro, és certamente dos Mensageiros com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam."
+    "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: (innaka) – ó Mensageiro – (la-mina l-mursalina) – enviados com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam."
    ],
-   "text": "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: Tu, ó Mensageiro, és certamente dos Mensageiros com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam.",
+   "text": "Allah, o Altíssimo, jura pelo Alcorão, firmemente construído, com as suas normas, sabedorias e provas: (innaka) – ó Mensageiro – (la-mina l-mursalina) – enviados com a revelação de Allah aos Seus servos, num caminho reto e equilibrado, que é o Islam.",
    "backSentences": [
-    "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: You, O Messenger, are surely among the messengers with Allah's revelation to His servants, on a straight, balanced path, and that is Islam."
+    "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: (innaka) – O Messenger – (la-mina l-mursalina) – sent with Allah's revelation to His servants, on a straight, balanced path, and that is Islam."
    ],
-   "backTranslation": "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: You, O Messenger, are surely among the messengers with Allah's revelation to His servants, on a straight, balanced path, and that is Islam.",
+   "backTranslation": "Allah, the Exalted, swears by the firmly constructed Quran, with its rulings, wisdoms and proofs: (innaka) – O Messenger – (la-mina l-mursalina) – sent with Allah's revelation to His servants, on a straight, balanced path, and that is Islam.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:3",
+     "ar": "إنك"
+    },
+    {
+     "ref": "36:3",
+     "ar": "لمن المرسلين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -39874,18 +40006,28 @@
    "id": "quran:37:162",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "Vós, ó idólatras em Allah, e aquilo que adorais em vez de Allah, de deuses, não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente;",
+    "(fa-innakum) – ó idólatras em Allah – (wa-ma ta'budun) – de deuses em vez de Allah: não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente;",
     "pela sua descrença e injustiça."
    ],
-   "text": "Vós, ó idólatras em Allah, e aquilo que adorais em vez de Allah, de deuses, não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente; pela sua descrença e injustiça.",
+   "text": "(fa-innakum) – ó idólatras em Allah – (wa-ma ta'budun) – de deuses em vez de Allah: não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente; pela sua descrença e injustiça.",
    "backSentences": [
-    "You, O polytheists in Allah, and what you worship instead of Allah of gods, cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell;",
+    "(fa-innakum) – O polytheists in Allah – (wa-ma ta'budun) – of gods instead of Allah: you cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell;",
     "because of his disbelief and his wrongdoing."
    ],
-   "backTranslation": "You, O polytheists in Allah, and what you worship instead of Allah of gods, cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell; because of his disbelief and his wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists in Allah – (wa-ma ta'budun) – of gods instead of Allah: you cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell; because of his disbelief and his wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -39896,18 +40038,28 @@
    "id": "quran:37:163",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "Vós, ó idólatras em Allah, e aquilo que adorais em vez de Allah, de deuses, não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente;",
+    "(fa-innakum) – ó idólatras em Allah – (wa-ma ta'budun) – de deuses em vez de Allah: não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente;",
     "pela sua descrença e injustiça."
    ],
-   "text": "Vós, ó idólatras em Allah, e aquilo que adorais em vez de Allah, de deuses, não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente; pela sua descrença e injustiça.",
+   "text": "(fa-innakum) – ó idólatras em Allah – (wa-ma ta'budun) – de deuses em vez de Allah: não podeis extraviar ninguém, exceto aquele sobre quem Allah, poderoso e exaltado seja, decretou que sofra o Inferno ardente; pela sua descrença e injustiça.",
    "backSentences": [
-    "You, O polytheists in Allah, and what you worship instead of Allah of gods, cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell;",
+    "(fa-innakum) – O polytheists in Allah – (wa-ma ta'budun) – of gods instead of Allah: you cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell;",
     "because of his disbelief and his wrongdoing."
    ],
-   "backTranslation": "You, O polytheists in Allah, and what you worship instead of Allah of gods, cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell; because of his disbelief and his wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists in Allah – (wa-ma ta'budun) – of gods instead of Allah: you cannot lead anyone astray except the one on whom Allah, mighty and exalted is He, has decreed that he suffer the blazing Hell; because of his disbelief and his wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -40006,14 +40158,24 @@
    "id": "quran:37:171",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "E precedeu a Nossa palavra, que não é revogada, para os Nossos servos Mensageiros, de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho."
+    "(wa-laqad sabaqat kalimatuna) – que não é revogada – (li-'ibadina l-mursalina), de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho."
    ],
-   "text": "E precedeu a Nossa palavra, que não é revogada, para os Nossos servos Mensageiros, de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho.",
+   "text": "(wa-laqad sabaqat kalimatuna) – que não é revogada – (li-'ibadina l-mursalina), de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho.",
    "backSentences": [
-    "And Our word has preceded, which is not revoked, for Our servants the messengers, that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome."
+    "(wa-laqad sabaqat kalimatuna) – which is not revoked – (li-'ibadina l-mursalina), that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome."
    ],
-   "backTranslation": "And Our word has preceded, which is not revoked, for Our servants the messengers, that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which is not revoked – (li-'ibadina l-mursalina), that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -40023,14 +40185,24 @@
    "id": "quran:37:172",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "E precedeu a Nossa palavra, que não é revogada, para os Nossos servos Mensageiros, de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho."
+    "(wa-laqad sabaqat kalimatuna) – que não é revogada – (li-'ibadina l-mursalina), de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho."
    ],
-   "text": "E precedeu a Nossa palavra, que não é revogada, para os Nossos servos Mensageiros, de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho.",
+   "text": "(wa-laqad sabaqat kalimatuna) – que não é revogada – (li-'ibadina l-mursalina), de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho.",
    "backSentences": [
-    "And Our word has preceded, which is not revoked, for Our servants the messengers, that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome."
+    "(wa-laqad sabaqat kalimatuna) – which is not revoked – (li-'ibadina l-mursalina), that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome."
    ],
-   "backTranslation": "And Our word has preceded, which is not revoked, for Our servants the messengers, that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which is not revoked – (li-'ibadina l-mursalina), that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -40040,14 +40212,24 @@
    "id": "quran:37:173",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "E precedeu a Nossa palavra, que não é revogada, para os Nossos servos Mensageiros, de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho."
+    "(wa-laqad sabaqat kalimatuna) – que não é revogada – (li-'ibadina l-mursalina), de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho."
    ],
-   "text": "E precedeu a Nossa palavra, que não é revogada, para os Nossos servos Mensageiros, de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho.",
+   "text": "(wa-laqad sabaqat kalimatuna) – que não é revogada – (li-'ibadina l-mursalina), de que têm a vitória sobre os seus inimigos pela prova e pela força, e de que os Nossos soldados, que lutam no Nosso caminho, são os vencedores dos seus inimigos em toda a situação, quanto ao fim e ao desfecho.",
    "backSentences": [
-    "And Our word has preceded, which is not revoked, for Our servants the messengers, that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome."
+    "(wa-laqad sabaqat kalimatuna) – which is not revoked – (li-'ibadina l-mursalina), that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome."
    ],
-   "backTranslation": "And Our word has preceded, which is not revoked, for Our servants the messengers, that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which is not revoked – (li-'ibadina l-mursalina), that they have victory over their enemies by proof and power, and that Our fighters who strive on Our path are the victorious over their enemies in every situation with regard to the end and outcome.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -41796,24 +41978,38 @@
    "id": "quran:39:9",
    "ar": "أهذا الكافر المتمتع بكفره خير، أم من هو عابد لربه طائع له، يقضي ساعات الليل في القيام والسجود لله، يخاف عذاب الآخرة، ويأمُل رحمة ربه؟ قل -أيها الرسول-: هل يستوي الذين يعلمون ربهم ودينهم الحق والذين لا يعلمون شيئًا من ذلك؟ لا يستوون. إنما يتذكر ويعرف الفرق أصحاب العقول السليمة.",
    "sentences": [
-    "É melhor este descrente que goza a sua descrença, ou aquele que serve o seu Senhor e Lhe obedece, passa as horas da noite em pé e em prostração perante Allah, teme o castigo da Outra Vida e espera a misericórdia do seu Senhor?",
-    "Diz, ó Mensageiro: São iguais os que conhecem o seu Senhor e a sua religião verdadeira e os que nada disso sabem?",
+    "É melhor este descrente que goza a sua descrença, ou aquele que serve o seu Senhor e Lhe obedece, passa as horas da noite em pé e em prostração perante Allah, teme o castigo da Outra Vida e espera (rahmata rabbihi)?",
+    "(qul) – ó Mensageiro – (hal yastawi lladhina ya'lamun) – conhecem o seu Senhor e a sua religião verdadeira, e os que nada disso sabem?",
     "Não são iguais.",
     "Só se lembra e reconhece a diferença quem tem são entendimento."
    ],
-   "text": "É melhor este descrente que goza a sua descrença, ou aquele que serve o seu Senhor e Lhe obedece, passa as horas da noite em pé e em prostração perante Allah, teme o castigo da Outra Vida e espera a misericórdia do seu Senhor? Diz, ó Mensageiro: São iguais os que conhecem o seu Senhor e a sua religião verdadeira e os que nada disso sabem? Não são iguais. Só se lembra e reconhece a diferença quem tem são entendimento.",
+   "text": "É melhor este descrente que goza a sua descrença, ou aquele que serve o seu Senhor e Lhe obedece, passa as horas da noite em pé e em prostração perante Allah, teme o castigo da Outra Vida e espera (rahmata rabbihi)? (qul) – ó Mensageiro – (hal yastawi lladhina ya'lamun) – conhecem o seu Senhor e a sua religião verdadeira, e os que nada disso sabem? Não são iguais. Só se lembra e reconhece a diferença quem tem são entendimento.",
    "backSentences": [
-    "Is this disbeliever who enjoys his disbelief better, or the one who serves his Lord and obeys Him, spends the hours of the night in standing and prostration to Allah, fears the punishment of the Hereafter and hopes for the mercy of his Lord?",
-    "Say, O Messenger: Are those who know their Lord and their true religion and those who know nothing of that equal?",
+    "Is this disbeliever who enjoys his disbelief better, or the one who serves his Lord and obeys Him, spends the hours of the night in standing and prostration to Allah, fears the punishment of the Hereafter and hopes for (rahmata rabbihi)?",
+    "(qul) – O Messenger – (hal yastawi lladhina ya'lamun) – know their Lord and their true religion, and those who know nothing of that?",
     "They are not equal.",
     "Only one of sound mind takes heed and recognizes the difference."
    ],
-   "backTranslation": "Is this disbeliever who enjoys his disbelief better, or the one who serves his Lord and obeys Him, spends the hours of the night in standing and prostration to Allah, fears the punishment of the Hereafter and hopes for the mercy of his Lord? Say, O Messenger: Are those who know their Lord and their true religion and those who know nothing of that equal? They are not equal. Only one of sound mind takes heed and recognizes the difference.",
+   "backTranslation": "Is this disbeliever who enjoys his disbelief better, or the one who serves his Lord and obeys Him, spends the hours of the night in standing and prostration to Allah, fears the punishment of the Hereafter and hopes for (rahmata rabbihi)? (qul) – O Messenger – (hal yastawi lladhina ya'lamun) – know their Lord and their true religion, and those who know nothing of that? They are not equal. Only one of sound mind takes heed and recognizes the difference.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:9",
+     "ar": "رحمة ربه"
+    },
+    {
+     "ref": "39:9",
+     "ar": "قل"
+    },
+    {
+     "ref": "39:9",
+     "ar": "هل يستوي الذين يعلمون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42066,18 +42262,28 @@
    "id": "quran:39:21",
    "ar": "ألم تر -أيها الرسول- أن الله أنزل من السحاب مطرًا فأدخله في الأرض، وجعله عيونًا نابعة ومياهًا جارية، ثم يُخْرج بهذا الماء زرعًا مختلفًا ألوانه وأنواعه، ثم ييبس بعد خضرته ونضارته، فتراه مصفرًا لونه، ثم يجعله حطامًا متكسِّرًا متفتتًا؟ إن في فِعْل الله ذلك لَذكرى وموعظة لأصحاب العقول السليمة.",
    "sentences": [
-    "Não viste, ó Mensageiro, que Allah fez descer das nuvens chuva, a fez entrar na terra e a fez nascentes que brotam e águas correntes, depois faz sair com esta água searas de cores e espécies diversas, depois secam após o seu verde e frescura, de modo que as vês amarelas na cor, depois faz delas palha quebrada e desfeita?",
+    "(alam tara) – ó Mensageiro – (anna llaha anzala min) – as nuvens, chuva; e fê-la entrar na terra e fê-la nascentes que brotam e águas correntes, depois faz sair com esta água searas de cores e espécies diversas, depois secam após o seu verde e frescura, de modo que as vês amarelas na cor, depois faz delas palha quebrada e desfeita?",
     "Por certo, neste agir de Allah há uma lembrança e advertência para os de são entendimento."
    ],
-   "text": "Não viste, ó Mensageiro, que Allah fez descer das nuvens chuva, a fez entrar na terra e a fez nascentes que brotam e águas correntes, depois faz sair com esta água searas de cores e espécies diversas, depois secam após o seu verde e frescura, de modo que as vês amarelas na cor, depois faz delas palha quebrada e desfeita? Por certo, neste agir de Allah há uma lembrança e advertência para os de são entendimento.",
+   "text": "(alam tara) – ó Mensageiro – (anna llaha anzala min) – as nuvens, chuva; e fê-la entrar na terra e fê-la nascentes que brotam e águas correntes, depois faz sair com esta água searas de cores e espécies diversas, depois secam após o seu verde e frescura, de modo que as vês amarelas na cor, depois faz delas palha quebrada e desfeita? Por certo, neste agir de Allah há uma lembrança e advertência para os de são entendimento.",
    "backSentences": [
-    "Have you not seen, O Messenger, that Allah sent down rain from the clouds, made it enter the earth and made it gushing springs and flowing waters, then brings forth with this water crops whose colors and kinds differ, then it dries after its greenness and freshness, so that you see it yellow in color, then He makes it broken, crumbled straw?",
+    "(alam tara) – O Messenger – (anna llaha anzala min) – the clouds, rain; and He made it enter the earth and made it gushing springs and flowing waters, then brings forth with this water crops whose colors and kinds differ, then it dries after its greenness and freshness, so that you see it yellow in color, then He makes it broken, crumbled straw?",
     "Truly, in this doing of Allah is a reminder and admonition for people of sound mind."
    ],
-   "backTranslation": "Have you not seen, O Messenger, that Allah sent down rain from the clouds, made it enter the earth and made it gushing springs and flowing waters, then brings forth with this water crops whose colors and kinds differ, then it dries after its greenness and freshness, so that you see it yellow in color, then He makes it broken, crumbled straw? Truly, in this doing of Allah is a reminder and admonition for people of sound mind.",
+   "backTranslation": "(alam tara) – O Messenger – (anna llaha anzala min) – the clouds, rain; and He made it enter the earth and made it gushing springs and flowing waters, then brings forth with this water crops whose colors and kinds differ, then it dries after its greenness and freshness, so that you see it yellow in color, then He makes it broken, crumbled straw? Truly, in this doing of Allah is a reminder and admonition for people of sound mind.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:21",
+     "ar": "ألم تر"
+    },
+    {
+     "ref": "39:21",
+     "ar": "أن الله أنزل من"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42197,17 +42403,27 @@
    "id": "quran:39:31",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "Tu, ó Mensageiro, morrerás, e eles morrerão, depois todos vós, ó gente, no Dia da Ressurreição disputareis junto do vosso Senhor, e Ele decide entre vós com justiça e equidade."
+    "(innaka) – ó Mensageiro – (mayyitun wa-innahum mayyitun), depois todos vós, ó gente, no Dia da Ressurreição disputareis junto do vosso Senhor, e Ele decide entre vós com justiça e equidade."
    ],
-   "text": "Tu, ó Mensageiro, morrerás, e eles morrerão, depois todos vós, ó gente, no Dia da Ressurreição disputareis junto do vosso Senhor, e Ele decide entre vós com justiça e equidade.",
+   "text": "(innaka) – ó Mensageiro – (mayyitun wa-innahum mayyitun), depois todos vós, ó gente, no Dia da Ressurreição disputareis junto do vosso Senhor, e Ele decide entre vós com justiça e equidade.",
    "backSentences": [
-    "You, O Messenger, will die, and they will die, then you all, O people, will dispute on the Day of Resurrection with your Lord, and He decides between you with justice and fairness."
+    "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then you all, O people, will dispute on the Day of Resurrection with your Lord, and He decides between you with justice and fairness."
    ],
-   "backTranslation": "You, O Messenger, will die, and they will die, then you all, O people, will dispute on the Day of Resurrection with your Lord, and He decides between you with justice and fairness.",
+   "backTranslation": "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then you all, O people, will dispute on the Day of Resurrection with your Lord, and He decides between you with justice and fairness.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:30",
+     "ar": "إنك"
+    },
+    {
+     "ref": "39:30",
+     "ar": "ميت وإنهم ميتون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -46520,15 +46736,25 @@
    "id": "quran:43:23",
    "ar": "وكذلك ما أرسلنا من قبلك -أيها الرسول- في قرية مِن نذير ينذرهم عقابنا على كفرهم بنا، فأنذروهم وحذَّروهم سخَطنا وحلول عقوبتنا، إلا قال الذين أبطرتهم النعمة من الرؤساء والكبراء: إنَّا وجدنا آباءنا على ملة ودين، وإنا على منهاجهم وطريقتهم مقتدون.",
    "sentences": [
-    "E assim foi: antes de ti, ó Mensageiro, não enviámos a cidade alguma um admoestador que os advertisse do Nosso castigo pela sua descrença em Nós e os pusesse de sobreaviso contra a Nossa ira e a chegada do Nosso castigo, sem que dissessem aqueles a quem a abundância tornou arrogantes, dos chefes e notáveis: Encontrámos os nossos pais numa comunidade e religião, e seguimos o seu caminho e a sua via."
+    "(wa-kadhalika ma arsalna min qablika) – ó Mensageiro – (fi qaryatin min nadhirin) – admoestador que os advertisse do Nosso castigo pela sua descrença em Nós e os pusesse de sobreaviso contra a Nossa ira e a chegada do Nosso castigo, sem que dissessem aqueles a quem a abundância tornou arrogantes, dos chefes e notáveis: Encontrámos os nossos pais numa comunidade e religião, e seguimos o seu caminho e a sua via."
    ],
-   "text": "E assim foi: antes de ti, ó Mensageiro, não enviámos a cidade alguma um admoestador que os advertisse do Nosso castigo pela sua descrença em Nós e os pusesse de sobreaviso contra a Nossa ira e a chegada do Nosso castigo, sem que dissessem aqueles a quem a abundância tornou arrogantes, dos chefes e notáveis: Encontrámos os nossos pais numa comunidade e religião, e seguimos o seu caminho e a sua via.",
+   "text": "(wa-kadhalika ma arsalna min qablika) – ó Mensageiro – (fi qaryatin min nadhirin) – admoestador que os advertisse do Nosso castigo pela sua descrença em Nós e os pusesse de sobreaviso contra a Nossa ira e a chegada do Nosso castigo, sem que dissessem aqueles a quem a abundância tornou arrogantes, dos chefes e notáveis: Encontrámos os nossos pais numa comunidade e religião, e seguimos o seu caminho e a sua via.",
    "backSentences": [
-    "And so it was: We did not send before you, O Messenger, into any town a warner who warned them of Our punishment for their disbelief in Us and cautioned them about Our wrath and the coming of Our punishment, without those whom the blessing had made arrogant, of the chiefs and notables, saying: We found our fathers on a creed and religion, and we follow their way and their path."
+    "(wa-kadhalika ma arsalna min qablika) – O Messenger – (fi qaryatin min nadhirin) – a warner who warned them of Our punishment for their disbelief in Us and cautioned them about Our wrath and the coming of Our punishment, without those whom the blessing had made arrogant, of the chiefs and notables, saying: We found our fathers on a creed and religion, and we follow their way and their path."
    ],
-   "backTranslation": "And so it was: We did not send before you, O Messenger, into any town a warner who warned them of Our punishment for their disbelief in Us and cautioned them about Our wrath and the coming of Our punishment, without those whom the blessing had made arrogant, of the chiefs and notables, saying: We found our fathers on a creed and religion, and we follow their way and their path.",
+   "backTranslation": "(wa-kadhalika ma arsalna min qablika) – O Messenger – (fi qaryatin min nadhirin) – a warner who warned them of Our punishment for their disbelief in Us and cautioned them about Our wrath and the coming of Our punishment, without those whom the blessing had made arrogant, of the chiefs and notables, saying: We found our fathers on a creed and religion, and we follow their way and their path.",
    "glossaryTerms": [
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:23",
+     "ar": "وكذلك ما أرسلنا من قبلك"
+    },
+    {
+     "ref": "43:23",
+     "ar": "في قرية مِن نذير"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -49116,15 +49342,15 @@
    "id": "quran:46:20",
    "ar": "ويوم يعرض الذين كفروا على النار للعذاب، فيقال لهم توبيخًا: لقد أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها، فاليوم - أيها الكفار- تُجْزَون عذاب الخزي والهوان في النار؛ بما كنتم تتكبرون في الأرض بغير الحق، وبما كنتم تخرجون عن طاعة الله.",
    "sentences": [
-    "E (wa-yawma yu'radu lladhina kafaru 'ala n-nari) para o castigo, ser-lhes-á dito em repreensão: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma), ó descrentes, sereis retribuídos com o castigo da ignomínia e da humilhação no Fogo;",
+    "E (wa-yawma yu'radu lladhina kafaru 'ala n-nari) para o castigo, ser-lhes-á dito em repreensão: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – ó descrentes – (tujzawna 'adhaba) – castigo da ignomínia e da humilhação no Fogo;",
     "por vos ensoberbecerdes (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) e vos afastardes da obediência a Allah."
    ],
-   "text": "E (wa-yawma yu'radu lladhina kafaru 'ala n-nari) para o castigo, ser-lhes-á dito em repreensão: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma), ó descrentes, sereis retribuídos com o castigo da ignomínia e da humilhação no Fogo; por vos ensoberbecerdes (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) e vos afastardes da obediência a Allah.",
+   "text": "E (wa-yawma yu'radu lladhina kafaru 'ala n-nari) para o castigo, ser-lhes-á dito em repreensão: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – ó descrentes – (tujzawna 'adhaba) – castigo da ignomínia e da humilhação no Fogo; por vos ensoberbecerdes (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) e vos afastardes da obediência a Allah.",
    "backSentences": [
-    "And (wa-yawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma), O disbelievers, you are recompensed with the punishment of disgrace and humiliation in the Fire;",
+    "And (wa-yawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – O disbelievers – (tujzawna 'adhaba) – punishment of disgrace and humiliation in the Fire;",
     "because you were arrogant (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) and departed from obedience to Allah."
    ],
-   "backTranslation": "And (wa-yawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma), O disbelievers, you are recompensed with the punishment of disgrace and humiliation in the Fire; because you were arrogant (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) and departed from obedience to Allah.",
+   "backTranslation": "And (wa-yawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – O disbelievers – (tujzawna 'adhaba) – punishment of disgrace and humiliation in the Fire; because you were arrogant (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) and departed from obedience to Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -49145,6 +49371,10 @@
     {
      "ref": "46:20",
      "ar": "في الأرض بغير الحق، وبما كنتم"
+    },
+    {
+     "ref": "46:20",
+     "ar": "تُجْزَون عذاب"
     }
    ],
    "mark": "machine",
@@ -57832,16 +58062,26 @@
    "id": "quran:57:4",
    "ar": "هو الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى -أي علا وارتفع- على عرشه فوق جميع خلقه استواء يليق بجلاله، يعلم ما يدخل في الأرض من حب ومطر وغير ذلك، وما يخرج منها من نبات وزرع وثمار، وما ينزل من السماء من مطر وغيره، وما يعرج فيها من الملائكة والأعمال، وهو سبحانه معكم بعلمه أينما كنتم، والله بصير بأعمالكم التي تعملونها، وسيجازيكم عليها.",
    "sentences": [
-    "Ele é Quem criou os céus e a terra e o que há entre eles em seis dias; depois estabeleceu-Se, isto é, elevou-Se e ascendeu, sobre o Seu Trono, acima de toda a Sua criação, de um modo que convém à Sua majestade; Ele sabe o que penetra na terra de grãos, chuva e outras coisas, e o que dela sai de plantas, cultivos e frutos, e o que desce do céu de chuva e de outras coisas, e o que a ele ascende de anjos e de obras; e Ele, glorificado seja, está convosco pelo Seu conhecimento onde quer que estejais; e Allah vê as obras que fazeis, e retribuir-vos-á por elas."
+    "Ele é Quem criou os céus e a terra e o que há entre eles (fi sittati ayyamin thumma stawa) – isto é, elevou-Se e ascendeu – ('ala) o Seu Trono, acima de toda a Sua criação, de um modo que convém à Sua majestade; Ele sabe o que penetra na terra de grãos, chuva e outras coisas, e o que dela sai de plantas, cultivos e frutos, e o que desce do céu de chuva e de outras coisas, e o que a ele ascende de anjos e de obras; e Ele, glorificado seja, está convosco pelo Seu conhecimento onde quer que estejais; e Allah vê as obras que fazeis, e retribuir-vos-á por elas."
    ],
-   "text": "Ele é Quem criou os céus e a terra e o que há entre eles em seis dias; depois estabeleceu-Se, isto é, elevou-Se e ascendeu, sobre o Seu Trono, acima de toda a Sua criação, de um modo que convém à Sua majestade; Ele sabe o que penetra na terra de grãos, chuva e outras coisas, e o que dela sai de plantas, cultivos e frutos, e o que desce do céu de chuva e de outras coisas, e o que a ele ascende de anjos e de obras; e Ele, glorificado seja, está convosco pelo Seu conhecimento onde quer que estejais; e Allah vê as obras que fazeis, e retribuir-vos-á por elas.",
+   "text": "Ele é Quem criou os céus e a terra e o que há entre eles (fi sittati ayyamin thumma stawa) – isto é, elevou-Se e ascendeu – ('ala) o Seu Trono, acima de toda a Sua criação, de um modo que convém à Sua majestade; Ele sabe o que penetra na terra de grãos, chuva e outras coisas, e o que dela sai de plantas, cultivos e frutos, e o que desce do céu de chuva e de outras coisas, e o que a ele ascende de anjos e de obras; e Ele, glorificado seja, está convosco pelo Seu conhecimento onde quer que estejais; e Allah vê as obras que fazeis, e retribuir-vos-á por elas.",
    "backSentences": [
-    "He is the One who created the heavens and the earth and what is between them in six days, then rose, that is, ascended and was exalted, over His Throne, above all His creation, a rising that befits His majesty; He knows what enters the earth of seeds, rain and other things, and what comes out of it of plants, crops and fruits, and what comes down from the sky of rain and other things, and what ascends into it of the angels and the deeds; and He, glorified is He, is with you by His knowledge wherever you are; and Allah sees your deeds which you do, and He will recompense you for them."
+    "He is the One who created the heavens and the earth and what is between them (fi sittati ayyamin thumma stawa) – that is, He ascended and was exalted – ('ala) His Throne, above all His creation, a rising that befits His majesty; He knows what enters the earth of seeds, rain and other things, and what comes out of it of plants, crops and fruits, and what comes down from the sky of rain and other things, and what ascends into it of the angels and the deeds; and He, glorified is He, is with you by His knowledge wherever you are; and Allah sees your deeds which you do, and He will recompense you for them."
    ],
-   "backTranslation": "He is the One who created the heavens and the earth and what is between them in six days, then rose, that is, ascended and was exalted, over His Throne, above all His creation, a rising that befits His majesty; He knows what enters the earth of seeds, rain and other things, and what comes out of it of plants, crops and fruits, and what comes down from the sky of rain and other things, and what ascends into it of the angels and the deeds; and He, glorified is He, is with you by His knowledge wherever you are; and Allah sees your deeds which you do, and He will recompense you for them.",
+   "backTranslation": "He is the One who created the heavens and the earth and what is between them (fi sittati ayyamin thumma stawa) – that is, He ascended and was exalted – ('ala) His Throne, above all His creation, a rising that befits His majesty; He knows what enters the earth of seeds, rain and other things, and what comes out of it of plants, crops and fruits, and what comes down from the sky of rain and other things, and what ascends into it of the angels and the deeds; and He, glorified is He, is with you by His knowledge wherever you are; and Allah sees your deeds which you do, and He will recompense you for them.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:4",
+     "ar": "في ستة أيام، ثم استوى"
+    },
+    {
+     "ref": "57:4",
+     "ar": "على"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -58100,21 +58340,31 @@
    "id": "quran:57:20",
    "ar": "اعلموا -أيها الناس- أنما الحياة الدنيا لعب ولهو، تلعب بها الأبدان وتلهو بها القلوب، وزينة تتزينون بها، وتفاخر بينكم بمتاعها، وتكاثر بالعدد في الأموال والأولاد، مثلها كمثل مطر أعجب الزُّرَّاع نباته، ثم يهيج هذا النبات فييبس، فتراه مصفرًا بعد خضرته، ثم يكون فُتاتًا يابسًا متهشمًا، وفي الآخرة عذاب شديد للكفار ومغفرة من الله ورضوان لأهل الإيمان. وما الحياة الدنيا لمن عمل لها ناسيًا آخرته إلا متاع الغرور.",
    "sentences": [
-    "Sabei, ó pessoas, que a vida mundana é apenas jogo e divertimento, com que os corpos brincam e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé.",
+    "(i'lamu) – ó pessoas – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé.",
     "E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório."
    ],
-   "text": "Sabei, ó pessoas, que a vida mundana é apenas jogo e divertimento, com que os corpos brincam e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé. E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório.",
+   "text": "(i'lamu) – ó pessoas – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé. E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório.",
    "backSentences": [
-    "Know, O people, that the life of this world is only play and amusement, with which bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith.",
+    "(i'lamu) – O people – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith.",
     "And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion."
    ],
-   "backTranslation": "Know, O people, that the life of this world is only play and amusement, with which bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith. And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion.",
+   "backTranslation": "(i'lamu) – O people – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith. And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.dunya",
     "m.iman",
     "m.kuffar"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:20",
+     "ar": "اعلموا"
+    },
+    {
+     "ref": "57:20",
+     "ar": "أنما الحياة الدنيا لعب ولهو"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -59091,15 +59341,15 @@
    "id": "quran:60:8",
    "ar": "لا ينهاكم الله -أيها المؤمنون- عن الذين لم يقاتلوكم من الكفار بسبب الدين، ولم يخرجوكم من دياركم أن تكرموهم بالخير، وتعدلوا فيهم بإحسانكم إليهم وبرِّكم بهم. إن الله يحب الذين يعدلون في أقوالهم وأفعالهم.",
    "sentences": [
-    "Allah não vos proíbe, ó crentes, quanto aos descrentes que não vos combateram por causa (ad-dini wa-lam yukhrijukum min diyarikum an) os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles.",
+    "(la yanhakumu llahu) – ó crentes – ('ani lladhina lam yuqatilukum) – dos descrentes, por causa (ad-dini wa-lam yukhrijukum min diyarikum an) os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles.",
     "Allah ama os que são justos nas suas palavras e ações."
    ],
-   "text": "Allah não vos proíbe, ó crentes, quanto aos descrentes que não vos combateram por causa (ad-dini wa-lam yukhrijukum min diyarikum an) os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles. Allah ama os que são justos nas suas palavras e ações.",
+   "text": "(la yanhakumu llahu) – ó crentes – ('ani lladhina lam yuqatilukum) – dos descrentes, por causa (ad-dini wa-lam yukhrijukum min diyarikum an) os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles. Allah ama os que são justos nas suas palavras e ações.",
    "backSentences": [
-    "Allah does not forbid you, O believers, regarding those of the disbelievers who have not fought you because of (ad-dini wa-lam yukhrijukum min diyarikum an) honouring them with good and dealing justly with them by your kindness to them and your goodness towards them.",
+    "(la yanhakumu llahu) – O believers – ('ani lladhina lam yuqatilukum) – of the disbelievers, because of (ad-dini wa-lam yukhrijukum min diyarikum an) honouring them with good and dealing justly with them by your kindness to them and your goodness towards them.",
     "Allah loves those who are just in their words and deeds."
    ],
-   "backTranslation": "Allah does not forbid you, O believers, regarding those of the disbelievers who have not fought you because of (ad-dini wa-lam yukhrijukum min diyarikum an) honouring them with good and dealing justly with them by your kindness to them and your goodness towards them. Allah loves those who are just in their words and deeds.",
+   "backTranslation": "(la yanhakumu llahu) – O believers – ('ani lladhina lam yuqatilukum) – of the disbelievers, because of (ad-dini wa-lam yukhrijukum min diyarikum an) honouring them with good and dealing justly with them by your kindness to them and your goodness towards them. Allah loves those who are just in their words and deeds.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -59109,6 +59359,14 @@
     {
      "ref": "60:8",
      "ar": "الدين، ولم يخرجوكم من دياركم أن"
+    },
+    {
+     "ref": "60:8",
+     "ar": "لا ينهاكم الله"
+    },
+    {
+     "ref": "60:8",
+     "ar": "عن الذين لم يقاتلوكم"
     }
    ],
    "mark": "machine",
@@ -61103,22 +61361,32 @@
    "sentences": [
     "(Nun): já se falou das letras isoladas no início da surata al-Baqarah.",
     "Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos.",
-    "Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; e tu, ó Mensageiro, és certamente de um caráter grandioso, que é o que o Alcorão contém de nobres virtudes;",
+    "Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; (wa-innaka) – ó Mensageiro – (la-'ala khuluqin 'azimin) – que é o que o Alcorão contém de nobres virtudes;",
     "pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia."
    ],
-   "text": "(Nun): já se falou das letras isoladas no início da surata al-Baqarah. Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos. Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; e tu, ó Mensageiro, és certamente de um caráter grandioso, que é o que o Alcorão contém de nobres virtudes; pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia.",
+   "text": "(Nun): já se falou das letras isoladas no início da surata al-Baqarah. Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos. Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; (wa-innaka) – ó Mensageiro – (la-'ala khuluqin 'azimin) – que é o que o Alcorão contém de nobres virtudes; pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin) – which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin) – which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -61131,22 +61399,32 @@
    "sentences": [
     "(Nun): já se falou das letras isoladas no início da surata al-Baqarah.",
     "Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos.",
-    "Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; e tu, ó Mensageiro, és certamente de um caráter grandioso, que é o que o Alcorão contém de nobres virtudes;",
+    "Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; (wa-innaka) – ó Mensageiro – (la-'ala khuluqin 'azimin) – que é o que o Alcorão contém de nobres virtudes;",
     "pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia."
    ],
-   "text": "(Nun): já se falou das letras isoladas no início da surata al-Baqarah. Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos. Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; e tu, ó Mensageiro, és certamente de um caráter grandioso, que é o que o Alcorão contém de nobres virtudes; pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia.",
+   "text": "(Nun): já se falou das letras isoladas no início da surata al-Baqarah. Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos. Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; (wa-innaka) – ó Mensageiro – (la-'ala khuluqin 'azimin) – que é o que o Alcorão contém de nobres virtudes; pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin) – which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin) – which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -61159,22 +61437,32 @@
    "sentences": [
     "(Nun): já se falou das letras isoladas no início da surata al-Baqarah.",
     "Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos.",
-    "Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; e tu, ó Mensageiro, és certamente de um caráter grandioso, que é o que o Alcorão contém de nobres virtudes;",
+    "Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; (wa-innaka) – ó Mensageiro – (la-'ala khuluqin 'azimin) – que é o que o Alcorão contém de nobres virtudes;",
     "pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia."
    ],
-   "text": "(Nun): já se falou das letras isoladas no início da surata al-Baqarah. Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos. Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; e tu, ó Mensageiro, és certamente de um caráter grandioso, que é o que o Alcorão contém de nobres virtudes; pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia.",
+   "text": "(Nun): já se falou das letras isoladas no início da surata al-Baqarah. Allah jura pelo cálamo com que escrevem os anjos e as pessoas, e pelo que escrevem de bem, de proveito e de conhecimentos. Tu não és, ó Mensageiro, por causa da graça de Allah sobre ti, a profecia e a mensagem, fraco de juízo nem insensato de opinião; e, pelas dificuldades que enfrentas ao transmitir a mensagem, terás certamente uma grandiosa recompensa, nem diminuída nem interrompida; (wa-innaka) – ó Mensageiro – (la-'ala khuluqin 'azimin) – que é o que o Alcorão contém de nobres virtudes; pois cumprir o Alcorão era a sua índole: fazia o que ele ordenava e abstinha-se do que ele proibia.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin) – which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin) – which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -67200,18 +67488,30 @@
    "id": "quran:76:23",
    "ar": "إنا نحن نَزَّلْنا عليك -أيها الرسول- القرآن تنزيلا من عندنا؛ لتذكر الناس بما فيه من الوعد والوعيد والثواب والعقاب.",
    "sentences": [
-    "Nós fizemos descer sobre ti, ó Mensageiro, o Alcorão, uma descida da Nossa parte;",
+    "(inna nahnu nazzalna 'alayka) – ó Mensageiro – (al-qur'ana tanzilan) – da Nossa parte;",
     "para que lembres às pessoas o que ele contém de promessa e ameaça, de recompensa e castigo."
    ],
-   "text": "Nós fizemos descer sobre ti, ó Mensageiro, o Alcorão, uma descida da Nossa parte; para que lembres às pessoas o que ele contém de promessa e ameaça, de recompensa e castigo.",
+   "text": "(inna nahnu nazzalna 'alayka) – ó Mensageiro – (al-qur'ana tanzilan) – da Nossa parte; para que lembres às pessoas o que ele contém de promessa e ameaça, de recompensa e castigo.",
    "backSentences": [
-    "We have sent down the Quran to you, O Messenger, a sending down from Us;",
+    "(inna nahnu nazzalna 'alayka) – O Messenger – (al-qur'ana tanzilan) – from Us;",
     "so that you may remind people of what is in it of promise and threat, reward and punishment."
    ],
-   "backTranslation": "We have sent down the Quran to you, O Messenger, a sending down from Us; so that you may remind people of what is in it of promise and threat, reward and punishment.",
+   "backTranslation": "(inna nahnu nazzalna 'alayka) – O Messenger – (al-qur'ana tanzilan) – from Us; so that you may remind people of what is in it of promise and threat, reward and punishment.",
    "glossaryTerms": [
-    "m.quran",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.quran": "inside the ayah words kept in transliteration (decision 101), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "76:23",
+     "ar": "إنا نحن نَزَّلْنا عليك"
+    },
+    {
+     "ref": "76:23",
+     "ar": "القرآن تنزيلا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -74510,18 +74810,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo.",
-    "O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
+    "(inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
    ],
-   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
+   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. (inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
    "backSentences": [
     "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment.",
-    "Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
    ],
-   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
+   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -74533,18 +74843,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo.",
-    "O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
+    "(inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
    ],
-   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
+   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. (inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
    "backSentences": [
     "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment.",
-    "Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
    ],
-   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
+   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -74556,18 +74876,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo.",
-    "O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
+    "(inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
    ],
-   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
+   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. (inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
    "backSentences": [
     "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment.",
-    "Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
    ],
-   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
+   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -74579,18 +74909,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo.",
-    "O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
+    "(inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente."
    ],
-   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. O teu Senhor, ó Mensageiro, está à espreita de quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
+   "text": "Estes foram os que tiranizaram e cometeram injustiça nas terras de Allah, multiplicando nelas a corrupção com a sua injustiça; então o teu Senhor derramou sobre eles um castigo severo. (inna rabbaka) – ó Mensageiro – (la-bi-l-mirsadi) – para quem Lhe desobedece; dá-lhe um pouco de prazo e depois o apanha com a apreensão de um Poderoso, Onipotente.",
    "backSentences": [
     "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment.",
-    "Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful."
    ],
-   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. Your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
+   "backTranslation": "These were the ones who tyrannised and did injustice in the lands of Allah, multiplying corruption in them with their injustice; so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (la-bi-l-mirsadi) – for whoever disobeys Him; He gives him a little respite and then seizes him with the seizing of One Mighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -76674,15 +77014,25 @@
    "id": "quran:97:2",
    "ar": "وما أدراك -أيها النبي- ما ليلة القدر والشرف؟",
    "sentences": [
-    "E o que te faz saber, ó Profeta, o que é a Noite do Decreto e da honra?"
+    "(wa-ma adraka) – ó Profeta – (ma laylatu l-qadri) e da honra?"
    ],
-   "text": "E o que te faz saber, ó Profeta, o que é a Noite do Decreto e da honra?",
+   "text": "(wa-ma adraka) – ó Profeta – (ma laylatu l-qadri) e da honra?",
    "backSentences": [
-    "And what makes you know, O Prophet, what the Night of Decree and honour is?"
+    "(wa-ma adraka) – O Prophet – (ma laylatu l-qadri) and of honour?"
    ],
-   "backTranslation": "And what makes you know, O Prophet, what the Night of Decree and honour is?",
+   "backTranslation": "(wa-ma adraka) – O Prophet – (ma laylatu l-qadri) and of honour?",
    "glossaryTerms": [
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "97:2",
+     "ar": "وما أدراك"
+    },
+    {
+     "ref": "97:2",
+     "ar": "ما ليلة القدر"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
