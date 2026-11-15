@@ -1,0 +1,2202 @@
+{
+ "lang": "ja",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Japanese by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Japanese has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 1170,
+  "rows": 2340
+ },
+ "rows": [
+  {
+   "id": "3365:sharh",
+   "hadith": "3365",
+   "field": "sharh",
+   "ar": "سُئلَ النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله؟ \nفقال: الصلاة المفروضة في وقتِها الذي حَدَّده الشارع، \nثم بر الوالدين، بالإحسان إليهما، والقيام بحقهما، وترك عقوقهما، \nثم الجهاد في سبيل الله، لإعلاء كلمة الله عز وجل، والدفاع عن دين الإسلام وأهله، وإظهار شعائره، وذلك بالنفس والمال.\n\nقال ابن مسعود رضي الله عنه: أخبرني بهذه الأعمال؛ ولو قلت له: ثم أي؟ لزادني.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3365",
+   "sentences": [
+    "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» と尋ねられた。",
+    "すると彼は言った。義務づけられた礼拝を、法の制定者が定めたその時間に行うことである。",
+    "«ثم بر الوالدين» 、すなわち両親に善くし、その権利を果たし、不孝を捨てることによる。",
+    "«ثم الجهاد في سبيل الله» 、すなわち偉大にして荘厳なるアッラーの御言葉を高め、イスラームの宗教とその民を守り、その象徴を示すためであり、それは自らと財産によって行う。",
+    "イブン・マスウード（アッラーのご満悦あれ）は言った。彼は私にこれらの行いを教えてくれた。",
+    "もし私が彼に、それから何か、と言っていたなら、",
+    "彼は私にさらに与えてくれただろう。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» と尋ねられた。\n\nすると彼は言った。義務づけられた礼拝を、法の制定者が定めたその時間に行うことである。\n\n«ثم بر الوالدين» 、すなわち両親に善くし、その権利を果たし、不孝を捨てることによる。\n\n«ثم الجهاد في سبيل الله» 、すなわち偉大にして荘厳なるアッラーの御言葉を高め、イスラームの宗教とその民を守り、その象徴を示すためであり、それは自らと財産によって行う。\n\nイブン・マスウード（アッラーのご満悦あれ）は言った。彼は私にこれらの行いを教えてくれた。 もし私が彼に、それから何か、と言っていたなら、 彼は私にさらに与えてくれただろう。",
+   "backSentences": [
+    "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» he was asked.",
+    "Then he said: performing the obligatory prayer at its time, which the lawgiver set.",
+    "«ثم بر الوالدين», that is, by being good to them, fulfilling their right, and abandoning disobedience to them.",
+    "«ثم الجهاد في سبيل الله», that is, to raise the word of Allah (great and majestic), to defend the religion of Islam and its people, and to show its symbols, and that is with oneself and wealth.",
+    "Ibn Mas'ud (may Allah be pleased with him) said: he taught me these deeds.",
+    "If I had said to him, what next,",
+    "he would have given me more."
+   ],
+   "backTranslation": "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» he was asked. Then he said: performing the obligatory prayer at its time, which the lawgiver set. «ثم بر الوالدين», that is, by being good to them, fulfilling their right, and abandoning disobedience to them. «ثم الجهاد في سبيل الله», that is, to raise the word of Allah (great and majestic), to defend the religion of Islam and its people, and to show its symbols, and that is with oneself and wealth. Ibn Mas'ud (may Allah be pleased with him) said: he taught me these deeds. If I had said to him, what next, he would have given me more.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [
+    "النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله",
+    "ثم بر الوالدين",
+    "ثم الجهاد في سبيل الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "ثم بر الوالدين",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم الجهاد في سبيل الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3365:benefits",
+   "hadith": "3365",
+   "field": "benefits",
+   "ar": [
+    "تَفَاضُل الأعمال فيما بينها بحسب محبة الله لها.",
+    "حثُّ المسلم على الحرص على الأعمال الأفضل فالأفضل.",
+    "تَتَفاوَتُ إجاباتُ النبيِّ صلى الله عليه وسلم عن أفضل الأعمال بحسب اختلاف الأشخاص وأحوالهم، وما هو أكثر نفعًا لكل واحد منهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3365",
+   "sentences": [
+    "行いは、アッラーがそれを愛する度合いに応じて、互いに優劣がある。",
+    "ムスリムが、より優れた行いを順に求めることに熱心であるよう促すこと。",
+    "最も優れた行いについての預言者（アッラーからの祝福と平安あれ）の答えは、人々とその状況の違い、そして彼らの一人一人にとってより益となるものに応じて異なる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "行いは、アッラーがそれを愛する度合いに応じて、互いに優劣がある。",
+    "ムスリムが、より優れた行いを順に求めることに熱心であるよう促すこと。",
+    "最も優れた行いについての預言者（アッラーからの祝福と平安あれ）の答えは、人々とその状況の違い、そして彼らの一人一人にとってより益となるものに応じて異なる。"
+   ],
+   "backSentences": [
+    "The deeds differ in merit among themselves according to Allah's love for them.",
+    "Urging the Muslim to be keen on the better deeds, in order.",
+    "The Prophet's (blessings and peace of Allah be upon him) answers about the best deeds differ according to the difference of people and their situations, and what is more beneficial for each of them."
+   ],
+   "backTranslation": "The deeds differ in merit among themselves according to Allah's love for them. Urging the Muslim to be keen on the better deeds, in order. The Prophet's (blessings and peace of Allah be upon him) answers about the best deeds differ according to the difference of people and their situations, and what is more beneficial for each of them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "アダウィー族のムアーザは、信仰者たちの母アーイシャ（アッラーのご満悦あれ）に尋ね、«ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» と言った。",
+    "するとアーイシャは彼女に言った。あなたは、意地悪さと厳格さのために質問を重ねる、ハワーリジュ派のハルーリー派の者ですか。",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» 月経が、私たちが預言者（アッラーからの祝福と平安あれ）のもとにいた時に、«فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "アダウィー族のムアーザは、信仰者たちの母アーイシャ（アッラーのご満悦あれ）に尋ね、«ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» と言った。\n\nするとアーイシャは彼女に言った。あなたは、意地悪さと厳格さのために質問を重ねる、ハワーリジュ派のハルーリー派の者ですか。\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» 月経が、私たちが預言者（アッラーからの祝福と平安あれ）のもとにいた時に、«فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»",
+   "backSentences": [
+    "Muadha of the Adawi tribe asked the Mother of the Believers Aisha (may Allah be pleased with her), and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة».",
+    "Then Aisha said to her: are you one of the Harurites of the Kharijites, who repeat questions out of spitefulness and strictness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation, at the time when we were with the Prophet (blessings and peace of Allah be upon him), «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»"
+   ],
+   "backTranslation": "Muadha of the Adawi tribe asked the Mother of the Believers Aisha (may Allah be pleased with her), and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة». Then Aisha said to her: are you one of the Harurites of the Kharijites, who repeat questions out of spitefulness and strictness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation, at the time when we were with the Prophet (blessings and peace of Allah be upon him), «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "難癖や論争のための質問をするすべての者を咎めること。",
+    "ハルーリー派とは、クーファ近郊の「ハルーラー」という町にちなむ名で、ハワーリジュ派の一派である。アーイシャが彼女をこの派になぞらえたのは、彼らが自分たちの主張において厳格で、質問が多く、それによって難癖をつけるからである。",
+    "教師は、学ぶため、導きを求めるために尋ねる者に、明らかにして教えること。",
+    "明文によって答えるほうがよい。",
+    "なぜなら、アーイシャ（アッラーのご満悦あれ）は、質問した女性が尋ねた意味には触れなかったからである。",
+    "それは、明文による回答のほうが、反論を断ち切るのにより確実だからである。",
+    "アッラーとその使徒（アッラーからの祝福と平安あれ）の裁定に従うこと。たとえしもべがその英知を知らなくてもである。",
+    "ナワウィーは言った。アーイシャ（アッラーのご満悦あれ）の言葉の意味は、ハワーリジュ派の一派が、月経中の女性に、月経の期間に逃した礼拝の補いを義務づけているということであり、これはムスリムたちの合意に反する。そしてアーイシャが発したこの問いは非難の問いであり、すなわち、これはハルーリー派のやり方であり、なんと悪いやり方か、ということである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "難癖や論争のための質問をするすべての者を咎めること。",
+    "ハルーリー派とは、クーファ近郊の「ハルーラー」という町にちなむ名で、ハワーリジュ派の一派である。アーイシャが彼女をこの派になぞらえたのは、彼らが自分たちの主張において厳格で、質問が多く、それによって難癖をつけるからである。",
+    "教師は、学ぶため、導きを求めるために尋ねる者に、明らかにして教えること。",
+    "明文によって答えるほうがよい。 なぜなら、アーイシャ（アッラーのご満悦あれ）は、質問した女性が尋ねた意味には触れなかったからである。 それは、明文による回答のほうが、反論を断ち切るのにより確実だからである。",
+    "アッラーとその使徒（アッラーからの祝福と平安あれ）の裁定に従うこと。たとえしもべがその英知を知らなくてもである。",
+    "ナワウィーは言った。アーイシャ（アッラーのご満悦あれ）の言葉の意味は、ハワーリジュ派の一派が、月経中の女性に、月経の期間に逃した礼拝の補いを義務づけているということであり、これはムスリムたちの合意に反する。そしてアーイシャが発したこの問いは非難の問いであり、すなわち、これはハルーリー派のやり方であり、なんと悪いやり方か、ということである。"
+   ],
+   "backSentences": [
+    "Rebuking everyone who asks a question for the sake of picking faults and disputation.",
+    "The Harurites is a name derived from a town near Kufa called «Harura», and is a branch of the Kharijites. Aisha likened her to this sect because they are strict in their claims, have many questions, and pick faults with them.",
+    "The teacher makes clear and teaches the one who asks in order to learn and to seek guidance.",
+    "It is better to answer by the explicit text.",
+    "Because Aisha (may Allah be pleased with her) did not touch on the meaning the questioning woman asked about.",
+    "That is because an answer by the explicit text is more certain at cutting off objection.",
+    "Submitting to the ruling of Allah and His messenger (blessings and peace of Allah be upon him), even if the servant does not know its wisdom.",
+    "Al-Nawawi said: the meaning of Aisha's (may Allah be pleased with her) words is that a branch of the Kharijites obliges the menstruating woman to make up for the prayers she missed during the period of menstruation, and this goes against the consensus of the Muslims. And this question Aisha put is a question of rebuke, that is, this is the way of the Harurites, and what a bad way it is."
+   ],
+   "backTranslation": "Rebuking everyone who asks a question for the sake of picking faults and disputation. The Harurites is a name derived from a town near Kufa called «Harura», and is a branch of the Kharijites. Aisha likened her to this sect because they are strict in their claims, have many questions, and pick faults with them. The teacher makes clear and teaches the one who asks in order to learn and to seek guidance. It is better to answer by the explicit text. Because Aisha (may Allah be pleased with her) did not touch on the meaning the questioning woman asked about. That is because an answer by the explicit text is more certain at cutting off objection. Submitting to the ruling of Allah and His messenger (blessings and peace of Allah be upon him), even if the servant does not know its wisdom. Al-Nawawi said: the meaning of Aisha's (may Allah be pleased with her) words is that a branch of the Kharijites obliges the menstruating woman to make up for the prayers she missed during the period of menstruation, and this goes against the consensus of the Muslims. And this question Aisha put is a question of rebuke, that is, this is the way of the Harurites, and what a bad way it is.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4216:sharh",
+   "hadith": "4216",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم : أن الله عفا عن أمته في ثلاثة أحوال:\n\nالأولى: الخطأ، وهو ما صدر منهم دون تعمد، وهو أن يقصد المسلم بفعله شيئًا، فيصادف فعله غير ما قصده. \n\nوالثانية: النسيان، وهو أن يكون المسلم متذكرًا لشيء، ولكن ينساه عند الفعل، فلا إثم في ذلك أيضًا. \n\nوالثالثة: الإكراه ، فقد يُكره العبد على فعل شيء لا يريده مع عدم قدرته على دفع الإكراه، وحينئذٍ لا يقع عليه الإثم أو الحرج.\n\nمع ملاحظة أن موضوع الحديث فيما بين العبد وربه في فعل المحظور، فأما ترك المأمور نسيانًا فلا يسقط، وأما لو ترتب على فعله ذلك جناية فلا يسقط حق المخلوق، كما لو قتل خطًأ، فعليه الدية، أو أتلف سيارة خطأ فعليه الضمان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4216",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、アッラーが三つの場合において自らの共同体（ウンマ）を赦したと伝えている。",
+    "一つ目は誤りであり、それは意図なく彼らに生じたこと、すなわちムスリムが行為によって何かを意図したのに、その行為が意図したものとは別のものに行き当たることである。",
+    "二つ目は忘却であり、それはムスリムが何かを覚えていながら、行う時に忘れてしまうことであり、これにもまた罪はない。",
+    "三つ目は強要であり、しもべは、強要を退ける力がないまま、望まないことを行うよう強いられることがある。その場合、彼に罪や咎は生じない。",
+    "ただし、この伝承の主題は、禁じられたことを行うことにおける、しもべとその主との間のことである点に留意すべきである。命じられたことを忘れて怠ることは免除されず、また、その行為が被害をもたらした場合には、被造物の権利は免除されない。たとえば、誤って人を殺した場合、彼には血の代償（ディヤ）が課され、誤って自動車を壊した場合、彼には弁償が課される。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、アッラーが三つの場合において自らの共同体（ウンマ）を赦したと伝えている。\n\n一つ目は誤りであり、それは意図なく彼らに生じたこと、すなわちムスリムが行為によって何かを意図したのに、その行為が意図したものとは別のものに行き当たることである。\n\n二つ目は忘却であり、それはムスリムが何かを覚えていながら、行う時に忘れてしまうことであり、これにもまた罪はない。\n\n三つ目は強要であり、しもべは、強要を退ける力がないまま、望まないことを行うよう強いられることがある。その場合、彼に罪や咎は生じない。\n\nただし、この伝承の主題は、禁じられたことを行うことにおける、しもべとその主との間のことである点に留意すべきである。命じられたことを忘れて怠ることは免除されず、また、その行為が被害をもたらした場合には、被造物の権利は免除されない。たとえば、誤って人を殺した場合、彼には血の代償（ディヤ）が課され、誤って自動車を壊した場合、彼には弁償が課される。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) relays that Allah forgave his community (umma) in three cases.",
+    "The first is error, which is what arose from them without intent, that is, the Muslim intends something by his act, but his act hits something other than what he intended.",
+    "The second is forgetfulness, which is that the Muslim remembers something but forgets it at the time of doing, and in this too there is no sin.",
+    "The third is compulsion: the servant may be forced to do something he does not want while unable to repel the compulsion. In that case no sin or blame falls on him.",
+    "However, it should be noted that the subject of the hadith is what is between the servant and his Lord in doing the forbidden. Neglecting what was commanded through forgetting is not waived, and when his act results in harm, the right of the created is not waived. For example, if he kills by mistake, the blood-money (diya) is due from him, and if he damages a car by mistake, compensation is due from him."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) relays that Allah forgave his community (umma) in three cases. The first is error, which is what arose from them without intent, that is, the Muslim intends something by his act, but his act hits something other than what he intended. The second is forgetfulness, which is that the Muslim remembers something but forgets it at the time of doing, and in this too there is no sin. The third is compulsion: the servant may be forced to do something he does not want while unable to repel the compulsion. In that case no sin or blame falls on him. However, it should be noted that the subject of the hadith is what is between the servant and his Lord in doing the forbidden. Neglecting what was commanded through forgetting is not waived, and when his act results in harm, the right of the created is not waived. For example, if he kills by mistake, the blood-money (diya) is due from him, and if he damages a car by mistake, compensation is due from him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4216:benefits",
+   "hadith": "4216",
+   "field": "benefits",
+   "ar": [
+    "سعة رحمة الله -عزّ وجل- ولطفه بعباده حيث رفع عنهم الإثم إذا صدرت منهم المعصية على هذه الأحوال الثلاثة.",
+    "فضل الله على النبي محمد صلى الله عليه وسلم وأمته.",
+    "رفعُ الإثم لا يعني رفع الحكم أو الضمان، فمثلًا من نسي الوضوء، وصلى ظانًّا أنه متطهر، فلا إثم عليه بذلك، ولكن عليه الوضوء وإعادة الصلاة.",
+    "لا بد في رفع الإثم بالإكراه من توفر الشروط، مثل أن يكون المكِره قادرًا على تنفيذ ما هدد به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4216",
+   "sentences": [
+    "アッラー（偉大にして荘厳なる）の慈悲の広さと、しもべたちへの優しさ。それは、これら三つの場合に彼らから不服従が生じたとき、彼らから罪を取り除いたということである。",
+    "アッラーの預言者ムハンマド（アッラーからの祝福と平安あれ）とその共同体への恩寵。",
+    "罪が取り除かれることは、裁定や弁償が取り除かれることを意味しない。たとえば、礼拝前の清め（ウドゥー）を忘れ、清浄だと思って礼拝した者には、それによる罪はないが、彼にはウドゥーをやり直し、礼拝をやり直す義務がある。",
+    "強要による罪の取り除きには、条件が満たされることが不可欠である。たとえば、強要する者が、脅した内容を実行する力を持っていることである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "アッラー（偉大にして荘厳なる）の慈悲の広さと、しもべたちへの優しさ。それは、これら三つの場合に彼らから不服従が生じたとき、彼らから罪を取り除いたということである。",
+    "アッラーの預言者ムハンマド（アッラーからの祝福と平安あれ）とその共同体への恩寵。",
+    "罪が取り除かれることは、裁定や弁償が取り除かれることを意味しない。たとえば、礼拝前の清め（ウドゥー）を忘れ、清浄だと思って礼拝した者には、それによる罪はないが、彼にはウドゥーをやり直し、礼拝をやり直す義務がある。",
+    "強要による罪の取り除きには、条件が満たされることが不可欠である。たとえば、強要する者が、脅した内容を実行する力を持っていることである。"
+   ],
+   "backSentences": [
+    "The breadth of the mercy of Allah (great and majestic) and His gentleness toward His servants. That is, in these three cases, when disobedience arose from them, He removed the sin from them.",
+    "The favor of Allah upon the Prophet Muhammad (blessings and peace of Allah be upon him) and his community.",
+    "The removal of sin does not mean the removal of the ruling or of compensation. For example, one who forgot the purification before prayer (wudu) and prayed thinking he was pure has no sin for it, but he has the duty to perform wudu again and repeat the prayer.",
+    "In removing sin by compulsion, conditions must be met. For example, the one who compels must have the power to carry out what he threatened."
+   ],
+   "backTranslation": "The breadth of the mercy of Allah (great and majestic) and His gentleness toward His servants. That is, in these three cases, when disobedience arose from them, He removed the sin from them. The favor of Allah upon the Prophet Muhammad (blessings and peace of Allah be upon him) and his community. The removal of sin does not mean the removal of the ruling or of compensation. For example, one who forgot the purification before prayer (wudu) and prayed thinking he was pure has no sin for it, but he has the duty to perform wudu again and repeat the prayer. In removing sin by compulsion, conditions must be met. For example, the one who compels must have the power to carry out what he threatened.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.ummah",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4302:sharh",
+   "hadith": "4302",
+   "field": "sharh",
+   "ar": "يأمر النبي صلى الله عليه وسلم بثلاثة أمور:\n\nالأول: تقوى الله وذلك بفعل الواجبات، وترك المحرمات، في كل مكان وزمان وحال، في السر والعلانية، وفي العافية والبلاء وغير ذلك.\n\nالثاني: إذا وقعت في سيئة، فافعل بعدها حسنة من صلاة وصدقة وبر وصلة وتوبة وغير ذلك، فإن ذلك يمحو السيئة. \n\nالثالث: عامل الناس بأخلاق حسنة، مِنْ تبسم في وجوههم، ورفق ولين وبذل معروف وكف أذى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は三つのことを命じている。",
+    "一つ目は、アッラーに対するタクワー（畏れ）であり、それは義務を行い、禁じられたことを避けることによって、あらゆる場所、あらゆる時、あらゆる状況において、人知れずも公然とも、無事の時も試練の時も、その他の場合も行うことである。",
+    "二つ目は、悪事に陥ったなら、その後に、礼拝、施し（サダカ）、孝行、親族との絆を保つこと、悔悟などの善行を行いなさいということである。それは悪事を消し去るからである。",
+    "三つ目は、人々に良い品性で接しなさいということであり、それは、彼らに微笑みかけ、穏やかさと優しさをもって、善を施し、害を控えることである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は三つのことを命じている。\n\n一つ目は、アッラーに対するタクワー（畏れ）であり、それは義務を行い、禁じられたことを避けることによって、あらゆる場所、あらゆる時、あらゆる状況において、人知れずも公然とも、無事の時も試練の時も、その他の場合も行うことである。\n\n二つ目は、悪事に陥ったなら、その後に、礼拝、施し（サダカ）、孝行、親族との絆を保つこと、悔悟などの善行を行いなさいということである。それは悪事を消し去るからである。\n\n三つ目は、人々に良い品性で接しなさいということであり、それは、彼らに微笑みかけ、穏やかさと優しさをもって、善を施し、害を控えることである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) commands three things.",
+    "The first is taqwa (fear) toward Allah, which is to do the obligations and avoid the forbidden, in every place, every time and every situation, in secret and in public, in safety and in trial, and in other cases.",
+    "The second is that if you fall into a wrong, then after it do good deeds such as prayer, almsgiving (sadaqa), dutifulness, keeping ties with relatives, repentance and so on. That is because it wipes out the wrong.",
+    "The third is that you treat people with good character, which is to smile at them, with gentleness and kindness, to give good and to withhold harm."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) commands three things. The first is taqwa (fear) toward Allah, which is to do the obligations and avoid the forbidden, in every place, every time and every situation, in secret and in public, in safety and in trial, and in other cases. The second is that if you fall into a wrong, then after it do good deeds such as prayer, almsgiving (sadaqa), dutifulness, keeping ties with relatives, repentance and so on. That is because it wipes out the wrong. The third is that you treat people with good character, which is to smile at them, with gentleness and kindness, to give good and to withhold harm.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4302:benefits",
+   "hadith": "4302",
+   "field": "benefits",
+   "ar": [
+    "فضل الله عزّ وجل على العباد في رحمته ومغفرته وعفوه.",
+    "اشتمل الحديث على الحقوق الثالثة: حق الله بالتقوى، وحق النفس بفعل الحسنات بعد السيئات، وحق الناس بالمعاملة بالأخلاق الحسنة.",
+    "الترغيب في فعل الحسنات بعد السيئات، وحسن الخلق من خصال التقوى، وإنما أفرد بالذكر للحاجة إلى بيانها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "アッラー（偉大にして荘厳なる）がしもべたちに与える、慈悲と赦しと容赦における恩寵。",
+    "このハディースは三つの権利を含んでいる。タクワー（畏れ）によるアッラーの権利、悪事の後に善行を行うことによる自分自身の権利、そして良い品性で接することによる人々の権利である。",
+    "悪事の後に善行を行うことへの奨励。そして良い品性は、タクワー（畏れ）の特質の一つであるが、それを説明する必要があったために、特別に挙げられたのである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "アッラー（偉大にして荘厳なる）がしもべたちに与える、慈悲と赦しと容赦における恩寵。",
+    "このハディースは三つの権利を含んでいる。タクワー（畏れ）によるアッラーの権利、悪事の後に善行を行うことによる自分自身の権利、そして良い品性で接することによる人々の権利である。",
+    "悪事の後に善行を行うことへの奨励。そして良い品性は、タクワー（畏れ）の特質の一つであるが、それを説明する必要があったために、特別に挙げられたのである。"
+   ],
+   "backSentences": [
+    "The favor of Allah (great and majestic) upon the servants in His mercy, forgiveness and pardon.",
+    "This hadith contains three rights: the right of Allah by taqwa (fear), the right of oneself by doing good deeds after wrongs, and the right of people by treating them with good character.",
+    "Encouragement to do good deeds after wrongs. And good character is one of the qualities of taqwa (fear), but it was singled out for mention because of the need to explain it."
+   ],
+   "backTranslation": "The favor of Allah (great and majestic) upon the servants in His mercy, forgiveness and pardon. This hadith contains three rights: the right of Allah by taqwa (fear), the right of oneself by doing good deeds after wrongs, and the right of people by treating them with good character. Encouragement to do good deeds after wrongs. And good character is one of the qualities of taqwa (fear), but it was singled out for mention because of the need to explain it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.dhikr": "«بالذكر» here is plain mention (أفرد بالذكر: singled out for mention), not the remembrance of Allah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4307:sharh",
+   "hadith": "4307",
+   "field": "sharh",
+   "ar": "سَأل رجل النبي صلى الله عليه وسلم أن يرشده إلى عمل إذا عمله أحبه الله وأحبه الناس، فقال له صلى الله عليه وسلم: يحبك الله إذا تركت الفاضل من الدنيا، وما لا ينفعك في الآخرة، وتركت ما قد يكون فيه ضرر في دينك، ويحبك الناس إذا زهدت بما في أيديهم من الدنيا؛ لأنهم يحبونها بطبعهم، ومن زاحمهم عليها أبغضوه، ومن تركها لهم أحبوه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4307",
+   "sentences": [
+    "ある男が預言者（アッラーからの祝福と平安あれ）に、それを行えばアッラーが彼を愛し、人々も彼を愛するような行いを教えてくれるよう求めた。すると預言者は彼に、現世の余分なもの、来世で益とならないもの、そして宗教に害となりうるものを捨てるなら、アッラーはあなたを愛し、人々の手にある現世のものを求めないなら、人々はあなたを愛する、と告げた。",
+    "なぜなら、人々は生まれつきそれを愛しており、それをめぐって彼らと争う者を憎み、それを彼らに譲る者を愛するからである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ある男が預言者（アッラーからの祝福と平安あれ）に、それを行えばアッラーが彼を愛し、人々も彼を愛するような行いを教えてくれるよう求めた。すると預言者は彼に、現世の余分なもの、来世で益とならないもの、そして宗教に害となりうるものを捨てるなら、アッラーはあなたを愛し、人々の手にある現世のものを求めないなら、人々はあなたを愛する、と告げた。 なぜなら、人々は生まれつきそれを愛しており、それをめぐって彼らと争う者を憎み、それを彼らに譲る者を愛するからである。",
+   "backSentences": [
+    "A man asked the Prophet (blessings and peace of Allah be upon him) to direct him to a deed which, if he did it, Allah would love him and people would love him. Then the Prophet told him that if he gave up the surplus of this world, what does not benefit in the Hereafter, and what may harm the religion, Allah would love him, and if he did not seek what is in people's hands of this world, people would love him.",
+    "Because people love it by nature, hate the one who contends with them over it, and love the one who leaves it to them."
+   ],
+   "backTranslation": "A man asked the Prophet (blessings and peace of Allah be upon him) to direct him to a deed which, if he did it, Allah would love him and people would love him. Then the Prophet told him that if he gave up the surplus of this world, what does not benefit in the Hereafter, and what may harm the religion, Allah would love him, and if he did not seek what is in people's hands of this world, people would love him. Because people love it by nature, hate the one who contends with them over it, and love the one who leaves it to them.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4307:benefits",
+   "hadith": "4307",
+   "field": "benefits",
+   "ar": [
+    "فضيلة الزهد في الدنيا، وهو: أن يترك ما لا ينفع في الآخرة.",
+    "الزهد مرتبته أعلى من الورع؛ لأن الورع ترك ما قد يضر، والزهد ترك ما لا ينفع في الآخرة.",
+    "قال السندي: إن الدنيا محبوبة عند الناس فمن يزاحمهم فيها يصير مبغوضًا عندهم بقدر ذلك، ومن تركهم ومحبوبهم يكون محبوبًا في قلوبهم بقدر ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4307",
+   "sentences": [
+    "現世への無欲（ズフド）の徳。それは来世で益とならないものを捨てることである。",
+    "ズフド（無欲）は、慎み（ワラア）よりも位が高い。",
+    "なぜなら、ワラアは害となりうるものを捨てることであり、ズフドは来世で益とならないものを捨てることだからである。",
+    "アッサンディーは言った。現世は人々に愛されており、それをめぐって彼らと争う者は、その分だけ彼らに憎まれる者となり、彼らと彼らの愛するものを手放す者は、その分だけ彼らの心の中で愛される者となる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "現世への無欲（ズフド）の徳。それは来世で益とならないものを捨てることである。",
+    "ズフド（無欲）は、慎み（ワラア）よりも位が高い。 なぜなら、ワラアは害となりうるものを捨てることであり、ズフドは来世で益とならないものを捨てることだからである。",
+    "アッサンディーは言った。現世は人々に愛されており、それをめぐって彼らと争う者は、その分だけ彼らに憎まれる者となり、彼らと彼らの愛するものを手放す者は、その分だけ彼らの心の中で愛される者となる。"
+   ],
+   "backSentences": [
+    "The merit of zuhd (asceticism) toward this world. It is to leave what does not benefit in the Hereafter.",
+    "Zuhd (asceticism) is higher in rank than wara (scrupulousness).",
+    "Because wara is leaving what may harm, and zuhd is leaving what does not benefit in the Hereafter.",
+    "Al-Sindi said: this world is loved by people, so whoever contends with them over it becomes hated by them to that extent, and whoever leaves them and what they love becomes loved in their hearts to that extent."
+   ],
+   "backTranslation": "The merit of zuhd (asceticism) toward this world. It is to leave what does not benefit in the Hereafter. Zuhd (asceticism) is higher in rank than wara (scrupulousness). Because wara is leaving what may harm, and zuhd is leaving what does not benefit in the Hereafter. Al-Sindi said: this world is loved by people, so whoever contends with them over it becomes hated by them to that extent, and whoever leaves them and what they love becomes loved in their hearts to that extent.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:sharh",
+   "hadith": "4714",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ دمَ المسلم حرام، إلا إنْ فعل واحدة من خصال ثلاث: \n\nالأولى: مَن وقع في فاحشة الزنا، وقد تزوج بعقد صحيح؛ فيحل قتله بالرجم. \n\nالثانية: من قَتل نفسًا معصومة عمدًا بغير حق، قُتل بشروطه. \n\nالثالثة: الخارج عن جماعة المسلمين؛ إما بترك دينه الإسلام كله بالردة، أو المفارق بغير ردة بترك بعضه كأهل البغي، وقطاع الطريق، والمحاربين من الخوارج وغيرهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、ムスリムの血は不可侵であり、三つの特性のうち一つを行った場合を除く、と明らかにした。",
+    "一つ目は、姦淫の罪に陥った者で、有効な婚姻契約によって結婚していた者である。",
+    "そのため彼を殺すことが、石打ちによって許される。",
+    "二つ目は、不当に、故意に、保護された命を殺した者であり、その条件に従って殺される。",
+    "三つ目は、ムスリムの集団から離脱した者である。",
+    "それは、棄教によってイスラーム全体である自らの宗教を捨てる者か、あるいは、棄教ではなくその一部を捨てて離れる者であり、たとえば反逆者たち、追いはぎ、ハワーリジュ派などの戦う者たちがそうである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、ムスリムの血は不可侵であり、三つの特性のうち一つを行った場合を除く、と明らかにした。\n\n一つ目は、姦淫の罪に陥った者で、有効な婚姻契約によって結婚していた者である。 そのため彼を殺すことが、石打ちによって許される。\n\n二つ目は、不当に、故意に、保護された命を殺した者であり、その条件に従って殺される。\n\n三つ目は、ムスリムの集団から離脱した者である。 それは、棄教によってイスラーム全体である自らの宗教を捨てる者か、あるいは、棄教ではなくその一部を捨てて離れる者であり、たとえば反逆者たち、追いはぎ、ハワーリジュ派などの戦う者たちがそうである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that the blood of a Muslim is inviolable except if he does one of three traits.",
+    "The first is one who fell into the sin of fornication, and who had married by a valid marriage contract.",
+    "So killing him becomes permitted, by stoning.",
+    "The second is one who killed a protected soul unjustly and deliberately, and he is killed under its conditions.",
+    "The third is the one who has broken away from the group of Muslims.",
+    "That is, the one who abandons his religion which is all of Islam by apostasy, or the one who separates, not by apostasy, by abandoning a part of it, such as the rebels, highway robbers, and fighters such as the Kharijites and others."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that the blood of a Muslim is inviolable except if he does one of three traits. The first is one who fell into the sin of fornication, and who had married by a valid marriage contract. So killing him becomes permitted, by stoning. The second is one who killed a protected soul unjustly and deliberately, and he is killed under its conditions. The third is the one who has broken away from the group of Muslims. That is, the one who abandons his religion which is all of Islam by apostasy, or the one who separates, not by apostasy, by abandoning a part of it, such as the rebels, highway robbers, and fighters such as the Kharijites and others.",
+   "glossaryTerms": [
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:benefits",
+   "hadith": "4714",
+   "field": "benefits",
+   "ar": [
+    "تحريم فعل هذه الخصال الثلاث، وأن من فعل واحدة منها استحق عقوبة القتل: إما كفرًا، وهو المرتد عن الإسلام، وإما حدًّا، وهما: الثيب الزاني، والقاتل عمدًا.",
+    "وجوب حفظ الأعراض ونقائها.",
+    "وجوب احترام المسلم، وأنه معصوم الدم.",
+    "الحث على التزام جماعة المسلمين وعدم مفارقتهم.",
+    "حسن تعليم النبي صلى الله عليه وسلم حيث يَرِدُ كلامُه أحيانًا بالتقسيم؛ لأن التقسيم يحصر المسائل ويجمعها وهو أسرع حفظًا.",
+    "شرع الله الحدودَ؛ لردع الجناة، ولحماية المجتمع ووقايتِه من الجرائم.",
+    "تطبيق هذه الحدود هو من اختصاص ولي الأمر.",
+    "أسباب القتل أكثر من ثلاثة، ولكنها لا تخرج عنها، قال ابن العربي المالكي: ولا تخرج عن هذه الثلاثة بحال، فإنَّ مَن سَحَرَ أو سب نبيَّ الله كفر، فهو داخل في التارك لدينه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "これら三つの特性を行うことの禁止。そのうち一つを行った者は、殺害という刑罰に値する。それは不信仰によるもの、すなわちイスラームから背いた棄教者か、あるいは定められた刑罰（ハッド）によるもの、すなわち、既婚の姦淫者と故意の殺人者である。",
+    "名誉と、その清らかさを守る義務。",
+    "ムスリムを尊重する義務、そして彼の血が不可侵であること。",
+    "ムスリムの集団に従い、彼らから離れないことへの奨励。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の良さ。彼の言葉が、ときに分類の形で伝えられるのである。",
+    "なぜなら、分類は事柄を限定してまとめ、より早く覚えられるからである。",
+    "アッラーは定められた刑罰（ハッド）を定めた。",
+    "犯罪者を抑止し、社会を犯罪から守り、防ぐためである。",
+    "これらの刑罰の執行は、統治者の権限に属する。",
+    "殺害の原因は三つより多いが、それらはこの三つから外れない。マーリク派のイブン・アル＝アラビーは言った。いかなる場合もこの三つから外れない。魔術を行った者や、アッラーの預言者を罵った者は不信仰となり、自らの宗教を捨てる者に含まれるからである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ],
+   "text": [
+    "これら三つの特性を行うことの禁止。そのうち一つを行った者は、殺害という刑罰に値する。それは不信仰によるもの、すなわちイスラームから背いた棄教者か、あるいは定められた刑罰（ハッド）によるもの、すなわち、既婚の姦淫者と故意の殺人者である。",
+    "名誉と、その清らかさを守る義務。",
+    "ムスリムを尊重する義務、そして彼の血が不可侵であること。",
+    "ムスリムの集団に従い、彼らから離れないことへの奨励。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の良さ。彼の言葉が、ときに分類の形で伝えられるのである。 なぜなら、分類は事柄を限定してまとめ、より早く覚えられるからである。",
+    "アッラーは定められた刑罰（ハッド）を定めた。 犯罪者を抑止し、社会を犯罪から守り、防ぐためである。",
+    "これらの刑罰の執行は、統治者の権限に属する。",
+    "殺害の原因は三つより多いが、それらはこの三つから外れない。マーリク派のイブン・アル＝アラビーは言った。いかなる場合もこの三つから外れない。魔術を行った者や、アッラーの預言者を罵った者は不信仰となり、自らの宗教を捨てる者に含まれるからである。"
+   ],
+   "backSentences": [
+    "The prohibition of doing these three traits. Whoever does one of them deserves the punishment of killing, either for disbelief, namely the apostate who turned away from Islam, or by a fixed punishment (hadd), namely the married fornicator and the deliberate killer.",
+    "The duty of guarding honor and its purity.",
+    "The duty of respecting the Muslim, and that his blood is inviolable.",
+    "Encouragement to adhere to the group of Muslims and not to separate from them.",
+    "The goodness of the Prophet's (blessings and peace of Allah be upon him) teaching, in that his speech sometimes comes in the form of division.",
+    "Because division limits and gathers the matters, and is quicker to memorize.",
+    "Allah legislated the fixed punishments (hadd).",
+    "In order to deter criminals and to protect and shield society from crimes.",
+    "Carrying out these punishments belongs to the authority of the ruler.",
+    "The causes of killing are more than three, but they do not go beyond these three. Ibn al-Arabi the Maliki said: in no case do they go beyond these three. Whoever practices magic or insults the Prophet of Allah disbelieves, and is included among the one who abandons his religion."
+   ],
+   "backTranslation": "The prohibition of doing these three traits. Whoever does one of them deserves the punishment of killing, either for disbelief, namely the apostate who turned away from Islam, or by a fixed punishment (hadd), namely the married fornicator and the deliberate killer. The duty of guarding honor and its purity. The duty of respecting the Muslim, and that his blood is inviolable. Encouragement to adhere to the group of Muslims and not to separate from them. The goodness of the Prophet's (blessings and peace of Allah be upon him) teaching, in that his speech sometimes comes in the form of division. Because division limits and gathers the matters, and is quicker to memorize. Allah legislated the fixed punishments (hadd). In order to deter criminals and to protect and shield society from crimes. Carrying out these punishments belongs to the authority of the ruler. The causes of killing are more than three, but they do not go beyond these three. Ibn al-Arabi the Maliki said: in no case do they go beyond these three. Whoever practices magic or insults the Prophet of Allah disbelieves, and is included among the one who abandons his religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:sharh",
+   "hadith": "4968",
+   "field": "sharh",
+   "ar": "شَبَّهَ النبيُّ صلى الله عليه وسلم الصلواتِ الخمس في كلِّ يومٍ وليلةٍ في إزالتِها وتكفيرِها لصغائر الذنوب والخطايا بِنَهْرٍ على بابِ الإنسان يَغتسلُ منه كلَّ يومٍ خمسَ مرات، فلا يبقى مِن دَرَنِهِ ووَسَخِهِ شيءٌ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、昼夜の五回の礼拝が、小さな罪と過ちを消し去り償うことにおいて、人の家の戸口にあり、毎日五回そこで水浴びする川のようなものだとたとえた。そして «فلا يبقى مِن دَرَنِهِ» 、またその汚れも、何一つとして。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、昼夜の五回の礼拝が、小さな罪と過ちを消し去り償うことにおいて、人の家の戸口にあり、毎日五回そこで水浴びする川のようなものだとたとえた。そして «فلا يبقى مِن دَرَنِهِ» 、またその汚れも、何一つとして。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) likened the five daily prayers, in removing and expiating minor sins and mistakes, to a river at a person's door in which he bathes five times each day. And «فلا يبقى مِن دَرَنِهِ», and also its filth, not a thing."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) likened the five daily prayers, in removing and expiating minor sins and mistakes, to a river at a person's door in which he bathes five times each day. And «فلا يبقى مِن دَرَنِهِ», and also its filth, not a thing.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فلا يبقى مِن دَرَنِهِ"
+   ],
+   "keptMore": [
+    {
+     "ar": "فلا يبقى مِن دَرَنِهِ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:benefits",
+   "hadith": "4968",
+   "field": "benefits",
+   "ar": [
+    "هذا الفضلُ خاصٌّ بتكفير الصغائر، أما الكبائر فلا بُد من التوبة منها.",
+    "فضل أداء الصلوات الخمس والمحافظة عليها بشروطِها وأركانِها وواجباتِها وسننِها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "この徳は、小さな罪の償いに限られる。大きな罪については、それから悔悟することが不可欠である。",
+    "五回の礼拝を、その条件、柱、義務、そして推奨される行い（スンナ）とともに行い、それを守ることの徳。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "この徳は、小さな罪の償いに限られる。大きな罪については、それから悔悟することが不可欠である。",
+    "五回の礼拝を、その条件、柱、義務、そして推奨される行い（スンナ）とともに行い、それを守ることの徳。"
+   ],
+   "backSentences": [
+    "This merit is specific to the expiation of minor sins. As for major sins, repentance from them is essential.",
+    "The merit of performing the five prayers and keeping them with their conditions, pillars, obligations, and recommended acts (sunna)."
+   ],
+   "backTranslation": "This merit is specific to the expiation of minor sins. As for major sins, repentance from them is essential. The merit of performing the five prayers and keeping them with their conditions, pillars, obligations, and recommended acts (sunna).",
+   "glossaryTerms": [
+    "s.salah",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65255:sharh",
+   "hadith": "65255",
+   "field": "sharh",
+   "ar": "بين النبي صلى الله عليه وسلم: أن من كمال محاسن إسلام المسلم وتمام إيمانه، ابتعاده عما لا يعنيه ولا يخصه ولا يهمه وما لا يفيده من الأقوال والأفعال، أو مما لا يعنيه من أمور الدين والدنيا، فالاشتغال بما ليس للإنسان ربما شغله عما يعنيه، أو أداه إلى ما يلزمه اجتنابه؛ فإن الإنسان مسؤول عن أعماله يوم القيامة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65255",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、ムスリムのイスラームの美点の完成と信仰の成就とは、«ما لا يعنيه»、つまり自分に特に関わらず、自分にとって重要でなく、益とならない言葉や行いから遠ざかること、あるいは宗教と現世の事柄のうち自分に関わらないものから遠ざかることである、と明らかにした。人にとって関わりのないことに従事すれば、関わりのあることから気をそらすこともあれば、避けねばならないことへ導くこともある。",
+    "人は審判の日に自らの行いについて問われるからである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、ムスリムのイスラームの美点の完成と信仰の成就とは、«ما لا يعنيه»、つまり自分に特に関わらず、自分にとって重要でなく、益とならない言葉や行いから遠ざかること、あるいは宗教と現世の事柄のうち自分に関わらないものから遠ざかることである、と明らかにした。人にとって関わりのないことに従事すれば、関わりのあることから気をそらすこともあれば、避けねばならないことへ導くこともある。 人は審判の日に自らの行いについて問われるからである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that the perfection of the beauties of a Muslim's Islam and the completion of his faith is to keep away from «ما لا يعنيه», that is, words and deeds that do not specially concern him, are not important to him, and do not benefit him, or from matters of religion and this world that do not concern him. Engaging in what does not concern a person may distract him from what concerns him, and may lead him to what he must avoid.",
+    "Because a person is questioned about his deeds on the Day of Judgment."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that the perfection of the beauties of a Muslim's Islam and the completion of his faith is to keep away from «ما لا يعنيه», that is, words and deeds that do not specially concern him, are not important to him, and do not benefit him, or from matters of religion and this world that do not concern him. Engaging in what does not concern a person may distract him from what concerns him, and may lead him to what he must avoid. Because a person is questioned about his deeds on the Day of Judgment.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.muslim",
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما لا يعنيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "ما لا يعنيه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65255:benefits",
+   "hadith": "65255",
+   "field": "benefits",
+   "ar": [
+    "الناس يتفاوتون في الإسلام، وأنه يزداد حسنًا ببعض الأعمال.",
+    "ترك اللغو والفضول من الأقول والأفعال دليل على كمال إسلام المرء.",
+    "الحث على الاشتغال فيما يعني المرءَ من شؤون دِينه ودنياه، فإذا كان مِن حُسن إسلام المرء تركه ما لا يعنيه، فمِن حُسنه إذًا اشتغالُه فيما يعنيه.",
+    "قال ابن القيم رحمه الله : وقد جمع النبي صلى الله عليه وسلم الورع كله في كلمة واحدة، فقال: «من حسن إسلام المرء: تركُه ما لا يعنيه»، فهذا يعم الترك لما لا يعني: من الكلام، والنظر، والاستماع، والبطش، والمشي، والفكر، وسائر الحركات الظاهرة والباطنة، فهذه كلمة شافية في الورع.",
+    "قال ابن رجب: هذا الحديث أصل من أصول الأدب.",
+    "الحث على طلب العلم؛ لأن به بعرف الإنسان ما يعنيه مما لا يعنيه.",
+    "الأمر بالمعروف والنهي عن المنكر والنصيحة مما تعني الإنسان؛ لأنه مأمور بها.",
+    "يدخل في عموم معنى الحديث: الابتعاد عما لا يعني مما حرم الله عزوجل وما كرهه النبي صلى الله عليه وسلم، وكذلك ما لا يحتاج إليه من أمور أخروية كحقائق الغيب وتفاصيل الحكم في الخلق والأمر، ومنها السؤال والبحث عن مسائل مقدرة ومفترضة لم تقع، أو لا تكاد تقع، أو لا يتصور وقوعها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65255",
+   "sentences": [
+    "人々はイスラームにおいて差があり、いくつかの行いによってイスラームはより美しくなる。",
+    "言葉や行いのうちの無益なことや余計なことを捨てることは、その者のイスラームの完成の証である。",
+    "宗教と現世の事柄のうち、自分に関わることに従事するよう促すこと。もし «مِن حُسن إسلام المرء تركه ما لا يعنيه» であるなら、自分に関わることに従事することもまた、その美しさの一つである。",
+    "イブヌ・アル＝カイイムは言った（アッラーの慈悲あれ）。預言者（アッラーからの祝福と平安あれ）は、慎み（ワラア）のすべてを一つの言葉にまとめ、«من حسن إسلام المرء: تركُه ما لا يعنيه» と言った。これは、言葉、視線、聞くこと、掴むこと、歩くこと、思考、そしてその他の外面的・内面的なあらゆる動きのうち、関わりのないものを捨てることを含んでいる。これは慎みについて十分な言葉である。",
+    "イブン・ラジャブは言った。このハディースは、礼節（アダブ）の基礎の一つである。",
+    "知識を求めるよう促すこと。",
+    "なぜなら、それによって人は、自分に関わることと関わらないことを知るからである。",
+    "善の勧めと悪の禁止、そして助言は、人に関わることに含まれる。",
+    "なぜなら、彼はそれらを命じられているからである。",
+    "このハディースの意味の一般性には、アッラー（偉大にして荘厳なる）が禁じたことや、預言者（アッラーからの祝福と平安あれ）が嫌ったもののうち、関わりのないものから遠ざかることが含まれる。同様に、来世に関する事柄のうち必要でないもの、たとえば幽玄界の実相や、創造と命令における英知の詳細なども含まれる。その中には、まだ起こっておらず、ほとんど起こらないか、起こりえないと考えられる、想定された問題について尋ね、調べることも含まれる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "text": [
+    "人々はイスラームにおいて差があり、いくつかの行いによってイスラームはより美しくなる。",
+    "言葉や行いのうちの無益なことや余計なことを捨てることは、その者のイスラームの完成の証である。",
+    "宗教と現世の事柄のうち、自分に関わることに従事するよう促すこと。もし «مِن حُسن إسلام المرء تركه ما لا يعنيه» であるなら、自分に関わることに従事することもまた、その美しさの一つである。",
+    "イブヌ・アル＝カイイムは言った（アッラーの慈悲あれ）。預言者（アッラーからの祝福と平安あれ）は、慎み（ワラア）のすべてを一つの言葉にまとめ、«من حسن إسلام المرء: تركُه ما لا يعنيه» と言った。これは、言葉、視線、聞くこと、掴むこと、歩くこと、思考、そしてその他の外面的・内面的なあらゆる動きのうち、関わりのないものを捨てることを含んでいる。これは慎みについて十分な言葉である。",
+    "イブン・ラジャブは言った。このハディースは、礼節（アダブ）の基礎の一つである。",
+    "知識を求めるよう促すこと。 なぜなら、それによって人は、自分に関わることと関わらないことを知るからである。",
+    "善の勧めと悪の禁止、そして助言は、人に関わることに含まれる。 なぜなら、彼はそれらを命じられているからである。",
+    "このハディースの意味の一般性には、アッラー（偉大にして荘厳なる）が禁じたことや、預言者（アッラーからの祝福と平安あれ）が嫌ったもののうち、関わりのないものから遠ざかることが含まれる。同様に、来世に関する事柄のうち必要でないもの、たとえば幽玄界の実相や、創造と命令における英知の詳細なども含まれる。その中には、まだ起こっておらず、ほとんど起こらないか、起こりえないと考えられる、想定された問題について尋ね、調べることも含まれる。"
+   ],
+   "backSentences": [
+    "People differ in Islam, and it becomes more beautiful by some deeds.",
+    "Leaving idle and superfluous words and deeds is a proof of the perfection of a person's Islam.",
+    "Encouragement to engage in what concerns a person of matters of his religion and his world. If «مِن حُسن إسلام المرء تركه ما لا يعنيه», then engaging in what concerns him is also one of its beauty.",
+    "Ibn al-Qayyim said (may Allah have mercy on him): the Prophet (blessings and peace of Allah be upon him) gathered all scrupulousness (wara) in one word, and said «من حسن إسلام المرء: تركُه ما لا يعنيه». This includes leaving what does not concern one of speech, sight, hearing, seizing, walking, thought, and all other outward and inward movements. This is a sufficient word on scrupulousness.",
+    "Ibn Rajab said: this hadith is one of the foundations of manners (adab).",
+    "Encouragement to seek knowledge.",
+    "Because by it a person knows what concerns him from what does not concern him.",
+    "Enjoining good, forbidding evil and advice are among what concerns a person.",
+    "Because he is commanded with them.",
+    "In the generality of the meaning of this hadith is included keeping away from what does not concern one of what Allah (great and majestic) forbade and what the Prophet (blessings and peace of Allah be upon him) disliked. Likewise what is not needed of matters of the Hereafter, such as the realities of the unseen and the details of wisdom in creation and command, are also included. Included among them is asking and researching about supposed issues that have not occurred, hardly occur, or are not conceivable to occur."
+   ],
+   "backTranslation": "People differ in Islam, and it becomes more beautiful by some deeds. Leaving idle and superfluous words and deeds is a proof of the perfection of a person's Islam. Encouragement to engage in what concerns a person of matters of his religion and his world. If «مِن حُسن إسلام المرء تركه ما لا يعنيه», then engaging in what concerns him is also one of its beauty. Ibn al-Qayyim said (may Allah have mercy on him): the Prophet (blessings and peace of Allah be upon him) gathered all scrupulousness (wara) in one word, and said «من حسن إسلام المرء: تركُه ما لا يعنيه». This includes leaving what does not concern one of speech, sight, hearing, seizing, walking, thought, and all other outward and inward movements. This is a sufficient word on scrupulousness. Ibn Rajab said: this hadith is one of the foundations of manners (adab). Encouragement to seek knowledge. Because by it a person knows what concerns him from what does not concern him. Enjoining good, forbidding evil and advice are among what concerns a person. Because he is commanded with them. In the generality of the meaning of this hadith is included keeping away from what does not concern one of what Allah (great and majestic) forbade and what the Prophet (blessings and peace of Allah be upon him) disliked. Likewise what is not needed of matters of the Hereafter, such as the realities of the unseen and the details of wisdom in creation and command, are also included. Included among them is asking and researching about supposed issues that have not occurred, hardly occur, or are not conceivable to occur.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "مِن حُسن إسلام المرء تركه ما لا يعنيه",
+    "من حسن إسلام المرء: تركُه ما لا يعنيه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "アーイシャ（アッラーのご満悦あれ）は言った。至高なるアッラーは諸々の礼拝を命じ、«حين فرضها ركعتين ركعتين»。彼女はさらに、どの礼拝にも二つ一組が当てはまることを示すために、«ركعتين» という語を繰り返し、«في الحضر والسفر»、",
+    "そのため旅の礼拝は元のままであり、滞在時の礼拝のラクア（礼拝の単位）の数が、彼（祝福と平安あれ）がマディーナに来たときに増えた。夜明けの礼拝は、その朗誦が長いために残され、いくつかの伝承では日没の礼拝は例外とされる。それは、最初から三ラクアとして義務づけられたからである。",
+    "それは、昼のウィトル（奇数の礼拝）だからである。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "アーイシャ（アッラーのご満悦あれ）は言った。至高なるアッラーは諸々の礼拝を命じ、«حين فرضها ركعتين ركعتين»。彼女はさらに、どの礼拝にも二つ一組が当てはまることを示すために、«ركعتين» という語を繰り返し、«في الحضر والسفر»、\n\nそのため旅の礼拝は元のままであり、滞在時の礼拝のラクア（礼拝の単位）の数が、彼（祝福と平安あれ）がマディーナに来たときに増えた。夜明けの礼拝は、その朗誦が長いために残され、いくつかの伝承では日没の礼拝は例外とされる。それは、最初から三ラクアとして義務づけられたからである。 それは、昼のウィトル（奇数の礼拝）だからである。",
+   "backSentences": [
+    "Aisha (may Allah be pleased with her) said: the Exalted Allah commanded the prayers, «حين فرضها ركعتين ركعتين». She further repeated the word «ركعتين» to show that the pairing applies to every prayer, «في الحضر والسفر»,",
+    "So the travel prayer remained as it was, and the number of rak'a (units of prayer) in the prayer when staying increased when he (blessings and peace be upon him) came to Medina. The dawn prayer was left because its recitation is long, and in some narrations the sunset prayer is an exception. That is because it was made obligatory from the beginning as three rak'a.",
+    "That is because it is the witr (odd prayer) of the day."
+   ],
+   "backTranslation": "Aisha (may Allah be pleased with her) said: the Exalted Allah commanded the prayers, «حين فرضها ركعتين ركعتين». She further repeated the word «ركعتين» to show that the pairing applies to every prayer, «في الحضر والسفر», So the travel prayer remained as it was, and the number of rak'a (units of prayer) in the prayer when staying increased when he (blessings and peace be upon him) came to Medina. The dawn prayer was left because its recitation is long, and in some narrations the sunset prayer is an exception. That is because it was made obligatory from the beginning as three rak'a. That is because it is the witr (odd prayer) of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "礼拝の数が元々どうであったかの説明。",
+    "旅の礼拝における短縮。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "礼拝の数が元々どうであったかの説明。",
+    "旅の礼拝における短縮。"
+   ],
+   "backSentences": [
+    "An explanation of how the number of prayers originally was.",
+    "The shortening in the travel prayer."
+   ],
+   "backTranslation": "An explanation of how the number of prayers originally was. The shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は尋ねられた。アッラーに最も愛される行いは何か、と。",
+    "彼は言った。それを行う者が、それをより長く続け、より確固として行うものである。たとえ行いが少なくてもである。善行のうちの一つを続けることは、たとえそれが優先度の低いものであっても、報奨がより大きくても継続のない行いよりも、アッラーに愛される。そして彼（祝福と平安あれ）は言った。あなたがたが耐えられる、推奨される行いを引き受け、努めなさい。",
+    "あなたがたが、将来、中断することなくそれを続けられるようにするためである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は尋ねられた。アッラーに最も愛される行いは何か、と。 彼は言った。それを行う者が、それをより長く続け、より確固として行うものである。たとえ行いが少なくてもである。善行のうちの一つを続けることは、たとえそれが優先度の低いものであっても、報奨がより大きくても継続のない行いよりも、アッラーに愛される。そして彼（祝福と平安あれ）は言った。あなたがたが耐えられる、推奨される行いを引き受け、努めなさい。 あなたがたが、将来、中断することなくそれを続けられるようにするためである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) was asked: which deed is most loved by Allah?",
+    "He said: the one whose doer continues it longer and does it more firmly, even if the deed is little. Continuing one of the good deeds, even if it is of lower priority, is loved by Allah more than a deed of greater reward but without continuity. And he (blessings and peace be upon him) said: take on and strive at the recommended deed that you can bear.",
+    "It is so that you can continue it in the future without interruption."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) was asked: which deed is most loved by Allah? He said: the one whose doer continues it longer and does it more firmly, even if the deed is little. Continuing one of the good deeds, even if it is of lower priority, is loved by Allah more than a deed of greater reward but without continuity. And he (blessings and peace be upon him) said: take on and strive at the recommended deed that you can bear. It is so that you can continue it in the future without interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "行いを続けることへの奨励。そして、少なくても続くものは、多くても途切れるものより良い。少なくても続くものが、多くても途切れるものより良いのは、",
+    "少ないものが続くことにより、従順と、アッラーを念じること（ズィクル）と、見守られているという意識（ムラーカバ）が続くからである。",
+    "自分が耐えられない行いまで、自らに負わせることの禁止。",
+    "このハディースが意図するのは、任意の行いと、自発的な礼拝である。"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "行いを続けることへの奨励。そして、少なくても続くものは、多くても途切れるものより良い。少なくても続くものが、多くても途切れるものより良いのは、 少ないものが続くことにより、従順と、アッラーを念じること（ズィクル）と、見守られているという意識（ムラーカバ）が続くからである。",
+    "自分が耐えられない行いまで、自らに負わせることの禁止。",
+    "このハディースが意図するのは、任意の行いと、自発的な礼拝である。"
+   ],
+   "backSentences": [
+    "Encouragement to continue the deed. And what is little but continuing is better than what is much but interrupted. The reason that what is little but continuing is better than what is much but interrupted is that,",
+    "through the little continuing, obedience, remembering Allah (dhikr), and the awareness of being watched (muraqaba) continue.",
+    "The prohibition of burdening oneself with deeds one cannot bear.",
+    "What this hadith means is the voluntary deed and the voluntary prayer."
+   ],
+   "backTranslation": "Encouragement to continue the deed. And what is little but continuing is better than what is much but interrupted. The reason that what is little but continuing is better than what is much but interrupted is that, through the little continuing, obedience, remembering Allah (dhikr), and the awareness of being watched (muraqaba) continue. The prohibition of burdening oneself with deeds one cannot bear. What this hadith means is the voluntary deed and the voluntary prayer.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66510:sharh",
+   "hadith": "66510",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم أن الله أوجب أشياء وفرض فرائض فالتزموها ولا تفرطوا فيها بالترك أو التهاون فيها، وجعل لكم حواجز وزواجر مقدرةً تحجزكم وتزجركم عما لا يرضاه، فلا تزيدوا عليها عمَّا أمر به الشرع، وحرم محرمات فلا تتناولوها ولا تقربوها، وما عدا ذلك تركها وسكت عنها رحمة بعباده، فتبقى على أصل إباحتها فلا تبحثوا عنها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66510",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、アッラーが物事を義務とし、諸々の義務を課したので、それらを守り、放棄や怠慢によって疎かにしてはならず、また、あなたがたのために、定められた歯止めと戒めを設け、アッラーがお喜びにならないことからあなたがたを妨げ、戒めているので、掟が命じたことを超えてそれに付け加えてはならず、また、禁じられたことを禁じたので、それに手を出してもならず近づいてもならず、それ以外のものは、しもべたちへの慈悲として放置され沈黙されたので、元々の許容のままに残るのだから、«فلا تبحثوا عنها» と伝えている。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、アッラーが物事を義務とし、諸々の義務を課したので、それらを守り、放棄や怠慢によって疎かにしてはならず、また、あなたがたのために、定められた歯止めと戒めを設け、アッラーがお喜びにならないことからあなたがたを妨げ、戒めているので、掟が命じたことを超えてそれに付け加えてはならず、また、禁じられたことを禁じたので、それに手を出してもならず近づいてもならず、それ以外のものは、しもべたちへの慈悲として放置され沈黙されたので、元々の許容のままに残るのだから、«فلا تبحثوا عنها» と伝えている。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveys that, since Allah made things obligatory and imposed duties, you should keep them and not neglect them by abandoning or slackness; and since He set for you fixed barriers and deterrents that hold you back and warn you from what He is not pleased with, you should not add to them beyond what the law commanded; and since He forbade forbidden things, you should neither touch them nor approach them; and the rest of it was left and kept silent about as mercy for His servants, so it remains in its original permissibility, therefore «فلا تبحثوا عنها»."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveys that, since Allah made things obligatory and imposed duties, you should keep them and not neglect them by abandoning or slackness; and since He set for you fixed barriers and deterrents that hold you back and warn you from what He is not pleased with, you should not add to them beyond what the law commanded; and since He forbade forbidden things, you should neither touch them nor approach them; and the rest of it was left and kept silent about as mercy for His servants, so it remains in its original permissibility, therefore «فلا تبحثوا عنها».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فلا تبحثوا عنها"
+   ],
+   "keptMore": [
+    {
+     "ar": "فلا تبحثوا عنها",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66510:benefits",
+   "hadith": "66510",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على أن الله هو المشرع فالأمر بيده سبحانه.",
+    "تضمن الحديث قواعد الشرع حكمًا وإباحةً؛ إذ الحكم الشرعي إمَّا مسكوتٌ عنه أو متكلَّم به، وهو إما: مأمورٌ به وجوبًا أو ندبًا، أو منهيٌّ عنه تحريمًا أو كراهةً، أو مباحٌ.",
+    "أن ما سكت الله عنه فلم يفرضه، ولم يحده، ولم ينه عنه فهو الحلال.",
+    "حسن بيان النبي صلى الله عليه وسلم حيث ساق الحديث بهذا التقسيم الواضح البين .",
+    "وجوب المحافظة على فرائض الله تعالى.",
+    "تحريم التعدي على حدود الله تعالى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66510",
+   "sentences": [
+    "このハディースは、アッラーこそが立法者であり、事柄は称えられるべき御方の御手にあることの証拠である。",
+    "このハディースは、裁定と許容に関する法の規則を含んでいる。",
+    "なぜなら、法的裁定は、沈黙されたものか、語られたものかのいずれかであり、語られたものは、義務または推奨として命じられたもの、禁止または忌避として禁じられたもの、あるいは許容されたものだからである。",
+    "アッラーが沈黙され、義務づけも、限定も、禁止もされなかったものは、許されたもの（ハラール）である。",
+    "預言者（アッラーからの祝福と平安あれ）の説明の見事さ。この明瞭で明らかな分類をもって、ハディースを述べたからである。",
+    "至高なるアッラーの義務を守る義務。",
+    "至高なるアッラーの定めた限界を侵すことの禁止。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "このハディースは、アッラーこそが立法者であり、事柄は称えられるべき御方の御手にあることの証拠である。",
+    "このハディースは、裁定と許容に関する法の規則を含んでいる。 なぜなら、法的裁定は、沈黙されたものか、語られたものかのいずれかであり、語られたものは、義務または推奨として命じられたもの、禁止または忌避として禁じられたもの、あるいは許容されたものだからである。",
+    "アッラーが沈黙され、義務づけも、限定も、禁止もされなかったものは、許されたもの（ハラール）である。",
+    "預言者（アッラーからの祝福と平安あれ）の説明の見事さ。この明瞭で明らかな分類をもって、ハディースを述べたからである。",
+    "至高なるアッラーの義務を守る義務。",
+    "至高なるアッラーの定めた限界を侵すことの禁止。"
+   ],
+   "backSentences": [
+    "This hadith is evidence that Allah is the legislator and the matter is in the hand of the One to be glorified.",
+    "This hadith contains the rules of the law regarding ruling and permissibility.",
+    "Because a legal ruling is either what was kept silent about or what was spoken of, and what was spoken of is what was commanded as obligation or recommendation, forbidden as prohibition or dislike, or permitted.",
+    "What Allah kept silent about and did not make obligatory, did not limit, and did not forbid is what is permitted (halal).",
+    "The excellence of the Prophet's (blessings and peace of Allah be upon him) explanation, since he related the hadith with this clear and evident division.",
+    "The duty of keeping the obligations of the Exalted Allah.",
+    "The prohibition of transgressing the limits set by the Exalted Allah."
+   ],
+   "backTranslation": "This hadith is evidence that Allah is the legislator and the matter is in the hand of the One to be glorified. This hadith contains the rules of the law regarding ruling and permissibility. Because a legal ruling is either what was kept silent about or what was spoken of, and what was spoken of is what was commanded as obligation or recommendation, forbidden as prohibition or dislike, or permitted. What Allah kept silent about and did not make obligatory, did not limit, and did not forbid is what is permitted (halal). The excellence of the Prophet's (blessings and peace of Allah be upon him) explanation, since he related the hadith with this clear and evident division. The duty of keeping the obligations of the Exalted Allah. The prohibition of transgressing the limits set by the Exalted Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66511:sharh",
+   "hadith": "66511",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ كل الأعمال معتبرة بالنية، وهذا الحكم عام في جميع الأعمال من العبادات والمعاملات، فمن قصد بعمله منفعةً لم يَنَلْ إلا تلك المنفعة ولا ثواب له، ومن قصد بعمله التقرب إلى الله تعالى نال من عمله المثوبة والأجر ولو كان عملًا عاديًّا، كالأكل والشرب.\n\nثم ضرب صلى الله عليه وسلم مثلًا لبيان تأثير النية في الأعمال مع تساويهما في الصورة الظاهرة، فبَيَّن أنَّ من قصد بهجرته وترك وطنه ابتغاء مرضات ربه، فهجرته هجرة شرعية مقبولة يثاب عليها لصدق نيته، ومن قصد بهجرته منفعةً دنيوية، من مال، أو جاه، أو تجارة، أو زوجة، فلا ينال من هجرته إلا تلك المنفعة التي نواها، ولا نصيب له من الأجر والثواب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66511",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、すべての行いは意図によって判断される、と明らかにした。この裁定は、イバーダ（崇拝行為）と取引を含むあらゆる行いに一般に当てはまる。行いによって何らかの利益を求めた者は、その利益だけを得て、報いはない。そして、行いによって至高なるアッラーへの近づきを求めた者は、その行いから、食べることや飲むことのような日常の行いであっても、報いと報奨を得る。",
+    "続いて預言者（アッラーからの祝福と平安あれ）は、外見上の形は同じであるにもかかわらず、行いにおける意図の影響を示すために、たとえを挙げた。すなわち、移住（ヒジュラ）において、故郷を離れて、主のご満悦を求めた者は、その移住は法に適った受け入れられる移住であり、その意図の誠実さゆえに報われる。そして、移住によって、財産、地位、商売、妻といった現世の利益を求めた者は、その移住から、自らが意図したその利益しか得られず、報奨と報いの分け前はない。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、すべての行いは意図によって判断される、と明らかにした。この裁定は、イバーダ（崇拝行為）と取引を含むあらゆる行いに一般に当てはまる。行いによって何らかの利益を求めた者は、その利益だけを得て、報いはない。そして、行いによって至高なるアッラーへの近づきを求めた者は、その行いから、食べることや飲むことのような日常の行いであっても、報いと報奨を得る。\n\n続いて預言者（アッラーからの祝福と平安あれ）は、外見上の形は同じであるにもかかわらず、行いにおける意図の影響を示すために、たとえを挙げた。すなわち、移住（ヒジュラ）において、故郷を離れて、主のご満悦を求めた者は、その移住は法に適った受け入れられる移住であり、その意図の誠実さゆえに報われる。そして、移住によって、財産、地位、商売、妻といった現世の利益を求めた者は、その移住から、自らが意図したその利益しか得られず、報奨と報いの分け前はない。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that all deeds are judged by intention. This ruling applies generally to all deeds, including ibada (acts of worship) and transactions. Whoever sought some benefit by his deed gets only that benefit, and has no reward. And whoever sought nearness to the Exalted Allah by his deed gets reward and recompense from his deed, even if it is an everyday deed like eating and drinking.",
+    "Then the Prophet (blessings and peace of Allah be upon him) gave an example to show the effect of intention on deeds despite their being equal in outward form. That is, whoever, in migration (hijra), leaving his homeland, sought the pleasure of his Lord, his migration is a lawful accepted migration and he is rewarded for the sincerity of his intention. And whoever sought by his migration a worldly benefit such as wealth, status, trade or a wife, gets from his migration only that benefit he intended, and has no share of recompense and reward."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that all deeds are judged by intention. This ruling applies generally to all deeds, including ibada (acts of worship) and transactions. Whoever sought some benefit by his deed gets only that benefit, and has no reward. And whoever sought nearness to the Exalted Allah by his deed gets reward and recompense from his deed, even if it is an everyday deed like eating and drinking. Then the Prophet (blessings and peace of Allah be upon him) gave an example to show the effect of intention on deeds despite their being equal in outward form. That is, whoever, in migration (hijra), leaving his homeland, sought the pleasure of his Lord, his migration is a lawful accepted migration and he is rewarded for the sincerity of his intention. And whoever sought by his migration a worldly benefit such as wealth, status, trade or a wife, gets from his migration only that benefit he intended, and has no share of recompense and reward.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66511:benefits",
+   "hadith": "66511",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإخلاص، فإن الله لا يقبل من العمل إلا ما ابتُغي به وجهه.",
+    "الأعمال التي يُتَقَرَّبُ بها إلى الله عز وجل إذا فعلها المكلف على سبيل العادة ليس له ثواب عليها، حتى يقصِدَ بها التقرب إلى الله.",
+    "النية يفرق بها بين العبادات بعضها عن بعض وأيضًا العبادات عن العادات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66511",
+   "sentences": [
+    "ひたむきな誠実さへの奨励。アッラーは、御顔を求めて行われたものでなければ行いを受け入れないからである。",
+    "アッラー（偉大にして荘厳なる）に近づくために行われる行いであっても、責任能力のある者が習慣としてそれを行うなら、アッラーへの近づきを意図するまで、その者に報いはない。",
+    "意図によって、イバーダ（崇拝行為）同士が区別され、またイバーダと習慣も区別される。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "ひたむきな誠実さへの奨励。アッラーは、御顔を求めて行われたものでなければ行いを受け入れないからである。",
+    "アッラー（偉大にして荘厳なる）に近づくために行われる行いであっても、責任能力のある者が習慣としてそれを行うなら、アッラーへの近づきを意図するまで、その者に報いはない。",
+    "意図によって、イバーダ（崇拝行為）同士が区別され、またイバーダと習慣も区別される。"
+   ],
+   "backSentences": [
+    "Encouragement to wholehearted sincerity. Because Allah accepts of a deed only what is performed seeking His face.",
+    "Even deeds by which one draws near to Allah (great and majestic), if a person of legal responsibility does them as a habit, he has no reward for them until he intends by them nearness to Allah.",
+    "By intention, acts of worship are distinguished from one another, and also acts of worship from habits."
+   ],
+   "backTranslation": "Encouragement to wholehearted sincerity. Because Allah accepts of a deed only what is performed seeking His face. Even deeds by which one draws near to Allah (great and majestic), if a person of legal responsibility does them as a habit, he has no reward for them until he intends by them nearness to Allah. By intention, acts of worship are distinguished from one another, and also acts of worship from habits.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66514:sharh",
+   "hadith": "66514",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ مَن اخترَعَ في الدِّينِ أو عَمِلَ عملًا لم يَدُل عليه دليلٌ من الكتاب والسنة، فهو مَردودٌ على صاحبِه غير مقبول عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66514",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、宗教において何かを創り出した者、あるいは、啓典とスンナのいずれにも証拠のない行いをした者は、その行いは当人に突き返され、アッラーのもとで受け入れられない、と明らかにしている。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、宗教において何かを創り出した者、あるいは、啓典とスンナのいずれにも証拠のない行いをした者は、その行いは当人に突き返され、アッラーのもとで受け入れられない、と明らかにしている。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever invents something in the religion, or does a deed for which there is no evidence in either the Book or the Sunnah, his deed is thrown back at its doer and is not accepted with Allah."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever invents something in the religion, or does a deed for which there is no evidence in either the Book or the Sunnah, his deed is thrown back at its doer and is not accepted with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66514:benefits",
+   "hadith": "66514",
+   "field": "benefits",
+   "ar": [
+    "العبادات مبناها على ما جاء في الكتاب والسنة، فلا نعبد الله تعالى إلا بما شَرَعَ لا بالبدع والمُحْدَثات.",
+    "الدين ليس بالرأي والاستحسان، وإنما بالاتباع للرسول صلى الله عليه وسلم.",
+    "هذا الحديث دليلٌ على كمال الدين.",
+    "البدعة هي كل ما أُحْدِثَ في الدين ولم يَكنْ على عهدِ النبي صلى الله عليه وسلم وأصحابه من عقيدةٍ أو قولٍ أو عملٍ.",
+    "هذا الحديث أصلٌ من أصول الإسلام، وهو كالميزان للأعمال، فكما أنَّ كلَّ عَمَلٍ لا يُراد به وجه الله تعالى، فليس لعامله فيه ثواب، فكذلك كلُّ عمل لا يكون وِفْقَ ما جاء به رسول الله صلى الله عليه وسلم فهو مردود على عامله.",
+    "الحديث قاعدة في رد البدع المحدثات والمنكرات الواقعات.",
+    "المُحْدَثات المنهي عنها ما كان من أمور الدين وليس الدنيا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66514",
+   "sentences": [
+    "イバーダ（崇拝行為）の基盤は啓典とスンナに来たものにあり、私たちは至高なるアッラーを、法に定められたものによってのみ崇拝し、ビドア（宗教上の革新）や新たに作られたものによっては崇拝しない。",
+    "宗教は意見や好みによるのではなく、使徒（アッラーからの祝福と平安あれ）に従うことによる。",
+    "このハディースは、宗教の完全さの証拠である。",
+    "ビドアとは、宗教において新たに作られた、預言者（アッラーからの祝福と平安あれ）と教友たちの時代にはなかった、信条、言葉、行いのすべてである。",
+    "このハディースはイスラームの原則の一つであり、行いの秤のようなものである。アッラーの御顔を求めない行いのすべてについて、その行う者に報いがないように、使徒（アッラーからの祝福と平安あれ）がもたらしたものに従わない行いのすべても、その行う者に突き返される。",
+    "このハディースは、新たに作られたビドアと、起こっている悪事を退けることの規則である。",
+    "禁じられた新奇なものとは、宗教の事柄に関するものであり、現世の事柄ではない。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "イバーダ（崇拝行為）の基盤は啓典とスンナに来たものにあり、私たちは至高なるアッラーを、法に定められたものによってのみ崇拝し、ビドア（宗教上の革新）や新たに作られたものによっては崇拝しない。",
+    "宗教は意見や好みによるのではなく、使徒（アッラーからの祝福と平安あれ）に従うことによる。",
+    "このハディースは、宗教の完全さの証拠である。",
+    "ビドアとは、宗教において新たに作られた、預言者（アッラーからの祝福と平安あれ）と教友たちの時代にはなかった、信条、言葉、行いのすべてである。",
+    "このハディースはイスラームの原則の一つであり、行いの秤のようなものである。アッラーの御顔を求めない行いのすべてについて、その行う者に報いがないように、使徒（アッラーからの祝福と平安あれ）がもたらしたものに従わない行いのすべても、その行う者に突き返される。",
+    "このハディースは、新たに作られたビドアと、起こっている悪事を退けることの規則である。",
+    "禁じられた新奇なものとは、宗教の事柄に関するものであり、現世の事柄ではない。"
+   ],
+   "backSentences": [
+    "The basis of ibada (acts of worship) is what came in the Book and the Sunnah, so we worship the Exalted Allah only by what He legislated, not by bid'a (innovations in religion) and newly invented things.",
+    "The religion is not by opinion and preference, but by following the Messenger (blessings and peace of Allah be upon him).",
+    "This hadith is evidence of the perfection of the religion.",
+    "Bid'a is everything newly invented in the religion that was not in the time of the Prophet (blessings and peace of Allah be upon him) and his Companions, of belief, word or deed.",
+    "This hadith is one of the principles of Islam, and is like a scale for deeds. Just as for every deed not seeking the face of Allah its doer has no reward, so every deed not following what the Messenger (blessings and peace of Allah be upon him) brought is thrown back at its doer.",
+    "This hadith is a rule for rejecting newly invented innovations and existing evils.",
+    "The forbidden novelties are those that concern matters of religion, not of this world."
+   ],
+   "backTranslation": "The basis of ibada (acts of worship) is what came in the Book and the Sunnah, so we worship the Exalted Allah only by what He legislated, not by bid'a (innovations in religion) and newly invented things. The religion is not by opinion and preference, but by following the Messenger (blessings and peace of Allah be upon him). This hadith is evidence of the perfection of the religion. Bid'a is everything newly invented in the religion that was not in the time of the Prophet (blessings and peace of Allah be upon him) and his Companions, of belief, word or deed. This hadith is one of the principles of Islam, and is like a scale for deeds. Just as for every deed not seeking the face of Allah its doer has no reward, so every deed not following what the Messenger (blessings and peace of Allah be upon him) brought is thrown back at its doer. This hadith is a rule for rejecting newly invented innovations and existing evils. The forbidden novelties are those that concern matters of religion, not of this world.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.rasul",
+    "s.saw",
+    "s.sunnah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66516:sharh",
+   "hadith": "66516",
+   "field": "sharh",
+   "ar": "أَخبَرَ النبيُّ صلى الله عليه وسلم بأنَّ الدين قائمٌ على الإخلاص والصدق، حتى يؤدَّى كما أوجب الله، كاملًا دون تقصير أو غش.\nفقيل للنبي صلى الله عليه وسلم: لمن تكون النصيحة؟ فقال:\n\nأولًا: النصيحة لله سبحانه وتعالى: بإخلاص العمل له، وعدم الإشراك به، وأن نؤمن بربوبيته وألوهيته وأسمائه وصفاته، وتعظيم أمره، والدعوة إلى الإيمان به.\n\nثانيًا: النصيحة لكتابه وهو القرآن الكريم: بأن نعتقد أنه كلامُه، وآخِرُ كتبِه، وأنه ناسخ لجميع الشرائع قبله، ونعظِّمه، ونتلوه حق تلاوته، ونعمل بمُحْكَمِه، ونسلم بمتشابهه، ونَذُبُّ عن تأويل المُحرِّفين له، ونعتبر بمواعظه، وننشر علومه، وندعو إليه.\n\nثالثًا: النصيحة لرسوله محمد صلى الله عليه وسلم: بأن نعتقدَ أنه آخِرُ الرسل، ونصدِّقَه فيما جاء به، ونَمتَثِلَ أمرَه، ونجتنبَ نهيَه، وأن لا نتعبدَ لله إلا بما جاء به، ونُعظِّمَ حقَّه، ونوقرَه، ونَبُثَّ دعوته، ونَنشُرَ شريعتَه، ونَنفيَ التُّهَمَ عنه.\n\nرابعًا: النصيحة لأئمة المسلمين: بمعاونتهم على الحق، وعدم منازعتهم الأمر، والسمع والطاعة لهم في طاعة الله.\n\nخامسًا: النصيحة للمسلمين: بالإحسان إليهم ودعوتهم، وكَفِّ الأذى عنهم، ومحبة الخير لهم، والتعاون معهم على البر والتقوى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66516",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、宗教は誠実さと真実の上に成り立っており、アッラーが義務づけたとおりに、欠けも欺きもなく完全に果たされるのだと伝えた。",
+    "そこで預言者（アッラーからの祝福と平安あれ）に、忠告は誰に対するものか、と尋ねられた。",
+    "すると彼は言った。",
+    "第一に、アッラー（称えあれ、至高なる御方）に対する忠告。それは、行いを純粋に彼のために行い、彼に何も並べず、彼の主性と神性と美名と属性を信じ、彼の命令を尊び、彼への信仰へ呼びかけることによる。",
+    "第二に、その書、すなわち尊いクルアーンに対する忠告。それは、それが彼の言葉であり、彼の最後の啓典であり、それ以前のすべての法を廃止するものだと信じ、それを尊び、読み方にふさわしく朗誦し、その明確な節に従って行い、曖昧な節には委ね、それを歪める者たちの解釈から守り、その訓戒から教訓を得て、その知識を広め、それへ呼びかけることによる。",
+    "第三に、その使徒ムハンマド（アッラーからの祝福と平安あれ）に対する忠告。それは、彼が使徒たちの最後であると信じ、彼がもたらしたことを真実と認め、彼の命令に従い、禁止を避け、彼がもたらしたものによってのみアッラーを崇拝し、彼の権利を重んじ、彼を敬い、彼の呼びかけを広め、彼の法を普及させ、彼にかけられた疑いを退けることによる。",
+    "第四に、ムスリムの指導者たちに対する忠告。それは、真理において彼らを助け、その権限を彼らと争わず、アッラーへの服従における彼らへの聴従と服従による。",
+    "第五に、ムスリムたちに対する忠告。それは、彼らに善くし、彼らに呼びかけ、彼らから害を除き、彼らのために善を望み、善行と敬虔において彼らと協力することによる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、宗教は誠実さと真実の上に成り立っており、アッラーが義務づけたとおりに、欠けも欺きもなく完全に果たされるのだと伝えた。\n\nそこで預言者（アッラーからの祝福と平安あれ）に、忠告は誰に対するものか、と尋ねられた。 すると彼は言った。\n\n第一に、アッラー（称えあれ、至高なる御方）に対する忠告。それは、行いを純粋に彼のために行い、彼に何も並べず、彼の主性と神性と美名と属性を信じ、彼の命令を尊び、彼への信仰へ呼びかけることによる。\n\n第二に、その書、すなわち尊いクルアーンに対する忠告。それは、それが彼の言葉であり、彼の最後の啓典であり、それ以前のすべての法を廃止するものだと信じ、それを尊び、読み方にふさわしく朗誦し、その明確な節に従って行い、曖昧な節には委ね、それを歪める者たちの解釈から守り、その訓戒から教訓を得て、その知識を広め、それへ呼びかけることによる。\n\n第三に、その使徒ムハンマド（アッラーからの祝福と平安あれ）に対する忠告。それは、彼が使徒たちの最後であると信じ、彼がもたらしたことを真実と認め、彼の命令に従い、禁止を避け、彼がもたらしたものによってのみアッラーを崇拝し、彼の権利を重んじ、彼を敬い、彼の呼びかけを広め、彼の法を普及させ、彼にかけられた疑いを退けることによる。\n\n第四に、ムスリムの指導者たちに対する忠告。それは、真理において彼らを助け、その権限を彼らと争わず、アッラーへの服従における彼らへの聴従と服従による。\n\n第五に、ムスリムたちに対する忠告。それは、彼らに善くし、彼らに呼びかけ、彼らから害を除き、彼らのために善を望み、善行と敬虔において彼らと協力することによる。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveyed that the religion rests on sincerity and truthfulness, so that it is performed in full as Allah made obligatory, without shortcoming or deceit.",
+    "Then the Prophet (blessings and peace of Allah be upon him) was asked: to whom is the advice owed?",
+    "Then he said:",
+    "First, advice toward Allah (glory be to Him, the Exalted). It is by doing deeds purely for Him, setting nothing alongside Him, believing in His lordship, His divinity, His beautiful names and attributes, honoring His command, and calling to belief in Him.",
+    "Second, advice toward His Book, that is, the noble Quran. It is by believing that it is His speech, His last scripture, and that it abrogates all the laws before it, honoring it, reciting it as it deserves to be recited, acting on its clear verses, leaving the ambiguous verses to Him, defending it from the interpretations of those who distort it, taking lessons from its admonitions, spreading its knowledge, and calling to it.",
+    "Third, advice toward His messenger Muhammad (blessings and peace of Allah be upon him). It is by believing that he is the last of the messengers, affirming what he brought, following his command, avoiding his prohibition, worshipping Allah only by what he brought, regarding his right as great, revering him, spreading his call, disseminating his law, and removing suspicions cast upon him.",
+    "Fourth, advice toward the leaders of the Muslims. It is by helping them in the truth, not contending with them over authority, and listening to and obeying them in obedience to Allah.",
+    "Fifth, advice toward the Muslims. It is by being good to them, calling them, removing harm from them, wishing good for them, and cooperating with them in righteousness and piety."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveyed that the religion rests on sincerity and truthfulness, so that it is performed in full as Allah made obligatory, without shortcoming or deceit. Then the Prophet (blessings and peace of Allah be upon him) was asked: to whom is the advice owed? Then he said: First, advice toward Allah (glory be to Him, the Exalted). It is by doing deeds purely for Him, setting nothing alongside Him, believing in His lordship, His divinity, His beautiful names and attributes, honoring His command, and calling to belief in Him. Second, advice toward His Book, that is, the noble Quran. It is by believing that it is His speech, His last scripture, and that it abrogates all the laws before it, honoring it, reciting it as it deserves to be recited, acting on its clear verses, leaving the ambiguous verses to Him, defending it from the interpretations of those who distort it, taking lessons from its admonitions, spreading its knowledge, and calling to it. Third, advice toward His messenger Muhammad (blessings and peace of Allah be upon him). It is by believing that he is the last of the messengers, affirming what he brought, following his command, avoiding his prohibition, worshipping Allah only by what he brought, regarding his right as great, revering him, spreading his call, disseminating his law, and removing suspicions cast upon him. Fourth, advice toward the leaders of the Muslims. It is by helping them in the truth, not contending with them over authority, and listening to and obeying them in obedience to Allah. Fifth, advice toward the Muslims. It is by being good to them, calling them, removing harm from them, wishing good for them, and cooperating with them in righteousness and piety.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66516:benefits",
+   "hadith": "66516",
+   "field": "benefits",
+   "ar": [
+    "الأمر بالنصيحة للجميع.",
+    "عِظَم منزلة النصيحة من الدين.",
+    "اشتمال الدين على الاعتقادات والأقوال والأعمال.",
+    "من النصيحة تصفية النفس من الغش للمنصوح له وإرادة الخير له.",
+    "حسن تعليم الرسول صلى الله عليه وسلم حيث يذكر الشيء مُجملًا ثم يُفصّله.",
+    "البداءة بالأهم فالأهم، حيث بدأ النبي صلى الله عليه وسلم بالنصيحة لله، ثم لكتابه، ثم لرسوله صلى الله عليه وسلم ثم لأئمة المسلمين، ثم عامتهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66516",
+   "sentences": [
+    "すべての人への忠告の命令。",
+    "宗教における忠告の位置の大きさ。",
+    "宗教が、信条、言葉、行いを含んでいること。",
+    "忠告には、助言される者に対する欺瞞から心を清めることと、その者への善を望むことが含まれる。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の見事さ。事柄をまず概略で述べ、それから詳しく説明するからである。",
+    "より重要なものから始めること。預言者（アッラーからの祝福と平安あれ）は、アッラーに対する忠告から始め、次にその書、次にその使徒（アッラーからの祝福と平安あれ）、次にムスリムの指導者たち、次にその一般の人々へと進んだ。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "すべての人への忠告の命令。",
+    "宗教における忠告の位置の大きさ。",
+    "宗教が、信条、言葉、行いを含んでいること。",
+    "忠告には、助言される者に対する欺瞞から心を清めることと、その者への善を望むことが含まれる。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の見事さ。事柄をまず概略で述べ、それから詳しく説明するからである。",
+    "より重要なものから始めること。預言者（アッラーからの祝福と平安あれ）は、アッラーに対する忠告から始め、次にその書、次にその使徒（アッラーからの祝福と平安あれ）、次にムスリムの指導者たち、次にその一般の人々へと進んだ。"
+   ],
+   "backSentences": [
+    "The command of advice for everyone.",
+    "The greatness of the place of advice in the religion.",
+    "That the religion contains beliefs, words and deeds.",
+    "Part of advice is purifying the heart from deceit toward the one advised, and wishing good for him.",
+    "The excellence of the Prophet's (blessings and peace of Allah be upon him) teaching, in that he mentions a matter in brief and then explains it in detail.",
+    "Beginning with the more important and then the next: the Prophet (blessings and peace of Allah be upon him) began with advice toward Allah, then His Book, then His messenger (blessings and peace of Allah be upon him), then the leaders of the Muslims, then their general public."
+   ],
+   "backTranslation": "The command of advice for everyone. The greatness of the place of advice in the religion. That the religion contains beliefs, words and deeds. Part of advice is purifying the heart from deceit toward the one advised, and wishing good for him. The excellence of the Prophet's (blessings and peace of Allah be upon him) teaching, in that he mentions a matter in brief and then explains it in detail. Beginning with the more important and then the next: the Prophet (blessings and peace of Allah be upon him) began with advice toward Allah, then His Book, then His messenger (blessings and peace of Allah be upon him), then the leaders of the Muslims, then their general public.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66517:sharh",
+   "hadith": "66517",
+   "field": "sharh",
+   "ar": "بين لنا رسول الله صلى الله عليه وسلم أنه إذا نهانا عن شيء وجب علينا اجتنابه بدون استثناء، وإذا أمرنا بشيء فعلينا أن نفعل منه ما نطيق.\n\nثم حذرنا حتى لا نكون كبعض الأمم السابقة حينما أكثروا من الأسئلة على أنبيائهم مع مخالفتهم لهم فعاقبهم الله بأنواع من الهلاك والدمار، فينبغي أن لا نكون مثلهم حتى لا نهلك كما هلكوا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66517",
+   "sentences": [
+    "使徒（アッラーからの祝福と平安あれ）は、彼が私たちに何かを禁じたなら、例外なくそれを避けることが私たちに義務となり、何かを命じたなら、私たちはできる限りそれを行わなければならない、と明らかにした。",
+    "さらに預言者は、私たちが、預言者たちに質問を重ね、しかも彼らに背いた過去の一部の共同体のようにならないよう警告した。そこでアッラーは彼らを様々な滅びと破壊で罰した。私たちは彼らが滅びたように滅びないために、彼らのようになってはならない。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "使徒（アッラーからの祝福と平安あれ）は、彼が私たちに何かを禁じたなら、例外なくそれを避けることが私たちに義務となり、何かを命じたなら、私たちはできる限りそれを行わなければならない、と明らかにした。\n\nさらに預言者は、私たちが、預言者たちに質問を重ね、しかも彼らに背いた過去の一部の共同体のようにならないよう警告した。そこでアッラーは彼らを様々な滅びと破壊で罰した。私たちは彼らが滅びたように滅びないために、彼らのようになってはならない。",
+   "backSentences": [
+    "The Messenger (blessings and peace of Allah be upon him) made clear that if he forbids us something, avoiding it becomes obligatory on us without exception, and if he commands us something, we must do of it as much as we can.",
+    "Then the Prophet warned us not to be like some of the past communities who multiplied questions to their prophets while opposing them, so Allah punished them with various kinds of destruction and ruin. We must not be like them, so that we do not perish as they perished."
+   ],
+   "backTranslation": "The Messenger (blessings and peace of Allah be upon him) made clear that if he forbids us something, avoiding it becomes obligatory on us without exception, and if he commands us something, we must do of it as much as we can. Then the Prophet warned us not to be like some of the past communities who multiplied questions to their prophets while opposing them, so Allah punished them with various kinds of destruction and ruin. We must not be like them, so that we do not perish as they perished.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66517:benefits",
+   "hadith": "66517",
+   "field": "benefits",
+   "ar": [
+    "الحديث قاعدة في بيان الواجب في إتيان المأمور واجتناب المحظور.",
+    "النهي لم يرخص في ارتكاب شيء منه، والأمر قيد بالاستطاعة؛ لأن الترك مقدور والفعل يحتاج إلى قدرة على إيجاد الفعل المأمور به.",
+    "النهي عن كثرة السؤال، قد قسم العلماء السؤال إلى قسمين: أحدهما: ما كان على وجه التعليم لما يحتاج إليه من أمر الدين، فهذا مأمور به ومن هذا النوع أسئلة الصحابة. والثاني: ما كان على وجه التعنت والتكلف وهذا هو المنهي عنه.",
+    "تحذير هذه الأمة من مخالفة نبيها، كما وقع في الأمم التي قبلها.",
+    "المنهي عنه يشمل القليل والكثير؛ لأنه لا يتأتّى اجتنابه إلا باجتناب قليله وكثيره، فمثلًا: نهانا عن الرِّبا فيشمل قليله وكثيره.",
+    "ترك الأسباب المفضية إلى المحرم؛ لأن ذلك من معنى الاجتناب.",
+    "لا ينبغي للإنسان إذا سمع أمر الرسول صلى الله عليه وسلم أن يقول: هل هو واجب أم مستحبّ، بل عليه بالمبادرة إلى الفعل؛ لقوله: «فَأْتُوا مِنْهُ مَا استَطَعْتُمْ».",
+    "كثرة المسائل سبب للهلاك ولا سيّما في الأمور التي لا يمكن الوصول إليها مثل المسائل الغيبية، وكيفية أحوال يوم القيامة، لا تكثر السؤال فيها فتهلك، وتكون متنطّعًا متعمّقًا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66517",
+   "sentences": [
+    "このハディースは、命じられたことを行い、禁じられたことを避けることにおける義務を説明する規則である。",
+    "禁止は、そのいかなる部分を犯すことも許さず、命令は能力によって限定されている。",
+    "なぜなら、放棄は可能であるが、行為は命じられた行為を成し遂げる能力を必要とするからである。",
+    "質問の多さの禁止。学者たちは質問を二つに分けた。一つは、教えを受けるために、宗教の事柄のうち必要なものについて尋ねるもので、これは命じられており、教友たちの質問はこの種類である。",
+    "もう一つは、難癖や無理な詮索による質問であり、これが禁じられているものである。",
+    "この共同体に、前の諸共同体に起こったように、その預言者に背くことを警告すること。",
+    "禁じられたことは、少量も多量も含む。",
+    "なぜなら、その少量も多量も避けなければ避けることができないからである。たとえば、彼は私たちに利子（リバー）を禁じたので、それはその少量も多量も含む。",
+    "禁じられたことに至らせる原因を捨てること。",
+    "なぜなら、それも避けることの意味に含まれるからである。",
+    "人は、使徒（アッラーからの祝福と平安あれ）の命令を聞いたとき、それが義務か推奨かと言うべきではなく、行いへ急ぐべきである。",
+    "彼の言葉による。«فَأْتُوا مِنْهُ مَا استَطَعْتُمْ»",
+    "質問の多さは滅びの原因であり、特に、幽玄界の問題や審判の日の状況のように、到達できない事柄ではそうである。それについて質問を重ねてはならない。そうすれば滅び、深追いして行き過ぎる者となる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10,
+    12
+   ],
+   "text": [
+    "このハディースは、命じられたことを行い、禁じられたことを避けることにおける義務を説明する規則である。",
+    "禁止は、そのいかなる部分を犯すことも許さず、命令は能力によって限定されている。 なぜなら、放棄は可能であるが、行為は命じられた行為を成し遂げる能力を必要とするからである。",
+    "質問の多さの禁止。学者たちは質問を二つに分けた。一つは、教えを受けるために、宗教の事柄のうち必要なものについて尋ねるもので、これは命じられており、教友たちの質問はこの種類である。 もう一つは、難癖や無理な詮索による質問であり、これが禁じられているものである。",
+    "この共同体に、前の諸共同体に起こったように、その預言者に背くことを警告すること。",
+    "禁じられたことは、少量も多量も含む。 なぜなら、その少量も多量も避けなければ避けることができないからである。たとえば、彼は私たちに利子（リバー）を禁じたので、それはその少量も多量も含む。",
+    "禁じられたことに至らせる原因を捨てること。 なぜなら、それも避けることの意味に含まれるからである。",
+    "人は、使徒（アッラーからの祝福と平安あれ）の命令を聞いたとき、それが義務か推奨かと言うべきではなく、行いへ急ぐべきである。 彼の言葉による。«فَأْتُوا مِنْهُ مَا استَطَعْتُمْ»",
+    "質問の多さは滅びの原因であり、特に、幽玄界の問題や審判の日の状況のように、到達できない事柄ではそうである。それについて質問を重ねてはならない。そうすれば滅び、深追いして行き過ぎる者となる。"
+   ],
+   "backSentences": [
+    "This hadith is a rule explaining what is obligatory in doing what is commanded and avoiding what is forbidden.",
+    "The prohibition does not permit committing any part of it, and the command is limited by ability.",
+    "Because leaving is possible, while doing requires the ability to carry out the commanded act.",
+    "The prohibition of excessive questioning. The scholars divided questioning into two kinds. One is asking, in order to be taught, about what is needed of matters of religion; this is commanded, and the Companions' questions are of this kind.",
+    "The other is questioning out of fault-finding and overreaching, and this is what is forbidden.",
+    "A warning to this community against opposing its prophet, as happened to the communities before.",
+    "What is forbidden includes the little and the much.",
+    "Because it cannot be avoided except by avoiding both its little and its much. For example, he forbade us usury (riba), so it includes its little and its much.",
+    "Leaving the causes that lead to the forbidden.",
+    "Because that is also part of the meaning of avoidance.",
+    "A person, when he hears the command of the Messenger (blessings and peace of Allah be upon him), should not say: is it obligatory or recommended? Rather he should hasten to do it.",
+    "It is by his saying: «فَأْتُوا مِنْهُ مَا استَطَعْتُمْ»",
+    "Excessive questioning is a cause of destruction, especially in matters that cannot be reached, such as questions of the unseen and the states of the Day of Judgment. Do not multiply questions about them, for you will perish and become one who over-reaches and goes too deep."
+   ],
+   "backTranslation": "This hadith is a rule explaining what is obligatory in doing what is commanded and avoiding what is forbidden. The prohibition does not permit committing any part of it, and the command is limited by ability. Because leaving is possible, while doing requires the ability to carry out the commanded act. The prohibition of excessive questioning. The scholars divided questioning into two kinds. One is asking, in order to be taught, about what is needed of matters of religion; this is commanded, and the Companions' questions are of this kind. The other is questioning out of fault-finding and overreaching, and this is what is forbidden. A warning to this community against opposing its prophet, as happened to the communities before. What is forbidden includes the little and the much. Because it cannot be avoided except by avoiding both its little and its much. For example, he forbade us usury (riba), so it includes its little and its much. Leaving the causes that lead to the forbidden. Because that is also part of the meaning of avoidance. A person, when he hears the command of the Messenger (blessings and peace of Allah be upon him), should not say: is it obligatory or recommended? Rather he should hasten to do it. It is by his saying: «فَأْتُوا مِنْهُ مَا استَطَعْتُمْ» Excessive questioning is a cause of destruction, especially in matters that cannot be reached, such as questions of the unseen and the states of the Day of Judgment. Do not multiply questions about them, for you will perish and become one who over-reaches and goes too deep.",
+   "glossaryTerms": [
+    "s.qiyamah",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "فَأْتُوا مِنْهُ مَا استَطَعْتُمْ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66519:sharh",
+   "hadith": "66519",
+   "field": "sharh",
+   "ar": "أَمَرَ النبيُّ صلى الله عليه وسلم بِتَرْك ما تَشُكُّ فيه مِن الأقوال والأعمال أنه مَنهيٌّ عنه أو لا، أهو حرام أو حلال، إلى ما لا شَكَّ فيه مما تَيَقَّنت حُسْنَه وحِلَّه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66519",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、言葉や行いのうち、禁じられているか否か、ハラームかハラールかについて自分が疑うものを捨て、疑いがなく、その良さと許容を確信しているものへ向かうよう命じた。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、言葉や行いのうち、禁じられているか否か、ハラームかハラールかについて自分が疑うものを捨て、疑いがなく、その良さと許容を確信しているものへ向かうよう命じた。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) commanded to leave what one doubts of words and deeds, whether it is forbidden or not, whether it is haram or halal, and to turn to what is not doubted, of which one is certain of its goodness and permissibility."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) commanded to leave what one doubts of words and deeds, whether it is forbidden or not, whether it is haram or halal, and to turn to what is not doubted, of which one is certain of its goodness and permissibility.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66519:benefits",
+   "hadith": "66519",
+   "field": "benefits",
+   "ar": [
+    "على المسلم بناء أموره على اليقين وترك المشكوك فيه، وأن يكون في دينه على بصيرة.",
+    "النهي عن الوقوع في الشبهات.",
+    "إذا أردتَ الطمأنينةَ والاستراحة فاترك المشكوك فيه واطرحه جانبًا.",
+    "رحمة الله بعباده إذ أمرَهم بما فيه راحة النفس والبال ونهاهم عمّا فيه قَلَقٌ وحَيْرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66519",
+   "sentences": [
+    "ムスリムは、自分の事柄を確信の上に築き、疑わしいものを捨て、宗教において明確な洞察を持つべきである。",
+    "疑わしいものに陥ることの禁止。",
+    "安心と安らぎを望むなら、疑わしいものを捨て、脇に置きなさい。",
+    "アッラーのしもべたちへの慈悲。心と気持ちの安らぎがあるものを命じ、不安と戸惑いがあるものを禁じたからである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ムスリムは、自分の事柄を確信の上に築き、疑わしいものを捨て、宗教において明確な洞察を持つべきである。",
+    "疑わしいものに陥ることの禁止。",
+    "安心と安らぎを望むなら、疑わしいものを捨て、脇に置きなさい。",
+    "アッラーのしもべたちへの慈悲。心と気持ちの安らぎがあるものを命じ、不安と戸惑いがあるものを禁じたからである。"
+   ],
+   "backSentences": [
+    "The Muslim should build his affairs on certainty, leave what is doubtful, and be upon clear insight in his religion.",
+    "The prohibition of falling into doubtful things.",
+    "If you want reassurance and rest, leave what is doubtful and put it aside.",
+    "The mercy of Allah toward His servants, since He commanded what has rest of the soul and mind and forbade what has anxiety and bewilderment."
+   ],
+   "backTranslation": "The Muslim should build his affairs on certainty, leave what is doubtful, and be upon clear insight in his religion. The prohibition of falling into doubtful things. If you want reassurance and rest, leave what is doubtful and put it aside. The mercy of Allah toward His servants, since He commanded what has rest of the soul and mind and forbade what has anxiety and bewilderment.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66521:sharh",
+   "hadith": "66521",
+   "field": "sharh",
+   "ar": "يُخبرُ النبيُّ صلى الله عليه وسلم أن الله تعالى أوجبَ علينا الإحسانَ في كل الأشياء، والإحسان: هو مراقبة الله على الدوام، في عبادته وفي بذل الخير وكف الأذى عن المخلوقين، ومن ذلك الإحسان في القتل والذبح.\nفالإحسان في القتل عند القصاص: بأن يختار أسهلَ الطُّرُق وأخَفَّها وأسرعَها زهوقًا للمقتول.\nوالإحسان في الذبح عند الذكاة: بأن يرفق بالبهيمة بإحداد الآلة، وألّا تُحَدَّ أمام الذبيحة وهي تنظر إليها، وألَّا تُذبح وهناك من الماشية ما ينظر إليها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66521",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、至高なるアッラーが、あらゆる物事におけるイフサーン（善を尽くすこと）を私たちに義務づけたと伝えている。イフサーンとは、アッラーに見守られているという意識（ムラーカバ）を常に持つことであり、その崇拝において、善を施すことにおいて、被造物から害を除くことにおいてそうである。その中に、殺すことと屠ることにおけるイフサーンも含まれる。",
+    "報復刑における殺すことのイフサーンとは、最も容易で、最も軽く、殺される者が最も速く息絶える方法を選ぶことである。",
+    "法に則った屠殺におけるイフサーンとは、道具を研いで家畜に優しくし、屠られる家畜が見ている前で研がず、他の家畜が見ている所で屠らないことである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、至高なるアッラーが、あらゆる物事におけるイフサーン（善を尽くすこと）を私たちに義務づけたと伝えている。イフサーンとは、アッラーに見守られているという意識（ムラーカバ）を常に持つことであり、その崇拝において、善を施すことにおいて、被造物から害を除くことにおいてそうである。その中に、殺すことと屠ることにおけるイフサーンも含まれる。\n\n報復刑における殺すことのイフサーンとは、最も容易で、最も軽く、殺される者が最も速く息絶える方法を選ぶことである。\n\n法に則った屠殺におけるイフサーンとは、道具を研いで家畜に優しくし、屠られる家畜が見ている前で研がず、他の家畜が見ている所で屠らないことである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveys that the Exalted Allah made ihsan (doing good to perfection) in all things obligatory on us. Ihsan is to have constant awareness of being watched by Allah (muraqaba), in His worship, in giving good, and in removing harm from creatures. Among that is ihsan in killing and slaughtering.",
+    "Ihsan in killing in retaliation is to choose the easiest, lightest way, by which the one killed dies fastest.",
+    "Ihsan in slaughter in accordance with the law is to be gentle with the animal by sharpening the tool, not to sharpen it in front of the animal being slaughtered while it watches, and not to slaughter where other cattle are watching."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveys that the Exalted Allah made ihsan (doing good to perfection) in all things obligatory on us. Ihsan is to have constant awareness of being watched by Allah (muraqaba), in His worship, in giving good, and in removing harm from creatures. Among that is ihsan in killing and slaughtering. Ihsan in killing in retaliation is to choose the easiest, lightest way, by which the one killed dies fastest. Ihsan in slaughter in accordance with the law is to be gentle with the animal by sharpening the tool, not to sharpen it in front of the animal being slaughtered while it watches, and not to slaughter where other cattle are watching.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66521:benefits",
+   "hadith": "66521",
+   "field": "benefits",
+   "ar": [
+    "رحمة الله عزّ وجل ولطفه بالخلق.",
+    "إحسان القتل والذبح بأن يكون على الوجه المشروع.",
+    "كمال الشريعة واشتمالها على كل خير، ومن ذلك رحمة الحيوان والرفق به.",
+    "النهي عن المُثْلة بالإنسان بعد قتله.",
+    "تحريم كل ما فيه تعذيب للحيوان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66521",
+   "sentences": [
+    "アッラー（偉大にして荘厳なる）の、被造物への慈悲と優しさ。",
+    "殺すことと屠ることのイフサーンとは、それが法に適った方法で行われることである。",
+    "法の完全さと、あらゆる善を含んでいること。その中に、動物への慈悲と優しさがある。",
+    "人を殺した後にその遺体を損壊することの禁止。",
+    "動物への虐待を伴うあらゆるものの禁止。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "アッラー（偉大にして荘厳なる）の、被造物への慈悲と優しさ。",
+    "殺すことと屠ることのイフサーンとは、それが法に適った方法で行われることである。",
+    "法の完全さと、あらゆる善を含んでいること。その中に、動物への慈悲と優しさがある。",
+    "人を殺した後にその遺体を損壊することの禁止。",
+    "動物への虐待を伴うあらゆるものの禁止。"
+   ],
+   "backSentences": [
+    "The mercy and gentleness of Allah (great and majestic) toward creation.",
+    "The ihsan of killing and slaughtering is that it is done in the lawful manner.",
+    "The perfection of the law and its containing every good. Among that is mercy and gentleness toward animals.",
+    "The prohibition of mutilating a person after killing him.",
+    "The prohibition of everything that involves tormenting animals."
+   ],
+   "backTranslation": "The mercy and gentleness of Allah (great and majestic) toward creation. The ihsan of killing and slaughtering is that it is done in the lawful manner. The perfection of the law and its containing every good. Among that is mercy and gentleness toward animals. The prohibition of mutilating a person after killing him. The prohibition of everything that involves tormenting animals.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66525:sharh",
+   "hadith": "66525",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبي صلى الله عليه وسلم أن من صلى الصلوات الخمس المفروضات ولم يزد عليها شيئًا من النوافل، وصام رمضان ولم يتطوع، واعتقد حِلَّ الحلال وفَعَله، واعتقد حُرمة الحرام واجتنبه، أنه يدخل الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66525",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、定められた五回の礼拝を行い、それに加えて任意の礼拝を何も増やさず、ラマダーンの断食を行い、自発的な断食は行わず、ハラールを許されたものと信じてそれを行い、ハラームを禁じられたものと信じてそれを避けた者は、天国に入ると明らかにしている。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、定められた五回の礼拝を行い、それに加えて任意の礼拝を何も増やさず、ラマダーンの断食を行い、自発的な断食は行わず、ハラールを許されたものと信じてそれを行い、ハラームを禁じられたものと信じてそれを避けた者は、天国に入ると明らかにしている。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever performs the five prescribed prayers and adds nothing optional to them, fasts Ramadan and does not fast voluntarily, believes the halal to be permitted and does it, and believes the haram to be forbidden and avoids it, will enter Paradise."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever performs the five prescribed prayers and adds nothing optional to them, fasts Ramadan and does not fast voluntarily, believes the halal to be permitted and does it, and believes the haram to be forbidden and avoids it, will enter Paradise.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66525:benefits",
+   "hadith": "66525",
+   "field": "benefits",
+   "ar": [
+    "حرص المسلم على فعل الفرائض وترك المحرمات، وأن تكون غايته دخول الجنة.",
+    "أهمية فعل الحلال واعتقاد حِلَّه، وتحريم الحرام واعتقاد حرمته.",
+    "فعل الواجبات وترك المحرمات سبب لدخول الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66525",
+   "sentences": [
+    "ムスリムが、義務を行い、禁じられたことを捨てることに熱心であること、そしてその目的が天国に入ることであること。",
+    "許されたことを行い、それが許されていると信じ、禁じられたことを禁じられたものとして、それが禁じられていると信じることの重要性。",
+    "義務を行い、禁じられたことを捨てることは、天国に入る原因である。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "ムスリムが、義務を行い、禁じられたことを捨てることに熱心であること、そしてその目的が天国に入ることであること。",
+    "許されたことを行い、それが許されていると信じ、禁じられたことを禁じられたものとして、それが禁じられていると信じることの重要性。",
+    "義務を行い、禁じられたことを捨てることは、天国に入る原因である。"
+   ],
+   "backSentences": [
+    "The Muslim's eagerness to do the obligations and leave the forbidden, and that his goal is entering Paradise.",
+    "The importance of doing the permitted and believing it is permitted, and of regarding the forbidden as forbidden and believing it is forbidden.",
+    "Doing the obligations and leaving the forbidden is a cause of entering Paradise."
+   ],
+   "backTranslation": "The Muslim's eagerness to do the obligations and leave the forbidden, and that his goal is entering Paradise. The importance of doing the permitted and believing it is permitted, and of regarding the forbidden as forbidden and believing it is forbidden. Doing the obligations and leaving the forbidden is a cause of entering Paradise.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66526:sharh",
+   "hadith": "66526",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم: أن طهارة الظاهر تكون بالوضوء والغسل وهي شرط في الصلاة. وأن قول: \" الحمد لله تملا الميزان\" وهو الثناء عليه سبحانه، ووصفه بصفات الكمال توزن يوم القيامة فتملأ ميزان الأعمال. وأن قول: \"سبحان الله والحمد لله\" وهو تنزيهه عن كل نَقْصٍ ووصفه بالكمال التام الذي يليق بجلاله مع محبته وتعظيمه تملأ ما بين السموات والأرض. وأن \"الصلاة نور\" للعبد في قلبه، وفي وجهه، وفي قبره، وفي حشره. وأن \"الصدقة برهان\" ودليل على صدق إيمان المؤمن، واختلافه عن المنافق الذي يمتنع منها لكونه لا يصدق بموعودها. وأن \"الصبر ضياء\" -وهو حبس النفس عن الجَزَع والتَّسَخُّط - نور يحصل معه حرارة وإحراق، كضياء الشمس؛ لأنه شاق ويحتاج إلى مجاهدة النفس وحبسها عما تهواه؛ فلا يزال صاحبه مستضيئًا مهتديًا مستمرًّا على الصواب. وهو صبر على طاعة الله، وعن معصيته، وصبر على المصائب وأنواع المكاره في الدنيا. وأن \"القرآن حجة لك\" بتلاوته والعمل به، أو \"حجة عليك\" بتركه دون عمل أو تلاوة. ثم أخبر صلى الله عليه وسلم أن كل الناس يسعون وينتشرون ويقومون من نومهم ويخرجون من بيوتهم لأعمالهم المختلفة، فمنهم من يستقيم على طاعة الله فيُعْتِق نفسَه من النار، ومنهم من ينحرف عن ذلك ويقع في المعاصي فيهلكها بدخولها النار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66526",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、外面の清めは、礼拝前の清め（ウドゥー）と全身の洗浄（グスル）によって行われ、それは礼拝の条件であると伝えている。",
+    "また、«الحمد لله تملا الميزان» という言葉、すなわち称えあれ彼への賛美と、完全な属性をもって彼を描写することは、審判の日に量られ、行いの秤を満たす。",
+    "また、«سبحان الله والحمد لله» という言葉、すなわち彼をあらゆる欠陥から遠ざけ、その威光にふさわしい完全な完全性をもって、愛と尊崇をこめて彼を描写することは、«تملأ ما بين السموات والأرض»。",
+    "また、«الصلاة نور» は、しもべにとって、彼の心の中に、顔に、墓の中に、集合の時にある。",
+    "また、«الصدقة برهان» ——すなわちそれは、信仰者の信仰の誠実さの証であり、その約束を信じないためにそれを拒む偽信者との違いである。",
+    "また、«الصبر ضياء» ——それは、苦悶と不満から自らを抑えることであるが——、熱と焼く作用を伴う光であり、太陽の光のようなものである。",
+    "なぜなら、それは辛く、自分の欲するものから自らを抑えて努める必要があるからである。",
+    "そのため、それを持つ者は、常に光を得て、導かれ、正しさに保たれ続ける。",
+    "それは、アッラーへの服従に対する忍耐、アッラーへの不服従に対する忍耐、そして現世における災難と様々な嫌なことへの忍耐である。",
+    "また、«القرآن حجة لك» は、それを朗誦し、それに従って行うことによってであり、あるいは、それを行いも朗誦もなく捨てることによって、あなたに不利な証拠となる。",
+    "続いて預言者（アッラーからの祝福と平安あれ）は、すべての人々は、眠りから起き、家を出て、様々な仕事のために動き回っており、アッラーへの服従において正しく歩む者は自らを火獄から解放し、それから外れて不服従に陥る者は、火獄に入ることによって自らを滅ぼすと伝えた。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、外面の清めは、礼拝前の清め（ウドゥー）と全身の洗浄（グスル）によって行われ、それは礼拝の条件であると伝えている。 また、«الحمد لله تملا الميزان» という言葉、すなわち称えあれ彼への賛美と、完全な属性をもって彼を描写することは、審判の日に量られ、行いの秤を満たす。 また、«سبحان الله والحمد لله» という言葉、すなわち彼をあらゆる欠陥から遠ざけ、その威光にふさわしい完全な完全性をもって、愛と尊崇をこめて彼を描写することは、«تملأ ما بين السموات والأرض»。 また、«الصلاة نور» は、しもべにとって、彼の心の中に、顔に、墓の中に、集合の時にある。 また、«الصدقة برهان» ——すなわちそれは、信仰者の信仰の誠実さの証であり、その約束を信じないためにそれを拒む偽信者との違いである。 また、«الصبر ضياء» ——それは、苦悶と不満から自らを抑えることであるが——、熱と焼く作用を伴う光であり、太陽の光のようなものである。 なぜなら、それは辛く、自分の欲するものから自らを抑えて努める必要があるからである。 そのため、それを持つ者は、常に光を得て、導かれ、正しさに保たれ続ける。 それは、アッラーへの服従に対する忍耐、アッラーへの不服従に対する忍耐、そして現世における災難と様々な嫌なことへの忍耐である。 また、«القرآن حجة لك» は、それを朗誦し、それに従って行うことによってであり、あるいは、それを行いも朗誦もなく捨てることによって、あなたに不利な証拠となる。 続いて預言者（アッラーからの祝福と平安あれ）は、すべての人々は、眠りから起き、家を出て、様々な仕事のために動き回っており、アッラーへの服従において正しく歩む者は自らを火獄から解放し、それから外れて不服従に陥る者は、火獄に入ることによって自らを滅ぼすと伝えた。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveys that outward purification is done by the purification before prayer (wudu) and the full-body washing (ghusl), and that it is a condition of prayer.",
+    "And the saying «الحمد لله تملا الميزان», that is, praise of Him, glory be to Him, and describing Him with the attributes of perfection, is weighed on the Day of Judgment and fills the scale of deeds.",
+    "And the saying «سبحان الله والحمد لله», that is, removing from Him every deficiency and describing Him with the complete perfection that befits His majesty, with love and reverence for Him, «تملأ ما بين السموات والأرض».",
+    "And «الصلاة نور» is for the servant, in his heart, in his face, in his grave, at the time of gathering.",
+    "And «الصدقة برهان»: that is, it is proof of the sincerity of the believer's faith, and a difference from the hypocrite who refuses it because he does not believe its promise.",
+    "And «الصبر ضياء»: which is restraining the self from impatience and discontent, a light accompanied by heat and burning, like the radiance of the sun.",
+    "Because it is hard and needs striving, holding oneself back from what it desires.",
+    "So its possessor keeps being illuminated, guided, and continuing on the right.",
+    "It is patience in obedience to Allah, patience against disobedience to Him, and patience with calamities and kinds of disliked things in this world.",
+    "And «القرآن حجة لك» is by reciting it and acting upon it, or by abandoning it without action or recitation it becomes a proof against you.",
+    "Then the Prophet (blessings and peace of Allah be upon him) conveyed that all people are rising from their sleep, leaving their homes and moving about for their various occupations, so whoever walks straight in obedience to Allah frees himself from the Fire, and whoever deviates from that and falls into disobedience destroys himself by entering the Fire."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveys that outward purification is done by the purification before prayer (wudu) and the full-body washing (ghusl), and that it is a condition of prayer. And the saying «الحمد لله تملا الميزان», that is, praise of Him, glory be to Him, and describing Him with the attributes of perfection, is weighed on the Day of Judgment and fills the scale of deeds. And the saying «سبحان الله والحمد لله», that is, removing from Him every deficiency and describing Him with the complete perfection that befits His majesty, with love and reverence for Him, «تملأ ما بين السموات والأرض». And «الصلاة نور» is for the servant, in his heart, in his face, in his grave, at the time of gathering. And «الصدقة برهان»: that is, it is proof of the sincerity of the believer's faith, and a difference from the hypocrite who refuses it because he does not believe its promise. And «الصبر ضياء»: which is restraining the self from impatience and discontent, a light accompanied by heat and burning, like the radiance of the sun. Because it is hard and needs striving, holding oneself back from what it desires. So its possessor keeps being illuminated, guided, and continuing on the right. It is patience in obedience to Allah, patience against disobedience to Him, and patience with calamities and kinds of disliked things in this world. And «القرآن حجة لك» is by reciting it and acting upon it, or by abandoning it without action or recitation it becomes a proof against you. Then the Prophet (blessings and peace of Allah be upon him) conveyed that all people are rising from their sleep, leaving their homes and moving about for their various occupations, so whoever walks straight in obedience to Allah frees himself from the Fire, and whoever deviates from that and falls into disobedience destroys himself by entering the Fire.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.mumin",
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "الحمد لله تملا الميزان",
+    "سبحان الله والحمد لله",
+    "تملأ ما بين السموات والأرض",
+    "الصلاة نور",
+    "الصدقة برهان",
+    "الصبر ضياء",
+    "القرآن حجة لك"
+   ],
+   "keptMore": [
+    {
+     "ar": "تملأ ما بين السموات والأرض",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66526:benefits",
+   "hadith": "66526",
+   "field": "benefits",
+   "ar": [
+    "الطهارة طهارتان: طهارة الظاهر تكون بالوضوء والغسل، وطهارة الباطن تكون بالتوحيد والإيمان والعمل الصالح.",
+    "أهمية المحافظة على الصلاة فهي نور للعبد في الدنيا ويوم القيامة.",
+    "الصدقة دليل على صدق الإيمان.",
+    "أهمية العمل بالقرآن وتصديقه ليكون حجة لك لا عليك.",
+    "النفس إن لم تشغلها بالطاعة شغلتك بالمعصية.",
+    "كل إنسان لا بد أن يعمل؛ فإما أن يعتق نفسه بالطاعة، أو يوبقها بالمعصية.",
+    "الصبر يحتاج إلى تَحَمُّلٍ واحتسابٍ وفيه مشقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66526",
+   "sentences": [
+    "清めには二つある。外面の清めはウドゥーとグスルによるもの、内面の清めはタウヒード（唯一性）と信仰と善行によるものである。",
+    "礼拝を守ることの重要性。それは、しもべにとって現世でも審判の日にも光だからである。",
+    "施しは、信仰の誠実さの証拠である。",
+    "クルアーンに従って行い、それを真実と認めることの重要性。それがあなたのための証拠となり、あなたに不利な証拠とならないために。",
+    "あなたが自分の魂を従順で忙しくしなければ、魂はあなたを不服従で忙しくする。",
+    "すべての人は必ず行動する。",
+    "従順によって自らを解放するか、不服従によって自らを滅ぼすかのどちらかである。",
+    "忍耐は、耐え抜くことと、アッラーからの報いを期待することを必要とし、そこには困難がある。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "text": [
+    "清めには二つある。外面の清めはウドゥーとグスルによるもの、内面の清めはタウヒード（唯一性）と信仰と善行によるものである。",
+    "礼拝を守ることの重要性。それは、しもべにとって現世でも審判の日にも光だからである。",
+    "施しは、信仰の誠実さの証拠である。",
+    "クルアーンに従って行い、それを真実と認めることの重要性。それがあなたのための証拠となり、あなたに不利な証拠とならないために。",
+    "あなたが自分の魂を従順で忙しくしなければ、魂はあなたを不服従で忙しくする。",
+    "すべての人は必ず行動する。 従順によって自らを解放するか、不服従によって自らを滅ぼすかのどちらかである。",
+    "忍耐は、耐え抜くことと、アッラーからの報いを期待することを必要とし、そこには困難がある。"
+   ],
+   "backSentences": [
+    "There are two purifications. Outward purification is by wudu and ghusl, and inward purification is by tawhid (oneness), faith and good deeds.",
+    "The importance of keeping the prayer, for it is a light for the servant in this world and on the Day of Judgment.",
+    "Almsgiving is evidence of the sincerity of faith.",
+    "The importance of acting by the Quran and affirming it, so that it is a proof for you and not against you.",
+    "If you do not keep your soul busy with obedience, it will keep you busy with disobedience.",
+    "Every person must act.",
+    "Either he frees himself by obedience, or destroys himself by disobedience.",
+    "Patience requires endurance and seeking Allah's reward, and in it is hardship."
+   ],
+   "backTranslation": "There are two purifications. Outward purification is by wudu and ghusl, and inward purification is by tawhid (oneness), faith and good deeds. The importance of keeping the prayer, for it is a light for the servant in this world and on the Day of Judgment. Almsgiving is evidence of the sincerity of faith. The importance of acting by the Quran and affirming it, so that it is a proof for you and not against you. If you do not keep your soul busy with obedience, it will keep you busy with disobedience. Every person must act. Either he frees himself by obedience, or destroys himself by disobedience. Patience requires endurance and seeking Allah's reward, and in it is hardship.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.iman",
+    "s.qiyamah",
+    "s.quran",
+    "s.sadaqah",
+    "s.salah",
+    "s.tawhid",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66531:sharh",
+   "hadith": "66531",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنه يَجِبُ دفعُ الضررِ بمختلف أنواعه ومظاهره عن النفس وعن الآخرين، فلا يَحِلُّ لأحدٍ أن يُؤذيَ نفسَه أو غيرَه على حد سواء.\nولا يَحلُّ له أن يقابِلَ الضررَ بالضرر؛ لأن الضررَ لا يُزال بالضرر إلا على سبيل القصاص دون تعدٍّ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66531",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、あらゆる種類と様相の害を、自分自身からも他者からも取り除くことが義務であると明らかにした。したがって、誰であれ、自分自身や他者を同じように傷つけることは許されない。",
+    "また、害に害で報いることも許されない。",
+    "なぜなら、害は、行き過ぎのない報復という形による場合を除いて、害によって取り除かれることはないからである。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、あらゆる種類と様相の害を、自分自身からも他者からも取り除くことが義務であると明らかにした。したがって、誰であれ、自分自身や他者を同じように傷つけることは許されない。\n\nまた、害に害で報いることも許されない。 なぜなら、害は、行き過ぎのない報復という形による場合を除いて、害によって取り除かれることはないからである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that it is obligatory to remove harm of all kinds and appearances from oneself and from others. So it is not permissible for anyone to hurt himself or others alike.",
+    "It is also not permissible to answer harm with harm.",
+    "Because harm is not removed by harm except in the form of retaliation without excess."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that it is obligatory to remove harm of all kinds and appearances from oneself and from others. So it is not permissible for anyone to hurt himself or others alike. It is also not permissible to answer harm with harm. Because harm is not removed by harm except in the form of retaliation without excess.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66531:benefits",
+   "hadith": "66531",
+   "field": "benefits",
+   "ar": [
+    "النهي عن المجازاة بأكثر من المِثْل.",
+    "لم يأمر اللهُ عبادَه بشيء يضرُّهم.",
+    "الحديث قاعدة في تحريم الضرر، والضرار بالقول أو بالفعل أو بالترك.",
+    "من قواعد الشريعة: أن \"الضرر يُزال\"، فالشريعة لا تُقِرُّ الضرر، وتنكر الإضرار."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66531",
+   "sentences": [
+    "同等を超えて報いることの禁止。",
+    "アッラーは、しもべたちに害となることを何も命じていない。",
+    "このハディースは、言葉、行い、あるいは放棄による害と加害の禁止についての規則である。",
+    "法の規則の一つに、「害は取り除かれる」がある。法は害を認めず、加害を拒む。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "同等を超えて報いることの禁止。",
+    "アッラーは、しもべたちに害となることを何も命じていない。",
+    "このハディースは、言葉、行い、あるいは放棄による害と加害の禁止についての規則である。",
+    "法の規則の一つに、「害は取り除かれる」がある。法は害を認めず、加害を拒む。"
+   ],
+   "backSentences": [
+    "The prohibition of repaying with more than the equivalent.",
+    "Allah did not command His servants anything that harms them.",
+    "This hadith is a rule on the prohibition of harm and causing harm, by word, deed, or omission.",
+    "Among the rules of the law is «harm is removed». The law does not endorse harm and rejects causing harm."
+   ],
+   "backTranslation": "The prohibition of repaying with more than the equivalent. Allah did not command His servants anything that harms them. This hadith is a rule on the prohibition of harm and causing harm, by word, deed, or omission. Among the rules of the law is «harm is removed». The law does not endorse harm and rejects causing harm.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66532:sharh",
+   "hadith": "66532",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنه لو يُعطى الناس بمُجَرَّدِ دَعواهم مِن غير أدلّة ولا قرائن لادَّعى أُناسٌ أموالَ قومٍ ودماءَهم، ولكن يجب على المُدَّعِي تقديمُ البينةِ والدليلِ بما يُطالِب، فإن لم يكن له بينة فتُعرَضُ الدعوى على المُدَّعَى عليه، فإن أنكرها فعليه الحَلِفُ ويَبْرَأ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66532",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、«لو يُعطى الناس» 、すなわち彼らのただの主張だけによって、証拠も状況証拠もなしに与えられるなら、ある者たちは «أموالَ قومٍ ودماءَهم» を主張するだろう、と明らかにした。しかし、主張者は、求めるものについて証拠と立証を提示する義務があり、もし彼に証拠がなければ、その訴えは被告に示され、彼がそれを否認するなら、彼には誓いが課され、彼は無罪となる。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、«لو يُعطى الناس» 、すなわち彼らのただの主張だけによって、証拠も状況証拠もなしに与えられるなら、ある者たちは «أموالَ قومٍ ودماءَهم» を主張するだろう、と明らかにした。しかし、主張者は、求めるものについて証拠と立証を提示する義務があり、もし彼に証拠がなければ、その訴えは被告に示され、彼がそれを否認するなら、彼には誓いが課され、彼は無罪となる。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear: «لو يُعطى الناس», that is, by their mere claim alone, without evidence or circumstantial proof, some people would claim «أموالَ قومٍ ودماءَهم». But the claimant is obliged to present proof and evidence for what he demands, and if he has no proof, the claim is presented to the defendant, and if he denies it, an oath is required of him, and he is cleared."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear: «لو يُعطى الناس», that is, by their mere claim alone, without evidence or circumstantial proof, some people would claim «أموالَ قومٍ ودماءَهم». But the claimant is obliged to present proof and evidence for what he demands, and if he has no proof, the claim is presented to the defendant, and if he denies it, an oath is required of him, and he is cleared.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لو يُعطى الناس",
+    "أموالَ قومٍ ودماءَهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "لو يُعطى الناس",
+     "why": "sentence"
+    },
+    {
+     "ar": "أموالَ قومٍ ودماءَهم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66532:benefits",
+   "hadith": "66532",
+   "field": "benefits",
+   "ar": [
+    "قال ابن دقيق العيد: وهذا الحديث أصل من أصول الأحكام، وأعظم مرجع عند التنازع والخصام.",
+    "الشريعة جاءت لحماية أموال الناس ودمائهم عن التلاعب.",
+    "القاضي لا يَحكم بعلمه وإنما يَرجع إلى البينات.",
+    "كل من ادّعى دعوى خالية عن برهان فهي مردودة، وسواء كانت في الحقوق والمعاملات أو في مسائل الإيمان والعلم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66532",
+   "sentences": [
+    "イブン・ダキーク・アル＝イードは言った。このハディースは、裁定の原則の一つであり、争いや論争の際の最も大きな拠り所である。",
+    "法は、人々の財産と血を、弄ばれることから守るために来た。",
+    "裁判官は自らの知識によって裁かず、証拠に立ち返るのみである。",
+    "証拠のない主張はすべて退けられる。それが権利や取引に関するものであっても、信仰や知識の問題に関するものであっても同様である。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "イブン・ダキーク・アル＝イードは言った。このハディースは、裁定の原則の一つであり、争いや論争の際の最も大きな拠り所である。",
+    "法は、人々の財産と血を、弄ばれることから守るために来た。",
+    "裁判官は自らの知識によって裁かず、証拠に立ち返るのみである。",
+    "証拠のない主張はすべて退けられる。それが権利や取引に関するものであっても、信仰や知識の問題に関するものであっても同様である。"
+   ],
+   "backSentences": [
+    "Ibn Daqiq al-Id said: this hadith is one of the principles of rulings, and the greatest recourse at times of dispute and quarrel.",
+    "The law came to protect people's wealth and blood from being toyed with.",
+    "The judge does not rule by his own knowledge but only returns to the proofs.",
+    "Every claim empty of proof is rejected, whether it concerns rights and transactions or matters of faith and knowledge."
+   ],
+   "backTranslation": "Ibn Daqiq al-Id said: this hadith is one of the principles of rulings, and the greatest recourse at times of dispute and quarrel. The law came to protect people's wealth and blood from being toyed with. The judge does not rule by his own knowledge but only returns to the proofs. Every claim empty of proof is rejected, whether it concerns rights and transactions or matters of faith and knowledge.",
+   "glossaryTerms": [
+    "s.iman"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66534:sharh",
+   "hadith": "66534",
+   "field": "sharh",
+   "ar": "أَخْبَرَ النبيُّ صلى الله عليه وسلم في الحديثِ القُدْسِيِّ أنَّ الله عز وجل قال: مَن آذى وَليًّا من أوليائي وأغضبَه وأبغضَه فقد أَعْلمتُه وأعلنتُ له العداوة.\nوالوليُّ هو: المؤمنُ التَّقي، وعلى قدر ما للعبد من الإيمان والتقوى يكون نصيبُه من ولاية الله. وما تقرَّب المسلم إلى ربِّه بشيء أحب إليه مما افترضه وأوجبه عليه من فعل الطاعات وترك المحرمات، وما يزال المسلم يتقرّب إلى ربه بالنوافل مع الفرائض؛ حتى ينال محبة الله. فإذا أحبه الله كان الله مُسددًا له في هذه الأعضاء الأربعة:\nيُسدِّدُه في سمعه، فلا يسمع إلا ما يرضي الله.\nويُسدده في بصره، فلا ينظر إلا إلى ما يحب الله النظر إليه ويرضاه.\nويُسدده في يده، فلا يعمل بيده إلا ما يرضي الله.\nويُسدده في رجله، فلا يمشي إلا إلى ما يرضي الله، ولا يسعى إلا إلى ما فيه الخير.\nومع هذا إنْ سأل اللهَ شيئًا فإنَّ الله يعطيه ما سأل، فيكون مجابَ الدعوة، ولئن استعاذ بالله ولجأ إليه طلبًا للحماية، فإن الله سبحانه يُعيذه ويحميه مما يخاف.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66534",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、神聖ハディースにおいて、アッラー（偉大にして荘厳なる）が、私の友（ワリー）の一人を傷つけ、怒らせ、憎んだ者には、私は彼に宣告し、彼への敵意を公にした、と言ったと伝えている。",
+    "ワリー（アッラーの友）とは、敬虔な信仰者であり、しもべが持つ信仰と敬虔さの度合いに応じて、アッラーの庇護の分け前がある。",
+    "ムスリムが、自らの主に近づくために行う何ものも、主が彼に義務づけ、課したもの、すなわち服従の行いを行い、禁じられたことを捨てることより、主にとって愛されるものはない。ムスリムは義務に加えて、任意の行いによって主に近づき続け、",
+    "アッラーの愛を得るまでである。",
+    "アッラーが彼を愛したなら、アッラーはこれら四つの器官において彼を導き正す。",
+    "彼の聴覚において彼を導き正し、彼はアッラーがお喜びになることしか聞かない。",
+    "彼の視覚において彼を導き正し、彼はアッラーが見ることを好み、お喜びになるものにしか目を向けない。",
+    "彼の手において彼を導き正し、彼はアッラーがお喜びになることしか手で行わない。",
+    "彼の足において彼を導き正し、彼はアッラーがお喜びになることのためにしか歩かず、善のあることのためにしか励まない。",
+    "それに加えて、彼がアッラーに何かを求めるなら、アッラーは彼の求めるものを与え、彼は祈りが聞き入れられる者となる。また、彼がアッラーに保護を求め、庇護を求めて頼るなら、称えあれアッラーは、彼を保護し、彼が恐れるものから守る。"
+   ],
+   "breaks": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、神聖ハディースにおいて、アッラー（偉大にして荘厳なる）が、私の友（ワリー）の一人を傷つけ、怒らせ、憎んだ者には、私は彼に宣告し、彼への敵意を公にした、と言ったと伝えている。\n\nワリー（アッラーの友）とは、敬虔な信仰者であり、しもべが持つ信仰と敬虔さの度合いに応じて、アッラーの庇護の分け前がある。 ムスリムが、自らの主に近づくために行う何ものも、主が彼に義務づけ、課したもの、すなわち服従の行いを行い、禁じられたことを捨てることより、主にとって愛されるものはない。ムスリムは義務に加えて、任意の行いによって主に近づき続け、 アッラーの愛を得るまでである。 アッラーが彼を愛したなら、アッラーはこれら四つの器官において彼を導き正す。\n\n彼の聴覚において彼を導き正し、彼はアッラーがお喜びになることしか聞かない。\n\n彼の視覚において彼を導き正し、彼はアッラーが見ることを好み、お喜びになるものにしか目を向けない。\n\n彼の手において彼を導き正し、彼はアッラーがお喜びになることしか手で行わない。\n\n彼の足において彼を導き正し、彼はアッラーがお喜びになることのためにしか歩かず、善のあることのためにしか励まない。\n\nそれに加えて、彼がアッラーに何かを求めるなら、アッラーは彼の求めるものを与え、彼は祈りが聞き入れられる者となる。また、彼がアッラーに保護を求め、庇護を求めて頼るなら、称えあれアッラーは、彼を保護し、彼が恐れるものから守る。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveys in the sacred hadith that Allah (great and majestic) said: whoever hurt, angered, and hated one of my friends (wali), I notified him and made public my enmity toward him.",
+    "The wali (friend of Allah) is the pious believer, and according to the degree of faith and piety the servant has, he has a share of Allah's protection.",
+    "Nothing by which the Muslim draws near to his Lord is more beloved to Him than what He made obligatory and imposed on him, that is, doing acts of obedience and leaving the forbidden. The Muslim keeps drawing near to his Lord by voluntary deeds in addition to the obligations,",
+    "until he gains the love of Allah.",
+    "When Allah loves him, Allah guides and sets him right in these four organs.",
+    "He guides and sets him right in his hearing, so he hears only what pleases Allah.",
+    "He guides and sets him right in his sight, so he looks only at what Allah likes to be looked at and is pleased with.",
+    "He guides and sets him right in his hand, so he does with his hand only what pleases Allah.",
+    "He guides and sets him right in his foot, so he walks only toward what pleases Allah, and strives only for what has good in it.",
+    "In addition, if he asks Allah for something, Allah gives him what he asked, so he becomes one whose prayer is answered. And if he seeks refuge with Allah and turns to Him asking for protection, then Allah, glory be to Him, shelters him and protects him from what he fears."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveys in the sacred hadith that Allah (great and majestic) said: whoever hurt, angered, and hated one of my friends (wali), I notified him and made public my enmity toward him. The wali (friend of Allah) is the pious believer, and according to the degree of faith and piety the servant has, he has a share of Allah's protection. Nothing by which the Muslim draws near to his Lord is more beloved to Him than what He made obligatory and imposed on him, that is, doing acts of obedience and leaving the forbidden. The Muslim keeps drawing near to his Lord by voluntary deeds in addition to the obligations, until he gains the love of Allah. When Allah loves him, Allah guides and sets him right in these four organs. He guides and sets him right in his hearing, so he hears only what pleases Allah. He guides and sets him right in his sight, so he looks only at what Allah likes to be looked at and is pleased with. He guides and sets him right in his hand, so he does with his hand only what pleases Allah. He guides and sets him right in his foot, so he walks only toward what pleases Allah, and strives only for what has good in it. In addition, if he asks Allah for something, Allah gives him what he asked, so he becomes one whose prayer is answered. And if he seeks refuge with Allah and turns to Him asking for protection, then Allah, glory be to Him, shelters him and protects him from what he fears.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.iman",
+    "s.mumin",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66534:benefits",
+   "hadith": "66534",
+   "field": "benefits",
+   "ar": [
+    "هذا الحديث ممّا يَرويه النبيُّ صلى الله عليه وسلم عن ربه، ويُسمّى بالحديث القُدْسِي أو الإلهي، وهو الذي لَفْظُه ومعناه مِن الله، غير أنه ليست فيه خصائصُ القرآن التي امتاز بها عما سواه، من التعبُّدِ بتلاوتِه والطهارة له والتَّحَدِّي والإعجاز، وغير ذلك.",
+    "النهي عن إيذاء أولياء الله والترغيب في حُبِّهم، والاعتراف بفضلهم.",
+    "الأمر بمعاداة أعداء الله وتحريم موالاتهم.",
+    "مَن ادَّعَى ولايةَ اللهِ بدون اتّباع شرعِه فهو كاذبٌ في دعواه.",
+    "تُنالُ ولايةُ الله بفعل الواجبات وترك المحرمات.",
+    "مِن أسباب محبة الله للعبد وإجابة دعوته فِعْلُ النوافل بعد القيام بالواجبات وترك المحرمات.",
+    "الدلالة على شرف الأولياء ورفعة منزلتهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66534",
+   "sentences": [
+    "このハディースは、預言者（アッラーからの祝福と平安あれ）がその主から伝えるものであり、神聖ハディース、すなわち神的なハディースと呼ばれる。その言葉も意味もアッラーからのものであるが、クルアーンが他のものから際立つ特徴、すなわち、朗誦による崇拝行為、それに触れるための清浄、挑戦と模倣不能性などは、それにはない。",
+    "アッラーの友（ワリー）たちを傷つけることの禁止、彼らを愛することへの奨励、そして彼らの徳を認めること。",
+    "アッラーの敵に敵対する命令と、彼らと親しくすることの禁止。",
+    "アッラーの友であることを、その法に従わずに主張する者は、その主張において嘘つきである。",
+    "アッラーの友であることは、義務を行い、禁じられたことを捨てることによって得られる。",
+    "アッラーがしもべを愛し、その祈りを聞き入れる原因の一つは、義務を果たし禁じられたことを捨てた後に、任意の行いを行うことである。",
+    "ワリーたちの高貴さと、その地位の高さを示すこと。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "このハディースは、預言者（アッラーからの祝福と平安あれ）がその主から伝えるものであり、神聖ハディース、すなわち神的なハディースと呼ばれる。その言葉も意味もアッラーからのものであるが、クルアーンが他のものから際立つ特徴、すなわち、朗誦による崇拝行為、それに触れるための清浄、挑戦と模倣不能性などは、それにはない。",
+    "アッラーの友（ワリー）たちを傷つけることの禁止、彼らを愛することへの奨励、そして彼らの徳を認めること。",
+    "アッラーの敵に敵対する命令と、彼らと親しくすることの禁止。",
+    "アッラーの友であることを、その法に従わずに主張する者は、その主張において嘘つきである。",
+    "アッラーの友であることは、義務を行い、禁じられたことを捨てることによって得られる。",
+    "アッラーがしもべを愛し、その祈りを聞き入れる原因の一つは、義務を果たし禁じられたことを捨てた後に、任意の行いを行うことである。",
+    "ワリーたちの高貴さと、その地位の高さを示すこと。"
+   ],
+   "backSentences": [
+    "This hadith is among what the Prophet (blessings and peace of Allah be upon him) relates from his Lord, and is called the sacred hadith, that is, the divine hadith. Its wording and meaning are from Allah, but it does not have the features of the Quran by which it is distinguished from others, such as worship by reciting it, purity for touching it, the challenge and inimitability, and so on.",
+    "The prohibition of hurting the friends of Allah (wali), the encouragement to love them, and the acknowledgment of their merit.",
+    "The command to be hostile to the enemies of Allah, and the prohibition of befriending them.",
+    "Whoever claims to be a friend of Allah without following His law is a liar in his claim.",
+    "Being a friend of Allah is attained by doing the obligations and leaving the forbidden.",
+    "Among the causes of Allah's love for the servant and the answering of his prayer is doing voluntary deeds after fulfilling the obligations and leaving the forbidden.",
+    "Showing the nobility of the walis and the height of their rank."
+   ],
+   "backTranslation": "This hadith is among what the Prophet (blessings and peace of Allah be upon him) relates from his Lord, and is called the sacred hadith, that is, the divine hadith. Its wording and meaning are from Allah, but it does not have the features of the Quran by which it is distinguished from others, such as worship by reciting it, purity for touching it, the challenge and inimitability, and so on. The prohibition of hurting the friends of Allah (wali), the encouragement to love them, and the acknowledgment of their merit. The command to be hostile to the enemies of Allah, and the prohibition of befriending them. Whoever claims to be a friend of Allah without following His law is a liar in his claim. Being a friend of Allah is attained by doing the obligations and leaving the forbidden. Among the causes of Allah's love for the servant and the answering of his prayer is doing voluntary deeds after fulfilling the obligations and leaving the forbidden. Showing the nobility of the walis and the height of their rank.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66535:sharh",
+   "hadith": "66535",
+   "field": "sharh",
+   "ar": "بين النبي صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أن الإنسان لا يكونا مؤمنًا كامل الإيمان الواجب حتى تكون محبته تابعة لما جاء به الرسول صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ من الأوامر والنواهي وغيرها، فيحب ما أمر به، ويكْرَهُ ما نَهَى عنه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66535",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、人は、自分の愛するものが、使徒（アッラーからの祝福と平安あれ）がもたらした命令や禁止などに従うようになるまでは、義務である完全な信仰を持つ者にはならないと明らかにした。つまり、彼が命じたことを愛し、禁じたことを嫌うのである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、人は、自分の愛するものが、使徒（アッラーからの祝福と平安あれ）がもたらした命令や禁止などに従うようになるまでは、義務である完全な信仰を持つ者にはならないと明らかにした。つまり、彼が命じたことを愛し、禁じたことを嫌うのである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that a person does not become one with the obligatory complete faith until what he loves follows what the Messenger (blessings and peace of Allah be upon him) brought, of commands, prohibitions and others. That is, he loves what he commanded and dislikes what he forbade."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that a person does not become one with the obligatory complete faith until what he loves follows what the Messenger (blessings and peace of Allah be upon him) brought, of commands, prohibitions and others. That is, he loves what he commanded and dislikes what he forbade.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66535:benefits",
+   "hadith": "66535",
+   "field": "benefits",
+   "ar": [
+    "الحديث قاعدة في التسليم للشرع والانقياد له.",
+    "تحذير الإنسان من أن من يحكم العقل أو العادة ويقدمه على ما جاء به الرسول صلى الله عليه وسلم، ففاعل ذلك قد نُفي الإيمان عنه.",
+    "وجوب تحكيم الشريعة في كل شيء، لقوله: «لِمَا جِئتُ به».",
+    "أن الإيمان يزيد بالطاعة وينقص بالمعصية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66535",
+   "sentences": [
+    "このハディースは、法への服従と従順についての規則である。",
+    "理性や習慣を判断の基準とし、それを使徒（アッラーからの祝福と平安あれ）がもたらしたものより優先する者への警告。そうする者からは、信仰が否定されている。",
+    "あらゆることにおいて法を判断の基準とする義務。彼の言葉による。 «لِمَا جِئتُ به»",
+    "信仰は、従順によって増し、不服従によって減る。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "このハディースは、法への服従と従順についての規則である。",
+    "理性や習慣を判断の基準とし、それを使徒（アッラーからの祝福と平安あれ）がもたらしたものより優先する者への警告。そうする者からは、信仰が否定されている。",
+    "あらゆることにおいて法を判断の基準とする義務。彼の言葉による。 «لِمَا جِئتُ به»",
+    "信仰は、従順によって増し、不服従によって減る。"
+   ],
+   "backSentences": [
+    "This hadith is a rule on submission to the law and obedience to it.",
+    "A warning to whoever makes reason or custom the judge and puts it ahead of what the Messenger (blessings and peace of Allah be upon him) brought. For the one who does that, faith has been negated.",
+    "The duty of making the law the judge in everything. It is by his saying: «لِمَا جِئتُ به»",
+    "Faith increases with obedience and decreases with disobedience."
+   ],
+   "backTranslation": "This hadith is a rule on submission to the law and obedience to it. A warning to whoever makes reason or custom the judge and puts it ahead of what the Messenger (blessings and peace of Allah be upon him) brought. For the one who does that, faith has been negated. The duty of making the law the judge in everything. It is by his saying: «لِمَا جِئتُ به» Faith increases with obedience and decreases with disobedience.",
+   "glossaryTerms": [
+    "s.iman",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لِمَا جِئتُ به"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
