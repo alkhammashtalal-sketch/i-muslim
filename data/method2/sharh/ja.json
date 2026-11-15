@@ -605,6 +605,349 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "アーイシャ（アッラーのご満悦あれ）は言った。至高なるアッラーは諸々の礼拝を命じ、«حين فرضها ركعتين ركعتين»。彼女はさらに、どの礼拝にも二つ一組が当てはまることを示すために、«ركعتين» という語を繰り返し、«في الحضر والسفر»、",
+    "そのため旅の礼拝は元のままであり、滞在時の礼拝のラクア（礼拝の単位）の数が、彼（祝福と平安あれ）がマディーナに来たときに増えた。夜明けの礼拝は、その朗誦が長いために残され、いくつかの伝承では日没の礼拝は例外とされる。それは、最初から三ラクアとして義務づけられたからである。",
+    "それは、昼のウィトル（奇数の礼拝）だからである。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "アーイシャ（アッラーのご満悦あれ）は言った。至高なるアッラーは諸々の礼拝を命じ、«حين فرضها ركعتين ركعتين»。彼女はさらに、どの礼拝にも二つ一組が当てはまることを示すために、«ركعتين» という語を繰り返し、«في الحضر والسفر»、\n\nそのため旅の礼拝は元のままであり、滞在時の礼拝のラクア（礼拝の単位）の数が、彼（祝福と平安あれ）がマディーナに来たときに増えた。夜明けの礼拝は、その朗誦が長いために残され、いくつかの伝承では日没の礼拝は例外とされる。それは、最初から三ラクアとして義務づけられたからである。 それは、昼のウィトル（奇数の礼拝）だからである。",
+   "backSentences": [
+    "Aisha (may Allah be pleased with her) said: the Exalted Allah commanded the prayers, «حين فرضها ركعتين ركعتين». She further repeated the word «ركعتين» to show that the pairing applies to every prayer, «في الحضر والسفر»,",
+    "So the travel prayer remained as it was, and the number of rak'a (units of prayer) in the prayer when staying increased when he (blessings and peace be upon him) came to Medina. The dawn prayer was left because its recitation is long, and in some narrations the sunset prayer is an exception. That is because it was made obligatory from the beginning as three rak'a.",
+    "That is because it is the witr (odd prayer) of the day."
+   ],
+   "backTranslation": "Aisha (may Allah be pleased with her) said: the Exalted Allah commanded the prayers, «حين فرضها ركعتين ركعتين». She further repeated the word «ركعتين» to show that the pairing applies to every prayer, «في الحضر والسفر», So the travel prayer remained as it was, and the number of rak'a (units of prayer) in the prayer when staying increased when he (blessings and peace be upon him) came to Medina. The dawn prayer was left because its recitation is long, and in some narrations the sunset prayer is an exception. That is because it was made obligatory from the beginning as three rak'a. That is because it is the witr (odd prayer) of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "礼拝の数が元々どうであったかの説明。",
+    "旅の礼拝における短縮。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "礼拝の数が元々どうであったかの説明。",
+    "旅の礼拝における短縮。"
+   ],
+   "backSentences": [
+    "An explanation of how the number of prayers originally was.",
+    "The shortening in the travel prayer."
+   ],
+   "backTranslation": "An explanation of how the number of prayers originally was. The shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は尋ねられた。アッラーに最も愛される行いは何か、と。",
+    "彼は言った。それを行う者が、それをより長く続け、より確固として行うものである。たとえ行いが少なくてもである。善行のうちの一つを続けることは、たとえそれが優先度の低いものであっても、報奨がより大きくても継続のない行いよりも、アッラーに愛される。そして彼（祝福と平安あれ）は言った。あなたがたが耐えられる、推奨される行いを引き受け、努めなさい。",
+    "あなたがたが、将来、中断することなくそれを続けられるようにするためである。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は尋ねられた。アッラーに最も愛される行いは何か、と。 彼は言った。それを行う者が、それをより長く続け、より確固として行うものである。たとえ行いが少なくてもである。善行のうちの一つを続けることは、たとえそれが優先度の低いものであっても、報奨がより大きくても継続のない行いよりも、アッラーに愛される。そして彼（祝福と平安あれ）は言った。あなたがたが耐えられる、推奨される行いを引き受け、努めなさい。 あなたがたが、将来、中断することなくそれを続けられるようにするためである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) was asked: which deed is most loved by Allah?",
+    "He said: the one whose doer continues it longer and does it more firmly, even if the deed is little. Continuing one of the good deeds, even if it is of lower priority, is loved by Allah more than a deed of greater reward but without continuity. And he (blessings and peace be upon him) said: take on and strive at the recommended deed that you can bear.",
+    "It is so that you can continue it in the future without interruption."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) was asked: which deed is most loved by Allah? He said: the one whose doer continues it longer and does it more firmly, even if the deed is little. Continuing one of the good deeds, even if it is of lower priority, is loved by Allah more than a deed of greater reward but without continuity. And he (blessings and peace be upon him) said: take on and strive at the recommended deed that you can bear. It is so that you can continue it in the future without interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "行いを続けることへの奨励。そして、少なくても続くものは、多くても途切れるものより良い。少なくても続くものが、多くても途切れるものより良いのは、",
+    "少ないものが続くことにより、従順と、アッラーを念じること（ズィクル）と、見守られているという意識（ムラーカバ）が続くからである。",
+    "自分が耐えられない行いまで、自らに負わせることの禁止。",
+    "このハディースが意図するのは、任意の行いと、自発的な礼拝である。"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "行いを続けることへの奨励。そして、少なくても続くものは、多くても途切れるものより良い。少なくても続くものが、多くても途切れるものより良いのは、 少ないものが続くことにより、従順と、アッラーを念じること（ズィクル）と、見守られているという意識（ムラーカバ）が続くからである。",
+    "自分が耐えられない行いまで、自らに負わせることの禁止。",
+    "このハディースが意図するのは、任意の行いと、自発的な礼拝である。"
+   ],
+   "backSentences": [
+    "Encouragement to continue the deed. And what is little but continuing is better than what is much but interrupted. The reason that what is little but continuing is better than what is much but interrupted is that,",
+    "through the little continuing, obedience, remembering Allah (dhikr), and the awareness of being watched (muraqaba) continue.",
+    "The prohibition of burdening oneself with deeds one cannot bear.",
+    "What this hadith means is the voluntary deed and the voluntary prayer."
+   ],
+   "backTranslation": "Encouragement to continue the deed. And what is little but continuing is better than what is much but interrupted. The reason that what is little but continuing is better than what is much but interrupted is that, through the little continuing, obedience, remembering Allah (dhikr), and the awareness of being watched (muraqaba) continue. The prohibition of burdening oneself with deeds one cannot bear. What this hadith means is the voluntary deed and the voluntary prayer.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66510:sharh",
+   "hadith": "66510",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم أن الله أوجب أشياء وفرض فرائض فالتزموها ولا تفرطوا فيها بالترك أو التهاون فيها، وجعل لكم حواجز وزواجر مقدرةً تحجزكم وتزجركم عما لا يرضاه، فلا تزيدوا عليها عمَّا أمر به الشرع، وحرم محرمات فلا تتناولوها ولا تقربوها، وما عدا ذلك تركها وسكت عنها رحمة بعباده، فتبقى على أصل إباحتها فلا تبحثوا عنها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66510",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、アッラーが物事を義務とし、諸々の義務を課したので、それらを守り、放棄や怠慢によって疎かにしてはならず、また、あなたがたのために、定められた歯止めと戒めを設け、アッラーがお喜びにならないことからあなたがたを妨げ、戒めているので、掟が命じたことを超えてそれに付け加えてはならず、また、禁じられたことを禁じたので、それに手を出してもならず近づいてもならず、それ以外のものは、しもべたちへの慈悲として放置され沈黙されたので、元々の許容のままに残るのだから、«فلا تبحثوا عنها» と伝えている。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、アッラーが物事を義務とし、諸々の義務を課したので、それらを守り、放棄や怠慢によって疎かにしてはならず、また、あなたがたのために、定められた歯止めと戒めを設け、アッラーがお喜びにならないことからあなたがたを妨げ、戒めているので、掟が命じたことを超えてそれに付け加えてはならず、また、禁じられたことを禁じたので、それに手を出してもならず近づいてもならず、それ以外のものは、しもべたちへの慈悲として放置され沈黙されたので、元々の許容のままに残るのだから、«فلا تبحثوا عنها» と伝えている。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveys that, since Allah made things obligatory and imposed duties, you should keep them and not neglect them by abandoning or slackness; and since He set for you fixed barriers and deterrents that hold you back and warn you from what He is not pleased with, you should not add to them beyond what the law commanded; and since He forbade forbidden things, you should neither touch them nor approach them; and the rest of it was left and kept silent about as mercy for His servants, so it remains in its original permissibility, therefore «فلا تبحثوا عنها»."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveys that, since Allah made things obligatory and imposed duties, you should keep them and not neglect them by abandoning or slackness; and since He set for you fixed barriers and deterrents that hold you back and warn you from what He is not pleased with, you should not add to them beyond what the law commanded; and since He forbade forbidden things, you should neither touch them nor approach them; and the rest of it was left and kept silent about as mercy for His servants, so it remains in its original permissibility, therefore «فلا تبحثوا عنها».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فلا تبحثوا عنها"
+   ],
+   "keptMore": [
+    {
+     "ar": "فلا تبحثوا عنها",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66510:benefits",
+   "hadith": "66510",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على أن الله هو المشرع فالأمر بيده سبحانه.",
+    "تضمن الحديث قواعد الشرع حكمًا وإباحةً؛ إذ الحكم الشرعي إمَّا مسكوتٌ عنه أو متكلَّم به، وهو إما: مأمورٌ به وجوبًا أو ندبًا، أو منهيٌّ عنه تحريمًا أو كراهةً، أو مباحٌ.",
+    "أن ما سكت الله عنه فلم يفرضه، ولم يحده، ولم ينه عنه فهو الحلال.",
+    "حسن بيان النبي صلى الله عليه وسلم حيث ساق الحديث بهذا التقسيم الواضح البين .",
+    "وجوب المحافظة على فرائض الله تعالى.",
+    "تحريم التعدي على حدود الله تعالى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66510",
+   "sentences": [
+    "このハディースは、アッラーこそが立法者であり、事柄は称えられるべき御方の御手にあることの証拠である。",
+    "このハディースは、裁定と許容に関する法の規則を含んでいる。",
+    "なぜなら、法的裁定は、沈黙されたものか、語られたものかのいずれかであり、語られたものは、義務または推奨として命じられたもの、禁止または忌避として禁じられたもの、あるいは許容されたものだからである。",
+    "アッラーが沈黙され、義務づけも、限定も、禁止もされなかったものは、許されたもの（ハラール）である。",
+    "預言者（アッラーからの祝福と平安あれ）の説明の見事さ。この明瞭で明らかな分類をもって、ハディースを述べたからである。",
+    "至高なるアッラーの義務を守る義務。",
+    "至高なるアッラーの定めた限界を侵すことの禁止。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "このハディースは、アッラーこそが立法者であり、事柄は称えられるべき御方の御手にあることの証拠である。",
+    "このハディースは、裁定と許容に関する法の規則を含んでいる。 なぜなら、法的裁定は、沈黙されたものか、語られたものかのいずれかであり、語られたものは、義務または推奨として命じられたもの、禁止または忌避として禁じられたもの、あるいは許容されたものだからである。",
+    "アッラーが沈黙され、義務づけも、限定も、禁止もされなかったものは、許されたもの（ハラール）である。",
+    "預言者（アッラーからの祝福と平安あれ）の説明の見事さ。この明瞭で明らかな分類をもって、ハディースを述べたからである。",
+    "至高なるアッラーの義務を守る義務。",
+    "至高なるアッラーの定めた限界を侵すことの禁止。"
+   ],
+   "backSentences": [
+    "This hadith is evidence that Allah is the legislator and the matter is in the hand of the One to be glorified.",
+    "This hadith contains the rules of the law regarding ruling and permissibility.",
+    "Because a legal ruling is either what was kept silent about or what was spoken of, and what was spoken of is what was commanded as obligation or recommendation, forbidden as prohibition or dislike, or permitted.",
+    "What Allah kept silent about and did not make obligatory, did not limit, and did not forbid is what is permitted (halal).",
+    "The excellence of the Prophet's (blessings and peace of Allah be upon him) explanation, since he related the hadith with this clear and evident division.",
+    "The duty of keeping the obligations of the Exalted Allah.",
+    "The prohibition of transgressing the limits set by the Exalted Allah."
+   ],
+   "backTranslation": "This hadith is evidence that Allah is the legislator and the matter is in the hand of the One to be glorified. This hadith contains the rules of the law regarding ruling and permissibility. Because a legal ruling is either what was kept silent about or what was spoken of, and what was spoken of is what was commanded as obligation or recommendation, forbidden as prohibition or dislike, or permitted. What Allah kept silent about and did not make obligatory, did not limit, and did not forbid is what is permitted (halal). The excellence of the Prophet's (blessings and peace of Allah be upon him) explanation, since he related the hadith with this clear and evident division. The duty of keeping the obligations of the Exalted Allah. The prohibition of transgressing the limits set by the Exalted Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66511:sharh",
+   "hadith": "66511",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ كل الأعمال معتبرة بالنية، وهذا الحكم عام في جميع الأعمال من العبادات والمعاملات، فمن قصد بعمله منفعةً لم يَنَلْ إلا تلك المنفعة ولا ثواب له، ومن قصد بعمله التقرب إلى الله تعالى نال من عمله المثوبة والأجر ولو كان عملًا عاديًّا، كالأكل والشرب.\n\nثم ضرب صلى الله عليه وسلم مثلًا لبيان تأثير النية في الأعمال مع تساويهما في الصورة الظاهرة، فبَيَّن أنَّ من قصد بهجرته وترك وطنه ابتغاء مرضات ربه، فهجرته هجرة شرعية مقبولة يثاب عليها لصدق نيته، ومن قصد بهجرته منفعةً دنيوية، من مال، أو جاه، أو تجارة، أو زوجة، فلا ينال من هجرته إلا تلك المنفعة التي نواها، ولا نصيب له من الأجر والثواب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66511",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、すべての行いは意図によって判断される、と明らかにした。この裁定は、イバーダ（崇拝行為）と取引を含むあらゆる行いに一般に当てはまる。行いによって何らかの利益を求めた者は、その利益だけを得て、報いはない。そして、行いによって至高なるアッラーへの近づきを求めた者は、その行いから、食べることや飲むことのような日常の行いであっても、報いと報奨を得る。",
+    "続いて預言者（アッラーからの祝福と平安あれ）は、外見上の形は同じであるにもかかわらず、行いにおける意図の影響を示すために、たとえを挙げた。すなわち、移住（ヒジュラ）において、故郷を離れて、主のご満悦を求めた者は、その移住は法に適った受け入れられる移住であり、その意図の誠実さゆえに報われる。そして、移住によって、財産、地位、商売、妻といった現世の利益を求めた者は、その移住から、自らが意図したその利益しか得られず、報奨と報いの分け前はない。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、すべての行いは意図によって判断される、と明らかにした。この裁定は、イバーダ（崇拝行為）と取引を含むあらゆる行いに一般に当てはまる。行いによって何らかの利益を求めた者は、その利益だけを得て、報いはない。そして、行いによって至高なるアッラーへの近づきを求めた者は、その行いから、食べることや飲むことのような日常の行いであっても、報いと報奨を得る。\n\n続いて預言者（アッラーからの祝福と平安あれ）は、外見上の形は同じであるにもかかわらず、行いにおける意図の影響を示すために、たとえを挙げた。すなわち、移住（ヒジュラ）において、故郷を離れて、主のご満悦を求めた者は、その移住は法に適った受け入れられる移住であり、その意図の誠実さゆえに報われる。そして、移住によって、財産、地位、商売、妻といった現世の利益を求めた者は、その移住から、自らが意図したその利益しか得られず、報奨と報いの分け前はない。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that all deeds are judged by intention. This ruling applies generally to all deeds, including ibada (acts of worship) and transactions. Whoever sought some benefit by his deed gets only that benefit, and has no reward. And whoever sought nearness to the Exalted Allah by his deed gets reward and recompense from his deed, even if it is an everyday deed like eating and drinking.",
+    "Then the Prophet (blessings and peace of Allah be upon him) gave an example to show the effect of intention on deeds despite their being equal in outward form. That is, whoever, in migration (hijra), leaving his homeland, sought the pleasure of his Lord, his migration is a lawful accepted migration and he is rewarded for the sincerity of his intention. And whoever sought by his migration a worldly benefit such as wealth, status, trade or a wife, gets from his migration only that benefit he intended, and has no share of recompense and reward."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that all deeds are judged by intention. This ruling applies generally to all deeds, including ibada (acts of worship) and transactions. Whoever sought some benefit by his deed gets only that benefit, and has no reward. And whoever sought nearness to the Exalted Allah by his deed gets reward and recompense from his deed, even if it is an everyday deed like eating and drinking. Then the Prophet (blessings and peace of Allah be upon him) gave an example to show the effect of intention on deeds despite their being equal in outward form. That is, whoever, in migration (hijra), leaving his homeland, sought the pleasure of his Lord, his migration is a lawful accepted migration and he is rewarded for the sincerity of his intention. And whoever sought by his migration a worldly benefit such as wealth, status, trade or a wife, gets from his migration only that benefit he intended, and has no share of recompense and reward.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.ibadah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66511:benefits",
+   "hadith": "66511",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإخلاص، فإن الله لا يقبل من العمل إلا ما ابتُغي به وجهه.",
+    "الأعمال التي يُتَقَرَّبُ بها إلى الله عز وجل إذا فعلها المكلف على سبيل العادة ليس له ثواب عليها، حتى يقصِدَ بها التقرب إلى الله.",
+    "النية يفرق بها بين العبادات بعضها عن بعض وأيضًا العبادات عن العادات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66511",
+   "sentences": [
+    "ひたむきな誠実さへの奨励。アッラーは、御顔を求めて行われたものでなければ行いを受け入れないからである。",
+    "アッラー（偉大にして荘厳なる）に近づくために行われる行いであっても、責任能力のある者が習慣としてそれを行うなら、アッラーへの近づきを意図するまで、その者に報いはない。",
+    "意図によって、イバーダ（崇拝行為）同士が区別され、またイバーダと習慣も区別される。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "ひたむきな誠実さへの奨励。アッラーは、御顔を求めて行われたものでなければ行いを受け入れないからである。",
+    "アッラー（偉大にして荘厳なる）に近づくために行われる行いであっても、責任能力のある者が習慣としてそれを行うなら、アッラーへの近づきを意図するまで、その者に報いはない。",
+    "意図によって、イバーダ（崇拝行為）同士が区別され、またイバーダと習慣も区別される。"
+   ],
+   "backSentences": [
+    "Encouragement to wholehearted sincerity. Because Allah accepts of a deed only what is performed seeking His face.",
+    "Even deeds by which one draws near to Allah (great and majestic), if a person of legal responsibility does them as a habit, he has no reward for them until he intends by them nearness to Allah.",
+    "By intention, acts of worship are distinguished from one another, and also acts of worship from habits."
+   ],
+   "backTranslation": "Encouragement to wholehearted sincerity. Because Allah accepts of a deed only what is performed seeking His face. Even deeds by which one draws near to Allah (great and majestic), if a person of legal responsibility does them as a habit, he has no reward for them until he intends by them nearness to Allah. By intention, acts of worship are distinguished from one another, and also acts of worship from habits.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": []
