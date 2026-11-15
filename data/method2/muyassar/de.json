@@ -5747,6 +5747,1434 @@
    "reviewer": null
   },
   {
+   "id": "quran:20:68",
+   "ar": "قال الله لموسى حينئذ: لا تَخَفْ من شيء، فإنك أنت الأعلى على هؤلاء السحرة وعلى فرعون وجنوده، وستغلبهم.",
+   "sentences": [
+    "Allah sagte da zu Musa: Fürchte dich vor nichts, denn du bist der Überlegene über diese Zauberer und über Pharao und seine Heerscharen, und du wirst sie besiegen."
+   ],
+   "text": "Allah sagte da zu Musa: Fürchte dich vor nichts, denn du bist der Überlegene über diese Zauberer und über Pharao und seine Heerscharen, und du wirst sie besiegen.",
+   "backSentences": [
+    "Allah said to Musa then: Do not fear anything, for you are the superior one over these sorcerers and over Pharaoh and his troops, and you will defeat them."
+   ],
+   "backTranslation": "Allah said to Musa then: Do not fear anything, for you are the superior one over these sorcerers and over Pharaoh and his troops, and you will defeat them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:69",
+   "ar": "وألق عصاك التي في يمينك تبتلع حبالهم وعصيهم، فما عملوه أمامك ما هو إلا مكر ساحرٍ وتخييل سِحْرٍ، ولا يظفر الساحر بسحره أين كان.",
+   "sentences": [
+    "Wirf deinen Stab, der in deiner Rechten ist, so verschlingt er ihre Seile und ihre Stöcke; denn was sie vor dir gemacht haben, ist nichts als die List eines Zauberers und das Trugbild einer Zauberei, und der Zauberer hat mit seinem Zauber keinen Erfolg, wo immer er auch sei."
+   ],
+   "text": "Wirf deinen Stab, der in deiner Rechten ist, so verschlingt er ihre Seile und ihre Stöcke; denn was sie vor dir gemacht haben, ist nichts als die List eines Zauberers und das Trugbild einer Zauberei, und der Zauberer hat mit seinem Zauber keinen Erfolg, wo immer er auch sei.",
+   "backSentences": [
+    "Throw your staff that is in your right hand, so it swallows their ropes and their sticks; for what they have made before you is nothing but the trick of a sorcerer and the illusion of sorcery, and the sorcerer does not succeed with his sorcery, wherever he may be."
+   ],
+   "backTranslation": "Throw your staff that is in your right hand, so it swallows their ropes and their sticks; for what they have made before you is nothing but the trick of a sorcerer and the illusion of sorcery, and the sorcerer does not succeed with his sorcery, wherever he may be.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:70",
+   "ar": "فألقى موسى عصاه، فبلعت ما صنعوا، فظهر الحق وقامت الحجة عليهم. فألقى السحرة أنفسهم على الأرض ساجدين وقالوا: آمنا برب هارون وموسى، لو كان هذا سحرًا ما غُلِبْنا.",
+   "sentences": [
+    "Da warf Musa seinen Stab, und er verschlang, was sie gemacht hatten; so trat die Wahrheit hervor, und der Beweis stand gegen sie fest.",
+    "Da warfen sich die Zauberer zu Boden, in Niederwerfung, und sagten: Wir glauben an den Herrn von Harun und Musa; wäre dies Zauberei, so wären wir nicht besiegt worden."
+   ],
+   "text": "Da warf Musa seinen Stab, und er verschlang, was sie gemacht hatten; so trat die Wahrheit hervor, und der Beweis stand gegen sie fest. Da warfen sich die Zauberer zu Boden, in Niederwerfung, und sagten: Wir glauben an den Herrn von Harun und Musa; wäre dies Zauberei, so wären wir nicht besiegt worden.",
+   "backSentences": [
+    "Then Musa threw his staff, and it swallowed what they had made; so the truth appeared, and the proof stood firm against them.",
+    "Then the sorcerers threw themselves to the ground in prostration and said: We believe in the Lord of Harun and Musa; if this were sorcery, we would not have been defeated."
+   ],
+   "backTranslation": "Then Musa threw his staff, and it swallowed what they had made; so the truth appeared, and the proof stood firm against them. Then the sorcerers threw themselves to the ground in prostration and said: We believe in the Lord of Harun and Musa; if this were sorcery, we would not have been defeated.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:71",
+   "ar": "قال فرعون للسحرة: أصدَّقتم بموسى، واتبعتموه، وأقررتم له قبل أن آذن لكم بذلك؟ إن موسى لَعظيمكم الذي عَلَّمكم السحر؛ فلذلك تابعتموه، فلأقطعنَّ أيديكم وأرجلكم مخالفًا بينها، يدًا من جهة ورِجْلا من الجهة الأخرى، ولأصلبنَّكم - بربط أجسادكم - على جذوع النخل، ولتعلمنَّ أيها السحرة أينا: أنا أو رب موسى أشد عذابًا من الآخر، وأدوم له؟",
+   "sentences": [
+    "Pharao sagte zu den Zauberern: Habt ihr Musa geglaubt, seid ihm gefolgt und habt ihm zugestimmt, bevor ich es euch erlaubt habe?",
+    "Wahrlich, Musa ist der Größte unter euch, der euch die Zauberei gelehrt hat;",
+    "darum seid ihr ihm gefolgt; so werde ich euch gewiss Hände und Füße wechselseitig abschneiden, eine Hand auf der einen Seite und einen Fuß auf der anderen, und ich werde euch gewiss kreuzigen – indem eure Körper festgebunden werden – an Stämmen von Palmen, und ihr werdet gewiss erfahren, ihr Zauberer, wer von uns, ich oder der Herr Musas, strenger in der Strafe ist als der andere und länger darin?"
+   ],
+   "text": "Pharao sagte zu den Zauberern: Habt ihr Musa geglaubt, seid ihm gefolgt und habt ihm zugestimmt, bevor ich es euch erlaubt habe? Wahrlich, Musa ist der Größte unter euch, der euch die Zauberei gelehrt hat; darum seid ihr ihm gefolgt; so werde ich euch gewiss Hände und Füße wechselseitig abschneiden, eine Hand auf der einen Seite und einen Fuß auf der anderen, und ich werde euch gewiss kreuzigen – indem eure Körper festgebunden werden – an Stämmen von Palmen, und ihr werdet gewiss erfahren, ihr Zauberer, wer von uns, ich oder der Herr Musas, strenger in der Strafe ist als der andere und länger darin?",
+   "backSentences": [
+    "Pharaoh said to the sorcerers: Did you believe Musa, follow him and agree with him before I permitted you to do so?",
+    "Indeed, Musa is the greatest among you, who taught you sorcery;",
+    "that is why you followed him; so I will certainly cut off your hands and feet on opposite sides, a hand from one side and a foot from the other, and I will certainly crucify you – by tying your bodies – on the trunks of palm trees, and you will certainly know, you sorcerers, which of us, I or the Lord of Musa, is more severe in punishment than the other and longer-lasting in it?"
+   ],
+   "backTranslation": "Pharaoh said to the sorcerers: Did you believe Musa, follow him and agree with him before I permitted you to do so? Indeed, Musa is the greatest among you, who taught you sorcery; that is why you followed him; so I will certainly cut off your hands and feet on opposite sides, a hand from one side and a foot from the other, and I will certainly crucify you – by tying your bodies – on the trunks of palm trees, and you will certainly know, you sorcerers, which of us, I or the Lord of Musa, is more severe in punishment than the other and longer-lasting in it?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:72",
+   "ar": "قال السحرة لفرعون: لن نفضلك، فنطيعك، ونتبع دينك، على ما جاءنا به موسى من البينات الدالة على صدقه ووجوب متابعته وطاعة ربه، ولن نُفَضِّل ربوبيتك المزعومة على ربوبية اللهِ الذي خلقنا، فافعل ما أنت فاعل بنا، إنما سلطانك في هذه الحياة الدنيا، وما تفعله بنا، ما هو إلا عذاب منتهٍ بانتهائها.",
+   "sentences": [
+    "Die Zauberer sagten zu Pharao: Wir werden dich nicht vorziehen, sodass wir dir gehorchen und deiner Religion folgen, über das, was uns Musa an klaren Beweisen gebracht hat, die auf seine Wahrhaftigkeit und auf die Pflicht hinweisen, ihm zu folgen und seinem Herrn zu gehorchen, und wir werden deine angebliche Herrschaft nicht über die Herrschaft Allahs stellen, der uns erschaffen hat; so tu, was du zu tun gedenkst; deine Macht gilt nur in diesem diesseitigen Leben, und was du mit uns tust, ist nichts als eine Strafe, die mit dem Ende dieses Lebens endet."
+   ],
+   "text": "Die Zauberer sagten zu Pharao: Wir werden dich nicht vorziehen, sodass wir dir gehorchen und deiner Religion folgen, über das, was uns Musa an klaren Beweisen gebracht hat, die auf seine Wahrhaftigkeit und auf die Pflicht hinweisen, ihm zu folgen und seinem Herrn zu gehorchen, und wir werden deine angebliche Herrschaft nicht über die Herrschaft Allahs stellen, der uns erschaffen hat; so tu, was du zu tun gedenkst; deine Macht gilt nur in diesem diesseitigen Leben, und was du mit uns tust, ist nichts als eine Strafe, die mit dem Ende dieses Lebens endet.",
+   "backSentences": [
+    "The sorcerers said to Pharaoh: We will not prefer you, so that we would obey you and follow your religion, over what Musa has brought us of clear proofs pointing to his truthfulness and to the duty of following him and obeying his Lord, and we will not put your alleged lordship above the lordship of Allah, who created us; so do what you intend to do; your power is only in this worldly life, and what you do to us is nothing but a punishment that ends with the end of this life."
+   ],
+   "backTranslation": "The sorcerers said to Pharaoh: We will not prefer you, so that we would obey you and follow your religion, over what Musa has brought us of clear proofs pointing to his truthfulness and to the duty of following him and obeying his Lord, and we will not put your alleged lordship above the lordship of Allah, who created us; so do what you intend to do; your power is only in this worldly life, and what you do to us is nothing but a punishment that ends with the end of this life.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:73",
+   "ar": "إنَّا آمنا بربنا وصدَّقْنا رسوله وعملنا بما جاء به؛ ليعفو ربُّنا عن ذنوبنا، وما أكرهتنا عليه مِن عمل السحر في معارضة موسى. والله خير لنا منك - يا فرعون - جزاء لمن أطاعه، وأبقى عذابًا لمن عصاه وخالف أمره.",
+   "sentences": [
+    "Wir haben an unseren Herrn geglaubt, Seinem Gesandten geglaubt und nach dem gehandelt, was er gebracht hat;",
+    "damit unser Herr uns unsere Sünden vergibt und das, wozu du uns an Zauberei gegen Musa gezwungen hast.",
+    "Und Allah ist besser für uns als du, Pharao, als Lohn für den, der Ihm gehorcht, und beständiger in der Strafe für den, der Ihm ungehorsam ist und Seinem Befehl zuwiderhandelt."
+   ],
+   "text": "Wir haben an unseren Herrn geglaubt, Seinem Gesandten geglaubt und nach dem gehandelt, was er gebracht hat; damit unser Herr uns unsere Sünden vergibt und das, wozu du uns an Zauberei gegen Musa gezwungen hast. Und Allah ist besser für uns als du, Pharao, als Lohn für den, der Ihm gehorcht, und beständiger in der Strafe für den, der Ihm ungehorsam ist und Seinem Befehl zuwiderhandelt.",
+   "backSentences": [
+    "We have believed in our Lord, believed His Messenger and acted by what he brought;",
+    "so that our Lord forgives us our sins and that to which you forced us of practising sorcery against Musa.",
+    "And Allah is better for us than you, Pharaoh, as a reward for whoever obeys Him, and more lasting in punishment for whoever disobeys Him and goes against His command."
+   ],
+   "backTranslation": "We have believed in our Lord, believed His Messenger and acted by what he brought; so that our Lord forgives us our sins and that to which you forced us of practising sorcery against Musa. And Allah is better for us than you, Pharaoh, as a reward for whoever obeys Him, and more lasting in punishment for whoever disobeys Him and goes against His command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:74",
+   "ar": "إنه من يأت ربه كافرًا به فإن له نار جهنم يُعَذَّب بها، لا يموت فيها فيستريح، ولا يحيا حياة يتلذذ بها.",
+   "sentences": [
+    "Wer als einer zu seinem Herrn kommt, der Ihn verleugnet, für den ist das Feuer der Hölle bestimmt, mit dem er gequält wird; er stirbt darin nicht, sodass er Ruhe fände, und er lebt kein Leben, an dem er Freude hätte."
+   ],
+   "text": "Wer als einer zu seinem Herrn kommt, der Ihn verleugnet, für den ist das Feuer der Hölle bestimmt, mit dem er gequält wird; er stirbt darin nicht, sodass er Ruhe fände, und er lebt kein Leben, an dem er Freude hätte.",
+   "backSentences": [
+    "Whoever comes to his Lord as one who denies Him, for him is the Fire of Hell, by which he is tormented; he does not die in it so that he would find rest, and he does not live a life in which he would take delight."
+   ],
+   "backTranslation": "Whoever comes to his Lord as one who denies Him, for him is the Fire of Hell, by which he is tormented; he does not die in it so that he would find rest, and he does not live a life in which he would take delight.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:75",
+   "ar": "ومن يأت ربه مؤمنًا به قد عمل الأعمال الصالحة فله المنازل العالية في جنات الإقامة الدائمة، تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وذلك النعيم المقيم ثواب من الله لمن طهَّر نفسه من الدنس والخبث والشرك، وعبد الله وحده فأطاعه واجتنب معاصيه، ولقي ربه لا يشرك بعبادته أحدًا من خلقه.",
+   "sentences": [
+    "Wer aber als Gläubiger zu seinem Herrn kommt und gute Taten vollbracht hat, für den sind die hohen Rangstufen in den Gärten des beständigen Aufenthalts, unter deren Bäumen Bäche fließen; darin bleiben sie auf ewig, und diese beständige Glückseligkeit ist ein Lohn von Allah für den, der sich selbst von Unreinheit, Schmutz und Götzendienst gereinigt hat, Allah allein gedient und Ihm gehorcht hat, Seine Sünden gemieden hat und seinem Herrn begegnet, ohne bei seiner Anbetung irgendeines Seiner Geschöpfe beizugesellen."
+   ],
+   "text": "Wer aber als Gläubiger zu seinem Herrn kommt und gute Taten vollbracht hat, für den sind die hohen Rangstufen in den Gärten des beständigen Aufenthalts, unter deren Bäumen Bäche fließen; darin bleiben sie auf ewig, und diese beständige Glückseligkeit ist ein Lohn von Allah für den, der sich selbst von Unreinheit, Schmutz und Götzendienst gereinigt hat, Allah allein gedient und Ihm gehorcht hat, Seine Sünden gemieden hat und seinem Herrn begegnet, ohne bei seiner Anbetung irgendeines Seiner Geschöpfe beizugesellen.",
+   "backSentences": [
+    "But whoever comes to his Lord as a believer having done good deeds, for him are the high ranks in the gardens of permanent residence, beneath whose trees rivers flow; they remain in them forever, and this lasting bliss is a reward from Allah for whoever has purified himself of impurity, filth and idolatry, has served Allah alone and obeyed Him, has avoided His sins, and meets his Lord without associating with his worship any of His creatures."
+   ],
+   "backTranslation": "But whoever comes to his Lord as a believer having done good deeds, for him are the high ranks in the gardens of permanent residence, beneath whose trees rivers flow; they remain in them forever, and this lasting bliss is a reward from Allah for whoever has purified himself of impurity, filth and idolatry, has served Allah alone and obeyed Him, has avoided His sins, and meets his Lord without associating with his worship any of His creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:76",
+   "ar": "ومن يأت ربه مؤمنًا به قد عمل الأعمال الصالحة فله المنازل العالية في جنات الإقامة الدائمة، تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وذلك النعيم المقيم ثواب من الله لمن طهَّر نفسه من الدنس والخبث والشرك، وعبد الله وحده فأطاعه واجتنب معاصيه، ولقي ربه لا يشرك بعبادته أحدًا من خلقه.",
+   "sentences": [
+    "Wer aber als Gläubiger zu seinem Herrn kommt und gute Taten vollbracht hat, für den sind die hohen Rangstufen in den Gärten des beständigen Aufenthalts, unter deren Bäumen Bäche fließen; darin bleiben sie auf ewig, und diese beständige Glückseligkeit ist ein Lohn von Allah für den, der sich selbst von Unreinheit, Schmutz und Götzendienst gereinigt hat, Allah allein gedient und Ihm gehorcht hat, Seine Sünden gemieden hat und seinem Herrn begegnet, ohne bei seiner Anbetung irgendeines Seiner Geschöpfe beizugesellen."
+   ],
+   "text": "Wer aber als Gläubiger zu seinem Herrn kommt und gute Taten vollbracht hat, für den sind die hohen Rangstufen in den Gärten des beständigen Aufenthalts, unter deren Bäumen Bäche fließen; darin bleiben sie auf ewig, und diese beständige Glückseligkeit ist ein Lohn von Allah für den, der sich selbst von Unreinheit, Schmutz und Götzendienst gereinigt hat, Allah allein gedient und Ihm gehorcht hat, Seine Sünden gemieden hat und seinem Herrn begegnet, ohne bei seiner Anbetung irgendeines Seiner Geschöpfe beizugesellen.",
+   "backSentences": [
+    "But whoever comes to his Lord as a believer having done good deeds, for him are the high ranks in the gardens of permanent residence, beneath whose trees rivers flow; they remain in them forever, and this lasting bliss is a reward from Allah for whoever has purified himself of impurity, filth and idolatry, has served Allah alone and obeyed Him, has avoided His sins, and meets his Lord without associating with his worship any of His creatures."
+   ],
+   "backTranslation": "But whoever comes to his Lord as a believer having done good deeds, for him are the high ranks in the gardens of permanent residence, beneath whose trees rivers flow; they remain in them forever, and this lasting bliss is a reward from Allah for whoever has purified himself of impurity, filth and idolatry, has served Allah alone and obeyed Him, has avoided His sins, and meets his Lord without associating with his worship any of His creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:77",
+   "ar": "ولقد أوحينا إلى موسى: أن اخرُج ليلا بعبادي من بني إسرائيل من \"مصر\"، فاتِّخِذْ لهم في البحر طريقًا يابسًا، لا تخاف من فرعون وجنوده أن يلحقوكم فيدركوكم، ولا تخشى في البحر غرقًا.",
+   "sentences": [
+    "Und wahrlich, Wir haben Musa offenbart: Zieh bei Nacht mit Meinen Dienern von den Kindern Israels aus „Ägypten“ fort und bahne ihnen im Meer einen trockenen Weg; fürchte nicht, dass Pharao und seine Heerscharen euch einholen und erreichen, und fürchte im Meer kein Ertrinken."
+   ],
+   "text": "Und wahrlich, Wir haben Musa offenbart: Zieh bei Nacht mit Meinen Dienern von den Kindern Israels aus „Ägypten“ fort und bahne ihnen im Meer einen trockenen Weg; fürchte nicht, dass Pharao und seine Heerscharen euch einholen und erreichen, und fürchte im Meer kein Ertrinken.",
+   "backSentences": [
+    "And indeed, We revealed to Musa: Set out by night with My servants from the Children of Israel from \"Egypt\" and make for them a dry path in the sea; do not fear that Pharaoh and his troops will catch up with you and overtake you, and do not fear drowning in the sea."
+   ],
+   "backTranslation": "And indeed, We revealed to Musa: Set out by night with My servants from the Children of Israel from \"Egypt\" and make for them a dry path in the sea; do not fear that Pharaoh and his troops will catch up with you and overtake you, and do not fear drowning in the sea.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:78",
+   "ar": "فأسرى موسى ببني إسرائيل، وعبر بهم طريقًا في البحر، فأتبعهم فرعون بجنوده، فغمرهم من الماء ما لا يعلم كنهه إلا الله، فغرقوا جميعًا ونجا موسى وقومه.",
+   "sentences": [
+    "Da zog Musa nachts mit den Kindern Israels aus und führte sie auf einem Weg durch das Meer; Pharao folgte ihnen mit seinen Heerscharen, und es überdeckte sie vom Wasser, dessen Ausmaß nur Allah kennt, und sie ertranken alle, während Musa und sein Volk gerettet wurden."
+   ],
+   "text": "Da zog Musa nachts mit den Kindern Israels aus und führte sie auf einem Weg durch das Meer; Pharao folgte ihnen mit seinen Heerscharen, und es überdeckte sie vom Wasser, dessen Ausmaß nur Allah kennt, und sie ertranken alle, während Musa und sein Volk gerettet wurden.",
+   "backSentences": [
+    "So Musa set out by night with the Children of Israel and led them across by a path through the sea; Pharaoh followed them with his troops, and some of the water, the extent of which only Allah knows, covered them, and they all drowned, while Musa and his people were saved."
+   ],
+   "backTranslation": "So Musa set out by night with the Children of Israel and led them across by a path through the sea; Pharaoh followed them with his troops, and some of the water, the extent of which only Allah knows, covered them, and they all drowned, while Musa and his people were saved.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:79",
+   "ar": "وأضلَّ فرعون قومه بما زيَّنه لهم من الكفر والتكذيب، وما سلك بهم طريق الهداية.",
+   "sentences": [
+    "Und Pharao führte sein Volk in die Irre mit dem, was er ihnen an Unglauben und Leugnung schön machte, und er führte sie nicht auf den Weg der Rechtleitung."
+   ],
+   "text": "Und Pharao führte sein Volk in die Irre mit dem, was er ihnen an Unglauben und Leugnung schön machte, und er führte sie nicht auf den Weg der Rechtleitung.",
+   "backSentences": [
+    "And Pharaoh led his people astray by what he made attractive to them of disbelief and denial, and he did not lead them on the path of guidance."
+   ],
+   "backTranslation": "And Pharaoh led his people astray by what he made attractive to them of disbelief and denial, and he did not lead them on the path of guidance.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:80",
+   "ar": "يا بني إسرائيل اذكروا حين أنجيناكم مِن عدوكم فرعون، وجَعَلْنا موعدكم بجانب جبل الطور الأيمن لإنزال التوراة عليكم، ونزلنا عليكم في التيه ما تأكلونه، مما يشبه الصَّمغ طعمه كالعسل، والطير الذي يشبه السُّمَانَى.",
+   "sentences": [
+    "Kinder Israels, gedenkt, als Wir euch von eurem Feind Pharao gerettet haben und euch einen Termin an der rechten Seite des Berges Tur festsetzten, um euch die Tora herabzusenden, und Wir in der Wüste auf euch herabsandten, was ihr esst: etwas, das einem Harz ähnelt und dessen Geschmack wie Honig ist, und den Vogel, der der Wachtel ähnelt."
+   ],
+   "text": "Kinder Israels, gedenkt, als Wir euch von eurem Feind Pharao gerettet haben und euch einen Termin an der rechten Seite des Berges Tur festsetzten, um euch die Tora herabzusenden, und Wir in der Wüste auf euch herabsandten, was ihr esst: etwas, das einem Harz ähnelt und dessen Geschmack wie Honig ist, und den Vogel, der der Wachtel ähnelt.",
+   "backSentences": [
+    "Children of Israel, remember when We saved you from your enemy Pharaoh and set for you an appointment at the right side of Mount Tur to send down the Torah to you, and We sent down upon you in the wilderness what you eat: something that resembles gum and whose taste is like honey, and the bird that resembles the quail."
+   ],
+   "backTranslation": "Children of Israel, remember when We saved you from your enemy Pharaoh and set for you an appointment at the right side of Mount Tur to send down the Torah to you, and We sent down upon you in the wilderness what you eat: something that resembles gum and whose taste is like honey, and the bird that resembles the quail.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:81",
+   "ar": "كلوا من رزقنا الطيب، ولا تعتدوا فيه بأن يظلم بعضكم بعضًا، فينزل بكم غضبي، ومَن ينزل به غضبي فقد هلك وخسر.",
+   "sentences": [
+    "Esst von Unserer guten Versorgung und überschreitet darin nicht die Grenze, indem einer dem anderen Unrecht tut, sonst kommt Mein Zorn über euch; und wen Mein Zorn trifft, der ist zugrunde gegangen und hat verloren."
+   ],
+   "text": "Esst von Unserer guten Versorgung und überschreitet darin nicht die Grenze, indem einer dem anderen Unrecht tut, sonst kommt Mein Zorn über euch; und wen Mein Zorn trifft, der ist zugrunde gegangen und hat verloren.",
+   "backSentences": [
+    "Eat from Our good provision and do not transgress in it by wronging one another, or My wrath will come upon you; and whoever My wrath strikes has perished and lost."
+   ],
+   "backTranslation": "Eat from Our good provision and do not transgress in it by wronging one another, or My wrath will come upon you; and whoever My wrath strikes has perished and lost.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:82",
+   "ar": "وإني لَغفار لمن تاب من ذنبه وكفره، وآمن بي وعمل الأعمال الصالحة، ثم اهتدى إلى الحق واستقام عليه.",
+   "sentences": [
+    "Und wahrlich, Ich bin sehr vergebend für den, der von seiner Sünde und seinem Unglauben umkehrt, an Mich glaubt, gute Taten vollbringt, dann zur Wahrheit rechtgeleitet wird und darin standhaft bleibt."
+   ],
+   "text": "Und wahrlich, Ich bin sehr vergebend für den, der von seiner Sünde und seinem Unglauben umkehrt, an Mich glaubt, gute Taten vollbringt, dann zur Wahrheit rechtgeleitet wird und darin standhaft bleibt.",
+   "backSentences": [
+    "And indeed, I am Most Forgiving to whoever repents of his sin and his disbelief, believes in Me, does good deeds, then is guided to the truth and remains steadfast in it."
+   ],
+   "backTranslation": "And indeed, I am Most Forgiving to whoever repents of his sin and his disbelief, believes in Me, does good deeds, then is guided to the truth and remains steadfast in it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:83",
+   "ar": "وأيُّ شيء أعجلك عن قومك - يا موسى - فسبقتَهم إلى جانب الطور الأيمن، وخلَّفتَهم وراءك؟",
+   "sentences": [
+    "Und was hat dich von deinem Volk zur Eile gebracht, Musa, sodass du ihnen zur rechten Seite des Tur zuvorgekommen bist und sie hinter dir zurückgelassen hast?"
+   ],
+   "text": "Und was hat dich von deinem Volk zur Eile gebracht, Musa, sodass du ihnen zur rechten Seite des Tur zuvorgekommen bist und sie hinter dir zurückgelassen hast?",
+   "backSentences": [
+    "And what made you hasten away from your people, Musa, so that you went ahead of them to the right side of the Tur and left them behind you?"
+   ],
+   "backTranslation": "And what made you hasten away from your people, Musa, so that you went ahead of them to the right side of the Tur and left them behind you?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:84",
+   "ar": "قال: إنهم خلفي سوف يلحقون بي، وسبقتُهم إليك - يا ربي - لتزداد عني رضا.",
+   "sentences": [
+    "Er sagte: Sie sind hinter mir und werden mir bald folgen, und ich bin ihnen zu Dir zuvorgekommen, mein Herr, damit Du mit mir noch zufriedener bist."
+   ],
+   "text": "Er sagte: Sie sind hinter mir und werden mir bald folgen, und ich bin ihnen zu Dir zuvorgekommen, mein Herr, damit Du mit mir noch zufriedener bist.",
+   "backSentences": [
+    "He said: They are behind me and will soon follow me, and I went ahead of them to You, my Lord, so that You may be more pleased with me."
+   ],
+   "backTranslation": "He said: They are behind me and will soon follow me, and I went ahead of them to You, my Lord, so that You may be more pleased with me.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:85",
+   "ar": "قال الله لموسى: فإنا قد ابتلينا قومك بعد فراقك إياهم بعبادة العجل، وإن السامري قد أضلهم.",
+   "sentences": [
+    "Allah sagte zu Musa: Wir haben dein Volk nach deiner Trennung von ihnen durch die Anbetung des Kalbes geprüft, und der Samiri hat sie in die Irre geführt."
+   ],
+   "text": "Allah sagte zu Musa: Wir haben dein Volk nach deiner Trennung von ihnen durch die Anbetung des Kalbes geprüft, und der Samiri hat sie in die Irre geführt.",
+   "backSentences": [
+    "Allah said to Musa: We have tested your people after your separation from them through the worship of the calf, and the Samiri has led them astray."
+   ],
+   "backTranslation": "Allah said to Musa: We have tested your people after your separation from them through the worship of the calf, and the Samiri has led them astray.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:86",
+   "ar": "فرجع موسى إلى قومه غضبان عليهم حزينًا، وقال لهم: يا قوم ألم يَعِدْكم ربكم وعدًا حسنًا بإنزال التوراة؟ أفطال عليكم العهد واستبطأتم الوعد، أم أردتم أن تفعلوا فعلا يحل عليكم بسببه غضب من ربكم، فأخلفتم موعدي وعبدتم العجل، وتركتم الالتزام بأوامري؟",
+   "sentences": [
+    "Da kehrte Musa zornig über sie und traurig zu seinem Volk zurück und sagte zu ihnen: (ya qawmi alam ya'idkum rabbukum wa'dan hasanan) – durch die Herabsendung der Tora?",
+    "Ist die Zeit der Verpflichtung für euch zu lang geworden, und habt ihr das Versprechen für verzögert gehalten, oder wolltet ihr etwas tun, wodurch der Zorn eures Herrn auf euch niederkommt, sodass ihr mein Versprechen gebrochen, das Kalb angebetet und es unterlassen habt, euch an meine Befehle zu halten?"
+   ],
+   "text": "Da kehrte Musa zornig über sie und traurig zu seinem Volk zurück und sagte zu ihnen: (ya qawmi alam ya'idkum rabbukum wa'dan hasanan) – durch die Herabsendung der Tora? Ist die Zeit der Verpflichtung für euch zu lang geworden, und habt ihr das Versprechen für verzögert gehalten, oder wolltet ihr etwas tun, wodurch der Zorn eures Herrn auf euch niederkommt, sodass ihr mein Versprechen gebrochen, das Kalb angebetet und es unterlassen habt, euch an meine Befehle zu halten?",
+   "backSentences": [
+    "So Musa returned to his people angry with them and sad and said to them: (ya qawmi alam ya'idkum rabbukum wa'dan hasanan) – by sending down the Torah?",
+    "Did the time of the covenant become too long for you, and did you consider the promise to be delayed, or did you want to do something through which the wrath of your Lord would come down upon you, so that you broke my promise, worshipped the calf and neglected to adhere to my commands?"
+   ],
+   "backTranslation": "So Musa returned to his people angry with them and sad and said to them: (ya qawmi alam ya'idkum rabbukum wa'dan hasanan) – by sending down the Torah? Did the time of the covenant become too long for you, and did you consider the promise to be delayed, or did you want to do something through which the wrath of your Lord would come down upon you, so that you broke my promise, worshipped the calf and neglected to adhere to my commands?",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "20:86",
+     "ar": "يا قوم ألم يَعِدْكم ربكم وعدًا حسنًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:87",
+   "ar": "قالوا: يا موسى ما أخلفنا موعدك باختيارنا، ولكنَّا حُمِّلنا أثقالا مِن حليِّ قوم فرعون، فألقيناها في حفرة فيها نار بأمر السامري، فكذلك ألقى السامري ما كان معه من تربة حافر فرس جبريل عليه السلام.",
+   "sentences": [
+    "Sie sagten: Musa, wir haben dein Versprechen nicht aus eigener Wahl gebrochen, sondern uns wurden Lasten vom Schmuck des Volkes Pharaos aufgeladen, und wir warfen sie auf Befehl des Samiri in eine Grube, in der Feuer war; ebenso warf der Samiri, was er an Erde vom Huf des Pferdes Gabriels, Friede sei auf ihm, bei sich hatte."
+   ],
+   "text": "Sie sagten: Musa, wir haben dein Versprechen nicht aus eigener Wahl gebrochen, sondern uns wurden Lasten vom Schmuck des Volkes Pharaos aufgeladen, und wir warfen sie auf Befehl des Samiri in eine Grube, in der Feuer war; ebenso warf der Samiri, was er an Erde vom Huf des Pferdes Gabriels, Friede sei auf ihm, bei sich hatte.",
+   "backSentences": [
+    "They said: Musa, we did not break your promise by our own choice, but loads of the jewellery of Pharaoh's people were laid on us, and we threw them into a pit in which there was fire at the command of the Samiri; likewise the Samiri threw what he had with him of earth from the hoof of the horse of Gabriel, peace be upon him."
+   ],
+   "backTranslation": "They said: Musa, we did not break your promise by our own choice, but loads of the jewellery of Pharaoh's people were laid on us, and we threw them into a pit in which there was fire at the command of the Samiri; likewise the Samiri threw what he had with him of earth from the hoof of the horse of Gabriel, peace be upon him.",
+   "glossaryTerms": [
+    "m.as",
+    "m.firawn",
+    "m.jibril",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:88",
+   "ar": "فصنع السامري لبني إسرائيل من الذهب عجلا جسدًا يخور خوار البقر، فقال المفتونون به منهم للآخرين: هذا هو إلهكم وإله موسى، نسيه وغَفَل عنه.",
+   "sentences": [
+    "Da fertigte der Samiri für die Kinder Israels aus Gold ein Kalb, einen Körper, der wie ein Rind muhte, und die von ihm Verführten unter ihnen sagten zu den anderen: Das ist euer Gott und der Gott Musas; Musa hat ihn vergessen und ihn außer Acht gelassen."
+   ],
+   "text": "Da fertigte der Samiri für die Kinder Israels aus Gold ein Kalb, einen Körper, der wie ein Rind muhte, und die von ihm Verführten unter ihnen sagten zu den anderen: Das ist euer Gott und der Gott Musas; Musa hat ihn vergessen und ihn außer Acht gelassen.",
+   "backSentences": [
+    "Then the Samiri made for the Children of Israel from gold a calf, a body that lowed like a cow, and those of them who were led astray by it said to the others: This is your god and the god of Musa; Musa has forgotten him and neglected him."
+   ],
+   "backTranslation": "Then the Samiri made for the Children of Israel from gold a calf, a body that lowed like a cow, and those of them who were led astray by it said to the others: This is your god and the god of Musa; Musa has forgotten him and neglected him.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:89",
+   "ar": "أفلا يرى الذين عبدوا العجل أنه لا يكلمهم ابتداء، ولا يردُّ عليهم جوابًا، ولا يقدر على دفع ضرٍّ عنهم، ولا جلب نفع لهم؟",
+   "sentences": [
+    "Sehen denn diejenigen, die das Kalb angebetet haben, nicht, dass es von sich aus nicht zu ihnen spricht, ihnen keine Antwort erwidert und nichts vermag, Schaden von ihnen abzuwenden oder Nutzen für sie zu bringen?"
+   ],
+   "text": "Sehen denn diejenigen, die das Kalb angebetet haben, nicht, dass es von sich aus nicht zu ihnen spricht, ihnen keine Antwort erwidert und nichts vermag, Schaden von ihnen abzuwenden oder Nutzen für sie zu bringen?",
+   "backSentences": [
+    "Do those who worshipped the calf not see that it does not speak to them of itself, does not return any answer to them, and is unable to ward off harm from them or bring benefit to them?"
+   ],
+   "backTranslation": "Do those who worshipped the calf not see that it does not speak to them of itself, does not return any answer to them, and is unable to ward off harm from them or bring benefit to them?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:90",
+   "ar": "ولقد قال هارون لبني إسرائيل من قبل رجوع موسى إليهم: يا قوم إنما اختُبرتم بهذا العجل؛ ليظهر المؤمن منكم من الكافر، وإن ربكم الرحمن لا غيره فاتبعوني فيما أدعوكم إليه من عبادة الله، وأطيعوا أمري في اتباع شرعه.",
+   "sentences": [
+    "Und Harun hatte zu den Kindern Israels schon vor Musas Rückkehr zu ihnen gesagt: Mein Volk, ihr werdet nur mit diesem Kalb geprüft;",
+    "damit sich der Gläubige unter euch vom Ungläubigen zeigt; und euer Herr ist der Allerbarmer und kein anderer; so folgt mir in dem, wozu ich euch rufe, nämlich Allah zu dienen, und gehorcht meinem Befehl, Seiner Gesetzgebung zu folgen."
+   ],
+   "text": "Und Harun hatte zu den Kindern Israels schon vor Musas Rückkehr zu ihnen gesagt: Mein Volk, ihr werdet nur mit diesem Kalb geprüft; damit sich der Gläubige unter euch vom Ungläubigen zeigt; und euer Herr ist der Allerbarmer und kein anderer; so folgt mir in dem, wozu ich euch rufe, nämlich Allah zu dienen, und gehorcht meinem Befehl, Seiner Gesetzgebung zu folgen.",
+   "backSentences": [
+    "And Harun had said to the Children of Israel before Musa's return to them: My people, you are only being tested with this calf;",
+    "so that the believer among you becomes distinct from the disbeliever; and your Lord is the Most Merciful and no other; so follow me in what I call you to, namely to serve Allah, and obey my command to follow His law."
+   ],
+   "backTranslation": "And Harun had said to the Children of Israel before Musa's return to them: My people, you are only being tested with this calf; so that the believer among you becomes distinct from the disbeliever; and your Lord is the Most Merciful and no other; so follow me in what I call you to, namely to serve Allah, and obey my command to follow His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:91",
+   "ar": "قال عُبَّاد العجل منهم: لن نزال مقيمين على عبادة العجل حتى يرجع إلينا موسى.",
+   "sentences": [
+    "Die Anbeter des Kalbes unter ihnen sagten: Wir werden nicht aufhören, bei der Anbetung des Kalbes zu bleiben, bis Musa zu uns zurückkehrt."
+   ],
+   "text": "Die Anbeter des Kalbes unter ihnen sagten: Wir werden nicht aufhören, bei der Anbetung des Kalbes zu bleiben, bis Musa zu uns zurückkehrt.",
+   "backSentences": [
+    "The worshippers of the calf among them said: We will not cease to remain in the worship of the calf until Musa returns to us."
+   ],
+   "backTranslation": "The worshippers of the calf among them said: We will not cease to remain in the worship of the calf until Musa returns to us.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:92",
+   "ar": "قال موسى لأخيه هارون: أيُّ شيء منعك حين رأيتهم ضلُّوا عن دينهم أن لا تتبعني، فتلحق بي وتتركهم؟ أفعصيت أمري فيما أمرتك به من خلافتي والإصلاح بعدي؟",
+   "sentences": [
+    "Musa sagte zu seinem Bruder Harun: Was hat dich, als du sahst, dass sie von ihrer Religion abgeirrt waren, daran gehindert, mir nicht zu folgen, sodass du zu mir gestoßen wärest und sie verlassen hättest?",
+    "Hast du dich etwa meinem Befehl widersetzt, mein Stellvertreter zu sein und nach mir für Besserung zu sorgen?"
+   ],
+   "text": "Musa sagte zu seinem Bruder Harun: Was hat dich, als du sahst, dass sie von ihrer Religion abgeirrt waren, daran gehindert, mir nicht zu folgen, sodass du zu mir gestoßen wärest und sie verlassen hättest? Hast du dich etwa meinem Befehl widersetzt, mein Stellvertreter zu sein und nach mir für Besserung zu sorgen?",
+   "backSentences": [
+    "Musa said to his brother Harun: What prevented you, when you saw that they had gone astray from their religion, from not following me, so that you would have joined me and left them?",
+    "Have you then defied my command to be my deputy and to see to reform after me?"
+   ],
+   "backTranslation": "Musa said to his brother Harun: What prevented you, when you saw that they had gone astray from their religion, from not following me, so that you would have joined me and left them? Have you then defied my command to be my deputy and to see to reform after me?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:93",
+   "ar": "قال موسى لأخيه هارون: أيُّ شيء منعك حين رأيتهم ضلُّوا عن دينهم أن لا تتبعني، فتلحق بي وتتركهم؟ أفعصيت أمري فيما أمرتك به من خلافتي والإصلاح بعدي؟",
+   "sentences": [
+    "Musa sagte zu seinem Bruder Harun: Was hat dich, als du sahst, dass sie von ihrer Religion abgeirrt waren, daran gehindert, mir nicht zu folgen, sodass du zu mir gestoßen wärest und sie verlassen hättest?",
+    "Hast du dich etwa meinem Befehl widersetzt, mein Stellvertreter zu sein und nach mir für Besserung zu sorgen?"
+   ],
+   "text": "Musa sagte zu seinem Bruder Harun: Was hat dich, als du sahst, dass sie von ihrer Religion abgeirrt waren, daran gehindert, mir nicht zu folgen, sodass du zu mir gestoßen wärest und sie verlassen hättest? Hast du dich etwa meinem Befehl widersetzt, mein Stellvertreter zu sein und nach mir für Besserung zu sorgen?",
+   "backSentences": [
+    "Musa said to his brother Harun: What prevented you, when you saw that they had gone astray from their religion, from not following me, so that you would have joined me and left them?",
+    "Have you then defied my command to be my deputy and to see to reform after me?"
+   ],
+   "backTranslation": "Musa said to his brother Harun: What prevented you, when you saw that they had gone astray from their religion, from not following me, so that you would have joined me and left them? Have you then defied my command to be my deputy and to see to reform after me?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:94",
+   "ar": "ثم أخذ موسى بلحية هارون ورأسه يجرُّه إليه، فقال له هارون: يا ابن أمي لا تمسك بلحيتي ولا بشعر رأسي، إني خفتُ - إن تركتهم ولحقت بك - أن تقول: فرَّقت بين بني إسرائيل، ولم تحفظ وصيتي بحسن رعايتهم.",
+   "sentences": [
+    "Dann ergriff Musa Haruns Bart und Kopf und zog ihn zu sich, da sagte Harun zu ihm: Sohn meiner Mutter, fasse weder meinen Bart noch mein Kopfhaar an; ich fürchtete – falls ich sie verließe und zu dir käme –: (an taqula farraqta bayna bani isra'ila) – und du hast meine Weisung, sie gut zu behüten, nicht bewahrt."
+   ],
+   "text": "Dann ergriff Musa Haruns Bart und Kopf und zog ihn zu sich, da sagte Harun zu ihm: Sohn meiner Mutter, fasse weder meinen Bart noch mein Kopfhaar an; ich fürchtete – falls ich sie verließe und zu dir käme –: (an taqula farraqta bayna bani isra'ila) – und du hast meine Weisung, sie gut zu behüten, nicht bewahrt.",
+   "backSentences": [
+    "Then Musa seized Harun's beard and head and pulled him towards himself, and Harun said to him: Son of my mother, do not take hold of my beard or of the hair of my head; I feared – if I left them and came to you –: (an taqula farraqta bayna bani isra'ila) – and you did not preserve my charge to look after them well."
+   ],
+   "backTranslation": "Then Musa seized Harun's beard and head and pulled him towards himself, and Harun said to him: Son of my mother, do not take hold of my beard or of the hair of my head; I feared – if I left them and came to you –: (an taqula farraqta bayna bani isra'ila) – and you did not preserve my charge to look after them well.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "20:94",
+     "ar": "أن تقول: فرَّقت بين بني إسرائيل"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:95",
+   "ar": "قال موسى للسامري: فما شأنك يا سامري؟ وما الذي دعاك إلى ما فعلته؟",
+   "sentences": [
+    "Musa sagte zum Samiri: Was ist denn deine Sache, Samiri?",
+    "Und was hat dich zu dem veranlasst, was du getan hast?"
+   ],
+   "text": "Musa sagte zum Samiri: Was ist denn deine Sache, Samiri? Und was hat dich zu dem veranlasst, was du getan hast?",
+   "backSentences": [
+    "Musa said to the Samiri: What is your affair then, Samiri?",
+    "And what induced you to do what you did?"
+   ],
+   "backTranslation": "Musa said to the Samiri: What is your affair then, Samiri? And what induced you to do what you did?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:96",
+   "ar": "قال السامري: رأيت ما لم يروه - وهو جبريل عليه السلام - على فرس، وقت خروجهم من البحر وغرق فرعون وجنوده، فأخذتُ بكفي ترابا من أثر حافر فرس جبريل، فألقيته على الحليِّ الذي صنعت منه العجل، فكان عجلا جسدًا له خوار؛ بلاء وفتنة، وكذلك زيَّنت لي نفسي الأمَّارة بالسوء هذا الصنيع.",
+   "sentences": [
+    "Der Samiri sagte: Ich sah, was sie nicht sahen – und das war Gabriel, Friede sei auf ihm – auf einem Pferd, zur Zeit ihres Auszugs aus dem Meer und des Ertrinkens Pharaos und seiner Heerscharen; da nahm ich mit meiner Handfläche eine Handvoll Erde von der Spur des Hufes von Gabriels Pferd und warf sie auf den Schmuck, aus dem ich das Kalb gemacht hatte, und so wurde es ein Kalb, ein Körper, der muhte;",
+    "eine Prüfung und Versuchung; und so hat mir meine zum Bösen anstiftende Seele diese Tat schön gemacht."
+   ],
+   "text": "Der Samiri sagte: Ich sah, was sie nicht sahen – und das war Gabriel, Friede sei auf ihm – auf einem Pferd, zur Zeit ihres Auszugs aus dem Meer und des Ertrinkens Pharaos und seiner Heerscharen; da nahm ich mit meiner Handfläche eine Handvoll Erde von der Spur des Hufes von Gabriels Pferd und warf sie auf den Schmuck, aus dem ich das Kalb gemacht hatte, und so wurde es ein Kalb, ein Körper, der muhte; eine Prüfung und Versuchung; und so hat mir meine zum Bösen anstiftende Seele diese Tat schön gemacht.",
+   "backSentences": [
+    "The Samiri said: I saw what they did not see – and that was Gabriel, peace be upon him – on a horse, at the time of their coming out of the sea and the drowning of Pharaoh and his troops; so I took with my palm a handful of earth from the track of the hoof of Gabriel's horse and threw it on the jewellery from which I had made the calf, and so it became a calf, a body that lowed;",
+    "a trial and a temptation; and so my soul that incites to evil made this deed attractive to me."
+   ],
+   "backTranslation": "The Samiri said: I saw what they did not see – and that was Gabriel, peace be upon him – on a horse, at the time of their coming out of the sea and the drowning of Pharaoh and his troops; so I took with my palm a handful of earth from the track of the hoof of Gabriel's horse and threw it on the jewellery from which I had made the calf, and so it became a calf, a body that lowed; a trial and a temptation; and so my soul that incites to evil made this deed attractive to me.",
+   "glossaryTerms": [
+    "m.as",
+    "m.firawn",
+    "m.jibril"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:97",
+   "ar": "قال موسى للسامري: فاذهب فإن لك في حياتك أن تعيش منبوذًا تقول لكل أحد: لا أَمَسُّ ولا أُمَسُّ، وإن لك موعدا لعذابك وعقابك، لن يُخْلفك الله إياه، وسوف تلقاه، وانظر إلى معبودك الذي أقمت على عبادته لنُحرقنَّه بالنار، ثم لنُذرينَّه في اليمِّ تذرية.",
+   "sentences": [
+    "Musa sagte zum Samiri: So geh; für dich gilt in deinem Leben, dass du ausgestoßen lebst und zu jedem sagst: Rühr mich nicht an, und mich soll man nicht anrühren; und für dich gibt es einen Termin für deine Strafe und Bestrafung, den Allah dir gegenüber nicht brechen wird, und du wirst ihm begegnen; und sieh auf deinen Gott, bei dessen Anbetung du geblieben bist: Wir werden ihn gewiss mit Feuer verbrennen und ihn dann gewiss ins Meer streuen, ein gründliches Zerstreuen."
+   ],
+   "text": "Musa sagte zum Samiri: So geh; für dich gilt in deinem Leben, dass du ausgestoßen lebst und zu jedem sagst: Rühr mich nicht an, und mich soll man nicht anrühren; und für dich gibt es einen Termin für deine Strafe und Bestrafung, den Allah dir gegenüber nicht brechen wird, und du wirst ihm begegnen; und sieh auf deinen Gott, bei dessen Anbetung du geblieben bist: Wir werden ihn gewiss mit Feuer verbrennen und ihn dann gewiss ins Meer streuen, ein gründliches Zerstreuen.",
+   "backSentences": [
+    "Musa said to the Samiri: Then go; for you it holds in your life that you live as an outcast and say to everyone: Do not touch me, and I am not to be touched; and for you there is an appointment for your punishment and chastisement, which Allah will not break with you, and you will meet it; and look at your god, in whose worship you remained: We will certainly burn him with fire and then certainly scatter him in the sea, a thorough scattering."
+   ],
+   "backTranslation": "Musa said to the Samiri: Then go; for you it holds in your life that you live as an outcast and say to everyone: Do not touch me, and I am not to be touched; and for you there is an appointment for your punishment and chastisement, which Allah will not break with you, and you will meet it; and look at your god, in whose worship you remained: We will certainly burn him with fire and then certainly scatter him in the sea, a thorough scattering.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:98",
+   "ar": "إنما إلهكم - أيها الناس - هو الله الذي لا معبود بحق إلا هو، وسع علمه كل شيء.",
+   "sentences": [
+    "Euer Gott, ihr Menschen, ist nur Allah, außer dem es in Wahrheit keinen Anbetungswürdigen gibt; Sein Wissen umfasst alles."
+   ],
+   "text": "Euer Gott, ihr Menschen, ist nur Allah, außer dem es in Wahrheit keinen Anbetungswürdigen gibt; Sein Wissen umfasst alles.",
+   "backSentences": [
+    "Your God, O people, is only Allah, besides whom there is no one truly worthy of worship; His knowledge encompasses everything."
+   ],
+   "backTranslation": "Your God, O people, is only Allah, besides whom there is no one truly worthy of worship; His knowledge encompasses everything.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:99",
+   "ar": "كما قصصنا عليك - أيها الرسول - أنباء موسى وفرعون وقومهما، نخبرك بأنباء السابقين لك. وقد آتيناك مِن عندنا هذا القرآن ذكرى لمن يتذكر.",
+   "sentences": [
+    "So wie Wir dir, Gesandter, die Berichte über Musa und Pharao und ihre Völker erzählt haben, berichten Wir dir von den Geschichten derer, die vor dir waren.",
+    "Und Wir haben dir von Uns aus diesen Koran gegeben als Ermahnung für den, der sich ermahnen lässt."
+   ],
+   "text": "So wie Wir dir, Gesandter, die Berichte über Musa und Pharao und ihre Völker erzählt haben, berichten Wir dir von den Geschichten derer, die vor dir waren. Und Wir haben dir von Uns aus diesen Koran gegeben als Ermahnung für den, der sich ermahnen lässt.",
+   "backSentences": [
+    "Just as We have related to you, Messenger, the accounts of Musa and Pharaoh and their peoples, We tell you of the stories of those before you.",
+    "And We have given you from Us this Quran as a reminder for whoever takes heed."
+   ],
+   "backTranslation": "Just as We have related to you, Messenger, the accounts of Musa and Pharaoh and their peoples, We tell you of the stories of those before you. And We have given you from Us this Quran as a reminder for whoever takes heed.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:100",
+   "ar": "من أعرض عن هذا القرآن، ولم يصدق به، ولم يعمل بما فيه، فإنه يأتي ربه يوم القيامة يحمل إثمًا عظيمًا.",
+   "sentences": [
+    "Wer sich von diesem Koran abwendet, ihn nicht für wahr hält und nicht nach dem handelt, was darin ist, der kommt am Tag der Auferstehung zu seinem Herrn und trägt eine schwere Sünde."
+   ],
+   "text": "Wer sich von diesem Koran abwendet, ihn nicht für wahr hält und nicht nach dem handelt, was darin ist, der kommt am Tag der Auferstehung zu seinem Herrn und trägt eine schwere Sünde.",
+   "backSentences": [
+    "Whoever turns away from this Quran, does not hold it to be true and does not act by what is in it, he comes to his Lord on the Day of Resurrection carrying a great sin."
+   ],
+   "backTranslation": "Whoever turns away from this Quran, does not hold it to be true and does not act by what is in it, he comes to his Lord on the Day of Resurrection carrying a great sin.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.quran",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:101",
+   "ar": "خالدين في العذاب، وساءهم ذلك الحمل الثقيل من الآثام حيث أوردهم النار.",
+   "sentences": [
+    "Sie bleiben ewig in der Strafe, und schlimm ist für sie diese schwere Last der Sünden, da sie sie ins Feuer geführt hat."
+   ],
+   "text": "Sie bleiben ewig in der Strafe, und schlimm ist für sie diese schwere Last der Sünden, da sie sie ins Feuer geführt hat.",
+   "backSentences": [
+    "They remain forever in the punishment, and evil for them is this heavy load of sins, since it has brought them into the Fire."
+   ],
+   "backTranslation": "They remain forever in the punishment, and evil for them is this heavy load of sins, since it has brought them into the Fire.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:102",
+   "ar": "يوم يَنفُخ الملَكُ في \"القرن\" لصيحة البعث، ونسوق الكافرين ذلكم اليوم وهم زرق، تغيَّرت ألوانهم وعيونهم؛ من شدة الأحداث والأهوال.",
+   "sentences": [
+    "An dem Tag, an dem der Engel in das „Horn“ bläst für den Ruf der Auferweckung, und Wir die Ungläubigen an jenem Tag treiben, während sie blauäugig sind, ihre Farben und ihre Augen verändert;",
+    "wegen der Heftigkeit der Ereignisse und der Schrecken."
+   ],
+   "text": "An dem Tag, an dem der Engel in das „Horn“ bläst für den Ruf der Auferweckung, und Wir die Ungläubigen an jenem Tag treiben, während sie blauäugig sind, ihre Farben und ihre Augen verändert; wegen der Heftigkeit der Ereignisse und der Schrecken.",
+   "backSentences": [
+    "On the day when the angel blows into the \"horn\" for the call of the raising, and We drive the disbelievers on that day while they are blue-eyed, their colours and their eyes changed;",
+    "because of the severity of the events and the terrors."
+   ],
+   "backTranslation": "On the day when the angel blows into the \"horn\" for the call of the raising, and We drive the disbelievers on that day while they are blue-eyed, their colours and their eyes changed; because of the severity of the events and the terrors.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:103",
+   "ar": "يتهامسون بينهم، يقول بعضهم لبعض: ما لبثتم في الحياة الدنيا إلا عشرة أيام.",
+   "sentences": [
+    "Sie flüstern untereinander, der eine sagt zum anderen: Ihr habt im diesseitigen Leben nur zehn Tage verweilt."
+   ],
+   "text": "Sie flüstern untereinander, der eine sagt zum anderen: Ihr habt im diesseitigen Leben nur zehn Tage verweilt.",
+   "backSentences": [
+    "They whisper among themselves, one saying to another: You stayed in the worldly life only ten days."
+   ],
+   "backTranslation": "They whisper among themselves, one saying to another: You stayed in the worldly life only ten days.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:104",
+   "ar": "نحن أعلم بما يقولون ويُسِرُّون حين يقول أعلمهم وأوفاهم عقلا ما لبثتم إلا يومًا واحدًا؛ لقِصَر مدة الدنيا في أنفسهم يوم القيامة.",
+   "sentences": [
+    "Wir wissen besser, was sie sagen und verbergen, wenn der Klügste und Vernünftigste von ihnen sagt: Ihr habt nur einen einzigen Tag verweilt;",
+    "wegen der Kürze der Zeit des Diesseits in ihren Seelen am Tag der Auferstehung."
+   ],
+   "text": "Wir wissen besser, was sie sagen und verbergen, wenn der Klügste und Vernünftigste von ihnen sagt: Ihr habt nur einen einzigen Tag verweilt; wegen der Kürze der Zeit des Diesseits in ihren Seelen am Tag der Auferstehung.",
+   "backSentences": [
+    "We know better what they say and conceal, when the most knowledgeable and most reasonable of them says: You stayed only a single day;",
+    "because of the shortness of the duration of this world in their souls on the Day of Resurrection."
+   ],
+   "backTranslation": "We know better what they say and conceal, when the most knowledgeable and most reasonable of them says: You stayed only a single day; because of the shortness of the duration of this world in their souls on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:105",
+   "ar": "ويسألك - أيها الرسول - قومك عن مصير الجبال يوم القيامة، فقل لهم: يزيلها ربِّي عن أماكنها فيجعلها هباء منبثًا.",
+   "sentences": [
+    "Und dein Volk fragt dich, Gesandter, nach dem Schicksal der Berge am Tag der Auferstehung; sag ihnen: Mein Herr entfernt sie von ihren Plätzen und macht sie zu verstreutem Staub."
+   ],
+   "text": "Und dein Volk fragt dich, Gesandter, nach dem Schicksal der Berge am Tag der Auferstehung; sag ihnen: Mein Herr entfernt sie von ihren Plätzen und macht sie zu verstreutem Staub.",
+   "backSentences": [
+    "And your people ask you, Messenger, about the fate of the mountains on the Day of Resurrection; say to them: My Lord removes them from their places and makes them into scattered dust."
+   ],
+   "backTranslation": "And your people ask you, Messenger, about the fate of the mountains on the Day of Resurrection; say to them: My Lord removes them from their places and makes them into scattered dust.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:106",
+   "ar": "فيترك الأرض حينئذ منبسطة مستوية ملساء لا نبات فيها، لا يرى الناظر إليها مِن استوائها مَيْلا ولا ارتفاعًا ولا انخفاضًا.",
+   "sentences": [
+    "Dann lässt Er die Erde dann eben, flach und glatt zurück, ohne Pflanzen darauf; wer sie ansieht, sieht wegen ihrer Ebenheit keine Neigung, keine Erhebung und keine Senkung."
+   ],
+   "text": "Dann lässt Er die Erde dann eben, flach und glatt zurück, ohne Pflanzen darauf; wer sie ansieht, sieht wegen ihrer Ebenheit keine Neigung, keine Erhebung und keine Senkung.",
+   "backSentences": [
+    "Then He leaves the earth then level, flat and smooth, with no plants on it; whoever looks at it sees, because of its evenness, no incline, no elevation and no depression."
+   ],
+   "backTranslation": "Then He leaves the earth then level, flat and smooth, with no plants on it; whoever looks at it sees, because of its evenness, no incline, no elevation and no depression.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:107",
+   "ar": "فيترك الأرض حينئذ منبسطة مستوية ملساء لا نبات فيها، لا يرى الناظر إليها مِن استوائها مَيْلا ولا ارتفاعًا ولا انخفاضًا.",
+   "sentences": [
+    "Dann lässt Er die Erde dann eben, flach und glatt zurück, ohne Pflanzen darauf; wer sie ansieht, sieht wegen ihrer Ebenheit keine Neigung, keine Erhebung und keine Senkung."
+   ],
+   "text": "Dann lässt Er die Erde dann eben, flach und glatt zurück, ohne Pflanzen darauf; wer sie ansieht, sieht wegen ihrer Ebenheit keine Neigung, keine Erhebung und keine Senkung.",
+   "backSentences": [
+    "Then He leaves the earth then level, flat and smooth, with no plants on it; whoever looks at it sees, because of its evenness, no incline, no elevation and no depression."
+   ],
+   "backTranslation": "Then He leaves the earth then level, flat and smooth, with no plants on it; whoever looks at it sees, because of its evenness, no incline, no elevation and no depression.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:108",
+   "ar": "في ذلك اليوم يتبع الناس صوت الداعي إلى موقف القيامة، لا محيد عن دعوة الداعي؛ لأنها حق وصدق لجميع الخلق، وسكنت الأصوات خضوعًا للرحمن، فلا تسمع منها إلا صوتًا خفيًا.",
+   "sentences": [
+    "An jenem Tag folgen die Menschen der Stimme des Rufers zum Standplatz der Auferstehung, es gibt kein Ausweichen vor dem Ruf des Rufers;",
+    "denn er ist wahr und aufrichtig für alle Geschöpfe, und die Stimmen verstummen in Demut vor dem Allerbarmer, sodass man von ihnen nur eine leise Stimme hört."
+   ],
+   "text": "An jenem Tag folgen die Menschen der Stimme des Rufers zum Standplatz der Auferstehung, es gibt kein Ausweichen vor dem Ruf des Rufers; denn er ist wahr und aufrichtig für alle Geschöpfe, und die Stimmen verstummen in Demut vor dem Allerbarmer, sodass man von ihnen nur eine leise Stimme hört.",
+   "backSentences": [
+    "On that day people follow the voice of the caller to the standing place of the resurrection, there is no turning away from the call of the caller;",
+    "for it is true and sincere for all creatures, and the voices fall silent in humility before the Most Merciful, so that one hears from them only a soft voice."
+   ],
+   "backTranslation": "On that day people follow the voice of the caller to the standing place of the resurrection, there is no turning away from the call of the caller; for it is true and sincere for all creatures, and the voices fall silent in humility before the Most Merciful, so that one hears from them only a soft voice.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:109",
+   "ar": "في ذلك اليوم لا تنفع الشفاعة أحدًا من الخلق، إلا إذا أذن الرحمن للشافع، ورضي عن المشفوع له، ولا يكون ذلك إلا للمؤمن المخلص.",
+   "sentences": [
+    "An jenem Tag nützt die Fürsprache keinem der Geschöpfe, außer wenn der Allerbarmer dem Fürsprecher erlaubt und mit dem zufrieden ist, für den Fürsprache eingelegt wird, und das gilt nur für den aufrichtigen Gläubigen."
+   ],
+   "text": "An jenem Tag nützt die Fürsprache keinem der Geschöpfe, außer wenn der Allerbarmer dem Fürsprecher erlaubt und mit dem zufrieden ist, für den Fürsprache eingelegt wird, und das gilt nur für den aufrichtigen Gläubigen.",
+   "backSentences": [
+    "On that day intercession benefits none of the creatures, except if the Most Merciful permits the intercessor and is pleased with the one for whom intercession is made, and that applies only to the sincere believer."
+   ],
+   "backTranslation": "On that day intercession benefits none of the creatures, except if the Most Merciful permits the intercessor and is pleased with the one for whom intercession is made, and that applies only to the sincere believer.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:110",
+   "ar": "يعلم الله ما بين أيدي الناس مِن أمر القيامة وما خلفهم من أمر الدنيا، ولا يحيط خلقه به علمًا سبحانه وتعالى.",
+   "sentences": [
+    "Allah weiß, was vor den Menschen liegt an der Angelegenheit der Auferstehung und was hinter ihnen liegt an der Angelegenheit des Diesseits, und Seine Geschöpfe umfassen es nicht mit Wissen; gepriesen und erhaben sei Er."
+   ],
+   "text": "Allah weiß, was vor den Menschen liegt an der Angelegenheit der Auferstehung und was hinter ihnen liegt an der Angelegenheit des Diesseits, und Seine Geschöpfe umfassen es nicht mit Wissen; gepriesen und erhaben sei Er.",
+   "backSentences": [
+    "Allah knows what is before people of the matter of the resurrection and what is behind them of the matter of this world, and His creatures do not encompass it with knowledge; glorified and exalted be He."
+   ],
+   "backTranslation": "Allah knows what is before people of the matter of the resurrection and what is behind them of the matter of this world, and His creatures do not encompass it with knowledge; glorified and exalted be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:111",
+   "ar": "وخضعت وجوه الخلائق، وذلَّت لخالقها، الذي له جميع معاني الحياة الكاملة كما يليق بجلاله الذي لا يموت، القائم على تدبير كلِّ شيء، المستغني عمَّن سواه. وقد خسر يوم القيامة مَن أشرك مع الله أحدًا من خلقه.",
+   "sentences": [
+    "Und die Gesichter der Geschöpfe wurden demütig und unterwürfig vor ihrem Schöpfer, dem alle Bedeutungen des vollkommenen Lebens zukommen, wie es Seiner Majestät gebührt, der nicht stirbt, der alles lenkt und von allem außer Ihm unabhängig ist.",
+    "Und am Tag der Auferstehung hat verloren, wer Allah irgendeines Seiner Geschöpfe beigesellt hat."
+   ],
+   "text": "Und die Gesichter der Geschöpfe wurden demütig und unterwürfig vor ihrem Schöpfer, dem alle Bedeutungen des vollkommenen Lebens zukommen, wie es Seiner Majestät gebührt, der nicht stirbt, der alles lenkt und von allem außer Ihm unabhängig ist. Und am Tag der Auferstehung hat verloren, wer Allah irgendeines Seiner Geschöpfe beigesellt hat.",
+   "backSentences": [
+    "And the faces of the creatures became humble and submissive before their Creator, to whom belong all the meanings of perfect life, as befits His majesty, who does not die, who manages everything and is independent of everything besides Him.",
+    "And on the Day of Resurrection he has lost who associated with Allah any of His creatures."
+   ],
+   "backTranslation": "And the faces of the creatures became humble and submissive before their Creator, to whom belong all the meanings of perfect life, as befits His majesty, who does not die, who manages everything and is independent of everything besides Him. And on the Day of Resurrection he has lost who associated with Allah any of His creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:112",
+   "ar": "ومن يعمل صالحات الأعمال وهو مؤمن بربه، فلا يخاف ظلمًا بزيادة سيئاته، ولا هضمًا بنقص حسناته.",
+   "sentences": [
+    "Und wer gute Taten vollbringt und dabei an seinen Herrn glaubt, der fürchtet kein Unrecht durch eine Zunahme seiner schlechten Taten und keine Schmälerung durch eine Verminderung seiner guten Taten."
+   ],
+   "text": "Und wer gute Taten vollbringt und dabei an seinen Herrn glaubt, der fürchtet kein Unrecht durch eine Zunahme seiner schlechten Taten und keine Schmälerung durch eine Verminderung seiner guten Taten.",
+   "backSentences": [
+    "And whoever does good deeds while believing in his Lord does not fear injustice through an increase of his bad deeds nor any curtailment through a decrease of his good deeds."
+   ],
+   "backTranslation": "And whoever does good deeds while believing in his Lord does not fear injustice through an increase of his bad deeds nor any curtailment through a decrease of his good deeds.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:113",
+   "ar": "وكما رغَّبنا أهل الإيمان في صالحات الأعمال، وحذَّرنا أهل الكفر من المقام على معاصيهم وكفرهم بآياتنا، أنزلنا هذا القرآن باللسان العربي؛ ليفهموه، وفصَّلنا فيه أنواعًا من الوعيد؛ رجاء أن يتقوا ربهم، أو يُحدِث لهم هذا القرآن تذكرة، فيتعظوا، ويعتبروا.",
+   "sentences": [
+    "Und wie Wir die Gläubigen zu guten Taten ermuntert und die Ungläubigen davor gewarnt haben, bei ihren Sünden und ihrem Unglauben an Unseren Zeichen zu verharren, haben Wir diesen Koran in arabischer Sprache herabgesandt;",
+    "damit sie ihn verstehen, und Wir haben darin Arten von Drohungen erläutert;",
+    "in der Hoffnung, dass sie ihren Herrn fürchten oder dieser Koran ihnen eine Ermahnung bewirkt, sodass sie sich belehren lassen und Lehre ziehen."
+   ],
+   "text": "Und wie Wir die Gläubigen zu guten Taten ermuntert und die Ungläubigen davor gewarnt haben, bei ihren Sünden und ihrem Unglauben an Unseren Zeichen zu verharren, haben Wir diesen Koran in arabischer Sprache herabgesandt; damit sie ihn verstehen, und Wir haben darin Arten von Drohungen erläutert; in der Hoffnung, dass sie ihren Herrn fürchten oder dieser Koran ihnen eine Ermahnung bewirkt, sodass sie sich belehren lassen und Lehre ziehen.",
+   "backSentences": [
+    "And just as We encouraged the believers to good deeds and warned the disbelievers against persisting in their sins and their disbelief in Our signs, We sent down this Quran in the Arabic language;",
+    "so that they understand it, and We have set out in it kinds of warnings;",
+    "in the hope that they fear their Lord or that this Quran brings about a reminder for them, so that they take admonition and draw a lesson."
+   ],
+   "backTranslation": "And just as We encouraged the believers to good deeds and warned the disbelievers against persisting in their sins and their disbelief in Our signs, We sent down this Quran in the Arabic language; so that they understand it, and We have set out in it kinds of warnings; in the hope that they fear their Lord or that this Quran brings about a reminder for them, so that they take admonition and draw a lesson.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.quran",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:114",
+   "ar": "فتنزَّه الله - سبحانه - وارتفع، وتقدَّس عن كل نقص، الملك الذي قهر سلطانه كل ملك وجبار، المتصرف بكل شيء، الذي هو حق، ووعده حق، ووعيده حق، وكل شيء منه حق. ولا تعجل - أيها الرسول - بمسابقة جبريل في تَلَقِّي القرآن قبل أن يَفْرَغ منه، وقل: ربِّ زدني علمًا إلى ما علمتني.",
+   "sentences": [
+    "Erhaben und hoch und frei von jedem Mangel ist Allah – gepriesen sei Er –, der König, dessen Herrschaft jeden König und Gewaltigen bezwungen hat, der über alles verfügt, der die Wahrheit ist, dessen Versprechen wahr ist, dessen Drohung wahr ist und von dem alles wahr ist.",
+    "Und beeile dich nicht, Gesandter, Gabriel beim Empfang des Korans zuvorzukommen, bevor er ihn beendet hat, und sag: Mein Herr, mehre mein Wissen zu dem, was Du mich gelehrt hast."
+   ],
+   "text": "Erhaben und hoch und frei von jedem Mangel ist Allah – gepriesen sei Er –, der König, dessen Herrschaft jeden König und Gewaltigen bezwungen hat, der über alles verfügt, der die Wahrheit ist, dessen Versprechen wahr ist, dessen Drohung wahr ist und von dem alles wahr ist. Und beeile dich nicht, Gesandter, Gabriel beim Empfang des Korans zuvorzukommen, bevor er ihn beendet hat, und sag: Mein Herr, mehre mein Wissen zu dem, was Du mich gelehrt hast.",
+   "backSentences": [
+    "Exalted and high and free of every deficiency is Allah – glorified be He –, the King whose dominion has overpowered every king and tyrant, who disposes over everything, who is the Truth, whose promise is true, whose warning is true and from whom everything is true.",
+    "And do not hasten, Messenger, to get ahead of Gabriel in receiving the Quran before he has finished it, and say: My Lord, increase my knowledge beyond what You have taught me."
+   ],
+   "backTranslation": "Exalted and high and free of every deficiency is Allah – glorified be He –, the King whose dominion has overpowered every king and tyrant, who disposes over everything, who is the Truth, whose promise is true, whose warning is true and from whom everything is true. And do not hasten, Messenger, to get ahead of Gabriel in receiving the Quran before he has finished it, and say: My Lord, increase my knowledge beyond what You have taught me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jibril",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:115",
+   "ar": "ولقد وصينا آدم مِن قَبلِ أن يأكل من الشجرة، ألا يأكل منها، وقلنا له: إن إبليس عدو لك ولزوجك، فلا يخرجنكما من الجنة، فتشقى أنت وزوجك في الدنيا، فوسوس إليه الشيطان فأطاعه، ونسي آدم الوصية، ولم نجد له قوة في العزم يحفظ بها ما أُمر به.",
+   "sentences": [
+    "Und wahrlich, Wir haben Adam aufgetragen, bevor er von dem Baum aß, nicht davon zu essen, und Wir sagten zu ihm: Iblis ist (aduwwun laka walizawjika fala yukhrijannakuma mina l-jannati fatashqa) – du und deine Frau, im Diesseits; da flüsterte ihm der Satan ein, und er gehorchte ihm, und Adam vergaß die Anweisung, und Wir fanden bei ihm keine Festigkeit im Entschluss, mit der er bewahrt hätte, was ihm befohlen war."
+   ],
+   "text": "Und wahrlich, Wir haben Adam aufgetragen, bevor er von dem Baum aß, nicht davon zu essen, und Wir sagten zu ihm: Iblis ist (aduwwun laka walizawjika fala yukhrijannakuma mina l-jannati fatashqa) – du und deine Frau, im Diesseits; da flüsterte ihm der Satan ein, und er gehorchte ihm, und Adam vergaß die Anweisung, und Wir fanden bei ihm keine Festigkeit im Entschluss, mit der er bewahrt hätte, was ihm befohlen war.",
+   "backSentences": [
+    "And indeed, We charged Adam, before he ate from the tree, not to eat from it, and We said to him: Iblis is (aduwwun laka walizawjika fala yukhrijannakuma mina l-jannati fatashqa) – you and your wife, in this world; then Satan whispered to him, and he obeyed him, and Adam forgot the charge, and We did not find in him firmness of resolve with which he would have kept what he was commanded."
+   ],
+   "backTranslation": "And indeed, We charged Adam, before he ate from the tree, not to eat from it, and We said to him: Iblis is (aduwwun laka walizawjika fala yukhrijannakuma mina l-jannati fatashqa) – you and your wife, in this world; then Satan whispered to him, and he obeyed him, and Adam forgot the charge, and We did not find in him firmness of resolve with which he would have kept what he was commanded.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.shaytan"
+   ],
+   "termExceptions": {
+    "m.jannah": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "20:117",
+     "ar": "عدو لك ولزوجك، فلا يخرجنكما من الجنة، فتشقى"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:116",
+   "ar": "واذكر - أيها الرسول - إذ قلنا للملائكة: اسجدوا لآدم سجود تحية وإكرام، فأطاعوا، وسجدوا، لكن إبليس امتنع من السجود.",
+   "sentences": [
+    "Und gedenke, Gesandter, als Wir zu den Engeln sagten: Werft euch vor Adam nieder, in einer Niederwerfung der Begrüßung und Ehrung; da gehorchten sie und warfen sich nieder; Iblis aber weigerte sich, sich niederzuwerfen."
+   ],
+   "text": "Und gedenke, Gesandter, als Wir zu den Engeln sagten: Werft euch vor Adam nieder, in einer Niederwerfung der Begrüßung und Ehrung; da gehorchten sie und warfen sich nieder; Iblis aber weigerte sich, sich niederzuwerfen.",
+   "backSentences": [
+    "And remember, Messenger, when We said to the angels: Prostrate yourselves before Adam, in a prostration of greeting and honour; so they obeyed and prostrated; but Iblis refused to prostrate."
+   ],
+   "backTranslation": "And remember, Messenger, when We said to the angels: Prostrate yourselves before Adam, in a prostration of greeting and honour; so they obeyed and prostrated; but Iblis refused to prostrate.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:117",
+   "ar": "فقلنا: يا آدم إن إبليس هذا عدو لك ولزوجتك، فاحذرا منه، ولا تطيعاه بمعصيتي، فيخرجكما من الجنة، فتشقى إذا أُخرجت منها.",
+   "sentences": [
+    "Da sagten Wir: Adam, dieser Iblis ist ein Feind für dich und für deine Frau; so hütet euch vor ihm und gehorcht ihm nicht im Ungehorsam gegen Mich, sonst vertreibt er euch aus dem Paradies, und du wirst unglücklich, wenn du daraus vertrieben wirst."
+   ],
+   "text": "Da sagten Wir: Adam, dieser Iblis ist ein Feind für dich und für deine Frau; so hütet euch vor ihm und gehorcht ihm nicht im Ungehorsam gegen Mich, sonst vertreibt er euch aus dem Paradies, und du wirst unglücklich, wenn du daraus vertrieben wirst.",
+   "backSentences": [
+    "Then We said: Adam, this Iblis is an enemy to you and to your wife; so beware of him and do not obey him in disobedience to Me, or he will drive you out of Paradise, and you will be unhappy when you are driven out of it."
+   ],
+   "backTranslation": "Then We said: Adam, this Iblis is an enemy to you and to your wife; so beware of him and do not obey him in disobedience to Me, or he will drive you out of Paradise, and you will be unhappy when you are driven out of it.",
+   "glossaryTerms": [
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:118",
+   "ar": "إن لك - يا آدم - في هذه الجنة أن تأكل فلا تجوع، وأن تَلْبَس فلا تَعْرى.",
+   "sentences": [
+    "Für dich, Adam, gilt in diesem Paradies, dass du isst und nicht hungerst und dich bekleidest und nicht nackt bist."
+   ],
+   "text": "Für dich, Adam, gilt in diesem Paradies, dass du isst und nicht hungerst und dich bekleidest und nicht nackt bist.",
+   "backSentences": [
+    "For you, Adam, it holds in this Paradise that you eat and are not hungry and that you are clothed and are not naked."
+   ],
+   "backTranslation": "For you, Adam, it holds in this Paradise that you eat and are not hungry and that you are clothed and are not naked.",
+   "glossaryTerms": [
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:119",
+   "ar": "وأن لك ألا تعطش في هذه الجنة ولا يصيبك حر الشمس.",
+   "sentences": [
+    "Und für dich gilt, dass du in diesem Paradies keinen Durst leidest und die Hitze der Sonne dich nicht trifft."
+   ],
+   "text": "Und für dich gilt, dass du in diesem Paradies keinen Durst leidest und die Hitze der Sonne dich nicht trifft.",
+   "backSentences": [
+    "And for you it holds that in this Paradise you do not suffer thirst and the heat of the sun does not strike you."
+   ],
+   "backTranslation": "And for you it holds that in this Paradise you do not suffer thirst and the heat of the sun does not strike you.",
+   "glossaryTerms": [
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:120",
+   "ar": "فوسوس الشيطان لآدم وقال له: هل أدلك على شجرة، إن أكلت منها خُلِّدتَ فلم تمت، وملكت مُلْكًا لا ينقضي ولا ينقطع؟",
+   "sentences": [
+    "Da flüsterte der Satan Adam ein und sagte zu ihm: Soll ich dich zu einem Baum führen: Wenn du von ihm isst, wirst du ewig leben und nicht sterben und eine Herrschaft erlangen, die nicht vergeht und nicht abbricht?"
+   ],
+   "text": "Da flüsterte der Satan Adam ein und sagte zu ihm: Soll ich dich zu einem Baum führen: Wenn du von ihm isst, wirst du ewig leben und nicht sterben und eine Herrschaft erlangen, die nicht vergeht und nicht abbricht?",
+   "backSentences": [
+    "Then Satan whispered to Adam and said to him: Shall I lead you to a tree: if you eat from it, you will live forever and not die and gain a dominion that does not pass away and does not end?"
+   ],
+   "backTranslation": "Then Satan whispered to Adam and said to him: Shall I lead you to a tree: if you eat from it, you will live forever and not die and gain a dominion that does not pass away and does not end?",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:121",
+   "ar": "فأكل آدم وحواء من الشجرة التي نهاهما الله عنها، فانكشفت لهما عوراتهما، وكانت مستورةً عن أعينهما، فأخذا ينزعان من ورق أشجار الجنة ويلصقانه عليهما؛ ليسترا ما انكشف من عوراتهما، وخالف آدم أمر ربه، فغوى بالأكل من الشجرة التي نهاه الله عن الاقتراب منها.",
+   "sentences": [
+    "Da aßen Adam und Hawwa von dem Baum, von dem Allah ihnen verboten hatte, und ihre Blöße wurde ihnen sichtbar, die vor ihren Augen bedeckt gewesen war, und sie begannen, von den Blättern der Bäume des Paradieses zu nehmen und auf sich zu kleben;",
+    "um zu bedecken, was von ihrer Blöße sichtbar geworden war; und Adam handelte dem Befehl seines Herrn zuwider und ging in die Irre, indem er von dem Baum aß, dem sich zu nähern Allah ihm untersagt hatte."
+   ],
+   "text": "Da aßen Adam und Hawwa von dem Baum, von dem Allah ihnen verboten hatte, und ihre Blöße wurde ihnen sichtbar, die vor ihren Augen bedeckt gewesen war, und sie begannen, von den Blättern der Bäume des Paradieses zu nehmen und auf sich zu kleben; um zu bedecken, was von ihrer Blöße sichtbar geworden war; und Adam handelte dem Befehl seines Herrn zuwider und ging in die Irre, indem er von dem Baum aß, dem sich zu nähern Allah ihm untersagt hatte.",
+   "backSentences": [
+    "Then Adam and Hawwa ate from the tree that Allah had forbidden them, and their nakedness became visible to them, which had been covered from their eyes, and they began to take from the leaves of the trees of Paradise and to stick them on themselves;",
+    "to cover what had become visible of their nakedness; and Adam went against the command of his Lord and went astray by eating from the tree that Allah had forbidden him to approach."
+   ],
+   "backTranslation": "Then Adam and Hawwa ate from the tree that Allah had forbidden them, and their nakedness became visible to them, which had been covered from their eyes, and they began to take from the leaves of the trees of Paradise and to stick them on themselves; to cover what had become visible of their nakedness; and Adam went against the command of his Lord and went astray by eating from the tree that Allah had forbidden him to approach.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:122",
+   "ar": "ثم اصطفى الله آدم، وقرَّبه، وقَبِل توبته، وهداه رشده.",
+   "sentences": [
+    "Dann erwählte Allah Adam, brachte ihn nahe, nahm seine Reue an und führte ihn zu dem, was richtig für ihn war."
+   ],
+   "text": "Dann erwählte Allah Adam, brachte ihn nahe, nahm seine Reue an und führte ihn zu dem, was richtig für ihn war.",
+   "backSentences": [
+    "Then Allah chose Adam, brought him near, accepted his repentance and guided him to what was right for him."
+   ],
+   "backTranslation": "Then Allah chose Adam, brought him near, accepted his repentance and guided him to what was right for him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:123",
+   "ar": "قال الله تعالى لآدم وحواء: اهبطا من الجنة إلى الأرض جميعًا مع إبليس، فأنتما وهو أعداء، فإن يأتكم مني هدى وبيان فمن اتبع هداي وبياني وعمل بهما فإنه يرشد في الدنيا، ويهتدي، ولا يشقى في الآخرة بعقاب الله.",
+   "sentences": [
+    "Allah, der Erhabene, sagte zu Adam und Hawwa: Steigt aus dem Paradies zur Erde hinab, alle zusammen mit Iblis; ihr beide und er seid Feinde. Wenn nun von Mir Rechtleitung und Klarheit zu euch kommt: Wer Meiner Rechtleitung und Meiner Klarheit folgt und danach handelt, der wird im Diesseits den rechten Weg finden und rechtgeleitet sein und im Jenseits durch die Strafe Allahs nicht unglücklich sein."
+   ],
+   "text": "Allah, der Erhabene, sagte zu Adam und Hawwa: Steigt aus dem Paradies zur Erde hinab, alle zusammen mit Iblis; ihr beide und er seid Feinde. Wenn nun von Mir Rechtleitung und Klarheit zu euch kommt: Wer Meiner Rechtleitung und Meiner Klarheit folgt und danach handelt, der wird im Diesseits den rechten Weg finden und rechtgeleitet sein und im Jenseits durch die Strafe Allahs nicht unglücklich sein.",
+   "backSentences": [
+    "Allah, the Exalted, said to Adam and Hawwa: Go down from Paradise to the earth, all together with Iblis; you two and he are enemies. If now guidance and clarity come to you from Me: whoever follows My guidance and My clarity and acts by them will find the right way in this world and be guided, and will not be unhappy in the Hereafter through the punishment of Allah."
+   ],
+   "backTranslation": "Allah, the Exalted, said to Adam and Hawwa: Go down from Paradise to the earth, all together with Iblis; you two and he are enemies. If now guidance and clarity come to you from Me: whoever follows My guidance and My clarity and acts by them will find the right way in this world and be guided, and will not be unhappy in the Hereafter through the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:124",
+   "ar": "ومن تولَّى عن ذكري الذي أذكِّره به فإن له في الحياة الأولى معيشة ضيِّقة شاقة -وإن ظهر أنه من أهل الفضل واليسار-، ويُضيَّق قبره عليه ويعذَّب فيه، ونحشره يوم القيامة أعمى عن الرؤية وعن الحجة.",
+   "sentences": [
+    "Und wer sich von Meiner Ermahnung abkehrt, mit der Ich ihn ermahne, für den gibt es im ersten Leben ein enges, mühevolles Leben – auch wenn er als einer der Begüterten und Wohlhabenden erscheint –, und sein Grab wird ihm eng gemacht, und er wird darin gequält; und Wir versammeln ihn am Tag der Auferstehung blind für das Sehen und für den Beweis."
+   ],
+   "text": "Und wer sich von Meiner Ermahnung abkehrt, mit der Ich ihn ermahne, für den gibt es im ersten Leben ein enges, mühevolles Leben – auch wenn er als einer der Begüterten und Wohlhabenden erscheint –, und sein Grab wird ihm eng gemacht, und er wird darin gequält; und Wir versammeln ihn am Tag der Auferstehung blind für das Sehen und für den Beweis.",
+   "backSentences": [
+    "And whoever turns away from My reminder, with which I remind him, for him there is in the first life a narrow, toilsome livelihood – even if he appears to be one of the people of means and ease –, and his grave is made narrow for him and he is tormented in it; and We gather him on the Day of Resurrection blind to sight and to proof."
+   ],
+   "backTranslation": "And whoever turns away from My reminder, with which I remind him, for him there is in the first life a narrow, toilsome livelihood – even if he appears to be one of the people of means and ease –, and his grave is made narrow for him and he is tormented in it; and We gather him on the Day of Resurrection blind to sight and to proof.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:125",
+   "ar": "قال المعرِض عن ذكر الله: ربِّ لِمَ حَشَرْتني أعمى، وقد كنت بصيرًا في الدنيا؟",
+   "sentences": [
+    "Der, der sich von der Ermahnung Allahs abgewandt hatte, sagte: (rabbi lima hashartani a'ma waqad kuntu basiran) – im Diesseits?"
+   ],
+   "text": "Der, der sich von der Ermahnung Allahs abgewandt hatte, sagte: (rabbi lima hashartani a'ma waqad kuntu basiran) – im Diesseits?",
+   "backSentences": [
+    "The one who had turned away from the reminder of Allah said: (rabbi lima hashartani a'ma waqad kuntu basiran) – in this world?"
+   ],
+   "backTranslation": "The one who had turned away from the reminder of Allah said: (rabbi lima hashartani a'ma waqad kuntu basiran) – in this world?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "20:125",
+     "ar": "ربِّ لِمَ حَشَرْتني أعمى، وقد كنت بصيرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:126",
+   "ar": "قال الله تعالى له: حشرتك أعمى؛ لأنك أتتك آياتي البينات، فأعرضت عنها، ولم تؤمن بها، وكما تركتَها في الدنيا فكذلك اليوم تُترك في النار.",
+   "sentences": [
+    "Allah, der Erhabene, sagte zu ihm: Ich habe dich blind versammelt;",
+    "weil zu dir Meine klaren Zeichen kamen und du dich von ihnen abgewandt und nicht an sie geglaubt hast; und so wie du sie im Diesseits verlassen hast, so wirst du heute im Feuer verlassen."
+   ],
+   "text": "Allah, der Erhabene, sagte zu ihm: Ich habe dich blind versammelt; weil zu dir Meine klaren Zeichen kamen und du dich von ihnen abgewandt und nicht an sie geglaubt hast; und so wie du sie im Diesseits verlassen hast, so wirst du heute im Feuer verlassen.",
+   "backSentences": [
+    "Allah, the Exalted, said to him: I have gathered you blind;",
+    "because My clear signs came to you and you turned away from them and did not believe in them; and just as you abandoned them in this world, so today you are abandoned in the Fire."
+   ],
+   "backTranslation": "Allah, the Exalted, said to him: I have gathered you blind; because My clear signs came to you and you turned away from them and did not believe in them; and just as you abandoned them in this world, so today you are abandoned in the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:127",
+   "ar": "وهكذا نعاقب مَن أسرف على نفسه فعصى ربه، ولم يؤمن بآياته بعقوبات في الدنيا، ولَعذاب الآخرة المعدُّ لهم أشد ألمًا وأدوم وأثبت؛ لأنه لا ينقطع ولا ينقضي.",
+   "sentences": [
+    "Und so strafen Wir den, der gegen sich selbst maßlos war, seinem Herrn ungehorsam war und nicht an Seine Zeichen glaubte, mit Strafen im Diesseits, und die Strafe des Jenseits, die für sie bereitet ist, ist schmerzhafter, dauerhafter und beständiger;",
+    "denn sie hört nicht auf und vergeht nicht."
+   ],
+   "text": "Und so strafen Wir den, der gegen sich selbst maßlos war, seinem Herrn ungehorsam war und nicht an Seine Zeichen glaubte, mit Strafen im Diesseits, und die Strafe des Jenseits, die für sie bereitet ist, ist schmerzhafter, dauerhafter und beständiger; denn sie hört nicht auf und vergeht nicht.",
+   "backSentences": [
+    "And so We punish whoever was excessive against himself, disobeyed his Lord and did not believe in His signs, with punishments in this world, and the punishment of the Hereafter that is prepared for them is more painful, more lasting and more enduring;",
+    "for it does not cease and does not pass away."
+   ],
+   "backTranslation": "And so We punish whoever was excessive against himself, disobeyed his Lord and did not believe in His signs, with punishments in this world, and the punishment of the Hereafter that is prepared for them is more painful, more lasting and more enduring; for it does not cease and does not pass away.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:128",
+   "ar": "أفلم يدل قومك - أيها الرسول - على طريق الرشاد كثرة مَن أهلكنا من الأمم المكذبة قبلهم وهم يمشون في ديارهم، ويرون آثار هلاكهم؟ إن في كثرة تلك الأمم وآثار عذابهم لَعبرًا وعظاتٍ لأهل العقول الواعية.",
+   "sentences": [
+    "Hat es deinem Volk, Gesandter, nicht den Weg des Rechten gewiesen, wie viele von den leugnenden Völkern vor ihnen Wir vernichtet haben, während sie in ihren Wohnstätten umhergehen und die Spuren ihrer Vernichtung sehen?",
+    "Wahrlich, in der Vielzahl jener Völker und den Spuren ihrer Strafe liegen Lehren und Ermahnungen für die Menschen mit wachem Verstand."
+   ],
+   "text": "Hat es deinem Volk, Gesandter, nicht den Weg des Rechten gewiesen, wie viele von den leugnenden Völkern vor ihnen Wir vernichtet haben, während sie in ihren Wohnstätten umhergehen und die Spuren ihrer Vernichtung sehen? Wahrlich, in der Vielzahl jener Völker und den Spuren ihrer Strafe liegen Lehren und Ermahnungen für die Menschen mit wachem Verstand.",
+   "backSentences": [
+    "Has it not shown your people, Messenger, the path of what is right, how many of the denying nations before them We destroyed, while they walk about in their dwellings and see the traces of their destruction?",
+    "Indeed, in the great number of those nations and the traces of their punishment there are lessons and admonitions for people of attentive minds."
+   ],
+   "backTranslation": "Has it not shown your people, Messenger, the path of what is right, how many of the denying nations before them We destroyed, while they walk about in their dwellings and see the traces of their destruction? Indeed, in the great number of those nations and the traces of their punishment there are lessons and admonitions for people of attentive minds.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:129",
+   "ar": "ولولا كلمة سبقت من ربك وأجل مسمى عنده للازمهم الهلاك عاجلا، لأنهم يستحقونه؛ بسبب كفرهم.",
+   "sentences": [
+    "Und wäre nicht ein Wort von deinem Herrn vorausgegangen und eine bestimmte Frist bei Ihm, so wäre die Vernichtung ihnen gewiss rasch widerfahren, denn sie verdienen sie;",
+    "wegen ihres Unglaubens."
+   ],
+   "text": "Und wäre nicht ein Wort von deinem Herrn vorausgegangen und eine bestimmte Frist bei Ihm, so wäre die Vernichtung ihnen gewiss rasch widerfahren, denn sie verdienen sie; wegen ihres Unglaubens.",
+   "backSentences": [
+    "And had a word not preceded from your Lord and a fixed term with Him, destruction would certainly have befallen them swiftly, for they deserve it;",
+    "because of their disbelief."
+   ],
+   "backTranslation": "And had a word not preceded from your Lord and a fixed term with Him, destruction would certainly have befallen them swiftly, for they deserve it; because of their disbelief.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:130",
+   "ar": "فاصبر - أيها الرسول - على ما يقوله المكذبون بك من أوصاف وأباطيل، وسبِّح بحمد ربك في صلاة الفجر قبل طلوع الشمس، وصلاة العصر قبل غروبها، وصلاة العشاء في ساعات الليل، وصلاة الظهر والمغرب أطراف النهار؛ كي تثاب على هذه الأعمال بما تَرْضى به.",
+   "sentences": [
+    "So sei geduldig, Gesandter, bei dem, was die, die dich der Lüge bezichtigen, an Beschreibungen und Falschem sagen, und preise das Lob deines Herrn im Gebet des Fadschr vor Sonnenaufgang, im Gebet des Asr vor Sonnenuntergang, im Gebet des Ischa in den Stunden der Nacht und im Gebet des Dhuhr und des Maghrib an den Enden des Tages;",
+    "damit du für diese Taten mit dem belohnt wirst, womit du zufrieden bist."
+   ],
+   "text": "So sei geduldig, Gesandter, bei dem, was die, die dich der Lüge bezichtigen, an Beschreibungen und Falschem sagen, und preise das Lob deines Herrn im Gebet des Fadschr vor Sonnenaufgang, im Gebet des Asr vor Sonnenuntergang, im Gebet des Ischa in den Stunden der Nacht und im Gebet des Dhuhr und des Maghrib an den Enden des Tages; damit du für diese Taten mit dem belohnt wirst, womit du zufrieden bist.",
+   "backSentences": [
+    "So be patient, Messenger, with what those who call you a liar say of descriptions and falsehoods, and glorify the praise of your Lord in the Fajr prayer before sunrise, in the Asr prayer before sunset, in the Isha prayer in the hours of the night and in the Dhuhr and Maghrib prayers at the ends of the day;",
+    "so that you are rewarded for these deeds with that with which you are pleased."
+   ],
+   "backTranslation": "So be patient, Messenger, with what those who call you a liar say of descriptions and falsehoods, and glorify the praise of your Lord in the Fajr prayer before sunrise, in the Asr prayer before sunset, in the Isha prayer in the hours of the night and in the Dhuhr and Maghrib prayers at the ends of the day; so that you are rewarded for these deeds with that with which you are pleased.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:131",
+   "ar": "ولا تنظر إلى ما مَتَّعْنا به هؤلاء المشركين وأمثالهم من أنواع المتع، فإنها زينة زائلة في هذه الحياة الدنيا، متعناهم بها؛ لنبتليهم بها، ورزق ربك وثوابه خير لك مما متعناهم به وأدوم؛ حيث لا انقطاع له ولا نفاد.",
+   "sentences": [
+    "Und richte deinen Blick nicht auf das, womit Wir diese Götzendiener und ihresgleichen an Genüssen versorgt haben, denn es ist vergänglicher Schmuck in diesem diesseitigen Leben, mit dem Wir sie versorgt haben;",
+    "um sie damit zu prüfen; und die Versorgung deines Herrn und Sein Lohn sind besser für dich als das, womit Wir sie versorgt haben, und dauerhafter;",
+    "da es kein Ende und kein Versiegen hat."
+   ],
+   "text": "Und richte deinen Blick nicht auf das, womit Wir diese Götzendiener und ihresgleichen an Genüssen versorgt haben, denn es ist vergänglicher Schmuck in diesem diesseitigen Leben, mit dem Wir sie versorgt haben; um sie damit zu prüfen; und die Versorgung deines Herrn und Sein Lohn sind besser für dich als das, womit Wir sie versorgt haben, und dauerhafter; da es kein Ende und kein Versiegen hat.",
+   "backSentences": [
+    "And do not direct your gaze at what We have provided these idolaters and their like with of enjoyments, for it is perishable adornment in this worldly life, with which We have provided them;",
+    "to test them with it; and the provision of your Lord and His reward are better for you than that with which We have provided them, and more lasting;",
+    "since it has no end and no exhaustion."
+   ],
+   "backTranslation": "And do not direct your gaze at what We have provided these idolaters and their like with of enjoyments, for it is perishable adornment in this worldly life, with which We have provided them; to test them with it; and the provision of your Lord and His reward are better for you than that with which We have provided them, and more lasting; since it has no end and no exhaustion.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:132",
+   "ar": "وَأْمُرْ - أيها النبي - أهلك بالصلاة، واصطبر على أدائها، لا نسألك مالا، نحن نرزقك ونعطيك. والعاقبة الصالحة في الدنيا والآخرة لأهل التقوى.",
+   "sentences": [
+    "Und gebiete deiner Familie, Prophet, das Gebet und halte geduldig an seiner Verrichtung fest; Wir verlangen von dir kein Geld, Wir sind es, die dich versorgen und dir geben.",
+    "Und das gute Ende im Diesseits und im Jenseits gehört den Menschen der Gottesfurcht."
+   ],
+   "text": "Und gebiete deiner Familie, Prophet, das Gebet und halte geduldig an seiner Verrichtung fest; Wir verlangen von dir kein Geld, Wir sind es, die dich versorgen und dir geben. Und das gute Ende im Diesseits und im Jenseits gehört den Menschen der Gottesfurcht.",
+   "backSentences": [
+    "And enjoin your family, Prophet, to pray and be steadfast in performing it; We do not ask you for money, We are the ones who provide for you and give to you.",
+    "And the good outcome in this world and the Hereafter belongs to the people of God-fearing."
+   ],
+   "backTranslation": "And enjoin your family, Prophet, to pray and be steadfast in performing it; We do not ask you for money, We are the ones who provide for you and give to you. And the good outcome in this world and the Hereafter belongs to the people of God-fearing.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nabi",
+    "m.salah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:133",
+   "ar": "وقال مكذبوك - أيها الرسول -: هلا تأتينا بعلامة من ربك تدلُّ على صدقك، أولم يأتهم هذا القرآن المصدق لما في الكتب السابقة من الحق؟",
+   "sentences": [
+    "Und die, die dich der Lüge bezichtigen, sagten, Gesandter: Warum bringst du uns nicht ein Zeichen von deinem Herrn, das deine Wahrhaftigkeit bezeugt? Ist denn nicht zu ihnen dieser Koran gekommen, der bestätigt, was in den früheren Schriften an Wahrheit ist?"
+   ],
+   "text": "Und die, die dich der Lüge bezichtigen, sagten, Gesandter: Warum bringst du uns nicht ein Zeichen von deinem Herrn, das deine Wahrhaftigkeit bezeugt? Ist denn nicht zu ihnen dieser Koran gekommen, der bestätigt, was in den früheren Schriften an Wahrheit ist?",
+   "backSentences": [
+    "And those who call you a liar said, Messenger: Why do you not bring us a sign from your Lord that attests to your truthfulness? Has this Quran not come to them, which confirms what is in the earlier scriptures of truth?"
+   ],
+   "backTranslation": "And those who call you a liar said, Messenger: Why do you not bring us a sign from your Lord that attests to your truthfulness? Has this Quran not come to them, which confirms what is in the earlier scriptures of truth?",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:134",
+   "ar": "ولو أنَّا أهلكنا هؤلاء المكذبين بعذاب من قبل أن نرسل إليهم رسولا وننزل عليهم كتابًا لقالوا: ربنا هلا أرسلت إلينا رسولا من عندك، فنصدقه، ونتبع آياتك وشرعك، مِن قبل أن نَذلَّ ونَخزى بعذابك.",
+   "sentences": [
+    "Und hätten Wir diese Leugner vorher mit einer Strafe vernichtet, bevor Wir ihnen einen Gesandten sandten und ein Buch auf sie herabsandten, so hätten sie gesagt: Unser Herr, hättest Du doch einen Gesandten von Dir zu uns gesandt, sodass wir ihm geglaubt und Deinen Zeichen und Deinem Gesetz gefolgt wären, bevor wir gedemütigt und durch Deine Strafe in Schande geraten wären."
+   ],
+   "text": "Und hätten Wir diese Leugner vorher mit einer Strafe vernichtet, bevor Wir ihnen einen Gesandten sandten und ein Buch auf sie herabsandten, so hätten sie gesagt: Unser Herr, hättest Du doch einen Gesandten von Dir zu uns gesandt, sodass wir ihm geglaubt und Deinen Zeichen und Deinem Gesetz gefolgt wären, bevor wir gedemütigt und durch Deine Strafe in Schande geraten wären.",
+   "backSentences": [
+    "And had We destroyed these deniers beforehand with a punishment, before We sent them a messenger and sent down a book upon them, they would have said: Our Lord, if only You had sent us a messenger from You, so that we would have believed him and followed Your signs and Your law, before we were humiliated and disgraced by Your punishment."
+   ],
+   "backTranslation": "And had We destroyed these deniers beforehand with a punishment, before We sent them a messenger and sent down a book upon them, they would have said: Our Lord, if only You had sent us a messenger from You, so that we would have believed him and followed Your signs and Your law, before we were humiliated and disgraced by Your punishment.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:135",
+   "ar": "قل - أيها الرسول - لهؤلاء المشركين بالله: كل منا ومنكم منتظر دوائر الزمان، ولمن يكون النصر والفلاح، فانتظروا، فستعلمون: مَن أهل الطريق المستقيم، ومَن المهتدي للحق منا ومنكم؟",
+   "sentences": [
+    "Sag, Gesandter, zu diesen Götzendienern, die Allah Teilhaber beigesellen: Jeder von uns und von euch wartet auf die Wendungen der Zeit und darauf, wem der Sieg und der Erfolg gehören wird; so wartet, ihr werdet bald wissen, wer die Leute des geraden Weges sind und wer von uns und von euch zur Wahrheit rechtgeleitet ist."
+   ],
+   "text": "Sag, Gesandter, zu diesen Götzendienern, die Allah Teilhaber beigesellen: Jeder von uns und von euch wartet auf die Wendungen der Zeit und darauf, wem der Sieg und der Erfolg gehören wird; so wartet, ihr werdet bald wissen, wer die Leute des geraden Weges sind und wer von uns und von euch zur Wahrheit rechtgeleitet ist.",
+   "backSentences": [
+    "Say, Messenger, to these idolaters who associate partners with Allah: Each of us and of you is waiting for the turns of time and for whom victory and success will belong to; so wait, you will soon know who are the people of the straight path and who of us and of you is guided to the truth."
+   ],
+   "backTranslation": "Say, Messenger, to these idolaters who associate partners with Allah: Each of us and of you is waiting for the turns of time and for whom victory and success will belong to; so wait, you will soon know who are the people of the straight path and who of us and of you is guided to the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:21:1",
    "ar": "دنا وقت حساب الناس على ما قدَّموا من عمل، ومع ذلك فالكفار يعيشون لاهين عن هذه الحقيقة، معرضين عن هذا الإنذار.",
    "sentences": [
