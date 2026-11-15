@@ -567,6 +567,434 @@
    "reviewer": null
   },
   {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "艾布·达尔达（愿主喜悦之）告知，他们在斋月里出外旅行，当时天气酷热，热得有人因酷热把手放在头上，用手护住头部以避酷热，而他们中除了先知（愿主福安之）和阿卜杜拉·本·鲁瓦哈·安萨里（愿主喜悦之）外，没有人封斋；他们二人忍受了艰辛而封了斋，这表明在不至于致命的艰难下，旅途中封斋是允许的。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "艾布·达尔达（愿主喜悦之）告知，他们在斋月里出外旅行，当时天气酷热，热得有人因酷热把手放在头上，用手护住头部以避酷热，而他们中除了先知（愿主福安之）和阿卜杜拉·本·鲁瓦哈·安萨里（愿主喜悦之）外，没有人封斋；他们二人忍受了艰辛而封了斋，这表明在不至于致命的艰难下，旅途中封斋是允许的。",
+   "backSentences": [
+    "Abu al-Darda (may Allah be pleased with him) informs that they set out on a journey in the month of Ramadan, and that was in intense heat, so that from the intensity of the heat a man would put his hand on his head to protect his head with his hand from the intensity of the heat, and none of them was fasting except the Prophet (peace and blessings of Allah be upon him) and Abdullah ibn Rawaha al-Ansari (may Allah be pleased with him); they bore the hardship and fasted, which shows the permissibility of fasting on a journey with a hardship that does not reach the point of destruction."
+   ],
+   "backTranslation": "Abu al-Darda (may Allah be pleased with him) informs that they set out on a journey in the month of Ramadan, and that was in intense heat, so that from the intensity of the heat a man would put his hand on his head to protect his head with his hand from the intensity of the heat, and none of them was fasting except the Prophet (peace and blessings of Allah be upon him) and Abdullah ibn Rawaha al-Ansari (may Allah be pleased with him); they bore the hardship and fasted, which shows the permissibility of fasting on a journey with a hardship that does not reach the point of destruction.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Rawaha), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "旅行者在斋月中可以开斋。",
+    "在可承受的艰难下，开斋更好。",
+    "如果因旅途中的严重艰难，斋月中开斋是允许的，那么在非斋月也允许，如还愿斋，他可以开斋。",
+    "防范危害的原因，并不违背对至高的安拉完全的托靠。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "旅行者在斋月中可以开斋。",
+    "在可承受的艰难下，开斋更好。",
+    "如果因旅途中的严重艰难，斋月中开斋是允许的，那么在非斋月也允许，如还愿斋，他可以开斋。",
+    "防范危害的原因，并不违背对至高的安拉完全的托靠。"
+   ],
+   "backSentences": [
+    "The permissibility of the traveler not fasting in Ramadan.",
+    "That not fasting is better with a bearable hardship.",
+    "If not fasting in Ramadan is permitted because of the severe hardship on a journey, it is permitted outside Ramadan too, such as the vowed fast, so he may not fast.",
+    "That guarding against causes of harm does not contradict the perfection of reliance on Allah the Most High."
+   ],
+   "backTranslation": "The permissibility of the traveler not fasting in Ramadan. That not fasting is better with a bearable hardship. If not fasting in Ramadan is permitted because of the severe hardship on a journey, it is permitted outside Ramadan too, such as the vowed fast, so he may not fast. That guarding against causes of harm does not contradict the perfection of reliance on Allah the Most High.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "这段圣训中有两种传述，从上下文看，显然是两件事，而不是一件事。",
+    "第一件：一个人来到先知（愿主福安之）面前，告诉他他母亲去世了，欠有一个月的斋，问他是否可以替她补做。",
+    "第二种传述：一位妇女来到他（愿主福安之）面前，告诉他她母亲去世了，欠有一次许愿的斋戒：她可否替她斋戒？",
+    "于是他对他们二人都作出判断，应补做其父母所欠的斋戒，然后为他们打了个比方，使意义更接近，并增添说明。",
+    "那就是：假如他们的父母欠了某个人的债，他们会替他们偿还吗？",
+    "他们说：会。",
+    "于是他告诉他们：这斋戒是安拉对他们父母的债，如果人的债要偿还，那么«فدَيْنُ الله أحق» 偿还。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "这段圣训中有两种传述，从上下文看，显然是两件事，而不是一件事。\n\n第一件：一个人来到先知（愿主福安之）面前，告诉他他母亲去世了，欠有一个月的斋，问他是否可以替她补做。\n\n第二种传述：一位妇女来到他（愿主福安之）面前，告诉他她母亲去世了，欠有一次许愿的斋戒：她可否替她斋戒？\n\n于是他对他们二人都作出判断，应补做其父母所欠的斋戒，然后为他们打了个比方，使意义更接近，并增添说明。\n\n那就是：假如他们的父母欠了某个人的债，他们会替他们偿还吗？ 他们说：会。\n\n于是他告诉他们：这斋戒是安拉对他们父母的债，如果人的债要偿还，那么«فدَيْنُ الله أحق» 偿还。",
+   "backSentences": [
+    "In this hadith there are two narrations, and it is apparent from the context that they are two incidents, not one incident.",
+    "The first: a man came to the Prophet (peace and blessings of Allah be upon him) and told him that his mother had died owing a month of fasting, and asked whether he should make it up on her behalf.",
+    "The second narration: a woman came to him (peace and blessings of Allah be upon him) and told him that her mother had died owing a vowed fast: may she fast on her behalf?",
+    "So he gave both of them the ruling to make up what their parents owed of fasting, then gave them an example that brings the meaning closer to them and adds to the clarification.",
+    "It is: if their parents owed a debt to a person, would they pay it on their behalf?",
+    "They said: yes.",
+    "So he informed them: this fasting is a debt owed to Allah by their parents, so if the debt of a person is paid, then «فدَيْنُ الله أحق» to be paid."
+   ],
+   "backTranslation": "In this hadith there are two narrations, and it is apparent from the context that they are two incidents, not one incident. The first: a man came to the Prophet (peace and blessings of Allah be upon him) and told him that his mother had died owing a month of fasting, and asked whether he should make it up on her behalf. The second narration: a woman came to him (peace and blessings of Allah be upon him) and told him that her mother had died owing a vowed fast: may she fast on her behalf? So he gave both of them the ruling to make up what their parents owed of fasting, then gave them an example that brings the meaning closer to them and adds to the clarification. It is: if their parents owed a debt to a person, would they pay it on their behalf? They said: yes. So he informed them: this fasting is a debt owed to Allah by their parents, so if the debt of a person is paid, then «فدَيْنُ الله أحق» to be paid.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فدَيْنُ الله أحق"
+   ],
+   "keptMore": [
+    {
+     "ar": "فدَيْنُ الله أحق",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "从第一种传述可推知：替亡人补斋，无论是许愿斋还是按教法本来应尽的义务。",
+    "第二种传述：表明替亡人补许愿的斋戒。",
+    "先知（愿主福安之）教导之善美。",
+    "善于教导的表现之一，是打有形的比方，借以理解意义，借以阐明教律。",
+    "类比推理（格亚斯）是教法证据，教律由它得以确立。",
+    "如果替亡人偿还世人的债是允许的，那么至高的安拉的债更应偿还。",
+    "优先缴纳天课和安拉的财产性权利，当安拉的权利与世人的权利在亡者遗产中相冲突时。",
+    "圣门弟子（愿主喜悦他们）热衷于知识；",
+    "以便他们明明白白地崇拜安拉。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "从第一种传述可推知：替亡人补斋，无论是许愿斋还是按教法本来应尽的义务。",
+    "第二种传述：表明替亡人补许愿的斋戒。",
+    "先知（愿主福安之）教导之善美。",
+    "善于教导的表现之一，是打有形的比方，借以理解意义，借以阐明教律。",
+    "类比推理（格亚斯）是教法证据，教律由它得以确立。",
+    "如果替亡人偿还世人的债是允许的，那么至高的安拉的债更应偿还。",
+    "优先缴纳天课和安拉的财产性权利，当安拉的权利与世人的权利在亡者遗产中相冲突时。",
+    "圣门弟子（愿主喜悦他们）热衷于知识； 以便他们明明白白地崇拜安拉。"
+   ],
+   "backSentences": [
+    "It is taken from the first narration: making up the fast on behalf of the dead, whether it was a vow or an obligation by the original law.",
+    "The second narration: it indicates making up the vowed fast on behalf of the dead.",
+    "The excellence of the teaching of the Prophet (peace and blessings of Allah be upon him).",
+    "Part of good teaching is giving tangible examples by which the meaning is understood and by which the rulings are made clear.",
+    "That analogical reasoning (qiyas) is a legal proof by which rulings are established.",
+    "That if paying the debt of a dead person is permitted, then the debt of Allah the Most High is more deserving of being paid.",
+    "Giving precedence to the zakat and the financial rights of Allah when His rights and the rights of people compete in the estate of the deceased.",
+    "The eagerness of the Companions (may Allah be pleased with them) for knowledge;",
+    "so that they worship Allah with insight."
+   ],
+   "backTranslation": "It is taken from the first narration: making up the fast on behalf of the dead, whether it was a vow or an obligation by the original law. The second narration: it indicates making up the vowed fast on behalf of the dead. The excellence of the teaching of the Prophet (peace and blessings of Allah be upon him). Part of good teaching is giving tangible examples by which the meaning is understood and by which the rulings are made clear. That analogical reasoning (qiyas) is a legal proof by which rulings are established. That if paying the debt of a dead person is permitted, then the debt of Allah the Most High is more deserving of being paid. Giving precedence to the zakat and the financial rights of Allah when His rights and the rights of people compete in the estate of the deceased. The eagerness of the Companions (may Allah be pleased with them) for knowledge; so that they worship Allah with insight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "艾布·基拉白说：圣门弟子之一马立克·本·胡韦里斯（愿主喜悦之）来到我们的清真寺，说：我来是要带你们礼一次拜，我以此意图向你们实际教授先知（愿主福安之）的礼拜；",
+    "使教学以行动的形式，更接近、更能留在你们的脑海中，",
+    "传述者问艾布·基拉白：教你们先知（愿主福安之）礼拜的马立克·本·胡韦里斯是怎样礼拜的？",
+    "他说：像我们的长者艾布·叶齐德·阿姆尔·本·赛莱迈·朱尔米的礼拜一样，他从叩头抬起头来、起身站立之前，会坐一个轻短的坐。"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "艾布·基拉白说：圣门弟子之一马立克·本·胡韦里斯（愿主喜悦之）来到我们的清真寺，说：我来是要带你们礼一次拜，我以此意图向你们实际教授先知（愿主福安之）的礼拜； 使教学以行动的形式，更接近、更能留在你们的脑海中，\n\n传述者问艾布·基拉白：教你们先知（愿主福安之）礼拜的马立克·本·胡韦里斯是怎样礼拜的？\n\n他说：像我们的长者艾布·叶齐德·阿姆尔·本·赛莱迈·朱尔米的礼拜一样，他从叩头抬起头来、起身站立之前，会坐一个轻短的坐。",
+   "backSentences": [
+    "Abu Qilaba says: Malik ibn al-Huwayrith (may Allah be pleased with him), one of the Companions, came to us in our mosque and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet (peace and blessings of Allah be upon him) in a practical way;",
+    "so that the teaching is in the form of action, closer and more lasting in your minds,",
+    "The narrator said to Abu Qilaba: how did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet (peace and blessings of Allah be upon him), pray?",
+    "He said: like the prayer of our elder Abu Yazid Amr ibn Salama al-Jarmi, and he would sit a light sitting when he raised his head from prostration to stand, before rising upright."
+   ],
+   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwayrith (may Allah be pleased with him), one of the Companions, came to us in our mosque and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet (peace and blessings of Allah be upon him) in a practical way; so that the teaching is in the form of action, closer and more lasting in your minds, The narrator said to Abu Qilaba: how did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet (peace and blessings of Allah be upon him), pray? He said: like the prayer of our elder Abu Yazid Amr ibn Salama al-Jarmi, and he would sit a light sitting when he raised his head from prostration to stand, before rising upright.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "做功修是允许的；",
+    "为了教学而怀着功修的意图，且这不属于在行为中掺杂意图（塔什里克），因为促成这次礼拜的原始动机是教学的愿望，而这是一种亲近安拉（古尔巴），正如礼拜是一种亲近。",
+    "以行动教学是允许的；",
+    "以便更牢固地留在学习者的脑海中。",
+    "采用最接近的途径把知识传到人们的理解中。",
+    "圣门弟子热心传播圣训。",
+    "提倡歇息性的短坐（扎勒萨特·伊斯提拉哈）。",
+    "休息坐的位置，在从叩头起身站立之际。",
+    "其目的是休息；",
+    "因为叩头离站立较远；",
+    "因此，既没有为它规定太克比尔，也没有为它规定记念词。"
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "做功修是允许的； 为了教学而怀着功修的意图，且这不属于在行为中掺杂意图（塔什里克），因为促成这次礼拜的原始动机是教学的愿望，而这是一种亲近安拉（古尔巴），正如礼拜是一种亲近。",
+    "以行动教学是允许的； 以便更牢固地留在学习者的脑海中。",
+    "采用最接近的途径把知识传到人们的理解中。",
+    "圣门弟子热心传播圣训。",
+    "提倡歇息性的短坐（扎勒萨特·伊斯提拉哈）。",
+    "休息坐的位置，在从叩头起身站立之际。",
+    "其目的是休息； 因为叩头离站立较远； 因此，既没有为它规定太克比尔，也没有为它规定记念词。"
+   ],
+   "backSentences": [
+    "The permissibility of doing an act of worship;",
+    "for the sake of teaching with the intention of worship, and that this is not a mixing of intentions (tashrik) in the deed, since the original motive for this prayer is the wish to teach, and that is a drawing near to Allah (qurba), just as prayer is a drawing near.",
+    "The permissibility of teaching by action;",
+    "so that it stays more firmly in the mind of the learner.",
+    "Using the closest ways to bring knowledge to the understanding of people.",
+    "The eagerness of the Companions to spread the sunna.",
+    "The recommendation of the short sitting for rest (jalsat al-istiraha).",
+    "That the place of the rest sitting is at rising from prostration to standing.",
+    "That its purpose is rest;",
+    "because of the distance of prostration from standing;",
+    "therefore neither takbir nor remembrance was prescribed for it."
+   ],
+   "backTranslation": "The permissibility of doing an act of worship; for the sake of teaching with the intention of worship, and that this is not a mixing of intentions (tashrik) in the deed, since the original motive for this prayer is the wish to teach, and that is a drawing near to Allah (qurba), just as prayer is a drawing near. The permissibility of teaching by action; so that it stays more firmly in the mind of the learner. Using the closest ways to bring knowledge to the understanding of people. The eagerness of the Companions to spread the sunna. The recommendation of the short sitting for rest (jalsat al-istiraha). That the place of the rest sitting is at rising from prostration to standing. That its purpose is rest; because of the distance of prostration from standing; therefore neither takbir nor remembrance was prescribed for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:sharh",
+   "hadith": "5446",
+   "field": "sharh",
+   "ar": "يقول أنس رضي الله عنه : \n\"حضرت الصلاة\" أي بينما كان الصحابة مع النبي صلى الله عليه وسلم بالمدينة حضرت صلاة العصر. \n\"فقام من كان قريباً من المسجد\" أي: فذهب الذين دارهم قريبة من ذلك المكان إلى الدار ليتوضؤوا منها.\n\"وبقي قوم\" أي: وبقي الذين دارهم بعيدة مع النبي صلى الله عليه وسلم .\n\"فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء\" أي: فأحضر إلى النبي صلى الله عليه وسلم إناء صغير من حجر فيه قليل من الماء، وجاء في بعض الروايات وصفه بالرحراح.\n\"فصغر المخضب أن يبسط كفه فيه\" أي فضاق ذلك الإِناء الصغير على كف رسول الله صلى الله عليه وسلم حين أراد أن يمدها في وسطه. \nقال أنس: \"فتوضأ القوم كلهم، قلنا كم كنتم؟ قال: ثمانين وزيادة\" أي: ثمانين فأكثر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "艾奈斯（愿主喜悦之）说：",
+    "«حضرت الصلاة» 意即：当圣门弟子们与先知（愿主福安之）在麦地那时，晡礼的时间到了。",
+    "«فقام من كان قريباً من المسجد» 意即：住处靠近那个地方的人便回家去，在家中小净。",
+    "«وبقي قوم» 意即：住处较远的人留在先知（愿主福安之）身边。",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» 意即：有人给先知（愿主福安之）拿来一个盛着少量水的小石盆，在某些传述中它被描述为“拉赫拉赫”（宽而浅）。",
+    "«فصغر المخضب أن يبسط كفه فيه» 意即：那个小盆容不下安拉使者（愿主福安之）的手掌，当他想把手伸到它中间时。",
+    "艾奈斯说：«فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» 意即：八十人或更多。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "艾奈斯（愿主喜悦之）说：\n\n«حضرت الصلاة» 意即：当圣门弟子们与先知（愿主福安之）在麦地那时，晡礼的时间到了。\n\n«فقام من كان قريباً من المسجد» 意即：住处靠近那个地方的人便回家去，在家中小净。\n\n«وبقي قوم» 意即：住处较远的人留在先知（愿主福安之）身边。\n\n«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» 意即：有人给先知（愿主福安之）拿来一个盛着少量水的小石盆，在某些传述中它被描述为“拉赫拉赫”（宽而浅）。\n\n«فصغر المخضب أن يبسط كفه فيه» 意即：那个小盆容不下安拉使者（愿主福安之）的手掌，当他想把手伸到它中间时。\n\n艾奈斯说：«فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» 意即：八十人或更多。",
+   "backSentences": [
+    "Anas (may Allah be pleased with him) says:",
+    "«حضرت الصلاة» meaning: while the Companions were with the Prophet (peace and blessings of Allah be upon him) in Medina, the time of the afternoon prayer came.",
+    "«فقام من كان قريباً من المسجد» meaning: those whose homes were near that place went to the house to perform the ablution there.",
+    "«وبقي قوم» meaning: those whose homes were far stayed with the Prophet (peace and blessings of Allah be upon him).",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» meaning: a small stone vessel with a little water in it was brought to the Prophet (peace and blessings of Allah be upon him), and in some narrations it is described as \"rahrah\" (wide and shallow).",
+    "«فصغر المخضب أن يبسط كفه فيه» meaning: that small vessel was too narrow for the palm of the Messenger of Allah (peace and blessings of Allah be upon him) when he wanted to stretch it in its middle.",
+    "Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» meaning: eighty or more."
+   ],
+   "backTranslation": "Anas (may Allah be pleased with him) says: «حضرت الصلاة» meaning: while the Companions were with the Prophet (peace and blessings of Allah be upon him) in Medina, the time of the afternoon prayer came. «فقام من كان قريباً من المسجد» meaning: those whose homes were near that place went to the house to perform the ablution there. «وبقي قوم» meaning: those whose homes were far stayed with the Prophet (peace and blessings of Allah be upon him). «فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» meaning: a small stone vessel with a little water in it was brought to the Prophet (peace and blessings of Allah be upon him), and in some narrations it is described as \"rahrah\" (wide and shallow). «فصغر المخضب أن يبسط كفه فيه» meaning: that small vessel was too narrow for the palm of the Messenger of Allah (peace and blessings of Allah be upon him) when he wanted to stretch it in its middle. Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» meaning: eighty or more.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "حضرت الصلاة",
+    "فقام من كان قريباً من المسجد",
+    "وبقي قوم",
+    "فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء",
+    "فصغر المخضب أن يبسط كفه فيه",
+    "فتوضأ القوم كلهم، قلنا كم كنتم؟",
+    "قال: ثمانين وزيادة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:benefits",
+   "hadith": "5446",
+   "field": "benefits",
+   "ar": [
+    "جواز استعمال أواني الحجر للوضوء وغيره.",
+    "معجزة النبي -صلى الله عليه وسلم- بتكثير الماء ببركته ونبعه من بين أصابعه.",
+    "الوضوء غير مقدر بقدر من الماء معين؛ لأن الصحابة اغترفوا من ذلك القدح بغير تقدير؛ لأن الماء النابع لم يكن قدره معلوما لهم فدل على عدم التقدير، لكن بشرط عدم الإسراف والتبذير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "可以使用石器做小净及其他。",
+    "先知（愿主福安之）的奇迹：因他的吉庆而使水增多，并从他的指间涌出。",
+    "小净并不限定于某个特定的水量；",
+    "因为圣门弟子们从那个杯中舀水，并无限量；",
+    "因为涌出的水，其量他们并不知晓，这表明没有限量，但条件是不浪费、不糜费。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "可以使用石器做小净及其他。",
+    "先知（愿主福安之）的奇迹：因他的吉庆而使水增多，并从他的指间涌出。",
+    "小净并不限定于某个特定的水量； 因为圣门弟子们从那个杯中舀水，并无限量； 因为涌出的水，其量他们并不知晓，这表明没有限量，但条件是不浪费、不糜费。"
+   ],
+   "backSentences": [
+    "The permissibility of using stone vessels for ablution and other things.",
+    "The miracle of the Prophet (peace and blessings of Allah be upon him): the multiplication of water by his blessing and its gushing forth from between his fingers.",
+    "The ablution is not fixed at a specific amount of water;",
+    "because the Companions scooped from that cup without measuring;",
+    "because the amount of the gushing water was not known to them, so it indicates there is no fixed measure, but on condition of no waste and no extravagance."
+   ],
+   "backTranslation": "The permissibility of using stone vessels for ablution and other things. The miracle of the Prophet (peace and blessings of Allah be upon him): the multiplication of water by his blessing and its gushing forth from between his fingers. The ablution is not fixed at a specific amount of water; because the Companions scooped from that cup without measuring; because the amount of the gushing water was not known to them, so it indicates there is no fixed measure, but on condition of no waste and no extravagance.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65532:sharh",
    "hadith": "65532",
    "field": "sharh",
