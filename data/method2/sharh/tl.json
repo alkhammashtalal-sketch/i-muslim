@@ -13,6 +13,227 @@
  },
  "rows": [
   {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Nagkaroon sa ḥadīth na ito ng dalawang salaysay, at ang lumilitaw mula sa daloy ay na dalawang pangyayari ang mga ito, hindi isang pangyayari.",
+    "Ang una: na isang lalaki ang pumunta sa Propeta ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayuno ng isang buwan na nakaatang dito, kaya babayaran ba niya ito para sa kanya?",
+    "At ang ikalawang salaysay: na isang babae ang pumunta sa kanya ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayunong ipinanata na nakaatang dito: mag-aayuno ba siya para rito?",
+    "Kaya nagbigay siya ng fatwā sa kanilang dalawa na bayaran ang pag-aayuno na nakaatang sa mga magulang nila, pagkatapos ay nagbigay siya sa kanila ng isang halimbawang nagpapalapit sa kanila sa kahulugan at nagdaragdag sa paglilinaw.",
+    "At iyon ay na kung may utang ang mga magulang nila sa isang tao, babayaran ba nila ito para sa mga ito?",
+    "Kaya sinabi nila: Oo.",
+    "Kaya ipinabatid niya sa kanilang dalawa na ang pag-aayunong ito ay utang kay Allah na nakaatang sa mga magulang nila; kaya kung ang utang sa tao ay binabayaran, ang utang kay Allah ay higit na karapat-dapat na bayaran."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Nagkaroon sa ḥadīth na ito ng dalawang salaysay, at ang lumilitaw mula sa daloy ay na dalawang pangyayari ang mga ito, hindi isang pangyayari.\n\nAng una: na isang lalaki ang pumunta sa Propeta ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayuno ng isang buwan na nakaatang dito, kaya babayaran ba niya ito para sa kanya?\n\nAt ang ikalawang salaysay: na isang babae ang pumunta sa kanya ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayunong ipinanata na nakaatang dito: mag-aayuno ba siya para rito?\n\nKaya nagbigay siya ng fatwā sa kanilang dalawa na bayaran ang pag-aayuno na nakaatang sa mga magulang nila, pagkatapos ay nagbigay siya sa kanila ng isang halimbawang nagpapalapit sa kanila sa kahulugan at nagdaragdag sa paglilinaw.\n\nAt iyon ay na kung may utang ang mga magulang nila sa isang tao, babayaran ba nila ito para sa mga ito? Kaya sinabi nila: Oo.\n\nKaya ipinabatid niya sa kanilang dalawa na ang pag-aayunong ito ay utang kay Allah na nakaatang sa mga magulang nila; kaya kung ang utang sa tao ay binabayaran, ang utang kay Allah ay higit na karapat-dapat na bayaran.",
+   "backSentences": [
+    "There occurred in this hadith two narrations, and what appears from the flow is that these are two events, not one event.",
+    "The first: that a man came to the Prophet ﷺ and informed him that his mother died and there is a fasting of one month placed upon her, so will he pay it for her?",
+    "And the second narration: that a woman came to him ﷺ and informed him that her mother died and there is a vowed fasting placed upon her: will she fast for her?",
+    "So he gave a fatwa to the two of them to pay the fasting that is placed upon their parents, then he gave them an example that brings them near to the meaning and adds to the clarification.",
+    "And that is that if their parents had a debt to a person, would they pay it for them?",
+    "So they said: Yes.",
+    "So he informed the two of them that this fasting is a debt to Allah placed upon their parents; so if the debt to a person is paid, the debt to Allah is more deserving to be paid."
+   ],
+   "backTranslation": "There occurred in this hadith two narrations, and what appears from the flow is that these are two events, not one event. The first: that a man came to the Prophet ﷺ and informed him that his mother died and there is a fasting of one month placed upon her, so will he pay it for her? And the second narration: that a woman came to him ﷺ and informed him that her mother died and there is a vowed fasting placed upon her: will she fast for her? So he gave a fatwa to the two of them to pay the fasting that is placed upon their parents, then he gave them an example that brings them near to the meaning and adds to the clarification. And that is that if their parents had a debt to a person, would they pay it for them? So they said: Yes. So he informed the two of them that this fasting is a debt to Allah placed upon their parents; so if the debt to a person is paid, the debt to Allah is more deserving to be paid.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Nauunawaan mula sa unang salaysay: ang pagbabayad ng pag-aayuno para sa patay, maging ito man ay panata o obligado mula sa orihinal na batas.",
+    "Ang ikalawang salaysay: nagpapatunay sa pagbabayad ng ipinanatang pag-aayuno para sa patay.",
+    "Ang kagandahan ng pagtuturo ng Propeta ﷺ.",
+    "Na kabilang sa kagandahan ng pagtuturo ang paglalahad ng mga halimbawang nadarama na sa pamamagitan ng mga ito ay naiintindihan ang kahulugan at luminaw ang mga hatol.",
+    "Na ang qiyās ay isang katibayang ayon sa batas na sa pamamagitan nito ay napatutunayan ang mga hatol.",
+    "Na kung pinahihintulutan ang pagbabayad sa utang ng patay na tao, ang utang kay Allah, pagkataas-taas Siya, ay higit na karapat-dapat na bayaran.",
+    "Ang pagpapauna sa zakāh at mga karapatan ni Allah na kaugnay sa yaman, kapag nagsalungatan ang mga karapatan Niya at ang mga karapatan ng mga tao sa naiwan ng namatay.",
+    "Ang kasigasigan ng mga Kasamahan, malugod si Allah sa kanila, sa kaalaman;",
+    "upang sumamba sila kay Allah nang may malinaw na pananaw."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Nauunawaan mula sa unang salaysay: ang pagbabayad ng pag-aayuno para sa patay, maging ito man ay panata o obligado mula sa orihinal na batas.",
+    "Ang ikalawang salaysay: nagpapatunay sa pagbabayad ng ipinanatang pag-aayuno para sa patay.",
+    "Ang kagandahan ng pagtuturo ng Propeta ﷺ.",
+    "Na kabilang sa kagandahan ng pagtuturo ang paglalahad ng mga halimbawang nadarama na sa pamamagitan ng mga ito ay naiintindihan ang kahulugan at luminaw ang mga hatol.",
+    "Na ang qiyās ay isang katibayang ayon sa batas na sa pamamagitan nito ay napatutunayan ang mga hatol.",
+    "Na kung pinahihintulutan ang pagbabayad sa utang ng patay na tao, ang utang kay Allah, pagkataas-taas Siya, ay higit na karapat-dapat na bayaran.",
+    "Ang pagpapauna sa zakāh at mga karapatan ni Allah na kaugnay sa yaman, kapag nagsalungatan ang mga karapatan Niya at ang mga karapatan ng mga tao sa naiwan ng namatay.",
+    "Ang kasigasigan ng mga Kasamahan, malugod si Allah sa kanila, sa kaalaman; upang sumamba sila kay Allah nang may malinaw na pananaw."
+   ],
+   "backSentences": [
+    "It is understood from the first narration: the paying of fasting for the dead, whether it be a vow or obligatory from the original law.",
+    "The second narration: it proves the paying of the vowed fasting for the dead.",
+    "The goodness of the teaching of the Prophet ﷺ.",
+    "That among the goodness of teaching is the presenting of examples that are felt, by means of which the meaning is understood and the rulings become clear.",
+    "That qiyas is a legal evidence by means of which the rulings are established.",
+    "That if the paying of the debt of a dead person is permitted, the debt to Allah, exalted is He, is more deserving to be paid.",
+    "The putting first of zakah and the rights of Allah related to wealth, when His rights and the rights of people conflict in what the deceased left.",
+    "The eagerness of the Companions, may Allah be pleased with them, for knowledge;",
+    "so that they may worship Allah with clear insight."
+   ],
+   "backTranslation": "It is understood from the first narration: the paying of fasting for the dead, whether it be a vow or obligatory from the original law. The second narration: it proves the paying of the vowed fasting for the dead. The goodness of the teaching of the Prophet ﷺ. That among the goodness of teaching is the presenting of examples that are felt, by means of which the meaning is understood and the rulings become clear. That qiyas is a legal evidence by means of which the rulings are established. That if the paying of the debt of a dead person is permitted, the debt to Allah, exalted is He, is more deserving to be paid. The putting first of zakah and the rights of Allah related to wealth, when His rights and the rights of people conflict in what the deceased left. The eagerness of the Companions, may Allah be pleased with them, for knowledge; so that they may worship Allah with clear insight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:sharh",
+   "hadith": "10552",
+   "field": "sharh",
+   "ar": "كان أُسيد بن حُضير رضي الله عنه في ليلة من الليالي يقرأ القرآن في المكان الذي يخزن فيه التمر، وفرسه مربوطة بجانبه، وولده يحيى نائم بجواره، فلما قرأ تحركت فرسه واضطربت، فلما سكت سكنت، ثم قرأ مرة أخرى فتحركت فرسه واضطربت، وهكذا حدث ثلاث مرات، فخاف أسيد أن تدوس ابنه يحيى، فقطع القراءة وقام إلى فرسه لينظر ما السبب في حركتها واضطرابها، فرأى فوقه مثل السحابة فيها أشياء تشبه المصابيح، وإذا بها تصعد في السماء حتى لم يستطع رؤيتها، فذهب أسيد في الصباح إلى النبي صلى الله عليه وسلم فحكى له ما حدث له فقال له النبي صلى الله عليه وسلم مزيلًا لفزعه ومُعْلِمًا له بعلو مرتبته ومؤكدًا له فيما يزيد في طمأنينته: «اقرأ يا ابن حضير» ثلاث مرات للتأكيد، أي: ردِّد وداوم على القراءة التي سببت هذه الحالة العجيبة إشعارًا بأنه لا يتركها إن وقع له ذلك بعد في المستقبل، بل يستمر عليها لعظيم فضيلتها، ثم أخبره رسول الله صلى الله عليه وسلم أن هذه الملائكة كانت تستمِعُ لقراءة القرآن، ولو أنه قرأ إلى الصباح لأصبحت الملائكة يراها الناسُ ما تستترُ منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Si Usayd bin Ḥuḍayr, malugod si Allah sa kanya, ay nagbabasa ng Qur'ān isang gabi sa lugar kung saan iniimbak ang datiles, at ang kabayo niya ay nakatali sa tabi niya, at ang anak niyang si Yaḥyā ay natutulog sa tabi niya; kaya nang bumasa siya ay gumalaw ang kabayo niya at nabagabag, at nang tumahimik siya ay tumahimik ito, pagkatapos ay bumasa siya muli at gumalaw ang kabayo niya at nabagabag, at ganoon ang nangyari nang tatlong ulit, kaya natakot si Usayd na yapakan nito ang anak niyang si Yaḥyā, kaya itinigil niya ang pagbasa at tumindig siya papunta sa kabayo niya upang tingnan kung ano ang dahilan ng paggalaw nito at pagkabagabag, at nakita niya sa ibabaw niya ang tulad ng ulap na may mga bagay na kawangis ng mga ilawan, at ang mga ito ay umaakyat sa langit hanggang sa hindi na niya makita ang mga ito; kaya pumunta si Usayd kinaumagahan sa Propeta ﷺ at isinalaysay niya rito ang nangyari sa kanya, at sinabi sa kanya ng Propeta ﷺ, bilang pag-aalis sa pagkatakot niya at pagpapabatid sa kanya ng taas ng antas niya at pagtitiyak sa kanya sa nagdaragdag sa katiwasayan niya: «اقرأ يا ابن حضير» nang tatlong ulit para sa pagdidiin, ibig sabihin: ulit-ulitin mo at ipagpatuloy mo ang pagbasang nagdulot ng kamangha-manghang kalagayang ito bilang pagpapahiwatig na hindi niya iiwan ito kung mangyari ito sa kanya sa hinaharap, bagkus ay magpapatuloy siya rito dahil sa laki ng kalamangan nito, pagkatapos ay ipinabatid sa kanya ng Sugo ni Allah ﷺ na ang mga anghel na ito ay «الملائكة كانت تستمِعُ» sa pagbasa ng Qur'ān, at kung bumasa siya hanggang sa umaga, ang mga anghel ay «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Si Usayd bin Ḥuḍayr, malugod si Allah sa kanya, ay nagbabasa ng Qur'ān isang gabi sa lugar kung saan iniimbak ang datiles, at ang kabayo niya ay nakatali sa tabi niya, at ang anak niyang si Yaḥyā ay natutulog sa tabi niya; kaya nang bumasa siya ay gumalaw ang kabayo niya at nabagabag, at nang tumahimik siya ay tumahimik ito, pagkatapos ay bumasa siya muli at gumalaw ang kabayo niya at nabagabag, at ganoon ang nangyari nang tatlong ulit, kaya natakot si Usayd na yapakan nito ang anak niyang si Yaḥyā, kaya itinigil niya ang pagbasa at tumindig siya papunta sa kabayo niya upang tingnan kung ano ang dahilan ng paggalaw nito at pagkabagabag, at nakita niya sa ibabaw niya ang tulad ng ulap na may mga bagay na kawangis ng mga ilawan, at ang mga ito ay umaakyat sa langit hanggang sa hindi na niya makita ang mga ito; kaya pumunta si Usayd kinaumagahan sa Propeta ﷺ at isinalaysay niya rito ang nangyari sa kanya, at sinabi sa kanya ng Propeta ﷺ, bilang pag-aalis sa pagkatakot niya at pagpapabatid sa kanya ng taas ng antas niya at pagtitiyak sa kanya sa nagdaragdag sa katiwasayan niya: «اقرأ يا ابن حضير» nang tatlong ulit para sa pagdidiin, ibig sabihin: ulit-ulitin mo at ipagpatuloy mo ang pagbasang nagdulot ng kamangha-manghang kalagayang ito bilang pagpapahiwatig na hindi niya iiwan ito kung mangyari ito sa kanya sa hinaharap, bagkus ay magpapatuloy siya rito dahil sa laki ng kalamangan nito, pagkatapos ay ipinabatid sa kanya ng Sugo ni Allah ﷺ na ang mga anghel na ito ay «الملائكة كانت تستمِعُ» sa pagbasa ng Qur'ān, at kung bumasa siya hanggang sa umaga, ang mga anghel ay «يراها الناسُ ما تستترُ منهم».",
+   "backSentences": [
+    "Usayd ibn Hudayr, may Allah be pleased with him, was reading the Qur'an one night in the place where dates are stored, and his horse was tied beside him, and his son Yahya was sleeping beside him; so when he read, his horse moved and was disturbed, and when he fell silent it became calm, then he read again and his horse moved and was disturbed, and so it happened three times, so Usayd feared that it would trample his son Yahya, so he stopped the reading and stood up toward his horse in order to look at what the reason of its moving and its disturbance was, and he saw above him something like a cloud with things like lamps, and these were going up to the sky until he could no longer see them; so Usayd went in the morning to the Prophet ﷺ and he narrated to him what happened to him, and the Prophet ﷺ said to him, as a removal of his fright and an informing him of the height of his rank and an assuring him of what adds to his calm: «اقرأ يا ابن حضير» three times for emphasis, meaning: repeat and continue the reading that caused this amazing condition as an indication that he will not leave it if this happens to him in the future, rather he will continue in it because of the greatness of its excellence, then the Messenger of Allah ﷺ informed him that these angels were «الملائكة كانت تستمِعُ» in the reading of the Qur'an, and if he had read until the morning, the angels were «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "backTranslation": "Usayd ibn Hudayr, may Allah be pleased with him, was reading the Qur'an one night in the place where dates are stored, and his horse was tied beside him, and his son Yahya was sleeping beside him; so when he read, his horse moved and was disturbed, and when he fell silent it became calm, then he read again and his horse moved and was disturbed, and so it happened three times, so Usayd feared that it would trample his son Yahya, so he stopped the reading and stood up toward his horse in order to look at what the reason of its moving and its disturbance was, and he saw above him something like a cloud with things like lamps, and these were going up to the sky until he could no longer see them; so Usayd went in the morning to the Prophet ﷺ and he narrated to him what happened to him, and the Prophet ﷺ said to him, as a removal of his fright and an informing him of the height of his rank and an assuring him of what adds to his calm: «اقرأ يا ابن حضير» three times for emphasis, meaning: repeat and continue the reading that caused this amazing condition as an indication that he will not leave it if this happens to him in the future, rather he will continue in it because of the greatness of its excellence, then the Messenger of Allah ﷺ informed him that these angels were «الملائكة كانت تستمِعُ» in the reading of the Qur'an, and if he had read until the morning, the angels were «يراها الناسُ ما تستترُ منهم».",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اقرأ يا ابن حضير",
+    "الملائكة كانت تستمِعُ",
+    "يراها الناسُ ما تستترُ منهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "اقرأ يا ابن حضير",
+     "why": "speech"
+    },
+    {
+     "ar": "الملائكة كانت تستمِعُ",
+     "why": "speech"
+    },
+    {
+     "ar": "يراها الناسُ ما تستترُ منهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:benefits",
+   "hadith": "10552",
+   "field": "benefits",
+   "ar": [
+    "جواز رؤية آحاد الأمة للملائكة، ولكن من يدعي بعد عصر النبوة أنه رأى ملكًا في اليقظة فلا يُصدَّق لأنه لا دليل على صدقه، وإنما كان معرفة ذلك ممكنًا في عهده -صلى الله عليه وسلم- عن طريق الوحي.",
+    "فضيلة قراءة القرآن الكريم، وأنها سبب نزول الرحمة وحضور الملائكة.",
+    "فضيلة استماع القرآن.",
+    "فيه فضيلة ظاهرة لأُسيد بن حُضير -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Ang pagpapahintulot sa pagkakita ng mga indibidwal ng kalipunan sa mga anghel, ngunit ang sinumang nag-aangkin pagkatapos ng panahon ng pagkapropeta na nakakita siya ng anghel sa pagkagising ay hindi pinaniniwalaan sapagkat walang katibayan sa katapatan niya, at ang pagkaalam doon ay naging posible lamang sa panahon niya ﷺ sa pamamagitan ng paghahayag.",
+    "Ang kalamangan ng pagbasa ng marangal na Qur'ān, at na ito ay sanhi ng pagbaba ng awa at pagdalo ng mga anghel.",
+    "Ang kalamangan ng pakikinig sa Qur'ān.",
+    "Nasa ḥadīth ang hayag na kalamangan para kay Usayd bin Ḥuḍayr, malugod si Allah sa kanya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ang pagpapahintulot sa pagkakita ng mga indibidwal ng kalipunan sa mga anghel, ngunit ang sinumang nag-aangkin pagkatapos ng panahon ng pagkapropeta na nakakita siya ng anghel sa pagkagising ay hindi pinaniniwalaan sapagkat walang katibayan sa katapatan niya, at ang pagkaalam doon ay naging posible lamang sa panahon niya ﷺ sa pamamagitan ng paghahayag.",
+    "Ang kalamangan ng pagbasa ng marangal na Qur'ān, at na ito ay sanhi ng pagbaba ng awa at pagdalo ng mga anghel.",
+    "Ang kalamangan ng pakikinig sa Qur'ān.",
+    "Nasa ḥadīth ang hayag na kalamangan para kay Usayd bin Ḥuḍayr, malugod si Allah sa kanya."
+   ],
+   "backSentences": [
+    "The permission of the seeing of the individuals of the community of the angels, but whoever claims after the era of prophethood that he saw an angel while awake is not believed because there is no evidence of his truthfulness, and the knowing of that was possible only in his era ﷺ by means of the revelation.",
+    "The excellence of reading the noble Qur'an, and that it is a cause of the descending of mercy and the attending of the angels.",
+    "The excellence of listening to the Qur'an.",
+    "In the hadith is a clear excellence for Usayd ibn Hudayr, may Allah be pleased with him."
+   ],
+   "backTranslation": "The permission of the seeing of the individuals of the community of the angels, but whoever claims after the era of prophethood that he saw an angel while awake is not believed because there is no evidence of his truthfulness, and the knowing of that was possible only in his era ﷺ by means of the revelation. The excellence of reading the noble Qur'an, and that it is a cause of the descending of mercy and the attending of the angels. The excellence of listening to the Qur'an. In the hadith is a clear excellence for Usayd ibn Hudayr, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.quran",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "64673:sharh",
    "hadith": "64673",
    "field": "sharh",
@@ -102,6 +323,91 @@
      "why": "sentence"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Pumunta si Al-Muhājir bin Qunfudh sa Propeta ﷺ samantalang umiihi ito, kaya bumati si Al-Muhājir sa kanya, ngunit hindi sinagot ng Propeta ﷺ ang lalaki sa pagbati nito, pagkatapos nang matapos ang Propeta ﷺ ay nag-wuḍū' siya at humingi ng paumanhin sa hindi pagsagot sa kanya, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», kaya ipinagpaliban ng Propeta ﷺ ang pagsagot hanggang sa maglinis siya;",
+    "dahil sa pagdakila sa pangalan ni Allah, pagkataas-taas Siya, at ito ay nagpapahiwatig na hindi binabanggit si Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumabati sa kalagayang iyon ay hindi karapat-dapat sa sagot, at nasa ḥadīth na nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot, at maaaring ang pagbabawal na ito ay kahit natatakot siyang mawala ang bumabati."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Pumunta si Al-Muhājir bin Qunfudh sa Propeta ﷺ samantalang umiihi ito, kaya bumati si Al-Muhājir sa kanya, ngunit hindi sinagot ng Propeta ﷺ ang lalaki sa pagbati nito, pagkatapos nang matapos ang Propeta ﷺ ay nag-wuḍū' siya at humingi ng paumanhin sa hindi pagsagot sa kanya, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», kaya ipinagpaliban ng Propeta ﷺ ang pagsagot hanggang sa maglinis siya; dahil sa pagdakila sa pangalan ni Allah, pagkataas-taas Siya, at ito ay nagpapahiwatig na hindi binabanggit si Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumabati sa kalagayang iyon ay hindi karapat-dapat sa sagot, at nasa ḥadīth na nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot, at maaaring ang pagbabawal na ito ay kahit natatakot siyang mawala ang bumabati.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, so Al-Muhajir greeted him, but the Prophet ﷺ did not answer the man in his greeting, then when the Prophet ﷺ finished he performed wudu' and apologized for not answering him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», so the Prophet ﷺ postponed the answering until he cleaned himself;",
+    "because of the glorifying of the name of Allah, exalted is He, and this indicates that Allah is not mentioned in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greets in that state is not deserving of an answer, and in the hadith it is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers, and it is possible that this prohibition is even if he fears the greeter will be gone."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, so Al-Muhajir greeted him, but the Prophet ﷺ did not answer the man in his greeting, then when the Prophet ﷺ finished he performed wudu' and apologized for not answering him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», so the Prophet ﷺ postponed the answering until he cleaned himself; because of the glorifying of the name of Allah, exalted is He, and this indicates that Allah is not mentioned in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greets in that state is not deserving of an answer, and in the hadith it is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers, and it is possible that this prohibition is even if he fears the greeter will be gone.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Ang hindi pagbanggit kay Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumati sa isang nasa kalagayang iyon ay hindi karapat-dapat sa sagot.",
+    "Ang kagandahan at kataasan ng ugali niya ﷺ, sapagkat humingi siya ng paumanhin sa Kasamahan matapos siyang mag-wuḍū' at nilinaw niya rito ang dahilan ng hindi pagsagot sa kanya.",
+    "Nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ang hindi pagbanggit kay Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumati sa isang nasa kalagayang iyon ay hindi karapat-dapat sa sagot.",
+    "Ang kagandahan at kataasan ng ugali niya ﷺ, sapagkat humingi siya ng paumanhin sa Kasamahan matapos siyang mag-wuḍū' at nilinaw niya rito ang dahilan ng hindi pagsagot sa kanya.",
+    "Nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot."
+   ],
+   "backSentences": [
+    "The not mentioning of Allah in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greeted someone in that state is not deserving of an answer.",
+    "The goodness and height of his character ﷺ, because he apologized to the Companion after he performed wudu' and he clarified to him the reason for not answering him.",
+    "It is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers."
+   ],
+   "backTranslation": "The not mentioning of Allah in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greeted someone in that state is not deserving of an answer. The goodness and height of his character ﷺ, because he apologized to the Companion after he performed wudu' and he clarified to him the reason for not answering him. It is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -490,6 +796,236 @@
    "reviewer": null
   },
   {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Noong may sumiklab sa pagitan ng dalawang tribo sa mga Arabe at nagkaroon ng mga napatay sa magkabilang panig, tumayo ang isa sa kanila at kusang-loob na tinanggap ang pananagutan sa mga diyyah para sa dalawang panig, hanggang sa humupa ang sigalot na iyon, at tinatawag itong ḥamālah; at walang duda na ito ay kabilang sa mararangal na ugali, at hindi nagmumula ang tulad nito maliban sa mga pinuno ng mga tao at ang pinakamabuti sa kanila; at ang mga Arabe, dahil sa kabutihang-loob nila, kapag nalaman nilang may isang taong tumanggap ng ḥamālah, nagmamadali silang tumulong sa kanya, at nagbibigay sila sa kanya hanggang sa mawala ang pananagutan niya sa tinanggap niya dahil sa pagkakasundo; at kung humiling ang tumanggap ng ḥamālah na iyon, hindi iyon itinuturing na pagkukulang, bagkus karangalan at pagmamalaki; kaya naman humiling ang Kasamahang ito, malugod si Allah sa kanya, sa Sugo ni Allah ﷺ hinggil sa ḥamālah niya na tinanggap niya ayon sa mga kaugalian nila, at tumugon siya rito ﷺ ayon sa hatol ng pagtulong sa kabutihang-asal, at nangako sa kanya ang Propeta ﷺ ng pera mula sa kawanggawa;",
+    "sapagkat siya ay isa sa mga may pagkakautang, kabilang sa mga may pagkakautang na binanggit sa talata ng kawanggawa.",
+    "Pagkatapos ay nilinaw sa kanila ng Propeta ﷺ na «المسألة لا تحل إلا لثلاثة» na mga uri:",
+    "Ang una: lalaking tumanggap ng ḥamālah, kaya pinahihintulutan siyang humiling sa mga tao hanggang sa makamit niya mula sa pera ang magbabayad sa ḥamālah na iyon, pagkatapos ay iiwan niya ang paghiling sa mga tao;",
+    "sapagkat natapos ang dahilan ng pagpayag sa paghiling sa kanila, at iyon ay ang pagtanggap niya ng ḥamālah, kaya nang natamo niya ang pangangailangan niya ay nawala ang pahintulot, kaya kailangan niyang pigilan ito.",
+    "At ang ikalawa: lalaking dinapuan ng sakuna na tumangay sa yaman niya at sumira rito nang hayag na pagsira, gaya ng baha, ulan, sunog, pagnanakaw, at pagkapanalo ng kaaway, at ng iba pa na ang pagsira nito sa yaman ay hayag, kaya pinahihintulutan siyang humiling hanggang sa makatagpo niya ang magtatatag sa ikabubuhay.",
+    "At ang ikatlo: lalaking dinapuan ng karukhaan, kaya tatayo ang tatlo mula sa mga matatalino sa lahi niya at magsasabi: «لقد أصابت فلانًا فاقة»; at marahil ay ipinahayag niya sa pamamagitan nito ang itinatakda sa nagbabalita at saksi na mga bagay na nagpapatiwala sa mga sinasabi nila, at ang inilalarawan sa pamamagitan ng mga ito ay maging makatarungan at kinalulugdan.",
+    "At ang sinabi niya: «من قومه»;",
+    "sapagkat sila ang pinakamaalam sa katotohanan ng kalagayan niya, at hindi kinailangan sa dinapuan ng sakuna ang tulad nito;",
+    "dahil sa hayag na kalagayan ng sakuna, samantalang ang karukhaan ay natatago.",
+    "Ang anumang higit sa tatlong ito sa paghiling ay ipinagbabawal; kinakain ito ng may-ari nito samantalang ipinagbabawal ito sa kanya."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "Noong may sumiklab sa pagitan ng dalawang tribo sa mga Arabe at nagkaroon ng mga napatay sa magkabilang panig, tumayo ang isa sa kanila at kusang-loob na tinanggap ang pananagutan sa mga diyyah para sa dalawang panig, hanggang sa humupa ang sigalot na iyon, at tinatawag itong ḥamālah; at walang duda na ito ay kabilang sa mararangal na ugali, at hindi nagmumula ang tulad nito maliban sa mga pinuno ng mga tao at ang pinakamabuti sa kanila; at ang mga Arabe, dahil sa kabutihang-loob nila, kapag nalaman nilang may isang taong tumanggap ng ḥamālah, nagmamadali silang tumulong sa kanya, at nagbibigay sila sa kanya hanggang sa mawala ang pananagutan niya sa tinanggap niya dahil sa pagkakasundo; at kung humiling ang tumanggap ng ḥamālah na iyon, hindi iyon itinuturing na pagkukulang, bagkus karangalan at pagmamalaki; kaya naman humiling ang Kasamahang ito, malugod si Allah sa kanya, sa Sugo ni Allah ﷺ hinggil sa ḥamālah niya na tinanggap niya ayon sa mga kaugalian nila, at tumugon siya rito ﷺ ayon sa hatol ng pagtulong sa kabutihang-asal, at nangako sa kanya ang Propeta ﷺ ng pera mula sa kawanggawa; sapagkat siya ay isa sa mga may pagkakautang, kabilang sa mga may pagkakautang na binanggit sa talata ng kawanggawa.\n\nPagkatapos ay nilinaw sa kanila ng Propeta ﷺ na «المسألة لا تحل إلا لثلاثة» na mga uri:\n\nAng una: lalaking tumanggap ng ḥamālah, kaya pinahihintulutan siyang humiling sa mga tao hanggang sa makamit niya mula sa pera ang magbabayad sa ḥamālah na iyon, pagkatapos ay iiwan niya ang paghiling sa mga tao; sapagkat natapos ang dahilan ng pagpayag sa paghiling sa kanila, at iyon ay ang pagtanggap niya ng ḥamālah, kaya nang natamo niya ang pangangailangan niya ay nawala ang pahintulot, kaya kailangan niyang pigilan ito.\n\nAt ang ikalawa: lalaking dinapuan ng sakuna na tumangay sa yaman niya at sumira rito nang hayag na pagsira, gaya ng baha, ulan, sunog, pagnanakaw, at pagkapanalo ng kaaway, at ng iba pa na ang pagsira nito sa yaman ay hayag, kaya pinahihintulutan siyang humiling hanggang sa makatagpo niya ang magtatatag sa ikabubuhay.\n\nAt ang ikatlo: lalaking dinapuan ng karukhaan, kaya tatayo ang tatlo mula sa mga matatalino sa lahi niya at magsasabi: «لقد أصابت فلانًا فاقة»; at marahil ay ipinahayag niya sa pamamagitan nito ang itinatakda sa nagbabalita at saksi na mga bagay na nagpapatiwala sa mga sinasabi nila, at ang inilalarawan sa pamamagitan ng mga ito ay maging makatarungan at kinalulugdan.\n\nAt ang sinabi niya: «من قومه»; sapagkat sila ang pinakamaalam sa katotohanan ng kalagayan niya, at hindi kinailangan sa dinapuan ng sakuna ang tulad nito; dahil sa hayag na kalagayan ng sakuna, samantalang ang karukhaan ay natatago.\n\nAng anumang higit sa tatlong ito sa paghiling ay ipinagbabawal; kinakain ito ng may-ari nito samantalang ipinagbabawal ito sa kanya.",
+   "backSentences": [
+    "When strife broke out between two tribes among the Arabs and there were people killed on both sides, one of them stood up and voluntarily took on the responsibility for the blood-moneys for the two sides, until that strife subsided, and this is called hamalah; and there is no doubt that this is among the noble characters, and the like of it does not come out except from the leaders of the people and the best of them; and the Arabs, because of their kindness, when they learned that a person had taken on a hamalah, hurried to help him, and gave him until his responsibility for what he took on because of the reconciliation was gone; and if the one who took on that hamalah asked, that was not considered a shortcoming, rather honor and pride; so this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ about his hamalah that he took on according to their customs, and he responded to him ﷺ according to the ruling of helping in good conduct, and the Prophet ﷺ promised him money from charity;",
+    "because he is one of those in debt, among those in debt mentioned in the verse of charity.",
+    "Then the Prophet ﷺ clarified to them that «المسألة لا تحل إلا لثلاثة» types:",
+    "The first: a man who took on a hamalah, so he is permitted to ask the people until he gains from money what will pay that hamalah, then he will leave asking the people;",
+    "because the reason for the permission of asking them ended, and that is his taking on the hamalah, so when he gained his need the permission went away, so he must hold back from it.",
+    "And the second: a man whom a calamity struck that swept away his wealth and destroyed it with an evident destruction, like flood, rain, fire, theft, and the winning of the enemy, and others whose destruction of wealth is evident, so he is permitted to ask until he finds what will establish living.",
+    "And the third: a man whom poverty struck, so three of the wise from his kin will stand and say: «لقد أصابت فلانًا فاقة»; and perhaps he expressed by it what is stipulated in the reporter and witness of matters that make their sayings trusted, and that the one described by them be just and pleasing.",
+    "And what he said: «من قومه»;",
+    "because they are the most knowing of the reality of his condition, and it was not needed for the one a calamity struck to have the like of this;",
+    "because of the evident condition of the calamity, whereas poverty is hidden.",
+    "Whatever is beyond these three in asking is forbidden; its owner eats it while it is forbidden to him."
+   ],
+   "backTranslation": "When strife broke out between two tribes among the Arabs and there were people killed on both sides, one of them stood up and voluntarily took on the responsibility for the blood-moneys for the two sides, until that strife subsided, and this is called hamalah; and there is no doubt that this is among the noble characters, and the like of it does not come out except from the leaders of the people and the best of them; and the Arabs, because of their kindness, when they learned that a person had taken on a hamalah, hurried to help him, and gave him until his responsibility for what he took on because of the reconciliation was gone; and if the one who took on that hamalah asked, that was not considered a shortcoming, rather honor and pride; so this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ about his hamalah that he took on according to their customs, and he responded to him ﷺ according to the ruling of helping in good conduct, and the Prophet ﷺ promised him money from charity; because he is one of those in debt, among those in debt mentioned in the verse of charity. Then the Prophet ﷺ clarified to them that «المسألة لا تحل إلا لثلاثة» types: The first: a man who took on a hamalah, so he is permitted to ask the people until he gains from money what will pay that hamalah, then he will leave asking the people; because the reason for the permission of asking them ended, and that is his taking on the hamalah, so when he gained his need the permission went away, so he must hold back from it. And the second: a man whom a calamity struck that swept away his wealth and destroyed it with an evident destruction, like flood, rain, fire, theft, and the winning of the enemy, and others whose destruction of wealth is evident, so he is permitted to ask until he finds what will establish living. And the third: a man whom poverty struck, so three of the wise from his kin will stand and say: «لقد أصابت فلانًا فاقة»; and perhaps he expressed by it what is stipulated in the reporter and witness of matters that make their sayings trusted, and that the one described by them be just and pleasing. And what he said: «من قومه»; because they are the most knowing of the reality of his condition, and it was not needed for the one a calamity struck to have the like of this; because of the evident condition of the calamity, whereas poverty is hidden. Whatever is beyond these three in asking is forbidden; its owner eats it while it is forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Ang hangganan ng pagpayag sa paghiling ay ang pagkawala ng dahilan nito, pagkatapos ay ang pagbalik nito sa naunang bawal na orihinal na kalagayan.",
+    "Paglilinaw sa pagbabawal ng paghiling sa mga tao para sa iba sa mga binanggit sa ḥadīth na ito.",
+    "Paglilinaw sa ilan sa mararangal na ugali noong Jāhiliyyah.",
+    "Paglilinaw na ang tumanggap ng ḥamālah ay karapat-dapat sa kawanggawa, at ito ang kahulugan ng may pagkakautang na binanggit sa talata ng kawanggawa.",
+    "Ang pagpayag na ilipat ang kawanggawang pera mula sa isang bayan patungo sa iba, na may hindi pagkakasundo hinggil dito.",
+    "Ang hangganang tinatapos ng pagbibigay sa kawanggawa ay ang sapat na nagiging sanhi ng ikabubuhay at pagpuno sa pangangailangan, at ito ay isinasaalang-alang sa bawat tao ayon sa kalagayan at ikinabubuhay niya, at walang kilalang hangganan na pinapasan sa lahat ng tao sa kabila ng pagkakaiba ng mga kalagayan nila.",
+    "Ang sinumang hindi nakakakaya ng pagkita ay pinahihintulutan siyang humiling ayon sa kailangan niyang pagkain."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Ang hangganan ng pagpayag sa paghiling ay ang pagkawala ng dahilan nito, pagkatapos ay ang pagbalik nito sa naunang bawal na orihinal na kalagayan.",
+    "Paglilinaw sa pagbabawal ng paghiling sa mga tao para sa iba sa mga binanggit sa ḥadīth na ito.",
+    "Paglilinaw sa ilan sa mararangal na ugali noong Jāhiliyyah.",
+    "Paglilinaw na ang tumanggap ng ḥamālah ay karapat-dapat sa kawanggawa, at ito ang kahulugan ng may pagkakautang na binanggit sa talata ng kawanggawa.",
+    "Ang pagpayag na ilipat ang kawanggawang pera mula sa isang bayan patungo sa iba, na may hindi pagkakasundo hinggil dito.",
+    "Ang hangganang tinatapos ng pagbibigay sa kawanggawa ay ang sapat na nagiging sanhi ng ikabubuhay at pagpuno sa pangangailangan, at ito ay isinasaalang-alang sa bawat tao ayon sa kalagayan at ikinabubuhay niya, at walang kilalang hangganan na pinapasan sa lahat ng tao sa kabila ng pagkakaiba ng mga kalagayan nila.",
+    "Ang sinumang hindi nakakakaya ng pagkita ay pinahihintulutan siyang humiling ayon sa kailangan niyang pagkain."
+   ],
+   "backSentences": [
+    "The limit of the permission of asking is the disappearance of its reason, then its return to the former forbidden original condition.",
+    "Clarification of the prohibition of asking people for others than these mentioned in this hadith.",
+    "Clarification of some of the noble characters in the Jahiliyyah.",
+    "Clarification that the one who took on a hamalah is deserving of charity, and this is the meaning of the one in debt mentioned in the verse of charity.",
+    "The permission to move the charity money from one town to another, with disagreement about it.",
+    "The limit at which the giving in charity ends is the sufficient that becomes the cause of living and the filling of the need, and this is considered in every person according to his condition and his livelihood, and there is no known limit carried on all people despite the difference of their conditions.",
+    "Whoever is not able to earn is permitted to ask according to the food he needs."
+   ],
+   "backTranslation": "The limit of the permission of asking is the disappearance of its reason, then its return to the former forbidden original condition. Clarification of the prohibition of asking people for others than these mentioned in this hadith. Clarification of some of the noble characters in the Jahiliyyah. Clarification that the one who took on a hamalah is deserving of charity, and this is the meaning of the one in debt mentioned in the verse of charity. The permission to move the charity money from one town to another, with disagreement about it. The limit at which the giving in charity ends is the sufficient that becomes the cause of living and the filling of the need, and this is considered in every person according to his condition and his livelihood, and there is no known limit carried on all people despite the difference of their conditions. Whoever is not able to earn is permitted to ask according to the food he needs.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "May isang babaing pumunta «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», kaya magiging wasto ba na ako ang kahalili niya upang magsagawa ng ḥajj para sa kanya?",
+    "Ang sagot ng Propeta ﷺ ay: «نعم حجي عنها»; sabihin mo sa akin, «لو كان على أمك دين» sa isang nilikha, babayaran mo ba ito para sa kanya?",
+    "Sinabi ng babae: Oo, sinabi niya: kaya tuparin ninyo, O mga Muslim, ang karapatang nauukol sa Kanya, napakamaluwalhati Siya, at ang babae ay unang-una na kasama sa pananalitang ito, «فإن الله تعالى أحق بالوفاء» higit kaysa sa iba."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "May isang babaing pumunta «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», kaya magiging wasto ba na ako ang kahalili niya upang magsagawa ng ḥajj para sa kanya? Ang sagot ng Propeta ﷺ ay: «نعم حجي عنها»; sabihin mo sa akin, «لو كان على أمك دين» sa isang nilikha, babayaran mo ba ito para sa kanya? Sinabi ng babae: Oo, sinabi niya: kaya tuparin ninyo, O mga Muslim, ang karapatang nauukol sa Kanya, napakamaluwalhati Siya, at ang babae ay unang-una na kasama sa pananalitang ito, «فإن الله تعالى أحق بالوفاء» higit kaysa sa iba.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so will it be valid that I be her substitute to perform hajj for her?",
+    "The answer of the Prophet ﷺ was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» to a creature, would you pay it for her?",
+    "The woman said: Yes, he said: so fulfil, O Muslims, the right that belongs to Him, most glorious is He, and the woman is first of all included in this saying, «فإن الله تعالى أحق بالوفاء» more than others."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so will it be valid that I be her substitute to perform hajj for her? The answer of the Prophet ﷺ was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» to a creature, would you pay it for her? The woman said: Yes, he said: so fulfil, O Muslims, the right that belongs to Him, most glorious is He, and the woman is first of all included in this saying, «فإن الله تعالى أحق بالوفاء» more than others.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Katibayan sa pagkaganap ng qiyās mula sa kanya ﷺ.",
+    "Ang katumpakan ng qiyās.",
+    "Ang pagkakasama ng mga babae sa pananalita sa mga lalaki, lalo na kapag may palatandaang nagpapapasok sa kanila rito."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Katibayan sa pagkaganap ng qiyās mula sa kanya ﷺ.",
+    "Ang katumpakan ng qiyās.",
+    "Ang pagkakasama ng mga babae sa pananalita sa mga lalaki, lalo na kapag may palatandaang nagpapapasok sa kanila rito."
+   ],
+   "backSentences": [
+    "Evidence of the occurrence of qiyas from him ﷺ.",
+    "The correctness of qiyas.",
+    "The inclusion of women in the speech to men, especially when there is an indication that makes them enter it."
+   ],
+   "backTranslation": "Evidence of the occurrence of qiyas from him ﷺ. The correctness of qiyas. The inclusion of women in the speech to men, especially when there is an indication that makes them enter it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65874:sharh",
    "hadith": "65874",
    "field": "sharh",
@@ -705,12 +1241,80 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "Ang karunungan sa pagbuka ng puso ng Propeta ﷺ sa kabila ng kakayahang mapuno ang puso niya ng pananampalataya at karunungan nang walang pagbuka ay ang pagdaragdag sa lakas ng katiyakan;",
+    "sapagkat ibinigay sa kanya sa pamamagitan ng pagkakita sa pagbuka ng tiyan niya, at ang hindi niya pagkaapekto rito, ang nagbigay sa kanya ng katiwasayan mula sa lahat ng karaniwang mga takot.",
+    "Ang pinagmulan ng Nilo at ng Eufrates ay mula sa Paraiso, at hindi kinakailangan mula roon na ang tubig ng mga ito na umiiral ngayon ay mula sa Paraiso.",
+    "Ang karunungan sa pagbubukod kay Mūsā, sumakanya ang pangangalaga, sa pagbalik-balik sa Propeta ﷺ sa usapin ng dasal, marahil dahil ang kalipunan ni Mūsā ay inatasan ng mga dasal na hindi inatasan ang iba pang mga kalipunan, kaya bumigat ito sa kanila, kaya nag-alala si Mūsā para sa kalipunan ni Muḥammad ﷺ sa tulad niyon.",
+    "Ang pagbubukod ng pagiging obligado ng dasal sa gabi ng Isrā' ay isang pagpapahiwatig sa kadakilaan ng katayuan nito, at dahil dito ay nabukod ang pagiging obligado nito sa pagiging walang tagapamagitan.",
+    "Na si Allah, napakamaluwalhati Siya, ay nakipag-usap sa Propeta Niyang si Muḥammad ﷺ sa gabi ng Isrā' nang walang tagapamagitan.",
+    "Ang karanasan ay higit na malakas sa pagtatamo ng hinihiling kaysa sa maraming kaalaman; nauunawaan iyon mula sa sinabi ni Mūsā, sumakanya ang pangangalaga, sa Propeta ﷺ: na nakitungo siya sa mga tao bago nito at sinubok niya ang mga ito."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Ang karunungan sa pagbuka ng puso ng Propeta ﷺ sa kabila ng kakayahang mapuno ang puso niya ng pananampalataya at karunungan nang walang pagbuka ay ang pagdaragdag sa lakas ng katiyakan; sapagkat ibinigay sa kanya sa pamamagitan ng pagkakita sa pagbuka ng tiyan niya, at ang hindi niya pagkaapekto rito, ang nagbigay sa kanya ng katiwasayan mula sa lahat ng karaniwang mga takot.",
+    "Ang pinagmulan ng Nilo at ng Eufrates ay mula sa Paraiso, at hindi kinakailangan mula roon na ang tubig ng mga ito na umiiral ngayon ay mula sa Paraiso.",
+    "Ang karunungan sa pagbubukod kay Mūsā, sumakanya ang pangangalaga, sa pagbalik-balik sa Propeta ﷺ sa usapin ng dasal, marahil dahil ang kalipunan ni Mūsā ay inatasan ng mga dasal na hindi inatasan ang iba pang mga kalipunan, kaya bumigat ito sa kanila, kaya nag-alala si Mūsā para sa kalipunan ni Muḥammad ﷺ sa tulad niyon.",
+    "Ang pagbubukod ng pagiging obligado ng dasal sa gabi ng Isrā' ay isang pagpapahiwatig sa kadakilaan ng katayuan nito, at dahil dito ay nabukod ang pagiging obligado nito sa pagiging walang tagapamagitan.",
+    "Na si Allah, napakamaluwalhati Siya, ay nakipag-usap sa Propeta Niyang si Muḥammad ﷺ sa gabi ng Isrā' nang walang tagapamagitan.",
+    "Ang karanasan ay higit na malakas sa pagtatamo ng hinihiling kaysa sa maraming kaalaman; nauunawaan iyon mula sa sinabi ni Mūsā, sumakanya ang pangangalaga, sa Propeta ﷺ: na nakitungo siya sa mga tao bago nito at sinubok niya ang mga ito."
+   ],
+   "backSentences": [
+    "The wisdom in the splitting open of the heart of the Prophet ﷺ despite the ability for his heart to be filled with faith and wisdom without splitting is the adding to the strength of certainty;",
+    "because it was given to him by means of seeing the splitting open of his belly, and his not being affected by it, that which gave him safety from all ordinary fears.",
+    "The origin of the Nile and of the Euphrates is from Paradise, and it is not necessary from that that their water that exists now is from Paradise.",
+    "The wisdom in the singling out of Musa, upon him be protection, in the going back and forth to the Prophet ﷺ in the matter of prayer, perhaps because the community of Musa was assigned prayers that the other communities were not assigned, so it became heavy on them, so Musa was concerned for the community of Muhammad ﷺ about the like of that.",
+    "The singling out of the obligation of prayer on the night of the Isra' is an indication of the greatness of its standing, and because of this its obligation was singled out by being without an intermediary.",
+    "That Allah, most glorious is He, spoke with His Prophet Muhammad ﷺ on the night of the Isra' without an intermediary.",
+    "Experience is stronger in attaining what is sought than much knowledge; that is understood from the saying of Musa, upon him be protection, to the Prophet ﷺ: that he dealt with people before him and tested them."
+   ],
+   "backTranslation": "The wisdom in the splitting open of the heart of the Prophet ﷺ despite the ability for his heart to be filled with faith and wisdom without splitting is the adding to the strength of certainty; because it was given to him by means of seeing the splitting open of his belly, and his not being affected by it, that which gave him safety from all ordinary fears. The origin of the Nile and of the Euphrates is from Paradise, and it is not necessary from that that their water that exists now is from Paradise. The wisdom in the singling out of Musa, upon him be protection, in the going back and forth to the Prophet ﷺ in the matter of prayer, perhaps because the community of Musa was assigned prayers that the other communities were not assigned, so it became heavy on them, so Musa was concerned for the community of Muhammad ﷺ about the like of that. The singling out of the obligation of prayer on the night of the Isra' is an indication of the greatness of its standing, and because of this its obligation was singled out by being without an intermediary. That Allah, most glorious is He, spoke with His Prophet Muhammad ﷺ on the night of the Isra' without an intermediary. Experience is stronger in attaining what is sought than much knowledge; that is understood from the saying of Musa, upon him be protection, to the Prophet ﷺ: that he dealt with people before him and tested them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
   {
    "id": "65523:sharh",
    "reason": "يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) بلا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79)"
   }
  ]
 }
