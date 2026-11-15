@@ -27,7 +27,7 @@ import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
 import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
-import { drawCards, drawSwatch, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
+import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import { fanStrings } from './strings-fan'
 import './cards.css'
@@ -51,6 +51,18 @@ export const FLIP = { stagger: 70, turn: 420, swap: 520, done: 1150 } as const
 const FAN_CARD: Record<Shape, { w: number; h: number }> = { post: { w: 214, h: 285 }, story: { w: 176, h: 313 }, snap: { w: 176, h: 313 }, square: { w: 236, h: 236 } }
 /** A design's small card in «اختر تصميمك»: 64 css px wide (the board's), drawn at twice that. */
 const SWATCH_W = 64
+/** The designs' small covers already drawn (add-on 0072-add173): a design's cover of a set, at a shape and the options,
+ *  in a language, drawn once while the app is open, so reopening the builder or going back to a shape draws nothing. */
+const COVERS = new Map<string, string>()
+const coverKey = (d: Deck, st: Style, shape: Shape, o: CardOpts, lang: string) => `${d.fileBase}|${d.title}|${lang}|${shape}|${o.size}|${o.urdu}|${st}`
+/** The fan's place among the cards: the shortest way round (the board's), so the cards before the first show beside it,
+ *  as the ones after it do; a set of two lies in a row. */
+const offOf = (k: number, at: number, n: number) => {
+  if (n < 3) return k - at
+  let off = (((k - at) % n) + n) % n
+  if (off > n / 2) off -= n
+  return off
+}
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
@@ -165,6 +177,19 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     setStyleState(v)
     saveStyle(v)
   }
+  // A design chosen down in «اختر تصميمك» (add-on 0072-add173): the sheet brings the whole fan back into view under its
+  // head, so the cards are seen turning over to it.
+  const fanRef = useRef<HTMLDivElement>(null)
+  const pickStyle = (v: Style) => {
+    setStyle(v)
+    const el = fanRef.current
+    const body = el?.closest('.sheet-body') as HTMLElement | null
+    if (!el || !body) return
+    const r = el.getBoundingClientRect()
+    const b = body.getBoundingClientRect()
+    const by = r.top < b.top ? r.top - b.top : r.bottom > b.bottom ? Math.min(r.bottom - b.bottom, r.top - b.top) : 0
+    if (by) body.scrollBy({ top: by, behavior: stillQuery()?.matches ? 'auto' : 'smooth' })
+  }
   const [size, setSizeState] = useState<FontSize>(() => saved(SIZE_KEY, SIZES_OF, DEFAULT_OPTS.size))
   const [urdu, setUrduState] = useState<UrduFace>(() => saved(URDU_KEY, URDU_OF, DEFAULT_OPTS.urdu))
   const setSize = (v: FontSize) => (setSizeState(v), keep(SIZE_KEY, v))
@@ -173,7 +198,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // The chosen design's faces (its kit, ./styles: loaded only now), for this set and these options: no measure before.
   const kitKey = `${style}|${size}|${urdu}`
   const [kitFor, setKitFor] = useState<{ deck: Deck; key: string } | null>(null)
-  const [swatches, setSwatches] = useState<{ deck: Deck; shape: Shape; word: Partial<Record<Style, string>>; plain: Partial<Record<Style, string>>; done: boolean } | null>(null)
+  const [covers, setCovers] = useState<{ deck: Deck; shape: Shape; urls: Partial<Record<Style, string>> } | null>(null)
+  const stylesRef = useRef<HTMLDivElement>(null)
   const [preview, setPreview] = useState<Preview | null>(null)
   const [busy, setBusy] = useState(false)
   // The making's progress (add-on 0072-add90 §2): the share done, and the way to stop it.
@@ -245,15 +271,16 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const offered = useMemo(() => (shape === 'square' ? STYLES.filter((st) => !NOT_SQUARE.includes(st)) : STYLES), [shape])
   const picked = offered.includes(style) ? style : drawn
   // The designs whose frame does not hold this set at this shape and size (decision 72): said on each one's swatch
-  // before it is chosen («لا يسع هذه المجموعة»), measured after the swatches, one design at a time (its faces loaded
+  // before it is chosen («لا يسع هذه المجموعة»), measured after the fan's own cards, one design at a time (its faces loaded
   // first: no measure before them), the six window designs first; the chosen one's own as the builder measured it.
   const fitKey = deck && chosen.length ? `${shape}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}` : ''
   const [noFit, setNoFit] = useState<{ key: string; deck: Deck; styles: Style[]; done: boolean } | null>(null)
   const nofitId = useId()
-  const swatchesFor = swatches?.deck === deck && swatches?.shape === shape ? swatches : null
-  const swatchesIn = !!swatchesFor?.done
+  const coversFor = covers?.deck === deck && covers?.shape === shape ? covers.urls : null
+  // measured once the fan's own cards are drawn (they come first)
+  const previewIn = !!preview && preview.key === `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
   useEffect(() => {
-    if (!open || !deck || fontsFor !== deck || !fitKey || !swatchesIn) return
+    if (!open || !deck || fontsFor !== deck || !fitKey || !previewIn) return
     let alive = true
     const out: Style[] = []
     const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => offered.includes(st))
@@ -269,7 +296,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, fitKey, swatchesIn, shape, offered, chosen, opt])
+  }, [open, deck, fontsFor, fitKey, previewIn, shape, offered, chosen, opt])
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
@@ -321,28 +348,42 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     }
   }, [preview, key, still])
 
-  // Each design's small card for «اختر تصميمك» (drawSwatch): its ground, frame and diamonds, a word in its face on the
-  // middle one (the set's name of Allah, else the app's name), and the two beside it without the word.
+  // Each design's small fan in «اختر تصميمك» (add-on 0072-add173): its own cover of this set (drawCover: the set's
+  // text, the name of Allah in its shamsa or the ayah's place, in the design's frame and faces), small, the same picture
+  // on its three cards. Drawn when the strip comes near the screen, after the fan's cards, one design after another,
+  // and kept (COVERS) while the app is open.
+  const [near, setNear] = useState(false)
   useEffect(() => {
-    if (!open || !deck || fontsFor !== deck) return
+    const el = stylesRef.current
+    if (!open || near || !el) return
+    if (typeof IntersectionObserver !== 'function') return setNear(true)
+    const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && setNear(true), { rootMargin: '400px 0px' })
+    io.observe(el)
+    return () => io.disconnect()
+  })
+  useEffect(() => {
+    if (!open || !near || !deck || fontsFor !== deck || !previewIn) return
     let alive = true
-    const word = deck.shamsaName ?? appNameOn(lang)
     void (async () => {
-      const w: Partial<Record<Style, string>> = {}
-      const p: Partial<Record<Style, string>> = {}
+      const urls: Partial<Record<Style, string>> = {}
       const sc = (SWATCH_W * 2) / SIZES[shape].w
-      // one design after another, each shown as it comes
-      for (const [k, st] of STYLES.entries()) {
-        const [a, b] = await Promise.all([drawSwatch({ style: st, shape, deck, word, opt }, sc), drawSwatch({ style: st, shape, deck, opt }, sc)])
-        ;[w[st], p[st]] = await Promise.all([pictureOf(a), pictureOf(b)])
+      const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt }
+      for (const st of STYLES) {
+        const k = coverKey(deck, st, shape, opt, lang)
+        let u = COVERS.get(k)
+        if (!u) {
+          u = await pictureOf(await drawCover({ ...base, style: st }, sc))
+          COVERS.set(k, u)
+        }
         if (!alive) return
-        setSwatches({ deck, shape, word: { ...w }, plain: { ...p }, done: k === STYLES.length - 1 })
+        urls[st] = u
+        setCovers({ deck, shape, urls: { ...urls } })
       }
     })()
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, shape, lang, opt])
+  }, [open, near, deck, fontsFor, previewIn, shape, lang, opt, s.of, s.partOf, f.scanHint])
 
   const files = async (signal: AbortSignal) => {
     const blobs = await makeFiles(opts!, { signal, progress: (p) => {
@@ -402,6 +443,16 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const side = document.documentElement.dir === 'rtl' ? -1 : 1
   // «السابق» and «التالي» under the fan (add-on 0072-add54), with no wrapping; the arrows on the fan the same.
   const turnTo = (i: number) => setAt(Math.max(0, Math.min(i, total - 1)))
+  // The fan opens on the set's first text card (add-on 0072-add173, as the approved board: the ayah or the hadith in
+  // front, the cover beside it), once for each set; the person's own turning after that is kept.
+  const openedOn = useRef<Deck | null>(null)
+  useEffect(() => {
+    if (!open) openedOn.current = null
+    else if (deck && pages.length && openedOn.current !== deck) {
+      openedOn.current = deck
+      setAt(Math.max(0, pages.findIndex((p) => p.kind === 'body')))
+    }
+  }, [open, deck, pages])
 
   // The finger's drag (the board's, with its direction fixed for both reading directions: handoff 3b0afdba §3).
   const [drag, setDrag] = useState<number | null>(null)
@@ -470,22 +521,26 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     const to = e.key === fwd || e.key === 'ArrowDown' ? (i + 1) % n : e.key === back || e.key === 'ArrowUp' ? (i - 1 + n) % n : e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : -1
     if (to < 0) return
     e.preventDefault()
-    setStyle(offered[to])
-    ;(e.currentTarget.querySelector(`[data-style="${offered[to]}"]`) as HTMLButtonElement | null)?.focus()
+    pickStyle(offered[to])
+    const b = e.currentTarget.querySelector(`[data-style="${offered[to]}"]`) as HTMLButtonElement | null
+    b?.focus({ preventScroll: true })
+    // along the strip only: the sheet itself stays on the fan
+    const box = e.currentTarget
+    if (b) box.scrollLeft += b.getBoundingClientRect().left + b.offsetWidth / 2 - (box.getBoundingClientRect().left + box.clientWidth / 2)
   }
-  // the chosen design in view in the strip when its swatches come (the twenty scroll sideways)
-  const stylesRef = useRef<HTMLDivElement>(null)
+  // the chosen design in view in the strip when it is first shown (the twenty scroll sideways)
+  const coversIn = !!coversFor
   useEffect(() => {
-    if (!swatchesIn) return
+    if (!coversIn) return
     const el = stylesRef.current?.querySelector('[aria-checked="true"]') as HTMLElement | null
     const box = stylesRef.current
     if (el && box) box.scrollLeft += el.getBoundingClientRect().left + el.offsetWidth / 2 - (box.getBoundingClientRect().left + box.clientWidth / 2)
-  }, [swatchesIn])
+  }, [coversIn])
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
 
   const size_ = FAN_CARD[shape]
   const cardStyle = (k: number): CSSProperties => {
-    const off = k - cur
+    const off = offOf(k, cur, total)
     const eff = off + shift
     const a = Math.abs(eff)
     let tf = `translateX(${(side * eff * FAN.step).toFixed(1)}px) translateY(${(a * FAN.drop).toFixed(1)}px) rotate(${(side * eff * FAN.turn).toFixed(2)}deg) scale(${(1 - a * FAN.shrink).toFixed(3)})`
@@ -522,6 +577,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           }}
         >
           <div
+            ref={fanRef}
             className="cd-fan"
             role="group"
             aria-label={s.sheetTitle}
@@ -540,8 +596,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             onKeyDown={onFanKey}
           >
             {(shown ? shown.urls : pages.map(() => '')).map((u, k) => {
-              const off = Math.abs(k - cur)
-              const away = off > FAN.gone
+              const away = Math.abs(offOf(k, cur, total)) > FAN.gone
               return (
                 <button
                   key={k}
@@ -648,13 +703,13 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           </h3>
           <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-labelledby={`${nofitId}-title`} data-testid="cards-styles" data-count={offered.length} data-measured={noFit?.key === fitKey && noFit.deck === deck && noFit.done ? 'true' : 'false'} onKeyDown={onStyleKey}>
             {offered.map((st) => (
-              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => setStyle(st)}>
+              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => pickStyle(st)}>
                 <span className="cd-minifan" data-shape={shape} aria-hidden="true">
-                  {swatchesFor?.word[st] ? (
+                  {coversFor?.[st] ? (
                     <>
-                      <span className="cd-mini is-a" style={{ backgroundImage: `url("${swatchesFor.plain[st]}")` }} />
-                      <span className="cd-mini is-b" style={{ backgroundImage: `url("${swatchesFor.plain[st]}")` }} />
-                      <img className="cd-mini is-mid" src={swatchesFor.word[st]} alt="" data-shape={shape} />
+                      <span className="cd-mini is-a" style={{ backgroundImage: `url("${coversFor[st]}")` }} />
+                      <span className="cd-mini is-b" style={{ backgroundImage: `url("${coversFor[st]}")` }} />
+                      <img className="cd-mini is-mid" src={coversFor[st]} alt="" data-shape={shape} data-kind="cover" />
                     </>
                   ) : (
                     <span className="cd-mini is-mid cd-style-wait" />

@@ -66,8 +66,7 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       const n = Number(await fan.getAttribute('data-count'))
       expect(n).toBeGreaterThan(2)
       await expect(fan.locator('img.cd-thumb')).toHaveCount(n)
-      await expect(fan).toHaveAttribute('data-at', '0')
-      await page.getByTestId('cards-next').click()
+      // it opens on the first text card (add-on 0072-add173), the cover before it
       await expect(fan).toHaveAttribute('data-at', '1')
       const ps = await placesOf(page)
       const box = (await fan.boundingBox())!
@@ -86,8 +85,11 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       expect(Math.sign(next.cx - mid.cx)).toBe(rtl ? -1 : 1)
       expect(Math.abs(next.turn)).toBeCloseTo(9, 1)
       expect(Math.sign(next.turn)).toBe(rtl ? -1 : 1)
-      // cards further than 2.4 from the middle are gone
-      for (const p of ps) if (Math.abs(p.k - 1) > 2.4) expect(p.opacity).toBe(0)
+      // cards further than 2.4 from the middle (the shortest way round) are gone
+      for (const p of ps) {
+        const d = Math.abs(p.k - 1)
+        if (Math.min(d, n - d) > 2.4) expect(p.opacity).toBe(0)
+      }
       // the sheet's title and its line (add-on 0072-add172 §١)
       const head = page.locator('dialog.sheet[open] .sheet-title').last()
       await expect(head.locator('h2')).toHaveText(lang === 'ar' ? 'شارك العلم' : lang === 'en' ? 'Share knowledge' : 'علم بانٹیں')
@@ -98,8 +100,6 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       await expect(page.getByTestId('cards-video')).toHaveCount(0)
       // the page never wider than the screen
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true)
-      await page.getByTestId('cards-prev').click()
-      await expect(fan).toHaveAttribute('data-at', '0')
       await page.waitForTimeout(100)
       await shot(page, `fan-rest-${lang}-390`)
     })
@@ -107,11 +107,11 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
   test('it turns by itself every 3.4 s, and stops while a card is open', async ({ page }) => {
     const fan = await open(page, 'ar')
     await expect(fan).toHaveAttribute('data-turning', 'true')
-    await expect(fan).toHaveAttribute('data-at', '0')
+    await expect(fan).toHaveAttribute('data-at', '1')
     // the next card after 3.4 s (no earlier than 3 s)
     await page.waitForTimeout(3000)
-    await expect(fan).toHaveAttribute('data-at', '0')
-    await expect(fan).toHaveAttribute('data-at', '1', { timeout: 2_000 })
+    await expect(fan).toHaveAttribute('data-at', '1')
+    await expect(fan).toHaveAttribute('data-at', '2', { timeout: 2_000 })
     // a tap on the card: its sheet, and the fan still
     await fan.locator('.cd-card.is-on').click()
     const sheet = page.getByTestId('cards-card-sheet')
@@ -140,20 +140,20 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       }
       // toward the reading's start brings the next card: to the right in Arabic, to the left in English
       const toNext = lang === 'ar' ? 120 : -120
-      await drag(toNext)
       await expect(fan).toHaveAttribute('data-at', '1')
       await drag(toNext)
       await expect(fan).toHaveAttribute('data-at', '2')
+      await drag(toNext)
+      await expect(fan).toHaveAttribute('data-at', '3')
       await drag(-toNext)
-      await expect(fan).toHaveAttribute('data-at', '1')
+      await expect(fan).toHaveAttribute('data-at', '2')
       // a short move is no drag: the card stays
       await drag(lang === 'ar' ? 20 : -20)
-      await expect(fan).toHaveAttribute('data-at', '1')
+      await expect(fan).toHaveAttribute('data-at', '2')
     })
 
   test('a tap on a card opens its sheet: its text (the ayah in Hafs), its source, «افتحه في التطبيق» and «تابع العرض»', async ({ page }) => {
     const fan = await open(page, 'ar', { still: true })
-    await page.getByTestId('cards-next').click()
     await expect(fan).toHaveAttribute('data-at', '1')
     await fan.locator('.cd-card.is-on').click()
     const sheet = page.getByTestId('cards-card-sheet')
@@ -195,8 +195,10 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     // half-way: the cards turned edge-on, each after the one nearer the middle
     await page.waitForTimeout(260)
     const turns = await page.locator('.cd-card').evaluateAll((xs) => xs.map((x) => getComputedStyle(x).transitionDelay))
-    expect(turns[0]).toBe('0s')
-    expect(turns[1]).toBe('0.07s')
+    // the front card (the first text card, 1) first, those beside it 70 ms after
+    expect(turns[1]).toBe('0s')
+    expect(turns[0]).toBe('0.07s')
+    expect(turns[2]).toBe('0.07s')
     await shot(page, 'fan-flip-ar-390')
     // turned edge-on, the pictures changed, turned back: 1, 2, 0
     await expect(fan).toHaveAttribute('data-flip', '0', { timeout: 3_000 })
@@ -218,7 +220,7 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     clearInterval(watch)
     expect([...seen].filter((v) => v !== '0')).toEqual([])
     await page.waitForTimeout(3800)
-    await expect(fan).toHaveAttribute('data-at', '0')
+    await expect(fan).toHaveAttribute('data-at', '1')
     await shot(page, 'fan-still-ar-390')
   })
 
@@ -268,7 +270,6 @@ test.describe('the review’s screenshots on the desktop', () => {
     test(`the fan at rest on the desktop (${lang})`, async ({ page }) => {
       const fan = await open(page, lang, { still: true })
       await expect(fan.locator('img.cd-thumb')).toHaveCount(Number(await fan.getAttribute('data-count')))
-      await page.getByTestId('cards-next').click()
       await expect(fan).toHaveAttribute('data-at', '1')
       await page.waitForTimeout(100)
       await shot(page, `fan-rest-${lang}-desktop`)
