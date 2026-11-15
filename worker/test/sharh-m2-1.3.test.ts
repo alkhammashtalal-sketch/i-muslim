@@ -277,10 +277,10 @@ describe.skipIf(!DATA)('A2: what the row declares it keeps, ayah letters, and th
     expect(m.A[0].kept).toEqual([longer])
     expect(A[0].kept).toEqual([KEPT1])
     // a quote of the Prophet's words with a word added, found as «other» by the checker, is asked for no otherQuotes once declared kept
-    const ar4 = 'وقال له: «أد يا ابن آدم الصبح مع الناس» أي أدِّ صلاتك.'
+    const ar4 = 'وقال له معلمًا إياه ما ينفعه في دينه ودنياه: «أد يا ابن آدم الصبح مع الناس» أي أدِّ صلاتك كاملة في وقتها.'
     const c4 = ctxFor('en', { explanation: ar4 })
     expect((await analyse(ar4, ID, HADITH))[0].other.map((o: Any) => o.ar)).toEqual(['أد يا ابن آدم الصبح مع الناس'])
-    const t4 = 'And he said to him: «أد يا ابن آدم الصبح مع الناس» meaning perform your prayer.'
+    const t4 = 'And he said to him, teaching him what benefits him in his religion and his worldly life: «أد يا ابن آدم الصبح مع الناس» meaning perform your prayer in full at its time.'
     expect(await joined(await rowFor('en', 'sharh', [t4], back1(t4), {}, c4), 'en', c4)).toMatch(/name what it is in otherQuotes/)
     const r4 = await rowFor('en', 'sharh', [t4], back1(t4), { k: [{ ar: 'أد يا ابن آدم الصبح مع الناس', why: 'speech' }] }, c4)
     expect(await errorsOf(r4, 'en', c4)).toEqual([])
