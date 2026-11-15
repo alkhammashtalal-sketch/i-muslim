@@ -2595,6 +2595,14 @@
   "channel": "{p}: {s}",
   "sources": "Duubisyada aadaanka, dhammaan waxaa lagu daabacay shati furan sida ku qoran boggooda:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Cod noocee ah ayaan kugu ogeysiinnaa waqtiga salaadda?",
+  "downloading": "Hadda waa la soo dejinayaa",
+  "done": "Waa dhammaatay",
+  "later": "Waad ka beddeli kartaa Dejinta wakhti kasta",
+  "silentNow": "Taleefankaagu wuxuu ku jiraa aamus ama habka diiradda, sidaas darteed codka lama maqli doono",
+  "silentMaybe": "Haddii taleefankaagu ku jiro aamus ama habka diiradda, waxaa laga yaabaa in codka aan la maqlin"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Qiraa’ooyinka",
   "title": "Qiraa’ooyinka iyo riwaayadaha",

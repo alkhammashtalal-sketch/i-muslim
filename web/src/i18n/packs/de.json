@@ -2662,6 +2662,14 @@
   "channel": "{p}: {s}",
   "sources": "Die Adhan-Aufnahmen, alle unter einer offenen Lizenz veröffentlicht, wie auf ihren Seiten angegeben:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Mit welchem Ton sollen wir Sie zur Gebetszeit erinnern?",
+  "downloading": "Wird gerade geladen",
+  "done": "Fertig",
+  "later": "Sie können es jederzeit in den Einstellungen ändern",
+  "silentNow": "Ihr Telefon ist stumm oder in einem Fokus, daher ist der Ton nicht zu hören",
+  "silentMaybe": "Wenn Ihr Telefon stumm oder in einem Fokus ist, ist der Ton vielleicht nicht zu hören"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Lesarten",
   "title": "Lesarten und Überlieferungen",

@@ -2626,6 +2626,14 @@
   "channel": "{p}: {s}",
   "sources": "Awọn gbigbasilẹ adhan, gbogbo wọn ni a tẹjade labẹ iwe-aṣẹ ṣiṣi bi o ti wa lori awọn oju-iwe wọn:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Ohun wo ni ka fi sọ fun ọ nigba ti akoko irun ba to?",
+  "downloading": "O n gba silẹ bayii",
+  "done": "O ti pari",
+  "later": "O le yi i pada nigbakugba ninu Eto",
+  "silentNow": "Foonu rẹ wa lori idakẹjẹ tabi ipo ifọkansi, nitori naa a ko ni gbọ ohun naa",
+  "silentMaybe": "Ti foonu rẹ ba wa lori idakẹjẹ tabi ipo ifọkansi, a le ma gbọ ohun naa"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Àwọn Qira’ah",
   "title": "Àwọn qira’ah àti riwayah",

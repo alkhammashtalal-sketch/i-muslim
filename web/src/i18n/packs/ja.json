@@ -2536,6 +2536,14 @@
   "channel": "{p}：{s}",
   "sources": "アザーンの録音。いずれも各ページのとおりオープンライセンスで公開されています："
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "礼拝の時刻をどの音でお知らせしますか？",
+  "downloading": "ダウンロード中",
+  "done": "完了",
+  "later": "設定からいつでも変更できます",
+  "silentNow": "スマートフォンが消音または集中モードのため、音は聞こえません",
+  "silentMaybe": "スマートフォンが消音または集中モードの場合、音が聞こえないことがあります"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "読誦",
   "title": "読誦と伝承",

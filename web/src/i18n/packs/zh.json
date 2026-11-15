@@ -2523,6 +2523,14 @@
   "channel": "{p}：{s}",
   "sources": "宣礼词录音，均按其页面所示以开放许可发布："
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "礼拜时间到时，用哪种声音提醒你？",
+  "downloading": "正在下载",
+  "done": "完成",
+  "later": "可随时在设置中更改",
+  "silentNow": "你的手机处于静音或专注模式，因此听不到声音",
+  "silentMaybe": "如果你的手机处于静音或专注模式，可能听不到声音"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "诵读法",
   "title": "诵读法与传述",
