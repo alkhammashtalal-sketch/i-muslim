@@ -56,7 +56,7 @@ describe('no «{n} دقيقة» or «{p} دقيقة» anywhere in the app', () =
     }
     return out
   }
-  it('web/src (apart from three lines whose number cannot fall between 3 and 10: the adjust buttons' fixed one-minute step, the isha interval of 90 or 120, and the plural table's «many»/«other» forms) and the native projects', () => {
+  it('web/src (apart from three lines whose number cannot fall between 3 and 10: the adjust buttons fixed one-minute step, the isha interval of 90 or 120, and the plural table «many»/«other» forms) and the native projects', () => {
     const root = path.join(__dirname, '../..')
     const bad: string[] = []
     for (const d of ['web/src', 'web/ios', 'web/android']) {
