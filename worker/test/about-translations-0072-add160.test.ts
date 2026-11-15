@@ -165,6 +165,11 @@ describe('the machine items are under «ترجمة آلية»', () => {
         const n = s.audit?.[g]?.machine ?? 0
         if (g === 'extras') continue
         const row = m.machine.find((r) => r.id === g)
+        // a hadith's text is never listed as machine translated: understood from its «معناه» (decisions-1.3 #82)
+        if (g === 'hadithText') {
+          expect(row, `${l} ${g}`).toBeUndefined()
+          continue
+        }
         if (n) expect(row?.count, `${l} ${g}`).toBe(ABOUT_TR[l].textsN.replace('{n}', String(n)))
         else expect(row, `${l} ${g}`).toBeUndefined()
       }
