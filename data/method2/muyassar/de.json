@@ -3354,6 +3354,335 @@
    "reviewer": null
   },
   {
+   "id": "quran:14:2",
+   "ar": "الله الذي له ما في السموات وما في الأرض، خلقًا وملكًا وتصرُّفًا, فهو الذي يجب أن تكون العبادة له وحده. وسوف يصيب الذين لم يؤمنوا بالله ولم يتبعوا رسله يوم القيامة هلاك وعذاب شديد.",
+   "sentences": [
+    "(allahu lladhi lahu ma fi s-samawati wa-ma fi l-ardi) an Schöpfung, Besitz und Verfügung, so ist Er es, dem allein die Anbetung gebühren muss.",
+    "Und am Tag der Auferstehung wird diejenigen, die nicht an Allah geglaubt und Seinen Gesandten nicht gefolgt sind, Verderben und strenge Strafe treffen."
+   ],
+   "text": "(allahu lladhi lahu ma fi s-samawati wa-ma fi l-ardi) an Schöpfung, Besitz und Verfügung, so ist Er es, dem allein die Anbetung gebühren muss. Und am Tag der Auferstehung wird diejenigen, die nicht an Allah geglaubt und Seinen Gesandten nicht gefolgt sind, Verderben und strenge Strafe treffen.",
+   "backSentences": [
+    "(allahu lladhi lahu ma fi s-samawati wa-ma fi l-ardi) in creation, ownership and disposal, so He is the one to whom alone the worship must belong.",
+    "And on the Day of Resurrection destruction and severe punishment will strike those who did not believe in Allah and did not follow His messengers."
+   ],
+   "backTranslation": "(allahu lladhi lahu ma fi s-samawati wa-ma fi l-ardi) in creation, ownership and disposal, so He is the one to whom alone the worship must belong. And on the Day of Resurrection destruction and severe punishment will strike those who did not believe in Allah and did not follow His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.qiyamah"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "14:2",
+     "ar": "الله الذي له ما في السموات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:3",
+   "ar": "وهؤلاء الذين أعرضوا ولم يؤمنوا بالله ويتبعوا رسله هم الذين يختارون الحياة الدنيا الفانية، ويتركون الآخرة الباقية، ويمنعون الناس عن اتباع دين الله، ويريدونه طريقًا معوجًا ليوافق أهواءهم، أولئك الموصوفون بهذه الصفات في ضلال عن الحق بعيد عن كل أسباب الهداية.",
+   "sentences": [
+    "Und diese, die sich abgewandt und nicht an Allah geglaubt und Seinen Gesandten nicht gefolgt sind, sind diejenigen, die das vergängliche diesseitige Leben wählen und das bleibende Jenseits verlassen und die Menschen davon abhalten, der Religion Allahs zu folgen, und sie als einen krummen Weg wollen, damit er ihren Neigungen entspricht; jene, die mit diesen Eigenschaften beschrieben sind, sind in einer Verirrung weg von der Wahrheit, fern von allen Mitteln der Rechtleitung."
+   ],
+   "text": "Und diese, die sich abgewandt und nicht an Allah geglaubt und Seinen Gesandten nicht gefolgt sind, sind diejenigen, die das vergängliche diesseitige Leben wählen und das bleibende Jenseits verlassen und die Menschen davon abhalten, der Religion Allahs zu folgen, und sie als einen krummen Weg wollen, damit er ihren Neigungen entspricht; jene, die mit diesen Eigenschaften beschrieben sind, sind in einer Verirrung weg von der Wahrheit, fern von allen Mitteln der Rechtleitung.",
+   "backSentences": [
+    "And these, who turned away and did not believe in Allah and did not follow His messengers, are those who choose the perishable life of this world and leave the lasting Hereafter and keep the people from following the religion of Allah, and want it as a crooked way so that it matches their desires; those who are described with these qualities are in a straying away from the truth, far from all means of right guidance."
+   ],
+   "backTranslation": "And these, who turned away and did not believe in Allah and did not follow His messengers, are those who choose the perishable life of this world and leave the lasting Hereafter and keep the people from following the religion of Allah, and want it as a crooked way so that it matches their desires; those who are described with these qualities are in a straying away from the truth, far from all means of right guidance.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:4",
+   "ar": "وما أرسلنا مِن رسولٍ قبلك -أيها النبي- إلا بلُغة قومه؛ ليوضِّح لهم شريعة الله، فيضل الله من يشاء عن الهدى، ويهدي من يشاء إلى الحق، وهو العزيز في ملكه، الحكيم الذي يضع الأمور في مواضعها وَفْق الحكمة.",
+   "sentences": [
+    "Und Wir haben vor dir, o Prophet, keinen Gesandten gesandt, außer in der Sprache seines Volkes;",
+    "damit er ihnen das Gesetz Allahs verdeutlicht, so lässt Allah in die Irre gehen, wen Er will, weg von der Rechtleitung, und leitet, wen Er will, zur Wahrheit, und Er ist der Allmächtige in Seiner Herrschaft, der Allweise, der die Dinge an ihren Platz setzt, gemäß der Weisheit."
+   ],
+   "text": "Und Wir haben vor dir, o Prophet, keinen Gesandten gesandt, außer in der Sprache seines Volkes; damit er ihnen das Gesetz Allahs verdeutlicht, so lässt Allah in die Irre gehen, wen Er will, weg von der Rechtleitung, und leitet, wen Er will, zur Wahrheit, und Er ist der Allmächtige in Seiner Herrschaft, der Allweise, der die Dinge an ihren Platz setzt, gemäß der Weisheit.",
+   "backSentences": [
+    "And We have not sent before you, o prophet, a messenger, except in the language of his people;",
+    "so that he makes the law of Allah clear to them, so Allah lets go astray whom He wills, away from right guidance, and guides whom He wills to the truth, and He is the Almighty in His dominion, the All-Wise, who puts the things in their places, in accordance with wisdom."
+   ],
+   "backTranslation": "And We have not sent before you, o prophet, a messenger, except in the language of his people; so that he makes the law of Allah clear to them, so Allah lets go astray whom He wills, away from right guidance, and guides whom He wills to the truth, and He is the Almighty in His dominion, the All-Wise, who puts the things in their places, in accordance with wisdom.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:5",
+   "ar": "ولقد أرسلنا موسى إلى بني إسرائيل وأيدناه بالمعجزات الدالة على صدقه، وأمرناه بأن يدعوهم إلى الإيمان؛ ليخرجهم من الضلال إلى الهدى، ويذكِّرهم بنعم الله ونقمه في أيامه، إن في هذا التذكير بها لَدلالات لكل صبَّار على طاعة الله، وعن محارمه، وعلى أقداره، شكور قائم بحقوق الله، يشكر الله على نعمه، وخصَّهم بذلك؛ لأنهم هم الذين يعتبرون بها، ولا يَغْفُلون عنها.",
+   "sentences": [
+    "Und Wir haben Musa zu den Kindern Israels gesandt und ihn mit den Wundern gestärkt, die auf seine Wahrhaftigkeit hinweisen, und ihm befohlen, sie zum Glauben zu rufen;",
+    "damit er sie aus der Verirrung zur Rechtleitung herausführt und sie an die Gunstbeweise Allahs und Seine Vergeltungen in Seinen Tagen erinnert; gewiss, in dieser Erinnerung daran liegen Hinweise für jeden, der sehr geduldig ist im Gehorsam gegenüber Allah, im Meiden Seiner Verbote und gegenüber Seinen Bestimmungen, und sehr dankbar, der die Rechte Allahs erfüllt und Allah für Seine Gunst dankt, und Er hat sie damit besonders ausgezeichnet;",
+    "weil sie es sind, die daraus eine Lehre ziehen und nicht achtlos daran vorübergehen."
+   ],
+   "text": "Und Wir haben Musa zu den Kindern Israels gesandt und ihn mit den Wundern gestärkt, die auf seine Wahrhaftigkeit hinweisen, und ihm befohlen, sie zum Glauben zu rufen; damit er sie aus der Verirrung zur Rechtleitung herausführt und sie an die Gunstbeweise Allahs und Seine Vergeltungen in Seinen Tagen erinnert; gewiss, in dieser Erinnerung daran liegen Hinweise für jeden, der sehr geduldig ist im Gehorsam gegenüber Allah, im Meiden Seiner Verbote und gegenüber Seinen Bestimmungen, und sehr dankbar, der die Rechte Allahs erfüllt und Allah für Seine Gunst dankt, und Er hat sie damit besonders ausgezeichnet; weil sie es sind, die daraus eine Lehre ziehen und nicht achtlos daran vorübergehen.",
+   "backSentences": [
+    "And We sent Musa to the children of Israel and strengthened him with the miracles that point to his truthfulness, and commanded him to call them to belief;",
+    "so that he leads them out of the straying to right guidance and reminds them of the favours of Allah and His retributions in His days; truly, in this reminding of them there are indications for everyone who is very patient in obedience to Allah, in avoiding His prohibitions and toward His decrees, and very thankful, who fulfils the rights of Allah and thanks Allah for His favour, and He has singled them out with that;",
+    "because they are the ones who draw a lesson from it and do not pass by it heedlessly."
+   ],
+   "backTranslation": "And We sent Musa to the children of Israel and strengthened him with the miracles that point to his truthfulness, and commanded him to call them to belief; so that he leads them out of the straying to right guidance and reminds them of the favours of Allah and His retributions in His days; truly, in this reminding of them there are indications for everyone who is very patient in obedience to Allah, in avoiding His prohibitions and toward His decrees, and very thankful, who fulfils the rights of Allah and thanks Allah for His favour, and He has singled them out with that; because they are the ones who draw a lesson from it and do not pass by it heedlessly.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:6",
+   "ar": "واذكر -أيها الرسول- لقومك قصة موسى حين قال لبني إسرائيل: اذكروا نعمة الله عليكم حين أنجاكم من فرعون وأتباعه يذيقونكم أشد العذاب، ويذبِّحون أبناءكم الذكور، حتى لا يأتي منهم من يستولي على مُلْك فرعون، ويبقون الإناث على قيد الحياة ذليلات، وفي ذلكم البلاء والإنجاء اختبار لكم من ربكم عظيم.",
+   "sentences": [
+    "Und gedenke, o Gesandter, deinem Volk gegenüber der Geschichte Musas, als er zu den Kindern Israels sagte: Gedenkt der Gunst Allahs an euch, als Er euch vor Pharao und seinen Anhängern rettete, die euch die schlimmste Strafe kosten ließen und eure männlichen Söhne abschlachteten, damit von ihnen keiner kommt, der Pharaos Herrschaft übernimmt, und die Frauen erniedrigt am Leben ließen; und in dieser Prüfung und Rettung liegt für euch eine große Erprobung von eurem Herrn."
+   ],
+   "text": "Und gedenke, o Gesandter, deinem Volk gegenüber der Geschichte Musas, als er zu den Kindern Israels sagte: Gedenkt der Gunst Allahs an euch, als Er euch vor Pharao und seinen Anhängern rettete, die euch die schlimmste Strafe kosten ließen und eure männlichen Söhne abschlachteten, damit von ihnen keiner kommt, der Pharaos Herrschaft übernimmt, und die Frauen erniedrigt am Leben ließen; und in dieser Prüfung und Rettung liegt für euch eine große Erprobung von eurem Herrn.",
+   "backSentences": [
+    "And remember, o messenger, to your people the story of Musa, when he said to the children of Israel: Remember the favour of Allah upon you, when He rescued you from Pharaoh and his followers, who let you taste the worst punishment and slaughtered your male sons, so that none comes from them who takes over the rule of Pharaoh, and let the women live on, humiliated; and in this trial and rescue there is for you a great testing from your Lord."
+   ],
+   "backTranslation": "And remember, o messenger, to your people the story of Musa, when he said to the children of Israel: Remember the favour of Allah upon you, when He rescued you from Pharaoh and his followers, who let you taste the worst punishment and slaughtered your male sons, so that none comes from them who takes over the rule of Pharaoh, and let the women live on, humiliated; and in this trial and rescue there is for you a great testing from your Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:7",
+   "ar": "وقال لهم موسى: واذكروا حين أعلم ربكم إعلامًا مؤكَّدًا: لئن شكرتموه على نعمه ليزيدنكم من فضله، ولئن جحدتم نعمة الله ليعذبنَّكم عذابًا شديدًا.",
+   "sentences": [
+    "Und Musa sagte zu ihnen: Und gedenkt, als euer Herr es mit Nachdruck bekanntgab: Wenn ihr Ihm für Seine Gunst dankt, wird Er euch von Seiner Huld mehr geben, und wenn ihr die Gunst Allahs leugnet, wird Er euch mit schwerer Strafe strafen."
+   ],
+   "text": "Und Musa sagte zu ihnen: Und gedenkt, als euer Herr es mit Nachdruck bekanntgab: Wenn ihr Ihm für Seine Gunst dankt, wird Er euch von Seiner Huld mehr geben, und wenn ihr die Gunst Allahs leugnet, wird Er euch mit schwerer Strafe strafen.",
+   "backSentences": [
+    "And Musa said to them: And remember when your Lord announced it with emphasis: If you thank Him for His favours, He will give you more of His bounty, and if you deny the favour of Allah, He will punish you with severe punishment."
+   ],
+   "backTranslation": "And Musa said to them: And remember when your Lord announced it with emphasis: If you thank Him for His favours, He will give you more of His bounty, and if you deny the favour of Allah, He will punish you with severe punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:8",
+   "ar": "وقال لهم: إن تكفروا بالله أنتم وجميع أهل الأرض فلن تضروا الله شيئًا؛ فإن الله لغني عن خلقه، مستحق للحمد والثناء، محمود في كل حال.",
+   "sentences": [
+    "Und er sagte zu ihnen: Wenn ihr Allah verleugnet, ihr und alle Bewohner der Erde, so werdet ihr Allah nichts schaden;",
+    "denn Allah ist wahrlich unabhängig von Seinen Geschöpfen, des Lobes und Preises würdig, gepriesen in jedem Zustand."
+   ],
+   "text": "Und er sagte zu ihnen: Wenn ihr Allah verleugnet, ihr und alle Bewohner der Erde, so werdet ihr Allah nichts schaden; denn Allah ist wahrlich unabhängig von Seinen Geschöpfen, des Lobes und Preises würdig, gepriesen in jedem Zustand.",
+   "backSentences": [
+    "And he said to them: If you deny Allah, you and all the inhabitants of the earth, you will not harm Allah in anything;",
+    "for Allah is truly independent of His creatures, worthy of praise and glorification, praised in every condition."
+   ],
+   "backTranslation": "And he said to them: If you deny Allah, you and all the inhabitants of the earth, you will not harm Allah in anything; for Allah is truly independent of His creatures, worthy of praise and glorification, praised in every condition.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:9",
+   "ar": "ألم يأتكم -يا أمَّة محمد- خبر الأمم التي سبقتكم، قوم نوح وقوم هود وقوم صالح، والأمم التي بعدهم، لا يحصي عددهم إلا الله، جاءتهم رسلهم بالبراهين الواضحات، فعضُّوا أيديهم غيظًا واستنكافًا عن قَبول الإيمان، وقالوا لرسلهم: إنا لا نصدِّق بما جئتمونا به، وإنا لفي شكٍّ مما تدعوننا إليه من الإيمان والتوحيد موجب للريبة.",
+   "sentences": [
+    "Ist nicht zu euch, o Gemeinschaft Muhammads, die Kunde von den Völkern gekommen, die vor euch waren, dem Volk Nuhs, dem Volk Huds und dem Volk Salihs, und den Völkern nach ihnen, deren Zahl nur Allah erfasst, ihre Gesandten kamen zu ihnen mit den klaren Beweisen, da bissen sie sich vor Wut und aus Abscheu davor, den Glauben anzunehmen, in die Hände und sagten zu ihren Gesandten: Wir glauben nicht an das, womit ihr zu uns gekommen seid (bihi wa-inna la-fi shakkin mimma tad'unana ilayhi), vom Glauben und vom Tauhid, ein Zweifel, der Argwohn verursacht."
+   ],
+   "text": "Ist nicht zu euch, o Gemeinschaft Muhammads, die Kunde von den Völkern gekommen, die vor euch waren, dem Volk Nuhs, dem Volk Huds und dem Volk Salihs, und den Völkern nach ihnen, deren Zahl nur Allah erfasst, ihre Gesandten kamen zu ihnen mit den klaren Beweisen, da bissen sie sich vor Wut und aus Abscheu davor, den Glauben anzunehmen, in die Hände und sagten zu ihren Gesandten: Wir glauben nicht an das, womit ihr zu uns gekommen seid (bihi wa-inna la-fi shakkin mimma tad'unana ilayhi), vom Glauben und vom Tauhid, ein Zweifel, der Argwohn verursacht.",
+   "backSentences": [
+    "Has the report not come to you, o community of Muhammad, of the peoples who were before you, the people of Nuh, the people of Hud and the people of Salih, and the peoples after them, whose number only Allah counts, their messengers came to them with the clear proofs, so they bit their hands out of rage and out of disdain at accepting belief, and said to their messengers: We do not believe in that with which you have come to us (bihi wa-inna la-fi shakkin mimma tad'unana ilayhi), of belief and of Tawhid, a doubt that causes suspicion."
+   ],
+   "backTranslation": "Has the report not come to you, o community of Muhammad, of the peoples who were before you, the people of Nuh, the people of Hud and the people of Salih, and the peoples after them, whose number only Allah counts, their messengers came to them with the clear proofs, so they bit their hands out of rage and out of disdain at accepting belief, and said to their messengers: We do not believe in that with which you have come to us (bihi wa-inna la-fi shakkin mimma tad'unana ilayhi), of belief and of Tawhid, a doubt that causes suspicion.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "14:9",
+     "ar": "به، وإنا لفي شكٍّ مما تدعوننا إليه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:10",
+   "ar": "قالت لهم رسلهم: أفي الله وعبادته -وحده- ريب، وهو خالق السموات والأرض، ومنشئهما من العدم على غير مثال سابق، وهو يدعوكم إلى الإيمان؛ ليغفر لكم ذنوبكم، ويؤخر بقاءكم في الدنيا إلى أجل قدَّره، وهو نهاية آجالكم، فلا يعذبكم في الدنيا؟ فقالوا لرسلهم: ما نراكم إلا بشرًا صفاتكم كصفاتنا، لا فضل لكم علينا يؤهلكم أن تكونوا رسلا. تريدون أن تمنعونا من عبادة ما كان يعبده آباونا من الأصنام والأوثان، فأتونا بحجة ظاهرة تشهد على صحة ما تقولون.",
+   "sentences": [
+    "Ihre Gesandten sagten zu ihnen: Gibt es denn an Allah und Seiner Anbetung – allein – Zweifel, wo Er der Schöpfer der Himmel und der Erde ist und ihr Hervorbringer aus dem Nichts ohne früheres Vorbild, und Er euch zum Glauben ruft;",
+    "damit Er euch eure Sünden vergibt und euer Verweilen im Diesseits bis zu einer Frist aufschiebt, die Er bestimmt hat, und das ist das Ende eurer Lebensfristen, sodass Er euch nicht im Diesseits straft?",
+    "Da sagten sie zu ihren Gesandten: Wir sehen in euch nur Menschen, deren Eigenschaften wie unsere Eigenschaften sind, ohne Vorzug vor uns, der euch dazu befähigte, Gesandte zu sein.",
+    "Ihr wollt uns daran hindern, die Anbetung dessen zu verrichten, was unsere Väter anbeteten, an Götzenbildern und Götzen, so bringt uns einen offenkundigen Beweis, der die Richtigkeit dessen bezeugt, was ihr sagt."
+   ],
+   "text": "Ihre Gesandten sagten zu ihnen: Gibt es denn an Allah und Seiner Anbetung – allein – Zweifel, wo Er der Schöpfer der Himmel und der Erde ist und ihr Hervorbringer aus dem Nichts ohne früheres Vorbild, und Er euch zum Glauben ruft; damit Er euch eure Sünden vergibt und euer Verweilen im Diesseits bis zu einer Frist aufschiebt, die Er bestimmt hat, und das ist das Ende eurer Lebensfristen, sodass Er euch nicht im Diesseits straft? Da sagten sie zu ihren Gesandten: Wir sehen in euch nur Menschen, deren Eigenschaften wie unsere Eigenschaften sind, ohne Vorzug vor uns, der euch dazu befähigte, Gesandte zu sein. Ihr wollt uns daran hindern, die Anbetung dessen zu verrichten, was unsere Väter anbeteten, an Götzenbildern und Götzen, so bringt uns einen offenkundigen Beweis, der die Richtigkeit dessen bezeugt, was ihr sagt.",
+   "backSentences": [
+    "Their messengers said to them: Is there then doubt about Allah and His worship – alone –, when He is the Creator of the heavens and the earth and their bringer-forth out of nothing without a previous model, and He calls you to belief;",
+    "so that He forgives you your sins and postpones your remaining in this world until a term that He has determined, and that is the end of your lifespans, so that He does not punish you in this world?",
+    "Then they said to their messengers: We see in you only humans whose qualities are like our qualities, without a superiority over us that would qualify you to be messengers.",
+    "You want to prevent us from performing the worship of what our fathers worshipped, of idols and statues, so bring us a manifest proof that bears witness to the correctness of what you say."
+   ],
+   "backTranslation": "Their messengers said to them: Is there then doubt about Allah and His worship – alone –, when He is the Creator of the heavens and the earth and their bringer-forth out of nothing without a previous model, and He calls you to belief; so that He forgives you your sins and postpones your remaining in this world until a term that He has determined, and that is the end of your lifespans, so that He does not punish you in this world? Then they said to their messengers: We see in you only humans whose qualities are like our qualities, without a superiority over us that would qualify you to be messengers. You want to prevent us from performing the worship of what our fathers worshipped, of idols and statues, so bring us a manifest proof that bears witness to the correctness of what you say.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:11",
+   "ar": "ولما سمع الرسل ما قاله أقوامهم قالوا لهم: حقًا ما نحن إلا بشر مثلكم كما قلتم، ولكن الله يتفضل بإنعامه على مَن يشاء من عباده فيصطفيهم لرسالته، وما طلبتم من البرهان المبين، فلا يمكن لنا ولا نستطيع أن نأتيكم به إلا بإذن الله وتوفيقه، وعلى الله وحده يعتمد المؤمنون في كل أمورهم.",
+   "sentences": [
+    "Und als die Gesandten hörten, was ihre Völker gesagt hatten, sagten sie zu ihnen: Wahrlich, wir sind nur Menschen wie ihr, wie ihr gesagt habt, doch Allah erweist Seine Gunst, wem Er will von Seinen Dienern, und erwählt sie für Seine Botschaft; und was ihr an klarem Beweis verlangt habt, so ist es uns nicht möglich und wir vermögen es nicht, es euch zu bringen, außer mit der Erlaubnis Allahs und Seinem Beistand, und auf Allah allein verlassen sich die Gläubigen in all ihren Angelegenheiten."
+   ],
+   "text": "Und als die Gesandten hörten, was ihre Völker gesagt hatten, sagten sie zu ihnen: Wahrlich, wir sind nur Menschen wie ihr, wie ihr gesagt habt, doch Allah erweist Seine Gunst, wem Er will von Seinen Dienern, und erwählt sie für Seine Botschaft; und was ihr an klarem Beweis verlangt habt, so ist es uns nicht möglich und wir vermögen es nicht, es euch zu bringen, außer mit der Erlaubnis Allahs und Seinem Beistand, und auf Allah allein verlassen sich die Gläubigen in all ihren Angelegenheiten.",
+   "backSentences": [
+    "And when the messengers heard what their peoples had said, they said to them: Truly, we are only humans like you, as you said, but Allah bestows His favour on whom He wills of His servants, and chooses them for His message; and what you demanded of clear proof, it is not possible for us and we are not able to bring it to you, except with the permission of Allah and His support, and on Allah alone the believers rely in all their affairs."
+   ],
+   "backTranslation": "And when the messengers heard what their peoples had said, they said to them: Truly, we are only humans like you, as you said, but Allah bestows His favour on whom He wills of His servants, and chooses them for His message; and what you demanded of clear proof, it is not possible for us and we are not able to bring it to you, except with the permission of Allah and His support, and on Allah alone the believers rely in all their affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:12",
+   "ar": "وكيف لا نعتمد على الله، وهو الذي أرشدنا إلى طريق النجاة من عذابه باتباع أحكام دينه؟ ولنصبرنَّ على إيذائكم لنا بالكلام السيئ وغيره، وعلى الله وحده يجب أن يعتمد المؤمنون في نصرهم، وهزيمة أعدائهم.",
+   "sentences": [
+    "Und wie sollten wir uns nicht auf Allah verlassen, wo Er es ist, der uns den Weg zur Rettung vor Seiner Strafe gewiesen hat, durch das Befolgen der Bestimmungen Seiner Religion?",
+    "Und wir werden gewiss geduldig sein gegenüber eurer Kränkung uns gegenüber durch üble Worte und anderes, und auf Allah allein müssen sich die Gläubigen verlassen in ihrem Sieg und der Niederlage ihrer Feinde."
+   ],
+   "text": "Und wie sollten wir uns nicht auf Allah verlassen, wo Er es ist, der uns den Weg zur Rettung vor Seiner Strafe gewiesen hat, durch das Befolgen der Bestimmungen Seiner Religion? Und wir werden gewiss geduldig sein gegenüber eurer Kränkung uns gegenüber durch üble Worte und anderes, und auf Allah allein müssen sich die Gläubigen verlassen in ihrem Sieg und der Niederlage ihrer Feinde.",
+   "backSentences": [
+    "And how should we not rely on Allah, when He is the One who has shown us the way to rescue from His punishment, by following the rulings of His religion?",
+    "And we will surely be patient with your harming us through bad words and other things, and on Allah alone the believers must rely in their victory and the defeat of their enemies."
+   ],
+   "backTranslation": "And how should we not rely on Allah, when He is the One who has shown us the way to rescue from His punishment, by following the rulings of His religion? And we will surely be patient with your harming us through bad words and other things, and on Allah alone the believers must rely in their victory and the defeat of their enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:13",
+   "ar": "وضاقت صدور الكفار مما قاله الرسل فقالوا لهم: لنطردنكم من بلادنا حتى تعودوا إلى ديننا، فأوحى الله إلى رسله أنه سيهلك الجاحدين الذين كفروا به وبرسله.",
+   "sentences": [
+    "Da wurde den Ungläubigen die Brust eng wegen dessen, was die Gesandten gesagt hatten, und sie sagten zu ihnen: Wir werden euch aus unserem Land vertreiben, bis ihr zu unserer Religion zurückkehrt; da gab Allah Seinen Gesandten ein, dass Er die Leugner vernichten werde, die Ihn und Seine Gesandten verleugnet haben."
+   ],
+   "text": "Da wurde den Ungläubigen die Brust eng wegen dessen, was die Gesandten gesagt hatten, und sie sagten zu ihnen: Wir werden euch aus unserem Land vertreiben, bis ihr zu unserer Religion zurückkehrt; da gab Allah Seinen Gesandten ein, dass Er die Leugner vernichten werde, die Ihn und Seine Gesandten verleugnet haben.",
+   "backSentences": [
+    "Then the breasts of the unbelievers became narrow because of what the messengers had said, and they said to them: We will drive you out of our land until you return to our religion; then Allah revealed to His messengers that He will destroy the deniers who denied Him and His messengers."
+   ],
+   "backTranslation": "Then the breasts of the unbelievers became narrow because of what the messengers had said, and they said to them: We will drive you out of our land until you return to our religion; then Allah revealed to His messengers that He will destroy the deniers who denied Him and His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:14",
+   "ar": "ولنجعلن العاقبة الحسنة للرسل وأتباعهم بإسكانهم أرض الكافرين بعد إهلاكهم، ذلك الإهلاك للكفار، وإسكان المؤمنين أرضهم أمر مؤكد لمن خاف مقامه بين يديَّ يوم القيامة، وخشي وعيدي وعذابي.",
+   "sentences": [
+    "Und Wir werden den Gesandten und ihren Anhängern das schöne Ende bereiten, indem Wir sie das Land der Ungläubigen bewohnen lassen, nach ihrer Vernichtung; jene Vernichtung der Ungläubigen und das Wohnenlassen der Gläubigen in ihrem Land ist eine bestätigte Angelegenheit für den, der das Stehen vor Mir am Tag der Auferstehung fürchtet und Meine Drohung und Meine Strafe scheut."
+   ],
+   "text": "Und Wir werden den Gesandten und ihren Anhängern das schöne Ende bereiten, indem Wir sie das Land der Ungläubigen bewohnen lassen, nach ihrer Vernichtung; jene Vernichtung der Ungläubigen und das Wohnenlassen der Gläubigen in ihrem Land ist eine bestätigte Angelegenheit für den, der das Stehen vor Mir am Tag der Auferstehung fürchtet und Meine Drohung und Meine Strafe scheut.",
+   "backSentences": [
+    "And We will prepare for the messengers and their followers the beautiful end, by letting them dwell in the land of the unbelievers, after their destruction; that destruction of the unbelievers and the letting of the believers dwell in their land is a confirmed matter for the one who fears the standing before Me on the Day of Resurrection and shrinks from My threat and My punishment."
+   ],
+   "backTranslation": "And We will prepare for the messengers and their followers the beautiful end, by letting them dwell in the land of the unbelievers, after their destruction; that destruction of the unbelievers and the letting of the believers dwell in their land is a confirmed matter for the one who fears the standing before Me on the Day of Resurrection and shrinks from My threat and My punishment.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:15",
+   "ar": "ولجأ الرسل إلى ربهم وسألوه النصر على أعدائهم والحكم بينهم، فاستجاب لهم، وهلك كل متكبر لا يقبل الحق ولا يُذْعن له، ولا يقر بتوحيد الله وإخلاص العبادة له.",
+   "sentences": [
+    "Und die Gesandten suchten Zuflucht bei ihrem Herrn und baten Ihn um den Sieg über ihre Feinde und um das Urteil zwischen ihnen; da erhörte Er sie, und jeder Hochmütige ging zugrunde, der die Wahrheit nicht annimmt und sich ihr nicht fügt und den Tauhid Allahs und die Aufrichtigkeit der Anbetung für Ihn nicht anerkennt."
+   ],
+   "text": "Und die Gesandten suchten Zuflucht bei ihrem Herrn und baten Ihn um den Sieg über ihre Feinde und um das Urteil zwischen ihnen; da erhörte Er sie, und jeder Hochmütige ging zugrunde, der die Wahrheit nicht annimmt und sich ihr nicht fügt und den Tauhid Allahs und die Aufrichtigkeit der Anbetung für Ihn nicht anerkennt.",
+   "backSentences": [
+    "And the messengers took refuge with their Lord and asked Him for victory over their enemies and for judgement between them; then He answered them, and every arrogant one perished who does not accept the truth and does not submit to it and does not acknowledge the Tawhid of Allah and the sincerity of worship for Him."
+   ],
+   "backTranslation": "And the messengers took refuge with their Lord and asked Him for victory over their enemies and for judgement between them; then He answered them, and every arrogant one perished who does not accept the truth and does not submit to it and does not acknowledge the Tawhid of Allah and the sincerity of worship for Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:14:37",
    "ar": "ربنا إني أسكنت من ذريتي بوادٍ ليس فيه زرع ولا ماء بجوار بيتك المحرم، ربنا إنني فعلت ذلك بأمرك؛ لكي يؤدوا الصلاة بحدودها، فاجعل قلوب بعض خلقك تَنزع إليهم وتحنُّ، وارزقهم في هذا المكان من أنواع الثمار؛ لكي يشكروا لك على عظيم نعمك. فاستجاب الله دعاءه.",
    "sentences": [
