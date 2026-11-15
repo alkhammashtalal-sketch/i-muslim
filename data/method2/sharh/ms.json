@@ -3965,6 +3965,246 @@
    "reviewer": null
   },
   {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Hadis ini mengandungi penjelasan bahawa nama-nama Allah yang indah (al-asma' al-husna) antaranya 99 nama; sesiapa yang menghafalnya, beriman kepadanya dan beramal dengan maknanya dalam perkara yang tidak khusus bagi-Nya, Maha Suci Dia, maka baginya syurga, dan harus bersumpah dengan mana-mana satu daripadanya, dan sumpah itu sah dengannya, maka sumpah yang wajib kafarah apabila dilanggar ialah sumpah dengan Allah Taala, dan Ar-Rahman Ar-Rahim, atau dengan sifat daripada sifat-sifat-Nya Taala;",
+    "seperti Wajah Allah Taala, kebesaran-Nya, keagungan-Nya dan keperkasaan-Nya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadis ini mengandungi penjelasan bahawa nama-nama Allah yang indah (al-asma' al-husna) antaranya 99 nama; sesiapa yang menghafalnya, beriman kepadanya dan beramal dengan maknanya dalam perkara yang tidak khusus bagi-Nya, Maha Suci Dia, maka baginya syurga, dan harus bersumpah dengan mana-mana satu daripadanya, dan sumpah itu sah dengannya, maka sumpah yang wajib kafarah apabila dilanggar ialah sumpah dengan Allah Taala, dan Ar-Rahman Ar-Rahim, atau dengan sifat daripada sifat-sifat-Nya Taala; seperti Wajah Allah Taala, kebesaran-Nya, keagungan-Nya dan keperkasaan-Nya.",
+   "backSentences": [
+    "This hadith contains an explanation that among the beautiful names of Allah there are 99 names; whoever memorises them, believes in them and acts by their meaning in what is not exclusive to Him, glory be to Him, will have Paradise, and it is permissible to swear by any one of them, and the oath is valid by them, so the oath for which expiation is due when it is broken is the oath by Allah Taala, and Ar-Rahman Ar-Rahim, or by an attribute among His attributes, Taala;",
+    "such as the Face of Allah Taala, His greatness, His majesty and His might."
+   ],
+   "backTranslation": "This hadith contains an explanation that among the beautiful names of Allah there are 99 names; whoever memorises them, believes in them and acts by their meaning in what is not exclusive to Him, glory be to Him, will have Paradise, and it is permissible to swear by any one of them, and the oath is valid by them, so the oath for which expiation is due when it is broken is the oath by Allah Taala, and Ar-Rahman Ar-Rahim, or by an attribute among His attributes, Taala; such as the Face of Allah Taala, His greatness, His majesty and His might.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Sumpah dengan Allah Taala sah dengan nama-nama Allah yang indah, seperti Yang Maha Pengasih (ar-Rahman), Yang Maha Penyayang (ar-Rahim) dan Yang Maha Hidup (al-Hayy), dan selainnya dengan sepakat.",
+    "Hadis ini tidak menghadkan nama-nama-Nya Taala dengan sepakat, dan yang dimaksudkan hanyalah bahawa sembilan puluh sembilan nama ini, sesiapa yang menghafalnya masuk syurga.",
+    "Padanya terdapat kebesaran Allah Taala, kerana banyaknya nama menunjukkan kebesaran yang dinamakan.",
+    "Padanya terdapat galakan bersungguh-sungguh mencari nama-nama yang indah;",
+    "kerana ia tidak ditentukan.",
+    "Antara menghitung dan menghafal nama-nama yang indah (ihsa') ialah berdoa dengannya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Sumpah dengan Allah Taala sah dengan nama-nama Allah yang indah, seperti Yang Maha Pengasih (ar-Rahman), Yang Maha Penyayang (ar-Rahim) dan Yang Maha Hidup (al-Hayy), dan selainnya dengan sepakat.",
+    "Hadis ini tidak menghadkan nama-nama-Nya Taala dengan sepakat, dan yang dimaksudkan hanyalah bahawa sembilan puluh sembilan nama ini, sesiapa yang menghafalnya masuk syurga.",
+    "Padanya terdapat kebesaran Allah Taala, kerana banyaknya nama menunjukkan kebesaran yang dinamakan.",
+    "Padanya terdapat galakan bersungguh-sungguh mencari nama-nama yang indah; kerana ia tidak ditentukan.",
+    "Antara menghitung dan menghafal nama-nama yang indah (ihsa') ialah berdoa dengannya."
+   ],
+   "backSentences": [
+    "An oath by Allah Taala is valid with the beautiful names of Allah, such as the Most Gracious (ar-Rahman), the Most Merciful (ar-Rahim) and the Ever-Living (al-Hayy), and others, by agreement.",
+    "This hadith does not limit His names, Taala, by agreement, and what is meant is only that these ninety-nine names, whoever memorises them enters Paradise.",
+    "In it is the greatness of Allah Taala, because the multiplicity of names indicates the greatness of the one named.",
+    "In it is encouragement to strive to seek the beautiful names;",
+    "because they were left unspecified.",
+    "Among counting and memorising the beautiful names (ihsa') is supplicating with them."
+   ],
+   "backTranslation": "An oath by Allah Taala is valid with the beautiful names of Allah, such as the Most Gracious (ar-Rahman), the Most Merciful (ar-Rahim) and the Ever-Living (al-Hayy), and others, by agreement. This hadith does not limit His names, Taala, by agreement, and what is meant is only that these ninety-nine names, whoever memorises them enters Paradise. In it is the greatness of Allah Taala, because the multiplicity of names indicates the greatness of the one named. In it is encouragement to strive to seek the beautiful names; because they were left unspecified. Among counting and memorising the beautiful names (ihsa') is supplicating with them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.jannah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Abu Hurairah (semoga Allah meredhainya) berkata: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dengan keraguan daripada salah seorang perawi tentang apa yang dikatakan oleh Abu Hurairah: berniatlah berpuasa dan tetapkan niat itu dari malam, atau berpuasalah apabila masuk waktu puasa, iaitu dari fajar esok, apabila kamu melihat anak bulan Ramadan, dan berbukalah apabila kamu melihat anak bulan Syawal, maka jika penglihatan anak bulan tersembunyi daripada kamu kerana mendung atau seumpamanya, maka genapkanlah bulan Syaaban tiga puluh hari, maka hari syak, iaitu hari ketiga puluh Syaaban, tidak menjadi sebahagian daripada Ramadan kecuali dengan melihat anak bulan (rukyah).",
+    "Dan bukanlah yang dimaksudkan bahawa wajib setiap orang melihatnya, bahkan mencari anak bulan ialah fardu kifayah, maka apabila sabit berita bahawa ia telah dilihat, ia telah termasuk dalam hukum hadis ini, sebagaimana yang datang dalam hadis-hadis lain."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Hurairah (semoga Allah meredhainya) berkata: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dengan keraguan daripada salah seorang perawi tentang apa yang dikatakan oleh Abu Hurairah: berniatlah berpuasa dan tetapkan niat itu dari malam, atau berpuasalah apabila masuk waktu puasa, iaitu dari fajar esok, apabila kamu melihat anak bulan Ramadan, dan berbukalah apabila kamu melihat anak bulan Syawal, maka jika penglihatan anak bulan tersembunyi daripada kamu kerana mendung atau seumpamanya, maka genapkanlah bulan Syaaban tiga puluh hari, maka hari syak, iaitu hari ketiga puluh Syaaban, tidak menjadi sebahagian daripada Ramadan kecuali dengan melihat anak bulan (rukyah).\n\nDan bukanlah yang dimaksudkan bahawa wajib setiap orang melihatnya, bahkan mencari anak bulan ialah fardu kifayah, maka apabila sabit berita bahawa ia telah dilihat, ia telah termasuk dalam hukum hadis ini, sebagaimana yang datang dalam hadis-hadis lain.",
+   "backSentences": [
+    "Abu Hurairah (may Allah be pleased with him) said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt from one of the narrators about what Abu Hurairah said: intend the fast and settle that intention from the night, or fast when the time of fasting enters, which is from the dawn of the next day, when you see the crescent of Ramadan, and break the fast when you see the crescent of Shawwal, and if sighting the crescent is hidden from you because of clouds or the like, then complete the month of Shaaban as thirty days, so the day of doubt, which is the thirtieth of Shaaban, is not part of Ramadan except by sighting the crescent (rukyah).",
+    "And what is meant is not that it is obligatory for everyone to see it, rather looking for the crescent is a collective obligation (fard kifayah), so when the report is established that it was seen, it has entered under the ruling of this hadith, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurairah (may Allah be pleased with him) said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt from one of the narrators about what Abu Hurairah said: intend the fast and settle that intention from the night, or fast when the time of fasting enters, which is from the dawn of the next day, when you see the crescent of Ramadan, and break the fast when you see the crescent of Shawwal, and if sighting the crescent is hidden from you because of clouds or the like, then complete the month of Shaaban as thirty days, so the day of doubt, which is the thirtieth of Shaaban, is not part of Ramadan except by sighting the crescent (rukyah). And what is meant is not that it is obligatory for everyone to see it, rather looking for the crescent is a collective obligation (fard kifayah), so when the report is established that it was seen, it has entered under the ruling of this hadith, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Masuk dan keluarnya bulan bergantung pada melihat anak bulan, maka jika ia tidak kelihatan, bulan itu digenapkan.",
+    "Puasa tidak diwajibkan, dan tidak sabit sesuatu hari sebagai sebahagian daripada Ramadan tanpa melihat anak bulan;",
+    "bukan dengan menganggar kedudukan anak bulan di bawah awan ketika mendung, dan bukan dengan merujuk kepada hisab falak.",
+    "Ketelitian para perawi hadis."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Masuk dan keluarnya bulan bergantung pada melihat anak bulan, maka jika ia tidak kelihatan, bulan itu digenapkan.",
+    "Puasa tidak diwajibkan, dan tidak sabit sesuatu hari sebagai sebahagian daripada Ramadan tanpa melihat anak bulan; bukan dengan menganggar kedudukan anak bulan di bawah awan ketika mendung, dan bukan dengan merujuk kepada hisab falak.",
+    "Ketelitian para perawi hadis."
+   ],
+   "backSentences": [
+    "The entering and leaving of the month depend on sighting the crescent, so if it is not seen the month is completed.",
+    "Fasting is not obligatory, and a day is not established as part of Ramadan without sighting the crescent;",
+    "not by estimating the crescent under the clouds in overcast weather, and not by referring to astronomical calculation.",
+    "The precision of the narrators of the hadith."
+   ],
+   "backTranslation": "The entering and leaving of the month depend on sighting the crescent, so if it is not seen the month is completed. Fasting is not obligatory, and a day is not established as part of Ramadan without sighting the crescent; not by estimating the crescent under the clouds in overcast weather, and not by referring to astronomical calculation. The precision of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Sila bin Zufar, seorang tabiin (semoga Allah merahmatinya), meriwayatkan bahawa mereka berada bersama Ammar bin Yasir (semoga Allah meredhainya) pada hari ketiga puluh Syaaban, iaitu hari yang mungkin termasuk Ramadan dan mungkin termasuk Syaaban, sedang anak bulan tidak kelihatan, maka ia ialah Syaaban, lalu dibawa daging kambing, maka sebahagian orang yang hadir menjauh dan tidak makan kerana mereka berpuasa pada hari itu, maka «فقال عمار: من صام هذا اليوم فقد عصى» Nabi ﷺ;",
+    "kerana baginda ﷺ melarang berpuasa pada hari ini, maka jadilah hari ini, jika anak bulan tidak kelihatan, termasuk Syaaban;",
+    "berdasarkan apa yang dikatakan Rasulullah ﷺ tentang menggenapkan bilangan, maka inilah hukumnya sama ada cuaca cerah dan mereka tidak melihat anak bulan, atau mendung dan tiada jalan untuk melihat anak bulan, maka mereka menggenapkan bilangan, dan sesiapa yang berpuasa pada hari itu sebagai langkah berjaga-jaga untuk Ramadan maka dia telah menderhaka kepada Abu al-Qasim ﷺ.",
+    "Adapun jika dia berpuasa pada hari itu kerana kebiasaan yang telah menjadi adatnya, seperti orang yang biasa berpuasa Isnin dan Khamis lalu bertepatan salah satunya, atau berpuasa sehari dan berbuka sehari lalu bertepatan dengan hari puasanya, maka ia tidak termasuk dalam larangan itu, kerana dikecualikan daripadanya sesiapa yang mempunyai kebiasaan, maka itu tidak menjejaskan puasa kebiasaan, dan yang dilarang hanyalah berpuasa sebagai langkah berjaga-jaga untuk Ramadan."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Sila bin Zufar, seorang tabiin (semoga Allah merahmatinya), meriwayatkan bahawa mereka berada bersama Ammar bin Yasir (semoga Allah meredhainya) pada hari ketiga puluh Syaaban, iaitu hari yang mungkin termasuk Ramadan dan mungkin termasuk Syaaban, sedang anak bulan tidak kelihatan, maka ia ialah Syaaban, lalu dibawa daging kambing, maka sebahagian orang yang hadir menjauh dan tidak makan kerana mereka berpuasa pada hari itu, maka «فقال عمار: من صام هذا اليوم فقد عصى» Nabi ﷺ; kerana baginda ﷺ melarang berpuasa pada hari ini, maka jadilah hari ini, jika anak bulan tidak kelihatan, termasuk Syaaban; berdasarkan apa yang dikatakan Rasulullah ﷺ tentang menggenapkan bilangan, maka inilah hukumnya sama ada cuaca cerah dan mereka tidak melihat anak bulan, atau mendung dan tiada jalan untuk melihat anak bulan, maka mereka menggenapkan bilangan, dan sesiapa yang berpuasa pada hari itu sebagai langkah berjaga-jaga untuk Ramadan maka dia telah menderhaka kepada Abu al-Qasim ﷺ.\n\nAdapun jika dia berpuasa pada hari itu kerana kebiasaan yang telah menjadi adatnya, seperti orang yang biasa berpuasa Isnin dan Khamis lalu bertepatan salah satunya, atau berpuasa sehari dan berbuka sehari lalu bertepatan dengan hari puasanya, maka ia tidak termasuk dalam larangan itu, kerana dikecualikan daripadanya sesiapa yang mempunyai kebiasaan, maka itu tidak menjejaskan puasa kebiasaan, dan yang dilarang hanyalah berpuasa sebagai langkah berjaga-jaga untuk Ramadan.",
+   "backSentences": [
+    "Sila bin Zufar, a tabi'i (may Allah have mercy on him), narrated that they were with Ammar bin Yasir (may Allah be pleased with him) on the thirtieth day of Shaaban, which is the day that may be part of Ramadan and may be part of Shaaban, while the crescent had not been seen, so it was Shaaban, and the meat of a sheep was brought, so some of those present kept away and did not eat because of their fasting that day, so «فقال عمار: من صام هذا اليوم فقد عصى» the Prophet ﷺ;",
+    "because he ﷺ forbade fasting on this day, so this day, if the crescent is not seen, is part of Shaaban;",
+    "based on what the Messenger of Allah ﷺ said about completing the count, so this is the ruling whether the weather is clear and they did not see the crescent, or it is overcast and there is no way to see the crescent, so they complete the count, and whoever fasts that day as a precaution for Ramadan has disobeyed Abu al-Qasim ﷺ.",
+    "As for when he fasts it because of a habit he had accustomed himself to, like one who is accustomed to fasting Monday and Thursday and one of them coincides, or fasting a day and breaking a day and it coincides with his fasting day, then it does not fall under that, because whoever has a habit is excepted from it, so that does not affect the habitual fast, and what is prohibited is only fasting as a precaution for Ramadan."
+   ],
+   "backTranslation": "Sila bin Zufar, a tabi'i (may Allah have mercy on him), narrated that they were with Ammar bin Yasir (may Allah be pleased with him) on the thirtieth day of Shaaban, which is the day that may be part of Ramadan and may be part of Shaaban, while the crescent had not been seen, so it was Shaaban, and the meat of a sheep was brought, so some of those present kept away and did not eat because of their fasting that day, so «فقال عمار: من صام هذا اليوم فقد عصى» the Prophet ﷺ; because he ﷺ forbade fasting on this day, so this day, if the crescent is not seen, is part of Shaaban; based on what the Messenger of Allah ﷺ said about completing the count, so this is the ruling whether the weather is clear and they did not see the crescent, or it is overcast and there is no way to see the crescent, so they complete the count, and whoever fasts that day as a precaution for Ramadan has disobeyed Abu al-Qasim ﷺ. As for when he fasts it because of a habit he had accustomed himself to, like one who is accustomed to fasting Monday and Thursday and one of them coincides, or fasting a day and breaking a day and it coincides with his fasting day, then it does not fall under that, because whoever has a habit is excepted from it, so that does not affect the habitual fast, and what is prohibited is only fasting as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Pengharaman berpuasa pada hari syak.",
+    "Harus berpuasa pada hari syak bagi orang yang puasanya bertepatan dengan kebiasaannya, dan bukan sebagai langkah berjaga-jaga untuk Ramadan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Pengharaman berpuasa pada hari syak.",
+    "Harus berpuasa pada hari syak bagi orang yang puasanya bertepatan dengan kebiasaannya, dan bukan sebagai langkah berjaga-jaga untuk Ramadan."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of doubt.",
+    "It is permissible to fast on the day of doubt for one whose fast coincides with his habit, and not as a precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of doubt. It is permissible to fast on the day of doubt for one whose fast coincides with his habit, and not as a precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65519:sharh",
    "hadith": "65519",
    "field": "sharh",
