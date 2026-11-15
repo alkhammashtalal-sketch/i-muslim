@@ -118,6 +118,161 @@
    "reviewer": null
   },
   {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Набий ﷺ жума куни рўза тутишдан қайтарди, магар унга ундан олдинги ёки кейинги кун рўзаси қўшилса ёки одатдаги рўза ичига тушса."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Набий ﷺ жума куни рўза тутишдан қайтарди, магар унга ундан олдинги ёки кейинги кун рўзаси қўшилса ёки одатдаги рўза ичига тушса.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on Friday, unless the fast of a day before or after it is joined to it, or it falls within a customary fast."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on Friday, unless the fast of a day before or after it is joined to it, or it falls within a customary fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Рўза тутишдан қайтариш, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "Ислом шариатининг ҳикмати: бунда икки ҳайит куни рўзаси билан жума куни ўртасида фарқ қилинган."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Рўза тутишдан қайтариш, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "Ислом шариатининг ҳикмати: бунда икки ҳайит куни рўзаси билан жума куни ўртасида фарқ қилинган."
+   ],
+   "backSentences": [
+    "The prohibition of fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "The wisdom of the Islamic legislation: in it a distinction was made between fasting on the two festival days and on Friday."
+   ],
+   "backTranslation": "The prohibition of fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده». The wisdom of the Islamic legislation: in it a distinction was made between fasting on the two festival days and on Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو",
+    "يوما بعده"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوما بعده",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:sharh",
+   "hadith": "4508",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم أنْ يصوم المسلم قبل رمضان بيوم أو يومين على نية الاحتياط لرمضان؛ لأنّ وجوبَ صيام رمضان عُلِّق برؤية الهلال، ولا حاجة للتكلُّف، إلا أحد كان يصوم صومًا اعتاد عليه كصوم يوم وفطر يوم، أو يوم الاثنين أو الخميس فصادفه فليصمْه؛ وليس ذلك من استقبال رمضان في شيء، ويلحق بذلك ما كان صيامًا واجبًا كالقضاء والنَّذْر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Набий ﷺ мусулмон Рамазондан олдин Рамазон учун эҳтиёт ниятида бир ёки икки кун рўза тутишидан қайтарди;",
+    "чунки Рамазон рўзасининг вожиблиги ҳилолни кўриш билан боғланган, ва ортиқча ташвишга ҳожат йўқ, магар бирор киши «كان يصوم صومًا» ўзи одат қилган, масалан бир кун рўза ва бир кун оғиз очиш, ёки душанба ёки пайшанба рўзаси бўлса ва у унга тўғри келса, «فليصمْه»;",
+    "бу эса Рамазонни кутиб олишдан ҳеч нарса эмас, ва бунга қазо ва назр каби вожиб рўза ҳам қўшилади."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Набий ﷺ мусулмон Рамазондан олдин Рамазон учун эҳтиёт ниятида бир ёки икки кун рўза тутишидан қайтарди; чунки Рамазон рўзасининг вожиблиги ҳилолни кўриш билан боғланган, ва ортиқча ташвишга ҳожат йўқ, магар бирор киши «كان يصوم صومًا» ўзи одат қилган, масалан бир кун рўза ва бир кун оғиз очиш, ёки душанба ёки пайшанба рўзаси бўлса ва у унга тўғри келса, «فليصمْه»; бу эса Рамазонни кутиб олишдан ҳеч нарса эмас, ва бунга қазо ва назр каби вожиб рўза ҳам қўшилади.",
+   "backSentences": [
+    "The Prophet ﷺ forbade the Muslim to fast a day or two days before Ramadan with the intention of caution for Ramadan;",
+    "because the obligation of fasting Ramadan is tied to seeing the crescent, and there is no need for strain, except someone «كان يصوم صومًا» that he was accustomed to, such as fasting one day and breaking the fast one day, or the Monday or Thursday fast, and it coincided with it, «فليصمْه»;",
+    "this is not at all welcoming Ramadan, and an obligatory fast such as making up a fast and a vow is joined to it."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade the Muslim to fast a day or two days before Ramadan with the intention of caution for Ramadan; because the obligation of fasting Ramadan is tied to seeing the crescent, and there is no need for strain, except someone «كان يصوم صومًا» that he was accustomed to, such as fasting one day and breaking the fast one day, or the Monday or Thursday fast, and it coincided with it, «فليصمْه»; this is not at all welcoming Ramadan, and an obligatory fast such as making up a fast and a vow is joined to it.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان يصوم صومًا",
+    "فليصمْه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يصوم صومًا",
+     "why": "sentence"
+    },
+    {
+     "ar": "فليصمْه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:benefits",
+   "hadith": "4508",
+   "field": "benefits",
+   "ar": [
+    "النهي عن التكلف، ووجوب المحافظة على العبادة كما شُرعت بدون زيادة أو نقص.",
+    "من حكمة ذلك -والله أعلم- تمييز فرائض العبادات من نوافلها، والاستعداد لرمضان بنشاط ورغبة، وليكون الصيام شعار ذلك الشهر الفاضل المميز به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Ортиқча ташвишдан қайтариш, ва ибодатни шариатда белгилангандек, зиёда ёки камсиз сақлаш вожиблиги.",
+    "Бунинг ҳикматидан — Аллоҳ билимлироқдир — ибодатларнинг фарзларини нафлларидан ажратиш, Рамазонга ғайрат ва рағбат билан тайёрланиш, ва рўза ўша фазилатли ойнинг ўзига хос шиори бўлиши учун."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ортиқча ташвишдан қайтариш, ва ибодатни шариатда белгилангандек, зиёда ёки камсиз сақлаш вожиблиги.",
+    "Бунинг ҳикматидан — Аллоҳ билимлироқдир — ибодатларнинг фарзларини нафлларидан ажратиш, Рамазонга ғайрат ва рағбат билан тайёрланиш, ва рўза ўша фазилатли ойнинг ўзига хос шиори бўлиши учун."
+   ],
+   "backSentences": [
+    "Forbidding unnecessary strain, and the obligation of keeping to worship as it was legislated, without addition or reduction.",
+    "Part of the wisdom of that — and Allah knows best — is distinguishing the obligatory acts of worship from the voluntary ones, preparing for Ramadan with energy and desire, and so that fasting is the distinctive emblem of that virtuous month."
+   ],
+   "backTranslation": "Forbidding unnecessary strain, and the obligation of keeping to worship as it was legislated, without addition or reduction. Part of the wisdom of that — and Allah knows best — is distinguishing the obligatory acts of worship from the voluntary ones, preparing for Ramadan with energy and desire, and so that fasting is the distinctive emblem of that virtuous month.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5908:sharh",
    "hadith": "5908",
    "field": "sharh",
@@ -203,6 +358,191 @@
     "Forbidding cutting off relations with one another without a reason that the Sharia allows."
    ],
    "backTranslation": "The recommendation of fasting on Monday and Thursday; because on them the deeds are presented. Forbidding cutting off relations with one another without a reason that the Sharia allows.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:sharh",
+   "hadith": "6213",
+   "field": "sharh",
+   "ar": "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله. وفي رواية: كان يصوم شعبان إلا قليلاً. الثاني تفسير للأول وبيان أن قولها: كله، أي: غالبه، وقيل: كان يصومه كله في وقت، ويصوم بعضه في سنة أخرى، وقيل: كان يصوم تارة من أوله، وتارة من آخره، وتارة بينهما، وما يخلي منه شيئاً بلا صيام لكن في سنين، فلهذا ينبغي للإنسان أن يكثر من الصيام في شهر شعبان أكثر من غيره؛ لأن النبي صلى الله عليه وسلم كان يصومه، والحكمة من ذلك أنه يكون بين يدي رمضان كالرواتب بين يدي الفريضة، وقيل: في تخصيص شعبان بكثرة الصوم لكونه ترفع فيه أعمال العباد، كما دلت عليه السنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "Иккинчиси биринчисига изоҳдир ва «قولها: كله» яъни: аксарияти эканини баён қилади. Айтилдики: у ҳаммасини бир вақтда рўза тутар, бошқа йили эса бир қисмини тутар эди, ва айтилдики: гоҳ бошидан, гоҳ охиридан, гоҳ ўртасидан рўза тутар эди, ва ундан бирон нарсани рўзасиз қолдирмас эди, лекин бир неча йилларда. Шунинг учун инсон Шаъбон ойида бошқа ойлардан кўпроқ рўза тутгани лозим;",
+    "чунки Набий ﷺ уни рўза тутар эди, ва бунинг ҳикмати шуки, у Рамазон олдида фарз олдидаги доимий суннат намозлар каби бўлади. Айтилдики: Шаъбонни кўп рўза билан хослаш у ойда бандаларнинг амаллари кўтарилгани сабабли, суннат бунга далолат қилгани каби."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» Иккинчиси биринчисига изоҳдир ва «قولها: كله» яъни: аксарияти эканини баён қилади. Айтилдики: у ҳаммасини бир вақтда рўза тутар, бошқа йили эса бир қисмини тутар эди, ва айтилдики: гоҳ бошидан, гоҳ охиридан, гоҳ ўртасидан рўза тутар эди, ва ундан бирон нарсани рўзасиз қолдирмас эди, лекин бир неча йилларда. Шунинг учун инсон Шаъбон ойида бошқа ойлардан кўпроқ рўза тутгани лозим; чунки Набий ﷺ уни рўза тутар эди, ва бунинг ҳикмати шуки, у Рамазон олдида фарз олдидаги доимий суннат намозлар каби бўлади. Айтилдики: Шаъбонни кўп рўза билан хослаш у ойда бандаларнинг амаллари кўтарилгани сабабли, суннат бунга далолат қилгани каби.",
+   "backSentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "The second is an explanation of the first and shows that «قولها: كله» means: most of it. It was said: he would fast all of it at one time and part of it in another year, and it was said: he would fast sometimes from its beginning, sometimes from its end, sometimes in between, and he would leave nothing of it without fasting, but over several years. Therefore it is fitting for a person to fast more in the month of Shaban than in other months;",
+    "because the Prophet ﷺ used to fast it, and the wisdom in that is that it is in front of Ramadan like the regular sunnah prayers in front of the obligatory prayer. It was said: singling out Shaban with much fasting is because in that month the deeds of the servants are raised, as the Sunnah indicates."
+   ],
+   "backTranslation": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» The second is an explanation of the first and shows that «قولها: كله» means: most of it. It was said: he would fast all of it at one time and part of it in another year, and it was said: he would fast sometimes from its beginning, sometimes from its end, sometimes in between, and he would leave nothing of it without fasting, but over several years. Therefore it is fitting for a person to fast more in the month of Shaban than in other months; because the Prophet ﷺ used to fast it, and the wisdom in that is that it is in front of Ramadan like the regular sunnah prayers in front of the obligatory prayer. It was said: singling out Shaban with much fasting is because in that month the deeds of the servants are raised, as the Sunnah indicates.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله",
+    "وفي رواية: كان يصوم شعبان إلا قليلاً",
+    "قولها: كله"
+   ],
+   "keptMore": [
+    {
+     "ar": "قولها: كله",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:benefits",
+   "hadith": "6213",
+   "field": "benefits",
+   "ar": [
+    "فضل صيام شعبان.",
+    "الحكمة في تفضيله أنه بمثابة الاستعداد لرمضان، وهو شهر ترفع فيه الأعمال إلى الله -تعالى-.",
+    "أنه لا يشرع صومه كله، وإنما الثابت عنه -عليه الصلاة والسلام- صوم أكثره كما هو مقتضى الروايات، وبه تفتي اللجنة الدائمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "Шаъбон рўзасининг фазилати.",
+    "Уни афзал қилишдаги ҳикмат шуки, у Рамазонга тайёргарлик ўрнидадир, ва у амаллар Аллоҳ таолога кўтариладиган ойдир.",
+    "Уни бутунлай рўза тутиш шариат қилинмаган, фақат у зот ﷺ дан собит бўлгани — унинг кўпини рўза тутишдир, ривоятларнинг тақозоси шу, ва Доимий қўмита ҳам шу билан фатво беради."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Шаъбон рўзасининг фазилати.",
+    "Уни афзал қилишдаги ҳикмат шуки, у Рамазонга тайёргарлик ўрнидадир, ва у амаллар Аллоҳ таолога кўтариладиган ойдир.",
+    "Уни бутунлай рўза тутиш шариат қилинмаган, фақат у зот ﷺ дан собит бўлгани — унинг кўпини рўза тутишдир, ривоятларнинг тақозоси шу, ва Доимий қўмита ҳам шу билан фатво беради."
+   ],
+   "backSentences": [
+    "The virtue of fasting Shaban.",
+    "The wisdom in preferring it is that it is in the place of preparation for Ramadan, and it is the month in which deeds are raised to Allah the Exalted.",
+    "Fasting all of it is not legislated; what is established from him ﷺ is only fasting most of it, as the narrations require, and the Permanent Committee also gives a fatwa by this."
+   ],
+   "backTranslation": "The virtue of fasting Shaban. The wisdom in preferring it is that it is in the place of preparation for Ramadan, and it is the month in which deeds are raised to Allah the Exalted. Fasting all of it is not legislated; what is established from him ﷺ is only fasting most of it, as the narrations require, and the Permanent Committee also gives a fatwa by this.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:sharh",
+   "hadith": "6217",
+   "field": "sharh",
+   "ar": "لئن بقيت\"، أي: لئن عشت، \"إلى قابل\"، أي عشت إلى المحرم الآتي، \"لأصومن\"، اليوم \"التاسع\" مع عاشوراء؛ مخالفة لليهود، فلم يأت المحرم القابل حتى مات، فيسن صومه وإن لم يصمه -عليه الصلاة والسلام-؛ لأن ما عزم عليه فهو سنة، والسبب في صوم التاسع مع العاشر أن لا يتشبه باليهود في إفراد العاشر، وقيل: للاحتياط في تحصيل عاشوراء، والأول أولى فقد جاء النص في ذلك، والله أعلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "«لئن بقيت» яъни: агар яшасам, «إلى قابل» яъни: келаси Муҳаррамгача яшасам, «لأصومن» кунини «التاسع» Ошуро билан бирга;",
+    "яҳудийларга хилоф бўлиш учун. Келаси Муҳаррам келгунича у зот вафот этди, шунинг учун уни рўза тутиш суннатдир, гарчи у зот ﷺ уни тутмаган бўлса ҳам;",
+    "чунки у зот қасд қилган нарса суннатдир, ва тўққизинчини ўнинчи билан бирга рўза тутишнинг сабаби — ўнинчини ёлғиз тутиш билан яҳудийларга ўхшамаслик. Ва айтилдики: Ошурога эришишда эҳтиёт учун. Биринчиси афзалроқ, чунки бунда матн келган, ва Аллоҳ билувчироқдир."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«لئن بقيت» яъни: агар яшасам, «إلى قابل» яъни: келаси Муҳаррамгача яшасам, «لأصومن» кунини «التاسع» Ошуро билан бирга; яҳудийларга хилоф бўлиш учун. Келаси Муҳаррам келгунича у зот вафот этди, шунинг учун уни рўза тутиш суннатдир, гарчи у зот ﷺ уни тутмаган бўлса ҳам; чунки у зот қасд қилган нарса суннатдир, ва тўққизинчини ўнинчи билан бирга рўза тутишнинг сабаби — ўнинчини ёлғиз тутиш билан яҳудийларга ўхшамаслик. Ва айтилдики: Ошурога эришишда эҳтиёт учун. Биринчиси афзалроқ, чунки бунда матн келган, ва Аллоҳ билувчироқдир.",
+   "backSentences": [
+    "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» together with Ashura;",
+    "in opposition to the Jews. The coming Muharram did not come until he died, so fasting it is a sunnah, even if he ﷺ did not fast it;",
+    "because what he resolved upon is a sunnah, and the reason for fasting the ninth together with the tenth is not to resemble the Jews by fasting the tenth alone. And it was said: for caution in reaching Ashura. The first is preferable, because a text has come about it, and Allah knows best."
+   ],
+   "backTranslation": "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» together with Ashura; in opposition to the Jews. The coming Muharram did not come until he died, so fasting it is a sunnah, even if he ﷺ did not fast it; because what he resolved upon is a sunnah, and the reason for fasting the ninth together with the tenth is not to resemble the Jews by fasting the tenth alone. And it was said: for caution in reaching Ashura. The first is preferable, because a text has come about it, and Allah knows best.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن بقيت",
+    "إلى قابل",
+    "لأصومن",
+    "التاسع"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "أي عشت إلى المحرم الآتي",
+     "kind": "phrase",
+     "why": "تفسير الشارح لقوله «إلى قابل»، وهو كلامه لا لفظ حديث"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لئن بقيت",
+     "why": "citation"
+    },
+    {
+     "ar": "إلى قابل",
+     "why": "citation"
+    },
+    {
+     "ar": "لأصومن",
+     "why": "citation"
+    },
+    {
+     "ar": "التاسع",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:benefits",
+   "hadith": "6217",
+   "field": "benefits",
+   "ar": [
+    "ندب صيام يوم التاسع والعاشر من شهر المحرم.",
+    "يشرع مخالفة أهل الكتاب من اليهود والنصارى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "Муҳаррам ойининг тўққизинчи ва ўнинчи кунини рўза тутишнинг мандублиги.",
+    "Аҳли китобга — яҳудий ва насронийларга хилоф қилиш шариат қилингандир."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Муҳаррам ойининг тўққизинчи ва ўнинчи кунини рўза тутишнинг мандублиги.",
+    "Аҳли китобга — яҳудий ва насронийларга хилоф қилиш шариат қилингандир."
+   ],
+   "backSentences": [
+    "The recommendation of fasting the ninth and tenth day of the month of Muharram.",
+    "Opposing the People of the Book, the Jews and the Christians, is legislated."
+   ],
+   "backTranslation": "The recommendation of fasting the ninth and tenth day of the month of Muharram. Opposing the People of the Book, the Jews and the Christians, is legislated.",
    "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",
