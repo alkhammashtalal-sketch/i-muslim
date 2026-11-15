@@ -6460,16 +6460,28 @@
    "id": "quran:10:80",
    "ar": "فلما جاء السحرة فرعون قال لهم موسى: ألقوا على الأرض ما معكم من حبالكم وعصيِّكم.",
    "sentences": [
-    "پھر جب جادوگر فرعون کے پاس آئے تو موسیٰ نے ان سے کہا: اپنی رسیوں اور لاٹھیوں میں سے جو کچھ تمہارے پاس ہے زمین پر ڈال دو۔"
+    "(فَلَمَّا جَاءَ السَّحَرَةُ) – فرعون کے پاس – (قَالَ لَهُم مُّوسَىٰ أَلْقُوا) – ڈال دو – اپنی رسیوں اور لاٹھیوں میں سے جو کچھ تمہارے پاس ہے، زمین پر۔"
    ],
-   "text": "پھر جب جادوگر فرعون کے پاس آئے تو موسیٰ نے ان سے کہا: اپنی رسیوں اور لاٹھیوں میں سے جو کچھ تمہارے پاس ہے زمین پر ڈال دو۔",
+   "text": "(فَلَمَّا جَاءَ السَّحَرَةُ) – فرعون کے پاس – (قَالَ لَهُم مُّوسَىٰ أَلْقُوا) – ڈال دو – اپنی رسیوں اور لاٹھیوں میں سے جو کچھ تمہارے پاس ہے، زمین پر۔",
    "backSentences": [
-    "Then when the sorcerers came to Pharaoh, Musa said to them: Throw on the ground what you have of your ropes and staffs."
+    "(fa-lamma ja'a s-saharatu) – to Pharaoh – (qala lahum musa alqu) – throw – what you have of your ropes and staffs, on the ground."
    ],
-   "backTranslation": "Then when the sorcerers came to Pharaoh, Musa said to them: Throw on the ground what you have of your ropes and staffs.",
+   "backTranslation": "(fa-lamma ja'a s-saharatu) – to Pharaoh – (qala lahum musa alqu) – throw – what you have of your ropes and staffs, on the ground.",
    "glossaryTerms": [
-    "m.firawn",
-    "m.musa"
+    "m.firawn"
+   ],
+   "termExceptions": {
+    "m.musa": "inside the ayah words kept in the ayah's Arabic (decision 62), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:80",
+     "ar": "فلما جاء السحرة"
+    },
+    {
+     "ref": "10:80",
+     "ar": "قال لهم موسى: ألقوا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -14145,20 +14157,30 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "موسیٰ نے کہا: میرے رب، مجھے ڈر ہے کہ وہ رسالت کے معاملے میں مجھے جھٹلائیں گے، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
+    "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
     "تاکہ وہ میری مدد کریں۔",
     "اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔"
    ],
-   "text": "موسیٰ نے کہا: میرے رب، مجھے ڈر ہے کہ وہ رسالت کے معاملے میں مجھے جھٹلائیں گے، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
+   "text": "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
    "backSentences": [
-    "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
     "that he may help me.",
     "And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him."
    ],
-   "backTranslation": "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
+   "backTranslation": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -19004,19 +19026,29 @@
    "id": "quran:37:88",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "پس ابراہیم نے ستاروں میں ایک نظر ڈالی، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔",
+    "(فَنَظَرَ) – ابراہیم – (نَظْرَةً فِي النُّجُومِ)، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔",
     "اور یہ ان کی طرف سے ایک اشارے والی بات تھی۔",
     "تو انہوں نے انہیں اپنی پیٹھ کے پیچھے چھوڑ دیا۔"
    ],
-   "text": "پس ابراہیم نے ستاروں میں ایک نظر ڈالی، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔ اور یہ ان کی طرف سے ایک اشارے والی بات تھی۔ تو انہوں نے انہیں اپنی پیٹھ کے پیچھے چھوڑ دیا۔",
+   "text": "(فَنَظَرَ) – ابراہیم – (نَظْرَةً فِي النُّجُومِ)، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔ اور یہ ان کی طرف سے ایک اشارے والی بات تھی۔ تو انہوں نے انہیں اپنی پیٹھ کے پیچھے چھوڑ دیا۔",
    "backSentences": [
-    "So Ibrahim cast a glance at the stars, thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi), thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick.",
     "And this was an allusive remark from him.",
     "So they left him behind their backs."
    ],
-   "backTranslation": "So Ibrahim cast a glance at the stars, thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick. And this was an allusive remark from him. So they left him behind their backs.",
+   "backTranslation": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi), thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick. And this was an allusive remark from him. So they left him behind their backs.",
    "glossaryTerms": [
     "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:88",
+     "ar": "فنظر"
+    },
+    {
+     "ref": "37:88",
+     "ar": "نظرة في النجوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -19027,19 +19059,29 @@
    "id": "quran:37:90",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "پس ابراہیم نے ستاروں میں ایک نظر ڈالی، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔",
+    "(فَنَظَرَ) – ابراہیم – (نَظْرَةً فِي النُّجُومِ)، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔",
     "اور یہ ان کی طرف سے ایک اشارے والی بات تھی۔",
     "تو انہوں نے انہیں اپنی پیٹھ کے پیچھے چھوڑ دیا۔"
    ],
-   "text": "پس ابراہیم نے ستاروں میں ایک نظر ڈالی، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔ اور یہ ان کی طرف سے ایک اشارے والی بات تھی۔ تو انہوں نے انہیں اپنی پیٹھ کے پیچھے چھوڑ دیا۔",
+   "text": "(فَنَظَرَ) – ابراہیم – (نَظْرَةً فِي النُّجُومِ)، یہ سوچتے ہوئے کہ ان کے ساتھ ان کی عیدوں میں جانے سے کیا عذر پیش کریں، تو ان سے کہا: میں بیمار ہوں۔ اور یہ ان کی طرف سے ایک اشارے والی بات تھی۔ تو انہوں نے انہیں اپنی پیٹھ کے پیچھے چھوڑ دیا۔",
    "backSentences": [
-    "So Ibrahim cast a glance at the stars, thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi), thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick.",
     "And this was an allusive remark from him.",
     "So they left him behind their backs."
    ],
-   "backTranslation": "So Ibrahim cast a glance at the stars, thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick. And this was an allusive remark from him. So they left him behind their backs.",
+   "backTranslation": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi), thinking what excuse to give for not going out with them to their festivals, and said to them: I am sick. And this was an allusive remark from him. So they left him behind their backs.",
    "glossaryTerms": [
     "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:88",
+     "ar": "فنظر"
+    },
+    {
+     "ref": "37:88",
+     "ar": "نظرة في النجوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",

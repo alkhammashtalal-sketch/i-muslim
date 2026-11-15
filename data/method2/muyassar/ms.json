@@ -2721,16 +2721,28 @@
    "id": "quran:7:19",
    "ar": "ويا آدم اسكن أنت وزوجك حواء الجنة، فكُلا من ثمارها حيث شئتما، ولا تأكلا من ثمرة شجرة (عَيَّنها لهما)، فإن فعلتما ذلك كنتما من الظالمين المتجاوزين حدود الله.",
    "sentences": [
-    "Wahai Adam, tinggallah engkau dan isteri engkau Hawa di dalam syurga, maka makanlah daripada buah-buahnya di mana sahaja kamu berdua suka, dan janganlah kamu berdua makan daripada buah sebatang pokok (yang telah Dia tentukan bagi mereka berdua), maka jika kamu berdua melakukan yang demikian nescaya kamu berdua termasuk dalam kalangan orang-orang yang zalim lagi melampaui had-had Allah."
+    "(wa-ya adamu uskun anta wa-zawjuka) – Hawa – (l-jannata fa-kula min) – makanlah daripada – buah-buahnya di mana sahaja kamu berdua suka, dan janganlah kamu berdua makan daripada buah sebatang pokok (yang telah Dia tentukan bagi mereka berdua), maka jika kamu berdua melakukan yang demikian nescaya kamu berdua termasuk dalam kalangan orang-orang yang zalim lagi melampaui had-had Allah."
    ],
-   "text": "Wahai Adam, tinggallah engkau dan isteri engkau Hawa di dalam syurga, maka makanlah daripada buah-buahnya di mana sahaja kamu berdua suka, dan janganlah kamu berdua makan daripada buah sebatang pokok (yang telah Dia tentukan bagi mereka berdua), maka jika kamu berdua melakukan yang demikian nescaya kamu berdua termasuk dalam kalangan orang-orang yang zalim lagi melampaui had-had Allah.",
+   "text": "(wa-ya adamu uskun anta wa-zawjuka) – Hawa – (l-jannata fa-kula min) – makanlah daripada – buah-buahnya di mana sahaja kamu berdua suka, dan janganlah kamu berdua makan daripada buah sebatang pokok (yang telah Dia tentukan bagi mereka berdua), maka jika kamu berdua melakukan yang demikian nescaya kamu berdua termasuk dalam kalangan orang-orang yang zalim lagi melampaui had-had Allah.",
    "backSentences": [
-    "O Adam, dwell, you and your wife Hawwa, in Paradise, and eat of its fruits wherever you both wish, and do not eat of the fruit of a tree (which He specified for them both), for if you both do that you will be among the wrongdoers who transgress Allah's limits."
+    "(wa-ya adamu uskun anta wa-zawjuka) – Hawwa – (l-jannata fa-kula min) – eat of – its fruits wherever you both wish, and do not eat of the fruit of a tree (which He specified for them both), for if you both do that you will be among the wrongdoers who transgress Allah's limits."
    ],
-   "backTranslation": "O Adam, dwell, you and your wife Hawwa, in Paradise, and eat of its fruits wherever you both wish, and do not eat of the fruit of a tree (which He specified for them both), for if you both do that you will be among the wrongdoers who transgress Allah's limits.",
+   "backTranslation": "(wa-ya adamu uskun anta wa-zawjuka) – Hawwa – (l-jannata fa-kula min) – eat of – its fruits wherever you both wish, and do not eat of the fruit of a tree (which He specified for them both), for if you both do that you will be among the wrongdoers who transgress Allah's limits.",
    "glossaryTerms": [
-    "m.allah",
-    "m.jannah"
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.jannah": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:19",
+     "ar": "ويا آدم اسكن أنت وزوجك"
+    },
+    {
+     "ref": "7:19",
+     "ar": "الجنة، فكُلا من"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -7823,14 +7835,14 @@
    "ar": "يحشر الله ويخزي هؤلاء الذين كفروا بربهم، وأنفقوا أموالهم لمنع الناس عن الإيمان بالله والصد عن سبيله؛ ليميز الله تعالى الخبيث من الطيب، ويجعل الله المال الحرام الذي أُنفق للصدِّ عن دين الله بعضه فوق بعض متراكمًا متراكبًا، فيجعله في نار جهنم، هؤلاء الكفار هم الخاسرون في الدنيا والآخرة.",
    "sentences": [
     "Allah menghimpunkan dan menghinakan orang-orang yang kufur kepada Tuhan mereka ini, yang membelanjakan harta mereka untuk menghalang manusia daripada beriman kepada Allah dan menghalang daripada jalan-Nya;",
-    "supaya Allah Taala memisahkan yang buruk daripada yang baik, dan Allah menjadikan harta haram yang dibelanjakan untuk menghalang daripada agama Allah itu sebahagiannya di atas sebahagian yang lain bertindih-tindih lagi bertimbun, lalu menjadikannya dalam api Jahanam, orang-orang kafir ini merekalah orang-orang yang rugi di dunia dan akhirat."
+    "(li-yamiza llahu) – Yang Maha Tinggi – (l-khabitha mina t-tayyibi wa-yaj'ala) – Allah menjadikan – harta haram yang dibelanjakan untuk menghalang daripada agama Allah itu sebahagiannya di atas sebahagian yang lain bertindih-tindih lagi bertimbun, lalu menjadikannya dalam api Jahanam, orang-orang kafir ini merekalah orang-orang yang rugi di dunia dan akhirat."
    ],
-   "text": "Allah menghimpunkan dan menghinakan orang-orang yang kufur kepada Tuhan mereka ini, yang membelanjakan harta mereka untuk menghalang manusia daripada beriman kepada Allah dan menghalang daripada jalan-Nya; supaya Allah Taala memisahkan yang buruk daripada yang baik, dan Allah menjadikan harta haram yang dibelanjakan untuk menghalang daripada agama Allah itu sebahagiannya di atas sebahagian yang lain bertindih-tindih lagi bertimbun, lalu menjadikannya dalam api Jahanam, orang-orang kafir ini merekalah orang-orang yang rugi di dunia dan akhirat.",
+   "text": "Allah menghimpunkan dan menghinakan orang-orang yang kufur kepada Tuhan mereka ini, yang membelanjakan harta mereka untuk menghalang manusia daripada beriman kepada Allah dan menghalang daripada jalan-Nya; (li-yamiza llahu) – Yang Maha Tinggi – (l-khabitha mina t-tayyibi wa-yaj'ala) – Allah menjadikan – harta haram yang dibelanjakan untuk menghalang daripada agama Allah itu sebahagiannya di atas sebahagian yang lain bertindih-tindih lagi bertimbun, lalu menjadikannya dalam api Jahanam, orang-orang kafir ini merekalah orang-orang yang rugi di dunia dan akhirat.",
    "backSentences": [
     "Allah gathers and disgraces these who disbelieved in their Lord, who spent their wealth to prevent people from believing in Allah and to bar from His path;",
-    "so that Allah the Exalted may separate the bad from the good, and Allah makes the unlawful wealth that was spent to bar from the religion of Allah, some of it on top of some, piled and heaped, and puts it in the fire of Jahannam, these disbelievers are the losers in this world and the Hereafter."
+    "(li-yamiza llahu) – the Exalted – (l-khabitha mina t-tayyibi wa-yaj'ala) – Allah makes – the unlawful wealth that was spent to bar from the religion of Allah, some of it on top of some, piled and heaped, and puts it in the fire of Jahannam, these disbelievers are the losers in this world and the Hereafter."
    ],
-   "backTranslation": "Allah gathers and disgraces these who disbelieved in their Lord, who spent their wealth to prevent people from believing in Allah and to bar from His path; so that Allah the Exalted may separate the bad from the good, and Allah makes the unlawful wealth that was spent to bar from the religion of Allah, some of it on top of some, piled and heaped, and puts it in the fire of Jahannam, these disbelievers are the losers in this world and the Hereafter.",
+   "backTranslation": "Allah gathers and disgraces these who disbelieved in their Lord, who spent their wealth to prevent people from believing in Allah and to bar from His path; (li-yamiza llahu) – the Exalted – (l-khabitha mina t-tayyibi wa-yaj'ala) – Allah makes – the unlawful wealth that was spent to bar from the religion of Allah, some of it on top of some, piled and heaped, and puts it in the fire of Jahannam, these disbelievers are the losers in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -7839,6 +7851,16 @@
     "m.jahannam",
     "m.kuffar",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "8:37",
+     "ar": "ليميز الله"
+    },
+    {
+     "ref": "8:37",
+     "ar": "الخبيث من الطيب، ويجعل"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -9587,23 +9609,33 @@
    "id": "quran:9:37",
    "ar": "إن الذي كانت تفعله العرب في الجاهلية من تحريم أربعة أشهر من السنة عددًا لا تحديدًا بأسماء الأشهر التي حرَّمها الله، فيؤخرون بعضها أو يقدِّمونه ويجعلون مكانه من أشهر الحل ما أرادوا حسب حاجتهم للقتال، إن ذلك زيادة في الكفر، يضل الشيطان به الذين كفروا، يحلون الذي أخروا تحريمه من الأشهر الأربعة عامًا، ويحرمونه عاما؛ ليوافقوا عدد الشهور الأربعة، فيحلوا ما حرَّم الله منها. زَيَّن لهم الشيطان الأعمال السيئة. والله لا يوفق القوم الكافرين إلى الحق والصواب.",
    "sentences": [
-    "Sesungguhnya apa yang dilakukan oleh orang Arab pada zaman jahiliah daripada mengharamkan empat bulan dalam setahun menurut bilangan, bukan menurut penentuan nama-nama bulan yang Allah haramkan, lalu mereka melewatkan sebahagiannya atau mendahulukannya dan menjadikan di tempatnya daripada bulan-bulan halal apa yang mereka mahu mengikut keperluan mereka untuk berperang, sesungguhnya itu adalah tambahan dalam kekufuran, dengannya syaitan menyesatkan orang-orang yang kafir, mereka menghalalkan apa yang mereka lewatkan pengharamannya daripada empat bulan itu pada satu tahun, dan mengharamkannya pada tahun yang lain;",
+    "Sesungguhnya apa yang dilakukan oleh orang Arab pada zaman jahiliah daripada mengharamkan empat bulan dalam setahun menurut bilangan, bukan menurut penentuan nama-nama bulan yang Allah haramkan, lalu mereka melewatkan sebahagiannya atau mendahulukannya dan menjadikan di tempatnya daripada bulan-bulan halal apa yang mereka mahu mengikut keperluan mereka untuk berperang, sesungguhnya itu adalah (ziyadatun fi l-kufri yudallu) – syaitan – (bihi lladhina kafaru), mereka menghalalkan apa yang mereka lewatkan pengharamannya daripada empat bulan itu pada satu tahun, dan mengharamkannya pada tahun yang lain;",
     "supaya mereka menyamai bilangan empat bulan itu, lalu mereka menghalalkan apa yang Allah haramkan daripadanya.",
     "Syaitan memperindahkan kepada mereka amalan-amalan yang buruk.",
     "Dan Allah tidak memberi taufik kepada kaum kafir kepada kebenaran dan ketepatan."
    ],
-   "text": "Sesungguhnya apa yang dilakukan oleh orang Arab pada zaman jahiliah daripada mengharamkan empat bulan dalam setahun menurut bilangan, bukan menurut penentuan nama-nama bulan yang Allah haramkan, lalu mereka melewatkan sebahagiannya atau mendahulukannya dan menjadikan di tempatnya daripada bulan-bulan halal apa yang mereka mahu mengikut keperluan mereka untuk berperang, sesungguhnya itu adalah tambahan dalam kekufuran, dengannya syaitan menyesatkan orang-orang yang kafir, mereka menghalalkan apa yang mereka lewatkan pengharamannya daripada empat bulan itu pada satu tahun, dan mengharamkannya pada tahun yang lain; supaya mereka menyamai bilangan empat bulan itu, lalu mereka menghalalkan apa yang Allah haramkan daripadanya. Syaitan memperindahkan kepada mereka amalan-amalan yang buruk. Dan Allah tidak memberi taufik kepada kaum kafir kepada kebenaran dan ketepatan.",
+   "text": "Sesungguhnya apa yang dilakukan oleh orang Arab pada zaman jahiliah daripada mengharamkan empat bulan dalam setahun menurut bilangan, bukan menurut penentuan nama-nama bulan yang Allah haramkan, lalu mereka melewatkan sebahagiannya atau mendahulukannya dan menjadikan di tempatnya daripada bulan-bulan halal apa yang mereka mahu mengikut keperluan mereka untuk berperang, sesungguhnya itu adalah (ziyadatun fi l-kufri yudallu) – syaitan – (bihi lladhina kafaru), mereka menghalalkan apa yang mereka lewatkan pengharamannya daripada empat bulan itu pada satu tahun, dan mengharamkannya pada tahun yang lain; supaya mereka menyamai bilangan empat bulan itu, lalu mereka menghalalkan apa yang Allah haramkan daripadanya. Syaitan memperindahkan kepada mereka amalan-amalan yang buruk. Dan Allah tidak memberi taufik kepada kaum kafir kepada kebenaran dan ketepatan.",
    "backSentences": [
-    "Indeed what the Arabs used to do in the Jahiliyyah of forbidding four months of the year by number, not by specifying the names of the months that Allah forbade, so they delay some of them or advance it and put in its place of the lawful months whatever they wished according to their need to fight, indeed that is an increase in disbelief, by which Satan misleads those who disbelieved, they make lawful what they delayed forbidding of the four months in one year, and forbid it in another year;",
+    "Indeed what the Arabs used to do in the Jahiliyyah of forbidding four months of the year by number, not by specifying the names of the months that Allah forbade, so they delay some of them or advance it and put in its place of the lawful months whatever they wished according to their need to fight, indeed that is (ziyadatun fi l-kufri yudallu) – Satan – (bihi lladhina kafaru), they make lawful what they delayed forbidding of the four months in one year, and forbid it in another year;",
     "so that they match the number of the four months, and thus make lawful what Allah forbade of them.",
     "Satan made attractive to them the evil deeds.",
     "And Allah does not grant success to the disbelieving people to the truth and correctness."
    ],
-   "backTranslation": "Indeed what the Arabs used to do in the Jahiliyyah of forbidding four months of the year by number, not by specifying the names of the months that Allah forbade, so they delay some of them or advance it and put in its place of the lawful months whatever they wished according to their need to fight, indeed that is an increase in disbelief, by which Satan misleads those who disbelieved, they make lawful what they delayed forbidding of the four months in one year, and forbid it in another year; so that they match the number of the four months, and thus make lawful what Allah forbade of them. Satan made attractive to them the evil deeds. And Allah does not grant success to the disbelieving people to the truth and correctness.",
+   "backTranslation": "Indeed what the Arabs used to do in the Jahiliyyah of forbidding four months of the year by number, not by specifying the names of the months that Allah forbade, so they delay some of them or advance it and put in its place of the lawful months whatever they wished according to their need to fight, indeed that is (ziyadatun fi l-kufri yudallu) – Satan – (bihi lladhina kafaru), they make lawful what they delayed forbidding of the four months in one year, and forbid it in another year; so that they match the number of the four months, and thus make lawful what Allah forbade of them. Satan made attractive to them the evil deeds. And Allah does not grant success to the disbelieving people to the truth and correctness.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.shaytan"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:37",
+     "ar": "زيادة في الكفر، يضل"
+    },
+    {
+     "ref": "9:37",
+     "ar": "به الذين كفروا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -13696,16 +13728,26 @@
    "id": "quran:10:80",
    "ar": "فلما جاء السحرة فرعون قال لهم موسى: ألقوا على الأرض ما معكم من حبالكم وعصيِّكم.",
    "sentences": [
-    "Maka apabila ahli-ahli sihir datang kepada Firaun, Musa berkata kepada mereka: Campakkanlah ke atas tanah apa yang ada pada kamu daripada tali-tali dan tongkat-tongkat kamu."
+    "(fa-lamma ja'a s-saharatu) – Firaun – (qala lahum musa alqu) – campakkanlah – ke atas tanah apa yang ada pada kamu daripada tali-tali dan tongkat-tongkat kamu."
    ],
-   "text": "Maka apabila ahli-ahli sihir datang kepada Firaun, Musa berkata kepada mereka: Campakkanlah ke atas tanah apa yang ada pada kamu daripada tali-tali dan tongkat-tongkat kamu.",
+   "text": "(fa-lamma ja'a s-saharatu) – Firaun – (qala lahum musa alqu) – campakkanlah – ke atas tanah apa yang ada pada kamu daripada tali-tali dan tongkat-tongkat kamu.",
    "backSentences": [
-    "So when the sorcerers came to Firaun, Musa said to them: Throw on the ground what you have of your ropes and your staffs."
+    "(fa-lamma ja'a s-saharatu) – Firaun – (qala lahum musa alqu) – throw – on the ground what you have of your ropes and your staffs."
    ],
-   "backTranslation": "So when the sorcerers came to Firaun, Musa said to them: Throw on the ground what you have of your ropes and your staffs.",
+   "backTranslation": "(fa-lamma ja'a s-saharatu) – Firaun – (qala lahum musa alqu) – throw – on the ground what you have of your ropes and your staffs.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:80",
+     "ar": "فلما جاء السحرة"
+    },
+    {
+     "ref": "10:80",
+     "ar": "قال لهم موسى: ألقوا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -18499,20 +18541,31 @@
    "id": "quran:12:66",
    "ar": "قال لهم يعقوب: لن أتركه يذهب معكم حتى تتعهدوا وتحلفوا لي بالله أن تردوه إليَّ، إلا أن تُغْلبوا عليه فلا تستطيعوا تخليصه، فلما أعطَوْه عهد الله على ما طلب، قال يعقوب: الله على ما نقول وكيل، أي تكفينا شهادته علينا وحفظه لنا.",
    "sentences": [
-    "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, Yaakub berkata: Allah atas apa yang kita katakan adalah Wakil, iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami."
+    "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, (qala) – Yaakub – (allahu 'ala ma naqulu wakilun), iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami."
    ],
+   "text": "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, (qala) – Yaakub – (allahu 'ala ma naqulu wakilun), iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami.",
    "backSentences": [
-    "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, Yaqub said: Allah over what we say is Disposer of affairs, that is, His witness over us and His protection of us suffice us."
+    "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, (qala) – Yaqub – (allahu 'ala ma naqulu wakilun), that is, His witness over us and His protection of us suffice us."
+   ],
+   "backTranslation": "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, (qala) – Yaqub – (allahu 'ala ma naqulu wakilun), that is, His witness over us and His protection of us suffice us.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:66",
+     "ar": "قال",
+     "at": 2
+    },
+    {
+     "ref": "12:66",
+     "ar": "الله على ما نقول وكيل"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "text": "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, Yaakub berkata: Allah atas apa yang kita katakan adalah Wakil, iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami.",
-   "backTranslation": "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, Yaqub said: Allah over what we say is Disposer of affairs, that is, His witness over us and His protection of us suffice us.",
-   "glossaryTerms": [
-    "m.allah"
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:12:67",
@@ -19599,21 +19652,31 @@
    "id": "quran:13:8",
    "ar": "الله تعالى يعلم ما تحمل كلُّ أنثى في بطنها، أذكر هو أم أنثى؟ وشقي هو أم سعيد؟ ويعلم ما تنقصه الأرحام، فيسقط أو يولد قبل تسعة أشهر، وما يزيد حمله عليها. وكل شيء مقدَّر عند الله بمقدار من النقصان أو الزيادة لا يتجاوزه.",
    "sentences": [
-    "Allah Taala mengetahui apa yang dikandung oleh setiap betina dalam perutnya, adakah ia jantan atau betina?",
+    "(allahu) – Yang Maha Tinggi – (ya'lamu ma tahmilu kullu untha) – mengandung – dalam perutnya, adakah ia jantan atau betina?",
     "Dan adakah ia celaka atau bahagia?",
     "Dan Dia mengetahui apa yang dikurangkan oleh rahim, lalu ia gugur atau dilahirkan sebelum sembilan bulan, dan apa yang bertambah daripada kandungannya.",
     "Dan segala sesuatu ditentukan di sisi Allah dengan kadar daripada kekurangan atau penambahan yang tidak dilampauinya."
    ],
-   "text": "Allah Taala mengetahui apa yang dikandung oleh setiap betina dalam perutnya, adakah ia jantan atau betina? Dan adakah ia celaka atau bahagia? Dan Dia mengetahui apa yang dikurangkan oleh rahim, lalu ia gugur atau dilahirkan sebelum sembilan bulan, dan apa yang bertambah daripada kandungannya. Dan segala sesuatu ditentukan di sisi Allah dengan kadar daripada kekurangan atau penambahan yang tidak dilampauinya.",
+   "text": "(allahu) – Yang Maha Tinggi – (ya'lamu ma tahmilu kullu untha) – mengandung – dalam perutnya, adakah ia jantan atau betina? Dan adakah ia celaka atau bahagia? Dan Dia mengetahui apa yang dikurangkan oleh rahim, lalu ia gugur atau dilahirkan sebelum sembilan bulan, dan apa yang bertambah daripada kandungannya. Dan segala sesuatu ditentukan di sisi Allah dengan kadar daripada kekurangan atau penambahan yang tidak dilampauinya.",
    "backSentences": [
-    "Allah the Exalted knows what every female carries in her womb, is it male or female?",
+    "(allahu) – the Exalted – (ya'lamu ma tahmilu kullu untha) – carries – in her womb, is it male or female?",
     "And is it wretched or happy?",
     "And He knows what the wombs diminish, so it falls or is born before nine months, and what exceeds her pregnancy.",
     "And everything is determined with Allah by a measure of decrease or increase that it does not exceed."
    ],
-   "backTranslation": "Allah the Exalted knows what every female carries in her womb, is it male or female? And is it wretched or happy? And He knows what the wombs diminish, so it falls or is born before nine months, and what exceeds her pregnancy. And everything is determined with Allah by a measure of decrease or increase that it does not exceed.",
+   "backTranslation": "(allahu) – the Exalted – (ya'lamu ma tahmilu kullu untha) – carries – in her womb, is it male or female? And is it wretched or happy? And He knows what the wombs diminish, so it falls or is born before nine months, and what exceeds her pregnancy. And everything is determined with Allah by a measure of decrease or increase that it does not exceed.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "13:8",
+     "ar": "الله"
+    },
+    {
+     "ref": "13:8",
+     "ar": "يعلم ما تحمل كلُّ أنثى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -36141,15 +36204,25 @@
    "id": "quran:20:117",
    "ar": "فقلنا: يا آدم إن إبليس هذا عدو لك ولزوجتك، فاحذرا منه، ولا تطيعاه بمعصيتي، فيخرجكما من الجنة، فتشقى إذا أُخرجت منها.",
    "sentences": [
-    "Maka Kami berfirman: wahai Adam, sesungguhnya Iblis ini musuh bagi engkau dan bagi isteri engkau, maka berwaspadalah daripadanya, dan jangan mentaatinya dengan menderhakai-Ku, nanti dia mengeluarkan kamu berdua daripada syurga, lalu engkau menderita apabila engkau dikeluarkan daripadanya."
+    "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – musuh – dan bagi isteri engkau, maka berwaspadalah daripadanya, dan jangan mentaatinya dengan menderhakai-Ku, nanti dia mengeluarkan kamu berdua daripada syurga, lalu engkau menderita apabila engkau dikeluarkan daripadanya."
    ],
-   "text": "Maka Kami berfirman: wahai Adam, sesungguhnya Iblis ini musuh bagi engkau dan bagi isteri engkau, maka berwaspadalah daripadanya, dan jangan mentaatinya dengan menderhakai-Ku, nanti dia mengeluarkan kamu berdua daripada syurga, lalu engkau menderita apabila engkau dikeluarkan daripadanya.",
+   "text": "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – musuh – dan bagi isteri engkau, maka berwaspadalah daripadanya, dan jangan mentaatinya dengan menderhakai-Ku, nanti dia mengeluarkan kamu berdua daripada syurga, lalu engkau menderita apabila engkau dikeluarkan daripadanya.",
    "backSentences": [
-    "So We said: O Adam, this Iblis is an enemy to you and your wife, so beware of him, and do not obey him by disobeying Me, lest he drive you both out of Paradise, so you suffer when you are driven out of it."
+    "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – an enemy – and to your wife, so beware of him, and do not obey him by disobeying Me, lest he drive you both out of Paradise, so you suffer when you are driven out of it."
    ],
-   "backTranslation": "So We said: O Adam, this Iblis is an enemy to you and your wife, so beware of him, and do not obey him by disobeying Me, lest he drive you both out of Paradise, so you suffer when you are driven out of it.",
+   "backTranslation": "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – an enemy – and to your wife, so beware of him, and do not obey him by disobeying Me, lest he drive you both out of Paradise, so you suffer when you are driven out of it.",
    "glossaryTerms": [
     "m.jannah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "20:117",
+     "ar": "فقلنا: يا آدم إن"
+    },
+    {
+     "ref": "20:117",
+     "ar": "هذا عدو لك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -43910,19 +43983,29 @@
     "Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka wajib ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan wajib ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan.",
     "Dan tidak harus bagi kamu memaksa hamba-hamba perempuan kamu berzina kerana mahu wang, dan bagaimana itu boleh berlaku daripada kamu sedang mereka mahu memelihara kehormatan dan kamu enggan?",
     "Dan dalam ini terdapat celaan yang amat sangat terhadap perbuatan keji mereka.",
-    "Dan sesiapa yang memaksa mereka berzina maka sesungguhnya Allah Taala selepas paksaan terhadap mereka Maha Pengampun kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka."
+    "Dan sesiapa yang memaksa mereka berzina (fa-inna llaha) – Yang Maha Tinggi – (min ba'di ikrahihinna ghafurun) – Maha Pengampun – kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka."
    ],
-   "text": "Dan orang-orang yang tidak mampu berkahwin kerana kemiskinan mereka atau selainnya hendaklah mereka memelihara kehormatan daripada apa yang Allah haramkan sehingga Allah memberi mereka kekayaan daripada kurnia-Nya, dan memudahkan bagi mereka perkahwinan. Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka wajib ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan wajib ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan. Dan tidak harus bagi kamu memaksa hamba-hamba perempuan kamu berzina kerana mahu wang, dan bagaimana itu boleh berlaku daripada kamu sedang mereka mahu memelihara kehormatan dan kamu enggan? Dan dalam ini terdapat celaan yang amat sangat terhadap perbuatan keji mereka. Dan sesiapa yang memaksa mereka berzina maka sesungguhnya Allah Taala selepas paksaan terhadap mereka Maha Pengampun kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka.",
+   "text": "Dan orang-orang yang tidak mampu berkahwin kerana kemiskinan mereka atau selainnya hendaklah mereka memelihara kehormatan daripada apa yang Allah haramkan sehingga Allah memberi mereka kekayaan daripada kurnia-Nya, dan memudahkan bagi mereka perkahwinan. Dan orang-orang yang mahu membebaskan diri daripada status hamba lelaki dan perempuan dengan perjanjian pembebasan dengan tuan-tuan mereka atas sejumlah wang yang mereka bayar kepada mereka, maka wajib ke atas pemilik mereka membuat perjanjian dengan mereka atas itu jika mereka mengetahui kebaikan pada mereka: daripada kebijaksanaan, kemampuan mencari rezeki dan kesolehan dalam agama, dan wajib ke atas mereka memberi sesuatu daripada harta kepada mereka atau mengurangkan daripada mereka sebahagian apa yang diperjanjikan. Dan tidak harus bagi kamu memaksa hamba-hamba perempuan kamu berzina kerana mahu wang, dan bagaimana itu boleh berlaku daripada kamu sedang mereka mahu memelihara kehormatan dan kamu enggan? Dan dalam ini terdapat celaan yang amat sangat terhadap perbuatan keji mereka. Dan sesiapa yang memaksa mereka berzina (fa-inna llaha) – Yang Maha Tinggi – (min ba'di ikrahihinna ghafurun) – Maha Pengampun – kepada mereka, Maha Penyayang kepada mereka, dan dosa ke atas orang yang memaksa mereka.",
    "backSentences": [
     "Those who cannot marry because of poverty or otherwise should seek chastity from what Allah forbade until Allah enriches them from His bounty and eases marriage for them.",
     "And those who wish to free themselves from slavery by a contract of manumission with their masters for some money they pay, then their owners must contract with them on that if they know good in them: of sound judgement, ability to earn and righteousness in religion, and they must give them something of wealth or deduct from them part of what they contracted for.",
     "And it is not permissible for you to compel your slave girls to adultery seeking money; and how can that occur from you when they want chastity and you refuse it?",
     "And in this is utmost condemnation of their ugly deed.",
-    "And whoever compels them to adultery, Allah the Exalted, after their being compelled, is Forgiving to them, Merciful to them, and the sin is on the one who compelled them."
+    "And whoever compels them to adultery, (fa-inna llaha) – the Exalted – (min ba'di ikrahihinna ghafurun) – Forgiving – to them, Merciful to them, and the sin is on the one who compelled them."
    ],
-   "backTranslation": "Those who cannot marry because of poverty or otherwise should seek chastity from what Allah forbade until Allah enriches them from His bounty and eases marriage for them. And those who wish to free themselves from slavery by a contract of manumission with their masters for some money they pay, then their owners must contract with them on that if they know good in them: of sound judgement, ability to earn and righteousness in religion, and they must give them something of wealth or deduct from them part of what they contracted for. And it is not permissible for you to compel your slave girls to adultery seeking money; and how can that occur from you when they want chastity and you refuse it? And in this is utmost condemnation of their ugly deed. And whoever compels them to adultery, Allah the Exalted, after their being compelled, is Forgiving to them, Merciful to them, and the sin is on the one who compelled them.",
+   "backTranslation": "Those who cannot marry because of poverty or otherwise should seek chastity from what Allah forbade until Allah enriches them from His bounty and eases marriage for them. And those who wish to free themselves from slavery by a contract of manumission with their masters for some money they pay, then their owners must contract with them on that if they know good in them: of sound judgement, ability to earn and righteousness in religion, and they must give them something of wealth or deduct from them part of what they contracted for. And it is not permissible for you to compel your slave girls to adultery seeking money; and how can that occur from you when they want chastity and you refuse it? And in this is utmost condemnation of their ugly deed. And whoever compels them to adultery, (fa-inna llaha) – the Exalted – (min ba'di ikrahihinna ghafurun) – Forgiving – to them, Merciful to them, and the sin is on the one who compelled them.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:33",
+     "ar": "فإن الله"
+    },
+    {
+     "ref": "24:33",
+     "ar": "من بعد إكراههن غفور"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -44531,17 +44614,32 @@
    "id": "quran:24:59",
    "ar": "وإذا بلغ الأطفال منكم سن الاحتلام والتكليف بالأحكام الشرعية، فعليهم أن يستأذنوا إذا أرادوا الدخول في كل الأوقات كما يستأذن الكبار، وكما يبيِّن الله آداب الاستئذان يبيِّن الله تعالى لكم آياته. والله عليم بما يصلح عباده، حكيم في تشريعه.",
    "sentences": [
-    "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka wajib ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, Allah Taala menjelaskan kepada kamu ayat-ayat-Nya.",
-    "Dan Allah Maha Mengetahui apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya."
+    "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka wajib ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, (yubayyinu llahu) – Yang Maha Tinggi – (lakum ayatihi).",
+    "(wa-llahu 'alimun) – Maha Mengetahui – apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya."
    ],
-   "text": "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka wajib ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, Allah Taala menjelaskan kepada kamu ayat-ayat-Nya. Dan Allah Maha Mengetahui apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya.",
+   "text": "Dan apabila kanak-kanak daripada kamu mencapai umur baligh dan taklif dengan hukum-hukum syarak, maka wajib ke atas mereka meminta izin jika mereka mahu masuk pada semua waktu seperti orang dewasa meminta izin, dan sebagaimana Allah menjelaskan adab meminta izin, (yubayyinu llahu) – Yang Maha Tinggi – (lakum ayatihi). (wa-llahu 'alimun) – Maha Mengetahui – apa yang memperbaiki hamba-hamba-Nya, Maha Bijaksana dalam syariat-Nya.",
    "backSentences": [
-    "And when the children among you reach puberty and the charge of the legal rulings, it is obligatory upon them to ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, Allah the Exalted makes clear to you His verses.",
-    "And Allah is Knowing of what sets right His servants, Wise in His legislation."
+    "And when the children among you reach puberty and the charge of the legal rulings, it is obligatory upon them to ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, (yubayyinu llahu) – the Exalted – (lakum ayatihi).",
+    "(wa-llahu 'alimun) – Knowing – of what sets right His servants, Wise in His legislation."
    ],
-   "backTranslation": "And when the children among you reach puberty and the charge of the legal rulings, it is obligatory upon them to ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, Allah the Exalted makes clear to you His verses. And Allah is Knowing of what sets right His servants, Wise in His legislation.",
+   "backTranslation": "And when the children among you reach puberty and the charge of the legal rulings, it is obligatory upon them to ask permission if they wish to enter at all times as adults ask permission, and as Allah makes clear the manners of asking permission, (yubayyinu llahu) – the Exalted – (lakum ayatihi). (wa-llahu 'alimun) – Knowing – of what sets right His servants, Wise in His legislation.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:59",
+     "ar": "يبيِّن الله",
+     "at": 2
+    },
+    {
+     "ref": "24:59",
+     "ar": "لكم آياته"
+    },
+    {
+     "ref": "24:59",
+     "ar": "والله عليم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -46772,20 +46870,30 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "Musa berkata: Wahai Tuhanku, aku takut mereka akan mendustakan aku dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – aku takut mereka akan mendustakan aku – dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun;",
     "supaya dia membantuku.",
     "Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya."
    ],
-   "text": "Musa berkata: Wahai Tuhanku, aku takut mereka akan mendustakan aku dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun; supaya dia membantuku. Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya.",
+   "text": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – aku takut mereka akan mendustakan aku – dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun; supaya dia membantuku. Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya.",
    "backSentences": [
-    "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
     "that he may help me.",
     "And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him."
    ],
-   "backTranslation": "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
+   "backTranslation": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -46796,20 +46904,30 @@
    "id": "quran:26:13",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "Musa berkata: Wahai Tuhanku, aku takut mereka akan mendustakan aku dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – aku takut mereka akan mendustakan aku – dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun;",
     "supaya dia membantuku.",
     "Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya."
    ],
-   "text": "Musa berkata: Wahai Tuhanku, aku takut mereka akan mendustakan aku dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun; supaya dia membantuku. Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya.",
+   "text": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – aku takut mereka akan mendustakan aku – dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun; supaya dia membantuku. Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya.",
    "backSentences": [
-    "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
     "that he may help me.",
     "And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him."
    ],
-   "backTranslation": "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
+   "backTranslation": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -46820,20 +46938,30 @@
    "id": "quran:26:14",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "Musa berkata: Wahai Tuhanku, aku takut mereka akan mendustakan aku dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – aku takut mereka akan mendustakan aku – dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun;",
     "supaya dia membantuku.",
     "Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya."
    ],
-   "text": "Musa berkata: Wahai Tuhanku, aku takut mereka akan mendustakan aku dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun; supaya dia membantuku. Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya.",
+   "text": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – aku takut mereka akan mendustakan aku – dalam risalah, dan dadaku dipenuhi kesedihan kerana pendustaan mereka terhadapku, dan lidahku tidak lancar untuk berdakwah, maka utuslah Jibril dengan wahyu kepada saudaraku Harun; supaya dia membantuku. Dan mereka mempunyai suatu tuduhan ke atasku kerana membunuh seorang lelaki daripada mereka, iaitu orang Qibti, maka aku takut mereka akan membunuhku kerananya.",
    "backSentences": [
-    "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
+    "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
     "that he may help me.",
     "And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him."
    ],
-   "backTranslation": "Musa said: my Lord, I fear that they will deny me in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
+   "backTranslation": "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -47145,16 +47273,26 @@
    "id": "quran:26:28",
    "ar": "قال موسى: رب المشرق والمغرب وما بينهما وما يكون فيهما من نور وظلمة، وهذا يستوجب الإيمان به وحده إن كنتم من أهل العقل والتدبر!",
    "sentences": [
-    "Musa berkata: Tuhan timur dan barat dan apa yang di antara keduanya dan apa yang ada pada keduanya daripada cahaya dan kegelapan, dan ini mewajibkan beriman kepada-Nya sahaja jika kamu termasuk orang-orang yang berakal dan berfikir."
+    "(qala) – Musa – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – dan Tuhan – apa yang ada pada keduanya daripada cahaya dan kegelapan, dan ini mewajibkan beriman kepada-Nya sahaja jika kamu termasuk orang-orang yang berakal dan berfikir."
    ],
-   "text": "Musa berkata: Tuhan timur dan barat dan apa yang di antara keduanya dan apa yang ada pada keduanya daripada cahaya dan kegelapan, dan ini mewajibkan beriman kepada-Nya sahaja jika kamu termasuk orang-orang yang berakal dan berfikir.",
+   "text": "(qala) – Musa – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – dan Tuhan – apa yang ada pada keduanya daripada cahaya dan kegelapan, dan ini mewajibkan beriman kepada-Nya sahaja jika kamu termasuk orang-orang yang berakal dan berfikir.",
    "backSentences": [
-    "Musa said: the Lord of the east and the west and what is between them and what is in them of light and darkness, and this requires believing in Him alone if you are among people of reason and reflection."
+    "(qala) – Musa – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – and the Lord of – what is in them of light and darkness, and this requires believing in Him alone if you are among people of reason and reflection."
    ],
-   "backTranslation": "Musa said: the Lord of the east and the west and what is between them and what is in them of light and darkness, and this requires believing in Him alone if you are among people of reason and reflection.",
+   "backTranslation": "(qala) – Musa – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – and the Lord of – what is in them of light and darkness, and this requires believing in Him alone if you are among people of reason and reflection.",
    "glossaryTerms": [
     "m.iman",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:28",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:28",
+     "ar": "رب المشرق والمغرب وما بينهما"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -54854,20 +54992,30 @@
    "id": "quran:28:29",
    "ar": "فلما وفى نبي الله موسى -عليه السلام- صاحبه المدة عشر سنين، وهي أكمل المدتين، وسار بأهله إلى \"مصر\" أبصر من جانب الطور نارًا، قال موسى لأهله: تمهلوا وانتظروا إني أبصرت نارًا؛ لعلي آتيكم منها بنبأ، أو آتيكم بشعلة من النار لعلكم تستدفئون بها.",
    "sentences": [
-    "Maka apabila Nabi Allah Musa alaihissalam telah menunaikan kepada sahabatnya tempoh sepuluh tahun, iaitu yang paling sempurna daripada dua tempoh itu, dan berjalan bersama keluarganya ke Mesir, dia melihat dari sisi gunung Tur satu api, Musa berkata kepada keluarganya: Bertangguhlah dan tunggu, sesungguhnya aku melihat satu api;",
+    "Maka apabila Nabi Allah Musa alaihissalam telah menunaikan kepada sahabatnya tempoh sepuluh tahun, iaitu yang paling sempurna daripada dua tempoh itu, dan berjalan bersama keluarganya ke Mesir, dia melihat (min janibi t-turi naran qala) – Musa – (li-ahlihi): Bertangguhlah dan tunggu, sesungguhnya aku melihat satu api;",
     "mudah-mudahan aku membawa kepada kamu daripadanya satu berita, atau membawa kepada kamu sebatang api yang menyala daripada api itu supaya kamu berdiang dengannya."
    ],
-   "text": "Maka apabila Nabi Allah Musa alaihissalam telah menunaikan kepada sahabatnya tempoh sepuluh tahun, iaitu yang paling sempurna daripada dua tempoh itu, dan berjalan bersama keluarganya ke Mesir, dia melihat dari sisi gunung Tur satu api, Musa berkata kepada keluarganya: Bertangguhlah dan tunggu, sesungguhnya aku melihat satu api; mudah-mudahan aku membawa kepada kamu daripadanya satu berita, atau membawa kepada kamu sebatang api yang menyala daripada api itu supaya kamu berdiang dengannya.",
+   "text": "Maka apabila Nabi Allah Musa alaihissalam telah menunaikan kepada sahabatnya tempoh sepuluh tahun, iaitu yang paling sempurna daripada dua tempoh itu, dan berjalan bersama keluarganya ke Mesir, dia melihat (min janibi t-turi naran qala) – Musa – (li-ahlihi): Bertangguhlah dan tunggu, sesungguhnya aku melihat satu api; mudah-mudahan aku membawa kepada kamu daripadanya satu berita, atau membawa kepada kamu sebatang api yang menyala daripada api itu supaya kamu berdiang dengannya.",
    "backSentences": [
-    "So when the Prophet of Allah Musa, peace be upon him, had fulfilled for his companion the term of ten years, which is the most complete of the two terms, and travelled with his family to Egypt, he saw from the side of Mount Tur a fire, Musa said to his family: Wait and stay, indeed I have seen a fire;",
+    "So when the Prophet of Allah Musa, peace be upon him, had fulfilled for his companion the term of ten years, which is the most complete of the two terms, and travelled with his family to Egypt, he saw (min janibi t-turi naran qala) – Musa – (li-ahlihi): Wait and stay, indeed I have seen a fire;",
     "perhaps I will bring you from it some news, or bring you a burning brand from the fire so that you may warm yourselves by it."
    ],
-   "backTranslation": "So when the Prophet of Allah Musa, peace be upon him, had fulfilled for his companion the term of ten years, which is the most complete of the two terms, and travelled with his family to Egypt, he saw from the side of Mount Tur a fire, Musa said to his family: Wait and stay, indeed I have seen a fire; perhaps I will bring you from it some news, or bring you a burning brand from the fire so that you may warm yourselves by it.",
+   "backTranslation": "So when the Prophet of Allah Musa, peace be upon him, had fulfilled for his companion the term of ten years, which is the most complete of the two terms, and travelled with his family to Egypt, he saw (min janibi t-turi naran qala) – Musa – (li-ahlihi): Wait and stay, indeed I have seen a fire; perhaps I will bring you from it some news, or bring you a burning brand from the fire so that you may warm yourselves by it.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
     "m.musa",
     "m.nar"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "28:29",
+     "ar": "من جانب الطور نارًا، قال"
+    },
+    {
+     "ref": "28:29",
+     "ar": "لأهله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -68627,19 +68775,29 @@
    "id": "quran:37:88",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Maka Ibrahim memandang sekilas pada bintang-bintang sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit.",
     "Dan ini sindiran daripadanya.",
     "Maka mereka meninggalkannya di belakang mereka."
    ],
-   "text": "Maka Ibrahim memandang sekilas pada bintang-bintang sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit. Dan ini sindiran daripadanya. Maka mereka meninggalkannya di belakang mereka.",
+   "text": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit. Dan ini sindiran daripadanya. Maka mereka meninggalkannya di belakang mereka.",
    "backSentences": [
-    "So Ibrahim cast a glance at the stars, thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick.",
     "And this was an allusion from him.",
     "So they left him behind them."
    ],
-   "backTranslation": "So Ibrahim cast a glance at the stars, thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick. And this was an allusion from him. So they left him behind them.",
+   "backTranslation": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick. And this was an allusion from him. So they left him behind them.",
    "glossaryTerms": [
     "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:88",
+     "ar": "فنظر"
+    },
+    {
+     "ref": "37:88",
+     "ar": "نظرة في النجوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -68650,19 +68808,29 @@
    "id": "quran:37:89",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Maka Ibrahim memandang sekilas pada bintang-bintang sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit.",
     "Dan ini sindiran daripadanya.",
     "Maka mereka meninggalkannya di belakang mereka."
    ],
-   "text": "Maka Ibrahim memandang sekilas pada bintang-bintang sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit. Dan ini sindiran daripadanya. Maka mereka meninggalkannya di belakang mereka.",
+   "text": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit. Dan ini sindiran daripadanya. Maka mereka meninggalkannya di belakang mereka.",
    "backSentences": [
-    "So Ibrahim cast a glance at the stars, thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick.",
     "And this was an allusion from him.",
     "So they left him behind them."
    ],
-   "backTranslation": "So Ibrahim cast a glance at the stars, thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick. And this was an allusion from him. So they left him behind them.",
+   "backTranslation": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick. And this was an allusion from him. So they left him behind them.",
    "glossaryTerms": [
     "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:88",
+     "ar": "فنظر"
+    },
+    {
+     "ref": "37:88",
+     "ar": "نظرة في النجوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -68673,19 +68841,29 @@
    "id": "quran:37:90",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Maka Ibrahim memandang sekilas pada bintang-bintang sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit.",
     "Dan ini sindiran daripadanya.",
     "Maka mereka meninggalkannya di belakang mereka."
    ],
-   "text": "Maka Ibrahim memandang sekilas pada bintang-bintang sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit. Dan ini sindiran daripadanya. Maka mereka meninggalkannya di belakang mereka.",
+   "text": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – sambil berfikir tentang alasan yang akan diberikannya untuk tidak keluar bersama mereka ke perayaan mereka, lalu dia berkata kepada mereka: Sesungguhnya aku sakit. Dan ini sindiran daripadanya. Maka mereka meninggalkannya di belakang mereka.",
    "backSentences": [
-    "So Ibrahim cast a glance at the stars, thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick.",
+    "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick.",
     "And this was an allusion from him.",
     "So they left him behind them."
    ],
-   "backTranslation": "So Ibrahim cast a glance at the stars, thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick. And this was an allusion from him. So they left him behind them.",
+   "backTranslation": "(fa-nazara) – Ibrahim – (nazratan fi n-nujumi) – thinking of the excuse he would give for not going out with them to their festivals, and said to them: I am sick. And this was an allusion from him. So they left him behind them.",
    "glossaryTerms": [
     "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:88",
+     "ar": "فنظر"
+    },
+    {
+     "ref": "37:88",
+     "ar": "نظرة في النجوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -82104,19 +82282,29 @@
    "id": "quran:44:37",
    "ar": "أهؤلاء المشركون خير أم قوم تُبَّع الحِمْيَري والذين مِن قبلهم من الأمم الكافرة بربها؟ أهلكناهم لإجرامهم وكفرهم، ليس هؤلاء المشركون بخير مِن أولئكم فنصفح عنهم، ولا نهلكهم، وهم بالله كافرون.",
    "sentences": [
-    "Adakah orang-orang musyrik ini lebih baik atau kaum Tubba' al-Himyari dan umat-umat kafir sebelum mereka terhadap Tuhan mereka?",
+    "Adakah orang-orang musyrik ini (khayrun am qawmu tubba'in) – al-Himyari – (wa-lladhina min qablihim) – orang-orang – daripada umat-umat yang kafir terhadap Tuhan mereka?",
     "Kami membinasakan mereka kerana jenayah dan kekufuran mereka, orang-orang musyrik ini tidaklah lebih baik daripada mereka sehingga Kami memaafkan mereka dan tidak membinasakan mereka, sedangkan mereka kafir kepada Allah."
    ],
-   "text": "Adakah orang-orang musyrik ini lebih baik atau kaum Tubba' al-Himyari dan umat-umat kafir sebelum mereka terhadap Tuhan mereka? Kami membinasakan mereka kerana jenayah dan kekufuran mereka, orang-orang musyrik ini tidaklah lebih baik daripada mereka sehingga Kami memaafkan mereka dan tidak membinasakan mereka, sedangkan mereka kafir kepada Allah.",
+   "text": "Adakah orang-orang musyrik ini (khayrun am qawmu tubba'in) – al-Himyari – (wa-lladhina min qablihim) – orang-orang – daripada umat-umat yang kafir terhadap Tuhan mereka? Kami membinasakan mereka kerana jenayah dan kekufuran mereka, orang-orang musyrik ini tidaklah lebih baik daripada mereka sehingga Kami memaafkan mereka dan tidak membinasakan mereka, sedangkan mereka kafir kepada Allah.",
    "backSentences": [
-    "Are these polytheists better, or the people of Tubba' al-Himyari and the nations before them who disbelieved in their Lord?",
+    "Are these polytheists (khayrun am qawmu tubba'in) – al-Himyari – (wa-lladhina min qablihim) – those – of the nations that disbelieved in their Lord?",
     "We destroyed them for their crimes and their disbelief; these polytheists are not better than those so that We would pardon them and not destroy them, while they disbelieve in Allah."
    ],
-   "backTranslation": "Are these polytheists better, or the people of Tubba' al-Himyari and the nations before them who disbelieved in their Lord? We destroyed them for their crimes and their disbelief; these polytheists are not better than those so that We would pardon them and not destroy them, while they disbelieve in Allah.",
+   "backTranslation": "Are these polytheists (khayrun am qawmu tubba'in) – al-Himyari – (wa-lladhina min qablihim) – those – of the nations that disbelieved in their Lord? We destroyed them for their crimes and their disbelief; these polytheists are not better than those so that We would pardon them and not destroy them, while they disbelieve in Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "44:37",
+     "ar": "خير أم قوم تُبَّع"
+    },
+    {
+     "ref": "44:37",
+     "ar": "والذين مِن قبلهم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -83655,17 +83843,27 @@
    "id": "quran:46:9",
    "ar": "قل -أيها الرسول- لمشركي قومك: ما كنتُ أول رسل الله إلى خلقه، وما أدري ما يفعل الله بي ولا بكم في الدنيا، ما أتبع فيما آمركم به وفيما أفعله إلا وحي الله الذي يوحيه إليَّ، وما أنا إلا نذير بيِّن الإنذار.",
    "sentences": [
-    "Katakanlah, wahai Rasul, kepada orang-orang musyrik daripada kaummu: Aku bukanlah rasul Allah yang pertama kepada makhluk-Nya, dan aku tidak mengetahui apa yang akan dilakukan oleh Allah terhadapku dan terhadap kamu di dunia; aku tidak mengikut, dalam apa yang aku perintahkan kepada kamu dan apa yang aku lakukan, melainkan wahyu Allah yang diwahyukan-Nya kepadaku, dan aku tidak lain hanyalah pemberi peringatan yang nyata peringatannya."
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik daripada kaummu: Aku bukanlah rasul Allah yang pertama kepada makhluk-Nya, (wa-ma adri ma yuf'alu) – Allah – (bi wa-la bikum) – aku tidak tahu apa yang akan dilakukan – di dunia; aku tidak mengikut, dalam apa yang aku perintahkan kepada kamu dan apa yang aku lakukan, melainkan wahyu Allah yang diwahyukan-Nya kepadaku, dan aku tidak lain hanyalah pemberi peringatan yang nyata peringatannya."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik daripada kaummu: Aku bukanlah rasul Allah yang pertama kepada makhluk-Nya, dan aku tidak mengetahui apa yang akan dilakukan oleh Allah terhadapku dan terhadap kamu di dunia; aku tidak mengikut, dalam apa yang aku perintahkan kepada kamu dan apa yang aku lakukan, melainkan wahyu Allah yang diwahyukan-Nya kepadaku, dan aku tidak lain hanyalah pemberi peringatan yang nyata peringatannya.",
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik daripada kaummu: Aku bukanlah rasul Allah yang pertama kepada makhluk-Nya, (wa-ma adri ma yuf'alu) – Allah – (bi wa-la bikum) – aku tidak tahu apa yang akan dilakukan – di dunia; aku tidak mengikut, dalam apa yang aku perintahkan kepada kamu dan apa yang aku lakukan, melainkan wahyu Allah yang diwahyukan-Nya kepadaku, dan aku tidak lain hanyalah pemberi peringatan yang nyata peringatannya.",
    "backSentences": [
-    "Say, O Messenger, to the polytheists of your people: I was not the first of the messengers of Allah to His creation, and I do not know what Allah will do with me or with you in this world; I follow, in what I command you and in what I do, only the revelation of Allah which He reveals to me, and I am only a warner whose warning is clear."
+    "Say, O Messenger, to the polytheists of your people: I was not the first of the messengers of Allah to His creation, (wa-ma adri ma yuf'alu) – Allah – (bi wa-la bikum) – I do not know what will be done – in this world; I follow, in what I command you and in what I do, only the revelation of Allah which He reveals to me, and I am only a warner whose warning is clear."
    ],
-   "backTranslation": "Say, O Messenger, to the polytheists of your people: I was not the first of the messengers of Allah to His creation, and I do not know what Allah will do with me or with you in this world; I follow, in what I command you and in what I do, only the revelation of Allah which He reveals to me, and I am only a warner whose warning is clear.",
+   "backTranslation": "Say, O Messenger, to the polytheists of your people: I was not the first of the messengers of Allah to His creation, (wa-ma adri ma yuf'alu) – Allah – (bi wa-la bikum) – I do not know what will be done – in this world; I follow, in what I command you and in what I do, only the revelation of Allah which He reveals to me, and I am only a warner whose warning is clear.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "46:9",
+     "ar": "وما أدري ما يفعل"
+    },
+    {
+     "ref": "46:9",
+     "ar": "بي ولا بكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -85320,16 +85518,28 @@
    "id": "quran:48:5",
    "ar": "ليدخل الله المؤمنين والمؤمنات جنات تجري مِن تحت أشجارها وقصورها الأنهار، ماكثين فيها أبدًا، ويمحو عنهم سيِّئ ما عملوا، فلا يعاقبهم عليه، وكان ذلك الجزاء عند الله نجاة من كل غم، وظَفَرًا بكل مطلوب.",
    "sentences": [
-    "Supaya Allah memasukkan orang-orang mukmin lelaki dan perempuan ke dalam syurga-syurga yang mengalir sungai-sungai di bawah pohon-pohon dan istana-istananya, kekal di dalamnya selama-lamanya, dan menghapuskan daripada mereka keburukan apa yang mereka kerjakan, lalu Dia tidak menghukum mereka kerananya; dan balasan itu di sisi Allah ialah keselamatan daripada segala kesedihan dan kejayaan mencapai segala yang dicari."
+    "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – syurga-syurga yang di bawah pohon-pohon dan istana-istananya mengalir sungai-sungai – kekal di dalamnya selama-lamanya, dan supaya Dia menghapuskan daripada mereka keburukan apa yang mereka kerjakan, lalu Dia tidak menghukum mereka kerananya; dan balasan itu di sisi Allah ialah keselamatan daripada segala kesedihan dan kejayaan mencapai segala yang dicari."
    ],
-   "text": "Supaya Allah memasukkan orang-orang mukmin lelaki dan perempuan ke dalam syurga-syurga yang mengalir sungai-sungai di bawah pohon-pohon dan istana-istananya, kekal di dalamnya selama-lamanya, dan menghapuskan daripada mereka keburukan apa yang mereka kerjakan, lalu Dia tidak menghukum mereka kerananya; dan balasan itu di sisi Allah ialah keselamatan daripada segala kesedihan dan kejayaan mencapai segala yang dicari.",
+   "text": "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – syurga-syurga yang di bawah pohon-pohon dan istana-istananya mengalir sungai-sungai – kekal di dalamnya selama-lamanya, dan supaya Dia menghapuskan daripada mereka keburukan apa yang mereka kerjakan, lalu Dia tidak menghukum mereka kerananya; dan balasan itu di sisi Allah ialah keselamatan daripada segala kesedihan dan kejayaan mencapai segala yang dicari.",
    "backSentences": [
-    "So that Allah may admit the believing men and the believing women into gardens beneath whose trees and palaces rivers flow, abiding in them forever, and erase from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim."
+    "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – gardens beneath whose trees and palaces rivers flow – abiding in them forever, and so that He erases from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim."
    ],
-   "backTranslation": "So that Allah may admit the believing men and the believing women into gardens beneath whose trees and palaces rivers flow, abiding in them forever, and erase from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim.",
+   "backTranslation": "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – gardens beneath whose trees and palaces rivers flow – abiding in them forever, and so that He erases from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim.",
    "glossaryTerms": [
-    "m.allah",
-    "m.muminun"
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.muminun": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "48:5",
+     "ar": "ليدخل"
+    },
+    {
+     "ref": "48:5",
+     "ar": "المؤمنين والمؤمنات جنات تجري مِن"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -96990,20 +97200,34 @@
    "id": "quran:58:8",
    "ar": "ألم تر -أيها الرسول- إلى اليهود الذين نُهوا عن الحديث سرًّا بما يثير الشك في نفوس المؤمنين، ثم يرجعون إلى ما نُهوا عنه، ويتحدثون سرًّا بما هو إثم وعدوان ومخالفة لأمر الرسول؟ وإذا جاءك -أيها الرسول- هؤلاء اليهود لأمر من الأمور حيَّوك بغير التحية التي جعلها الله لك تحية، فقالوا: (السام عليك) أي: الموت لك، ويقولون فيما بينهم: هلا يعاقبنا الله بما نقول لمحمد إن كان رسولا حقًا، تكفيهم جهنم يدخلونها، ويقاسون حرها، فبئس المرجع هي.",
    "sentences": [
-    "Tidakkah engkau melihat, wahai Rasul, kepada orang-orang Yahudi yang telah dilarang daripada berbisik-bisik dengan apa yang menimbulkan keraguan dalam jiwa orang-orang yang beriman, kemudian mereka kembali kepada apa yang dilarang itu, dan berbisik-bisik dengan apa yang merupakan dosa, permusuhan dan penentangan terhadap perintah Rasul?",
+    "(alam tara) – wahai Rasul – (ila) – orang-orang Yahudi – (alladhina nuhu 'ani) – dilarang – berbisik-bisik dengan apa yang menimbulkan keraguan dalam jiwa orang-orang yang beriman, kemudian mereka kembali kepada apa yang dilarang itu, dan berbisik-bisik dengan apa yang merupakan dosa, permusuhan dan penentangan terhadap perintah Rasul?",
     "Dan apabila orang-orang Yahudi itu datang kepadamu, wahai Rasul, kerana sesuatu urusan, mereka memberi salam kepadamu dengan selain salam yang dijadikan Allah sebagai salam bagimu, lalu mereka berkata: (as-samu 'alaika), iaitu: kematian bagimu; dan mereka berkata sesama mereka: Mengapa Allah tidak menyeksa kita kerana apa yang kita katakan kepada Muhammad, jika dia benar-benar seorang rasul? Cukuplah bagi mereka Jahanam yang mereka akan masuki dan menanggung panasnya, maka seburuk-buruk tempat kembali ialah ia."
    ],
-   "text": "Tidakkah engkau melihat, wahai Rasul, kepada orang-orang Yahudi yang telah dilarang daripada berbisik-bisik dengan apa yang menimbulkan keraguan dalam jiwa orang-orang yang beriman, kemudian mereka kembali kepada apa yang dilarang itu, dan berbisik-bisik dengan apa yang merupakan dosa, permusuhan dan penentangan terhadap perintah Rasul? Dan apabila orang-orang Yahudi itu datang kepadamu, wahai Rasul, kerana sesuatu urusan, mereka memberi salam kepadamu dengan selain salam yang dijadikan Allah sebagai salam bagimu, lalu mereka berkata: (as-samu 'alaika), iaitu: kematian bagimu; dan mereka berkata sesama mereka: Mengapa Allah tidak menyeksa kita kerana apa yang kita katakan kepada Muhammad, jika dia benar-benar seorang rasul? Cukuplah bagi mereka Jahanam yang mereka akan masuki dan menanggung panasnya, maka seburuk-buruk tempat kembali ialah ia.",
+   "text": "(alam tara) – wahai Rasul – (ila) – orang-orang Yahudi – (alladhina nuhu 'ani) – dilarang – berbisik-bisik dengan apa yang menimbulkan keraguan dalam jiwa orang-orang yang beriman, kemudian mereka kembali kepada apa yang dilarang itu, dan berbisik-bisik dengan apa yang merupakan dosa, permusuhan dan penentangan terhadap perintah Rasul? Dan apabila orang-orang Yahudi itu datang kepadamu, wahai Rasul, kerana sesuatu urusan, mereka memberi salam kepadamu dengan selain salam yang dijadikan Allah sebagai salam bagimu, lalu mereka berkata: (as-samu 'alaika), iaitu: kematian bagimu; dan mereka berkata sesama mereka: Mengapa Allah tidak menyeksa kita kerana apa yang kita katakan kepada Muhammad, jika dia benar-benar seorang rasul? Cukuplah bagi mereka Jahanam yang mereka akan masuki dan menanggung panasnya, maka seburuk-buruk tempat kembali ialah ia.",
    "backSentences": [
-    "Have you not seen, O Messenger, the Jews who were forbidden from secret talk that stirs doubt in the souls of the believers, then they return to what they were forbidden and talk secretly of what is sin, aggression and disobedience to the command of the Messenger?",
+    "(alam tara) – O Messenger – (ila) – the Jews – (alladhina nuhu 'ani) – forbidden – secret talk that stirs doubt in the souls of the believers, then they return to what they were forbidden and talk secretly of what is sin, aggression and disobedience to the command of the Messenger?",
     "And when these Jews come to you, O Messenger, for some matter, they greet you with other than the greeting Allah made for you as a greeting, saying: (as-samu 'alaika), that is: death to you; and they say among themselves: Why does Allah not punish us for what we say to Muhammad, if he is truly a messenger? Hell is sufficient for them; they will enter it and suffer its heat; and evil is it as a destination."
    ],
-   "backTranslation": "Have you not seen, O Messenger, the Jews who were forbidden from secret talk that stirs doubt in the souls of the believers, then they return to what they were forbidden and talk secretly of what is sin, aggression and disobedience to the command of the Messenger? And when these Jews come to you, O Messenger, for some matter, they greet you with other than the greeting Allah made for you as a greeting, saying: (as-samu 'alaika), that is: death to you; and they say among themselves: Why does Allah not punish us for what we say to Muhammad, if he is truly a messenger? Hell is sufficient for them; they will enter it and suffer its heat; and evil is it as a destination.",
+   "backTranslation": "(alam tara) – O Messenger – (ila) – the Jews – (alladhina nuhu 'ani) – forbidden – secret talk that stirs doubt in the souls of the believers, then they return to what they were forbidden and talk secretly of what is sin, aggression and disobedience to the command of the Messenger? And when these Jews come to you, O Messenger, for some matter, they greet you with other than the greeting Allah made for you as a greeting, saying: (as-samu 'alaika), that is: death to you; and they say among themselves: Why does Allah not punish us for what we say to Muhammad, if he is truly a messenger? Hell is sufficient for them; they will enter it and suffer its heat; and evil is it as a destination.",
    "glossaryTerms": [
     "m.allah",
     "m.jahannam",
     "m.muminun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "58:8",
+     "ar": "ألم تر"
+    },
+    {
+     "ref": "58:8",
+     "ar": "إلى"
+    },
+    {
+     "ref": "58:8",
+     "ar": "الذين نُهوا عن"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -97814,33 +98038,41 @@
    "id": "quran:59:21",
    "ar": "لو أنزلنا هذا القرآن على جبل من الجبال، ففهم ما فيه مِن وعد ووعيد، لأبصَرْته على قوته وشدة صلابته وضخامته، خاضعًا ذليلا متشققًا من خشية الله تعالى. وتلك الأمثال نضربها، ونوضحها للناس؛ لعلهم يتفكرون في قدرة الله وعظمته. وفي الآية حث على تدبر القرآن، وتفهم معانيه، والعمل به.",
    "sentences": [
-    "(law anzalna hadha l-qur'ana 'ala jabalin) daripada gunung-ganang, lalu ia memahami apa yang terkandung di dalamnya berupa janji dan ancaman, nescaya engkau melihatnya, walaupun ia kuat, sangat keras dan besar, tunduk, hina lagi terbelah kerana takut kepada Allah Ta'ala.",
-    "Dan perumpamaan-perumpamaan itu Kami buat dan Kami jelaskan kepada manusia;",
+    "(law anzalna hadha l-qur'ana 'ala jabalin) daripada gunung-ganang, lalu ia memahami apa yang terkandung di dalamnya berupa janji dan ancaman, nescaya engkau melihatnya, walaupun ia kuat, sangat keras dan besar, tunduk, hina lagi terbelah (min khashyati llahi) Yang Maha Tinggi.",
+    "(wa-tilka l-amthalu nadribuha) dan Kami jelaskannya kepada manusia;",
     "supaya mereka memikirkan kekuasaan dan keagungan Allah.",
     "Dan dalam ayat ini terdapat galakan untuk merenungi al-Quran, memahami makna-maknanya dan beramal dengannya."
    ],
-   "text": "(law anzalna hadha l-qur'ana 'ala jabalin) daripada gunung-ganang, lalu ia memahami apa yang terkandung di dalamnya berupa janji dan ancaman, nescaya engkau melihatnya, walaupun ia kuat, sangat keras dan besar, tunduk, hina lagi terbelah kerana takut kepada Allah Ta'ala. Dan perumpamaan-perumpamaan itu Kami buat dan Kami jelaskan kepada manusia; supaya mereka memikirkan kekuasaan dan keagungan Allah. Dan dalam ayat ini terdapat galakan untuk merenungi al-Quran, memahami makna-maknanya dan beramal dengannya.",
+   "text": "(law anzalna hadha l-qur'ana 'ala jabalin) daripada gunung-ganang, lalu ia memahami apa yang terkandung di dalamnya berupa janji dan ancaman, nescaya engkau melihatnya, walaupun ia kuat, sangat keras dan besar, tunduk, hina lagi terbelah (min khashyati llahi) Yang Maha Tinggi. (wa-tilka l-amthalu nadribuha) dan Kami jelaskannya kepada manusia; supaya mereka memikirkan kekuasaan dan keagungan Allah. Dan dalam ayat ini terdapat galakan untuk merenungi al-Quran, memahami makna-maknanya dan beramal dengannya.",
    "backSentences": [
-    "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased, split apart from fear of Allah the Exalted.",
-    "And these parables We strike and make clear for people;",
+    "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased, split apart (min khashyati llahi) the Exalted.",
+    "(wa-tilka l-amthalu nadribuha) and We make it clear to people;",
     "so that they may reflect on the power and greatness of Allah.",
     "In the ayah is an urging to reflect on the Quran, understand its meanings and act by it."
    ],
-   "backTranslation": "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased, split apart from fear of Allah the Exalted. And these parables We strike and make clear for people; so that they may reflect on the power and greatness of Allah. In the ayah is an urging to reflect on the Quran, understand its meanings and act by it.",
+   "backTranslation": "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased, split apart (min khashyati llahi) the Exalted. (wa-tilka l-amthalu nadribuha) and We make it clear to people; so that they may reflect on the power and greatness of Allah. In the ayah is an urging to reflect on the Quran, understand its meanings and act by it.",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "59:21",
      "ar": "لو أنزلنا هذا القرآن على جبل"
+    },
+    {
+     "ref": "59:21",
+     "ar": "من خشية الله"
+    },
+    {
+     "ref": "59:21",
+     "ar": "وتلك الأمثال نضربها"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:60:1",
