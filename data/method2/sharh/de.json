@@ -562,6 +562,225 @@
    "reviewer": null
   },
   {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Abu Qilaba sagt: Malik ibn al-Huwairith, möge Allah mit ihm zufrieden sein, einer der Gefährten, kam zu uns in unsere Moschee und sagte: Ich bin zu euch gekommen, um mit euch ein Gebet zu verrichten, mit dem ich beabsichtigte, euch das Gebet des Propheten ﷺ auf praktische Weise zu lehren;",
+    "damit die Lehre in Form der Tat näher und in euren Köpfen bleibender ist,",
+    "Da sagte der Überlieferer von Abu Qilaba: Wie betete Malik ibn al-Huwairith, der euch das Gebet des Propheten ﷺ lehrte?",
+    "Da sagte er: Wie das Gebet unseres Schaichs Abu Yazid Amr ibn Salama al-Dscharmi, und er setzte sich kurz, wenn er den Kopf aus der Niederwerfung hob, um aufzustehen, bevor er sich aufrichtete."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Abu Qilaba sagt: Malik ibn al-Huwairith, möge Allah mit ihm zufrieden sein, einer der Gefährten, kam zu uns in unsere Moschee und sagte: Ich bin zu euch gekommen, um mit euch ein Gebet zu verrichten, mit dem ich beabsichtigte, euch das Gebet des Propheten ﷺ auf praktische Weise zu lehren; damit die Lehre in Form der Tat näher und in euren Köpfen bleibender ist,\n\nDa sagte der Überlieferer von Abu Qilaba: Wie betete Malik ibn al-Huwairith, der euch das Gebet des Propheten ﷺ lehrte?\n\nDa sagte er: Wie das Gebet unseres Schaichs Abu Yazid Amr ibn Salama al-Dscharmi, und er setzte sich kurz, wenn er den Kopf aus der Niederwerfung hob, um aufzustehen, bevor er sich aufrichtete.",
+   "backSentences": [
+    "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque and said: I have come to you to perform a prayer with you, with which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
+    "so that the teaching in the form of the deed is closer and lasts longer in your minds,",
+    "Then the narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray?",
+    "Then he said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he would sit briefly when he raised his head from the prostration, in order to stand up, before he rose upright."
+   ],
+   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque and said: I have come to you to perform a prayer with you, with which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching in the form of the deed is closer and lasts longer in your minds, Then the narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray? Then he said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he would sit briefly when he raised his head from the prostration, in order to stand up, before he rose upright.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Die Erlaubnis, einen Gottesdienst zu verrichten;",
+    "zum Zweck der Lehre mit der Absicht des Gottesdienstes, und dass dies keine Vermengung der Absichten (Taschrīk) im Werk ist, denn der ursprüngliche Beweggrund dieses Gebets ist der Wille zu lehren, und das ist eine Annäherung an Allah (Qurba), wie auch das Gebet eine Annäherung ist.",
+    "Die Erlaubnis, durch die Tat zu lehren;",
+    "damit es dem Lernenden besser im Gedächtnis bleibt.",
+    "Die Verwendung der nächstliegenden Wege, um das Wissen zum Verständnis der Menschen zu bringen.",
+    "Der Eifer der Gefährten, die Sunna zu verbreiten.",
+    "Die Empfehlung des Ruhesitzes (Dschalsat al-istirāḥa).",
+    "Dass der Ort des Ruhesitzes beim Aufstehen aus der Niederwerfung zum Stehen ist.",
+    "Dass ihr Zweck das Ausruhen ist;",
+    "wegen der Entfernung der Niederwerfung vom Stehen;",
+    "deshalb sind für sie weder Takbīr noch Gedenken vorgeschrieben."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Die Erlaubnis, einen Gottesdienst zu verrichten; zum Zweck der Lehre mit der Absicht des Gottesdienstes, und dass dies keine Vermengung der Absichten (Taschrīk) im Werk ist, denn der ursprüngliche Beweggrund dieses Gebets ist der Wille zu lehren, und das ist eine Annäherung an Allah (Qurba), wie auch das Gebet eine Annäherung ist.",
+    "Die Erlaubnis, durch die Tat zu lehren; damit es dem Lernenden besser im Gedächtnis bleibt.",
+    "Die Verwendung der nächstliegenden Wege, um das Wissen zum Verständnis der Menschen zu bringen.",
+    "Der Eifer der Gefährten, die Sunna zu verbreiten.",
+    "Die Empfehlung des Ruhesitzes (Dschalsat al-istirāḥa).",
+    "Dass der Ort des Ruhesitzes beim Aufstehen aus der Niederwerfung zum Stehen ist.",
+    "Dass ihr Zweck das Ausruhen ist; wegen der Entfernung der Niederwerfung vom Stehen; deshalb sind für sie weder Takbīr noch Gedenken vorgeschrieben."
+   ],
+   "backSentences": [
+    "The permission to perform an act of worship;",
+    "for the purpose of teaching with the intention of worship, and that this is not a mixing of intentions (tashrik) in the deed, for the original motive of this prayer is the will to teach, and that is a drawing near to Allah (qurba), just as the prayer is a drawing near.",
+    "The permission to teach by deed;",
+    "so that it stays better in the mind of the learner.",
+    "The use of the nearest ways to bring knowledge to the understanding of people.",
+    "The eagerness of the Companions to spread the Sunna.",
+    "The recommendation of the resting sit (jalsat al-istiraha).",
+    "That the place of the resting sit is when rising from the prostration to standing.",
+    "That its purpose is resting;",
+    "because of the distance of the prostration from standing;",
+    "therefore neither takbir nor remembrance is prescribed for it."
+   ],
+   "backTranslation": "The permission to perform an act of worship; for the purpose of teaching with the intention of worship, and that this is not a mixing of intentions (tashrik) in the deed, for the original motive of this prayer is the will to teach, and that is a drawing near to Allah (qurba), just as the prayer is a drawing near. The permission to teach by deed; so that it stays better in the mind of the learner. The use of the nearest ways to bring knowledge to the understanding of people. The eagerness of the Companions to spread the Sunna. The recommendation of the resting sit (jalsat al-istiraha). That the place of the resting sit is when rising from the prostration to standing. That its purpose is resting; because of the distance of the prostration from standing; therefore neither takbir nor remembrance is prescribed for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:sharh",
+   "hadith": "5446",
+   "field": "sharh",
+   "ar": "يقول أنس رضي الله عنه : \n\"حضرت الصلاة\" أي بينما كان الصحابة مع النبي صلى الله عليه وسلم بالمدينة حضرت صلاة العصر. \n\"فقام من كان قريباً من المسجد\" أي: فذهب الذين دارهم قريبة من ذلك المكان إلى الدار ليتوضؤوا منها.\n\"وبقي قوم\" أي: وبقي الذين دارهم بعيدة مع النبي صلى الله عليه وسلم .\n\"فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء\" أي: فأحضر إلى النبي صلى الله عليه وسلم إناء صغير من حجر فيه قليل من الماء، وجاء في بعض الروايات وصفه بالرحراح.\n\"فصغر المخضب أن يبسط كفه فيه\" أي فضاق ذلك الإِناء الصغير على كف رسول الله صلى الله عليه وسلم حين أراد أن يمدها في وسطه. \nقال أنس: \"فتوضأ القوم كلهم، قلنا كم كنتم؟ قال: ثمانين وزيادة\" أي: ثمانين فأكثر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Anas, möge Allah mit ihm zufrieden sein, sagt:",
+    "«حضرت الصلاة» das heißt: Als die Gefährten mit dem Propheten ﷺ in Medina waren, war die Zeit des Asr-Gebets gekommen.",
+    "«فقام من كان قريباً من المسجد» das heißt: Da gingen diejenigen, deren Haus nahe jenem Ort war, zum Haus, um dort die Gebetswaschung zu vollziehen.",
+    "«وبقي قوم» das heißt: Es blieben diejenigen, deren Haus weit entfernt war, beim Propheten ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» das heißt: Dem Propheten ﷺ wurde ein kleines Gefäß aus Stein mit wenig Wasser gebracht, und in manchen Überlieferungen wird es als „raḥrāḥ“ (breit und flach) beschrieben.",
+    "«فصغر المخضب أن يبسط كفه فيه» das heißt: Jenes kleine Gefäß wurde zu eng für die Hand des Gesandten Allahs ﷺ, als er sie in seiner Mitte ausstrecken wollte.",
+    "Anas sagte: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» das heißt: achtzig und mehr."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Anas, möge Allah mit ihm zufrieden sein, sagt:\n\n«حضرت الصلاة» das heißt: Als die Gefährten mit dem Propheten ﷺ in Medina waren, war die Zeit des Asr-Gebets gekommen.\n\n«فقام من كان قريباً من المسجد» das heißt: Da gingen diejenigen, deren Haus nahe jenem Ort war, zum Haus, um dort die Gebetswaschung zu vollziehen.\n\n«وبقي قوم» das heißt: Es blieben diejenigen, deren Haus weit entfernt war, beim Propheten ﷺ.\n\n«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» das heißt: Dem Propheten ﷺ wurde ein kleines Gefäß aus Stein mit wenig Wasser gebracht, und in manchen Überlieferungen wird es als „raḥrāḥ“ (breit und flach) beschrieben.\n\n«فصغر المخضب أن يبسط كفه فيه» das heißt: Jenes kleine Gefäß wurde zu eng für die Hand des Gesandten Allahs ﷺ, als er sie in seiner Mitte ausstrecken wollte.\n\nAnas sagte: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» das heißt: achtzig und mehr.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, says:",
+    "«حضرت الصلاة» that is: While the Companions were with the Prophet ﷺ in Medina, the time of the Asr prayer had come.",
+    "«فقام من كان قريباً من المسجد» that is: Then those whose house was near that place went to the house in order to perform the ablution there.",
+    "«وبقي قوم» that is: Those whose house was far away stayed with the Prophet ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: A small vessel of stone with a little water was brought to the Prophet ﷺ, and in some reports it is described as “rahrah” (wide and shallow).",
+    "«فصغر المخضب أن يبسط كفه فيه» that is: That small vessel became too narrow for the hand of the Messenger of Allah ﷺ when he wanted to stretch it out in its middle.",
+    "Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» that is: eighty and more."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, says: «حضرت الصلاة» that is: While the Companions were with the Prophet ﷺ in Medina, the time of the Asr prayer had come. «فقام من كان قريباً من المسجد» that is: Then those whose house was near that place went to the house in order to perform the ablution there. «وبقي قوم» that is: Those whose house was far away stayed with the Prophet ﷺ. «فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: A small vessel of stone with a little water was brought to the Prophet ﷺ, and in some reports it is described as “rahrah” (wide and shallow). «فصغر المخضب أن يبسط كفه فيه» that is: That small vessel became too narrow for the hand of the Messenger of Allah ﷺ when he wanted to stretch it out in its middle. Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» that is: eighty and more.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "حضرت الصلاة",
+    "فقام من كان قريباً من المسجد",
+    "وبقي قوم",
+    "فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء",
+    "فصغر المخضب أن يبسط كفه فيه",
+    "فتوضأ القوم كلهم، قلنا كم كنتم؟",
+    "قال: ثمانين وزيادة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:benefits",
+   "hadith": "5446",
+   "field": "benefits",
+   "ar": [
+    "جواز استعمال أواني الحجر للوضوء وغيره.",
+    "معجزة النبي -صلى الله عليه وسلم- بتكثير الماء ببركته ونبعه من بين أصابعه.",
+    "الوضوء غير مقدر بقدر من الماء معين؛ لأن الصحابة اغترفوا من ذلك القدح بغير تقدير؛ لأن الماء النابع لم يكن قدره معلوما لهم فدل على عدم التقدير، لكن بشرط عدم الإسراف والتبذير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Die Erlaubnis, Gefäße aus Stein für die Gebetswaschung und anderes zu verwenden.",
+    "Das Wunder des Propheten ﷺ, dass durch seinen Segen das Wasser sich vermehrte und zwischen seinen Fingern hervorquoll.",
+    "Die Gebetswaschung ist nicht auf eine bestimmte Wassermenge festgelegt;",
+    "denn die Gefährten schöpften aus jenem Becher ohne Bemessung;",
+    "denn die Menge des hervorquellenden Wassers war ihnen nicht bekannt, was auf das Fehlen einer Bemessung hinweist, jedoch mit der Bedingung, nicht zu verschwenden und nicht zu vergeuden."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Die Erlaubnis, Gefäße aus Stein für die Gebetswaschung und anderes zu verwenden.",
+    "Das Wunder des Propheten ﷺ, dass durch seinen Segen das Wasser sich vermehrte und zwischen seinen Fingern hervorquoll.",
+    "Die Gebetswaschung ist nicht auf eine bestimmte Wassermenge festgelegt; denn die Gefährten schöpften aus jenem Becher ohne Bemessung; denn die Menge des hervorquellenden Wassers war ihnen nicht bekannt, was auf das Fehlen einer Bemessung hinweist, jedoch mit der Bedingung, nicht zu verschwenden und nicht zu vergeuden."
+   ],
+   "backSentences": [
+    "The permission to use vessels of stone for the ablution and other things.",
+    "The miracle of the Prophet ﷺ, that through his blessing the water multiplied and welled up between his fingers.",
+    "The ablution is not fixed at a particular amount of water;",
+    "for the Companions scooped from that cup without measure;",
+    "for the amount of the welling water was not known to them, which points to the absence of measure, but on the condition of not wasting and not squandering."
+   ],
+   "backTranslation": "The permission to use vessels of stone for the ablution and other things. The miracle of the Prophet ﷺ, that through his blessing the water multiplied and welled up between his fingers. The ablution is not fixed at a particular amount of water; for the Companions scooped from that cup without measure; for the amount of the welling water was not known to them, which points to the absence of measure, but on the condition of not wasting and not squandering.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5775:sharh",
    "hadith": "5775",
    "field": "sharh",
@@ -1126,6 +1345,111 @@
    ],
    "backTranslation": "The recommendation to fast on the ninth and tenth day of the month of Muharram. It is prescribed not to resemble the People of the Book, the Jews and Christians.",
    "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10100:sharh",
+   "hadith": "10100",
+   "field": "sharh",
+   "ar": "بينا رجل يمشي في الطريق مسافرًا، أصابه العطش، فنزل بئرًا فشرب منها، وانتهى عطشه، فلما خرج وجد كلباً يأكل الطين المبتل الرطب بسبب العطش، من أجل أن يمص ما فيه من الماء، من شدة عطشه، فقال الرجل: والله لقد أصاب الكلب من العطش ما أصابني، ثم نزل البئر وملأ خفه ماء وأمسكه بفيه، وجعل يصعد بيديه، حتى صعد من البئر، فسقى الكلب، فلما سقى الكلب شكر الله له ذلك العمل وغفر له، وأدخله الجنة بسببه.\nولَمَّا حَدَّثَ صلى الله عليه وسلم الصحابةَ بهذا الحديث، سألوا النبي -عليه الصلاة والسلام- قالوا: يا رسول الله، إن لنا في البهائم أجرًا؟ يعني: تكون سببًا لنا في الأجر إذا سقيناها، قال: (في كل كبدٍ رطبةٍ أجر)؛ أي: في إروائها، فالكبد الرطبة تحتاج إلى الماء؛ لأنه لولا الماء ليبست وهلك الحيوان.\nوفي رواية: أن امرأة زانية من بني إسرائيل رأت كلباً يدور حول بئر عطشان، لكن لا يمكن أن يصل إلى الماء؛ فنزعت خفها فملأته ماء وسقت الكلب فغفر الله لها بسبب ذلك العمل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10100",
+   "sentences": [
+    "Während ein Mann auf dem Weg ging, als Reisender, überkam ihn der Durst; da stieg er in einen Brunnen hinab und trank daraus, und sein Durst war gestillt. Als er herauskam, fand er einen Hund, der wegen des Durstes feuchte, nasse Erde fraß, um das Wasser darin aufzusaugen, aus Heftigkeit seines Durstes. Da sagte der Mann: Bei Allah, dem Hund ist vom Durst widerfahren, was mir widerfuhr. Dann stieg er in den Brunnen hinab, füllte seinen Lederstrumpf mit Wasser, hielt ihn mit dem Mund fest und kletterte mit den Händen hinauf, bis er aus dem Brunnen stieg, und tränkte den Hund. Als er den Hund getränkt hatte, dankte Allah ihm für diese Tat, vergab ihm und ließ ihn seinetwegen ins Paradies eintreten.",
+    "Als er, ﷺ, den Gefährten diesen Hadith erzählte, fragten sie den Propheten, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»",
+    "das heißt: Sie werden für uns ein Grund für Lohn, wenn wir sie tränken. Er sagte: «في كل كبدٍ رطبةٍ أجر»;",
+    "das heißt: im Stillen ihres Durstes, denn die feuchte Leber braucht Wasser;",
+    "denn ohne Wasser würde sie austrocknen und das Tier zugrunde gehen.",
+    "Und in einer Überlieferung: Eine Frau, eine Ehebrecherin von den Kindern Israels, sah einen Hund, der durstig um einen Brunnen kreiste, ohne ans Wasser zu gelangen;",
+    "da zog sie ihren Lederstrumpf aus, füllte ihn mit Wasser und tränkte den Hund, und Allah vergab ihr wegen dieser Tat."
+   ],
+   "breaks": [
+    0,
+    1,
+    5
+   ],
+   "text": "Während ein Mann auf dem Weg ging, als Reisender, überkam ihn der Durst; da stieg er in einen Brunnen hinab und trank daraus, und sein Durst war gestillt. Als er herauskam, fand er einen Hund, der wegen des Durstes feuchte, nasse Erde fraß, um das Wasser darin aufzusaugen, aus Heftigkeit seines Durstes. Da sagte der Mann: Bei Allah, dem Hund ist vom Durst widerfahren, was mir widerfuhr. Dann stieg er in den Brunnen hinab, füllte seinen Lederstrumpf mit Wasser, hielt ihn mit dem Mund fest und kletterte mit den Händen hinauf, bis er aus dem Brunnen stieg, und tränkte den Hund. Als er den Hund getränkt hatte, dankte Allah ihm für diese Tat, vergab ihm und ließ ihn seinetwegen ins Paradies eintreten.\n\nAls er, ﷺ, den Gefährten diesen Hadith erzählte, fragten sie den Propheten, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا» das heißt: Sie werden für uns ein Grund für Lohn, wenn wir sie tränken. Er sagte: «في كل كبدٍ رطبةٍ أجر»; das heißt: im Stillen ihres Durstes, denn die feuchte Leber braucht Wasser; denn ohne Wasser würde sie austrocknen und das Tier zugrunde gehen.\n\nUnd in einer Überlieferung: Eine Frau, eine Ehebrecherin von den Kindern Israels, sah einen Hund, der durstig um einen Brunnen kreiste, ohne ans Wasser zu gelangen; da zog sie ihren Lederstrumpf aus, füllte ihn mit Wasser und tränkte den Hund, und Allah vergab ihr wegen dieser Tat.",
+   "backSentences": [
+    "While a man was walking on the road, as a traveler, thirst overcame him; so he went down into a well and drank from it, and his thirst was quenched. When he came out, he found a dog eating moist, wet earth because of thirst, to suck out the water in it, out of the intensity of its thirst. Then the man said: By Allah, the dog has been afflicted by thirst as I was. Then he went down into the well, filled his leather sock with water, held it with his mouth and climbed up with his hands until he came out of the well, and gave the dog to drink. When he had given the dog to drink, Allah thanked him for that deed, forgave him and made him enter Paradise because of it.",
+    "When he, ﷺ, told the Companions this hadith, they asked the Prophet, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»",
+    "that is: They become for us a cause of reward if we give them to drink. He said: «في كل كبدٍ رطبةٍ أجر»;",
+    "that is: in quenching their thirst, for the moist liver needs water;",
+    "for without water it would dry out and the animal would perish.",
+    "And in one report: A woman, an adulteress of the Children of Israel, saw a dog circling thirsty around a well without being able to reach the water;",
+    "so she took off her leather sock, filled it with water and gave the dog to drink, and Allah forgave her because of that deed."
+   ],
+   "backTranslation": "While a man was walking on the road, as a traveler, thirst overcame him; so he went down into a well and drank from it, and his thirst was quenched. When he came out, he found a dog eating moist, wet earth because of thirst, to suck out the water in it, out of the intensity of its thirst. Then the man said: By Allah, the dog has been afflicted by thirst as I was. Then he went down into the well, filled his leather sock with water, held it with his mouth and climbed up with his hands until he came out of the well, and gave the dog to drink. When he had given the dog to drink, Allah thanked him for that deed, forgave him and made him enter Paradise because of it. When he, ﷺ, told the Companions this hadith, they asked the Prophet, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا» that is: They become for us a cause of reward if we give them to drink. He said: «في كل كبدٍ رطبةٍ أجر»; that is: in quenching their thirst, for the moist liver needs water; for without water it would dry out and the animal would perish. And in one report: A woman, an adulteress of the Children of Israel, saw a dog circling thirsty around a well without being able to reach the water; so she took off her leather sock, filled it with water and gave the dog to drink, and Allah forgave her because of that deed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "قالوا: يا رسول الله، إن لنا في البهائم أجرًا",
+    "في كل كبدٍ رطبةٍ أجر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10100:benefits",
+   "hadith": "10100",
+   "field": "benefits",
+   "ar": [
+    "فضل الإحسان إلى كل مخلوق ذي حياة والحث عليه، وأن ذلك من أعمال الخير التي يكافئ الله عليها بالثواب العظيم.",
+    "فضل سقي الماء.",
+    "عموم رحمة الله -تعالى- حتى شملت الحيوان.",
+    "سعة فضل الله -سبحانه وتعالى- فقد يغفر الذنوب الكبيرة بعمل الخير اليسير.",
+    "لا ينبغي احتقار شيء من أعمال البر؛ لأنها قد تكون سبب غفران الذنوب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10100",
+   "sentences": [
+    "Der Vorzug der Güte gegenüber jedem lebenden Geschöpf und die Aufforderung dazu, und dass dies zu den guten Werken gehört, die Allah mit großer Belohnung vergilt.",
+    "Der Vorzug des Wassertränkens.",
+    "Die Allumfassendheit der Barmherzigkeit Allahs, des Erhabenen, bis sie auch die Tiere einschloss.",
+    "Die Weite der Huld Allahs, des Gepriesenen und Erhabenen: Er kann große Sünden durch eine geringe gute Tat vergeben.",
+    "Man soll keine der guten Taten geringschätzen;",
+    "denn sie kann der Grund für die Vergebung der Sünden sein."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Der Vorzug der Güte gegenüber jedem lebenden Geschöpf und die Aufforderung dazu, und dass dies zu den guten Werken gehört, die Allah mit großer Belohnung vergilt.",
+    "Der Vorzug des Wassertränkens.",
+    "Die Allumfassendheit der Barmherzigkeit Allahs, des Erhabenen, bis sie auch die Tiere einschloss.",
+    "Die Weite der Huld Allahs, des Gepriesenen und Erhabenen: Er kann große Sünden durch eine geringe gute Tat vergeben.",
+    "Man soll keine der guten Taten geringschätzen; denn sie kann der Grund für die Vergebung der Sünden sein."
+   ],
+   "backSentences": [
+    "The merit of kindness to every living creature and the urging to it, and that this belongs to the good works that Allah repays with great reward.",
+    "The merit of giving water to drink.",
+    "The all-encompassing nature of the mercy of Allah, the Exalted, until it also included animals.",
+    "The vastness of the bounty of Allah, the Glorified and Exalted: He may forgive great sins through a small good deed.",
+    "One should not belittle any of the good deeds;",
+    "for it may be the reason for the forgiveness of sins."
+   ],
+   "backTranslation": "The merit of kindness to every living creature and the urging to it, and that this belongs to the good works that Allah repays with great reward. The merit of giving water to drink. The all-encompassing nature of the mercy of Allah, the Exalted, until it also included animals. The vastness of the bounty of Allah, the Glorified and Exalted: He may forgive great sins through a small good deed. One should not belittle any of the good deeds; for it may be the reason for the forgiveness of sins.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
    "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
