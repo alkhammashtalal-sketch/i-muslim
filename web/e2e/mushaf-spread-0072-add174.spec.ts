@@ -268,6 +268,69 @@ test.describe('the recitation on the iPad spread', () => {
   })
 })
 
+// Turning the iPad (add174 #11 fix round): from two pages to one the page shown is the one holding the ayah recited,
+// else the ayah selected; and back to the spread that holds it.
+test.describe('turning the iPad between landscape and portrait', () => {
+  test.use({ viewport: { width: 1180, height: 820 }, isMobile: false, hasTouch: false })
+  test('while reciting on the left page: portrait shows that page, landscape its spread again', async ({ page }) => {
+    await page.route(/\/api\/qf\/extras$/, (r) => r.fulfill({ json: { reciters: true, pages: true, sync: false } }))
+    await page.route(/\/api\/qf\/reciters$/, (r) => r.fulfill({ json: { reciters: [], muallim: { read: 100012, qf: 12, name: { ar: 'محمود خليل الحصري (المعلّم)', en: 'Mahmoud Khalil Al-Husary (Muallim)' }, suras: Array.from({ length: 114 }, (_, i) => i + 1) }, candidates: [], muallimCandidate: { qf: 12, name: 'Mahmoud Khalil Al-Husary' }, source: { name: 'Quran Foundation', url: 'https://quran.foundation' } } }))
+    await page.route(/\/api\/qf\/recitation\/12\/(\d+)$/, (r) => {
+      const sura = Number(r.request().url().match(/\/(\d+)$/)![1])
+      return r.fulfill({ json: { sura, read: 100012, qf: 12, audio: `https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/${sura}.mp3`, bytes: 1, ayat: Array.from({ length: 200 }, (_, i) => [i + 1, i * 300, i * 300 + 280]), words: {} } })
+    })
+    await page.route(/download\.quranicaudio\.com/, (r) => r.fulfill({ status: 200, contentType: 'audio/mpeg', headers: { 'accept-ranges': 'bytes' }, body: SILENCE }))
+    await open(page, '/quran/page/52')
+    await tapPaper(page)
+    await page.getByRole('button', { name: 'المعلّم' }).click()
+    // On the left page (52), then paused there: the recitation still holds its ayah.
+    await expect(page.locator('section.mp[data-page="52"] .mw.is-reciting').first()).toBeVisible({ timeout: 20_000 })
+    await page.getByRole('button', { name: 'إيقاف مؤقت' }).click()
+    const aya = Number(await page.locator('section.mp[data-page="52"] .mw.is-reciting').first().getAttribute('data-a'))
+    expect(aya).toBeGreaterThanOrEqual(16)
+    await page.setViewportSize({ width: 820, height: 1180 })
+    await expect.poll(() => shown(page)).toEqual([52])
+    await expect(page.locator(`section.mp[data-page="52"] .mw.is-reciting[data-a="${aya}"]`).first()).toBeVisible()
+    await page.setViewportSize({ width: 1180, height: 820 })
+    await expect.poll(() => shown(page)).toEqual([51, 52])
+    await expect(page.locator(`section.mp[data-page="52"] .mw.is-reciting[data-a="${aya}"]`).first()).toBeVisible()
+    await page.getByRole('button', { name: 'إيقاف التلاوة' }).click()
+  })
+  test('with an ayah of the left page selected (its panel open): portrait shows that page, landscape its spread', async ({ page }) => {
+    await open(page, '/quran/page/51')
+    expect(await shown(page)).toEqual([51, 52])
+    await page.locator('section.mp[data-page="52"] .mw[data-s="3"][data-a="18"]').first().click()
+    await expect(page.locator('dialog[open]')).toBeVisible()
+    await page.setViewportSize({ width: 820, height: 1180 })
+    await expect.poll(() => shown(page)).toEqual([52])
+    await expect(page.locator('section.mp[data-page="52"] .mw.is-selected[data-a="18"]').first()).toBeAttached()
+    await page.setViewportSize({ width: 1180, height: 820 })
+    await expect.poll(() => shown(page)).toEqual([51, 52])
+    // Nothing selected or recited: the page turned to stays (no jump back to the route's page).
+    await page.keyboard.press('Escape')
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
+    await page.setViewportSize({ width: 820, height: 1180 })
+    await expect.poll(() => shown(page)).toEqual([52])
+  })
+})
+
+// The bars never change one page into two (add174 #11 fix round): the reader's whole box decides, not the page box
+// between the bars. At 900×960 the page box with the bars shown is wider than tall; the reader's box is not.
+test.describe('the bars on a nearly square screen, 900×960', () => {
+  test.use({ viewport: { width: 900, height: 960 }, isMobile: false, hasTouch: false })
+  test('showing and hiding the bars keeps one page', async ({ page }) => {
+    await open(page, '/quran/page/50', 1)
+    await tapPaper(page)
+    await expect(page.locator('.mr-top')).toBeVisible()
+    const b = (await page.locator('.mr-pages').boundingBox())!
+    expect(b.width).toBeGreaterThan(b.height)
+    expect(await shown(page)).toEqual([50])
+    await page.locator('.mp-foot').first().click()
+    await expect(page.locator('.mr-top')).toHaveCount(0)
+    expect(await shown(page)).toEqual([50])
+  })
+})
+
 // #13 in one page (portrait, as on a phone): the ayah's panel plays that ayah and the page lights it, word by word.
 test.describe('portrait: one page, as before', () => {
   test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })

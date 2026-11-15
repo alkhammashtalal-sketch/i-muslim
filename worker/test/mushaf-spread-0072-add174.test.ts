@@ -4,13 +4,24 @@
 // web/e2e/mushaf-spread-0072-add174.spec.ts.
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
+
+class MemStorage {
+  m = new Map<string, string>()
+  getItem = (k: string) => this.m.get(k) ?? null
+  setItem = (k: string, v: string) => void this.m.set(k, v)
+  removeItem = (k: string) => void this.m.delete(k)
+  clear = () => this.m.clear()
+}
+vi.stubGlobal('localStorage', new MemStorage())
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
 const { spreadFits, spreadOf, SPREAD_MIN_W } = await import('../../web/src/quran/mushaf/layout')
+const hifz = await import('../../web/src/quran/mushaf/hifz-store')
 
-// The reader's page box: the screen in CSS px less the safe areas the app is laid inside (the side insets in landscape
+// The reader's whole box (not the page box between the bars, so the bars never change one page into two): the screen
+// in CSS px less the safe areas the app is laid inside (the side insets in landscape
 // of the iPhones with a notch or the Dynamic Island, the home indicator's 21 px below).
 const iphoneLandscape = (w: number, h: number, side: number) => ({ w: w - 2 * side, h: h - 21 })
 const SCREENS: [string, { w: number; h: number }, boolean][] = [
@@ -69,8 +80,31 @@ describe('the spreads follow the printed mushaf: odd on the right, even on the l
 
 describe('the reader on a spread (MushafReader.tsx)', () => {
   const src = read('web/src/quran/mushaf/MushafReader.tsx')
-  it('spreads by spreadFits on its measured box, never for the Indo-Pak print', () => {
-    expect(src).toMatch(/const spread = !ip && spreadFits\(size\.w, size\.h\)/)
+  it('spreads by spreadFits on its whole box less the safe areas (not the page box, which the bars shrink), never for the Indo-Pak print', () => {
+    expect(src).toMatch(/const spread = !ip && spreadFits\(whole\.w, whole\.h\)/)
+    expect(src).toMatch(/r\.clientWidth - px\(cs\.paddingLeft\) - px\(cs\.paddingRight\)/)
+    expect(src).toMatch(/<div ref=\{root\} className=\{`mr /)
+    // the pages' width and height still from the page box
+    expect(src).toMatch(/const pageW = spread \? Math\.min\(Math\.floor\(size\.w \/ 2\), Math\.floor\(size\.h \* 0\.68\)\) : size\.w/)
+  })
+  it('from two pages to one, the page of the ayah recited, else the ayah selected (the follow re-runs on spread)', () => {
+    expect(src).toMatch(/const at = reciting \?\? \(turned \? selected : null\)/)
+    expect(src).toMatch(/\}, \[reciting\?\.sura, reciting\?\.aya, spread\]\)/)
+  })
+  it('no turn past the ends (no route rewrite at 1–2 or 603–604)', () => {
+    expect(src).toMatch(/const turn = \(n: number\) => n >= 1 && n <= total && go\(n\)/)
+    expect(src).toMatch(/const next = \(\) => turn\(spread \? lead \+ 2 : page \+ 1\)/)
+    expect(src).toMatch(/const prev = \(\) => turn\(spread \? lead - 2 : page - 1\)/)
+  })
+  it('on a spread, the next and previous spreads are asked for ahead', () => {
+    expect(src).toMatch(/spread \? \[lead \+ 2, lead \+ 3, lead - 2, lead - 1\] : \[page \+ 1, page - 1\]/)
+  })
+  it('the bookmarks keyed by their place, so the focus stays on a turn', () => {
+    expect(src).toMatch(/<button key=\{i\} type="button" className="icon-btn plain mr-bm"/)
+  })
+  it('memorisation rates the pages shown: both of a spread', () => {
+    expect(src).toMatch(/<HifzBar pages=\{ip \? \[pageOf\(\.\.\.firstOf\(page\)\)\] : pages\}/)
+    expect(read('web/src/quran/mushaf/HifzViews.tsx')).toMatch(/ratePages\(pages, g\)/)
   })
   it('the right page leads: the title, «استمع», «المعلّم» and the repetition from its first ayah', () => {
     expect(src).toMatch(/const lead = pages\[0\]/)
@@ -90,5 +124,27 @@ describe('the reader on a spread (MushafReader.tsx)', () => {
   })
   it('the spine on the left page\'s inner (right) edge', () => {
     expect(read('web/src/quran/mushaf/mushaf.css')).toContain('.mr-pages[data-spread] .mp + .mp { box-shadow: inset -1px 0 0 var(--mp-line); }')
+  })
+})
+
+describe('memorisation on a spread (add174 #11): one answer rates both pages', () => {
+  it('ratePages puts each page of the spread in the plan, each with its own card, the same date for the same answer', () => {
+    localStorage.clear()
+    hifz.reloadHifz()
+    const now = new Date('2026-11-15T08:00:00Z')
+    const dates = hifz.ratePages(spreadOf(50) as number[], hifz.GRADES[2], now)
+    expect(dates).toHaveLength(2)
+    expect(dates[0].getTime()).toBe(dates[1].getTime())
+    expect(hifz.isInPlan(49)).toBe(true)
+    expect(hifz.isInPlan(50)).toBe(true)
+    expect(hifz.isInPlan(51)).toBe(false)
+    // pages of another juz go to their own keys (49 and 50 are both in juz 3)
+    expect(Object.keys(JSON.parse(localStorage.getItem('imuslim.hifz.j03.v1')!).cards).sort()).toEqual(['49', '50'])
+  })
+  it('a page given twice is rated once', () => {
+    localStorage.clear()
+    hifz.reloadHifz()
+    expect(hifz.ratePages([7, 7], hifz.GRADES[0], new Date('2026-11-15T08:00:00Z'))).toHaveLength(1)
+    expect(hifz.cardOf(7).reps).toBe(1)
   })
 })

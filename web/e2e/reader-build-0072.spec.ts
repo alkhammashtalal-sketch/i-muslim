@@ -268,7 +268,8 @@ test('memorisation: words hidden in place, a tap reveals one, a line or an ayah;
   await expect(page.locator('.mr-grade').first()).toContainText('أحتاج إعادتها')
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/hifz-rate-ar-${page.viewportSize()!.width}.png` })
   await page.getByTestId('grade-3').click()
-  const plan = JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.hifz.v1')))!)
+  // Since 1.3 the cards are kept one key a juz (hifz-keys.ts, c97fc39e; decision 123): page 50 is in juz 3.
+  const plan = JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.hifz.j03.v1')))!)
   expect(Object.keys(plan.cards)).toEqual(['50'])
   await page.goto('/quran/hifz')
   await expect(page.locator('.hp-row')).toHaveCount(1)

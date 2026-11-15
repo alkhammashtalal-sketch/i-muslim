@@ -95,19 +95,29 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   useReading()
   const lit = useLit(page)
 
-  // The page box, measured: one page, or two facing pages on a wide landscape screen.
+  // The page box, measured (the pages' width and height); and the reader's whole box less its safe areas, which decides
+  // one page or two, so showing or hiding the bars never turns one page into two or back (add174 #11).
   const box = useRef<HTMLDivElement>(null)
+  const root = useRef<HTMLDivElement>(null)
   const [size, setSize] = useState({ w: 390, h: 760 })
+  const [whole, setWhole] = useState({ w: 390, h: 760 })
   useLayoutEffect(() => {
     const el = box.current
-    if (!el) return
-    const f = () => setSize({ w: el.clientWidth, h: el.clientHeight })
+    const r = root.current
+    if (!el || !r) return
+    const f = () => {
+      setSize({ w: el.clientWidth, h: el.clientHeight })
+      const cs = getComputedStyle(r)
+      const px = (v: string) => parseFloat(v) || 0
+      setWhole({ w: r.clientWidth - px(cs.paddingLeft) - px(cs.paddingRight), h: r.clientHeight - px(cs.paddingTop) - px(cs.paddingBottom) })
+    }
     f()
     const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(f)
     ro?.observe(el)
+    ro?.observe(r)
     return () => ro?.disconnect()
   }, [])
-  const spread = !ip && spreadFits(size.w, size.h)
+  const spread = !ip && spreadFits(whole.w, whole.h)
   const pageW = spread ? Math.min(Math.floor(size.w / 2), Math.floor(size.h * 0.68)) : size.w
   const pages = spread ? spreadOf(page).filter((x): x is number => x !== null) : [page]
   // The spread's right page leads it (its title, «استمع» and «المعلّم» from its first ayah); one page: that page.
@@ -164,27 +174,37 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     // The link it opened from stays until the page is turned.
     const path = mushafPagePath(page)
     if (page !== start && location.pathname !== path && /^\/quran\/(page\/\d+|\d+(\/\d+)?)\/?$/.test(location.pathname)) navigate(path, { replace: true })
-    // The next and previous pages are asked for ahead, so the turn shows them at once.
-    if (page < 604) void drawPage(e, page + 1)
-    if (page > 1) void drawPage(e, page - 1)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page, e, start, ip, ipx, routeOf])
+  // The next and previous pages are asked for ahead, so the turn shows them at once: on a spread, the next spread's
+  // two and the previous spread's two.
+  useEffect(() => {
+    if (ip) return
+    for (const p of spread ? [lead + 2, lead + 3, lead - 2, lead - 1] : [page + 1, page - 1]) if (p >= 1 && p <= 604) void drawPage(e, p)
+  }, [page, lead, spread, e, ip])
 
   const step = spread ? 2 : 1
   const go = useCallback((n: number) => setPage(Math.max(1, Math.min(total, n))), [total])
-  const next = () => go(spread ? spreadOf(page)[0] + 2 : page + 1)
-  const prev = () => go(spread ? spreadOf(page)[0] - 2 : page - 1)
+  // Nothing past the ends: at 603–604 or 1–2 the page (and the route) stays as it is.
+  const turn = (n: number) => n >= 1 && n <= total && go(n)
+  const next = () => turn(spread ? lead + 2 : page + 1)
+  const prev = () => turn(spread ? lead - 2 : page - 1)
 
   // The recitation follows its ayah onto the next page.
   const rec = useRecitation()
   const word = useRecitedWord()
   const reciting = rec.status === 'playing' || rec.status === 'paused' ? { sura: rec.sura, aya: rec.aya, word: word.sura === rec.sura && word.aya === rec.aya ? word.word : 0 } : undefined
+  // From two pages to one (or back), the page shown is the one holding the ayah recited, else the ayah selected.
+  const wasSpread = useRef(spread)
   useEffect(() => {
-    if (!reciting) return
-    const p = pageOfAyah(reciting.sura, reciting.aya)
+    const turned = wasSpread.current !== spread
+    wasSpread.current = spread
+    const at = reciting ?? (turned ? selected : null)
+    if (!at) return
+    const p = pageOfAyah(at.sura, at.aya)
     if (!pages.includes(p)) go(p)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [reciting?.sura, reciting?.aya])
+  }, [reciting?.sura, reciting?.aya, spread])
 
   useEffect(() => {
     const k = (ev: KeyboardEvent) => {
@@ -286,7 +306,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
 
   // On the body, over the app's own chrome (its column is a stacking context of its own).
   return createPortal(
-    <div className={`mr paper-${prefs.paper}${bars ? ' has-bars' : ''}`} data-testid="mushaf-reader" data-edition={ip ? 'indopak' : e.key}>
+    <div ref={root} className={`mr paper-${prefs.paper}${bars ? ' has-bars' : ''}`} data-testid="mushaf-reader" data-edition={ip ? 'indopak' : e.key}>
       {/* For screen readers only (add-on 0072-add150 §3): the Quran's words are not read by the machine voice (CLAUDE.md
           §11), so the human recitation's «استمع» is named first; and while the tools are hidden (the page alone, as it
           opens), a way to them that needs no tap on the paper. Nothing changes on the screen (seen only with the
@@ -332,11 +352,11 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
               // One bookmark for each page, laid as the pages are (the right page's on the right, in any interface
               // direction) and read in that order; each named with its page's number (no new words).
               <span className="mr-bms" dir="rtl">
-                {pages.map((p) => {
+                {pages.map((p, i) => {
                   const [fs, fa] = firstOf(p)
                   const on = isBookmarked(fs, fa)
                   return (
-                    <button key={p} type="button" className="icon-btn plain mr-bm" aria-pressed={on} aria-label={fmt(on ? s.unbookmarkPage : s.bookmarkPage, { n: num(p) })} onClick={() => toggleBookmark(fs, fa, firstWords('', 4))} data-testid={`bookmark-${p}`}>
+                    <button key={i} type="button" className="icon-btn plain mr-bm" aria-pressed={on} aria-label={fmt(on ? s.unbookmarkPage : s.bookmarkPage, { n: num(p) })} onClick={() => toggleBookmark(fs, fa, firstWords('', 4))} data-testid={`bookmark-${p}`}>
                       <IcBookmark filled={on} />
                       <span className="mr-bm-n" aria-hidden="true">
                         {num(p)}
@@ -423,7 +443,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
           {s.masahif}
         </button>
       )}
-      {hifz && <HifzBar page={ip ? pageOf(...firstOf(page)) : page} level={hifz.level} onLevel={(level) => setHifz({ level, revealed: new Set() })} onShowAll={() => setHifz((h) => (h ? { ...h, revealed: new Set(pages.flatMap((p) => [...(hiddenMap.get(p) ?? [])])) } : h))} onDone={() => setHifz(null)} />}
+      {hifz && <HifzBar pages={ip ? [pageOf(...firstOf(page))] : pages} level={hifz.level} onLevel={(level) => setHifz({ level, revealed: new Set() })} onShowAll={() => setHifz((h) => (h ? { ...h, revealed: new Set(pages.flatMap((p) => [...(hiddenMap.get(p) ?? [])])) } : h))} onDone={() => setHifz(null)} />}
       {bars && !hifz && (
         <footer className="mr-bottom">
           <div className="mr-slider">

@@ -5,7 +5,7 @@ import { fmt, numFmt } from '../format'
 import { navigate, mushafPagePath } from '../route'
 import { PAGES } from '../../v2/reading/meta'
 import { PageHead } from '../../v2/reading/ui'
-import { dismissDueLine, dueLine, GRADES, plan, preview, rate, removeFromPlan, useHifz, type HideLevel } from './hifz-store'
+import { dismissDueLine, dueLine, GRADES, plan, preview, ratePages, removeFromPlan, useHifz, type HideLevel } from './hifz-store'
 import { MORE, MUSHAF } from './strings'
 import { useSuras } from '../../v2/reading/useSuraNames'
 import { numberLocale } from '../../i18n/digits'
@@ -16,7 +16,9 @@ import { numberLocale } from '../../i18n/digits'
 // Intl.DateTimeFormat, not toLocaleDateString: the Android app's dates for Urdu and Malay go through it (native/android/dates.ts).
 const dateFmt = (d: Date, lang: string) => new Intl.DateTimeFormat(numberLocale(lang), { day: 'numeric', month: 'long' }).format(d)
 
-export function HifzBar({ page, level, onLevel, onShowAll, onDone }: { page: number; level: HideLevel; onLevel: (l: HideLevel) => void; onShowAll: () => void; onDone: () => void }) {
+/** `pages`: the pages recited, the answer given for each (a spread's two, add174 #11); the dates shown are the first's. */
+export function HifzBar({ pages, level, onLevel, onShowAll, onDone }: { pages: number[]; level: HideLevel; onLevel: (l: HideLevel) => void; onShowAll: () => void; onDone: () => void }) {
+  const page = pages[0]
   const { lang } = useI18n()
   const m = MORE[lang]
   const [rating, setRating] = useState(false)
@@ -59,7 +61,7 @@ export function HifzBar({ page, level, onLevel, onShowAll, onDone }: { page: num
                 className="mr-grade"
                 data-testid={`grade-${g}`}
                 onClick={() => {
-                  rate(page, g)
+                  ratePages(pages, g)
                   setRating(false)
                   onDone()
                 }}
