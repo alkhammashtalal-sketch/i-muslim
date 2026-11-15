@@ -131,7 +131,8 @@ describe('the registry', () => {
       expect(p, code).toBeTruthy()
       expect(p.now, code).toContain('{p}')
       expect(p.before, code).toContain('{p}')
-      expect(p.before, code).toContain('{n}')
+      // the minutes as a number ({n}), or in Arabic as the phrase that agrees with it ({min}, decision 105)
+      expect(p.before, code).toMatch(code === 'ar' ? /\{min\}/ : /\{n\}/)
       expect(Object.keys(p.prayer).sort()).toEqual(['asr', 'dhuhr', 'fajr', 'isha', 'maghrib'])
     }
     // no Latin letters in the lines of the languages not written in Latin letters

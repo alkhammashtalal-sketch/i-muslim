@@ -1119,6 +1119,27 @@
   "appleDirectionsTo": "Maelekezo ya Ramani za Apple hadi {m}",
   "privacyMosquesApple": "Mahali pa kukadiria, kwa usahihi wa takriban kilomita moja, huenda kwa Ramani za Apple unapotafuta, na hapatufikii. Tunapanga misikiti kwa umbali kwenye simu yako, na maelekezo hufunguka katika Google Maps au Ramani za Apple."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Jinsi nyakati zinavyohesabiwa",
+  "intro": "Nyakati zinahesabiwa kwenye simu yako kutokana na mahali ulipo na nafasi ya jua kila siku, kwa njia iliyochaguliwa.",
+  "method": "Njia: {m}",
+  "fajr": "Alfajiri: jua linapokuwa {a} chini ya upeo wa macho",
+  "ishaAngle": "Isha: jua linapokuwa {a} chini ya upeo wa macho",
+  "ishaInterval": "Isha: dakika {n} baada ya Magharibi",
+  "maghribSunset": "Magharibi: jua linapozama",
+  "maghribAngle": "Magharibi: jua linapokuwa {a} chini ya upeo wa macho",
+  "asrOne": "Alasiri, kwa kauli ya wengi: kivuli cha kitu kinapozidi kivuli chake cha adhuhuri kwa urefu wake",
+  "asrTwo": "Alasiri, kwa madhehebu ya Hanafi: kivuli cha kitu kinapozidi kivuli chake cha adhuhuri kwa mara mbili ya urefu wake",
+  "adds": "Njia hii inaongeza dakika za kudumu: {list}",
+  "listSep": ", ",
+  "seasonal": "Njia hii hufanya Alfajiri na Isha kufuata majira ya mwaka",
+  "highLat": "Mbali upande wa kaskazini jua huenda lisifikie pembe hii wakati wa kiangazi, hivyo Alfajiri na Isha hukadiriwa kwa sehemu ya usiku",
+  "whyTitle": "Kwa nini ratiba ya msikiti wako inaweza kutofautiana?",
+  "whyBody": "Msikiti unaweza kufuata njia au pembe nyingine, kuongeza dakika chache kwa tahadhari, au kuandika wakati wa iqama badala ya adhana.",
+  "cityAsk": "Inaonekana uko katika mji mwingine. Nisasishe nyakati?",
+  "cityYes": "Ndiyo, sasisha",
+  "cityNo": "Si sasa"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Swala inayofuata",
   "remaining": "Imebaki",
@@ -2539,7 +2560,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Data yako",
-  "hint": "Alama zako, maelezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki pekee na hazitumwi popote. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
+  "hint": "Alama zako, maelezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki. Kwenye iPhone, ikiwa iCloud imewashwa, alama zako, sehemu yako ya kila siku na baadhi ya mipangilio hunakiliwa kwenye akaunti yako ya iCloud; maelezo hayanakiliwi huko. Ikiwa uliwasha nakala rudufu ya simu, vyote pia vinaweza kuwemo kwenye nakala rudufu ambayo mfumo wa simu yako hutengeneza. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
   "backup": "Hifadhi nakala ya data yangu",
   "restore": "Rejesha kutoka kwa nakala",
   "confirm": "Data iliyo katika faili itachukua nafasi ya data inayolingana kwenye kifaa hiki, kisha programu itafunguka upya.",
@@ -2645,6 +2666,13 @@
   "later": "Unaweza kuibadilisha wakati wowote katika Mipangilio",
   "silentNow": "Simu yako iko kwenye kimya au hali ya Umakini, kwa hiyo sauti haitasikika",
   "silentMaybe": "Ikiwa simu yako iko kwenye kimya au hali ya Umakini, huenda sauti isisikike"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Ukumbusho wa wirdi ya leo",
+  "when": "Dakika {n} baada ya {p}",
+  "afterWhich": "Baada ya Swala gani",
+  "note": "Ukumbusho mmoja wa utulivu kwa siku; unafungua wirdi yako",
+  "body": "Wirdi ya leo, wakati wowote unapoweza"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraa",
@@ -2914,5 +2942,34 @@
   "line.arafah": "Kesho ni Siku ya Arafa, kwa kalenda",
   "line.tasua": "Kesho ni Tasua, tarehe tisa Muharram, kwa kalenda",
   "line.ashura": "Kesho ni Ashura, tarehe kumi Muharram, kwa kalenda"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Ahadi yetu",
+  "ads": "Hakuna matangazo.",
+  "tracking": "Hakuna ufuatiliaji: hakuna akaunti, na hakuna maktaba ya uchanganuzi au ufuatiliaji ndani ya programu.",
+  "paid": "Hakuna vifurushi vya kulipia: kila msomaji na kila tafsiri ni bure, bila ununuzi ndani ya programu.",
+  "device": "Alamisho, maelezo na maendeleo yako huhifadhiwa kwenye kifaa chako na hayafiki kwenye seva yetu.",
+  "limit": "Kwa kikomo cha matumizi ya kila siku, seva yetu hutengeneza kutoka anwani ya kifaa chako msimbo unaobadilika kila siku na kufutwa baada ya wiki moja; anwani yenyewe haihifadhiwi.",
+  "crash": "Programu haitumi ripoti za hitilafu. Mfumo wa simu yako ndio huzituma kwa Apple au Google ikiwa uliruhusu hilo katika mipangilio yake."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Futa shughuli zangu",
+  "hint": "Hufuta kile ambacho programu imehifadhi kuhusu shughuli zako kwenye kifaa hiki.",
+  "button": "Futa shughuli zangu",
+  "confirmTitle": "Haya yatafutwa kwenye kifaa hiki:",
+  "items.0": "Alamisho, maelezo na mahali pa mwisho pa kusoma",
+  "items.1": "Wirdi ya kila siku, khitima, mpango wa kuhifadhi na marudio yake",
+  "items.2": "Maendeleo katika masomo, malengo, swala zilizowekwa alama, hesabu za tasbihi na adhkari, na siku za kulipa saumu",
+  "items.3": "Mpangilio wa «Siku yako», hali yako ya leo, na maswali yako yanayosubiri jibu",
+  "icloud": "Na kutoka nakala yako katika iCloud, hivyo huenda yakafutwa pia kwenye vifaa vyako vingine vinavyoitumia, na huko wasomaji unaowapenda, ukumbusho wa wirdi na machaguo ya kihesabu cha tasbihi vinaweza kurudi kama vilivyokuwa wakati wa kusakinisha.",
+  "withLangPlace": "Futa pia lugha na mji",
+  "keptLangPlace": "Lugha na mji vitabaki usipovichagua.",
+  "keptDownloads": "Visomo na misahafu iliyopakuliwa itabaki.",
+  "keptSettings": "Mipangilio na arifa zako vitabaki kama vilivyo kwenye kifaa hiki.",
+  "noUndo": "Kilichofutwa hakiwezi kurejeshwa, isipokuwa kutoka nakala rudufu uliyohifadhi awali.",
+  "confirmYes": "Futa",
+  "cancel": "Ghairi",
+  "failed": "Kufuta hakukuweza kukamilika sasa. Tafadhali jaribu tena.",
+  "later": "Data yako haikuweza kupakiwa katika uzinduzi huu, hivyo kufuta kunawezekana utakapofungua programu tena."
  }
 }

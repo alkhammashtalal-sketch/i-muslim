@@ -1211,6 +1211,27 @@
   "appleDirectionsTo": "Indicazioni di Apple Maps per {m}",
   "privacyMosquesApple": "Quando cerchi, una posizione approssimativa, di circa un chilometro, va ad Apple Maps e non ci arriva. Ordiniamo le moschee per distanza sul tuo telefono, e le indicazioni si aprono in Google Maps o in Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Come vengono calcolati gli orari",
+  "intro": "Gli orari sono calcolati sul tuo telefono in base alla tua posizione e alla posizione del sole ogni giorno, con il metodo scelto.",
+  "method": "Metodo: {m}",
+  "fajr": "Fajr: quando il sole è {a} sotto l’orizzonte",
+  "ishaAngle": "Isha: quando il sole è {a} sotto l’orizzonte",
+  "ishaInterval": "Isha: {n} minuti dopo il Maghrib",
+  "maghribSunset": "Maghrib: al tramonto",
+  "maghribAngle": "Maghrib: quando il sole è {a} sotto l’orizzonte",
+  "asrOne": "Asr, secondo la maggioranza: quando l’ombra di un oggetto supera la sua ombra di mezzogiorno della sua stessa lunghezza",
+  "asrTwo": "Asr, secondo la scuola hanafita: quando l’ombra di un oggetto supera la sua ombra di mezzogiorno del doppio della sua lunghezza",
+  "adds": "Il metodo aggiunge minuti fissi: {list}",
+  "listSep": ", ",
+  "seasonal": "Con questo metodo il Fajr e l’Isha seguono le stagioni dell’anno",
+  "highLat": "Molto a nord, d’estate il sole può non raggiungere questo angolo; perciò il Fajr e l’Isha sono stimati da una parte della notte",
+  "whyTitle": "Perché la tabella della tua moschea può essere diversa?",
+  "whyBody": "Una moschea può seguire un altro metodo o angolo, aggiungere qualche minuto per prudenza, o indicare l’ora dell’iqama invece di quella dell’adhan.",
+  "cityAsk": "Sembra che tu sia in un’altra città. Aggiorno gli orari?",
+  "cityYes": "Sì, aggiorna",
+  "cityNo": "Non ora"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Prossima preghiera",
   "remaining": "Rimanente",
@@ -2638,7 +2659,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "I tuoi dati",
-  "hint": "I tuoi segnalibri, le note, la porzione quotidiana e le impostazioni restano solo su questo dispositivo e non vengono inviati da nessuna parte. Puoi salvarne una copia in un file e ripristinarla su questo o su un altro dispositivo.",
+  "hint": "I tuoi segnalibri, le note, la porzione quotidiana e le impostazioni sono salvati su questo dispositivo. Su iPhone, i segnalibri, la porzione quotidiana e parte delle impostazioni vengono copiati nel tuo account iCloud, se è attivo; le note non vi vengono copiate. Tutto questo può trovarsi anche nel backup che fa il sistema del tuo telefono, se lo hai attivato. Puoi salvarne una copia in un file e ripristinarla su questo o su un altro dispositivo.",
   "backup": "Fai un backup dei miei dati",
   "restore": "Ripristina da un backup",
   "confirm": "I dati del file sostituiranno i dati corrispondenti su questo dispositivo, poi l’app si riaprirà.",
@@ -2744,6 +2765,13 @@
   "later": "Puoi cambiarlo quando vuoi nelle Impostazioni",
   "silentNow": "Il telefono è in modalità silenziosa o Full immersion, quindi il suono non si sentirà",
   "silentMaybe": "Se il telefono è in modalità silenziosa o Full immersion, il suono potrebbe non sentirsi"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Promemoria del wird di oggi",
+  "when": "{n} minuti dopo {p}",
+  "afterWhich": "Dopo quale preghiera",
+  "note": "Un promemoria tranquillo al giorno; apre il tuo wird",
+  "body": "Il wird di oggi, quando ti è comodo"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Letture",
@@ -3013,5 +3041,34 @@
   "line.arafah": "Domani è il giorno di Arafah, secondo il calendario",
   "line.tasua": "Domani è Tasu’a, il nove di Muharram, secondo il calendario",
   "line.ashura": "Domani è Ashura, il dieci di Muharram, secondo il calendario"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "La nostra promessa",
+  "ads": "Nessuna pubblicità.",
+  "tracking": "Nessun tracciamento: nessun account e nessuna libreria di analisi o tracciamento nell’app.",
+  "paid": "Nessun pacchetto a pagamento: ogni recitatore e ogni tafsir sono gratuiti, senza acquisti in-app.",
+  "device": "I tuoi segnalibri, le note e i progressi sono salvati sul tuo dispositivo e non arrivano al nostro server.",
+  "limit": "Per il limite d’uso giornaliero, il nostro server ricava dall’indirizzo del tuo dispositivo un codice che cambia ogni giorno e viene cancellato dopo una settimana; l’indirizzo stesso non viene conservato.",
+  "crash": "L’app non invia segnalazioni di arresto anomalo. È il sistema del tuo telefono a inviarle ad Apple o a Google, se lo hai permesso nelle sue impostazioni."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Elimina la mia attività",
+  "hint": "Cancella ciò che l’app ha conservato della tua attività su questo dispositivo.",
+  "button": "Elimina la mia attività",
+  "confirmTitle": "Da questo dispositivo verrà cancellato:",
+  "items.0": "Segnalibri, note e l’ultimo punto di lettura",
+  "items.1": "La porzione quotidiana, la khatma, il piano di memorizzazione e i suoi ripassi",
+  "items.2": "I progressi nelle lezioni, gli obiettivi, le preghiere segnate, i conteggi di tasbih e adhkar e i giorni di digiuno da recuperare",
+  "items.3": "La disposizione di «La tua giornata», il tuo stato di oggi e le tue domande in attesa di risposta",
+  "icloud": "E dalla tua copia in iCloud, quindi può essere cancellato anche dagli altri dispositivi che la usano, e lì i recitatori preferiti, il promemoria della lettura e le opzioni del contatore di tasbih possono tornare come erano all’installazione.",
+  "withLangPlace": "Cancella anche la lingua e la città",
+  "keptLangPlace": "La lingua e la città restano, a meno che tu non le scelga.",
+  "keptDownloads": "Le recitazioni e i mushaf scaricati restano.",
+  "keptSettings": "Le tue impostazioni e i tuoi avvisi restano come sono su questo dispositivo.",
+  "noUndo": "Ciò che viene cancellato non si può recuperare, se non da un backup salvato prima.",
+  "confirmYes": "Cancella",
+  "cancel": "Annulla",
+  "failed": "Non è stato possibile completare la cancellazione ora. Riprova.",
+  "later": "Non è stato possibile caricare i tuoi dati in questo avvio, quindi la cancellazione sarà disponibile quando riaprirai l’app."
  }
 }

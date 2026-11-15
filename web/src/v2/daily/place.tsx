@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
-import { locate, PLACE_EVENT, savedPlace, savePlace, searchCities, type CityRow, type Place } from '../../daily/location'
+import { clearPendingPlace, locate, PLACE_EVENT, savedPlace, savePlace, searchCities, type CityRow, type Place } from '../../daily/location'
 import { distanceM } from '../../daily/mosques'
 import { useI18n } from '../../i18n'
 import { TODAY } from './strings-today'
@@ -25,6 +25,8 @@ export function usePlace(): [Place | null, (p: Place) => void] {
   }, [])
   const update = (p: Place) => {
     savePlace(p)
+    // the person chose a place: no «another city» question waits any more (add-on 0072-add174 §2)
+    clearPendingPlace()
     setPlace(p)
     window.dispatchEvent(new Event(EVENT))
   }

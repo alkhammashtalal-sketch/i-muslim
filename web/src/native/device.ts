@@ -12,7 +12,8 @@ import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
 import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
 import { ADHKAR_SPLIT } from '../v2/daily/adhkar/adhkar-model'
-import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert } from './alert-prefs'
+import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, loadWirdReminder, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert, saveWirdReminder } from './alert-prefs'
+import type { WirdReminder } from './wird-reminder'
 import type { OccasionPrefs } from './occasions'
 import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type SoundChoice } from './alert-sounds'
 import { prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
@@ -45,7 +46,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const caps: Caps = await adhanCaps(adhanPrefs, choice, ready).catch(() => ({ alarm: {} }))
   return { place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
-const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions()): AlertPrefs => ({
+const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder()): AlertPrefs => ({
   bells: push.bells,
   ward: push.ward,
   adhkar,
@@ -53,6 +54,7 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   pre,
   iqama: loadAdhanPrefs().iqama,
   occasions,
+  wird,
 })
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
@@ -102,6 +104,12 @@ export function applyPreAlert(next: PreAlert, lang: string): Promise<ApplyResult
  *  when the switch is being turned on, as the bells do. */
 export function applyOccasions(next: OccasionPrefs, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), next), await ctxOf(savedPlace(), lang), (p) => saveOccasions(p.occasions ?? next)))
+}
+
+/** A tap on the wird's reminder (add-on 0072-add174 §4): its switch, its prayer or its minutes; the permission is asked
+ *  only when it is being turned on, as the bells do. Off, it leaves the plan at the next line (notify.ts reschedule). */
+export function applyWirdReminder(next: WirdReminder, lang: string): Promise<ApplyResult> {
+  return queue.tap(async () => applyLocal(LocalNotifications, prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), next), await ctxOf(savedPlace(), lang), (p) => saveWirdReminder(p.wird ?? next)))
 }
 
 /** A new prayer alert sound: saved, its file made ready (the adhan from our server), and the alerts planned again. The

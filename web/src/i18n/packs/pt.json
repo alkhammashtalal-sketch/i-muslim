@@ -1220,6 +1220,27 @@
   "appleDirectionsTo": "Rotas do Apple Maps até {m}",
   "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Como os horários são calculados",
+  "intro": "Os horários são calculados no seu telefone a partir da sua localização e da posição do sol em cada dia, pelo método escolhido.",
+  "method": "Método: {m}",
+  "fajr": "Fajr: quando o sol está {a} abaixo do horizonte",
+  "ishaAngle": "Isha: quando o sol está {a} abaixo do horizonte",
+  "ishaInterval": "Isha: {n} minutos depois do Maghrib",
+  "maghribSunset": "Maghrib: ao pôr do sol",
+  "maghribAngle": "Maghrib: quando o sol está {a} abaixo do horizonte",
+  "asrOne": "Asr, segundo a maioria: quando a sombra de um objeto excede a sua sombra do meio-dia no seu próprio comprimento",
+  "asrTwo": "Asr, segundo a escola hanafita: quando a sombra de um objeto excede a sua sombra do meio-dia no dobro do seu comprimento",
+  "adds": "O método acrescenta minutos fixos: {list}",
+  "listSep": ", ",
+  "seasonal": "Neste método, o Fajr e o Isha acompanham as estações do ano",
+  "highLat": "Muito ao norte, o sol pode não chegar a este ângulo no verão; por isso o Fajr e o Isha são estimados a partir de uma parte da noite",
+  "whyTitle": "Por que a tabela da sua mesquita pode ser diferente?",
+  "whyBody": "Uma mesquita pode seguir outro método ou ângulo, acrescentar alguns minutos por precaução, ou indicar a hora da iqama em vez da do adhan.",
+  "cityAsk": "Parece que você está em outra cidade. Atualizar os horários?",
+  "cityYes": "Sim, atualizar",
+  "cityNo": "Agora não"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Próxima oração",
   "remaining": "Restante",
@@ -2647,7 +2668,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Os seus dados",
-  "hint": "Os seus marcadores, notas, porção diária e configurações ficam só neste aparelho e não são enviados para lugar nenhum. Você pode salvar uma cópia deles em um arquivo e restaurá-la neste ou em outro aparelho.",
+  "hint": "Os seus marcadores, notas, porção diária e configurações são guardados neste aparelho. No iPhone, seus marcadores, sua porção diária e parte das configurações são copiados para sua conta do iCloud, se ela estiver ativada; as notas não são copiadas para lá. Tudo isso também pode estar no backup que o sistema do seu celular faz, se você o ativou. Você pode salvar uma cópia deles em um arquivo e restaurá-la neste ou em outro aparelho.",
   "backup": "Fazer backup dos meus dados",
   "restore": "Restaurar de um backup",
   "confirm": "Os dados do arquivo vão substituir os dados correspondentes neste aparelho, e depois o app abre de novo.",
@@ -2753,6 +2774,13 @@
   "later": "Você pode mudar isso quando quiser em Configurações",
   "silentNow": "Seu telefone está no silencioso ou em Foco, então o som não será ouvido",
   "silentMaybe": "Se o seu telefone estiver no silencioso ou em Foco, o som pode não ser ouvido"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Lembrete do wird de hoje",
+  "when": "{n} minutos depois do {p}",
+  "afterWhich": "Depois de qual oração",
+  "note": "Um lembrete tranquilo por dia; abre o seu wird",
+  "body": "O wird de hoje, quando lhe for conveniente"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Leituras",
@@ -3022,5 +3050,34 @@
   "line.arafah": "Amanhã é o dia de Arafah, segundo o calendário",
   "line.tasua": "Amanhã é Tasu’a, o nono de Muharram, segundo o calendário",
   "line.ashura": "Amanhã é Ashura, o décimo de Muharram, segundo o calendário"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Nossa promessa",
+  "ads": "Sem anúncios.",
+  "tracking": "Sem rastreamento: sem conta e sem nenhuma biblioteca de análise ou rastreamento no aplicativo.",
+  "paid": "Sem pacotes pagos: todo recitador e todo tafsir são gratuitos, sem compras no aplicativo.",
+  "device": "Seus marcadores, notas e progresso são guardados no seu dispositivo e não chegam ao nosso servidor.",
+  "limit": "Para o limite de uso diário, nosso servidor cria, a partir do endereço do seu dispositivo, um código que muda todo dia e é apagado depois de uma semana; o endereço em si não é guardado.",
+  "crash": "O aplicativo não envia relatórios de falhas. É o sistema do seu celular que os envia à Apple ou ao Google, se você permitiu isso nas configurações dele."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Apagar minha atividade",
+  "hint": "Apaga o que o aplicativo guardou da sua atividade neste dispositivo.",
+  "button": "Apagar minha atividade",
+  "confirmTitle": "Será apagado deste dispositivo:",
+  "items.0": "Marcadores, notas e seu último ponto de leitura",
+  "items.1": "Sua porção diária, a khatma, o plano de memorização e suas revisões",
+  "items.2": "Seu progresso nas lições, as metas, as orações marcadas, as contagens do tasbih e dos adhkar e os dias de jejum a repor",
+  "items.3": "A organização de «Seu dia», seu estado hoje e suas perguntas que aguardam resposta",
+  "icloud": "E da sua cópia no iCloud, então pode ser apagado também dos seus outros dispositivos que a usam, e neles os recitadores favoritos, o lembrete da leitura e as opções do contador de tasbih podem voltar a como estavam na instalação.",
+  "withLangPlace": "Apagar também o idioma e a cidade",
+  "keptLangPlace": "O idioma e a cidade ficam, a menos que você os escolha.",
+  "keptDownloads": "As recitações e os mushafs baixados ficam.",
+  "keptSettings": "Suas configurações e alertas ficam como estão neste dispositivo.",
+  "noUndo": "O que é apagado não pode ser recuperado, a não ser de um backup que você salvou antes.",
+  "confirmYes": "Apagar",
+  "cancel": "Cancelar",
+  "failed": "Não foi possível concluir a exclusão agora. Tente de novo.",
+  "later": "Não foi possível carregar seus dados nesta abertura, então apagar fica disponível quando você abrir o aplicativo de novo."
  }
 }

@@ -1089,6 +1089,27 @@
   "appleDirectionsTo": "Apple Maps-də {m} üçün istiqamət",
   "privacyMosquesApple": "Axtarış zamanı təxmini yer, təxminən bir kilometr dəqiqliklə, Apple Maps-ə gedir və bizə çatmır. Məscidləri telefonunuzda məsafəyə görə sıralayırıq, istiqamət isə Google Maps və ya Apple Maps-də açılır."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Vaxtlar necə hesablanır",
+  "intro": "Vaxtlar telefonunuzda, olduğunuz yerə və hər gün günəşin vəziyyətinə görə, seçilmiş üsulla hesablanır.",
+  "method": "Üsul: {m}",
+  "fajr": "Sübh: günəş üfüqdən {a} aşağıda olanda",
+  "ishaAngle": "İşa: günəş üfüqdən {a} aşağıda olanda",
+  "ishaInterval": "İşa: məğribdən {n} dəqiqə sonra",
+  "maghribSunset": "Məğrib: günəş batanda",
+  "maghribAngle": "Məğrib: günəş üfüqdən {a} aşağıda olanda",
+  "asrOne": "Əsr, alimlərin əksəriyyətinə görə: bir əşyanın kölgəsi günortadakı kölgəsindən öz uzunluğu qədər artanda",
+  "asrTwo": "Əsr, Hənəfi məzhəbinə görə: bir əşyanın kölgəsi günortadakı kölgəsindən öz uzunluğunun iki misli qədər artanda",
+  "adds": "Bu üsul sabit dəqiqələr əlavə edir: {list}",
+  "listSep": ", ",
+  "seasonal": "Bu üsulda sübh və işa ilin fəsillərinə uyğun dəyişir",
+  "highLat": "Çox şimalda yayda günəş bu bucağa çatmaya bilər, buna görə sübh və işa gecənin bir hissəsindən təxmin edilir",
+  "whyTitle": "Məscidinizin cədvəli niyə fərqli ola bilər?",
+  "whyBody": "Məscid başqa üsul və ya bucaq götürə, ehtiyat üçün bir neçə dəqiqə əlavə edə, ya da azan yerinə iqamə vaxtını yaza bilər.",
+  "cityAsk": "Deyəsən başqa şəhərdəsiniz. Vaxtları yeniləyim?",
+  "cityYes": "Bəli, yenilə",
+  "cityNo": "İndi yox"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Növbəti namaz",
   "remaining": "Qalan",
@@ -2509,7 +2530,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Məlumatlarınız",
-  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız yalnız bu cihazda saxlanılır və heç yerə göndərilmir. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
+  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız bu cihazda saxlanılır. iPhone-da iCloud açıqdırsa, əlfəcinləriniz, gündəlik virdiniz və bəzi ayarlarınız iCloud hesabınıza kopyalanır; qeydlər ora kopyalanmır. Açmısınızsa, hamısı telefonunuzun sisteminin çıxardığı ehtiyat nüsxəyə də düşə bilər. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
   "backup": "Məlumatlarımın ehtiyat nüsxəsini çıxar",
   "restore": "Ehtiyat nüsxədən bərpa et",
   "confirm": "Fayldakı məlumatlar bu cihazdakı uyğun məlumatların yerini tutacaq, sonra tətbiq yenidən açılacaq.",
@@ -2615,6 +2636,13 @@
   "later": "Bunu istədiyiniz vaxt Ayarlardan dəyişə bilərsiniz",
   "silentNow": "Telefonunuz səssiz və ya Fokus rejimindədir, ona görə də səs eşidilməyəcək",
   "silentMaybe": "Telefonunuz səssiz və ya Fokus rejimindədirsə, səs eşidilməyə bilər"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Bugünkü vird xatırlatması",
+  "when": "{p} namazından {n} dəqiqə sonra",
+  "afterWhich": "Hansı namazdan sonra",
+  "note": "Gündə bir sakit xatırlatma; virdinizi açır",
+  "body": "Bugünkü vird, sizə uyğun olanda"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Qiraətlər",
@@ -2884,5 +2912,34 @@
   "line.arafah": "Təqvimə görə sabah Ərəfə günüdür",
   "line.tasua": "Təqvimə görə sabah Tasua, Məhərrəmin doqquzudur",
   "line.ashura": "Təqvimə görə sabah Aşura, Məhərrəmin onudur"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Vədimiz",
+  "ads": "Reklam yoxdur.",
+  "tracking": "İzləmə yoxdur: hesab yoxdur, tətbiqdə analitika və ya izləmə kitabxanası yoxdur.",
+  "paid": "Ödənişli paket yoxdur: hər qari və hər təfsir pulsuzdur, tətbiqdaxili alış yoxdur.",
+  "device": "Əlfəcinləriniz, qeydləriniz və irəliləyişiniz cihazınızda saxlanılır və serverimizə çatmır.",
+  "limit": "Gündəlik istifadə limiti üçün serverimiz cihazınızın ünvanından hər gün dəyişən və bir həftə sonra silinən bir kod düzəldir; ünvanın özü saxlanılmır.",
+  "crash": "Tətbiq qəza hesabatı göndərmir. Telefonunuzun ayarlarında icazə vermisinizsə, telefonunuzun sistemi onları Apple və ya Google-a göndərir."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Fəaliyyətimi sil",
+  "hint": "Tətbiqin bu cihazda saxladığı fəaliyyətinizi silir.",
+  "button": "Fəaliyyətimi sil",
+  "confirmTitle": "Bu cihazdan silinəcək:",
+  "items.0": "Əlfəcinlər, qeydlər və son oxu yeri",
+  "items.1": "Gündəlik vird, xətm, hifz planı və təkrarları",
+  "items.2": "Dərslərdəki irəliləyiş, hədəflər, qeyd olunan namazlar, təsbeh və zikr sayları və qəza orucları",
+  "items.3": "«Gününüz» düzümü, bu günkü vəziyyətiniz və cavab gözləyən suallarınız",
+  "icloud": "Həm də iCloud-dakı nüsxənizdən; ona görə onu istifadə edən digər cihazlarınızdan da silinə bilər və orada seçilmiş qarilər, vird xatırlatması və təsbeh sayğacının seçimləri quraşdırma vaxtındakı halına qayıda bilər.",
+  "withLangPlace": "Dili və şəhəri də sil",
+  "keptLangPlace": "Siz seçməsəniz, dil və şəhər qalır.",
+  "keptDownloads": "Yüklənmiş tilavətlər və mushaflar qalır.",
+  "keptSettings": "Ayarlarınız və bildirişləriniz bu cihazda olduğu kimi qalır.",
+  "noUndo": "Silinən geri qaytarıla bilməz, yalnız əvvəl saxladığınız ehtiyat nüsxədən qaytarıla bilər.",
+  "confirmYes": "Sil",
+  "cancel": "Ləğv et",
+  "failed": "Silmə indi tamamlana bilmədi. Yenidən cəhd edin.",
+  "later": "Məlumatlarınız bu açılışda yüklənə bilmədi, ona görə silmə tətbiqi yenidən açanda mümkün olacaq."
  }
 }

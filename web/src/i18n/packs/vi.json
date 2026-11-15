@@ -1174,6 +1174,27 @@
   "appleDirectionsTo": "Chỉ đường Apple Maps đến {m}",
   "privacyMosquesApple": "Khi bạn tìm kiếm, một vị trí gần đúng, khoảng một kilômét, được gửi đến Apple Maps và không đến với chúng tôi. Chúng tôi sắp xếp các Masjid theo khoảng cách trên điện thoại của bạn, và chỉ đường mở trong Google Maps hoặc Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Cách tính giờ lễ nguyện",
+  "intro": "Giờ lễ nguyện được tính ngay trên điện thoại của bạn, từ vị trí của bạn và vị trí của mặt trời mỗi ngày, theo phương pháp đã chọn.",
+  "method": "Phương pháp: {m}",
+  "fajr": "Fajr: khi mặt trời ở dưới đường chân trời {a}",
+  "ishaAngle": "Isha: khi mặt trời ở dưới đường chân trời {a}",
+  "ishaInterval": "Isha: {n} phút sau Maghrib",
+  "maghribSunset": "Maghrib: lúc mặt trời lặn",
+  "maghribAngle": "Maghrib: khi mặt trời ở dưới đường chân trời {a}",
+  "asrOne": "Asr, theo đa số học giả: khi bóng của một vật dài hơn bóng buổi trưa của nó bằng chính chiều dài vật đó",
+  "asrTwo": "Asr, theo trường phái Hanafi: khi bóng của một vật dài hơn bóng buổi trưa của nó một khoảng bằng hai lần chiều dài vật đó",
+  "adds": "Phương pháp này cộng thêm số phút cố định: {list}",
+  "listSep": ", ",
+  "seasonal": "Theo phương pháp này, Fajr và Isha thay đổi theo các mùa trong năm",
+  "highLat": "Ở vùng rất xa về phía bắc, mặt trời có thể không xuống tới góc này vào mùa hè, nên Fajr và Isha được ước tính từ một phần của đêm",
+  "whyTitle": "Vì sao lịch của Masjid nơi bạn có thể khác?",
+  "whyBody": "Masjid có thể theo phương pháp hoặc góc khác, cộng thêm vài phút để thận trọng, hoặc ghi giờ iqamah thay vì giờ adhan.",
+  "cityAsk": "Có vẻ bạn đang ở một thành phố khác. Cập nhật giờ lễ nguyện nhé?",
+  "cityYes": "Có, cập nhật",
+  "cityNo": "Để sau"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Lễ nguyện Salah tiếp theo",
   "remaining": "Còn lại",
@@ -2587,7 +2608,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Dữ liệu của bạn",
-  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn chỉ được lưu trên thiết bị này và không gửi đi đâu cả. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
+  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn được lưu trên thiết bị này. Trên iPhone, nếu iCloud đang bật, dấu trang, phần đọc hằng ngày và một số cài đặt của bạn được sao chép vào tài khoản iCloud của bạn; ghi chú không được sao chép lên đó. Nếu bạn đã bật sao lưu điện thoại, tất cả cũng có thể nằm trong bản sao lưu mà hệ thống điện thoại của bạn tạo ra. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
   "backup": "Sao lưu dữ liệu của tôi",
   "restore": "Khôi phục từ bản sao lưu",
   "confirm": "Dữ liệu trong tệp sẽ thay thế dữ liệu tương ứng trên thiết bị này, rồi ứng dụng sẽ mở lại.",
@@ -2693,6 +2714,13 @@
   "later": "Bạn có thể đổi bất cứ lúc nào trong Cài đặt",
   "silentNow": "Điện thoại của bạn đang ở chế độ im lặng hoặc Tập trung, nên sẽ không nghe thấy âm thanh",
   "silentMaybe": "Nếu điện thoại của bạn ở chế độ im lặng hoặc Tập trung, có thể sẽ không nghe thấy âm thanh"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Nhắc phần wird hôm nay",
+  "when": "{n} phút sau {p}",
+  "afterWhich": "Sau lễ nguyện Salah nào",
+  "note": "Một lời nhắc nhẹ nhàng mỗi ngày; mở phần wird của bạn",
+  "body": "Phần wird hôm nay, khi nào bạn tiện"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Các cách đọc",
@@ -2962,5 +2990,34 @@
   "line.arafah": "Theo lịch, ngày mai là Ngày Arafah",
   "line.tasua": "Theo lịch, ngày mai là Tasu’a, ngày chín tháng Muharram",
   "line.ashura": "Theo lịch, ngày mai là Ashura, ngày mười tháng Muharram"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Lời hứa của chúng tôi",
+  "ads": "Không quảng cáo.",
+  "tracking": "Không theo dõi: không tài khoản, và không có thư viện phân tích hay theo dõi nào trong ứng dụng.",
+  "paid": "Không có gói trả phí: mọi Qari và mọi Tafsir đều miễn phí, không có mua hàng trong ứng dụng.",
+  "device": "Dấu trang, ghi chú và tiến độ của bạn được giữ trên thiết bị của bạn và không đến máy chủ của chúng tôi.",
+  "limit": "Để giới hạn mức dùng mỗi ngày, máy chủ của chúng tôi tạo từ địa chỉ thiết bị của bạn một mã đổi mỗi ngày và bị xóa sau một tuần; bản thân địa chỉ không được lưu.",
+  "crash": "Ứng dụng không gửi báo cáo sự cố. Hệ thống điện thoại của bạn gửi chúng cho Apple hoặc Google nếu bạn đã cho phép trong phần cài đặt."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Xóa hoạt động của tôi",
+  "hint": "Xóa những gì ứng dụng đã lưu về hoạt động của bạn trên thiết bị này.",
+  "button": "Xóa hoạt động của tôi",
+  "confirmTitle": "Sẽ bị xóa khỏi thiết bị này:",
+  "items.0": "Dấu trang, ghi chú và chỗ đọc gần nhất",
+  "items.1": "Wird hằng ngày, Khatm, kế hoạch học thuộc và các lần ôn",
+  "items.2": "Tiến độ trong các bài học, mục tiêu, các lần Salah đã đánh dấu, số lần tasbih và adhkar, và số ngày nhịn chay cần bù",
+  "items.3": "Cách sắp xếp «Ngày của bạn», tình trạng hôm nay của bạn và các câu hỏi của bạn đang chờ trả lời",
+  "icloud": "Và khỏi bản sao của bạn trong iCloud, nên có thể cũng bị xóa trên các thiết bị khác của bạn dùng nó, và trên đó các Qari yêu thích, lời nhắc phần đọc và các tùy chọn của bộ đếm Tasbih có thể trở về như lúc cài đặt.",
+  "withLangPlace": "Xóa cả ngôn ngữ và thành phố",
+  "keptLangPlace": "Ngôn ngữ và thành phố được giữ lại trừ khi bạn chọn.",
+  "keptDownloads": "Các bài đọc và Mushaf đã tải xuống được giữ lại.",
+  "keptSettings": "Cài đặt và thông báo của bạn trên thiết bị này được giữ nguyên.",
+  "noUndo": "Những gì đã xóa không thể khôi phục, trừ khi từ bản sao lưu bạn đã lưu trước đó.",
+  "confirmYes": "Xóa",
+  "cancel": "Hủy",
+  "failed": "Chưa thể hoàn tất việc xóa lúc này. Vui lòng thử lại.",
+  "later": "Không thể tải dữ liệu của bạn trong lần mở này, nên bạn có thể xóa khi mở lại ứng dụng."
  }
 }
