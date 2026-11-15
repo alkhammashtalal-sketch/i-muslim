@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -24,6 +24,7 @@ import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
 import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
+import { meaningOf } from '../../web/src/v2/cards/decks'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const DATA = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
@@ -65,6 +66,14 @@ function row(lang: string, id: string, ar: string, sentences: string[], back: st
   }
 }
 const errorsOf = async (r: Row, lang: string, ctx: ReturnType<typeof ctxFor>) => ((await checkMuyassarRow(r, lang, ctx)) as { errors: string[] }).errors
+/** Decision 65: the app's guard (alignedCheck) is read without a partial quote the row declares in `partialQuotes` and
+ *  keeps as the ayah's Arabic bytes (Urdu, decision 62), as a kept hadith is read without its Arabic (decision 31): those
+ *  bytes, and only those (what the checker's partialQuotesOf finds and sets aside), are taken out before the check and
+ *  the rest is checked. They become spaces of their own length, so the length guard still reads the row as written. */
+async function sentencesForGuard(r: Row, lang: string, ctx: Record<string, unknown> = {}): Promise<string[]> {
+  const { exempt } = (await partialQuotesOf(r, lang, ctx)) as { exempt: string[] }
+  return exempt.length ? r.sentences.map((s) => exempt.reduce((a, w) => a.split(w).join(' '.repeat(w.length)), s)) : r.sentences
+}
 
 describe('A1 batch 1: the checker of the Muyassar drafts', () => {
   const ctx = ctxFor('de', { 'quran:1:1': AR })
@@ -187,6 +196,63 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
   })
 })
 
+describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no mark', () => {
+  // a made-up Muyassar-like sentence repeating the made-up AYAH whole, then explaining it (not source texts)
+  const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
+  const human = { ms: 'Teks ayat rekaan untuk ujian sahaja', ur: 'صرف آزمائش کے لیے بنائی گئی آیت کا متن' }
+  const quote = (lang: 'ms' | 'ur') => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: lang === 'ms' ? 'ms_basmeih' : 'ur_jalandhry', source: 'test', text: human[lang] })
+  const s = {
+    ms: [`“${human.ms}” [al-Fatihah 1:1, terjemahan makna Basmeih], iaitu kata-kata yang kami tulis untuk ujian sahaja, bukan untuk tujuan lain.`],
+    ur: [`[${human.ur}] (سورہ فاتحہ 1:1)، یعنی وہ بات جو ہم نے صرف تجربے کے لیے لکھی، کسی اور مقصد کے لیے نہیں۔`],
+  }
+  const b = ['"[the human translation of 1:1]" [1:1], that is, words we wrote for the test alone, not for any other purpose.']
+  it('takes the ayah’s human translation from our data, verbatim with its reference, in Malay and in Urdu', async () => {
+    for (const lang of ['ms', 'ur'] as const) {
+      const c = ctxFor(lang, { 'quran:1:1': ar }, { '1:1': human[lang] })
+      expect(await errorsOf(row(lang, 'quran:1:1', ar, s[lang], b, { humanQuotes: [quote(lang)] }), lang, c), lang).toEqual([])
+      // a text that is not the data's translation is refused
+      expect((await errorsOf(row(lang, 'quran:1:1', ar, s[lang], b, { humanQuotes: [{ ...quote(lang), text: human[lang].slice(1) + 'x' }] }), lang, c)).join(), lang).toMatch(/not in the translation verbatim|is not in/)
+    }
+  })
+  it('refuses the whole ayah kept as its Arabic in Urdu: four of its words', async () => {
+    const c = ctxFor('ur', { 'quran:1:1': ar })
+    const kept = [`(${AYAH})، یعنی وہ بات جو ہم نے صرف تجربے کے لیے لکھی، کسی اور مقصد کے لیے نہیں۔`]
+    expect((await errorsOf(row('ur', 'quran:1:1', ar, kept, b), 'ur', c)).join()).toMatch(/copies_protected_text/)
+  })
+})
+
+describe('A1 batch 9 (decision 74): a human translation with a footnote mark is quoted as the app shows it, the mark off', () => {
+  // a made-up Muyassar-like sentence repeating the made-up AYAH whole, and a made-up human translation of it with a
+  // footnote mark, a translator's parenthesis after it and an exclamation mark (not source texts)
+  const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
+  const raw = 'Texto de prova;[1](comentário do tradutor) Ó leitor![2]'
+  const shown = 'Texto de prova;(comentário do tradutor) Ó leitor!'
+  const c = ctxFor('pt', { 'quran:1:1': ar }, { '1:1': raw })
+  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text })
+  const sent = (text: string) => [`"${text}" [1:1, Nasr], isto é, palavras que escrevemos só para a prova, não para outro fim.`]
+  const b = ['"[the human translation of 1:1]" [1:1, in the Sahih International translation], that is, words we wrote for the test alone, not for any other end.']
+  const mk = (text: string) => row('pt', 'quran:1:1', ar, sent(text), b, { humanQuotes: [q(text)] })
+
+  it('takes the marks off by the app’s own rule (the cards’ meaningOf), the parenthesis kept', () => {
+    expect(shownMeaning(raw)).toBe(shown)
+    for (const t of [raw, 'Mas os[1] que renegam.', 'Não lhe[1] fizemos?', 'چاہے[1] ، اور', 'Sem marca alguma.', 'a [12] b [3], c[4].'])
+      expect(shownMeaning(t), t).toBe(meaningOf({ meaning: { lang: 'pt', text: t, translator: 'x', footnotes: null }, text_en: null }, 'pt')!.text)
+  })
+
+  it('passes the quote equal to the shown form, its exclamation mark exempt (decision 47)', async () => {
+    expect(await errorsOf(mk(shown), 'pt', c)).toEqual([])
+  })
+
+  it('refuses the quote cut before the mark (a prefix), and the quote with the mark left in', async () => {
+    const cut = (await errorsOf(mk('Texto de prova;'), 'pt', c)).join()
+    expect(cut).toMatch(/not the whole of portuguese_nasr 1:1 as the app shows it/)
+    const kept = (await errorsOf(mk(raw), 'pt', c)).join()
+    expect(kept).toMatch(/keeps a footnote mark/)
+    // neither is exempt: the exclamation mark is read as ours
+    expect(kept).toMatch(/exclamation/)
+  })
+})
+
 describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes in «…» or "…" with no reference, or names with no mark', () => {
   // a made-up ayah and a made-up Muyassar-like text quoting four of its words (not source texts)
   const AYAH_D = 'قَالَ إِنَّهُ نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ وَحْدَهُ'
@@ -202,6 +268,14 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
   it('passes such a quote when partialQuotes names the ayah: the ayah’s Arabic bytes in Urdu, a transliteration in parentheses in Malay', async () => {
     expect(await errorsOf(row('ur', 'quran:1:1', ar, ur(WORDS), urBack, { partialQuotes: ['9:9'] }), 'ur', ctxD('ur', ar))).toEqual([])
     expect(await errorsOf(row('ms', 'quran:1:1', ar, ms, msBack, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).toEqual([])
+  })
+
+  it('decision 70: a transliteration may open with an apostrophe for an ayn or a hamza right after the parenthesis', async () => {
+    const msA = ['Lalu dia berkata: Ia dimulakan dengan (\'nassu ayatin mustana\'in lil-ikhtibar), maka ketahuilah.']
+    const backA = ['Then she said: it begins with (\'nassu ayatin mustana\'in lil-ikhtibar), so know it.']
+    expect(await errorsOf(row('ms', 'quran:1:1', ar, msA, backA, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).toEqual([])
+    const bare = ['Lalu dia berkata: Ia dimulakan dengan (\'), maka ketahuilah.']
+    expect((await errorsOf(row('ms', 'quran:1:1', ar, bare, backA, { partialQuotes: ['9:9'] }), 'ms', ctxD('ms', ar))).join()).toMatch(/in parentheses, in transliteration/)
   })
 
   it('refuses the same span without the declaration: the four-word rule stands, a quotation mark does not hide the words', async () => {
@@ -230,6 +304,38 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: ['9:9'] }), 'ms', c)).join()).toMatch(/strict part of that ayah/)
     expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: [{ ref: '9:9', ar: 'نص آية مصطنع للتجربة' }] }), 'ms', c)).join()).toMatch(/not the Muyassar's own words/)
     expect((await errorsOf(row('ms', 'quran:1:1', plain, msPlain, back, { partialQuotes: [{ ref: '9:9', ar: 'وقال لهم' }] }), 'ms', c)).join()).toMatch(/strict part of that ayah/)
+  })
+
+  it('decision 71: «ة» and «ه» are one letter when the Muyassar’s words are matched to the ayah (ur 9:20 «درجه» for «درجة»); the quote stays the ayah’s bytes', async () => {
+    const AYAH_T = 'قَالَ إِنَّ لَهُ دَرَجَةً عَظِيمَةً عِندَ اللَّهِ'
+    const arT = 'فقال: له درجه عظيمه عند الله، فاعلموا.'
+    const c = { ...ctxFor('ur', { 'quran:1:1': arT }), ayah: () => ({ ar: AYAH_T, en: null }), ayahText: (ref: string) => (ref === '9:9' ? AYAH_T : null) }
+    const quoted = ['تو اس نے کہا: (لَهُ دَرَجَةً عَظِيمَةً عِندَ اللَّهِ)، تو جان لو۔']
+    const r = row('ur', 'quran:1:1', arT, quoted, ['Then he said: (the ayah\'s Arabic words, kept as they are), so know it.'], { partialQuotes: [{ ref: '9:9', ar: 'له درجه عظيمه عند الله' }] })
+    const found = (await partialQuotesOf(r, 'ur', c)) as { errors: string[]; exempt: string[] }
+    expect(found.errors).toEqual([])
+    expect(found.exempt).toEqual(['لَهُ دَرَجَةً عَظِيمَةً عِندَ اللَّهِ'])
+    // the quote written in the translation must still be the ayah's own bytes, not the Muyassar's «ه»
+    const bad = ['تو اس نے کہا: (لَهُ دَرَجَهً عَظِيمَهً عِندَ اللَّهِ)، تو جان لو۔']
+    expect(((await partialQuotesOf({ ...r, sentences: bad }, 'ur', c)) as { errors: string[] }).errors.join()).toMatch(/byte for byte/)
+  })
+
+  it('decision 65: the app’s guard is read without the declared quote, and an undeclared copy still fails', async () => {
+    // six of the made-up ayah's seven words: the guard sees four of them between the quotation marks
+    const six = 'إِنَّهُ نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ وَحْدَهُ'
+    const ar6 = 'فقالت: "إنه نص آية مصطنع للاختبار وحده" فاعلموا.'
+    const c = ctxD('ur', ar6)
+    const guard = async (r: Row) => alignedCheck({ sentences: await sentencesForGuard(r, 'ur', c) }, splitSentences(r.ar), 'ur', [AYAH_D]).rejected
+    const declared = row('ur', 'quran:1:1', ar6, ur(six), urBack, { partialQuotes: ['9:9'] })
+    expect(await errorsOf(declared, 'ur', c)).toEqual([])
+    // the guard on the row as written refuses the ayah's words; read without the declared span, it passes
+    expect(alignedCheck({ sentences: declared.sentences }, splitSentences(ar6), 'ur', [AYAH_D]).rejected).toBe('copies_protected_text')
+    expect(await guard(declared)).toBeNull()
+    // the same words with no declaration: nothing is taken out
+    expect(await guard(row('ur', 'quran:1:1', ar6, ur(six), urBack))).toBe('copies_protected_text')
+    // a declared quote does not cover four words of the ayah copied elsewhere in the row
+    const extra = [`تو اس نے کہا: یہ "${six}" سے شروع ہوتا ہے اور آية مصطنع للاختبار وحده تو جان لو۔`]
+    expect(await guard(row('ur', 'quran:1:1', ar6, extra, urBack, { partialQuotes: ['9:9'] }))).toBe('copies_protected_text')
   })
 })
 
@@ -326,7 +432,7 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
     for (const [lang, s] of Object.entries(r.stats)) expect(s.rows, lang).toBeGreaterThan(0)
   }, 120_000)
 
-  it('every draft passes the app’s own structural guard (alignedCheck), and is marked machine with no reviewer yet', () => {
+  it('every draft passes the app’s own structural guard (alignedCheck), and is marked machine with no reviewer yet', async () => {
     const ayah = new Map<string, string>()
     for (const l of fs.readFileSync(path.join(ROOT, 'data/processed/quran.jsonl'), 'utf8').split('\n')) {
       if (!l.trim()) continue
@@ -340,7 +446,8 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
       const d = JSON.parse(fs.readFileSync(f, 'utf8')) as { rows: (Row & { status: string; reviewer: null; label: string; hadithQuotes?: { ar: string }[]; humanQuotes?: { text: string }[] })[] }
       for (const r of d.rows) {
         n++
-        const g = alignedCheck({ sentences: r.sentences }, splitSentences(r.ar), lang, [ayah.get(r.id) ?? ''])
+        // decision 65: a declared partial quote kept as the ayah's Arabic bytes is set aside; the rest is checked
+        const g = alignedCheck({ sentences: await sentencesForGuard(r, lang) }, splitSentences(r.ar), lang, [ayah.get(r.id) ?? ''])
         // a hadith kept in Arabic (decisions-1.3 #31) is the Muyassar's own bytes: the script is read without it
         const hq = r.hadithQuotes ?? []
         if (hq.length) {
