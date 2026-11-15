@@ -3504,34 +3504,15 @@
      ]
     },
     "status": "draft"
-   },
-   "s.jalsat": {
-    "ar": "جلسة الاستراحة",
-    "translit": "jalsat al-istirāḥa",
-    "render": "das kurze Sitzen zum Ausruhen (Dschalsat al-istirāḥa)",
-    "forms": [
-     "Dschalsat al-istirāḥa"
-    ],
-    "back": "the short sitting for rest (jalsat al-istiraha)",
-    "hadeethenc": null,
-    "status": "draft",
-    "note": "Decision 97; «Ruhesitz» is German for a retirement residence and is not used."
-   },
-   "s.karamat": {
-    "ar": "كرامات الأولياء",
-    "arForms": [
-     "كرامة الأولياء"
-    ],
-    "translit": "karāmāt al-awliyāʾ",
-    "render": "Wunder der Gottesfreunde (Karāmāt al-Awliyāʾ)",
-    "forms": [
-     "Karāmāt al-Awliyāʾ"
-    ],
-    "back": "the miracles of the friends of Allah (karamat al-awliya)",
-    "hadeethenc": null,
-    "status": "draft",
-    "note": "Decision 97; decision 32 took «Freunde» for the awliya."
    }
+  },
+  "decision97": {
+   "about": "Decision 97 (batch 6): the three German forms from HadeethEnc de, meaning first then the pronunciation. s.tawhid above renders «Monotheismus (Tauhid)»; the two below are phrases that are not among the 42 recurring terms, so they are recorded here and checked by the reviewer, not by the term checker.",
+   "forms": {
+    "جلسة الاستراحة": "das kurze Sitzen zum Ausruhen (Dschalsat al-istirāḥa)",
+    "كرامات الأولياء": "Wunder der Gottesfreunde (Karāmāt al-Awliyāʾ)"
+   },
+   "status": "draft"
   }
  }
 }
