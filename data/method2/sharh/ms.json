@@ -978,6 +978,74 @@
    "reviewer": null
   },
   {
+   "id": "3534:sharh",
+   "hadith": "3534",
+   "field": "sharh",
+   "ar": "بَيّنَ النبيُّ صلى الله عليه وسلم أنَّ مِن شروط صِحةِ الصلاةِ: الطهارةُ، فيَجبُ على مَن أرادَ الصلاةَ أنْ يتوضأ إنْ كان قد حصل منه ناقِضٌ من نواقض الوضوء؛ كالغائط أو البول أو النوم أو غيرِها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3534",
+   "sentences": [
+    "Nabi ﷺ menjelaskan bahawa antara syarat sah solat ialah bersuci, maka wajib atas sesiapa yang hendak solat berwuduk jika telah berlaku daripadanya salah satu pembatal wuduk;",
+    "seperti buang air besar, kencing, tidur atau selainnya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ menjelaskan bahawa antara syarat sah solat ialah bersuci, maka wajib atas sesiapa yang hendak solat berwuduk jika telah berlaku daripadanya salah satu pembatal wuduk; seperti buang air besar, kencing, tidur atau selainnya.",
+   "backSentences": [
+    "The Prophet ﷺ explained that among the conditions for the validity of prayer is purification, so it is obligatory upon whoever wants to pray to perform wudu if one of the nullifiers of wudu has occurred from him;",
+    "such as defecation, urination, sleep or others."
+   ],
+   "backTranslation": "The Prophet ﷺ explained that among the conditions for the validity of prayer is purification, so it is obligatory upon whoever wants to pray to perform wudu if one of the nullifiers of wudu has occurred from him; such as defecation, urination, sleep or others.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3534:benefits",
+   "hadith": "3534",
+   "field": "benefits",
+   "ar": [
+    "صلاةُ المُحْدِثِ لا تُقبل حتى يتطهرَ بالغسل من الحَدَث الأكبر وبالوضوء من الأصغر.",
+    "الوضوء هو أَخْذُ ماءٍ وإدارته في الفم وإخراجه، ثم سحب الماء بنَفَسه إلى باطن أنفه، ثم إخراجه ونثره، ثم غسل وجهه ثلاث مرات، ثم غسل يديه مع المرفقين ثلاثًا، ثم مسح جميع رأسه مرة واحدة، ثم غسل رجليه مع الكعبين ثلاثًا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3534",
+   "sentences": [
+    "Solat orang yang berhadas tidak diterima sehingga dia bersuci dengan mandi daripada hadas besar dan dengan wuduk daripada hadas kecil.",
+    "Wuduk ialah mengambil air dan memutarkannya dalam mulut lalu mengeluarkannya, kemudian menyedut air dengan nafasnya ke dalam hidungnya, kemudian mengeluarkannya dan menghembusnya, kemudian membasuh mukanya tiga kali, kemudian membasuh kedua-dua tangannya hingga ke siku tiga kali, kemudian menyapu seluruh kepalanya sekali, kemudian membasuh kedua-dua kakinya hingga ke buku lali tiga kali."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Solat orang yang berhadas tidak diterima sehingga dia bersuci dengan mandi daripada hadas besar dan dengan wuduk daripada hadas kecil.",
+    "Wuduk ialah mengambil air dan memutarkannya dalam mulut lalu mengeluarkannya, kemudian menyedut air dengan nafasnya ke dalam hidungnya, kemudian mengeluarkannya dan menghembusnya, kemudian membasuh mukanya tiga kali, kemudian membasuh kedua-dua tangannya hingga ke siku tiga kali, kemudian menyapu seluruh kepalanya sekali, kemudian membasuh kedua-dua kakinya hingga ke buku lali tiga kali."
+   ],
+   "backSentences": [
+    "The prayer of one in a state of impurity is not accepted until he purifies himself by the bath from the greater impurity and by wudu from the lesser.",
+    "Wudu is taking water and swirling it in the mouth and spitting it out, then drawing water with his breath into the inside of his nose, then expelling it and blowing it out, then washing his face three times, then washing both his hands up to the elbows three times, then wiping all of his head once, then washing both his feet up to the ankles three times."
+   ],
+   "backTranslation": "The prayer of one in a state of impurity is not accepted until he purifies himself by the bath from the greater impurity and by wudu from the lesser. Wudu is taking water and swirling it in the mouth and spitting it out, then drawing water with his breath into the inside of his nose, then expelling it and blowing it out, then washing his face three times, then washing both his hands up to the elbows three times, then wiping all of his head once, then washing both his feet up to the ankles three times.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "3700:sharh",
    "hadith": "3700",
    "field": "sharh",
@@ -1129,6 +1197,137 @@
     "s.saw",
     "s.taala"
    ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3755:sharh",
+   "hadith": "3755",
+   "field": "sharh",
+   "ar": "كَانَ النبيُّ صلى الله عليه وسلم إذا جاء العَشر الأواخر من رمضان يَجتهد فيها بالعبادة والطاعة، ويُبالِغ في أنواع الخيرات وأصناف المَبَرَّات والعبادات أكثر مما يجتهد في غيره؛ وذلك لِعِظَم وفضل تلك الليالي، وطلبًا لليلة القدر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Apabila tiba sepuluh malam terakhir Ramadan, Nabi ﷺ bersungguh-sungguh padanya dalam ibadah dan ketaatan, dan baginda bersangatan dalam pelbagai jenis kebaikan, pelbagai amalan kebajikan dan ibadah lebih daripada kesungguhan baginda pada selainnya;",
+    "dan itu kerana kebesaran dan keutamaan malam-malam itu, dan kerana mencari Malam Lailatulqadar."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Apabila tiba sepuluh malam terakhir Ramadan, Nabi ﷺ bersungguh-sungguh padanya dalam ibadah dan ketaatan, dan baginda bersangatan dalam pelbagai jenis kebaikan, pelbagai amalan kebajikan dan ibadah lebih daripada kesungguhan baginda pada selainnya; dan itu kerana kebesaran dan keutamaan malam-malam itu, dan kerana mencari Malam Lailatulqadar.",
+   "backSentences": [
+    "When the last ten nights of Ramadan came, the Prophet ﷺ strove in them in worship and obedience, and he went to great lengths in all kinds of good, all kinds of righteous deeds and acts of worship, more than his striving in other than it;",
+    "and that is because of the greatness and merit of those nights, and in seeking the Night of Lailatulqadar."
+   ],
+   "backTranslation": "When the last ten nights of Ramadan came, the Prophet ﷺ strove in them in worship and obedience, and he went to great lengths in all kinds of good, all kinds of righteous deeds and acts of worship, more than his striving in other than it; and that is because of the greatness and merit of those nights, and in seeking the Night of Lailatulqadar.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3755:benefits",
+   "hadith": "3755",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار مِن البِرِّ ووجوه الطاعات في شهر رمضان عامة والعشر الأخيرة منه خاصة.",
+    "العشر الأواخر من رمضان تبدأ من الليلة الحادية والعشرين إلى نهاية الشهر.",
+    "استحباب اغْتِنَام الأوقات الفاضلة بالطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Galakan memperbanyak kebajikan dan pelbagai bentuk ketaatan pada bulan Ramadan secara umum dan pada sepuluh terakhir daripadanya secara khusus.",
+    "Sepuluh malam terakhir Ramadan bermula dari malam kedua puluh satu hingga akhir bulan.",
+    "Disunatkan merebut waktu-waktu yang afdal dengan ketaatan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Galakan memperbanyak kebajikan dan pelbagai bentuk ketaatan pada bulan Ramadan secara umum dan pada sepuluh terakhir daripadanya secara khusus.",
+    "Sepuluh malam terakhir Ramadan bermula dari malam kedua puluh satu hingga akhir bulan.",
+    "Disunatkan merebut waktu-waktu yang afdal dengan ketaatan."
+   ],
+   "backSentences": [
+    "Urging the increase of righteousness and various forms of obedience in the month of Ramadan in general and in its last ten in particular.",
+    "The last ten nights of Ramadan begin from the twenty-first night until the end of the month.",
+    "It is recommended to seize the virtuous times with acts of obedience."
+   ],
+   "backTranslation": "Urging the increase of righteousness and various forms of obedience in the month of Ramadan in general and in its last ten in particular. The last ten nights of Ramadan begin from the twenty-first night until the end of the month. It is recommended to seize the virtuous times with acts of obedience.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4196:sharh",
+   "hadith": "4196",
+   "field": "sharh",
+   "ar": "يُخبِرُ النبيُّ صلى الله عليه وسلم أنَّ مَن صام شهر رمضان إيمانًا بالله، وتصديقًا بفَرْضِيَّةِ الصيام وما أعدَّ الله تعالى للصائمين مِن جَزيل الأجور والثواب، قاصدًا به وجهَ الله تعالى لا رياء ولا سُمْعَة، غُفرتْ له ذنوبُه الماضية.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4196",
+   "sentences": [
+    "Nabi ﷺ memberitahu bahawa sesiapa yang berpuasa pada bulan Ramadan kerana beriman kepada Allah, dan membenarkan kewajipan puasa serta apa yang Allah Taala sediakan untuk orang yang berpuasa daripada pahala yang banyak dan ganjaran, dengan mengharapkan Wajah Allah Taala, bukan kerana menunjuk-nunjuk (riak) dan bukan kerana mahu didengar (sum'ah), nescaya diampunkan dosa-dosanya yang lalu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ memberitahu bahawa sesiapa yang berpuasa pada bulan Ramadan kerana beriman kepada Allah, dan membenarkan kewajipan puasa serta apa yang Allah Taala sediakan untuk orang yang berpuasa daripada pahala yang banyak dan ganjaran, dengan mengharapkan Wajah Allah Taala, bukan kerana menunjuk-nunjuk (riak) dan bukan kerana mahu didengar (sum'ah), nescaya diampunkan dosa-dosanya yang lalu.",
+   "backSentences": [
+    "The Prophet ﷺ informs that whoever fasts the month of Ramadan out of belief in Allah, and affirming the obligation of fasting and what Allah Taala has prepared for those who fast of abundant reward and recompense, seeking the Face of Allah Taala, not out of showing off (riya) and not out of wanting to be heard of (sum'ah), his past sins will be forgiven."
+   ],
+   "backTranslation": "The Prophet ﷺ informs that whoever fasts the month of Ramadan out of belief in Allah, and affirming the obligation of fasting and what Allah Taala has prepared for those who fast of abundant reward and recompense, seeking the Face of Allah Taala, not out of showing off (riya) and not out of wanting to be heard of (sum'ah), his past sins will be forgiven.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4196:benefits",
+   "hadith": "4196",
+   "field": "benefits",
+   "ar": [
+    "فضل الإخلاص وأهميته في صيام رمضان وغيره من الأعمال الصالحة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4196",
+   "sentences": [
+    "Keutamaan ikhlas dan kepentingannya dalam puasa Ramadan dan amal-amal soleh yang lain."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "Keutamaan ikhlas dan kepentingannya dalam puasa Ramadan dan amal-amal soleh yang lain."
+   ],
+   "backSentences": [
+    "The merit of sincerity and its importance in the fasting of Ramadan and other righteous deeds."
+   ],
+   "backTranslation": "The merit of sincerity and its importance in the fasting of Ramadan and other righteous deeds.",
+   "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -1398,6 +1597,70 @@
     "s.ummah"
    ],
    "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Nabi ﷺ melarang berpuasa pada hari Jumaat, kecuali jika dikaitkan dengannya puasa sehari sebelumnya atau sesudahnya, atau ia termasuk dalam puasa yang sudah menjadi kebiasaan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ melarang berpuasa pada hari Jumaat, kecuali jika dikaitkan dengannya puasa sehari sebelumnya atau sesudahnya, atau ia termasuk dalam puasa yang sudah menjadi kebiasaan.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on Friday, unless the fast of a day before it or after it is joined to it, or it falls within a habitual fast."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on Friday, unless the fast of a day before it or after it is joined to it, or it falls within a habitual fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Larangan berpuasa «يوم الجمعة إلا أن يصوم يوما قبله أو» sehari selepasnya.",
+    "Hikmah perundangan Islam, apabila dibezakan antara puasa dua hari raya dan hari Jumaat."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Larangan berpuasa «يوم الجمعة إلا أن يصوم يوما قبله أو» sehari selepasnya.",
+    "Hikmah perundangan Islam, apabila dibezakan antara puasa dua hari raya dan hari Jumaat."
+   ],
+   "backSentences": [
+    "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» a day after it.",
+    "The wisdom of Islamic legislation, in that a distinction is made between fasting on the two Eid days and on Friday."
+   ],
+   "backTranslation": "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» a day after it. The wisdom of Islamic legislation, in that a distinction is made between fasting on the two Eid days and on Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
