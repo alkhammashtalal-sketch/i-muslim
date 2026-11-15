@@ -83,8 +83,30 @@ export function faceUp(font: string): number {
   return r >= BODY_TOLERANCE ? 1 : 1 / r
 }
 
-/** The least size in px of a role in a face (the role's, larger for a decorative face with small letters). */
-export const leastPx = (role: TextRole, font: string, W = 1080): number => Math.ceil(minPx(role, W) * faceUp(font) - 1e-9)
+// MARK: - The ayah's face and Scheherazade as a body face (decision 67)
+// The same measure held two text faces under the naskh, left as they were by add-on 0072-add170: the King Fahd Complex's
+// Hafs face the ayah is always written in (23.56 at 100 px, 0.71), and Scheherazade New 400, the body face of «المحراب»,
+// «الرقعة», «تشجير» and «إزنيق» (27.39, 0.82; its 700 is 33.29, 1.00). Decision 67 (b): held by their letters as
+// the decorative faces are, as the body only (the text a card carries; their short lines are not in these faces): the
+// ayah at 64 px at the least, those bodies at 55. The reader's page font of an ayah (add-on 0072-add167, its family
+// «QCF …») is the Complex's Hafs too: held as the Hafs face.
+
+/** The body faces held by their letters (decision 67): their letters' height at 100 px, as DECORATIVE. */
+export const BODY_FACES: Record<string, number> = {
+  'Cards Hafs|400': 23.56,
+  'Cards Naskh Wide|400': 27.39,
+}
+/** How much larger a face is drawn as the body: the decorative faces' rise, and the two of decision 67. */
+export function bodyUp(font: string): number {
+  const key = faceKey(font)
+  const h = /^QCF/i.test(key) ? BODY_FACES['Cards Hafs|400'] : BODY_FACES[key]
+  const r = h ? h / BODY_REF.arabic : 1
+  return Math.max(faceUp(font), r >= BODY_TOLERANCE ? 1 : 1 / r)
+}
+
+/** The least size in px of a role in a face (the role's, larger for a decorative face with small letters, and for the
+ *  body in the ayah's face or Scheherazade's 400: decision 67). */
+export const leastPx = (role: TextRole, font: string, W = 1080): number => Math.ceil(minPx(role, W) * (role === 'body' ? bodyUp(font) : faceUp(font)) - 1e-9)
 
 /** The least contrast of a text on its ground (WCAG 2.x AA, normal text). */
 export const MIN_CONTRAST = 4.5

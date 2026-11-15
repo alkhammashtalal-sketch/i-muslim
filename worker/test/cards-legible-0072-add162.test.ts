@@ -18,7 +18,7 @@ import path from 'node:path'
 import zlib from 'node:zlib'
 import { beforeAll, describe, expect, it } from 'vitest'
 import type { CardOpts, Deck, Style, Tone } from '../../web/src/v2/cards/model'
-import { deckBase, deckOf, drawn, explain, faultsOf, KINDS, L, LANGS, load, model, draw, ROOT } from './cards-harness'
+import { deckBase, deckOf, drawn, explain, faultsOf, K, KINDS, L, LANGS, load, model, draw, ROOT } from './cards-harness'
 
 beforeAll(load)
 
@@ -73,7 +73,7 @@ describe('every design × every kind × the four shapes × ar, en, ur, bn, ru, a
 })
 
 describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
-  it('every set at every shape in the five languages is held by «المخطوطة», «الورق» or «الهندسة» (the last resort: never left out); every design holds nine in ten of them at the least, where the seven drawn from the art held 6 of 54 before their larger frames', async () => {
+  it('every set at every shape in the five languages is held by «المخطوطة», «الورق» or «الهندسة» (the last resort: never left out); every design holds nine in ten of them at the least, where the seven drawn from the art held 6 of 54 before their larger frames (the six of add-on 0072-add171 what their windows hold, decision 72)', async () => {
     const left: string[] = []
     const count: Record<string, number> = {}
     const why: string[] = []
@@ -100,9 +100,25 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     if (left.length) console.log(why.join('\n'))
     expect(sets).toBe(120)
     expect(left).toEqual([])
-    for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(12)
+    // the six whose text cards are their cover's shape grown (add-on 0072-add171, decision 72): each holds what its window
+    // holds at 65 px from its edge, a set it does not drawn in «المخطوطة» with the builder's line; their counts as decision
+    // 72 records them, so that no change holds fewer (the long takhrij of 10108 in every shape, and the squares); «تشجير»
+    // 29 (was 30): decision 75 §4 gave it room (its window's tips as near the border as its side lobes, its post's foot
+    // over the pendant), and decision 81 takes three back, where its cards could end well only with the isnad alone
+    // (10108's story in three languages: «…وسلم: «إِذَا» before; the set drawn in «المخطوطة», decision 72)
+    // Add-on 0072-add172 §٤ (decision 83) raises them, as it orders: a matn one card holds (Ayat al-Kursi, 10108's matn,
+    // the longest saying) is never cut, and a design that cannot hold it whole on one card, drawn smaller to the least
+    // sizes or after its isnad, gives the set to «المخطوطة» (or, where «المخطوطة» cannot either, «الورق» or «الهندسة»:
+    // Ayat al-Kursi in the square, 10108 in the post). Before §٤: the six as above, the rest 12 at the most.
+    // And a whole ayah stays the card's largest text (CLAUDE.md §11): in a design whose short lines are drawn larger by
+    // their letters it is held whole only at its least, 64 px, else the set goes to «المخطوطة» (Ayat al-Kursi).
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 45, marble: 30, manuscript: 19, kufic: 19, mihrab: 26, desert: 17, oasis: 25 }
+    for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
   }, 600_000)
 })
+
+/** The six whose text cards are their cover's shape grown (add-on 0072-add171, decision 72). */
+const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
 
 describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
   // the shape of Ibn Kathir on 5:92: a chain of narrators thousands of letters long, with no stop, clause or pause
@@ -112,6 +128,8 @@ describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
     for (const style of model.STYLES)
       for (const shape of model.SHAPES) {
         const x = model.layoutSectionX(deck.sections[0], draw.measureFor(deck, shape, style))
+        // the six whose text cards are their cover's window: no card of a word or two (decision 72), the set in «المخطوطة»
+        if (!x.fits && WINDOWS.includes(style)) continue
         expect(x.fits, `${style} ${shape}`).toBe(true)
         const parts = x.cards.flat().map((p) => p.text)
         expect(parts.length).toBeGreaterThan(1)
@@ -155,6 +173,10 @@ describe('a text with no stop a card holds (add-on 0072-add162 §2)', () => {
       for (const shape of model.SHAPES)
         for (const size of ['normal', 'larger'] as const) {
           const x = model.layoutSectionX(qdeck.sections[0], draw.measureFor(qdeck, shape, style, { size, urdu: 'nastaliq' }))
+          // the six whose text cards are their cover's window (decision 72): what the window holds, or the set in «المخطوطة»;
+          // and a design whose body is Scheherazade New 400, held by its letters at 55 px (decision 67): a quotation inside
+          // the tafsir, never cut, may be taller than its smallest frame (the set then in «المخطوطة», as the builder does)
+          if (!x.fits && (WINDOWS.includes(style) || L.leastPx('body', `${K.kitOf(style).body.weight} 10px ${K.kitOf(style).body.stack}`) > L.minPx('body'))) continue
           expect(x.fits, `${style} ${shape} ${size}`).toBe(true)
           const parts = x.cards.flat().map((p) => p.text)
           expect(parts.join('')).toBe(quoted)

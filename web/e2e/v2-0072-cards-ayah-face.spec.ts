@@ -386,6 +386,10 @@ test('against a return: Ayat al-Kursi’s first card in each design, its writing
         const draw = await load('/src/v2/cards/draw.ts')
         const deck = { title: 'الآية', lang: 'ar', dir: 'rtl', quoteNote: null, tone: 'ayah', fileBase: 'x', sections: [{ id: 'ayah', label: 'الآية', heading: 'الآية', blocks: [{ kind: 'ayah', text: KURSI, num: '٢٥٥', ref: 'سورة البقرة ✦ ٢٥٥', source: 'نص المصحف ✦ المصحف الإلكتروني' }] }] }
         await draw.loadFonts(deck)
+        // add-on 0072-add172 §٤ (decision 83): a design that cannot hold the ayah whole on one card gives the set to
+        // «المخطوطة»; it has no card of its own here
+        const model = await load('/src/v2/cards/model.ts')
+        if (model.unfitIn(deck.sections, draw.measureFor(deck, 'post', style)).length) return model.unfitIn(deck.sections, draw.measureFor(deck, 'post', 'manuscript')).length ? 'none holds it' : null
         const pages = draw.layoutFor(deck, 'post', deck.sections, style)
         const at = pages.findIndex((p: { kind: string }) => p.kind === 'body')
         // the whole set drawn (a section's cards share one size), its first ayah card kept
@@ -406,6 +410,11 @@ test('against a return: Ayat al-Kursi’s first card in each design, its writing
       },
       { KURSI, style },
     )
+    expect(png, style).not.toBe('none holds it')
+    if (png === null) {
+      test.info().annotations.push({ type: 'kursi in «المخطوطة»', description: style })
+      continue
+    }
     expect(Buffer.from(png, 'base64')).toMatchSnapshot(`kursi-${style}.png`, { maxDiffPixelRatio: 0.002 })
   }
 })

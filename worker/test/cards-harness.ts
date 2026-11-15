@@ -659,12 +659,14 @@ type Legible = typeof import('../../web/src/v2/cards/legible')
 type Kits = typeof import('../../web/src/v2/cards/styles')
 type KitFaces = typeof import('../../web/src/v2/cards/styles/kit')
 type Ill = typeof import('../../web/src/v2/cards/illuminated')
+type Tpl = typeof import('../../web/src/v2/cards/templates')
 export let draw: Draw
 export let model: Model
 export let L: Legible
 export let K: Kits
 export let KF: KitFaces
 export let I: Ill
+export let T: Tpl
 let salafDeck: typeof import('../../web/src/v2/cards/decks').salafDeck
 let hadithDeck: typeof import('../../web/src/v2/cards/decks').hadithDeck
 export async function load() {
@@ -674,6 +676,7 @@ export async function load() {
   K = await import('../../web/src/v2/cards/styles')
   KF = await import('../../web/src/v2/cards/styles/kit')
   I = await import('../../web/src/v2/cards/illuminated')
+  T = await import('../../web/src/v2/cards/templates')
   ;({ salafDeck, hadithDeck } = await import('../../web/src/v2/cards/decks'))
 }
 
@@ -835,8 +838,10 @@ export function groundsFor(style: Style, page: Page, tone: Tone, r: Rec, deck: D
   }
   if (style === 'manuscript' || style === 'paper' || style === 'geometry') return groundsOf(style, tone, page.kind, r.fill)
   if (page.kind !== 'body') return null
-  const p = I.PANELS[style as keyof typeof I.PANELS]
-  return p ? [p.fill] : null
+  // a text card's window: its material's colour (add-on 0072-add171, ../../web/src/v2/cards/templates.ts), the same at
+  // every size; «كوفي»'s page is its cover's picture-free ground, measured by the e2e
+  const t = T.textShape(style as Parameters<typeof T.textShape>[0], 'post', 1080, 1440)
+  return t ? t.grounds : null
 }
 
 /** The least line height of a font string's face (./styles/kit.ts FACES), or null (Hafs, the interface's faces). */
