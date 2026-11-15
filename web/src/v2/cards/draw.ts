@@ -356,12 +356,27 @@ function widthOf(ctx: CanvasRenderingContext2D, t: string): number {
  *  before it (add-on 0072-add158 §2.5: «۩ ١٥» of 13:15 opened a line of its own in «المخطوطة» and «الورق»). */
 const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
 
+/** A separator between the parts of a source line never ends a line: it goes down with the word after it; and a
+ *  version («1.7.0») never starts one: it stays with the word before it (decision 75: «موسوعة الأحاديث النبوية المترجمة
+ *  ✦» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
+const SEPARATOR = /^[✦·•|]$/
+const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
+
 /** Lines that fit `width`, breaking between words only; a line break in the text stays one. `cling`: a waqf mark or
- *  the ayah's number never starts a line (the illuminated designs' ayah). */
+ *  the ayah's number never starts a line (the illuminated designs' ayah). A separator never ends a line, a version never
+ *  starts one (SEPARATOR, VERSION). */
 export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: number, cling = false): string[] {
   const out: string[] = []
   for (const para of text.split(/\n+/)) {
-    const words = para.split(/\s+/).filter(Boolean).reduce<string[]>((ws, w) => (cling && ws.length && CLINGS.test(w) ? (ws[ws.length - 1] += ` ${w}`, ws) : (ws.push(w), ws)), [])
+    const words = para
+      .split(/\s+/)
+      .filter(Boolean)
+      .reduce<string[]>((ws, w) => {
+        const prev = ws[ws.length - 1]
+        if (prev !== undefined && (SEPARATOR.test(prev.slice(prev.lastIndexOf(' ') + 1)) || VERSION.test(w) || (cling && CLINGS.test(w)))) ws[ws.length - 1] = `${prev} ${w}`
+        else ws.push(w)
+        return ws
+      }, [])
     let line = ''
     for (const w of words) {
       const next = line ? `${line} ${w}` : w

@@ -80,6 +80,47 @@ describe('the text cards of the designs drawn from the art: the cover grown (add
   })
 })
 
+// Decision 75 (the independent review of add-on 0072-add171): what is fixed before the merge and can be read off the
+// geometry and the lines. The lapis let into a story and the window's gold are quilted from the painting at its own
+// pixels (../../web/src/v2/cards/quilt.ts): their look is checked on the pixels by the e2e and the review's crops.
+describe('decision 75: the review\'s fixes', () => {
+  it('«تشجير»: the post\'s window ends over the gold pendant under it (the art\'s row 1516), its band 16 px clear; the snap\'s hides it whole; the tips as near the border as the side lobes', () => {
+    const top = { post: 360, story: 0, snap: 0, square: 324 } as const
+    // the window's band: 28 px of gold and the lobes' 10 round the leaf's edge
+    const band = 38
+    for (const shape of ['post', 'story', 'snap', 'square'] as const) {
+      const { w: W, h: H } = model.SIZES[shape]
+      const t = T.textShape('tashjir', shape, W, H)!
+      const ys = t.window.map((p) => p[1])
+      const bottom = Math.max(...ys) + band
+      const pendant = 1516 - top[shape]
+      const foot = 1776 - top[shape]
+      // clear of it by 16 px, or past its foot (the window over it whole), or the pendant off the card
+      expect(bottom <= pendant - 16 || bottom - band >= foot || pendant >= H, `${shape}: the band's foot ${bottom}, the pendant ${pendant}`).toBe(true)
+      // the top tip's band 74 px from the card's top, as the side lobes' from its sides
+      expect(Math.min(...ys) - band).toBe(74)
+    }
+    expect(Math.max(...T.textShape('tashjir', 'post', 1080, 1440)!.window.map((p) => p[1])) + band).toBe(1156 - 16)
+  })
+
+  it('a source line never ends on its «✦», and a version never starts a line', () => {
+    // a canvas whose every letter is 10 px wide
+    const ctx = { font: '10px test', direction: 'rtl', measureText: (t: string) => ({ width: [...t].length * 10 }) } as unknown as CanvasRenderingContext2D
+    const src = 'موسوعة الأحاديث النبوية المترجمة ✦ الإصدار 1.7.0'
+    for (let w = 120; w <= 520; w += 10) {
+      const lines = draw.wrapText(ctx, src, w)
+      expect(lines.join(' ')).toBe(src)
+      for (const l of lines) {
+        expect(l.endsWith('✦'), `${w}: ${JSON.stringify(lines)}`).toBe(false)
+        expect(/^1\.7\.0/.test(l), `${w}: ${JSON.stringify(lines)}`).toBe(false)
+      }
+    }
+    // where the whole line fits, as it was
+    expect(draw.wrapText(ctx, src, 1000)).toEqual([src])
+    expect(draw.wrapText(ctx, src, 340)).toEqual(['موسوعة الأحاديث النبوية المترجمة', '✦ الإصدار 1.7.0'])
+  })
+})
+
 describe('decision 67: the ayah\'s Hafs face and Scheherazade as a body held by their letters', () => {
   it('the ayah 64 px at the least, Scheherazade New 400 as a body 55, its 700 and the short lines as they were', () => {
     expect(L.leastPx('body', '400 10px "Cards Hafs", "Amiri Arabic", "Amiri", serif')).toBe(64)
