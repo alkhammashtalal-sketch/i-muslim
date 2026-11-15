@@ -35,6 +35,7 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
   const model = await load('/src/v2/cards/model.ts')
   const mark = await load('/src/v2/reading/store-mark.ts')
   const strings = await load('/src/v2/cards/strings.ts')
+  const fan = await load('/src/v2/cards/strings-fan.ts')
   const deck = g.__cardsDeck as { fileBase: string; lang: string; sections: { id: string }[] } | undefined
   if (!deck) throw new Error('no set')
   await draw.loadFonts(deck)
@@ -173,7 +174,7 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
       const sections = deck.sections.filter((x) => chosen.includes(x.id))
       const pages = draw.layoutFor(deck, shape, sections, style)
       const s = strings.cardsStrings(deck.lang)
-      const opts = { deck, shape, style, pages, corner: s.of, appName: mark.APP_NAME_ON_IMAGE[deck.lang] ?? mark.APP_NAME_ON_IMAGE.ar, storeLine: mark.storeMark(deck.lang).line, storeUrl: mark.storeMark(deck.lang).url, scanHint: s.scanHint }
+      const opts = { deck, shape, style, pages, corner: s.of, appName: mark.APP_NAME_ON_IMAGE[deck.lang] ?? mark.APP_NAME_ON_IMAGE.ar, storeLine: mark.storeMark(deck.lang).line, storeUrl: mark.storeMark(deck.lang).url, scanHint: fan.fanStrings(deck.lang).scanHint }
       g.__cardsLog = []
       const cards: HTMLCanvasElement[] = await draw.drawCards(opts, 1)
       const logs = g.__cardsLog

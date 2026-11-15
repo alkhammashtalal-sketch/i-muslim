@@ -3,9 +3,10 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { workerRoutes } from './helpers/worker-data'
 
-// Add-on 0072-add107 §1, add-on 0072-add163 §٤: the builder's design picker with the twenty designs, in two rows that
-// scroll sideways, each its real cover small and its name under it; the chosen design larger before «احفظ الكل»; a
-// radio group the keyboard moves through; the names at AA contrast; the four shapes and «حجم الخط في الكروت».
+// Add-on 0072-add107 §1, add-on 0072-add163 §٤, add-on 0072-add169 §١: the builder's design picker «اختر تصميمك» with the
+// twenty designs in one row that scrolls sideways, each a small fan of its cards (drawSwatch) with its name and its line
+// under it; the chosen design is the fan's (no larger copy of it any more: the fan is the preview); a radio group the
+// keyboard moves through; the names at AA contrast; the four shapes and «حجم الخط في الكروت».
 // CARDS_PICKER_SHOT=<file> saves a screenshot of the picker.
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-picker --project=mobile
 test.use({ serviceWorkers: 'block' })
@@ -38,7 +39,7 @@ function contrast(fg: string, bg: string) {
 }
 
 for (const lang of ['ar', 'en'] as const)
-  test(`the twenty designs in two rows, named, with the chosen one previewed (${lang})`, async ({ page }) => {
+  test(`the twenty designs in one row, named, the chosen one in the fan (${lang})`, async ({ page }) => {
     const group = await open(page, lang)
     const radios = group.getByRole('radio')
     await expect(radios).toHaveCount(NAMES[lang].length)
@@ -46,9 +47,9 @@ for (const lang of ['ar', 'en'] as const)
     // each design's name under its cover, as the interface writes it
     expect(await group.locator('.cd-style-name').allTextContents()).toEqual(NAMES[lang])
     for (let i = 0; i < NAMES[lang].length; i++) await expect(radios.nth(i)).toHaveAccessibleName(NAMES[lang][i])
-    // two rows that scroll sideways inside the sheet (the page itself never wider than the screen); «المخطوطة» first
+    // one row that scrolls sideways inside the sheet (the page itself never wider than the screen); «المخطوطة» first
     const boxes = await radios.evaluateAll((xs) => xs.map((x) => x.getBoundingClientRect()).map((r) => [Math.round(r.top), r.left, r.right]))
-    expect(new Set(boxes.map((b) => b[0])).size).toBe(2)
+    expect(new Set(boxes.map((b) => b[0])).size).toBe(1)
     expect(await group.evaluate((g) => g.scrollWidth > g.clientWidth + 100)).toBe(true)
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true)
     await expect(radios.nth(0)).toHaveAttribute('aria-checked', 'true')
@@ -70,24 +71,14 @@ for (const lang of ['ar', 'en'] as const)
     await expect(first).toHaveAttribute('aria-checked', 'true')
     await page.keyboard.press('End')
     await expect(radios.nth(NAMES[lang].length - 1)).toHaveAttribute('aria-checked', 'true')
-    // the chosen design larger, before the buttons, with its name
-    const preview = page.getByTestId('cards-style-preview')
+    // the chosen design is the fan's: no larger copy of it under the choices (add-on 0072-add169 §١)
     await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-style', 'nastaliq')
     await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
-    await expect(preview).toHaveAttribute('data-style', 'nastaliq')
-    await expect(preview.locator('img')).toBeVisible()
-    await expect(preview.locator('figcaption')).toHaveText(lang === 'ar' ? 'المعاينة: النستعليق' : 'Preview: Nastaliq')
-    const above = await page.evaluate(() => {
-      const f = document.querySelector('[data-testid="cards-style-preview"]')!.getBoundingClientRect().top
-      const b = document.querySelector('[data-testid="cards-save"]')!.getBoundingClientRect().top
-      return f < b
-    })
-    expect(above).toBe(true)
+    await expect(page.getByTestId('cards-style-preview')).toHaveCount(0)
     const shot = lang === 'ar' ? process.env.CARDS_PICKER_SHOT : process.env.CARDS_PICKER_SHOT_EN
     if (shot) {
       await radios.nth(5).click()
       await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
-      await expect(preview.locator('img')).toBeVisible()
       await page.locator('.cd-pick').scrollIntoViewIfNeeded()
       fs.mkdirSync(path.dirname(shot), { recursive: true })
       await page.locator('.cd-pick').screenshot({ path: shot })

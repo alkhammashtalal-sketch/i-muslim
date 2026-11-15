@@ -77,8 +77,9 @@ export type Block =
    *  `note` («شرح أعدّه التطبيق») where the screen shows one. */
   | { kind: 'explain'; title: string; text: string; lang: string; dir: Dir; note?: string }
 
-/** A section the person can keep or leave out, and move. `heading` is drawn at the top of its cards. */
-export type Section = { id: string; label: string; heading: string; blocks: Block[]; tone?: Tone }
+/** A section the person can keep or leave out, and move. `heading` is drawn at the top of its cards. `href`: the place
+ *  in the app its text comes from (a path of ../../quran/route.ts), for «افتحه في التطبيق» (add-on 0072-add169 §١). */
+export type Section = { id: string; label: string; heading: string; blocks: Block[]; tone?: Tone; href?: string }
 
 export type Deck = {
   /** The cover's title: «اسم الله الحفيظ», «سورة البقرة ✦ ٢٥٥», the lesson's step. */
@@ -97,6 +98,9 @@ export type Deck = {
   tone: Tone
   /** A short name for the files. */
   fileBase: string
+  /** The place in the app the set comes from (a path), for «افتحه في التطبيق» on a card with no place of its own
+   *  (add-on 0072-add169 §١); none: the screen that opened the builder. */
+  href?: string
 }
 
 // MARK: - Where a text may be cut
