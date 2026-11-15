@@ -2987,6 +2987,127 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66540:sharh",
+   "hadith": "66540",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم عن البر والإثم، فقال: إن أعظم خصال البر حسن الخُلُق مع الله بالتقوى، ومع الخَلْق باحتمال الأذى، وقلة الغضب، وبسط الوجه، وطيب الكلام، والصلة والطاعة واللطف والمبرة وحسن العشرة والصحبة. وأن البر ما سكن إليه القلب والنفس.\nوأما الإثم فما تحرك في النفس من المشتبهات وتردد دون أن ينشرح الصدر له، وحصل في القلب منه الشك، والخوف من كونه ذنبًا، ولم تُرد أن تظهره لكونه قبيحًا لأعيان وأماثل الناس وكُمَّلِهم، وذلك لأن النفس بطبعها تحب اطلاع الناس على خيرها، فإذا كَرِهَت الاطلاع على بعض أفعالها فهو إثم لا خير فيه؛ وإن أفتاك الناس فلا تأخذ بفتواهم ما دامت علامة الشبهة تتردد في نفسك  فإن الفتوى لا تزيل الشبهة ما دامت الشبهة صحيحة وكان المفتي يفتي بغير علم؛ أما إذا كانت الفتوى بناء على دليل شرعي فالواجب على المستفتي الرُّجوعُ إليه، وإنْ لم ينشرح له صدرُه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66540",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、善行と罪について伝え、こう言った。善行の最大の特質は «البر حسن الخُلُق» 、アッラーに対しては畏れ（タクワー）によって、被造物に対しては害を耐え忍び、怒りを少なくし、顔をほころばせ、言葉を良くし、親族との絆、服従、親切、善意、良い付き合いと交友によってである。",
+    "また、善行とは、心と魂が安らぐものである。",
+    "罪とは、疑わしいものから魂の中に動き、胸がそれに開かれないまま揺れ、心の中にそれへの疑いと、それが罪であることへの恐れが生じ、それが醜いために、人々の中の有力者や名士や完成した者たちにそれを明らかにしたくないものである。それは、魂が本来、自らの善が人々に知られることを好むからであり、自らの行いのいくつかが知られることを嫌うなら、それは罪であり、そこに善はない。",
+    "«وإن أفتاك الناس» 、それならば、疑わしさの印があなたの魂の中で揺れている間は、彼らのファトワーを採ってはならない。ファトワーは、疑わしさが正しく、ファトワーを出す者が知識なくファトワーを出している間は、疑わしさを消さないからである。",
+    "しかし、ファトワーが法的な証拠に基づくものであれば、たとえ胸がそれに開かれなくても、ファトワーを求めた者はそれに従うことが義務である。"
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、善行と罪について伝え、こう言った。善行の最大の特質は «البر حسن الخُلُق» 、アッラーに対しては畏れ（タクワー）によって、被造物に対しては害を耐え忍び、怒りを少なくし、顔をほころばせ、言葉を良くし、親族との絆、服従、親切、善意、良い付き合いと交友によってである。 また、善行とは、心と魂が安らぐものである。\n\n罪とは、疑わしいものから魂の中に動き、胸がそれに開かれないまま揺れ、心の中にそれへの疑いと、それが罪であることへの恐れが生じ、それが醜いために、人々の中の有力者や名士や完成した者たちにそれを明らかにしたくないものである。それは、魂が本来、自らの善が人々に知られることを好むからであり、自らの行いのいくつかが知られることを嫌うなら、それは罪であり、そこに善はない。 «وإن أفتاك الناس» 、それならば、疑わしさの印があなたの魂の中で揺れている間は、彼らのファトワーを採ってはならない。ファトワーは、疑わしさが正しく、ファトワーを出す者が知識なくファトワーを出している間は、疑わしさを消さないからである。 しかし、ファトワーが法的な証拠に基づくものであれば、たとえ胸がそれに開かれなくても、ファトワーを求めた者はそれに従うことが義務である。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) reported about righteousness and sin and said: the greatest trait of righteousness is «البر حسن الخُلُق», toward Allah by fear (taqwa), and toward creation by bearing harm, little anger, a cheerful face, good speech, kinship ties, obedience, kindness, goodwill, good dealing and companionship.",
+    "And righteousness is what the heart and the soul find rest in.",
+    "Sin is what moves in the soul from among the doubtful things and wavers without the chest being opened to it, and doubt about it and fear that it is a sin arise in the heart, and one does not want to show it because it is ugly to the notables, the eminent and the perfected among people. That is because the soul by its nature loves people to know its good, so if it dislikes that some of its acts be known, it is sin and there is no good in it.",
+    "«وإن أفتاك الناس», then do not take their fatwa so long as the sign of doubt wavers in your soul. For the fatwa does not remove the doubt so long as the doubt is sound and the one giving the fatwa gives it without knowledge.",
+    "But if the fatwa is based on a legal proof, then it is an obligation upon the one who sought the fatwa to return to it, even if his chest is not opened to it."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) reported about righteousness and sin and said: the greatest trait of righteousness is «البر حسن الخُلُق», toward Allah by fear (taqwa), and toward creation by bearing harm, little anger, a cheerful face, good speech, kinship ties, obedience, kindness, goodwill, good dealing and companionship. And righteousness is what the heart and the soul find rest in. Sin is what moves in the soul from among the doubtful things and wavers without the chest being opened to it, and doubt about it and fear that it is a sin arise in the heart, and one does not want to show it because it is ugly to the notables, the eminent and the perfected among people. That is because the soul by its nature loves people to know its good, so if it dislikes that some of its acts be known, it is sin and there is no good in it. «وإن أفتاك الناس», then do not take their fatwa so long as the sign of doubt wavers in your soul. For the fatwa does not remove the doubt so long as the doubt is sound and the one giving the fatwa gives it without knowledge. But if the fatwa is based on a legal proof, then it is an obligation upon the one who sought the fatwa to return to it, even if his chest is not opened to it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "البر حسن الخُلُق",
+    "وإن أفتاك الناس"
+   ],
+   "keptMore": [
+    {
+     "ar": "البر حسن الخُلُق",
+     "why": "speech"
+    },
+    {
+     "ar": "وإن أفتاك الناس",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66540:benefits",
+   "hadith": "66540",
+   "field": "benefits",
+   "ar": [
+    "الحثُّ على مكارم الأخلاق؛ لأنّ حسن الخلق من أعظم خصال البر.",
+    "الحق والباطل لا يلتبس أمرُهما على المؤمن، بل يعرف الحق بالنور الذي في قلبه، وينفر عن الباطل فينكره.",
+    "من علامات الإثم قلق القلب واضطرابه، وكراهة اطلاع الناس عليه.",
+    "قال السندي: هذا في المشتبهات من الأمور التي لا يعلم الناس فيها بتعيين أحد الطرفين؛ وإلا فالمأمور به في الشرع من غير ظهور دليل فيه على خلاف ذلك من البر، والمنهي عنه كذلك من الإثم، ولا حاجة فيهما إلى استفتاء القلب وطمأنينته.",
+    "المخاطَب في الحديث أصحاب الفطرة السليمة، لا أصحاب القلوب المنكوسة التي لا تعرف معروفًا ولا تنكر منكرًا إلا ما أُشرِبتْ من هواها.",
+    "قال الطيبي: قيل فُسِّرَ البر في الحديث بمعان شتى، ففسَّره في موضع بما اطمأنت إليه النفس واطمأن إليه القلب، وفسره في موضع بالإيمان، وفي موضع بما يقربك إلى الله، وهنا بحسن الخلق، وفسر حسن الخلق: باحتمال الأذى وقلة الغضب وبسط الوجه وطيب الكلام، وكلها متقاربة في المعنى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66540",
+   "sentences": [
+    "高貴な品性への奨励。",
+    "なぜなら、良き人格は善行の最大の特質の一つだからである。",
+    "真理と虚偽は、信仰者にとって区別がつかなくなることはなく、むしろ心の中にある光によって真理を知り、虚偽を嫌ってそれを拒む。",
+    "罪の印の一つは、心の不安と動揺、そして人々にそれが知られることを嫌うことである。",
+    "アッ＝サンディーは言った。これは、人々がどちらか一方に定められないような疑わしい事柄についてである。",
+    "そうでなければ、それに反する証拠が現れない限り、法において命じられていることは善行であり、禁じられていることも同様に罪であり、それらについては心に伺いを立てることも、安心も必要ない。",
+    "ハディースで呼びかけられているのは、健全な本性（フィトラ）を持つ人々であり、逆さまになった心の持ち主ではない。そのような心は、自らの欲望に染み込まされたもの以外、善いことを知らず、悪いことを拒まない。",
+    "アッ＝ティービーは言った。善行は、このハディースにおいて様々な意味で解釈されたと言われる。ある箇所では «اطمأنت إليه النفس واطمأن إليه القلب» と解釈し、ある箇所では信仰と、またある箇所ではあなたをアッラーに近づけるものと、ここでは良き人格と解釈した。そして良き人格は、害を耐え忍び、怒りを少なくし、顔をほころばせ、言葉を良くすることと解釈された。それらはすべて意味において近い。"
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "高貴な品性への奨励。 なぜなら、良き人格は善行の最大の特質の一つだからである。",
+    "真理と虚偽は、信仰者にとって区別がつかなくなることはなく、むしろ心の中にある光によって真理を知り、虚偽を嫌ってそれを拒む。",
+    "罪の印の一つは、心の不安と動揺、そして人々にそれが知られることを嫌うことである。",
+    "アッ＝サンディーは言った。これは、人々がどちらか一方に定められないような疑わしい事柄についてである。 そうでなければ、それに反する証拠が現れない限り、法において命じられていることは善行であり、禁じられていることも同様に罪であり、それらについては心に伺いを立てることも、安心も必要ない。",
+    "ハディースで呼びかけられているのは、健全な本性（フィトラ）を持つ人々であり、逆さまになった心の持ち主ではない。そのような心は、自らの欲望に染み込まされたもの以外、善いことを知らず、悪いことを拒まない。",
+    "アッ＝ティービーは言った。善行は、このハディースにおいて様々な意味で解釈されたと言われる。ある箇所では «اطمأنت إليه النفس واطمأن إليه القلب» と解釈し、ある箇所では信仰と、またある箇所ではあなたをアッラーに近づけるものと、ここでは良き人格と解釈した。そして良き人格は、害を耐え忍び、怒りを少なくし、顔をほころばせ、言葉を良くすることと解釈された。それらはすべて意味において近い。"
+   ],
+   "backSentences": [
+    "Encouragement to noble character.",
+    "Because good character is among the greatest traits of righteousness.",
+    "Truth and falsehood do not become confused for the believer; rather he knows the truth by the light in his heart, and is repelled by falsehood and rejects it.",
+    "Among the signs of sin are the anxiety and agitation of the heart, and disliking that people know of it.",
+    "Al-Sindi said: this is about the doubtful matters in which people cannot determine one of the two sides.",
+    "Otherwise, what is commanded in the law, unless proof appears in it to the contrary, is righteousness, and what is forbidden is likewise sin, and there is no need in them for consulting the heart or its reassurance.",
+    "The one addressed in the hadith is the people of sound natural disposition (fitra), not the people of inverted hearts, which know no good and reject no evil except what they were made to drink of their desire.",
+    "Al-Tibi said: it was said that righteousness was explained in the hadith by various meanings. In one place he explained it by «اطمأنت إليه النفس واطمأن إليه القلب», in one place by faith, in another by what brings you near to Allah, and here by good character. And good character was explained as bearing harm, little anger, a cheerful face and good speech. All of them are close in meaning."
+   ],
+   "backTranslation": "Encouragement to noble character. Because good character is among the greatest traits of righteousness. Truth and falsehood do not become confused for the believer; rather he knows the truth by the light in his heart, and is repelled by falsehood and rejects it. Among the signs of sin are the anxiety and agitation of the heart, and disliking that people know of it. Al-Sindi said: this is about the doubtful matters in which people cannot determine one of the two sides. Otherwise, what is commanded in the law, unless proof appears in it to the contrary, is righteousness, and what is forbidden is likewise sin, and there is no need in them for consulting the heart or its reassurance. The one addressed in the hadith is the people of sound natural disposition (fitra), not the people of inverted hearts, which know no good and reject no evil except what they were made to drink of their desire. Al-Tibi said: it was said that righteousness was explained in the hadith by various meanings. In one place he explained it by «اطمأنت إليه النفس واطمأن إليه القلب», in one place by faith, in another by what brings you near to Allah, and here by good character. And good character was explained as bearing harm, little anger, a cheerful face and good speech. All of them are close in meaning.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.mumin"
+   ],
+   "keptArabic": [
+    "اطمأنت إليه النفس واطمأن إليه القلب"
+   ],
+   "keptMore": [
+    {
+     "ar": "اطمأنت إليه النفس واطمأن إليه القلب",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": []
